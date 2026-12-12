@@ -174,7 +174,7 @@ RooftopRunner/
 
 You're done when your blank project with Paper2D plays in the editor.
 
-**Next:** [[game-development/engines/unreal/02-your-first-level|Your First Level]] (coming soon). The project is ready; next we place the sky and Ada and print our first message from a Blueprint.
+**Next:** [[game-development/engines/unreal/02-your-first-level|Your First Level]]. The project is ready; next we place the sky and Ada and print our first message from a Blueprint.
 
 ## About this lesson
 <!-- bite: 5545994f-f6aa-4cf6-bec7-9291e59c3559 -->

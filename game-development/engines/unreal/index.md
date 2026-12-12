@@ -8,7 +8,7 @@
 
 ## The lessons
 
-This subject builds the same two games as [[game-development/libraries/canvas-threejs/index|Canvas and Three.js]], the Unreal way, in Blueprints and C++. Lesson 01 is written; the rest are planned and show as *coming soon* until they're written. The ideas behind each step are taught once in [[game-development/index|Game Development]].
+This subject builds the same two games as [[game-development/libraries/canvas-threejs/index|Canvas and Three.js]], the Unreal way, in Blueprints and C++. All 21 lessons are written (written, not run — every lesson carries a "Not run yet" line and a row in `labs/README.md` until it has been built and pressed Play in the editor; his call 2026-12-12: write everything first, run everything after): Rooftop Runner (01–13) and Market Maze (14–21), both shipped to itch.io in the lessons. The ideas behind each step are taught once in [[game-development/index|Game Development]].
 
 ### Rooftop Runner (2D)
 
