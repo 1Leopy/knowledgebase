@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" role="img">
+<title>CPM activities drawn as single fixed bars against PERT activities drawn as ranges from a to b with the expected time marked</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="170.0" y="36.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">CPM: one fixed time per activity</text>
+<text x="510.0" y="36.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">PERT: a range a to b, with t_e</text>
+<text x="24.0" y="86.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">A</text>
+<rect x="60.0" y="66.0" width="132.0" height="26.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="126.0" y="84.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<line x1="472.0" y1="79.0" x2="540.0" y2="79.0" stroke="#059669" stroke-width="3"/>
+<circle cx="472.0" cy="79.0" r="4" fill="#059669" stroke="none"/>
+<circle cx="540.0" cy="79.0" r="4" fill="#059669" stroke="none"/>
+<line x1="506.0" y1="62.0" x2="506.0" y2="96.0" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="506.0" y="114.0" font-size="11" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t_e 4</text>
+<text x="24.0" y="164.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<rect x="60.0" y="144.0" width="220.0" height="26.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="170.0" y="162.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">5</text>
+<line x1="506.0" y1="157.0" x2="642.0" y2="157.0" stroke="#059669" stroke-width="3"/>
+<circle cx="506.0" cy="157.0" r="4" fill="#059669" stroke="none"/>
+<circle cx="642.0" cy="157.0" r="4" fill="#059669" stroke="none"/>
+<line x1="574.0" y1="140.0" x2="574.0" y2="174.0" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="574.0" y="192.0" font-size="11" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t_e 6</text>
+<text x="24.0" y="242.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">C</text>
+<rect x="60.0" y="222.0" width="88.0" height="26.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="104.0" y="240.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<line x1="438.0" y1="235.0" x2="574.0" y2="235.0" stroke="#059669" stroke-width="3"/>
+<circle cx="438.0" cy="235.0" r="4" fill="#059669" stroke="none"/>
+<circle cx="574.0" cy="235.0" r="4" fill="#059669" stroke="none"/>
+<line x1="506.0" y1="218.0" x2="506.0" y2="252.0" stroke="#f59e0b" stroke-width="2.2"/>
+<text x="506.0" y="270.0" font-size="11" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t_e 4</text>
+<text x="340.0" y="318.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Same passes underneath; CPM trusts one number, PERT carries the spread into a probability.</text>
+</svg>

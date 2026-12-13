@@ -1,0 +1,52 @@
+<svg role="img" width="424pt" height="153pt"
+ viewBox="0.00 0.00 424.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>A mini arrow network: 1-2 runs 2 days, 1-3 runs 6, a dummy runs 2 to 3, 2-4 runs 5 and 3-4 runs 2; event times are 0 and 0, 2 and 3, 6 and 6, and 8 and 8; the critical arrows are 1-3 and 3-4</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.45)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.45 406.04,-135.45 406.04,18 -18,18"/>
+<g id="node1" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="27.22" cy="-48.22" rx="27.22" ry="27.22"/>
+<text xml:space="preserve" text-anchor="middle" x="27.22" y="-49.57" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
+<text xml:space="preserve" text-anchor="middle" x="27.22" y="-36.82" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0 | 0</text>
+</g>
+<g id="node2" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="125.67" cy="-90.22" rx="27.22" ry="27.22"/>
+<text xml:space="preserve" text-anchor="middle" x="125.67" y="-91.57" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2</text>
+<text xml:space="preserve" text-anchor="middle" x="125.67" y="-78.82" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2 | 3</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M52.81,-58.93C64.03,-63.82 77.53,-69.69 89.77,-75.03"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="88.17,-78.15 98.74,-78.93 90.97,-71.73 88.17,-78.15"/>
+<text xml:space="preserve" text-anchor="middle" x="76.45" y="-72.54" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> 2 </text>
+</g>
+<g id="node3" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="262.37" cy="-27.22" rx="27.22" ry="27.22"/>
+<text xml:space="preserve" text-anchor="middle" x="262.37" y="-28.57" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<text xml:space="preserve" text-anchor="middle" x="262.37" y="-15.82" font-family="Helvetica,Arial,sans-serif" font-size="12.00">6 | 6</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#f59e0b" stroke-width="2.4" d="M54.52,-44.39C67.69,-42.56 83.89,-40.46 98.45,-38.97 140.23,-34.72 188.19,-31.46 221.2,-29.46"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.4" points="221.4,-32.95 231.17,-28.87 220.99,-25.97 221.4,-32.95"/>
+<text xml:space="preserve" text-anchor="middle" x="125.67" y="-39.77" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> 6 </text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M150.75,-78.96C171.88,-69.08 202.87,-54.59 226.67,-43.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="228.09,-46.65 235.67,-39.24 225.13,-40.31 228.09,-46.65"/>
+<text xml:space="preserve" text-anchor="middle" x="194.02" y="-70.65" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> dummy 0 </text>
+</g>
+<g id="node4" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="360.82" cy="-65.22" rx="27.22" ry="27.22"/>
+<text xml:space="preserve" text-anchor="middle" x="360.82" y="-66.57" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4</text>
+<text xml:space="preserve" text-anchor="middle" x="360.82" y="-53.82" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8 | 8</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M153.43,-90.22C171.93,-90.01 197.08,-89.3 219.14,-87.22 254.4,-83.91 294.25,-77.41 322.51,-72.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="322.79,-75.84 332,-70.6 321.54,-68.96 322.79,-75.84"/>
+<text xml:space="preserve" text-anchor="middle" x="262.37" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> 5 </text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#f59e0b" stroke-width="2.4" d="M288.21,-37.01C298.67,-41.13 311.07,-46.02 322.58,-50.55"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.4" points="321.1,-53.73 331.68,-54.14 323.66,-47.22 321.1,-53.73"/>
+<text xml:space="preserve" text-anchor="middle" x="311.59" y="-49.3" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> 2 </text>
+</g>
+</g>
+</svg>

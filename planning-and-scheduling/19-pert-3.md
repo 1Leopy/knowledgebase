@@ -4,7 +4,7 @@ id: dbfb137a-30c9-463e-a5c6-b40e112a9256
 
 # PERT 3: All Paths and Deadlines for a Given Confidence
 
-When another path is nearly critical, the chance of finishing on time is the chance that every path finishes on time.
+The critical path says 84% — but a second path, one day shorter with a bigger spread, is also waiting to be late. What is the real chance?
 
 ## Before you start
 <!-- bite: 6ba5a20c-7e28-4a16-896b-2298ff2e7024 -->
@@ -23,6 +23,32 @@ After this lesson you will be able to:
 Last lesson we used only the critical path. That assumes the other paths have so much float they can never be late. Usually true. But picture two paths, one expected at 23 days with a small spread, and one at 22 days with a big spread. The second is "non-critical", yet it can easily run past 25 days. The project is only done when **every** path is done.
 
 So the careful answer is: find each path's chance of finishing in time, using that path's own mean and variance, and **multiply** them. Multiplying is right if the paths are treated as independent, meaning one path running late tells you nothing about another.
+
+## Think of it like this
+<!-- bite: aa78bc8d-dbb7-4ccd-9490-a93dcdc62d6c -->
+
+Think of a convoy that is only "arrived" when its slowest vehicle arrives. The lead truck is reliably almost-fast, but a second vehicle, usually a little quicker on average, breaks down often and sometimes takes far longer than the lead truck. Watching only the lead truck's arrival time tells you the convoy is fine $84\%$ of the time; watching every vehicle tells the truth, because the convoy waits for all of them.
+
+A project is that convoy: every path must finish, so the chance of finishing is the chance that *each* path finishes — multiplied together.
+
+**Where the analogy stops working.** Convoy vehicles' delays are mostly independent; project paths often share activities, so one shared activity running late drags several paths at once. Multiplying then *understates* the risk slightly, and the honest answer says the paths were treated as independent, as the multiplication assumes.
+
+## Terms used in all-paths PERT
+<!-- bite: 12936dd8-b99d-4f3e-8554-c685142f8a5c -->
+
+1. **Near-critical path**: This is a path slightly shorter than the critical path in expected time, but with enough variance to finish late just as often.
+2. **Path probability**: This is one path's own chance of finishing by the deadline, from its own mean and variance: $\Phi(Z)$ with that path's numbers.
+3. **Joint probability**: This is the chance that *all* paths finish by the deadline, the product of the path probabilities when treated as independent.
+4. **Confidence deadline**: This is the date $T = T_e + Z\sigma$ chosen so the stated confidence (such as $95\%$ at $Z = 1.64$) is met, rounded up to whole time units.
+
+## Worked example 1: the e-library project, all four paths
+<!-- bite: ac92df1d-41eb-4ed7-b535-03a06ae53a26 -->
+
+**Formula.** For each path: $Z = (T - \text{path mean})/\sqrt{\text{path variance}}$, $P_{\text{path}} = \Phi(Z)$. Joint chance $= \prod P_{\text{path}}$ over all paths, treated as independent.
+
+**Knowns:** the e-library activities with expected times and variances, and the deadline $T = 25$ days, in the next section.
+
+**Want:** each path's probability, and the chance all finish by day $25$ $=$ ?
 
 ## The worked example: e-library
 <!-- bite: 911567e7-37e1-46d6-bdb4-d46915888f0a -->
@@ -60,6 +86,29 @@ P = 0.9857 × 0.8875 × 0.8413 × 0.9727 = **0.716**, about 71.6%.
 
 The critical path alone said 84%. The true chance is lower, because there are four ways to be late, not one. Using only the critical path makes a manager overconfident, and the overconfidence grows with the number of near-critical paths.
 
+## Worked example 2: the shorter path with the bigger spread
+<!-- bite: f08bccf0-222f-4b7f-9cd3-a88f56cbec27 -->
+
+**Formula.** Per path, $Z = (T - \text{mean})/\sqrt{\text{variance}}$ and $P = \Phi(Z)$; then multiply the two path probabilities, treating the paths as independent.
+
+**Knowns:** path X has mean $23$ days and variance $1$. Path Y is one day shorter on average, mean $22$, but its variance is $9$. The deadline is $T = 25$ days. $\Phi(1) = 0.8413$ and $\Phi(2) = 0.9772$.
+
+**Want:** each path's chance, the joint chance, and what critical-path-only would have claimed $=$ ?
+
+## Worked example 2 continued: multiplying the two chances
+<!-- bite: 346732cd-648b-44c9-82cb-9cfb02e787e4 -->
+
+| Path | Mean | Variance | $Z = (25 - \text{mean})/\sigma$ | Probability |
+|---|---|---|---|---|
+| X (critical) | $23$ | $1$ ($\sigma = 1$) | $(25 - 23)/1 = 2$ | $0.9772$ |
+| Y (near-critical) | $22$ | $9$ ($\sigma = 3$) | $(25 - 22)/3 = 1$ | $0.8413$ |
+
+Joint chance: $0.9772 \times 0.8413 = \mathbf{0.822}$, about $82\%$.
+
+![Two overlapping normal curves for path finish times: a narrow blue curve with mean 23 and variance 1, and a wide green curve with mean 22 and variance 9, with a red deadline line at 25 days; the wide shorter path has far more area past the deadline than the narrow critical path](images/ps-two-paths-normal.svg)
+
+Critical-path-only would have promised $97.7\%$. The shorter path Y, invisible in that answer, drags the true chance down to about $82\%$ — exactly the overconfidence lesson 18 warned about, now with numbers and a picture.
+
 ## The deadline for a given confidence
 <!-- bite: 1077ccd4-e36e-418e-b65b-860522887d72 -->
 
@@ -75,6 +124,23 @@ T = 20 + 1.64 × 2.357 = 23.9, so promise **24 days**.
 
 Round up, not down: rounding down drops you below the confidence you promised.
 
+## Worked example 3: promising a date at 95% confidence
+<!-- bite: 685b06e9-5216-4d5b-b154-01022f729892 -->
+
+**Formula.** $T = T_e + Z\sigma$, with $Z = 1.64$ for $95\%$ confidence, then round the result up.
+
+**Knowns:** a fresh project with $T_e = 30$ days and $\sigma = 4$ days (project variance $16$).
+
+**Want:** the date to promise at $95\%$ confidence $=$ ?
+
+| Quantity | Working | Value |
+|---|---|---|
+| $Z\sigma$ allowance | $1.64 \times 4$ | $6.56$ days |
+| Computed date | $30 + 6.56$ | $36.56$ days |
+| **Promised date** | Round *up* | $\mathbf{37}$ **days** |
+
+Meaning: the expected $30$ days is a coin toss, but day $37$ carries about $95\%$ confidence — seven whole days bought with the round-up. Promising day $36$ instead would quietly drop below the promised confidence, exactly what the rule above forbids.
+
 ## Common pitfalls
 <!-- bite: da0f4d16-d0c1-462a-bd63-5d21c3bf27f7 -->
 
@@ -82,8 +148,17 @@ Round up, not down: rounding down drops you below the confidence you promised.
 2. **Adding path probabilities.** Paths must *all* finish, so multiply.
 3. **Rounding a promised date down.** It lowers the confidence.
 4. **Forgetting the independence assumption.** Paths that share activities are not truly independent; state that you treat them as independent.
+5. **Multiplying probabilities for different deadlines.** Every path probability in the product must use the *same* target date $T$; mixing deadlines multiplies chances of different promises.
+6. **Enumerating only the paths you drew first.** A path hiding behind a shared activity (as A-D-F-I-K hides behind A-C-F-I-K in worked example 1) still gets its own probability or the product is too optimistic.
 
 Next lesson takes PERT into two more exam twists: using it on costs, and three estimates written as algebra.
+
+## Limits: multiplying is a model, not a law
+<!-- bite: e3a4225a-797e-4e56-8f03-2e1a028e0bdf -->
+
+- **Shared activities break independence.** Paths sharing a long activity succeed and fail together more than the product assumes, so the multiplied chance can be pessimistic where paths overlap heavily. State the assumption, as the method requires.
+- **Enumerating paths explodes.** A large network has far more paths than a hand calculation can list. All-paths PERT is a careful small-network correction, not a routine for big diagrams.
+- **A confidence deadline is only as good as $T_e$ and $\sigma$.** Both come from estimated three-point ranges (lesson 17); a promised date built on optimistic ranges promises confidence the estimates never earned.
 
 ## Check your understanding
 <!-- bite: d7d2cfb0-7e3d-4445-9123-9e59f17b7284 -->
@@ -131,6 +206,29 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: ce1abc82-194f-4004-973f-1842e5225abd -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="0d6d864c" answer="0.8221" sigfigs="3" -->
+   A project has two independent paths and a deadline of 26 days. Path 1: mean 20 days, variance 9. Path 2: mean 24 days, variance 4. Given Φ(2) = 0.9772 and Φ(1) = 0.8413, what is the probability both paths finish within 26 days?
+
+   <details><summary>Answer</summary>
+
+   **0.8221**. Path 1: $Z = (26 - 20)/3 = 2$, $P = 0.9772$. Path 2: $Z = (26 - 24)/2 = 1$, $P = 0.8413$. Both, treated as independent: $0.9772 \times 0.8413 \approx 0.822$.
+
+   </details>
+
+2. <!-- q: exact id="99653167" answer="57" -->
+   A project has expected time 50 weeks and standard deviation 5 weeks. Using Z = 1.28 for 90% confidence, what whole-week date should be promised?
+
+   <details><summary>Answer</summary>
+
+   **57 weeks**. $T = 50 + 1.28 \times 5 = 56.4$, rounded *up* to $57$ weeks. Rounding down to $56$ would drop below the promised confidence.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 9eba0dd0-af0a-47f0-8295-edef7f1628c1 -->
 
@@ -139,13 +237,14 @@ You can find the all-paths probability and the deadline for a stated confidence.
 ## Related
 <!-- bite: f2f5e126-4f5c-461c-b2a0-ef0fa92b6955 -->
 
+- Previous: [[planning-and-scheduling/18-pert-2|18 — PERT 2]] — the critical-path-only probability this lesson corrects.
 - [[planning-and-scheduling/index|Planning and scheduling map]]
 
 ## About this lesson
 <!-- bite: 8ea79f67-1b25-4152-acdc-a6143ed52e85 -->
 
-**Level:** Intermediate. **Covers:** the all-paths probability with the 2024/25 e-library question, and the deadline for a given confidence.
+**Level:** Intermediate. **Covers:** the all-paths probability with the 2024/25 e-library question, and the deadline for a given confidence, plus a two-path case pictured and a fresh 95% promise date.
 
 **Where it sits:** lesson 19 of 35, in part 5 (PERT). Part 3 of 4 on PERT.
 
-**Source:** the author's own SSG 513 study notes, sections 5 and 9.3. The e-library paths were recomputed in `scripts/diagrams/planning_scheduling.py`. The column labels on that paper read a, b, C; they are read here by size as optimistic, most likely and pessimistic.
+**Source:** the author's own SSG 513 study notes, sections 5 and 9.3. The e-library paths were recomputed in `scripts/diagrams/planning_scheduling.py`. The column labels on that paper read a, b, C; they are read here by size as optimistic, most likely and pessimistic. Brought to standard on 2026-12-13: an everyday picture, a terms list, the e-library question labelled as worked example 1, a pictured two-path example (its curve also sits beside the deadline formula), a fresh confidence-deadline example, pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.
