@@ -129,7 +129,7 @@ This subject builds **one production backend** from the first lesson to the last
 | Ecosystem reuse | high | lower |
 | Model | shared state | thread-per-core |
 
-[[backend/frameworks/axum/index|Axum]] is the usual default, mostly because of `tower`. Actix is mature, marginally faster, and a fine choice. Its async rules are the same → [[backend/frameworks/axum/08-production/079-async-pitfalls-in-production|Async Pitfalls]].
+[[backend/frameworks/axum/index|Axum]] is the usual default, mostly because of `tower`. Actix is mature, marginally faster, and a fine choice. Its async rules are the same → [[backend/frameworks/axum/08-production/084-async-pitfalls-in-production|Async Pitfalls]].
 
 ## Related
 - [[backend/frameworks/index|All frameworks]]
