@@ -1,0 +1,47 @@
+<svg role="img" width="1659pt" height="72pt"
+ viewBox="0.00 0.00 1659.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>A five-stage closure flowchart: inspect the work, agree the snag list, sign the handover, settle the final account, and record lessons learned</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 1641.25,-54 1641.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M218.4,-36C218.4,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 218.4,0 218.4,0 224.4,0 230.4,-6 230.4,-12 230.4,-12 230.4,-24 230.4,-24 230.4,-30 224.4,-36 218.4,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="115.2" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Inspect the work</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M567.55,-36C567.55,-36 361.15,-36 361.15,-36 355.15,-36 349.15,-30 349.15,-24 349.15,-24 349.15,-12 349.15,-12 349.15,-6 355.15,0 361.15,0 361.15,0 567.55,0 567.55,0 573.55,0 579.55,-6 579.55,-12 579.55,-12 579.55,-24 579.55,-24 579.55,-30 573.55,-36 567.55,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="464.35" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Snag list agreed</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M230.83,-18C265.05,-18 302.73,-18 337.62,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="337.32,-21.5 347.32,-18 337.32,-14.5 337.32,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="289.78" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;check against spec</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M900.95,-36C900.95,-36 694.55,-36 694.55,-36 688.55,-36 682.55,-30 682.55,-24 682.55,-24 682.55,-12 682.55,-12 682.55,-6 688.55,0 694.55,0 694.55,0 900.95,0 900.95,0 906.95,0 912.95,-6 912.95,-12 912.95,-12 912.95,-24 912.95,-24 912.95,-30 906.95,-36 900.95,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="797.75" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Handover signed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M579.86,-18C609.14,-18 640.79,-18 670.62,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="670.44,-21.5 680.44,-18 670.44,-14.5 670.44,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="631.05" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;owner + builder</text>
+</g>
+<g id="node4" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M1274.85,-36C1274.85,-36 1068.45,-36 1068.45,-36 1062.45,-36 1056.45,-30 1056.45,-24 1056.45,-24 1056.45,-12 1056.45,-12 1056.45,-6 1062.45,0 1068.45,0 1068.45,0 1274.85,0 1274.85,0 1280.85,0 1286.85,-6 1286.85,-12 1286.85,-12 1286.85,-24 1286.85,-24 1286.85,-30 1280.85,-36 1274.85,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="1171.65" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Final account settled</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M913.37,-18C955,-18 1002.25,-18 1044.8,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1044.58,-21.5 1054.58,-18 1044.58,-14.5 1044.58,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="984.7" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;documents handed over</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M1611.25,-36C1611.25,-36 1404.85,-36 1404.85,-36 1398.85,-36 1392.85,-30 1392.85,-24 1392.85,-24 1392.85,-12 1392.85,-12 1392.85,-6 1398.85,0 1404.85,0 1404.85,0 1611.25,0 1611.25,0 1617.25,0 1623.25,-6 1623.25,-12 1623.25,-12 1623.25,-24 1623.25,-24 1623.25,-30 1617.25,-36 1611.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="1508.05" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Lessons learned recorded</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1287.26,-18C1317.49,-18 1350.27,-18 1381.06,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1380.79,-21.5 1390.79,-18 1380.79,-14.5 1380.79,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1339.85" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;budget vs actual</text>
+</g>
+</g>
+</svg>

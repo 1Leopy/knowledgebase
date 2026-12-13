@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" width="620" height="330" role="img">
+<title>Earned value bars for the fence at day 6: planned value 60 thousand naira, earned value 48 thousand, actual cost 54 thousand</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="110.0" y="88.0" width="90.0" height="192.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="155.0" y="80.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">60k</text>
+<text x="155.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">PV planned</text>
+<rect x="280.0" y="126.4" width="90.0" height="153.6" fill="#059669" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="325.0" y="118.4" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">48k</text>
+<text x="325.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">EV earned</text>
+<rect x="450.0" y="107.2" width="90.0" height="172.8" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="495.0" y="99.2" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">54k</text>
+<text x="495.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">AC actual</text>
+<line x1="80.0" y1="280.0" x2="560.0" y2="280.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="310.0" y="36.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Thousands of naira at day 6 of the fence</text>
+</svg>

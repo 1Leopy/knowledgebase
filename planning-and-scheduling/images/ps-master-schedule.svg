@@ -1,0 +1,59 @@
+<svg role="img" width="861pt" height="140pt"
+ viewBox="0.00 0.00 861.00 140.00" xmlns="http://www.w3.org/2000/svg">
+<title>The master schedule at the top with six derived schedules below it: construction, material, labour, equipment, financial and invoice, each the same timetable seen by one department</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 122)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-122 842.62,-122 842.62,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M458.5,-104C458.5,-104 378.75,-104 378.75,-104 372.75,-104 366.75,-98 366.75,-92 366.75,-92 366.75,-80 366.75,-80 366.75,-74 372.75,-68 378.75,-68 378.75,-68 458.5,-68 458.5,-68 464.5,-68 470.5,-74 470.5,-80 470.5,-80 470.5,-92 470.5,-92 470.5,-98 464.5,-104 458.5,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="418.62" y="-80.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Master schedule</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M123.25,-36C123.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 123.25,0 123.25,0 129.25,0 135.25,-6 135.25,-12 135.25,-12 135.25,-24 135.25,-24 135.25,-30 129.25,-36 123.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="67.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Construction schedule</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M366.33,-76.03C311.69,-66.55 223.51,-50.92 147.62,-36 147.38,-35.95 147.14,-35.9 146.89,-35.86"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="147.66,-32.44 137.16,-33.91 146.28,-39.3 147.66,-32.44"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M258.88,-36C258.88,-36 172.38,-36 172.38,-36 166.38,-36 160.38,-30 160.38,-24 160.38,-24 160.38,-12 160.38,-12 160.38,-6 166.38,0 172.38,0 172.38,0 258.88,0 258.88,0 264.88,0 270.88,-6 270.88,-12 270.88,-12 270.88,-24 270.88,-24 270.88,-30 264.88,-36 258.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="215.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Material schedule</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M366.35,-68C340.11,-59.47 308.08,-49.06 280.31,-40.03"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="281.53,-36.75 270.93,-36.98 279.36,-43.4 281.53,-36.75"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M389.25,-36C389.25,-36 308,-36 308,-36 302,-36 296,-30 296,-24 296,-24 296,-12 296,-12 296,-6 302,0 308,0 308,0 389.25,0 389.25,0 395.25,0 401.25,-6 401.25,-12 401.25,-12 401.25,-24 401.25,-24 401.25,-30 395.25,-36 389.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="348.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Labour schedule</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M400.23,-67.66C392.66,-60.52 383.73,-52.1 375.45,-44.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="377.92,-41.81 368.24,-37.49 373.11,-46.9 377.92,-41.81"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M539,-36C539,-36 438.25,-36 438.25,-36 432.25,-36 426.25,-30 426.25,-24 426.25,-24 426.25,-12 426.25,-12 426.25,-6 432.25,0 438.25,0 438.25,0 539,0 539,0 545,0 551,-6 551,-12 551,-12 551,-24 551,-24 551,-30 545,-36 539,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="488.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Equipment schedule</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M437.02,-67.66C444.59,-60.52 453.52,-52.1 461.8,-44.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="464.14,-46.9 469.01,-37.49 459.33,-41.81 464.14,-46.9"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M681.25,-36C681.25,-36 588,-36 588,-36 582,-36 576,-30 576,-24 576,-24 576,-12 576,-12 576,-6 582,0 588,0 588,0 681.25,0 681.25,0 687.25,0 693.25,-6 693.25,-12 693.25,-12 693.25,-24 693.25,-24 693.25,-30 687.25,-36 681.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="634.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Financial schedule</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M470.91,-69.02C499.62,-60.25 535.55,-49.27 566.43,-39.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="567.14,-43.28 575.68,-37.01 565.09,-36.59 567.14,-43.28"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M812.62,-36C812.62,-36 730.62,-36 730.62,-36 724.62,-36 718.62,-30 718.62,-24 718.62,-24 718.62,-12 718.62,-12 718.62,-6 724.62,0 730.62,0 730.62,0 812.62,0 812.62,0 818.62,0 824.62,-6 824.62,-12 824.62,-12 824.62,-24 824.62,-24 824.62,-30 818.62,-36 812.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="771.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Invoice schedule</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M470.98,-77.4C528.7,-68.7 624.19,-53.41 705.62,-36 706.13,-35.89 706.64,-35.78 707.15,-35.67"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="707.59,-39.16 716.57,-33.53 706.04,-32.33 707.59,-39.16"/>
+</g>
+</g>
+</svg>

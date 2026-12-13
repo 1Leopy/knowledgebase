@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" role="img">
+<title>Four team stages with a fence crew example: forming with named roles, storming over a second gate, norming agreed ways of working, and performing on the smoothed plan</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="16.0" y="70.0" width="154.0" height="120.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="93.0" y="112.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1 Form</text>
+<text x="93.0" y="142.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">crew named, roles</text>
+<text x="93.0" y="162.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">given</text>
+<line x1="170.0" y1="130.0" x2="182.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="176.0" y1="125.0" x2="182.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="176.0" y1="135.0" x2="182.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<rect x="182.0" y="70.0" width="154.0" height="120.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="259.0" y="112.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2 Storm</text>
+<text x="259.0" y="142.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">second gate disputed</text>
+<text x="259.0" y="162.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif"></text>
+<line x1="336.0" y1="130.0" x2="348.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="342.0" y1="125.0" x2="348.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="342.0" y1="135.0" x2="348.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<rect x="348.0" y="70.0" width="154.0" height="120.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="425.0" y="112.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3 Norm</text>
+<text x="425.0" y="142.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">start time and</text>
+<text x="425.0" y="162.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">order agreed</text>
+<line x1="502.0" y1="130.0" x2="514.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="508.0" y1="125.0" x2="514.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="508.0" y1="135.0" x2="514.0" y2="130.0" stroke="#1f2933" stroke-width="2.2"/>
+<rect x="514.0" y="70.0" width="154.0" height="120.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="591.0" y="112.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4 Perform</text>
+<text x="591.0" y="142.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">crew runs smoothed</text>
+<text x="591.0" y="162.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">plan</text>
+<text x="340.0" y="230.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A team is built in stages, and kept working stage by stage.</text>
+<text x="340.0" y="258.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Skipping storming does not remove it; it returns later, dearer.</text>
+</svg>
