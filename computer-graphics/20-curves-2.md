@@ -119,6 +119,34 @@ Here's where the 1, 2, 1 comes from. **Pascal's triangle** is the triangle of nu
 
 $$B(t) = (1 - t)^3P_0 + 3(1 - t)^2t\,P_1 + 3(1 - t)t^2\,P_2 + t^3P_3$$
 
+## Worked example 1: Pascal's triangle by hand, and one coefficient
+<!-- bite: 70e019c7-ef05-4e00-8bb1-697b0ada5f73 -->
+
+**Formula.** Each row starts and ends with $1$, and every inside number is the sum of the two numbers above it. The $i$-th number in row $n$ is also the binomial coefficient $\binom{n}{i} = \frac{n!}{i!\,(n-i)!}$.
+
+**Knowns:** row $0$ is $1$.
+
+**Unknowns:** rows $1$ to $4 = ?$, and $\binom{4}{2} = ?$
+
+**Put in the values**, building one row at a time:
+
+| Row $n$ | Numbers |
+|---|---|
+| 0 | $1$ |
+| 1 | $1,\ 1$ |
+| 2 | $1,\ 1+1=2,\ 1$ |
+| 3 | $1,\ 1+2=3,\ 2+1=3,\ 1$ |
+| 4 | $1,\ 1+3=4,\ 3+3=6,\ 3+1=4,\ 1$ |
+
+So row $4$ is $1, 4, 6, 4, 1$. Check the middle by factorials: $\binom{4}{2} = \frac{4!}{2!\,2!} = \frac{24}{2 \times 2} = \mathbf{6}$. The addition rule and the factorial rule agree.
+
+## Seeing worked example 1
+<!-- bite: 9ed7c479-3deb-44c7-ab1e-3bb417f852f4 -->
+
+![Pascal's triangle built by hand, rows 0 to 4: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1. Each inside number is written with the two numbers above it that add to make it, like 3+3 under the 6 in row 4](images/curves-20-pascal-hand.svg)
+
+Row $n$ is the coefficient row for degree $n$: row $2$ for the quadratic above, row $3$ for the cubic, row $4$ for the five-point curve in worked example 5.
+
 ## 3. Where the Bézier weights come from
 <!-- bite: 6f57fe3a-3bda-44f7-9901-78380fcbe91b -->
 
@@ -186,6 +214,108 @@ Check with the formula: weights $\tfrac18(1, 3, 3, 1)$ give $x = \frac{0 + 3 + 1
 ![A cubic built in layers at t = 0.5 from P0 (0, 0), P1 (1, 4), P2 (5, 4), P3 (6, 0). Layer 1 in orange: Q (0.5, 2), R (3, 4), S (5.5, 2). Layer 2 in green: T (1.75, 3), U (4.25, 3). Layer 3: the red curve point (3, 3).](images/curve-cubic-layers.svg)
 
 This layered method has a name, **de Casteljau's algorithm**, and it's how computers actually work out Bézier points. Part 4 does it properly.
+
+## Worked example 2: the quadratic formula at $t = 0.2$
+<!-- bite: e6ebb437-f97f-45de-a18d-8c9a8ed3fd2a -->
+
+**Formula.** $C(t) = (1-t)^2P_0 + 2(1-t)t\,P_1 + t^2P_2$: first the three weights, then the weighted sum.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (2, 5)$, $P_2 = (10, 0)$, and $t = 0.2$, so $1 - t = 0.8$.
+
+**Unknowns:** the three weights $=?$ (check they add to $1$), and $C(0.2) = ?$
+
+**Put in the values.** Weights first:
+
+$$(1-t)^2 = 0.8^2 = 0.64, \qquad 2(1-t)t = 2 \times 0.8 \times 0.2 = 0.32, \qquad t^2 = 0.04$$
+
+Sum check: $0.64 + 0.32 + 0.04 = 1$. ✓ Then the point:
+
+$$C(0.2) = 0.64(0, 0) + 0.32(2, 5) + 0.04(10, 0) = \mathbf{(1.04,\ 1.6)}$$
+
+($x$: $0.64 + 0.4 = 1.04$. $y$: $1.6 + 0 = 1.6$.)
+
+## Seeing worked example 2
+<!-- bite: 1e8da666-b088-4a95-a362-28c8f1d77be3 -->
+
+![The quadratic formula at t = 0.2 for P0 (0, 0), P1 (2, 5), P2 (10, 0). The weights are 0.64, 0.32, 0.04, adding to 1, and the point C (1.04, 1.6) is on the curve near the start, with its layer points Q and R drawn](images/curves-20-quad-t02.svg)
+
+At $t = 0.2$ the $P_0$ weight is still the biggest, which is why $C$ is only a short way along the arch — the weights picture from earlier, with numbers at one $t$.
+
+## Worked example 3: a cubic through the formula at $t = \frac{1}{4}$
+<!-- bite: 63b5216c-0d8c-4022-b131-ddeb499a2705 -->
+
+**Formula.** $B(t) = (1-t)^3P_0 + 3(1-t)^2t\,P_1 + 3(1-t)t^2\,P_2 + t^3P_3$: row $3$ of Pascal's triangle ($1, 3, 3, 1$) times the powers of $(1-t)$ and $t$.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (0, 8)$, $P_2 = (8, 8)$, $P_3 = (8, 0)$, and $t = \frac{1}{4}$, so $1 - t = \frac{3}{4}$.
+
+**Unknowns:** the four weights $=?$, and $B\!\left(\frac{1}{4}\right) = ?$
+
+**Put in the values.** Weights first, as fractions over $64$:
+
+| Weight | Working | Value |
+|---|---|---|
+| $(1-t)^3$ on $P_0$ | $\left(\frac{3}{4}\right)^3$ | $\frac{27}{64}$ |
+| $3(1-t)^2t$ on $P_1$ | $3 \times \frac{9}{16} \times \frac{1}{4}$ | $\frac{27}{64}$ |
+| $3(1-t)t^2$ on $P_2$ | $3 \times \frac{3}{4} \times \frac{1}{16}$ | $\frac{9}{64}$ |
+| $t^3$ on $P_3$ | $\left(\frac{1}{4}\right)^3$ | $\frac{1}{64}$ |
+
+Sum check: $\frac{27 + 27 + 9 + 1}{64} = 1$. ✓ Then the point:
+
+$$B\!\left(\tfrac{1}{4}\right) = \frac{27(0,0) + 27(0,8) + 9(8,8) + 1(8,0)}{64} = \frac{(80,\ 288)}{64} = \mathbf{\left(\tfrac{5}{4},\ \tfrac{9}{2}\right)}$$
+
+## Seeing worked example 3
+<!-- bite: 209c0c78-706d-4e13-a249-6097791ec65c -->
+
+![A cubic evaluated by the formula at t = 1/4 for P0 (0, 0), P1 (0, 8), P2 (8, 8), P3 (8, 0). The weights are 27/64, 27/64, 9/64, 1/64, adding to 1, and the point (1.25, 4.5) is on the curve with its layer points drawn](images/curves-20-cubic-t025.svg)
+
+No layers were built by hand here: row $3$ plus the powers gave the point in one line. The layer points are drawn only so you can see they agree.
+
+## Worked example 4: cubic weights at $t = 0.3$ must add to 1
+<!-- bite: bd2770b5-51dc-4610-a4b5-31fe5992b30e -->
+
+**Formula.** $B_i^3(t) = \binom{3}{i}t^i(1-t)^{3-i}$ for $i = 0, 1, 2, 3$.
+
+**Knowns:** $t = 0.3$, so $1 - t = 0.7$, and row $3$ is $1, 3, 3, 1$.
+
+**Unknowns:** $B_0^3(0.3) = ?$, $B_1^3(0.3) = ?$, $B_2^3(0.3) = ?$, $B_3^3(0.3) = ?$, and their sum $=?$
+
+**Put in the values**, one weight at a time:
+
+| $i$ | $\binom{3}{i}t^i(1-t)^{3-i}$ | Weight |
+|---|---|---|
+| 0 | $1 \times 0.7^3$ | $0.343$ |
+| 1 | $3 \times 0.3 \times 0.7^2$ | $0.441$ |
+| 2 | $3 \times 0.3^2 \times 0.7$ | $0.189$ |
+| 3 | $1 \times 0.3^3$ | $0.027$ |
+
+Sum: $0.343 + 0.441 + 0.189 + 0.027 = \mathbf{1.000}$. These are the weights $[(1-t) + t]^3 = 1$ expanded at $t = 0.3$ — the same check as the quadratic's, one degree up.
+
+## Seeing worked example 4
+<!-- bite: 124f8f52-ba8f-4dd8-93ee-e5cc4bde31da -->
+
+![Bar chart of the four cubic Bernstein weights at t = 0.3: 0.343, 0.441, 0.189 and 0.027. They add to 1.000, and B13 is largest because t = 0.3 is close to its peak at t = 1/3](images/curves-20-weights-t03.svg)
+
+## Worked example 5: a quartic, from row 4
+<!-- bite: bf712af7-c994-4792-bed3-60339ef6f66a -->
+
+**Formula.** $B(t) = \sum_{i=0}^{4} \binom{4}{i}(1-t)^{4-i}t^i P_i$, with row $4$ coefficients $1, 4, 6, 4, 1$ from worked example 1.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (1, 4)$, $P_2 = (4, 6)$, $P_3 = (7, 4)$, $P_4 = (8, 0)$ — five control points, degree $4$ — and $t = \frac{1}{2}$.
+
+**Unknowns:** the five weights $=?$, and $B\!\left(\frac{1}{2}\right) = ?$
+
+**Put in the values.** At $t = \frac{1}{2}$ every power is $\left(\frac{1}{2}\right)^4 = \frac{1}{16}$, so each weight is its Pascal number over $16$:
+
+$$\text{weights} = \frac{1}{16}(1, 4, 6, 4, 1), \qquad \text{sum} = \frac{16}{16} = 1\ \checkmark$$
+
+$$B\!\left(\tfrac{1}{2}\right) = \frac{1(0,0) + 4(1,4) + 6(4,6) + 4(7,4) + 1(8,0)}{16} = \frac{(64,\ 68)}{16} = \mathbf{\left(4,\ \tfrac{17}{4}\right)}$$
+
+## Seeing worked example 5
+<!-- bite: 98269ea8-c268-4395-9d6b-780125e67c34 -->
+
+![A quartic Bezier with five control points P0 (0, 0), P1 (1, 4), P2 (4, 6), P3 (7, 4), P4 (8, 0) evaluated at t = 1/2. Row 4 weights 1/16, 4/16, 6/16, 4/16, 1/16 give the point (4, 4.25) on the curve](images/curves-20-quartic-t05.svg)
+
+Nothing new was needed: one more Pascal row, one more power in every term. That is also the warning — a degree-19 curve from $20$ points would need row $19$, which is where [[computer-graphics/23-curves-5|Curves 5]] takes over.
 
 ## The pattern
 <!-- bite: d01c44d0-4a42-41b8-845f-e8c6be23025b -->
@@ -269,6 +399,19 @@ Because a few points give you a smooth, easy-to-control curve, Béziers are ever
 2. **Reversed binomial index.** The standard form puts the highest power of $(1 - t)$ on the first point.
 3. **Thinking a cubic blends 3 lines in one step.** It blends in three layers.
 4. **Using $t$ outside 0 to 1** and expecting to stay on the curve.
+
+## Common pitfalls: weights at a general $t$
+<!-- bite: e77a1910-76e5-4be8-8d41-8f3f39799fd4 -->
+
+5. **Swapping the $(1-t)$ and $t$ powers.** At $t = 0.3$, $B_1^3 = 3t(1-t)^2 = 0.441$ but $B_2^3 = 3t^2(1-t) = 0.189$ (worked example 4). Swap the powers and you exchange the two weights, mirroring the point to the wrong end of the curve.
+6. **Using the Pascal numbers alone as the weights.** Row $4$ numbers ($1, 4, 6, 4, 1$) sum to $16$, not $1$. The weights are those numbers **times** $(1-t)^{4-i}t^i$ — at $t = \frac{1}{2}$ that means dividing by $16$ (worked example 5).
+
+## Limits: one formula, growing degree
+<!-- bite: 4eef7c4d-f20e-44b8-a3bc-c43d5d681c85 -->
+
+- **The degree is the point count minus one, with no escape.** Five points already need row $4$; twenty points need a degree-$19$ polynomial, whose weights are tiny near the ends and huge in the middle, and which is expensive and hard to control. [[computer-graphics/23-curves-5|Curves 5]] replaces one big Bézier with pieces.
+- **Control is global.** Every weight $B_i^n(t)$ is positive at every interior $t$, so moving any one control point moves the whole curve, however slightly. The weights picture above is exactly that statement.
+- **Outside $[0, 1]$ the weights stop being a blend.** Some go negative, the sum-to-$1$ still holds but the point leaves the convex hull — the extrapolation already drawn earlier in this lesson.
 
 ## Check your understanding
 <!-- bite: c8f733b7-ed08-460f-9530-60d28c7f6ebd -->
@@ -407,3 +550,5 @@ You can derive the quadratic formula from the three line steps, explain the 2, r
 **Level:** Beginner → Intermediate. **Covers:** deriving the quadratic Bézier from the line steps; why the 2; checking the formula; weights that add to 1; Pascal's triangle and the cubic formula; the binomial expansion behind the weights; the general Bernstein form; a cubic built in layers; the degree pattern; "a function of straight lines"; $t$ outside 0 to 1 and partial ranges; the history of the name; and where Béziers are used.
 
 Part 2 of 5 on curves, in Part 1 of the course. Built from the author's study conversation (the derivation, the Pascal's triangle question, his "function of 2 straight lines" definition and the history of the name are from it), plus the weights and Bernstein sections of the earlier single curves note.
+
+Brought to standard on 2026-12-12: five formula-first worked examples, each pictured (Pascal's triangle built by hand to row $4$ with $\binom{4}{2}$ checked by factorials; the quadratic formula at $t = 0.2$; a cubic at $t = \frac{1}{4}$; cubic Bernstein weights at $t = 0.3$ checked to sum to $1$; a quartic from row $4$ at $t = \frac{1}{2}$), with pictures asserted in `scripts/diagrams/cg_more_examples.py` (`curves_lesson_20()`); quiz already at 10 questions, left untouched; pitfalls from 4 to 6; and a limits bite. The lesson is over the usual length rule and was left whole for the author's call on splitting.

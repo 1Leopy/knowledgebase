@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480" role="img">
+<title>Quadratic Bezier P0 (1, 1), P1 (5, 9), P2 (9, 1) at the two ends. At t = 0, Q = P0 (1, 1), R = P1, and C = P0. At t = 1, Q = P1, R = P2 (9, 1), and C = P2: the curve passes through its first and last control points</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="55.0" y1="424.0" x2="55.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="55.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="93.0" y1="424.0" x2="93.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="93.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="131.0" y1="424.0" x2="131.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="131.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="169.0" y1="424.0" x2="169.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="169.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="207.0" y1="424.0" x2="207.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="207.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="245.0" y1="424.0" x2="245.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="245.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="283.0" y1="424.0" x2="283.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="283.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="321.0" y1="424.0" x2="321.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="321.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="359.0" y1="424.0" x2="359.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="359.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="397.0" y1="424.0" x2="397.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="397.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="435.0" y1="424.0" x2="435.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="435.0" y="439.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="55.0" y1="424.0" x2="435.0" y2="424.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="428.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="55.0" y1="386.0" x2="435.0" y2="386.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="390.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="55.0" y1="348.0" x2="435.0" y2="348.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="352.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="55.0" y1="310.0" x2="435.0" y2="310.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="314.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="55.0" y1="272.0" x2="435.0" y2="272.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="276.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="55.0" y1="234.0" x2="435.0" y2="234.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="238.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="55.0" y1="196.0" x2="435.0" y2="196.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="200.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="55.0" y1="158.0" x2="435.0" y2="158.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="162.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="55.0" y1="120.0" x2="435.0" y2="120.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="124.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="55.0" y1="82.0" x2="435.0" y2="82.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="86.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="55.0" y1="44.0" x2="435.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="48.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<path d="M 93.0 386.0 L 245.0 82.0 L 397.0 386.0" stroke="#9aa5b1" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M 93.0 386.0 L 99.3 373.6 L 105.7 361.7 L 112.0 350.4 L 118.3 339.6 L 124.7 329.3 L 131.0 319.5 L 137.3 310.3 L 143.7 301.6 L 150.0 293.4 L 156.3 285.7 L 162.7 278.6 L 169.0 272.0 L 175.3 265.9 L 181.7 260.4 L 188.0 255.4 L 194.3 250.9 L 200.7 246.9 L 207.0 243.5 L 213.3 240.6 L 219.7 238.2 L 226.0 236.4 L 232.3 235.1 L 238.7 234.3 L 245.0 234.0 L 251.3 234.3 L 257.7 235.1 L 264.0 236.4 L 270.3 238.2 L 276.7 240.6 L 283.0 243.5 L 289.3 246.9 L 295.7 250.9 L 302.0 255.4 L 308.3 260.4 L 314.7 265.9 L 321.0 272.0 L 327.3 278.6 L 333.7 285.7 L 340.0 293.4 L 346.3 301.6 L 352.7 310.3 L 359.0 319.5 L 365.3 329.3 L 371.7 339.6 L 378.0 350.4 L 384.3 361.7 L 390.7 373.6 L 397.0 386.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<line x1="93.0" y1="386.0" x2="245.0" y2="82.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="245.0" y1="82.0" x2="397.0" y2="386.0" stroke="#059669" stroke-width="2.5"/>
+<circle cx="93.0" cy="386.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="245.0" cy="82.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="397.0" cy="386.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="93.0" cy="386.0" r="7" fill="#f59e0b" stroke="none"/>
+<circle cx="397.0" cy="386.0" r="7" fill="#059669" stroke="none"/>
+<text x="255.0" y="74.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P1 (5, 9): pulled toward, not touched</text>
+<text x="103.0" y="406.0" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">t = 0: C = P0 (1, 1)</text>
+<text x="387.0" y="406.0" font-size="12" fill="#059669" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">t = 1: C = P2 (9, 1)</text>
+<text x="280.0" y="24.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">The ends: t = 0 gives P0, t = 1 gives P2, and P1 is never touched</text>
+<text x="280.0" y="462.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Orange segment: Q to R at t = 0. Green segment: Q to R at t = 1.</text>
+</svg>

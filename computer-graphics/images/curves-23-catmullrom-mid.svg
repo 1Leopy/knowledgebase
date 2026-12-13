@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" role="img">
+<title>Catmull-Rom segment from P1 (2, 4) to P2 (6, 4) with neighbours P0 (0, 0) and P3 (8, 0). At t = 1/2 the point is (4, 4.5): weights -1/16, 9/16, 9/16, -1/16 on P0 to P3</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="60.0" y1="380.0" x2="60.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="60.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="108.0" y1="380.0" x2="108.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="108.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="156.0" y1="380.0" x2="156.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="156.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="204.0" y1="380.0" x2="204.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="204.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="252.0" y1="380.0" x2="252.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="252.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="300.0" y1="380.0" x2="300.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="300.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="348.0" y1="380.0" x2="348.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="348.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="396.0" y1="380.0" x2="396.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="396.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="444.0" y1="380.0" x2="444.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="444.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="492.0" y1="380.0" x2="492.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="492.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="540.0" y1="380.0" x2="540.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="540.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="60.0" y1="380.0" x2="540.0" y2="380.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="384.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="60.0" y1="332.0" x2="540.0" y2="332.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="336.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="60.0" y1="284.0" x2="540.0" y2="284.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="288.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="60.0" y1="236.0" x2="540.0" y2="236.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="240.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="60.0" y1="188.0" x2="540.0" y2="188.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="192.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="60.0" y1="140.0" x2="540.0" y2="140.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="144.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="60.0" y1="92.0" x2="540.0" y2="92.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="96.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="60.0" y1="44.0" x2="540.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="48.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="108.0" y1="332.0" x2="396.0" y2="140.0" stroke="#9aa5b1" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="204.0" y1="140.0" x2="492.0" y2="332.0" stroke="#9aa5b1" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M 204.0 140.0 L 207.7 137.7 L 211.5 135.4 L 215.6 133.3 L 219.7 131.4 L 224.1 129.5 L 228.5 127.8 L 233.1 126.1 L 237.8 124.6 L 242.6 123.3 L 247.5 122.0 L 252.5 120.9 L 257.6 119.8 L 262.7 118.9 L 267.9 118.2 L 273.2 117.5 L 278.5 117.0 L 283.8 116.5 L 289.2 116.2 L 294.6 116.1 L 300.0 116.0 L 305.4 116.1 L 310.8 116.2 L 316.2 116.5 L 321.5 117.0 L 326.8 117.5 L 332.1 118.2 L 337.3 118.9 L 342.4 119.8 L 347.5 120.9 L 352.5 122.0 L 357.4 123.3 L 362.2 124.6 L 366.9 126.1 L 371.5 127.8 L 375.9 129.5 L 380.3 131.4 L 384.4 133.3 L 388.5 135.4 L 392.3 137.7 L 396.0 140.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<circle cx="108.0" cy="332.0" r="6" fill="#3b82f6" stroke="none"/>
+<text x="116.0" y="352.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P0 (0, 0)</text>
+<circle cx="204.0" cy="140.0" r="6" fill="#3b82f6" stroke="none"/>
+<text x="132.0" y="160.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P1 (2, 4)</text>
+<circle cx="396.0" cy="140.0" r="6" fill="#3b82f6" stroke="none"/>
+<text x="406.0" y="128.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P2 (6, 4)</text>
+<circle cx="492.0" cy="332.0" r="6" fill="#3b82f6" stroke="none"/>
+<text x="500.0" y="352.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P3 (8, 0)</text>
+<circle cx="300.0" cy="116.0" r="7" fill="#f59e0b" stroke="none"/>
+<text x="310.0" y="102.0" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">midpoint (4, 4.5)</text>
+<text x="320.0" y="24.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Catmull-Rom passes through P1 and P2; the neighbours set the tangents</text>
+<text x="320.0" y="430.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Dashed: the tangent directions at P1 (toward P2 from P0) and at P2 (toward P3 from P1).</text>
+</svg>

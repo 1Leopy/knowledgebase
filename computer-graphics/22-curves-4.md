@@ -69,6 +69,79 @@ Check with the formula: $\frac{(1,2) + 3(3,8) + 3(8,9) + (7,3)}{8} = \frac{(41, 
 Here is the same curve. Halfway along each dashed side of the control polygon gives the orange points. Halfway along the orange lines gives the green points. Halfway along the green line is B(½), and it sits right on the red curve.
 
 ![Cubic Bezier curve in red with its dashed control polygon P0 to P3, the orange and green de Casteljau midpoint levels, and the point B one half where they meet the curve.](images/bezier-de-casteljau.svg)
+## Worked example 1: splitting a cubic at $t = \frac{1}{4}$
+<!-- bite: 05813ffe-1f48-4688-8398-c264cfd3e799 -->
+
+**Formula.** The de Casteljau levels at $t = \frac{1}{4}$: $P_i^{\,r} = \frac{3}{4}P_i^{\,r-1} + \frac{1}{4}P_{i+1}^{\,r-1}$, level by level. First half: first point of each level. Second half: last point of each level, bottom up.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (0, 4)$, $P_2 = (8, 4)$, $P_3 = (8, 0)$, and $t = \frac{1}{4}$.
+
+**Unknowns:** levels $1$–$3 = ?$, $B\!\left(\frac{1}{4}\right) = ?$, and both halves' control points $=?$
+
+**Put in the values**, one level at a time (exact fractions kept):
+
+| Level | Points |
+|---|---|
+| 0 | $(0, 0),\ (0, 4),\ (8, 4),\ (8, 0)$ |
+| 1 | $\frac{3}{4}(0,0) + \frac{1}{4}(0,4) = \mathbf{(0, 1)}$, $\mathbf{(2, 4)}$, $\mathbf{(8, 3)}$ |
+| 2 | $\mathbf{\left(\frac{1}{2}, \frac{7}{4}\right)}$, $\mathbf{\left(\frac{7}{2}, \frac{15}{4}\right)}$ |
+| 3 | $\mathbf{\left(\frac{5}{4}, \frac{9}{4}\right)}$ |
+
+First half (first point of each level): $(0, 0),\ (0, 1),\ \left(\frac{1}{2}, \frac{7}{4}\right),\ \left(\frac{5}{4}, \frac{9}{4}\right)$. Second half (last point of each level, bottom up): $\left(\frac{5}{4}, \frac{9}{4}\right),\ \left(\frac{7}{2}, \frac{15}{4}\right),\ (8, 3),\ (8, 0)$. Point counts per level: $4, 3, 2, 1$ — $10$ points in the whole triangle.
+
+## Seeing worked example 1
+<!-- bite: 20218de4-c38d-4794-a4d3-d2975a5e2d66 -->
+
+![Splitting the cubic P0 (0, 0), P1 (0, 4), P2 (8, 4), P3 (8, 0) at t = 1/4 with de Casteljau. Level points (0, 1), (2, 4), (8, 3), then (1/2, 7/4), (7/2, 15/4), then B(1/4) (5/4, 9/4). The blue left edge is the first piece and the red right edge, read bottom up, is the second](images/curves-22-split-quarter.svg)
+
+The $\frac{1}{4}$ weights are why the fractions appear: $\frac{3}{4}$ of an even coordinate stays tidy, but $\frac{1}{4}$ of $7$ does not — keep them exact until the end.
+
+## Worked example 2: splitting a quadratic at $t = \frac{1}{3}$
+<!-- bite: 63a0d325-27bc-44d9-a38a-de909adfa650 -->
+
+**Formula.** The same levels, but only two rounds for a quadratic: level $1$ has $2$ points, level $2$ the curve point. First piece: first point of each level. Second piece: last point of each level, bottom up.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (3, 6)$, $P_2 = (6, 0)$, and $t = \frac{1}{3}$.
+
+**Unknowns:** level $1 = ?$, $B\!\left(\frac{1}{3}\right) = ?$, and both pieces $=?$
+
+**Put in the values:**
+
+$$\text{Level 1: } \tfrac{2}{3}(0,0) + \tfrac{1}{3}(3,6) = \mathbf{(1, 2)}, \qquad \tfrac{2}{3}(3,6) + \tfrac{1}{3}(6,0) = \mathbf{(4, 4)}$$
+
+$$B\!\left(\tfrac{1}{3}\right) = \tfrac{2}{3}(1,2) + \tfrac{1}{3}(4,4) = \mathbf{\left(2,\ \tfrac{8}{3}\right)}$$
+
+First piece: $(0, 0),\ (1, 2),\ \left(2, \frac{8}{3}\right)$. Second piece: $\left(2, \frac{8}{3}\right),\ (4, 4),\ (6, 0)$. Point counts: $3, 2, 1$ — $6$ in all. Note $B(1/3)$ as fractions, not $2.67$: the pieces' control points are exact only while the thirds are.
+
+## Seeing worked example 2
+<!-- bite: 1760ac80-d476-4f49-9916-302973842cc4 -->
+
+![Splitting the quadratic P0 (0, 0), P1 (3, 6), P2 (6, 0) at t = 1/3. Level 1 points (1, 2) and (4, 4), B(1/3) (2, 8/3). The blue first piece is (0, 0), (1, 2), (2, 8/3) and the second piece is (2, 8/3), (4, 4), (6, 0)](images/curves-22-split-third-quad.svg)
+
+## Worked example 3: recursive halves, and counting the pieces
+<!-- bite: 83222be9-cd63-4848-abab-78741a619e8d -->
+
+**Formula.** Split at $t = \frac{1}{2}$ (worked (b) above), then split each half at its own $\frac{1}{2}$. Each level of splitting doubles the piece count: $1 \to 2 \to 4$ pieces, with shared endpoints joining them — pieces $+1$ endpoints in all, not $4$ per piece.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (1, 6)$, $P_2 = (7, 6)$, $P_3 = (8, 0)$.
+
+**Unknowns:** $B\!\left(\frac{1}{4}\right)$, $B\!\left(\frac{1}{2}\right)$, $B\!\left(\frac{3}{4}\right) = ?$ (the joins after two levels), and the endpoint count $=?$
+
+**Put in the values.** Weights at $t = \frac{1}{4}$ are $\frac{1}{64}(27, 27, 9, 1)$; at $t = \frac{3}{4}$ they reverse to $\frac{1}{64}(1, 9, 27, 27)$:
+
+$$B\!\left(\tfrac{1}{4}\right) = \frac{27(0,0) + 27(1,6) + 9(7,6) + (8,0)}{64} = \mathbf{\left(\tfrac{49}{32}, \tfrac{27}{8}\right)} \qquad B\!\left(\tfrac{1}{2}\right) = \frac{(0,0) + 3(1,6) + 3(7,6) + (8,0)}{8} = \mathbf{\left(4, \tfrac{9}{2}\right)}$$
+
+$$B\!\left(\tfrac{3}{4}\right) = \mathbf{\left(\tfrac{207}{32}, \tfrac{27}{8}\right)}$$
+
+Two levels of halving: **4 pieces joined by 5 endpoints** ($P_0$, the three $B$ points above, $P_3$). The de Casteljau triangle for one split held $4 + 3 + 2 + 1 = 10$ points; the drawing after two levels needs only the $5$ joins — the rest were scaffolding.
+
+## Seeing worked example 3
+<!-- bite: 8886a959-cd0a-42b7-a7a8-b782d940f3ef -->
+
+![Recursive halving of the cubic P0 (0, 0), P1 (1, 6), P2 (7, 6), P3 (8, 0) for drawing. After two levels there are 4 pieces joined by 5 endpoints: B(1/4) (49/32, 27/8), B(1/2) (4, 9/2), B(3/4) (207/32, 27/8), drawn orange against the curve](images/curves-22-recursive-halves.svg)
+
+That count — pieces doubling, endpoints one more — is the flattening loop below, before its distance test even enters.
+
 ## Bézier runnable check
 <!-- bite: 1e8f5b05-355e-421d-8986-f167bfe2dc70 -->
 
@@ -92,9 +165,29 @@ first_half = [level[0] for level in levels]
 second_half = [level[-1] for level in reversed(levels)]
 print("first half:", first_half)
 print("second half:", second_half)
+q = de_casteljau([(0, 0), (0, 4), (8, 4), (8, 0)], 0.25)
+print("t = 1/4 levels:", q)
+print("first half:", [level[0] for level in q])
+print("second half:", [level[-1] for level in reversed(q)])
+print("point counts:", [len(level) for level in q])
 ```
 
-**Expected:** the four levels in the table above, then `first half: [(1, 2), (2.0, 5.0), (3.75, 6.75), (5.125, 7.0)]` and `second half: [(5.125, 7.0), (6.5, 7.25), (7.5, 6.0), (7, 3)]`.
+Save it as `bezier.py` and run `python3 bezier.py`. It prints exactly:
+
+```text
+[(1, 2), (3, 8), (8, 9), (7, 3)]
+[(2.0, 5.0), (5.5, 8.5), (7.5, 6.0)]
+[(3.75, 6.75), (6.5, 7.25)]
+[(5.125, 7.0)]
+first half: [(1, 2), (2.0, 5.0), (3.75, 6.75), (5.125, 7.0)]
+second half: [(5.125, 7.0), (6.5, 7.25), (7.5, 6.0), (7, 3)]
+t = 1/4 levels: [[(0, 0), (0, 4), (8, 4), (8, 0)], [(0.0, 1.0), (2.0, 4.0), (8.0, 3.0)], [(0.5, 1.75), (3.5, 3.75)], [(1.25, 2.25)]]
+first half: [(0, 0), (0.0, 1.0), (0.5, 1.75), (1.25, 2.25)]
+second half: [(1.25, 2.25), (3.5, 3.75), (8.0, 3.0), (8, 0)]
+point counts: [4, 3, 2, 1]
+```
+
+The first block is worked (b) above, the second is worked example 1 — including its $4, 3, 2, 1$ point counts. (The $t = \frac{1}{3}$ split of worked example 2 is hand work only here: thirds are not exact in binary floating point, so the code would print long decimals for the exact fractions.)
 ## 8. Drawing a curve with straight lines
 <!-- bite: 7e20f6fc-4e7e-4193-ae80-dbb3274fcf8a -->
 
@@ -182,6 +275,20 @@ The picture for flattening is a curve split in half at $t = \tfrac12$, which is 
 1. **Reading the second half from the wrong edge** of the de Casteljau triangle. The first half is the first point of each level; the second half is the last point of each level, from the bottom up.
 2. **Not clamping $t$** in the point-to-segment distance, so you measure to the endless line.
 3. **Mixing $P_0$–$P_3$ with $P_1$–$P_4$ labels** mid-question. The flattening routine uses $P_1, P_2, P_3$ for a quadratic; say which labels you're using.
+
+## Common pitfalls: splits, counts, and flatness
+<!-- bite: 14d5648c-d3b7-48f1-91f3-46ed820a4554 -->
+
+4. **Using the $t = \frac{1}{2}$ half-formulas at a different $t$.** $Q_2 = \frac{P_0 + 2P_1 + P_2}{4}$ is only the second level at $s = \frac{1}{2}$. At $s = \frac{1}{4}$ the level-2 point is $\frac{3}{4}$–$\frac{1}{4}$ blends all the way down (worked example 1: $\left(\frac{1}{2}, \frac{7}{4}\right)$, not a midpoint formula result).
+5. **Counting shared endpoints twice.** After two levels of halving there are $4$ pieces and $5$ endpoints, because neighbours share a join (worked example 3). Counting $4$ points per piece minus the scaffolding gives the wrong total to draw by hand.
+6. **Reusing the whole curve's flatness after a split.** Each half's flatness is $\delta/4$, not $\delta$ — testing every piece against the original $\delta$ never stops splitting where it should, and testing against $\sigma$ with the old $\delta$ over-splits.
+
+## Limits: splitting to draw
+<!-- bite: a4369bfe-00d7-4f23-943f-de95f3643dd6 -->
+
+- **The triangle is scaffolding.** A cubic split costs $4 + 3 + 2 + 1 = 10$ blended points to read off two halves, and recursive drawing pays that at every node. It is stable and simple, not free.
+- **The flattening routine above is for a quadratic.** It tests $M = \frac{P_1 + 2P_2 + P_3}{4}$ against the chord $P_1P_3$. A cubic piece needs a flatness test of its own before the same split-and-draw loop applies to it.
+- **Tight tolerances still mean many segments.** Flatness quarters per level, so $\sigma$ a thousand times smaller than $\delta$ still costs about five levels — $32$ segments for that piece. The drawing is short straight lines, never the curve itself.
 
 ## Check your understanding
 <!-- bite: d91ab5bf-27a1-43ed-a1df-1cbf954c0c7c -->
@@ -278,6 +385,24 @@ Work each one out on paper first, then type your answer.
 
    </details>
 
+5. <!-- q: gap id="8f8ce730" answers="2;8/3|2.667" -->
+   Fill in the gaps. Split the quadratic P0(0, 0), P1(3, 6), P2(6, 0) at t = 1/3 by de Casteljau. B(1/3) = (___, ___). Give the second coordinate as a fraction or to three decimals.
+
+   <details><summary>Answer</summary>
+
+   (2, 8/3). Level 1 is (1, 2) and (4, 4). B(1/3) = 2/3(1, 2) + 1/3(4, 4) = (2, 8/3). Keep the third exact — rounding it to 2.67 moves the shared endpoint of both pieces.
+
+   </details>
+
+6. <!-- q: exact id="e1212f6d" answer="10" -->
+   In one de Casteljau triangle for a cubic (4 control points), how many points are there in total across all levels?
+
+   <details><summary>Answer</summary>
+
+   10. The levels hold 4, 3, 2 and 1 points: 4 + 3 + 2 + 1 = 10. The triangle is scaffolding for reading off the two halves.
+
+   </details>
+
 ## Practice — independent tasks
 <!-- bite: 208958e3-ec15-47ee-a2e3-6169d88ea0d2 -->
 
@@ -309,3 +434,5 @@ You can run de Casteljau, read off both halves, measure a point's distance to a 
 **Level:** Intermediate → Advanced. **Covers:** de Casteljau's algorithm and splitting a Bézier; the de Casteljau worked example and its runnable check; the distance from a point to a segment; and drawing a quadratic Bézier with straight lines to a tolerance.
 
 Part 4 of 5 on curves, in Part 1 of the course. [[computer-graphics/26-geometry-and-meshes|Note 26]] gives the big picture (NURBS, subdivision surfaces, CAD versus real-time). **This part and part 3 are the hand-calculation version that SSG 511 Q1(c) is worth 15 marks on.** This was the single curves note until November 2026; it keeps that note's id, and the other parts were split out of it.
+
+Brought to standard on 2026-12-12: three formula-first worked examples added, each pictured (splitting a cubic at $t = \frac{1}{4}$ in exact fractions; splitting a quadratic at $t = \frac{1}{3}$; recursive halving with piece and endpoint counts $1 \to 2 \to 4$ pieces, $5$ joins), with pictures asserted in `scripts/diagrams/cg_more_examples.py` (`curves_lesson_22()`); the runnable `bezier.py` check extended to the $t = \frac{1}{4}$ split and verified against the lesson's own code block, output printed exactly; quiz from 8 to 10 questions; pitfalls from 3 to 6; and a limits bite.

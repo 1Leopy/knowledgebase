@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 499 394" width="499" height="394" role="img">
+<title>Backwards quadratic Bezier, right to left, at t = 1/4. Q = (7, 1.5) is a quarter along P0 to P1, R = (3, 4.5) is a quarter along P1 to P2, C = (6, 2.25)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="55.0" y1="338.0" x2="55.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="55.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="97.0" y1="338.0" x2="97.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="97.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="139.0" y1="338.0" x2="139.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="139.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="181.0" y1="338.0" x2="181.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="181.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="223.0" y1="338.0" x2="223.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="223.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="265.0" y1="338.0" x2="265.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="265.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="307.0" y1="338.0" x2="307.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="307.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="349.0" y1="338.0" x2="349.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="349.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="391.0" y1="338.0" x2="391.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="391.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="433.0" y1="338.0" x2="433.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="433.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="475.0" y1="338.0" x2="475.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="475.0" y="353.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="55.0" y1="338.0" x2="475.0" y2="338.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="342.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="55.0" y1="296.0" x2="475.0" y2="296.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="300.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="55.0" y1="254.0" x2="475.0" y2="254.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="258.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="55.0" y1="212.0" x2="475.0" y2="212.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="216.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="55.0" y1="170.0" x2="475.0" y2="170.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="174.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="55.0" y1="128.0" x2="475.0" y2="128.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="132.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="55.0" y1="86.0" x2="475.0" y2="86.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="90.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="55.0" y1="44.0" x2="475.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="48.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<path d="M 433.0 338.0 L 265.0 86.0 L 97.0 338.0" stroke="#9aa5b1" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M 433.0 338.0 L 426.0 327.7 L 419.0 317.9 L 412.0 308.5 L 405.0 299.5 L 398.0 291.0 L 391.0 282.9 L 384.0 275.2 L 377.0 268.0 L 370.0 261.2 L 363.0 254.9 L 356.0 249.0 L 349.0 243.5 L 342.0 238.5 L 335.0 233.9 L 328.0 229.7 L 321.0 226.0 L 314.0 222.7 L 307.0 219.9 L 300.0 217.5 L 293.0 215.5 L 286.0 214.0 L 279.0 212.9 L 272.0 212.2 L 265.0 212.0 L 258.0 212.2 L 251.0 212.9 L 244.0 214.0 L 237.0 215.5 L 230.0 217.5 L 223.0 219.9 L 216.0 222.7 L 209.0 226.0 L 202.0 229.7 L 195.0 233.9 L 188.0 238.5 L 181.0 243.5 L 174.0 249.0 L 167.0 254.9 L 160.0 261.2 L 153.0 268.0 L 146.0 275.2 L 139.0 282.9 L 132.0 291.0 L 125.0 299.5 L 118.0 308.5 L 111.0 317.9 L 104.0 327.7 L 97.0 338.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<line x1="391.0" y1="275.0" x2="223.0" y2="149.0" stroke="#059669" stroke-width="2.5"/>
+<circle cx="433.0" cy="338.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="265.0" cy="86.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="97.0" cy="338.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="391.0" cy="275.0" r="6" fill="#f59e0b" stroke="none"/>
+<circle cx="223.0" cy="149.0" r="6" fill="#059669" stroke="none"/>
+<circle cx="349.0" cy="243.5" r="7" fill="#dc2626" stroke="none"/>
+<text x="369.0" y="360.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P0 (8, 0)</text>
+<text x="257.0" y="74.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P1 (4, 6)</text>
+<text x="89.0" y="358.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P2 (0, 0)</text>
+<text x="403.0" y="269.0" font-size="11" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Q (7, 1.5)</text>
+<text x="233.0" y="141.0" font-size="11" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">R (3, 4.5)</text>
+<text x="337.0" y="227.5" font-size="11" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">C (6, 2.25)</text>
+<text x="249.5" y="24.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Backwards quadratic Bezier, right to left, at t = 1/4</text>
+<text x="249.5" y="382.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Nothing changes when the points run right to left: a quarter along means from P0 toward P1.</text>
+</svg>

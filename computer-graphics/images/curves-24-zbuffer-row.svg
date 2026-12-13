@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" role="img">
+<title>Z-buffer along one row of 4 pixels. Red depth rises 0.2, 0.4, 0.6, 0.8 left to right; blue is flat at 0.5. The nearer wins at each pixel, giving blue, blue, red, red in either draw order</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="70.0" y="90.0" width="110.0" height="90.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="125.0" y="140.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<text x="125.0" y="74.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x = 0</text>
+<text x="125.0" y="206.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">red 0.2</text>
+<text x="125.0" y="228.0" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">blue 0.5</text>
+<text x="125.0" y="256.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">buffer 0.5</text>
+<rect x="196.0" y="90.0" width="110.0" height="90.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="251.0" y="140.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<text x="251.0" y="74.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x = 1</text>
+<text x="251.0" y="206.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">red 0.4</text>
+<text x="251.0" y="228.0" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">blue 0.5</text>
+<text x="251.0" y="256.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">buffer 0.5</text>
+<rect x="322.0" y="90.0" width="110.0" height="90.0" fill="#dc2626" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="377.0" y="140.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R</text>
+<text x="377.0" y="74.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x = 2</text>
+<text x="377.0" y="206.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">red 0.6</text>
+<text x="377.0" y="228.0" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">blue 0.5</text>
+<text x="377.0" y="256.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">buffer 0.6</text>
+<rect x="448.0" y="90.0" width="110.0" height="90.0" fill="#dc2626" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="503.0" y="140.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R</text>
+<text x="503.0" y="74.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x = 3</text>
+<text x="503.0" y="206.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">red 0.8</text>
+<text x="503.0" y="228.0" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">blue 0.5</text>
+<text x="503.0" y="256.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">buffer 0.8</text>
+<text x="330.0" y="36.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Pixel by pixel: the nearer depth wins, whichever polygon came first</text>
+<text x="330.0" y="330.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Left two pixels: blue 0.5 beats red 0.2 and 0.4. Right two: red 0.6 and 0.8 beat blue 0.5.</text>
+</svg>

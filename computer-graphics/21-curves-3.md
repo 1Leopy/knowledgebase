@@ -73,6 +73,32 @@ The picture just below draws these velocity arrows on a curve; "Seeing the end c
 
 Velocity arrows drawn at a third of their length. At $t = 0$ the velocity is $3(P_1 - P_0) = (3, 9)$, so a third of it lands exactly on $P_1$. At $t = 1$ it is $3(P_3 - P_2) = (3, -9)$. At the top, $t = 0.5$, the point is $(2.5, 2.25)$ and the velocity is $(6, 0)$, straight across.
 
+## Worked example 1: position and velocity halfway
+<!-- bite: 050ae772-7102-4e47-ae1b-2e1692a33ee5 -->
+
+**Formula.** Position: $B(t) = (1-t)^3P_0 + 3(1-t)^2t\,P_1 + 3(1-t)t^2\,P_2 + t^3P_3$. Velocity (from the section above): $B'(t) = 3\big[(1-t)^2(P_1-P_0) + 2(1-t)t\,(P_2-P_1) + t^2(P_3-P_2)\big]$.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (2, 6)$, $P_2 = (6, 6)$, $P_3 = (8, 0)$, and $t = \frac{1}{2}$, so in the velocity brackets $(1-t)^2 = \frac{1}{4}$, $2(1-t)t = \frac{1}{2}$ and $t^2 = \frac{1}{4}$.
+
+**Unknowns:** $B\!\left(\frac{1}{2}\right) = ?$ and $B'\!\left(\frac{1}{2}\right) = ?$
+
+**Put in the values.** Position weights at $t = \frac{1}{2}$ are $\frac{1}{8}(1, 3, 3, 1)$:
+
+$$B\!\left(\tfrac{1}{2}\right) = \frac{(0,0) + 3(2,6) + 3(6,6) + (8,0)}{8} = \frac{(32,\ 36)}{8} = \mathbf{\left(4,\ \tfrac{9}{2}\right)}$$
+
+Velocity, difference by difference ($P_1 - P_0 = (2, 6)$, $P_2 - P_1 = (4, 0)$, $P_3 - P_2 = (2, -6)$):
+
+$$B'\!\left(\tfrac{1}{2}\right) = 3\Big[\tfrac{1}{4}(2,6) + \tfrac{1}{2}(4,0) + \tfrac{1}{4}(2,-6)\Big] = 3\big[(3,\ 0)\big] = \mathbf{(9,\ 0)}$$
+
+Halfway along, the particle is at $(4, 4.5)$ moving straight across at speed $9$ per unit $t$ — the $y$ parts cancel because the arch is symmetric.
+
+## Seeing worked example 1
+<!-- bite: f61131e8-f75e-4c18-b997-8f47d9992547 -->
+
+![Cubic P0 (0, 0), P1 (2, 6), P2 (6, 6), P3 (8, 0) at t = 1/2. The point B(1/2) is (4, 4.5) and the velocity there is (9, 0), drawn as an orange arrow at quarter length pointing straight across the top](images/curves-21-mid-velocity.svg)
+
+The arrow is drawn at quarter length so it fits; its direction and components are the exact $(9, 0)$. At the ends the same formula gives $B'(0) = 3(P_1 - P_0) = (6, 18)$ and $B'(1) = 3(P_3 - P_2) = (6, -18)$, straight from the end-conditions section below.
+
 ## Bézier derivatives and end conditions
 <!-- bite: 0dfee0fc-06f0-4b35-b930-d8b7eb0c19c8 -->
 
@@ -102,7 +128,11 @@ Two worked examples follow. The first turns velocities into control points; the 
 ## Worked (a): control points from end conditions
 <!-- bite: d02139e5-4b42-45e8-b69e-6c147105eb53 -->
 
-Position $(1,2)$ at $t = 0$, $(7,3)$ at $t = 1$; velocity $(3,6)$ at $t = 0$, $(-6,3)$ at $t = 1$.
+**Formula.** From $B'(0) = 3(P_1 - P_0)$ and $B'(1) = 3(P_3 - P_2)$, rearranged: $P_1 = P_0 + v_0/3$ and $P_2 = P_3 - v_1/3$.
+
+**Knowns:** position $(1,2)$ at $t = 0$, $(7,3)$ at $t = 1$; velocity $(3,6)$ at $t = 0$, $(-6,3)$ at $t = 1$.
+
+**Unknowns:** $P_1 = ?$ and $P_2 = ?$
 
 $$P_1 = P_0 + \frac{v_0}{3} = (1,2) + (1,2) = (2,4),\qquad P_2 = P_3 - \frac{v_1}{3} = (7,3) - (-2,1) = (9,2)$$
 
@@ -118,6 +148,10 @@ Notice $P_2 = (9, 2)$ is further right than the end point $P_3 = (7, 3)$. That's
 ## Worked (c): a curve through two points with given slopes
 <!-- bite: 03d658ab-557d-406d-a979-d5e0c8b7ed1b -->
 
+**Formula.** $P_1 = P_0 + a(1, m_0)$ and $P_2 = P_3 - b(1, m_1)$, with the distances $a, b$ chosen and stated (see below).
+
+**Knowns:** the two end points and the two slopes $m_0, m_1$. **Unknowns:** $P_1$ and $P_2$, once $a$ and $b$ are chosen.
+
 **A slope gives a direction, not a speed.** So $P_1$ must lie on the line through $P_0$ with the first slope, and $P_2$ on the line through $P_3$ with the second slope — **but how far along is your choice.** Write $P_1 = P_0 + a(1, m_0)$ and $P_2 = P_3 - b(1, m_1)$, pick sensible positive $a$, $b$ (say a fraction of the distance between the points), **state the choice**, and substitute into the cubic. A different $a$, $b$ gives a different curve through the same points with the same slopes.
 
 ## Seeing the slope choice
@@ -126,6 +160,78 @@ Notice $P_2 = (9, 2)$ is further right than the end point $P_3 = (7, 3)$. That's
 Through $(0, 5)$ with slope 2 and $(6, 1)$ with slope 3. With $a = b = 1$: $P_1 = (1, 7)$, $P_2 = (5, -2)$. With $a = b = 2$: $P_1 = (2, 9)$, $P_2 = (4, -5)$. Both curves fit the question; they are different curves.
 
 ![Two cubic Béziers through (0, 5) with slope 2 and (6, 1) with slope 3. Orange uses a = b = 1, with control points (1, 7) and (5, minus 2). Red uses a = b = 2, with control points (2, 9) and (4, minus 5), and bends further.](images/curve-slopes-choice.svg)
+
+## Worked example 2: control points from velocities, fresh numbers
+<!-- bite: e428775d-93c1-444c-bcc5-005ecfc2fc87 -->
+
+**Formula.** $P_1 = P_0 + v_0/3$ and $P_2 = P_3 - v_1/3$ — the end conditions rearranged, as in Worked (a) above, but with velocities that go down-then-up instead of up-then-down.
+
+**Knowns:** $P_0 = (2, 1)$ with $v_0 = (6, -3)$ at $t = 0$; $P_3 = (8, 4)$ with $v_1 = (-3, 6)$ at $t = 1$.
+
+**Unknowns:** $P_1 = ?$ and $P_2 = ?$
+
+**Put in the values:**
+
+$$P_1 = (2, 1) + \tfrac{(6, -3)}{3} = (2, 1) + (2, -1) = \mathbf{(4, 0)} \qquad P_2 = (8, 4) - \tfrac{(-3, 6)}{3} = (8, 4) - (-1, 2) = \mathbf{(9, 2)}$$
+
+Check back: $3(P_1 - P_0) = 3(2, -1) = (6, -3) = v_0$ ✓ and $3(P_3 - P_2) = 3(-1, 2) = (-3, 6) = v_1$ ✓. Always check back — it catches the minus sign at the end, the commonest slip here.
+
+## Seeing worked example 2
+<!-- bite: b4841e83-681a-4d08-8a36-bfcc5013fddb -->
+
+![Cubic built from end velocities: P0 (2, 1) with v0 (6, -3) gives P1 (4, 0) below the start level, and P3 (8, 4) with v1 (-3, 6) gives P2 (9, 2) beyond the end point. One third of each velocity lands exactly on the neighbouring control point](images/curves-21-controls-from-velocities.svg)
+
+The start velocity points down, so $P_1$ sits below $P_0$ and the curve dips before climbing; the end velocity points back and up, so $P_2$ sits beyond $P_3$ — the overshoot case, next example.
+
+## Worked example 3: overshoot — arriving moving backwards
+<!-- bite: 96ddfdb9-cb5a-4b2d-a49e-e349e3bb95f5 -->
+
+**Formula.** First the controls: $P_1 = P_0 + v_0/3$, $P_2 = P_3 - v_1/3$. Then a position to prove the overshoot: $B(t)$ with weights $\binom{3}{i}(1-t)^{3-i}t^i$.
+
+**Knowns:** $P_0 = (0, 0)$ with $v_0 = (3, 6)$; $P_3 = (6, 1)$ with $v_1 = (-6, 3)$ — arriving moving left and up.
+
+**Unknowns:** $P_1 = ?$, $P_2 = ?$, and $B\!\left(\frac{4}{5}\right) = ?$ (compare its $x$ with $P_3$'s $x = 6$)
+
+**Put in the values.** Controls:
+
+$$P_1 = (0, 0) + \tfrac{(3, 6)}{3} = \mathbf{(1, 2)} \qquad P_2 = (6, 1) - \tfrac{(-6, 3)}{3} = (6, 1) - (-2, 1) = \mathbf{(8, 0)}$$
+
+Position at $t = \frac{4}{5}$: the weights are $\frac{1}{125}(1, 12, 48, 64)$ (for example $3(1-t)t^2 = 3 \times \frac{1}{5} \times \frac{16}{25} = \frac{48}{125}$).
+
+$$B\!\left(\tfrac{4}{5}\right) = \frac{1(0,0) + 12(1,2) + 48(8,0) + 64(6,1)}{125} = \frac{(780,\ 88)}{125} = \mathbf{\left(\tfrac{156}{25},\ \tfrac{88}{125}\right)} \approx (6.24,\ 0.704)$$
+
+$x = 6.24$ is **past** the end point's $x = 6$: the curve swings beyond $P_3$ and comes back, because it must arrive moving left.
+
+## Seeing worked example 3
+<!-- bite: 023ea707-d6c8-437b-80fb-6a78598593dc -->
+
+![Overshoot cubic: P0 (0, 0), P1 (1, 2), P2 (8, 0) beyond the end point, P3 (6, 1). The dashed red line is x = 6; at t = 4/5 the curve point (6.24, 0.704) is past it, then the curve returns to P3](images/curves-21-overshoot.svg)
+
+$P_2$ beyond $P_3$ is not an arithmetic error to clamp away — it is what "arrive moving at $(-6, 3)$" means. Clamping it would change the arrival velocity.
+
+## Worked example 4: starting at rest
+<!-- bite: 9649f14f-e2fe-4a3a-b2c3-f983444087ab -->
+
+**Formula.** The same rearranged end conditions, with $v_0 = (0, 0)$.
+
+**Knowns:** $P_0 = (2, 1)$ with $v_0 = (0, 0)$; $P_3 = (9, 5)$ with $v_1 = (6, -6)$.
+
+**Unknowns:** $P_1 = ?$, $P_2 = ?$, and $B\!\left(\frac{1}{2}\right) = ?$
+
+**Put in the values:**
+
+$$P_1 = (2, 1) + \tfrac{(0, 0)}{3} = \mathbf{(2, 1)} = P_0 \qquad P_2 = (9, 5) - \tfrac{(6, -6)}{3} = (9, 5) - (2, -2) = \mathbf{(7, 7)}$$
+
+$$B\!\left(\tfrac{1}{2}\right) = \frac{(2,1) + 3(2,1) + 3(7,7) + (9,5)}{8} = \frac{(38,\ 30)}{8} = \mathbf{\left(\tfrac{19}{4},\ \tfrac{15}{4}\right)}$$
+
+Check back: $B'(0) = 3(P_1 - P_0) = (0, 0)$ ✓ — the particle starts at rest, then picks up speed toward $P_2$.
+
+## Seeing worked example 4
+<!-- bite: 63e4cc78-6511-4ead-8e63-88a7d5c97da5 -->
+
+![Cubic starting at rest: P0 and P1 coincide at (2, 1) with v0 = 0, P2 (7, 7), P3 (9, 5) with v1 = (6, -6). B(1/2) = (4.75, 3.75) is marked on the curve, which leaves the start heading toward P2](images/curves-21-zero-start-velocity.svg)
+
+Zero velocity at the start does not mean the curve goes nowhere: $P_1$ sits on $P_0$, and the curve leaves toward $P_2$ as the speed builds from $0$.
 
 ## Properties of Bézier curves
 <!-- bite: 7ebcbea0-a152-42dd-bdb0-a4b5d5291074 -->
@@ -146,6 +252,19 @@ The end-conditions picture above shows 2 and 6: the curve stays inside the shape
 2. **Adding instead of subtracting at the end:** it's $P_2 = P_3 - v_1/3$, because the curve *arrives* at $P_3$ from $P_2$.
 3. **Treating a slope as a velocity.** A slope fixes direction only; say what length you chose.
 4. **Mixing $P_0$–$P_3$ with $P_1$–$P_4$ labels** mid-question. Pick one.
+
+## Common pitfalls: rest, overshoot, and checking back
+<!-- bite: b40ae55f-1d64-49ba-9673-40c98304add9 -->
+
+5. **Treating $P_1 = P_0$ as a mistake.** It is exactly $v_0 = (0, 0)$: the particle starts at rest and the curve leaves toward $P_2$ (worked example 4). Drawing it leaving "toward $P_1$" is meaningless — $P_1$ is the start point itself.
+6. **Clamping a control point that legitimately overshoots.** When $v_1$ points back toward the start, $P_2$ sits beyond $P_3$ and the curve passes the end point before returning (worked example 3: $B(4/5)$ at $x = 6.24 > 6$). That is what the velocity asks for, not a slip to tidy away. Check back with $3(P_3 - P_2) = v_1$ instead of clamping.
+
+## Limits: one cubic, stated choices
+<!-- bite: 3a48bc62-b43e-4070-b14f-aae47d14d7d0 -->
+
+- **One cubic is one piece.** Longer paths are chains of cubics whose joins only stay smooth if the end velocities are matched piece to piece — the chaining question [[computer-graphics/23-curves-5|Curves 5]] answers with B-splines and Catmull-Rom.
+- **A slope alone never fixes a curve.** Worked (c) above: any stated positive distances $a, b$ give a different valid curve. An answer that does not state $a$ and $b$ is incomplete, however correct its slopes.
+- **Large velocities overshoot.** Nothing in the maths clamps the curve inside the end points' box (worked example 3). If a design must stay inside it, the velocities have to be chosen smaller, not the curve edited afterwards.
 
 ## Check your understanding
 <!-- bite: 92c788a1-7106-4f1c-bd47-c01ed7dc5ee4 -->
@@ -237,6 +356,24 @@ Work each one out on paper first, then type your answer.
 
    </details>
 
+5. <!-- q: gap id="322d8cd6" answers="-6;9" -->
+   Fill in the gaps. A cubic Bézier runs right to left: P₀(6, 0), P₁(4, 3), P₂(2, 3), P₃(0, 0). B′(0) = (___, ___).
+
+   <details><summary>Answer</summary>
+
+   (−6, 9). B′(0) = 3(P₁ − P₀) = 3 × (−2, 3). The curve leaves moving left and up, even though the arch it draws is the mirror of a left-to-right one.
+
+   </details>
+
+6. <!-- q: gap id="1432a7b6" answers="3;4" -->
+   Fill in the gaps. A cubic Bézier has P₀(1, 1), P₁(1, 5), P₂(5, 5), P₃(5, 1). B(½) = (___, ___).
+
+   <details><summary>Answer</summary>
+
+   (3, 4). B(½) = (P₀ + 3P₁ + 3P₂ + P₃)/8. x: (1 + 3 + 15 + 5)/8 = 3. y: (1 + 15 + 15 + 1)/8 = 4.
+
+   </details>
+
 ## Practice: independent tasks
 <!-- bite: 5180350e-0912-4ddb-b608-937dad64262b -->
 
@@ -268,3 +405,5 @@ You can say why curves are parametric, evaluate a cubic and its velocity, turn e
 **Level:** Intermediate. **Covers:** implicit, explicit and parametric curves; the cubic Bézier's position, matrix form and velocity; the derivative of any Bézier; end conditions; control points from velocities and from slopes; and the properties of Bézier curves.
 
 Part 3 of 5 on curves, in Part 1 of the course. **SSG 511 Q1(c) is worth 15 marks on this part and the next.** Taken from the earlier single curves note, which was split into five parts in November 2026.
+
+Brought to standard on 2026-12-12: four numbered formula-first worked examples added (position and velocity halfway; control points from velocities with a check-back; the overshoot case where the curve passes the end point and returns; starting at rest with $P_1 = P_0$), each pictured, with the existing Worked (a) and (c) given formula/knowns/unknowns framing; pictures asserted in `scripts/diagrams/cg_more_examples.py` (`curves_lesson_21()`); quiz from 8 to 10 questions; pitfalls from 4 to 6; and a limits bite.

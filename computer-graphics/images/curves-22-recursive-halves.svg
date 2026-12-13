@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img">
+<title>Drawing by recursive halving: split once at t = 1/2 (2 pieces), split each half (4 pieces). The shared endpoints joining the 4 pieces are B(1/4) = (49/32, 27/8), B(1/2) = (4, 9/2) and B(3/4) = (207/32, 27/8)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="352.0" x2="90.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="90.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="134.0" y1="352.0" x2="134.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="134.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="178.0" y1="352.0" x2="178.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="178.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="222.0" y1="352.0" x2="222.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="222.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="266.0" y1="352.0" x2="266.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="266.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="310.0" y1="352.0" x2="310.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="310.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="354.0" y1="352.0" x2="354.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="354.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="398.0" y1="352.0" x2="398.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="398.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="442.0" y1="352.0" x2="442.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="442.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="486.0" y1="352.0" x2="486.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="486.0" y="367.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="90.0" y1="352.0" x2="486.0" y2="352.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="356.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="90.0" y1="308.0" x2="486.0" y2="308.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="312.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="90.0" y1="264.0" x2="486.0" y2="264.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="268.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="90.0" y1="220.0" x2="486.0" y2="220.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="224.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="90.0" y1="176.0" x2="486.0" y2="176.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="180.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="90.0" y1="132.0" x2="486.0" y2="132.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="136.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="90.0" y1="88.0" x2="486.0" y2="88.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="92.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="90.0" y1="44.0" x2="486.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="83.0" y="48.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<path d="M 90.0 352.0 L 134.0 88.0 L 398.0 88.0 L 442.0 352.0" stroke="#9aa5b1" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M 90.0 352.0 L 93.0 335.8 L 96.6 320.4 L 100.7 305.6 L 105.3 291.5 L 110.4 278.1 L 116.0 265.4 L 121.9 253.3 L 128.3 242.0 L 135.1 231.3 L 142.2 221.4 L 149.6 212.1 L 157.4 203.5 L 165.4 195.6 L 173.7 188.4 L 182.3 181.8 L 191.0 176.0 L 200.0 170.8 L 209.1 166.4 L 218.4 162.6 L 227.8 159.5 L 237.2 157.1 L 246.8 155.4 L 256.4 154.3 L 266.0 154.0 L 275.6 154.3 L 285.2 155.4 L 294.8 157.1 L 304.2 159.5 L 313.6 162.6 L 322.9 166.4 L 332.0 170.8 L 341.0 176.0 L 349.7 181.8 L 358.3 188.4 L 366.6 195.6 L 374.6 203.5 L 382.4 212.1 L 389.8 221.4 L 396.9 231.3 L 403.7 242.0 L 410.1 253.3 L 416.0 265.4 L 421.6 278.1 L 426.7 291.5 L 431.3 305.6 L 435.4 320.4 L 439.0 335.8 L 442.0 352.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<path d="M 90.0 352.0 L 157.4 203.5 L 266.0 154.0 L 374.6 203.5 L 442.0 352.0" stroke="#f59e0b" stroke-width="2.5" fill="none"/>
+<circle cx="90.0" cy="352.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="134.0" cy="88.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="398.0" cy="88.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="442.0" cy="352.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<circle cx="90.0" cy="352.0" r="5.5" fill="#dc2626" stroke="none"/>
+<circle cx="157.4" cy="203.5" r="5.5" fill="#dc2626" stroke="none"/>
+<circle cx="266.0" cy="154.0" r="5.5" fill="#dc2626" stroke="none"/>
+<circle cx="374.6" cy="203.5" r="5.5" fill="#dc2626" stroke="none"/>
+<circle cx="442.0" cy="352.0" r="5.5" fill="#dc2626" stroke="none"/>
+<text x="98.0" y="342.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P0 (0, 0)</text>
+<text x="142.0" y="78.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P1 (1, 6)</text>
+<text x="406.0" y="78.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P2 (7, 6)</text>
+<text x="450.0" y="342.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P3 (8, 0)</text>
+<text x="147.4" y="189.5" font-size="11" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">B(1/4) (1.53, 3.38)</text>
+<text x="266.0" y="140.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">B(1/2) (4, 4.5)</text>
+<text x="384.6" y="225.5" font-size="11" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">B(3/4) (6.47, 3.38)</text>
+<text x="320.0" y="24.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Split, split again: 1 piece, then 2, then 4, with 5 joining endpoints</text>
+<text x="320.0" y="412.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Orange: the 4 straight chords joining the 5 endpoints after two levels of halving.</text>
+</svg>

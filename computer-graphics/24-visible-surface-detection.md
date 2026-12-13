@@ -105,12 +105,37 @@ At pixel $(5, 5)$, a red polygon has $z = 0.3$ and a blue one $z = 0.7$ (larger 
 
 **Reverse the order:** blue stores 0.7; red's $0.3 > 0.7$ fails. **Same result — the order of polygons does not matter.**
 
+## Worked example 1: a whole row of pixels, pixel by pixel
+<!-- bite: ae5cb376-743d-442a-890d-acfd22d26f43 -->
+
+**Formula.** The depth test from the algorithm above, with the SSG 511 convention: larger $z$ is nearer, buffer cleared to $0$, keep a surface only when its $z$ beats the stored depth.
+
+**Knowns:** one row of $4$ pixels (shown in the picture below as $x = 0$ to $3$). A red polygon arrives with depth stepping up by $0.2$ a pixel: $0.2, 0.4, 0.6, 0.8$. A blue polygon is flat at depth $0.5$ on all four. Draw red first, then blue.
+
+**Unknowns:** the frame-buffer colour and stored depth at each pixel after both polygons $=?$
+
+**Put in the values**, pixel by pixel:
+
+| $x$ | Red ($z$) | Blue ($z$) | Winner | Stored depth |
+|---|---|---|---|---|
+| 0 | $0.2 > 0$: store red | $0.5 > 0.2$: replace | **blue** | $0.5$ |
+| 1 | $0.4 > 0$: store red | $0.5 > 0.4$: replace | **blue** | $0.5$ |
+| 2 | $0.6 > 0$: store red | $0.5 > 0.6$? No: keep red | **red** | $0.6$ |
+| 3 | $0.8 > 0$: store red | $0.5 > 0.8$? No: keep red | **red** | $0.8$ |
+
+Final row: **blue, blue, red, red**. Draw blue first and every comparison reverses order but not outcome — at $x = 0$ blue's $0.5$ is stored and red's $0.2$ then fails; at $x = 2$ red's $0.6$ replaces it. The winner flips mid-row because red's depth crosses blue's $0.5$ between $x = 1$ and $x = 2$, and the buffer decides that per pixel.
+
 ## Seeing the depth buffer at work
 <!-- bite: 253a0965-f9b9-4eb5-a60f-e7e6b67cd639 -->
 
 The same idea over a whole patch of pixels. Wherever the two squares overlap, the nearer blue one wins, and it wins whichever order they are drawn in.
 
 ![A red square at depth 0.3 and a blue square at depth 0.7 overlap; drawn in either order, the overlap shows blue, the nearer one.](images/zbuffer-two-squares.svg)
+
+## Seeing worked example 1
+<!-- bite: 2abbd759-c654-48bd-b707-fd1ed79c23c7 -->
+
+![Z-buffer row of 4 pixels: red depth rises 0.2, 0.4, 0.6, 0.8 left to right and blue is flat at 0.5. The nearer wins at each pixel, giving blue, blue, red, red, with stored depths 0.5, 0.5, 0.6, 0.8 in either draw order](images/curves-24-zbuffer-row.svg)
 
 ## Depth buffer: advantages and disadvantages
 <!-- bite: f0ad22bf-bd22-49d4-861a-fd23ec74ee4a -->
@@ -141,6 +166,30 @@ A cube from above. The viewer looks along V. The back face’s normal points the
 
 ![Top view of a cube with outward normals: the front face has V dot N = -1 and is drawn, the back face has V dot N = 1 and is culled, and the side faces are edge-on.](images/backface-culling.svg)
 
+## Worked example 2: the back-face test on three normals
+<!-- bite: 05299743-43e0-4f21-8119-4e9f6defa069 -->
+
+**Formula.** With $V$ pointing into the scene, discard when $V \cdot N > 0$: $V \cdot N = V_xN_x + V_yN_y + V_zN_z$, compared against $0$.
+
+**Knowns:** viewer looking down $-z$, so $V = (0, 0, -1)$. Three outward normals: a front-facing face $N = (0, 0, 1)$, a back-facing face $N = (0.6, 0, -0.8)$, and an edge-on face $N = (1, 0, 0)$.
+
+**Unknowns:** $V \cdot N = ?$ and the verdict (keep / cull / edge-on) for each $=?$
+
+**Put in the values:**
+
+| Face | $N$ | $V \cdot N = (0)(N_x) + (0)(N_y) + (-1)(N_z)$ | Verdict |
+|---|---|---|---|
+| Front | $(0, 0, 1)$ | $-1$ | **Keep**: $-1 \le 0$, normal points back at the viewer |
+| Back | $(0.6, 0, -0.8)$ | $0.8$ | **Cull**: $0.8 > 0$, normal points away, into the scene |
+| Edge-on | $(1, 0, 0)$ | $0$ | **Edge-on**: zero-area from here, nothing to draw |
+
+## Seeing worked example 2
+<!-- bite: 8492bf51-2a4d-4f23-b76e-764511a5120a -->
+
+![Back-face test schematic in the z-x plane (right is toward the camera, V points into the scene). Front normal (0, 0, 1) gives V dot N = -1 and is kept; back normal (0.6, 0, -0.8) gives 0.8 and is culled; edge-on normal (1, 0, 0) gives 0](images/curves-24-backface-table.svg)
+
+Only the sign decides: the test is cheap precisely because it uses one dot product per face, and it says nothing about front faces hiding each other — the painter and z-buffer examples below are still needed for that.
+
 ## 4. The other methods
 <!-- bite: 2bd89754-60bc-4da8-85d2-ce444459984e -->
 
@@ -151,6 +200,50 @@ A cube from above. The viewer looks along V. The back face’s normal points the
 | **Scan-line method** | Image space | On each scan line, find which surfaces overlap each span and show the nearest in each span | Bookkeeping of active edges and surfaces |
 | **Area subdivision (Warnock)** | Image space | Split the window into quarters recursively until one surface is clearly visible in each area, or the area is a single pixel | Many subdivisions on complex scenes |
 | **Ray casting** | Image space | Shoot a ray through every pixel and take the nearest surface it hits | Cost grows with pixels × objects without an acceleration structure → [[computer-graphics/33-ray-tracing-and-path-tracing\|note 33]] |
+
+## Worked example 3: painter's algorithm, sorted far to near
+<!-- bite: 77e15a0e-642e-4419-9fc0-7f3640f5bd5f -->
+
+**Formula.** Sort the polygons by depth far to near (ascending $z$ in the larger-is-nearer convention), then paint in that order so nearer polygons overwrite farther ones where they overlap.
+
+**Knowns:** three overlapping squares at constant depths: A at $z = 0.2$, covering $(0,0)$ to $(5,4)$; B at $z = 0.5$, covering $(3,1)$ to $(8,5)$; C at $z = 0.8$, covering $(4,3)$ to $(9,7)$. Each overlaps the next, and all three meet in the patch $x$ from $4$ to $5$, $y$ from $3$ to $4$.
+
+**Unknowns:** the paint order $=?$, and which square shows in each overlap $=?$
+
+**Put in the values.** Depth table, sorted far to near:
+
+| Paint order | Square | $z$ |
+|---|---|---|
+| 1 (first, farthest) | A | $0.2$ |
+| 2 | B | $0.5$ |
+| 3 (last, nearest) | C | $0.8$ |
+
+Paint A, then B over it, then C over both. In the A∩B overlap B shows; in B∩C, C shows; in the triple overlap, C (painted last) shows. One sort, three paints, no per-pixel work — as long as a single depth per polygon is honest, which the next example breaks.
+
+## Seeing worked example 3
+<!-- bite: 7226c424-afb2-42a9-997b-592c29a6c607 -->
+
+![Painter's algorithm with three overlapping squares: A at depth 0.2, B at 0.5 and C at 0.8 (larger nearer). The depth table on the right sorts them far to near, and painting A, then B, then C leaves each nearer square covering the farther ones](images/curves-24-painter-order.svg)
+
+## Worked example 4: crossing polygons break the painter's order
+<!-- bite: 5d2270b7-b936-47f9-8ef3-113c6ba8de72 -->
+
+**Formula.** Compare depths **at the pixel**: painter's algorithm needs one order for whole polygons, so it can only be right if one polygon is nearer everywhere they overlap. Check the depth ranges first.
+
+**Knowns:** polygon A slants in depth from $z_A = 0.8$ at its left edge ($x = 0$) to $z_A = 0.2$ at its right ($x = 7$), so $z_A(x) = 0.8 - \frac{0.6}{7}x$. Polygon B is flat at $z_B = 0.5$. They overlap across the whole row.
+
+**Unknowns:** where is A nearer, where is B nearer, and does a painter order exist $=?$
+
+**Put in the values.** Set the depths equal and solve:
+
+$$0.8 - \tfrac{0.6}{7}x = 0.5 \;\Rightarrow\; \tfrac{0.6}{7}x = 0.3 \;\Rightarrow\; x = 3.5$$
+
+So for $x < 3.5$, $z_A > 0.5$: **A is nearer** (at $x = 0$, $0.8$ against $0.5$). For $x > 3.5$, $z_A < 0.5$: **B is nearer** (at $x = 7$, $0.2$ against $0.5$). Paint A first and B covers A's left part wrongly; paint B first and A covers B's right part wrongly. **No whole-polygon order is correct** — the polygons must be split at $x = 3.5$ (the picture's red dashed line), or visibility decided per pixel by a z-buffer, which is worked example 1.
+
+## Seeing worked example 4
+<!-- bite: 937c1d6a-f876-4cdb-9889-9e10a74533ae -->
+
+![Two crossing polygons: A slants from depth 0.8 on the left to 0.2 on the right, B is flat at 0.5. Left of x = 3.5 A is nearer (orange on top), right of it B is nearer (blue on top), and the depths are equal on the dashed line x = 3.5. No single painter order for the whole polygons is right](images/curves-24-painter-crossing.svg)
 
 ## How a BSP tree gives back-to-front order
 <!-- bite: 9239af7e-c3f5-4040-827c-f003a2c1cc92 -->
@@ -169,6 +262,19 @@ For each area, every polygon is one of: **surrounding** (covers the whole area),
 2. **Thinking back-face culling is enough** — it isn't, for multiple or concave objects.
 3. **Getting the back-face sign backwards.** With $V$ pointing *into* the scene, back faces have $V \cdot N > 0$. (Some books use $V$ from the surface to the eye, which flips the sign — check which.)
 4. **Calling the painter's algorithm image-space.** It sorts objects; it is object-space.
+
+## Common pitfalls: sorting and clearing
+<!-- bite: e0096166-935c-4a21-9a56-667e70d5f4cc -->
+
+5. **Sorting crossing polygons by one depth each.** A slanted polygon has a depth *range*, and when it overlaps another polygon's range (worked example 4: A spans $0.2$–$0.8$ through B's flat $0.5$) no far-to-near order of whole polygons exists. Split the polygons at the crossing, or decide per pixel.
+6. **Clearing the depth buffer to the wrong extreme for your convention.** Larger-is-nearer clears to $0$ (or below the farthest depth) and keeps $z >$ stored; smaller-is-nearer clears to the farthest value (or $+\infty$) and keeps $z <$. Clear to $0$ under the second convention and every real surface fails the test — the picture stays background.
+
+## Limits: what each method cannot do
+<!-- bite: 37c46973-0b74-441c-b559-d406fc9b1428 -->
+
+- **Painter's algorithm needs an acyclic order.** Crossing polygons, and cycles of overlaps (A over B, B over C, C over A — the everyday picture at the top), have no valid painting order until the polygons are split. Sorting cost also grows with the polygon count.
+- **The z-buffer decides visibility, not blending.** Transparent surfaces still need back-to-front drawing on top of it (a transparent pixel is a mix, not a winner), and its limited depth precision is what causes z-fighting between near-coincident surfaces.
+- **Back-face culling is a pre-pass only.** It removes roughly half a closed solid's faces and nothing else: front faces of separate or concave objects still hide each other, and then a painter sort, BSP walk, or z-buffer has to finish the job.
 
 ## Check your understanding
 <!-- bite: b8f10eeb-e605-4a03-8a25-ca36b19e4591 -->
@@ -273,6 +379,15 @@ Work each one out on paper first, then type your answer.
 
    </details>
 
+4. <!-- q: gap id="1306ed52" answers="B;C;A" -->
+   Fill in the gaps. With larger z = nearer, three flat polygons have depths A = 0.8, B = 0.2 and C = 0.5. The painter's algorithm paints far to near in the order ___, ___, ___.
+
+   <details><summary>Answer</summary>
+
+   B, C, A. Farthest first: B (0.2), then C (0.5), then A (0.8) last, so A overwrites wherever it overlaps them.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 2dacd889-25c2-4551-af27-d34dc074d8e1 -->
 
@@ -281,7 +396,7 @@ Write a tiny software z-buffer in Python: a 20 × 20 grid, two overlapping trian
 ## Before moving on
 <!-- bite: 97a844aa-48b5-4040-a2b2-d8df2ddd7327 -->
 
-That ends the teaching notes of Part 1. **Next:** the [[computer-graphics/37-ssg-511-question-bank|SSG 511 question bank]] to test it, then Part 2 from [[computer-graphics/25-how-rendering-works|note 25]] for the modern view.
+You can now sort polygons far to near and say when no such order exists, run a z-buffer pixel by pixel in either depth convention, and cull back faces with one dot product — knowing what each of those methods still cannot do. **Next:** [[computer-graphics/checkpoint-3|Checkpoint 3: Curves and Visible Surfaces]], the 1-hour test on all of Part 1 (lessons 01–24), leaning on curves and visible surfaces. Then Part 2 opens with [[computer-graphics/25-how-rendering-works|note 25, How Rendering Works]]: the same visibility question, answered per pixel by rasterisation and per ray by ray tracing.
 
 ## Related
 <!-- bite: 141dd939-59fb-4d84-9e1d-1ce3ca40efc4 -->
@@ -295,3 +410,5 @@ That ends the teaching notes of Part 1. **Next:** the [[computer-graphics/37-ssg
 **Level:** Intermediate. **Covers:** Deciding which surfaces the viewer can actually see: object-space versus image-space methods, the depth buffer worked by hand (including the plane-equation increment), back-face detection, the painter's algorithm, BSP trees, the scan-line method, Warnock's area subdivision, and ray casting.
 
 Part 1 of the course. [[computer-graphics/29-rasterisation|Note 29]] covers the z-buffer as modern GPUs run it (early-Z, depth pre-pass, transparency); [[computer-graphics/28-the-transform-pipeline|note 28]] covers depth precision. **This note is the full classical family of methods.**
+
+Brought to standard on 2026-12-12: four formula-first worked examples, each pictured (a z-buffer row decided pixel by pixel, winner flipping mid-row; the back-face test on three normals; painter's algorithm sorted far to near on three overlapping squares; crossing polygons with no valid painter order, split at $x = 3.5$), with pictures asserted in `scripts/diagrams/cg_more_examples.py` (`curves_lesson_24()`); quiz from 9 to 10 questions; pitfalls from 4 to 6; a limits bite; and the hand-off now names Checkpoint 3 before Part 2.

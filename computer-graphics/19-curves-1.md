@@ -216,6 +216,114 @@ It says: at time $t$, the curve point is a weighted mix of $P_0$, $P_1$ and $P_2
 
 **In one sentence:** the Bézier function blends three points so that control passes smoothly from $P_0$ to $P_1$ to $P_2$ as $t$ goes from 0 to 1, and Q and R are the steps that make the blending work.
 
+## Worked example 1: a plain case at $t = \frac{1}{4}$
+<!-- bite: 591b883e-2bdc-44da-bf07-c3c5cbc3b937 -->
+
+**Formula.** The three line steps, all at the same $t$: $Q = P_0 + t(P_1 - P_0)$, $R = P_1 + t(P_2 - P_1)$, and $C = Q + t(R - Q)$. The curve point $C$ is $t$ of the way from $Q$ to $R$ because it is the line formula applied to the pair $Q, R$.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (4, 8)$, $P_2 = (8, 0)$, and $t = \frac{1}{4}$.
+
+**Unknowns:** $Q = ?$, $R = ?$, $C = ?$
+
+**Put in the values:**
+
+$$Q = (0, 0) + \tfrac{1}{4}\big((4, 8) - (0, 0)\big) = \mathbf{(1, 2)} \qquad R = (4, 8) + \tfrac{1}{4}\big((8, 0) - (4, 8)\big) = \mathbf{(5, 6)}$$
+
+$$C = (1, 2) + \tfrac{1}{4}\big((5, 6) - (1, 2)\big) = (1, 2) + (1, 1) = \mathbf{(2, 3)}$$
+
+## Seeing worked example 1
+<!-- bite: d0d78919-74be-4edf-b513-224166f1a222 -->
+
+![Three line steps at t = 1/4 for P0 (0, 0), P1 (4, 8), P2 (8, 0). Q (1, 2) is a quarter along the first edge, R (5, 6) is a quarter along the second, and C (2, 3) is a quarter along Q to R, on the red curve below P1](images/curves-19-t25-tall.svg)
+
+At $t = \frac{1}{4}$ the point $C$ is still near the start, pulled up toward $P_1$ but nowhere near it.
+
+## Worked example 2: the two ends, $t = 0$ and $t = 1$
+<!-- bite: c623d0b4-f6ac-4da3-92c6-3c9c3cc5232a -->
+
+**Formula.** The same three steps, now at the two end values of $t$.
+
+**Knowns:** $P_0 = (1, 1)$, $P_1 = (5, 9)$, $P_2 = (9, 1)$.
+
+**Unknowns:** $C(0) = ?$ and $C(1) = ?$
+
+**Put in the values.** At $t = 0$ every step adds nothing: $Q = P_0 = (1, 1)$, $R = P_1 = (5, 9)$, and $C = Q = \mathbf{(1, 1)} = P_0$. At $t = 1$ every step lands on its end: $Q = P_1 = (5, 9)$, $R = P_2 = (9, 1)$, and $C = R = \mathbf{(9, 1)} = P_2$.
+
+## Seeing worked example 2
+<!-- bite: 884b6ecf-d93e-43db-aec4-315d91396263 -->
+
+![The quadratic Bezier P0 (1, 1), P1 (5, 9), P2 (9, 1) with both end constructions. At t = 0, C is P0 (1, 1) and the orange segment runs to P1. At t = 1, C is P2 (9, 1) and the green segment runs from P1. The curve never touches P1](images/curves-19-endpoints.svg)
+
+This is the proof, with numbers, of the rule from earlier: the curve passes through its first and last control points only.
+
+## Worked example 3: backwards control points
+<!-- bite: e81cf462-f8b6-4120-8085-1fbd80b8fcfd -->
+
+**Formula.** The same three steps — but $Q$ is a quarter of the way **from $P_0$ toward $P_1$**, in the order the points are given, not from the leftmost point on the screen.
+
+**Knowns:** $P_0 = (8, 0)$, $P_1 = (4, 6)$, $P_2 = (0, 0)$ — the same arch as the running example, listed right to left — and $t = \frac{1}{4}$.
+
+**Unknowns:** $Q = ?$, $R = ?$, $C = ?$
+
+**Put in the values:**
+
+$$Q = (8, 0) + \tfrac{1}{4}\big((4, 6) - (8, 0)\big) = \mathbf{\left(7, \tfrac{3}{2}\right)} \qquad R = (4, 6) + \tfrac{1}{4}\big((0, 0) - (4, 6)\big) = \mathbf{\left(3, \tfrac{9}{2}\right)}$$
+
+$$C = \left(7, \tfrac{3}{2}\right) + \tfrac{1}{4}\left(\left(3, \tfrac{9}{2}\right) - \left(7, \tfrac{3}{2}\right)\right) = \mathbf{\left(6, \tfrac{9}{4}\right)}$$
+
+## Seeing worked example 3
+<!-- bite: e1c66f39-f207-400c-99d6-e15c0f736518 -->
+
+![Backwards quadratic Bezier P0 (8, 0), P1 (4, 6), P2 (0, 0) at t = 1/4. Q (7, 1.5) is a quarter of the way from P0 toward P1, on the right-hand side, R (3, 4.5) is a quarter along P1 to P2, and C (6, 2.25) is on the curve](images/curves-19-backwards.svg)
+
+Reversing the order reverses the curve: at $t = \frac{1}{4}$ you are now near $P_0$ on the right, where the running example at $t = \frac{3}{4}$ would be. The rule "a quarter along" always means from the first point of the pair toward the second.
+
+## Worked example 4: a negative control point
+<!-- bite: 9d694ce5-9138-45c6-83a1-7885431de002 -->
+
+**Formula.** The same three steps. Each coordinate is blended on its own, so a negative $y$ in $P_1$ changes nothing about the method.
+
+**Knowns:** $P_0 = (0, 2)$, $P_1 = (2, -4)$, $P_2 = (6, 2)$, and $t = \frac{1}{2}$.
+
+**Unknowns:** $Q = ?$, $R = ?$, $C = ?$
+
+**Put in the values:**
+
+$$Q = (0, 2) + \tfrac{1}{2}\big((2, -4) - (0, 2)\big) = \mathbf{(1, -1)} \qquad R = (2, -4) + \tfrac{1}{2}\big((6, 2) - (2, -4)\big) = \mathbf{(4, -1)}$$
+
+$$C = (1, -1) + \tfrac{1}{2}\big((4, -1) - (1, -1)\big) = \mathbf{\left(\tfrac{5}{2}, -1\right)}$$
+
+## Seeing worked example 4
+<!-- bite: baf5ccd1-4dea-41c8-a854-6fcf2640b35e -->
+
+![Quadratic Bezier P0 (0, 2), P1 (2, -4), P2 (6, 2) at t = 1/2. Q (1, -1) and R (4, -1) are the midpoints of the two edges, C (2.5, -1) is the midpoint of Q to R, and the curve dips to y = -1 above P1 at y = -4](images/curves-19-negative.svg)
+
+The dip stops at $y = -1$, a quarter of the way from the chord $y = 2$ down toward $P_1$ at $y = -4$. Negative coordinates are not a special case; they are the same blends with signs kept straight.
+
+## Worked example 5: collinear control points
+<!-- bite: e477ee3d-d36d-47d7-a3a7-e8ff79da56b1 -->
+
+**Formula.** The same three steps. When all three control points lie on one line, every blend stays on that line.
+
+**Knowns:** $P_0 = (0, 0)$, $P_1 = (2, 1)$, $P_2 = (6, 3)$ — all on $y = x/2$ — and $t = \frac{1}{2}$.
+
+**Unknowns:** $Q = ?$, $R = ?$, $C = ?$; and is $C$ on the line?
+
+**Put in the values:**
+
+$$Q = (0, 0) + \tfrac{1}{2}\big((2, 1) - (0, 0)\big) = \mathbf{\left(1, \tfrac{1}{2}\right)} \qquad R = (2, 1) + \tfrac{1}{2}\big((6, 3) - (2, 1)\big) = \mathbf{(4, 2)}$$
+
+$$C = \left(1, \tfrac{1}{2}\right) + \tfrac{1}{2}\left((4, 2) - \left(1, \tfrac{1}{2}\right)\right) = \mathbf{\left(\tfrac{5}{2}, \tfrac{5}{4}\right)}$$
+
+Check: $\frac{5}{4} = \frac{1}{2} \times \frac{5}{2}$, so $C$ is on $y = x/2$.
+
+## Seeing worked example 5
+<!-- bite: f55a6cfc-7c19-466c-bc02-87850a365ac4 -->
+
+![Quadratic Bezier with collinear control points P0 (0, 0), P1 (2, 1), P2 (6, 3) at t = 1/2. Q (1, 0.5), R (4, 2) and C (2.5, 1.25) all lie on the same straight line y = x/2, so the curve is the straight segment itself](images/curves-19-collinear.svg)
+
+A quadratic with collinear controls is a straight line travelled at uneven speed: $C$ at $t = \frac{1}{2}$ sits at $x = 2.5$, not at the segment's midpoint $x = 3$. The bend comes from the controls not being collinear — which is the next lesson's formula story.
+
 ## Common pitfalls
 <!-- bite: bc14f9d4-6f3b-4151-b02f-4528212428db -->
 
@@ -223,6 +331,19 @@ It says: at time $t$, the curve point is a weighted mix of $P_0$, $P_1$ and $P_2
 2. **Thinking $C(t)$ is all of the segment $QR$.** It's one point on it, for one frozen $t$.
 3. **Using different $t$ values in the three steps.** All three steps use the same $t$.
 4. **Calling the curve point B.** In the line formula B was an end point; the curve point is a different thing.
+
+## Common pitfalls: helper points and order
+<!-- bite: 3edc4e1b-9a2d-471c-a3cc-779e389834cb -->
+
+5. **Putting $Q$ or $R$ on the curve.** $Q$ and $R$ sit on the control polygon's edges, not on the curve (worked example 1: $Q = (1, 2)$ and $R = (5, 6)$ are both off the red curve). Only $C(t)$ is on the curve, plus the two end control points.
+6. **Working left-to-right on the screen instead of in $P_0 \to P_1 \to P_2$ order.** "A quarter along" means from the first point of the pair toward the second (worked example 3, where $P_0$ is on the right). Labelling by screen position swaps $Q$ and $R$ on a backwards curve and moves $C$ to the wrong end of the arch.
+
+## Limits: what three steps cannot do
+<!-- bite: a3f42396-717d-4bd9-9aa8-9531e9519cad -->
+
+- **This is only the quadratic case.** Three control points, two helper lines, one bend. Each extra control point adds a whole layer of blends — the cubic in [[computer-graphics/20-curves-2|Curves 2]] and [[computer-graphics/21-curves-3|Curves 3]] — and the three steps here do not scale to long curves by themselves.
+- **The curve does not pass through its middle points.** $P_1$ (and every interior control point of a longer Bézier) only pulls. If a curve must pass through every given point, that is a different family — [[computer-graphics/23-curves-5|Curves 5]].
+- **$t$ outside $[0, 1]$ leaves the designed curve.** The helper points slide past the ends of their segments and the blends stop being mixes inside the points. [[computer-graphics/20-curves-2|Curves 2]] shows where that extrapolation swings.
 
 ## Check your understanding
 <!-- bite: 424e062a-4fa2-45ab-ac0d-54c63dc0fbfd -->
@@ -332,6 +453,15 @@ Work each one out on paper first, then type your answer.
 
    </details>
 
+5. <!-- q: gap id="61069b8d" answers="2;-1" -->
+   Fill in the gaps. A quadratic Bézier has P₀ = (6, 0), P₁ = (2, -2), P₂ = (-2, 0) — listed right to left, with a negative control point. At t = 0.5, the curve point is (___, ___).
+
+   <details><summary>Answer</summary>
+
+   (2, -1). Q = midpoint of P₀P₁ = (4, -1). R = midpoint of P₁P₂ = (0, -1). C = midpoint of Q and R = (2, -1). Direction and signs, same blends.
+
+   </details>
+
 ## Practice: independent tasks
 <!-- bite: abc3d93c-fc18-4056-b259-7815841dfb9d -->
 
@@ -356,3 +486,5 @@ You can build a point on a 3-point Bézier from three line steps, say why Q and 
 **Level:** Beginner. **Covers:** what a Bézier curve is; from a line to a curve; the three line steps ("lerp of lerps") with numbers; fixed and temporary end points; freezing $t$; why $C(t)$ lies on $QR$; why the curve bends (three walkers, the rounded corner); and what $C(t)$ means.
 
 Part 1 of 5 on curves, in Part 1 of the course, after [[computer-graphics/18-chaikins-algorithm|note 18]]. Added in November 2026 from the author's study conversation on Bézier curves: the running example $P_0 = (0, 0)$, $P_1 = (2, 4)$, $P_2 = (4, 0)$, the frozen-$t$ table, the walkers and the rounded corner are all from it. The everyday picture and terms came from the earlier single curves note, which this part and the next four replaced.
+
+Brought to standard on 2026-12-12: five formula-first worked examples, each pictured (a plain case at $t = \frac{1}{4}$; the two ends at $t = 0$ and $t = 1$; backwards control points; a negative control point; collinear controls), with pictures asserted in `scripts/diagrams/cg_more_examples.py` (`curves_lesson_19()`); quiz taken from 9 to 10 questions; pitfalls from 4 to 6; and a limits bite. The lesson is over the usual length rule and was left whole for the author's call on splitting.

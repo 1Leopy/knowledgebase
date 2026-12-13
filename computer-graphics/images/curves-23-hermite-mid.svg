@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" role="img">
+<title>Hermite curve from (0, 0) with tangent (0, 6) to (6, 0) with tangent (0, -6). At t = 1/2 the basis weights are 1/2, 1/8, 1/2, -1/8 and the point is (3, 1.5). The green dots are the matching cubic Bezier controls (0, 2) and (6, 2)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="60.0" y1="380.0" x2="60.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="60.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="108.0" y1="380.0" x2="108.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="108.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="156.0" y1="380.0" x2="156.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="156.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="204.0" y1="380.0" x2="204.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="204.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="252.0" y1="380.0" x2="252.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="252.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="300.0" y1="380.0" x2="300.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="300.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="348.0" y1="380.0" x2="348.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="348.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="396.0" y1="380.0" x2="396.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="396.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="444.0" y1="380.0" x2="444.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="444.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="492.0" y1="380.0" x2="492.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="492.0" y="395.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="60.0" y1="380.0" x2="492.0" y2="380.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="384.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-3</text>
+<line x1="60.0" y1="332.0" x2="492.0" y2="332.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="336.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="60.0" y1="284.0" x2="492.0" y2="284.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="288.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="60.0" y1="236.0" x2="492.0" y2="236.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="240.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="60.0" y1="188.0" x2="492.0" y2="188.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="192.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="60.0" y1="140.0" x2="492.0" y2="140.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="144.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="60.0" y1="92.0" x2="492.0" y2="92.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="96.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="60.0" y1="44.0" x2="492.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="53.0" y="48.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<path d="M 108.0 236.0 L 108.5 229.0 L 110.1 222.3 L 112.6 216.0 L 116.1 210.1 L 120.4 204.5 L 125.5 199.3 L 131.4 194.4 L 138.0 189.9 L 145.2 185.8 L 153.0 182.0 L 161.4 178.6 L 170.2 175.5 L 179.5 172.8 L 189.1 170.5 L 199.1 168.5 L 209.4 166.9 L 219.8 165.6 L 230.5 164.7 L 241.2 164.2 L 252.0 164.0 L 262.8 164.2 L 273.5 164.7 L 284.2 165.6 L 294.6 166.9 L 304.9 168.5 L 314.9 170.5 L 324.5 172.8 L 333.8 175.5 L 342.6 178.6 L 351.0 182.0 L 358.8 185.8 L 366.0 189.9 L 372.6 194.4 L 378.5 199.3 L 383.6 204.5 L 387.9 210.1 L 391.4 216.0 L 393.9 222.3 L 395.5 229.0 L 396.0 236.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<defs><marker id="m9aa5b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa5b1"/></marker></defs>
+<line x1="108.0" y1="236.0" x2="108.0" y2="140.0" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m9aa5b1)"/>
+<line x1="396.0" y1="236.0" x2="396.0" y2="332.0" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m9aa5b1)"/>
+<defs><marker id="mf59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<line x1="108.0" y1="236.0" x2="108.0" y2="92.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#mf59e0b)"/>
+<line x1="396.0" y1="236.0" x2="396.0" y2="380.0" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#mf59e0b)"/>
+<circle cx="108.0" cy="236.0" r="6" fill="#3b82f6" stroke="none"/>
+<text x="116.0" y="256.0" font-size="12" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">(0, 0)</text>
+<circle cx="396.0" cy="236.0" r="6" fill="#3b82f6" stroke="none"/>
+<text x="404.0" y="256.0" font-size="12" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">(6, 0)</text>
+<circle cx="108.0" cy="140.0" r="5" fill="#059669" stroke="none"/>
+<circle cx="396.0" cy="140.0" r="5" fill="#059669" stroke="none"/>
+<text x="120.0" y="130.0" font-size="10" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Bezier control (0, 2) = P0 + m0/3</text>
+<circle cx="252.0" cy="164.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="262.0" y="152.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">H(1/2) = (3, 1.5)</text>
+<text x="320.0" y="24.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Hermite: endpoints plus tangents. Orange arrows: half the tangents m0, m1.</text>
+<text x="320.0" y="430.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Grey dashed: m/3, landing on the matching Bezier controls (green). Same curve, two descriptions.</text>
+</svg>

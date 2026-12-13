@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 499 478" width="499" height="478" role="img">
+<title>Cubic formula at t = 1/4. Weights 27/64, 27/64, 9/64, 1/64 from row 3 of Pascal triangle times (1-t) and t powers. The point is (1.25, 4.5)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="55.0" y1="422.0" x2="55.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="55.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="97.0" y1="422.0" x2="97.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="97.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="139.0" y1="422.0" x2="139.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="139.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="181.0" y1="422.0" x2="181.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="181.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="223.0" y1="422.0" x2="223.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="223.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="265.0" y1="422.0" x2="265.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="265.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="307.0" y1="422.0" x2="307.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="307.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="349.0" y1="422.0" x2="349.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="349.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="391.0" y1="422.0" x2="391.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="391.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="433.0" y1="422.0" x2="433.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="433.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="475.0" y1="422.0" x2="475.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="475.0" y="437.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="55.0" y1="422.0" x2="475.0" y2="422.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="426.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="55.0" y1="380.0" x2="475.0" y2="380.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="384.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="55.0" y1="338.0" x2="475.0" y2="338.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="342.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="55.0" y1="296.0" x2="475.0" y2="296.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="300.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="55.0" y1="254.0" x2="475.0" y2="254.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="258.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="55.0" y1="212.0" x2="475.0" y2="212.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="216.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="55.0" y1="170.0" x2="475.0" y2="170.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="174.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="55.0" y1="128.0" x2="475.0" y2="128.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="132.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="55.0" y1="86.0" x2="475.0" y2="86.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="90.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="55.0" y1="44.0" x2="475.0" y2="44.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="48.0" y="48.0" font-size="10" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<path d="M 97.0 422.0 L 97.0 86.0 L 433.0 86.0 L 433.0 422.0" stroke="#9aa5b1" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M 97.0 422.0 L 97.4 401.4 L 98.7 381.8 L 100.8 362.9 L 103.6 345.0 L 107.2 327.9 L 111.4 311.8 L 116.4 296.4 L 121.9 282.0 L 128.0 268.4 L 134.7 255.8 L 141.8 243.9 L 149.5 233.0 L 157.6 222.9 L 166.1 213.8 L 174.9 205.4 L 184.1 198.0 L 193.6 191.4 L 203.3 185.8 L 213.3 180.9 L 223.4 177.0 L 233.7 173.9 L 244.0 171.8 L 254.5 170.4 L 265.0 170.0 L 275.5 170.4 L 286.0 171.8 L 296.3 173.9 L 306.6 177.0 L 316.7 180.9 L 326.7 185.8 L 336.4 191.4 L 345.9 198.0 L 355.1 205.4 L 363.9 213.8 L 372.4 222.9 L 380.5 233.0 L 388.2 243.9 L 395.3 255.8 L 402.0 268.4 L 408.1 282.0 L 413.6 296.4 L 418.6 311.8 L 422.8 327.9 L 426.4 345.0 L 429.2 362.9 L 431.3 381.8 L 432.6 401.4 L 433.0 422.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<path d="M 97.0 338.0 L 181.0 86.0 L 433.0 170.0" stroke="#f59e0b" stroke-width="2" fill="none"/>
+<circle cx="97.0" cy="338.0" r="4.5" fill="#f59e0b" stroke="none"/>
+<circle cx="181.0" cy="86.0" r="4.5" fill="#f59e0b" stroke="none"/>
+<circle cx="433.0" cy="170.0" r="4.5" fill="#f59e0b" stroke="none"/>
+<path d="M 118.0 275.0 L 244.0 107.0" stroke="#059669" stroke-width="2" fill="none"/>
+<circle cx="118.0" cy="275.0" r="4.5" fill="#059669" stroke="none"/>
+<circle cx="244.0" cy="107.0" r="4.5" fill="#059669" stroke="none"/>
+<circle cx="97.0" cy="422.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<text x="105.0" y="414.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P0 (0, 0)</text>
+<circle cx="97.0" cy="86.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<text x="105.0" y="78.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P1 (0, 8)</text>
+<circle cx="433.0" cy="86.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<text x="441.0" y="78.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P2 (8, 8)</text>
+<circle cx="433.0" cy="422.0" r="5.5" fill="#3b82f6" stroke="none"/>
+<text x="441.0" y="414.0" font-size="11" fill="#3b82f6" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P3 (8, 0)</text>
+<circle cx="149.5" cy="233.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="159.5" y="251.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">C (1.25, 4.5)</text>
+<text x="249.5" y="24.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Cubic formula at t = 1/4</text>
+<text x="249.5" y="466.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Weights at t = 1/4: 27/64, 27/64, 9/64, 1/64. Sum = 64/64 = 1. Point = (1.25, 4.5).</text>
+</svg>
