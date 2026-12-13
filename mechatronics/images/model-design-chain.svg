@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" role="img">
+<title>A complete sensor system built stage by stage: measurand, sensor, signal conditioning, analogue-to-digital converter, and reading. Each stage has its own budget - range, sensitivity, resolution and error - and the design is checking every stage, not just the sensor</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="25.0" y="95.0" width="115.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.2"/>
+<text x="82.0" y="132.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">measurand</text>
+<line x1="142.0" y1="126.0" x2="158.0" y2="126.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="160.0" y="95.0" width="115.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.2"/>
+<text x="217.0" y="132.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">sensor</text>
+<line x1="277.0" y1="126.0" x2="293.0" y2="126.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="295.0" y="95.0" width="115.0" height="62.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2" fill-opacity="0.2"/>
+<text x="352.0" y="132.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">conditioning</text>
+<line x1="412.0" y1="126.0" x2="428.0" y2="126.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="430.0" y="95.0" width="115.0" height="62.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2" fill-opacity="0.2"/>
+<text x="487.0" y="132.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">ADC</text>
+<line x1="547.0" y1="126.0" x2="563.0" y2="126.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="565.0" y="95.0" width="115.0" height="62.0" fill="#059669" stroke="#059669" stroke-width="2" fill-opacity="0.2"/>
+<text x="622.0" y="132.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">reading</text>
+<text x="82.0" y="190.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">what, exactly?</text>
+<text x="217.0" y="190.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">range + sensitivity</text>
+<text x="352.0" y="190.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">gain, noise, offset</text>
+<text x="487.0" y="190.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">bits give the step</text>
+<text x="622.0" y="190.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">units + meaning</text>
+<text x="350.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">design the whole chain, stage by stage</text>
+<text x="350.0" y="235.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">a weak stage spoils strong stages before and after it</text>
+</svg>

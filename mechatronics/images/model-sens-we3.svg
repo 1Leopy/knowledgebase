@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Reverse sensitivity in worked example 3 of lesson 6: sensitivity 25 mV per degree, temperature change 16 degrees, so output change is 400 mV, that is 0.4 V</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="200.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">output change</text>
+<rect x="210.0" y="110.0" width="300.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="518.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">400 mV = 0.4 V</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: output change from sensitivity</text>
+<text x="320.0" y="190.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">change in output = S x change in input</text>
+<text x="320.0" y="220.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">= 25 mV per degree x 16 degrees = 400 mV</text>
+</svg>

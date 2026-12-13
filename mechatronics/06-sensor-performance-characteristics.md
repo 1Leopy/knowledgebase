@@ -55,6 +55,57 @@ Sensitivity is the **slope** of the output–input graph. If the sensor were per
 
 When the real curve bends away from the line, the sensitivity is not the same everywhere, and a single number S is only an approximation. Non-linearity is usually quoted as the biggest gap, as a percentage of full scale.
 
+## Worked example 1: sensitivity, the plain case
+<!-- bite: fd6ac149-d6e4-4454-b4c3-566d94a3113b -->
+
+**Formula.** Sensitivity is the change in output divided by the change in input:
+
+$$S = \frac{\Delta\,\text{output}}{\Delta\,\text{input}}$$
+
+**Knowns:** $0.4\ \text{V}$ at $50\ \text{kPa}$ and $2.4\ \text{V}$ at $250\ \text{kPa}$. **Want:** $S = ?$
+
+**Put in the values:** $\Delta\,\text{output} = 2.0\ \text{V}$ and $\Delta\,\text{input} = 200\ \text{kPa}$, so $S = 2.0 / 200 = \mathbf{10\ \text{mV/kPa}}$. Notice the two subtractions come first — sensitivity is built from *changes*, never from single readings.
+
+![Worked example 1: a pressure sensor gives 0.4 V at 50 kPa and 2.4 V at 250 kPa, so sensitivity is the change 2.0 V over the change 200 kPa, which is 10 mV per kPa](images/model-sens-we1.svg)
+
+## Worked example 2: the falling-output slip case
+<!-- bite: 3665fdd5-19e7-4af8-890f-14a8d2be6a1e -->
+
+**Formula.** The same $S = \Delta\,\text{output} / \Delta\,\text{input}$ — but here the output *falls* as the input rises, and the sign carries that information.
+
+**Knowns:** $4.8\ \text{V}$ at $0\ \text{mm}$ and $1.2\ \text{V}$ at $60\ \text{mm}$. **Want:** $S = ?$
+
+**Put in the values:** $S = (1.2 - 4.8) / 60 = -3.6 / 60 = \mathbf{-60\ \text{mV/mm}}$. The magnitude is $60\ \text{mV/mm}$; the minus sign is not an error to tidy away, it is the sentence "more displacement, less voltage". Dropping it would make the controller steer exactly backwards.
+
+![Worked example 2: a displacement sensor falls from 4.8 V at 0 mm to 1.2 V at 60 mm, so sensitivity is (1.2 - 4.8) / 60 = -60 mV per mm; the minus sign says the output falls](images/model-sens-we2.svg)
+
+## Worked example 3: output change from a known sensitivity (rearranged)
+<!-- bite: 767a97bd-3981-4ca2-b23c-50a92196228d -->
+
+**Formula.** Rearranging $S = \Delta\,\text{output} / \Delta\,\text{input}$ the other way: $\Delta\,\text{output} = S \times \Delta\,\text{input}$.
+
+**Knowns:** $S = 25\ \text{mV}/^\circ\text{C}$, temperature change $= 16\ ^\circ\text{C}$. **Want:** output change $= ?$
+
+**Put in the values:** $25 \times 16 = \mathbf{400\ \text{mV}}$, which is $0.4\ \text{V}$. This direction is the everyday one: the datasheet gives you $S$, the world gives you a temperature change, and you predict the voltage before you ever wire it up.
+
+![Worked example 3: sensitivity 25 mV per degree times a change of 16 degrees gives an output change of 400 mV, that is 0.4 V](images/model-sens-we3.svg)
+
+## Worked example 4: non-linearity as a percentage of full scale
+<!-- bite: 6e343413-bf22-4eaf-834e-34d7e656bb27 -->
+
+**Formula.** Non-linearity compares the biggest gap between the real curve and the ideal line with the full-scale output span:
+
+$$\text{non-linearity} = \frac{\text{gap}}{\text{full-scale span}} \times 100\ \%$$
+
+**Knowns:** gap $= 0.08\ \text{V}$ at the worst point, full-scale span $= 4.0\ \text{V}$. **Want:** non-linearity $= ?$
+
+**Put in the values:** $0.08 / 4.0 \times 100 = \mathbf{2\ \%\ \text{of full scale}}$. Quoting it against full scale (not against the reading at that point) is the convention that makes datasheets comparable: $2\ \%$ means the same fraction of the whole range, wherever you read it.
+
+## Seeing worked example 4
+<!-- bite: 818dad07-a653-45b1-b1ad-dfd5f9cbd62e -->
+
+![Worked example 4: the real curve sits 0.08 V from the ideal line at its worst point while the full-scale span is 4.0 V, so non-linearity is 0.08 / 4.0 = 2 percent of full scale](images/model-sens-we5.svg)
+
 ## Resolution
 <!-- bite: 90333cbe-ac1c-4e75-8b91-a5fe20b0105c -->
 
@@ -79,6 +130,22 @@ It is often quoted as a percentage. If an oven is truly at 200 °C and the senso
 The error is how far a reading lands from the true value, the centre of each target. Accuracy is about that distance; how tightly the readings cluster is precision, a separate thing.
 
 ![Four dartboard targets showing low and high accuracy against low and high precision: scattered-and-off-centre, scattered-around-centre, tight-but-off-centre, and tight-and-on-centre](images/mecha-accuracy-precision.svg)
+
+## Worked example 5: error as a percentage, with its sign
+<!-- bite: baa3892a-d4d0-4545-99db-28979a4ee187 -->
+
+**Formula.** Error is measured minus true, and as a percentage it divides by the true value:
+
+$$\text{error} = \text{measured} - \text{true}, \qquad \text{error}\ \% = \frac{\text{error}}{\text{true}} \times 100$$
+
+**Knowns:** true value $75.0\ ^\circ\text{C}$, reading $73.5\ ^\circ\text{C}$. **Want:** error and error $\% = ?$
+
+**Put in the values:** error $= 73.5 - 75.0 = \mathbf{-1.5\ ^\circ\text{C}}$, and $-1.5 / 75.0 \times 100 = \mathbf{-2.0\ \%}$. The negative sign says the sensor reads *low*. Dividing by the reading instead of the true value is the slip to watch for — the denominator is always the truth you are comparing against.
+
+## Seeing worked example 5
+<!-- bite: 74a86b1e-6547-49c6-9fa7-ff068e8e8f2c -->
+
+![Worked example 5: true value 75.0 degrees, reading 73.5 degrees; error = 73.5 - 75.0 = -1.5 degrees, which is -2.0 percent of the true value, so the sensor reads low](images/model-sens-we4.svg)
 
 ## Precision
 <!-- bite: 9737ce60-0808-4466-bad4-7f5dbf74c394 -->
@@ -130,6 +197,15 @@ The notes finish the list with three more:
 - **Swapping sensitivity and resolution.** A sensor can give a big output per degree (sensitive) and still be unable to notice a 0.01 degree change (coarse resolution).
 - **Dropping the units of sensitivity.** "S = 0.01" means nothing; "10 mV/°C" does.
 - **Thinking calibration fixes everything.** It removes a fixed offset (sensor B), not random scatter.
+- **Throwing away the minus sign.** A falling output (worked example 2) or a reading below the truth (worked example 5) carries its sign as information. Report the magnitude *and* the direction.
+- **Dividing error by the reading.** Error percentage divides by the *true* value. With reading $73.5$ and true $75.0$ the answer is $-2.0\ \%$, not $-2.04\ \%$ — close here, but the habit matters when the error is large.
+
+## Limits: one number never describes a whole sensor
+<!-- bite: 47b89bef-c42c-4908-953d-e589d22a1912 -->
+
+- **Sensitivity is local.** Where the curve bends, $S$ changes; the $10\ \text{mV}/^\circ\text{C}$ from the straight part is an approximation elsewhere, which is exactly what non-linearity %FS is warning you about.
+- **Accuracy needs a referee.** A sensor cannot grade its own accuracy. Every accuracy claim is only as good as the better instrument it was calibrated against.
+- **Resolution is not accuracy.** A display stepping by $0.1\ ^\circ\text{C}$ can still sit $2\ ^\circ\text{C}$ away from the truth — fine steps, wrong place. Check both numbers, on the datasheet, in that order.
 
 ## Check your understanding
 <!-- bite: 4c0311fd-f859-41e0-b5a4-f7a2dfcfd82b -->
@@ -207,6 +283,38 @@ Try each one before you open the answer.
    <details><summary>Answer</summary>
 
    Backlash. The gears have a little slack between their teeth. When the direction reverses, the driving gear first moves through that slack without moving the output gear, so the output lags and the reading comes back short. It can be reduced with anti-backlash (spring-loaded) gears or by putting the sensor directly on the shaft.
+
+   </details>
+
+## Check your understanding: worked problems
+<!-- bite: 1d602f20-67b2-4c47-8623-90bef099815d -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="7fbe04fc" answer="20" tolerance="0.01" -->
+   A temperature sensor gives $0.3\ \text{V}$ at $20\ ^\circ\text{C}$ and $1.7\ \text{V}$ at $90\ ^\circ\text{C}$. What is its sensitivity, in mV/°C?
+
+   <details><summary>Answer</summary>
+
+   $S = (1.7 - 0.3) / (90 - 20) = 1.4 / 70 = 0.020\ \text{V}/^\circ\text{C} = \mathbf{20\ \text{mV}/^\circ\text{C}}$.
+
+   </details>
+
+2. <!-- q: exact id="197af470" answer="-3.6" tolerance="0.01" -->
+   A bath is truly at $50\ ^\circ\text{C}$ and the sensor reads $48.2\ ^\circ\text{C}$. What is the error as a percentage of the true value? (Give the signed number only.)
+
+   <details><summary>Answer</summary>
+
+   Error $= 48.2 - 50 = -1.8\ ^\circ\text{C}$; $-1.8 / 50 \times 100 = \mathbf{-3.6\ \%}$ (it reads low).
+
+   </details>
+
+3. <!-- q: exact id="85db3dbc" answer="2" tolerance="0.01" -->
+   A sensor's real output departs from its ideal line by at most $0.05\ \text{V}$, and its full-scale output span is $2.5\ \text{V}$. What is its non-linearity, in percent of full scale?
+
+   <details><summary>Answer</summary>
+
+   $0.05 / 2.5 \times 100 = \mathbf{2\ \%\ \text{FS}}$.
 
    </details>
 

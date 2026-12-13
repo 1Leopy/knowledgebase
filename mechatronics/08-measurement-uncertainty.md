@@ -190,6 +190,52 @@ Z is the long side of a triangle whose other sides are R and the net reactance. 
 
 ![The RLC impedance as a right-angled triangle at 50 hertz: the resistance R = 2000 ohms along the bottom, the net reactance X_L minus X_C = minus 385.3 ohms at right angles, and the impedance Z = 2036.8 ohms as the long side. Because R is so much longer than the reactance, Z is nearly equal to R, which is why the resistance dominates the uncertainty](images/sweep-impedance-triangle.svg)
 
+## Worked example 3: electrical power, where a square wins
+<!-- bite: c5cc8e07-9f38-49cf-9a84-e7096b6fba95 -->
+
+A fresh power-rule case, with a squared variable — the shape that surprises people.
+
+**Formula.** $P = V^2 / R$, so $P \propto V^2 R^{-1}$ and the power rule applies with powers $2$ and $-1$:
+
+$$\frac{\delta P}{P} = \sqrt{\left(2\frac{\delta V}{V}\right)^2 + \left(1\frac{\delta R}{R}\right)^2}$$
+
+**Knowns:** $V = 12\ \text{V} \pm 2\ \%$, $R = 48\ \Omega \pm 3\ \%$. **Want:** $P$ and $\delta P = ?$
+
+**Put in the values:** $P = 12^2 / 48 = 3\ \text{W}$. Component errors: voltage $2 \times 2\ \% = 4\ \%$, resistance $1 \times 3\ \% = 3\ \%$, combined $\sqrt{4^2 + 3^2} = 5\ \%$, so $\delta P = 3 \times 0.05 = \mathbf{0.15\ \text{W}}$ and $\mathbf{P = 3.00 \pm 0.15\ \text{W}}$. The voltage wins although its own percentage is smaller — it is squared, and the square doubles its share.
+
+## Seeing worked example 3
+<!-- bite: 42dd626d-bde5-4f81-a4c4-6eb014b16631 -->
+
+![Worked example 3: power P = V squared / R is 3 W; the voltage term contributes 4 percent and the resistance 3 percent, combining to 5 percent, so P = 3.00 plus or minus 0.15 W](images/model-power-we3.svg)
+
+## Worked example 4: parallel resistors, partial derivatives again
+<!-- bite: 74df7458-6b37-40f8-8505-4c051fc50fe3 -->
+
+**Formula.** Two resistors in parallel combine as $R_p = 1 / (1/R_1 + 1/R_2)$ — a sum of reciprocals, so the power rule does not apply. Use the general rule. Differentiating gives the sensitivities $\partial R_p / \partial R_1 = (R_p / R_1)^2$ and $\partial R_p / \partial R_2 = (R_p / R_2)^2$.
+
+**Knowns:** $R_1 = R_2 = 100\ \Omega$, each $\pm 5\ \Omega$. **Want:** $R_p$ and $\delta R_p = ?$
+
+**Put in the values:** $R_p = 1 / (1/100 + 1/100) = 50\ \Omega$. Each sensitivity is $(50/100)^2 = 0.25$, so each term is $0.25 \times 5 = 1.25\ \Omega$, and $\delta R_p = \sqrt{1.25^2 + 1.25^2} = \mathbf{1.77\ \Omega}$. So $\mathbf{R_p = 50.0 \pm 1.77\ \Omega}$, about $3.5\ \%$ — better than either resistor's $5\ \%$, because paralleling averages the errors down.
+
+## Seeing worked example 4
+<!-- bite: a79485a4-5f0f-4ee2-9c68-3ebd0e455d08 -->
+
+![Worked example 4: two 100 ohm resistors in parallel, each plus or minus 5 ohms, give 50 ohms; each sensitivity is 0.25, each term 1.25 ohms, combined uncertainty 1.77 ohms](images/model-parallel-we4.svg)
+
+## Worked example 5: a plain sum uses absolute uncertainties
+<!-- bite: 9047ce0a-23b5-452f-8cce-76ea4c49fbc1 -->
+
+**Formula.** For a sum $S = x + y + z$ every partial derivative is $1$, so the general rule becomes $\delta S = \sqrt{\delta x^2 + \delta y^2 + \delta z^2}$ — with the *absolute* uncertainties, because the result is a sum in the same units.
+
+**Knowns:** $x = 10 \pm 0.2$, $y = 20 \pm 0.3$, $z = 30 \pm 0.4$ (same units). **Want:** $S$ and $\delta S = ?$
+
+**Put in the values:** $S = 60$, and $\delta S = \sqrt{0.2^2 + 0.3^2 + 0.4^2} = \sqrt{0.29} = \mathbf{0.54}$. So $\mathbf{S = 60 \pm 0.54}$. The slip this guards against: converting to percentages here. Percentages belong to products and quotients; adding metres to metres adds their absolute errors.
+
+## Seeing worked example 5
+<!-- bite: c49cd72d-8ebe-4a2e-80f3-e2604a2e9985 -->
+
+![Worked example 5: the sum 10 + 20 + 30 = 60 with absolute uncertainties 0.2, 0.3 and 0.4 combines to plus or minus 0.54 by root-sum-square](images/model-sum-we5.svg)
+
 ## Terms used in error propagation
 <!-- bite: b462a05a-8034-47e5-bad2-3265ae01e724 -->
 
@@ -207,6 +253,14 @@ Z is the long side of a triangle whose other sides are R and the net reactance. 
 - **Using the power rule on a sum.** It only works for products and quotients — use partial derivatives for Z.
 - **Forgetting to convert the final answer back.** The power rule gives δR/R; multiply by R to get δR.
 - **Not stating assumptions.** If the question leaves out a value (the frequency), assume a sensible one and say so.
+- **Using percentages on a sum (or absolutes on a product).** Sums add absolute uncertainties (worked example 5); products and quotients work in relative ones (worked examples 1–3). Picking the wrong kind is now a named slip, because between them they cover most exam formulas.
+
+## Limits: what root-sum-square quietly assumes
+<!-- bite: ee6b0e9d-0dca-4a3f-9fd7-e185bcfe55a1 -->
+
+- **Independent errors.** Root-sum-square assumes the mistakes do not march together. If one cause moves two measurements the same way (the same warm room lengthening both tapes), the true uncertainty sits between the root-sum-square and the worst-case sum — state which you assumed.
+- **Small uncertainties.** The partial-derivative rule is a straight-line approximation around the measured values. It is sound for the few-percent uncertainties in this lesson and gets shaky for large ones.
+- **$\pm$ is a statement, not a guarantee.** A "$\pm 2\ \%$" from a datasheet may be a worst case, a standard deviation or a typical figure. The propagation arithmetic is only as honest as the $\pm$ values fed into it.
 
 ## Check your understanding
 <!-- bite: b75ac614-ead0-43de-8304-b00621c5f181 -->
@@ -295,6 +349,24 @@ Two longer ones, in the exam's style.
 
    </details>
 
+3. <!-- q: exact id="0ede7616" answer="3.5355" sigfigs="2" -->
+   Two resistors in parallel: $R_1 = R_2 = 200\ \Omega$, each $\pm 10\ \Omega$. Their parallel combination is $R_p = 1/(1/R_1 + 1/R_2)$. What is the uncertainty in $R_p$, in ohms? (Each sensitivity $\partial R_p/\partial R_i = (R_p/R_i)^2$.)
+
+   <details><summary>Answer</summary>
+
+   $R_p = 100\ \Omega$. Each sensitivity is $(100/200)^2 = 0.25$, so each term is $0.25 \times 10 = 2.5\ \Omega$, and $\delta R_p = \sqrt{2.5^2 + 2.5^2} = \mathbf{3.5\ \Omega}$ (root-sum-square, partial derivatives — not the power rule, which fails on a sum of reciprocals).
+
+   </details>
+
+4. <!-- q: exact id="6f4c35d4" answer="2.2361" sigfigs="2" -->
+   Density is $\rho = m/V$ with $m = 2.00 \pm 0.02\ \text{kg}$ and $V = 0.500 \pm 0.010\ \text{m}^3$. What is the relative uncertainty in $\rho$, in percent?
+
+   <details><summary>Answer</summary>
+
+   Relative uncertainties: $m$ $0.02/2.00 = 1\ \%$, $V$ $0.010/0.500 = 2\ \%$, each power $1$. $\delta\rho/\rho = \sqrt{1^2 + 2^2} = \sqrt5 = \mathbf{2.2\ \%}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 7d0a67b7-7474-4fd5-a685-6e8a7a553b6d -->
 
@@ -302,9 +374,9 @@ You are done when you can state the propagation rule in words, apply the power r
 
 Recap: $\delta R = \sqrt{\sum (\partial R/\partial x_i \cdot \delta x_i)^2}$; for $R = k x^a y^b z^c$, $\delta R/R = \sqrt{(a\,\delta x/x)^2 + (b\,\delta y/y)^2 + (c\,\delta z/z)^2}$; powers multiply a measurement's share, so squared quantities dominate.
 
-This closes section B.
+Section B continues with the sensors themselves, one measurand at a time.
 
-**Next:** section C starts modelling the machines themselves: [[mechatronics/13-mechanical-system-elements|Mechanical System Elements]] introduces the mass, spring and damper that every mechanical model is built from.
+**Next:** [[mechatronics/09-measuring-temperature|Measuring Temperature]] takes the performance numbers from this section to real devices: thermocouples, RTDs and thermistors, and the calculations each one asks of you. (Section C, modelling, still starts at lesson 13 — it waits its turn.)
 
 ## Related
 <!-- bite: b0cf99ba-50cf-4e83-89e1-25662ab49414 -->
@@ -315,6 +387,6 @@ This closes section B.
 ## About this lesson
 <!-- bite: e94cd797-0785-4f5f-a167-9b3c7ca9fc1b -->
 
-**Level:** intermediate; uses powers, roots and partial derivatives. It covers the error-propagation rule, the power-rule shortcut, component errors, and partial derivatives for a formula with a sum. Worked examples are the exam's robot-speed and discharge-coefficient problems, and the RLC impedance with an assumed 50 Hz. It is lesson 8, the last of section B. It was written after the modelling lessons, but it belongs with the sensors, and since 2026-12-01 its number says so. All numbers are checked in `scripts/diagrams/mechatronics.py`.
+**Level:** intermediate; uses powers, roots and partial derivatives. It covers the error-propagation rule, the power-rule shortcut, component errors, and partial derivatives for a formula with a sum. Worked examples are the exam's robot-speed and discharge-coefficient problems, and the RLC impedance with an assumed 50 Hz. It is lesson 8, in section B, before the four lessons on measuring temperature, vibration, pressure and designing a sensor system. All numbers are checked in `scripts/diagrams/mechatronics.py`.
 
 **Source:** University of Lagos SSG 415 exam question banks (2025/26 and 2020/21 Question 3 on rotational-speed uncertainty; 2023/24 Question 3 on RLC impedance; 2024/25 Question 3 on the discharge coefficient) and the SSG 415 tutorial practice questions (Question 6).

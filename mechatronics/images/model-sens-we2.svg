@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Falling output in worked example 2 of lesson 6: a displacement sensor gives 4.8 V at 0 mm and 1.2 V at 60 mm, so sensitivity is (1.2 - 4.8) / 60 = -0.06 V per mm, a magnitude of 60 mV per mm</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="120.0" y1="270.0" x2="480.0" y2="270.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="120.0" y1="270.0" x2="120.0" y2="80.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="300.0" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">displacement (mm)</text>
+<text x="86" y="175.0" font-size="12" fill="#1f2933" transform="rotate(-90 86 175.0)" text-anchor="middle">output (V)</text>
+<polyline points="120.0,104.2 428.6,228.5" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="120.0" cy="104.2" r="6" fill="#dc2626" stroke="none"/>
+<text x="120.0" y="90.2" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4.8 V</text>
+<circle cx="428.6" cy="228.5" r="6" fill="#dc2626" stroke="none"/>
+<text x="428.6" y="214.5" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1.2 V</text>
+<text x="545.0" y="140.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">S = -3.6 / 60</text>
+<text x="545.0" y="168.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">= -60 mV/mm</text>
+<text x="545.0" y="196.0" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">minus sign: it falls</text>
+<text x="320.0" y="25.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: the falling-output slip case</text>
+</svg>

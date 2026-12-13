@@ -41,10 +41,10 @@ Read in order within a section. The first two sections (fundamentals and sensors
 6. [[mechatronics/06-sensor-performance-characteristics|06 — Sensor Performance Characteristics]]: sensitivity, resolution, accuracy, precision, repeatability, linearity and the rest — the numbers that tell you whether a sensor is good enough.
 7. [[mechatronics/07-choosing-and-classifying-sensors|07 — Choosing and Classifying Sensors]]: the four ways sensors are classified, the criteria you select on, and why the datasheet is the document that decides it.
 8. [[mechatronics/08-measurement-uncertainty|08 — Measurement Uncertainty and Error Propagation]]: working out the uncertainty in a result from the uncertainties of the things you measured to get it.
-9. [[mechatronics/09-measuring-temperature|09 — Measuring Temperature]]: coming soon — thermocouples, RTDs and thermistors.
-10. [[mechatronics/10-measuring-vibration-and-acceleration|10 — Measuring Vibration and Acceleration]]: coming soon — accelerometers and vibration sensors.
-11. [[mechatronics/11-measuring-pressure-and-flow|11 — Measuring Pressure and Flow]]: coming soon — pressure transducers and flow meters.
-12. [[mechatronics/12-designing-a-sensor-system|12 — Designing a Sensor System]]: coming soon — analysing and designing a complete sensor system from sensor to reading.
+9. [[mechatronics/09-measuring-temperature|09 — Measuring Temperature]]: thermocouples, RTDs and thermistors — the three conversions, worked both ways.
+10. [[mechatronics/10-measuring-vibration-and-acceleration|10 — Measuring Vibration and Acceleration]]: accelerometers, charge to voltage, mounting and resonance.
+11. [[mechatronics/11-measuring-pressure-and-flow|11 — Measuring Pressure and Flow]]: pressure transducers and flow meters — the mV/V bridge and the orifice square root.
+12. [[mechatronics/12-designing-a-sensor-system|12 — Designing a Sensor System]]: designing a complete sensor system from sensor to reading, budget by budget.
 
 ### C. Modelling mechanical systems
 
@@ -64,14 +64,14 @@ Read in order within a section. The first two sections (fundamentals and sensors
 20. [[mechatronics/20-karnaugh-maps|20 — Karnaugh Maps and Boolean Minimisation]]: writing a controller's logic as a Boolean function and minimising it with a Karnaugh map, don't-cares and all.
 ### F. Signals, actuators and control
 
-21. [[mechatronics/21-analogue-signal-processing|21 — Analogue Signal Processing]]: coming soon — amplifiers and op-amp circuits that condition a sensor's signal.
-22. [[mechatronics/22-counters-and-timers|22 — Counters and Timers]]: coming soon — counting pulses and timing events in data acquisition.
-23. [[mechatronics/23-labview-for-prototyping|23 — LabVIEW for Prototyping]]: coming soon — building a mechatronic prototype's measurement and control in LabVIEW.
-24. [[mechatronics/24-solenoids-and-relays|24 — Solenoids and Relays]]: coming soon — electromagnetic actuators and switches.
-25. [[mechatronics/25-hydraulic-and-pneumatic-actuators|25 — Hydraulic and Pneumatic Actuators]]: coming soon — cylinders, valves and fluid power.
-26. [[mechatronics/26-smart-actuators|26 — Smart Actuators]]: coming soon — actuators with built-in sensing and control, and smart materials.
-27. [[mechatronics/27-designing-an-actuator-system|27 — Designing an Actuator System]]: coming soon — analysing and designing an actuator system for a load.
-28. [[mechatronics/28-supervisory-and-sequential-control|28 — Supervisory and Sequential Control]]: coming soon — supervisory computers, sequences and PLCs.
+21. [[mechatronics/21-analogue-signal-processing|21 — Analogue Signal Processing]]: amplifiers and op-amp circuits that condition a sensor's signal.
+22. [[mechatronics/22-counters-and-timers|22 — Counters and Timers]]: counting pulses and timing events in data acquisition.
+23. [[mechatronics/23-labview-for-prototyping|23 — LabVIEW for Prototyping]]: building a mechatronic prototype's measurement and control in LabVIEW (dataflow taught by trace, Python equivalent run).
+24. [[mechatronics/24-solenoids-and-relays|24 — Solenoids and Relays]]: electromagnetic actuators and switches.
+25. [[mechatronics/25-hydraulic-and-pneumatic-actuators|25 — Hydraulic and Pneumatic Actuators]]: cylinders, valves and fluid power.
+26. [[mechatronics/26-smart-actuators|26 — Smart Actuators]]: actuators with built-in sensing and control, and smart materials.
+27. [[mechatronics/27-designing-an-actuator-system|27 — Designing an Actuator System]]: analysing and designing an actuator system for a load.
+28. [[mechatronics/28-supervisory-and-sequential-control|28 — Supervisory and Sequential Control]]: supervisory computers, sequences and PLCs.
 
 ### G. Robotic systems
 
@@ -95,9 +95,9 @@ Read in order within a section. The first two sections (fundamentals and sensors
 
 **Level:** second/third-year undergraduate engineering. Built from the author's University of Lagos course materials for **SSG 415 (Mechatronics & Robotic Systems)** and **SSG 515 / SSG 519 (Mechanics and Robotic Systems II)**: lecture notes and slides by Dr John Ogbemhe, whiteboard worked examples, Mechatronics Class Example 1, the Sensors and Transducers notes, the Topic 1–3 deep dives, and the past-exam, tutorial (T_3 to T_6) and quiz question banks from 2020/21 through 2025/26.
 
-**What is here:** 25 written lessons plus 12 coming soon (planned from the SSG 415 outline: four on measuring and sensor design in section B, eight on signals, actuators and control in section F), about 62,000 words, with 60 diagrams. Sections A–F are SSG 415; section G is the SSG 515/519 robotics follow-on. Every end-of-lesson quiz is built from the real question banks or from fresh numbers in the same style, so the practice here is the practice the course sets.
+**What is here:** 37 written lessons (sections A–G all written; section F — signals, actuators and control — planned from the SSG 415 outline), about 122,000 words, with 237 diagrams. Sections A–F are SSG 415; section G is the SSG 515/519 robotics follow-on. Every end-of-lesson quiz is built from the real question banks or from fresh numbers in the same style, so the practice here is the practice the course sets.
 
-**How it is checked:** every calculated number, transfer function, minimal Boolean expression and robotics result is computed and asserted by the diagram scripts before any picture is drawn — `scripts/diagrams/mechatronics.py` (sections A–B), `mechatronics_models.py` (sections C–D: transfer functions, block diagrams and analogous circuits, solved numerically), `mechatronics_logic.py` (section E: a Quine–McCluskey solver) and `mechatronics_robotics.py` (section G: all four inverse-kinematics methods, parallel-manipulator velocities, Lagrangian dynamics, grasp indices, potential fields and the workspace). Run them from the vault root.
+**How it is checked:** every calculated number, transfer function, minimal Boolean expression and robotics result is computed and asserted by the diagram scripts before any picture is drawn — `scripts/diagrams/mechatronics.py` (sections A–B), `mechatronics_models.py` (sections C–D: transfer functions, block diagrams and analogous circuits, solved numerically), `mechatronics_logic.py` (section E minimisation solver, and section F signal/actuator models) and `mechatronics_robotics.py` (section G: all four inverse-kinematics methods, parallel-manipulator velocities, Lagrangian dynamics, grasp indices, potential fields and the workspace). Run them from the vault root.
 
 **Judgement calls worth knowing:**
 

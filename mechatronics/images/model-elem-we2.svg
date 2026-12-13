@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 2 of lesson 13: a spring of stiffness 300 N/m has ends at x1 = 0.02 m and x2 = 0.05 m, so F = K(x1 - x2) = -9 N; the negative sign says the second end is ahead, so the push reverses</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="110.0" y1="250.0" x2="530.0" y2="250.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="110.0" y1="250.0" x2="110.0" y2="110.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="320.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">position along the spring (m)</text>
+<text x="76" y="180.0" font-size="12" fill="#1f2933" transform="rotate(-90 76 180.0)" text-anchor="middle">end position</text>
+<line x1="230.0" y1="230.0" x2="230.0" y2="270.0" stroke="#2563eb" stroke-width="3"/>
+<text x="230.0" y="215.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x1 = 0.02</text>
+<line x1="410.0" y1="230.0" x2="410.0" y2="270.0" stroke="#dc2626" stroke-width="3"/>
+<text x="410.0" y="215.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x2 = 0.05</text>
+<line x1="230.0" y1="250.0" x2="410.0" y2="250.0" stroke="#059669" stroke-width="2.5"/>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: the spring between two moving ends</text>
+<text x="320.0" y="295.0" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">F = 300 x (0.02 - 0.05) = -9 N (end 2 is ahead: the push reverses)</text>
+</svg>

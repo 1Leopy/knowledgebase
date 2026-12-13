@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 2 of lesson 10: an accelerometer and charge amplifier together give 100 millivolts per g; a vibration of 0.8 g gives an 80 millivolt output</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="40.0" y="110.0" width="170.0" height="70.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.22"/>
+<text x="125.0" y="152.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">accelerometer</text>
+<line x1="212.0" y1="145.0" x2="236.0" y2="145.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="240.0" y="110.0" width="170.0" height="70.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2" fill-opacity="0.22"/>
+<text x="325.0" y="152.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">charge amp</text>
+<line x1="412.0" y1="145.0" x2="436.0" y2="145.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="440.0" y="110.0" width="170.0" height="70.0" fill="#059669" stroke="#059669" stroke-width="2" fill-opacity="0.22"/>
+<text x="525.0" y="152.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">0.8 g in, 80 mV out</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: volts after the charge amplifier</text>
+<text x="320.0" y="235.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">V = 100 mV/g x 0.8 g = 80 mV</text>
+</svg>

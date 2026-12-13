@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 1 of lesson 17: block G1 = 2 in series with a parallel pair G2 = 3 and G3 = 1 added at a summing junction, overall gain 2 x (3 + 1) = 8</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="70.0" y="125.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R(s)</text>
+<polyline points="92.0,120.0 150.0,120.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<polygon points="150,120 141.0,124.0 141.0,116.0" fill="#1f2933"/>
+<polyline points="470.0,120.0 546.0,120.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<polygon points="546,120 537.0,124.0 537.0,116.0" fill="#1f2933"/>
+<text x="570.0" y="125.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">C(s)</text>
+<rect x="183.0" y="103.0" width="54" height="34" rx="2" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5"/>
+<text x="210.0" y="125.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<line x1="237.0" y1="120.0" x2="290.0" y2="120.0" stroke="#1f2933" stroke-width="1.8"/>
+<circle cx="292.0" cy="120.0" r="3.5" fill="#1f2933" stroke="none"/>
+<line x1="292.0" y1="120.0" x2="292.0" y2="70.0" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="292.0" y1="120.0" x2="292.0" y2="175.0" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="353.0" y="53.0" width="54" height="34" rx="2" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5"/>
+<text x="380.0" y="75.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<rect x="353.0" y="158.0" width="54" height="34" rx="2" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5"/>
+<text x="380.0" y="180.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<line x1="407.0" y1="70.0" x2="450.0" y2="70.0" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="407.0" y1="175.0" x2="450.0" y2="175.0" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="450.0" y1="70.0" x2="450.0" y2="120.0" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="450.0" y1="175.0" x2="450.0" y2="120.0" stroke="#1f2933" stroke-width="1.8"/>
+<circle cx="470" cy="120" r="11" fill="white" stroke="#1f2933" stroke-width="1.5"/>
+<text x="470.0" y="102.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="470.0" y="144.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 1: series outside, parallel inside</text>
+<text x="320.0" y="255.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C/R = 2 x (3 + 1) = 8</text>
+</svg>

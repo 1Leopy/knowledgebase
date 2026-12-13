@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img">
+<title>Worked example 3 of lesson 17: two loops with numbers. R minus C through G1 = 2, then minus H1 times C with H1 = 0.25, through G2 = 3 to C. C/R = 6/(1 + 6 + 0.75) = 0.774</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="70.0" y="115.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R(s)</text>
+<polyline points="92.0,110.0 190.0,110.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<polygon points="190,110 181.0,114.0 181.0,106.0" fill="#1f2933"/>
+<polyline points="510.0,110.0 586.0,110.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<polygon points="586,110 577.0,114.0 577.0,106.0" fill="#1f2933"/>
+<text x="610.0" y="115.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">C(s)</text>
+<circle cx="170" cy="110" r="11" fill="white" stroke="#1f2933" stroke-width="1.5"/>
+<text x="170.0" y="92.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="156.0" y="132.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">-</text>
+<rect x="233.0" y="93.0" width="54" height="34" rx="2" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5"/>
+<text x="260.0" y="115.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<circle cx="360" cy="110" r="11" fill="white" stroke="#1f2933" stroke-width="1.5"/>
+<text x="360.0" y="92.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="346.0" y="132.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">-</text>
+<rect x="423.0" y="93.0" width="54" height="34" rx="2" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5"/>
+<text x="450.0" y="115.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<polyline points="540.0,110.0 540.0,250.0 170.0,250.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<polygon points="170,250 179.0,246.0 179.0,254.0" fill="#1f2933"/>
+<line x1="170.0" y1="250.0" x2="170.0" y2="122.0" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="360.0" y1="250.0" x2="360.0" y2="235.0" stroke="#1f2933" stroke-width="1.8"/>
+<circle cx="360.0" cy="250.0" r="3.5" fill="#1f2933" stroke="none"/>
+<rect x="238.0" y="233.0" width="54" height="34" rx="2" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5"/>
+<text x="265.0" y="255.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">0.25</text>
+<text x="340.0" y="35.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: signal method, two loops with numbers</text>
+<text x="340.0" y="315.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C = 6R - 6C - 0.75C, so C/R = 6/7.75 = 0.774</text>
+</svg>

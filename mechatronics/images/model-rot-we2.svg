@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 2 of lesson 16: in the J-K-f exam system with T = 10 and damper f = 5, once the shaft has wound up, the assembly keeps turning at omega = T/f = 2 rad/s for ever: the pole at s = 0 at work</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="240.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">steady speed T/f</text>
+<rect x="250.0" y="110.0" width="280.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="538.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">2 rad/s</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: steady turning speed (pole at zero)</text>
+<text x="320.0" y="200.0" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the shaft winds up once, then damper alone balances T</text>
+</svg>

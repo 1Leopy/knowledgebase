@@ -53,6 +53,56 @@ The force you can't see goes in at the bottom; the stretch you can measure comes
 
 ![A spring as a transducer: a spring of stiffness K = 400 N/m hangs from a support; a force F pulls its end down and it stretches by y = 0.05 m. Force in, displacement out: F = K y = 400 times 0.05 = 20 N](images/sweep-spring-transducer.svg)
 
+## Worked example 1: force from a stretch, the plain case
+<!-- bite: b7fe21a6-3cf9-43d9-8a63-053aaed76a95 -->
+
+**Formula.** The force in a spring grows in proportion to its stretch:
+
+$$F = K\,y$$
+
+**Knowns:** $K = 250\ \text{N/m}$, $y = 0.12\ \text{m}$. **Want:** $F = ?$
+
+**Put in the values:** $F = 250 \times 0.12 = \mathbf{30\ \text{N}}$. So a stretch you can measure with a ruler tells you a force of 30 N — that is the whole transducer trick, in one line.
+
+![Worked example 1: a spring of stiffness 250 N per metre stretched by 0.12 m, so the force F = K y = 250 times 0.12 = 30 N](images/model-spring-we1.svg)
+
+## Worked example 2: stretch from a force (rearranged)
+<!-- bite: bb432e28-515c-471b-a189-5a7a39fa5467 -->
+
+**Formula.** Start from $F = K\,y$ and rearrange for $y$: divide both sides by $K$:
+
+$$y = \frac{F}{K}$$
+
+**Knowns:** $F = 45\ \text{N}$, $K = 300\ \text{N/m}$. **Want:** $y = ?$
+
+**Put in the values:** $y = 45 / 300 = \mathbf{0.15\ \text{m}}$. Rearranging is not a new rule — it is the same rule, asked the other way round, which is what you do when the force is known and the stretch is what the sensor will show.
+
+![Worked example 2: a force of 45 N on a spring of stiffness 300 N per metre stretches it by y = F / K = 45 / 300 = 0.15 m](images/model-spring-we2.svg)
+
+## Worked example 3: stiffness from one calibration point, mm converted first
+<!-- bite: 100dd268-4238-4632-900b-1ad7171e129f -->
+
+**Formula.** Rearranged again, for stiffness: $K = F / y$. This time the stretch is given in millimetres, and the formula needs metres.
+
+**Knowns:** $F = 60\ \text{N}$, stretch $= 200\ \text{mm} = 0.20\ \text{m}$. **Want:** $K = ?$
+
+$$K = \frac{F}{y} = \frac{60}{0.20} = \mathbf{300\ \text{N/m}}$$
+
+The slip this guards against: dividing by 200 instead of 0.20 gives $0.3\ \text{N/m}$, a thousand times too soft. Convert first, then calculate — every time the units are not metres and newtons already.
+
+![Worked example 3: 60 N stretches the spring by 200 mm, which is 0.20 m, so stiffness K = F / y = 60 / 0.20 = 300 N per metre; the line through the origin has slope K](images/model-spring-we3.svg)
+
+## Worked example 4: a hanging weight stretches the spring (a two-step chain)
+<!-- bite: ad1d983d-5977-4c67-beff-b5deafec602a -->
+
+**Formula.** A hanging mass pulls with its weight, and the spring answers with a stretch. Two formulas in a chain: $F = mg$, then $y = F / K$.
+
+**Knowns:** $m = 5\ \text{kg}$, $g = 9.81\ \text{m/s}^2$, $K = 327\ \text{N/m}$. **Want:** $y = ?$
+
+**Put in the values:** $F = 5 \times 9.81 = 49.05\ \text{N}$, then $y = 49.05 / 327 = \mathbf{0.15\ \text{m}}$. This is a kitchen scale in miniature: weight in, stretch out, and the second transducer (the ruler, or whatever reads the stretch) turns stretch into a reading.
+
+![Worked example 4: a 5 kg mass weighs 49.05 N and stretches a spring of stiffness 327 N per metre by 49.05 / 327 = 0.15 m](images/model-spring-we4.svg)
+
 ## Sensor or transducer?
 <!-- bite: 84e82bf5-8a84-4413-8644-8e4466d8ad05 -->
 
@@ -110,6 +160,16 @@ For the drone: a barometer or rangefinder for height, GPS for position, an accel
 - **Saying a sensor "measures" without saying what it converts to.** The exam's "describe a sensor" wants the conversion: physical quantity in, corresponding (usually electrical) signal out.
 - **Treating the sensor as the whole measurement.** A raw sensor signal is tiny and noisy. Without conditioning and conversion the computer cannot use it.
 - **Forgetting that many sensors are chains.** A load cell is force → strain → resistance → voltage. An error in any link shows up in the reading.
+- **Mixing millimetres into a metres formula.** $F = K\,y$ with $K$ in N/m needs $y$ in metres. Worked example 3 shows the thousand-fold error that skipping the conversion makes.
+- **Rearranging the wrong way.** Stretch from force is $y = F/K$; stiffness from a test is $K = F/y$. Say what you want first, in words, then pick the rearrangement — multiplying when you should divide is the common slip.
+- **Using a mass where its weight belongs.** A hanging $5\ \text{kg}$ mass pulls with $49.05\ \text{N}$, not $5\ \text{N}$. Worked example 4 is the chain: weight first, stretch second.
+
+## Limits: a spring only tells the truth in its straight stretch
+<!-- bite: 7e1c0598-1bf6-42ef-9700-8a3f46d7c898 -->
+
+- **Straight line, limited range.** $F = K\,y$ holds while the spring stays elastic. Stretch it past that and it bends permanently — the calibration you measured no longer exists.
+- **The spring itself has weight and warm-up.** A real spring's own mass adds to the load, and stiffness drifts slightly with temperature. Neither shows up in the one-line formula.
+- **One direction only.** This transducer answers force along its axis; a sideways pull bends it without the clean proportion. Mounting is part of the measurement, as the accelerometer lesson will press again.
 
 ## Check your understanding
 <!-- bite: 3881d0a0-e23a-42f9-960b-4da3955cb4ed -->
@@ -168,6 +228,47 @@ Try each one before you open the answer.
    <details><summary>Answer</summary>
 
    A barometer (air pressure falls with height) and a rangefinder (distance to the ground) both measure height. A strain gauge measures strain and a thermocouple measures temperature.
+
+   </details>
+
+## Check your understanding: worked problems
+<!-- bite: 9fae7f50-d660-424d-ab7c-52908a3493b9 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="8155510c" answer="14.4" tolerance="0.01" -->
+   A spring transducer has $K = 180\ \text{N/m}$ and stretches $0.08\ \text{m}$ under load. What force, in newtons, is applied? Use $F = K\,y$.
+
+   <details><summary>Answer</summary>
+
+   $F = 180 \times 0.08 = \mathbf{14.4\ \text{N}}$.
+
+   </details>
+
+2. <!-- q: exact id="c1a7816d" answer="0.15" tolerance="0.01" -->
+   A force of $36\ \text{N}$ acts on a spring of stiffness $K = 240\ \text{N/m}$. By how much, in metres, does it stretch? Rearrange $F = K\,y$ first.
+
+   <details><summary>Answer</summary>
+
+   $y = F/K = 36 / 240 = \mathbf{0.15\ \text{m}}$.
+
+   </details>
+
+3. <!-- q: exact id="a40c1a38" answer="300" tolerance="0.01" -->
+   In a calibration test, $90\ \text{N}$ stretches a spring by $0.30\ \text{m}$. What is its stiffness $K$, in N/m?
+
+   <details><summary>Answer</summary>
+
+   $K = F/y = 90 / 0.30 = \mathbf{300\ \text{N/m}}$.
+
+   </details>
+
+4. <!-- q: exact id="76e3939b" answer="0.1" tolerance="0.01" -->
+   A $2\ \text{kg}$ mass hangs from a spring of stiffness $K = 196.2\ \text{N/m}$. Taking $g = 9.81\ \text{m/s}^2$, by how much, in metres, does the spring stretch?
+
+   <details><summary>Answer</summary>
+
+   Weight $F = mg = 2 \times 9.81 = 19.62\ \text{N}$, then $y = F/K = 19.62 / 196.2 = \mathbf{0.1\ \text{m}}$.
 
    </details>
 

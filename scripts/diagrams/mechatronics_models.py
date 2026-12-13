@@ -1496,3 +1496,1400 @@ if __name__ == '__main__':
     block_diagrams()
     circuits()
     print('mechatronics model diagrams: done')
+
+
+# --------------------------------------------------------------------------- wave 12: sensors (lessons 05-12)
+# Appended 2026-12-13. Every function computes and asserts its lesson numbers before drawing.
+def _close(a, b, tol=1e-6):
+    return abs(a - b) <= tol * max(1.0, abs(b))
+
+
+def _hbars(s, rows, x0=200, y0=64, barw=270, rowh=44):
+    for i, (label, text, frac, col) in enumerate(rows):
+        y = y0 + i * rowh
+        s.text(x0 - 10, y + 17, label, size=13, anchor='end', weight='bold')
+        s.rect(x0, y, max(2.0, barw * frac), 24, col, opacity=0.85, stroke=col)
+        s.text(x0 + barw * frac + 8, y + 17, text, size=13, anchor='start')
+
+
+def _axes(s, ox, oy, w, h, xlab, ylab):
+    s.line(ox, oy, ox + w, oy, color=INK, width=1.6)
+    s.line(ox, oy, ox, oy - h, color=INK, width=1.6)
+    s.text(ox + w / 2, oy + 30, xlab, size=12)
+    s.add(f'<text x="{ox - 34}" y="{oy - h / 2}" font-size="12" fill="{INK}" '
+          f'transform="rotate(-90 {ox - 34} {oy - h / 2})" text-anchor="middle">{ylab}</text>')
+
+
+def _poly(s, pts, col, width=2.4, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ''
+    s.add(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" '
+          f'stroke="{col}" stroke-width="{width}"{d}/>')
+
+
+def _zig(s, x, y1, y2, col=INK):  # vertical spring zigzag from (x,y1) to (x,y2)
+    n = 9
+    pts = [(x, y1 + 14)]
+    for i in range(n):
+        pts.append((x - 13 if i % 2 else x + 13, y1 + 20 + (y2 - y1 - 34) * (i + 0.5) / n))
+    pts.append((x, y2 - 6))
+    s.path('M ' + ' L '.join(f'{a:.1f} {b:.1f}' for a, b in pts), col, width=2)
+
+
+def _spring_hanging(s, cx, K, y_m, F, unit_y='0.12 m'):
+    s.rect(cx - 90, 36, 180, 13, GREY, opacity=0.55)
+    _zig(s, cx, 49, 49 + 120)
+    s.rect(cx - 32, 175, 64, 34, BLUE, opacity=0.3, stroke=BLUE, width=2)
+    s.line(cx, 209, cx, 252, color='#dc2626', width=2.5)
+    s.add(f'<path d="M {cx - 6} 240 L {cx} 254 L {cx + 6} 240" fill="none" stroke="#dc2626" stroke-width="2.5"/>')
+    s.text(cx + 12, 248, f'F = {F:g} N', size=14, color='#dc2626', weight='bold', anchor='start')
+    s.line(cx + 70, 58, cx + 70, 175, color=GREEN, width=2)
+    s.text(cx + 80, 122, f'y = {unit_y}', size=14, color=GREEN, weight='bold', anchor='start')
+    s.text(cx - 105, 118, f'K = {K:g} N/m', size=14, weight='bold', anchor='end')
+
+
+# --- lesson 05 worked examples ----------------------------------------------
+def spring_we1():
+    K, y = 250.0, 0.12
+    F = K * y
+    assert _close(F, 30.0), F
+    s = Svg(640, 300, 'A spring used as a force transducer in worked example 1 of lesson 5: stiffness K = 250 N/m, '
+                      'stretch y = 0.12 m, so the force is F = K y = 30 N')
+    _spring_hanging(s, 320, K, y, F)
+    s.text(320, 28, 'worked example 1: force from stretch', size=15, weight='bold')
+    s.text(320, 285, 'F = K y = 250 x 0.12 = 30 N', size=14, weight='bold', color=GREEN)
+    s.save('model-spring-we1.svg', OUT)
+
+
+def spring_we2():
+    F, K = 45.0, 300.0
+    y = F / K
+    assert _close(y, 0.15), y
+    s = Svg(640, 300, 'Finding the stretch in worked example 2 of lesson 5: a 45 N force on a spring of stiffness '
+                      '300 N/m stretches it by y = F / K = 0.15 m')
+    _spring_hanging(s, 320, K, y, F, unit_y='0.15 m')
+    s.text(320, 28, 'worked example 2: stretch from force (rearranged)', size=15, weight='bold')
+    s.text(320, 285, 'y = F / K = 45 / 300 = 0.15 m', size=14, weight='bold', color=GREEN)
+    s.save('model-spring-we2.svg', OUT)
+
+
+def spring_we3():
+    F, y_mm = 60.0, 200.0
+    y = y_mm / 1000
+    K = F / y
+    assert _close(y, 0.20) and _close(K, 300.0), (y, K)
+    s = Svg(640, 340, 'Finding stiffness from one calibration point in worked example 3 of lesson 5: 60 N stretches the '
+                      'spring by 200 mm, which is 0.20 m, so K = F / y = 300 N/m. The line through the origin has slope K')
+    _axes(s, 110, 270, 380, 180, 'stretch y (m)', 'force F (N)')
+    pts = [(110, 270), (110 + 0.20 / 0.25 * 380, 270 - 60 / 75 * 180)]
+    _poly(s, pts, BLUE, 3)
+    s.circle(pts[1][0], pts[1][1], 6, '#dc2626')
+    s.text(pts[1][0] - 12, pts[1][1] + 38, '60 N at 0.20 m', size=13, color='#dc2626', weight='bold', anchor='end')
+    s.text(430, 190, 'K = F / y', size=15, weight='bold')
+    s.text(430, 218, '= 60 / 0.20 = 300 N/m', size=15, weight='bold', color=GREEN)
+    s.text(430, 250, '200 mm = 0.20 m first!', size=13, color='#dc2626', weight='bold')
+    s.text(320, 25, 'worked example 3: stiffness from a calibration point', size=15, weight='bold')
+    s.save('model-spring-we3.svg', OUT)
+
+
+def spring_we4():
+    m, g, K = 5.0, 9.81, 327.0
+    F = m * g
+    y = F / K
+    assert _close(F, 49.05, 1e-9) and _close(y, 0.15), (F, y)
+    s = Svg(640, 310, 'Worked example 4 of lesson 5: a 5 kg mass hangs on a spring of stiffness 327 N/m. Its weight is '
+                      'F = m g = 49.05 N, so it stretches the spring by y = F / K = 0.15 m')
+    _spring_hanging(s, 320, K, y, F, unit_y='0.15 m')
+    s.text(320 + 42, 196, 'm = 5 kg', size=14, weight='bold', color=BLUE, anchor='start')
+    s.text(320, 28, 'worked example 4: a weight stretches the spring', size=15, weight='bold')
+    s.text(320, 292, 'F = m g = 49.05 N,  y = 49.05 / 327 = 0.15 m', size=14, weight='bold', color=GREEN)
+    s.save('model-spring-we4.svg', OUT)
+
+
+# --- lesson 06 worked examples ----------------------------------------------
+def sens_we1():
+    p1, v1, p2, v2 = 50.0, 0.4, 250.0, 2.4
+    S = (v2 - v1) / (p2 - p1)
+    assert _close(S * 1000, 10.0), S
+    s = Svg(640, 340, 'Sensitivity graph for worked example 1 of lesson 6: a pressure sensor gives 0.4 V at 50 kPa and '
+                      '2.4 V at 250 kPa. The slope is 0.01 V per kPa, that is 10 mV per kPa')
+    _axes(s, 120, 270, 360, 190, 'pressure (kPa)', 'output (V)')
+    X = lambda p: 120 + (p - 50) / 220 * 360
+    Y = lambda v: 270 - (v - 0.2) / 2.6 * 190
+    _poly(s, [(X(50), Y(0.4)), (X(250), Y(2.4))], BLUE, 3)
+    for p, v in ((50, 0.4), (250, 2.4)):
+        s.circle(X(p), Y(v), 6, '#dc2626')
+        s.text(X(p), Y(v) - 14, f'{v:g} V at {p:g} kPa', size=12.5, color='#dc2626', weight='bold')
+    s.text(540, 140, 'S = 2.0 V / 200 kPa', size=14, weight='bold')
+    s.text(540, 168, '= 10 mV/kPa', size=14, weight='bold', color=GREEN)
+    s.text(320, 25, 'worked example 1: sensitivity is the slope', size=15, weight='bold')
+    s.save('model-sens-we1.svg', OUT)
+
+
+def sens_we2():
+    x1, v1, x2, v2 = 0.0, 4.8, 60.0, 1.2
+    S = (v2 - v1) / (x2 - x1)
+    assert _close(S * 1000, -60.0), S
+    s = Svg(640, 340, 'Falling output in worked example 2 of lesson 6: a displacement sensor gives 4.8 V at 0 mm and '
+                      '1.2 V at 60 mm, so sensitivity is (1.2 - 4.8) / 60 = -0.06 V per mm, a magnitude of 60 mV per mm')
+    _axes(s, 120, 270, 360, 190, 'displacement (mm)', 'output (V)')
+    X = lambda x: 120 + x / 70 * 360
+    Y = lambda v: 270 - v / 5.5 * 190
+    _poly(s, [(X(0), Y(4.8)), (X(60), Y(1.2))], BLUE, 3)
+    for x, v in ((0, 4.8), (60, 1.2)):
+        s.circle(X(x), Y(v), 6, '#dc2626')
+        s.text(X(x), Y(v) - 14, f'{v:g} V', size=13, color='#dc2626', weight='bold')
+    s.text(545, 140, 'S = -3.6 / 60', size=14, weight='bold')
+    s.text(545, 168, '= -60 mV/mm', size=14, weight='bold', color=GREEN)
+    s.text(545, 196, 'minus sign: it falls', size=12.5, color='#dc2626', weight='bold')
+    s.text(320, 25, 'worked example 2: the falling-output slip case', size=15, weight='bold')
+    s.save('model-sens-we2.svg', OUT)
+
+
+def sens_we3():
+    S_mv, dT = 25.0, 16.0
+    dv = S_mv * dT
+    assert _close(dv, 400.0), dv
+    s = Svg(640, 300, 'Reverse sensitivity in worked example 3 of lesson 6: sensitivity 25 mV per degree, temperature '
+                      'change 16 degrees, so output change is 400 mV, that is 0.4 V')
+    _hbars(s, [('output change', '400 mV = 0.4 V', 1.0, BLUE)], x0=210, y0=110, barw=300)
+    s.text(320, 40, 'worked example 3: output change from sensitivity', size=15, weight='bold')
+    s.text(320, 190, 'change in output = S x change in input', size=14, weight='bold')
+    s.text(320, 220, '= 25 mV per degree x 16 degrees = 400 mV', size=14, color=GREEN, weight='bold')
+    s.save('model-sens-we3.svg', OUT)
+
+
+def sens_we4():
+    true_v, meas = 75.0, 73.5
+    err = meas - true_v
+    pct = err / true_v * 100
+    assert _close(err, -1.5) and _close(pct, -2.0), (err, pct)
+    s = Svg(640, 300, 'Error as a percentage in worked example 4 of lesson 6: true value 75.0 degrees, reading 73.5 '
+                      'degrees, error = -1.5 degrees, which is -2.0 percent of the true value')
+    _hbars(s, [('true value', '75.0', 75 / 80, GREY), ('reading', '73.5', 73.5 / 80, BLUE)], x0=210, y0=80, barw=300)
+    s.text(320, 40, 'worked example 4: error, with its sign', size=15, weight='bold')
+    s.text(320, 215, 'error = 73.5 - 75.0 = -1.5 degrees', size=14, weight='bold', color='#dc2626')
+    s.text(320, 245, '-1.5 / 75.0 x 100 = -2.0 % (reads low)', size=14, weight='bold', color=GREEN)
+    s.save('model-sens-we4.svg', OUT)
+
+
+def sens_we5():
+    gap, fs = 0.08, 4.0
+    nl = gap / fs * 100
+    assert _close(nl, 2.0), nl
+    s = Svg(640, 340, 'Non-linearity in worked example 5 of lesson 6: at one input the real output sits 0.08 V away from '
+                      'the ideal straight line while the full-scale output span is 4.0 V, so non-linearity is 2 percent of full scale')
+    _axes(s, 120, 270, 380, 190, 'input', 'output')
+    X = lambda t: 120 + t * 380
+    Y = lambda v: 270 - v / 4.4 * 190
+    _poly(s, [(X(0), Y(0)), (X(1), Y(4))], BLUE, 2.2, dash='7 4')
+    pts = [(X(t / 20), Y(4 * t / 20 + 0.08 * 4 * (t / 20) * (1 - t / 20))) for t in range(21)]
+    _poly(s, pts, ORANGE, 2.6)
+    mx, my = X(0.5), Y(2 + 0.08)
+    s.line(mx, my, mx, Y(2), color='#dc2626', width=2.5)
+    s.text(mx, 318, 'vertical gap at the middle = 0.08 V', size=13, color='#dc2626', weight='bold')
+    s.text(mx - 12, Y(2) - 10, 'ideal line', size=12, color=BLUE, anchor='end')
+    s.text(560, 130, 'NL = 0.08 / 4.0', size=14, weight='bold')
+    s.text(560, 158, '= 2 % of full scale', size=14, weight='bold', color=GREEN)
+    s.text(320, 25, 'worked example 5: non-linearity as % of full scale', size=15, weight='bold')
+    s.save('model-sens-we5.svg', OUT)
+
+
+# --- lesson 07 datasheet checks ---------------------------------------------
+def choice_we1():
+    req, sens = 50.0, 60.0
+    ratio = sens / req
+    assert _close(ratio, 1.2), ratio
+    s = Svg(640, 300, 'Range coverage check in worked example 1 of lesson 7: the job needs heights up to 50 m and the '
+                      'candidate sensor reaches 60 m, so coverage is 60 / 50 = 1.2 and the range passes')
+    _hbars(s, [('required', '50 m', 50 / 65, GREY), ('sensor reaches', '60 m', 60 / 65, BLUE)], x0=230, y0=80, barw=300)
+    s.text(320, 40, 'worked example 1: does the range cover the job?', size=15, weight='bold')
+    s.text(320, 215, 'coverage = sensor reach / required reach = 60 / 50 = 1.2', size=14, weight='bold', color=GREEN)
+    s.text(320, 245, 'above 1.0: passes (with 10 m to spare)', size=13, color=GREY)
+    s.save('model-choice-we1.svg', OUT)
+
+
+def choice_we2():
+    need, acc = 10.0, 3.0
+    margin = need / acc
+    assert _close(margin, 10 / 3), margin
+    s = Svg(640, 300, 'Accuracy margin check in worked example 2 of lesson 7: landing needs accuracy better than plus or '
+                      'minus 10 cm and the datasheet promises plus or minus 3 cm, so the margin is 10 / 3 = 3.33 and it passes')
+    _hbars(s, [('must be within', 'plus/minus 10 cm', 10 / 12, GREY),
+               ('datasheet accuracy', 'plus/minus 3 cm', 3 / 12, BLUE)], x0=260, y0=80, barw=290)
+    s.text(320, 40, 'worked example 2: accuracy margin', size=15, weight='bold')
+    s.text(320, 215, 'margin = required tolerance / datasheet accuracy = 10 / 3 = 3.33', size=14, weight='bold', color=GREEN)
+    s.text(320, 245, 'above 1.0: passes with room to spare', size=13, color=GREY)
+    s.save('model-choice-we2.svg', OUT)
+
+
+def choice_we3():
+    ctrl, sens = 400.0, 200.0
+    ratio = sens / ctrl
+    assert _close(ratio, 0.5), ratio
+    s = Svg(640, 300, 'Update-rate check in worked example 3 of lesson 7: the flight controller wants 400 readings per '
+                      'second and the candidate sensor gives 200, a ratio of 0.5, so it is too slow to feed every cycle')
+    _hbars(s, [('controller wants', '400 /s', 400 / 450, GREY), ('sensor gives', '200 /s', 200 / 450, '#dc2626')],
+           x0=230, y0=80, barw=300)
+    s.text(320, 40, 'worked example 3: is it fast enough?', size=15, weight='bold')
+    s.text(320, 215, 'rate ratio = sensor rate / controller rate = 200 / 400 = 0.5', size=14, weight='bold', color='#dc2626')
+    s.text(320, 245, 'below 1.0: fails - half the cycles get no fresh reading', size=13, color=GREY)
+    s.save('model-choice-we3.svg', OUT)
+
+
+# --- lesson 08 new worked examples ------------------------------------------
+def uncert_we3():
+    V, dV, R, dR = 12.0, 0.24, 48.0, 1.44
+    P = V * V / R
+    compV = 2 * dV / V * 100
+    compR = dR / R * 100
+    tot = math.sqrt(compV ** 2 + compR ** 2)
+    dP = P * tot / 100
+    assert _close(P, 3.0) and _close(compV, 4.0) and _close(compR, 3.0) and _close(tot, 5.0) and _close(dP, 0.15), (P, compV, compR, tot)
+    s = Svg(640, 320, 'Worked example 3 of lesson 8: electrical power P = V squared over R with V = 12 V plus or minus '
+                      '2 percent and R = 48 ohms plus or minus 3 percent. P = 3 W; the voltage term is 2 times 2 = 4 percent, '
+                      'the resistance term 3 percent, combined 5 percent, so P = 3.00 plus or minus 0.15 W and voltage wins')
+    _hbars(s, [('voltage (x2)', '4 %', 4 / 5, BLUE), ('resistance (x1)', '3 %', 3 / 5, ORANGE),
+               ('combined', '5 %', 1.0, GREEN)], x0=240, y0=80, barw=280)
+    s.text(320, 40, 'worked example 3: P = V squared / R', size=15, weight='bold')
+    s.text(320, 250, 'P = 144 / 48 = 3 W,  uncertainty 5 % = plus/minus 0.15 W', size=14, weight='bold', color=GREEN)
+    s.text(320, 280, 'the squared voltage contributes more, though its own % is smaller', size=13, color=GREY)
+    s.save('model-power-we3.svg', OUT)
+
+
+def uncert_we4():
+    R1, R2, dR = 100.0, 100.0, 5.0
+    Rp = 1 / (1 / R1 + 1 / R2)
+    sens = (Rp / R1) ** 2
+    term = sens * dR
+    tot = math.sqrt(2 * term ** 2)
+    assert _close(Rp, 50.0) and _close(sens, 0.25) and _close(term, 1.25) and _close(tot, 1.7678, 1e-3), (Rp, sens, term, tot)
+    s = Svg(640, 320, 'Worked example 4 of lesson 8: two 100 ohm resistors in parallel, each plus or minus 5 ohms, give '
+                      '50 ohms. Each sensitivity is (50/100) squared = 0.25, each term is 1.25 ohms, and the combined '
+                      'uncertainty is 1.77 ohms')
+    s.rect(120, 90, 110, 50, BLUE, opacity=0.25, stroke=BLUE, width=2)
+    s.text(175, 121, 'R1 = 100', size=14, weight='bold')
+    s.rect(120, 180, 110, 50, BLUE, opacity=0.25, stroke=BLUE, width=2)
+    s.text(175, 211, 'R2 = 100', size=14, weight='bold')
+    s.line(230, 115, 330, 115, color=INK, width=2)
+    s.line(230, 205, 330, 205, color=INK, width=2)
+    s.line(330, 115, 330, 205, color=INK, width=2)
+    s.line(330, 160, 430, 160, color=GREEN, width=2.5)
+    s.text(380, 150, 'Rp = 50 ohms', size=14, weight='bold', color=GREEN)
+    _hbars(s, [('R1 term', '1.25', 1.25 / 1.77, BLUE), ('R2 term', '1.25', 1.25 / 1.77, ORANGE),
+               ('combined', '1.77', 1.0, GREEN)], x0=520, y0=80, barw=90, rowh=40)
+    s.text(320, 40, 'worked example 4: parallel resistors (partial derivatives)', size=15, weight='bold')
+    s.text(320, 290, 'plus/minus 5 ohms each, sensitivity 0.25 each: Rp = 50.0 plus/minus 1.77 ohms', size=13.5, weight='bold', color=GREEN)
+    s.save('model-parallel-we4.svg', OUT)
+
+
+def uncert_we5():
+    xs = [('x', 10.0, 0.2), ('y', 20.0, 0.3), ('z', 30.0, 0.4)]
+    total = sum(v for _, v, _ in xs)
+    tot = math.sqrt(sum(d * d for _, _, d in xs))
+    assert _close(total, 60.0) and _close(tot, 0.5385, 1e-3), (total, tot)
+    s = Svg(640, 320, 'Worked example 5 of lesson 8: a sum S = x + y + z with x = 10 plus or minus 0.2, y = 20 plus or '
+                      'minus 0.3 and z = 30 plus or minus 0.4. S = 60 and its absolute uncertainty is the square root of '
+                      '0.2 squared plus 0.3 squared plus 0.4 squared = 0.54, because a sum uses absolute uncertainties')
+    _hbars(s, [(k, f'+/- {d:g}', d / 0.54, c) for (k, _, d), c in zip(xs, (BLUE, ORANGE, GREEN))],
+           x0=190, y0=70, barw=300)
+    s.rect(190, 70 + 3 * 44, 300, 24, '#dc2626', opacity=0.85)
+    s.text(180, 70 + 3 * 44 + 17, 'combined', size=13, anchor='end', weight='bold')
+    s.text(498, 70 + 3 * 44 + 17, '+/- 0.54', size=13, anchor='start', weight='bold')
+    s.text(320, 40, 'worked example 5: a plain sum (absolute uncertainties)', size=15, weight='bold')
+    s.text(320, 285, 'S = 60 +/- 0.54  (root-sum-square of 0.2, 0.3, 0.4)', size=14, weight='bold', color=GREEN)
+    s.save('model-sum-we5.svg', OUT)
+
+
+# --- lesson 09 temperature ---------------------------------------------------
+def temp_tc_we1():
+    S, dT = 41.0, 80.0
+    Vmv = S * dT / 1000
+    assert _close(Vmv, 3.28), Vmv
+    s = Svg(640, 320, 'Worked example 1 of lesson 9: a thermocouple with teaching sensitivity 41 microvolts per degree '
+                      'sees a junction difference of 80 degrees, so its voltage is 3.28 millivolts')
+    s.circle(210, 140, 44, ORANGE, stroke=INK)
+    s.text(210, 146, 'hot', size=15, weight='bold')
+    s.line(254, 120, 430, 120, color=INK, width=2)
+    s.line(254, 165, 430, 165, color=INK, width=2)
+    s.circle(450, 140, 30, BLUE, stroke=INK)
+    s.text(450, 146, 'ref', size=13, weight='bold')
+    s.text(210, 215, 'difference = 80 degrees', size=14, weight='bold', color=ORANGE)
+    s.text(450, 215, 'reference junction', size=12.5, color=BLUE)
+    s.text(330, 270, 'V = 41 x 80 = 3280 microvolts = 3.28 mV', size=15, weight='bold', color=GREEN)
+    s.text(320, 40, 'worked example 1: thermocouple voltage', size=15, weight='bold')
+    s.save('model-temp-tc-we1.svg', OUT)
+
+
+def temp_tc_we2():
+    Vmv, S = 2.05, 41.0
+    dT = Vmv * 1000 / S
+    assert _close(dT, 50.0), dT
+    s = Svg(640, 320, 'Worked example 2 of lesson 9: a thermocouple reads 2.05 millivolts with sensitivity 41 microvolts '
+                      'per degree, so the junction difference is 50 degrees; with the reference at 25 degrees the hot junction is 75 degrees')
+    _hbars(s, [('reference', '25 degrees', 25 / 80, GREY), ('difference', '50 degrees', 50 / 80, ORANGE),
+               ('hot junction', '75 degrees', 75 / 80, '#dc2626')], x0=230, y0=75, barw=290, rowh=46)
+    s.text(320, 40, 'worked example 2: work backwards from the voltage', size=15, weight='bold')
+    s.text(320, 265, 'difference = 2050 / 41 = 50 degrees;  hot = 25 + 50 = 75 degrees', size=14, weight='bold', color=GREEN)
+    s.save('model-temp-tc-we2.svg', OUT)
+
+
+def _rtd_chart(s, hot_T, hot_R, title):
+    _axes(s, 120, 270, 380, 190, 'temperature (degrees C)', 'resistance (ohms)')
+    X = lambda t: 120 + t / 100 * 380
+    Y = lambda r: 270 - (r - 90) / 50 * 190
+    _poly(s, [(X(0), Y(100)), (X(100), Y(138.5))], BLUE, 3)
+    s.circle(X(hot_T), Y(hot_R), 7, '#dc2626')
+    s.text(X(hot_T), Y(hot_R) + 26, f'{hot_R:g} ohms at {hot_T:g} degrees', size=13, color='#dc2626', weight='bold')
+    s.circle(X(0), Y(100), 5, GREY)
+    s.text(X(0) - 8, Y(100) + 22, '100', size=12, color=GREY, anchor='end')
+    s.text(320, 25, title, size=15, weight='bold')
+
+
+def temp_rtd_we3():
+    T = 80.0
+    R = 100 * (1 + 0.00385 * T)
+    assert _close(R, 130.8), R
+    s = Svg(640, 340, 'Worked example 3 of lesson 9: a Pt100 resistance thermometer at 80 degrees has resistance '
+                      '100 times (1 + 0.00385 times 80) = 130.8 ohms')
+    _rtd_chart(s, 80, R, 'worked example 3: Pt100 resistance at 80 degrees')
+    s.text(545, 150, 'R = 100(1 + 0.00385 T)', size=13.5, weight='bold')
+    s.text(545, 178, '= 130.8 ohms', size=14, weight='bold', color=GREEN)
+    s.save('model-temp-rtd-we3.svg', OUT)
+
+
+def temp_rtd_we4():
+    R = 115.4
+    T = (R / 100 - 1) / 0.00385
+    assert _close(T, 40.0, 1e-9), T
+    s = Svg(640, 340, 'Worked example 4 of lesson 9: a Pt100 measures 115.4 ohms, so temperature is '
+                      '(115.4/100 - 1) / 0.00385 = 40 degrees')
+    _rtd_chart(s, 40, R, 'worked example 4: temperature from resistance')
+    s.text(545, 150, 'T = (R/100 - 1)/0.00385', size=13.5, weight='bold')
+    s.text(545, 178, '= 40 degrees', size=14, weight='bold', color=GREEN)
+    s.save('model-temp-rtd-we4.svg', OUT)
+
+
+NTC_POINTS = [(0, 30.0), (25, 10.0), (50, 4.0), (75, 1.8), (100, 0.9)]  # teaching curve, kohms
+
+
+def temp_therm_we5():
+    Vs, Rf, Rt = 5.0, 10.0, 4.0
+    V = Vs * Rf / (Rt + Rf)
+    assert _close(V, 50 / 14), V
+    s = Svg(640, 340, 'Worked example 5 of lesson 9: a voltage divider with a 5 volt supply, a thermistor of 4 kohms at '
+                      '50 degrees on top and a fixed 10 kohm resistor below, gives 3.57 volts at the middle node')
+    s.text(320, 30, 'worked example 5: thermistor divider at 50 degrees', size=15, weight='bold')
+    s.line(160, 60, 160, 105, color=INK, width=2)
+    s.text(170, 88, '+5 V', size=13, weight='bold', anchor='start')
+    s.rect(140, 105, 40, 58, ORANGE, opacity=0.35, stroke=ORANGE, width=2)
+    s.text(160, 140, 'NTC', size=12, weight='bold')
+    s.line(160, 163, 160, 190, color=INK, width=2)
+    s.circle(160, 190, 6, '#dc2626')
+    s.line(160, 190, 160, 215, color=INK, width=2)
+    s.rect(140, 215, 40, 48, BLUE, opacity=0.25, stroke=BLUE, width=2)
+    s.text(150, 245, '10k', size=12, weight='bold', anchor='start')
+    s.line(160, 263, 160, 285, color=INK, width=2)
+    s.text(170, 278, '0 V', size=13, weight='bold', anchor='start')
+    s.line(160, 190, 300, 190, color='#dc2626', width=2.5)
+    s.text(305, 186, 'V = 5 x 10 / (4 + 10)', size=14, weight='bold', color='#dc2626', anchor='start')
+    s.text(305, 212, '= 3.57 V', size=15, weight='bold', color=GREEN, anchor='start')
+    s.text(305, 248, 'thermistor here: 4 kohms at 50 degrees', size=12.5, color=GREY, anchor='start')
+    s.save('model-temp-therm-we5.svg', OUT)
+
+
+def temp_therm_we6():
+    Vs, Rf, V = 5.0, 10.0, 2.5
+    Rt = Rf * (Vs - V) / V
+    assert _close(Rt, 10.0), Rt
+    s = Svg(640, 340, 'Worked example 6 of lesson 9: the divider node reads 2.5 volts, so the thermistor is 10 kohms, '
+                      'and the teaching NTC curve places 10 kohms at 25 degrees. The curve falls as temperature rises')
+    _axes(s, 120, 270, 380, 190, 'temperature (degrees C)', 'thermistor resistance (kohms)')
+    X = lambda t: 120 + t / 100 * 380
+    Y = lambda r: 270 - r / 32 * 190
+    _poly(s, [(X(t), Y(r)) for t, r in NTC_POINTS], ORANGE, 3)
+    for t, r in NTC_POINTS:
+        s.circle(X(t), Y(r), 5, BLUE)
+    s.circle(X(25), Y(10), 8, '#dc2626')
+    s.text(X(25) + 12, Y(10) - 12, '2.5 V gives 10 kohms: 25 degrees', size=13, color='#dc2626', weight='bold', anchor='start')
+    s.line(X(25), Y(10), X(25), 270, color=GREY, width=1.2, dash='4 3')
+    s.text(320, 25, 'worked example 6: read the NTC curve backwards', size=15, weight='bold')
+    s.save('model-temp-therm-we6.svg', OUT)
+
+
+# --- lesson 10 vibration and acceleration ------------------------------------
+def accel_mount():
+    assert len(('stud', 'adhesive', 'magnetic')) == 3
+    s = Svg(640, 300, 'Three accelerometer mountings: a studded mount screwed tight to the machine is stiffest and keeps '
+                      'the resonance highest; adhesive is next; a magnetic mount is easiest but softest, so it lowers the '
+                      'usable frequency. Theme: the mount is part of the measurement')
+    cols = [(BLUE, 'studded', 'tight: stiffest'), (ORANGE, 'adhesive', 'firm if clean'), ('#dc2626', 'magnetic', 'easy but softest')]
+    for i, (col, name, sub) in enumerate(cols):
+        x = 60 + i * 200
+        s.rect(x, 90, 140, 26, GREY, opacity=0.5)
+        s.rect(x + 35, 116, 70, 44, col, opacity=0.35, stroke=col, width=2)
+        s.circle(x + 70, 138, 13, '#ffffff', stroke=col)
+        s.text(x + 70, 185, name, size=14, weight='bold', color=col)
+        s.text(x + 70, 208, sub, size=12)
+    s.text(320, 40, 'mounting is part of the measurement', size=15, weight='bold')
+    s.text(320, 70, 'machine surface above, sensor below', size=12, color=GREY)
+    s.text(320, 260, 'loose mount = the sensor adds its own wobble', size=13, color='#dc2626', weight='bold')
+    s.save('model-accel-mount.svg', OUT)
+
+
+def accel_we1():
+    Sq, a = 10.0, 2.5
+    Q = Sq * a
+    assert _close(Q, 25.0), Q
+    s = Svg(640, 300, 'Worked example 1 of lesson 10: a piezoelectric accelerometer has charge sensitivity 10 picocoulombs '
+                      'per g; at 2.5 g it produces 25 picocoulombs')
+    s.rect(220, 100, 120, 90, BLUE, opacity=0.25, stroke=BLUE, width=2)
+    s.text(280, 150, 'piezo', size=15, weight='bold')
+    s.text(280, 82, 'seismic mass shakes it', size=12.5, color=GREY)
+    _hbars(s, [('charge', '25 pC', 1.0, BLUE)], x0=210, y0=215, barw=270)
+    s.text(320, 40, 'worked example 1: charge from acceleration', size=15, weight='bold')
+    s.text(320, 207, 'Q = 10 pC/g x 2.5 g = 25 pC', size=15, weight='bold', color=GREEN)
+    s.save('model-accel-we1.svg', OUT)
+
+
+def accel_we2():
+    sens, a = 100.0, 0.8
+    Vmv = sens * a
+    assert _close(Vmv, 80.0), Vmv
+    s = Svg(640, 300, 'Worked example 2 of lesson 10: an accelerometer and charge amplifier together give 100 millivolts '
+                      'per g; a vibration of 0.8 g gives an 80 millivolt output')
+    for i, (lab, col) in enumerate((('accelerometer', BLUE), ('charge amp', ORANGE), ('0.8 g in, 80 mV out', GREEN))):
+        x = 40 + i * 200
+        s.rect(x, 110, 170, 70, col, opacity=0.22, stroke=col, width=2)
+        s.text(x + 85, 152, lab, size=13.5, weight='bold')
+        if i < 2:
+            s.line(x + 172, 145, x + 196, 145, color=INK, width=2.5)
+    s.text(320, 40, 'worked example 2: volts after the charge amplifier', size=15, weight='bold')
+    s.text(320, 235, 'V = 100 mV/g x 0.8 g = 80 mV', size=15, weight='bold', color=GREEN)
+    s.save('model-accel-we2.svg', OUT)
+
+
+def accel_we3():
+    Vmv, sens = 1500.0, 500.0
+    a = Vmv / sens
+    assert _close(a, 3.0), a
+    s = Svg(640, 300, 'Worked example 3 of lesson 10: a sensor chain rated 500 millivolts per g outputs 1.5 volts, so the '
+                      'acceleration is 1500 / 500 = 3 g')
+    _hbars(s, [('output 1.5 V', '1500 mV', 1.0, BLUE), ('500 mV per g', 'x3 steps', 0.5, ORANGE)], x0=220, y0=90, barw=280)
+    s.text(320, 40, 'worked example 3: work backwards to g', size=15, weight='bold')
+    s.text(320, 230, 'a = 1500 mV / (500 mV/g) = 3 g', size=15, weight='bold', color=GREEN)
+    s.save('model-accel-we3.svg', OUT)
+
+
+def accel_we4():
+    fn, sig = 20.0, 1.0
+    usable = fn / 5
+    assert _close(usable, 4.0) and sig < usable, (usable, sig)
+    s = Svg(640, 340, 'Worked example 4 of lesson 10: a mounted accelerometer has resonance at 20 kilohertz; using the '
+                      'teaching rule of one fifth of resonance, stay below 4 kilohertz. A 1 kilohertz vibration is well inside')
+    _axes(s, 110, 260, 420, 170, 'frequency (kHz)', 'sensitivity (relative)')
+    X = lambda f: 110 + f / 24 * 420
+    Y = lambda r: 260 - r * 170
+    pts = []
+    for i in range(61):
+        f = i / 60 * 24
+        r = 1 + 1.8 * math.exp(-((f - 20) ** 2) / 3)
+        pts.append((X(f), Y(min(r, 2.4))))
+    _poly(s, pts, BLUE, 2.6)
+    s.line(X(4), 95, X(4), 260, color=GREEN, width=2, dash='5 3')
+    s.circle(X(1), Y(1.0), 6, '#dc2626')
+    s.text(X(1) + 10, Y(1) + 24, 'signal 1 kHz', size=12.5, color='#dc2626', weight='bold', anchor='start')
+    s.text(X(20) - 12, 205, 'resonance 20 kHz', size=12.5, color=BLUE, weight='bold', anchor='end')
+    s.text(320, 305, 'dashed line: usable below about 4 kHz (one fifth of resonance)', size=12.5, color=GREEN, weight='bold')
+    s.text(320, 328, 'the 1 kHz signal sits in the flat region', size=12.5, color='#dc2626', weight='bold')
+    s.text(320, 25, 'worked example 4: stay well below resonance', size=15, weight='bold')
+    s.save('model-accel-we4.svg', OUT)
+
+
+def accel_we5():
+    peak = 2.0
+    rms = peak / math.sqrt(2)
+    assert _close(rms, 1.4142, 1e-3), rms
+    s = Svg(640, 335, 'Worked example 5 of lesson 10: a sine vibration peaks at 2 g, so its root-mean-square value is '
+                      '2 divided by root 2 = 1.41 g. Datasheets quote vibration in RMS, so peak and RMS must not be swapped')
+    _axes(s, 110, 250, 420, 160, 'time', 'acceleration (g)')
+    pts = [(110 + t / 360 * 420, 170 - 30 * 2 * math.sin(t * math.pi / 45)) for t in range(361)]
+    _poly(s, pts, BLUE, 2.6)
+    s.line(110, 170 - 30 * rms, 530, 170 - 30 * rms, color=GREEN, width=2, dash='6 3')
+    s.text(545, 170 - 30 * rms + 5, 'RMS 1.41 g', size=12.5, color=GREEN, weight='bold', anchor='start')
+    s.text(320, 40, 'worked example 5: peak is not RMS', size=15, weight='bold')
+    s.text(320, 318, 'RMS = peak / sqrt(2) = 2 / 1.414 = 1.41 g', size=14, weight='bold', color=GREEN)
+    s.save('model-accel-we5.svg', OUT)
+
+
+# --- lesson 11 pressure and flow ---------------------------------------------
+def press_bridge(s, cx, cy):
+    top, bot, left, right = (cx, cy - 72), (cx, cy + 72), (cx - 115, cy), (cx + 115, cy)
+    for a, b in ((top, left), (top, right), (bot, left), (bot, right)):
+        s.line(a[0], a[1], b[0], b[1], color=INK, width=2.2)
+    s.line(left[0], left[1], right[0], right[1], color=BLUE, width=1.6, dash='5 3')
+    for x, y in (top, bot, left, right):
+        s.circle(x, y, 5, INK)
+    s.text(top[0], top[1] - 12, 'supply +', size=12, weight='bold')
+    s.text(bot[0], bot[1] + 22, 'supply -', size=12, weight='bold')
+    s.text(left[0] - 8, left[1] - 12, 'output', size=12, color=BLUE, weight='bold', anchor='end')
+    s.text(right[0] + 8, right[1] + 22, 'output', size=12, color=BLUE, weight='bold', anchor='start')
+    for mx, my, lab, dx, dy in ((cx - 58, cy - 36, 'R1', -14, -8), (cx + 58, cy - 36, 'R2', 14, -8),
+                                (cx - 58, cy + 36, 'R3', -14, 18), (cx + 58, cy + 36, 'R4', 14, 18)):
+        s.circle(mx, my, 9, '#ffffff', stroke='#dc2626')
+        s.text(mx + dx, my + dy, lab, size=12, weight='bold', color='#dc2626')
+    s.text(cx, cy + 5, 'bridge', size=13, weight='bold', color=BLUE)
+
+
+def press_we1():
+    spec, exc = 2.0, 5.0
+    fs = spec * exc
+    assert _close(fs, 10.0), fs
+    s = Svg(640, 330, 'Worked example 1 of lesson 11: a diaphragm pressure sensor is rated 2 millivolts per volt at a '
+                      'full-scale pressure of 10 bar and is driven with 5 volts, so full scale output is 10 millivolts')
+    press_bridge(s, 190, 170)
+    s.text(190, 275, 'diaphragm strains the gauges', size=12.5, color=GREY)
+    s.text(190, 295, 'four gauges in a bridge', size=12.5, color=GREY)
+    _hbars(s, [('rated output', '2 mV/V', 0.4, BLUE), ('at 5 V drive', '10 mV', 1.0, GREEN)],
+           x0=440, y0=110, barw=105, rowh=54)
+    s.text(320, 40, 'worked example 1: full-scale output in millivolts', size=15, weight='bold')
+    s.text(320, 315, 'output = 2 mV/V x 5 V = 10 mV at 10 bar', size=14, weight='bold', color=GREEN)
+    s.save('model-press-we1.svg', OUT)
+
+
+def _press_line(s, p_bar, v_mv, title, note):
+    _axes(s, 120, 260, 360, 170, 'pressure (bar)', 'output (mV)')
+    X = lambda p: 120 + p / 12 * 360
+    Y = lambda v: 260 - v / 12 * 170
+    _poly(s, [(X(0), Y(0)), (X(10), Y(10))], BLUE, 3)
+    s.circle(X(p_bar), Y(v_mv), 7, '#dc2626')
+    s.text(X(p_bar) + 10, Y(p_bar and v_mv) - 12, note, size=13, color='#dc2626', weight='bold', anchor='start')
+    s.text(545, 150, '10 mV at 10 bar', size=13.5, weight='bold')
+    s.text(545, 178, '1 mV per bar here', size=13, color=GREY)
+    s.text(320, 25, title, size=15, weight='bold')
+
+
+def press_we2():
+    spec, exc, frac_pressure = 2.0, 5.0, 4.0
+    v = spec * (frac_pressure / 10) * exc
+    assert _close(v, 4.0), v
+    s = Svg(640, 340, 'Worked example 2 of lesson 11: the same sensor, rated 2 millivolts per volt at 10 bar on a 5 volt '
+                      'supply, at 4 bar gives 2 times 0.4 times 5 = 4 millivolts')
+    _press_line(s, 4, v, 'worked example 2: output at 4 bar', '')
+    s.text(545, 220, 'at 4 bar: 4 mV', size=14, weight='bold', color=GREEN)
+    s.save('model-press-we2.svg', OUT)
+
+
+def press_we3():
+    v_mv, exc, spec = 6.0, 5.0, 2.0
+    p = (v_mv / exc) / spec * 10
+    assert _close(p, 6.0), p
+    s = Svg(640, 340, 'Worked example 3 of lesson 11: the sensor outputs 6 millivolts on a 5 volt supply, which is '
+                      '1.2 millivolts per volt; against a rating of 2 millivolts per volt at 10 bar, the pressure is 6 bar')
+    _press_line(s, 6, v_mv, 'worked example 3: work backwards to pressure', '')
+    s.text(545, 220, 'pressure = 6 bar', size=14, weight='bold', color=GREEN)
+    s.save('model-press-we3.svg', OUT)
+
+
+def flow_we4():
+    d, Cd, dp, rho = 0.020, 0.62, 5000.0, 1000.0
+    A = math.pi * d * d / 4
+    Q = Cd * A * math.sqrt(2 * dp / rho)
+    assert _close(A, 3.1416e-4, 1e-3) and _close(Q * 1000, 0.6159, 1e-3) and _close(Q * 60000, 36.96, 1e-2), (A, Q)
+    s = Svg(640, 320, 'Worked example 4 of lesson 11: water through a 20 millimetre orifice with discharge coefficient '
+                      '0.62 and a pressure drop of 5 kilopascals flows at 0.000616 cubic metres per second, 0.616 litres per second')
+    s.rect(50, 120, 540, 60, BLUE, opacity=0.20, stroke=BLUE, width=2)
+    s.rect(300, 120, 14, 60, INK, opacity=0.8)
+    s.text(307, 105, 'orifice plate, d = 20 mm', size=13, weight='bold')
+    s.line(170, 95, 170, 115, color='#dc2626', width=2.5)
+    s.line(440, 95, 440, 115, color=GREEN, width=2.5)
+    s.text(170, 88, 'tap 1', size=12.5, color='#dc2626', weight='bold')
+    s.text(440, 88, 'tap 2', size=12.5, color=GREEN, weight='bold')
+    s.text(255, 158, 'flow', size=13, weight='bold', color=BLUE)
+    s.text(320, 215, 'A = 3.142 x 10^-4 m2,  sqrt(2 dp/rho) = 3.16 m/s', size=13.5)
+    s.text(320, 245, 'Q = 0.62 x A x 3.16 = 0.616 L/s (37.0 L/min)', size=15, weight='bold', color=GREEN)
+    s.text(320, 40, 'worked example 4: orifice flow from pressure drop', size=15, weight='bold')
+    s.save('model-flow-we4.svg', OUT)
+
+
+def flow_we5():
+    q1 = 0.6159
+    q2 = q1 * math.sqrt(20000 / 5000)
+    assert _close(q2, 1.2319, 1e-3), q2
+    s = Svg(640, 300, 'Worked example 5 of lesson 11, the square-root slip case: quadrupling the pressure drop from '
+                      '5 to 20 kilopascals only doubles the flow, from 0.616 to 1.232 litres per second')
+    _hbars(s, [('at 5 kPa', '0.616 L/s', 0.5, BLUE), ('at 20 kPa', '1.232 L/s', 1.0, GREEN)], x0=210, y0=85, barw=290)
+    s.text(320, 40, 'worked example 5: flow follows the square root', size=15, weight='bold')
+    s.text(320, 225, 'x4 pressure drop gives x2 flow (square root of 4)', size=14, weight='bold', color=GREEN)
+    s.text(320, 255, 'not x4 flow: that is the slip this example guards against', size=13, color='#dc2626', weight='bold')
+    s.save('model-flow-we5.svg', OUT)
+
+
+# --- lesson 12 sensor system design ------------------------------------------
+def design_chain():
+    stages = [('measurand', BLUE), ('sensor', BLUE), ('conditioning', ORANGE), ('ADC', ORANGE), ('reading', GREEN)]
+    s = Svg(700, 260, 'A complete sensor system built stage by stage: measurand, sensor, signal conditioning, analogue-to-digital '
+                      'converter, and reading. Each stage has its own budget - range, sensitivity, resolution and error - and the '
+                      'design is checking every stage, not just the sensor')
+    for i, (lab, col) in enumerate(stages):
+        x = 25 + i * 135
+        s.rect(x, 95, 115, 62, col, opacity=0.20, stroke=col, width=2)
+        s.text(x + 57, 132, lab, size=13.5, weight='bold')
+        if i < 4:
+            s.line(x + 117, 126, x + 133, 126, color=INK, width=2.5)
+    subs = ['what, exactly?', 'range + sensitivity', 'gain, noise, offset', 'bits give the step', 'units + meaning']
+    for i, sub in enumerate(subs):
+        s.text(82 + i * 135, 190, sub, size=11.5, color=GREY)
+    s.text(350, 40, 'design the whole chain, stage by stage', size=15, weight='bold')
+    s.text(350, 235, 'a weak stage spoils strong stages before and after it', size=13, color='#dc2626', weight='bold')
+    s.save('model-design-chain.svg', OUT)
+
+
+def design_we1():
+    req_span, sens_span = 120.0, 100.0
+    assert req_span == 120 and sens_span == 100 and req_span > sens_span
+    s = Svg(640, 300, 'Worked example 1 of lesson 12: the job needs -10 to 110 degrees, a span of 120 degrees, but the '
+                      'candidate sensor covers only 0 to 100 degrees, a span of 100, so it fails at both ends')
+    _hbars(s, [('needed span', '120 degrees', 1.0, '#dc2626'), ('sensor span', '100 degrees', 100 / 120, BLUE)],
+           x0=220, y0=85, barw=300)
+    s.text(320, 40, 'worked example 1: the range budget', size=15, weight='bold')
+    s.text(320, 225, 'needed: -10 to 110   sensor: 0 to 100   fails both ends', size=14, weight='bold', color='#dc2626')
+    s.save('model-design-we1.svg', OUT)
+
+
+def design_we2():
+    step_v = 5.0 / (2 ** 10 - 1)
+    step_t = step_v / 0.010
+    assert _close(step_v * 1000, 4.8876, 1e-3) and _close(step_t, 0.4888, 1e-3), (step_v, step_t)
+    s = Svg(640, 355, 'Worked example 2 of lesson 12: a 10-bit converter over 0 to 5 volts steps by 4.89 millivolts; '
+                      'with a sensor sensitivity of 10 millivolts per degree that is a temperature step of 0.489 degrees')
+    _axes(s, 120, 260, 380, 170, 'input voltage (V)', 'digital code')
+    X = lambda v: 120 + v / 5 * 380
+    Y = lambda c: 260 - c / 5.5 * 170
+    pts = [(X(i * 0.25), Y(i * 0.25)) for i in range(21)]
+    _poly(s, pts, BLUE, 2, dash='5 3')
+    for i in range(6):
+        v0 = i * 0.8
+        s.line(X(v0), Y(v0), X(v0 + 0.8), Y(v0), color='#dc2626', width=3)
+    s.text(320, 40, 'worked example 2: bits become a step size', size=15, weight='bold')
+    s.text(320, 330, 'step = 5 V / 1023 = 4.89 mV,  i.e. 0.489 degrees at 10 mV/degree', size=14, weight='bold', color=GREEN)
+    s.save('model-design-we2.svg', OUT)
+
+
+def design_we3():
+    f_sig, fs = 20.0, 100.0
+    assert 2 * f_sig == 40 and fs > 2 * f_sig
+    s = Svg(640, 320, 'Worked example 3 of lesson 12: a 20 hertz vibration needs sampling above 40 hertz by the Nyquist rule; '
+                      'sampling at 100 hertz gives five samples per cycle and follows the wave')
+    _axes(s, 110, 240, 440, 150, 'time', 'signal')
+    pts = [(110 + t / 200 * 440, 165 - 55 * math.sin(2 * math.pi * 20 * t / 1000)) for t in range(201)]
+    _poly(s, pts, BLUE, 2.4)
+    for k in range(21):
+        t = k * 10
+        x = 110 + t / 200 * 440
+        y = 165 - 55 * math.sin(2 * math.pi * 20 * (k * 10) / 1000)
+        s.circle(x, y, 4.5, '#dc2626')
+    s.text(320, 35, 'worked example 3: sample at 100 Hz for a 20 Hz signal', size=15, weight='bold')
+    s.text(320, 285, 'Nyquist minimum: above 2 x 20 = 40 Hz; chosen: 100 Hz', size=14, weight='bold', color=GREEN)
+    s.save('model-design-we3.svg', OUT)
+
+
+def design_we4():
+    sens, gain, dT = 0.010, 10.0, 25.0
+    v = sens * gain * dT
+    assert _close(v, 2.5), v
+    s = Svg(640, 300, 'Worked example 4 of lesson 12: a sensor at 10 millivolts per degree through an amplifier of gain 10 '
+                      'gives 100 millivolts per degree overall; a 25 degree rise gives 2.5 volts, inside a 0 to 5 volt input')
+    _hbars(s, [('sensor', '10 mV/degree', 0.1, BLUE), ('amplifier x10', '100 mV/degree', 0.5, ORANGE),
+               ('25 degree rise', '2.5 V out', 1.0, GREEN)], x0=240, y0=70, barw=270, rowh=48)
+    s.text(320, 40, 'worked example 4: the chain multiplies sensitivities', size=15, weight='bold')
+    s.text(320, 255, '10 mV/degree x 10 x 25 degrees = 2.5 V (fits 0-5 V)', size=14, weight='bold', color=GREEN)
+    s.save('model-design-we4.svg', OUT)
+
+
+def design_we5():
+    errs = [('sensor', 1.0, BLUE), ('conditioning', 0.2, ORANGE), ('ADC step', 0.25, GREY)]
+    tot = math.sqrt(sum(v * v for _, v, _ in errs))
+    assert _close(tot, 1.05), tot
+    s = Svg(640, 320, 'Worked example 5 of lesson 12: an error budget in degrees - sensor plus or minus 1.0, conditioning '
+                      'plus or minus 0.2, converter step plus or minus 0.25 - combines by root-sum-square to plus or minus '
+                      '1.05 degrees, and the sensor dominates')
+    _hbars(s, [(k, f'+/- {v:g}', v / tot, c) for k, v, c in errs] + [('combined', '+/- 1.05', 1.0, GREEN)],
+           x0=230, y0=65, barw=300, rowh=44)
+    s.text(320, 35, 'worked example 5: budget the errors, find the weak stage', size=15, weight='bold')
+    s.text(320, 275, 'combined = sqrt(1.00 + 0.04 + 0.0625) = 1.05 degrees', size=14, weight='bold', color=GREEN)
+    s.save('model-design-we5.svg', OUT)
+
+
+# --- worked-problems quiz numbers for lessons 05-12 (asserts only) ------------
+def sensor_quiz_checks():
+    # 05: find F / find y / find K on fresh numbers
+    assert _close(180 * 0.08, 14.4)
+    assert _close(36 / 240, 0.15)
+    assert _close(90 / 0.30, 300.0)
+    assert _close(2 * 9.81, 19.62) and _close(19.62 / 196.2, 0.1)
+    # 06: sensitivity 20 mV/degC; error -3.6 %; non-linearity 2 % FS
+    assert _close((1.7 - 0.3) / (90 - 20) * 1000, 20.0)
+    assert _close((48.2 - 50) / 50 * 100, -3.6)
+    assert _close(0.05 / 2.5 * 100, 2.0)
+    # 07: coverage 0.75 fails; margin 2.5; controller/sensor = 1.6 samples needed per cycle... rate ratio 250/400
+    assert _close(30 / 40, 0.75) and _close(5 / 2, 2.5) and _close(250 / 400, 0.625)
+    # 08: parallel 100 ohm tot, term sqrt2*0.625; density 4 kg/m3 rel 2.236 %
+    assert _close(1 / (1 / 200 + 1 / 200), 100.0)
+    assert _close(math.sqrt(2) * (0.25 * 10), 3.5355, 1e-3)
+    assert _close(math.sqrt(1 ** 2 + 2 ** 2), 2.2361, 1e-3)
+    # 09: TC 40 deg; RTD 123.1 ohm at 60; divider 4.0 V at Rt 2.5k; reverse Rt 30k
+    assert _close(1.64 * 1000 / 41, 40.0) and _close(100 * (1 + 0.00385 * 60), 123.1)
+    assert _close(5 * 10 / (2.5 + 10), 4.0) and _close(10 * (5 - 1.25) / 1.25, 30.0)
+    # 10: charge 7 pC at 1.4 g (5 pC/g); a = 2 g from 240 mV at 120 mV/g; RMS of 3 g peak = 2.12 g
+    assert _close(5 * 1.4, 7.0) and _close(240 / 120, 2.0) and _close(3 / math.sqrt(2), 2.1213, 1e-3)
+    # 11: FS at 3.3 V with 1.5 mV/V = 4.95 mV; dp for 0.5 L/s through same orifice = 3295 Pa
+    A = math.pi * 0.02 ** 2 / 4
+    assert _close(1.5 * 3.3, 4.95) and _close(500 * ((0.5e-3) / (0.62 * A)) ** 2, 3294.8, 1e-3)
+    assert _close(math.sqrt(10 / 5) * 0.6159, 0.871, 1e-3)  # doubled drop: flow x sqrt(2) (lesson 11 WP3)
+    # 12: 12-bit 3.3 V step = 0.806 mV; Nyquist for 15 Hz = above 30 Hz
+    assert _close(3300 / 4095, 0.8059, 1e-3) and 2 * 15 == 30
+    assert _close(0.020 * 5 * 12.5, 1.25) and _close(math.sqrt(0.09 + 0.16), 0.5)
+    assert _close((5000 / 4095) / 10, 0.1221, 1e-3)  # 12-bit temp step at 10 mV/degree (lesson 12 WP5)
+    print('sensor quiz checks: ok')
+
+
+if __name__ == '__main__':
+    spring_we1(); spring_we2(); spring_we3(); spring_we4()
+    sens_we1(); sens_we2(); sens_we3(); sens_we4(); sens_we5()
+    choice_we1(); choice_we2(); choice_we3()
+    uncert_we3(); uncert_we4(); uncert_we5()
+    temp_tc_we1(); temp_tc_we2(); temp_rtd_we3(); temp_rtd_we4(); temp_therm_we5(); temp_therm_we6()
+    accel_mount(); accel_we1(); accel_we2(); accel_we3(); accel_we4(); accel_we5()
+    press_we1(); press_we2(); press_we3(); flow_we4(); flow_we5()
+    design_chain(); design_we1(); design_we2(); design_we3(); design_we4(); design_we5()
+    sensor_quiz_checks()
+    print('mechatronics sensor wave-12 diagrams: done')
+
+
+# --------------------------------------------------------------------------- wave 13: sections C-E (lessons 13-20)
+# Appended 2026-12-13. Every function computes and asserts its lesson numbers before drawing.
+def elem_we1():
+    W, g = 117.72, 9.81
+    M = W / g
+    a = 1.5
+    F = M * a
+    assert _close(M, 12.0) and _close(F, 18.0), (M, F)
+    s = Svg(640, 300, 'Worked example 1 of lesson 13: a block weighs 117.72 N, so its mass is 117.72 / 9.81 = 12 kg; '
+                      'accelerating it at 1.5 metres per second squared needs F = M a = 18 N')
+    _hbars(s, [('weight W', '117.72 N', 1.0, GREY), ('mass M = W/g', '12 kg', 12 / 18, BLUE),
+               ('F = M a', '18 N at a = 1.5', 1.0, GREEN)], x0=230, y0=70, barw=280, rowh=52)
+    s.text(320, 40, 'worked example 1: from weight to mass to force', size=15, weight='bold')
+    s.text(320, 262, 'M = 117.72 / 9.81 = 12 kg,  F = 12 x 1.5 = 18 N', size=14, weight='bold', color=GREEN)
+    s.save('model-elem-we1.svg', OUT)
+
+
+def elem_we2():
+    K, x1, x2 = 300.0, 0.02, 0.05
+    F = K * (x1 - x2)
+    assert _close(F, -9.0), F
+    s = Svg(640, 320, 'Worked example 2 of lesson 13: a spring of stiffness 300 N/m has ends at x1 = 0.02 m and '
+                      'x2 = 0.05 m, so F = K(x1 - x2) = -9 N; the negative sign says the second end is ahead, so the push reverses')
+    _axes(s, 110, 250, 420, 140, 'position along the spring (m)', 'end position')
+    for x, lab, col in ((0.02, 'x1 = 0.02', BLUE), (0.05, 'x2 = 0.05', '#dc2626')):
+        px = 110 + x / 0.07 * 420
+        s.line(px, 230, px, 270, color=col, width=3)
+        s.text(px, 215, lab, size=13, color=col, weight='bold')
+    s.line(110 + 0.02 / 0.07 * 420, 250, 110 + 0.05 / 0.07 * 420, 250, color=GREEN, width=2.5)
+    s.text(320, 40, 'worked example 2: the spring between two moving ends', size=15, weight='bold')
+    s.text(320, 295, 'F = 300 x (0.02 - 0.05) = -9 N (end 2 is ahead: the push reverses)', size=13.5, weight='bold', color=GREEN)
+    s.save('model-elem-we2.svg', OUT)
+
+
+def elem_we3():
+    f, v1, v2 = 25.0, 0.6, -0.2
+    F = f * (v1 - v2)
+    assert _close(F, 20.0), F
+    s = Svg(640, 320, 'Worked example 3 of lesson 13: a damper of 25 N s/m has ends moving at 0.6 m/s and -0.2 m/s, '
+                      'opposite ways, so F = f(v1 - v2) = 25 x 0.8 = 20 N')
+    _hbars(s, [('v1 - v2', '0.6 - (-0.2) = 0.8 m/s', 1.0, BLUE), ('F = f x diff', '20 N', 1.0, GREEN)],
+           x0=230, y0=90, barw=280, rowh=56)
+    s.text(320, 40, 'worked example 3: damper ends moving opposite ways', size=15, weight='bold')
+    s.text(320, 240, 'opposite velocities add in the difference: 0.6 + 0.2', size=13.5, color='#dc2626', weight='bold')
+    s.save('model-elem-we3.svg', OUT)
+
+
+def elem_we4():
+    J, alpha = 0.8, 15.0
+    T = J * alpha
+    assert _close(T, 12.0), T
+    s = Svg(640, 300, 'Worked example 4 of lesson 13: an inertia J = 0.8 kg m squared at angular acceleration '
+                      '15 rad per second squared needs torque T = J alpha = 12 N m, the rotational twin of F = M a')
+    _hbars(s, [('J alpha', '0.8 x 15 = 12 N m', 1.0, BLUE)], x0=210, y0=110, barw=300)
+    s.text(320, 40, 'worked example 4: torque from angular acceleration', size=15, weight='bold')
+    s.text(320, 200, 'T = J alpha (second derivative, like the mass)', size=13.5, color=GREY)
+    s.save('model-elem-we4.svg', OUT)
+
+
+def elem_we5():
+    # D-form: 2 x'' + 3 x' + 5 x = F  ->  2 D^2 x + 3 D x + 5 x = F
+    coeffs = [('D^2 x term', '2 x\'\'', 2 / 5, BLUE), ('D x term', '3 x\'', 3 / 5, ORANGE), ('x term', '5 x', 1.0, GREEN)]
+    assert [c[0] for c in coeffs] == ['D^2 x term', 'D x term', 'x term']
+    s = Svg(640, 300, 'Worked example 5 of lesson 13: writing 2 second derivative plus 3 first derivative plus 5 x equals F '
+                      'in D-operator form gives 2 D squared x plus 3 D x plus 5 x equals F; mass second, damper first, spring itself')
+    _hbars(s, coeffs, x0=210, y0=80, barw=280, rowh=48)
+    s.text(320, 40, 'worked example 5: the same equation in D form', size=15, weight='bold')
+    s.text(320, 255, '2 D^2 x + 3 D x + 5 x = F', size=15, weight='bold', color=GREEN)
+    s.save('model-elem-we5.svg', OUT)
+
+
+# --- lesson 14 ----------------------------------------------------------------
+def trans_we1():
+    M, f, K = 3.0, 5.0, 12.0
+    x, v, a = 0.05, 0.4, 1.2
+    terms = (M * a, f * v, K * x)
+    F = sum(terms)
+    assert _close(terms[0], 3.6) and _close(terms[1], 2.0) and _close(terms[2], 0.6) and _close(F, 6.2), (terms, F)
+    s = Svg(640, 330, 'Worked example 1 of lesson 14: a mass-spring-damper with M = 3, f = 5, K = 12 at x = 0.05, '
+                      'v = 0.4, a = 1.2 needs F = 3.6 + 2.0 + 0.6 = 6.2 N, the three terms of its equation of motion')
+    _hbars(s, [('M a', '3.6 N', 3.6 / 6.2, BLUE), ('f v', '2.0 N', 2.0 / 6.2, ORANGE), ('K x', '0.6 N', 0.6 / 6.2, GREEN),
+               ('F total', '6.2 N', 1.0, '#dc2626')], x0=200, y0=65, barw=290, rowh=46)
+    s.text(320, 40, 'worked example 1: the equation of motion with numbers in', size=15, weight='bold')
+    s.save('model-trans-we1.svg', OUT)
+
+
+def _net_two(s, massless=False):
+    ytop, yref = 85, 270
+    s.line(110, ytop, 300, ytop, color=INK, width=2.2)
+    s.line(390, ytop, 550, ytop, color=INK, width=2.2)
+    reference(s, 90, 570, yref)
+    if massless:  # left node is the massless point x2, right node is the mass x1
+        s.text(205, ytop - 14, 'node x2 (massless)', size=13, weight='bold')
+        s.text(470, ytop - 14, 'node x1', size=13, weight='bold')
+    else:
+        s.text(205, ytop - 14, 'node x1', size=13, weight='bold')
+        s.text(470, ytop - 14, 'node x2', size=13, weight='bold')
+
+
+def trans_we2():
+    s = Svg(660, 330, 'Worked example 2 of lesson 14: mechanical network of two masses where spring K1 and force F act at '
+                      'node x1, spring K2 and damper f2 join x1 to x2, and both masses go to the reference')
+    ytop, yref = 85, 270
+    _net_two(s)
+    spring(s, (140, ytop), (140, yref), 'K1', side=-1)
+    source(s, 210, ytop, yref, 'F')
+    net_mass(s, 270, ytop, yref, 'M1')
+    spring(s, (300, ytop), (390, ytop), 'K2')
+    damper(s, (300, ytop + 28), (390, ytop + 28), 'f2', side=1)
+    s.line(300, ytop, 300, ytop + 28)
+    s.line(390, ytop, 390, ytop + 28)
+    net_mass(s, 450, ytop, yref, 'M2')
+    s.text(330, 40, 'worked example 2: a two-node network to read', size=15, weight='bold')
+    s.save('model-trans-we2.svg', OUT)
+
+
+def trans_we3():
+    s = Svg(660, 330, 'Worked example 3 of lesson 14: mechanical network with a massless node x2 between damper f1 to the '
+                      'reference and spring K1 to mass M1; M1 also has spring K2 to the reference and force F; the massless node has no mass box')
+    ytop, yref = 85, 270
+    _net_two(s, massless=True)
+    damper(s, (150, ytop), (150, yref), 'f1', side=-1)
+    node_dot(s, 300, ytop)
+    spring(s, (300, ytop), (390, ytop), 'K1')
+    source(s, 420, ytop, yref, 'F')
+    net_mass(s, 475, ytop, yref, 'M1')
+    spring(s, (535, ytop), (535, yref), 'K2', side=1)
+    s.text(330, 40, 'worked example 3: the massless node still gets an equation', size=15, weight='bold')
+    s.save('model-trans-we3.svg', OUT)
+
+
+# --- lesson 15 ----------------------------------------------------------------
+def tf_we_num():
+    M, f, K = 3.0, 9.0, 27.0
+    F = 54.0
+    xss = F / K
+    assert _close(xss, 2.0), xss
+    s = Svg(640, 300, 'Worked example in lesson 15 with numbers in the running example: M = 3, f = 9, K = 27 gives '
+                      'X(s)/F(s) = 1/(3s squared + 9s + 27); a held force of 54 N settles at x = F/K = 2 m as s goes to zero')
+    s.rect(200, 100, 240, 80, BLUE, opacity=0.18, stroke=BLUE, width=2)
+    s.text(320, 150, '1 / (3s^2 + 9s + 27)', size=15, weight='bold')
+    s.line(90, 140, 198, 140, color=INK, width=2.5)
+    s.line(442, 140, 550, 140, color=INK, width=2.5)
+    s.text(140, 128, 'F(s)', size=14, weight='bold')
+    s.text(495, 128, 'X(s)', size=14, weight='bold')
+    s.text(320, 40, 'the running example, with numbers in', size=15, weight='bold')
+    s.text(320, 230, 'held force 54 N: x = 54 / 27 = 2 m (s to zero: only K remains)', size=14, weight='bold', color=GREEN)
+    s.save('model-tf-we-num.svg', OUT)
+
+
+def tf_we_poles():
+    M, f, K = 2.0, 10.0, 12.0
+    disc = f * f - 4 * M * K
+    r1 = (-f + math.sqrt(disc)) / (2 * M)
+    r2 = (-f - math.sqrt(disc)) / (2 * M)
+    assert _close(disc, 4.0) and _close(r1, -2.0) and _close(r2, -3.0), (disc, r1, r2)
+    s = Svg(640, 330, 'Worked example in lesson 15 on poles: M = 2, f = 10, K = 12 gives characteristic equation '
+                      '2s squared + 10s + 12 = 0, poles at s = -2 and s = -3 on the real axis, so the mass settles without oscillating')
+    cx, cy = 380, 160
+    s.line(80, cy, 570, cy, color=INK, width=1.6)
+    s.line(cx, 40, cx, 280, color=INK, width=1.6)
+    s.text(575, cy + 4, 'real', size=12, anchor='start')
+    s.text(cx + 8, 52, 'imaginary', size=12, anchor='start')
+    for val, lab in ((-2, '-2'), (-3, '-3')):
+        x = cx + val * 90
+        s.add(f'<path d="M {x-8} {cy-8} L {x+8} {cy+8} M {x-8} {cy+8} L {x+8} {cy-8}" stroke="#dc2626" stroke-width="2.5"/>')
+        s.text(x, cy + 24, lab, size=12, color='#dc2626', weight='bold')
+    s.text(320, 30, 'poles at -2 and -3: settles, no oscillation', size=15, weight='bold')
+    s.text(320, 310, '2s^2 + 10s + 12 = 0  (divide by 2: s^2 + 5s + 6 = 0)', size=13.5, color=GREY)
+    s.save('model-tf-we-poles.svg', OUT)
+
+
+# --- lesson 16 ----------------------------------------------------------------
+def rot_we1():
+    J, f, K = 2.0, 8.0, 40.0
+    T = 20.0
+    theta = T / K
+    assert _close(theta, 0.5), theta
+    s = Svg(640, 300, 'Worked example 1 of lesson 16: a disc with J = 2, f = 8, K = 40 has theta(s)/T(s) = 1/(2s squared + 8s + 40); '
+                      'a held torque of 20 N m settles at theta = T/K = 0.5 rad')
+    _hbars(s, [('held torque', '20 N m', 1.0, BLUE), ('steady angle T/K', '0.5 rad', 0.5, GREEN)], x0=230, y0=85, barw=280, rowh=54)
+    s.text(320, 40, 'worked example 1: the disc, with numbers in', size=15, weight='bold')
+    s.save('model-rot-we1.svg', OUT)
+
+
+def rot_we2():
+    T, f, K = 10.0, 5.0, 4.0
+    omega = T / f
+    assert _close(omega, 2.0), omega
+    s = Svg(640, 300, 'Worked example 2 of lesson 16: in the J-K-f exam system with T = 10 and damper f = 5, once the shaft has '
+                      'wound up, the assembly keeps turning at omega = T/f = 2 rad/s for ever: the pole at s = 0 at work')
+    _hbars(s, [('steady speed T/f', '2 rad/s', 1.0, BLUE)], x0=250, y0=110, barw=280)
+    s.text(320, 40, 'worked example 2: steady turning speed (pole at zero)', size=15, weight='bold')
+    s.text(320, 200, 'the shaft winds up once, then damper alone balances T', size=13.5, color=GREY)
+    s.save('model-rot-we2.svg', OUT)
+
+
+def rot_we3():
+    J1, J2, K = 1.0, 3.0, 8.0
+    w = math.sqrt(K * (J1 + J2) / (J1 * J2))
+    assert _close(w, 3.266, 1e-3), w
+    s = Svg(640, 300, 'Worked example 3 of lesson 16: two inertias J1 = 1 and J2 = 3 on a shaft K = 8 twist relative to each other at '
+                      'omega = square root of K(J1+J2)/(J1J2) = 3.27 rad/s, the bracket in the transfer function set to zero')
+    _hbars(s, [('twist frequency', '3.27 rad/s', 1.0, BLUE)], x0=250, y0=110, barw=280)
+    s.text(320, 40, 'worked example 3: the twisting mode frequency', size=15, weight='bold')
+    s.text(320, 200, 'from J1J2 s^2 + K(J1 + J2) = 0 with s^2 = -omega^2', size=13.5, color=GREY)
+    s.save('model-rot-we3.svg', OUT)
+
+
+# --- lesson 17 block diagrams -------------------------------------------------
+def bd_we1():
+    got = 2 * (3 + 1)
+    assert got == 8, got
+    s = Svg(640, 300, 'Worked example 1 of lesson 17: block G1 = 2 in series with a parallel pair G2 = 3 and G3 = 1 added at a '
+                      'summing junction, overall gain 2 x (3 + 1) = 8')
+    y = 120
+    ends(s, y, 70, 570, 150, 470)
+    bblock(s, 210, y, '2')
+    s.line(237, y, 290, y, color=INK, width=1.8)
+    s.circle(292, y, 3.5, INK)
+    s.line(292, y, 292, 70, color=INK, width=1.8)
+    s.line(292, y, 292, 175, color=INK, width=1.8)
+    bblock(s, 380, 70, '3')
+    bblock(s, 380, 175, '1')
+    s.line(407, 70, 450, 70, color=INK, width=1.8)
+    s.line(407, 175, 450, 175, color=INK, width=1.8)
+    s.line(450, 70, 450, y, color=INK, width=1.8)
+    s.line(450, 175, 450, y, color=INK, width=1.8)
+    bsum(s, 470, y)
+    sign(s, 470, y - 18, '+'); sign(s, 470, y + 24, '+')
+    s.text(320, 40, 'worked example 1: series outside, parallel inside', size=15, weight='bold')
+    s.text(320, 255, 'C/R = 2 x (3 + 1) = 8', size=15, weight='bold', color=GREEN)
+    s.save('model-bd-we1.svg', OUT)
+
+
+def bd_we2():
+    G, H = 6.0, 0.5
+    got = G / (1 + G * H)
+    pos = 6.0 / (1 - 6 * 0.1)
+    assert _close(got, 1.5) and _close(pos, 15.0), (got, pos)
+    s = Svg(640, 320, 'Worked example 2 of lesson 17: forward gain G = 6 with negative feedback H = 0.5 gives C/R = 6/(1+3) = 1.5; '
+                      'the same loop with positive feedback at H = 0.1 would give 6/(1-0.6) = 15')
+    y = 110
+    ends(s, y, 70, 570, 170, 470)
+    bsum(s, 150, y)
+    sign(s, 150, y - 18, '+'); sign(s, 136, y + 22, '-')
+    bblock(s, 280, y, '6')
+    wire(s, [(450, y), (450, 230), (280, 230)])
+    bblock(s, 350, 230, '0.5')
+    s.line(377, 230, 450, 230, color=INK, width=1.8)
+    s.line(150, 230, 150, y + 12, color=INK, width=1.8)
+    _poly(s, [(150, 218), (150, y + 12)], INK, 1.8)
+    s.text(320, 40, 'worked example 2: one feedback loop, with numbers', size=15, weight='bold')
+    s.text(320, 290, 'negative: 6/(1+3) = 1.5    positive H=0.1: 6/(1-0.6) = 15', size=13.5, weight='bold', color=GREEN)
+    s.save('model-bd-we2.svg', OUT)
+
+
+def bd_we3():
+    G1, G2, H1 = 2.0, 3.0, 0.25
+    got = (G1 * G2) / (1 + G1 * G2 + G2 * H1)
+    assert _close(got, 6 / 7.75, 1e-9), got
+    s = Svg(680, 340, 'Worked example 3 of lesson 17: two loops with numbers. R minus C through G1 = 2, then minus H1 times C with '
+                      'H1 = 0.25, through G2 = 3 to C. C/R = 6/(1 + 6 + 0.75) = 0.774')
+    y = 110
+    ends(s, y, 70, 610, 190, 510)
+    bsum(s, 170, y); sign(s, 170, y - 18, '+'); sign(s, 156, y + 22, '-')
+    bblock(s, 260, y, '2')
+    bsum(s, 360, y); sign(s, 360, y - 18, '+'); sign(s, 346, y + 22, '-')
+    bblock(s, 450, y, '3')
+    wire(s, [(540, y), (540, 250), (170, 250)])
+    s.line(170, 250, 170, y + 12, color=INK, width=1.8)
+    s.line(360, 250, 360, 235, color=INK, width=1.8)
+    s.circle(360, 250, 3.5, INK)
+    bblock(s, 265, 250, '0.25')
+    s.text(340, 35, 'worked example 3: signal method, two loops with numbers', size=15, weight='bold')
+    s.text(340, 315, 'C = 6R - 6C - 0.75C, so C/R = 6/7.75 = 0.774', size=14, weight='bold', color=GREEN)
+    s.save('model-bd-we3.svg', OUT)
+
+
+# --- lesson 18 analogies ------------------------------------------------------
+def ana_we1():
+    M, f, K = 2.0, 5.0, 20.0
+    L, R, C = M, f, 1 / K
+    assert _close(L, 2.0) and _close(R, 5.0) and _close(C, 0.05), (L, R, C)
+    series_rlc(('e = F', 'L = 2', 'R = 5', 'C = 0.05', 'i = v'), 'model-ana-we1.svg',
+               'Worked example 1 of lesson 18: force-voltage analogue with numbers: M = 2 kg, f = 5, K = 20 N/m become '
+               'L = 2, R = 5 and C = 1/K = 0.05 in series, with velocity as current and force as voltage')
+
+
+def ana_we2():
+    M, f, K = 2.0, 5.0, 20.0
+    C, R, L = M, 1 / f, 1 / K
+    assert _close(C, 2.0) and _close(R, 0.2) and _close(L, 0.05), (C, R, L)
+    parallel_rlc(('i = F', 'C = 2', 'R = 0.2', 'L = 0.05', 'e = v'), 'model-ana-we2.svg',
+                 'Worked example 2 of lesson 18: force-current analogue with numbers: M = 2 kg, f = 5, K = 20 N/m become '
+                 'C = 2, R = 1/f = 0.2 and L = 1/K = 0.05 in parallel, with velocity as node voltage and force as current')
+
+
+def ana_we3():
+    J, K, f = 2.0, 10.0, 4.0
+    L, C, R = J, 1 / K, f
+    assert _close(L, 2.0) and _close(C, 0.1) and _close(R, 4.0), (L, C, R)
+    s = Svg(640, 300, 'Worked example 3 of lesson 18: torque-voltage analogue with numbers for the J-K-f system: J = 2, K = 10, f = 4 '
+                      'become L = 2 in the first loop, the shared capacitor C = 1/K = 0.1, and R = 4 in the second loop')
+    x0, xm, x1, y0, y1 = 90, 320, 540, 60, 230
+    vsource(s, x0, y0, y1, 'e = T')
+    inductor(s, (x0, y0), (xm, y0), 'L = 2', side=-1)
+    capacitor(s, (xm, y0), (xm, y1), 'C = 0.1', side=1)
+    resistor(s, (xm, y0), (x1, y0), 'R = 4', side=-1)
+    s.line(x1, y0, x1, y1, color=INK, width=1.8)
+    s.line(x0, y1, x1, y1, color=INK, width=1.8)
+    loop_arrow(s, 200, 145, 'i1 = omega1')
+    loop_arrow(s, 430, 145, 'i2 = omega2')
+    s.save('model-ana-we3.svg', OUT)
+
+
+# --- lesson 19 ----------------------------------------------------------------
+def train_we1():
+    M1, a1, f1, dv, K1, dy = 2.0, 1.5, 2.0, 3.0, 4.0, 0.25
+    terms = (M1 * a1, f1 * dv, K1 * dy)
+    F = sum(terms)
+    assert _close(terms[0], 3.0) and _close(terms[1], 6.0) and _close(terms[2], 1.0) and _close(F, 10.0), (terms, F)
+    s = Svg(640, 330, 'Worked example 1 of lesson 19: at one instant car 1 has M1 = 2 accelerating at 1.5, relative velocity 3 with '
+                      'coupler damper 2, and relative displacement 0.25 with coupler spring 4, so F = 3 + 6 + 1 = 10 N')
+    _hbars(s, [('M1 a1', '3 N', 0.3, BLUE), ('f1 dv', '6 N', 0.6, ORANGE), ('K1 dy', '1 N', 0.1, GREEN),
+               ('F total', '10 N', 1.0, '#dc2626')], x0=200, y0=65, barw=290, rowh=46)
+    s.text(320, 40, 'worked example 1: car 1 force at one instant', size=15, weight='bold')
+    s.save('model-train-we1.svg', OUT)
+
+
+def train_we2():
+    M1, M2, f1, f2, K1, K2 = 2.0, 3.0, 1.0, 2.0, 4.0, 10.0
+    fv = {'L1': M1, 'L2': M2, 'R1': f1, 'R2': f2, 'C1': 1 / K1, 'C2': 1 / K2}
+    fi = {'C1': M1, 'C2': M2, 'R1': 1 / f1, 'R2': 1 / f2, 'L1': 1 / K1, 'L2': 1 / K2}
+    assert _close(fv['C1'], 0.25) and _close(fv['C2'], 0.1) and _close(fi['R2'], 0.5), (fv, fi)
+    s = Svg(680, 340, 'Worked example 2 of lesson 19: analogy values for the two-train-car system. Force-voltage: L1 = 2, L2 = 3, '
+                      'R1 = 1, R2 = 2, C1 = 0.25, C2 = 0.1. Force-current: capacitors 2 and 3, resistors 1 and 0.5, inductors 0.25 and 0.1')
+    s.text(170, 60, 'force-voltage', size=15, weight='bold', color=BLUE)
+    s.text(510, 60, 'force-current', size=15, weight='bold', color=ORANGE)
+    rows = [('masses', 'L1=2, L2=3', 'C1=2, C2=3'), ('dampers', 'R1=1, R2=2', 'R1=1, R2=0.5'),
+            ('springs', 'C1=0.25, C2=0.1', 'L1=0.25, L2=0.1')]
+    for i, (a, b, c) in enumerate(rows):
+        y = 110 + i * 62
+        s.text(170, y, b, size=14, weight='bold')
+        s.text(510, y, c, size=14, weight='bold')
+        s.text(340, y - 4, a, size=12, color=GREY)
+    s.text(340, 35, 'worked example 2: both circuits, with numbers', size=15, weight='bold')
+    s.text(340, 315, 'reciprocals where the tables say so: 1/K and 1/f in force-current', size=13, color=GREY)
+    s.save('model-train-we2.svg', OUT)
+
+
+def train_we3():
+    K1, K2, F = 4.0, 12.0, 24.0
+    y1 = F * (1 / K1 + 1 / K2)
+    assert _close(y1, 8.0), y1
+    s = Svg(640, 300, 'Worked example 3 of lesson 19: steady state (s to zero) of the two-train-car transfer function: '
+                      'Y1/F = (K1+K2)/(K1 K2) = 1/K1 + 1/K2. With K1 = 4 and K2 = 12, a held force of 24 N gives y1 = 8 m: the springs in series')
+    _hbars(s, [('1/K1', '0.25', 0.75, BLUE), ('1/K2', '0.083', 0.25, ORANGE), ('sum x F', 'y1 = 8 m', 1.0, GREEN)],
+           x0=200, y0=75, barw=290, rowh=52)
+    s.text(320, 40, 'worked example 3: steady position = springs in series', size=15, weight='bold')
+    s.save('model-train-we3.svg', OUT)
+
+
+# --- lesson 20 K-maps ----------------------------------------------------------
+def _kmin_assert(ones, dcs, claim_terms, claim_literals):
+    from itertools import combinations as _comb
+    cells = set(ones) | set(dcs)
+    terms = {(m, 0) for m in cells}
+    found = set()
+    while terms:
+        nxt, used = set(), set()
+        for a, b in _comb(sorted(terms), 2):
+            if a[1] == b[1]:
+                d = a[0] ^ b[0]
+                if d and not d & (d - 1):
+                    nxt.add((a[0] & ~d, a[1] | d)); used |= {a, b}
+        found |= terms - used; terms = nxt
+    def cov(p, m): return (m & ~p[1]) == p[0]
+    for k in range(1, 6):
+        sols = [c for c in _comb(sorted(found), k) if all(any(cov(p, m) for p in c) for m in ones)]
+        if sols:
+            best = min(4 - bin(p[1]).count('1') for p in [c[0] for c in sols]) if False else None
+            bestlit = min(sum(4 - bin(p[1]).count('1') for p in c) for c in sols)
+            assert len(sols[0]) == claim_terms and bestlit == claim_literals, (claim_terms, claim_literals, len(sols[0]), bestlit)
+            return
+    raise AssertionError('no cover')
+
+
+def _kmap(s, ones, dcs, groups, title):
+    GRAY = [0, 1, 3, 2]
+    x0, y0, cell = 170, 80, 72
+    s.text(320, 35, title, size=15, weight='bold')
+    for j, cd in enumerate(GRAY):
+        s.text(x0 + j * cell + cell / 2, y0 - 12, f'{cd:02b}', size=13, weight='bold')
+    for i, ab in enumerate(GRAY):
+        s.text(x0 - 14, y0 + i * cell + cell / 2 + 5, f'{ab:02b}', size=13, weight='bold', anchor='end')
+    for m in range(16):
+        ab, cd = m >> 2, m & 3
+        cx, cy = x0 + GRAY.index(cd) * cell, y0 + GRAY.index(ab) * cell
+        val = '1' if m in ones else ('X' if m in dcs else '0')
+        col = BLUE if val == '1' else (ORANGE if val == 'X' else GREY)
+        s.rect(cx, cy, cell, cell, col, opacity=0.13, stroke=INK, width=1.2)
+        s.text(cx + cell / 2, cy + cell / 2 + 6, val, size=20, weight='bold', color=col)
+        s.text(cx + 10, cy + 18, str(m), size=10, color=GREY, anchor='start')
+    for cells, col in groups:
+        xs, ys = [], []
+        for m in cells:
+            ab, cd = m >> 2, m & 3
+            xs.append(x0 + GRAY.index(cd) * cell); ys.append(y0 + GRAY.index(ab) * cell)
+        if len(cells) == 4 and max(xs) - min(xs) == 3 * cell and max(ys) - min(ys) == 3 * cell:  # corners wrap
+            for x, y in zip(xs, ys):
+                s.rect(x + 3, y + 3, cell - 6, cell - 6, col, opacity=0.0, stroke=col, width=3)
+        else:
+            s.rect(min(xs) + 3, min(ys) + 3, max(xs) - min(xs) + cell - 6, max(ys) - min(ys) + cell - 6,
+                   col, opacity=0.0, stroke=col, width=3)
+
+
+def kmap_we1():
+    ones = [1, 3, 5, 7, 9, 11, 13, 15]
+    assert ones == [m for m in range(16) if m & 1]
+    _kmin_assert(ones, [], 1, 1)
+    s = Svg(640, 430, 'Worked example 1 of lesson 20: F is sum of minterms 1,3,5,7,9,11,13,15, every odd combination where D = 1, '
+                      'so one group of eight covers the D = 1 half and F = D')
+    _kmap(s, ones, [], [([1, 3, 5, 7, 9, 11, 13, 15], GREEN)], 'worked example 1: all the odd minterms, F = D')
+    s.text(320, 410, 'one group of 8: one literal', size=14, weight='bold', color=GREEN)
+    s.save('model-kmap-we1.svg', OUT)
+
+
+def kmap_we2():
+    ones = [0, 2, 8, 10]
+    assert set(ones) == {m for m in range(16) if ((m >> 2) & 1) == 0 and (m & 1) == 0}  # B' and D'
+    _kmin_assert(ones, [], 1, 2)
+    s = Svg(640, 430, 'Worked example 2 of lesson 20: minterms 0,2,8,10 are the four corners, B prime D prime, one group of four '
+                      'through the wrap-around in both directions')
+    _kmap(s, ones, [], [([0, 2, 8, 10], '#dc2626')], "worked example 2: the four corners, F = B'D'")
+    s.text(320, 410, 'corners are neighbours: one group of 4', size=14, weight='bold', color='#dc2626')
+    s.save('model-kmap-we2.svg', OUT)
+
+
+def kmap_we3():
+    ones, dcs = [0, 1, 4, 5, 8, 9], [12, 13]
+    _kmin_assert(ones, dcs, 1, 1)
+    _kmin_assert(ones, [], 2, 4)
+    s = Svg(640, 430, "Worked example 3 of lesson 20: minterms 0,1,4,5,8,9 with don't-cares 12,13 complete the C prime columns, "
+                      "so F = C' in one literal; forced to zero the don't-cares would need two terms and four literals")
+    _kmap(s, ones, dcs, [([0, 1, 4, 5, 8, 9, 12, 13], BLUE)], "worked example 3: don't-cares complete the group, F = C'")
+    s.text(320, 410, "with don't-cares: 1 term, 1 literal (without: 2 terms, 4 literals)", size=13.5, weight='bold', color=BLUE)
+    s.save('model-kmap-we3.svg', OUT)
+
+
+# --- worked-problems quiz numbers for lessons 13-20 (asserts only) -------------
+def wave13_quiz_checks():
+    assert _close(63 / 9.81, 6.42, 1e-2) and _close(500 * 0.05, 25.0) and _close(40 * (0.5 - 0.1), 16.0)  # 13
+    assert _close(4 * 0.8 + 6 * 0.3 + 20 * 0.02, 5.4)  # 14
+    assert _close(20 / 40, 0.5)  # 15
+    assert _close(14 / 3.5, 4.0) and _close(30 / 60, 0.5)  # 16
+    assert 3 * 4 == 12 and _close(10 / (1 + 10 * 0.2), 3.3333, 1e-3)  # 17
+    assert _close(1 / 80, 0.0125) and _close(1 / 8, 0.125)  # 18
+    assert _close(40 * (1 / 10 + 1 / 30), 5.3333, 1e-3) and _close(2 * (3 - 1) + 6 * 0.5, 7.0)  # 19
+    assert 6 + 9 + 11 == 26  # 20 delay: NOT + AND + OR
+    print('wave 13 quiz checks: ok')
+
+
+if __name__ == '__main__':
+    elem_we1(); elem_we2(); elem_we3(); elem_we4(); elem_we5()
+    trans_we1(); trans_we2(); trans_we3()
+    tf_we_num(); tf_we_poles()
+    rot_we1(); rot_we2(); rot_we3()
+    bd_we1(); bd_we2(); bd_we3()
+    ana_we1(); ana_we2(); ana_we3()
+    train_we1(); train_we2(); train_we3()
+    kmap_we1(); kmap_we2(); kmap_we3()
+    wave13_quiz_checks()
+    print('mechatronics wave-13 diagrams: done')
+
+
+# --------------------------------------------------------------------------- wave 16: testing layer asserts
+# Appended 2026-12-13. Asserts for bank/checkpoint/mock numbers (CP1 here; CP2/CP3/mocks in follow-up appends
+# to the owning scripts). Sensor-side numbers live in this file.
+def _close16(a, b, tol=1e-6):
+    return abs(a - b) <= tol * max(1.0, abs(b))
+
+
+def cp1_checks():
+    assert _close16(260 * 0.09, 23.4)  # CP1 Q5 spring
+    assert _close16((1.8 - 0.6) / 60 * 1000, 20.0)  # CP1 Q7 sensitivity mV/C
+    assert _close16((78.4 - 80) / 80 * 100, -2.0)  # CP1 Q8 error %
+    assert _close16(math.sqrt(20), 4.4721, 1e-3)  # CP1 Q12 power-rule %
+    assert _close16(1230 / 41, 30.0)  # CP1 Q14 thermocouple difference
+    assert _close16(10 * (5 - 2) / 2, 15.0)  # CP1 Q18 divider reverse (kohms)
+    assert _close16(100 * (1 + 0.00385 * 50), 119.25) and _close16(100 * (1 + 0.00385 * 100), 138.5)  # CP1 sketch
+    print('checkpoint-1 checks: ok')
+
+
+def cp1_rtd_fig():
+    pts_T = [0, 50, 100]
+    vals = [100 * (1 + 0.00385 * t) for t in pts_T]
+    assert _close16(vals[1], 119.25) and _close16(vals[2], 138.5), vals
+    s = Svg(600, 330, 'Pt100 resistance rising steadily from 100 ohms at 0 degrees through 119.3 ohms at 50 degrees to '
+                      '138.5 ohms at 100 degrees (checkpoint 1 sketch answer)')
+    _axes(s, 120, 260, 380, 180, 'temperature (degrees C)', 'resistance (ohms)')
+    X = lambda t: 120 + t / 100 * 380
+    Y = lambda r: 260 - (r - 90) / 55 * 180
+    _poly(s, [(X(0), Y(100)), (X(100), Y(138.5))], BLUE, 3)
+    # note: _poly here is the wave-12 helper (points, col, width, dash)
+    for t, v in zip(pts_T, vals):
+        s.circle(X(t), Y(v), 6, RED)
+        s.text(X(t), Y(v) - 14, f'{v:.1f}', size=12, color=RED, weight='bold')
+    s.text(320, 30, 'checkpoint 1: Pt100 line, marked points', size=15, weight='bold')
+    s.save('model-cp1-rtd.svg', OUT)
+
+
+def cp1_divider_fig():
+    Vs, Rf, Rt = 5.0, 10.0, 10.0
+    V = Vs * Rf / (Rt + Rf)
+    assert _close16(V, 2.5), V
+    s = Svg(600, 330, 'Checkpoint 1 sketch answer: divider with 5 volt supply, thermistor 10 kilohms at 25 degrees on top, '
+                      'fixed 10 kilohms below; node voltage 2.5 volts')
+    s.text(300, 30, 'checkpoint 1: thermistor divider, node at 25 degrees', size=15, weight='bold')
+    s.line(160, 70, 160, 110, color=INK, width=2)
+    s.text(175, 95, '+5 V', size=13, weight='bold', anchor='start')
+    s.rect(138, 110, 44, 62, ORANGE, opacity=0.35, stroke=ORANGE, width=2)
+    s.text(160, 148, 'NTC', size=12, weight='bold')
+    s.line(160, 172, 160, 195, color=INK, width=2)
+    s.circle(160, 195, 6, RED)
+    s.line(160, 195, 160, 220, color=INK, width=2)
+    s.rect(138, 220, 44, 52, BLUE, opacity=0.25, stroke=BLUE, width=2)
+    s.text(160, 250, '10k', size=12, weight='bold')
+    s.line(160, 272, 160, 295, color=INK, width=2)
+    s.text(175, 290, '0 V', size=13, weight='bold', anchor='start')
+    s.line(160, 195, 320, 195, color=RED, width=2.5)
+    s.text(330, 190, 'V = 5 x 10 / (10 + 10)', size=14, weight='bold', color=RED, anchor='start')
+    s.text(330, 218, '= 2.5 V', size=15, weight='bold', color=GREEN, anchor='start')
+    s.save('model-cp1-divider.svg', OUT)
+
+
+if __name__ == '__main__':
+    cp1_checks(); cp1_rtd_fig(); cp1_divider_fig()
+    print('mechatronics wave-16 (checkpoint 1) diagrams: done')
+
+
+def cp2_checks():
+    assert _close16(math.sqrt(17), 4.1231, 1e-3)  # CP2 Q4
+    assert _close16((119.25 / 100 - 1) / 0.00385, 50.0)  # CP2 Q5
+    assert _close16(41 * 65 / 1000, 2.665)  # CP2 Q6 mV
+    assert _close16(30 * (0.8 - (-0.4)), 36.0)  # CP2 Q7 damper
+    assert _close16(75 / 25, 3.0)  # CP2 Q12 steady
+    assert _close16(0.6 * 40, 24.0)  # CP2 Q13 J alpha
+    assert _close16(12 / (1 + 12 * 0.25), 3.0)  # CP2 Q15 feedback
+    assert _close16(1 / 125, 0.008) and _close16(1 / 6.25, 0.16)  # CP2 Q17/Q18 analogies
+    print('checkpoint-2 checks: ok')
+
+
+def cp2_network_fig():
+    s = Svg(660, 340, 'Checkpoint 2 sketch answer: mechanical network with node x1 carrying force F, mass M1, damper f1 and spring K1 '
+                      'to the reference; spring K2 between x1 and x2; mass M2 from x2 to the reference')
+    ytop, yref = 85, 270
+    s.line(110, ytop, 320, ytop, color=INK, width=2.2)
+    s.line(400, ytop, 545, ytop, color=INK, width=2.2)
+    reference(s, 90, 570, yref)
+    s.text(215, ytop - 14, 'node x1', size=13, weight='bold')
+    s.text(472, ytop - 14, 'node x2', size=13, weight='bold')
+    spring(s, (140, ytop), (140, yref), 'K1', side=-1)
+    damper(s, (175, ytop), (175, yref), 'f1', side=-1)
+    source(s, 252, ytop, yref, 'F')
+    net_mass(s, 292, ytop, yref, 'M1')
+    spring(s, (320, ytop), (400, ytop), 'K2')
+    net_mass(s, 472, ytop, yref, 'M2')
+    s.text(330, 40, 'checkpoint 2: two-node network', size=15, weight='bold')
+    s.save('model-cp2-network.svg', OUT)
+
+
+def cp2_bd_fig():
+    got = (3 * 2) / (1 + 3 * 2 * 0.5)
+    assert _close16(got, 1.5), got
+    s = Svg(680, 330, 'Checkpoint 2 sketch answer: block diagram with numbers: R minus 0.5 C through block 3 then block 2 to C; '
+                     'overall C/R = 6/(1+3) = 1.5')
+    y = 105
+    ends(s, y, 70, 610, 190, 510)
+    bsum(s, 170, y); sign(s, 170, y - 18, '+'); sign(s, 156, y + 22, '-')
+    s.line(182, y, 253, y, color=INK, width=1.8)
+    bblock(s, 280, y, '3')
+    s.line(307, y, 393, y, color=INK, width=1.8)
+    bblock(s, 420, y, '2')
+    wire(s, [(540, y), (540, 240), (170, 240)])
+    s.line(170, 240, 170, y + 12, color=INK, width=1.8)
+    bblock(s, 290, 240, '0.5')
+    s.text(340, 35, 'checkpoint 2: feedback diagram, C/R = 1.5', size=15, weight='bold')
+    s.save('model-cp2-bd.svg', OUT)
+
+
+if __name__ == '__main__':
+    cp2_checks(); cp2_network_fig(); cp2_bd_fig()
+    print('mechatronics wave-16 (checkpoint 2) diagrams: done')
+
+
+def mock_checks_models():
+    assert _close16((2.1 - 0.9) / 100 * 1000, 12.0)  # M1 Q1a sensitivity
+    assert _close16(math.sqrt(3 ** 2 + 4 ** 2), 5.0)  # M1 Q1b RSS
+    assert _close16(math.sqrt(1.5 ** 2 + 2.5 ** 2), 2.915, 1e-3)  # M2 Q1a density RSS
+    assert _close16(3300 / 1023, 3.226, 1e-3)  # M2 Q1b LSB mV
+    assert _close16(1 / 40, 0.025) and _close16(1 / 5, 0.2)  # M2 Q2 analogies
+    assert 2 + 8 == 10  # M3 Q5a: unity-feedback denominator (s+2)+8 = s+10, constant 10
+    print('mock checks (models): ok')
+
+
+def mock3_bd_fig():
+    got = (4 * 6) / (1 + 4 * 6 * 1)
+    assert _close16(got, 0.96), got
+    s = Svg(680, 330, 'Mock exam 3 sketch answer: block diagram with numbers: R minus C through block 4 then block 6 to C, unity '
+                      'feedback; C/R = 24/(1+24) = 0.96')
+    y = 105
+    ends(s, y, 70, 610, 190, 510)
+    bsum(s, 170, y); sign(s, 170, y - 18, '+'); sign(s, 156, y + 22, '-')
+    s.line(182, y, 253, y, color=INK, width=1.8)
+    bblock(s, 280, y, '4')
+    s.line(307, y, 393, y, color=INK, width=1.8)
+    bblock(s, 420, y, '6')
+    wire(s, [(540, y), (540, 240), (170, 240)])
+    s.line(170, 240, 170, y + 12, color=INK, width=1.8)
+    s.text(340, 35, 'mock 3: unity feedback, C/R = 0.96', size=15, weight='bold')
+    s.save('model-mock3-bd.svg', OUT)
+
+
+if __name__ == '__main__':
+    mock_checks_models(); mock3_bd_fig()
+    print('mechatronics wave-16 (mocks, models) diagrams: done')

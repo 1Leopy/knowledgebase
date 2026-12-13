@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img">
+<title>Worked example 2 of lesson 19: analogy values for the two-train-car system. Force-voltage: L1 = 2, L2 = 3, R1 = 1, R2 = 2, C1 = 0.25, C2 = 0.1. Force-current: capacitors 2 and 3, resistors 1 and 0.5, inductors 0.25 and 0.1</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="170.0" y="60.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">force-voltage</text>
+<text x="510.0" y="60.0" font-size="15" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">force-current</text>
+<text x="170.0" y="110.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">L1=2, L2=3</text>
+<text x="510.0" y="110.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C1=2, C2=3</text>
+<text x="340.0" y="106.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">masses</text>
+<text x="170.0" y="172.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R1=1, R2=2</text>
+<text x="510.0" y="172.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R1=1, R2=0.5</text>
+<text x="340.0" y="168.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">dampers</text>
+<text x="170.0" y="234.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C1=0.25, C2=0.1</text>
+<text x="510.0" y="234.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">L1=0.25, L2=0.1</text>
+<text x="340.0" y="230.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">springs</text>
+<text x="340.0" y="35.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: both circuits, with numbers</text>
+<text x="340.0" y="315.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">reciprocals where the tables say so: 1/K and 1/f in force-current</text>
+</svg>

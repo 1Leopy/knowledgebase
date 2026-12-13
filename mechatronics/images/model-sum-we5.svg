@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 5 of lesson 8: a sum S = x + y + z with x = 10 plus or minus 0.2, y = 20 plus or minus 0.3 and z = 30 plus or minus 0.4. S = 60 and its absolute uncertainty is the square root of 0.2 squared plus 0.3 squared plus 0.4 squared = 0.54, because a sum uses absolute uncertainties</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="180.0" y="87.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">x</text>
+<rect x="190.0" y="70.0" width="111.1" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="309.1" y="87.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">+/- 0.2</text>
+<text x="180.0" y="131.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">y</text>
+<rect x="190.0" y="114.0" width="166.7" height="24.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" fill-opacity="0.85"/>
+<text x="364.7" y="131.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">+/- 0.3</text>
+<text x="180.0" y="175.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">z</text>
+<rect x="190.0" y="158.0" width="222.2" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="420.2" y="175.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">+/- 0.4</text>
+<rect x="190.0" y="202.0" width="300.0" height="24.0" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="180.0" y="219.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">combined</text>
+<text x="498.0" y="219.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">+/- 0.54</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 5: a plain sum (absolute uncertainties)</text>
+<text x="320.0" y="285.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">S = 60 +/- 0.54  (root-sum-square of 0.2, 0.3, 0.4)</text>
+</svg>

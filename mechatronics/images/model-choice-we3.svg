@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Update-rate check in worked example 3 of lesson 7: the flight controller wants 400 readings per second and the candidate sensor gives 200, a ratio of 0.5, so it is too slow to feed every cycle</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="220.0" y="97.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">controller wants</text>
+<rect x="230.0" y="80.0" width="266.7" height="24.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" fill-opacity="0.85"/>
+<text x="504.7" y="97.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">400 /s</text>
+<text x="220.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">sensor gives</text>
+<rect x="230.0" y="124.0" width="133.3" height="24.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.85"/>
+<text x="371.3" y="141.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">200 /s</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: is it fast enough?</text>
+<text x="320.0" y="215.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rate ratio = sensor rate / controller rate = 200 / 400 = 0.5</text>
+<text x="320.0" y="245.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">below 1.0: fails - half the cycles get no fresh reading</text>
+</svg>

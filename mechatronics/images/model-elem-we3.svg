@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 3 of lesson 13: a damper of 25 N s/m has ends moving at 0.6 m/s and -0.2 m/s, opposite ways, so F = f(v1 - v2) = 25 x 0.8 = 20 N</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="220.0" y="107.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">v1 - v2</text>
+<rect x="230.0" y="90.0" width="280.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="518.0" y="107.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.6 - (-0.2) = 0.8 m/s</text>
+<text x="220.0" y="163.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">F = f x diff</text>
+<rect x="230.0" y="146.0" width="280.0" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="518.0" y="163.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">20 N</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: damper ends moving opposite ways</text>
+<text x="320.0" y="240.0" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">opposite velocities add in the difference: 0.6 + 0.2</text>
+</svg>

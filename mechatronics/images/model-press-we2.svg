@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Worked example 2 of lesson 11: the same sensor, rated 2 millivolts per volt at 10 bar on a 5 volt supply, at 4 bar gives 2 times 0.4 times 5 = 4 millivolts</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="120.0" y1="260.0" x2="480.0" y2="260.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="120.0" y1="260.0" x2="120.0" y2="90.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="300.0" y="290.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">pressure (bar)</text>
+<text x="86" y="175.0" font-size="12" fill="#1f2933" transform="rotate(-90 86 175.0)" text-anchor="middle">output (mV)</text>
+<polyline points="120.0,260.0 420.0,118.3" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="240.0" cy="203.3" r="7" fill="#dc2626" stroke="none"/>
+<text x="250.0" y="191.3" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif"></text>
+<text x="545.0" y="150.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">10 mV at 10 bar</text>
+<text x="545.0" y="178.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1 mV per bar here</text>
+<text x="320.0" y="25.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: output at 4 bar</text>
+<text x="545.0" y="220.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">at 4 bar: 4 mV</text>
+</svg>

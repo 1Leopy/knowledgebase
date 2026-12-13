@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 4 of lesson 13: an inertia J = 0.8 kg m squared at angular acceleration 15 rad per second squared needs torque T = J alpha = 12 N m, the rotational twin of F = M a</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="200.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">J alpha</text>
+<rect x="210.0" y="110.0" width="300.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="518.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.8 x 15 = 12 N m</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 4: torque from angular acceleration</text>
+<text x="320.0" y="200.0" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T = J alpha (second derivative, like the mass)</text>
+</svg>

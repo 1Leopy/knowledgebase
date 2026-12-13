@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Range coverage check in worked example 1 of lesson 7: the job needs heights up to 50 m and the candidate sensor reaches 60 m, so coverage is 60 / 50 = 1.2 and the range passes</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="220.0" y="97.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">required</text>
+<rect x="230.0" y="80.0" width="230.8" height="24.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" fill-opacity="0.85"/>
+<text x="468.8" y="97.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">50 m</text>
+<text x="220.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">sensor reaches</text>
+<rect x="230.0" y="124.0" width="276.9" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="514.9" y="141.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">60 m</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 1: does the range cover the job?</text>
+<text x="320.0" y="215.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">coverage = sensor reach / required reach = 60 / 50 = 1.2</text>
+<text x="320.0" y="245.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">above 1.0: passes (with 10 m to spare)</text>
+</svg>

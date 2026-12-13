@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 5 of lesson 13: writing 2 second derivative plus 3 first derivative plus 5 x equals F in D-operator form gives 2 D squared x plus 3 D x plus 5 x equals F; mass second, damper first, spring itself</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="200.0" y="97.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">D^2 x term</text>
+<rect x="210.0" y="80.0" width="112.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="330.0" y="97.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">2 x''</text>
+<text x="200.0" y="145.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">D x term</text>
+<rect x="210.0" y="128.0" width="168.0" height="24.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" fill-opacity="0.85"/>
+<text x="386.0" y="145.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">3 x'</text>
+<text x="200.0" y="193.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">x term</text>
+<rect x="210.0" y="176.0" width="280.0" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="498.0" y="193.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">5 x</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 5: the same equation in D form</text>
+<text x="320.0" y="255.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2 D^2 x + 3 D x + 5 x = F</text>
+</svg>

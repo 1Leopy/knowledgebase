@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 3 of lesson 8: electrical power P = V squared over R with V = 12 V plus or minus 2 percent and R = 48 ohms plus or minus 3 percent. P = 3 W; the voltage term is 2 times 2 = 4 percent, the resistance term 3 percent, combined 5 percent, so P = 3.00 plus or minus 0.15 W and voltage wins</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="230.0" y="97.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">voltage (x2)</text>
+<rect x="240.0" y="80.0" width="224.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="472.0" y="97.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">4 %</text>
+<text x="230.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">resistance (x1)</text>
+<rect x="240.0" y="124.0" width="168.0" height="24.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1" fill-opacity="0.85"/>
+<text x="416.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">3 %</text>
+<text x="230.0" y="185.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">combined</text>
+<rect x="240.0" y="168.0" width="280.0" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="528.0" y="185.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">5 %</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: P = V squared / R</text>
+<text x="320.0" y="250.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P = 144 / 48 = 3 W,  uncertainty 5 % = plus/minus 0.15 W</text>
+<text x="320.0" y="280.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the squared voltage contributes more, though its own % is smaller</text>
+</svg>

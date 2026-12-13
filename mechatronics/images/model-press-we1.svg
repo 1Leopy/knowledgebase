@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>Worked example 1 of lesson 11: a diaphragm pressure sensor is rated 2 millivolts per volt at a full-scale pressure of 10 bar and is driven with 5 volts, so full scale output is 10 millivolts</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="190.0" y1="98.0" x2="75.0" y2="170.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="98.0" x2="305.0" y2="170.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="242.0" x2="75.0" y2="170.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="242.0" x2="305.0" y2="170.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="75.0" y1="170.0" x2="305.0" y2="170.0" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 3"/>
+<circle cx="190.0" cy="98.0" r="5" fill="#1f2933" stroke="none"/>
+<circle cx="190.0" cy="242.0" r="5" fill="#1f2933" stroke="none"/>
+<circle cx="75.0" cy="170.0" r="5" fill="#1f2933" stroke="none"/>
+<circle cx="305.0" cy="170.0" r="5" fill="#1f2933" stroke="none"/>
+<text x="190.0" y="86.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">supply +</text>
+<text x="190.0" y="264.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">supply -</text>
+<text x="67.0" y="158.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">output</text>
+<text x="313.0" y="192.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">output</text>
+<circle cx="132.0" cy="134.0" r="9" fill="#ffffff" stroke="#dc2626"/>
+<text x="118.0" y="126.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R1</text>
+<circle cx="248.0" cy="134.0" r="9" fill="#ffffff" stroke="#dc2626"/>
+<text x="262.0" y="126.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R2</text>
+<circle cx="132.0" cy="206.0" r="9" fill="#ffffff" stroke="#dc2626"/>
+<text x="118.0" y="224.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R3</text>
+<circle cx="248.0" cy="206.0" r="9" fill="#ffffff" stroke="#dc2626"/>
+<text x="262.0" y="224.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R4</text>
+<text x="190.0" y="175.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">bridge</text>
+<text x="190.0" y="275.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">diaphragm strains the gauges</text>
+<text x="190.0" y="295.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">four gauges in a bridge</text>
+<text x="430.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">rated output</text>
+<rect x="440.0" y="110.0" width="42.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="490.0" y="127.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">2 mV/V</text>
+<text x="430.0" y="181.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">at 5 V drive</text>
+<rect x="440.0" y="164.0" width="105.0" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="553.0" y="181.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">10 mV</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 1: full-scale output in millivolts</text>
+<text x="320.0" y="315.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">output = 2 mV/V x 5 V = 10 mV at 10 bar</text>
+</svg>

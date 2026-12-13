@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Worked example 4 of lesson 9: a Pt100 measures 115.4 ohms, so temperature is (115.4/100 - 1) / 0.00385 = 40 degrees</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="120.0" y1="270.0" x2="500.0" y2="270.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="120.0" y1="270.0" x2="120.0" y2="80.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="310.0" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">temperature (degrees C)</text>
+<text x="86" y="175.0" font-size="12" fill="#1f2933" transform="rotate(-90 86 175.0)" text-anchor="middle">resistance (ohms)</text>
+<polyline points="120.0,232.0 500.0,85.7" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="272.0" cy="173.5" r="7" fill="#dc2626" stroke="none"/>
+<text x="272.0" y="199.5" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">115.4 ohms at 40 degrees</text>
+<circle cx="120.0" cy="232.0" r="5" fill="#6b7280" stroke="none"/>
+<text x="112.0" y="254.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">100</text>
+<text x="320.0" y="25.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 4: temperature from resistance</text>
+<text x="545.0" y="150.0" font-size="13.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">T = (R/100 - 1)/0.00385</text>
+<text x="545.0" y="178.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">= 40 degrees</text>
+</svg>

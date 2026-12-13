@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 3 of lesson 18: torque-voltage analogue with numbers for the J-K-f system: J = 2, K = 10, f = 4 become L = 2 in the first loop, the shared capacitor C = 1/K = 0.1, and R = 4 in the second loop</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="60.0" x2="90.0" y2="129.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="90.0" y1="161.0" x2="90.0" y2="230.0" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="90" cy="145.0" r="16" fill="white" stroke="#1f2933" stroke-width="1.6"/>
+<text x="90.0" y="142.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="90.0" y="157.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">−</text>
+<text x="66.0" y="150.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">e = T</text>
+<polyline points="90.0,60.0 147.5,60.0 148.0,57.9 149.4,56.0 151.7,54.3 154.7,53.1 158.2,52.3 161.9,52.0 165.6,52.3 169.1,53.1 172.0,54.3 174.3,56.0 175.8,57.9 176.2,60.0 176.7,57.9 178.2,56.0 180.5,54.3 183.4,53.1 186.9,52.3 190.6,52.0 194.3,52.3 197.8,53.1 200.8,54.3 203.1,56.0 204.5,57.9 205.0,60.0 205.5,57.9 206.9,56.0 209.2,54.3 212.2,53.1 215.7,52.3 219.4,52.0 223.1,52.3 226.6,53.1 229.5,54.3 231.8,56.0 233.3,57.9 233.8,60.0 234.2,57.9 235.7,56.0 238.0,54.3 240.9,53.1 244.4,52.3 248.1,52.0 251.8,52.3 255.3,53.1 258.3,54.3 260.6,56.0 262.0,57.9 262.5,60.0 262.5,60.0 320.0,60.0" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+<text x="205.0" y="43.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">L = 2</text>
+<polyline points="320.0,60.0 320.0,138.2" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+<polyline points="320.0,151.8 320.0,230.0" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+<polyline points="332.0,138.2 308.0,138.2" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+<polyline points="332.0,151.8 308.0,151.8" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+<text x="306.0" y="150.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">C = 0.1</text>
+<polyline points="320.0,60.0 368.4,60.0 388.9,66.0 409.5,54.0 430.0,66.0 450.5,54.0 471.1,66.0 491.6,60.0 540.0,60.0" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+<text x="430.0" y="45.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R = 4</text>
+<line x1="540.0" y1="60.0" x2="540.0" y2="230.0" stroke="#1f2933" stroke-width="1.8"/>
+<line x1="90.0" y1="230.0" x2="540.0" y2="230.0" stroke="#1f2933" stroke-width="1.8"/>
+<path d="M 186 157 A 18 18 0 1 1 214 157" stroke="#2563eb" stroke-width="1.6" fill="none"/>
+<polygon points="214,157 207,151 217,148" fill="#2563eb"/>
+<text x="200.0" y="179.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">i1 = omega1</text>
+<path d="M 416 157 A 18 18 0 1 1 444 157" stroke="#2563eb" stroke-width="1.6" fill="none"/>
+<polygon points="444,157 437,151 447,148" fill="#2563eb"/>
+<text x="430.0" y="179.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">i2 = omega2</text>
+</svg>

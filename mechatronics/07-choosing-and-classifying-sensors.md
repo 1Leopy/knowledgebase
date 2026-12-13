@@ -109,6 +109,44 @@ A **datasheet** is the document from the manufacturer that states a sensor's tes
 
 Its role in a mechatronic system is to let you **check, before you buy or build, that the sensor meets the system's requirements**. You write down what the system needs (from the functional specification in the design process), then read each number off the datasheet and compare. It also tells you how to connect, power and calibrate the sensor correctly.
 
+## Worked example 1: the range coverage check
+<!-- bite: 2badd5bc-9c15-433b-87ac-e9956b335260 -->
+
+Most datasheet checks are one division: the sensor's number divided by the number the job needs. Above $1.0$ passes; below $1.0$ fails, however good the other numbers look.
+
+**Formula.** $\text{coverage} = \dfrac{\text{sensor reach}}{\text{required reach}}$
+
+**Knowns:** the job needs heights up to $50\ \text{m}$; the candidate sensor reaches $60\ \text{m}$. **Want:** coverage $= ?$
+
+**Put in the values:** $60 / 50 = \mathbf{1.2}$ — passes, with $10\ \text{m}$ to spare. The slip this guards against is admiring the accuracy figure on a sensor whose range never reaches the job: coverage below $1.0$ ends the conversation before accuracy is even discussed, as the quiz below shows.
+
+## Seeing worked example 1
+<!-- bite: 50b10415-04f1-4ca1-bdb7-cbb67bbd6aff -->
+
+![Worked example 1: the job needs heights up to 50 m and the sensor reaches 60 m, so coverage is 60 / 50 = 1.2 and the range passes](images/model-choice-we1.svg)
+
+## Worked example 2: the accuracy margin check
+<!-- bite: 3b0a353e-0adb-45df-9b81-1792a0404292 -->
+
+**Formula.** $\text{margin} = \dfrac{\text{required tolerance}}{\text{datasheet accuracy}}$
+
+**Knowns:** landing must be within $\pm 10\ \text{cm}$; the datasheet accuracy is $\pm 3\ \text{cm}$. **Want:** margin $= ?$
+
+**Put in the values:** $10 / 3 = \mathbf{3.33}$ — passes with room to spare. Note the direction: a *smaller* datasheet error gives a *bigger* margin. The common slip is comparing the two numbers and picking the bigger one as "better" without dividing — $10$ is the requirement, not the sensor's achievement.
+
+![Worked example 2: landing needs plus or minus 10 cm and the datasheet promises plus or minus 3 cm, so the margin is 10 / 3 = 3.33 and it passes](images/model-choice-we2.svg)
+
+## Worked example 3: the update-rate check, a fail case
+<!-- bite: f7372703-a409-4b4b-a4a6-41f93d4d19a4 -->
+
+**Formula.** $\text{rate ratio} = \dfrac{\text{sensor rate}}{\text{controller rate}}$
+
+**Knowns:** the flight controller runs its loop $400$ times a second; the candidate sensor delivers $200$ readings a second. **Want:** rate ratio $= ?$
+
+**Put in the values:** $200 / 400 = \mathbf{0.5}$ — fails. The sensor is not "half as good"; it is too slow for the loop, so every second cycle the controller acts on a stale reading. A ratio below $1.0$ on *any* must-have check rules the sensor out for that job, however excellent its other numbers are.
+
+![Worked example 3: the controller wants 400 readings per second and the sensor gives 200, a ratio of 0.5, so it cannot feed every control cycle](images/model-choice-we3.svg)
+
 ## Worked example: a drone's position and speed sensors
 <!-- bite: 22476363-683a-4eac-8a70-bad4569baade -->
 
@@ -139,6 +177,15 @@ If any number fails, that sensor is out. The datasheet is how you *know* the sys
 - **Using the opposite active/passive convention.** Follow the notes: active needs external power (strain gauge), passive generates its own output (thermocouple, piezoelectric).
 - **Reading a datasheet number without its conditions.** "±0.5 °C" may only hold from 0 to 50 °C.
 - **Choosing on one number.** A sensor with superb accuracy that is too slow, too heavy or too power-hungry still fails.
+- **Never dividing.** "Range 60 m, needs 40 m" is not yet a check. Coverage $60/40 = 1.5$ is. Every must-have gets its ratio, and any ratio below $1.0$ fails that requirement outright.
+- **Treating "meets it exactly" as safe.** Coverage or margin of exactly $1.0$ leaves no room for temperature, ageing or a slightly bigger job next term. Prefer a margin comfortably above $1.0$ on the numbers that matter.
+
+## Limits: a datasheet is a promise under stated conditions
+<!-- bite: 1795759f-31c7-41b4-899a-ca9191c23c93 -->
+
+- **Conditions attached.** Accuracy, range and rate figures hold at the stated temperature, supply and mounting. Outside those conditions the same sensor is a different sensor. Read the conditions line before the headline number.
+- **Typical is not guaranteed.** "Typical" figures describe the average unit; the minimum and maximum columns describe every unit you might receive. Design to the guaranteed column.
+- **The check is only as good as the requirement.** Ratios against a vague requirement ("reasonably accurate") prove nothing. Write each requirement as a number first — that is what the functional specification is for.
 
 ## Check your understanding
 <!-- bite: ae15854f-8d68-4870-91c4-672da0c992f0 -->
@@ -212,6 +259,43 @@ Try each one before you open the answer.
    <details><summary>Answer</summary>
 
    The dynamic range fails: 8 m is far below 120 m. It is still excellent for landing, so pair it with a sensor that covers the rest of the range. One failed requirement rules out using it alone.
+
+   </details>
+
+## Check your understanding: worked problems
+<!-- bite: f71826e7-08b1-400a-95ec-bca2d4479f0f -->
+
+Work each ratio out before you type it — pass or fail is decided by whether it clears $1.0$.
+
+1. <!-- q: exact id="09661cf2" answer="0.75" tolerance="0.01" -->
+   A job needs measurement up to $40\ \text{m}$. A candidate sensor's datasheet range ends at $30\ \text{m}$. What is its range coverage (sensor reach / required reach)?
+
+   <details><summary>Answer</summary>
+
+   $30 / 40 = \mathbf{0.75}$ — below $1.0$, so it fails the range check outright, whatever its accuracy is.
+
+   </details>
+
+2. <!-- q: exact id="58f8ee1c" answer="2.5" tolerance="0.01" -->
+   A weighing job must be accurate to $\pm 5\ \text{g}$. The candidate load cell's datasheet accuracy is $\pm 2\ \text{g}$. What is its accuracy margin (required tolerance / datasheet accuracy)?
+
+   <details><summary>Answer</summary>
+
+   $5 / 2 = \mathbf{2.5}$ — comfortably above $1.0$, so it passes with room to spare.
+
+   </details>
+
+3. <!-- q: mcq id="337fe3a4" -->
+   A controller loop runs at $400\ \text{Hz}$. A motion sensor's datasheet update rate is $250\ \text{Hz}$. What is the right conclusion?
+
+   - [x] Rate ratio $250/400 = 0.625$: too slow to feed every cycle, so reject it for this loop (or slow the loop)
+   - [ ] Use it: $250\ \text{Hz}$ is a fast sensor in absolute terms
+   - [ ] Use it, and let the controller reuse stale readings silently
+   - [ ] Reject it because $250$ is not a round number
+
+   <details><summary>Answer</summary>
+
+   The ratio is $0.625$, below $1.0$: the sensor cannot supply a fresh reading each cycle. "Fast" only means something against the loop it must feed — that is why the check is a ratio, not an adjective.
 
    </details>
 
