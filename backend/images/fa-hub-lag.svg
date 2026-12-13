@@ -1,0 +1,39 @@
+<svg role="img" width="265pt" height="280pt"
+ viewBox="0.00 0.00 265.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>Why the snapshot matters even with pub/sub: a tablet that reconnects at event 120 was not subscribed while events 1 to 119 were published, and Redis pub/sub keeps nothing, so the stream starts from Postgres truth (the snapshot) and only then follows the live channel, instead of trusting a backlog that was never recorded</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 246.6,-262.32 246.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M183.6,-244.32C183.6,-244.32 45,-244.32 45,-244.32 39,-244.32 33,-238.32 33,-232.32 33,-232.32 33,-219.24 33,-219.24 33,-213.24 39,-207.24 45,-207.24 45,-207.24 183.6,-207.24 183.6,-207.24 189.6,-207.24 195.6,-213.24 195.6,-219.24 195.6,-219.24 195.6,-232.32 195.6,-232.32 195.6,-238.32 189.6,-244.32 183.6,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">tablet away:</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">events 1..119 published</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M187.72,-175.24C187.72,-175.24 40.88,-175.24 40.88,-175.24 34.88,-175.24 28.88,-169.24 28.88,-163.24 28.88,-163.24 28.88,-150.16 28.88,-150.16 28.88,-144.16 34.88,-138.16 40.88,-138.16 40.88,-138.16 187.72,-138.16 187.72,-138.16 193.72,-138.16 199.72,-144.16 199.72,-150.16 199.72,-150.16 199.72,-163.24 199.72,-163.24 199.72,-169.24 193.72,-175.24 187.72,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pub/sub kept nothing</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(nobody was subscribed)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-206.8C114.3,-200.04 114.3,-192.18 114.3,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-185.24 114.3,-177.24 111.5,-185.24 117.1,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M216.6,-106.16C216.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 216.6,-69.08 216.6,-69.08 222.6,-69.08 228.6,-75.08 228.6,-81.08 228.6,-81.08 228.6,-94.16 228.6,-94.16 228.6,-100.16 222.6,-106.16 216.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reconnect: snapshot from Postgres</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(open paid orders now)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-137.72C114.3,-130.96 114.3,-123.1 114.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-116.16 114.3,-108.16 111.5,-116.16 117.1,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M180.22,-37.08C180.22,-37.08 48.38,-37.08 48.38,-37.08 42.38,-37.08 36.38,-31.08 36.38,-25.08 36.38,-25.08 36.38,-12 36.38,-12 36.38,-6 42.38,0 48.38,0 48.38,0 180.22,0 180.22,0 186.22,0 192.22,-6 192.22,-12 192.22,-12 192.22,-25.08 192.22,-25.08 192.22,-31.08 186.22,-37.08 180.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then live events (120+)</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">from the channel</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-68.64C114.3,-61.88 114.3,-54.02 114.3,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-47.08 114.3,-39.08 111.5,-47.08 117.1,-47.08"/>
+</g>
+</g>
+</svg>

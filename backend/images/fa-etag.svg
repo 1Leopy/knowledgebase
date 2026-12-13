@@ -1,0 +1,48 @@
+<svg role="img" width="935pt" height="135pt"
+ viewBox="0.00 0.00 935.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>HTTP caching for the menu: the route sends an ETag fingerprint of the body; the phone revalidates with If-None-Match and gets 304 with no body when it matches, saving bandwidth but not our work; Redis is what saves the work, because the body is still built to fingerprint it</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 916.65,-117.08 916.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M163.35,-68.08C163.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 163.35,-31 163.35,-31 169.35,-31 175.35,-37 175.35,-43 175.35,-43 175.35,-56.08 175.35,-56.08 175.35,-62.08 169.35,-68.08 163.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="87.68" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phone: GET /v2/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="87.68" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ETag: 8fe32e407a1038ee</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M342.2,-68.08C342.2,-68.08 219.35,-68.08 219.35,-68.08 213.35,-68.08 207.35,-62.08 207.35,-56.08 207.35,-56.08 207.35,-43 207.35,-43 207.35,-37 213.35,-31 219.35,-31 219.35,-31 342.2,-31 342.2,-31 348.2,-31 354.2,-37 354.2,-43 354.2,-43 354.2,-56.08 354.2,-56.08 354.2,-62.08 348.2,-68.08 342.2,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="280.78" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">route builds the body</text>
+<text xml:space="preserve" text-anchor="middle" x="280.78" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(from Redis cache)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M175.84,-49.54C183.1,-49.54 190.44,-49.54 197.67,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="197.24,-52.34 205.24,-49.54 197.24,-46.74 197.24,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M647.8,-68.08C647.8,-68.08 398.2,-68.08 398.2,-68.08 392.2,-68.08 386.2,-62.08 386.2,-56.08 386.2,-56.08 386.2,-43 386.2,-43 386.2,-37 392.2,-31 398.2,-31 398.2,-31 647.8,-31 647.8,-31 653.8,-31 659.8,-37 659.8,-43 659.8,-43 659.8,-56.08 659.8,-56.08 659.8,-62.08 653.8,-68.08 647.8,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="523" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phone: If&#45;None&#45;Match: 8fe32e407a1038ee</text>
+<text xml:space="preserve" text-anchor="middle" x="523" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">revalidate</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M354.83,-49.54C361.82,-49.54 369.06,-49.54 376.43,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="376.32,-52.34 384.32,-49.54 376.32,-46.74 376.32,-52.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M886.65,-99.08C886.65,-99.08 703.8,-99.08 703.8,-99.08 697.8,-99.08 691.8,-93.08 691.8,-87.08 691.8,-87.08 691.8,-74 691.8,-74 691.8,-68 697.8,-62 703.8,-62 703.8,-62 886.65,-62 886.65,-62 892.65,-62 898.65,-68 898.65,-74 898.65,-74 898.65,-87.08 898.65,-87.08 898.65,-93.08 892.65,-99.08 886.65,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="795.23" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">304 Not Modified</text>
+<text xml:space="preserve" text-anchor="middle" x="795.23" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no body: phone reuses its copy</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M660.3,-65.18C667.68,-66.02 675.05,-66.87 682.33,-67.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="681.73,-70.45 689.99,-68.58 682.37,-64.89 681.73,-70.45"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M848.78,-37.08C848.78,-37.08 741.68,-37.08 741.68,-37.08 735.68,-37.08 729.68,-31.08 729.68,-25.08 729.68,-25.08 729.68,-12 729.68,-12 729.68,-6 735.68,0 741.68,0 741.68,0 848.78,0 848.78,0 854.78,0 860.78,-6 860.78,-12 860.78,-12 860.78,-25.08 860.78,-25.08 860.78,-31.08 854.78,-37.08 848.78,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="795.23" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">changed: 200 with</text>
+<text xml:space="preserve" text-anchor="middle" x="795.23" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the new body</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M660.3,-33.9C680.83,-31.55 701.33,-29.2 719.9,-27.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="720,-29.87 727.63,-26.18 719.36,-24.31 720,-29.87"/>
+</g>
+</g>
+</svg>
