@@ -4,12 +4,12 @@ id: da35efb2-4aca-4bc6-b26b-355b81a0d69d
 
 # Observability 2: Following One Action
 
-**A trace is the whole journey of one action through every program it touches, and the trace id is the one id that travels with it, so every log line and every span along the way can be found together.**
+Ada's payment touches the API, the outbox, the worker's relay, notifications, and two gRPC calls back into the API — five steps, three programs, and no id joining them. How does one action get followed everywhere?
 
 ## Before you start
 <!-- bite: 474c273c-c906-47b4-a073-5915ff0e7f92 -->
 
-You should have finished [[backend/frameworks/axum/08-production/081-observability-1|part 1]]: every program logs JSON lines through `telemetry::init`. This part leans on lesson 7 (request ids), the microservice topic (the outbox, the relay and the reader) and lesson 33 (an interceptor on every gRPC call).
+You should have finished [[backend/frameworks/axum/08-production/081-observability-1|part 1]]: every program logs JSON lines through `telemetry::init`. This part leans on [[backend/frameworks/axum/02-the-core-backend/010-errors-2|Errors and Structured Responses 2]] (request ids), the microservice topic (the outbox, the relay and the reader) and [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Other Services Safely 3]] (an interceptor on every gRPC call).
 
 After this part you will be able to:
 
@@ -17,6 +17,13 @@ After this part you will be able to:
 2. Start or continue a trace for every HTTP request and gRPC call.
 3. Carry a trace across NATS, through the outbox, so an event's handler continues the trace of the change that caused it.
 4. Send spans to Jaeger and follow one payment through three programs.
+
+## What a trace is
+<!-- bite: 9e394ab2-9e10-467d-8517-eaa9fd012aed -->
+
+**A trace is the whole journey of one action through every program it touches, and the trace id is the one id that travels with it, so every log line and every span along the way can be found together.**
+
+This is part 2 of 3 on observability. [[backend/frameworks/axum/08-production/081-observability-1|Part 1]] made every program's lines searchable. This part joins one action's lines across programs — through HTTP, gRPC, the outbox and NATS — and shows it in Jaeger. [[backend/frameworks/axum/08-production/083-observability-3|Part 3]] adds metrics and alerts.
 
 ## What to install
 <!-- bite: a4274ea1-1ae6-42e9-9fb2-d87178ee0017 -->
@@ -156,7 +163,7 @@ The span continues trace `88f9…`; the `traceparent` it would send on has the s
 ## Step 2: HTTP and gRPC in
 <!-- bite: 65a3df32-493c-4167-a269-6326a00834b8 -->
 
-Lesson 3's request span, in `src/lib.rs`, now continues the caller's trace if they sent one, and starts a new one if not:
+[[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]]' request span, in `src/lib.rs`, now continues the caller's trace if they sent one, and starts a new one if not:
 
 ```rust
 /// One span per request, so every log line inside it carries the request ID, and the trace ID: the
@@ -183,12 +190,12 @@ fn grpc_span<B>(request: &axum::http::Request<B>) -> tracing::Span {
 
 used as `TraceLayer::new_for_grpc().make_span_with(grpc_span)`.
 
-**And the request id?** Keep it. It's what customers and the phone team see (lesson 7 put it in every problem response), and it's short. Both are on the request's span, so both are on its lines. Support gets "request id `3a19…`" from Ada's screenshot, searches the logs for it, finds the `trace_id` on that line, then searches for the trace id to see everything, everywhere.
+**And the request id?** Keep it. It's what customers and the phone team see ([[backend/frameworks/axum/02-the-core-backend/010-errors-2|Errors and Structured Responses 2]] put it in every problem response), and it's short. Both are on the request's span, so both are on its lines. Support gets "request id `3a19…`" from Ada's screenshot, searches the logs for it, finds the `trace_id` on that line, then searches for the trace id to see everything, everywhere.
 
 ## Step 3: gRPC out
 <!-- bite: 29e35444-a356-439d-a930-49399d7d5d1b -->
 
-Notifications' calls to the API already pass through lesson 33's signer. It becomes one part of an interceptor that adds both, in `notifications/src/api.rs`:
+Notifications' calls to the API already pass through [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Other Services Safely 3]]' signer. It becomes one part of an interceptor that adds both, in `notifications/src/api.rs`:
 
 ```rust
 /// What every call to the API carries: our service token, and the trace we're working in.
@@ -307,7 +314,7 @@ cargo run --bin worker
 cd notifications && cargo run
 ```
 
-Tola orders, and Paystack's signed webhook pays for it (lesson 17). The API's line for the webhook:
+Tola orders, and Paystack's signed webhook pays for it ([[backend/frameworks/axum/05-what-real-products-need/041-payments-and-webhooks-2|Payments and Webhooks 2]]). The API's line for the webhook:
 
 ```json
 {"timestamp":"2026-11-23T06:32:46.403064Z","level":"INFO","fields":{"message":"finished processing request","latency":"16 ms","status":200},"target":"tower_http::trace::on_response","spans":[{"method":"POST","path":"/webhooks/paystack","request_id":"ffd148dd-47c2-41d8-b996-06b036a88e5a","trace_id":"ff85f0e8359114d64d7d813a9f159458","name":"request"}]}
@@ -334,6 +341,8 @@ The webhook, the receipt in another program, and that program's two calls back t
 ```
 
 Read the parents: the event is a child of the webhook request, though a different program handled it, after a trip through Postgres and NATS; the two gRPC calls are children of the event. And look at the **435 ms** before notifications started. That's not slowness anywhere: it's the relay resting between looks at the outbox (it checks every 500 ms when there's nothing to send). A trace shows where time goes, including time nobody's working. (Microservice part 2's practice wakes the relay at once with `pg_notify`.)
+
+![One payment as one trace across three programs: the API request span for POST /webhooks/paystack at 0 ms lasting 16.3 ms, then the notifications event span at +435.5 ms lasting 50.2 ms — 435 ms of waiting for the relay between outbox looks, not slowness — then its two gRPC children GetContact at +442.0 ms and GetDish at +467.4 ms](../../../images/ax-trace-payment.svg)
 
 The worker doesn't appear: the relay publishes the saved `traceparent` without a span of its own. That's a choice; practice 2 adds one.
 
@@ -387,22 +396,66 @@ mama-put/
 ## Check your understanding
 <!-- bite: 71c4c2cd-cf03-441a-bb60-c1b2e674c7cb -->
 
-1. What's in a `traceparent`, and what does the receiver do with it?
-2. Why does the outbox need a `traceparent` column, when HTTP and gRPC don't need anything stored?
-3. Support has Ada's request id from her screenshot. How do they get to everything that happened to her payment?
-4. Why `.instrument(span)` rather than `let _g = span.enter();` around awaits?
-5. Why does `main` call `telemetry.shutdown()`?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="6bcd9a10" -->
+   What's in a `traceparent`, and what does the receiver do with it?
 
-1. A version, the trace id, the sender's span id (the parent) and the sampling decision. The receiver makes its span a child of that parent, in that trace, and sends on its own span id as the next parent.
-2. HTTP and gRPC calls happen while the caller's span is current, so the trace can be written into the call there and then. The event is published later by a different program, with no span from the original request, so the trace has to be saved with the event and read back.
-3. Search the logs for the request id; the request's line also has its `trace_id`; search for that, in every program's logs or in Jaeger, and every line and span from that payment appears.
-4. An entered span stays current while the task is paused at an `.await`, so other work on that thread could be logged under it. `.instrument` enters it only while the future is actually running.
-5. Spans are sent in batches in the background. Without `shutdown`, the ones still waiting when the program stops are lost.
+   <details><summary>Answer</summary>
 
-</details>
+   A version, the trace id, the sender's span id (the parent) and the sampling decision. The receiver makes its span a child of that parent, in that trace, and sends on its own span id as the next parent.
+
+   </details>
+
+2. <!-- q: open id="e355c3d5" -->
+   Why does the outbox need a `traceparent` column, when HTTP and gRPC don't need anything stored?
+
+   <details><summary>Answer</summary>
+
+   HTTP and gRPC calls happen while the caller's span is current, so the trace can be written into the call there and then. The event is published later by a different program, with no span from the original request, so the trace has to be saved with the event and read back.
+
+   </details>
+
+3. <!-- q: open id="78ef23ba" -->
+   Support has Ada's request id from her screenshot. How do they get to everything that happened to her payment?
+
+   <details><summary>Answer</summary>
+
+   Search the logs for the request id; the request's line also has its `trace_id`; search for that, in every program's logs or in Jaeger, and every line and span from that payment appears.
+
+   </details>
+
+4. <!-- q: mcq id="c95d347f" -->
+   Why `.instrument(span)` rather than `let _g = span.enter();` around awaits?
+
+   - [x] An entered span stays current while the task is paused at an `.await`, so other work on that thread could be logged under it; `.instrument` enters it only while the future is actually running
+   - [ ] `enter()` doesn't work in async code at all
+   - [ ] `.instrument` is faster
+   - [ ] `enter()` can't be used with OpenTelemetry spans
+
+   <details><summary>Answer</summary>
+
+   An entered span stays current while the task is paused at an `.await`, so other work on that thread could be logged under it. `.instrument` enters it only while the future is actually running.
+
+   </details>
+
+5. <!-- q: open id="975873ed" -->
+   Why does `main` call `telemetry.shutdown()`?
+
+   <details><summary>Answer</summary>
+
+   Spans are sent in batches in the background. Without `shutdown`, the ones still waiting when the program stops are lost.
+
+   </details>
+
+6. <!-- q: exact id="0e60d0e3" answer="32" -->
+   A trace id is written as hex digits in `traceparent`. How many hex characters long is it?
+
+   <details><summary>Answer</summary>
+
+   32: 16 bytes as hex, like `88f9a9f56d5913c89277f9d6b4ec0c06`. Every span in one trace — across all three programs — carries the same 32.
+
+   </details>
 
 ## Practice
 <!-- bite: 3287f658-38f0-43af-bf96-146b6b6706fb -->
@@ -418,14 +471,18 @@ mama-put/
 
 Ada's question now has an answer in seconds: one id, every program, every step. But we only look when someone asks. Is the API slow today? Is the outbox backing up right now? Is anyone ordering at all? Part 3 adds the numbers that answer those questions all the time, and the alerts that ask a person to look only when a customer would notice.
 
+**Next:** [[backend/frameworks/axum/08-production/083-observability-3|Observability 3: Metrics and Alerts]]. The four golden signals, Prometheus, and alerts on what customers feel.
+
 ## Related
 <!-- bite: 7124425d-c152-4359-a7f9-b27828fde7d0 -->
 
 - [[backend/frameworks/axum/08-production/083-observability-3|Next: Observability 3: Metrics and Alerts]]
+- [[backend/frameworks/axum/08-production/081-observability-1|Previous: Observability 1]]
 - [[backend/frameworks/net-http/08-production/075-observability-1|The same topic in net/http]] — `otelhttp` and `otelgrpc` do the HTTP and gRPC ends by themselves
 - [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Splitting Out a Microservice 2]] — the outbox the trace now travels through
 
 ## About this lesson
 <!-- bite: 82e2c06c-840a-4581-8be5-0125e1c39c63 -->
 
-**Level:** Advanced. Part 2 of 3 on observability, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), opentelemetry 0.33, tracing-opentelemetry 0.34 and Jaeger 2. Covers traces, spans and the W3C `traceparent`, spans always made but only exported when configured, continuing and sending on a trace with three small helpers, HTTP and gRPC spans that continue the caller's trace, an interceptor adding the trace to every outgoing gRPC call, carrying a trace through the outbox and a NATS header to the event's reader, `.instrument` instead of holding an entered span across awaits, a payment followed through three programs in logs and in Jaeger, and sampling.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What a trace is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 82, part 2 of 3 on observability, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), opentelemetry 0.33, tracing-opentelemetry 0.34 and Jaeger 2. Covers traces, spans and the W3C `traceparent`, spans always made but only exported when configured, continuing and sending on a trace with three small helpers, HTTP and gRPC spans that continue the caller's trace, an interceptor adding the trace to every outgoing gRPC call, carrying a trace through the outbox and a NATS header to the event's reader, `.instrument` instead of holding an entered span across awaits, a payment followed through three programs in logs and in Jaeger, and sampling.

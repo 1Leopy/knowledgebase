@@ -1,0 +1,42 @@
+<svg role="img" width="1040pt" height="87pt"
+ viewBox="0.00 0.00 1040.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Dockerfile in layers: the planner writes recipe.json from Cargo.toml and Cargo.lock alone, the builder cooks only the dependencies from that recipe (rebuilt only when the lockfile changes), then copies our code and builds it, and each final image copies one binary into distroless nonroot</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 1021.65,-68.58 1021.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M249.6,-50.58C249.6,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 249.6,0 249.6,0 255.6,0 261.6,-6 261.6,-12 261.6,-12 261.6,-38.58 261.6,-38.58 261.6,-44.58 255.6,-50.58 249.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="130.8" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">planner</text>
+<text xml:space="preserve" text-anchor="middle" x="130.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cargo chef prepare</text>
+<text xml:space="preserve" text-anchor="middle" x="130.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">recipe.json from Cargo.toml + Cargo.lock</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M503.45,-50.58C503.45,-50.58 305.6,-50.58 305.6,-50.58 299.6,-50.58 293.6,-44.58 293.6,-38.58 293.6,-38.58 293.6,-12 293.6,-12 293.6,-6 299.6,0 305.6,0 305.6,0 503.45,0 503.45,0 509.45,0 515.45,-6 515.45,-12 515.45,-12 515.45,-38.58 515.45,-38.58 515.45,-44.58 509.45,-50.58 503.45,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="404.53" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">builder: cargo chef cook</text>
+<text xml:space="preserve" text-anchor="middle" x="404.53" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dependencies only</text>
+<text xml:space="preserve" text-anchor="middle" x="404.53" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(reused until Cargo.lock changes)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M262.09,-25.29C269.37,-25.29 276.67,-25.29 283.91,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.52,-28.09 291.52,-25.29 283.52,-22.49 283.52,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M731.05,-43.83C731.05,-43.83 559.45,-43.83 559.45,-43.83 553.45,-43.83 547.45,-37.83 547.45,-31.83 547.45,-31.83 547.45,-18.75 547.45,-18.75 547.45,-12.75 553.45,-6.75 559.45,-6.75 559.45,-6.75 731.05,-6.75 731.05,-6.75 737.05,-6.75 743.05,-12.75 743.05,-18.75 743.05,-18.75 743.05,-31.83 743.05,-31.83 743.05,-37.83 737.05,-43.83 731.05,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="645.25" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">COPY . . + cargo build</text>
+<text xml:space="preserve" text-anchor="middle" x="645.25" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">our code (fast, every change)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M515.8,-25.29C523.1,-25.29 530.45,-25.29 537.73,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="537.4,-28.09 545.4,-25.29 537.4,-22.49 537.4,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M991.65,-50.58C991.65,-50.58 787.05,-50.58 787.05,-50.58 781.05,-50.58 775.05,-44.58 775.05,-38.58 775.05,-38.58 775.05,-12 775.05,-12 775.05,-6 781.05,0 787.05,0 787.05,0 991.65,0 991.65,0 997.65,0 1003.65,-6 1003.65,-12 1003.65,-12 1003.65,-38.58 1003.65,-38.58 1003.65,-44.58 997.65,-50.58 991.65,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="889.35" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">distroless nonroot</text>
+<text xml:space="preserve" text-anchor="middle" x="889.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api | worker | notifications | gateway</text>
+<text xml:space="preserve" text-anchor="middle" x="889.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one binary each</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M743.67,-25.29C750.79,-25.29 758.02,-25.29 765.25,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="764.9,-28.09 772.9,-25.29 764.9,-22.49 764.9,-28.09"/>
+</g>
+</g>
+</svg>

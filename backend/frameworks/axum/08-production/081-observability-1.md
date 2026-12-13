@@ -4,12 +4,12 @@ id: 10b9b661-edb6-4886-a7d3-035f2eb9546d
 
 # Observability 1: Logs
 
-**Observability is being able to tell, from outside, what a running system is doing and why, from what it writes down as it works: logs, metrics and traces.**
+Ada paid at 12:40 and never got a receipt, and support asks you where to look: three programs, three log streams, no common thread. How do we see what a running system is doing?
 
 ## Before you start
 <!-- bite: 54cf60ba-b300-45ee-8971-9b8d4ae2d76d -->
 
-You should have finished [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Services Safely 2]]: three programs (the API, the worker, notifications) now work together through NATS and gRPC. Since lesson 3, the API has written a log line for every request with `tracing`; this topic builds on that.
+You should have finished [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Other Services Safely 3]]: three programs (the API, the worker, notifications) now work together through NATS and gRPC. Since [[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]], the API has written a log line for every request with `tracing`; this topic builds on that.
 
 This topic comes in three parts:
 
@@ -24,6 +24,13 @@ After this part you will be able to:
 3. Choose a level for each line, and say what to log and what never to log.
 4. Make a type that can't leak personal details into a log, even by mistake.
 5. Test what a program logs.
+
+## What observability is
+<!-- bite: 2cf214e4-2363-4f6f-a156-7774856902ee -->
+
+**Observability is being able to tell, from outside, what a running system is doing and why, from what it writes down as it works: logs, metrics and traces.**
+
+This is part 1 of 3 on observability. This part makes every program log the same searchable kind of line, safely. [[backend/frameworks/axum/08-production/082-observability-2|Part 2]] joins the lines of one action across programs with a trace id, and [[backend/frameworks/axum/08-production/083-observability-3|part 3]] adds the numbers kept all the time and the alerts.
 
 ## What to install
 <!-- bite: 4d055107-8f11-42bc-bbca-e055dc6db3a4 -->
@@ -65,7 +72,7 @@ And she puts a **tally board** on the wall: plates sold today, plates left, how 
 ## Step 1: one way to log, for every program
 <!-- bite: 54ac1524-f192-4bf8-b204-7057821128fb -->
 
-Since lesson 3, `main` set up logging with one line, `tracing_subscriber::fmt().with_env_filter(...).init()`, and the worker and notifications copied it. Three programs, three copies, each a little different. Now they share a crate, `telemetry`, beside `contracts` in the workspace (and, like `contracts`, knowing nothing about either service). `telemetry/src/lib.rs` starts:
+Since [[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]], `main` set up logging with one line, `tracing_subscriber::fmt().with_env_filter(...).init()`, and the worker and notifications copied it. Three programs, three copies, each a little different. Now they share a crate, `telemetry`, beside `contracts` in the workspace (and, like `contracts`, knowing nothing about either service). `telemetry/src/lib.rs` starts:
 
 ```rust
 /// What can go wrong setting up. A concrete type, so `?` works whatever error type `main` uses.
@@ -115,7 +122,7 @@ let telemetry = telemetry::init("api", "mama_put=info,tower_http=info")?;
 (the worker's says `"worker"`, notifications' says `"notifications"`), and ends with `telemetry.shutdown()`, which part 2 explains.
 
 1. **JSON by default.** A log system can find every line with `"trace_id": "88f9…"` in milliseconds; it can't search sentences. One JSON object per line is what every log collector expects.
-2. **`LOG_FORMAT=text`** for your laptop, where you read lines by eye. Lesson 3's readable format is still there for that.
+2. **`LOG_FORMAT=text`** for your laptop, where you read lines by eye. [[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]]' readable format is still there for that.
 3. **`RUST_LOG` overrides the default filter** (`EnvFilter::try_from_default_env`), so you can turn on `DEBUG` for one module while chasing something: `RUST_LOG=notifications=debug`.
 4. **A concrete error type.** `init`'s errors are an enum, not a boxed error, so `?` works in `main` whichever error type it returns. (A first try returned a boxed `Send + Sync` error, and the API's `main`, which returns a plain boxed error, wouldn't accept it.)
 
@@ -144,16 +151,16 @@ A line from notifications, sending a receipt, looks like this:
 
 `fields` is what the line itself said; `spans` is where it happened (part 2 explains `trace_id`).
 
-Look at `"to":"tola@example.com"`. That line breaks step 3's rule below, and it's there on purpose: `ConsoleMailer` exists to show, on a laptop, exactly what would be sent, address and all. It must never run in production. The real mailer would log the event id and the customer id, and nothing about Tola. `target` says which crate and module wrote it (`notifications::providers`), so lines from different programs are easy to tell apart. When the programs run in containers (lesson 38), the log collector adds the container's name too.
+Look at `"to":"tola@example.com"`. That line breaks step 3's rule below, and it's there on purpose: `ConsoleMailer` exists to show, on a laptop, exactly what would be sent, address and all. It must never run in production. The real mailer would log the event id and the customer id, and nothing about Tola. `target` says which crate and module wrote it (`notifications::providers`), so lines from different programs are easy to tell apart. When the programs run in containers (Production Config and Docker 3), the log collector adds the container's name too.
 
 ## Step 2: what to log
 <!-- bite: 25812167-ad63-4c4d-9000-612ec1a73bd6 -->
 
 Log what you'd need to answer a question later:
 
-1. **Every request**, once, at the end: method, path, status, how long (lesson 3's `TraceLayer` does this).
+1. **Every request**, once, at the end: method, path, status, how long ([[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]]' `TraceLayer` does this).
 2. **Every change that matters**: order placed, payment settled (reference, outcome), status changed, event handled, message sent.
-3. **Every decision the system made by itself**: a retry, a breaker changing state, an event dropped, a quote expired, a rate limit hit. Lessons 18 to 34 already write these at `WARN`.
+3. **Every decision the system made by itself**: a retry, a breaker changing state, an event dropped, a quote expired, a rate limit hit. Our lessons from Background Jobs through Security already write these at `WARN`.
 4. **Every unexpected error**, in full, at `ERROR`, with what was being done.
 
 **Levels**, so a person can filter:
@@ -207,7 +214,9 @@ and its test, in the same file:
 }
 ```
 
-Now `tracing::warn!(contact = ?contact, "…")` writes `Contact { has_email: true, has_phone: true }`, not Ada's email. The safe thing becomes the thing that happens without anyone remembering. Lesson 12's `Keys` and lesson 33's `Signer` already never print their secrets: neither derives `Debug` at all, so they can't be logged with `?`.
+Now `tracing::warn!(contact = ?contact, "…")` writes `Contact { has_email: true, has_phone: true }`, not Ada's email. The safe thing becomes the thing that happens without anyone remembering.
+
+![The same Contact logged two ways: the derived Debug prints Ada's email ada@example.com and phone +2348012345678 in full, while the hand-written Debug prints only Contact with has_email true and has_phone true, however the value reached the log line](../../../images/ax-log-redaction.svg) [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]]' `Keys` and [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Other Services Safely 3]]' `Signer` already never print their secrets: neither derives `Debug` at all, so they can't be logged with `?`.
 
 ## Step 4: testing what you log
 <!-- bite: 746763f8-6af9-4afb-b8cf-4470cb32a2d9 -->
@@ -270,27 +279,78 @@ mama-put/
 ## Check your understanding
 <!-- bite: f6275c7d-8a97-4836-9563-4692c0e6f634 -->
 
-1. Why JSON lines in production, and when would you use `LOG_FORMAT=text`?
-2. A line is written deep inside a handler. How does it end up carrying the request's id?
-3. What level would you use for: an order placed; a retry; a payment amount that doesn't match its order?
-4. Why is `Contact`'s hand-written `Debug` safer than remembering not to log contacts?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="80599708" -->
+   Why JSON lines in production, and when would you use `LOG_FORMAT=text`?
 
-1. A machine can search and filter named fields in JSON; it can't do that reliably with sentences. Text lines are for reading by eye on your own laptop.
-2. The request's span holds the id as a field, and the JSON layer writes every span a line is inside (`with_span_list(true)`) into the line.
-3. `INFO`, `WARN` and `ERROR`: something happened; something went wrong but was handled; a person must look.
-4. Because anyone logging a `Contact` with `?`, now or years from now, gets the safe version without having to remember anything.
+   <details><summary>Answer</summary>
 
-</details>
+   A machine can search and filter named fields in JSON; it can't do that reliably with sentences. Text lines are for reading by eye on your own laptop.
+
+   </details>
+
+2. <!-- q: open id="d5ca0d27" -->
+   A line is written deep inside a handler. How does it end up carrying the request's id?
+
+   <details><summary>Answer</summary>
+
+   The request's span holds the id as a field, and the JSON layer writes every span a line is inside (`with_span_list(true)`) into the line.
+
+   </details>
+
+3. <!-- q: mcq id="885eed1d" -->
+   What levels for: an order placed; a retry; a payment amount that doesn't match its order?
+
+   - [x] INFO, WARN, ERROR: something happened; something went wrong but was handled; a person must look
+   - [ ] ERROR, INFO, WARN
+   - [ ] All three at INFO, so nothing is missed
+   - [ ] WARN, ERROR, DEBUG
+
+   <details><summary>Answer</summary>
+
+   `INFO`, `WARN` and `ERROR`: something happened; something went wrong but was handled; a person must look.
+
+   </details>
+
+4. <!-- q: open id="47f071a3" -->
+   Why is `Contact`'s hand-written `Debug` safer than remembering not to log contacts?
+
+   <details><summary>Answer</summary>
+
+   Because anyone logging a `Contact` with `?`, now or years from now, gets the safe version without having to remember anything.
+
+   </details>
+
+5. <!-- q: mcq id="2dc4f3b1" -->
+   Which of these must never be logged, even by accident?
+
+   - [ ] An order id and its outcome
+   - [ ] A customer's id and a payment reference
+   - [x] A customer's email, a phone number, and any token or secret
+   - [ ] A request's method, route and status
+
+   <details><summary>Answer</summary>
+
+   Personal details and secrets: emails, phone numbers, tokens, passwords, keys. Log the customer's **id** instead — support can look the person up when they need to, and logs are read by far more people and kept far longer than the database.
+
+   </details>
+
+6. <!-- q: open id="2adb7a53" -->
+   The example `ConsoleMailer` line logs Tola's email address in full. Why is that line still in the lesson, and why must that mailer never run in production?
+
+   <details><summary>Answer</summary>
+
+   It exists to show, on a laptop, exactly what would be sent, address and all — the one place breaking step 3's rule on purpose. In production the real mailer logs the event id and customer id and nothing about Tola; logs are copied to more places and kept longer than the database.
+
+   </details>
 
 ## Practice
 <!-- bite: 503c720b-f00b-462a-a5f2-c03054fceab6 -->
 
 1. Run the API with `LOG_FORMAT=text`, then without, and compare the same request's line.
-2. Find a log line in lessons 17 to 34 that puts a value in a sentence instead of a field, and change it.
-3. Give lesson 12's `User` a `Debug` that shows only its id and role, and a test for it.
+2. Find a log line in [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] through [[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security 1]] that puts a value in a sentence instead of a field, and change it.
+3. Give [[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]]' `User` a `Debug` that shows only its id and role, and a test for it.
 
 **Done when** all three programs log JSON through `telemetry::init`, `LOG_FORMAT=text` gives readable lines, and the `Contact` test passes.
 
@@ -299,14 +359,18 @@ mama-put/
 
 Every program now writes the same kind of line, searchable, and safe to read. But Ada's question is still hard: the API's line for her payment and notifications' line for her receipt don't share anything. Part 2 gives them something to share: one id that travels with her payment through every program it touches.
 
+**Next:** [[backend/frameworks/axum/08-production/082-observability-2|Observability 2: Following One Action]]. One trace id through HTTP, gRPC, the outbox and NATS, and a payment followed in Jaeger.
+
 ## Related
 <!-- bite: a15cedce-601a-4442-853e-95fed39ae767 -->
 
 - [[backend/frameworks/axum/08-production/082-observability-2|Next: Observability 2: Following One Action]]
+- [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Previous: Calling Other Services Safely 3]]
 - [[backend/frameworks/net-http/08-production/075-observability-1|The same topic in net/http]] — `log/slog`, and `LogValue` instead of `Debug`
 - [[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]] — where the request log line began
 
 ## About this lesson
 <!-- bite: 2b436cdc-668a-429f-a179-85b664b867cf -->
 
-**Level:** Advanced. Part 1 of 3 on observability, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), tracing 0.1 and tracing-subscriber 0.3. Covers one shared crate setting up logging for every program, JSON lines with the spans each line happened in, readable text for development, `RUST_LOG`, a concrete setup error type, levels, what to log and what never to log, a hand-written `Debug` that can't leak personal details, and testing logs with an in-memory writer.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What observability is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 81, part 1 of 3 on observability, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), tracing 0.1 and tracing-subscriber 0.3. Covers one shared crate setting up logging for every program, JSON lines with the spans each line happened in, readable text for development, `RUST_LOG`, a concrete setup error type, levels, what to log and what never to log, a hand-written `Debug` that can't leak personal details, and testing logs with an in-memory writer.

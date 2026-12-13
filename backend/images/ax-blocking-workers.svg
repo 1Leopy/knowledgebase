@@ -1,0 +1,19 @@
+<svg role="img" width="244pt" height="169pt"
+ viewBox="0.00 0.00 244.00 169.00" xmlns="http://www.w3.org/2000/svg">
+<title>Eight worker threads, eight blocking calls of one second: every worker is held, so a ninth task arriving at 0.1 seconds waits 0.9 seconds for a thread; with the same work sent to the blocking pool the workers stay free and the ninth task runs at once</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 151.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-151.16 226.35,-151.16 226.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M196.35,-133.16C196.35,-133.16 12,-133.16 12,-133.16 6,-133.16 0,-127.16 0,-121.16 0,-121.16 0,-94.58 0,-94.58 0,-88.58 6,-82.58 12,-82.58 12,-82.58 196.35,-82.58 196.35,-82.58 202.35,-82.58 208.35,-88.58 208.35,-94.58 208.35,-94.58 208.35,-121.16 208.35,-121.16 208.35,-127.16 202.35,-133.16 196.35,-133.16"/>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-115.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">on the workers:</text>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 calls block 8 threads for 1 s</text>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">9th task waits 0.9 s for a thread</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M165.22,-50.58C165.22,-50.58 43.12,-50.58 43.12,-50.58 37.12,-50.58 31.12,-44.58 31.12,-38.58 31.12,-38.58 31.12,-12 31.12,-12 31.12,-6 37.12,0 43.12,0 43.12,0 165.22,0 165.22,0 171.22,0 177.22,-6 177.22,-12 177.22,-12 177.22,-38.58 177.22,-38.58 177.22,-44.58 171.22,-50.58 165.22,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">spawn_blocking:</text>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">workers stay free</text>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">9th task runs at once</text>
+</g>
+</g>
+</svg>

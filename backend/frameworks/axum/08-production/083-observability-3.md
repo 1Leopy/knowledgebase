@@ -4,7 +4,7 @@ id: d6aec3ff-9724-44a7-b504-b8d9bbb42914
 
 # Observability 3: Metrics and Alerts
 
-**A metric is a number the system keeps about itself over time, like requests answered or orders placed, and an alert is a rule that asks a person to look when those numbers say customers are being hurt.**
+Ada's question gets answered in seconds now. But nobody asked "is the API slow today?", "is the outbox backing up?", "has anyone ordered in the last half hour?" — those need numbers kept all the time.
 
 ## Before you start
 <!-- bite: c3348ffa-376c-4f21-aaec-3b312007b64a -->
@@ -18,6 +18,13 @@ After this part you will be able to:
 3. Label HTTP metrics by route, never by path, and explain why that matters.
 4. Run Prometheus against all three programs and ask it questions.
 5. Write alerts on what customers feel, check them with `promtool`, and test metrics.
+
+## What a metric is
+<!-- bite: 8ab9d8d7-77aa-4d36-a1bc-2481b98c8876 -->
+
+**A metric is a number the system keeps about itself over time, like requests answered or orders placed, and an alert is a rule that asks a person to look when those numbers say customers are being hurt.**
+
+This is part 3, the last of the observability lessons. [[backend/frameworks/axum/08-production/081-observability-1|Part 1]] made the lines searchable and [[backend/frameworks/axum/08-production/082-observability-2|part 2]] joined one action across programs. This part keeps the numbers all the time — traffic, errors, latency, saturation, and Mama Put's own business — and alerts on what customers feel.
 
 ## What to install
 <!-- bite: 25c743ff-0f79-4e71-ac72-5fc0718afd14 -->
@@ -94,7 +101,7 @@ telemetry::serve_metrics(metrics_addr.parse()?)?;
 
 (9101 for the worker, 9102 for notifications.)
 
-1. **A separate, private address.** Metrics say a lot about the business (orders per hour, payment failures). They're for us. The public API on 8080 doesn't serve them; lesson 38 puts these ports on the internal network only.
+1. **A separate, private address.** Metrics say a lot about the business (orders per hour, payment failures). They're for us. The public API on 8080 doesn't serve them; Production Config and Docker 3 puts these ports on the internal network only.
 2. **Buckets for anything in seconds.** Without them, the exporter sends a *summary*: percentiles worked out inside each copy of a program, which can't be added up across copies. With buckets, Prometheus gets a histogram and works out percentiles across every copy itself. The buckets run from 5 ms to 10 seconds, the range where a web request lives.
 3. **One recorder per program**, installed once. After that, any `metrics::counter!` anywhere in that program reaches it.
 
@@ -132,9 +139,11 @@ added in `lib.rs` just inside the request log, so timeouts and panics further in
 
 **The route, never the path.** `MatchedPath` is the pattern the router matched: `/v2/menu/{id}`, not `/v2/menu/4`. If the label were the real path, every dish id would be a new series, every order id another, and every scanner trying `/wp-admin.php`, `/.env` and ten thousand other paths yet more. That's cardinality, and it's the most common way to break Prometheus. A path no route matched is just `unmatched`.
 
+![The four test requests labelled two ways: by route they make 3 series (the menu pattern with 200, the menu pattern with 404, and unmatched) and dishes 1 to 1000 would still be the same one menu series, while labelling by real path makes 1000 series for those dishes plus one for every scanner guess](../../../images/ax-route-cardinality.svg)
+
 Axum adds `MatchedPath` to the request when it routes it, and layers added with `Router::layer` run after routing, which is why our middleware can read it.
 
-Streams (lesson 20's kitchen events, the WebSocket) stay open for minutes, so their "duration" is huge and means nothing. The alerts in step 6 leave them out of the latency rule.
+Streams ([[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' kitchen events, the WebSocket) stay open for minutes, so their "duration" is huge and means nothing. The alerts in step 6 leave them out of the latency rule.
 
 ## Step 4: the business's own numbers
 <!-- bite: d93c0ada-f16c-4728-9a19-08957f885723 -->
@@ -194,7 +203,7 @@ The label values are all from small fixed lists: `app`, `graphql` or `mcp`; six 
 `deploy/prometheus.yml`:
 
 ```yaml
-# Reads every program's /metrics every 15 seconds. Lesson 38 points these at the containers instead.
+# Reads every program's /metrics every 15 seconds. Production Config and Docker 3 points these at the containers instead.
 global:
   scrape_interval: 15s
 rule_files:
@@ -213,7 +222,7 @@ docker run -d --name mamaput-prometheus --network host \
   -v "$PWD/deploy":/etc/prometheus prom/prometheus:v3.7.3 --config.file=/etc/prometheus/prometheus.yml
 ```
 
-`--network host` lets Prometheus, in its container, reach the three programs on `127.0.0.1`. (Lesson 38 puts it on the same Docker network as the programs instead.)
+`--network host` lets Prometheus, in its container, reach the three programs on `127.0.0.1`. (Production Config and Docker 3 puts it on the same Docker network as the programs instead.)
 
 With all three running, five menu requests, a missing dish, a scanner's `/wp-admin.php`, and one order paid by webhook, the API's own `/metrics` (`curl localhost:9100/metrics`) shows:
 
@@ -324,7 +333,7 @@ Checking /deploy/alerts.yml
   SUCCESS: 6 rules found
 ```
 
-and on the rules page, with everything healthy, all six are `inactive`. Lesson 39's pipeline runs `promtool` on every change, so a typo in an alert never ships.
+and on the rules page, with everything healthy, all six are `inactive`. CI and Deployment 1's pipeline runs `promtool` on every change, so a typo in an alert never ships.
 
 ## Step 7: testing metrics
 <!-- bite: a1443eb1-f4d4-4a40-8791-809ee973ca0b -->
@@ -423,29 +432,78 @@ mama-put/
 ## Check your understanding
 <!-- bite: 02cac259-64db-49ae-b597-e4a4b5e7cac3 -->
 
-1. What are the four golden signals, and which of our metrics covers each?
-2. Why is `route` the pattern and not the real path? What would `/v2/menu/4` as a label do over a year?
-3. Why give request times buckets, so they're histograms?
-4. Why does `EventsStuck` cover more problems than an alert for "NATS is down" would?
-5. Why does `PaymentMismatch` have no `for`, and `ManyServerErrors` have `for: 5m`?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="6150d2be" -->
+   What are the four golden signals, and which of our metrics covers each?
 
-1. Traffic and errors: `http_requests_total` by code (and `mamaput_events_handled_total` by outcome). Latency: `http_request_duration_seconds`. Saturation: `http_requests_in_flight`, `mamaput_outbox_oldest_unpublished_seconds`, `mamaput_breaker_open`.
-2. Every distinct value is a series kept over time. Real paths would make one per dish, per order and per scanner's guess: millions over a year, until Prometheus falls over. The pattern is one series per route.
-3. So Prometheus can work out percentiles across every copy of a program. A summary's percentiles are worked out inside each copy and can't be combined.
-4. Because it watches the symptom, events waiting, and that one symptom has many causes: NATS down, the relay stuck, the worker crashed, Postgres slow. An alert per cause would miss the cause nobody thought of.
-5. A mismatched payment is serious and rare: one is already worth waking someone. Server errors happen in small bursts that fix themselves; five minutes of them is a real problem.
+   <details><summary>Answer</summary>
 
-</details>
+   Traffic and errors: `http_requests_total` by code (and `mamaput_events_handled_total` by outcome). Latency: `http_request_duration_seconds`. Saturation: `http_requests_in_flight`, `mamaput_outbox_oldest_unpublished_seconds`, `mamaput_breaker_open`.
+
+   </details>
+
+2. <!-- q: mcq id="ca6a53d9" -->
+   Why is `route` the pattern and not the real path? What would `/v2/menu/4` as a label do over a year?
+
+   - [x] Every distinct value is a series kept over time: one per dish, per order and per scanner guess — millions over a year, until Prometheus falls over; the pattern is one series per route
+   - [ ] Paths are longer labels, so queries get slower
+   - [ ] Prometheus cannot store slashes in a label
+   - [ ] Nothing: dish ids repeat, so the series are reused
+
+   <details><summary>Answer</summary>
+
+   Every distinct value is a series kept over time. Real paths would make one per dish, per order and per scanner's guess: millions over a year, until Prometheus falls over. The pattern is one series per route.
+
+   </details>
+
+3. <!-- q: open id="f2dbdf02" -->
+   Why give request times buckets, so they're histograms?
+
+   <details><summary>Answer</summary>
+
+   So Prometheus can work out percentiles across every copy of a program. A summary's percentiles are worked out inside each copy and can't be combined.
+
+   </details>
+
+4. <!-- q: open id="6988fd68" -->
+   Why does `EventsStuck` cover more problems than an alert for "NATS is down" would?
+
+   <details><summary>Answer</summary>
+
+   Because it watches the symptom, events waiting, and that one symptom has many causes: NATS down, the relay stuck, the worker crashed, Postgres slow. An alert per cause would miss the cause nobody thought of.
+
+   </details>
+
+5. <!-- q: open id="c431d0dc" -->
+   Why does `PaymentMismatch` have no `for`, and `ManyServerErrors` have `for: 5m`?
+
+   <details><summary>Answer</summary>
+
+   A mismatched payment is serious and rare: one is already worth waking someone. Server errors happen in small bursts that fix themselves; five minutes of them is a real problem.
+
+   </details>
+
+6. <!-- q: mcq id="82fb45f4" -->
+   `BreakerOpen` carries `severity: chat` and fires after 10 minutes open. Why gentle, not a page?
+
+   - [x] An open breaker means messages are late, which customers feel in minutes — worth a chat message, not a 3 a.m. phone call; the page-worthy alerts are the ones where customers are being hurt now
+   - [ ] Breakers are unimportant operationally
+   - [ ] Prometheus can't page on gauges
+   - [ ] Chat-severity alerts are free
+
+   <details><summary>Answer</summary>
+
+   A breaker open for long means late messages — worth a message to a chat channel, not a phone call at 3 a.m. Prometheus decides when an alert fires; Alertmanager decides who hears about it, by its labels.
+
+   </details>
 
 ## Practice
 <!-- bite: 248149a2-3c3d-4b18-9dfe-56221b802e9f -->
 
-1. Add `mamaput_v1_requests_total{client}` from lesson 10's deprecated v1, using the User-Agent's product name only (a small list), and write the PromQL for "v1 requests per day".
+1. Add `mamaput_v1_requests_total{client}` from [[backend/frameworks/axum/03-designing-the-api-properly/026-versioning-3|Versioning 3]]' deprecated v1, using the User-Agent's product name only (a small list), and write the PromQL for "v1 requests per day".
 2. Add a histogram for how long notifications' handlers take, and an alert if its p95 is over 5 seconds for 10 minutes.
-3. Run Alertmanager beside Prometheus, and send `BreakerOpen` to a webhook you can watch (lesson 17's `fake_okada` example will do).
+3. Run Alertmanager beside Prometheus, and send `BreakerOpen` to a webhook you can watch ([[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]]' `fake_okada` example will do).
 4. Pause the API with `kill -STOP` and watch `mamaput_breaker_open` and `mamaput_events_handled_total{outcome="retry"}` in Prometheus.
 
 **Done when** all three programs serve `/metrics` on private ports, Prometheus shows them up, requests are counted by route, `promtool` accepts the alerts, and `cargo test --workspace` passes.
@@ -453,16 +511,20 @@ mama-put/
 ## Before moving on
 <!-- bite: 7b539e9a-c7f4-494c-b958-8c9a4e14aaba -->
 
-Mama Put can be seen from outside now: lines to search, a trace for each action across every program, numbers kept all the time, and alerts that wake someone only when customers are hurt. What's left is running it somewhere other than this laptop. The next lesson packs each program into a small Docker image, reads its settings safely, and starts the whole system, Postgres, Redis, NATS, Jaeger and Prometheus included, with one command.
+Mama Put can be seen from outside now: lines to search, a trace for each action across every program, numbers kept all the time, and alerts that wake someone only when customers are hurt. What's left is the code itself, running thousands of tasks on a few threads, hour after hour. The next lesson collects the async mistakes that only show under real traffic — most of them in code you have already written.
+
+**Next:** [[backend/frameworks/axum/08-production/084-async-pitfalls-in-production|Async Pitfalls in Production]]. Blocking the runtime, locks across awaits, cancelled futures, and tasks that die silently.
 
 ## Related
 <!-- bite: 9ba18155-38df-461f-9353-aa688eff8cf3 -->
 
 - [[backend/frameworks/axum/08-production/084-async-pitfalls-in-production|Next: Async Pitfalls in Production]]
+- [[backend/frameworks/axum/08-production/082-observability-2|Previous: Observability 2]]
 - [[backend/frameworks/net-http/08-production/075-observability-1|The same topic in net/http]] — `client_golang`, and `testutil` for metrics tests
 - [[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning]] — the v1 counter this makes real
 
 ## About this lesson
 <!-- bite: 865d2d46-723b-4719-a447-6cd13cc077e6 -->
 
-**Level:** Advanced. Part 3 of 3 on observability, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), metrics 0.24, metrics-exporter-prometheus 0.18 and Prometheus 3. Covers the four golden signals and business metrics, a facade and one recorder per program, `/metrics` on a private address, histograms with buckets instead of summaries, HTTP metrics by matched route and the cardinality rule, counters and gauges for orders, payments, the outbox's backlog, events, messages and the breaker, Prometheus scraping three programs and PromQL questions, alerts on symptoms with `for`, gentle alerts and Alertmanager, `promtool`, and testing metrics with a local recorder.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What a metric is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` hand-off corrected to Async Pitfalls and Previous added, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 83, part 3 of 3 on observability, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), metrics 0.24, metrics-exporter-prometheus 0.18 and Prometheus 3. Covers the four golden signals and business metrics, a facade and one recorder per program, `/metrics` on a private address, histograms with buckets instead of summaries, HTTP metrics by matched route and the cardinality rule, counters and gauges for orders, payments, the outbox's backlog, events, messages and the breaker, Prometheus scraping three programs and PromQL questions, alerts on symptoms with `for`, gentle alerts and Alertmanager, `promtool`, and testing metrics with a local recorder.

@@ -4,12 +4,12 @@ id: 17894e58-47b1-456a-ba65-9cd465997312
 
 # Production Config and Docker 1: Config, Health and Shutdown
 
-**Production config is every setting a program needs, read once when it starts and checked together; secrets are the settings that must never be seen; and health checks are how a program tells the machines around it whether it's alive and whether it should get traffic.**
+A missing setting stops Mama Put five times on five restarts, a secret sits in the environment for `docker inspect` to read, and inside a container `127.0.0.1` is the container itself. How should a program read its settings, keep its secrets, and say whether it's healthy?
 
 ## Before you start
 <!-- bite: c0a9d3b2-9f64-493a-adcf-4e13319ad770 -->
 
-You should have finished [[backend/frameworks/axum/08-production/084-async-pitfalls-in-production|lesson 38]]. This lesson leans on lesson 12 (`JWT_SECRET`), lesson 14 (`ALLOWED_ORIGINS`, `BEHIND_PROXY`) and observability part 1 (`telemetry::init`).
+You should have finished [[backend/frameworks/axum/08-production/084-async-pitfalls-in-production|Async Pitfalls in Production]]. This lesson leans on [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] (`JWT_SECRET`), [[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security 1]] (`ALLOWED_ORIGINS`, `BEHIND_PROXY`) and [[backend/frameworks/axum/08-production/081-observability-1|Observability 1]] (`telemetry::init`).
 
 After this lesson you will be able to:
 
@@ -19,6 +19,13 @@ After this lesson you will be able to:
 4. Stop politely: on the signal Docker really sends, after telling the load balancer first.
 5. Check a program's health in an image with no shell.
 6. Decide honestly whether Rust was the right choice for this service.
+
+## What production config is
+<!-- bite: 608db547-8e08-4bb7-8d59-86fa5145b63d -->
+
+**Production config is every setting a program needs, read once when it starts and checked together; secrets are the settings that must never be seen; and health checks are how a program tells the machines around it whether it's alive and whether it should get traffic.**
+
+This is part 1 of 3 on production config and Docker. This part reads and checks every setting, keeps secrets in files, answers liveness and readiness, and stops politely. [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Part 2]] packs each program into a small image, and [[backend/frameworks/axum/08-production/093-production-config-and-docker-3|part 3]] starts the whole system with Compose.
 
 ## Where we stopped
 <!-- bite: 573e3cf8-43f0-4c6b-86d4-bfb0b3bd9a2d -->
@@ -184,7 +191,7 @@ let telemetry = telemetry::init("api", "mama_put=info,tower_http=info")?;
 let settings = Settings::from_env()?;
 ```
 
-and everything after uses `settings.public_url`, `settings.listen_addr` and so on. `LISTEN_ADDR` defaults to `127.0.0.1:8080` for the laptop; lesson 40's Compose file sets `0.0.0.0:8080`, "every network this container has", so Caddy can reach it.
+and everything after uses `settings.public_url`, `settings.listen_addr` and so on. `LISTEN_ADDR` defaults to `127.0.0.1:8080` for the laptop; Production Config and Docker 3's Compose file sets `0.0.0.0:8080`, "every network this container has", so Caddy (through the gateway) can reach it.
 
 The test, from the same file:
 
@@ -350,7 +357,7 @@ and all three programs use `telemetry::shutdown_signal()` everywhere they used `
 
 and the API is gone 54 ms later.
 
-**Draining.** When it's told to stop, the API first turns `/readyz` to 503, keeps serving for `SHUTDOWN_DRAIN_SECONDS` while the load balancer (Caddy, in lesson 40) notices, and only then stops taking connections and lets the ones in progress finish. In `main.rs`:
+**Draining.** When it's told to stop, the API first turns `/readyz` to 503, keeps serving for `SHUTDOWN_DRAIN_SECONDS` while the load balancer (Caddy, in Production Config and Docker 3) notices, and only then stops taking connections and lets the ones in progress finish. In `main.rs`:
 
 ```rust
     // Told to stop: say "not ready" first, keep answering for the drain time while the load balancer
@@ -366,10 +373,12 @@ and the API is gone 54 ms later.
 
 Compose's `stop_grace_period: 20s` gives that time: 5 seconds of draining, then up to 15 for requests in progress.
 
+![Stopping politely: SIGTERM turns /readyz to 503 at once, the API keeps serving for a 5 second drain while the load balancer notices, then stops taking connections and finishes work in progress inside the 20 second grace period, where the old way ignored SIGTERM as process 1 and was hard-killed at 10 seconds mid-request](../../../images/ax-shutdown-drain.svg)
+
 ## Step 5: a health check with no tools
 <!-- bite: f1136de0-6cab-4170-a2fa-cbcf47d7493c -->
 
-Lesson 40's image has no shell and no `curl` (on purpose: nothing for an attacker to use). So the program checks itself:
+Production Config and Docker 2's image has no shell and no `curl` (on purpose: nothing for an attacker to use). So the program checks itself:
 
 ```rust
 /// Asks this machine's API whether it's ready: exits 0 if so, 1 if not. For Docker's health check.
@@ -398,7 +407,7 @@ Returning `Err` from `main` exits with code 1, which Docker reads as "unhealthy"
 ## Step 6: should this have been Rust?
 <!-- bite: d32ca842-e891-40d5-b758-274bc5b34184 -->
 
-An honest look, after 39 lessons. What Rust bought Mama Put:
+An honest look, after this whole subject. What Rust bought Mama Put:
 
 1. **Mistakes caught before running.** sqlx checks every query against the real schema while compiling; a workspace boundary is enforced by Cargo; `Send` errors catch locks held across awaits.
 2. **Small, fast, cheap programs.** Each program is one file in a tiny image, starts in milliseconds, and uses little memory.
@@ -406,7 +415,7 @@ An honest look, after 39 lessons. What Rust bought Mama Put:
 
 What it cost:
 
-1. **Compile times.** Minutes for a clean build here, and much more in Docker (lesson 40).
+1. **Compile times.** Minutes for a clean build here, and much more in Docker (Production Config and Docker 2).
 2. **A steeper path.** Lifetimes, `Send`, async traits, pinned futures: every lesson had a "The Rust in this lesson" list for a reason.
 3. **A smaller library world** for some jobs: we wrote our own circuit breaker and our own JWKS cache, where Go had libraries.
 
@@ -454,22 +463,61 @@ mama-put/
 ## Check your understanding
 <!-- bite: 58f517b8-5212-4da1-8ec1-9ee4d058822d -->
 
-1. Why read every setting at start, and why report every problem together?
-2. What does `Secret`'s `Debug` protect against, and what does `_FILE` protect against?
-3. The database is unreachable for 30 seconds. What should `/livez` and `/readyz` say, and why?
-4. What happened to the API in Docker when it only listened for Ctrl+C?
-5. Why does the API keep serving for a few seconds after it's told to stop?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="d9460b45" -->
+   Why read every setting at start, and why report every problem together?
 
-1. So a missing or bad setting is found the moment the program starts, not when some rarely-run code first needs it, and so all of them can be fixed in one go instead of one per restart.
-2. `Debug` keeps secrets out of logs, even when a whole `Settings` is logged by mistake. `_FILE` keeps them out of the environment, where `docker inspect`, child processes and crash reports can see them.
-3. `/livez` says ok (the process is fine; restarting it would help nothing); `/readyz` says 503 (it can't do useful work, so the load balancer should send requests elsewhere).
-4. `docker stop` sent SIGTERM; as process 1, the API ignored it; Docker waited 10 seconds and then killed it hard, cutting off any requests in progress.
-5. So the load balancer has time to see `/readyz` turn 503 and stop sending new requests; only then does the API stop taking connections, so nothing sent in that moment fails.
+   <details><summary>Answer</summary>
 
-</details>
+   So a missing or bad setting is found the moment the program starts, not when some rarely-run code first needs it, and so all of them can be fixed in one go instead of one per restart.
+
+   </details>
+
+2. <!-- q: open id="901d4ac5" -->
+   What does `Secret`'s `Debug` protect against, and what does `_FILE` protect against?
+
+   <details><summary>Answer</summary>
+
+   `Debug` keeps secrets out of logs, even when a whole `Settings` is logged by mistake. `_FILE` keeps them out of the environment, where `docker inspect`, child processes and crash reports can see them.
+
+   </details>
+
+3. <!-- q: open id="affe7d72" -->
+   The database is unreachable for 30 seconds. What should `/livez` and `/readyz` say, and why?
+
+   <details><summary>Answer</summary>
+
+   `/livez` says ok (the process is fine; restarting it would help nothing); `/readyz` says 503 (it can't do useful work, so the load balancer should send requests elsewhere).
+
+   </details>
+
+4. <!-- q: open id="c48c293d" -->
+   What happened to the API in Docker when it only listened for Ctrl+C?
+
+   <details><summary>Answer</summary>
+
+   `docker stop` sent SIGTERM; as process 1, the API ignored it; Docker waited 10 seconds and then killed it hard, cutting off any requests in progress.
+
+   </details>
+
+5. <!-- q: open id="59a10a09" -->
+   Why does the API keep serving for a few seconds after it's told to stop?
+
+   <details><summary>Answer</summary>
+
+   So the load balancer has time to see `/readyz` turn 503 and stop sending new requests; only then does the API stop taking connections, so nothing sent in that moment fails.
+
+   </details>
+
+6. <!-- q: exact id="b0847cb8" answer="11" -->
+   The settings test sets a short `JWT_SECRET` and a bad `LISTEN_ADDR`, with everything else missing, and asserts the error starts with a count of problems. How many problems does it report in all?
+
+   <details><summary>Answer</summary>
+
+   11. Every missing required setting, the too-short secret and the unparsable address are all written down by the one `Reader` and reported together — fix them all in one go, instead of discovering them one restart at a time.
+
+   </details>
 
 ## Practice
 <!-- bite: 5e764082-dcd7-4860-9a05-81457e0408d0 -->
@@ -485,14 +533,18 @@ mama-put/
 
 Each program now reads its settings safely, says honestly whether it's ready, and stops politely. Next, they leave the laptop: each one packed into a small image, and the whole system, databases and all, started with one command.
 
+**Next:** [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Production Config and Docker 2: Least Power and the Dockerfile]]. sqlx's offline query cache, cargo-chef, and distroless non-root images.
+
 ## Related
 <!-- bite: 9252b5b1-b4d0-468f-8012-a418a0c097fa -->
 
-- [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Next: Docker]]
+- [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Next: Production Config and Docker 2]]
+- [[backend/frameworks/axum/08-production/090-breaking-it-on-purpose-2|Previous: Breaking It on Purpose 2]]
 - [[backend/frameworks/net-http/08-production/085-production-config-and-docker-1|The same lesson in net/http]] — `errors.Join` for settings, and a `Secret` type with `LogValue`
 - [[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security]] — the settings this lesson now reads in one place
 
 ## About this lesson
 <!-- bite: a61c97aa-a040-4c9e-9925-a9c676d78786 -->
 
-**Level:** Advanced. Lesson 39 of the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later and Tokio 1. Covers reading every setting once with all problems reported together, testable settings through a lookup function, a `Secret` type whose `Debug` hides it, secrets from files with `_FILE`, listening on every interface in a container, liveness versus readiness, draining before stopping, SIGTERM and why process 1 ignores signals it didn't ask for, a self-checking `healthcheck` command for images with no shell, and whether Rust was the right choice. The code was compiled and the SIGTERM stop timed on a laptop; the remaining checks are listed to run later.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What production config is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 91, part 1 of 3 on production config and Docker, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later and Tokio 1. Covers reading every setting once with all problems reported together, testable settings through a lookup function, a `Secret` type whose `Debug` hides it, secrets from files with `_FILE`, listening on every interface in a container, liveness versus readiness, draining before stopping, SIGTERM and why process 1 ignores signals it didn't ask for, a self-checking `healthcheck` command for images with no shell, and whether Rust was the right choice. The code was compiled and the SIGTERM stop timed on a laptop; the remaining checks are listed to run later.

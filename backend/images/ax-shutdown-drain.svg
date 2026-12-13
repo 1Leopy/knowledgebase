@@ -1,0 +1,39 @@
+<svg role="img" width="727pt" height="135pt"
+ viewBox="0.00 0.00 727.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Stopping politely in Compose: SIGTERM arrives, /readyz says stopping at once, the API keeps serving 5 seconds while Caddy notices, then stops taking connections and finishes work in progress inside the 20 second grace period (old way: SIGTERM ignored as process 1, hard kill at 10 s)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 708.55,-117.08 708.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M178.35,-68.08C178.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 178.35,-31 178.35,-31 184.35,-31 190.35,-37 190.35,-43 190.35,-43 190.35,-56.08 190.35,-56.08 190.35,-62.08 184.35,-68.08 178.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="95.17" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SIGTERM (docker stop)</text>
+<text xml:space="preserve" text-anchor="middle" x="95.17" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">start_draining(): /readyz 503</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M417.2,-99.08C417.2,-99.08 262.1,-99.08 262.1,-99.08 256.1,-99.08 250.1,-93.08 250.1,-87.08 250.1,-87.08 250.1,-74 250.1,-74 250.1,-68 256.1,-62 262.1,-62 262.1,-62 417.2,-62 417.2,-62 423.2,-62 429.2,-68 429.2,-74 429.2,-74 429.2,-87.08 429.2,-87.08 429.2,-93.08 423.2,-99.08 417.2,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="339.65" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 s drain</text>
+<text xml:space="preserve" text-anchor="middle" x="339.65" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">say stopping, keep serving</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M190.96,-61.66C207.21,-63.74 224.13,-65.9 240.47,-67.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="239.69,-70.71 247.98,-68.95 240.4,-65.16 239.69,-70.71"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M444.95,-37.08C444.95,-37.08 234.35,-37.08 234.35,-37.08 228.35,-37.08 222.35,-31.08 222.35,-25.08 222.35,-25.08 222.35,-12 222.35,-12 222.35,-6 228.35,0 234.35,0 234.35,0 444.95,0 444.95,0 450.95,0 456.95,-6 456.95,-12 456.95,-12 456.95,-25.08 456.95,-25.08 456.95,-31.08 450.95,-37.08 444.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="339.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old way: SIGTERM ignored as PID 1</text>
+<text xml:space="preserve" text-anchor="middle" x="339.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">hard kill at 10 s, mid&#45;request</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M190.96,-37.42C198.06,-36.51 205.29,-35.59 212.54,-34.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="212.64,-37.47 220.22,-33.68 211.93,-31.92 212.64,-37.47"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M678.55,-99.08C678.55,-99.08 500.95,-99.08 500.95,-99.08 494.95,-99.08 488.95,-93.08 488.95,-87.08 488.95,-87.08 488.95,-74 488.95,-74 488.95,-68 494.95,-62 500.95,-62 500.95,-62 678.55,-62 678.55,-62 684.55,-62 690.55,-68 690.55,-74 690.55,-74 690.55,-87.08 690.55,-87.08 690.55,-93.08 684.55,-99.08 678.55,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="589.75" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">in&#45;flight finishes</text>
+<text xml:space="preserve" text-anchor="middle" x="589.75" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">inside stop_grace_period 20 s</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M429.52,-80.54C445.71,-80.54 462.77,-80.54 479.47,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="479.19,-83.34 487.19,-80.54 479.19,-77.74 479.19,-83.34"/>
+</g>
+</g>
+</svg>

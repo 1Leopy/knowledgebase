@@ -1,0 +1,31 @@
+<svg role="img" width="491pt" height="156pt"
+ viewBox="0.00 0.00 491.00 156.00" xmlns="http://www.w3.org/2000/svg">
+<title>Why HTTP metrics are labelled by route, never by path: the test four requests make 3 route series (menu pattern 200, menu pattern 404, unmatched 404) and no path series at all, while labelling by real path would make 1,000 series for dishes 1 to 1,000 against the route label's one</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 137.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-137.66 473.1,-137.66 473.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M362.48,-119.66C362.48,-119.66 97.88,-119.66 97.88,-119.66 91.88,-119.66 85.88,-113.66 85.88,-107.66 85.88,-107.66 85.88,-94.58 85.88,-94.58 85.88,-88.58 91.88,-82.58 97.88,-82.58 97.88,-82.58 362.48,-82.58 362.48,-82.58 368.48,-82.58 374.48,-88.58 374.48,-94.58 374.48,-94.58 374.48,-107.66 374.48,-107.66 374.48,-113.66 368.48,-119.66 362.48,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="230.18" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 requests</text>
+<text xml:space="preserve" text-anchor="middle" x="230.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/v2/menu/1 x2, /v2/menu/999, /wp&#45;admin.php</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M208.35,-43.83C208.35,-43.83 12,-43.83 12,-43.83 6,-43.83 0,-37.83 0,-31.83 0,-31.83 0,-18.75 0,-18.75 0,-12.75 6,-6.75 12,-6.75 12,-6.75 208.35,-6.75 208.35,-6.75 214.35,-6.75 220.35,-12.75 220.35,-18.75 220.35,-18.75 220.35,-31.83 220.35,-31.83 220.35,-37.83 214.35,-43.83 208.35,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">label by route (MatchedPath):</text>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 series, and 1 for dishes 1..1000</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M200.82,-82.06C184.69,-72.14 164.53,-59.73 147.32,-49.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="149.21,-47.02 140.93,-45.21 146.28,-51.79 149.21,-47.02"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M443.1,-50.58C443.1,-50.58 257.25,-50.58 257.25,-50.58 251.25,-50.58 245.25,-44.58 245.25,-38.58 245.25,-38.58 245.25,-12 245.25,-12 245.25,-6 251.25,0 257.25,0 257.25,0 443.1,0 443.1,0 449.1,0 455.1,-6 455.1,-12 455.1,-12 455.1,-38.58 455.1,-38.58 455.1,-44.58 449.1,-50.58 443.1,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="350.18" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">label by path:</text>
+<text xml:space="preserve" text-anchor="middle" x="350.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1,000 series for dishes 1..1000,</text>
+<text xml:space="preserve" text-anchor="middle" x="350.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plus every scanner guess</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M259.53,-82.06C272.29,-74.21 287.58,-64.8 301.94,-55.97"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="303.16,-58.5 308.51,-51.93 300.23,-53.73 303.16,-58.5"/>
+</g>
+</g>
+</svg>
