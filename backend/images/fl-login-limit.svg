@@ -1,0 +1,43 @@
+<svg role="img" width="561pt" height="211pt"
+ viewBox="0.00 0.00 561.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two token buckets: everything shares 600 tokens refilling 600 per 900 seconds (about 40 a minute) per client IP; login failures spend from a per-email bucket of 5 refilling over 900 seconds, so the sixth wrong password inside the window gets 429 too-many-requests with RateLimit headers, and successes spend nothing</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 542.98,-193.24 542.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M225.6,-106.16C225.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 225.6,-69.08 225.6,-69.08 231.6,-69.08 237.6,-75.08 237.6,-81.08 237.6,-81.08 237.6,-94.16 237.6,-94.16 237.6,-100.16 231.6,-106.16 225.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">general bucket per client IP</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">600 tokens, refill 600/900s (~40/min)</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M384.73,-37.08C384.73,-37.08 126.88,-37.08 126.88,-37.08 120.88,-37.08 114.88,-31.08 114.88,-25.08 114.88,-25.08 114.88,-12 114.88,-12 114.88,-6 120.88,0 126.88,0 126.88,0 384.73,0 384.73,0 390.73,0 396.73,-6 396.73,-12 396.73,-12 396.73,-25.08 396.73,-25.08 396.73,-31.08 390.73,-37.08 384.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="255.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">empty bucket &#45;&gt; 429 too&#45;many&#45;requests</text>
+<text xml:space="preserve" text-anchor="middle" x="255.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ RateLimit&#45;Remaining / Retry&#45;After headers</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M155.87,-68.47C172.63,-60.26 192.58,-50.49 210.24,-41.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="211.38,-44.41 217.34,-38.37 208.92,-39.38 211.38,-44.41"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M512.98,-106.16C512.98,-106.16 274.62,-106.16 274.62,-106.16 268.62,-106.16 262.62,-100.16 262.62,-94.16 262.62,-94.16 262.62,-81.08 262.62,-81.08 262.62,-75.08 268.62,-69.08 274.62,-69.08 274.62,-69.08 512.98,-69.08 512.98,-69.08 518.98,-69.08 524.98,-75.08 524.98,-81.08 524.98,-81.08 524.98,-94.16 524.98,-94.16 524.98,-100.16 518.98,-106.16 512.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="393.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">login failure bucket per email</text>
+<text xml:space="preserve" text-anchor="middle" x="393.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 tokens, refill 5/900s; success spends 0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M356.46,-68.47C339.58,-60.26 319.48,-50.49 301.7,-41.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="302.96,-39.35 294.54,-38.37 300.51,-44.38 302.96,-39.35"/>
+</g>
+<g id="node4" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M415.85,-175.24C415.85,-175.24 95.75,-175.24 95.75,-175.24 89.75,-175.24 83.75,-169.24 83.75,-163.24 83.75,-163.24 83.75,-150.16 83.75,-150.16 83.75,-144.16 89.75,-138.16 95.75,-138.16 95.75,-138.16 415.85,-138.16 415.85,-138.16 421.85,-138.16 427.85,-144.16 427.85,-150.16 427.85,-150.16 427.85,-163.24 427.85,-163.24 427.85,-169.24 421.85,-175.24 415.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="255.8" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">client IP: hops=0 peer wins (X&#45;Forwarded&#45;For ignored)</text>
+<text xml:space="preserve" text-anchor="middle" x="255.8" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BEHIND_PROXY_HOPS=0 until the gateway lands</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.73,-137.55C201.97,-129.34 182.02,-119.57 164.36,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="165.68,-108.46 157.26,-107.45 163.22,-113.49 165.68,-108.46"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M293.14,-137.55C310.02,-129.34 330.12,-119.57 347.9,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="349.09,-113.46 355.06,-107.45 346.64,-108.43 349.09,-113.46"/>
+</g>
+</g>
+</svg>

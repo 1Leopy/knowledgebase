@@ -1,0 +1,22 @@
+<svg role="img" width="665pt" height="73pt"
+ viewBox="0.00 0.00 665.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>What CORS does and does not do: a page on evil.example can send a request in Ada browser but the browser hides the answer unless the origin is listed; a page on kitchen.mamaput.example is listed and can read it; the phone app and curl never ask about CORS, so only authentication decides for them</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 646.72,-55.08 646.72,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M176.85,-37.08C176.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 176.85,0 176.85,0 182.85,0 188.85,-6 188.85,-12 188.85,-12 188.85,-25.08 188.85,-25.08 188.85,-31.08 182.85,-37.08 176.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="94.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">evil.example page</text>
+<text xml:space="preserve" text-anchor="middle" x="94.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">response hidden by browser</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M410.98,-37.08C410.98,-37.08 225.88,-37.08 225.88,-37.08 219.88,-37.08 213.88,-31.08 213.88,-25.08 213.88,-25.08 213.88,-12 213.88,-12 213.88,-6 219.88,0 225.88,0 225.88,0 410.98,0 410.98,0 416.98,0 422.98,-6 422.98,-12 422.98,-12 422.98,-25.08 422.98,-25.08 422.98,-31.08 416.98,-37.08 410.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="318.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen.mamaput.example page</text>
+<text xml:space="preserve" text-anchor="middle" x="318.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">listed origin: readable</text>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M616.72,-37.08C616.72,-37.08 460.12,-37.08 460.12,-37.08 454.12,-37.08 448.12,-31.08 448.12,-25.08 448.12,-25.08 448.12,-12 448.12,-12 448.12,-6 454.12,0 460.12,0 460.12,0 616.72,0 616.72,0 622.72,0 628.72,-6 628.72,-12 628.72,-12 628.72,-25.08 628.72,-25.08 628.72,-31.08 622.72,-37.08 616.72,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="538.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phone app / curl</text>
+<text xml:space="preserve" text-anchor="middle" x="538.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CORS does not apply at all</text>
+</g>
+</g>
+</svg>

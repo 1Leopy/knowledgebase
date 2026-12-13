@@ -1,0 +1,39 @@
+<svg role="img" width="503pt" height="211pt"
+ viewBox="0.00 0.00 503.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>One policy asked from two places: the agreed table becomes PERMISSIONS dict plus rule functions in policy.py (21 cells: 3 roles by 7 actions, completeness asserted by a runtime test), require_permission asks it at the door by role only, and ordersService.get asks it again after loading the order to see if it is theirs</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 485.48,-193.24 485.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M437.48,-175.24C437.48,-175.24 49.12,-175.24 49.12,-175.24 43.12,-175.24 37.12,-169.24 37.12,-163.24 37.12,-163.24 37.12,-150.16 37.12,-150.16 37.12,-144.16 43.12,-138.16 49.12,-138.16 49.12,-138.16 437.48,-138.16 437.48,-138.16 443.48,-138.16 449.48,-144.16 449.48,-150.16 449.48,-150.16 449.48,-163.24 449.48,-163.24 449.48,-169.24 443.48,-175.24 437.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="243.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">agreed table</text>
+<text xml:space="preserve" text-anchor="middle" x="243.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customer: . Y Y Y . . . | staff: Y Y Y Y Y Y . | admin: Y Y Y Y Y Y Y</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M344.48,-106.16C344.48,-106.16 142.12,-106.16 142.12,-106.16 136.12,-106.16 130.12,-100.16 130.12,-94.16 130.12,-94.16 130.12,-81.08 130.12,-81.08 130.12,-75.08 136.12,-69.08 142.12,-69.08 142.12,-69.08 344.48,-69.08 344.48,-69.08 350.48,-69.08 356.48,-75.08 356.48,-81.08 356.48,-81.08 356.48,-94.16 356.48,-94.16 356.48,-100.16 350.48,-106.16 344.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="243.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">can(actor, action, resource?)</text>
+<text xml:space="preserve" text-anchor="middle" x="243.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">policy_gaps() must be empty (test)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M243.3,-137.72C243.3,-130.96 243.3,-123.1 243.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246.1,-116.16 243.3,-108.16 240.5,-116.16 246.1,-116.16"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M228.6,-37.08C228.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 228.6,0 228.6,0 234.6,0 240.6,-6 240.6,-12 240.6,-12 240.6,-25.08 240.6,-25.08 240.6,-31.08 234.6,-37.08 228.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="120.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">require_permission(action) decorator</text>
+<text xml:space="preserve" text-anchor="middle" x="120.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">401 no user, 403 wrong role</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M210.01,-68.47C195.11,-60.34 177.38,-50.67 161.64,-42.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="163.31,-39.8 154.94,-38.43 160.62,-44.72 163.31,-39.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M455.48,-37.08C455.48,-37.08 277.12,-37.08 277.12,-37.08 271.12,-37.08 265.12,-31.08 265.12,-25.08 265.12,-25.08 265.12,-12 265.12,-12 265.12,-6 271.12,0 277.12,0 277.12,0 455.48,0 455.48,0 461.48,0 467.48,-6 467.48,-12 467.48,-12 467.48,-25.08 467.48,-25.08 467.48,-31.08 461.48,-37.08 455.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="366.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">services demand the actor</text>
+<text xml:space="preserve" text-anchor="middle" x="366.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ownership inside, after loading</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M276.59,-68.47C291.49,-60.34 309.22,-50.67 324.96,-42.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="325.98,-44.72 331.66,-38.43 323.29,-39.8 325.98,-44.72"/>
+</g>
+</g>
+</svg>

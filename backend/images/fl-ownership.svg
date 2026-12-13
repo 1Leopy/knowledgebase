@@ -1,0 +1,32 @@
+<svg role="img" width="960pt" height="73pt"
+ viewBox="0.00 0.00 960.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing the refusal: not logged in is 401 login-required; logged in but not allowed on a public thing is 403 not-allowed; someone else order is 404 order-not-found so its existence is not confirmed; owner and staff both read at 200</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 942.47,-55.08 942.47,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M118.35,-37.08C118.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 118.35,0 118.35,0 124.35,0 130.35,-6 130.35,-12 130.35,-12 130.35,-25.08 130.35,-25.08 130.35,-31.08 124.35,-37.08 118.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="65.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no token</text>
+<text xml:space="preserve" text-anchor="middle" x="65.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">401 login&#45;required</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M342.85,-37.08C342.85,-37.08 167.5,-37.08 167.5,-37.08 161.5,-37.08 155.5,-31.08 155.5,-25.08 155.5,-25.08 155.5,-12 155.5,-12 155.5,-6 161.5,0 167.5,0 167.5,0 342.85,0 342.85,0 348.85,0 354.85,-6 354.85,-12 354.85,-12 354.85,-25.08 354.85,-25.08 354.85,-31.08 348.85,-37.08 342.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="255.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customer deletes dish (public)</text>
+<text xml:space="preserve" text-anchor="middle" x="255.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">403 not&#45;allowed</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M560.48,-37.08C560.48,-37.08 391.88,-37.08 391.88,-37.08 385.88,-37.08 379.88,-31.08 379.88,-25.08 379.88,-25.08 379.88,-12 379.88,-12 379.88,-6 385.88,0 391.88,0 391.88,0 560.48,0 560.48,0 566.48,0 572.48,-6 572.48,-12 572.48,-12 572.48,-25.08 572.48,-25.08 572.48,-31.08 566.48,-37.08 560.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="476.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ada reads Bayo order</text>
+<text xml:space="preserve" text-anchor="middle" x="476.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404 order&#45;not&#45;found (hidden)</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M743.22,-37.08C743.22,-37.08 609.12,-37.08 609.12,-37.08 603.12,-37.08 597.12,-31.08 597.12,-25.08 597.12,-25.08 597.12,-12 597.12,-12 597.12,-6 603.12,0 609.12,0 609.12,0 743.22,0 743.22,0 749.22,0 755.22,-6 755.22,-12 755.22,-12 755.22,-25.08 755.22,-25.08 755.22,-31.08 749.22,-37.08 743.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="676.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">owner reads own order</text>
+<text xml:space="preserve" text-anchor="middle" x="676.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M912.47,-37.08C912.47,-37.08 791.88,-37.08 791.88,-37.08 785.88,-37.08 779.88,-31.08 779.88,-25.08 779.88,-25.08 779.88,-12 779.88,-12 779.88,-6 785.88,0 791.88,0 791.88,0 912.47,0 912.47,0 918.47,0 924.47,-6 924.47,-12 924.47,-12 924.47,-25.08 924.47,-25.08 924.47,-31.08 918.47,-37.08 912.47,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="852.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">staff reads any order</text>
+<text xml:space="preserve" text-anchor="middle" x="852.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200</text>
+</g>
+</g>
+</svg>

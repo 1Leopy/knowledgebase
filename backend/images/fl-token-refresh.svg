@@ -1,0 +1,40 @@
+<svg role="img" width="333pt" height="294pt"
+ viewBox="0.00 0.00 333.00 294.00" xmlns="http://www.w3.org/2000/svg">
+<title>Access and refresh tokens: login gives a 15-minute signed access token (expiresIn 900) and a 30-day refresh token stored as a SHA-256 hash; every request sends the access token; refreshing marks the old refresh token used and gives a new pair; replaying the old refresh token revokes every refresh token for that user with 401 refresh-token-reused</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 275.57)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-275.57 314.85,-275.57 314.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M281.1,-257.57C281.1,-257.57 15.75,-257.57 15.75,-257.57 9.75,-257.57 3.75,-251.57 3.75,-245.57 3.75,-245.57 3.75,-232.49 3.75,-232.49 3.75,-226.49 9.75,-220.49 15.75,-220.49 15.75,-220.49 281.1,-220.49 281.1,-220.49 287.1,-220.49 293.1,-226.49 293.1,-232.49 293.1,-232.49 293.1,-245.57 293.1,-245.57 293.1,-251.57 287.1,-257.57 281.1,-257.57"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-240.18" font-family="Helvetica,Arial,sans-serif" font-size="13.00">login</text>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-226.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">access (900s) + refresh (30d, stored hashed)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M230.85,-187.49C230.85,-187.49 66,-187.49 66,-187.49 60,-187.49 54,-181.49 54,-175.49 54,-175.49 54,-162.41 54,-162.41 54,-156.41 60,-150.41 66,-150.41 66,-150.41 230.85,-150.41 230.85,-150.41 236.85,-150.41 242.85,-156.41 242.85,-162.41 242.85,-162.41 242.85,-175.49 242.85,-175.49 242.85,-181.49 236.85,-187.49 230.85,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">requests carry access token</text>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">15 minutes each</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.43,-220.14C148.43,-213.16 148.43,-205 148.43,-197.31"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.23,-197.47 148.43,-189.47 145.63,-197.47 151.23,-197.47"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M284.85,-117.41C284.85,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 284.85,-80.33 284.85,-80.33 290.85,-80.33 296.85,-86.33 296.85,-92.33 296.85,-92.33 296.85,-105.41 296.85,-105.41 296.85,-111.41 290.85,-117.41 284.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refresh: markUsed old (atomic), issue new pair</text>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old token now single&#45;use spent</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.43,-150.06C148.43,-143.08 148.43,-134.92 148.43,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.23,-127.39 148.43,-119.39 145.63,-127.39 151.23,-127.39"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M253.73,-37.08C253.73,-37.08 43.12,-37.08 43.12,-37.08 37.12,-37.08 31.12,-31.08 31.12,-25.08 31.12,-25.08 31.12,-12 31.12,-12 31.12,-6 37.12,0 43.12,0 43.12,0 253.73,0 253.73,0 259.73,0 265.73,-6 265.73,-12 265.73,-12 265.73,-25.08 265.73,-25.08 265.73,-31.08 259.73,-37.08 253.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old refresh replayed: reuse detected</text>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">revoke ALL user refresh tokens: 401</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M148.43,-79.7C148.43,-70.01 148.43,-57.89 148.43,-47.07"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="151.23,-47.12 148.43,-39.12 145.63,-47.12 151.23,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="170.93" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#dc2626">theft path</text>
+</g>
+</g>
+</svg>

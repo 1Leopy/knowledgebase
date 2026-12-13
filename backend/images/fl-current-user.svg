@@ -1,0 +1,39 @@
+<svg role="img" width="543pt" height="211pt"
+ viewBox="0.00 0.00 543.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Finding the current user: a before-request hook verifies the Bearer token when one is sent (bad token 401 invalid-token, no header means anonymous g.current_user is None), login_required answers 401 login-required on routes that need one, and the url_map audit walks wraps chains so a forgotten decorator fails the test loudly</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 525.35,-193.24 525.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M351.85,-175.24C351.85,-175.24 71.5,-175.24 71.5,-175.24 65.5,-175.24 59.5,-169.24 59.5,-163.24 59.5,-163.24 59.5,-150.16 59.5,-150.16 59.5,-144.16 65.5,-138.16 71.5,-138.16 71.5,-138.16 351.85,-138.16 351.85,-138.16 357.85,-138.16 363.85,-144.16 363.85,-150.16 363.85,-150.16 363.85,-163.24 363.85,-163.24 363.85,-169.24 357.85,-175.24 351.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="211.68" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">before_request load_current_user</text>
+<text xml:space="preserve" text-anchor="middle" x="211.68" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Bearer? verify &#45;&gt; g.current_user, else None/401</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M145.35,-106.16C145.35,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 145.35,-69.08 145.35,-69.08 151.35,-69.08 157.35,-75.08 157.35,-81.08 157.35,-81.08 157.35,-94.16 157.35,-94.16 157.35,-100.16 151.35,-106.16 145.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="78.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no header: anonymous</text>
+<text xml:space="preserve" text-anchor="middle" x="78.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">public routes carry on</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M175.68,-137.55C159.42,-129.34 140.05,-119.57 122.91,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="124.45,-108.57 116.05,-107.47 121.93,-113.57 124.45,-108.57"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M495.35,-106.16C495.35,-106.16 194,-106.16 194,-106.16 188,-106.16 182,-100.16 182,-94.16 182,-94.16 182,-81.08 182,-81.08 182,-75.08 188,-69.08 194,-69.08 194,-69.08 495.35,-69.08 495.35,-69.08 501.35,-69.08 507.35,-75.08 507.35,-81.08 507.35,-81.08 507.35,-94.16 507.35,-94.16 507.35,-100.16 501.35,-106.16 495.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="344.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">@login_required decorator</text>
+<text xml:space="preserve" text-anchor="middle" x="344.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no user &#45;&gt; 401 login&#45;required + WWW&#45;Authenticate</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M247.67,-137.55C263.93,-129.34 283.3,-119.57 300.44,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="301.42,-113.57 307.3,-107.47 298.9,-108.57 301.42,-113.57"/>
+</g>
+<g id="node4" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M466.48,-37.08C466.48,-37.08 222.88,-37.08 222.88,-37.08 216.88,-37.08 210.88,-31.08 210.88,-25.08 210.88,-25.08 210.88,-12 210.88,-12 210.88,-6 216.88,0 222.88,0 222.88,0 466.48,0 466.48,0 472.48,0 478.48,-6 478.48,-12 478.48,-12 478.48,-25.08 478.48,-25.08 478.48,-31.08 472.48,-37.08 466.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="344.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">route audit test</text>
+<text xml:space="preserve" text-anchor="middle" x="344.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">walk url_map wraps chains for the marker</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M344.68,-68.64C344.68,-61.88 344.68,-54.02 344.68,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="347.48,-47.08 344.68,-39.08 341.88,-47.08 347.48,-47.08"/>
+</g>
+</g>
+</svg>
