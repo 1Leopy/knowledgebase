@@ -8,4 +8,4 @@ Reasoning when facts and rules are only partly true or partly believed. Part of 
 
 ## About this section
 
-Planned on 2026-12-05 from the SSG 311 (Mathematical Modelling for AI Systems) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Every lesson is a stub for now.
+Planned on 2026-12-05 from the SSG 311 (Mathematical Modelling for AI Systems) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Every lesson in this section is now written.

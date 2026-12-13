@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" role="img">
+<title>Answer evidence tree combining two certainty factors 0.5 and 0.5 for the same conclusion by x plus y minus x times y, giving 0.75</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="340.0" y1="80.0" x2="245.0" y2="132.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="340.0" y1="80.0" x2="435.0" y2="132.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="157.0" y="132.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="245.0" y="157.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">evidence A: 0.5</text>
+<rect x="347.0" y="132.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="435.0" y="157.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">evidence B: 0.5</text>
+<rect x="252.0" y="40.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="340.0" y="65.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">combined CF(F) = 0.75</text>
+<text x="340.0" y="270.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">0.5 + 0.5 − 0.5×0.5 = 0.75: two half-strength evidences corroborate</text>
+</svg>

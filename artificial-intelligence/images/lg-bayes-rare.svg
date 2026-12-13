@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img">
+<title>A probability tree per 100000 people for prevalence one in a thousand, sensitivity 95 per cent and false-positive rate 2 per cent: 100 diseased give 95 true positives, 99900 healthy give 1998 false positives, posterior 95 in 2093, about 4 point 5 per cent</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="34.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">per 100,000: prevalence 0.1%, sensitivity 95%, false-positive rate 2%</text>
+<rect x="30.0" y="172.0" width="180.0" height="36.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="115.0" y="195.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">diseased: 100</text>
+<rect x="30.0" y="252.0" width="180.0" height="36.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="115.0" y="275.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">healthy: 99,900</text>
+<rect x="435.0" y="102.0" width="180.0" height="36.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="520.0" y="125.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">test + : 95</text>
+<rect x="435.0" y="162.0" width="180.0" height="36.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="520.0" y="185.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">test − : 5</text>
+<rect x="435.0" y="222.0" width="180.0" height="36.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="520.0" y="245.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">test + : 1,998</text>
+<rect x="435.0" y="282.0" width="180.0" height="36.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="520.0" y="305.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">test − : 97,902</text>
+<line x1="200.0" y1="190.0" x2="435.0" y2="120.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="200.0" y1="190.0" x2="435.0" y2="180.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="200.0" y1="270.0" x2="435.0" y2="240.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="200.0" y1="270.0" x2="435.0" y2="300.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="360.0" y="344.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P(disease | +) = 95 / (95 + 1,998) — about 4.5 per cent</text>
+</svg>

@@ -1519,6 +1519,427 @@ def draw_expert_missing():
     s.save('lg-expert-missing.svg', OUT)
 
 
+# ---------- lesson 08/01 Bayes ----------
+
+def bayes_posterior(prior, sens, fpr):
+    """P(D|+) from prior, sensitivity and false-positive rate, all as Fractions."""
+    num = sens * prior
+    return num / (num + fpr * (1 - prior))
+
+
+def check_bayes():
+    from fractions import Fraction as F
+    # Worked example 1 counts, per 10,000 people: prevalence 1%, sensitivity 99%, FPR 5%
+    assert F(99, 100) * 100 == 99 and F(5, 100) * 9900 == 495
+    post1 = bayes_posterior(F(1, 100), F(99, 100), F(5, 100))
+    assert post1 == F(1, 6) and F(99, 594) == post1
+    # Worked example 2 counts, per 100,000: prevalence 0.1%, sensitivity 95%, specificity 98%
+    assert F(95, 100) * 100 == 95 and F(2, 100) * 99900 == 1998
+    post2 = bayes_posterior(F(1, 1000), F(95, 100), F(2, 100))
+    assert post2 == F(95, 2093)
+    # Worked example 3: second independent positive test
+    post3 = bayes_posterior(post1, F(99, 100), F(5, 100))
+    assert post3 == F(99, 124)
+    # Joint-table example (per 1,000 days)
+    joint = {('rain', 'clouds'): 180, ('rain', 'clear'): 20, ('dry', 'clouds'): 320, ('dry', 'clear'): 480}
+    assert sum(joint.values()) == 1000
+    assert F(joint[('rain', 'clouds')], joint[('rain', 'clouds')] + joint[('dry', 'clouds')]) == F(9, 25)
+    assert F(joint[('rain', 'clouds')], joint[('rain', 'clouds')] + joint[('rain', 'clear')]) == F(9, 10)
+    # Quiz and bank numbers
+    assert bayes_posterior(F(2, 100), F(90, 100), F(10, 100)) == F(9, 58)
+    neg = (F(1, 100) * F(1, 100)) / (F(1, 100) * F(1, 100) + F(95, 100) * F(99, 100))
+    assert neg == F(1, 9406)
+    assert bayes_posterior(F(1, 5), F(9, 10), F(1, 10)) == F(9, 13)
+    assert F(90, 100) * 200 == 180
+    sketch = bayes_posterior(F(2, 100), F(90, 100), F(10, 100))
+    assert sketch == F(9, 58) and F(18, 116) == sketch
+    print(f'bayes posteriors: WE1 {post1} ({float(post1):.3f}), WE2 {post2} ({float(post2):.4f}), WE3 {post3} ({float(post3):.3f})')
+    return post1, post2, post3
+
+
+def draw_bayes_rare():
+    """Lesson 08/01 worked example 3: prevalence 0.1% tree per 100,000."""
+    from fractions import Fraction as F
+    assert bayes_posterior(F(1, 1000), F(95, 100), F(2, 100)) == F(95, 2093)
+    s = Svg(720, 360, 'A probability tree per 100000 people for prevalence one in a thousand, sensitivity 95 per cent and '
+                      'false-positive rate 2 per cent: 100 diseased give 95 true positives, 99900 healthy give 1998 false '
+                      'positives, posterior 95 in 2093, about 4 point 5 per cent')
+    s.text(360, 34, 'per 100,000: prevalence 0.1%, sensitivity 95%, false-positive rate 2%', size=13, weight='bold')
+    for txt, x, y, fill in [('diseased: 100', 115, 190, BLUE), ('healthy: 99,900', 115, 270, BLUE),
+                            ('test + : 95', 520, 120, GREEN), ('test − : 5', 520, 180, RED),
+                            ('test + : 1,998', 520, 240, RED), ('test − : 97,902', 520, 300, GREEN)]:
+        s.rect(x - 85, y - 18, 180, 36, fill, stroke=INK, width=1.2)
+        s.text(x, y + 5, txt, size=12, weight='bold')
+    for (x1, y1, x2, y2) in [(200, 190, 435, 120), (200, 190, 435, 180), (200, 270, 435, 240), (200, 270, 435, 300)]:
+        s.line(x1, y1, x2, y2, color=INK, width=1.6)
+    s.text(360, 344, 'P(disease | +) = 95 / (95 + 1,998) — about 4.5 per cent', size=13, weight='bold')
+    s.save('lg-bayes-rare.svg', OUT)
+
+
+def draw_bayes_pictures():
+    from fractions import Fraction as F
+    p1, p2, p3 = check_bayes()
+    # tree per 10,000
+    s = Svg(720, 380, 'A probability tree for the test example out of 10000 people: 100 diseased give 99 true positives and 1 '
+                      'false negative, 9900 healthy give 495 false positives and 9405 true negatives, so a positive result is '
+                      'a true disease only 99 times in 594')
+    s.text(360, 34, 'per 10,000 people: prevalence 1%, sensitivity 99%, false-positive rate 5%', size=13, weight='bold')
+    branches = [('diseased: 100', 115, 200, BLUE), ('healthy: 9,900', 115, 280, BLUE)]
+    leaves = [('test + : 99', 520, 130, GREEN), ('test − : 1', 520, 190, RED),
+              ('test + : 495', 520, 250, RED), ('test − : 9,405', 520, 310, GREEN)]
+    for txt, x, y, fill in branches + leaves:
+        s.rect(x - 80, y - 18, 170, 36, fill, stroke=INK, width=1.2)
+        s.text(x, y + 5, txt, size=12, weight='bold')
+    s.line(200, 200, 435, 130, color=INK, width=1.6)
+    s.line(200, 200, 435, 190, color=INK, width=1.6)
+    s.line(200, 280, 435, 250, color=INK, width=1.6)
+    s.line(200, 280, 435, 310, color=INK, width=1.6)
+    s.text(360, 360, 'P(disease | +) = 99 / (99 + 495) = 1/6 — about 17 per cent, not 99', size=13, weight='bold')
+    s.save('lg-bayes-tree.svg', OUT)
+
+    s = Svg(720, 320, 'Posterior probability bars: the 1 per cent prior, 1/6 after one positive test, and 99/124 after a '
+                      'second independent positive test')
+    vals = [('prior 1%', F(1, 100)), ('after one +', p1), ('after two +', p3)]
+    for i, (lab, v) in enumerate(vals):
+        y = 60 + i * 72
+        s.text(190, y + 28, lab, size=13, anchor='end')
+        s.rect(200, y, float(v) * 560, 38, ORANGE if i else BLUE, stroke=INK, width=1.2)
+        s.text(200 + float(v) * 560 + 10, y + 26, f'{float(v):.3f}'.rstrip('0').rstrip('.') if v != p1 else '1/6 ≈ 0.167',
+               size=13, weight='bold', anchor='start')
+    s.text(360, 292, 'each independent positive test multiplies the odds; the prior is never skipped', size=12, color='#374151')
+    s.save('lg-bayes-bars.svg', OUT)
+
+    joint = {('rain', 'clouds'): 180, ('rain', 'clear'): 20, ('dry', 'clouds'): 320, ('dry', 'clear'): 480}
+    s = Svg(680, 340, 'A joint frequency table over 1000 days: rain and clouds 180, rain and clear 20, dry and clouds 320, '
+                      'dry and clear 480, giving P(rain given clouds) 9/25 and P(clouds given rain) 9/10')
+    headers = ['', 'clouds', 'clear sky', 'row total']
+    rows = [['rain', '180', '20', '200'], ['dry', '320', '480', '800'], ['column total', '500', '500', '1000']]
+    for j, htxt in enumerate(headers):
+        s.rect(120 + j * 140, 50, 132, 36, '#e5e7eb', stroke=INK, width=1.1)
+        s.text(120 + j * 140 + 66, 73, htxt, size=12, weight='bold')
+    for i, row in enumerate(rows):
+        for j, txt in enumerate(row):
+            fill = GREEN if (i, j) == (0, 1) else '#ffffff'
+            s.rect(120 + j * 140, 90 + i * 44, 132, 40, fill, stroke=INK, width=1.1)
+            s.text(120 + j * 140 + 66, 115 + i * 44, txt, size=13, weight='bold' if i == 2 or j == 0 else 'normal')
+    s.text(340, 252, 'P(rain | clouds) = 180/500 = 9/25, but P(clouds | rain) = 180/200 = 9/10', size=13, weight='bold')
+    s.text(340, 280, 'conditioning is not symmetric: the two directions answer different questions', size=12, color='#374151')
+    s.save('lg-joint-table.svg', OUT)
+
+    s = Svg(700, 340, 'Answer probability tree per 1000 people for prevalence 2 per cent, sensitivity 90 per cent and '
+                      'false-positive rate 10 per cent: 20 diseased give 18 true positives, 980 healthy give 98 false '
+                      'positives, posterior 18 in 116')
+    branches2 = [('diseased: 20', 115, 180, BLUE), ('healthy: 980', 115, 260, BLUE)]
+    leaves2 = [('test + : 18', 520, 110, GREEN), ('test − : 2', 520, 170, RED),
+               ('test + : 98', 520, 230, RED), ('test − : 882', 520, 290, GREEN)]
+    for txt, x, y, fill in branches2 + leaves2:
+        s.rect(x - 80, y - 18, 170, 36, fill, stroke=INK, width=1.2)
+        s.text(x, y + 5, txt, size=12, weight='bold')
+    for (x1, y1, x2, y2) in [(200, 180, 435, 110), (200, 180, 435, 170), (200, 260, 435, 230), (200, 260, 435, 290)]:
+        s.line(x1, y1, x2, y2, color=INK, width=1.6)
+    s.text(350, 330, 'P(disease | +) = 18 / 116 = 9/58 — about 16 per cent', size=13, weight='bold')
+    s.save('lg-bayes-sketch.svg', OUT)
+
+
+# ---------- lesson 08/02 certainty factors ----------
+
+def cf_combine(x, y):
+    from fractions import Fraction as F
+    if x >= 0 and y >= 0:
+        return x + y - x * y
+    if x <= 0 and y <= 0:
+        return x + y + x * y
+    return (x + y) / (1 - min(abs(x), abs(y)))
+
+
+def check_cf():
+    from fractions import Fraction as F
+    r1_premise = min(F(9, 10), F(7, 10))
+    r1 = F(4, 5) * r1_premise
+    assert r1_premise == F(7, 10) and r1 == F(14, 25)
+    r2 = F(9, 10) * F(8, 10)
+    assert r2 == F(18, 25)
+    combined = cf_combine(r1, r2)
+    assert combined == F(548, 625)
+    after_neg = cf_combine(combined, F(-3, 5))
+    assert after_neg == F(173, 250)
+    # OR / NOT example
+    assert max(F(8, 10), F(1, 2)) * F(9, 10) == F(18, 25)
+    assert -F(-4, 5) * F(3, 4) == F(3, 5)
+    # quiz numbers
+    assert cf_combine(F(1, 2), F(1, 2)) == F(3, 4)
+    assert cf_combine(F(-4, 10), F(-3, 10)) == F(-29, 50)
+    assert cf_combine(F(6, 10), F(-3, 10)) == F(3, 7)
+    assert cf_combine(F(7, 10), F(6, 10)) == F(22, 25)   # bank question
+    print(f'CF values: R1 {r1} ({float(r1):.4f}), combined {combined} ({float(combined):.4f}), after negative {after_neg} ({float(after_neg):.4f})')
+    return r1, r2, combined, after_neg
+
+
+def draw_cf_pictures():
+    from fractions import Fraction as F
+    r1, r2, combined, after_neg = check_cf()
+    def scale(s, x0, y, label, marks):
+        s.line(x0, y, x0 + 520, y, color=INK, width=2.2)
+        for v, txt in marks:
+            mx = x0 + (float(v) + 1) / 2 * 520
+            s.line(mx, y - 8, mx, y + 8, color=INK, width=1.6)
+            s.text(mx, y - 14, txt, size=11, color='#374151')
+        s.text(x0 - 12, y + 5, label, size=12, weight='bold', anchor='end')
+        s.text(x0 + 540, y + 5, '', size=12)
+    s = Svg(760, 300, 'A certainty factor scale from minus 1 to plus 1 with the flu conclusion from rule R1 marked at 14/25: '
+                      'premise strength 7/10 from the weaker of fever 9/10 and cough 7/10, times rule strength 4/5')
+    scale(s, 130, 90, 'CF(flu)', [(F(-1), '-1'), (F(0), '0'), (F(1), '1')])
+    mx = 130 + (float(r1) + 1) / 2 * 520
+    s.circle(mx, 90, 9, ORANGE, stroke=INK)
+    s.text(mx, 66, 'R1: 0.56', size=13, weight='bold', color='#b45309')
+    s.text(380, 140, 'AND takes the minimum premise: min(0.9, 0.7) = 0.7, times rule strength 0.8 gives 0.56', size=12)
+    s.text(380, 190, 'R2 (lab test): 0.9 × 0.8 = 0.72', size=13, weight='bold')
+    s.text(380, 220, 'two rules, one conclusion — combined next', size=12, color='#374151')
+    s.save('lg-cf-rule.svg', OUT)
+
+    s = Svg(720, 340, 'Premise combination: AND takes the minimum certainty factor, OR takes the maximum, and NOT negates; '
+                      'examples give allergy 0.72 from max(0.8, 0.5) times 0.9 and a rest conclusion 0.6 from not fever')
+    rows = [('fever 0.9 AND cough 0.7 → min', F(7, 10), '0.7'),
+            ('pollen 0.8 OR dust 0.5 → max', F(4, 5), '0.8'),
+            ('NOT fever, CF(fever) = −0.8', F(4, 5), '0.8')]
+    for i, (lab, v, txt) in enumerate(rows):
+        y = 70 + i * 84
+        s.text(330, y + 22, lab, size=12, anchor='end')
+        s.rect(340, y, float(v) * 320, 30, ORANGE if i else BLUE, stroke=INK, width=1.2)
+        s.text(340 + float(v) * 320 + 10, y + 21, txt, size=13, weight='bold', anchor='start')
+    s.text(360, 320, 'AND is only as sure as its weakest premise; OR needs only its strongest', size=12, color='#374151')
+    s.save('lg-cf-andor.svg', OUT)
+
+    s = Svg(720, 320, 'Combining two positive certainty factors for flu, 0.56 and 0.72, by x plus y minus x times y gives '
+                      '548/625, about 0.88: stronger than either alone, never reaching 1')
+    for i, (lab, v, txt) in enumerate([('R1 alone', r1, '0.56'), ('R2 alone', r2, '0.72'), ('combined', combined, '0.8768')]):
+        y = 60 + i * 76
+        s.text(180, y + 24, lab, size=13, anchor='end')
+        s.rect(190, y, float(v) * 480, 34, GREEN if i == 2 else BLUE, stroke=INK, width=1.2)
+        s.text(190 + float(v) * 480 + 10, y + 23, txt, size=13, weight='bold', anchor='start')
+    s.text(360, 296, 'both positive: x + y − xy — corroboration helps, with diminishing returns', size=12, color='#374151')
+    s.save('lg-cf-combine.svg', OUT)
+
+    s = Svg(720, 320, 'Combining a positive certainty factor 548/625 for flu with a negative test at minus 3/5 by the '
+                      'opposite-sign rule gives 173/250, about 0.69: the conclusion weakens but does not vanish')
+    scale(s, 120, 90, 'CF(flu)', [(F(-1), '-1'), (F(0), '0'), (F(1), '1')])
+    for v, lab, col, dx, anch in [(combined, 'before: 0.8768', ORANGE, 12, 'start'), (after_neg, 'after: 0.692', '#059669', -12, 'end')]:
+        mx = 120 + (float(v) + 1) / 2 * 520
+        s.circle(mx, 90, 9, col, stroke=INK)
+        s.text(mx + dx, 66, lab, size=12, weight='bold', color=col, anchor=anch)
+    s.text(360, 150, 'opposite signs: (x + y) / (1 − min(|x|, |y|)) — the nearer-to-certain side pulls harder', size=12)
+    s.text(360, 200, 'a negative test at −0.6 lowers 0.8768 to 0.692; it does not erase the positive evidence', size=12, color='#374151')
+    s.save('lg-cf-opposite.svg', OUT)
+
+    assert cf_combine(F(1, 2), F(1, 2)) == F(3, 4)
+    s = Svg(680, 320, 'Answer evidence tree combining two certainty factors 0.5 and 0.5 for the same conclusion by '
+                      'x plus y minus x times y, giving 0.75')
+    tree = ('combined CF(F) = 0.75', [('evidence A: 0.5', []), ('evidence B: 0.5', [])])
+    draw_proof_tree(s, tree, 340, 60)
+    s.text(340, 270, '0.5 + 0.5 − 0.5×0.5 = 0.75: two half-strength evidences corroborate', size=12, weight='bold')
+    s.save('lg-cf-tree.svg', OUT)
+
+
+# ---------- lesson 08/03 fuzzy sets ----------
+
+def trimf(x, a, b, c):
+    from fractions import Fraction as F
+    if x <= a or x >= c:
+        return F(0)
+    if x <= b:
+        return (x - a) / (b - a) if b > a else F(1)
+    return (c - x) / (c - b) if c > b else F(1)
+
+
+def trapmf(x, a, b, c, d):
+    from fractions import Fraction as F
+    if x <= a or x >= d:
+        return F(0)
+    if x < b:
+        return (x - a) / (b - a)
+    if x <= c:
+        return F(1)
+    return (d - x) / (d - c)
+
+
+def fuzzy_centroid(values, mus):
+    from fractions import Fraction as F
+    return sum(v * m for v, m in zip(values, mus)) / sum(mus)
+
+
+def check_fuzzy():
+    from fractions import Fraction as F
+    assert trimf(F(35, 2), F(10), F(25), F(40)) == F(1, 2)
+    assert trimf(F(28), F(10), F(25), F(40)) == F(4, 5)
+    assert trimf(F(25), F(10), F(25), F(40)) == 1 and trimf(F(10), F(10), F(25), F(40)) == 0
+    assert trimf(F(20), F(10), F(25), F(40)) == F(2, 3)
+    assert trapmf(F(20), F(18), F(22), F(26), F(30)) == F(1, 2)
+    assert trapmf(F(24), F(18), F(22), F(26), F(30)) == 1
+    assert trapmf(F(28), F(18), F(22), F(26), F(30)) == F(1, 2)
+    assert trimf(F(20), F(-10), F(0), F(15)) == 0
+    assert min(trimf(F(20), F(10), F(25), F(40)), trimf(F(20), F(-10), F(0), F(15))) == 0
+    assert fuzzy_centroid([F(0), F(5), F(10)], [F(1, 2), F(1), F(1, 2)]) == 5
+    values = [F(v) for v in (0, 2, 4, 6, 8, 10)]
+    high = [trimf(v, F(4), F(8), F(12)) for v in values]
+    assert high == [F(0), F(0), F(0), F(1, 2), F(1), F(1, 2)]
+    alpha1 = trimf(F(28), F(10), F(25), F(40))
+    clipped1 = [min(m, alpha1) for m in high]
+    assert clipped1 == [F(0), F(0), F(0), F(1, 2), F(4, 5), F(1, 2)]
+    cent1 = fuzzy_centroid(values, clipped1)
+    med = [trimf(v, F(0), F(4), F(8)) for v in values]
+    assert med == [F(0), F(1, 2), F(1), F(1, 2), F(0), F(0)]
+    alpha2 = F(3, 5)
+    clipped2 = [min(m, alpha2) for m in med]
+    agg = [max(a, b) for a, b in zip(clipped1, clipped2)]
+    assert agg == [F(0), F(1, 2), F(3, 5), F(1, 2), F(4, 5), F(1, 2)]
+    cent2 = fuzzy_centroid(values, agg)
+    assert cent2 == F(178, 29) and fuzzy_centroid(values, clipped1) == 8
+    print(f'fuzzy: hot(28)={alpha1}, centroid1={cent1} ({float(cent1):.3f}), aggregated centroid={cent2} ({float(cent2):.3f})')
+    return clipped1, agg, cent2
+
+
+def draw_fuzzy_pictures():
+    from fractions import Fraction as F
+    clipped1, agg, cent2 = check_fuzzy()
+    def curve(s, fn, x0, x1, ybase, ytop, gx0, gx1, color):
+        pts = []
+        for i in range(61):
+            x = gx0 + (gx1 - gx0) * i / 60
+            xv = x0 + (x1 - x0) * i / 60
+            y = ybase - float(fn(xv)) * (ybase - ytop)
+            pts.append(f'{x:.0f} {y:.0f}')
+        s.path('M ' + ' L '.join(pts), color, width=2.8)
+    # hot triangle
+    s = Svg(720, 340, 'The triangular membership function hot with corners at 10, 25 and 40 degrees: membership 0 at 10, '
+                      '1 at 25, 0 at 40, one half at 17 point 5 and four fifths at 28')
+    gx0, gx1, yb, yt = 90, 660, 280, 60
+    def GX(x): return gx0 + (float(x - 0) / 50) * (gx1 - gx0)
+    def GY(m): return yb - float(m) * (yb - yt)
+    s.line(gx0, yb, gx1, yb, color=INK, width=1.5)
+    s.line(gx0, yt - 16, gx0, yb, color='#9ca3af', width=1.2)
+    for xv in (10, 25, 40):
+        s.line(GX(F(xv)), yb, GX(F(xv)), yb + 8, color=INK, width=1.4)
+        s.text(GX(F(xv)), yb + 26, str(xv), size=12)
+    curve(s, lambda x: trimf(x, F(10), F(25), F(40)), F(0), F(50), yb, yt, gx0, gx1, ORANGE)
+    for xv, mv in [(F(35, 2), F(1, 2)), (F(28), F(4, 5))]:
+        s.circle(GX(xv), GY(mv), 5, '#b45309')
+    s.text(GX(F(35, 2)) - 10, GY(F(1, 2)) - 12, '17.5 → 0.5', size=12, weight='bold', anchor='end')
+    s.text(GX(F(28)) + 12, GY(F(4, 5)) - 4, '28 → 0.8', size=12, weight='bold', color='#b45309', anchor='start')
+    s.text(360, 326, 'temperature (°C) against membership in hot', size=12, color='#374151')
+    s.save('lg-fuzzy-tri.svg', OUT)
+
+    s = Svg(720, 340, 'The trapezoidal membership function comfortable with corners at 18, 22, 26 and 30 degrees: rising to 1 '
+                      'between 22 and 26, one half at 20 and at 28, zero outside 18 to 30')
+    curve(s, lambda x: trapmf(x, F(18), F(22), F(26), F(30)), F(0), F(50), yb, yt, gx0, gx1, '#059669')
+    s.line(gx0, yb, gx1, yb, color=INK, width=1.5)
+    for xv in (18, 22, 26, 30):
+        s.line(GX(F(xv)), yb, GX(F(xv)), yb + 8, color=INK, width=1.4)
+        s.text(GX(F(xv)), yb + 26, str(xv), size=12)
+    s.text(360, 326, 'temperature (°C) against membership in comfortable', size=12, color='#374151')
+    s.save('lg-fuzzy-trap.svg', OUT)
+
+    s = Svg(720, 340, 'Fuzzy operators on two membership curves: AND as the pointwise minimum, OR as the pointwise maximum, and '
+                      'NOT as one minus membership, shown by their values at the marked temperatures')
+    hot = lambda x: trimf(x, F(10), F(25), F(40))
+    cold = lambda x: trimf(x, F(-10), F(0), F(15))
+    curve(s, hot, F(0), F(50), yb, yt, gx0, gx1, ORANGE)
+    curve(s, cold, F(0), F(50), yb, yt, gx0, gx1, BLUE)
+    curve(s, lambda x: min(hot(x), cold(x)), F(0), F(50), yb, yt, gx0, gx1, '#059669')
+    curve(s, lambda x: max(hot(x), cold(x)), F(0), F(50), yb, yt, gx0, gx1, '#7c3aed')
+    s.line(gx0, yb, gx1, yb, color=INK, width=1.5)
+    s.text(120, 80, 'hot', size=13, weight='bold', color='#b45309')
+    s.text(120, 104, 'cold', size=13, weight='bold', color='#1d4ed8')
+    s.text(120, 128, 'AND = min (green)', size=12, weight='bold', color='#047857')
+    s.text(120, 152, 'OR = max (purple)', size=12, weight='bold', color='#6d28d9')
+    s.text(360, 326, 'temperature (°C); NOT(x) = 1 − membership(x) flips a curve vertically', size=12, color='#374151')
+    s.save('lg-fuzzy-ops.svg', OUT)
+
+    s = Svg(760, 380, f'Fuzzy inference on a six-point speed grid: rule 1 clipped at firing strength four fifths, rule 2 clipped '
+                      f'at three fifths, aggregated by maximum, with centroid at {cent2}, about {float(cent2):.2f}')
+    values = [0, 2, 4, 6, 8, 10]
+    for i, v in enumerate(values):
+        x = 110 + i * 100
+        s.rect(x, 300 - float(clipped1[i]) * 180, 34, float(clipped1[i]) * 180, BLUE, stroke=INK, width=1.1)
+        s.rect(x + 40, 300 - float(agg[i]) * 180, 34, float(agg[i]) * 180, ORANGE, stroke=INK, width=1.1)
+        s.text(x + 37, 324, str(v), size=12)
+    s.line(90, 300, 700, 300, color=INK, width=1.5)
+    cx = 110 + float(cent2) / 2 * 100
+    s.line(cx, 70, cx, 300, color='#b91c1c', width=2.2, dash='6 4')
+    s.text(cx - 10, 56, f'centroid {float(cent2):.2f}', size=13, weight='bold', color='#b91c1c', anchor='end')
+    s.rect(430, 24, 14, 14, BLUE, stroke=INK)
+    s.text(450, 36, 'rule 1 clipped at 0.8', size=12, anchor='start')
+    s.rect(430, 48, 14, 14, ORANGE, stroke=INK)
+    s.text(450, 60, 'aggregated (max)', size=12, anchor='start')
+    s.text(380, 356, f'fan speed level against membership; the answer is the centroid, about {float(cent2):.2f}', size=12, color='#374151')
+    s.save('lg-fuzzy-inference.svg', OUT)
+
+    assert trimf(F(20), F(10), F(25), F(40)) == F(2, 3)
+    s = Svg(640, 320, 'Answer membership of 20 degrees in the hot triangle with corners 10, 25 and 40, marked at two thirds '
+                      'on the rising side')
+    curve(s, lambda x: trimf(x, F(10), F(25), F(40)), F(0), F(50), 260, 50, 80, 600, ORANGE)
+    s.line(80, 260, 600, 260, color=INK, width=1.5)
+    mx = 80 + float(F(20)) / 50 * 520
+    my = 260 - float(F(2, 3)) * 210
+    s.circle(mx, my, 6, '#b45309')
+    s.line(mx, my, mx, 260, color='#b45309', width=1.4, dash='5 4')
+    s.text(mx + 12, my - 8, '20 °C → 2/3', size=13, weight='bold', color='#b45309', anchor='start')
+    s.text(320, 298, 'temperature (°C) against membership in hot', size=12, color='#374151')
+    s.save('lg-fuzzy-sketch.svg', OUT)
+
+
+def check_bank_wave26():
+    from fractions import Fraction as F
+    # section 06 Q1: true-row count of (Q or not P) -> not R
+    f = ('imp', ('or', Q, ('not', P)), ('not', R))
+    count = sum(v for _, v in tt_rows(f, [P, Q, R]))
+    facts = {('P', 'a'), ('Q', 'a'), ('Q', 'b')}
+    rules = [((('Q', '?x'),), ('R', '?x')), ((('R', 'a'),), ('S', 'a'))]
+    rounds, final = fc_rounds(facts, rules)
+    sub = unify(('ancestor', 'X', ('parent', 'Y')), ('ancestor', ('father', 'bob'), ('parent', 'ann')))
+    assert sub == {'X': ('father', 'bob'), 'Y': 'ann'}
+    plan, _, exp_bfs = plan_bfs(PLAN_INIT, frozenset({'On(a,c)'}))
+    ok, bad, _ = plan_validate(PLAN_INIT, ['pickup(a)'])
+    assert not ok and bad == 1
+    assert bayes_posterior(F(2, 100), F(90, 100), F(10, 100)) == F(9, 58)
+    assert cf_combine(F(7, 10), F(6, 10)) == F(22, 25)
+    assert trimf(F(20), F(10), F(25), F(40)) == F(2, 3)
+    assert min(trimf(F(20), F(10), F(25), F(40)), F(1)) == F(2, 3)
+    print(f'bank wave26: Q1 true rows={count}; FC rounds={[sorted(r) for r in rounds]}; unify X={render(sub["X"])}, Y={render(sub["Y"])}')
+    print(f'bank section07 plan to On(a,c): {plan} expanded={exp_bfs}')
+    return count, plan, exp_bfs
+
+
+def draw_cond_schematics():
+    """Lesson 08/01 teaching bites: conditioning as a restricted pile, and Bayes' rule labelled."""
+    from fractions import Fraction as F
+    assert F(180, 500) == F(9, 25) and bayes_posterior(F(1, 100), F(99, 100), F(5, 100)) == F(1, 6)
+    s = Svg(720, 300, 'Conditioning as restricting the pile: of 1000 days, 500 are cloudy and 180 of those are rainy, so '
+                      'P(rain given clouds) is 180 of the 500 cloudy days, 9/25')
+    s.rect(60, 60, 300, 150, BLUE, stroke=INK, width=1.3)
+    s.text(210, 86, 'all days: 1,000', size=13, weight='bold')
+    s.rect(90, 104, 240, 86, GREEN, stroke=INK, width=1.4)
+    s.text(210, 132, 'cloudy days: 500', size=13, weight='bold')
+    s.text(210, 160, 'rainy and cloudy: 180', size=12, weight='bold', color='#047857')
+    s.text(600, 130, 'P(rain | clouds)', size=14, weight='bold')
+    s.text(600, 156, '= 180 / 500 = 9/25', size=13, color='#047857')
+    s.line(365, 135, 470, 135, color=INK, width=2)
+    s.text(360, 252, 'conditioning throws away the clear days, then counts within what remains', size=12, color='#374151')
+    s.save('lg-cond-pile.svg', OUT)
+
+    s = Svg(720, 320, 'Bayes rule labelled with the medical test numbers: prior 1/100 times sensitivity 99/100 over the sum of '
+                      'true-positive and false-positive terms gives posterior 1/6')
+    boxes = [('prior\nP(D) = 1/100', 40), ('sensitivity\nP(+|D) = 99/100', 210),
+             ('false positives\nP(+|¬D) = 5/100', 400)]
+    for txt, x in boxes:
+        s.rect(x, 60, 160, 64, BLUE, stroke=INK, width=1.2)
+        for j, ln in enumerate(txt.split('\n')):
+            s.text(x + 80, 88 + j * 18, ln, size=12, weight='bold' if j == 0 else 'normal')
+    s.text(360, 168, 'posterior = (sensitivity × prior) / (sensitivity × prior + false-positive rate × (1 − prior))', size=13, weight='bold')
+    s.rect(200, 196, 320, 54, GREEN, stroke=INK, width=1.4)
+    s.text(360, 228, 'P(D | +) = 1/6', size=17, weight='bold')
+    s.save('lg-bayes-formula.svg', OUT)
+
+
 if __name__ == '__main__':
     check_prop()
     check_model()
@@ -1545,3 +1966,12 @@ if __name__ == '__main__':
     draw_sketch_pictures()
     draw_dcg_second_parse()
     draw_expert_missing()
+    check_bayes()
+    draw_bayes_pictures()
+    draw_bayes_rare()
+    draw_cond_schematics()
+    check_cf()
+    draw_cf_pictures()
+    check_fuzzy()
+    draw_fuzzy_pictures()
+    check_bank_wave26()

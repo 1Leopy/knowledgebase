@@ -9,7 +9,7 @@ Extra practice questions for the Artificial Intelligence subject, grouped by sec
 
 **How to use this:** when you finish a section, try its questions closed-book, on paper, with a calculator. Open the solution only after you have an answer, then compare step by step. For timed practice on the real SSG 518 paper, sit [[artificial-intelligence/mock-exam-1|SSG 518 Mock Exam 1]].
 
-**Where the questions come from:** the older SSG 503 (Artificial Intelligence) papers, 2012/13, 2014/15, 2015/16, 2016/17, 2017/18 and 2019/20, marked "SSG 503" with their year. SSG 503 was the course before SSG 518, with the same lecturers' topics. Questions it asked that aren't on the SSG 518 outline (speech recognition, speech feature vectors, morphemes and parsing) are left out. The **2026 SSG 518 class test** has its own section. Questions marked **(from the lessons)** were written from the lessons, with fresh numbers, so every written section has practice beyond the past papers. Sections 06 to 08 (logic, planning, uncertainty) get questions once their lessons are written.
+**Where the questions come from:** the older SSG 503 (Artificial Intelligence) papers, 2012/13, 2014/15, 2015/16, 2016/17, 2017/18 and 2019/20, marked "SSG 503" with their year. SSG 503 was the course before SSG 518, with the same lecturers' topics. Questions it asked that aren't on the SSG 518 outline (speech recognition, speech feature vectors, morphemes and parsing) are left out. The **2026 SSG 518 class test** has its own section. Questions marked **(from the lessons)** were written from the lessons, with fresh numbers, so every written section has practice beyond the past papers. Sections 06 to 08 (logic, planning, uncertainty) were added once their lessons were written, also with fresh numbers and marked (from the lessons).
 
 **One of the papers' tables is broken**, and the solution shows what to do: the 2019/20 entropy table adds up to 2. In an exam, say so in one line, state the fix you're using, and carry on.
 
@@ -322,7 +322,7 @@ Leaves examined: H, I, J, L, M (5 of 8). The cut at E is a **beta cut** (a MAX n
 
 (b) The first MIN node examines all three leaves and returns 4, so the root has $\alpha = 4$. At the second, leaf 3 makes its $\beta = 3 \le \alpha$: MIN will give at most 3, which MAX already beats, so **8 and 6 are pruned**. At the third, 5 gives $\beta = 5$ (no prune), then 2 gives $\beta = 2 \le 4$, so **10 is pruned**. Three of nine leaves skipped, and the root is still 4.
 
-![A two-level game tree: a MAX root over three MIN nodes with leaves 4, 7, 9; 3, 8, 6; and 5, 2, 10. The MIN values are 4, at most 3 and at most 2, so the root is 4; leaves 8 and 6 and leaf 10 are pruned and greyed out.](images/qb-lessons-alphabeta.svg)
+![A two-level game tree: a MAX root over three MIN nodes with leaves 4, 7, 9; 3, 8, 6; and 5, 2, 10; the MIN values are 4, at most 3 and at most 2, so the root is 4; leaves 8 and 6 and leaf 10 are pruned and greyed out.](images/qb-lessons-alphabeta.svg)
 
 See [[artificial-intelligence/04-adversarial-search/05-alpha-beta-pruning-1|Alpha-Beta Pruning 1]].
 
@@ -414,6 +414,123 @@ See [[artificial-intelligence/05-constraint-satisfaction/01-constraint-satisfact
 3. Tens: T + G = 2 + G must give U with a carry of 1, so $2 + G = 10 + U$, which means $G \ge 8$. G = 9 gives U = 1, already taken by O. So **G = 8, U = 0**.
 
 Check: $21 + 81 = 102$. It's the only solution. See [[artificial-intelligence/05-constraint-satisfaction/02-cryptarithmetic-1|Cryptarithmetic 1]].
+
+</details>
+
+## 06. Logic and Knowledge
+
+Propositional and first-order logic, inference, Prolog-shaped traces, applications, Lisp and expert systems.
+
+### Truth-table count for an implication (from the lessons)
+
+**For the formula $(Q \vee \neg P) \to \neg R$ over $P$, $Q$ and $R$, in how many of the 8 rows is it true? Count by cases, showing the false rows.**
+
+<details><summary>Solution</summary>
+
+The implication is false only where the antecedent is true and $\neg R$ is false, i.e. where $R$ is true and $Q \vee \neg P$ is true. With $R$ true there are 4 rows over $P, Q$: (true, true) gives antecedent true; (true, false) gives false; (false, true) gives true; (false, false) gives true via $\neg P$. So 3 of those 4 rows are false, 1 is true. With $R$ false the consequent $\neg R$ is true, so all 4 rows are true whatever the antecedent. Total: $1 + 4 = \mathbf{5}$ true rows of 8.
+
+**Revise:** [[artificial-intelligence/06-logic-and-knowledge/01-representing-knowledge|Representing Knowledge]]
+
+</details>
+
+### Forward chaining rounds (from the lessons)
+
+**Facts: $P(a)$, $Q(a)$, $Q(b)$. Rules: $Q(x) \to R(x)$ and $R(a) \to S(a)$. Run forward chaining to its fixpoint: what is derived in each round, and when does it stop?**
+
+<details><summary>Solution</summary>
+
+Round 1: the first rule matches $Q(a)$ and $Q(b)$, deriving $R(a)$ and $R(b)$. Round 2: the second rule now matches $R(a)$, deriving $S(a)$; nothing else new matches. Round 3 derives nothing, so chaining stops with $S(a)$ derived — in 2 deriving rounds. Note $R(b)$ fires no second rule, because the second rule names $a$ specifically.
+
+**Revise:** [[artificial-intelligence/06-logic-and-knowledge/03-reasoning-with-knowledge|Reasoning with Knowledge]]
+
+</details>
+
+### One unification, nested (from the lessons)
+
+**Unify $\text{ancestor}(X, \text{parent}(Y))$ with $\text{ancestor}(\text{father}(\text{bob}), \text{parent}(\text{ann}))$. Give the substitution, and check by applying it.**
+
+<details><summary>Solution</summary>
+
+Functors match, so unify arguments pairwise threading one substitution: $X$ against $\text{father}(\text{bob})$ binds $X = \text{father}(\text{bob})$; $\text{parent}(Y)$ against $\text{parent}(\text{ann})$ binds $Y = \text{ann}$. Applying $\{X = \text{father}(\text{bob}), Y = \text{ann}\}$ to the first atom gives $\text{ancestor}(\text{father}(\text{bob}), \text{parent}(\text{ann}))$, identical to the second — unification succeeds with that substitution.
+
+**Revise:** [[artificial-intelligence/06-logic-and-knowledge/04-logic-programming|Logic Programming]]
+
+</details>
+
+## 07. Planning
+
+States, STRIPS-style operators and searching for a plan.
+
+### A shorter tower goal (from the lessons)
+
+**From the lesson's initial blocks state ($\text{On}(c,a)$, $\text{OnTable}(a)$, $\text{OnTable}(b)$, $\text{Clear}(b)$, $\text{Clear}(c)$, $\text{HandEmpty}$), find a plan for the single goal $\text{On}(a,c)$ alone. Give the operators in order, checking each step's preconditions.**
+
+<details><summary>Solution</summary>
+
+1. `unstack(c,a)`: `On(c,a)`, `Clear(c)` and an empty hand all hold. Now holding c, and a is clear.
+2. `putdown(c)`: holding c, so legal. C is on the table; hand empty.
+3. `pickup(a)`: a is clear and the hand is empty, so legal. Now holding a.
+4. `stack(a,c)`: holding a, and c is clear on the table, so legal. `On(a,c)` holds — the goal, reached in 4 operators.
+
+Breadth-first search over states finds this plan expanding 23 states, confirming nothing shorter works (a must be freed from c, put beside it, then stacked).
+
+**Revise:** [[artificial-intelligence/07-planning/01-planning|Planning]]
+
+</details>
+
+### Rejecting an illegal first step (from the lessons)
+
+**A proposed plan begins with `pickup(a)` from the initial state above. Is the plan legal? If not, state the step at which validation rejects it and the precondition that fails.**
+
+<details><summary>Solution</summary>
+
+Illegal at step 1. `pickup(a)` needs `Clear(a)` and an empty hand; the hand is empty, but `Clear(a)` is false because `On(c,a)` — c sits on a. Validation rejects the plan immediately, before any later step can matter: c must come off a first (for example by `unstack(c,a)`).
+
+**Revise:** [[artificial-intelligence/07-planning/01-planning|Planning]]
+
+</details>
+
+## 08. Reasoning Under Uncertainty
+
+Bayes' rule, certainty factors, and fuzzy sets.
+
+### Bayes with a 2% prior (from the lessons)
+
+**A disease has prevalence 2%. A test has sensitivity 90% and a false-positive rate of 10%. A patient tests positive. Find $P(\text{disease} \mid +)$ by counting per 1,000 people.**
+
+<details><summary>Solution</summary>
+
+Per 1,000 people: diseased $1000 \times 2\% = 20$, of whom $90\%$ — 18 — test positive. Healthy: 980, of whom $10\%$ — 98 — also test positive. Positives total $18 + 98 = 116$, of which 18 are diseased:
+
+$$P(\text{disease} \mid +) = \frac{18}{116} = \frac{9}{58} \approx 0.155$$
+
+About 15.5% — despite a positive result from a 90%-sensitive test, because the healthy pile is so much larger. That gap between sensitivity and posterior is the base-rate effect.
+
+**Revise:** [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty|Reasoning Under Uncertainty]]
+
+</details>
+
+### Combining two certainty factors (from the lessons)
+
+**Two rules conclude the same proposition with certainty factors 0.7 and 0.6 (both positive). Combine them into one factor, stating the rule you use.**
+
+<details><summary>Solution</summary>
+
+Both positive, so corroboration combines by $x + y - xy$: $0.7 + 0.6 - 0.7 \times 0.6 = 1.3 - 0.42 = 0.88$. The combined factor 0.88 is stronger than either contribution alone and still below certainty 1, as the diminishing-returns form guarantees.
+
+**Revise:** [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors|Certainty Factors]]
+
+</details>
+
+### Membership and a clipped peak (from the lessons)
+
+**“Hot” is the triangle rising from 0 at 10°C to 1 at 25°C and falling to 0 at 40°C. A rule “if temperature is hot then fan speed is high” fires at 20°C onto an output set peaking at membership 1. Find the firing strength, and the clipped membership at that peak.**
+
+<details><summary>Solution</summary>
+
+At 20°C the temperature is on the rising side: $\mu_{\text{hot}}(20) = (20 - 10) / (25 - 10) = 10/15 = 2/3$. That is the firing strength $\alpha$. Clipping caps every output membership at $\alpha$, so at the peak (unclipped membership 1) the clipped value is $\min(1, 2/3) = 2/3$.
+
+**Revise:** [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets|Fuzzy Sets]]
 
 </details>
 
@@ -626,7 +743,7 @@ Other accepted examples: cellular automata, herds of animals, groupthink, a self
 | Increase size of existing home | 2 × 0.9 = 1.8 | 3 × 0.6 = 1.8 | 2 × 0.3 = 0.6 | **4.2** |
 | Reduce family size | 3 × 0.9 = 2.7 | 2 × 0.6 = 1.2 | 3 × 0.3 = 0.9 | 4.8 |
 
-![Weighted totals with LST 0.9, time 0.6 and cost 0.3, ranks 1 best: bigger home 4.5, storage 4.5, increase size 4.2, reduce family size 4.8. The shortest bar, increase size of existing home, wins.](images/qb-test26-housing.svg)
+![Weighted totals with LST 0.9, time 0.6 and cost 0.3, ranks 1 best: bigger home 4.5, storage 4.5, increase size 4.2, reduce family size 4.8; the shortest bar, increase size of existing home, wins.](images/qb-test26-housing.svg)
 
 **Answer: increase the size of the existing home (4.2).** It is never the best on any one criterion, but it is second best on the one that matters most and never the worst, so it has the lowest total.
 
@@ -683,4 +800,4 @@ You compare the two for every step: take the step only when its marginal benefit
 
 ## About this question bank
 
-The SSG 503 questions are copied from the papers, supplied as scans, with typos fixed. The leaf-classification chart is described in words because the original is a scan; its class centres are read off the chart and are approximate. Every calculation is computed and asserted by `scripts/diagrams/ai_question_bank.py` (run it from the vault root), which also draws the diagrams; the questions from the lessons, added 2026-12-08, are in its `check_new()`. First added 2026-11-26 with the 2025/26 SSG 518 paper in it; that paper is now [[artificial-intelligence/mock-exam-1|SSG 518 Mock Exam 1]].
+The SSG 503 questions are copied from the papers, supplied as scans, with typos fixed. The leaf-classification chart is described in words because the original is a scan; its class centres are read off the chart and are approximate. Every calculation is computed and asserted by `scripts/diagrams/ai_question_bank.py` (run it from the vault root), which also draws the diagrams; the questions from the lessons, added 2026-12-08, are in its `check_new()`. The §06–08 questions added 2026-12-13 are computed and asserted by `scripts/diagrams/ai_logic.py` instead, since their lessons' machinery lives there. First added 2026-11-26 with the 2025/26 SSG 518 paper in it; that paper is now [[artificial-intelligence/mock-exam-1|SSG 518 Mock Exam 1]].

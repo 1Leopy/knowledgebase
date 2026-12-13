@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img">
+<title>Bayes rule labelled with the medical test numbers: prior 1/100 times sensitivity 99/100 over the sum of true-positive and false-positive terms gives posterior 1/6</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="160.0" height="64.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="120.0" y="88.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">prior</text>
+<text x="120.0" y="106.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">P(D) = 1/100</text>
+<rect x="210.0" y="60.0" width="160.0" height="64.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="290.0" y="88.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">sensitivity</text>
+<text x="290.0" y="106.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">P(+|D) = 99/100</text>
+<rect x="400.0" y="60.0" width="160.0" height="64.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="480.0" y="88.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">false positives</text>
+<text x="480.0" y="106.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">P(+|¬D) = 5/100</text>
+<text x="360.0" y="168.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">posterior = (sensitivity × prior) / (sensitivity × prior + false-positive rate × (1 − prior))</text>
+<rect x="200.0" y="196.0" width="320.0" height="54.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="360.0" y="228.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P(D | +) = 1/6</text>
+</svg>

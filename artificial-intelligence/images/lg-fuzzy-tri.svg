@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img">
+<title>The triangular membership function hot with corners at 10, 25 and 40 degrees: membership 0 at 10, 1 at 25, 0 at 40, one half at 17 point 5 and four fifths at 28</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="280.0" x2="660.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="90.0" y1="44.0" x2="90.0" y2="280.0" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="204.0" y1="280.0" x2="204.0" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="204.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="375.0" y1="280.0" x2="375.0" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="375.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">25</text>
+<line x1="546.0" y1="280.0" x2="546.0" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="546.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">40</text>
+<path d="M 90 280 L 100 280 L 109 280 L 118 280 L 128 280 L 138 280 L 147 280 L 156 280 L 166 280 L 176 280 L 185 280 L 194 280 L 204 280 L 214 268 L 223 256 L 232 243 L 242 231 L 252 219 L 261 207 L 270 194 L 280 182 L 290 170 L 299 158 L 308 146 L 318 133 L 328 121 L 337 109 L 346 97 L 356 84 L 366 72 L 375 60 L 384 72 L 394 84 L 404 97 L 413 109 L 422 121 L 432 133 L 442 146 L 451 158 L 460 170 L 470 182 L 480 194 L 489 207 L 498 219 L 508 231 L 518 243 L 527 256 L 536 268 L 546 280 L 556 280 L 565 280 L 574 280 L 584 280 L 594 280 L 603 280 L 612 280 L 622 280 L 632 280 L 641 280 L 650 280 L 660 280" stroke="#f59e0b" stroke-width="2.8" fill="none"/>
+<circle cx="289.5" cy="170.0" r="5" fill="#b45309" stroke="none"/>
+<circle cx="409.2" cy="104.0" r="5" fill="#b45309" stroke="none"/>
+<text x="279.5" y="158.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">17.5 → 0.5</text>
+<text x="421.2" y="100.0" font-size="12" fill="#b45309" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">28 → 0.8</text>
+<text x="360.0" y="326.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">temperature (°C) against membership in hot</text>
+</svg>

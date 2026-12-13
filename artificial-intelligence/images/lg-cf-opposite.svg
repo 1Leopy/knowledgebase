@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img">
+<title>Combining a positive certainty factor 548/625 for flu with a negative test at minus 3/5 by the opposite-sign rule gives 173/250, about 0.69: the conclusion weakens but does not vanish</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="120.0" y1="90.0" x2="640.0" y2="90.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="120.0" y1="82.0" x2="120.0" y2="98.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="120.0" y="76.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="380.0" y1="82.0" x2="380.0" y2="98.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="380.0" y="76.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="640.0" y1="82.0" x2="640.0" y2="98.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="640.0" y="76.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<text x="108.0" y="95.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">CF(flu)</text>
+<text x="660.0" y="95.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif"></text>
+<circle cx="608.0" cy="90.0" r="9" fill="#f59e0b" stroke="#1f2933"/>
+<text x="620.0" y="66.0" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">before: 0.8768</text>
+<circle cx="559.9" cy="90.0" r="9" fill="#059669" stroke="#1f2933"/>
+<text x="547.9" y="66.0" font-size="12" fill="#059669" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">after: 0.692</text>
+<text x="360.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">opposite signs: (x + y) / (1 − min(|x|, |y|)) — the nearer-to-certain side pulls harder</text>
+<text x="360.0" y="200.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">a negative test at −0.6 lowers 0.8768 to 0.692; it does not erase the positive evidence</text>
+</svg>

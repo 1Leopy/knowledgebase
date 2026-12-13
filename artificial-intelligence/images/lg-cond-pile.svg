@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>Conditioning as restricting the pile: of 1000 days, 500 are cloudy and 180 of those are rainy, so P(rain given clouds) is 180 of the 500 cloudy days, 9/25</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="60.0" y="60.0" width="300.0" height="150.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="210.0" y="86.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">all days: 1,000</text>
+<rect x="90.0" y="104.0" width="240.0" height="86.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="210.0" y="132.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">cloudy days: 500</text>
+<text x="210.0" y="160.0" font-size="12" fill="#047857" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rainy and cloudy: 180</text>
+<text x="600.0" y="130.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P(rain | clouds)</text>
+<text x="600.0" y="156.0" font-size="13" fill="#047857" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">= 180 / 500 = 9/25</text>
+<line x1="365.0" y1="135.0" x2="470.0" y2="135.0" stroke="#1f2933" stroke-width="2"/>
+<text x="360.0" y="252.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">conditioning throws away the clear days, then counts within what remains</text>
+</svg>

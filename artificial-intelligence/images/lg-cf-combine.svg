@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img">
+<title>Combining two positive certainty factors for flu, 0.56 and 0.72, by x plus y minus x times y gives 548/625, about 0.88: stronger than either alone, never reaching 1</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="180.0" y="84.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">R1 alone</text>
+<rect x="190.0" y="60.0" width="268.8" height="34.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="468.8" y="83.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">0.56</text>
+<text x="180.0" y="160.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">R2 alone</text>
+<rect x="190.0" y="136.0" width="345.6" height="34.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="545.6" y="159.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">0.72</text>
+<text x="180.0" y="236.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">combined</text>
+<rect x="190.0" y="212.0" width="420.9" height="34.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="620.9" y="235.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">0.8768</text>
+<text x="360.0" y="296.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">both positive: x + y − xy — corroboration helps, with diminishing returns</text>
+</svg>

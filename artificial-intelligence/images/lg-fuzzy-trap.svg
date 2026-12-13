@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img">
+<title>The trapezoidal membership function comfortable with corners at 18, 22, 26 and 30 degrees: rising to 1 between 22 and 26, one half at 20 and at 28, zero outside 18 to 30</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<path d="M 90 280 L 100 280 L 109 280 L 118 280 L 128 280 L 138 280 L 147 280 L 156 280 L 166 280 L 176 280 L 185 280 L 194 280 L 204 280 L 214 280 L 223 280 L 232 280 L 242 280 L 252 280 L 261 280 L 270 280 L 280 280 L 290 280 L 299 262 L 308 216 L 318 170 L 328 124 L 337 78 L 346 60 L 356 60 L 366 60 L 375 60 L 384 60 L 394 97 L 404 142 L 413 188 L 422 234 L 432 280 L 442 280 L 451 280 L 460 280 L 470 280 L 480 280 L 489 280 L 498 280 L 508 280 L 518 280 L 527 280 L 536 280 L 546 280 L 556 280 L 565 280 L 574 280 L 584 280 L 594 280 L 603 280 L 612 280 L 622 280 L 632 280 L 641 280 L 650 280 L 660 280" stroke="#059669" stroke-width="2.8" fill="none"/>
+<line x1="90.0" y1="280.0" x2="660.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="295.2" y1="280.0" x2="295.2" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="295.2" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">18</text>
+<line x1="340.8" y1="280.0" x2="340.8" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="340.8" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">22</text>
+<line x1="386.4" y1="280.0" x2="386.4" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="386.4" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">26</text>
+<line x1="432.0" y1="280.0" x2="432.0" y2="288.0" stroke="#1f2933" stroke-width="1.4"/>
+<text x="432.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">30</text>
+<text x="360.0" y="326.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">temperature (°C) against membership in comfortable</text>
+</svg>

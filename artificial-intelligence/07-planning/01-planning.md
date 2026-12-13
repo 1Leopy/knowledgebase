@@ -390,7 +390,7 @@ You're done when you can state a planning problem in STRIPS form, apply operator
 
 Recap: initial state plus goal facts plus precondition/add/delete operators define the problem. Breadth-first search over states found the six-operator tower reversal expanding 51 states; greedy search on missing goal facts expanded 41 for the same plan; validation rejects any plan with one illegal step. The planner in this lesson is the same search, runnable.
 
-**Next:** [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty|Reasoning Under Uncertainty]] asks what changes when facts and rules stop being simply true or false — degrees of belief instead of certainties. (Lesson 01 of section 08, Reasoning Under Uncertainty, isn't written yet.)
+**Next:** [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty|Reasoning Under Uncertainty]] asks what changes when facts and rules stop being simply true or false — degrees of belief instead of certainties.
 
 ## Related
 <!-- bite: dfbc7c5a-8ad2-48b9-8382-234571a6d96e -->
