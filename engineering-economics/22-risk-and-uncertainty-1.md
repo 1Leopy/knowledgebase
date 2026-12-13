@@ -4,7 +4,7 @@ id: cb0a731d-2193-4d50-8232-31a666b1f535
 
 # Risk and Uncertainty 1: What They Are and the Five Categories
 
-Risk is when the outcome is unknown but its probabilities are known or can be estimated, and uncertainty is when even the probabilities are unknown.
+A coin toss and a brand-new battery factory are both unknown futures — so why is only one of them risk? Risk is when the outcome is unknown but its probabilities are known or can be estimated, and uncertainty is when even the probabilities are unknown.
 
 ## Before you start
 <!-- bite: 085b5777-58e1-4a23-946e-fc8440611a9b -->
@@ -24,6 +24,23 @@ All the earlier lessons used estimated numbers as if they were certain. In reali
 
 Think about two bets. In the first, I toss a fair coin: heads you win ₦1,000, tails you lose ₦1,000. You don't know what will happen, but you know the chances: 50-50. In the second, I ask you to bet on whether a brand-new kind of battery factory in a new country will make a profit. You have no idea of the chances at all. The first is risk. The second is uncertainty.
 
+## Think of it like this
+<!-- bite: a79292f1-555f-4357-9820-f87e1c901623 -->
+
+Driving the usual Lagos route at rush hour, you do not know today's travel time — but twenty years of your own trips say it is usually 90 minutes, sometimes 3 hours. Unknown outcome, known pattern: that is risk. Driving a brand-new route through an unfamiliar town for the first time, you know neither the time nor how wrong your guess could be: that is uncertainty. The difference is not fear; it is whether history hands you probabilities.
+
+**Where the analogy stops working.** Traffic history is abundant and yours; project probabilities often come from other people's records in other places. Risk tools (next lesson) trust those probabilities as if they were yours — a leap the analogy hides.
+
+## Terms used in risk and uncertainty
+<!-- bite: 4d750848-1a57-4a19-be19-94ac49592164 -->
+
+1. **Risk**: This is a situation where the outcome is unknown but each outcome's probability is known or can be estimated from data, such as failure records or market data.
+2. **Uncertainty**: This is a situation where the outcome is unknown *and* the probabilities are also unknown, because there is no history or the situation is new.
+3. **Certainty**: This is the decision condition where alternatives and outcomes are all known. It is rare in real projects.
+4. **Partial ignorance**: This is uncertainty where you can still assign subjective probabilities — your best-guess odds — which turns the problem into a risk problem.
+5. **Complete ignorance**: This is uncertainty where you cannot assign even subjective probabilities, so the special decision rules of lesson 24 are needed.
+6. **Five risk categories**: These are market, technical, financial, regulatory or political, and environmental risks — defined with causes and effects below.
+
 ## Risk vs uncertainty
 <!-- bite: 73180f51-b725-42dd-bbed-e518393f31dc -->
 
@@ -31,6 +48,20 @@ Think about two bets. In the first, I toss a fair coin: heads you win ₦1,000, 
 - **Uncertainty:** the outcome is unknown and the **probability is also unknown**, because there is no history or the situation is new. Example: a brand-new technology, a sudden government policy, a plant in a region with no weather records.
 
 > **Correction:** in one place (section 5.4) the textbook unit defines uncertainty the opposite way, as "probabilities known". That contradicts its own section 5.2 and your lecture. Use the definitions above.
+
+## Worked example 1: classifying two futures, traced
+<!-- bite: d4b548b3-b7fd-47e8-87e7-c69159572e1b -->
+
+**Formula.** Two questions, in order: are outcomes known? If not, can probabilities be estimated from data?
+
+**Knowns:** (a) a generator has a $10\%$ chance of needing extra repairs each year, from ten years of maintenance records. (b) a first-of-its-kind plant in a region with no weather records. **Want:** certainty, risk or uncertainty for each $=?$
+
+## Worked example 1 continued: classifying both futures
+<!-- bite: b42293f8-5225-4580-86e0-7ad40789952a -->
+
+**Put in the values:** (a) outcomes unknown (breakdown or not), probabilities estimable from records $\Rightarrow$ **risk** — expected value and standard deviation (lesson 23) apply. (b) outcomes unknown and no records exist to estimate from $\Rightarrow$ **uncertainty** — subjective probabilities (partial ignorance) or lesson 24's rules (complete ignorance). Neither is certainty: in neither case is the outcome known in advance.
+
+![Sorting a decision into certainty, risk or uncertainty with two questions: are the outcomes known, which is certainty, and can probabilities be estimated from data, which is risk; if not, it is uncertainty, handled by subjective probabilities under partial ignorance or by the five rules of lesson 24 under complete ignorance](images/ee-22-decision-lanes.svg)
 
 ## Certainty, risk and uncertainty
 <!-- bite: 36960a22-ef17-4240-8379-efa5f2aa1270 -->
@@ -63,6 +94,30 @@ Uncertainty comes in two forms. With **partial ignorance** you can assign subjec
 - **Regulatory or political:** subsidy removal sharply raises fuel cost; new import tariff on foreign machinery; new building codes force redesign.
 - **Environmental:** flooding damages equipment or delays work; high temperature reduces solar panel and turbine efficiency.
 
+## Worked example 2: assigning five scenarios to the five categories
+<!-- bite: 849f1b7b-cd7a-4b10-8839-40d0acdfa0b8 -->
+
+**Formula.** For each scenario ask: what moved — a price, the machine's behaviour, money conditions, a government rule, or nature?
+
+**Knowns:** five project shocks. **Want:** the category of each $=?$
+
+**Put in the values:**
+
+## Worked example 2 continued: assigning each scenario
+<!-- bite: 6c16da2a-ab20-48f1-a7c6-8fe7242970b9 -->
+
+| Scenario | Category | Why |
+| --- | --- | --- |
+| Diesel price jumps $40\%$ | Market | An input price moved |
+| New inverter delivers half its rated output | Technical | Equipment underperforms its design |
+| Borrowing rate rises $12\% \to 18\%$ | Financial | Cost of money changed |
+| Import duty imposed on plant machinery | Regulatory | A government rule changed |
+| Floodwater closes the site for six weeks | Environmental | A natural event stops work |
+
+![The five categories of risk in engineering economics side by side: market risk from input and output prices, technical risk from failures, financial risk from interest and exchange rates, regulatory or political risk from government actions, and environmental risk from natural events](images/ee-22-categories.svg)
+
+Categories can overlap — a subsidy removal (regulatory) shows up as a fuel-price jump (market) — so name the *source* first, then its market symptoms.
+
 ## How each category affects economic decisions
 <!-- bite: 31b08a42-a679-4e95-8489-314ed45ff0a6 -->
 
@@ -75,6 +130,40 @@ Uncertainty comes in two forms. With **partial ignorance** you can assign subjec
 Other risk types in the textbook unit: business, inflation, interest rate, credit, liquidity, derivative, cultural, currency and government policy risk.
 
 Knowing the kinds of risk is step one. Step two is putting a number on how risky a project is, and that's the next lesson.
+
+## Worked example 3: a market-risk shock priced into present worth
+<!-- bite: 2bf26743-7055-4bd0-8081-56b81a42dc17 -->
+
+**Formula.** Extra cost's present worth $=$ yearly extra cost $\times (P/A,i,n)$.
+
+**Knowns:** a diesel-price rise (market risk, worked example 2) lifts a plant's running cost from ₦2,000,000 to ₦2,800,000 a year for the remaining $n = 5$ years at $i = 10\%$. **Want:** the shock's present-worth damage $=?$
+
+## Worked example 3 continued: pricing the shock
+<!-- bite: 02223ef0-caa7-44e9-bd76-a0327889da9e -->
+
+**Put in the values:** extra yearly cost $= 2{,}800{,}000 - 2{,}000{,}000 = ₦800{,}000$. Damage $= 800{,}000 \times (P/A,10\%,5) = 800{,}000 \times 3.79078677 = \mathbf{₦3{,}032{,}629.42}$. A project whose PW cushion was under about ₦3.03 million flips from accept to reject on this shock alone — sensitivity analysis (lesson 25) formalises exactly this test.
+
+![A market-risk effect traced into money: diesel price rises push a plant running cost from 2,000,000 naira to 2,800,000 naira a year, and the extra 800,000 naira a year over 5 years at 10 percent is worth 3,032,629 naira in present worth](images/ee-22-diesel-effect.svg)
+
+## Common pitfalls
+<!-- bite: 0b1b3fb1-f8b0-4e86-bc08-4e56d6312f5b -->
+
+1. **Calling every unknown a risk.** Without estimable probabilities it is uncertainty, however familiar the words feel. The classification decides which tools are legal (worked example 1).
+2. **Reversing the textbook's one wrong definition.** Section 5.4 of the unit swaps the definitions; the correction box above is the version your lecture uses. Probabilities known $\Rightarrow$ risk.
+3. **Treating category labels as exclusive.** Subsidy removal is regulatory in source, market in symptoms (worked example 2). Overlapping categories are normal; forced single labels mislead.
+## Common pitfalls continued: categories and certainty
+<!-- bite: 11e1df78-507a-482e-99cb-1e197df150a4 -->
+
+4. **Assuming certainty because a number was typed.** Earlier lessons' single-value PW assumed certainty for convenience. The estimate being printed does not make the future known.
+5. **Assigning probabilities and calling it risk without data.** Guessed odds are *subjective probabilities under partial ignorance* — legitimate, but label them as guesses, not records.
+6. **Ignoring political/regulatory risk in Nigerian projects.** Subsidy removal, tariffs and sudden bans are lecture-grade examples, not theory. They belong in the category list, not in a footnote.
+
+## Limits: classification is a modelling choice
+<!-- bite: 93743552-820d-491e-8694-486acb020bb1 -->
+
+- **Risk and uncertainty are about your data, not the world.** The same pump failure is risk to a firm with records and uncertainty to one without. Borrowed probabilities import someone else's history — check it resembles yours.
+- **Categories leak.** Exchange-rate moves are financial in source and market in effect; floods (environmental) cause technical failures. Effects-based grouping often matters more for decisions than source-based labels.
+- **Complete ignorance is rarer than claimed.** Most "unknown odds" problems admit defensible subjective probabilities; reaching for lesson 24's rules first skips the cheaper partial-ignorance route.
 
 ## Check your understanding
 <!-- bite: b0f3a48e-4603-4ca8-ac7c-540e150ff867 -->
@@ -153,6 +242,48 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 0a7e33a1-ab7a-4981-bbba-6f2a4cc427e3 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="7613f491" answer="1584950" accept="1,584,950|₦1,584,950" tolerance="10" -->
+   A price shock adds ₦500,000 a year to a project's running cost for 4 years. At 10%, $(P/A, 10\%, 4) = 3.1699$. What is the present-worth damage of the shock, in naira?
+
+   <details><summary>Answer</summary>
+
+   $500{,}000 \times 3.1699 = \mathbf{₦1{,}584{,}950}$.
+
+   </details>
+
+2. <!-- q: mcq id="c54103c2" -->
+   A drought cuts hydroelectric output for a whole season. Which category of risk is this?
+
+   - [ ] Market
+   - [ ] Technical
+   - [ ] Financial
+   - [x] Environmental
+
+   <details><summary>Answer</summary>
+
+   Environmental: a natural condition (drought) reducing performance. It may *cause* financial strain, but its source is environmental.
+
+   </details>
+
+3. <!-- q: mcq id="be875c8e" -->
+   A manager facing a brand-new product judges its success chance at about 60% from instinct and similar launches elsewhere, with no firm records. Which condition is this?
+
+   - [ ] Certainty
+   - [ ] Complete ignorance
+   - [x] Partial ignorance — subjective probabilities, so it can be treated as a risk problem
+   - [ ] Risk, because the 60% came from records
+
+   <details><summary>Answer</summary>
+
+   Partial ignorance: probabilities are only subjective guesses, but assigning them (60/40) converts the problem into a risk problem with expected-value tools — honestly labelled as guesses.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 41117bde-edf2-49cb-bab6-69d217a5ef3b -->
 
@@ -161,12 +292,13 @@ You can tell risk from uncertainty, name the five categories of risk with exampl
 ## Related
 <!-- bite: d810be84-c46d-4c69-94a4-219253871fe0 -->
 
+- Previous: [[engineering-economics/21-cost-estimation-3|21 — Cost Estimation 3]] — estimation errors and scope creep, the uncertainty this part now names.
 - [[engineering-economics/index|Engineering economics map]]
 
 ## About this lesson
 <!-- bite: 84d19627-ad99-40f9-8081-f390778ad3fc -->
 
-**Level:** Beginner. **Covers:** risk and uncertainty, decisions under certainty, risk and uncertainty, partial and complete ignorance, the five categories of risk with causes, examples and effects, and the textbook's other risk types.
+**Level:** Beginner. **Covers:** risk and uncertainty, decisions under certainty, risk and uncertainty, partial and complete ignorance, and the five categories of risk with causes, examples and effects, in three traced worked examples (classifying two futures with the decision flowchart pictured, assigning five scenarios to the five categories, and pricing a market-risk shock at ₦3,032,629 of present worth), with pitfalls and limits bites and a worked-problems set.
 
 **Where it sits:** lesson 22 of 38, part 1 of 3 on risk and uncertainty.
 

@@ -4,7 +4,7 @@ id: c4219872-a374-4f0c-b2d5-862a3267cba0
 
 # Cost Estimation 2: Parametric, Capacity and Detailed Estimates
 
-Parametric and capacity estimates work out a cost from a formula built on past data, and a detailed estimate adds up the cost of every component.
+If doubling a plant's size does not double its cost, how do you scale a price properly? Parametric and capacity estimates work out a cost from a formula built on past data, and a detailed estimate adds up the cost of every component.
 
 ## Before you start
 <!-- bite: 0b7f59b8-b63f-4030-ae50-9c2f82c1a994 -->
@@ -24,6 +24,23 @@ Remember the two limits of the judgement methods: they're subjective, and analog
 
 We take them from quickest to most accurate: parametric, capacity factoring, then detailed. Then one tool every technique needs: adjusting old costs for inflation.
 
+## Think of it like this
+<!-- bite: 1fe9cc59-f9d8-4dc6-9003-274233057555 -->
+
+A painter who has priced fifty rooms knows paint needed grows with wall area — but not in a straight line she can read off one room. From all fifty jobs she fits a rule: cost $=$ constant $\times$ (area)$^{0.6}$, say. Parametric estimation is that rule, built from many past projects instead of one memory: measure the driver, raise it to a fitted power, multiply.
+
+**Where the analogy stops working.** Her fifty rooms share paint, brushes and wage rates; past projects may span years of inflation and different technologies. The fitted constants quietly assume those conditions hold — which is why old costs must first be indexed to today (the last bite) before any formula is fitted.
+
+## Terms used in quantitative estimation
+<!-- bite: 8a4a0dd0-31e9-4d6f-a56a-0d5dda03f34b -->
+
+1. **Parametric estimation**: This is estimating cost from a fitted statistical relationship $C = aX^{b}$ between cost and a key parameter $X$ such as size or capacity.
+2. **Cost-driving parameter ($X$)**: This is the measured quantity that drives cost — tank volume, plant capacity, road length.
+3. **Capacity factoring**: This is also called power-sizing: $C_2 = C_1\left(\frac{Q_2}{Q_1}\right)^{n}$, scaling a known plant's cost by the capacity ratio raised to the exponent $n$ (usually $0.5$ to $0.8$).
+4. **Economies of scale**: This is cost growing more slowly than capacity because $n < 1$: doubling size multiplies cost by $2^{n}$, not by $2$.
+5. **Detailed (bottom-up) estimation**: This is breaking the project into components, estimating each, and adding up — the most accurate and slowest technique.
+6. **Cost index**: This is a price index (CPI, construction cost index CCI, or PPI) used to scale an old cost to today: $C_{\text{new}} = C_{\text{old}} \times \frac{I_{\text{new}}}{I_{\text{old}}}$.
+
 ## B1. Parametric estimation
 <!-- bite: 45a7c0b1-a2b9-412b-996d-2369f101c4dd -->
 
@@ -33,7 +50,18 @@ $$C = aX^{b}$$
 
 X is the cost-driving parameter. a and b are constants found from historical data.
 
-**Example:** C = 500X^0.6 with X = 16 gives 500 × 16^0.6 = 500 × 5.278 = **2,639**.
+**Worked example 1: parametric, plain case.** **Formula.** $C = aX^{b}$.
+
+**Knowns:** $a = 500$, $b = 0.6$, $X = 16$. **Want:** $C = ?$
+
+## Worked example 1 continued: the curve and a fresh equation
+<!-- bite: f5cee1b2-25e1-420e-9919-774796978086 -->
+
+**Put in the values:** $C = 500 \times 16^{0.6} = 500 \times 5.27803 = \mathbf{2{,}639}$ (in the equation's money units).
+
+![Parametric cost curve C equals 500 X to the power 0.6: cost rises with the parameter X but ever more slowly, reaching 2,639 at X equals 16 and about 5,278 at X equals 32, because the exponent 0.6 is below 1](images/ee-20-param-curve.svg)
+
+The curve bends over because $b = 0.6 < 1$: each extra unit of $X$ adds less cost than the last. A fresh fitted equation behaves identically — $C = 185X^{0.72}$ at $X = 25$ gives $185 \times 25^{0.72} = 185 \times 10.15065 = \mathbf{₦1{,}877.97}$ in its units — the arithmetic is the same, only the fitted constants change.
 
 - **Advantages:** more objective, good for preliminary design.
 - **Limits:** needs reliable historical data and assumes stable cost relationships.
@@ -47,7 +75,18 @@ $$C_2 = C_1\left(\frac{Q_2}{Q_1}\right)^{n}$$
 
 n is the cost-capacity exponent, usually between 0.5 and 0.8.
 
-**Example:** a 100 MW power plant costs ₦120B. The cost of a 200 MW plant with n = 0.6 is 120 × (200/100)^0.6 = 120 × 1.5157 ≈ **₦182B**.
+**Worked example 2: capacity factoring, scaling up — and down.** **Formula.** $C_2 = C_1\left(\frac{Q_2}{Q_1}\right)^{n}$.
+
+**Knowns:** a $100$ MW plant costs $C_1 = ₦120$B; estimate $Q_2 = 200$ MW at $n = 0.6$. **Want:** $C_2 = ?$
+
+## Worked example 2 continued: scaling up, then down
+<!-- bite: a32a723e-bfc3-4b9e-861f-7b444d5821d0 -->
+
+**Put in the values:** $C_2 = 120 \times \left(\frac{200}{100}\right)^{0.6} = 120 \times 2^{0.6} = 120 \times 1.51572 = \mathbf{₦181.89\text{B}}$ (about ₦182B).
+
+![Capacity factoring with exponent 0.6: a 100 MW plant costs 120 billion naira and a 200 MW plant is estimated at 182 billion naira, so doubling capacity multiplies cost by only about 1.52, the economies-of-scale effect](images/ee-20-capacity-bars.svg)
+
+The slip case runs the same formula *downhill*: a $300$ MW plant costing ₦450B scaled to $120$ MW at $n = 0.65$ gives $450 \times (120/300)^{0.65} = 450 \times 0.55124 = \mathbf{₦248.06}$B. Fractional capacities and exponents below 1 punish careless rounding of the ratio first — compute $(Q_2/Q_1)^n$ at full precision, then multiply.
 
 - **Advantages:** widely used, captures economies of scale.
 - **Limits:** sensitive to the exponent you choose.
@@ -77,6 +116,22 @@ Detailed estimation is the most accurate technique. Break the project into compo
 
 So in practice a project starts with judgement or parametric estimates and moves to a detailed estimate once the design is done.
 
+## Worked example 3: building a detailed estimate bottom-up
+<!-- bite: e5193f6b-f076-4faa-8a57-84fbcf57bc00 -->
+
+**Formula.** $\text{Total} = \sum \text{component costs}$ — estimate every component, then add.
+
+**Knowns:** a detailed design prices out as equipment ₦260M, installation ₦75M, labour ₦48M, utilities ₦17M and testing ₦10M. **Want:** the total estimate $=?$
+
+## Worked example 3 continued: adding the components
+<!-- bite: 2da7de95-5f30-4d5a-89f1-87eff7c69494 -->
+
+**Put in the values:** $\text{Total} = 260 + 75 + 48 + 17 + 10 = \mathbf{₦410M}$.
+
+![A detailed bottom-up estimate totalling 410 million naira: equipment 260, installation 75, labour 48, utilities 17 and testing 10, each component costed separately and added up](images/ee-20-detailed.svg)
+
+Same arithmetic as the table above (120+40+30+10 = 200) with fresh components — the method is the addition, the accuracy comes from the design behind each line, not from the summing.
+
 ## Adjusting old costs for inflation (cost index method)
 <!-- bite: 89fec76d-5471-4f9c-a046-5df64219347c -->
 
@@ -84,11 +139,42 @@ All these techniques use historical cost data, but prices have changed since the
 
 $$C_{new} = C_{old} \times \frac{I_{new}}{I_{old}}$$
 
-**Example:** a project cost ₦80M in 2018 when the index was 150. In 2024 the index is 210, so the cost is 80 × 210/150 = **₦112M**.
+**Worked example 4: adjusting an old cost.** **Formula.** $C_{\text{new}} = C_{\text{old}} \times \frac{I_{\text{new}}}{I_{\text{old}}}$.
+
+**Knowns:** a project cost ₦80M in 2018 when the index was $150$; in 2024 the index is $210$. **Want:** today's cost $=?$
+
+## Worked example 4 continued: scaling by the index
+<!-- bite: 7ed026d1-fb88-499c-9cde-0c85a4ef7511 -->
+
+**Put in the values:** $C_{\text{new}} = 80 \times \frac{210}{150} = 80 \times 1.4 = \mathbf{₦112M}$.
+
+## Seeing worked example 4
+<!-- bite: 2ac16e8f-5520-4e3c-adf9-02f2f42849d0 -->
+
+![Adjusting an old cost by a cost index: a project costing 240 million naira when the index was 175 costs 432 million naira when the index is 315, the old cost scaled by the ratio 315 over 175](images/ee-20-index.svg)
+
+Fresh figures, identical step: ₦240M at index $175$, index now $315$: $240 \times \frac{315}{175} = 240 \times 1.8 = \mathbf{₦432M}$ — the picture's pair. Always divide new by old in that order; reversing the ratio deflates a cost that inflation has raised.
 
 Common indexes: consumer price index (CPI), construction cost index (CCI) and producer price index (PPI). This connects to inflation in lesson 09.
 
 Every technique so far assumes the cost per unit is fixed. But a factory gets faster at a job the more times it does it, so the 100th unit costs less than the 1st. That's the learning curve, in the next lesson.
+
+## Common pitfalls
+<!-- bite: 59081f13-77e0-4efa-a794-8c4a572e0a52 -->
+
+1. **Confusing the exponent with the multiplier.** In $C = aX^{b}$ the fitted $b$ (often $0.5$–$0.8$) is not a percentage markup; $16^{0.6} \approx 5.28$, not $16 \times 0.6$.
+2. **Scaling by capacity ratio alone (analogy, $n=1$) when the data says otherwise.** Doubling capacity at $n=0.6$ costs $\times1.52$, not $\times2$ — worked example 2. Lesson 19's straight proportion is the $n=1$ special case.
+3. **Rounding the ratio or the power early.** $(200/100)^{0.6}$ rounded to $1.5$ before multiplying moves the answer by percent-level amounts on billion-naira plants. Full precision until the final figure.
+4. **Indexing in the wrong direction.** $C_{\text{new}} = C_{\text{old}} \times I_{\text{new}}/I_{\text{old}}$ — new over old. Reversed, an inflation-raised cost gets deflated.
+5. **Mixing indices.** CPI, CCI and PPI measure different baskets. A construction estimate adjusted by CPI inherits consumer-goods inflation, not building-cost inflation.
+6. **Calling a parametric fit "detailed".** A fitted curve is only as good as its historical data range. Extrapolating $C=aX^b$ far beyond the observed $X$ values is analogy in disguise.
+
+## Limits: formulas fitted to the past
+<!-- bite: bd441c00-7dd1-46de-bebb-2f16d786d4e0 -->
+
+- **Parametric and capacity methods assume the past relationship holds.** Stable technology, similar sites, indexed prices. Break any of those and the fitted constants quietly expire.
+- **The exponent is the sensitive choice.** Capacity factoring's answer moves with $n$: at $n=0.5$ doubling costs $\times1.41$, at $n=0.8$ it costs $\times1.74$. State the $n$ and where it came from, every time.
+- **Detailed estimation buys accuracy with time and design.** It is the right tool at contract stage and an expensive pretence at idea stage, when there is nothing detailed to bottom-up yet.
 
 ## Check your understanding
 <!-- bite: efd3cb37-d72f-48c1-ad62-24f05e741126 -->
@@ -154,6 +240,47 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: e1f08e87-ce0a-498f-a264-f16171f840a4 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="1b4f4b56" answer="2726.88" sigfigs="4" tolerance="2" -->
+   A fitted cost equation is $C = 420X^{0.55}$, with $X$ the tank volume in cubic metres. What is the estimated cost of a $30$ cubic metre tank, in the equation's money units?
+
+   <details><summary>Answer</summary>
+
+   $C = 420 \times 30^{0.55} = 420 \times 6.4924 \approx \mathbf{2{,}726.88}$.
+
+   </details>
+
+2. <!-- q: exact id="b01decb5" answer="155.95" sigfigs="4" tolerance="0.5" -->
+   An $80$ MW plant cost ₦96 billion. Using capacity factoring with $n = 0.7$, estimate the cost of a $160$ MW plant, in billions of naira.
+
+   <details><summary>Answer</summary>
+
+   $C_2 = 96 \times \left(\frac{160}{80}\right)^{0.7} = 96 \times 2^{0.7} = 96 \times 1.6245 \approx \mathbf{₦155.95}$B.
+
+   </details>
+
+3. <!-- q: exact id="81400b66" answer="91" accept="₦91M|91M|₦91 million|91 million" -->
+   A project cost ₦65 million when the index was $140$. The index is now $196$. What would the same project cost today, in millions of naira?
+
+   <details><summary>Answer</summary>
+
+   $C_{\text{new}} = 65 \times \frac{196}{140} = 65 \times 1.4 = \mathbf{₦91M}$.
+
+   </details>
+
+4. <!-- q: exact id="e8daec53" answer="470" accept="₦470M|470M|₦470 million|470 million" -->
+   A detailed estimate lists equipment ₦310M, installation ₦85M, labour ₦52M, utilities ₦14M and testing ₦9M. What is the total estimate, in millions of naira?
+
+   <details><summary>Answer</summary>
+
+   $310 + 85 + 52 + 14 + 9 = \mathbf{₦470M}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: a9b74229-d6af-41f9-ad89-dd38fa53304e -->
 
@@ -162,12 +289,13 @@ You can use a parametric equation, scale a plant's cost by capacity, build a det
 ## Related
 <!-- bite: 46d1bdd9-18b9-4a0a-809e-ae696a7a34f6 -->
 
+- Previous: [[engineering-economics/19-cost-estimation-1|19 — Cost Estimation 1]] — judgement-based estimates that these formulas objectify.
 - [[engineering-economics/index|Engineering economics map]]
 
 ## About this lesson
 <!-- bite: 63c9403b-8149-466b-8563-2768cefeaa7d -->
 
-**Level:** Beginner. **Covers:** parametric estimation, capacity factoring and economies of scale, detailed (bottom-up) estimation, and the cost index method.
+**Level:** Beginner. **Covers:** parametric estimation, capacity factoring and economies of scale, detailed (bottom-up) estimation, and the cost index method, in four formula-first worked examples (the fitted parametric curve, capacity scaling up and down, a fresh bottom-up build-up, and index adjustment), each pictured, with pitfalls and limits bites and a worked-problems quiz.
 
 **Where it sits:** lesson 20 of 38, part 2 of 3 on cost estimation.
 
