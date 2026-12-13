@@ -26,6 +26,7 @@ everywhere at once.
 | **ADT** | abstract data type |
 | **AI** | artificial intelligence |
 | **ALU** | arithmetic logic unit |
+| **AMQP** | Advanced Message Queuing Protocol, the protocol RabbitMQ speaks |
 | **API** | application programming interface |
 | **ARP** | address resolution protocol |
 | **ASCII** | American standard code for information interchange |
@@ -50,6 +51,7 @@ everywhere at once.
 | **CSRF** | cross-site request forgery |
 | **CSS** | cascading style sheets |
 | **DAG** | directed acyclic graph |
+| **DDL** | data definition language: the SQL statements that create or change tables and other objects |
 | **DFS** | depth-first search |
 | **DHCP** | dynamic host configuration protocol |
 | **DMA** | direct memory access |
@@ -62,6 +64,7 @@ everywhere at once.
 | **DSU** | disjoint set union |
 | **DWARF** | the debugging data format that accompanies ELF binaries |
 | **ELF** | executable and linkable format |
+| **ETA** | estimated time of arrival: here, how many minutes until the rider reaches the kitchen |
 | **FDM** | finite difference method |
 | **FEM** | finite element method |
 | **FFT** | fast Fourier transform |
@@ -99,14 +102,17 @@ everywhere at once.
 | **MTU** | maximum transmission unit |
 | **MVC** | model-view-controller |
 | **NAT** | network address translation |
+| **NGINX** | NGINX, a web server and reverse proxy often used as a front-door gateway |
 | **NGN** | the ISO currency code for the Nigerian naira |
 | **NP** | nondeterministic polynomial time |
 | **NTFS** | new technology file system |
 | **ODE** | ordinary differential equation |
 | **ORM** | object-relational mapping |
 | **OS** | operating system |
+| **PB** | proportional band: PB = 100/Kp percent, the same knob as Kp turned upside down |
 | **PCA** | principal component analysis |
 | **PDE** | partial differential equation |
+| **PEM** | privacy-enhanced mail, the text format for keys and certificates that starts with -----BEGIN |
 | **PID** | proportional-integral-derivative |
 | **PIE** | position-independent executable |
 | **PPM** | portable pixmap, a plain-text image format |
@@ -117,6 +123,7 @@ everywhere at once.
 | **RF** | radio frequency |
 | **RFC** | request for comments, the document series that specifies internet protocols |
 | **RGB** | red, green, blue |
+| **RK4** | Runge-Kutta 4, a fourth-order ODE integrator |
 | **RPC** | remote procedure call |
 | **RST** | reset, the TCP flag that aborts a connection |
 | **RTOS** | real-time operating system |

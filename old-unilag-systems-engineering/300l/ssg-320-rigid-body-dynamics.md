@@ -33,14 +33,17 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/35-robot-dynamics#The Newton–Euler method|The Newton–Euler method]]
    - [[mechatronics/35-robot-dynamics#The Lagrangian method|The Lagrangian method]]
    - [[mechatronics/35-robot-dynamics#The one-link arm|The one-link arm]]
-   - [[mechatronics/35-robot-dynamics#Worked example: the one-link arm's equation|Worked example: the one-link arm's equation]]
+   - [[mechatronics/35-robot-dynamics#Worked example: the one-link arm's equation|Worked examples]] (2): start at the first and work through all 2
    - [[mechatronics/35-robot-dynamics#Making it first order: the state variables|Making it first order: the state variables]]
    - [[mechatronics/35-robot-dynamics#Linearising about the hanging position|Linearising about the hanging position]]
    - [[mechatronics/35-robot-dynamics#The state-space form|The state-space form]]
+   - [[mechatronics/35-robot-dynamics#Worked example 2: state-space numbers for a heavier, longer rod|Worked example 2: state-space numbers for a heavier, longer rod]]
    - [[mechatronics/35-robot-dynamics#How good is the linear model?|How good is the linear model?]]
    - [[mechatronics/35-robot-dynamics#The two-link arm, drawn|The two-link arm, drawn]]
    - [[mechatronics/35-robot-dynamics#The two-link arm by Lagrange|The two-link arm by Lagrange]]
+   - [[mechatronics/35-robot-dynamics#Worked example 4: evaluating the two-link equations at an instant|Worked example 4: evaluating the two-link equations at an instant]]
    - [[mechatronics/35-robot-dynamics#Torques to hold a load: τ = JᵀF|Torques to hold a load: τ = JᵀF]]
+   - [[mechatronics/35-robot-dynamics#Worked example 3: τ = JᵀF with a zero shoulder (fresh force)|Worked example 3: τ = JᵀF with a zero shoulder (fresh force)]]
    - [[mechatronics/35-robot-dynamics#The appendix code|The appendix code]]
    - [[mechatronics/35-robot-dynamics#Why dynamics is hard in practice|Why dynamics is hard in practice]]
 

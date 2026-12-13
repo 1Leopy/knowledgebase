@@ -775,6 +775,7 @@
   "PAT": "personal access token",
   "PATH": "the list of folders your terminal searches for programs",
   "PATROL": "patrol state: the goat's default walking-between-points state",
+  "PB": "proportional band: PB = 100/Kp percent, the same knob as Kp turned upside down",
   "PBD": "position-based dynamics: projecting constraints directly on positions, then deriving velocity",
   "PBH": "Popov–Belevitch–Hautus, a rank test for controllability and observability",
   "PBKDF2": "Password-Based Key Derivation Function 2, a slow, salted way to turn a password into a key",

@@ -22,6 +22,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/04-modelling-1#The purpose decides the model|The purpose decides the model]]
    - [[systems-simulation/04-modelling-1#Classifying models|Classifying models]]
    - [[systems-simulation/04-modelling-1#How kinds of model compare|How kinds of model compare]]
+   - [[systems-simulation/04-modelling-1#Worked example 1: fuel use, the aircraft as a particle|Worked examples]] (4): start at the first and work through all 4
 2. **[[mathematics/02-discrete-math/07-graph-theory|Graph theory]]**
    - [[mathematics/02-discrete-math/07-graph-theory#Definitions|Definitions]]
    - [[mathematics/02-discrete-math/07-graph-theory#The special shapes|The special shapes]]
@@ -97,9 +98,27 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[operations-research/13-heuristics-and-metaheuristics#5. Metaheuristics: escaping local optima|5. Metaheuristics: escaping local optima]]
    - [[operations-research/13-heuristics-and-metaheuristics#6. Measuring a heuristic honestly|6. Measuring a heuristic honestly]]
    - [[operations-research/13-heuristics-and-metaheuristics#Worked example — nearest neighbour, 2-opt and brute force|Worked example — nearest neighbour, 2-opt and brute force]]
-10. **[[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty|Reasoning under uncertainty]]** *(Coming soon)*
-11. **[[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors|Certainty factors]]** *(Coming soon)*
-12. **[[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets|Fuzzy sets]]** *(Coming soon)*
+10. **[[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty|Reasoning under uncertainty]]**
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty#What reasoning under uncertainty is|What reasoning under uncertainty is]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty#Joint, marginal and conditional probability|Joint, marginal and conditional probability]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty#Bayes' rule|Bayes' rule]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty#Independence|Independence]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/01-reasoning-under-uncertainty#Worked example 1: conditioning is not symmetric|Worked examples]] (4): start at the first and work through all 4
+11. **[[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors|Certainty factors]]**
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors#What certainty factors are|What certainty factors are]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors#Combining premises: AND, OR, NOT|Combining premises: AND, OR, NOT]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors#Combining conclusions from several rules|Combining conclusions from several rules]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors#Worked example 1: one rule fires|Worked examples]] (4): start at the first and work through all 4
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors#Certainty factors in Python|Certainty factors in Python]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/02-certainty-factors#Certainty factors in Python: what it prints|Certainty factors in Python: what it prints]]
+12. **[[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets|Fuzzy sets]]**
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#What fuzzy sets are|What fuzzy sets are]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#Membership functions|Membership functions]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#Worked example 1: a triangular set|Worked examples]] (2): start at the first and work through all 2
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#Fuzzy operators|Fuzzy operators]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#Worked example 3: combining hot and cold|Worked example 3: combining hot and cold]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#Fuzzy rule inference|Fuzzy rule inference]]
+   - [[artificial-intelligence/08-reasoning-under-uncertainty/03-fuzzy-sets#Worked example 4: one rule, then two|Worked example 4: one rule, then two]]
 13. **[[operations-research/14-decision-analysis-and-game-theory|Games, strategy and saddle points]]**
    - [[operations-research/14-decision-analysis-and-game-theory#1. Why this exists|1. Why this exists]]
    - [[operations-research/14-decision-analysis-and-game-theory#2. Decision trees and rolling back|2. Decision trees and rolling back]]

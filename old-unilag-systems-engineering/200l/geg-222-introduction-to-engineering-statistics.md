@@ -79,7 +79,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 24. **[[systems-simulation/21-generating-random-variates|Lab: generic methods for sampling from univariate distributions]]**
    - [[systems-simulation/21-generating-random-variates#What a random variate is|What a random variate is]]
    - [[systems-simulation/21-generating-random-variates#The inverse-transform idea|The inverse-transform idea]]
-   - [[systems-simulation/21-generating-random-variates#Example: the exponential distribution|Worked examples]] (2): start at the first and work through all 2
+   - [[systems-simulation/21-generating-random-variates#Worked example 1: an exponential gap from R = 0.6|Worked examples]] (7): start at the first and work through all 7
    - [[systems-simulation/21-generating-random-variates#In Arena|In Arena]]
 
 ## About this page
