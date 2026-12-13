@@ -1,0 +1,49 @@
+<svg role="img" width="921pt" height="87pt"
+ viewBox="0.00 0.00 921.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>Moving servers safely: lower TTL 3,600 -&gt; 300 a day before (every cached long answer expires), change the A record, at most 300 s of phones still reach the old server which keeps serving until quiet; certificates: Caddy HTTP-01 on port 80, issued 14 Dec 2026, expires 14 Mar 2027 (90 days), renews at 30 days left (12 Feb), alert under 14 days left; DNS-only records (no proxy hop) keep hops honest</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 902.75,-68.58 902.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M108.6,-43.83C108.6,-43.83 12,-43.83 12,-43.83 6,-43.83 0,-37.83 0,-31.83 0,-31.83 0,-18.75 0,-18.75 0,-12.75 6,-6.75 12,-6.75 12,-6.75 108.6,-6.75 108.6,-6.75 114.6,-6.75 120.6,-12.75 120.6,-18.75 120.6,-18.75 120.6,-31.83 120.6,-31.83 120.6,-37.83 114.6,-43.83 108.6,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="60.3" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">day before:</text>
+<text xml:space="preserve" text-anchor="middle" x="60.3" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TTL 3600 &#45;&gt; 300</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M297.2,-43.83C297.2,-43.83 164.6,-43.83 164.6,-43.83 158.6,-43.83 152.6,-37.83 152.6,-31.83 152.6,-31.83 152.6,-18.75 152.6,-18.75 152.6,-12.75 158.6,-6.75 164.6,-6.75 164.6,-6.75 297.2,-6.75 297.2,-6.75 303.2,-6.75 309.2,-12.75 309.2,-18.75 309.2,-18.75 309.2,-31.83 309.2,-31.83 309.2,-37.83 303.2,-43.83 297.2,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="230.9" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">move day:</text>
+<text xml:space="preserve" text-anchor="middle" x="230.9" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A record &#45;&gt; new server</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.22,-25.29C128.27,-25.29 135.57,-25.29 142.91,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.68,-28.09 150.68,-25.29 142.68,-22.49 142.68,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M479.8,-43.83C479.8,-43.83 353.2,-43.83 353.2,-43.83 347.2,-43.83 341.2,-37.83 341.2,-31.83 341.2,-31.83 341.2,-18.75 341.2,-18.75 341.2,-12.75 347.2,-6.75 353.2,-6.75 353.2,-6.75 479.8,-6.75 479.8,-6.75 485.8,-6.75 491.8,-12.75 491.8,-18.75 491.8,-18.75 491.8,-31.83 491.8,-31.83 491.8,-37.83 485.8,-43.83 479.8,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="416.5" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&lt;= 300 s stale</text>
+<text xml:space="preserve" text-anchor="middle" x="416.5" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old server still serving</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M309.76,-25.29C316.98,-25.29 324.31,-25.29 331.58,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="331.22,-28.09 339.22,-25.29 331.22,-22.49 331.22,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M674.4,-43.83C674.4,-43.83 535.8,-43.83 535.8,-43.83 529.8,-43.83 523.8,-37.83 523.8,-31.83 523.8,-31.83 523.8,-18.75 523.8,-18.75 523.8,-12.75 529.8,-6.75 535.8,-6.75 535.8,-6.75 674.4,-6.75 674.4,-6.75 680.4,-6.75 686.4,-12.75 686.4,-18.75 686.4,-18.75 686.4,-31.83 686.4,-31.83 686.4,-37.83 680.4,-43.83 674.4,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="605.1" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old log quiet:</text>
+<text xml:space="preserve" text-anchor="middle" x="605.1" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">retire, TTL back to 3600</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M492.32,-25.29C499.52,-25.29 506.88,-25.29 514.2,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="513.94,-28.09 521.94,-25.29 513.94,-22.49 513.94,-28.09"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M872.75,-50.58C872.75,-50.58 730.4,-50.58 730.4,-50.58 724.4,-50.58 718.4,-44.58 718.4,-38.58 718.4,-38.58 718.4,-12 718.4,-12 718.4,-6 724.4,0 730.4,0 730.4,0 872.75,0 872.75,0 878.75,0 884.75,-6 884.75,-12 884.75,-12 884.75,-38.58 884.75,-38.58 884.75,-44.58 878.75,-50.58 872.75,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="801.58" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cert issued 14 Dec 2026</text>
+<text xml:space="preserve" text-anchor="middle" x="801.58" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">renew 12 Feb (30 d left)</text>
+<text xml:space="preserve" text-anchor="middle" x="801.58" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">expire 14 Mar 2027</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M686.89,-25.29C694.08,-25.29 701.39,-25.29 708.67,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="708.33,-28.09 716.33,-25.29 708.33,-22.49 708.33,-28.09"/>
+</g>
+</g>
+</svg>

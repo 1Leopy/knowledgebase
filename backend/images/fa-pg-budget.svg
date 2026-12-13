@@ -1,0 +1,31 @@
+<svg role="img" width="583pt" height="87pt"
+ viewBox="0.00 0.00 583.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>This stack's connection budget, recomputed from its actual pools: API copies x 10 (asyncpg max_size from batch 2), worker 10, notifications 10 (own DB, same server), gateway 0 Postgres connections; Postgres allows 100, keeps 3 for superuser, so 97 usable: 3 copies use 30 + 20 = 50, seven copies 90, an eighth needs 100 &gt; 97 and can never connect; alert at 80% of 100</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 565.3,-68.58 565.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M182.1,-50.58C182.1,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 182.1,0 182.1,0 188.1,0 194.1,-6 194.1,-12 194.1,-12 194.1,-38.58 194.1,-38.58 194.1,-44.58 188.1,-50.58 182.1,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 API copies x 10</text>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ worker 10 + notifications 10</text>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">= 50 connections</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M361.7,-43.83C361.7,-43.83 238.1,-43.83 238.1,-43.83 232.1,-43.83 226.1,-37.83 226.1,-31.83 226.1,-31.83 226.1,-18.75 226.1,-18.75 226.1,-12.75 232.1,-6.75 238.1,-6.75 238.1,-6.75 361.7,-6.75 361.7,-6.75 367.7,-6.75 373.7,-12.75 373.7,-18.75 373.7,-18.75 373.7,-31.83 373.7,-31.83 373.7,-37.83 367.7,-43.83 361.7,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="299.9" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">7 copies: 90 of 97</text>
+<text xml:space="preserve" text-anchor="middle" x="299.9" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no room for your psql</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M194.65,-25.29C202,-25.29 209.38,-25.29 216.62,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="216.2,-28.09 224.2,-25.29 216.2,-22.49 216.2,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M535.3,-43.83C535.3,-43.83 417.7,-43.83 417.7,-43.83 411.7,-43.83 405.7,-37.83 405.7,-31.83 405.7,-31.83 405.7,-18.75 405.7,-18.75 405.7,-12.75 411.7,-6.75 417.7,-6.75 417.7,-6.75 535.3,-6.75 535.3,-6.75 541.3,-6.75 547.3,-12.75 547.3,-18.75 547.3,-18.75 547.3,-31.83 547.3,-31.83 547.3,-37.83 541.3,-43.83 535.3,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="476.5" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 copies: 100 &gt; 97</text>
+<text xml:space="preserve" text-anchor="middle" x="476.5" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pool cannot connect</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M374.19,-25.29C381.41,-25.29 388.75,-25.29 396.03,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="395.68,-28.09 403.68,-25.29 395.68,-22.49 395.68,-28.09"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg role="img" width="842pt" height="100pt"
+ viewBox="0.00 0.00 842.00 100.00" xmlns="http://www.w3.org/2000/svg">
+<title>Every pull request and push to main runs the check job with read-only permissions (ruff, compileall, both services' test scripts against real Postgres/Redis service containers, OpenAPI diff, uv audit); only on main after check passes do images build in parallel (api, notifications, gateway) tagged by commit sha, never latest; the deploy job (093) runs only from the production environment</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 82.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-82.08 823.65,-82.08 823.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M167.1,-50.04C167.1,-50.04 12,-50.04 12,-50.04 6,-50.04 0,-44.04 0,-38.04 0,-38.04 0,-26.04 0,-26.04 0,-20.04 6,-14.04 12,-14.04 12,-14.04 167.1,-14.04 167.1,-14.04 173.1,-14.04 179.1,-20.04 179.1,-26.04 179.1,-26.04 179.1,-38.04 179.1,-38.04 179.1,-44.04 173.1,-50.04 167.1,-50.04"/>
+<text xml:space="preserve" text-anchor="middle" x="89.55" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pull request / push to main</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M388.7,-64.08C388.7,-64.08 223.1,-64.08 223.1,-64.08 217.1,-64.08 211.1,-58.08 211.1,-52.08 211.1,-52.08 211.1,-12 211.1,-12 211.1,-6 217.1,0 223.1,0 223.1,0 388.7,0 388.7,0 394.7,0 400.7,-6 400.7,-12 400.7,-12 400.7,-52.08 400.7,-52.08 400.7,-58.08 394.7,-64.08 388.7,-64.08"/>
+<text xml:space="preserve" text-anchor="middle" x="305.9" y="-46.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check job (read&#45;only)</text>
+<text xml:space="preserve" text-anchor="middle" x="305.9" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ruff + compileall, fast tests,</text>
+<text xml:space="preserve" text-anchor="middle" x="305.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">integration vs real PG/Redis,</text>
+<text xml:space="preserve" text-anchor="middle" x="305.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">OpenAPI diff, uv audit</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M179.59,-32.04C186.79,-32.04 194.1,-32.04 201.39,-32.04"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="201.08,-34.84 209.08,-32.04 201.08,-29.24 201.08,-34.84"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M600.55,-57.33C600.55,-57.33 444.7,-57.33 444.7,-57.33 438.7,-57.33 432.7,-51.33 432.7,-45.33 432.7,-45.33 432.7,-18.75 432.7,-18.75 432.7,-12.75 438.7,-6.75 444.7,-6.75 444.7,-6.75 600.55,-6.75 600.55,-6.75 606.55,-6.75 612.55,-12.75 612.55,-18.75 612.55,-18.75 612.55,-45.33 612.55,-45.33 612.55,-51.33 606.55,-57.33 600.55,-57.33"/>
+<text xml:space="preserve" text-anchor="middle" x="522.62" y="-39.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">images job (main only)</text>
+<text xml:space="preserve" text-anchor="middle" x="522.62" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">matrix build, tagged by sha</text>
+<text xml:space="preserve" text-anchor="middle" x="522.62" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">packages: write</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M401.08,-32.04C408.37,-32.04 415.74,-32.04 423.06,-32.04"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="422.77,-34.84 430.77,-32.04 422.77,-29.24 422.77,-34.84"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M793.65,-50.58C793.65,-50.58 656.55,-50.58 656.55,-50.58 650.55,-50.58 644.55,-44.58 644.55,-38.58 644.55,-38.58 644.55,-25.5 644.55,-25.5 644.55,-19.5 650.55,-13.5 656.55,-13.5 656.55,-13.5 793.65,-13.5 793.65,-13.5 799.65,-13.5 805.65,-19.5 805.65,-25.5 805.65,-25.5 805.65,-38.58 805.65,-38.58 805.65,-44.58 799.65,-50.58 793.65,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="725.1" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deploy job (093)</text>
+<text xml:space="preserve" text-anchor="middle" x="725.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">production environment</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M613.02,-32.04C620.28,-32.04 627.63,-32.04 634.9,-32.04"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="634.53,-34.84 642.53,-32.04 634.53,-29.24 634.53,-34.84"/>
+</g>
+</g>
+</svg>

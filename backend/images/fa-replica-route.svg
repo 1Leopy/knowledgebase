@@ -1,0 +1,34 @@
+<svg role="img" width="584pt" height="141pt"
+ viewBox="0.00 0.00 584.00 141.00" xmlns="http://www.w3.org/2000/svg">
+<title>Where a read goes: writes and primary-only routes (token version, idempotency, payment decisions, anything transactional) always primary; a customer who wrote within 5 s (fresh:&lt;user&gt; key) reads primary; replica lag &gt;= 5 s or a failed probe sends everything primary; otherwise the replica answers, lag gauged every 2 s from pg_last_wal_replay positions on a dedicated probe query</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 123.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-123.08 565.6,-123.08 565.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M169.35,-105.08C169.35,-105.08 12,-105.08 12,-105.08 6,-105.08 0,-99.08 0,-93.08 0,-93.08 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 169.35,-68 169.35,-68 175.35,-68 181.35,-74 181.35,-80 181.35,-80 181.35,-93.08 181.35,-93.08 181.35,-99.08 175.35,-105.08 169.35,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="90.68" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">writes + primary&#45;only reads</text>
+<text xml:space="preserve" text-anchor="middle" x="90.68" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">always primary</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M331.23,-36C331.23,-36 230.12,-36 230.12,-36 224.12,-36 218.12,-30 218.12,-24 218.12,-24 218.12,-12 218.12,-12 218.12,-6 224.12,0 230.12,0 230.12,0 331.23,0 331.23,0 337.23,0 343.23,-6 343.23,-12 343.23,-12 343.23,-24 343.23,-24 343.23,-30 337.23,-36 331.23,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="280.68" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">otherwise: replica</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M342.85,-105.08C342.85,-105.08 218.5,-105.08 218.5,-105.08 212.5,-105.08 206.5,-99.08 206.5,-93.08 206.5,-93.08 206.5,-80 206.5,-80 206.5,-74 212.5,-68 218.5,-68 218.5,-68 342.85,-68 342.85,-68 348.85,-68 354.85,-74 354.85,-80 354.85,-80 354.85,-93.08 354.85,-93.08 354.85,-99.08 348.85,-105.08 342.85,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="280.68" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fresh:&lt;user&gt; set (5 s)</text>
+<text xml:space="preserve" text-anchor="middle" x="280.68" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; primary</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="1,5" d="M280.68,-67.36C280.68,-60.69 280.68,-53 280.68,-45.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.48,-45.76 280.68,-37.76 277.88,-45.76 283.48,-45.76"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M535.6,-105.08C535.6,-105.08 391.75,-105.08 391.75,-105.08 385.75,-105.08 379.75,-99.08 379.75,-93.08 379.75,-93.08 379.75,-80 379.75,-80 379.75,-74 385.75,-68 391.75,-68 391.75,-68 535.6,-68 535.6,-68 541.6,-68 547.6,-74 547.6,-80 547.6,-80 547.6,-93.08 547.6,-93.08 547.6,-99.08 541.6,-105.08 535.6,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="463.68" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lag &gt;= 5 s or probe fails</text>
+<text xml:space="preserve" text-anchor="middle" x="463.68" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; primary (gauge alerts)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="1,5" d="M413.67,-67.36C390.2,-58.82 362.11,-48.61 337.81,-39.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="338.94,-37.21 330.46,-37.1 337.02,-42.47 338.94,-37.21"/>
+</g>
+</g>
+</svg>

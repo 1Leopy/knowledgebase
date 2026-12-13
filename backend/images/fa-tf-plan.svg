@@ -1,0 +1,42 @@
+<svg role="img" width="1195pt" height="87pt"
+ viewBox="0.00 0.00 1195.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>What the Terraform files describe: an SSH key, one private network, two firewalls (SSH and the Kubernetes API from your address only), five servers (three cluster nodes, two data servers), a load balancer on the private network sending ports 80 and 443 to the nodes, and DNS A and AAAA records for api: 17 resources in all, with state in a locked S3/R2 bucket; plan is reviewed on every PR, applied only from an approved saved plan</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.98)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.98 1176.9,-68.98 1176.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M216.6,-43.49C216.6,-43.49 12,-43.49 12,-43.49 6,-43.49 0,-37.49 0,-31.49 0,-31.49 0,-19.49 0,-19.49 0,-13.49 6,-7.49 12,-7.49 12,-7.49 216.6,-7.49 216.6,-7.49 222.6,-7.49 228.6,-13.49 228.6,-19.49 228.6,-19.49 228.6,-31.49 228.6,-31.49 228.6,-37.49 222.6,-43.49 216.6,-43.49"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-19.89" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DNS api A+AAAA &#45;&gt; load balancer</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M516.2,-44.03C516.2,-44.03 326.6,-44.03 326.6,-44.03 320.6,-44.03 314.6,-38.03 314.6,-32.03 314.6,-32.03 314.6,-18.95 314.6,-18.95 314.6,-12.95 320.6,-6.95 326.6,-6.95 326.6,-6.95 516.2,-6.95 516.2,-6.95 522.2,-6.95 528.2,-12.95 528.2,-18.95 528.2,-18.95 528.2,-32.03 528.2,-32.03 528.2,-38.03 522.2,-44.03 516.2,-44.03"/>
+<text xml:space="preserve" text-anchor="middle" x="421.4" y="-26.64" font-family="Helvetica,Arial,sans-serif" font-size="13.00">load balancer :80 :443</text>
+<text xml:space="preserve" text-anchor="middle" x="421.4" y="-13.14" font-family="Helvetica,Arial,sans-serif" font-size="13.00">private network, PROXY protocol</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M228.91,-25.49C253.62,-25.49 279.79,-25.49 304.59,-25.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="304.51,-28.29 312.51,-25.49 304.51,-22.69 304.51,-28.29"/>
+<text xml:space="preserve" text-anchor="middle" x="271.6" y="-26.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">10.0.1.0/24</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M809.8,-44.03C809.8,-44.03 626.2,-44.03 626.2,-44.03 620.2,-44.03 614.2,-38.03 614.2,-32.03 614.2,-32.03 614.2,-18.95 614.2,-18.95 614.2,-12.95 620.2,-6.95 626.2,-6.95 626.2,-6.95 809.8,-6.95 809.8,-6.95 815.8,-6.95 821.8,-12.95 821.8,-18.95 821.8,-18.95 821.8,-32.03 821.8,-32.03 821.8,-38.03 815.8,-44.03 809.8,-44.03"/>
+<text xml:space="preserve" text-anchor="middle" x="718" y="-26.64" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 k3s nodes (servers)</text>
+<text xml:space="preserve" text-anchor="middle" x="718" y="-13.14" font-family="Helvetica,Arial,sans-serif" font-size="13.00">public: 22 + 6443 from you only</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M528.76,-25.49C553.31,-25.49 579.51,-25.49 604.32,-25.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="604.24,-28.29 612.24,-25.49 604.24,-22.69 604.24,-28.29"/>
+<text xml:space="preserve" text-anchor="middle" x="571.2" y="-26.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">10.0.1.0/24</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1158.9,-46.35C1158.9,-48.91 1102.63,-50.98 1033.35,-50.98 964.07,-50.98 907.8,-48.91 907.8,-46.35 907.8,-46.35 907.8,-4.63 907.8,-4.63 907.8,-2.08 964.07,0 1033.35,0 1102.63,0 1158.9,-2.08 1158.9,-4.63 1158.9,-4.63 1158.9,-46.35 1158.9,-46.35"/>
+<path fill="none" stroke="#1f2933" stroke-width="1.3" d="M1158.9,-46.35C1158.9,-43.79 1102.63,-41.72 1033.35,-41.72 964.07,-41.72 907.8,-43.79 907.8,-46.35"/>
+<text xml:space="preserve" text-anchor="middle" x="1033.35" y="-26.64" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 data servers</text>
+<text xml:space="preserve" text-anchor="middle" x="1033.35" y="-13.14" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres primary+replica, Redis, MinIO</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M822.04,-25.49C846.34,-25.49 872.61,-25.49 898.07,-25.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="897.89,-28.29 905.89,-25.49 897.89,-22.69 897.89,-28.29"/>
+<text xml:space="preserve" text-anchor="middle" x="864.8" y="-26.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">10.0.1.0/24</text>
+</g>
+</g>
+</svg>

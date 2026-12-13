@@ -1,0 +1,27 @@
+<svg role="img" width="401pt" height="197pt"
+ viewBox="0.00 0.00 401.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>On 10 June 2027 a replay of the last 7 days reads only outbox_2027_06; the last 30 days read May and June; a by-id lookup with no occurred_at condition reads every partition; months are made ahead by a daily timetable job and detached after 90 days once fully published (DETACH CONCURRENTLY on a dedicated connection, never inside a transaction)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 382.7,-179.08 382.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M110.1,-161.08C110.1,-161.08 31.5,-161.08 31.5,-161.08 25.5,-161.08 19.5,-155.08 19.5,-149.08 19.5,-149.08 19.5,-136 19.5,-136 19.5,-130 25.5,-124 31.5,-124 31.5,-124 110.1,-124 110.1,-124 116.1,-124 122.1,-130 122.1,-136 122.1,-136 122.1,-149.08 122.1,-149.08 122.1,-155.08 116.1,-161.08 110.1,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="70.8" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">last 7 days</text>
+<text xml:space="preserve" text-anchor="middle" x="70.8" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2027_06 only</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M352.7,-99.08C352.7,-99.08 185.6,-99.08 185.6,-99.08 179.6,-99.08 173.6,-93.08 173.6,-87.08 173.6,-87.08 173.6,-74 173.6,-74 173.6,-68 179.6,-62 185.6,-62 185.6,-62 352.7,-62 352.7,-62 358.7,-62 364.7,-68 364.7,-74 364.7,-74 364.7,-87.08 364.7,-87.08 364.7,-93.08 358.7,-99.08 352.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="269.15" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">daily job 03:00 Lagos:</text>
+<text xml:space="preserve" text-anchor="middle" x="269.15" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">make next month, detach old</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M129.6,-99.08C129.6,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 129.6,-62 129.6,-62 135.6,-62 141.6,-68 141.6,-74 141.6,-74 141.6,-87.08 141.6,-87.08 141.6,-93.08 135.6,-99.08 129.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="70.8" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">last 30 days</text>
+<text xml:space="preserve" text-anchor="middle" x="70.8" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2027_05 + 2027_06</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M120.6,-37.08C120.6,-37.08 21,-37.08 21,-37.08 15,-37.08 9,-31.08 9,-25.08 9,-25.08 9,-12 9,-12 9,-6 15,0 21,0 21,0 120.6,0 120.6,0 126.6,0 132.6,-6 132.6,-12 132.6,-12 132.6,-25.08 132.6,-25.08 132.6,-31.08 126.6,-37.08 120.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="70.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no date condition</text>
+<text xml:space="preserve" text-anchor="middle" x="70.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">every partition</text>
+</g>
+</g>
+</svg>
