@@ -4,12 +4,12 @@ id: 5a6656d2-d36f-4ea1-bd80-a88cb1677390
 
 # MCP in Production 2: The Door and the Person's Permissions
 
-**Every call to the MCP server now goes through a door that checks the token and hands the tools the person it's for, and every tool also asks whether the person let this assistant do what it's about to do.**
+Part 1 can verify a token and turn it into Bayo, always a customer. But nothing runs that check on a request yet, and the tools still cannot see who they act for. What door goes in front of `/mcp`, and how does Bayo's answer to "who is this?" become "what did I let this assistant do?"
 
 ## Before you start
 <!-- bite: 6a4c1a4b-a6cb-4937-868f-d25bd288670a -->
 
-You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|part 1]]: `KeySet` and `TokenCheck` exist, and `verify` turns a good token into a customer `Identity`. This part leans on lesson 7 (problem responses), lesson 12 (`AuthUser`, an extractor) and lesson 13 (the policy inside the services).
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|part 1]]: `KeySet` and `TokenCheck` exist, and `verify` turns a good token into a customer `Identity`. This part leans on [[backend/frameworks/axum/02-the-core-backend/009-errors-1|Errors 1]] (problem responses), [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]] (`AuthUser`, an extractor) and [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]] (the policy inside the services).
 
 After this part you will be able to:
 
@@ -17,6 +17,13 @@ After this part you will be able to:
 2. Answer a missing or bad token the way MCP clients expect.
 3. Pass the person from the HTTP request to the tools, with an rmcp extractor of your own.
 4. Check scopes in each tool, on top of the same permissions REST uses.
+
+## What the door in front of /mcp is
+<!-- bite: 10b05a63-c3df-4fb6-903b-d12bd47058f5 -->
+
+**The door is Axum middleware on a router of its own in front of rmcp: it checks the token on every request, answers a missing or bad one the way MCP clients expect, and puts the `Caller` it made into the request for the tools.** Bayo's role still says what Bayo can do; the token's scopes say what Bayo let this assistant do, and both must say yes.
+
+This is part 2 of 5 on MCP in production. Here: the token-checking door and the 401 challenge, the public metadata beside it, a custom extractor that brings the person to the tools, and scopes in each tool.
 
 ## Where we stopped
 <!-- bite: d7d01769-1a3a-4e14-a094-6f5b9d846a72 -->
@@ -78,10 +85,10 @@ fn challenge(gate: &Gate, error: Option<&str>) -> Response {
 
 1. **No `Authorization` header: 401 with the `WWW-Authenticate` header from part 1**, so the client knows where to log in.
 2. **A bad token: the same 401, plus `error="invalid_token"`.** That's the standard way (RFC 6750) to say "the token you sent is no good". It tells the client to get a new token, not which check failed.
-3. **A good token becomes a `Caller` in the request's extensions**, like lesson 12's `AuthUser` but put there by middleware, because rmcp, not an Axum handler, runs next.
+3. **A good token becomes a `Caller` in the request's extensions**, like [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]]' `AuthUser` but put there by middleware, because rmcp, not an Axum handler, runs next.
 4. **"Bearer" in any case.** `Authorization: bearer …` is allowed by the HTTP standard, so `eq_ignore_ascii_case`.
 
-And the 401 still goes through lesson 7's `write_problems`, which keeps the headers set further in: so the body is our usual problem JSON, and the `WWW-Authenticate` header survives.
+And the 401 still goes through [[backend/frameworks/axum/02-the-core-backend/009-errors-1|Errors 1]]' `write_problems`, which keeps the headers set further in: so the body is our usual problem JSON, and the `WWW-Authenticate` header survives.
 
 ## Step 2: mounting it
 <!-- bite: eb60c721-5e2e-4250-a45d-c8ea58f3ecf7 -->
@@ -121,11 +128,11 @@ And `lib.rs` merges it where `nest_service` used to be:
 3. **The metadata route is added after the layers**, so it isn't behind the token check. It has to be public: it's how a client with no token finds out where to get one. It holds no secrets, and it sets `Access-Control-Allow-Origin: *` so browser-based clients can read it.
 4. **`.with_state(mcp.metadata.clone())` on the route itself**, so this one route has its own small state and the router can still merge into the app, whatever the app's state is.
 
-In the Go version of this lesson, `/mcp` had to move off the main router, because Go's login middleware read every Bearer token as one of the app's own. Ours never had that problem: lesson 12 made login an *extractor*, `AuthUser`, that only routes asking for it run. Routes that don't ask never look at the header. So `/mcp` just gets its own two layers.
+In the Go version of this lesson, `/mcp` had to move off the main router, because Go's login middleware read every Bearer token as one of the app's own. Ours never had that problem: [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]] made login an *extractor*, `AuthUser`, that only routes asking for it run. Routes that don't ask never look at the header. So `/mcp` just gets its own two layers.
 
-Now the whole MCP server needs a login, menu tools included. That's simpler, and it means every call has a person to rate-limit. If you also want a menu anyone's assistant can browse without logging in, serve lesson 23's read-only server at a second address, like `/mcp/public`, with no door.
+Now the whole MCP server needs a login, menu tools included. That's simpler, and it means every call has a person to rate-limit. If you also want a menu anyone's assistant can browse without logging in, serve [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]]' read-only server at a second address, like `/mcp/public`, with no door.
 
-**One rule the MCP spec states outright: never pass this token on.** If a tool needs to call another service (the notifications service in lesson 29, say), it uses *our* credentials for that service (lesson 33), never Bayo's MCP token. A token passed along lets every service it reaches act as Bayo wherever the token works, and its audience check stops meaning anything.
+**One rule the MCP spec states outright: never pass this token on.** If a tool needs to call another service (the notifications service in [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|Splitting Out a Microservice 1]], say), it uses *our* credentials for that service ([[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Other Services Safely 3]]), never Bayo's MCP token. A token passed along lets every service it reaches act as Bayo wherever the token works, and its audience check stops meaning anything.
 
 ## Step 3: from the request to a tool
 <!-- bite: f8f14819-2ed3-4e7a-9533-6f3a4fdfbb30 -->
@@ -151,7 +158,7 @@ impl<C: AsRequestContext> FromContextPart<C> for Caller {
 ## Step 4: scopes and the same permissions
 <!-- bite: f8d96277-8dec-4d75-b1d3-be11b0d11b5b -->
 
-Bayo approved some scopes. The assistant's tools must respect them, **and** Bayo's own permissions from lesson 13 still apply. Both must say yes. In `oauth.rs`:
+Bayo approved some scopes. The assistant's tools must respect them, **and** Bayo's own permissions from [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]] still apply. Both must say yes. In `oauth.rs`:
 
 ```rust
 /// What the person let an assistant do. Named permissions they approved at the authorization server.
@@ -210,7 +217,7 @@ Each tool starts with its scope, then calls the service exactly as REST does. `s
     }
 ```
 
-`self.orders.get(input.order_id, who)` is the same call as `GET /v2/orders/{id}`. Lesson 13 put the rule inside the service: you see an order if you're staff or it's yours, and someone else's order is "not found". Since `who` is always a customer, an assistant can only ever see its own person's orders, whatever id the model sends. The tool doesn't enforce that; it *can't* get it wrong.
+`self.orders.get(input.order_id, who)` is the same call as `GET /v2/orders/{id}`. [[backend/frameworks/axum/04-who-can-do-what/033-authorization-2|Authorization 2]] put the rule inside the service: you see an order if you're staff or it's yours, and someone else's order is "not found". Since `who` is always a customer, an assistant can only ever see its own person's orders, whatever id the model sends. The tool doesn't enforce that; it *can't* get it wrong.
 
 Live, with Bayo's assistant asking about order 13, which is Ada's:
 
@@ -223,6 +230,13 @@ Why scopes on top of roles? Because Bayo might connect two assistants: one he tr
 ```json
 {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"This assistant wasn't given the \"orders:write\" permission on Mama Put. Ask the person to connect it again with that permission."}],"isError":true}}
 ```
+
+## Seeing two locks, both must open
+<!-- bite: c4a3215f-41bd-4985-8b98-c89fe431bb41 -->
+
+A staff member's assistant still acts as a customer, and a read-only grant can read Bayo's own orders but cannot prepare one.
+
+![A staff member token downgraded to a customer role with orders:read scope only, allowed to check its own orders through the same service as REST but refused prepare_order because the grant has no orders:write permission](../../../images/ax-scope-role.svg)
 
 ## The Rust in this part
 <!-- bite: e471a0ca-a849-43bb-95f5-d81ab7947b27 -->
@@ -255,29 +269,63 @@ mama-put/
 
 1. **Saying why a token failed.** One 401, `invalid_token`, nothing more. And a 503, not a 401, when it's your side that failed.
 2. **Putting the metadata route behind the token check.** A client with no token can't find out where to get one.
-3. **Scopes instead of permissions.** Both must say yes: the scope for the app, lesson 13's policy for the person.
+3. **Scopes instead of permissions.** Both must say yes: the scope for the app, [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' policy for the person.
 4. **Checking ownership in the tool.** Call the same service as REST, with the `Identity`, and let it decide. A tool can't forget a rule it never had.
-5. **Passing the person's token on to other services.** Use your own service credentials (lesson 33).
+5. **Passing the person's token on to other services.** Use your own service credentials ([[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Calling Other Services Safely 3]]).
 
 ## Check your understanding
 <!-- bite: 80d00837-b1f9-4ee5-96f4-2589169b3c5b -->
 
-1. Why is every token problem the same 401, while a failed database lookup is a 503?
-2. Why did `/mcp` have to move off the main router in Go, but only gain two layers in Axum?
-3. In what order do `require_token` and `per_person` run, and how does the code say so?
-4. How does a tool get the `Caller` that `require_token` made?
-5. Bayo connects two assistants. One should only read his orders. What stops it placing one, and what stops either of them seeing Ada's orders?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: mcq id="61ed009d" -->
+   Why is every token problem the same 401, while a failed database lookup is a 503?
 
-1. The 401 tells an attacker nothing about which check to work on. A failed lookup isn't the token's fault, so it gets a 503 (try again), and the real error goes in our logs. A 401 would make the client think the token was bad, and maybe send Bayo to log in again for nothing.
-2. Go's login was a middleware that read every Bearer token as one of the app's own, so an MCP token failed it before reaching the MCP server. Axum's login is an extractor, run only by routes that ask for `AuthUser`, so `/mcp` was never checked by it; it only needed its own token check and limit.
-3. `require_token` first, then `per_person`. `.layer(a).layer(b)` puts `b` outside `a`, and `require_token` is added last, so it's outermost.
-4. The middleware puts it in the HTTP request's extensions. rmcp hands every tool the request's `Parts`, and our `FromContextPart` impl takes the `Caller` out of them, so a tool just asks for `caller: Caller`.
-5. The scope: its token only has `orders:read`, so `caller.may(Scope::OrdersWrite)` refuses. And lesson 13's policy inside `OrderService::get`: Bayo, as a customer, only sees his own orders, whichever assistant asks.
+   - [x] The 401 tells an attacker nothing about which check to work on; a failed lookup is not the token's fault, so it gets a 503 and the real error goes in our logs
+   - [ ] 401 is easier to build in middleware than 503
+   - [ ] A 503 would make the client send Bayo to log in again, which is expensive
 
-</details>
+   <details><summary>Answer</summary>
+
+   The 401 tells an attacker nothing about which check to work on. A failed lookup isn't the token's fault, so it gets a 503 (try again), and the real error goes in our logs. A 401 would make the client think the token was bad, and maybe send Bayo to log in again for nothing.
+
+   </details>
+
+2. <!-- q: open id="00d5d8fe" -->
+   Why did `/mcp` have to move off the main router in Go, but only gain two layers in Axum?
+
+   <details><summary>Answer</summary>
+
+   Go's login was a middleware that read every Bearer token as one of the app's own, so an MCP token failed it before reaching the MCP server. Axum's login is an extractor, run only by routes that ask for `AuthUser`, so `/mcp` was never checked by it; it only needed its own token check and limit.
+
+   </details>
+
+3. <!-- q: open id="2c698d46" -->
+   In what order do `require_token` and `per_person` run, and how does the code say so?
+
+   <details><summary>Answer</summary>
+
+   `require_token` first, then `per_person`. `.layer(a).layer(b)` puts `b` outside `a`, and `require_token` is added last, so it's outermost.
+
+   </details>
+
+4. <!-- q: open id="e5efcb0c" -->
+   How does a tool get the `Caller` that `require_token` made?
+
+   <details><summary>Answer</summary>
+
+   The middleware puts it in the HTTP request's extensions. rmcp hands every tool the request's `Parts`, and our `FromContextPart` impl takes the `Caller` out of them, so a tool just asks for `caller: Caller`.
+
+   </details>
+
+5. <!-- q: open id="a87231e5" -->
+   Bayo connects two assistants. One should only read his orders. What stops it placing one, and what stops either of them seeing Ada's orders?
+
+   <details><summary>Answer</summary>
+
+   The scope: its token only has `orders:read`, so `caller.may(Scope::OrdersWrite)` refuses. And [[backend/frameworks/axum/04-who-can-do-what/033-authorization-2|Authorization 2]]' policy inside `OrderService::get`: Bayo, as a customer, only sees his own orders, whichever assistant asks.
+
+   </details>
 
 ## Practice
 <!-- bite: cccec5cc-659b-4e8a-86c1-651abb2233d7 -->
@@ -293,9 +341,12 @@ mama-put/
 
 The assistant now arrives as Bayo, a customer, with only the scopes he gave it, and every tool asks the services the same questions REST does. It can read his orders. Next it will want to *place* one, and that's where a misunderstanding costs money. Part 3 builds ordering in three layers, so that a model can never spend Bayo's money on a guess.
 
+**Next:** [[backend/frameworks/axum/06-other-ways-to-talk/064-mcp-in-production-3|MCP in Production 3: Quotes and Asking the Person]]. Three layers: the AI can't pay, a quote it must use exactly once, and asking the person on their own screen.
+
 ## Related
 <!-- bite: 8d510e2c-25d2-404c-b1d2-a0d228d03623 -->
 
+- [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|Previous: MCP in Production 1]]
 - [[backend/frameworks/axum/06-other-ways-to-talk/064-mcp-in-production-3|Next: MCP in Production 3: Quotes and Asking the Person]]
 - [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|MCP in Production 1: Logging In]] — the token check this door runs
 - [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization]] — the policy that still applies under every scope
@@ -304,4 +355,5 @@ The assistant now arrives as Bayo, a customer, with only the scopes he gave it, 
 ## About this lesson
 <!-- bite: ac92041f-bd21-4d3f-8c70-03ad3abfca82 -->
 
-**Level:** Advanced. Part 2 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 and jsonwebtoken 12. Covers a token-checking middleware in front of rmcp on a router of its own, the 401 challenge with `resource_metadata` and `invalid_token`, a 503 for our own failures, the public protected resource metadata route, why Axum's extractor-based login didn't need `/mcp` moved, never passing tokens on, a custom rmcp extractor that brings the person to the tools, and scopes checked in each tool on top of the services' own policy.
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What the door in front of /mcp is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 63, part 2 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 and jsonwebtoken 12. Covers a token-checking middleware in front of rmcp on a router of its own, the 401 challenge with `resource_metadata` and `invalid_token`, a 503 for our own failures, the public protected resource metadata route, why Axum's extractor-based login didn't need `/mcp` moved, never passing tokens on, a custom rmcp extractor that brings the person to the tools, and scopes checked in each tool on top of the services' own policy.

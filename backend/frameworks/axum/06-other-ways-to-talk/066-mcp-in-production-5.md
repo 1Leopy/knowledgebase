@@ -4,12 +4,12 @@ id: 718656e3-4904-4eb7-9ea0-38e5e6b5938c
 
 # MCP in Production 5: Trying It and Testing
 
-**The last part puts the MCP pieces together in `main`, places a real order by hand through a pretend authorization server, and tests every promise the first four parts made.**
+Four parts of MCP in production are written, and none of it has run yet: the token check, the door, scopes, quotes, the question to the person, the limits and the record. How do we wire it into `main`, place a real order by hand, and test every promise those parts made?
 
 ## Before you start
 <!-- bite: 206570af-23f8-4c70-a355-2bd2614663ff -->
 
-You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/065-mcp-in-production-4|part 4]]. Every piece is written: `TokenCheck`, the door, scopes, quotes and the question to the person, the limits and the record of where orders came from. You'll need `openssl` for a key, and Postgres and both Redis servers running, as since lesson 19.
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/065-mcp-in-production-4|part 4]]. Every piece is written: `TokenCheck`, the door, scopes, quotes and the question to the person, the limits and the record of where orders came from. You'll need `openssl` for a key, and Postgres and both Redis servers running, as since [[backend/frameworks/axum/05-what-real-products-need/048-caching-1|Caching 1]].
 
 After this part you will be able to:
 
@@ -17,6 +17,13 @@ After this part you will be able to:
 2. Call the MCP server by hand, with both the older protocol and 2026-07-28.
 3. Test token checks, scopes, the whole order and the limits, with signed tokens and hosts that confirm, decline or can't ask.
 4. Spot two ways a growing test suite can fail that have nothing to do with the code under test.
+
+## What a pretend authorization server is
+<!-- bite: b71ef7e2-ddb0-4f43-bf45-385ae5e9df5b -->
+
+**A pretend authorization server is a tiny program on your own computer that signs tokens with a test key and publishes the matching public key as a JWKS, so the real check runs against real signatures.** It gives a token to anyone who asks, which is exactly why it must never be deployed. The tests use the same idea with key files instead of a running server.
+
+This is part 5 of 5 on MCP in production. Here: wiring `main`, trying the login and an order by hand, the tests' authorization server and hosts, what the fifteen tests check, and two test-suite failures that were not bugs in the code.
 
 ## Where we stopped
 <!-- bite: e11b0014-923e-4237-bc70-96a6279ba649 -->
@@ -167,7 +174,7 @@ call place_order '"arguments":{"quoteId":"7bf330cf6ecf0bbd6464755d36636ba1"},"in
 {"jsonrpc":"2.0","id":7,"result":{"resultType":"complete","content":[…],"structuredContent":{"orderId":14,"total":"₦3,000.00","payHere":"https://checkout.paystack.com/0peioxfhpn","note":"Give the person this link to pay. The order is cooked once it's paid."},"isError":false}}
 ```
 
-(The checkout link is from lesson 17's pretend Paystack.) The same call once more:
+(The checkout link is from [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' pretend Paystack.) The same call once more:
 
 ```json
 {"jsonrpc":"2.0","id":7,"result":{"resultType":"complete","content":[{"type":"text","text":"That quote has expired or was already used. Use prepare_order to make a new one."}],"isError":true}}
@@ -376,14 +383,21 @@ What the 15 tests check, each one run while writing this lesson:
 14. **The shop is closed**: no quote at 5 a.m.
 15. **Calls per person**: with a limit of 3, the fourth call is a 429 with `Retry-After`.
 
+## Seeing the four test hosts
+<!-- bite: 412db286-099d-4389-b62c-d6d9db07aab1 -->
+
+A host that asks and hears yes places once; a host whose person says no places nothing; and hosts that cannot ask, or are too old to be asked, still place only from the quote, once.
+
+![Four test hosts for MCP in production, a modern host that asks with a yes placing one order asked exactly once, a modern host declined placing nothing, a host that cannot ask placing from the quote alone still once, and an older host that could ask getting no question because the protocol is too old](../../../images/ax-test-hosts.svg)
+
 ## Step 4: two things that went wrong
 <!-- bite: d4843f12-3f8c-4b11-bcbf-fe909e0ca0a5 -->
 
 Two things went wrong while these were being written, and both are worth knowing.
 
-**Password hashing was too slow.** Every test signs a user up, and Argon2 (lesson 12) is deliberately slow; unoptimised, as Cargo builds it for tests, it's very slow. With 14 tests running at once, a sign-up hit the app's 10-second timeout and got a 408. The fix is the same as lesson 18's for images: optimise just that crate (and its hash function, `blake2`) even in development, with the `[profile.dev.package.argon2]` lines from part 1's "What to install". It changes nothing but speed.
+**Password hashing was too slow.** Every test signs a user up, and Argon2 ([[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]]) is deliberately slow; unoptimised, as Cargo builds it for tests, it's very slow. With 14 tests running at once, a sign-up hit the app's 10-second timeout and got a 408. The fix is the same as [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]' for images: optimise just that crate (and its hash function, `blake2`) even in development, with the `[profile.dev.package.argon2]` lines from part 1's "What to install". It changes nothing but speed.
 
-**The tests ran out of database connections.** `#[sqlx::test]` gives each test binary 20 connections in total, shared by every test running at once (eight, on an eight-core laptop). Each `TestApp` keeps one open for the whole test, for lesson 20's kitchen listener. Eight listeners, plus the requests, and some tests waited so long for a connection that they failed with `PoolTimedOut`. These tests never watch the kitchen, so `Settings` gained a switch, and the file's `app` helper turns it off:
+**The tests ran out of database connections.** `#[sqlx::test]` gives each test binary 20 connections in total, shared by every test running at once (eight, on an eight-core laptop). Each `TestApp` keeps one open for the whole test, for [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' kitchen listener. Eight listeners, plus the requests, and some tests waited so long for a connection that they failed with `PoolTimedOut`. These tests never watch the kitchen, so `Settings` gained a switch, and the file's `app` helper turns it off:
 
 ```rust
 /// The app, without the kitchen's live events: these tests don't watch the kitchen.
@@ -454,22 +468,56 @@ mama-put/
 ## Check your understanding
 <!-- bite: 2b925c5d-0203-4eb1-8cd4-ed924e57dd83 -->
 
-1. Why is there a "stranger" key in `tests/keys/`?
-2. What does a 2026-07-28 request carry that the older protocol didn't, and why did rmcp's test client need `serve_with_lifecycle` for it?
-3. Why does the key-fetching test send five made-up kids, and expect no more fetches?
-4. Why did the MCP tests run out of database connections, and why was turning off live events the right fix?
-5. Which test checks that staff act only as customers, and how?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: mcq id="980bd882" -->
+   Why is there a "stranger" key in `tests/keys/`?
 
-1. To sign forged tokens: right header, right claims, wrong key. `verify` must refuse them, and the test proves the signature check really happens.
-2. Its protocol version and the client's capabilities in every request's `_meta`, and the `Mcp-Method` and `Mcp-Name` headers, instead of an `initialize` handshake. rmcp's plain `serve` still uses the handshake, which means the older protocol, so our server never asked; `ClientLifecycleMode::Discover` makes a 2026-07-28 host.
-3. Because anyone can send made-up kids. Within a minute of the last fetch, an unknown kid must just be an invalid token, or an attacker could make us download the keys on every request.
-4. `#[sqlx::test]` shares 20 connections among all the tests running at once, and every `TestApp` held one for the whole test for the kitchen listener. These tests never watch the kitchen, so not listening frees a connection per test without changing what's tested.
-5. `an_assistant_acts_only_as_a_customer_and_only_for_its_person`: staff member Chidi sees Ada's order in the app, but his assistant is told "There's no order 1", and can see his own.
+   - [ ] To sign the good tokens, faster than the server key
+   - [x] To sign forged tokens, right header and right claims with the wrong key, so the tests prove the signature check really happens
+   - [ ] To encrypt the tokens the tests send
 
-</details>
+   <details><summary>Answer</summary>
+
+   To sign forged tokens: right header, right claims, wrong key. `verify` must refuse them, and the test proves the signature check really happens.
+
+   </details>
+
+2. <!-- q: open id="445193e3" -->
+   What does a 2026-07-28 request carry that the older protocol didn't, and why did rmcp's test client need `serve_with_lifecycle` for it?
+
+   <details><summary>Answer</summary>
+
+   Its protocol version and the client's capabilities in every request's `_meta`, and the `Mcp-Method` and `Mcp-Name` headers, instead of an `initialize` handshake. rmcp's plain `serve` still uses the handshake, which means the older protocol, so our server never asked; `ClientLifecycleMode::Discover` makes a 2026-07-28 host.
+
+   </details>
+
+3. <!-- q: open id="5c8553cb" -->
+   Why does the key-fetching test send five made-up kids, and expect no more fetches?
+
+   <details><summary>Answer</summary>
+
+   Because anyone can send made-up kids. Within a minute of the last fetch, an unknown kid must just be an invalid token, or an attacker could make us download the keys on every request.
+
+   </details>
+
+4. <!-- q: open id="db37e4a9" -->
+   Why did the MCP tests run out of database connections, and why was turning off live events the right fix?
+
+   <details><summary>Answer</summary>
+
+   `#[sqlx::test]` shares 20 connections among all the tests running at once, and every `TestApp` held one for the whole test for the kitchen listener. These tests never watch the kitchen, so not listening frees a connection per test without changing what's tested.
+
+   </details>
+
+5. <!-- q: open id="29ec93b3" -->
+   Which test checks that staff act only as customers, and how?
+
+   <details><summary>Answer</summary>
+
+   `an_assistant_acts_only_as_a_customer_and_only_for_its_person`: staff member Chidi sees Ada's order in the app, but his assistant is told "There's no order 1", and can see his own.
+
+   </details>
 
 ## Practice
 <!-- bite: 73a83468-6275-439c-a91a-fa10cd7faa04 -->
@@ -485,11 +533,14 @@ mama-put/
 
 Okay!!!!! Mama Put's assistant door is ready for real people. The assistant logs in through a proper authorization server, its tokens are checked to the last claim with keys we fetch carefully, it always acts as a customer with only the scopes the person gave it, it quotes before it orders, asks the person on their own screen when the host can, can never pay, and runs into a cap long before it could do real harm. Strangers' text in its context can steer its words, but not its power.
 
-That finishes the fifth stretch of this subject: REST, GraphQL, gRPC and MCP, four doors onto one set of services. The next stretch is about the inside of the building. Mama Put's notifications (texts when food is ready, receipts, reminders) have grown into their own little world, and the next lesson moves them into a **second service** of their own, talking to the API through events and the gRPC contract from lesson 22. That's where "more than one service" stops being a diagram and becomes code.
+That finishes the fifth stretch of this subject: REST, GraphQL, gRPC and MCP, four doors onto one set of services. The next stretch is about the inside of the building. Mama Put's notifications (texts when food is ready, receipts, reminders) have grown into their own little world, and the next lesson moves them into a **second service** of their own, talking to the API through events and the gRPC contract from [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]]. That's where "more than one service" stops being a diagram and becomes code.
+
+**Next:** [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|Splitting Out a Microservice 1: Should You, and Where the Line Goes]]. Notifications become a second service of their own, talking to the API through events.
 
 ## Related
 <!-- bite: af0af45a-4e4e-425b-a8a2-94f97ea64bd9 -->
 
+- [[backend/frameworks/axum/06-other-ways-to-talk/065-mcp-in-production-4|Previous: MCP in Production 4]]
 - [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|Next: Splitting Out a Microservice 1: Should You, and Where the Line Goes]]
 - [[backend/frameworks/net-http/06-other-ways-to-talk/058-mcp-in-production-1|The same topic in net/http]] — keyfunc for the keys, the SDK's bearer middleware, and quotes in Redis
 - [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|MCP in Production 1: Logging In]] — where the topic starts
@@ -498,4 +549,5 @@ That finishes the fifth stretch of this subject: REST, GraphQL, gRPC and MCP, fo
 ## About this lesson
 <!-- bite: 5083aeaa-59b0-4c6e-b06d-f48e80ac0f22 -->
 
-**Level:** Advanced. Part 5 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 (protocol 2026-07-28) and jsonwebtoken 12. Covers wiring the MCP pieces in `main`, a pretend authorization server for local testing, calling the server by hand with the older protocol and with 2026-07-28 (per-request `_meta`, `Mcp-Method` and `Mcp-Name` headers, an "input required" answer and a retry with the person's answer), end-to-end tests with signed tokens, a test JWKS and hosts that confirm, decline or can't ask, and two test-suite failures that weren't bugs in the code: unoptimised password hashing, and database connections held for the whole test.
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What a pretend authorization server is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 66, part 5 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 (protocol 2026-07-28) and jsonwebtoken 12. Covers wiring the MCP pieces in `main`, a pretend authorization server for local testing, calling the server by hand with the older protocol and with 2026-07-28 (per-request `_meta`, `Mcp-Method` and `Mcp-Name` headers, an "input required" answer and a retry with the person's answer), end-to-end tests with signed tokens, a test JWKS and hosts that confirm, decline or can't ask, and two test-suite failures that weren't bugs in the code: unoptimised password hashing, and database connections held for the whole test.

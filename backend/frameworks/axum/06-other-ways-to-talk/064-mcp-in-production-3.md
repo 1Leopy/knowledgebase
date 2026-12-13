@@ -4,12 +4,12 @@ id: c663696f-1d31-4f52-bc18-221bf7a840b4
 
 # MCP in Production 3: Quotes and Asking the Person
 
-**An AI assistant must never spend someone's money on a guess, so ordering through MCP takes three layers: the assistant can't pay, it can only place what it was quoted, and the person is asked on their own screen.**
+The assistant now arrives as Bayo, with his scopes, and can check his orders. Now he says "order me two plates of jollof", and a model could mean it, misunderstand it, or be steered into it. How do we quote first, ask Bayo himself, and still stop the AI paying?
 
 ## Before you start
 <!-- bite: 977806a5-a249-459b-ad53-f4397ba80fc1 -->
 
-You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/063-mcp-in-production-2|part 2]]: tools get a `Caller` and check scopes. This part leans on lesson 15 (idempotency keys), lesson 17 (Paystack checkout links) and lesson 20 (one-use rows deleted with `DELETE … RETURNING`).
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/063-mcp-in-production-2|part 2]]: tools get a `Caller` and check scopes. This part leans on [[backend/frameworks/axum/04-who-can-do-what/036-idempotency-1|Idempotency 1]] (idempotency keys), [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] (Paystack checkout links) and [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]] (one-use rows deleted with `DELETE … RETURNING`).
 
 After this part you will be able to:
 
@@ -17,6 +17,13 @@ After this part you will be able to:
 2. Build a quote that a second tool places exactly once.
 3. Ask the person a question from a server with no sessions, with MCP's 2026-07-28 protocol, and fall back safely when the host can't ask.
 4. Put the three layers together in one tool, in the right order.
+
+## What a quote is
+<!-- bite: f043e65e-bf80-4d57-8a38-1eabe6e9fab0 -->
+
+**A quote is a checked, priced summary saved for one person for five minutes: what `prepare_order` worked out, and the only thing `place_order` may place, exactly once.** The model shows it, the person says yes or no, and the server places what was quoted at the price it quoted, or nothing.
+
+This is part 3 of 5 on MCP in production. Here: why one call must never spend money, the three layers, quotes in Postgres with `peek` and `take`, elicitation on a stateless server, and `place_order` putting it together.
 
 ## Where we stopped
 <!-- bite: 2ff2efa0-b39f-4aae-8479-6c5f5fcc52e0 -->
@@ -48,7 +55,7 @@ One misunderstanding, one injected sentence, one loop, and money moves. We'll bu
 ## Step 2: layer 1, the AI can't pay
 <!-- bite: aea4a923-a338-49ee-9851-76b914256f04 -->
 
-The most important design decision costs nothing: **no tool can complete a payment.** `place_order` creates an unpaid order and returns lesson 17's Paystack checkout link. Bayo opens it and pays on Paystack's page, himself. If the AI misunderstood, the worst case is an unpaid order, and lesson 17's rule means the kitchen doesn't cook unpaid orders.
+The most important design decision costs nothing: **no tool can complete a payment.** `place_order` creates an unpaid order and returns [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' Paystack checkout link. Bayo opens it and pays on Paystack's page, himself. If the AI misunderstood, the worst case is an unpaid order, and [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' rule means the kitchen doesn't cook unpaid orders.
 
 There's no saved-card tool, and there never will be one on this server. If Mama Put ever adds saved cards to the app, they stay out of MCP's reach.
 
@@ -185,7 +192,7 @@ impl Quotes {
 }
 ```
 
-1. **Why Postgres, not Redis?** It's lesson 20's stream tickets again: tiny rows that live for minutes and are used once. Postgres never throws a row away to save memory (our cache Redis would), it's already in every test, and a quote can join `dishes` for its name.
+1. **Why Postgres, not Redis?** It's [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' stream tickets again: tiny rows that live for minutes and are used once. Postgres never throws a row away to save memory (our cache Redis would), it's already in every test, and a quote can join `dishes` for its name.
 2. **`take` is one statement.** `DELETE … RETURNING` reads and deletes together, so two calls with the same quote can't both get it. The `WITH` wraps the delete so the result can join `dishes`.
 3. **The id is 16 random bytes**, far too many to guess. And every query has `user_id = $2` in it, so even a leaked quote id only works for its owner: Ada's assistant asking for Bayo's quote finds nothing.
 4. **`peek` and `take`** are both there for a reason you'll see in step 4.
@@ -195,7 +202,7 @@ impl Quotes {
 
 Before placing, the server asks **Bayo**, not the model, through **elicitation**. The host shows Bayo a real question on its own screen, and only Bayo can answer it. The model can't press "yes" for him: its tool call carries arguments, and the answer comes back from the host in a separate field the model never writes.
 
-There's a catch for our server. In older MCP versions, elicitation was the server sending a request to the client *in the middle of* a tool call, over an open session. Lesson 23 made our server **stateless**: no sessions, so nowhere for that request to go. The newest protocol version, **2026-07-28**, solved exactly this. Instead of asking mid-call, the tool **answers** "I need input first", with the question. The host asks the person, then makes the same call again with the answer attached. No session needed. rmcp supports both sides; rmcp's own docs call it a *multi round-trip request*.
+There's a catch for our server. In older MCP versions, elicitation was the server sending a request to the client *in the middle of* a tool call, over an open session. [[backend/frameworks/axum/06-other-ways-to-talk/061-mcp-server-2|Building an MCP Server 2]] made our server **stateless**: no sessions, so nowhere for that request to go. The newest protocol version, **2026-07-28**, solved exactly this. Instead of asking mid-call, the tool **answers** "I need input first", with the question. The host asks the person, then makes the same call again with the answer attached. No session needed. rmcp supports both sides; rmcp's own docs call it a *multi round-trip request*.
 
 Not every host speaks 2026-07-28, or supports elicitation, so we check first:
 
@@ -319,11 +326,18 @@ Look at what each detail buys:
 1. **`place_order` takes only a quote id.** The model can't slip in a different dish or quantity at the last step; the server places exactly what was quoted.
 2. **`peek` before asking, `take` after.** If Bayo says no, or the host never sends an answer, the quote isn't used up; it just runs out after 5 minutes. Only a yes uses it.
 3. **The price is checked again after `take`.** The quote promised Bayo ₦3,000. If the kitchen changed the price in those minutes, `place` would charge the new one, and Bayo would have said yes to a different total. So: a new quote, and a new yes.
-4. **The idempotency key is `mcp-` plus the quote id.** `take` already stops a second placing; if something ever gets past it, lesson 15's unique `(customer_id, idempotency_key)` index still means one order at most.
+4. **The idempotency key is `mcp-` plus the quote id.** `take` already stops a second placing; if something ever gets past it, [[backend/frameworks/axum/04-who-can-do-what/037-idempotency-2|Idempotency 2]]' unique `(customer_id, idempotency_key)` index still means one order at most.
 5. **At most 5 plates, `MAX_AI_PLATES`**, lower than the app's 20. AI orders get tighter limits than people tapping buttons.
 6. **The description says "only call place_order if they clearly say yes".** That's an instruction to the model, and good models follow it. But we don't *rely* on it: layers 1 and 3 hold even if the model ignores it, and layer 2 holds even if the host can't ask.
 7. **Annotations**: `place_order` says `read_only_hint = false` and `open_world_hint = true` (it reaches out to Paystack). Many hosts ask the person before running such a tool anyway, which is one more check, from the host's side.
 8. **Without elicitation**, layers 1 and 2 remain: the model must have made a quote, shown it, and used it once, and Bayo still has to pay on Paystack's page himself.
+
+## Seeing the three layers together
+<!-- bite: 6db3be3c-b9a5-4bb5-8a1b-b58a94a54530 -->
+
+`prepare_order` saves the quote, `place_order` takes only its id, asks Bayo through the host where it can, places exactly what was quoted unpaid, and Bayo pays himself.
+
+![Prepare_order checking the shop open, the dish and at most 5 plates and saving a 5 minute quote, place_order taking only the quote id, peeking while asking Bayo through the host, taking it once after a yes with a rechecked price, placing it unpaid, and Bayo opening the Paystack link himself](../../../images/ax-quote-layers.svg)
 
 ## The Rust in this part
 <!-- bite: 82336afa-7e6f-4899-82f2-b0e4b53c8d3d -->
@@ -364,27 +378,61 @@ mama-put/
 ## Check your understanding
 <!-- bite: abad04ac-2dc1-4926-bb23-4131e91489c3 -->
 
-1. Why does `place_order` take only a quote id?
-2. Why does it `peek` before asking and `take` after?
-3. Our server is stateless. How can it still ask Bayo "Place this order?", and what happens with a host that can't?
-4. Why does `can_ask_person` check the protocol version as well as the capabilities?
-5. The price of jollof changes between the quote and the yes. What happens, and why?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: mcq id="9a670d8e" -->
+   Why does `place_order` take only a quote id?
 
-1. So the model can't change the dish, quantity or price at the last step: the server places exactly what it quoted, at the price it worked out.
-2. `peek` leaves the quote unused while we ask, so a "no", or a host that never sends an answer, doesn't waste it; it just runs out. `take` (`DELETE … RETURNING`) after a yes means it can be placed only once.
-3. With protocol 2026-07-28's "input required" answer: the tool returns the question instead of placing anything; the host asks Bayo and calls the tool again with his answer and the request state, no session needed. A host without it gets no question, and the quote, the 5-plate limit, the cap and the Paystack page still stand.
-4. Because the "input required" answer only exists in 2026-07-28 and later. An older host may support elicitation the old way (mid-call, over a session), which our stateless server can't do, and rmcp won't send an "input required" answer to it.
-5. `place_order` checks the price again after taking the quote, sees the total differs, and refuses: "The price changed since the quote". Bayo said yes to ₦3,000, not to the new price, so he needs a new quote and a new yes.
+   - [ ] So the model can change the dish or quantity at the last step if the person asks
+   - [x] So the server places exactly what it quoted, at the price it worked out, and the model cannot slip in a different dish, quantity or price
+   - [ ] So the database query is faster without a dish id
 
-</details>
+   <details><summary>Answer</summary>
+
+   So the model can't change the dish, quantity or price at the last step: the server places exactly what it quoted, at the price it worked out.
+
+   </details>
+
+2. <!-- q: open id="090991cc" -->
+   Why does it `peek` before asking and `take` after?
+
+   <details><summary>Answer</summary>
+
+   `peek` leaves the quote unused while we ask, so a "no", or a host that never sends an answer, doesn't waste it; it just runs out. `take` (`DELETE … RETURNING`) after a yes means it can be placed only once.
+
+   </details>
+
+3. <!-- q: open id="0fef5309" -->
+   Our server is stateless. How can it still ask Bayo "Place this order?", and what happens with a host that can't?
+
+   <details><summary>Answer</summary>
+
+   With protocol 2026-07-28's "input required" answer: the tool returns the question instead of placing anything; the host asks Bayo and calls the tool again with his answer and the request state, no session needed. A host without it gets no question, and the quote, the 5-plate limit, the cap and the Paystack page still stand.
+
+   </details>
+
+4. <!-- q: open id="3c431210" -->
+   Why does `can_ask_person` check the protocol version as well as the capabilities?
+
+   <details><summary>Answer</summary>
+
+   Because the "input required" answer only exists in 2026-07-28 and later. An older host may support elicitation the old way (mid-call, over a session), which our stateless server can't do, and rmcp won't send an "input required" answer to it.
+
+   </details>
+
+5. <!-- q: open id="06e7468c" -->
+   The price of jollof changes between the quote and the yes. What happens, and why?
+
+   <details><summary>Answer</summary>
+
+   `place_order` checks the price again after taking the quote, sees the total differs, and refuses: "The price changed since the quote". Bayo said yes to ₦3,000, not to the new price, so he needs a new quote and a new yes.
+
+   </details>
 
 ## Practice
 <!-- bite: 616db002-f567-40f0-9487-1f99212212db -->
 
-1. Add a scheduled job (lesson 18) that finds `placed_via = 'mcp'` orders still unpaid after 30 minutes and gives their plates back, so a confused assistant can't hold the last plates of jollof.
+1. Add a scheduled job ([[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]) that finds `placed_via = 'mcp'` orders still unpaid after 30 minutes and gives their plates back, so a confused assistant can't hold the last plates of jollof.
 2. Add `cancel_order(orderId)` for unpaid orders only, with its own scope, and decide: does it need the person's confirmation? Write down why.
 3. Change the question so the person can also change the quantity on the host's screen. What would `place_order` then have to check?
 
@@ -395,9 +443,12 @@ mama-put/
 
 A model can no longer spend Bayo's money on a misunderstanding: it can't pay, it can only place what it was quoted, and the person says yes on their own screen. But a misunderstanding isn't the only danger. Someone else's words can end up in the model's input and try to steer it, and a model stuck in a loop can call us a thousand times. Part 4 is about both.
 
+**Next:** [[backend/frameworks/axum/06-other-ways-to-talk/065-mcp-in-production-4|MCP in Production 4: Prompt Injection and Limits]]. Power comes only from the token, calls are counted per person, and a daily cap fails closed.
+
 ## Related
 <!-- bite: 7c48681d-3670-468c-91a9-dff6a1be021b -->
 
+- [[backend/frameworks/axum/06-other-ways-to-talk/063-mcp-in-production-2|Previous: MCP in Production 2]]
 - [[backend/frameworks/axum/06-other-ways-to-talk/065-mcp-in-production-4|Next: MCP in Production 4: Prompt Injection and Limits]]
 - [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks]] — the checkout link the assistant hands over instead of paying
 - [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates]] — stream tickets, the first one-use rows
@@ -406,4 +457,5 @@ A model can no longer spend Bayo's money on a misunderstanding: it can't pay, it
 ## About this lesson
 <!-- bite: 36277fdd-509b-412f-8802-0868f641624e -->
 
-**Level:** Advanced. Part 3 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96) and rmcp 3.11 (protocol 2026-07-28 for asking the person without sessions). Covers why one call must never spend money, three layers against spending on a guess (no payment by the AI, one-use quotes in Postgres, elicitation through multi round-trip requests on a stateless server, with a check for hosts that can't ask), checking opening hours before quoting and the price again before placing, and the order of the checks inside `place_order`.
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What a quote is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 64, part 3 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96) and rmcp 3.11 (protocol 2026-07-28 for asking the person without sessions). Covers why one call must never spend money, three layers against spending on a guess (no payment by the AI, one-use quotes in Postgres, elicitation through multi round-trip requests on a stateless server, with a check for hosts that can't ask), checking opening hours before quoting and the price again before placing, and the order of the checks inside `place_order`.

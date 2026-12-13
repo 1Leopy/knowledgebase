@@ -4,17 +4,17 @@ id: abec9d0b-5c26-419f-8367-77233fb1fe43
 
 # MCP in Production 1: Logging In
 
-**Running an MCP server in production means letting an AI assistant act for a real person, and this first part is about the start of that: the assistant logs in as the person with OAuth, and we check its token to the last claim.**
+The MCP server so far is public and read-only: any assistant can browse the menu, and none can order. But Bayo wants to say "order me jollof" and have it done, as him, with his money. How does an assistant log in as Bayo without ever touching his password?
 
 ## Before you start
 <!-- bite: 32312644-330d-4877-b497-6170f913be6e -->
 
-You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|lesson 23]], so `cargo test` runs 83 tests. This part leans on lesson 12 (jsonwebtoken, with the algorithm pinned) and lesson 13 (the `Identity` every service takes).
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/061-mcp-server-2|Building an MCP Server 2]], so `cargo test` runs 83 tests. This part leans on [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] (jsonwebtoken, with the algorithm pinned) and [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]] (the `Identity` every service takes).
 
 This topic is big, so it comes in five parts:
 
 1. **Logging in**: how an assistant gets a token for Bayo, and how we check it.
-2. **The door and the person's permissions**: the check in front of `/mcp`, and scopes on top of lesson 13's policy.
+2. **The door and the person's permissions**: the check in front of `/mcp`, and scopes on top of [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' policy.
 3. **Quotes and asking the person**: three layers so a model can't spend money on a guess.
 4. **Prompt injection and limits**: keeping power out of text, a per-person limit, a daily cap, and a record of every order.
 5. **Trying it and testing**: a pretend authorization server, a real order by hand, and the tests.
@@ -28,14 +28,21 @@ After this part you will be able to:
 3. Check an access token with them: for the right audience, of the right type, and with nothing left to the token's choice.
 4. Turn a good token into the same `Identity` every service already understands, always as a customer.
 
+## What an MCP login is
+<!-- bite: 1c54f7e4-d917-43bc-98ed-9eea91c7150f -->
+
+**An MCP login is OAuth with the assistant acting for the person: Bayo approves on the authorization server's own page, the assistant gets an access token for exactly this MCP server, and we check that token to the last claim before any tool runs.** The assistant never sees Bayo's password, and acting as Bayo still means acting only as a customer, with only the scopes Bayo approved.
+
+This is part 1 of 5 on MCP in production. Here: the login flow, fetching the authorization server's keys safely, checking the token, and turning it into a customer `Identity`.
+
 ## What to install
 <!-- bite: 257ad4a3-51a5-44b1-9bd6-a3e2c601b0d7 -->
 
 Nothing new in `Cargo.toml`'s dependencies. Everything this lesson needs is already there:
 
-1. **jsonwebtoken** (lesson 12) can read a published key set (a JWKS, step 2 below) and check signatures with it.
-2. **reqwest** (lesson 17) fetches that key set.
-3. **rmcp** (lesson 23) already speaks the newest MCP protocol, which lets a server with no sessions ask the person a question (part 3).
+1. **jsonwebtoken** ([[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]]) can read a published key set (a JWKS, step 2 below) and check signatures with it.
+2. **reqwest** ([[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]) fetches that key set.
+3. **rmcp** ([[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]]) already speaks the newest MCP protocol, which lets a server with no sessions ask the person a question (part 3).
 
 Two small changes to `Cargo.toml`'s settings, explained in part 5:
 
@@ -119,7 +126,7 @@ Those middle steps are the client's job and the authorization server's. Ours is 
 
 The metadata's address follows its standard (RFC 9728): for a resource at `/mcp`, it's `/.well-known/oauth-protected-resource/mcp`, with the resource's path added on the end. Clients find it from the `WWW-Authenticate` header first, and from that standard address if the header is missing.
 
-**Who runs the authorization server?** It's a big job: login pages, consent screens, registering clients, PKCE, refresh tokens, rotating keys. Lesson 12's login is not one: it gives tokens to *our own* apps, which we trust; an authorization server gives tokens to *other people's* apps, which we don't. Two sensible choices:
+**Who runs the authorization server?** It's a big job: login pages, consent screens, registering clients, PKCE, refresh tokens, rotating keys. [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]]' login is not one: it gives tokens to *our own* apps, which we trust; an authorization server gives tokens to *other people's* apps, which we don't. Two sensible choices:
 
 1. **A hosted identity provider** that supports what the MCP spec asks for. Many do now. Our users log in through it, and we link its id for them to our `users` table.
 2. **An open-source authorization server** you run yourself (Keycloak is a common one), with the same linking.
@@ -244,7 +251,7 @@ fn usable(set: &JwkSet) -> HashMap<String, (DecodingKey, Algorithm)> {
 Read `key` slowly; each line stops a real problem:
 
 1. **The fast path is a read lock and a map lookup.** Almost every request ends there. `RwLock` lets any number of requests read at once.
-2. **One fetch at a time.** If fifty requests arrive with a new kid at once, they queue on the `Mutex`, the first one fetches, and the other forty-nine find the key already there when it's their turn. Lesson 19's cache did the same with its per-key lines.
+2. **One fetch at a time.** If fifty requests arrive with a new kid at once, they queue on the `Mutex`, the first one fetches, and the other forty-nine find the key already there when it's their turn. [[backend/frameworks/axum/05-what-real-products-need/048-caching-1|Caching 1]]' cache did the same with its per-key lines.
 3. **At most one fetch a minute.** Without `REFETCH_AFTER`, anyone could make us download the keys on every request by sending tokens with made-up kids. Within the minute, an unknown kid is just an invalid token.
 4. **"Unknown" and "unreachable" are different answers.** If the last fetch *failed*, we say so (`Unreachable`), and the request gets a 503, not a 401. A 401 would tell the client its token is bad, and it might send Bayo off to log in again, when really it's our problem.
 5. **`usable` picks the keys, by our rules.** Only keys with a kid, only signing keys, and only the two algorithms we accept. jsonwebtoken's `DecodingKey::from_jwk` turns each into a key it can check with. The algorithm comes from *our* list, matched against the key, never from the token.
@@ -325,11 +332,11 @@ impl TokenCheck {
 }
 ```
 
-It's lesson 12's check again, with every rule pinned, and each one stops a real attack:
+It's [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]]' check again, with every rule pinned, and each one stops a real attack:
 
 1. **`typ` must be `at+jwt`.** The standard for JWT access tokens (RFC 9068) says the header marks them so. An authorization server signs other JWTs too, like the *ID token* a website gets when you "log in with…". With the same key. This line stops one of those being used as an access token.
 2. **The signature, with the key its kid names.** Anyone can write a JWT; only the authorization server can sign one.
-3. **`Validation::new(algorithm)`, with the algorithm the key gave us.** jsonwebtoken refuses a token whose header names any other. Never let the token choose its own algorithm (lesson 12's `alg: none` story).
+3. **`Validation::new(algorithm)`, with the algorithm the key gave us.** jsonwebtoken refuses a token whose header names any other. Never let the token choose its own algorithm ([[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]]' `alg: none` story).
 4. **`set_issuer`**: the token came from *our* authorization server, not another one that happens to use JWTs.
 5. **`set_audience(&[&self.resource])`**: the token was issued **for this MCP server**. This is the check most often forgotten. Without it, a token Bayo gave some other app, from the same authorization server, would work here too.
 6. **`set_required_spec_claims`**: a token without `exp`, `iss`, `aud` or `sub` is refused, not trusted. Expiry is checked against the real clock, with 30 seconds of leeway for the two servers' clocks to differ.
@@ -341,7 +348,7 @@ Notice the two different failures. Anything wrong with the token itself is **`To
 `find_by_external_subject` looks the person up by the authorization server's id for them, its `sub`, stored in a new column. `migrations/0014_mcp.sql` starts:
 
 ```sql
--- Lesson 24: AI assistants acting for customers.
+-- MCP in Production: AI assistants acting for customers.
 
 -- Who each person is at the authorization server ("sub"), set when they first log in through it.
 ALTER TABLE users ADD COLUMN external_subject text UNIQUE;
@@ -354,6 +361,13 @@ ALTER TABLE orders
 
 The link is made when the person first logs in through the authorization server. If you link by email instead, only do it when the authorization server says the email is **verified** (`email_verified: true`). Otherwise anyone who signs up there with Bayo's email address becomes Bayo here. (`placed_via` is for part 4.)
 
+## Seeing the login, end to end
+<!-- bite: 0ad6ac9e-e641-4fdf-a6cd-27f8b4142876 -->
+
+No token gets a 401 pointing at the metadata; a good token is checked claim by claim and becomes Bayo, always as a customer.
+
+![An assistant calling /mcp with no token getting a 401 pointing to protected resource metadata naming the authorization server, Bayo logging in and approving orders read and write scopes, and the token checked for type, signature, pinned algorithm, issuer, audience, expiry and a known person before becoming an always-customer identity](../../../images/ax-mcp-login.svg)
+
 ## Step 4: always a customer
 <!-- bite: cc82e824-9fae-490f-8a68-74a07c0fde8b -->
 
@@ -363,7 +377,7 @@ Look at the end of `verify` again, where the `Caller` is made:
 who: Identity { user_id: user.id, role: Role::Customer },
 ```
 
-**The role is always `Customer`.** Even if a staff member connects an assistant, it acts only as a customer. There are no kitchen or admin tools here at all, and if one were added by mistake, lesson 13's policy would refuse it, because the `Identity` it's given is a customer's. An AI with staff powers is a blast radius we don't need. (Part 5's tests connect staff member Chidi's assistant and check it can't see Ada's order, which Chidi can see in the app.)
+**The role is always `Customer`.** Even if a staff member connects an assistant, it acts only as a customer. There are no kitchen or admin tools here at all, and if one were added by mistake, [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' policy would refuse it, because the `Identity` it's given is a customer's. An AI with staff powers is a blast radius we don't need. (Part 5's tests connect staff member Chidi's assistant and check it can't see Ada's order, which Chidi can see in the app.)
 
 ## The Rust in this part
 <!-- bite: 5bfdfe5c-badd-48cb-b893-6724727de8c1 -->
@@ -402,22 +416,56 @@ mama-put/
 ## Check your understanding
 <!-- bite: 45502ea1-d655-40de-99d5-469fb6ca2c68 -->
 
-1. In the login flow, which parts are our server's job, and which are the client's and the authorization server's?
-2. Bayo gave a "Recipes" app a token from the same authorization server. Which check stops it working on our MCP server?
-3. Why does `KeySet` remember whether its last fetch worked, and what does each answer become?
-4. Why does `verify` check the `typ` header?
-5. A cook connects their assistant. What can it do, and why?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="f7a390d7" -->
+   In the login flow, which parts are our server's job, and which are the client's and the authorization server's?
 
-1. Ours: publish the protected resource metadata, answer 401 with the header that points to it, and check every token. The client finds the authorization server, sends the person to its login page, and gets the token; the authorization server shows the login and consent, and signs the token.
-2. The audience check, `set_audience(&[&self.resource])`. The Recipes app's token says it's for the Recipes app, not `https://api.mamaput.ng/mcp`, so it's refused.
-3. So it can tell "no such key" from "couldn't look". Within a minute of a fetch that worked, an unknown kid is an invalid token (401). Within a minute of a fetch that failed, it's `Unreachable` (503), because the token may be fine and the problem is ours.
-4. The authorization server signs other JWTs with the same key, like ID tokens. `at+jwt` marks an access token (RFC 9068), so an ID token can't be used as one.
-5. Only what a customer can do, for their own account: `verify` always sets the role to `Customer`. Lesson 13's services would refuse a staff action, because the identity they get is a customer's.
+   <details><summary>Answer</summary>
 
-</details>
+   Ours: publish the protected resource metadata, answer 401 with the header that points to it, and check every token. The client finds the authorization server, sends the person to its login page, and gets the token; the authorization server shows the login and consent, and signs the token.
+
+   </details>
+
+2. <!-- q: mcq id="7b0d4291" -->
+   Bayo gave a "Recipes" app a token from the same authorization server. Which check stops it working on our MCP server?
+
+   - [ ] The signature check, because the Recipes app signs with its own key
+   - [x] The audience check, `set_audience(&[&self.resource])`: its token says it is for the Recipes app, not `https://api.mamaput.ng/mcp`
+   - [ ] The expiry check, because app tokens from other apps expire at once
+
+   <details><summary>Answer</summary>
+
+   The audience check, `set_audience(&[&self.resource])`. The Recipes app's token says it's for the Recipes app, not `https://api.mamaput.ng/mcp`, so it's refused.
+
+   </details>
+
+3. <!-- q: open id="e8b2bda8" -->
+   Why does `KeySet` remember whether its last fetch worked, and what does each answer become?
+
+   <details><summary>Answer</summary>
+
+   So it can tell "no such key" from "couldn't look". Within a minute of a fetch that worked, an unknown kid is an invalid token (401). Within a minute of a fetch that failed, it's `Unreachable` (503), because the token may be fine and the problem is ours.
+
+   </details>
+
+4. <!-- q: open id="ca441144" -->
+   Why does `verify` check the `typ` header?
+
+   <details><summary>Answer</summary>
+
+   The authorization server signs other JWTs with the same key, like ID tokens. `at+jwt` marks an access token (RFC 9068), so an ID token can't be used as one.
+
+   </details>
+
+5. <!-- q: open id="e99a9e92" -->
+   A cook connects their assistant. What can it do, and why?
+
+   <details><summary>Answer</summary>
+
+   Only what a customer can do, for their own account: `verify` always sets the role to `Customer`. [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' services would refuse a staff action, because the identity they get is a customer's.
+
+   </details>
 
 ## Practice
 <!-- bite: 0c5c60ab-7434-4298-a892-647f88089bbc -->
@@ -432,9 +480,12 @@ mama-put/
 
 We can now tell a real token from everything else, and turn it into Bayo, as a customer. But nothing calls `verify` yet, and the tools don't know who they're acting for. Part 2 builds the door in front of `/mcp` that runs the check on every request, hands the person to the tools, and adds the second question after "who is this?": "what did they let this assistant do?"
 
+**Next:** [[backend/frameworks/axum/06-other-ways-to-talk/063-mcp-in-production-2|MCP in Production 2: The Door and the Person's Permissions]]. The door in front of `/mcp`, handing the person to the tools, and scopes on top of the policy.
+
 ## Related
 <!-- bite: 89513fdb-0f68-4632-ac65-91e0e4650a7a -->
 
+- [[backend/frameworks/axum/06-other-ways-to-talk/061-mcp-server-2|Previous: Building an MCP Server 2]]
 - [[backend/frameworks/axum/06-other-ways-to-talk/063-mcp-in-production-2|Next: MCP in Production 2: The Door and the Person's Permissions]]
 - [[backend/frameworks/net-http/06-other-ways-to-talk/058-mcp-in-production-1|The same topic in net/http]] — keyfunc for the keys, and the SDK's bearer middleware
 - [[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication]] — jsonwebtoken with the algorithm pinned
@@ -443,4 +494,5 @@ We can now tell a real token from everything else, and turn it into Bayo, as a c
 ## About this lesson
 <!-- bite: 5249f7a0-479a-4c2c-92b2-1814b412d69d -->
 
-**Level:** Advanced. Part 1 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 and jsonwebtoken 12. Covers the MCP OAuth flow and protected resource metadata at its RFC 9728 address, why not to write your own authorization server, fetching and caching a JWKS safely (one fetch at a time, at most once a minute, "unknown" versus "unreachable"), checking access tokens with the algorithm from the key and the type, issuer, audience and expiry pinned, one answer for every bad token, linking people by the authorization server's id, and acting only as a customer.
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What an MCP login is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 62, part 1 of 5 on MCP in production, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 and jsonwebtoken 12. Covers the MCP OAuth flow and protected resource metadata at its RFC 9728 address, why not to write your own authorization server, fetching and caching a JWKS safely (one fetch at a time, at most once a minute, "unknown" versus "unreachable"), checking access tokens with the algorithm from the key and the type, issuer, audience and expiry pinned, one answer for every bad token, linking people by the authorization server's id, and acting only as a customer.

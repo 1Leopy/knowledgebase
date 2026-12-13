@@ -4,7 +4,36 @@ id: 0a5d0637-3789-4aa2-9525-91caeac834f8
 
 # Building an MCP Server 2: Resources, Prompts and Streamable HTTP
 
-**This lesson carries on from [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1: Tools an AI Can Use]].**
+The tools search the menu and speak to the model in sentences it can use. But sometimes Bayo just wants today's menu attached as context, or a ready-made "plan my lunch" question picked from a list. What are a resource and a prompt, and how does this server travel over HTTP inside Axum?
+
+## Before you start
+<!-- bite: 4b169672-c037-4050-a772-feb6cf28d764 -->
+
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]]: `search_menu` and `get_dish` exist, shaped for a model, with errors that hint at the next try.
+
+After this lesson you will be able to:
+
+1. Offer today's menu as a resource named by a URI, and a ready-made prompt with a blank to fill in.
+2. Serve MCP over Streamable HTTP inside the Axum app, stateless, with a body limit and allowed hosts.
+3. Try it with curl and with an AI app, and test it with rmcp's own client over HTTP.
+
+## What a resource is
+<!-- bite: 7e85e81c-87cb-4ee8-a27e-85fbe4ced48c -->
+
+**A resource is something to read, not to call: a piece of information the host or the person can choose to read, named by a URI.** A prompt is its partner: a ready-made request the person picks from a list, with blanks. Tools are for the model to call; resources and prompts are usually picked by the app or the person.
+
+This is part 2 of 2 on building an MCP server. Here: the menu resource, the `plan_lunch` prompt, Streamable HTTP without sessions, trying it, and the tests.
+
+## Where we stopped
+<!-- bite: a0b1896d-f6ab-4baf-a8f5-a4a4d78a1e1d -->
+
+[[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]] made the read-only tools and said what the server is for in its instructions. Nothing serves it over HTTP yet, so no assistant can reach it, and the tree below is only this part's files.
+
+## Terms used in this part
+<!-- bite: bb05bc87-b1b6-4945-ba7c-02610e5541c3 -->
+
+1. **Resource**: This is a piece of information the host or the person can choose to read, named by a URI, like `mamaput://menu/today`. Tools are for the *model* to call; resources are usually picked by the *app* or the person, to add as context.
+2. **Prompt**: This is a ready-made request the person can pick from a list, like "Plan my lunch on a budget".
 
 ## Step 5: a resource and a prompt
 <!-- bite: 9151b65b-7fa3-42a4-8f8b-1c6b39a42c76 -->
@@ -122,6 +151,13 @@ curl -s -o /dev/null -w '%{http_code}\n' localhost:8080/mcp -H 'Host: evil.examp
 403
 ```
 
+## Seeing a stateless endpoint
+<!-- bite: 8c1817aa-b04a-4259-81f6-34d407808126 -->
+
+With legacy session mode off, every request stands alone, so any copy of the app can answer it, and a foreign `Host` is refused before rmcp sees the request.
+
+![Every POST to /mcp standing alone with no session kept so any copy of the app can answer it, a 64 KB body limit, and a request with Host evil.example refused with 403 against DNS rebinding](../../../images/ax-mcp-stateless.svg)
+
 ## Step 7: trying it
 <!-- bite: 6e47607c-3df7-4170-83d3-431eaa7386ee -->
 
@@ -205,30 +241,24 @@ cargo test
 ## The Rust in this lesson
 <!-- bite: c2bf2e69-6f66-4bb8-8219-4a750ad000fb -->
 
-1. **Attribute macros on `impl` blocks**, `#[tool_router]`, `#[prompt_router]`, and on trait impls, `#[tool_handler]`: Macros that read your methods and write more code from them: a router, and the trait methods that use it.
-2. **Macro arguments**, `#[tool(annotations(read_only_hint = true))]`, `#[tool_router(vis = "pub(super)")]`: Settings passed to a macro, read when compiling.
-3. **`pub(super)`**: Visible to the parent module, and no further.
-4. **`#[derive(JsonSchema)]`** and doc comments: schemars writes a JSON Schema from a type, with every `///` as a description.
-5. **`#[serde(flatten)]`**: A struct's fields written as if they belonged to the outer struct: `DishDetail` is a `DishSummary`'s fields plus two more, in one flat object.
-6. **Patterns in parameters**, `Parameters(input): Parameters<SearchMenu>`: Takes the value out of its wrapper as the function is called.
-7. **`Result<Json<T>, String>` as a tool's return type**: rmcp turns `Ok` into a result with structured content, and `Err` into a result with `isError: true`.
-8. **`impl Trait for ()`**: A trait implemented for the empty tuple, as a ready-made "nothing special" value, like rmcp's client handler.
-9. **Iterator adapters on characters**: `chars().take(1).flat_map(char::to_uppercase).chain(...)` capitalises the first letter correctly even when uppercasing it makes more than one character.
-10. **`ends_with(['.', '!', '?'])`**: `ends_with` takes a list of characters, and is true if the text ends with any of them.
+1. **Attribute macros on `impl` blocks**, `#[prompt_router]`, and on trait impls, `#[tool_handler]`: Macros that read your methods and write more code from them: a router, and the trait methods that use it.
+2. **`pub(super)`**: Visible to the parent module, and no further.
+3. **`impl Trait for ()`**: A trait implemented for the empty tuple, as a ready-made "nothing special" value, like rmcp's client handler.
+
+(Macro arguments, `JsonSchema` from doc comments, `flatten`, parameter patterns and the capitalising iterators are [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]]' list.)
 
 ## Your project so far
 <!-- bite: 866fc444-9a55-47c8-bbf7-10b73cef1e16 -->
 
 ```text
 mama-put/
-├── Cargo.toml                    ← rmcp (server, macros, Streamable HTTP server), schemars;
-│                                   [dev-dependencies] rmcp (client, Streamable HTTP client)
+├── Cargo.toml                    ← [dev-dependencies] rmcp (client, Streamable HTTP client)
 ├── src/
 │   ├── main.rs                   ← the MCP service, with the hosts it answers to
 │   ├── lib.rs                    ← /mcp, outside the versions; AppState.mcp
-│   └── mcp/                      ← NEW
-│       ├── mod.rs                ← MamaPut: ServerHandler (info, instructions, the menu resource); service()
-│       └── tools.rs              ← search_menu, get_dish, plan_lunch; DishSummary; tool_error
+│   └── mcp/
+│       ├── mod.rs                ← the menu resource; service(): stateless, JSON responses, 64 KB, allowed hosts
+│       └── tools.rs              ← plan_lunch prompt
 └── tests/
     └── mcp.rs                    ← NEW: 4 tests with rmcp's client, over HTTP
 ```
@@ -236,63 +266,90 @@ mama-put/
 ## Common mistakes
 <!-- bite: 860fa7c4-5534-45d3-abb6-53fd28bd2bf6 -->
 
-1. **One tool per REST route.** The model drowns in choices. A few tools, shaped around what people ask.
-2. **Descriptions written for programmers**, or not written at all. The model decides from the description. Say what it's for and when to use it.
-3. **Notes for yourself in doc comments.** They go into the schema the model reads. Use `//`.
-4. **Big results.** Every field costs the model's attention. Send what answers the question.
-5. **Raw errors.** The model reads them and may repeat them. Go through one function, with a hint.
-6. **Numbers that disagree with the list**, like a total that counts what the list leaves out. The model will report it.
-7. **`ErrorData` for a tool that ran and failed.** The model can't read a protocol error as advice. Use `Err(String)`.
-8. **Leaving the allowed hosts at their defaults in production**, or turning the check off. Add your real host names.
-9. **Saying nothing about what the server can't do.** The model will promise it anyway. Put it in the instructions.
+1. **Leaving the allowed hosts at their defaults in production**, or turning the check off. Add your real host names.
+
+(One tool per route, programmer descriptions, big results and raw errors are [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]]' mistakes.)
 
 ## Check your understanding
 <!-- bite: d1c119c5-865d-482b-8c1b-691558f5abbf -->
 
-1. Why shouldn't an MCP server have one tool per REST route?
-2. Where does the model's description of `search_menu` come from, in our code?
-3. A tool fails because there's no such dish. What does the model receive, and why is a hint worth adding?
-4. Why does `tool_error` capitalise the first letter and add a full stop?
-5. What happens when the model sends `"dishId": "jollof"`?
-6. What's the difference between a tool, a resource and a prompt, and who usually picks each?
-7. What does `with_allowed_hosts` protect against, and why does `main` add the host from `PUBLIC_URL`?
-8. Why did `search_menu` stop returning a `total`?
+Try each one before you open the answer. (One tool per route, descriptions, tool errors and the removed `total` are [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1]]' quiz now.)
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="53e3dc3f" -->
+   What's the difference between a tool, a resource and a prompt, and who usually picks each?
 
-1. Because the reader is a language model choosing tools from names and descriptions in every conversation. Many route-shaped tools confuse it; a few tools shaped around what people want to do are easier to choose correctly.
-2. From the method's doc comment. The tool's name is the method's name, and the input schema's descriptions are the doc comments on `SearchMenu`'s fields.
-3. A normal result with `isError: true` and the text "There's no dish 999. Use search_menu to find dish ids." The model reads errors and tries again, and the hint tells it the right next step.
-4. Our errors' details are written to be joined into longer text. Here the model reads them as a whole message, so they should be a proper sentence; without the full stop, the hint ran straight on: "there's no dish 999 Use search_menu".
-5. rmcp can't read the arguments into `GetDish`, so our code never runs. The model gets `isError: true` with serde's explanation: "invalid type: string "jollof", expected i64".
-6. A tool is a function the model calls; a resource is information the person or app attaches, by URI; a prompt is a ready-made request the person picks. Model, app or person, and person.
-7. DNS rebinding: a web page making the browser treat another name as `127.0.0.1` and talking to a local server. Requests whose `Host` isn't ours are refused. The default allows only local names, which would refuse our real domain, so `main` adds it.
-8. Because it counted dishes the list left out (finished for today), and showed `"dishes": []` with `"total": 1`. A model would report a dish that isn't there. `more` only says whether there are more matches than listed.
+   <details><summary>Answer</summary>
 
-</details>
+   A tool is a function the model calls; a resource is information the person or app attaches, by URI; a prompt is a ready-made request the person picks. Model, app or person, and person.
+
+   </details>
+
+2. <!-- q: mcq id="3f5ad272" -->
+   What does `with_allowed_hosts` protect against, and why does `main` add the host from `PUBLIC_URL`?
+
+   - [x] DNS rebinding, where a web page reaches a server on your own computer under a foreign name; the host matters because rmcp's default allows only local names, which would refuse our real domain
+   - [ ] Cross-site scripting in the host app, because the MCP page runs our scripts
+   - [ ] A slow authorization server, because foreign hosts are rate-limited
+
+   <details><summary>Answer</summary>
+
+   DNS rebinding: a web page making the browser treat another name as `127.0.0.1` and talking to a local server. Requests whose `Host` isn't ours are refused. The default allows only local names, which would refuse our real domain, so `main` adds it.
+
+   </details>
+
+3. <!-- q: mcq id="aadd242b" -->
+   A client asks `read_resource` for a URI Mama Put does not offer. What comes back, and why is it not a tool-style error?
+
+   - [x] An `ErrorData` resource-not-found protocol error, because asking for a resource that does not exist is a mistake in the request itself
+   - [ ] An `isError: true` result with a hint to use `search_menu`
+   - [ ] Today's menu anyway, as the nearest resource
+
+   <details><summary>Answer</summary>
+
+   `ErrorData::resource_not_found`. A tool that ran and failed answers `Err(String)` for the model to read as advice; asking for an unknown resource is a protocol mistake, so it comes back as a protocol error.
+
+   </details>
+
+4. <!-- q: open id="da72d4fb" -->
+   The server runs with legacy session mode off. What does a client get instead of a session, and why can any copy of the app answer any request?
+
+   <details><summary>Answer</summary>
+
+   Every request stands alone: no session is kept between requests, so nothing has to remember a conversation. Any copy can build a fresh server for the one request, answer it, and throw it away.
+
+   </details>
+
+5. <!-- q: exact id="8e39c0d3" answer="65536" -->
+   The MCP service is built with `.with_max_request_body_bytes(64 * 1024)`. What is the largest request body, in bytes, that it accepts?
+
+   <details><summary>Answer</summary>
+
+   65,536 bytes: 64 × 1,024. No tool call needs more, and rmcp checks this itself since it reads the body without Axum's extractors.
+
+   </details>
 
 ## Practice
 <!-- bite: bf847577-f31e-4240-9c4f-29c3479da992 -->
 
-1. Add a `specials` tool: today's specials, with a description saying when to use it rather than `search_menu`. Is it worth a separate tool? Write down why or why not.
-2. Add `maxPriceNaira` to `search_menu`, with a description and a check that it's positive.
-3. Make `plan_lunch` refuse a budget under ₦500 with a helpful message.
-4. Ask an AI app three questions about the menu, and read which tools it called and with what arguments. Rewrite one description that it misunderstood, and ask again.
-5. Write a test that a request with `Host: evil.example` gets 403.
+1. Make `plan_lunch` refuse a budget under ₦500 with a helpful message.
+2. Ask an AI app three questions about the menu, and read which tools it called and with what arguments. Rewrite one description that it misunderstood, and ask again.
+3. Write a test that a request with `Host: evil.example` gets 403.
 
-**Done when** `tools/list` shows two tools with descriptions written for a model; `search_menu` finds dishes by a word and leaves out finished ones; a missing dish tells the model what to do next; the menu resource and `plan_lunch` prompt work; a foreign `Host` gets 403; and `cargo test` runs 83 tests and passes.
+**Done when** the menu resource and the `plan_lunch` prompt work through a real client; a foreign `Host` gets 403; the error words a model reads are pinned by the tests; and `cargo test` runs 83 tests and passes.
 
 ## Before moving on
 <!-- bite: 9ad567c4-60d3-431b-b9b3-e90e14c76954 -->
 
 Mama Put now has a fourth door, for AI assistants: a few clear tools, results shaped for a model, errors that teach it what to do next, all on the same `MenuService` as the other three.
 
-But everything here is public and read-only. Bayo wants to say "order me the jollof" and have it done, as him, with his money. That needs the assistant to act as Bayo, with his permission and only what he's allowed, and it needs care that a model reading text from anywhere can't be talked into spending his money. That's MCP in production, the next lesson.
+But everything here is public and read-only. Bayo wants to say "order me the jollof" and have it done, as him, with his money. That needs the assistant to act as Bayo, with his permission and only what he's allowed, and it needs care that a model reading text from anywhere can't be talked into spending his money. That's MCP in production, the next topic.
+
+**Next:** [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|MCP in Production 1: Logging In]]. The assistant logs in as Bayo with OAuth, and we check its token to the last claim.
 
 ## Related
 <!-- bite: 13b20785-27de-44bf-a93c-738bba1a39e7 -->
 
+- [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Previous: Building an MCP Server 1]]
 - [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|Next: MCP in Production 1: Logging In]]
 - [[backend/frameworks/net-http/06-other-ways-to-talk/056-mcp-server-1|The same lesson in net/http]] — the official Go SDK, and its schema checks
 - [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL]] — the same lesson about doc comments being public
@@ -301,6 +358,6 @@ But everything here is public and read-only. Bayo wants to say "order me the jol
 ## About this lesson
 <!-- bite: 8ea00b2f-c363-41d2-a4d5-06f65b6bada9 -->
 
-**Level:** Advanced. Lesson 23 of the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 and schemars 1.2. Covers what MCP is for and why tools aren't REST routes, a `ServerHandler` with instructions, tools written with `#[tool_router]` and `#[tool]` whose names, doc comments and `JsonSchema` types are what the model reads, annotations, results shaped for a model, errors as `isError` results with hints and whole sentences, what happens to arguments of the wrong type, a resource and a prompt, Streamable HTTP without sessions inside the Axum app with a body limit and allowed hosts against DNS rebinding, trying it with curl and an AI app, and testing with rmcp's own client over HTTP.
-
-Split from the old lesson *Building an MCP Server* on 2026-12-10 into 2 parts, without re-checking the content; this is part 2. Earlier parts: [[backend/frameworks/axum/06-other-ways-to-talk/060-mcp-server-1|Building an MCP Server 1: Tools an AI Can Use]].
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What a resource is" bite, picture, tagged quiz split from part 1, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 61, part 2 of 2 on building an MCP server, in [[backend/frameworks/axum/index|Axum]]. Written for Rust 1.88 or later (built and checked with 1.96), rmcp 3.11 and schemars 1.2. Covers a resource and a prompt, Streamable HTTP without sessions inside the Axum app with a body limit and allowed hosts against DNS rebinding, trying it with curl and an AI app, and testing with rmcp's own client over HTTP.
+- **Written:** split from the old lesson *Building an MCP Server* on 2026-12-10 into 2 parts; this is part 2. Brought to the standard on 2026-12-12.

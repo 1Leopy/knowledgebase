@@ -4,7 +4,38 @@ id: c04147c6-78fb-4fcd-be37-965e2534e254
 
 # GraphQL 2: N+1, Errors and Limits
 
-**This lesson carries on from [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1: A Schema on the Same Services]].**
+GraphQL 1 built the schema from Rust types and served Ada's order screen in one request. But a harmless-looking list query could run 21 queries, the errors arrive inside a 200, and nothing yet stops a client asking for a hundred of everything. How do we batch the work, keep REST's error words, and refuse queries that ask for too much?
+
+## Before you start
+<!-- bite: 841d0f23-9a09-4d7e-8167-83ac3cbb6fc0 -->
+
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1]]: the schema is built from Rust types, `POST /graphql` answers, and `Order.dish` already asks through a loader that does not exist yet.
+
+After this lesson you will be able to:
+
+1. Fix the N+1 problem with a per-request dataloader that answers by id, not by position.
+2. Read GraphQL errors at status 200: partial data, REST's message and code, and a nullable field where a failure must not take the rest with it.
+3. Refuse queries that are too deep or too complex before any resolver runs.
+4. Publish the schema as a file a test checks against the code, and change it by adding and deprecating, not by versioning the URL.
+
+## What the N+1 problem is
+<!-- bite: 0e79ee24-2188-44e9-9c06-4609c4a767e4 -->
+
+**The N+1 problem is fetching a list of N things with one query, then N more queries, one per item, for something each item needs.** Twenty orders and their dishes are 21 queries for one small screen. A **dataloader** is the fix: it gathers every "load this dish" made at nearly the same moment and turns them into one query.
+
+This is part 2 of 2 on GraphQL. Here: the dataloader, errors at 200, depth and complexity limits, the schema as a checked file, and testing through the app and below it.
+
+## Where we stopped
+<!-- bite: 27c936db-6c61-489c-9f48-b13a1c68709d -->
+
+[[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1]] left `Order.dish` calling a `DishLoader` through the request, and `prepare` making a fresh loader for every request. The loader itself, the menu service's `many`, and the limits' teeth are still to come, and the tree below is only this part's files.
+
+## Terms used in this part
+<!-- bite: 62deaccf-0fbd-43e7-bc60-daef3172159e -->
+
+1. **N+1 problem**: This is when fetching a list of N things runs one query for the list, then N more queries, one per item, for something each item needs.
+2. **Dataloader**: This is a helper that collects every "load dish 1", "load dish 4", "load dish 1" made at nearly the same moment, and turns them into one query.
+3. **Complexity**: This is a number worked out for each query before it runs, roughly "how much work could this be?". Queries over a limit are refused.
 
 ## Step 5: the N+1 problem, and a dataloader
 <!-- bite: 575e5dde-a8a7-49a1-8201-83eb3281556a -->
@@ -53,6 +84,13 @@ Three rules the loader holds us to:
 
 The test counts the database calls: 20 orders, alternating two dishes, `dish { name }` on each, **one** query for dishes. Without the loader, it's twenty.
 
+## Seeing one query for the dishes
+<!-- bite: bef5b2b7-883d-4552-ae04-8f423a20f8fa -->
+
+Twenty orders cost 21 queries without a loader and 2 with one: the batch waits about a millisecond, then asks once for every dish id.
+
+![Twenty orders asking for their dish run 21 queries without a loader, and 2 with one, because the dataloader gathers the twenty load calls into a single WHERE id = ANY query answered by a map from id to dish](../../../images/ax-dataloader.svg)
+
 ## Step 6: errors
 <!-- bite: e0ddabe0-5b12-4471-95b7-686430bd9c53 -->
 
@@ -91,7 +129,7 @@ curl -s localhost:8080/graphql -H 'Content-Type: application/json' -H "Authoriza
 
 Three details:
 
-1. **The message and code are REST's.** `gql` turns any of our errors into an `ApiError` first, with lesson 7's `From` impls, then into a GraphQL error with its `detail` as the message and its `code` in `extensions`. So `order-not-found` means the same in both doors, and an internal error is logged by `ApiError::internal` and says only "Something went wrong on our side." Nothing about our database ever reaches a client.
+1. **The message and code are REST's.** `gql` turns any of our errors into an `ApiError` first, with [[backend/frameworks/axum/02-the-core-backend/009-errors-1|Errors 1]]'s `From` impls, then into a GraphQL error with its `detail` as the message and its `code` in `extensions`. So `order-not-found` means the same in both doors, and an internal error is logged by `ApiError::internal` and says only "Something went wrong on our side." Nothing about our database ever reaches a client.
 2. **`order` is nullable on purpose.** If a non-null field fails, GraphQL can't put `null` there, so it nulls its *parent* instead. For a top-level field, that's the whole `data`, and `me` would be lost with it. Return `Option` for fields that can fail on their own.
 3. **async-graphql leaves the failed field out.** The GraphQL specification says a failed nullable field should be `null`; above, `order` simply isn't in `data`. I expected `"order": null`, and the test told me otherwise. Clients in JavaScript won't notice (`undefined` and `null` are both "nothing"), but a strict client should treat a missing field as `null`, and look at `errors` for why.
 
@@ -111,9 +149,16 @@ So `menu(first: 20) { edges { node { id name } } }` costs about 20 × 2, fine. `
 {"data":null,"errors":[{"message":"Query is too complex."}]}
 ```
 
-Lesson 6's 16 KB body limit still applies too: no phone screen's query is anywhere near that.
+[[backend/frameworks/axum/02-the-core-backend/008-validation-2|Input Validation 2]]'s 16 KB body limit still applies too: no phone screen's query is anywhere near that.
 
-These limits work on the query's *shape*, before it runs. They can't know how many orders a customer really has. For that, every list has a `maximum` on `first`, and lesson 19's rate limits can count GraphQL requests like any other.
+These limits work on the query's *shape*, before it runs. They can't know how many orders a customer really has. For that, every list has a `maximum` on `first`, and [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching 2]]' rate limits can count GraphQL requests like any other.
+
+## Seeing a query refused
+<!-- bite: 933e36a4-9c4a-4070-8fa6-ebab78db3780 -->
+
+The limits read the query's shape before anything runs: `menu(first: 20)` with two fields a dish is cheap, and `menu(first: 100)` with five is refused.
+
+![A menu query costs first times the fields asked per dish, so first 20 with two fields costs 40 and runs, first 100 with five fields costs 500 over the limit of 300 and is refused, and depth is also limited to 10](../../../images/ax-complexity.svg)
 
 ## Step 8: the schema as a file, and changing it
 <!-- bite: 121d2bbc-0324-4d76-94f0-8c7eb2142c31 -->
@@ -164,7 +209,7 @@ type Query {
 
 From then on, any change to the types that changes the schema fails the test, and the diff of `schema.graphql` shows exactly what changed for clients. Commit it, and a reviewer sees "`Order` gained `createdAt`" without reading any Rust. That's the best of both: types are the truth, and the file is the readable copy.
 
-**Why `/graphql` isn't under `/v2`.** GraphQL APIs usually don't version by URL. Clients ask for exactly the fields they use, so **adding** a field or a type breaks nobody: old clients don't ask for it. To change a field, add the new one, mark the old one with `#[graphql(deprecation = "use price")]`, which tools show to clients, and remove it only once your logs show nobody asks for it. The `schema.graphql` diff makes a removal impossible to miss. Lesson 10's rule still holds, as a different practice: never change what an existing field means.
+**Why `/graphql` isn't under `/v2`.** GraphQL APIs usually don't version by URL. Clients ask for exactly the fields they use, so **adding** a field or a type breaks nobody: old clients don't ask for it. To change a field, add the new one, mark the old one with `#[graphql(deprecation = "use price")]`, which tools show to clients, and remove it only once your logs show nobody asks for it. The `schema.graphql` diff makes a removal impossible to miss. [[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning 1]]' rule still holds, as a different practice: never change what an existing field means.
 
 ## Step 9: testing
 <!-- bite: e2296d37-f824-45eb-80da-9b4f4c7ac948 -->
@@ -216,7 +261,7 @@ async fn twenty_orders_cost_one_query_for_their_dishes(pool: PgPool) {
 }
 ```
 
-`Counting` implements lesson 5's `MenuStore` trait by passing every call to the real `PgMenuStore`, adding one to a counter on `find` and `find_many`. That's lesson 5's design paying off again: any store will do, including one that spies. `TestApp` gains `menu()` and `orders()`, for tests below HTTP.
+`Counting` implements [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]]'s `MenuStore` trait by passing every call to the real `PgMenuStore`, adding one to a counter on `find` and `find_many`. That's that design paying off again: any store will do, including one that spies. `TestApp` gains `menu()` and `orders()`, for tests below HTTP.
 
 ```bash
 cargo test
@@ -227,92 +272,104 @@ cargo test
 ## The Rust in this lesson
 <!-- bite: 0163a902-0288-4a4a-bcd8-6a808277787e -->
 
-1. **`#[derive(SimpleObject)]`**, **`#[Object]`**, **`#[derive(InputObject)]`**, **`#[derive(Enum)]`**: async-graphql's macros, which turn Rust types into GraphQL types and an `impl` into resolvers.
-2. **Procedural macros reading doc comments**: `///` comments are attributes the macro can read, and async-graphql copies them into the schema.
-3. **`#[graphql(remote = "...")]`**: An enum that mirrors another crate's or module's enum, with conversions both ways made for you.
-4. **Newtype wrappers**, `pub struct DishNode(pub Dish)`: A new type around an existing one, to give it different behaviour (here, GraphQL) without touching the original.
-5. **`ctx.data_unchecked::<T>()`** and **`data_opt::<T>()`**: Values looked up by their type, the way Axum's `Extension` works.
-6. **`OptionalFromRequestParts`**: Axum 0.8's way of making an extractor usable as `Option<T>`, deciding for itself what counts as "absent" and what's an error.
-7. **`Arc<E>` to share an error**: Wrapping a value in `Arc` makes it cheap to clone, even when the value itself can't be cloned.
-8. **`impl Trait for Type` with an `async fn`**: Traits can have async methods in Rust now (`Loader::load`), without `#[async_trait]`, when the trait is written for it.
-9. **`concat!(env!("CARGO_MANIFEST_DIR"), "/schema.graphql")`**: The project's folder, known when compiling, joined to a file name: a path that works wherever the tests run from.
-10. **`.transpose()`**: Turns an `Option<Result<T, E>>` into a `Result<Option<T>, E>`, so `?` can be used on an optional value that might fail to parse.
+1. **`Arc<E>` to share an error**: Wrapping a value in `Arc` makes it cheap to clone, even when the value itself can't be cloned.
+2. **`impl Trait for Type` with an `async fn`**: Traits can have async methods in Rust now (`Loader::load`), without `#[async_trait]`, when the trait is written for it.
+3. **`concat!(env!("CARGO_MANIFEST_DIR"), "/schema.graphql")`**: The project's folder, known when compiling, joined to a file name: a path that works wherever the tests run from.
+
+(The schema macros, `remote`, newtype wrappers and `OptionalFromRequestParts` are [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1]]' list.)
 
 ## Your project so far
 <!-- bite: bb89cd69-9faf-4d9e-ace4-f9c50d5fd859 -->
 
 ```text
 mama-put/
-├── Cargo.toml                    ← async-graphql (dataloader only), async-graphql-axum
 ├── schema.graphql                ← NEW: the published schema, checked against the code by a test
 ├── src/
-│   ├── main.rs                   ← builds the schema; introspection off when APP_ENV=production
-│   ├── lib.rs                    ← POST /graphql, outside the versions, with no_store
-│   ├── graph/                    ← NEW
-│   │   ├── mod.rs                ← schema (depth and complexity limits), router, handler, prepare
-│   │   ├── types.rs              ← Money, Dish, OrderStatus, Order (dish through the loader), User, input, payload
-│   │   ├── query.rs              ← Query (menu, dish, me, order) and Mutation (placeOrder)
-│   │   ├── loaders.rs            ← DishLoader: many dishes, one query
-│   │   └── errors.rs             ← gql (REST's words and codes), who, number
-│   ├── auth/extract.rs           ← Option<AuthUser>: no token is nobody; a bad token is a 401
+│   ├── graph/
+│   │   ├── loaders.rs            ← NEW: DishLoader: many dishes, one query
+│   │   └── types.rs              ← Order.dish through the loader
 │   └── menu/
 │       ├── store.rs              ← find_many: WHERE id = ANY($1)
 │       └── service.rs            ← many
 └── tests/
-    ├── common/mod.rs             ← TestApp builds the schema; menu() and orders()
+    ├── common/mod.rs             ← menu() and orders(), for tests below HTTP
     └── graphql.rs                ← NEW: 6 tests
 ```
 
 ## Common mistakes
 <!-- bite: 838e08e0-9cb0-4c9c-a424-7876a430d286 -->
 
-1. **Rules in resolvers.** Two doors, two copies of a rule, and one day they disagree. Resolvers call services.
-2. **No dataloader.** Every list of N things costs N+1 queries. Batch with a loader.
-3. **A loader shared between requests.** Its memory is a cache: stale data, or one customer's data to another. One per request.
-4. **Matching batch results by position.** Rows come back in any order. Answer with a map.
-5. **No depth or complexity limit.** One query can ask for millions of rows. Limit both, and cost lists by `first`.
-6. **Non-null fields that can fail.** One failure nulls the parent, and can take the whole answer with it. Make them nullable.
-7. **Raw error messages to clients.** They can show internal details. Go through `ApiError`.
-8. **A bad token treated as nobody.** The client can't tell why it's suddenly logged out. A bad token is a 401.
-9. **Introspection and a playground in production.** Both are for developers. Publish the schema file instead.
-10. **Notes for yourself in doc comments.** They're the public descriptions. Use `//` for notes.
+1. **No dataloader.** Every list of N things costs N+1 queries. Batch with a loader.
+2. **A loader shared between requests.** Its memory is a cache: stale data, or one customer's data to another. One per request.
+3. **Matching batch results by position.** Rows come back in any order. Answer with a map.
+4. **No depth or complexity limit.** One query can ask for millions of rows. Limit both, and cost lists by `first`.
+
+(Rules in resolvers, non-null failures, raw errors, bad-token-as-nobody and doc-comment notes are [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1]]' mistakes.)
 
 ## Check your understanding
 <!-- bite: 73a584d2-d3b8-44c7-acab-27c9b7cb8236 -->
 
-1. What does GraphQL do better than REST, and what does it make harder?
-2. Why does Mama Put keep REST and add GraphQL, instead of replacing one with the other?
-3. Where do the rules for placing an order live, and why does that matter with two doors?
-4. Walk through what the dataloader does for `me { orders(first: 20) { edges { node { dish { name } } } } }`.
-5. Why must a dataloader's results be a map, and why must each request have its own?
-6. Why is `order` nullable, and what does async-graphql do when it fails?
-7. How does `limit_complexity` know `menu(first: 100)` is too much, before running it?
-8. There's no schema file in code-first GraphQL. How does Mama Put still publish one, and keep it honest?
+Try each one before you open the answer. (What GraphQL does better than REST, where the rules live, and a bad token are [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1]]' quiz now.)
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="4f3fa67a" -->
+   Walk through what the dataloader does for `me { orders(first: 20) { edges { node { dish { name } } } } }`.
 
-1. A client can get many related things, shaped its own way, in one request, with exactly the fields it needs. It makes HTTP caching mostly useless, errors come back as 200 so monitoring must read bodies, and clients can ask for expensive combinations, so limits are needed.
-2. Each is better at different things: REST for the cached public menu, webhooks, uploads and simple integrations; GraphQL for app screens that need many related things. Both call the same services, so having two costs little.
-3. In the services: `OrderService::place` checks the shop hours, the dish, the quantity, and takes plates with the guarded `UPDATE`. Both REST and GraphQL call it, so a rule can't be in one door and missing from the other.
-4. One query fetches the 20 orders. Then 20 `dish` resolvers each call `load_one` with a dish id, at nearly the same moment. The loader collects the ids, waits a millisecond, and makes one `WHERE id = ANY($1)` query for all of them, then gives each resolver its own dish from the answer.
-5. A map because Postgres returns rows in any order, and matching by position would give orders the wrong dishes. Its own because the loader remembers what it loaded, and that memory shared between requests would be a cache with stale and possibly someone else's data.
-6. Because if a non-null field fails, its parent becomes `null`, and for a top-level field that's all of `data`, so `me` would be lost too. When it fails, async-graphql leaves the field out of `data` (the spec says `null`) and puts the error in `errors`.
-7. From the query's shape: every field costs 1, and the `complexity` on `menu` multiplies what each dish asks for by `first`. 100 dishes with five fields each is over 500, more than 300, so it's refused before any resolver runs.
-8. `schema.sdl()` writes the schema the code makes; a test compares it with `schema.graphql`, which is committed. Any change to the types that changes the schema fails the test until the file is updated, so the file always matches, and its diff shows clients exactly what changed.
+   <details><summary>Answer</summary>
 
-</details>
+   One query fetches the 20 orders. Then 20 `dish` resolvers each call `load_one` with a dish id, at nearly the same moment. The loader collects the ids, waits a millisecond, and makes one `WHERE id = ANY($1)` query for all of them, then gives each resolver its own dish from the answer.
+
+   </details>
+
+2. <!-- q: open id="75a760f9" -->
+   Why must a dataloader's results be a map, and why must each request have its own?
+
+   <details><summary>Answer</summary>
+
+   A map because Postgres returns rows in any order, and matching by position would give orders the wrong dishes. Its own because the loader remembers what it loaded, and that memory shared between requests would be a cache with stale and possibly someone else's data.
+
+   </details>
+
+3. <!-- q: mcq id="e83ef6e2" -->
+   Why is `order` nullable, and what does async-graphql do when it fails?
+
+   - [x] A failed non-null field nulls its parent, which for a top-level field would take all of `data` with it; nullable, async-graphql leaves the failed field out and puts the error in `errors`
+   - [ ] Nullable, so a failed order shows as `"order": null` and `me` is untouched that way too
+   - [ ] Non-null would make the HTTP status a 500, which GraphQL forbids
+
+   <details><summary>Answer</summary>
+
+   Because if a non-null field fails, its parent becomes `null`, and for a top-level field that's all of `data`, so `me` would be lost too. When it fails, async-graphql leaves the field out of `data` (the spec says `null`) and puts the error in `errors`.
+
+   </details>
+
+4. <!-- q: exact id="ba600d28" answer="500" -->
+   Every field costs 1, and `menu` costs `first` times the fields asked for per dish. A query asks `menu(first: 100)` with five fields per dish. What is its complexity?
+
+   <details><summary>Answer</summary>
+
+   500: 100 × 5. That is over the limit of 300, so the query is refused before any resolver runs, which is how `limit_complexity` knows from the query's shape alone.
+
+   </details>
+
+5. <!-- q: open id="1d863099" -->
+   There's no schema file in code-first GraphQL. How does Mama Put still publish one, and keep it honest?
+
+   <details><summary>Answer</summary>
+
+   `schema.sdl()` writes the schema the code makes; a test compares it with `schema.graphql`, which is committed. Any change to the types that changes the schema fails the test until the file is updated, so the file always matches, and its diff shows clients exactly what changed.
+
+   </details>
 
 ## Practice
 <!-- bite: bc3c3fd4-c942-4233-bcaa-471b79647cd5 -->
 
 1. Add `createdAt` to `Order` (you'll need it in the domain `Order` and the store's queries first), update `schema.graphql`, and look at the diff.
-2. Add `orders` to `Dish`, for staff only: the orders for that dish today. Use `who` and lesson 13's policy, and give it a `complexity`.
+2. Add `orders` to `Dish`, for staff only: the orders for that dish today. Use `who` and [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' policy, and give it a `complexity`.
 3. Rename `Dish.price` to `Dish.cost` the safe way: add `cost`, deprecate `price`, and check both in a test.
 4. Add a `dish` field to the test's `Counting` store count, and show that `{ a: dish(id: "1") { name } b: dish(id: "1") { name } }` asks the store at most twice.
 5. Write a test that a query 11 levels deep is refused.
 
-**Done when** `curl` on `POST /graphql` answers the phone team's order screen in one request; twenty orders' dishes cost one query; a failed field leaves the rest of the answer; `menu(first: 100)` with five fields is refused; `schema.graphql` is committed and checked; and `cargo test` runs 75 tests and passes.
+**Done when** twenty orders' dishes cost one query; a failed field leaves the rest of the answer; `menu(first: 100)` with five fields is refused; `schema.graphql` is committed and checked; and `cargo test` runs 75 tests and passes.
 
 ## Before moving on
 <!-- bite: 8a0bd839-5c05-4ed7-b4f5-3803b6f03aa4 -->
@@ -321,10 +378,13 @@ Mama Put now has two doors for its clients: REST, for everything HTTP caches and
 
 Both are for clients on the other side of the internet. Next, a different kind of client: another of our own programs, which wants to ask about dishes many times a second, with types agreed in advance and checked by the compiler on both sides. That's gRPC.
 
+**Next:** [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1: A .proto and a Server]]. A contract both sides load, generated code checked by the compiler, and a third door onto the same services.
+
 ## Related
 <!-- bite: 09f7d063-d561-4a30-9043-b88f160e99a5 -->
 
-- [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|Next: gRPC]]
+- [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|Previous: GraphQL 1]]
+- [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|Next: gRPC 1]]
 - [[backend/frameworks/net-http/06-other-ways-to-talk/052-graphql-1|The same lesson in net/http]] — schema-first with gqlgen, and the binding traps that brings
 - [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]] — why a counting store slots straight in
 - [[backend/frameworks/axum/03-designing-the-api-properly/018-listing-1|Listing]] — the cursors GraphQL's connections build on
@@ -332,6 +392,6 @@ Both are for clients on the other side of the internet. Next, a different kind o
 ## About this lesson
 <!-- bite: 78e7dec1-8634-487c-89de-31feb6a1fa3b -->
 
-**Level:** Advanced. Lesson 21 of the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.85 or later (built and checked with 1.96), Axum 0.8 and async-graphql 7.2. Covers when GraphQL helps and what it costs, code-first types with `SimpleObject`, `Object`, `Enum` with `remote` and `InputObject`, doc comments as public descriptions, connections, an input and payload for mutations with the idempotency key inside, resolvers that call the same services as REST, serving on `POST` only with an optional `AuthUser`, no playground and introspection off in production, a per-request dataloader against N+1, errors that reuse REST's codes and what async-graphql does with a failed field, depth and complexity limits, a published `schema.graphql` checked by a test and evolving without versions, and testing through the app and below it with a counting store.
-
-Split from the old lesson *GraphQL* on 2026-12-10 into 2 parts, without re-checking the content; this is part 2. Earlier parts: [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|GraphQL 1: A Schema on the Same Services]].
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What the N+1 problem is" bite, pictures, tagged quiz split from part 1, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 57, part 2 of 2 on GraphQL, in [[backend/frameworks/axum/index|Axum]]. Written for Rust 1.85 or later (built and checked with 1.96), Axum 0.8 and async-graphql 7.2. Covers a per-request dataloader against N+1 answered by map, errors that reuse REST's codes at status 200 and what async-graphql does with a failed field, depth and complexity limits, a published `schema.graphql` checked by a test and evolving without versions, and testing through the app and below it with a counting store.
+- **Written:** split from the old lesson *GraphQL* on 2026-12-10 into 2 parts; this is part 2. Brought to the standard on 2026-12-12.
