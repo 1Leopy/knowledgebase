@@ -1,0 +1,53 @@
+<svg role="img" width="779pt" height="138pt"
+ viewBox="0.00 0.00 779.00 138.00" xmlns="http://www.w3.org/2000/svg">
+<title>Mama Put on Kubernetes: the Ingress (Traefik, with cert-manager certificate) sends traffic to the gateway Service; the gateway finds API pods through a headless Service; each Deployment keeps its pods running; migrations run as a Job before each rollout; settings come from a ConfigMap and a Secret; Postgres and Redis stay on their own servers</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 120.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-120.08 761.4,-120.08 761.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M116.1,-102.08C116.1,-102.08 12,-102.08 12,-102.08 6,-102.08 0,-96.08 0,-90.08 0,-90.08 0,-77 0,-77 0,-71 6,-65 12,-65 12,-65 116.1,-65 116.1,-65 122.1,-65 128.1,-71 128.1,-77 128.1,-77 128.1,-90.08 128.1,-90.08 128.1,-96.08 122.1,-102.08 116.1,-102.08"/>
+<text xml:space="preserve" text-anchor="middle" x="64.05" y="-84.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ingress (Traefik)</text>
+<text xml:space="preserve" text-anchor="middle" x="64.05" y="-71.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cert&#45;manager TLS</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M308.7,-102.08C308.7,-102.08 173.1,-102.08 173.1,-102.08 167.1,-102.08 161.1,-96.08 161.1,-90.08 161.1,-90.08 161.1,-77 161.1,-77 161.1,-71 167.1,-65 173.1,-65 173.1,-65 308.7,-65 308.7,-65 314.7,-65 320.7,-71 320.7,-77 320.7,-77 320.7,-90.08 320.7,-90.08 320.7,-96.08 314.7,-102.08 308.7,-102.08"/>
+<text xml:space="preserve" text-anchor="middle" x="240.9" y="-84.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway Deployment x2</text>
+<text xml:space="preserve" text-anchor="middle" x="240.9" y="-71.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Service gateway :8080</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M128.67,-83.54C136.03,-83.54 143.63,-83.54 151.24,-83.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.01,-86.34 159.01,-83.54 151.01,-80.74 151.01,-86.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M487.8,-37.08C487.8,-37.08 365.7,-37.08 365.7,-37.08 359.7,-37.08 353.7,-31.08 353.7,-25.08 353.7,-25.08 353.7,-12 353.7,-12 353.7,-6 359.7,0 365.7,0 365.7,0 487.8,0 487.8,0 493.8,0 499.8,-6 499.8,-12 499.8,-12 499.8,-25.08 499.8,-25.08 499.8,-31.08 493.8,-37.08 487.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="426.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api Deployment x3</text>
+<text xml:space="preserve" text-anchor="middle" x="426.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">headless Service api</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M296.07,-64.39C317.01,-56.98 341.12,-48.46 362.83,-40.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="363.62,-43.48 370.23,-38.17 361.75,-38.2 363.62,-43.48"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M731.4,-71.08C731.4,-71.08 544.8,-71.08 544.8,-71.08 538.8,-71.08 532.8,-65.08 532.8,-59.08 532.8,-59.08 532.8,-46 532.8,-46 532.8,-40 538.8,-34 544.8,-34 544.8,-34 731.4,-34 731.4,-34 737.4,-34 743.4,-40 743.4,-46 743.4,-46 743.4,-59.08 743.4,-59.08 743.4,-65.08 737.4,-71.08 731.4,-71.08"/>
+<text xml:space="preserve" text-anchor="middle" x="638.1" y="-53.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">data servers (outside cluster)</text>
+<text xml:space="preserve" text-anchor="middle" x="638.1" y="-40.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres + replica, Redis, MinIO</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M320.92,-77.34C378.78,-72.8 458.17,-66.58 522.92,-61.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="523.09,-64.29 530.85,-60.87 522.66,-58.71 523.09,-64.29"/>
+<text xml:space="preserve" text-anchor="middle" x="426.75" y="-75.49" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">redis</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M500.38,-30.34C507.85,-31.55 515.56,-32.8 523.34,-34.06"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="522.65,-36.79 531,-35.31 523.55,-31.26 522.65,-36.79"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M295.2,-37.08C295.2,-37.08 186.6,-37.08 186.6,-37.08 180.6,-37.08 174.6,-31.08 174.6,-25.08 174.6,-25.08 174.6,-12 174.6,-12 174.6,-6 180.6,0 186.6,0 186.6,0 295.2,0 295.2,0 301.2,0 307.2,-6 307.2,-12 307.2,-12 307.2,-25.08 307.2,-25.08 307.2,-31.08 301.2,-37.08 295.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="240.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">migrate Job</text>
+<text xml:space="preserve" text-anchor="middle" x="240.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">before each rollout</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.75,-18.54C319.5,-18.54 331.86,-18.54 343.98,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="343.67,-21.34 351.67,-18.54 343.67,-15.74 343.67,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg role="img" width="503pt" height="73pt"
+ viewBox="0.00 0.00 503.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Scraping the name api reaches a random copy each time: three scrapes see counters 1,000, then 430, then 760, which Prometheus reads as a restart and 760 new requests when the real increase was 180; scraping each copy separately gives three series whose increases add up to 180</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 485.45,-55.08 485.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M231.6,-37.08C231.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 231.6,0 231.6,0 237.6,0 243.6,-6 243.6,-12 243.6,-12 243.6,-25.08 243.6,-25.08 243.6,-31.08 237.6,-37.08 231.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="121.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">scrapes by name: 1000 &#45;&gt; 430 &#45;&gt; 760</text>
+<text xml:space="preserve" text-anchor="middle" x="121.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">looks like a restart; +760 perceived</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M455.45,-37.08C455.45,-37.08 287.6,-37.08 287.6,-37.08 281.6,-37.08 275.6,-31.08 275.6,-25.08 275.6,-25.08 275.6,-12 275.6,-12 275.6,-6 281.6,0 287.6,0 287.6,0 455.45,0 455.45,0 461.45,0 467.45,-6 467.45,-12 467.45,-12 467.45,-25.08 467.45,-25.08 467.45,-31.08 461.45,-37.08 455.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="371.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">per copy (dns_sd): each +60</text>
+<text xml:space="preserve" text-anchor="middle" x="371.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 x 60 = +180 real, steady</text>
+</g>
+</g>
+</svg>

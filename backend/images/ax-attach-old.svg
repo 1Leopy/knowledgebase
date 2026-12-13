@@ -1,0 +1,48 @@
+<svg role="img" width="1216pt" height="73pt"
+ viewBox="0.00 0.00 1216.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Turning the outbox into a partitioned table in December without copying it: add a CHECK that every row is before 1 January 2027 (validated while writes continue), make a new partitioned table, attach the old table as the partition for everything before January (no scan, thanks to the CHECK), add the January and February partitions, then swap the names in one short transaction</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1198.25,-55.08 1198.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M227.85,-37.08C227.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 227.85,0 227.85,0 233.85,0 239.85,-6 239.85,-12 239.85,-12 239.85,-25.08 239.85,-25.08 239.85,-31.08 233.85,-37.08 227.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="119.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1. CHECK occurred_at &lt; 2027&#45;01&#45;01</text>
+<text xml:space="preserve" text-anchor="middle" x="119.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NOT VALID, then VALIDATE</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M503.45,-37.08C503.45,-37.08 283.85,-37.08 283.85,-37.08 277.85,-37.08 271.85,-31.08 271.85,-25.08 271.85,-25.08 271.85,-12 271.85,-12 271.85,-6 277.85,0 283.85,0 283.85,0 503.45,0 503.45,0 509.45,0 515.45,-6 515.45,-12 515.45,-12 515.45,-25.08 515.45,-25.08 515.45,-31.08 509.45,-37.08 503.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="393.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2. CREATE outbox_p</text>
+<text xml:space="preserve" text-anchor="middle" x="393.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PARTITION BY RANGE (occurred_at)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M240.11,-18.54C247.43,-18.54 254.81,-18.54 262.18,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="261.97,-21.34 269.97,-18.54 261.97,-15.74 261.97,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M740.05,-37.08C740.05,-37.08 559.45,-37.08 559.45,-37.08 553.45,-37.08 547.45,-31.08 547.45,-25.08 547.45,-25.08 547.45,-12 547.45,-12 547.45,-6 553.45,0 559.45,0 559.45,0 740.05,0 740.05,0 746.05,0 752.05,-6 752.05,-12 752.05,-12 752.05,-25.08 752.05,-25.08 752.05,-31.08 746.05,-37.08 740.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="649.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3. ATTACH old outbox</text>
+<text xml:space="preserve" text-anchor="middle" x="649.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(value: everything before 2027)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M515.75,-18.54C523.12,-18.54 530.51,-18.54 537.84,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="537.55,-21.34 545.55,-18.54 537.55,-15.74 537.55,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M976.65,-37.08C976.65,-37.08 796.05,-37.08 796.05,-37.08 790.05,-37.08 784.05,-31.08 784.05,-25.08 784.05,-25.08 784.05,-12 784.05,-12 784.05,-6 790.05,0 796.05,0 796.05,0 976.65,0 976.65,0 982.65,0 988.65,-6 988.65,-12 988.65,-12 988.65,-25.08 988.65,-25.08 988.65,-31.08 982.65,-37.08 976.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="886.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4. CREATE 2027_01, 2027_02</text>
+<text xml:space="preserve" text-anchor="middle" x="886.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">partitions</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M752.63,-18.54C759.84,-18.54 767.14,-18.54 774.4,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="774.06,-21.34 782.06,-18.54 774.06,-15.74 774.06,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1168.25,-37.08C1168.25,-37.08 1032.65,-37.08 1032.65,-37.08 1026.65,-37.08 1020.65,-31.08 1020.65,-25.08 1020.65,-25.08 1020.65,-12 1020.65,-12 1020.65,-6 1026.65,0 1032.65,0 1032.65,0 1168.25,0 1168.25,0 1174.25,0 1180.25,-6 1180.25,-12 1180.25,-12 1180.25,-25.08 1180.25,-25.08 1180.25,-31.08 1174.25,-37.08 1168.25,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1100.45" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5. RENAME both under</text>
+<text xml:space="preserve" text-anchor="middle" x="1100.45" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lock_timeout 2 s</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M989.05,-18.54C996.38,-18.54 1003.73,-18.54 1010.97,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1010.56,-21.34 1018.56,-18.54 1010.56,-15.74 1010.56,-21.34"/>
+</g>
+</g>
+</svg>

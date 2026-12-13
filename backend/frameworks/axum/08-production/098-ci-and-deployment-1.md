@@ -4,12 +4,12 @@ id: 8e5b9014-f436-4015-952d-9c36a9c1f840
 
 # CI and Deployment 1: A Pipeline That Checks Every Change
 
-**Continuous integration (CI) means every change is checked automatically, by building it and running every test, before it can join the main code; continuous deployment means a change that passes is built into images and put on the server by the same pipeline, safely, with no one typing commands on the server.**
+A forgotten `cargo sqlx prepare`, a test nobody ran, an image built from uncommitted changes: each one is a broken deploy waiting for the right person to remember the right command. How does the pipeline make the right order the only order?
 
 ## Before you start
 <!-- bite: c9038d01-f078-488e-98ac-af0c23804402 -->
 
-You should have finished [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|lesson 40]]: the whole system runs with `docker compose up`. You'll need a GitHub repository for the project, and a Linux server you can reach over SSH, with Docker installed.
+You should have finished [[backend/frameworks/axum/08-production/093-production-config-and-docker-3|Production Config and Docker 3]]: the whole system runs with `docker compose up`. You'll need a GitHub repository for the project, and a Linux server you can reach over SSH, with Docker installed.
 
 After this lesson you will be able to:
 
@@ -18,6 +18,13 @@ After this lesson you will be able to:
 3. Deploy by commit, with an SSH key that can do one thing only.
 4. Roll out with no downtime, and roll back.
 5. Change the database without breaking the copies still running the old code.
+
+## What continuous integration is
+<!-- bite: ab0609fe-f6dd-455f-9139-008efe61d7e5 -->
+
+**Continuous integration (CI) means every change is checked automatically, by building it and running every test, before it can join the main code; continuous deployment means a change that passes is built into images and put on the server by the same pipeline, safely, with no one typing commands on the server.**
+
+This is part 1 of 3 on CI and deployment. This part builds the pipeline: format, Clippy and query-cache checks, tests against real services, images tagged by commit, and a deploy key that can do one thing only. [[backend/frameworks/axum/08-production/099-dns-and-tls|DNS and TLS]] sits next, then [[backend/frameworks/axum/08-production/100-ci-and-deployment-2|part 2]] puts it on a real server and [[backend/frameworks/axum/08-production/101-ci-and-deployment-3|part 3]] makes database changes safe.
 
 ## Where we stopped
 <!-- bite: 15f6d56e-d7e3-4395-a37f-7e742b3ea486 -->
@@ -46,6 +53,8 @@ test ──┘
 
 `check` and `test` run on every push and pull request; `images` and `deploy` only on `main`, after both pass.
 
+![The pipeline: check (format, Clippy, the sqlx query-cache check) and test (against real Postgres, Redis and NATS) run in parallel on every push and pull request; on main, after both pass, one image per program — api, worker, notifications, gateway — is built and tagged with the commit; then the deploy job runs the one-command SSH key](../../../images/ax-ci-pipeline.svg)
+
 ### check
 
 ```yaml
@@ -66,8 +75,8 @@ test ──┘
 
 1. **`Swatinem/rust-cache`** keeps `target/` and Cargo's downloads between runs, keyed by `Cargo.lock`. Without it, every run compiles every crate from nothing.
 2. **`cargo fmt --check`** fails if any file isn't formatted, so formatting is never discussed in review.
-3. **Clippy with `-D warnings`**: a warning fails the build. Clippy found real things in lessons 23 to 37 (a closure that could be a function, a lock held across an await in a test).
-4. **`cargo sqlx prepare --workspace --check`**: fails if `.sqlx` doesn't match the queries, the mistake from lesson 40 that would break the image build. This `sqlx` is built with `sqlx-toml`, so notifications' config file is understood.
+3. **Clippy with `-D warnings`**: a warning fails the build. Clippy found real things from Versioning through Observability (a closure that could be a function, a lock held across an await in a test).
+4. **`cargo sqlx prepare --workspace --check`**: fails if `.sqlx` doesn't match the queries, the mistake from [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Production Config and Docker 2]] that would break the image build. This `sqlx` is built with `sqlx-toml`, so notifications' config file is understood.
 
 ### test
 
@@ -104,8 +113,8 @@ test ──┘
 
 1. **Service containers**: GitHub starts Postgres and Redis beside the job, reachable on `localhost`.
 2. **NATS by hand.** Service containers can't be given arguments, and NATS needs `-js`, so it's a plain `docker run`.
-3. **Notifications' database and user**, made the way lesson 40's init script makes them.
-4. **Migrations, then `cargo test --workspace`**: the same tests as the laptop, against real Postgres and NATS. The NATS tests that skip without `NATS_URL` (microservice part 2) run here.
+3. **Notifications' database and user**, made the way [[backend/frameworks/axum/08-production/093-production-config-and-docker-3|Production Config and Docker 3]]' init script makes them.
+4. **Migrations, then `cargo test --workspace`**: the same tests as the laptop, against real Postgres and NATS. The NATS tests that skip without `NATS_URL` ([[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Splitting Out a Microservice 2]]) run here.
 
 ## Step 2: images, by commit
 <!-- bite: 0ad656e6-237f-4770-8064-f9fc76a5161d -->
@@ -117,7 +126,7 @@ test ──┘
     runs-on: ubuntu-latest
     permissions: { contents: read, packages: write }
     strategy:
-      matrix: { target: [api, worker, notifications] }
+      matrix: { target: [api, worker, notifications, gateway] }
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-buildx-action@v3
@@ -132,9 +141,9 @@ test ──┘
           cache-to: type=gha,mode=max,scope=${{ matrix.target }}
 ```
 
-1. **A matrix**: the same job three times, once per `--target`, in parallel.
+1. **A matrix**: the same job four times, once per `--target`, in parallel (the gateway joined the three original programs in [[backend/frameworks/axum/07-more-than-one-service/076-api-gateway|API Gateway]]).
 2. **Tagged with the commit** (`github.sha`), never only `latest`. Then "what's running?" has an exact answer, and going back means naming an older commit.
-3. **`cache-from` / `cache-to: type=gha`** keeps Docker's layers in GitHub's cache, so cargo-chef's dependency layer (lesson 40) is built once and reused until `Cargo.lock` changes.
+3. **`cache-from` / `cache-to: type=gha`** keeps Docker's layers in GitHub's cache, so cargo-chef's dependency layer ([[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Production Config and Docker 2]]) is built once and reused until `Cargo.lock` changes.
 4. **The GitHub registry** (`ghcr.io`), with the job's own token, which may only write packages.
 
 ## Step 3: deploying, with a key that can do one thing
@@ -170,16 +179,16 @@ sha="${SSH_ORIGINAL_COMMAND:?which commit?}"
 [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || { echo "not a commit: $sha" >&2; exit 1; }
 cd /srv/mama-put
 export TAG="$sha"
-docker compose pull api worker notifications
+docker compose pull api worker notifications gateway
 # New API copies first, beside the old ones; only when they're healthy do the old ones go.
 docker compose up -d --no-deps --scale api=2 --no-recreate --wait api
-docker compose up -d --no-deps --wait api worker notifications
+docker compose up -d --no-deps --wait api worker notifications gateway
 echo "$sha" > deployed-commit
 ```
 
 1. **The commit is checked**: exactly 40 hex characters, or nothing happens. It goes into `TAG`, which `compose.yaml`'s `image:` lines use.
-2. **`docker compose pull`** fetches the three images CI built. Nothing is built on the server.
-3. **The API rolls**: `--scale api=2 --no-recreate --wait` starts a new copy beside the old one and waits until it's healthy (lesson 39's `healthcheck`); then the second `up` replaces the rest. Caddy only sends traffic to copies whose `/readyz` says yes, and the old copy drains before stopping. Something is answering the whole time.
+2. **`docker compose pull`** fetches the four images CI built. Nothing is built on the server.
+3. **The API rolls**: `--scale api=2 --no-recreate --wait` starts a new copy beside the old one and waits until it's healthy ([[backend/frameworks/axum/08-production/091-production-config-and-docker-1|Production Config and Docker 1]]' `healthcheck`); then the second `up` replaces the rest. Caddy only sends traffic to copies whose `/readyz` says yes, and the old copy drains before stopping. Something is answering the whole time. (CI and Deployment 2 replaces this scale trick with named copies and `roll.sh`.)
 4. **`deployed-commit`** records what's running.
 5. **`environment: production`** in the workflow lets GitHub require a person's approval before this job runs, if you want one.
 
@@ -191,20 +200,20 @@ echo "$sha" > deployed-commit
 During a rolling deploy, old and new copies of the API run **at the same time**, against one database. So a migration must work for both. The rule is **expand, then contract**:
 
 1. **Expand**: add the new thing, and keep the old. Add a column as nullable; write to both old and new; read the new if it's there. Deploy.
-2. **Move the data**, with a job (lesson 18), in batches.
+2. **Move the data**, with a job ([[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]), in batches.
 3. **Contract**: once no running code reads the old thing, remove it, in a later deploy.
 
-Renaming `users.name` to `users.full_name` is three deploys, not one. Never `DROP` or `RENAME` something the previous release still reads. Microservice part 2's `payments.receipt_sent_at`, which nothing reads any more, is exactly a column waiting for its contract step.
+Renaming `users.name` to `users.full_name` is three deploys, not one. Never `DROP` or `RENAME` something the previous release still reads. [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Splitting Out a Microservice 2]]' `payments.receipt_sent_at`, which nothing reads any more, is exactly a column waiting for its contract step.
 
-**Who runs migrations?** Today the API runs them when it starts (lesson 8). With two copies starting at once, both try; sqlx takes a lock, so one waits, but a long migration then holds up every new copy. Lesson 40's practice 2, a one-off `migrate` service the others wait for, is the better shape for production, and the pipeline's deploy runs it first.
+**Who runs migrations?** Today the API runs them when it starts ([[backend/frameworks/axum/02-the-core-backend/011-data-with-postgres-1|Data with PostgreSQL 1]]). With two copies starting at once, both try; sqlx takes a lock, so one waits, but a long migration then holds up every new copy. Production Config and Docker 3's practice 2, a one-off `migrate` service the others wait for, is the better shape for production, and CI and Deployment 2's deploy runs it first.
 
 ## Step 5: what to check before calling it done
 <!-- bite: 14fa0086-2580-47dd-8a4d-3e9d8cb7d2f0 -->
 
-Lessons 39 to 41 were written without running every check, to save time, and these are on the list to run together:
+Production Config and Docker 1 to 3 were written without running every check, to save time, and these are on the list to run together:
 
-1. `cargo test --workspace` and Clippy with the lesson 39 code.
-2. The three images building, `docker compose up`, an order paid through Caddy reaching notifications, and `docker compose stop api` stopping cleanly within its grace period.
+1. `cargo test --workspace` and Clippy with the Production Config and Docker 1 code.
+2. The four images building, `docker compose up`, an order paid through Caddy reaching notifications, and `docker compose stop api` stopping cleanly within its grace period.
 3. The workflow on a real push, and `deploy.sh` on a real server.
 
 ## The Rust in this lesson
@@ -242,22 +251,71 @@ And the whole project, after 41 lessons: an Axum API with REST (two versions), G
 ## Check your understanding
 <!-- bite: 6b7c0495-2339-4a1e-870c-84e5d2bf43f2 -->
 
-1. Why do `check` and `test` run on every pull request, but `images` and `deploy` only on `main`?
-2. Why tag images with the commit?
-3. What stops a stolen deploy key from deleting everything on the server?
-4. Describe the rolling deploy in `deploy.sh`. When is the old API stopped?
-5. Why can't one deploy rename a column?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="b8a3e518" -->
+   Why do `check` and `test` run on every pull request, but `images` and `deploy` only on `main`?
 
-1. Every change should be checked before it joins `main`; only changes that are on `main`, and have passed, should become images and reach the server.
-2. So exactly one image belongs to each commit: "what's running?" has an answer, and rolling back means deploying an earlier commit's images, which are still there.
-3. The `command=` option in `authorized_keys`: whatever the key's user asks for, SSH runs only `deploy.sh`, which accepts only a commit id.
-4. A new API copy starts beside the old one, and Compose waits until its health check passes; only then are the remaining copies replaced. The old copy drains (its `/readyz` says 503) and stops after its requests finish.
-5. During the deploy, old copies still run the old code, which reads the old name. Rename it and they fail. Add the new column, move the data, and remove the old one in a later deploy.
+   <details><summary>Answer</summary>
 
-</details>
+   Every change should be checked before it joins `main`; only changes that are on `main`, and have passed, should become images and reach the server.
+
+   </details>
+
+2. <!-- q: mcq id="cad9d159" -->
+   Why tag images with the commit (`github.sha`)?
+
+   - [x] So exactly one image belongs to each commit: "what's running?" has an answer, and rolling back means deploying an earlier commit's images, which are still there
+   - [ ] So the registry sorts them by date
+   - [ ] Because `latest` is not allowed by ghcr.io
+   - [ ] To make every build download fresh layers
+
+   <details><summary>Answer</summary>
+
+   So exactly one image belongs to each commit: "what's running?" has an answer, and rolling back means deploying an earlier commit's images, which are still there.
+
+   </details>
+
+3. <!-- q: open id="d43eaac9" -->
+   What stops a stolen deploy key from deleting everything on the server?
+
+   <details><summary>Answer</summary>
+
+   The `command=` option in `authorized_keys`: whatever the key's user asks for, SSH runs only `deploy.sh`, which accepts only a commit id.
+
+   </details>
+
+4. <!-- q: open id="c4b5b7e9" -->
+   Describe the rolling deploy in `deploy.sh`. When is the old API stopped?
+
+   <details><summary>Answer</summary>
+
+   A new API copy starts beside the old one, and Compose waits until its health check passes; only then are the remaining copies replaced. The old copy drains (its `/readyz` says 503) and stops after its requests finish.
+
+   </details>
+
+5. <!-- q: open id="c105f471" -->
+   Why can't one deploy rename a column?
+
+   <details><summary>Answer</summary>
+
+   During the deploy, old copies still run the old code, which reads the old name. Rename it and they fail. Add the new column, move the data, and remove the old one in a later deploy.
+
+   </details>
+
+6. <!-- q: mcq id="c57f4994" -->
+   The images job's matrix lists the four programs. Which one did the original three-program pipeline gain later, in API Gateway's lesson?
+
+   - [x] `gateway`
+   - [ ] `worker`
+   - [ ] `notifications`
+   - [ ] `api`
+
+   <details><summary>Answer</summary>
+
+   `gateway`. The pipeline was written for the three programs that existed then; API Gateway added a fourth crate, and the matrix grew with it — one more `--target` in the same Dockerfile, built and tagged the same way.
+
+   </details>
 
 ## Practice
 <!-- bite: 5709ddc7-096f-4c6d-9b3c-9895b82ed588 -->
@@ -266,21 +324,25 @@ And the whole project, after 41 lessons: an Axum API with REST (two versions), G
 2. Add a `migrate` step to `deploy.sh`, run before the API rolls.
 3. Plan the contract step for `payments.receipt_sent_at`: what has to be true before the migration that drops it can run?
 
-**Done when** a push to a branch runs `check` and `test`, a merge to `main` builds three images tagged with the commit and deploys them with no downtime, and deploying an earlier commit rolls back.
+**Done when** a push to a branch runs `check` and `test`, a merge to `main` builds four images tagged with the commit and deploys them with no downtime, and deploying an earlier commit rolls back.
 
 ## Before moving on
 <!-- bite: a9a0c630-2eed-4442-aff4-25dc14a9224b -->
 
-That's the whole of Mama Put in Axum, from "Mama Put is open!" in lesson 1 to a system that tests, builds and deploys itself. Okay!!!!! The same system, the same lessons, are in [[backend/frameworks/net-http/index|net/http]] and [[backend/frameworks/express/index|Express]]: reading one alongside this is the fastest way to see what's Rust, and what's just good backend engineering.
+That's the pipeline: every change checked, built by commit, and deployed by a key that can do one thing. But customers still reach it at `http://localhost` — no name, no padlock, and receipts landing in spam. DNS and TLS comes next, between this and the production deploy.
+
+**Next:** [[backend/frameworks/axum/08-production/099-dns-and-tls|DNS and TLS: A Name and a Padlock]]. Records, the TTL trick for moving servers, email people believe, and a certificate that renews itself.
 
 ## Related
 <!-- bite: 474988a8-a178-46ae-967e-199ebcd41539 -->
 
 - [[backend/frameworks/axum/index|Axum]] — the whole subject
 - [[backend/frameworks/net-http/08-production/092-ci-and-deployment-1|The same lesson in net/http]] — the same pipeline, for a Go module
-- [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Docker]] — the images this pipeline builds
+- [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Production Config and Docker]] — the images this pipeline builds
+- [[backend/frameworks/axum/08-production/097-read-replicas-and-partitioning-2|Previous: Read Replicas and Partitioning 2]]
 
 ## About this lesson
 <!-- bite: fbdb2116-ac63-4172-b7d6-5e23c75f8506 -->
 
-**Level:** Advanced. Lesson 41 of the [[backend/frameworks/axum/index|Axum]] subject, and the last. Written for GitHub Actions, Docker with Compose v2 and a Linux server. Covers a pipeline that checks formatting, Clippy and the query cache, runs every test against real Postgres, Redis and NATS, builds one image per program by commit with layer caching, and deploys over SSH with a single-command key; rolling deploys with health checks and rollback by commit; and expand-and-contract migrations. Written without running the pipeline or the deploy; those checks are listed to run later.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What continuous integration is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, images matrix aligned to four programs including `gateway`, `**Next:**` hand-off corrected to DNS and TLS — this is no longer the subject's last lesson — and Previous added, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 98, part 1 of 3 on CI and deployment, in the [[backend/frameworks/axum/index|Axum]] subject. Written for GitHub Actions, Docker with Compose v2 and a Linux server. Covers a pipeline that checks formatting, Clippy and the query cache, runs every test against real Postgres, Redis and NATS, builds one image per program by commit with layer caching, and deploys over SSH with a single-command key; rolling deploys with health checks and rollback by commit; and expand-and-contract migrations. Written without running the pipeline or the deploy; those checks are listed to run later.

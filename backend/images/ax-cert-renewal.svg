@@ -1,0 +1,30 @@
+<svg role="img" width="518pt" height="73pt"
+ viewBox="0.00 0.00 518.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Caddy certificate for api.mamaput.example: issued 14 December 2026, valid 90 days to 14 March 2027; Caddy renews when a third of its life is left, on 12 February, so a failed renewal has 30 days of retries before anything expires</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 500.05,-55.08 500.05,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M128.1,-37.08C128.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 128.1,0 128.1,0 134.1,0 140.1,-6 140.1,-12 140.1,-12 140.1,-25.08 140.1,-25.08 140.1,-31.08 134.1,-37.08 128.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="70.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">14 Dec 2026 issued</text>
+<text xml:space="preserve" text-anchor="middle" x="70.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">90&#45;day certificate</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M302.45,-37.08C302.45,-37.08 184.1,-37.08 184.1,-37.08 178.1,-37.08 172.1,-31.08 172.1,-25.08 172.1,-25.08 172.1,-12 172.1,-12 172.1,-6 178.1,0 184.1,0 184.1,0 302.45,0 302.45,0 308.45,0 314.45,-6 314.45,-12 314.45,-12 314.45,-25.08 314.45,-25.08 314.45,-31.08 308.45,-37.08 302.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="243.28" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12 Feb 2027 renews</text>
+<text xml:space="preserve" text-anchor="middle" x="243.28" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(a third left: 30 days)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.69,-18.54C147.85,-18.54 155.17,-18.54 162.43,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="162.07,-21.34 170.07,-18.54 162.07,-15.74 162.07,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M470.05,-37.08C470.05,-37.08 358.45,-37.08 358.45,-37.08 352.45,-37.08 346.45,-31.08 346.45,-25.08 346.45,-25.08 346.45,-12 346.45,-12 346.45,-6 352.45,0 358.45,0 358.45,0 470.05,0 470.05,0 476.05,0 482.05,-6 482.05,-12 482.05,-12 482.05,-25.08 482.05,-25.08 482.05,-31.08 476.05,-37.08 470.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="414.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">14 Mar 2027 expiry</text>
+<text xml:space="preserve" text-anchor="middle" x="414.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">if every retry failed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M314.96,-18.54C322.14,-18.54 329.46,-18.54 336.71,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="336.31,-21.34 344.31,-18.54 336.31,-15.74 336.31,-21.34"/>
+</g>
+</g>
+</svg>

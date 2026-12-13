@@ -1,0 +1,39 @@
+<svg role="img" width="784pt" height="135pt"
+ viewBox="0.00 0.00 784.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Ada places an order at 12:00:00.000; the replica is 300 ms behind and has it at 12:00:00.300; her app reloads her orders at 12:00:00.100; from the replica the new order is missing; with the 5-second fresh rule her read goes to the primary and the order is there</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 765.55,-117.08 765.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M212.1,-68.08C212.1,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 212.1,-31 212.1,-31 218.1,-31 224.1,-37 224.1,-43 224.1,-43 224.1,-56.08 224.1,-56.08 224.1,-62.08 218.1,-68.08 212.1,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="112.05" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:00:00.000 Ada places an order</text>
+<text xml:space="preserve" text-anchor="middle" x="112.05" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(fresh:&lt;user&gt; set for 5 s)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M451.32,-99.08C451.32,-99.08 295.47,-99.08 295.47,-99.08 289.47,-99.08 283.47,-93.08 283.47,-87.08 283.47,-87.08 283.47,-74 283.47,-74 283.47,-68 289.47,-62 295.47,-62 295.47,-62 451.32,-62 451.32,-62 457.32,-62 463.32,-68 463.32,-74 463.32,-74 463.32,-87.08 463.32,-87.08 463.32,-93.08 457.32,-99.08 451.32,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="373.4" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:00:00.300 replica has it</text>
+<text xml:space="preserve" text-anchor="middle" x="373.4" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(300 ms behind)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M224.54,-62.87C240.84,-64.81 257.53,-66.81 273.55,-68.72"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="273.12,-71.49 281.39,-69.66 273.78,-65.93 273.12,-71.49"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M478.7,-37.08C478.7,-37.08 268.1,-37.08 268.1,-37.08 262.1,-37.08 256.1,-31.08 256.1,-25.08 256.1,-25.08 256.1,-12 256.1,-12 256.1,-6 262.1,0 268.1,0 268.1,0 478.7,0 478.7,0 484.7,0 490.7,-6 490.7,-12 490.7,-12 490.7,-25.08 490.7,-25.08 490.7,-31.08 484.7,-37.08 478.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="373.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:00:00.100 app reloads orders</text>
+<text xml:space="preserve" text-anchor="middle" x="373.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fresh key live &#45;&gt; primary: order there</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M224.54,-36.21C231.78,-35.35 239.1,-34.47 246.4,-33.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246.52,-36.41 254.13,-32.68 245.86,-30.85 246.52,-36.41"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M735.55,-37.08C735.55,-37.08 534.7,-37.08 534.7,-37.08 528.7,-37.08 522.7,-31.08 522.7,-25.08 522.7,-25.08 522.7,-12 522.7,-12 522.7,-6 528.7,0 534.7,0 534.7,0 735.55,0 735.55,0 741.55,0 747.55,-6 747.55,-12 747.55,-12 747.55,-25.08 747.55,-25.08 747.55,-31.08 741.55,-37.08 735.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="635.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">from the replica at 12:00:00.100:</text>
+<text xml:space="preserve" text-anchor="middle" x="635.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">new order missing, double&#45;tap risk</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M491.35,-18.54C498.54,-18.54 505.79,-18.54 513,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="512.6,-21.34 520.6,-18.54 512.6,-15.74 512.6,-21.34"/>
+</g>
+</g>
+</svg>

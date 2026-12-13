@@ -1,0 +1,39 @@
+<svg role="img" width="777pt" height="73pt"
+ viewBox="0.00 0.00 777.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Replacing three copies one at a time: copy 1 gets SIGTERM and answers not ready; the gateway, checking every 2 s, stops sending to it within 2 s, before the copy stops listening at 5 s; the new copy 1 starts and becomes ready; then copy 2, then copy 3; at least two copies serve throughout</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 759.15,-55.08 759.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M148.35,-37.08C148.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 148.35,0 148.35,0 154.35,0 160.35,-6 160.35,-12 160.35,-12 160.35,-25.08 160.35,-25.08 160.35,-31.08 154.35,-37.08 148.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="80.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">t=0 SIGTERM to copy 1</text>
+<text xml:space="preserve" text-anchor="middle" x="80.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/readyz now 503</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M326.45,-37.08C326.45,-37.08 204.35,-37.08 204.35,-37.08 198.35,-37.08 192.35,-31.08 192.35,-25.08 192.35,-25.08 192.35,-12 192.35,-12 192.35,-6 198.35,0 204.35,0 204.35,0 326.45,0 326.45,0 332.45,0 338.45,-6 338.45,-12 338.45,-12 338.45,-25.08 338.45,-25.08 338.45,-31.08 332.45,-37.08 326.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="265.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">by t=2 s the gateway</text>
+<text xml:space="preserve" text-anchor="middle" x="265.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">has stopped sending</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M160.74,-18.54C168.01,-18.54 175.38,-18.54 182.66,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.31,-21.34 190.31,-18.54 182.31,-15.74 182.31,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M530.05,-37.08C530.05,-37.08 382.45,-37.08 382.45,-37.08 376.45,-37.08 370.45,-31.08 370.45,-25.08 370.45,-25.08 370.45,-12 370.45,-12 370.45,-6 376.45,0 382.45,0 382.45,0 530.05,0 530.05,0 536.05,0 542.05,-6 542.05,-12 542.05,-12 542.05,-25.08 542.05,-25.08 542.05,-31.08 536.05,-37.08 530.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="456.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">t=5 s copy stops listening</text>
+<text xml:space="preserve" text-anchor="middle" x="456.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(in&#45;flight finished)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M338.87,-18.54C346.04,-18.54 353.39,-18.54 360.73,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="360.51,-21.34 368.51,-18.54 360.51,-15.74 360.51,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M729.15,-37.08C729.15,-37.08 586.05,-37.08 586.05,-37.08 580.05,-37.08 574.05,-31.08 574.05,-25.08 574.05,-25.08 574.05,-12 574.05,-12 574.05,-6 580.05,0 586.05,0 586.05,0 729.15,0 729.15,0 735.15,0 741.15,-6 741.15,-12 741.15,-12 741.15,-25.08 741.15,-25.08 741.15,-31.08 735.15,-37.08 729.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="657.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">new copy 1 ready</text>
+<text xml:space="preserve" text-anchor="middle" x="657.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then copy 2, then copy 3</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M542.66,-18.54C549.87,-18.54 557.18,-18.54 564.43,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="564.07,-21.34 572.07,-18.54 564.07,-15.74 564.07,-21.34"/>
+</g>
+</g>
+</svg>

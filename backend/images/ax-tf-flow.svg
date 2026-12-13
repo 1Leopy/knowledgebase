@@ -1,0 +1,39 @@
+<svg role="img" width="887pt" height="73pt"
+ viewBox="0.00 0.00 887.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Changing infrastructure: a pull request runs terraform plan and posts what would change; merging to main waits for a person approval, then applies exactly the plan that was reviewed; every night a plan with -detailed-exitcode reports drift (exit code 2) if someone changed something by hand</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 869.4,-55.08 869.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M428.45,-37.08C428.45,-37.08 245.6,-37.08 245.6,-37.08 239.6,-37.08 233.6,-31.08 233.6,-25.08 233.6,-25.08 233.6,-12 233.6,-12 233.6,-6 239.6,0 245.6,0 245.6,0 428.45,0 428.45,0 434.45,0 440.45,-6 440.45,-12 440.45,-12 440.45,-25.08 440.45,-25.08 440.45,-31.08 434.45,-37.08 428.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="337.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pull request</text>
+<text xml:space="preserve" text-anchor="middle" x="337.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fmt + validate + plan (comment)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M640.3,-37.08C640.3,-37.08 484.45,-37.08 484.45,-37.08 478.45,-37.08 472.45,-31.08 472.45,-25.08 472.45,-25.08 472.45,-12 472.45,-12 472.45,-6 478.45,0 484.45,0 484.45,0 640.3,0 640.3,0 646.3,0 652.3,-6 652.3,-12 652.3,-12 652.3,-25.08 652.3,-25.08 652.3,-31.08 646.3,-37.08 640.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="562.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">merge to main</text>
+<text xml:space="preserve" text-anchor="middle" x="562.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">saved plan awaits approval</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M440.87,-18.54C448.2,-18.54 455.58,-18.54 462.88,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="462.56,-21.34 470.56,-18.54 462.56,-15.74 462.56,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M839.4,-37.08C839.4,-37.08 696.3,-37.08 696.3,-37.08 690.3,-37.08 684.3,-31.08 684.3,-25.08 684.3,-25.08 684.3,-12 684.3,-12 684.3,-6 690.3,0 696.3,0 696.3,0 839.4,0 839.4,0 845.4,0 851.4,-6 851.4,-12 851.4,-12 851.4,-25.08 851.4,-25.08 851.4,-31.08 845.4,-37.08 839.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="767.85" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">apply the saved plan</text>
+<text xml:space="preserve" text-anchor="middle" x="767.85" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nothing else can change</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M652.92,-18.54C660.12,-18.54 667.39,-18.54 674.61,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="674.19,-21.34 682.19,-18.54 674.19,-15.74 674.19,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M189.6,-37.08C189.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 189.6,0 189.6,0 195.6,0 201.6,-6 201.6,-12 201.6,-12 201.6,-25.08 201.6,-25.08 201.6,-31.08 195.6,-37.08 189.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="100.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nightly: plan &#45;detailed&#45;exitcode</text>
+<text xml:space="preserve" text-anchor="middle" x="100.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 = drift, open an issue</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M202.15,-18.54C209.4,-18.54 216.73,-18.54 224.04,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="223.76,-21.34 231.76,-18.54 223.76,-15.74 223.76,-21.34"/>
+</g>
+</g>
+</svg>

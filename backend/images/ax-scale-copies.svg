@@ -1,0 +1,55 @@
+<svg role="img" width="578pt" height="196pt"
+ viewBox="0.00 0.00 578.00 196.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three API copies in Compose: the gateway resolves the name api every 5 s and gets three addresses, checks /readyz on each copy every 2 s, and sends each request to the healthy copy with the fewest requests in flight; workers, notifications and the databases are shared</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 177.54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-177.54 560.05,-177.54 560.05,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M131.1,-104.29C131.1,-104.29 12,-104.29 12,-104.29 6,-104.29 0,-98.29 0,-92.29 0,-92.29 0,-65.71 0,-65.71 0,-59.71 6,-53.71 12,-53.71 12,-53.71 131.1,-53.71 131.1,-53.71 137.1,-53.71 143.1,-59.71 143.1,-65.71 143.1,-65.71 143.1,-92.29 143.1,-92.29 143.1,-98.29 137.1,-104.29 131.1,-104.29"/>
+<text xml:space="preserve" text-anchor="middle" x="71.55" y="-86.9" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway</text>
+<text xml:space="preserve" text-anchor="middle" x="71.55" y="-73.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">resolve api every 5 s</text>
+<text xml:space="preserve" text-anchor="middle" x="71.55" y="-59.9" font-family="Helvetica,Arial,sans-serif" font-size="13.00">readyz every 2 s</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M309.2,-159.54C309.2,-159.54 187.1,-159.54 187.1,-159.54 181.1,-159.54 175.1,-153.54 175.1,-147.54 175.1,-147.54 175.1,-134.46 175.1,-134.46 175.1,-128.46 181.1,-122.46 187.1,-122.46 187.1,-122.46 309.2,-122.46 309.2,-122.46 315.2,-122.46 321.2,-128.46 321.2,-134.46 321.2,-134.46 321.2,-147.54 321.2,-147.54 321.2,-153.54 315.2,-159.54 309.2,-159.54"/>
+<text xml:space="preserve" text-anchor="middle" x="248.15" y="-142.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api&#45;1</text>
+<text xml:space="preserve" text-anchor="middle" x="248.15" y="-128.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(healthy, few in flight)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.57,-104.22C157.2,-109.06 171.38,-114.09 184.71,-118.83"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="183.44,-121.35 191.91,-121.39 185.31,-116.07 183.44,-121.35"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M263.15,-97C263.15,-97 233.15,-97 233.15,-97 227.15,-97 221.15,-91 221.15,-85 221.15,-85 221.15,-73 221.15,-73 221.15,-67 227.15,-61 233.15,-61 233.15,-61 263.15,-61 263.15,-61 269.15,-61 275.15,-67 275.15,-73 275.15,-73 275.15,-85 275.15,-85 275.15,-91 269.15,-97 263.15,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="248.15" y="-73.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api&#45;2</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.57,-79C166.83,-79 191.69,-79 211.22,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="211.12,-81.8 219.12,-79 211.12,-76.2 211.12,-81.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M263.15,-36C263.15,-36 233.15,-36 233.15,-36 227.15,-36 221.15,-30 221.15,-24 221.15,-24 221.15,-12 221.15,-12 221.15,-6 227.15,0 233.15,0 233.15,0 263.15,0 263.15,0 269.15,0 275.15,-6 275.15,-12 275.15,-12 275.15,-24 275.15,-24 275.15,-30 269.15,-36 263.15,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="248.15" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api&#45;3</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.57,-54.19C167.04,-45.99 192.14,-37.22 211.75,-30.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="212.57,-33.05 219.2,-27.76 210.73,-27.76 212.57,-33.05"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M530.05,-97.54C530.05,-97.54 365.2,-97.54 365.2,-97.54 359.2,-97.54 353.2,-91.54 353.2,-85.54 353.2,-85.54 353.2,-72.46 353.2,-72.46 353.2,-66.46 359.2,-60.46 365.2,-60.46 365.2,-60.46 530.05,-60.46 530.05,-60.46 536.05,-60.46 542.05,-66.46 542.05,-72.46 542.05,-72.46 542.05,-85.54 542.05,-85.54 542.05,-91.54 536.05,-97.54 530.05,-97.54"/>
+<text xml:space="preserve" text-anchor="middle" x="447.63" y="-80.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">shared: worker, notifications,</text>
+<text xml:space="preserve" text-anchor="middle" x="447.63" y="-66.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres, Redis, NATS</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M310.01,-121.89C331.13,-115.26 354.97,-107.78 376.75,-100.94"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="377.39,-103.67 384.18,-98.6 375.71,-98.33 377.39,-103.67"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M275.78,-79C293.6,-79 318.3,-79 343.39,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="343.12,-81.8 351.12,-79 343.12,-76.2 343.12,-81.8"/>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M275.78,-26.23C301.4,-34.14 341.27,-46.46 376.05,-57.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="374.85,-59.76 383.32,-59.45 376.51,-54.41 374.85,-59.76"/>
+</g>
+</g>
+</svg>

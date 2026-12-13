@@ -1,0 +1,57 @@
+<svg role="img" width="1267pt" height="135pt"
+ viewBox="0.00 0.00 1267.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>What the Terraform files describe: an SSH key, one private network, two firewalls (SSH and the Kubernetes API from your address only), five servers (three cluster nodes, two data servers), a load balancer on the private network sending ports 80 and 443 to the nodes, and DNS A and AAAA records for api: 17 resources, with the state in a locked bucket</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1248.5,-117.08 1248.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M212.1,-68.08C212.1,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 212.1,-31 212.1,-31 218.1,-31 224.1,-37 224.1,-43 224.1,-43 224.1,-56.08 224.1,-56.08 224.1,-62.08 218.1,-68.08 212.1,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="112.05" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ssh key + private network + subnet</text>
+<text xml:space="preserve" text-anchor="middle" x="112.05" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">10.0.0.0/16, 10.0.1.0/24</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M486.95,-68.08C486.95,-68.08 268.1,-68.08 268.1,-68.08 262.1,-68.08 256.1,-62.08 256.1,-56.08 256.1,-56.08 256.1,-43 256.1,-43 256.1,-37 262.1,-31 268.1,-31 268.1,-31 486.95,-31 486.95,-31 492.95,-31 498.95,-37 498.95,-43 498.95,-43 498.95,-56.08 498.95,-56.08 498.95,-62.08 492.95,-68.08 486.95,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="377.52" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 firewalls</text>
+<text xml:space="preserve" text-anchor="middle" x="377.52" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">22 (ssh) + 6443 from admin_cidr only</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M224.41,-49.54C231.71,-49.54 239.11,-49.54 246.49,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246.32,-52.34 254.32,-49.54 246.32,-46.74 246.32,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M709.3,-99.08C709.3,-99.08 565.45,-99.08 565.45,-99.08 559.45,-99.08 553.45,-93.08 553.45,-87.08 553.45,-87.08 553.45,-74 553.45,-74 553.45,-68 559.45,-62 565.45,-62 565.45,-62 709.3,-62 709.3,-62 715.3,-62 721.3,-68 721.3,-74 721.3,-74 721.3,-87.08 721.3,-87.08 721.3,-93.08 715.3,-99.08 709.3,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="637.38" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 node servers (count)</text>
+<text xml:space="preserve" text-anchor="middle" x="637.38" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">k3s, private 10.0.1.10&#45;12</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M499.52,-64.09C514.33,-65.87 529.29,-67.67 543.59,-69.39"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="543.11,-72.15 551.39,-70.32 543.78,-66.59 543.11,-72.15"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M731.8,-37.08C731.8,-37.08 542.95,-37.08 542.95,-37.08 536.95,-37.08 530.95,-31.08 530.95,-25.08 530.95,-25.08 530.95,-12 530.95,-12 530.95,-6 536.95,0 542.95,0 542.95,0 731.8,0 731.8,0 737.8,0 743.8,-6 743.8,-12 743.8,-12 743.8,-25.08 743.8,-25.08 743.8,-31.08 737.8,-37.08 731.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="637.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 data servers (prevent_destroy)</text>
+<text xml:space="preserve" text-anchor="middle" x="637.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres, replica, Redis, MinIO</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M499.52,-34.99C506.79,-34.12 514.09,-33.24 521.34,-32.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="521.36,-35.19 528.97,-31.45 520.69,-29.63 521.36,-35.19"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1024.65,-99.08C1024.65,-99.08 787.8,-99.08 787.8,-99.08 781.8,-99.08 775.8,-93.08 775.8,-87.08 775.8,-87.08 775.8,-74 775.8,-74 775.8,-68 781.8,-62 787.8,-62 787.8,-62 1024.65,-62 1024.65,-62 1030.65,-62 1036.65,-68 1036.65,-74 1036.65,-74 1036.65,-87.08 1036.65,-87.08 1036.65,-93.08 1030.65,-99.08 1024.65,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="906.22" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">load balancer + target + 80/443 services</text>
+<text xml:space="preserve" text-anchor="middle" x="906.22" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PROXY protocol, label role=node</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M721.71,-80.54C735.89,-80.54 750.96,-80.54 766.13,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="766.06,-83.34 774.06,-80.54 766.06,-77.74 766.06,-83.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M1218.5,-99.08C1218.5,-99.08 1080.65,-99.08 1080.65,-99.08 1074.65,-99.08 1068.65,-93.08 1068.65,-87.08 1068.65,-87.08 1068.65,-74 1068.65,-74 1068.65,-68 1074.65,-62 1080.65,-62 1080.65,-62 1218.5,-62 1218.5,-62 1224.5,-62 1230.5,-68 1230.5,-74 1230.5,-74 1230.5,-87.08 1230.5,-87.08 1230.5,-93.08 1224.5,-99.08 1218.5,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1149.58" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dns api A + AAAA</text>
+<text xml:space="preserve" text-anchor="middle" x="1149.58" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; load balancer, ttl 300</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M1037.08,-80.54C1044.54,-80.54 1051.94,-80.54 1059.19,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1058.75,-83.34 1066.75,-80.54 1058.75,-77.74 1058.75,-83.34"/>
+</g>
+</g>
+</svg>

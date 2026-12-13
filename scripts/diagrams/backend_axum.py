@@ -3155,6 +3155,285 @@ def one_copy_audit():
       ch -> ok [style=invis];""")
 
 
+# ---------------------------------------------------------------- 096-097 replicas and partitioning
+
+def replica_route(primary_only, fresh_age_s, lag_s):
+    """Step 3-6 of Read Replicas 1, as one honest function (fresh is checked before lag)."""
+    if primary_only:
+        return 'primary'
+    if fresh_age_s is not None and fresh_age_s < 5:
+        return 'primary'
+    if lag_s is None or lag_s >= 5:
+        return 'primary'
+    return 'replica'
+
+
+def replica_setup():
+    assert replica_route(True, 0, 0.1) == 'primary'
+    assert replica_route(False, 3, 0.4) == 'primary'          # quiz 1: wrote 3 s ago
+    assert replica_route(False, None, 0.4) == 'replica'
+    assert replica_route(False, None, 7) == 'primary'         # lag fallback
+    graph('replica-setup', 'A read replica: the primary takes every write and streams its write-ahead log to the '
+          'replica, which replays it and answers reads; the replica was started from a pg_basebackup copy and '
+          'connects as the replicator user; the API has two pools, one for each', f"""
+      api [label="api copies\\nwrite pool + read pool", fillcolor="{FILL['lb']}"];
+      prim [label="primary postgres\\nall writes", shape=cylinder, fillcolor="{FILL['db']}"];
+      repl [label="replica (standby)\\nreads only, a moment behind", shape=cylinder, fillcolor="{FILL['cache']}"];
+      api -> prim [label="writes + deciding reads"];
+      prim -> repl [label="WAL streaming\\nas replicator"];
+      api -> repl [label="okay-to-be-old reads"];""")
+
+
+def read_your_writes():
+    assert replica_route(False, 0.1, 0.3) == 'primary'        # app reloads 100 ms after ordering
+    assert replica_route(False, 30, 0.3) == 'replica'
+    graph('read-your-writes', 'Ada places an order at 12:00:00.000; the replica is 300 ms behind and has it at '
+          '12:00:00.300; her app reloads her orders at 12:00:00.100; from the replica the new order is missing; '
+          'with the 5-second fresh rule her read goes to the primary and the order is there', f"""
+      place [label="12:00:00.000 Ada places an order\\n(fresh:<user> set for 5 s)", fillcolor="{FILL['client']}"];
+      repl [label="12:00:00.300 replica has it\\n(300 ms behind)", fillcolor="{FILL['cache']}"];
+      load [label="12:00:00.100 app reloads orders\\nfresh key live -> primary: order there", fillcolor="{FILL['ok']}"];
+      miss [label="from the replica at 12:00:00.100:\\nnew order missing, double-tap risk", fillcolor="{FILL['bad']}"];
+      place -> repl; place -> load; load -> miss [style=dashed];""")
+
+
+def replica_route_pic():
+    graph('replica-route', 'Where a read goes: writes and the routes marked primary-only always go to the '
+          'primary; a customer who wrote in the last 5 s reads from the primary; otherwise the replica '
+          'answers, unless it is 5 s or more behind (or the lag check failed)', f"""
+      q [label="a read arrives", fillcolor="{FILL['client']}"];
+      p1 [label="primary-only, or a write,\\nor in a transaction -> primary", fillcolor="{FILL['db']}"];
+      fresh [label="fresh:<user> live (wrote < 5 s ago)\\n-> primary", fillcolor="{FILL['lb']}"];
+      lag [label="replica lag >= 5 s or check failed\\n-> primary", fillcolor="{FILL['bad']}"];
+      ok [label="otherwise -> replica", fillcolor="{FILL['ok']}"];
+      q -> p1; q -> fresh; q -> lag; p1 -> ok [style=invis]; fresh -> ok [style=invis]; lag -> ok [style=invis];""")
+
+
+def outbox_partitions():
+    from datetime import date, timedelta
+    def move_date(year, month):
+        # newest possible event is the month's last day; moves when that is >90 days old
+        last = date(year, 12, 31) if month == 12 else date(year, month + 1, 1) - timedelta(days=1)
+        d = last + timedelta(days=90)
+        return d + timedelta(days=1)     # first day it is more than 90 days old
+    assert move_date(2027, 3) == date(2027, 6, 30)
+    assert move_date(2027, 4) == date(2027, 7, 30)
+    graph('outbox-partitions', 'The outbox split by month, as it looks in June 2027: on 30 June March newest '
+          'event is 91 days old, so the whole partition detaches from outbox and attaches to event_archive '
+          'with no rows copied; April, May and June stay; July was made ahead of time on 20 June; the old '
+          'table, attached as everything before January 2027, moved the same way on 1 April', f"""
+      mar [label="2027_03 -> archive on 30 June\\n(31 Mar + 90 d = 29 June)", fillcolor="{FILL['cache']}"];
+      apr [label="2027_04 stays\\n(moves 30 July)", fillcolor="{FILL['lb']}"];
+      may [label="2027_05 stays"];
+      jun [label="2027_06 current"];
+      jul [label="2027_07 made 20 June\\nahead of time"];
+      mar -> apr -> may -> jun -> jul;""")
+
+
+def attach_old():
+    graph('attach-old', 'Turning the outbox into a partitioned table in December without copying it: add a CHECK '
+          'that every row is before 1 January 2027 (validated while writes continue), make a new partitioned '
+          'table, attach the old table as the partition for everything before January (no scan, thanks to the '
+          'CHECK), add the January and February partitions, then swap the names in one short transaction', f"""
+      chk [label="1. CHECK occurred_at < 2027-01-01\\nNOT VALID, then VALIDATE", fillcolor="{FILL['cache']}"];
+      new [label="2. CREATE outbox_p\\nPARTITION BY RANGE (occurred_at)", fillcolor="{FILL['lb']}"];
+      att [label="3. ATTACH old outbox\\n(value: everything before 2027)", fillcolor="{FILL['ok']}"];
+      jan [label="4. CREATE 2027_01, 2027_02\\npartitions", fillcolor="{FILL['svc']}"];
+      swap [label="5. RENAME both under\\nlock_timeout 2 s", fillcolor="{FILL['db']}"];
+      chk -> new -> att -> jan -> swap;""")
+
+
+def partition_prune():
+    parts = ['2027_03', '2027_04', '2027_05', '2027_06']
+    # explicit cases from the lesson, on 10 June 2027 with Mar..Jun present:
+    assert [p for p in parts if p >= '2027_05'] == ['2027_05', '2027_06']   # since 15 May
+    assert [p for p in parts if p >= '2027_06'] == ['2027_06']               # last 7 days
+    graph('partition-prune', 'On 10 June 2027, a replay of the last 7 days reads only June partition; the last '
+          '30 days (since 15 May) read May and June; a query with no occurred_at condition must read every '
+          'partition', f"""
+      w7 [label="last 7 days\\nJune only", fillcolor="{FILL['ok']}"];
+      w30 [label="since 15 May\\nMay + June", fillcolor="{FILL['lb']}"];
+      wall [label="no date condition\\nevery partition", fillcolor="{FILL['bad']}"];
+      w7 -> w30 [style=invis];""")
+
+
+# ---------------------------------------------------------------- 099 DNS and TLS: records, TTL move, renewal
+
+def dns_records():
+    records = [('api', 'A', 'server IPv4'), ('api', 'AAAA', 'server IPv6'),
+               ('@', 'CAA', '0 issue "letsencrypt.org"'),
+               ('@', 'TXT', 'v=spf1 include:<provider> -all'),
+               ('<selector>._domainkey', 'TXT', 'v=DKIM1; k=rsa; p=<public key>'),
+               ('_dmarc', 'TXT', 'v=DMARC1; p=none; rua=mailto:dmarc@…')]
+    assert len(records) == 6 and records[2][1] == 'CAA'
+    rows = '\\n'.join(f'{n} {t} {v.replace(chr(34), chr(92) + chr(34))}' for n, t, v in records)
+    graph('dns-records', 'Mama Put DNS records: A and AAAA send api.mamaput.example to the server addresses; '
+          'CAA lets only Lets Encrypt issue certificates; three TXT records (SPF, DKIM, DMARC) let mail servers '
+          'trust the receipts notifications sends', f"""
+      rows [label="{rows}", fillcolor="{FILL['lb']}"];""")
+
+
+def ttl_move():
+    from datetime import datetime, timedelta
+    move = datetime(2027, 1, 15, 10, 0)
+    assert move - timedelta(seconds=7200) == datetime(2027, 1, 15, 8, 0)   # quiz 1: lower by 08:00
+    graph('ttl-move', 'Moving api to a new server: lower the TTL from 3,600 s to 300 s a day before (or at '
+          'least one old TTL before the move), so every resolver copy of the long TTL has expired; change the '
+          'address; for at most 300 s some phones still use the old server, which keeps running until its log '
+          'goes quiet', f"""
+      low [label="a day before (or 7200 s before)\\nTTL 3600 -> 300", fillcolor="{FILL['cache']}"];
+      chg [label="move day: change A\\nup to 300 s dual-serving", fillcolor="{FILL['lb']}"];
+      off [label="old server log quiet\\nTTL back to 3600, old off", fillcolor="{FILL['ok']}"];
+      low -> chg -> off;""")
+
+
+def cert_renewal():
+    from datetime import date, timedelta
+    issued = date(2026, 12, 14)
+    expiry = issued + timedelta(days=90)
+    renew = expiry - timedelta(days=30)
+    assert (expiry, renew) == (date(2027, 3, 14), date(2027, 2, 12))
+    assert date(2027, 3, 16) + timedelta(days=90) - timedelta(days=30) == date(2027, 5, 15)  # quiz 3
+    graph('cert-renewal', 'Caddy certificate for api.mamaput.example: issued 14 December 2026, valid 90 days to '
+          '14 March 2027; Caddy renews when a third of its life is left, on 12 February, so a failed renewal '
+          'has 30 days of retries before anything expires', f"""
+      iss [label="14 Dec 2026 issued\\n90-day certificate", fillcolor="{FILL['svc']}"];
+      ren [label="12 Feb 2027 renews\\n(a third left: 30 days)", fillcolor="{FILL['cache']}"];
+      exp [label="14 Mar 2027 expiry\\nif every retry failed", fillcolor="{FILL['bad']}"];
+      iss -> ren -> exp;""")
+
+
+# ---------------------------------------------------------------- 100-101 CI deploy: production, deploy script, expand/contract
+
+def production_setup():
+    published = {'ssh': 22, 'http': 80, 'https': 443}
+    assert set(published) == {'ssh', 'http', 'https'} and 8080 not in published.values()
+    graph('production', 'On the server: the firewall lets in 22, 80 and 443; Caddy takes 80 and 443, gets the '
+          'certificate, and shares requests between two gateway copies, checking /readyz every 2 s; the gateways '
+          'send API requests to three API copies and the rest to notifications; nothing else has a published port', f"""
+      net [label="internet\\n22, 80, 443 only", fillcolor="{FILL['client']}"];
+      caddy [label="caddy :80/:443\\nHTTPS, least_conn x2 gateways", fillcolor="{FILL['lb']}"];
+      gw [label="gateway + gateway-2\\n(not published)", fillcolor="{FILL['lb']}"];
+      api [label="api-1..3 (not published)"]; notif [label="notifications (not published)"];
+      data [label="postgres, replica, redis, nats, minio\\nbackend network only", fillcolor="{FILL['db']}"];
+      net -> caddy -> gw; gw -> api; gw -> notif; api -> data;""")
+
+
+def deploy_script():
+    assert 30 * 2 == 60                                     # 30 checks, 2 s apart
+    graph('deploy-script', 'deploy.sh pulls the new tag and runs the migrations, stopping if they fail; replaces '
+          'api-1, api-2, api-3, then both gateways, one at a time, each waiting to be healthy; checks the public '
+          '/readyz up to 30 times, 2 seconds apart; ready within 60 seconds replaces the worker and notifications '
+          'and saves the tag; otherwise it rolls the old tag back the same way and fails the job', f"""
+      pull [label="pull IMAGE_TAG\\nrun migrate Job (stop on failure)", fillcolor="{FILL['db']}"];
+      roll [label="roll api-1..3, gateway, gateway-2\\none at a time, wait healthy", fillcolor="{FILL['lb']}"];
+      chk [label="curl /readyz x30, 2 s apart\\n(60 s)", fillcolor="{FILL['cache']}"];
+      ok [label="ready: worker + notifications\\nsave .current-tag, exit 0", fillcolor="{FILL['ok']}"];
+      bad [label="not ready: roll old tag back\\nexit 1", fillcolor="{FILL['bad']}"];
+      pull -> roll -> chk; chk -> ok; chk -> bad;""")
+
+
+def expand_contract():
+    graph('expand-contract', 'Renaming dishes.name to dishes.title in three deploys, with old and new code both '
+          'working at every step: deploy 1 expand (both columns, new code writes both and reads title, old code '
+          'reads and writes name), deploy 2 move over (code stops writing name), deploy 3 contract (drop name); '
+          'at every step every running version finds the columns it needs', f"""
+      e1 [label="deploy 1 expand\\nname + title; new writes both,\\nreads title; old uses name", fillcolor="{FILL['cache']}"];
+      e2 [label="deploy 2 move over\\nstop writing name", fillcolor="{FILL['lb']}"];
+      e3 [label="deploy 3 contract\\ndrop name (nothing reads it)", fillcolor="{FILL['ok']}"];
+      e1 -> e2 -> e3;""")
+
+
+# ---------------------------------------------------------------- 102-103 Terraform and Kubernetes
+
+def tf_plan():
+    resources = (['hcloud_ssh_key.me', 'hcloud_network.private', 'hcloud_network_subnet.servers',
+                  'hcloud_firewall.nodes', 'hcloud_firewall.data']
+                 + [f'hcloud_server.node[{i}]' for i in range(3)]
+                 + [f'hcloud_server.data[{i}]' for i in range(2)]
+                 + ['hcloud_load_balancer.web', 'hcloud_load_balancer_network.web',
+                    'hcloud_load_balancer_target.nodes', 'hcloud_load_balancer_service.https',
+                    'hcloud_load_balancer_service.http', 'cloudflare_dns_record.api_a',
+                    'cloudflare_dns_record.api_aaaa'])
+    assert len(resources) == 17, resources
+    graph('tf-plan', 'What the Terraform files describe: an SSH key, one private network, two firewalls (SSH and '
+          'the Kubernetes API from your address only), five servers (three cluster nodes, two data servers), a '
+          'load balancer on the private network sending ports 80 and 443 to the nodes, and DNS A and AAAA '
+          'records for api: 17 resources, with the state in a locked bucket', f"""
+      key [label="ssh key + private network + subnet\\n10.0.0.0/16, 10.0.1.0/24", fillcolor="{FILL['cache']}"];
+      fw [label="2 firewalls\\n22 (ssh) + 6443 from admin_cidr only", fillcolor="{FILL['bad']}"];
+      nodes [label="3 node servers (count)\\nk3s, private 10.0.1.10-12", fillcolor="{FILL['lb']}"];
+      data [label="2 data servers (prevent_destroy)\\nPostgres, replica, Redis, MinIO", fillcolor="{FILL['db']}"];
+      lb [label="load balancer + target + 80/443 services\\nPROXY protocol, label role=node", fillcolor="{FILL['svc']}"];
+      dns [label="dns api A + AAAA\\n-> load balancer, ttl 300", fillcolor="{FILL['client']}"];
+      key -> fw; fw -> nodes; fw -> data; nodes -> lb; lb -> dns;""")
+
+
+def tf_flow():
+    graph('tf-flow', 'Changing infrastructure: a pull request runs terraform plan and posts what would change; '
+          'merging to main waits for a person approval, then applies exactly the plan that was reviewed; every '
+          'night a plan with -detailed-exitcode reports drift (exit code 2) if someone changed something by hand', f"""
+      pr [label="pull request\\nfmt + validate + plan (comment)", fillcolor="{FILL['cache']}"];
+      merge [label="merge to main\\nsaved plan awaits approval", fillcolor="{FILL['lb']}"];
+      apply [label="apply the saved plan\\nnothing else can change", fillcolor="{FILL['ok']}"];
+      drift [label="nightly: plan -detailed-exitcode\\n2 = drift, open an issue", fillcolor="{FILL['bad']}"];
+      pr -> merge -> apply; drift -> pr [style=dashed];""")
+
+
+def k8s_objects():
+    graph('k8s-objects', 'Mama Put on Kubernetes: the Ingress (Traefik, with cert-manager certificate) sends '
+          'traffic to the gateway Service; the gateway finds API pods through a headless Service; each '
+          'Deployment keeps its pods running; migrations run as a Job before each rollout; settings come from a '
+          'ConfigMap and a Secret; Postgres and Redis stay on their own servers', f"""
+      ing [label="Ingress (Traefik)\\ncert-manager TLS", fillcolor="{FILL['client']}"];
+      gw [label="gateway Deployment x2\\nService gateway :8080", fillcolor="{FILL['lb']}"];
+      api [label="api Deployment x3\\nheadless Service api", fillcolor="{FILL['svc']}"];
+      job [label="migrate Job\\nbefore each rollout"];
+      data [label="data servers (outside cluster)\\nPostgres + replica, Redis, MinIO", fillcolor="{FILL['db']}"];
+      ing -> gw -> api; job -> api; api -> data; gw -> data [style=dashed, label="redis"];""")
+
+
+def k8s_rolling():
+    def bounds(replicas, surge, unavailable):
+        return replicas - unavailable, replicas + surge
+    assert bounds(3, 1, 0) == (3, 4)
+    assert bounds(4, 1, 0) == (4, 5)                        # quiz 1
+    graph('k8s-rolling', 'A rolling update with 3 replicas, maxSurge 1 and maxUnavailable 0: a new pod must be '
+          'ready before an old one goes; there are never fewer than 3 ready pods and never more than 4 pods in '
+          'all', f"""
+      add [label="add 1 new pod (4 total)\\nwait until ready", fillcolor="{FILL['cache']}"];
+      rm [label="remove 1 old pod (3 ready)\\nrepeat", fillcolor="{FILL['ok']}"];
+      floor [label="never below 3 ready\\nnever above 4 pods", fillcolor="{FILL['lb']}"];
+      add -> rm -> floor;""")
+
+
+def pod_stop():
+    assert 5 + 20 == 25 < 30
+    assert 10 + 25 > 30                                     # quiz 2
+    graph('pod-stop', 'When Kubernetes stops an API pod: it leaves the headless Service at once; the preStop hook '
+          'sleeps 5 s, long enough for the gateway next 5-second lookup; then SIGTERM starts the shutdown with '
+          'its own 20 s deadline; 5 + 20 = 25 s fits inside the 30 s grace period, after which Kubernetes would '
+          'kill it', f"""
+      term [label="pod marked terminating\\nleaves Service api at once", fillcolor="{FILL['bad']}"];
+      sleep [label="preStop sleep 5 s\\ngateway re-reads api (5 s)", fillcolor="{FILL['cache']}"];
+      sig [label="SIGTERM: drain 5 s + finish\\ninside 20 s deadline", fillcolor="{FILL['lb']}"];
+      kill [label="grace 30 s\\n5 + 20 = 25 < 30: no SIGKILL", fillcolor="{FILL['ok']}"];
+      term -> sleep -> sig -> kill;""")
+
+
+# ---------------------------------------------------------------- 098 CI 1: the pipeline stages
+
+def ci_pipeline():
+    graph('ci-pipeline', 'The pipeline in CI and Deployment 1: check and test run in parallel on every push and '
+          'pull request; on main, after both pass, one image per program (api, worker, notifications, gateway) '
+          'is built and tagged with the commit; then the deploy job runs the one-command deploy key', f"""
+      check [label="check\\nfmt, clippy, sqlx cache", fillcolor="{FILL['cache']}"];
+      test [label="test\\nreal Postgres, Redis, NATS", fillcolor="{FILL['cache']}"];
+      images [label="images (matrix x4)\\ntagged with the commit", fillcolor="{FILL['lb']}"];
+      deploy [label="deploy\\none-command SSH key", fillcolor="{FILL['ok']}"];
+      check -> images; test -> images; images -> deploy;""")
+
+
 if __name__ == '__main__':
     setup()
     four_layers()
@@ -3296,4 +3575,22 @@ if __name__ == '__main__':
     scrape_random()
     pg_budget()
     one_copy_audit()
+    replica_setup()
+    read_your_writes()
+    replica_route_pic()
+    outbox_partitions()
+    attach_old()
+    partition_prune()
+    dns_records()
+    ttl_move()
+    cert_renewal()
+    production_setup()
+    deploy_script()
+    expand_contract()
+    tf_plan()
+    tf_flow()
+    k8s_objects()
+    k8s_rolling()
+    pod_stop()
+    ci_pipeline()
     print('axum pictures done')
