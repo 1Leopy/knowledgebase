@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img">
+<title>Moving a summing point backward past a block G: before, C equals G times R plus X. After, X passes through 1 over G first, so C equals G times (R plus X over G). At DC with G equals 5, R equals 1 and X equals 2, both give C equals 7</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="36.0" y="89.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R</text>
+<path d="M48.0,84.0 L107.0,84.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M107.0,84.0 L98.0,79.5 L98.0,88.5 Z" fill="#1f2933"/>
+<circle cx="120" cy="84" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="89.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="101.0" y="78.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="109.0" y="69.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<path d="M133.0,84.0 L196.0,84.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M196.0,84.0 L187.0,79.5 L187.0,88.5 Z" fill="#1f2933"/>
+<rect x="205.0" y="64.0" width="150" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="280.0" y="88.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">G = 5/(s+1)</text>
+<path d="M355.0,84.0 L470.0,84.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M470.0,84.0 L461.0,79.5 L461.0,88.5 Z" fill="#1f2933"/>
+<text x="478.0" y="89.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">C = G.R + X</text>
+<path d="M120.0,30.0 L120.0,71.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M120.0,71.0 L124.5,62.0 L115.5,62.0 Z" fill="#1f2933"/>
+<text x="108.0" y="43.5" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">X</text>
+<text x="36.0" y="229.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R</text>
+<path d="M48.0,224.0 L107.0,224.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M107.0,224.0 L98.0,219.5 L98.0,228.5 Z" fill="#1f2933"/>
+<circle cx="120" cy="224" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="229.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="101.0" y="218.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="109.0" y="209.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<path d="M133.0,224.0 L196.0,224.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M196.0,224.0 L187.0,219.5 L187.0,228.5 Z" fill="#1f2933"/>
+<rect x="205.0" y="204.0" width="150" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="280.0" y="228.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">G = 5/(s+1)</text>
+<path d="M355.0,224.0 L470.0,224.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M470.0,224.0 L461.0,219.5 L461.0,228.5 Z" fill="#1f2933"/>
+<text x="478.0" y="229.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">C = G.(R + X/G)</text>
+<rect x="78.0" y="123.0" width="84" height="34" rx="7" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="144.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1/G</text>
+<path d="M120.0,157.0 L120.0,211.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M120.0,211.0 L124.5,202.0 L115.5,202.0 Z" fill="#1f2933"/>
+<text x="108.0" y="177.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">X</text>
+<text x="400.0" y="172.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">move the sum back: divide X by G</text>
+<text x="400.0" y="302.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">DC check: G = 5, R = 1, X = 2: both give C = 7</text>
+</svg>

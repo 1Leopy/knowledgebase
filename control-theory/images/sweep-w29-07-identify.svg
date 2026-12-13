@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>A step test on a heater: a 2 kilowatt step, output rising after a 2 second dead time towards 9 degrees, reaching 63 percent of the rise, 5.7 degrees, at 12 seconds. The model is 4.5 exp(-2s) over (10s + 1): gain 9 over 2, time constant 10 seconds once the dead time is subtracted.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="76.0" y1="248.0" x2="596.0" y2="248.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="76.0" y1="248.0" x2="76.0" y2="38.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="76.0" y1="248.0" x2="76.0" y2="253.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="76.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="206.0" y1="248.0" x2="206.0" y2="253.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="206.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="336.0" y1="248.0" x2="336.0" y2="253.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="336.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">20</text>
+<line x1="466.0" y1="248.0" x2="466.0" y2="253.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="466.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">30</text>
+<line x1="596.0" y1="248.0" x2="596.0" y2="253.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="596.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">40</text>
+<line x1="71.0" y1="248.0" x2="76.0" y2="248.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="68.0" y="252.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="71.0" y1="185.0" x2="76.0" y2="185.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="68.0" y="189.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="71.0" y1="122.0" x2="76.0" y2="122.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="68.0" y="126.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="71.0" y1="59.0" x2="76.0" y2="59.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="68.0" y="63.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<text x="336.0" y="284.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time (s)</text>
+<text x="66.0" y="28.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">temperature rise (degrees)</text>
+<line x1="76.0" y1="59.0" x2="596.0" y2="59.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 76.0 248.0 L 78.6 248.0 L 81.2 248.0 L 83.8 248.0 L 86.4 248.0 L 89.0 248.0 L 91.6 248.0 L 94.2 248.0 L 96.8 248.0 L 99.4 248.0 L 102.0 248.0 L 104.6 244.3 L 107.2 240.6 L 109.8 237.0 L 112.4 233.5 L 115.0 230.0 L 117.6 226.6 L 120.2 223.3 L 122.8 220.1 L 125.4 216.9 L 128.0 213.7 L 130.6 210.7 L 133.2 207.7 L 135.8 204.7 L 138.4 201.8 L 141.0 199.0 L 143.6 196.2 L 146.2 193.5 L 148.8 190.9 L 151.4 188.2 L 154.0 185.7 L 156.6 183.2 L 159.2 180.7 L 161.8 178.3 L 164.4 176.0 L 167.0 173.6 L 169.6 171.4 L 172.2 169.1 L 174.8 167.0 L 177.4 164.8 L 180.0 162.7 L 182.6 160.7 L 185.2 158.7 L 187.8 156.7 L 190.4 154.8 L 193.0 152.9 L 195.6 151.0 L 198.2 149.2 L 200.8 147.4 L 203.4 145.6 L 206.0 143.9 L 208.6 142.2 L 211.2 140.6 L 213.8 139.0 L 216.4 137.4 L 219.0 135.8 L 221.6 134.3 L 224.2 132.8 L 226.8 131.4 L 229.4 129.9 L 232.0 128.5 L 234.6 127.2 L 237.2 125.8 L 239.8 124.5 L 242.4 123.2 L 245.0 121.9 L 247.6 120.7 L 250.2 119.4 L 252.8 118.2 L 255.4 117.1 L 258.0 115.9 L 260.6 114.8 L 263.2 113.7 L 265.8 112.6 L 268.4 111.5 L 271.0 110.5 L 273.6 109.5 L 276.2 108.5 L 278.8 107.5 L 281.4 106.5 L 284.0 105.6 L 286.6 104.7 L 289.2 103.8 L 291.8 102.9 L 294.4 102.0 L 297.0 101.2 L 299.6 100.3 L 302.2 99.5 L 304.8 98.7 L 307.4 97.9 L 310.0 97.2 L 312.6 96.4 L 315.2 95.7 L 317.8 94.9 L 320.4 94.2 L 323.0 93.5 L 325.6 92.8 L 328.2 92.2 L 330.8 91.5 L 333.4 90.9 L 336.0 90.2 L 338.6 89.6 L 341.2 89.0 L 343.8 88.4 L 346.4 87.8 L 349.0 87.3 L 351.6 86.7 L 354.2 86.2 L 356.8 85.6 L 359.4 85.1 L 362.0 84.6 L 364.6 84.1 L 367.2 83.6 L 369.8 83.1 L 372.4 82.6 L 375.0 82.1 L 377.6 81.7 L 380.2 81.2 L 382.8 80.8 L 385.4 80.4 L 388.0 79.9 L 390.6 79.5 L 393.2 79.1 L 395.8 78.7 L 398.4 78.3 L 401.0 77.9 L 403.6 77.6 L 406.2 77.2 L 408.8 76.8 L 411.4 76.5 L 414.0 76.1 L 416.6 75.8 L 419.2 75.5 L 421.8 75.1 L 424.4 74.8 L 427.0 74.5 L 429.6 74.2 L 432.2 73.9 L 434.8 73.6 L 437.4 73.3 L 440.0 73.0 L 442.6 72.8 L 445.2 72.5 L 447.8 72.2 L 450.4 72.0 L 453.0 71.7 L 455.6 71.5 L 458.2 71.2 L 460.8 71.0 L 463.4 70.7 L 466.0 70.5 L 468.6 70.3 L 471.2 70.0 L 473.8 69.8 L 476.4 69.6 L 479.0 69.4 L 481.6 69.2 L 484.2 69.0 L 486.8 68.8 L 489.4 68.6 L 492.0 68.4 L 494.6 68.2 L 497.2 68.0 L 499.8 67.9 L 502.4 67.7 L 505.0 67.5 L 507.6 67.3 L 510.2 67.2 L 512.8 67.0 L 515.4 66.9 L 518.0 66.7 L 520.6 66.6 L 523.2 66.4 L 525.8 66.3 L 528.4 66.1 L 531.0 66.0 L 533.6 65.8 L 536.2 65.7 L 538.8 65.6 L 541.4 65.4 L 544.0 65.3 L 546.6 65.2 L 549.2 65.1 L 551.8 64.9 L 554.4 64.8 L 557.0 64.7 L 559.6 64.6 L 562.2 64.5 L 564.8 64.4 L 567.4 64.3 L 570.0 64.2 L 572.6 64.1 L 575.2 64.0 L 577.8 63.9 L 580.4 63.8 L 583.0 63.7 L 585.6 63.6 L 588.2 63.5 L 590.8 63.4 L 593.4 63.3 L 596.0 63.2" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<circle cx="232.0" cy="128.5" r="5" fill="#2563eb" stroke="none"/>
+<text x="232.0" y="120.5" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">63% at 12 s: tau = 12 - 2 = 10 s</text>
+<text x="167.0" y="216.5" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">dead time 2 s</text>
+<line x1="102.0" y1="248.0" x2="102.0" y2="222.8" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Robustness counted for a 25 metre per second reference. Open loop was set for drag 50 and gets 25 metres per second on paper but 19.23 with real drag 65. Closed loop with gain 450 settles at 22.5 on paper and 21.84 with the real drag, a fall of about 3 percent.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="258.0" x2="610.0" y2="258.0" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="118.0" y="65.7" width="74.0" height="192.3" fill="#6b7280" stroke="#6b7280" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="155.0" y="58.7" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">25</text>
+<text x="155.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">open, modelled</text>
+<rect x="248.0" y="110.1" width="74.0" height="147.9" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="285.0" y="103.1" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">19.23</text>
+<text x="285.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">open, real</text>
+<rect x="378.0" y="84.9" width="74.0" height="173.1" fill="#6b7280" stroke="#6b7280" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="415.0" y="77.9" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">22.5</text>
+<text x="415.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">closed, modelled</text>
+<rect x="508.0" y="90.0" width="74.0" height="168.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="545.0" y="83.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">21.84</text>
+<text x="545.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">closed, real</text>
+<text x="70.0" y="30.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">speed (m/s): drag modelled 50, real 65</text>
+</svg>

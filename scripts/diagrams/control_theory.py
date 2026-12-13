@@ -2653,6 +2653,216 @@ def fig_rl_steps():
         p.save(f'ct-rl-step-{step}.svg')
 
 
+# ---------- wave 29 (SSG 531): lessons 09-11 block diagrams ----------
+
+def check_wave29():
+    # lesson 09, worked example 1: series and parallel
+    assert polymul([1, 2], [1, 5]) == [1.0, 7.0, 10.0]
+    assert close(6 / 10, 0.6)
+    num = [2 * c for c in polymul([1, 1], [1, 4])]
+    num[1] += 3 - 1
+    num[2] += 12 - 1
+    assert num == [2.0, 12.0, 19.0] and close(num[2] / 4, 4.75)
+    # lesson 09, worked example 2: non-unity feedback, G = 40/(s+4), H = 0.5
+    assert close(40 / (4 + 40 * 0.5), 40 / 24) and close(40 / 24, 1.6667, 1e-3)
+    assert close(40 / (4 + 40), 0.9091, 1e-3)
+    # lesson 09, worked example 3: positive feedback, G = 6/(s+2)
+    for H, pole in [(0.25, -0.5), (1 / 3, 0.0), (0.5, 1.0), (1.0, 4.0)]:
+        assert close(-(2 - 6 * H), pole, 1e-12)
+    # lesson 10, worked example 1: nested loops
+    assert 8 / (3 + 8 * 0.5) == 8 / 7
+    assert polymul([1, 7], [1, 1]) == [1.0, 8.0, 7.0]
+    assert close(8 / 9, 0.8889, 1e-3)
+    rs = roots([1, 8, 9])
+    assert all(close(r.real, -4 + math.sqrt(7), 1e-6) or close(r.real, -4 - math.sqrt(7), 1e-6) for r in rs)
+    # lesson 10, worked example 2: overlapping loops
+    den = polymul([1, 2], [1, 5])
+    den[1] += 4
+    den[2] += 20 + 3
+    assert den == [1.0, 11.0, 33.0] and close(24 / 33, 0.7273, 1e-3)
+    # lesson 10, worked example 3: moving a summing point, DC check
+    assert 5 * (1 + 2 / 5) == 5 + 2
+    # lesson 11, worked example 1: general disturbance loop
+    assert polymul([1, 2], [1, 3]) == [1.0, 5.0, 6.0]
+    assert close(12 / 18, 2 / 3, 1e-12) and close(6 / 18, 1 / 3, 1e-12)
+    assert close(3 * 2 / 3 - 2 / 3, 4 / 3, 1e-12)
+
+
+def fig_wave29_09_series_parallel():
+    b = Blocks(780, 380, 'Series blocks 3, 1 over (s+2), 2 over (s+5) multiply to 6 over ((s+2)(s+5)) with DC gain 0.6. '
+                         'Parallel blocks 2, 3 over (s+1) and minus 1 over (s+4) add to a transfer function with DC gain 4.75')
+    y = 64
+    b.text(36, y + 5, 'R')
+    b.wire([(48, y), (92, y)])
+    b.box(140, y, 84, 38, '3')
+    b.wire([(182, y), (222, y)])
+    b.box(270, y, 100, 38, '1/(s+2)')
+    b.wire([(320, y), (360, y)])
+    b.box(408, y, 100, 38, '2/(s+5)')
+    b.wire([(458, y), (510, y)])
+    b.text(520, y + 5, 'C', anchor='start')
+    b.text(560, y + 5, 'series: DC = 6/10 = 0.6', anchor='start', color=ACCENT)
+    y2 = 216
+    b.text(36, y2 + 5, 'R')
+    b.dot(84, y2)
+    b.wire([(84, y2 - 56), (84, y2 + 56)], arrow=False)
+    for yy, lab in [(y2 - 56, '2'), (y2, '3/(s+1)'), (y2 + 56, '-1/(s+4)')]:
+        b.wire([(84, yy), (118, yy)])
+        b.box(176, yy, 108, 38, lab)
+        b.wire([(230, yy), (347, y2)])
+    b.sum(360, y2, signs={'w': '+'})
+    b.wire([(373, y2), (420, y2)])
+    b.text(430, y2 + 5, 'C', anchor='start')
+    b.text(560, y2 + 5, 'parallel: DC = 2 + 3 - 1/4 = 4.75', anchor='start', color=ACCENT)
+    b.text(390, 348, 'series multiplies, parallel adds (with the summing signs)', size=13)
+    b.save('ct-w29-09-series-parallel.svg')
+
+
+def fig_wave29_09_nonunity():
+    b = Blocks(760, 240, 'A negative feedback loop with forward path 40 over (s+4) and sensor gain H equals 0.5. '
+                         'Closed loop is 40 over (s+24), DC gain 1.67. Forgetting H would give DC gain 0.91')
+    y = 76
+    b.text(36, y + 5, 'R')
+    b.wire([(48, y), (107, y)])
+    b.sum(120, y, signs={'w': '+', 's': '−'})
+    b.wire([(133, y), (196, y)], label='error')
+    b.box(280, y, 160, 40, '40/(s+4)')
+    b.wire([(360, y), (470, y)])
+    b.text(478, y + 5, 'Y', anchor='start')
+    b.dot(440, y)
+    b.wire([(440, y), (440, 176), (360, 176)])
+    b.box(280, 176, 160, 38, 'H = 0.5', fill='#e5e7eb')
+    b.wire([(200, 176), (120, 176), (120, y + 13)])
+    b.text(560, 70, 'closed: 40/(s+24)', 15, 'start', ACCENT)
+    b.text(560, 96, 'DC gain 40/24 = 1.67', 13, 'start')
+    b.text(560, 124, 'forgetting H: 40/44 = 0.91', 13, 'start', TRUE)
+    b.save('ct-w29-09-nonunity.svg')
+
+
+def fig_wave29_09_positive():
+    b = Blocks(760, 250, 'A positive feedback loop with forward path 6 over (s+2) and feedback gain H. '
+                         'H equals 0.25 leaves a pole at minus 0.5, H equals one third puts a pole at the origin, '
+                         'H equals 1 puts a pole at plus 4 and the loop is unstable')
+    y = 80
+    b.text(36, y + 5, 'R')
+    b.wire([(48, y), (107, y)])
+    b.sum(120, y, signs={'w': '+', 's': '+'})
+    b.wire([(133, y), (196, y)])
+    b.box(280, y, 160, 40, '6/(s+2)')
+    b.wire([(360, y), (470, y)])
+    b.text(478, y + 5, 'C', anchor='start')
+    b.dot(440, y)
+    b.wire([(440, y), (440, 182), (360, 182)])
+    b.box(280, 182, 160, 38, 'H', fill='#e5e7eb')
+    b.wire([(200, 182), (120, 182), (120, y + 13)])
+    b.text(560, 66, 'closed pole at -(2 - 6H)', 14, 'start', ACCENT)
+    b.text(560, 94, 'H = 0.25: pole -0.5, slower', 13, 'start')
+    b.text(560, 120, 'H = 1/3: pole at the origin', 13, 'start')
+    b.text(560, 146, 'H = 1: pole +4, unstable', 13, 'start', TRUE)
+    b.save('ct-w29-09-positive.svg')
+
+
+def fig_wave29_10_nested():
+    b = Blocks(800, 300, 'Nested loops: forward 4, 2 over (s+3), 1 over (s+1), with feedback 0.5 around the first two blocks '
+                         'and 0.25 around all three. Closing inside out gives 8 over (s squared plus 8 s plus 9)')
+    y = 80
+    b.text(34, y + 5, 'R')
+    b.wire([(46, y), (107, y)])
+    b.sum(120, y, signs={'w': '+', 's': '−'})
+    b.wire([(133, y), (176, y)])
+    b.box(228, y, 96, 40, '4')
+    b.wire([(276, y), (298, y)])
+    b.sum(311, y, r=11, signs={'s': '−'})
+    b.wire([(322, y), (362, y)])
+    b.box(414, y, 104, 40, '2/(s+3)')
+    b.wire([(466, y), (510, y)])
+    b.box(562, y, 104, 40, '1/(s+1)')
+    b.wire([(614, y), (680, y)])
+    b.text(688, y + 5, 'C', anchor='start')
+    b.dot(492, y)
+    b.wire([(492, y), (492, 158), (311, 158), (311, y + 11)], label='0.5', dy=16)
+    b.dot(650, y)
+    b.wire([(650, y), (650, 214), (120, 214), (120, y + 13)], label='0.25', at=2, dy=16)
+    b.text(400, 272, 'inside out: 8/(s+7), then 8/(s²+8s+9), DC 8/9 = 0.89', 14, 'middle', ACCENT)
+    b.save('ct-w29-10-nested.svg')
+
+
+def fig_wave29_10_overlap():
+    b = Blocks(800, 310, 'Overlapping loops with numbers: forward 2, 4 over (s+2), 3 over (s+5); feedback 0.5 from after the '
+                         'second block to the input, and 0.25 from the output to a summing point after the first block. '
+                         'The loops share the middle block. Reduced: 24 over (s squared plus 11 s plus 33)')
+    y = 80
+    b.text(34, y + 5, 'R')
+    b.wire([(46, y), (107, y)])
+    b.sum(120, y, signs={'w': '+', 's': '−'})
+    b.wire([(133, y), (176, y)])
+    b.box(228, y, 96, 40, '2')
+    b.wire([(276, y), (298, y)])
+    b.sum(311, y, r=11, signs={'s': '−'})
+    b.wire([(322, y), (362, y)])
+    b.box(414, y, 104, 40, '4/(s+2)')
+    b.wire([(466, y), (510, y)])
+    b.box(562, y, 104, 40, '3/(s+5)')
+    b.wire([(614, y), (680, y)])
+    b.text(688, y + 5, 'C', anchor='start')
+    b.dot(492, y)
+    b.wire([(492, y), (492, 158), (120, 158), (120, y + 13)], label='H1 = 0.5 (moves past block 3: H1/G3)', at=1, dx=-190, dy=16)
+    b.dot(650, y)
+    b.wire([(650, y), (650, 214), (311, 214), (311, y + 11)], label='H2 = 0.25', at=2, dy=16)
+    b.text(400, 280, 'C/R = 24/(s²+11s+33), DC 24/33 = 0.73', 14, 'middle', ACCENT)
+    b.save('ct-w29-10-overlap.svg')
+
+
+def fig_wave29_10_moving():
+    b = Blocks(760, 320, 'Moving a summing point backward past a block G: before, C equals G times R plus X. '
+                         'After, X passes through 1 over G first, so C equals G times (R plus X over G). '
+                         'At DC with G equals 5, R equals 1 and X equals 2, both give C equals 7')
+    y1, y2 = 84, 224
+    b.text(36, y1 + 5, 'R')
+    b.wire([(48, y1), (107, y1)])
+    b.sum(120, y1, signs={'w': '+', 'n': '+'})
+    b.wire([(133, y1), (196, y1)])
+    b.box(280, y1, 150, 40, 'G = 5/(s+1)')
+    b.wire([(355, y1), (470, y1)])
+    b.text(478, y1 + 5, 'C = G.R + X', anchor='start')
+    b.wire([(120, 30), (120, y1 - 13)], label='X', dx=-12)
+    b.text(36, y2 + 5, 'R')
+    b.wire([(48, y2), (107, y2)])
+    b.sum(120, y2, signs={'w': '+', 'n': '+'})
+    b.wire([(133, y2), (196, y2)])
+    b.box(280, y2, 150, 40, 'G = 5/(s+1)')
+    b.wire([(355, y2), (470, y2)])
+    b.text(478, y2 + 5, 'C = G.(R + X/G)', anchor='start')
+    b.box(120, 140, 84, 34, '1/G', fill='#d1fae5')
+    b.wire([(120, 157), (120, y2 - 13)], label='X', dx=-12)
+    b.text(400, 172, 'move the sum back: divide X by G', 13, 'middle', ACCENT)
+    b.text(400, 302, 'DC check: G = 5, R = 1, X = 2: both give C = 7', 13, 'middle')
+    b.save('ct-w29-10-moving.svg')
+
+
+def fig_wave29_11_general():
+    b = Blocks(800, 280, 'A loop with reference and disturbance numbered: R minus C through G1 equals 4 over (s+2), '
+                         'plus disturbance D, through G2 equals 3 over (s+3), to output C. '
+                         'C over R has DC gain 2/3 and C over D has DC gain 1/3, sharing the denominator s squared plus 5 s plus 18')
+    y = 96
+    b.text(34, y + 5, 'R')
+    b.wire([(46, y), (107, y)])
+    b.sum(120, y, signs={'w': '+', 's': '−'})
+    b.wire([(133, y), (176, y)])
+    b.box(228, y, 104, 40, 'G1 = 4/(s+2)')
+    b.wire([(280, y), (332, y)])
+    b.sum(345, y, signs={'w': '+', 'n': '+'})
+    b.wire([(358, y), (402, y)])
+    b.box(454, y, 104, 40, 'G2 = 3/(s+3)')
+    b.wire([(506, y), (600, y)])
+    b.text(608, y + 5, 'C', anchor='start')
+    b.wire([(345, 40), (345, y - 13)], label='D', dx=-12)
+    b.dot(560, y)
+    b.wire([(560, y), (560, 200), (120, 200), (120, y + 13)])
+    b.text(400, 248, 'one loop, one denominator: s²+5s+18. DC: C/R = 2/3, C/D = 1/3', 13, 'middle', ACCENT)
+    b.save('ct-w29-11-general.svg')
+
+
 # ---------- main ----------
 
 if __name__ == '__main__':

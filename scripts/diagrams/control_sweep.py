@@ -4835,6 +4835,759 @@ def cbf_filter():
     s.save('sweep-cbf-filter.svg', OUT)
 
 
+# ================= Wave 29 (SSG 531): lessons 01-11 =================
+
+def _w29_bars(s, x0, ybase, slot_w, hmax, vmax, items):
+    """Vertical bars: items are (caption, value, colour, value_label)."""
+    bw = min(74, slot_w - 26)
+    for i, (cap, val, col, lab) in enumerate(items):
+        cx = x0 + i * slot_w + slot_w / 2
+        h = hmax * val / vmax
+        s.rect(cx - bw / 2, ybase - h, bw, h, col, stroke=col, width=1.5, opacity=0.82)
+        label(s, cx, ybase - h - 7, lab, col, 12)
+        label(s, cx, ybase + 18, cap, INK, 11, weight='normal')
+
+
+def wave29_01_boat():
+    m, b, kp, ref, uff, hill = 1200.0, 80.0, 320.0, 15.0, 1200.0, 400.0
+    v_open_flat, v_open_hill = uff / b, (uff - hill) / b
+    v_cl_flat = kp * ref / (kp + b)
+    v_cl_hill = (kp * ref - hill) / (kp + b)
+    assert v_open_flat == 15 and v_open_hill == 10 and v_cl_flat == 12 and v_cl_hill == 11
+    tau_o, tau_c = m / b, m / (kp + b)
+    assert tau_o == 15 and tau_c == 3
+    def vo(t):
+        return v_open_flat if t < 20 else v_open_hill + (v_open_flat - v_open_hill) * math.exp(-(t - 20) / tau_o)
+    def vc(t):
+        return v_cl_flat if t < 20 else v_cl_hill + (v_cl_flat - v_cl_hill) * math.exp(-(t - 20) / tau_c)
+    assert close(vc(23), 11 + math.exp(-1), 0.001) and close(vo(20), 15, 1e-9)
+    s = Svg(640, 340, 'A boat with drag 80 newtons per metre per second, a fixed 1200 newton push, a feedback gain of '
+                      '320 newtons per metre per second of error, and a 400 newton opposing current starting at 20 seconds. '
+                      'Open loop falls from 15 to 10 metres per second. Closed loop, with a 15 metre per second reference, '
+                      'sits at 12 before the current and 11 after it.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 60), (0, 16))
+    pl.axes(xt=(0, 20, 40, 60), yt=(0, 5, 10, 15), yl='speed (m/s)')
+    label(s, pl.X(30), 288, 'time (s)', GREY, 11, 'middle', 'normal')
+    s.line(pl.X(0), pl.Y(15), pl.X(60), pl.Y(15), GREY, 1, '4 3')
+    pl.curve(vo, ORANGE, 0, 60)
+    pl.curve(vc, BLUE, 0, 60)
+    s.line(pl.X(20), pl.Y(0), pl.X(20), pl.Y(16), GREY, 1, '4 3')
+    label(s, pl.X(60), pl.Y(10) + 18, 'open loop: 15 to 10', ORANGE, 12, 'end')
+    label(s, pl.X(60), pl.Y(11) - 8, 'closed loop: 12 to 11', BLUE, 12, 'end')
+    label(s, pl.X(23), pl.Y(14), 'current starts', GREY, 11, 'start', 'normal')
+    label(s, pl.X(59), pl.Y(15) - 6, 'reference 15', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-01-boat.svg', OUT)
+
+
+def wave29_01_wrong_drag():
+    b_model, b_real, uff, kp, ref = 80.0, 120.0, 1200.0, 320.0, 15.0
+    open_model, open_real = uff / b_model, uff / b_real
+    cl_model = kp * ref / (kp + b_model)
+    cl_real = kp * ref / (kp + b_real)
+    assert open_model == 15 and open_real == 10 and cl_model == 12
+    assert close(cl_real, 10.909, 0.001)
+    assert close((open_model - open_real) / open_model, 1 / 3, 1e-9)
+    assert close((cl_model - cl_real) / cl_model, 0.0909, 0.001)
+    s = Svg(640, 340, 'The same boat when the real drag is 120 rather than the modelled 80 newtons per metre per second. '
+                      'Open loop falls from 15 to 10 metres per second, a third low. Closed loop falls only from 12 to '
+                      '10.91 metres per second, about 9 percent low.')
+    s.line(70, 258, 610, 258, INK, 1.5)
+    _w29_bars(s, 90, 258, 130, 200, 16, [
+        ('open, modelled', open_model, GREY, '15'),
+        ('open, real drag', open_real, ORANGE, '10'),
+        ('closed, modelled', cl_model, GREY, '12'),
+        ('closed, real drag', cl_real, BLUE, '10.91')])
+    label(s, 70, 30, 'speed (m/s): the model was wrong, drag 80 assumed, 120 real', INK, 13, 'start')
+    s.save('sweep-w29-01-wrong-drag.svg', OUT)
+
+
+def wave29_01_loop_ratio():
+    for L, want in [(9, 0.9), (19, 0.95), (99, 0.99), (18, 18 / 19), (1, 0.5), (2, 2 / 3)]:
+        assert close(L / (1 + L), want, 1e-12)
+    s = Svg(640, 340, 'Closed-loop ratio L over one plus L against loop gain L. At L = 9 the ratio is 0.90, at 19 it is '
+                      '0.95, at 99 it is 0.99. Doubling the plant so L goes from 9 to 18 moves the ratio only to 0.947, '
+                      'while at small L the same doubling moves it from 0.5 to 0.667.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 20), (0, 1.05))
+    pl.axes(xt=(0, 5, 10, 15, 20), yt=(0, 0.5, 1.0), xl='loop gain L', yl='y/r = L/(1+L)')
+    pl.curve(lambda L: L / (1 + L), BLUE, 0, 20)
+    for L in (9, 19):
+        x = min(L, 20)
+        pl.dot(x, x / (1 + x), BLUE)
+    pl.dot(9, 0.9, ORANGE)
+    label(s, pl.X(9.4), pl.Y(0.9) - 4, 'L = 9: 0.90', ORANGE, 12, 'start')
+    label(s, pl.X(11), pl.Y(0.95) + 18, 'L = 19: 0.95', BLUE, 11, 'start', 'normal')
+    label(s, pl.X(2), pl.Y(0.5) - 8, 'L = 1: 0.5, L = 2: 0.667', GREY, 11, 'start', 'normal')
+    s.save('sweep-w29-01-loop-ratio.svg', OUT)
+
+
+def wave29_02_feedforward():
+    kp, b, ref, hill = 400.0, 50.0, 20.0, 240.0
+    noff = (kp * ref - hill) / (kp + b)
+    perfect = kp * ref / (kp + b)
+    partial = (kp * ref + 180 - hill) / (kp + b)
+    assert perfect == 8000 / 450 and close(noff, 17.244, 0.001) and close(partial, 17.644, 0.001)
+    tau = 1000.0 / (kp + b)
+    def curve(t, uff):
+        fin = (uff + kp * ref - hill) / (kp + b)
+        return perfect if t < 20 else fin + (perfect - fin) * math.exp(-(t - 20) / tau)
+    s = Svg(640, 340, 'Cruise control on a 240 newton hill starting at 20 seconds, drag 50, feedback gain 400, reference '
+                      '20 metres per second. With no feedforward the car settles at 17.24 metres per second. A '
+                      'feedforward of 240 newtons cancels the hill and it stays at 17.78. A feedforward of only 180 '
+                      'newtons settles at 17.64.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 50), (16, 19))
+    pl.axes(xt=(0, 10, 20, 30, 40, 50), yt=(17, 18, 19), yl='speed (m/s)')
+    label(s, pl.X(25), 288, 'time (s)', GREY, 11, 'middle', 'normal')
+    s.line(pl.X(20), pl.Y(16), pl.X(20), pl.Y(19), GREY, 1, '4 3')
+    for uff, col, lab in [(0, ORANGE, 'no feedforward: 17.24'), (180, PURPLE, 'feedforward 180 N: 17.64'), (240, BLUE, 'feedforward 240 N: 17.78')]:
+        pl.curve(lambda t, u=uff: curve(t, u), col, 0, 50)
+        dy = {ORANGE: 16, PURPLE: 20, BLUE: -10}[col]
+        label(s, pl.X(50), pl.Y((uff + kp * ref - hill) / (kp + b)) + dy, lab, col, 12, 'end')
+    label(s, pl.X(21), pl.Y(18.7), 'hill and feedforward start', GREY, 11, 'start', 'normal')
+    s.save('sweep-w29-02-feedforward.svg', OUT)
+
+
+def wave29_02_requirements():
+    zeta, wn, step = 0.65, 1.5, 40.0
+    ts, ys = tf_step([step * wn * wn], [1, 2 * zeta * wn, wn * wn], 8, 3200)
+    tp, yp = peak(ts, ys)
+    assert close(yp, 42.72, 0.01) and close((yp - step) / step * 100, 6.81, 0.01)
+    assert close(ys[-1], 40, 0.02)
+    s = Svg(640, 340, 'A temperature step of 40 degrees with damping ratio 0.65 and natural frequency 1.5 per second. '
+                      'The output peaks at a rise of 42.72 degrees at about 2.76 seconds, 6.8 percent overshoot, then '
+                      'settles at the wanted 40 degrees rise.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 8), (0, 46))
+    pl.axes(xt=(0, 2, 4, 6, 8), yt=(0, 10, 20, 30, 40), xl='time (s)', yl='temperature rise (degrees)')
+    s.line(pl.X(0), pl.Y(40), pl.X(8), pl.Y(40), GREY, 1, '4 3')
+    poly(pl, ts, ys, BLUE)
+    pl.dot(tp, yp, RED)
+    label(s, pl.X(tp) + 8, pl.Y(yp), f'peak rise {yp:.2f} at {tp:.2f} s: 6.8% over', RED, 12, 'start')
+    label(s, pl.X(8), pl.Y(40) - 7, 'wanted 40', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-02-requirements.svg', OUT)
+
+
+def wave29_02_robustness():
+    kp, b_model, b_real, ref, uff = 450.0, 50.0, 65.0, 25.0, 1250.0
+    open_m, open_r = uff / b_model, uff / b_real
+    cl_m, cl_r = kp * ref / (kp + b_model), kp * ref / (kp + b_real)
+    assert open_m == 25 and cl_m == 22.5
+    assert close(open_r, 19.231, 0.001) and close(cl_r, 21.845, 0.001)
+    s = Svg(640, 340, 'Robustness counted for a 25 metre per second reference. Open loop was set for drag 50 and gets '
+                      '25 metres per second on paper but 19.23 with real drag 65. Closed loop with gain 450 settles at '
+                      '22.5 on paper and 21.84 with the real drag, a fall of about 3 percent.')
+    s.line(70, 258, 610, 258, INK, 1.5)
+    _w29_bars(s, 90, 258, 130, 200, 26, [
+        ('open, modelled', open_m, GREY, '25'),
+        ('open, real', open_r, ORANGE, '19.23'),
+        ('closed, modelled', cl_m, GREY, '22.5'),
+        ('closed, real', cl_r, BLUE, '21.84')])
+    label(s, 70, 30, 'speed (m/s): drag modelled 50, real 65', INK, 13, 'start')
+    s.save('sweep-w29-02-robustness.svg', OUT)
+
+
+def wave29_03_tank():
+    a, b, q = 5.0, 10.0, 30.0
+    assert b / a == 2 and q / b == 3 and a / b == 0.5
+    h = lambda t: 3 * (1 - math.exp(-2 * t))
+    assert close(h(0.5), 1.896, 0.001) and close(h(2), 2.945, 0.001)
+    s = Svg(640, 340, 'A tank level h obeying 5 h-dot plus 10 h equals inflow q. A step inflow of 30 units gives the '
+                      'transfer function H over Q equals 0.1 over (0.5 s plus 1), a pole at minus 2 and a level rising '
+                      'to 3 units, 1.90 at half a second and 2.95 at 2 seconds.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 2.5), (0, 3.4))
+    pl.axes(xt=(0, 0.5, 1, 1.5, 2, 2.5), yt=(0, 1, 2, 3), xl='time (s)', yl='level h')
+    s.line(pl.X(0), pl.Y(3), pl.X(2.5), pl.Y(3), GREY, 1, '4 3')
+    pl.curve(h, BLUE, 0, 2.5)
+    pl.dot(0.5, h(0.5), BLUE)
+    label(s, pl.X(0.55), pl.Y(h(0.5)) - 18, '1.90 at 0.5 s', BLUE, 12, 'start')
+    label(s, pl.X(2.5), pl.Y(3) - 7, 'settles at 3', GREY, 11, 'end', 'normal')
+    label(s, pl.X(1.25), 36, 'H/Q = 0.1/(0.5s + 1), pole at -2', INK, 12)
+    s.save('sweep-w29-03-tank.svg', OUT)
+
+
+def wave29_03_suspension():
+    m, c, k, F = 2.0, 6.0, 50.0, 120.0
+    wn = math.sqrt(k / m)
+    zeta = c / (2 * math.sqrt(m * k))
+    assert wn == 5 and zeta == 0.3 and 1 / k * F == 2.4
+    re = -c / (2 * m)
+    im = math.sqrt(k / m - re * re)
+    assert close(im, 4.7697, 0.001) and re == -1.5
+    ts, ys = tf_step([F], [m, c, k], 6, 3000)
+    tp, yp = peak(ts, ys)
+    assert close(ys[-1], 2.4, 0.005) and close(yp, 3.29, 0.01)
+    s = Svg(640, 340, 'A mass of 2 kg on a spring of 50 newtons per metre with damping 6, pushed by a steady 120 newtons. '
+                      'The transfer function is 1 over (2 s squared plus 6 s plus 50), poles at minus 1.5 plus or minus '
+                      '4.77j, natural frequency 5 and damping ratio 0.3. The displacement peaks at 3.29 metres at about '
+                      '0.66 seconds and settles at 2.4 metres.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 6), (0, 3.6))
+    pl.axes(xt=(0, 2, 4, 6), yt=(0, 1, 2, 3), xl='time (s)', yl='displacement x (m)')
+    s.line(pl.X(0), pl.Y(2.4), pl.X(6), pl.Y(2.4), GREY, 1, '4 3')
+    poly(pl, ts, ys, BLUE)
+    pl.dot(tp, yp, RED)
+    label(s, pl.X(tp) + 8, pl.Y(yp), f'peak {yp:.2f} at {tp:.2f} s', RED, 12, 'start')
+    label(s, pl.X(6), pl.Y(2.4) + 16, 'settles at F/k = 2.4 m', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-03-suspension.svg', OUT)
+
+
+def wave29_04_rc_highpass():
+    R, C, vin = 2000.0, 100e-6, 5.0
+    tau = R * C
+    assert tau == 0.2
+    y = lambda t: vin * math.exp(-t / tau)
+    assert close(y(0.2), 1.839, 0.001) and close(y(1.0), 0.0337, 0.001)
+    s = Svg(640, 340, 'A series RC circuit with R = 2 kilohm and C = 100 microfarad, time constant 0.2 seconds, output taken '
+                      'across the resistor. A 5 volt step appears across the resistor at once, then decays as 5 exp(-5t): '
+                      '1.84 volts at 0.2 seconds and almost zero by 1 second. The capacitor blocks the steady signal, so '
+                      'the DC gain is zero.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 1.2), (0, 5.5))
+    pl.axes(xt=(0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2), yt=(0, 1, 2, 3, 4, 5), xl='time (s)', yl='output across R (V)')
+    pl.curve(y, BLUE, 0, 1.2)
+    pl.dot(0.2, y(0.2), BLUE)
+    label(s, pl.X(0.24), pl.Y(y(0.2)) + 4, '1.84 V at one time constant, 0.2 s', BLUE, 12, 'start')
+    label(s, pl.X(1.2), pl.Y(0) - 8, 'settles at 0 V: DC gain zero', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-04-rc-highpass.svg', OUT)
+
+
+def wave29_04_noninverting():
+    R1, R2, C = 10000.0, 10000.0, 100e-6
+    kp = 1 + R2 / R1
+    ki = 1 / (R1 * C)
+    assert kp == 2 and ki == 1
+    y = lambda t: kp + ki * t
+    assert y(4) == 6
+    s = Svg(640, 340, 'A non-inverting op-amp PI circuit with R1 = 10 kilohm, feedback of R2 = 10 kilohm in series with '
+                      'C = 100 microfarad. Its gain is 2 plus 1/s. For a 1 volt step the output jumps to 2 volts at once '
+                      'and then climbs by 1 volt every second, reaching 6 volts at 4 seconds, with no sign flip.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 6), (0, 9))
+    pl.axes(xt=(0, 1, 2, 3, 4, 5, 6), yt=(0, 2, 4, 6, 8), xl='time (s)', yl='output (V), 1 V step in')
+    pl.curve(y, BLUE, 0, 6)
+    pl.dot(4, 6, BLUE)
+    label(s, pl.X(4.2), pl.Y(6), '6 V at 4 s', BLUE, 12, 'start')
+    label(s, pl.X(0.15), pl.Y(2) - 8, 'jumps to Kp = 2 V at once', BLUE, 12, 'start')
+    label(s, pl.X(6), pl.Y(8) - 4, 'climbs at Ki = 1 V per second', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-04-noninverting.svg', OUT)
+
+
+def wave29_04_loaded():
+    R, C = 2.0, 1.0
+    # real: 1/(R^2 C^2 s^2 + 3RC s + 1) = 1/(4s^2+6s+1); poles:
+    disc = math.sqrt(36 - 16)
+    p1, p2 = (-6 + disc) / 8, (-6 - disc) / 8
+    assert close(p1, -0.191, 0.001) and close(p2, -1.309, 0.001)
+    ts1, ys1 = tf_step([1.0], [4, 6, 1], 20, 4000)
+    ts2, ys2 = tf_step([1.0], [4, 4, 1], 20, 4000)
+    h1, h2 = first_cross(ts1, ys1, 0.5), first_cross(ts2, ys2, 0.5)
+    assert close(h1, 4.45, 0.02) and close(h2, 3.36, 0.02)
+    s = Svg(640, 340, 'Two cascaded RC stages with R = 2 ohm and C = 1 farad each. The real circuit is 1 over (4 s squared '
+                      'plus 6 s plus 1), poles at minus 0.19 and minus 1.31, reaching half way at 4.45 seconds. The wrong '
+                      'product of two separate stages would reach half way at 3.36 seconds.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 12), (0, 1.1))
+    pl.axes(xt=(0, 3, 6, 9, 12), yt=(0, 0.5, 1.0), xl='time (s)', yl='output, unit step in')
+    poly(pl, ts2, ys2, GREY, 2.2)
+    poly(pl, ts1, ys1, BLUE, 2.6)
+    s.line(pl.X(0), pl.Y(0.5), pl.X(12), pl.Y(0.5), GREY, 1, '4 3')
+    label(s, pl.X(12), pl.Y(1) - 6, 'product of singles: half at 3.36 s', GREY, 11, 'end', 'normal')
+    label(s, pl.X(10), pl.Y(ys1[2000]) - 8, 'real loaded circuit: half at 4.45 s', BLUE, 12, 'end')
+    s.save('sweep-w29-04-loaded.svg', OUT)
+
+
+def wave29_04_mesh():
+    R1, R2, L, C = 2.0, 1.0, 1.0, 0.5
+    # Delta*s = (R1+Ls)(s^2 + R2 s + 1/C) - (Ls)*s^2 ... with numbers: (s+2)(s^2+s+2) - s^3
+    polyv = polymul([1, R1], [1, R2, 1 / C])
+    polyv[0] -= L ** 3
+    assert polyv == [0.0, 3.0, 4.0, 4.0]
+    roots2 = roots([3, 4, 4])
+    assert all(abs(r.real + 2 / 3) < 1e-6 for r in roots2)
+    assert close(abs(roots2[0].imag), 0.9428, 0.001)
+    s = Svg(640, 340, 'Mesh analysis on a two-loop circuit with R1 = 2 ohm, a shared inductor L = 1 henry, R2 = 1 ohm and '
+                      'C = 0.5 farad. Mesh currents I1 and I2 both go clockwise. The determinant times s is 3 s squared '
+                      'plus 4 s plus 4, so I2 over V equals s squared over (3 s squared plus 4 s plus 4), poles at '
+                      'minus 0.67 plus or minus 0.94j.')
+    x0, xm, x1, yT, yB = 46, 196, 346, 76, 236
+    source(s, x0, yT, yB, '', RED)
+    label(s, x0 + 20, 158, 'V', RED, 14, 'start')
+    resistor(s, x0, yT, xm, yT, ORANGE)
+    label(s, 121, yT - 14, 'R1 = 2', ORANGE, 12)
+    inductor(s, xm, yT, xm, yB, BLUE)
+    label(s, xm - 14, 160, 'L = 1', BLUE, 12, 'end')
+    resistor(s, xm, yT, x1, yT, ORANGE)
+    label(s, 271, yT - 14, 'R2 = 1', ORANGE, 12)
+    capacitor(s, x1, yT, x1, yB, GREEN)
+    label(s, x1 + 14, 160, 'C = 0.5', GREEN, 12, 'start')
+    wire(s, x0, yB, x1, yB)
+    label(s, 121, 170, 'I1', INK, 14)
+    label(s, 271, 170, 'I2', INK, 14)
+    arrow(s, 96, 120, 130, 120, GREY, 2)
+    arrow(s, 246, 120, 280, 120, GREY, 2)
+    label(s, 490, 96, 'Delta x s = 3s² + 4s + 4', INK, 13)
+    label(s, 490, 126, 'I2/V = s² / (3s² + 4s + 4)', BLUE, 13)
+    label(s, 490, 156, 'poles -0.67 ± 0.94j', PURPLE, 12)
+    label(s, 490, 196, 'two zeros at s = 0:', GREY, 12, weight='normal')
+    label(s, 490, 218, 'capacitor blocks steady I2', GREY, 12, weight='normal')
+    s.save('sweep-w29-04-mesh.svg', OUT)
+
+
+def wave29_05_single():
+    m, c, k, F = 3.0, 12.0, 60.0, 120.0
+    assert F / k == 2
+    wn = math.sqrt(k / m)
+    zeta = c / (2 * math.sqrt(m * k))
+    assert close(wn, 4.4721, 0.001) and close(zeta, 0.4472, 0.001)
+    ts, ys = tf_step([F], [m, c, k], 5, 3000)
+    tp, yp = peak(ts, ys)
+    assert close(ys[-1], 2, 0.005) and close(yp, 2.42, 0.02)
+    s = Svg(640, 340, 'A mass of 3 kg on a spring of 60 newtons per metre with damping 12, pushed by a steady 120 newtons. '
+                      'The transfer function is 1 over (3 s squared plus 12 s plus 60), poles at minus 2 plus or minus 4j. '
+                      'The displacement peaks at 2.42 metres at about 0.79 seconds and settles at F over k, 2 metres.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 5), (0, 2.8))
+    pl.axes(xt=(0, 1, 2, 3, 4, 5), yt=(0, 1, 2), xl='time (s)', yl='displacement x (m)')
+    s.line(pl.X(0), pl.Y(2), pl.X(5), pl.Y(2), GREY, 1, '4 3')
+    poly(pl, ts, ys, BLUE)
+    pl.dot(tp, yp, RED)
+    label(s, pl.X(tp) + 8, pl.Y(yp), f'peak {yp:.2f} at {tp:.2f} s', RED, 12, 'start')
+    label(s, pl.X(5), pl.Y(2) + 16, 'settles at F/k = 2 m', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-05-single.svg', OUT)
+
+
+def wave29_05_springs():
+    k1, k2, k3 = 200.0, 500.0, 350.0
+    par = k1 + k2
+    ser = par * k3 / (par + k3)
+    assert par == 700 and close(ser, 233.333, 0.001)
+    s = Svg(640, 340, 'Springs combined. Top: 200 and 500 newtons per metre in parallel on one mass act as one spring of '
+                      '700 newtons per metre. Bottom: that 700 combination in series with a 350 spring acts as one spring '
+                      'of 233 newtons per metre, softer than either part.')
+    wall(s, 70, 60, 170, -1)
+    spring(s, 70, 95, 185, 95, GREEN)
+    spring(s, 70, 145, 185, 145, GREEN)
+    mass(s, 185, 85, 110, 70, 'm', BLUE)
+    label(s, 120, 82, 'k1 = 200', GREEN, 12)
+    label(s, 120, 163, 'k2 = 500', GREEN, 12)
+    label(s, 340, 110, 'parallel: 200 + 500 = 700 N/m', INK, 13, 'start')
+    label(s, 340, 136, 'both ends move by the same x', GREY, 12, 'start', 'normal')
+    wall(s, 70, 210, 300, -1)
+    spring(s, 70, 255, 190, 255, GREEN)
+    spring(s, 190, 255, 310, 255, PURPLE)
+    mass(s, 310, 225, 110, 60, 'm', BLUE)
+    label(s, 130, 242, '700', GREEN, 12)
+    label(s, 250, 242, 'k3 = 350', PURPLE, 12)
+    label(s, 450, 250, 'series: 233 N/m', INK, 13, 'start')
+    label(s, 450, 276, 'softer than either part', GREY, 12, 'start', 'normal')
+    s.save('sweep-w29-05-springs.svg', OUT)
+
+
+def wave29_05_two_mass_values():
+    m1, m2, k1, k2, k3, b = 1.0, 2.0, 10.0, 20.0, 30.0, 4.0
+    D1 = [m1, b, k1 + k2]
+    D2 = [m2, b, k2 + k3]
+    coup = polymul([b, k2], [b, k2])
+    prod = polymul(D1, D2)
+    den = [prod[0], prod[1], prod[2] - coup[0], prod[3] - coup[1], prod[4] - coup[2]]
+    assert den == [2.0, 12.0, 110.0, 160.0, 1100.0]
+    assert D2[2] / den[4] * 100 == 50 / 11
+    s = Svg(680, 340, 'A two-mass system with m1 = 1, m2 = 2, wall springs k1 = 10 and k3 = 30, a middle spring k2 = 20 '
+                      'and damper b = 4. Force f pushes m1. The transfer function X1 over F has numerator 2 s squared '
+                      'plus 4 s plus 50 and denominator 2 s to the fourth plus 12 s cubed plus 110 s squared plus 160 s '
+                      'plus 1100. Under a steady 100 newtons the static deflections are x1 = 4.55 metres and x2 = 1.82 metres.')
+    wall(s, 60, 110, 230, -1)
+    spring(s, 60, 170, 150, 170, GREEN)
+    label(s, 105, 156, 'k1 = 10', GREEN, 12)
+    mass(s, 150, 140, 90, 60, 'm1 = 1', BLUE)
+    spring(s, 240, 160, 340, 160, GREEN)
+    damper(s, 240, 200, 340, 200, ORANGE)
+    label(s, 290, 146, 'k2 = 20', GREEN, 12)
+    label(s, 290, 222, 'b = 4', ORANGE, 12)
+    mass(s, 340, 140, 90, 60, 'm2 = 2', BLUE)
+    spring(s, 430, 170, 520, 170, GREEN)
+    label(s, 475, 156, 'k3 = 30', GREEN, 12)
+    wall(s, 520, 110, 230, 1)
+    arrow(s, 180, 84, 195, 132, RED, 2.5)
+    label(s, 150, 78, 'f', RED, 14, 'end')
+    label(s, 195, 286, 'x1 = 4.55 m', BLUE, 12)
+    label(s, 385, 286, 'x2 = 1.82 m', BLUE, 12)
+    label(s, 340, 318, 'static, under a steady 100 N', GREY, 11, 'middle', 'normal')
+    s.save('sweep-w29-05-two-mass-values.svg', OUT)
+
+
+def wave29_06_two_inertia():
+    J1, J2, B1, B2, K, T = 2.0, 4.0, 1.0, 2.0, 20.0, 10.0
+    D1 = [J1, B1, K]
+    D2 = [J2, B2, K]
+    prod = polymul(D1, D2)
+    den = [prod[0], prod[1], prod[2], prod[3], prod[4] - K * K]
+    assert den == [8.0, 8.0, 122.0, 60.0, 0.0]
+    ts, ys = tf_step([K * T], den, 10, 4000)
+    assert close(ys[-1], 26.61, 0.02)
+    s = Svg(640, 340, 'A two-inertia system with J1 = 2 and J2 = 4 joined by a shaft of stiffness 20, dampers 1 and 2 to '
+                      'ground, driven by a steady torque of 10 newton metres at J1. Theta2 over T is 20 over '
+                      '(8 s to the fourth plus 8 s cubed plus 122 s squared plus 60 s). The denominator has no constant '
+                      'term, a pole at the origin, so theta2 does not settle: it ramps, reaching about 26.6 radians at '
+                      '10 seconds and still rising.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 10), (0, 30))
+    pl.axes(xt=(0, 2, 4, 6, 8, 10), yt=(0, 10, 20, 30), xl='time (s)', yl='angle theta2 (rad)')
+    poly(pl, ts, ys, BLUE)
+    pl.dot(10, ys[-1], BLUE)
+    label(s, pl.X(10), pl.Y(ys[-1]) - 8, f'{ys[-1]:.1f} rad at 10 s, still rising', BLUE, 12, 'end')
+    label(s, pl.X(5), 36, 'pole at the origin: no steady angle', RED, 12)
+    s.save('sweep-w29-06-two-inertia.svg', OUT)
+
+
+def wave29_06_reflect():
+    ratio = 15 / 60
+    jm, jl, bl = 1.0, 32.0, 8.0
+    jeq = jm + jl * ratio * ratio
+    beq = bl * ratio * ratio
+    assert ratio == 0.25 and jeq == 3 and beq == 0.5 and jl * ratio * ratio == 2
+    s = Svg(640, 340, 'A load of J = 32 and B = 8 behind 15 to 60 gears, ratio one quarter, on a motor with Jm = 1. Reflected '
+                      'through the gears by the square of the ratio, the load looks like J = 2 and B = 0.5 at the motor, '
+                      'so the motor feels Jeq = 3 and Beq = 0.5.')
+    s.line(70, 258, 610, 258, INK, 1.5)
+    _w29_bars(s, 90, 258, 130, 190, 34, [
+        ('load J', jl, GREY, '32'),
+        ('reflected J', jl * ratio * ratio, BLUE, '2'),
+        ('motor Jm', jm, ORANGE, '1'),
+        ('total Jeq', jeq, PURPLE, '3')])
+    label(s, 70, 30, 'inertia (kg m²): the square of 1/4 is 1/16', INK, 13, 'start')
+    s.save('sweep-w29-06-reflect.svg', OUT)
+
+
+def wave29_06_torque_speed():
+    ea, wnL, tst, ra = 60.0, 40.0, 45.0, 2.0
+    kb = ea / wnL
+    kt = ra * tst / ea
+    assert kb == 1.5 and kt == 1.5
+    line = lambda w: tst - tst * w / wnL
+    assert line(20) == 22.5
+    s = Svg(640, 340, 'The torque-speed line at 60 volts: stall torque 45 newton metres at zero speed, no-load speed 40 '
+                      'radians per second at zero torque. The stall end gives Kt = 1.5 and the no-load end Kb = 1.5. '
+                      'In between, at 20 radians per second, the motor holds 22.5 newton metres.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 45), (0, 50))
+    pl.axes(xt=(0, 10, 20, 30, 40), yt=(0, 15, 30, 45), xl='speed omega (rad/s)', yl='torque (N m)')
+    pl.curve(line, BLUE, 0, 40)
+    pl.dot(0, tst, RED)
+    pl.dot(wnL, 0, GREEN)
+    label(s, pl.X(1), pl.Y(tst) - 8, 'stall: 45 N m gives Kt = 1.5', RED, 12, 'start')
+    label(s, pl.X(wnL) - 4, pl.Y(0) - 10, 'no load: 40 rad/s gives Kb = 1.5', GREEN, 12, 'end')
+    label(s, pl.X(20), pl.Y(line(20)) + 18, 'at 20 rad/s: 22.5 N m', BLUE, 12, 'middle')
+    s.save('sweep-w29-06-torque-speed.svg', OUT)
+
+
+def wave29_06_motor_speeds():
+    ktb, ra, jeq, beq, ea, gear = 1.5, 2.0, 3.0, 0.5, 60.0, 0.25
+    a = (beq + ktb * ktb / ra) / jeq
+    gain = ktb / (ra * jeq)
+    assert close(a, 0.541667, 0.000001) and gain == 0.25
+    ts, ys = tf_step([ea * gain], [1, a], 20, 3000)
+    assert close(ys[-1], 27.69, 0.02)
+    s = Svg(640, 340, 'The geared motor of the worked examples at 60 volts: motor inertia 3, damping 0.5, Kt = Kb = 1.5, '
+                      'Ra = 2, gears 15 to 60. The motor angle transfer function is 0.25 over (s (s + 0.542)). The motor '
+                      'speed settles at 27.7 radians per second and the load speed, a quarter of it, at 6.9 radians per second.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 20), (0, 32))
+    pl.axes(xt=(0, 5, 10, 15, 20), yt=(0, 10, 20, 30), xl='time (s)', yl='speed (rad/s)')
+    poly(pl, ts, ys, BLUE)
+    poly(pl, ts, [gear * y for y in ys], ORANGE)
+    label(s, pl.X(20), pl.Y(ys[-1]) - 8, 'motor speed: 27.7 rad/s', BLUE, 12, 'end')
+    label(s, pl.X(20), pl.Y(gear * ys[-1]) + 16, 'load speed: 6.9 rad/s', ORANGE, 12, 'end')
+    s.save('sweep-w29-06-motor-speeds.svg', OUT)
+
+
+def wave29_07_linearise():
+    c, v0 = 0.8, 15.0
+    f0 = c * v0 * v0
+    slope = 2 * c * v0
+    assert f0 == 180 and slope == 24
+    assert close(f0 + slope * 5, 300, 1e-9) and c * 400 == 320
+    s = Svg(640, 340, 'Drag force 0.8 v squared against speed, tangent at 15 metres per second where drag is 180 newtons '
+                      'and the slope is 24 newtons per metre per second. The tangent predicts 300 newtons at 20 metres '
+                      'per second against a true 320, close in the neighbourhood and worse further away.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 30), (0, 750))
+    pl.axes(xt=(0, 10, 20, 30), yt=(0, 250, 500, 750), xl='speed v (m/s)', yl='drag force (N)')
+    pl.curve(lambda v: c * v * v, BLUE, 0, 30)
+    pl.curve(lambda v: f0 + slope * (v - v0), ORANGE, 0, 30)
+    pl.dot(v0, f0, RED)
+    label(s, pl.X(15), pl.Y(f0) - 10, '(15, 180): tangent slope 24', RED, 12, 'middle')
+    label(s, pl.X(1), pl.Y(680), 'tangent: 300 N at 20 m/s, curve: 320 N', ORANGE, 11, 'start', 'normal')
+    s.save('sweep-w29-07-linearise.svg', OUT)
+
+
+def wave29_07_identify():
+    K, tau, dead, step = 4.5, 10.0, 2.0, 2.0
+    final = K * step
+    assert final == 9
+    y = lambda t: 0.0 if t < dead else final * (1 - math.exp(-(t - dead) / tau))
+    assert close(y(12), final * (1 - math.exp(-1)), 0.001)
+    assert close(y(22), 7.781, 0.001)
+    s = Svg(640, 340, 'A step test on a heater: a 2 kilowatt step, output rising after a 2 second dead time towards 9 degrees, '
+                      'reaching 63 percent of the rise, 5.7 degrees, at 12 seconds. The model is 4.5 exp(-2s) over (10s + 1): '
+                      'gain 9 over 2, time constant 10 seconds once the dead time is subtracted.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 40), (0, 10))
+    pl.axes(xt=(0, 10, 20, 30, 40), yt=(0, 3, 6, 9), xl='time (s)', yl='temperature rise (degrees)')
+    s.line(pl.X(0), pl.Y(9), pl.X(40), pl.Y(9), GREY, 1, '4 3')
+    pl.curve(y, BLUE, 0, 40)
+    pl.dot(12, y(12), BLUE)
+    label(s, pl.X(12), pl.Y(y(12)) - 8, '63% at 12 s: tau = 12 - 2 = 10 s', BLUE, 12, 'middle')
+    label(s, pl.X(7), pl.Y(1.5), 'dead time 2 s', GREY, 11, 'middle', 'normal')
+    s.line(pl.X(2), pl.Y(0), pl.X(2), pl.Y(1.2), GREY, 1, '4 3')
+    s.save('sweep-w29-07-identify.svg', OUT)
+
+
+def wave29_07_standard_form():
+    # G = 20/(2s^2+6s+25): monic s^2+3s+12.5, wn=sqrt(12.5), 2*zeta*wn=3
+    wn = math.sqrt(12.5)
+    zeta = 3 / (2 * wn)
+    assert close(wn, 3.5355, 0.001) and close(zeta, 0.4243, 0.001)
+    ts, ys = tf_step([20.0], [2, 6, 25], 8, 3200)
+    tp, yp = peak(ts, ys)
+    assert close(ys[-1], 0.8, 0.002) and close(yp, 0.984, 0.005)
+    s = Svg(640, 340, 'Step response of 20 over (2 s squared plus 6 s plus 25). In standard form the DC gain is 0.8, '
+                      'natural frequency 3.54 and damping ratio 0.42, with poles at minus 1.5 plus or minus 3.19j. '
+                      'The step overshoots to about 0.98 before settling at 0.8.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 8), (0, 1.1))
+    pl.axes(xt=(0, 2, 4, 6, 8), yt=(0, 0.4, 0.8), xl='time (s)', yl='output, unit step in')
+    s.line(pl.X(0), pl.Y(0.8), pl.X(8), pl.Y(0.8), GREY, 1, '4 3')
+    poly(pl, ts, ys, BLUE)
+    pl.dot(tp, yp, RED)
+    label(s, pl.X(tp) + 8, pl.Y(yp), f'peak {yp:.2f}', RED, 12, 'start')
+    label(s, pl.X(8), pl.Y(0.8) + 16, 'settles at 0.8', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-07-standard-form.svg', OUT)
+
+
+def wave29_08_analogy():
+    # matched time constants: R*C = Rth*Cth = A*Rf = 100 s
+    assert 2 * 50 == 0.4 * 250 == 20 * 5 == 100
+    s = Svg(760, 310, 'One first-order lag in three domains, all with a 100 second time constant. Left, electrical: a source '
+                      'drives R = 2 ohm into C = 50 farad. Middle, thermal: power P heats a body of capacitance '
+                      'Cth = 250 joules per kelvin leaking to ambient through Rth = 0.4 kelvin per watt. Right, fluid: inflow '
+                      'qi fills a tank of area A = 20 square metres draining through a resistance Rf = 5. Temperature, level '
+                      'and voltage all obey the same equation in their own units.')
+    # electrical
+    x0, x1, yT, yB = 36, 200, 70, 200
+    source(s, x0, yT, yB, '', RED)
+    resistor(s, x0, yT, 118, yT, ORANGE)
+    wire(s, 118, yT, x1, yT)
+    capacitor(s, x1, yT, x1, yB, GREEN)
+    wire(s, x0, yB, x1, yB)
+    label(s, 77, yT - 14, 'R = 2', ORANGE, 12)
+    label(s, x1 + 12, 140, 'C = 50', GREEN, 12, 'start')
+    label(s, x1 - 12, 165, 'V', PURPLE, 13, 'end')
+    label(s, 118, 252, 'electrical', INK, 13)
+    label(s, 118, 274, 'tau = R.C = 100 s', GREY, 11, weight='normal')
+    # thermal
+    s.rect(310, 84, 130, 84, ORANGE, stroke=ORANGE, width=2, opacity=0.16)
+    label(s, 375, 118, 'body', INK, 13)
+    label(s, 375, 140, 'Cth = 250', ORANGE, 12)
+    arrow(s, 330, 40, 345, 80, RED, 2.5)
+    label(s, 318, 34, 'P in', RED, 12, 'end')
+    resistor(s, 375, 168, 375, 224, ORANGE)
+    ground(s, 375, 228, 90)
+    label(s, 392, 200, 'Rth = 0.4', ORANGE, 12, 'start')
+    label(s, 375, 252, 'thermal', INK, 13)
+    label(s, 375, 274, 'tau = Rth.Cth = 100 s', GREY, 11, weight='normal')
+    arrow(s, 452, 100, 486, 100, PURPLE, 2)
+    label(s, 458, 90, 'T', PURPLE, 13, 'start')
+    # fluid
+    tx0, tx1, tyT, tyB = 560, 700, 70, 220
+    s.line(tx0, tyT, tx0, tyB, INK, 2.5)
+    s.line(tx1, tyT, tx1, tyB, INK, 2.5)
+    s.line(tx0, tyB, tx1, tyB, INK, 2.5)
+    s.rect(tx0 + 2, 130, tx1 - tx0 - 4, tyB - 130, BLUE, opacity=0.30)
+    s.line(tx0 + 2, 130, tx1 - 2, 130, BLUE, 2)
+    arrow(s, 600, 36, 600, 124, GREEN, 2.5)
+    label(s, 594, 30, 'qi in', GREEN, 12, 'end')
+    arrow(s, 660, 220, 660, 252, ORANGE, 2.5)
+    label(s, 668, 244, 'Rf out', ORANGE, 12, 'start')
+    label(s, 630, 170, 'A = 20', BLUE, 12)
+    label(s, 706, 122, 'h', PURPLE, 13, 'start')
+    label(s, 630, 252, 'fluid', INK, 13)
+    label(s, 630, 274, 'tau = A.Rf = 100 s', GREY, 11, weight='normal')
+    s.save('sweep-w29-08-analogy.svg', OUT)
+
+
+def wave29_08_thermal_step():
+    Rth, Cth, P, Tamb = 0.4, 250.0, 200.0, 25.0
+    tau = Rth * Cth
+    assert tau == 100 and P * Rth == 80
+    rise = lambda t: P * Rth * (1 - math.exp(-t / tau))
+    assert close(rise(100), 50.57, 0.01) and close(rise(300), 76.02, 0.01)
+    s = Svg(700, 340, 'A heated block: 200 watts in, thermal capacitance 250 joules per kelvin, leaking to 25 degree '
+                      'ambient through 0.4 kelvin per watt. The temperature rise follows 80 times (1 minus exp(-t/100)): '
+                      '50.6 degrees at 100 seconds, 76.0 degrees at 300 seconds, heading for 80 degrees, 105 degrees '
+                      'absolute.')
+    s.rect(60, 96, 150, 96, ORANGE, stroke=ORANGE, width=2, opacity=0.16)
+    label(s, 135, 132, 'block', INK, 13)
+    label(s, 135, 156, 'Cth = 250 J/K', ORANGE, 12)
+    arrow(s, 96, 44, 112, 92, RED, 2.5)
+    label(s, 90, 38, 'P = 200 W', RED, 12, 'end')
+    resistor(s, 135, 192, 135, 238, ORANGE)
+    ground(s, 135, 242, 90)
+    label(s, 150, 220, 'Rth = 0.4 K/W', ORANGE, 12, 'start')
+    label(s, 135, 278, 'ambient 25 C', GREY, 11, weight='normal')
+    pl = Plot(s, 300, 248, 360, 210, (0, 320), (0, 90))
+    pl.axes(xt=(0, 100, 200, 300), yt=(0, 20, 40, 60, 80), xl='time (s)', yl='temperature rise (K)')
+    s.line(pl.X(0), pl.Y(80), pl.X(320), pl.Y(80), GREY, 1, '4 3')
+    pl.curve(rise, BLUE, 0, 320)
+    pl.dot(100, rise(100), BLUE)
+    label(s, pl.X(108), pl.Y(rise(100)), '50.6 K at 100 s', BLUE, 12, 'start')
+    label(s, pl.X(320), pl.Y(80) - 7, 'settles at 80 K', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-08-thermal-step.svg', OUT)
+
+
+def wave29_08_thermal_circuit():
+    Rth, Cth = 0.4, 250.0
+    assert Rth * Cth == 100
+    s = Svg(640, 300, 'The thermal balance as a circuit: power P flows into a node of thermal capacitance Cth = 250, '
+                      'the node temperature T rises above ambient, and heat leaks to ambient through Rth = 0.4. '
+                      'Stored heat is Cth times the temperature rise.')
+    s.rect(240, 86, 170, 100, ORANGE, stroke=ORANGE, width=2, opacity=0.16)
+    label(s, 325, 124, 'node T', INK, 14)
+    label(s, 325, 150, 'Cth = 250 J/K', ORANGE, 12)
+    arrow(s, 120, 60, 285, 82, RED, 2.5)
+    label(s, 110, 52, 'P in', RED, 13, 'end')
+    resistor(s, 325, 186, 325, 238, ORANGE)
+    ground(s, 325, 242, 100)
+    label(s, 340, 216, 'Rth = 0.4 K/W', ORANGE, 12, 'start')
+    label(s, 325, 268, 'ambient', GREY, 12, weight='normal')
+    arrow(s, 420, 110, 470, 110, PURPLE, 2)
+    label(s, 428, 100, 'T - Tamb', PURPLE, 12, 'start')
+    label(s, 140, 160, 'heat stored', GREY, 12, 'middle', 'normal')
+    label(s, 140, 182, 'changes at Cth dT/dt', GREY, 12, 'middle', 'normal')
+    s.save('sweep-w29-08-thermal-circuit.svg', OUT)
+
+
+def wave29_08_thermal_parallel():
+    R1, R2, Cth = 0.5, 1.5, 250.0
+    Req = R1 * R2 / (R1 + R2)
+    assert Req == 0.375 and Req * Cth == 93.75 and 200 * Req == 75
+    s = Svg(640, 330, 'One heated node losing heat to ambient through two parallel paths, R1 = 0.5 and R2 = 1.5 kelvin per '
+                      'watt. Parallel resistances combine as Req = R1 R2 over (R1 plus R2) = 0.375 kelvin per watt. With '
+                      'Cth = 250 the time constant is 93.8 seconds, and a 200 watt heater settles 75 degrees above ambient.')
+    s.rect(70, 116, 150, 96, ORANGE, stroke=ORANGE, width=2, opacity=0.16)
+    label(s, 145, 150, 'node T', INK, 13)
+    label(s, 145, 174, 'Cth = 250', ORANGE, 12)
+    arrow(s, 100, 60, 116, 112, RED, 2.5)
+    label(s, 94, 54, 'P in', RED, 12, 'end')
+    resistor(s, 220, 140, 330, 140, ORANGE)
+    resistor(s, 220, 196, 330, 196, PURPLE)
+    label(s, 275, 126, 'R1 = 0.5', ORANGE, 12)
+    label(s, 275, 218, 'R2 = 1.5', PURPLE, 12)
+    s.line(330, 120, 330, 216, INK, 2)
+    ground(s, 330, 240, 80)
+    s.line(330, 216, 330, 238, INK, 2)
+    label(s, 330, 262, 'ambient', GREY, 12, weight='normal')
+    label(s, 480, 120, 'Req = 0.5 x 1.5 / 2.0', BLUE, 13)
+    label(s, 480, 148, '= 0.375 K/W', BLUE, 13)
+    label(s, 480, 182, 'tau = 93.8 s', INK, 12)
+    label(s, 480, 206, '200 W: rise 75 K', INK, 12)
+    s.save('sweep-w29-08-thermal-parallel.svg', OUT)
+
+
+def wave29_08_tank():
+    A, Rf, qi = 4.0, 5.0, 0.6
+    tau = A * Rf
+    hss = qi * Rf
+    assert tau == 20 and hss == 3
+    h = lambda t: hss * (1 - math.exp(-t / tau))
+    assert close(h(20), 1.896, 0.001) and close(h(60), 2.851, 0.001)
+    s = Svg(700, 340, 'A cylindrical tank of area 4 square metres with inflow 0.6 cubic metres per second and a linear '
+                      'outlet resistance of 5 seconds per square metre. The level follows H over Qi equals 5 over '
+                      '(20 s plus 1): 1.90 metres at 20 seconds, 2.85 metres at 60 seconds, settling at 3 metres.')
+    tx0, tx1, tyT, tyB = 60, 210, 90, 250
+    s.line(tx0, tyT, tx0, tyB, INK, 2.5)
+    s.line(tx1, tyT, tx1, tyB, INK, 2.5)
+    s.line(tx0, tyB, tx1, tyB, INK, 2.5)
+    s.rect(tx0 + 2, 150, tx1 - tx0 - 4, tyB - 150, BLUE, opacity=0.30)
+    s.line(tx0 + 2, 150, tx1 - 2, 150, BLUE, 2)
+    arrow(s, 105, 44, 105, 144, GREEN, 2.5)
+    label(s, 99, 38, 'qi = 0.6 in', GREEN, 12, 'end')
+    arrow(s, 170, 250, 170, 282, ORANGE, 2.5)
+    label(s, 178, 274, 'out h/Rf', ORANGE, 12, 'start')
+    label(s, 135, 200, 'A = 4 m²', BLUE, 12)
+    label(s, 218, 142, 'h', PURPLE, 13, 'start')
+    pl = Plot(s, 300, 248, 360, 210, (0, 80), (0, 3.4))
+    pl.axes(xt=(0, 20, 40, 60, 80), yt=(0, 1, 2, 3), xl='time (s)', yl='level h (m)')
+    s.line(pl.X(0), pl.Y(3), pl.X(80), pl.Y(3), GREY, 1, '4 3')
+    pl.curve(h, BLUE, 0, 80)
+    pl.dot(20, h(20), BLUE)
+    label(s, pl.X(24), pl.Y(h(20)), '1.90 m at 20 s', BLUE, 12, 'start')
+    label(s, pl.X(80), pl.Y(3) - 7, 'settles at 3 m', GREY, 11, 'end', 'normal')
+    s.save('sweep-w29-08-tank.svg', OUT)
+
+
+def wave29_08_orifice():
+    A, k, h0 = 2.0, 0.4, 4.0
+    q0 = k * math.sqrt(h0)
+    rf = 2 * math.sqrt(h0) / k
+    assert q0 == 0.8 and rf == 10 and A * rf == 20
+    true_ss = ((q0 + 0.2) / k) ** 2
+    assert true_ss == 6.25
+    def f(t, x):
+        return [(q0 + 0.2 - k * math.sqrt(max(x[0], 0))) / A]
+    ts, xs = rk4(f, [h0], 0, 160, 3200)
+    ys = [x[0] for x in xs]
+    assert close(ys[-1], 6.25, 0.05)
+    lin = lambda t: h0 + 2 * (1 - math.exp(-t / (A * rf)))
+    s = Svg(700, 340, 'A tank of area 2 square metres draining through an orifice, outflow 0.4 times the square root of '
+                      'level, operating at 4 metres with outflow 0.8 cubic metres per second. Linearising gives a '
+                      'resistance of 10 and a time constant of 20 seconds, predicting a rise of 2 metres for a step inflow '
+                      'of 0.2. The true nonlinear tank settles at 6.25 metres, a rise of 2.25 metres.')
+    tx0, tx1, tyT, tyB = 60, 210, 90, 250
+    s.line(tx0, tyT, tx0, tyB, INK, 2.5)
+    s.line(tx1, tyT, tx1, tyB, INK, 2.5)
+    s.line(tx0, tyB, tx1, tyB, INK, 2.5)
+    s.rect(tx0 + 2, 150, tx1 - tx0 - 4, tyB - 150, BLUE, opacity=0.30)
+    s.line(tx0 + 2, 150, tx1 - 2, 150, BLUE, 2)
+    label(s, 135, 140, 'h0 = 4 m', BLUE, 12)
+    arrow(s, 110, 250, 110, 282, ORANGE, 2.5)
+    label(s, 118, 274, 'qo = 0.4 sqrt(h)', ORANGE, 12, 'start')
+    label(s, 135, 200, 'A = 2 m²', BLUE, 12)
+    pl = Plot(s, 300, 248, 360, 210, (0, 160), (3.5, 6.8))
+    pl.axes(xt=(0, 40, 80, 120, 160), yt=(4, 5, 6), xl='time (s)', yl='level h (m)')
+    poly(pl, ts, ys, BLUE)
+    pl.curve(lin, ORANGE, 0, 160)
+    label(s, pl.X(160), pl.Y(6.25) - 6, 'true: settles 6.25 m', BLUE, 12, 'end')
+    label(s, pl.X(160), pl.Y(6) + 16, 'linearised: settles 6.0 m', ORANGE, 12, 'end')
+    s.save('sweep-w29-08-orifice.svg', OUT)
+
+
+def wave29_11_motor():
+    K = 15.0
+    den = [1.0, 3 + 2 * K, 2 * K]
+    assert den == [1.0, 33.0, 30.0]
+    assert close(2 * K / (2 * K), 1, 1e-12) and close(6 / (2 * K), 0.2, 1e-12)
+    # step amplitudes R = 2, D = -1: combined step transfer (2K*2 - 2(s+3))/den = (-2s + 54)/den
+    ts, ys = tf_step([-2.0, 54.0], den, 8, 3200)
+    assert close(ys[-1], 1.8, 0.005)
+    s = Svg(640, 340, 'The motor disturbance loop with K = 15, a reference step of 2 and a disturbance step of minus 1 '
+                      'applied together. From the reference alone the output would settle at 2, from the opposing '
+                      'disturbance alone at minus 0.2. Superposition adds them: the output settles at 1.8.')
+    pl = Plot(s, 76, 248, 520, 210, (0, 8), (0, 2.2))
+    pl.axes(xt=(0, 2, 4, 6, 8), yt=(0, 0.5, 1, 1.5, 2), xl='time (s)', yl='output Y')
+    s.line(pl.X(0), pl.Y(1.8), pl.X(8), pl.Y(1.8), GREY, 1, '4 3')
+    poly(pl, ts, ys, BLUE)
+    pl.dot(8, ys[-1], BLUE)
+    label(s, pl.X(8), pl.Y(1.8) - 8, 'settles at 2 - 0.2 = 1.8', BLUE, 12, 'end')
+    label(s, pl.X(4), 36, 'R step 2 and D step -1 together', INK, 12)
+    s.save('sweep-w29-11-motor.svg', OUT)
+
+
+def wave29_11_mimo_bars():
+    T = [[0.8, 0.3], [-0.2, 1.5]]
+    R = [4.0, 2.0]
+    C = [T[0][0] * R[0] + T[0][1] * R[1], T[1][0] * R[0] + T[1][1] * R[1]]
+    assert close(C[0], 3.8, 1e-12) and close(C[1], 2.2, 1e-12)
+    s = Svg(640, 340, 'A two-input two-output system at DC with transfer matrix rows (0.8, 0.3) and (-0.2, 1.5), inputs '
+                      '4 and 2. Each output is the sum over both inputs: C1 = 3.8 and C2 = 2.2. Ignoring the coupling '
+                      'terms (grey) would give 3.2 and 3.0, both wrong.')
+    s.line(70, 258, 610, 258, INK, 1.5)
+    _w29_bars(s, 90, 258, 130, 200, 4.2, [
+        ('C1 full', C[0], BLUE, '3.8'),
+        ('C1 no coupling', T[0][0] * R[0], GREY, '3.2'),
+        ('C2 full', C[1], BLUE, '2.2'),
+        ('C2 no coupling', T[1][1] * R[1], GREY, '3.0')])
+    label(s, 70, 30, 'output at DC: grey bars ignore coupling and are wrong', INK, 13, 'start')
+    s.save('sweep-w29-11-mimo-bars.svg', OUT)
+
+
 if __name__ == '__main__':
     for fn in (car_model, analogy, laplace_map,
                rlc_step, mesh_current, opamp_pi, loading,
@@ -4863,6 +5616,15 @@ if __name__ == '__main__':
                jacobian_slopes, pendulum_two_eq, tunnel_load, limit_cycle, fragile_centre, divergence_area,
                bendixson_examples, ct_dt_equilibrium, vdot_along, energy_levels, radially_unbounded, lasalle_flats,
                better_V, region_attraction, dt_lyapunov, lyap_bowl, lyap_integral, lyap_hand_check, dt_lyap_scalar,
-               indirect_disc, gd_steps, relay_df, relay_cycle, pendulum_motor, feedback_lin, sliding_mode, cbf_filter):
+               indirect_disc, gd_steps, relay_df, relay_cycle, pendulum_motor, feedback_lin, sliding_mode, cbf_filter,
+               wave29_01_boat, wave29_01_wrong_drag, wave29_01_loop_ratio,
+               wave29_02_feedforward, wave29_02_requirements, wave29_02_robustness,
+               wave29_03_tank, wave29_03_suspension,
+               wave29_04_rc_highpass, wave29_04_noninverting, wave29_04_loaded, wave29_04_mesh,
+               wave29_05_single, wave29_05_springs, wave29_05_two_mass_values,
+               wave29_06_two_inertia, wave29_06_reflect, wave29_06_torque_speed, wave29_06_motor_speeds,
+               wave29_07_linearise, wave29_07_identify, wave29_07_standard_form,
+               wave29_08_analogy, wave29_08_thermal_circuit, wave29_08_thermal_step, wave29_08_thermal_parallel, wave29_08_tank, wave29_08_orifice,
+               wave29_11_motor, wave29_11_mimo_bars):
         fn()
     print('all numbers check out')

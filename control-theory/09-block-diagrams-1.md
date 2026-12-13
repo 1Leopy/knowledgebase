@@ -30,7 +30,7 @@ Unlike a pile of differential equations, a block diagram lets you combine parts 
 ## Seeing one block
 <!-- bite: a9588288-0fd5-42bd-8526-856921b544a1 -->
 
-![The input, a steady push of 1000 N from time 0, goes into the block holding the car, G(s) = 1/(1000 s + 50); the output is the speed, rising to 20 m/s, 12.64 m/s at 20 s. Output = block × input: V(s) = G(s) U(s)](images/sweep-one-block.svg)
+![The input, a steady push of 1000 N from time 0, goes into the block holding the car, G(s) = 1/(1000 s + 50); the output is the speed, rising to 20 m/s, 12.64 m/s at 20 s. Output = block × input: V(s) = G(s) U(s).](images/sweep-one-block.svg)
 
 The car from the modelling lessons as one block. The push $u$ goes in on the left, the speed $v$ comes out on the right, and the block holds everything the car does to turn one into the other. In $s$ that is just a multiplication, $V(s) = G(s)U(s)$. In time it is the curve on the right: 20 m/s in the end, 12.64 m/s after 20 s.
 
@@ -108,11 +108,62 @@ The DC gain is $500/550 = 0.909$, so the car settles at $0.909 \times 20 = 18.18
 ## Seeing the cruise loop
 <!-- bite: 3e58e9f0-733a-4b09-95ab-b2204287d1ff -->
 
-![The cruise control loop: reference 20 minus the measured speed, times a gain of 500, into the car 1/(1000 s + 50). Bottom left: the speed settles at 18.18 m/s, 63 percent of the way at 1.82 s. Bottom right: feedback moved the pole from -0.05 to -0.55](images/sweep-cruise-loop.svg)
+![The cruise control loop: reference 20 minus the measured speed, times a gain of 500, into the car 1/(1000 s + 50). Bottom left: the speed settles at 18.18 m/s, 63 percent of the way at 1.82 s. Bottom right: feedback moved the pole from -0.05 to -0.55.](images/sweep-cruise-loop.svg)
 
 Top: the loop the formula reduced. Bottom left: what $500/(1000s + 550)$ does with a 20 m/s reference. It settles at 18.18 m/s, short of the red line, and gets 63% of the way there in $1/0.55 = 1.82$ s. On its own the car took 20 s for the same 63%.
 
 Bottom right: why it got faster. Feedback moved the pole from $-0.05$ to $-0.55$, eleven times further from the imaginary axis.
+
+## Worked example 1: series multiplies, parallel adds — with a subtraction
+<!-- bite: 60bed4f4-bde3-4efe-9a6f-0628b11c2aed -->
+
+**Formula.** Series: multiply the blocks. Parallel: add them, keeping the summing point's signs.
+
+**Knowns:** series blocks $3$, $\dfrac{1}{s+2}$, $\dfrac{2}{s+5}$; and, on a separate input, parallel blocks $2$, $\dfrac{3}{s+1}$ and $-\dfrac{1}{s+4}$ (the minus is a summing-point sign, the usual slip).
+
+**Want:** each equivalent transfer function and its DC gain $= ?$
+
+## Worked example 1 continued: series multiplies, parallel adds — with a subtraction
+<!-- bite: 3e3d07d6-9165-4f43-b905-2c75707c49a2 -->
+
+
+**Put in the values.** Series: $\dfrac{3 \times 1 \times 2}{(s+2)(s+5)} = \mathbf{\dfrac{6}{s^2 + 7s + 10}}$, DC gain $6/10 = \mathbf{0.6}$. Parallel: $2 + \dfrac{3}{s+1} - \dfrac{1}{s+4} = \dfrac{2s^2 + 12s + 19}{s^2 + 5s + 4}$ over the common denominator $(s+1)(s+4)$, DC gain $2 + 3 - \tfrac14 = \mathbf{4.75}$. The two rules are the whole game at this level; lesson 10 is about rearranging diagrams until they can be applied.
+
+![Series blocks 3, 1 over (s plus 2), 2 over (s plus 5) multiply to 6 over ((s plus 2)(s plus 5)) with DC gain 0.6. Parallel blocks 2, 3 over (s plus 1) and minus 1 over (s plus 4) add to a transfer function with DC gain 4.75.](images/ct-w29-09-series-parallel.svg)
+
+## Worked example 2: a sensor that is not unity
+<!-- bite: 80f0b552-b43f-4d7c-80a4-a7310604e2bf -->
+
+**Formula.** $\dfrac{C}{R} = \dfrac{G}{1 + GH}$ — with the _actual_ $H$, however inconvenient.
+
+**Knowns:** forward path $G = \dfrac{40}{s+4}$ (controller and plant together), sensor $H = 0.5$ (it reads half the true output).
+
+**Want:** the closed-loop transfer function and DC gain, and the wrong answer a unity assumption gives $= ?$
+
+## Worked example 2 continued: a sensor that is not unity
+<!-- bite: 07e713a5-4cbf-4cdc-abd8-9600da502ea8 -->
+
+
+**Put in the values:** $C/R = \dfrac{40}{s + 4 + 40 \times 0.5} = \mathbf{\dfrac{40}{s + 24}}$, DC gain $40/24 = \mathbf{1.67}$. The output settles at $1.67\times$ the reference, because the controller drives the _measured_ value ($0.5C$) to the reference — the sensor's halving is compensated by the output doubling-ish. Forget $H$ (treat it as 1) and you predict $40/(s + 44)$, DC gain $0.91$: not a rounding error but a different loop. Non-unity feedback is lesson 19's whole topic; the habit to form now is writing $GH$, never just $G$, in the denominator.
+
+![A negative feedback loop with forward path 40 over (s plus 4) and sensor gain H equals 0.5. Closed loop is 40 over (s plus 24), DC gain 1.67. Forgetting H would give DC gain 0.91.](images/ct-w29-09-nonunity.svg)
+
+## Worked example 3: positive feedback eats the denominator
+<!-- bite: 8eb65942-50a9-4621-a522-ecca523c79ec -->
+
+**Formula.** Positive feedback (summing point adds $B$): $\dfrac{C}{R} = \dfrac{G}{1 - GH}$. Poles where $1 - GH = 0$.
+
+**Knowns:** $G = \dfrac{6}{s+2}$, feedback gain $H$ to be varied: 0.25, then $\tfrac13$, then 1.
+
+**Want:** the closed-loop pole in each case $= ?$
+
+## Worked example 3 continued: positive feedback eats the denominator
+<!-- bite: 905dffb7-f16d-44e8-ab95-bf471dc9c214 -->
+
+
+**Put in the values:** denominator $s + 2 - 6H$. At $H = 0.25$: $s + 0.5$, pole $\mathbf{-0.5}$ — stable, but dragged toward the axis and slowed (compare negative feedback, which pushes poles away). At $H = \tfrac13$: $s + 0$, pole at the **origin** — an integrator, holds whatever it is pushed to. At $H = 1$: $s - 4$, pole $\mathbf{+4}$ — unstable, growing without limit. One sign in a summing point moves the pole from $-0.5$ through $0$ to $+4$ as $H$ rises: that is why pitfall 1 below ("writing $1 - GH$ for negative feedback") is not a cosmetic slip.
+
+![A positive feedback loop with forward path 6 over (s plus 2) and feedback gain H. H equals 0.25 leaves a pole at minus 0.5, H equals one third puts a pole at the origin, H equals 1 puts a pole at plus 4 and the loop is unstable.](images/ct-w29-09-positive.svg)
 
 ## Common pitfalls
 <!-- bite: 2ad71ea7-9545-4988-bc8a-897c2d0845da -->
@@ -121,6 +172,8 @@ Bottom right: why it got faster. Feedback moved the pole from $-0.05$ to $-0.55$
 2. **Forgetting $H$.** With a sensor that isn't perfect, the loop gain is $GH$, not $G$.
 3. **Splitting a signal's value at a take-off point.** Every branch carries the full signal.
 4. **Multiplying blocks that load each other.** The series rule needs each block's output unaffected by what it drives.
+5. **Forgetting $H$ in the loop gain.** With a scaled sensor the denominator is $1 + GH$ with the real $H$ (worked example 2: $GH$ contributes 20, not 40). Unity feedback is a special case, not a default.
+6. **Using the negative-feedback sign for a positive loop.** Positive feedback puts $1 - GH$ in the denominator, and a pole that was safely at $-8$ can walk through the origin (worked example 3).
 
 ## Check your understanding
 <!-- bite: db0d9c7e-ceaf-4d1b-991a-6d3c66ef19d2 -->
@@ -182,6 +235,68 @@ Try each one before you open the answer.
 
    </details>
 
+## Limits: algebra assumes the blocks behave
+<!-- bite: e5a5123d-e2ce-47cc-960b-fd88d9c409cd -->
+
+- **Series means unloaded.** The multiplication rule needs each block's output unaffected by the next block (lesson 04's loading). Diagram algebra cannot see a 2 Ω stage dragging on a 1 Ω stage.
+- **Linear blocks only.** Saturation, dead zone and backlash break every rule here; the algebra describes the unsaturated neighbourhood of a loop.
+- **Canonical form is a destination, not the plant.** Reducing to $G/(1 + GH)$ is exact for linear diagrams (lesson 10), but internal signals — what saturates, what the sensor really sees — live in the unreduced diagram.
+
+## Check your understanding: worked problems
+<!-- bite: c861b6d1-f230-4903-b94e-397062d91963 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="62b361fe" answer="2.5" sigfigs="2" -->
+   Blocks $2$, $\dfrac{1}{s+1}$ and $\dfrac{5}{s+4}$ are in series. What is the DC gain of the combination?
+
+   <details><summary>Answer</summary>
+
+   Series blocks multiply: at $s = 0$, $2 \times 1 \times (5/4) = \mathbf{2.5}$.
+
+   </details>
+
+2. <!-- q: exact id="bf616494" answer="-1" -->
+   Blocks $1$, $\dfrac{2}{s+2}$ and $-\dfrac{3}{s+1}$ are in parallel, all added. What is the DC gain of the combination?
+
+   <details><summary>Answer</summary>
+
+   Parallel blocks add (with signs): $1 + 2/2 - 3/1 = 1 + 1 - 3 = \mathbf{-1}$.
+
+   </details>
+
+3. <!-- q: exact id="ba73784f" answer="-20" accept="−20" -->
+   A forward path $G = \dfrac{30}{s+5}$ sits in a negative-feedback loop with $H = 0.5$. Where is the closed-loop pole?
+
+   <details><summary>Answer</summary>
+
+   $C/R = 30/(s + 5 + 30 \times 0.5) = 30/(s + 20)$, so the pole is at $\mathbf{-20}$.
+
+   </details>
+
+4. <!-- q: exact id="10043f80" answer="-1" -->
+   A forward path $G = \dfrac{8}{s+3}$ sits in a **positive**-feedback loop with $H = 0.25$. Where is the closed-loop pole?
+
+   <details><summary>Answer</summary>
+
+   Denominator $s + 3 - 8 \times 0.25 = s + 1$, so the pole is at $\mathbf{-1}$ — moved toward the axis from the open-loop $-3$, as positive feedback does.
+
+   </details>
+
+5. <!-- q: mcq id="48b961a5" -->
+   A take-off point copies a signal of 10 V to a side branch. What value does the branch carry?
+
+   - [ ] 5 V, because the signal is shared between the main path and the branch
+   - [x] 10 V, unchanged: a take-off copies information, it does not divide it
+   - [ ] 10 V divided by whatever block follows
+   - [ ] 0 V until the main path finishes
+
+   <details><summary>Answer</summary>
+
+   10 V. Every branch of a take-off point carries the full signal (think of it like this, above, and lesson 04's loading caveat for when the copy is _not_ free).
+
+   </details>
+
 ## Before moving on
 <!-- bite: 6e4523aa-2f63-47ed-9305-801fbf74000b -->
 
@@ -190,6 +305,7 @@ You can name a loop's parts and combine blocks three ways. **Next:** [[control-t
 ## Related
 <!-- bite: 12b240ff-996d-4df3-94b6-91ba7349c4f8 -->
 
+- Previous: [[control-theory/08-modelling-6|08 — Modelling 6: Thermal and Fluid Systems]] — the tank and thermal lags that now become blocks like any other.
 - [[control-theory/01-what-control-theory-is-1|01 — What Control Theory Is 1: The Feedback Loop]]: the loop's parts in words.
 - [[control-theory/index|Control theory map]]
 

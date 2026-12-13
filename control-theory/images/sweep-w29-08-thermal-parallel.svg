@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>One heated node losing heat to ambient through two parallel paths, R1 = 0.5 and R2 = 1.5 kelvin per watt. Parallel resistances combine as Req = R1 R2 over (R1 plus R2) = 0.375 kelvin per watt. With Cth = 250 the time constant is 93.8 seconds, and a 200 watt heater settles 75 degrees above ambient.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="70.0" y="116.0" width="150.0" height="96.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2" fill-opacity="0.16"/>
+<text x="145.0" y="150.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">node T</text>
+<text x="145.0" y="174.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Cth = 250</text>
+<line x1="100.0" y1="60.0" x2="116.0" y2="112.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="116.0" y1="112.0" x2="117.4" y2="103.1" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="116.0" y1="112.0" x2="109.9" y2="105.4" stroke="#dc2626" stroke-width="2.5"/>
+<text x="94.0" y="54.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">P in</text>
+<g transform="translate(220.0 140.0) rotate(0.0)">
+<path d="M 0 0 L 35.0 0 L 38.3 -7 L 45.0 7 L 51.7 -7 L 58.3 7 L 65.0 -7 L 71.7 7 L 75.0 0 L 110.0 0" stroke="#f59e0b" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(220.0 196.0) rotate(0.0)">
+<path d="M 0 0 L 35.0 0 L 38.3 -7 L 45.0 7 L 51.7 -7 L 58.3 7 L 65.0 -7 L 71.7 7 L 75.0 0 L 110.0 0" stroke="#7c3aed" stroke-width="2" fill="none"/>
+</g>
+<text x="275.0" y="126.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R1 = 0.5</text>
+<text x="275.0" y="218.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R2 = 1.5</text>
+<line x1="330.0" y1="120.0" x2="330.0" y2="216.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="290.0" y1="240.0" x2="370.0" y2="240.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="294.0" y1="240.0" x2="286.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="304.0" y1="240.0" x2="296.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="314.0" y1="240.0" x2="306.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="324.0" y1="240.0" x2="316.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="334.0" y1="240.0" x2="326.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="344.0" y1="240.0" x2="336.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="354.0" y1="240.0" x2="346.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="364.0" y1="240.0" x2="356.0" y2="249.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="330.0" y1="216.0" x2="330.0" y2="238.0" stroke="#1f2933" stroke-width="2"/>
+<text x="330.0" y="262.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ambient</text>
+<text x="480.0" y="120.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Req = 0.5 x 1.5 / 2.0</text>
+<text x="480.0" y="148.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">= 0.375 K/W</text>
+<text x="480.0" y="182.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">tau = 93.8 s</text>
+<text x="480.0" y="206.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">200 W: rise 75 K</text>
+</svg>

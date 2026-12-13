@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
+<title>Nested loops: forward 4, 2 over (s+3), 1 over (s+1), with feedback 0.5 around the first two blocks and 0.25 around all three. Closing inside out gives 8 over (s squared plus 8 s plus 9)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="34.0" y="85.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R</text>
+<path d="M46.0,80.0 L107.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M107.0,80.0 L98.0,75.5 L98.0,84.5 Z" fill="#1f2933"/>
+<circle cx="120" cy="80" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="85.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="101.0" y="74.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="109.0" y="105.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">−</text>
+<path d="M133.0,80.0 L176.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M176.0,80.0 L167.0,75.5 L167.0,84.5 Z" fill="#1f2933"/>
+<rect x="180.0" y="60.0" width="96" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="228.0" y="84.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<path d="M276.0,80.0 L298.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M298.0,80.0 L289.0,75.5 L289.0,84.5 Z" fill="#1f2933"/>
+<circle cx="311" cy="80" r="11" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="311.0" y="85.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="300.0" y="103.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">−</text>
+<path d="M322.0,80.0 L362.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M362.0,80.0 L353.0,75.5 L353.0,84.5 Z" fill="#1f2933"/>
+<rect x="362.0" y="60.0" width="104" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="414.0" y="84.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2/(s+3)</text>
+<path d="M466.0,80.0 L510.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M510.0,80.0 L501.0,75.5 L501.0,84.5 Z" fill="#1f2933"/>
+<rect x="510.0" y="60.0" width="104" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="562.0" y="84.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1/(s+1)</text>
+<path d="M614.0,80.0 L680.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M680.0,80.0 L671.0,75.5 L671.0,84.5 Z" fill="#1f2933"/>
+<text x="688.0" y="85.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">C</text>
+<circle cx="492.0" cy="80.0" r="3" fill="#1f2933" stroke="none"/>
+<path d="M492.0,80.0 L492.0,158.0 L311.0,158.0 L311.0,91.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M311.0,91.0 L306.5,100.0 L315.5,100.0 Z" fill="#1f2933"/>
+<text x="492.0" y="135.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.5</text>
+<circle cx="650.0" cy="80.0" r="3" fill="#1f2933" stroke="none"/>
+<path d="M650.0,80.0 L650.0,214.0 L120.0,214.0 L120.0,93.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M120.0,93.0 L115.5,102.0 L124.5,102.0 Z" fill="#1f2933"/>
+<text x="120.0" y="169.5" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.25</text>
+<text x="400.0" y="272.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">inside out: 8/(s+7), then 8/(s²+8s+9), DC 8/9 = 0.89</text>
+</svg>

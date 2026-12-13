@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img">
+<title>A two-mass system with m1 = 1, m2 = 2, wall springs k1 = 10 and k3 = 30, a middle spring k2 = 20 and damper b = 4. Force f pushes m1. The transfer function X1 over F has numerator 2 s squared plus 4 s plus 50 and denominator 2 s to the fourth plus 12 s cubed plus 110 s squared plus 160 s plus 1100. Under a steady 100 newtons the static deflections are x1 = 4.55 metres and x2 = 1.82 metres.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="60.0" y1="110.0" x2="60.0" y2="230.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="60.0" y1="114.0" x2="51.0" y2="123.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="124.0" x2="51.0" y2="133.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="134.0" x2="51.0" y2="143.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="144.0" x2="51.0" y2="153.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="154.0" x2="51.0" y2="163.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="164.0" x2="51.0" y2="173.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="174.0" x2="51.0" y2="183.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="184.0" x2="51.0" y2="193.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="194.0" x2="51.0" y2="203.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="204.0" x2="51.0" y2="213.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="214.0" x2="51.0" y2="223.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="60.0" y1="224.0" x2="51.0" y2="233.0" stroke="#6b7280" stroke-width="1.2"/>
+<g transform="translate(60.0 170.0) rotate(0.0)">
+<path d="M 0 0 L 10.0 0 L 13.9 -9 L 21.7 9 L 29.4 -9 L 37.2 9 L 45.0 -9 L 52.8 9 L 60.6 -9 L 68.3 9 L 76.1 -9 L 80.0 0 L 90.0 0" stroke="#059669" stroke-width="2" fill="none"/>
+</g>
+<text x="105.0" y="156.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">k1 = 10</text>
+<rect x="150.0" y="140.0" width="90.0" height="60.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.18"/>
+<text x="195.0" y="175.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">m1 = 1</text>
+<g transform="translate(240.0 160.0) rotate(0.0)">
+<path d="M 0 0 L 15.0 0 L 18.9 -9 L 26.7 9 L 34.4 -9 L 42.2 9 L 50.0 -9 L 57.8 9 L 65.6 -9 L 73.3 9 L 81.1 -9 L 85.0 0 L 100.0 0" stroke="#059669" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(240.0 200.0) rotate(0.0)">
+<line x1="0.0" y1="0.0" x2="30.0" y2="0.0" stroke="#f59e0b" stroke-width="2"/>
+<path d="M 66.0 -11 L 30.0 -11 L 30.0 11 L 66.0 11" stroke="#f59e0b" stroke-width="2" fill="none"/>
+<line x1="52.0" y1="-8.0" x2="52.0" y2="8.0" stroke="#f59e0b" stroke-width="3"/>
+<line x1="52.0" y1="0.0" x2="100.0" y2="0.0" stroke="#f59e0b" stroke-width="2"/>
+</g>
+<text x="290.0" y="146.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">k2 = 20</text>
+<text x="290.0" y="222.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">b = 4</text>
+<rect x="340.0" y="140.0" width="90.0" height="60.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.18"/>
+<text x="385.0" y="175.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">m2 = 2</text>
+<g transform="translate(430.0 170.0) rotate(0.0)">
+<path d="M 0 0 L 10.0 0 L 13.9 -9 L 21.7 9 L 29.4 -9 L 37.2 9 L 45.0 -9 L 52.8 9 L 60.6 -9 L 68.3 9 L 76.1 -9 L 80.0 0 L 90.0 0" stroke="#059669" stroke-width="2" fill="none"/>
+</g>
+<text x="475.0" y="156.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">k3 = 30</text>
+<line x1="520.0" y1="110.0" x2="520.0" y2="230.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="520.0" y1="114.0" x2="529.0" y2="123.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="124.0" x2="529.0" y2="133.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="134.0" x2="529.0" y2="143.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="144.0" x2="529.0" y2="153.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="154.0" x2="529.0" y2="163.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="164.0" x2="529.0" y2="173.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="174.0" x2="529.0" y2="183.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="184.0" x2="529.0" y2="193.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="194.0" x2="529.0" y2="203.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="204.0" x2="529.0" y2="213.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="214.0" x2="529.0" y2="223.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="520.0" y1="224.0" x2="529.0" y2="233.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="180.0" y1="84.0" x2="195.0" y2="132.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="195.0" y1="132.0" x2="196.3" y2="123.1" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="195.0" y1="132.0" x2="188.8" y2="125.4" stroke="#dc2626" stroke-width="2.5"/>
+<text x="150.0" y="78.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">f</text>
+<text x="195.0" y="286.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x1 = 4.55 m</text>
+<text x="385.0" y="286.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x2 = 1.82 m</text>
+<text x="340.0" y="318.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">static, under a steady 100 N</text>
+</svg>

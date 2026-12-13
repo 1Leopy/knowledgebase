@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>A load of J = 32 and B = 8 behind 15 to 60 gears, ratio one quarter, on a motor with Jm = 1. Reflected through the gears by the square of the ratio, the load looks like J = 2 and B = 0.5 at the motor, so the motor feels Jeq = 3 and Beq = 0.5.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="258.0" x2="610.0" y2="258.0" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="118.0" y="79.2" width="74.0" height="178.8" fill="#6b7280" stroke="#6b7280" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="155.0" y="72.2" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">32</text>
+<text x="155.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">load J</text>
+<rect x="248.0" y="246.8" width="74.0" height="11.2" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="285.0" y="239.8" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<text x="285.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">reflected J</text>
+<rect x="378.0" y="252.4" width="74.0" height="5.6" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="415.0" y="245.4" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<text x="415.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">motor Jm</text>
+<rect x="508.0" y="241.2" width="74.0" height="16.8" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5" fill-opacity="0.82"/>
+<text x="545.0" y="234.2" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<text x="545.0" y="276.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">total Jeq</text>
+<text x="70.0" y="30.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">inertia (kg m²): the square of 1/4 is 1/16</text>
+</svg>

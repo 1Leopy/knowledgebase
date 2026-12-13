@@ -100,6 +100,57 @@ Not just in machines:
 
 That last one is worth taking seriously. Autoscaling on CPU usage has every classical problem: the sensor lags (metrics are averaged), the actuator lags (servers take minutes to boot), and it oscillates for the reasons this subject explains.
 
+## Worked example 1: feedforward does the bulk, feedback the rest
+<!-- bite: 40a234b3-57ab-450d-9854-0be2ec02f761 -->
+
+**Formula.** The total push is the feedforward plus the feedback: $u = u_{ff} + K_p(r - v)$. At steady speed $u_{ff} + K_p(r - v) - d = bv$ against a hill force $d$, so $v = (u_{ff} + K_pr - d)/(K_p + b)$.
+
+**Knowns:** drag $b = 50$ N per m/s, feedback gain $K_p = 400$ N per m/s of error, reference $r = 20$ m/s, a hill of $d = 240$ N starting at $t = 20$ s, and a map that can add feedforward at the same moment.
+
+**Want:** the steady speed on the hill with no feedforward, with a perfect 240 N feedforward, and with an understated 180 N feedforward $= ?$
+
+## Worked example 1 continued: feedforward does the bulk, feedback the rest
+<!-- bite: e0818603-29a6-4b19-bdf8-4d90f80d508c -->
+
+
+**Put in the values:** no feedforward $(8000 - 240)/450 = \mathbf{17.24}$ m/s. Perfect feedforward $(240 + 8000 - 240)/450 = \mathbf{17.78}$ m/s — the same as on flat road, because the feedforward cancels the hill before any error appears. Understated feedforward $(180 + 8000 - 240)/450 = \mathbf{17.64}$ m/s: most of the hill is gone, and feedback quietly makes up the missing 60 N through a slightly larger error. That division of labour is the point: feedforward is fast but only as right as the map; feedback is slower but never believes the map.
+
+![Cruise control on a 240 newton hill starting at 20 seconds, with drag 50, feedback gain 400 and a 20 metre per second reference. With no feedforward the car settles at 17.24 metres per second. A feedforward of 240 newtons cancels the hill and it stays at 17.78. A feedforward of only 180 newtons settles at 17.64.](images/sweep-w29-02-feedforward.svg)
+
+## Worked example 2: marking a loop against the six requirements
+<!-- bite: 88b43a74-cb2f-4058-bd36-78c9dcf3d932 -->
+
+**Formula.** Overshoot percent $= \dfrac{\text{peak} - \text{target}}{\text{target}} \times 100$ for a step from rest; steady-state error $= \text{reference} - \text{final value}$.
+
+**Knowns:** a heater must raise a room by a step of 40 °C (say from 20 °C to a 60 °C tank). Its response is second order with $\zeta = 0.65$ and $\omega_n = 1.5$ rad/s. The specification allows at most 5% overshoot, and the heater can command at most 600 W.
+
+**Want:** the peak rise, the overshoot percent, and the verdict against each line $= ?$
+
+## Worked example 2 continued: marking a loop against the six requirements
+<!-- bite: 7d6c327e-5398-46f5-a75a-979ada80cc31 -->
+
+
+**Put in the values.** The step response peaks at a rise of $\mathbf{42.72}$ °C after about 2.76 s, i.e. 62.72 °C absolute. Overshoot $= (42.72 - 40)/40 \times 100 = \mathbf{6.8\%}$ — over the 5% line, so the loop **fails on overshoot** however fast it rises. It settles at exactly 40 °C rise, so steady-state error is **0** and accuracy passes. And a design whose peak command is 750 W fails the actuator line before it starts: no amount of tuning arithmetic makes a 600 W heater supply 750 W. Requirements are a checklist, and a loop must pass every line, not average them.
+
+![A temperature step of 40 degrees with damping ratio 0.65 and natural frequency 1.5 per second. The output peaks at a rise of 42.72 degrees at about 2.76 seconds, 6.8 percent overshoot, then settles at the wanted 40 degrees rise.](images/sweep-w29-02-requirements.svg)
+
+## Worked example 3: robustness, counted
+<!-- bite: 1731ffd9-150f-4faa-a776-6c2030c2b00e -->
+
+**Formula.** Open loop: $v = u/b$. Closed loop: $v = K_pr/(K_p + b)$, with the _real_ $b$ substituted in each.
+
+**Knowns:** a vehicle must hold $r = 25$ m/s. The open-loop setting was chosen for a modelled drag $b = 50$ N per m/s, giving $u = 1250$ N. The real drag is 65 N per m/s. The closed-loop alternative uses $K_p = 450$ N per m/s.
+
+**Want:** the real steady speed each way $= ?$
+
+## Worked example 3 continued: robustness, counted
+<!-- bite: 9075f989-56a7-4bc6-9896-2eed76dab895 -->
+
+
+**Put in the values:** open loop $1250/65 = \mathbf{19.23}$ m/s, 23% slow. Closed loop $(450 \times 25)/(450 + 65) = 11250/515 = \mathbf{21.84}$ m/s, against 22.5 m/s with the modelled drag — a fall of only about 3%. Robustness is not a mood; it is this subtraction, done with the real numbers in place of the modelled ones.
+
+![Robustness counted for a 25 metre per second reference. Open loop was set for drag 50 and gets 25 metres per second on paper but 19.23 with real drag 65. Closed loop with gain 450 settles at 22.5 on paper and 21.84 with the real drag, a fall of about 3 percent.](images/sweep-w29-02-robustness.svg)
+
 ## Common pitfalls
 <!-- bite: 5415a756-ac22-45aa-9f28-9b3606093f99 -->
 
@@ -107,6 +158,8 @@ That last one is worth taking seriously. Autoscaling on CPU usage has every clas
 2. **Using only feedforward.** It can't correct anything, so any model error stays in the output.
 3. **Judging a design on speed alone.** Check overshoot, robustness and the actuator command too.
 4. **Tuning MIMO loops one at a time.** Coupled loops fight; tune them together.
+5. **Marking a design on speed alone.** Worked example 2 settles exactly and rises fast, yet fails overshoot and the actuator limit. Check all six requirements.
+6. **Trusting feedforward's number.** A map that says 180 N for a 240 N hill (worked example 1) leaves feedback to find the missing 60 N through an error. Feedforward with no feedback keeps the full mistake.
 
 ## Check your understanding
 <!-- bite: ad760070-bdd1-4ba0-be51-f2bf18574286 -->
@@ -168,6 +221,68 @@ Try each one before you open the answer.
 
    </details>
 
+## Limits: the requirements fight each other
+<!-- bite: 141e0d6d-4796-4899-af33-c360e32904ec -->
+
+- **Speed against robustness is a law, not a tuning gap.** The waterbed effect above means error pushed down at one frequency reappears at another; a faster loop tolerates less model error. Lesson 31 makes this precise.
+- **Every number here assumed the sensor and actuator are as specified.** A saturating actuator or a lagging sensor quietly rewrites the design — which is why the requirements list includes them as lines to check, not footnotes.
+- **Feedforward has no error signal to hide behind.** It is exactly as good as its model and its measurement of the disturbance. Where neither exists, feedback is the only option.
+
+## Check your understanding: worked problems
+<!-- bite: 61455a2f-a7d0-4dcf-8e1e-85d1f5a2dea2 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="d3f9ff47" answer="17.5" sigfigs="3" -->
+   A car with drag 40 N per m/s has feedback gain 360 N per m/s of error and a reference of 20 m/s. A measured hill of 200 N starts, and a feedforward adds 200 N at the same moment. What is the steady speed, in m/s?
+
+   <details><summary>Answer</summary>
+
+   $v = (200 + 360 \times 20 - 200)/(360 + 40) = 7200/400 = \mathbf{18.0}$ m/s, the same as on flat road: the feedforward cancels the hill, and only the feedback's own steady gap remains.
+
+   </details>
+
+2. <!-- q: exact id="13484f72" answer="12" accept="12%" -->
+   A lift must rise exactly 3 m. Its measured peak rise is 3.36 m before it settles back. What is its overshoot, in percent?
+
+   <details><summary>Answer</summary>
+
+   $(3.36 - 3)/3 \times 100 = \mathbf{12\%}$ overshoot.
+
+   </details>
+
+3. <!-- q: exact id="b21c14c9" answer="0.4" sigfigs="2" -->
+   A level controller is asked to hold a tank at 2.5 m. It settles at 2.1 m. What is the steady-state error, in metres?
+
+   <details><summary>Answer</summary>
+
+   $e_{ss} = 2.5 - 2.1 = \mathbf{0.40}$ m.
+
+   </details>
+
+4. <!-- q: mcq id="dae125ba" -->
+   A motor drive's design calls for a peak command of 900 N of force. The fitted motor can supply at most 500 N. Which requirement fails, whatever the tuning?
+
+   - [ ] Steady-state accuracy
+   - [ ] Rise time
+   - [x] Actuator limits
+   - [ ] Robustness
+
+   <details><summary>Answer</summary>
+
+   Actuator limits. The specification asks the hardware for nearly twice what it can give; the loop will saturate, and the linear design no longer describes what happens.
+
+   </details>
+
+5. <!-- q: exact id="bd910ee1" answer="23.86" sigfigs="3" -->
+   A vehicle's real drag is 90 N per m/s, not the modelled 60. With a feedback gain of 350 N per m/s and a 30 m/s reference, what is the closed-loop steady speed, in m/s?
+
+   <details><summary>Answer</summary>
+
+   $v = (350 \times 30)/(350 + 90) = 10500/440 = \mathbf{23.9}$ m/s. An open-loop setting chosen for drag 60 (a push of 1800 N) would instead fall to $1800/90 = 20$ m/s.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 4708ce73-5ece-44bb-b7c7-baba0fb52cb3 -->
 
@@ -176,6 +291,7 @@ You can list feedback's costs, explain feedforward and name the six requirements
 ## Related
 <!-- bite: b681ae65-ce52-4c10-8d93-9bf7acd52b88 -->
 
+- Previous: [[control-theory/01-what-control-theory-is-1|01 — What Control Theory Is 1: The Feedback Loop]] — what feedback buys, with the cruise-control numbers worked example 1 here extends with feedforward.
 - [[control-theory/index|Control theory map]]
 - [[continuum-mechanics/index|Continuum Mechanics]]: the other engineering subject.
 
@@ -186,4 +302,4 @@ You can list feedback's costs, explain feedforward and name the six requirements
 
 **Where it sits:** lesson 2 of 58, part 2 of 2 on what control theory is.
 
-**Source:** `[reference]`, assembled from standard control texts. The diagram comes from `scripts/diagrams/control_theory.py`.
+**Source:** `[reference]`, assembled from standard control texts. The original diagram comes from `scripts/diagrams/control_theory.py`; the new worked-example pictures come from `scripts/diagrams/control_sweep.py`, which asserts their numbers.

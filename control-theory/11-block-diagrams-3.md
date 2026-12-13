@@ -93,11 +93,62 @@ where $T_{ij}$ is the transfer function from input $j$ to output $i$, found with
 ## Seeing coupling
 <!-- bite: 7d16b8c6-1d01-4c94-b2a7-600554e85fc2 -->
 
-![Two inputs, two outputs. R1 reaches C1 through T11 and C2 through T21; R2 reaches C1 through T12 and C2 through T22. Each output adds what arrives from both inputs. The crossing blocks T21 and T12, in red, are the coupling. Example: a shower's hot and cold taps both change the temperature and the flow](images/sweep-mimo.svg)
+![Two inputs, two outputs. R1 reaches C1 through T11 and C2 through T21; R2 reaches C1 through T12 and C2 through T22. Each output adds what arrives from both inputs. The crossing blocks T21 and T12, in red, are the coupling. Example: a shower's hot and cold taps both change the temperature and the flow.](images/sweep-mimo.svg)
 
 Each of the four blocks is one $T_{ij}$, and each output is a summing point that adds what arrives from both inputs. The black blocks are the paths you'd hope for: input 1 to output 1, input 2 to output 2. The red ones are the coupling: input 1 leaking into output 2, and input 2 into output 1.
 
 A shower has all four. Open the hot tap and the water gets hotter and there's more of it. Open the cold tap and it gets colder and there's more of it. You can't change the temperature without also changing the flow, unless you move both taps together.
+
+## Worked example 1: the general loop with numbers, and a negative disturbance
+<!-- bite: a1da7779-d7bf-48a7-9a20-edac4745e7a2 -->
+
+**Formula.** With $R$ through $G_1$, $D$ added, then $G_2$, unity feedback: $C = \dfrac{G_2}{1 + G_1G_2}(G_1R + D)$ ("The general disturbance loop" above). Every transfer function here shares the denominator $1 + G_1G_2$.
+
+**Knowns:** $G_1 = \dfrac{4}{s+2}$, $G_2 = \dfrac{3}{s+3}$. Inputs are steps: $R = 3$ and $D = -2$ (an opposing disturbance — the sign is the slip case).
+
+**Want:** $C/R$, $C/D$, and the total steady output $= ?$
+
+## Worked example 1 continued: the general loop with numbers, and a negative disturbance
+<!-- bite: d98d67b1-bd13-48e2-bed3-dd68156021e8 -->
+
+
+**Put in the values:** $1 + G_1G_2$ over the common denominator is $(s^2 + 5s + 6) + 12 = s^2 + 5s + 18$. So $C/R = \dfrac{12}{s^2 + 5s + 18}$ (DC $\tfrac{12}{18} = \tfrac23$) and $C/D = \dfrac{3(s+2)}{s^2 + 5s + 18}$ (DC $\tfrac{6}{18} = \tfrac13$). Total steady output by superposition: $\tfrac23 \times 3 + \tfrac13 \times (-2) = 2 - \tfrac23 = \mathbf{1.33}$. Drop the disturbance's minus sign and you would answer $2.67$ — same magnitudes, opposite physics.
+
+![A loop with reference and disturbance numbered: R minus C through G1 equals 4 over (s plus 2), plus disturbance D, through G2 equals 3 over (s plus 3), to output C. C over R has DC gain 2/3 and C over D has DC gain 1/3, sharing the denominator s squared plus 5 s plus 18.](images/ct-w29-11-general.svg)
+
+## Worked example 2: both steps at once on the motor loop
+<!-- bite: 7564a819-3e91-424c-8a51-2d7a2878b26a -->
+
+**Formula.** $Y = \dfrac{2KR + 2(s+3)D}{s(s+3) + 2K(s+1)}$ from "Worked: a disturbance on a motor" above; steady values from $s = 0$: reference gain 1, disturbance gain $3/K$.
+
+**Knowns:** $K = 15$; $R$ steps to 2 and $D$ steps to $-1$ at the same instant.
+
+**Want:** the steady output, and each contribution $= ?$
+
+## Worked example 2 continued: both steps at once on the motor loop
+<!-- bite: d26168d1-49d2-4311-ac0b-bb7d305e6c80 -->
+
+
+**Put in the values:** denominator $s^2 + 33s + 30$. From $R$ alone: $2 \times 1 = \mathbf{2}$. From $D$ alone: $-1 \times 3/15 = \mathbf{-0.2}$. Total $\mathbf{1.8}$, which is what the simulated step response settles at — superposition verified in the time domain, not just at DC. Raising $K$ to 30 would halve the disturbance's $-0.2$ to $-0.1$ (the textbook's question above), at a stability price lesson 16 audits.
+
+![The motor disturbance loop with K equals 15, a reference step of 2 and a disturbance step of minus 1 applied together. From the reference alone the output would settle at 2, from the opposing disturbance alone at minus 0.2. Superposition adds them: the output settles at 1.8.](images/sweep-w29-11-motor.svg)
+
+## Worked example 3: a two-input system, coupling counted
+<!-- bite: 738cbc92-deb8-4796-986b-1e43abc42928 -->
+
+**Formula.** $C_1 = T_{11}R_1 + T_{12}R_2$ and $C_2 = T_{21}R_1 + T_{22}R_2$ at DC (each $T_{ij}$ found with the other input set to zero).
+
+**Knowns:** DC transfer matrix $T(0) = \begin{bmatrix}0.8 & 0.3 \\ -0.2 & 1.5\end{bmatrix}$, inputs $R_1 = 4$, $R_2 = 2$.
+
+**Want:** $C_1$ and $C_2$, and the error from ignoring coupling $= ?$
+
+## Worked example 3 continued: a two-input system, coupling counted
+<!-- bite: 5fbc8708-1dc0-4c56-af41-9ffa37b336b4 -->
+
+
+**Put in the values:** $C_1 = 0.8 \times 4 + 0.3 \times 2 = 3.2 + 0.6 = \mathbf{3.8}$. $C_2 = -0.2 \times 4 + 1.5 \times 2 = -0.8 + 3.0 = \mathbf{2.2}$. Ignoring the off-diagonal (coupling) terms gives 3.2 and 3.0: the first output 16% low, the second 36% high. Coupling is not a refinement to add later; at these numbers it is a third of the answer.
+
+![A two-input two-output system at DC with transfer matrix rows (0.8, 0.3) and (-0.2, 1.5), inputs 4 and 2. Each output is the sum over both inputs: C1 equals 3.8 and C2 equals 2.2. Ignoring the coupling terms (grey) would give 3.2 and 3.0, both wrong.](images/sweep-w29-11-mimo-bars.svg)
 
 ## Common pitfalls
 <!-- bite: e29f170f-d9b7-4aaa-889e-7df81ea514bf -->
@@ -106,6 +157,8 @@ A shower has all four. Open the hot tap and the water gets hotter and there's mo
 2. **Dropping the feedback sign when rearranging** around a disturbance. Carry it as a $-1$ block.
 3. **Expecting different characteristic equations** for different inputs. A single loop has one denominator.
 4. **Forgetting to check stability** after raising a gain to reject disturbances.
+5. **Losing a disturbance's sign.** Worked example 1: $D = -2$ with DC gain $\tfrac13$ contributes $-\tfrac23$. Superposition adds _signed_ contributions; magnitudes alone give the wrong total whenever inputs oppose.
+6. **Reading a MIMO diagonal as the whole story.** Worked example 3: tuning $C_2$ from $T_{22}$ alone misses the $-0.8$ arriving through $T_{21}$. Off-diagonal terms are the coupling lesson 02 warned about, with numbers on.
 
 ## Check your understanding
 <!-- bite: b8f438f2-8ade-44b4-b2f7-66e4b149137c -->
@@ -162,6 +215,68 @@ Try each one before you open the answer.
 
    </details>
 
+## Limits: superposition is a linear privilege
+<!-- bite: d2b2def4-27f2-4da2-b907-a443729b0841 -->
+
+- **Linear systems only.** A saturating actuator or a sticking valve makes effects non-additive; superposition then fails exactly when the loop is working hardest (pitfall 1).
+- **One denominator per loop, not per input.** All inputs share the characteristic equation, so a loop unstable from one input is unstable from every input — checking one transfer function checks the poles of all.
+- **The transfer matrix grows fast.** A $2 \times 2$ is readable; a $10 \times 10$ plant wants state space (lesson 33), where coupling lives in the $A$ matrix instead of forty-five separate transfer functions.
+
+## Check your understanding: worked problems
+<!-- bite: 9d94b270-8758-4b28-b020-b2a9c3a784a9 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="b1b1300b" answer="0.1" sigfigs="2" -->
+   In the general loop $C = \dfrac{G_2}{1 + G_1G_2}(G_1R + D)$ with $G_1 = 6$ and $G_2 = \dfrac{1}{s+4}$, what steady-state output does a unit-step disturbance cause with $R = 0$?
+
+   <details><summary>Answer</summary>
+
+   $G_2(0)/(1 + G_1G_2(0)) = (1/4)/(1 + 6/4) = 0.25/2.5 = \mathbf{0.10}$.
+
+   </details>
+
+2. <!-- q: exact id="37905d6d" answer="1.4" sigfigs="2" -->
+   A system has DC gains $C/R = 0.8$ and $C/D = 0.25$ (superposition applies). $R$ steps to 3 and $D$ steps to $-4$ together. What is the total steady output?
+
+   <details><summary>Answer</summary>
+
+   $0.8 \times 3 + 0.25 \times (-4) = 2.4 - 1.0 = \mathbf{1.4}$. The disturbance's sign is part of its step.
+
+   </details>
+
+3. <!-- q: exact id="887830c0" answer="25" -->
+   In the motor loop, the disturbance's steady effect is $3/K$. What gain $K$ cuts it to 0.12?
+
+   <details><summary>Answer</summary>
+
+   $3/K = 0.12$ gives $K = 3/0.12 = \mathbf{25}$.
+
+   </details>
+
+4. <!-- q: exact id="a4b86b97" answer="5.2" sigfigs="2" -->
+   A two-input system has DC transfer matrix $\begin{bmatrix}1.2 & -0.4 \\ 0.5 & 0.9\end{bmatrix}$ and inputs $R_1 = 5$, $R_2 = 3$. What is the second output $C_2$?
+
+   <details><summary>Answer</summary>
+
+   $C_2 = 0.5 \times 5 + 0.9 \times 3 = 2.5 + 2.7 = \mathbf{5.2}$, coupling term included.
+
+   </details>
+
+5. <!-- q: mcq id="a5b9776f" -->
+   Why do the transfer functions from reference and disturbance share one denominator?
+
+   - [ ] Because both inputs are steps
+   - [x] Because the denominator is $1 + (\text{loop gain})$ and both travel round the same loop
+   - [ ] Because numerator terms cancel
+   - [ ] Because $G_1$ and $G_2$ commute
+
+   <details><summary>Answer</summary>
+
+   The denominator comes from the loop both inputs travel round; the entry point changes only which blocks each passes through, i.e. the numerator.
+
+   </details>
+
 ## Before moving on
 <!-- bite: bb974ca8-fe34-4e7c-8711-f63ab9243d7c -->
 
@@ -170,6 +285,7 @@ You can handle reference and disturbance inputs together, and describe MIMO syst
 ## Related
 <!-- bite: 313f70b1-7a8b-4da0-951d-1e0bce6cbe7e -->
 
+- Previous: [[control-theory/10-block-diagrams-2|10 — Block Diagrams 2: Reduction Rules]] — superposition here is reduction done once per input.
 - [[control-theory/01-what-control-theory-is-1|01 — What Control Theory Is 1: The Feedback Loop]]: the hill as a disturbance.
 - [[control-theory/index|Control theory map]]
 
@@ -180,4 +296,4 @@ You can handle reference and disturbance inputs together, and describe MIMO syst
 
 **Where it sits:** lesson 11 of 58, part 3 of 3 on block diagrams.
 
-**Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University, chapter 3 (section 7, examples 10 to 12 and 19). Checked numerically in `scripts/diagrams/control_theory.py`.
+**Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University, chapter 3 (section 7, examples 10 to 12 and 19). Checked numerically in `scripts/diagrams/control_theory.py`; the new step-response and coupling-bar pictures come from `scripts/diagrams/control_sweep.py`, which asserts their numbers.

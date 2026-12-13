@@ -105,6 +105,57 @@ First order: the car, $K = 0.02$ and $\tau = 20$ s, after a 1000 N step. $K$ set
 
 Second order: one $\omega_n$, five values of $\zeta$. Small $\zeta$ wobbles, $\zeta = 1$ just doesn't, and big $\zeta$ is slow. Lesson 14 reads these curves properly.
 
+## Worked example 1: linearising drag at a different operating point
+<!-- bite: 54bb3752-0a2c-4fed-aca5-4960016126c0 -->
+
+**Formula.** For $F_d = cv^2$, the linearised (incremental) drag near $v_0$ is $\Delta F_d \approx \left.\dfrac{dF_d}{dv}\right|_{v_0}\Delta v = 2cv_0\,\Delta v$, around the operating value $F_{d0} = cv_0^2$.
+
+**Knowns:** a fan with $F_d = 0.8v^2$ N, operating at $v_0 = 15$ m/s.
+
+**Want:** the operating drag, the linearised slope, and the tangent's prediction at 20 m/s against the true value $= ?$
+
+## Worked example 1 continued: linearising drag at a different operating point
+<!-- bite: 283fce01-b7cb-490c-b81c-0f96637649e2 -->
+
+
+**Put in the values:** $F_{d0} = 0.8 \times 225 = \mathbf{180}$ N. Slope $= 2 \times 0.8 \times 15 = \mathbf{24}$ N per m/s — near 15 m/s the fan behaves like a linear drag of 24, with the mass term from lesson 03 giving a pole that moves if the operating point moves. At 20 m/s the tangent predicts $180 + 24 \times 5 = \mathbf{300}$ N against the true $0.8 \times 400 = 320$ N: 6% low, five metres per second away. That gap is the model going stale, measured.
+
+![Drag force 0.8 v squared against speed, tangent at 15 metres per second where drag is 180 newtons and the slope is 24 newtons per metre per second. The tangent predicts 300 newtons at 20 metres per second against a true 320, close in the neighbourhood and worse further away.](images/sweep-w29-07-linearise.svg)
+
+## Worked example 2: identifying a heater from its step test
+<!-- bite: 2a9afd36-a9bb-4413-b49b-9d185a32e218 -->
+
+**Formula.** For $G(s) = Ke^{-\theta s}/(\tau s + 1)$: gain $K = \Delta\text{output}/\Delta\text{input}$ from the settled values, and $\tau$ is the time from the end of the dead time to the 63% point.
+
+**Knowns:** a heater is stepped by $+2$ kW. Nothing happens for 2 s (dead time $\theta = 2$ s). The temperature rise reaches 63% of its final value at $t = 12$ s, and finally settles $9$ °C higher.
+
+**Want:** $K$, $\tau$, the model, and the predicted rise at 22 s $= ?$
+
+## Worked example 2 continued: identifying a heater from its step test
+<!-- bite: 1d2a777f-7869-419d-936a-4c9f9f8e9c64 -->
+
+
+**Put in the values:** $K = 9/2 = \mathbf{4.5}$ °C per kW. The 63% point is 10 s after the dead time ended, so $\tau = 12 - 2 = \mathbf{10}$ s and $G(s) = \mathbf{4.5e^{-2s}/(10s + 1)}$. At 22 s the model predicts $9(1 - e^{-(22-2)/10}) = 9(1 - e^{-2}) = \mathbf{7.78}$ °C — a number to check against the real test before trusting the model anywhere else.
+
+![A step test on a heater: a 2 kilowatt step, output rising after a 2 second dead time towards 9 degrees, reaching 63 percent of the rise, 5.7 degrees, at 12 seconds. The model is 4.5 exp(-2s) over (10s plus 1): gain 9 over 2, time constant 10 seconds once the dead time is subtracted.](images/sweep-w29-07-identify.svg)
+
+## Worked example 3: recognising the standard second-order form
+<!-- bite: 49c1377e-2b3d-4258-8aa1-9682a707c012 -->
+
+**Formula.** Divide top and bottom to make the denominator monic, then read off $\omega_n^2 = $ constant term and $2\zeta\omega_n = $ the $s$ coefficient. DC gain is the value at $s = 0$.
+
+**Knowns:** $G(s) = \dfrac{20}{2s^2 + 6s + 25}$.
+
+**Want:** $\omega_n$, $\zeta$, the DC gain, and the poles $= ?$
+
+## Worked example 3 continued: recognising the standard second-order form
+<!-- bite: f04d3e75-81ed-4fd4-91eb-098e90cf1136 -->
+
+
+**Put in the values:** divide by 2: $G = 10/(s^2 + 3s + 12.5)$, so $\omega_n^2 = 12.5$, $\omega_n = \mathbf{3.54}$, and $2\zeta\omega_n = 3$ gives $\zeta = 3/(2 \times 3.54) = \mathbf{0.42}$. DC gain $= 20/25 = \mathbf{0.8}$. Poles: $-1.5 \pm \sqrt{12.5 - 2.25}j = \mathbf{-1.5 \pm 3.19j}$. The picture's overshoot to about 0.98 (23% over the 0.8 settle) is what $\zeta = 0.42$ looks like — lesson 14 reads these curves in detail.
+
+![Step response of 20 over (2 s squared plus 6 s plus 25). In standard form the DC gain is 0.8, natural frequency 3.54 and damping ratio 0.42, with poles at minus 1.5 plus or minus 3.19j. The step overshoots to about 0.98 before settling at 0.8.](images/sweep-w29-07-standard-form.svg)
+
 ## Common pitfalls
 <!-- bite: 553476da-40a5-4dfc-8939-d65437f54d33 -->
 
@@ -112,6 +163,8 @@ Second order: one $\omega_n$, five values of $\zeta$. Small $\zeta$ wobbles, $\z
 2. **Trusting a linear model far from its operating point.** It's local.
 3. **Fitting a model to saturated data.** If the actuator hit its limit during the test, the model is wrong.
 4. **Testing on the fitting data.** Check on fresh data.
+5. **Counting dead time inside $\tau$.** In worked example 2 the 63% point is at 12 s but $\tau = 12 - 2 = 10$ s. Forgetting the subtraction overstates the lag and understates how fast the plant really moves.
+6. **Reading $\omega_n$ off the un-divided denominator.** In $20/(2s^2 + 6s + 25)$ the constant term 25 is not $\omega_n^2$ until the denominator is made monic: $\omega_n^2 = 25/2 = 12.5$.
 
 ## Check your understanding
 <!-- bite: a149f366-fb00-4ee9-a062-78e332553f83 -->
@@ -159,14 +212,77 @@ Try each one before you open the answer.
 
    </details>
 
+## Limits: local models, measured honestly
+<!-- bite: e8956654-3000-47a0-8bdc-ce6d897c3d49 -->
+
+- **Linearisation is a neighbourhood, not a plant.** Worked example 1's tangent is 6% low five units away and worse beyond; gain scheduling (several linear models, switched) is the practical answer lesson 64 develops.
+- **Identification sees only what the test excited.** A slow step says nothing about fast behaviour, and saturated data fits the limit, not the plant — the traps above are not optional extras.
+- **Standard forms assume the plant really is first or second order.** Lesson 15 shows when dominant poles let a big plant pretend, and what delay does to that pretence.
+
+## Check your understanding: worked problems
+<!-- bite: 4b8a717c-c5d4-4a76-9cea-71e79b845641 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="18c3792e" answer="30" -->
+   A pump's torque is $0.6\omega^2$. What is the slope of the linearised torque at $\omega = 25$ rad/s, in N·m·s/rad?
+
+   <details><summary>Answer</summary>
+
+   $d(0.6\omega^2)/d\omega = 1.2\omega = 1.2 \times 25 = \mathbf{30}$.
+
+   </details>
+
+2. <!-- q: exact id="7be55403" answer="8" -->
+   A heater test: step input, output starts moving after a 3 s dead time and reaches 63% of its final rise at $t = 11$ s. What is the time constant $\tau$, in seconds?
+
+   <details><summary>Answer</summary>
+
+   $\tau = 11 - 3 = \mathbf{8}$ s. The dead time comes off first, exactly as in worked example 2.
+
+   </details>
+
+3. <!-- q: exact id="6a7e703e" answer="3" sigfigs="2" -->
+   A step of 4 units in input produces a settled output change of 12 units in a first-order-plus-dead-time fit. What is the gain $K$?
+
+   <details><summary>Answer</summary>
+
+   $K = 12/4 = \mathbf{3.0}$ (output units per input unit).
+
+   </details>
+
+4. <!-- q: exact id="4b80cd4e" answer="0.1667" accept="1/6" sigfigs="3" -->
+   A plant is $\dfrac{9}{s^2 + s + 9}$. What is its damping ratio $\zeta$?
+
+   <details><summary>Answer</summary>
+
+   $\omega_n^2 = 9$ so $\omega_n = 3$, and $2\zeta\omega_n = 1$ gives $\zeta = 1/(2 \times 3) = 1/6 \approx \mathbf{0.167}$.
+
+   </details>
+
+5. <!-- q: mcq id="11a5bd68" -->
+   A model was fitted to step-test data from a rig whose actuator was saturated for the whole test. What is wrong with using it?
+
+   - [ ] Nothing: saturated data fits better because the signal is larger
+   - [x] The fit describes the actuator's limit, not the plant's response to the input
+   - [ ] Only the dead time is affected
+   - [ ] The gain is understated by exactly the saturation amount
+
+   <details><summary>Answer</summary>
+
+   The output never responded to the input the model thinks it received — it was pinned by the limit. Refit from a smaller, unsaturated step (pitfall 3).
+
+   </details>
+
 ## Before moving on
 <!-- bite: 4cbb9f0a-bbed-46ac-b9ed-c6c329c7cf70 -->
 
-You can linearise, identify and recognise standard forms. **Next:** [[control-theory/09-block-diagrams-1|09 — Block Diagrams 1: Connections and the Feedback Rule]], which joins all these models into control loops.
+You can linearise, identify and recognise standard forms. **Next:** [[control-theory/08-modelling-6|08 — Modelling 6: Thermal and Fluid Systems]], which applies the same first-order modelling and linearisation to tanks and heated blocks, before block diagrams join all these models into control loops.
 
 ## Related
 <!-- bite: 6ea85f4d-fd67-4505-9a57-b837e28bffc5 -->
 
+- Previous: [[control-theory/06-modelling-4|06 — Modelling 4: Rotational Systems, Gears and the DC Motor]] — the last plant modelled from first principles before models are measured instead.
 - [[control-theory/53-phase-plane-3|53 — Phase Plane 3: Linearising Around an Equilibrium]]: linearisation again, for nonlinear systems with several equilibria.
 - [[control-theory/index|Control theory map]]
 
@@ -175,6 +291,6 @@ You can linearise, identify and recognise standard forms. **Next:** [[control-th
 
 **Level:** Intermediate. **Covers:** linearisation about an operating point, its limits, system identification and its traps, and the standard first- and second-order forms.
 
-**Where it sits:** lesson 7 of 58, part 5 of the modelling lessons, the last before time response.
+**Where it sits:** lesson 7 of 58, part 5 of 6 on modelling.
 
-**Source:** `[reference]`, assembled from standard control texts. Diagram and numbers from `scripts/diagrams/control_theory.py`.
+**Source:** `[reference]`, assembled from standard control texts. Original diagrams and numbers from `scripts/diagrams/control_theory.py`; new worked-example pictures from `scripts/diagrams/control_sweep.py`, which asserts their numbers.

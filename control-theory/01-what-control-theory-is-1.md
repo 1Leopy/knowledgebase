@@ -120,6 +120,57 @@ With $L = 100$ that ratio is 0.990; double the plant so $L = 200$ and it is 0.99
 
 All of this sounds free. It isn't. Feedback can also make a perfectly calm system shake itself apart, and that is the next lesson.
 
+## Worked example 1: a boat, open loop against closed loop on a current
+<!-- bite: e05972a8-c710-4a7c-a0a7-9af259e2cf65 -->
+
+**Formula.** At a steady speed the push equals drag. Open loop: $v = u/b$ on flat water and $v = (u - d)/b$ against an opposing disturbance $d$. Closed loop with push $K_p(r - v)$: $v = K_pr/(K_p + b)$ on flat water and $v = (K_pr - d)/(K_p + b)$ against the disturbance.
+
+**Knowns:** a boat of mass $m = 1200$ kg, drag $b = 80$ N per m/s, a fixed open-loop push $u = 1200$ N, a closed-loop gain $K_p = 320$ N per m/s of error, a reference $r = 15$ m/s, and at $t = 20$ s an opposing current $d = 400$ N starts.
+
+**Want:** the steady speed on flat water and on the current, open loop and closed loop $= ?$
+
+## Worked example 1 continued: a boat, open loop against closed loop on a current
+<!-- bite: 68cc336a-fdb1-4130-a808-8d5095ed787f -->
+
+
+**Put in the values.** Open loop: flat $1200/80 = \mathbf{15}$ m/s, on the current $(1200 - 400)/80 = \mathbf{10}$ m/s. Closed loop: flat $(320 \times 15)/400 = \mathbf{12}$ m/s, on the current $(4800 - 400)/400 = \mathbf{11}$ m/s. The current costs the open-loop boat 5 m/s and the closed-loop boat only 1 m/s. The mass sets how fast each settles — time constants $m/b = 15$ s open loop and $m/(K_p + b) = 3$ s closed loop — which is why the closed curve is already near 11 m/s a few seconds after the current starts.
+
+![Speed against time for a boat with drag 80 newtons per metre per second when a 400 newton opposing current starts at 20 seconds. Open loop falls from 15 to 10 metres per second. Closed loop with a gain of 320 and a 15 metre per second reference falls only from 12 to 11.](images/sweep-w29-01-boat.svg)
+
+## Worked example 2: the drag was wrong all along
+<!-- bite: b7136520-f35a-41e2-86d8-0319173ce39e -->
+
+**Formula.** The same two steady balances, now with the _real_ drag $b_{real}$ in place of the modelled one: open loop $v = u/b_{real}$; closed loop $v = K_pr/(K_p + b_{real})$.
+
+**Knowns:** everything from worked example 1, except the real drag is $b_{real} = 120$ N per m/s, not the modelled 80.
+
+**Want:** the steady speed open loop and closed loop $= ?$
+
+## Worked example 2 continued: the drag was wrong all along
+<!-- bite: ced45f35-a250-48f2-be33-d9e2919e9f4d -->
+
+
+**Put in the values:** open loop $1200/120 = \mathbf{10}$ m/s — exactly a third below the 15 m/s the setting was chosen for, because the drag was half as much again. Closed loop $4800/(320 + 120) = 4800/440 = \mathbf{10.91}$ m/s — only about 9% below its modelled-drag speed of 12 m/s. A wrong model hurts open loop in direct proportion; feedback turns the same error into a much smaller one, because the error itself grows until the extra push balances the real drag.
+
+![Speeds for the boat when the real drag is 120 rather than the modelled 80 newtons per metre per second. Open loop falls from 15 to 10 metres per second, a third low. Closed loop falls only from 12 to 10.91 metres per second, about 9 percent low.](images/sweep-w29-01-wrong-drag.svg)
+
+## Worked example 3: a big loop gain shrugs off a doubled plant
+<!-- bite: 12604eb5-4c43-48af-a3a6-b0f1ffff23a3 -->
+
+**Formula.** $\dfrac{y}{r} = \dfrac{L}{1 + L}$ for loop gain $L$.
+
+**Knowns:** three cases — $L = 9$, then the plant doubles so $L = 18$; and the small-gain case $L = 1$ doubling to $L = 2$.
+
+**Want:** the closed-loop ratio in each case $= ?$
+
+## Worked example 3 continued: a big loop gain shrugs off a doubled plant
+<!-- bite: 6c51a023-45cc-48d3-97d0-8b7aef859ca2 -->
+
+
+**Put in the values:** $9/10 = \mathbf{0.90}$ and $18/19 = \mathbf{0.947}$. Doubling the plant moved the output by under 5%, because $L$ was already large. But $1/2 = \mathbf{0.50}$ doubling to $2/3 = \mathbf{0.667}$ is a third more output — at small $L$ the plant _is_ the answer, and doubling it nearly doubles what you get. That is the slip to watch: "feedback makes the plant not matter" is only true once $L \gg 1$.
+
+![Closed-loop ratio L over one plus L against loop gain L. At L equals 9 the ratio is 0.90, at 19 it is 0.95, and at 99 it is 0.99. Doubling the plant so L goes from 9 to 18 moves the ratio only to 0.947, while at small L the same doubling moves it from 0.5 to 0.667.](images/sweep-w29-01-loop-ratio.svg)
+
 ## Common pitfalls
 <!-- bite: b181a6b5-720b-4861-aa9f-1c9253b82b1a -->
 
@@ -127,6 +178,8 @@ All of this sounds free. It isn't. Feedback can also make a perfectly calm syste
 2. **Forgetting the sensor is in the loop.** The controller sees the measurement, not the truth. A wrong sensor gives a confidently wrong controller.
 3. **Thinking open loop is always worse.** When the model is good and nothing disturbs the plant, open loop is cheaper and works fine. A toaster doesn't need a camera.
 4. **Thinking feedback needs to know about disturbances.** It doesn't. It only needs to see their effect on the output.
+5. **Using a steady-state balance in the middle of a transient.** The balances above give where the speed ends up. Just after the current starts, the boat is still near its old speed — the mass takes time to lose it (worked example 1's 15 s against 3 s).
+6. **Adding a disturbance with the wrong sign.** An opposing current or hill _subtracts_ from the push: $(u - d)/b$. A helping one adds. Getting the sign backwards predicts speeding up on a hill.
 
 ## Check your understanding
 <!-- bite: 688c7ffd-45bc-4df0-8432-a81fcb959150 -->
@@ -183,6 +236,63 @@ Try each one before you open the answer.
 
    </details>
 
+## Limits: what these steady balances leave out
+<!-- bite: f7d7c20c-1d59-471f-bedd-3482b333025e -->
+
+- **Settled values only.** A balance says where a system ends up, not how it gets there, how long it takes, or whether it overshoots on the way. Lesson 14 reads those curves.
+- **The loop only sees the measurement.** Everything here assumes the sensor tells the truth. A biased sensor gives a confidently wrong steady speed, however large the gain.
+- **Large $L$ is not free.** Raising the gain shrinks model error and disturbance effects, but lesson 02 shows the bill: noise, saturation and instability. "Make $L$ huge" is the start of design, not the end of it.
+
+## Check your understanding: worked problems
+<!-- bite: c43fe1f9-788d-4324-8144-a8aa95a54961 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="a3e7d1f0" answer="20" -->
+   A ferry is pushed open loop with a fixed 1500 N. Water drag is 60 N per m/s of speed. A current starts opposing the ferry with 300 N, and the engine setting does not change. What is the new steady speed, in m/s?
+
+   <details><summary>Answer</summary>
+
+   $v = (1500 - 300)/60 = \mathbf{20}$ m/s. The disturbance subtracts from the push before the balance is divided by the drag.
+
+   </details>
+
+2. <!-- q: exact id="ee67dba4" answer="14.4" sigfigs="3" -->
+   A fan is held by feedback with $K_p = 240$ N per m/s of error. Drag is 60 N per m/s and the reference is 18 m/s. What is the steady speed, in m/s?
+
+   <details><summary>Answer</summary>
+
+   $v = K_pr/(K_p + b) = (240 \times 18)/(240 + 60) = 4320/300 = \mathbf{14.4}$ m/s.
+
+   </details>
+
+3. <!-- q: exact id="15d8d63c" answer="0.98" sigfigs="2" -->
+   A loop has loop gain $L = 49$. What is the closed-loop ratio $y/r = L/(1 + L)$?
+
+   <details><summary>Answer</summary>
+
+   $49/50 = \mathbf{0.98}$. The output is within 2% of the reference.
+
+   </details>
+
+4. <!-- q: exact id="717392d4" answer="0.9" sigfigs="2" accept="0.90" -->
+   In the boat of worked example 1's pattern, drag is 50 N per m/s and the feedback gain is 450 N per m/s. A disturbance of 450 N starts opposing the boat. By how many m/s does the closed-loop speed fall?
+
+   <details><summary>Answer</summary>
+
+   The fall is $d/(K_p + b) = 450/(450 + 50) = \mathbf{0.90}$ m/s. Feedback divides the disturbance by the loop's total push per m/s, not by the drag alone.
+
+   </details>
+
+5. <!-- q: exact id="9a569a65" answer="0.8889" sigfigs="3" -->
+   A loop's gain rises from $L = 4$ to $L = 8$ when the plant is doubled. What is the new closed-loop ratio $y/r$?
+
+   <details><summary>Answer</summary>
+
+   $8/9 = \mathbf{0.889}$. It rose from $4/5 = 0.80$, a much smaller proportional change than the doubling of the plant.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 1b46e681-537f-44f6-b6bd-f973d87bef1b -->
 
@@ -202,4 +312,4 @@ You can name every part of a loop and show with numbers what feedback does to a 
 
 **Where it sits:** lesson 1 of 58, part 1 of 2 on what control theory is.
 
-**Source:** `[reference]`, assembled from standard control texts, not from tuning real systems. The diagrams come from `scripts/diagrams/control_theory.py`, which also checks the cruise-control numbers.
+**Source:** `[reference]`, assembled from standard control texts, not from tuning real systems. The original diagrams come from `scripts/diagrams/control_theory.py`, which also checks the cruise-control numbers; the new worked-example pictures come from `scripts/diagrams/control_sweep.py`, which asserts their numbers.

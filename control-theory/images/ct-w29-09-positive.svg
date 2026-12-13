@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img">
+<title>A positive feedback loop with forward path 6 over (s+2) and feedback gain H. H equals 0.25 leaves a pole at minus 0.5, H equals one third puts a pole at the origin, H equals 1 puts a pole at plus 4 and the loop is unstable</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="36.0" y="85.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R</text>
+<path d="M48.0,80.0 L107.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M107.0,80.0 L98.0,75.5 L98.0,84.5 Z" fill="#1f2933"/>
+<circle cx="120" cy="80" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="85.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="101.0" y="74.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="109.0" y="105.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<path d="M133.0,80.0 L196.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M196.0,80.0 L187.0,75.5 L187.0,84.5 Z" fill="#1f2933"/>
+<rect x="200.0" y="60.0" width="160" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="280.0" y="84.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6/(s+2)</text>
+<path d="M360.0,80.0 L470.0,80.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M470.0,80.0 L461.0,75.5 L461.0,84.5 Z" fill="#1f2933"/>
+<text x="478.0" y="85.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">C</text>
+<circle cx="440.0" cy="80.0" r="3" fill="#1f2933" stroke="none"/>
+<path d="M440.0,80.0 L440.0,182.0 L360.0,182.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M360.0,182.0 L369.0,186.5 L369.0,177.5 Z" fill="#1f2933"/>
+<rect x="200.0" y="163.0" width="160" height="38" rx="7" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3"/>
+<text x="280.0" y="186.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">H</text>
+<path d="M200.0,182.0 L120.0,182.0 L120.0,93.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M120.0,93.0 L115.5,102.0 L124.5,102.0 Z" fill="#1f2933"/>
+<text x="560.0" y="66.0" font-size="14" fill="#059669" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">closed pole at -(2 - 6H)</text>
+<text x="560.0" y="94.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">H = 0.25: pole -0.5, slower</text>
+<text x="560.0" y="120.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">H = 1/3: pole at the origin</text>
+<text x="560.0" y="146.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">H = 1: pole +4, unstable</text>
+</svg>

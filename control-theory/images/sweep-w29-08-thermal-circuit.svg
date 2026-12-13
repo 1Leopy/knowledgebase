@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>The thermal balance as a circuit: power P flows into a node of thermal capacitance Cth = 250, the node temperature T rises above ambient, and heat leaks to ambient through Rth = 0.4. Stored heat is Cth times the temperature rise.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="240.0" y="86.0" width="170.0" height="100.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2" fill-opacity="0.16"/>
+<text x="325.0" y="124.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">node T</text>
+<text x="325.0" y="150.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Cth = 250 J/K</text>
+<line x1="120.0" y1="60.0" x2="285.0" y2="82.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="285.0" y1="82.0" x2="277.5" y2="77.0" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="285.0" y1="82.0" x2="276.4" y2="84.8" stroke="#dc2626" stroke-width="2.5"/>
+<text x="110.0" y="52.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">P in</text>
+<g transform="translate(325.0 186.0) rotate(90.0)">
+<path d="M 0 0 L 6.0 0 L 9.3 -7 L 16.0 7 L 22.7 -7 L 29.3 7 L 36.0 -7 L 42.7 7 L 46.0 0 L 52.0 0" stroke="#f59e0b" stroke-width="2" fill="none"/>
+</g>
+<line x1="275.0" y1="242.0" x2="375.0" y2="242.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="279.0" y1="242.0" x2="271.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="289.0" y1="242.0" x2="281.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="299.0" y1="242.0" x2="291.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="309.0" y1="242.0" x2="301.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="319.0" y1="242.0" x2="311.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="329.0" y1="242.0" x2="321.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="339.0" y1="242.0" x2="331.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="349.0" y1="242.0" x2="341.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="359.0" y1="242.0" x2="351.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="369.0" y1="242.0" x2="361.0" y2="251.0" stroke="#6b7280" stroke-width="1.2"/>
+<text x="340.0" y="216.0" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Rth = 0.4 K/W</text>
+<text x="325.0" y="268.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ambient</text>
+<line x1="420.0" y1="110.0" x2="470.0" y2="110.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="470.0" y1="110.0" x2="461.9" y2="106.1" stroke="#7c3aed" stroke-width="2"/>
+<line x1="470.0" y1="110.0" x2="461.9" y2="113.9" stroke="#7c3aed" stroke-width="2"/>
+<text x="428.0" y="100.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">T - Tamb</text>
+<text x="140.0" y="160.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">heat stored</text>
+<text x="140.0" y="182.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">changes at Cth dT/dt</text>
+</svg>

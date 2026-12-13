@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Springs combined. Top: 200 and 500 newtons per metre in parallel on one mass act as one spring of 700 newtons per metre. Bottom: that 700 combination in series with a 350 spring acts as one spring of 233 newtons per metre, softer than either part.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="60.0" x2="70.0" y2="170.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="70.0" y1="64.0" x2="61.0" y2="73.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="74.0" x2="61.0" y2="83.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="84.0" x2="61.0" y2="93.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="94.0" x2="61.0" y2="103.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="104.0" x2="61.0" y2="113.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="114.0" x2="61.0" y2="123.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="124.0" x2="61.0" y2="133.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="134.0" x2="61.0" y2="143.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="144.0" x2="61.0" y2="153.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="154.0" x2="61.0" y2="163.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="164.0" x2="61.0" y2="173.0" stroke="#6b7280" stroke-width="1.2"/>
+<g transform="translate(70.0 95.0) rotate(0.0)">
+<path d="M 0 0 L 22.5 0 L 26.4 -9 L 34.2 9 L 41.9 -9 L 49.7 9 L 57.5 -9 L 65.3 9 L 73.1 -9 L 80.8 9 L 88.6 -9 L 92.5 0 L 115.0 0" stroke="#059669" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(70.0 145.0) rotate(0.0)">
+<path d="M 0 0 L 22.5 0 L 26.4 -9 L 34.2 9 L 41.9 -9 L 49.7 9 L 57.5 -9 L 65.3 9 L 73.1 -9 L 80.8 9 L 88.6 -9 L 92.5 0 L 115.0 0" stroke="#059669" stroke-width="2" fill="none"/>
+</g>
+<rect x="185.0" y="85.0" width="110.0" height="70.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.18"/>
+<text x="240.0" y="125.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">m</text>
+<text x="120.0" y="82.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">k1 = 200</text>
+<text x="120.0" y="163.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">k2 = 500</text>
+<text x="340.0" y="110.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">parallel: 200 + 500 = 700 N/m</text>
+<text x="340.0" y="136.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">both ends move by the same x</text>
+<line x1="70.0" y1="210.0" x2="70.0" y2="300.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="70.0" y1="214.0" x2="61.0" y2="223.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="224.0" x2="61.0" y2="233.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="234.0" x2="61.0" y2="243.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="244.0" x2="61.0" y2="253.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="254.0" x2="61.0" y2="263.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="264.0" x2="61.0" y2="273.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="274.0" x2="61.0" y2="283.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="284.0" x2="61.0" y2="293.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="70.0" y1="294.0" x2="61.0" y2="303.0" stroke="#6b7280" stroke-width="1.2"/>
+<g transform="translate(70.0 255.0) rotate(0.0)">
+<path d="M 0 0 L 25.0 0 L 28.9 -9 L 36.7 9 L 44.4 -9 L 52.2 9 L 60.0 -9 L 67.8 9 L 75.6 -9 L 83.3 9 L 91.1 -9 L 95.0 0 L 120.0 0" stroke="#059669" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(190.0 255.0) rotate(0.0)">
+<path d="M 0 0 L 25.0 0 L 28.9 -9 L 36.7 9 L 44.4 -9 L 52.2 9 L 60.0 -9 L 67.8 9 L 75.6 -9 L 83.3 9 L 91.1 -9 L 95.0 0 L 120.0 0" stroke="#7c3aed" stroke-width="2" fill="none"/>
+</g>
+<rect x="310.0" y="225.0" width="110.0" height="60.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.18"/>
+<text x="365.0" y="260.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">m</text>
+<text x="130.0" y="242.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">700</text>
+<text x="250.0" y="242.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">k3 = 350</text>
+<text x="450.0" y="250.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">series: 233 N/m</text>
+<text x="450.0" y="276.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">softer than either part</text>
+</svg>

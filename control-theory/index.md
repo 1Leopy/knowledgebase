@@ -42,7 +42,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 5. [[control-theory/05-modelling-3|05 — Modelling 3: Translational Mechanical Systems]]: masses, springs and dampers: writing the equation at each moving point.
 6. [[control-theory/06-modelling-4|06 — Modelling 4: Rotational Systems, Gears and the DC Motor]]: rotating systems, gear trains and the DC motor.
 7. [[control-theory/07-modelling-5|07 — Modelling 5: Linearisation and System Identification]]: making a curved plant straight near one operating point, and measuring a model you can't derive.
-8. [[control-theory/08-modelling-6|08 — Modelling 6: Thermal and Fluid Systems]]: coming soon — thermal resistance and capacitance, and liquid-level and fluid-flow models.
+8. [[control-theory/08-modelling-6|08 — Modelling 6: Thermal and Fluid Systems]]: thermal resistance and capacitance, and liquid-level and fluid-flow models.
 
 ### Part 3: Block diagrams and signal flow graphs
 

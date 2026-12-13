@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" role="img">
+<title>A loop with reference and disturbance numbered: R minus C through G1 equals 4 over (s+2), plus disturbance D, through G2 equals 3 over (s+3), to output C. C over R has DC gain 2/3 and C over D has DC gain 1/3, sharing the denominator s squared plus 5 s plus 18</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="34.0" y="101.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R</text>
+<path d="M46.0,96.0 L107.0,96.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M107.0,96.0 L98.0,91.5 L98.0,100.5 Z" fill="#1f2933"/>
+<circle cx="120" cy="96" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="101.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="101.0" y="90.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="109.0" y="121.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">−</text>
+<path d="M133.0,96.0 L176.0,96.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M176.0,96.0 L167.0,91.5 L167.0,100.5 Z" fill="#1f2933"/>
+<rect x="176.0" y="76.0" width="104" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="228.0" y="100.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">G1 = 4/(s+2)</text>
+<path d="M280.0,96.0 L332.0,96.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M332.0,96.0 L323.0,91.5 L323.0,100.5 Z" fill="#1f2933"/>
+<circle cx="345" cy="96" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="345.0" y="101.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="326.0" y="90.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="334.0" y="81.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<path d="M358.0,96.0 L402.0,96.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M402.0,96.0 L393.0,91.5 L393.0,100.5 Z" fill="#1f2933"/>
+<rect x="402.0" y="76.0" width="104" height="40" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="454.0" y="100.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">G2 = 3/(s+3)</text>
+<path d="M506.0,96.0 L600.0,96.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M600.0,96.0 L591.0,91.5 L591.0,100.5 Z" fill="#1f2933"/>
+<text x="608.0" y="101.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">C</text>
+<path d="M345.0,40.0 L345.0,83.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M345.0,83.0 L349.5,74.0 L340.5,74.0 Z" fill="#1f2933"/>
+<text x="333.0" y="54.5" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">D</text>
+<circle cx="560.0" cy="96.0" r="3" fill="#1f2933" stroke="none"/>
+<path d="M560.0,96.0 L560.0,200.0 L120.0,200.0 L120.0,109.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M120.0,109.0 L115.5,118.0 L124.5,118.0 Z" fill="#1f2933"/>
+<text x="400.0" y="248.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">one loop, one denominator: s²+5s+18. DC: C/R = 2/3, C/D = 1/3</text>
+</svg>

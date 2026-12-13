@@ -32,7 +32,7 @@ The dot means "rate of change with time", so $\dot{v}$ is the acceleration. With
 ## Seeing the car's equation
 <!-- bite: bbb62afe-619d-4dc7-be0d-1dd9f0cda5e7 -->
 
-![Left: the car with the engine push u = 1000 N forward and the drag b v backward, so m v-dot = u minus b v. Right: the speed from rest, starting at a slope of u/m = 1 m/s² and levelling off at u/b = 20 m/s; 12.64 m/s at 20 s](images/sweep-car-model.svg)
+![Left: the car with the engine push u = 1000 N forward and the drag b v backward, so m v-dot = u minus b v. Right: the speed from rest, starting at a slope of u/m = 1 m/s² and levelling off at u/b = 20 m/s; 12.64 m/s at 20 s.](images/sweep-car-model.svg)
 
 Left: the two forces on the car. The engine pushes forward with $u = 1000$ N, drag pushes back with $bv$, and the difference is what speeds the mass up: $m\dot{v} = u - bv$.
 
@@ -61,7 +61,7 @@ Look closely: these are the same equation. Mass matches inductance, damping matc
 ## Seeing the two equations behave the same
 <!-- bite: 1db7c97c-db96-4bdb-b8ff-1a3c6549728f -->
 
-![Left: a mass m = 1 on a spring k = 4 and damper c = 1, pushed by F. Right: an RLC circuit with R = 1, L = 1, C = 0.25. Mass matches inductance, damping matches resistance, the spring matches 1/C. Below: a 4 N push and a 1 V step give one and the same curve, peaking at 1.44 at 1.62 s and settling at 1](images/sweep-analogy.svg)
+![Left: a mass m = 1 on a spring k = 4 and damper c = 1, pushed by F. Right: an RLC circuit with R = 1, L = 1, C = 0.25. Mass matches inductance, damping matches resistance, the spring matches 1/C. Below: a 4 N push and a 1 V step give one and the same curve, peaking at 1.44 at 1.62 s and settling at 1.](images/sweep-analogy.svg)
 
 Give the suspension $m = 1$ kg, $c = 1$ N·s/m and $k = 4$ N/m, and the circuit $L = 1$ H, $R = 1$ Ω and $C = 0.25$ F. The colours show the matches: mass with inductance (blue), damping with resistance (orange), and the spring with $1/C$ (green: $1/0.25 = 4$, the same as $k$).
 
@@ -81,7 +81,7 @@ So a differential equation becomes an ordinary algebra equation, and chaining sy
 ## Seeing what Laplace does
 <!-- bite: 50f31ebd-018e-449a-b8bc-f585162822f7 -->
 
-![The car equation in two worlds. In the time world, m v-dot + b v = u is a differential equation. Laplace swaps v-dot for s V, starting from rest, giving m s V + b V = U, which is algebra. Factor out V to get (m s + b) V = U, then divide to get G(s) = V/U = 1/(m s + b) = 1/(1000 s + 50) = 0.02/(20 s + 1)](images/sweep-laplace-map.svg)
+![The car equation in two worlds. In the time world, m v-dot + b v = u is a differential equation. Laplace swaps v-dot for s V, starting from rest, giving m s V + b V = U, which is algebra. Factor out V to get (m s + b) V = U, then divide to get G(s) = V/U = 1/(m s + b) = 1/(1000 s + 50) = 0.02/(20 s + 1).](images/sweep-laplace-map.svg)
 
 Read it left to right, then down. On the left, in the time world, the car's equation has a derivative in it. The arrow is the Laplace transform: starting from rest, $\dot{v}$ becomes $sV$, and the equation turns into algebra. From there it's two ordinary steps, factor out $V$ and divide by $U$, and out comes the transfer function $G(s) = 1/(ms + b)$. You'll build it again, slowly, in "The transfer function of the car" below.
 
@@ -177,6 +177,36 @@ You've met wrong-way starts:
 
 Remember this one: **a right-half-plane zero puts a hard limit on how fast you can control the plant.** If the controller reacts hard to the wrong-way start, it fights the plant and goes unstable. That limit is a law, not a tuning problem, so spotting it early saves a lot of wasted effort.
 
+## Worked example 1: a tank, from balance to poles
+<!-- bite: 47d225c0-32fc-499c-9fc7-df3f77197eac -->
+
+**Formula.** Transform the balance ($ah$ derivative becomes $asH$), collect $H$, divide by $Q$: $H/Q = 1/(as + b)$.
+
+**Knowns:** a tank obeys $5\dot{h} + 10h = q$, starting empty. **Want:** $H(s)/Q(s) = ?$, its pole, its DC gain, and the level after a step inflow of $q = 30$ $= ?$
+
+## Worked example 1 continued: a tank, from balance to poles
+<!-- bite: d7c7745c-b2f9-435c-bdfb-0b565d2662f3 -->
+
+
+**Put in the values:** $5sH + 10H = Q$, so $H/Q = 1/(5s + 10) = \mathbf{0.1/(0.5s + 1)}$. The denominator is zero at $s = \mathbf{-2}$: one stable pole, time constant $1/2 = 0.5$ s. DC gain $= 0.1$, so 30 units of inflow settle the level at $0.1 \times 30 = \mathbf{3}$ units, reaching $3(1 - e^{-2t})$: 1.90 at 0.5 s.
+
+![A tank level with transfer function 0.1 over (0.5 s plus 1) and a pole at minus 2. A step inflow of 30 units raises the level to 3 units, reaching 1.90 at half a second and 2.95 at 2 seconds.](images/sweep-w29-03-tank.svg)
+
+## Worked example 2: suspension poles, and the sign-slip that kills them
+<!-- bite: 398847aa-cae5-4f43-9384-0e9079c67f06 -->
+
+**Formula.** $X/F = 1/(ms^2 + cs + k)$; poles are the roots of $ms^2 + cs + k = 0$; DC gain is $1/k$ (put $s = 0$).
+
+**Knowns:** $m = 2$ kg, $c = 6$ N·s/m, $k = 50$ N/m, and a steady push $F = 120$ N. **Want:** the transfer function, its poles, and the settled displacement $= ?$
+
+## Worked example 2 continued: suspension poles, and the sign-slip that kills them
+<!-- bite: 8b0d9a7a-1461-4b98-a350-ed15cba598b8 -->
+
+
+**Put in the values:** $X/F = 1/(2s^2 + 6s + 50)$. Dividing by 2, $s^2 + 3s + 25 = 0$ gives $s = -1.5 \pm \sqrt{25 - 2.25}j = \mathbf{-1.5 \pm 4.77j}$: a damped wobble, stable because both real parts are $-1.5$. Settled displacement $= 120/50 = \mathbf{2.4}$ m. Now the slip case: write the damper term with the wrong sign, $2s^2 - 6s + 50$, and the poles become $+1.5 \pm 4.77j$ — still wobbly, but growing without limit. One sign in the denominator is the whole difference between a suspension and a crash, which is why "solve $s - p = 0$" beats reading signs off by eye.
+
+![A mass of 2 kilograms on a spring of 50 newtons per metre with damping 6, pushed by a steady 120 newtons. The transfer function is 1 over (2 s squared plus 6 s plus 50), poles at minus 1.5 plus or minus 4.77j, natural frequency 5 and damping ratio 0.3. The displacement peaks at 3.29 metres at about 0.66 seconds and settles at 2.4 metres.](images/sweep-w29-03-suspension.svg)
+
 ## Common pitfalls
 <!-- bite: 8598083f-a1a9-474a-98a2-a994b3145a0d -->
 
@@ -184,6 +214,8 @@ Remember this one: **a right-half-plane zero puts a hard limit on how fast you c
 2. **Reading the pole off the numerator.** Poles come from the denominator, zeros from the numerator.
 3. **Thinking zeros decide stability.** Only poles do.
 4. **Mixing up $-0.05$ and $0.05$.** Write the denominator as $s - p$ and solve; a sign slip turns a stable plant into an unstable one.
+5. **Cancelling a pole with a zero and declaring it gone.** An exact cancellation hides the mode from the input–output map; it still lives inside the system and can still be excited by a disturbance or a starting condition.
+6. **Reading DC gain at the wrong place.** DC gain is $G(0)$. Reading the numerator's leading coefficient, or $G$ at large $s$ (the direct-feed term), gives the short-term jump, not where a step settles.
 
 ## Check your understanding
 <!-- bite: b5cf755c-f720-41d0-8a04-ba6c450afddb -->
@@ -245,6 +277,68 @@ Try each one before you open the answer.
 
    </details>
 
+## Limits: where a transfer function stops applying
+<!-- bite: 8f9b9b04-50f4-49f5-a6da-30bb133db941 -->
+
+- **Small signals around one operating point.** The transform and the algebra assume a linear plant; push a real machine far from where the model was taken and the poles move. Lesson 07 linearises honestly about a point.
+- **Starting from rest.** $G(s)$ says nothing about a plant already moving; initial conditions need their own terms (lesson 34).
+- **Delay is not a polynomial.** $e^{-sT}$ breaks the poles-and-zeros picture — there is no finite pole list — which is exactly why delay gets its own lesson (15).
+
+## Check your understanding: worked problems
+<!-- bite: 94f9f08c-527d-4b47-ac9f-375f1e78f4ad -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="7d03365f" answer="-3" accept="−3" -->
+   A tank obeys $4\dot{h} + 12h = q$. Where is the pole of $H(s)/Q(s)$?
+
+   <details><summary>Answer</summary>
+
+   $H/Q = 1/(4s + 12)$, zero denominator at $s = \mathbf{-3}$.
+
+   </details>
+
+2. <!-- q: exact id="98a01f80" answer="2" sigfigs="2" -->
+   What is the DC gain of $G(s) = 8/(2s + 4)$?
+
+   <details><summary>Answer</summary>
+
+   $G(0) = 8/4 = \mathbf{2.0}$. A unit step settles at 2.
+
+   </details>
+
+3. <!-- q: exact id="54086a44" answer="-2" -->
+   A plant is $G(s) = 10/(s^2 + 4s + 20)$. What is the real part of its two poles?
+
+   <details><summary>Answer</summary>
+
+   $s^2 + 4s + 20 = 0$ gives $s = -2 \pm 4j$, so the real part is $\mathbf{-2}$.
+
+   </details>
+
+4. <!-- q: mcq id="532e5293" -->
+   Which change turns the plant $1/(s^2 + 3s + 4)$ unstable by flipping one sign?
+
+   - [ ] Changing the constant term: $1/(s^2 + 3s + 40)$
+   - [x] Flipping the middle sign: $1/(s^2 - 3s + 4)$
+   - [ ] Adding a right-half-plane zero at $s = +1$
+   - [ ] Multiplying the numerator by 10
+
+   <details><summary>Answer</summary>
+
+   Flipping the $s$ coefficient's sign moves the poles to $+1.5 \pm 1.32j$: same wobble, growing instead of dying. A zero at $+1$ changes the start of the response, not stability.
+
+   </details>
+
+5. <!-- q: exact id="c5840299" answer="3" accept="+3" -->
+   A plant has transfer function $G(s) = (s - 3)/((s + 1)(s + 2))$. Where is its zero, and is it in the right half-plane? Type the zero's location.
+
+   <details><summary>Answer</summary>
+
+   The numerator $s - 3$ is zero at $s = \mathbf{+3}$, in the right half-plane: the plant is non-minimum phase and its step response starts the wrong way (as in "What zeros mean" above).
+
+   </details>
+
 ## Before moving on
 <!-- bite: 678a2233-1b83-4624-aa59-ef1b41ad3bea -->
 
@@ -253,6 +347,7 @@ You can go from a physical balance to a transfer function, and read its poles an
 ## Related
 <!-- bite: 3b273321-c796-447e-b244-b1c9c9adc9ee -->
 
+- Previous: [[control-theory/02-what-control-theory-is-2|02 — What Control Theory Is 2: Costs, Feedforward and Requirements]] — the promises a loop must keep, which these models will be judged against.
 - [[control-theory/14-time-response-1|14 — Time Response 1: First- and Second-Order Systems]]: what these poles produce over time.
 - [[control-theory/33-state-space-1|33 — State Space 1: States and the State Equation]]: the other way to write a model.
 - [[control-theory/index|Control theory map]]
@@ -264,4 +359,4 @@ You can go from a physical balance to a transfer function, and read its poles an
 
 **Where it sits:** lesson 3 of 58, part 1 of 5 on modelling.
 
-**Source:** `[reference]`, assembled from standard control texts. Diagrams and numbers from `scripts/diagrams/control_theory.py`.
+**Source:** `[reference]`, assembled from standard control texts. Original diagrams and numbers from `scripts/diagrams/control_theory.py`; new worked-example pictures from `scripts/diagrams/control_sweep.py`, which asserts their numbers.
