@@ -1,0 +1,38 @@
+<svg role="img" width="284pt" height="279pt"
+ viewBox="0.00 0.00 284.00 279.00" xmlns="http://www.w3.org/2000/svg">
+<title>Sorting safely: the client sort word is checked against an allow-list and mapped through our own dictionary to a psycopg sql.Identifier in the ORDER BY; a word not on the list is a 400 at the door, and identifiers can never be bound parameters</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 261.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-261.24 266.1,-261.24 266.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M218.47,-243.24C218.47,-243.24 29.62,-243.24 29.62,-243.24 23.62,-243.24 17.62,-237.24 17.62,-231.24 17.62,-231.24 17.62,-219.24 17.62,-219.24 17.62,-213.24 23.62,-207.24 29.62,-207.24 29.62,-207.24 218.47,-207.24 218.47,-207.24 224.47,-207.24 230.47,-213.24 230.47,-219.24 230.47,-219.24 230.47,-231.24 230.47,-231.24 230.47,-237.24 224.47,-243.24 218.47,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-219.64" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sort=&#45;price_naira,sort=password</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M230.47,-175.24C230.47,-175.24 17.62,-175.24 17.62,-175.24 11.62,-175.24 5.62,-169.24 5.62,-163.24 5.62,-163.24 5.62,-150.16 5.62,-150.16 5.62,-144.16 11.62,-138.16 17.62,-138.16 17.62,-138.16 230.47,-138.16 230.47,-138.16 236.47,-138.16 242.47,-144.16 242.47,-150.16 242.47,-150.16 242.47,-163.24 242.47,-163.24 242.47,-169.24 236.47,-175.24 230.47,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">allow&#45;list check</text>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">price_naira yes, password no &#45;&gt; 400</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.05,-206.76C124.05,-200.04 124.05,-192.21 124.05,-184.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.85,-185.28 124.05,-177.28 121.25,-185.28 126.85,-185.28"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M236.1,-106.16C236.1,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 236.1,-69.08 236.1,-69.08 242.1,-69.08 248.1,-75.08 248.1,-81.08 248.1,-81.08 248.1,-94.16 248.1,-94.16 248.1,-100.16 242.1,-106.16 236.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">psycopg sql.Identifier(sort_column)</text>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">composed ORDER BY, values stay %s</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.05,-137.72C124.05,-130.96 124.05,-123.1 124.05,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.85,-116.16 124.05,-108.16 121.25,-116.16 126.85,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M229.35,-37.08C229.35,-37.08 18.75,-37.08 18.75,-37.08 12.75,-37.08 6.75,-31.08 6.75,-25.08 6.75,-25.08 6.75,-12 6.75,-12 6.75,-6 12.75,0 18.75,0 18.75,0 229.35,0 229.35,0 235.35,0 241.35,-6 241.35,-12 241.35,-12 241.35,-25.08 241.35,-25.08 241.35,-31.08 235.35,-37.08 229.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">identifiers cannot be %s parameters</text>
+<text xml:space="preserve" text-anchor="middle" x="124.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres binds values, never names</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.05,-68.64C124.05,-61.88 124.05,-54.02 124.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.85,-47.08 124.05,-39.08 121.25,-47.08 126.85,-47.08"/>
+</g>
+</g>
+</svg>

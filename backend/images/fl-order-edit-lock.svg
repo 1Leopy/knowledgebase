@@ -1,0 +1,43 @@
+<svg role="img" width="498pt" height="196pt"
+ viewBox="0.00 0.00 498.00 196.00" xmlns="http://www.w3.org/2000/svg">
+<title>An order for 2 plates is edited to 3 and to 4 at the same moment: without a lock both read 2, take 1 and 2 portions (3 in all) while the order ends at 4 plates needing only 2 more; with SELECT FOR UPDATE the second edit waits, reads 3, takes 1 more, so 2 portions are taken in all and the books match</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 177.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-177.66 480,-177.66 480,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="#dc2626" points="8,-8 8,-151.66 192,-151.66 192,-8 8,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="100" y="-135.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no lock</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#059669" points="200,-8 200,-151.66 454,-151.66 454,-8 200,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="327" y="-135.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SELECT ... FOR UPDATE</text>
+</g>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M161.43,-122.16C161.43,-122.16 38.57,-122.16 38.57,-122.16 32.57,-122.16 26.58,-116.16 26.58,-110.16 26.58,-110.16 26.58,-97.08 26.58,-97.08 26.58,-91.08 32.58,-85.08 38.58,-85.08 38.58,-85.08 161.43,-85.08 161.43,-85.08 167.43,-85.08 173.43,-91.08 173.43,-97.08 173.43,-97.08 173.43,-110.16 173.43,-110.16 173.43,-116.16 167.43,-122.16 161.43,-122.16"/>
+<text xml:space="preserve" text-anchor="middle" x="100" y="-104.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">both read quantity 2</text>
+<text xml:space="preserve" text-anchor="middle" x="100" y="-91.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">take 1 and 2 portions</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M172.3,-53.08C172.3,-53.08 27.7,-53.08 27.7,-53.08 21.7,-53.08 15.7,-47.08 15.7,-41.08 15.7,-41.08 15.7,-28 15.7,-28 15.7,-22 21.7,-16 27.7,-16 27.7,-16 172.3,-16 172.3,-16 178.3,-16 184.3,-22 184.3,-28 184.3,-28 184.3,-41.08 184.3,-41.08 184.3,-47.08 178.3,-53.08 172.3,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="100" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 taken, order at 4 plates</text>
+<text xml:space="preserve" text-anchor="middle" x="100" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 portion vanished</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M100,-84.64C100,-77.88 100,-70.02 100,-62.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="102.8,-63.08 100,-55.08 97.2,-63.08 102.8,-63.08"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M433.8,-122.16C433.8,-122.16 220.2,-122.16 220.2,-122.16 214.2,-122.16 208.2,-116.16 208.2,-110.16 208.2,-110.16 208.2,-97.08 208.2,-97.08 208.2,-91.08 214.2,-85.08 220.2,-85.08 220.2,-85.08 433.8,-85.08 433.8,-85.08 439.8,-85.08 445.8,-91.08 445.8,-97.08 445.8,-97.08 445.8,-110.16 445.8,-110.16 445.8,-116.16 439.8,-122.16 433.8,-122.16"/>
+<text xml:space="preserve" text-anchor="middle" x="327" y="-104.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">second waits for the lock, re&#45;reads 3</text>
+<text xml:space="preserve" text-anchor="middle" x="327" y="-91.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">takes 1 more</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M395.55,-53.08C395.55,-53.08 258.45,-53.08 258.45,-53.08 252.45,-53.08 246.45,-47.08 246.45,-41.08 246.45,-41.08 246.45,-28 246.45,-28 246.45,-22 252.45,-16 258.45,-16 258.45,-16 395.55,-16 395.55,-16 401.55,-16 407.55,-22 407.55,-28 407.55,-28 407.55,-41.08 407.55,-41.08 407.55,-47.08 401.55,-53.08 395.55,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="327" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 taken in all, order at 4</text>
+<text xml:space="preserve" text-anchor="middle" x="327" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">books match</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M327,-84.64C327,-77.88 327,-70.02 327,-62.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="329.8,-63.08 327,-55.08 324.2,-63.08 329.8,-63.08"/>
+</g>
+</g>
+</svg>

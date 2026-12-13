@@ -1,0 +1,30 @@
+<svg role="img" width="593pt" height="142pt"
+ viewBox="0.00 0.00 593.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two batch restocks locking dishes: Tunde locks dish 1 then wants dish 2 while Kemi locks dish 2 then wants dish 1 — each waits for the other until Postgres stops one with 40P01 after a second; sorted by dish id, both lock dish 1 first, so Kemi waits before holding anything and Tunde finishes</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 575.48,-124.16 575.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M296.85,-106.16C296.85,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 296.85,-69.08 296.85,-69.08 302.85,-69.08 308.85,-75.08 308.85,-81.08 308.85,-81.08 308.85,-94.16 308.85,-94.16 308.85,-100.16 302.85,-106.16 296.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="154.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unordered: T holds 1 wants 2, K holds 2 wants 1</text>
+<text xml:space="preserve" text-anchor="middle" x="154.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">circle &#45;&gt; 40P01 after deadlock_timeout</text>
+</g>
+<g id="node3" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M427.6,-37.08C427.6,-37.08 171.25,-37.08 171.25,-37.08 165.25,-37.08 159.25,-31.08 159.25,-25.08 159.25,-25.08 159.25,-12 159.25,-12 159.25,-6 165.25,0 171.25,0 171.25,0 427.6,0 427.6,0 433.6,0 439.6,-6 439.6,-12 439.6,-12 439.6,-25.08 439.6,-25.08 439.6,-31.08 433.6,-37.08 427.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="299.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">always lock in the same order</text>
+<text xml:space="preserve" text-anchor="middle" x="299.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sort batch items by id before the transaction</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M193.66,-68.47C211.56,-60.19 232.9,-50.32 251.71,-41.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="252.7,-44.24 258.78,-38.34 250.34,-39.16 252.7,-44.24"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M545.48,-106.16C545.48,-106.16 345.38,-106.16 345.38,-106.16 339.38,-106.16 333.38,-100.16 333.38,-94.16 333.38,-94.16 333.38,-81.08 333.38,-81.08 333.38,-75.08 339.38,-69.08 345.38,-69.08 345.38,-69.08 545.48,-69.08 545.48,-69.08 551.48,-69.08 557.48,-75.08 557.48,-81.08 557.48,-81.08 557.48,-94.16 557.48,-94.16 557.48,-100.16 551.48,-106.16 545.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="445.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sorted by id: both take 1 first</text>
+<text xml:space="preserve" text-anchor="middle" x="445.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">K waits holding nothing; T finishes</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M405.92,-68.47C387.9,-60.19 366.41,-50.32 347.47,-41.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="348.78,-39.13 340.34,-38.34 346.44,-44.22 348.78,-39.13"/>
+</g>
+</g>
+</svg>
