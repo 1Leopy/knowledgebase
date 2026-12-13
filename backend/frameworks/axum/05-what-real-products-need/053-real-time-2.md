@@ -4,7 +4,41 @@ id: ee6e1419-4181-4e8b-b7a9-eaa856501459
 
 # Real-time Updates 2: Logins, Many Servers and Customers
 
-**This lesson carries on from [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1: A Stream for the Kitchen]].**
+[[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' kitchen stream works on one server — but Paystack's webhook may land on another copy, and a browser's `EventSource` cannot send its token. How does the news cross servers, and how does a browser log in to a stream?
+
+## Before you start
+<!-- bite: dde13dce-beac-4256-850c-5479cc61671f -->
+
+You should have:
+
+1. Finished [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]], so the kitchen stream runs on one server with its hub, and `cargo test` passes.
+
+After this lesson you will be able to:
+
+1. Tell every copy of the app about an event with Postgres's `NOTIFY`, sent in the same transaction as the change.
+2. Let a browser open a stream with a short-lived, one-use ticket instead of its access token in the URL.
+3. Write a WebSocket handler that refuses everything before the upgrade, and test both kinds of stream.
+
+## What a stream ticket is
+<!-- bite: bd88463b-6d03-4869-a9d7-b5c045132d29 -->
+
+**A stream ticket is a short-lived, one-use code that lets a browser open a stream without putting its access token in the URL.** A browser's `EventSource` and `WebSocket` cannot send headers, and a token in a URL ends up in proxy logs and browser history. So the page asks for a ticket with its normal token, opens the stream with the ticket, and the ticket is used up by the opening — 30 seconds, stored only as a hash.
+
+This is part 2 of 2. Here: news across servers with `NOTIFY` in the transaction, tickets, a WebSocket for Ada's order, the browser's side, and testing.
+
+## Where we stopped
+<!-- bite: 2ec116be-1eba-483e-9566-e2ae2d407ab6 -->
+
+The hub knows only its own server's screens. Put two copies behind a load balancer — the tablet on server A, Paystack's webhook on server B — and B's news never reaches the tablet. And the kitchen screen cannot even connect yet: `StreamTicket` is named in the stream handler but does not exist.
+
+## Terms used in this lesson
+<!-- bite: 56bf50a3-7f27-415b-b2e2-5dd5aff393d5 -->
+
+1. **`NOTIFY` and `LISTEN`**: These are Postgres's messages. `NOTIFY` sends one on a named channel when its transaction commits; every connection that ran `LISTEN` on that channel receives it.
+2. **Stream ticket**: This is the short-lived, one-use code defined above.
+3. **Resync**: This is the hub event sent when a listener reconnects and may have missed news: every stream ends, and each screen starts again from a snapshot.
+
+(Polling, SSE, WebSocket, heartbeat, snapshot and broadcast channel are [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' terms.)
 
 ## Step 6: more than one server, with Postgres
 <!-- bite: 54cd0dd9-11d2-4966-b39e-1d0b0c1f8acd -->
@@ -46,7 +80,7 @@ pub async fn order_for_kitchen(conn: &mut PgConnection, order_id: i64) -> Result
 
 `pg_notify($1, $2)` is the function form of `NOTIFY`, which takes its channel and message as parameters. (A message must be under 8,000 bytes; one order's view is about a hundred.)
 
-Each door that pays an order or changes its status announces it **in its own transaction**. In `mark_succeeded` (lessons 17 and 18), after the receipt job:
+Each door that pays an order or changes its status announces it **in its own transaction**. In `mark_succeeded` ([[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]], with the receipt job from [[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]]), after the receipt job:
 
 ```rust
         // Paid, the receipt on its way and the kitchen told: all of it, or (if anything here fails) none.
@@ -66,7 +100,7 @@ So one payment's transaction now holds four things: the payment settled, the ord
         }
 ```
 
-The worker's hourly payment check (lesson 18) settles through the same `mark_succeeded`, so its payments reach the kitchen too, with no extra code: the worker's `NOTIFY` goes to the same Postgres, and every API server is listening.
+The worker's hourly payment check ([[backend/frameworks/axum/05-what-real-products-need/045-background-jobs-3|Background Jobs 3]]) settles through the same `mark_succeeded`, so its payments reach the kitchen too, with no extra code: the worker's `NOTIFY` goes to the same Postgres, and every API server is listening.
 
 Listening, once per server:
 
@@ -135,6 +169,13 @@ WARN mama_put::kitchen::events: kitchen listener reconnected; screens will reloa
 The open stream ended, the next one began with a snapshot, and a cash payment a moment later arrived as `order.paid` on the new connection.
 
 That's the rule for any live feed: **the live feed is a convenience on top of the truth, never the truth itself.** The truth is the snapshot, read from Postgres. Events make the screen quick; the snapshot makes it right.
+
+## Seeing news cross servers
+<!-- bite: dfbf1c6d-dfb1-4b27-9ecb-adce7501f45a -->
+
+A payment on server B, a tablet on server A:
+
+![Server B's mark_succeeded runs pg_notify inside its transaction, with the payment, the paid order and the receipt job, so the kitchen news is sent only if the transaction commits and never on a rollback; Postgres delivers it to every LISTEN kitchen connection, including server A's one listener; A's listener passes it to A's hub and the hub to the tablet's stream; one LISTEN connection per server however many screens, and a reconnected listener sends Resync so every screen reloads from a snapshot](../../../images/ax-notify-servers.svg)
 
 ## Step 7: logging in from a browser stream
 <!-- bite: e284719d-6c50-4d5b-a615-71d527286823 -->
@@ -216,13 +257,13 @@ where
 }
 ```
 
-1. **Only a hash is stored**, like lesson 12's refresh tokens: a leaked table holds no usable tickets.
+1. **Only a hash is stored**, like [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]]' refresh tokens: a leaked table holds no usable tickets.
 2. **`DELETE ... RETURNING` uses the ticket up in one statement.** Two requests with one ticket can't both get in: one deletes the row, and the other finds nothing.
-3. **30 seconds** is plenty to open a stream, and little use to anyone who copies it from a log. Lesson 18's nightly cleanup deletes tickets that expired over an hour ago.
+3. **30 seconds** is plenty to open a stream, and little use to anyone who copies it from a log. [[backend/frameworks/axum/05-what-real-products-need/045-background-jobs-3|Background Jobs 3]]' nightly cleanup deletes tickets that expired over an hour ago.
 4. **Anyone logged in may have a ticket.** A ticket only says who you are; each stream checks what you may open. The kitchen stream wants `KitchenWatch`; Ada's order wants it to be hers.
 5. **`Query::try_from_uri`** reads the query string inside an extractor, the way `Query<T>` would in a handler.
 
-Our request logs show the path, not the query string (lesson 7's `request_span`), so tickets don't end up in our logs at all.
+Our request logs show the path, not the query string ([[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]]' `request_span`), so tickets don't end up in our logs at all.
 
 The routes, in `src/kitchen/mod.rs`:
 
@@ -250,6 +291,13 @@ where
 ```
 
 merged into v2 in `src/lib.rs` with `.merge(kitchen::router().layer(http::no_store()))`: a ticket is a secret, and must not be kept anywhere.
+
+## Seeing a ticket used once
+<!-- bite: e5485857-ec39-47c4-a059-e2300294413a -->
+
+How a browser opens the kitchen stream without its token in the URL:
+
+![The page POSTs /v2/stream-tickets with its normal Authorization header and gets a 32-byte ticket that lives 30 seconds, stored only as its hash; EventSource opens /v2/kitchen/stream?ticket=... because it cannot send headers; StreamTicket DELETEs the hashed row RETURNING who it was issued to, so the first opener wins and a second try with the same ticket is 401; the kitchen stream then checks KitchenWatch, 403 for a customer, and request logs show the path without the query, so tickets stay out of logs](../../../images/ax-stream-ticket.svg)
 
 ## Step 8: a WebSocket for Ada's order
 <!-- bite: 76b63abc-8994-41b0-8d6f-5eba718ebc85 -->
@@ -315,7 +363,7 @@ async fn close(mut socket: WebSocket, why: &'static str) {
 ```
 
 1. **`WebSocketUpgrade`** is an extractor: it checks the request really asks to upgrade. The handler answers with `upgrade.on_upgrade(...)`, which sends `101 Switching Protocols` and, once the connection has switched, runs `watch` with the socket.
-2. **Everything that can refuse happens before the upgrade**: the ticket, and `orders.get(id, who)`, which hides Bayo's view of Ada's order as a 404 (lesson 13). Once the connection has switched, it's no longer HTTP: there's no status code left to send.
+2. **Everything that can refuse happens before the upgrade**: the ticket, and `orders.get(id, who)`, which hides Bayo's view of Ada's order as a 404 ([[backend/frameworks/axum/04-who-can-do-what/033-authorization-2|Authorization 2]]). Once the connection has switched, it's no longer HTTP: there's no status code left to send.
 3. **After the upgrade, our layers are gone.** The 101 went through them, but the WebSocket itself is outside HTTP, so no timeout, no logging per message, no problem details. Everything `watch` needs, it must do itself.
 4. **`tokio::select!`** waits for whichever comes first: an event from the hub, or a message from the phone. We must keep reading the socket even though Ada's app sends nothing, because that's how we notice it leaving, and Axum answers the phone's pings while we read.
 5. **`status == Collected` closes the socket.** Nothing more will happen to the order, so we say goodbye properly with a close frame, and the task ends.
@@ -344,11 +392,11 @@ One catch: when `EventSource` reconnects by itself, it uses the same URL, with a
 ## Step 10: testing
 <!-- bite: 06e9bf25-9892-45a2-b92a-969dfad272ef -->
 
-Lesson 16's `TestApp` now builds a `Kitchen` and starts its listener, on the test's own database, so `NOTIFY` works in tests exactly as in production. `tests/kitchen.rs` has three tests.
+[[backend/frameworks/axum/04-who-can-do-what/038-testing-1|Testing 1]]' `TestApp` now builds a `Kitchen` and starts its listener, on the test's own database, so `NOTIFY` works in tests exactly as in production. `tests/kitchen.rs` has three tests.
 
 **Tickets**: a cook's ticket opens the kitchen stream once and then gets 401, a made-up one gets 401, and a customer's gets 403.
 
-**The SSE stream, through the whole app**. `send` from lesson 16 reads the whole body, and a stream never finishes, so this test reads it a piece at a time:
+**The SSE stream, through the whole app**. `send` from [[backend/frameworks/axum/04-who-can-do-what/038-testing-1|Testing 1]] reads the whole body, and a stream never finishes, so this test reads it a piece at a time:
 
 ```rust
 /// The next whole event on an SSE stream (they end with a blank line), skipping keep-alive comments.
@@ -441,45 +489,36 @@ There's also a unit test in `stream.rs`: a screen that never reads, sent 100 eve
 cargo test
 ```
 
-69 tests, all passing.
+All passing.
 
 ## The Rust in this lesson
 <!-- bite: 1a82808a-3064-4bfa-80e1-7df9cb522b66 -->
 
-1. **`Sse::new(stream).keep_alive(...)`** and **`Event::default().event(...).json_data(...)`**: An SSE response from any stream of events, with heartbeats.
-2. **`impl Stream<Item = ...>` in a return type**: "some stream of these", without naming its long, real type.
-3. **`tokio::sync::broadcast`**: One sender, many receivers, each getting every message. A receiver too far behind gets `Lagged`; the sender never waits.
-4. **`BroadcastStream`**: A broadcast receiver as a `Stream`, so stream tools work on it.
-5. **`map_while`**: Passes items through until its closure returns `None`, then ends the stream.
-6. **`tokio_stream::once(x).chain(rest)`**: A stream of one item, then all of another.
-7. **`Infallible`**: The error type for things that can't fail. There are no values of it.
-8. **Cleaning up by `Drop`**: A closed connection drops the stream, which drops the receiver, which unsubscribes it. No unsubscribe code at all.
-9. **`#[serde(tag = "type")]`**: An enum written as JSON with a field saying which variant it is.
-10. **`PgListener`** and **`try_recv`**: A connection that receives `NOTIFY` messages; `Ok(None)` means it reconnected and messages may have been lost.
-11. **`WebSocketUpgrade`** and **`on_upgrade`**: Accept the upgrade, then run a task with the socket once it's switched.
-12. **`tokio::select!` in a loop**: Wait for whichever of several things happens first, again and again.
-13. **Match guards on enum variants**, `Ok(KitchenEvent::Status { id, status: s }) if id == order.id`: Match a variant and check a condition in one arm. Arms are tried in order, so the catch-all `Ok(_)` comes last.
-14. **`Query::try_from_uri`**: The `Query` extractor's parsing, used by hand inside an extractor of our own.
-15. **Async closures**, `async || { ... }`: A closure that can `.await` inside.
+1. **`PgListener`** and **`try_recv`**: A connection that receives `NOTIFY` messages; `Ok(None)` means it reconnected and messages may have been lost.
+2. **`WebSocketUpgrade`** and **`on_upgrade`**: Accept the upgrade, then run a task with the socket once it's switched.
+3. **`tokio::select!` in a loop**: Wait for whichever of several things happens first, again and again.
+4. **Match guards on enum variants**, `Ok(KitchenEvent::Status { id, status: s }) if id == order.id`: Match a variant and check a condition in one arm. Arms are tried in order, so the catch-all `Ok(_)` comes last.
+5. **`Query::try_from_uri`**: The `Query` extractor's parsing, used by hand inside an extractor of our own.
+6. **Async closures**, `async || { ... }`: A closure that can `.await` inside.
+7. **`DELETE ... RETURNING` as a one-use ticket**: Delete and read back in one statement, so two requests with one ticket can't both win.
+
+(`Sse`, `broadcast`, `BroadcastStream`, `map_while`, `Infallible`, clean-up by `Drop` and `#[serde(tag = "type")]` are [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]'.)
 
 ## Your project so far
 <!-- bite: 414275c7-4bf3-47f0-a025-34dccd6a689e -->
 
 ```text
 mama-put/
-├── Cargo.toml                    ← axum "ws"; tokio-stream (sync); futures; tokio-tungstenite (dev)
 ├── migrations/
 │   └── 0013_stream_tickets.sql   ← NEW: one-use, 30-second stream tickets (hashed)
 ├── src/
 │   ├── main.rs                   ← a Kitchen (hub + pool) in the state; the listener task
 │   ├── lib.rs                    ← kitchen routes in v2, with no_store
-│   ├── kitchen/                  ← NEW
+│   ├── kitchen/
 │   │   ├── mod.rs                ← Kitchen; the three routes
-│   │   ├── events.rs             ← KitchenOrder, KitchenEvent, announce (NOTIFY), the Hub, listen (LISTEN), Resync
-│   │   ├── stream.rs             ← GET /v2/kitchen/stream: subscribe, snapshot, live events, keep-alive
+│   │   ├── events.rs             ← announce (NOTIFY), listen (LISTEN), Resync
 │   │   ├── live.rs               ← GET /v2/orders/{id}/live: a WebSocket per customer's order
 │   │   └── tickets.rs            ← POST /v2/stream-tickets; StreamTicket, used up in one DELETE
-│   ├── auth/policy.rs            ← KitchenWatch, for staff and admins
 │   ├── orders/store.rs           ← set_status and mark_paid announce in their transactions
 │   ├── payments/store.rs         ← mark_succeeded announces "paid" in its transaction
 │   └── maintenance.rs            ← the nightly cleanup deletes old tickets
@@ -489,75 +528,105 @@ mama-put/
     └── permissions.rs            ← a row for stream tickets
 ```
 
+Only the new or changed files of this part are shown. The stream and hub are [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]'.
+
 ## Common mistakes
 <!-- bite: c13bad8f-629d-485c-9ed8-eaf61fdbc08a -->
 
-1. **Reading the snapshot before subscribing.** An event in between is lost. Subscribe first.
-2. **No snapshot, only events.** One missed event and the screen is wrong until someone reloads it. Start every connection from the truth.
-3. **No heartbeat.** Proxies close quiet connections. Send a comment every 25 seconds.
-4. **Waiting for slow screens.** One bad connection freezes everyone's feed. Let them lag, and cut them off.
-5. **Announcing outside the transaction.** The kitchen hears of a payment that then rolls back. `NOTIFY` in the same transaction.
-6. **Access tokens in URLs.** They end up in logs and history. Use one-use tickets.
-7. **Refusing after the upgrade.** There's no status code left to send. Check everything before `on_upgrade`.
-8. **Not reading a WebSocket you only write to.** You never notice the other side leave.
-9. **A listener per screen.** A hundred screens, a hundred database connections. One per server, and a hub.
-10. **Treating the live feed as the truth.** It's a convenience; the snapshot is the truth.
+1. **Announcing outside the transaction.** The kitchen hears of a payment that then rolls back. `NOTIFY` in the same transaction.
+2. **Access tokens in URLs.** They end up in logs and history. Use one-use tickets.
+3. **Refusing after the upgrade.** There's no status code left to send. Check everything before `on_upgrade`.
+4. **Not reading a WebSocket you only write to.** You never notice the other side leave.
+5. **A listener per screen.** A hundred screens, a hundred database connections. One per server, and a hub.
+6. **Treating the live feed as the truth.** It's a convenience; the snapshot is the truth.
+
+(Reading the snapshot before subscribing, no snapshot, no heartbeat, and waiting for slow screens are [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]'.)
 
 ## Check your understanding
 <!-- bite: 3a5cd768-4763-4da3-86b5-f1fca3b6a304 -->
 
-1. Why is SSE right for the kitchen screen, and when would you pick a WebSocket?
-2. Why does the stream subscribe to the hub *before* reading the snapshot?
-3. A tablet's Wi-Fi drops for 20 seconds and two orders are paid. How does the screen end up right?
-4. What happens to a screen that falls more than 64 events behind, and why not just wait for it?
-5. Server B settles a payment; the tablet is on server A. Follow the news from B to the tablet.
-6. Why is `NOTIFY` inside the payment's transaction better than publishing after it commits?
-7. Why can't the kitchen page just send its access token, and what does the ticket fix?
-8. Why must the WebSocket handler check the order belongs to Ada *before* calling `on_upgrade`?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="54d85a9b" -->
+   Server B settles a payment; the tablet is on server A. Follow the news from B to the tablet.
 
-1. The screen only listens, and SSE is one-way, plain HTTP, and reconnects by itself. A WebSocket is for when both sides talk, or when one connection should carry many kinds of message, as mobile apps often want.
-2. So nothing falls between them. Subscribed first, an event that happens while the snapshot is being read waits in the receiver and is sent right after it.
-3. `EventSource` reconnects (after the 3 seconds `retry` asked for, with a new ticket), and every connection starts with a snapshot of all open, paid orders from Postgres. The two orders are in it.
-4. Its next read gets `Lagged`, its stream ends, and it reconnects to a fresh snapshot. Waiting for it would hold up every other screen on the server, because they all share one sender.
-5. B's `mark_succeeded` runs `pg_notify` inside its transaction. When it commits, Postgres sends the message to every connection listening on `kitchen`, including server A's listener. A's listener passes it to A's hub, and the hub to the tablet's stream.
-6. Because the message is sent only if the transaction commits. Publishing after the commit can fail or be forgotten; publishing before it can announce a payment that then rolls back. Inside the transaction, the news and the payment can't disagree.
-7. `EventSource` and the browser's `WebSocket` can't send headers, and a token in the URL ends up in logs and history. A ticket is in the URL instead, but it lasts 30 seconds, works once, and is stored only as a hash.
-8. Because after the upgrade the connection isn't HTTP any more, so there's no way to send a 404. Every refusal has to happen while it's still a request.
+   <details><summary>Answer</summary>
 
-</details>
+   B's `mark_succeeded` runs `pg_notify` inside its transaction. When it commits, Postgres sends the message to every connection listening on `kitchen`, including server A's listener. A's listener passes it to A's hub, and the hub to the tablet's stream.
+
+   </details>
+
+2. <!-- q: open id="2a8342e5" -->
+   Why is `NOTIFY` inside the payment's transaction better than publishing after it commits?
+
+   <details><summary>Answer</summary>
+
+   Because the message is sent only if the transaction commits. Publishing after the commit can fail or be forgotten; publishing before it can announce a payment that then rolls back. Inside the transaction, the news and the payment can't disagree.
+
+   </details>
+
+3. <!-- q: mcq id="0e3ae697" -->
+   Server A's listener connection drops and sqlx remakes it. What happens to its screens?
+
+   - [x] The listener sends `Resync`, every stream ends, and each screen reconnects to a fresh snapshot
+   - [ ] The hub replays the missed events from its 64-event buffer
+   - [ ] Screens keep waiting until the next paid order
+   - [ ] The server exits so the load balancer moves the tablets
+
+   <details><summary>Answer</summary>
+
+   `try_recv` answers `Ok(None)` — back, but anything sent meanwhile is gone. So the listener sends `Resync`, streams end, and every screen reconnects to a snapshot. The live feed is a convenience on top of the truth, never the truth itself.
+
+   </details>
+
+4. <!-- q: open id="f38c9950" -->
+   Why can't the kitchen page just send its access token, and what does the ticket fix?
+
+   <details><summary>Answer</summary>
+
+   `EventSource` and the browser's `WebSocket` can't send headers, and a token in the URL ends up in logs and history. A ticket is in the URL instead, but it lasts 30 seconds, works once, and is stored only as a hash.
+
+   </details>
+
+5. <!-- q: open id="9f255098" -->
+   Why must the WebSocket handler check the order belongs to Ada *before* calling `on_upgrade`?
+
+   <details><summary>Answer</summary>
+
+   Because after the upgrade the connection isn't HTTP any more, so there's no way to send a 404. Every refusal has to happen while it's still a request.
+
+   </details>
 
 ## Practice
 <!-- bite: 0d22a6e0-5d35-41d2-9d83-5362c5b90e3c -->
 
 1. Add an `order.ready` sound to the kitchen page from step 9, and make the page get a new ticket and reconnect on `error`.
-2. Send the screen count, `hub.screens()`, in a log line every minute. Lesson 37 turns it into a graph.
-3. Add a `customer` view to the WebSocket's messages: the dish name, read once at the start.
-4. Write a test that a payment's transaction rolling back sends no `order.paid`. (Hint: call `kitchen::announce` in a transaction you roll back, and check the stream gets nothing within a second.)
-5. Make the kitchen stream end after 30 minutes on purpose, so screens get a fresh snapshot now and then even if every event arrived.
+2. Add a `customer` view to the WebSocket's messages: the dish name, read once at the start.
+3. Write a test that a payment's transaction rolling back sends no `order.paid`. (Hint: call `kitchen::announce` in a transaction you roll back, and check the stream gets nothing within a second.)
 
-**Done when** `curl -N` with a staff ticket shows a snapshot and then `order.paid` the moment an order is paid on any server; a quiet stream gets a `:` every 25 seconds; a customer's ticket gets 403; Ada's WebSocket shows her order move to collected and then closes; killing the listener's connection makes screens reload; and `cargo test` runs 69 tests and passes.
+**Done when** `curl -N` with a staff ticket shows a snapshot and then `order.paid` the moment an order is paid on any server; a second open with the same ticket gets 401 and a customer's ticket gets 403; Ada's WebSocket shows her order move to collected and then closes; killing the listener's connection makes screens reload; and `cargo test` passes.
 
 ## Before moving on
 <!-- bite: d4ea8150-a70c-4d02-b200-2739042786d6 -->
 
-Part 4 is done. Mama Put takes payments and sends webhooks, does its slow work in the background, keeps the menu fast and honest, and now tells the kitchen and the customer the moment anything changes, on every server, without a single event that a rollback could make untrue.
+Every server now hears every order the moment it is paid, and no screen can be told about a payment that rolled back. Ada's app follows her own order live as well.
 
-So far every client has spoken REST. Part 5 looks at other ways to talk to the same system, starting with a phone team who'd like to ask for exactly the fields they need, in one request: GraphQL.
+One conversation is still one-way. Tunde, Mama's rider, is outside Ada's estate and cannot find the gate — and with SSE he has no way to type back. That needs a connection both sides talk on.
+
+**Next:** [[backend/frameworks/axum/05-what-real-products-need/054-websockets-1|WebSockets 1]]. A chat between Ada and her rider: checks before the upgrade, a typed message protocol, messages numbered once, and heartbeats.
 
 ## Related
 <!-- bite: a3c34873-4736-42f9-9299-8d87462e0456 -->
 
-- [[backend/frameworks/axum/06-other-ways-to-talk/056-graphql-1|Next: GraphQL]]
-- [[backend/frameworks/net-http/05-what-real-products-need/048-real-time-1|The same lesson in net/http]] — Redis pub/sub, and a hand-written select loop
-- [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs]] — the other place `LISTEN`/`NOTIFY` works for us
-- [[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication]] — tokens, and why they stay out of URLs
+- [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Previous: Real-time Updates 1]]
+- [[backend/frameworks/axum/05-what-real-products-need/054-websockets-1|Next: WebSockets 1]]
+- [[backend/frameworks/net-http/05-what-real-products-need/049-real-time-2|The same lesson in net/http]] — Redis pub/sub across servers, instead of Postgres `NOTIFY`
+- [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] — the other place `LISTEN`/`NOTIFY` works for us
+- [[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]] — tokens, and why they stay out of URLs
 
 ## About this lesson
 <!-- bite: e4ac0b55-1427-4183-9162-42f107c91e6d -->
 
-**Level:** Advanced. Lesson 20 of the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.85 or later (built and checked with 1.96), Axum 0.8 with `ws`, tokio-stream 0.1, sqlx 0.9 and tokio-tungstenite 0.29. Covers choosing between polling, SSE and WebSockets, the SSE format, an `Sse` stream that subscribes before its snapshot, keep-alive comments, clean-up by `Drop`, a broadcast hub that cuts off lagging screens, Postgres `NOTIFY` sent inside the transaction that made the news true and one `LISTEN` per server with a resync after reconnecting, one-use hashed stream tickets, a WebSocket handler that refuses before upgrading and follows one order, the browser's side, and testing a stream through the whole app and a WebSocket on a real port.
-
-Split from the old lesson *Real-time Updates* on 2026-12-10 into 2 parts, without re-checking the content; this is part 2. Earlier parts: [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1: A Stream for the Kitchen]].
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What a stream ticket is" bite, pictures, tagged quiz split from part 1, stale "lesson N" mentions now named links, `**Next:**` hand-off repointed to WebSockets 1, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 53, part 2 of 2 on real-time updates, in [[backend/frameworks/axum/index|Axum]]. Written for Rust 1.85 or later (built and checked with 1.96), Axum 0.8 with `ws`, tokio-stream 0.1, sqlx 0.9 and tokio-tungstenite 0.29. Covers Postgres `NOTIFY` sent inside the transaction that made the news true and one `LISTEN` per server with a resync after reconnecting, one-use hashed stream tickets, a WebSocket handler that refuses before upgrading and follows one order, the browser's side, and testing a stream through the whole app and a WebSocket on a real port.
+- **Written:** split from the old lesson *Real-time Updates* on 2026-12-10 into 2 parts; this is part 2. Brought to the standard on 2026-12-12. Earlier part: [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1: A Stream for the Kitchen]].

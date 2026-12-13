@@ -1,0 +1,69 @@
+<svg role="img" width="581pt" height="360pt"
+ viewBox="0.00 0.00 581.00 360.00" xmlns="http://www.w3.org/2000/svg">
+<title>cache-aside in Rust: Cache::get_or_load asks Redis first; a hit answers from the copy in about 3 ms; a miss joins the key line, the first request loads from Postgres (about 32 ms), writes the copy with a 10 second TTL plus jitter, and answers; if Redis is down every read is a logged miss and Postgres answers, so the menu is slower, never wrong</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 342.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-342.41 563.23,-342.41 563.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M236.48,-324.41C236.48,-324.41 154.12,-324.41 154.12,-324.41 148.12,-324.41 142.12,-318.41 142.12,-312.41 142.12,-312.41 142.12,-300.41 142.12,-300.41 142.12,-294.41 148.12,-288.41 154.12,-288.41 154.12,-288.41 236.48,-288.41 236.48,-288.41 242.48,-288.41 248.48,-294.41 248.48,-300.41 248.48,-300.41 248.48,-312.41 248.48,-312.41 248.48,-318.41 242.48,-324.41 236.48,-324.41"/>
+<text xml:space="preserve" text-anchor="middle" x="195.3" y="-300.81" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /v2/menu</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M281.85,-255.41C281.85,-255.41 108.75,-255.41 108.75,-255.41 102.75,-255.41 96.75,-249.41 96.75,-243.41 96.75,-243.41 96.75,-231.41 96.75,-231.41 96.75,-225.41 102.75,-219.41 108.75,-219.41 108.75,-219.41 281.85,-219.41 281.85,-219.41 287.85,-219.41 293.85,-225.41 293.85,-231.41 293.85,-231.41 293.85,-243.41 293.85,-243.41 293.85,-249.41 287.85,-255.41 281.85,-255.41"/>
+<text xml:space="preserve" text-anchor="middle" x="195.3" y="-231.81" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Cache::get_or_load(key, 10 s)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M195.3,-287.81C195.3,-280.83 195.3,-272.65 195.3,-264.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="198.1,-265.18 195.3,-257.18 192.5,-265.18 198.1,-265.18"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M84.6,-176.16C84.6,-176.16 12,-176.16 12,-176.16 6,-176.16 0,-170.16 0,-164.16 0,-164.16 0,-151.08 0,-151.08 0,-145.08 6,-139.08 12,-139.08 12,-139.08 84.6,-139.08 84.6,-139.08 90.6,-139.08 96.6,-145.08 96.6,-151.08 96.6,-151.08 96.6,-164.16 96.6,-164.16 96.6,-170.16 90.6,-176.16 84.6,-176.16"/>
+<text xml:space="preserve" text-anchor="middle" x="48.3" y="-158.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">hit: the copy</text>
+<text xml:space="preserve" text-anchor="middle" x="48.3" y="-145.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(about 3 ms)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M162.31,-218.95C141.13,-207.74 113.41,-193.08 90.61,-181.01"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="92.17,-178.67 83.79,-177.4 89.55,-183.62 92.17,-178.67"/>
+<text xml:space="preserve" text-anchor="middle" x="144.1" y="-192.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">found</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M256.73,-176.16C256.73,-176.16 133.88,-176.16 133.88,-176.16 127.88,-176.16 121.88,-170.16 121.88,-164.16 121.88,-164.16 121.88,-151.08 121.88,-151.08 121.88,-145.08 127.88,-139.08 133.88,-139.08 133.88,-139.08 256.73,-139.08 256.73,-139.08 262.73,-139.08 268.73,-145.08 268.73,-151.08 268.73,-151.08 268.73,-164.16 268.73,-164.16 268.73,-170.16 262.73,-176.16 256.73,-176.16"/>
+<text xml:space="preserve" text-anchor="middle" x="195.3" y="-158.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">miss: join the key line</text>
+<text xml:space="preserve" text-anchor="middle" x="195.3" y="-145.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first in line loads</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M195.3,-219.15C195.3,-209.38 195.3,-196.95 195.3,-185.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="198.1,-186.16 195.3,-178.16 192.5,-186.16 198.1,-186.16"/>
+<text xml:space="preserve" text-anchor="middle" x="213.3" y="-192.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">missing</text>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M533.23,-176.16C533.23,-176.16 305.38,-176.16 305.38,-176.16 299.38,-176.16 293.38,-170.16 293.38,-164.16 293.38,-164.16 293.38,-151.08 293.38,-151.08 293.38,-145.08 299.38,-139.08 305.38,-139.08 305.38,-139.08 533.23,-139.08 533.23,-139.08 539.23,-139.08 545.23,-145.08 545.23,-151.08 545.23,-151.08 545.23,-164.16 545.23,-164.16 545.23,-170.16 539.23,-176.16 533.23,-176.16"/>
+<text xml:space="preserve" text-anchor="middle" x="419.3" y="-158.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Redis down: 200 ms timeout, no retries</text>
+<text xml:space="preserve" text-anchor="middle" x="419.3" y="-145.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logged miss, Postgres answers</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M245.85,-218.86C279.16,-207.29 322.97,-192.07 358.22,-179.83"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="358.92,-182.55 365.56,-177.28 357.08,-177.26 358.92,-182.55"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M373.35,-106.08C373.35,-106.08 239.25,-106.08 239.25,-106.08 233.25,-106.08 227.25,-100.08 227.25,-94.08 227.25,-94.08 227.25,-81 227.25,-81 227.25,-75 233.25,-69 239.25,-69 239.25,-69 373.35,-69 373.35,-69 379.35,-69 385.35,-75 385.35,-81 385.35,-81 385.35,-94.08 385.35,-94.08 385.35,-100.08 379.35,-106.08 373.35,-106.08"/>
+<text xml:space="preserve" text-anchor="middle" x="306.3" y="-88.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres</text>
+<text xml:space="preserve" text-anchor="middle" x="306.3" y="-75.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(about 32 ms first time)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M224.75,-138.55C238.3,-130.25 254.53,-120.29 268.93,-111.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="270.06,-114.05 275.42,-107.48 267.13,-109.28 270.06,-114.05"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M434.85,-36C434.85,-36 177.75,-36 177.75,-36 171.75,-36 165.75,-30 165.75,-24 165.75,-24 165.75,-12 165.75,-12 165.75,-6 171.75,0 177.75,0 177.75,0 434.85,0 434.85,0 440.85,0 446.85,-6 446.85,-12 446.85,-12 446.85,-24 446.85,-24 446.85,-30 440.85,-36 434.85,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="306.3" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">write the copy, TTL 10 s + up to a tenth jitter</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M306.3,-68.44C306.3,-61.41 306.3,-53.21 306.3,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="309.1,-45.73 306.3,-37.73 303.5,-45.73 309.1,-45.73"/>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M389.31,-138.55C375.52,-130.25 359,-120.29 344.35,-111.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="346.02,-109.2 337.72,-107.47 343.13,-114 346.02,-109.2"/>
+</g>
+</g>
+</svg>

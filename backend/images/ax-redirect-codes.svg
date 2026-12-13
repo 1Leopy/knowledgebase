@@ -1,0 +1,42 @@
+<svg role="img" width="674pt" height="153pt"
+ viewBox="0.00 0.00 674.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>GET /l/{code}: a code of the wrong shape or one never made is 404 with a small HTML page; a disabled link or a promo past its end date is 410 Gone, pointing at todays menu; anything else is a hand-built 302 Found with Location and Cache-Control no-store, so the next click comes back to us; 301 would let the browser remember it and skip us</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 655.6,-135.41 655.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M364.48,-117.41C364.48,-117.41 249.12,-117.41 249.12,-117.41 243.12,-117.41 237.12,-111.41 237.12,-105.41 237.12,-105.41 237.12,-92.33 237.12,-92.33 237.12,-86.33 243.12,-80.33 249.12,-80.33 249.12,-80.33 364.48,-80.33 364.48,-80.33 370.48,-80.33 376.48,-86.33 376.48,-92.33 376.48,-92.33 376.48,-105.41 376.48,-105.41 376.48,-111.41 370.48,-117.41 364.48,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="306.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /l/4c92</text>
+<text xml:space="preserve" text-anchor="middle" x="306.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">shaped like a code?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M177.6,-37.08C177.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 177.6,0 177.6,0 183.6,0 189.6,-6 189.6,-12 189.6,-12 189.6,-25.08 189.6,-25.08 189.6,-31.08 183.6,-37.08 177.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="94.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404 + HTML page</text>
+<text xml:space="preserve" text-anchor="middle" x="94.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">wrong shape, or never made</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M257.63,-79.7C226.19,-68.09 185.28,-52.97 152.33,-40.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="153.6,-38.28 145.12,-38.13 151.66,-43.53 153.6,-38.28"/>
+<text xml:space="preserve" text-anchor="middle" x="245.74" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">no / unknown</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M386.98,-37.08C386.98,-37.08 226.62,-37.08 226.62,-37.08 220.62,-37.08 214.62,-31.08 214.62,-25.08 214.62,-25.08 214.62,-12 214.62,-12 214.62,-6 220.62,0 226.62,0 226.62,0 386.98,0 386.98,0 392.98,0 398.98,-6 398.98,-12 398.98,-12 398.98,-25.08 398.98,-25.08 398.98,-31.08 392.98,-37.08 386.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="306.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">410 Gone + HTML page</text>
+<text xml:space="preserve" text-anchor="middle" x="306.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">disabled, or past expires_at</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M306.8,-79.7C306.8,-70.01 306.8,-57.89 306.8,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="309.6,-47.12 306.8,-39.12 304,-47.12 309.6,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="321.8" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">ended</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M625.6,-37.08C625.6,-37.08 436,-37.08 436,-37.08 430,-37.08 424,-31.08 424,-25.08 424,-25.08 424,-12 424,-12 424,-6 430,0 436,0 436,0 625.6,0 625.6,0 631.6,0 637.6,-6 637.6,-12 637.6,-12 637.6,-25.08 637.6,-25.08 637.6,-31.08 631.6,-37.08 625.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="530.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">302 Found, Location: destination</text>
+<text xml:space="preserve" text-anchor="middle" x="530.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Cache&#45;Control: no&#45;store</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M358.75,-79.7C392.11,-68.04 435.57,-52.84 470.45,-40.64"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="471.07,-43.39 477.7,-38.11 469.22,-38.11 471.07,-43.39"/>
+<text xml:space="preserve" text-anchor="middle" x="440.09" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">live</text>
+</g>
+</g>
+</svg>

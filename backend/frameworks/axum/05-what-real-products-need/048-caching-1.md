@@ -4,31 +4,36 @@ id: 67643dcb-c8df-4592-90b7-8741e12295df
 
 # Caching with Redis 1: Cache-Aside, at the Right Layer
 
-**Caching means keeping a copy of an answer, so the next person who asks the same question gets the copy instead of the server working it out again.** It makes reads fast and saves the database, and it has one danger: a copy can be out of date. So a good cache has two parts, keeping copies and keeping them honest. In Mama Put, the menu is kept in Redis for ten seconds, every edit makes the old copies unreachable at once, and a broken cache only makes the app slower, never wrong.
+Every phone that opens Mama Put asks for the menu, and every time Postgres works it out again — the same rows, sorted the same way, hundreds of times a minute at lunchtime. How do we keep the answer ready, so the next phone gets a copy instead of making the database work again? And how do we keep that copy honest, when the menu changes?
 
 ## Before you start
 <!-- bite: f8a351a4-ae7b-4449-826e-77db743d5c46 -->
 
 You should have:
 
-1. Finished [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|lesson 18]], so the worker runs jobs and `cargo test` runs 60 tests.
+1. Finished [[backend/frameworks/axum/05-what-real-products-need/045-background-jobs-3|Background Jobs 3]], so the worker runs jobs (its photo job will need to clear the cache too), and `cargo test` passes.
 2. Docker, or Redis installed on your computer.
 
 After this lesson you will be able to:
 
 1. Decide what to cache, and how old a copy may be, for each kind of data.
-2. Write a cache-aside helper that survives Redis being down and turns a stampede into one query.
-3. Keep the cache honest with generations, and know why every copy still needs a TTL.
-4. Use HTTP caching (`ETag`, 304, `Cache-Control`) so phones often don't download the menu at all.
-5. Share rate limits across every copy of the app, with a fallback.
-6. Say what must never go in a cache, and test the cache.
+2. Run two Redis servers apart — one for copies that may be thrown away, one for counters that may not.
+3. Write a cache-aside helper that survives Redis being down and turns a stampede into one query.
+4. Cache the data in the service, never the whole response, so every version still shapes its own answer.
+
+## What a cache is
+<!-- bite: ca718fa8-bc0b-4820-a2d8-acf373220dba -->
+
+**Caching means keeping a copy of an answer, so the next person who asks the same question gets the copy instead of the server working it out again.** It makes reads fast and saves the database, and it has one danger: a copy can be out of date. So a good cache has two parts, keeping copies and keeping them honest. In Mama Put, the menu is kept in Redis for ten seconds, every edit makes the old copies unreachable at once, and a broken cache only makes the app slower, never wrong.
+
+This is part 1 of 2. Here we decide what may be cached and how stale is acceptable, and build the cache-aside helper. [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2]] keeps the copies honest with generations, saves the download with HTTP caching, and shares the rate limits.
 
 ## Where we stopped
 <!-- bite: 22759627-d561-43a4-9df6-5d4a85aed378 -->
 
 Lunchtime at Mama Put. Every phone that opens the app asks for the menu, and every time, Postgres works it out again: the same rows, sorted the same way, hundreds of times a minute. The menu changes a few times a day.
 
-And lesson 14 left a known weakness: the login limit lives in each copy of the app's memory. Run three copies (lesson 38 will), and a guessing program gets three times the tries. Restart one, and its counts are gone.
+And [[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security 1]] left a known weakness: the login limit lives in each copy of the app's memory. Run three copies, and a guessing program gets three times the tries. Restart one, and its counts are gone. Part 2 shares those counts.
 
 ## Think of it like this
 <!-- bite: fda8a4f2-ec5f-4303-b652-8c8532889754 -->
@@ -51,7 +56,8 @@ The board is the cache. Rubbing it off is invalidation. Rewriting it every so of
 5. **Invalidation**: This is making sure old copies stop being used once the real data changes.
 6. **Stampede**: This is many requests missing the same key at the same moment, and all of them asking the database at once.
 7. **Eviction**: This is the cache throwing copies away to make room when its memory is full.
-8. **`ETag`**: This is a short fingerprint of a response's body, sent as a header. A client that already has a copy sends it back in `If-None-Match`, and if nothing changed, the answer is **304 Not Modified** with no body.
+
+(`ETag`, 304 and `Cache-Control` are [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2]]' terms.)
 
 ## Step 1: what to cache, and how stale is OK
 <!-- bite: faeb31b1-637e-42db-86c5-d69eede18296 -->
@@ -64,11 +70,11 @@ A cache is a deliberate lie: "this is the answer", when really it's "this *was* 
 | `portionsLeft` | Very | Every order | About 10 seconds | Yes, with a short TTL |
 | One customer's orders | A little | Often | Not at all | No |
 | An order's payment status | Sometimes | Once | Not at all | No |
-| The OpenAPI document | Rarely | Every deploy | Until the next deploy | Already built into the program (lesson 11) |
+| The OpenAPI document | Rarely | Every deploy | Until the next deploy | Already built into the program ([[backend/frameworks/axum/03-designing-the-api-properly/027-api-docs-1|API Docs 1]]) |
 
 The tricky one is `portionsLeft`. It changes every time someone orders. If the cache says "3 left" when really there's 1, is that dangerous?
 
-No, and the reason matters. **The cache can show an old number; an order can't use one.** Placing an order runs lesson 8's guarded `UPDATE ... WHERE portions_left >= $2` on the real database. If the cached menu said 3 and there's really 1, Ada's order for 2 is refused, correctly, with `not-enough-portions`. The cache is for *showing*; decisions are made against Postgres.
+No, and the reason matters. **The cache can show an old number; an order can't use one.** Placing an order runs [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]' guarded `UPDATE ... WHERE portions_left >= $2` on the real database. If the cached menu said 3 and there's really 1, Ada's order for 2 is refused, correctly, with `not-enough-portions`. The cache is for *showing*; decisions are made against Postgres.
 
 So: cache the menu for 10 seconds, and clear it at once when staff edit a dish. Don't cache orders at all.
 
@@ -88,7 +94,7 @@ docker run -d --name mama-put-limits -p 6381:6379 redis:7 \
 2. **`--maxmemory-policy allkeys-lru`** for the cache: when full, delete the **l**east **r**ecently **u**sed keys. **`noeviction`** for the limits: when full, refuse new keys, and never delete one.
 3. **`--save ""`**: don't write to disk. If either restarts empty, that's fine: the cache fills up again in seconds, and the limits start a new minute.
 
-That's the general rule: **keep things you can't lose apart from things you can.** (The other subjects in this vault have a third Redis already, for their job queues. Ours are in Postgres, from lesson 18.)
+That's the general rule: **keep things you can't lose apart from things you can.** (The other subjects in this vault have a third Redis already, for their job queues. Ours are in Postgres, from [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]].)
 
 In `.env`:
 
@@ -312,6 +318,13 @@ impl Cache {
 
 (`MemoryStore`, in `src/cache/memory.rs`, is the same three methods over a `HashMap` behind a `Mutex`, for tests.)
 
+## Seeing cache-aside
+<!-- bite: f6008fab-2d89-45b0-9e52-470393b175b5 -->
+
+One menu read, hit and miss:
+
+![Cache-aside: ask Redis first; a hit answers from the copy in about 3 ms; a miss asks Postgres (about 32 ms the first time), keeps a copy for 10 seconds, then answers; if Redis is down every read is a miss, logged, and Postgres answers, so the menu is slower, never wrong](../../../images/ax-cache-aside.svg)
+
 Three protections are built in, each for a real failure.
 
 **1. Redis down means slower, not broken.** `read` turns any error into a miss, with a log line; `write` and `bump` log and carry on. So when Redis can't be reached, every request goes to Postgres, exactly as before this lesson. The only cost is time.
@@ -322,6 +335,13 @@ This line is where Rust differs most from Go. Go's version of this helper had a 
 
 `std::sync::Mutex` guards the map of lines, because it's held for a moment and never across an `.await`. `tokio::sync::Mutex` is each line, because it *is* held across `.await`: the whole load happens while it's locked. `leave_line` removes a line when nobody else holds it. `Arc::strong_count` counts the map's copy and ours, so 2 means nobody else is waiting.
 
+## Seeing the line
+<!-- bite: bafcc07f-0ff2-411a-968b-f206e9a18796 -->
+
+The stampede at 12:30, with and without the line:
+
+![200 requests miss the menu key in 50 ms: without a line, 200 identical queries hit Postgres at its busiest moment; with the line, the first request loads and writes the copy, the other 199 wait, then read the copy and never touch Postgres, so one query reaches the database; if the first request is dropped, its lock drops with it and the next in line loads instead](../../../images/ax-cache-line.svg)
+
 **3. Jitter spreads out expiry.** Cache 50 things at the same moment with the same TTL, and they all expire at the same moment too: 50 misses together. A random extra, up to a tenth of the TTL, spreads them out.
 
 And note what `get_or_load` is: a **method with type parameters of its own**, `T`, `E`, `F` and `Fut`, on a `Cache` that isn't generic at all. Go doesn't allow that (methods can't add type parameters there), so Go's version is a plain function. Rust does. `load` is any closure that returns a future: `|| async { ... }`, the closure-returning-a-future shape you'll see all through async Rust.
@@ -329,7 +349,7 @@ And note what `get_or_load` is: a **method with type parameters of its own**, `T
 ## Step 3: cache at the right layer
 <!-- bite: 0784dbe9-dbe4-414b-8441-e6290e887b10 -->
 
-Where does the cache go? Not around the whole HTTP response. v1 and v2 send different shapes for the same dish (lesson 10), and field selection (lesson 9) changes the shape again. Cache whole responses, and one day a v1 answer is handed to a v2 phone.
+Where does the cache go? Not around the whole HTTP response. v1 and v2 send different shapes for the same dish ([[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning 1]]), and field selection ([[backend/frameworks/axum/03-designing-the-api-properly/018-listing-1|Listing 1]]) changes the shape again. Cache whole responses, and one day a v1 answer is handed to a v2 phone.
 
 So we cache the **data**, in the menu service, and the version's shapes are made *after* the cache, on every request:
 
@@ -366,20 +386,151 @@ and the reads:
     }
 ```
 
-(`MenuService::new` now takes the `Cache` too. `main` builds it from `CACHE_REDIS_URL`, and so does lesson 18's worker, because the photo job changes the menu and must clear the API's copies.)
+(`MenuService::new` now takes the `Cache` too. `main` builds it from `CACHE_REDIS_URL`, and so does [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]' worker, because the photo job changes the menu and must clear the API's copies.)
 
 A few things to see:
 
-1. **Each different filter is a different answer**, so each gets its own key. `format!("{filter:?}")` writes out every field of the `DishFilter` (that's what `#[derive(Debug)]` gives it), and a SHA-256 hash of that text keeps the key a sensible length. The filter has already been checked by lesson 9's `ValidatedQuery`, so there's a limited set of shapes. **Never build cache keys from raw, unchecked input**: a stranger could fill your cache with junk keys.
+1. **Each different filter is a different answer**, so each gets its own key. `format!("{filter:?}")` writes out every field of the `DishFilter` (that's what `#[derive(Debug)]` gives it), and a SHA-256 hash of that text keeps the key a sensible length. The filter has already been checked by [[backend/frameworks/axum/02-the-core-backend/008-validation-2|Input Validation 2]]' `ValidatedQuery`, so there's a limited set of shapes. **Never build cache keys from raw, unchecked input**: a stranger could fill your cache with junk keys.
 2. **Nothing about *who* is asking goes in the key.** The menu is the same for everyone. If a query ever depended on the caller ("dishes I've favourited"), it would need the user's id in the key, or, better, not be cached in a shared cache at all.
 3. **Errors aren't kept.** `get`'s `load` turns "no such dish" into `MenuError::NotFound`, and `get_or_load` passes errors on without keeping them, so the next request asks again. (Keeping "not found" for a few seconds is called **negative caching**. It helps when attackers ask for missing ids on purpose. Add it when you need it.)
-4. **The domain `Dish` is kept as JSON.** That needs `Serialize` and `Deserialize` on `Dish` (and `Kobo`, with `#[serde(transparent)]`, so it's just the number). Lesson 10 kept JSON out of domain types, and this doesn't break that rule: clients never see this JSON. It's our own copy, read back by the same program. If a deploy renames a field, copies made by the *old* program don't decode, `read` treats them as misses, and they're replaced. The 10-second TTL means that lasts seconds.
+4. **The domain `Dish` is kept as JSON.** That needs `Serialize` and `Deserialize` on `Dish` (and `Kobo`, with `#[serde(transparent)]`, so it's just the number). [[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning 1]] kept JSON out of domain types, and this doesn't break that rule: clients never see this JSON. It's our own copy, read back by the same program. If a deploy renames a field, copies made by the *old* program don't decode, `read` treats them as misses, and they're replaced. The 10-second TTL means that lasts seconds.
 5. **`specials` goes through `list`** now, so it's cached too.
-6. **The guarded `UPDATE` still decides orders.** `OrderService::place` reads the dish through `menu.get`, so it may see a cached dish. That's fine for its friendly early checks ("no such dish", "not available"). The plates are taken by lesson 8's guarded statement, which reads the real row.
+6. **The guarded `UPDATE` still decides orders.** `OrderService::place` reads the dish through `menu.get`, so it may see a cached dish. That's fine for its friendly early checks ("no such dish", "not available"). The plates are taken by [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]' guarded statement, which reads the real row.
 
-**Next:** [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits]].
+## The Rust in this lesson
+<!-- bite: 1fb75bcc-dfe8-45a5-86cf-40228635099c -->
+
+1. **A generic method on a type that isn't generic**, `fn get_or_load<T, E, F, Fut>(&self, ...)`: Rust lets a method bring type parameters of its own.
+2. **`F: FnOnce() -> Fut, Fut: Future<Output = Result<T, E>>`**, and calling it with **`|| async { ... }`**: A closure that, when called, gives back a future. It's how you pass "some async work, to run later" to a function.
+3. **`std::sync::Mutex` and `tokio::sync::Mutex`, side by side**: The first for things held for a moment, never across `.await`; the second for things held *across* `.await`.
+4. **A `MutexGuard` dropped by cancelling**: When a future is dropped, everything it owns is dropped, locks included. That's why a cancelled load can't block the line.
+5. **`Arc::strong_count`**: How many `Arc`s point at the same value right now.
+6. **`entry(key).or_default()`**: Gets a map's value for a key, putting in a fresh default one first if there isn't one.
+7. **`#[serde(transparent)]`**: A wrapper type that turns into JSON as just its inner value: `Kobo(150000)` is `150000`.
+8. **`format!("{filter:?}")`**: The `Debug` text of a value, with every field: here, the source of a cache key.
+9. **`AsyncCommands`**: The redis crate's trait that gives a connection methods like `get`, `pset_ex` and `incr`. Their answer type is chosen by what you ask for, `Option<Vec<u8>>` or `i64`.
+10. **A module named after a crate**: Inside `cache`, a module called `redis` would hide the `redis` crate, so it's `redis_store`.
+
+## Your project so far
+<!-- bite: 86dedadc-1e07-4e63-b42a-4e7745d5ed32 -->
+
+```text
+mama-put/
+├── .env                          ← CACHE_REDIS_URL, LIMITS_REDIS_URL
+├── Cargo.toml                    ← redis (tokio-comp, connection-manager)
+├── src/
+│   ├── main.rs                   ← a Cache on the cache Redis
+│   ├── bin/worker.rs             ← the same Cache, so processed photos clear the API's copies
+│   ├── cache/                    ← NEW
+│   │   ├── mod.rs                ← CacheStore, Cache: get_or_load (lines per key), generation, bump, jitter
+│   │   ├── redis_store.rs        ← RedisStore; connect_lazily with 200 ms timeouts and no retries
+│   │   └── memory.rs             ← MemoryStore, for tests
+│   ├── menu/
+│   │   ├── service.rs            ← list and get through the cache
+│   │   └── model.rs              ← Dish: Serialize, Deserialize (for the cache only)
+│   └── money.rs                  ← Kobo: Serialize, Deserialize, transparent
+```
+
+Only the new and changed files of this part are shown.
+
+## Common mistakes
+<!-- bite: 2424756c-dba5-4b22-8bd8-1ac75ca71179 -->
+
+1. **Caching what a decision rests on.** Show from the cache; decide from the database.
+2. **A cache error that fails the request.** The cache is a shortcut, not the truth. Log it and use the database.
+3. **Long timeouts, or retries, on the cache.** A cache that takes a second is worse than no cache.
+4. **One Redis for copies and counters.** Eviction throws away counters too. Keep what you can't lose apart.
+5. **Caching whole responses.** Versions and field selection change the shape. Cache the data; shape it per request.
+6. **Cache keys from unchecked input.** Check first, then hash.
+
+(No TTL because edits clear the cache is [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2]]' — with generations, the TTL is the backstop.)
+
+## Check your understanding
+<!-- bite: f0f7661c-382c-4477-a069-fd1b53028ffa -->
+
+Try each one before you open the answer.
+
+1. <!-- q: open id="0c9b07a1" -->
+   Why is it safe for the cached menu to show an old `portionsLeft`?
+
+   <details><summary>Answer</summary>
+
+   Because nothing is decided from it. An order takes plates with [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]' guarded `UPDATE` on the real row, so if the cache says 3 and there's 1, an order for 2 is refused correctly. The cache only shows.
+
+   </details>
+
+2. <!-- q: open id="2e6ac492" -->
+   Redis is down. What happens to `GET /v2/menu`, and how long does it take?
+
+   <details><summary>Answer</summary>
+
+   It still answers 200. Every cache read fails within the 200 ms timeout, is logged and treated as a miss, and the request goes to Postgres. In practice it took about 70 ms.
+
+   </details>
+
+3. <!-- q: mcq id="e15c9592" -->
+   200 requests miss the same key at once. How many queries reach Postgres?
+
+   - [ ] 200, one per request
+   - [ ] 20, one per line position
+   - [x] One: the others wait in the key's line, then read the copy it wrote
+   - [ ] None, because the cache answers "not found"
+
+   <details><summary>Answer</summary>
+
+   One. Everyone who misses joins the key's line; the first loads and writes the copy, and the rest, when their turn comes, read the cache again and find it.
+
+   </details>
+
+4. <!-- q: open id="ac9a5477" -->
+   The first request in line closes its app half-way through the load. What do the others see, and why is there nothing to fix in Rust?
+
+   <details><summary>Answer</summary>
+
+   They see the menu. The dropped request's future is dropped, and its lock with it, so the next in line reads, misses and loads instead. In Rust, cancelling is dropping, and a lock is released on drop, so the cancel can't leave anyone stuck or pass its error on.
+
+   </details>
+
+5. <!-- q: mcq id="311113d0" -->
+   Why do the rate-limit counters live in a different Redis from the cache?
+
+   - [x] The cache must be allowed to evict when full, and an evicted counter gives a guessing program fresh tries
+   - [ ] Redis can only hold one kind of key
+   - [ ] Counters are too big for the cache server
+   - [ ] The cache Redis is read-only
+
+   <details><summary>Answer</summary>
+
+   Because the cache must be allowed to evict when it's full, and counters must never be evicted: an evicted counter gives a guessing program fresh tries. One Redis server has one eviction policy.
+
+   </details>
+
+## Practice
+<!-- bite: f4aeef13-3b72-4c6c-b460-d1037eb1321e -->
+
+1. Add negative caching to `MenuService::get`: keep "no such dish" for 5 seconds. Write a test that a second request for a missing dish doesn't reach the store. (Hint: wrap a `MenuStore` that counts its calls.)
+2. Count hits and misses: add two counters to `Cache`, and log them every minute from a task. A later lesson turns them into graphs.
+
+**Done when** the second `GET /v2/menu` comes from Redis, stopping the cache Redis leaves the menu working (slower, with the warning in the log), twenty requests missing one key make one store call in a test, and `cargo test` passes.
+
+## Before moving on
+<!-- bite: d709cbad-be15-454e-856d-6ffef8161bfd -->
+
+The menu reads now come from a copy: cache-aside in the service, a line against stampedes, and a broken Redis that only makes things slower. But one edit still leaves every copy it cannot find: when Mama changes the price of jollof, which of the hundred list keys that contain it must go? Part 2 answers that without finding any of them, and then stops phones having to download the menu at all.
+
+**Next:** [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2]]. Generations that make a whole family unreachable with one `INCR`, `ETag` and 304s, `no-store` for anything personal, and the login limit shared across every copy.
+
+## Related
+<!-- bite: 07c656a3-794f-42c5-9b53-e08f47ac937d -->
+
+- [[backend/frameworks/axum/05-what-real-products-need/047-payments-and-webhooks-5|Previous: Payments and Webhooks 5]]
+- [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Next: Caching with Redis 2]]
+- [[backend/frameworks/net-http/05-what-real-products-need/044-caching-1|The same lesson in net/http]] — `singleflight`, and the cancelled-load trap Rust doesn't have
+- [[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security 1]] — the in-memory rate limit this lesson's second Redis will share
 
 ## About this lesson
 <!-- bite: bc1f5b16-5e2e-476f-ac0a-aac1c808432c -->
 
-Part 1 of 2 of the old lesson *Caching*, split on 2026-12-10 without re-checking the content. Its quiz, practice and project tree are in [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits]] until it is brought to the standard.
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What a cache is" bite, pictures, tagged quiz split from part 2, stale "lesson N" mentions now named links, `**Next:**` hand-off, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 48, part 1 of 2 on caching, in [[backend/frameworks/axum/index|Axum]]. Written for Rust 1.85 or later (built and checked with 1.96), Axum 0.8, redis 1.8 and Redis 7. Covers deciding what to cache and how stale is acceptable, two Redis servers for copies and counters, a lazy `ConnectionManager` with short timeouts and no retries, a cache-aside helper that fails open, a per-key line of async mutexes against stampedes and why cancelling needs no special care in Rust, jitter, and caching data rather than responses in the menu service.
+- **Written:** split from the old lesson *Caching* on 2026-12-10 into 2 parts; this is part 1. Brought to the standard on 2026-12-12. Part 2: [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits]].

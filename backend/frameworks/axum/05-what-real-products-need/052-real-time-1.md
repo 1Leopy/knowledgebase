@@ -4,24 +4,28 @@ id: be009213-6a51-4800-b9b7-918c354907a0
 
 # Real-time Updates 1: A Stream for the Kitchen
 
-**Real-time updates means the server tells the client the moment something changes, instead of the client asking again and again.** The kitchen screen at Mama Put shouldn't ask "any new orders?" every few seconds all day; it should be *told* when an order is paid. The usual tools are **server-sent events (SSE)**, one long HTTP response that the server keeps adding to, and **WebSockets**, a connection both sides can talk on. Axum has both built in.
+The kitchen tablet on the wall would have to ask "any new orders?" every few seconds, all day — hundreds of requests an hour, nearly all answering "nothing new", and still a few seconds late. How does a server *tell* a screen the moment something changes, instead of waiting to be asked?
 
 ## Before you start
 <!-- bite: e015e14a-69c5-4733-bdb8-90f481d82056 -->
 
 You should have:
 
-1. Finished [[backend/frameworks/axum/05-what-real-products-need/048-caching-1|lesson 19]], so `cargo test` runs 65 tests.
-2. A browser, if you want to watch the stream with a few lines of JavaScript (step 9). `curl` is enough otherwise.
+1. Finished [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2]], so `cargo test` passes.
+2. A browser, if you want to watch the stream later with a few lines of JavaScript (part 2 writes that page). `curl` is enough here.
 
 After this lesson you will be able to:
 
 1. Choose between polling, SSE and WebSockets for a feature.
 2. Stream server-sent events from Axum, with a snapshot first and a heartbeat.
-3. Pass events to many screens with a broadcast channel, and cut off a screen that can't keep up.
-4. Tell every copy of the app about an event with Postgres's `NOTIFY`, sent in the same transaction as the change.
-5. Let a browser open a stream without putting its token in the URL.
-6. Write a WebSocket handler, and test both kinds of stream.
+3. Pass events to many screens with a broadcast channel, and cut off a screen that can't keep up instead of holding up everyone else.
+
+## What real-time updates are
+<!-- bite: d72b1ab4-e97e-409e-80b4-6cd83d0f7dfc -->
+
+**Real-time updates means the server tells the client the moment something changes, instead of the client asking again and again.** The kitchen screen at Mama Put shouldn't ask "any new orders?" every few seconds all day; it should be *told* when an order is paid. The usual tools are **server-sent events (SSE)**, one long HTTP response that the server keeps adding to, and **WebSockets**, a connection both sides can talk on. Axum has both built in.
+
+This is part 1 of 2. Here we choose SSE for the kitchen and build the stream on one server. [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]] logs a browser in with a one-use ticket, carries the news between servers with Postgres's `NOTIFY`, and adds a WebSocket for Ada's order.
 
 ## Where we stopped
 <!-- bite: 06ed329c-d40f-4c41-8523-94198367b82d -->
@@ -48,8 +52,8 @@ Calling out works because everyone waiting is in the room, listening. On the int
 4. **Heartbeat** (or **keep-alive**): This is a tiny message sent now and then on a quiet connection, so proxies along the way don't decide it's dead and close it.
 5. **Snapshot**: This is the full current state, sent first when a screen connects, so it never depends on having heard every event before.
 6. **Broadcast channel**: This is a Tokio channel where every message sent is copied to every receiver.
-7. **`NOTIFY` and `LISTEN`**: These are Postgres's messages. `NOTIFY` sends one on a named channel when its transaction commits; every connection that ran `LISTEN` on that channel receives it.
-8. **Stream ticket**: This is a short-lived, one-use code that lets a browser open a stream without putting its access token in the URL.
+
+(`NOTIFY`/`LISTEN` and the stream ticket are [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]]' terms.)
 
 ## Step 1: choosing
 <!-- bite: f54e2f0c-ff2c-4ba8-9528-b098df315dee -->
@@ -110,6 +114,13 @@ Each event is a few lines, ended by a **blank line**:
 
 `serde_json` never writes a raw newline in its output (a newline inside a string becomes `\n`), so each `data:` is always one line. If you ever send plain text, Axum's `Event::data` splits it into several `data:` lines for you; writing the format by hand, one newline in a dish name would break the stream.
 
+## Seeing an SSE stream
+<!-- bite: 828ced69-7f61-4868-985e-477384fbb34e -->
+
+The kitchen stream from `curl -N`, arrival by arrival:
+
+![An SSE response: a snapshot event first, with retry: 3000 telling the browser to wait 3 seconds before reconnecting after a drop; then a live order.paid event with one JSON data line; then a bare colon comment after 25 quiet seconds, the heartbeat that stops proxies closing an idle stream; every event ends with a blank line](../../../images/ax-sse-stream.svg)
+
 ## Step 3: the kitchen's events
 <!-- bite: e147f572-ec5f-4e5b-86c9-71fc9bd105be -->
 
@@ -157,7 +168,7 @@ pub enum KitchenEvent {
 
 `KitchenOrder` is the kitchen's own view of an order: what to cook, and the customer's first name to call out. No phone numbers, no emails: this is on a tablet on the wall, where anyone in the shop can read it.
 
-`KitchenEvent` is tagged with a `type` field in its JSON: `{"type":"order.paid","order":{...}}`. (Lesson 17 found that serde's tagged enums can't skip a variant they don't know. That was Paystack's JSON, which we don't control. This is our own, both written and read by this program, so every variant is known.)
+`KitchenEvent` is tagged with a `type` field in its JSON: `{"type":"order.paid","order":{...}}`. ([[backend/frameworks/axum/05-what-real-products-need/041-payments-and-webhooks-2|Payments and Webhooks 2]] found that serde's tagged enums can't skip a variant they don't know. That was Paystack's JSON, which we don't control. This is our own, both written and read by this program, so every variant is known.)
 
 `Resync` isn't news about an order. It means "you may have missed something", and step 6 shows when it's sent.
 
@@ -225,7 +236,7 @@ pub(super) fn live_events(live: broadcast::Receiver<KitchenEvent>) -> impl Strea
 
 Read it top to bottom.
 
-1. **`StreamTicket(who)`** is who's asking (step 7), and `KitchenWatch` is a new row in lesson 13's policy, for staff and admins only.
+1. **`StreamTicket(who)`** is who's asking (part 2, step 7), and `KitchenWatch` is a new row in [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' policy, for staff and admins only.
 2. **Subscribe first, then read the snapshot.** If we read the snapshot first and subscribed second, an order paid in the instant between would be in neither. Subscribed first, any event in that instant waits in `live` until the snapshot has been sent.
 3. **The snapshot comes first, on every connection.** Including every *reconnection*: the tablet's Wi-Fi drops for 20 seconds, two orders are paid, `EventSource` reconnects, and the snapshot has them. The screen throws away what it had and draws the snapshot. It never has to have heard every event.
 4. **`Sse::new(events)`** takes any stream of events, and writes each one as it comes. **`KeepAlive`** sends the `:` comment when nothing else has been sent for 25 seconds. Proxies and load balancers close connections that have been quiet for a while (often 60 seconds); a quiet kitchen at 3pm would be cut off again and again without it.
@@ -233,7 +244,7 @@ Read it top to bottom.
 
 There's nothing to do when the screen goes away. When the tablet closes the connection, hyper drops the response body, which drops the stream, which drops the `BroadcastStream`, which drops the receiver and unsubscribes it. Go's version needed a `select` loop and a deferred unsubscribe; here, the whole clean-up is `Drop`.
 
-And nothing to change in our layers. Lesson 7's 10-second timeout covers the time until a response *starts*, not how long its body takes, so it doesn't cut streams. I checked by holding one open for 30 seconds:
+And nothing to change in our layers. [[backend/frameworks/axum/02-the-core-backend/004-middleware|Middleware]]' 10-second timeout covers the time until a response *starts*, not how long its body takes, so it doesn't cut streams. I checked by holding one open for 30 seconds:
 
 ```text
 event: order.paid
@@ -242,7 +253,7 @@ data: {"id":9,...}
 :
 ```
 
-the `:` arriving at 25 seconds, and the stream still open. (Lesson 15's idempotency layer must never be on a stream, because it collects the whole answer before sending any. It isn't: it's only on v2's order and payment routes.)
+the `:` arriving at 25 seconds, and the stream still open. ([[backend/frameworks/axum/04-who-can-do-what/037-idempotency-2|Idempotency 2]]' layer must never be on a stream, because it collects the whole answer before sending any. It isn't: it's only on v2's order and payment routes.)
 
 ## Step 5: the hub, and screens that can't keep up
 <!-- bite: 1102b07f-555a-4de7-9a69-bfa48a0afcd4 -->
@@ -306,9 +317,134 @@ pub(super) fn live_events(live: broadcast::Receiver<KitchenEvent>) -> impl Strea
 
 `map_while` passes items on until its closure returns `None`, and then the stream ends. For `Lagged` and for `Resync`, the stream ends, the connection closes, `EventSource` reconnects after the 3 seconds `retry` asked for, and the new connection starts with a fresh snapshot. A screen that falls behind gets cut off and catches up; it never shows a wrong picture.
 
-**Next:** [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2: Logins, Many Servers and Customers]].
+## Seeing a screen fall behind
+<!-- bite: bb0395bc-fa9e-48f8-8a93-7026be4ccbae -->
+
+The hub holds 64 events per screen. A slower screen is cut off, never waited for:
+
+![A broadcast hub keeps the last 64 events for each screen; a tablet on bad Wi-Fi falls more than 64 behind, its next read is Lagged, and live_events ends its stream; EventSource reconnects after 3 seconds and the new connection starts with a fresh snapshot, so the screen is right again and was never waited for; a 25-second heartbeat comment keeps quiet streams open through proxies that close idle connections at about 60 seconds](../../../images/ax-hub-lag.svg)
+
+## The Rust in this lesson
+<!-- bite: c661eb8e-e0e7-479f-9bf0-7269638276d3 -->
+
+1. **`Sse::new(stream).keep_alive(...)`** and **`Event::default().event(...).json_data(...)`**: An SSE response from any stream of events, with heartbeats.
+2. **`impl Stream<Item = ...>` in a return type**: "some stream of these", without naming its long, real type.
+3. **`tokio::sync::broadcast`**: One sender, many receivers, each getting every message. A receiver too far behind gets `Lagged`; the sender never waits.
+4. **`BroadcastStream`**: A broadcast receiver as a `Stream`, so stream tools work on it.
+5. **`map_while`**: Passes items through until its closure returns `None`, then ends the stream.
+6. **`tokio_stream::once(x).chain(rest)`**: A stream of one item, then all of another.
+7. **`Infallible`**: The error type for things that can't fail. There are no values of it.
+8. **Cleaning up by `Drop`**: A closed connection drops the stream, which drops the receiver, which unsubscribes it. No unsubscribe code at all.
+9. **`#[serde(tag = "type")]`**: An enum written as JSON with a field saying which variant it is.
+
+(`PgListener`, `WebSocketUpgrade`, `tokio::select!` and async closures are [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]]'.)
+
+## Your project so far
+<!-- bite: c7ea4825-8b05-449f-a6e7-aecf5b9e51ef -->
+
+```text
+mama-put/
+├── Cargo.toml                    ← axum "ws"; tokio-stream (sync); futures; tokio-tungstenite (dev)
+└── src/
+    ├── kitchen/
+    │   ├── events.rs             ← KitchenOrder, KitchenEvent, the Hub
+    │   └── stream.rs             ← GET /v2/kitchen/stream: subscribe, snapshot, live events, keep-alive
+    └── auth/policy.rs            ← KitchenWatch, for staff and admins
+```
+
+Only the new and changed files of this part are shown. Tickets, the listener and the WebSocket are part 2's.
+
+## Common mistakes
+<!-- bite: 3bec338f-6598-41b3-a7ad-7c9304f9602f -->
+
+1. **Reading the snapshot before subscribing.** An event in between is lost. Subscribe first.
+2. **No snapshot, only events.** One missed event and the screen is wrong until someone reloads it. Start every connection from the truth.
+3. **No heartbeat.** Proxies close quiet connections. Send a comment every 25 seconds.
+4. **Waiting for slow screens.** One bad connection freezes everyone's feed. Let them lag, and cut them off.
+
+(Announcing outside the transaction, access tokens in URLs, refusing after an upgrade, not reading a write-only WebSocket, a listener per screen, and treating the live feed as the truth are [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]]'.)
+
+## Check your understanding
+<!-- bite: 7d31e81b-3e23-4067-8161-fd9f28ee42f6 -->
+
+Try each one before you open the answer.
+
+1. <!-- q: open id="a4068211" -->
+   Why is SSE right for the kitchen screen, and when would you pick a WebSocket?
+
+   <details><summary>Answer</summary>
+
+   The screen only listens, and SSE is one-way, plain HTTP, and reconnects by itself. A WebSocket is for when both sides talk, or when one connection should carry many kinds of message, as mobile apps often want.
+
+   </details>
+
+2. <!-- q: open id="55a47e26" -->
+   Why does the stream subscribe to the hub *before* reading the snapshot?
+
+   <details><summary>Answer</summary>
+
+   So nothing falls between them. Subscribed first, an event that happens while the snapshot is being read waits in the receiver and is sent right after it.
+
+   </details>
+
+3. <!-- q: open id="6edd5272" -->
+   A tablet's Wi-Fi drops for 20 seconds and two orders are paid. How does the screen end up right?
+
+   <details><summary>Answer</summary>
+
+   `EventSource` reconnects (after the 3 seconds `retry` asked for, with a new ticket — part 2), and every connection starts with a snapshot of all open, paid orders from Postgres. The two orders are in it.
+
+   </details>
+
+4. <!-- q: mcq id="bb2cda06" -->
+   What happens to a screen that falls more than 64 events behind?
+
+   - [x] Its stream ends; it reconnects to a fresh snapshot
+   - [ ] The hub slows down until it catches up
+   - [ ] Its events are queued in Postgres until it returns
+   - [ ] The oldest events are skipped and the rest still arrive
+
+   <details><summary>Answer</summary>
+
+   Its next read gets `Lagged`, its stream ends, and it reconnects to a fresh snapshot. Waiting for it would hold up every other screen on the server, because they all share one sender.
+
+   </details>
+
+5. <!-- q: exact id="e6c47960" answer="25" -->
+   Proxies here close connections quiet for about 60 seconds. Our keep-alive sends a heartbeat comment after how many quiet seconds, so a quiet kitchen stream at 3pm stays open?
+
+   <details><summary>Answer</summary>
+
+   25 seconds — well under the proxy's 60. A quiet stream sends a bare `:` comment at least that often, so it never looks dead.
+
+   </details>
+
+## Practice
+<!-- bite: d19c1152-1303-4db9-84bd-1492e915e031 -->
+
+1. Send the screen count, `hub.screens()`, in a log line every minute. A later lesson turns it into a graph.
+2. Make the kitchen stream end after 30 minutes on purpose, so screens get a fresh snapshot now and then even if every event arrived.
+
+**Done when** `curl -N` with a staff ticket shows a snapshot and then `order.paid` the moment an order is paid; a quiet stream gets a `:` every 25 seconds; a screen that never reads is cut off instead of holding up the others; and `cargo test` passes.
+
+## Before moving on
+<!-- bite: 4a506a01-a7de-467f-b650-5f2740211d39 -->
+
+One server can now tell its kitchen screens the moment an order is paid, starting every connection from a snapshot so a missed event can never leave a screen wrong. But the hub knows only its own server's screens: a payment landing on another copy would never reach a tablet connected here. Part 2 carries the news between servers, logs a browser in without a token in the URL, and gives Ada a WebSocket for her own order.
+
+**Next:** [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]]. Stream tickets used exactly once, news across servers with `NOTIFY` inside the payment's transaction, and a customer's live order.
+
+## Related
+<!-- bite: 5bb3c3d7-55e7-42ab-8888-1aa73dd81eb2 -->
+
+- [[backend/frameworks/axum/05-what-real-products-need/051-short-links-2|Previous: Short Links 2]]
+- [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Next: Real-time Updates 2]]
+- [[backend/frameworks/net-http/05-what-real-products-need/048-real-time-1|The same lesson in net/http]] — Redis pub/sub, and a hand-written select loop
+- [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] — the other place `LISTEN`/`NOTIFY` works for us, in part 2
 
 ## About this lesson
 <!-- bite: 1253fd11-b621-41cd-88de-7a339b5a6175 -->
 
-Part 1 of 2 of the old lesson *Real-time Updates*, split on 2026-12-10 without re-checking the content. Its quiz, practice and project tree are in [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2: Logins, Many Servers and Customers]] until it is brought to the standard.
+- **Not run yet:** brought to the standard on 2026-12-12 (question line, "What real-time updates are" bite, pictures, tagged quiz split from part 2, stale "lesson N" mentions now named links, `**Next:**` hand-off, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 52, part 1 of 2 on real-time updates, in [[backend/frameworks/axum/index|Axum]]. Written for Rust 1.85 or later (built and checked with 1.96), Axum 0.8 with `ws`, tokio-stream 0.1 and sqlx 0.9. Covers choosing between polling, SSE and WebSockets, the SSE format, an `Sse` stream that subscribes before its snapshot, keep-alive comments, clean-up by `Drop`, and a broadcast hub that cuts off lagging screens.
+- **Written:** split from the old lesson *Real-time Updates* on 2026-12-10 into 2 parts; this is part 1. Brought to the standard on 2026-12-12. Part 2: [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2: Logins, Many Servers and Customers]].

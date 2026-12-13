@@ -1,0 +1,49 @@
+<svg role="img" width="507pt" height="225pt"
+ viewBox="0.00 0.00 507.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>HTTP caching: the phone sends If-None-Match with the ETag it holds; the server still builds the body and hashes it, finds they match, and answers 304 Not Modified with the ETag and Cache-Control headers but no body, about 200 bytes instead of the whole menu; Redis saved the database work, the ETag saves the download; anything personal carries no-store instead</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.74 489.48,-206.74 489.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M166.6,-188.74C166.6,-188.74 40,-188.74 40,-188.74 34,-188.74 28,-182.74 28,-176.74 28,-176.74 28,-163.66 28,-163.66 28,-157.66 34,-151.66 40,-151.66 40,-151.66 166.6,-151.66 166.6,-151.66 172.6,-151.66 178.6,-157.66 178.6,-163.66 178.6,-163.66 178.6,-176.74 178.6,-176.74 178.6,-182.74 172.6,-188.74 166.6,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="103.3" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phone: GET /v2/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="103.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">If&#45;None&#45;Match: &quot;...&quot;</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M291.48,-119.66C291.48,-119.66 149.12,-119.66 149.12,-119.66 143.12,-119.66 137.12,-113.66 137.12,-107.66 137.12,-107.66 137.12,-94.58 137.12,-94.58 137.12,-88.58 143.12,-82.58 149.12,-82.58 149.12,-82.58 291.48,-82.58 291.48,-82.58 297.48,-82.58 303.48,-88.58 303.48,-94.58 303.48,-94.58 303.48,-107.66 303.48,-107.66 303.48,-113.66 297.48,-119.66 291.48,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="220.3" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">build body, hash it</text>
+<text xml:space="preserve" text-anchor="middle" x="220.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(Redis made this cheap)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.96,-151.05C149.01,-142.99 165.69,-133.43 180.56,-124.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="181.75,-127.45 187.3,-121.04 178.97,-122.59 181.75,-127.45"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M192.6,-50.58C192.6,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 192.6,0 192.6,0 198.6,0 204.6,-6 204.6,-12 204.6,-12 204.6,-38.58 204.6,-38.58 204.6,-44.58 198.6,-50.58 192.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="102.3" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fingerprint matches</text>
+<text xml:space="preserve" text-anchor="middle" x="102.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">304 Not Modified, no body</text>
+<text xml:space="preserve" text-anchor="middle" x="102.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ETag + Cache&#45;Control still sent</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M191.43,-82.06C178.88,-74.21 163.85,-64.8 149.73,-55.97"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.55,-53.8 143.29,-51.93 148.58,-58.55 151.55,-53.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M435.35,-43.83C435.35,-43.83 241.25,-43.83 241.25,-43.83 235.25,-43.83 229.25,-37.83 229.25,-31.83 229.25,-31.83 229.25,-18.75 229.25,-18.75 229.25,-12.75 235.25,-6.75 241.25,-6.75 241.25,-6.75 435.35,-6.75 435.35,-6.75 441.35,-6.75 447.35,-12.75 447.35,-18.75 447.35,-18.75 447.35,-31.83 447.35,-31.83 447.35,-37.83 441.35,-43.83 435.35,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="338.3" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">changed: 200 with the new menu</text>
+<text xml:space="preserve" text-anchor="middle" x="338.3" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a new body is a new ETag</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M249.17,-82.06C264.88,-72.23 284.49,-59.96 301.32,-49.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="302.74,-51.84 308.04,-45.22 299.77,-47.09 302.74,-51.84"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M459.48,-188.74C459.48,-188.74 215.12,-188.74 215.12,-188.74 209.12,-188.74 203.12,-182.74 203.12,-176.74 203.12,-176.74 203.12,-163.66 203.12,-163.66 203.12,-157.66 209.12,-151.66 215.12,-151.66 215.12,-151.66 459.48,-151.66 459.48,-151.66 465.48,-151.66 471.48,-157.66 471.48,-163.66 471.48,-163.66 471.48,-176.74 471.48,-176.74 471.48,-182.74 465.48,-188.74 459.48,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="337.3" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">personal (orders, auth): no&#45;store</text>
+<text xml:space="preserve" text-anchor="middle" x="337.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no copy anywhere, not even on the phone</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M305.64,-151.05C291.59,-142.99 274.91,-133.43 260.04,-124.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="261.63,-122.59 253.3,-121.04 258.85,-127.45 261.63,-122.59"/>
+</g>
+</g>
+</svg>
