@@ -1,0 +1,58 @@
+<svg role="img" width="391pt" height="377pt"
+ viewBox="0.00 0.00 391.00 377.00" xmlns="http://www.w3.org/2000/svg">
+<title>The project cycle in order: idea, identification, evaluation or appraisal, selection, execution or implementation, then operation and review, with a dashed arrow from review back to idea because lessons learned feed the next project</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-359.25 373.29,-359.25 373.29,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M160.8,-341.25C160.8,-341.25 12,-341.25 12,-341.25 6,-341.25 0,-335.25 0,-329.25 0,-329.25 0,-317.25 0,-317.25 0,-311.25 6,-305.25 12,-305.25 12,-305.25 160.8,-305.25 160.8,-305.25 166.8,-305.25 172.8,-311.25 172.8,-317.25 172.8,-317.25 172.8,-329.25 172.8,-329.25 172.8,-335.25 166.8,-341.25 160.8,-341.25"/>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-317.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Idea</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M160.8,-282.25C160.8,-282.25 12,-282.25 12,-282.25 6,-282.25 0,-276.25 0,-270.25 0,-270.25 0,-258.25 0,-258.25 0,-252.25 6,-246.25 12,-246.25 12,-246.25 160.8,-246.25 160.8,-246.25 166.8,-246.25 172.8,-252.25 172.8,-258.25 172.8,-258.25 172.8,-270.25 172.8,-270.25 172.8,-276.25 166.8,-282.25 160.8,-282.25"/>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-258.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Identification</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M86.4,-304.84C86.4,-301.41 86.4,-297.73 86.4,-294.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="89.9,-294.07 86.4,-284.07 82.9,-294.07 89.9,-294.07"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M160.8,-223.25C160.8,-223.25 12,-223.25 12,-223.25 6,-223.25 0,-217.25 0,-211.25 0,-211.25 0,-199.25 0,-199.25 0,-193.25 6,-187.25 12,-187.25 12,-187.25 160.8,-187.25 160.8,-187.25 166.8,-187.25 172.8,-193.25 172.8,-199.25 172.8,-199.25 172.8,-211.25 172.8,-211.25 172.8,-217.25 166.8,-223.25 160.8,-223.25"/>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-206.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Evaluation</text>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-192.9" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(appraisal)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M86.4,-245.84C86.4,-242.41 86.4,-238.73 86.4,-235.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="89.9,-235.07 86.4,-225.07 82.9,-235.07 89.9,-235.07"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M160.8,-154C160.8,-154 12,-154 12,-154 6,-154 0,-148 0,-142 0,-142 0,-130 0,-130 0,-124 6,-118 12,-118 12,-118 160.8,-118 160.8,-118 166.8,-118 172.8,-124 172.8,-130 172.8,-130 172.8,-142 172.8,-142 172.8,-148 166.8,-154 160.8,-154"/>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-130.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Selection</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M86.4,-186.93C86.4,-180.55 86.4,-173.13 86.4,-166"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="89.9,-166.01 86.4,-156.01 82.9,-166.01 89.9,-166.01"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M160.8,-95C160.8,-95 12,-95 12,-95 6,-95 0,-89 0,-83 0,-83 0,-71 0,-71 0,-65 6,-59 12,-59 12,-59 160.8,-59 160.8,-59 166.8,-59 172.8,-65 172.8,-71 172.8,-71 172.8,-83 172.8,-83 172.8,-89 166.8,-95 160.8,-95"/>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-78.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Execution</text>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-64.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(implementation)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M86.4,-117.59C86.4,-114.16 86.4,-110.48 86.4,-106.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="89.9,-106.82 86.4,-96.82 82.9,-106.82 89.9,-106.82"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M160.8,-36C160.8,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 160.8,0 160.8,0 166.8,0 172.8,-6 172.8,-12 172.8,-12 172.8,-24 172.8,-24 172.8,-30 166.8,-36 160.8,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="86.4" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Operation and review</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M86.4,-58.59C86.4,-55.16 86.4,-51.48 86.4,-47.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="89.9,-47.82 86.4,-37.82 82.9,-47.82 89.9,-47.82"/>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#b45309" stroke-dasharray="5,2" d="M157.3,-36.4C167.61,-41.97 176.92,-49.31 183.4,-59 238.59,-141.46 238.59,-199.79 183.4,-282.25 179.04,-288.76 173.41,-294.21 167.06,-298.78"/>
+<polygon fill="#b45309" stroke="#b45309" points="165.23,-295.79 158.59,-304.05 168.93,-301.74 165.23,-295.79"/>
+<text xml:space="preserve" text-anchor="middle" x="290.04" y="-165.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;lessons feed the next idea</text>
+</g>
+</g>
+</svg>

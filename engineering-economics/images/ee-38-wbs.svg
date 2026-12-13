@@ -1,0 +1,51 @@
+<svg role="img" width="440pt" height="130pt"
+ viewBox="0.00 0.00 440.00 130.00" xmlns="http://www.w3.org/2000/svg">
+<title>A work breakdown structure for a hostel project: the whole project at the top split into foundation, walls, roof, plumbing and electrics below, each of which splits further into its own tasks</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 115.4)">
+<polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-115.4 425.9,-115.4 425.9,14.4 -14.4,14.4"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" d="M239.75,-101C239.75,-101 174.25,-101 174.25,-101 168.25,-101 162.25,-95 162.25,-89 162.25,-89 162.25,-77 162.25,-77 162.25,-71 168.25,-65 174.25,-65 174.25,-65 239.75,-65 239.75,-65 245.75,-65 251.75,-71 251.75,-77 251.75,-77 251.75,-89 251.75,-89 251.75,-95 245.75,-101 239.75,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="207" y="-77.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Hostel project</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M64,-36C64,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 64,0 64,0 70,0 76,-6 76,-12 76,-12 76,-24 76,-24 76,-30 70,-36 64,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Foundation</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="black" d="M161.71,-65.12C138.65,-56.52 110.58,-46.06 87.01,-37.27"/>
+<polygon fill="black" stroke="black" points="88.54,-34.11 77.95,-33.89 86.1,-40.67 88.54,-34.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M143,-36C143,-36 113,-36 113,-36 107,-36 101,-30 101,-24 101,-24 101,-12 101,-12 101,-6 107,0 113,0 113,0 143,0 143,0 149,0 155,-6 155,-12 155,-12 155,-24 155,-24 155,-30 149,-36 143,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="128" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Walls</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="black" d="M184.99,-64.45C176.86,-57.97 167.49,-50.49 158.72,-43.5"/>
+<polygon fill="black" stroke="black" points="161.07,-40.9 151.07,-37.4 156.71,-46.37 161.07,-40.9"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M222,-36C222,-36 192,-36 192,-36 186,-36 180,-30 180,-24 180,-24 180,-12 180,-12 180,-6 186,0 192,0 192,0 222,0 222,0 228,0 234,-6 234,-12 234,-12 234,-24 234,-24 234,-30 228,-36 222,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="207" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Roof</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="black" d="M207,-64.45C207,-59.26 207,-53.44 207,-47.74"/>
+<polygon fill="black" stroke="black" points="210.5,-47.97 207,-37.97 203.5,-47.97 210.5,-47.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M313.12,-36C313.12,-36 270.88,-36 270.88,-36 264.88,-36 258.88,-30 258.88,-24 258.88,-24 258.88,-12 258.88,-12 258.88,-6 264.88,0 270.88,0 270.88,0 313.12,0 313.12,0 319.12,0 325.12,-6 325.12,-12 325.12,-12 325.12,-24 325.12,-24 325.12,-30 319.12,-36 313.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="292" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Plumbing</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="black" d="M230.68,-64.45C239.52,-57.9 249.72,-50.33 259.24,-43.28"/>
+<polygon fill="black" stroke="black" points="261.28,-46.12 267.23,-37.36 257.12,-40.5 261.28,-46.12"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M399.5,-36C399.5,-36 362.5,-36 362.5,-36 356.5,-36 350.5,-30 350.5,-24 350.5,-24 350.5,-12 350.5,-12 350.5,-6 356.5,0 362.5,0 362.5,0 399.5,0 399.5,0 405.5,0 411.5,-6 411.5,-12 411.5,-12 411.5,-24 411.5,-24 411.5,-30 405.5,-36 399.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="381" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Electrics</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="black" d="M252.32,-66.57C277.62,-57.84 309.66,-46.57 338,-36 338.49,-35.82 338.98,-35.63 339.47,-35.45"/>
+<polygon fill="black" stroke="black" points="340.55,-38.78 348.64,-31.94 338.05,-32.25 340.55,-38.78"/>
+</g>
+</g>
+</svg>
