@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="780" height="430" role="img">
+<title>Aliasing 170 to 30</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="350.0" x2="690.0" y2="350.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="70.0" y1="350.0" x2="70.0" y2="90.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="70.0" y1="350.0" x2="70.0" y2="355.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="70.0" y="368.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="380.0" y1="350.0" x2="380.0" y2="355.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="380.0" y="368.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.05</text>
+<line x1="690.0" y1="350.0" x2="690.0" y2="355.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="690.0" y="368.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.1</text>
+<line x1="65.0" y1="320.0" x2="70.0" y2="320.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="62.0" y="324.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="65.0" y1="220.0" x2="70.0" y2="220.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="62.0" y="224.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="65.0" y1="120.0" x2="70.0" y2="120.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="62.0" y="124.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<text x="380.0" y="386.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">t (s)</text>
+<text x="60.0" y="80.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">sample value</text>
+<path d="M 70.0 220.0 L 73.1 229.4 L 76.2 238.7 L 79.3 247.9 L 82.4 256.8 L 85.5 265.4 L 88.6 273.6 L 91.7 281.3 L 94.8 288.5 L 97.9 295.0 L 101.0 300.9 L 104.1 306.1 L 107.2 310.5 L 110.3 314.1 L 113.4 316.9 L 116.5 318.8 L 119.6 319.8 L 122.7 320.0 L 125.8 319.2 L 128.9 317.6 L 132.0 315.1 L 135.1 311.8 L 138.2 307.6 L 141.3 302.7 L 144.4 297.1 L 147.5 290.7 L 150.6 283.7 L 153.7 276.2 L 156.8 268.2 L 159.9 259.7 L 163.0 250.9 L 166.1 241.8 L 169.2 232.5 L 172.3 223.1 L 175.4 213.7 L 178.5 204.4 L 181.6 195.1 L 184.7 186.1 L 187.8 177.4 L 190.9 169.1 L 194.0 161.2 L 197.1 153.9 L 200.2 147.1 L 203.3 141.0 L 206.4 135.6 L 209.5 130.9 L 212.6 127.0 L 215.7 124.0 L 218.8 121.8 L 221.9 120.4 L 225.0 120.0 L 228.1 120.4 L 231.2 121.8 L 234.3 124.0 L 237.4 127.0 L 240.5 130.9 L 243.6 135.6 L 246.7 141.0 L 249.8 147.1 L 252.9 153.9 L 256.0 161.2 L 259.1 169.1 L 262.2 177.4 L 265.3 186.1 L 268.4 195.1 L 271.5 204.4 L 274.6 213.7 L 277.7 223.1 L 280.8 232.5 L 283.9 241.8 L 287.0 250.9 L 290.1 259.7 L 293.2 268.2 L 296.3 276.2 L 299.4 283.7 L 302.5 290.7 L 305.6 297.1 L 308.7 302.7 L 311.8 307.6 L 314.9 311.8 L 318.0 315.1 L 321.1 317.6 L 324.2 319.2 L 327.3 320.0 L 330.4 319.8 L 333.5 318.8 L 336.6 316.9 L 339.7 314.1 L 342.8 310.5 L 345.9 306.1 L 349.0 300.9 L 352.1 295.0 L 355.2 288.5 L 358.3 281.3 L 361.4 273.6 L 364.5 265.4 L 367.6 256.8 L 370.7 247.9 L 373.8 238.7 L 376.9 229.4 L 380.0 220.0 L 383.1 210.6 L 386.2 201.3 L 389.3 192.1 L 392.4 183.2 L 395.5 174.6 L 398.6 166.4 L 401.7 158.7 L 404.8 151.5 L 407.9 145.0 L 411.0 139.1 L 414.1 133.9 L 417.2 129.5 L 420.3 125.9 L 423.4 123.1 L 426.5 121.2 L 429.6 120.2 L 432.7 120.0 L 435.8 120.8 L 438.9 122.4 L 442.0 124.9 L 445.1 128.2 L 448.2 132.4 L 451.3 137.3 L 454.4 142.9 L 457.5 149.3 L 460.6 156.3 L 463.7 163.8 L 466.8 171.8 L 469.9 180.3 L 473.0 189.1 L 476.1 198.2 L 479.2 207.5 L 482.3 216.9 L 485.4 226.3 L 488.5 235.6 L 491.6 244.9 L 494.7 253.9 L 497.8 262.6 L 500.9 270.9 L 504.0 278.8 L 507.1 286.1 L 510.2 292.9 L 513.3 299.0 L 516.4 304.4 L 519.5 309.1 L 522.6 313.0 L 525.7 316.0 L 528.8 318.2 L 531.9 319.6 L 535.0 320.0 L 538.1 319.6 L 541.2 318.2 L 544.3 316.0 L 547.4 313.0 L 550.5 309.1 L 553.6 304.4 L 556.7 299.0 L 559.8 292.9 L 562.9 286.1 L 566.0 278.8 L 569.1 270.9 L 572.2 262.6 L 575.3 253.9 L 578.4 244.9 L 581.5 235.6 L 584.6 226.3 L 587.7 216.9 L 590.8 207.5 L 593.9 198.2 L 597.0 189.1 L 600.1 180.3 L 603.2 171.8 L 606.3 163.8 L 609.4 156.3 L 612.5 149.3 L 615.6 142.9 L 618.7 137.3 L 621.8 132.4 L 624.9 128.2 L 628.0 124.9 L 631.1 122.4 L 634.2 120.8 L 637.3 120.0 L 640.4 120.2 L 643.5 121.2 L 646.6 123.1 L 649.7 125.9 L 652.8 129.5 L 655.9 133.9 L 659.0 139.1 L 662.1 145.0 L 665.2 151.5 L 668.3 158.7 L 671.4 166.4 L 674.5 174.6 L 677.6 183.2 L 680.7 192.1 L 683.8 201.3 L 686.9 210.6 L 690.0 220.0 L 690.0 220.0" stroke="#6b7280" stroke-width="2.5" fill="none" stroke-dasharray="6,4"/>
+<text x="70.0" y="28.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Worked example 3: 170 Hz sampled at 200 Hz looks like 30 Hz</text>
+<text x="70.0" y="52.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Purple dots: the 200 Hz samples. Dashed: the false 30 Hz wave through the same points.</text>
+<circle cx="70.0" cy="220.0" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="101.0" cy="300.9" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="132.0" cy="315.1" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="163.0" cy="250.9" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="194.0" cy="161.2" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="225.0" cy="120.0" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="256.0" cy="161.2" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="287.0" cy="250.9" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="318.0" cy="315.1" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="349.0" cy="300.9" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="380.0" cy="220.0" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="411.0" cy="139.1" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="442.0" cy="124.9" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="473.0" cy="189.1" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="504.0" cy="278.8" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="535.0" cy="320.0" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="566.0" cy="278.8" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="597.0" cy="189.1" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="628.0" cy="124.9" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="659.0" cy="139.1" r="4" fill="#7c3aed" stroke="none"/>
+<circle cx="690.0" cy="220.0" r="4" fill="#7c3aed" stroke="none"/>
+<text x="411.0" y="145.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">same samples, two stories</text>
+</svg>

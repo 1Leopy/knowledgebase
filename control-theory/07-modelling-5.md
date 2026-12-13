@@ -291,6 +291,6 @@ You can linearise, identify and recognise standard forms. **Next:** [[control-th
 
 **Level:** Intermediate. **Covers:** linearisation about an operating point, its limits, system identification and its traps, and the standard first- and second-order forms.
 
-**Where it sits:** lesson 7 of 58, part 5 of 6 on modelling.
+**Where it sits:** lesson 7 of 66, part 5 of 6 on modelling.
 
 **Source:** `[reference]`, assembled from standard control texts. Original diagrams and numbers from `scripts/diagrams/control_theory.py`; new worked-example pictures from `scripts/diagrams/control_sweep.py`, which asserts their numbers.

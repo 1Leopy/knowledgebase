@@ -63,7 +63,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 
 18. [[control-theory/18-steady-state-error-1|18 — Steady-State Error 1: Test Inputs and Error Constants]]: the error left once a response settles, and how the number of integrators decides it.
 19. [[control-theory/19-steady-state-error-2|19 — Steady-State Error 2: Non-Unity Feedback and Disturbances]]: error with a sensor in the feedback path, and error caused by disturbances.
-20. [[control-theory/20-sensitivity-to-parameter-changes|20 — Sensitivity to Parameter Changes]]: coming soon — how a loop's response shifts when the plant's parameters drift, and how feedback reduces that.
+20. [[control-theory/20-sensitivity-to-parameter-changes|20 — Sensitivity to Parameter Changes]]: how a loop's response shifts when the plant's parameters drift, and how feedback reduces that.
 21. [[control-theory/21-pid-control-1|21 — PID Control 1: The Three Terms]]: what P, I and D each do, the windup bug, and why D is filtered.
 22. [[control-theory/22-pid-control-2|22 — PID Control 2: Tuning and Implementation]]: choosing the three gains, and a working PID program with every practical fix.
 
@@ -81,7 +81,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 29. [[control-theory/29-nyquist-1|29 — Nyquist 1: The Nyquist Criterion]]: deciding stability by counting how often one curve goes around −1.
 30. [[control-theory/30-nyquist-2|30 — Nyquist 2: Sketching Polar and Nyquist Plots]]: sketching polar and Nyquist plots by hand.
 31. [[control-theory/31-nyquist-3|31 — Nyquist 3: Uncertainty and Fundamental Limits]]: how wrong a model can be, and the limits no controller can beat.
-32. [[control-theory/32-inverse-nyquist-plots|32 — Inverse Nyquist Plots]]: coming soon — plotting 1/G and reading stability from the inverse plot.
+32. [[control-theory/32-inverse-nyquist-plots|32 — Inverse Nyquist Plots]]: plotting 1/G and reading stability from the inverse plot.
 
 ### Part 8: State space and estimation
 
@@ -89,7 +89,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 34. [[control-theory/34-state-space-2|34 — State Space 2: Solution, Eigenvalues and Conversions]]: solving the state equation, and why the eigenvalues are the poles.
 35. [[control-theory/35-state-space-3|35 — State Space 3: From Transfer Function to State Space]]: turning a transfer function into a state-space model.
 36. [[control-theory/36-state-space-4|36 — State Space 4: Solving the State Equation with Laplace]]: solving the state equation with Laplace, and diagonalising.
-37. [[control-theory/37-analogue-computer-simulation|37 — Analogue Computer Simulation]]: coming soon — simulating a control system with integrators, summers and gains.
+37. [[control-theory/37-analogue-computer-simulation|37 — Analogue Computer Simulation]]: simulating a control system with integrators, summers and gains.
 38. [[control-theory/38-controllability-and-observability|38 — Controllability and Observability]]: whether the inputs can steer, and the sensors see, every part of a system.
 39. [[control-theory/39-pole-placement|39 — Pole Placement]]: feeding back every state to put the poles exactly where you choose.
 40. [[control-theory/40-observers|40 — Observers]]: estimating the states you can't measure with a model that corrects itself.
@@ -117,14 +117,14 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 53. [[control-theory/53-phase-plane-3|53 — Phase Plane 3: Linearising Around an Equilibrium]]: classifying a nonlinear system's equilibria from its linearisation, and when that fails.
 54. [[control-theory/54-limit-cycles-1|54 — Limit Cycles 1: Stable, Unstable and Semi-Stable]]: self-sustaining oscillations, and their three kinds.
 55. [[control-theory/55-limit-cycles-2|55 — Limit Cycles 2: Proving They Exist or Don't]]: proving an oscillation exists or can't exist, without solving anything.
-56. [[control-theory/56-lienards-equation-and-relaxation-oscillations|56 — Liénard's Equation and Relaxation Oscillations]]: coming soon — Liénard's equation, when it has a limit cycle, and the slow-fast relaxation oscillations of the Van der Pol circuit.
+56. [[control-theory/56-lienards-equation-and-relaxation-oscillations|56 — Liénard's Equation and Relaxation Oscillations]]: Liénard's equation, when it has a limit cycle, and the slow-fast relaxation oscillations of the Van der Pol circuit.
 57. [[control-theory/57-lyapunov-stability-1|57 — Lyapunov Stability 1: What Stable Means]]: exactly what "stable" means, and why converging isn't enough.
 58. [[control-theory/58-lyapunov-stability-2|58 — Lyapunov Stability 2: The Direct Method]]: proving stability with an energy-like function that never increases.
 59. [[control-theory/59-lyapunov-stability-3|59 — Lyapunov Stability 3: Global Stability, LaSalle and Discrete Time]]: stability for every starting state, LaSalle's idea, and discrete time.
 60. [[control-theory/60-lyapunov-stability-4|60 — Lyapunov Stability 4: The Lyapunov Equation and the Indirect Method]]: computing that function for linear systems, and why linearisation works.
-61. [[control-theory/61-absolute-stability-1|61 — Absolute Stability 1: The Circle Criterion]]: coming soon — a loop with a sector nonlinearity, and the circle criterion for its stability.
-62. [[control-theory/62-absolute-stability-2|62 — Absolute Stability 2: The Popov Criterion]]: coming soon — the Popov criterion and the Popov plot.
-63. [[control-theory/63-envelope-methods|63 — Envelope Methods]]: coming soon — bounding a nonlinear system's response with envelopes.
+61. [[control-theory/61-absolute-stability-1|61 — Absolute Stability 1: The Circle Criterion]]: a loop with a sector nonlinearity, and the circle criterion for its stability.
+62. [[control-theory/62-absolute-stability-2|62 — Absolute Stability 2: The Popov Criterion]]: the Popov criterion and the Popov plot.
+63. [[control-theory/63-envelope-methods|63 — Envelope Methods]]: bounding a nonlinear system's response with envelopes.
 64. [[control-theory/64-nonlinear-design-1|64 — Nonlinear Design 1: Describing Functions and Gain Scheduling]]: predicting oscillations caused by hard nonlinearities, and gain scheduling.
 65. [[control-theory/65-nonlinear-design-2|65 — Nonlinear Design 2: Feedback Linearisation, Sliding Mode and Adaptive Control]]: cancelling, overpowering or learning a nonlinearity.
 66. [[control-theory/66-where-control-is-going|66 — Where Control Is Going]]: where control is heading, and what to take away from the subject.
@@ -156,7 +156,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 
 ## About this course
 
-- **Size:** 58 lessons, plus an optimal-control problem bank and projects.
+- **Size:** 66 lessons, plus an optimal-control problem bank and projects.
 - **Where it came from:** first written in August 2026 from reference sources (13 lessons). Rebuilt in November 2026 to the course standard and extended from the author's course materials: A. M. Hussein's *Control Engineering* chapters (Benha University) for modelling, block diagrams, signal flow graphs, state variables, time response, steady-state error, stability, the root locus, Bode and Nyquist; F. Abdollahi's *Nonlinear Control* lecture on phase-plane analysis; the MIT OpenCourseWare 6.241J chapter on Lyapunov stability; and problem sheets from F. L. Lewis's *Optimal Control*.
-- **Checked:** every worked number, quiz answer and diagram is computed in `scripts/diagrams/control_theory.py`, which asserts the lessons' values before drawing.
+- **Checked:** every worked number, quiz answer and diagram is computed in `scripts/diagrams/control_theory.py`, `control_sweep.py` and `control_wave30.py`–`control_wave34.py`, which assert the lessons' values before drawing.
 - **What's still `[reference]`:** nothing here has been validated on real hardware by the author; the hardware warnings come from other people's experience.

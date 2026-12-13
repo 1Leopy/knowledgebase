@@ -357,6 +357,6 @@ You can go from a physical balance to a transfer function, and read its poles an
 
 **Level:** Intermediate. **Covers:** balance laws, the Laplace transform, transfer functions, poles, zeros, and right-half-plane zeros, with the car as the running example.
 
-**Where it sits:** lesson 3 of 58, part 1 of 5 on modelling.
+**Where it sits:** lesson 3 of 66, part 1 of 5 on modelling.
 
 **Source:** `[reference]`, assembled from standard control texts. Original diagrams and numbers from `scripts/diagrams/control_theory.py`; new worked-example pictures from `scripts/diagrams/control_sweep.py`, which asserts their numbers.

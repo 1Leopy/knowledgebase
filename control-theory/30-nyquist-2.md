@@ -4,7 +4,7 @@ id: 60a864b5-4539-4f46-b20c-1ffe964d8758
 
 # Nyquist 2: Sketching Polar and Nyquist Plots
 
-A polar plot can be sketched from a few points, its start, its end and its axis crossings, and then tested for stability.
+Lesson 29 counted wraps on computer-drawn curves. With a pencil and five exact points, can you sketch the curve yourself — and trust the count?
 
 ## Before you start
 <!-- bite: 1664b466-a99e-461a-8ae5-ac28150c4e9f -->
@@ -18,12 +18,22 @@ After this lesson you will be able to:
 3. complete a Nyquist plot, including the large arc that comes from a pole at the origin;
 4. apply the Nyquist criterion to a sketched plot.
 
-## What this lesson covers
+## What sketching a polar plot is
 <!-- bite: 95a7fc89-4cd4-4698-bad9-ca0a6268b298 -->
 
 Lesson Nyquist 1 used computer-drawn plots. In an exam, and often in design, you sketch them. The course notes' chapter 13 gives a short procedure: you only need a handful of exact points, and the rest follows from the shape.
 
 Two words first. A **polar plot** is the curve of $G(j\omega)H(j\omega)$ for $\omega$ from 0 to $\infty$. The **Nyquist plot** is the full curve for $\omega$ from $-\infty$ to $\infty$: the polar plot plus its mirror image in the real axis, plus any closing arcs.
+
+## Terms used in sketching polar plots
+<!-- bite: a18b1ae9-881f-43de-b3e7-968272665a53 -->
+
+1. **Polar plot**: This is the curve of $G(j\omega)$ for $\omega$ from $0$ to $\infty$ only. It is half of the Nyquist plot.
+2. **Nyquist plot**: This is the full closed curve for $\omega$ from $-\infty$ to $+\infty$: the polar plot, its mirror image, and any closing arcs.
+3. **Start point**: This is where the curve begins as $\omega \to 0$. Its direction reveals the system type.
+4. **End angle**: This is the direction the curve approaches the origin as $\omega \to \infty$, equal to $-90°$ times (poles minus zeros).
+5. **Axis crossing**: This is where the curve meets the real or imaginary axis, at a frequency you can solve for exactly. It pins the sketch down.
+6. **Vertical asymptote**: This is the straight line a type-1 curve follows near $\omega = 0$, at the real-part limit you compute from the low-frequency expansion.
 
 ## Think of it like this
 <!-- bite: 68b7e601-6630-4396-b895-096b0b761f91 -->
@@ -91,6 +101,81 @@ On that detour $L \approx \dfrac{1}{2\epsilon e^{j\phi}}$: a huge magnitude, wit
 
 With the large arc swinging through the right half plane, the curve doesn't enclose $-1$: $N = 0$, $P = 0$, so the loop is stable, and stays so until the gain reaches 6 (when $-1/6$ becomes $-1$). Lesson 16's Routh result, from a sketch.
 
+## Worked example 1: a type-0 second-order sketch
+<!-- bite: ed4a5919-3b85-4a98-abb8-6398d4e41faf -->
+
+**Formula.** Start from $G(0)$, end angle $-90°(n - m)$, and solve $\angle G(j\omega) = -90°$ for the imaginary-axis crossing.
+
+**Knowns:** $G(s) = 8/(s+2)^2$, two poles, no zeros, no integrator.
+
+**Want:** the start, the end, the imaginary-axis crossing, and the stability verdict $= ?$
+
+## Worked example 1 continued: a type-0 second-order sketch
+<!-- bite: 1668bef0-bb28-417b-b0a3-bb60c2c84246 -->
+
+**Put in the values:** start $G(0) = 8/4 = \mathbf{2}$ on the positive real axis. The angle is $-2\tan^{-1}(\omega/2)$, reaching $-90°$ at $\omega = 2$, where $|G| = 8/|2 + 2j|^2 = 8/8 = 1$: the curve crosses the imaginary axis at $\mathbf{-1j}$. It ends at the origin from $-180°$, approaching the negative real axis but never crossing it at finite frequency. With its mirror image, $-1$ is not encircled, so $N = 0$, $P = 0$ and $Z = \mathbf{0}$: stable, as the closed-loop poles $-2 \pm 2.828j$ confirm.
+
+![Polar plot of 8/(s+2)^2 with mirror image: starts at 2 on the real axis, crosses the imaginary axis at -1j when w = 2, and ends at the origin from -180 degrees without encircling -1.](images/ct-w31-30-we1-type0.svg)
+
+## Worked example 2: a type-1 sketch with a zero
+<!-- bite: d0e2f20f-8be3-443a-aad5-d5dcf3178e6d -->
+
+**Formula.** Start direction from the type, the vertical asymptote from the low-frequency expansion $G(s) \approx (\text{constant}/s)(1 + s(\sum 1/\text{zero corners} - \sum 1/\text{pole corners}))$, axis crossings from the phase, end angle $-90°(n - m)$.
+
+**Knowns:** $G(s) = 6(s+3)/(s(s+1)(s+4))$: one integrator ($n = 3$), one zero at $-3$ ($m = 1$).
+
+**Want:** the asymptote, two exact points, the end angle, and the verdict $= ?$
+
+## Worked example 2 continued: a type-1 sketch with a zero
+<!-- bite: d16be901-69dd-4423-a77a-e618a99f5d1d -->
+
+**Put in the values:** near $\omega = 0$, $G \approx (18/(4s))(1 + s(1/3 - 1 - 1/4)) = (4.5/s)(1 - 0.9167s)$, whose real part tends to $4.5 \times (-0.9167) = \mathbf{-4.125}$: the curve comes down from $-j\infty$ along $x = -4.125$. Exact points: at $\omega = 1$, $G = \mathbf{-2.118 - 2.471j}$ (magnitude $3.254$, phase $-130.6°$); at $\omega = 2$, $G = -0.900 - 0.600j$. The phase tends to $-180°$ as $\omega \to \infty$ without ever reaching it at finite frequency ($n - m = 2$), so there is **no finite negative-real crossing** — the zero has removed it. Closing with the infinite arc gives $N = 0$, $P = 0$, $Z = \mathbf{0}$: stable, as Routh on $s^3 + 5s^2 + 10s + 18$ ($5 \times 10 > 18$) confirms.
+
+![Polar plot of 6(s+3)/(s(s+1)(s+4)) with mirror image: vertical asymptote at x = -4.125, through -2.118-2.471j at w = 1, into the origin from -180 degrees with no finite negative-real crossing.](images/ct-w31-30-we2-type1zero.svg)
+
+## Worked example 3: a type-2 start
+<!-- bite: 445dbe0c-b8a1-4ae7-b378-1b15e8423835 -->
+
+**Formula.** Type 2 starts at infinity along $-180°$; evaluate $G(j\omega)$ at chosen frequencies and keep the phase unwrapped past $-180°$.
+
+**Knowns:** $G(s) = 20/(s^2(s+5))$, two integrators and one pole.
+
+**Want:** the points at $\omega = 1$ and $\omega = 5$ rad/s, the end angle, and what the sketch shows $= ?$
+
+## Worked example 3 continued: a type-2 start
+<!-- bite: d652d9c9-f994-4b13-aae8-23a5c4ada649 -->
+
+**Put in the values:** at $\omega = 1$, $|G| = 20/\sqrt{26} = \mathbf{3.922}$ with unwrapped phase $-180° - \tan^{-1}(1/5) = \mathbf{-191.3°}$, so the point is $3.922\angle{-191.3°} = \mathbf{-3.846 + 0.769j}$ — in the upper half plane, because the unwrapped angle has passed $-180°$. At $\omega = 5$ the point is $\mathbf{-0.080 + 0.080j}$ (phase $-225°$ unwrapped). The end angle is $-90° \times 3 = \mathbf{-270°}$, approached as $\omega \to \infty$ at the origin. The sketch therefore starts far down the negative real axis, swings through the upper half plane, and curls into the origin from the $-270°$ direction: the type-2 signature.
+
+![Polar plot of 20/(s^2(s+5)): starts along the negative real axis, at w = 1 sits at -3.846+0.769j in the upper half plane (unwrapped phase -191.3 degrees), at w = 5 sits at -0.08+0.08j, ending at the origin from -270 degrees.](images/ct-w31-30-we3-type2.svg)
+
+## Runnable check: the sketch points themselves
+<!-- bite: 039aebd0-1fda-4bc6-b6d4-c4c7ff93bf9a -->
+
+Worked example 2's exact points, computed directly. Save as `polar_points.py` and run `python3 polar_points.py` — only `cmath` and `math`:
+
+```python
+import cmath, math
+def G(s):
+    return 6 * (s + 3) / (s * (s + 1) * (s + 4))
+for w in (0.1, 1, 2, 5):
+    v = G(1j * w)
+    print(f"w={w:g}: {v.real:.3f} {v.imag:+.3f}j, |G|={abs(v):.3f}, phase {math.degrees(cmath.phase(v)):.1f} deg")
+print("real part tends to -4.125 as w -> 0: the vertical asymptote")
+```
+
+You should see:
+
+```text
+w=0.1: -4.085 -44.601j, |G|=44.788, phase -95.2 deg
+w=1: -2.118 -2.471j, |G|=3.254, phase -130.6 deg
+w=2: -0.900 -0.600j, |G|=1.082, phase -146.3 deg
+w=5: -0.203 -0.070j, |G|=0.214, phase -161.0 deg
+real part tends to -4.125 as w -> 0: the vertical asymptote
+```
+
+Notice the real part settling onto $-4.125$ as $\omega$ shrinks: that is the asymptote the hand sketch draws first, before any exact point.
+
 ## Common pitfalls
 <!-- bite: 77b0080b-453e-49a0-88bc-d50bccf04c84 -->
 
@@ -98,6 +183,15 @@ With the large arc swinging through the right half plane, the curve doesn't encl
 2. **Leaving a type-1 plot open.** Close it with the infinite clockwise arc.
 3. **Assuming type-0 plots never cross the axes.** Third-order and higher ones do.
 4. **Getting the end angle wrong.** It's $-90°$ times (poles minus zeros).
+5. **Hunting for a crossing that the zero removed.** Worked example 2's phase approaches $-180°$ only as $\omega \to \infty$; there is no finite negative-real crossing to find, and the sketch must say so.
+6. **Plotting the wrapped angle past $-180°$.** Worked example 3's point at $\omega = 1$ has unwrapped phase $-191.3°$ and sits in the upper half plane; a wrapped reading would put it in the wrong quadrant entirely.
+
+## Limits: how much sketch is enough
+<!-- bite: 1a901ab8-3dc7-4991-aef2-30a1423303ca -->
+
+- **Five points pin the topology, not the exact curve.** Start, end, asymptote and axis crossings decide encirclements and verdicts; distances to $-1$ read off a sketch are only as good as the drawing.
+- **Close pole pairs and zeros look like one corner.** Two factors within a factor of two in frequency merge into a single slope change on a hand sketch; the true curve differs between them.
+- **Delays spiral.** A delay factor rotates the curve indefinitely as $\omega$ grows, so the tidy end at the origin becomes a spiral; sketch only as far out as the spiral stays clear of $-1$. 
 
 ## Check your understanding
 <!-- bite: 1f66a2e4-149b-4c90-b136-c488c9d39e6a -->
@@ -159,14 +253,66 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 78b65ddb-27e7-4dbc-90c4-a16b22c2297b -->
+
+Work each one on paper first, then check.
+
+1. <!-- q: exact id="5a1da32e-5e63-42eb-9c9e-66696b5960d4" answer="-180" accept="-180|180" -->
+   A loop has $3$ poles and $1$ zero. At what angle does its polar plot end as $\omega \to \infty$?
+
+   <details><summary>Answer</summary>
+
+   $-90° \times (3 - 1) = \mathbf{-180°}$.
+
+   </details>
+
+2. <!-- q: exact id="51746575-5faa-4bf3-af67-5be5bb9656d3" answer="-0.667" sigfigs="3" accept="-0.667|-2/3" -->
+   Sketching $G(s) = 12/(s+3)^2$: where does it cross the imaginary axis, and at what frequency?
+
+   <details><summary>Answer</summary>
+
+   The phase $-2\tan^{-1}(\omega/3)$ is $-90°$ at $\omega = 3$ rad/s, where $G = 12/(3 + 3j)^2 = \mathbf{-0.667j}$: crossing at $-0.667j$.
+
+   </details>
+
+3. <!-- q: mcq id="fe35baa6-a79a-4377-bbcb-87dcb9e8b085" -->
+   The polar plot of $K/(1 + j\omega T)$ with $K = 4$ is which semicircle?
+
+   - [ ] Centre $0.5$, radius $0.5$
+   - [x] Centre $2$, radius $2$, from $4$ at $\omega = 0$ to the origin
+   - [ ] Centre $4$, radius $4$
+   - [ ] A full circle around the origin
+
+   <details><summary>Answer</summary>
+
+   Scaling the unit case by $K$: from $4 \angle 0°$ through $2 - 2j$ at $\omega = 1/T$ (centre $2$, radius $2$) into the origin; the gain scales the picture, the corner does not move.
+
+   </details>
+
+4. <!-- q: sketch id="307a795e-9c36-4731-8a36-df0fb85232bb" -->
+   Sketch the polar plot of $G(s) = 12/(s+3)^2$ for $\omega$ from $0$ to $\infty$. Mark the start, the imaginary-axis crossing and the end.
+
+   <details><summary>Answer</summary>
+
+   ![Answer polar sketch of 12/(s+3)^2: starts at 1.33 on the real axis, crosses the imaginary axis at -0.67j when w = 3, and ends at the origin from -180 degrees.](images/ct-w31-30-quiz-sketch.svg)
+
+   What to check:
+   - Start $G(0) = 12/9 = \mathbf{1.33}$ at angle $0°$.
+   - Imaginary crossing at $\omega = 3$ rad/s: $G = -0.667j$, as in question 2.
+   - End at the origin from $-180°$ (two poles), with no finite negative-real crossing; the mirror image plus the start point enclose no point of interest, and with $P = 0$ the closed loop is stable.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 44f5932f-b71f-42fa-9d75-d86cd289359e -->
 
-You can sketch polar and Nyquist plots by hand and apply the criterion to them. **Next:** [[control-theory/31-nyquist-3|31 — Nyquist 3: Uncertainty and Fundamental Limits]].
+You can sketch polar and Nyquist plots by hand and apply the criterion to them. **Next:** [[control-theory/31-nyquist-3|31 — Nyquist 3: Uncertainty and Fundamental Limits]], which asks how wrong the model behind your sketch can be.
 
 ## Related
 <!-- bite: 2986d4c6-ffae-4627-945e-834ebfc68038 -->
 
+- Previous: [[control-theory/29-nyquist-1|29 — Nyquist 1: The Nyquist Criterion]] — the criterion these sketches are tested with.
 - [[control-theory/26-frequency-response-1|26 — Frequency Response 1: Bode Plots]]: the same information as Bode plots.
 - [[control-theory/index|Control theory map]]
 
@@ -175,6 +321,6 @@ You can sketch polar and Nyquist plots by hand and apply the criterion to them. 
 
 **Level:** Intermediate. **Covers:** polar plots of basic factors, the sketching procedure, a type-0 third-order example, poles at the origin and the infinite arc, and the criterion on a sketched plot.
 
-**Where it sits:** lesson 30 of 58, part 2 of the Nyquist lessons.
+**Where it sits:** lesson 30 of 66, part 2 of the Nyquist lessons.
 
 **Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University, chapter 13 (sections 1 and 2, examples 1 to 7). Plots computed in `scripts/diagrams/control_theory.py`.

@@ -4,7 +4,7 @@ id: ed16d6bc-dbd4-4664-8802-99d5f9d2d7a7
 
 # Optimal Control 1: The Performance Index and the Discrete Recipe
 
-Optimal control chooses the inputs that make a cost smallest, using three equations built from one function, the Hamiltonian.
+Pole placement (lesson 39) put poles where you told it — but who chooses where they should go, and what does moving them cost?
 
 ## Before you start
 <!-- bite: 2f179a0d-1c09-42a6-8642-236cd4027be3 -->
@@ -32,7 +32,7 @@ $J$ is the **performance index**. $L^k$ is the cost charged at every step, and $
 ## Seeing one cost, three plans
 <!-- bite: 061817b7-2c2b-4936-9e92-cfc10d0d381b -->
 
-![Three plans for x(k+1) = x(k) + u(k) from 4 over 3 steps, with J = sum of u²/2 plus 5 x(3)². Gentle pushes of -1 leave x(3) = 1: J = 1.5 + 5 = 6.5. Pushing -4/3 each step reaches 0: J = 2.67, all effort. The best, -1.29 each, stops just short at 0.13: J = 2.50 + 0.08 = 2.58](images/sweep-oc-cost-parts.svg)
+![Three plans for x(k+1) = x(k) + u(k) from 4 over 3 steps, with J = sum of u²/2 plus 5 x(3)². Gentle pushes of -1 leave x(3) = 1: J = 1.5 + 5 = 6.5. Pushing -4/3 each step reaches 0: J = 2.67, all effort. The best, -1.29 each, stops just short at 0.13: J = 2.50 + 0.08 = 2.58.](images/sweep-oc-cost-parts.svg)
 
 A small example: $x_{k+1} = x_k + u_k$ from $x_0 = 4$ over $N = 3$ steps, with running cost $L^k = \tfrac12u_k^2$ and terminal cost $\phi = 5x_3^2$. Each bar on the right is one plan's $J$, split into effort (blue) and the end penalty (orange).
 
@@ -45,6 +45,15 @@ You're driving home with a fixed amount of fuel money, and every litre has a pri
 
 **Where the analogy stops working.** Fuel prices are given to you. Here you must work the prices out *backwards* from the destination, while the car moves *forwards* from home, and that's what makes the problem hard.
 
+## Terms used in optimal control
+<!-- bite: f3b2a0a8-2789-427b-a01d-7b6e7a219eb3 -->
+
+1. **Performance index**: This is also known as the **cost** or **cost function**, $J$. It is the single number to minimise.
+2. **Running cost**: This is $L^k(x_k, u_k)$, charged at every step, such as effort $\tfrac12 u_k^2$.
+3. **Terminal cost**: This is also known as the **end cost**, $\phi(x_N)$. It prices where the state ends up.
+4. **Costate**: This is also known as the **adjoint variable**, $\lambda_k$. It is the price of the state: how the best cost changes if $x_k$ is nudged.
+5. **Hamiltonian**: This is $H^k = L^k + \lambda_{k+1}^T f^k$, this step's cost plus the priced value of the next state.
+6. **Stationarity**: This is the condition $\partial H^k/\partial u_k = 0$ choosing the best input at each step.
 ## Terms used in optimal control
 <!-- bite: 689c1e77-d7cc-4b65-8145-16b006aa6aa0 -->
 
@@ -79,7 +88,7 @@ When the dynamics hold, the bracket adds nothing, so $J' = J$. But now every $x_
 ## Seeing a multiplier
 <!-- bite: 5fa3e3d4-dba5-4793-b738-d456b7ca03d0 -->
 
-![Minimise (u0² + u1²)/2, circles of equal cost, subject to u0 + u1 = 2, the line. The best point (1, 1) is where a circle just touches the line, and there the cost gradient points straight across it. Moving the line out to 2.2 raises the best cost from 1 to 1.21, about 1 per unit: that rate is the multiplier](images/sweep-oc-lagrange.svg)
+![Minimise (u0² + u1²)/2, circles of equal cost, subject to u0 + u1 = 2, the line. The best point (1, 1) is where a circle just touches the line, and there the cost gradient points straight across it. Moving the line out to 2.2 raises the best cost from 1 to 1.21, about 1 per unit: that rate is the multiplier.](images/sweep-oc-lagrange.svg)
 
 A two-input version you can see. Minimise $\tfrac12(u_0^2 + u_1^2)$, drawn as circles of equal cost, subject to the constraint $u_0 + u_1 = 2$, the red line. The best point is $(1, 1)$, where the smallest circle just touches the line. At that point the cost's gradient points straight across the line. That is the "derivative is zero" condition once the constraint is added in with its multiplier.
 
@@ -126,7 +135,7 @@ $$x_{k+1} = 1 - \lambda_{k+1}x_k^2, \qquad \lambda_k = -\lambda_{k+1}^2x_k$$
 ## Seeing the plant
 <!-- bite: 34bf70e4-2ca9-48f4-932e-1850c2400bec -->
 
-![Problem 2.1-1 from x0 = 1. Left: the chain x1 = u0 + 1, then x2 = x1 u1 + 1, which must be 0. Right: the second input needed to land on 0, u1 = -1/(u0 + 1): -1 when u0 = 0, and shooting off to infinity as u0 approaches -1, where x1 = 0](images/sweep-oc-bilinear-plant.svg)
+![Problem 2.1-1 from x0 = 1. Left: the chain x1 = u0 + 1, then x2 = x1 u1 + 1, which must be 0. Right: the second input needed to land on 0, u1 = -1/(u0 + 1): -1 when u0 = 0, and shooting off to infinity as u0 approaches -1, where x1 = 0.](images/sweep-oc-bilinear-plant.svg)
 
 Start from $x_0 = 1$. The first step gives $x_1 = u_0 + 1$. The second gives $x_2 = x_1u_1 + 1$, and that must be 0, so once $u_0$ is chosen, $u_1 = -1/x_1$ has no freedom left. The right-hand plot shows that forced $u_1$.
 
@@ -148,7 +157,7 @@ A quartic in $\lambda_2$. Part c sets $x_0 = 1$: $\lambda_2^4 - 2\lambda_2^2 - \
 ## Seeing the quartic
 <!-- bite: 44629846-d5d8-4dea-8562-8fda7f0dd22a -->
 
-![The quartic λ2⁴ - 2λ2² - λ2 + 1, plotted. It crosses zero only twice, at 0.5249 and 1.4902, so there are two real candidates; the other two roots are complex. The first gives J = 0.335, the second J = 2.40](images/sweep-oc-quartic.svg)
+![The quartic λ2⁴ - 2λ2² - λ2 + 1, plotted. It crosses zero only twice, at 0.5249 and 1.4902, so there are two real candidates; the other two roots are complex. The first gives J = 0.335, the second J = 2.40.](images/sweep-oc-quartic.svg)
 
 The quartic drawn out. It crosses zero only twice, at 0.5249 and 1.4902. A quartic has four roots, but the other two are complex, so only two real plans come out of it. The next table works both of them through.
 
@@ -171,6 +180,54 @@ With $x_0 = 1$: $x_1 = u_0 + 1$, and $x_2 = 0$ forces $u_1 = -1/x_1$. So $J = \t
 
 ![The cost of problem 2.1-1 as a function of the first input u0, once u1 is chosen to reach zero: a curve with its lowest point at u0 = 0.380, J = 0.335, marked as the optimum. Left of u0 = minus 1, where the cost shoots up to infinity, there is a second, higher dip at u0 = minus 1.82, J = 2.40: the other candidate.](images/ct-oc-bilinear-cost.svg)
 
+## Worked example 1: scoring fresh candidate plans
+<!-- bite: c4f943a2-c3c2-4f1c-bebc-a3b1ee4aedf6 -->
+
+**Formula.** $J = \tfrac12\sum u_k^2 + 5x_3^2$ for $x_{k+1} = x_k + u_k$, $x_0 = 6$, $N = 3$.
+
+**Knowns:** three constant-input candidates: $u = -2$, $u = -1$ and $u = -1.6$ at every step.
+
+**Want:** $J$ for each candidate $= ?$
+
+## Worked example 1 continued: scoring fresh candidate plans
+<!-- bite: f7a75758-c08a-4b8f-9f00-b0c339e694f9 -->
+
+**Put in the values:** $u = -2$: $x_3 = 0$, $J = 1.5 \times 4 = \mathbf{6.0}$. $u = -1$: $x_3 = 3$, $J = 1.5 + 45 = \mathbf{46.5}$. $u = -1.6$: $x_3 = 1.2$, $J = 3.84 + 7.2 = \mathbf{11.04}$. The optimum between them, $u = -1.935$, gives $J = \mathbf{5.81}$ — stopping just short of zero beats arriving exactly, because the last effort costs more than the penalty it removes.
+
+![Bar chart of candidate costs for reaching near zero from 6 in 3 steps: constant inputs minus 2 cost 6.0, minus 1 cost 46.5 dominated by the terminal penalty, and minus 1.6 cost 11.04.](images/ct-w32-42-candidates.svg)
+
+## Worked example 2: running the costate backwards with numbers
+<!-- bite: 8f9b534a-948f-4c22-a306-25363465e363 -->
+
+**Formula.** $H^k = \tfrac12(x_k^2 + 2u_k^2) + \lambda_{k+1}(0.5x_k + u_k)$; costate $\lambda_k = x_k + 0.5\lambda_{k+1}$; stationarity $u_k = -\lambda_{k+1}/2$.
+
+**Knowns:** free final state with $\phi = 2x_3^2$ and $x_3 = 0.5$.
+
+**Want:** $\lambda_3$, $u_2$, $x_2$, then $\lambda_2$, $u_1$, $x_1$ working backwards $= ?$
+
+## Worked example 2 continued: running the costate backwards with numbers
+<!-- bite: bcc81f7d-1fab-4b9b-8ea4-ae669fac9505 -->
+
+**Put in the values:** $\lambda_3 = 4x_3 = \mathbf{2}$, so $u_2 = \mathbf{-1}$; the plant then needs $x_2 = \mathbf{3}$ to land on $0.5$. Next: $\lambda_2 = 3 + 0.5 \times 2 = \mathbf{4}$, $u_1 = \mathbf{-2}$, $x_1 = \mathbf{10}$. Prices grow going backwards (2, 4, 12 in the picture) because early states carry more of the remaining cost.
+
+![Bar chart of costates swept backwards from the free end: lambda3 equals 2 in grey, lambda2 equals 4 in blue and lambda1 equals 12 in orange, prices growing as the sweep runs back.](images/ct-w32-42-backward.svg)
+
+## Worked example 3: free end versus fixed end
+<!-- bite: 25c69bb5-013a-4233-af4e-533eb1f7b721 -->
+
+**Formula.** Free final state: $\lambda_N = \partial\phi/\partial x_N$. Fixed final state: $x_N$ is prescribed and $\lambda_N$ is whatever the earlier equations require.
+
+**Knowns:** terminal cost $\phi(x_N) = 2x_N^2$, candidate end $x_N = 0.5$.
+
+**Want:** $\lambda_N$ if the end is free, and what changes if $x_N = 0.5$ is fixed $= ?$
+
+## Worked example 3 continued: free end versus fixed end
+<!-- bite: 2bb8ecb4-d770-4b8f-b8d4-581c139d68cb -->
+
+**Put in the values:** free end: $\lambda_N = 4x_N = \mathbf{2}$ — the slope of the terminal parabola at the end point. Fixed end: $x_N = 0.5$ is a constraint instead, and $\lambda_N$ is solved from the rest of the system; it need not equal 2. Same end point, different boundary condition, different price.
+
+![Terminal parabola phi equals 2 x squared with its tangent at x equals 0.5 marked in orange: the slope there is 2, which is the free-end costate lambda at N.](images/ct-w32-42-boundary.svg)
+
 ## Common pitfalls
 <!-- bite: 9b52ef1f-7e27-4801-af8e-128b2e720431 -->
 
@@ -178,6 +235,16 @@ With $x_0 = 1$: $x_1 = u_0 + 1$, and $x_2 = 0$ forces $u_1 = -1/x_1$. So $J = \t
 2. **Taking the first stationary point.** Check every candidate's cost, as in the table.
 3. **Forgetting the final boundary condition.** Fixed $x_N$ and free $x_N$ give different conditions.
 4. **Using a cost that's linear in $u$.** Stationarity then has no $u$ in it, and there's no minimum without input limits.
+
+5. **Sweeping prices forwards.** Worked example 2 runs 12, 4, 2 backwards; forwards there is nothing to start from at step 0.
+6. **Comparing candidates by effort alone.** Worked example 1: $u = -2$ has the highest effort of the three listed yet the lowest $J$ among them, because the terminal penalty dominates.
+## Limits: the discrete recipe
+<!-- bite: 9e374650-e8c5-4a28-bdad-bca8abd0d39f -->
+
+- **Stationarity finds candidates, not always the optimum.** Check every candidate's cost, as lesson 42's bilinear table does.
+- **Linear-in-input costs have no stationary input.** They need input bounds and bang-bang structure instead.
+- **Two-point boundary problem.** State runs forwards, costate backwards; guessing $\lambda_k = S_kx_k$ (lesson 44) is the linear-quadratic escape.
+- **The cost is a modelling choice.** Different weights give different optima; $J$ encodes what you value, not a fact of nature.
 
 ## Check your understanding
 <!-- bite: 5081213e-d517-49a5-ac9a-aa16e4a6860c -->
@@ -244,6 +311,53 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: e60a9abc-7bc7-404f-95a2-44dc1eb0b06e -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="222eaa0e" answer="1" -->
+   $x_{k+1} = x_k + u_k$, $x_0 = 2$, $N = 2$, inputs $u_0 = u_1 = -1$, cost $J = \tfrac12\sum u_k^2 + 5x_2^2$. What is $J$?
+
+   <details><summary>Answer</summary>
+
+   $x_2 = 0$, so the terminal term vanishes and $J = \tfrac12(1 + 1) = \mathbf{1}$.
+
+   </details>
+
+2. <!-- q: exact id="0904befd" answer="12" -->
+   Terminal cost $\phi = 3x_N^2$, free end, $x_N = 2$. What is $\lambda_N$?
+
+   <details><summary>Answer</summary>
+
+   $\lambda_N = \partial\phi/\partial x_N = 6x_N = \mathbf{12}$.
+
+   </details>
+
+3. <!-- q: mcq id="e8e18df0" -->
+   For $H^k = \tfrac12(x_k^2 + 2u_k^2) + \lambda_{k+1}(0.5x_k + u_k)$, stationarity gives:
+
+   - [ ] $u_k = -2\lambda_{k+1}$
+   - [x] $u_k = -\lambda_{k+1}/2$
+   - [ ] $u_k = x_k$
+   - [ ] $u_k = -0.5x_k$
+
+   <details><summary>Answer</summary>
+
+   $\partial H/\partial u_k = 2u_k + \lambda_{k+1} = 0$, so $u_k = \mathbf{-\lambda_{k+1}/2}$.
+
+   </details>
+
+4. <!-- q: exact id="883f6a1b" answer="-1.5" -->
+   Stationarity for $\tfrac12 R u_k^2 + \lambda_{k+1} B u_k$ with $R = 4$, $B = 2$, $\lambda_{k+1} = 3$: what is $u_k$?
+
+   <details><summary>Answer</summary>
+
+   $Ru_k + B\lambda_{k+1} = 0$ gives $u_k = -2 \times 3 / 4 = \mathbf{-1.5}$.
+
+   </details>
+
+
 ## Practice: the vector version
 <!-- bite: ee9b491a-00c0-4b28-a1c2-922943edbc8e -->
 
@@ -259,6 +373,7 @@ You can write the Hamiltonian, the three equations and the boundary conditions, 
 ## Related
 <!-- bite: fae54a23-7db4-4bc0-8c03-bde4e851a704 -->
 
+- Previous: [[control-theory/41-kalman-filter|41 — The Kalman Filter]] — the dual optimisation for estimation.
 - [[operations-research/08-dynamic-programming|Dynamic Programming]]: the other road to the same answers.
 - [[control-theory/optimal-control-problem-bank|Optimal control problem bank]]: every problem from the sheets.
 - [[control-theory/index|Control theory map]]
@@ -268,6 +383,6 @@ You can write the Hamiltonian, the three equations and the boundary conditions, 
 
 **Level:** Advanced. **Covers:** performance indices, the Hamiltonian, the state, costate and stationarity equations, boundary conditions, and Lewis problem 2.1-1 solved and checked.
 
-**Where it sits:** lesson 42 of 58, part 1 of 4 on optimal control.
+**Where it sits:** lesson 42 of 66, part 1 of 4 on optimal control.
 
 **Source:** the author's optimal-control problem sheets, from F. L. Lewis, *Optimal Control*, chapter 2 (problems 2.1-1, 2.1-2, 2.2-6). Numbers and the cost curve are checked in `scripts/diagrams/control_theory.py`.

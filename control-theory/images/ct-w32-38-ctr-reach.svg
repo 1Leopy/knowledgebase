@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img">
+<title>Controllability columns B = [0,1] and AB = [1,-3] point different ways: rank 2</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="56.0" y1="376.0" x2="56.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="56.0" y="392.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1.5</text>
+<line x1="295.1" y1="376.0" x2="295.1" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="295.1" y="392.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="582.0" y1="376.0" x2="582.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="582.0" y="392.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1.8</text>
+<line x1="56.0" y1="376.0" x2="582.0" y2="376.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="380.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-3.8</text>
+<line x1="56.0" y1="133.1" x2="582.0" y2="133.1" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="137.1" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="18.0" x2="582.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="22.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1.8</text>
+<line x1="56.0" y1="133.1" x2="582.0" y2="133.1" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="295.1" y1="376.0" x2="295.1" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="319.0" y="412.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">x1 direction</text>
+<text x="14" y="197.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 197.0)" font-family="system-ui, sans-serif">x2 direction</text>
+<path d="M295.1,133.1 L291.6,140.1 L298.6,140.1 Z" fill="#2563eb"/>
+<line x1="295.1" y1="133.1" x2="295.1" y2="69.1" stroke="#2563eb" stroke-width="2"/>
+<text x="303.1" y="63.1" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<path d="M295.1,133.1 L293.3,125.5 L287.9,129.9 Z" fill="#f59e0b"/>
+<line x1="295.1" y1="133.1" x2="454.5" y2="324.9" stroke="#f59e0b" stroke-width="2"/>
+<text x="462.5" y="328.9" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">AB</text>
+</svg>

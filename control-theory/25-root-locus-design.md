@@ -4,7 +4,7 @@ id: a42eea37-3fdd-40b2-87bc-dfe5cabe098c
 
 # Design by Root Locus: Lead and Lag Compensators
 
-When no gain puts the poles where the specification wants them, a compensator reshapes the root locus so it does.
+Lesson 24 let you test any point and name its gain. But what if the pole your specification needs is not on any locus at all — can a compensator bend the locus to reach it?
 
 ## Before you start
 <!-- bite: 435d2d2c-bf73-4997-bbdd-0ee0a4ad3605 -->
@@ -36,6 +36,16 @@ The root locus is a set of railway tracks the poles must ride. If the station yo
 
 **Where the analogy stops working.** Laying track somewhere never affects the rest of the railway. Adding a pole or zero reshapes *every* branch a little, so after designing you must check the other poles too.
 
+## Terms used in compensator design
+<!-- bite: 0abc0528-5ef1-46e7-b092-9a3b99ad38ad -->
+
+1. **Compensator**: This is an extra transfer function $G_c(s)$ put in the loop whose own poles and zeros reshape the root locus.
+2. **Desired pole**: This is the closed-loop pole the specification asks for, found from the overshoot and settling time (lesson 14). It is also called the design point.
+3. **Angle deficiency**: This is how many degrees of extra angle a compensator must add at the desired pole so that the total reaches $180°$.
+4. **Lead compensator**: This is a compensator whose zero is nearer the origin than its pole. It adds positive angle at the design point and pulls the locus left.
+5. **Lag compensator**: This is a compensator whose pole and zero sit close together near the origin. It hardly moves the locus at the dominant poles but multiplies the low-frequency gain.
+6. **Velocity error constant $K_v$**: This is the number that sets the steady error to a ramp input (lesson 18). A lag compensator raises it by its zero-to-pole ratio.
+
 ## What adding poles and zeros does
 <!-- bite: 19810acd-8d95-49e8-ac6d-3439099917f1 -->
 
@@ -61,7 +71,7 @@ The zero is nearer the origin than the pole: the zero "leads". Its net angle at 
 ## Seeing why a lead leads
 <!-- bite: 9b9751fa-e5a8-43b5-aafc-0519523b23a9 -->
 
-![A lead compensator's zero at -3 and pole at -12. From the point -2 + 4j, the arrow from the zero is steep, 75.96 degrees, and the arrow from the pole is shallow, 21.80. Zero angles add and pole angles subtract, so the compensator adds 54.16 degrees there](images/sweep-lead-angle.svg)
+![A lead compensator's zero at -3 and pole at -12. From the point -2 + 4j, the arrow from the zero is steep, 75.96 degrees, and the arrow from the pole is shallow, 21.80. Zero angles add and pole angles subtract, so the compensator adds 54.16 degrees there.](images/sweep-lead-angle.svg)
 
 A lead with its zero at $-3$ and pole at $-12$, seen from a point above the axis. The zero is nearer, so its arrow is steep (75.96°); the pole is far, so its arrow is shallow (21.80°). Zero angles add and pole angles subtract, so the pair adds 54.16° at that point. That positive angle is what pulls the locus over to the left.
 
@@ -93,7 +103,7 @@ Step 4's check matters here. The closed loop now has four poles: the designed pa
 ## Seeing the lead design
 <!-- bite: 9f15a422-6b35-41fb-99e7-f3ff02e1d33e -->
 
-![Left: the uncompensated locus, grey, crosses the zeta = 0.358 line at -1.006 + 2.627j; the target -2.014 + 5.255j is off it. With the lead (s + 5)/(s + 42.97) the new locus, blue, passes through the target. Right: step responses. Uncompensated, K = 63.2: 28 percent over, settled by 4.0 s. Compensated, K = 1425: 31 percent over, settled by 2.0 s](images/sweep-lead-design.svg)
+![Left: the uncompensated locus, grey, crosses the zeta = 0.358 line at -1.006 + 2.627j; the target -2.014 + 5.255j is off it. With the lead (s + 5)/(s + 42.97) the new locus, blue, passes through the target. Right: step responses. Uncompensated, K = 63.2: 28 percent over, settled by 4.0 s. Compensated, K = 1425: 31 percent over, settled by 2.0 s.](images/sweep-lead-design.svg)
 
 Left: both loci, computed. The grey one (no compensator) crosses the dashed $\zeta = 0.358$ line at "before", and never comes near the red target. Adding the zero at $-5$ and pole at $-42.97$ bends it into the blue one, which runs straight through the target.
 
@@ -114,7 +124,7 @@ Use it when the **transient is already fine but the steady-state error isn't**. 
 ## Seeing the lag pair
 <!-- bite: 367eb497-dae3-4739-8c63-d668ecb0c038 -->
 
-![The lag pair from the worked example below, zoomed to the origin: zero at -0.053, pole at -0.0056. From the dominant pole at -0.331 + 0.586j the two arrows are nearly parallel and add only -3.7 degrees, so the locus barely moves. At s = 0 the pair multiplies the gain by 0.053/0.0056 = 9.4](images/sweep-lag-pair.svg)
+![The lag pair from the worked example below, zoomed to the origin: zero at -0.053, pole at -0.0056. From the dominant pole at -0.331 + 0.586j the two arrows are nearly parallel and add only -3.7 degrees, so the locus barely moves. At s = 0 the pair multiplies the gain by 0.053/0.0056 = 9.4.](images/sweep-lag-pair.svg)
 
 This uses the numbers from the worked example below. The pair sits right next to the origin, the zero at $-0.053$ and the pole at $-0.0056$. Seen from the dominant pole, far away, the two arrows are almost parallel, so their angles nearly cancel: only $-3.7°$ is left, and the locus there hardly moves. But at $s = 0$ the compensator is $0.053/0.0056 = 9.4$: the low-frequency gain, and with it $K_v$, goes up more than ninefold.
 
@@ -133,9 +143,84 @@ The transient is almost unchanged, and the ramp error is nearly ten times smalle
 ## Seeing the lag on a ramp
 <!-- bite: ea524942-3f49-42a4-9514-ad472bfa90bb -->
 
-![The ramp error without the lag, grey, settles at 1/0.53 = 1.89. With the lag, blue, K_v = 4.87 and the error ends at 0.21, about nine times smaller; the slow lag pole at -0.0056 makes the last part of the drop take a few hundred seconds](images/sweep-lag-ramp.svg)
+![The ramp error without the lag, grey, settles at 1/0.53 = 1.89. With the lag, blue, K_v = 4.87 and the error ends at 0.21, about nine times smaller; the slow lag pole at -0.0056 makes the last part of the drop take a few hundred seconds.](images/sweep-lag-ramp.svg)
 
 Both loops following a ramp, and the gap between ramp and output. Without the lag (grey) the gap settles at $1/K_v = 1.89$. With the lag (blue), $K_v = 4.87$ and the gap ends at 0.21, about nine times smaller. One honest cost shows: the lag's pole at $-0.0056$ is very slow, so the last part of the drop creeps in over a couple of hundred seconds.
+
+## Worked example 1: a lead design from an angle deficiency
+<!-- bite: 089387d0-538a-4b91-944d-55778e13be7d -->
+
+**Formula.** Deficiency $\theta_c = \sum\angle(\text{from plant poles at } s_d) - 180°$; the compensator must then satisfy $\angle(\text{from its zero}) - \angle(\text{from its pole}) = \theta_c$ at $s_d$, and the gain follows from the magnitude condition over all poles and zeros.
+
+**Knowns:** $G(s) = K/(s(s+2)(s+8))$, unity feedback. The specification wants a dominant pole at $s_d = -2 + 4j$ (about $21\%$ overshoot from $\zeta = 0.447$, settling near $2$ s).
+
+**Want:** the deficiency, a zero and pole that supply it, the total gain, and the other closed-loop poles $= ?$
+
+## Worked example 1 continued: a lead design from an angle deficiency
+<!-- bite: f30024cf-4b44-4e82-9257-a79cddf522c1 -->
+
+**Put in the values:** angles from the poles at $0$, $-2$ and $-8$ to $s_d$ are $116.57°$, $90.00°$ and $33.69°$, totalling $240.26°$, so $\theta_c = \mathbf{60.26°}$. Choose the zero at $-3$: its angle at $s_d$ is $75.96°$, so the pole's angle must be $75.96 - 60.26 = 15.71°$, which places the pole at $\mathbf{-16.22}$ (its distance along the real axis is $4/\tan 15.71° = 14.22$ from $-2$). The magnitude condition over the four poles and one zero gives $K = \mathbf{462}$. The compensated closed loop has the designed pair at $-2 \pm 4j$ plus poles at $-3.75$ and $-18.47$: both far left of the design point, so the dominant pair still rules the response, as the picture shows.
+
+![Lead design for K over s(s+2)(s+8) with target -2+4j: the uncompensated locus in grey misses the target, the compensated locus in blue with zero at -3 and pole at -16.2 passes through it at total gain 462.](images/ct-w31-25-we1-lead.svg)
+
+## Worked example 2: a lag design that leaves the transient alone
+<!-- bite: b27cf8bb-951d-485e-9357-7e191254a56b -->
+
+**Formula.** Ratio $\beta = K_v\text{(wanted)}/K_v\text{(present)}$; place the zero at $1/T$ and the pole at $1/(\beta T)$ near the origin; check that the pair's net angle at the dominant pole is only a few degrees.
+
+**Knowns:** $G(s) = K/(s(s+1)(s+3))$. On the $\zeta = 0.5$ line the locus is crossed at $s_d = -0.375 + 0.650j$ ($\omega_n = 0.75$) with $K = 1.83$, so $K_v = K/3 = 0.609$. The specification wants $K_v = 3$ with the same transient.
+
+**Want:** $\beta$, the lag pair, the angle it adds at $s_d$, and the new dominant poles $= ?$
+
+## Worked example 2 continued: a lag design that leaves the transient alone
+<!-- bite: 3c184a35-5aac-4127-8e71-cbbb52a1c858 -->
+
+**Put in the values:** $\beta = 3/0.609 = \mathbf{4.92}$. Choose $T = 20$: zero at $1/T = \mathbf{0.05}$, pole at $1/(\beta T) = \mathbf{0.0102}$. At $s_d$ the zero's angle minus the pole's angle is only $\mathbf{-2.74°}$, well under the $5°$ rule of thumb, so the locus at the dominant poles barely moves. With the gain left at $K = 1.83$ the new dominant pair is $-0.355 \pm 0.632j$ ($\zeta = 0.49$, against $0.50$ before), and $K_v$ becomes $3.0$ at low frequency: the ramp error drops fivefold while the step response is nearly unchanged. The price, visible in the picture's slow tail, is the extra pole near $-0.054$.
+
+![Lag design on K/(s(s+1)(s+3)): the lag zero at -0.05 and pole at -0.0102 sit at the origin, add only -2.7 degrees at the dominant pair -0.375+0.650j, and multiply the velocity error constant by 4.92.](images/ct-w31-25-we2-lag.svg)
+
+## Worked example 3: what one added pole costs
+<!-- bite: c6d969e3-bacc-46b3-8adb-33ca9af65c0f -->
+
+**Formula.** Routh (lesson 16) on each characteristic equation; asymptotes from the centroid rule of lesson 23.
+
+**Knowns:** a first-order loop $K/(s(s+2))$, which is stable for every $K > 0$ (its characteristic equation is $s^2 + 2s + K$). Now add one pole: $K/(s(s+2)(s+6))$, characteristic equation $s^3 + 8s^2 + 12s + K$.
+
+**Want:** the new centroid and asymptotes, and the gain where stability is now lost $= ?$
+
+## Worked example 3 continued: what one added pole costs
+<!-- bite: 9589a21f-1244-406a-b380-0a317def521c -->
+
+**Put in the values:** the centroid moves from $-1$ (two vertical asymptotes) to $(0 - 2 - 6)/3 = \mathbf{-2.67}$ with three asymptotes at $60°$, $180°$ and $300°$. Routh needs $8 \times 12 > K$, so the loop now goes unstable at $\mathbf{K = 96}$, crossing at $\omega = \sqrt{12} = \mathbf{3.464}$ rad/s. A loop that could not be made unstable by gain alone now can: that is the cost side of adding a pole, balanced against the steady-state benefit of an integrator in lesson 23's warning.
+
+![Adding a pole at -6 to K/(s(s+2)): the two-pole locus in grey has vertical asymptotes, the three-pole locus in blue has asymptotes at 60, 180 and 300 degrees from -2.67 and crosses the imaginary axis at 3.464j when K is 96.](images/ct-w31-25-we3-pole.svg)
+
+## Runnable check: deficiency and lag ratio
+<!-- bite: a0d106c9-a4b7-4c7e-86b8-ed8b77fe2dfc -->
+
+The first steps of worked examples 1 and 2 as a script. Save as `compensator_check.py` and run `python3 compensator_check.py` — only `cmath` and `math` again:
+
+```python
+import cmath, math
+def ang(z):
+    return math.degrees(cmath.phase(z))
+sd = -2 + 4j
+total = sum(ang(sd - p) for p in (0, -2, -8))
+print(f"uncompensated angle at sd: {-total:.2f} deg, deficiency {total - 180:.2f} deg")
+print(f"zero at -3 angle {ang(sd + 3):.2f} deg, so pole angle needed {ang(sd + 3) - (total - 180):.2f} deg")
+beta = 3 / 0.609375
+print(f"lag example: beta = {beta:.2f} for Kv 0.61 -> 3.0")
+```
+
+You should see:
+
+```text
+uncompensated angle at sd: -240.26 deg, deficiency 60.26 deg
+zero at -3 angle 75.96 deg, so pole angle needed 15.71 deg
+lag example: beta = 4.92 for Kv 0.61 -> 3.0
+```
+
+Move the chosen zero and the pole angle line moves with it: that one line, $\theta_p = \theta_z - \theta_c$, is the whole lead placement step.
 
 ## Common pitfalls
 <!-- bite: e28c226a-83a5-4c57-9507-58a43f5831b8 -->
@@ -144,6 +229,15 @@ Both loops following a ramp, and the gap between ramp and output. Without the la
 2. **Putting a lag pair far from the origin.** It then changes the transient too.
 3. **Expecting a lead to fix steady-state error.** That's the lag's job.
 4. **Choosing the lead's zero on top of a plant pole.** That's pole-zero cancellation; it's fine only for a well-known stable pole.
+5. **Forgetting the lag pair's slow pole.** Worked example 2's extra pole at $-0.054$ leaves a long, small tail in the response even though the dominant pair hardly moved; check all four poles, not just the designed pair.
+6. **Expecting an added pole to be free.** Worked example 3: one added pole turned an always-stable loop into one unstable past $K = 96$. Every pole you add must be paid for in angle.
+
+## Limits: designs on a model
+<!-- bite: 2d5aeb2a-f12a-4078-a999-09bda27d53c8 -->
+
+- **The other poles are part of the design.** Both worked examples needed a check of the poles the compensator added; a far-away pole is harmless, a near one can take over the response.
+- **Lead poles far away ask a lot of hardware.** Worked example 1's pole at $-16.22$ against a zero at $-3$ is a ratio of about $5$; much larger ratios amplify noise and are hard to build faithfully. The lesson's opening lead used a ratio near $8.6$ ($-5$ against $-42.97$), which is already aggressive.
+- **Lag tails are slow by construction.** A pole at $-0.0102$ means a time constant near $100$ s; the steady-state benefit arrives gradually, as the ramp picture in this lesson shows.
 
 ## Check your understanding
 <!-- bite: 2610c6ca-21f6-4bb0-99e5-82fa147ddad8 -->
@@ -205,6 +299,52 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 680dffb4-3a44-4f0e-aeeb-e87cf8904547 -->
+
+Work each one on paper first, then check.
+
+1. <!-- q: exact id="38967649-935f-4e0e-a69c-dd68d3eea076" answer="45" accept="45°" -->
+   At a desired pole the uncompensated loop angle is $-225°$. How many degrees of lead must a compensator add?
+
+   <details><summary>Answer</summary>
+
+   $\theta_c = -180 - (-225) = \mathbf{45°}$.
+
+   </details>
+
+2. <!-- q: exact id="e22fbee1-4442-483f-8a4c-e083252630c6" answer="5" -->
+   A loop's velocity error constant is $K_v = 0.8$ and the specification needs $K_v = 4$. What lag ratio $\beta$ is required?
+
+   <details><summary>Answer</summary>
+
+   $\beta = 4/0.8 = \mathbf{5}$ — the lag pair multiplies the low-frequency gain by $5$.
+
+   </details>
+
+3. <!-- q: exact id="88fa5ae7-6d72-4e94-86d5-f98fbf69eab5" answer="62.6" sigfigs="3" -->
+   A lead compensator has its zero at $-2$ and its pole at $-20$. At the point $s_d = -1 + 3j$ the zero's angle is $71.57°$ and the pole's angle is $8.97°$. How many degrees of lead does the pair add there?
+
+   <details><summary>Answer</summary>
+
+   $71.57 - 8.97 = \mathbf{62.6°}$ of lead at that point, which is why the locus there is pulled left.
+
+   </details>
+
+4. <!-- q: mcq id="832d67ab-ffb9-4305-8ee5-9653e9fdf468" -->
+   A type-1 loop is stable for every gain. A designer adds a pole at $-6$ with no zero. What happens?
+
+   - [ ] Nothing: added poles never affect stability
+   - [x] The loop can now go unstable at a finite gain, as in worked example 3
+   - [ ] The steady-state error to a ramp becomes zero
+   - [ ] The loop becomes type 0
+
+   <details><summary>Answer</summary>
+
+   The extra pole adds phase lag and a third asymptote: $K/(s(s+2)(s+6))$ goes unstable at $K = 96$, where the two-pole loop never did.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 976c1bd0-3cad-4b9e-9dc6-ce8e591d59b7 -->
 
@@ -213,6 +353,7 @@ You can design lead and lag compensators on the root locus. **Next:** [[control-
 ## Related
 <!-- bite: 29a038c4-11ce-47a5-9a82-eb63b9db6eb1 -->
 
+- Previous: [[control-theory/24-root-locus-2|24 — Root Locus 2: Test Points, Departure Angles and Positive Feedback]] — the angle tests this design procedure uses at every step.
 - [[control-theory/21-pid-control-1|21 — PID Control 1: The Three Terms]]: lead as filtered PD, lag as approximate PI.
 - [[control-theory/04-modelling-2|04 — Modelling 2: Transfer Functions of Electrical Circuits]]: op-amp compensators.
 - [[control-theory/index|Control theory map]]
@@ -222,6 +363,6 @@ You can design lead and lag compensators on the root locus. **Next:** [[control-
 
 **Level:** Intermediate. **Covers:** the effects of added poles and zeros, lead and lag compensators, the angle-deficiency design procedure, a full lead design, the bisector method, and a full lag design.
 
-**Where it sits:** lesson 25 of 58, the design lesson after the two root locus lessons.
+**Where it sits:** lesson 25 of 66, the design lesson after the two root locus lessons.
 
 **Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University, chapter 11 (sections 1 to 4, examples 1 and 2), with the lead example after N. S. Nise and the lag example after K. Ogata. Every angle, pole and gain is checked in `scripts/diagrams/control_theory.py`.

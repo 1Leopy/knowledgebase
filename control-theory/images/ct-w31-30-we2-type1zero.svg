@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" role="img">
+<title>Polar plot of 6(s+3)/(s(s+1)(s+4)): vertical asymptote x=-4.125, through -2.12-2.47j at w=1, into the origin from -180 degrees, no finite negative-real crossing</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="142.6" y1="456.0" x2="142.6" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="142.6" y="472.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-4</text>
+<line x1="250.8" y1="456.0" x2="250.8" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="250.8" y="472.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-3</text>
+<line x1="359.0" y1="456.0" x2="359.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="359.0" y="472.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="467.2" y1="456.0" x2="467.2" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="467.2" y="472.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="575.4" y1="456.0" x2="575.4" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="575.4" y="472.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="373.9" x2="662.0" y2="373.9" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="377.9" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="56.0" y1="237.0" x2="662.0" y2="237.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="241.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="100.1" x2="662.0" y2="100.1" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="104.1" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="56.0" y1="237.0" x2="662.0" y2="237.0" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="575.4" y1="456.0" x2="575.4" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="359.0" y="492.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Re</text>
+<text x="14" y="237.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 237.0)" font-family="system-ui, sans-serif">Im</text>
+<path d="M317.4,451.4 L328.9,432.3 L340.5,414.5 L352.1,398.0 L363.7,382.7 L375.2,368.6 L386.5,355.6 L397.7,343.8 L408.6,332.9 L419.1,323.0 L429.4,314.0 L439.2,305.9 L448.6,298.5 L457.6,291.9 L466.1,285.9 L474.2,280.5 L481.8,275.7 L489.0,271.4 L495.7,267.5 L502.0,264.1 L507.8,261.0 L513.3,258.2 L518.4,255.8 L523.1,253.6 L527.4,251.7 L531.4,250.0 L535.2,248.4 L538.6,247.1 L541.7,245.8 L544.7,244.8 L547.3,243.8 L549.8,243.0 L552.1,242.2 L554.2,241.6 L556.1,241.0 L557.8,240.5 L559.4,240.0 L560.9,239.6 L563.5,239.0 L565.6,238.5 L567.4,238.1 L569.5,237.7 L571.1,237.4 L572.8,237.2 L574.4,237.1 L575.4,237.0" stroke="#2563eb" stroke-width="2.4" fill="none"/>
+<path d="M317.4,22.6 L328.9,41.7 L340.5,59.5 L352.1,76.0 L363.7,91.3 L375.2,105.4 L386.5,118.4 L397.7,130.2 L408.6,141.1 L419.1,151.0 L429.4,160.0 L439.2,168.1 L448.6,175.5 L457.6,182.1 L466.1,188.1 L474.2,193.5 L481.8,198.3 L489.0,202.6 L495.7,206.5 L502.0,209.9 L507.8,213.0 L513.3,215.8 L518.4,218.2 L523.1,220.4 L527.4,222.3 L531.4,224.0 L535.2,225.6 L538.6,226.9 L541.7,228.2 L544.7,229.2 L547.3,230.2 L549.8,231.0 L552.1,231.8 L554.2,232.4 L556.1,233.0 L557.8,233.5 L559.4,234.0 L560.9,234.4 L563.5,235.0 L565.6,235.5 L567.4,235.9 L569.5,236.3 L571.1,236.6 L572.8,236.8 L574.4,236.9 L575.4,237.0" stroke="#2563eb" stroke-width="2.4" fill="none"/>
+<circle cx="346.2" cy="406.1" r="6" fill="#f59e0b" stroke="none"/>
+<text x="358.2" y="410.1" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">w=1 point</text>
+<line x1="129.0" y1="456.0" x2="129.0" y2="18.0" stroke="#9ca3af" stroke-width="1.3" stroke-dasharray="5,4"/>
+<text x="139.0" y="59.1" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">asymptote -4.125</text>
+<circle cx="467.2" cy="237.0" r="6" fill="#dc2626" stroke="none"/>
+</svg>

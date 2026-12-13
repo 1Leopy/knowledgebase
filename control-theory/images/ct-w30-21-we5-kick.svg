@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Setpoint jump 3 in 0.05 s, Kd=1.5: D on error spikes to 90, on measurement 0</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="320.0" y="26.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Setpoint jump 3 in 0.05 s, Kd=1.5: D on error spikes to 90, on measurement 0</text>
+<line x1="70.0" y1="280.0" x2="610.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="70.0" y1="48.0" x2="70.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="64.0" y="284.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="70.0" y1="225.0" x2="610.0" y2="225.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="229.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">25</text>
+<line x1="70.0" y1="170.0" x2="610.0" y2="170.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="174.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">50</text>
+<line x1="70.0" y1="115.0" x2="610.0" y2="115.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="119.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">75</text>
+<line x1="70.0" y1="60.0" x2="610.0" y2="60.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="64.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">100</text>
+<text x="22.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">push units</text>
+<rect x="90.0" y="82.0" width="148.7" height="198.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.75"/>
+<text x="164.3" y="74.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">90</text>
+<text x="164.3" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">D on error</text>
+<rect x="256.7" y="280.0" width="148.7" height="0.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.75"/>
+<text x="331.0" y="272.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">0</text>
+<text x="331.0" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">D on measurement</text>
+<rect x="423.3" y="260.2" width="148.7" height="19.8" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.75"/>
+<text x="497.7" y="252.2" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">9</text>
+<text x="497.7" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">P term Kp=3 (context)</text>
+</svg>

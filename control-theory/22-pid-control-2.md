@@ -4,7 +4,7 @@ id: 0029b1a1-d040-4066-ac06-45630d93eb0f
 
 # PID Control 2: Tuning and Implementation
 
-Tuning is choosing the three gains, and implementation is turning the PID law into code that survives sampling, limits and noise.
+Lesson 21 said what each PID term does, but not what numbers to put in. How do you choose the three gains — and turn the law into code that survives real hardware?
 
 ## Before you start
 <!-- bite: 58f2c56d-58a1-4acd-a53a-4390b117ea31 -->
@@ -18,7 +18,7 @@ After this lesson you will be able to:
 3. write a discrete PID with anti-windup, a filtered derivative on the measurement and setpoint weighting, and run it on a simulated plant;
 4. explain cascade control and when PID isn't enough.
 
-## What this lesson covers
+## What PID tuning and implementation are
 <!-- bite: 1237d04b-046d-4596-b528-88bacb86c089 -->
 
 Lesson 21 said what each term does. Now the two practical questions: what numbers to put in, and how to write the code. Both matter equally. A well-tuned PID with no anti-windup still overshoots wildly, and perfect code with bad gains still oscillates. We'll finish by running the car's controller as a real program.
@@ -29,6 +29,16 @@ Lesson 21 said what each term does. Now the two practical questions: what number
 Tuning a PID is like adjusting a shower with three knobs: one for how hard you react, one for how patient you are, one for how much you look ahead. There are recipes that get you close quickly, then you nudge each knob and watch.
 
 **Where the analogy stops working.** In a shower the knobs barely affect each other. In a PID they do: more I usually means you need less P, and the recipes only know the plant through two or three numbers, so they are a starting point, never the answer.
+
+## Terms used in tuning and implementation
+<!-- bite: 45846fca-fbe6-4074-9f15-260e6af6eae8 -->
+
+1. **Ultimate period $T_u$**: This is the oscillation period at the ultimate gain $K_u$, when the loop rings steadily. It is measured by raising gain until sustained oscillation starts.
+2. **Integral time $T_i$** and **derivative time $T_d$**: These are times, with $K_i = K_p/T_i$ and $K_d = K_pT_d$. Recipes quote gains in this form; code usually wants $K_i$ and $K_d$ directly.
+3. **Lambda $\lambda$**: This is the closed-loop time constant you *ask for* in lambda tuning, in seconds. Bigger $\lambda$, slower and calmer loop.
+4. **Cascade control**: This is two loops, one inside the other: the outer loop's output is the inner loop's setpoint. The inner loop must be 5 to 10 times faster.
+5. **Setpoint weighting $\beta$**: This multiplies only the reference in the proportional term, $K_p(\beta r - y)$. Lower $\beta$ softens setpoint steps without touching disturbance response.
+6. **Bumpless transfer**: This is switching manual-to-automatic (or changing gains) without a jump in the output, by setting the integral state to match.
 
 ## What each knob does
 <!-- bite: 31ac06a3-3195-4545-b6a6-e528def5d10a -->
@@ -85,6 +95,38 @@ Remember this one: **Ziegler–Nichols is aggressive.** It aims for each oscilla
 
 For plants with a lot of dead time ($\theta/\tau > 0.3$), the **Cohen–Coon** recipe does better.
 
+## Worked example 1: Ziegler-Nichols from a step test, fresh numbers
+<!-- bite: e5d36995-07a9-4b2b-bd88-fad7645cac61 -->
+
+**Formula.** Open-loop PID: $K_p = 1.2\tau/(K\theta)$, $T_i = 2\theta$, $T_d = 0.5\theta$; then $K_i = K_p/T_i$, $K_d = K_pT_d$.
+
+**Knowns:** step test: plant gain $K = 1.5$, dead time $\theta = 2$ s, time constant $\tau = 12$ s.
+
+**Want:** the PI and PID gains $= ?$
+
+## Worked example 1 continued: Ziegler-Nichols from a step test, fresh numbers
+<!-- bite: d5cf079d-cf72-4cc2-8ac4-cd56010f8277 -->
+
+**Put in the values.** PID: $K_p = 1.2 \times 12/(1.5 \times 2) = 14.4/3 = \mathbf{4.8}$; $T_i = \mathbf{4}$ s so $K_i = 4.8/4 = \mathbf{1.2}$; $T_d = \mathbf{1}$ s so $K_d = 4.8 \times 1 = \mathbf{4.8}$. (PI row, for comparison: $K_p = 0.9\tau/(K\theta) = \mathbf{3.6}$, $T_i = 3.3\theta = \mathbf{6.6}$ s, $K_i = \mathbf{0.55}$.) Remember the warning below: these are starting gains, typically halved before use.
+
+![Bar chart of Ziegler-Nichols open-loop gains for K equals 1.5, theta equals 2 and tau equals 12, showing PI Kp 3.6 and PID Kp 4.8, Ki 1.2 and Kd 4.8.](images/ct-w30-22-we1-znopen.svg)
+
+## Worked example 2: Ziegler-Nichols from the ultimate gain
+<!-- bite: a58fe340-afb2-4097-9a2f-173ff35f617b -->
+
+**Formula.** Closed-loop PID: $K_p = 0.6K_u$, $T_i = T_u/2$, $T_d = T_u/8$; then $K_i = K_p/T_i$, $K_d = K_pT_d$.
+
+**Knowns:** steadily oscillating loop at $K_u = 12$ with period $T_u = 6$ s.
+
+**Want:** the PI and PID gains $= ?$
+
+## Worked example 2 continued: Ziegler-Nichols from the ultimate gain
+<!-- bite: cc9ff394-dee2-420e-8bc3-ae691a2f63c1 -->
+
+**Put in the values.** PID: $K_p = 0.6 \times 12 = \mathbf{7.2}$; $T_i = 6/2 = \mathbf{3}$ s, $K_i = 7.2/3 = \mathbf{2.4}$; $T_d = 6/8 = \mathbf{0.75}$ s, $K_d = 7.2 \times 0.75 = \mathbf{5.4}$. PI row: $K_p = 0.45 \times 12 = \mathbf{5.4}$, $T_i = 6/1.2 = \mathbf{5}$ s, $K_i = 5.4/5 = \mathbf{1.08}$. Never run this identification test on a plant where steady oscillation is dangerous — that caveat is part of the recipe.
+
+![Bar chart of Ziegler-Nichols closed-loop gains for ultimate gain 12 and period 6 seconds, showing PI Kp 5.4 and PID Kp 7.2, Ki 2.4 and Kd 5.4.](images/ct-w30-22-we2-znclosed.svg)
+
 ## Lambda tuning
 <!-- bite: 0a8a0b2b-846c-4ddf-ba09-38c33925aa79 -->
 
@@ -96,10 +138,26 @@ Same plant, asking for $\lambda = 6$ s: $K_p = 10/(2 \times 9) = 0.56$ and $T_i 
 
 The appeal is that $\lambda$ means something physical: "I want this loop to settle in about 30 seconds" instead of a bare number. A larger $\lambda$ is slower and more robust. When you have a model, this is the recommended default.
 
+## Worked example 3: lambda tuning: choosing the speed you ask for
+<!-- bite: 188ac3db-cd38-4951-9c16-a07b50b14ed3 -->
+
+**Formula.** $K_p = \tau/[K(\lambda + \theta)]$, $T_i = \tau$, so $K_i = K_p/\tau$.
+
+**Knowns:** plant $K = 3$, $\theta = 2$ s, $\tau = 15$ s. Compare asking for $\lambda = 3$ s against $\lambda = 8$ s.
+
+**Want:** $K_p$ (and $K_i$) for each $\lambda = ?$
+
+## Worked example 3 continued: lambda tuning: choosing the speed you ask for
+<!-- bite: 2fc75e0b-61e0-4855-903e-d897e14b20a0 -->
+
+**Put in the values.** $\lambda = 8$: $K_p = 15/[3 \times (8 + 2)] = 15/30 = \mathbf{0.5}$, $K_i = 0.5/15 = \mathbf{0.033}$. $\lambda = 3$: $K_p = 15/[3 \times 5] = \mathbf{1.0}$, twice as aggressive. The slip is choosing $\lambda$ smaller than the dead time and expecting speed: the delay caps what any tuning can ask for, and $\lambda$ below $\theta$ mostly buys overshoot.
+
+![Curve of lambda-tuning Kp equals 15 over 3(lambda plus 2) falling from 1.0 at lambda equals 3 seconds to 0.5 at lambda equals 8 seconds.](images/ct-w30-22-we3-lambda.svg)
+
 ## Seeing lambda against Ziegler–Nichols
 <!-- bite: f1ccfa35-4c45-4704-aadc-dc0d8404deaf -->
 
-![The plant 2e^(-3s)/(10s + 1) after a unit setpoint step. Ziegler-Nichols PID, Kp = 2, Ti = 6 s, Td = 1.5 s: 49 percent overshoot and ringing. Lambda PI with lambda = 6 s, Kp = 0.56, Ti = 10 s: a smooth rise with no overshoot, within 2 percent by 24 s](images/sweep-lambda-vs-zn.svg)
+![The plant 2e^(-3s)/(10s + 1) after a unit setpoint step. Ziegler-Nichols PID, Kp = 2, Ti = 6 s, Td = 1.5 s: 49 percent overshoot and ringing. Lambda PI with lambda = 6 s, Kp = 0.56, Ti = 10 s: a smooth rise with no overshoot, within 2 percent by 24 s.](images/sweep-lambda-vs-zn.svg)
 
 Both tunings on the same plant, simulated. The Ziegler–Nichols gains (red) shoot up to 1.49 and ring before settling. That's even more than the "roughly 25%" warning: the recipe aims for swings that die quickly, and a setpoint step on this plant overshoots by more. The lambda PI (green) rises smoothly, never overshoots, and is within 2% by 24 s. Slower to start, calmer all the way.
 
@@ -115,9 +173,25 @@ $\beta$ is between 0 and 1. With $\beta = 1$ this is the standard PID; with $\be
 ## Seeing β at work
 <!-- bite: a7546286-cc3e-4235-a60d-b42e466e0763 -->
 
-![The Ziegler-Nichols PID with three values of beta. Setpoint step at 0 s, a load pushing the plant down at 60 s. Beta = 1: 49 percent overshoot; 0.5: 10 percent; 0: 5 percent. After 60 s the three curves lie on top of each other, a dip of 0.13 for every beta](images/sweep-setpoint-weighting.svg)
+![The Ziegler-Nichols PID with three values of beta. Setpoint step at 0 s, a load pushing the plant down at 60 s. Beta = 1: 49 percent overshoot; 0.5: 10 percent; 0: 5 percent. After 60 s the three curves lie on top of each other, a dip of 0.13 for every beta.](images/sweep-setpoint-weighting.svg)
 
 The aggressive Ziegler–Nichols gains, kept as they are, with three values of $\beta$. Before 60 s, the setpoint step: $\beta = 1$ overshoots by 49%, $\beta = 0.5$ by 10%, $\beta = 0$ by 5%. At 60 s a load knocks the output down, and from there the three curves are one: the same dip of 0.13 and the same recovery. $\beta$ only softened the setpoint response, which is exactly what it's for.
+
+## Worked example 4: setpoint weighting at one instant
+<!-- bite: 6da7226c-0ec5-445b-a765-e0c0da0c41be -->
+
+**Formula.** $u = K_p(\beta r - y) + K_i\int e\,dt - K_d\,dy/dt$. Only the $K_p$ term sees $\beta$.
+
+**Knowns:** $K_p = 4$, $r = 10$, $y = 0$ at the instant of a setpoint step, integral contribution already $+6$, derivative contribution 0.
+
+**Want:** $u$ for $\beta = 1$, $0.5$ and $0 = ?$
+
+## Worked example 4 continued: setpoint weighting at one instant
+<!-- bite: be1259ee-6ac5-43b2-83b3-01c114537813 -->
+
+**Put in the values.** $\beta = 1$: $4(10 - 0) + 6 = \mathbf{46}$. $\beta = 0.5$: $4(5 - 0) + 6 = \mathbf{26}$. $\beta = 0$: $4(0 - 0) + 6 = \mathbf{6}$. The integral term — the disturbance-fighting part — is untouched; only the setpoint kick is softened, which is exactly the trade $\beta$ exists to make.
+
+![Bar chart of total push u for setpoint weighting beta equals 1, 0.5 and 0 with Kp equals 4, r equals 10, y equals 0 and integral contribution 6, showing totals 46, 26 and 6.](images/ct-w30-22-we4-beta.svg)
 
 ## Implementation: the car as a program
 <!-- bite: 419176b0-550b-473c-8018-3805ca42bc1a -->
@@ -242,6 +316,18 @@ But start with PID. The usual failure isn't that PID was too weak; it's that it 
 3. **Sleeping instead of timing.** A wandering sample time changes your gains every sample.
 4. **Closing the outer cascade loop first.** Inner first, always.
 
+5. **Asking lambda smaller than the dead time.** Worked example 3: $\lambda = 3$ s with $\theta = 2$ s already doubles the gain of $\lambda = 8$ s for speed the delay will not deliver.
+6. **Tuning on setpoint steps only, then wondering about loads.** Worked example 4's lesson: $\beta$ separates the two problems — tune for disturbances, soften the setpoint.
+
+## Limits: recipes are starting points
+<!-- bite: d3cb4059-5181-4ac3-8b79-8f454446e531 -->
+
+- **Ziegler-Nichols aims aggressive on purpose** (quarter-decay, roughly 25% overshoot); treat its gains as a first guess to halve and refine, never a final answer.
+
+- **Lambda tuning trusts the model.** Its calmness comes from $K$, $\theta$, $\tau$ being right; a wrong step-test model shifts the asked-for speed.
+
+- **The car program is a model of a controller, not of a car.** Its Euler plant step and fixed sample time are teaching simplifications; real sample times jitter, which is why the details bite above insists on measured timing.
+
 ## Check your understanding
 <!-- bite: 054cf9da-ee47-40c7-9439-0628d55cce12 -->
 
@@ -297,6 +383,61 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 7ba54aa5-2e59-47f6-be49-b02997fb5d2b -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="d3001896" answer="2.25" -->
+   A step test gives $K = 2$, $\theta = 3$ s, $\tau = 15$ s. What is the Ziegler-Nichols open-loop **PI** gain $K_p$?
+
+   <details><summary>Answer</summary>
+
+   $K_p = 0.9\tau/(K\theta) = 0.9 \times 15/(2 \times 3) = 13.5/6 = \mathbf{2.25}$. (The PID factor 1.2 would give 3.0 — a common slip.)
+
+   </details>
+
+2. <!-- q: exact id="1f443539" answer="1.5" -->
+   Closed-loop Ziegler-Nichols: $K_u = 10$, $T_u = 8$ s. For the PID row, what is $K_i$ (with $K_p = 6$, $T_i = 4$ s)?
+
+   <details><summary>Answer</summary>
+
+   $K_p = 0.6 \times 10 = 6$; $T_i = T_u/2 = 4$ s; $K_i = K_p/T_i = 6/4 = \mathbf{1.5}$.
+
+   </details>
+
+3. <!-- q: exact id="569fbc31" answer="1.25" -->
+   Lambda tuning on $K = 2$, $\theta = 2$ s, $\tau = 20$ s, asking for $\lambda = 6$ s. What is $K_p$?
+
+   <details><summary>Answer</summary>
+
+   $K_p = \tau/[K(\lambda + \theta)] = 20/[2 \times 8] = \mathbf{1.25}$, with $T_i = 20$ s.
+
+   </details>
+
+4. <!-- q: exact id="4e2b91cd" answer="14" -->
+   Setpoint weighting: $K_p = 5$, $r = 8$, $y = 2$, integral contribution $+4$, derivative contribution 0, and $\beta = 0.5$. What is $u$?
+
+   <details><summary>Answer</summary>
+
+   $u = K_p(\beta r - y) + 4 = 5(4 - 2) + 4 = 10 + 4 = \mathbf{14}$. At $\beta = 1$ it would be $5(8 - 2) + 4 = 34$.
+
+   </details>
+
+5. <!-- q: sketch id="cb31772e" -->
+   Sketch the expected shape (not exact numbers) of a lambda-tuned PI response to a unit setpoint step on a plant with dead time $\theta = 2$ s, when $\lambda = 8$ s was asked for. Mark the dead time and the 63% point.
+
+   <details><summary>Answer</summary>
+
+   ![Answer sketch of a lambda tuning target shape, flat for 2 seconds then rising as 1 minus exp(-(t minus 2) over 8) with no overshoot, reaching 0.632 at 10 seconds.](images/ct-w30-22-sketch.svg)
+
+   What to check:
+   - Flat at zero until $t = \theta = 2$ s: no tuning moves output before the delay.
+   - Then a smooth rise with no overshoot, the lambda PI target shape $1 - e^{-(t-2)/8}$.
+   - 63% of the step (0.632) at $t = 2 + 8 = 10$ s; settled (98%) near $t = 2 + 4\times8 = 34$ s.
+
+   </details>
+
 ## Practice: tune the car yourself
 <!-- bite: 5f230c3e-50c8-4ce8-a9c0-32eb47e01aeb -->
 
@@ -315,6 +456,7 @@ You can tune a PID by hand and by recipe, and you've run one with every practica
 
 ## Related
 <!-- bite: cb765446-7529-4fb3-8c9b-fd94b2a23b71 -->
+- Previous: [[control-theory/21-pid-control-1|21 — PID Control 1: The Three Terms]] — what each gain tuned here actually does.
 
 - [[control-theory/48-digital-control-1|48 — Digital Control 1: Sampling and the z-Transform]]: sampling the controller properly.
 - [[control-theory/projects|Projects]]: tune a PID on a simulated plant with dead time.
@@ -325,6 +467,7 @@ You can tune a PID by hand and by recipe, and you've run one with every practica
 
 **Level:** Intermediate. **Covers:** the knob table, hand tuning, Ziegler–Nichols, lambda tuning, setpoint weighting, a complete discrete PID program, the real-code details, cascade control and PID's limits.
 
-**Where it sits:** lesson 22 of 58, part 2 of 2 on PID control.
+**Where it sits:** lesson 22 of 66, part 2 of 2 on PID control.
 
 **Source:** `[reference]`, assembled from standard control texts. The program was run as shown; its output and lesson 21's figures come from the same controller in `scripts/diagrams/control_theory.py`.
+The new worked examples are pictured with `ct-w30-22-` images from `scripts/diagrams/control_wave30.py`, which asserts every Ziegler-Nichols, lambda and weighting number before drawing.

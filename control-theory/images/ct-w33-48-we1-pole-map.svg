@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img">
+<title>Pole mapping</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="460.0" x2="470.0" y2="460.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="90.0" y1="460.0" x2="90.0" y2="100.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="133.8" y1="460.0" x2="133.8" y2="465.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="133.8" y="478.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="280.0" y1="460.0" x2="280.0" y2="465.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="280.0" y="478.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="426.2" y1="460.0" x2="426.2" y2="465.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="426.2" y="478.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="85.0" y1="418.5" x2="90.0" y2="418.5" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="422.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="85.0" y1="280.0" x2="90.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="284.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="85.0" y1="141.5" x2="90.0" y2="141.5" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="145.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<text x="280.0" y="496.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Re z</text>
+<text x="80.0" y="90.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Im z</text>
+<path d="M 426.2 280.0 L 426.0 273.1 L 425.4 266.2 L 424.5 259.3 L 423.2 252.5 L 421.6 245.7 L 419.6 239.1 L 417.3 232.5 L 414.6 226.1 L 411.6 219.8 L 408.3 213.6 L 404.6 207.6 L 400.6 201.8 L 396.4 196.2 L 391.8 190.8 L 386.9 185.6 L 381.8 180.7 L 376.5 176.0 L 370.9 171.5 L 365.0 167.4 L 359.0 163.5 L 352.7 159.9 L 346.3 156.6 L 339.7 153.6 L 333.0 150.9 L 326.1 148.6 L 319.1 146.6 L 312.0 144.9 L 304.8 143.6 L 297.6 142.5 L 290.3 141.9 L 283.0 141.6 L 275.7 141.6 L 268.4 142.0 L 261.2 142.7 L 253.9 143.8 L 246.8 145.2 L 239.7 146.9 L 232.7 149.0 L 225.9 151.4 L 219.2 154.1 L 212.6 157.1 L 206.2 160.5 L 200.0 164.1 L 194.0 168.1 L 188.2 172.3 L 182.6 176.7 L 177.3 181.5 L 172.2 186.5 L 167.4 191.7 L 162.9 197.1 L 158.7 202.8 L 154.8 208.6 L 151.2 214.6 L 147.9 220.8 L 144.9 227.2 L 142.3 233.6 L 140.0 240.2 L 138.1 246.9 L 136.5 253.6 L 135.3 260.5 L 134.5 267.3 L 134.0 274.2 L 133.9 281.2 L 134.1 288.1 L 134.7 295.0 L 135.7 301.8 L 137.0 308.6 L 138.7 315.4 L 140.7 322.0 L 143.1 328.6 L 145.9 335.0 L 148.9 341.3 L 152.3 347.4 L 156.0 353.4 L 160.1 359.1 L 164.4 364.7 L 169.0 370.1 L 173.9 375.2 L 179.1 380.1 L 184.5 384.8 L 190.1 389.2 L 196.0 393.3 L 202.1 397.1 L 208.3 400.7 L 214.8 403.9 L 221.4 406.9 L 228.2 409.5 L 235.1 411.8 L 242.1 413.7 L 249.2 415.4 L 256.4 416.6 L 263.6 417.6 L 270.9 418.2 L 278.2 418.5 L 285.5 418.4 L 292.8 417.9 L 300.0 417.2 L 307.3 416.0 L 314.4 414.6 L 321.5 412.8 L 328.4 410.6 L 335.2 408.2 L 341.9 405.4 L 348.5 402.3 L 354.8 398.9 L 361.0 395.2 L 367.0 391.3 L 372.8 387.0 L 378.3 382.5 L 383.6 377.7 L 388.6 372.7 L 393.4 367.4 L 397.8 361.9 L 402.0 356.2 L 405.9 350.4 L 409.4 344.3 L 412.7 338.1 L 415.6 331.8 L 418.1 325.3 L 420.3 318.7 L 422.2 312.0 L 423.7 305.2 L 424.9 298.4 L 425.6 291.5 L 426.1 284.6 L 426.1 284.6" stroke="#6b7280" stroke-width="2.5" fill="none" stroke-dasharray="6,4"/>
+<line x1="90.0" y1="280.0" x2="470.0" y2="280.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="280.0" y1="100.0" x2="280.0" y2="460.0" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="368.6" cy="280.0" r="6" fill="#2563eb" stroke="none"/>
+<circle cx="394.3" cy="246.5" r="6" fill="#7c3aed" stroke="none"/>
+<circle cx="394.3" cy="313.5" r="6" fill="#7c3aed" stroke="none"/>
+<text x="376.0" y="260.6" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">s=-2, T=0.25: z=0.607</text>
+<text x="372.4" y="216.0" font-size="12.5" fill="#7c3aed" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">s=-2+/-3j, T=0.1</text>
+<text x="111.9" y="124.9" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Worked example 1: poles land inside the unit circle</text>
+</svg>

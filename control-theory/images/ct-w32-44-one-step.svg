@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img">
+<title>One Riccati step A=0.5, Q=2, R=1, S_next=3: K=0.375 and S_k=2.1875</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="60.0" y1="300.0" x2="580.0" y2="300.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="60.0" y1="50.0" x2="60.0" y2="300.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="56.0" y="54.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3.6</text>
+<text x="56.0" y="304.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<rect x="106.7" y="100.0" width="93.3" height="200.0" fill="#9ca3af" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="153.3" y="92.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<text x="153.3" y="320.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">S_next=3</text>
+<rect x="273.3" y="166.7" width="93.3" height="133.3" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="158.7" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<text x="320.0" y="320.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Q=2</text>
+<rect x="440.0" y="154.2" width="93.3" height="145.8" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="486.7" y="146.2" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2.19</text>
+<text x="486.7" y="320.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">S_k=2.1875</text>
+<text x="320.0" y="28.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">One Riccati step A=0.5, Q=2, R=1, S_next=3: K=0.375 and S_k=2.1875</text>
+</svg>

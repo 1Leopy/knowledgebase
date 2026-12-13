@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>A block diagram with forward gains 2 and 3 and feedback 0.5 converted to a signal flow graph. Nodes R, e, y and C, one forward path of gain 6, one loop of gain minus 3.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="320.0" y="28.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">forward 2 then 3, feedback H = 0.5:  path = 6,  loop = -3</text>
+<line x1="79.0" y1="130.0" x2="181.0" y2="130.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="181.0" y1="130.0" x2="190.2" y2="126.2" stroke="#1f2933" stroke-width="2"/>
+<line x1="181.0" y1="130.0" x2="190.2" y2="133.8" stroke="#1f2933" stroke-width="2"/>
+<text x="130.0" y="120.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<line x1="219.0" y1="130.0" x2="341.0" y2="130.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="341.0" y1="130.0" x2="350.2" y2="126.2" stroke="#1f2933" stroke-width="2"/>
+<line x1="341.0" y1="130.0" x2="350.2" y2="133.8" stroke="#1f2933" stroke-width="2"/>
+<text x="280.0" y="120.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<line x1="379.0" y1="130.0" x2="511.0" y2="130.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="511.0" y1="130.0" x2="520.2" y2="126.2" stroke="#1f2933" stroke-width="2"/>
+<line x1="511.0" y1="130.0" x2="520.2" y2="133.8" stroke="#1f2933" stroke-width="2"/>
+<text x="445.0" y="120.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<path d="M 530.0,166.0 L 530.0,250.0 L 200.0,250.0 L 200.0,166.0" stroke="#f59e0b" stroke-width="2" fill="none"/>
+<line x1="200.0" y1="166.0" x2="196.2" y2="156.8" stroke="#f59e0b" stroke-width="2"/>
+<line x1="200.0" y1="166.0" x2="203.8" y2="156.8" stroke="#f59e0b" stroke-width="2"/>
+<text x="200.0" y="268.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">-0.5</text>
+<circle cx="60.0" cy="130.0" r="17" fill="white" stroke="#1f2933"/>
+<text x="60.0" y="135.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R</text>
+<circle cx="200.0" cy="130.0" r="17" fill="white" stroke="#1f2933"/>
+<text x="200.0" y="135.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">e</text>
+<circle cx="360.0" cy="130.0" r="17" fill="white" stroke="#1f2933"/>
+<text x="360.0" y="135.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">y</text>
+<circle cx="530.0" cy="130.0" r="17" fill="white" stroke="#1f2933"/>
+<text x="530.0" y="135.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C</text>
+<text x="320.0" y="295.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R-&gt;e-&gt;y-&gt;C : P1 = 1.2.3 = 6 ; loop e-&gt;y-&gt;C-&gt;e : -3 (touching the path)</text>
+</svg>

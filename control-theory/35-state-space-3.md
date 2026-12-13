@@ -4,7 +4,7 @@ id: 4ca2ea53-ff87-4f08-94ee-7bf12097890c
 
 # State Space 3: From Transfer Function to State Space
 
-Decomposition turns any transfer function into a state-space model, almost mechanically in phase-variable form.
+Lesson 34 turned matrices into transfer functions — so how do you go the other way and build matrices from a transfer function you were handed?
 
 ## Before you start
 <!-- bite: 4760d6a9-9a02-467f-b64f-24b8727e9515 -->
@@ -30,6 +30,14 @@ A recipe written as one long sentence is hard to follow. Breaking it into number
 
 **Where the analogy stops working.** A recipe's steps are unique. A system can be broken into steps in infinitely many ways; phase-variable form is just the most mechanical one.
 
+## Terms used in decomposition
+<!-- bite: 856caa3d-49e7-44d4-9512-322a2531044c -->
+
+1. **Decomposition**: This is breaking one high-order equation into a chain of first-order equations, one per state. Phase-variable form is the mechanical version.
+2. **Phase variables**: These are also known as **phase-variable states**. They are the output and its successive derivatives, $x_1 = y$, $x_2 = \dot{y}$, and so on.
+3. **Controllable canonical form**: This is the phase-variable form under its other common name. The denominator coefficients sit in the bottom row of $A$.
+4. **Characteristic equation**: This is the polynomial set to zero that gives the poles. It can be read from the differential equation, the denominator, or $\det(sI - A)$ — all three agree.
+5. **Kirchhoff's laws**: These say voltages around a loop sum to zero and currents into a node sum to zero. For circuits they supply the component relations between states and inputs.
 ## Phase variables
 <!-- bite: 4ea1c0ff-307f-44c6-aa81-769847d8a961 -->
 
@@ -48,7 +56,7 @@ Ones above the diagonal, the negated denominator coefficients along the bottom r
 ## Seeing the integrator chain
 <!-- bite: 3abdfd60-ad9d-4645-8541-337145eb43d8 -->
 
-![Phase variables as a chain of three integrators. The input, scaled by b0, joins a sum whose output is the third derivative of y. The integrators turn it into x3 = y double dot, then x2 = y dot, then x1 = y. Each state is tapped and fed back through a2, a1 and a0 with a minus sign](images/sweep-phase-chain.svg)
+![Phase variables as a chain of three integrators. The input, scaled by b0, joins a sum whose output is the third derivative of y. The integrators turn it into x3 = y double dot, then x2 = y dot, then x1 = y. Each state is tapped and fed back through a2, a1 and a0 with a minus sign.](images/sweep-phase-chain.svg)
 
 Phase variables as a picture: three integrators in a row. Whatever goes into an integrator is the derivative of what comes out. So the sum on the left makes $\dddot{y}$. One integration gives $x_3 = \ddot{y}$, the next gives $x_2 = \dot{y}$, and the last gives $x_1 = y$.
 
@@ -68,7 +76,7 @@ The bottom row is $-24, -26, -9$: the denominator, constant term first, with sig
 ## Seeing the worked model
 <!-- bite: cac60780-c659-4db9-b07d-c38a591302a6 -->
 
-![The three phase variables of 24/(s³ + 9s² + 26s + 24) after a unit step. x1, the output, rises smoothly to 1 with no overshoot, since the poles -2, -3 and -4 are all real. x2, its slope, peaks at 0.75. x3, the slope of x2, peaks at 1.86, then goes negative as the rise slows](images/sweep-pv-worked.svg)
+![The three phase variables of 24/(s³ + 9s² + 26s + 24) after a unit step. x1, the output, rises smoothly to 1 with no overshoot, since the poles -2, -3 and -4 are all real. x2, its slope, peaks at 0.75. x3, the slope of x2, peaks at 1.86, then goes negative as the rise slows.](images/sweep-pv-worked.svg)
 
 The model you just built, given a unit step. Purple is $x_1 = y$: it climbs smoothly to 1 with no overshoot, because the poles $-2$, $-3$ and $-4$ (the roots of $s^3 + 9s^2 + 26s + 24$) are all real.
 
@@ -101,7 +109,7 @@ $$\dot{x}_1 = \frac{1}{C}x_2, \qquad \dot{x}_2 = \frac{1}{L}\big(v - x_1 - Rx_2\
 ## Seeing the circuit's states
 <!-- bite: df8d3a8b-698a-4512-ae78-1343e3ac9d52 -->
 
-![The series RLC circuit of lesson 04, R = 1 ohm, L = 1 H, C = 0.25 F, with states x1 = the capacitor voltage and x2 = the current. With a 1 V step the current surges to 0.36 A at 0.68 s and rings down to 0, while the capacitor voltage overshoots to 1.44 V at 1.62 s and settles at 1 V](images/sweep-rlc-states.svg)
+![The series RLC circuit of lesson 04, R = 1 ohm, L = 1 H, C = 0.25 F, with states x1 = the capacitor voltage and x2 = the current. With a 1 V step the current surges to 0.36 A at 0.68 s and rings down to 0, while the capacitor voltage overshoots to 1.44 V at 1.62 s and settles at 1 V.](images/sweep-rlc-states.svg)
 
 The series RLC circuit from lesson 04, with $R = 1$ Ω, $L = 1$ H and $C = 0.25$ F. The state equations become $\dot{x}_1 = 4x_2$ and $\dot{x}_2 = v - x_1 - x_2$.
 
@@ -118,6 +126,54 @@ The characteristic equation can be read three ways, and they must agree:
 
 For the phase-variable $A$ above, expanding $\det(sI - A)$ along its last row gives $s^3 + 9s^2 + 26s + 24$ directly: the companion form is built so that this works.
 
+## Worked example 1: a second-order transfer function with a constant numerator
+<!-- bite: cc831f18-00f9-4e1a-9d3a-549bcb3197b6 -->
+
+**Formula.** Denominator $s^2 + a_1s + a_0$ gives $A = \begin{bmatrix}0 & 1 \\ -a_0 & -a_1\end{bmatrix}$, $B = \begin{bmatrix}0 \\ b_0\end{bmatrix}$, $C = \begin{bmatrix}1 & 0\end{bmatrix}$.
+
+**Knowns:** $G(s) = 12/(s^2 + 5s + 6)$, starting from rest, driven by a unit step.
+
+**Want:** $A$, $B$, $C$, and the states at $t = 1$ s $= ?$
+
+## Worked example 1 continued: a second-order transfer function with a constant numerator
+<!-- bite: 9f85ab8e-0fce-4e27-97df-e0300e4ab6f9 -->
+
+**Put in the values:** $A = \begin{bmatrix}0 & 1 \\ -6 & -5\end{bmatrix}$, $B = \begin{bmatrix}0 \\ 12\end{bmatrix}$, $C = \begin{bmatrix}1 & 0\end{bmatrix}$. The step response is $x_1(t) = 2 - 6e^{-2t} + 4e^{-3t}$, so $x_1(1) = \mathbf{1.387}$ and its slope state is $x_2(1) = 12e^{-2} - 12e^{-3} = \mathbf{1.027}$. The output settles at $12/6 = \mathbf{2}$, the DC gain.
+
+![Phase variables for 12 over (s squared plus 5s plus 6) under a unit step: output x1 rises to settle at 2 while its slope x2 rises then falls back to zero as the output settles.](images/ct-w32-35-second-order.svg)
+
+## Worked example 2: the numerator polynomial moves to the output
+<!-- bite: 170c16e3-a446-4995-a5ef-412ef38cde5c -->
+
+**Formula.** Split off $1/(\text{denominator})$ with $B = [0,\ 1]^T$; the numerator coefficients then form $C$.
+
+**Knowns:** $G(s) = (2s + 4)/(s^2 + 5s + 6)$, unit step from rest.
+
+**Want:** $A$, $B$, $C$, the settled output, and $y(1) = ?$
+
+## Worked example 2 continued: the numerator polynomial moves to the output
+<!-- bite: f57cefd9-6952-4c2e-8407-fc972b8c6bfe -->
+
+**Put in the values:** $A$ is unchanged, $\begin{bmatrix}0 & 1 \\ -6 & -5\end{bmatrix}$; $B = \begin{bmatrix}0 \\ 1\end{bmatrix}$ and $C = \begin{bmatrix}4 & 2\end{bmatrix}$ (constant term first). The settled output is $4/6 = \mathbf{0.667}$ and $y(t) = 2/3 - (2/3)e^{-3t}$, so $y(1) = \mathbf{0.633}$. The numerator went into $C$, not $B$: the input still enters only the last state equation.
+
+![Output for (2s plus 4) over (s squared plus 5s plus 6) under a unit step, rising smoothly to settle at 0.667 with y at 1 second equal to 0.633.](images/ct-w32-35-numerator.svg)
+
+## Worked example 3: a series RL circuit from its component laws
+<!-- bite: ea934033-11a8-4639-b5be-0ae90421537d -->
+
+**Formula.** Inductor: $\dot{i} = v_L/L$; write $v_L$ from Kirchhoff's voltage law, which says the source voltage equals the resistor drop plus the inductor drop.
+
+**Knowns:** $R = 3\ \Omega$, $L = 2$ H in series, source stepped to $v = 6$ V, current starting at zero.
+
+**Want:** the state equation, the settled current, and $i(1) = ?$
+
+## Worked example 3 continued: a series RL circuit from its component laws
+<!-- bite: ddc080e1-25d6-4782-b910-8a04e2e23b6f -->
+
+**Put in the values:** $2\dot{i} = 6 - 3i$, so $\dot{i} = -1.5i + 0.5v$: $A = [-1.5]$, $B = [0.5]$. Settled current is $6/3 = \mathbf{2}$ A and $i(t) = 2(1 - e^{-1.5t})$, so $i(1) = \mathbf{1.554}$ A. One energy store, one state — the electrical twin of worked example 1's chain.
+
+![Current in a series RL circuit with R equals 3 ohms and L equals 2 henrys after a 6 volt step, following 2 times (1 minus e to minus 1.5t), reaching 1.554 amperes at 1 second and settling at 2 amperes.](images/ct-w32-35-rl.svg)
+
 ## Common pitfalls
 <!-- bite: ee5869d8-3c36-4595-b525-949a6f10a0f1 -->
 
@@ -125,6 +181,16 @@ For the phase-variable $A$ above, expanding $\det(sI - A)$ along its last row gi
 2. **Putting the numerator into $B$.** With a polynomial numerator, $B = [0, 0, 1]^T$ and the numerator goes into $C$.
 3. **Choosing non-energy states for a circuit.** Use capacitor voltages and inductor currents.
 4. **Expecting decomposition to be unique.** Phase-variable form is one of infinitely many correct models.
+
+5. **Using derivative states for a circuit.** Capacitor voltages and inductor currents are the states; output derivatives are not stored energy and mislead Kirchhoff's equations.
+6. **Forgetting the step settles by DC gain.** Worked example 1 settles at $12/6 = 2$, not at $12$; the denominator constant is part of the answer.
+## Limits: decomposition choices
+<!-- bite: 27692ecb-d756-4c8f-8e7b-dc94f1a6d67a -->
+
+- **Phase variables can be badly scaled.** If $y$ is metres, $\ddot{y}$ may be orders larger; badly balanced states degrade later numerics (lesson 34).
+- **A numerator zero at $s = 0$ hides steady output.** $C$ then has a zero constant entry and the DC gain is zero, however lively the transient looks.
+- **Decomposition is not unique.** Modal and observable forms give the same transfer function; phase-variable form is chosen for hand work, not physical meaning.
+- **Cancellations shrink the model.** A factor common to numerator and denominator disappears from the smallest realisation while the mode stays in the plant (lesson 34).
 
 ## Check your understanding
 <!-- bite: 4e0e00cb-5dab-4fd6-bb6a-9776d9b6a839 -->
@@ -191,14 +257,62 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: ddb13f4c-a478-43f8-b862-77047c749a8f -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="13de739c" answer="-3" -->
+   For $18/(s^2 + 4s + 3)$ in phase-variable form, what is the bottom-left entry of $A$?
+
+   <details><summary>Answer</summary>
+
+   The bottom row is the negated denominator coefficients, constant term first: $-a_0 = \mathbf{-3}$.
+
+   </details>
+
+2. <!-- q: exact id="aa505791" answer="4" -->
+   A transfer function has denominator $s^4 + 3s^3 + 5s^2 + 2s + 1$. How many states does its phase-variable model have?
+
+   <details><summary>Answer</summary>
+
+   One state per order of the denominator: $\mathbf{4}$.
+
+   </details>
+
+3. <!-- q: mcq id="421742e0" -->
+   For $(3s + 1)/(s^2 + 5s + 6)$ in phase-variable form, what is $C$?
+
+   - [x] $[1,\ 3]$
+   - [ ] $[1,\ 0]$
+   - [ ] $[3,\ 1]$
+   - [ ] $[6,\ 1]$
+
+   <details><summary>Answer</summary>
+
+   The numerator coefficients, constant term first, become $C = [1,\ 3]$; $B = [0,\ 1]^T$ carries the input.
+
+   </details>
+
+4. <!-- q: exact id="e1661692" answer="6" -->
+   What is the DC gain of $18/(s^2 + 4s + 3)$?
+
+   <details><summary>Answer</summary>
+
+   **Formula.** DC gain is the $s = 0$ value: $18/3 = \mathbf{6}$.
+
+   </details>
+
+
 ## Before moving on
 <!-- bite: ff9028a0-2eab-43c4-8730-7bd4ad16667f -->
 
-You can turn a transfer function or differential equation into state space. **Next:** [[control-theory/36-state-space-4|36 — State Space 4: Solving the State Equation with Laplace]].
+You can turn a transfer function or differential equation into state space. **Next:** [[control-theory/36-state-space-4|36 — State Space 4: Solving the State Equation with Laplace]], because lesson 36 solves the model you just built by hand.
 
 ## Related
 <!-- bite: 15403219-7475-4cc4-97a4-2b13603eccf0 -->
 
+- Previous: [[control-theory/34-state-space-2|34 — State Space 2: Solution, Eigenvalues and Conversions]] — converting the other way.
 - [[control-theory/04-modelling-2|04 — Modelling 2: Transfer Functions of Electrical Circuits]]: the circuit equations.
 - [[control-theory/index|Control theory map]]
 
@@ -207,6 +321,6 @@ You can turn a transfer function or differential equation into state space. **Ne
 
 **Level:** Intermediate. **Covers:** phase variables, decomposition with a constant numerator and with a numerator polynomial, state equations of a circuit, and characteristic equations three ways.
 
-**Where it sits:** lesson 35 of 58, part 3 of the state-space lessons.
+**Where it sits:** lesson 35 of 66, part 3 of the state-space lessons.
 
 **Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University, chapter 5 (sections 2 to 6); examples after N. S. Nise. Checked numerically in `scripts/diagrams/control_theory.py`.

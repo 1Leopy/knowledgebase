@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 450" width="780" height="450" role="img">
+<title>Tustin PI outputs</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="360.0" x2="710.0" y2="360.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="90.0" y1="360.0" x2="90.0" y2="110.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="178.6" y1="360.0" x2="178.6" y2="365.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="178.6" y="378.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="305.1" y1="360.0" x2="305.1" y2="365.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="305.1" y="378.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="431.6" y1="360.0" x2="431.6" y2="365.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="431.6" y="378.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="558.2" y1="360.0" x2="558.2" y2="365.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="558.2" y="378.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="85.0" y1="360.0" x2="90.0" y2="360.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="364.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="85.0" y1="270.7" x2="90.0" y2="270.7" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="274.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">100</text>
+<line x1="85.0" y1="181.4" x2="90.0" y2="181.4" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="185.4" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">200</text>
+<text x="400.0" y="396.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">sample k</text>
+<text x="80.0" y="100.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">u[k]</text>
+<rect x="138.1" y="144.4" width="81.0" height="215.6" fill="#7c3aed" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="178.6" y="134.4" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">241.5</text>
+<rect x="264.6" y="195.6" width="81.0" height="164.4" fill="#7c3aed" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="305.1" y="185.6" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">184.125</text>
+<rect x="391.1" y="247.5" width="81.0" height="112.5" fill="#7c3aed" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="431.6" y="237.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">126</text>
+<rect x="517.7" y="246.2" width="81.0" height="113.8" fill="#7c3aed" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="558.2" y="236.2" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">127.5</text>
+<text x="70.0" y="28.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Worked example 3: Tustin PI, Kp = 120, Ki = 30, T = 0.05 s</text>
+<text x="70.0" y="52.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Coefficients 120.75 and 119.25. Errors 2, 1.5, 1, 1 give u = 241.5, 184.1, 126, 127.5.</text>
+</svg>

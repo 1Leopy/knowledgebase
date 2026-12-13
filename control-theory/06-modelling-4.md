@@ -376,6 +376,6 @@ You can model rotational systems, gears and a DC motor. **Next:** [[control-theo
 
 **Level:** Intermediate. **Covers:** rotational elements, a two-inertia system, gear relations and reflected impedances, DC motor equations, motor constants from the torque-speed curve, and the geared motor's transfer function.
 
-**Where it sits:** lesson 6 of 58, part 4 of the modelling lessons.
+**Where it sits:** lesson 6 of 66, part 4 of the modelling lessons.
 
 **Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University, chapter 6 (sections 5 and 7, examples 6, 10 and 13). Numbers and the original diagrams from `scripts/diagrams/control_theory.py`; new worked-example pictures and their numbers from `scripts/diagrams/control_sweep.py`.

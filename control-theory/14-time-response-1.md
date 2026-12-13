@@ -4,7 +4,7 @@ id: 035220ab-a0f6-4302-8971-6c5be78e4a38
 
 # Time Response 1: First- and Second-Order Systems
 
-Time response is how a system's output changes over time after you change its input, and for most plants two or three numbers predict all of it.
+Lesson 13 can now hand you any transfer function from a graph. What does that transfer function actually do over time when its input steps?
 
 ## Before you start
 <!-- bite: 327dfa10-0e42-4cc9-b757-067734ae76f7 -->
@@ -34,6 +34,15 @@ Now push down on a car's bonnet and let go. It bounces up, past where it rests, 
 
 **Where the analogy stops working.** A trolley and a bonnet each have one obvious behaviour. A second-order system can be tuned to anything from a lazy creep to wild bouncing, depending on one number, the damping ratio.
 
+## Terms used in time response
+<!-- bite: 9c529ceb-f4de-4b8a-8f81-6597e8205330 -->
+
+1. **Time constant $\tau$**: This is how many seconds a first-order system needs to cover about 63% of its final change. A bigger $\tau$ is a slower system.
+2. **Settling time $t_s$**: This is how long until the response stays within a chosen band of its final value, usually 2% or 5%. Say which band you mean.
+3. **Overshoot $M_p$**: This is how far past the final value the response peaks, written as a fraction of that final value. A first-order system has none.
+4. **Peak time $t_p$** and **rise time $t_r$**: Peak time is when the highest point occurs; rise time is the time to climb most of the way, here from 10% to 90%.
+5. **Damped frequency $\omega_d$**: This is the frequency of the wobble you actually see. It is slower than the natural frequency $\omega_n$, because $\omega_d = \omega_n\sqrt{1-\zeta^2}$.
+
 ## First-order systems
 <!-- bite: fec105cf-33dd-44de-9157-6477742377c9 -->
 
@@ -52,6 +61,22 @@ Our car has $\tau = 20$ s. Step the engine force to 1000 N and the speed climbs 
 
 Remember this one: **settling time ≈ $4\tau$**. A first-order system can never overshoot, which is why heaters and simple circuits are so calm, and so slow.
 
+## Worked example 1: a first-order step, with fresh numbers
+<!-- bite: 867a06da-f4cf-4aec-ab7f-83d5ddf9915c -->
+
+**Formula.** For $G(s) = K/(\tau s + 1)$ under a unit step, $y(t) = K(1 - e^{-t/\tau})$; settling time is about $4\tau$.
+
+**Knowns:** $K = 3$, $\tau = 4$ s, unit step.
+
+**Want:** $y(4)$, $y(12)$ and the settling time $= ?$
+
+## Worked example 1 continued: a first-order step, with fresh numbers
+<!-- bite: 3a8baa22-c64b-4777-a727-8682b7784fe1 -->
+
+**Put in the values.** At one time constant, $y(4) = 3(1 - e^{-1}) = 3 \times 0.632 = \mathbf{1.90}$. At three, $y(12) = 3(1 - e^{-3}) = 3 \times 0.950 = \mathbf{2.85}$. Settling: $4\tau = \mathbf{16}$ s, where it is within 2% of 3. The plain case first: no overshoot is possible at any $K$ or $\tau$.
+
+![Step response of 3 over (4s plus 1) rising to 3, passing 1.90 at 4 seconds and 2.85 at 12 seconds.](images/ct-w30-14-we1-first.svg)
+
 ## Forced and natural response
 <!-- bite: bc01ef7d-9757-4cac-983e-baa9132567e6 -->
 
@@ -61,10 +86,42 @@ $$C(s) = \frac{s + 2}{s(s + 5)} = \frac{0.4}{s} + \frac{0.6}{s + 5} \quad\Longri
 
 The constant 0.4 comes from the input's pole at $s = 0$: the **forced** (steady-state) response. The decaying term comes from the system's own pole at $-5$: the **natural** (transient) response. Poles decide the natural response's shape; zeros and the input decide how much of each term appears.
 
+## Worked example 2: forced and natural parts, split by hand
+<!-- bite: 46632bcd-02e2-401a-9d3c-b6e2cfdce6eb -->
+
+**Formula.** With a unit step, $C(s) = G(s)/s$ splits by partial fractions into a $1/s$ term (forced, from the input pole) and pole terms (natural).
+
+**Knowns:** $T(s) = (s + 3)/(s + 6)$, unit step, so $C(s) = (s + 3)/[s(s + 6)]$.
+
+**Want:** the two terms, and $c(t) = ?$
+
+## Worked example 2 continued: forced and natural parts, split by hand
+<!-- bite: e732ab44-7162-4eb8-9461-5ee4a723cdeb -->
+
+**Put in the values.** Cover-up: the $1/s$ coefficient is $(0 + 3)/(0 + 6) = 0.5$; the $1/(s + 6)$ coefficient is $(-6 + 3)/(-6) = 0.5$. So $C(s) = 0.5/s + 0.5/(s + 6)$ and $c(t) = \mathbf{0.5 + 0.5e^{-6t}}$. This is the slip-friendly case: the output *starts* at 1.0 and falls to 0.5, because the zero at $-3$ lets it jump at $t = 0$ before the pole at $-6$ takes over.
+
+![Step response of (s plus 3) over (s plus 6), starting at 1 and falling to the forced value 0.5 as the natural term dies away.](images/ct-w30-14-we2-forced.svg)
+
 ## Reading a first-order step response
 <!-- bite: 687cc1d9-0b09-4b3d-8932-9f9c0b84b2e0 -->
 
 The course notes' test: a first-order system $K/(Ts + 1)$ is stepped, and its output settles at 0.72. So $K = 0.72$. The time constant is when the output reaches 63.2% of that: $0.632 \times 0.72 = 0.455$, which the plot shows at $T = 0.13$ s. Then the settling time is $4T = 0.52$ s, and the transfer function is $\dfrac{0.72}{0.13s + 1} = \dfrac{5.54}{s + 7.69}$.
+
+## Worked example 3: reading a model off a first-order plot
+<!-- bite: 935214a3-e31c-4d9f-8f58-f529dee3fdd7 -->
+
+**Formula.** Settled value is $K$; the time constant is where the curve reaches 63.2% of $K$; $G(s) = K/(\tau s + 1)$.
+
+**Knowns:** a plotted step response settles at 6 and reaches $0.632 \times 6 = 3.79$ at $t = 2.5$ s.
+
+**Want:** $K$, $\tau$, the transfer function and settling time $= ?$
+
+## Worked example 3 continued: reading a model off a first-order plot
+<!-- bite: 382f82b8-cd7c-4f53-84cf-362c6d533bc0 -->
+
+**Put in the values.** $K = \mathbf{6}$. That 63.2% point is one time constant in, so $\tau = \mathbf{2.5}$ s. Hence $G(s) = 6/(2.5s + 1) = \mathbf{2.4/(s + 0.4)}$, and settling time $4\tau = \mathbf{10}$ s. Reading the 63% point *from the start of the rise* matters here only because there is no dead time; lesson 15 adds one.
+
+![A first-order step response settling at 6, passing 3.79 at 2.5 seconds, which reads off a time constant of 2.5 seconds.](images/ct-w30-14-we5-read.svg)
 
 ## Second-order systems: the two numbers
 <!-- bite: e40d93cc-cf88-40fa-a4e5-f6b79f046ac0 -->
@@ -83,7 +140,7 @@ $$\omega_n = \sqrt{16000/250} = 8 \text{ rad/s}, \qquad \zeta = \frac{2000}{2\sq
 ## Seeing the natural frequency set the speed
 <!-- bite: 3597f111-cb40-4ecc-98b4-5cd71758de58 -->
 
-![Three second-order step responses, all with damping ratio 0.5, so all overshoot by the same 16 percent; with natural frequency 4, 8 and 16 rad/s they peak at 0.91, 0.45 and 0.23 s. Doubling omega_n halves every time](images/sweep-wn-speed.svg)
+![Three second-order step responses, all with damping ratio 0.5, so all overshoot by the same 16 percent; with natural frequency 4, 8 and 16 rad/s they peak at 0.91, 0.45 and 0.23 s. Doubling omega_n halves every time.](images/sweep-wn-speed.svg)
 
 Three systems with the same $\zeta = 0.5$ and three values of $\omega_n$. Look at the shape first: every curve climbs to the same 1.163 and dips back the same way. That's $\zeta$'s job, and $\zeta$ hasn't changed. Now look at the times: the peaks come at 0.91 s, 0.45 s and 0.23 s. Each doubling of $\omega_n$ halves them. The blue curve, $\omega_n = 8$, is the suspension.
 
@@ -166,6 +223,40 @@ Look at the formulas again, because two facts fall out of them:
 
 But real plants are higher than second order, and they rarely settle exactly where you want. The next lesson handles both.
 
+## Worked example 4: second-order specifications, worked
+<!-- bite: cbb95207-5506-411b-86b9-8579e1c2f1ad -->
+
+**Formula.** $M_p = e^{-\pi\zeta/\sqrt{1-\zeta^2}}$, $t_p = \pi/\omega_d$, $\omega_d = \omega_n\sqrt{1-\zeta^2}$, $t_s \approx 4/(\zeta\omega_n)$, $t_r \approx 1.8/\omega_n$.
+
+**Knowns:** $\zeta = 0.3$, $\omega_n = 6$ rad/s.
+
+**Want:** $M_p$, $t_p$, $t_s$ and $t_r = ?$
+
+## Worked example 4 continued: second-order specifications, worked
+<!-- bite: aaf481e5-82df-43bd-93bf-deef69331a06 -->
+
+**Rearrange first:** $\sqrt{1 - \zeta^2} = \sqrt{0.91} = 0.954$, so $\omega_d = 6 \times 0.954 = \mathbf{5.72}$ rad/s.
+
+**Put in the values.** $M_p = e^{-\pi(0.3)/0.954} = e^{-0.988} = \mathbf{0.372}$ (37.2% overshoot, peak 1.372). $t_p = \pi/5.72 = \mathbf{0.55}$ s. $t_s \approx 4/(0.3 \times 6) = \mathbf{2.22}$ s. $t_r \approx 1.8/6 = \mathbf{0.30}$ s. Light damping rings a lot: compare $\zeta = 0.5$ in the lesson's suspension, at 16%.
+
+![Step response with damping ratio 0.3 and natural frequency 6, peaking at 1.372 at 0.55 seconds and settling near 2.22 seconds.](images/ct-w30-14-we3-specs.svg)
+
+## Worked example 5: reading omega_n and zeta off a pole pair
+<!-- bite: 44154468-1444-4cc4-9a16-5b3729375a26 -->
+
+**Formula.** For poles $-\zeta\omega_n \pm j\omega_d$: distance from origin is $\omega_n$, height is $\omega_d$, horizontal distance is $\zeta\omega_n$; then use worked example 4's formulas.
+
+**Knowns:** poles at $-2 \pm 3j$.
+
+**Want:** $\omega_n$, $\zeta$, overshoot and settling time $= ?$
+
+## Worked example 5 continued: reading omega_n and zeta off a pole pair
+<!-- bite: 96048c8c-e54e-4f31-a803-45eb50637260 -->
+
+**Put in the values.** $\omega_n = \sqrt{2^2 + 3^2} = \sqrt{13} = \mathbf{3.61}$ rad/s. $\zeta = 2/3.61 = \mathbf{0.555}$, so $\sqrt{1 - \zeta^2} = 0.832$ and $M_p = e^{-\pi(0.555)/0.832} = e^{-2.095} = \mathbf{0.123}$ (12.3%). Settling needs only the real part: $t_s \approx 4/2 = \mathbf{2}$ s. Move these poles left and $t_s$ falls; move them toward the real axis and overshoot falls — the two knobs of the pole picture.
+
+![Poles at minus 2 plus or minus 3j in the left half plane, distance 3.61 from the origin as omega n, horizontal distance 2 as zeta omega n.](images/ct-w30-14-we4-pole.svg)
+
 ## Common pitfalls
 <!-- bite: 27997734-2cb9-458c-b21f-b75ac3d0cbd1 -->
 
@@ -173,6 +264,19 @@ But real plants are higher than second order, and they rarely settle exactly whe
 2. **Thinking $\zeta = 1$ is fastest.** It's fastest *without overshoot*; $\zeta = 0.7$ rises sooner and gets within 5% sooner.
 3. **Forgetting the formulas are approximate.** $t_s$ and $t_r$ are rules of thumb; only $M_p$ and $t_p$ are exact, and only for a pure second-order system with no zeros.
 4. **Mixing up $\omega_n$ and $\omega_d$.** The wobble you see is at $\omega_d$, which is slower than $\omega_n$.
+
+
+5. **Using $\omega_n$ where $\omega_d$ belongs.** Peak time uses the wobble frequency you see, $\omega_d = \omega_n\sqrt{1-\zeta^2}$, which is always slower.
+6. **Quoting $t_s$ and $t_r$ as exact.** They are rules of thumb for a pure second-order system with no zeros; $M_p$ and $t_p$ are the exact ones.
+
+## Limits: two formulas, honestly labelled
+<!-- bite: 5ab5dba1-86f0-46ff-ad0f-acf85e420ef1 -->
+
+- **The second-order numbers assume the standard form with no zeros.** A zero nearby (worked example 2) changes the peaks the formulas predict.
+
+- **$t_s \approx 4/(\zeta\omega_n)$ is an envelope estimate.** The real 2% settling time depends on where the wobble happens to cross the band.
+
+- **Percentages need a band.** "Settled" at 2% and at 5% are different times; the first-order $4\tau$ rule is the 2% one.
 
 ## Check your understanding
 <!-- bite: c6c8d3c1-3db2-4b0d-b304-01f4e16278e8 -->
@@ -238,6 +342,52 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 21742391-4a42-452a-bca8-5ebbbebf6f88 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="793d8b77" answer="3.1606" sigfigs="3" -->
+   A first-order system has $K = 5$ and $\tau = 2$ s. After a unit step, what is $y$ at $t = 2$ s?
+
+   <details><summary>Answer</summary>
+
+   $y(2) = 5(1 - e^{-1}) = 5 \times 0.632 = \mathbf{3.16}$ — one time constant in, 63.2% of the way.
+
+   </details>
+
+2. <!-- q: exact id="bbda34bc" answer="0.09478" sigfigs="2" -->
+   A second-order system has $\zeta = 0.6$. What is its fractional overshoot $M_p$?
+
+   <details><summary>Answer</summary>
+
+   $M_p = e^{-\pi(0.6)/\sqrt{1 - 0.36}} = e^{-\pi(0.6)/0.8} = e^{-2.356} = \mathbf{0.0948}$, about 9.5%.
+
+   </details>
+
+3. <!-- q: gap id="e0bed252" answers="5;0.6" -->
+   Poles sit at $-3 \pm 4j$. The natural frequency $\omega_n$ is ___ rad/s and the damping ratio $\zeta$ is ___.
+
+   <details><summary>Answer</summary>
+
+   $\omega_n = \sqrt{3^2 + 4^2} = 5$; $\zeta = 3/5 = 0.6$.
+
+   </details>
+
+4. <!-- q: sketch id="ad6fe873" -->
+   Sketch the unit step response of a second-order system with $\zeta = 0.4$ and $\omega_n = 5$ rad/s. Mark the peak value, the peak time and the approximate settling time ($t_s \approx 4/(\zeta\omega_n)$).
+
+   <details><summary>Answer</summary>
+
+   ![Answer step response with damping ratio 0.4 and natural frequency 5, peaking at 1.254 at 0.69 seconds and settling near 2 seconds.](images/ct-w30-14-sketch.svg)
+
+   What to check:
+   - Overshoot $M_p = e^{-\pi(0.4)/\sqrt{0.84}} \approx 0.254$, so the peak is about 1.254, not 1.4.
+   - $\omega_d = 5\sqrt{0.84} \approx 4.58$, so peak time $t_p = \pi/4.58 \approx 0.69$ s.
+   - Settling time $t_s \approx 4/(0.4 \times 5) = 2$ s, after which it stays near 1.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 8e70c61c-d44e-4d20-bb76-d271d46eecf2 -->
 
@@ -245,6 +395,7 @@ You can sketch first- and second-order step responses and calculate the four spe
 
 ## Related
 <!-- bite: 10eeb856-c904-4c16-bd1f-070ef0b67ec5 -->
+- Previous: [[control-theory/13-signal-flow-graphs-2|13 — Signal Flow Graphs 2: Mason's Gain Formula]] — where these transfer functions were read off.
 
 - [[control-theory/03-modelling-1|03 — Modelling 1: From Physics to Transfer Functions]]: where poles come from.
 - [[control-theory/23-root-locus-1|23 — Root Locus 1: Sketching the Locus]]: moving poles on purpose.
@@ -255,6 +406,8 @@ You can sketch first- and second-order step responses and calculate the four spe
 
 **Level:** Intermediate. **Covers:** forced and natural response, first-order step responses, the time constant and reading one from a plot, second-order systems and their four shapes, reading poles, and the step specifications, worked on the car and its suspension.
 
-**Where it sits:** lesson 14 of 58, part 1 of 2 on time response.
+**Where it sits:** lesson 14 of 66, part 1 of 2 on time response.
 
 **Source:** `[reference]` and the author's course notes (A. M. Hussein, *Control Engineering*, Benha University, chapter 7). Diagrams and numbers from `scripts/diagrams/control_theory.py`.
+
+The new worked examples are pictured with `ct-w30-14-` images from `scripts/diagrams/control_wave30.py`, which asserts every step-response number before drawing.

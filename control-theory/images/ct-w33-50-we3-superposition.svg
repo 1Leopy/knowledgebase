@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" width="740" height="440" role="img">
+<title>Superposition fails</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="350.0" x2="650.0" y2="350.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="90.0" y1="350.0" x2="90.0" y2="120.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="305.4" y1="350.0" x2="305.4" y2="355.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="305.4" y="368.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="520.8" y1="350.0" x2="520.8" y2="355.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="520.8" y="368.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="85.0" y1="350.0" x2="90.0" y2="350.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="354.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="85.0" y1="300.0" x2="90.0" y2="300.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="304.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="85.0" y1="250.0" x2="90.0" y2="250.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="254.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="85.0" y1="200.0" x2="90.0" y2="200.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="204.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="85.0" y1="150.0" x2="90.0" y2="150.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="82.0" y="154.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<text x="370.0" y="386.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">input u</text>
+<text x="80.0" y="110.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">steady x</text>
+<rect x="236.5" y="300.0" width="137.8" height="50.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.75"/>
+<rect x="451.8" y="150.0" width="137.8" height="200.0" fill="#7c3aed" stroke="none" stroke-width="1" fill-opacity="0.75"/>
+<rect x="451.8" y="250.0" width="137.8" height="100.0" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.35"/>
+<text x="305.4" y="288.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">u=1: x=1</text>
+<text x="520.8" y="138.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">u=2: x=4, not 2</text>
+<text x="520.8" y="238.0" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">linear guess 2 (hatched expectation)</text>
+<text x="70.0" y="28.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Worked example 3: doubling the input quadruples the output</text>
+<text x="70.0" y="52.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">xdot = -x + u^2: steady x = u^2. u=2 gives 4, where superposition predicts 2.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" width="680" height="460" role="img">
+<title>Inverse plots for K/((s-1)(s+2)) (P=1): K=4 does not encircle -1, Z=0; K=1 encircles it once clockwise, Z=1</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="81.8" y1="416.0" x2="81.8" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="81.8" y="432.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-3</text>
+<line x1="210.7" y1="416.0" x2="210.7" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="210.7" y="432.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="339.7" y1="416.0" x2="339.7" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="339.7" y="432.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="468.6" y1="416.0" x2="468.6" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="468.6" y="432.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="597.5" y1="416.0" x2="597.5" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="597.5" y="432.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="397.9" x2="662.0" y2="397.9" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="401.9" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="56.0" y1="307.5" x2="662.0" y2="307.5" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="311.5" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="56.0" y1="217.0" x2="662.0" y2="217.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="221.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="126.5" x2="662.0" y2="126.5" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="130.5" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="36.1" x2="662.0" y2="36.1" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="40.1" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="56.0" y1="217.0" x2="662.0" y2="217.0" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="468.6" y1="416.0" x2="468.6" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="359.0" y="452.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Re(1/L)</text>
+<text x="14" y="217.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 217.0)" font-family="system-ui, sans-serif">Im(1/L)</text>
+<path d="M210.7,216.9 L210.7,215.4 L210.6,213.8 L210.3,212.1 L210.1,210.5 L209.7,209.0 L209.2,207.1 L208.6,205.4 L207.8,203.4 L207.1,201.9 L206.2,200.1 L205.2,198.2 L203.9,196.1 L202.2,193.8 L201.3,192.5 L200.2,191.2 L199.0,189.8 L197.7,188.3 L196.3,186.7 L194.6,185.0 L192.8,183.3 L190.8,181.4 L188.5,179.5 L186.1,177.4 L183.3,175.3 L180.2,173.0 L176.7,170.6 L172.9,168.0 L168.7,165.3 L163.9,162.5 L158.7,159.5 L152.8,156.4 L146.3,153.0 L139.0,149.5 L130.9,145.8 L122.0,142.0 L112.0,137.8 L100.9,133.5 L88.5,128.9 L74.7,124.1 L59.4,119.0" stroke="#9ca3af" stroke-width="2.4" fill="none"/>
+<path d="M210.7,217.1 L210.7,218.6 L210.6,220.2 L210.3,221.9 L210.1,223.5 L209.7,225.0 L209.2,226.9 L208.6,228.6 L207.8,230.6 L207.1,232.1 L206.2,233.9 L205.2,235.8 L203.9,237.9 L202.2,240.2 L201.3,241.5 L200.2,242.8 L199.0,244.2 L197.7,245.7 L196.3,247.3 L194.6,249.0 L192.8,250.7 L190.8,252.6 L188.5,254.5 L186.1,256.6 L183.3,258.7 L180.2,261.0 L176.7,263.4 L172.9,266.0 L168.7,268.7 L163.9,271.5 L158.7,274.5 L152.8,277.6 L146.3,281.0 L139.0,284.5 L130.9,288.2 L122.0,292.0 L112.0,296.2 L100.9,300.5 L88.5,305.1 L74.7,309.9 L59.4,315.0" stroke="#9ca3af" stroke-width="2.4" fill="none"/>
+<path d="M404.1,217.0 L404.0,215.5 L403.5,213.9 L402.9,212.6 L402.0,211.2 L400.9,209.8 L399.6,208.6 L398.0,207.1 L396.5,206.0 L394.7,204.8 L392.4,203.4 L391.1,202.6 L389.6,201.8 L388.0,201.0 L386.2,200.1 L384.2,199.2 L381.9,198.2 L379.4,197.2 L376.7,196.1 L373.6,195.0 L370.1,193.8 L366.3,192.5 L362.0,191.2 L357.3,189.7 L352.0,188.3 L346.2,186.7 L339.6,185.0 L332.4,183.3 L324.3,181.4 L315.3,179.5 L305.3,177.4 L294.2,175.2 L281.8,173.0 L268.0,170.5 L252.7,168.0 L235.7,165.3 L216.7,162.5 L195.6,159.5 L172.1,156.3 L146.0,153.0 L117.0,149.5 L84.6,145.8" stroke="#2563eb" stroke-width="2.4" fill="none"/>
+<path d="M404.1,217.0 L404.0,218.5 L403.5,220.1 L402.9,221.4 L402.0,222.8 L400.9,224.2 L399.6,225.4 L398.0,226.9 L396.5,228.0 L394.7,229.2 L392.4,230.6 L391.1,231.4 L389.6,232.2 L388.0,233.0 L386.2,233.9 L384.2,234.8 L381.9,235.8 L379.4,236.8 L376.7,237.9 L373.6,239.0 L370.1,240.2 L366.3,241.5 L362.0,242.8 L357.3,244.3 L352.0,245.7 L346.2,247.3 L339.6,249.0 L332.4,250.7 L324.3,252.6 L315.3,254.5 L305.3,256.6 L294.2,258.8 L281.8,261.0 L268.0,263.5 L252.7,266.0 L235.7,268.7 L216.7,271.5 L195.6,274.5 L172.1,277.7 L146.0,281.0 L117.0,284.5 L84.6,288.2" stroke="#2563eb" stroke-width="2.4" fill="none"/>
+<circle cx="339.7" cy="217.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="349.7" y="207.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">-1</text>
+<line x1="390.0" y1="56.0" x2="414.0" y2="56.0" stroke="#9ca3af" stroke-width="2.4"/>
+<text x="420.0" y="60.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">K=1: one clockwise wrap, Z=1</text>
+<line x1="390.0" y1="74.0" x2="414.0" y2="74.0" stroke="#2563eb" stroke-width="2.4"/>
+<text x="420.0" y="78.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">K=4: no wrap, Z=0</text>
+</svg>

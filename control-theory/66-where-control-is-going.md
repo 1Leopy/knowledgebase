@@ -4,7 +4,7 @@ id: 12727cd0-5759-4ccd-8971-0e2053dba0c4
 
 # Where Control Is Going
 
-Modern control is moving towards optimising on every step, learning from data and provable safety, while PID still runs most loops.
+After 65 lessons of loops, proofs and designs, what should you actually reach for on a real plant — and what is fashion? Modern control is moving towards optimising on every step, learning from data and provable safety, while PID still runs most loops.
 
 ## Before you start
 <!-- bite: d51865b5-fb71-4532-a499-85ffd6d5bd58 -->
@@ -17,6 +17,19 @@ After this lesson you will be able to:
 2. describe learning-based control and control barrier functions;
 3. name the main trends: MPC, networked and multi-agent control, data-driven control;
 4. say what to take away from the whole subject.
+
+## Terms used in where control is going
+<!-- bite: b71ec413-3036-4afd-b957-ec7e7391e2c1 -->
+
+1. **Model predictive control (MPC)**: This is also known as **predictive control**. It optimises the input over a future horizon at every step, subject to explicit constraints, using a plant model — lesson 47's method, now the dominant modern one.
+2. **Reinforcement learning (RL)**: This is also known as **trial-and-error optimal control**. It learns a policy (a controller) from interaction and reward, without an explicit plant model and, by itself, without stability guarantees.
+3. **Learning-based control**: This learns the _model_ from data (or from simulation), then applies classical design methods to it — keeping the guarantees where they matter.
+
+## More terms used at the frontier
+<!-- bite: e742f67e-95e1-4a65-979c-376d6a161afd -->
+
+4. **Control barrier function (CBF)**: This is a Lyapunov-like function for _safety_ rather than stability. It gives a provable condition on the input that keeps the state inside a safe set, so it can filter any nominal controller's command.
+5. **Data-driven control**: This designs a controller directly from measured input–output data, without first identifying a parametric model — an active research direction (Willems' fundamental lemma in the body).
 
 ## What this lesson covers
 <!-- bite: 2bd08de8-c1c9-4de7-8670-c9a314a8576a -->
@@ -60,7 +73,7 @@ A **control barrier function** (CBF) is a Lyapunov-like function for *safety* ra
 ## Seeing a safety filter
 <!-- bite: e7a64764-8267-4905-b36d-d4f210dc6300 -->
 
-![A car 100 m from a wall at 10 m/s whose untrusted controller keeps asking for +2 m/s². The safe set is speeds below the braking curve v = sqrt(2 x 5 x (distance - 5)), green. Unfiltered, red, it hits the wall at 22.4 m/s. Filtered, purple, the command is left alone while far from the curve, then overridden to brake, and the car stops 5.0 m short](images/sweep-cbf-filter.svg)
+![A car 100 m from a wall at 10 m/s whose untrusted controller keeps asking for +2 m/s², with the safe set (speeds below the braking curve v = sqrt(2 x 5 x (distance - 5))) shaded green, the unfiltered red run hitting the wall at 22.4 m/s, and the filtered purple run left alone while far from the curve, then overridden to brake and stopping 5.0 m short.](images/sweep-cbf-filter.svg)
 
 A small control barrier function in action. A car is 100 m from a wall at 10 m/s, and its controller (which we don't trust) keeps asking for $+2$ m/s². The green region is the safe set: speeds low enough to stop, braking at 5 m/s², with 5 m to spare.
 
@@ -88,6 +101,19 @@ Unfiltered (red), the car hits the wall at 22.4 m/s. With the filter (purple), t
 2. **Adopting a fashionable method for a problem PID solves.** Simple loops deserve simple controllers.
 3. **Skipping the model because "the network will learn it".** It learns what the data shows, and nothing outside it.
 4. **Forgetting constraints.** They decide more designs than any optimality criterion.
+
+## Common pitfalls continued: the frontier's traps
+<!-- bite: 4aa6ddb0-5161-4a2d-9238-1aba79768353 -->
+
+5. **Trusting a learned model outside its data.** A model fitted on calm operation knows nothing about the corner cases; the CBF picture's filter is only as honest as the safe-set model behind it.
+6. **Promising safety with no control authority.** A safety filter can only override a command if the actuator can actually brake (or steer) out of danger; an unachievable safe set is a certificate for a different plant than the real one.
+
+## Limits: a map of the frontier, not a set of guarantees
+<!-- bite: a23251a4-484e-496d-b1e6-3d60dbff64bc -->
+
+- **Frontier claims are directional.** "MPC everywhere" and "learning from data" describe where the field is moving; per-plant choices still run through lessons 03–29 (PID), 47 (MPC) and 64–65 (nonlinear), constraints and model quality first.
+- **Pure RL carries no stability certificate.** Its policies can be excellent and uncertified at once; the honest deployments pair it with a classical inner loop or a safety filter, as the body describes.
+- **Every guarantee has a model inside it.** CBF safety, MPC predictions and Lyapunov proofs alike are exactly as true as the model and safe-set assumptions they were proved from — the subject's recurring lesson, stated plainly at the close.
 
 ## Check your understanding
 <!-- bite: 1be183a6-3048-47c6-8c73-e1c85ca120c1 -->
@@ -162,6 +188,7 @@ That's the subject. To turn it into skill, build something: the [[control-theory
 ## Related
 <!-- bite: 0caeef97-8af8-4c7b-b794-545112cee981 -->
 
+- Previous: [[control-theory/65-nonlinear-design-2|65 — Nonlinear Design 2: Feedback Linearisation, Sliding Mode and Adaptive Control]] — the direct nonlinear methods whose limits this lesson maps.
 - [[control-theory/index|Control theory map]]
 - [[robotics/index|Robotics]]: where most of this gets applied.
 
@@ -170,6 +197,6 @@ That's the subject. To turn it into skill, build something: the [[control-theory
 
 **Level:** Advanced. **Covers:** MPC, reinforcement learning against classical control, learning-based control, control barrier functions, networked and data-driven control, and the subject's main takeaways.
 
-**Where it sits:** lesson 66 of 58, the last lesson of the subject.
+**Where it sits:** lesson 66 of 66, the last lesson of the subject.
 
 **Source:** `[reference]`, assembled from standard control texts.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>Unity feedback loop: reference R through a summing point and plant G with a parameter p to output C.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="30.0" y="105.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R</text>
+<path d="M42.0,100.0 L107.0,100.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M107.0,100.0 L98.0,95.5 L98.0,104.5 Z" fill="#1f2933"/>
+<circle cx="120" cy="100" r="13" fill="#fef3c7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="105.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Σ</text>
+<text x="101.0" y="94.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<text x="109.0" y="125.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">−</text>
+<path d="M133.0,100.0 L190.0,100.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M190.0,100.0 L181.0,95.5 L181.0,104.5 Z" fill="#1f2933"/>
+<rect x="190.0" y="78.0" width="160" height="44" rx="7" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3"/>
+<text x="270.0" y="104.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">plant G(p)</text>
+<path d="M350.0,100.0 L470.0,100.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M470.0,100.0 L461.0,95.5 L461.0,104.5 Z" fill="#1f2933"/>
+<text x="478.0" y="105.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">C</text>
+<circle cx="440.0" cy="100.0" r="3" fill="#1f2933" stroke="none"/>
+<path d="M440.0,100.0 L440.0,210.0 L120.0,210.0 L120.0,113.0" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<path d="M120.0,113.0 L115.5,122.0 L124.5,122.0 Z" fill="#1f2933"/>
+<text x="360.0" y="250.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T = G/(1+G)   S = 1/(1+G)   S + T = 1</text>
+<text x="360.0" y="40.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">loop gain L = G here (unity feedback): S = 1/(1+L), T = L/(1+L)</text>
+</svg>

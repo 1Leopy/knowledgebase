@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img">
+<title>s3+4s2+8s+32: zero row, poles -4 and +/- 2.83j (marginal)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="56.0" y1="316.0" x2="56.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="56.0" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-5</text>
+<line x1="244.7" y1="316.0" x2="244.7" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="244.7" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-3</text>
+<line x1="433.3" y1="316.0" x2="433.3" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="433.3" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="622.0" y1="316.0" x2="622.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="622.0" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="316.0" x2="622.0" y2="316.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="320.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-4</text>
+<line x1="56.0" y1="241.5" x2="622.0" y2="241.5" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="245.5" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="56.0" y1="167.0" x2="622.0" y2="167.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="171.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="92.5" x2="622.0" y2="92.5" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="96.5" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="56.0" y1="18.0" x2="622.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="22.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="56.0" y1="167.0" x2="622.0" y2="167.0" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="527.7" y1="316.0" x2="527.7" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="339.0" y="352.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">real part</text>
+<text x="14" y="167.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 167.0)" font-family="system-ui, sans-serif">imag part</text>
+<line x1="521.7" y1="266.4" x2="533.7" y2="278.4" stroke="#7c3aed" stroke-width="2.2"/>
+<line x1="521.7" y1="278.4" x2="533.7" y2="266.4" stroke="#7c3aed" stroke-width="2.2"/>
+<line x1="521.7" y1="55.6" x2="533.7" y2="67.6" stroke="#7c3aed" stroke-width="2.2"/>
+<line x1="521.7" y1="67.6" x2="533.7" y2="55.6" stroke="#7c3aed" stroke-width="2.2"/>
+<line x1="144.3" y1="161.0" x2="156.3" y2="173.0" stroke="#7c3aed" stroke-width="2.2"/>
+<line x1="144.3" y1="173.0" x2="156.3" y2="161.0" stroke="#7c3aed" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" role="img">
+<title>Time scaling in one picture: 5 real seconds mapped to 0.05 machine seconds at 100 times speed. Each real second is 0.01 machine seconds, and a real pole at -2 becomes -200 in machine time.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="340.0" y="36.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Time scaling: 5 real seconds in 0.05 machine seconds (100x faster)</text>
+<rect x="80.0" y="90.0" width="520.0" height="44.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="118.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">real time 0 to 5 s</text>
+<rect x="80.0" y="190.0" width="520.0" height="44.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="218.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">machine time 0 to 0.05 s (100x shorter)</text>
+<text x="340.0" y="272.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">real pole -2   becomes   machine pole -200</text>
+</svg>

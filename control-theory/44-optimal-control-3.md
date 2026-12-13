@@ -4,7 +4,7 @@ id: 1cdb9566-ae05-482f-9374-f7aa944933fe
 
 # Optimal Control 3: The Discrete Riccati Equation
 
-For a linear plant with a quadratic cost, the optimal control is state feedback with gains from one backward sweep, the Riccati equation.
+Lesson 43 planned inputs in advance, open loop — how do you turn that plan into feedback that still works when the state is knocked off course?
 
 ## Before you start
 <!-- bite: ef6d0e42-fa87-4429-896d-8a8ac2ec09f3 -->
@@ -32,7 +32,7 @@ The final state is free, but penalised by $S_N$. The recipe gives the costate eq
 ## Seeing plan against feedback
 <!-- bite: f8d43899-8d87-449a-aa87-f8b954ac823c -->
 
-![The runaway plant from 3, with a gust adding 1 to the state at step 3. Grey dashed: the undisturbed plan reaching 0. Red: lesson 43's list of inputs played back after the gust, ending at 4. Green: the best input worked out from wherever the state actually is, absorbing the gust and ending at exactly 0](images/sweep-plan-vs-feedback.svg)
+![The runaway plant from 3, with a gust adding 1 to the state at step 3. Grey dashed: the undisturbed plan reaching 0. Red: lesson 43's list of inputs played back after the gust, ending at 4. Green: the best input worked out from wherever the state actually is, absorbing the gust and ending at exactly 0.](images/sweep-plan-vs-feedback.svg)
 
 Lesson 43's plant and plan, with a gust that adds 1 to the state at step 3. In red, the original list of inputs is played back as planned. They don't know about the gust, so the extra 1 doubles twice and the state ends at 4 instead of 0.
 
@@ -45,6 +45,14 @@ A satnav doesn't store one route from your house. It stores, for *every* junctio
 
 **Where the analogy stops working.** A satnav's table is huge. For a linear plant with a quadratic cost, the whole table collapses to one gain matrix per step, because the best input is always just a multiple of the state.
 
+## Terms used in the Riccati equation
+<!-- bite: 666d763f-23a2-4c87-91e3-42b7547cc717 -->
+
+1. **Linear quadratic regulator**: This is also known as **LQR**. It is the finite-horizon quadratic-cost problem whose solution is $u_k = -K_kx_k$.
+2. **Riccati equation**: This is the backward recursion for $S_k$. It starts at $S_N$ and needs no state.
+3. **Cost-to-go**: This is $J_k^* = \tfrac12x_k^TS_kx_k$, the best cost still to pay from step $k$. $S_k$ is its price matrix.
+4. **Algebraic Riccati equation**: This is the steady discrete equation $S$ satisfies on a long horizon, giving the constant infinite-horizon gain.
+5. **Lyapunov equation**: This prices a fixed gain: $S_k = A_c^TS_{k+1}A_c + Q + K^TRK$ with no optimisation inside.
 ## The sweep: guess the costate
 <!-- bite: d6cff5ea-26db-4104-8ee5-d08d27fae9ac -->
 
@@ -65,7 +73,7 @@ That's the **discrete Riccati equation**. It starts at $S_N$ and runs **backward
 ## Seeing the two one-way jobs
 <!-- bite: 643ed593-0858-4b55-b2ea-e6437fcb311c -->
 
-![Two rows. Top, offline and backwards: S_N, then S4 down to S0, from the Riccati equation, giving a gain K_k at every step and needing no state. Bottom, live and forwards: x0 to x_N, each step using u_k = -K_k x_k](images/sweep-riccati-sweep.svg)
+![Two rows. Top, offline and backwards: S_N, then S4 down to S0, from the Riccati equation, giving a gain K_k at every step and needing no state. Bottom, live and forwards: x0 to x_N, each step using u_k = -K_k x_k.](images/sweep-riccati-sweep.svg)
 
 The trick, drawn as two rows. Before the guess, $x$ ran forwards and $\lambda$ ran backwards, and each needed the other. After it, the backward job (top row) needs no state at all. Start at $S_N$, step the Riccati equation back to $S_0$, and keep the gain $K_k$ from each step.
 
@@ -83,7 +91,7 @@ So $S_k$ is the price of being at a given state with $N - k$ steps left. The eve
 ## Seeing the cost-to-go
 <!-- bite: 778c59ba-2df8-4742-a4cf-66fae998523f -->
 
-![For x(k+1) = x(k) + u(k) with Q = R = 1 and no end weight, each parabola is S x²/2, the best cost still to pay from state x. With 0 steps left it is 0, then S = 1, 1.5, 1.6 and 1.615 as more steps remain. Dots: the cost actually paid from x = 2 using the gains, landing on the parabolas](images/sweep-cost-to-go.svg)
+![For x(k+1) = x(k) + u(k) with Q = R = 1 and no end weight, each parabola is S x²/2, the best cost still to pay from state x. With 0 steps left it is 0, then S = 1, 1.5, 1.6 and 1.615 as more steps remain. Dots: the cost actually paid from x = 2 using the gains, landing on the parabolas.](images/sweep-cost-to-go.svg)
 
 A simple plant, $x_{k+1} = x_k + u_k$ with $Q = R = 1$ and no end weight, to show what $S_k$ means. Each parabola is $\tfrac12S_kx^2$, the best cost still to pay from state $x$. With no steps left there's nothing more to pay. With one step left $S = 1$, then 1.5, 1.6 and 1.615.
 
@@ -103,7 +111,7 @@ $$S_k = \frac{4S_{k+1}}{S_{k+1} + 1} + 1, \qquad K_k = \frac{2S_{k+1}}{S_{k+1} +
 ## Seeing the sweep settle
 <!-- bite: 88172efa-ed24-4429-b3c1-270725545364 -->
 
-![The Riccati step S -> 4S/(S + 1) + 1 as a curve, with the line S(k) = S(k+1). Starting at S5 = 10, the orange staircase goes to the curve, across to the line and up again: 4.636, 4.290, closing in on the crossing at 2 + sqrt 5 = 4.236](images/sweep-riccati-cobweb.svg)
+![The Riccati step S -> 4S/(S + 1) + 1 as a curve, with the line S(k) = S(k+1). Starting at S5 = 10, the orange staircase goes to the curve, across to the line and up again: 4.636, 4.290, closing in on the crossing at 2 + sqrt 5 = 4.236.](images/sweep-riccati-cobweb.svg)
 
 The scalar Riccati step drawn as a curve, $S_k$ against $S_{k+1}$, with the line $S_k = S_{k+1}$. Start at $S_5 = 10$. Go up to the curve to get $S_4 = 4.636$, across to the line to reuse it, then up again for $S_3 = 4.290$. The staircase closes in on the crossing at 4.236, where the step gives back the same $S$.
 
@@ -163,11 +171,75 @@ The Riccati update can also be written in the **Joseph-stabilised** form, which 
 ## Seeing fixed gains priced
 <!-- bite: 8e5d1cea-037e-41f8-b863-954ca0ff58e6 -->
 
-![For x(k+1) = 2x(k) + u(k) with Q = R = 1, the cost of each constant gain K between 1 and 3, S = (1 + K²)/(1 - (2 - K)²) from the Lyapunov equation. Deadbeat, K = 2, costs 5; K = 1.5 costs 4.33; the lowest point is K = 1.618, S = 4.236, the Riccati answer](images/sweep-lyap-price.svg)
+![For x(k+1) = 2x(k) + u(k) with Q = R = 1, the cost of each constant gain K between 1 and 3, S = (1 + K²)/(1 - (2 - K)²) from the Lyapunov equation. Deadbeat, K = 2, costs 5; K = 1.5 costs 4.33; the lowest point is K = 1.618, S = 4.236, the Riccati answer.](images/sweep-lyap-price.svg)
 
 The Lyapunov equation applied to every constant gain on the worked plant. For one state, the steady equation solves to $S = (1 + K^2)/\big(1 - (2 - K)^2\big)$. It only makes sense for $1 < K < 3$, where the closed-loop pole $2 - K$ is inside the unit circle.
 
 Deadbeat, $K = 2$, costs 5. $K = 1.5$ costs 4.33. The bottom of the curve is at $K = 1.618$ with $S = 4.236$, exactly what the Riccati equation found. Riccati gives you the lowest point directly; Lyapunov prices any other gain.
+
+## Worked example 1: one Riccati step on a stable plant
+<!-- bite: 8cb3ce1f-f485-4d03-8d01-e3b03e19dc42 -->
+
+**Formula.** Scalar: $K_k = AS_{k+1}/(S_{k+1} + R)$ and $S_k = Q + A^2\big[S_{k+1} - S_{k+1}^2/(S_{k+1} + R)\big]$.
+
+**Knowns:** $A = 0.5$, $Q = 2$, $R = 1$, $S_{k+1} = 3$.
+
+**Want:** $K_k$ and $S_k$ $= ?$
+
+## Worked example 1 continued: one Riccati step on a stable plant
+<!-- bite: 38049feb-1651-412a-a027-30fd1139be0e -->
+
+**Put in the values:** $K_k = 0.5 \times 3/4 = \mathbf{0.375}$. Then $S_k = 2 + 0.25(3 - 9/4) = 2 + 0.1875 = \mathbf{2.1875}$. One backward step, no state needed — exactly the offline sweep.
+
+![Bar chart of one Riccati step with A equals 0.5, Q equals 2, R equals 1 and S next equals 3: S next 3 in grey, Q 2 in orange, and computed S k equals 2.1875 in blue with gain 0.375.](images/ct-w32-44-one-step.svg)
+
+## Worked example 2: pricing a state with the cost-to-go
+<!-- bite: 35726d26-c5ea-47d3-a631-0bfe1329115f -->
+
+**Formula.** Best remaining cost from step $k$ is $J_k^* = \tfrac12 x_k^T S_k x_k$; scalar: $\tfrac12 S_k x_k^2$.
+
+**Knowns:** $S_k = 2.1875$ from worked example 1, state $x_k = 4$.
+
+**Want:** $J_k^*$ $= ?$
+
+## Worked example 2 continued: pricing a state with the cost-to-go
+<!-- bite: 2c0592da-6380-4ff9-bc4f-a68b1045f559 -->
+
+**Put in the values:** $J_k^* = 0.5 \times 2.1875 \times 16 = \mathbf{17.5}$. That is the exact bill for being at 4 with this many steps left — not an estimate, because $S_k$ was built by the sweep to make it so.
+
+![Cost-to-go parabola one half times 2.1875 times x squared: at x equals 4 the price marked in orange is 17.5, and the curve is symmetric about the origin.](images/ct-w32-44-cost-to-go.svg)
+
+## Worked example 3: the steady sweep on a stable plant
+<!-- bite: 9a505712-3fb3-4171-bf6d-886df81d2dee -->
+
+**Formula.** Steady state: $S = Q + A^2 S/(S + R)$ (scalar, $B = 1$).
+
+**Knowns:** $A = 0.5$, $Q = 1$, $R = 1$, long horizon.
+
+**Want:** steady $S$, the gain $K$, and the closed-loop pole $= ?$
+
+## Worked example 3 continued: the steady sweep on a stable plant
+<!-- bite: 63f823ca-5d4a-459c-a0b1-ac65bda30ae3 -->
+
+**Put in the values:** $S = 1 + 0.25S/(S + 1)$ rearranges to $S^2 - 0.25S - 1 = 0$, so $S = \mathbf{1.133}$. Gain $K = 0.5S/(S + 1) = \mathbf{0.266}$, closed-loop pole $0.5 - 0.266 = \mathbf{0.234}$, inside the unit circle. On this stable plant the steady gain is gentle — no golden-ratio drama needed.
+
+![Cobweb picture of the steady Riccati step 1 plus 0.25 S over (S plus 1) for a stable plant: the curve crosses the diagonal at S equals 1.133, giving gain 0.266.](images/ct-w32-44-steady.svg)
+
+## Worked example 4: pricing an over-aggressive fixed gain with Lyapunov
+<!-- bite: ebb9e2b5-6852-4b5f-b5e9-7888a8f95db7 -->
+
+**Formula.** Fixed gain $K$ on $x_{k+1} = 2x_k + u_k$, $Q = R = 1$: steady price $S = (1 + K^2)/(1 - (2 - K)^2)$ from $S = A_c^2S + 1 + K^2$.
+
+**Knowns:** candidate gains $K = 1.618$ (optimal), $K = 2$ (deadbeat) and $K = 2.5$ (over-aggressive).
+
+**Want:** the price of each, and the lesson $= ?$
+
+## Worked example 4 continued: pricing an over-aggressive fixed gain with Lyapunov
+<!-- bite: 0f0bce34-604a-4566-8b07-1806b3ccef19 -->
+
+**Put in the values:** $K = 1.618$: $S = 4.236/1 = \mathbf{4.236}$ (the Riccati optimum). $K = 2$: $S = 5/1 = \mathbf{5}$. $K = 2.5$: $S = 7.25/0.75 = \mathbf{9.667}$. Pushing past deadbeat towards the stability edge ($K = 3$) makes the price explode, because the closed-loop pole $-0.5$ rings longer and effort is charged every step.
+
+![Lyapunov price curve S equals (1 plus K squared) over (1 minus (2 minus K) squared) for fixed gains between 1 and 3: minimum 4.236 at K equals 1.618, deadbeat K equals 2 costs 5, and K equals 2.5 costs 9.67.](images/ct-w32-44-lyapunov-price.svg)
 
 ## Common pitfalls
 <!-- bite: 0a2d4fea-3e34-40de-beb2-3dcde8df629b -->
@@ -176,6 +248,16 @@ Deadbeat, $K = 2$, costs 5. $K = 1.5$ costs 4.33. The bottom of the curve is at 
 2. **Sweeping forwards.** $S$ starts at $N$ and runs back to 0.
 3. **Using $K_k$ with $S_k$.** The gain at step $k$ uses $S_{k+1}$.
 4. **Thinking feedback and the open-loop plan differ in cost.** With no disturbance they give the same inputs; feedback just also copes when things go wrong.
+
+5. **Using $S_k$ in the gain at step $k$.** Worked example 1: $K_k$ uses $S_{k+1} = 3$, giving 0.375; $S_k$ is the output, not the input, of the step.
+6. **Forgetting the half in $S_N$.** A terminal $5x_N^2$ means $S_N = 10$; halving errors here poison every gain downstream.
+## Limits: Riccati sweeps
+<!-- bite: 623766c3-5cfc-4dd9-8dbf-86d4459b51df -->
+
+- **The sweep is for linear plants with quadratic costs.** Nonlinear or non-quadratic problems need other methods (dynamic programming, lesson 44's relatives).
+- **Steady gains need a long horizon.** Near the end, gains change each step (lesson 43's tables show this).
+- **Pricing is not tuning.** Lyapunov prices a gain you chose; Riccati chooses the best one for the given weights — weights remain your judgement.
+- **Continuous time has its own Riccati equation**, lesson 45, with different algebra.
 
 ## Check your understanding
 <!-- bite: dfde9020-9cdc-44d6-b1b2-d4bdae568669 -->
@@ -227,14 +309,62 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: ba09a93e-5189-46bf-b179-4f0c68c64834 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="4d456216" answer="10" -->
+   Terminal cost is $5x_N^2$ written as $\tfrac12 x_N^T S_N x_N$. What is $S_N$?
+
+   <details><summary>Answer</summary>
+
+   $\tfrac12 S_N = 5$, so $S_N = \mathbf{10}$.
+
+   </details>
+
+2. <!-- q: exact id="c596d8a5" answer="0.5" -->
+   Plant $x_{k+1} = x_k + u_k$, $Q = R = 1$, $S_{k+1} = 1$. What is $K_k = S_{k+1}/(S_{k+1} + 1)$?
+
+   <details><summary>Answer</summary>
+
+   $K_k = 1/2 = \mathbf{0.5}$.
+
+   </details>
+
+3. <!-- q: exact id="43196dd9" answer="1.5" -->
+   Same plant and weights, $S_{k+1} = 1$. What is $S_k = 1 + S_{k+1} - S_{k+1}^2/(S_{k+1} + 1)$?
+
+   <details><summary>Answer</summary>
+
+   $S_k = 1 + 1 - 1/2 = \mathbf{1.5}$.
+
+   </details>
+
+4. <!-- q: mcq id="cc39e448" -->
+   In which direction does the Riccati sweep run?
+
+   - [ ] Forwards, with the state
+   - [x] Backwards from $S_N$, needing no state
+   - [ ] From both ends meet in the middle
+   - [ ] It does not run; $S$ is guessed
+
+   <details><summary>Answer</summary>
+
+   Backwards from the known $S_N$: the offline half of the solution, after which the plant runs forwards with $u_k = -K_kx_k$.
+
+   </details>
+
+
 ## Before moving on
 <!-- bite: d73d1b1c-1f59-4b22-83f7-565a1a8bd49f -->
 
-You can sweep the Riccati equation, build the feedback, and price any gain. **Next:** [[control-theory/45-optimal-control-4|45 — Optimal Control 4: Continuous Time and the Euler–Lagrange Equations]], the same recipe for continuous-time plants.
+You can sweep the Riccati equation, build the feedback, and price any gain. **Next:** [[control-theory/45-optimal-control-4|45 — Optimal Control 4: Continuous Time and the Euler–Lagrange Equations]], the same recipe for continuous-time plants, because real plants evolve continuously and the discrete sums become integrals there.
 
 ## Related
 <!-- bite: d8a729a5-20c5-422f-9644-29237667d415 -->
 
+- Previous: [[control-theory/43-optimal-control-2|43 — Optimal Control 2: Minimum-Energy Control and Deadbeat]] — the open-loop plan this lesson turns into feedback.
 - [[control-theory/41-kalman-filter|41 — The Kalman Filter]]: the dual Riccati equation.
 - [[operations-research/08-dynamic-programming|Dynamic Programming]]: the cost-to-go is Bellman's value function.
 - [[control-theory/index|Control theory map]]
@@ -244,6 +374,6 @@ You can sweep the Riccati equation, build the feedback, and price any gain. **Ne
 
 **Level:** Advanced. **Covers:** the sweep method, the discrete Riccati equation, the optimal gains and cost-to-go, Lewis problem 2.2-4c worked in full, the steady-state solution, and the Lyapunov equation for a fixed gain.
 
-**Where it sits:** lesson 44 of 58, part 3 of 4 on optimal control.
+**Where it sits:** lesson 44 of 66, part 3 of 4 on optimal control.
 
 **Source:** the author's optimal-control problem sheets, from F. L. Lewis, *Optimal Control*, section 2.2 (problems 2.2-2, 2.2-3 and 2.2-4c). Numbers checked in `scripts/diagrams/control_theory.py`.

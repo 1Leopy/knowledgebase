@@ -340,6 +340,6 @@ You can find any linear circuit's transfer function from impedances. **Next:** [
 
 **Level:** Intermediate. **Covers:** impedances, the voltage divider and the RLC circuit, mesh analysis with Cramer's rule, inverting and non-inverting op-amps, an op-amp PI controller, and loading.
 
-**Where it sits:** lesson 4 of 58, part 2 of the modelling lessons.
+**Where it sits:** lesson 4 of 66, part 2 of the modelling lessons.
 
 **Source:** the author's course notes, A. M. Hussein, *Control Engineering*, Benha University: chapter 3 (sections 2 and 3, examples 1 to 4) and chapter 6 (section 6); worked circuits after N. S. Nise, *Control Systems Engineering*. Numbers checked in `scripts/diagrams/control_theory.py`; new worked-example pictures and their numbers from `scripts/diagrams/control_sweep.py`.

@@ -4,7 +4,7 @@ id: ace6889c-23c6-41cd-8300-e46d1a15bc2f
 
 # Optimal Control 2: Minimum-Energy Control and Deadbeat
 
-Minimum-energy control drives a linear system to a fixed final state with the least total effort, and deadbeat control gets there in the fewest possible steps.
+Lesson 42 wrote the recipe for the best inputs — what does it actually give when the goal is least effort to a fixed target, and how does that differ from getting there fastest?
 
 ## Before you start
 <!-- bite: 1b64e95f-4ddb-4eb0-b99e-a433df3b1db1 -->
@@ -30,7 +30,7 @@ $$x_{k+1} = Ax_k + Bu_k, \qquad J = \tfrac12\sum_{k=0}^{N-1}u_k^TRu_k, \qquad x_
 ## Seeing why effort spreads
 <!-- bite: 60df1ef9-2e08-4269-a12b-a852ec92e5df -->
 
-![A cart at 0 must reach 5 in 5 steps, x(k+1) = x(k) + u(k), with cost J = sum of u²/2. One shove of 5 costs 12.5; two pushes of 2.5 cost 6.25; five equal pushes of 1 cost 2.5. Same total push, a fifth of the cost](images/sweep-me-effort-spread.svg)
+![A cart at 0 must reach 5 in 5 steps, x(k+1) = x(k) + u(k), with cost J = sum of u²/2. One shove of 5 costs 12.5; two pushes of 2.5 cost 6.25; five equal pushes of 1 cost 2.5. Same total push, a fifth of the cost.](images/sweep-me-effort-spread.svg)
 
 The cart from the everyday picture, as a plant that just adds the push: $x_{k+1} = x_k + u_k$, from 0 to 5 in 5 steps. Every plan pushes 5 in total. Because the cost squares each push, one shove of 5 costs $\tfrac12 \times 25 = 12.5$, but five pushes of 1 cost only $5 \times \tfrac12 = 2.5$.
 
@@ -43,6 +43,14 @@ You need to push a heavy cart to a mark 5 metres away in 5 seconds, and your arm
 
 **Where the analogy stops working.** A cart on its own coasts. Our plant actively *runs away*: left alone, its state doubles every step. So an early push is worth more than a late one, because it stops the runaway before it grows, and the best plan pushes hardest at the start.
 
+## Terms used in minimum-energy and deadbeat control
+<!-- bite: 15c977f5-edfc-4c14-803b-b593ae4d18e6 -->
+
+1. **Minimum-energy control**: This is reaching a fixed final state with the least $\tfrac12\sum u_k^TRu_k$. The final state is a constraint, not a penalty.
+2. **Reachability Gramian**: This is also known as the **controllability Gramian**, $G$. It sums how strongly inputs at each step move the final state; it must be invertible.
+3. **Homogeneous solution**: This is the no-input evolution, $A^kx_0$. The inputs only have to cancel what it would do.
+4. **Deadbeat control**: This is also known as **dead-beat control**. It puts every closed-loop pole at the origin so the state is exactly zero within $n$ steps (discrete time only).
+5. **Nilpotent**: A matrix $M$ with $M^n = 0$ is nilpotent. Deadbeat feedback makes $A - BK$ nilpotent.
 ## The plant: it runs away on its own
 <!-- bite: 9c69810b-a129-4ae8-af14-9e410efcf79b -->
 
@@ -61,7 +69,7 @@ The plant is unstable (its pole is at 2, outside the unit circle). Left alone, i
 ## Seeing early pushes count more
 <!-- bite: d84cf42c-8bc7-410c-871c-87c6a664d42e -->
 
-![Left: x(k+1) = 2x(k) left alone from 3, doubling to 96 by step 5. Right: how much a push of 1 at step k moves x5: 16 at step 0, then 8, 4, 2 and 1 at step 4](images/sweep-runaway-push.svg)
+![Left: x(k+1) = 2x(k) left alone from 3, doubling to 96 by step 5. Right: how much a push of 1 at step k moves x5: 16 at step 0, then 8, 4, 2 and 1 at step 4.](images/sweep-runaway-push.svg)
 
 On the left is the runaway, 3 doubling to 96. On the right is the same doubling seen from the input's side. A push of 1 at step 0 gets doubled four times before step 5, so it moves $x_5$ by 16. The same push at step 4 moves it by only 1.
 
@@ -98,7 +106,7 @@ The check the problem asks for: the trajectory really does end at zero. The cost
 ## Seeing the plan
 <!-- bite: df326628-7f32-4114-bf2d-3b738002e1ad -->
 
-![The minimum-energy plan from 3 to 0 in 5 steps. Orange bars: the inputs -4.504, -2.252, -1.126, -0.563, -0.282, each half the one before. Purple: the state, 3, 1.496, 0.739, 0.352, 0.141 and exactly 0 at step 5. Total cost 13.51](images/sweep-me-inputs.svg)
+![The minimum-energy plan from 3 to 0 in 5 steps. Orange bars: the inputs -4.504, -2.252, -1.126, -0.563, -0.282, each half the one before. Purple: the state, 3, 1.496, 0.739, 0.352, 0.141 and exactly 0 at step 5. Total cost 13.51.](images/sweep-me-inputs.svg)
 
 The table as a picture. Each orange bar is half the one before, $u_k = -0.2815 \times 2^{4-k}$. The state, in purple, roughly halves too, and lands on exactly 0 at step 5. The halving matches the doubling on the right of the last picture: each input is weighted by how much it can move the end.
 
@@ -116,7 +124,7 @@ $G$ must be invertible, which is exactly controllability (lesson 38). And the mi
 ## Seeing the cost against the horizon
 <!-- bite: e0307ee5-f39a-415b-8f92-a70aade4c222 -->
 
-![The minimum cost to reach 0 from 3 on x(k+1) = 2x(k) + u(k), against the number of steps N: 18 for one step, 14.4 for two, then 13.71, 13.55, 13.51, 13.50. The cost never falls below 13.5](images/sweep-me-cost-vs-n.svg)
+![The minimum cost to reach 0 from 3 on x(k+1) = 2x(k) + u(k), against the number of steps N: 18 for one step, 14.4 for two, then 13.71, 13.55, 13.51, 13.50. The cost never falls below 13.5.](images/sweep-me-cost-vs-n.svg)
 
 The formula lets you ask a new question: how does the cost change if you allow more steps? With $N$ steps the start has grown to $3 \times 2^N$ and $G = 1 + 4 + \cdots + 4^{N-1}$. The cost $\tfrac12(3 \times 2^N)^2/G$ falls from 18 for one step to 13.51 for five.
 
@@ -146,6 +154,54 @@ Remember this one: **speed costs effort.** Deadbeat is the fastest possible disc
 
 For a two-state system, deadbeat needs $\text{trace}(A - BK) = 0$ and $\det(A - BK) = 0$. Lewis problem 2.2-5b does exactly this for a two-input plant, with the feedback going into input one only; the [[control-theory/optimal-control-problem-bank|problem bank]] has the answer.
 
+## Worked example 1: spreading effort on a cart that only adds
+<!-- bite: 496b03f7-f4b0-4a18-a02a-83370e63c01f -->
+
+**Formula.** $J = \tfrac12\sum_{k=0}^{2} u_k^2$ for $x_{k+1} = x_k + u_k$, $x_0 = 0$, target $x_3 = 6$.
+
+**Knowns:** candidates $(2,2,2)$, $(6,0,0)$ and $(3,2,1)$ — each sums to 6.
+
+**Want:** $J$ for each candidate $= ?$
+
+## Worked example 1 continued: spreading effort on a cart that only adds
+<!-- bite: b8bdf96a-f940-4208-bfb2-81e500ef2f3e -->
+
+**Put in the values:** equal pushes: $\tfrac12(4+4+4) = \mathbf{6}$. One shove: $\tfrac12 \times 36 = \mathbf{18}$. Decreasing $(3,2,1)$: $\tfrac12(9+4+1) = \mathbf{7}$. Same total push, triple the cost for the shove — squared cost always rewards spreading when every push counts equally.
+
+![Bar chart of costs to move a cart from 0 to 6 in 3 steps: equal pushes of 2 cost 6 in blue, one shove of 6 costs 18 in red, and pushes 3 2 1 cost 7 in orange.](images/ct-w32-43-spread.svg)
+
+## Worked example 2: minimum energy on a stable plant pushes late
+<!-- bite: 2122c0f1-8fac-45d9-b224-322d8dba3410 -->
+
+**Formula.** $u_k = -\lambda_{k+1}$, $\lambda_k = 0.5\lambda_{k+1}$, so $u_k = -\lambda_3(0.5)^{2-k}$; substitute into the forward run to find $\lambda_3$.
+
+**Knowns:** $x_{k+1} = 0.5x_k + u_k$, $x_0 = 4$, $N = 3$, target $x_3 = 0$, cost $\tfrac12\sum u_k^2$.
+
+**Want:** $\lambda_3$, the three inputs, and $J$ $= ?$
+
+## Worked example 2 continued: minimum energy on a stable plant pushes late
+<!-- bite: 5c9c8f6f-a4ff-4c1e-9bbd-67df63d4df6b -->
+
+**Put in the values:** $x_3 = 0.5 - 1.3125\lambda_3 = 0$ gives $\lambda_3 = \mathbf{0.381}$. Inputs: $(-0.25\lambda_3, -0.5\lambda_3, -\lambda_3) = \mathbf{(-0.095,\ -0.190,\ -0.381)}$, growing towards the end because early pushes decay away on this stable plant — the mirror image of the runaway plant. Cost $J = \tfrac12\sum u_k^2 = \mathbf{0.0952}$, and the forward run $4 \to 1.905 \to 0.762 \to 0$ checks it.
+
+![Bar chart of minimum-energy input magnitudes for a stable plant from 4 to 0 in 3 steps: 0.095, 0.190 and 0.381 increasing towards the end because early pushes decay on their own.](images/ct-w32-43-stable-minenergy.svg)
+
+## Worked example 3: two-state deadbeat in two steps at most
+<!-- bite: d9a445f3-ed5b-44ec-a02b-a3a456a74400 -->
+
+**Formula.** Deadbeat: every closed-loop pole at the origin, so $\det(sI - A + BK) = s^2$ for two states.
+
+**Knowns:** $A = \begin{bmatrix}0 & 1 \\ -2 & -3\end{bmatrix}$, $B = \begin{bmatrix}0 \\ 1\end{bmatrix}$ (as a discrete-time system); start $\mathbf{x}_0 = [1,\ 1]^T$.
+
+**Want:** $K$, then the state after one and two steps $= ?$
+
+## Worked example 3 continued: two-state deadbeat in two steps at most
+<!-- bite: 7534fb73-f91f-4617-9931-7671d099f5b6 -->
+
+**Put in the values:** $s^2 + (3 + k_2)s + (2 + k_1) = s^2$ gives $k_1 = -2$, $k_2 = -3$, so $K = \mathbf{[-2,\ -3]}$ and $u = -K\mathbf{x} = 2x_1 + 3x_2$. Step 1: $u_0 = 5$, $\mathbf{x}_1 = [1,\ 0]^T$. Step 2: $u_1 = 2$, $\mathbf{x}_2 = \mathbf{[0,\ 0]^T}$. Exactly zero in at most two steps, as promised.
+
+![Bar chart of deadbeat states from [1, 1]: step 0 both states at 1, step 1 first state 1 and second 0, step 2 both zero, blue for the first state and orange for the second.](images/ct-w32-43-deadbeat2.svg)
+
 ## Common pitfalls
 <!-- bite: 1f565c52-2816-4da4-a493-20c74b5f9eb1 -->
 
@@ -153,6 +209,16 @@ For a two-state system, deadbeat needs $\text{trace}(A - BK) = 0$ and $\det(A - 
 2. **Dropping the $\tfrac12$.** It changes the cost's value, not the optimal inputs.
 3. **Expecting deadbeat to be cheap.** It's the fastest, not the cheapest.
 4. **Using the Gramian formula on an uncontrollable plant.** $G$ is singular, and some targets can't be reached.
+
+5. **Assuming minimum-energy always pushes early.** Worked example 2 pushes late on a stable plant; direction follows the plant's amplification, not a rule of thumb.
+6. **Calling deadbeat cheap.** Worked example 3 is fast, not cheap: compare its first push 5 with the minimum-energy plan's gentler start on the same plant in lesson 42.
+## Limits: minimum energy and deadbeat
+<!-- bite: 4b50ab23-6023-4e74-802e-94297a6b86fd -->
+
+- **Gramian singular means unreachable.** Minimum-energy formulas need controllability on the horizon (lesson 38).
+- **Deadbeat is discrete-time only.** Continuous poles cannot sit at the origin in finite time the same way.
+- **Speed costs effort and noise.** Deadbeat's first push is usually the largest demand in the comparison.
+- **Fixed-end plans are open loop.** A disturbance after planning invalidates them — lesson 44's feedback fix.
 
 ## Check your understanding
 <!-- bite: c5730ab6-7beb-424d-a646-d96154dc8c8c -->
@@ -204,6 +270,62 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 593a0836-5a92-45ea-92c9-2415524a36a3 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="19c400d5" answer="1" -->
+   $x_{k+1} = 0.5x_k + u_k$ with no input, $x_0 = 8$. What is $x_3$?
+
+   <details><summary>Answer</summary>
+
+   $8 \times 0.5^3 = \mathbf{1}$.
+
+   </details>
+
+2. <!-- q: exact id="be5b2a7b" answer="1.3125" sigfigs="4" -->
+   For $x_{k+1} = 0.5x_k + u_k$, $B = R = 1$, $N = 3$: what is $G = 1 + 0.25 + 0.0625$?
+
+   <details><summary>Answer</summary>
+
+   $G = \mathbf{1.3125}$ — the same Gramian sum as worked example 2.
+
+   </details>
+
+3. <!-- q: exact id="ad9feeea" answer="3" -->
+   Scalar plant $x_{k+1} = 3x_k + u_k$, deadbeat gain $u_k = -Kx_k$. What is $K$?
+
+   <details><summary>Answer</summary>
+
+   $3 - K = 0$ gives $K = \mathbf{3}$.
+
+   </details>
+
+4. <!-- q: exact id="f0c9b828" answer="18" -->
+   $x_{k+1} = 2x_k + u_k$ from $x_0 = 3$ to $x_1 = 0$ in one step, cost $\tfrac12 u_0^2$. What is the cost?
+
+   <details><summary>Answer</summary>
+
+   $u_0 = -6$, so $J = \tfrac12 \times 36 = \mathbf{18}$ — the one-step (deadbeat) cost.
+
+   </details>
+
+5. <!-- q: mcq id="4ba95e8c" -->
+   On the runaway plant $x_{k+1} = 2x_k + u_k$, minimum-energy inputs shrink towards the end. Why?
+
+   - [ ] The costate is forgotten
+   - [x] Early pushes are amplified by the plant, so they are worth more per unit effort
+   - [ ] The Gramian is singular
+   - [ ] Deadbeat forbids late pushes
+
+   <details><summary>Answer</summary>
+
+   Each early push is doubled repeatedly before the horizon; squared cost then favours loading the effective early steps.
+
+   </details>
+
+
 ## Before moving on
 <!-- bite: 9a01c8e9-ea41-4434-b9cb-677b29b21c6f -->
 
@@ -212,6 +334,7 @@ You can solve a minimum-energy problem with the recipe or the Gramian, and desig
 ## Related
 <!-- bite: e514b9b8-08ec-4591-9a3a-ff04fc7038a7 -->
 
+- Previous: [[control-theory/42-optimal-control-1|42 — Optimal Control 1: The Performance Index and the Discrete Recipe]] — the recipe used here.
 - [[control-theory/38-controllability-and-observability|38 — Controllability and Observability]]: why $G$ must be invertible.
 - [[control-theory/optimal-control-problem-bank|Optimal control problem bank]]
 - [[control-theory/index|Control theory map]]
@@ -221,6 +344,6 @@ You can solve a minimum-energy problem with the recipe or the Gramian, and desig
 
 **Level:** Advanced. **Covers:** the fixed-final-state minimum-energy problem, Lewis problem 2.2-4a and b solved, the reachability Gramian, deadbeat control, and the trade between speed and effort.
 
-**Where it sits:** lesson 43 of 58, part 2 of 4 on optimal control.
+**Where it sits:** lesson 43 of 66, part 2 of 4 on optimal control.
 
 **Source:** the author's optimal-control problem sheets, from F. L. Lewis, *Optimal Control*, section 2.2 (problems 2.2-4 and 2.2-5). Numbers checked in `scripts/diagrams/control_theory.py`.

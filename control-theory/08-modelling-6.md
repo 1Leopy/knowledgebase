@@ -345,6 +345,6 @@ You can model a heated body and a tank as the same first-order lag, combine leak
 
 **Level:** Intermediate. **Covers:** thermal resistance and capacitance, liquid-level and fluid-flow models, the electrical–thermal–fluid analogy, parallel leak paths, a linear-resistance tank, and linearising a square-root orifice outflow about an operating level — four formula-first worked examples, each pictured, a runnable Euler simulation checked against them, pitfalls and limits, and a worked-problems set.
 
-**Where it sits:** lesson 8 of 58, part 6 of the modelling lessons, between linearisation (07) and block diagrams (09).
+**Where it sits:** lesson 8 of 66, part 6 of the modelling lessons, between linearisation (07) and block diagrams (09).
 
 Planned from the SSG 435 course outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Numbers checked in `scripts/diagrams/control_sweep.py`; the runnable check was extracted and run with the output shown.

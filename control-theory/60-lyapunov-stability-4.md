@@ -4,7 +4,7 @@ id: 337ed242-6f2b-4ae2-b355-481ba4e11818
 
 # Lyapunov Stability 4: The Lyapunov Equation and the Indirect Method
 
-For a linear system a Lyapunov function comes from one matrix equation, and it proves why linearisation works.
+Finding $V$ by trial was the hard part of lessons 58–59. For linear systems a machine builds it from one matrix equation — and that machine proves why linearisation works.
 
 ## Before you start
 <!-- bite: 6f4b8320-42ee-4148-98ac-135fcf65a6c7 -->
@@ -17,6 +17,14 @@ After this lesson you will be able to:
 2. use it to test a linear system's stability without finding its eigenvalues;
 3. state Lyapunov's indirect method and explain why it works;
 4. apply the direct method to gradient systems and to gradient descent.
+
+## Terms used in the Lyapunov equation
+<!-- bite: e102fad7-9b14-4739-af8d-d138489ee0c8 -->
+
+1. **Continuous Lyapunov equation**: This is also known as **Lyapunov's equation** in its continuous form. It is $PA + A^TP = -Q$, linear in the entries of the unknown symmetric matrix $P$.
+2. **Weighting matrix $Q$**: This is the symmetric positive definite matrix you choose on the right-hand side (often $Q = I$). It fixes how fast the energy $V = x^TPx$ must drain at each state: $\dot{V} = -x^TQx$.
+3. **Discrete Lyapunov equation**: This is the one-step version $A^TPA - P = -Q$ for $x(k+1) = Ax(k)$, where the energy drop is measured per step: $\Delta V = -x^TQx$.
+4. **Indirect method**: This is also known as **Lyapunov's indirect method**. It transfers the linear system's $V$ to a nonlinear system near an equilibrium, where the higher-order terms are too small to spoil $\dot{V} < 0$.
 
 ## What the Lyapunov equation is
 <!-- bite: 8f9498d1-4654-4e5f-a253-a8cbaee477cf -->
@@ -110,7 +118,7 @@ For a scalar $x(k+1) = 0.5x(k)$ with $Q = 1$: $0.25P - P = -1$, so $P = 4/3 > 0$
 ## Seeing ΔV = -Q
 <!-- bite: b67b8721-ffae-40c2-8b01-dc5b17b9d105 -->
 
-![x(k+1) = 0.5 x(k) with Q = 1 and P = 4/3. From x = 1, V = (4/3)x² is 1.333, 0.333, 0.083 ... Each step V drops by exactly x(k)²: 1, then 0.25, then 0.0625](images/sweep-dt-lyap-scalar.svg)
+![x(k+1) = 0.5 x(k) with Q = 1 and P = 4/3, where from x = 1 the energy V = (4/3)x² goes 1.333, 0.333, 0.083 and each step drops V by exactly x(k)² (1, then 0.25, then 0.0625).](images/sweep-dt-lyap-scalar.svg)
 
 The scalar example step by step. From $x = 1$, $V = \tfrac43x^2$ goes 1.333, 0.333, 0.083, and so on. The red brackets are the drops: 1, then 0.25, then 0.0625. Each is exactly $x(k)^2$, the $-Q$ term, just as the equation says.
 
@@ -163,11 +171,59 @@ That's why continuous **gradient descent** converges to a local minimum from nea
 ## Seeing the step-size limit
 <!-- bite: b39fc8c2-d6f7-467a-bbb1-36a3671a230d -->
 
-![Gradient descent on f = (x1² + 10 x2²)/2, largest curvature 10, so steps converge only for alpha < 0.2. From (2, 1): alpha = 0.05 creeps in; alpha = 0.18 zig-zags but converges; alpha = 0.21 overshoots further each time and diverges](images/sweep-gd-steps.svg)
+![Gradient descent on f = (x1² + 10 x2²)/2 with largest curvature 10, so steps converge only for alpha < 0.2, shown from (2, 1) with alpha = 0.05 creeping in, alpha = 0.18 zig-zagging but converging, and alpha = 0.21 overshooting further each time and diverging.](images/sweep-gd-steps.svg)
 
 Gradient descent on $f = \tfrac12(x_1^2 + 10x_2^2)$, from $(2, 1)$. The largest curvature is 10, so the limit is $\alpha < 2/10 = 0.2$. In the steep $x_2$ direction, each step multiplies $x_2$ by $1 - 10\alpha$.
 
 With $\alpha = 0.05$ that factor is 0.5, and the path creeps steadily in (green). With $\alpha = 0.18$ it's $-0.8$: the path zig-zags across the valley, but each zig is smaller (orange). With $\alpha = 0.21$ it's $-1.1$: each zig is bigger, and it diverges (red). This is the discrete Lyapunov condition $|\lambda| < 1$, seen as a path.
+
+## Worked example 1: solving a fresh 2x2 system by hand
+<!-- bite: 80ce312f-80a3-4c7c-9413-324ab257ccac -->
+
+**Formula.** $PA + A^TP = -Q$ with $P = \begin{bmatrix}p_1 & p_2 \\ p_2 & p_3\end{bmatrix}$ symmetric, $Q = I$; then check $P$ positive definite.
+
+**Knowns:** $A = \begin{bmatrix}0 & 1 \\ -3 & -4\end{bmatrix}$ (eigenvalues $-1, -3$).
+
+**Want:** $P$, a positive-definiteness check, and $V$ at $(2, 0)$ $= ?$
+
+## Worked example 1 continued: P from three small equations
+<!-- bite: 444e30e7-32d2-4323-bffb-4a4fa3a3de99 -->
+
+**Put in the values:** multiplying out, $A^TP + PA = \begin{bmatrix}-6p_2 & p_1 - 4p_2 - 3p_3 \\ p_1 - 4p_2 - 3p_3 & 2p_2 - 8p_3\end{bmatrix} = \begin{bmatrix}-1 & 0 \\ 0 & -1\end{bmatrix}$. So $-6p_2 = -1$ gives $p_2 = 1/6$; $2p_2 - 8p_3 = -1$ gives $p_3 = 1/6$; then $p_1 = 4p_2 + 3p_3 = 7/6$. Thus $P = \begin{bmatrix}7/6 & 1/6 \\ 1/6 & 1/6\end{bmatrix}$, with $p_1 > 0$ and $\det P = 7/36 - 1/36 = \mathbf{1/6} > 0$: positive definite, confirming stability. At $(2,0)$, $V = (7/6)(4) = \mathbf{4.67}$, and the simulated motion crosses the $V$ ellipses inwards.
+
+![Level ellipses of V for the hand-solved P, with the trajectory from (2, 0) crossing them inwards as V falls from 4.67.](images/ct-w34-60-lyap-solve.svg)
+
+## Worked example 2: both scalar equations
+<!-- bite: c82e3a4c-615c-44d3-b2b2-8084a078aabf -->
+
+**Formula.** Continuous scalar $\dot{x} = ax$: $2aP = -Q$. Discrete scalar $x(k+1) = ax(k)$: $(a^2 - 1)P = -Q$.
+
+**Knowns:** continuous $a = -2$, $Q = 1$; discrete $a = 0.25$, $Q = 1$.
+
+**Want:** both $P$ values $= ?$
+
+## Worked example 2 continued: a quarter, and sixteen fifteenths
+<!-- bite: fc1f390c-8e5b-4227-994b-a4c31e6443e6 -->
+
+**Put in the values:** continuous, $-4P = -1$ so $P = \mathbf{1/4}$. Discrete, $(0.0625 - 1)P = -1$ so $P = 1/0.9375 = 16/15 = \mathbf{1.067}$. Both positive, matching $ |a| < 1 $ (discrete) and $a < 0$ (continuous). From $x = 1$ the discrete energy $V = (16/15)x^2$ steps $1.067, 0.0667, 0.00417, \ldots$ — each drop exactly $x(k)^2$, the $-Q$ term.
+
+![Bars of the discrete scalar energy V equals P x squared with P equals 16/15 at steps 0 to 5 from x equals 1, dropping by x(k) squared each step.](images/ct-w34-60-scalar-p.svg)
+
+## Worked example 3: the indirect bound with numbers
+<!-- bite: 8a571629-9163-471c-92dd-d98f24baeaa6 -->
+
+**Formula.** $\dot{V} = -\|x\|^2 + 2x^TPh(x)$ for $\dot{x} = Ax + h(x)$; negative while $\|h(x)\|/\|x\| < 1/(2\|P\|)$.
+
+**Knowns:** $A = \mathrm{diag}(-1, -2)$ and $h = [0,\ 2x_1^2]^T$, $Q = I$. The Lyapunov equation gives $P = \mathrm{diag}(1/2, 1/4)$, so $\|P\| = 0.5$.
+
+**Want:** $\dot{V}$ at $(1,1)$, $(2,2)$, $(3,3)$, and the guaranteed radius $= ?$
+
+## Worked example 3 continued: negative at (1, 1), positive at (3, 3)
+<!-- bite: cf09418b-2640-446b-a0da-e372a3f85ffd -->
+
+**Put in the values:** $\dot{V} = -(x_1^2 + x_2^2) + x_1^2 x_2$. At $(1,1)$: $-2 + 1 = \mathbf{-1}$. At $(2,2)$: $-8 + 8 = \mathbf{0}$. At $(3,3)$: $-18 + 27 = \mathbf{+9}$ — the nonlinear term has won, out at radius $≈ 4.24$. The proof's guarantee: $\|h\|/\|x\| \le 2|x_1| \le 2\|x\|$, which is below $1/(2\|P\|) = 1$ when $\|x\| < \mathbf{0.5}$. So $\dot{V} < 0$ is _proved_ inside radius 0.5, _true_ on a far larger region (the picture's green), and false at $(3,3)$ — all three facts at once, which is exactly the indirect method's character.
+
+![A grid coloured by the sign of V dot for the indirect example: green where V dot is negative, red at the upper corners, with the black guaranteed disc of radius 0.5 around the origin.](images/ct-w34-60-indirect.svg)
 
 ## Common pitfalls
 <!-- bite: 1a4575de-58d3-44ea-ae6e-c0b546400176 -->
@@ -176,6 +232,19 @@ With $\alpha = 0.05$ that factor is 0.5, and the path creeps steadily in (green)
 2. **Checking only that $P$ exists.** It must be positive definite.
 3. **Using the indirect method at a centre.** Eigenvalues on the axis give no conclusion.
 4. **Mixing up the two equations.** Continuous: $PA + A^TP = -Q$. Discrete: $A^TPA - P = -Q$.
+
+## Common pitfalls continued: using the machine
+<!-- bite: f5251f49-b10d-4031-97ea-c5810a07f491 -->
+
+5. **Choosing an indefinite or singular $Q$.** The theorem needs $Q$ positive definite; with $Q$ merely semidefinite the same algebra can "solve" for unstable systems into false certificates.
+6. **Reading the guaranteed disc as the true basin.** Worked example 3's radius 0.5 is what the _proof_ reaches; $\dot{V}$ really stays negative much farther out. The disc is a floor on knowledge, not a fence around the truth.
+
+## Limits: exact for linear, local for nonlinear
+<!-- bite: c4dea6fb-11dc-49e6-a9e8-723161cf720f -->
+
+- **The equation is a linear-systems tool.** For $\dot{x} = Ax$ the test is exact (both directions); for nonlinear systems the same $P$ certifies only a neighbourhood, via the indirect method's bound.
+- **Centres stay undecided.** Eigenvalues on the imaginary axis give no indirect verdict, however clean the linear $P$ looks; higher-order terms decide (lesson 53).
+- **Conditioning is a practical limit.** For large or stiff $A$, hand and even numerical solutions of $PA + A^TP = -Q$ can lose the positive-definiteness accuracy the verdict rests on; the 2x2 hand method of worked example 1 does not scale by hand.
 
 ## Check your understanding
 <!-- bite: c1d61ed9-2f52-48e4-b802-e68acd79b296 -->
@@ -232,14 +301,61 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 460455de-deb2-430a-9501-1afdfdf5276f -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="53d7a9d2" answer="0.125" -->
+   For $\dot{x} = -4x$ with $Q = 1$, solve $2aP = -1$ ($a = -4$). What is $P$?
+
+   <details><summary>Answer</summary>
+
+   $-8P = -1$, so $P = \mathbf{1/8} = 0.125$.
+
+   </details>
+
+2. <!-- q: exact id="126ec6f8" answer="1.0417" accept="25/24" sigfigs="3" -->
+   For $x(k+1) = 0.2x(k)$ with $Q = 1$, solve $(a^2-1)P = -1$. What is $P$?
+
+   <details><summary>Answer</summary>
+
+   $(0.04 - 1)P = -1$, so $P = 1/0.96 = 25/24 \approx \mathbf{1.04}$.
+
+   </details>
+
+3. <!-- q: exact id="8c3e99f8" answer="0.4" -->
+   Gradient descent on $f = \tfrac12 x^TQx$ with $Q$ eigenvalues 2 and 5: what is the largest convergent step bound $2/\lambda_{max}$?
+
+   <details><summary>Answer</summary>
+
+   $2/5 = \mathbf{0.4}$. Any $0 < \alpha < 0.4$ converges.
+
+   </details>
+
+4. <!-- q: mcq id="8291cd0f" -->
+   A Jacobian has eigenvalues $-1$ and $\pm 2j$. The indirect method concludes:
+
+   - [ ] Locally asymptotically stable
+   - [ ] Unstable
+   - [x] Nothing: eigenvalues on the imaginary axis
+   - [ ] Marginally stable
+
+   <details><summary>Answer</summary>
+
+   Any axis eigenvalue blocks the indirect verdict; the higher-order terms decide via the direct method.
+
+   </details>
+
 ## Before moving on
 <!-- bite: d2c3d305-42c2-439b-ba82-3964b5ed8e9b -->
 
-You can solve the Lyapunov equation, use it as a stability test, and explain the indirect method. That completes stability analysis. **Next:** [[control-theory/64-nonlinear-design-1|64 — Nonlinear Design 1: Describing Functions and Gain Scheduling]], which turns from analysing nonlinear systems to controlling them.
+You can solve the Lyapunov equation, use it as a stability test, and explain the indirect method. That completes stability analysis. **Next:** [[control-theory/61-absolute-stability-1|61 — Absolute Stability 1: The Circle Criterion]], which drops the assumption that the nonlinearity is known and asks what sector bounds alone can guarantee.
 
 ## Related
 <!-- bite: ae0f13ed-b879-4753-a39f-1e53e9dc7362 -->
 
+- Previous: [[control-theory/59-lyapunov-stability-3|59 — Lyapunov Stability 3: Global Stability, LaSalle and Discrete Time]] — the direct method this machinery automates.
 - [[control-theory/44-optimal-control-3|44 — Optimal Control 3: The Discrete Riccati Equation]]: the discrete Lyapunov equation pricing a gain.
 - [[control-theory/53-phase-plane-3|53 — Phase Plane 3: Linearising Around an Equilibrium]]: classifying equilibria by linearisation.
 - [[control-theory/index|Control theory map]]
@@ -249,6 +365,6 @@ You can solve the Lyapunov equation, use it as a stability test, and explain the
 
 **Level:** Advanced. **Covers:** the continuous and discrete Lyapunov equations, solving one by hand, the stability test both ways, the indirect method and its proof, and gradient systems and gradient descent.
 
-**Where it sits:** lesson 60 of 58, part 4 of 4 on Lyapunov stability.
+**Where it sits:** lesson 60 of 66, part 4 of 4 on Lyapunov stability.
 
 **Source:** the author's notes from Dahleh, Dahleh and Verghese, *Lectures on Dynamic Systems and Control*, chapter 13 (exercises 13.3, 13.4, 13.6, 13.7 and 13.8), MIT OpenCourseWare 6.241J. Numbers checked in `scripts/diagrams/control_theory.py`.

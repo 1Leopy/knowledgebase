@@ -4,7 +4,7 @@ id: f99e4727-dcd0-4766-8429-72e431bba1c3
 
 # Controllability and Observability
 
-Controllability asks whether your inputs can steer every part of a system, and observability asks whether your sensors can see every part of it.
+Lessons 34 to 36 could solve and convert any model — but before you design feedback in lesson 39, how do you know the inputs can reach everything and the sensors can see everything?
 
 ## Before you start
 <!-- bite: d1080cff-18c2-49e4-8533-e88f92b97082 -->
@@ -35,6 +35,15 @@ You're steering a shopping trolley with one stuck wheel. You can push it forward
 
 **Where the analogy stops working.** In real life you'd notice the stuck wheel. In a big model, an uncontrollable or unobservable direction can be a hidden mix of many states, and only the maths finds it.
 
+## Terms used in controllability and observability
+<!-- bite: ed6e0193-05cf-47fb-9557-d5dd614e847f -->
+
+1. **Controllability**: This is whether the inputs can drive the state from any start to any other value in finite time. It is tested by the rank of $\mathcal{C} = [B,\ AB,\ \ldots]$.
+2. **Observability**: This is whether the starting state can be worked out from watching the outputs. It is tested by the rank of $\mathcal{O} = [C;\ CA;\ \ldots]$.
+3. **Stabilisable**: This is the weaker, practical condition: every unstable mode is controllable. Uncontrollable stable modes die away unaided.
+4. **Detectable**: This is the mirror condition for sensors: every unstable mode is observable.
+5. **Duality**: This is the mirror pairing of control and estimation. $(A, B)$ controllable if and only if $(A^T, B^T)$ observable.
+6. **PBH test**: This is also known as the **Popov–Belevitch–Hautus test**. It checks the rank of $[sI - A,\ B]$ at each eigenvalue $s$ and names the offending mode.
 ## The controllability test
 <!-- bite: 63cb22f0-e99c-4505-a654-dcac604309b7 -->
 
@@ -49,7 +58,7 @@ Why that matrix: $B$ is where the input pushes directly. $AB$ is where that push
 ## Seeing the push spread
 <!-- bite: 57a993cb-20e8-49af-9f1e-89d466ac7578 -->
 
-![The suspension at rest hit by a 100 N s blow. Blue arrow B: the blow lands on the speed only, straight up to 0.4 m/s. Orange arrow AB: an instant later the speed has started moving the position, and is itself falling. The purple path is the motion that follows, reaching 2.73 cm](images/sweep-push-spread.svg)
+![The suspension at rest hit by a 100 N s blow. Blue arrow B: the blow lands on the speed only, straight up to 0.4 m/s. Orange arrow AB: an instant later the speed has started moving the position, and is itself falling. The purple path is the motion that follows, reaching 2.73 cm.](images/sweep-push-spread.svg)
 
 The suspension at rest, hit with a short blow of 100 N s. At first, the blow only changes the speed: the blue arrow goes straight up, in the direction of $B = [0,\ 0.004]^T$, and position hasn't moved yet. An instant later the speed has started to change the position, and the damper has started to slow it down. That new direction is the orange arrow, $AB = [0.004,\ -0.032]^T$.
 
@@ -126,7 +135,7 @@ The first column is all zeros: rank 1, not observable. Predict before reading: w
 ## Seeing position stay hidden
 <!-- bite: 6f645c0d-9a30-44e2-83fc-8671d89d662c -->
 
-![Two cars with only a speedometer. Car A starts at 0 and car B 10 km further on, both at 20 m/s, with the same pushes: 1500 N for 100 s, then 1000 N. Left: their speeds are identical at every instant. Right: their positions stay exactly 10 km apart for ever](images/sweep-car-unobservable.svg)
+![Two cars with only a speedometer. Car A starts at 0 and car B 10 km further on, both at 20 m/s, with the same pushes: 1500 N for 100 s, then 1000 N. Left: their speeds are identical at every instant. Right: their positions stay exactly 10 km apart for ever.](images/sweep-car-unobservable.svg)
 
 Here is the 10 km thought experiment, simulated. Both cars get the same pushes: 1500 N for 100 s, then 1000 N. On the left, the speedometers trace one line, with no difference at any instant. On the right are the positions, which you can't see, staying exactly 10 km apart the whole time.
 
@@ -152,7 +161,7 @@ Every controllability result has an observability twin. It's no coincidence: les
 ## Seeing duality
 <!-- bite: 8be85afb-dd3d-4cdc-ab64-9794771609f4 -->
 
-![Top: a system with input through B, the state moved by A, read through C. Bottom: its dual, the same loop with every block transposed and B and C swapped, input through C transposed, state moved by A transposed, read through B transposed. The controllability matrix of the top is the transpose of the observability matrix of the bottom](images/sweep-duality.svg)
+![Top: a system with input through B, the state moved by A, read through C. Bottom: its dual, the same loop with every block transposed and B and C swapped, input through C transposed, state moved by A transposed, read through B transposed. The controllability matrix of the top is the transpose of the observability matrix of the bottom.](images/sweep-duality.svg)
 
 The dual is the same loop with the blocks swapped round: where the system has $B$ at the input and $C$ at the output, the dual has $C^T$ at the input, $B^T$ at the output, and $A^T$ in the loop.
 
@@ -170,6 +179,70 @@ A state-space model is **minimal** when it's both controllable and observable. E
 
 **Only the top-left group appears in the transfer function.** The other three are real dynamics a classical model is blind to. Convert a non-minimal model to a transfer function and they vanish silently, while still existing in the hardware. That's the clearest single argument for state space.
 
+## Worked example 1: controllability of a companion system
+<!-- bite: 331f4ac8-062c-4191-ba44-0869927ff182 -->
+
+**Formula.** $\mathcal{C} = [B,\ AB]$ for two states; controllable exactly when $\mathcal{C}$ has rank 2.
+
+**Knowns:** $A = \begin{bmatrix}0 & 1 \\ -2 & -3\end{bmatrix}$, $B = \begin{bmatrix}0 \\ 1\end{bmatrix}$.
+
+**Want:** $AB$, the determinant of $\mathcal{C}$, and the verdict $= ?$
+
+## Worked example 1 continued: controllability of a companion system
+<!-- bite: 3e9e2518-a4f1-4c35-897c-94d2563b58e1 -->
+
+**Put in the values:** $AB = \begin{bmatrix}1 \\ -3\end{bmatrix}$, so $\mathcal{C} = \begin{bmatrix}0 & 1 \\ 1 & -3\end{bmatrix}$ with determinant $0 \times (-3) - 1 \times 1 = \mathbf{-1} \ne 0$. Rank 2: **controllable**. The input enters the second state directly and reaches the first through the coupling, one step later.
+
+![Controllability columns for a companion system: B points straight up to (0, 1) in blue and AB points to (1, minus 3) in orange, different directions enclosing a real area so the rank is 2.](images/ct-w32-38-ctr-reach.svg)
+
+## Worked example 2: an unstable mode the input cannot reach
+<!-- bite: 04bb7499-3fe6-4459-9845-ae7dce83a838 -->
+
+**Formula.** Same test: $\mathcal{C} = [B,\ AB]$, rank compared with 2.
+
+**Knowns:** $A = \begin{bmatrix}-1 & 0 \\ 0 & 3\end{bmatrix}$, $B = \begin{bmatrix}1 \\ 0\end{bmatrix}$.
+
+**Want:** the rank, which state is unreachable, and whether the system is stabilisable $= ?$
+
+## Worked example 2 continued: an unstable mode the input cannot reach
+<!-- bite: 2fc70016-2ef1-4e9b-9b95-63b5a7722460 -->
+
+**Put in the values:** $AB = \begin{bmatrix}-1 \\ 0\end{bmatrix}$, a multiple of $B$, so $\mathcal{C}$ has rank $\mathbf{1}$. The second state, with eigenvalue $\mathbf{+3}$, receives no input at all. Because that unreachable mode is **unstable**, the system is **not stabilisable**: no controller can save it.
+
+![Columns B and AB for a diagonal system with B along the first axis: both vectors lie on one horizontal line in opposite directions, area zero, rank 1, and the second state at pole plus 3 is never reached.](images/ct-w32-38-unreachable.svg)
+
+## Worked example 3: observability from speed alone
+<!-- bite: 7c83e620-8c82-4b78-b634-18d0fdfca9c3 -->
+
+**Formula.** $\mathcal{O} = \begin{bmatrix}C \\ CA\end{bmatrix}$ for two states; observable exactly when $\mathcal{O}$ has rank 2.
+
+**Knowns:** $A = \begin{bmatrix}0 & 1 \\ -6 & -5\end{bmatrix}$, $C = \begin{bmatrix}0 & 1\end{bmatrix}$ (only the second state is measured).
+
+**Want:** $CA$, the determinant of $\mathcal{O}$, and the verdict $= ?$
+
+## Worked example 3 continued: observability from speed alone
+<!-- bite: 6e7d9e1e-fe4b-4b5d-a1b0-443ddaa348a1 -->
+
+**Put in the values:** $CA = \begin{bmatrix}-6 & -5\end{bmatrix}$, so $\mathcal{O} = \begin{bmatrix}0 & 1 \\ -6 & -5\end{bmatrix}$ with determinant $6 \ne 0$. Rank 2: **observable**. The measured state's slope contains the hidden state ($-6x_1$), so watching the measurement move reveals the state you cannot see directly.
+
+![Measured speed traces for two starts with the same initial speed but positions 0 and 2: the speeds separate at once because position appears in the slope, reaching about minus 1.9 for the second start near 0.7 seconds.](images/ct-w32-38-observable-speed.svg)
+
+## Worked example 4: an unstable mode the sensor cannot see
+<!-- bite: 5c537e57-363f-4517-897b-b651e91cf940 -->
+
+**Formula.** Same observability test, plus the detectable check: every unstable mode must be observable.
+
+**Knowns:** $A = \begin{bmatrix}2 & 0 \\ 0 & -1\end{bmatrix}$, $C = \begin{bmatrix}0 & 1\end{bmatrix}$.
+
+**Want:** the rank of $\mathcal{O}$, and whether the system is detectable $= ?$
+
+## Worked example 4 continued: an unstable mode the sensor cannot see
+<!-- bite: b65f3d5a-a7ee-4c6a-be8a-dd26068d579a -->
+
+**Put in the values:** $CA = \begin{bmatrix}0 & -1\end{bmatrix}$, so $\mathcal{O} = \begin{bmatrix}0 & 1 \\ 0 & -1\end{bmatrix}$ has rank $\mathbf{1}$. The first state (eigenvalue $\mathbf{+2}$) never appears in the measurement, so the system is **not detectable**: the unseen state grows as $e^{2t}$ while the output calmly decays.
+
+![Measured state x2 decaying as e to minus t in blue while the unseen state x1 grows as e to 2t in red reaching about 7.4 at 1 second, with no sign of it in the measurement.](images/ct-w32-38-unobservable-unstable.svg)
+
 ## Common pitfalls
 <!-- bite: fb234bb5-9a1f-4ac4-ae4e-03118e9c2740 -->
 
@@ -177,6 +250,16 @@ A state-space model is **minimal** when it's both controllable and observable. E
 2. **Demanding full controllability.** Stabilisable (all unstable modes controllable) is what you need.
 3. **Assuming a sensor reveals everything it's connected to.** The car's speed doesn't depend on where the car is, so a speedometer never reveals position.
 4. **Forgetting that cancellation makes a mode unobservable.** The output looks perfect; the state doesn't.
+
+5. **Checking rank without scaling.** Columns of wildly different sizes make a determinant meaningless as a closeness measure; look at the smallest singular value.
+6. **Confusing controllable with stabilisable at design time.** Worked example 2 fails stabilisability itself — that, not full controllability, is the fatal verdict.
+## Limits: rank tests
+<!-- bite: 347096ea-bcd3-4442-a1a4-3aa4714c19c5 -->
+
+- **Rank is exact arithmetic on an approximate model.** Near-dependent columns turn on modelling error; treat borderline ranks as warnings, not verdicts.
+- **The tests say nothing about effort.** A controllable direction reachable only with enormous inputs is controllable on paper and useless in hardware.
+- **Stabilisability and detectability are the usable conditions.** Demanding full controllability and observability rejects many fine designs.
+- **PBH locates the problem mode**; the rank test alone only reports that one exists.
 
 ## Check your understanding
 <!-- bite: ad6dceba-5bf1-4544-9c53-3f5a922b8626 -->
@@ -238,6 +321,67 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 4757deaf-eaff-4855-bf87-7900d6161bd2 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="211e2f29" answer="1" -->
+   $A = \begin{bmatrix}-2 & 0 \\ 0 & -4\end{bmatrix}$, $B = \begin{bmatrix}0 \\ 1\end{bmatrix}$. What is the rank of the controllability matrix?
+
+   <details><summary>Answer</summary>
+
+   $\mathcal{C} = [B,\ AB] = \begin{bmatrix}0 & 0 \\ 1 & -4\end{bmatrix}$: rank $\mathbf{1}$. The first state (stable, pole $-2$) is unreachable, so the system is stabilisable but not controllable.
+
+   </details>
+
+2. <!-- q: exact id="f72ba5ef" answer="1" -->
+   $A = \begin{bmatrix}0 & 1 \\ -2 & -3\end{bmatrix}$, $C = \begin{bmatrix}1 & 0\end{bmatrix}$. What is the determinant of the observability matrix?
+
+   <details><summary>Answer</summary>
+
+   $\mathcal{O} = \begin{bmatrix}1 & 0 \\ 0 & 1\end{bmatrix}$, determinant $\mathbf{1}$.
+
+   </details>
+
+3. <!-- q: mcq id="e19f622c" -->
+   A system is stabilisable but not controllable. What does that mean?
+
+   - [x] Every unstable mode is reachable, some stable mode is not
+   - [ ] It cannot be stabilised by any controller
+   - [ ] No observer can be built
+   - [ ] The transfer function is unstable
+
+   <details><summary>Answer</summary>
+
+   Stabilisable means exactly that the unstable modes are controllable; uncontrollable stable modes decay by themselves.
+
+   </details>
+
+4. <!-- q: exact id="a5d88490" answer="-5" -->
+   For $A = \begin{bmatrix}0 & 1 \\ -6 & -5\end{bmatrix}$ and $B = \begin{bmatrix}0 \\ 1\end{bmatrix}$, what is the second entry of $AB$?
+
+   <details><summary>Answer</summary>
+
+   $AB = \begin{bmatrix}1 \\ -5\end{bmatrix}$: the second entry is $\mathbf{-5}$.
+
+   </details>
+
+5. <!-- q: sketch id="87f92d47" -->
+   Draw the controllability columns $B$ and $AB$ for $A$ with rows 0 1 and -6 -5, $B = [0,\ 1]^T$, and say whether the system is controllable.
+
+   <details><summary>Answer</summary>
+
+   ![Sketch answer: B points straight up to (0, 1) in blue and AB points to (1, minus 5) in orange, different directions so the rank is 2 and the system is controllable.](images/ct-w32-38-sketch-answer.svg)
+
+   What to check:
+   - $B = [0,\ 1]^T$ and $AB = [1,\ -5]^T$ are not multiples of each other.
+   - The determinant is $0 \times (-5) - 1 \times 1 = -1 \ne 0$.
+   - Different directions mean rank 2: controllable.
+
+   </details>
+
+
 ## Before moving on
 <!-- bite: 9c35d29c-adc5-4845-b005-95c8e33adf4b -->
 
@@ -246,6 +390,7 @@ You can test controllability and observability and say why the stabilisable and 
 ## Related
 <!-- bite: ffc9df88-69ab-4665-8b2e-e10fd035c06e -->
 
+- Previous: [[control-theory/37-analogue-computer-simulation|37 — Analogue Computer Simulation]] — watching the state move before asking who can move it.
 - [[control-theory/23-root-locus-1|23 — Root Locus 1: Sketching the Locus]]: the cancellation warning.
 - [[control-theory/index|Control theory map]]
 
@@ -254,6 +399,6 @@ You can test controllability and observability and say why the stabilisable and 
 
 **Level:** Advanced. **Covers:** the controllability and observability tests, stabilisable and detectable, the PBH test, duality, and minimal realisations, worked on the suspension and the car.
 
-**Where it sits:** lesson 38 of 58, the first of two on what state feedback can do.
+**Where it sits:** lesson 38 of 66, the first of two on what state feedback can do.
 
 **Source:** `[reference]`, assembled from standard control texts. Matrices checked in `scripts/diagrams/control_theory.py`.

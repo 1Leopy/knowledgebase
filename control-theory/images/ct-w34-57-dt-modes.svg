@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Discrete modes 0.8 to k shrink while minus 1.2 to k grows in size</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="250.0" x2="80.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80.0" y="266.0" font-size="10" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="330.0" y1="250.0" x2="330.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="330.0" y="266.0" font-size="10" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="580.0" y1="250.0" x2="580.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="580.0" y="266.0" font-size="10" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="80.0" y1="250.0" x2="580.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75.0" y="254.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="188.5" x2="580.0" y2="188.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75.0" y="192.5" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="80.0" y1="126.9" x2="580.0" y2="126.9" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75.0" y="130.9" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="80.0" y1="65.4" x2="580.0" y2="65.4" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75.0" y="69.4" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<circle cx="80.0" cy="219.2" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="80.0" cy="219.2" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="130.0" cy="225.4" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="130.0" cy="213.1" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="180.0" cy="230.3" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="180.0" cy="205.7" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="230.0" cy="234.2" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="230.0" cy="196.8" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="280.0" cy="237.4" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="280.0" cy="186.2" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="330.0" cy="239.9" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="330.0" cy="173.4" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="380.0" cy="241.9" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="380.0" cy="158.1" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="430.0" cy="243.5" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="430.0" cy="139.7" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="480.0" cy="244.8" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="480.0" cy="117.7" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="530.0" cy="245.9" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="530.0" cy="91.2" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="580.0" cy="246.7" r="5" fill="#2563eb" stroke="none"/>
+<circle cx="580.0" cy="59.5" r="5" fill="#dc2626" stroke="none"/>
+<line x1="80.0" y1="219.2" x2="580.0" y2="219.2" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="330.0" y="211.5" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">size 1 boundary</text>
+<text x="572.0" y="59.5" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">1.2^10 = 6.19: outside</text>
+<text x="100.0" y="145.4" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">0.8^k shrinks inside</text>
+<text x="320.0" y="302.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">mode sizes against step k; one mode decides the verdict</text>
+</svg>

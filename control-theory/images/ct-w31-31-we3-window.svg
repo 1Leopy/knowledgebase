@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img">
+<title>Window for p = 1.2, z = 8, T = 0.2 s: 2.4 &lt; wc &lt; 4 is feasible; z = 3 closes it</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="340.0" y="28.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Feasible window 2.4 &lt; wc &lt; 4 rad/s</text>
+<text x="200.0" y="85.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">wc &gt; 2p = 2.4</text>
+<rect x="210.0" y="64.0" width="144.0" height="32.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.6" fill-opacity="0.35"/>
+<text x="364.0" y="85.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">2.4</text>
+<text x="200.0" y="155.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">wc &lt; z/2 = 4</text>
+<rect x="210.0" y="134.0" width="240.0" height="32.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6" fill-opacity="0.35"/>
+<text x="460.0" y="155.0" font-size="13" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">4</text>
+<text x="200.0" y="225.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">wc &lt; 1/T = 5</text>
+<rect x="210.0" y="204.0" width="300.0" height="32.0" fill="#db2777" stroke="#db2777" stroke-width="1.6" fill-opacity="0.35"/>
+<text x="520.0" y="225.0" font-size="13" fill="#db2777" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">5</text>
+<text x="340.0" y="310.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">z = 3 caps wc at 1.5 &lt; 2.4: impossible</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img">
+<title>A = diag(-1, 3) with B = [1,0]: B and AB lie on one line, rank 1, x2 is never reached</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="56.0" y1="376.0" x2="56.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="56.0" y="392.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1.8</text>
+<line x1="319.0" y1="376.0" x2="319.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="319.0" y="392.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="582.0" y1="376.0" x2="582.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="582.0" y="392.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1.8</text>
+<line x1="56.0" y1="376.0" x2="582.0" y2="376.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="380.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="56.0" y1="197.0" x2="582.0" y2="197.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="201.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="18.0" x2="582.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="22.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="56.0" y1="197.0" x2="582.0" y2="197.0" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="319.0" y1="376.0" x2="319.0" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="319.0" y="412.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">x1 direction</text>
+<text x="14" y="197.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 197.0)" font-family="system-ui, sans-serif">x2 direction</text>
+<path d="M319.0,197.0 L312.0,193.5 L312.0,200.5 Z" fill="#2563eb"/>
+<line x1="319.0" y1="197.0" x2="465.1" y2="197.0" stroke="#2563eb" stroke-width="2"/>
+<text x="473.1" y="189.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<path d="M319.0,197.0 L326.0,200.5 L326.0,193.5 Z" fill="#f59e0b"/>
+<line x1="319.0" y1="197.0" x2="172.9" y2="197.0" stroke="#f59e0b" stroke-width="2"/>
+<text x="102.9" y="189.0" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">AB = -B</text>
+</svg>

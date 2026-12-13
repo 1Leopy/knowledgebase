@@ -4,7 +4,7 @@ id: a17cd60c-b67e-455e-adc3-deb25db5d6fa
 
 # The Kalman Filter
 
-The Kalman filter is an observer that chooses its correction gain optimally, by weighing how much it trusts its model against how much it trusts its sensors.
+Lesson 40 placed observer poles by feel — how do you choose the correction gain when both the model and the sensors are noisy, and how much should each be trusted?
 
 ## Before you start
 <!-- bite: e0476544-7f4e-490c-8ee5-edcfcc100a2d -->
@@ -33,7 +33,7 @@ Both are assumed zero on average, unrelated from one step to the next, and Gauss
 ## Seeing the two noises
 <!-- bite: d1120f3a-818a-481b-9fc8-a25f3d4b4216 -->
 
-![A simulated speed over 60 steps. The model says it stays at 20 m/s, grey dashed. The true speed, purple, wanders slowly away from it, about 0.2 per step, which is process noise w. The GPS readings, orange dots, scatter about 1 m/s either side of the truth, which is measurement noise v](images/sweep-kf-noise-model.svg)
+![A simulated speed over 60 steps. The model says it stays at 20 m/s, grey dashed. The true speed, purple, wanders slowly away from it, about 0.2 per step, which is process noise w. The GPS readings, orange dots, scatter about 1 m/s either side of the truth, which is measurement noise v.](images/sweep-kf-noise-model.svg)
 
 Both noises in one picture. The model says the speed stays at 20 m/s (grey dashed). The true speed, in purple, wanders off it slowly, about 0.2 per step. That wandering is the process noise $\mathbf{w}$, and $Q$ says how big it is. The readings, the orange dots, jump about 1 m/s either side of the truth. That scatter is the measurement noise $\mathbf{v}$, and $R$ says how big it is.
 
@@ -46,6 +46,14 @@ Two friends guess a jar's sweet count. One is careful and usually close; the oth
 
 **Where the analogy stops working.** The friends' reliability is fixed. The filter's trust in its *own* prediction changes every step: it grows less sure as it predicts without data, and more sure each time a measurement arrives.
 
+## Terms used in the Kalman filter
+<!-- bite: 01dbeedb-af0a-4930-9661-4a9fe2bf999e -->
+
+1. **Process noise**: This is $\mathbf{w}$, with covariance $Q$. It says how imperfect the model is; $Q$ large means trust the model less.
+2. **Measurement noise**: This is $\mathbf{v}$, with covariance $R$. It says how noisy the sensors are; $R$ large means trust the readings less.
+3. **Error covariance $P$**: This is the filter's own statement of its uncertainty. Predicting grows it; measuring shrinks it.
+4. **Kalman gain $K$**: This is the trust ratio $P^-/(P^- + R)$ in the scalar case. It weights prediction against measurement.
+5. **Innovation check**: This is testing whether $\mathbf{y}_k - C\hat{\mathbf{x}}^-_k$ is zero-mean, uncorrelated and of the predicted size. Failure means wrong model or tuning.
 ## One update by hand
 <!-- bite: fb0dafbf-efa2-487f-9fab-90a71baf2c3c -->
 
@@ -75,7 +83,7 @@ $P$ is the **error covariance**, the filter's own statement of how unsure it is.
 ## Seeing P go up and down
 <!-- bite: 5eb08eed-f99a-433f-bf2b-31fc200a0405 -->
 
-![The error variance P of a one-state filter with Q = 0.5 and R = 1, starting at 4. Each step, predicting adds 0.5 (orange, up) and the measurement cuts it by 1 - K (green, down). The first update cuts 4.5 to 0.82 with gain 0.82. Within a few steps the saw settles between 1 and 0.5, with a steady gain of 0.5](images/sweep-kf-sawtooth.svg)
+![The error variance P of a one-state filter with Q = 0.5 and R = 1, starting at 4. Each step, predicting adds 0.5 (orange, up) and the measurement cuts it by 1 - K (green, down). The first update cuts 4.5 to 0.82 with gain 0.82. Within a few steps the saw settles between 1 and 0.5, with a steady gain of 0.5.](images/sweep-kf-sawtooth.svg)
 
 A one-state filter with $A = 1$, $C = 1$, $Q = 0.5$ and $R = 1$, starting unsure at $P = 4$. Every step has two moves. Predicting adds $Q$ (orange, up). Measuring multiplies by $1 - K$ (green, down).
 
@@ -145,6 +153,54 @@ Remember this one: **estimate a bias as an extra state.** A gyro's bias drifts s
 4. **Missing readings are easy.** If a sensor doesn't report, skip the update and keep predicting.
 5. **Different rates are fine.** Predict at every 1 kHz gyro sample; update whenever the 10 Hz GPS arrives.
 
+## Worked example 1: one full predict and update cycle
+<!-- bite: 604caaf7-8540-47fd-be21-65457a1de55a -->
+
+**Formula.** Predict: $\hat{x}^- = A\hat{x} + Bu$, $P^- = AP A^T + Q$. Update: $K = P^-/(P^- + R)$, $\hat{x} = \hat{x}^- + K(y - \hat{x}^-)$, $P = (1 - K)P^-$.
+
+**Knowns:** scalar $A = 1$, $B = 0$, $Q = 0.3$, $R = 0.8$; previous estimate $10$ with $P = 0.7$; measurement $y = 11.2$.
+
+**Want:** $P^-$, $K$, the new estimate, and the new $P$ $= ?$
+
+## Worked example 1 continued: one full predict and update cycle
+<!-- bite: 06d1b53f-9957-4ed5-99b3-7ecd83499a9e -->
+
+**Put in the values:** predict: $\hat{x}^- = 10$, $P^- = 0.7 + 0.3 = \mathbf{1.0}$. Gain: $K = 1.0/(1.0 + 0.8) = \mathbf{0.556}$. Update: $\hat{x} = 10 + 0.556 \times 1.2 = \mathbf{10.667}$. Variance: $P = (1 - 0.556) \times 1.0 = \mathbf{0.444}$ — below both the predicted $1.0$ and the sensor's $0.8$.
+
+![Bar chart of one predict and update cycle: predicted value 10 in grey, sensor reading 11.2 in orange, and updated estimate 10.67 in blue with gain 0.556 leaning towards the reading.](images/ct-w32-41-predict-update.svg)
+
+## Worked example 2: two cycles of the variance sawtooth
+<!-- bite: 5cb07198-77e6-4a41-b603-347f3408f945 -->
+
+**Formula.** Each cycle: $P^- = P + Q$ (here $A = 1$), then $K = P^-/(P^- + R)$, $P = (1 - K)P^-$.
+
+**Knowns:** $Q = 0.5$, $R = 1$, starting $P = 1$ before any measurement.
+
+**Want:** $K$ and $P$ after each of two cycles $= ?$
+
+## Worked example 2 continued: two cycles of the variance sawtooth
+<!-- bite: af11ba71-de2c-4cdb-94e5-52de26a203e9 -->
+
+**Put in the values:** cycle 1: $P^- = 1.5$, $K = 1.5/2.5 = \mathbf{0.6}$, $P = \mathbf{0.6}$. Cycle 2: $P^- = 1.1$, $K = 1.1/2.1 = \mathbf{0.524}$, $P = \mathbf{0.524}$. The variance falls fast at first, then the sawtooth settles near the steady gain $0.5$ this lesson's earlier picture found.
+
+![Error variance over two Kalman cycles with Q equals 0.5 and R equals 1: prediction jumps to 1.5 then 1.1 in orange, updates cut it to 0.6 then 0.524 in blue, settling towards a steady sawtooth.](images/ct-w32-41-two-steps.svg)
+
+## Worked example 3: the steady gain for a noisy process model
+<!-- bite: d5402d49-dfb6-48e4-8dd6-aabf5f48cc9c -->
+
+**Formula.** Steady state: $P^-$ regenerates itself, $P^- = Q + (1 - K)P^-$ with $K = P^-/(P^- + R)$.
+
+**Knowns:** $A = 1$, $C = 1$, $Q = 3$, $R = 1$.
+
+**Want:** the steady predicted variance $P^-$ and gain $K$ $= ?$
+
+## Worked example 3 continued: the steady gain for a noisy process model
+<!-- bite: 70b6154d-4613-431f-897c-58431234f28a -->
+
+**Put in the values:** with $m = P^-$, steady means $m - 3 = m/(m + 1)$, so $m^2 - 3m - 3 = 0$ and $m = (3 + \sqrt{21})/2 = \mathbf{3.791}$. Gain $K = 3.791/4.791 = \mathbf{0.791}$ — a poor model ($Q = 3$) makes the filter follow the sensor closely. Compare $K = 0.5$ at $Q = 0.5$: only the ratio $Q/R$ moved.
+
+![Steady Kalman gain curve against process noise variance Q with R equals 1 and A equals 1: gain 0.5 at Q equals 0.5 rising to 0.791 at Q equals 3 and towards 1 for large Q.](images/ct-w32-41-steady-gain.svg)
+
 ## Common pitfalls
 <!-- bite: f2093849-3d00-4bad-897d-d9f0faa7af65 -->
 
@@ -152,6 +208,16 @@ Remember this one: **estimate a bias as an extra state.** A gyro's bias drifts s
 2. **Tuning on setpoint behaviour only.** Check the innovation.
 3. **Starting overconfident.** A small $P_0$ with a wrong estimate takes ages to recover.
 4. **Using an EKF far from its linearisation.** Start close, or use a UKF.
+
+5. **Updating with $P$ where $P^-$ belongs.** Worked example 1: predict first ($P^- = 1.0$), then gain from $P^-$; using the old $P = 0.7$ understates the gain.
+6. **Tuning $Q$ and $R$ separately forever.** Worked example 3: the settled gain depends on the ratio, so tune the ratio and stop.
+## Limits: Kalman assumptions
+<!-- bite: 456cb03a-3fc7-4c13-bcb4-2d2cf7071a16 -->
+
+- **Gaussian, linear, white noise.** The optimality theorem needs all three; violating them (heavy-tailed sensor errors) needs outlier rejection or a particle filter.
+- **$Q$ is usually a fudge.** In practice it absorbs unmodelled dynamics; the innovation check is how you know whether the fudge is honest.
+- **Overconfident start, slow recovery.** A wrong estimate with small $P_0$ is hard to move; start unsure when you are.
+- **Nonlinear versions can diverge.** The extended Kalman filter linearises about its own estimate; a bad start can run away.
 
 ## Check your understanding
 <!-- bite: 570e1da9-85ca-4c44-8152-1c6ef7df1a67 -->
@@ -208,6 +274,53 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: bd226ecb-dd5e-4eec-b38c-fd90206f521f -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="383e8fc5" answer="0.5" -->
+   Predicted variance $P^- = 2$ and sensor variance $R = 2$ (scalar, $C = 1$). What is the Kalman gain?
+
+   <details><summary>Answer</summary>
+
+   $K = 2/(2 + 2) = \mathbf{0.5}$.
+
+   </details>
+
+2. <!-- q: exact id="311c7bc6" answer="9.8" -->
+   Estimate $8$, gain $K = 0.9$, reading $10$. What is the updated estimate?
+
+   <details><summary>Answer</summary>
+
+   $8 + 0.9 \times (10 - 8) = \mathbf{9.8}$.
+
+   </details>
+
+3. <!-- q: exact id="216311f0" answer="1" -->
+   Predicted variance $P^- = 4$ with gain $K = 0.75$. What is the variance after the update?
+
+   <details><summary>Answer</summary>
+
+   $P = (1 - 0.75) \times 4 = \mathbf{1}$.
+
+   </details>
+
+4. <!-- q: mcq id="9b813dc2" -->
+   An innovation arrives six standard deviations from prediction. What is the standard first response?
+
+   - [ ] Accept it; the filter is optimal
+   - [x] Discard the reading as an outlier and keep predicting
+   - [ ] Set $Q = 0$
+   - [ ] Double $R$ permanently
+
+   <details><summary>Answer</summary>
+
+   Reject it. Most field failures are outliers (a reflected GPS signal, a corrupt packet), not tuning; one bad reading can wreck the estimate.
+
+   </details>
+
+
 ## Before moving on
 <!-- bite: 5c1a44ea-b602-4160-8634-6871356c9b7e -->
 
@@ -216,6 +329,7 @@ You can run a Kalman update by hand, tune $Q$ and $R$, check the innovation and 
 ## Related
 <!-- bite: 096187e3-b657-4b8c-bb60-b501ca7ff811 -->
 
+- Previous: [[control-theory/40-observers|40 — Observers]] — the gain this lesson chooses optimally.
 - [[control-theory/projects|Projects]]: a Kalman filter on real phone data.
 - [[robotics/14-state-estimation-and-filtering|Robotics: State Estimation and Filtering]]
 - [[control-theory/index|Control theory map]]
@@ -225,6 +339,6 @@ You can run a Kalman update by hand, tune $Q$ and $R$, check the innovation and 
 
 **Level:** Advanced. **Covers:** the Kalman filter model, a hand update, the predict and update steps, the gain as a trust ratio, tuning $Q$ and $R$, the innovation check, EKF, UKF and particle filters, sensor fusion with a bias state, and practical notes.
 
-**Where it sits:** lesson 41 of 58, part 2 of 2 on estimation.
+**Where it sits:** lesson 41 of 66, part 2 of 2 on estimation.
 
 **Source:** `[reference]`, assembled from standard control texts. The simulated filter comes from `scripts/diagrams/control_theory.py`, using a fixed random seed so the picture is reproducible.
