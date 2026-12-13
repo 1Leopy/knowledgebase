@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>Worked example 2 of lesson 22: counting pulses at 2.5 kilohertz for a 0.4 second gate gives 1000 counts, and frequency is counts divided by gate time</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<polyline points="150.0,180.0 150.0,180.0 166.0,180.0 166.0,152.0 182.0,152.0 182.0,180.0 198.0,180.0 198.0,152.0 214.0,152.0 214.0,180.0 230.0,180.0 230.0,152.0 246.0,152.0 246.0,180.0 262.0,180.0 262.0,152.0 278.0,152.0 278.0,180.0 294.0,180.0 294.0,152.0 310.0,152.0 310.0,180.0 326.0,180.0 326.0,152.0 342.0,152.0 342.0,180.0 358.0,180.0 358.0,152.0 374.0,152.0 374.0,180.0 390.0,180.0 390.0,152.0 406.0,152.0 406.0,180.0 422.0,180.0 422.0,152.0 438.0,152.0 438.0,180.0 454.0,180.0 454.0,152.0 470.0,152.0 470.0,180.0 486.0,180.0 486.0,152.0 502.0,152.0 502.0,180.0 518.0,180.0 518.0,152.0 534.0,152.0 534.0,180.0 550.0,180.0 550.0,152.0 566.0,152.0 566.0,180.0 582.0,180.0 582.0,152.0 598.0,152.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="150.0" y1="90.0" x2="550.0" y2="90.0" stroke="#059669" stroke-width="3"/>
+<text x="340.0" y="80.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">gate open: 0.4 s</text>
+<text x="340.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: count pulses in a gate</text>
+<text x="320.0" y="250.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">count = 2500 x 0.4 = 1000;  f = count / gate</text>
+</svg>

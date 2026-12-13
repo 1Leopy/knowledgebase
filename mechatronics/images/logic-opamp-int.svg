@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 3 of lesson 21: integrator with R = 10 kilohms and C = 10 microfarads (time constant 0.1 s) fed 2 volts for 0.05 s ramps to -1.0 volts</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="120.0" y1="250.0" x2="500.0" y2="250.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="120.0" y1="250.0" x2="120.0" y2="90.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="310.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time (s)</text>
+<text x="86" y="170.0" font-size="12" fill="#1f2933" transform="rotate(-90 86 170.0)" text-anchor="middle">output (V)</text>
+<polyline points="120.0,90.0 424.0,250.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="196.0" y1="90.0" x2="196.0" y2="250.0" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5 3"/>
+<circle cx="196.0" cy="130.0" r="6" fill="#dc2626" stroke="none"/>
+<text x="206.0" y="126.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">-1.0 V</text>
+<text x="108.0" y="96.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<text x="196.0" y="275.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.05 s</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: integrator ramps down</text>
+<text x="320.0" y="300.0" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Vout = -Vin t / RC = -2 x 0.05 / 0.1 = -1.0 V (then it keeps ramping: watch saturation)</text>
+</svg>

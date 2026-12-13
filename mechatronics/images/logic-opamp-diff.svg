@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 4 of lesson 21: differentiator with Rin = 10 kilohms and C = 0.1 microfarads (time constant 1 ms) on a ramp rising 500 volts per second gives -0.5 volts</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="110.0" y1="250.0" x2="530.0" y2="250.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="110.0" y1="250.0" x2="110.0" y2="100.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="320.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time</text>
+<text x="76" y="175.0" font-size="12" fill="#1f2933" transform="rotate(-90 76 175.0)" text-anchor="middle">voltage (V)</text>
+<polyline points="110.0,250.0 530.0,100.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="110.0,175.0 530.0,175.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="200.0" y="198.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">in: rising ramp</text>
+<text x="140.0" y="165.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">out: constant -0.5 V</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 4: differentiator turns slope into level</text>
+<text x="320.0" y="300.0" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Vout = -RC x dVin/dt = -0.001 x 500 = -0.5 V</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" role="img">
+<title>Worked example 1 of lesson 23: a virtual instrument in dataflow form: front-panel control gives a target temperature, a loop node reads the sensor, a compare node decides, and an indicator shows the running average; wires carry data from left to right and a node runs only when its inputs have arrived</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="140.0" height="80.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.16"/>
+<text x="100.0" y="135.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">front panel</text>
+<rect x="220.0" y="90.0" width="150.0" height="80.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.8" fill-opacity="0.16"/>
+<text x="295.0" y="135.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">loop: read sensor</text>
+<rect x="420.0" y="90.0" width="120.0" height="80.0" fill="#059669" stroke="#059669" stroke-width="1.8" fill-opacity="0.16"/>
+<text x="480.0" y="135.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">average+compare</text>
+<rect x="560.0" y="90.0" width="90.0" height="80.0" fill="#dc2626" stroke="#dc2626" stroke-width="1.8" fill-opacity="0.16"/>
+<text x="605.0" y="135.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">indicator</text>
+<line x1="170.0" y1="130.0" x2="218.0" y2="130.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="218.0" y1="130.0" x2="209.0" y2="125.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="218.0" y1="130.0" x2="209.0" y2="134.3" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="370.0" y1="130.0" x2="418.0" y2="130.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="418.0" y1="130.0" x2="409.0" y2="125.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="418.0" y1="130.0" x2="409.0" y2="134.3" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="540.0" y1="130.0" x2="558.0" y2="130.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="558.0" y1="130.0" x2="549.0" y2="125.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="558.0" y1="130.0" x2="549.0" y2="134.3" stroke="#1f2933" stroke-width="2.5"/>
+<text x="340.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 1: data flows, nodes wait for data</text>
+<text x="340.0" y="220.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">execution order follows the wires, not top-to-bottom reading order</text>
+<text x="340.0" y="260.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">front panel = what the user sees;  block diagram = this wiring (schematic, not a screenshot)</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 3 of lesson 24: a 24 volt relay coil of 480 ohms draws 50 milliamps and dissipates 1.2 watts; pull-in at a teaching 75 percent is 18 volts</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<circle cx="200.0" cy="150.0" r="46" fill="#2563eb" stroke="#1f2933"/>
+<text x="200.0" y="158.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">coil</text>
+<line x1="120.0" y1="150.0" x2="60.0" y2="150.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="280.0" y1="150.0" x2="360.0" y2="150.0" stroke="#1f2933" stroke-width="2"/>
+<text x="90.0" y="138.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+24 V</text>
+<text x="548.0" y="138.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">0 V</text>
+<polyline points="360.0,150.0 370.0,159.0 390.0,141.0 410.0,159.0 430.0,141.0 450.0,159.0 470.0,141.0 480.0,150.0" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="420.0" y="130.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">480 ohm</text>
+<line x1="480.0" y1="150.0" x2="560.0" y2="150.0" stroke="#6b7280" stroke-width="1.8"/>
+<text x="320.0" y="260.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">I = 24/480 = 50 mA,  P = 1.2 W,  pull-in = 0.75 x 24 = 18 V</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: coil current, power, pull-in</text>
+</svg>

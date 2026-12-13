@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 4 of lesson 26: heating a shape-memory alloy wire, teaching resistance 5 ohms at 6 volts, draws 1.2 amperes and 7.2 watts; the heat, not a motor, triggers the remembered shape change</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<polyline points="130.0,180.0 220.0,140.0 310.0,180.0 400.0,140.0 490.0,180.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 4: SMA heating power</text>
+<text x="320.0" y="250.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">I = 6/5 = 1.2 A,  P = V^2/R = 7.2 W</text>
+<text x="320.0" y="285.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cool to reset: the cycle is heat, move, cool</text>
+</svg>

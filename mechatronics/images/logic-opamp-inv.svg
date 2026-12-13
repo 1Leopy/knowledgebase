@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 2 of lesson 21: inverting amplifier with Rin = 20 kilohms and Rf = 100 kilohms gives gain -5, so 0.4 volts in gives -2.0 volts out; the plus input is grounded</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<polygon points="380,110 380,190 470,150" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="392.0" y="138.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">-</text>
+<text x="392.0" y="178.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">+</text>
+<line x1="110.0" y1="130.0" x2="190.0" y2="130.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="190.0" y="112.0" width="90.0" height="32.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.8" fill-opacity="0.16"/>
+<text x="235.0" y="133.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Rin 20k</text>
+<line x1="280.0" y1="130.0" x2="380.0" y2="130.0" stroke="#1f2933" stroke-width="2"/>
+<text x="115.0" y="118.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Vin 0.4 V</text>
+<line x1="380.0" y1="170.0" x2="300.0" y2="170.0" stroke="#059669" stroke-width="2"/>
+<line x1="300.0" y1="170.0" x2="300.0" y2="215.0" stroke="#059669" stroke-width="2"/>
+<line x1="272.0" y1="217.0" x2="328.0" y2="217.0" stroke="#059669" stroke-width="2.4"/>
+<text x="300.0" y="237.0" font-size="11" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ground</text>
+<line x1="470.0" y1="150.0" x2="560.0" y2="150.0" stroke="#1f2933" stroke-width="2"/>
+<text x="520.0" y="138.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">out -2.0 V</text>
+<line x1="470.0" y1="150.0" x2="470.0" y2="80.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="470.0" y1="80.0" x2="330.0" y2="80.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="130.0" stroke="#2563eb" stroke-width="2"/>
+<rect x="340.0" y="62.0" width="95.0" height="30.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.16"/>
+<text x="387.5" y="82.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Rf 100k</text>
+<text x="320.0" y="285.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the minus node stays near 0 V (virtual earth)</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: inverting gain -Rf/Rin</text>
+<text x="320.0" y="305.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">gain = -100/20 = -5,  out = -5 x 0.4 = -2.0 V</text>
+</svg>

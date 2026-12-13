@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img">
+<title>Worked example 4 of lesson 22: a 555-style astable with Ra = 10 kilohms, Rb = 100 kilohms, C = 10 microfarads has period 1.46 s and frequency 0.69 hertz</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<polyline points="130.0,170.0 130.0,142.0 185.0,142.0 185.0,142.0 240.0,142.0 240.0,170.0 295.0,170.0 295.0,170.0 350.0,170.0 350.0,142.0 405.0,142.0 405.0,142.0 460.0,142.0 460.0,170.0 515.0,170.0 515.0,170.0 570.0,170.0 570.0,142.0 625.0,142.0 625.0,142.0 680.0,142.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 4: astable period 0.693(Ra + 2Rb)C</text>
+<text x="320.0" y="250.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">T = 0.693 x 210000 x 10^-6 = 1.46 s,  f = 0.69 Hz</text>
+</svg>
