@@ -796,6 +796,7 @@ def check_prolog_lists():
     ] + [(f, ()) for f in PARENT_FACTS]
     assert answer_values('Who', list(solve_clauses(prolog_family, [('ancestor', 'ann', 'Who')]))) == ['ben', 'cy', 'dee', 'eli', 'fay']
     assert list(solve_clauses(prolog_family, [('ancestor', 'dee', 'ann')])) == []
+    assert answer_values('Who', list(solve_clauses(prolog_family, [('ancestor', 'ben', 'Who')]))) == ['dee', 'eli']
     return calls, result
 
 
@@ -976,7 +977,9 @@ def lisp_ev(expr, env):
     if isinstance(expr, int):
         return expr
     if isinstance(expr, str):
-        return env[expr]
+        return True if expr == 't' else env[expr]
+    if not expr:
+        return []
     head = expr[0]
     if head == 'quote':
         return expr[1]
@@ -1057,11 +1060,14 @@ def check_lisp():
     lisp_run("(defun my-length (xs) (if (null xs) 0 (+ 1 (my-length (cdr xs)))))", env2)
     assert lisp_run("(my-length '())", env2) == 0
     assert lisp_run("(my-length '(a b c))", env2) == 3
+    assert lisp_run("(my-length '(a b c d))", env2) == 4
+    assert lisp_run("((lambda (n) (+ n n)) 21)", {}) == 42
     calls, total = length_trace(['a', 'b', 'c'])
     assert calls == [['a', 'b', 'c'], ['b', 'c'], ['c'], []] and total == 3
     lisp_run("(defun my-append (a b) (if (null a) b (cons (car a) (my-append (cdr a) b))))", env2)
     assert lisp_run("(my-append '(1 2) '(3))", env2) == [1, 2, 3]
     assert lisp_run("(my-append '() '(a))", env2) == ['a']
+    assert lisp_run("(my-append '(1 2) '(3 4))", env2) == [1, 2, 3, 4]
     lisp_run("(defun my-member (x xs) (if (null xs) () (if (eq x (car xs)) t (my-member x (cdr xs)))))", env2)
     assert lisp_run("(my-member 'b '(a b c))", env2) is True
     assert lisp_run("(my-member 'z '(a b))", env2) == []
@@ -1209,7 +1215,7 @@ def draw_expert_pictures():
 # ---------- lesson 07/01 planning (blocks world, STRIPS-style operators) ----------
 
 BLOCKS = ['a', 'b', 'c']
-PLAN_INIT = frozenset({'On(c,a)', 'On(a,table)', 'On(b,table)', 'Clear(b)', 'Clear(c)', 'HandEmpty'})
+PLAN_INIT = frozenset({'On(c,a)', 'OnTable(a)', 'OnTable(b)', 'Clear(b)', 'Clear(c)', 'HandEmpty'})
 PLAN_GOAL = frozenset({'On(a,b)', 'On(b,c)'})
 
 
@@ -1242,14 +1248,14 @@ def apply_op(state, op):
         (x,) = args
         if {f'Clear({x})', 'HandEmpty'} - s:
             return None
-        s -= {f'Clear({x})', 'HandEmpty'}
+        s -= {f'Clear({x})', 'HandEmpty', f'OnTable({x})'}
         s.add(f'Holding({x})')
     elif name == 'putdown':
         (x,) = args
         if f'Holding({x})' not in s:
             return None
         s -= {f'Holding({x})'}
-        s |= {f'On({x},table)', f'Clear({x})', 'HandEmpty'}
+        s |= {f'OnTable({x})', f'Clear({x})', 'HandEmpty'}
     elif name == 'stack':
         x, y = args
         if {f'Holding({x})', f'Clear({y})'} - s:
@@ -1347,6 +1353,150 @@ def check_planning():
     return plan, states, exp_bfs, gplan, exp_greedy
 
 
+def draw_planning_pictures():
+    plan, states, exp_bfs, gplan, exp_greedy = check_planning()
+    assert (len(plan), exp_bfs, exp_greedy) == (6, 51, 41) and plan == gplan
+    # operator transition
+    before = apply_op(PLAN_INIT, 'unstack(c,a)')
+    assert before is not None and 'Holding(c)' in before and 'Clear(a)' in before
+    s = Svg(720, 320, 'Applying the operator unstack(c, a) to the first blocks state: the preconditions On(c, a), Clear(c) and '
+                      'an empty hand hold, so c is lifted off a, leaving a clear and the hand holding c')
+    s.rect(30, 60, 260, 150, BLUE, stroke=INK, width=1.3)
+    s.text(160, 36, 'before', size=14, weight='bold')
+    for j, f in enumerate(sorted(PLAN_INIT)):
+        s.text(160, 92 + j * 20, f, size=12)
+    s.rect(430, 60, 260, 150, GREEN, stroke=INK, width=1.3)
+    s.text(560, 36, 'after unstack(c, a)', size=14, weight='bold')
+    for j, f in enumerate(sorted(before)):
+        s.text(560, 92 + j * 20, f, size=12)
+    s.line(295, 135, 425, 135, color=INK, width=2.2)
+    s.text(360, 122, 'unstack(c, a)', size=13, weight='bold')
+    s.text(360, 262, 'preconditions held before, effects applied after: On(c, a) gone, Holding(c) and Clear(a) added', size=12, color='#374151')
+    s.save('lg-plan-operator.svg', OUT)
+
+    # plan state chain
+    s = Svg(720, 560, 'The six-step plan from the first state to the goal, one operator at a time: unstack c from a, put c down, '
+                      'pick up b and stack it on c, then pick up a and stack it on b, ending with a on b on c')
+    for i, st in enumerate(states):
+        y = 24 + i * 76
+        s.rect(150, y, 420, 56, GREEN if i == len(states) - 1 else BLUE, stroke=INK, width=1.2)
+        s.text(360, y + 20, f'state {i}' + (' (goal)' if i == len(states) - 1 else ''), size=11, weight='bold', color='#374151')
+        s.text(360, y + 40, ', '.join(sorted(st)), size=11)
+        if i < len(plan):
+            s.line(360, y + 56, 360, y + 76, color=INK, width=1.8)
+            s.text(372, y + 70, plan[i], size=12, weight='bold', anchor='start')
+    s.save('lg-plan-states.svg', OUT)
+
+    ok, bad, _ = plan_validate(PLAN_INIT, ['pickup(b)', 'stack(b,a)'])
+    assert not ok and bad == 2
+    s = Svg(720, 300, 'Validating a proposed two-step plan: pickup(b) succeeds from the first state, but stack(b, a) fails at '
+                      'step 2 because a is not clear while c sits on it, so the plan is rejected at that step')
+    s.rect(60, 80, 260, 64, GREEN, stroke=INK, width=1.3)
+    s.text(190, 108, 'step 1: pickup(b) ✓', size=14, weight='bold')
+    s.text(190, 132, 'Clear(b) and empty hand held', size=11, color='#374151')
+    s.line(325, 112, 395, 112, color=INK, width=2)
+    s.rect(400, 80, 280, 64, RED, stroke=INK, width=1.3)
+    s.text(540, 108, 'step 2: stack(b, a) ✗', size=14, weight='bold')
+    s.text(540, 132, 'Clear(a) is false: c is on a', size=11, color='#374151')
+    s.text(360, 196, 'a plan is only as good as its weakest step: one failed precondition rejects the whole plan', size=12, color='#374151')
+    s.save('lg-plan-validate.svg', OUT)
+
+    s = Svg(720, 300, 'States expanded on the blocks problem: breadth-first search expands 51 states and greedy best-first search '
+                      'with the missing-goal-facts heuristic expands 41, both returning the same six-operator plan')
+    for i, (lab, v, fill) in enumerate([('breadth-first search', exp_bfs, BLUE), ('greedy best-first (missing goal facts)', exp_greedy, ORANGE)]):
+        y = 80 + i * 84
+        s.text(300, y + 28, lab, size=13, anchor='end')
+        s.rect(310, y, v * 6, 36, fill, stroke=INK, width=1.2)
+        s.text(310 + v * 6 + 10, y + 24, f'{v} states', size=13, weight='bold', anchor='start')
+    s.text(360, 262, 'same plan, less searching: the heuristic steers the second search towards goal facts', size=12, color='#374151')
+    s.save('lg-plan-search.svg', OUT)
+
+
+def draw_sketch_pictures():
+    """Sketch-answer pictures for the wave-25 quizzes, each on fresh data asserted here."""
+    calls, result = app_trace([1], [2])
+    assert calls == [([1], [2]), ([], [2])] and result == [1, 2]
+    s = Svg(640, 300, 'Answer trace for append([1], [2], R): the recursive clause gives R = [1 | R1] with goal '
+                      'append([], [2], R1), the base clause gives R1 = [2], so R = [1, 2]')
+    steps = ['?- append([1], [2], R)', 'R = [1 | R1], goal append([], [2], R1)', 'base clause: R1 = [2]', 'R = [1, 2]']
+    for i, txt in enumerate(steps):
+        y = 36 + i * 62
+        s.rect(90, y, 460, 40, GREEN if i == len(steps) - 1 else BLUE, stroke=INK, width=1.2)
+        s.text(320, y + 26, txt, size=13, weight='bold')
+        if i < len(steps) - 1:
+            s.line(320, y + 40, 320, y + 62, color=INK, width=1.6)
+    s.save('lg-append-sketch.svg', OUT)
+
+    trees = dcg_parse(['a', 'dog', 'runs'])
+    assert len(trees) == 1
+    s = Svg(640, 380, 'Answer parse tree for the sentence a dog runs: sentence into noun phrase a dog and verb phrase runs, '
+                      'with each word at a leaf')
+    for i, (txt, depth) in enumerate(tree_lines(trees[0])):
+        y = 36 + i * 34
+        x = 100 + depth * 110
+        leaf = depth == 2
+        s.rect(x, y - 14, 130, 28, GREEN if leaf else BLUE, stroke=INK, width=1.1)
+        s.text(x + 65, y + 5, txt.strip(), size=13, weight='bold')
+    s.save('lg-dcg-sketch.svg', OUT)
+
+    assert lisp_run("(cons 'a (cons 'b ()))", {}) == ['a', 'b']
+    s = Svg(640, 260, 'Answer cons cells for (cons a (cons b ())): two cells holding a and b, the second rest pointer '
+                      'pointing at the empty list')
+    for i, (val, lab) in enumerate([('a', 'car = a'), ('b', 'car = b'), ('()', 'empty')]):
+        x = 80 + i * 170
+        s.rect(x, 80, 120, 58, BLUE if i < 2 else '#e5e7eb', stroke=INK, width=1.3)
+        s.line(x + 60, 80, x + 60, 138, color=INK, width=1.2)
+        s.text(x + 30, 116, val, size=17, weight='bold')
+        s.text(x + 60, 166, lab, size=12, color='#374151')
+        if i < 2:
+            s.line(x + 120, 109, x + 170, 109, color=INK, width=2)
+    s.text(320, 48, '(cons (quote a) (cons (quote b) (quote ())))', size=13, weight='bold')
+    s.save('lg-lisp-sketch.svg', OUT)
+
+    _, known, just = expert_run(EXPERT_FACTS)
+    assert just['drainSoil'] == ('R4', ('rootRot',)) and just['rootRot'] == ('R2', ('stemsSoft', 'rootsBrown'))
+    assert 'drainSoil' in known
+    s = Svg(560, 320, 'Answer explanation tree for drain soil: derived by rule R4 from root rot, which rule R2 derived from '
+                      'the observed facts stems soft and roots brown')
+    tree = ('drainSoil ✓', [('rootRot ✓', [('stemsSoft ✓', []), ('rootsBrown ✓', [])])])
+    draw_proof_tree(s, tree, 280, 52)
+    s.text(280, 292, 'why drain the soil? root rot, from soft stems and brown roots', size=12, weight='bold')
+    s.save('lg-expert-sketch.svg', OUT)
+
+    s1 = apply_op(PLAN_INIT, 'unstack(c,a)')
+    s2 = apply_op(s1, 'unstack(c,a)') if s1 else None
+    assert s1 is not None and apply_op(s1, 'putdown(c)') is not None
+    s2 = apply_op(s1, 'putdown(c)')
+    s = Svg(680, 340, 'Answer state chain for unstack(c, a) then putdown(c) from the first blocks state: c leaves a, then c '
+                      'is put on the table, leaving all three blocks clear to move')
+    for i, (lab, st) in enumerate([('start', PLAN_INIT), ('after unstack(c,a)', s1), ('after putdown(c)', s2)]):
+        y = 30 + i * 100
+        s.rect(90, y, 500, 62, GREEN if i == 2 else BLUE, stroke=INK, width=1.2)
+        s.text(340, y + 20, lab, size=12, weight='bold', color='#374151')
+        s.text(340, y + 42, ', '.join(sorted(st)), size=11)
+        if i < 2:
+            s.line(340, y + 62, 340, y + 100, color=INK, width=1.8)
+            s.text(352, y + 86, ['unstack(c,a)', 'putdown(c)'][i], size=12, weight='bold', anchor='start')
+    s.save('lg-plan-sketch.svg', OUT)
+
+
+def draw_dcg_second_parse():
+    """Lesson 06 worked example 2: the parse tree for ana loves ben."""
+    trees = dcg_parse(['ana', 'loves', 'ben'])
+    assert len(trees) == 1 and [t.strip() for t, _ in tree_lines(trees[0])] == \
+        ['s', 'np', 'name', 'ana', 'vp', 'v', 'loves', 'np', 'name', 'ben']
+    s = Svg(720, 420, 'The parse tree for ana loves ben: the sentence splits into the name ana as noun phrase and the verb '
+                      'phrase loves ben, where the object is again a name noun phrase')
+    for i, (txt, depth) in enumerate(tree_lines(trees[0])):
+        y = 36 + i * 36
+        x = 110 + depth * 105
+        leaf = '/' not in txt and txt.strip() in ('ana', 'ben', 'loves')
+        s.rect(x, y - 14, 140, 28, GREEN if leaf else BLUE, stroke=INK, width=1.1)
+        s.text(x + 70, y + 5, txt.strip(), size=13, weight='bold')
+    s.text(360, 398, 'ana loves ben: one parse; the ana sleeps has none, since ana is no determiner-noun phrase', size=12, weight='bold')
+    s.save('lg-dcg-parse2.svg', OUT)
+
+
 if __name__ == '__main__':
     check_prop()
     check_model()
@@ -1365,3 +1515,10 @@ if __name__ == '__main__':
     draw_prolog_pictures()
     check_applications()
     draw_application_pictures()
+    check_lisp()
+    draw_lisp_pictures()
+    check_expert()
+    draw_expert_pictures()
+    draw_planning_pictures()
+    draw_sketch_pictures()
+    draw_dcg_second_parse()
