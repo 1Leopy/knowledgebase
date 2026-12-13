@@ -40,6 +40,7 @@ If you're revising for the GEG 501 exam, the [[engineering-economics/geg-501-que
 8. [[engineering-economics/08-nominal-and-effective-interest|08 — Nominal and Effective Interest]]: interest added more than once a year, and projects that last forever.
 9. [[engineering-economics/09-inflation-1|09 — Inflation 1: Inflation, Real Values and the Fisher Equation]]: rising prices, and separating real growth from price growth.
 10. [[engineering-economics/10-inflation-2|10 — Inflation 2: Inflation and Tax]]: how rising prices quietly raise the tax people and firms pay.
+- [[engineering-economics/checkpoint-1|Checkpoint 1: The Basics and the Time Value of Money]]: a 1-hour test on lessons 01–10.
 
 ### Part 3: Comparing alternatives
 
@@ -58,6 +59,7 @@ If you're revising for the GEG 501 exam, the [[engineering-economics/geg-501-que
 ### Part 5: Cost estimation
 
 19. [[engineering-economics/19-cost-estimation-1|19 — Cost Estimation 1: Why Estimate, and Judgement-Based Methods]]: what cost estimation is for, and estimating from experience.
+- [[engineering-economics/checkpoint-2|Checkpoint 2: Comparing Alternatives, Depreciation and Estimation]]: a 1-hour test on lessons 01–19.
 20. [[engineering-economics/20-cost-estimation-2|20 — Cost Estimation 2: Parametric, Capacity and Detailed Estimates]]: estimating from formulas, from plant size, and part by part.
 21. [[engineering-economics/21-cost-estimation-3|21 — Cost Estimation 3: The Learning Curve, Errors and Best Practices]]: why costs fall with practice, and why estimates go wrong.
 
@@ -77,6 +79,7 @@ If you're revising for the GEG 501 exam, the [[engineering-economics/geg-501-que
 ### Part 8: Demand, production and markets
 
 29. [[engineering-economics/29-demand-1|29 — Demand 1: Demand and the Law of Demand]]: what demand means, and why people buy more when prices fall.
+- [[engineering-economics/checkpoint-3|Checkpoint 3: Risk, Sensitivity, Break-Even and Demand]]: a 1-hour test on lessons 01–29.
 30. [[engineering-economics/30-demand-2|30 — Demand 2: Elasticity of Demand]]: how strongly buyers react to a change in price or income.
 31. [[engineering-economics/31-production-1|31 — Production 1: The Production Function and Isoquants]]: turning inputs into output, and swapping one input for another.
 32. [[engineering-economics/32-production-2|32 — Production 2: Diminishing Returns and Returns to Scale]]: why adding more workers eventually adds less, and what happens when everything grows.
@@ -90,9 +93,13 @@ If you're revising for the GEG 501 exam, the [[engineering-economics/geg-501-que
 37. [[engineering-economics/37-projects-1|37 — Projects 1: Projects, the Project Cycle and Planning]]: what a project is, its life from idea to review, and planning it.
 38. [[engineering-economics/38-projects-2|38 — Projects 2: Tools, Roles, Charters and Contracts]]: the charts, people and documents that keep a project on track.
 
-### Exam support (GEG 501)
+## Test yourself
 
-- [[engineering-economics/geg-501-question-bank|GEG 501 question bank]]: the 2025/2026 and 2017/2018 papers and the practice booklet's questions, unsolved, each pointing to the lesson that teaches it.
+- [[engineering-economics/geg-501-question-bank|GEG 501 question bank]]: the 2025/2026 and 2017/2018 papers and the practice booklet's questions, unsolved, each pointing to the lesson that teaches it — plus solved practice questions by part.
+- [[engineering-economics/mock-exam-1|Mock Exam 1: The 2025/2026 Paper]]: the most recent real GEG 501 paper as a timed 2-hour mock, with a worked marking scheme.
+- [[engineering-economics/mock-exam-2|Mock Exam 2]]: a full 2-hour paper in the same format, with fresh numbers.
+- [[engineering-economics/mock-exam-3|Mock Exam 3]]: a full 2-hour paper in the same format, ranging wider across the subject.
+- Checkpoints 1–3 sit after lessons 10, 19 and 29 in the lists above: 1-hour tests covering everything so far.
 
 ## Key ideas to remember
 

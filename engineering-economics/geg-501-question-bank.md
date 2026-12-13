@@ -148,7 +148,224 @@ Your own lecture practice questions (the machine in lecture 6, the dump truck, t
 
 ---
 
+## Part 1: The basics — practice questions
+
+One sentence on what the section covers: cost types, average and marginal cost, and the cost sheet (lessons 02–03).
+
+### Cost sheet with a smaller profit
+
+→ [[engineering-economics/03-cost-concepts-2|03 — Cost Concepts 2]]
+
+**A firm has direct material ₦15,000, direct labour ₦6,000, factory overhead ₦4,500, administrative overhead ₦2,800, selling overhead ₦2,200 and sales ₦38,000. Build the cost sheet and the profit.**
+
+<details><summary>Solution</summary>
+
+Prime cost $= 15{,}000 + 6{,}000 = 21{,}000$; works cost $= 21{,}000 + 4{,}500 = 25{,}500$; cost of production $= 25{,}500 + 2{,}800 = 28{,}300$; total cost $= 28{,}300 + 2{,}200 = 30{,}500$; profit $= 38{,}000 - 30{,}500 = \mathbf{₦7{,}500}$.
+
+**Revise:** [[engineering-economics/03-cost-concepts-2|03 — Cost Concepts 2]].
+
+</details>
+
+### Average cost falls, marginal cost stays
+
+→ [[engineering-economics/03-cost-concepts-2|03 — Cost Concepts 2]]
+
+**A workshop has fixed cost ₦18,000 and variable cost ₦42 per unit. Find total cost, average cost and marginal cost at 300 units.**
+
+<details><summary>Solution</summary>
+
+Total cost $= 18{,}000 + 42 \times 300 = ₦30{,}600$. Average cost $= 30{,}600 \div 300 = \mathbf{₦102}$ a unit. Marginal cost $=$ variable cost $= \mathbf{₦42}$ — the extra unit adds no fixed cost, so MC is the variable figure while AC is still falling as output grows.
+
+**Revise:** [[engineering-economics/03-cost-concepts-2|03 — Cost Concepts 2]].
+
+</details>
+
+## Part 2: The time value of money — practice questions
+
+One sentence on what the section covers: moving money through time, gradient series, nominal/effective rates, inflation and tax (lessons 04–10).
+
+### Present worth of a gradient series
+
+→ [[engineering-economics/07-interest-factors-2|07 — Interest Factors 2]]
+
+**A maintenance cost is ₦40,000 in year 1 and rises by ₦8,000 every year for 6 years. At 12%, find its present worth.**
+
+<details><summary>Solution</summary>
+
+Split into base ₦40,000 plus gradient $G = ₦8{,}000$. $(P/A,12\%,6) = 4.111407$ and $(P/G,12\%,6) = 8.930774$, so $PW = 40{,}000(4.111407) + 8{,}000(8.930774) = 164{,}456 + 71{,}446 = \mathbf{₦235{,}898}$ (235,897.67 before rounding).
+
+**Revise:** [[engineering-economics/07-interest-factors-2|07 — Interest Factors 2]].
+
+</details>
+
+### Effective rate, then a perpetual fund
+
+→ [[engineering-economics/08-nominal-and-effective-interest|08 — Nominal and Effective Interest]]
+
+**(a) A nominal rate of 15% a year is compounded quarterly. Find the effective annual rate. (b) A fund must pay ₦120,000 a year forever at 8%. How much must be set aside?**
+
+<details><summary>Solution</summary>
+
+(a) $i_{\text{eff}} = (1 + 0.15/4)^4 - 1 = 1.0375^4 - 1 = \mathbf{15.87\%}$ (0.1587). (b) Capitalized cost $P = A/i = 120{,}000/0.08 = \mathbf{₦1{,}500{,}000}$ — the fund's yearly interest exactly pays the bill.
+
+**Revise:** [[engineering-economics/08-nominal-and-effective-interest|08 — Nominal and Effective Interest]].
+
+</details>
+
+## Part 3: Comparing alternatives — practice questions
+
+One sentence on what the section covers: present worth, annual worth, rate of return, benefit-cost ratio and payback (lessons 11–14).
+
+### Present worth with salvage
+
+→ [[engineering-economics/11-comparing-alternatives-1|11 — Comparing Alternatives 1]]
+
+**A machine costs ₦2,200,000, gives ₦650,000 a year for 5 years and has salvage ₦250,000. At a 12% MARR, find its present worth and say accept or reject.**
+
+<details><summary>Solution</summary>
+
+$PW = -2{,}200{,}000 + 650{,}000 \times 3.604776 + 250{,}000 \times 0.567427 = -2{,}200{,}000 + 2{,}343{,}104 + 141{,}857 = \mathbf{₦284{,}961}$. Positive, so accept — note salvage enters as $S(P/F)$, never $S(F/P)$.
+
+**Revise:** [[engineering-economics/11-comparing-alternatives-1|11 — Comparing Alternatives 1]].
+
+</details>
+
+### Incremental IRR settles a ranking dispute
+
+→ [[engineering-economics/13-comparing-alternatives-3|13 — Comparing Alternatives 3]]
+
+**MARR is 10%. Project A costs ₦1,000 and returns ₦1,250 in one year. Project B costs ₦1,800 and returns ₦2,100 in one year. They are mutually exclusive. Which should be chosen?**
+
+<details><summary>Solution</summary>
+
+IRR(A) $= 25\%$, IRR(B) $= 2100/1800 - 1 = 16.7\%$ — A wins on IRR alone. PW at 10%: A $= 1250/1.1 - 1000 = ₦136.36$; B $= 2100/1.1 - 1800 = ₦109.09$ — A wins on PW too here. Incremental (B−A): extra ₦800 returns extra ₦850, incremental IRR $= 850/800 - 1 = \mathbf{6.25\%} < 10\%$ MARR, so the extra investment is not justified: **choose A**, and note all three tests agree once the increment is checked.
+
+**Revise:** [[engineering-economics/13-comparing-alternatives-3|13 — Comparing Alternatives 3]].
+
+</details>
+
+## Part 4: Depreciation — practice questions
+
+One sentence on what the section covers: spreading cost over life by four methods, and the tax timing they cause (lessons 15–18).
+
+### Double declining balance with the floor
+→ [[engineering-economics/16-depreciation-2|16 — Depreciation 2]]
+**An asset costs ₦7,200,000 with salvage ₦800,000 and a 4-year life. Depreciate by double declining balance and give each year's charge.**
+<details><summary>Solution</summary>
+$k = 2/4 = 0.5$. Year 1: $0.5 \times 7{,}200{,}000 = 3{,}600{,}000$ (BV 3,600,000). Year 2: $1{,}800{,}000$ (BV 1,800,000). Year 3: $900{,}000$ (BV 900,000). Year 4 formula $450{,}000$ would leave 450,000, below salvage — so charge only $900{,}000 - 800{,}000 = \mathbf{₦100{,}000}$, BV stops at ₦800,000. Total ₦6,400,000 $= FC - SV$ ✓.
+**Revise:** [[engineering-economics/16-depreciation-2|16 — Depreciation 2]].
+</details>
+
+### After-tax cash flow in one year
+→ [[engineering-economics/18-depreciation-4|18 — Depreciation 4]]
+**A project has sales ₦1,200, expenses ₦700 and depreciation ₦200 in a year. Tax rate 25%. Find net profit and after-tax cash flow (example units).**
+<details><summary>Solution</summary>
+$GP = 1{,}200 - 700 = 500$. Taxable $= 500 - 200 = 300$, tax $= 75$. $NP = 300 \times 0.75 = \mathbf{225}$. $CF = NP + D = 225 + 200 = \mathbf{425}$ (check: $500 \times 0.75 + 200 \times 0.25 = 375 + 50 = 425$ ✓).
+**Revise:** [[engineering-economics/18-depreciation-4|18 — Depreciation 4]].
+</details>
+
+## Part 5: Cost estimation — practice questions
+
+One sentence on what the section covers: judgement, parametric, capacity and detailed estimates, learning curves and estimation error (lessons 19–21).
+
+### Scaling a plant down
+→ [[engineering-economics/20-cost-estimation-2|20 — Cost Estimation 2]]
+**A 500 MW plant cost ₦600 billion. Using capacity factoring with n = 0.7, estimate a 200 MW plant.**
+<details><summary>Solution</summary>
+$C_2 = 600 \times (200/500)^{0.7} = 600 \times 0.4^{0.7} = \mathbf{₦315.93}$ billion (315.9317 before rounding). Scaling down uses the same formula — the ratio below 1 raised to n.
+**Revise:** [[engineering-economics/20-cost-estimation-2|20 — Cost Estimation 2]].
+</details>
+
+### The tenth unit on an 85% curve
+→ [[engineering-economics/21-cost-estimation-3|21 — Cost Estimation 3]]
+**The first unit takes 300 labour hours on an 85% learning curve. How long does the 10th unit take?**
+<details><summary>Solution</summary>
+$b = \log(0.85)/\log(2) = -0.2345$, so $Y_{10} = 300 \times 10^{-0.2345} = \mathbf{174.85}$ hours (174.846 before rounding).
+**Revise:** [[engineering-economics/21-cost-estimation-3|21 — Cost Estimation 3]].
+</details>
+
+## Part 6: Risk and uncertainty — practice questions
+
+One sentence on what the section covers: measuring risk, deciding under risk and ignorance, and sensitivity analysis (lessons 22–25).
+
+### Expected value and spread of a three-outcome bet
+→ [[engineering-economics/23-risk-and-uncertainty-2|23 — Risk and Uncertainty 2]]
+**A bet pays −₦100k with probability 0.25, ₦200k with 0.50 and ₦500k with 0.25. Find its expected value and standard deviation.**
+<details><summary>Solution</summary>
+$\mu = 0.25(-100) + 0.5(200) + 0.25(500) = -25 + 100 + 125 = \mathbf{₦200k}$. $\sigma^2 = 0.25(300^2) + 0.5(0) + 0.25(300^2) = 45{,}000$, so $\sigma = \sqrt{45{,}000} = \mathbf{₦212.13k}$.
+**Revise:** [[engineering-economics/23-risk-and-uncertainty-2|23 — Risk and Uncertainty 2]].
+</details>
+
+### Switching value of a project
+→ [[engineering-economics/25-sensitivity-analysis|25 — Sensitivity Analysis]]
+**A project costs ₦70 million and returns ₦20 million a year for 5 years at 10% MARR, (P/A,10%,5) = 3.790787. Find its base PW, the break-even annual benefit, and how far benefit can fall (%).**
+<details><summary>Solution</summary>
+Base $PW = -70 + 20 \times 3.790787 = \mathbf{₦5.82}$m. Switching benefit $= 70/3.790787 = \mathbf{₦18.47}$m. Tolerated fall $= (20-18.47)/20 \times 100 = \mathbf{7.67\%}$ — a thin cushion: estimate the benefit carefully.
+**Revise:** [[engineering-economics/25-sensitivity-analysis|25 — Sensitivity Analysis]].
+</details>
+
+## Part 7: Break-even analysis — practice questions
+
+One sentence on what the section covers: contribution, break-even, target profit, margin of safety, operating leverage and product mixes (lessons 26–28).
+
+### Where two processes cost the same
+→ [[engineering-economics/27-break-even-analysis-2|27 — Break-Even Analysis 2]]
+**Process A costs ₦12,000 to set up plus ₦3 per unit. Process B costs ₦30,000 plus ₦1.20 per unit. At what quantity are they equal, and which is cheaper above it?**
+<details><summary>Solution</summary>
+$12{,}000 + 3x = 30{,}000 + 1.2x \Rightarrow 1.8x = 18{,}000 \Rightarrow x = \mathbf{10{,}000}$ units. Above 10,000 units B (high fixed, low variable) is cheaper; below it A wins.
+**Revise:** [[engineering-economics/27-break-even-analysis-2|27 — Break-Even Analysis 2]].
+</details>
+
+### A two-product mix and its margin of safety
+→ [[engineering-economics/28-break-even-analysis-3|28 — Break-Even Analysis 3]]
+**Products P (price ₦15, variable ₦9) and Q (price ₦26, variable ₦17) sell in ratio 2P:1Q. Fixed cost is ₦27,000 and budgeted revenue is ₦200,000. Find contribution per mix, break-even mixes, break-even revenue and the margin of safety.**
+<details><summary>Solution</summary>
+Contributions: P $=6$, Q $=9$. Per mix $= 2(6) + 9 = \mathbf{₦21}$. Mixes $= 27{,}000/21 = 1{,}285.7 \to \mathbf{1{,}286}$ mixes. Revenue per mix $= 2(15)+26 = 56$, break-even revenue $= 1{,}286 \times 56 \approx$ ₦72,016 (exact-factor 1285.71 mixes give ₦72,000). MOS $= 200{,}000 - 72{,}000 = \mathbf{₦128{,}000}$ (64%). (With unrounded mixes: ₦128,000 exactly, since 27,000/21 × 56 = 72,000.)
+**Revise:** [[engineering-economics/28-break-even-analysis-3|28 — Break-Even Analysis 3]].
+</details>
+
+## Part 8: Demand, production and markets — practice questions
+
+One sentence on what the section covers: elasticity, production functions, supply and equilibrium, and banking (lessons 29–34).
+
+### Revenue under an elastic price rise
+→ [[engineering-economics/30-demand-2|30 — Demand 2]]
+**A good's price rises from ₦100 to ₦112 and quantity falls from 1,000 to 700. Find the price elasticity of demand and what happens to total revenue.**
+<details><summary>Solution</summary>
+$\%\Delta p = +12\%$, $\%\Delta q = -30\%$, so $e_p = 30/12 = \mathbf{2.5}$ — elastic. Revenue: before $100 \times 1{,}000 = ₦100{,}000$; after $112 \times 700 = ₦78{,}400$ — revenue **falls**, as elastic demand predicts.
+**Revise:** [[engineering-economics/30-demand-2|30 — Demand 2]].
+</details>
+
+### Equilibrium from two equations
+→ [[engineering-economics/33-supply-and-market-equilibrium|33 — Supply and Market Equilibrium]]
+**Demand is Qd = 110 − 2P and supply is Qs = 20 + 3P. Find the equilibrium price and quantity.**
+<details><summary>Solution</summary>
+$110 - 2P = 20 + 3P \Rightarrow 90 = 5P \Rightarrow P = \mathbf{18}$; $Q = 110 - 36 = \mathbf{74}$ (check supply: $20 + 54 = 74$ ✓).
+**Revise:** [[engineering-economics/33-supply-and-market-equilibrium|33 — Supply and Market Equilibrium]].
+</details>
+
+## Part 9: Capital budgeting and projects — practice questions
+
+One sentence on what the section covers: why capital decisions matter, the six phases, five facets, project analysis objective, and project tools, charters and contracts (lessons 35–38).
+
+### Shadow-priced labour
+→ [[engineering-economics/36-capital-budgeting-2|36 — Capital Budgeting 2]]
+**A dam project hires 120 workers for 180 days in a high-unemployment area. Market wage ₦1,600/day, shadow wage ₦1,100/day. Find both labour costs.**
+<details><summary>Solution</summary>
+Market cost $= 120 \times 180 \times 1{,}600 = \mathbf{₦34{,}560{,}000}$. Shadow cost $= 120 \times 180 \times 1{,}100 = \mathbf{₦23{,}760{,}000}$. The economic analysis credits the project with ₦10.8M less labour cost — those workers' alternative was idleness.
+**Revise:** [[engineering-economics/36-capital-budgeting-2|36 — Capital Budgeting 2]].
+</details>
+
+### Who carries the overrun
+→ [[engineering-economics/38-projects-2|38 — Projects 2]]
+**A job is contracted at a fixed price of ₦80 million but actually costs ₦74 million to complete. What is the seller's profit or loss? Under cost-plus with a 12% fee on the same actual cost, what does the buyer pay in total?**
+<details><summary>Solution</summary>
+Fixed price: seller keeps $80{,}000{,}000 - 74{,}000{,}000 = \mathbf{₦6{,}000{,}000}$ profit — and would have carried any overrun itself. Cost-plus: buyer pays $74{,}000{,}000 \times 1.12 = \mathbf{₦82{,}880{,}000}$ (actual cost plus 12% fee ₦8,880,000), carrying the cost risk instead.
+**Revise:** [[engineering-economics/38-projects-2|38 — Projects 2]].
+</details>
+
 ## About this question bank
 
 - **Source:** section 16 of the author's GEG 501 full note, which lists every past paper he collected.
 - **Not covered:** linear programming came up in one source file, but none of these questions uses it.
+- **Practice questions by part (added in wave 6):** the "Part 1–9" sections above hold new solved questions written from the lessons (fresh numbers, asserted in `scripts/diagrams/engineering_economics_sweep.py`), each ending with a **Revise:** link. The past-paper questions above remain unsolved by design, exactly as collected.

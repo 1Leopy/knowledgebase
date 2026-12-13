@@ -50,6 +50,13 @@ $$SYD = \frac{n(n+1)}{2} \qquad D_t = \frac{RF}{SYD}\,(FC - SV)$$
 
 RF is the remaining life at the start of the year (n for year 1, n−1 for year 2, and so on).
 
+## Seeing the sum-of-the-years digits formula
+<!-- bite: ab2796e1-938a-413e-a10f-19afcb0da12f -->
+
+![Sum-of-the-years digits charges on a fresh 3,600,000 naira asset with salvage 600,000 naira over 6 years: digits sum to 21, so charges are fractions 6/21 down to 1/21 of 3,000,000 naira, from 857,143 naira down to 142,857 naira](images/ee-lonely17-syd.svg)
+
+The SYD formula above with its shrinking fractions made visible: $6/21, 5/21, \dots, 1/21$ of the depreciable amount, largest first.
+
 ## Worked example 1: the generator by SYD
 <!-- bite: cbc0c85f-e94b-48b2-9324-293fcd6c4f97 -->
 

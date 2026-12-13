@@ -72,6 +72,13 @@ S is sales, E expenses, D depreciation, t the tax rate, NP net profit and CF the
 
 The last form says it neatly: the cash flow is the after-tax gross profit plus the tax saving from depreciation, D × t.
 
+## Seeing the annual cash flow formula
+<!-- bite: f948b840-7064-48e6-9e8e-75befbc60873 -->
+
+![Annual cash flow formula on fresh figures in example units: sales 800 less expenses 500 give gross profit 300, depreciation 100 at a 30 percent tax rate gives net profit 140, and cash flow is 240 after adding depreciation back, matching 300 times 0.7 plus 100 times 0.3](images/ee-lonely18-cf.svg)
+
+The formula above in bars: gross profit 300 becomes cash flow 240 — tax takes its cut of the taxable part, and depreciation comes straight back as non-cash.
+
 ## Worked example 2: the annual cash flow, step by step
 <!-- bite: c09641c3-d2f9-4bee-88ca-f7425184af17 -->
 

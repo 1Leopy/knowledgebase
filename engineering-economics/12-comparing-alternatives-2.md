@@ -52,6 +52,13 @@ The first cost is spread back over the life with A/P, the yearly amount stays as
 
 AW > 0 means a yearly profit over the life of the machine.
 
+## Seeing the annual worth formula
+<!-- bite: 91899b5c-1895-4610-b319-9ed4065f159c -->
+
+![Annual worth formula on a fresh project: first cost 3,000,000 naira spread with A/P, yearly benefit 800,000 naira kept, salvage 250,000 naira turned into a yearly saving with A/F, giving an annual worth of 49,557 naira a year at 10 percent over 5 years](images/ee-lonely12-aw.svg)
+
+The AW formula above, term by term on one time line: A/P spreads the cost, A/F saves the salvage yearly, and the benefit passes through untouched.
+
 ## Worked example 1: Machine A or Machine B again, by annual worth
 <!-- bite: 274aa9ca-e25b-4651-8022-3a74603b3b0d -->
 

@@ -89,6 +89,13 @@ $$IRR \approx i_1 + (i_2 - i_1)\frac{PW_1}{PW_1 - PW_2}$$
 
 Keep the two trial rates close (1 or 2 points apart), because the real curve bends and the straight line is only an estimate. This interpolation example was added for this lesson; the 2025/2026 exam asks for exactly this.
 
+## Seeing the interpolation line
+<!-- bite: 89950720-0d1c-4e52-93df-f67668ca150b -->
+
+![Interpolation on a fresh project investing 3,000 naira for three yearly returns of 1,200 naira: present worth is plus 37.55 naira at 9 percent and minus 67.54 naira at 11 percent, so the straight line between the trials crosses zero at about 9.71 percent](images/ee-lonely13-interp.svg)
+
+The interpolation formula above is this straight line between two trial present worths, read where it crosses zero — the orange segment, not the blue curve.
+
 ## Worked example 3: interpolation on a fresh project
 <!-- bite: 2d629b56-7a8d-46df-b359-6e428fc2fd89 -->
 

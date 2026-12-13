@@ -2522,3 +2522,412 @@ if __name__ == '__main__':
     ee38_wbs()
     ee38_gantt()
     ee38_contract()
+
+
+# ---------- wave 6 (testing papers + lonely-equation sweep), appended ----------
+
+def check_sweep_numbers_30_38():
+    from engineering_economics import mean_sd, straight_line, double_declining, syd, npv, irr
+    # lonely-equation pictures (lessons 01-29)
+    assert close(8000 + 55 * 150, 16250, 1e-9)  # 02 cost line point
+    assert close(28 + 9000 / 300, 58, 1e-9) and close(28 + 9000 / 600, 43, 1e-9)  # 03 AC points
+    assert 100000 + 5 * 10000 == 150000  # 05 simple stack
+    assert close(200000 * fp(.09, 3), 259005.80, 0.01)  # 05 compound timeline
+    assert [round((1 + .18 / m) ** m - 1, 4) for m in (1, 4, 12, 365)] == [0.18, 0.1925, 0.1956, 0.1972]
+    assert round(math.exp(.18) - 1, 4) == 0.1972
+    assert close((207 - 180) / 180, 0.15, 1e-9)  # 09 pi bars
+    assert close(800000 / 1.188 ** 2, 566836, 1)  # 09 combined timeline (d=18.8%)
+    assert close(-1800000 + 520000 * pa(.1, 4) + 150000 * pf(.1, 4), -49218, 1)  # 11 PW timeline
+    assert close(-3000000 * ap(.1, 5) + 800000 + 250000 * af(.1, 5), 49557, 1)  # 12 AW timeline
+    f13 = [-3000, 1200, 1200, 1200]
+    assert close(npv(.09, f13), 37.55, 0.01) and close(npv(.11, f13), -67.54, 0.01)
+    assert close(9 + 2 * npv(.09, f13) / (npv(.09, f13) - npv(.11, f13)), 9.71, 0.01)
+    assert close(27 / 15, 1.8, 1e-9)  # 14 BCR bars
+    assert straight_line(9000000, 1000000, 8) == [1000000] * 8  # 16 SL line
+    assert [round(d, 2) for d in syd(3600000, 600000, 6)] == [857142.86, 714285.71, 571428.57, 428571.43, 285714.29, 142857.14]
+    assert (800 - 500, (300 - 100) * .7, (300 - 100) * .7 + 100) == (300, 140.0, 240.0)  # 18 CF bars
+    b90 = math.log(.9) / math.log(2)
+    assert close(250 * 16 ** b90, 164.03, 0.01)  # 21 curve endpoint-ish (unit 16)
+    # sketch answer pictures
+    assert (3000 + 420, 3000 + 210) == (3420, 3210)  # CP1 cash-flow sketch loan
+    assert [round(v, 2) for v in book_values_check(10000000, straight_line(10000000, 2000000, 5))] == [10000000, 8400000, 6800000, 5200000, 3600000, 2000000]
+    assert double_declining(10000000, 2000000, 5) == [4000000, 2400000, 1440000, 160000, 0]
+    assert 70000 / 35 == 2000 and 110000 / 55 == 2000  # CP3 / Mock2 BE sketches
+    assert close((120 - 30) / 5, 18, 1e-9) and 120 - 3 * 18 == 66  # Mock3 equilibrium sketch
+    # question bank new questions
+    assert (15000 + 6000, 21000 + 4500, 25500 + 2800, 28300 + 2200, 38000 - 30500) == (21000, 25500, 28300, 30500, 7500)
+    assert (18000 + 42 * 300, (18000 + 42 * 300) / 300) == (30600, 102.0)
+    assert close(40000 * pa(.12, 6) + 8000 * pg(.12, 6), 235897.67, 0.01)
+    assert close((1.0375) ** 4 - 1, 0.1587, 5e-5) and 120000 / .08 == 1500000
+    assert close(-2200000 + 650000 * pa(.12, 5) + 250000 * pf(.12, 5), 284961.25, 0.01)
+    assert close(1250 / 1000 - 1, 0.25, 1e-9) and close(850 / 800 - 1, 0.0625, 1e-9)
+    assert close(1300 / 1.1 - 1000, 181.82, 0.01) and close(2100 / 1.1 - 1800, 109.09, 0.01)
+    assert double_declining(7200000, 800000, 4) == [3600000, 1800000, 900000, 100000]
+    assert (1200 - 700, (500 - 200) * .75, (500 - 200) * .75 + 200) == (500, 225.0, 425.0)
+    assert close(600 * (200 / 500) ** 0.7, 315.93, 0.01)
+    assert close(300 * 10 ** (math.log(.85) / math.log(2)), 174.85, 0.01)
+    assert mean_sd([-100, 200, 500], [.25, .5, .25])[0] == 200 and close(mean_sd([-100, 200, 500], [.25, .5, .25])[1], 212.13, 0.01)
+    assert close(-70 + 20 * pa(.1, 5), 5.82, 0.01) and close(70 / pa(.1, 5), 18.47, 0.005)
+    assert close((30000 - 12000) / (3 - 1.2), 10000, 1e-6)
+    assert (2 * 6 + 1 * 9, 27000 / 21, 2 * 15 + 26) == (21, 1285.7142857142857, 56)
+    assert (100 * 1000, 112 * 700) == (100000, 78400)
+    assert close((110 - 20) / 5, 18, 1e-9) and 110 - 2 * 18 == 74
+    assert (120 * 180 * 1600, 120 * 180 * 1100) == (34560000, 23760000)
+    assert (80000000 - 74000000) == 6000000 and close(74000000 * 1.12, 82880000, 1e-6)
+    # checkpoint 1 numbers
+    assert 25000 + 85 * 0 == 25000 and 48000 / 600 == 80
+    assert close(180000 * fp(.09, 3), 233105.22, 0.01)
+    assert close(90000 * pa(.08, 6), 416059.17, 0.01) and close(1200000 * ap(.11, 5), 324684.37, 0.01)
+    assert close(25000 + 6000 * ag(.1, 5), 35860.76, 0.01)
+    assert close((1 + .15 / 4) ** 4 - 1, 0.1587, 5e-5) and close(500000 * pf(.1, 4), 341506.73, 0.01)
+    assert 90000 / .06 == 1500000 and close(1.18 / 1.11 - 1, 0.0631, 5e-5)
+    assert (200 * 30 + 100 * 45, 27000 - 10500, 27000 - 300 * 45) == (10500, 16500, 13500)
+    assert 3003 - 2960 == 43 and close(600000 * pf(.12, 3), 427068.15, 0.01)
+    assert close(7000 * pg(.1, 5), 48032.61, 0.01) and 90000 / .06 == 1500000 and close(88000 / 1.1, 80000, 1e-6)
+    # checkpoint 2 numbers
+    assert close(14 + 2 * 45 / (45 + 15), 15.5, 1e-9)
+    assert close(-2600000 + 750000 * pa(.1, 4), -222601, 1) and close(54000 * ap(.1, 5), 14245, 1)
+    assert 27 / 18 == 1.5 and close(2 + 150000 / 300000, 2.5, 1e-9) and 11500000 - 1500000 == 10000000
+    assert (9600000 - 1200000) / 7 == 1200000 and double_declining(6000000, 0, 5)[1] == 1440000
+    assert close(syd(4200000, 600000, 6)[2], 685714.29, 0.01) and (12000000 - 2000000) / 250000 == 40
+    assert 2400000 * .25 == 600000 and close(600 * .8 + 250 * .2, 530, 1e-9)
+    assert close(22000000 * 13 / 5, 57200000, 1e-6) and close(260 * 12 ** 0.8, 1898.1, 0.05)
+    assert close(300 * (400 / 250) ** 0.65, 407.19, 0.01)
+    assert close(150000 * fp(.11, 3), 205144.65, 0.01) and close((1.0075) ** 12 - 1, 0.0938, 5e-5)
+    assert close(250 * .85 ** 3, 153.53, 0.01)
+    # checkpoint 3 numbers
+    assert close(.3 * -40 + .45 * 80 + .25 * 200, 74, 1e-9)
+    assert 50000 / 200000 == 0.25 and max(30 - 30, 20 - 8) == 12 and max(30 - 16, 20 - 20) == 14
+    assert .5 * 40 + .5 * -10 == 15 and close(48 / pa(.1, 5), 12.66, 0.01)
+    assert (95 - 58, 74000 / 37) == (37, 2000) and close(95000 / 285000 * 100, 33.33, 0.01)
+    assert 480000 / 120000 == 4 and (4 * 6 + 11, 70000 / 35) == (35, 2000)
+    assert 6 + 11 + 4 == 21 and close(-3400000 + 950000 * pa(.12, 5), 24538, 1)
+    assert 6 * 7 / 2 == 21 and 3200000 * .25 == 800000
+    assert close(10000 / (21000 / 58000), 27619.05, 0.01)
+    # mock 1 (2025/2026 real paper numbers, re-asserted)
+    assert close(-85 + 18 * pa(.14, 8) + 10 * pf(.14, 8), 2.01, 0.01)
+    assert close((-85 + 18 * pa(.14, 8) + 10 * pf(.14, 8)) * ap(.14, 8), 0.43, 0.01)
+    m1 = [-85] + [18] * 7 + [28]
+    assert close(npv(.14, m1), 2.01, 0.01) and close(npv(.20, m1), -13.61, 0.01) and close(irr(m1), 0.1467, 5e-5)
+    assert (120 / 6, 120 * 2 / 6) == (20.0, 40.0)
+    assert close(1.10 * 1.09 - 1, 0.199, 1e-9)
+    assert close(43000 / 79.8, 538.85, 0.01) and math.ceil(43000 / 79.8) == 539 and 539 * 124 == 66836
+    # mock 2 fresh numbers (same format)
+    assert close(-45 + 12 * pa(.12, 6) + 5 * pf(.12, 6), 6.87, 0.01)
+    assert close((-45 + 12 * pa(.12, 6) + 5 * pf(.12, 6)) * ap(.12, 6), 1.67, 0.01)
+    m2 = [-45] + [12] * 5 + [17]
+    assert close(npv(.18, m2), -1.18, 0.01) and close(irr(m2), 0.1702, 5e-5)
+    assert close(84 / 6, 14, 1e-9) and close(84 * 6 / 21, 24, 1e-9) and close(14 * .3, 4.2, 1e-9) and close(24 * .3, 7.2, 1e-9)
+    assert close(1.09 * 1.07 - 1, 0.1663, 1e-9)
+    assert (40 + 35 + 25 + 5, 150 - 105, 900000 + (500000 - 50000) + 250000) == (105, 45, 1600000)
+    assert close(1600000 / 45, 35555.56, 0.01) and math.ceil(1600000 / 45) == 35556 and 1800000 / 45 == 40000
+    assert close(1765 * 112, 197680, 1e-9) and close((260000 - 197680) / 260000 * 100, 23.97, 0.01)
+    # mock 3 fresh numbers (same format)
+    assert close(-60 + 15 * pa(.1, 5) + 8 * pf(.1, 5), 1.83, 0.005)
+    assert close((-60 + 15 * pa(.1, 5) + 8 * pf(.1, 5)) * ap(.1, 5), 0.48, 0.005)
+    m3 = [-60] + [15] * 4 + [23]
+    assert close(npv(.12, m3), -1.39, 0.01) and close(irr(m3), 0.1112, 5e-5)
+    assert close(-3000000 + 900000 * pa(.12, 5) + 200000 * pf(.12, 5), 357783.95, 0.01)
+    assert close((-3000000 + 900000 * pa(.12, 5) + 200000 * pf(.12, 5)) * ap(.12, 5), 99252.75, 0.01)
+    assert close(600000 / 1.1448 ** 3, 399910.11, 0.01)
+    assert close(.25 * 45 + .5 * 10 + .25 * -25, 10, 1e-9)
+    assert close(55 / pa(.1, 5), 14.51, 0.005) and close(-57.75 + 16.2 * pa(.12, 5), 0.65, 0.005)
+    assert max(45 - 25, 15 - 15, 8 - -5) == 20 and close(.6 * 45 + .4 * -25, 17, 1e-9)
+    assert 50 / 25 == 2 and close(20 / 40, 0.5, 1e-9)
+
+
+# ---------- lonely-equation pictures (lessons 01-29) ----------
+
+def ee_lonely02():
+    s = Svg(640, 400, 'Total cost line for a fresh cost equation, fixed cost 8,000 naira plus 55 naira a unit: '
+                      'the line starts at 8,000 on the cost axis and reaches 16,250 naira at 150 units')
+    p = Plot(s, 95, 35, 420, 280, 0, 200, 0, 20000)
+    p.axes(range(0, 201, 50), range(0, 20001, 5000), 'output (units)', 'total cost (₦)', yfmt=money)
+    p.curve([(x, 8000 + 55 * x) for x in range(0, 201, 10)], PIX)
+    p.dot(0, 8000, TRUE, 5); p.dot(150, 16250, ACCENT, 6)
+    x0, y0 = p.P(0, 8000)
+    s.text(x0 + 10, y0 - 12, 'fixed 8,000', size=12, color=TRUE, anchor='start', weight='bold')
+    x1, y1 = p.P(150, 16250)
+    s.text(x1 + 10, y1 - 12, '150 units: 16,250', size=12, color=ACCENT, anchor='start', weight='bold')
+    s.save('ee-lonely02-costline.svg', OUT)
+
+
+def ee_lonely03():
+    s = Svg(640, 400, 'Average cost curve for fixed cost 9,000 naira and variable cost 28 naira a unit: average '
+                      'cost is 58 naira at 300 units and 43 naira at 600 units, falling towards the 28 naira '
+                      'variable cost as the fixed cost spreads thinner')
+    p = Plot(s, 100, 35, 420, 280, 100, 800, 30, 120)
+    p.axes(range(100, 801, 100), range(40, 121, 20), 'output (units)', 'average cost (₦)', yfmt=money)
+    p.curve([(x, 28 + 9000 / x) for x in range(100, 801, 25)], PIX)
+    p.curve([(100, 28), (800, 28)], GREY, width=1.5, dash='5 4')
+    for x, y in ((300, 58), (600, 43)):
+        p.dot(x, y, ACCENT, 6)
+        px, py = p.P(x, y)
+        s.text(px, py - 14, f'{x}: ₦{y}', size=12, color=ACCENT, weight='bold')
+    s.save('ee-lonely03-ac.svg', OUT)
+
+
+def ee_lonely05_simple():
+    stacked_bars('ee-lonely05-simple.svg',
+                 'Simple interest stack for 100,000 naira at 10 percent simple for 5 years: the 100,000 naira '
+                 'principal plus five equal years of 10,000 naira interest, totalling 150,000 naira, interest '
+                 'always worked out on the original principal',
+                 [(('After 5 years',), [(100000, PIX, 'principal')] + [(10000, ORANGE, '10,000')] * 5, '150,000')],
+                 170000, '₦', money)
+
+
+def ee_lonely05_compound():
+    assert close(200000 * fp(.09, 3), 259005.80, 0.01)
+    timeline_wide('ee-lonely05-compound.svg',
+                  'Compound growth of a fresh single sum: 200,000 naira invested today at 9 percent compounded '
+                  'annually grows to 259,006 naira at the end of year 3, each year multiplying the whole '
+                  'balance including interest already earned',
+                  3, [(0, -200000, '−200,000'), (3, 259006, '+259,006')],
+                  equiv='F = 259,006 at year 3', equiv_year=3)
+
+
+def ee_lonely08_effective():
+    vals = [(1, .18), (4, (1 + .18 / 4) ** 4 - 1), (12, (1 + .18 / 12) ** 12 - 1),
+            (365, (1 + .18 / 365) ** 365 - 1), (None, math.exp(.18) - 1)]
+    bars('ee-lonely08-effective.svg',
+         'Effective annual rate for a nominal 18 percent as compounding frequency rises: 18.00 percent yearly, '
+         'about 19.25 percent quarterly, 19.56 percent monthly and about 19.72 percent daily and continuous, '
+         'levelling off at the continuous limit',
+         [((f'm={m}',) if m else ('continuous',), v * 100, PIX) for m, v in vals],
+         21.5, 'effective rate (%)', lambda v: f'{v:.1f}%')
+
+
+def ee_lonely09_pi():
+    bars('ee-lonely09-pi.svg',
+         'Measuring inflation from the consumer price index: the index rises from 180 to 207, an increase of '
+         '27 on a base of 180, an inflation rate of 15 percent',
+         [(('Last year', '180'), 180, PIX), (('This year', '207'), 207, ORANGE)],
+         230, 'price index', lambda v: f'{v:.0f}')
+
+
+def ee_lonely09_combined():
+    assert close(800000 / 1.188 ** 2, 566836, 1)
+    timeline_wide('ee-lonely09-combined.svg',
+                  'Discounting with the combined rate on fresh figures: 800,000 naira in 2 years at a real '
+                  'rate of 10 percent and inflation of 8 percent uses the combined rate of 18.8 percent, '
+                  'giving a present worth of 566,836 naira today',
+                  2, [(2, 800000, '+800,000')], equiv='P = 566,836 today', equiv_year=0, equiv_anchor='start')
+
+
+def ee_lonely11_pw():
+    assert close(-1800000 + 520000 * pa(.1, 4) + 150000 * pf(.1, 4), -49218, 1)
+    arrows = [(0, -1800000, '−1,800,000')] + [(t, 520000, '+520,000') for t in range(1, 5)] + [(4, 150000, '+150,000')]
+    timeline_wide('ee-lonely11-pw.svg',
+                  'Present worth formula on a fresh project: first cost 1,800,000 naira, benefits of 520,000 '
+                  'naira for 4 years and salvage 150,000 naira at 10 percent give a present worth of minus '
+                  '49,218 naira today, so this project is rejected at that MARR',
+                  4, arrows, equiv='PW = −49,218 today', equiv_year=0, equiv_anchor='start')
+
+
+def ee_lonely12_aw():
+    assert close(-3000000 * ap(.1, 5) + 800000 + 250000 * af(.1, 5), 49557, 1)
+    arrows = [(0, -3000000, '−3,000,000')] + [(t, 800000, '+800,000') for t in range(1, 6)] + [(5, 250000, '+250,000')]
+    timeline_wide('ee-lonely12-aw.svg',
+                  'Annual worth formula on a fresh project: first cost 3,000,000 naira spread with A/P, yearly '
+                  'benefit 800,000 naira kept, salvage 250,000 naira turned into a yearly saving with A/F, '
+                  'giving an annual worth of 49,557 naira a year at 10 percent over 5 years',
+                  5, arrows, equiv='AW = 49,557 a year', equiv_year=0, equiv_anchor='start')
+
+
+def ee_lonely13_interp():
+    from engineering_economics import npv
+    f = [-3000, 1200, 1200, 1200]
+    assert close(npv(.09, f), 37.55, 0.01) and close(npv(.11, f), -67.54, 0.01)
+    s = Svg(640, 400, 'Interpolation on a fresh project investing 3,000 naira for three yearly returns of 1,200 '
+                      'naira: present worth is plus 37.55 naira at 9 percent and minus 67.54 naira at 11 '
+                      'percent, so the straight line between the trials crosses zero at about 9.71 percent')
+    p = Plot(s, 100, 35, 420, 280, 6, 14, -220, 220)
+    p.axes(range(6, 15, 2), range(-200, 201, 100), 'discount rate (%)', 'present worth (₦)', xfmt=lambda v: f'{v}%')
+    p.curve([(i / 10, npv(i / 100, f)) for i in range(60, 141, 5)], PIX)
+    p.curve([(9, npv(.09, f)), (11, npv(.11, f))], ORANGE, width=4)
+    for x in (9, 11):
+        p.dot(x, npv(x / 100, f), ACCENT, 6)
+    p.dot(9.71, 0, TRUE, 6)
+    x1, y1 = p.P(9, npv(.09, f))
+    s.text(x1, y1 - 14, '9%: +37.55', size=12, color=ACCENT, weight='bold')
+    x2, y2 = p.P(11, npv(.11, f))
+    s.text(x2 + 8, y2 + 24, '11%: −67.54', size=12, color=ACCENT, anchor='start', weight='bold')
+    x3, y3 = p.P(9.71, 0)
+    s.text(x3 - 8, y3 + 30, 'IRR ≈ 9.71%', size=12, color=TRUE, anchor='end', weight='bold')
+    s.save('ee-lonely13-interp.svg', OUT)
+
+
+def ee_lonely14_bcr():
+    bars('ee-lonely14-bcr.svg',
+         'Benefit-cost ratio on fresh figures: present value of benefits 27 billion naira against present '
+         'value of costs 15 billion naira, a ratio of 1.8, so every naira of cost returns 1.80 naira of benefit',
+         [(('PV of', 'benefits'), 27, ACCENT), (('PV of', 'costs'), 15, TRUE)],
+         30, '₦ billion', lambda v: f'{v:.0f}')
+
+
+def ee_lonely16_sl():
+    from engineering_economics import straight_line
+    bvs = book_values_check(9000000, straight_line(9000000, 1000000, 8))
+    assert bvs == [9000000 - 1000000 * t for t in range(9)]
+    s = Svg(640, 400, 'Straight line book value on a fresh asset costing 9,000,000 naira with salvage value '
+                      '1,000,000 naira over 8 years: a yearly charge of 1,000,000 naira brings the book value '
+                      'down in equal steps to exactly the salvage value')
+    p = Plot(s, 110, 35, 420, 280, 0, 8, 0, 10)
+    p.axes(range(0, 9), range(0, 11, 2), 'year', 'book value (₦ million)', yfmt=lambda v: f'{v:.0f}')
+    p.curve([(t, b / 1e6) for t, b in enumerate(bvs)], PIX)
+    for t, b in enumerate(bvs):
+        p.dot(t, b / 1e6, PIX, 4)
+    xs, ys = p.P(8, 1)
+    s.line(p.left, ys, p.left + p.w, ys, color=GREY, width=1.2, dash='5 4')
+    s.text(p.left + 8, ys - 7, 'salvage 1m', size=11, color=GREY, anchor='start', weight='bold')
+    s.save('ee-lonely16-sl.svg', OUT)
+
+
+def ee_lonely17_syd():
+    from engineering_economics import syd
+    ch = syd(3600000, 600000, 6)
+    assert [round(d, 2) for d in ch] == [857142.86, 714285.71, 571428.57, 428571.43, 285714.29, 142857.14]
+    bars('ee-lonely17-syd.svg',
+         'Sum-of-the-years digits charges on a fresh 3,600,000 naira asset with salvage 600,000 naira over 6 '
+         'years: digits sum to 21, so charges are fractions 6/21 down to 1/21 of 3,000,000 naira, from '
+         '857,143 naira down to 142,857 naira',
+         [((f'Year {t}',), c, PIX) for t, c in enumerate(ch, 1)],
+         950000, '₦', money)
+
+
+def ee_lonely18_cf():
+    bars('ee-lonely18-cf.svg',
+         'Annual cash flow formula on fresh figures in example units: sales 800 less expenses 500 give gross '
+         'profit 300, depreciation 100 at a 30 percent tax rate gives net profit 140, and cash flow is 240 '
+         'after adding depreciation back, matching 300 times 0.7 plus 100 times 0.3',
+         [(('Gross', 'profit'), 300, PIX), (('Net', 'profit'), 140, ORANGE), (('Cash', 'flow'), 240, ACCENT)],
+         340, '₦ (example units)', money)
+
+
+def ee_lonely21_curve():
+    b = math.log(.9) / math.log(2)
+    s = Svg(640, 400, 'Learning curve on a fresh 90 percent rate with first unit 250 hours: hours per unit fall '
+                      'along Y equals 250 X to the power minus 0.152, reaching about 165 hours at unit 16, '
+                      'each doubling of output cutting hours to 90 percent')
+    p = Plot(s, 100, 35, 420, 280, 1, 16, 140, 260)
+    p.axes(range(1, 17, 3), range(140, 261, 30), 'cumulative units built', 'hours per unit')
+    p.curve([(x / 2, 250 * (x / 2) ** b) for x in range(2, 33)], PIX)
+    for x in (1, 2, 4, 8, 16):
+        p.dot(x, 250 * x ** b, ACCENT, 5)
+    s.text(*p.P(10, 250 * 10 ** b + 8), 'unit 10: about 176 hours', size=12, color=ACCENT, weight='bold')
+    s.save('ee-lonely21-curve.svg', OUT)
+
+
+# ---------- sketch answer pictures for the papers ----------
+
+def ee_cp1_cashflow():
+    assert (3000 + 420, 3000 + 210) == (3420, 3210)
+    timeline_wide('ee-cp1-cashflow.svg',
+                  'Checkpoint cash flow diagram: borrowing 6,000 naira at 7 percent, an upward arrow of 6,000 '
+                  'at year 0, downward repayments of 3,420 at the end of year 1 (half principal plus interest '
+                  'on the full 6,000) and 3,210 at the end of year 2 (half principal plus interest on the '
+                  '3,000 still owed), from the borrower side',
+                  2, [(0, 6000, '+6,000'), (1, -3420, '−3,420'), (2, -3210, '−3,210')])
+
+
+def ee_cp2_bv():
+    from engineering_economics import straight_line, double_declining
+    sl = book_values_check(10000000, straight_line(10000000, 2000000, 5))
+    dd = book_values_check(10000000, double_declining(10000000, 2000000, 5))
+    assert sl == [10000000, 8400000, 6800000, 5200000, 3600000, 2000000]
+    assert dd == [10000000, 6000000, 3600000, 2160000, 2000000, 2000000]
+    s = Svg(640, 400, 'Book value sketch answer for a 10,000,000 naira asset with salvage 2,000,000 naira over '
+                      '5 years: straight line falls in equal 1,600,000 steps to salvage at year 5, while double '
+                      'declining balance falls 10, 6, 3.6, 2.16 million then stops at the 2,000,000 salvage '
+                      'floor from year 4')
+    p = Plot(s, 110, 35, 420, 280, 0, 5, 0, 11)
+    p.axes(range(0, 6), range(0, 11, 2), 'year', 'book value (₦ million)', yfmt=lambda v: f'{v:.0f}')
+    p.curve([(t, b / 1e6) for t, b in enumerate(sl)], PIX)
+    p.curve([(t, b / 1e6) for t, b in enumerate(dd)], ORANGE)
+    for t, b in enumerate(sl):
+        p.dot(t, b / 1e6, PIX, 4)
+    for t, b in enumerate(dd):
+        p.dot(t, b / 1e6, ORANGE, 4)
+    xs, ys = p.P(5, 2)
+    s.line(p.left, ys, p.left + p.w, ys, color=GREY, width=1.2, dash='5 4')
+    s.text(p.left + 8, ys - 7, 'salvage floor 2m', size=11, color=GREY, anchor='start', weight='bold')
+    s.text(*p.P(3.4, 8.6), 'straight line', size=12, color=PIX, weight='bold')
+    s.text(*p.P(3.4, 4.6), 'double declining', size=12, color=DARKORANGE, weight='bold')
+    s.save('ee-cp2-bv.svg', OUT)
+
+
+def ee_cp3_be_chart():
+    assert 70000 / 35 == 2000
+    s = Svg(660, 420, 'Break-even chart answer for price 90, variable cost 55 and fixed cost 70,000 naira: '
+                      'revenue and total cost cross at 2,000 units, with budgeted sales of 2,500 units beyond '
+                      'break-even giving a margin of safety of 500 units')
+    p = Plot(s, 105, 35, 430, 290, 0, 3000, 0, 300000)
+    p.axes(range(0, 3001, 500), range(0, 300001, 100000), 'units', 'naira', yfmt=money)
+    p.curve([(0, 70000), (3000, 70000)], GREY, dash='6 4')
+    p.curve([(x, 70000 + 55 * x) for x in (0, 3000)], TRUE)
+    p.curve([(0, 0), (3000, 90 * 3000)], PIX)
+    p.dot(2000, 180000, INK, 6)
+    x, y = p.P(2000, 180000)
+    s.text(x - 10, y - 12, 'break-even 2,000 units', size=12, anchor='end', weight='bold')
+    xs, _ = p.P(2500, 0)
+    s.line(xs, p.top + 30, xs, p.top + p.h, color=ORANGE, width=1.5, dash='4 3')
+    s.text(*p.P(2500, 40000), 'budget 2,500', size=12, color=DARKORANGE, weight='bold')
+    s.save('ee-cp3-be-chart.svg', OUT)
+
+
+def ee_mock2_be_chart():
+    assert close(1600000 / 45, 35555.56, 0.01) and math.ceil(1600000 / 45) == 35556
+    s = Svg(660, 420, 'Break-even chart answer for price 150, variable cost 105 and fixed cost 1,600,000 naira: '
+                      'revenue and total cost cross at 35,556 units (35,555.6 exactly), with the target-profit '
+                      'point for 200,000 naira profit at 40,000 units beyond it')
+    p = Plot(s, 105, 35, 430, 290, 0, 45000, 0, 7000000)
+    p.axes(range(0, 45001, 10000), range(0, 7000001, 2000000), 'units', 'naira', yfmt=money)
+    p.curve([(0, 1600000), (45000, 1600000)], GREY, dash='6 4')
+    p.curve([(x, 1600000 + 105 * x) for x in (0, 45000)], TRUE)
+    p.curve([(0, 0), (45000, 150 * 45000)], PIX)
+    p.dot(1600000 / 45, 150 * 1600000 / 45, INK, 6)
+    p.dot(40000, 150 * 40000, ACCENT, 6)
+    x, y = p.P(1600000 / 45, 150 * 1600000 / 45)
+    s.text(x - 12, y + 28, 'break-even 35,556 units', size=12, anchor='end', weight='bold')
+    x2, y2 = p.P(40000, 150 * 40000)
+    s.text(x2 + 10, y2 - 14, 'target 40,000', size=12, color=ACCENT, anchor='start', weight='bold')
+    s.save('ee-mock2-be-chart.svg', OUT)
+
+def ee_mock3_equilibrium():
+    assert close((120 - 30) / 5, 18, 1e-9) and 120 - 3 * 18 == 66
+    s = Svg(640, 400, 'Equilibrium sketch answer for demand Qd equals 120 minus 3P and supply Qs equals 30 '
+                      'plus 2P: the curves cross at price 18 and quantity 66')
+    p = Plot(s, 95, 35, 420, 280, 0, 110, 0, 32)
+    p.axes(range(0, 111, 25), range(0, 33, 8), 'quantity', 'price')
+    p.curve([(120, 0), (0, 40)], PIX)
+    p.curve([(30, 0), (94, 32)], ORANGE)
+    p.dot(66, 18, INK, 6)
+    x, y = p.P(66, 18)
+    s.text(x - 10, y + 24, 'equilibrium (66, 18)', size=12, anchor='end', weight='bold')
+    s.text(*p.P(96, 5), 'D', size=14, color=PIX, weight='bold')
+    s.text(*p.P(82, 26), 'S', size=14, color=DARKORANGE, weight='bold')
+    s.save('ee-mock3-equilibrium.svg', OUT)
+
+
+if __name__ == '__main__':
+    check_sweep_numbers_30_38()
+    ee_lonely02()
+    ee_lonely03()
+    ee_lonely05_simple()
+    ee_lonely05_compound()
+    ee_lonely08_effective()
+    ee_lonely09_pi()
+    ee_lonely09_combined()
+    ee_lonely11_pw()
+    ee_lonely12_aw()
+    ee_lonely13_interp()
+    ee_lonely14_bcr()
+    ee_lonely16_sl()
+    ee_lonely17_syd()
+    ee_lonely18_cf()
+    ee_lonely21_curve()
+    ee_cp1_cashflow()
+    ee_cp2_bv()
+    ee_cp3_be_chart()
+    ee_mock2_be_chart()
+    ee_mock3_equilibrium()

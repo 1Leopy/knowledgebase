@@ -87,6 +87,13 @@ $C_0$ is the first cost, $A$ the yearly net benefit (or cost), $S$ the salvage v
 
 > **Correction:** your lecture 5 writes the salvage term as S(F/P, i, n). Salvage comes at the end and you want its present value, so it is S(P/F, i, n).
 
+## Seeing the present worth formula
+<!-- bite: 0bb21bfb-0e8d-446c-9231-e045d974622b -->
+
+![Present worth formula on a fresh project: first cost 1,800,000 naira, benefits of 520,000 naira for 4 years and salvage 150,000 naira at 10 percent give a present worth of minus 49,218 naira today, so this project is rejected at that MARR](images/ee-lonely11-pw.svg)
+
+The PW formula above with every term on its time line: first cost negative at 0, benefits with P/A, salvage with P/F — and a negative total, so reject.
+
 ## The PW decision rules
 <!-- bite: 990e6dc4-84c3-4aa4-9570-dd2dbf7f819d -->
 

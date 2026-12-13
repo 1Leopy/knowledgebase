@@ -28,6 +28,13 @@ $$Y = aX^{b} \quad (b < 0)$$
 
 Y is the cost per unit, X is the cumulative output, and a is the cost of the first unit.
 
+## Seeing the learning curve formula
+<!-- bite: 9c02f903-b4c3-4c63-b2fe-0500da97c49b -->
+
+![Learning curve on a fresh 90 percent rate with first unit 250 hours: hours per unit fall along Y equals 250 X to the power minus 0.152, reaching about 165 hours at unit 16, each doubling of output cutting hours to 90 percent](images/ee-lonely21-curve.svg)
+
+The formula above drawn: $Y = aX^{b}$ with $b < 0$ falls steeply at first, then flattens — practice pays most on the earliest units.
+
 ## Think of it like this
 <!-- bite: bf42879b-5994-4496-a341-703f4d1b7034 -->
 

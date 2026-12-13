@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" role="img">
+<title>Break-even chart answer for price 150, variable cost 105 and fixed cost 1,600,000 naira: revenue and total cost cross at 35,556 units (35,555.6 exactly), with the target-profit point for 200,000 naira profit at 40,000 units beyond it</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="105.0" y1="35.0" x2="105.0" y2="325.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="105.0" y="341.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="200.6" y1="35.0" x2="200.6" y2="325.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="200.6" y="341.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10000</text>
+<line x1="296.1" y1="35.0" x2="296.1" y2="325.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="296.1" y="341.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">20000</text>
+<line x1="391.7" y1="35.0" x2="391.7" y2="325.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="391.7" y="341.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">30000</text>
+<line x1="487.2" y1="35.0" x2="487.2" y2="325.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="487.2" y="341.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">40000</text>
+<line x1="105.0" y1="325.0" x2="535.0" y2="325.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="329.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="105.0" y1="242.1" x2="535.0" y2="242.1" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="246.1" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2,000,000</text>
+<line x1="105.0" y1="159.3" x2="535.0" y2="159.3" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="163.3" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4,000,000</text>
+<line x1="105.0" y1="76.4" x2="535.0" y2="76.4" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="80.4" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6,000,000</text>
+<line x1="105.0" y1="325.0" x2="535.0" y2="325.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="105.0" y1="35.0" x2="105.0" y2="325.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="320.0" y="361.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">units</text>
+<text x="53.0" y="180.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 53.0 180.0)">naira</text>
+<path d="M 105.0 258.7 L 535.0 258.7" stroke="#6b7280" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+<path d="M 105.0 258.7 L 535.0 63.0" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<path d="M 105.0 325.0 L 535.0 45.4" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<circle cx="444.8" cy="104.0" r="6" fill="#1f2933" stroke="#ffffff"/>
+<circle cx="487.2" cy="76.4" r="6" fill="#059669" stroke="#ffffff"/>
+<text x="432.8" y="132.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">break-even 35,556 units</text>
+<text x="497.2" y="62.4" font-size="12" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">target 40,000</text>
+</svg>

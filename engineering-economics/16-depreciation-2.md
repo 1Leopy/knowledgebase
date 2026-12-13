@@ -52,6 +52,13 @@ $$D = \frac{FC - SV}{n}$$
 **Worked example 1: straight line, plain case.** **Knowns (lecture 6):** $FC = ₦5{,}000{,}000$, $SV = ₦500{,}000$, $n = 5$. **Want:** $D = ?$
 
 **Put in the values:** $D = \frac{5{,}000{,}000 - 500{,}000}{5} = \frac{4{,}500{,}000}{5} = \mathbf{₦900{,}000}$ a year. The slip case with no salvage is identical with $SV = 0$: FC ₦6,000,000 over 6 years gives $D = 6{,}000{,}000 \div 6 = ₦1{,}000{,}000$ a year — the formula does not need a salvage value to work, it needs the *difference*.
+## Seeing straight line depreciation
+<!-- bite: fa6a39b9-837d-41da-9942-9dd87057e7ff -->
+
+![Straight line book value on a fresh asset costing 9,000,000 naira with salvage value 1,000,000 naira over 8 years: a yearly charge of 1,000,000 naira brings the book value down in equal steps to exactly the salvage value](images/ee-lonely16-sl.svg)
+
+The formula above as steps: equal yearly charges of ₦1,000,000 walk the book value down to salvage, never below it.
+
 ## 1. Straight line (SL) continued: two more cases
 <!-- bite: 4c8fd187-a40b-4bf8-8529-95309f0c8dcb -->
 

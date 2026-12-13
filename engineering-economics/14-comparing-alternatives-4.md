@@ -29,6 +29,13 @@ $$BCR = \frac{PV(B)}{PV(C)}$$
 - BCR > 1: accept. BCR < 1: reject. BCR = 1: break even, neither profit nor loss.
 - Equivalent test: B − C ≥ 0.
 
+## Seeing the benefit-cost ratio
+<!-- bite: 639421cb-79c9-4603-b1f1-1d50774a7c41 -->
+
+![Benefit-cost ratio on fresh figures: present value of benefits 27 billion naira against present value of costs 15 billion naira, a ratio of 1.8, so every naira of cost returns 1.80 naira of benefit](images/ee-lonely14-bcr.svg)
+
+The ratio above, pictured: divide the green bar by the red bar — 27 over 15 is 1.8, comfortably above the accept line at 1.
+
 ## Think of it like this
 <!-- bite: 2b38f46c-b098-470b-a70e-ed8a10983bdd -->
 
