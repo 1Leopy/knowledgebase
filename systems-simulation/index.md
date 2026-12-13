@@ -87,14 +87,14 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 36. [[systems-simulation/36-arena-2|36 — Arena 2: How Time Works and the Activity Diagram]]: how Arena moves time, and sketching a model before building it.
 37. [[systems-simulation/37-arena-3|37 — Arena 3: Building and Running a Single-Server Queue]]: building and running a one-teller bank, and checking it against theory.
 38. [[systems-simulation/38-arena-4|38 — Arena 4: Branching, Balking and Arena's Other Tools]]: branching paths, customers who give up, and Arena's analysis tools.
-39. [[systems-simulation/39-slx|39 — SLX]]: coming soon — the SLX simulation language.
-40. [[systems-simulation/40-promodel|40 — ProModel]]: coming soon — building a model in ProModel.
-41. [[systems-simulation/41-extend|41 — Extend]]: coming soon — building a model in Extend (ExtendSim).
-42. [[systems-simulation/42-animating-simulation-models|42 — Animating Simulation Models]]: coming soon — why and how a simulation is animated.
-43. [[systems-simulation/43-animation-software|43 — Animation Software]]: coming soon — the software used to animate a system model.
-44. [[systems-simulation/44-proof-animation|44 — Proof Animation]]: coming soon — animating a simulation in Proof Animation.
-45. [[systems-simulation/45-simulating-continuous-systems|45 — Simulating Continuous Systems]]: coming soon — simulating systems that change smoothly, with differential equations.
-46. [[systems-simulation/46-continuous-system-simulation-languages|46 — Continuous System Simulation Languages]]: coming soon — CSMP and other languages for continuous models.
+39. [[systems-simulation/39-slx|39 — SLX]]: the SLX simulation language.
+40. [[systems-simulation/40-promodel|40 — ProModel]]: building a model in ProModel.
+41. [[systems-simulation/41-extend|41 — Extend]]: building a model in Extend (ExtendSim).
+42. [[systems-simulation/42-animating-simulation-models|42 — Animating Simulation Models]]: why and how a simulation is animated.
+43. [[systems-simulation/43-animation-software|43 — Animation Software]]: the software used to animate a system model.
+44. [[systems-simulation/44-proof-animation|44 — Proof Animation]]: animating a simulation in Proof Animation.
+45. [[systems-simulation/45-simulating-continuous-systems|45 — Simulating Continuous Systems]]: simulating systems that change smoothly, with differential equations.
+46. [[systems-simulation/46-continuous-system-simulation-languages|46 — Continuous System Simulation Languages]]: CSMP and other languages for continuous models.
 
 ### Exam support (SSG 418 and SSG 517)
 
@@ -124,7 +124,7 @@ Once you've read the lessons, these are the points worth keeping. Each links to 
 
 ## About this course
 
-- **Size:** 38 lessons and a question bank.
+- **Size:** 46 lessons and a question bank.
 - **History:** written in November 2026 from the author's own study notes for SSG 418 (Systems Simulation 1) and SSG 517 (Systems Simulation 2), which merge his class notes, lecture slides, the Banks, Carson, Nelson and Nicol textbook, the Kelton Arena textbook and past questions.
 - **Corrections:** the GPSS/H handout's drill model printed `GENERATE 10.0,2.5`, which matches neither the question nor the report; lesson 24 uses 15,4.5. The notes' M/M/c worked example left out a 2! and gave P0 = 0.130; lesson 15 shows the corrected P0 = 0.2.
 - **Not in the class notes:** the M/M/c formulas (standard theory, added because the notebook photos were unreadable), the Pollaczek-Khinchine check in lesson 37, the autocorrelation formulas in lesson 20 and the t-based confidence interval in lesson 34 are standard textbook material. Worked examples marked "added for this lesson" are new too. Check them against your lecturer's notes.
