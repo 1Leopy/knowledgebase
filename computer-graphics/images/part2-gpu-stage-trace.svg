@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img">
+<title>One indexed cube traced through the pipeline stages. The vertex shader runs once per stored vertex: 24 invocations for the 24 attribute-split corners. Clipping passes all 12 triangles (assumed). The rasteriser produces 21 fragments per triangle, 252 in all, and the fragment shader runs once per fragment: 252 invocations</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="30.0" y="70.0" width="220.0" height="86.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="140.0" y="108.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">vertex buffer</text>
+<text x="140.0" y="132.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">24 stored vertices</text>
+<line x1="253.0" y1="113.0" x2="281.0" y2="113.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="281.0" y1="113.0" x2="272.0" y2="108.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="281.0" y1="113.0" x2="272.0" y2="117.3" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="284.0" y="70.0" width="220.0" height="86.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="394.0" y="108.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">vertex shader</text>
+<text x="394.0" y="132.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">24 invocations</text>
+<line x1="507.0" y1="113.0" x2="535.0" y2="113.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="535.0" y1="113.0" x2="526.0" y2="108.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="535.0" y1="113.0" x2="526.0" y2="117.3" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="538.0" y="70.0" width="220.0" height="86.0" fill="#6b7280" stroke="#6b7280" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="648.0" y="108.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">clip + cull</text>
+<text x="648.0" y="132.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">12 triangles pass</text>
+<line x1="648.0" y1="160.0" x2="648.0" y2="220.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="648.0" y1="220.0" x2="652.3" y2="211.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="648.0" y1="220.0" x2="643.7" y2="211.0" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="30.0" y="226.0" width="220.0" height="86.0" fill="#6b7280" stroke="#6b7280" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="140.0" y="264.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rasteriser</text>
+<text x="140.0" y="288.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">21 fragments each</text>
+<line x1="253.0" y1="269.0" x2="281.0" y2="269.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="281.0" y1="269.0" x2="272.0" y2="264.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="281.0" y1="269.0" x2="272.0" y2="273.3" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="284.0" y="226.0" width="220.0" height="86.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="394.0" y="264.0" font-size="13" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">fragment shader</text>
+<text x="394.0" y="288.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">252 invocations</text>
+<line x1="507.0" y1="269.0" x2="535.0" y2="269.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="535.0" y1="269.0" x2="526.0" y2="264.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="535.0" y1="269.0" x2="526.0" y2="273.3" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="538.0" y="226.0" width="220.0" height="86.0" fill="#6b7280" stroke="#6b7280" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="648.0" y="264.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">depth + blend</text>
+<text x="648.0" y="288.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">→ framebuffer</text>
+<text x="380.0" y="346.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">vertex work scales with vertices (24); fragment work with covered pixels (252)</text>
+<text x="380.0" y="374.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">assumed: all triangles pass clipping, each covers 21 pixel centres</text>
+<text x="380.0" y="408.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">blue/orange: stages you program; grey: fixed-function you configure</text>
+</svg>

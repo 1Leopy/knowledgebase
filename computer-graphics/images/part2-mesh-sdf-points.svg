@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img">
+<title>A sphere as a signed distance field, radius 2 at the origin. The point (1, 0) inside has distance -1. The point (0, 2) on the surface has distance 0. The point (3, 0) outside has distance +1. For two shapes with distances -1 and 0.6 at a point: union is min = -1, intersection is max = 0.6, subtract is max(a, -b) = -0.6</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<circle cx="200.0" cy="210.0" r="130" fill="#2563eb" stroke="none"/>
+<circle cx="200.0" cy="210.0" r="130" fill="#dbeafe" stroke="#2563eb"/>
+<circle cx="200.0" cy="210.0" r="4" fill="#1f2933" stroke="none"/>
+<line x1="40.0" y1="210.0" x2="360.0" y2="210.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="265.0" cy="210.0" r="7" fill="#059669" stroke="none"/>
+<text x="275.0" y="240.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">(1, 0): 1 − 2 = −1 inside</text>
+<circle cx="200.0" cy="80.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="212.0" y="72.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">(0, 2): on it</text>
+<circle cx="375.0" cy="210.0" r="7" fill="#f59e0b" stroke="none"/>
+<text x="361.0" y="194.0" font-size="12" fill="#f59e0b" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">(3, 0): 3 − 2 = +1 outside</text>
+<text x="200.0" y="374.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">sphere: f(p) = |p| − 2</text>
+<text x="440.0" y="90.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">two shapes at one point:</text>
+<text x="440.0" y="120.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">a = −1 (inside A),  b = 0.6 (outside B)</text>
+<text x="440.0" y="165.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">union = min(a, b)</text>
+<text x="440.0" y="187.0" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">min(−1, 0.6) = −1: inside</text>
+<text x="440.0" y="227.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">intersect = max(a, b)</text>
+<text x="440.0" y="249.0" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">max(−1, 0.6) = 0.6: outside</text>
+<text x="440.0" y="289.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">A − B = max(a, −b)</text>
+<text x="440.0" y="311.0" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">max(−1, −0.6) = −0.6: inside</text>
+</svg>

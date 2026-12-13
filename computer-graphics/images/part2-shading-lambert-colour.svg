@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+<title>Lambertian shading at one point. Normal (0, 0, 1), light direction (0.6, 0, 0.8) already unit length, dot product 0.8. With white light of intensity pi and albedo (0.8, 0.2, 0.1), the pi cancels and each channel is albedo times 0.8: (0.64, 0.16, 0.08)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="300.0" x2="320.0" y2="300.0" stroke="#1f2933" stroke-width="3"/>
+<text x="80.0" y="326.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">surface, n = (0, 0, 1)</text>
+<line x1="180.0" y1="300.0" x2="180.0" y2="150.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="180.0" y1="150.0" x2="175.7" y2="159.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="180.0" y1="150.0" x2="184.3" y2="159.0" stroke="#2563eb" stroke-width="3"/>
+<text x="194.0" y="160.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">n</text>
+<line x1="180.0" y1="300.0" x2="300.0" y2="140.0" stroke="#f59e0b" stroke-width="3"/>
+<line x1="300.0" y1="140.0" x2="291.1" y2="144.6" stroke="#f59e0b" stroke-width="3"/>
+<line x1="300.0" y1="140.0" x2="298.1" y2="149.8" stroke="#f59e0b" stroke-width="3"/>
+<text x="292.0" y="128.0" font-size="12.5" fill="#f59e0b" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">l = (0.6, 0, 0.8)</text>
+<circle cx="180.0" cy="300.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="430.0" y="90.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">dot: 0×0.6 + 0×0 + 1×0.8 = 0.8</text>
+<text x="430.0" y="126.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">L<tspan dy="0.3em" font-size="75%">o</tspan><tspan dy="-0.3em"> = (ρ/π) × π × 0.8 per channel:</tspan></text>
+<text x="430.0" y="158.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">R: 0.8 × 0.8 = 0.64</text>
+<text x="430.0" y="190.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">G: 0.2 × 0.8 = 0.16</text>
+<text x="430.0" y="222.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">B: 0.1 × 0.8 = 0.08</text>
+<rect x="430.0" y="270.0" width="150.0" height="46.0" fill="#a32914" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="505.0" y="292.0" font-size="11.5" fill="white" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">the shaded colour</text>
+<text x="505.0" y="310.0" font-size="11" fill="white" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(0.64, 0.16, 0.08)</text>
+</svg>

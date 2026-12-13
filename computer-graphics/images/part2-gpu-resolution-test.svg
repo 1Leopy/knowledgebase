@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>The resolution test. At 1920 by 1080 the frame rate is 30 fps over 2073600 pixels. Halving each dimension quarters the pixels to 518400, but the frame rate stays 30 fps. Fragment work quartered and nothing sped up, so the bottleneck is not the GPU fragments: it is the CPU submitting work</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="130.0" y1="330.0" x2="130.0" y2="130.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="130.0" y1="330.0" x2="510.0" y2="330.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="180.0" y="195.0" width="90.0" height="135.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="225.0" y="183.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">30 fps</text>
+<text x="225.0" y="354.0" font-size="11.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1920×1080 2073600 pixels</text>
+<rect x="360.0" y="190.5" width="90.0" height="139.5" fill="#059669" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="405.0" y="178.5" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">31 fps</text>
+<text x="405.0" y="354.0" font-size="11.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">960×540 518400 pixels (1/4)</text>
+<text x="480.0" y="110.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">pixels quartered, fps flat</text>
+<text x="480.0" y="142.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">→ not fragment-bound:</text>
+<text x="480.0" y="168.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">look at draw calls and</text>
+<text x="480.0" y="194.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">CPU submission, not shaders</text>
+<text x="480.0" y="232.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">GPU-bound would have sped up</text>
+<text x="480.0" y="258.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">toward 4× (fragment work ÷ 4)</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img">
+<title>One pixel drawn two ways. The camera looks along a ray that meets a red triangle at depth 4 and a blue wall at depth 9. Rasterisation projects both shapes onto the pixel and the nearer depth, 4, wins. Ray tracing casts one ray for the pixel; it meets the red triangle first at t = 4, so the pixel is red. Same answer, opposite loop order</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="28.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">the scene, from the side: camera, red triangle, blue wall</text>
+<rect x="76.0" y="45.0" width="28.0" height="90.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="90.0" y="155.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">camera</text>
+<rect x="322.0" y="55.0" width="16.0" height="120.0" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.75"/>
+<text x="330.0" y="195.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">red triangle</text>
+<text x="330.0" y="213.0" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">depth 4</text>
+<rect x="612.0" y="45.0" width="16.0" height="140.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.6"/>
+<text x="620.0" y="205.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">blue wall</text>
+<text x="620.0" y="223.0" font-size="11.5" fill="#2563eb" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">depth 9</text>
+<line x1="106.0" y1="90.0" x2="608.0" y2="90.0" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 4"/>
+<line x1="608.0" y1="90.0" x2="599.0" y2="85.7" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="608.0" y1="90.0" x2="599.0" y2="94.3" stroke="#f59e0b" stroke-width="2.5"/>
+<text x="360.0" y="78.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">the pixel’s ray: first hit red at t = 4</text>
+<circle cx="330.0" cy="90.0" r="7" fill="#f59e0b" stroke="none"/>
+<rect x="40.0" y="260.0" width="330.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" fill-opacity="0.13"/>
+<text x="205.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rasterisation (object-order)</text>
+<text x="205.0" y="306.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">project both shapes; keep nearer depth 4</text>
+<rect x="390.0" y="260.0" width="330.0" height="62.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.5" fill-opacity="0.13"/>
+<text x="555.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">ray tracing (image-order)</text>
+<text x="555.0" y="306.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cast one ray; nearest hit is red</text>
+<text x="205.0" y="355.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">triangle covers the pixel, wall covers it too; depth test keeps red</text>
+<text x="555.0" y="355.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">one ray per pixel; red triangle hit first</text>
+<text x="380.0" y="400.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">same red pixel — but rasterisation loops over triangles, ray tracing over pixels</text>
+</svg>

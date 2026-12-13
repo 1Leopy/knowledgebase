@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+<title>Perspective-correct interpolation along one edge. Near end attribute 0 at w = 1, far end attribute 12 at w = 4. At the screen midpoint, straight interpolation gives 6. Interpolating attribute over w and 1 over w then dividing gives 1.5 over 0.625 = 2.4, correctly pulled toward the near end</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="100.0" y1="300.0" x2="540.0" y2="300.0" stroke="#1f2933" stroke-width="3"/>
+<circle cx="100.0" cy="300.0" r="9" fill="#2563eb" stroke="none"/>
+<circle cx="540.0" cy="300.0" r="9" fill="#dc2626" stroke="none"/>
+<text x="100.0" y="266.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">near: a=0, w=1</text>
+<text x="540.0" y="266.0" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">far: a=12, w=4</text>
+<circle cx="320.0" cy="300.0" r="8" fill="#059669" stroke="none"/>
+<text x="320.0" y="334.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">screen midpoint</text>
+<line x1="100.0" y1="215.0" x2="540.0" y2="215.0" stroke="#6b7280" stroke-width="2"/>
+<circle cx="188.0" cy="215.0" r="8" fill="#059669" stroke="none"/>
+<text x="188.0" y="193.0" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">correct value 2.4 sits here</text>
+<circle cx="320.0" cy="215.0" r="8" fill="#f59e0b" stroke="none"/>
+<text x="410.0" y="243.0" font-size="12.5" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">naive 6 sits at the middle</text>
+<text x="100.0" y="100.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">numerator: 0.5×0 + 0.5×(12/4) = 1.5</text>
+<text x="100.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">denominator: 0.5×1 + 0.5×(1/4) = 0.625</text>
+<text x="100.0" y="156.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">correct attribute = 1.5 / 0.625 = 2.4   (naive = 6)</text>
+</svg>

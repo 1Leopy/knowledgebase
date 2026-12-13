@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img">
+<title>Three ray sphere cases with ray from origin along +x. Miss: centre (6, 3, 0) radius 2, closest approach 3, discriminant negative. Behind: centre (-4, 0, 0) radius 1, roots -5 and -3, both behind the origin. Inside: origin at the centre of a radius 2 sphere, roots -2 and 2, hit at the exit t = 2</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="150.0" y="80.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">miss: closest approach 3 &gt; r=2</text>
+<line x1="17.0" y1="250.0" x2="212.0" y2="250.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="173.0" cy="211.0" r="26" fill="#dc2626" stroke="#dc2626"/>
+<circle cx="173.0" cy="211.0" r="26" fill="#f3f4f6" stroke="#dc2626"/>
+<circle cx="95.0" cy="250.0" r="6" fill="#1f2933" stroke="none"/>
+<text x="95.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">o</text>
+<text x="150.0" y="336.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">disc &lt; 0: no roots</text>
+<text x="385.0" y="80.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">behind: roots −5, −3</text>
+<line x1="252.0" y1="250.0" x2="447.0" y2="250.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="278.0" cy="250.0" r="13" fill="#f59e0b" stroke="#f59e0b"/>
+<circle cx="278.0" cy="250.0" r="13" fill="#f3f4f6" stroke="#f59e0b"/>
+<circle cx="330.0" cy="250.0" r="6" fill="#1f2933" stroke="none"/>
+<text x="330.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">o</text>
+<text x="385.0" y="336.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">no t &gt; 0: no hit</text>
+<text x="620.0" y="80.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">inside: roots −2, 2</text>
+<line x1="487.0" y1="250.0" x2="682.0" y2="250.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="565.0" cy="250.0" r="26" fill="#059669" stroke="#059669"/>
+<circle cx="565.0" cy="250.0" r="26" fill="#f3f4f6" stroke="#059669"/>
+<circle cx="565.0" cy="250.0" r="6" fill="#1f2933" stroke="none"/>
+<text x="565.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">o</text>
+<text x="620.0" y="336.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">hit = exit at t = 2</text>
+<text x="360.0" y="390.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">discriminant &lt; 0: miss. both roots &lt; 0: behind. one root &gt; 0: that root is the hit</text>
+</svg>

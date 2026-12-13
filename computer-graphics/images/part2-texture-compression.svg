@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+<title>Memory for a 1024 by 1024 texture at level 0. Uncompressed RGBA at 4 bytes per texel: 4194304 bytes (4 MiB). BC1 at 4 bits per texel: 524288 bytes (8 to 1). BC7 at 8 bits per texel: 1048576 bytes (4 to 1). Fixed block sizes keep every texel randomly accessible</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="120.0" y1="322.0" x2="120.0" y2="102.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="120.0" y1="322.0" x2="640.0" y2="322.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="156.0" y="122.0" width="95.0" height="200.0" fill="#6b7280" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="203.0" y="110.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4,194,304</text>
+<text x="203.0" y="346.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">uncompressed RGBA 32 bits/texel</text>
+<rect x="321.0" y="272.0" width="95.0" height="50.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="368.0" y="260.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1,048,576</text>
+<text x="368.0" y="346.0" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">BC7 8 bits/texel (4:1)</text>
+<rect x="486.0" y="297.0" width="95.0" height="25.0" fill="#059669" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="533.0" y="285.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">524,288</text>
+<text x="533.0" y="346.0" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">BC1 4 bits/texel (8:1)</text>
+<text x="460.0" y="60.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">bytes, 1024×1024 level 0</text>
+</svg>

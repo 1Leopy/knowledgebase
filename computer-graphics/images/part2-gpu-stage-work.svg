@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+<title>Invocation counts for one big triangle covering 50000 fragments. Work moved to the vertex shader runs 3 times, once per vertex. The same work in the fragment shader runs 50000 times, once per fragment: over sixteen thousand times as often</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="80.0" y="110.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">per-object uniform</text>
+<text x="330.0" y="110.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<text x="470.0" y="110.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">set once for the draw</text>
+<text x="80.0" y="166.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">vertex shader</text>
+<text x="330.0" y="166.0" font-size="15" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<text x="470.0" y="166.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">once per vertex</text>
+<text x="80.0" y="222.0" font-size="13" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">fragment shader</text>
+<text x="330.0" y="222.0" font-size="15" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">50000</text>
+<text x="470.0" y="222.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">once per covered fragment</text>
+<text x="80.0" y="298.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">50000 / 3 ≈ 16667× more invocations in the fragment shader</text>
+<text x="80.0" y="332.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">exact only when the interpolated result is what you wanted:</text>
+<text x="80.0" y="358.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">moving work upstream trades invocations for interpolation error</text>
+</svg>

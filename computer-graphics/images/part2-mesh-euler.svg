@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img">
+<title>Euler’s formula V minus E plus F. A closed tetrahedron has 4 vertices, 6 edges and 4 triangular faces: 4 - 6 + 4 = 2. An open square made of two triangles has 4 vertices, 5 edges (four sides and one diagonal) and 2 faces: 4 - 5 + 2 = 1, not 2, because it is not closed</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="260.0" x2="260.0" y2="260.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="260.0" y1="260.0" x2="175.0" y2="170.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="175.0" y1="170.0" x2="90.0" y2="260.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="80.0" x2="90.0" y2="260.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="80.0" x2="260.0" y2="260.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="80.0" x2="175.0" y2="170.0" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M 90 260 L 260 260 L 170 80 Z" stroke="#2563eb" stroke-width="1" fill="#dbeafe"/>
+<circle cx="90.0" cy="260.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="260.0" cy="260.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="175.0" cy="170.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="170.0" cy="80.0" r="6" fill="#dc2626" stroke="none"/>
+<text x="175.0" y="320.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">tetrahedron: V=4, E=6, F=4</text>
+<text x="175.0" y="344.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4 − 6 + 4 = 2 (closed)</text>
+<path d="M 440 280 L 570 280 L 570 150 Z" stroke="#f59e0b" stroke-width="2.5" fill="#fde68a"/>
+<path d="M 440 280 L 570 150 L 440 150 Z" stroke="#f59e0b" stroke-width="2.5" fill="none"/>
+<circle cx="440.0" cy="280.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="570.0" cy="280.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="570.0" cy="150.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="440.0" cy="150.0" r="6" fill="#dc2626" stroke="none"/>
+<text x="505.0" y="320.0" font-size="13" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">open square: V=4, E=5, F=2</text>
+<text x="505.0" y="344.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4 − 5 + 2 = 1 (no lid)</text>
+</svg>

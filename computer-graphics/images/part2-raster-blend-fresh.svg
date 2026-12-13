@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>Blending order with unequal alphas over white. Red (alpha 0.5) then blue (alpha 0.25): white to (1, 0.5, 0.5) to (0.75, 0.375, 0.625). Blue then red: white to (0.75, 0.75, 1) to (0.875, 0.375, 0.5). The red and blue channels both differ, so transparent order matters</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="60.0" y="62.0" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">red first, then blue</text>
+<rect x="60.0" y="80.0" width="260.0" height="84.0" fill="#ff8080" stroke="#6b7280" stroke-width="1.5" fill-opacity="1"/>
+<text x="190.0" y="116.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(1, 0.5, 0.5)</text>
+<text x="190.0" y="140.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">white → red×0.5</text>
+<line x1="324.0" y1="122.0" x2="386.0" y2="122.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="386.0" y1="122.0" x2="377.0" y2="117.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="386.0" y1="122.0" x2="377.0" y2="126.3" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="390.0" y="80.0" width="260.0" height="84.0" fill="#bf609f" stroke="#6b7280" stroke-width="1.5" fill-opacity="1"/>
+<text x="520.0" y="116.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(0.75, 0.375, 0.625)</text>
+<text x="520.0" y="140.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">then blue×0.25</text>
+<text x="60.0" y="232.0" font-size="13.5" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">blue first, then red</text>
+<rect x="60.0" y="250.0" width="260.0" height="84.0" fill="#bfbfff" stroke="#6b7280" stroke-width="1.5" fill-opacity="1"/>
+<text x="190.0" y="286.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(0.75, 0.75, 1)</text>
+<text x="190.0" y="310.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">white → blue×0.25</text>
+<line x1="324.0" y1="292.0" x2="386.0" y2="292.0" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="386.0" y1="292.0" x2="377.0" y2="287.7" stroke="#1f2933" stroke-width="2.5"/>
+<line x1="386.0" y1="292.0" x2="377.0" y2="296.3" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="390.0" y="250.0" width="260.0" height="84.0" fill="#df6080" stroke="#6b7280" stroke-width="1.5" fill-opacity="1"/>
+<text x="520.0" y="286.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(0.875, 0.375, 0.5)</text>
+<text x="520.0" y="310.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">then red×0.5</text>
+<text x="360.0" y="400.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">same two layers, different order, different red channel: 0.75 vs 0.875</text>
+</svg>

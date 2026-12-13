@@ -4,7 +4,18 @@ id: 334cfbf8-259d-4263-aa4a-2536fd72d847
 
 # Ray Tracing and Path Tracing
 
-Ray tracing follows rays of light from the camera into the scene; path tracing follows them as they bounce.
+Lesson 25 looped over pixels instead of triangles. Ray tracing follows rays of light from the camera into the scene; path tracing follows them as they bounce.
+
+## Before you start
+<!-- bite: 8ad64726-6933-4ddf-b83f-99acfa56f4e2 -->
+
+Lesson 25 set up the image-order loop and the rendering equation it approximates ([[computer-graphics/25-how-rendering-works|lesson 25]]). A ray itself is lesson 12's $\mathbf{p}(t) = \mathbf{o} + t\mathbf{d}$ ([[computer-graphics/12-vectors-in-graphics-2|lesson 12]]). When a ray hits, what happens next is lesson 30's shading ([[computer-graphics/30-shading-and-lighting|lesson 30]]) plus a shadow ray — and path tracing samples that shading's BRDF instead of evaluating it once.
+
+**After this lesson you will be able to:**
+1. Solve a ray–sphere intersection by quadratic, and read hit, miss and behind from the roots.
+2. Shade a hit point (normal, Lambert term) and test its shadow ray, with the numbers at each step.
+3. Price a BVH split with the surface area heuristic and pick the cheaper split.
+4. Count the trace calls in a Whitted recursion tree under a depth cap.
 
 ## What ray tracing and path tracing are
 <!-- bite: c97c98a0-57a2-46fd-812e-4ede67609948 -->
@@ -12,6 +23,29 @@ Ray tracing follows rays of light from the camera into the scene; path tracing f
 Ray tracing is making a picture by following lines of light, called rays, from the camera out into the scene to see what each one hits. Path tracing follows those rays as they bounce around, which gives the very realistic lighting you see in animated films and in newer games.
 
 Next: casting a single ray.
+
+## Think of it like this
+<!-- bite: 81a6f246-b9e3-44e0-ba31-f3598abc97bf -->
+
+Stand in a dark room with a torch and trace, in your mind, the straight line from your eye to whatever it lands on. That traced line is a ray, and asking "what does it hit, and what colour is that spot?" for every point your eye sees is ray tracing. Path tracing extends the trick: from the first hit, the light itself came from somewhere, so trace *that* line backwards too, and again, until the trail of bounces explains the colour.
+
+**Where the analogy stops working.** Your eye receives light spread over a whole cone from glowing surfaces, not one perfect line. A single ray is a sample of that spread — exact for a mirror, a guess for a rough wall — which is why path tracing needs many samples and averages them.
+
+## Terms used in ray tracing
+<!-- bite: d5d5a59a-9fb4-4059-a6d7-75db627fb3c4 -->
+
+1. **Ray**: This is the half-line $\mathbf{p}(t) = \mathbf{o} + t\mathbf{d}$ for $t > 0$, from an origin $\mathbf{o}$ in direction $\mathbf{d}$ (lesson 12). Only $t > 0$ counts: behind the origin is behind the camera.
+2. **Hit (intersection)**: This is the nearest point along a ray that lies on a surface — the smallest positive $t$. A miss is a ray with no positive intersection.
+3. **BVH (bounding volume hierarchy)**: This is a tree of nested bounding boxes over the scene. A ray missing a box skips everything inside it, turning $O(n)$ tests per ray into about $O(\log n)$.
+4. **Whitted ray tracing**: This is the 1980 recursive algorithm: shade the nearest hit, cast a shadow ray per light, and recurse on the reflected and refracted rays to a depth cap.
+
+## Terms used in ray tracing: path tracing
+<!-- bite: 7b5d6f8e-2c25-4d35-9602-367b1a86ee6e -->
+
+5. **Path tracing**: This is Monte Carlo estimation of the rendering equation: one randomly chosen bounce per step, averaged over many samples per pixel, converging to the true solution.
+6. **Acceleration structure**: This is any spatial structure — BVH, kd-tree, grid — that lets a ray skip geometry it cannot hit. The BVH is the standard because it refits for moving objects and maps to hardware.
+7. **SAH (surface area heuristic)**: This is the BVH split rule pricing a split as $\frac{A_L}{A} n_L + \frac{A_R}{A} n_R$: surface-area share times object count, on each side.
+8. **Russian roulette**: This is terminating a path probabilistically (survive with probability $p$, divide by $p$) instead of at a fixed depth — unbiased, and it stops wasting samples on dim paths.
 
 ## Casting a ray
 <!-- bite: 43135eb1-62e1-4cf1-b0c6-72c616f2dd27 -->
@@ -28,6 +62,55 @@ $$\mathbf{p}(t) = \mathbf{o} + t\mathbf{d}, \qquad t > 0$$
 ![A ray p(t) = o + t d from o (0, 1) in direction d (1, 0), with marks at t = 1, 2, 3 and so on. It meets a circle of radius 2 centred at (6, 2) where (t - 6) squared + 1 = 4, a quadratic with two roots: t = 6 - √3 = 4.27, where it enters, and t = 6 + √3 = 7.73, where it leaves. The nearer positive root is the hit. Points with t below 0 are behind the ray's origin and never count](images/sweep-ray-cast.svg)
 
 The ray from $\mathbf{o} = (0, 1)$ along $\mathbf{d} = (1, 0)$, against a circle (a slice through a sphere) of radius 2 at $(6, 2)$: $(t - 6)^2 + 1 = 4$, so $t = 6 \pm \sqrt3$. The smaller positive root, 4.27, is the hit; at 7.73 the ray leaves.
+
+A sphere directly ahead is the cleanest case — run it in 3D with fresh numbers.
+
+## Worked example 1: a ray–sphere hit, in 3D
+<!-- bite: 592b212d-bfc4-43c7-9ab4-d146c480a78e -->
+
+**Formula.** $|\mathbf{o} + t\mathbf{d} - \mathbf{c}|^2 = r^2$. With $\mathbf{L} = \mathbf{c} - \mathbf{o}$ and unit $\mathbf{d}$: $t^2 - 2(\mathbf{d} \cdot \mathbf{L})t + (|\mathbf{L}|^2 - r^2) = 0$. Discriminant (quarter form): $\Delta = (\mathbf{d} \cdot \mathbf{L})^2 - (|\mathbf{L}|^2 - r^2)$; roots $t = (\mathbf{d} \cdot \mathbf{L}) \pm \sqrt{\Delta}$. The hit is the smallest positive root.
+
+**Knowns:** $\mathbf{o} = (0, 1, 2)$, $\mathbf{d} = (0, 0, 1)$, centre $\mathbf{c} = (0, 1, 7)$, radius $r = 2$.
+
+**Unknowns:** $\mathbf{L}$, $\mathbf{d} \cdot \mathbf{L}$ and $\Delta = ?$; both roots $= ?$; the hit point $= ?$
+
+## Worked example 1 continued: two roots, one hit
+<!-- bite: c0bb4a71-1e47-4776-a1ba-7ebd7e7cbc17 -->
+
+**Put in the values.** $\mathbf{L} = (0, 1, 7) - (0, 1, 2) = (0, 0, 5)$. $\mathbf{d} \cdot \mathbf{L} = 5$ — the centre is $5$ units ahead along the ray. $|\mathbf{L}|^2 = 25$, so $\Delta = 25 - (25 - 4) = \mathbf{4}$, $\sqrt{\Delta} = 2$.
+
+Roots: $t = 5 \pm 2 = \mathbf{3}$ and $\mathbf{7}$. In the substituted equation along the ray's own axis this is $(t - 5)^2 = 4$ — the centre's distance ahead, minus-or-plus the radius, since the ray passes through the centre line here.
+
+Hit at $t = 3$: $\mathbf{p} = \mathbf{o} + 3\mathbf{d} = \mathbf{(0, 1, 5)}$, the near surface. The $t = 7$ root is where the ray would leave the far side — computed, and discarded: the smallest positive root is the visible hit.
+
+## Seeing worked example 1
+<!-- bite: ed96289e-0d54-4f2c-b52c-650a7ae81695 -->
+
+![Ray sphere hit in the z-y plane. Ray from o (0, 1, 2) along +z meets sphere centre (0, 1, 7) radius 2. The quadratic (t-5) squared = 4 gives t = 3 and t = 7; the nearer positive root t = 3 is the hit at (0, 1, 5), the second root is the exit](images/part2-ray-sphere-hit.svg)
+
+The orange ray stops at the red hit dot; the dashed continuation to the exit root is the ray the quadratic still describes but the renderer never shades.
+
+## Worked example 2: miss, behind, and inside
+<!-- bite: 6a17cd74-be51-4737-aad0-d1feea10f8f0 -->
+
+**Formula.** The same quadratic. Read the answer off the discriminant and the signs: $\Delta < 0$ is a miss; both roots negative is behind; the smallest positive root (if any) is the hit — even when the ray starts inside, where that root is the exit surface.
+
+**Knowns:** $\mathbf{o} = (0, 0, 0)$, $\mathbf{d} = (1, 0, 0)$ for all three. (a) Centre $(6, 3, 0)$, $r = 2$. (b) Centre $(-4, 0, 0)$, $r = 1$. (c) Centre $(0, 0, 0)$, $r = 2$ — the ray starts at the centre.
+
+**Unknowns:** $\Delta$ and roots, and the verdict, for each case $= ?$
+
+![Three ray sphere cases with ray from origin along +x. Miss: centre (6, 3, 0) radius 2, closest approach 3, discriminant negative. Behind: centre (-4, 0, 0) radius 1, roots -5 and -3, both behind the origin. Inside: origin at the centre of a radius 2 sphere, roots -2 and 2, hit at the exit t = 2](images/part2-ray-sphere-cases.svg)
+
+## Worked example 2 continued: the signs are the answer
+<!-- bite: 0d9904da-b043-4e7f-ae94-83b576b4e8e1 -->
+
+**Put in the values.** (a) $\mathbf{L} = (6, 3, 0)$, $\mathbf{d} \cdot \mathbf{L} = 6$, $|\mathbf{L}|^2 = 45$, $\Delta = 36 - (45 - 4) = -5 < 0$. **Miss** — the ray passes $3$ units from the centre, outside radius $2$; no roots exist.
+
+(b) $\mathbf{L} = (-4, 0, 0)$, $\mathbf{d} \cdot \mathbf{L} = -4$, $|\mathbf{L}|^2 = 16$, $\Delta = 16 - (16 - 1) = 1$. Roots: $-4 \pm 1 = \mathbf{-5, -3}$. Both negative: the sphere is entirely behind the ray's origin. **Miss** (for this ray), whatever the geometry ahead of the camera might do.
+
+(c) $\mathbf{L} = \mathbf{0}$, $\Delta = 0 - (0 - 4) = 4$. Roots: $\pm 2$. The smallest *positive* root is $\mathbf{t = 2}$ — the exit surface. Starting inside does not break the test; the rule "smallest positive root" already handles it, and the shading normal there points inward-facing (flagged by the sign of the hit, lesson 30's two-sided handling).
+
+Three verdicts from one quadratic, before any picture is drawn: negative discriminant, negative roots, positive root. Most ray-tracer bugs in this code are sign bugs in exactly these three branches.
 
 ## Acceleration structures
 <!-- bite: efb43d15-264f-4e86-8bac-012f3e8b5b84 -->
@@ -60,6 +143,28 @@ $$\text{cost} = \frac{A_L}{A}n_L + \frac{A_R}{A}n_R$$
 
 **Two-level structures** — a bottom-level BVH per mesh, a top-level BVH over instances. **Move an object and you only update the top level**, which is what makes animation affordable. **This is exactly what the hardware APIs expose** (BLAS/TLAS in DXR and Vulkan RT).
 
+## Worked example 3: pricing three BVH splits
+<!-- bite: cf2df33e-9de6-442a-9757-c095870ec05b -->
+
+**Formula.** $\text{cost} = \dfrac{A_L}{A} n_L + \dfrac{A_R}{A} n_R$ for a split into left/right children of a parent box with surface area $A$.
+
+**Knowns:** parent area $A = 100$, holding $100$ objects. Split 1: $A_L = 20$, $n_L = 10$; $A_R = 80$, $n_R = 90$. Split 2: $A_L = A_R = 50$, $n_L = n_R = 50$. Split 3: $A_L = 10$, $n_L = 40$; $A_R = 90$, $n_R = 60$.
+
+**Unknowns:** the cost of each split $= ?$; which split SAH chooses $= ?$
+
+![Surface area heuristic costs for splitting a box of area 100. Split 1 areas 20 and 80 with 10 and 90 objects costs 74. Split 2 areas 50 and 50 with 50 objects each costs 50 and wins. Split 3 areas 10 and 90 costs 58](images/part2-ray-sah.svg)
+
+## Worked example 3 continued: the even split wins here
+<!-- bite: 4f80e2c6-c109-4bbe-bad8-6489e34e5db7 -->
+
+**Put in the values.** Split 1: $\frac{20}{100} \times 10 + \frac{80}{100} \times 90 = 2 + 72 = \mathbf{74}$.
+
+Split 2: $\frac{50}{100} \times 50 + \frac{50}{100} \times 50 = 25 + 25 = \mathbf{50}$.
+
+Split 3: $\frac{10}{100} \times 40 + \frac{90}{100} \times 60 = 4 + 54 = \mathbf{58}$.
+
+SAH chooses **split 2** (cost $50$). Note split 1's trap: its small child is cheap, but a random ray is four times likelier to enter the big child, where $90$ objects wait — the area weighting is the probability a ray ever pays the count. Where objects cluster, SAH's winner is usually the unequal split that isolates the cluster into a small-area box; here the objects are spread evenly, so the even split prices best.
+
 ## Whitted ray tracing
 <!-- bite: a9477bb3-c570-4162-912c-87915c0998a3 -->
 
@@ -77,6 +182,49 @@ trace(ray):
 **Gives you sharp reflections, sharp refractions and hard shadows** — the classic chrome-spheres-and-checkerboard look, and that aesthetic is a direct consequence of the algorithm's limitations.
 
 **What it can't do:** soft shadows, glossy reflections, colour bleeding, caustics — **anything requiring an *integral* rather than a single ray.** It samples one direction where physics integrates over many.
+
+## Worked example 4: shading the hit, then its shadow ray
+<!-- bite: 94f279f6-6faa-45cb-bb1b-544f8cb4b00d -->
+
+**Formula.** Hit normal $\mathbf{n} = \frac{\mathbf{p} - \mathbf{c}}{r}$ for a sphere; diffuse from lesson 30, $L_o = \frac{\rho}{\pi} L_i \max(0, \mathbf{n} \cdot \mathbf{l})$; then the shadow test — any hit with $t > 0$ on the ray from $\mathbf{p}$ toward the light zeroes the direct term.
+
+**Knowns:** worked example 1's hit, $\mathbf{p} = (0, 1, 5)$ on centre $(0, 1, 7)$, $r = 2$. A light straight back along $-z$: $\mathbf{l} = (0, 0, -1)$, $L_i = \pi$ white. Albedo $\rho = (0.5, 0.25, 0)$. A blocker sphere centred $(0, 1, 1)$, $r = 0.5$, sits between the point and the light.
+
+**Unknowns:** $\mathbf{n}$ and $\mathbf{n} \cdot \mathbf{l} = ?$; unshadowed diffuse $= ?$; shadow-ray roots $= ?$; final direct light $= ?$
+
+## Worked example 4 continued: perfect diffuse, zeroed by one ray
+<!-- bite: a737e4ae-ce1e-42ad-932b-2f3952fc85d0 -->
+
+**Put in the values.** Normal: $\mathbf{n} = \frac{(0,1,5) - (0,1,7)}{2} = \mathbf{(0, 0, -1)}$. Dot with the light direction: $(0,0,-1) \cdot (0,0,-1) = \mathbf{1}$ — head-on, the brightest possible Lambert term: $\frac{\rho}{\pi} \times \pi \times 1 = \rho = (0.5, 0.25, 0)$ if unshadowed.
+
+Shadow ray: origin $\mathbf{p}$, direction $(0, 0, -1)$, against the blocker $\mathbf{L} = (0,1,1) - (0,1,5) = (0, 0, -4)$. $\mathbf{d} \cdot \mathbf{L} = 4$, $|\mathbf{L}|^2 = 16$, $\Delta = 16 - (16 - 0.25) = 0.25$. Roots: $4 \pm 0.5 = \mathbf{3.5,\ 4.5}$. A positive root exists: **blocked**.
+
+Final direct light: $\mathbf{0}$. The most favourable diffuse geometry in the scene, erased by one $0.5$-radius sphere that a rasteriser's fragment could not have known about — lesson 25's global-versus-local trade, in one hit point.
+
+## Seeing worked example 4
+<!-- bite: b9286af0-fb60-4135-9bce-4283c16a5634 -->
+
+![Shading a hit point and testing its shadow. The ray hits (0, 1, 5) with normal (0, 0, -1) facing the light head-on: dot 1, diffuse would be the full albedo. But a blocker sphere at (0, 1, 1) radius 0.5 sits on the shadow ray at t = 3.5, so the point is in shadow and direct light contributes 0](images/part2-ray-shading-hit.svg)
+
+The green normal and the orange shadow ray are the same line here — head-on light — which is why the blocker, sitting on that line, zeroes a dot product of exactly $1$.
+
+## Worked example 5: counting the Whitted recursion tree
+<!-- bite: 990b1c1f-c422-46de-932a-eafc33619cd0 -->
+
+**Formula.** Each `trace` call on a hit spawns two recursive calls (reflected, refracted) until the depth cap: calls at depth $d$ are $2^d$ (one surface type assumed throughout, for counting).
+
+**Knowns:** the pseudocode above with a depth cap where `depth > max` returns $0$; take $\text{max} = 2$. Every hit is both reflective and transparent, so every call spawns both children.
+
+**Unknowns:** calls at depths $0, 1, 2 = ?$; total calls $= ?$; calls if the cap rose to $3 = ?$
+
+![Whitted recursion counted with a depth cap of 2. Depth 0: the primary ray, 1 call. Depth 1: reflected and refracted rays from the mirror hit, 2 calls. Depth 2: each spawns two more, 4 calls, then the cap stops recursion. 7 trace calls in all, shadow rays excluded](images/part2-ray-recursion.svg)
+
+## Worked example 5 continued: seven calls at cap two
+<!-- bite: b6daf988-9676-4113-ac78-aa6b4f0aaba2 -->
+
+**Put in the values.** Depth $0$: the camera ray: $\mathbf{1}$ call. Depth $1$: reflect + refract: $\mathbf{2}$. Depth $2$: each of those spawns two: $\mathbf{4}$. Total: $1 + 2 + 4 = \mathbf{7}$ trace calls (shadow rays per light are *inside* each call and not counted here).
+
+Raise the cap to $3$ and depth $3$ adds $8$: $15$ calls. The tree doubles per level, which is why Whitted renderers needed the depth cap at all — and why path tracing's one-random-child-per-bounce (next bite) replaced the doubling tree with a single path, paying in noise instead of in calls.
 
 ## Path tracing
 <!-- bite: 1584279d-bc1c-4530-b390-ddd1753cdd89 -->
@@ -225,6 +373,33 @@ Measured, not assumed: 400 runs at each sample count, each estimating how much o
 
 **Start with a CPU path tracer.** *Ray Tracing in One Weekend* is genuinely a weekend, produces a real image, and teaches the whole structure before any API complexity.
 
+## Common pitfalls
+<!-- bite: 940f9df2-b761-4483-abd9-93dbf532ca62 -->
+
+1. **Taking the larger root as the hit.** The visible hit is the smallest *positive* root (worked example 1: $t = 3$, not $7$). The far root is the exit — shading it puts the surface on the inside of the sphere.
+2. **Forgetting $t > 0$.** A sphere behind the camera still has roots (worked example 2b: $-5, -3$). Accepting negative $t$ draws geometry behind you into the image.
+3. **Self-intersection acne.** A shadow ray starting exactly on its surface re-hits it through floating-point error — speckled dark spots everywhere. Offset the origin along the normal, or use a minimum $t$.
+
+## Common pitfalls: sampling
+<!-- bite: 1f32220c-fdf3-4680-ba3d-1d0b9ca23be2 -->
+
+4. **Hard depth caps in path tracing.** A fixed cap biases the result dark (long paths truncated, not terminated fairly). Russian roulette terminates probabilistically and stays unbiased.
+5. **Skipping next event estimation.** Without it, a small bright light is hit by chance almost never, and the image is black or uselessly noisy no matter the sample count nearby.
+6. **Tracing in display space.** Work in linear HDR and tone map at the end (lesson 30). Averaging sRGB values through bounces compounds the gamma error worked example 5 of lesson 30 priced at $2.3\times$.
+
+## Limits: one ray against an integral
+<!-- bite: 7c1ff27a-615b-407a-b6ed-2426579e1fd8 -->
+
+- **Whitted samples one direction where physics integrates.** Soft shadows, glossy transport and colour bleeding are integrals over direction; a single reflected ray cannot represent them, only sharp mirror answers.
+- **Path tracing converges as $1/\sqrt{N}$.** Halving noise costs $4\times$ the samples (lesson 25); denoising buys the rest back at the price of ghosting and blurred detail.
+- **Acceleration is not free either.** BVHs cost build time and memory, and dynamic scenes pay refit or rebuild per frame — the log factor is bought with engineering, not given.
+
+## Practice — independent tasks
+<!-- bite: d4c22c1d-8b52-434c-ace1-22d4ea43f179 -->
+
+1. **A sphere dead ahead** — $\mathbf{o} = (0,0,0)$, $\mathbf{d} = (1,0,0)$, centre $(5,0,0)$, $r = 1$. **Done when** $\Delta = 25 - (25 - 1) = 1$ and the hit is $t = 4$ at $(4,0,0)$, the far root $6$ discarded.
+2. **Price two more splits** — parent area $200$. Split X: areas $40/160$, objects $20/180$. Split Y: areas $100/100$, objects $100/100$. **Done when** X costs $0.2 \times 20 + 0.8 \times 180 = 148$, Y costs $100$, and Y wins.
+
 ## Check your understanding
 <!-- bite: 3d04e247-02c6-4111-a54e-6b9812b50875 -->
 
@@ -288,6 +463,56 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 9eea71d4-d20e-4e21-a437-e554150c5654 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="79b32ca5" answer="7" -->
+   Ray $\mathbf{o} = (0,0,0)$, $\mathbf{d} = (1,0,0)$ against a sphere centre $(10,0,0)$, $r = 3$. What is the hit $t$?
+
+   <details><summary>Answer</summary>
+
+   $\mathbf{L} = (10,0,0)$, $\Delta = 100 - (100 - 9) = 9$, roots $10 \pm 3 = 7, 13$. Smallest positive: **7**.
+
+   </details>
+
+2. <!-- q: exact id="17bcd0b4" answer="-21" -->
+   Same ray against centre $(4,5,0)$, $r = 2$. What is the discriminant $\Delta = (\mathbf{d} \cdot \mathbf{L})^2 - (|\mathbf{L}|^2 - r^2)$, and hence the verdict?
+
+   <details><summary>Answer</summary>
+
+   $\mathbf{d} \cdot \mathbf{L} = 4$, $|\mathbf{L}|^2 = 41$: $\Delta = 16 - (41 - 4) = \mathbf{-21}$. Negative — a miss; the ray passes $5$ units from the centre, outside $r = 2$.
+
+   </details>
+
+3. <!-- q: exact id="40b129d9" answer="0.6" -->
+   A hit has normal $\mathbf{n} = (0,0,-1)$ and light direction $\mathbf{l} = (0,0,-1)$. Albedo red channel $0.6$, $L_i = \pi$ white, no blocker. What is the red diffuse term?
+
+   <details><summary>Answer</summary>
+
+   Dot $= 1$, so red $= \frac{0.6}{\pi} \times \pi \times 1 = 0.6$ — full albedo, head-on.
+
+   </details>
+
+4. <!-- q: exact id="a7e6afa9" answer="65" -->
+   SAH: parent area $100$. A split gives $A_L = 25$, $n_L = 20$; $A_R = 75$, $n_R = 80$. What is the cost?
+
+   <details><summary>Answer</summary>
+
+   $\frac{25}{100} \times 20 + \frac{75}{100} \times 80 = 5 + 60 = 65$.
+
+   </details>
+
+5. <!-- q: exact id="f75e4f68" answer="15" -->
+   A Whitted tree spawns reflect and refract children per call, capped at depth $3$ (depths $0$–$3$). How many trace calls in total?
+
+   <details><summary>Answer</summary>
+
+   Per depth: $1, 2, 4, 8$. Total $1 + 2 + 4 + 8 = 15$ calls — the doubling tree the cap exists to stop.
+
+   </details>
+
 ---
 
 ## Before moving on
@@ -306,4 +531,4 @@ Every picture so far has been one still frame. **Next:** [[computer-graphics/34-
 ## About this lesson
 <!-- bite: de9de8ee-fa49-4299-9c98-8d4708a2e810 -->
 
-**Level:** Advanced. **Covers:** Solving light transport properly. BVHs, Monte Carlo, and why the image is noisy.
+**Level:** Advanced. **Covers:** Solving light transport properly. BVHs, Monte Carlo, and why the image is noisy, in five worked examples (a 3D ray–sphere hit at $t = 3$; miss, behind-camera and inside-origin cases read off the discriminant and root signs; three SAH splits priced at $74$, $50$ and $58$; a hit point shaded head-on then shadowed by a blocker at $t = 3.5$ on its shadow ray; the Whitted recursion tree counted at $7$ calls under a depth cap of $2$), each pictured in `scripts/diagrams/cg_part2.py` (`ray_sphere_hit`, `ray_sphere_cases`, `ray_sah_cost`, `ray_shading_hit`, `ray_recursion_count`). Brought to standard: Before you start, an everyday picture, numbered terms, pitfalls and limits, and the quiz taken from 5 to 10 questions with a worked-problems set.

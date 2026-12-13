@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>Barycentric colour at pixel centre (1.5, 1.5) in the triangle (0, 0), (6, 0), (0, 6) with red, green and blue corners. The weights are 0.5 for A, 0.25 for B and 0.25 for C, so the colour is (127.5, 63.75, 63.75): half-strength red with quarter green and blue</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.0" y1="330.0" x2="168.0" y2="252.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="402.0" y1="330.0" x2="168.0" y2="252.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="90.0" y1="18.0" x2="168.0" y2="252.0" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M 90.0 330.0 L 402.0 330.0 L 90.0 18.0 Z" stroke="#1f2933" stroke-width="2.5" fill="none"/>
+<circle cx="90.0" cy="330.0" r="8" fill="#dc2626" stroke="none"/>
+<text x="82.0" y="354.0" font-size="12.5" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">A (0,0) red</text>
+<circle cx="402.0" cy="330.0" r="8" fill="#059669" stroke="none"/>
+<text x="412.0" y="340.0" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">B (6,0) green</text>
+<circle cx="90.0" cy="18.0" r="8" fill="#2563eb" stroke="none"/>
+<text x="104.0" y="38.0" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">C (0,6) blue</text>
+<circle cx="168.0" cy="252.0" r="8" fill="#1f2933" stroke="none"/>
+<text x="182.0" y="238.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P (1.5, 1.5)</text>
+<text x="450.0" y="90.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">weights from the edge functions:</text>
+<text x="450.0" y="126.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">λ_A = 18/36 = 0.5</text>
+<text x="450.0" y="158.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">λ_B = 9/36 = 0.25</text>
+<text x="450.0" y="190.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">λ_C = 9/36 = 0.25</text>
+<text x="450.0" y="222.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">sum = 1.0</text>
+<text x="450.0" y="254.0" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">colour = (127.5, 63.75, 63.75)</text>
+<rect x="450.0" y="300.0" width="150.0" height="46.0" fill="#804040" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="525.0" y="322.0" font-size="11.5" fill="white" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">the blended swatch</text>
+</svg>

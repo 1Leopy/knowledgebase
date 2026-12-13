@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="780" height="430" role="img">
+<title>One point through the whole transform pipeline. Model point (1, 1, 0) by M translated (1, 0, -2) gives world (2, 1, -2). By V translated (0, 0, -2) gives view (2, 1, -4). Projection with 90 degree field of view, aspect 2, near 1, far 11 gives clip (1, 1, 2.6, 4). Dividing by w = 4 gives NDC (0.25, 0.25, 0.65). The 800 by 600 viewport maps that to pixel (500, 375) from the bottom-left</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="25.0" y="60.0" width="238.0" height="74.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="144.0" y="92.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">model</text>
+<text x="144.0" y="114.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(1, 1, 0, 1)</text>
+<line x1="265.0" y1="97.0" x2="279.0" y2="97.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="279.0" y1="97.0" x2="270.0" y2="92.7" stroke="#1f2933" stroke-width="2"/>
+<line x1="279.0" y1="97.0" x2="270.0" y2="101.3" stroke="#1f2933" stroke-width="2"/>
+<rect x="281.0" y="60.0" width="238.0" height="74.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="400.0" y="92.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">M: translate</text>
+<text x="400.0" y="114.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(1, 0, −2)</text>
+<line x1="521.0" y1="97.0" x2="535.0" y2="97.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="535.0" y1="97.0" x2="526.0" y2="92.7" stroke="#1f2933" stroke-width="2"/>
+<line x1="535.0" y1="97.0" x2="526.0" y2="101.3" stroke="#1f2933" stroke-width="2"/>
+<rect x="537.0" y="60.0" width="238.0" height="74.0" fill="#059669" stroke="#059669" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="656.0" y="92.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">world</text>
+<text x="656.0" y="114.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(2, 1, −2, 1)</text>
+<line x1="656.0" y1="136.0" x2="656.0" y2="176.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="656.0" y1="176.0" x2="660.3" y2="167.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="656.0" y1="176.0" x2="651.7" y2="167.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="25.0" y="180.0" width="238.0" height="74.0" fill="#059669" stroke="#059669" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="144.0" y="212.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">V: translate</text>
+<text x="144.0" y="234.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(0, 0, −2)</text>
+<line x1="265.0" y1="217.0" x2="279.0" y2="217.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="279.0" y1="217.0" x2="270.0" y2="212.7" stroke="#1f2933" stroke-width="2"/>
+<line x1="279.0" y1="217.0" x2="270.0" y2="221.3" stroke="#1f2933" stroke-width="2"/>
+<rect x="281.0" y="180.0" width="238.0" height="74.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="400.0" y="212.0" font-size="13" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">view</text>
+<text x="400.0" y="234.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(2, 1, −4, 1)</text>
+<line x1="521.0" y1="217.0" x2="535.0" y2="217.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="535.0" y1="217.0" x2="526.0" y2="212.7" stroke="#1f2933" stroke-width="2"/>
+<line x1="535.0" y1="217.0" x2="526.0" y2="221.3" stroke="#1f2933" stroke-width="2"/>
+<rect x="537.0" y="180.0" width="238.0" height="74.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="656.0" y="212.0" font-size="13" fill="#f59e0b" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P: fov 90°, aspect 2</text>
+<text x="656.0" y="234.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">near 1, far 11</text>
+<line x1="656.0" y1="256.0" x2="656.0" y2="296.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="656.0" y1="296.0" x2="660.3" y2="287.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="656.0" y1="296.0" x2="651.7" y2="287.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="25.0" y="300.0" width="238.0" height="74.0" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="144.0" y="332.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">clip</text>
+<text x="144.0" y="354.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">(1, 1, 2.6, 4)</text>
+<line x1="265.0" y1="337.0" x2="279.0" y2="337.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="279.0" y1="337.0" x2="270.0" y2="332.7" stroke="#1f2933" stroke-width="2"/>
+<line x1="279.0" y1="337.0" x2="270.0" y2="341.3" stroke="#1f2933" stroke-width="2"/>
+<rect x="281.0" y="300.0" width="238.0" height="74.0" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="400.0" y="332.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">divide by w=4</text>
+<text x="400.0" y="354.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">NDC (0.25, 0.25, 0.65)</text>
+<line x1="521.0" y1="337.0" x2="535.0" y2="337.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="535.0" y1="337.0" x2="526.0" y2="332.7" stroke="#1f2933" stroke-width="2"/>
+<line x1="535.0" y1="337.0" x2="526.0" y2="341.3" stroke="#1f2933" stroke-width="2"/>
+<rect x="537.0" y="300.0" width="238.0" height="74.0" fill="#dc2626" stroke="#dc2626" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="656.0" y="332.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">viewport 800×600</text>
+<text x="656.0" y="354.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">pixel (500, 375)</text>
+<text x="390.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">x and y both pass the clip test: 1 ≤ w = 4, and z: 2.6 ≤ 4</text>
+</svg>

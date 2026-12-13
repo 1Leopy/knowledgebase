@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img">
+<title>Semi-implicit against explicit Euler dropping from rest at height 10 with dt = 0.5 seconds, gravity 9.81. Semi-implicit updates velocity first: after 1 second height 2.64. Explicit moves with the old velocity: height 7.55 after 1 second, one whole step behind</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="100.0" y1="80.0" x2="100.0" y2="360.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="100.0" y1="320.0" x2="560.0" y2="320.0" stroke="#1f2933" stroke-width="2"/>
+<text x="530.0" y="342.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">ground y=0</text>
+<path d="M 100.0 80.0 L 200.0 138.9 L 300.0 256.6" stroke="#2563eb" stroke-width="3" fill="none"/>
+<circle cx="100.0" cy="80.0" r="7" fill="#2563eb" stroke="none"/>
+<text x="112.0" y="70.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">y=10</text>
+<circle cx="200.0" cy="138.9" r="7" fill="#2563eb" stroke="none"/>
+<text x="212.0" y="128.9" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">y=7.5475</text>
+<circle cx="300.0" cy="256.6" r="7" fill="#2563eb" stroke="none"/>
+<text x="312.0" y="246.6" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">y=2.6425</text>
+<text x="316.0" y="260.6" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">semi-implicit: v first, then move</text>
+<path d="M 100.0 80.0 L 200.0 80.0 L 300.0 138.9" stroke="#dc2626" stroke-width="3" fill="none"/>
+<circle cx="100.0" cy="80.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="112.0" y="70.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">y=10</text>
+<circle cx="200.0" cy="80.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="212.0" y="70.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">y=10</text>
+<circle cx="300.0" cy="138.9" r="7" fill="#dc2626" stroke="none"/>
+<text x="312.0" y="128.9" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">y=7.5475</text>
+<text x="316.0" y="142.9" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">explicit: move with old v</text>
+<text x="300.0" y="42.0" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">dt = 0.5 s: visibly coarse, which is the point</text>
+</svg>

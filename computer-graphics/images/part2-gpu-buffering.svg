@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>Buffer cycling with the GPU two frames behind. With three copies, frames 0 to 5 cycle copies A, B, C, A, B, C while the GPU still reads the frame two back: every write lands on a copy whose frame is finished. With two copies, frame 4 would overwrite copy A while the GPU still reads frame 2 from it</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="80.0" y="70.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">triple buffering (N=3, lag 2):</text>
+<rect x="80.0" y="100.0" width="84.0" height="64.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="122.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">frame 0</text>
+<text x="122.0" y="150.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">copy A</text>
+<rect x="180.0" y="100.0" width="84.0" height="64.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="222.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">frame 1</text>
+<text x="222.0" y="150.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">copy B</text>
+<rect x="280.0" y="100.0" width="84.0" height="64.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="322.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">frame 2</text>
+<text x="322.0" y="150.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">copy C</text>
+<rect x="380.0" y="100.0" width="84.0" height="64.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="422.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">frame 3</text>
+<text x="422.0" y="150.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">copy A</text>
+<rect x="480.0" y="100.0" width="84.0" height="64.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="522.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">frame 4</text>
+<text x="522.0" y="150.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">copy B</text>
+<rect x="580.0" y="100.0" width="84.0" height="64.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.8" fill-opacity="0.13"/>
+<text x="622.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">frame 5</text>
+<text x="622.0" y="150.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">copy C</text>
+<text x="80.0" y="204.0" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">CPU writes frame f into copy f mod 3; GPU at that moment reads frame f−2: different copy, safe</text>
+<text x="80.0" y="240.0" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">double buffering (N=2) fails at frame 4: copy A still holds frame 2, still being read</text>
+<text x="80.0" y="276.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">rule: copies needed = GPU lag + 1; fences tell the CPU when a copy is free</text>
+</svg>

@@ -4,7 +4,18 @@ id: 48d51794-ad68-45a6-b80e-483c713577ac
 
 # The GPU Graphics Pipeline
 
-The GPU pipeline is the series of stages a graphics card runs to turn 3D shapes into a picture.
+Lessons 28–31 ran the steps one at a time. How does a card run them all at once? That is the GPU pipeline.
+
+## Before you start
+<!-- bite: e60d4fdf-2220-4f74-8120-569857dd8f85 -->
+
+You go through the stages in order across the last four lessons: transforms producing clip space ([[computer-graphics/28-the-transform-pipeline|lesson 28]]), rasterisation producing fragments ([[computer-graphics/29-rasterisation|lesson 29]]), shading and texturing colouring them ([[computer-graphics/30-shading-and-lighting|lesson 30]], [[computer-graphics/31-textures-and-sampling|lesson 31]]). The hardware underneath — warps, occupancy, memory — is [[gpu-and-parallel-computing/02-gpu-architecture|GPU Architecture]], and compute shaders reuse the model from [[gpu-and-parallel-computing/03-the-programming-model|The Compute Programming Model]].
+
+**After this lesson you will be able to:**
+1. Trace one mesh through every stage, stating the invocation count at the programmable stages.
+2. Decide, from a resolution-halving test with numbers, whether a frame is CPU-bound or GPU-bound.
+3. Cost a divergent warp and a badly-staged calculation in lost instructions and extra invocations.
+4. Show, frame by frame, how many buffer copies a given GPU lag requires.
 
 ## What the GPU graphics pipeline is
 <!-- bite: 1914452a-0726-4100-a446-97c6eabaf7b4 -->
@@ -12,6 +23,29 @@ The GPU pipeline is the series of stages a graphics card runs to turn 3D shapes 
 The GPU graphics pipeline is the series of stages a graphics card runs to turn 3D shapes into a finished picture, some fixed and some that programmers write themselves. Every game on a phone, console or PC goes through this pipeline for every frame it shows.
 
 Next: the stages, in order.
+
+## Think of it like this
+<!-- bite: ea56eae9-849a-46df-89c4-3fcecd3bdc31 -->
+
+A restaurant kitchen on a Friday night: a prep cook portions ingredients (vertex stage), pass-throughs move plates along (fixed-function stages), and the grill station finishes each plate to order (fragment stage). Thousands of plates flow at once, each station working on different plates in parallel, and the order ticket — the draw call — is what the front of house hands over. The pipeline is that kitchen: stages in a fixed order, each stage massively parallel, plates (vertices, then fragments) streaming through.
+
+**Where the analogy stops working.** A kitchen's stations are synchronous — a plate moves only when the next station is free. The GPU pipeline is not: the CPU writes orders several frames ahead while the card is still cooking earlier ones, which is why buffering and fences (worked example 4) exist at all.
+
+## Terms used in the GPU pipeline
+<!-- bite: f73cdbfc-47da-4861-80ce-f23887838910 -->
+
+1. **Pipeline stage**: This is one step every vertex or fragment passes through, in a fixed order. Some stages are programmable (shaders you write); the rest are fixed-function (stages you only configure).
+2. **Vertex shader**: This is the programmable stage running once per vertex, transforming it to clip space and passing attributes onward.
+3. **Fragment shader**: This is the programmable stage running once per covered fragment, computing its colour — where shading and texturing happen, and usually where the time goes.
+4. **Draw call**: This is one instruction from the CPU telling the GPU to render a batch of primitives with a bound pipeline state. Thousands per frame usually means CPU-bound.
+
+## Terms used in the GPU pipeline: concurrency
+<!-- bite: 4c5da082-ba0c-4a62-9d2a-4916a65c8d2d -->
+
+5. **Warp**: This is the group of threads (32 lanes on NVIDIA hardware) executing one instruction together. Divergent branches serialise both paths through the warp.
+6. **Fence**: This is a CPU–GPU synchronisation point: the CPU waits, via a fence, until the GPU has finished work touching a resource.
+7. **Barrier**: This is a GPU-side ordering declaration that a resource's layout or access pattern is changing, so caches flush and prior writes complete before the new use.
+8. **Compute shader**: This is a general-purpose GPU kernel with no graphics pipeline around it — the CUDA-style model inside the same API, used for post-processing, particles, culling and physics.
 
 ## The stages
 <!-- bite: 338491f5-8387-468a-a890-1aeac19d8053 -->
@@ -30,6 +64,33 @@ Next: the stages, in order.
 **Geometry shader** — can emit new primitives. **Flexible and slow on most hardware** — it serialises output ordering. **Compute shaders are almost always the better answer**, and GS is essentially deprecated in practice.
 
 **Tessellation** — subdivide patches on-GPU. Useful for displacement and terrain; largely superseded by mesh shaders and by Nanite-style approaches.
+
+## Worked example 1: one cube through every stage
+<!-- bite: 2b5d8aec-2b28-4ef0-aa98-9fae99f4dbaf -->
+
+**Formula.** Vertex-shader invocations $=$ stored vertices (indexed sharing means a shared vertex transforms once). Fragment-shader invocations $=$ covered fragments $=$ triangles $\times$ fragments per triangle, after clipping and culling.
+
+**Knowns:** the cube of lesson 26, worked example 3: stored with attributes split, $24$ vertices, $12$ triangles. Suppose it projects small: every triangle covers $21$ pixel centres (the count from lesson 29's filled triangle). Assume every triangle passes clipping and back-face culling.
+
+**Unknowns:** vertex-shader invocations $= ?$; fragments produced $= ?$; fragment-shader invocations $= ?$
+
+## Worked example 1 continued: 24 into the front, 252 out of the back
+<!-- bite: b7211515-01c0-4228-b3fe-9c19d6f9185d -->
+
+**Put in the values.** Vertex shader: once per stored vertex $= \mathbf{24}$ invocations. (Non-indexed storage would have made it $36$ before the vertex cache — lesson 26's counts again.)
+
+Fixed-function clip/cull: $12$ triangles in, $12$ out by assumption. Rasteriser: $12 \times 21 = \mathbf{252}$ fragments.
+
+Fragment shader: once per fragment $= \mathbf{252}$ invocations, each then facing the fixed-function depth test.
+
+The expansion is the pipeline's character in miniature: $24$ units of vertex work become $252$ units of fragment work, a $10.5\times$ growth for this small cube — and for a screen-filling triangle the growth is $50000$ fragments from $3$ vertices (worked example 3). Where a calculation belongs in the pipeline is decided by which side of that expansion it sits on.
+
+## Seeing worked example 1
+<!-- bite: 182c967a-5ad5-4dbd-83df-0ece8dd36527 -->
+
+![One indexed cube traced through the pipeline stages. The vertex shader runs once per stored vertex: 24 invocations for the 24 attribute-split corners. Clipping passes all 12 triangles (assumed). The rasteriser produces 21 fragments per triangle, 252 in all, and the fragment shader runs once per fragment: 252 invocations](images/part2-gpu-stage-trace.svg)
+
+Blue and orange boxes are stages you program; grey ones you configure. The fixed-function middle is where $12$ triangles become $252$ fragments — the expansion no shader code controls, only feeds.
 
 ## Compute shaders
 <!-- bite: f28768c8-6824-4087-a809-558e49da71dc -->
@@ -77,7 +138,7 @@ Next: the stages, in order.
 ## Shading languages
 <!-- bite: 32dd7c0a-5311-4079-a7ec-22bba1905cb0 -->
 
-**GLSL** (OpenGL/Vulkan), **HLSL** (D3D, and increasingly everywhere), **WGSL** (WebGPU), **MSL** (Metal). **All C-like, and mutually translatable** via SPIR-V and tools like SPIRV-Cross.
+**GLSL** (OpenGL/Vulkan), **HLSL** (D3D, and increasingly everywhere), **WGSL** (WebGPU), **MSL** (Metal). **All C-like, and mutually translatable** via `SPIR-V` and tools like `SPIRV-Cross`.
 
 ```glsl
 // vertex
@@ -103,12 +164,50 @@ void main() { colour = vec4(1.0, 0.5, 0.2, 1.0); }
 
 **Avoid `discard`** — it disables early-Z. → [[computer-graphics/29-rasterisation|Early-Z]]
 
+## Worked example 2: what a divergent warp costs
+<!-- bite: 98ae6cbb-f66b-48e1-86b2-6290d78c355d -->
+
+**Formula.** A warp executes an instruction for the whole warp. If any lane takes path B, the warp executes path A *and* path B serially, with inactive lanes masked off: cost $=$ instructions$_A +$ instructions$_B$, however few lanes take B.
+
+**Knowns:** a branch where path A is $10$ instructions and path B is $6$. Case 1: all $32$ lanes take A. Case 2: $31$ lanes take A, $1$ takes B.
+
+**Unknowns:** warp cost in each case $= ?$; lane efficiency on path B in case 2 $= ?$
+
+![Warp divergence costs. All 32 threads take path A: 10 instructions per warp. One thread takes path B as well: the warp executes A then B, 16 instructions, with one thread active on B: 1 of 32 lanes useful there. Uniform branches cost only the taken path](images/part2-gpu-warp-divergence.svg)
+
+## Worked example 2 continued: one lane spends sixteen instructions
+<!-- bite: f7efe516-b478-4eb0-bec7-5fd35d1210ae -->
+
+**Put in the values.** Case 1: all lanes agree, only path A executes: $\mathbf{10}$ instructions per warp.
+
+Case 2: path A runs with $31$ lanes active, then path B runs with $1$ lane active: $10 + 6 = \mathbf{16}$ instructions — $60\%$ more time to serve one lane's branch. On path B itself, lane efficiency is $1/32 = \mathbf{3.125\%}$: thirty-one lanes masked off, idle.
+
+Worst case is a checkerboard branch (half the lanes each way): both paths run in full, every time, for a branch that a uniform condition — same for the whole draw — would cost at the taken path alone. That is the whole content of "avoid divergent branches": not that branches are expensive, but that disagreement inside a warp serialises.
+
 ## More shader performance rules
 <!-- bite: 48166ad0-ccd6-4a8d-b124-5c8d09e3e6ae -->
 
 **Prefer built-ins** (`dot`, `mix`, `clamp`, `fma`) — they map to single instructions.
 
 **Do work at the coarsest useful stage.** Per-object uniform > per-vertex > per-fragment. **Moving a calculation from the fragment shader to the vertex shader can be a 100× reduction in how often it runs.**
+
+## Worked example 3: the same work, three stages
+<!-- bite: 2376e45a-e438-4762-9d8b-4a3313b535fc -->
+
+**Formula.** Invocations: per-object uniform $= 1$ per draw; vertex shader $=$ vertices; fragment shader $=$ covered fragments. Ratio between stages is the invocation count ratio.
+
+**Knowns:** one large triangle with $3$ vertices, rasterising to $50000$ fragments.
+
+**Unknowns:** invocations if a calculation runs per-object, per-vertex, per-fragment $= ?$; the fragment-to-vertex ratio $= ?$
+
+![Invocation counts for one big triangle covering 50000 fragments. Work moved to the vertex shader runs 3 times, once per vertex. The same work in the fragment shader runs 50000 times, once per fragment: over sixteen thousand times as often](images/part2-gpu-stage-work.svg)
+
+## Worked example 3 continued: 3 against 50000
+<!-- bite: c50ea7d3-45d0-4142-a252-a9e545168671 -->
+
+**Put in the values.** Per-object: $\mathbf{1}$ invocation. Per-vertex: $\mathbf{3}$. Per-fragment: $\mathbf{50000}$.
+
+Ratio, fragment against vertex: $50000 / 3 \approx \mathbf{16667\times}$ more invocations — the "100× reduction" of the rule above is the modest version, for a triangle covering a few hundred fragments. The catch is in the saying: per-vertex work is then *interpolated* across the triangle, exact only for quantities linear in screen space (lesson 29's perspective correction aside). Moving work upstream buys the ratio and sells exactness; the art is knowing which calculations survive interpolation.
 
 ## Resource binding
 <!-- bite: 3e86aa0a-a7a5-4591-86e1-fda7a1ac1198 -->
@@ -151,6 +250,26 @@ void main() { colour = vec4(1.0, 0.5, 0.2, 1.0); }
 
 **Fences** — CPU waits for GPU completion. Use them to know when a frame's resources are reusable.
 
+## Worked example 4: how many buffer copies does the lag need?
+<!-- bite: 31979031-71a5-4625-939f-18dbc7ffd31a -->
+
+**Formula.** With $N$ copies cycled, frame $f$ writes copy $f \bmod N$ — the copy last used by frame $f - N$. The GPU, lagging $L$ frames behind, is still reading frame $f - L$. Safe exactly when $f - N < f - L$, i.e. $N > L$: copies needed $= L + 1$.
+
+**Knowns:** GPU lag $L = 2$ frames (it is working on frame $f - 2$ while the CPU records frame $f$). Try $N = 3$ copies, then $N = 2$.
+
+**Unknowns:** safe or not for each $N$, frame by frame $= ?$
+
+![Buffer cycling with the GPU two frames behind. With three copies, frames 0 to 5 cycle copies A, B, C, A, B, C while the GPU still reads the frame two back: every write lands on a copy whose frame is finished. With two copies, frame 4 would overwrite copy A while the GPU still reads frame 2 from it](images/part2-gpu-buffering.svg)
+
+## Worked example 4 continued: frame 4 is where double buffering breaks
+<!-- bite: c5dd9ba1-5c1d-485e-b0ab-f9d28c9dabe8 -->
+
+**Put in the values.** $N = 3$: frames $0,1,2,3,4,5$ write copies $A,B,C,A,B,C$. At frame $4$ the CPU reuses copy $A$, last holding frame $1$ — long finished (the GPU is on frame $2$). Every reuse is at distance $3 > L = 2$: **safe**.
+
+$N = 2$: copies cycle $A,B,A,B,A$. At frame $4$ the CPU writes copy $A$ again — which held frame $2$, the very frame the lagging GPU is still reading. **Corrupt frame**, intermittently, under load: the worst kind of bug to chase without this arithmetic.
+
+Rule: $N = L + 1$. The fences from the bite above are how the CPU *knows* the lagged frame has finished; the copy count is how far ahead it is allowed to run without waiting.
+
 ## Synchronisation: semaphores and more
 <!-- bite: 11b71dd3-0863-4a4b-ba56-64ec922b7a94 -->
 
@@ -179,6 +298,26 @@ void main() { colour = vec4(1.0, 0.5, 0.2, 1.0); }
 
 **Pipeline stalls** from synchronisation — visible on a timeline as GPU gaps.
 
+## Worked example 5: halving the resolution, reading the answer
+<!-- bite: 4888b0dc-e027-4f53-b05f-255ff68befcb -->
+
+**Formula.** Pixels scale with both dimensions: halving width *and* height quarters the fragment count. If fragments were the bottleneck, frame time falls with them; if the frame rate does not move, fragments were never the bottleneck.
+
+**Knowns:** a scene renders at $30$ fps at $1920 \times 1080$. You drop to $960 \times 540$ and measure $31$ fps.
+
+**Unknowns:** the pixel-count ratio $= ?$; CPU-bound or GPU-bound $= ?$
+
+![The resolution test. At 1920 by 1080 the frame rate is 30 fps over 2073600 pixels. Halving each dimension quarters the pixels to 518400, but the frame rate stays 30 fps. Fragment work quartered and nothing sped up, so the bottleneck is not the GPU fragments: it is the CPU submitting work](images/part2-gpu-resolution-test.svg)
+
+## Worked example 5 continued: quarter the pixels, same frame rate
+<!-- bite: 6fc726cd-ce43-4567-98c7-c6ef29dce7b7 -->
+
+**Put in the values.** Full: $1920 \times 1080 = 2073600$ pixels. Halved: $960 \times 540 = 518400$. Ratio: $2073600 / 518400 = \mathbf{4}$ — fragment work quartered.
+
+Frame rate: $30 \to 31$ fps, i.e. frame time $33.3 \to 32.3$ ms. If fragments were the bottleneck, frame time would have fallen toward a quarter ($120$ fps, or as far as the non-fragment remainder allows). It fell by $3\%$. Conclusion: **CPU-bound** — the bottleneck is ahead of the fragment shader entirely: draw-call count, state changes, driver submission. Optimising shaders here is wasted effort; batching, instancing and sorting draws by state (the practical notes) is the fix that moves the needle.
+
+Caveat, honestly: the test separates CPU-submission from fragment throughput. It does not split vertex-bound or bandwidth-bound GPU time from fragment time — only that the quartered quantity was innocent.
+
 ## Practical notes
 <!-- bite: e0d77281-fbc3-4619-bddd-9e2763a17615 -->
 
@@ -195,6 +334,33 @@ void main() { colour = vec4(1.0, 0.5, 0.2, 1.0); }
 **Use compute shaders** for anything that isn't literally rasterising triangles.
 
 **Read the validation layer output.** It is telling you about real bugs.
+
+## Common pitfalls
+<!-- bite: 53724a8c-25bf-498c-ac8c-e29346681601 -->
+
+1. **Optimising shaders while CPU-bound.** Worked example 5: if halving resolution does not move the frame rate, fragment work was innocent. Batch draws first; shader tuning second.
+2. **Per-fragment everything.** A calculation that could run per-object or per-vertex runs $50000$ times instead of $3$ on one big triangle (worked example 3). Stage placement is the cheapest optimisation there is.
+3. **Divergent branches on data.** A branch taken differently inside a warp serialises both paths (worked example 2). Uniform conditions are free; per-thread conditions are priced by the worse path plus the better one.
+
+## Common pitfalls: synchronisation
+<!-- bite: 50b63301-553b-4890-a1f6-e6809c36d2db -->
+
+4. **Writing a buffer the GPU is still reading.** With $N$ copies and lag $L$, safety needs $N > L$ (worked example 4). Double buffering under a 2-frame lag corrupts intermittently — exactly when the scene gets busy.
+5. **Skipping barriers and validation.** A missing barrier is a race that can pass on one vendor and corrupt on another. Validation layers on in development, always.
+6. **Reaching for `discard` casually.** It disables early-Z (lesson 29), so hidden fragments run the full shader. Alpha testing is sometimes worth it; it is never free.
+
+## Limits: what the pipeline cannot hide
+<!-- bite: ce82fe65-6368-4386-91e7-c5c780983bd8 -->
+
+- **The stages are a one-way stream.** A fragment cannot feed back into the vertex stage of the same draw; feedback needs a new pass, which is why compute shaders and multi-pass designs exist around the pipeline's edges.
+- **Explicit APIs charge their verbosity upfront.** Vulkan's $\sim$1000-line triangle buys predictable performance and multi-threaded recording; for learning, that overhead teaches the API, not the graphics.
+- **The resolution test has one bit of information.** It separates submission-bound from fragment-bound and nothing finer: vertex-bound, bandwidth-bound and stall-bound frames all answer "unchanged" to halved pixels and need their own measurements.
+
+## Practice — independent tasks
+<!-- bite: 7b3d0120-3134-459e-9f54-85fe97267aa1 -->
+
+1. **Trace a fresh mesh** — an indexed mesh with $50$ stored vertices and $40$ triangles, every triangle covering $100$ fragments, all passing clipping. **Done when** vertex-shader invocations are $50$, fragments are $4000$, and fragment-shader invocations are $4000$.
+2. **Copies for a deeper lag** — the GPU lags $3$ frames behind. **Done when** your copy count is $4$ ($N = L + 1$), with frame $f$ reusing the copy of frame $f - 4$, already finished while the GPU reads $f - 3$.
 
 ## Check your understanding
 <!-- bite: 3196ecd1-0868-4bc0-81b8-fe53a881f529 -->
@@ -259,6 +425,56 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: e73d266e-f070-41ac-9299-9bf1674e245c -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="bedd71a3" answer="4" -->
+   Resolution drops from $1920 \times 1080$ to $960 \times 540$. By what factor does the pixel count fall?
+
+   <details><summary>Answer</summary>
+
+   $2073600 / 518400 = 4$. Halving both dimensions quarters the area — $(1/2) \times (1/2) = 1/4$ of the fragments.
+
+   </details>
+
+2. <!-- q: exact id="bd56ea89" answer="6666.7" sigfigs="2" -->
+   One triangle covers $20000$ fragments. A calculation moved from the fragment shader to the vertex shader runs $3$ times instead of $20000$. What is the invocation ratio, fragment over vertex?
+
+   <details><summary>Answer</summary>
+
+   $20000 / 3 \approx 6666.7$ — over six thousand times fewer invocations, bought with interpolation.
+
+   </details>
+
+3. <!-- q: exact id="4c7cd171" answer="12" -->
+   A warp branch has path A at $8$ instructions and path B at $4$. One lane takes B, the rest take A. How many instructions does the warp execute for the branch?
+
+   <details><summary>Answer</summary>
+
+   Both paths run serially: $8 + 4 = 12$ instructions per warp, however many lanes take B.
+
+   </details>
+
+4. <!-- q: exact id="c2fbba65" answer="3" -->
+   The GPU lags $2$ frames behind the CPU. How many copies of the per-frame buffer are needed for safe cycling?
+
+   <details><summary>Answer</summary>
+
+   $N = L + 1 = 3$. Frame $f$ reuses frame $f - 3$'s copy, already finished while the GPU reads $f - 2$.
+
+   </details>
+
+5. <!-- q: exact id="f8458c3c" answer="1000" -->
+   A mesh has $36$ stored vertices and $20$ triangles, each covering $50$ fragments, all passing clipping. How many fragment-shader invocations?
+
+   <details><summary>Answer</summary>
+
+   Fragments $= 20 \times 50 = 1000$, and the fragment shader runs once per fragment: **1000** invocations. (The vertex shader would run $36$ times.)
+
+   </details>
+
 ---
 
 ## Before moving on
@@ -276,6 +492,6 @@ That is the first way of drawing from [[computer-graphics/25-how-rendering-works
 ## About this lesson
 <!-- bite: e64ed263-fad7-4807-9832-729accb33302 -->
 
-**Level:** Intermediate → Advanced. **Covers:** Shader stages, the modern APIs, and how the graphics pipeline relates to the compute model.
+**Level:** Intermediate → Advanced. **Covers:** Shader stages, the modern APIs, and how the graphics pipeline relates to the compute model, in five worked examples (one cube traced stage by stage, $24$ vertex into $252$ fragment invocations; a divergent warp costing $10 + 6 = 16$ instructions; per-object/per-vertex/per-fragment counts $1/3/50000$ on one triangle; buffer copies for a 2-frame GPU lag, frame by frame; the resolution-halving test quartering pixels with the frame rate flat), each pictured in `scripts/diagrams/cg_part2.py` (`gpu_stage_trace`, `gpu_warp_divergence`, `gpu_stage_work`, `gpu_buffering_trace`, `gpu_resolution_test`). Brought to standard: Before you start, an everyday picture, numbered terms, pitfalls and limits, and the quiz taken from 5 to 10 questions with a worked-problems set.
 
 **[[gpu-and-parallel-computing/02-gpu-architecture|GPU Architecture]] covers the hardware** — SMs, warps, memory. **This note is the graphics-specific programming model built on it.**

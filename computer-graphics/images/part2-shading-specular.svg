@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img">
+<title>Specular terms at one point with normal up, light direction (0.6, 0, 0.8), viewer overhead (0, 0, 1). The halfway vector is (0.32, 0, 0.95), so n dot h is 0.949 and Blinn-Phong gives 0.4 times 0.949 to the 16 = 0.172. The reflection vector is (-0.6, 0, 0.8), r dot v is 0.8, and Phong gives 0.4 times 0.8 to the 16 = 0.011</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="60.0" y1="320.0" x2="380.0" y2="320.0" stroke="#1f2933" stroke-width="3"/>
+<line x1="170.0" y1="320.0" x2="170.0" y2="170.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="170.0" x2="165.7" y2="179.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="170.0" y1="170.0" x2="174.3" y2="179.0" stroke="#2563eb" stroke-width="2.5"/>
+<text x="158.0" y="162.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">n (and v)</text>
+<line x1="170.0" y1="320.0" x2="260.0" y2="200.0" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="260.0" y1="200.0" x2="251.1" y2="204.6" stroke="#f59e0b" stroke-width="2.5"/>
+<line x1="260.0" y1="200.0" x2="258.1" y2="209.8" stroke="#f59e0b" stroke-width="2.5"/>
+<text x="272.0" y="192.0" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">l = (0.6, 0, 0.8)</text>
+<line x1="170.0" y1="320.0" x2="217.4" y2="177.7" stroke="#059669" stroke-width="2.5"/>
+<line x1="217.4" y1="177.7" x2="210.4" y2="184.8" stroke="#059669" stroke-width="2.5"/>
+<line x1="217.4" y1="177.7" x2="218.7" y2="187.6" stroke="#059669" stroke-width="2.5"/>
+<text x="251.4" y="157.7" font-size="12" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">h = (0.32, 0, 0.95)</text>
+<line x1="170.0" y1="320.0" x2="80.0" y2="200.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="80.0" y1="200.0" x2="81.9" y2="209.8" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="80.0" y1="200.0" x2="88.9" y2="204.6" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="92.0" y="192.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">r = (−0.6, 0, 0.8)</text>
+<circle cx="170.0" cy="320.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="460.0" y="90.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">ks = 0.4, shininess 16:</text>
+<text x="460.0" y="126.0" font-size="12.5" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Blinn–Phong: 0.4 × 0.949¹⁶ = 0.172</text>
+<text x="460.0" y="156.0" font-size="12.5" fill="#7c3aed" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Phong:       0.4 × 0.8¹⁶  = 0.011</text>
+<text x="460.0" y="196.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">same light, same viewer:</text>
+<text x="460.0" y="222.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">h stays near n where r has</text>
+<text x="460.0" y="248.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">already swung away from v</text>
+<text x="460.0" y="282.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">view overhead, light slanted:</text>
+<text x="460.0" y="306.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">the highlight the eye sees is</text>
+<text x="460.0" y="330.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">the halfway one</text>
+</svg>

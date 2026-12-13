@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>Surface area heuristic costs for splitting a box of area 100. Split 1 areas 20 and 80 with 10 and 90 objects costs 74. Split 2 areas 50 and 50 with 50 objects each costs 50 and wins. Split 3 areas 10 and 90 costs 58</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="110.0" y="82.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">split 1</text>
+<rect x="110.0" y="100.0" width="64.0" height="52.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.3"/>
+<rect x="174.0" y="100.0" width="256.0" height="52.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.12"/>
+<text x="142.0" y="132.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A=20, n=10</text>
+<text x="302.0" y="132.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">A=80, n=90</text>
+<text x="560.0" y="132.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">cost = 74</text>
+<text x="110.0" y="174.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">split 2 (wins)</text>
+<rect x="110.0" y="192.0" width="160.0" height="52.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.3"/>
+<rect x="270.0" y="192.0" width="160.0" height="52.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.12"/>
+<text x="190.0" y="224.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A=50, n=50</text>
+<text x="350.0" y="224.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">A=50, n=50</text>
+<text x="560.0" y="224.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">cost = 50</text>
+<text x="110.0" y="266.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">split 3</text>
+<rect x="110.0" y="284.0" width="32.0" height="52.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" fill-opacity="0.3"/>
+<rect x="142.0" y="284.0" width="288.0" height="52.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" fill-opacity="0.12"/>
+<text x="126.0" y="316.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A=10, n=40</text>
+<text x="286.0" y="316.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">A=90, n=60</text>
+<text x="560.0" y="316.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">cost = 58</text>
+<text x="360.0" y="392.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cost = (A<tspan dy="0.3em" font-size="75%">L</tspan><tspan dy="-0.3em">/A)·</tspan>n<tspan dy="0.3em" font-size="75%">L</tspan><tspan dy="-0.3em"> + (</tspan>A<tspan dy="0.3em" font-size="75%">R</tspan><tspan dy="-0.3em">/A)·</tspan>n<tspan dy="0.3em" font-size="75%">R</tspan><tspan dy="-0.3em">: minimise expected objects tested</tspan></text>
+</svg>
