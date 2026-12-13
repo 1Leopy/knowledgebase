@@ -233,7 +233,7 @@ Recap: edit from big to small: structure, paragraphs, sentences, words, grammar,
 <!-- bite: 69eeb0d9-b10d-4954-b1e4-f4d8afd004ac -->
 
 - [[english-writing/14-paragraphs|Paragraphs]]: reverse outlines for the structure pass.
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: revising a research paper in passes.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: revising a research paper in passes.
 
 ## About this lesson
 <!-- bite: 889511b4-6260-4774-bd30-12a0792bf41a -->

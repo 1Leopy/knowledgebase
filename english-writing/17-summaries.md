@@ -251,8 +251,8 @@ Recap: read for the main idea and key points; note them in your own words; write
 <!-- bite: ec296793-b279-4a98-9560-f6dc7704e356 -->
 
 - [[english-writing/16-reading-for-meaning|Reading for Meaning]]: the reading every summary starts with.
-- [[research/12-citations-referencing-and-tools|Citations, Referencing and Tools]]: paraphrasing without patchwriting.
-- [[research/17-what-reports-are|What Reports Are]]: abstracts and executive summaries.
+- [[research/16-citations-referencing-and-tools|Citations, Referencing and Tools]]: paraphrasing without patchwriting.
+- [[research/21-what-reports-are|What Reports Are]]: abstracts and executive summaries.
 
 ## About this lesson
 <!-- bite: 093070ba-6685-4f24-aeb7-0d4bf8d7d5bb -->

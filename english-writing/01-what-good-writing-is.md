@@ -238,7 +238,7 @@ Recap: good writing is clear, correct and fit for its reader. The reader can't a
 ## Related
 <!-- bite: 1879c4e9-b507-4559-84d5-d1d15965d96f -->
 
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: the same tests, applied to research papers.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: the same tests, applied to research papers.
 - [[english-writing/index|English Writing]]: the whole subject.
 
 ## About this lesson

@@ -242,7 +242,7 @@ Recap: one main idea per sentence, about 15–20 words on average. Subject and v
 <!-- bite: c6a87b58-f60b-4c46-b34d-b14cd3a45eb5 -->
 
 - [[english-writing/03-the-sentence|The Sentence]]: clauses and joins.
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: the same habits in research papers, including old information before new.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: the same habits in research papers, including old information before new.
 
 ## About this lesson
 <!-- bite: 881db96a-b0ee-4875-ad45-f80ac2472a37 -->

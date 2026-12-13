@@ -70,9 +70,9 @@ Start at lesson 01 and read in order: each lesson uses only what came before. Pa
 
 ## Related
 
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: the same habits applied to research papers.
-- [[research/17-what-reports-are|What Reports Are]]: lab, technical, SIWES and project reports, which all need clear English.
-- [[research/16-presenting-and-defending|Presenting and Defending]]: speaking about your work as clearly as you write it.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: the same habits applied to research papers.
+- [[research/21-what-reports-are|What Reports Are]]: lab, technical, SIWES and project reports, which all need clear English.
+- [[research/20-presenting-and-defending|Presenting and Defending]]: speaking about your work as clearly as you write it.
 
 ## About this course
 

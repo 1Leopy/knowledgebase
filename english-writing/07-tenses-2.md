@@ -224,7 +224,7 @@ Recap: pick a home time and stay in it; move only when the meaning moves. *Since
 <!-- bite: 01a89e93-6a11-4ee1-afab-db06434b8c95 -->
 
 - [[english-writing/06-tenses-1|Tenses 1]]: the forms.
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: tense in research papers (past for what you did, present for what is true).
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: tense in research papers (past for what you did, present for what is true).
 
 ## About this lesson
 <!-- bite: 2ed4dd9c-a582-49e9-be9a-186ddcb37556 -->

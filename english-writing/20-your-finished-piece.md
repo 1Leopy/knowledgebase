@@ -238,14 +238,14 @@ You're done with the subject when your piece is finished and shared, you've comp
 
 Recap: finishing is a decision: it works for its reader, an outside reader understands it, and it reaches them. Your error log shows your patterns; a five-line checklist built from it catches most of your mistakes for good. Keep the before and after.
 
-**Next:** this is the last lesson of the subject. Use your checklist on your next assignment, report or email. For writing research papers and reports, go on to [[research/09-scientific-writing-craft|Scientific Writing Craft]] and [[research/17-what-reports-are|What Reports Are]].
+**Next:** this is the last lesson of the subject. Use your checklist on your next assignment, report or email. For writing research papers and reports, go on to [[research/12-scientific-writing-craft|Scientific Writing Craft]] and [[research/21-what-reports-are|What Reports Are]].
 
 ## Related
 <!-- bite: d791f5d4-f17f-48ea-875a-16ff1e8ae76c -->
 
 - [[english-writing/01-what-good-writing-is|What Good Writing Is]]: where the piece and the error log began.
 - [[english-writing/19-editing-a-whole-piece|Editing a Whole Piece]]: the seven passes.
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: the next step for academic writing.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: the next step for academic writing.
 
 ## About this lesson
 <!-- bite: 4020206d-1bda-4811-a2cb-04f99c137037 -->

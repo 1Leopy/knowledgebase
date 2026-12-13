@@ -239,7 +239,7 @@ Recap: one idea per paragraph, stated first as a claim, then supported with fact
 <!-- bite: b68bd09a-1457-4b22-8a7c-cfc105724765 -->
 
 - [[english-writing/12-sentence-length-and-structure|Sentence Length and Structure]]: one idea per sentence, inside each paragraph.
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: reverse outlines for research papers.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: reverse outlines for research papers.
 
 ## About this lesson
 <!-- bite: 7c3fadff-f291-4348-acff-1bd2dad2f4c9 -->

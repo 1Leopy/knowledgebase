@@ -258,7 +258,7 @@ Recap: capitals for sentence starts, *I*, names, months, days, titles before nam
 <!-- bite: cda95642-ee87-433b-a8d1-45d5f4131b98 -->
 
 - [[english-writing/10-apostrophes-quotation-marks-and-hyphens|Apostrophes, Quotation Marks and Hyphens]]: hyphenated numbers before nouns.
-- [[research/12-citations-referencing-and-tools|Citations, Referencing and Tools]]: a journal's style guide in practice.
+- [[research/16-citations-referencing-and-tools|Citations, Referencing and Tools]]: a journal's style guide in practice.
 
 ## About this lesson
 <!-- bite: 869b4b20-f98d-4c80-a19a-86ca97ed5978 -->
