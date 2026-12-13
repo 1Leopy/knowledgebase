@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" width="620" height="330" role="img">
+<title>Answer model for the sketch question with Ada, Bob and Cid in a loves cycle Ada loves Bob, Bob loves Cid and Cid loves Ada: every row has a witness so everyone loves someone is true, and no column is full so someone loved by everyone is false</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="300.0" y="22.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">loves →</text>
+<text x="293.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Ada</text>
+<text x="359.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Bob</text>
+<text x="425.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Cid</text>
+<text x="246.0" y="118.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Ada</text>
+<rect x="260.0" y="60.0" width="61.0" height="61.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="326.0" y="60.0" width="61.0" height="61.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2.6" fill-opacity="1"/>
+<text x="359.0" y="97.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<rect x="392.0" y="60.0" width="61.0" height="61.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="246.0" y="184.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Bob</text>
+<rect x="260.0" y="126.0" width="61.0" height="61.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="326.0" y="126.0" width="61.0" height="61.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="392.0" y="126.0" width="61.0" height="61.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2.6" fill-opacity="1"/>
+<text x="425.0" y="163.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<text x="246.0" y="250.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Cid</text>
+<rect x="260.0" y="192.0" width="61.0" height="61.0" fill="#f59e0b" stroke="#f59e0b" stroke-width="2.6" fill-opacity="1"/>
+<text x="293.0" y="229.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<rect x="326.0" y="192.0" width="61.0" height="61.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="392.0" y="192.0" width="61.0" height="61.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="310.0" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">everyone loves someone: true. Someone loved by everyone: false.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img">
+<title>Answers to the query ancestor(ann, Who) in the order depth-first search finds them: ben and cy by the direct parent rule first, then dee and eli through Ben by the transitive rule, then fay through Cy</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="30.0" y="70.0" width="122.0" height="64.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="91.0" y="100.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">ben</text>
+<text x="91.0" y="124.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">direct parent</text>
+<line x1="156.0" y1="102.0" x2="166.0" y2="102.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="168.0" y="70.0" width="122.0" height="64.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="229.0" y="100.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">cy</text>
+<text x="229.0" y="124.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">direct parent</text>
+<line x1="294.0" y1="102.0" x2="304.0" y2="102.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="306.0" y="70.0" width="122.0" height="64.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="367.0" y="100.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">dee</text>
+<text x="367.0" y="124.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">via ben</text>
+<line x1="432.0" y1="102.0" x2="442.0" y2="102.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="444.0" y="70.0" width="122.0" height="64.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="505.0" y="100.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">eli</text>
+<text x="505.0" y="124.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">via ben</text>
+<line x1="570.0" y1="102.0" x2="580.0" y2="102.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="582.0" y="70.0" width="122.0" height="64.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="643.0" y="100.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">fay</text>
+<text x="643.0" y="124.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">via cy</text>
+<text x="360.0" y="176.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">depth-first, clauses tried in program order: direct answers come before grandchild answers</text>
+<text x="360.0" y="204.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">then the transitive rule expands through Ben, then through Cy</text>
+<text x="360.0" y="240.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Who = ben, cy, dee, eli, fay, in that order</text>
+</svg>

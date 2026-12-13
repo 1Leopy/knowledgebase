@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img">
+<title>Resolution refutation of P or Q, not P or R, not Q or R together with not R: resolving not R with each R clause gives not P and not Q, resolving not P with P or Q gives Q, and Q with not Q gives the empty clause, so the four clauses cannot all be true</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="90.0" y="36.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="165.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{P, Q}</text>
+<rect x="285.0" y="36.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="360.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{¬P, R}</text>
+<rect x="480.0" y="36.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="555.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{¬Q, R}</text>
+<rect x="285.0" y="120.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="360.0" y="146.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{¬R}</text>
+<rect x="190.0" y="204.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="265.0" y="230.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{¬P}</text>
+<rect x="390.0" y="204.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="465.0" y="230.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{¬Q}</text>
+<rect x="290.0" y="288.0" width="150.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="365.0" y="314.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{Q}</text>
+<rect x="290.0" y="340.0" width="170.0" height="40.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="375.0" y="366.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">{ } empty clause</text>
+<line x1="360.0" y1="160.0" x2="300.0" y2="200.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="510.0" y1="76.0" x2="470.0" y2="200.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="360.0" y1="160.0" x2="450.0" y2="200.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="165.0" y1="76.0" x2="240.0" y2="200.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="380.0" y1="244.0" x2="360.0" y2="284.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="465.0" y1="244.0" x2="395.0" y2="284.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="365.0" y1="328.0" x2="368.0" y2="336.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="630.0" y="216.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">resolve on R</text>
+<text x="630.0" y="300.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">resolve on P, then Q</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>Two classifications: P and not P is false in both of its 2 rows, a contradiction, while P or Q is true in 3 of its 4 rows and false in 1, a contingency</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="58.0" height="34.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="69.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P</text>
+<rect x="102.0" y="40.0" width="58.0" height="34.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="131.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">¬P</text>
+<rect x="164.0" y="40.0" width="58.0" height="34.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="193.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P∧¬P</text>
+<rect x="40.0" y="78.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="69.0" y="98.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="102.0" y="78.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="131.0" y="98.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="164.0" y="78.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="193.0" y="98.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="40.0" y="108.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="69.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="102.0" y="108.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="131.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="164.0" y="108.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="193.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<text x="150.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P ∧ ¬P: false in both rows (contradiction)</text>
+<rect x="420.0" y="40.0" width="58.0" height="34.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="449.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P</text>
+<rect x="482.0" y="40.0" width="58.0" height="34.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="511.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Q</text>
+<rect x="544.0" y="40.0" width="58.0" height="34.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="573.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P∨Q</text>
+<rect x="420.0" y="78.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="449.0" y="98.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="482.0" y="78.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="511.0" y="98.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="544.0" y="78.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="573.0" y="98.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="420.0" y="108.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="449.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="482.0" y="108.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="511.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="544.0" y="108.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="573.0" y="128.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="420.0" y="138.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="449.0" y="158.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="482.0" y="138.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="511.0" y="158.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="544.0" y="138.0" width="58.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="573.0" y="158.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">T</text>
+<rect x="420.0" y="168.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="449.0" y="188.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="482.0" y="168.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="511.0" y="188.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<rect x="544.0" y="168.0" width="58.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="573.0" y="188.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">F</text>
+<text x="560.0" y="236.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P ∨ Q: true in 3 rows, false in 1 (contingency)</text>
+</svg>

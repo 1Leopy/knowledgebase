@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" role="img">
+<title>Answer SLD tree for the sketch query ancestor(cy, Who): the direct rule gives Who is fay from parent(cy, fay), and the transitive rule through fay dead-ends because fay is a parent of nobody, so fay is the only answer</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="350.0" y1="62.0" x2="220.0" y2="96.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="350.0" y1="62.0" x2="500.0" y2="96.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="510.0" y1="142.0" x2="510.0" y2="181.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="245.0" y="20.0" width="210.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="350.0" y="45.0" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">ancestor(cy, Who)</text>
+<rect x="65.0" y="100.0" width="210.0" height="40.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="170.0" y="125.0" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rule 1: Who = fay ✓</text>
+<rect x="360.0" y="100.0" width="300.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="510.0" y="125.0" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rule 2: parent(cy, Z), ancestor(Z, Who)</text>
+<rect x="405.0" y="185.0" width="210.0" height="40.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="510.0" y="210.0" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Z = fay: ancestor(fay, Who) ✗</text>
+<text x="350.0" y="268.0" font-size="13" fill="#047857" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">only answer: Who = fay</text>
+<text x="350.0" y="294.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">fay is a parent of nobody, so the transitive branch cannot succeed</text>
+</svg>

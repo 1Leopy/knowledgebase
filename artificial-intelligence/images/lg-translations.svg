@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img">
+<title>Three English sentences written in first-order logic: every student in the class passed becomes for all x, student of x implies passed of x; some bird cannot fly becomes there exists x with bird of x and not can-fly of x; Ana loves Ben stays the ground atom Loves(Ana, Ben)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="30.0" y="30.0" width="660.0" height="72.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="58.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">“Every student in the class passed.”</text>
+<text x="360.0" y="86.0" font-size="15" fill="#047857" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">∀x (Student(x) → Passed(x))</text>
+<rect x="30.0" y="126.0" width="660.0" height="72.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="154.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">“Some bird cannot fly.”</text>
+<text x="360.0" y="182.0" font-size="15" fill="#047857" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">∃x (Bird(x) ∧ ¬CanFly(x))</text>
+<rect x="30.0" y="222.0" width="660.0" height="72.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="250.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">“Ana loves Ben.”</text>
+<text x="360.0" y="278.0" font-size="15" fill="#047857" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Loves(Ana, Ben)</text>
+</svg>

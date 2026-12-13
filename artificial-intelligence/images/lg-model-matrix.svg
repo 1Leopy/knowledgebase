@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img">
+<title>A small model with four people Ana, Ben, Cy and Dee and the loves relation Ana loves Ben, Ben loves Ana and Cy, Cy loves Dee and Dee loves Dee, shown as a grid with a filled cell for each true loves statement and a tall badge beside Ana and Ben, who are tall</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="150.0" y="96.0" font-size="12" fill="#047857" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">★ tall</text>
+<text x="150.0" y="158.0" font-size="12" fill="#047857" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">★ tall</text>
+<text x="150.0" y="220.0" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">not tall</text>
+<text x="150.0" y="282.0" font-size="12" fill="#9ca3af" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">not tall</text>
+<text x="430.0" y="22.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">loves →</text>
+<text x="421.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Ana</text>
+<text x="483.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Ben</text>
+<text x="545.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Cy</text>
+<text x="607.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Dee</text>
+<text x="376.0" y="116.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Ana</text>
+<rect x="390.0" y="60.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="452.0" y="60.0" width="57.0" height="57.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="483.0" y="95.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<rect x="514.0" y="60.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="576.0" y="60.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="376.0" y="178.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Ben</text>
+<rect x="390.0" y="122.0" width="57.0" height="57.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="421.0" y="157.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<rect x="452.0" y="122.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="514.0" y="122.0" width="57.0" height="57.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="545.0" y="157.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<rect x="576.0" y="122.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="376.0" y="240.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Cy</text>
+<rect x="390.0" y="184.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="452.0" y="184.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="514.0" y="184.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="576.0" y="184.0" width="57.0" height="57.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="607.0" y="219.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<text x="376.0" y="302.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Dee</text>
+<rect x="390.0" y="246.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="452.0" y="246.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="514.0" y="246.0" width="57.0" height="57.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<rect x="576.0" y="246.0" width="57.0" height="57.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.1" fill-opacity="1"/>
+<text x="607.0" y="281.0" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">♥</text>
+<text x="380.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4 people: Ana and Ben are tall; each filled cell is one true Loves statement</text>
+</svg>

@@ -87,10 +87,10 @@ Read the sections in order. Section 01 sets up the words every later lesson uses
 
 ### 06. Logic and knowledge
 
-43. [[artificial-intelligence/06-logic-and-knowledge/01-representing-knowledge|01 — Representing Knowledge]]: coming soon — ways to write down what a program knows: rules, frames, semantic nets and logic.
-44. [[artificial-intelligence/06-logic-and-knowledge/02-the-case-for-logic|02 — The Case for Logic]]: coming soon — why logic is a good language for knowledge.
-45. [[artificial-intelligence/06-logic-and-knowledge/03-reasoning-with-knowledge|03 — Reasoning with Knowledge]]: coming soon — inference: getting new facts from known ones.
-46. [[artificial-intelligence/06-logic-and-knowledge/04-logic-programming|04 — Logic Programming]]: coming soon — programs written as facts and rules, run by search.
+43. [[artificial-intelligence/06-logic-and-knowledge/01-representing-knowledge|01 — Representing Knowledge]]: ways to write down what a program knows: rules, frames, semantic nets and logic.
+44. [[artificial-intelligence/06-logic-and-knowledge/02-the-case-for-logic|02 — The Case for Logic]]: why logic is a good language for knowledge.
+45. [[artificial-intelligence/06-logic-and-knowledge/03-reasoning-with-knowledge|03 — Reasoning with Knowledge]]: inference: getting new facts from known ones.
+46. [[artificial-intelligence/06-logic-and-knowledge/04-logic-programming|04 — Logic Programming]]: programs written as facts and rules, run by search.
 47. [[artificial-intelligence/06-logic-and-knowledge/05-prolog|05 — Prolog]]: coming soon — writing and running logic programs in Prolog.
 48. [[artificial-intelligence/06-logic-and-knowledge/06-ai-applications-of-logic-programming|06 — AI Applications of Logic Programming]]: coming soon — where logic programs are used in AI.
 49. [[artificial-intelligence/06-logic-and-knowledge/07-lisp|07 — Lisp]]: coming soon — the list-processing language of classical AI.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" role="img">
+<title>One forward chaining match: the facts Student(ana) and Enrolled(ana, cs) match the eligibility rule with x bound to ana, deriving Eligible(ana); Cy is enrolled in math instead, so no such fact is derived for Cy</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="30.0" y="36.0" width="300.0" height="44.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="180.0" y="64.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Student(ana)</text>
+<rect x="30.0" y="96.0" width="300.0" height="44.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="180.0" y="124.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Enrolled(ana, cs)</text>
+<rect x="400.0" y="66.0" width="270.0" height="44.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="535.0" y="94.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Eligible(ana)</text>
+<line x1="330.0" y1="88.0" x2="395.0" y2="84.0" stroke="#1f2933" stroke-width="2"/>
+<text x="360.0" y="76.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">x = ana</text>
+<text x="350.0" y="196.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rule: Student(x) ∧ Enrolled(x, cs) → Eligible(x)</text>
+<text x="350.0" y="222.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Cy is enrolled in math, not cs, so Eligible(cy) is never derived</text>
+</svg>

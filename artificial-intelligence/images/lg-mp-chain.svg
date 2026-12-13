@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>A modus ponens chain as a proof tree: from the facts P and P implies Q derive Q, then with Q implies R derive R at the root; every step is one modus ponens application</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="407.5" y1="64.0" x2="265.0" y2="116.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="265.0" y1="156.0" x2="170.0" y2="208.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="265.0" y1="156.0" x2="360.0" y2="208.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="407.5" y1="64.0" x2="550.0" y2="116.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="82.0" y="208.0" width="176.0" height="40.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="170.0" y="233.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">✓ P</text>
+<rect x="272.0" y="208.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="233.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">P → Q</text>
+<rect x="177.0" y="116.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="265.0" y="141.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Q</text>
+<rect x="462.0" y="116.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="550.0" y="141.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Q → R</text>
+<rect x="319.5" y="24.0" width="176.0" height="40.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="407.5" y="49.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">✓ R</text>
+<text x="360.0" y="272.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">read bottom to top: each internal node follows from its children by modus ponens</text>
+</svg>
