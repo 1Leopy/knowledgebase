@@ -1056,6 +1056,209 @@ def test_db():
       url -> mig -> trunc -> serial;''', rankdir='TB')
 
 
+
+# ---------------------------------------------------------------- batch 7: payments, jobs, ledger
+
+def payment_flow():
+    steps = ['record started payment', 'ask Paystack for link', 'Ada pays on Paystack page',
+             'redirect back (hint only)', 'signed webhook or verify call (truth)']
+    assert steps[0].startswith('record') and steps[-1].startswith('signed')
+    graph('payment-flow', 'Paying spans requests: the app records a started payment with our reference and the '
+          'amount in kobo, asks Paystack for a checkout link, and Ada pays on Paystack page minutes later; the '
+          'redirect back to us is only a hint anyone can visit, while the signed charge.success webhook or our '
+          'own verify call is what marks the order paid, exactly once', f'''
+      a [label="Ada: POST /orders/42/payments (with Idempotency-Key)"];
+      db [label="payments row: started\\nmp-42-<uuid>, 300000 kobo", fillcolor="{FILL['db']}"];
+      ps [label="sync httpx client (10 s timeout)\\nPOST /transaction/initialize"];
+      url [label="201: checkout_url for Ada", fillcolor="{FILL['ok']}"];
+      redir [label="redirect to public-url/payment-done\\nanyone can type this URL: a hint, never proof"];
+      truth [label="charge.success webhook (HMAC, part 2)\\nor our verify call: paid_at once", fillcolor="{FILL['ok']}"];
+      a -> db -> ps -> url; url -> redir [style=dashed]; redir -> truth [style=dashed];''', rankdir='TB')
+
+
+def hmac_bytes():
+    import hashlib, hmac as hmac_mod
+    body = b'{"event": "charge.success"}'
+    compact = b'{"event":"charge.success"}'
+    sig = hmac_mod.new(b"secret", body, hashlib.sha512).hexdigest()
+    assert hmac_mod.compare_digest(sig, hmac_mod.new(b"secret", body, hashlib.sha512).hexdigest())
+    assert sig != hmac_mod.new(b"secret", compact, hashlib.sha512).hexdigest()   # whitespace changes signature
+    graph('hmac-bytes', 'HMAC over exact bytes: Paystack signs the body exactly as sent (HMAC-SHA512 hex), so the '
+          'Flask route reads request.get_data() before parsing anything and compare_digest-checks '
+          'x-paystack-signature; re-serialised JSON would change the bytes and break every real webhook', f'''
+      raw [label="request.get_data()\\nexact raw bytes (Flask caches them)", fillcolor="{FILL['client']}"];
+      sig [label="HMAC-SHA512(secret, raw bytes)\\nsame_hex / compare_digest vs header", fillcolor="{FILL['lb']}"];
+      ok [label="match: parse JSON, settle, answer 200", fillcolor="{FILL['ok']}"];
+      bad [label="mismatch: 401 bad-webhook-signature\\nnothing parsed"];
+      raw -> sig -> ok; sig -> bad;''', rankdir='TB')
+
+
+def settle_once():
+    def mark(status):
+        return ('succeeded', 1) if status == 'started' else (status, 0)
+    status, n1 = mark('started')
+    status, n2 = mark(status)
+    assert (status, n1, n2) == ('succeeded', 1, 0)
+    graph('settle-once', 'Settling exactly once: the first conditional UPDATE where status is started flips the '
+          'payment and sets paid_at in one transaction; a duplicate webhook or a racing verify call updates '
+          'nothing and is acked without doing the work twice', f'''
+      w1 [label="webhook 1: UPDATE where status=started\\n1 row: succeeded + paid_at", fillcolor="{FILL['ok']}"];
+      w2 [label="webhook 2 (duplicate)\\n0 rows: already settled, ack 200"];
+      dup [label="verify call racing the webhook\\nsame conditional update arbitrates"];
+      w1 -> w2; w1 -> dup;''', rankdir='TB')
+
+
+def webhook_out():
+    from backend_express import backoff_seconds
+    gaps = [backoff_seconds(n) for n in range(1, 9)]
+    assert gaps == [30, 60, 120, 240, 480, 960, 1920, 3840]
+    assert backoff_seconds(15) == 6 * 60 * 60
+    graph('webhook-out', 'Sending order.ready to Okada Riders: the kitchen marks order 42 ready, a '
+          'webhook_deliveries row is queued, the sender claims due rows with FOR UPDATE SKIP LOCKED, signs '
+          'timestamp.body with HMAC-SHA256 and POSTs; a 2xx marks it delivered, anything else waits 30 s, '
+          '1, 2, 4 ... 64 minutes (capped at 6 h, plus jitter) and gives up after 15 attempts', f'''
+      ready [label="kitchen marks order 42 ready (paid)", fillcolor="{FILL['client']}"];
+      row [label="webhook_deliveries row written first\\nevent id, due now", fillcolor="{FILL['db']}"];
+      send [label="sender: claim due (SKIP LOCKED, 1-min lease)\\nsign t.body, POST, 5 s timeout"];
+      ok [label="2xx: delivered", fillcolor="{FILL['ok']}"];
+      wait [label="not 2xx: wait 30 s, 1, 2, 4 ... 64 min\\n(+ up to 20% jitter, cap 6 h)", fillcolor="{FILL['cache']}"];
+      give [label="after 15 attempts: give up visibly\\nnext_attempt_at 9999-01-01", fillcolor="{FILL['bad']}"];
+      ready -> row -> send; send -> ok; send -> wait; wait -> send [style=dashed, label="retry"]; wait -> give;''', rankdir='TB')
+
+
+def two_programs():
+    graph('two-programs', 'Two programs, one Postgres queue: the web app (gunicorn in production, the Flask '
+          'development server locally) answers fast and writes jobs rows, the receipt job inside the payment '
+          'transaction itself; worker.py polls the same table with SKIP LOCKED claims and leases, runs '
+          'processors as plain functions in threads, and retries failures with backoff', f'''
+      web [label="web app\\ngunicorn: app.main:app\\nanswers requests, enqueues jobs"];
+      q [label="jobs table (Postgres)\\nkind, payload ids, dedupe_key, available_at, lease", fillcolor="{FILL['db']}"];
+      wk [label="worker.py (second terminal)\\nthread pool, per-kind limits, heartbeat"];
+      web -> q [label="enqueue (receipt: same tx)"];
+      wk -> q [label="claim due, SKIP LOCKED"];
+      q -> wk [label="due jobs"];''', rankdir='TB')
+
+
+def payment_job_tx():
+    steps = ['UPDATE payments succeeded (conditional)', 'post capture movement', 'UPDATE orders paid_at', 'INSERT jobs send_receipt (dedupe receipt-<id>)']
+    assert len(steps) == 4 and steps[-1].startswith('INSERT jobs')
+    graph('payment-job-tx', 'Payment and receipt job in one transaction: mark_succeeded flips the payment, posts '
+          'the capture and sets paid_at, then inserts the send_receipt job on the same psycopg connection, so a '
+          'crash cannot leave a paid order whose receipt was never queued, and a failed enqueue rolls the settle back', f'''
+      tx [label="one transaction: payment succeeded,\\ncapture posted, order paid_at,\\nreceipt job inserted (same conn)", fillcolor="{FILL['ok']}"];
+      job [label="send_receipt job (dedupe receipt-<payment>)\\nworker sends, then marks receipt_sent_at"];
+      tx -> job;''', rankdir='TB')
+
+
+def sweeper():
+    paid_without_receipt = [17, 23]
+    queued = [f"receipt-{pid}" for pid in paid_without_receipt]
+    assert queued == ['receipt-17', 'receipt-23']
+    graph('sweeper', 'Closing the crash gap: work whose enqueue was lost after its main write committed is found '
+          'by the 10-minute sweeper from Postgres truth (paid with no receipt_sent_at, undelivered webhooks, '
+          'requested refunds), re-queued under the same dedupe keys, so a repeat is ignored and the worker sends then marks', f'''
+      crash [label="crash after the main write,\\nbefore the wakeup job landed", fillcolor="{FILL['bad']}"];
+      sweep [label="sweeper (10 min): Postgres is the truth\\npaid/no receipt, undelivered, requested refunds"];
+      job [label="enqueue again, same dedupe keys\\nrepeat = no-op, lost = restored once"];
+      crash -> sweep -> job;''', rankdir='TB')
+
+
+def timetable():
+    def claim(slots, task, slot, holder, lease_ended=False):
+        cur = slots.get((task, slot))
+        if cur is None:
+            slots[(task, slot)] = ('held', holder); return True
+        if cur[0] == 'finished':
+            return False
+        if lease_ended:
+            slots[(task, slot)] = ('held', holder); return True
+        return False
+    slots: dict = {}
+    assert claim(slots, 'daily-summary', '2026-12-09', 'A') is True
+    assert claim(slots, 'daily-summary', '2026-12-09', 'B') is False
+    assert claim(slots, 'daily-summary', '2026-12-09', 'B', lease_ended=True) is True
+    slots[('daily-summary', '2026-12-09')] = ('finished', 'B')
+    assert claim(slots, 'daily-summary', '2026-12-09', 'A') is False
+    graph('timetable', 'One run per slot in scheduled_runs: worker A claims the 9 December daily-summary slot, '
+          'worker B finds the lease held and skips, A dies and its lease ends so B takes over as attempt 2 and '
+          'finishes, and any later claim finds the slot finished and does nothing; slots are Lagos days', f'''
+      a [label="A claims slot 2026-12-09\\nlease 30 min", fillcolor="{FILL['ok']}"];
+      b [label="B claims same slot\\nlease held: skipped"];
+      dead [label="A dies, lease ends\\nB takes over, attempt 2, finishes"];
+      done [label="finished row stays: later claims skip"];
+      a -> b -> dead -> done;''', rankdir='TB')
+
+
+def ledger_sum():
+    from backend_express import capture_entries, paystack_fee_kobo, refund_entries
+    fee = paystack_fee_kobo(300_000)
+    assert fee == 14_500
+    cap, ref = capture_entries(300_000, fee), refund_entries(300_000)
+    assert sum(a for _, a in cap) == 0 and sum(a for _, a in ref) == 0
+    mama = sum(a for acc, a in cap + ref if acc == 'mama_put')
+    assert mama == -14_500
+    graph('ledger-sum', 'Order 42, N3,000, paid then refunded in full: the capture moves -300,000 kobo from '
+          'customers, +285,500 to mama_put and +14,500 to paystack_fees; the refund moves +300,000 back to '
+          'customers and -300,000 from mama_put; each movement sums to zero and mama_put ends at -14,500 kobo, '
+          'the fee a full refund costs Mama', f'''
+      cap [label="capture:mp-42-... (sum 0)\\ncustomers -300000, mama_put +285500, fees +14500", fillcolor="{FILL['db']}"];
+      ref [label="refund:7 (sum 0)\\ncustomers +300000, mama_put -300000", fillcolor="{FILL['db']}"];
+      bal [label="mama_put balance = sum of entries\\n-14,500 kobo: the refund cost N145"];
+      cap -> ref -> bal;''', rankdir='TB')
+
+
+def refund_states():
+    from backend_express import refund_allowed
+    assert refund_allowed(300_000, [], 100_000)
+    assert not refund_allowed(300_000, [100_000], 250_000)
+    assert refund_allowed(300_000, [100_000], 200_000)
+    graph('refund-states', 'A refund life: requested in the decision transaction (FOR UPDATE against over-refund), '
+          'marked sending BEFORE the Paystack call, pending when accepted, processed posts the ledger movement '
+          'only then, failed when Paystack refuses, and still sending after no answer is left for a person, never retried blind', f'''
+      req [label="requested\\n(decision transaction)"];
+      send [label="sending\\nmarked BEFORE the call", fillcolor="{FILL['lb']}"];
+      pend [label="pending\\nPaystack accepted"];
+      proc [label="processed: ledger refund movement", fillcolor="{FILL['ok']}"];
+      fail [label="failed\\nPaystack said no (4xx)"];
+      stuck [label="no answer: stays sending\\na person checks Paystack"];
+      req -> send -> pend -> proc; send -> fail; pend -> fail; send -> stuck [style=dashed];''', rankdir='TB')
+
+
+def lagos_window():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    lagos = ZoneInfo("Africa/Lagos")
+    def lagos_day(iso):
+        dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+        return dt.astimezone(lagos).date().isoformat()
+    assert lagos_day("2026-12-08T23:15:00+00:00") == "2026-12-09"
+    assert lagos_day("2026-12-09T23:30:00+00:00") == "2026-12-10"
+    assert lagos_day("2026-12-09T12:00:00+00:00") == "2026-12-09"
+    graph('lagos-window', 'Which day is a payment in: Paystack paid_at is UTC and aware, so 23:15 UTC on 8 December '
+          'is 00:15 on 9 December in Lagos (Africa/Lagos by name via zoneinfo) and belongs to the 9th report; '
+          'fetch a day either side and keep the ones whose Lagos date is the day', f'''
+      p1 [label="23:15Z 8 Dec -> Lagos 9 Dec\\nreport: 9th", fillcolor="{FILL['ok']}"];
+      p2 [label="12:00Z 9 Dec -> Lagos 9 Dec\\nreport: 9th", fillcolor="{FILL['ok']}"];
+      p3 [label="23:30Z 9 Dec -> Lagos 10 Dec\\nreport: 10th"];
+      w [label="fetch window: day-1 .. day+1\\nkeep lagos_day(paid_at) == day", fillcolor="{FILL['cache']}"];
+      p1 -> w; p2 -> w; p3 -> w;''', rankdir='TB')
+
+
+def reconcile_kinds():
+    from backend_express import RECON_OURS, RECON_THEIRS, reconcile
+    r = reconcile(RECON_THEIRS, RECON_OURS)
+    assert r == {'matched': ['mp-41', 'mp-42'], 'missed-webhook': ['mp-43'], 'amount-mismatch': ['mp-44'],
+                 'ours-only': ['mp-45']}
+    graph('reconcile-kinds', 'Reconciling 9 December: mp-41 and mp-42 matched, mp-43 paid but still started here '
+          'so it is settled now (the only automatic fix), mp-44 collected 200,000 where 250,000 was asked so a '
+          'person looks, and mp-45 is paid here with no Paystack record, re-verified once then alarmed', f'''
+      m [label="matched: mp-41, mp-42", fillcolor="{FILL['ok']}"];
+      w [label="missed webhook: mp-43\\nsettle now (safe, idempotent)"];
+      x [label="amount/fee mismatch, theirs-unknown\\na person looks", fillcolor="{FILL['cache']}"];
+      y [label="ours only: mp-45\\nre-verify, then alert at once", fillcolor="{FILL['bad']}"];
+      src [label="9 Dec (Lagos): Paystack list vs our payments\\ncompare() is a plain function"];
+      src -> m; src -> w; src -> x; src -> y;''', rankdir='TB')
+
 if __name__ == '__main__':
     setup()
     four_layers()
@@ -1110,3 +1313,15 @@ if __name__ == '__main__':
     fake_clock()
     permission_mutation()
     test_db()
+    payment_flow()
+    hmac_bytes()
+    settle_once()
+    webhook_out()
+    two_programs()
+    payment_job_tx()
+    sweeper()
+    timetable()
+    ledger_sum()
+    refund_states()
+    lagos_window()
+    reconcile_kinds()

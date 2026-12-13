@@ -1,0 +1,60 @@
+<svg role="img" width="586pt" height="280pt"
+ viewBox="0.00 0.00 586.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>A refund life: requested in the decision transaction (FOR UPDATE against over-refund), marked sending BEFORE the Paystack call, pending when accepted, processed posts the ledger movement only then, failed when Paystack refuses, and still sending after no answer is left for a person, never retried blind</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 567.98,-262.32 567.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M398.85,-244.32C398.85,-244.32 273,-244.32 273,-244.32 267,-244.32 261,-238.32 261,-232.32 261,-232.32 261,-219.24 261,-219.24 261,-213.24 267,-207.24 273,-207.24 273,-207.24 398.85,-207.24 398.85,-207.24 404.85,-207.24 410.85,-213.24 410.85,-219.24 410.85,-219.24 410.85,-232.32 410.85,-232.32 410.85,-238.32 404.85,-244.32 398.85,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="335.93" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">requested</text>
+<text xml:space="preserve" text-anchor="middle" x="335.93" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(decision transaction)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M407.85,-175.24C407.85,-175.24 264,-175.24 264,-175.24 258,-175.24 252,-169.24 252,-163.24 252,-163.24 252,-150.16 252,-150.16 252,-144.16 258,-138.16 264,-138.16 264,-138.16 407.85,-138.16 407.85,-138.16 413.85,-138.16 419.85,-144.16 419.85,-150.16 419.85,-150.16 419.85,-163.24 419.85,-163.24 419.85,-169.24 413.85,-175.24 407.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="335.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sending</text>
+<text xml:space="preserve" text-anchor="middle" x="335.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">marked BEFORE the call</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M335.93,-206.8C335.93,-200.04 335.93,-192.18 335.93,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="338.73,-185.24 335.93,-177.24 333.13,-185.24 338.73,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M286.23,-106.16C286.23,-106.16 177.62,-106.16 177.62,-106.16 171.62,-106.16 165.62,-100.16 165.62,-94.16 165.62,-94.16 165.62,-81.08 165.62,-81.08 165.62,-75.08 171.62,-69.08 177.62,-69.08 177.62,-69.08 286.23,-69.08 286.23,-69.08 292.23,-69.08 298.23,-75.08 298.23,-81.08 298.23,-81.08 298.23,-94.16 298.23,-94.16 298.23,-100.16 292.23,-106.16 286.23,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="231.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pending</text>
+<text xml:space="preserve" text-anchor="middle" x="231.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Paystack accepted</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.78,-137.55C295.53,-129.64 281.01,-120.28 267.98,-111.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="269.6,-109.59 261.36,-107.61 266.57,-114.3 269.6,-109.59"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M401.48,-37.08C401.48,-37.08 270.38,-37.08 270.38,-37.08 264.38,-37.08 258.38,-31.08 258.38,-25.08 258.38,-25.08 258.38,-12 258.38,-12 258.38,-6 264.38,0 270.38,0 270.38,0 401.48,0 401.48,0 407.48,0 413.48,-6 413.48,-12 413.48,-12 413.48,-25.08 413.48,-25.08 413.48,-31.08 407.48,-37.08 401.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="335.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">failed</text>
+<text xml:space="preserve" text-anchor="middle" x="335.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Paystack said no (4xx)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M335.93,-137.62C335.93,-114.42 335.93,-73.98 335.93,-46.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="338.73,-47.21 335.93,-39.21 333.13,-47.21 338.73,-47.21"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M537.98,-106.16C537.98,-106.16 385.88,-106.16 385.88,-106.16 379.88,-106.16 373.88,-100.16 373.88,-94.16 373.88,-94.16 373.88,-81.08 373.88,-81.08 373.88,-75.08 379.88,-69.08 385.88,-69.08 385.88,-69.08 537.98,-69.08 537.98,-69.08 543.98,-69.08 549.98,-75.08 549.98,-81.08 549.98,-81.08 549.98,-94.16 549.98,-94.16 549.98,-100.16 543.98,-106.16 537.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="461.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no answer: stays sending</text>
+<text xml:space="preserve" text-anchor="middle" x="461.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a person checks Paystack</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M370.02,-137.55C385.29,-129.42 403.45,-119.75 419.58,-111.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="420.72,-113.73 426.46,-107.5 418.09,-108.79 420.72,-113.73"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M221.85,-36.54C221.85,-36.54 12,-36.54 12,-36.54 6,-36.54 0,-30.54 0,-24.54 0,-24.54 0,-12.54 0,-12.54 0,-6.54 6,-0.54 12,-0.54 12,-0.54 221.85,-0.54 221.85,-0.54 227.85,-0.54 233.85,-6.54 233.85,-12.54 233.85,-12.54 233.85,-24.54 233.85,-24.54 233.85,-30.54 227.85,-36.54 221.85,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="116.93" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">processed: ledger refund movement</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M200.8,-68.47C186.66,-60.22 169.8,-50.38 154.91,-41.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="156.51,-39.39 148.19,-37.78 153.69,-44.22 156.51,-39.39"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M260.07,-68.47C272.32,-60.56 286.84,-51.2 299.87,-42.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="301.28,-45.22 306.49,-38.53 298.25,-40.51 301.28,-45.22"/>
+</g>
+</g>
+</svg>

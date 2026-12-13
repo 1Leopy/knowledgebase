@@ -1,0 +1,38 @@
+<svg role="img" width="264pt" height="279pt"
+ viewBox="0.00 0.00 264.00 279.00" xmlns="http://www.w3.org/2000/svg">
+<title>One run per slot in scheduled_runs: worker A claims the 9 December daily-summary slot, worker B finds the lease held and skips, A dies and its lease ends so B takes over as attempt 2 and finishes, and any later claim finds the slot finished and does nothing; slots are Lagos days</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 261.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-261.24 245.85,-261.24 245.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M186.22,-243.24C186.22,-243.24 41.62,-243.24 41.62,-243.24 35.62,-243.24 29.62,-237.24 29.62,-231.24 29.62,-231.24 29.62,-218.16 29.62,-218.16 29.62,-212.16 35.62,-206.16 41.62,-206.16 41.62,-206.16 186.22,-206.16 186.22,-206.16 192.22,-206.16 198.22,-212.16 198.22,-218.16 198.22,-218.16 198.22,-231.24 198.22,-231.24 198.22,-237.24 192.22,-243.24 186.22,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-225.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A claims slot 2026&#45;12&#45;09</text>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-212.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lease 30 min</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M170.47,-174.16C170.47,-174.16 57.38,-174.16 57.38,-174.16 51.38,-174.16 45.38,-168.16 45.38,-162.16 45.38,-162.16 45.38,-149.08 45.38,-149.08 45.38,-143.08 51.38,-137.08 57.38,-137.08 57.38,-137.08 170.47,-137.08 170.47,-137.08 176.47,-137.08 182.47,-143.08 182.47,-149.08 182.47,-149.08 182.47,-162.16 182.47,-162.16 182.47,-168.16 176.47,-174.16 170.47,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">B claims same slot</text>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lease held: skipped</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M113.92,-205.72C113.92,-198.96 113.92,-191.1 113.92,-183.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="116.73,-184.16 113.93,-176.16 111.13,-184.16 116.73,-184.16"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M206.47,-105.08C206.47,-105.08 21.38,-105.08 21.38,-105.08 15.38,-105.08 9.38,-99.08 9.38,-93.08 9.38,-93.08 9.38,-80 9.38,-80 9.38,-74 15.38,-68 21.38,-68 21.38,-68 206.47,-68 206.47,-68 212.47,-68 218.47,-74 218.47,-80 218.47,-80 218.47,-93.08 218.47,-93.08 218.47,-99.08 212.47,-105.08 206.47,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A dies, lease ends</text>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">B takes over, attempt 2, finishes</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M113.92,-136.64C113.92,-129.88 113.92,-122.02 113.92,-114.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="116.73,-115.08 113.93,-107.08 111.13,-115.08 116.73,-115.08"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M215.85,-36C215.85,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 215.85,0 215.85,0 221.85,0 227.85,-6 227.85,-12 227.85,-12 227.85,-24 227.85,-24 227.85,-30 221.85,-36 215.85,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">finished row stays: later claims skip</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M113.92,-67.36C113.92,-60.69 113.92,-53 113.92,-45.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="116.73,-45.76 113.93,-37.76 111.13,-45.76 116.73,-45.76"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg role="img" width="351pt" height="247pt"
+ viewBox="0.00 0.00 351.00 247.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two programs, one Postgres queue: the web app (gunicorn in production, the Flask development server locally) answers fast and writes jobs rows, the receipt job inside the payment transaction itself; worker.py polls the same table with SKIP LOCKED claims and leases, runs processors as plain functions in threads, and retries failures with backoff</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 229.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-229.24 332.85,-229.24 332.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M255.98,-211.24C255.98,-211.24 58.88,-211.24 58.88,-211.24 52.88,-211.24 46.88,-205.24 46.88,-199.24 46.88,-199.24 46.88,-172.66 46.88,-172.66 46.88,-166.66 52.88,-160.66 58.88,-160.66 58.88,-160.66 255.98,-160.66 255.98,-160.66 261.98,-160.66 267.98,-166.66 267.98,-172.66 267.98,-172.66 267.98,-199.24 267.98,-199.24 267.98,-205.24 261.98,-211.24 255.98,-211.24"/>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-193.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">web app</text>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gunicorn: app.main:app</text>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">answers requests, enqueues jobs</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M302.85,-117.41C302.85,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 302.85,-80.33 302.85,-80.33 308.85,-80.33 314.85,-86.33 314.85,-92.33 314.85,-92.33 314.85,-105.41 314.85,-105.41 314.85,-111.41 308.85,-117.41 302.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">jobs table (Postgres)</text>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kind, payload ids, dedupe_key, available_at, lease</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M157.43,-160.34C157.43,-149.97 157.43,-137.86 157.43,-127.21"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.23,-127.45 157.43,-119.45 154.63,-127.45 160.23,-127.45"/>
+<text xml:space="preserve" text-anchor="middle" x="221.55" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">enqueue (receipt: same tx)</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M266.1,-37.08C266.1,-37.08 48.75,-37.08 48.75,-37.08 42.75,-37.08 36.75,-31.08 36.75,-25.08 36.75,-25.08 36.75,-12 36.75,-12 36.75,-6 42.75,0 48.75,0 48.75,0 266.1,0 266.1,0 272.1,0 278.1,-6 278.1,-12 278.1,-12 278.1,-25.08 278.1,-25.08 278.1,-31.08 272.1,-37.08 266.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">worker.py (second terminal)</text>
+<text xml:space="preserve" text-anchor="middle" x="157.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">thread pool, per&#45;kind limits, heartbeat</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.76,-79.91C124.96,-75.43 120.65,-70.21 117.93,-64.33 114.61,-57.16 116.76,-50.29 121.43,-44.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.36,-46.21 126.84,-38.48 119.3,-42.35 123.36,-46.21"/>
+<text xml:space="preserve" text-anchor="middle" x="138.18" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">due jobs</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M162.35,-37.36C164.06,-45.55 165.35,-55.41 164.43,-64.33 164.21,-66.4 163.93,-68.52 163.59,-70.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.86,-70.01 162.17,-78.39 166.37,-71.03 160.86,-70.01"/>
+<text xml:space="preserve" text-anchor="middle" x="227.36" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">claim due, SKIP LOCKED</text>
+</g>
+</g>
+</svg>
