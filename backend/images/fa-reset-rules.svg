@@ -1,0 +1,47 @@
+<svg role="img" width="677pt" height="141pt"
+ viewBox="0.00 0.00 677.00 141.00" xmlns="http://www.w3.org/2000/svg">
+<title>Reset links at 12:00, 12:05, 12:10, 12:15 (at most 3 sent an hour, each replaces older unused ones, 30-minute expiry, one use): the 12:00 link clicked at 12:12 is replaced; the 12:10 link works at 12:20 and would be expired at 12:45; the 12:15 request still answers 202 but sends nothing</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 123.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-123.08 658.6,-123.08 658.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M406.35,-105.08C406.35,-105.08 208.5,-105.08 208.5,-105.08 202.5,-105.08 196.5,-99.08 196.5,-93.08 196.5,-93.08 196.5,-81.08 196.5,-81.08 196.5,-75.08 202.5,-69.08 208.5,-69.08 208.5,-69.08 406.35,-69.08 406.35,-69.08 412.35,-69.08 418.35,-75.08 418.35,-81.08 418.35,-81.08 418.35,-93.08 418.35,-93.08 418.35,-99.08 412.35,-105.08 406.35,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="307.43" y="-81.48" font-family="Helvetica,Arial,sans-serif" font-size="13.00">asked: 12:00, 12:05, 12:10, 12:15</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M122.85,-37.08C122.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 122.85,0 122.85,0 128.85,0 134.85,-6 134.85,-12 134.85,-12 134.85,-25.08 134.85,-25.08 134.85,-31.08 128.85,-37.08 122.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="67.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:00 link at 12:12:</text>
+<text xml:space="preserve" text-anchor="middle" x="67.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">replaced</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M244.05,-68.51C212.7,-59.82 174.65,-49.27 141.91,-40.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.74,-37.52 134.29,-38.08 141.25,-42.91 142.74,-37.52"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M282.85,-37.08C282.85,-37.08 172,-37.08 172,-37.08 166,-37.08 160,-31.08 160,-25.08 160,-25.08 160,-12 160,-12 160,-6 166,0 172,0 172,0 282.85,0 282.85,0 288.85,0 294.85,-6 294.85,-12 294.85,-12 294.85,-25.08 294.85,-25.08 294.85,-31.08 288.85,-37.08 282.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="227.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:10 link at 12:20:</text>
+<text xml:space="preserve" text-anchor="middle" x="227.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">works, once</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M286.41,-68.6C277.17,-60.91 266.17,-51.77 256.19,-43.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="258.24,-41.53 250.3,-38.57 254.66,-45.84 258.24,-41.53"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M442.85,-37.08C442.85,-37.08 332,-37.08 332,-37.08 326,-37.08 320,-31.08 320,-25.08 320,-25.08 320,-12 320,-12 320,-6 326,0 332,0 332,0 442.85,0 442.85,0 448.85,0 454.85,-6 454.85,-12 454.85,-12 454.85,-25.08 454.85,-25.08 454.85,-31.08 448.85,-37.08 442.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="387.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:10 link at 12:45:</text>
+<text xml:space="preserve" text-anchor="middle" x="387.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">expired (30 min)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M328.44,-68.6C337.68,-60.91 348.68,-51.77 358.66,-43.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="360.19,-45.84 364.55,-38.57 356.61,-41.53 360.19,-45.84"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M628.6,-37.08C628.6,-37.08 492.25,-37.08 492.25,-37.08 486.25,-37.08 480.25,-31.08 480.25,-25.08 480.25,-25.08 480.25,-12 480.25,-12 480.25,-6 486.25,0 492.25,0 492.25,0 628.6,0 628.6,0 634.6,0 640.6,-6 640.6,-12 640.6,-12 640.6,-25.08 640.6,-25.08 640.6,-31.08 634.6,-37.08 628.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="560.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:15 request (4th):</text>
+<text xml:space="preserve" text-anchor="middle" x="560.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same 202, nothing sent</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M374.23,-68.51C407.42,-59.78 447.73,-49.18 482.35,-40.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="482.99,-42.8 490.02,-38.06 481.57,-37.38 482.99,-42.8"/>
+</g>
+</g>
+</svg>

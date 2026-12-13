@@ -1,0 +1,39 @@
+<svg role="img" width="638pt" height="73pt"
+ viewBox="0.00 0.00 638.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The lunch-rush test as an arrival rate: visits a second rise 0 to 40 over 10 minutes, hold 40 for 20 minutes, fall over 5; total 40 x 1200 + (10 min ramp avg 20 x 600) + (5 min down avg 20 x 300) = 66,000 visits; at 40 visits/s with 1 in 4 ordering, 40 / 4 = 10 orders a second at the peak; each visit lasts ~12 s so ~480 VUs are in flight (40 x 12)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 620.4,-55.08 620.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M134.1,-37.08C134.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 134.1,0 134.1,0 140.1,0 146.1,-6 146.1,-12 146.1,-12 146.1,-25.08 146.1,-25.08 146.1,-31.08 140.1,-37.08 134.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="73.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 &#45;&gt; 40/s over 10 min</text>
+<text xml:space="preserve" text-anchor="middle" x="73.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(600 s, avg 20)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M276.2,-37.08C276.2,-37.08 190.1,-37.08 190.1,-37.08 184.1,-37.08 178.1,-31.08 178.1,-25.08 178.1,-25.08 178.1,-12 178.1,-12 178.1,-6 184.1,0 190.1,0 190.1,0 276.2,0 276.2,0 282.2,0 288.2,-6 288.2,-12 288.2,-12 288.2,-25.08 288.2,-25.08 288.2,-31.08 282.2,-37.08 276.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="233.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">40/s for 20 min</text>
+<text xml:space="preserve" text-anchor="middle" x="233.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(1200 s)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.62,-18.54C153.77,-18.54 160.98,-18.54 168.03,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="168.01,-21.34 176.01,-18.54 168.01,-15.74 168.01,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M436.3,-37.08C436.3,-37.08 332.2,-37.08 332.2,-37.08 326.2,-37.08 320.2,-31.08 320.2,-25.08 320.2,-25.08 320.2,-12 320.2,-12 320.2,-6 326.2,0 332.2,0 332.2,0 436.3,0 436.3,0 442.3,0 448.3,-6 448.3,-12 448.3,-12 448.3,-25.08 448.3,-25.08 448.3,-31.08 442.3,-37.08 436.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="384.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">40 &#45;&gt; 0 over 5 min</text>
+<text xml:space="preserve" text-anchor="middle" x="384.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(300 s, avg 20)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M288.82,-18.54C295.89,-18.54 303.22,-18.54 310.53,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="310.23,-21.34 318.23,-18.54 310.23,-15.74 310.23,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M590.4,-37.08C590.4,-37.08 492.3,-37.08 492.3,-37.08 486.3,-37.08 480.3,-31.08 480.3,-25.08 480.3,-25.08 480.3,-12 480.3,-12 480.3,-6 486.3,0 492.3,0 492.3,0 590.4,0 590.4,0 596.4,0 602.4,-6 602.4,-12 602.4,-12 602.4,-25.08 602.4,-25.08 602.4,-31.08 596.4,-37.08 590.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="541.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">66,000 visits</text>
+<text xml:space="preserve" text-anchor="middle" x="541.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">peak 10 orders/s</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M448.78,-18.54C455.96,-18.54 463.3,-18.54 470.55,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="470.15,-21.34 478.15,-18.54 470.15,-15.74 470.15,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg role="img" width="436pt" height="135pt"
+ viewBox="0.00 0.00 436.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>A promotion brings 400 requests a second for 30 s to a server that does 200: queued, (400 - 200) x 30 = 6,000 waiting, last waited 30 s, 37.5 s to recover at 40 a second; shedding at 1 s of queue keeps 200 waiting, refuses 5,800 at once with 503 and Retry-After, recovers in 1.25 s; logins cliff the same way at 80 hashes/s (4 workers / 0.05 s), queue 2,400 at 100/s</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 417.95,-117.08 417.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M172.35,-68.08C172.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 172.35,-31 172.35,-31 178.35,-31 184.35,-37 184.35,-43 184.35,-43 184.35,-56.08 184.35,-56.08 184.35,-62.08 178.35,-68.08 172.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="92.18" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">spike 400/s x 30 s</text>
+<text xml:space="preserve" text-anchor="middle" x="92.18" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">capacity 200/s, normal 40/s</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M383.08,-99.08C383.08,-99.08 233.23,-99.08 233.23,-99.08 227.23,-99.08 221.23,-93.08 221.23,-87.08 221.23,-87.08 221.23,-74 221.23,-74 221.23,-68 227.23,-62 233.23,-62 233.23,-62 383.08,-62 383.08,-62 389.08,-62 395.08,-68 395.08,-74 395.08,-74 395.08,-87.08 395.08,-87.08 395.08,-93.08 389.08,-99.08 383.08,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.15" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">queue all:</text>
+<text xml:space="preserve" text-anchor="middle" x="308.15" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6,000 wait, 37.5 s recover</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M184.85,-62.82C193.69,-64.1 202.67,-65.4 211.55,-66.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="210.93,-69.43 219.25,-67.81 211.74,-63.89 210.93,-69.43"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M387.95,-37.08C387.95,-37.08 228.35,-37.08 228.35,-37.08 222.35,-37.08 216.35,-31.08 216.35,-25.08 216.35,-25.08 216.35,-12 216.35,-12 216.35,-6 222.35,0 228.35,0 228.35,0 387.95,0 387.95,0 393.95,0 399.95,-6 399.95,-12 399.95,-12 399.95,-25.08 399.95,-25.08 399.95,-31.08 393.95,-37.08 387.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">shed past 1 s:</text>
+<text xml:space="preserve" text-anchor="middle" x="308.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5,800 x 503, 1.25 s recover</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M184.85,-36.26C192.11,-35.21 199.46,-34.14 206.77,-33.08"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.99,-35.88 214.51,-31.96 206.19,-30.34 206.99,-35.88"/>
+</g>
+</g>
+</svg>
