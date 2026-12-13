@@ -53,10 +53,10 @@ This subject builds **one production backend** from the first lesson to the last
 - [[backend/frameworks/flask/04-who-can-do-what/028-authorization-2|028 — Authorization 2: Whose Order Is It?]]: ownership checks in services that demand the actor, scoped lists, 401 versus 403 versus 404, and safe role changes.
 - [[backend/frameworks/flask/04-who-can-do-what/029-security-1|029 — Security 1: Headers, CORS and Rate Limits]]: security headers, what CORS is and isn't, general and login rate limits, and trusting the proxy.
 - [[backend/frameworks/flask/04-who-can-do-what/030-security-2|030 — Security 2: Limits, Uploads and the Boring Things]]: size limits and timeouts, safe dish photo uploads, and the everyday habits.
-- [[backend/frameworks/flask/04-who-can-do-what/031-idempotency-1|031 — Idempotency 1: Keys and the Store]]: which methods are already safe, the `Idempotency-Key` header, and a store that claims each key once. *Coming soon.*
-- [[backend/frameworks/flask/04-who-can-do-what/032-idempotency-2|032 — Idempotency 2: Replays, Races and a Database Backstop]]: the four cases, replays, releasing on 5xx, and a unique constraint in the order's transaction. *Coming soon.*
-- [[backend/frameworks/flask/04-who-can-do-what/033-testing-1|033 — Testing 1: Unit and HTTP Tests]]: which tests to write, the test runner, unit tests for the rules, and HTTP tests through the whole app with no port. *Coming soon.*
-- [[backend/frameworks/flask/04-who-can-do-what/034-testing-2|034 — Testing 2: Permissions, Contracts and a Real Database]]: a permissions table, contract tests, and integration tests that race real transactions. *Coming soon.*
+- [[backend/frameworks/flask/04-who-can-do-what/031-idempotency-1|031 — Idempotency 1: Keys and the Store]]: which methods are already safe, the `Idempotency-Key` header, and a store that claims each key once.
+- [[backend/frameworks/flask/04-who-can-do-what/032-idempotency-2|032 — Idempotency 2: Replays, Races and a Database Backstop]]: the four cases, replays, releasing on 5xx, and a unique constraint in the order's transaction.
+- [[backend/frameworks/flask/04-who-can-do-what/033-testing-1|033 — Testing 1: Unit and HTTP Tests]]: which tests to write, the test runner, unit tests for the rules, and HTTP tests through the whole app with no port.
+- [[backend/frameworks/flask/04-who-can-do-what/034-testing-2|034 — Testing 2: Permissions, Contracts and a Real Database]]: a permissions table, contract tests, and integration tests that race real transactions.
 
 ### Part 4: what real products need
 - [[backend/frameworks/flask/05-what-real-products-need/035-payments-and-webhooks-1|035 — Payments and Webhooks 1: Starting a Checkout]]: why paying spans requests, the payments table, a Paystack client, and starting a checkout. *Coming soon.*
