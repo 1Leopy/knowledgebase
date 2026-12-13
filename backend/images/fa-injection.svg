@@ -1,0 +1,31 @@
+<svg role="img" width="516pt" height="163pt"
+ viewBox="0.00 0.00 516.00 163.00" xmlns="http://www.w3.org/2000/svg">
+<title>SQL injection: pasting the id into the SQL text makes two statements and drops the table, while a $1 placeholder sends the SQL and the value separately and the value just matches no dish</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 144.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-144.58 498.2,-144.58 498.2,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M468.2,-126.58C468.2,-126.58 205.1,-126.58 205.1,-126.58 199.1,-126.58 193.1,-120.58 193.1,-114.58 193.1,-114.58 193.1,-88 193.1,-88 193.1,-82 199.1,-76 205.1,-76 205.1,-76 468.2,-76 468.2,-76 474.2,-76 480.2,-82 480.2,-88 480.2,-88 480.2,-114.58 480.2,-114.58 480.2,-120.58 474.2,-126.58 468.2,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="336.65" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pasted: WHERE id = 1; DROP TABLE dishes</text>
+<text xml:space="preserve" text-anchor="middle" x="336.65" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 statements run</text>
+<text xml:space="preserve" text-anchor="middle" x="336.65" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dishes is gone</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M420.2,-50.58C420.2,-50.58 253.1,-50.58 253.1,-50.58 247.1,-50.58 241.1,-44.58 241.1,-38.58 241.1,-38.58 241.1,-12 241.1,-12 241.1,-6 247.1,0 253.1,0 253.1,0 420.2,0 420.2,0 426.2,0 432.2,-6 432.2,-12 432.2,-12 432.2,-38.58 432.2,-38.58 432.2,-44.58 426.2,-50.58 420.2,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="336.65" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">placeholder: WHERE id = $1</text>
+<text xml:space="preserve" text-anchor="middle" x="336.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">value sent separately</text>
+<text xml:space="preserve" text-anchor="middle" x="336.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">matches no dish</text>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M149.1,-81.29C149.1,-81.29 12,-81.29 12,-81.29 6,-81.29 0,-75.29 0,-69.29 0,-69.29 0,-57.29 0,-57.29 0,-51.29 6,-45.29 12,-45.29 12,-45.29 149.1,-45.29 149.1,-45.29 155.1,-45.29 161.1,-51.29 161.1,-57.29 161.1,-57.29 161.1,-69.29 161.1,-69.29 161.1,-75.29 155.1,-81.29 149.1,-81.29"/>
+<text xml:space="preserve" text-anchor="middle" x="80.55" y="-57.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1; DROP TABLE dishes</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.6,-75.26C168.81,-76.34 176.26,-77.45 183.84,-78.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.95,-81.29 191.28,-79.7 183.78,-75.75 182.95,-81.29"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.6,-51.32C183.82,-48 208.27,-44.34 231.64,-40.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="231.89,-43.64 239.39,-39.69 231.06,-38.1 231.89,-43.64"/>
+</g>
+</g>
+</svg>

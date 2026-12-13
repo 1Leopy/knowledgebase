@@ -1,0 +1,61 @@
+<svg role="img" width="586pt" height="316pt"
+ viewBox="0.00 0.00 586.00 316.00" xmlns="http://www.w3.org/2000/svg">
+<title>Services throw error kinds in business words; the error handler looks up STATUS by kind: unauthenticated 401, forbidden 403, not_found 404, conflict 409, rule_broken 422; validation failures arrive separately from FastAPI as 422</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 298)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-298 568.3,-298 568.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M194.1,-158.54C194.1,-158.54 12,-158.54 12,-158.54 6,-158.54 0,-152.54 0,-146.54 0,-146.54 0,-133.46 0,-133.46 0,-127.46 6,-121.46 12,-121.46 12,-121.46 194.1,-121.46 194.1,-121.46 200.1,-121.46 206.1,-127.46 206.1,-133.46 206.1,-133.46 206.1,-146.54 206.1,-146.54 206.1,-152.54 200.1,-158.54 194.1,-158.54"/>
+<text xml:space="preserve" text-anchor="middle" x="103.05" y="-141.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">services throw</text>
+<text xml:space="preserve" text-anchor="middle" x="103.05" y="-127.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">AppError(kind, code, message)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M347.45,-158.54C347.45,-158.54 250.1,-158.54 250.1,-158.54 244.1,-158.54 238.1,-152.54 238.1,-146.54 238.1,-146.54 238.1,-133.46 238.1,-133.46 238.1,-127.46 244.1,-121.46 250.1,-121.46 250.1,-121.46 347.45,-121.46 347.45,-121.46 353.45,-121.46 359.45,-127.46 359.45,-133.46 359.45,-133.46 359.45,-146.54 359.45,-146.54 359.45,-152.54 353.45,-158.54 347.45,-158.54"/>
+<text xml:space="preserve" text-anchor="middle" x="298.77" y="-141.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">error handler</text>
+<text xml:space="preserve" text-anchor="middle" x="298.77" y="-127.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STATUS[err.kind]</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M206.59,-140C213.89,-140 221.14,-140 228.19,-140"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="228.14,-142.8 236.14,-140 228.14,-137.2 228.14,-142.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M538.3,-280C538.3,-280 403.45,-280 403.45,-280 397.45,-280 391.45,-274 391.45,-268 391.45,-268 391.45,-256 391.45,-256 391.45,-250 397.45,-244 403.45,-244 403.45,-244 538.3,-244 538.3,-244 544.3,-244 550.3,-250 550.3,-256 550.3,-256 550.3,-268 550.3,-268 550.3,-274 544.3,-280 538.3,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="470.87" y="-256.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unauthenticated &#45;&gt; 401</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M314.47,-158.93C331.19,-179.37 360.25,-211.73 391.45,-232 395.58,-234.68 399.98,-237.18 404.51,-239.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="402.99,-241.86 411.41,-242.8 405.41,-236.81 402.99,-241.86"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M518.8,-219C518.8,-219 422.95,-219 422.95,-219 416.95,-219 410.95,-213 410.95,-207 410.95,-207 410.95,-195 410.95,-195 410.95,-189 416.95,-183 422.95,-183 422.95,-183 518.8,-183 518.8,-183 524.8,-183 530.8,-189 530.8,-195 530.8,-195 530.8,-207 530.8,-207 530.8,-213 524.8,-219 518.8,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="470.87" y="-195.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">forbidden &#45;&gt; 403</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M353.13,-159.13C370.88,-165.5 390.78,-172.64 409.05,-179.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="407.97,-181.78 416.45,-181.84 409.87,-176.51 407.97,-181.78"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M520.3,-158C520.3,-158 421.45,-158 421.45,-158 415.45,-158 409.45,-152 409.45,-146 409.45,-146 409.45,-134 409.45,-134 409.45,-128 415.45,-122 421.45,-122 421.45,-122 520.3,-122 520.3,-122 526.3,-122 532.3,-128 532.3,-134 532.3,-134 532.3,-146 532.3,-146 532.3,-152 526.3,-158 520.3,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="470.87" y="-134.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not_found &#45;&gt; 404</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M359.75,-140C372.6,-140 386.29,-140 399.5,-140"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="399.5,-142.8 407.5,-140 399.5,-137.2 399.5,-142.8"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M511.67,-97C511.67,-97 430.07,-97 430.07,-97 424.07,-97 418.07,-91 418.07,-85 418.07,-85 418.07,-73 418.07,-73 418.07,-67 424.07,-61 430.07,-61 430.07,-61 511.67,-61 511.67,-61 517.67,-61 523.67,-67 523.67,-73 523.67,-73 523.67,-85 523.67,-85 523.67,-91 517.67,-97 511.67,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="470.87" y="-73.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">conflict &#45;&gt; 409</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M353.13,-120.87C370.88,-114.5 390.78,-107.36 409.05,-100.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="409.87,-103.49 416.45,-98.16 407.97,-98.22 409.87,-103.49"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M525.92,-36C525.92,-36 415.82,-36 415.82,-36 409.82,-36 403.82,-30 403.82,-24 403.82,-24 403.82,-12 403.82,-12 403.82,-6 409.82,0 415.82,0 415.82,0 525.92,0 525.92,0 531.92,0 537.92,-6 537.92,-12 537.92,-12 537.92,-24 537.92,-24 537.92,-30 531.92,-36 525.92,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="470.87" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rule_broken &#45;&gt; 422</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M314.86,-120.99C331.7,-100.81 360.67,-69.13 391.45,-49 396,-46.02 400.89,-43.26 405.91,-40.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="407.09,-43.24 413.09,-37.26 404.67,-38.19 407.09,-43.24"/>
+</g>
+</g>
+</svg>

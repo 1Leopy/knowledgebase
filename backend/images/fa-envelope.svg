@@ -1,0 +1,38 @@
+<svg role="img" width="612pt" height="189pt"
+ viewBox="0.00 0.00 612.00 189.00" xmlns="http://www.w3.org/2000/svg">
+<title>One shape for every answer: success is { data, meta } and every error is a problem details object (application/problem+json) with type, title, status, detail and code, plus errors for a validation failure; the phone app checks the status, then reads data or problem.code</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 171)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-171 593.6,-171 593.6,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="#059669" points="8,-9 8,-144 234.6,-144 234.6,-9 8,-9"/>
+<text xml:space="preserve" text-anchor="middle" x="121.3" y="-127.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">success</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#dc2626" points="309.1,-8 309.1,-145 575.6,-145 575.6,-8 309.1,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="442.35" y="-128.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">problem details (application/problem+json)</text>
+</g>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M157.23,-53C157.23,-53 85.38,-53 85.38,-53 79.38,-53 73.38,-47 73.38,-41 73.38,-41 73.38,-29 73.38,-29 73.38,-23 79.38,-17 85.38,-17 85.38,-17 157.23,-17 157.23,-17 163.23,-17 169.23,-23 169.23,-29 169.23,-29 169.23,-41 169.23,-41 169.23,-47 163.23,-53 157.23,-53"/>
+<text xml:space="preserve" text-anchor="middle" x="121.3" y="-29.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">{ data: dish }</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M533.27,-53.54C533.27,-53.54 350.43,-53.54 350.43,-53.54 344.43,-53.54 338.43,-47.54 338.43,-41.54 338.43,-41.54 338.43,-28.46 338.43,-28.46 338.43,-22.46 344.43,-16.46 350.43,-16.46 350.43,-16.46 533.27,-16.46 533.27,-16.46 539.27,-16.46 545.27,-22.46 545.27,-28.46 545.27,-28.46 545.27,-41.54 545.27,-41.54 545.27,-47.54 539.27,-53.54 533.27,-53.54"/>
+<text xml:space="preserve" text-anchor="middle" x="441.85" y="-36.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">type, title, status, detail, code</text>
+<text xml:space="preserve" text-anchor="middle" x="441.85" y="-22.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(+ errors on a validation failure)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#9ca3af" stroke-dasharray="5,2" d="M169.65,-35C211.42,-35 273.98,-35 328.49,-35"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="328.35,-37.8 336.35,-35 328.35,-32.2 328.35,-37.8"/>
+<text xml:space="preserve" text-anchor="middle" x="271.85" y="-35.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">never mixed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M214.6,-114C214.6,-114 28,-114 28,-114 22,-114 16,-108 16,-102 16,-102 16,-90 16,-90 16,-84 22,-78 28,-78 28,-78 214.6,-78 214.6,-78 220.6,-78 226.6,-84 226.6,-90 226.6,-90 226.6,-102 226.6,-102 226.6,-108 220.6,-114 214.6,-114"/>
+<text xml:space="preserve" text-anchor="middle" x="121.3" y="-90.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">{ data: [dishes], meta: { count } }</text>
+</g>
+<g id="node4" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M524.65,-115.54C524.65,-115.54 359.05,-115.54 359.05,-115.54 353.05,-115.54 347.05,-109.54 347.05,-103.54 347.05,-103.54 347.05,-90.46 347.05,-90.46 347.05,-84.46 353.05,-78.46 359.05,-78.46 359.05,-78.46 524.65,-78.46 524.65,-78.46 530.65,-78.46 536.65,-84.46 536.65,-90.46 536.65,-90.46 536.65,-103.54 536.65,-103.54 536.65,-109.54 530.65,-115.54 524.65,-115.54"/>
+<text xml:space="preserve" text-anchor="middle" x="441.85" y="-98.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the client checks status first,</text>
+<text xml:space="preserve" text-anchor="middle" x="441.85" y="-84.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then code</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+<svg role="img" width="836pt" height="163pt"
+ viewBox="0.00 0.00 836.00 163.00" xmlns="http://www.w3.org/2000/svg">
+<title>Validation at the door: the request body becomes a clean typed NewDish model, or FastAPI refuses it with every problem listed at once and the handler never runs</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 144.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-144.58 818.4,-144.58 818.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M131.85,-81.83C131.85,-81.83 12,-81.83 12,-81.83 6,-81.83 0,-75.83 0,-69.83 0,-69.83 0,-56.75 0,-56.75 0,-50.75 6,-44.75 12,-44.75 12,-44.75 131.85,-44.75 131.85,-44.75 137.85,-44.75 143.85,-50.75 143.85,-56.75 143.85,-56.75 143.85,-69.83 143.85,-69.83 143.85,-75.83 137.85,-81.83 131.85,-81.83"/>
+<text xml:space="preserve" text-anchor="middle" x="71.92" y="-64.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">request body</text>
+<text xml:space="preserve" text-anchor="middle" x="71.92" y="-50.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JSON from the client</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M386.45,-81.83C386.45,-81.83 187.85,-81.83 187.85,-81.83 181.85,-81.83 175.85,-75.83 175.85,-69.83 175.85,-69.83 175.85,-56.75 175.85,-56.75 175.85,-50.75 181.85,-44.75 187.85,-44.75 187.85,-44.75 386.45,-44.75 386.45,-44.75 392.45,-44.75 398.45,-50.75 398.45,-56.75 398.45,-56.75 398.45,-69.83 398.45,-69.83 398.45,-75.83 392.45,-81.83 386.45,-81.83"/>
+<text xml:space="preserve" text-anchor="middle" x="287.15" y="-64.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unknown until checked</text>
+<text xml:space="preserve" text-anchor="middle" x="287.15" y="-50.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(name, price_naira, anything else)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M144.22,-63.29C151.29,-63.29 158.59,-63.29 165.97,-63.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="165.85,-66.09 173.85,-63.29 165.85,-60.49 165.85,-66.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M589.3,-81.83C589.3,-81.83 442.45,-81.83 442.45,-81.83 436.45,-81.83 430.45,-75.83 430.45,-69.83 430.45,-69.83 430.45,-56.75 430.45,-56.75 430.45,-50.75 436.45,-44.75 442.45,-44.75 442.45,-44.75 589.3,-44.75 589.3,-44.75 595.3,-44.75 601.3,-50.75 601.3,-56.75 601.3,-56.75 601.3,-69.83 601.3,-69.83 601.3,-75.83 595.3,-81.83 589.3,-81.83"/>
+<text xml:space="preserve" text-anchor="middle" x="515.88" y="-64.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the door: NewDish model</text>
+<text xml:space="preserve" text-anchor="middle" x="515.88" y="-50.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fields, limits, stripping</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M398.86,-63.29C406.21,-63.29 413.57,-63.29 420.83,-63.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="420.44,-66.09 428.44,-63.29 420.44,-60.49 420.44,-66.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M788.4,-126.58C788.4,-126.58 645.3,-126.58 645.3,-126.58 639.3,-126.58 633.3,-120.58 633.3,-114.58 633.3,-114.58 633.3,-88 633.3,-88 633.3,-82 639.3,-76 645.3,-76 645.3,-76 788.4,-76 788.4,-76 794.4,-76 800.4,-82 800.4,-88 800.4,-88 800.4,-114.58 800.4,-114.58 800.4,-120.58 794.4,-126.58 788.4,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="716.85" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NewDish</text>
+<text xml:space="preserve" text-anchor="middle" x="716.85" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(clean, trimmed, typed)</text>
+<text xml:space="preserve" text-anchor="middle" x="716.85" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu service can trust it</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M601.84,-79.52C609.04,-80.89 616.35,-82.29 623.6,-83.67"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="622.89,-86.39 631.27,-85.14 623.94,-80.89 622.89,-86.39"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M776.4,-50.58C776.4,-50.58 657.3,-50.58 657.3,-50.58 651.3,-50.58 645.3,-44.58 645.3,-38.58 645.3,-38.58 645.3,-12 645.3,-12 645.3,-6 651.3,0 657.3,0 657.3,0 776.4,0 776.4,0 782.4,0 788.4,-6 788.4,-12 788.4,-12 788.4,-38.58 788.4,-38.58 788.4,-44.58 782.4,-50.58 776.4,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="716.85" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">422 validation_failed</text>
+<text xml:space="preserve" text-anchor="middle" x="716.85" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">every problem listed</text>
+<text xml:space="preserve" text-anchor="middle" x="716.85" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler never runs</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M601.84,-47.06C613.06,-44.92 624.53,-42.73 635.67,-40.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="636.12,-43.37 643.45,-39.12 635.07,-37.87 636.12,-43.37"/>
+</g>
+</g>
+</svg>
