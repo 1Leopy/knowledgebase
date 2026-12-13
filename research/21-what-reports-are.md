@@ -9,7 +9,7 @@ A report is a document that tells a particular reader what was done, what was fo
 ## Before you start
 <!-- bite: 22bfd12d-393f-47e9-8ee3-ec8e7031c599 -->
 
-Finish parts A to C of this subject first, especially [[research/08-anatomy-of-a-paper|The Anatomy of a Paper]] and [[research/13-authoring-tools|Authoring Tools]]: reports use the same writing habits and the same word-processor skills. Your weather study folder from lesson 16 is the raw material for part D.
+Finish parts A to C of this subject first, especially [[research/11-anatomy-of-a-paper|The Anatomy of a Paper]] and [[research/17-authoring-tools|Authoring Tools]]: reports use the same writing habits and the same word-processor skills. Your weather study folder from lesson 20 is the raw material for part D.
 
 After this lesson you will be able to:
 
@@ -29,7 +29,7 @@ That changes its shape. A paper argues a contribution to strangers in a field. A
 ## Where we stopped
 <!-- bite: 4605f3b0-09a5-48bc-8a0f-67a285aa6b7f -->
 
-The weather study is finished: a paper, revised after review, presented and shared. Part D turns the same skills to reports. You'll set up a report template in this lesson, then write a lab report on calibrating your rain gauge (lesson 18), a technical report recommending an app (lesson 19), plan a SIWES report (lesson 20), and plan a final-year project report (lesson 21).
+The weather study is finished: a paper, revised after review, presented and shared. Part D turns the same skills to reports. You'll set up a report template in this lesson, then write a lab report on calibrating your rain gauge (lesson 22), a technical report recommending an app (lesson 23), plan a SIWES report (lesson 24), and plan a final-year project report (lesson 25).
 
 ## Think of it like this
 <!-- bite: 8a5aa889-daa6-4661-a681-ae0488b3b720 -->
@@ -52,15 +52,15 @@ Your work is the patient. The report is written for whoever has to act on it.
 | **Order** | Builds to the conclusion | Often answer first (technical reports) |
 | **New?** | Must be new | Needn't be new: a lab practical repeats a known result |
 
-The writing habits from [[research/09-scientific-writing-craft|lesson 09]] apply unchanged: point first, precise, one name for each thing.
+The writing habits from [[research/12-scientific-writing-craft|lesson 12]] apply unchanged: point first, precise, one name for each thing.
 
 ## The kinds of report you'll write
 <!-- bite: 75869994-0d4f-436e-b712-217e45fa0a13 -->
 
-1. **Lab report:** a write-up of one practical: aim, theory, procedure, results, discussion. Marked by a lecturer. Lesson 18.
-2. **Technical report:** findings and recommendations for someone who must decide something: a manager, a client, a committee. Lesson 19.
-3. **SIWES or internship report:** what you did and learned during industrial training, from your logbook, in your department's format. Lesson 20.
-4. **Project or final-year report** (or thesis): a full account of a substantial project, in chapters, examined and defended. Lesson 21.
+1. **Lab report:** a write-up of one practical: aim, theory, procedure, results, discussion. Marked by a lecturer. Lesson 22.
+2. **Technical report:** findings and recommendations for someone who must decide something: a manager, a client, a committee. Lesson 23.
+3. **SIWES or internship report:** what you did and learned during industrial training, from your logbook, in your department's format. Lesson 24.
+4. **Project or final-year report** (or thesis): a full account of a substantial project, in chapters, examined and defended. Lesson 25.
 5. **Progress report**: a short update on a long project (what's done, what's next, any problems), often for a supervisor every few weeks.
 
 ## Who is reading, and what do they need?
@@ -124,17 +124,17 @@ Ask your department (the course adviser, the SIWES coordinator, the project coor
 
 Make `reports/formats.md` and, for each kind, note: font and size, line spacing, margins, required front-matter pages, chapter or section names, referencing style, and length.
 
-**Done when** `formats.md` has a filled entry for each report kind you'll write, from an official source, with the source named. Where there's no official guide, write "none: using lesson 17's layout".
+**Done when** `formats.md` has a filled entry for each report kind you'll write, from an official source, with the source named. Where there's no official guide, write "none: using lesson 21's layout".
 
 ## Step 2: build one report template
 <!-- bite: 9c25b676-dc74-4a1c-b879-6123116ae972 -->
 
-Make `reports/report-template.docx` (or `.ott`) using the styles from [[research/13-authoring-tools|lesson 13]], set to the format in `formats.md`:
+Make `reports/report-template.docx` (or `.ott`) using the styles from [[research/17-authoring-tools|lesson 17]], set to the format in `formats.md`:
 
 1. Styles for **Title**, **Heading 1** (chapters or numbered sections), **Heading 2**, **Body Text**, **Caption** and **References**, with heading numbering (1, 1.1).
 2. Front-matter pages as placeholders: title page, certification, acknowledgements, abstract, table of contents, lists of figures and tables.
 3. A section break before the introduction, with Roman numbers before it and Arabic from 1 after it.
-4. A table of contents and a list of figures, inserted (lesson 13), that update from the styles.
+4. A table of contents and a list of figures, inserted (lesson 17), that update from the styles.
 
 **Done when** you can type a heading in Heading 1 and see it appear, numbered, in the table of contents after an update, and an exported PDF shows i, ii, iii in the front matter and 1 on the introduction's first page.
 
@@ -272,19 +272,19 @@ You're done when you can say how a report differs from a paper, name the kinds y
 
 Recap: a report is written for a known reader with a job to do, in a format someone else usually sets, so get the official format first. Front matter (i, ii, iii) helps the reader find things, the body (1, 2, 3) tells the work, and appendices hold the detail. An abstract summarises; an executive summary gives the answer.
 
-**Next:** [[research/18-lab-reports|Lab Reports]]. The commonest report of all. You'll run a short practical, calibrating your rain gauge, and write it up the way a lecturer marks it.
+**Next:** [[research/22-lab-reports|Lab Reports]]. The commonest report of all. You'll run a short practical, calibrating your rain gauge, and write it up the way a lecturer marks it.
 
 ## Related
 <!-- bite: 1c3bf7cd-e2fd-4e78-be4c-6a1efff492fb -->
 
-- [[research/08-anatomy-of-a-paper|The Anatomy of a Paper]]: the paper's shape, which reports adapt.
-- [[research/13-authoring-tools|Authoring Tools]]: the styles, captions and contents your template uses.
-- [[research/09-scientific-writing-craft|Scientific Writing Craft]]: the writing habits every report needs.
+- [[research/11-anatomy-of-a-paper|The Anatomy of a Paper]]: the paper's shape, which reports adapt.
+- [[research/17-authoring-tools|Authoring Tools]]: the styles, captions and contents your template uses.
+- [[research/12-scientific-writing-craft|Scientific Writing Craft]]: the writing habits every report needs.
 - [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]]: the course guide, with GEG 411's report-writing outline.
 
 ## About this lesson
 <!-- bite: 9fec2521-5b18-41ef-be84-1e999a38faf5 -->
 
-**Level:** beginner. Lesson 17 of the research subject, opening part D (reports). It covers reports against papers, the kinds of report a student writes, writing for a known reader, front matter, body and back matter, two page-numbering styles, executive summaries against abstracts, and who sets the format. It starts the part D project: official formats collected, one reusable report template, and a portfolio plan of four reports.
+**Level:** beginner. Lesson 21 of the research subject, opening part D (reports). It covers reports against papers, the kinds of report a student writes, writing for a known reader, front matter, body and back matter, two page-numbering styles, executive summaries against abstracts, and who sets the format. It starts the part D project: official formats collected, one reusable report template, and a portfolio plan of four reports.
 
 **Sources:** common university and industry report-writing practice (front matter, executive summaries), the ITF's description of SIWES, and Microsoft Word and LibreOffice help for section breaks and page numbering. Your department's own guide overrides anything here. Written to the course standard on 2026-12-08; the picture comes from `scripts/diagrams/research.py`.

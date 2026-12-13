@@ -1,5 +1,12 @@
 {
-  "lesson": "research/06-analyzing-and-interpreting-results.md",
-  "run": [["python3", "check.py"]],
-  "embedded": ["analyse.py"]
+  "lesson": "research/08-analyzing-and-interpreting-results-1.md",
+  "run": [
+    [
+      "python3",
+      "check.py"
+    ]
+  ],
+  "embedded": [
+    "analyse.py"
+  ]
 }

@@ -127,7 +127,7 @@ $$H = \log_2(\text{number of equally likely possibilities})$$
 
 **Bayesian updating is information acquisition.** The expected reduction in entropy from an observation is exactly the mutual information between the observation and the parameter.
 
-**Optimal experiment design** — choose the experiment maximising expected information gain. → [[research/05-methodology-and-experiment-design|Experiment Design]]
+**Optimal experiment design** — choose the experiment maximising expected information gain. → [[research/06-methodology-and-experiment-design-1|Experiment Design]]
 
 **Twenty questions** is optimal binary search, and **an optimally-played game extracts 1 bit per question** — which is why 20 questions distinguishes ~$10^6$ possibilities.
 

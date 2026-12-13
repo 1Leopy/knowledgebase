@@ -92,7 +92,7 @@ Once you have a candidate question, size it. The classic checklist is **FINER**:
 1. **Feasible**: can you actually do it with your time, skills, data and equipment? Students overestimate this one most.
 2. **Interesting**: will anyone care about the answer?
 3. **Novel**: not already answered. The literature review checks this.
-4. **Ethical**: can it be done responsibly? See [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]].
+4. **Ethical**: can it be done responsibly? See [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]].
 5. **Relevant**: does it matter to someone, or move the field forward?
 
 ## Not too broad, not too narrow
@@ -253,14 +253,14 @@ You're done when you can say whether a question is novel, significant and feasib
 
 Recap: the scarce resource in research is a good question: novel, significant and feasible. Questions hide in limitations and future-work sections, in testing results under new conditions, in borrowing across fields, in disagreements, and in your own problems. The literature review is an argument organised by theme that ends in the gap you'll fill. Scope with FINER and "so what?".
 
-**Next:** [[research/04-research-questions-and-hypotheses|Research Questions and Hypotheses]], where your question becomes precise enough to test.
+**Next:** [[research/04-research-questions-and-hypotheses-1|Research Questions and Hypotheses 1]], where your question becomes precise enough to test.
 
 ## Related
 <!-- bite: 573f9bd1-0b66-4d1d-a44d-1d5a1e6ef40d -->
 
 - [[research/02-reading-papers|Reading Papers]]: the citation mapping that powers the literature review.
-- [[research/04-research-questions-and-hypotheses|Research Questions and Hypotheses]]: making the question testable.
-- [[research/05-methodology-and-experiment-design|Methodology and Experiment Design]]: how you'll answer it.
+- [[research/04-research-questions-and-hypotheses-1|Research Questions and Hypotheses 1]]: making the question testable.
+- [[research/06-methodology-and-experiment-design-1|Methodology and Experiment Design 1]]: how you'll answer it.
 
 ## About this lesson
 <!-- bite: 84d06fa7-2de3-4ca2-ab1d-4ef6f8d062a1 -->

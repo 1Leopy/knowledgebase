@@ -9,7 +9,7 @@ Research integrity means reporting exactly what you did and found, crediting eve
 ## Before you start
 <!-- bite: bd963430-c57e-47ef-9d42-731d378c22e8 -->
 
-Read [[research/06-analyzing-and-interpreting-results|Analysing and Interpreting Results]] first, and have your study folder with `data.csv`, `analyse.py` and `results.md`. This lesson checks that everything in that folder is honest, credited and safe before any of it goes into a paper.
+Read [[research/09-analyzing-and-interpreting-results-2|Analysing and Interpreting Results 2]] first, and have your study folder with `data.csv`, `analyse.py` and `results.md`. This lesson checks that everything in that folder is honest, credited and safe before any of it goes into a paper.
 
 After this lesson you will be able to:
 
@@ -70,7 +70,7 @@ These are more dangerous than FFP because they feel forgivable. You've met most 
 1. **p-hacking** and **HARKing**, from the last two lessons.
 2. **Cherry-picking**: reporting the best week or app and hiding the rest. Dropping the storm week "because it was unusual" is this, unless the rule for dropping it was in your plan.
 3. **Salami-slicing**: cutting one study into several thin papers to have more papers.
-4. **Misleading figures**: a chart whose axis starts at 50% to make a small gap look huge. [[research/10-figures-tables-and-presenting-data|Figures and tables]] covers this.
+4. **Misleading figures**: a chart whose axis starts at 50% to make a small gap look huge. [[research/13-figures-tables-and-presenting-data-1|Figures and tables]] covers this.
 5. **Selective citation**: leaving out papers that make your work look less new.
 
 What they share: making the work look stronger or newer than it honestly is. The defence is the same every time: report what you actually did, including what didn't work.
@@ -297,19 +297,19 @@ You're done when you can explain why research depends on trust, name FFP and the
 
 Recap: other people build on your work without re-checking it, so honesty holds everything up. Fabrication, falsification and plagiarism are bright lines; cherry-picking and its cousins are the grey zone that leads there. Keep raw data untouched and log every fix. Credit authors, helpers, data and AI tools, and check every reference exists. If people are involved, get approval and consent first.
 
-**Next:** [[research/08-anatomy-of-a-paper|Anatomy of a Paper]], where your study starts becoming a paper.
+**Next:** [[research/11-anatomy-of-a-paper|Anatomy of a Paper]], where your study starts becoming a paper.
 
 ## Related
 <!-- bite: 4e4534bb-e212-45e3-92db-949f7551adbe -->
 
-- [[research/06-analyzing-and-interpreting-results|Analysing and Interpreting Results]]: where p-hacking and HARKing happen.
+- [[research/09-analyzing-and-interpreting-results-2|Analysing and Interpreting Results 2]]: where p-hacking and HARKing happen.
 - [[research/01-what-research-is|What Research Is]]: honesty as the core research value.
-- [[research/12-citations-referencing-and-tools|Citations, Referencing and Tools]]: crediting prior work correctly.
-- [[research/05-methodology-and-experiment-design|Methodology and Experiment Design]]: reproducibility as integrity in practice.
+- [[research/16-citations-referencing-and-tools|Citations, Referencing and Tools]]: crediting prior work correctly.
+- [[research/07-methodology-and-experiment-design-2|Methodology and Experiment Design 2]]: reproducibility as integrity in practice.
 
 ## About this lesson
 <!-- bite: 630daa44-4d6c-48d5-a675-b7a03b997883 -->
 
-**Level:** intermediate. Lesson 07 of the research subject, part A (doing the research). It covers why research depends on trust, the line from honest mistake to misconduct, FFP, questionable research practices, the data trail, authorship and acknowledgements, crediting words, data and AI tools, ethics approval, consent and privacy, conflicts of interest, and wider responsibilities. It moves the running study forward to a checked data trail, an ethics section, verified references and a credits file.
+**Level:** intermediate. Lesson 10 of the research subject, part A (doing the research). It covers why research depends on trust, the line from honest mistake to misconduct, FFP, questionable research practices, the data trail, authorship and acknowledgements, crediting words, data and AI tools, ethics approval, consent and privacy, conflicts of interest, and wider responsibilities. It moves the running study forward to a checked data trail, an ethics section, verified references and a credits file.
 
 **Source:** the US Office of Research Integrity's definition of misconduct (FFP), the ICMJE authorship criteria, Nigeria's Data Protection Act 2023, and standard research-ethics practice. Rewritten to the course standard, as a hands-on lesson, on 2026-11-26; the pictures come from `scripts/diagrams/research.py`.

@@ -9,7 +9,7 @@ Peer review is other experts judging a paper before it's published, and a rebutt
 ## Before you start
 <!-- bite: fb2603cd-fda2-48a6-8102-e229c29b4d01 -->
 
-Read [[research/14-venues-and-publication|Venues and the Publication Process]] first, and have your paper submitted or ready in `submission/`. Critical reading from [[research/02-reading-papers|Reading Papers]] and the threats to validity from [[research/05-methodology-and-experiment-design|Methodology and Experiment Design]] come back here, from the reviewer's side.
+Read [[research/18-venues-and-publication|Venues and the Publication Process]] first, and have your paper submitted or ready in `submission/`. Critical reading from [[research/02-reading-papers|Reading Papers]] and the threats to validity from [[research/07-methodology-and-experiment-design-2|Methodology and Experiment Design 2]] come back here, from the reviewer's side.
 
 After this lesson you will be able to:
 
@@ -99,7 +99,7 @@ Before reading on, sort each into must fix, should clarify, can't do or disagree
 1. **R1, must fix.** It's right: the claim overreaches. Narrow it: "at one site in Yaba, over 28 days in June 2026".
 2. **R2, must fix.** Also right. With three tests, the Bonferroni line is $0.05 / 3 \approx 0.017$. App B's $p \approx 0.09$ wasn't significant at 0.05 anyway, so the conclusion doesn't change, but the paper should say so.
 3. **R3, should clarify, plus a small addition.** The 50% threshold was fixed in `plan.md` *before* any data came in, which protects against picking the threshold that wins. Say that. Rerunning `analyse.py` at 40% and 60% and reporting whatever it shows is a cheap, honest extra.
-4. **R4, should clarify.** The paper's Limitations section already discusses it ([[research/09-scientific-writing-craft|lesson 09]]'s reverse outline had that paragraph). Point the reviewer to it, and make it easier to find.
+4. **R4, should clarify.** The paper's Limitations section already discusses it ([[research/12-scientific-writing-craft|lesson 12]]'s reverse outline had that paragraph). Point the reviewer to it, and make it easier to find.
 5. **R5, disagree.** Building a forecaster is a different paper. Thank them, and say the study evaluates apps people actually use.
 
 ## Writing the response
@@ -127,7 +127,7 @@ A journal's **major revision** is good news: the editor wants the paper, if you 
 1. Number every comment from every reviewer in a table: comment, kind, what you'll do, done.
 2. Make the changes in `paper.md` (your source), rebuild, and move it into the template.
 3. Write the response letter from the table, in the shape above.
-4. Some journals also want a version with the changes highlighted, or tracked: [[research/13-authoring-tools|lesson 13]]'s track changes does it.
+4. Some journals also want a version with the changes highlighted, or tracked: [[research/17-authoring-tools|lesson 17]]'s track changes does it.
 5. Check nothing new crept in: a fix in the Results often needs a matching fix in the abstract.
 
 ## Being a good reviewer
@@ -335,19 +335,19 @@ You're done when you can explain how review works and its four criteria, sort co
 
 Recap: reviewers judge soundness, novelty, significance and clarity. Read reviews once, wait, then sort every comment. Concede what's fair, clarify what was missed, state limits you can't fix, and disagree with evidence. Answer every comment and point to the change. When you review, be fair, specific, constructive and kind.
 
-**Next:** [[research/16-presenting-and-defending|Presenting and Defending]]. Your paper has survived review. Last step: standing up and telling people about it, in a talk, on a poster, or in a defence.
+**Next:** [[research/20-presenting-and-defending|Presenting and Defending]]. Your paper has survived review. Last step: standing up and telling people about it, in a talk, on a poster, or in a defence.
 
 ## Related
 <!-- bite: bb4c31db-efd4-4e0a-8bcc-b51ba89caaf2 -->
 
 - [[research/02-reading-papers|Reading Papers]]: critical reading, the reviewer's main skill.
-- [[research/05-methodology-and-experiment-design|Methodology and Experiment Design]]: where most rejections are prevented.
-- [[research/06-analyzing-and-interpreting-results|Analysing and Interpreting Results]]: the multiple-comparisons correction behind R2.
-- [[research/14-venues-and-publication|Venues and the Publication Process]]: where the reviews come from.
+- [[research/07-methodology-and-experiment-design-2|Methodology and Experiment Design 2]]: where most rejections are prevented.
+- [[research/09-analyzing-and-interpreting-results-2|Analysing and Interpreting Results 2]]: the multiple-comparisons correction behind R2.
+- [[research/18-venues-and-publication|Venues and the Publication Process]]: where the reviews come from.
 
 ## About this lesson
 <!-- bite: 990ac580-1d2a-4aeb-9cbf-72d00cf2ab83 -->
 
-**Level:** intermediate. Lesson 15 of the research subject, part C (getting it out). It covers how peer review works and its criteria, why papers get rejected, reading reviews, five practice reviews of the weather paper sorted and answered, the response letter, revise and resubmit, being a good reviewer, and the system's flaws. It moves the running study forward: `reviews.md` sorts the comments, the paper is revised, `response.md` answers every point, and `review.md` reviews someone else's paper.
+**Level:** intermediate. Lesson 19 of the research subject, part C (getting it out). It covers how peer review works and its criteria, why papers get rejected, reading reviews, five practice reviews of the weather paper sorted and answered, the response letter, revise and resubmit, being a good reviewer, and the system's flaws. It moves the running study forward: `reviews.md` sorts the comments, the paper is revised, `response.md` answers every point, and `review.md` reviews someone else's paper.
 
 **Sources:** standard conference and journal review practice (reviewer guidelines from IEEE, ACM and NeurIPS); the NeurIPS 2014 and 2021 consistency experiments on review noise; the Center for Open Science on registered reports. The five practice reviews are written for this lesson. Written to the course standard on 2026-12-08; the picture comes from `scripts/diagrams/research.py`, which asserts the Bonferroni number.

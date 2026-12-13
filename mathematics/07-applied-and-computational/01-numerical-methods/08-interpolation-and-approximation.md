@@ -141,7 +141,7 @@ Each orange square's side is a residual; least squares makes the total area smal
 
 **Radial basis functions** — scattered data in higher dimensions, where splines get awkward.
 
-> **Extrapolation is a different activity from interpolation, and much more dangerous.** Interpolation is bounded by your data; extrapolation is a claim about the world. **A model that fits perfectly inside the data range tells you nothing about outside it** — which is the numerical-methods version of the point made in [[research/06-analyzing-and-interpreting-results|Analysing Results]].
+> **Extrapolation is a different activity from interpolation, and much more dangerous.** Interpolation is bounded by your data; extrapolation is a claim about the world. **A model that fits perfectly inside the data range tells you nothing about outside it** — which is the numerical-methods version of the point made in [[research/09-analyzing-and-interpreting-results-2|Analysing Results]].
 
 ## Multidimensional
 <!-- bite: e9693f84-f8f0-42c7-a70e-67524f4e2782 -->

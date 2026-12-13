@@ -9,7 +9,7 @@ A technical report sets out findings for someone who has to make a decision, giv
 ## Before you start
 <!-- bite: effd011a-5478-43ba-ad16-0cf16d27583f -->
 
-Read [[research/18-lab-reports|Lab Reports]] first. You need the weather study's results (`results.md`, `figures/`) and `reports/report-template.docx` from [[research/17-what-reports-are|What Reports Are]].
+Read [[research/22-lab-reports|Lab Reports]] first. You need the weather study's results (`results.md`, `figures/`) and `reports/report-template.docx` from [[research/21-what-reports-are|What Reports Are]].
 
 After this lesson you will be able to:
 
@@ -305,19 +305,19 @@ You're done when you can order a technical report answer first, write an executi
 
 Recap: write for the decision. Executive summary with the answer, then numbered recommendations, then the reasons, then limits, with the method and data in appendices. Compare options fairly, including a do-nothing baseline, check that the answer survives other weights, and translate results into plain words that stay true.
 
-**Next:** [[research/20-siwes-and-internship-reports|SIWES and Internship Reports]]. A different kind of report: not one study, but six months of work, turned from a logbook into chapters.
+**Next:** [[research/24-siwes-and-internship-reports|SIWES and Internship Reports]]. A different kind of report: not one study, but six months of work, turned from a logbook into chapters.
 
 ## Related
 <!-- bite: bfa1d934-32c5-4b74-b73d-8dce40cc771d -->
 
-- [[research/17-what-reports-are|What Reports Are]]: executive summaries against abstracts.
-- [[research/06-analyzing-and-interpreting-results|Analysing and Interpreting Results]]: the results being translated here.
+- [[research/21-what-reports-are|What Reports Are]]: executive summaries against abstracts.
+- [[research/08-analyzing-and-interpreting-results-1|Analysing and Interpreting Results 1]]: the results being translated here.
 - [[engineering-economics/index|Engineering Economics]]: comparing options by cost over time.
 - [[engineering-design-and-prototyping/index|Engineering Design and Prototyping]]: decision matrices in design.
 
 ## About this lesson
 <!-- bite: c240b5fe-066a-483b-8c7c-26677b53dc3a -->
 
-**Level:** beginner to intermediate. Lesson 19 of the research subject, part D (reports). It covers the answer-first order, executive summaries, specific recommendations, the weighted decision matrix with a worked sensitivity check, writing for a non-expert, and numbered sections and appendices. It moves part D forward: the weather study's results become `tech-app-recommendation`, a report for a non-expert deciding which app members should use.
+**Level:** beginner to intermediate. Lesson 23 of the research subject, part D (reports). It covers the answer-first order, executive summaries, specific recommendations, the weighted decision matrix with a worked sensitivity check, writing for a non-expert, and numbered sections and appendices. It moves part D forward: the weather study's results become `tech-app-recommendation`, a report for a non-expert deciding which app members should use.
 
 **Sources:** common practice in engineering consultancy and government technical reporting; the weighted decision matrix (Pugh-style weighted scoring) as used in engineering design. The data-use and advert scores in the matrix are example values. Written to the course standard on 2026-12-08; the matrix totals and the sensitivity check are asserted by `scripts/diagrams/research.py`, which also draws the picture.

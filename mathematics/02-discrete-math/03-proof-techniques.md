@@ -75,7 +75,7 @@ Split into exhaustive cases and prove each.
 > **Claim:** Every odd number is prime.
 > **Disproof:** 9. $\blacksquare$
 
-**Asymmetry worth remembering:** disproving $\forall$ takes one example; proving it takes a general argument. **This is why finding a bug is easy and proving there are none is hard**, and it's the same asymmetry as [[research/04-research-questions-and-hypotheses|falsifiability]] in science.
+**Asymmetry worth remembering:** disproving $\forall$ takes one example; proving it takes a general argument. **This is why finding a bug is easy and proving there are none is hard**, and it's the same asymmetry as [[research/05-research-questions-and-hypotheses-2|falsifiability]] in science.
 
 **And it's why $n = 1, 2, 3$ working proves nothing.** A famous case: $n^2 + n + 41$ is prime for every $n$ from 0 to 39, and composite at 40.
 
@@ -148,7 +148,7 @@ Where this becomes concrete, and the reason CS students learn it.
 
 **End it.** $\blacksquare$ or QED.
 
-> **A proof is writing, and the same rules apply as anywhere else: clarity over cleverness, point first, and a reader who doesn't have your context.** → [[research/09-scientific-writing-craft|Scientific Writing Craft]]
+> **A proof is writing, and the same rules apply as anywhere else: clarity over cleverness, point first, and a reader who doesn't have your context.** → [[research/12-scientific-writing-craft|Scientific Writing Craft]]
 
 ## Common errors
 <!-- bite: 30bf35eb-d1a0-4b44-b90a-cc6ebcfb54f1 -->

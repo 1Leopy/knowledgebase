@@ -9,7 +9,7 @@ A citation is a short pointer in your text to a source you used, and a reference
 ## Before you start
 <!-- bite: cd5fa5bc-c980-4f37-b834-1ca0fb3aa511 -->
 
-Read [[research/11-paper-types-and-writing-styles|Paper Types and Writing Styles]] first, and have `style.md` naming your target's citation style. You need the Zotero library and `my-study` collection from [[research/02-reading-papers|Reading Papers]], and `lit-review.md` with the sources you checked. Plagiarism itself was covered in [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]]; this lesson is the practical side of avoiding it.
+Read [[research/15-paper-types-and-writing-styles|Paper Types and Writing Styles]] first, and have `style.md` naming your target's citation style. You need the Zotero library and `my-study` collection from [[research/02-reading-papers|Reading Papers]], and `lit-review.md` with the sources you checked. Plagiarism itself was covered in [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]]; this lesson is the practical side of avoiding it.
 
 After this lesson you will be able to:
 
@@ -58,7 +58,7 @@ You don't cite **common knowledge** in your field ("rain is measured in millimet
 1. **Cite the original.** If a textbook says "Murphy showed…", find and cite Murphy, having read the part you're relying on. Citing a source you haven't seen, copied from someone else's reference list, spreads their mistakes.
 2. **Cite the claim, not just the name.** Put the citation right after the sentence it supports, not in a heap at the end of the paragraph.
 3. **Not too many, not too few.** One or two strong sources per claim beat a string of seven.
-4. **Check every reference exists** and says what you claim. Tools, and especially AI tools, invent plausible references; [[research/07-research-ethics-and-integrity|the ethics lesson]] counts an invented reference as misconduct.
+4. **Check every reference exists** and says what you claim. Tools, and especially AI tools, invent plausible references; [[research/10-research-ethics-and-integrity|the ethics lesson]] counts an invented reference as misconduct.
 
 ## Quote or paraphrase?
 <!-- bite: ffdb922c-be75-4e67-9669-a4c6c378babf -->
@@ -344,19 +344,19 @@ You're done when you can say when a sentence needs a citation, paraphrase withou
 
 Recap: cite every fact, idea, method, dataset and exact phrase that isn't yours or common knowledge, citing the original you've read. Paraphrase in your own words and structure, quote sparingly. Keep every source in Zotero from the day you read it, export `refs.bib`, cite by key, and let pandoc (or LaTeX) format everything in the venue's style.
 
-**Next:** [[research/13-authoring-tools|Authoring Tools]]. pandoc gave you a plain `paper.docx`. Next you put it into the venue's template in a word processor, with proper styles, numbered captions, live cross-references and a PDF ready to submit.
+**Next:** [[research/17-authoring-tools|Authoring Tools]]. pandoc gave you a plain `paper.docx`. Next you put it into the venue's template in a word processor, with proper styles, numbered captions, live cross-references and a PDF ready to submit.
 
 ## Related
 <!-- bite: 6b0ca242-77b4-4436-9e52-3f0a2b467d03 -->
 
-- [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]]: plagiarism and invented references as misconduct.
+- [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]]: plagiarism and invented references as misconduct.
 - [[research/02-reading-papers|Reading Papers]]: where your Zotero library started.
 - [[research/03-finding-a-problem-and-literature-review|Finding a Problem and the Literature Review]]: the sources you're citing.
-- [[research/11-paper-types-and-writing-styles|Paper Types and Writing Styles]]: the style sheet that names your citation style.
+- [[research/15-paper-types-and-writing-styles|Paper Types and Writing Styles]]: the style sheet that names your citation style.
 
 ## About this lesson
 <!-- bite: 9d4fce93-727a-4d17-8e81-4a417ddc6880 -->
 
-**Level:** intermediate. Lesson 12 of the research subject, part B (writing it up). It covers when to cite, citing well, quoting and paraphrasing with a worked example, numeric and author-year styles, reference managers, BibTeX keys, and the pandoc and LaTeX pipelines. It moves the running study forward: every source goes into Zotero, `refs.bib` is exported, `paper.md` cites by key, and pandoc builds `paper.docx` in the venue's style.
+**Level:** intermediate. Lesson 16 of the research subject, part B (writing it up). It covers when to cite, citing well, quoting and paraphrasing with a worked example, numeric and author-year styles, reference managers, BibTeX keys, and the pandoc and LaTeX pipelines. It moves the running study forward: every source goes into Zotero, `refs.bib` is exported, `paper.md` cites by key, and pandoc builds `paper.docx` in the venue's style.
 
 **Sources:** the IEEE Reference Guide and the APA Publication Manual (7th edition) for the two styles; the Zotero, pandoc and Citation Style Language documentation for the tools; Murphy (1993) and Jolliffe and Stephenson (2012) are real forecast-verification references, used as the study's example sources. The quoted passage in "Quote or paraphrase?" is written for this lesson to illustrate the idea, not taken from a source. Written to the course standard on 2026-12-08; the pictures come from `scripts/diagrams/research.py`, which checks that both styles carry the same facts.

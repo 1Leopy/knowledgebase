@@ -72,7 +72,7 @@ Three more kinds are less common, but you'll meet them in every field:
 2. **A survey**: "here's a whole field organised so you can understand it".
 3. **A new problem**: "here's a question worth asking that nobody had framed".
 
-As a systems engineering student, you'll most often make empirical and system contributions, and sometimes theoretical ones. Each has its own writing style, covered in Paper Types and Writing Styles (lesson 11, being written).
+As a systems engineering student, you'll most often make empirical and system contributions, and sometimes theoretical ones. Each has its own writing style, covered in Paper Types and Writing Styles (lesson 15, being written).
 
 ## How each kind of research knows things
 <!-- bite: fa26d97c-79fa-4f50-ae7c-4cf73c6d88bb -->
@@ -93,7 +93,7 @@ Five habits separate research from opinion:
 
 1. **Curiosity and doubt together.** Chase interesting questions, but distrust your own results most of all. "Is there a boring explanation for this?" should be your reflex.
 2. **Precision.** A vague claim can't be checked. "It's faster" is opinion; "23% lower latency on dataset D" is a claim someone can test.
-3. **Honesty.** Report what actually happened, including failures, limitations and results that hurt your story. The whole system runs on trust; see [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]].
+3. **Honesty.** Report what actually happened, including failures, limitations and results that hurt your story. The whole system runs on trust; see [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]].
 4. **Building on others.** You're adding one brick, so you must know the bricks already there; see [[research/03-finding-a-problem-and-literature-review|Finding a Problem and the Literature Review]].
 5. **Being comfortable wrong.** Most experiments fail and most ideas don't work out. A negative result, honestly reported, is still real knowledge.
 
@@ -103,7 +103,7 @@ Five habits separate research from opinion:
 Reviewers and readers judge research on four things. Aim for all four:
 
 1. **Novel**: it's genuinely new, not a rehash. The literature review is how you show this.
-2. **Valid**: the method really supports the claim, with no fatal flaw. That's the job of [[research/05-methodology-and-experiment-design|Methodology and Experiment Design]].
+2. **Valid**: the method really supports the claim, with no fatal flaw. That's the job of [[research/06-methodology-and-experiment-design-1|Methodology and Experiment Design 1]].
 3. **Significant**: it matters; someone can use it or build on it. New but trivial gets rejected.
 4. **Reproducible**: someone else can repeat it and get the same result. This is what makes it science rather than a story.
 
@@ -261,7 +261,7 @@ Recap: research creates a small piece of new knowledge and makes it checkable. I
 
 - [[research/02-reading-papers|Reading Papers]]: absorbing what's already known.
 - [[research/03-finding-a-problem-and-literature-review|Finding a Problem and the Literature Review]]: turning curiosity into a real, novel question.
-- [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]]: why honesty holds the whole thing up.
+- [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]]: why honesty holds the whole thing up.
 
 ## About this lesson
 <!-- bite: 46285ad3-b7cb-4804-a9a4-054dec3a3ae9 -->

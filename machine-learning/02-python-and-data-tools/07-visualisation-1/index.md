@@ -283,7 +283,7 @@ A Figure is the whole picture; an Axes is one chart in it. `fig, ax = plt.subplo
 <!-- bite: 6b2492b5-2286-4cea-8820-ee23e8855e16 -->
 
 - [[data-science/05-data-visualization|Data Visualization]]: which chart to choose, and how to keep it honest
-- [[research/10-figures-tables-and-presenting-data|Figures, Tables and Presenting Data]]: charts for a report or paper
+- [[research/13-figures-tables-and-presenting-data-1|Figures, Tables and Presenting Data 1]]: charts for a report or paper
 - [[machine-learning/01-foundations-of-ml/09-the-ml-toolkit/index|The ML Toolkit]]: the first chart of Mama Put's sales
 
 ## About this lesson

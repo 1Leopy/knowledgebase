@@ -1,5 +1,18 @@
 {
-  "lesson": "research/10-figures-tables-and-presenting-data.md",
-  "run": [["uv", "run", "-q", "--no-project", "--with", "matplotlib", "python", "check.py"]],
-  "embedded": ["figures.py"]
+  "lesson": "research/14-figures-tables-and-presenting-data-2.md",
+  "run": [
+    [
+      "uv",
+      "run",
+      "-q",
+      "--no-project",
+      "--with",
+      "matplotlib",
+      "python",
+      "check.py"
+    ]
+  ],
+  "embedded": [
+    "figures.py"
+  ]
 }

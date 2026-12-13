@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" role="img">
+<title>Two lines drawn two ways. Left, bad: red and green lines differ only by colour, and the greyscale copies underneath are the same grey. Right, good: a blue line with circle markers and an orange dashed line with triangle markers stay tell-apart in greyscale as dark and light grey, and blue against orange is colour-blind safe</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="185.0" y="40.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">only colour differs: red / green</text>
+<line x1="60.0" y1="90.0" x2="310.0" y2="90.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="60.0" y1="130.0" x2="310.0" y2="130.0" stroke="#059669" stroke-width="4"/>
+<text x="185.0" y="180.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">in greyscale: the same grey</text>
+<line x1="60.0" y1="210.0" x2="310.0" y2="210.0" stroke="#9ca3af" stroke-width="4"/>
+<line x1="60.0" y1="250.0" x2="310.0" y2="250.0" stroke="#9ca3af" stroke-width="4"/>
+<text x="495.0" y="40.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">colour + marker + dash: blue / orange</text>
+<line x1="370.0" y1="90.0" x2="620.0" y2="90.0" stroke="#2563eb" stroke-width="4"/>
+<circle cx="410.0" cy="90.0" r="7" fill="#2563eb" stroke="none"/>
+<circle cx="470.0" cy="90.0" r="7" fill="#2563eb" stroke="none"/>
+<circle cx="530.0" cy="90.0" r="7" fill="#2563eb" stroke="none"/>
+<circle cx="590.0" cy="90.0" r="7" fill="#2563eb" stroke="none"/>
+<line x1="370.0" y1="130.0" x2="620.0" y2="130.0" stroke="#f59e0b" stroke-width="4" stroke-dasharray="10 6"/>
+<polygon points="410,120 402,136 418,136" fill="#f59e0b"/>
+<polygon points="470,120 462,136 478,136" fill="#f59e0b"/>
+<polygon points="530,120 522,136 538,136" fill="#f59e0b"/>
+<polygon points="590,120 582,136 598,136" fill="#f59e0b"/>
+<text x="495.0" y="180.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">in greyscale: dark and light, still apart</text>
+<line x1="370.0" y1="210.0" x2="620.0" y2="210.0" stroke="#374151" stroke-width="4"/>
+<circle cx="410.0" cy="210.0" r="7" fill="#374151" stroke="none"/>
+<circle cx="470.0" cy="210.0" r="7" fill="#374151" stroke="none"/>
+<circle cx="530.0" cy="210.0" r="7" fill="#374151" stroke="none"/>
+<circle cx="590.0" cy="210.0" r="7" fill="#374151" stroke="none"/>
+<line x1="370.0" y1="250.0" x2="620.0" y2="250.0" stroke="#9ca3af" stroke-width="4" stroke-dasharray="10 6"/>
+<polygon points="410,240 402,256 418,256" fill="#9ca3af"/>
+<polygon points="470,240 462,256 478,256" fill="#9ca3af"/>
+<polygon points="530,240 522,256 538,256" fill="#9ca3af"/>
+<polygon points="590,240 582,256 598,256" fill="#9ca3af"/>
+<text x="330.0" y="305.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">never let colour be the only difference</text>
+</svg>

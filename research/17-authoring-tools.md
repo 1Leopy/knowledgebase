@@ -9,7 +9,7 @@ An authoring tool is the program you write a document in, and using it well mean
 ## Before you start
 <!-- bite: efa36bd1-8f36-40b7-bdf3-22f94df04ca7 -->
 
-Read [[research/12-citations-referencing-and-tools|Citations, Referencing and Tools]] first, and have `paper.docx` built by pandoc, with your figures in `figures/` and your target's template named in `style.md`. You need a word processor: **Microsoft Word**, **LibreOffice Writer** (free) or **Google Docs**. Menu paths below are given for Word and LibreOffice.
+Read [[research/16-citations-referencing-and-tools|Citations, Referencing and Tools]] first, and have `paper.docx` built by pandoc, with your figures in `figures/` and your target's template named in `style.md`. You need a word processor: **Microsoft Word**, **LibreOffice Writer** (free) or **Google Docs**. Menu paths below are given for Word and LibreOffice.
 
 After this lesson you will be able to:
 
@@ -152,7 +152,7 @@ Delete any section numbers you typed: the template numbers headings itself.
 <!-- bite: bbb801d2-0fd9-4062-ad06-54796cbaec40 -->
 
 1. Insert `figures/fig1-hit-rate.svg` and `figures/fig2-temp-error.svg` where the text first mentions them, sized to one column.
-2. Give each an **Insert Caption** caption, and paste your caption text from lesson 10 after the number. Give Table 1 its caption above.
+2. Give each an **Insert Caption** caption, and paste your caption text from lesson 13 after the number. Give Table 1 its caption above.
 3. Replace every typed "Figure 1", "Figure 2" and "Table 1" in the text with a **cross-reference**.
 
 **Test it:** cut Figure 2 and paste it above Figure 1, update fields, and check every number swapped. Then undo.
@@ -306,19 +306,19 @@ You're done when you can format with styles, number headings, add captions and c
 
 Recap: name what text is with a style, and let the style decide how it looks. Let the tool number headings, figures and tables, and point to them with cross-references. Start from the venue's template, paste unformatted, apply its styles. Edit with tracked changes, resolve everything, and export a PDF/A with sharp figures, within the page limit.
 
-**Next:** [[research/14-venues-and-publication|Venues and the Publication Process]]. Your paper is written and formatted. Part C is about getting it out: choosing where to submit, and what happens after you press the button.
+**Next:** [[research/18-venues-and-publication|Venues and the Publication Process]]. Your paper is written and formatted. Part C is about getting it out: choosing where to submit, and what happens after you press the button.
 
 ## Related
 <!-- bite: 46b63a9c-e6c6-45db-83ee-3d93b8ee7221 -->
 
-- [[research/12-citations-referencing-and-tools|Citations, Referencing and Tools]]: the citations and reference list that came with `paper.docx`.
-- [[research/10-figures-tables-and-presenting-data|Figures, Tables and Presenting Data]]: the figures and captions you placed here.
-- [[research/11-paper-types-and-writing-styles|Paper Types and Writing Styles]]: the style sheet that named your template.
+- [[research/16-citations-referencing-and-tools|Citations, Referencing and Tools]]: the citations and reference list that came with `paper.docx`.
+- [[research/14-figures-tables-and-presenting-data-2|Figures, Tables and Presenting Data 2]]: the figures and captions you placed here.
+- [[research/15-paper-types-and-writing-styles|Paper Types and Writing Styles]]: the style sheet that named your template.
 - [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]]: GEG 411, the course this lesson's topic comes from.
 
 ## About this lesson
 <!-- bite: 4dee8852-45f8-4894-a0d5-ca5453cf0c38 -->
 
-**Level:** beginner to intermediate. Lesson 13 of the research subject, the last of part B (writing it up). It covers styles against direct formatting, the styles a paper needs, numbered headings, captions and cross-references, tables of contents, templates and clean pasting, comments and tracked changes, and exporting a PDF that passes a venue's checks. It moves the running study forward: `paper.docx` becomes `paper-final.docx` in the venue's template, and then `paper.pdf`.
+**Level:** beginner to intermediate. Lesson 17 of the research subject, the last of part B (writing it up). It covers styles against direct formatting, the styles a paper needs, numbered headings, captions and cross-references, tables of contents, templates and clean pasting, comments and tracked changes, and exporting a PDF that passes a venue's checks. It moves the running study forward: `paper.docx` becomes `paper-final.docx` in the venue's template, and then `paper.pdf`.
 
 **Sources:** planned from the GEG 411 course outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide (office suites for writing reports: styles, captions, references and templates); Microsoft Word and LibreOffice Writer help for the menu paths; IEEE's conference template and PDF eXpress guidance. Written to the course standard on 2026-12-08; the picture comes from `scripts/diagrams/research.py`. The skills here carry over directly to project reports, SIWES reports and theses.

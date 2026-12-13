@@ -9,7 +9,7 @@ A SIWES report is the account of your industrial training: where you worked, wha
 ## Before you start
 <!-- bite: f100f9b2-84f4-4508-8e7c-46369d34b356 -->
 
-Read [[research/19-technical-reports|Technical Reports]] first, and have `reports/report-template.docx` and your department's SIWES format in `formats.md` from [[research/17-what-reports-are|What Reports Are]]. The talk skills from [[research/16-presenting-and-defending|Presenting and Defending]] come back for the SIWES seminar.
+Read [[research/23-technical-reports|Technical Reports]] first, and have `reports/report-template.docx` and your department's SIWES format in `formats.md` from [[research/21-what-reports-are|What Reports Are]]. The talk skills from [[research/20-presenting-and-defending|Presenting and Defending]] come back for the SIWES seminar.
 
 After this lesson you will be able to:
 
@@ -102,12 +102,12 @@ Chapter 4 is where you show judgement. Two kinds of problem:
 1. **Problems you faced as a student**: no allowance, long transport, little hands-on work at first. State them plainly, without complaining.
 2. **Problems you noticed in the work**: an unclear handover between shifts, spare parts often out of stock.
 
-Each recommendation follows [[research/19-technical-reports|lesson 19]]'s rule: specific, actionable, addressed to someone. "The ITF should pay allowances on time" is fair; "The plant should keep a minimum stock of the three bearings that fail most often" is better, because you saw the cause. Recommendations to the company should be respectful: you were a guest.
+Each recommendation follows [[research/23-technical-reports|lesson 23]]'s rule: specific, actionable, addressed to someone. "The ITF should pay allowances on time" is fair; "The plant should keep a minimum stock of the three bearings that fail most often" is better, because you saw the cause. Recommendations to the company should be respectful: you were a guest.
 
 ## The seminar
 <!-- bite: f1d7ecfe-a36f-4ebf-b899-45a82093858b -->
 
-Many departments ask for a SIWES seminar: a 10–15 minute talk to staff and students, then questions. Use [[research/16-presenting-and-defending|lesson 16]]:
+Many departments ask for a SIWES seminar: a 10–15 minute talk to staff and students, then questions. Use [[research/20-presenting-and-defending|lesson 20]]:
 
 1. **One idea**: the most important thing you learned, not a list of every week.
 2. **Shape:** where you were (one slide), two or three themes from Chapter 3 with photos or diagrams, one problem and its recommendation, the takeaway.
@@ -154,7 +154,7 @@ Write Chapter 2 (with an organisation chart you've drawn) and one theme of Chapt
 
 Make `reports/siwes/seminar.md`: the one sentence you want the audience to remember, a list of 6–8 slides, and five technical questions you could be asked, with your answers.
 
-**Done when** the seminar plan fits in 15 minutes by [[research/16-presenting-and-defending|lesson 16]]'s budget, and every question has an answer you could give without notes.
+**Done when** the seminar plan fits in 15 minutes by [[research/20-presenting-and-defending|lesson 20]]'s budget, and every question has an answer you could give without notes.
 
 ## Your project so far
 <!-- bite: 584ca433-b4fb-4723-94ab-6fdff94f272f -->
@@ -279,19 +279,19 @@ You're done when you can explain SIWES and its assessment, keep logbook entries 
 
 Recap: the logbook is the raw material, so write useful entries often. Build Chapter 3 by theme, not by week. Describe the organisation in your own words with a chart you've drawn. Turn problems into specific, respectful recommendations. Follow your department's format, and present one clear idea in the seminar.
 
-**Next:** [[research/21-project-and-final-year-reports|Project and Final-Year Reports]]. The biggest report of your degree: a full project, in chapters, examined and defended.
+**Next:** [[research/25-project-and-final-year-reports|Project and Final-Year Reports]]. The biggest report of your degree: a full project, in chapters, examined and defended.
 
 ## Related
 <!-- bite: d59069c3-0117-45f3-9571-2cbb551cfd90 -->
 
-- [[research/17-what-reports-are|What Reports Are]]: front matter, formats and page numbering.
-- [[research/19-technical-reports|Technical Reports]]: specific recommendations.
-- [[research/16-presenting-and-defending|Presenting and Defending]]: the seminar.
-- [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]]: plagiarism and confidentiality.
+- [[research/21-what-reports-are|What Reports Are]]: front matter, formats and page numbering.
+- [[research/23-technical-reports|Technical Reports]]: specific recommendations.
+- [[research/20-presenting-and-defending|Presenting and Defending]]: the seminar.
+- [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]]: plagiarism and confidentiality.
 
 ## About this lesson
 <!-- bite: f1bcda51-6952-40b5-8c19-4dfc3ddec9fb -->
 
-**Level:** beginner. Lesson 20 of the research subject, part D (reports). It covers what SIWES is and how it's assessed, useful logbook entries, the usual chapters, Chapter 3 by theme with a worked example, describing the organisation, problems and recommendations, and the seminar. It moves part D forward: a logbook habit in `siwes/log.md`, themes, a report skeleton with two parts written, and a seminar plan.
+**Level:** beginner. Lesson 24 of the research subject, part D (reports). It covers what SIWES is and how it's assessed, useful logbook entries, the usual chapters, Chapter 3 by theme with a worked example, describing the organisation, problems and recommendations, and the seminar. It moves part D forward: a logbook habit in `siwes/log.md`, themes, a report skeleton with two parts written, and a seminar plan.
 
 **Sources:** the ITF's published description of SIWES (set up in 1971; SIWES from 1973); common SIWES report formats in Nigerian engineering faculties. The bottling-plant placement is an example made up for practice; your department's SIWES guide overrides this lesson's chapter list. Written to the course standard on 2026-12-08; the picture comes from `scripts/diagrams/research.py`.

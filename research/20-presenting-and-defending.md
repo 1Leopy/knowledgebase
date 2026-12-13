@@ -9,7 +9,7 @@ Presenting research is telling a live audience about your work so they understan
 ## Before you start
 <!-- bite: b1755cb1-9105-4adf-98c3-f38dcabae1af -->
 
-Read [[research/15-peer-review-and-rebuttals|Peer Review and Rebuttals]] first, and have your revised paper, its figures from [[research/10-figures-tables-and-presenting-data|Figures, Tables and Presenting Data]], and `reviews.md`. You need slide software: PowerPoint, LibreOffice Impress or Google Slides.
+Read [[research/19-peer-review-and-rebuttals|Peer Review and Rebuttals]] first, and have your revised paper, its figures from [[research/14-figures-tables-and-presenting-data-2|Figures, Tables and Presenting Data 2]], and `reviews.md`. You need slide software: PowerPoint, LibreOffice Impress or Google Slides.
 
 After this lesson you will be able to:
 
@@ -73,7 +73,7 @@ About one slide per minute is a good rule. A 15-minute conference talk stretches
 <!-- bite: 2e21cdab-6498-4152-a31e-3a739a9e40b6 -->
 
 1. **One idea per slide**, with a title that *states* it: "App B beat the simple guesses; app C didn't", not "Results".
-2. **Pictures over text.** Your figures from lesson 10 are ready-made slides. A slide of bullet points makes the audience read instead of listen.
+2. **Pictures over text.** Your figures from lesson 14 are ready-made slides. A slide of bullet points makes the audience read instead of listen.
 3. **Big enough for the back row**: text at least 24 point, axis labels you can read from 5 m away. Redraw figures bigger if needed: that's why `figures.py` exists.
 4. **Show one thing at a time.** Point at the bar you're talking about, or build the chart up step by step.
 5. **No decoration.** Templates with swooshes and logos take attention from the idea.
@@ -184,7 +184,7 @@ Make `questions.md` with ten questions you'd dread, and a short answer to each. 
 
 Give the talk to a real audience: a class, a departmental seminar, a study group, or friends on a video call. Take questions. Afterwards, write in `journal.md` the best question you were asked and what you'd change.
 
-Then share the finished work: the published paper, accepted version or preprint link (lesson 14), with your data and code. Put one link where people will find it: your CV, your LinkedIn, a short post saying what you found.
+Then share the finished work: the published paper, accepted version or preprint link (lesson 18), with your data and code. Put one link where people will find it: your CV, your LinkedIn, a short post saying what you found.
 
 **Done when** you've presented to at least three people and answered their questions, and the paper is public, with its link in `journal.md`.
 
@@ -308,19 +308,19 @@ You're done when you can say your work in one sentence and in 30 seconds, plan a
 
 Recap: a talk is not the paper; it carries one idea. Shape it hook, problem, what we did, key result, limits, takeaway, with the key result getting the most time. Titles state points, pictures beat bullets, and you rehearse out loud until it fits. Listen fully to questions, answer briefly and honestly, and know your limits before anyone asks.
 
-**Next:** [[research/17-what-reports-are|What Reports Are]]. The paper is done. Part D turns the same skills to the reports you'll write far more often: lab reports, technical reports, SIWES reports and the final-year project report.
+**Next:** [[research/21-what-reports-are|What Reports Are]]. The paper is done. Part D turns the same skills to the reports you'll write far more often: lab reports, technical reports, SIWES reports and the final-year project report.
 
 ## Related
 <!-- bite: c69b2c45-2508-4b1c-a7cb-f628ad3ebb25 -->
 
-- [[research/10-figures-tables-and-presenting-data|Figures, Tables and Presenting Data]]: the figures your slides are built from.
-- [[research/08-anatomy-of-a-paper|The Anatomy of a Paper]]: the paper the talk points to.
+- [[research/14-figures-tables-and-presenting-data-2|Figures, Tables and Presenting Data 2]]: the figures your slides are built from.
+- [[research/11-anatomy-of-a-paper|The Anatomy of a Paper]]: the paper the talk points to.
 - [[research/01-what-research-is|What Research Is]]: the contribution, said in one line.
-- [[research/15-peer-review-and-rebuttals|Peer Review and Rebuttals]]: where most of your hard questions came from.
+- [[research/19-peer-review-and-rebuttals|Peer Review and Rebuttals]]: where most of your hard questions came from.
 
 ## About this lesson
 <!-- bite: 47b65b32-c698-4634-9311-6061b7932779 -->
 
-**Level:** beginner to intermediate. Lesson 16 of the research subject, the last of part C (getting it out). It covers how a talk differs from a paper, the shape of a research talk with a worked 5-minute time budget, slides, delivery, posters, Q&A, defences and explaining to anyone. It finishes the running study: a pitch, a 6-slide talk, ten prepared questions, a real presentation, and the paper shared publicly.
+**Level:** beginner to intermediate. Lesson 20 of the research subject, the last of part C (getting it out). It covers how a talk differs from a paper, the shape of a research talk with a worked 5-minute time budget, slides, delivery, posters, Q&A, defences and explaining to anyone. It finishes the running study: a pitch, a 6-slide talk, ten prepared questions, a real presentation, and the paper shared publicly.
 
 **Sources:** Simon Peyton Jones, "How to Give a Great Research Talk"; Jean-luc Doumont's *Trees, Maps, and Theorems* (slides that state their point); standard conference poster and thesis-defence guidance. Written to the course standard on 2026-12-08; the picture comes from `scripts/diagrams/research.py`, which asserts the time budget adds up to 300 seconds.

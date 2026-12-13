@@ -9,7 +9,7 @@ A venue is where a paper is published or presented, such as a journal, a confere
 ## Before you start
 <!-- bite: b571632f-8792-418b-95be-aa04b17bd6bc -->
 
-Read [[research/13-authoring-tools|Authoring Tools]] first, and have `paper.pdf` in your venue's template, plus `style.md` from [[research/11-paper-types-and-writing-styles|Paper Types and Writing Styles]]. The integrity rules from [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]] come back here, for choosing a legitimate venue.
+Read [[research/17-authoring-tools|Authoring Tools]] first, and have `paper.pdf` in your venue's template, plus `style.md` from [[research/15-paper-types-and-writing-styles|Paper Types and Writing Styles]]. The integrity rules from [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]] come back here, for choosing a legitimate venue.
 
 After this lesson you will be able to:
 
@@ -64,7 +64,7 @@ A student's first paper usually goes to a **workshop**, a **student or regional 
 
 For each candidate, check:
 
-1. **Fit.** Is your topic in its scope? Read its call for papers and three recent papers ([[research/11-paper-types-and-writing-styles|lesson 11]]'s style sheet again). A good paper in the wrong venue is rejected as "out of scope".
+1. **Fit.** Is your topic in its scope? Read its call for papers and three recent papers ([[research/15-paper-types-and-writing-styles|lesson 15]]'s style sheet again). A good paper in the wrong venue is rejected as "out of scope".
 2. **Deadline and timeline.** When are submissions due, and when is the decision?
 3. **Limits.** Page limit, format, template.
 4. **Cost.** Conference registration, or journal charges (see open access below). Ask your department about support.
@@ -98,7 +98,7 @@ A **rejection** isn't the end of the path: you use the reviews to improve the pa
 ## Preparing a submission
 <!-- bite: eb7ed8ae-d2ba-419a-b570-dfee62fce318 -->
 
-1. **Template and limits.** Your `paper.pdf` from lesson 13, within the page limit.
+1. **Template and limits.** Your `paper.pdf` from lesson 17, within the page limit.
 2. **Anonymity, for double-blind review.** Remove your name and affiliation, write about your own earlier work in the third person ("Ade et al. showed…" rather than "we showed"), and remove identifying links and acknowledgements until the final version.
 3. **Supplementary material.** Data, code and extra results, if the venue accepts them, anonymised too. Your `data.csv`, `analyse.py` and `figures.py` are exactly this.
 4. **The submission system.** Most venues use one (EasyChair, OpenReview, Microsoft CMT, or the journal's own). You enter title, abstract, authors and topics, and upload the PDF.
@@ -283,19 +283,19 @@ You're done when you can explain preprints, conferences and journals, choose a v
 
 Recap: venues put your paper in front of readers, usually after peer review. Preprints are fast but unchecked; computer science runs on conferences and most other fields on journals; a first paper fits a workshop, student conference or national journal. Choose by fit first, check legitimacy every time, follow the template and anonymity rules, and read metrics and copyright forms with care.
 
-**Next:** [[research/15-peer-review-and-rebuttals|Peer Review and Rebuttals]]. Your paper is with reviewers. Next you learn what they're looking for, how to read their reviews without despair, and how to answer every point.
+**Next:** [[research/19-peer-review-and-rebuttals|Peer Review and Rebuttals]]. Your paper is with reviewers. Next you learn what they're looking for, how to read their reviews without despair, and how to answer every point.
 
 ## Related
 <!-- bite: 54e7602a-56e1-4a83-8cc4-5b12c1b78474 -->
 
-- [[research/11-paper-types-and-writing-styles|Paper Types and Writing Styles]]: the style sheet that started the venue choice.
-- [[research/07-research-ethics-and-integrity|Research Ethics and Integrity]]: why predatory venues and double submission are integrity problems.
-- [[research/13-authoring-tools|Authoring Tools]]: the template and PDF checks your submission uses.
-- [[research/15-peer-review-and-rebuttals|Peer Review and Rebuttals]]: what happens after you submit.
+- [[research/15-paper-types-and-writing-styles|Paper Types and Writing Styles]]: the style sheet that started the venue choice.
+- [[research/10-research-ethics-and-integrity|Research Ethics and Integrity]]: why predatory venues and double submission are integrity problems.
+- [[research/17-authoring-tools|Authoring Tools]]: the template and PDF checks your submission uses.
+- [[research/19-peer-review-and-rebuttals|Peer Review and Rebuttals]]: what happens after you submit.
 
 ## About this lesson
 <!-- bite: 61f21f08-baa5-44c2-bfab-fe29d7baa29d -->
 
-**Level:** intermediate. Lesson 14 of the research subject, opening part C (getting it out). It covers preprints, conferences and journals and how fields differ, choosing a venue, spotting predatory venues, the submission pipeline, preparing a submission (anonymity, supplementary material, cover letter), and camera-ready, metrics and open access. It moves the running study forward: `venues.md` shortlists checked venues, and `submission/` holds the files, submitted or ready.
+**Level:** intermediate. Lesson 18 of the research subject, opening part C (getting it out). It covers preprints, conferences and journals and how fields differ, choosing a venue, spotting predatory venues, the submission pipeline, preparing a submission (anonymity, supplementary material, cover letter), and camera-ready, metrics and open access. It moves the running study forward: `venues.md` shortlists checked venues, and `submission/` holds the files, submitted or ready.
 
 **Sources:** the Think. Check. Submit. checklist and the DOAJ for legitimacy checks; arXiv's endorsement policy; standard conference and journal practice in computer science and engineering. Written to the course standard on 2026-12-08; the picture comes from `scripts/diagrams/research.py`.

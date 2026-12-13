@@ -9,7 +9,7 @@ Scientific writing craft is the skill of turning a correct but hard-to-read draf
 ## Before you start
 <!-- bite: b7319762-4e34-430d-a3fb-bfcdab79c2d2 -->
 
-Read [[research/08-anatomy-of-a-paper|The Anatomy of a Paper]] first, and have your `paper.md` with its skeleton, rough Method and Results, and an introduction outline with contributions. This lesson finishes the draft and then revises it until it reads clearly.
+Read [[research/11-anatomy-of-a-paper|The Anatomy of a Paper]] first, and have your `paper.md` with its skeleton, rough Method and Results, and an introduction outline with contributions. This lesson finishes the draft and then revises it until it reads clearly.
 
 After this lesson you will be able to:
 
@@ -132,7 +132,7 @@ Four first sentences make an argument. Paragraph 4 doesn't: "rain is very import
 
 Most of the world's researchers write papers in a second language, and clear scientific English is a skill you learn, not a talent you're born with. Short, simple sentences are clearer *and* harder to get wrong.
 
-Keep a file of well-built sentences from good papers in your area, and borrow their patterns (not their words). Grammar tools and AI editing can help with polish, if you disclose them as [[research/07-research-ethics-and-integrity|the ethics lesson]] says, but you own every claim. A clear, simple paper beats a fancy, tangled one every time.
+Keep a file of well-built sentences from good papers in your area, and borrow their patterns (not their words). Grammar tools and AI editing can help with polish, if you disclose them as [[research/10-research-ethics-and-integrity|the ethics lesson]] says, but you own every claim. A clear, simple paper beats a fancy, tangled one every time.
 
 ## Step 1: write the discussion and conclusion
 <!-- bite: 80187053-f84f-4f9f-a01a-6d29eb9cbda2 -->
@@ -295,19 +295,19 @@ You're done when you can write a paragraph that opens with its point, make a cla
 
 Recap: write to be understood with the least effort, not to impress. One idea per paragraph, point first. Be concrete, and give each thing one name. Use active voice and strong verbs, and cut the filler. Start each sentence with what the reader knows. Then revise in passes: structure first with a reverse outline, then filler, then read aloud, then cut, then an outside reader.
 
-**Next:** [[research/10-figures-tables-and-presenting-data|Figures, Tables and Presenting Data]], where your results table becomes figures that carry the argument.
+**Next:** [[research/13-figures-tables-and-presenting-data-1|Figures, Tables and Presenting Data 1]], where your results table becomes figures that carry the argument.
 
 ## Related
 <!-- bite: 14d37778-448f-42b6-842d-a27f301ee11e -->
 
-- [[research/08-anatomy-of-a-paper|The Anatomy of a Paper]]: the structure this writing fills.
-- [[research/10-figures-tables-and-presenting-data|Figures, Tables and Presenting Data]]: the visual half of presenting results.
-- [[research/11-paper-types-and-writing-styles|Paper Types and Writing Styles]]: how tone and voice change by field.
-- [[research/06-analyzing-and-interpreting-results|Analysing and Interpreting Results]]: precise claims that don't overreach.
+- [[research/11-anatomy-of-a-paper|The Anatomy of a Paper]]: the structure this writing fills.
+- [[research/13-figures-tables-and-presenting-data-1|Figures, Tables and Presenting Data 1]]: the visual half of presenting results.
+- [[research/15-paper-types-and-writing-styles|Paper Types and Writing Styles]]: how tone and voice change by field.
+- [[research/09-analyzing-and-interpreting-results-2|Analysing and Interpreting Results 2]]: precise claims that don't overreach.
 
 ## About this lesson
 <!-- bite: 07fb3b64-f19d-4014-bf1f-06b17e1d993f -->
 
-**Level:** intermediate. Lesson 09 of the research subject, part B (writing it up). It covers clarity, topic sentences, precision, tight sentences, a worked paragraph revision, old-before-new flow, common mistakes, revising in passes with a worked reverse outline, and writing in a second language. It moves the running study forward to a complete, revised draft of `paper.md`.
+**Level:** intermediate. Lesson 12 of the research subject, part B (writing it up). It covers clarity, topic sentences, precision, tight sentences, a worked paragraph revision, old-before-new flow, common mistakes, revising in passes with a worked reverse outline, and writing in a second language. It moves the running study forward to a complete, revised draft of `paper.md`.
 
 **Source:** Zobel's *Writing for Computer Science*; Joseph Williams' *Style: Lessons in Clarity and Grace* (old before new); Strunk and White's *The Elements of Style*. Rewritten to the course standard, as a hands-on lesson, on 2026-11-26; the pictures come from `scripts/diagrams/research.py`, which asserts the example's word counts.
