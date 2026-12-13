@@ -43,6 +43,7 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 10. [[systems-simulation/10-queueing-systems-1|10 — Queueing Systems 1: Configurations and Characteristics]]: what a queue is, its layouts and its characteristics.
 11. [[systems-simulation/11-queueing-systems-2|11 — Queueing Systems 2: Behaviour, Discipline and Kendall's Notation]]: customers who leave or switch lines, who goes next, and a short code for any queue.
 12. [[systems-simulation/12-measuring-a-queue-1|12 — Measuring a Queue 1: The Performance Measures]]: the numbers a queue is judged by, and how to work them out.
+- [[systems-simulation/checkpoint-1|Checkpoint 1: Systems, Models and Measuring a Queue]]: a 1-hour test on everything in lessons 01 to 12.
 13. [[systems-simulation/13-measuring-a-queue-2|13 — Measuring a Queue 2: A Hand Simulation]]: a full queue simulated by hand on paper.
 14. [[systems-simulation/14-littles-law-and-the-mm1-queue|14 — Little's Law and the M/M/1 Queue]]: the law linking crowd size to waiting time, and the formulas for one server.
 15. [[systems-simulation/15-the-mmc-queue|15 — The M/M/c Queue]]: the formulas when several servers share one line.
@@ -60,6 +61,7 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 ### Part 5: GPSS/H
 
 23. [[systems-simulation/23-gpss-1|23 — GPSS/H 1: Transactions, Resources and Blocks]]: the SSG 418 simulation language: moving transactions, resources and blocks.
+- [[systems-simulation/checkpoint-2|Checkpoint 2: Queues, Random Numbers and GPSS/H Begins]]: a 1-hour test on everything in lessons 01 to 23.
 24. [[systems-simulation/24-gpss-2|24 — GPSS/H 2: Two Complete Models]]: two complete GPSS/H models, a drill and a telephone exchange.
 
 ### Part 6: Building a model
@@ -84,6 +86,7 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 ### Part 9: Arena
 
 35. [[systems-simulation/35-arena-1|35 — Arena 1: The Environment, Modules and Functions]]: the Arena screen, its modules and its functions.
+- [[systems-simulation/checkpoint-3|Checkpoint 3: Data, V&V, Output and Arena Begins]]: a 1-hour test on everything in lessons 01 to 35.
 36. [[systems-simulation/36-arena-2|36 — Arena 2: How Time Works and the Activity Diagram]]: how Arena moves time, and sketching a model before building it.
 37. [[systems-simulation/37-arena-3|37 — Arena 3: Building and Running a Single-Server Queue]]: building and running a one-teller bank, and checking it against theory.
 38. [[systems-simulation/38-arena-4|38 — Arena 4: Branching, Balking and Arena's Other Tools]]: branching paths, customers who give up, and Arena's analysis tools.
@@ -99,6 +102,12 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 ### Exam support (SSG 418 and SSG 517)
 
 - [[systems-simulation/ssg-517-question-bank|SSG 418 and SSG 517 question bank]]: the 2025/26 SSG 517 paper, the 2024/25 data-collection questions, the SSG 418 practice questions and likely questions, unsolved, each pointing to the lesson that teaches it.
+
+## Test yourself
+
+- **Question bank**: [[systems-simulation/ssg-517-question-bank|SSG 418 and SSG 517 Question Bank]]: the collected past papers and practice questions, unsolved, plus new solved practice for every part of the subject, each pointing to the lesson that teaches it.
+- **Checkpoint exams**: 1-hour papers after lessons 12, 23 and 35, each covering everything so far. Each sits in the lesson list above at the end of its lessons: [[systems-simulation/checkpoint-1|Checkpoint 1]], [[systems-simulation/checkpoint-2|Checkpoint 2]] and [[systems-simulation/checkpoint-3|Checkpoint 3]].
+- **Mock exams**: 2-hour papers in the real SSG 517 format (answer four of six, 15 marks each): [[systems-simulation/mock-exam-1|Mock Exam 1: The 2025/26 Paper Format]], [[systems-simulation/mock-exam-2|Mock Exam 2: Queues, GPSS and Random Numbers]] and [[systems-simulation/mock-exam-3|Mock Exam 3: Output, Data and Continuous Systems]].
 
 ## Key ideas to remember
 

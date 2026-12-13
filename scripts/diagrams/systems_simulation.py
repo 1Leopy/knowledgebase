@@ -3644,6 +3644,12 @@ def ss22_checks():
     assert close(0.6 * 8 + 0.4 * 40, 20.8) and close(30 * 1.5, 45)
     assert close(2.093 * 2 / math.sqrt(20), 0.936018, 1e-6)
     assert [x[3] for x in hand_sim([1, 3, 8], [4, 2, 3])] == [5, 7, 11]
+    assert close(30 * 1.5, 45)
+    assert 3 + 1 - 1 + 1 == 4 and close(20 - 4, 16) and close(15 / 20, 0.75) and close((30 - 27) / 30, 0.1)
+    _yd = [10.0]
+    for _ in range(2):
+        _yd.append(_yd[-1] + (-_yd[-1] / 2))
+    assert _yd == [10.0, 5.0, 2.5]
 
 def ss22_sketch_pics():
     r = hand_sim([1, 4, 9], [3, 2, 4])

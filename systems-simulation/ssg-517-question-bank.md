@@ -138,6 +138,309 @@ The author's notes flag these as likely in other years:
 5. Compare simulation output with the M/M/1 formulas as a validation exercise. → [[systems-simulation/14-littles-law-and-the-mm1-queue|14 — Little's Law and the M/M/1 Queue]]
 6. Write a GPSS/H model for a single-server queue and read its report. → [[systems-simulation/24-gpss-2|24 — GPSS/H 2]]
 
+
+## 01. Systems and models (lessons 01–06)
+
+New solved practice written from lessons 01–06, with fresh numbers.
+
+### A petrol station's state count
+
+→ [[systems-simulation/03-systems-and-their-components|03 — Systems and Their Components]]
+
+**A petrol station system starts with 3 cars in it. In order: a car arrives, a car finishes and leaves, a car arrives. How many cars are in the system now, and which of the five components changed?**
+
+<details><summary>Solution</summary>
+
+$3 + 1 - 1 + 1 = \mathbf{4}$ cars. The events (arrivals, departure) changed the state variable — cars in system — at three instants; the component that changed is the **state**, while each car remains an entity with its own attributes (fuel type, litres wanted) throughout.
+
+**Revise:** [[systems-simulation/03-systems-and-their-components|03 — Systems and Their Components]].
+
+</details>
+
+### Purpose picks the bridge model
+
+→ [[systems-simulation/04-modelling-1|04 — Modelling 1]]
+
+**An engineer must (i) estimate floodwater force on a bridge pier over a season and (ii) find the wind speed at which the deck starts to vibrate dangerously. For each purpose, is a particle-style, rigid-body or deformable-body model the right starting point?**
+
+<details><summary>Solution</summary>
+
+(i) **Particle-style level:** seasonal force needs flows and levels over time, like the aircraft-as-particle case for fuel — keep the path/loads, leave out flexing. (ii) **Deformable:** dangerous vibration *is* flexing over time, which neither a point nor a rigid shape can show. Same bridge, different models, because the purpose decides — neither is "the" model.
+
+**Revise:** [[systems-simulation/04-modelling-1|04 — Modelling 1]].
+
+</details>
+
+## 02. The simulation study (lessons 07–08)
+
+New solved practice written from lessons 07–08, with fresh scenarios.
+
+### Where the clinic study goes back
+
+→ [[systems-simulation/07-the-simulation-study-1|07 — The Simulation Study 1]]
+
+**A clinic model's average queue comes out at three times the real clinic's, although the program was verified against its design. Where does the twelve-step study go back to, and why not to fixing code?**
+
+<details><summary>Solution</summary>
+
+Back to **model conceptualisation and data collection** (steps 3–4). Verification already passed — the program matches its design — so the mismatch lives in the design or its inputs, not the code. Fixing code would only re‑verify a wrong model more faithfully.
+
+**Revise:** [[systems-simulation/07-the-simulation-study-1|07 — The Simulation Study 1]].
+
+</details>
+
+### The merge that keeps the loop
+
+→ [[systems-simulation/08-the-simulation-study-2|08 — The Simulation Study 2]]
+
+**In the ten-step class version, which single step covers the twelve-step list's experimental design, production runs and more-runs? Does the precision loop survive the merge?**
+
+<details><summary>Solution</summary>
+
+Step 9, **model experimentation**. The loop survives inside it: design the runs, run them, check whether the estimates are precise enough, and run more if not — merging lines on the list merges no work, exactly as lesson 08 warns.
+
+**Revise:** [[systems-simulation/08-the-simulation-study-2|08 — The Simulation Study 2]].
+
+</details>
+
+## 03. Discrete-event simulation and queues (lessons 09–15)
+
+New solved practice written from lessons 09–15, with fresh numbers.
+
+### A three-customer hand simulation
+
+→ [[systems-simulation/13-measuring-a-queue-2|13 — Measuring a Queue 2]]
+
+**One server, FIFO: arrivals at minutes 2, 5, 9 with service times 6, 2, 3 minutes. Find each departure and delay, and the mean delay.**
+
+<details><summary>Solution</summary>
+
+Customer 1: $2$ to $8$, delay $0$. Customer 2: starts $\max(5, 8) = 8$, leaves $10$, delay $3$. Customer 3: starts $\max(9, 10) = 10$, leaves $13$, delay $1$. Mean delay $= (0 + 3 + 1)/3 = \mathbf{4/3}$ minutes (about $1.33$). Times in system are $6$, $5$, $4$.
+
+**Revise:** [[systems-simulation/13-measuring-a-queue-2|13 — Measuring a Queue 2]].
+
+</details>
+
+### An M/M/1 queue from scratch
+
+→ [[systems-simulation/14-littles-law-and-the-mm1-queue|14 — Little's Law and the M/M/1 Queue]]
+
+**An M/M/1 queue has λ = 5 per hour and μ = 8 per hour. Find ρ, L, Lq, Wq in minutes, and P0, checking Lq with Little's law.**
+
+<details><summary>Solution</summary>
+
+$\rho = 5/8 = \mathbf{0.625}$; $L = 0.625/0.375 = \mathbf{5/3 \approx 1.67}$ customers; $L_q = 0.625^2/0.375 = \mathbf{25/24 \approx 1.04}$ customers. $W_q = \rho/(\mu - \lambda) = 0.625/3$ hours $= \mathbf{12.5}$ minutes. Check: $L_q = \lambda W_q = 5 \times (12.5/60) \approx 1.04$. ✓ And $P_0 = 1 - \rho = \mathbf{0.375}$.
+
+**Revise:** [[systems-simulation/14-littles-law-and-the-mm1-queue|14 — Little's Law and the M/M/1 Queue]].
+
+</details>
+
+## 04. Random numbers and Monte Carlo (lessons 16–22)
+
+New solved practice written from lessons 16–22, with fresh numbers.
+
+### A congruential sequence by hand
+
+→ [[systems-simulation/17-random-numbers-2|17 — Random Numbers 2]]
+
+**Generate the first three whole numbers and random numbers with X0 = 11, a = 9, c = 4, m = 100.**
+
+<details><summary>Solution</summary>
+
+$X_1 = (9 \times 11 + 4) \bmod 100 = 103 \bmod 100 = 3$, so $R_1 = 0.03$. $X_2 = (27 + 4) \bmod 100 = 31$, $R_2 = 0.31$. $X_3 = (279 + 4) \bmod 100 = 83$, $R_3 = 0.83$. Each $X$ feeds the next step, never the seed again.
+
+**Revise:** [[systems-simulation/17-random-numbers-2|17 — Random Numbers 2]].
+
+</details>
+
+### Kolmogorov–Smirnov on three numbers
+
+→ [[systems-simulation/19-testing-random-numbers-1|19 — Testing Random Numbers 1]]
+
+**Three random numbers are 0.3, 0.55, 0.85. Compute D+ and D−, and decide at α = 0.05 given the critical value 0.708 for N = 3.**
+
+<details><summary>Solution</summary>
+
+Sorted already, with $i/N = 1/3, 2/3, 1$: $i/N - R_{(i)}$ gaps are $0.033$, $0.117$, $0.15$, so $D^+ = \mathbf{0.15}$. $R_{(i)} - (i-1)/N$ gaps are $0.3$, $0.217$, $0.183$, so $D^- = \mathbf{0.3}$ and $D = 0.3$. Since $0.3 < 0.708$, **do not reject** uniformity — no evidence against it in three numbers, which is not proof of it.
+
+**Revise:** [[systems-simulation/19-testing-random-numbers-1|19 — Testing Random Numbers 1]].
+
+</details>
+
+### A two-dart area estimate
+
+→ [[systems-simulation/22-monte-carlo-simulation|22 — Monte Carlo Simulation]]
+
+**Estimate the area under f(x) = x² from 0 to 2 with random numbers 0.2 and 0.8, and compare with the true area 8/3.**
+
+<details><summary>Solution</summary>
+
+$x$ values: $2 \times 0.2 = 0.4$ and $2 \times 0.8 = 1.6$; heights $0.16$ and $2.56$, averaging $1.36$. Estimate $= 2 \times 1.36 = \mathbf{2.72}$, against true $8/3 \approx 2.67$ — close here by luck of the draws; two samples carry wide sampling error either way.
+
+**Revise:** [[systems-simulation/22-monte-carlo-simulation|22 — Monte Carlo Simulation]].
+
+</details>
+
+## 05. GPSS/H (lessons 23–24)
+
+New solved practice written from lessons 23–24, with fresh numbers.
+
+### Reading operands, writing a wash model
+
+→ [[systems-simulation/23-gpss-1|23 — GPSS/H 1]] and [[systems-simulation/24-gpss-2|24 — GPSS/H 2]]
+
+**Cars arrive as GENERATE 9,3 at a one-bay wash served as ADVANCE 6,1, first come first served. (a) Between what times do cars arrive and wash? (b) Write the GPSS model, stopping after 80 cars have left. (c) What utilisation should a long run expect?**
+
+<details><summary>Solution</summary>
+
+(a) Arrivals uniform $9 \pm 3$: $6$ to $12$ time units; wash uniform $6 \pm 1$: $5$ to $7$. (b)
+
+```text
+        SIMULATE
+        GENERATE   9,3
+        QUEUE      Line
+        SEIZE      Bay
+        DEPART     Line
+        ADVANCE    6,1
+        RELEASE    Bay
+        TERMINATE  1
+        START      80
+```
+
+(c) Expected utilisation $=$ mean service $/$ mean inter-arrival $= 6/9 = \mathbf{2/3 \approx 0.67}$.
+
+**Revise:** [[systems-simulation/24-gpss-2|24 — GPSS/H 2]].
+
+</details>
+
+## 06. Building a model (lessons 25–26)
+
+New solved practice written from lessons 25–26, with fresh numbers.
+
+### Refilling the warehouse
+
+→ [[systems-simulation/26-model-building-2|26 — Model Building 2]]
+
+**Production blocks at the target R = 500. Demands of 120 then 150 arrive with no production meanwhile; production restarts at r = 150 in batches of 5. Trace the stock and count the batches to refill to target.**
+
+<details><summary>Solution</summary>
+
+$500 - 120 = 280$ (still blocked, above $150$); $280 - 150 = \mathbf{130 \le 150}$, so production restarts. Refill to $500$: $(500 - 130)/5 = 370/5 = \mathbf{74}$ batches.
+
+**Revise:** [[systems-simulation/26-model-building-2|26 — Model Building 2]].
+
+</details>
+
+### Merging Monday with Sunday
+
+→ [[systems-simulation/26-model-building-2|26 — Model Building 2]]
+
+**An analyst merges Monday peak-hour arrival samples with Sunday quiet samples into one dataset "to get more data". Which data-collection rule is broken, and what should happen instead?**
+
+<details><summary>Solution</summary>
+
+The homogeneity rule: combine only data from the same conditions. Monday rush and Sunday quiet belong to different populations, so merging fabricates an average day that never occurs. Instead, test homogeneity (or simply keep the periods separate, as nonstationary modelling in lesson 29 requires) and model each regime on its own samples.
+
+**Revise:** [[systems-simulation/26-model-building-2|26 — Model Building 2]] and [[systems-simulation/30-collecting-and-preparing-data|30 — Collecting and Preparing Data]].
+
+</details>
+
+## 07. Input analysis and data (lessons 27–30)
+
+New solved practice written from lessons 27–30, with fresh numbers.
+
+### Stem-and-leaf and a first mean
+
+→ [[systems-simulation/27-input-analysis-1|27 — Input Analysis 1]]
+
+**Service times in minutes are 14, 19, 23, 28, 31. Draw the stem-and-leaf diagram (tens as stems) and give the sample mean.**
+
+<details><summary>Solution</summary>
+
+Stem 1: leaves 4 9; stem 2: leaves 3 8; stem 3: leaf 1 — read each row as tens×10+leaf: 14, 19 / 23, 28 / 31. Mean $= (14 + 19 + 23 + 28 + 31)/5 = 115/5 = \mathbf{23}$ minutes. Turned on its side the leaves are histogram bars, and every original value survives.
+
+**Revise:** [[systems-simulation/27-input-analysis-1|27 — Input Analysis 1]].
+
+</details>
+
+### Expected arrivals in a peak window
+
+→ [[systems-simulation/29-input-analysis-3|29 — Input Analysis 3]]
+
+**A clinic's NHPP rate is 20 arrivals per hour from 12:00 to 14:30. How many arrivals are expected in that window, and what single-rate mistake does this avoid?**
+
+<details><summary>Solution</summary>
+
+Expected $= 20 \times 2.5 = \mathbf{50}$ arrivals at the constant rate held within the period. Averaging that peak into a daily rate would spread the $50$ across quiet hours and erase the lunchtime queues the model exists to predict — the nonstationary GIGO of lessons 27 and 29.
+
+**Revise:** [[systems-simulation/29-input-analysis-3|29 — Input Analysis 3]].
+
+</details>
+
+## 08. Verification, validation and output (lessons 31–34)
+
+New solved practice written from lessons 31–34, with fresh numbers.
+
+### A confidence interval from sixteen replications
+
+→ [[systems-simulation/34-output-analysis|34 — Output Analysis]]
+
+**16 replications give a mean time in system of 9 minutes with s = 2 minutes; t for 15 degrees of freedom at 95% is 2.131. Find the 95% half-width and interval.**
+
+<details><summary>Solution</summary>
+
+Half-width $= 2.131 \times 2/\sqrt{16} = 2.131 \times 0.5 \approx \mathbf{1.07}$ minutes, so the true mean lies between about $9 - 1.07 = \mathbf{7.93}$ and $9 + 1.07 = \mathbf{10.07}$ minutes with $95\%$ confidence — the honest range to quote instead of the single number $9$.
+
+**Revise:** [[systems-simulation/34-output-analysis|34 — Output Analysis]].
+
+</details>
+
+### How fast is the calibrated model?
+
+→ [[systems-simulation/32-verification-and-validation-2|32 — Verification and Validation 2]]
+
+**A calibrated model's route time is 54 minutes against a real 60 minutes on the same routes. By what percentage is the model fast, and what is the next calibration step?**
+
+<details><summary>Solution</summary>
+
+Error $= (60 - 54)/60 = \mathbf{10\%}$ fast. Next: adjust the responsible inputs (city speeds, loading times), rerun and compare again until inside tolerance — then test on held‑back routes never used for tuning, and document the validated range.
+
+**Revise:** [[systems-simulation/32-verification-and-validation-2|32 — Verification and Validation 2]].
+
+</details>
+
+## 09. Arena, languages, animation and continuous systems (lessons 35–46)
+
+New solved practice written from lessons 35–46, with fresh numbers.
+
+### A Pollaczek–Khinchine check with fresh numbers
+
+→ [[systems-simulation/37-arena-3|37 — Arena 3]]
+
+**An Arena bank has EXPO(6) arrivals and NORM(3, 1) service, one server. Find the expected utilisation and average queue wait, and the average queue length.**
+
+<details><summary>Solution</summary>
+
+$\rho = 3/6 = \mathbf{0.5}$; $E[S^2] = 1 + 9 = 10$; $\lambda = 1/6$ per minute. $W_q = (1/6 \times 10)/(2 \times 0.5) = 1.667/1 \approx \mathbf{1.67}$ minutes, and $L_q = \lambda W_q \approx \mathbf{0.28}$ customers by Little's law. An Arena report near those values, within its half‑widths, passes the check.
+
+**Revise:** [[systems-simulation/37-arena-3|37 — Arena 3]].
+
+</details>
+
+### One reckless Euler step on the RC equation
+
+→ [[systems-simulation/45-simulating-continuous-systems|45 — Simulating Continuous Systems]]
+
+**Euler on dy/dt = (10 − y)/2 with h = 2 from y(0) = 0: find y(2), and compare with the exact value 10(1 − e⁻¹) ≈ 6.32 volts.**
+
+<details><summary>Solution</summary>
+
+Slope at $0$ is $5$, so $y(2) = 0 + 2 \times 5 = \mathbf{10}$ volts — the whole step spent at the starting slope overshoots the exact $6.32$ by more than half. At $h = 1$ Euler gave $7.5$ at $t = 2$; halving the step halves the overshoot region, which is why continuous languages expose $h$ as a deliberate choice (lesson 46).
+
+**Revise:** [[systems-simulation/45-simulating-continuous-systems|45 — Simulating Continuous Systems]].
+
+</details>
+
 ## Related
 
 - [[systems-simulation/index|Systems simulation map]]
