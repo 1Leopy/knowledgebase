@@ -880,6 +880,7 @@
   "REP": "reply, the KDC's half of a Kerberos message pair, as in AS-REP and TGS-REP",
   "REQ": "request, the client's half of a Kerberos message pair, as in AS-REQ and TGS-REQ",
   "REST": "representational state transfer",
+  "RESTART": "restart: as in TRUNCATE ... RESTART IDENTITY, resetting identity sequences back to 1",
   "RF": "radio frequency; also remaining life (sum-of-the-years digits depreciation): years left at the start of the year",
   "RFC": "request for comments, the document series that specifies internet protocols",
   "RGB": "red, green, blue",
