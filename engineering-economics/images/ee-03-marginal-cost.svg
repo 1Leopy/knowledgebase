@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<title>Marginal cost from total cost near 200 units for a workshop with fixed cost 9,000 naira and variable cost 42 naira per unit: total cost is 17,400 naira at 200 units and 17,442 naira at 201 units, and the orange segment between those two points, the marginal cost of the 201st unit, is 42 naira</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="105.0" y1="35.0" x2="105.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="105.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">190</text>
+<line x1="185.0" y1="35.0" x2="185.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="185.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">195</text>
+<line x1="265.0" y1="35.0" x2="265.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="265.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">200</text>
+<line x1="345.0" y1="35.0" x2="345.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="345.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">205</text>
+<line x1="425.0" y1="35.0" x2="425.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="425.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">210</text>
+<line x1="505.0" y1="35.0" x2="505.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="505.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">215</text>
+<line x1="105.0" y1="289.5" x2="505.0" y2="289.5" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="293.5" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">17,000</text>
+<line x1="105.0" y1="225.9" x2="505.0" y2="225.9" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="229.9" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">17,250</text>
+<line x1="105.0" y1="162.3" x2="505.0" y2="162.3" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="166.3" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">17,500</text>
+<line x1="105.0" y1="98.6" x2="505.0" y2="98.6" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="102.6" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">17,750</text>
+<line x1="105.0" y1="35.0" x2="505.0" y2="35.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="99.0" y="39.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">18,000</text>
+<line x1="105.0" y1="315.0" x2="505.0" y2="315.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="105.0" y1="35.0" x2="105.0" y2="315.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="305.0" y="351.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">output (units)</text>
+<text x="53.0" y="175.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 53.0 175.0)">total cost (₦)</text>
+<path d="M 105.0 294.6 L 121.0 283.9 L 137.0 273.3 L 153.0 262.6 L 169.0 251.9 L 185.0 241.2 L 201.0 230.5 L 217.0 219.8 L 233.0 209.1 L 249.0 198.4 L 265.0 187.7 L 281.0 177.0 L 297.0 166.3 L 313.0 155.7 L 329.0 145.0 L 345.0 134.3 L 361.0 123.6 L 377.0 112.9 L 393.0 102.2 L 409.0 91.5 L 425.0 80.8 L 441.0 70.1 L 457.0 59.4 L 473.0 48.7 L 489.0 38.1 L 505.0 27.4" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<path d="M 265.0 187.7 L 281.0 177.0" stroke="#f59e0b" stroke-width="5" fill="none"/>
+<circle cx="265.0" cy="187.7" r="6" fill="#059669" stroke="#ffffff"/>
+<circle cx="281.0" cy="177.0" r="6" fill="#059669" stroke="#ffffff"/>
+<text x="257.0" y="209.7" font-size="12" fill="#059669" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">200 units: 17,400</text>
+<text x="293.0" y="163.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">201 units: 17,442</text>
+<text x="393.0" y="131.7" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">one more unit: +42</text>
+</svg>

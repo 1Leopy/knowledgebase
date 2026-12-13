@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" width="620" height="390" role="img">
+<title>Semi-variable electricity cost: a fixed standing charge of 6,000 naira plus 85 naira for every kilowatt-hour used, so 240 kilowatt-hours cost 26,400 naira; the line starts at 6,000 on the cost axis, not at zero</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="95.0" y1="35.0" x2="95.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="95.0" y="321.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="175.0" y1="35.0" x2="175.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="175.0" y="321.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">60</text>
+<line x1="255.0" y1="35.0" x2="255.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="255.0" y="321.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">120</text>
+<line x1="335.0" y1="35.0" x2="335.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="335.0" y="321.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">180</text>
+<line x1="415.0" y1="35.0" x2="415.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="415.0" y="321.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">240</text>
+<line x1="495.0" y1="35.0" x2="495.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="495.0" y="321.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">300</text>
+<line x1="95.0" y1="305.0" x2="495.0" y2="305.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="89.0" y="309.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0k</text>
+<line x1="95.0" y1="237.5" x2="495.0" y2="237.5" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="89.0" y="241.5" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8k</text>
+<line x1="95.0" y1="170.0" x2="495.0" y2="170.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="89.0" y="174.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">16k</text>
+<line x1="95.0" y1="102.5" x2="495.0" y2="102.5" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="89.0" y="106.5" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">24k</text>
+<line x1="95.0" y1="35.0" x2="495.0" y2="35.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="89.0" y="39.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">32k</text>
+<line x1="95.0" y1="305.0" x2="495.0" y2="305.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="95.0" y1="35.0" x2="95.0" y2="305.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="295.0" y="341.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">kilowatt-hours used</text>
+<text x="43.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 43.0 170.0)">cost (₦ thousand)</text>
+<path d="M 95.0 254.4 L 108.3 247.2 L 121.7 240.0 L 135.0 232.9 L 148.3 225.7 L 161.7 218.5 L 175.0 211.3 L 188.3 204.2 L 201.7 197.0 L 215.0 189.8 L 228.3 182.7 L 241.7 175.5 L 255.0 168.3 L 268.3 161.1 L 281.7 154.0 L 295.0 146.8 L 308.3 139.6 L 321.7 132.5 L 335.0 125.3 L 348.3 118.1 L 361.7 110.9 L 375.0 103.8 L 388.3 96.6 L 401.7 89.4 L 415.0 82.2 L 428.3 75.1 L 441.7 67.9 L 455.0 60.7 L 468.3 53.6 L 481.7 46.4 L 495.0 39.2" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<circle cx="95.0" cy="254.4" r="5" fill="#dc2626" stroke="#ffffff"/>
+<circle cx="415.0" cy="82.2" r="6" fill="#059669" stroke="#ffffff"/>
+<text x="107.0" y="244.4" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">fixed charge 6,000</text>
+<text x="425.0" y="72.2" font-size="12" fill="#059669" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">240 kWh: 26,400</text>
+<text x="295.0" y="220.6" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">plus 85 per kWh</text>
+</svg>
