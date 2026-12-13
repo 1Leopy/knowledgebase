@@ -1,0 +1,38 @@
+<svg role="img" width="1015pt" height="73pt"
+ viewBox="0.00 0.00 1015.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The SQLAlchemy swap: the lifespan builds an async engine and sessionmaker, SaMenuRepository meets the same MenuRepository protocol, and only that one construction line changes while services, routes and the asyncpg orders store carry on</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 996.9,-55.08 996.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M140.1,-37.08C140.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 140.1,0 140.1,0 146.1,0 152.1,-6 152.1,-12 152.1,-12 152.1,-25.08 152.1,-25.08 152.1,-31.08 146.1,-37.08 140.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="76.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_async_engine</text>
+<text xml:space="preserve" text-anchor="middle" x="76.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">postgresql+asyncpg://</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M537.2,-37.08C537.2,-37.08 196.1,-37.08 196.1,-37.08 190.1,-37.08 184.1,-31.08 184.1,-25.08 184.1,-25.08 184.1,-12 184.1,-12 184.1,-6 190.1,0 196.1,0 196.1,0 537.2,0 537.2,0 543.2,0 549.2,-6 549.2,-12 549.2,-12 549.2,-25.08 549.2,-25.08 549.2,-31.08 543.2,-37.08 537.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="366.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SaMenuRepository(sessionmaker)</text>
+<text xml:space="preserve" text-anchor="middle" x="366.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuRepository protocol, Core select/insert/update/delete</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M152.5,-18.54C159.43,-18.54 166.63,-18.54 174.02,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="173.97,-21.34 181.97,-18.54 173.97,-15.74 173.97,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M748.3,-36.54C748.3,-36.54 593.2,-36.54 593.2,-36.54 587.2,-36.54 581.2,-30.54 581.2,-24.54 581.2,-24.54 581.2,-12.54 581.2,-12.54 581.2,-6.54 587.2,-0.54 593.2,-0.54 593.2,-0.54 748.3,-0.54 748.3,-0.54 754.3,-0.54 760.3,-6.54 760.3,-12.54 760.3,-12.54 760.3,-24.54 760.3,-24.54 760.3,-30.54 754.3,-36.54 748.3,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="670.75" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService (unchanged)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M549.48,-18.54C557.04,-18.54 564.49,-18.54 571.75,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="571.33,-21.34 579.33,-18.54 571.33,-15.74 571.33,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M966.9,-37.08C966.9,-37.08 804.3,-37.08 804.3,-37.08 798.3,-37.08 792.3,-31.08 792.3,-25.08 792.3,-25.08 792.3,-12 792.3,-12 792.3,-6 798.3,0 804.3,0 804.3,0 966.9,0 966.9,0 972.9,0 978.9,-6 978.9,-12 978.9,-12 978.9,-25.08 978.9,-25.08 978.9,-31.08 972.9,-37.08 966.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="885.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">OrdersService (unchanged)</text>
+<text xml:space="preserve" text-anchor="middle" x="885.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">still on asyncpg</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M760.78,-18.54C767.99,-18.54 775.31,-18.54 782.6,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="782.3,-21.34 790.3,-18.54 782.3,-15.74 782.3,-21.34"/>
+</g>
+</g>
+</svg>

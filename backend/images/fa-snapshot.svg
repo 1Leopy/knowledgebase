@@ -1,0 +1,32 @@
+<svg role="img" width="460pt" height="163pt"
+ viewBox="0.00 0.00 460.00 163.00" xmlns="http://www.w3.org/2000/svg">
+<title>The summary three queries with order 13 committed after the first one: at Read Committed the first says 12 orders waiting, the second takings include order 13, and the third shows the pot one plate lower; at Repeatable Read all three see the first snapshot</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 144.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-144.58 441.95,-144.58 441.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M411.95,-126.58C411.95,-126.58 220.1,-126.58 220.1,-126.58 214.1,-126.58 208.1,-120.58 208.1,-114.58 208.1,-114.58 208.1,-88 208.1,-88 208.1,-82 214.1,-76 220.1,-76 220.1,-76 411.95,-76 411.95,-76 417.95,-76 423.95,-82 423.95,-88 423.95,-88 423.95,-114.58 423.95,-114.58 423.95,-120.58 417.95,-126.58 411.95,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="316.03" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Read Committed</text>
+<text xml:space="preserve" text-anchor="middle" x="316.03" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12 orders, then takings with #13,</text>
+<text xml:space="preserve" text-anchor="middle" x="316.03" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then pot one lower: disagree</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M396.2,-50.58C396.2,-50.58 235.85,-50.58 235.85,-50.58 229.85,-50.58 223.85,-44.58 223.85,-38.58 223.85,-38.58 223.85,-12 223.85,-12 223.85,-6 229.85,0 235.85,0 235.85,0 396.2,0 396.2,0 402.2,0 408.2,-6 408.2,-12 408.2,-12 408.2,-38.58 408.2,-38.58 408.2,-44.58 402.2,-50.58 396.2,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="316.03" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Repeatable Read read&#45;only</text>
+<text xml:space="preserve" text-anchor="middle" x="316.03" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">all three see 12: agree</text>
+<text xml:space="preserve" text-anchor="middle" x="316.03" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">#13 appears next summary</text>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M164.1,-81.83C164.1,-81.83 12,-81.83 12,-81.83 6,-81.83 0,-75.83 0,-69.83 0,-69.83 0,-56.75 0,-56.75 0,-50.75 6,-44.75 12,-44.75 12,-44.75 164.1,-44.75 164.1,-44.75 170.1,-44.75 176.1,-50.75 176.1,-56.75 176.1,-56.75 176.1,-69.83 176.1,-69.83 176.1,-75.83 170.1,-81.83 164.1,-81.83"/>
+<text xml:space="preserve" text-anchor="middle" x="88.05" y="-64.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen summary</text>
+<text xml:space="preserve" text-anchor="middle" x="88.05" y="-50.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 queries, one transaction</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M176.74,-78.04C183.89,-79.24 191.19,-80.47 198.51,-81.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="197.93,-84.44 206.28,-83 198.86,-78.92 197.93,-84.44"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M176.74,-48.54C189.02,-46.48 201.72,-44.34 214.22,-42.24"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="214.36,-45.06 221.78,-40.97 213.43,-39.54 214.36,-45.06"/>
+</g>
+</g>
+</svg>
