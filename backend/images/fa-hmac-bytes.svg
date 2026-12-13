@@ -1,0 +1,38 @@
+<svg role="img" width="807pt" height="135pt"
+ viewBox="0.00 0.00 807.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>HMAC over exact bytes: Paystack signs the body exactly as sent with HMAC-SHA512 hex; re-serialising the parsed JSON would change whitespace and break every signature, so the route checks the cached raw bytes before parsing anything</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 116.54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-116.54 788.8,-116.54 788.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M186.6,-68.08C186.6,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 186.6,-31 186.6,-31 192.6,-31 198.6,-37 198.6,-43 198.6,-43 198.6,-56.08 198.6,-56.08 198.6,-62.08 192.6,-68.08 186.6,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="99.3" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">raw bytes as arrived</text>
+<text xml:space="preserve" text-anchor="middle" x="99.3" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">await request.body() (cached)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M477.2,-68.08C477.2,-68.08 242.6,-68.08 242.6,-68.08 236.6,-68.08 230.6,-62.08 230.6,-56.08 230.6,-56.08 230.6,-43 230.6,-43 230.6,-37 236.6,-31 242.6,-31 242.6,-31 477.2,-31 477.2,-31 483.2,-31 489.2,-37 489.2,-43 489.2,-43 489.2,-56.08 489.2,-56.08 489.2,-62.08 483.2,-68.08 477.2,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="359.9" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HMAC&#45;SHA512(secret, raw bytes)</text>
+<text xml:space="preserve" text-anchor="middle" x="359.9" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">compare_digest vs x&#45;paystack&#45;signature</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M199.17,-49.54C206.29,-49.54 213.54,-49.54 220.83,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="220.55,-52.34 228.55,-49.54 220.55,-46.74 220.55,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M716.8,-98.54C716.8,-98.54 575.2,-98.54 575.2,-98.54 569.2,-98.54 563.2,-92.54 563.2,-86.54 563.2,-86.54 563.2,-74.54 563.2,-74.54 563.2,-68.54 569.2,-62.54 575.2,-62.54 575.2,-62.54 716.8,-62.54 716.8,-62.54 722.8,-62.54 728.8,-68.54 728.8,-74.54 728.8,-74.54 728.8,-86.54 728.8,-86.54 728.8,-92.54 722.8,-98.54 716.8,-98.54"/>
+<text xml:space="preserve" text-anchor="middle" x="646" y="-74.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">match: parse, settle, 200</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M489.65,-63.59C511.17,-65.94 533.09,-68.33 553.43,-70.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="552.9,-73.31 561.15,-71.39 553.51,-67.74 552.9,-73.31"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M758.8,-37.08C758.8,-37.08 533.2,-37.08 533.2,-37.08 527.2,-37.08 521.2,-31.08 521.2,-25.08 521.2,-25.08 521.2,-12 521.2,-12 521.2,-6 527.2,0 533.2,0 533.2,0 758.8,0 758.8,0 764.8,0 770.8,-6 770.8,-12 770.8,-12 770.8,-25.08 770.8,-25.08 770.8,-31.08 764.8,-37.08 758.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="646" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mismatch: 401 bad&#45;webhook&#45;signature</text>
+<text xml:space="preserve" text-anchor="middle" x="646" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nothing parsed</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M489.65,-35.49C496.98,-34.69 504.36,-33.89 511.7,-33.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="511.83,-35.89 519.48,-32.24 511.22,-30.32 511.83,-35.89"/>
+</g>
+</g>
+</svg>

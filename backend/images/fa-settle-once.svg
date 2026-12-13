@@ -1,0 +1,30 @@
+<svg role="img" width="566pt" height="135pt"
+ viewBox="0.00 0.00 566.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Settling exactly once: the first conditional UPDATE where status is started changes the payment and sets paid_at; the duplicate webhook finds status already succeeded, updates nothing, and is acked without doing the work twice</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 548.45,-117.08 548.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M260.85,-68.08C260.85,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 260.85,-31 260.85,-31 266.85,-31 272.85,-37 272.85,-43 272.85,-43 272.85,-56.08 272.85,-56.08 272.85,-62.08 266.85,-68.08 260.85,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="136.43" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">webhook 1: UPDATE where status=started</text>
+<text xml:space="preserve" text-anchor="middle" x="136.43" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 row: succeeded + paid_at</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M509.45,-99.08C509.45,-99.08 325.85,-99.08 325.85,-99.08 319.85,-99.08 313.85,-93.08 313.85,-87.08 313.85,-87.08 313.85,-74 313.85,-74 313.85,-68 319.85,-62 325.85,-62 325.85,-62 509.45,-62 509.45,-62 515.45,-62 521.45,-68 521.45,-74 521.45,-74 521.45,-87.08 521.45,-87.08 521.45,-93.08 515.45,-99.08 509.45,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="417.65" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">webhook 2 (duplicate)</text>
+<text xml:space="preserve" text-anchor="middle" x="417.65" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 rows: already settled, ack 200</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M273.36,-64.63C283.66,-65.77 293.98,-66.92 304.11,-68.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="303.59,-70.8 311.85,-68.9 304.21,-65.24 303.59,-70.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M518.45,-37.08C518.45,-37.08 316.85,-37.08 316.85,-37.08 310.85,-37.08 304.85,-31.08 304.85,-25.08 304.85,-25.08 304.85,-12 304.85,-12 304.85,-6 310.85,0 316.85,0 316.85,0 518.45,0 518.45,0 524.45,0 530.45,-6 530.45,-12 530.45,-12 530.45,-25.08 530.45,-25.08 530.45,-31.08 524.45,-37.08 518.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="417.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">verify call racing the webhook</text>
+<text xml:space="preserve" text-anchor="middle" x="417.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same conditional update arbitrates</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M273.36,-34.45C280.67,-33.64 288,-32.82 295.26,-32.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="295.27,-34.83 302.91,-31.17 294.65,-29.27 295.27,-34.83"/>
+</g>
+</g>
+</svg>

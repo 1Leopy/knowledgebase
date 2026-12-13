@@ -1,0 +1,30 @@
+<svg role="img" width="940pt" height="73pt"
+ viewBox="0.00 0.00 940.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Order 42, N3,000, paid then refunded, in the ledger: capture moves -300,000 kobo from customers, +285,500 to mama_put and +14,500 to paystack_fees; refund moves +300,000 back to customers and -300,000 from mama_put; each movement sums to zero and mama_put ends at -14,500 kobo, the fee a refund costs</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 922.3,-55.08 922.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M332.1,-37.08C332.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 332.1,0 332.1,0 338.1,0 344.1,-6 344.1,-12 344.1,-12 344.1,-25.08 344.1,-25.08 344.1,-31.08 338.1,-37.08 332.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="172.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">capture movement (sum 0)</text>
+<text xml:space="preserve" text-anchor="middle" x="172.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customers &#45;300000, mama_put +285500, fees +14500</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M626.45,-37.08C626.45,-37.08 388.1,-37.08 388.1,-37.08 382.1,-37.08 376.1,-31.08 376.1,-25.08 376.1,-25.08 376.1,-12 376.1,-12 376.1,-6 382.1,0 388.1,0 388.1,0 626.45,0 626.45,0 632.45,0 638.45,-6 638.45,-12 638.45,-12 638.45,-25.08 638.45,-25.08 638.45,-31.08 632.45,-37.08 626.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="507.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refund movement (sum 0)</text>
+<text xml:space="preserve" text-anchor="middle" x="507.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customers +300000, mama_put &#45;300000</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M344.54,-18.54C351.94,-18.54 359.33,-18.54 366.65,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="366.36,-21.34 374.36,-18.54 366.36,-15.74 366.36,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M892.3,-37.08C892.3,-37.08 682.45,-37.08 682.45,-37.08 676.45,-37.08 670.45,-31.08 670.45,-25.08 670.45,-25.08 670.45,-12 670.45,-12 670.45,-6 676.45,0 682.45,0 682.45,0 892.3,0 892.3,0 898.3,0 904.3,-6 904.3,-12 904.3,-12 904.3,-25.08 904.3,-25.08 904.3,-31.08 898.3,-37.08 892.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="787.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mama_put balance = sum of entries</text>
+<text xml:space="preserve" text-anchor="middle" x="787.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;14,500 kobo: the refund cost N145</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M638.77,-18.54C646.12,-18.54 653.49,-18.54 660.82,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="660.55,-21.34 668.55,-18.54 660.55,-15.74 660.55,-21.34"/>
+</g>
+</g>
+</svg>
