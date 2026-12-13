@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>Format choice costs, with stated assumptions. A 4000 by 3000 colour photo is 36000000 bytes uncompressed. At an assumed 12 to 1 JPEG ratio it is 3000000 bytes. A layered working file storing three full-size RGBA layers holds 144000000 bytes before compression: layers are editing power paid for in megabytes</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="110.0" y1="330.0" x2="110.0" y2="110.0" stroke="#1f2933" stroke-width="2"/>
+<line x1="110.0" y1="330.0" x2="650.0" y2="330.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="146.0" y="280.0" width="100.0" height="50.0" fill="#6b7280" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="196.0" y="268.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">36 MB</text>
+<text x="196.0" y="354.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">photo raw 4000×3000 RGB</text>
+<rect x="321.0" y="325.8" width="100.0" height="4.2" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="371.0" y="313.8" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3 MB</text>
+<text x="371.0" y="354.0" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">photo as JPEG assumed 12:1</text>
+<rect x="496.0" y="130.0" width="100.0" height="200.0" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.7"/>
+<text x="546.0" y="118.0" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">144 MB</text>
+<text x="546.0" y="354.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3 RGBA layers raw model</text>
+<text x="430.0" y="55.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">ratios/layers are the example’s stated assumptions</text>
+</svg>

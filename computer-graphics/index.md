@@ -68,7 +68,7 @@ Read Part 2 in order too. 25 gives the map: the two ways to draw a 3D scene. 26 
 
 25. [[computer-graphics/25-how-rendering-works|25 — How Rendering Works]]: the two ways to turn a 3D scene into a flat picture, and the one equation both are trying to solve.
 26. [[computer-graphics/26-geometry-and-meshes|26 — Geometry and Meshes]]: how 3D shapes are stored as many small triangles, and other ways to describe them.
-27. [[computer-graphics/27-procedural-modelling|27 — Procedural Modelling]]: coming soon — building shapes, terrain and motion from rules and noise instead of by hand.
+27. [[computer-graphics/27-procedural-modelling|27 — Procedural Modelling]]: building shapes, terrain and motion from rules and noise instead of by hand.
 28. [[computer-graphics/28-the-transform-pipeline|28 — The Transform Pipeline]]: the steps that carry a 3D object from where it sits in the world to a spot on your screen.
 29. [[computer-graphics/29-rasterisation|29 — Rasterisation]]: how a graphics card fills in triangles pixel by pixel, and keeps track of what's in front.
 30. [[computer-graphics/30-shading-and-lighting|30 — Shading and Lighting]]: how light and materials decide each pixel's colour, so metal looks like metal and wood like wood.
@@ -76,11 +76,12 @@ Read Part 2 in order too. 25 gives the map: the two ways to draw a 3D scene. 26 
 32. [[computer-graphics/32-the-gpu-graphics-pipeline|32 — The GPU Graphics Pipeline]]: how a graphics card is programmed, and which tools to learn it with.
 33. [[computer-graphics/33-ray-tracing-and-path-tracing|33 — Ray Tracing and Path Tracing]]: following rays of light around a scene, the way films get realistic lighting.
 34. [[computer-graphics/34-animation-and-simulation|34 — Animation and Simulation]]: making things move: turning smoothly, bending characters, and simple physics.
+- [[computer-graphics/checkpoint-4|Checkpoint 4: Modern Computer Graphics]]: a 1-hour test on everything in Part 2, lessons 25 to 34.
 
 ### Graphics packages
 
-35. [[computer-graphics/39-adobe-graphics-packages|39 — Adobe Graphics Packages]]: coming soon — the Adobe tools used for engineering graphics and their file types.
-36. [[computer-graphics/40-maya|40 — Maya]]: coming soon — 3D modelling and animation in Autodesk Maya.
+35. [[computer-graphics/39-adobe-graphics-packages|39 — Adobe Graphics Packages]]: the Adobe tools used for engineering graphics and their file types.
+36. [[computer-graphics/40-maya|40 — Maya]]: 3D modelling and animation in Autodesk Maya.
 
 ### Exam support (SSG 511)
 
@@ -101,7 +102,7 @@ Read Part 2 in order too. 25 gives the map: the two ways to draw a 3D scene. 26 
 - [[computer-graphics/mock-exam-2|SSG 511 Mock Exam 2]]: a second 2-hour paper in the same format, with new questions.
 - [[computer-graphics/mock-exam-3|SSG 511 Mock Exam 3]]: a third 2-hour paper in the same format, with new questions, including lighting from Part 2.
 - [[computer-graphics/question-bank|Computer Graphics Question Bank]]: the SSG 511 assignment and supplementary questions solved, plus new ones for each topic. No timer, no points.
-- **Checkpoint exams**: 1-hour papers after lessons 08, 17 and 24, each covering everything so far. Each sits in the lesson list above at the end of its lessons: [[computer-graphics/checkpoint-1|Checkpoint 1]], [[computer-graphics/checkpoint-2|Checkpoint 2]] and [[computer-graphics/checkpoint-3|Checkpoint 3]].
+- **Checkpoint exams**: 1-hour papers after lessons 08, 17, 24 and 34, each covering everything so far. Each sits in the lesson list above at the end of its lessons: [[computer-graphics/checkpoint-1|Checkpoint 1]], [[computer-graphics/checkpoint-2|Checkpoint 2]], [[computer-graphics/checkpoint-3|Checkpoint 3]] and [[computer-graphics/checkpoint-4|Checkpoint 4]].
 
 ## Key ideas to remember
 

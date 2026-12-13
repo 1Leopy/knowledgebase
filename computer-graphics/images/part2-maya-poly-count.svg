@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>Polygon counts a modeller meets first. A plane with 2 by 2 subdivisions has 9 vertices in a 3 by 3 grid, 4 quad faces, and 8 triangles when triangulated for export. A cube primitive has 8 corners, 12 edges and 6 quad faces; exported with normals and UVs it stores 24 vertices and 12 triangles, as in lesson 26</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="90.0" y="90.0" width="62.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.18"/>
+<line x1="90.0" y1="90.0" x2="152.0" y2="152.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="152.0" y="90.0" width="62.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.18"/>
+<line x1="152.0" y1="90.0" x2="214.0" y2="152.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="90.0" y="152.0" width="62.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.18"/>
+<line x1="90.0" y1="152.0" x2="152.0" y2="214.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="152.0" y="152.0" width="62.0" height="62.0" fill="#2563eb" stroke="#2563eb" stroke-width="2" fill-opacity="0.18"/>
+<line x1="152.0" y1="152.0" x2="214.0" y2="214.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="90.0" cy="90.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="152.0" cy="90.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="214.0" cy="90.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="90.0" cy="152.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="152.0" cy="152.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="214.0" cy="152.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="90.0" cy="214.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="152.0" cy="214.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="214.0" cy="214.0" r="6" fill="#dc2626" stroke="none"/>
+<text x="152.0" y="248.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">plane, 2×2 subdivisions: 9 verts, 4 quads = 8 tris</text>
+<line x1="430.0" y1="220.0" x2="540.0" y2="220.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="540.0" y1="220.0" x2="540.0" y2="120.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="540.0" y1="120.0" x2="430.0" y2="120.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="430.0" y1="120.0" x2="430.0" y2="220.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="476.0" y1="174.0" x2="586.0" y2="174.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="586.0" y1="174.0" x2="586.0" y2="74.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="586.0" y1="74.0" x2="476.0" y2="74.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="476.0" y1="74.0" x2="476.0" y2="174.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="430.0" y1="220.0" x2="476.0" y2="174.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="540.0" y1="220.0" x2="586.0" y2="174.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="540.0" y1="120.0" x2="586.0" y2="74.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="430.0" y1="120.0" x2="476.0" y2="74.0" stroke="#059669" stroke-width="2.5"/>
+<circle cx="430.0" cy="220.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="540.0" cy="220.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="540.0" cy="120.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="430.0" cy="120.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="476.0" cy="174.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="586.0" cy="174.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="586.0" cy="74.0" r="6" fill="#dc2626" stroke="none"/>
+<circle cx="476.0" cy="74.0" r="6" fill="#dc2626" stroke="none"/>
+<text x="510.0" y="270.0" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">cube primitive: 8 verts, 6 faces</text>
+<text x="510.0" y="296.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">exported: 24 verts (normals/UV), 12 tris</text>
+</svg>

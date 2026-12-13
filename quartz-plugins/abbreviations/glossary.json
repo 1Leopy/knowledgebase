@@ -288,6 +288,7 @@
   "DEBUG": "the tracing log level for developer detail; off in production unless a module is being chased",
   "INFO": "the tracing log level for things that happened normally",
   "TIFF": "Tagged Image File Format, a lossless raster image format",
+  "VIP": "very important person",
   "WARN": "the tracing log level for things that went wrong but were handled",
   "ERROR": "the tracing log level for things a person should look at",
   "SCAN": "the Redis command that walks through all keys a batch at a time, optionally matching a pattern",

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img">
+<title>Maya file formats, schematically. A .ma file is ASCII text: human-readable commands and numbers, larger and slower to parse, friendly to version control. A .mb file is binary: compact and fast to load, opaque to a text editor. For the cube’s 72 position numbers alone, binary data is 288 bytes; at an assumed 8 characters per number in text, 576 characters before any command words</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="310.0" height="230.0" fill="#d1fae5" stroke="#059669" stroke-width="2" fill-opacity="1"/>
+<text x="195.0" y="98.0" font-size="12.5" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">.ma — Maya ASCII (schematic lines)</text>
+<text x="60.0" y="134.0" font-size="11.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">// a cube, as text commands (schematic)</text>
+<text x="60.0" y="164.0" font-size="11.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">create transform "pCube1"</text>
+<text x="60.0" y="194.0" font-size="11.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">position numbers as text: 1.000000</text>
+<text x="60.0" y="224.0" font-size="11.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">...one number per token...</text>
+<text x="195.0" y="272.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">readable, diffable, bigger</text>
+<rect x="380.0" y="70.0" width="310.0" height="230.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2" fill-opacity="1"/>
+<text x="535.0" y="98.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">.mb — Maya Binary</text>
+<text x="535.0" y="134.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">• • • packed bytes • • •</text>
+<text x="535.0" y="164.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">• • • packed bytes • • •</text>
+<text x="535.0" y="194.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">• • • packed bytes • • •</text>
+<text x="535.0" y="224.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">• • • packed bytes • • •</text>
+<text x="535.0" y="272.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">compact, fast load, opaque</text>
+<text x="360.0" y="340.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">position numbers alone: binary 72 × 4 B = 288 B; text at 8 chars/number = 576 chars</text>
+<text x="360.0" y="372.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">assumed text width, for the comparison: real .ma files also carry command words and structure</text>
+<text x="360.0" y="408.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">native .ma/.mb reopen in Maya; renderers/games take exported meshes (e.g. FBX/OBJ)</text>
+</svg>
