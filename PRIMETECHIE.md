@@ -230,7 +230,7 @@ Depth in **one** domain deep enough that you're the escalation point. Pick a lan
 
 The rank almost nobody plans for. It's not management — it's the point where **the constraint on your impact stops being your own throughput.** Domain-independent by nature; this is the rank where the columns rejoin.
 
-- [ ] Write something technical that **changes how other people work** → your blog drafts, [[research/09-scientific-writing-craft|writing craft]]
+- [ ] Write something technical that **changes how other people work** → your blog drafts, [[research/12-scientific-writing-craft|writing craft]]
 - [ ] Review code so that the author is better afterwards, not just the code → [[concepts/01-best-practices/04-pr-structure|PR structure]]
 - [ ] Make a decision under genuine uncertainty, write down the reasoning, and **be publicly wrong about one** → `DECISIONS.md`
 - [ ] Mentor someone from Rank I to Rank II

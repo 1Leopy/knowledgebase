@@ -1299,6 +1299,765 @@ def vectors_lesson_13():
     assert reflect_frac((1, 0), (Fraction(3, 5), Fraction(4, 5))) == (Fraction(3, 5), Fraction(-4, 5))  # Q7
 
 
+# ---------- lessons 19-24: curves and visible surface detection ----------
+
+def _dec(v):
+    f = float(v)
+    t = f'{f:.4f}'.rstrip('0').rstrip('.')
+    return ('-' if t.startswith('-') else '') + t.lstrip('-').replace('-', '−') if False else t.replace('-', '−')
+
+def _frac_str(v):
+    v = Fraction(v)
+    return str(v.numerator) if v.denominator == 1 else f'{v.numerator}/{v.denominator}'
+
+def _plab(p):
+    return f'({_dec(p[0])}, {_dec(p[1])})'
+
+def _plab_frac(p):
+    return f'({_frac_str(p[0])}, {_frac_str(p[1])})'
+
+def _lerpF(a, b, t):
+    t = Fraction(t)
+    return tuple(Fraction(a[i]) + t * (Fraction(b[i]) - Fraction(a[i])) for i in range(len(a)))
+
+def _bernF(n, i, t):
+    t = Fraction(t)
+    return Fraction(math.comb(n, i)) * t ** i * (1 - t) ** (n - i)
+
+def _bezF(ps, t):
+    n = len(ps) - 1
+    return tuple(sum(_bernF(n, i, t) * Fraction(p[j]) for i, p in enumerate(ps)) for j in range(len(ps[0])))
+
+def _levelsF(ps, t):
+    levels = [[tuple(Fraction(c) for c in p) for p in ps]]
+    while len(levels[-1]) > 1:
+        prev = levels[-1]
+        levels.append([_lerpF(prev[i], prev[i + 1], t) for i in range(len(prev) - 1)])
+    return levels
+
+def _bezfloat(ps, t):
+    return tuple(float(v) for v in _bezF(ps, Fraction(t).limit_denominator(1000000))) if not isinstance(t, Fraction) else tuple(float(v) for v in _bezF(ps, t))
+
+def _drawcurve(A, ps, n=48, color=TRUE, width=2.5):
+    pts = []
+    for i in range(n + 1):
+        t = Fraction(i, n)
+        pts.append(_bezF(ps, t))
+    d = 'M ' + ' L '.join(f'{A.X(float(x)):.1f} {A.Y(float(y)):.1f}' for x, y in pts)
+    A.s.path(d, color, width)
+
+def _quad_steps(ps, t):
+    t = Fraction(t)
+    q = _lerpF(ps[0], ps[1], t)
+    r = _lerpF(ps[1], ps[2], t)
+    c = _lerpF(q, r, t)
+    assert c == _bezF(ps, t)
+    return q, r, c
+
+def _quad_pic(ps, t, want, name, title, xr, yr, sc, lab_off, footer, size=(560, 380)):
+    q, r, c = _quad_steps(ps, t)
+    assert (q, r, c) == want, (q, r, c, want)
+    W = 55 + (xr[1] - xr[0]) * sc + 24
+    H = 44 + (yr[1] - yr[0]) * sc + 56
+    s = new_svg(W, H, title)
+    A = Axes(s, 55, 44 + (yr[1] - yr[0]) * sc, sc, xr, yr)
+    A.poly([tuple(float(v) for v in p) for p in ps], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps)
+    A.seg(tuple(float(v) for v in q), tuple(float(v) for v in r), ACCENT, 2.5)
+    for p, col, lab in ((ps[0], PIX, 'P0'), (ps[1], PIX, 'P1'), (ps[2], PIX, 'P2')):
+        A.dot(tuple(float(v) for v in p), col, 5.5)
+    A.dot(tuple(float(v) for v in q), ORANGE, 6)
+    A.dot(tuple(float(v) for v in r), ACCENT, 6)
+    A.dot(tuple(float(v) for v in c), TRUE, 7)
+    for p, lab, dx, dy, col in lab_off:
+        A.label(tuple(float(v) for v in p), lab, dx, dy, col, 'start', 11, 'bold')
+    s.text(W / 2, 24, title.split('. ')[0], 13, INK, 'middle', 'bold')
+    s.text(W / 2, H - 12, footer, 11)
+    s.save(name, OUT)
+
+def curves_lesson_19():
+    # WE1: plain tall case at t = 1/4
+    ps = ((0, 0), (4, 8), (8, 0))
+    _quad_pic(ps, Fraction(1, 4), ((1, 2), (5, 6), (2, 3)), 'curves-19-t25-tall.svg',
+              'Quadratic Bezier P0 (0, 0), P1 (4, 8), P2 (8, 0) at t = 1/4. Q = (1, 2) is a quarter along P0 to P1, '
+              'R = (5, 6) is a quarter along P1 to P2, and C = (2, 3) is a quarter along Q to R',
+              (0, 9), (0, 9), 42,
+              [(ps[0], 'P0 (0, 0)', -4, 20, PIX), (ps[1], 'P1 (4, 8)', 10, -8, PIX),
+               (ps[2], 'P2 (8, 0)', 10, 4, PIX), ((1, 2), 'Q (1, 2)', -52, 22, ORANGE),
+               ((5, 6), 'R (5, 6)', 10, -10, ACCENT), ((2, 3), 'C (2, 3)', -58, 6, TRUE)],
+              'Orange: Q. Green: R and Q to R. Red: C on the curve.')
+    # WE2: the endpoints, t = 0 and t = 1 in one picture
+    ps2 = ((1, 1), (5, 9), (9, 1))
+    q0, r0, c0 = _quad_steps(ps2, 0)
+    q1, r1, c1 = _quad_steps(ps2, 1)
+    assert (q0, r0, c0) == ((1, 1), (5, 9), (1, 1)) and (q1, r1, c1) == ((5, 9), (9, 1), (9, 1))
+    assert c0 == ps2[0] and c1 == ps2[2]
+    s = new_svg(560, 480, 'Quadratic Bezier P0 (1, 1), P1 (5, 9), P2 (9, 1) at the two ends. At t = 0, Q = P0 (1, 1), '
+                          'R = P1, and C = P0. At t = 1, Q = P1, R = P2 (9, 1), and C = P2: the curve passes through '
+                          'its first and last control points')
+    A = Axes(s, 55, 424, 38, (0, 10), (0, 10))
+    A.poly(ps2, GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps2)
+    A.seg(c0, r0, ORANGE, 2.5)
+    A.seg(q1, c1, ACCENT, 2.5)
+    for p in ps2:
+        A.dot(p, PIX, 5.5)
+    A.dot(c0, ORANGE, 7)
+    A.dot(c1, ACCENT, 7)
+    A.label(ps2[1], 'P1 (5, 9): pulled toward, not touched', 10, -8, PIX, 'start', 11, 'bold')
+    A.label(c0, 't = 0: C = P0 (1, 1)', 10, 20, ORANGE, 'start', 12, 'bold')
+    A.label(c1, 't = 1: C = P2 (9, 1)', -10, 20, ACCENT, 'end', 12, 'bold')
+    s.text(280, 24, 'The ends: t = 0 gives P0, t = 1 gives P2, and P1 is never touched', 13, INK, 'middle', 'bold')
+    s.text(280, 462, 'Orange segment: Q to R at t = 0. Green segment: Q to R at t = 1.', 11)
+    s.save('curves-19-endpoints.svg', OUT)
+    # WE3: backwards control points (right to left) at t = 1/4
+    ps3 = ((8, 0), (4, 6), (0, 0))
+    _quad_pic(ps3, Fraction(1, 4), ((7, Fraction(3, 2)), (3, Fraction(9, 2)), (6, Fraction(9, 4))),
+              'curves-19-backwards.svg',
+              'Backwards quadratic Bezier, right to left, at t = 1/4. '
+              'Q = (7, 1.5) is a quarter along P0 to P1, R = (3, 4.5) is a quarter along P1 to P2, C = (6, 2.25)',
+              (-1, 9), (0, 7), 42,
+              [(ps3[0], 'P0 (8, 0)', -64, 22, PIX), (ps3[1], 'P1 (4, 6)', -8, -12, PIX),
+               (ps3[2], 'P2 (0, 0)', -8, 20, PIX), ((7, Fraction(3, 2)), 'Q (7, 1.5)', 12, -6, ORANGE),
+               ((3, Fraction(9, 2)), 'R (3, 4.5)', 10, -8, ACCENT), ((6, Fraction(9, 4)), 'C (6, 2.25)', -12, -16, TRUE)],
+              'Nothing changes when the points run right to left: a quarter along means from P0 toward P1.')
+    # WE4: a negative control point at t = 1/2
+    ps4 = ((0, 2), (2, -4), (6, 2))
+    _quad_pic(ps4, Fraction(1, 2), ((1, -1), (4, -1), (Fraction(5, 2), -1)), 'curves-19-negative.svg',
+              'Quadratic Bezier P0 (0, 2), P1 (2, -4) below the axis, P2 (6, 2), at t = 1/2. Q = (1, -1), '
+              'R = (4, -1), and C = (2.5, -1): the curve dips to y = -1 and never reaches P1',
+              (-1, 7), (-5, 3), 52,
+              [(ps4[0], 'P0 (0, 2)', -4, -12, PIX), (ps4[1], 'P1 (2, -4)', 10, 18, PIX),
+               (ps4[2], 'P2 (6, 2)', 10, -12, PIX), ((1, -1), 'Q (1, -1)', -62, 20, ORANGE),
+               ((4, -1), 'R (4, -1)', 10, 20, ACCENT), ((Fraction(5, 2), -1), 'C (2.5, -1)', -10, 24, TRUE)],
+              'The dip is pulled toward the negative control point, but stops at y = -1, far above P1 at y = -4.')
+    # WE5: collinear control points give a straight line at t = 1/2
+    ps5 = ((0, 0), (2, 1), (6, 3))
+    _quad_pic(ps5, Fraction(1, 2), ((1, Fraction(1, 2)), (4, 2), (Fraction(5, 2), Fraction(5, 4))),
+              'curves-19-collinear.svg',
+              'Collinear control points at t = 1/2. '
+              'Q = (1, 0.5), R = (4, 2), C = (2.5, 1.25). All points lie on y = x/2, so the curve is the straight segment',
+              (-1, 7), (-1, 4), 58,
+              [(ps5[0], 'P0 (0, 0)', -4, 20, PIX), (ps5[1], 'P1 (2, 1)', -66, -8, PIX),
+               (ps5[2], 'P2 (6, 3)', 10, -12, PIX), ((1, Fraction(1, 2)), 'Q (1, 0.5)', -10, 22, ORANGE),
+               ((4, 2), 'R (4, 2)', 10, 18, ACCENT), ((Fraction(5, 2), Fraction(5, 4)), 'C (2.5, 1.25)', 12, 24, TRUE)],
+              'Collinear control points: curve, control polygon and Q to R are all the same straight line.', size=(560, 330))
+    # quiz checks (fresh numbers used in lesson 19's worked problems)
+    qq, rr, cc = _quad_steps(((0, 0), (4, 4), (8, 4)), Fraction(1, 4))
+    assert (qq, rr, cc) == ((1, 1), (5, 4), (2, Fraction(7, 4)))
+    qq, rr, cc = _quad_steps(((6, 0), (2, -2), (-2, 0)), Fraction(1, 2))
+    assert cc == (2, -1)
+
+def curves_lesson_20():
+    # WE1: Pascal's triangle built by hand
+    rows = [[1]]
+    for n in range(1, 5):
+        rows.append([1] + [rows[-1][i] + rows[-1][i + 1] for i in range(n - 1)] + [1])
+    assert rows == [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]]
+    assert math.factorial(4) // (math.factorial(2) * math.factorial(2)) == 6  # the middle of row 4
+    s = new_svg(560, 330, 'Pascal triangle built by hand: each row starts and ends with 1, and every inside number is '
+                          'the sum of the two above it. Row 4 is 1 4 6 4 1, and the 6 is 4 choose 2 = 4!/(2!2!) = 6')
+    cx = 280
+    for n, row in enumerate(rows):
+        y = 60 + n * 52
+        s.text(cx - 210, y, f'row {n}', 12, INK, 'end', 'bold')
+        for i, v in enumerate(row):
+            x = cx + (i - (n - 1) / 2) * 64
+            s.circle(x, y - 5, 17, '#eef2f6' if n < 4 else '#dbeafe', PIX2)
+            s.text(x, y + 1, v, 14, INK, 'middle', 'bold')
+            if 0 < i < n:  # the sum that made this entry, from the row above
+            # (drawn small, between this row and the one above)
+                s.text(x + 32, y - 30, f'{rows[n - 1][i - 1]}+{rows[n - 1][i]}', 10, GREY, 'middle')
+    s.text(cx, 308, 'Each inside number = the two above it added. Row 4 middle: 6 = 4! / (2! 2!) = 24 / 4.', 11)
+    s.text(cx, 26, 'Building Pascal\'s triangle by hand', 14, INK, 'middle', 'bold')
+    s.save('curves-20-pascal-hand.svg', OUT)
+    # WE2: quadratic formula at t = 0.2, weights 0.64, 0.32, 0.04
+    ps = ((0, 0), (2, 5), (10, 0))
+    ws = [_bernF(2, i, Fraction(1, 5)) for i in range(3)]
+    assert ws == [Fraction(16, 25), Fraction(8, 25), Fraction(1, 25)] and sum(ws) == 1
+    assert _bezF(ps, Fraction(1, 5)) == (Fraction(26, 25), Fraction(8, 5))
+    _cubic_like_pic(ps, Fraction(1, 5), ws, 'curves-20-quad-t02.svg',
+                    'Quadratic formula at t = 0.2 for P0 (0, 0), P1 (2, 5), P2 (10, 0). The weights are 0.64, 0.32 '
+                    'and 0.04, adding to 1, and the point is (1.04, 1.6)', (0, 11), (0, 6), 44,
+                    'Weights at t = 0.2: 0.64 on P0, 0.32 on P1, 0.04 on P2. Sum = 1. Point = (1.04, 1.6).')
+    # WE3: cubic formula at t = 1/4, weights 27/64, 27/64, 9/64, 1/64
+    ps3 = ((0, 0), (0, 8), (8, 8), (8, 0))
+    ws3 = [_bernF(3, i, Fraction(1, 4)) for i in range(4)]
+    assert ws3 == [Fraction(27, 64), Fraction(27, 64), Fraction(9, 64), Fraction(1, 64)] and sum(ws3) == 1
+    assert _bezF(ps3, Fraction(1, 4)) == (Fraction(5, 4), Fraction(9, 2))
+    _cubic_like_pic(ps3, Fraction(1, 4), ws3, 'curves-20-cubic-t025.svg',
+                    'Cubic formula at t = 1/4. Weights 27/64, 27/64, '
+                    '9/64, 1/64 from row 3 of Pascal triangle times (1-t) and t powers. The point is (1.25, 4.5)',
+                    (-1, 9), (0, 9), 42,
+                    'Weights at t = 1/4: 27/64, 27/64, 9/64, 1/64. Sum = 64/64 = 1. Point = (1.25, 4.5).')
+    # WE4: cubic Bernstein weights at t = 0.3 add to 1 (weights only, no point)
+    w03 = [math.comb(3, i) * 0.3 ** i * 0.7 ** (3 - i) for i in range(4)]
+    assert [round(w, 3) for w in w03] == [0.343, 0.441, 0.189, 0.027]
+    assert abs(sum(w03) - 1) < 1e-12
+    s = new_svg(620, 340, 'The four cubic Bernstein weights at t = 0.3: 0.343, 0.441, 0.189 and 0.027. They always '
+                          'add to 1, because they expand ((1 - t) + t) cubed')
+    for i, w in enumerate(w03):
+        x = 90 + i * 140
+        s.rect(x, 260 - w * 420, 80, w * 420, PIX if i == 1 else PIX2, INK, 1)
+        s.text(x + 40, 260 - w * 420 - 12, f'{w:.3f}', 14, INK, 'middle', 'bold')
+        s.text(x + 40, 284, f'B{i}3(0.3)', 12, INK, 'middle', 'bold')
+    s.line(70, 260, 570, 260, INK, 1.5)
+    s.text(310, 28, 'Cubic weights at t = 0.3: 0.343 + 0.441 + 0.189 + 0.027 = 1.000', 13, INK, 'middle', 'bold')
+    s.text(310, 318, 'The middle two are biggest near t = 1/3 and 2/3; here t = 0.3 is still close to 1/3.', 11)
+    s.save('curves-20-weights-t03.svg', OUT)
+    # WE5: quartic (row 4) at t = 1/2
+    ps5 = ((0, 0), (1, 4), (4, 6), (7, 4), (8, 0))
+    ws5 = [_bernF(4, i, Fraction(1, 2)) for i in range(5)]
+    assert ws5 == [Fraction(1, 16), Fraction(1, 4), Fraction(3, 8), Fraction(1, 4), Fraction(1, 16)] and sum(ws5) == 1
+    assert _bezF(ps5, Fraction(1, 2)) == (4, Fraction(17, 4))
+    _cubic_like_pic(ps5, Fraction(1, 2), ws5, 'curves-20-quartic-t05.svg',
+                    'Quartic Bezier (5 control points) at t = 1/2. '
+                    'P4 (8, 0). Row 4 of Pascal triangle, 1 4 6 4 1, over 16 gives the weights, and the point is (4, 4.25)',
+                    (-1, 9), (0, 7), 44,
+                    'Row 4 weights at t = 1/2: 1/16, 4/16, 6/16, 4/16, 1/16, adding to 1. Point = (4, 4.25).')
+    # quiz checks
+    assert _bernF(2, 1, Fraction(2, 5)) == Fraction(12, 25)  # 2(1-t)t at t = 0.4
+    assert _bezF(((0, 0), (2, 5), (10, 0)), Fraction(1, 2)) == (Fraction(7, 2), Fraction(5, 2))
+
+def _cubic_like_pic(ps, t, ws, name, title, xr, yr, sc, footer):
+    pt = _bezF(ps, t)
+    levels = _levelsF(ps, t)
+    W = 55 + (xr[1] - xr[0]) * sc + 24
+    H = 44 + (yr[1] - yr[0]) * sc + 56
+    s = new_svg(W, H, title)
+    A = Axes(s, 55, 44 + (yr[1] - yr[0]) * sc, sc, xr, yr)
+    A.poly([tuple(float(v) for v in p) for p in ps], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps)
+    cols = [ORANGE, ACCENT]
+    for li, lev in enumerate(levels[1:-1]):
+        A.poly([tuple(float(v) for v in p) for p in lev], cols[li % 2], 2, close=False)
+        for p in lev:
+            A.dot(tuple(float(v) for v in p), cols[li % 2], 4.5)
+    for i, p in enumerate(ps):
+        A.dot(tuple(float(v) for v in p), PIX, 5.5)
+        dx = -64 if (len(ps) == 5 and i == 1) else 8
+        A.label(tuple(float(v) for v in p), f'P{i} {_plab(p)}', dx, -8, PIX, 'start', 11, 'bold')
+    A.dot(tuple(float(v) for v in pt), TRUE, 7)
+    A.label(tuple(float(v) for v in pt), f'C {_plab(pt)}', 10, 18, TRUE, 'start', 12, 'bold')
+    s.text(W / 2, 24, title.split('. ')[0], 13, INK, 'middle', 'bold')
+    s.text(W / 2, H - 12, footer, 11)
+    s.save(name, OUT)
+
+def _velF(ps, t):
+    t = Fraction(t)
+    return tuple(3 * ((1 - t) ** 2 * (Fraction(ps[1][j]) - Fraction(ps[0][j]))
+                      + 2 * (1 - t) * t * (Fraction(ps[2][j]) - Fraction(ps[1][j]))
+                      + t * t * (Fraction(ps[3][j]) - Fraction(ps[2][j]))) for j in range(2))
+
+def curves_lesson_21():
+    # WE1: position and velocity halfway
+    ps = ((0, 0), (2, 6), (6, 6), (8, 0))
+    assert _bezF(ps, Fraction(1, 2)) == (4, Fraction(9, 2))
+    assert _velF(ps, Fraction(1, 2)) == (9, 0)
+    assert _velF(ps, 0) == (6, 18) and _velF(ps, 1) == (6, -18)
+    s = new_svg(620, 430, 'Cubic P0 (0, 0), P1 (2, 6), P2 (6, 6), P3 (8, 0) at t = 1/2. The point is (4, 4.5) and the '
+                          'velocity there is (9, 0), straight across. The arrow is drawn at quarter length')
+    A = Axes(s, 60, 352, 44, (0, 10), (0, 7))
+    A.poly(ps, GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps)
+    mid = (4, 4.5)
+    tip = (float(mid[0]) + 9 * 0.25, mid[1])
+    varrow(A, mid, tip, ORANGE, 3)
+    for p in ps:
+        A.dot(p, PIX, 5.5)
+    A.dot(mid, TRUE, 7)
+    for p, lab in zip(ps, ('P0 (0, 0)', 'P1 (2, 6)', 'P2 (6, 6)', 'P3 (8, 0)')):
+        A.label(p, lab, 8, -10, PIX, 'start', 11, 'bold')
+    A.label(mid, 'B(1/2) = (4, 4.5)', -10, 22, TRUE, 'end', 12, 'bold')
+    A.label(tip, 'B\'(1/2) = (9, 0)', 8, -8, ORANGE, 'start', 12, 'bold')
+    s.text(310, 24, 'Halfway: the velocity is flat across the top, (9, 0)', 13, INK, 'middle', 'bold')
+    s.text(310, 412, 'Orange arrow: the velocity at quarter length, so it fits. The direction and components are exact.', 11)
+    s.save('curves-21-mid-velocity.svg', OUT)
+    # WE2: control points from end velocities (fresh numbers)
+    P0, P3, v0, v1 = (2, 1), (8, 4), (6, -3), (-3, 6)
+    P1 = tuple(Fraction(P0[j]) + Fraction(v0[j], 3) for j in range(2))
+    P2 = tuple(Fraction(P3[j]) - Fraction(v1[j], 3) for j in range(2))
+    assert P1 == (4, 0) and P2 == (9, 2)
+    ps2 = (P0, P1, P2, P3)
+    assert _velF(ps2, 0) == v0 and _velF(ps2, 1) == v1  # checked back
+    s = new_svg(640, 420, 'Cubic built from end velocities: P0 (2, 1) with v0 = (6, -3) gives P1 = (4, 0); '
+                          'P3 (8, 4) with v1 = (-3, 6) gives P2 = (9, 2). One third of each velocity lands on the '
+                          'neighbouring control point')
+    A = Axes(s, 60, 338, 42, (0, 11), (-1, 6))
+    A.poly([tuple(float(v) for v in p) for p in ps2], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps2)
+    varrow(A, tuple(float(v) for v in P0), tuple(float(v) for v in P1), ORANGE, 3)
+    varrow(A, tuple(float(v) for v in P2), tuple(float(v) for v in P3), ACCENT, 3)
+    for p, lab, dx, dy in zip(ps2, ('P0 (2, 1)', 'P1 (4, 0)', 'P2 (9, 2)', 'P3 (8, 4)'),
+                              (-58, 10, 10, -64), (-10, 20, 18, -12)):
+        A.dot(tuple(float(v) for v in p), PIX, 5.5)
+        A.label(tuple(float(v) for v in p), lab, dx, dy, PIX, 'start', 11, 'bold')
+    s.text(320, 24, 'Velocities in, control points out: P1 = P0 + v0/3, P2 = P3 - v1/3', 12, INK, 'middle', 'bold')
+    s.text(320, 402, 'Orange: v0/3 from P0 to P1. Green: v1/3 from P2 to P3. Put them back: 3(P1 - P0) = v0.', 11)
+    s.save('curves-21-controls-from-velocities.svg', OUT)
+    # WE3: overshoot - arriving moving left, so the curve passes the end point's x and comes back
+    P0b, P3b, v0b, v1b = (0, 0), (6, 1), (3, 6), (-6, 3)
+    P1b = tuple(Fraction(P0b[j]) + Fraction(v0b[j], 3) for j in range(2))
+    P2b = tuple(Fraction(P3b[j]) - Fraction(v1b[j], 3) for j in range(2))
+    assert P1b == (1, 2) and P2b == (8, 0)
+    ps3 = (P0b, P1b, P2b, P3b)
+    b45 = _bezF(ps3, Fraction(4, 5))
+    assert b45 == (Fraction(156, 25), Fraction(88, 125)) and b45[0] > P3b[0]
+    assert _velF(ps3, 0) == v0b and _velF(ps3, 1) == v1b
+    s = new_svg(640, 380, 'Overshoot: P0 (0, 0) with v0 = (3, 6) gives P1 (1, 2); P3 (6, 1) with v1 = (-6, 3) gives '
+                          'P2 (8, 0), beyond the end point. At t = 4/5 the curve is at (6.24, 0.704), past x = 6, '
+                          'then it comes back to P3')
+    A = Axes(s, 60, 310, 58, (-1, 10), (-1, 4))
+    A.poly([tuple(float(v) for v in p) for p in ps3], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps3)
+    A.seg((6, -0.6), (6, 3.4), TRUE, 1.6, '5 4')
+    A.label((6, 3.2), 'x = 6 (P3)', -8, -8, TRUE, 'end', 11, 'bold')
+    for p, lab, dx, dy in zip(ps3, ('P0 (0, 0)', 'P1 (1, 2)', 'P2 (8, 0)', 'P3 (6, 1)'),
+                              (8, 10, 10, -70), (18, -10, 20, -12)):
+        A.dot(tuple(float(v) for v in p), PIX, 5.5)
+        A.label(tuple(float(v) for v in p), lab, dx, dy, PIX, 'start', 11, 'bold')
+    bf = tuple(float(v) for v in b45)
+    A.dot(bf, ORANGE, 7)
+    A.label(bf, 'B(4/5) = (6.24, 0.704)', 12, -16, ORANGE, 'start', 12, 'bold')
+    s.text(320, 24, 'Arriving moving left (-6, 3) means swinging past the end point first', 12, INK, 'middle', 'bold')
+    s.text(320, 362, 'The curve crosses x = 6, reaches (6.24, 0.704), then returns to P3 (6, 1).', 11)
+    s.save('curves-21-overshoot.svg', OUT)
+    # WE4: zero start velocity, P1 = P0
+    ps4 = ((2, 1), (2, 1), (7, 7), (9, 5))
+    assert _velF(ps4, 0) == (0, 0) and _velF(ps4, 1) == (6, -6)
+    assert _bezF(ps4, Fraction(1, 2)) == (Fraction(19, 4), Fraction(15, 4))
+    s = new_svg(620, 470, 'Cubic starting at rest: P0 (2, 1), P1 = P0 so v0 = 0; P2 (7, 7), P3 (9, 5) with '
+                          'v1 = (6, -6). P1 equals P0, and B(1/2) = (4.75, 3.75)')
+    A = Axes(s, 70, 404, 40, (0, 11), (0, 9))
+    A.poly([tuple(float(v) for v in p) for p in ps4], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps4)
+    for p in (ps4[0], ps4[2], ps4[3]):
+        A.dot(p, PIX, 5.5)
+    A.dot(ps4[3], PIX, 5.5)
+    A.s.circle(A.X(2), A.Y(1), 11, 'none', TRUE)
+    A.label(ps4[0], 'P0 = P1 = (2, 1)', 12, 20, PIX, 'start', 11, 'bold')
+    A.label(ps4[2], 'P2 (7, 7)', 10, -10, PIX, 'start', 11, 'bold')
+    A.label(ps4[3], 'P3 (9, 5)', 10, -10, PIX, 'start', 11, 'bold')
+    mid4 = tuple(float(v) for v in _bezF(ps4, Fraction(1, 2)))
+    A.dot(mid4, TRUE, 6)
+    A.label(mid4, 'B(1/2) = (4.75, 3.75)', -10, -12, TRUE, 'end', 11, 'bold')
+    s.text(310, 24, 'Starting at rest: v0 = 0 puts P1 on top of P0', 13, INK, 'middle', 'bold')
+    s.text(310, 452, 'Red ring: P1 coincides with P0. B\'(0) = 3(P1 - P0) = (0, 0).', 11)
+    s.save('curves-21-zero-start-velocity.svg', OUT)
+    # quiz checks
+    assert _velF(((6, 0), (4, 3), (2, 3), (0, 0)), 0) == (-6, 9)
+    assert _velF(((6, 0), (4, 3), (2, 3), (0, 0)), 1) == (-6, -9)
+    assert _bezF(((0, 0), (0, 4), (4, 4), (4, 0)), Fraction(1, 2)) == (2, 3)
+    assert _bezF(((1, 1), (1, 5), (5, 5), (5, 1)), Fraction(1, 2)) == (3, 4)
+
+def curves_lesson_22():
+    # WE1: split a cubic at t = 1/4, exact fractions
+    ps = ((0, 0), (0, 4), (8, 4), (8, 0))
+    levels = _levelsF(ps, Fraction(1, 4))
+    assert levels[1] == [(0, 1), (2, 4), (8, 3)]
+    assert levels[2] == [(Fraction(1, 2), Fraction(7, 4)), (Fraction(7, 2), Fraction(15, 4))]
+    assert levels[3] == [(Fraction(5, 4), Fraction(9, 4))]
+    assert [len(l) for l in levels] == [4, 3, 2, 1]
+    _split_pic(ps, Fraction(1, 4), 'curves-22-split-quarter.svg',
+               'Splitting the cubic P0 (0, 0), P1 (0, 4), P2 (8, 4), P3 (8, 0) at t = 1/4. Level 1 points (0, 1), '
+               '(2, 4), (8, 3); level 2 (1/2, 7/4), (7/2, 15/4); B(1/4) = (5/4, 9/4). The left edge is the first '
+               'remainder piece and the right edge, bottom up, is the second',
+               (-1, 9), (0, 6), 52,
+               'First piece (blue): (0, 0), (0, 1), (1/2, 7/4), (5/4, 9/4). Second: (5/4, 9/4), (7/2, 15/4), (8, 3), (8, 0).')
+    # WE2: split a quadratic at t = 1/3, exact fractions
+    ps2 = ((0, 0), (3, 6), (6, 0))
+    levels2 = _levelsF(ps2, Fraction(1, 3))
+    assert levels2[1] == [(1, 2), (4, 4)] and levels2[2] == [(2, Fraction(8, 3))]
+    assert [len(l) for l in levels2] == [3, 2, 1]
+    _split_pic(ps2, Fraction(1, 3), 'curves-22-split-third-quad.svg',
+               'Splitting the quadratic P0 (0, 0), P1 (3, 6), P2 (6, 0) at t = 1/3. '
+               'Level 1: (1, 2), (4, 4). B(1/3) = (2, 8/3). First piece: (0, 0), (1, 2), (2, 8/3); '
+               'second piece: (2, 8/3), (4, 4), (6, 0)',
+               (-1, 7), (0, 7), 52,
+               'First piece (blue): (0, 0), (1, 2), (2, 8/3). Second: (2, 8/3), (4, 4), (6, 0).')
+    # WE3: recursive halves for drawing - piece and endpoint counts
+    ps3 = ((0, 0), (1, 6), (7, 6), (8, 0))
+    ends = [_bezF(ps3, Fraction(k, 4)) for k in range(5)]
+    assert ends[1] == (Fraction(49, 32), Fraction(27, 8)) and ends[2] == (4, Fraction(9, 2))
+    assert ends[3] == (Fraction(207, 32), Fraction(27, 8))
+    lv = _levelsF(ps3, Fraction(1, 2))
+    assert [len(l) for l in lv] == [4, 3, 2, 1] and lv[-1][0] == ends[2]
+    first = [l[0] for l in lv]
+    second = [l[-1] for l in reversed(lv)]
+    assert first == [(0, 0), (Fraction(1, 2), 3), (Fraction(9, 4), Fraction(9, 2)), (4, Fraction(9, 2))]
+    assert second[0] == (4, Fraction(9, 2)) and second[-1] == (8, 0)
+    s = new_svg(640, 430, 'Drawing by recursive halving: split once at t = 1/2 (2 pieces), split each half (4 pieces). '
+                          'The shared endpoints joining the 4 pieces are B(1/4) = (49/32, 27/8), B(1/2) = (4, 9/2) and '
+                          'B(3/4) = (207/32, 27/8)')
+    A = Axes(s, 90, 352, 44, (0, 9), (0, 7))
+    A.poly([tuple(float(v) for v in p) for p in ps3], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps3)
+    A.poly([tuple(float(v) for v in p) for p in ends], ORANGE, 2.5, close=False)
+    for p in ps3:
+        A.dot(tuple(float(v) for v in p), PIX, 5.5)
+    for p in ends:
+        A.dot(tuple(float(v) for v in p), TRUE, 5.5)
+    for p, lab in zip(ps3, ('P0 (0, 0)', 'P1 (1, 6)', 'P2 (7, 6)', 'P3 (8, 0)')):
+        A.label(p, lab, 8, -10, PIX, 'start', 11, 'bold')
+    A.label(tuple(float(v) for v in ends[1]), 'B(1/4) (1.53, 3.38)', -10, -14, TRUE, 'end', 11, 'bold')
+    A.label(tuple(float(v) for v in ends[2]), 'B(1/2) (4, 4.5)', 0, -14, TRUE, 'middle', 11, 'bold')
+    A.label(tuple(float(v) for v in ends[3]), 'B(3/4) (6.47, 3.38)', 10, 22, TRUE, 'start', 11, 'bold')
+    s.text(320, 24, 'Split, split again: 1 piece, then 2, then 4, with 5 joining endpoints', 12, INK, 'middle', 'bold')
+    s.text(320, 412, 'Orange: the 4 straight chords joining the 5 endpoints after two levels of halving.', 11)
+    s.save('curves-22-recursive-halves.svg', OUT)
+    # runnable-check numbers (asserted again in the lesson's own code block)
+    assert [len(l) for l in _levelsF(((1, 2), (3, 8), (8, 9), (7, 3)), Fraction(1, 2))] == [4, 3, 2, 1]
+    assert _levelsF(((1, 2), (3, 8), (8, 9), (7, 3)), Fraction(1, 2))[3] == [(Fraction(41, 8), 7)]
+    # quiz check: point-to-segment distance case used in the quiz
+    assert _bezF(((0, 0), (2, 0), (0, 2), (4, 4)), Fraction(1, 2)) == (Fraction(5, 4), Fraction(5, 4))
+    assert sum(len(l) for l in _levelsF(((0, 0), (0, 4), (8, 4), (8, 0)), Fraction(1, 4))) == 10
+    assert _levelsF(((0, 0), (3, 6), (6, 0)), Fraction(1, 3))[-1][0] == (2, Fraction(8, 3))
+
+def _split_pic(ps, t, name, title, xr, yr, sc, footer):
+    levels = _levelsF(ps, t)
+    W = 60 + (xr[1] - xr[0]) * sc + 24
+    H = 44 + (yr[1] - yr[0]) * sc + 56
+    s = new_svg(W, H, title)
+    A = Axes(s, 60, 44 + (yr[1] - yr[0]) * sc, sc, xr, yr)
+    A.poly([tuple(float(v) for v in p) for p in ps], GREY, 2, close=False, dash='6 4')
+    _drawcurve(A, ps)
+    cols = [ORANGE, ACCENT]
+    for li, lev in enumerate(levels[1:]):
+        if len(lev) > 1:
+            A.poly([tuple(float(v) for v in p) for p in lev], cols[li % 2], 2, close=False)
+        for p in lev:
+            A.dot(tuple(float(v) for v in p), cols[li % 2] if li < len(levels) - 1 else TRUE, 5)
+    first = [l[0] for l in levels]
+    second = [l[-1] for l in reversed(levels)]
+    A.poly([tuple(float(v) for v in p) for p in first], PIX, 2.5, close=False)
+    A.poly([tuple(float(v) for v in p) for p in second], TRUE, 2, close=False)
+    for i, p in enumerate(ps):
+        A.dot(tuple(float(v) for v in p), PIX, 5)
+        A.label(tuple(float(v) for v in p), f'P{i} {_plab(p)}', 8, -8, PIX, 'start', 10, 'bold')
+    b = levels[-1][0]
+    A.label(tuple(float(v) for v in b), f'B {_plab_frac(b)}', 10, 20, TRUE, 'start', 11, 'bold')
+    s.text(W / 2, 24, title.split('. ')[0], 12, INK, 'middle', 'bold')
+    s.text(W / 2, H - 12, footer, 10)
+    s.save(name, OUT)
+
+def _coxF(i, k, t, knots):
+    t = Fraction(t)
+    if k == 1:
+        return Fraction(1) if knots[i] <= t < knots[i + 1] else Fraction(0)
+    total = Fraction(0)
+    d1 = knots[i + k - 1] - knots[i]
+    if d1:
+        total += (t - knots[i]) / d1 * _coxF(i, k - 1, t, knots)
+    d2 = knots[i + k] - knots[i + 1]
+    if d2:
+        total += (knots[i + k] - t) / d2 * _coxF(i + 1, k - 1, t, knots)
+    return total
+
+def _bspline_quad_point(ps_ctrl, knots, t):
+    # uniform quadratic B-spline via the Cox-de Boor basis (exact fractions)
+    ws = [_coxF(i, 3, t, knots) for i in range(len(ps_ctrl))]
+    assert sum(ws) == 1
+    return tuple(sum(w * Fraction(p[j]) for w, p in zip(ws, ps_ctrl)) for j in range(2)), ws
+
+def _lagrange_basis(xs, x):
+    x = Fraction(x)
+    out = []
+    for i, xi in enumerate(xs):
+        num, den = Fraction(1), Fraction(1)
+        for j, xj in enumerate(xs):
+            if j != i:
+                num *= x - xj
+                den *= Fraction(xi) - xj
+        out.append(num / den)
+    return out
+
+def _crF(ps, t):
+    t = Fraction(t)
+    p0, p1, p2, p3 = [tuple(Fraction(c) for c in p) for p in ps]
+    out = []
+    for j in range(2):
+        v = Fraction(1, 2) * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t ** 2
+                              + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t ** 3)
+        out.append(v)
+    return tuple(out)
+
+def _hermiteF(p0, m0, p1, m1, t):
+    t = Fraction(t)
+    h00 = 2 * t ** 3 - 3 * t ** 2 + 1
+    h10 = t ** 3 - 2 * t ** 2 + t
+    h01 = -2 * t ** 3 + 3 * t ** 2
+    h11 = t ** 3 - t ** 2
+    return tuple(h00 * Fraction(p0[j]) + h10 * Fraction(m0[j]) + h01 * Fraction(p1[j]) + h11 * Fraction(m1[j]) for j in range(2))
+
+def curves_lesson_23():
+    # WE1: quadratic B-spline basis weights at t = 5/2 (Cox-de Boor by hand)
+    knots = list(range(8))
+    ctrl = ((0, 0), (2, 4), (5, 5), (7, 1), (10, 3))
+    t = Fraction(5, 2)
+    assert [_coxF(i, 1, t, knots) for i in range(3)] == [0, 0, 1]
+    assert [_coxF(i, 2, t, knots) for i in range(3)] == [0, Fraction(1, 2), Fraction(1, 2)]
+    assert [_coxF(i, 3, t, knots) for i in range(3)] == [Fraction(1, 8), Fraction(3, 4), Fraction(1, 8)]
+    ws_all = [_coxF(i, 3, t, knots) for i in range(5)]
+    assert ws_all == [Fraction(1, 8), Fraction(3, 4), Fraction(1, 8), 0, 0]
+    pt = tuple(sum(w * Fraction(p[j]) for w, p in zip(ws_all, ctrl)) for j in range(2))
+    assert pt == (Fraction(17, 8), Fraction(29, 8))
+    s = new_svg(780, 400, 'Quadratic B-spline with control points (0, 0), (2, 4), (5, 5), (7, 1), (10, 3) on knots '
+                          '0 to 7, at t = 2.5. By Cox-de Boor the active weights are 1/8 on P0, 6/8 on P1 and 1/8 '
+                          'on P2, and the point is (17/8, 29/8) = (2.125, 3.625)')
+    A = Axes(s, 50, 324, 40, (-1, 12), (0, 7))
+    A.poly(ctrl, GREY, 2, close=False, dash='6 4')
+    # the B-spline curve, sampled segment by segment in exact fractions
+    samples = []
+    for i in range(3):
+        for k in range(21):
+            u = Fraction(k, 20)
+            tt = Fraction(i + 2) + u
+            p, _w = _bspline_quad_point(ctrl, knots, tt)
+            samples.append(p)
+    d = 'M ' + ' L '.join(f'{A.X(float(x)):.1f} {A.Y(float(y)):.1f}' for x, y in samples)
+    s.path(d, TRUE, 2.5)
+    for i, p in enumerate(ctrl):
+        A.dot(p, PIX, 5.5)
+        A.label(p, f'P{i} {p}', -58 if i == 1 else 8, -8, PIX, 'start', 10, 'bold')
+    pf = tuple(float(v) for v in pt)
+    A.dot(pf, ORANGE, 7)
+    A.label(pf, 't = 2.5: (17/8, 29/8)', 12, 26, ORANGE, 'start', 12, 'bold')
+    A.seg((2.5, 0), (2.5, 4.2), ORANGE, 1.6, '5 4')
+    x = 600
+    s.text(x, 60, 'Weights at t = 2.5', 12, INK, 'start', 'bold')
+    for i, (lab, w) in enumerate((('P0', Fraction(1, 8)), ('P1', Fraction(3, 4)), ('P2', Fraction(1, 8)))):
+        y = 92 + i * 34
+        s.rect(x, y - 12, float(w) * 110, 16, PIX)
+        s.text(x + float(w) * 110 + 8, y, f'{lab}: {_frac_str(w)} = {float(w):.3f}', 11, INK, 'start', 'bold')
+    s.text(390, 382, 'Only P0, P1, P2 are active at t = 2.5. The other two weights are 0 - that is local control.', 11)
+    s.save('curves-23-bspline-weights.svg', OUT)
+    # WE2: NURBS quarter-circle point at t = 1/2
+    w1 = math.sqrt(2) / 2
+    wts = [0.25 * 1, 0.5 * w1, 0.25 * 1]
+    denom = sum(wts)
+    assert abs(denom - (0.5 + w1 / 2)) < 1e-12
+    nx = (wts[0] * 1 + wts[1] * 1 + wts[2] * 0) / denom
+    ny = (wts[0] * 0 + wts[1] * 1 + wts[2] * 1) / denom
+    assert abs(nx - w1) < 1e-12 and abs(ny - w1) < 1e-12 and abs(math.hypot(nx, ny) - 1) < 1e-12
+    s = new_svg(560, 400, 'Rational quadratic (NURBS) quarter circle from (1, 0) through corner (1, 1) weighted '
+                          '0.707 to (0, 1). At t = 1/2 the weighted point is (0.707, 0.707), exactly on the unit '
+                          'circle. The plain Bezier bulges outside')
+    A = Axes(s, 90, 340, 150, (0, 2), (0, 2))
+    circ = [(math.cos(a), math.sin(a)) for a in [i * math.pi / 2 / 40 for i in range(41)]]
+    A.poly(circ, GREY, 2, close=False)
+    plain = [tuple(float(v) for v in _bezF(((1, 0), (1, 1), (0, 1)), Fraction(i, 40))) for i in range(41)]
+    A.poly(plain, ACCENT, 2, close=False, dash='5 4')
+    for p, lab in zip(((1, 0), (1, 1), (0, 1)), ('(1, 0) w = 1', '(1, 1) w = 0.707', '(0, 1) w = 1')):
+        A.dot(p, PIX, 5.5)
+    A.label((1, 0), '(1, 0) w = 1', 10, 16, PIX, 'start', 11, 'bold')
+    A.label((1, 1), '(1, 1) w = 0.707', 10, -10, PIX, 'start', 11, 'bold')
+    A.label((0, 1), '(0, 1) w = 1', -10, -10, PIX, 'end', 11, 'bold')
+    A.dot((nx, ny), TRUE, 7)
+    A.label((nx, ny), 't = 1/2: (0.707, 0.707)', 16, 28, TRUE, 'start', 12, 'bold')
+    s.text(280, 26, 'The weight puts the midpoint exactly on the circle', 13, INK, 'middle', 'bold')
+    s.text(280, 382, 'Grey: the true quarter circle. Green dashed: the plain Bezier, bulging out. Red: the NURBS point.', 11)
+    s.save('curves-23-nurbs-point.svg', OUT)
+    # WE3: Catmull-Rom midpoint of a segment
+    ps = ((0, 0), (2, 4), (6, 4), (8, 0))
+    mid = _crF(ps, Fraction(1, 2))
+    assert mid == (4, Fraction(9, 2))
+    assert _crF(ps, 0) == ps[1] and _crF(ps, 1) == ps[2]  # passes through both segment ends
+    s = new_svg(640, 450, 'Catmull-Rom segment from P1 (2, 4) to P2 (6, 4) with neighbours P0 (0, 0) and P3 (8, 0). '
+                          'At t = 1/2 the point is (4, 4.5): weights -1/16, 9/16, 9/16, -1/16 on P0 to P3')
+    A = Axes(s, 60, 380, 48, (-1, 9), (-1, 6))
+    A.seg(ps[0], ps[2], GREY, 1.6, '4 3')
+    A.seg(ps[1], ps[3], GREY, 1.6, '4 3')
+    samp = [tuple(float(v) for v in _crF(ps, Fraction(i, 40))) for i in range(41)]
+    A.poly(samp, TRUE, 2.5, close=False)
+    for i, p in enumerate(ps):
+        A.dot(p, PIX, 6)
+        off = ((8, 20), (-72, 20), (10, -12), (8, 20))[i]
+        A.label(p, f'P{i} {p}', off[0], off[1], PIX, 'start', 11, 'bold')
+    mf = tuple(float(v) for v in mid)
+    A.dot(mf, ORANGE, 7)
+    A.label(mf, 'midpoint (4, 4.5)', 10, -14, ORANGE, 'start', 12, 'bold')
+    s.text(320, 24, 'Catmull-Rom passes through P1 and P2; the neighbours set the tangents', 12, INK, 'middle', 'bold')
+    s.text(320, 430, 'Dashed: the tangent directions at P1 (toward P2 from P0) and at P2 (toward P3 from P1).', 11)
+    s.save('curves-23-catmullrom-mid.svg', OUT)
+    # WE4: Hermite with given tangents
+    p0, m0, p1, m1 = (0, 0), (0, 6), (6, 0), (0, -6)
+    hmid = _hermiteF(p0, m0, p1, m1, Fraction(1, 2))
+    assert hmid == (3, Fraction(3, 2))
+    bez = ((0, 0), (0, 2), (6, 2), (6, 0))
+    assert _bezF(bez, Fraction(1, 2)) == hmid  # same curve as the Bezier with tangents/3
+    s = new_svg(640, 450, 'Hermite curve from (0, 0) with tangent (0, 6) to (6, 0) with tangent (0, -6). At '
+                          't = 1/2 the basis weights are 1/2, 1/8, 1/2, -1/8 and the point is (3, 1.5). The green '
+                          'dots are the matching cubic Bezier controls (0, 2) and (6, 2)')
+    A = Axes(s, 60, 380, 48, (-1, 8), (-3, 4))
+    samp = [tuple(float(v) for v in _hermiteF(p0, m0, p1, m1, Fraction(i, 40))) for i in range(41)]
+    A.poly(samp, TRUE, 2.5, close=False)
+    varrow(A, p0, (p0[0] + m0[0] / 3, p0[1] + m0[1] / 3), GREY, 2, '5 4')
+    varrow(A, p1, (p1[0] + m1[0] / 3, p1[1] + m1[1] / 3), GREY, 2, '5 4')
+    varrow(A, p0, (p0[0] + m0[0] / 2, p0[1] + m0[1] / 2), ORANGE, 2.4)
+    varrow(A, p1, (p1[0] + m1[0] / 2, p1[1] + m1[1] / 2), ORANGE, 2.4)
+    for p, lab in ((p0, '(0, 0)'), (p1, '(6, 0)')):
+        A.dot(p, PIX, 6)
+        A.label(p, lab, 8, 20, PIX, 'start', 12, 'bold')
+    for p in ((0, 2), (6, 2)):
+        A.dot(p, ACCENT, 5)
+    A.label((0, 2), 'Bezier control (0, 2) = P0 + m0/3', 12, -10, ACCENT, 'start', 10, 'bold')
+    hf = tuple(float(v) for v in hmid)
+    A.dot(hf, TRUE, 7)
+    A.label(hf, 'H(1/2) = (3, 1.5)', 10, -12, TRUE, 'start', 12, 'bold')
+    s.text(320, 24, 'Hermite: endpoints plus tangents. Orange arrows: half the tangents m0, m1.', 12, INK, 'middle', 'bold')
+    s.text(320, 430, 'Grey dashed: m/3, landing on the matching Bezier controls (green). Same curve, two descriptions.', 11)
+    s.save('curves-23-hermite-mid.svg', OUT)
+    # WE5: Lagrange through 3 points at x = 1
+    xs, ys = [0, 2, 4], [0, 6, 0]
+    basis = _lagrange_basis(xs, 1)
+    assert basis == [Fraction(3, 8), Fraction(3, 4), Fraction(-1, 8)] and sum(basis) == 1
+    yv = sum(b * Fraction(y) for b, y in zip(basis, ys))
+    assert yv == Fraction(9, 2)
+    s = new_svg(720, 580, 'Lagrange quadratic through (0, 0), (2, 6) and (4, 0) at the fresh x = 1. The basis '
+                          'values are 3/8, 3/4 and -1/8, adding to 1, and y = 4.5, so the point is (1, 4.5)')
+    A = Axes(s, 60, 504, 40, (-1, 5), (-4, 8))
+    samp = []
+    for i in range(61):
+        x = Fraction(-1, 2) + Fraction(i, 12)
+        bb = _lagrange_basis(xs, x)
+        samp.append((float(x), float(sum(b * Fraction(y) for b, y in zip(bb, ys)))))
+    A.poly(samp, TRUE, 2.5, close=False)
+    A.seg((1, -3.6), (1, 6.4), ORANGE, 1.8, '5 4')
+    for p in ((0, 0), (2, 6), (4, 0)):
+        A.dot(p, PIX, 6)
+        A.label(p, f'{p}', 10, -10, PIX, 'start', 12, 'bold')
+    A.dot((1, 4.5), ORANGE, 7)
+    A.label((1, 4.5), 'x = 1 gives y = 4.5', 12, -8, ORANGE, 'start', 12, 'bold')
+    A.label((1, -3.6), 'x = 1', 0, 20, ORANGE, 'middle', 11, 'bold')
+    s.text(360, 24, 'One polynomial through all three points, evaluated at a fresh x', 13, INK, 'middle', 'bold')
+    x = 380
+    s.text(x, 60, 'Basis at x = 1', 12, INK, 'start', 'bold')
+    for i, (b, y) in enumerate(zip(basis, ys)):
+        s.text(x, 92 + i * 30, f'L{i}(1) = {_frac_str(b)}  x  y = {y}', 12, INK, 'start')
+    s.text(x, 196, 'y = 3/8(0) + 3/4(6) - 1/8(0) = 4.5', 12, TRUE, 'start', 'bold')
+    s.text(360, 560, 'Basis values always add to 1: 3/8 + 6/8 - 1/8 = 1. One middle value is negative at x = 1.', 11)
+    s.save('curves-23-lagrange-x1.svg', OUT)
+    # quiz checks (fresh numbers for lesson 23's worked problems)
+    assert _crF(((0, 2), (2, 2), (4, 6), (6, 2)), Fraction(1, 2)) == (3, Fraction(17, 4))
+    assert _hermiteF((0, 0), (4, 0), (4, 4), (0, 4), Fraction(1, 2)) == (Fraction(5, 2), Fraction(3, 2))
+    assert _lagrange_basis([0, 1, 3], 2) == [Fraction(-1, 3), Fraction(1), Fraction(1, 3)]
+    assert sum(_lagrange_basis([0, 1, 3], 2)) == 1
+    assert sum(b * Fraction(y) for b, y in zip(_lagrange_basis([0, 1, 3], 2), (0, 3, 0))) == 3
+
+def curves_lesson_24():
+    # WE1: painter's algorithm - sort far to near, paint in that order
+    polys = (('A', Fraction(1, 5), ((0, 0), (5, 0), (5, 4), (0, 4)), '#f59e0b'),
+             ('B', Fraction(1, 2), ((3, 1), (8, 1), (8, 5), (3, 5)), '#3b82f6'),
+             ('C', Fraction(4, 5), ((4, 3), (9, 3), (9, 7), (4, 7)), '#059669'))
+    order = [name for name, _z, _c, _col in sorted(polys, key=lambda p: p[1])]
+    assert order == ['A', 'B', 'C']
+    s = new_svg(760, 500, 'Painter algorithm with three overlapping squares at depths A 0.2, B 0.5 and C 0.8 (larger '
+                          'nearer). Sorted far to near, A then B then C is painted, and each nearer square covers the '
+                          'farther ones where they overlap')
+    A = Axes(s, 50, 444, 40, (-1, 11), (-1, 9))
+    lab_at = {'A': (1.5, 1.0), 'B': (6.5, 1.8), 'C': (7.0, 5.5)}
+    for name, z, corners, col in polys:  # draw in painter order: far first, near last on top
+        A.poly(corners, col, 2, fill=col + '55')
+    for name, z, corners, col in polys:
+        A.label(lab_at[name], f'{name} z = {float(z):.1f}', 0, 4, INK, 'middle', 12, 'bold')
+    x = 550
+    s.text(x, 80, 'Depth table (larger = nearer)', 12, INK, 'start', 'bold')
+    for i, (name, z, _c, _col) in enumerate(sorted(polys, key=lambda p: p[1])):
+        s.text(x, 112 + i * 28, f'{i + 1}. {name}: z = {float(z)}', 12, INK, 'start')
+    s.text(x, 210, 'Paint 1, then 2, then 3.', 12, TRUE, 'start', 'bold')
+    s.text(x, 238, 'C covers B covers A', 11, INK, 'start')
+    s.text(x, 296, 'Draw order: A, B, C.', 13, INK, 'start', 'bold')
+    s.text(380, 24, 'Painter\'s algorithm: sort far to near, then paint back to front', 13, INK, 'middle', 'bold')
+    s.text(380, 482, 'Each nearer square paints over the farther ones. The numbers 1, 2, 3 are the paint order.', 11)
+    s.save('curves-24-painter-order.svg', OUT)
+    # WE2: crossing polygons - no single painter order works
+    def zA(x):
+        return Fraction(4, 5) - Fraction(3, 5) * Fraction(x) / 7
+    assert zA(0) == Fraction(4, 5) and zA(7) == Fraction(1, 5) and zA(Fraction(7, 2)) == Fraction(1, 2)
+    assert zA(0) > Fraction(1, 2) > zA(7)  # A nearer than B on the left, farther on the right
+    s = new_svg(660, 420, 'Two polygons crossing through each other. A slants from depth 0.8 on the left to 0.2 on the '
+                          'right; B is flat at depth 0.5. On the left A is nearer, on the right B is nearer, and they '
+                          'are equal at x = 3.5. No one painter order for whole polygons can be right everywhere')
+    A = Axes(s, 60, 344, 50, (-1, 8), (0, 6))
+    quadA = ((0, 1), (7, 1), (6, 5), (1, 5))
+    rectB = ((0, 2), (7, 2), (7, 4), (0, 4))
+    A.poly(quadA, '#f59e0b', 2, fill='#f59e0b44')
+    A.poly(rectB, PIX, 2, fill='#3b82f655')
+    left_piece = ((0, 1), (Fraction(7, 2), 1), (Fraction(7, 2), 5), (1, 5))
+    A.poly([tuple(float(v) for v in p) for p in left_piece], '#f59e0b', 2.5, fill='#f59e0b')
+    A.seg((Fraction(7, 2), 0), (Fraction(7, 2), 5.4), TRUE, 1.8, '5 4')
+    A.label((Fraction(7, 2), 5.2), 'equal: x = 3.5', 0, -8, TRUE, 'middle', 11, 'bold')
+    A.label((1.8, 4.5), 'A nearer', 0, 4, '#ffffff', 'middle', 12, 'bold')
+    A.label((5.5, 2.9), 'B nearer', 0, 4, INK, 'middle', 12, 'bold')
+    A.label((0.4, 0.55), 'A: z 0.8 to 0.2', 0, 4, ORANGE, 'start', 11, 'bold')
+    A.label((5.4, 4.35), 'B: z = 0.5', 0, -8, INK, 'start', 11, 'bold')
+    s.text(330, 24, 'Crossing polygons break the painter\'s algorithm', 13, INK, 'middle', 'bold')
+    s.text(330, 402, 'Left of x = 3.5, A is in front. Right of it, B is in front. Splitting (or a z-buffer) is needed.', 11)
+    s.save('curves-24-painter-crossing.svg', OUT)
+    # WE3: z-buffer pixel by pixel along one row, both draw orders
+    red = [Fraction(1, 5) + Fraction(1, 5) * x for x in range(4)]
+    blue = [Fraction(1, 2)] * 4
+    assert red == [Fraction(1, 5), Fraction(2, 5), Fraction(3, 5), Fraction(4, 5)]
+    def run(first):
+        buf = [Fraction(0)] * 4
+        who = ['.'] * 4
+        seq = [(red, 'R'), (blue, 'B')] if first == 'R' else [(blue, 'B'), (red, 'R')]
+        for zs, ch in seq:
+            for x in range(4):
+                if zs[x] > buf[x]:
+                    buf[x] = zs[x]
+                    who[x] = ch
+        return who, buf
+    assert run('R')[0] == ['B', 'B', 'R', 'R'] and run('B')[0] == ['B', 'B', 'R', 'R']
+    assert run('R')[1] == [Fraction(1, 2), Fraction(1, 2), Fraction(3, 5), Fraction(4, 5)]
+    s = new_svg(660, 360, 'Z-buffer along one row of 4 pixels. Red depth rises 0.2, 0.4, 0.6, 0.8 left to right; blue '
+                          'is flat at 0.5. The nearer wins at each pixel, giving blue, blue, red, red in either '
+                          'draw order')
+    cell = 110
+    for x in range(4):
+        cx = 70 + x * (cell + 16)
+        winner = run('R')[0][x]
+        col = TRUE if winner == 'R' else PIX
+        s.rect(cx, 90, cell, 90, col, INK, 1.5)
+        s.text(cx + cell / 2, 140, winner, 26, '#ffffff', 'middle', 'bold')
+        s.text(cx + cell / 2, 74, f'x = {x}', 12, INK, 'middle', 'bold')
+        s.text(cx + cell / 2, 206, f'red {float(red[x]):.1f}', 12, TRUE, 'middle')
+        s.text(cx + cell / 2, 228, f'blue {float(blue[x]):.1f}', 12, PIX, 'middle')
+        s.text(cx + cell / 2, 256, f'buffer {float(run("R")[1][x]):.1f}', 12, INK, 'middle', 'bold')
+    s.text(330, 36, 'Pixel by pixel: the nearer depth wins, whichever polygon came first', 13, INK, 'middle', 'bold')
+    s.text(330, 330, 'Left two pixels: blue 0.5 beats red 0.2 and 0.4. Right two: red 0.6 and 0.8 beat blue 0.5.', 11)
+    s.save('curves-24-zbuffer-row.svg', OUT)
+    # WE4: back-face test table, V into the scene
+    V = (Fraction(0), Fraction(0), Fraction(-1))
+    faces = (('front', (0, 0, 1)), ('back', (Fraction(3, 5), 0, Fraction(-4, 5))), ('edge-on', (1, 0, 0)))
+    verdicts = []
+    for name, N in faces:
+        d = sum(Fraction(V[i]) * Fraction(N[i]) for i in range(3))
+        verdicts.append(d)
+    assert verdicts == [-1, Fraction(4, 5), 0]
+    s = new_svg(680, 360, 'Back-face test with V = (0, 0, -1) pointing into the scene (larger z nearer). Front '
+                          'normal (0, 0, 1) gives V dot N = -1 and is kept; back normal (0.6, 0, -0.8) gives 0.8 '
+                          'and is culled; edge-on (1, 0, 0) gives 0')
+    # schematic in the z-x plane: right = toward the camera (+z), up = +x
+    panels = ((170, (1, 0), 'front', 'N = (0, 0, 1)', 'V·N = -1: keep', ACCENT),
+              (400, (-0.8, 0.6), 'back', 'N = (0.6, 0, -0.8)', 'V·N = 0.8: cull', TRUE),
+              (600, (0, 1), 'edge-on', 'N = (1, 0, 0)', 'V·N = 0: edge-on', INK))
+    for cx, (dz, dx), name, nlab, verdict, col in panels:
+        cy = 190
+        s.line(cx - 55, cy - 70, cx - 55, cy + 70, INK, 5)  # the plate, seen edge-on in this schematic
+        sarrow(s, cx - 55, cy, cx - 55 + dz * 85, cy - dx * 85, col, 3)
+        s.text(cx, cy + 105, name, 13, col, 'middle', 'bold')
+        s.text(cx, 64, nlab, 12, INK, 'middle', 'bold')
+        s.text(cx, 348, verdict, 13, col, 'middle', 'bold')
+    sarrow(s, 300, 90, 210, 90, ORANGE, 3)
+    s.text(255, 74, 'V into the scene', 11, ORANGE, 'middle', 'bold')
+    s.text(340, 30, 'Back-face test: discard when V · N > 0 (V points into the scene)', 13, INK, 'middle', 'bold')
+    s.text(340, 336, '', 11)
+    s.save('curves-24-backface-table.svg', OUT)
+    # quiz checks
+    assert Fraction(1920) * 1080 * 4 == 8294400  # 1080p, 4 bytes/depth (lesson text: about 8.3 MB)
+    assert [n for n, _z in sorted((('A', Fraction(4, 5)), ('B', Fraction(1, 5)), ('C', Fraction(1, 2))), key=lambda p: p[1])] == ['B', 'C', 'A']
+
 if __name__ == '__main__':
     dda_lesson_03()
     drift_lesson_04()
@@ -1311,3 +2070,9 @@ if __name__ == '__main__':
     vectors_lesson_11()
     vectors_lesson_12()
     vectors_lesson_13()
+    curves_lesson_19()
+    curves_lesson_20()
+    curves_lesson_21()
+    curves_lesson_22()
+    curves_lesson_23()
+    curves_lesson_24()
