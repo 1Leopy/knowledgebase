@@ -1,0 +1,38 @@
+<svg role="img" width="531pt" height="210pt"
+ viewBox="0.00 0.00 531.00 210.00" xmlns="http://www.w3.org/2000/svg">
+<title>Docs printed from the code: flasgger @swag_from dicts on the views plus definitions collected from the url map become the served OpenAPI document at /apispec_1.json, and Swagger UI draws the page at /apidocs; the coupling failure is a renamed presenter field whose spec dict was not updated, caught only by the contract test in part 2</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 192.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-192.16 512.6,-192.16 512.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M203.1,-174.16C203.1,-174.16 12,-174.16 12,-174.16 6,-174.16 0,-168.16 0,-162.16 0,-162.16 0,-149.08 0,-149.08 0,-143.08 6,-137.08 12,-137.08 12,-137.08 203.1,-137.08 203.1,-137.08 209.1,-137.08 215.1,-143.08 215.1,-149.08 215.1,-149.08 215.1,-162.16 215.1,-162.16 215.1,-168.16 209.1,-174.16 203.1,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="107.55" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">views with @swag_from dicts</text>
+<text xml:space="preserve" text-anchor="middle" x="107.55" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(summaries, params, responses)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M348.1,-105.08C348.1,-105.08 127,-105.08 127,-105.08 121,-105.08 115,-99.08 115,-93.08 115,-93.08 115,-80 115,-80 115,-74 121,-68 127,-68 127,-68 348.1,-68 348.1,-68 354.1,-68 360.1,-74 360.1,-80 360.1,-80 360.1,-93.08 360.1,-93.08 360.1,-99.08 354.1,-105.08 348.1,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="237.55" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">flasgger Swagger(app)</text>
+<text xml:space="preserve" text-anchor="middle" x="237.55" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">collects url_map + dicts into one spec</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M142.73,-136.47C158.63,-128.26 177.56,-118.49 194.32,-109.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="195.17,-112.56 201,-106.4 192.6,-107.58 195.17,-112.56"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M385.23,-36C385.23,-36 89.88,-36 89.88,-36 83.88,-36 77.88,-30 77.88,-24 77.88,-24 77.88,-12 77.88,-12 77.88,-6 83.88,0 89.88,0 89.88,0 385.23,0 385.23,0 391.23,0 397.23,-6 397.23,-12 397.23,-12 397.23,-24 397.23,-24 397.23,-30 391.23,-36 385.23,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="237.55" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">served: /apispec_1.json + Swagger UI at /apidocs/</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M237.55,-67.36C237.55,-60.69 237.55,-53 237.55,-45.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="240.35,-45.76 237.55,-37.76 234.75,-45.76 240.35,-45.76"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M482.6,-174.16C482.6,-174.16 252.5,-174.16 252.5,-174.16 246.5,-174.16 240.5,-168.16 240.5,-162.16 240.5,-162.16 240.5,-149.08 240.5,-149.08 240.5,-143.08 246.5,-137.08 252.5,-137.08 252.5,-137.08 482.6,-137.08 482.6,-137.08 488.6,-137.08 494.6,-143.08 494.6,-149.08 494.6,-149.08 494.6,-162.16 494.6,-162.16 494.6,-168.16 488.6,-174.16 482.6,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="367.55" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">failure mode: presenter field renamed,</text>
+<text xml:space="preserve" text-anchor="middle" x="367.55" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">spec dict stale &#45;&gt; contract test names it</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M332.37,-136.47C316.47,-128.26 297.54,-118.49 280.78,-109.85"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="282.5,-107.58 274.1,-106.4 279.93,-112.56 282.5,-107.58"/>
+</g>
+</g>
+</svg>

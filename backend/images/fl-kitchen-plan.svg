@@ -1,0 +1,49 @@
+<svg role="img" width="571pt" height="264pt"
+ viewBox="0.00 0.00 571.00 264.00" xmlns="http://www.w3.org/2000/svg">
+<title>The kitchen first page over 500,000 orders: with the index an Index Scan reads 21 entries from the start of the pending section and Limit takes them, no sort needed; without it a Seq Scan reads all 500,000 rows, throws away 499,500, a Sort waits for all 500 pending ones, and Limit takes 21</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 245.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-245.66 553,-245.66 553,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="#059669" points="8,-76 8,-219.66 227,-219.66 227,-76 8,-76"/>
+<text xml:space="preserve" text-anchor="middle" x="117.5" y="-203.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">with orders_status_created_id_idx</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#dc2626" points="235,-8 235,-219.12 527,-219.12 527,-8 235,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="381" y="-202.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">without it (BEGIN...ROLLBACK try)</text>
+</g>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M202.8,-190.16C202.8,-190.16 31.2,-190.16 31.2,-190.16 25.2,-190.16 19.2,-184.16 19.2,-178.16 19.2,-178.16 19.2,-165.08 19.2,-165.08 19.2,-159.08 25.2,-153.08 31.2,-153.08 31.2,-153.08 202.8,-153.08 202.8,-153.08 208.8,-153.08 214.8,-159.08 214.8,-165.08 214.8,-165.08 214.8,-178.16 214.8,-178.16 214.8,-184.16 208.8,-190.16 202.8,-190.16"/>
+<text xml:space="preserve" text-anchor="middle" x="117" y="-172.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Index Scan (pending section)</text>
+<text xml:space="preserve" text-anchor="middle" x="117" y="-159.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">21 entries read</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M152.18,-121.08C152.18,-121.08 81.83,-121.08 81.83,-121.08 75.83,-121.08 69.83,-115.08 69.83,-109.08 69.83,-109.08 69.83,-96 69.83,-96 69.83,-90 75.83,-84 81.83,-84 81.83,-84 152.18,-84 152.18,-84 158.18,-84 164.18,-90 164.18,-96 164.18,-96 164.18,-109.08 164.18,-109.08 164.18,-115.08 158.18,-121.08 152.18,-121.08"/>
+<text xml:space="preserve" text-anchor="middle" x="117" y="-103.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Limit 21</text>
+<text xml:space="preserve" text-anchor="middle" x="117" y="-90.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no Sort step</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M117,-152.64C117,-145.88 117,-138.02 117,-130.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="119.8,-131.08 117,-123.08 114.2,-131.08 119.8,-131.08"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M507.3,-189.62C507.3,-189.62 254.7,-189.62 254.7,-189.62 248.7,-189.62 242.7,-183.62 242.7,-177.62 242.7,-177.62 242.7,-165.62 242.7,-165.62 242.7,-159.62 248.7,-153.62 254.7,-153.62 254.7,-153.62 507.3,-153.62 507.3,-153.62 513.3,-153.62 519.3,-159.62 519.3,-165.62 519.3,-165.62 519.3,-177.62 519.3,-177.62 519.3,-183.62 513.3,-189.62 507.3,-189.62"/>
+<text xml:space="preserve" text-anchor="middle" x="381" y="-166.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Seq Scan: 500,000 read, 499,500 removed</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M506.17,-120.54C506.17,-120.54 255.82,-120.54 255.82,-120.54 249.82,-120.54 243.82,-114.54 243.82,-108.54 243.82,-108.54 243.82,-96.54 243.82,-96.54 243.82,-90.54 249.82,-84.54 255.82,-84.54 255.82,-84.54 506.17,-84.54 506.17,-84.54 512.17,-84.54 518.17,-90.54 518.17,-96.54 518.17,-96.54 518.17,-108.54 518.17,-108.54 518.17,-114.54 512.17,-120.54 506.17,-120.54"/>
+<text xml:space="preserve" text-anchor="middle" x="381" y="-96.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Sort (top&#45;N heapsort): saw all 500 pending</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M381,-153C381,-146.01 381,-137.82 381,-130.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="383.8,-130.33 381,-122.33 378.2,-130.33 383.8,-130.33"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M403.05,-52C403.05,-52 358.95,-52 358.95,-52 352.95,-52 346.95,-46 346.95,-40 346.95,-40 346.95,-28 346.95,-28 346.95,-22 352.95,-16 358.95,-16 358.95,-16 403.05,-16 403.05,-16 409.05,-16 415.05,-22 415.05,-28 415.05,-28 415.05,-40 415.05,-40 415.05,-46 409.05,-52 403.05,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="381" y="-28.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Limit 21</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M381,-84.06C381,-77.31 381,-69.44 381,-62"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="383.8,-62.11 381,-54.11 378.2,-62.11 383.8,-62.11"/>
+</g>
+</g>
+</svg>

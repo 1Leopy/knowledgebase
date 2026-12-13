@@ -1,0 +1,29 @@
+<svg role="img" width="767pt" height="142pt"
+ viewBox="0.00 0.00 767.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Placing one order writes the row plus one entry in each of the four orders indexes (five writes); the dishes price index in this subject IS used by the price filter and sort at menu scale (pg_stat counts it), unlike its Express sibling, and the dish_id index is kept honest by foreign-key probes</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 749.1,-124.16 749.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M449.48,-106.16C449.48,-106.16 256.88,-106.16 256.88,-106.16 250.88,-106.16 244.88,-100.16 244.88,-94.16 244.88,-94.16 244.88,-81.08 244.88,-81.08 244.88,-75.08 250.88,-69.08 256.88,-69.08 256.88,-69.08 449.48,-69.08 449.48,-69.08 455.48,-69.08 461.48,-75.08 461.48,-81.08 461.48,-81.08 461.48,-94.16 461.48,-94.16 461.48,-100.16 455.48,-106.16 449.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="353.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">INSERT INTO orders</text>
+<text xml:space="preserve" text-anchor="middle" x="353.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 row + 4 index entries = 5 writes</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M316.35,-36.54C316.35,-36.54 12,-36.54 12,-36.54 6,-36.54 0,-30.54 0,-24.54 0,-24.54 0,-12.54 0,-12.54 0,-6.54 6,-0.54 12,-0.54 12,-0.54 316.35,-0.54 316.35,-0.54 322.35,-0.54 328.35,-6.54 328.35,-12.54 328.35,-12.54 328.35,-24.54 328.35,-24.54 328.35,-30.54 322.35,-36.54 316.35,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="164.18" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders: pkey, dish_id, (status,created,id), (created,id)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M302.03,-68.47C277.48,-59.76 247.95,-49.28 222.53,-40.25"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="223.63,-37.67 215.16,-37.63 221.76,-42.95 223.63,-37.67"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M719.1,-37.08C719.1,-37.08 365.25,-37.08 365.25,-37.08 359.25,-37.08 353.25,-31.08 353.25,-25.08 353.25,-25.08 353.25,-12 353.25,-12 353.25,-6 359.25,0 365.25,0 365.25,0 719.1,0 719.1,0 725.1,0 731.1,-6 731.1,-12 731.1,-12 731.1,-25.08 731.1,-25.08 731.1,-31.08 725.1,-37.08 719.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="542.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dishes_price_idx HERE: used (bitmap/index scans counted)</text>
+<text xml:space="preserve" text-anchor="middle" x="542.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">keep — menu price filter/sort earn it</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M404.32,-68.47C428.38,-59.93 457.22,-49.69 482.29,-40.79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="482.96,-43.53 489.56,-38.21 481.09,-38.25 482.96,-43.53"/>
+</g>
+</g>
+</svg>

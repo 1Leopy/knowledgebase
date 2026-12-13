@@ -1,0 +1,31 @@
+<svg role="img" width="330pt" height="225pt"
+ viewBox="0.00 0.00 330.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>Retiring v1: from 1 December 2026 every v1 and legacy answer carries Deprecation, Sunset and Link headers and usage is counted per version; from 1 June 2027, 182 days later, v1 answers 410 Gone version-retired with a problem pointing to the migration guide</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.74 311.85,-206.74 311.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M281.85,-188.74C281.85,-188.74 12,-188.74 12,-188.74 6,-188.74 0,-182.74 0,-176.74 0,-176.74 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 281.85,-138.16 281.85,-138.16 287.85,-138.16 293.85,-144.16 293.85,-150.16 293.85,-150.16 293.85,-176.74 293.85,-176.74 293.85,-182.74 287.85,-188.74 281.85,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Dec 2026: deprecated</text>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Deprecation + Sunset + Link on legacy and v1</text>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">usage counted per version</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M221.85,-106.16C221.85,-106.16 72,-106.16 72,-106.16 66,-106.16 60,-100.16 60,-94.16 60,-94.16 60,-81.08 60,-81.08 60,-75.08 66,-69.08 72,-69.08 72,-69.08 221.85,-69.08 221.85,-69.08 227.85,-69.08 233.85,-75.08 233.85,-81.08 233.85,-81.08 233.85,-94.16 233.85,-94.16 233.85,-100.16 227.85,-106.16 221.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">182 days to move</text>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">measure who still calls v1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.93,-137.87C146.93,-130.83 146.93,-123.12 146.93,-115.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="149.73,-116.07 146.93,-108.07 144.13,-116.07 149.73,-116.07"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M271.35,-37.08C271.35,-37.08 22.5,-37.08 22.5,-37.08 16.5,-37.08 10.5,-31.08 10.5,-25.08 10.5,-25.08 10.5,-12 10.5,-12 10.5,-6 16.5,0 22.5,0 22.5,0 271.35,0 271.35,0 277.35,0 283.35,-6 283.35,-12 283.35,-12 283.35,-25.08 283.35,-25.08 283.35,-31.08 277.35,-37.08 271.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Jun 2027: sunset</text>
+<text xml:space="preserve" text-anchor="middle" x="146.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">410 version&#45;retired problem with guide link</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.93,-68.64C146.93,-61.88 146.93,-54.02 146.93,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="149.73,-47.08 146.93,-39.08 144.13,-47.08 149.73,-47.08"/>
+</g>
+</g>
+</svg>

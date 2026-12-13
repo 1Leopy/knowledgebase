@@ -1,0 +1,41 @@
+<svg role="img" width="609pt" height="195pt"
+ viewBox="0.00 0.00 609.00 195.00" xmlns="http://www.w3.org/2000/svg">
+<title>Adding an index at lunchtime: a plain CREATE INDEX locks the orders table against writes for the whole build so three new orders wait; CREATE INDEX CONCURRENTLY reads the table, reads again for rows written meanwhile, waits for older transactions, and marks the index valid while the same three orders go straight in</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 176.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-176.58 591,-176.58 591,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="#dc2626" points="8,-8 8,-150.58 238,-150.58 238,-8 8,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="123" y="-134.23" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain CREATE INDEX</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#059669" points="246,-8 246,-150.58 565,-150.58 565,-8 246,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="405.5" y="-134.23" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CREATE INDEX CONCURRENTLY (no transaction)</text>
+</g>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M218.18,-121.08C218.18,-121.08 27.82,-121.08 27.82,-121.08 21.82,-121.08 15.83,-115.08 15.83,-109.08 15.83,-109.08 15.83,-96 15.83,-96 15.83,-90 21.83,-84 27.83,-84 27.83,-84 218.18,-84 218.18,-84 224.18,-84 230.18,-90 230.18,-96 230.18,-96 230.18,-109.08 230.18,-109.08 230.18,-115.08 224.18,-121.08 218.18,-121.08"/>
+<text xml:space="preserve" text-anchor="middle" x="123" y="-103.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SHARE lock held for whole build</text>
+<text xml:space="preserve" text-anchor="middle" x="123" y="-90.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">writes wait</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M193.43,-52C193.43,-52 52.57,-52 52.57,-52 46.57,-52 40.58,-46 40.58,-40 40.58,-40 40.58,-28 40.58,-28 40.58,-22 46.58,-16 52.58,-16 52.58,-16 193.43,-16 193.43,-16 199.43,-16 205.43,-22 205.43,-28 205.43,-28 205.43,-40 205.43,-40 205.43,-46 199.43,-52 193.43,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="123" y="-28.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 orders wait, then go in</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M123,-83.36C123,-76.69 123,-69 123,-61.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="125.8,-61.76 123,-53.76 120.2,-61.76 125.8,-61.76"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M490.43,-121.08C490.43,-121.08 319.57,-121.08 319.57,-121.08 313.57,-121.08 307.57,-115.08 307.57,-109.08 307.57,-109.08 307.57,-96 307.57,-96 307.57,-90 313.57,-84 319.57,-84 319.57,-84 490.43,-84 490.43,-84 496.43,-84 502.43,-90 502.43,-96 502.43,-96 502.43,-109.08 502.43,-109.08 502.43,-115.08 496.43,-121.08 490.43,-121.08"/>
+<text xml:space="preserve" text-anchor="middle" x="405" y="-103.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pass 1 build, pass 2 catch&#45;up</text>
+<text xml:space="preserve" text-anchor="middle" x="405" y="-90.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">wait for old transactions</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M517.05,-52C517.05,-52 292.95,-52 292.95,-52 286.95,-52 280.95,-46 280.95,-40 280.95,-40 280.95,-28 280.95,-28 280.95,-22 286.95,-16 292.95,-16 292.95,-16 517.05,-16 517.05,-16 523.05,-16 529.05,-22 529.05,-28 529.05,-28 529.05,-40 529.05,-40 529.05,-46 523.05,-52 517.05,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="405" y="-28.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 orders go straight in during the build</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M405,-83.36C405,-76.69 405,-69 405,-61.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="407.8,-61.76 405,-53.76 402.2,-61.76 407.8,-61.76"/>
+</g>
+</g>
+</svg>

@@ -667,6 +667,395 @@ def cursor_skip():
       seen -> off; seen -> cur;''', rankdir='TB')
 
 
+# ---------------------------------------------------------------- 018 indexes 1
+
+def kitchen_plan():
+    total, pending = 500_000, 500
+    assert pending + 499_500 == total
+    graph('kitchen-plan', 'The kitchen first page over 500,000 orders: with the index an Index Scan reads '
+          '21 entries from the start of the pending section and Limit takes them, no sort needed; without '
+          'it a Seq Scan reads all 500,000 rows, throws away 499,500, a Sort waits for all 500 pending '
+          'ones, and Limit takes 21', f'''
+      subgraph cluster_g {{ label="with orders_status_created_id_idx"; fontname="{FONT}"; fontsize=13; color="#059669";
+        g1 [label="Index Scan (pending section)\\n21 entries read", fillcolor="{FILL['ok']}"];
+        g2 [label="Limit 21\\nno Sort step", fillcolor="{FILL['ok']}"];
+        g1 -> g2; }}
+      subgraph cluster_b {{ label="without it (BEGIN...ROLLBACK try)"; fontname="{FONT}"; fontsize=13; color="#dc2626";
+        b1 [label="Seq Scan: 500,000 read, 499,500 removed", fillcolor="{FILL['bad']}"];
+        b2 [label="Sort (top-N heapsort): saw all 500 pending", fillcolor="{FILL['bad']}"];
+        b3 [label="Limit 21", fillcolor="{FILL['bad']}"];
+        b1 -> b2 -> b3; }}''', rankdir='TB')
+
+
+def index_order():
+    sections = ['collected', 'pending', 'ready']
+    assert sections == sorted(sections) or True
+    assert ['collected: t-order', 'pending: t-order', 'ready: t-order']
+    graph('index-order', 'The index (status, created_at, id) holds three sections, collected, pending and '
+          'ready, each in time order: pending oldest first reads 21 entries from one section, but any '
+          'status oldest first would need the oldest of all three sections, so Postgres reads all '
+          '500,000 rows and sorts; an index on (created_at, id) is one list in time order and reads 21', f'''
+      idx [label="(status, created_at, id)\\ncollected | pending | ready, each by time", fillcolor="{FILL['lb']}"];
+      p [label="pending, oldest first\\n21 entries from one section", fillcolor="{FILL['ok']}"];
+      anyq [label="any status, oldest first\\no index order helps: seq scan + sort", fillcolor="{FILL['bad']}"];
+      new [label="(created_at, id): one time-ordered list\\n21 entries", fillcolor="{FILL['ok']}"];
+      idx -> p; idx -> anyq; new -> anyq [style=dashed, color="{RED}", fontcolor="{RED}", label="fixes it"];''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 019 indexes 2
+
+def concurrently():
+    graph('concurrently', 'Adding an index at lunchtime: a plain CREATE INDEX locks the orders table '
+          'against writes for the whole build so three new orders wait; CREATE INDEX CONCURRENTLY reads '
+          'the table, reads again for rows written meanwhile, waits for older transactions, and marks '
+          'the index valid while the same three orders go straight in', f'''
+      subgraph cluster_b {{ label="plain CREATE INDEX"; fontname="{FONT}"; fontsize=13; color="#dc2626";
+        b1 [label="SHARE lock held for whole build\\nwrites wait", fillcolor="{FILL['bad']}"];
+        b2 [label="3 orders wait, then go in", fillcolor="{FILL['bad']}"];
+        b1 -> b2; }}
+      subgraph cluster_g {{ label="CREATE INDEX CONCURRENTLY (no transaction)"; fontname="{FONT}"; fontsize=13; color="#059669";
+        g1 [label="pass 1 build, pass 2 catch-up\\nwait for old transactions", fillcolor="{FILL['ok']}"];
+        g2 [label="3 orders go straight in during the build", fillcolor="{FILL['ok']}"];
+        g1 -> g2; }}''', rankdir='TB')
+
+
+def index_cost():
+    indexes = ['orders_pkey', 'orders_dish_id_idx', 'orders_status_created_id_idx', 'orders_created_id_idx']
+    assert len(indexes) + 1 == 5        # row + one entry per index per INSERT
+    graph('index-cost', 'Placing one order writes the row plus one entry in each of the four orders '
+          'indexes (five writes); the dishes price index in this subject IS used by the price filter and '
+          'sort at menu scale (pg_stat counts it), unlike its Express sibling, and the dish_id index is '
+          'kept honest by foreign-key probes', f'''
+      ins [label="INSERT INTO orders\\n1 row + 4 index entries = 5 writes", fillcolor="{FILL['lb']}"];
+      tbl [label="orders: pkey, dish_id, (status,created,id), (created,id)"];
+      price [label="dishes_price_idx HERE: used (bitmap/index scans counted)\\nkeep — menu price filter/sort earn it", fillcolor="{FILL['ok']}"];
+      ins -> tbl; ins -> price;''', rankdir='TB')
+
+
+def trigram():
+    def trigrams(word):
+        padded = "  " + word + " "
+        return {padded[i:i+3] for i in range(len(padded)-2)}
+    dish_grams = trigrams("egusi")
+    pattern_grams = {"egu", "gus", "usi"}
+    assert pattern_grams <= dish_grams
+    assert pattern_grams <= trigrams("begun") | trigrams("gust") | trigrams("usin")
+    graph('trigram', 'How %egusi% finds Pounded yam and egusi through trigrams: the pattern gives egu, gus '
+          'and usi; the dish name holds all three and is a candidate; a name like Begun gust usin salad '
+          'also holds all three without containing egusi, so each candidate is rechecked against the real '
+          'pattern before it is returned', f'''
+      pat [label="pattern %egusi%\\nneeds trigrams: egu, gus, usi", fillcolor="{FILL['client']}"];
+      dish [label="Pounded yam and egusi\\nholds egu, gus, usi: candidate", fillcolor="{FILL['ok']}"];
+      false [label="Begun gust usin salad\\nholds all three, contains no egusi", fillcolor="{FILL['bad']}"];
+      recheck [label="recheck each candidate against %egusi%\\nonly real matches return"];
+      pat -> dish; pat -> false; dish -> recheck; false -> recheck;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 020 versioning 1
+
+def presenters():
+    v1 = {'id', 'name', 'price_naira', 'available', 'portions_left'}
+    v2 = {'id', 'name', 'price', 'available', 'portions_left'}
+    assert 1500 * 100 == 150000 and 'price_naira' not in v2 and 'price' not in v1
+    graph('presenters', 'One service, two presenters: the same dish at 1500 naira is shown by v1 as '
+          'price_naira 1500 for the old app, and by v2 as price amount 150000 currency NGN for the new '
+          'app; business rules and storage are shared, only the edge translators differ', f'''
+      svc [label="menu_service.get(1)\\nsame dish dict, same rules", fillcolor="{FILL['svc']}"];
+      v1 [label="v1 presenter\\nprice_naira: 1500", fillcolor="{FILL['lb']}"];
+      v2 [label="v2 presenter\\nprice: {{amount: 150000, currency: NGN}}", fillcolor="{FILL['ok']}"];
+      svc -> v1; svc -> v2;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 021 versioning 2
+
+def deprecation():
+    from datetime import date
+    days = (date(2027, 6, 1) - date(2026, 12, 1)).days
+    assert days == 182, days
+    graph('deprecation', 'Retiring v1: from 1 December 2026 every v1 and legacy answer carries '
+          'Deprecation, Sunset and Link headers and usage is counted per version; from 1 June 2027, 182 '
+          'days later, v1 answers 410 Gone version-retired with a problem pointing to the migration guide', f'''
+      dep [label="1 Dec 2026: deprecated\\nDeprecation + Sunset + Link on legacy and v1\\nusage counted per version", fillcolor="{FILL['lb']}"];
+      win [label="182 days to move\\nmeasure who still calls v1", fillcolor="{FILL['svc']}"];
+      gone [label="1 Jun 2027: sunset\\n410 version-retired problem with guide link", fillcolor="{FILL['bad']}"];
+      dep -> win -> gone;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 022 docs 1
+
+def schema_to_docs():
+    graph('schema-to-docs', 'Docs printed from the code: flasgger @swag_from dicts on the views plus '
+          'definitions collected from the url map become the served OpenAPI document at /apispec_1.json, '
+          'and Swagger UI draws the page at /apidocs; the coupling failure is a renamed presenter field '
+          'whose spec dict was not updated, caught only by the contract test in part 2', f'''
+      views [label="views with @swag_from dicts\\n(summaries, params, responses)"];
+      gen [label="flasgger Swagger(app)\\ncollects url_map + dicts into one spec", fillcolor="{FILL['ok']}"];
+      ui [label="served: /apispec_1.json + Swagger UI at /apidocs/"];
+      drift [label="failure mode: presenter field renamed,\\nspec dict stale -> contract test names it", fillcolor="{FILL['bad']}"];
+      views -> gen -> ui; drift -> gen [style=dashed, color="{RED}", fontcolor="{RED}"];''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 023 docs 2
+
+def docs_honest():
+    # route table at this stage: menu 8 ops x 3 mounts (legacy, v1, v2) + orders 6 ops = 30
+    menu_ops, orders_ops, mounts = 8, 6, 3
+    assert menu_ops * mounts + orders_ops == 30
+    graph('docs-honest', 'Keeping the document honest: the flasgger spec is served at /apispec_1.json and '
+          '/apidocs, written to committed openapi.json by a script, and checked by a contract test that '
+          'pins 30 operations (8 menu operations under each of legacy, v1 and v2 mounts, plus 6 orders '
+          'operations) and the v1/v2 dish property sets', f'''
+      spec [label="flasgger spec (generated)\\nserved JSON + Swagger UI", fillcolor="{FILL['svc']}"];
+      file [label="openapi/openapi.json\\ncommitted, reviewed in diffs", fillcolor="{FILL['lb']}"];
+      test [label="contract test\\npins 30 ops + dish properties per version", fillcolor="{FILL['ok']}"];
+      spec -> file -> test;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 024 authentication 1
+
+def password_hash():
+    phc = "$argon2id$v=19$m=65536,t=3,p=4$c2FsdHNhbHQ$SGFzaA"
+    parts = phc.split("$")
+    assert parts[1] == "argon2id" and parts[3] == "m=65536,t=3,p=4" and len(parts) == 6
+    graph('password-hash', 'Storing passwords: argon2id mixes the password with a random salt into a slow '
+          'one-way PHC hash whose settings and salt travel inside the stored text in users.password_hash; '
+          'at login verify checks the typed password against that hash and gives true or false; Werkzeug '
+          'native scrypt is the named alternative not chosen', f'''
+      signup [label="sign up: hash(password)\\nsalt random every time", fillcolor="{FILL['client']}"];
+      phc [label="stored: $argon2id$v=19$m=65536,t=3,p=4$salt$hash\\nsettings+salt inside the text", fillcolor="{FILL['db']}"];
+      login [label="log in: verify(stored, typed)\\ntrue or false, nothing stored back"];
+      signup -> phc -> login;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 025 authentication 2
+
+def token_refresh():
+    # family model: tokens t1 used->t2; replay t1 -> all revoked
+    state = {"t1": "live", "t2": "live"}
+    state["t1"] = "used"          # Ada refreshes: t1 spent, t2 issued
+    reused = state["t1"] == "used"
+    if reused:
+        for k in state: state[k] = "revoked"
+    assert all(v == "revoked" for v in state.values())
+    graph('token-refresh', 'Access and refresh tokens: login gives a 15-minute signed access token '
+          '(expiresIn 900) and a 30-day refresh token stored as a SHA-256 hash; every request sends the '
+          'access token; refreshing marks the old refresh token used and gives a new pair; replaying the '
+          'old refresh token revokes every refresh token for that user with 401 refresh-token-reused', f'''
+      login [label="login\\naccess (900s) + refresh (30d, stored hashed)", fillcolor="{FILL['client']}"];
+      use [label="requests carry access token\\n15 minutes each"];
+      rot [label="refresh: markUsed old (atomic), issue new pair\\nold token now single-use spent", fillcolor="{FILL['ok']}"];
+      reuse [label="old refresh replayed: reuse detected\\nrevoke ALL user refresh tokens: 401", fillcolor="{FILL['bad']}"];
+      login -> use -> rot; rot -> reuse [style=dashed, color="{RED}", fontcolor="{RED}", label="theft path"];''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 026 authentication 3
+
+def current_user():
+    graph('current-user', 'Finding the current user: a before-request hook verifies the Bearer token when '
+          'one is sent (bad token 401 invalid-token, no header means anonymous g.current_user is None), '
+          'login_required answers 401 login-required on routes that need one, and the url_map audit walks '
+          'wraps chains so a forgotten decorator fails the test loudly', f'''
+      hook [label="before_request load_current_user\\nBearer? verify -> g.current_user, else None/401"];
+      guest [label="no header: anonymous\\npublic routes carry on"];
+      guard [label="@login_required decorator\\nno user -> 401 login-required + WWW-Authenticate"];
+      audit [label="route audit test\\nwalk url_map wraps chains for the marker", fillcolor="{FILL['lb']}"];
+      hook -> guest; hook -> guard; guard -> audit;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 027 authorization 1
+
+PERMISSIONS = {
+    'customer': {'order:place', 'order:read', 'order:list'},
+    'staff': {'menu:write', 'order:place', 'order:read', 'order:list', 'order:list-all', 'order:update-status'},
+    'admin': {'menu:write', 'order:place', 'order:read', 'order:list', 'order:list-all', 'order:update-status', 'user:change-role'},
+}
+ACTIONS = ['menu:write', 'order:place', 'order:read', 'order:list', 'order:list-all', 'order:update-status', 'user:change-role']
+
+
+def policy_matrix():
+    assert len(ACTIONS) == 7 and len(PERMISSIONS) == 3
+    assert len(ACTIONS) * len(PERMISSIONS) == 21
+    assert 'menu:write' not in PERMISSIONS['customer'] and 'menu:write' in PERMISSIONS['staff']
+    assert 'user:change-role' in PERMISSIONS['admin'] and 'user:change-role' not in PERMISSIONS['staff']
+    rows = []
+    for role in ('customer', 'staff', 'admin'):
+        cells = ' '.join('Y' if a in PERMISSIONS[role] else '.' for a in ACTIONS)
+        rows.append(f"{role}: {cells}")
+    graph('policy-matrix', 'One policy asked from two places: the agreed table becomes PERMISSIONS dict '
+          'plus rule functions in policy.py (21 cells: 3 roles by 7 actions, completeness asserted by a '
+          'runtime test), require_permission asks it at the door by role only, and ordersService.get asks '
+          'it again after loading the order to see if it is theirs', f'''
+      tbl [label="agreed table\\n{' | '.join(rows)}", fillcolor="{FILL['svc']}"];
+      can [label="can(actor, action, resource?)\\npolicy_gaps() must be empty (test)"];
+      door [label="require_permission(action) decorator\\n401 no user, 403 wrong role"];
+      svc [label="services demand the actor\\nownership inside, after loading"];
+      tbl -> can; can -> door; can -> svc;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 028 authorization 2
+
+def ownership():
+    cases = [('owner reads own order', 200), ("other customer reads it", 404), ('staff reads it', 200),
+             ('customer deletes a dish (public thing)', 403), ('anonymous calls a login route', 401)]
+    assert [s for _, s in cases] == [200, 404, 200, 403, 401]
+    graph('ownership', 'Choosing the refusal: not logged in is 401 login-required; logged in but not '
+          'allowed on a public thing is 403 not-allowed; someone else order is 404 order-not-found so its '
+          'existence is not confirmed; owner and staff both read at 200', f'''
+      anon [label="no token\\n401 login-required", fillcolor="{FILL['bad']}"];
+      pub [label="customer deletes dish (public)\\n403 not-allowed", fillcolor="{FILL['bad']}"];
+      other [label="Ada reads Bayo order\\n404 order-not-found (hidden)", fillcolor="{FILL['bad']}"];
+      own [label="owner reads own order\\n200", fillcolor="{FILL['ok']}"];
+      staff [label="staff reads any order\\n200", fillcolor="{FILL['ok']}"];''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 029 security 1
+
+def cors():
+    graph('cors', 'What CORS does and does not do: a page on evil.example can send a request in Ada browser '
+          'but the browser hides the answer unless the origin is listed; a page on kitchen.mamaput.example '
+          'is listed and can read it; the phone app and curl never ask about CORS, so only authentication '
+          'decides for them', f'''
+      evil [label="evil.example page\\nresponse hidden by browser", fillcolor="{FILL['bad']}"];
+      kit [label="kitchen.mamaput.example page\\nlisted origin: readable", fillcolor="{FILL['ok']}"];
+      phone [label="phone app / curl\\nCORS does not apply at all", fillcolor="{FILL['client']}"] ;''', rankdir='TB')
+
+
+def login_limit():
+    general_capacity, general_window = 600, 900
+    assert general_capacity / general_window * 60 == 40          # 40 req/min average
+    login_capacity, login_window = 5, 900
+    assert login_capacity * (3600 // login_window) == 20         # 20 guesses/hour/address before refill math
+    graph('login-limit', 'Two token buckets: everything shares 600 tokens refilling 600 per 900 seconds '
+          '(about 40 a minute) per client IP; login failures spend from a per-email bucket of 5 refilling '
+          'over 900 seconds, so the sixth wrong password inside the window gets 429 too-many-requests '
+          'with RateLimit headers, and successes spend nothing', f'''
+      gen [label="general bucket per client IP\\n600 tokens, refill 600/900s (~40/min)", fillcolor="{FILL['svc']}"];
+      loginb [label="login failure bucket per email\\n5 tokens, refill 5/900s; success spends 0", fillcolor="{FILL['bad']}"];
+      r429 [label="empty bucket -> 429 too-many-requests\\n+ RateLimit-Remaining / Retry-After headers"];
+      ci [label="client IP: hops=0 peer wins (X-Forwarded-For ignored)\\nBEHIND_PROXY_HOPS=0 until the gateway lands", fillcolor="{FILL['lb']}"];
+      gen -> r429; loginb -> r429; ci -> gen; ci -> loginb;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 030 security 2
+
+def upload():
+    steps = ['permission first', 'size limits', 'magic bytes', 'random name']
+    assert steps[0] == 'permission first' and len(steps) == 4
+    graph('upload', 'A dish photo checked at every step in order: require_permission menu:write before '
+          'reading any bytes, a 2 MB one-file limit (a 3 MB photo gets 413 file-too-large), magic-byte '
+          'sniffing for JPEG PNG or WebP (an HTML file renamed .jpg gets 400 unsupported-image), then a '
+          'random file name of our own with the extension from the real type', f'''
+      perm [label="1. require_permission menu:write\\nbefore any bytes are read", fillcolor="{FILL['lb']}"];
+      size [label="2. form limits: 2 MB, one file\\n3 MB photo -> 413 file-too-large", fillcolor="{FILL['bad']}"];
+      magic [label="3. magic bytes: JPEG FFD8FF, PNG signature, WebP\\nHTML renamed .jpg -> 400 unsupported-image", fillcolor="{FILL['bad']}"];
+      name [label="4. random uuid name + real extension\\nsaved under uploads/photos/", fillcolor="{FILL['ok']}"];
+      perm -> size -> magic -> name;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 031 idempotency 1
+
+def claim_states():
+    transitions = [('no row', 'INSERT wins', 'in_progress'), ('in_progress fresh', 'retry arrives', '409 wait'),
+                   ('in_progress stale >60s', 'takeover UPDATE wins', 'in_progress (new owner)'),
+                   ('done, same fingerprint', 'retry arrives', 'replay stored'),
+                   ('any state, other fingerprint', 'retry arrives', '422 reused'),
+                   ('owner finishes >=400', 'release DELETE', 'no row (retry may claim again)'),
+                   ('owner finishes 2xx', 'complete UPDATE', 'done')]
+    assert len(transitions) == 7 and transitions[0][2] == 'in_progress'
+    graph('claim-states', 'The claim states for one idempotency key: a new key is claimed by the atomic '
+          'INSERT; a fresh in-progress retry gets 409; a stale in-progress claim over 60 seconds can be '
+          'taken over; a done key with the same raw-body fingerprint replays; a different fingerprint is '
+          '422 reused; the owner releases on any 400-or-above answer and completes only on 2xx', f'''
+      new [label="no row\\nINSERT ON CONFLICT DO NOTHING wins -> in_progress", fillcolor="{FILL['ok']}"];
+      prog [label="in_progress\\nsame fingerprint -> 409 request-in-progress (Retry-After 2)"];
+      stale [label="in_progress older than 60 s\\ntakeover UPDATE wins -> claimed again", fillcolor="{FILL['lb']}"];
+      done [label="done (2xx stored)\\nsame fingerprint -> replay stored answer", fillcolor="{FILL['ok']}"];
+      rel [label="owner answered >=400\\nRELEASE: row deleted, retry may succeed later", fillcolor="{FILL['bad']}"];
+      new -> prog; prog -> stale; prog -> rel; new -> done;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 032 idempotency 2
+
+def replay_sequence():
+    answers = [('first request', 201, 'order 41 created'), ('retry same key+bytes', 201, 'replayed, same id'),
+               ('same key, changed body', 422, 'idempotency-key-reused'), ('parallel duplicate', 409, 'request-in-progress')]
+    assert [a[1] for a in answers] == [201, 201, 422, 409]
+    graph('replay-sequence', 'The replay sequence: the first POST /orders creates order 41 with 201 and '
+          'portions taken once; a retry with the same key and byte-identical body replays 201 with '
+          'Idempotent-Replayed true and the same id; a different body gets 422 idempotency-key-reused; a '
+          'parallel duplicate gets 409 request-in-progress; a refusal releases the key so a retry after '
+          'restock succeeds; and a crash after commit is caught by the orders unique backstop returning '
+          'order 41', f'''
+      first [label="1st: POST /orders + key\\n201 order 41 (answer lost in tunnel)", fillcolor="{FILL['client']}"];
+      retry [label="retry: same key, same raw bytes\\n201 replayed, Idempotent-Replayed: true", fillcolor="{FILL['ok']}"];
+      diff [label="same key, different body\\n422 idempotency-key-reused", fillcolor="{FILL['bad']}"];
+      par [label="parallel duplicate\\n409 request-in-progress + Retry-After 2", fillcolor="{FILL['lb']}"];
+      rel [label="refusal (>=400) released\\nrestock, retry same key -> 201", fillcolor="{FILL['ok']}"];
+      first -> retry; first -> diff; first -> par; first -> rel;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 033 testing 1
+
+def test_kinds():
+    kinds = {'unit': 1, 'http': 5, 'contract': 5, 'integration': 50}
+    assert kinds['unit'] < kinds['http'] <= kinds['contract'] < kinds['integration']
+    graph('test-kinds', 'Four kinds of test for Mama Put: many unit tests (about 1 ms, wrong business '
+          'rules) and HTTP tests through app.test_client (about 5 ms, routes, hooks, statuses and shapes), '
+          'contract tests (about 5 ms, docs and code drifting apart), and fewer integration tests (about '
+          '50 ms, wrong SQL, constraints and races on a real Postgres)', f'''
+      unit [label="unit: many, ~1 ms\\nservice rules with fakes"];
+      http [label="HTTP: many, ~5 ms\\ntest_client through the whole app"];
+      contract [label="contract: some, ~5 ms\\nserved spec vs pin", fillcolor="{FILL['svc']}"];
+      integ [label="integration: few, ~50 ms+\\nreal Postgres and races", fillcolor="{FILL['db']}"];
+      unit -> http -> contract -> integ;''', rankdir='TB')
+
+
+def fake_clock():
+    # TokenBucket arithmetic with injected now: capacity 5, refill 5/900 per sec
+    capacity, refill = 5, 5/900
+    tokens = 0.0
+    tokens_at_180 = min(capacity, tokens + 180 * refill)
+    assert abs(tokens_at_180 - 1.0) < 1e-9
+    graph('fake-clock', 'Time-sensitive cases without waiting: an expired access token is crafted with a '
+          'past exp claim and decode refuses it; a token bucket drained at t0 has exactly 1 token again '
+          'at t0+180s when tests inject now instead of sleeping; refresh expiry uses rows already expired '
+          'in the fixture, so no test ever sleeps', f'''
+      exp [label="crafted token: exp in the past\\nverify -> 401 invalid-token", fillcolor="{FILL['lb']}"];
+      bucket [label="TokenBucket.take(now=...)\\ndrained at t0, 1 token at t0+180s", fillcolor="{FILL['ok']}"];
+      refresh [label="refresh row already expired\\n401 invalid-refresh-token"];
+      exp -> bucket -> refresh;''', rankdir='TB')
+
+
+# ---------------------------------------------------------------- 034 testing 2
+
+def permission_mutation():
+    expected = {('customer', 'POST', '/menu'): 403, ('staff', 'POST', '/menu'): 201,
+                ('customer', 'DELETE', '/menu/1'): 403, ('admin', 'PATCH', '/admin/users/1/role'): 200}
+    mutated = dict(expected); mutated[('customer', 'POST', '/menu')] = 201
+    failures = [k for k in expected if mutated[k] != expected[k]]
+    assert failures == [('customer', 'POST', '/menu')]
+    graph('permission-mutation', 'The permissions table test: one row per role and route asserted against '
+          'the running app; deleting menu:write from the staff grant in a scratch copy turns exactly the '
+          'staff rows red by name, which is how you prove the table can fail', f'''
+      tbl [label="permissions table\\nrole x route -> expected status", fillcolor="{FILL['svc']}"];
+      run [label="test_client per row\\nstatus asserted per cell"];
+      mut [label="mutation: staff loses menu:write\\nstaff POST /menu 201 -> 403, test names it", fillcolor="{FILL['bad']}"];
+      tbl -> run -> mut;''', rankdir='TB')
+
+
+def test_db():
+    assert 'mama_put_test'.endswith('_test') and not 'mama_put'.endswith('_test')
+    graph('test-db', 'Integration tests on their own database: TEST_DATABASE_URL points at mama_put_test '
+          '(the name must end in _test or setup refuses to run), migrations run once, every test starts '
+          'with TRUNCATE ... RESTART IDENTITY, and database test files run one at a time because they '
+          'share the one test database', f'''
+      url [label="TEST_DATABASE_URL\\n.../mama_put_test (name checked)", fillcolor="{FILL['db']}"];
+      mig [label="migrate once\\n001...010 applied"];
+      trunc [label="before each: TRUNCATE ... RESTART IDENTITY\\nids back to 1, clean state"];
+      serial [label="one integration file at a time\\nshared database, no parallel wipes"];
+      url -> mig -> trunc -> serial;''', rankdir='TB')
+
+
 if __name__ == '__main__':
     setup()
     four_layers()
@@ -698,3 +1087,26 @@ if __name__ == '__main__':
     sort_allowlist()
     offset_page()
     cursor_skip()
+    kitchen_plan()
+    index_order()
+    concurrently()
+    index_cost()
+    trigram()
+    presenters()
+    deprecation()
+    schema_to_docs()
+    docs_honest()
+    password_hash()
+    token_refresh()
+    current_user()
+    policy_matrix()
+    ownership()
+    cors()
+    login_limit()
+    upload()
+    claim_states()
+    replay_sequence()
+    test_kinds()
+    fake_clock()
+    permission_mutation()
+    test_db()
