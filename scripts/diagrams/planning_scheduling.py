@@ -1568,3 +1568,243 @@ if __name__ == '__main__':
     partnering_pic()
     closure_pic()
     timelocation_sketch()
+
+
+# ---------- question bank additions and Checkpoint 1 (appended) ----------
+
+def check_bank_cp1():
+    # bank Part 1-8 new questions (fresh numbers)
+    assert 600 + 3 * 45 == 735
+    assert 60 + 85 + 115 == 260 and 2400 + 240 == 2640
+    assert 2 + 4 == 6
+    assert 0 + 3 == 3 and 9 + 2 == 11
+    r, T = cpm({'A': (3, []), 'B': (2, ['A']), 'C': (6, ['A']), 'D': (4, ['B', 'C'])})
+    assert T == 13 and r['D']['ES'] == 9
+    e, l, a, T = aoa({(1, 2): 4, (1, 3): 5, (2, 4): 3, (3, 4): 2})
+    assert T == 7 and a[(2, 4)]['TF'] == 0
+    assert close(te(3, 7, 15), 46 / 6) and var(3, 15) == 4
+    assert close(phi((46 - 40) / 4), 0.9332, 1e-4)
+    assert close(phi(2) * phi(2), 0.9549, 1e-3)
+    assert slope(7, 4, 2500, 6100) == 1200
+    chain = {'A': (4, []), 'B': (5, ['A'])}
+    rows = crash_table(chain, {'A': (2, 2000, 2600), 'B': (3, 3000, 3400)}, 250)
+    assert [(x[0], x[1], x[2]) for x in rows[:3]] == [(9, 5000, 7250), (8, 5200, 7200), (7, 5400, 7150)]
+    assert min(180, 90 + 120) == 180
+    assert 4 * 9 + 5 * 7 + 4 * 4.5 == 89
+    assert close((1 / 5) * (4 / 8 + 4 / 10), 0.18)
+    s = brooks({'A': (3, [], [4]), 'B': (2, [], [3]), 'C': (4, [], [2])}, [6], {'A': 3, 'B': 2, 'C': 1})
+    assert s == {'A': (0, 3), 'B': (3, 5), 'C': (0, 4)}
+    assert close((0.85 + 18) / 4.5, 4.1889, 1e-3)
+    assert 170 - 200 == -30 and close(170 / 190, 0.8947, 1e-3)
+    assert 2 + 10 / 1.25 == 10
+    # Checkpoint 1 numbers
+    assert 400 + 3 * 50 == 550 and 950 + 120 == 1070
+    assert 90 + 140 + 170 == 400
+    r, T = cpm({'A': (3, []), 'B': (2, ['A']), 'C': (5, ['A']), 'D': (2, ['B', 'C'])})
+    assert T == 10 and max(3 + 2, 3 + 5) == 8
+    s = brooks({'P': (2, [], [2]), 'Q': (4, ['P'], [1]), 'R': (3, ['P'], [1]), 'T': (2, ['Q', 'R'], [1])}, [99], {'P': 4, 'Q': 3, 'R': 2, 'T': 1})
+    assert s['Q'] == (2, 6) and s['T'] == (6, 8)
+    assert 5 + 0 + 3 == 8
+    print('bank additions and Checkpoint 1 numbers check out')
+
+
+def cp1_network():
+    acts = {'P': (2, []), 'Q': (4, ['P']), 'R': (3, ['P']), 'T': (2, ['Q', 'R'])}
+    labels = {a: f'{a}\\n{d} days' for a, (d, _) in acts.items()}
+    aon(acts, 'ps-cp1-network.svg',
+        'An activity-on-node diagram: Start leads to P 2 days; P leads to Q 4 days and R 3 days; Q and R both lead to T 2 days, then End',
+        labels=labels)
+
+
+if __name__ == '__main__':
+    check_bank_cp1()
+    cp1_network()
+
+
+# ---------- Checkpoint 2 numbers and sketch (appended) ----------
+
+def check_cp2():
+    assert close(te(2, 6, 14), 40 / 6) and close(var(3, 12), 2.25)
+    assert close(phi((28 - 25) / 3), 0.8413, 1e-4) and math.sqrt(1 + 4 + 4) == 3
+    assert close(phi(1.5) * phi(1 / 3), 0.5884, 1e-3) and close(phi(1 / 3), 0.6306, 1e-3)
+    assert close(35 + 1.64 * 2, 38.28)
+    assert te(12, 18, 30) == 19
+    assert close(te(3, 4, 9), 28 / 6) and close(var(3, 9), 1.0)
+    r, T = cpm({'A': (2, []), 'B': (3, ['A']), 'C': (5, ['A']), 'D': (2, ['B', 'C'])})
+    assert T == 9 and r['D']['ES'] == 7 and r['B']['TF'] == 2
+    e, l, a, T = aoa({(1, 2): 3, (1, 3): 6, (2, 4): 4, (3, 4): 2})
+    assert T == 8 and e[4] == 8
+    assert 3 + 4 == 7 and 9 + 2 == 11
+    assert 5 + 2 == 7
+    assert 45 + 75 + 130 == 250
+    print('Checkpoint 2 numbers check out')
+
+
+def cp2_gantt():
+    bars([('A', 0, 2), ('B', 2, 5), ('C', 2, 7), ('D', 7, 9)], 'ps-cp2-gantt.svg',
+         'A bar chart on a 0 to 9 day axis: A runs 0 to 2, B runs 2 to 5 then a float line to day 7, C runs 2 to 7, and D runs 7 to 9; A, C and D are critical in orange',
+         9, crit='ACD', floats={'B': 7})
+
+
+if __name__ == '__main__':
+    check_cp2()
+    cp2_gantt()
+
+
+# ---------- Checkpoint 3 numbers and sketch (appended) ----------
+
+def check_cp3():
+    assert 5 * 7 + 4 * 5 + 6 * 3.5 == 76
+    prof = profile({'P': (4, []), 'Q': (3, []), 'R': (2, [])}, {'P': 0, 'Q': 2, 'R': 4}, {'P': 3, 'Q': 2, 'R': 1}, 6)
+    assert max(prof) == 5
+    assert close((5 - 4) / 5 * 100, 20)
+    assert close((1 / 6) * (3 / 9 + 2 / 6), 0.1111, 1e-3) and close(10 + 2 / 10, 10.2)
+    assert close(0.22 / 0.275 * 100, 80) and close(0.4 * 70 + 0.6 * 85, 79)
+    s = brooks({'A': (2, [], [3]), 'B': (4, [], [2]), 'C': (2, ['A'], [2])}, [4], {'A': 3, 'B': 2, 'C': 1})
+    assert s == {'A': (0, 2), 'B': (2, 6), 'C': (2, 4)}
+    assert close(9.75 - 6.25, 3.5)
+    assert slope(6, 3, 1800, 3900) == 700
+    chain = {'A': (4, []), 'B': (6, ['A'])}
+    rows = crash_table(chain, {'A': (2, 2000, 2600), 'B': (3, 3000, 3900)}, 400)
+    assert [r[2] for r in rows[:6]] == [9000, 8900, 8800, 8700, 8600, 8500] and rows[5][0] == 5
+    assert min(250, 100 + 180) == 250
+    assert close(te(4, 9, 16), 56 / 6) and close(phi(-1), 0.1587, 1e-4)
+    assert 1 + 4 == 5 and 4 + 5 == 9
+    e, l, a, T = aoa({(1, 2): 5, (1, 3): 3, (2, 4): 2, (3, 4): 6})
+    assert T == 9 and l[2] == 7
+    r, T = cpm({'A': (4, []), 'B': (6, ['A']), 'C': (3, ['A']), 'D': (5, ['B', 'C']), 'E': (2, ['D'])})
+    assert T == 17 and r['D']['ES'] == 10
+    e, l, a, T = aoa({(1, 2): 6, (2, 3): 0, (1, 3): 4})
+    assert e[3] == 6
+    assert 9 - 2 == 7
+    print('Checkpoint 3 numbers check out')
+
+
+def cp3_gantt():
+    bars([('X', 0, 3), ('Y', 0, 2), ('Z', 3, 7), ('W', 7, 10)], 'ps-cp3-gantt.svg',
+         'A bar chart on a 0 to 10 day axis: X runs 0 to 3, Y runs 0 to 2 then a float line to day 7, Z runs 3 to 7, and W runs 7 to 10; X, Z and W are critical in orange',
+         10, crit='XZW', floats={'Y': 7})
+
+
+if __name__ == '__main__':
+    check_cp3()
+    cp3_gantt()
+
+
+# ---------- Mock Exam 1 (2024/25 rework) numbers (appended) ----------
+
+def check_mock1():
+    # Dangote refinery AOA network from the bank: durations in hours, dummies 0
+    ref = {(1, 2): 24, (2, 3): 16, (2, 6): 16, (2, 8): 40, (2, 9): 24, (3, 4): 16, (3, 5): 8,
+           (4, 5): 0, (5, 7): 6, (6, 7): 0, (6, 14): 12, (7, 14): 36, (8, 14): 8, (9, 10): 16,
+           (9, 13): 4, (10, 11): 16, (10, 12): 24, (11, 12): 0, (12, 13): 8, (13, 14): 16, (14, 15): 8}
+    e, l, a, T = aoa(ref)
+    assert T == 120
+    assert [k for k, v in a.items() if v['TF'] == 0] == [(1, 2), (2, 9), (9, 10), (10, 12), (12, 13), (13, 14), (14, 15)]
+    for ij in [(2, 3), (3, 4), (4, 5), (5, 7), (7, 14)]:
+        assert a[ij]['TF'] == 14, ij
+    for ij in [(2, 6), (6, 7)]:
+        assert a[ij]['TF'] == 36, ij
+    for ij in [(2, 8), (8, 14)]:
+        assert a[ij]['TF'] == 40, ij
+    assert a[(3, 5)]['TF'] == 22 and a[(6, 14)]['TF'] == 60 and a[(9, 13)]['TF'] == 44
+    assert a[(10, 11)]['TF'] == 8 and a[(11, 12)]['TF'] == 8
+    assert e[15] == 120 and l[1] == 0
+    # Mock 1 scoring part (d): fresh candidate set standing in for the paper's twelve (data not in the bank)
+    score = lambda p, pay, cost: (p + 2 * pay) / cost  # noqa: E731
+    assert close(score(0.7, 10, 5), 4.14) and close(score(0.9, 8, 4), 4.225)
+    assert close(score(0.6, 14, 7), 4.0857, 1e-3) and close(score(0.5, 6, 2), 6.25)
+    print('Mock Exam 1 numbers check out')
+
+
+if __name__ == '__main__':
+    check_mock1()
+
+
+# ---------- Mock Exam 2 numbers and sketch (appended) ----------
+
+def check_mock2():
+    # Q1 CAF for the four fresh tasks, then the Brooks run on them
+    tasks = {'P': (2, 4, 6, [4, 5]), 'Q': (1, 2, 3, [6, 3]), 'R': (3, 5, 7, [3, 6]), 'S': (2, 2, 2, [5, 5])}
+    c = caf_table(tasks, [8, 10], 0.6)
+    assert close(c['P']['sRAF'], 44.444, 0.01) and close(c['P']['sSAF'], 90) and close(c['P']['sCAF'], 74.6, 0.1)
+    assert close(c['Q']['sCAF'], 100.0) and close(c['R']['sCAF'], 67.6, 0.1) and close(c['S']['sCAF'], 81.0, 0.1)
+    bt = {'P': (c['P']['t'], [], [4, 5]), 'Q': (c['Q']['t'], [], [6, 3]),
+          'R': (c['R']['t'], ['P'], [3, 6]), 'S': (c['S']['t'], [], [5, 5])}
+    s = brooks(bt, [8, 10], {k: c[k]['sCAF'] for k in c})
+    assert close(s['Q'][1], 2) and close(s['S'][0], 2) and close(s['P'][0], 4) and close(s['R'][1], 13)
+    assert close(cpm({k: (v[0], v[1]) for k, v in bt.items()})[1], 9)
+    # Q2 forward/float and the AOA sketch network
+    r, T = cpm({'A': (3, []), 'B': (4, ['A']), 'C': (2, ['A']), 'D': (5, ['B', 'C']), 'E': (3, ['D'])})
+    assert T == 15 and r['D']['ES'] == 7 and r['C']['TF'] == 2
+    e, l, a, T = aoa({(1, 2): 3, (1, 3): 5, (2, 3): 0, (2, 4): 4, (3, 4): 2, (4, 5): 3})
+    assert T == 10 and e == {1: 0, 2: 3, 3: 5, 4: 7, 5: 10} and l[2] == 3 and a[(2, 3)]['TF'] == 2
+    assert [k for k, v in a.items() if v['TF'] == 0] == [(1, 2), (1, 3), (2, 4), (3, 4), (4, 5)]
+    # Q3 PERT numbers
+    assert close(te(5, 8, 14), 8.5) and close(var(5, 14), 2.25) and close(phi((39 - 30) / 6), 0.9332, 1e-4)
+    # Q4 crashing run
+    acts = {'A': (4, []), 'B': (6, ['A']), 'C': (3, ['A']), 'D': (4, ['B', 'C'])}
+    cr = {'A': (2, 2000, 3200), 'B': (3, 3000, 4800), 'C': (2, 1000, 1900), 'D': (2, 2000, 3400)}
+    assert [slope(acts[k][0], *cr[k]) for k in 'ABCD'] == [600, 600, 900, 700]
+    rows = crash_table(acts, cr, 650)
+    assert [(x[0], x[1], x[2]) for x in rows[:6]] == [(14, 8000, 17100), (13, 8600, 17050), (12, 9200, 17000),
+                                                      (11, 9800, 16950), (10, 10400, 16900), (9, 11000, 16850)]
+    # Q5 mixed numbers
+    assert 285 - 300 == -15 and close(285 / 310, 0.9194, 1e-3)
+    assert close((0.75 + 30) / 6, 5.125) and close(6 + 12 / 0.75, 22)
+    print('Mock Exam 2 numbers check out')
+
+
+def mock2_aoa():
+    arrows = {(1, 2): '3', (1, 3): '5', (2, 3): 'dummy 0', (2, 4): '4', (3, 4): '2', (4, 5): '3'}
+    e, l, _, _ = aoa({(1, 2): 3, (1, 3): 5, (2, 3): 0, (2, 4): 4, (3, 4): 2, (4, 5): 3})
+    labels = {k: f'{k}\\n{e[k]} | {l[k]}' for k in e}
+    aoa_graph(arrows, 'ps-mock2-aoa.svg',
+              'An arrow network sketch answer: 1-2 runs 3 days, 1-3 runs 5, a dummy runs 2 to 3, 2-4 runs 4, 3-4 runs 2 and 4-5 runs 3; '
+              'event times are 0 and 0, 3 and 3, 5 and 5, 7 and 7, and 10 and 10; every arrow except the dummy is critical in orange',
+              dummies={(2, 3)}, crit={(1, 2), (1, 3), (2, 4), (3, 4), (4, 5)}, event_labels=labels)
+
+
+if __name__ == '__main__':
+    check_mock2()
+    mock2_aoa()
+
+
+# ---------- Mock Exam 3 numbers and sketch (appended) ----------
+
+def check_mock3():
+    # Q1 chain crashing run
+    acts = {'A': (3, []), 'B': (4, ['A']), 'C': (2, ['B'])}
+    cr = {'A': (2, 1000, 1200), 'B': (2, 2000, 3000), 'C': (1, 1500, 1600)}
+    assert [slope(acts[k][0], *cr[k]) for k in 'ABC'] == [200, 500, 100]
+    rows = crash_table(acts, cr, 300)
+    assert [(x[0], x[1], x[2]) for x in rows] == [(9, 4500, 7200), (8, 4600, 7000), (7, 4800, 6900),
+                                                  (6, 5300, 7100), (5, 5800, 7300)]
+    # Q2 precedence timings
+    assert 12 + 3 == 15 and 5 + 2 == 7 and 10 + 1 - 4 == 7 and 4 + 3 - 2 == 5 and 11 - 4 == 7
+    # Q3 joint probability and deadline
+    assert close(phi(1.2) * phi(1), 0.7445, 1e-3) and close(60 + 1.64 * 5, 68.2)
+    # Q4 workload, loading peak, Brooks finish
+    assert 6 * 8 + 5 * 5 + 3 * 4 == 85
+    prof = profile({'X': (5, []), 'Y': (4, []), 'Z': (3, [])}, {'X': 0, 'Y': 3, 'Z': 5}, {'X': 3, 'Y': 2, 'Z': 2}, 8)
+    assert max(prof) == 5
+    s = brooks({'A': (3, [], [4]), 'B': (2, [], [3]), 'C': (4, [], [2]), 'D': (2, ['A'], [3])}, [6],
+               {'A': 4, 'B': 3, 'C': 2, 'D': 1})
+    assert s == {'A': (0, 3), 'B': (3, 5), 'C': (0, 4), 'D': (4, 6)}
+    # Q5 line-of-balance and time-location readings
+    assert 1 + 20 / 1.25 == 17 and close(8 * 0.6, 4.8)
+    print('Mock Exam 3 numbers check out')
+
+
+def mock3_crash():
+    acts = {'A': (3, []), 'B': (4, ['A']), 'C': (2, ['B'])}
+    cr = {'A': (2, 1000, 1200), 'B': (2, 2000, 3000), 'C': (1, 1500, 1600)}
+    rows = crash_table(acts, cr, 300)
+    rows_k = [(d, dc, tc / 1000) for d, dc, tc, _ in rows]
+    crash_curve(rows_k, 'ps-mock3-crash.svg',
+                'Total cost in thousands of naira against duration for a three-activity chain: 7.2 at 9 days falling to an optimum of 6.9 at 7 days then rising to 7.3 at full crash on day 5')
+
+
+if __name__ == '__main__':
+    check_mock3()
+    mock3_crash()

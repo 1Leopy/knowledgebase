@@ -265,6 +265,374 @@ Expected times P 3.67, Q 3.00, R 9.83, S 6.17, T 2.00, U 15.83, V 2.00, W 7.67; 
 
 ---
 
+## Part 1: Projects and project management — new practice
+
+### Buying back three days
+
+→ [[planning-and-scheduling/03-the-triple-constraint|03 — The Triple Constraint]]
+
+**A project is planned at N600,000 over 12 days, scope fixed. The deadline moves to 9 days, and overtime costs N45,000 for each day saved. What is the new cost, and which constraint moved?**
+
+<details><summary>Solution</summary>
+
+Days to buy: $12 - 9 = 3$. Extra cost: $3 \times 45{,}000 = ₦135{,}000$. New cost: $600{,}000 + 135{,}000 = \mathbf{₦735{,}000}$. Scope was held and time was cut, so cost paid — the triple constraint in one line of arithmetic.
+
+**Revise:** [[planning-and-scheduling/03-the-triple-constraint|03 — The Triple Constraint]]
+
+</details>
+
+### The level-of-activity humps
+
+→ [[planning-and-scheduling/04-pmbok-1|04 — PMBOK 1]]
+
+**Explain the shape of the level-of-activity diagram for the five process groups, hump by hump.**
+
+<details><summary>Solution</summary>
+
+Initiating is a short burst at the very start. Planning rises fast just after and is heavy early, never quite stopping because plans get revised. Executing builds to the largest hump in the middle, where most effort and money go. Monitoring and Controlling runs alongside from planning to the end, rising and falling with executing because there is most to check when most work happens. Closing is a short burst at the end. The humps overlap; they are not five boxes in a row.
+
+**Revise:** [[planning-and-scheduling/04-pmbok-1|04 — PMBOK 1]]
+
+</details>
+
+### Calibrating the X-ray machine
+
+→ [[planning-and-scheduling/05-pmbok-2|05 — PMBOK 2]]
+
+**A hospital's new X-ray machine must be calibrated so its images meet the hospital's standard before patients are scanned. Which knowledge area is being managed, and why?**
+
+<details><summary>Solution</summary>
+
+**Quality.** The decision manages whether the work meets its requirements and standards — the images must match the hospital's standard. It is not Communications (no information duty is described) and not Scope (the deliverable is already fixed; this is checking it against its standard).
+
+**Revise:** [[planning-and-scheduling/05-pmbok-2|05 — PMBOK 2]]
+
+</details>
+
+---
+
+## Part 2: Breaking down the work — new practice
+
+### Rolling a branch cost up
+
+→ [[planning-and-scheduling/06-work-breakdown-structure|06 — The Work Breakdown Structure]]
+
+**Under one WBS branch, three activities are estimated at N60,000, N85,000 and N115,000. What is the branch total, in naira?**
+
+<details><summary>Solution</summary>
+
+A branch total is the sum of its children: $60{,}000 + 85{,}000 + 115{,}000 = \mathbf{₦260{,}000}$. The project total is then the sum of branch totals, built bottom-up rather than guessed.
+
+**Revise:** [[planning-and-scheduling/06-work-breakdown-structure|06 — The Work Breakdown Structure]]
+
+</details>
+
+### The baseline with two reserves
+
+→ [[planning-and-scheduling/07-rolling-wave-planning-and-reserves|07 — Rolling Wave Planning and Reserves]]
+
+**A project's base plan costs N2,400,000. A contingency reserve of N240,000 for identified risks sits inside the baseline, and a management reserve is held outside it. What is the cost baseline, in naira?**
+
+<details><summary>Solution</summary>
+
+Baseline $=$ base $+$ contingency $= 2{,}400{,}000 + 240{,}000 = \mathbf{₦2{,}640{,}000}$. Only contingency joins the baseline; the management reserve stays outside it until senior management releases it.
+
+**Revise:** [[planning-and-scheduling/07-rolling-wave-planning-and-reserves|07 — Rolling Wave Planning and Reserves]]
+
+</details>
+
+### What the dictionary must say
+
+→ [[planning-and-scheduling/06-work-breakdown-structure|06 — The Work Breakdown Structure]]
+
+**A WBS box reads only "Painting". What should its dictionary entry state, and why does it matter?**
+
+<details><summary>Solution</summary>
+
+The entry states the element's scope, deliverables and activities — here which surfaces, how many coats, what colour and finish, what is excluded — plus dates, resources and done-when criteria. It matters because a vague box name is where scope arguments are born: without the dictionary, "painting" to the painter and "painting" to the owner are different jobs that only collide at handover.
+
+**Revise:** [[planning-and-scheduling/06-work-breakdown-structure|06 — The Work Breakdown Structure]]
+
+</details>
+
+---
+
+## Part 3: Network diagrams — new practice
+
+### Start-to-start timing
+
+→ [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]]
+
+**Activity P starts on day 2. Activity Q is linked by SS(P,Q) = 4. On what day can Q start at the earliest?**
+
+<details><summary>Solution</summary>
+
+Day **6**: $2 + 4$, counted from P's *start*. SS ties Q's start to P's start, not its finish.
+
+**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]]
+
+</details>
+
+### A mini precedence network
+
+→ [[planning-and-scheduling/12-precedence-relationships-2|12 — Precedence Relationships 2]]
+
+**A takes 5 days and starts the project. B takes 4 days with SS(A,B) = 3. C takes 2 days with FS(B,C) = 2. How long does the project take?**
+
+<details><summary>Solution</summary>
+
+B starts at $0 + 3 = 3$ and finishes at $7$. C starts at $7 + 2 = 9$ and finishes at $\mathbf{11}$ **days**. The SS link let B start two days before A finished, and the FS lag on C added the rest.
+
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-2|12 — Precedence Relationships 2]]
+
+</details>
+
+### Drilling waits for a permit
+
+→ [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]]
+
+**A project cannot start drilling until the state government issues an environmental permit. Classify this dependency.**
+
+<details><summary>Solution</summary>
+
+**External and mandatory.** External, because the issuer sits outside the team's control; mandatory, because the law requires the permit — the reverse order is legally impossible. One wait, two types: necessity and control are different questions.
+
+**Revise:** [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]]
+
+</details>
+
+---
+
+## Part 4: The critical path method — new practice
+
+### A forward pass with a merge
+
+→ [[planning-and-scheduling/13-critical-path-method-1|13 — Critical Path Method 1]]
+
+**A project: A 3 days (no predecessor), B 2 days (after A), C 6 days (after A), D 4 days (after B and C). What is D's earliest start, and the project time?**
+
+<details><summary>Solution</summary>
+
+A runs $0$–$3$; B runs $3$–$5$; C runs $3$–$9$. D waits for both, so $ES_D = \max(5, 9) = \mathbf{9}$, and the project time is $9 + 4 = \mathbf{13}$ **days**.
+
+**Revise:** [[planning-and-scheduling/13-critical-path-method-1|13 — Critical Path Method 1]]
+
+</details>
+
+### Float on an arrow diagram
+
+→ [[planning-and-scheduling/15-critical-path-method-3|15 — Critical Path Method 3]]
+
+**An arrow network has activities 1-2 = 4, 1-3 = 5, 2-4 = 3 and 3-4 = 2 (days). What is the float of activity 2-4?**
+
+<details><summary>Solution</summary>
+
+Event $2$ is at $4$; event $4$ is at $\max(4 + 3,\ 5 + 2) = 7$. Activity $2$-$4$: $ES = 4$ (tail event $2$), $LF = 7$ (head event $4$), so $LS = 7 - 3 = 4$ and float $= LS - ES = \mathbf{0}$. It is critical.
+
+**Revise:** [[planning-and-scheduling/15-critical-path-method-3|15 — Critical Path Method 3]]
+
+</details>
+
+### Reading the longest path
+
+→ [[planning-and-scheduling/14-critical-path-method-2|14 — Critical Path Method 2]]
+
+**A network's complete paths are 14, 17 and 9 days long. What is the project time, and which path is critical?**
+
+<details><summary>Solution</summary>
+
+The project time is the longest path length, $\mathbf{17}$ **days**, and the $17$-day path is the critical path. The shorter paths hold $3$ and $8$ days of float respectively — shared along each path, not owned per activity.
+
+**Revise:** [[planning-and-scheduling/14-critical-path-method-2|14 — Critical Path Method 2]]
+
+</details>
+
+---
+
+## Part 5: PERT — new practice
+
+### Expected time and variance
+
+→ [[planning-and-scheduling/17-pert-1|17 — PERT 1]]
+
+**An activity has a = 3, m = 7 and b = 15 days. Find its expected time and variance.**
+
+<details><summary>Solution</summary>
+
+$t_e = (3 + 4 \times 7 + 15)/6 = 46/6 \approx \mathbf{7.67}$ **days**. $\sigma = (15 - 3)/6 = 2$, so $V = 2^2 = \mathbf{4}$.
+
+**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]]
+
+</details>
+
+### A probability from a Z score
+
+→ [[planning-and-scheduling/18-pert-2|18 — PERT 2]]
+
+**A project's critical path has expected time 40 days and variance 16. Given Φ(1.5) = 0.9332, what is the probability of finishing within 46 days?**
+
+<details><summary>Solution</summary>
+
+$\sigma = \sqrt{16} = 4$, so $Z = (46 - 40)/4 = 1.5$ and $P = \Phi(1.5) = \mathbf{0.9332}$, about $93\%$.
+
+**Revise:** [[planning-and-scheduling/18-pert-2|18 — PERT 2]]
+
+</details>
+
+### Two paths, both must finish
+
+→ [[planning-and-scheduling/19-pert-3|19 — PERT 3]]
+
+**Two independent paths have means 30 days (variance 4) and 32 days (variance 1). Given Φ(2) = 0.9772, what is the probability both finish within 34 days?**
+
+<details><summary>Solution</summary>
+
+Path 1: $Z = (34 - 30)/2 = 2$, $P = 0.9772$. Path 2: $Z = (34 - 32)/1 = 2$, $P = 0.9772$. Both, treated as independent: $0.9772 \times 0.9772 \approx \mathbf{0.9549}$ — lower than either path alone, because there are two ways to be late.
+
+**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]]
+
+</details>
+
+---
+
+## Part 6: Crashing — new practice
+
+### A fresh cost slope
+
+→ [[planning-and-scheduling/22-crashing-1|22 — Crashing 1]]
+
+**An activity normally takes 7 days and costs N2,500. Crashed, it takes 4 days and costs N6,100. What is its cost slope, in naira per day?**
+
+<details><summary>Solution</summary>
+
+$(6{,}100 - 2{,}500)/(7 - 4) = 3{,}600/3 = \mathbf{₦1{,}200}$ **per day** — cost difference over time difference, naira per day.
+
+**Revise:** [[planning-and-scheduling/22-crashing-1|22 — Crashing 1]]
+
+</details>
+
+### Crashing a two-activity chain
+
+→ [[planning-and-scheduling/23-crashing-2|23 — Crashing 2]]
+
+**A takes 4 days (N2,000; crash 2 days, N2,600), then B takes 5 days (N3,000; crash 3 days, N3,400). Indirect cost is N250 per day. What duration gives the lowest total cost, and what is it?**
+
+<details><summary>Solution</summary>
+
+Slopes: A $300$/day, B $200$/day. Normal: $9$ days, direct $5{,}000$, total $5{,}000 + 250 \times 9 = 7{,}250$. Crash B (cheapest, $200 < 250$) twice: $8$ days, total $7{,}200$; $7$ days, total $\mathbf{7{,}150}$. Next only A at $300 > 250$ remains, so stop: **7 days at N7,150**.
+
+**Revise:** [[planning-and-scheduling/23-crashing-2|23 — Crashing 2]]
+
+</details>
+
+### The cheapest way through a tie
+
+→ [[planning-and-scheduling/24-crashing-3|24 — Crashing 3]]
+
+**Three paths are tied as critical. Activity P (slope N180/day) lies on all three. Q (N90/day) lies on path 1 only and R (N120/day) on paths 2 and 3 only. What is the cheapest cost to cut one day off the project?**
+
+<details><summary>Solution</summary>
+
+**N180/day, by crashing P.** P alone shortens all three paths for $180$. The alternative bundle — Q plus R, covering all three paths between them — costs $90 + 120 = 210$. Compare bundles, not single slopes, once paths tie.
+
+**Revise:** [[planning-and-scheduling/24-crashing-3|24 — Crashing 3]]
+
+</details>
+
+---
+
+## Part 7: Resources — new practice
+
+### A team's workload
+
+→ [[planning-and-scheduling/25-resources-1|25 — Resources 1]]
+
+**Kunle works 4 days at 9 hours a day. Funmi works 2 hours a day less than Kunle, for 5 days. Bisi works half of Kunle's daily hours, for 4 days. What is the team's total workload, in hours?**
+
+<details><summary>Solution</summary>
+
+Convert first: Funmi $9 - 2 = 7$ h/day; Bisi $9/2 = 4.5$ h/day. Kunle $4 \times 9 = 36$; Funmi $5 \times 7 = 35$; Bisi $4 \times 4.5 = 18$. Total $\mathbf{89}$ **hours**.
+
+**Revise:** [[planning-and-scheduling/25-resources-1|25 — Resources 1]]
+
+</details>
+
+### RAF for a fresh activity
+
+→ [[planning-and-scheduling/28-priority-rules-1|28 — Priority Rules 1]]
+
+**An activity takes 5 weeks and needs 4 of 8 available Type 1 workers and 4 of 10 available Type 2 workers. What is its RAF?**
+
+<details><summary>Solution</summary>
+
+$RAF = (1/5)(4/8 + 4/10) = (1/5)(0.5 + 0.4) = \mathbf{0.18}$ — shares of what is available, totalled, divided by duration.
+
+**Revise:** [[planning-and-scheduling/28-priority-rules-1|28 — Priority Rules 1]]
+
+</details>
+
+### Brooks with a skip
+
+→ [[planning-and-scheduling/30-brooks-algorithm-1|30 — Brooks' Algorithm 1]]
+
+**One resource: 6 workers. A (3 days, 4 workers, priority 1st), B (2 days, 3 workers, priority 2nd) and C (4 days, 2 workers, priority 3rd) all have no predecessors. With Brooks' algorithm, when does the project finish?**
+
+<details><summary>Solution</summary>
+
+At $0$: A fits (free $2$); B needs $3$, held; C needs $2$, fits (free $0$). A finishes at $3$ (free $4$): B starts, runs $3$–$5$. C ran $0$–$4$. Finish: day $\mathbf{5}$.
+
+**Revise:** [[planning-and-scheduling/30-brooks-algorithm-1|30 — Brooks' Algorithm 1]]
+
+</details>
+
+---
+
+## Part 8: Other planning tools — new practice
+
+### Scoring a fresh candidate
+
+→ [[planning-and-scheduling/32-project-scoring-models|32 — Project Scoring Models]]
+
+**A project has P(success) = 0.85, payoff N9 million and cost N4.5 million. What is its score with Score = (P + 2 × Payoff) / Cost?**
+
+<details><summary>Solution</summary>
+
+$(0.85 + 18)/4.5 = 18.85/4.5 \approx \mathbf{4.19}$.
+
+**Revise:** [[planning-and-scheduling/32-project-scoring-models|32 — Project Scoring Models]]
+
+</details>
+
+### Earned value, behind and over
+
+→ [[planning-and-scheduling/37-earned-value|37 — Earned Value]]
+
+**A project has PV = N200k, EV = N170k and AC = N190k. Find the schedule variance and the cost performance index, in thousands of naira for the variance.**
+
+<details><summary>Solution</summary>
+
+$SV = 170 - 200 = \mathbf{-30}$ (behind schedule). $CPI = 170/190 \approx \mathbf{0.89}$ (over budget: $89$ kobo of work per naira spent).
+
+**Revise:** [[planning-and-scheduling/37-earned-value|37 — Earned Value]]
+
+</details>
+
+### A line-of-balance finish
+
+→ [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]]
+
+**On a line-of-balance chart, the walls trade starts in week 2 and completes 1.25 houses per week. In which week does it finish the 10th house?**
+
+<details><summary>Solution</summary>
+
+Week $\mathbf{10}$: start offset $2 + 10/1.25 = 2 + 8 = 10$.
+
+**Revise:** [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]]
+
+</details>
+
+---
+
 ## About this question bank
 
-Rebuilt from the author's SSG 513 study notes, section 9, which collect the four papers, the 2020/21 marking scheme, the class exercises and both assignments. Every figure in the Check blocks was recomputed in code, not copied from a marking scheme; where a scheme disagrees, the bank says so.
+Rebuilt from the author's SSG 513 study notes, section 9, which collect the four papers, the 2020/21 marking scheme, the class exercises and both assignments. Every figure in the Check blocks was recomputed in code, not copied from a marking scheme; where a scheme disagrees, the bank says so. The Part 1–8 sections at the end add new practice questions written from the lessons, with worked solutions; their figures are asserted in `scripts/diagrams/planning_scheduling.py` like the lessons'.

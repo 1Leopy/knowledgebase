@@ -41,6 +41,7 @@ If you're revising for the SSG 513 exam, the [[planning-and-scheduling/ssg-513-q
 8. [[planning-and-scheduling/08-network-diagrams-1|08 — Network Diagrams 1: Activities, Events and Two Ways to Draw]]: drawing who waits for whom, with boxes and with arrows.
 9. [[planning-and-scheduling/09-network-diagrams-2|09 — Network Diagrams 2: Dummy Activities]]: the zero-time arrows that keep arrow diagrams correct.
 10. [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]]: the four reasons one job must wait for another.
+- [[planning-and-scheduling/checkpoint-1|Checkpoint 1: Projects, Breakdown and Networks]]: a 1-hour test on lessons 01–10.
 11. [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1: The Four Links, Leads and Lags]]: tying starts and finishes together, with gaps and overlaps.
 12. [[planning-and-scheduling/12-precedence-relationships-2|12 — Precedence Relationships 2: A Worked Example]]: one network scheduled both ways, and why the answer moves.
 
@@ -58,6 +59,7 @@ If you're revising for the SSG 513 exam, the [[planning-and-scheduling/ssg-513-q
 19. [[planning-and-scheduling/19-pert-3|19 — PERT 3: All Paths and Deadlines for a Given Confidence]]: when a second path matters, and the date you can promise.
 20. [[planning-and-scheduling/20-pert-4|20 — PERT 4: PERT on Costs and Estimates With a Parameter]]: the same method on money and on algebra.
 21. [[planning-and-scheduling/21-cpm-and-pert-compared|21 — CPM and PERT Compared]]: which method fits which project, and what both assume.
+- [[planning-and-scheduling/checkpoint-2|Checkpoint 2: Networks, CPM and PERT]]: a 1-hour test on lessons 01–21.
 
 ### Part 6: Crashing
 
@@ -74,23 +76,32 @@ If you're revising for the SSG 513 exam, the [[planning-and-scheduling/ssg-513-q
 29. [[planning-and-scheduling/29-priority-rules-2|29 — Priority Rules 2: Scaling and the Composite Allocation Factor]]: combining two scores into one, out of 100.
 30. [[planning-and-scheduling/30-brooks-algorithm-1|30 — Brooks' Algorithm 1: Serial Priority Scheduling]]: building a schedule that never uses more workers than exist.
 31. [[planning-and-scheduling/31-brooks-algorithm-2|31 — Brooks' Algorithm 2: The 2019/20 Exam Question]]: the longest exam question, worked in full.
+- [[planning-and-scheduling/checkpoint-3|Checkpoint 3: Crashing, Resources and Priority Rules]]: a 1-hour test on lessons 01–31.
 
 ### Part 8: Other planning tools
 
 32. [[planning-and-scheduling/32-project-scoring-models|32 — Project Scoring Models]]: ranking projects to choose which to run.
 33. [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]]: three ways to draw a schedule against time.
 34. [[planning-and-scheduling/34-the-master-schedule|34 — The Master Schedule]]: the main timetable and the schedules built from it.
-35. [[planning-and-scheduling/35-ms-project|35 — MS Project]]: coming soon — building, scheduling and tracking a project in Microsoft Project.
-36. [[planning-and-scheduling/36-the-pmt-tool|36 — The PMT Tool]]: coming soon — the project management tool taught in SSG 521.
+35. [[planning-and-scheduling/35-ms-project|35 — MS Project]]: building, scheduling and tracking a project in Microsoft Project.
+36. [[planning-and-scheduling/36-the-pmt-tool|36 — The PMT Tool]]: the project management tool taught in SSG 521.
 37. [[planning-and-scheduling/37-earned-value|37 — Earned Value]]: measuring whether a project is behind or over budget.
-38. [[planning-and-scheduling/38-leadership-and-project-management|38 — Leadership and Project Management]]: coming soon — what a project manager does as a leader.
-39. [[planning-and-scheduling/39-managing-project-teams|39 — Managing Project Teams]]: coming soon — building a team and keeping it working.
-40. [[planning-and-scheduling/40-partnering|40 — Partnering]]: coming soon — working with contractors and other organisations as partners.
-41. [[planning-and-scheduling/41-project-closure|41 — Project Closure]]: coming soon — finishing a project: handover, review and lessons learned.
+38. [[planning-and-scheduling/38-leadership-and-project-management|38 — Leadership and Project Management]]: what a project manager does as a leader.
+39. [[planning-and-scheduling/39-managing-project-teams|39 — Managing Project Teams]]: building a team and keeping it working.
+40. [[planning-and-scheduling/40-partnering|40 — Partnering]]: working with contractors and other organisations as partners.
+41. [[planning-and-scheduling/41-project-closure|41 — Project Closure]]: finishing a project: handover, review and lessons learned.
 
 ### Exam support (SSG 513)
 
 - [[planning-and-scheduling/ssg-513-question-bank|SSG 513 question bank]]: every question from the 2019/20, 2020/21, 2023/24 and 2024/25 papers, unsolved, each pointing to the lesson that teaches it, with the final figures hidden for checking.
+
+## Test yourself
+
+- [[planning-and-scheduling/mock-exam-1|SSG 513 Mock Exam 1: The 2024/25 Paper]]: the most recent real paper as a 3-hour timed paper (Question 1 plus any two others), with worked answers.
+- [[planning-and-scheduling/mock-exam-2|SSG 513 Mock Exam 2]]: a second 3-hour paper in the same format, with new questions.
+- [[planning-and-scheduling/mock-exam-3|SSG 513 Mock Exam 3]]: a third 3-hour paper in the same format, with new questions.
+- [[planning-and-scheduling/ssg-513-question-bank|SSG 513 question bank]]: every question from the 2019/20, 2020/21, 2023/24 and 2024/25 papers, unsolved, plus new practice questions for each part. No timer, no points.
+- **Checkpoint exams**: 1-hour papers after lessons 10, 21 and 31, each covering everything so far. Each sits in the lesson list above at its point: [[planning-and-scheduling/checkpoint-1|Checkpoint 1]], [[planning-and-scheduling/checkpoint-2|Checkpoint 2]] and [[planning-and-scheduling/checkpoint-3|Checkpoint 3]].
 
 ## Key ideas to remember
 
@@ -116,7 +127,7 @@ Once you've read the lessons, these are the points worth keeping. Each links to 
 
 ## About this course
 
-- **Size:** 35 lessons and a question bank.
+- **Size:** 41 lessons and a question bank.
 - **History:** written in November 2026 from the author's own study notes for SSG 513 (Techniques of Planning and Scheduling), which merge the lecture slides (including the SIMS, Makwana and MGMT 4135 sets), class exercises, assignments, and the 2019/20, 2020/21, 2023/24 and 2024/25 papers and marking schemes.
 - **Corrections:** the 2020/21 PERT marking scheme gives the critical-path variance as 15.03, but its own five numbers add to 10.53; the question bank uses 10.53. The 2020/21 Brooks' table ends at 31.34 weeks; rerunning it with the question's figures gives 29.33 (lesson 31). The notes stop at the normal cost for the 2019/20 crash table; lesson 23 finishes the crashing (10 days, N63,333).
 - **Readings to confirm:** "slack or free float" is the lecturer's name for LS − ES, which is strictly total float (lesson 14); the 2023/24 fixed cost is read as per day (lesson 24); the 2024/25 e-library columns are read by size (lesson 19).
