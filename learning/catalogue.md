@@ -5,19 +5,15 @@
 
 ## Active
 
-**[[learning/swe-101/index|SWE 101]] — building a production codebase, and graphs under pressure.** 8 weeks, from 2026-10-05. Reps live in the physical notebook.
+**None.** No catalogue course is active (parked 2026-12-13 — see below).
 
-**Target:** a remote full-stack / AI-engineering role. Full-stack and AI engineering converge on one profile — *a TS full-stack engineer who ships AI product features and can prove they work* — so they are one prep surface, not two.
-**The series:** SWE 101 (8 weeks) → [[learning/swe-102/index|SWE 102 — AI engineering]] (6 weeks) → [[learning/swe-103/index|SWE 103 — systems and interviews]] (11 weeks). Run one after another, never in parallel — 102 and 103 are **queued, not active**. Each week has four lanes — DSA, Apply, Build, Learn — dropped from the bottom when a week collapses.
-**Restructured 2026-10-01:** the first version (a 28-week hire track beside a 30-week scheme, started 2026-08-21) wasn't followed and contradicted itself. It's in [[learning/swe-101/archive/index|the archive]].
-**The notebook:** [[learning/swe-101/03-notebook-method|method]] — the vault is the library; the notebook is reconstruction and reps only. Sections are numbered course.week (101.3).
-
-*Why this one: the near-term mission is financial capability through software engineering. Not because the others matter less — because this one funds the others.*
+Current work is SSG 511 Computer Graphics, studied at a normal pace to finish the course ahead of the January/February exam (owner correction, 2026-12-13: not a one-week sprint — an earlier one-week framing was wrong). Exam preparation for a fixed date is not a new voluntary course, and it does not reactivate anything parked. Revisit the Active slot only by an explicit new decision after the exam — do not auto-resume a parked course.
 
 ## Parked — real, waiting their turn
 
 *Not abandoned. Not now does not mean never.*
 
+- **[[learning/swe-101/index|SWE 101]] series (101 → 102 → 103)** — **parked indefinitely 2026-12-13**, like the others below. No scheduled start, no weekly lanes, no reps expected, and no return date. The plans, targets and notebook method stay written in [[learning/swe-101/index|SWE 101]] · [[learning/swe-102/index|SWE 102]] · [[learning/swe-103/index|SWE 103]] if this is ever consciously revived — parking is not deletion. **Owner's reason, 2026-12-13:** *"I'm not sure I'm doing it anytime soon."* Do not treat it as the active course, the default study plan, or something to nudge back into the week. It comes back only if Kingsley explicitly un-parks it.
 - **Java / Spring backend** — real evidence (direct-debit sandbox, record-id-generator, RabbitMQ, JVM concurrency), deliberately **off the CV for this job search**. Parked 2026-08-21: a CV aimed at four roles reads as aimed at none.
 - **Mobile** — React Native via arete. Parked 2026-08-21, same reason.
 - **Embedded / hardware** — the IoT bridge PCB is real and rare. Parked 2026-08-21, same reason.

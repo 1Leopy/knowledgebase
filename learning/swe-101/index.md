@@ -1,6 +1,6 @@
 # SWE 101 — Building a Production Codebase, and Graphs Under Pressure
 
-**Status:** active — the one active course (see [[learning/catalogue|catalogue]]) · **Length:** 8 weeks · **Starts:** Monday 2026-10-05
+**Status:** parked indefinitely — 2026-12-13, not active, no scheduled start (see [[learning/catalogue|catalogue]]) · **Length:** 8 weeks (planned, unscheduled) · **Was to start:** Monday 2026-10-05
 **Where the reps happen:** the board and the physical notebook. This file is the map, not the notes.
 **Then:** [[learning/swe-102/index|SWE 102 — AI engineering]] (6 weeks) → [[learning/swe-103/index|SWE 103 — systems and interviews]] (11 weeks).
 

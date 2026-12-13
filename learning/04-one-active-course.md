@@ -6,9 +6,9 @@
 
 **One active course. Everything else waits its turn.**
 
-Active: **SWE 101.**
+Active: **none** — SWE 101 was parked indefinitely on 2026-12-13 (see [[learning/catalogue|catalogue]]). The reasoning below is kept as the record of why SWE was active; it is no longer the live register.
 
-Catalogue (real, not abandoned): Robotics 101 · Music 101 · Art 101 · Finance 101 · Public Speaking 101 · Manhood 101 · Podcasting 101 · Ministry · Travel · Reading.
+Catalogue (real, not abandoned): SWE 101 series · Robotics 101 · Music 101 · Art 101 · Finance 101 · Public Speaking 101 · Manhood 101 · Podcasting 101 · Ministry · Travel · Reading.
 
 The live register is [[learning/catalogue|catalogue]].
 
