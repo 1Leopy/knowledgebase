@@ -1,0 +1,100 @@
+<svg role="img" width="838pt" height="385pt"
+ viewBox="0.00 0.00 838.00 385.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three layers per feature: the routes files hold Blueprints that talk HTTP and call services, the services hold the rules and call repositories, the repositories hold the data; create_app in main.py registers middleware, error handlers and blueprints and builds the app object that flask run and gunicorn load</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 367.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-367.32 820,-367.32 820,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="black" points="8,-154.91 8,-341.32 292,-341.32 292,-154.91 8,-154.91"/>
+<text xml:space="preserve" text-anchor="middle" x="150" y="-324.97" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the app, built once</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="black" points="314,-8 314,-236.24 544,-236.24 544,-8 314,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-219.89" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/</text>
+</g>
+<g id="clust3" class="cluster">
+<polygon fill="white" stroke="black" points="554,-8 554,-236.24 794,-236.24 794,-8 554,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-219.89" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/</text>
+</g>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M271.8,-311.82C271.8,-311.82 28.2,-311.82 28.2,-311.82 22.2,-311.82 16.2,-305.82 16.2,-299.82 16.2,-299.82 16.2,-273.24 16.2,-273.24 16.2,-267.24 22.2,-261.24 28.2,-261.24 28.2,-261.24 271.8,-261.24 271.8,-261.24 277.8,-261.24 283.8,-267.24 283.8,-273.24 283.8,-273.24 283.8,-299.82 283.8,-299.82 283.8,-305.82 277.8,-311.82 271.8,-311.82"/>
+<text xml:space="preserve" text-anchor="middle" x="150" y="-294.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">main.py</text>
+<text xml:space="preserve" text-anchor="middle" x="150" y="-280.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_app() builds it, app = create_app()</text>
+<text xml:space="preserve" text-anchor="middle" x="150" y="-267.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(the object flask run / gunicorn loads)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M225.93,-199.99C225.93,-199.99 28.07,-199.99 28.07,-199.99 22.07,-199.99 16.08,-193.99 16.08,-187.99 16.08,-187.99 16.08,-174.91 16.08,-174.91 16.08,-168.91 22.08,-162.91 28.08,-162.91 28.08,-162.91 225.93,-162.91 225.93,-162.91 231.93,-162.91 237.93,-168.91 237.93,-174.91 237.93,-174.91 237.93,-187.99 237.93,-187.99 237.93,-193.99 231.93,-199.99 225.93,-199.99"/>
+<text xml:space="preserve" text-anchor="middle" x="127" y="-182.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">shared/</text>
+<text xml:space="preserve" text-anchor="middle" x="127" y="-169.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logger hooks, kitchen_only, errors</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M144.49,-260.84C141.02,-245.31 136.55,-225.26 133,-209.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="135.83,-209.16 131.35,-201.96 130.36,-210.38 135.83,-209.16"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M524.17,-206.74C524.17,-206.74 333.82,-206.74 333.82,-206.74 327.82,-206.74 321.82,-200.74 321.82,-194.74 321.82,-194.74 321.82,-168.16 321.82,-168.16 321.82,-162.16 327.82,-156.16 333.82,-156.16 333.82,-156.16 524.17,-156.16 524.17,-156.16 530.17,-156.16 536.17,-162.16 536.17,-168.16 536.17,-168.16 536.17,-194.74 536.17,-194.74 536.17,-200.74 530.17,-206.74 524.17,-206.74"/>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-189.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/routes.py</text>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-175.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Blueprint menu, url_prefix /menu</text>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-162.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the waiter: HTTP in and out</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M227.93,-260.68C250.63,-253.14 275.4,-244.63 298,-236.24 319.07,-228.41 341.81,-219.32 362.32,-210.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="363.25,-213.5 369.57,-207.85 361.11,-208.33 363.25,-213.5"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M774.42,-206.74C774.42,-206.74 573.58,-206.74 573.58,-206.74 567.58,-206.74 561.58,-200.74 561.58,-194.74 561.58,-194.74 561.58,-168.16 561.58,-168.16 561.58,-162.16 567.58,-156.16 573.58,-156.16 573.58,-156.16 774.42,-156.16 774.42,-156.16 780.42,-156.16 786.42,-162.16 786.42,-168.16 786.42,-168.16 786.42,-194.74 786.42,-194.74 786.42,-200.74 780.42,-206.74 774.42,-206.74"/>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-189.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/routes.py</text>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-175.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Blueprint orders, url_prefix /orders</text>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-162.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">service reasons &#45;&gt; status codes</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M284.27,-278.61C362.81,-272.2 463.25,-259.87 550,-236.24 572.49,-230.11 596.19,-220.65 616.78,-211.35"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="617.92,-213.91 624.02,-208.02 615.58,-208.82 617.92,-213.91"/>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#9ca3af" stroke-dasharray="5,2" d="M321.34,-181.45C297.4,-181.45 271.88,-181.45 247.46,-181.45"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="247.68,-178.65 239.68,-181.45 247.68,-184.25 247.68,-178.65"/>
+<text xml:space="preserve" text-anchor="middle" x="279.88" y="-185.25" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">kitchen_only</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M512.17,-123.16C512.17,-123.16 345.82,-123.16 345.82,-123.16 339.82,-123.16 333.82,-117.16 333.82,-111.16 333.82,-111.16 333.82,-98.08 333.82,-98.08 333.82,-92.08 339.82,-86.08 345.82,-86.08 345.82,-86.08 512.17,-86.08 512.17,-86.08 518.17,-86.08 524.17,-92.08 524.17,-98.08 524.17,-98.08 524.17,-111.16 524.17,-111.16 524.17,-117.16 518.17,-123.16 512.17,-123.16"/>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-105.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/service.py</text>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-92.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the cook: the rules, no HTTP</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M429,-155.53C429,-148.4 429,-140.58 429,-133.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="431.8,-133.32 429,-125.32 426.2,-133.32 431.8,-133.32"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M515.17,-53.08C515.17,-53.08 342.82,-53.08 342.82,-53.08 336.82,-53.08 330.82,-47.08 330.82,-41.08 330.82,-41.08 330.82,-28 330.82,-28 330.82,-22 336.82,-16 342.82,-16 342.82,-16 515.17,-16 515.17,-16 521.17,-16 527.17,-22 527.17,-28 527.17,-28 527.17,-41.08 527.17,-41.08 527.17,-47.08 521.17,-53.08 515.17,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/repository.py</text>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the storekeeper: the list today</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M429,-85.73C429,-78.75 429,-70.59 429,-62.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="431.8,-63.06 429,-55.06 426.2,-63.06 431.8,-63.06"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M723.42,-123.16C723.42,-123.16 624.58,-123.16 624.58,-123.16 618.58,-123.16 612.58,-117.16 612.58,-111.16 612.58,-111.16 612.58,-98.08 612.58,-98.08 612.58,-92.08 618.58,-86.08 624.58,-86.08 624.58,-86.08 723.42,-86.08 723.42,-86.08 729.42,-86.08 735.42,-92.08 735.42,-98.08 735.42,-98.08 735.42,-111.16 735.42,-111.16 735.42,-117.16 729.42,-123.16 723.42,-123.16"/>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-105.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/service.py</text>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-92.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">place(): the rules</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M674,-155.53C674,-148.4 674,-140.58 674,-133.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="676.8,-133.32 674,-125.32 671.2,-133.32 676.8,-133.32"/>
+</g>
+<g id="edge9" class="edge">
+<path fill="none" stroke="#dc2626" d="M612.2,-104.62C588.51,-104.62 560.77,-104.62 534.14,-104.62"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="534.29,-101.82 526.29,-104.62 534.29,-107.42 534.29,-101.82"/>
+<text xml:space="preserve" text-anchor="middle" x="568.38" y="-108.42" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">menu service</text>
+</g>
+<g id="node8" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M731.3,-53.08C731.3,-53.08 616.7,-53.08 616.7,-53.08 610.7,-53.08 604.7,-47.08 604.7,-41.08 604.7,-41.08 604.7,-28 604.7,-28 604.7,-22 610.7,-16 616.7,-16 616.7,-16 731.3,-16 731.3,-16 737.3,-16 743.3,-22 743.3,-28 743.3,-28 743.3,-41.08 743.3,-41.08 743.3,-47.08 737.3,-53.08 731.3,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/repository.py</text>
+<text xml:space="preserve" text-anchor="middle" x="674" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the orders list</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M674,-85.73C674,-78.75 674,-70.59 674,-62.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="676.8,-63.06 674,-55.06 671.2,-63.06 676.8,-63.06"/>
+</g>
+</g>
+</svg>

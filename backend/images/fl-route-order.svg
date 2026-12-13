@@ -1,0 +1,68 @@
+<svg role="img" width="678pt" height="264pt"
+ viewBox="0.00 0.00 678.00 264.00" xmlns="http://www.w3.org/2000/svg">
+<title>Route order in Flask: Werkzeug ranks rules by specificity, so a static path beats an int converter and an int beats the default string converter, in either registration order; a string slot alone swallows specials and the dish lookup answers 404 Dish not found</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 245.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-245.66 660,-245.66 660,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="#059669" points="8,-8 8,-219.66 224,-219.66 224,-8 8,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-203.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">int converter (this lesson)</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#dc2626" points="232,-8 232,-219.66 634,-219.66 634,-8 232,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="433" y="-203.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">string slot, no static route (the trap)</text>
+</g>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M174.43,-190.16C174.43,-190.16 57.57,-190.16 57.57,-190.16 51.57,-190.16 45.58,-184.16 45.58,-178.16 45.58,-178.16 45.58,-166.16 45.58,-166.16 45.58,-160.16 51.58,-154.16 57.58,-154.16 57.58,-154.16 174.43,-154.16 174.43,-154.16 180.43,-154.16 186.43,-160.16 186.43,-166.16 186.43,-166.16 186.43,-178.16 186.43,-178.16 186.43,-184.16 180.43,-190.16 174.43,-190.16"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-166.56" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu/specials</text>
+</g>
+<g id="node2" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M198.8,-122.16C198.8,-122.16 33.2,-122.16 33.2,-122.16 27.2,-122.16 21.2,-116.16 21.2,-110.16 21.2,-110.16 21.2,-97.08 21.2,-97.08 21.2,-91.08 27.2,-85.08 33.2,-85.08 33.2,-85.08 198.8,-85.08 198.8,-85.08 204.8,-85.08 210.8,-91.08 210.8,-97.08 210.8,-97.08 210.8,-110.16 210.8,-110.16 210.8,-116.16 204.8,-122.16 198.8,-122.16"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-104.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">1. GET /menu/&lt;int:dish_id&gt;</text>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-91.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">int converter rejects specials</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M116,-153.68C116,-146.96 116,-139.13 116,-131.72"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.8,-132.2 116,-124.2 113.2,-132.2 118.8,-132.2"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M203.68,-53.08C203.68,-53.08 28.32,-53.08 28.32,-53.08 22.32,-53.08 16.32,-47.08 16.32,-41.08 16.32,-41.08 16.32,-28 16.32,-28 16.32,-22 22.32,-16 28.32,-16 28.32,-16 203.68,-16 203.68,-16 209.68,-16 215.68,-22 215.68,-28 215.68,-28 215.68,-41.08 215.68,-41.08 215.68,-47.08 209.68,-53.08 203.68,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2. GET /menu/specials (static)</text>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">best rank &#45;&gt; answers 200</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M116,-84.64C116,-77.88 116,-70.02 116,-62.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.8,-63.08 116,-55.08 113.2,-63.08 118.8,-63.08"/>
+</g>
+<g id="node4" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M485.43,-190.16C485.43,-190.16 368.57,-190.16 368.57,-190.16 362.57,-190.16 356.57,-184.16 356.57,-178.16 356.57,-178.16 356.57,-166.16 356.57,-166.16 356.57,-160.16 362.57,-154.16 368.57,-154.16 368.57,-154.16 485.43,-154.16 485.43,-154.16 491.43,-154.16 497.43,-160.16 497.43,-166.16 497.43,-166.16 497.43,-178.16 497.43,-178.16 497.43,-184.16 491.43,-190.16 485.43,-190.16"/>
+<text xml:space="preserve" text-anchor="middle" x="427" y="-166.56" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu/specials</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M500.42,-122.16C500.42,-122.16 353.57,-122.16 353.57,-122.16 347.57,-122.16 341.57,-116.16 341.57,-110.16 341.57,-110.16 341.57,-97.08 341.57,-97.08 341.57,-91.08 347.57,-85.08 353.57,-85.08 353.57,-85.08 500.42,-85.08 500.42,-85.08 506.42,-85.08 512.42,-91.08 512.42,-97.08 512.42,-97.08 512.42,-110.16 512.42,-110.16 512.42,-116.16 506.42,-122.16 500.42,-122.16"/>
+<text xml:space="preserve" text-anchor="middle" x="427" y="-104.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1. GET /menu/&lt;dish_id&gt;</text>
+<text xml:space="preserve" text-anchor="middle" x="427" y="-91.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dish_id = &quot;specials&quot; (text)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M427,-153.68C427,-146.96 427,-139.13 427,-131.72"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="429.8,-132.2 427,-124.2 424.2,-132.2 429.8,-132.2"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M397.68,-53.08C397.68,-53.08 252.32,-53.08 252.32,-53.08 246.32,-53.08 240.32,-47.08 240.32,-41.08 240.32,-41.08 240.32,-28 240.32,-28 240.32,-22 246.32,-16 252.32,-16 252.32,-16 397.68,-16 397.68,-16 403.68,-16 409.68,-22 409.68,-28 409.68,-28 409.68,-41.08 409.68,-41.08 409.68,-47.08 403.68,-53.08 397.68,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="325" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dish lookup finds no dish</text>
+<text xml:space="preserve" text-anchor="middle" x="325" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404 Dish not found</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M399.4,-84.47C387.38,-76.56 373.15,-67.2 360.36,-58.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="362.11,-56.6 353.89,-54.54 359.03,-61.27 362.11,-56.6"/>
+</g>
+<g id="node7" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M613.55,-53.08C613.55,-53.08 446.45,-53.08 446.45,-53.08 440.45,-53.08 434.45,-47.08 434.45,-41.08 434.45,-41.08 434.45,-28 434.45,-28 434.45,-22 440.45,-16 446.45,-16 446.45,-16 613.55,-16 613.55,-16 619.55,-16 625.55,-22 625.55,-28 625.55,-28 625.55,-41.08 625.55,-41.08 625.55,-47.08 619.55,-53.08 613.55,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="530" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">a specials route added later</text>
+<text xml:space="preserve" text-anchor="middle" x="530" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">static outranks the string slot</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#9ca3af" stroke-dasharray="5,2" d="M454.87,-84.47C467.01,-76.56 481.38,-67.2 494.29,-58.8"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="495.66,-61.25 500.84,-54.53 492.6,-56.55 495.66,-61.25"/>
+</g>
+</g>
+</svg>

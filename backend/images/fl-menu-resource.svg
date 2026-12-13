@@ -1,0 +1,62 @@
+<svg role="img" width="392pt" height="321pt"
+ viewBox="0.00 0.00 392.00 321.00" xmlns="http://www.w3.org/2000/svg">
+<title>The menu as a resource: /menu is the collection (GET lists, POST adds, 201), /menu/&lt;int:dish_id&gt; is one dish (GET 200, PATCH 200, DELETE 204)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 303.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-303.08 373.7,-303.08 373.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M107.1,-68.08C107.1,-68.08 30.75,-68.08 30.75,-68.08 24.75,-68.08 18.75,-62.08 18.75,-56.08 18.75,-56.08 18.75,-43 18.75,-43 18.75,-37 24.75,-31 30.75,-31 30.75,-31 107.1,-31 107.1,-31 113.1,-31 119.1,-37 119.1,-43 119.1,-43 119.1,-56.08 119.1,-56.08 119.1,-62.08 113.1,-68.08 107.1,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="68.93" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="68.93" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the collection</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M307.32,-99.08C307.32,-99.08 218.22,-99.08 218.22,-99.08 212.22,-99.08 206.22,-93.08 206.22,-87.08 206.22,-87.08 206.22,-74 206.22,-74 206.22,-68 212.22,-62 218.22,-62 218.22,-62 307.32,-62 307.32,-62 313.32,-62 319.32,-68 319.32,-74 319.32,-74 319.32,-87.08 319.32,-87.08 319.32,-93.08 313.32,-99.08 307.32,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET: list dishes</text>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200 OK</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M119.33,-57.52C142.86,-61.33 171.33,-65.92 196.6,-70.01"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="195.92,-72.73 204.26,-71.25 196.81,-67.21 195.92,-72.73"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M330.57,-37.08C330.57,-37.08 194.97,-37.08 194.97,-37.08 188.97,-37.08 182.97,-31.08 182.97,-25.08 182.97,-25.08 182.97,-12 182.97,-12 182.97,-6 188.97,0 194.97,0 194.97,0 330.57,0 330.57,0 336.57,0 342.57,-6 342.57,-12 342.57,-12 342.57,-25.08 342.57,-25.08 342.57,-31.08 336.57,-37.08 330.57,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST: add a dish</text>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">201 Created + Location</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M119.33,-41.56C135.76,-38.9 154.6,-35.86 173.07,-32.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="173.44,-35.65 180.9,-31.61 172.55,-30.12 173.44,-35.65"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M125.85,-223.08C125.85,-223.08 12,-223.08 12,-223.08 6,-223.08 0,-217.08 0,-211.08 0,-211.08 0,-198 0,-198 0,-192 6,-186 12,-186 12,-186 125.85,-186 125.85,-186 131.85,-186 137.85,-192 137.85,-198 137.85,-198 137.85,-211.08 137.85,-211.08 137.85,-217.08 131.85,-223.08 125.85,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="68.93" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu/&lt;int:dish_id&gt;</text>
+<text xml:space="preserve" text-anchor="middle" x="68.93" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one dish</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M303.2,-285.08C303.2,-285.08 222.35,-285.08 222.35,-285.08 216.35,-285.08 210.35,-279.08 210.35,-273.08 210.35,-273.08 210.35,-260 210.35,-260 210.35,-254 216.35,-248 222.35,-248 222.35,-248 303.2,-248 303.2,-248 309.2,-248 315.2,-254 315.2,-260 315.2,-260 315.2,-273.08 315.2,-273.08 315.2,-279.08 309.2,-285.08 303.2,-285.08"/>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-267.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET: one dish</text>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-254.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200 OK</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.05,-223.65C151.89,-231.03 178.01,-239.47 201.01,-246.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="200.07,-249.54 208.54,-249.34 201.79,-244.21 200.07,-249.54"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M343.7,-223.08C343.7,-223.08 181.85,-223.08 181.85,-223.08 175.85,-223.08 169.85,-217.08 169.85,-211.08 169.85,-211.08 169.85,-198 169.85,-198 169.85,-192 175.85,-186 181.85,-186 181.85,-186 343.7,-186 343.7,-186 349.7,-186 355.7,-192 355.7,-198 355.7,-198 355.7,-211.08 355.7,-211.08 355.7,-217.08 349.7,-223.08 343.7,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PATCH: change some fields</text>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200 OK</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M138.37,-204.54C145.41,-204.54 152.66,-204.54 159.96,-204.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="159.7,-207.34 167.7,-204.54 159.7,-201.74 159.7,-207.34"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M317.07,-161.08C317.07,-161.08 208.47,-161.08 208.47,-161.08 202.47,-161.08 196.47,-155.08 196.47,-149.08 196.47,-149.08 196.47,-136 196.47,-136 196.47,-130 202.47,-124 208.47,-124 208.47,-124 317.07,-124 317.07,-124 323.07,-124 329.07,-130 329.07,-136 329.07,-136 329.07,-149.08 329.07,-149.08 329.07,-155.08 323.07,-161.08 317.07,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DELETE: remove it</text>
+<text xml:space="preserve" text-anchor="middle" x="262.77" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">204 No Content</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.05,-185.43C149.47,-178.83 172.52,-171.38 193.61,-164.57"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="194.32,-167.28 201.07,-162.16 192.6,-161.95 194.32,-167.28"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<svg role="img" width="1380pt" height="270pt"
+ viewBox="0.00 0.00 1380.00 270.00" xmlns="http://www.w3.org/2000/svg">
+<title>The composition root inside create_app in main.py: build_services makes the in-memory menu and orders repositories, hands the menu repository to create_menu_service, hands the orders repository and the menu service to create_orders_service, and the blueprint factories receive the services; a test calls create_app with a fake menu service instead</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 252)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-252 1362.4,-252 1362.4,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="black" points="8,-91 8,-226 1336.4,-226 1336.4,-91 8,-91"/>
+<text xml:space="preserve" text-anchor="middle" x="672.2" y="-209.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the composition root: build_services() called by create_app() in main.py</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#059669" points="696.2,-8 696.2,-83 1312.4,-83 1312.4,-8 696.2,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="1004.3" y="-66.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a test, wiring its own pieces</text>
+</g>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M280.6,-135C280.6,-135 28,-135 28,-135 22,-135 16,-129 16,-123 16,-123 16,-111 16,-111 16,-105 22,-99 28,-99 28,-99 280.6,-99 280.6,-99 286.6,-99 292.6,-105 292.6,-111 292.6,-111 292.6,-123 292.6,-123 292.6,-129 286.6,-135 280.6,-135"/>
+<text xml:space="preserve" text-anchor="middle" x="154.3" y="-111.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_in_memory_menu_repository(seed)</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M571.45,-135C571.45,-135 337.6,-135 337.6,-135 331.6,-135 325.6,-129 325.6,-123 325.6,-123 325.6,-111 325.6,-111 325.6,-105 331.6,-99 337.6,-99 337.6,-99 571.45,-99 571.45,-99 577.45,-99 583.45,-105 583.45,-111 583.45,-111 583.45,-123 583.45,-123 583.45,-129 577.45,-135 571.45,-135"/>
+<text xml:space="preserve" text-anchor="middle" x="454.52" y="-111.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_menu_service(menu_repository)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M293.06,-117C300.58,-117 308.13,-117 315.64,-117"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="315.61,-119.8 323.61,-117 315.61,-114.2 315.61,-119.8"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M568.82,-196C568.82,-196 340.22,-196 340.22,-196 334.22,-196 328.22,-190 328.22,-184 328.22,-184 328.22,-172 328.22,-172 328.22,-166 334.22,-160 340.22,-160 340.22,-160 568.82,-160 568.82,-160 574.82,-160 580.82,-166 580.82,-172 580.82,-172 580.82,-184 580.82,-184 580.82,-190 574.82,-196 568.82,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="454.52" y="-172.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_in_memory_orders_repository()</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M962.05,-136C962.05,-136 628.45,-136 628.45,-136 622.45,-136 616.45,-130 616.45,-124 616.45,-124 616.45,-112 616.45,-112 616.45,-106 622.45,-100 628.45,-100 628.45,-100 962.05,-100 962.05,-100 968.05,-100 974.05,-106 974.05,-112 974.05,-112 974.05,-124 974.05,-124 974.05,-130 968.05,-136 962.05,-136"/>
+<text xml:space="preserve" text-anchor="middle" x="795.25" y="-112.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_orders_service(orders_repository, menu_service)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M560.38,-159.43C598.24,-152.72 641.17,-145.12 679.81,-138.27"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="680.14,-141.06 687.53,-136.9 679.16,-135.54 680.14,-141.06"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M584.07,-117.38C591.52,-117.4 599.08,-117.42 606.69,-117.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="606.48,-120.25 614.49,-117.47 606.49,-114.65 606.48,-120.25"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1316.4,-136.54C1316.4,-136.54 1079.55,-136.54 1079.55,-136.54 1073.55,-136.54 1067.55,-130.54 1067.55,-124.54 1067.55,-124.54 1067.55,-111.46 1067.55,-111.46 1067.55,-105.46 1073.55,-99.46 1079.55,-99.46 1079.55,-99.46 1316.4,-99.46 1316.4,-99.46 1322.4,-99.46 1328.4,-105.46 1328.4,-111.46 1328.4,-111.46 1328.4,-124.54 1328.4,-124.54 1328.4,-130.54 1322.4,-136.54 1316.4,-136.54"/>
+<text xml:space="preserve" text-anchor="middle" x="1197.97" y="-119.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_menu_blueprint(menu_service)</text>
+<text xml:space="preserve" text-anchor="middle" x="1197.97" y="-105.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_orders_blueprint(orders_service)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M974.64,-118C1002.48,-118 1030.89,-118 1057.69,-118"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1057.59,-120.8 1065.59,-118 1057.59,-115.2 1057.59,-120.8"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1292.4,-53C1292.4,-53 1103.55,-53 1103.55,-53 1097.55,-53 1091.55,-47 1091.55,-41 1091.55,-41 1091.55,-29 1091.55,-29 1091.55,-23 1097.55,-17 1103.55,-17 1103.55,-17 1292.4,-17 1292.4,-17 1298.4,-17 1304.4,-23 1304.4,-29 1304.4,-29 1304.4,-41 1304.4,-41 1304.4,-47 1298.4,-53 1292.4,-53"/>
+<text xml:space="preserve" text-anchor="middle" x="1197.97" y="-29.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">create_app(menu_service=fake)</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#9ca3af" stroke-dasharray="5,2" d="M917.94,-99.41C936.77,-96.17 955.96,-92.66 974.05,-89 1021.87,-79.32 1074.97,-66.54 1117.35,-55.84"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1117.97,-58.58 1125.03,-53.9 1116.59,-53.15 1117.97,-58.58"/>
+<text xml:space="preserve" text-anchor="middle" x="1020.8" y="-86.02" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">same factory</text>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M874.3,-53.54C874.3,-53.54 716.2,-53.54 716.2,-53.54 710.2,-53.54 704.2,-47.54 704.2,-41.54 704.2,-41.54 704.2,-28.46 704.2,-28.46 704.2,-22.46 710.2,-16.46 716.2,-16.46 716.2,-16.46 874.3,-16.46 874.3,-16.46 880.3,-16.46 886.3,-22.46 886.3,-28.46 886.3,-28.46 886.3,-41.54 886.3,-41.54 886.3,-47.54 880.3,-53.54 874.3,-53.54"/>
+<text xml:space="preserve" text-anchor="middle" x="795.25" y="-36.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FakeMenuService</text>
+<text xml:space="preserve" text-anchor="middle" x="795.25" y="-22.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">get() says dish 9 is finished</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M886.68,-35C944.32,-35 1019.53,-35 1081.47,-35"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1081.39,-37.8 1089.39,-35 1081.39,-32.2 1081.39,-37.8"/>
+</g>
+</g>
+</svg>

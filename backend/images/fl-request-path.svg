@@ -1,0 +1,67 @@
+<svg role="img" width="1239pt" height="135pt"
+ viewBox="0.00 0.00 1239.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>One request, GET /menu: curl reaches the WSGI server, Werkzeug matches it to the menu view in the URL map, Flask turns the returned list into JSON; an unknown path is 404 and a known path with the wrong method is 405</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1220.6,-117.08 1220.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M76.35,-51.08C76.35,-51.08 12,-51.08 12,-51.08 6,-51.08 0,-45.08 0,-39.08 0,-39.08 0,-26 0,-26 0,-20 6,-14 12,-14 12,-14 76.35,-14 76.35,-14 82.35,-14 88.35,-20 88.35,-26 88.35,-26 88.35,-39.08 88.35,-39.08 88.35,-45.08 82.35,-51.08 76.35,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="44.17" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1. curl</text>
+<text xml:space="preserve" text-anchor="middle" x="44.17" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M318.45,-51.08C318.45,-51.08 133.35,-51.08 133.35,-51.08 127.35,-51.08 121.35,-45.08 121.35,-39.08 121.35,-39.08 121.35,-26 121.35,-26 121.35,-20 127.35,-14 133.35,-14 133.35,-14 318.45,-14 318.45,-14 324.45,-14 330.45,-20 330.45,-26 330.45,-26 330.45,-39.08 330.45,-39.08 330.45,-45.08 324.45,-51.08 318.45,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="225.9" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2. WSGI server</text>
+<text xml:space="preserve" text-anchor="middle" x="225.9" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">worker thread takes the request</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M88.68,-32.54C95.85,-32.54 103.56,-32.54 111.54,-32.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="111.49,-35.34 119.49,-32.54 111.49,-29.74 111.49,-35.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M427.05,-51.08C427.05,-51.08 375.45,-51.08 375.45,-51.08 369.45,-51.08 363.45,-45.08 363.45,-39.08 363.45,-39.08 363.45,-26 363.45,-26 363.45,-20 369.45,-14 375.45,-14 375.45,-14 427.05,-14 427.05,-14 433.05,-14 439.05,-20 439.05,-26 439.05,-26 439.05,-39.08 439.05,-39.08 439.05,-45.08 433.05,-51.08 427.05,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="401.25" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">3. GET /</text>
+<text xml:space="preserve" text-anchor="middle" x="401.25" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">no match</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M330.74,-32.54C338.57,-32.54 346.21,-32.54 353.38,-32.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="353.34,-35.34 361.34,-32.54 353.34,-29.74 353.34,-35.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M602.4,-51.08C602.4,-51.08 484.05,-51.08 484.05,-51.08 478.05,-51.08 472.05,-45.08 472.05,-39.08 472.05,-39.08 472.05,-26 472.05,-26 472.05,-20 478.05,-14 484.05,-14 484.05,-14 602.4,-14 602.4,-14 608.4,-14 614.4,-20 614.4,-26 614.4,-26 614.4,-39.08 614.4,-39.08 614.4,-45.08 608.4,-51.08 602.4,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="543.22" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3. GET /menu</text>
+<text xml:space="preserve" text-anchor="middle" x="543.22" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">match &#45;&gt; list_menu()</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M439.39,-32.54C446.55,-32.54 454.31,-32.54 462.24,-32.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="462.08,-35.34 470.08,-32.54 462.08,-29.74 462.08,-35.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M877.62,-99.08C877.62,-99.08 764.52,-99.08 764.52,-99.08 758.52,-99.08 752.52,-93.08 752.52,-87.08 752.52,-87.08 752.52,-74 752.52,-74 752.52,-68 758.52,-62 764.52,-62 764.52,-62 877.62,-62 877.62,-62 883.62,-62 889.62,-68 889.62,-74 889.62,-74 889.62,-87.08 889.62,-87.08 889.62,-93.08 883.62,-99.08 877.62,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="821.07" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4. your view returns</text>
+<text xml:space="preserve" text-anchor="middle" x="821.07" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a list of dicts</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M614.91,-44.84C654,-51.64 702.64,-60.11 742.75,-67.08"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="742.11,-69.81 750.47,-68.43 743.07,-64.3 742.11,-69.81"/>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M937.25,-37.08C937.25,-37.08 704.9,-37.08 704.9,-37.08 698.9,-37.08 692.9,-31.08 692.9,-25.08 692.9,-25.08 692.9,-12 692.9,-12 692.9,-6 698.9,0 704.9,0 704.9,0 937.25,0 937.25,0 943.25,0 949.25,-6 949.25,-12 949.25,-12 949.25,-25.08 949.25,-25.08 949.25,-31.08 943.25,-37.08 937.25,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="821.07" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">path unknown: 404 HTML by default</text>
+<text xml:space="preserve" text-anchor="middle" x="821.07" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">path known, method wrong: 405 + Allow</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M614.91,-28.95C635.83,-27.89 659.49,-26.69 683.12,-25.49"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="683.16,-28.29 691.01,-25.09 682.87,-22.7 683.16,-28.29"/>
+<text xml:space="preserve" text-anchor="middle" x="653.65" y="-28.81" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#dc2626">otherwise</text>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1190.6,-99.08C1190.6,-99.08 994.25,-99.08 994.25,-99.08 988.25,-99.08 982.25,-93.08 982.25,-87.08 982.25,-87.08 982.25,-74 982.25,-74 982.25,-68 988.25,-62 994.25,-62 994.25,-62 1190.6,-62 1190.6,-62 1196.6,-62 1202.6,-68 1202.6,-74 1202.6,-74 1202.6,-87.08 1202.6,-87.08 1202.6,-93.08 1196.6,-99.08 1190.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1092.42" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5. Flask sends JSON</text>
+<text xml:space="preserve" text-anchor="middle" x="1092.42" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200, application/json, back to curl</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M890.04,-80.54C915.04,-80.54 944.13,-80.54 972.3,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="972.3,-83.34 980.3,-80.54 972.3,-77.74 972.3,-83.34"/>
+</g>
+</g>
+</svg>
