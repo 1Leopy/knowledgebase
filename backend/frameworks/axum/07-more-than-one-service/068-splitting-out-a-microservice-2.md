@@ -4,12 +4,12 @@ id: 2e934d7e-90d2-4841-8b9f-3db6afb66e46
 
 # Splitting Out a Microservice 2: Events and the Outbox
 
-**An event is a message saying something already happened, and the outbox makes sure the change and the event saying so are saved together, in one transaction, so neither can exist without the other.**
+Ada pays, and the API must tell notifications — but a crash between saving the payment and sending the message loses the news, and the other order invents it. How do "it happened" and "tell everyone" get committed together?
 
 ## Before you start
 <!-- bite: bddd15c9-2c28-4f16-a278-b98c0bee0515 -->
 
-You should have finished [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|part 1]]: the project is a workspace with `contracts` and `notifications` beside the API. This part leans on lesson 17 (`mark_succeeded` and its transaction), lesson 18 (`jobs::add`, called inside a transaction) and lesson 20 (`announce`, also inside one).
+You should have finished [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|part 1]]: the project is a workspace with `contracts` and `notifications` beside the API. This part leans on [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] (`mark_succeeded` and its transaction), [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] (`jobs::add`, called inside a transaction) and [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]] (`announce`, also inside one).
 
 After this part you will be able to:
 
@@ -18,10 +18,17 @@ After this part you will be able to:
 3. Write events to an outbox in the same transaction as the change, with a function that can't be called any other way.
 4. Relay them to NATS so that a crash never loses an event, and never doubles one in the stream.
 
+## What an event is
+<!-- bite: e4cad3ad-3a9b-4256-82b3-3b14bba7de72 -->
+
+**An event is a message saying something already happened, and the outbox makes sure the change and the event saying so are saved together, in one transaction, so neither can exist without the other.**
+
+This is part 2 of 4 on splitting out a microservice. [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|Part 1]] drew the line between the services. This part designs the events that cross it, writes them to an outbox in the same transaction as the change, and relays them to NATS exactly once into the stream. [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Part 3]] sets up the stream and its readers.
+
 ## Where we stopped
 <!-- bite: 6def20e9-a473-48d2-a271-6640e6a907eb -->
 
-The API and notifications can't reach into each other's code or data. But when Ada pays, the API has to *tell* notifications, and anyone else who cares. The tempting code, in lesson 17's `mark_succeeded`:
+The API and notifications can't reach into each other's code or data. But when Ada pays, the API has to *tell* notifications, and anyone else who cares. The tempting code, in [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' `mark_succeeded`:
 
 ```rust
 tx.commit().await?;                         // Postgres: the order is paid
@@ -29,6 +36,15 @@ nats.publish("orders.paid", event).await?;  // NATS: tell everyone
 ```
 
 Crash between the two lines, and the order is paid but nobody ever hears about it. Swap them, and a crash means everyone hears about a payment that was never saved. There's no transaction that covers Postgres *and* NATS.
+
+## Think of it like this
+<!-- bite: 58e970eb-1158-4a27-9089-9be663057011 -->
+
+Think of the order book at Mama's counter. When money changes hands, the line goes in the book at once — that part was never the problem. The problem is the boy with the slate by the door: Mama must also write "order 42 paid" on the slate, and if she is called away between the book and the slate, the boy never hears, and the text is never sent.
+
+The outbox is one page with two columns, written in a single stroke: the order-book line, and beside it, the slate note. She cannot finish one column and be interrupted before the other, because the stroke is atomic. A boy who carries slate notes to the door reads only that second column, in order, crossing each one off as he carries it.
+
+**Where the picture stops working.** A slate note carried twice is just seen twice. Our carrier can deliver a note twice after a crash, so the door (JetStream, with the note's own id) must recognise its own handwriting, and that is step 4's message id.
 
 ## Terms used in this part
 <!-- bite: ddb9845e-2853-49aa-80e3-ee520777a30f -->
@@ -162,10 +178,10 @@ impl Event for OrderCollectedV1 {
 2. **`data: Box<RawValue>`** keeps the data as raw JSON inside the envelope (serde_json's `raw_value` feature). A reader looks at `kind` and `version` first, and only then reads `data` into the right struct. One envelope type carries every kind of event.
 3. **The `Event` trait** puts each type's name and version beside its shape, as constants. `envelope.data::<OrderPaidV1>()` uses them: `None` if this envelope holds something else, `Some(Ok(...))` if it's ours and reads cleanly, `Some(Err(...))` if it's ours and broken.
 4. **Plain types only.** `total_kobo: i64`, not the API's `Kobo`: part 1 explained why.
-5. **`customer_id: Option<i64>`**, because v1 still takes orders with no customer (lesson 12). An event states the facts, including "nobody".
+5. **`customer_id: Option<i64>`**, because v1 still takes orders with no customer ([[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]]). An event states the facts, including "nobody".
 6. **No timestamps in the data.** When it happened is the envelope's `occurred_at`, filled in by the outbox (step 2).
 
-**Versions, because lesson 10 promised.** Events are an API too: other services depend on their shape, and the same rules apply. Adding a field is safe: serde ignores fields a struct doesn't have, so old readers carry on (a test in `events.rs` checks exactly that, with a `newField`). Removing or changing a field is breaking: publish `version: 2` *alongside* `version: 1` for a while, move every reader to v2, then stop publishing v1.
+**Versions, because [[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning 1]] promised.** Events are an API too: other services depend on their shape, and the same rules apply. Adding a field is safe: serde ignores fields a struct doesn't have, so old readers carry on (a test in `events.rs` checks exactly that, with a `newField`). Removing or changing a field is breaking: publish `version: 2` *alongside* `version: 1` for a while, move every reader to v2, then stop publishing v1.
 
 **How much should an event carry?** Two styles:
 
@@ -213,12 +229,12 @@ pub async fn add<E: Event>(tx: &mut Transaction<'_, Postgres>, event: &E) -> Res
 
 `add` takes a **`&mut Transaction`**, not the pool. That's the whole point, and the type system enforces it: you can't call `add` without being inside a transaction. And `E: Event` means it can only write a real event, with its type and version from the trait.
 
-You've seen this before. Lesson 18's `jobs::add` already wrote the receipt job into Postgres inside `mark_succeeded`'s transaction, and lesson 20's `announce` sends `pg_notify` inside it too. Both were the outbox idea in small: something to do later, saved with the change. That worked because the reader (our own worker, our own API servers) read the same database. The notifications service can't, so the events have to leave Postgres, and that's the relay's job (step 4).
+You've seen this before. [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]' `jobs::add` already wrote the receipt job into Postgres inside `mark_succeeded`'s transaction, and [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]]' `announce` sends `pg_notify` inside it too. Both were the outbox idea in small: something to do later, saved with the change. That worked because the reader (our own worker, our own API servers) read the same database. The notifications service can't, so the events have to leave Postgres, and that's the relay's job (step 4).
 
 ## Step 3: where the events are written
 <!-- bite: c14b9b3a-e920-44e6-9218-fe665b8658b5 -->
 
-In lesson 17's `mark_succeeded`, the order update now returns the order, and the event goes in beside the kitchen's news. The receipt job is gone from the API: receipts are the notifications service's job now.
+In [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' `mark_succeeded`, the order update now returns the order, and the event goes in beside the kitchen's news. The receipt job is gone from the API: receipts are the notifications service's job now.
 
 ```rust
         let paid = sqlx::query_as!(
@@ -241,7 +257,7 @@ In lesson 17's `mark_succeeded`, the order update now returns the order, and the
         kitchen::announce(&mut tx, &KitchenEvent::Paid { order }).await?;
 ```
 
-The cash path, lesson 17's `mark_paid` in the orders store, writes the same event through the same helper:
+The cash path, [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' `mark_paid` in the orders store, writes the same event through the same helper:
 
 ```rust
 /// `order.paid`, for an order that's just been paid: in cash here, or online in `payments`.
@@ -270,7 +286,7 @@ Placing an order adds `order.placed` beside the stock announcement:
         outbox::add(&mut tx, &placed).await?;
 ```
 
-And a status change adds `order.ready` or `order.collected`, inside the transaction lesson 20 gave it:
+And a status change adds `order.ready` or `order.collected`, inside the transaction [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]] gave it:
 
 ```rust
             let (order_id, customer_id) = (order.id, order.customer_id);
@@ -285,7 +301,7 @@ And a status change adds `order.ready` or `order.collected`, inside the transact
         }
 ```
 
-That last one replaced something. Lesson 17 told Okada Riders about a ready order through an `OrderEvents` trait, called by `OrderService::set_status` **after** the status change had committed: the same gap as above, one step removed. The trait is gone, and `OrderService::new` no longer takes it. Okada hears from the stream now (part 3), and `set_status` ends:
+That last one replaced something. [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]] told Okada Riders about a ready order through an `OrderEvents` trait, called by `OrderService::set_status` **after** the status change had committed: the same gap as above, one step removed. The trait is gone, and `OrderService::new` no longer takes it. Okada hears from the stream now (part 3), and `set_status` ends:
 
 ```rust
         // Whoever cares hears of it through the outbox, written in the same transaction.
@@ -366,7 +382,7 @@ impl Relay {
 
 Read it closely; every line matters:
 
-1. **`FOR UPDATE SKIP LOCKED`**: run the worker twice, and each relay takes different rows, never the same one. Lesson 18's job tables use the same trick.
+1. **`FOR UPDATE SKIP LOCKED`**: run the worker twice, and each relay takes different rows, never the same one. [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]' job tables use the same trick.
 2. **`ORDER BY occurred_at, id`**: oldest first, so events go out roughly in the order they happened.
 3. **Two `.await`s on `send_publish`.** The first sends the message. The second waits for JetStream's reply that it's **stored**. If that doesn't come, `?` returns the error, the transaction rolls back, and the rows are tried again next time.
 4. **`.message_id(&event.id)`** sets a header, `Nats-Msg-Id`, to the event's own id. JetStream remembers recent ids (the stream's *duplicate window*, 10 minutes, part 3) and **drops** a second message with the same id. So if the relay publishes, then crashes before `COMMIT`, the rows are still unpublished, get published again next time, and JetStream throws the copies away.
@@ -410,6 +426,8 @@ async fn each_event_reaches_the_stream_once_even_if_published_twice(pool: PgPool
 It pays for an order, relays (two events: placed and paid), then makes the rows look unpublished again, as if the relay had crashed before `COMMIT`, and relays again. Then it reads the stream and counts each event's copies. It passes: two publishes of each event, and **one** copy of each in the stream.
 
 The dedupe only works inside the duplicate window, so a relay that's been down for an hour can still send a copy. That's why readers must cope with duplicates anyway (part 3). The window makes duplicates rare; the reader makes them harmless.
+
+![The relay publishes two outbox events to JetStream with each row's own id as its message id; a crash before COMMIT leaves the rows unpublished, the relay publishes both again with the same ids, and inside the 10-minute duplicate window the stream keeps one copy of each, while after the window a copy can survive and readers must cope](../../../images/ax-relay-once.svg)
 
 ## The Rust in this part
 <!-- bite: edf31459-774f-475d-958e-8f96d9d63e28 -->
@@ -455,22 +473,66 @@ mama-put/
 ## Check your understanding
 <!-- bite: a029b390-1f98-4588-b4ca-709e5e12c04a -->
 
-1. Why are both "save, then publish" and "publish, then save" wrong?
-2. What stops someone calling `outbox::add` with a plain pool connection?
-3. The relay publishes three events and crashes before `COMMIT`. What happens next?
-4. How were lesson 18's receipt job and lesson 20's `pg_notify` already like an outbox, and why weren't they enough here?
-5. Why doesn't `order.paid` carry Ada's email address?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="27052542" -->
+   Why are both "save, then publish" and "publish, then save" wrong?
 
-1. There's no transaction covering Postgres and NATS. A crash between the two steps either loses the event (saved, never published) or invents one (published, never saved).
-2. Its type: it takes `&mut Transaction<'_, Postgres>`. A pool or a plain connection doesn't fit, so it won't compile.
-3. The rows are still unpublished, so the relay publishes them again next time. They have the same `Nats-Msg-Id`, inside the 10-minute duplicate window, so JetStream drops the copies, and the stream holds each event once.
-4. Both were saved inside the same transaction as the change, so they couldn't be lost or invented. But their readers read the API's own database; the notifications service can't, so the events must reach NATS, through the relay.
-5. Events are kept and read by every reader, now and later, and an email address changes on its own. The event says who (`customerId`); notifications asks the API for the address when it sends.
+   <details><summary>Answer</summary>
 
-</details>
+   There's no transaction covering Postgres and NATS. A crash between the two steps either loses the event (saved, never published) or invents one (published, never saved).
+
+   </details>
+
+2. <!-- q: mcq id="eb3401d8" -->
+   What stops someone calling `outbox::add` with a plain pool connection?
+
+   - [x] Its type: it takes a `&mut Transaction<'_, Postgres>`, so a pool or a plain connection doesn't fit and it won't compile
+   - [ ] A runtime check that reads the caller's name
+   - [ ] The outbox table's permissions
+   - [ ] Nothing: it works fine with a pool
+
+   <details><summary>Answer</summary>
+
+   Its type: it takes `&mut Transaction<'_, Postgres>`. A pool or a plain connection doesn't fit, so it won't compile.
+
+   </details>
+
+3. <!-- q: open id="ea201b3f" -->
+   The relay publishes three events and crashes before `COMMIT`. What happens next?
+
+   <details><summary>Answer</summary>
+
+   The rows are still unpublished, so the relay publishes them again next time. They have the same `Nats-Msg-Id`, inside the 10-minute duplicate window, so JetStream drops the copies, and the stream holds each event once.
+
+   </details>
+
+4. <!-- q: open id="4ef26b3f" -->
+   How were [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]' receipt job and [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]]' `pg_notify` already like an outbox, and why weren't they enough here?
+
+   <details><summary>Answer</summary>
+
+   Both were saved inside the same transaction as the change, so they couldn't be lost or invented. But their readers read the API's own database; the notifications service can't, so the events must reach NATS, through the relay.
+
+   </details>
+
+5. <!-- q: open id="662f9ded" -->
+   Why doesn't `order.paid` carry Ada's email address?
+
+   <details><summary>Answer</summary>
+
+   Events are kept and read by every reader, now and later, and an email address changes on its own. The event says who (`customerId`); notifications asks the API for the address when it sends.
+
+   </details>
+
+6. <!-- q: exact id="51a5cde8" answer="600" -->
+   The stream's duplicate window is 10 minutes. How many seconds is that — the window in which a repeated message id is dropped?
+
+   <details><summary>Answer</summary>
+
+   600 seconds. A relay crash that republishes inside those 600 seconds is deduped by JetStream; a copy sent after the window survives, and readers must cope with it.
+
+   </details>
 
 ## Practice
 <!-- bite: 244fdd11-9e59-4fb6-9e4b-bde99483316f -->
@@ -486,10 +548,13 @@ mama-put/
 
 Every event is now safe in Postgres, and the relay moves each one into NATS once. But a stream nobody reads is just a log. Part 3 sets up the stream itself, and the readers: how each service gets every event it cares about, tries again when something's down, and gives up on what can never work.
 
+**Next:** [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Splitting Out a Microservice 3: Streams and Readers]].
+
 ## Related
 <!-- bite: 3367a317-1da0-4d99-aef1-0140ee8a1458 -->
 
 - [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Next: Splitting Out a Microservice 3: Streams and Readers]]
+- [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|Previous: Splitting Out a Microservice 1]]
 - [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks]] — the transaction the outbox joins
 - [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs]] — jobs added inside a transaction, the outbox in small
 - [[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning]] — the rules events follow too
@@ -497,4 +562,5 @@ Every event is now safe in Postgres, and the relay moves each one into NATS once
 ## About this lesson
 <!-- bite: d7b10075-6483-4f6c-ada2-6c2e9ff73ecf -->
 
-**Level:** Advanced. Part 2 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), async-nats 0.53 and sqlx 0.9. Covers events as a versioned contract in a shared crate, an envelope with raw JSON data, thin and fat events, why publishing beside a commit loses or invents events, the outbox written in the same transaction through a function that only takes a transaction, where each event is written, removing the after-commit `OrderEvents` hook, and a relay with `FOR UPDATE SKIP LOCKED`, JetStream's stored acknowledgement and message ids for deduplication, tested against a real NATS.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What an event is" and everyday-picture bites, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 68, part 2 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), async-nats 0.53 and sqlx 0.9. Covers events as a versioned contract in a shared crate, an envelope with raw JSON data, thin and fat events, why publishing beside a commit loses or invents events, the outbox written in the same transaction through a function that only takes a transaction, where each event is written, removing the after-commit `OrderEvents` hook, and a relay with `FOR UPDATE SKIP LOCKED`, JetStream's stored acknowledgement and message ids for deduplication, tested against a real NATS.

@@ -4,12 +4,12 @@ id: 96a9a11e-0af4-4a6f-9051-ef7d413292bc
 
 # Splitting Out a Microservice 4: The Notifications Service
 
-**The notifications service is a second program with its own database and its own settings: it reads `order.paid` and `order.ready` from the stream, asks the API over gRPC how to reach the customer, and sends the message once.**
+The stream is full of events and the worker reads its share. But who tells Ada her food is paid for and ready — and how does that second program send each message exactly once?
 
 ## Before you start
 <!-- bite: 89fdc1e8-3a84-4a98-9e72-e4fbc21c6b5a -->
 
-You should have finished [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|part 3]]: the stream keeps every event, and `contracts::stream::consume` reads it. This part leans on lesson 8 (migrations), lesson 16 (`#[sqlx::test]` and fakes behind traits) and lesson 22 (gRPC with tonic).
+You should have finished [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|part 3]]: the stream keeps every event, and `contracts::stream::consume` reads it. This part leans on [[backend/frameworks/axum/02-the-core-backend/011-data-with-postgres-1|Data with PostgreSQL 1]] (migrations), [[backend/frameworks/axum/04-who-can-do-what/038-testing-1|Testing 1]] (`#[sqlx::test]` and fakes behind traits) and [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]] (gRPC with tonic).
 
 After this part you will be able to:
 
@@ -18,10 +18,35 @@ After this part you will be able to:
 3. Add a gRPC service to the API for another service to call, and call it with a deadline.
 4. Run the whole system and watch an event cross from one service to the other, even with one of them stopped for a while.
 
+## What the notifications service is
+<!-- bite: fe89ac16-e958-4ec4-a847-cedc6d513fc8 -->
+
+**The notifications service is a second program with its own database and its own settings: it reads `order.paid` and `order.ready` from the stream, asks the API over gRPC how to reach the customer, and sends the message once.**
+
+This is part 4, the last of the splitting-out lessons. [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Part 3]] built the stream and its readers. This part builds the second reader itself — the service Mama hired the boy for — and runs the whole system with one service stopped and started.
+
 ## Where we stopped
 <!-- bite: 5226bcfc-6e94-4e8f-bea8-24fd1d74c5a1 -->
 
 Events reach the stream once each, and the worker already reads `order.ready` for Okada. The notifications crate from part 1 still has nothing in it but its boundary test.
+
+## Think of it like this
+<!-- bite: 232a30e5-b83c-4935-9fdb-80df821796a7 -->
+
+Back to Mama's hired boy, with his own corner, his own phone and his own notebook. Mama writes "order 42 paid" on the slate by the door. The boy reads the slate, looks up who ordered 42 by asking at the counter — he has no copy of Mama's phone book, and would only lose it — sends the text, and ticks his notebook so a second reading of the same slate line sends no second text.
+
+If the boy goes home early, the slate lines wait. When he comes back he starts at his notebook's last tick, not from the beginning of the slate.
+
+**Where the picture stops working.** The boy can misread a slate line; our handler can also be interrupted between sending the text and ticking the notebook, in which case Ada gets the text twice. The notebook's tick comes after sending on purpose: a second receipt beats a lost one, and that trade is step 3.
+
+## Terms used in this part
+<!-- bite: 413fd6a7-2ee1-4c23-a1bc-55e0d8f6ab94 -->
+
+1. **Sent record**: This is a row in notifications' own `sent_notifications` table, keyed by the event id and the kind of message. It is how the handler knows a message already went out.
+2. **Idempotent handler**: This is a handler that is safe when the same event arrives twice: the second arrival changes nothing, because the sent record is already there.
+3. **Lazy connection**: This is a gRPC channel made with `connect_lazy()`: it connects on first use and reconnects by itself, so the service can start while the API is still down.
+
+(The durable consumer and its ack, nak and term answers are [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Splitting Out a Microservice 3]]' terms.)
 
 ## Step 1: the crate
 <!-- bite: 327440e8-e81c-4dde-b05a-fcccb1413b6c -->
@@ -171,14 +196,14 @@ impl Sent {
 ## Step 2: asking the API
 <!-- bite: b68396ce-89d6-46ff-a595-e8efa2554e81 -->
 
-Notifications needs a customer's email and phone number, which belong to the API. It asks over gRPC, with a second service beside lesson 22's `MenuService`. `proto/mamaput/customers/v1/customers.proto`:
+Notifications needs a customer's email and phone number, which belong to the API. It asks over gRPC, with a second service beside [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]]' `MenuService`. `proto/mamaput/customers/v1/customers.proto`:
 
 ```proto
 syntax = "proto3";
 
 package mamaput.customers.v1;
 
-// Contact details, for Mama Put's own services. Personal data: callers must be allowed (lesson 30).
+// Contact details, for Mama Put's own services. Personal data: callers must be allowed (Authorization 1).
 service CustomersService {
   // How to reach one customer. NOT_FOUND if there's no such customer.
   rpc GetContact(GetContactRequest) returns (GetContactResponse);
@@ -221,9 +246,9 @@ impl CustomersService for CustomersApi {
 
 `grpc::serve` takes it as a second service, beside the menu, with its own health status. A test in `tests/grpc.rs` asks for Ada's contact over a real connection, and for customer 999 (`NotFound`).
 
-`GetContact` hands personal data to anyone who can reach port 50051. On `127.0.0.1` that's only programs on the same machine, but that won't last, and it's the first thing lesson 33 fixes, with service-to-service authentication.
+`GetContact` hands personal data to anyone who can reach port 50051. On `127.0.0.1` that's only programs on the same machine, but that won't last, and it's the first thing Calling Other Services Safely 3 fixes, with service-to-service authentication.
 
-On notifications' side, `build.rs` generates **clients only** (`build_server(false)`) from the same `.proto` files, in `../proto`. The `.proto` files are the contract; each crate generates the half it needs. `src/api.rs` wraps them in two small traits, so the handlers can be tested with fakes (lesson 5):
+On notifications' side, `build.rs` generates **clients only** (`build_server(false)`) from the same `.proto` files, in `../proto`. The `.proto` files are the contract; each crate generates the half it needs. `src/api.rs` wraps them in two small traits, so the handlers can be tested with fakes ([[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]]):
 
 ```rust
 /// How to reach a customer.
@@ -269,7 +294,7 @@ impl Customers for GrpcApi {
 }
 ```
 
-1. **500 ms per call**, with `set_timeout`, lesson 22's deadline. The API answers in milliseconds, or it isn't answering.
+1. **500 ms per call**, with `set_timeout`, [[backend/frameworks/axum/06-other-ways-to-talk/059-grpc-2|gRPC 2]]' deadline. The API answers in milliseconds, or it isn't answering.
 2. **`NotFound` is `Skip`**: a customer who deleted their account won't come back.
 3. **Anything else is `Retry`**: the API is down, restarting, or slow; it will be back.
 
@@ -347,12 +372,12 @@ impl Handlers {
 4. **Contact details come from the API, at the moment of sending**: never from the event, never from a copy kept here.
 5. **If the API is unreachable, the handler returns `Retry`.** The customer gets the receipt a little late. **That's the whole point of the split:** the API being down for a minute delays texts; texts being broken never delays orders.
 
-The receipt says "2 × Jollof rice", so it asks the menu too, over lesson 22's `GetDish`. A dish taken off the menu since gives an empty name, and the receipt still goes, without it.
+The receipt says "2 × Jollof rice", so it asks the menu too, over [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]]' `GetDish`. A dish taken off the menu since gives an empty name, and the receipt still goes, without it.
 
 ## Step 4: the program
 <!-- bite: 590dfbfd-2a32-4ff2-aac4-e1e47ae6c3d8 -->
 
-`src/main.rs`, the same shape as the API's `main` since lesson 5, building its own world:
+`src/main.rs`, the same shape as the API's `main` since [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]], building its own world:
 
 ```rust
 #[tokio::main]
@@ -442,9 +467,9 @@ cd notifications && cargo run      # the notifications service, with its own .en
 Error: VersionMissing(3)
 ```
 
-dotenvy never overrides a variable that's already set, so notifications got the **API's** `DATABASE_URL`, connected to the API's database, found 14 migrations it had never heard of, and refused to go on. That refusal is sqlx's migrator doing its job: it won't run against a database whose history doesn't match its own. The fix was not exporting the API's settings; lesson 38 gives each service its own settings in its own container, where this can't happen.
+dotenvy never overrides a variable that's already set, so notifications got the **API's** `DATABASE_URL`, connected to the API's database, found 14 migrations it had never heard of, and refused to go on. That refusal is sqlx's migrator doing its job: it won't run against a database whose history doesn't match its own. The fix was not exporting the API's settings; Production Config and Docker 3 gives each service its own settings in its own container, where this can't happen.
 
-Then Tola (a customer, with a phone number) orders, and Paystack's signed webhook pays for it, as in lesson 17. Notifications' log, within a second:
+Then Tola (a customer, with a phone number) orders, and Paystack's signed webhook pays for it, as in [[backend/frameworks/axum/05-what-real-products-need/041-payments-and-webhooks-2|Payments and Webhooks 2]]. Notifications' log, within a second:
 
 ```text
 INFO notifications::providers: email (not really sent) to="tola@example.com" subject="Mama Put receipt for order 15" text="Thank you, Tola! 1 × Moi moi, ₦700.00."
@@ -470,6 +495,8 @@ Now **stop notifications** (Ctrl+C), pay for two more orders, and start it again
 ```
 
 The API never noticed notifications was gone: both webhooks were answered `200`, both events waited in the stream, and the durable consumer `notifications` remembered where it had stopped.
+
+![Notifications stopped while orders 18, 19 and 20 are paid, so the stream keeps their events; when it starts, its durable consumer continues from where it stopped and each order sends one receipt; order 18 arriving a second time sends nothing because its sent record already exists](../../../images/ax-notifications-catchup.svg)
 
 The kitchen marks order 20 ready. Notifications:
 
@@ -559,27 +586,71 @@ mama-put/
 ## Check your understanding
 <!-- bite: 839c1b9c-ac3d-4df7-9723-903e919ed546 -->
 
-1. Follow a payment from Paystack's webhook to Ada's receipt, naming each step and what happens if a process crashes right after it.
-2. Notifications is stopped while two orders are paid. What happens when it starts again, and why?
-3. The SMS provider is down for ten minutes. What happens to `order.ready` events, and to the API?
-4. Why does notifications ask the API for Ada's email instead of reading it from the event, or keeping a copy?
-5. Why did notifications' query checks first run against the API's database, and how does `sqlx.toml` fix it?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="438f8b61" -->
+   Follow a payment from Paystack's webhook to Ada's receipt, naming each step and what happens if a process crashes right after it.
 
-1. The webhook reaches `settle`; `mark_succeeded` updates the payment and the order and writes `order.paid` to the outbox in one transaction (a crash before `COMMIT` changes nothing, and Paystack sends the webhook again). The relay publishes it and marks it published (a crash before its `COMMIT` means it's published again, and JetStream drops the copy). The `notifications` reader gets it; the handler asks the API for Ada's contact, sends the email and records it (a crash before the answer means it comes again: `was_sent` catches it if `record` ran, otherwise Ada gets a second receipt), and then it's acked.
-2. The stream kept both events, and the durable consumer `notifications` remembers it hasn't finished them. When it starts, it reads from where it stopped, and both receipts go out.
-3. `ready_text` fails to send, returns `Retry`, and the reader naks each event with a growing delay until the provider is back; then they're sent and acked. The API doesn't notice: it wrote its events and carried on.
-4. Events are stored and read by every reader, so personal details don't belong in them, and a copy kept by notifications would go stale when Ada changes her email. Asking at the moment of sending is always right.
-5. sqlx reads `.env` files from the crate's folder up to the workspace root, and the last one wins: the root's, which is the API's. `sqlx.toml` makes this crate's checks read `NOTIFICATIONS_DATABASE_URL` instead, which only notifications' own `.env` sets.
+   <details><summary>Answer</summary>
 
-</details>
+   The webhook reaches `settle`; `mark_succeeded` updates the payment and the order and writes `order.paid` to the outbox in one transaction (a crash before `COMMIT` changes nothing, and Paystack sends the webhook again). The relay publishes it and marks it published (a crash before its `COMMIT` means it's published again, and JetStream drops the copy). The `notifications` reader gets it; the handler asks the API for Ada's contact, sends the email and records it (a crash before the answer means it comes again: `was_sent` catches it if `record` ran, otherwise Ada gets a second receipt), and then it's acked.
+
+   </details>
+
+2. <!-- q: open id="92495734" -->
+   Notifications is stopped while two orders are paid. What happens when it starts again, and why?
+
+   <details><summary>Answer</summary>
+
+   The stream kept both events, and the durable consumer `notifications` remembers it hasn't finished them. When it starts, it reads from where it stopped, and both receipts go out.
+
+   </details>
+
+3. <!-- q: open id="c0aea366" -->
+   The SMS provider is down for ten minutes. What happens to `order.ready` events, and to the API?
+
+   <details><summary>Answer</summary>
+
+   `ready_text` fails to send, returns `Retry`, and the reader naks each event with a growing delay until the provider is back; then they're sent and acked. The API doesn't notice: it wrote its events and carried on.
+
+   </details>
+
+4. <!-- q: mcq id="161f42c7" -->
+   Why does notifications ask the API for Ada's email instead of reading it from the event, or keeping a copy?
+
+   - [x] Events are stored and read by every reader, and a kept copy goes stale when Ada changes her email; asking at the moment of sending is always right
+   - [ ] The event does not have room for an email address
+   - [ ] The API charges per question, so copies are cheaper
+   - [ ] Email addresses are too long for Postgres
+
+   <details><summary>Answer</summary>
+
+   Events are stored and read by every reader, so personal details don't belong in them, and a copy kept by notifications would go stale when Ada changes her email. Asking at the moment of sending is always right.
+
+   </details>
+
+5. <!-- q: open id="e5b26598" -->
+   Why did notifications' query checks first run against the API's database, and how does `sqlx.toml` fix it?
+
+   <details><summary>Answer</summary>
+
+   sqlx reads `.env` files from the crate's folder up to the workspace root, and the last one wins: the root's, which is the API's. `sqlx.toml` makes this crate's checks read `NOTIFICATIONS_DATABASE_URL` instead, which only notifications' own `.env` sets.
+
+   </details>
+
+6. <!-- q: exact id="b0a726e2" answer="500" -->
+   `GrpcApi` gives every call to the API a deadline. How many milliseconds is it?
+
+   <details><summary>Answer</summary>
+
+   500 ms. `GetContact` normally answers in milliseconds, so 500 ms is generous room — and a hard ceiling on how long one event can hold the reader up.
+
+   </details>
 
 ## Practice
 <!-- bite: 5924cdfe-8eeb-4df0-83b0-8c62cf57ecd6 -->
 
-1. Move lesson 18's reminders about unpaid orders into notifications. Which event starts the clock, and how would notifications wait 15 minutes? (Hint: a delayed `Nak` is one way; a table of its own is another. Which survives a restart?)
+1. Move [[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]]' reminders about unpaid orders into notifications. Which event starts the clock, and how would notifications wait 15 minutes? (Hint: a delayed `Nak` is one way; a table of its own is another. Which survives a restart?)
 2. Add a way for customers to turn texts off: who owns that setting, and how does the app reach it?
 3. Make a crash between sending and recording happen (return early after `mailer.send`), and see the duplicate receipt. Then check whether a real email provider you know accepts an idempotency key.
 
@@ -590,12 +661,15 @@ mama-put/
 
 Okay!!!!! Mama Put is two services now. The API owns orders and payments and says what happened; the notifications service listens and tells customers. They share a contracts crate and the `.proto` files, and nothing else: not code (Cargo, and a test, make sure), not a database (a Postgres user makes sure). The outbox means an event can't be lost or invented, the message id means a crash doesn't double it, and the reader means a broken SMS provider makes texts late and nothing else.
 
-But look at `GrpcApi::contact`: notifications calls the API, and the API might be slow, or down, or deploying. A 500 ms deadline helps, but what if every call times out for a minute? Which calls are safe to retry, and how many times? And right now anything that can reach port 50051 can ask for a customer's phone number. Calling other services safely is a skill of its own. That's the next lesson.
+But look at what is carrying all this: one broker, JetStream, chosen in [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|part 1]] almost by accident. Its readers retry with growing delays and drop what can never work, because we built that into `contracts::stream::consume`. What would a broker built for messages — RabbitMQ, with waiting rooms and dead letters as settings — give us instead? And what does Kafka's partitions buy that JetStream's stream does not? That is Message Brokers 1 and 2, next. After them, Calling Other Services Safely takes up `GrpcApi::contact` itself: the API might be slow, or down, or deploying, and right now anything that can reach port 50051 can ask for a customer's phone number.
+
+**Next:** [[backend/frameworks/axum/07-more-than-one-service/071-message-brokers-1|Message Brokers 1: RabbitMQ, Retries and Dead Letters]]. One interface for the bus, publisher confirms, retries that wait, and dead letters.
 
 ## Related
 <!-- bite: c43eb9e8-bb2e-4660-8c4f-c6142c4e51ab -->
 
-- [[backend/frameworks/axum/07-more-than-one-service/073-calling-services-safely-1|Next: Calling Services Safely 1: Deadlines, Retries and the Breaker]]
+- [[backend/frameworks/axum/07-more-than-one-service/071-message-brokers-1|Next: Message Brokers 1: RabbitMQ, Retries and Dead Letters]]
+- [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Previous: Splitting Out a Microservice 3]]
 - [[backend/frameworks/net-http/07-more-than-one-service/061-splitting-out-a-microservice-1|The same topic in net/http]] — one Go module, and a hand-written consumer
 - [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC]] — the contract notifications calls the API through
 - [[backend/frameworks/axum/04-who-can-do-what/038-testing-1|Testing]] — fakes behind traits, and `#[sqlx::test]`
@@ -603,4 +677,5 @@ But look at `GrpcApi::contact`: notifications calls the API, and the API might b
 ## About this lesson
 <!-- bite: 286fc68a-8720-4f4c-926f-f7b6bb9c1f5c -->
 
-**Level:** Advanced. Part 4 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), async-nats 0.53, sqlx 0.9 and tonic 0.14. Covers a second service crate with its own database, migrations and settings, sqlx's `.env` order and `sqlx.toml`, idempotent handlers that record what they sent, retry versus skip, a `CustomersService` on the API with only what a message needs, generated gRPC clients with deadlines and a lazy connection, console providers for development, handler tests with fakes and a real database, and the whole system running with one service stopped and started again.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What the notifications service is", everyday-picture and terms bites, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` hand-off repointed to Message Brokers 1 and Previous added, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 70, part 4 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), async-nats 0.53, sqlx 0.9 and tonic 0.14. Covers a second service crate with its own database, migrations and settings, sqlx's `.env` order and `sqlx.toml`, idempotent handlers that record what they sent, retry versus skip, a `CustomersService` on the API with only what a message needs, generated gRPC clients with deadlines and a lazy connection, console providers for development, handler tests with fakes and a real database, and the whole system running with one service stopped and started again.

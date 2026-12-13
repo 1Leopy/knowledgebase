@@ -4,12 +4,12 @@ id: dc8da687-8717-4b08-a339-22b3a272bcf1
 
 # Splitting Out a Microservice 1: Should You, and Where the Line Goes
 
-**A microservice is a small program that does one job for the system, owns its own data, and talks to the other programs only through messages and APIs, never by reaching into their code or their database.**
+Ada's receipt was late because an SMS provider had a bad hour — in the same worker that sends Okada Riders their webhooks. When is a second program worth it, and where should the line go?
 
 ## Before you start
 <!-- bite: afb648a4-af24-4304-ace2-f0fa332e0ac6 -->
 
-You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/066-mcp-in-production-5|MCP in Production 5]], the end of the REST, GraphQL, gRPC and MCP lessons. This topic leans on lesson 17 (`settle` and its transaction), lesson 18 (jobs added inside a transaction, and jobs safe to run twice) and lesson 22 (the gRPC contract).
+You should have finished [[backend/frameworks/axum/06-other-ways-to-talk/066-mcp-in-production-5|MCP in Production 5]], the end of the REST, GraphQL, gRPC and MCP lessons. This topic leans on [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] (`settle` and its transaction), [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] (jobs added inside a transaction, and jobs safe to run twice) and [[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]] (the gRPC contract).
 
 This topic is big, so it comes in four parts:
 
@@ -27,6 +27,13 @@ After this part you will be able to:
 3. Make the boundary between two services something the compiler checks, and test it.
 4. Give a service its own database, with a user that can't reach anyone else's.
 
+## What a microservice is
+<!-- bite: 1e609c02-15f6-4bd9-a2d7-99a2d7970f31 -->
+
+**A microservice is a small program that does one job for the system, owns its own data, and talks to the other programs only through messages and APIs, never by reaching into their code or their database.**
+
+This is part 1 of 4 on splitting out a microservice. This part decides whether to split at all, makes the boundary a Cargo workspace the compiler checks, and gives the new service a database of its own. [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Splitting Out a Microservice 2]] adds the events and the outbox, part 3 the stream and its readers, and [[backend/frameworks/axum/07-more-than-one-service/070-splitting-out-a-microservice-4|Splitting Out a Microservice 4]] builds the notifications service itself.
+
 ## What to install
 <!-- bite: f7565962-ec16-4e64-a059-f5146c6f7fc3 -->
 
@@ -39,18 +46,18 @@ docker run -d --name mamaput-nats -p 4222:4222 -p 8222:8222 nats:2-alpine -js -m
 1. **`-js`** switches on **JetStream**, NATS's storage. Without it, NATS passes messages on and forgets them; with it, messages are kept in streams until every reader has handled them.
 2. **`-m 8222`** opens a small monitoring page at `http://localhost:8222`, handy for seeing streams and readers.
 
-Lesson 38 moves it into Docker Compose with everything else. The Rust client, **async-nats**, is added to each crate that needs it in parts 2 and 4.
+Production Config and Docker 3 moves it into Docker Compose with everything else. The Rust client, **async-nats**, is added to each crate that needs it in parts 2 and 4.
 
 ## Where we stopped
 <!-- bite: 9f7d61d6-47d9-4368-ae97-622fbef27bcb -->
 
 Look at everything the API does to talk to customers:
 
-1. Receipt emails (lesson 18), from the worker, through an email provider with its own key.
-2. Reminders about unpaid orders (lesson 18).
+1. Receipt emails ([[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]]), from the worker, through an email provider with its own key.
+2. Reminders about unpaid orders ([[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]]).
 3. Soon: a text when the order is ready, through an SMS provider, with another key.
 
-And look at what happened last Tuesday (pretend). The SMS provider was slow for an hour. The worker's receipts queue filled up with retries, the worker spent its time waiting on it, and lesson 17's webhooks to Okada Riders, in the same worker, went out late. One provider's bad hour reached our delivery partner.
+And look at what happened last Tuesday (pretend). The SMS provider was slow for an hour. The worker's receipts queue filled up with retries, the worker spent its time waiting on it, and [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]]' webhooks to Okada Riders, in the same worker, went out late. One provider's bad hour reached our delivery partner.
 
 Also, Mama has hired someone to look after customer messages: the wording, which messages to send when. Every small change to a message means deploying the *whole* API, payments and all.
 
@@ -87,10 +94,10 @@ Microservices are fashionable, and many teams regret them. Be honest about the c
 | A failure in one service stays there | Every call between services can fail, be slow, or arrive twice |
 | Each service deploys on its own | Changes that span services need careful ordering (versions, both shapes for a while) |
 | Each service keeps its own secrets and data | Data is in several places; a "join" across services means network calls |
-| Teams can own their service | Debugging means following one request through several programs (lesson 36) |
+| Teams can own their service | Debugging means following one request through several programs (Observability 1) |
 | Scale only the busy part | More to run, watch, secure and pay for |
 
-The usual good advice is **"monolith first"**: build one well-structured program, with modules that only talk through small traits (lessons 4 and 5), and split only when a real reason appears. Our modules already declare what they need from each other as traits, so much of the cutting is done.
+The usual good advice is **"monolith first"**: build one well-structured program, with modules that only talk through small traits ([[backend/frameworks/axum/02-the-core-backend/005-structuring-an-axum-service|Structuring an Axum Service]] and [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]]), and split only when a real reason appears. Our modules already declare what they need from each other as traits, so much of the cutting is done.
 
 Mama Put, honestly, could stay one program for years. We're splitting notifications to learn how, and because it's the classic **good first candidate**:
 
@@ -123,7 +130,7 @@ edition = "2024"
 mama-put/
 ├── Cargo.toml              ← the API's package, and the workspace's list of members
 ├── Cargo.lock · target/    ← one of each, shared by every crate
-├── src/ · tests/ · migrations/ · proto/      ← the API, as since lesson 1
+├── src/ · tests/ · migrations/ · proto/      ← the API, as since Your First Axum Server
 ├── contracts/              ← NEW: event names and shapes, and how to read the stream
 └── notifications/          ← NEW: the notifications service: its own code, settings and database
 ```
@@ -131,7 +138,7 @@ mama-put/
 1. **`members`** lists the other crates. The root package is a member without being listed.
 2. **One `Cargo.lock`** means every crate uses the same version of each dependency. For one small team, that's a gift.
 3. **Commands take `-p`**: `cargo build -p notifications`, `cargo test -p contracts`. `cargo test --workspace` runs everything.
-4. **Each crate builds its own program.** `cargo build` makes `target/debug/mama-put`, `target/debug/worker` and `target/debug/notifications`, three programs that run as three processes, and in lesson 38, in three containers.
+4. **Each crate builds its own program.** `cargo build` makes `target/debug/mama-put`, `target/debug/worker` and `target/debug/notifications`, three programs that run as three processes, and in Production Config and Docker 3, in three containers.
 
 The API still depends on `contracts`, by path, at the top of its dependencies:
 
@@ -151,6 +158,8 @@ use mama_put::orders::Order;
 ```
 
 isn't a style problem; it doesn't compile. The compiler answers that there's no crate called `mama_put`. Nobody can tie the two services' code together by accident.
+
+![The Cargo workspace boundary: the API crate mama-put and the notifications crate both depend on the contracts crate and on nothing of each other's, contracts depends on neither service, and the dashed arrow from notifications to the API is marked never, because it does not compile and a cargo tree test refuses the dependency itself](../../../images/ax-workspace-boundary.svg)
 
 Someone *could* still do it on purpose, by adding the API to notifications' `Cargo.toml`, "just to reuse the `Order` type". Then any change to the API's code would change notifications too, and the two could never be deployed apart again. So one test guards the dependency list itself. `notifications/tests/boundary.rs`:
 
@@ -185,7 +194,7 @@ the notifications service depends on the API: ["mama-put v0.1.0 (/home/you/mama-
 test result: FAILED. 0 passed; 1 failed
 ```
 
-Removed again, it passes. Lesson 39's pipeline runs it on every change. That's lesson 4's one-way rule, written down where the computer checks it.
+Removed again, it passes. CI and Deployment 1's pipeline runs it on every change. That's [[backend/frameworks/axum/02-the-core-backend/005-structuring-an-axum-service|Structuring an Axum Service]]' one-way rule, written down where the computer checks it.
 
 `contracts` is the one crate both may use, and it must stay small and neutral: it depends on neither service. If it ever needed the API's `Kobo` type, it would have to depend on the API, and the boundary would be gone. So it uses plain `i64` for money (part 2).
 
@@ -218,7 +227,7 @@ psql: error: connection to server at "localhost" (::1), port 5544 failed: FATAL:
 DETAIL:  User does not have CONNECT privilege.
 ```
 
-Lesson 38 puts these lines in the setup script Docker Compose runs.
+Production Config and Docker 3 puts these lines in the setup script Docker Compose runs.
 
 The notifications database will hold:
 
@@ -258,20 +267,71 @@ mama-put/
 ## Check your understanding
 <!-- bite: 66d676d3-7f41-4d41-bf3e-ff2f0a8411db -->
 
-1. Why is notifications a good first service to split out, and payments a bad one?
-2. What stops the notifications code using the API's `Order` type, and what does the boundary test add to that?
-3. Why mustn't `contracts` use the API's `Kobo` type?
-4. Why does each service get its own database, and what does `REVOKE CONNECT … FROM PUBLIC` change?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: mcq id="ffc6766c" -->
+   Why is notifications a good first service to split out, and payments a bad one?
 
-1. Nothing waits for notifications: a receipt a minute late is fine, it has clear edges, and its outside providers fail in ways we want kept away from orders. Payments is needed in the middle of placing and paying for an order, so splitting it would turn the main flow into network calls that can fail.
-2. Cargo: the notifications crate doesn't list the API as a dependency, so `use mama_put::…` doesn't compile. The test stops someone adding that dependency, by checking `cargo tree` for `mama-put`.
-3. Because `contracts` would then depend on the API, and every crate that uses `contracts`, notifications included, would depend on the API too. The boundary would be gone.
-4. A shared table is a hidden contract: changing it in one service breaks the other without warning. Revoking `CONNECT` from `PUBLIC` means a user can only connect to the databases it's been given, so the notifications user can't even open the API's.
+   - [x] Nothing waits for notifications: a receipt a minute late is fine, it has clear edges, and its providers fail in ways we want kept away from orders; payments sits in the middle of placing an order, so splitting it makes network calls out of the main flow
+   - [ ] Notifications is the biggest part of the API, and payments is the smallest
+   - [ ] Notifications needs a database of its own for legal reasons, and payments does not
+   - [ ] An SMS provider was slow once, and payments has never failed
 
-</details>
+   <details><summary>Answer</summary>
+
+   Nothing waits for notifications: a receipt a minute late is fine, it has clear edges, and its outside providers fail in ways we want kept away from orders. Payments is needed in the middle of placing and paying for an order, so splitting it would turn the main flow into network calls that can fail.
+
+   </details>
+
+2. <!-- q: open id="544cb80d" -->
+   What stops the notifications code using the API's `Order` type, and what does the boundary test add to that?
+
+   <details><summary>Answer</summary>
+
+   Cargo: the notifications crate doesn't list the API as a dependency, so `use mama_put::…` doesn't compile. The test stops someone adding that dependency, by checking `cargo tree` for `mama-put`.
+
+   </details>
+
+3. <!-- q: open id="31214de1" -->
+   Why mustn't `contracts` use the API's `Kobo` type?
+
+   <details><summary>Answer</summary>
+
+   Because `contracts` would then depend on the API, and every crate that uses `contracts`, notifications included, would depend on the API too. The boundary would be gone.
+
+   </details>
+
+4. <!-- q: open id="15e37210" -->
+   Why does each service get its own database, and what does `REVOKE CONNECT … FROM PUBLIC` change?
+
+   <details><summary>Answer</summary>
+
+   A shared table is a hidden contract: changing it in one service breaks the other without warning. Revoking `CONNECT` from `PUBLIC` means a user can only connect to the databases it's been given, so the notifications user can't even open the API's.
+
+   </details>
+
+5. <!-- q: mcq id="27c5196a" -->
+   Someone adds `mama-put = { path = ".." }` to notifications' dependencies "just to reuse the `Order` type". What happens first?
+
+   - [ ] Notifications now fails to compile every time it is built
+   - [x] The boundary test fails, naming `mama-put` in notifications' dependency tree
+   - [ ] The API's database refuses the notifications user
+   - [ ] Cargo silently removes the contracts crate
+
+   <details><summary>Answer</summary>
+
+   The boundary test fails: `notifications_does_not_depend_on_the_api` runs `cargo tree` and finds a `mama-put` line. The code would compile — that is exactly the accident the test exists to refuse.
+
+   </details>
+
+6. <!-- q: exact id="0fa02a62" answer="3" -->
+   At this point in the project, `cargo build --workspace` (the API root package, `contracts`, and `notifications`) makes how many runnable programs?
+
+   <details><summary>Answer</summary>
+
+   Three executables: `mama-put` and `worker` from the root API package (the worker is already there since Background Jobs 1), and `notifications`. `contracts` is a library crate and builds no program.
+
+   </details>
 
 ## Practice
 <!-- bite: c432fad1-bb8a-4330-a049-8226f894f161 -->
@@ -287,14 +347,18 @@ mama-put/
 
 There's a line now: two crates that can't reach into each other, and two databases that can't either. But the API still has to tell notifications when an order is paid, and the obvious way ("after the commit, send a message") can lose that news or invent it. Part 2 builds the outbox, so "the order is paid" and "tell everyone it's paid" can never come apart.
 
+**Next:** [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Splitting Out a Microservice 2: Events and the Outbox]].
+
 ## Related
 <!-- bite: c911581a-8af7-4832-8c46-2599789c8aeb -->
 
 - [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Next: Splitting Out a Microservice 2: Events and the Outbox]]
+- [[backend/frameworks/axum/06-other-ways-to-talk/066-mcp-in-production-5|Previous: MCP in Production 5]]
 - [[backend/frameworks/net-http/07-more-than-one-service/061-splitting-out-a-microservice-1|The same topic in net/http]] — one Go module, and an import test with `go list -deps`
 - [[backend/frameworks/axum/02-the-core-backend/005-structuring-an-axum-service|Structuring an Axum Service]] — the one-way rule this makes into a crate boundary
 
 ## About this lesson
 <!-- bite: 09c9264e-583d-4586-a2c3-71a7929c645b -->
 
-**Level:** Advanced. Part 1 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), NATS Server 2.10 or later with JetStream on. Covers when to split a service and good first candidates, a Cargo workspace with the API as its root package, a boundary the compiler enforces and a `cargo tree` test that guards it, a neutral contracts crate, and a private database per service with `REVOKE CONNECT`.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What a microservice is" bite, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 67, part 1 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), NATS Server 2.10 or later with JetStream on. Covers when to split a service and good first candidates, a Cargo workspace with the API as its root package, a boundary the compiler enforces and a `cargo tree` test that guards it, a neutral contracts crate, and a private database per service with `REVOKE CONNECT`.

@@ -4,12 +4,12 @@ id: c9123392-80b3-435c-a0ec-6911aa5b8651
 
 # Calling Other Services Safely 3: Who's Calling?
 
-**Service-to-service authentication means every call between our services carries proof of which service sent it, and the receiving service checks that proof, and what that service may ask for, before anything else runs.**
+`GetContact` hands out customers' phone numbers, and right now it answers anyone who can reach port 50051. How does the API know the caller really is notifications — and what may it ask for?
 
 ## Before you start
 <!-- bite: 07256339-cba3-4be0-a318-e8b405bcc51a -->
 
-You should have finished [[backend/frameworks/axum/07-more-than-one-service/073-calling-services-safely-1|part 1]]: notifications calls the API with deadlines, retries and a breaker. This part leans on lesson 12 (JWTs with the algorithm pinned), lesson 13 (a policy with default deny, and a test that every action has a rule) and lesson 24 (checking tokens from someone else's keys).
+You should have finished [[backend/frameworks/axum/07-more-than-one-service/073-calling-services-safely-1|part 1]]: notifications calls the API with deadlines, retries and a breaker. This part leans on [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] (JWTs with the algorithm pinned), [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]] (a policy with default deny, and a test that every action has a rule) and [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|MCP in Production 1]] (checking tokens from someone else's keys).
 
 After this part you will be able to:
 
@@ -19,12 +19,28 @@ After this part you will be able to:
 4. Prove with a test that every gRPC method has a rule.
 5. Say what TLS adds, and apply the same habits to plain HTTP calls.
 
+## What service authentication is
+<!-- bite: c68c7cf2-9d69-4b09-8242-f1b91a3ba506 -->
+
+**Service-to-service authentication means every call between our services carries proof of which service sent it, and the receiving service checks that proof, and what that service may ask for, before anything else runs.**
+
+This is part 3, the last of the calling-safely lessons. [[backend/frameworks/axum/07-more-than-one-service/073-calling-services-safely-1|Part 1]] bounded every call with a deadline and careful retries, and [[backend/frameworks/axum/07-more-than-one-service/074-calling-services-safely-2|part 2]] added the breaker and fallbacks. This part proves who's calling, per method, with default deny.
+
 ## Where we stopped
 <!-- bite: 150d7cad-e573-40eb-9dd1-c89a8e9af0e0 -->
 
-`GetContact` returns personal data, and right now it trusts anyone who can reach port 50051. On `127.0.0.1` that's only programs on the same machine. But lesson 38 puts each service in its own container on a shared network, and then "the internal network" is anything that gets into any container. One compromised container, one misconfigured firewall, one curious engineer, and every customer's contact details walk out.
+`GetContact` returns personal data, and right now it trusts anyone who can reach port 50051. On `127.0.0.1` that's only programs on the same machine. But Production Config and Docker 3 puts each service in its own container on a shared network, and then "the internal network" is anything that gets into any container. One compromised container, one misconfigured firewall, one curious engineer, and every customer's contact details walk out.
 
-The API needs to know **which service** is calling and **what it's allowed to do**. The same idea as users (lessons 12 and 13), for programs.
+The API needs to know **which service** is calling and **what it's allowed to do**. The same idea as users ([[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] and [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]), for programs.
+
+## Think of it like this
+<!-- bite: feb50658-161c-4c98-aeaa-24de66318ada -->
+
+Think of a clinic cabinet with different locks. The nurse who stocks the shelves has a key with her name cut into it, and the cabinet itself only checks that the key fits its lock and that this nurse is allowed that shelf. She signs for what she takes in a book at the door.
+
+Our services are the clinic. Each service holds a private key that never leaves it — its own cut key. Every call carries a short note signed with that key, saying who is calling and what it may ask for, good for two minutes. The API holds only the public halves, checks the signature and the scope for the exact method being called, and writes down who asked.
+
+**Where the picture stops working.** A physical key can be copied in a market. A private key can only be copied by reading the file, which is why it never leaves its service, never goes in git, and why a stolen note is useless in two minutes.
 
 ## Terms used in this part
 <!-- bite: 75b5103e-066f-49fd-8903-57fcd5b563a6 -->
@@ -142,7 +158,7 @@ Where should the check go? tonic has server interceptors too, but an interceptor
 
 ```rust
 /// Every gRPC method, and the scope a caller needs for it. `""`: no token needed. A method that
-/// isn't here is refused: lesson 13's default deny, for programs.
+/// isn't here is refused: Authorization 1's default deny, for programs.
 pub const RULES: &[(&str, &str)] = &[
     ("/mamaput.customers.v1.CustomersService/GetContact", READ_CONTACT),
     ("/mamaput.menu.v1.MenuService/GetDish", READ_MENU),
@@ -150,7 +166,7 @@ pub const RULES: &[(&str, &str)] = &[
     ("/mamaput.menu.v1.MenuService/WatchPortions", READ_MENU),
     ("/grpc.health.v1.Health/Check", ""),
     ("/grpc.health.v1.Health/Watch", ""),
-    // Only served while developing (lesson 22), for grpcurl.
+    // Only served while developing (gRPC 1), for grpcurl.
     ("/grpc.reflection.v1.ServerReflection/ServerReflectionInfo", ""),
 ];
 
@@ -242,10 +258,10 @@ What this gives us:
 
 1. **Only services we know** (whose public key is in the API's settings) can call at all.
 2. **Each service only does what it's allowed.** Notifications has `customers:read-contact` and `menu:read`. A future reporting service might get `menu:read` only, and asking for a contact gives `PERMISSION_DENIED`.
-3. **A method with no rule is refused.** Lesson 13's default deny, again. Add an RPC to a `.proto` and forget its rule, and it's closed, not open.
+3. **A method with no rule is refused.** [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' default deny, again. Add an RPC to a `.proto` and forget its rule, and it's closed, not open.
 4. **Tokens are short-lived**, so a stolen token is useless in minutes.
 5. **The private key never leaves its service.** The API holds only public keys, which can't sign anything. If the API were broken into, the attacker still couldn't pretend to be notifications.
-6. **Audience again** (lessons 12 and 24): a token for `mama-put-api` can't be replayed at some other service.
+6. **Audience again** ([[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] and [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|MCP in Production 1]]): a token for `mama-put-api` can't be replayed at some other service.
 7. **The caller reaches the handler.** `ServiceCaller` goes into the request's extensions, and tonic hands those to the handler. `CustomersApi` logs it:
 
 ```rust
@@ -287,7 +303,7 @@ To change a key: add the new public key to the API under a second name (`notific
 ## Step 4: every method has a rule
 <!-- bite: e1ee5669-614a-46cb-a328-0bf011f73da3 -->
 
-Default deny keeps a forgotten method closed. A test makes the gap *visible*, before someone wonders why their new call is refused. Every gRPC service compiles to a descriptor set (lesson 22 kept ours for reflection), which lists every service and method. In `tests/grpc.rs`:
+Default deny keeps a forgotten method closed. A test makes the gap *visible*, before someone wonders why their new call is refused. Every gRPC service compiles to a descriptor set ([[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]] kept ours for reflection), which lists every service and method. In `tests/grpc.rs`:
 
 ```rust
 /// Every method the server offers has a rule, and every rule is for a real method. A method added
@@ -321,7 +337,7 @@ thread 'every_grpc_method_has_a_rule' panicked at tests/grpc.rs:206:9:
 no rule for /mamaput.menu.v1.MenuService/WatchPortions
 ```
 
-It's lesson 13's "every action has a rule" test, for programs.
+It's [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]' "every action has a rule" test, for programs.
 
 And the refusals, through a real connection:
 
@@ -348,10 +364,12 @@ async fn only_our_services_with_the_right_scope_get_in(pool: PgPool) {
 
 No token, someone else's key, a service we don't know, and an expired token are all `UNAUTHENTICATED` with the same plain message; a good token without the scope is `PERMISSION_DENIED`. The health check still needs no token (its test connects without one). The other gRPC tests now sign as notifications, with a key made for the tests in `tests/keys/`.
 
+![The service-token outcomes at the API's gRPC door: no token, someone else's key, an unknown service and an expired token are all UNAUTHENTICATED; a good token with only the menu scope asking for contacts is PERMISSION_DENIED; a good token with the right scope is OK; and the key id only chooses which public key checks, so a forged kid still fails the signature](../../../images/ax-service-tokens.svg)
+
 ## Step 5: trying it
 <!-- bite: 7a32542c-edf3-4e47-80c1-94e5790a0a98 -->
 
-Lesson 22's example client is a service too now, so it signs with notifications' development key (`examples/menu_client.rs`):
+[[backend/frameworks/axum/06-other-ways-to-talk/058-grpc-1|gRPC 1]]' example client is a service too now, so it signs with notifications' development key (`examples/menu_client.rs`):
 
 ```bash
 cargo run --example menu_client -- 4
@@ -385,18 +403,18 @@ let ca = Certificate::from_pem(std::fs::read("internal-ca.crt")?);
 Endpoint::from_shared("https://api:50051")?.tls_config(ClientTlsConfig::new().ca_certificate(ca).domain_name("api"))?
 ```
 
-For **mutual TLS**, the server's config also gets `.client_ca_root(...)` and the client presents a certificate of its own; then the connection itself proves which service is on the other end, and the token adds the permissions. Where certificates come from (an internal certificate authority, or a service mesh that hands them out) is an operations choice. In lesson 38's Docker Compose, the services share a private network nothing outside can reach, and that's a reasonable place to stop for Mama Put.
+For **mutual TLS**, the server's config also gets `.client_ca_root(...)` and the client presents a certificate of its own; then the connection itself proves which service is on the other end, and the token adds the permissions. Where certificates come from (an internal certificate authority, or a service mesh that hands them out) is an operations choice. In Production Config and Docker 3's Compose file, the services share a private network nothing outside can reach, and that's a reasonable place to stop for Mama Put.
 
 ## Step 7: the same habits for HTTP calls
 <!-- bite: 2f584896-b4f3-4012-b49a-79d78d87ff39 -->
 
-Everything in both parts applies to plain HTTP calls too, like lesson 17's calls to Paystack:
+Everything in both parts applies to plain HTTP calls too, like [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' calls to Paystack:
 
-1. **Deadline**: lesson 17's client already had an 8-second timeout, under the app's own 10.
-2. **Retries**: only for safe calls. Paystack's `verify` is a read, so a retry is fine; `initialize` creates a transaction, so a blind retry could create two. Lesson 17 gave each checkout attempt its own reference, so a retried `initialize` is a new attempt, not a double charge, but there's still no reason to make two.
+1. **Deadline**: [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]]' client already had an 8-second timeout, under the app's own 10.
+2. **Retries**: only for safe calls. Paystack's `verify` is a read, so a retry is fine; `initialize` creates a transaction, so a blind retry could create two. [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] gave each checkout attempt its own reference, so a retried `initialize` is a new attempt, not a double charge, but there's still no reason to make two.
 3. **Circuit breaker**: part 1's `Breaker` would fit, counting 5xx answers and timeouts, not 4xx (part 1's practice). When Paystack is down, `start_checkout` answers 502 at once instead of making every customer wait 8 seconds for the same failure.
 4. **Fallback**: there's no fallback for taking money. Fail fast and say so clearly.
-5. **Lesson 17's outgoing webhooks** already had backoff with jitter, and a queue in Postgres, so a slow Okada Riders never holds anything up. That was this topic, early.
+5. **[[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]]' outgoing webhooks** already had backoff with jitter, and a queue in Postgres, so a slow Okada Riders never holds anything up. That was this topic, early.
 
 ## The Rust in this part
 <!-- bite: 0a064b21-b6dc-43f7-8964-9061a6e4b908 -->
@@ -454,22 +472,66 @@ mama-put/
 ## Check your understanding
 <!-- bite: 50e9338e-075f-4c6b-8068-f7afc55c91ce -->
 
-1. Why isn't "it's only reachable on the internal network" enough for `GetContact`?
-2. Why is the check a Tower layer and not a tonic interceptor?
-3. Someone signs a token with their own key and writes `"kid": "notifications"`. What happens?
-4. A new method, `DeleteCustomer`, is added to `customers.proto`, and nobody adds a rule. What happens to calls, and to the tests?
-5. If the API were broken into, could the attacker call other services as notifications? Why?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="cf45992a" -->
+   Why isn't "it's only reachable on the internal network" enough for `GetContact`?
 
-1. Anything that gets onto that network (a compromised container, a misconfigured firewall, a curious engineer) could ask for every customer's contact details. Each call should prove which service sent it, and that service should be allowed to ask.
-2. A tonic interceptor sees the request's metadata but not which method is being called, and our rules are per method. A Tower layer sees the whole HTTP request, whose path is the method.
-3. The key id only chooses which public key to check with: notifications'. Their signature doesn't match it, so the token is refused, `UNAUTHENTICATED`.
-4. Every call to it is refused, `PERMISSION_DENIED`, because a method with no rule is denied. And `every_grpc_method_has_a_rule` fails, naming `DeleteCustomer`, so nobody ships it without deciding who may call it.
-5. No. The API holds only notifications' public key, which can check signatures but not make them. Notifications' private key never leaves notifications.
+   <details><summary>Answer</summary>
 
-</details>
+   Anything that gets onto that network (a compromised container, a misconfigured firewall, a curious engineer) could ask for every customer's contact details. Each call should prove which service sent it, and that service should be allowed to ask.
+
+   </details>
+
+2. <!-- q: open id="442c0a06" -->
+   Why is the check a Tower layer and not a tonic interceptor?
+
+   <details><summary>Answer</summary>
+
+   A tonic interceptor sees the request's metadata but not which method is being called, and our rules are per method. A Tower layer sees the whole HTTP request, whose path is the method.
+
+   </details>
+
+3. <!-- q: open id="fc71d425" -->
+   Someone signs a token with their own key and writes `"kid": "notifications"`. What happens?
+
+   <details><summary>Answer</summary>
+
+   The key id only chooses which public key to check with: notifications'. Their signature doesn't match it, so the token is refused, `UNAUTHENTICATED`.
+
+   </details>
+
+4. <!-- q: open id="a5d01576" -->
+   A new method, `DeleteCustomer`, is added to `customers.proto`, and nobody adds a rule. What happens to calls, and to the tests?
+
+   <details><summary>Answer</summary>
+
+   Every call to it is refused, `PERMISSION_DENIED`, because a method with no rule is denied. And `every_grpc_method_has_a_rule` fails, naming `DeleteCustomer`, so nobody ships it without deciding who may call it.
+
+   </details>
+
+5. <!-- q: open id="fb0ef5ec" -->
+   If the API were broken into, could the attacker call other services as notifications? Why?
+
+   <details><summary>Answer</summary>
+
+   No. The API holds only notifications' public key, which can check signatures but not make them. Notifications' private key never leaves notifications.
+
+   </details>
+
+6. <!-- q: mcq id="963e2bf9" -->
+   A token signed by notifications' real key carries only the `menu:read` scope, and calls `GetContact`. What does it get?
+
+   - [ ] `UNAUTHENTICATED`, like a forged token
+   - [x] `PERMISSION_DENIED`: notifications is known, but may not call this method
+   - [ ] The contact details, because the signature is good
+   - [ ] `NOT_FOUND`, so the caller learns nothing
+
+   <details><summary>Answer</summary>
+
+   `PERMISSION_DENIED`. The signature proved the caller is notifications; the scope check then refused this method. `UNAUTHENTICATED` is for tokens that don't prove anything (no token, wrong key, unknown service, expired); a known caller asking beyond its scope is denied, not doubted.
+
+   </details>
 
 ## Practice
 <!-- bite: 84df0bd6-10b8-48b8-8650-0478c38858d8 -->
@@ -485,10 +547,13 @@ mama-put/
 
 Two services now call each other the way strangers who trust each other should: with proof of who they are, only for what they're allowed, never waiting long, and backing off when the other side struggles. But look at how part 1's live run was understood: by reading two services' logs side by side and matching times by eye. With five services, or fifty requests a second, that stops working. Following one request through every program it touches, and knowing something's wrong before a customer tells you, is observability. That's the next lesson.
 
+**Next:** [[backend/frameworks/axum/08-production/081-observability-1|Observability 1: Logs]]. One shared logging setup, and knowing where a request stopped.
+
 ## Related
 <!-- bite: e0052e10-a4e2-4e2a-9a09-59ceab72b764 -->
 
 - [[backend/frameworks/axum/08-production/081-observability-1|Next: Observability 1: Logs]]
+- [[backend/frameworks/axum/07-more-than-one-service/074-calling-services-safely-2|Previous: Calling Other Services Safely 2]]
 - [[backend/frameworks/net-http/07-more-than-one-service/067-calling-services-safely-1|The same topic in net/http]] — `PerRPCCredentials` and interceptors that can see the method
 - [[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization]] — default deny, and a test that every action has a rule
 - [[backend/frameworks/axum/06-other-ways-to-talk/062-mcp-in-production-1|MCP in Production 1]] — checking tokens from someone else's keys
@@ -496,4 +561,5 @@ Two services now call each other the way strangers who trust each other should: 
 ## About this lesson
 <!-- bite: 0922c7e0-792d-488c-82e9-b1958029e2e1 -->
 
-**Level:** Advanced. Part 2 of 2 on calling services safely, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), tonic 0.14, tower-http 0.7 and jsonwebtoken 12. Covers why the internal network isn't a boundary, mutual TLS versus signed service tokens, a key pair per service with only public keys on the receiver, a tonic `Interceptor` that signs every call with short-lived cached tokens, a per-method check as a tower-http `ValidateRequest` layer because interceptors can't see the method, default deny with a completeness test built from descriptor sets, the caller passed to handlers through extensions, key rotation, TLS and mutual TLS, and the same habits for plain HTTP calls.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What service authentication is" and everyday-picture bites, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 75, part 3 of 3 on calling other services safely, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), tonic 0.14, tower-http 0.7 and jsonwebtoken 12. Covers why the internal network isn't a boundary, mutual TLS versus signed service tokens, a key pair per service with only public keys on the receiver, a tonic `Interceptor` that signs every call with short-lived cached tokens, a per-method check as a tower-http `ValidateRequest` layer because interceptors can't see the method, default deny with a completeness test built from descriptor sets, the caller passed to handlers through extensions, key rotation, TLS and mutual TLS, and the same habits for plain HTTP calls.

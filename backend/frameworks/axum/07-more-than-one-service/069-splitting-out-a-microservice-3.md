@@ -4,12 +4,12 @@ id: 509932a2-17df-4a92-9250-8d2bba8024c4
 
 # Splitting Out a Microservice 3: Streams and Readers
 
-**A stream keeps every event in order until each of its readers has finished with it, and a durable reader is a named place in that stream the server remembers, so a service can stop, start again, and carry on where it left off.**
+The relay is publishing orders.paid into NATS. But who keeps the messages, who has read which ones — and what happens when a reader stops for a week?
 
 ## Before you start
 <!-- bite: 4834a7b0-c75c-4307-ad0a-d68bf8b42370 -->
 
-You should have finished [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|part 2]]: events go into the outbox with every change, and the relay moves them into NATS. This part leans on lesson 17 (webhooks to Okada Riders, and backoff between tries) and lesson 18 (work that's safe to do twice).
+You should have finished [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|part 2]]: events go into the outbox with every change, and the relay moves them into NATS. This part leans on [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]] (webhooks to Okada Riders, and backoff between tries) and [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] (work that's safe to do twice).
 
 After this part you will be able to:
 
@@ -18,10 +18,26 @@ After this part you will be able to:
 3. Answer every message one of three ways: done, try again later, or never again.
 4. Feed Okada Riders' webhooks from the stream, once per event.
 
+## What a stream is
+<!-- bite: 963b242d-c21d-47ed-8231-f272f87ad545 -->
+
+**A stream keeps every event in order until each of its readers has finished with it, and a durable reader is a named place in that stream the server remembers, so a service can stop, start again, and carry on where it left off.**
+
+This is part 3 of 4 on splitting out a microservice. [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Part 2]] made each event safe in Postgres and relayed it into NATS once. This part sets up the stream that keeps them, the durable readers that share them, and the worker's reader that feeds Okada Riders. [[backend/frameworks/axum/07-more-than-one-service/070-splitting-out-a-microservice-4|Part 4]] builds the second reader: the notifications service.
+
 ## Where we stopped
 <!-- bite: 0e98f853-7b89-4209-a033-aa8646971d6c -->
 
 The relay publishes to subjects like `orders.paid`. Something has to keep those messages, and something has to read them: notifications (part 4), and the API's own worker, which sends Okada Riders their "order ready" webhooks.
+
+## Think of it like this
+<!-- bite: b9f18b67-7251-4cdd-b66b-9d362b578fc0 -->
+
+Think of a landlord's noticeboard in a Lagos yard. When something happens — "water is off", "order 42 is ready" — a note is pinned up and stays there. Each flat that cares has its own list: the plumber's boy ticks a note when he has acted on it, and the caretaker ticks his own copy of the same notes, at his own pace. A note comes down only when every list has ticked it, and a new caretaker starts from his own list's last tick, not from the beginning.
+
+Our stream is that board, and each durable consumer is one flat's tick-list, remembered by the server. Copies of one service share one list, so they divide the notes between them; a different service keeps its own list and sees every note too.
+
+**Where the picture stops working.** A paper board keeps notes until someone removes them by hand. Our board deletes notes older than seven days whether they were ticked or not — a reader broken for a week has a bigger problem than missed notes, and that limit is step 1.
 
 ## Terms used in this part
 <!-- bite: c2360bdb-c954-4858-9610-bc58b4708f43 -->
@@ -55,7 +71,7 @@ pub async fn ensure_stream(js: &jetstream::Context) -> Result<stream::Info, jets
 ```
 
 1. **`subjects: orders.>`**: everything published to `orders.paid`, `orders.ready` and so on lands in this stream.
-2. **`StorageType::File`**: kept on disk, so a NATS restart loses nothing. (Lesson 38 gives the NATS container a volume.)
+2. **`StorageType::File`**: kept on disk, so a NATS restart loses nothing. (Production Config and Docker 3 gives the NATS container a volume.)
 3. **`max_age: 7 days`**: older messages are deleted. A reader broken for more than a week has a bigger problem than missed receipts, and a stream that grows for ever is a disk that fills up.
 4. **`duplicate_window: 10 minutes`**: the window in which part 2's message ids drop copies.
 5. **`create_or_update_stream`** is safe to run at every start: it makes the stream, or brings its settings up to date.
@@ -71,6 +87,8 @@ ORDERS stream ──┬──► consumer "notifications"     → notifications 
 ```
 
 Both services read the same way, so the reading loop lives in `contracts` too:
+
+![The ORDERS stream keeps 6 messages in order; the durable consumer named notifications is shared by two copies of the notifications service, which get 3 messages each and every message exactly once between them, while the worker's separate partner-webhooks consumer has its own progress and gets both order.ready messages and nothing else](../../../images/ax-durable-consumers.svg)
 
 ```rust
 /// What a handler says about an event it couldn't handle.
@@ -173,10 +191,10 @@ The ideas that matter:
 
 1. **`filter_subjects`**: a reader only receives what it asks for. `order.placed` stays in the stream for anyone who wants it; `partner-webhooks` never sees it.
 2. **`AckPolicy::Explicit`**: a message counts as done only when we say so, and we say so only **after** the handler has succeeded.
-3. **`ack_wait: 30 seconds`**: if a reader takes a message and doesn't answer within 30 seconds (it crashed, or hung), JetStream gives the message to another reader. That's lesson 18's "stalled job", handled by the server. Our handler may take 20 seconds at most, so it gives up before the server does, and two readers never work on one message.
+3. **`ack_wait: 30 seconds`**: if a reader takes a message and doesn't answer within 30 seconds (it crashed, or hung), JetStream gives the message to another reader. That's [[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]]' "stalled job", handled by the server. Our handler may take 20 seconds at most, so it gives up before the server does, and two readers never work on one message.
 4. **Three answers to a message.** `Ack`: done. `Nak` with a delay: failed, try again later. `Term`: this can never work, never deliver it again. A message that isn't even a readable envelope is `Term`ed before any handler sees it. A handler that knows the event is hopeless returns `Failure::Skip`. Everything else, including taking too long, is `Failure::Retry`.
-5. **A delay on every `Nak`.** A plain `Nak` puts the message straight back, and a provider that's down would be hammered in a tight loop. `retry_delay` doubles the wait each time: 1, 2, 4, 8 seconds and so on, up to 2 minutes, lesson 17's backoff again. `1 << n` is "one, doubled n times".
-6. **`max_deliver: 20`**: after 20 tries JetStream stops delivering it. With those delays, that's about half an hour of trying. Lesson 37 adds an alert for messages that reach the limit, so a person looks at them.
+5. **A delay on every `Nak`.** A plain `Nak` puts the message straight back, and a provider that's down would be hammered in a tight loop. `retry_delay` doubles the wait each time: 1, 2, 4, 8 seconds and so on, up to 2 minutes, [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]]' backoff again. `1 << n` is "one, doubled n times".
+6. **`max_deliver: 20`**: after 20 tries JetStream stops delivering it. With those delays, that's about half an hour of trying. Observability 3 adds an alert for messages that reach the limit, so a person looks at them.
 7. **One event at a time, per copy.** `consume` handles a message, answers it, then takes the next. For more at once, run more copies: they share the durable consumer. And `tokio::select!` only looks at `shutdown` between messages, so the event in hand is always answered before a copy stops. Messages it had fetched but not started go back to the stream after `ack_wait`.
 8. **`consume` takes the handler as a closure**, `H: Fn(Envelope) -> Fut`, so each service brings its own, and none of them deals with NATS messages directly.
 
@@ -276,12 +294,12 @@ The event can arrive more than once (a relay crash outside the duplicate window,
     }
 ```
 
-`ON CONFLICT (event_id) DO NOTHING`: the second time, nothing happens, and the reader acks as if it had worked, because it has. Lesson 17's `Sender` then delivers it, as before.
+`ON CONFLICT (event_id) DO NOTHING`: the second time, nothing happens, and the reader acks as if it had worked, because it has. [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]]' `Sender` then delivers it, as before.
 
 And the worker reads, in `src/bin/worker.rs`:
 
 ```rust
-    // Lesson 17's webhooks to Okada Riders now go out from here, not from the API.
+    // Payments and Webhooks 3's webhooks to Okada Riders now go out from here, not from the API.
     let okada = OkadaRiders { deliveries: deliveries.clone(), url: env("OKADA_WEBHOOK_URL")? };
     let sender = Sender::new(deliveries, &env("OKADA_WEBHOOK_SECRET")?, Clock::system())?;
     tokio::spawn(sender.run(Duration::from_secs(5)));
@@ -358,29 +376,73 @@ mama-put/
 ## Check your understanding
 <!-- bite: 86f3b385-43a9-482a-98b5-859ca5631089 -->
 
-1. What's the difference between two copies of notifications sharing one durable consumer, and the worker having a consumer of its own?
-2. Why does the handler's timeout (20 s) have to be shorter than `ack_wait` (30 s)?
-3. Okada's endpoint is down for ten minutes. What happens to `order.ready` events, and to the API?
-4. The same `order.ready` reaches the worker twice. Why does Okada still get one webhook?
-5. What does `Term` do that a `Nak` doesn't, and when is each right?
+Try each one before you open the answer.
 
-<details>
-<summary>Answers, after your attempt</summary>
+1. <!-- q: open id="b5b0f0ad" -->
+   What's the difference between two copies of notifications sharing one durable consumer, and the worker having a consumer of its own?
 
-1. Copies sharing a consumer share its messages: each event goes to one of them. A different consumer has its own progress and gets every event too.
-2. If the handler were still working when `ack_wait` ran out, JetStream would give the same message to another copy, and two copies would do the same work at once. Giving up first means the message is answered (with a delayed `Nak`) before the server hands it to anyone else.
-3. Nothing changes on the reader's side: it saves the delivery, which works, and acks. Lesson 17's `Sender` then fails to deliver and retries with its own backoff until Okada is back. The API doesn't notice: it wrote its events to the outbox and carried on.
-4. Because the delivery is saved with the event's id, `event_id` is unique, and `ON CONFLICT (event_id) DO NOTHING` makes the second save do nothing.
-5. `Term` tells the server never to deliver it again; a `Nak` asks for it again (after a delay). `Term` for what can never work (unreadable, or about something that's gone); `Nak` for what might work later.
+   <details><summary>Answer</summary>
 
-</details>
+   Copies sharing a consumer share its messages: each event goes to one of them. A different consumer has its own progress and gets every event too.
+
+   </details>
+
+2. <!-- q: open id="ae5f874c" -->
+   Why does the handler's timeout (20 s) have to be shorter than `ack_wait` (30 s)?
+
+   <details><summary>Answer</summary>
+
+   If the handler were still working when `ack_wait` ran out, JetStream would give the same message to another copy, and two copies would do the same work at once. Giving up first means the message is answered (with a delayed `Nak`) before the server hands it to anyone else.
+
+   </details>
+
+3. <!-- q: open id="bc58577e" -->
+   Okada's endpoint is down for ten minutes. What happens to `order.ready` events, and to the API?
+
+   <details><summary>Answer</summary>
+
+   Nothing changes on the reader's side: it saves the delivery, which works, and acks. [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]]' `Sender` then fails to deliver and retries with its own backoff until Okada is back. The API doesn't notice: it wrote its events to the outbox and carried on.
+
+   </details>
+
+4. <!-- q: mcq id="f5fb9146" -->
+   The same `order.ready` reaches the worker twice. Why does Okada still get one webhook?
+
+   - [x] The delivery is saved with the event's id, `event_id` is unique, and `ON CONFLICT (event_id) DO NOTHING` makes the second save do nothing
+   - [ ] JetStream never delivers a message twice
+   - [ ] The worker's consumer deletes the stream after one read
+   - [ ] Okada Riders deduplicates by order id on their side
+
+   <details><summary>Answer</summary>
+
+   Because the delivery is saved with the event's id, `event_id` is unique, and `ON CONFLICT (event_id) DO NOTHING` makes the second save do nothing.
+
+   </details>
+
+5. <!-- q: open id="031a7400" -->
+   What does `Term` do that a `Nak` doesn't, and when is each right?
+
+   <details><summary>Answer</summary>
+
+   `Term` tells the server never to deliver it again; a `Nak` asks for it again (after a delay). `Term` for what can never work (unreadable, or about something that's gone); `Nak` for what might work later.
+
+   </details>
+
+6. <!-- q: exact id="dc763b09" answer="20" -->
+   The partner-webhooks reader is created with `max_deliver: 20`. After how many tries does JetStream stop delivering a message?
+
+   <details><summary>Answer</summary>
+
+   20 tries. With the growing Nak delays (1 s doubling to 2 minutes), that is about half an hour of trying before an alert should bring a person to look.
+
+   </details>
 
 ## Practice
 <!-- bite: 3c7dfa44-a60c-4a6b-9156-6ffee59bc4ce -->
 
 1. Stop the worker, mark two orders ready, start it again, and check both deliveries appear, once each. Then look at `http://localhost:8222/jsz?consumers=true` and find `partner-webhooks`.
 2. Change `max_deliver` to 3 for `partner-webhooks`, make its handler always return `Retry`, and watch a message stop coming back after three tries.
-3. Feed lesson 20's kitchen screens from the stream instead of `pg_notify`: what kind of consumer suits a live screen that only wants what happens from now on? (Look up JetStream's *ordered consumers*.)
+3. Feed [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' kitchen screens from the stream instead of `pg_notify`: what kind of consumer suits a live screen that only wants what happens from now on? (Look up JetStream's *ordered consumers*.)
 
 **Done when** the reader test passes against a real NATS, and an order marked ready produces exactly one Okada delivery, even when its event is read twice.
 
@@ -389,14 +451,18 @@ mama-put/
 
 The stream keeps every event, and readers handle each one, retrying what might work later and dropping what never will. The worker is the first reader. The second is the reason for all of this: a service of its own that tells customers what happened to their food. Part 4 builds it.
 
+**Next:** [[backend/frameworks/axum/07-more-than-one-service/070-splitting-out-a-microservice-4|Splitting Out a Microservice 4: The Notifications Service]].
+
 ## Related
 <!-- bite: 2f81c17e-6205-48a0-92d6-48381fac52d0 -->
 
 - [[backend/frameworks/axum/07-more-than-one-service/070-splitting-out-a-microservice-4|Next: Splitting Out a Microservice 4: The Notifications Service]]
+- [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Previous: Splitting Out a Microservice 2]]
 - [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks]] — the `Sender` that delivers what the reader saves, with its own retries
 - [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs]] — stalled jobs and retries, which JetStream now does for events
 
 ## About this lesson
 <!-- bite: 8d299d1c-0bab-41aa-9007-cb6b796f992f -->
 
-**Level:** Advanced. Part 3 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), async-nats 0.53 and NATS Server 2.10 or later with JetStream on. Covers a stream with file storage, an age limit and a duplicate window, durable consumers shared by copies of a service, explicit acks, an ack wait with a shorter handler timeout, delayed naks with growing backoff, terminated messages, a maximum number of deliveries, one event at a time per copy with a clean stop, order not being promised, a shared reading loop that takes a closure, and Okada Riders' webhooks fed from the stream, once per event id, tested against a real NATS.
+- **Not run yet:** brought to the standard on 2026-12-13 (question line, "What a stream is" and everyday-picture bites, picture, tagged quiz, stale "lesson N" mentions now named links, `**Next:**` and Previous hand-offs, About corrected) without running the code again.
+- **Level:** Advanced. Lesson 69, part 3 of 4 on splitting out a microservice, in the [[backend/frameworks/axum/index|Axum]] subject. Written for Rust 1.88 or later (built and checked with 1.96), async-nats 0.53 and NATS Server 2.10 or later with JetStream on. Covers a stream with file storage, an age limit and a duplicate window, durable consumers shared by copies of a service, explicit acks, an ack wait with a shorter handler timeout, delayed naks with growing backoff, terminated messages, a maximum number of deliveries, one event at a time per copy with a clean stop, order not being promised, a shared reading loop that takes a closure, and Okada Riders' webhooks fed from the stream, once per event id, tested against a real NATS.
