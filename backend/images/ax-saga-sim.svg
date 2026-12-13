@@ -1,0 +1,57 @@
+<svg role="img" width="721pt" height="259pt"
+ viewBox="0.00 0.00 721.00 259.00" xmlns="http://www.w3.org/2000/svg">
+<title>The simulation behind Sagas 2: 4,000 random event sequences (confirmations, rejections, deadlines, cancels, repeats, late arrivals, in any order) through the same decide function, checking four rules that must hold for every sequence: it ends delivered, cancelled or still waiting on something that can arrive; start-cooking and release-order are never both queued; every confirmed booking is the one picked up or has a cancel queued; refund-payment is queued at most once</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 241.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-241.08 703.3,-241.08 703.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M175.35,-130.08C175.35,-130.08 12,-130.08 12,-130.08 6,-130.08 0,-124.08 0,-118.08 0,-118.08 0,-105 0,-105 0,-99 6,-93 12,-93 12,-93 175.35,-93 175.35,-93 181.35,-93 187.35,-99 187.35,-105 187.35,-105 187.35,-118.08 187.35,-118.08 187.35,-124.08 181.35,-130.08 175.35,-130.08"/>
+<text xml:space="preserve" text-anchor="middle" x="93.67" y="-112.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4,000 random sequences</text>
+<text xml:space="preserve" text-anchor="middle" x="93.67" y="-99.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1&#45;12 events each, any order</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M402.95,-130.08C402.95,-130.08 231.35,-130.08 231.35,-130.08 225.35,-130.08 219.35,-124.08 219.35,-118.08 219.35,-118.08 219.35,-105 219.35,-105 219.35,-99 225.35,-93 231.35,-93 231.35,-93 402.95,-93 402.95,-93 408.95,-93 414.95,-99 414.95,-105 414.95,-105 414.95,-118.08 414.95,-118.08 414.95,-124.08 408.95,-130.08 402.95,-130.08"/>
+<text xml:space="preserve" text-anchor="middle" x="317.15" y="-112.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the same pure decide()</text>
+<text xml:space="preserve" text-anchor="middle" x="317.15" y="-99.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">as in Sagas 1 and this lesson</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.96,-111.54C195.11,-111.54 202.35,-111.54 209.58,-111.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.19,-114.34 217.19,-111.54 209.19,-108.74 209.19,-114.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M673.3,-223.08C673.3,-223.08 458.95,-223.08 458.95,-223.08 452.95,-223.08 446.95,-217.08 446.95,-211.08 446.95,-211.08 446.95,-198 446.95,-198 446.95,-192 452.95,-186 458.95,-186 458.95,-186 673.3,-186 673.3,-186 679.3,-186 685.3,-192 685.3,-198 685.3,-198 685.3,-211.08 685.3,-211.08 685.3,-217.08 679.3,-223.08 673.3,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ends delivered, cancelled,</text>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">or still waiting on something possible</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M353.16,-130.66C378.63,-144 414.23,-161.5 446.95,-173.54 455.85,-176.81 465.25,-179.89 474.69,-182.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="473.83,-185.41 482.3,-184.97 475.41,-180.03 473.83,-185.41"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M636.17,-161.08C636.17,-161.08 496.07,-161.08 496.07,-161.08 490.07,-161.08 484.07,-155.08 484.07,-149.08 484.07,-149.08 484.07,-136 484.07,-136 484.07,-130 490.07,-124 496.07,-124 496.07,-124 636.17,-124 636.17,-124 642.17,-124 648.17,-130 648.17,-136 648.17,-136 648.17,-149.08 648.17,-149.08 648.17,-155.08 642.17,-161.08 636.17,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">never both start&#45;cooking</text>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">and release&#45;order</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M415.41,-123.75C434.78,-126.18 455.05,-128.72 474.21,-131.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="473.72,-133.89 482.01,-132.11 474.42,-128.33 473.72,-133.89"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M654.55,-99.08C654.55,-99.08 477.7,-99.08 477.7,-99.08 471.7,-99.08 465.7,-93.08 465.7,-87.08 465.7,-87.08 465.7,-74 465.7,-74 465.7,-68 471.7,-62 477.7,-62 477.7,-62 654.55,-62 654.55,-62 660.55,-62 666.55,-68 666.55,-74 666.55,-74 666.55,-87.08 666.55,-87.08 666.55,-93.08 660.55,-99.08 654.55,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">every confirmed booking:</text>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">picked up, or a cancel queued</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M415.41,-99.33C428.68,-97.67 442.37,-95.95 455.84,-94.26"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="456.03,-97.06 463.61,-93.28 455.33,-91.5 456.03,-97.06"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M635.42,-37.08C635.42,-37.08 496.82,-37.08 496.82,-37.08 490.82,-37.08 484.82,-31.08 484.82,-25.08 484.82,-25.08 484.82,-12 484.82,-12 484.82,-6 490.82,0 496.82,0 496.82,0 635.42,0 635.42,0 641.42,0 647.42,-6 647.42,-12 647.42,-12 647.42,-25.08 647.42,-25.08 647.42,-31.08 641.42,-37.08 635.42,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refund&#45;payment queued</text>
+<text xml:space="preserve" text-anchor="middle" x="566.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">at most once</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M353.16,-92.42C378.63,-79.08 414.23,-61.58 446.95,-49.54 456.09,-46.18 465.76,-43.02 475.47,-40.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="476.04,-42.86 482.93,-37.93 474.47,-37.48 476.04,-42.86"/>
+</g>
+</g>
+</svg>

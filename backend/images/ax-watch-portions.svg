@@ -1,0 +1,49 @@
+<svg role="img" width="585pt" height="223pt"
+ viewBox="0.00 0.00 585.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>WatchPortions streaming in tonic: subscribe to the kitchen hub first, then call BatchGetDishes for the starting numbers, so nothing falls between; the stream sends one message per change to a watched dish, ends when the caller hangs up or the server ends it with UNAVAILABLE missed-updates, and a deadline does not end it because in tonic a deadline covers a call only until its answer starts</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 567.1,-205.49 567.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M280.35,-187.49C280.35,-187.49 12,-187.49 12,-187.49 6,-187.49 0,-181.49 0,-175.49 0,-175.49 0,-162.41 0,-162.41 0,-156.41 6,-150.41 12,-150.41 12,-150.41 280.35,-150.41 280.35,-150.41 286.35,-150.41 292.35,-156.41 292.35,-162.41 292.35,-162.41 292.35,-175.49 292.35,-175.49 292.35,-181.49 286.35,-187.49 280.35,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="146.18" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">subscribe to the hub first</text>
+<text xml:space="preserve" text-anchor="middle" x="146.18" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then BatchGetDishes for the starting numbers</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M364.35,-107.16C364.35,-107.16 204,-107.16 204,-107.16 198,-107.16 192,-101.16 192,-95.16 192,-95.16 192,-82.08 192,-82.08 192,-76.08 198,-70.08 204,-70.08 204,-70.08 364.35,-70.08 364.35,-70.08 370.35,-70.08 376.35,-76.08 376.35,-82.08 376.35,-82.08 376.35,-95.16 376.35,-95.16 376.35,-101.16 370.35,-107.16 364.35,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="284.18" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Send(dish_id, portions_left)</text>
+<text xml:space="preserve" text-anchor="middle" x="284.18" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">only for dishes asked for</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.18,-149.78C197.86,-138.61 223.25,-124.2 244.24,-112.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="245.45,-114.82 251.03,-108.44 242.69,-109.95 245.45,-114.82"/>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M241.85,-37.08C241.85,-37.08 66.5,-37.08 66.5,-37.08 60.5,-37.08 54.5,-31.08 54.5,-25.08 54.5,-25.08 54.5,-12 54.5,-12 54.5,-6 60.5,0 66.5,0 66.5,0 241.85,0 241.85,0 247.85,0 253.85,-6 253.85,-12 253.85,-12 253.85,-25.08 253.85,-25.08 253.85,-31.08 247.85,-37.08 241.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="154.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">caller hangs up:</text>
+<text xml:space="preserve" text-anchor="middle" x="154.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stream dropped, hub forgets it</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M249.68,-69.55C233.52,-61.09 214.1,-50.92 197.01,-41.97"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="198.56,-39.62 190.17,-38.39 195.96,-44.58 198.56,-39.62"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M537.1,-37.08C537.1,-37.08 291.25,-37.08 291.25,-37.08 285.25,-37.08 279.25,-31.08 279.25,-25.08 279.25,-25.08 279.25,-12 279.25,-12 279.25,-6 285.25,0 291.25,0 291.25,0 537.1,0 537.1,0 543.1,0 549.1,-6 549.1,-12 549.1,-12 549.1,-25.08 549.1,-25.08 549.1,-31.08 543.1,-37.08 537.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="414.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">missed changes:</text>
+<text xml:space="preserve" text-anchor="middle" x="414.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNAVAILABLE missed&#45;updates, call again</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M318.67,-69.55C334.83,-61.09 354.25,-50.92 371.34,-41.97"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="372.39,-44.58 378.18,-38.39 369.79,-39.62 372.39,-44.58"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M517.23,-187.49C517.23,-187.49 329.12,-187.49 329.12,-187.49 323.12,-187.49 317.12,-181.49 317.12,-175.49 317.12,-175.49 317.12,-162.41 317.12,-162.41 317.12,-156.41 323.12,-150.41 329.12,-150.41 329.12,-150.41 517.23,-150.41 517.23,-150.41 523.23,-150.41 529.23,-156.41 529.23,-162.41 529.23,-162.41 529.23,-175.49 529.23,-175.49 529.23,-181.49 523.23,-187.49 517.23,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="423.18" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a 2 s deadline:</text>
+<text xml:space="preserve" text-anchor="middle" x="423.18" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">does not end the stream in tonic</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M390.94,-149.78C371.11,-138.61 345.55,-124.2 324.4,-112.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="325.9,-109.92 317.56,-108.43 323.15,-114.8 325.9,-109.92"/>
+<text xml:space="preserve" text-anchor="middle" x="382.62" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">no effect</text>
+</g>
+</g>
+</svg>

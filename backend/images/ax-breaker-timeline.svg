@@ -1,0 +1,43 @@
+<svg role="img" width="217pt" height="331pt"
+ viewBox="0.00 0.00 217.00 331.00" xmlns="http://www.w3.org/2000/svg">
+<title>Axums breaker over one bad minute: five unwell failures in a row, each giving up at its 300 ms deadline, open it; calls then fail at once without touching the network; after 15 s one trial call goes through, and when it works the breaker closes and the receipts go out</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 312.82)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-312.82 199.35,-312.82 199.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M152.85,-294.82C152.85,-294.82 28.5,-294.82 28.5,-294.82 22.5,-294.82 16.5,-288.82 16.5,-282.82 16.5,-282.82 16.5,-256.24 16.5,-256.24 16.5,-250.24 22.5,-244.24 28.5,-244.24 28.5,-244.24 152.85,-244.24 152.85,-244.24 158.85,-244.24 164.85,-250.24 164.85,-256.24 164.85,-256.24 164.85,-282.82 164.85,-282.82 164.85,-288.82 158.85,-294.82 152.85,-294.82"/>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-277.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">closed</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-263.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 calls, 300 ms apart:</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-250.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">all time out (unwell)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M147.6,-200.99C147.6,-200.99 33.75,-200.99 33.75,-200.99 27.75,-200.99 21.75,-194.99 21.75,-188.99 21.75,-188.99 21.75,-162.41 21.75,-162.41 21.75,-156.41 27.75,-150.41 33.75,-150.41 33.75,-150.41 147.6,-150.41 147.6,-150.41 153.6,-150.41 159.6,-156.41 159.6,-162.41 159.6,-162.41 159.6,-188.99 159.6,-188.99 159.6,-194.99 153.6,-200.99 147.6,-200.99"/>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">open</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">calls fail at once</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no network touched</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.67,-243.92C90.67,-233.73 90.67,-221.74 90.67,-210.73"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="93.48,-210.89 90.68,-202.89 87.88,-210.89 93.48,-210.89"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-217.79" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">5 in a row</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M149.1,-107.16C149.1,-107.16 32.25,-107.16 32.25,-107.16 26.25,-107.16 20.25,-101.16 20.25,-95.16 20.25,-95.16 20.25,-82.08 20.25,-82.08 20.25,-76.08 26.25,-70.08 32.25,-70.08 32.25,-70.08 149.1,-70.08 149.1,-70.08 155.1,-70.08 161.1,-76.08 161.1,-82.08 161.1,-82.08 161.1,-95.16 161.1,-95.16 161.1,-101.16 155.1,-107.16 149.1,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">after 15 s: half&#45;open</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one trial call</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.67,-150.09C90.67,-139.72 90.67,-127.61 90.67,-116.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="93.48,-117.2 90.68,-109.2 87.88,-117.2 93.48,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="100.8" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">15 s</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M169.35,-37.08C169.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 169.35,0 169.35,0 175.35,0 181.35,-6 181.35,-12 181.35,-12 181.35,-25.08 181.35,-25.08 181.35,-31.08 175.35,-37.08 169.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">trial worked: closed</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the queued receipts go out</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.67,-69.73C90.67,-62.75 90.67,-54.59 90.67,-46.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="93.48,-47.06 90.68,-39.06 87.88,-47.06 93.48,-47.06"/>
+</g>
+</g>
+</svg>

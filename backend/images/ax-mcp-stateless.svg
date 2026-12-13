@@ -1,0 +1,40 @@
+<svg role="img" width="856pt" height="153pt"
+ viewBox="0.00 0.00 856.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>A stateless MCP endpoint in Axum: with legacy session mode off every POST /mcp stands alone, so any copy of the app can answer any request and a 64 KB body limit applies; rmcp refuses any request whose Host header is not localhost, 127.0.0.1 or the public host from PUBLIC_URL, so a foreign Host such as evil.example gets 403, which stops DNS rebinding against a server on your own computer</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 838.22,-135.41 838.22,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M296.1,-117.41C296.1,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 296.1,-80.33 296.1,-80.33 302.1,-80.33 308.1,-86.33 308.1,-92.33 308.1,-92.33 308.1,-105.41 308.1,-105.41 308.1,-111.41 302.1,-117.41 296.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="154.05" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /mcp tools/list</text>
+<text xml:space="preserve" text-anchor="middle" x="154.05" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Host localhost: answered alone, no session kept</text>
+</g>
+<g id="node4" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M605.1,-37.08C605.1,-37.08 369,-37.08 369,-37.08 363,-37.08 357,-31.08 357,-25.08 357,-25.08 357,-12 357,-12 357,-6 363,0 369,0 369,0 605.1,0 605.1,0 611.1,0 617.1,-6 617.1,-12 617.1,-12 617.1,-25.08 617.1,-25.08 617.1,-31.08 611.1,-37.08 605.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="487.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">any copy of the app</text>
+<text xml:space="preserve" text-anchor="middle" x="487.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stands alone per request, 64 KB at most</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M231.28,-79.7C282.05,-67.76 348.53,-52.12 400.99,-39.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="401.33,-42.58 408.47,-38.02 400.05,-37.13 401.33,-42.58"/>
+</g>
+<g id="node2" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M629.1,-117.41C629.1,-117.41 345,-117.41 345,-117.41 339,-117.41 333,-111.41 333,-105.41 333,-105.41 333,-92.33 333,-92.33 333,-86.33 339,-80.33 345,-80.33 345,-80.33 629.1,-80.33 629.1,-80.33 635.1,-80.33 641.1,-86.33 641.1,-92.33 641.1,-92.33 641.1,-105.41 641.1,-105.41 641.1,-111.41 635.1,-117.41 629.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="487.05" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /mcp tools/call search_menu</text>
+<text xml:space="preserve" text-anchor="middle" x="487.05" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Host localhost: answered alone, no session kept</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M487.05,-79.7C487.05,-70.01 487.05,-57.89 487.05,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="489.85,-47.12 487.05,-39.12 484.25,-47.12 489.85,-47.12"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M808.22,-117.41C808.22,-117.41 677.88,-117.41 677.88,-117.41 671.88,-117.41 665.88,-111.41 665.88,-105.41 665.88,-105.41 665.88,-92.33 665.88,-92.33 665.88,-86.33 671.88,-80.33 677.88,-80.33 677.88,-80.33 808.22,-80.33 808.22,-80.33 814.22,-80.33 820.22,-86.33 820.22,-92.33 820.22,-92.33 820.22,-105.41 820.22,-105.41 820.22,-111.41 814.22,-117.41 808.22,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="743.05" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /mcp</text>
+<text xml:space="preserve" text-anchor="middle" x="743.05" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Host evil.example: 403</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M683.67,-79.7C645.23,-67.94 595.05,-52.58 555,-40.33"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="556.02,-37.71 547.55,-38.05 554.38,-43.07 556.02,-37.71"/>
+<text xml:space="preserve" text-anchor="middle" x="658.5" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">refused first</text>
+</g>
+</g>
+</svg>

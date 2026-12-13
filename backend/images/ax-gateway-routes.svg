@@ -1,0 +1,51 @@
+<svg role="img" width="485pt" height="301pt"
+ viewBox="0.00 0.00 485.00 301.00" xmlns="http://www.w3.org/2000/svg">
+<title>The gateways route table in Axum: GET /notifications/preferences is nested to notifications as /preferences after a user login check; POST /providers/sms/receipts goes to notifications unchanged with no login check (the provider signs it); everything else falls through to the API unchanged, which answers 404 for /metrics because metrics live on its internal port</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 282.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-282.58 466.7,-282.58 466.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M205.35,-146.83C205.35,-146.83 12,-146.83 12,-146.83 6,-146.83 0,-140.83 0,-134.83 0,-134.83 0,-121.75 0,-121.75 0,-115.75 6,-109.75 12,-109.75 12,-109.75 205.35,-109.75 205.35,-109.75 211.35,-109.75 217.35,-115.75 217.35,-121.75 217.35,-121.75 217.35,-134.83 217.35,-134.83 217.35,-140.83 211.35,-146.83 205.35,-146.83"/>
+<text xml:space="preserve" text-anchor="middle" x="108.68" y="-129.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway :8080</text>
+<text xml:space="preserve" text-anchor="middle" x="108.68" y="-115.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Axum Router, specific routes first</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M436.7,-264.58C436.7,-264.58 261.35,-264.58 261.35,-264.58 255.35,-264.58 249.35,-258.58 249.35,-252.58 249.35,-252.58 249.35,-226 249.35,-226 249.35,-220 255.35,-214 261.35,-214 261.35,-214 436.7,-214 436.7,-214 442.7,-214 448.7,-220 448.7,-226 448.7,-226 448.7,-252.58 448.7,-252.58 448.7,-258.58 442.7,-264.58 436.7,-264.58"/>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-247.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /notifications/preferences</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-233.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; notifications /preferences</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-220.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">user login checked</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.58,-147.4C171.53,-162.82 212.45,-184.61 249.35,-201.29 255.76,-204.19 262.46,-207.07 269.22,-209.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="267.94,-212.38 276.41,-212.81 270.06,-207.19 267.94,-212.38"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M435.58,-188.58C435.58,-188.58 262.48,-188.58 262.48,-188.58 256.48,-188.58 250.48,-182.58 250.48,-176.58 250.48,-176.58 250.48,-150 250.48,-150 250.48,-144 256.48,-138 262.48,-138 262.48,-138 435.58,-138 435.58,-138 441.58,-138 447.58,-144 447.58,-150 447.58,-150 447.58,-176.58 447.58,-176.58 447.58,-182.58 441.58,-188.58 435.58,-188.58"/>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-171.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /providers/sms/receipts</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-157.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; notifications, unchanged</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-144.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(signed by the provider)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M217.69,-144.15C225.31,-145.27 232.99,-146.4 240.61,-147.52"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="240.03,-150.26 248.36,-148.65 240.85,-144.72 240.03,-150.26"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M428.45,-112.83C428.45,-112.83 269.6,-112.83 269.6,-112.83 263.6,-112.83 257.6,-106.83 257.6,-100.83 257.6,-100.83 257.6,-87.75 257.6,-87.75 257.6,-81.75 263.6,-75.75 269.6,-75.75 269.6,-75.75 428.45,-75.75 428.45,-75.75 434.45,-75.75 440.45,-81.75 440.45,-87.75 440.45,-87.75 440.45,-100.83 440.45,-100.83 440.45,-106.83 434.45,-112.83 428.45,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /v2/menu, GET /l/4c92</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; API, unchanged</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M217.69,-112.88C227.78,-111.44 237.98,-109.99 247.99,-108.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="248.11,-111.37 255.63,-107.47 247.32,-105.83 248.11,-111.37"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M414.2,-50.58C414.2,-50.58 283.85,-50.58 283.85,-50.58 277.85,-50.58 271.85,-44.58 271.85,-38.58 271.85,-38.58 271.85,-12 271.85,-12 271.85,-6 277.85,0 283.85,0 283.85,0 414.2,0 414.2,0 420.2,0 426.2,-6 426.2,-12 426.2,-12 426.2,-38.58 426.2,-38.58 426.2,-44.58 420.2,-50.58 414.2,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /metrics</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&gt; API public port: 404</text>
+<text xml:space="preserve" text-anchor="middle" x="349.03" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(metrics are internal)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.79,-109.22C176.62,-95.86 215.01,-77.87 249.35,-63.29 256.21,-60.38 263.38,-57.43 270.58,-54.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="271.24,-57.29 277.64,-51.73 269.17,-52.09 271.24,-57.29"/>
+</g>
+</g>
+</svg>

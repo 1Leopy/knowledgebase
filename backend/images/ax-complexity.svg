@@ -1,0 +1,31 @@
+<svg role="img" width="280pt" height="223pt"
+ viewBox="0.00 0.00 280.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>Refusing expensive GraphQL queries before anything runs: a list costs first times the fields asked for per item, so menu(first: 20) with two fields costs 40 and runs, while menu(first: 100) with five fields per dish costs 500, over the limit of 300, and is refused; depth is limited to 10 as well</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 262.35,-205.49 262.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M219.6,-187.49C219.6,-187.49 24.75,-187.49 24.75,-187.49 18.75,-187.49 12.75,-181.49 12.75,-175.49 12.75,-175.49 12.75,-162.41 12.75,-162.41 12.75,-156.41 18.75,-150.41 24.75,-150.41 24.75,-150.41 219.6,-150.41 219.6,-150.41 225.6,-150.41 231.6,-156.41 231.6,-162.41 231.6,-162.41 231.6,-175.49 231.6,-175.49 231.6,-181.49 225.6,-187.49 219.6,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="122.17" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu(first: 20), 2 fields a dish</text>
+<text xml:space="preserve" text-anchor="middle" x="122.17" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cost 20 x 2 = 40, under 300: runs</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M231.22,-107.16C231.22,-107.16 13.12,-107.16 13.12,-107.16 7.12,-107.16 1.12,-101.16 1.12,-95.16 1.12,-95.16 1.12,-82.08 1.12,-82.08 1.12,-76.08 7.12,-70.08 13.12,-70.08 13.12,-70.08 231.22,-70.08 231.22,-70.08 237.22,-70.08 243.22,-76.08 243.22,-82.08 243.22,-82.08 243.22,-95.16 243.22,-95.16 243.22,-101.16 237.22,-107.16 231.22,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="122.17" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu(first: 100), 5 fields a dish</text>
+<text xml:space="preserve" text-anchor="middle" x="122.17" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cost 100 x 5 = 500, over 300: refused</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M122.17,-149.78C122.17,-140.09 122.17,-127.97 122.17,-117.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="124.98,-117.2 122.18,-109.2 119.38,-117.2 124.98,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="157.05" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">before running</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M232.35,-37.08C232.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 232.35,0 232.35,0 238.35,0 244.35,-6 244.35,-12 244.35,-12 244.35,-25.08 244.35,-25.08 244.35,-31.08 238.35,-37.08 232.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="122.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">depth over 10 levels</text>
+<text xml:space="preserve" text-anchor="middle" x="122.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">also refused, before any resolver runs</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M122.17,-69.73C122.17,-62.75 122.17,-54.59 122.17,-46.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="124.98,-47.06 122.18,-39.06 119.38,-47.06 124.98,-47.06"/>
+</g>
+</g>
+</svg>

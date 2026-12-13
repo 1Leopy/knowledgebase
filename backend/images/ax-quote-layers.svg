@@ -1,0 +1,47 @@
+<svg role="img" width="316pt" height="348pt"
+ viewBox="0.00 0.00 316.00 348.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three layers so an AI cannot spend money on a guess: prepare_order checks the shop is open, the dish and at most 5 plates (the app allows 20) and saves a 5-minute quote in Postgres; place_order takes only the quoteId, peeks while it asks Bayo through the host, takes the quote once with DELETE RETURNING after a yes, rechecks the price and places exactly what was quoted unpaid; Bayo pays himself from the Paystack link</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 330.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-330.32 298.35,-330.32 298.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M268.35,-312.32C268.35,-312.32 12,-312.32 12,-312.32 6,-312.32 0,-306.32 0,-300.32 0,-300.32 0,-287.24 0,-287.24 0,-281.24 6,-275.24 12,-275.24 12,-275.24 268.35,-275.24 268.35,-275.24 274.35,-275.24 280.35,-281.24 280.35,-287.24 280.35,-287.24 280.35,-300.32 280.35,-300.32 280.35,-306.32 274.35,-312.32 268.35,-312.32"/>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-294.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">prepare_order, quantity 1 to 5</text>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-281.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">checks open, dish, price; saves quote 5 min</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M215.48,-243.24C215.48,-243.24 64.88,-243.24 64.88,-243.24 58.88,-243.24 52.88,-237.24 52.88,-231.24 52.88,-231.24 52.88,-218.16 52.88,-218.16 52.88,-212.16 58.88,-206.16 64.88,-206.16 64.88,-206.16 215.48,-206.16 215.48,-206.16 221.48,-206.16 227.48,-212.16 227.48,-218.16 227.48,-218.16 227.48,-231.24 227.48,-231.24 227.48,-237.24 221.48,-243.24 215.48,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-225.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">place_order(quoteId only)</text>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-212.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">peek, ask Bayo, then take</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.18,-274.8C140.18,-268.04 140.18,-260.18 140.18,-252.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.98,-253.24 140.18,-245.24 137.38,-253.24 142.98,-253.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M236.48,-174.16C236.48,-174.16 43.88,-174.16 43.88,-174.16 37.88,-174.16 31.88,-168.16 31.88,-162.16 31.88,-162.16 31.88,-149.08 31.88,-149.08 31.88,-143.08 37.88,-137.08 43.88,-137.08 43.88,-137.08 236.48,-137.08 236.48,-137.08 242.48,-137.08 248.48,-143.08 248.48,-149.08 248.48,-149.08 248.48,-162.16 248.48,-162.16 248.48,-168.16 242.48,-174.16 236.48,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">elicitation where the host can:</text>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Bayo confirms on his own screen</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.18,-205.72C140.18,-198.96 140.18,-191.1 140.18,-183.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.98,-184.16 140.18,-176.16 137.38,-184.16 142.98,-184.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M239.85,-105.08C239.85,-105.08 40.5,-105.08 40.5,-105.08 34.5,-105.08 28.5,-99.08 28.5,-93.08 28.5,-93.08 28.5,-80 28.5,-80 28.5,-74 34.5,-68 40.5,-68 40.5,-68 239.85,-68 239.85,-68 245.85,-68 251.85,-74 251.85,-80 251.85,-80 251.85,-93.08 251.85,-93.08 251.85,-99.08 245.85,-105.08 239.85,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">placed exactly as quoted, unpaid</text>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">price rechecked, key mcp&#45;&lt;quote&gt;</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.18,-136.64C140.18,-129.88 140.18,-122.02 140.18,-114.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.98,-115.08 140.18,-107.08 137.38,-115.08 142.98,-115.08"/>
+</g>
+<g id="node5" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M248.1,-36C248.1,-36 32.25,-36 32.25,-36 26.25,-36 20.25,-30 20.25,-24 20.25,-24 20.25,-12 20.25,-12 20.25,-6 26.25,0 32.25,0 32.25,0 248.1,0 248.1,0 254.1,0 260.1,-6 260.1,-12 260.1,-12 260.1,-24 260.1,-24 260.1,-30 254.1,-36 248.1,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="140.18" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Bayo opens the Paystack link himself</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.18,-67.36C140.18,-60.69 140.18,-53 140.18,-45.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.98,-45.76 140.18,-37.76 137.38,-45.76 142.98,-45.76"/>
+</g>
+</g>
+</svg>

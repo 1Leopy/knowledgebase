@@ -1,0 +1,27 @@
+<svg role="img" width="1027pt" height="73pt"
+ viewBox="0.00 0.00 1027.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The four test hosts of MCP in Production 5: a modern host that asks and the person says yes places the order asked exactly once; a modern host whose person says no places nothing; a host that cannot ask places from the quote alone, still once; and an older host that could ask by elicitation still gets no question, because our stateless server asks only in protocol 2026-07-28</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1009.35,-55.08 1009.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M212.85,-37.08C212.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 212.85,0 212.85,0 218.85,0 224.85,-6 224.85,-12 224.85,-12 224.85,-25.08 224.85,-25.08 224.85,-31.08 218.85,-37.08 212.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="112.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">modern host, can ask</text>
+<text xml:space="preserve" text-anchor="middle" x="112.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">yes: asked once, one order placed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M443.1,-37.08C443.1,-37.08 261.75,-37.08 261.75,-37.08 255.75,-37.08 249.75,-31.08 249.75,-25.08 249.75,-25.08 249.75,-12 249.75,-12 249.75,-6 255.75,0 261.75,0 261.75,0 443.1,0 443.1,0 449.1,0 455.1,-6 455.1,-12 455.1,-12 455.1,-25.08 455.1,-25.08 455.1,-31.08 449.1,-37.08 443.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="352.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">modern host, can ask</text>
+<text xml:space="preserve" text-anchor="middle" x="352.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no: asked once, nothing placed</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M696.35,-37.08C696.35,-37.08 492.5,-37.08 492.5,-37.08 486.5,-37.08 480.5,-31.08 480.5,-25.08 480.5,-25.08 480.5,-12 480.5,-12 480.5,-6 486.5,0 492.5,0 492.5,0 696.35,0 696.35,0 702.35,0 708.35,-6 708.35,-12 708.35,-12 708.35,-25.08 708.35,-25.08 708.35,-31.08 702.35,-37.08 696.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="594.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">host cannot ask</text>
+<text xml:space="preserve" text-anchor="middle" x="594.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no question: quote alone, still once</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M979.35,-37.08C979.35,-37.08 745.5,-37.08 745.5,-37.08 739.5,-37.08 733.5,-31.08 733.5,-25.08 733.5,-25.08 733.5,-12 733.5,-12 733.5,-6 739.5,0 745.5,0 745.5,0 979.35,0 979.35,0 985.35,0 991.35,-6 991.35,-12 991.35,-12 991.35,-25.08 991.35,-25.08 991.35,-31.08 985.35,-37.08 979.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="862.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">older host that could ask</text>
+<text xml:space="preserve" text-anchor="middle" x="862.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no question: protocol too old for our ask</text>
+</g>
+</g>
+</svg>

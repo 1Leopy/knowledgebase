@@ -1,0 +1,54 @@
+<svg role="img" width="613pt" height="299pt"
+ viewBox="0.00 0.00 613.00 299.00" xmlns="http://www.w3.org/2000/svg">
+<title>The N+1 problem in Axum: 20 orders each asking for their dish run 1 query for the orders and 20 for the dishes, 21 in all; async-graphqls DataLoader waits about 1 ms gathering the load_one calls made at nearly the same moment, then runs one WHERE id = ANY query, so it is 2 (30 orders: 31 without, 2 with)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 280.91)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-280.91 595,-280.91 595,18 -18,18"/>
+<g id="clust1" class="cluster">
+<polygon fill="white" stroke="#dc2626" points="8,-77.08 8,-150.91 254,-150.91 254,-77.08 8,-77.08"/>
+<text xml:space="preserve" text-anchor="middle" x="131" y="-135.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">without a loader: 21 queries</text>
+</g>
+<g id="clust2" class="cluster">
+<polygon fill="white" stroke="#059669" points="263,-8 263,-150.91 569,-150.91 569,-8 263,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-135.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">with DataLoader: 2 queries</text>
+</g>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M412.8,-262.91C412.8,-262.91 133.2,-262.91 133.2,-262.91 127.2,-262.91 121.2,-256.91 121.2,-250.91 121.2,-250.91 121.2,-238.91 121.2,-238.91 121.2,-232.91 127.2,-226.91 133.2,-226.91 133.2,-226.91 412.8,-226.91 412.8,-226.91 418.8,-226.91 424.8,-232.91 424.8,-238.91 424.8,-238.91 424.8,-250.91 424.8,-250.91 424.8,-256.91 418.8,-262.91 412.8,-262.91"/>
+<text xml:space="preserve" text-anchor="middle" x="273" y="-239.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">query { me { orders(first: 20) { dish { name } } } }</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M337.43,-194.91C337.43,-194.91 208.57,-194.91 208.57,-194.91 202.57,-194.91 196.57,-188.91 196.57,-182.91 196.57,-182.91 196.57,-170.91 196.57,-170.91 196.57,-164.91 202.57,-158.91 208.57,-158.91 208.57,-158.91 337.43,-158.91 337.43,-158.91 343.43,-158.91 349.43,-164.91 349.43,-170.91 349.43,-170.91 349.43,-182.91 349.43,-182.91 349.43,-188.91 343.43,-194.91 337.43,-194.91"/>
+<text xml:space="preserve" text-anchor="middle" x="273" y="-171.31" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 query: the 20 orders</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M273,-226.57C273,-219.8 273,-211.89 273,-204.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="275.8,-204.88 273,-196.88 270.2,-204.88 275.8,-204.88"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M233.68,-122.16C233.68,-122.16 28.32,-122.16 28.32,-122.16 22.32,-122.16 16.33,-116.16 16.33,-110.16 16.33,-110.16 16.33,-97.08 16.33,-97.08 16.33,-91.08 22.33,-85.08 28.33,-85.08 28.33,-85.08 233.68,-85.08 233.68,-85.08 239.68,-85.08 245.68,-91.08 245.68,-97.08 245.68,-97.08 245.68,-110.16 245.68,-110.16 245.68,-116.16 239.68,-122.16 233.68,-122.16"/>
+<text xml:space="preserve" text-anchor="middle" x="131" y="-104.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Order.dish resolver x 20</text>
+<text xml:space="preserve" text-anchor="middle" x="131" y="-91.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">20 queries, many for the same dish</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M237.9,-158.29C219.07,-148.84 195.67,-137.09 175.57,-127"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="176.94,-124.55 168.53,-123.46 174.43,-129.55 176.94,-124.55"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M549.05,-122.16C549.05,-122.16 282.95,-122.16 282.95,-122.16 276.95,-122.16 270.95,-116.16 270.95,-110.16 270.95,-110.16 270.95,-97.08 270.95,-97.08 270.95,-91.08 276.95,-85.08 282.95,-85.08 282.95,-85.08 549.05,-85.08 549.05,-85.08 555.05,-85.08 561.05,-91.08 561.05,-97.08 561.05,-97.08 561.05,-110.16 561.05,-110.16 561.05,-116.16 555.05,-122.16 549.05,-122.16"/>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-104.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">load_one(id) x 20 at nearly the same moment</text>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-91.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gathered over about a 1 ms wait</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M308.35,-158.29C327.31,-148.84 350.87,-137.09 371.12,-127"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="372.3,-129.53 378.21,-123.46 369.8,-124.52 372.3,-129.53"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M540.42,-53.08C540.42,-53.08 291.57,-53.08 291.57,-53.08 285.57,-53.08 279.57,-47.08 279.57,-41.08 279.57,-41.08 279.57,-28 279.57,-28 279.57,-22 285.57,-16 291.57,-16 291.57,-16 540.42,-16 540.42,-16 546.42,-16 552.42,-22 552.42,-28 552.42,-28 552.42,-41.08 552.42,-41.08 552.42,-47.08 546.42,-53.08 540.42,-53.08"/>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-35.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 query: WHERE id = ANY($1)</text>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-22.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">duplicates fetched once, answered by map</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M416,-84.64C416,-77.88 416,-70.02 416,-62.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="418.8,-63.08 416,-55.08 413.2,-63.08 418.8,-63.08"/>
+</g>
+</g>
+</svg>
