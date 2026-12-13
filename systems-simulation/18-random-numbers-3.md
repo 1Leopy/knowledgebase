@@ -4,7 +4,7 @@ id: 4dfadb52-100f-480a-bdf5-e089dcbc3201
 
 # Random Numbers 3: Period, Combined Generators and Streams
 
-A generator's period is how many numbers it gives before repeating, and the right constants make that period as long as possible.
+How long before the numbers repeat? A generator's period decides how far one stream can run.
 
 ## Before you start
 <!-- bite: 2d3e114e-f500-4b1b-bf6e-27428fb317d2 -->
@@ -24,6 +24,22 @@ A linear congruential generator only has m possible values, 0 to m − 1. As soo
 
 A long period matters: once the sequence repeats, the simulation is reusing the same randomness and its results stop being independent. A large modulus also helps in a second way: it gives a fine spacing between possible values (maximum density), so the numbers cover [0, 1] smoothly instead of in coarse steps.
 
+## Think of it like this
+<!-- bite: d163f2a9-1278-4fcf-b1f7-a4eff2447654 -->
+
+Think of a bicycle chainring turning through every position before it comes back to the same tooth. A small ring with a worn tooth skips positions and repeats early; a sound ring visits every position exactly once per revolution, and only the revolution after that repeats.
+
+A generator's values are those positions. Its period is one full revolution: how many distinct numbers it visits before the first repeat forces the whole sequence to start again. **Where the analogy stops working.** A chainring visits positions in a fixed order whatever the rider does, while a badly seeded generator can be trapped on a short sub‑cycle of positions and never reach the rest of the ring at all.
+
+## Terms used in period and streams
+<!-- bite: 543fd2e0-a63b-45a2-8091-94b1915a2877 -->
+
+1. **Period $P$:** This is how many numbers a generator gives before its values start repeating.
+2. **Relatively prime:** This means two whole numbers share no common factor greater than $1$, as $7$ and $1024$ do not.
+3. **Seed:** This is the starting value $X_0$, which can shorten the period even when the constants are sound.
+4. **Combined generator:** This is two or more multiplicative generators joined together for a far longer period.
+5. **Stream:** This is a separate piece of a generator's sequence, starting from its own seed, reserved for one source of randomness.
+
 ## The three rules for the longest period
 <!-- bite: 580aeb2f-3c34-41b4-89df-3961a9981223 -->
 
@@ -35,7 +51,7 @@ A long period matters: once the sequence repeats, the simulation is reusing the 
 
 Here k is any whole number, so "a = 1 + 4k" means a is one of 1, 5, 9, 13, ...
 
-## Example: a bad seed
+## Worked example 1: a bad seed
 <!-- bite: a4fb85a4-4f3f-4fb6-88a0-bdc422a4429a -->
 
 Take the multiplicative generator a = 13, m = 64, c = 0. Here m = 2⁶ and 13 = 5 + 8 × 1, so the rule promises P = 64/4 = 16, but only with an odd seed.
@@ -46,10 +62,58 @@ Take the multiplicative generator a = 13, m = 64, c = 0. Here m = 2⁶ and 13 = 
 
 An even seed throws away part of the cycle. The constants were fine; the seed spoiled them.
 
-## Example: a full mixed period
+## Seeing worked example 1
+<!-- bite: 4b8f205a-40da-4361-83c7-8ef740b5bdb8 -->
+
+![Periods of the multiplicative generator a 13, modulus 64, by seed: seeds 1 and 3 give the maximum period 16, even seed 2 gives 8, and even seed 4 gives only 4.](images/ss-18-bad-seed.svg)
+
+## Worked example 2: a full mixed period
 <!-- bite: 9c47e5f7-35a4-42be-9c53-9afe258e30b7 -->
 
 The mixed generator a = 5, c = 3, m = 16 meets both conditions: 3 has no common factor with 16, and 5 = 1 + 4 × 1. So it reaches the full period P = m = 16, visiting every value 0 to 15 exactly once before repeating, whatever the seed.
+
+## Seeing worked example 2
+<!-- bite: cc0b660e-dc40-40ae-aea8-d2cd14e3cb81 -->
+
+![The full mixed cycle with multiplier 5, increment 3 and modulus 16 from seed 7: the values 6, 1, 8, 11, 10, 5, 12, 15, 14, 9, 0, 3, 2, 13, 4 and back to 7 visit every value from 0 to 15 exactly once, so the period is the full 16.](images/ss-18-full-cycle.svg)
+
+## Worked example 3: a mixed generator that fails one condition
+<!-- bite: 4c0885d0-518f-4201-b881-7f7cdf054469 -->
+
+**Formula.** For mixed $m = 2^b$, the longest period is $P = m$ when $c$ is relatively prime to $m$ and $a = 1 + 4k$.
+
+**Knowns:** $m = 32$, $a = 5$, $c = 6$, seed $1$. **Want:** does it reach $P = 32$, and if not, where does it stop $=?$
+
+## Worked example 3 continued: even increment, trapped among the odds
+<!-- bite: 10e1e8a9-557d-4376-a50e-8b30b8883aaa -->
+
+**Put in the values:** $a = 5 = 1 + 4 \times 1$ passes. But $c = 6$ shares the factor $2$ with $m = 32$, so the coprime condition fails.
+
+Running it from seed $1$ gives $11$, $29$, $23$, $25$, $3$, \ldots — every value odd, because odd times $5$ plus even $6$ stays odd. There are only $16$ odd values on a dial of $32$, and the sequence cycles through them with period $\mathbf{16}$, half the promised maximum.
+
+## Seeing worked example 3
+<!-- bite: fe3db562-da89-425d-bda5-356401572156 -->
+
+![A mixed generator with modulus 32, multiplier 5 and increment 6 checked against the longest-period rules: the multiplier passes but increment 6 shares a factor with 32, so from seed 1 the period is only 16 instead of the maximum 32.](images/ss-18-conditions.svg)
+
+## Worked example 4: streams that keep a comparison fair
+<!-- bite: 0227a422-dd0c-47b2-b149-e269702bf97d -->
+
+**Setup.** A model compares two cashiers against three. Trace what happens to the randomness when the design changes.
+
+1. **One stream for everything:** adding the third cashier inserts extra service draws into the one sequence, so every later arrival also changes. The two runs no longer see the same customers.
+2. **One stream per source:** arrivals draw from their own seed, service times from theirs, breakdowns from theirs. Adding a cashier consumes more service numbers and leaves the arrivals stream untouched.
+
+## Worked example 4 continued: same customers, different design
+<!-- bite: 3c1351a8-6d90-46b6-977e-a27e6e39cfed -->
+
+3. **Rerun the comparison:** both designs face identical arrival times and identical service times per customer.
+4. **Read the result:** any difference in waiting comes from the extra cashier, not from a luckier day. That is the whole point of streams below.
+
+## Seeing worked example 4
+<!-- bite: e60f0179-4145-4ead-b496-7e5a903e2363 -->
+
+![Separate random-number streams for one source each: arrivals, service times and breakdowns each draw from their own seed into the model, so comparing two cashiers against three replays identical customers and any difference in waiting comes from the design, not from luck.](images/ss-18-streams.svg)
 
 ## Combined generators
 <!-- bite: c40bf01f-8a75-4c3a-8bea-9fcd077dfbe8 -->
@@ -69,8 +133,18 @@ The point is fair comparison. If you add a teller and rerun, the arrivals stream
 1. **Using an even seed with a multiplicative $2^b$ generator.** It shortens the period.
 2. **Forgetting the c condition.** For the full mixed period, c must have no common factor with m.
 3. **One stream for everything.** Changing one part of the model then reshuffles all the randomness, and comparisons get noisy.
+4. **Assuming the maximum period from the constants alone.** Worked example 3 meets one condition and misses the other; both must hold, seed included.
+5. **Treating a long period as a quality proof.** A long cycle can still be patterned; that is what the tests of lessons 19–20 are for.
+6. **Restarting every stream at the same seed.** Two sources fed identical streams march in lockstep, correlating arrivals with service times by accident.
 
 We can now make good-looking numbers. But looking good isn't proof. Next lesson tests them, starting with the Kolmogorov-Smirnov test for uniformity.
+
+## Limits: the rules cover the dials they cover
+<!-- bite: b07c49ff-7db4-468c-96d4-a080cff28b4a -->
+
+- **The longest-period rules are for prime‑power and prime moduli.** Other moduli have their own behaviour, so a table value from one row never transfers to another.
+- **Period is a length, not a certificate.** Worked example 2 visits every value and could still correlate neighbours; uniformity and independence are tested separately.
+- **Combined generators solve length, not design.** A period of $10^{18}$ removes the repeat problem and leaves the fair‑comparison problem, which only streams address.
 
 ## Check your understanding
 <!-- bite: 4ec50c3f-5fd4-4bb2-bf06-7e1671a304a0 -->
@@ -127,6 +201,52 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 4004aba0-d1e9-4fb1-8a69-f038016b3ccd -->
+
+Use the longest-period rules, then the values, on each calculable one.
+
+1. <!-- q: exact id="170fbce2" answer="128" -->
+   A multiplicative generator has $m = 512$ ($2^9$), with $a = 3 + 8k$ and an odd seed. What is its longest period?
+
+   <details><summary>Answer</summary>
+
+   Formula: for multiplicative $m = 2^b$ the longest period is $m/4 = 512/4 = \mathbf{128}$.
+
+   </details>
+
+2. <!-- q: exact id="984f3f9c" answer="512" -->
+   A mixed generator has $m = 512$, $c = 9$ and $a = 1 + 4k$. What is its longest period?
+
+   <details><summary>Answer</summary>
+
+   Formula: mixed $m = 2^b$ reaches $P = m$ when $c$ is relatively prime to $m$ ($9$ is odd, so it shares no factor with $512$) and $a = 1 + 4k$. Period $= \mathbf{512}$.
+
+   </details>
+
+3. <!-- q: exact id="26b3a662" answer="2" -->
+   A multiplicative generator has $X_0 = 2$, $a = 5$, $c = 0$ and $m = 16$. What is its period?
+
+   <details><summary>Answer</summary>
+
+   Run it: $5 \times 2 \bmod 16 = 10$, then $5 \times 10 \bmod 16 = 50 \bmod 16 = 2$, which is the seed again. The sequence is $2, 10, 2, 10, \ldots$, a period of $\mathbf{2}$ — an even seed trapped on a two‑value cycle.
+
+   </details>
+
+4. <!-- q: mcq id="7baad357" -->
+   A team compares a model with manual service times against the same model with exponential service times, all drawn from one stream. What goes wrong with the comparison?
+
+   - [ ] Nothing; one stream is always fairest
+   - [x] Changing the service draws reshuffles every later arrival too, so the runs face different customers
+   - [ ] The period becomes shorter than the modulus
+   - [ ] The arrivals stream becomes multiplicative
+
+   <details><summary>Answer</summary>
+
+   With one stream, every draw shifts the sequence for everything after it. Separate streams for arrivals and for service keep the customers identical across the two designs, so only the service distribution differs.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 07ee82dc-b1b8-4739-9628-baeeca1fc72d -->
 
@@ -135,6 +255,7 @@ You can find a generator's longest period and explain combined generators and st
 ## Related
 <!-- bite: 12ad07a3-3364-4455-be54-66fee9ca3f67 -->
 
+- Previous: [[systems-simulation/17-random-numbers-2|17 — Random Numbers 2]] — making numbers with multiply, add and remainder.
 - [[systems-simulation/index|Systems simulation map]]
 
 ## About this lesson
@@ -145,3 +266,5 @@ You can find a generator's longest period and explain combined generators and st
 **Where it sits:** lesson 18 of 38, in part 4 (random numbers and Monte Carlo).
 
 **Source:** the author's own SSG 517 study notes, section 4. The full mixed period example is added for this lesson; every period here is checked in `scripts/diagrams/systems_simulation.py`.
+
+Brought to standard on 2026-12-14: a question opening line, an everyday-picture bite and a numbered terms list; the bad-seed and full-period examples rebuilt as worked examples 1 and 2, with a failed-condition mixed case and a fair-comparison streams trace as worked examples 3 and 4 — each pictured from `scripts/diagrams/systems_simulation.py`; pitfalls extended from three to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.

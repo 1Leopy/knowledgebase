@@ -3623,6 +3623,7 @@ def ss22_checks():
     assert close(cp3['P0'], 0.2) and close(cp3['Lq'], 16 / 15, 1e-9) and close(cp3['Wq'], 4 / 15, 1e-9)
     assert close(2.201 * 3.6 / math.sqrt(12), 2.287346, 1e-6)
     assert close(pk_wq(0.1, 5, 4), 2.9)
+    assert close(60 / 12, 5)
     assert close(8 / 9, 0.888889, 1e-6)
     assert close(mm1(6, 10)['L'], 1.5) and close(8 * 0.25, 2)
     assert close(mmc(6, 4, 2)['P0'], 1 / 7) and close(11 - 4, 7) and close(10 / 14, 0.714286, 1e-6)
