@@ -15,33 +15,48 @@ You meet research everywhere at university: a final-year project, a seminar pape
 1. [[research/01-what-research-is|01 — What Research Is]]: the mindset, what a "contribution" means, and the kinds of research (empirical, theoretical, systems, qualitative).
 2. [[research/02-reading-papers|02 — Reading Papers]]: the three-pass method, reading critically, and mapping a field.
 3. [[research/03-finding-a-problem-and-literature-review|03 — Finding a Problem and the Literature Review]]: spotting a real gap, and doing a literature review.
-4. [[research/04-research-questions-and-hypotheses|04 — Research Questions and Hypotheses]]: framing a good, scoped, answerable question; hypotheses and falsifiability.
-5. [[research/05-methodology-and-experiment-design|05 — Methodology and Experiment Design]]: sound design, baselines, ablations, controls, threats to validity, reproducibility.
-6. [[research/06-analyzing-and-interpreting-results|06 — Analysing and Interpreting Results]]: honest analysis, statistical significance, negative results, over-claiming.
-7. [[research/07-research-ethics-and-integrity|07 — Research Ethics and Integrity]]: plagiarism, p-hacking, authorship, data ethics, open science.
+4. [[research/04-research-questions-and-hypotheses-1|04 — Research Questions and Hypotheses 1: Turning Fuzzy Words into Measurements]]: turning a topic into a question, and every fuzzy word into an exact metric, worked on one week of data.
+5. [[research/05-research-questions-and-hypotheses-2|05 — Research Questions and Hypotheses 2: Variables, Falsifiable Hypotheses and a Dated Plan]]: the four kinds of variable and hunting confounds, kinds of question, a hypothesis that could be wrong, and dating the plan.
+6. [[research/06-methodology-and-experiment-design-1|06 — Methodology and Experiment Design 1: Changing Only What You Test]]: a fair comparison, randomising, baselines to beat, equal effort, ablations, and measuring well.
+- [[research/checkpoint-1|Checkpoint 1: Research, Questions and Fair Tests]]: a 1-hour test on everything in lessons 01 to 06.
+7. [[research/07-methodology-and-experiment-design-2|07 — Methodology and Experiment Design 2: Validity, Threats and the Pilot]]: the four kinds of validity, threats to your study, fixing rules, reproducibility, and a pilot.
+8. [[research/08-analyzing-and-interpreting-results-1|08 — Analysing and Interpreting Results 1: Real or Luck — the Coin-Flip Test]]: scoring against baselines, counting only disagreement days, and the coin-flip test for a p-value.
+9. [[research/09-analyzing-and-interpreting-results-2|09 — Analysing and Interpreting Results 2: Saying Only What You Showed]]: effect size, narrow claims, boring explanations, null results, and writing `results.md`.
+10. [[research/10-research-ethics-and-integrity|10 — Research Ethics and Integrity]]: plagiarism, p-hacking, authorship, data ethics, open science.
 
 ## Part B: Writing the paper
 
-8. [[research/08-anatomy-of-a-paper|08 — The Anatomy of a Paper]]: section by section, from abstract to conclusion, and the argument underneath it.
-9. [[research/09-scientific-writing-craft|09 — Scientific Writing Craft]]: clarity, precision, the story and the claim, and the common mistakes.
-10. [[research/10-figures-tables-and-presenting-data|10 — Figures, Tables and Presenting Data]]: figures that carry the argument, and honest visualisation. 
-11. [[research/11-paper-types-and-writing-styles|11 — Paper Types and Writing Styles]]: empirical, systems, theory, hardware, survey and position papers, and how fields differ.
-12. [[research/12-citations-referencing-and-tools|12 — Citations, Referencing and Tools]]: citation styles, BibTeX and Zotero, LaTeX and Overleaf, avoiding plagiarism.
-13. [[research/13-authoring-tools|13 — Authoring Tools]]: word processors used properly: styles, numbered captions and cross-references, templates, tracked changes, and a PDF ready to submit.
+11. [[research/11-anatomy-of-a-paper|11 — The Anatomy of a Paper]]: section by section, from abstract to conclusion, and the argument underneath it.
+12. [[research/12-scientific-writing-craft|12 — Scientific Writing Craft]]: clarity, precision, the story and the claim, and the common mistakes.
+13. [[research/13-figures-tables-and-presenting-data-1|13 — Figures, Tables and Presenting Data 1: Choosing a Form and Drawing It Honestly]]: choosing figure, table or sentence, the anatomy of a figure, captions, and how charts mislead.
+- [[research/checkpoint-2|Checkpoint 2: Validity, Honest Results and Writing]]: a 1-hour test on everything in lessons 01 to 13.
+14. [[research/14-figures-tables-and-presenting-data-2|14 — Figures, Tables and Presenting Data 2: Readable Figures, Drawn from Data]]: figures everyone can read, drawn from the data by a script, captions and Table 1 into the paper, and the honesty check.
+15. [[research/15-paper-types-and-writing-styles|15 — Paper Types and Writing Styles]]: empirical, systems, theory, hardware, survey and position papers, and how fields differ.
+16. [[research/16-citations-referencing-and-tools|16 — Citations, Referencing and Tools]]: citation styles, BibTeX and Zotero, LaTeX and Overleaf, avoiding plagiarism.
+17. [[research/17-authoring-tools|17 — Authoring Tools]]: word processors used properly: styles, numbered captions and cross-references, templates, tracked changes, and a PDF ready to submit.
 
 ## Part C: Getting it out
 
-14. [[research/14-venues-and-publication|14 — Venues and the Publication Process]]: preprints, conferences and journals, and choosing where to submit.
-15. [[research/15-peer-review-and-rebuttals|15 — Peer Review and Rebuttals]]: how review works, reading your reviews, writing a rebuttal, being a reviewer.
-16. [[research/16-presenting-and-defending|16 — Presenting and Defending]]: talks, posters, and defending your work.
+18. [[research/18-venues-and-publication|18 — Venues and the Publication Process]]: preprints, conferences and journals, and choosing where to submit.
+19. [[research/19-peer-review-and-rebuttals|19 — Peer Review and Rebuttals]]: how review works, reading your reviews, writing a rebuttal, being a reviewer.
+- [[research/checkpoint-3|Checkpoint 3: Figures from Data, Types, Citations and Review]]: a 1-hour test on everything in lessons 01 to 19.
+20. [[research/20-presenting-and-defending|20 — Presenting and Defending]]: talks, posters, and defending your work.
 
 ## Part D: Reports
 
-17. [[research/17-what-reports-are|17 — What Reports Are]]: reports against papers, writing for a known reader, front matter and page numbering, executive summaries, and one reusable template.
-18. [[research/18-lab-reports|18 — Lab Reports]]: aim to conclusion, a worked calibration of the rain gauge, uncertainty, and how lab reports are marked.
-19. [[research/19-technical-reports|19 — Technical Reports]]: answer first, recommendations people can act on, and a weighted decision matrix with a sensitivity check.
-20. [[research/20-siwes-and-internship-reports|20 — SIWES and Internship Reports]]: the logbook, chapters by theme, the organisation, recommendations and the seminar.
-21. [[research/21-project-and-final-year-reports|21 — Project and Final-Year Reports]]: the five chapters, aim and objectives, a page budget, the timeline, the supervisor and the defence.
+21. [[research/21-what-reports-are|21 — What Reports Are]]: reports against papers, writing for a known reader, front matter and page numbering, executive summaries, and one reusable template.
+22. [[research/22-lab-reports|22 — Lab Reports]]: aim to conclusion, a worked calibration of the rain gauge, uncertainty, and how lab reports are marked.
+23. [[research/23-technical-reports|23 — Technical Reports]]: answer first, recommendations people can act on, and a weighted decision matrix with a sensitivity check.
+24. [[research/24-siwes-and-internship-reports|24 — SIWES and Internship Reports]]: the logbook, chapters by theme, the organisation, recommendations and the seminar.
+25. [[research/25-project-and-final-year-reports|25 — Project and Final-Year Reports]]: the five chapters, aim and objectives, a page budget, the timeline, the supervisor and the defence.
+
+## Test yourself
+
+- [[research/mock-exam-1|Mock Exam 1]]: a 3-hour whole-subject paper — answer any four of six case questions, with worked answers.
+- [[research/mock-exam-2|Mock Exam 2]]: a second 3-hour whole-subject paper in the same format, with new questions.
+- [[research/mock-exam-3|Mock Exam 3]]: a third 3-hour whole-subject paper in the same format, with new questions.
+- [[research/question-bank|Research and Paper Writing Question Bank]]: extra worked practice questions for every part, with fresh numbers. No timer, no points.
+- **Checkpoint exams**: 1-hour papers after lessons 06, 13 and 19, each covering everything so far. Each sits in the lesson list above at its point: [[research/checkpoint-1|Checkpoint 1]], [[research/checkpoint-2|Checkpoint 2]] and [[research/checkpoint-3|Checkpoint 3]].
 
 ## How to actually learn this
 
@@ -59,4 +74,4 @@ Reading this subject won't make you a researcher; doing research will. The path 
 
 **Sources:** distilled from the standard guidance on doing research and writing papers: *The Craft of Research* (Booth, Colomb and Williams), Simon Peyton Jones's "How to Write a Great Research Paper", Keshav's three-pass method for reading papers, *Writing for Computer Science* (Zobel), and standard scientific-method and peer-review practice.
 
-**Status:** all 21 lessons are full lessons (10–21 written 2026-12-08). The weather study runs from the first question to a presented, shared paper (parts A–C), and part D turns it into a lab report, a technical report, and plans for a SIWES and a final-year report. Added to EruditeMe on 2026-11-26 (before that, `scripts/lesson-ids.py` left this folder out). Lessons are being brought up to the course standard one at a time: plain opening, everyday picture, pictures, a quiz, and this "About" section at the end.
+**Status:** all 25 lessons are full lessons (written 2026-12-08, then brought to the standard; Research Questions and Hypotheses, Methodology and Experiment Design, Analysing and Interpreting Results, and Figures, Tables and Presenting Data each split into two parts on 2026-12-13, taking the subject to 25 lessons). The weather study runs from the first question to a presented, shared paper (parts A–C), and part D turns it into a lab report, a technical report, and plans for a SIWES and a final-year report. Added to EruditeMe on 2026-11-26 (before that, `scripts/lesson-ids.py` left this folder out). Lessons are being brought up to the course standard one at a time: plain opening, everyday picture, pictures, a quiz, and this "About" section at the end.

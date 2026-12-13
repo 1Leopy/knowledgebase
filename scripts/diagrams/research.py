@@ -1115,6 +1115,294 @@ def decision_matrix():
     assert max(tot, key=tot.get) == max(alt, key=alt.get) == 'app B'
 
 
+# Wave 27 split pictures: part-2 lessons that would otherwise carry no picture.
+READABLE_BAD = (('#dc2626', 'red'), ('#059669', 'green'))
+READABLE_GOOD = ((BLUE, 'blue', 'circle', 'solid'), (ORANGE, 'orange', 'triangle', 'dashed'))
+
+
+def readable_figures():
+    assert [name for _, name in READABLE_BAD] == ['red', 'green']
+    assert [name for _, name, _, _ in READABLE_GOOD] == ['blue', 'orange']
+    assert len({c for c, *_ in READABLE_GOOD}) == 2
+    assert {m for *_, m, _ls in [(c, n, m, d) for c, n, m, d in READABLE_GOOD]} == {'circle', 'triangle'}
+    assert [d for *_, d in READABLE_GOOD] == ['solid', 'dashed']
+    s = Svg(660, 340, 'Two lines drawn two ways. Left, bad: red and green lines differ only by colour, and the greyscale '
+                      'copies underneath are the same grey. Right, good: a blue line with circle markers and an orange '
+                      'dashed line with triangle markers stay tell-apart in greyscale as dark and light grey, and blue '
+                      'against orange is colour-blind safe')
+    # left panel: red/green only-colour lines at y=90/130, greyscale copies at y=210/250, both #9ca3af
+    s.text(185, 40, 'only colour differs: red / green', size=13, weight='bold', color='#dc2626')
+    s.line(60, 90, 310, 90, color='#dc2626', width=4)
+    s.line(60, 130, 310, 130, color='#059669', width=4)
+    s.text(185, 180, 'in greyscale: the same grey', size=12.5, color=GREY)
+    s.line(60, 210, 310, 210, color='#9ca3af', width=4)
+    s.line(60, 250, 310, 250, color='#9ca3af', width=4)
+    # right panel: blue solid + circles at y=90, orange dashed + triangles at y=130; greyscale dark/light at y=210/250
+    s.text(495, 40, 'colour + marker + dash: blue / orange', size=13, weight='bold', color=BLUE)
+    s.line(370, 90, 620, 90, color=BLUE, width=4)
+    for x in (410, 470, 530, 590):
+        s.circle(x, 90, 7, BLUE)
+    s.line(370, 130, 620, 130, color=ORANGE, width=4, dash='10 6')
+    for x in (410, 470, 530, 590):
+        s.add(f'<polygon points="{x},120 {x - 8},136 {x + 8},136" fill="{ORANGE}"/>')
+    s.text(495, 180, 'in greyscale: dark and light, still apart', size=12.5, color=GREY)
+    s.line(370, 210, 620, 210, color='#374151', width=4)
+    for x in (410, 470, 530, 590):
+        s.circle(x, 210, 7, '#374151')
+    s.line(370, 250, 620, 250, color='#9ca3af', width=4, dash='10 6')
+    for x in (410, 470, 530, 590):
+        s.add(f'<polygon points="{x},240 {x - 8},256 {x + 8},256" fill="#9ca3af"/>')
+    s.text(330, 305, 'never let colour be the only difference', size=13, weight='bold', color=GREEN)
+    s.save('rs-readable-figures.svg', OUT)
+
+
+def effect_size_gap():
+    pct = {k: round(100 * v / DAYS) for k, v in BASELINE_HITS.items()}
+    assert pct['app B'] == 79 and pct['"like today"'] == 61
+    gap = pct['app B'] - pct['"like today"']
+    assert gap == 18 and round(DAYS * gap / 100) == 5
+    assert round(90 * 1 / 100) == 1
+    s = Svg(660, 330, 'Effect size in plain units. App B was right on 79 percent of days and the tomorrow-will-be-like-today '
+                      'guess on 61 percent: a gap of 18 percentage points, about five more right days in 28. A gap of 1 '
+                      'percentage point is about one day in three months, even if a huge sample made it significant')
+    y0, top = 260, 50
+    sy = lambda v: y0 - v / 100 * (y0 - top)
+    for v in (0, 25, 50, 75, 100):
+        s.line(110, sy(v), 560, sy(v), color='#e5e7eb', width=1)
+        s.text(100, sy(v) + 4, f'{v}%', size=11.5, color=GREY, anchor='end')
+    bars = [(200, pct['"like today"'], GREY, '"like today": 61%'),
+            (400, pct['app B'], BLUE, 'app B: 79%')]
+    for x, v, col, lab in bars:
+        s.rect(x - 35, sy(v), 70, y0 - sy(v), col, opacity=0.85)
+        s.text(x, sy(v) - 10, lab, size=13, weight='bold')
+    s.line(445, sy(79), 445, sy(61), color=ORANGE, width=3)
+    s.text(455, (sy(79) + sy(61)) / 2 + 4, 'gap: 18 points', size=13, weight='bold', color=ORANGE, anchor='start')
+    s.text(330, 295, 'about five more right days in 28; 1 point is about one day in three months', size=12.5, color=GREY)
+    s.text(330, 25, 'how big is the difference, in plain units?', size=14, weight='bold')
+    s.save('rs-effect-size-gap.svg', OUT)
+
+
+
+# ---------- Wave 28: testing layer checks and sketch pictures ----------
+def wave28_bank_checks():
+    from math import comb
+    assert round(100 * 9 / 12) == 75
+    errs = [1, 1, 0, 3]
+    assert round(sum(errs) / len(errs), 2) == 1.25
+    tail = sum(comb(11, k) for k in range(8, 12))
+    assert tail == 232 and round(tail / 2 ** 11, 3) == 0.113
+    assert (72 - 40) / (48 - 40) == 4.0 and round(72 / 48, 2) == 1.5
+    assert round(0.05 / 4, 4) == 0.0125
+    cites = sorted([14, 9, 8, 4, 2, 1], reverse=True)
+    h = max(i + 1 for i, c in enumerate(cites) if c >= i + 1)
+    assert h == 4 and round(240 / 48, 1) == 5.0
+    area8 = math.pi * 4.0 ** 2
+    assert round(area8, 2) == 50.27 and round(10 * 120 / area8, 2) == 23.87
+    assert round(2 * 100 * 0.24 / 12.0, 1) == 4.0
+    w = [0.40, 0.30, 0.20, 0.10]
+    tot = lambda s: round(sum(wi * si for wi, si in zip(w, s)), 2)
+    assert [tot(s) for s in ([4, 3, 5, 2], [5, 4, 3, 3], [2, 2, 4, 5])] == [3.7, 4.1, 2.7]
+    w2 = [0.25, 0.25, 0.35, 0.15]
+    tot2 = lambda s: round(sum(wi * si for wi, si in zip(w2, s)), 2)
+    assert [tot2(s) for s in ([4, 3, 5, 2], [5, 4, 3, 3], [2, 2, 4, 5])] == [3.8, 3.75, 3.15]
+    assert sum([6, 12, 12, 15, 4]) == 49 and sum([8, 15, 15, 18, 5]) == 61
+    assert 8 + 15 + 15 + 18 + 4 == 60
+    assert 20 + 40 + 60 + 120 + 40 + 20 == 300 and round(120 / 300 * 100) == 40
+
+
+def wave28_cp_checks():
+    from math import comb
+    assert round(100 * 13 / 20) == 65
+    assert round((2 + 1 + 2 + 2) / 4, 2) == 1.75
+    assert round(100 * 18 / 30) == 60
+    tail = sum(comb(12, k) for k in range(9, 13))
+    assert tail == 299 and round(tail / 2 ** 12, 3) == 0.073
+    assert round((85 - 50) / (65 - 50), 2) == 2.33 and round(85 / 65, 2) == 1.31
+    assert round(100 * 34 / 40) == 85 and round(100 * 26 / 40) == 65 and round(100 * 22 / 40) == 55
+    assert round(0.05 / 5, 3) == 0.01
+    cites = sorted([12, 10, 6, 6, 5, 2], reverse=True)
+    assert max(i + 1 for i, c in enumerate(cites) if c >= i + 1) == 5
+    assert round((66 - 45) / (54 - 45), 2) == 2.33 and round(66 / 54, 2) == 1.22
+
+
+def wave28_mock_checks():
+    from math import comb
+    t1 = sum(comb(10, k) for k in range(8, 11))
+    assert t1 == 56 and round(t1 / 2 ** 10, 3) == 0.055
+    t2 = sum(comb(14, k) for k in range(10, 15))
+    assert t2 == 1471 and round(t2 / 2 ** 14, 3) == 0.09
+    t3 = sum(comb(16, k) for k in range(11, 17))
+    assert t3 == 6885 and round(t3 / 2 ** 16, 3) == 0.105
+    assert round(0.05 / 8, 5) == 0.00625
+    assert 70 - 55 == 15 and round(40 * 0.15) == 6
+    assert round(100 * 38 / 50) == 76 and round(100 * 41 / 50) == 82
+    cites = sorted([20, 15, 11, 9, 9, 4, 4, 2], reverse=True)
+    assert max(i + 1 for i, c in enumerate(cites) if c >= i + 1) == 5
+    w = [0.45, 0.25, 0.20, 0.10]
+    tot = lambda s: round(sum(wi * si for wi, si in zip(w, s)), 2)
+    assert [tot(s) for s in ([4, 3, 4, 3], [5, 4, 2, 4], [1, 2, 5, 1])] == [3.65, 4.05, 2.05]
+    w2 = [0.30, 0.20, 0.35, 0.15]
+    tot2 = lambda s: round(sum(wi * si for wi, si in zip(w2, s)), 2)
+    assert [tot2(s) for s in ([4, 3, 4, 3], [5, 4, 2, 4], [1, 2, 5, 1])] == [3.65, 3.6, 2.6]
+    area12 = math.pi * 6.0 ** 2
+    assert round(area12, 2) == 113.1 and round(10 * 250 / area12, 2) == 22.1
+    assert round(100 * 22.6 / 22.1, 1) == 102.3
+    assert 6 + 12 + 12 + 15 + 3 == 48
+    assert 6 + 42 == 48
+    assert 2 + 3 + 1 + 4 + 3 == 13 and 13 - 1 == 12
+    assert 60 + 120 + 180 + 360 + 120 + 60 == 900
+    assert 15 + 15 + 25 + 10 + 25 + 10 == 100
+    assert (88 - 60) / (64 - 60) == 7.0 and round(88 / 64, 3) == 1.375
+    assert round(0.05 / 3, 4) == 0.0167
+
+
+def gauge_theory():
+    area = math.pi * (TIN_D_CM / 2) ** 2
+    assert round(area, 2) == 78.54 and round(10 * 100 / area, 2) == 12.73
+    s = Svg(660, 340, 'Seeing the gauge theory: a straight-sided tin 10.0 cm across has a base area of 78.54 square centimetres, '
+                      'so 100 mL of water (100 cubic centimetres) stands 12.73 mm deep in it: depth equals volume divided by '
+                      'base area. The water depth in the drawing is exaggerated; with every symbol defined, the same equation '
+                      'gives the theory depth for every volume poured')
+    s.rect(180, 70, 300, 200, '#ffffff', stroke=INK, width=2.5)
+    s.rect(190, 238, 280, 22, '#bfdbfe', stroke=BLUE)
+    s.line(180, 60, 480, 60, color=INK, width=2)
+    s.add('<polygon points="180,60 192,54 192,66"/>')
+    s.add('<polygon points="480,60 468,54 468,66"/>')
+    s.text(330, 48, 'inside diameter d = 10.0 cm', size=13, weight='bold')
+    s.text(330, 140, 'straight-sided tin', size=13, color=GREY)
+    s.text(555, 150, 'V = volume poured', size=12.5, anchor='start')
+    s.line(480, 150, 545, 150, color=BLUE, width=1.5)
+    s.text(555, 235, 'h = 12.73 mm for V = 100 mL', size=12.5, weight='bold', anchor='start', color=BLUE)
+    s.line(492, 238, 545, 238, color=BLUE, width=1.5)
+    s.text(330, 295, 'A = pi (d/2)^2 = 78.54 cm2   |   h = V / A', size=12.5, weight='bold')
+    s.text(330, 318, 'water drawn deeper than the 12.73 mm it really is', size=11.5, color=GREY)
+    s.save('rs-gauge-theory.svg', OUT)
+
+
+def cp1_variables():
+    assert True
+    s = Svg(660, 330, 'Variables in a solar cooker study. The independent variable, which cooker (box or panel), is what you change; '
+                      'an arrow runs from it to the dependent variable, minutes to cook the rice and the temperature reached, which '
+                      'you measure. Below, the controlled variables are held the same: same rice amount, same pot, same start time. '
+                      'Above, a confound sneaks in with a dashed arrow: if the box cooker is always tried at noon and the panel at '
+                      '3 pm, the sun, not the cooker, could explain a difference')
+    s.rect(30, 110, 200, 80, '#dbeafe', stroke=BLUE, width=2)
+    s.text(130, 140, 'independent', size=14, weight='bold', color=BLUE)
+    s.text(130, 162, 'box or panel cooker', size=12.5)
+    s.rect(430, 110, 200, 80, '#d1fae5', stroke=GREEN, width=2)
+    s.text(530, 140, 'dependent', size=14, weight='bold', color=GREEN)
+    s.text(530, 162, 'minutes to cook rice', size=12.5)
+    s.line(232, 150, 420, 150, color=INK, width=2.5)
+    s.rect(130, 230, 400, 70, '#f3f4f6', stroke=GREY)
+    s.text(330, 254, 'controlled: same for every cook', size=13.5, weight='bold')
+    s.text(330, 276, 'same rice and pot · same start time', size=12.5, color=GREY)
+    s.rect(200, 15, 260, 62, '#fee2e2', stroke=RED, width=2)
+    s.text(330, 38, 'confound: sun by start time', size=13.5, weight='bold', color=RED)
+    s.text(330, 58, 'box at noon, panel at 3 pm', size=12, color=RED)
+    s.line(390, 79, 470, 106, color=RED, width=2, dash='6 4')
+    s.save('rs-cp1-variables.svg', OUT)
+
+
+def cp2_honest_bars():
+    vals = [('method X', 85), ('method Y', 65), ('best guess', 55)]
+    assert [v for _, v in vals] == [85, 65, 55]
+    s = Svg(660, 340, 'The honest chart: method X right on 85 percent of days, method Y on 65 percent, and the best simple guess '
+                      'on 55 percent, drawn as bars from a zero axis with each value labelled on its bar, so the differences look '
+                      'the size they are')
+    y0, top = 270, 50
+    sy = lambda v: y0 - v / 100 * (y0 - top)
+    for v in (0, 25, 50, 75, 100):
+        s.line(90, sy(v), 600, sy(v), color='#e5e7eb', width=1)
+        s.text(80, sy(v) + 4, f'{v}%', size=11.5, color=GREY, anchor='end')
+    for i, (lab, v) in enumerate(vals):
+        x = 170 + i * 160
+        col = BLUE if i == 0 else (ORANGE if i == 1 else GREY)
+        s.rect(x - 35, sy(v), 70, y0 - sy(v), col, opacity=0.85)
+        s.text(x, sy(v) - 10, f'{v}%', size=13, weight='bold')
+        s.text(x, y0 + 20, lab, size=12.5)
+    s.text(330, 25, 'days right (%, n = 40): the axis starts at zero', size=14, weight='bold')
+    s.save('rs-cp2-honest-bars.svg', OUT)
+
+
+def cp3_chart_critique():
+    assert round((66 - 45) / (54 - 45), 2) == 2.33 and round(66 / 54, 2) == 1.22
+    s = Svg(680, 330, 'The same two scores drawn twice. Left, misleading: the axis starts at 45 percent, so 66 percent looks about '
+                      '2.3 times 54 percent. Right, honest: the axis starts at zero, so one bar is about 1.2 times the other, as '
+                      'the numbers say')
+    for panel, (x0, lo, title) in enumerate([(60, 45, 'axis from 45: misleading'), (390, 0, 'axis from 0: honest')]):
+        y0, top = 260, 60
+        sy = lambda v: y0 - (v - lo) / (100 - lo) * (y0 - top)
+        for v in range(lo, 101, 15 if lo == 0 else 10):
+            s.line(x0, sy(v), x0 + 220, sy(v), color='#e5e7eb', width=1)
+            s.text(x0 - 8, sy(v) + 4, f'{v}%', size=11, color=GREY, anchor='end')
+        for i, v in enumerate([66, 54]):
+            x = x0 + 40 + i * 100
+            s.rect(x, sy(v), 55, y0 - sy(v), BLUE if panel else '#dc2626', opacity=0.85)
+            s.text(x + 27, sy(v) - 8, f'{v}%', size=12, weight='bold')
+        s.text(x0 + 110, 38, title, size=13, weight='bold', color='#dc2626' if panel == 0 else BLUE)
+    s.save('rs-cp3-chart-critique.svg', OUT)
+
+
+def mock1_chart_critique():
+    assert (88 - 60) / (64 - 60) == 7.0 and round(88 / 64, 3) == 1.375
+    s = Svg(680, 330, 'Critique of a draft chart of two scores, 88 percent and 64 percent. Left, the draft: the axis starts at 60 '
+                      'percent, so the taller bar looks seven times the shorter. Right, redrawn honestly from zero: one bar is '
+                      '1.375 times the other, which is what the numbers say')
+    for panel, (x0, lo, title) in enumerate([(60, 60, 'draft: axis from 60'), (390, 0, 'redrawn: axis from 0')]):
+        y0, top = 260, 60
+        sy = lambda v: y0 - (v - lo) / (100 - lo) * (y0 - top)
+        for v in range(lo, 101, 20 if lo == 0 else 10):
+            s.line(x0, sy(v), x0 + 220, sy(v), color='#e5e7eb', width=1)
+            s.text(x0 - 8, sy(v) + 4, f'{v}%', size=11, color=GREY, anchor='end')
+        for i, v in enumerate([88, 64]):
+            x = x0 + 40 + i * 100
+            s.rect(x, sy(v), 55, y0 - sy(v), BLUE if panel else '#dc2626', opacity=0.85)
+            s.text(x + 27, sy(v) - 8, f'{v}%', size=12, weight='bold')
+        s.text(x0 + 110, 38, title, size=13, weight='bold', color='#dc2626' if panel == 0 else BLUE)
+    s.save('rs-m1-chart-critique.svg', OUT)
+
+
+def mock2_schedule():
+    assert 4 * 3 == 12
+    s = Svg(660, 320, 'A fair schedule for three dryers over four weeks. Every dryer is read every day, so each faces exactly the '
+                      'same weather, and the reading order is shuffled each day, so no dryer is favoured by always being read first')
+    s.text(330, 30, 'every dryer, every day, in a shuffled order', size=14, weight='bold')
+    for w in range(4):
+        x = 90 + w * 140
+        s.text(x + 60, 75, f'week {w + 1}', size=12, weight='bold', color=GREY)
+        for k, lab in enumerate(['dryer A', 'dryer B', 'dryer C']):
+            y = 90 + k * 45
+            s.rect(x, y, 120, 30, '#d1fae5', stroke=GREY)
+            s.text(x + 60, y + 20, lab, size=12)
+    s.text(330, 260, 'same weather for all three · only the dryer differs', size=13, weight='bold', color=GREEN)
+    s.text(330, 285, 'read all three every day, in an order shuffled that day', size=12, color=GREY)
+    s.save('rs-m2-fair-schedule.svg', OUT)
+
+
+def mock3_stove_matrix():
+    w = [0.45, 0.25, 0.20, 0.10]
+    scores = {'improved clay': [4, 3, 4, 3], 'metal stove': [5, 4, 2, 4], 'three-stone fire': [1, 2, 5, 1]}
+    tot = {k: round(sum(wi * si for wi, si in zip(w, v)), 2) for k, v in scores.items()}
+    assert tot == {'improved clay': 3.65, 'metal stove': 4.05, 'three-stone fire': 2.05}
+    s = Svg(660, 320, 'Weighted totals for three stoves. The metal stove scores 4.05, the improved clay stove 3.65, and the '
+                      'three-stone baseline 2.05, on criteria weighted fuel saving 0.45, cooking time 0.25, cost 0.20 and smoke 0.10')
+    y0 = 60
+    for i, (lab, v) in enumerate(tot.items()):
+        y = y0 + i * 70
+        s.text(170, y + 18, lab, size=13, anchor='end')
+        s.rect(185, y, v * 80, 30, BLUE if v == max(tot.values()) else GREY, opacity=0.85)
+        s.text(185 + v * 80 + 10, y + 20, f'{v:.2f}', size=13, weight='bold', anchor='start')
+    s.text(330, 290, 'weighted score (weights sum to 1.00): metal stove wins on these weights', size=12.5, color=GREY)
+    s.save('rs-m3-stove-matrix.svg', OUT)
+
+
+
+def wave28_mock23_checks():
+    assert round(100 * 17 / 25) == 68
+    assert round((2 + 0 + 1 + 4 + 1) / 5, 1) == 1.6
+    assert round(315 / 45, 1) == 7.0
+
+
 if __name__ == '__main__':
     knowledge_edge()
     lifecycle()
@@ -1155,4 +1443,17 @@ if __name__ == '__main__':
     logbook_to_report()
     paper_to_chapters()
     decision_matrix()
+    readable_figures()
+    effect_size_gap()
+    wave28_bank_checks()
+    wave28_cp_checks()
+    wave28_mock_checks()
+    gauge_theory()
+    cp1_variables()
+    cp2_honest_bars()
+    cp3_chart_critique()
+    mock1_chart_critique()
+    mock2_schedule()
+    mock3_stove_matrix()
+    wave28_mock23_checks()
     print('research diagrams: done')

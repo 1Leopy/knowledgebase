@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" role="img">
+<title>Seeing the gauge theory: a straight-sided tin 10.0 cm across has a base area of 78.54 square centimetres, so 100 mL of water (100 cubic centimetres) stands 12.73 mm deep in it: depth equals volume divided by base area. The water depth in the drawing is exaggerated; with every symbol defined, the same equation gives the theory depth for every volume poured</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="180.0" y="70.0" width="300.0" height="200.0" fill="#ffffff" stroke="#1f2933" stroke-width="2.5" fill-opacity="1"/>
+<rect x="190.0" y="238.0" width="280.0" height="22.0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<line x1="180.0" y1="60.0" x2="480.0" y2="60.0" stroke="#1f2933" stroke-width="2"/>
+<polygon points="180,60 192,54 192,66"/>
+<polygon points="480,60 468,54 468,66"/>
+<text x="330.0" y="48.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">inside diameter d = 10.0 cm</text>
+<text x="330.0" y="140.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">straight-sided tin</text>
+<text x="555.0" y="150.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">V = volume poured</text>
+<line x1="480.0" y1="150.0" x2="545.0" y2="150.0" stroke="#2563eb" stroke-width="1.5"/>
+<text x="555.0" y="235.0" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">h = 12.73 mm for V = 100 mL</text>
+<line x1="492.0" y1="238.0" x2="545.0" y2="238.0" stroke="#2563eb" stroke-width="1.5"/>
+<text x="330.0" y="295.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A = pi (d/2)^2 = 78.54 cm2   |   h = V / A</text>
+<text x="330.0" y="318.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">water drawn deeper than the 12.73 mm it really is</text>
+</svg>

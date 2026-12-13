@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" role="img">
+<title>The same two scores drawn twice. Left, misleading: the axis starts at 45 percent, so 66 percent looks about 2.3 times 54 percent. Right, honest: the axis starts at zero, so one bar is about 1.2 times the other, as the numbers say</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="60.0" y1="260.0" x2="280.0" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="52.0" y="264.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">45%</text>
+<line x1="60.0" y1="223.6" x2="280.0" y2="223.6" stroke="#e5e7eb" stroke-width="1"/>
+<text x="52.0" y="227.6" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">55%</text>
+<line x1="60.0" y1="187.3" x2="280.0" y2="187.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="52.0" y="191.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">65%</text>
+<line x1="60.0" y1="150.9" x2="280.0" y2="150.9" stroke="#e5e7eb" stroke-width="1"/>
+<text x="52.0" y="154.9" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">75%</text>
+<line x1="60.0" y1="114.5" x2="280.0" y2="114.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="52.0" y="118.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">85%</text>
+<line x1="60.0" y1="78.2" x2="280.0" y2="78.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="52.0" y="82.2" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">95%</text>
+<rect x="100.0" y="183.6" width="55.0" height="76.4" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="127.0" y="175.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">66%</text>
+<rect x="200.0" y="227.3" width="55.0" height="32.7" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="227.0" y="219.3" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">54%</text>
+<text x="170.0" y="38.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">axis from 45: misleading</text>
+<line x1="390.0" y1="260.0" x2="610.0" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="264.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0%</text>
+<line x1="390.0" y1="230.0" x2="610.0" y2="230.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="234.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">15%</text>
+<line x1="390.0" y1="200.0" x2="610.0" y2="200.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="204.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">30%</text>
+<line x1="390.0" y1="170.0" x2="610.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="174.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">45%</text>
+<line x1="390.0" y1="140.0" x2="610.0" y2="140.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="144.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">60%</text>
+<line x1="390.0" y1="110.0" x2="610.0" y2="110.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="114.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">75%</text>
+<line x1="390.0" y1="80.0" x2="610.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="382.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">90%</text>
+<rect x="430.0" y="128.0" width="55.0" height="132.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="457.0" y="120.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">66%</text>
+<rect x="530.0" y="152.0" width="55.0" height="108.0" fill="#2563eb" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="557.0" y="144.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">54%</text>
+<text x="500.0" y="38.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">axis from 0: honest</text>
+</svg>
