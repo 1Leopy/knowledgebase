@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" width="620" height="230" role="img">
+<title>A resource loading histogram peaking at 6 workers on day 5</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="34.0" x2="70.0" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="70.0" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="142.9" y1="34.0" x2="142.9" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="142.9" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="215.7" y1="34.0" x2="215.7" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="215.7" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="288.6" y1="34.0" x2="288.6" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="288.6" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="361.4" y1="34.0" x2="361.4" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="361.4" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="434.3" y1="34.0" x2="434.3" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="434.3" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="507.1" y1="34.0" x2="507.1" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="507.1" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="580.0" y1="34.0" x2="580.0" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="580.0" y="170.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="70.0" y1="154.0" x2="580.0" y2="154.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="158.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="70.0" y1="134.0" x2="580.0" y2="134.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="138.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="70.0" y1="114.0" x2="580.0" y2="114.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="118.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="70.0" y1="94.0" x2="580.0" y2="94.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="98.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="70.0" y1="74.0" x2="580.0" y2="74.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="78.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="70.0" y1="54.0" x2="580.0" y2="54.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="58.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="70.0" y1="34.0" x2="580.0" y2="34.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="38.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="70.0" y1="154.0" x2="580.0" y2="154.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="70.0" y1="34.0" x2="70.0" y2="154.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="325.0" y="190.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">day</text>
+<text x="30.0" y="94.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 30.0 94.0)">workers</text>
+<text x="325.0" y="22.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Fresh loading example: peak 6 on day 5</text>
+<rect x="71.0" y="94.0" width="70.9" height="60.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+<rect x="143.9" y="94.0" width="70.9" height="60.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+<rect x="216.7" y="94.0" width="70.9" height="60.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+<rect x="289.6" y="54.0" width="70.9" height="100.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+<rect x="362.4" y="54.0" width="70.9" height="100.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+<rect x="435.3" y="34.0" width="70.9" height="120.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+<rect x="508.1" y="74.0" width="70.9" height="80.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.9"/>
+</svg>

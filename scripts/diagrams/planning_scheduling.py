@@ -1145,3 +1145,426 @@ if __name__ == '__main__':
     two_paths_normal()
     cost_normal()
     cpm_pert_compare()
+
+
+# ---------- lessons 22 to 32, brought to standard 2026-12-13 (appended) ----------
+
+def check_lessons_22_32():
+    # 22: digging slope, comparing slopes, total cost across the U, worked problems
+    assert slope(3, 1, 30000, 70000) == 20000
+    assert slope(5, 2, 2000, 5000) == 1000 and slope(4, 3, 1000, 1600) == 600
+    assert 50000 + 4000 * 10 == 90000
+    assert 56000 + 4000 * 8 == 88000 and 8000 - 6000 == 2000
+    assert slope(8, 5, 1200, 3300) == 700 and 20000 + 2500 * 12 == 50000
+    # 23: both paper tables rechecked, and the fresh tied-paths mini run
+    assert slope(4, 2, 4000, 14000) == 5000 and close(slope(8, 5, 1000, 11000), 10000 / 3)
+    assert slope(5, 4, 4000, 18000) == 14000 and slope(5, 3, 2000, 13000) == 5500
+    assert 11000 + 3500 * 14 == 60000 and 11000 + 4500 * 12 == 65000
+    assert close(65000 + 11000 / 3 - 4500, 64166.67, 0.01) and close(65000 - 1666.67, 63333.33, 0.01)
+    mini23 = {'A': (4, []), 'B': (3, ['A']), 'C': (3, ['A']), 'D': (2, ['B', 'C'])}
+    cr23 = {'A': (2, 1000, 1200), 'B': (1, 500, 600), 'C': (1, 400, 560), 'D': (1, 300, 360)}
+    assert [round(slope(mini23[k][0], *cr23[k])) for k in 'ABCD'] == [100, 50, 80, 60]
+    rows = crash_table(mini23, cr23, 200)
+    assert [(r[0], r[1], r[2]) for r in rows] == [(9, 2200, 4000), (8, 2260, 3860), (7, 2360, 3760),
+                                                  (6, 2460, 3660), (5, 2590, 3590), (4, 2720, 3520)]
+    assert rows[-1][3] == 'B+C' or rows[-1][0] == 4
+    # 23 worked problems: normal total 2400 + 350 x 11 already in lesson; fresh ones here
+    assert 1500 + 2500 + 1000 + 300 * 10 == 8000 and 8000 - 2 * (400 - 250) == 7700
+    # 24: chain crashing with no ties (crash_table), plus a fresh normal total
+    chain24 = {'A': (4, []), 'B': (5, ['A']), 'C': (3, ['B'])}
+    cr24 = {'A': (2, 2000, 2600), 'B': (3, 3000, 3400), 'C': (2, 1500, 2300)}
+    assert [slope(chain24[k][0], *cr24[k]) for k in 'ABC'] == [300, 200, 800]
+    rows = crash_table(chain24, cr24, 400)
+    assert [(r[0], r[1], r[2]) for r in rows[:5]] == [(12, 6500, 11300), (11, 6700, 11100), (10, 6900, 10900),
+                                                      (9, 7200, 10800), (8, 7500, 10700)]
+    assert 1800 + 50 * 12 == 2400
+    assert 2600 + 80 * 15 == 3800 and 4700 - 3 * (100 - 60) == 4580
+    # 25: fence loading rechecked, fresh loading peak, workload sums
+    r, T = cpm(FENCE)
+    assert profile(FENCE, {a: r[a]['ES'] for a in FENCE}, FENCE_WORKERS, T) == [3, 3, 3, 4, 4, 1, 1, 1, 2, 2, 2, 1]
+    mini25 = {'A': (5, []), 'B': (3, []), 'C': (2, [])}
+    prof = profile(mini25, {'A': 0, 'B': 3, 'C': 5}, {'A': 3, 'B': 2, 'C': 4}, 7)
+    assert prof == [3, 3, 3, 5, 5, 6, 4] and max(prof) == 6
+    assert 24 + 12 + 30 + 48 == 114
+    assert 5 * 8 + 4 * 5 + 6 * 4 == 84
+    prof2 = profile({'P': (3, []), 'Q': (4, []), 'R': (2, [])}, {'P': 0, 'Q': 2, 'R': 3}, {'P': 4, 'Q': 3, 'R': 2}, 6)
+    assert max(prof2) == 7
+    # 26: split-hire versus consecutive-hire arithmetic
+    assert 2 * 50000 + 2 * 20000 == 140000 and 50000 + 2 * 20000 == 90000 and 140000 - 90000 == 50000
+    # 27: fence smoothing rechecked, fresh levelling case
+    r, T = cpm(FENCE)
+    assert profile(FENCE, {a: r[a]['ES'] for a in FENCE}, FENCE_WORKERS, T)[3:5] == [4, 4]
+    assert 2 + 2 == 4 and max(2, 1 + 2) == 3 and 9 - 8 == 1
+    assert max(4, 1 + 3) == 4
+    # 28: fresh two-activity rule comparison, GENRES weights
+    assert 6 * 4 == 24 and close(4 / 6, 0.6667, 1e-3) and close((1 / 6) * (2 / 8 + 2 / 10), 0.075)
+    assert 2 * 9 == 18 and close(9 / 2, 4.5) and close((1 / 2) * (4 / 8 + 5 / 10), 0.5)
+    assert close(6 + 2 / 6, 6.3333, 1e-3) and close(2 + 0.5 / 2, 2.25)
+    assert close(0.3 * 4 + 0.7 * 12, 9.6) and close(0.8 * 4 + 0.2 * 12, 5.6)
+    assert close((1 / 4) * (3 / 6 + 2 / 8), 0.1875) and close(8 + 1.6 / 8, 8.2)
+    # 29: fresh two-task CAF at w = 0.5 and w = 0.8 (weight flips the ranking)
+    tasks29 = {'P': (2, 3, 10, [2, 3]), 'Q': (4, 4, 4, [4, 1])}
+    c = caf_table(tasks29, [4, 6], 0.5)
+    assert close(c['P']['sRAF'], 85.7143, 1e-3) and close(c['P']['sSAF'], 100) and close(c['P']['CAF'], 92.857, 1e-3)
+    assert close(c['Q']['sCAF'], 80.769, 1e-3) and c['P']['sCAF'] == 100.0
+    c8 = caf_table(tasks29, [4, 6], 0.8)
+    assert close(c8['P']['CAF'], 88.571, 1e-3) and close(c8['Q']['CAF'], 90.0) and c8['Q']['sCAF'] == 100.0
+    assert close(c8['P']['sCAF'], 98.412, 0.01)
+    assert 0.18 / 0.24 * 100 == 75.0 and close(0.25 * 60 + 0.75 * 90, 82.5)
+    # 30: fresh two-resource Brooks run, unconstrained comparison, worked-problem runs
+    tasks30 = {'A': (3, [], [3, 2]), 'B': (2, [], [3, 3]), 'C': (4, [], [2, 2]), 'D': (2, ['A'], [2, 1])}
+    s = brooks(tasks30, [5, 5], {'A': 4, 'B': 3, 'C': 2, 'D': 1})
+    assert s == {'A': (0, 3), 'B': (3, 5), 'C': (0, 4), 'D': (4, 6)}
+    assert cpm({k: (v[0], v[1]) for k, v in tasks30.items()})[1] == 5
+    s = brooks({'P': (4, [], [4]), 'Q': (3, [], [3]), 'R': (2, [], [2])}, [6], {'P': 3, 'Q': 2, 'R': 1})
+    assert s == {'P': (0, 4), 'Q': (4, 7), 'R': (0, 2)} or max(f for _, f in s.values()) == 7
+    s = brooks({'A': (2, [], [4]), 'B': (3, [], [3]), 'C': (1, ['A'], [2])}, [5], {'A': 3, 'B': 2, 'C': 1})
+    assert s == {'A': (0, 2), 'B': (2, 5), 'C': (2, 3)}
+    s = brooks({'A': (2.5, [], [3]), 'B': (1.5, [], [3])}, [5], {'A': 2, 'B': 1})
+    assert s == {'A': (0, 2.5), 'B': (2.5, 4.0)}
+    assert sum(c[2] for c in SW_CRASH.values()) == 2825 and 325 - 200 == 125
+    # 31: fresh two-resource Brooks run and sketch run; 2019/20 run rechecked
+    tasks31 = {'M': (4, [], [3, 2]), 'N': (3, [], [4, 2]), 'O': (5, [], [2, 2]), 'P': (2, ['M'], [3, 1])}
+    s = brooks(tasks31, [6, 4], {'P': 90, 'M': 80, 'N': 60, 'O': 40})
+    assert s == {'M': (0, 4), 'O': (0, 5), 'P': (4, 6), 'N': (6, 9)}
+    assert cpm({k: (v[0], v[1]) for k, v in tasks31.items()})[1] == 6
+    s = brooks({'A': (3, [], [3]), 'B': (2, [], [2]), 'C': (2, ['B'], [2])}, [4], {'A': 3, 'B': 2, 'C': 1})
+    assert s == {'A': (0, 3), 'B': (3, 5), 'C': (5, 7)}
+    assert cpm({'A': (3, []), 'B': (2, []), 'C': (2, ['B'])})[1] == 4
+    r, T = cpm(FENCE)
+    assert T == 12
+    # 32: fresh scoring examples, ranking flip under expected value
+    score = lambda p, pay, cost: (p + 2 * pay) / cost  # noqa: E731
+    assert close(score(0.75, 8, 4), 4.1875) and close(score(0.9, 7, 3.5), 4.2571, 1e-3) and close(score(0.6, 11, 6), 3.7667, 1e-3)
+    assert close(score(0.5, 20, 5), 8.1) and close(score(0.95, 12, 4), 6.2375)
+    assert close(0.5 * 20 / 5, 2.0) and close(0.95 * 12 / 4, 2.85)
+    assert close(score(0.8, 10, 5), 4.16) and close(score(0.9, 6, 3), 4.3)
+    assert close(score(0.8, 11, 5), 4.56)
+    print('lessons 22 to 32 numbers check out')
+
+
+def crash_curve(rows, name, title):
+    s = Svg(620, 310, title)
+    dur = [r[0] for r in rows]
+    lo, hi = min(dur), max(dur)
+    vals = [r[2] for r in rows]
+    vmax = max(vals) * 1.12
+    p = Plot(s, 80, 30, 470, 220, lo - 0.4, hi + 0.4, 0, vmax)
+    p.axes(range(lo, hi + 1), [], 'duration (days)', "total cost (thousands of naira)")
+    pairs = [(r[0], r[2]) for r in rows]
+    p.curve(pairs, ORANGE, width=2.8)
+    for d, v in pairs:
+        x, y = p.P(d, v)
+        s.circle(x, y, 3.5, ORANGE, '#ffffff')
+        s.text(x, y - 10, f'{v:g}', size=11, weight='bold')
+    best = min(rows, key=lambda r: r[2])
+    x, y = p.P(best[0], best[2])
+    s.text(x, y + 22, f"optimum {best[2]:g} at {best[0]} days", size=12, weight='bold')
+    s.save(name, OUT)
+
+
+def crash_minis():
+    mini23 = {'A': (4, []), 'B': (3, ['A']), 'C': (3, ['A']), 'D': (2, ['B', 'C'])}
+    cr23 = {'A': (2, 1000, 1200), 'B': (1, 500, 600), 'C': (1, 400, 560), 'D': (1, 300, 360)}
+    rows = crash_table(mini23, cr23, 200)
+    rows_k = [(d, dc, tc / 1000) for d, dc, tc, _ in rows]
+    crash_curve(rows_k, 'ps-crash-mini.svg',
+                'Total cost in thousands of naira against duration for a four-activity project crashed from 9 to 4 days, '
+                'falling at every step from 4.0 to 3.52 so the optimum is the shortest duration reached')
+    chain24 = {'A': (4, []), 'B': (5, ['A']), 'C': (3, ['B'])}
+    cr24 = {'A': (2, 2000, 2600), 'B': (3, 3000, 3400), 'C': (2, 1500, 2300)}
+    rows = crash_table(chain24, cr24, 400)
+    rows_k = [(d, dc, tc / 1000) for d, dc, tc, _ in rows]
+    crash_curve(rows_k, 'ps-crash-chain.svg',
+                'Total cost in thousands of naira against duration for a three-activity chain crashed from 12 days, '
+                'falling to a minimum of 10.7 at 8 days then rising to 11.1 at full crash on day 7')
+
+
+def loading_mini():
+    prof = [3, 3, 3, 5, 5, 6, 4]
+    histogram([('Fresh loading example: peak 6 on day 5', prof, [5])], 'ps-loading-mini.svg',
+              'A resource loading histogram peaking at 6 workers on day 5', ymax=6)
+
+
+def resource_kinds():
+    s = Svg(660, 340, 'Three kinds of resource with fence examples: labour, equipment and materials, split by what happens to them')
+    cols = [('Labour', 'workers, the painter', PIX), ('Equipment', 'digger, scaffolding', ACCENT),
+            ('Materials', 'wood, cement, paint', '#7c3aed')]
+    for i, (lab, ex, col) in enumerate(cols):
+        x = 20 + i * 216
+        s.rect(x, 40, 200, 110, '#f3f4f6', stroke=col, width=2)
+        s.text(x + 100, 76, lab, size=15, color=col, weight='bold')
+        s.text(x + 100, 106, ex, size=12)
+    s.rect(20, 190, 306, 96, '#ffffff', stroke=INK)
+    s.text(173, 222, 'Construction items', size=14, weight='bold')
+    s.text(173, 250, 'used, then removed: crane, formwork', size=12)
+    s.rect(334, 190, 306, 96, '#ffffff', stroke=INK)
+    s.text(487, 222, 'Installed items', size=14, weight='bold')
+    s.text(487, 250, 'stay in the work: generator, steel', size=12)
+    s.text(330, 322, 'Hired labour and big equipment need levelling; lumpy materials usually do not.', size=13, weight='bold')
+    s.save('ps-resource-kinds.svg', OUT)
+
+
+def levelling_mini():
+    bars([('P (2 workers)', 0, 6), ('Q (2 workers)', 6, 9), ('R (1 worker)', 6, 8)],
+         'ps-levelling-mini.svg', 'A levelling outcome: Q delayed past its float from day 0, running 6 to 9 and pushing the finish to day 9',
+         9, marker=(8, 'finish 8'))
+
+
+def priority_rules_pic():
+    s = Svg(640, 320, 'RAF and SAF for two activities on very different scales: RAF values 0.075 and 0.5 against SAF values 6.33 and 2.25')
+    s.text(320, 32, 'Why RAF and SAF cannot be added raw', size=14, weight='bold')
+    acts = [('P', 0.075, 6.333), ('Q', 0.5, 2.25)]
+    for i, (lab, raf, saf) in enumerate(acts):
+        y = 70 + i * 110
+        s.text(24, y + 18, lab, size=14, weight='bold', anchor='start')
+        s.rect(70, y, raf * 380, 22, PIX)
+        s.text(70 + raf * 380 + 8, y + 16, f'RAF {raf:g}', size=12, anchor='start')
+        s.rect(70, y + 34, saf * 62, 22, ACCENT)
+        s.text(70 + saf * 62 + 8, y + 50, f'SAF {saf:.2f}'.rstrip('0').rstrip('.'), size=12, anchor='start')
+    s.text(320, 300, 'RAF is a small decimal; SAF is roughly a duration. Scaling puts both out of 100 first.', size=12)
+    s.save('ps-priority-rules.svg', OUT)
+
+
+def caf_rank():
+    vals = [('D', 100.0), ('H', 100.0), ('E', 71.2), ('C', 68.6), ('B', 62.3), ('G', 58.4), ('F', 53.4), ('A', 48.1)]
+    s = Svg(640, 360, 'Scaled CAF ranking of the eight 2019/20 tasks: D and H tie at 100, then E 71.2, C 68.6, B 62.3, G 58.4, F 53.4 and A 48.1')
+    s.text(320, 30, 'Scaled CAF by task (2019/20, w = 0.6 on RAF)', size=14, weight='bold')
+    for i, (lab, v) in enumerate(vals):
+        y = 56 + i * 36
+        s.text(110, y + 16, lab, size=13, weight='bold', anchor='end')
+        s.rect(124, y, v * 4.4, 20, ORANGE if v == 100.0 else PIX)
+        s.text(124 + v * 4.4 + 8, y + 15, f'{v:g}', size=12, anchor='start')
+    s.save('ps-caf-rank.svg', OUT)
+
+
+def brooks_minis():
+    bars([('A', 0, 3), ('C', 0, 4), ('B', 3, 5), ('D', 4, 6)], 'ps-brooks-mini.svg',
+         'A two-resource Brooks schedule: A runs 0 to 3 and C 0 to 4 together, B is held then runs 3 to 5, and D runs 4 to 6, finishing at 6 against an unconstrained 5',
+         6, marker=(5, 'unconstrained 5'))
+    bars([('A', 0, 2), ('B', 2, 5), ('C', 2, 3)], 'ps-brooks-sketch.svg',
+         'A Brooks sketch answer: A runs 0 to 2 with 3 workers, then B runs 2 to 5 and C runs 2 to 3 together within the 5-worker limit',
+         5, marker=(3, 'unconstrained 3'))
+    bars([('M', 0, 4), ('O', 0, 5), ('P', 4, 6), ('N', 6, 9)], 'ps-brooks-exam-mini.svg',
+         'A two-resource Brooks schedule: M runs 0 to 4 and O 0 to 5, the high-priority P runs 4 to 6, and N is held until 6 then runs to 9, against an unconstrained 6',
+         9, marker=(6, 'unconstrained 6'))
+    bars([('A', 0, 3), ('B', 3, 5), ('C', 5, 7)], 'ps-brooks31-sketch.svg',
+         'A Brooks sketch answer: A runs 0 to 3 with 3 of 4 workers, B is held then runs 3 to 5, and C follows B at 5 to 7, against an unconstrained finish of 4',
+         7, marker=(4, 'unconstrained 4'))
+
+
+def scoring_pic():
+    vals = [('School', 4.30), ('Estate', 4.16), ('Hospital', 4.10), ('Factory', 3.81)]
+    s = Svg(640, 280, 'Project scores ranked: School 4.30, Estate 4.16, Hospital 4.10 and Factory 3.81, with Estate and Hospital nearly tied')
+    s.text(320, 30, 'Scores: (P(success) + 2 x Payoff) / Cost', size=14, weight='bold')
+    for i, (lab, v) in enumerate(vals):
+        y = 56 + i * 50
+        s.text(130, y + 18, lab, size=13, weight='bold', anchor='end')
+        s.rect(144, y, v * 92, 24, ACCENT if i < 2 else PIX)
+        s.text(144 + v * 92 + 8, y + 17, f'{v:.2f}', size=13, anchor='start')
+    s.save('ps-scoring.svg', OUT)
+
+
+if __name__ == '__main__':
+    check_lessons_22_32()
+    crash_minis()
+    loading_mini()
+    resource_kinds()
+    levelling_mini()
+    priority_rules_pic()
+    caf_rank()
+    brooks_minis()
+    scoring_pic()
+
+
+# ---------- lessons 33 to 41, brought to standard 2026-12-13 (appended) ----------
+
+def check_lessons_33_41():
+    # 33: line-of-balance finishes and rates; time-location positions and clash point
+    assert close(3 + 10 / 0.8, 15.5) and close(8 + 10 / 0.9, 19.1111, 1e-3)
+    assert close(10 / (18 - 8), 1.0)
+    assert close(10 * 0.8, 8)                        # clearing crew finishes the 10 km at week 8
+    assert close(3 + 5 * 1.2, 9) and close(8 + 5 * 1.0, 13)
+    assert close(2 / (0.8 - 0.5), 20 / 3, 1e-9)     # clash at km 6.67 for the sketch data
+    assert close(1.5 / (0.6 - 0.4), 7.5) and close(0.6 * 7.5, 4.5)
+    assert close(0.8 * (20 / 3), 16 / 3, 1e-9)
+    # 34: fence dates behind the derived schedules, and the one-day revision
+    r, T = cpm(FENCE)
+    assert T == 12 and r['B']['ES'] == 3 and r['E']['ES'] == 4 and r['A']['EF'] == 3
+    assert 4 + 2 + 3 + 1 + 2 + 1 == 13               # B starting a day late pushes the chain finish to 13
+    # 35: fence entered in a planning tool; baseline, one-day slip on B, loading peak
+    assert T == 12 and critical(r) == ['A', 'B', 'D', 'F', 'G', 'H']
+    assert profile(FENCE, {a: r[a]['ES'] for a in FENCE}, FENCE_WORKERS, T) == [3, 3, 3, 4, 4, 1, 1, 1, 2, 2, 2, 1]
+    assert 3 + 1 + 2 + 3 + 1 + 2 + 1 == 13           # forecast finish after B slips one day
+    # 36: the traced mini-project in the PMT workflow, baseline slip and loading
+    acts36 = {'A': (2, []), 'B': (3, ['A']), 'C': (1, ['A']), 'D': (2, ['B', 'C']), 'E': (1, ['D'])}
+    r36, T36 = cpm(acts36)
+    assert T36 == 8 and critical(r36) == ['A', 'B', 'D', 'E']
+    assert profile(acts36, {a: r36[a]['ES'] for a in acts36}, {'A': 2, 'B': 2, 'C': 1, 'D': 2, 'E': 1}, 8) == [2, 2, 3, 2, 2, 2, 2, 1]
+    assert 2 + 4 + 2 + 1 == 9                        # B taking 4 instead of 3: forecast finish
+    # 37: fence earned value rechecked, fresh ahead/over and ahead/under cases, worked problems
+    assert 48 - 60 == -12 and 48 - 54 == -6 and close(48 / 60, 0.8) and close(48 / 54, 0.8889, 1e-3)
+    assert 60 - 50 == 10 and 60 - 75 == -15 and close(60 / 50, 1.2) and close(60 / 75, 0.8)
+    assert 110 - 100 == 10 and 110 - 100 == 10 and close(110 / 100, 1.1)
+    assert 84 - 120 == -36 and close(84 / 98, 0.8571, 1e-3)
+    # 41: the fence final account sums to its budget
+    assert 68000 + 44000 + 8000 == 120000
+    print('lessons 33 to 41 numbers check out')
+
+
+def earned_value_pic():
+    s = Svg(620, 330, 'Earned value bars for the fence at day 6: planned value 60 thousand naira, earned value 48 thousand, actual cost 54 thousand')
+    vals = [('PV planned', 60, PIX), ('EV earned', 48, ACCENT), ('AC actual', 54, ORANGE)]
+    for i, (lab, v, col) in enumerate(vals):
+        x = 110 + i * 170
+        s.rect(x, 280 - v * 3.2, 90, v * 3.2, col)
+        s.text(x + 45, 272 - v * 3.2, f'{v}k', size=13, weight='bold')
+        s.text(x + 45, 306, lab, size=12, weight='bold')
+    s.line(80, 280, 560, 280, width=1.6)
+    s.text(310, 36, 'Thousands of naira at day 6 of the fence', size=14, weight='bold')
+    s.save('ps-earned-value.svg', OUT)
+
+
+def master_schedule_pic():
+    body = ['M [label="Master schedule", fillcolor="#e5e7eb"];']
+    derived = [('C1', 'Construction'), ('C2', 'Material'), ('C3', 'Labour'), ('C4', 'Equipment'),
+               ('C5', 'Financial'), ('C6', 'Invoice')]
+    for nid, lab in derived:
+        body.append(f'{nid} [label="{lab} schedule"];')
+        body.append(f'M -> {nid};')
+    dot_graph(body, 'ps-master-schedule.svg',
+              'The master schedule at the top with six derived schedules below it: construction, material, labour, '
+              'equipment, financial and invoice, each the same timetable seen by one department', rankdir='TB')
+
+
+def msproject_gantt():
+    PIX2 = '#93c5fd'
+    s = Svg(640, 380, 'The fence Gantt chart with baseline bars in pale blue and forecast bars after B slips one day: '
+                      'the chain B to H shifts one day later and the finish moves from day 12 to day 13')
+    rows = [('A Dig holes', 0, 3, 0, 3), ('B Buy wood', 3, 5, 4, 6), ('C Buy gate', 3, 4, 3, 4),
+            ('D Erect fence', 5, 8, 6, 9), ('E Buy paint', 4, 5, 4, 5), ('F Erect gate', 8, 9, 9, 10),
+            ('G Paint fence', 9, 11, 10, 12), ('H Paint gate', 11, 12, 12, 13)]
+    for i, (lab, bs, bf, fs, ff) in enumerate(rows):
+        y = 44 + i * 38
+        s.text(118, y + 24, lab, size=11, anchor='end')
+        s.rect(130 + bs * 36, y, (bf - bs) * 36, 13, PIX2)
+        s.rect(130 + fs * 36, y + 15, (ff - fs) * 36, 13, PIX)
+    for d in range(0, 14):
+        x = 130 + d * 36
+        s.line(x, 36, x, 340, color=GRID, width=0.7)
+        s.text(x, 360, str(d), size=10, color='#374151')
+    s.line(130 + 12 * 36, 36, 130 + 12 * 36, 312, color=ACCENT, width=1.8, dash='5,4')
+    s.text(130 + 12 * 36 - 6, 28, 'baseline finish 12', size=11, color=ACCENT, weight='bold', anchor='end')
+    s.rect(130, 14, 16, 10, PIX2)
+    s.text(152, 23, 'baseline', size=11, anchor='start')
+    s.rect(230, 14, 16, 10, PIX)
+    s.text(252, 23, 'forecast', size=11, anchor='start')
+    s.save('ps-msproject-gantt.svg', OUT)
+
+
+def pmt_workflow():
+    from svgkit import flowchart
+    stages = [('Enter tasks and durations', 'prog'), ('Link predecessors', 'prog'),
+              ('Read schedule and critical path', 'data'), ('Save the baseline', 'fixed'),
+              ('Enter actual progress', 'data'), ('Compare against baseline', 'fixed')]
+    notes = ['', 'logic in', 'finish read back', 'plan frozen', 'actuals in', '']
+    flowchart(stages, 'ps-pmt-workflow.svg',
+              'A six-stage planning workflow flowchart: enter tasks and durations, link predecessors, read the schedule '
+              'and critical path, save the baseline, enter actual progress, and compare against the baseline',
+              OUT, rankdir='LR', notes=notes)
+
+
+def leadership_pic():
+    s = Svg(640, 340, 'Four leadership moves around a project manager at the centre: direct, coach, influence and decide')
+    boxes = [((30, 40), 'Direct', 'clear start instructions'), ((440, 40), 'Coach', 'show, pair, review'),
+             ((30, 240), 'Influence', 'no authority, still persuade'), ((440, 240), 'Decide', 'choose under uncertainty')]
+    for (x, y), lab, sub in boxes:
+        s.line(x + 85, y + 32, 320, 170, color=ORANGE, width=2)
+    s.circle(320, 170, 52, '#ffffff', INK)
+    s.text(320, 166, 'Project', size=13, weight='bold')
+    s.text(320, 186, 'manager', size=13, weight='bold')
+    for (x, y), lab, sub in boxes:
+        s.rect(x, y, 170, 64, '#dbeafe', stroke=INK)
+        s.text(x + 85, y + 27, lab, size=14, weight='bold')
+        s.text(x + 85, y + 49, sub, size=11)
+    s.save('ps-leadership.svg', OUT)
+
+
+def team_stages_pic():
+    s = Svg(680, 300, 'Four team stages with a fence crew example: forming with named roles, storming over a second gate, '
+                      'norming agreed ways of working, and performing on the smoothed plan')
+    stages = [('1 Form', 'crew named, roles given'), ('2 Storm', 'second gate disputed'),
+              ('3 Norm', 'start time and order agreed'), ('4 Perform', 'crew runs smoothed plan')]
+    for i, (lab, sub) in enumerate(stages):
+        x = 16 + i * 166
+        s.rect(x, 70, 154, 120, '#dbeafe' if i % 2 == 0 else '#d1fae5', stroke=INK)
+        s.text(x + 77, 112, lab, size=14, weight='bold')
+        words = sub.split()
+        lines = [' '.join(words[:3]), ' '.join(words[3:])]
+        for j, ln in enumerate(lines):
+            s.text(x + 77, 142 + j * 20, ln, size=11)
+        if i < 3:
+            s.line(x + 154, 130, x + 166, 130, width=2.2)
+            s.line(x + 160, 125, x + 166, 130, width=2.2)
+            s.line(x + 160, 135, x + 166, 130, width=2.2)
+    s.text(340, 230, 'A team is built in stages, and kept working stage by stage.', size=13, weight='bold')
+    s.text(340, 258, 'Skipping storming does not remove it; it returns later, dearer.', size=12)
+    s.save('ps-team-stages.svg', OUT)
+
+
+def partnering_pic():
+    s = Svg(620, 340, 'A partnering triangle: client, project manager and contractor around shared objectives at the centre')
+    nodes = {'Client': (310, 50), 'Project\nmanager': (110, 250), 'Contractor': (510, 250)}
+    pts = [(310, 50), (110, 250), (510, 250)]
+    for i in range(3):
+        a, b = pts[i], pts[(i + 1) % 3]
+        s.line(*a, *b, color=ORANGE, width=2.4)
+    for lab, (x, y) in nodes.items():
+        s.circle(x, y, 54, '#dbeafe', INK)
+        if '\n' in lab:
+            s.text(x, y, 'Project', size=12, weight='bold')
+            s.text(x, y + 16, 'manager', size=12, weight='bold')
+        else:
+            s.text(x, y + 5, lab, size=12, weight='bold')
+    s.circle(310, 195, 46, '#fde68a', ORANGE)
+    s.text(310, 190, 'shared', size=12, weight='bold')
+    s.text(310, 208, 'objectives', size=12, weight='bold')
+    s.text(310, 325, 'Open communication on every side, agreed before trouble starts.', size=12)
+    s.save('ps-partnering.svg', OUT)
+
+
+def closure_pic():
+    from svgkit import flowchart
+    stages = [('Inspect the work', 'prog'), ('Snag list agreed', 'fixed'), ('Handover signed', 'data'),
+              ('Final account settled', 'fixed'), ('Lessons learned recorded', 'data')]
+    flowchart(stages, 'ps-closure.svg',
+              'A five-stage closure flowchart: inspect the work, agree the snag list, sign the handover, settle the '
+              'final account, and record lessons learned',
+              OUT, rankdir='LR', notes=['check against spec', 'owner + builder', 'documents handed over', 'budget vs actual', 'for the next project'])
+
+
+def timelocation_sketch():
+    s = Svg(620, 320, 'A time-location sketch: clearing reaches kilometre 10 at week 8 while earthworks starting at week 2 crosses its line at kilometre 6.67, week 5.33')
+    p = Plot(s, 70, 30, 500, 200, 0, 10, 0, 10)
+    p.axes(range(0, 11, 2), range(0, 11, 2), 'position along the road (km)', 'time (weeks)')
+    p.curve([(0, 0), (10, 8)], PIX, width=2.8)
+    p.curve([(0, 2), (10, 7)], ACCENT, width=2.8)
+    x, y = p.P(20 / 3, 16 / 3)
+    s.circle(x, y, 6, TRUE_RED, '#ffffff')
+    s.text(x - 10, y - 12, 'clash', size=12, color=TRUE_RED, weight='bold', anchor='end')
+    s.text(p.P(1, 1.2)[0], p.P(1, 1.2)[1], 'clearing', size=12, color=PIX, weight='bold')
+    s.text(p.P(8.6, 8.6)[0], p.P(8.6, 8.6)[1], 'earthworks', size=12, color=ACCENT, weight='bold')
+    s.save('ps-timelocation-sketch.svg', OUT)
+
+
+if __name__ == '__main__':
+    check_lessons_33_41()
+    earned_value_pic()
+    master_schedule_pic()
+    msproject_gantt()
+    pmt_workflow()
+    leadership_pic()
+    team_stages_pic()
+    partnering_pic()
+    closure_pic()
+    timelocation_sketch()

@@ -4,7 +4,7 @@ id: c86b2b10-ce7d-48df-9c30-5c78bc60219e
 
 # Brooks' Algorithm 1: Serial Priority Scheduling
 
-Brooks' algorithm builds a schedule by starting, at each moment, the highest-priority ready activities the free resources can cover.
+Scores alone do not start any work — at each moment, which ready activities actually get the workers, and in what order?
 
 ## Before you start
 <!-- bite: a2b4177d-0ba0-4305-a609-ebad4e3e1f15 -->
@@ -23,6 +23,23 @@ After this lesson you will be able to:
 Priority rules give each activity a score. That alone isn't a schedule. Brooks' algorithm is the procedure that turns scores into start times. It is called **serial** because it schedules one decision point at a time, moving forward through the project like a clock.
 
 The idea in one line: whenever something finishes and frees resources, look at what's ready, and start the most important things that fit.
+
+## Think of it like this
+<!-- bite: bc8fd63b-e165-469d-8312-336e781b86fa -->
+
+Think of dispatching lifts in a tall block at rush hour. Each time a lift arrives and empties, the dispatcher looks at the waiting queue in priority order and sends lifts to the highest-priority calls that the idle lifts can actually serve — skipping a call only to serve a lower one that fits a free lift right now. Nobody waits for a perfect plan; the clock ticks to the next arrival, and the queue is re-read.
+
+Brooks' algorithm is that dispatcher for activities and resources: a clock that jumps from finish to finish, a ready list in priority order, and starts wherever everything needed is free.
+
+**Where the analogy stops working.** Lifts serve one call at a time; an activity needs *every* resource type it lists, all at once, for its whole duration. And a lift call waits passively, while a Brooks activity whose predecessors are unfinished is not even on the ready list, however urgent its score.
+
+## Terms used in Brooks' algorithm
+<!-- bite: bc0dbc47-9148-43ed-a4f2-d9885e204a22 -->
+
+1. **Serial scheduling**: This is building the schedule decision point by decision point, moving a clock forward from one activity finish to the next.
+2. **Ready activity**: This is an activity whose predecessors have all finished, so resources are the only thing that can hold it back.
+3. **TNOW**: This is the clock time of the current decision point in an exam table.
+4. **Resource delay**: This is TSCHED minus TEARL for an activity — how much later than logic alone allowed it actually starts because resources were busy.
 
 ## The five steps
 <!-- bite: 6da474c0-d43e-4f23-b6ca-afdf5a5f1fe7 -->
@@ -49,6 +66,15 @@ Exam tables use these column names. In plain words:
 7. **Iteration number**: which step this is.
 
 TSCHED can be later than TEARL. The gap is the delay caused by resources, not logic.
+
+## Worked example 1: four activities, one scarce resource
+<!-- bite: df62c57e-ca6d-4e30-a6e9-679a6aaff2ba -->
+
+**Formula.** The five steps below: rank by priority, start at TNOW $= 0$, go down the ready list starting whatever fits *every* resource check, jump the clock to the next finish, repeat.
+
+**Knowns:** four activities and $4$ workers, in the next section, priorities $4$ down to $1$.
+
+**Want:** the Brooks schedule, its finish, and the resource delay hiding inside it $=$ ?
 
 ## A small example: the data
 <!-- bite: 66e2be3c-a704-4c76-a4a7-640cb65ce554 -->
@@ -88,6 +114,52 @@ The worker limit stretched the project from 3 days to 5. B and C had to wait for
 
 The next lesson runs the same procedure on the eight-task, two-resource exam question from lesson 29.
 
+## Worked example 2: two resources, and a skip at time zero
+<!-- bite: 71b55a54-0564-4f68-90ef-1b754c7ef13d -->
+
+**Formula.** The same five steps, now checking *both* resource types before every start, and skipping (not stopping at) any activity that fails either check.
+
+**Knowns:** availability $(5, 5)$, priority order A, then B, then C, then D. A: $3$ days, needs $(3, 2)$. B: $2$ days, needs $(3, 3)$. C: $4$ days, needs $(2, 2)$. D: $2$ days, needs $(2, 1)$, after A.
+
+**Want:** the schedule step by step, its finish, and the unconstrained comparison $=$ ?
+
+## Worked example 2 continued: B is held, C slips in
+<!-- bite: 06e11e94-a988-448f-862f-151d58efce58 -->
+
+**TNOW = 0.** Ready: A, B, C. Free: $(5, 5)$.
+1. A needs $(3, 2)$: fits. Start A ($0$ to $3$). Free: $(2, 3)$.
+2. B needs $(3, 3)$: only $2$ of the first resource free. Hold — and *carry on down the list*.
+3. C needs $(2, 2)$: fits. Start C ($0$ to $4$). Free: $(0, 1)$.
+
+**TNOW = 3** (A finishes). Free: $(3, 3)$. Ready: B, D.
+1. B needs $(3, 3)$: fits exactly. Start B ($3$ to $5$). Free: $(0, 0)$.
+2. D needs $(2, 1)$: hold.
+
+**TNOW = 4** (C finishes). Free: $(2, 2)$. Ready: D. D needs $(2, 1)$: fits. Start D ($4$ to $6$).
+
+## Seeing worked example 2 continued
+<!-- bite: 1b376ecd-30e5-4cc8-beb9-25e0b79ae9af -->
+
+![A two-resource Brooks schedule: A runs 0 to 3 and C runs 0 to 4 together, B is held at time 0 then runs 3 to 5, and D runs 4 to 6, finishing at 6 against an unconstrained finish of 5 marked dashed](images/ps-brooks-mini.svg)
+
+The project finishes on day $\mathbf{6}$, against an unconstrained CPM time of $5$ (A-D $= 3 + 2$). B's skip at time $0$ is the step most answers fumble: holding B and starting C immediately is exactly what step 3 prescribes, and delaying everything instead would finish even later.
+
+## Worked example 3: the clock jumps to a decimal finish
+<!-- bite: e1acf370-b263-45c5-ac56-dff5b9f3c364 -->
+
+**The rule in words.** TNOW moves to the next activity *finish*, whatever that time is — with PERT durations in weeks, finishes land on decimals like $2.5$, and rounding the clock to whole days starts work early on paper.
+
+**Knowns:** $5$ workers. A takes $2.5$ days needing $3$ workers, priority first. B takes $1.5$ days needing $3$ workers, priority second. Neither has a predecessor.
+
+**Want:** the Brooks schedule and finish, against the unconstrained time $=$ ?
+
+| TNOW | Decision | Free after |
+|---|---|---|
+| $0$ | A fits ($3$), start A. B held ($3$ needed, $2$ free) | $2$ |
+| $2.5$ (A finishes) | B fits, start B ($2.5$ to $4$) | $2$ |
+
+The project finishes at day $\mathbf{4}$, against an unconstrained $\max(2.5, 1.5) = 2.5$ days. The half-days are not decoration: rounding TNOW $2.5$ down to $2$ would start B with A still holding its workers, and rounding up to $3$ would invent half a day idle. Exam tables with PERT times (lesson 31) live on exactly these decimals.
+
 ## Common pitfalls
 <!-- bite: 1ea856ae-d653-4aa4-9a71-77c5a64a9977 -->
 
@@ -95,6 +167,15 @@ The next lesson runs the same procedure on the eight-task, two-resource exam que
 2. **Checking only one resource type.** An activity needs enough of **every** type.
 3. **Forgetting to release resources** when an activity finishes.
 4. **Jumping the clock by one day.** Jump to the next finish time, which may be a decimal like 4.33.
+5. **Starting an activity whose predecessors are unfinished because its score is high.** Priority orders the *ready* list (step 2); logic admits activities to that list, scores only rank them.
+6. **Forgetting the every-resource check on the second type.** An activity fitting Type 1 but not Type 2 is held — and the scan continues to lower priorities that fit both (worked example 2).
+
+## Limits: a good greedy schedule is not a proven best one
+<!-- bite: 063cd4f7-a330-4488-baef-560a3fe30a7d -->
+
+- **Serial greedy can paint itself into a corner.** Starting whatever fits now can strand a later activity whose predecessors finish into a resource wall — lesson 31's task F is the extreme case. The priority rule is the defence, not a guarantee.
+- **The clock only stops at finishes.** Between finishes nothing changes, so no decision made mid-interval could improve the schedule; that is exactly Brooks' serial assumption.
+- **Scores are only as good as their rule.** Feed CAF priorities in (lesson 29) and Brooks inherits every choice made there, weights included.
 
 ## Check your understanding
 <!-- bite: adb1b318-2296-450a-aa5f-766e085b03ad -->
@@ -142,6 +223,34 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 6b1f574a-e931-458f-98ee-7ac2ecd3c27d -->
+
+Work each one out on paper first, then type or draw your answer. Every question carries its own data.
+
+1. <!-- q: exact id="cfd31c16" answer="7" -->
+   One resource: 6 workers. P (4 days, 4 workers, priority 1st), Q (3 days, 3 workers, priority 2nd) and R (2 days, 2 workers, priority 3rd) all have no predecessors. With Brooks' algorithm, when does the project finish?
+
+   <details><summary>Answer</summary>
+
+   Day **7**. At $0$: P fits (free $2$), Q needs $3$ held, R needs $2$ fits (free $0$). R finishes at $2$ (free $2$, still short for Q); P finishes at $4$ (free $6$), so Q runs $4$ to $7$.
+
+   </details>
+
+2. <!-- q: sketch id="feae190b" -->
+   Draw the Brooks schedule (5 workers; priorities A first, then B, then C) for: A (2 days, 4 workers, no predecessor), B (3 days, 3 workers, no predecessor), C (1 day, 2 workers, after A).
+
+   <details><summary>Answer</summary>
+
+   ![A Brooks sketch answer: A runs 0 to 2 with 3 of 5 workers free afterwards less than B needs, then B runs 2 to 5 and C runs 2 to 3 together within the 5-worker limit, against an unconstrained finish of 3](images/ps-brooks-sketch.svg)
+
+   What to check:
+   - A alone from $0$ to $2$ (B held: $3$ needed, $1$ free);
+   - at TNOW $= 2$, B starts ($2$ to $5$) and C, now ready, also starts ($2$ to $3$) — $3 + 2 = 5$ workers, exactly the limit;
+   - the finish at day $5$, against the unconstrained $3$ days.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 95752b5b-06ed-4849-a1e6-38d5cedf1228 -->
 
@@ -150,13 +259,14 @@ You can run Brooks' algorithm on a small project and read the table columns. **N
 ## Related
 <!-- bite: e9be5672-053c-4bee-839c-407daade7893 -->
 
+- Previous: [[planning-and-scheduling/29-priority-rules-2|29 — Priority Rules 2]] — the scores this algorithm consumes.
 - [[planning-and-scheduling/index|Planning and scheduling map]]
 
 ## About this lesson
 <!-- bite: 0aeba522-3fd8-4569-b0c4-9c519bfcc483 -->
 
-**Level:** Intermediate. **Covers:** the five steps, the table columns, and a four-activity example worked step by step.
+**Level:** Intermediate. **Covers:** the five steps, the table columns, and a four-activity example worked step by step, plus a two-resource run with a skip at time zero.
 
 **Where it sits:** lesson 30 of 35, in part 7 (resources). Part 6 of 7 on resources; part 1 of 2 on Brooks' algorithm.
 
-**Source:** the author's own SSG 513 study notes, section 7. The four-activity example is added for this lesson. The chart comes from `scripts/diagrams/planning_scheduling.py`, which runs the algorithm.
+**Source:** the author's own SSG 513 study notes, section 7. The four-activity example is added for this lesson. The chart comes from `scripts/diagrams/planning_scheduling.py`, which runs the algorithm. Brought to standard on 2026-12-13: an everyday picture, a terms list, the small example labelled as worked example 1, a second asserted two-resource example with its bar chart, pitfalls extended from four to six, a limits section, and a worked-problems set including a sketch. Existing quiz ids are unchanged.

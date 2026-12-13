@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" role="img">
+<title>Three kinds of resource with fence examples: labour, equipment and materials, split by what happens to them</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="40.0" width="200.0" height="110.0" fill="#f3f4f6" stroke="#3b82f6" stroke-width="2" fill-opacity="1"/>
+<text x="120.0" y="76.0" font-size="15" fill="#3b82f6" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Labour</text>
+<text x="120.0" y="106.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">workers, the painter</text>
+<rect x="236.0" y="40.0" width="200.0" height="110.0" fill="#f3f4f6" stroke="#059669" stroke-width="2" fill-opacity="1"/>
+<text x="336.0" y="76.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Equipment</text>
+<text x="336.0" y="106.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">digger, scaffolding</text>
+<rect x="452.0" y="40.0" width="200.0" height="110.0" fill="#f3f4f6" stroke="#7c3aed" stroke-width="2" fill-opacity="1"/>
+<text x="552.0" y="76.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Materials</text>
+<text x="552.0" y="106.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">wood, cement, paint</text>
+<rect x="20.0" y="190.0" width="306.0" height="96.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="173.0" y="222.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Construction items</text>
+<text x="173.0" y="250.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">used, then removed: crane, formwork</text>
+<rect x="334.0" y="190.0" width="306.0" height="96.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="487.0" y="222.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Installed items</text>
+<text x="487.0" y="250.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">stay in the work: generator, steel</text>
+<text x="330.0" y="322.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Hired labour and big equipment need levelling; lumpy materials usually do not.</text>
+</svg>

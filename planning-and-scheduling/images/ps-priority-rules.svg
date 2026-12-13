@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>RAF and SAF for two activities on very different scales: RAF values 0.075 and 0.5 against SAF values 6.33 and 2.25</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="320.0" y="32.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Why RAF and SAF cannot be added raw</text>
+<text x="24.0" y="88.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">P</text>
+<rect x="70.0" y="70.0" width="28.5" height="22.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="106.5" y="86.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">RAF 0.075</text>
+<rect x="70.0" y="104.0" width="392.6" height="22.0" fill="#059669" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="470.6" y="120.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">SAF 6.33</text>
+<text x="24.0" y="198.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Q</text>
+<rect x="70.0" y="180.0" width="190.0" height="22.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="268.0" y="196.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">RAF 0.5</text>
+<rect x="70.0" y="214.0" width="139.5" height="22.0" fill="#059669" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="217.5" y="230.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">SAF 2.25</text>
+<text x="320.0" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">RAF is a small decimal; SAF is roughly a duration. Scaling puts both out of 100 first.</text>
+</svg>

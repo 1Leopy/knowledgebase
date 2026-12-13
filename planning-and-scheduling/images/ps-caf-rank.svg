@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img">
+<title>Scaled CAF ranking of the eight 2019/20 tasks: D and H tie at 100, then E 71.2, C 68.6, B 62.3, G 58.4, F 53.4 and A 48.1</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="320.0" y="30.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Scaled CAF by task (2019/20, w = 0.6 on RAF)</text>
+<text x="110.0" y="72.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">D</text>
+<rect x="124.0" y="56.0" width="440.0" height="20.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="572.0" y="71.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">100</text>
+<text x="110.0" y="108.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">H</text>
+<rect x="124.0" y="92.0" width="440.0" height="20.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="572.0" y="107.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">100</text>
+<text x="110.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">E</text>
+<rect x="124.0" y="128.0" width="313.3" height="20.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="445.3" y="143.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">71.2</text>
+<text x="110.0" y="180.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">C</text>
+<rect x="124.0" y="164.0" width="301.8" height="20.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="433.8" y="179.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">68.6</text>
+<text x="110.0" y="216.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<rect x="124.0" y="200.0" width="274.1" height="20.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="406.1" y="215.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">62.3</text>
+<text x="110.0" y="252.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">G</text>
+<rect x="124.0" y="236.0" width="257.0" height="20.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="389.0" y="251.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">58.4</text>
+<text x="110.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">F</text>
+<rect x="124.0" y="272.0" width="235.0" height="20.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="367.0" y="287.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">53.4</text>
+<text x="110.0" y="324.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">A</text>
+<rect x="124.0" y="308.0" width="211.6" height="20.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="343.6" y="323.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">48.1</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img">
+<title>Project scores ranked: School 4.30, Estate 4.16, Hospital 4.10 and Factory 3.81, with Estate and Hospital nearly tied</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="320.0" y="30.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Scores: (P(success) + 2 x Payoff) / Cost</text>
+<text x="130.0" y="74.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">School</text>
+<rect x="144.0" y="56.0" width="395.6" height="24.0" fill="#059669" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="547.6" y="73.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">4.30</text>
+<text x="130.0" y="124.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Estate</text>
+<rect x="144.0" y="106.0" width="382.7" height="24.0" fill="#059669" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="534.7" y="123.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">4.16</text>
+<text x="130.0" y="174.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Hospital</text>
+<rect x="144.0" y="156.0" width="377.2" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="529.2" y="173.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">4.10</text>
+<text x="130.0" y="224.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Factory</text>
+<rect x="144.0" y="206.0" width="350.5" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="502.5" y="223.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">3.81</text>
+</svg>

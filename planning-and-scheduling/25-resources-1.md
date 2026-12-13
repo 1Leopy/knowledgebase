@@ -4,7 +4,7 @@ id: 3fcf4fdb-2ef3-4728-ab43-02cc4a6907c5
 
 # Resources 1: Allocation, Loading, Scheduling and Workload
 
-A resource is anything an activity needs besides time, such as workers, machines or materials.
+CPM says the fence takes 12 days — but how many workers does that plan need on day 4, and what if the builder only has three?
 
 ## Before you start
 <!-- bite: 81dca59d-a2bb-4c3b-82bb-81743eeb3bd7 -->
@@ -24,6 +24,23 @@ Everything so far assumed the workers are always there. CPM said the fence takes
 
 That's why the notes put it bluntly: **a network with times is not yet a schedule until resources are assigned.** This part is where the plan meets reality. It also carries the longest questions in the 2019/20 and 2020/21 papers.
 
+## Think of it like this
+<!-- bite: cef921e6-0412-4cf4-8a49-bf980ea5a66a -->
+
+Think of a restaurant kitchen at Saturday lunch. The menu (the network) says which dishes exist and which must be finished before others can plate up. But the roster is a different question: how many cooks does each hour actually need, where does the rush peak, and where do cooks stand idle between orders? A menu with no roster is not yet a lunch service anyone can cook.
+
+Resource loading is that roster counted hour by hour: every activity at its planned times, adding up the workers (or machines) on site each day. A peak the roster cannot staff makes the plan impossible, however correct its logic.
+
+**Where the analogy stops working.** Kitchen staff are interchangeable only up to skill — a pastry cook cannot cover the grill. Resource histograms count heads of one type at a time, and lesson 26 separates the types before lessons 28 to 31 schedule them properly.
+
+## Terms used in resources
+<!-- bite: b9254c65-a452-405a-b792-6751d134cc94 -->
+
+1. **Resource**: This is anything an activity needs besides time, such as workers, a crane, or bags of cement. This lesson counts workers; lesson 26 sorts the kinds.
+2. **Resource profile**: This is the demand for a resource period by period, usually drawn as a histogram with time across and demand up. Its peak is the most that must be available.
+3. **Person-hour (workload)**: This is one worker for one hour. An activity needing $w$ workers for $d$ days at $h$ hours a day takes $w \times d \times h$ person-hours.
+4. **Earliest-start loading**: This is the profile when every activity sits at its earliest start — the most peaked version, and the starting point for smoothing in lesson 27.
+
 ## Four short notes
 <!-- bite: 101bd160-1ae3-47fb-8e7d-dfdfefa7e717 -->
 
@@ -33,6 +50,15 @@ Asked every year, about 2 marks each.
 2. **Resource loading**: This is the amount of a resource the project needs, activity by activity and period by period. It changes through the project, and plotting it gives a resource profile, usually drawn as a histogram.
 3. **Resource scheduling**: This is fixing the start and finish times of activities so that resource limits are respected, or so that the demand is as even as possible.
 4. **Workload**: This is the total work a resource does, taken as the time worked multiplied by the hours per day. It is measured in person-hours (or person-days).
+
+## Worked example 1: loading the fence at earliest start
+<!-- bite: b16f2a45-c436-4414-bfe1-704d10d61c0e -->
+
+**Formula.** For each day, loading $=$ sum of workers over activities running that day. Workload of an activity $= \text{workers} \times \text{days} \times \text{hours per day}$.
+
+**Knowns:** the fence at earliest starts (lesson 13), with worker numbers in the next section: A $3$, B $2$, C $2$, D $1$, E $2$, F $2$, G $2$, H $1$.
+
+**Want:** the workers needed each day, the peak, and whether a 3-worker builder can run this plan $=$ ?
 
 ## The fence's resource loading
 <!-- bite: f9e8dfeb-3c19-4036-8fc6-78442d03b30d -->
@@ -54,6 +80,15 @@ Now put every activity at its earliest start from lesson 13 and add up the worke
 
 The histogram shows what the network couldn't: the plan needs **4 workers** on days 3 to 5, then drops to **1** for three days. If the builder has only three people, this plan is impossible as drawn. If they hire a fourth for the whole job, that person stands idle most of the time. Either way, the uneven profile costs money. Lessons 26 and 27 are about fixing that.
 
+## Worked example 2: the 2024/25 workload table
+<!-- bite: 83cbaf5f-fd9b-4e1b-b1ba-46c95735600c -->
+
+**Formula.** Workload $= \text{days} \times \text{hours per day}$, after converting every "less" or "half" into hours per day first.
+
+**Knowns:** Josiah $6$ days at $8$ hours; Oluwatobi and Ginika $2$ hours a day less, for $4$ and $5$ days; Jesuseun at half Josiah's hours, for $3$ days — in the next section.
+
+**Want:** each person's workload and the team total $=$ ?
+
 ## Workload: a worked example
 <!-- bite: 4826a950-21c8-4d04-8467-18280ca4bc44 -->
 
@@ -71,12 +106,45 @@ First turn the words into hours per day: Oluwatobi and Ginika 8 − 2 = 6; Jesus
 
 The 2019/20 version uses other names and says "Stephen works for half the time Mohammed worked", which clashes with the line before it. Read your paper carefully and write down which reading you used.
 
+## Worked example 3: finding a peak on a fresh overlap
+<!-- bite: 855f6656-55b2-4bb9-bfad-9845612ef982 -->
+
+**Formula.** Loading per day $=$ sum of workers over activities running that day; the peak is the largest daily total.
+
+**Knowns:** A needs $3$ workers, days $0$ to $5$. B needs $2$ workers, days $3$ to $6$. C needs $4$ workers, days $5$ to $7$.
+
+**Want:** the loading each day, and the peak $=$ ?
+
+## Worked example 3 continued: the peak sits at the handover
+<!-- bite: 5b479da5-89e2-4174-a032-d532bdc293e4 -->
+
+| Days | Running | Workers |
+|---|---|---|
+| $0$ to $3$ | A | $3$ |
+| $3$ to $5$ | A + B | $3 + 2 = 5$ |
+| $5$ to $6$ | B + C | $2 + 4 = \mathbf{6}$ |
+| $6$ to $7$ | C | $4$ |
+
+![A resource loading histogram for a fresh example: 3 workers for days 0 to 3, rising to 5 for days 3 to 5, peaking at 6 on day 5 when B overlaps C, then falling to 4](images/ps-loading-mini.svg)
+
+The peak is $\mathbf{6}$ **workers** on day $5$ to $6$ — not where the most activities run in total, but where the two heaviest overlaps cross. Always add day by day; eyeballing "busy stretches" misses exactly this handover peak.
+
 ## Common pitfalls
 <!-- bite: 9edd3bdc-ff74-4717-9105-9d28e95eb150 -->
 
 1. **Calling a CPM network a schedule.** Without resources it is only a time plan.
 2. **Mixing loading and allocation.** Allocation assigns resources to activities; loading is the total demand per period.
 3. **Multiplying before converting.** Turn "2 hours less" or "half" into hours per day first.
+4. **Reading the peak off the busiest-looking stretch.** Peaks hide at handovers where heavy activities cross (worked example 3); add every day.
+5. **Counting activities instead of workers.** Three activities needing one worker each load $3$; one activity needing four loads $4$. Load resources, not boxes.
+6. **Treating the earliest-start profile as the only option.** It is the natural starting point — smoothing (lesson 27) exists precisely to move this profile.
+
+## Limits: a histogram counts heads, not skills
+<!-- bite: 1ec0b523-58ec-400a-be1c-a3d206d2464f -->
+
+- **Workers are not interchangeable in reality.** A histogram of "workers" hides skills: the day the plan needs $4$ might need $4$ painters, not $4$ labourers. Lesson 26 splits resources by kind for this reason.
+- **Earliest-start loading is the worst profile.** It is the right diagnostic — any peak above supply must be smoothed or levelled — but it is rarely the final plan.
+- **Workload totals hide timing.** Two people can share a workload total while only one is free on the day it is needed. Totals answer "how much", schedules answer "when".
 
 ## Check your understanding
 <!-- bite: b752f370-4491-47e5-84da-258aee30743c -->
@@ -124,6 +192,29 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 796a925e-0695-420d-80e0-f39b5a0ba779 -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="282c706d" answer="84" -->
+   Halima works 5 days at 8 hours a day. Peter works 3 hours a day less than Halima, for 4 days. Sade works half of Halima's daily hours, for 6 days. What is the team's total workload, in hours?
+
+   <details><summary>Answer</summary>
+
+   **84 hours**. Halima $5 \times 8 = 40$; Peter $(8 - 3) \times 4 = 20$; Sade $(8/2) \times 6 = 24$. Total $40 + 20 + 24 = 84$.
+
+   </details>
+
+2. <!-- q: exact id="00ab0cc6" answer="7" -->
+   P needs 4 workers and runs days 0 to 3. Q needs 3 workers and runs days 2 to 6. R needs 2 workers and runs days 3 to 5. What is the peak number of workers needed on any day?
+
+   <details><summary>Answer</summary>
+
+   **7**. Days $2$ to $3$ have P and Q together: $4 + 3 = 7$. Days $3$ to $5$ have Q and R: $3 + 2 = 5$; no other day reaches $7$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: b7d20809-f131-4d03-9f57-24460248ff42 -->
 
@@ -132,13 +223,14 @@ You can define the four terms, draw a loading histogram and compute a workload. 
 ## Related
 <!-- bite: b579fe0c-4f9a-428f-a4ee-5a8d48e08e14 -->
 
+- Previous: [[planning-and-scheduling/24-crashing-3|24 — Crashing 3]] — buying time with money, before counting the workers that money hires.
 - [[planning-and-scheduling/index|Planning and scheduling map]]
 
 ## About this lesson
 <!-- bite: 65d3c9d4-c6a1-47a5-b98f-bd3464e0fadd -->
 
-**Level:** Intermediate. **Covers:** resource allocation, loading, scheduling and workload, the fence's loading histogram, and the 2024/25 workload question.
+**Level:** Intermediate. **Covers:** resource allocation, loading, scheduling and workload, the fence's loading histogram, and the 2024/25 workload question, plus a fresh handover-peak example.
 
 **Where it sits:** lesson 25 of 35, in part 7 (resources). Part 1 of 7 on resources.
 
-**Source:** the author's own SSG 513 study notes, section 7. The fence's worker numbers are added for this lesson. The histogram comes from `scripts/diagrams/planning_scheduling.py`.
+**Source:** the author's own SSG 513 study notes, section 7. The fence's worker numbers are added for this lesson. The histogram comes from `scripts/diagrams/planning_scheduling.py`. Brought to standard on 2026-12-13: an everyday picture, a terms list, the fence loading and workload sections labelled as worked examples 1 and 2, a third asserted peak example with its histogram, pitfalls extended from three to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.
