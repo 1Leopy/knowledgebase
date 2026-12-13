@@ -33,6 +33,13 @@ $$f(n) = g(n) + h(n)$$
 
 A\* always expands the frontier node with the lowest $f$. It's pronounced "A-star".
 
+## Seeing the two parts added
+<!-- bite: dd21f8ec-f6b9-4210-b1cb-cb68a0a01ad7 -->
+
+On the frontier after $S$, the two candidates with their $g$ and $h$ added:
+
+![Stacked bars for the frontier nodes A and B after expanding S, where A has cost paid 1 plus estimate 4 giving f 5 and B has cost paid 4 plus estimate 3 giving f 7, so A is expanded next.](../images/hs-astar-f-bars.svg)
+
 ## Think of it like this
 <!-- bite: a843f925-d867-4319-b29e-922205acee4e -->
 
@@ -201,7 +208,7 @@ You're done when you can trace A\* on a small graph with $g$, $h$ and $f$ writte
 
 Recap: A\* ranks nodes by $f(n) = g(n) + h(n)$, the estimated cost of the best solution through $n$. It tests for the goal when a node comes off the frontier. On the slides' graph it returns the optimal cost-6 route while expanding three nodes, where uniform-cost search expands four and greedy search returns cost 10.
 
-Next, [[artificial-intelligence/03-heuristic-search/05-a-star-search-2|A\* Search 2]] runs A\* on the Lagos-to-Abuja map and answers the big question: when is A\* guaranteed to find the optimal route?
+**Next:** [[artificial-intelligence/03-heuristic-search/05-a-star-search-2|A\* Search 2]] runs A\* on the Lagos-to-Abuja map and answers the big question: when is A\* guaranteed to find the optimal route?
 
 ## Related
 <!-- bite: 8565521e-01c0-4ded-a01b-d77e6c01d11e -->

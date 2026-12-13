@@ -189,7 +189,7 @@ You're done when you can explain when local search fits, run hill climbing on a 
 
 Recap: local search keeps one state and improves it, for problems where only the final state matters. Hill climbing moves to the best neighbour until none is better: fast, tiny memory, but neither complete nor optimal. It gets stuck on local maxima, plateaus and ridges; random restarts and sideways moves help. On our landscape, starting at 7 finds the top (11), starting at 0 sticks at 6, and starting at 5 doesn't move.
 
-Next, [[artificial-intelligence/03-heuristic-search/08-hill-climbing-2|Hill Climbing 2]] names the other regions of the landscape, including the shoulder, and the three types of hill climbing.
+**Next:** [[artificial-intelligence/03-heuristic-search/08-hill-climbing-2|Hill Climbing 2]] names the other regions of the landscape, including the shoulder, and the three types of hill climbing.
 
 ## Related
 <!-- bite: 1570e2e7-c820-4217-ac95-2400e271adfc -->

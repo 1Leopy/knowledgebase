@@ -256,7 +256,7 @@ You're done when you can trace DFS on a tree and a map, explain why its space is
 
 Recap: DFS expands the newest node, using a LIFO stack or recursion, so it dives down one branch and backtracks at dead ends. It needs only $O(bm)$ memory, but takes $O(b^m)$ time, isn't optimal, and isn't complete when branches can go on forever. On our map it returns a 1,385 km route.
 
-Next, [[artificial-intelligence/02-uninformed-search/05-depth-limited-search|Depth-Limited Search]] fixes DFS's worst habit, going down forever, by giving it a maximum depth.
+**Next:** [[artificial-intelligence/02-uninformed-search/05-depth-limited-search|Depth-Limited Search]] fixes DFS's worst habit, going down forever, by giving it a maximum depth.
 
 ## Related
 <!-- bite: aae5d433-b5a9-4271-93f9-a99e234e8b5c -->

@@ -174,7 +174,7 @@ You're done when you can list the legal moves from any position, build the 7-tok
 
 Recap: in this Nim, a move splits a stack into two unequal non-empty stacks, and whoever can't move loses. From 7 tokens there are 14 positions and 3 terminal ones. Backing up the values gives the root 1: MAX wins with perfect play, by always heading for 4-2-1 or 3-3-1.
 
-Nim was small enough to draw every game right to the end. Next, [[artificial-intelligence/04-adversarial-search/04-minimax-2|Minimax 2]] asks what minimax costs, and what to do in games like chess where you can't reach the leaves at all.
+Nim was small enough to draw every game right to the end. **Next:** [[artificial-intelligence/04-adversarial-search/04-minimax-2|Minimax 2]] asks what minimax costs, and what to do in games like chess where you can't reach the leaves at all.
 
 ## Related
 <!-- bite: 22388df5-0c2d-4842-a5e4-f32cc368fb8b -->

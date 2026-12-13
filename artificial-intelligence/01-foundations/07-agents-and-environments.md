@@ -194,7 +194,7 @@ You're done when you can draw the agent–environment loop, write a PEAS descrip
 
 Recap: an agent perceives through sensors and acts through actuators, computing an action from its percept sequence, $f: P^* \rightarrow A$. A rational agent maximises its performance measure given what it knows. PEAS describes the task. Environments vary on six dimensions, from easy (fully observable, deterministic, episodic, static, discrete, single-agent) to hard. A goal-based agent looks ahead through action sequences, which is search.
 
-Next, [[artificial-intelligence/01-foundations/08-problem-solving-in-ai|Problem Solving in AI]] shows how a goal-based agent turns a real-world task into a problem it can search: the steps it follows, and the five parts every problem needs.
+**Next:** [[artificial-intelligence/01-foundations/08-problem-solving-in-ai|Problem Solving in AI]] shows how a goal-based agent turns a real-world task into a problem it can search: the steps it follows, and the five parts every problem needs.
 
 ## Related
 <!-- bite: 977cec46-6938-4e62-b78c-33e7a3269aa0 -->

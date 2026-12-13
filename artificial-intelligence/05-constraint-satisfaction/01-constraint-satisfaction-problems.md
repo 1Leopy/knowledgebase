@@ -46,7 +46,7 @@ A **solution** is an assignment of a value to every variable that satisfies all 
 
 Colour the six south-western states with three colours (red, green, blue) so that no two neighbouring states match. The lines below join states that share a border.
 
-![The six south-western states as a constraint graph: Lagos joined to Ogun; Ogun to Oyo, Osun and Ondo; Oyo to Osun; Osun to Ondo and Ekiti; Ondo to Ekiti. Each line means the two states share a border.](../images/gp-southwest.svg)
+![The six south-western states as a constraint graph: Lagos joined to Ogun; Ogun to Oyo, Osun and Ondo; Oyo to Osun; Osun to Ondo and Ekiti; Ondo to Ekiti; each line means the two states share a border.](../images/gp-southwest.svg)
 
 ## The map as a CSP
 <!-- bite: b0a9aad3-941a-43ad-b819-ae2a88614902 -->
@@ -199,7 +199,7 @@ You're done when you can define a CSP by its three parts, formulate a map or tim
 
 Recap: a CSP gives values from domains to variables so that every constraint holds. Backtracking assigns one variable at a time and backs up when stuck: colouring the South-West took 13 tries with one backtrack (at Ekiti), against 729 colourings for generate-and-test. Forward checking removes neighbours' values ahead of time and cut it to 7 tries.
 
-Next, [[artificial-intelligence/05-constraint-satisfaction/02-cryptarithmetic-1|Cryptarithmetic 1]] applies the same idea to the puzzle the SSG 503 exams ask most: sums where every letter stands for a digit.
+**Next:** [[artificial-intelligence/05-constraint-satisfaction/02-cryptarithmetic-1|Cryptarithmetic 1]] applies the same idea to the puzzle the SSG 503 exams ask most: sums where every letter stands for a digit.
 
 ## Related
 <!-- bite: 5fc3d6ec-ed63-4a59-ab0e-b14dfaec5c8b -->

@@ -188,7 +188,7 @@ You're done when you can list the three features, label every region of a landsc
 
 Recap: hill climbing is a greedy variant of generate-and-test with no backtracking. Landscapes have global maxima, local maxima, flat local maxima and shoulders. Simple hill climbing takes the first better neighbour, steepest-ascent the best, stochastic a random uphill one. Limited sideways moves cross a shoulder (state 2 reaches the top at 12), but not a flat local maximum (stuck at 7).
 
-Next, [[artificial-intelligence/03-heuristic-search/09-beam-search|Beam Search]] keeps several states at once instead of one.
+**Next:** [[artificial-intelligence/03-heuristic-search/09-beam-search|Beam Search]] keeps several states at once instead of one.
 
 ## Related
 <!-- bite: 84e65a74-339b-4fef-b7d4-4ff36685265d -->

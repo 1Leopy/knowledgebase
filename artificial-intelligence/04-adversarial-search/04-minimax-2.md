@@ -226,7 +226,7 @@ You're done when you can write minimax recursively, state its properties, design
 
 Recap: minimax is a depth-first search of the game tree: complete and optimal, with $O(b^m)$ time and $O(bm)$ space. Tic-tac-toe is small enough to solve fully (it's a draw). For bigger games, depth-limited minimax stops at a fixed depth and uses an evaluation function, such as open lines in tic-tac-toe or material in chess. Stopping at a fixed depth causes the horizon effect.
 
-Next, [[artificial-intelligence/04-adversarial-search/05-alpha-beta-pruning-1|Alpha-Beta Pruning 1]] makes minimax faster by skipping branches that can't change the answer, with the same result.
+**Next:** [[artificial-intelligence/04-adversarial-search/05-alpha-beta-pruning-1|Alpha-Beta Pruning 1]] makes minimax faster by skipping branches that can't change the answer, with the same result.
 
 ## Related
 <!-- bite: 16ca93b2-8bd9-4b98-9812-03ba59d5b76e -->

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img">
+<title>Greedy best-first search ranks the frontier by the heuristic alone, so after Lagos it compares Benin with heuristic 370 against Ibadan with heuristic 450 and expands Benin first, even though reaching Benin already cost 330 km against 130 km to Ibadan</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="36.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">f(n) = h(n): rank by the estimate to go, ignore the cost already paid</text>
+<rect x="36.0" y="64.0" width="324.0" height="190.0" fill="#d1fae5" stroke="#f59e0b" stroke-width="2.2" fill-opacity="1"/>
+<text x="198.0" y="98.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Benin</text>
+<text x="198.0" y="126.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">g, cost already paid: 330 km</text>
+<text x="198.0" y="150.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h, straight-line estimate to go: 370</text>
+<rect x="78.0" y="176.0" width="177.6" height="26.0" fill="#f59e0b" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="86.0" y="224.0" font-size="11" fill="#374151" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">h bar: 370</text>
+<text x="198.0" y="240.0" font-size="13" fill="#047857" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">picked next: smallest h</text>
+<rect x="396.0" y="64.0" width="324.0" height="190.0" fill="#f3f4f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="558.0" y="98.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Ibadan</text>
+<text x="558.0" y="126.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">g, cost already paid: 130 km</text>
+<text x="558.0" y="150.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h, straight-line estimate to go: 450</text>
+<rect x="438.0" y="176.0" width="216.0" height="26.0" fill="#9ca3af" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="446.0" y="224.0" font-size="11" fill="#374151" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">h bar: 450</text>
+<text x="558.0" y="240.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">left waiting on the frontier</text>
+<text x="360.0" y="292.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the road Benin was reached by cost 330 km, Ibadan’s only 130 km, but greedy never looks at g</text>
+<text x="360.0" y="314.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">so it expands Benin first because 370 is smaller than 450</text>
+</svg>

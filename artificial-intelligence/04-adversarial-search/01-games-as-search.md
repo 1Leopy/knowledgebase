@@ -183,7 +183,7 @@ You're done when you can name the four assumptions of classic games, formulate a
 
 Recap: adversarial search plans against an opponent. Classic games are two-player, zero-sum, deterministic and perfect-information. A game has an initial state, players, actions, a transition model, a terminal test and a utility, measured from MAX's side. The game tree alternates MAX and MIN levels; one level is a ply. Tic-tac-toe has 255,168 games; chess has about $10^{154}$ positions.
 
-Next, [[artificial-intelligence/04-adversarial-search/02-minimax-1|Minimax 1]] gives MAX a way to choose the best move in a game tree, assuming MIN plays perfectly.
+**Next:** [[artificial-intelligence/04-adversarial-search/02-minimax-1|Minimax 1]] gives MAX a way to choose the best move in a game tree, assuming MIN plays perfectly.
 
 ## Related
 <!-- bite: 9485a653-6621-424f-b147-e4dde43589a7 -->

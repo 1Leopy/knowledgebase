@@ -168,7 +168,7 @@ You're done when you can state the four criteria, find $b$, $d$ and $m$ for a sm
 
 Recap: a search method is judged on completeness, optimality, time and space. Time and space are written with $b$ (branching factor), $d$ (depth of the shallowest goal) and $m$ (maximum depth). The tree has $b + b^2 + \dots + b^d$ nodes to depth $d$, which is $O(b^d)$, and that exponential growth is why search is hard.
 
-Next, [[artificial-intelligence/02-uninformed-search/03-breadth-first-search|Breadth-First Search]] is the first method: it searches level by level, always finds the solution with the fewest steps, and pays for it with $O(b^d)$ memory.
+**Next:** [[artificial-intelligence/02-uninformed-search/03-breadth-first-search|Breadth-First Search]] is the first method: it searches level by level, always finds the solution with the fewest steps, and pays for it with $O(b^d)$ memory.
 
 ## Related
 <!-- bite: cd1b65e1-08dd-4169-861b-185fc36fa67e -->

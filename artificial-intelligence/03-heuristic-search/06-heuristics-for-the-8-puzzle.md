@@ -190,7 +190,7 @@ You're done when you can compute $h_1$ and $h_2$ for any state, explain why both
 
 Recap: $h_1$ counts misplaced tiles; $h_2$ adds up each tile's Manhattan distance. Both come from relaxing the puzzle's rules, so both are admissible. $h_2 \ge h_1$ everywhere, so $h_2$ dominates and A\* expands fewer nodes with it: 36 against 119 (and 2,327 with no heuristic) on a 12-move puzzle.
 
-Next, [[artificial-intelligence/03-heuristic-search/07-hill-climbing-1|Hill Climbing 1]] changes the question. Instead of searching for a path, it looks for the best state, and keeps almost nothing in memory.
+**Next:** [[artificial-intelligence/03-heuristic-search/07-hill-climbing-1|Hill Climbing 1]] changes the question. Instead of searching for a path, it looks for the best state, and keeps almost nothing in memory.
 
 ## Related
 <!-- bite: 38f4f53b-d948-4a3e-b497-9e04589b7ae4 -->

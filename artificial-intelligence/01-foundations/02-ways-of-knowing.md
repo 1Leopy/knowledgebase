@@ -216,7 +216,7 @@ You're done when you can say why intelligence is defined by behaviour, name the 
 
 Recap: intelligence is recognised by intelligent behaviour, not defined exactly. We know by recall (a database can do it), calculation (a calculator can do it) or reasoning (symbolic manipulation, which needs intelligence). Sensing, perception and cognition lead to decisions and actions. Data becomes information when processed, and knowledge when it comes with rules for applying it. Concepts let us know a lot from a little, but every concept has exceptions.
 
-Next, [[artificial-intelligence/01-foundations/03-the-four-approaches-to-ai|The Four Approaches to AI]] sorts the definitions of AI by whether they judge a system by how it thinks or by how it acts.
+**Next:** [[artificial-intelligence/01-foundations/03-the-four-approaches-to-ai|The Four Approaches to AI]] sorts the definitions of AI by whether they judge a system by how it thinks or by how it acts.
 
 ## Related
 <!-- bite: 3c11c914-7c69-49af-8aa2-6d945299a8ee -->

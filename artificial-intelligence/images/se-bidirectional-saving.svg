@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img">
+<title>Nodes generated with branching factor 10 and goal at depth 6: one search to depth 6 generates 1111110 nodes while two searches each to depth 3 generate 1110 nodes each and 2220 nodes in total, about 500 times less work, on a logarithmic scale</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="256.0" y="84.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">one search to depth 6</text>
+<rect x="270.0" y="62.0" width="338.6" height="34.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="618.6" y="84.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">1,111,110</text>
+<text x="256.0" y="160.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">two searches to depth 3</text>
+<rect x="270.0" y="138.0" width="187.4" height="34.0" fill="#f59e0b" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="467.4" y="160.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">2,220</text>
+<text x="380.0" y="208.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">each half to depth 3: 1,110 nodes</text>
+<text x="380.0" y="232.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">about 500 times less work: halving the exponent takes the square root</text>
+</svg>

@@ -27,6 +27,13 @@ It's called **greedy** because it grabs whatever looks best *right now*, without
 
 $$f(n) = h(n)$$
 
+## Seeing greedy ranking
+<!-- bite: 91779ec1-6ecc-4622-bb58-ba212b14da8a -->
+
+After Lagos, greedy compares its two neighbours by $h$ alone:
+
+![Two cards comparing Benin and Ibadan after expanding Lagos, where Benin was reached at a road cost of 330 km with a straight-line estimate of 370 and Ibadan at a road cost of 130 km with an estimate of 450, so greedy picks Benin because its estimate is smaller.](../images/hs-greedy-ranking.svg)
+
 ## Think of it like this
 <!-- bite: 1f61c8cb-8ea2-45e7-855e-f90e3265a78c -->
 
@@ -170,7 +177,7 @@ You're done when you can trace greedy search on a map or graph with the $h$-orde
 
 Recap: greedy best-first search expands the node with the smallest $h(n)$. It heads straight for the goal and often expands very few nodes, but it ignores the cost already paid, so it isn't optimal, and without an explored set it can loop. On our map it returns 830 km after expanding three cities; on the slides' graph it returns cost 10 instead of 6.
 
-Next, [[artificial-intelligence/03-heuristic-search/04-a-star-search-1|A\* Search 1]] fixes greedy search's blind spot by adding back the cost already paid: $f(n) = g(n) + h(n)$.
+**Next:** [[artificial-intelligence/03-heuristic-search/04-a-star-search-1|A\* Search 1]] fixes greedy search's blind spot by adding back the cost already paid: $f(n) = g(n) + h(n)$.
 
 ## Related
 <!-- bite: 29fb3233-8b50-4e86-aeac-6f8a29c7cab9 -->

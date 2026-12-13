@@ -178,7 +178,7 @@ You're done when you can define a heuristic and $h(n)$, give a heuristic for a n
 
 Recap: a heuristic estimates how close a state is to the goal; $h(n)$ is the estimated cost from $n$ to the goal, and $h(\text{goal}) = 0$. For maps, straight-line distance is the classic heuristic. Heuristic search uses domain knowledge to look at promising states first, trading guarantees for speed. Best-first search ranks nodes by $f(n)$: $g$ gives uniform-cost search, $h$ gives greedy search, $g + h$ gives A\*.
 
-Next, [[artificial-intelligence/03-heuristic-search/02-generate-and-test|Generate and Test]] is the simplest heuristic method of all: make a guess, check it, and try again.
+**Next:** [[artificial-intelligence/03-heuristic-search/02-generate-and-test|Generate and Test]] is the simplest heuristic method of all: make a guess, check it, and try again.
 
 ## Related
 <!-- bite: 6ea18655-ffcb-4791-9321-f254cebf9dad -->

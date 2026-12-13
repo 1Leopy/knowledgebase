@@ -46,6 +46,13 @@ instead of $b^d$. Put numbers in: $b = 10$, goal at depth $d = 6$.
 
 About 500 times less work. That's because $b^{d/2}$ isn't half of $b^d$; it's its *square root*. Halving the exponent is enormous.
 
+## Seeing the saving
+<!-- bite: b7429984-471f-4b42-8c44-cb2d0bf7b2a8 -->
+
+The node counts for $b = 10$ and a goal at depth $d = 6$, on a logarithmic scale:
+
+![Bar chart on a logarithmic scale showing one search to depth 6 generating 1,111,110 nodes against two searches each to depth 3 generating 1,110 nodes each and 2,220 nodes in total, about 500 times less work.](../images/se-bidirectional-saving.svg)
+
 ## How the two searches know they've met
 <!-- bite: 85a40cb6-31c6-486f-af70-09ff2894126a -->
 
@@ -174,7 +181,7 @@ You're done when you can explain bidirectional search and its stopping rule, com
 
 Recap: bidirectional search runs a forward search from the start and a backward search from the goal, checking after each step whether they've met. Two searches to depth $d/2$ cost $O(b^{d/2})$, far less than $O(b^d)$. It needs a clear goal state and reversible actions, and with BFS halves it finds the fewest steps. On our map, the searches meet at Lokoja.
 
-Next, [[artificial-intelligence/02-uninformed-search/10-comparing-uninformed-search|Comparing Uninformed Search Methods]] puts all six methods side by side and gives you the rules for choosing one.
+**Next:** [[artificial-intelligence/02-uninformed-search/10-comparing-uninformed-search|Comparing Uninformed Search Methods]] puts all six methods side by side and gives you the rules for choosing one.
 
 ## Related
 <!-- bite: ec0ace30-9623-48a8-914f-4e09019f94ad -->

@@ -95,7 +95,7 @@ Machine learning sits mostly on the sub-symbolic side: the system *learns* its r
 
 You'll often hear "AI" and "machine learning" used as if they mean the same thing. They don't. AI is the big box. Machine learning is one way of filling it, and deep learning is one way of doing machine learning.
 
-![Three nested boxes: artificial intelligence contains machine learning, which contains deep learning. Search, game playing, planning, and logic and rules sit inside AI but outside machine learning.](../images/ai-ml-nesting.svg)
+![Three nested boxes: artificial intelligence contains machine learning, which contains deep learning; search, game playing, planning, and logic and rules sit inside AI but outside machine learning.](../images/ai-ml-nesting.svg)
 
 A chess program that looks ahead at every possible move and picks the best one, with no learning at all, is AI. It's in the big box but outside the machine-learning box. That kind of program is exactly what this subject teaches you to build. [[machine-learning/01-foundations-of-ml/01-what-is-ai|What is AI, actually]] tells the same story from the machine-learning side.
 
@@ -198,7 +198,7 @@ You're done with this lesson when you can define AI in one sentence without look
 
 Recap: AI is building systems that do what would need intelligence in a person; intelligence is acquiring knowledge and using it. Symbolic (classical) AI writes knowledge as readable symbols and searches or reasons over them. Sub-symbolic AI, including most machine learning, keeps knowledge in learned numbers. Search is the fundamental technique, and this subject is about the symbolic side.
 
-Next, [[artificial-intelligence/01-foundations/02-ways-of-knowing|Ways of Knowing]] asks what intelligence actually is: the three ways people know things, and which of them a machine can already do.
+**Next:** [[artificial-intelligence/01-foundations/02-ways-of-knowing|Ways of Knowing]] asks what intelligence actually is: the three ways people know things, and which of them a machine can already do.
 
 ## Related
 <!-- bite: 7a96003d-5b0e-4937-8f48-4562422fc082 -->

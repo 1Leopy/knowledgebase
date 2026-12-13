@@ -254,7 +254,7 @@ You're done when you can trace BFS on a tree and a map with the queue written ou
 
 Recap: BFS expands the oldest node, using a FIFO queue, so it goes level by level. It's complete, and optimal only when every step costs the same. Time and space are both $O(b^d)$, and the memory is its weakness. On our map it returns Lagos → Benin → Lokoja → Abuja: 3 roads, but 830 km.
 
-Next, [[artificial-intelligence/02-uninformed-search/04-depth-first-search|Depth-First Search]] makes the opposite choice, taking the newest node first. It needs very little memory, but you'll see what it costs.
+**Next:** [[artificial-intelligence/02-uninformed-search/04-depth-first-search|Depth-First Search]] makes the opposite choice, taking the newest node first. It needs very little memory, but you'll see what it costs.
 
 ## Related
 <!-- bite: 1e97bc6f-8d21-4329-8703-eb7dc2349070 -->

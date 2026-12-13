@@ -54,7 +54,7 @@ Here's what each step means for the road trip:
 
 Step 2, formulation, means writing down five parts. Here's the map we'll use for the road trip, and for the rest of the subject. Lagos (green) is where we start, and Abuja (yellow) is where we want to be. The numbers are road distances in km.
 
-![The running example map: Lagos, Ibadan, Benin, Ilorin, Akure, Lokoja and Abuja joined by nine roads with distances in km. Lagos is the start and Abuja the goal.](../images/ai-route-map.svg)
+![The running example map: Lagos, Ibadan, Benin, Ilorin, Akure, Lokoja and Abuja joined by nine roads with distances in km — Lagos is the start and Abuja the goal.](../images/ai-route-map.svg)
 
 ## The five parts, for the road trip
 <!-- bite: 395b2201-38ef-4271-bcce-7a35fe335df0 -->
@@ -88,6 +88,13 @@ $$130 + 160 + 520 = 810 \text{ km}$$
 That's a solution: it starts in the initial state and passes the goal test. It's only three roads long. But is it optimal?
 
 Before reading on, look at the map and try to find a cheaper solution.
+
+## Seeing the cost added up
+<!-- bite: 00ada862-dd41-4826-b194-cc27d14ee0f9 -->
+
+The three roads on that route, with each road length added:
+
+![The map with the route from Lagos to Ibadan to Ilorin to Abuja highlighted in orange, costing 130 km plus 160 km plus 520 km for a path cost of 810 km.](../images/ai-costed-path.svg)
 
 ## Fewest steps is not cheapest
 <!-- bite: ebd58f6f-5050-45f9-93a9-547b32542a60 -->
@@ -231,7 +238,7 @@ You're done when you can list the five steps, formulate a new problem with all f
 
 Recap: problem solving runs identify → formulate → plan a strategy → execute and monitor → learn. A problem is formulated with an initial state, actions, a transition model, a goal test and a path cost. Together these define the state space. A solution is a path to a goal, and an optimal solution has the lowest path cost. On our map, Lagos to Abuja costs 790 km at best, by a route with four roads, not three.
 
-Next, [[artificial-intelligence/01-foundations/09-types-of-problems-and-techniques|Types of Problems and Techniques]] shows that problems aren't all alike: in some you can undo a mistake and in some you can't, and that decides which technique you reach for.
+**Next:** [[artificial-intelligence/01-foundations/09-types-of-problems-and-techniques|Types of Problems and Techniques]] shows that problems aren't all alike: in some you can undo a mistake and in some you can't, and that decides which technique you reach for.
 
 ## Related
 <!-- bite: e3e99475-1b75-48a8-bc76-7c157cb30cee -->

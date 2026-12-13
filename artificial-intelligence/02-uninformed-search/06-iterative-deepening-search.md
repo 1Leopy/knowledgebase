@@ -84,6 +84,13 @@ $$\text{BFS: } 10 + 100 + 1{,}000 + 10{,}000 + 100{,}000 = 111{,}110$$
 
 IDS does only about 11% more work than BFS. The reason is that most of the nodes in a tree are on the bottom level. The bottom level here has 100,000 nodes, more than all the levels above it put together. Repeating the small upper levels hardly adds anything. Your slides say it in one line: the repeated work is small because the last level dominates.
 
+## Seeing the repeated levels
+<!-- bite: 96bc0e55-ad73-4f30-86bd-bce4bc79ceb1 -->
+
+Nodes generated at each depth, for iterative deepening and for breadth-first search, with $b = 10$ and $d = 5$:
+
+![Bar chart showing nodes generated at each depth from 1 to 5 with branching factor 10 and goal at depth 5, where iterative deepening generates 50, 400, 3,000, 20,000 and 100,000 nodes and breadth-first search generates 10, 100, 1,000, 10,000 and 100,000, giving totals of 123,450 against 111,110 on a logarithmic scale.](../images/se-ids-levels.svg)
+
 ## How good is IDS?
 <!-- bite: 1b00193e-ecd8-4150-8a30-fae8fe9c761e -->
 
@@ -233,7 +240,7 @@ You're done when you can trace IDS round by round, explain with numbers why the 
 
 Recap: IDS runs DLS with limits 0, 1, 2, … until it finds the goal. It's complete and finds the shallowest goal like BFS, but uses only $O(bd)$ memory like DFS, with $O(b^d)$ time. Repeating the upper levels costs little because the bottom level dominates. When the space is big and the depth is unknown, IDS is the usual blind search. On our map it returns the 830 km route after 4 rounds.
 
-Next, [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1|Uniform-Cost Search 1]] finally pays attention to road lengths: it always expands the cheapest path so far, so it finds the 790 km route.
+**Next:** [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1|Uniform-Cost Search 1]] finally pays attention to road lengths: it always expands the cheapest path so far, so it finds the 790 km route.
 
 ## Related
 <!-- bite: e4667ffe-c34e-4d10-ae48-cbc24c8aec6e -->

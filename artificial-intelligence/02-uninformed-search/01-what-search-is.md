@@ -222,7 +222,7 @@ You're done when you can define search in your notes' words, draw two levels of 
 
 Recap: search systematically examines states to find a path from the start to a goal. It builds a search tree, where one state can appear many times; graph search keeps an explored set to avoid that. Every method runs the same loop and differs only in which frontier node it takes next. Data-driven search goes forward from the data; goal-driven search goes backward from the goal.
 
-Next, [[artificial-intelligence/02-uninformed-search/02-measuring-a-search-method|Measuring a Search Method]] gives you the four questions for judging any search method, and shows why the size of the search tree is the thing to watch.
+**Next:** [[artificial-intelligence/02-uninformed-search/02-measuring-a-search-method|Measuring a Search Method]] gives you the four questions for judging any search method, and shows why the size of the search tree is the thing to watch.
 
 ## Related
 <!-- bite: baf74940-c8b2-4c02-abaa-34ce5b29384e -->

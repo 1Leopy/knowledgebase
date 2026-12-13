@@ -93,6 +93,13 @@ Check ours. The true road costs to Abuja (worked out by uniform-cost search from
 
 **Why does admissibility make A\* optimal?** When the goal comes off the frontier with cost $C^*$, every other frontier node $n$ has $f(n) \ge C^*$. Because $h$ never overestimates, $f(n) = g(n) + h(n)$ is never more than the true cost of the best route through $n$. So every route through those nodes costs at least $C^*$. Nothing cheaper is left.
 
+## Seeing the estimate against the true cost
+<!-- bite: 4c126cc4-8b5e-47f7-89e1-6705dbabafc7 -->
+
+The straight-line estimate against the true cheapest road cost, city by city:
+
+![Grouped bars for each city comparing the true cheapest road cost to Abuja against the straight-line estimate, where Lagos is 790 against 525, Ibadan 660 against 450, Ilorin 520 against 300, Benin 500 against 370, Akure 450 against 360, Lokoja 200 against 165 and Abuja 0 against 0, so the estimate never exceeds the true cost.](../images/hs-admissible-bars.svg)
+
 ## What an overestimate does
 <!-- bite: cd2a9740-dcaa-4c0c-af31-8528c61ffcee -->
 
@@ -114,6 +121,13 @@ for every node $n$ and every successor $n'$, where $c(n, n')$ is the step cost b
 Check one road: Ibadan to Ilorin. $h(\text{Ibadan}) = 450 \le 160 + h(\text{Ilorin}) = 160 + 300 = 460$. True. The script behind this lesson checks all nine roads in both directions, and the straight-line distances are consistent everywhere.
 
 Your slides add two facts: a consistent heuristic is always admissible, and with graph search (an explored set, as in our traces) A\* needs a *consistent* heuristic to be sure of optimality. Admissible is enough for tree search.
+
+## Seeing one consistent road
+<!-- bite: 19c359f5-8d30-4f1f-98a1-ff6f8dac802f -->
+
+The consistency check on the road from Ibadan to Ilorin:
+
+![Two bars comparing the estimate from Ibadan at 450 with the road cost to Ilorin of 160 plus the estimate from Ilorin of 300 giving 460, showing 450 is at most 460 on this road and that the same check was run on all 18 directed roads.](../images/hs-consistent-triangle.svg)
 
 ## How good is A*?
 <!-- bite: 2297c8f2-d0f5-46e0-973f-db570d8182a4 -->
@@ -278,7 +292,7 @@ You're done when you can trace A\* on the map to 790 km, define and check admiss
 
 Recap: A\* finds the 790 km route on the map. It's optimal when $h$ is admissible (never overestimates), or consistent for graph search, which straight-line distance is. A\* expands every node with $f < C^*$, so a good heuristic saves work by pushing nodes above $C^*$. Overestimating can hide the best route. A\*'s weakness is memory.
 
-Next, [[artificial-intelligence/03-heuristic-search/06-heuristics-for-the-8-puzzle|Heuristics for the 8-Puzzle]] shows how to invent admissible heuristics for a problem that isn't a map, and how much a better heuristic is worth.
+**Next:** [[artificial-intelligence/03-heuristic-search/06-heuristics-for-the-8-puzzle|Heuristics for the 8-Puzzle]] shows how to invent admissible heuristics for a problem that isn't a map, and how much a better heuristic is worth.
 
 ## Related
 <!-- bite: 35c4b1f1-4bc9-420c-8e72-1bcdb2c848aa -->

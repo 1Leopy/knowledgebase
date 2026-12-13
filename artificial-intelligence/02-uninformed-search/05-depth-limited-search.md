@@ -201,7 +201,7 @@ You're done when you can read a depth-limit diagram, trace DLS on the map with a
 
 Recap: DLS is DFS with a maximum depth $\ell$. Nodes at depth $\ell$ are treated as leaves, so it can't go down forever. It returns cutoff when the limit was reached (maybe deeper) and standard failure when there's no solution at all. Its space is $O(b\ell)$, but it's incomplete if $\ell < d$ and not optimal. On our map, limit 2 gives cutoff and limit 3 finds the 830 km route.
 
-Next, [[artificial-intelligence/02-uninformed-search/06-iterative-deepening-search|Iterative Deepening Search]] removes the guesswork: it tries limit 0, then 1, then 2, and keeps going until the goal turns up.
+**Next:** [[artificial-intelligence/02-uninformed-search/06-iterative-deepening-search|Iterative Deepening Search]] removes the guesswork: it tries limit 0, then 1, then 2, and keeps going until the goal turns up.
 
 ## Related
 <!-- bite: 3c3137a4-2f55-44a5-aef5-75c27a0b38fc -->

@@ -200,7 +200,7 @@ You're done when you can trace UCS on a small graph with the frontier written ou
 
 Recap: UCS expands the frontier node with the lowest $g(n)$, using a priority queue. When it finds a cheaper way to a node already waiting, it updates the cost. It tests for the goal when a node comes off the frontier, and as long as every step costs something positive, the first goal it takes off is the cheapest. On your notes' graph it returns A → B → D → G, cost 5.
 
-Next, [[artificial-intelligence/02-uninformed-search/08-uniform-cost-search-2|Uniform-Cost Search 2]] runs UCS on the Lagos-to-Abuja map, where it finally finds the 790 km route, and shows what goes wrong if you test for the goal too early.
+**Next:** [[artificial-intelligence/02-uninformed-search/08-uniform-cost-search-2|Uniform-Cost Search 2]] runs UCS on the Lagos-to-Abuja map, where it finally finds the 790 km route, and shows what goes wrong if you test for the goal too early.
 
 ## Related
 <!-- bite: 5f8f6ad1-403a-4750-9fd4-c314ef23b400 -->
