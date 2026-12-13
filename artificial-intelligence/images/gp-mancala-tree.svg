@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" role="img">
+<title>Mancala worst-case positions 6 to the power m: 6 at 1 move ahead, 36 at 2, 1296 at 4, 60466176 at 10 moves ahead and about 3 times 10 to the power 15 at 20 moves ahead, beside the pruned tree 4 to the power 10 equals 1048576 positions, on a logarithmic scale</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="216.0" y="54.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1 move ahead: 6^1</text>
+<rect x="230.0" y="36.0" width="20.2" height="26.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="260.2" y="54.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<text x="216.0" y="96.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2 moves ahead: 6^2</text>
+<rect x="230.0" y="78.0" width="40.5" height="26.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="280.5" y="96.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">36</text>
+<text x="216.0" y="138.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4 moves ahead: 6^4</text>
+<rect x="230.0" y="120.0" width="80.9" height="26.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="320.9" y="138.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1,296</text>
+<text x="216.0" y="180.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10 moves ahead: 6^10</text>
+<rect x="230.0" y="162.0" width="202.3" height="26.0" fill="#f59e0b" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="442.3" y="180.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">60,466,176</text>
+<text x="216.0" y="222.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">20 moves ahead: 6^20</text>
+<rect x="230.0" y="204.0" width="404.6" height="26.0" fill="#b91c1c" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="624.6" y="222.0" font-size="12" fill="#ffffff" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">3,656,158,440,062,976</text>
+<text x="216.0" y="264.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10 ahead, pruned: 4^10</text>
+<rect x="230.0" y="246.0" width="156.5" height="26.0" fill="#059669" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="396.5" y="264.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1,048,576</text>
+<text x="260.0" y="295.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">leaf positions, log scale</text>
+<text x="560.0" y="295.0" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">about 116 years at a million a second</text>
+</svg>

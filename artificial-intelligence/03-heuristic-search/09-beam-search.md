@@ -47,6 +47,13 @@ Use the straight-line distances to Abuja (Lagos 525, Ibadan 450, Benin 370, Akur
 
 The route is Lagos → Benin → Lokoja → Abuja, **830 km**.
 
+## Seeing the beam at work
+<!-- bite: 3a9f1f64-599c-410d-91c1-740262a7a132 -->
+
+With $k = 2$, only the best two states at each level survive:
+
+![Beam search with beam width 2 keeping Benin at heuristic 370 and Ibadan at 450 at level 1, keeping Lokoja at 165 and Ilorin at 300 at level 2 while dropping Akure at 360, and then keeping Abuja the goal at 0, giving the 830 km route.](../images/hs-beam-levels.svg)
+
 ## What got dropped
 <!-- bite: 720b6f89-a23e-4acf-8fa9-270ee46aa382 -->
 
@@ -170,7 +177,7 @@ You're done when you can trace beam search on a map with a given $k$, say what $
 
 Recap: beam search goes level by level and keeps only the best $k$ states by heuristic. $k = 1$ is greedy hill climbing; unlimited $k$ is BFS. Its memory is small and fixed, but it's neither complete nor optimal: on our map, $k = 2$ drops Akure at level 2 and returns 830 km. Local beam search keeps $k$ current states and pools their neighbours.
 
-Next, [[artificial-intelligence/03-heuristic-search/10-simulated-annealing|Simulated Annealing]] escapes local maxima a different way: by sometimes taking a step downhill on purpose.
+**Next:** [[artificial-intelligence/03-heuristic-search/10-simulated-annealing|Simulated Annealing]] escapes local maxima a different way: by sometimes taking a step downhill on purpose.
 
 ## Related
 <!-- bite: f64af2d3-044a-4727-905f-6375d9a925ba -->

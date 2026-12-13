@@ -120,6 +120,13 @@ Check every column: 7 + 5 = 12 (Y = 2, carry 1); 6 + 8 + 1 = 15 (E = 5, carry 1)
 
 Notice the method. Each step picked the column with the fewest unknowns, used the carries to split into cases, and backtracked out of cases that hit a contradiction (S = 8, R = 9 and E = 2, 3, 4, 6, 7). That's backtracking search with constraint propagation, done by hand.
 
+## Seeing the solved sum
+<!-- bite: 90aef08b-59f8-4da9-a029-6e2f5a321857 -->
+
+The solved sum with the carry into each column written above it:
+
+![The solved letter sum as 9567 plus 1085 equals 10652, with each letter paired with its digit and the carry into each column written above it: carry 1 into the ten-thousands column, no carry into the thousands, carry 1 into the hundreds and carry 1 into the tens.](../images/gp-send-money.svg)
+
 ## Terms used in this lesson
 <!-- bite: 13dda63b-971b-40e6-a5e3-b81f2f599139 -->
 
@@ -196,7 +203,7 @@ You're done when you can state the rules, formulate a cryptarithm as a CSP with 
 
 Recap: a cryptarithm is a CSP with the letters and carries as variables, digits 0–9 (and carries 0–1) as domains, and "all different" plus one equation per column as constraints. Start from the leftmost column (a carry out means the leading letter is 1), split into cases on the carries, and backtrack from contradictions. `SEND + MORE = MONEY` gives 9567 + 1085 = 10652.
 
-Next, [[artificial-intelligence/05-constraint-satisfaction/03-cryptarithmetic-2|Cryptarithmetic 2]] solves the two puzzles the SSG 503 exams set, and shows how to draw the search tree without solving the puzzle.
+**Next:** [[artificial-intelligence/05-constraint-satisfaction/03-cryptarithmetic-2|Cryptarithmetic 2]] solves the two puzzles the SSG 503 exams set, and shows how to draw the search tree without solving the puzzle.
 
 ## Related
 <!-- bite: 2bb70a4c-496a-4bbd-a957-27225122e2ed -->

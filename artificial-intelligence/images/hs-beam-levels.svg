@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" role="img">
+<title>Beam search with beam width 2 on the map: level 1 keeps Benin at 370 and Ibadan at 450; level 2 candidates Lokoja at 165 and Ilorin at 300 are kept and Akure at 360 is dropped; level 3 keeps Abuja the goal at 0, so the route is Lagos to Benin to Lokoja to Abuja at 830 km and the 790 km route through Akure is lost</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="100.0" y="34.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">level 0</text>
+<rect x="24.0" y="58.0" width="152.0" height="48.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="100.0" y="79.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Lagos</text>
+<text x="100.0" y="97.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 525</text>
+<line x1="180.0" y1="82.0" x2="208.0" y2="82.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="288.0" y="34.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">level 1: keep 2</text>
+<rect x="212.0" y="58.0" width="152.0" height="48.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="288.0" y="79.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Benin</text>
+<text x="288.0" y="97.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 370</text>
+<line x1="368.0" y1="82.0" x2="396.0" y2="82.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="212.0" y="120.0" width="152.0" height="48.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="288.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Ibadan</text>
+<text x="288.0" y="159.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 450</text>
+<line x1="368.0" y1="144.0" x2="396.0" y2="144.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="476.0" y="34.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">level 2: keep best 2</text>
+<rect x="400.0" y="58.0" width="152.0" height="48.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="476.0" y="79.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Lokoja</text>
+<text x="476.0" y="97.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 165</text>
+<line x1="556.0" y1="82.0" x2="584.0" y2="82.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="400.0" y="120.0" width="152.0" height="48.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="476.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Ilorin</text>
+<text x="476.0" y="159.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 300</text>
+<line x1="556.0" y1="144.0" x2="584.0" y2="144.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="400.0" y="182.0" width="152.0" height="48.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.2" fill-opacity="1"/>
+<text x="476.0" y="203.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Akure</text>
+<text x="476.0" y="221.0" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 360  dropped</text>
+<text x="664.0" y="34.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">level 3: keep 2</text>
+<rect x="588.0" y="58.0" width="152.0" height="48.0" fill="#fde68a" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="664.0" y="79.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Abuja</text>
+<text x="664.0" y="97.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 0</text>
+<rect x="588.0" y="120.0" width="152.0" height="48.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="664.0" y="141.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Akure</text>
+<text x="664.0" y="159.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">h = 360</text>
+<text x="380.0" y="300.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">route Lagos to Benin to Lokoja to Abuja: 830 km</text>
+<text x="380.0" y="326.0" font-size="12" fill="#b45309" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">dropping Akure at level 2 threw away the 790 km route through Akure</text>
+<text x="380.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">k = 1 is greedy hill climbing on h; unlimited k is breadth-first search</text>
+</svg>

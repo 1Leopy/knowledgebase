@@ -69,6 +69,13 @@ Let's use it on our landscape. The search is stuck at state 2 (value 6), and pic
 2. **Warm, $T = 1$:** $e^{-1} \approx 0.368$. About a 37% chance.
 3. **Cold, $T = 0.1$:** $e^{-10} \approx 0.000045$. Almost no chance.
 
+## Seeing the acceptance probability
+<!-- bite: 74021c07-d967-434c-8cc3-35815c2d269c -->
+
+The acceptance probability for a drop of 1 and a drop of 3, as the temperature falls:
+
+![Acceptance probability curves for a worse move showing a drop of 1 accepted about 90 per cent of the time at temperature 10 and about 37 per cent at temperature 1, while a drop of 3 is accepted about 74 per cent at temperature 10 and about 5 per cent at temperature 1, with both chances falling towards zero as the temperature drops to one tenth.](../images/hs-annealing-probs.svg)
+
 ## Big drops versus small drops
 <!-- bite: b8cf08cc-2e70-4bdc-b6b5-0a967b9b8afd -->
 
@@ -183,7 +190,7 @@ You're done when you can explain the annealing idea, compute $e^{\Delta E/T}$ fo
 
 Recap: simulated annealing picks a random neighbour, always accepts better moves, and accepts worse ones with probability $e^{\Delta E / T}$. A high temperature lets it explore and escape local maxima; cooling slowly makes it settle. Small drops are accepted more readily than big ones. With slow enough cooling, it finds the global maximum with probability approaching 1.
 
-Next, [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms|Genetic Algorithms]] takes a different idea from nature: instead of one state cooling down, a whole population evolves.
+**Next:** [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms|Genetic Algorithms]] takes a different idea from nature: instead of one state cooling down, a whole population evolves.
 
 ## Related
 <!-- bite: 3dcd6e72-ea8d-47c3-bd81-b6c406b3b7be -->

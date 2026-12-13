@@ -409,6 +409,136 @@ def complexity_bars():
     s.save('se-growth.svg', OUT)
 
 
+def draw_ucs_waiting():
+    """Lesson 02-08: UCS expands in cost order and stops only when Abuja comes off the frontier."""
+    p, c, trace = ucs(MAP, 'Lagos', 'Abuja')
+    assert p == ['Lagos', 'Ibadan', 'Akure', 'Lokoja', 'Abuja'] and c == 790
+    assert [(t[0], t[1]) for t in trace] == [('Lagos', 0), ('Ibadan', 130), ('Ilorin', 290), ('Benin', 330),
+                                            ('Akure', 340), ('Lokoja', 590), ('Abuja', 790)]
+    assert (810, 'Abuja') in trace[2][2]          # after Ilorin, Abuja waits on the frontier at 810
+    assert min(ROADS.values()) == 130             # epsilon, the smallest step cost
+
+    s = Svg(860, 290, 'Uniform-cost search on the Lagos to Abuja map expands Lagos at 0, Ibadan at 130, Ilorin at 290, '
+                      'Benin at 330, Akure at 340, Lokoja at 590 and Abuja at 790; Abuja first reached the frontier at 810 '
+                      'after Ilorin, then dropped to 790 via Lokoja, and the search stops only when Abuja comes off at 790')
+    notes = ['', '', 'Abuja added\nat 810:\ndo not stop', '', '', 'Abuja drops\nto 790', 'goal: stop']
+    for i, ((city, gc, _front), note) in enumerate(zip(trace, notes)):
+        x = 16 + i * 120
+        goal = city == 'Abuja' and gc == 790
+        fill = GOAL_FILL if goal else START_FILL if i == 0 else NODE_FILL
+        s.rect(x, 56, 104, 92, fill, stroke=ORANGE if (i in (2, 5, 6)) else INK, width=2.4 if i in (2, 5, 6) else 1.2)
+        s.text(x + 52, 84, f'step {i + 1}', size=12, color='#374151')
+        s.text(x + 52, 108, city, size=15, weight='bold')
+        s.text(x + 52, 132, f'cost {gc}', size=13)
+        if i < 6:
+            s.line(x + 106, 102, x + 118, 102, color=INK, width=2)
+        for j, ln in enumerate(note.split('\n')):
+            if ln:
+                s.text(x + 52, 172 + j * 17, ln, size=12, color='#b45309' if i == 2 else '#047857', weight='bold')
+    s.text(430, 248, 'return Lagos to Ibadan to Akure to Lokoja to Abuja at 790 km', size=14, weight='bold')
+    s.text(430, 272, 'stopping when Abuja was first added would have returned 810 km via Ilorin', size=12, color='#374151')
+    s.save('se-ucs-waiting.svg', OUT)
+
+
+def draw_comparing_bars():
+    """Lesson 02-10: what each uninformed method returns on the Lagos-to-Abuja map."""
+    results = [
+        ('Breadth-first', bfs(MAP, 'Lagos', 'Abuja')[0], 'exponential'),
+        ('Depth-first', dfs(MAP, 'Lagos', 'Abuja')[0], 'linear'),
+        ('Depth-limited, limit 3', dls(MAP, 'Lagos', 'Abuja', 3)[0], 'linear'),
+        ('Iterative deepening', ids(MAP, 'Lagos', 'Abuja')[0], 'linear'),
+        ('Uniform-cost', ucs(MAP, 'Lagos', 'Abuja')[0], 'exponential'),
+        ('Bidirectional', bidirectional(MAP, 'Lagos', 'Abuja')[0], 'exponential'),
+    ]
+    expect = {
+        'Breadth-first': (['Lagos', 'Benin', 'Lokoja', 'Abuja'], 830, 3),
+        'Depth-first': (['Lagos', 'Benin', 'Akure', 'Ibadan', 'Ilorin', 'Abuja'], 1385, 5),
+        'Depth-limited, limit 3': (['Lagos', 'Benin', 'Lokoja', 'Abuja'], 830, 3),
+        'Iterative deepening': (['Lagos', 'Benin', 'Lokoja', 'Abuja'], 830, 3),
+        'Uniform-cost': (['Lagos', 'Ibadan', 'Akure', 'Lokoja', 'Abuja'], 790, 4),
+        'Bidirectional': (['Lagos', 'Benin', 'Lokoja', 'Abuja'], 830, 3),
+    }
+    memory = {'Breadth-first': 'exponential', 'Depth-first': 'linear', 'Depth-limited, limit 3': 'linear',
+              'Iterative deepening': 'linear', 'Uniform-cost': 'exponential', 'Bidirectional': 'exponential'}
+    for name, path, mem in results:
+        assert (path, cost(path), len(path) - 1) == expect[name] and mem == memory[name]
+    assert [r[0] for r in results if expect[r[0]][1] == 830] and expect['Uniform-cost'][1] == 790
+
+    s = Svg(740, 340, 'Routes returned on the Lagos to Abuja map: breadth-first, depth-limited with limit 3, iterative deepening '
+                      'and bidirectional search all return 830 km over 3 roads; uniform-cost returns 790 km over 4 roads; '
+                      'depth-first returns 1385 km over 5 roads; breadth-first, uniform-cost and bidirectional use '
+                      'exponential memory while the other three use linear memory')
+    x0, scale = 240, 0.23
+    for i, (name, path, mem) in enumerate(results):
+        km, roads = cost(path), len(path) - 1
+        y = 34 + i * 44
+        fill = ORANGE if name == 'Uniform-cost' else GREY if name == 'Depth-first' else NODE_FILL
+        s.text(x0 - 14, y + 12, name, size=13, anchor='end')
+        s.rect(x0, y, km * scale, 24, fill, stroke=INK, width=1.2)
+        s.text(x0 + km * scale + 10, y + 12, f'{km:,} km, {roads} roads', size=12, anchor='start')
+        s.text(x0 - 14, y + 34, f'{mem} space', size=10, color='#6b7280', anchor='end')
+    s.text(370, 322, 'only uniform-cost counts kilometres, so only it finds the 790 km route on this map', size=12, color='#374151')
+    s.save('se-comparing-routes.svg', OUT)
+
+
+def draw_ids_levels():
+    """Lesson 02-06: with b = 10 and d = 5, IDS generates each shallow level again but the bottom level dominates."""
+    import math
+    b, d = 10, 5
+    ids_levels = [(d - i + 1) * b ** i for i in range(1, d + 1)]
+    bfs_levels = [b ** i for i in range(1, d + 1)]
+    assert ids_levels == [50, 400, 3_000, 20_000, 100_000] and sum(ids_levels) == nodes_ids(b, d) == 123_450
+    assert bfs_levels == [10, 100, 1_000, 10_000, 100_000] and sum(bfs_levels) == nodes_bfs(b, d) == 111_110
+    assert bfs_levels[-1] > sum(bfs_levels[:-1])          # the 100,000 bottom level beats all above it put together
+    assert round((123_450 - 111_110) / 111_110 * 100) == 11
+
+    s = Svg(760, 400, 'Nodes generated at each depth with branching factor 10 and goal at depth 5: breadth-first search generates '
+                      '10, 100, 1000, 10000 and 100000 nodes at depths 1 to 5 for a total of 111110, while iterative deepening '
+                      'generates 50, 400, 3000, 20000 and 100000 for a total of 123450, so the repeated shallow levels add only '
+                      'about 11 per cent because the bottom level is generated once and dominates, on a logarithmic scale')
+    x0, scale = 190, 68
+    s.rect(x0 - 180, 16, 14, 14, ORANGE, stroke=INK)
+    s.text(x0 - 160, 28, 'IDS', size=12, anchor='start')
+    s.rect(x0 - 120, 16, 14, 14, NODE_FILL, stroke=INK)
+    s.text(x0 - 100, 28, 'BFS', size=12, anchor='start')
+    for i in range(d):
+        y = 52 + i * 56
+        s.text(x0 - 16, y + 22, f'depth {i + 1}', size=12, anchor='end')
+        for j, (v, fill) in enumerate([(ids_levels[i], ORANGE), (bfs_levels[i], NODE_FILL)]):
+            yy = y + j * 20
+            w = math.log10(v) * scale
+            s.rect(x0, yy, w, 16, fill, stroke=INK, width=1)
+            s.text(x0 + w + 8, yy + 13, f'{v:,}', size=11, anchor='start')
+    s.text(380, 352, 'IDS total 123,450 against BFS 111,110: about 11 per cent more', size=13, weight='bold')
+    s.text(380, 376, 'the bottom level has 100,000 nodes and is generated only once, in the last round', size=12, color='#374151')
+    s.save('se-ids-levels.svg', OUT)
+
+
+def draw_bidirectional_saving():
+    """Lesson 02-09: one search to depth 6 against two searches to depth 3, with b = 10."""
+    one = nodes_bfs(10, 6)
+    half = nodes_bfs(10, 3)
+    two = 2 * half
+    assert one == 1_111_110 and half == 1_110 and two == 2_220
+    assert round(one / two) == 500
+
+    s = Svg(760, 260, 'Nodes generated with branching factor 10 and goal at depth 6: one search to depth 6 generates 1111110 nodes '
+                      'while two searches each to depth 3 generate 1110 nodes each and 2220 nodes in total, about 500 times less '
+                      'work, on a logarithmic scale')
+    import math
+    x0, scale = 270, 56
+    rows = [('one search to depth 6', one, NODE_FILL), ('two searches to depth 3', two, ORANGE)]
+    for i, (lab, v, fill) in enumerate(rows):
+        y = 56 + i * 76
+        w = math.log10(v) * scale
+        s.text(x0 - 14, y + 28, lab, size=13, anchor='end')
+        s.rect(x0, y + 6, w, 34, fill, stroke=INK, width=1.2)
+        s.text(x0 + w + 10, y + 28, f'{v:,}', size=13, weight='bold', anchor='start')
+    s.text(380, 208, 'each half to depth 3: 1,110 nodes', size=12, color='#374151')
+    s.text(380, 232, 'about 500 times less work: halving the exponent takes the square root', size=13, weight='bold')
+    s.save('se-bidirectional-saving.svg', OUT)
+
+
 if __name__ == '__main__':
     check()
     bfs_n = {n: str(i) for i, n in enumerate(tree_bfs_order(TREE7, 'A'))}
@@ -450,3 +580,7 @@ if __name__ == '__main__':
                        'the backward search from Abuja has reached Ilorin and Lokoja (yellow), and they meet at Lokoja (orange)',
                        fset, bset, meet)
     complexity_bars()
+    draw_ucs_waiting()
+    draw_comparing_bars()
+    draw_ids_levels()
+    draw_bidirectional_saving()

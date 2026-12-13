@@ -80,6 +80,13 @@ The classic example is **chess**. Once a move is made and your opponent replies,
 
 One thing to watch. Your class notes give "decision making in game playing, where moves can be adjusted based on the opponent's actions" as a *recoverable* example. You can adjust your *next* move, but you can't undo the *last* one, so the standard classification puts games like chess under irrecoverable. Use chess as the irrecoverable example in the exam.
 
+## Seeing the three problem types
+<!-- bite: 332542b8-04fb-4960-9632-96fe32cd7f13 -->
+
+The three types side by side, with the control each one needs:
+
+![Three panels side by side: ignorable problems such as theorem proving leave a useless side fact ignored with simple control that never goes back, recoverable problems such as the 8-puzzle slide a wrong tile back with backtracking control, and irrecoverable problems such as chess cannot take back a captured queen so they need planning ahead.](../images/ai-problem-types.svg)
+
 ## Techniques of problem solving, part 1
 <!-- bite: b177eb07-6d0f-4064-8b5f-ea01add0f54b -->
 
@@ -212,7 +219,7 @@ You're done when you can name the three types of problem with an example, charac
 
 Recap: ignorable problems let you skip unhelpful steps (theorem proving); recoverable problems let you undo steps, so backtracking works (8-puzzle); irrecoverable problems can't be undone, so you plan ahead (chess, driving). The techniques are search (uninformed and informed), constraint satisfaction, optimisation, machine learning and NLP, and search underlies most of them.
 
-Next, [[artificial-intelligence/01-foundations/10-combinatorial-explosion|Combinatorial Explosion]] shows why every one of these techniques has to fight the same enemy: the number of possibilities grows far too fast to check them all.
+**Next:** [[artificial-intelligence/01-foundations/10-combinatorial-explosion|Combinatorial Explosion]] shows why every one of these techniques has to fight the same enemy: the number of possibilities grows far too fast to check them all.
 
 ## Related
 <!-- bite: 30b9caad-19cb-4815-8067-5aa4c0c6fc70 -->

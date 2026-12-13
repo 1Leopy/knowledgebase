@@ -299,6 +299,128 @@ def draw_knowing():
        'and organised, and information becomes knowledge when it comes with rules for applying it', OUT, rankdir='LR')
 
 
+def draw_explosion_curves():
+    """Lesson 01-10: combinations = z^n (z = 3) against quadratic n^2, on a log scale."""
+    ns = list(range(1, 11))
+    combos = {n: 3 ** n for n in ns}
+    assert [combos[n] for n in (1, 2, 3, 10)] == [3, 9, 27, 59_049]
+    assert combos[10] == 59049 and 10 ** 2 == 100
+    assert [2 ** n for n in (10, 20, 30, 40)] == [1024, 1_048_576, 1_073_741_824, 1_099_511_627_776]
+
+    s = Svg(700, 340, 'Combinations with 3 states per variable grow as 3 to the power n: 3, 9, 27, 81, 243, 729, 2187, '
+                      '6561, 19683 and 59049 for n from 1 to 10, while quadratic growth n squared reaches only 100 at n equals 10, '
+                      'shown on a logarithmic scale so both curves fit')
+    x0, x1, y0, y1 = 90, 650, 270, 40          # plot box: y goes down the page
+    def X(n):
+        return x0 + (n - 1) / 9 * (x1 - x0)
+    def Y(v):
+        return y0 - (math.log10(v) / 5) * (y0 - y1)   # log10 axis, 1 to 100000
+    for e in range(6):
+        v = 10 ** e
+        y = Y(v)
+        s.line(x0, y, x1, y, color='#e5e7eb', width=1)
+        s.text(x0 - 12, y + 4, f'{v:,}', size=11, color='#6b7280', anchor='end')
+    s.line(x0, y0, x1, y0, color=INK, width=1.5)
+    s.line(x0, y1 - 10, x0, y0, color=INK, width=1.5)
+    for n in (1, 5, 10):
+        s.text(X(n), y0 + 20, f'n = {n}', size=12)
+    # quadratic curve, steady and low
+    pts = ' L '.join(f'{X(n):.0f} {Y(n * n):.0f}' for n in ns)
+    s.path('M ' + pts, ACCENT, width=2.5)
+    s.text(X(10) - 6, Y(100) - 14, 'n squared: 100 at n = 10', size=12, color='#047857', anchor='end')
+    # exponential curve, the wall
+    pts = ' L '.join(f'{X(n):.0f} {Y(combos[n]):.0f}' for n in ns)
+    s.path('M ' + pts, ORANGE, width=3)
+    for n in (1, 2, 3):
+        s.circle(X(n), Y(combos[n]), 4, ORANGE)
+        s.text(X(n) + (10 if n == 1 else 0), Y(combos[n]) - 12, f'{combos[n]:,}', size=12, weight='bold', color='#b45309')
+    s.circle(X(10), Y(59049), 4, ORANGE)
+    s.text(X(10), Y(59049) - 32, '3^n: 59,049 at n = 10', size=13, weight='bold', color='#b45309', anchor='end')
+    s.text(X(5), Y(combos[5]) - 12, '243', size=11, color='#b45309')
+    s.circle(X(5), Y(combos[5]), 4, ORANGE)
+    s.text(370, 318, 'combinations when each variable has 3 states (log scale: each grid line is 10 times the one below)', size=12, color='#374151')
+    s.save('gp-explosion-z3.svg', OUT)
+
+
+def draw_mancala_bars():
+    """Lesson 01-10: Mancala worst case 6^m, and the saving when a heuristic cuts 6 to 4."""
+    assert 6 ** 1 == 6 and 6 ** 2 == 36 and 6 ** 4 == 1296
+    assert 6 ** 10 == 60_466_176 and 6 ** 20 == 3_656_158_440_062_976
+    assert round(6 ** 10 / 1_000_000) == 60                       # about a minute at a million a second
+    assert round((6 ** 20 / 1_000_000) / (3600 * 24 * 365)) == 116  # about 116 years
+    assert 4 ** 10 == 1_048_576 and round(6 ** 10 / 4 ** 10) == 58
+
+    s = Svg(720, 310, 'Mancala worst-case positions 6 to the power m: 6 at 1 move ahead, 36 at 2, 1296 at 4, '
+                      '60466176 at 10 moves ahead and about 3 times 10 to the power 15 at 20 moves ahead, '
+                      'beside the pruned tree 4 to the power 10 equals 1048576 positions, on a logarithmic scale')
+    rows = [
+        ('1 move ahead: 6^1', 6, '#dbeafe'),
+        ('2 moves ahead: 6^2', 36, '#dbeafe'),
+        ('4 moves ahead: 6^4', 1296, '#dbeafe'),
+        ('10 moves ahead: 6^10', 6 ** 10, ORANGE),
+        ('20 moves ahead: 6^20', 6 ** 20, '#b91c1c'),
+        ('10 ahead, pruned: 4^10', 4 ** 10, ACCENT),
+    ]
+    x0, scale = 230, 26          # x0 + log10(value) * scale
+    for i, (label, v, fill) in enumerate(rows):
+        y = 36 + i * 42
+        w = math.log10(v) * scale
+        s.text(x0 - 14, y + 18, label, size=13, anchor='end')
+        s.rect(x0, y, w, 26, fill, stroke=INK, width=1.2)
+        if v >= 10 ** 12:
+            s.text(x0 + w - 10, y + 18, f'{v:,}', size=12, color='#ffffff', weight='bold', anchor='end')
+        else:
+            s.text(x0 + w + 10, y + 18, f'{v:,}', size=12, anchor='start')
+    s.text(x0 + 30, 295, 'leaf positions, log scale', size=12, color='#374151')
+    s.text(560, 295, 'about 116 years at a million a second', size=12, color='#b91c1c')
+    s.save('gp-mancala-tree.svg', OUT)
+
+
+def draw_send_money():
+    """Lesson 05-02: SEND + MORE = MONEY solved, with the carry into each column."""
+    sol = crypt(['SEND', 'MORE'], 'MONEY')
+    assert sol == [{'D': 7, 'E': 5, 'M': 1, 'N': 6, 'O': 0, 'R': 8, 'S': 9, 'Y': 2}]
+    a, b = 9567, 1085
+    assert a + b == 10652
+    carries, x, y = [], a, b
+    for _ in range(4):
+        carry, x, y = (x % 10 + y % 10 + (carries[-1] if carries else 0)) // 10, x // 10, y // 10
+        carries.append(carry)
+    assert carries == [1, 1, 0, 1]               # c1, c2, c3, c4 out of each column from the right
+    assert 7 + 5 == 12 and 6 + 8 + 1 == 15 and 5 + 0 + 1 == 6 and 9 + 1 + 0 == 10
+
+    s = Svg(720, 360, 'SEND plus MORE equals MONEY solved as 9567 plus 1085 equals 10652: the digits are 9, 5, 6, 7 and 1, 0, 8, 5, '
+                      'with carry 1 into the tens column, carry 1 into the hundreds, no carry into the thousands and carry 1 into the '
+                      'ten thousands, written above the column each carry goes into')
+    cols = [260, 350, 440, 530, 620]             # the five MONEY columns, left to right
+    cw, ch = 72, 46
+    def cell(col, row, top, bottom=None, fill='#ffffff'):
+        x, y = cols[col] - cw / 2, row
+        s.rect(x, y, cw, ch, fill, stroke=INK, width=1.2)
+        s.text(cols[col], y + 22, top, size=19, weight='bold')
+        if bottom is not None:
+            s.text(cols[col], y + 40, bottom, size=11, color='#b45309')
+    # carry into each column, written above it (c4 over M, c3 over O, c2 over N, c1 over E)
+    carry_labels = ['c4 = 1', 'c3 = 0', 'c2 = 1', 'c1 = 1', '']
+    for i, lab in enumerate(carry_labels):
+        if lab:
+            s.text(cols[i], 52, lab, size=13, weight='bold', color='#b45309')
+        s.line(cols[i], 64, cols[i], 70, color='#9ca3af', width=1)
+    s.text(cols[0] - 80, 52, 'carry into', size=12, color='#374151')
+    for i, ch_ in enumerate('SEND'):
+        cell(i + 1, 74, ch_, str(sol[0][ch_]))
+    s.text(cols[0] - 52, 152, '+', size=22, weight='bold')
+    for i, ch_ in enumerate('MORE'):
+        cell(i + 1, 128, ch_, str(sol[0][ch_]))
+    s.line(cols[0] - 60, 186, cols[4] + 60, 186, color=INK, width=2.5)
+    for i, ch_ in enumerate('MONEY'):
+        cell(i, 198, ch_, str(sol[0][ch_]), fill='#d1fae5')
+    s.text(360, 282, 'column checks, from the right: 7 + 5 = 12, 6 + 8 + 1 = 15, 5 + 0 + 1 = 6, 9 + 1 + 0 = 10', size=13)
+    s.text(360, 306, '9567 + 1085 = 10652', size=15, weight='bold', color='#047857')
+    s.text(360, 330, 'each letter keeps the same digit in every row, and no digit is used twice', size=12, color='#374151')
+    s.save('gp-send-money.svg', OUT)
+
+
 if __name__ == '__main__':
     explosion_numbers()
     hill_checks()
@@ -313,3 +435,6 @@ if __name__ == '__main__':
     draw_regions()
     draw_regions(res)
     draw_red_roe_tree()
+    draw_explosion_curves()
+    draw_mancala_bars()
+    draw_send_money()

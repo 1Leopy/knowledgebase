@@ -212,7 +212,7 @@ You're done when you can trace alpha-beta on a tree with three moves per node, s
 
 Recap: on the 3-by-3 tree, alpha-beta examines 7 of 9 leaves in the natural order and 5 of 9 with the third node's best reply first, returning 3 both times. Move ordering never changes the answer but decides the saving. With perfect ordering alpha-beta costs about $O(b^{m/2})$, letting it search twice as deep as minimax. Minimax, alpha-beta and heuristic evaluation together are how real game programs play.
 
-That's the end of section 04. The [[artificial-intelligence/index|Artificial Intelligence]] subject continues with constraint satisfaction, starting with [[artificial-intelligence/05-constraint-satisfaction/01-constraint-satisfaction-problems|Constraint Satisfaction Problems]].
+That's the end of section 04. **Next:** [[artificial-intelligence/05-constraint-satisfaction/01-constraint-satisfaction-problems|Constraint Satisfaction Problems]] starts constraint satisfaction, where the answer must satisfy every rule at once instead of beating an opponent.
 
 ## Related
 <!-- bite: 251b40ec-9ab5-4fed-bcf3-edd94db8298e -->

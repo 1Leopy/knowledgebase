@@ -233,6 +233,8 @@ Recap: `BASE + BALL = GAMES` is 7483 + 7455 = 14938, found by combining the firs
 
 This section will grow with more constraint satisfaction methods. For now, test yourself with the cryptarithms in the [[artificial-intelligence/question-bank|AI question bank]].
 
+**Next:** [[artificial-intelligence/06-logic-and-knowledge/01-representing-knowledge|Representing Knowledge]] opens section 06, logic and knowledge, picking up from constraint satisfaction here: writing knowledge down as sentences a program can reason with.
+
 ## Related
 <!-- bite: 55b97b3d-1c3f-4e56-8a4e-152af0acd81b -->
 

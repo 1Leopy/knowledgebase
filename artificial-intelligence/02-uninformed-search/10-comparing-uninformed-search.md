@@ -71,6 +71,13 @@ Here's what each method returned for Lagos to Abuja:
 
 The table matches the properties exactly. The four methods that find the fewest steps all return a 3-road route. Only uniform-cost search, the one method that counts kilometres, finds the 790 km route. And DFS returns whatever it stumbled on first.
 
+## Seeing the six routes
+<!-- bite: 756e6bbe-5315-46db-b530-95156e10a2c7 -->
+
+The same six results as bars, with the memory each method needs:
+
+![Bars showing the route each uninformed method returns from Lagos to Abuja: breadth-first, depth-limited with limit 3, iterative deepening and bidirectional search return 830 km over 3 roads, uniform-cost returns 790 km over 4 roads and depth-first returns 1,385 km over 5 roads, with exponential or linear space labelled for each method.](../images/se-comparing-routes.svg)
+
 ## Choosing a method
 <!-- bite: a2be2e4c-6752-4814-b4b4-1401432a681d -->
 
@@ -196,7 +203,7 @@ You're done when you can fill in the comparison table from memory, explain each 
 
 Recap: BFS, IDS and bidirectional search find the fewest steps; UCS finds the lowest cost; DFS and DLS find whatever comes first. BFS, UCS and bidirectional search need exponential memory; DFS, DLS and IDS need linear memory. IDS is the default blind search; UCS is the choice when costs differ. All six are blind to where the goal is.
 
-Next, [[artificial-intelligence/02-uninformed-search/11-river-crossing-puzzles|River-Crossing Puzzles]] puts breadth-first search to work on two puzzles the past exams ask: the goat, yam and lion, and the missionaries and cannibals.
+**Next:** [[artificial-intelligence/02-uninformed-search/11-river-crossing-puzzles|River-Crossing Puzzles]] puts breadth-first search to work on two puzzles the past exams ask: the goat, yam and lion, and the missionaries and cannibals.
 
 ## Related
 <!-- bite: ab68e39f-d37f-4f03-a5d5-e6bd72ea0b37 -->

@@ -73,7 +73,7 @@ For example, from $(5, 1)$ the 7-litre jug has 5 litres, but the 4-litre jug onl
 
 Every action costs 1, so breadth-first search finds the fewest actions. Here's the answer it returns, **6 actions**, with the jugs drawn after each one:
 
-![The 7-litre and 4-litre jug puzzle solved in six actions: start empty (0, 0); fill the 7-litre jug (7, 0); pour it into the 4-litre jug (3, 4); empty the 4-litre jug (3, 0); pour the 7-litre into the 4-litre (0, 3); fill the 7-litre jug (7, 3); pour the 7-litre into the 4-litre until it is full, leaving exactly 6 litres (6, 4)](../images/pz-jugs-steps.svg)
+![The 7-litre and 4-litre jug puzzle solved in six actions: start empty (0, 0); fill the 7-litre jug (7, 0); pour it into the 4-litre jug (3, 4); empty the 4-litre jug (3, 0); pour the 7-litre into the 4-litre (0, 3); fill the 7-litre jug (7, 3); pour the 7-litre into the 4-litre until it is full, leaving exactly 6 litres (6, 4).](../images/pz-jugs-steps.svg)
 
 The trick is in the last two actions. With 3 litres already in the 4-litre jug, it only has room for 1 more. So pouring a full 7-litre jug into it moves exactly 1 litre, and leaves exactly 6.
 
@@ -82,7 +82,7 @@ The trick is in the last two actions. With 3 litres already in the 4-litre jug, 
 
 Now draw every possible state as a grid: $a$ from 0 to 7 across, $b$ from 0 to 4 up. That's 40 grid points, but breadth-first search only ever reaches **22** of them (the big blue dots):
 
-![Every state of the 7-litre and 4-litre jug puzzle as a grid of (a, b), with a the litres in the 7-litre jug and b in the 4-litre jug. Only 22 of the 40 grid points can ever be reached: exactly the points on the edges of the grid, because after any action at least one jug is empty or full. The six-action solution is drawn as orange arrows from (0, 0) to (6, 4)](../images/pz-jugs-space.svg)
+![Every state of the 7-litre and 4-litre jug puzzle as a grid of (a, b), with a the litres in the 7-litre jug and b in the 4-litre jug; only 22 of the 40 grid points can ever be reached: exactly the points on the edges of the grid, because after any action at least one jug is empty or full; the six-action solution is drawn as orange arrows from (0, 0) to (6, 4).](../images/pz-jugs-space.svg)
 
 They're exactly the points on the **edge** of the grid. That's because every action ends with at least one jug either empty or full: filling and emptying obviously do, and a pour stops when one jug is empty or the other is full. A state like $(3, 2)$, with both jugs partly full, can never happen. The orange arrows are the 6-action solution, bouncing between the edges.
 
@@ -116,7 +116,7 @@ So the state's transition model has one check: a disc can move only if no smalle
 
 Breadth-first search finds the shortest solution: **7 moves**.
 
-![The Tower of Hanoi with three discs solved in seven moves: small to C, medium to B, small to B, large to C, small to A, medium to C, small to C. Each panel shows the pegs after one move](../images/pz-hanoi-steps.svg)
+![The Tower of Hanoi with three discs solved in seven moves: small to C, medium to B, small to B, large to C, small to A, medium to C, small to C; each panel shows the pegs after one move.](../images/pz-hanoi-steps.svg)
 
 Look at the middle. Moves 1 to 3 get the small and medium discs out of the way onto B. Move 4 is the only move of the large disc, straight to C. Moves 5 to 7 put the small and medium discs back on top of it. That shape is the whole secret of the puzzle, as the next section shows.
 
@@ -125,7 +125,7 @@ Look at the middle. Moves 1 to 3 get the small and medium discs out of the way o
 
 Here are all 27 states for 3 discs, each joined to the states one move away:
 
-![The whole state space of the three-disc Tower of Hanoi: 27 states, each joined to the states one move away, form a triangle of triangles. The three corners are all discs on peg A, on peg B and on peg C. The shortest solution, seven moves, runs straight along the left edge from all-on-A (bottom left) to all-on-C (top), shown in orange](../images/pz-hanoi-space.svg)
+![The whole state space of the three-disc Tower of Hanoi: 27 states, each joined to the states one move away, form a triangle of triangles; the three corners are all discs on peg A, on peg B and on peg C; the shortest solution, seven moves, runs straight along the left edge from all-on-A (bottom left) to all-on-C (top), shown in orange.](../images/pz-hanoi-space.svg)
 
 It's a triangle made of three smaller triangles, each made of three smaller ones again. The three big corners are "everything on A", "everything on B" and "everything on C". Each of the three big sub-triangles holds the states where the **largest** disc sits on one particular peg, and they're joined by single edges: those are the only moments the largest disc moves. The shortest solution runs straight up the left side, 7 steps.
 
@@ -238,7 +238,7 @@ You're done when you can formulate either puzzle with all its parts, apply the p
 
 Recap: the water-jug state is the litres in each jug; the six actions are fill, empty and pour, and a pour moves $\min(\text{what's in it}, \text{space in the other})$. Breadth-first search finds the fewest actions, or proves there are none (the target must be a multiple of the gcd). The Tower of Hanoi state is the peg of each disc, $3^n$ states, and the shortest solution takes $2^n - 1$ moves.
 
-That's the end of section 02. Section 03 adds a sense of direction to search, starting with [[artificial-intelligence/03-heuristic-search/01-heuristics-and-heuristic-search|Heuristics and Heuristic Search]].
+That's the end of section 02. **Next:** [[artificial-intelligence/03-heuristic-search/01-heuristics-and-heuristic-search|Heuristics and Heuristic Search]] adds a sense of direction to search, starting section 03, because blind search has no idea which way the goal lies.
 
 ## Related
 <!-- bite: 65b32556-78f4-4007-83b7-fe55587f2517 -->

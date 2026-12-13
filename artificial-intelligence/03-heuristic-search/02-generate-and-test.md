@@ -62,6 +62,13 @@ Nothing changed in the test. Only the generator got smarter. That's the main les
 1. **An exhaustive generator** tries every possibility in a fixed order. It's a blind, brute-force search, and it will always find a solution if one exists, given enough time.
 2. **A heuristic generator** uses knowledge of the problem to try the likely candidates first, or to skip ones that can't work. It's much faster, but if the knowledge is wrong it might skip the answer.
 
+## Seeing the two generators
+<!-- bite: 4f12b162-cac1-4a75-9103-62c3eb08bbf2 -->
+
+The same test, with an exhaustive generator and with one that uses the sum rule:
+
+![Generate and test for a two-digit number whose digits sum to 10 and multiply to 21, where an exhaustive generator testing every number from 10 upward reaches 37 on test 28 and a smart generator testing only 19, 28 and then 37 reaches it on test 3.](../images/hs-generate-test.svg)
+
 ## Where generate-and-test fits
 <!-- bite: f4d5cc47-228d-48e4-8fd4-bb3e58c27d48 -->
 
@@ -146,7 +153,7 @@ You're done when you can write the three steps, run the method by hand and count
 
 Recap: generate a candidate, test it against the goal, return it or repeat. With an exhaustive generator it's brute force; with a heuristic generator it's far faster. It suits small spaces with cheap tests. Hill climbing is generate-and-test with feedback.
 
-Next, [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search|Greedy Best-First Search]] puts the heuristic into the search loop: always expand whichever node looks closest to the goal.
+**Next:** [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search|Greedy Best-First Search]] puts the heuristic into the search loop: always expand whichever node looks closest to the goal.
 
 ## Related
 <!-- bite: 8045ffa4-a037-4d1b-8bea-e1001393e0d7 -->

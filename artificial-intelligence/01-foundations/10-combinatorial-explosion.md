@@ -56,6 +56,13 @@ $$\text{combinations} = z^n$$
 
 where $z$ is the number of possible states for each variable and $n$ is the number of input variables. With $z = 3$ and just 10 variables, that's $3^{10} = 59{,}049$. The number of variables sits in the *exponent*, and that's what makes it explode.
 
+## Seeing the explosion
+<!-- bite: 9d8bdfaa-0417-4281-b388-354e246b62e3 -->
+
+Each extra variable multiplies the possibilities, so the count runs away from quadratic growth:
+
+![Combinations with 3 states per variable growing as 3 to the power n for n from 1 to 10, reaching 59,049 combinations at n equals 10, plotted against quadratic growth reaching only 100 at n equals 10 on a logarithmic scale.](../images/gp-explosion-z3.svg)
+
 ## Ways a problem can grow
 <!-- bite: df7a3248-0e10-4699-bc71-9eb31195099a -->
 
@@ -95,6 +102,13 @@ Put numbers in, for a computer that checks a million positions a second:
 2. **20 moves ahead:** $6^{20} \approx 3.66 \times 10^{15}$ positions, about **116 years**.
 
 Doubling how far ahead you look took the time from a minute to over a century.
+
+## Seeing the Mancala counts
+<!-- bite: 0c32ffdb-2159-4b61-a8cf-ade263a95af7 -->
+
+Counting leaf positions by how far ahead the program looks, and what pruning two moves does at 10 moves ahead:
+
+![Mancala worst-case leaf positions counted as 6 to the power m for m moves ahead: 6, 36, 1,296, 60,466,176 at 10 moves ahead and 3,656,158,440,062,976 at 20 moves ahead, beside a pruned tree with branching factor 4 giving 1,048,576 leaf positions at 10 moves ahead.](../images/gp-mancala-tree.svg)
 
 ## Why consider the worst case
 <!-- bite: d13c8ddd-897b-4106-8556-383f9c353d26 -->
@@ -202,7 +216,7 @@ You're done when you can name the three problems of AI, explain combinatorial ex
 
 Recap: combinatorial explosion means each extra variable multiplies the possibilities: $z^n$ combinations. Exponential growth outruns any computer, which is its tyranny. Ayo has at most 6 moves a turn, so looking $m$ moves ahead costs $O(6^m)$: a minute for 10 moves, over a century for 20. The worst case matters because the program must answer in fixed time. Heuristics and pruning cut the branching factor and are what make search workable.
 
-That's the end of section 01. Section 02 starts the search methods themselves, with [[artificial-intelligence/02-uninformed-search/01-what-search-is|What Search Is]].
+That's the end of section 01. **Next:** [[artificial-intelligence/02-uninformed-search/01-what-search-is|What Search Is]] starts section 02, the search methods themselves, where each method is a rule for choosing which state to look at next.
 
 ## Related
 <!-- bite: 3578bb4e-3fd1-4ebb-b3f3-bad77c17c739 -->

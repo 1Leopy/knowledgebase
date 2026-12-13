@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" role="img">
+<title>Routes returned on the Lagos to Abuja map: breadth-first, depth-limited with limit 3, iterative deepening and bidirectional search all return 830 km over 3 roads; uniform-cost returns 790 km over 4 roads; depth-first returns 1385 km over 5 roads; breadth-first, uniform-cost and bidirectional use exponential memory while the other three use linear memory</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="226.0" y="46.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Breadth-first</text>
+<rect x="240.0" y="34.0" width="190.9" height="24.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="440.9" y="46.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">830 km, 3 roads</text>
+<text x="226.0" y="68.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">exponential space</text>
+<text x="226.0" y="90.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Depth-first</text>
+<rect x="240.0" y="78.0" width="318.6" height="24.0" fill="#9ca3af" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="568.5" y="90.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1,385 km, 5 roads</text>
+<text x="226.0" y="112.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">linear space</text>
+<text x="226.0" y="134.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Depth-limited, limit 3</text>
+<rect x="240.0" y="122.0" width="190.9" height="24.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="440.9" y="134.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">830 km, 3 roads</text>
+<text x="226.0" y="156.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">linear space</text>
+<text x="226.0" y="178.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Iterative deepening</text>
+<rect x="240.0" y="166.0" width="190.9" height="24.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="440.9" y="178.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">830 km, 3 roads</text>
+<text x="226.0" y="200.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">linear space</text>
+<text x="226.0" y="222.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Uniform-cost</text>
+<rect x="240.0" y="210.0" width="181.7" height="24.0" fill="#f59e0b" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="431.7" y="222.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">790 km, 4 roads</text>
+<text x="226.0" y="244.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">exponential space</text>
+<text x="226.0" y="266.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Bidirectional</text>
+<rect x="240.0" y="254.0" width="190.9" height="24.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="440.9" y="266.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">830 km, 3 roads</text>
+<text x="226.0" y="288.0" font-size="10" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">exponential space</text>
+<text x="370.0" y="322.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">only uniform-cost counts kilometres, so only it finds the 790 km route on this map</text>
+</svg>

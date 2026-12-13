@@ -79,6 +79,13 @@ That's why UCS tests for the goal when a node comes *off* the frontier. By then 
 
 BFS could test early, when a node is generated, because BFS only cares about the number of steps, and a node found later can never have fewer steps. UCS cares about cost, and a node found later *can* be cheaper. Same loop, different test timing, and the timing matters.
 
+## Seeing UCS wait
+<!-- bite: 441cf72d-ca3f-462a-b5bb-2b6f6196e863 -->
+
+UCS expands the cheapest waiting city each step, and Abuja's cost falls before it is expanded:
+
+![Uniform-cost search expanding Lagos at cost 0, Ibadan at 130, Ilorin at 290, Benin at 330, Akure at 340, Lokoja at 590 and Abuja at 790, with Abuja first added to the frontier at 810 after Ilorin and dropping to 790 before it is taken off as the goal.](../images/se-ucs-waiting.svg)
+
 ## How good is UCS?
 <!-- bite: 2e5fcb4e-8c08-4bbc-9535-295e8749fb5c -->
 
@@ -250,7 +257,7 @@ You're done when you can trace UCS on the map to 790 km, point to the step where
 
 Recap: on the map, UCS adds Abuja at 810 km at step 3, but keeps going because cheaper paths are still waiting, and lowers it to 790 km via Lokoja at step 6. It stops only when the goal comes off the frontier. UCS is complete and optimal when every step costs more than 0, but it can be slow and memory-hungry because it searches in every direction.
 
-Next, [[artificial-intelligence/02-uninformed-search/09-bidirectional-search|Bidirectional Search]] tries a different trick for speed: search from both ends at once and meet in the middle.
+**Next:** [[artificial-intelligence/02-uninformed-search/09-bidirectional-search|Bidirectional Search]] tries a different trick for speed: search from both ends at once and meet in the middle.
 
 ## Related
 <!-- bite: 1217a7bd-74ed-4379-b83f-c0de9f1b3f32 -->

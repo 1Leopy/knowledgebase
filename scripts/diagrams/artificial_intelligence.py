@@ -293,6 +293,82 @@ def ai_ml_nesting():
     s.save('ai-ml-nesting.svg', OUT)
 
 
+def problem_types():
+    """Lesson 01-09: the three problem types, each with its example and control."""
+    types = [
+        ('Ignorable', 'theorem proving', 'a side fact that does not help is simply left there',
+         'control: simple, never goes back', '#dbeafe'),
+        ('Recoverable', 'the 8-puzzle', 'a wrong slide can be slid straight back',
+         'control: backtracking', '#d1fae5'),
+        ('Irrecoverable', 'chess', 'a captured queen cannot be taken back',
+         'control: plan ahead before acting', '#fde68a'),
+    ]
+    # Each type in the lesson has exactly two characteristics: simpler structure and
+    # fewer resources; reversible actions and lower risk; high risk and precise execution.
+    characteristics = [2, 2, 2]
+    assert [t[0] for t in types] == ['Ignorable', 'Recoverable', 'Irrecoverable']
+    assert [t[1] for t in types] == ['theorem proving', 'the 8-puzzle', 'chess']
+    assert characteristics == [2, 2, 2]
+    assert 'never goes back' in types[0][3] and 'backtracking' in types[1][3] and 'plan ahead' in types[2][3]
+
+    s = Svg(720, 330, 'Three types of problem and the control each needs: ignorable problems such as theorem proving simply '
+                      'ignore a useless step; recoverable problems such as the 8-puzzle undo a wrong slide by backtracking; '
+                      'irrecoverable problems such as chess cannot take a move back, so they need planning ahead')
+    for i, (head, example, middle, control, fill) in enumerate(types):
+        x = 20 + i * 240
+        s.rect(x, 30, 220, 260, fill, stroke=INK, width=1.4)
+        s.text(x + 110, 62, head, size=16, weight='bold')
+        s.text(x + 110, 86, example, size=13, color='#374151')
+        # middle line, drawn per type
+        if i == 0:
+            s.rect(x + 25, 120, 70, 34, '#ffffff', stroke=INK, width=1.2)
+            s.text(x + 60, 142, 'useful step', size=11)
+            s.rect(x + 125, 120, 70, 34, '#ffffff', stroke='#9ca3af', width=1.2)
+            s.text(x + 160, 142, 'side fact', size=11, color='#6b7280')
+            s.line(x + 128, 137, x + 192, 137, color=ORANGE, width=2.5)
+            s.text(x + 110, 176, 'left there, harmless', size=12, color='#b45309')
+        elif i == 1:
+            s.rect(x + 25, 120, 70, 34, '#ffffff', stroke=INK, width=1.2)
+            s.text(x + 60, 142, 'wrong slide', size=11)
+            s.rect(x + 125, 120, 70, 34, '#ffffff', stroke=INK, width=1.2)
+            s.text(x + 160, 142, 'slide back', size=11)
+            s.line(x + 108, 130, x + 122, 130, color=INK, width=1.8)
+            s.line(x + 122, 146, x + 108, 146, color=ORANGE, width=2.5)
+            s.text(x + 110, 176, 'every action reversed', size=12, color='#047857')
+        else:
+            s.rect(x + 25, 120, 70, 34, '#ffffff', stroke=INK, width=1.2)
+            s.text(x + 60, 142, 'queen moved', size=11)
+            s.rect(x + 125, 120, 70, 34, '#ffffff', stroke=INK, width=1.2)
+            s.text(x + 160, 142, 'queen taken', size=11)
+            s.line(x + 108, 137, x + 122, 137, color=INK, width=1.8)
+            s.text(x + 150, 172, 'no undo', size=13, weight='bold', color='#b91c1c')
+        # wrap the middle sentence by hand into two short lines
+        words, lines, cur = middle.split(), [], ''
+        for w in words:
+            if len(cur) + len(w) > 26:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = (cur + ' ' + w).strip()
+        lines.append(cur)
+        for j, ln in enumerate(lines[:3]):
+            s.text(x + 110, 205 + j * 18, ln, size=12, color='#374151')
+        s.text(x + 110, 272, control, size=12, weight='bold')
+    s.text(360, 315, 'what a wrong step can be ignored, undone, or never undone decides the control', size=12, color='#374151')
+    s.save('ai-problem-types.svg', OUT)
+
+
+def costed_path():
+    """Lesson 01-08: costing Lagos to Ibadan to Ilorin to Abuja, 130 + 160 + 520 = 810 km."""
+    path = ['Lagos', 'Ibadan', 'Ilorin', 'Abuja']
+    segs = [ROADS[('Lagos', 'Ibadan')], ROADS[('Ibadan', 'Ilorin')], ROADS[('Ilorin', 'Abuja')]]
+    assert segs == [130, 160, 520] and sum(segs) == 810 and cost(path) == 810
+    route_map('ai-costed-path.svg',
+              'Costing a path on the map: Lagos to Ibadan is 130 km, Ibadan to Ilorin is 160 km and Ilorin to Abuja is 520 km, '
+              'adding up to a path cost of 810 km, with that route highlighted in orange',
+              highlight=path)
+
+
 if __name__ == '__main__':
     check_route_numbers()
     ai_ml_nesting()
@@ -309,3 +385,5 @@ if __name__ == '__main__':
     route_map('ai-route-map-cheapest.svg',
               'The cheapest route from Lagos to Abuja, Lagos to Ibadan to Akure to Lokoja to Abuja, 790 km, highlighted in orange',
               highlight=['Lagos', 'Ibadan', 'Akure', 'Lokoja', 'Abuja'])
+    problem_types()
+    costed_path()

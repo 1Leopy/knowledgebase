@@ -70,6 +70,13 @@ Picture a roulette wheel where each individual gets a slice in proportion to its
 
 Say the spins pick 01101 and 11000 as one pair, and 11000 and 10011 as the other. 11000, the fittest, was picked twice; 01000, the weakest, wasn't picked at all. That's selection doing its job: good genes spread, poor ones fade.
 
+## Seeing roulette-wheel selection
+<!-- bite: 8148ee41-ecfc-4353-9c30-b1c102ffbc58 -->
+
+Each slice is sized by fitness, so the fittest individual is picked most often:
+
+![A roulette wheel divided by fitness over a total of 1,170, with shares of about 49 per cent for 11000 at fitness 576, about 31 per cent for 10011 at fitness 361, about 14 per cent for 01101 at fitness 169 and about 5 per cent for 01000 at fitness 64, beside bars for the same fitness values.](../images/hs-ga-roulette.svg)
+
 ## Crossover
 <!-- bite: 3a37bc84-3b86-4e7a-9171-fb3af0aa92f0 -->
 
@@ -207,7 +214,7 @@ You're done when you can name the parts of a genetic algorithm, run one generati
 
 Recap: a genetic algorithm keeps a population, scores it with a fitness function, picks parents in proportion to fitness, makes children by crossover, and flips the occasional bit by mutation. In the $x^2$ example, one generation raised total fitness from 1,170 to 1,754 and the best from 576 to 729. Like the other local methods, it finds good solutions without guaranteeing the best.
 
-That's the end of section 03. Section 04 of the [[artificial-intelligence/index|Artificial Intelligence]] subject is adversarial search: what changes when there's an opponent trying to make you lose, and the minimax and alpha-beta algorithms.
+That's the end of section 03. **Next:** [[artificial-intelligence/04-adversarial-search/01-games-as-search|Games as Search]] starts section 04, adversarial search: what changes when there's an opponent trying to make you lose, and the minimax and alpha-beta algorithms.
 
 ## Related
 <!-- bite: 5d9224de-5548-4965-8e21-c6e2081af444 -->
