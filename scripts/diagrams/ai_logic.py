@@ -1167,6 +1167,8 @@ def check_expert():
                        'drainSoil': ('R4', ('rootRot',))}]
     assert len(known) == 9
     assert just['sprayFungicide'] == ('R3', ('lateBlight',)) and just['lateBlight'] == ('R1', ('leavesYellow', 'blackSpots'))
+    _, known_no_wilt, _ = expert_run([f for f in EXPERT_FACTS if f != 'wilting'])
+    assert known_no_wilt == known - {'wilting'}          # wilting fires no rule in this knowledge base
     rounds2, known2, _ = expert_run([f for f in EXPERT_FACTS if f != 'blackSpots'])
     assert 'lateBlight' not in known2 and 'sprayFungicide' not in known2 and 'rootRot' in known2
     return rounds
@@ -1497,6 +1499,26 @@ def draw_dcg_second_parse():
     s.save('lg-dcg-parse2.svg', OUT)
 
 
+def draw_expert_missing():
+    """Lesson 08 worked example 4: without blackSpots, late blight (and its treatment) are never derived."""
+    _, known, _ = expert_run([f for f in EXPERT_FACTS if f != 'blackSpots'])
+    assert 'lateBlight' not in known and 'sprayFungicide' not in known and 'rootRot' in known and 'drainSoil' in known
+    s = Svg(720, 320, 'The plant doctor with the black spots observation missing: root rot and drain soil are still derived '
+                      'through soft stems and brown roots, but late blight and spray fungicide are never derived because '
+                      'rule R1 needs both premises')
+    s.rect(50, 60, 300, 150, BLUE, stroke=INK, width=1.3)
+    s.text(200, 40, 'observed facts', size=14, weight='bold')
+    for j, f in enumerate([f for f in EXPERT_FACTS if f != 'blackSpots']):
+        s.text(200, 92 + j * 22, f, size=13)
+    s.text(200, 196, 'blackSpots: not observed ✗', size=13, weight='bold', color='#b91c1c')
+    s.rect(420, 60, 250, 150, '#ffffff', stroke=INK, width=1.3)
+    s.text(545, 40, 'derived', size=14, weight='bold')
+    for j, txt in enumerate(['rootRot ✓', 'drainSoil ✓', 'lateBlight ✗ never', 'sprayFungicide ✗ never']):
+        s.text(545, 92 + j * 26, txt, size=13, weight='bold', color='#047857' if '✓' in txt else '#b91c1c')
+    s.text(360, 262, 'the engine asks for the missing observation instead of guessing', size=12, color='#374151')
+    s.save('lg-expert-missing.svg', OUT)
+
+
 if __name__ == '__main__':
     check_prop()
     check_model()
@@ -1522,3 +1544,4 @@ if __name__ == '__main__':
     draw_planning_pictures()
     draw_sketch_pictures()
     draw_dcg_second_parse()
+    draw_expert_missing()

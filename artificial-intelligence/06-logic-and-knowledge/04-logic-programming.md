@@ -377,7 +377,7 @@ You're done when you can unify atoms including nested terms, trace a goal-direct
 
 Recap: a logic program is facts and Horn rules; a query is a goal; unification matches goals to clause heads (with the occurs check); Goal-directed resolution searches depth-first for derivations to the empty goal, and each successful binding is an answer in search order.
 
-**Next:** [[artificial-intelligence/06-logic-and-knowledge/05-prolog|Prolog]] writes and runs these programs in the language built for them, with its own syntax and search controls. (Lesson 05, Prolog, isn't written yet.)
+**Next:** [[artificial-intelligence/06-logic-and-knowledge/05-prolog|Prolog]] writes and runs these programs in the language built for them, with its own syntax and search controls.
 
 ## Related
 <!-- bite: a3bac280-5576-4128-9611-42b6f46124d7 -->

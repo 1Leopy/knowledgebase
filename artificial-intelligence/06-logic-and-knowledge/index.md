@@ -13,4 +13,4 @@ Storing what an AI program knows as facts and rules, and reasoning with them by 
 
 ## About this section
 
-Planned on 2026-12-05 from the SSG 524 (Automated Reasoning) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Lessons 01–04 are written; lessons 05–08 are stubs for now.
+Planned on 2026-12-05 from the SSG 524 (Automated Reasoning) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Every lesson in this section is now written.
