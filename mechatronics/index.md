@@ -42,6 +42,7 @@ Read in order within a section. The first two sections (fundamentals and sensors
 7. [[mechatronics/07-choosing-and-classifying-sensors|07 — Choosing and Classifying Sensors]]: the four ways sensors are classified, the criteria you select on, and why the datasheet is the document that decides it.
 8. [[mechatronics/08-measurement-uncertainty|08 — Measurement Uncertainty and Error Propagation]]: working out the uncertainty in a result from the uncertainties of the things you measured to get it.
 9. [[mechatronics/09-measuring-temperature|09 — Measuring Temperature]]: thermocouples, RTDs and thermistors — the three conversions, worked both ways.
+- [[mechatronics/checkpoint-1|Checkpoint 1: Fundamentals and Sensors]]: a 1-hour test on everything in lessons 01 to 09.
 10. [[mechatronics/10-measuring-vibration-and-acceleration|10 — Measuring Vibration and Acceleration]]: accelerometers, charge to voltage, mounting and resonance.
 11. [[mechatronics/11-measuring-pressure-and-flow|11 — Measuring Pressure and Flow]]: pressure transducers and flow meters — the mV/V bridge and the orifice square root.
 12. [[mechatronics/12-designing-a-sensor-system|12 — Designing a Sensor System]]: designing a complete sensor system from sensor to reading, budget by budget.
@@ -57,6 +58,7 @@ Read in order within a section. The first two sections (fundamentals and sensors
 ### D. Electrical analogies
 
 18. [[mechatronics/18-electrical-systems-and-analogies|18 — Electrical Systems and the Two Analogies]]: modelling RLC circuits, and the force–voltage and force–current analogies that map a mechanical system onto a circuit.
+- [[mechatronics/checkpoint-2|Checkpoint 2: Sensors, Modelling and Analogies]]: a 1-hour test on everything in lessons 01 to 18.
 19. [[mechatronics/19-two-mass-coupled-systems|19 — Two-Mass Coupled Systems and Analogies]]: the two-train-car system worked end to end — equations, both analogies, networks and transfer function.
 
 ### E. Digital logic
@@ -72,6 +74,7 @@ Read in order within a section. The first two sections (fundamentals and sensors
 26. [[mechatronics/26-smart-actuators|26 — Smart Actuators]]: actuators with built-in sensing and control, and smart materials.
 27. [[mechatronics/27-designing-an-actuator-system|27 — Designing an Actuator System]]: analysing and designing an actuator system for a load.
 28. [[mechatronics/28-supervisory-and-sequential-control|28 — Supervisory and Sequential Control]]: supervisory computers, sequences and PLCs.
+- [[mechatronics/checkpoint-3|Checkpoint 3: Signals, Actuators and Control]]: a 1-hour test on everything in lessons 01 to 28.
 
 ### G. Robotic systems
 
@@ -85,6 +88,14 @@ Read in order within a section. The first two sections (fundamentals and sensors
 36. [[mechatronics/36-multi-fingered-grasping|36 — Multi-Fingered Grasping]]: holding an object with several fingers, and checking the grasp will not slip.
 37. [[mechatronics/37-compliant-motion-and-obstacle-avoidance|37 — Compliant Motion and Obstacle Avoidance]]: moving while touching the world, and planning a path around an obstacle with a potential field.
 
+## Test yourself
+
+- [[mechatronics/mock-exam-1|Mock Exam 1: Whole Subject (Mixed)]]: a 2-hour timed paper, answer any four of six questions.
+- [[mechatronics/mock-exam-2|Mock Exam 2: Modelling and Actuation]]: a second 2-hour paper in the same format, leaning on modelling and actuation.
+- [[mechatronics/mock-exam-3|Mock Exam 3: Robotics Core]]: a third 2-hour paper in the same format, leaning on the robotics core.
+- [[mechatronics/question-bank|Mechatronics Question Bank]]: extra practice questions for every section, with worked solutions. No timer, no points.
+- **Checkpoint exams**: 1-hour papers after lessons 09, 18 and 28, each covering everything so far. Each sits in the lesson list above at the end of its lessons: [[mechatronics/checkpoint-1|Checkpoint 1]], [[mechatronics/checkpoint-2|Checkpoint 2]] and [[mechatronics/checkpoint-3|Checkpoint 3]].
+
 ## Related
 
 - [[robotics/index|Robotics]]: the general robotics course. It covers kinematics, Jacobians, dynamics and SLAM for their own sake; this course covers the robotics that sits inside the University of Lagos mechatronics syllabus, with its own worked examples and exam questions.
@@ -95,7 +106,7 @@ Read in order within a section. The first two sections (fundamentals and sensors
 
 **Level:** second/third-year undergraduate engineering. Built from the author's University of Lagos course materials for **SSG 415 (Mechatronics & Robotic Systems)** and **SSG 515 / SSG 519 (Mechanics and Robotic Systems II)**: lecture notes and slides by Dr John Ogbemhe, whiteboard worked examples, Mechatronics Class Example 1, the Sensors and Transducers notes, the Topic 1–3 deep dives, and the past-exam, tutorial (T_3 to T_6) and quiz question banks from 2020/21 through 2025/26.
 
-**What is here:** 37 written lessons (sections A–G all written; section F — signals, actuators and control — planned from the SSG 415 outline), about 122,000 words, with 237 diagrams. Sections A–F are SSG 415; section G is the SSG 515/519 robotics follow-on. Every end-of-lesson quiz is built from the real question banks or from fresh numbers in the same style, so the practice here is the practice the course sets.
+**What is here:** 37 written lessons (sections A–G all written; section F — signals, actuators and control — planned from the SSG 415 outline), about 122,000 words, with 247 diagrams. Sections A–F are SSG 415; section G is the SSG 515/519 robotics follow-on. Every end-of-lesson quiz is built from the real question banks or from fresh numbers in the same style, so the practice here is the practice the course sets.
 
 **How it is checked:** every calculated number, transfer function, minimal Boolean expression and robotics result is computed and asserted by the diagram scripts before any picture is drawn — `scripts/diagrams/mechatronics.py` (sections A–B), `mechatronics_models.py` (sections C–D: transfer functions, block diagrams and analogous circuits, solved numerically), `mechatronics_logic.py` (section E minimisation solver, and section F signal/actuator models) and `mechatronics_robotics.py` (section G: all four inverse-kinematics methods, parallel-manipulator velocities, Lagrangian dynamics, grasp indices, potential fields and the workspace). Run them from the vault root.
 

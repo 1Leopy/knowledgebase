@@ -148,6 +148,8 @@ Add a small damping λ² to the diagonal before inverting:
 
 $$\Delta\boldsymbol{\theta} = J^{T}\left(JJ^{T} + \lambda^2 I\right)^{-1}\Delta\mathbf{x}$$
 
+![Worked example 3: one damped-least-squares step from q = (0.3, 0.5) toward (1.8, 1.2) gives dq = (-0.239, 0.810) rad](images/robot-dls-we3.svg)
+
 JJᵀ + λ²I is **always invertible**, so DLS has the **best stability** and works straight through singular poses, at **medium** speed — the damping trades a little accuracy per step for never blowing up. Stop when **‖Δx‖ < ε**.
 
 ## Worked example 3: one DLS step (sane sizes, by construction)

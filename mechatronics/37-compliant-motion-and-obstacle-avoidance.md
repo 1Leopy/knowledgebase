@@ -343,7 +343,7 @@ You are done when you can compute distances and repulsive potentials (stating wh
 
 Recap: $d = \sqrt{\Delta x^2 + \Delta y^2}$ gives the minimum path and time; $U_{\text{rep}} = \frac{k_r}{2}\left(\frac{1}{r} - \frac{1}{r_0}\right)^2$ inside $r_0$, zero outside; follow $-\nabla U$, watch for local minima; handle limits by clamping, null-space motion or barriers; compliance $F = K(x_d - x) + B(\dot{x}_d - \dot{x})$.
 
-**Next:** this is the last lesson of the subject. Go back to the [[mechatronics/index|Mechatronics]] index for the full map, or revisit the exam topics through the end-of-lesson quizzes.
+**Next:** this is the last lesson of the subject. Test yourself next: the [[mechatronics/question-bank|Question Bank]] for untimed practice by section, the three 1-hour checkpoints (after lessons 09, 18 and 28), and the three 2-hour mock exams listed under “Test yourself” in the [[mechatronics/index|Mechatronics]] index — or revisit the exam topics through the end-of-lesson quizzes.
 
 ## Related
 <!-- bite: 94b592d0-c396-4e60-b871-4e8cc863231e -->

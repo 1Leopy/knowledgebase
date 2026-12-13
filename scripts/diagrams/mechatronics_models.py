@@ -2893,3 +2893,20 @@ def mock3_bd_fig():
 if __name__ == '__main__':
     mock_checks_models(); mock3_bd_fig()
     print('mechatronics wave-16 (mocks, models) diagrams: done')
+
+
+def bank_checks_models():
+    assert _close16(320 * 0.075, 24.0)  # bank B spring
+    assert _close16((2.0 - 5.0) / 75 * 1000, -40.0)  # bank B falling sensitivity
+    assert _close16(5 * 20 / 30, 3.3333, 1e-3)  # bank B thermistor divider
+    assert _close16(-3 / 2, -1.5)  # bank C poles real part (s^2+3s+9)
+    assert _close16(math.sqrt(27) / 2, 2.598, 1e-3)  # bank C poles imag part
+    assert _close16(25 / (1 + 25 * 0.1), 7.1429, 1e-3)  # bank C block reduction
+    assert _close16(1 / 25, 0.04) and _close16(1 / 10, 0.1)  # bank D analogy values
+    assert _close16(18 * (1 / 6 + 1 / 3), 9.0)  # bank D train steady
+    print('question-bank checks (models): ok')
+
+
+if __name__ == '__main__':
+    bank_checks_models()
+    print('mechatronics wave-16 (bank, models) done')

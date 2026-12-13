@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" width="620" height="360" role="img">
+<title>Mock exam 1 sketch answer: two-link arm 1.4 m at 50 degrees and 0.9 m at absolute -20 degrees; elbow near (0.90, 1.07), hand at (1.746, 0.765) m</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="150.0" y1="330.0" x2="253.5" y2="206.7" stroke="#2563eb" stroke-width="5"/>
+<line x1="253.5" y1="206.7" x2="350.7" y2="242.1" stroke="#2563eb" stroke-width="5"/>
+<circle cx="150.0" cy="330.0" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="253.5" cy="206.7" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="350.7" cy="242.1" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="350.7" cy="242.1" r="8" fill="#dc2626" stroke="none"/>
+<text x="320.0" y="30.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">mock 1: FK pose, link 2 absolute -20 degrees</text>
+<text x="320.0" y="350.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">hand (1.746, 0.765) m</text>
+</svg>

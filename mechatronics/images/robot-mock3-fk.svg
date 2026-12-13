@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" width="620" height="360" role="img">
+<title>Mock exam 3 sketch answer: three-link arm 0.8, 0.6, 0.5 m at cumulative angles 20, 60, 30 degrees; hand at (1.485, 1.043) m</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="160.0" y1="330.0" x2="265.2" y2="291.7" stroke="#2563eb" stroke-width="5"/>
+<line x1="265.2" y1="291.7" x2="307.2" y2="218.9" stroke="#2563eb" stroke-width="5"/>
+<line x1="307.2" y1="218.9" x2="367.9" y2="183.9" stroke="#2563eb" stroke-width="5"/>
+<circle cx="160.0" cy="330.0" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="265.2" cy="291.7" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="307.2" cy="218.9" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="367.9" cy="183.9" r="6" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="367.9" cy="183.9" r="8" fill="#dc2626" stroke="none"/>
+<text x="320.0" y="30.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">mock 3: cumulative angles 20, 60, 30 degrees</text>
+<text x="320.0" y="350.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">hand (1.485, 1.043) m</text>
+</svg>

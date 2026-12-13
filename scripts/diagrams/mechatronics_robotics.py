@@ -2172,3 +2172,18 @@ def mock3_fk_fig():
 if __name__ == '__main__':
     mock_checks_robotics(); mock1_fk_fig(); mock3_fk_fig()
     print('mechatronics wave-16 (mocks, robotics) diagrams: done')
+
+
+def bank_checks_robotics():
+    (x, y), _ = fk([1.2, 0.8], [math.radians(40), math.radians(50)])
+    assert _close2(x, 0.919, 1e-3) and _close2(y, 1.571, 1e-3)  # bank C FK fresh
+    assert _close2(math.degrees(math.acos(0.25)), 75.52, 1e-2)  # bank G elbow size
+    assert _close2(1.8 * math.sin(math.radians(60)), 1.559, 1e-3)  # bank G manipulability
+    assert _close2(0.5 * 5 * 9.81 * math.sin(math.radians(45)), 17.34, 1e-2)  # bank G gravity torque
+    assert _close2(8 * 0.5 + 8 * 0.5, 8.0)  # bank G grasp quality
+    print('question-bank checks (robotics): ok')
+
+
+if __name__ == '__main__':
+    bank_checks_robotics()
+    print('mechatronics wave-16 (bank, robotics) done')

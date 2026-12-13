@@ -923,3 +923,22 @@ def mock2_annulus_fig():
 if __name__ == '__main__':
     mock_checks_logic(); mock2_annulus_fig()
     print('mechatronics wave-16 (mocks, logic) diagrams: done')
+
+
+def bank_checks_logic():
+    assert _close(-82 / 10, -8.2)  # bank F inverting gain
+    assert _close(8e6 / 128 / 1000, 62.5)  # bank F counter division kHz
+    assert _close(math.pi * 0.1 ** 2 / 4 * 6e6 / 1000, 47.12, 1e-2)  # bank F cylinder kN
+    assert 15 + 20 + 10 + 5 - 4 == 46  # bank F overlapped cycle
+    # bank E K-maps, checked with this script's own solver:
+    for ones, dcs, want in [([1, 3, 9, 11], [], {"B'D"}), ([4, 5, 6, 7], [12, 13, 14, 15], {"B"}),
+                            ([0, 2, 8, 10], [], {"B'D'"})]:
+        P, sols = minimum_covers(ones, dcs)
+        assert any({text(p) for p in c} == want for c in sols), (ones, sols)
+    assert 4 + 8 + 10 == 22  # bank E gate delay ns
+    print('question-bank checks (logic): ok')
+
+
+if __name__ == '__main__':
+    bank_checks_logic()
+    print('mechatronics wave-16 (bank, logic) done')
