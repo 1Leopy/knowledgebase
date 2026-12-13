@@ -1,0 +1,52 @@
+<svg role="img" width="470pt" height="307pt"
+ viewBox="0.00 0.00 470.00 307.00" xmlns="http://www.w3.org/2000/svg">
+<title>Validation at the door: the raw JSON body is checked against the pydantic model, or answered 400 listing every issue at once; a clean body comes back trimmed, typed and stripped of unknown fields like id</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 289.07)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-289.07 451.98,-289.07 451.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M309.1,-271.07C309.1,-271.07 159.25,-271.07 159.25,-271.07 153.25,-271.07 147.25,-265.07 147.25,-259.07 147.25,-259.07 147.25,-245.99 147.25,-245.99 147.25,-239.99 153.25,-233.99 159.25,-233.99 159.25,-233.99 309.1,-233.99 309.1,-233.99 315.1,-233.99 321.1,-239.99 321.1,-245.99 321.1,-245.99 321.1,-259.07 321.1,-259.07 321.1,-265.07 315.1,-271.07 309.1,-271.07"/>
+<text xml:space="preserve" text-anchor="middle" x="234.18" y="-253.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /menu</text>
+<text xml:space="preserve" text-anchor="middle" x="234.18" y="-240.18" font-family="Helvetica,Arial,sans-serif" font-size="13.00">raw JSON body: unknown</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M370.23,-200.99C370.23,-200.99 98.12,-200.99 98.12,-200.99 92.12,-200.99 86.12,-194.99 86.12,-188.99 86.12,-188.99 86.12,-175.91 86.12,-175.91 86.12,-169.91 92.12,-163.91 98.12,-163.91 98.12,-163.91 370.23,-163.91 370.23,-163.91 376.23,-163.91 382.23,-169.91 382.23,-175.91 382.23,-175.91 382.23,-188.99 382.23,-188.99 382.23,-194.99 376.23,-200.99 370.23,-200.99"/>
+<text xml:space="preserve" text-anchor="middle" x="234.18" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the guard: NewDish model</text>
+<text xml:space="preserve" text-anchor="middle" x="234.18" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">name stripped 1..80, price_naira int 1..100000</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M234.18,-233.64C234.18,-226.66 234.18,-218.5 234.18,-210.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="236.98,-210.97 234.18,-202.97 231.38,-210.97 236.98,-210.97"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M219.6,-120.66C219.6,-120.66 24.75,-120.66 24.75,-120.66 18.75,-120.66 12.75,-114.66 12.75,-108.66 12.75,-108.66 12.75,-82.08 12.75,-82.08 12.75,-76.08 18.75,-70.08 24.75,-70.08 24.75,-70.08 219.6,-70.08 219.6,-70.08 225.6,-70.08 231.6,-76.08 231.6,-82.08 231.6,-82.08 231.6,-108.66 231.6,-108.66 231.6,-114.66 225.6,-120.66 219.6,-120.66"/>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-103.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">clean NewDish</text>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ofada rice, 2000</text>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">id stripped (no mass assignment)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M210.42,-163.41C196.39,-152.75 178.26,-138.97 162.09,-126.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.08,-124.69 156.02,-122.08 160.7,-129.15 164.08,-124.69"/>
+<text xml:space="preserve" text-anchor="middle" x="205.08" y="-137.46" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">passes</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M421.98,-120.66C421.98,-120.66 268.38,-120.66 268.38,-120.66 262.38,-120.66 256.38,-114.66 256.38,-108.66 256.38,-108.66 256.38,-82.08 256.38,-82.08 256.38,-76.08 262.38,-70.08 268.38,-70.08 268.38,-70.08 421.98,-70.08 421.98,-70.08 427.98,-70.08 433.98,-76.08 433.98,-82.08 433.98,-82.08 433.98,-108.66 433.98,-108.66 433.98,-114.66 427.98,-120.66 421.98,-120.66"/>
+<text xml:space="preserve" text-anchor="middle" x="345.18" y="-103.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">400 with every issue</text>
+<text xml:space="preserve" text-anchor="middle" x="345.18" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">name: field required</text>
+<text xml:space="preserve" text-anchor="middle" x="345.18" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">price_naira: not an integer</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M257.72,-163.41C271.62,-152.75 289.59,-138.97 305.62,-126.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="306.98,-129.17 311.63,-122.09 303.57,-124.73 306.98,-129.17"/>
+<text xml:space="preserve" text-anchor="middle" x="299.05" y="-137.46" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">fails</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M232.35,-37.08C232.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 232.35,0 232.35,0 238.35,0 244.35,-6 244.35,-12 244.35,-12 244.35,-25.08 244.35,-25.08 244.35,-31.08 238.35,-37.08 232.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu_service.add(clean) and beyond</text>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">inside, the data is trusted</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M122.18,-69.45C122.18,-62.32 122.18,-54.5 122.18,-47.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="124.98,-47.24 122.18,-39.24 119.38,-47.24 124.98,-47.24"/>
+</g>
+</g>
+</svg>

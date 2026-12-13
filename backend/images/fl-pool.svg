@@ -1,0 +1,43 @@
+<svg role="img" width="429pt" height="211pt"
+ viewBox="0.00 0.00 429.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>A psycopg pool in one process capped at max_size 10: eleven requests need the database at once, ten borrow connections, and the eleventh waits for the first one returned; with four gunicorn workers the whole app uses at most 40 of Postgres 100 connections</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 411.35,-193.24 411.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M264.35,-175.24C264.35,-175.24 104.75,-175.24 104.75,-175.24 98.75,-175.24 92.75,-169.24 92.75,-163.24 92.75,-163.24 92.75,-150.16 92.75,-150.16 92.75,-144.16 98.75,-138.16 104.75,-138.16 104.75,-138.16 264.35,-138.16 264.35,-138.16 270.35,-138.16 276.35,-144.16 276.35,-150.16 276.35,-150.16 276.35,-163.24 276.35,-163.24 276.35,-169.24 270.35,-175.24 264.35,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="184.55" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">11 requests in one process</text>
+<text xml:space="preserve" text-anchor="middle" x="184.55" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">at the same instant</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M149.1,-106.16C149.1,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 149.1,-69.08 149.1,-69.08 155.1,-69.08 161.1,-75.08 161.1,-81.08 161.1,-81.08 161.1,-94.16 161.1,-94.16 161.1,-100.16 155.1,-106.16 149.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="80.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">10 borrow a connection</text>
+<text xml:space="preserve" text-anchor="middle" x="80.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">run SQL, give it back</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M156.41,-137.55C144.15,-129.64 129.64,-120.28 116.61,-111.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.23,-109.59 109.99,-107.61 115.19,-114.3 118.23,-109.59"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M381.35,-106.16C381.35,-106.16 197.75,-106.16 197.75,-106.16 191.75,-106.16 185.75,-100.16 185.75,-94.16 185.75,-94.16 185.75,-81.08 185.75,-81.08 185.75,-75.08 191.75,-69.08 197.75,-69.08 197.75,-69.08 381.35,-69.08 381.35,-69.08 387.35,-69.08 393.35,-75.08 393.35,-81.08 393.35,-81.08 393.35,-94.16 393.35,-94.16 393.35,-100.16 387.35,-106.16 381.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="289.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the 11th waits</text>
+<text xml:space="preserve" text-anchor="middle" x="289.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">for the first connection returned</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M212.96,-137.55C225.34,-129.64 239.99,-120.28 253.15,-111.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="254.6,-114.27 259.84,-107.6 251.59,-109.55 254.6,-114.27"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M292.48,-37.08C292.48,-37.08 76.62,-37.08 76.62,-37.08 70.62,-37.08 64.63,-31.08 64.63,-25.08 64.63,-25.08 64.63,-12 64.63,-12 64.63,-6 70.63,0 76.63,0 76.63,0 292.48,0 292.48,0 298.48,0 304.48,-6 304.48,-12 304.48,-12 304.48,-25.08 304.48,-25.08 304.48,-31.08 298.48,-37.08 292.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="184.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres: 100 connections by default</text>
+<text xml:space="preserve" text-anchor="middle" x="184.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 workers x pool 10 = 40 used</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M108.69,-68.47C120.95,-60.56 135.46,-51.2 148.49,-42.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="149.91,-45.22 155.11,-38.53 146.87,-40.51 149.91,-45.22"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M261.14,-68.47C248.76,-60.56 234.11,-51.2 220.95,-42.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="222.51,-40.47 214.26,-38.52 219.5,-45.19 222.51,-40.47"/>
+</g>
+</g>
+</svg>

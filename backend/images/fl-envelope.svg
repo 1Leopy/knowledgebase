@@ -1,0 +1,31 @@
+<svg role="img" width="569pt" height="149pt"
+ viewBox="0.00 0.00 569.00 149.00" xmlns="http://www.w3.org/2000/svg">
+<title>One shape for every answer: success is data with meta beside it on lists, and every error is a problem details object (application/problem+json) with type, title, status, detail, code and requestId, plus errors on a 400; the client checks the status, then reads data or problem.code</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130.83 550.7,-130.83 550.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M210.6,-112.83C210.6,-112.83 44.25,-112.83 44.25,-112.83 38.25,-112.83 32.25,-106.83 32.25,-100.83 32.25,-100.83 32.25,-87.75 32.25,-87.75 32.25,-81.75 38.25,-75.75 44.25,-75.75 44.25,-75.75 210.6,-75.75 210.6,-75.75 216.6,-75.75 222.6,-81.75 222.6,-87.75 222.6,-87.75 222.6,-100.83 222.6,-100.83 222.6,-106.83 216.6,-112.83 210.6,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="127.43" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">success</text>
+<text xml:space="preserve" text-anchor="middle" x="127.43" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">{ data: ..., meta: { count: 2 } }</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M520.7,-77.83C520.7,-77.83 298.85,-77.83 298.85,-77.83 292.85,-77.83 286.85,-71.83 286.85,-65.83 286.85,-65.83 286.85,-52.75 286.85,-52.75 286.85,-46.75 292.85,-40.75 298.85,-40.75 298.85,-40.75 520.7,-40.75 520.7,-40.75 526.7,-40.75 532.7,-46.75 532.7,-52.75 532.7,-52.75 532.7,-65.83 532.7,-65.83 532.7,-71.83 526.7,-77.83 520.7,-77.83"/>
+<text xml:space="preserve" text-anchor="middle" x="409.78" y="-60.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the phone app</text>
+<text xml:space="preserve" text-anchor="middle" x="409.78" y="-46.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">status first, then data or problem.code</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M222.95,-82.49C240.35,-80.32 258.81,-78.01 277.08,-75.73"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="277.23,-78.53 284.82,-74.77 276.53,-72.98 277.23,-78.53"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M242.85,-50.58C242.85,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 242.85,0 242.85,0 248.85,0 254.85,-6 254.85,-12 254.85,-12 254.85,-38.58 254.85,-38.58 254.85,-44.58 248.85,-50.58 242.85,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="127.43" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">problem details</text>
+<text xml:space="preserve" text-anchor="middle" x="127.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">type, title, status, detail, code, requestId</text>
+<text xml:space="preserve" text-anchor="middle" x="127.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(+ errors on a 400)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M255.48,-40.7C262.71,-41.58 269.99,-42.46 277.24,-43.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="276.61,-46.08 284.89,-44.27 277.29,-40.52 276.61,-46.08"/>
+</g>
+</g>
+</svg>

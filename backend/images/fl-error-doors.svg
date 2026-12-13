@@ -1,0 +1,50 @@
+<svg role="img" width="1018pt" height="156pt"
+ viewBox="0.00 0.00 1018.00 156.00" xmlns="http://www.w3.org/2000/svg">
+<title>The error handler in Flask has three doors: an AppError becomes a problem with STATUS for its kind; an HTTPException from Flask or Werkzeug (malformed JSON 400, route 404, method 405, too large 413) becomes a problem too; anything else is logged in full and answered 500 with only the request ID</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 137.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-137.66 1000.22,-137.66 1000.22,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M180.23,-112.91C180.23,-112.91 12.38,-112.91 12.38,-112.91 6.38,-112.91 0.38,-106.91 0.38,-100.91 0.38,-100.91 0.38,-87.83 0.38,-87.83 0.38,-81.83 6.38,-75.83 12.38,-75.83 12.38,-75.83 180.23,-75.83 180.23,-75.83 186.23,-75.83 192.23,-81.83 192.23,-87.83 192.23,-87.83 192.23,-100.91 192.23,-100.91 192.23,-106.91 186.23,-112.91 180.23,-112.91"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-95.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">service throws AppError</text>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-82.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rule_broken dish&#45;unavailable</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M180.6,-37.08C180.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 180.6,0 180.6,0 186.6,0 192.6,-6 192.6,-12 192.6,-12 192.6,-25.08 192.6,-25.08 192.6,-31.08 186.6,-37.08 180.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door 1: AppError</text>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STATUS[kind] + code + detail</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.3,-75.5C96.3,-66.95 96.3,-56.52 96.3,-46.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="99.1,-47.02 96.3,-39.02 93.5,-47.02 99.1,-47.02"/>
+</g>
+<g id="node2" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M568.1,-119.66C568.1,-119.66 240.5,-119.66 240.5,-119.66 234.5,-119.66 228.5,-113.66 228.5,-107.66 228.5,-107.66 228.5,-81.08 228.5,-81.08 228.5,-75.08 234.5,-69.08 240.5,-69.08 240.5,-69.08 568.1,-69.08 568.1,-69.08 574.1,-69.08 580.1,-75.08 580.1,-81.08 580.1,-81.08 580.1,-107.66 580.1,-107.66 580.1,-113.66 574.1,-119.66 568.1,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="404.3" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Flask raises HTTPException</text>
+<text xml:space="preserve" text-anchor="middle" x="404.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">get_json: 400 malformed, 415 wrong type, 413 too large</text>
+<text xml:space="preserve" text-anchor="middle" x="404.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">routing: 404 route, 405 method</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M579.35,-37.08C579.35,-37.08 229.25,-37.08 229.25,-37.08 223.25,-37.08 217.25,-31.08 217.25,-25.08 217.25,-25.08 217.25,-12 217.25,-12 217.25,-6 223.25,0 229.25,0 229.25,0 579.35,0 579.35,0 585.35,0 591.35,-6 591.35,-12 591.35,-12 591.35,-25.08 591.35,-25.08 591.35,-31.08 585.35,-37.08 579.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="404.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door 2: HTTPException</text>
+<text xml:space="preserve" text-anchor="middle" x="404.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">code by status (route&#45;not&#45;found 404, malformed&#45;json 400...)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M404.3,-68.79C404.3,-61.75 404.3,-54.04 404.3,-46.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="407.1,-46.99 404.3,-38.99 401.5,-46.99 407.1,-46.99"/>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M881.35,-112.91C881.35,-112.91 717.25,-112.91 717.25,-112.91 711.25,-112.91 705.25,-106.91 705.25,-100.91 705.25,-100.91 705.25,-87.83 705.25,-87.83 705.25,-81.83 711.25,-75.83 717.25,-75.83 717.25,-75.83 881.35,-75.83 881.35,-75.83 887.35,-75.83 893.35,-81.83 893.35,-87.83 893.35,-87.83 893.35,-100.91 893.35,-100.91 893.35,-106.91 887.35,-112.91 881.35,-112.91"/>
+<text xml:space="preserve" text-anchor="middle" x="799.3" y="-95.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">anything else throws</text>
+<text xml:space="preserve" text-anchor="middle" x="799.3" y="-82.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a bug, the database is down</text>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M970.22,-37.08C970.22,-37.08 628.38,-37.08 628.38,-37.08 622.38,-37.08 616.38,-31.08 616.38,-25.08 616.38,-25.08 616.38,-12 616.38,-12 616.38,-6 622.38,0 628.38,0 628.38,0 970.22,0 970.22,0 976.22,0 982.22,-6 982.22,-12 982.22,-12 982.22,-25.08 982.22,-25.08 982.22,-31.08 976.22,-37.08 970.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="799.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door 3: bug</text>
+<text xml:space="preserve" text-anchor="middle" x="799.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logged in full with request ID, client gets 500 internal&#45;error</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M799.3,-75.5C799.3,-66.95 799.3,-56.52 799.3,-46.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="802.1,-47.02 799.3,-39.02 796.5,-47.02 802.1,-47.02"/>
+</g>
+</g>
+</svg>
