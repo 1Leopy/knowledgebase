@@ -1,0 +1,49 @@
+<svg role="img" width="1002pt" height="156pt"
+ viewBox="0.00 0.00 1002.00 156.00" xmlns="http://www.w3.org/2000/svg">
+<title>One front door (a second FastAPI app): first matching route wins — GET /notifications/preferences goes to notifications as /preferences after a user-token check at the gateway (ES256 JWKS), PUT /admin/notifications/... goes to notifications /admin/... after a staff check, POST /providers/... goes unchanged with no login check (signed by the provider), everything else proxies to the API unchanged; the gateway builds no bodies, so signed raw-body webhooks survive; every service still checks the token itself</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 137.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-137.66 983.85,-137.66 983.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M594.85,-119.66C594.85,-119.66 386.5,-119.66 386.5,-119.66 380.5,-119.66 374.5,-113.66 374.5,-107.66 374.5,-107.66 374.5,-81.08 374.5,-81.08 374.5,-75.08 380.5,-69.08 386.5,-69.08 386.5,-69.08 594.85,-69.08 594.85,-69.08 600.85,-69.08 606.85,-75.08 606.85,-81.08 606.85,-81.08 606.85,-107.66 606.85,-107.66 606.85,-113.66 600.85,-119.66 594.85,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="490.68" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway (FastAPI app 3)</text>
+<text xml:space="preserve" text-anchor="middle" x="490.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">edge jobs once: request id,</text>
+<text xml:space="preserve" text-anchor="middle" x="490.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strip spoofed headers, CORS, limits</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M181.35,-37.08C181.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 181.35,0 181.35,0 187.35,0 193.35,-6 193.35,-12 193.35,-12 193.35,-25.08 193.35,-25.08 193.35,-31.08 187.35,-37.08 181.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="96.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/notifications/* &#45;&gt; notifications</text>
+<text xml:space="preserve" text-anchor="middle" x="96.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">user check, prefix stripped</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M374.06,-71.52C319.79,-61.35 255.7,-49.34 202.8,-39.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="203.6,-36.73 195.22,-38.01 202.57,-42.23 203.6,-36.73"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M491.48,-37.08C491.48,-37.08 229.88,-37.08 229.88,-37.08 223.88,-37.08 217.88,-31.08 217.88,-25.08 217.88,-25.08 217.88,-12 217.88,-12 217.88,-6 223.88,0 229.88,0 229.88,0 491.48,0 491.48,0 497.48,0 503.48,-6 503.48,-12 503.48,-12 503.48,-25.08 503.48,-25.08 503.48,-31.08 497.48,-37.08 491.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="360.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/admin/notifications/* &#45;&gt; notifications /admin/*</text>
+<text xml:space="preserve" text-anchor="middle" x="360.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">staff check</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M447.03,-68.58C431.96,-60.03 415.18,-50.5 400.45,-42.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="402.15,-39.88 393.81,-38.36 399.39,-44.74 402.15,-39.88"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M702.97,-37.08C702.97,-37.08 540.38,-37.08 540.38,-37.08 534.38,-37.08 528.38,-31.08 528.38,-25.08 528.38,-25.08 528.38,-12 528.38,-12 528.38,-6 534.38,0 540.38,0 540.38,0 702.97,0 702.97,0 708.97,0 714.97,-6 714.97,-12 714.97,-12 714.97,-25.08 714.97,-25.08 714.97,-31.08 708.97,-37.08 702.97,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="621.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/providers/* &#45;&gt; notifications</text>
+<text xml:space="preserve" text-anchor="middle" x="621.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unchanged, provider&#45;signed</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M534.66,-68.58C549.84,-60.03 566.75,-50.5 581.6,-42.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="582.7,-44.72 588.29,-38.36 579.95,-39.84 582.7,-44.72"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M953.85,-37.08C953.85,-37.08 751.5,-37.08 751.5,-37.08 745.5,-37.08 739.5,-31.08 739.5,-25.08 739.5,-25.08 739.5,-12 739.5,-12 739.5,-6 745.5,0 751.5,0 751.5,0 953.85,0 953.85,0 959.85,0 965.85,-6 965.85,-12 965.85,-12 965.85,-25.08 965.85,-25.08 965.85,-31.08 959.85,-37.08 953.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="852.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/* &#45;&gt; api</text>
+<text xml:space="preserve" text-anchor="middle" x="852.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(rest, graphql, mcp, links, streams)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M607.21,-69.6C654.68,-59.92 708.96,-48.85 754.38,-39.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="754.87,-42.34 762.15,-38 753.76,-36.86 754.87,-42.34"/>
+</g>
+</g>
+</svg>

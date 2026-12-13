@@ -1,0 +1,29 @@
+<svg role="img" width="967pt" height="73pt"
+ viewBox="0.00 0.00 967.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Late answers and the rule above every state: attempt 1 timed out and its booking ok-881 was cancelled then; ok-881 confirming during attempt 2 queues nothing new (cancel already queued); ok-905 confirming at 12:15 after cancellation likewise; ok-990 accepted for attempt 1 after the saga moved to attempt 2 with no booking to abandon gets cancel-booking:ok-990 queued now; the 4,000-sequence simulation asserts: never both start-cooking and release-order, refund at most once, every confirmed booking is the active/picked-up one or has a cancel queued</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 949.47,-55.08 949.47,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M224.1,-37.08C224.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 224.1,0 224.1,0 230.1,0 236.1,-6 236.1,-12 236.1,-12 236.1,-25.08 236.1,-25.08 236.1,-31.08 230.1,-37.08 224.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ok&#45;881 confirms (attempt 2)</text>
+<text xml:space="preserve" text-anchor="middle" x="118.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cancel already queued: nothing new</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M437.1,-37.08C437.1,-37.08 273,-37.08 273,-37.08 267,-37.08 261,-31.08 261,-25.08 261,-25.08 261,-12 261,-12 261,-6 267,0 273,0 273,0 437.1,0 437.1,0 443.1,0 449.1,-6 449.1,-12 449.1,-12 449.1,-25.08 449.1,-25.08 449.1,-31.08 443.1,-37.08 437.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="355.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ok&#45;905 confirms 12:15</text>
+<text xml:space="preserve" text-anchor="middle" x="355.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">after cancelled: nothing new</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M717.85,-37.08C717.85,-37.08 486.25,-37.08 486.25,-37.08 480.25,-37.08 474.25,-31.08 474.25,-25.08 474.25,-25.08 474.25,-12 474.25,-12 474.25,-6 480.25,0 486.25,0 486.25,0 717.85,0 717.85,0 723.85,0 729.85,-6 729.85,-12 729.85,-12 729.85,-25.08 729.85,-25.08 729.85,-31.08 723.85,-37.08 717.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="602.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ok&#45;990 accepted (attempt 1)</text>
+<text xml:space="preserve" text-anchor="middle" x="602.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">never abandoned: cancel queued NOW</text>
+</g>
+<g id="node4" class="node">
+<polygon fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" points="925.47,-37.08 754.62,-37.08 754.62,0 931.47,0 931.47,-31.08 925.47,-37.08"/>
+<polyline fill="none" stroke="#1f2933" stroke-width="1.3" points="925.47,-37.08 925.47,-31.08"/>
+<polyline fill="none" stroke="#1f2933" stroke-width="1.3" points="931.47,-31.08 925.47,-31.08"/>
+<text xml:space="preserve" text-anchor="middle" x="843.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">above every state:</text>
+<text xml:space="preserve" text-anchor="middle" x="843.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unused booking? cancel it</text>
+</g>
+</g>
+</svg>

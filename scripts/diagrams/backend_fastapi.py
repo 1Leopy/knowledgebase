@@ -1908,6 +1908,487 @@ def board_gap():
       old -> miss; live -> both -> swap;""", rankdir='TB')
 
 
+# ---------------------------------------------------------------- 074 observability 1
+
+def one_id_pic():
+    from backend_express import redact_fields
+    out = redact_fields({'orderId': '42', 'authorization': 'Bearer x', 'password': 'pw', 'email': 'a@b.c'})
+    assert out['orderId'] == '42' and out['authorization'] == out['password'] == out['email'] == '[hidden]'
+    hops = [('webhook', 'X-Request-Id header'), ('outbox row', 'correlationId'), ('events:orders stream', 'envelope'),
+            ('notifications', 'logs with it'), ('GetContact', 'gRPC metadata x-request-id')]
+    assert len(hops) == 5
+    nodes = '\n'.join(f'h{i} [label="{a}\\n{b}"];' for i, (a, b) in enumerate(hops))
+    graph('one-id', 'One request id, 9f1c, crosses every hop of a payment: a header on the webhook, correlationId in '
+          'the outbox and the event envelope, notifications\' logs, and gRPC metadata back to the API; one search '
+          'finds every line; and every log line is redacted (authorization, password, email become [hidden])',
+          nodes + '\n' + ' -> '.join(f'h{i}' for i in range(len(hops))) + ';\n'
+          f'search [label="search reqId = 9f1c\\nevery line, every service", fillcolor="{FILL["ok"]}"];\n'
+          f'h{len(hops) - 1} -> search [style=dashed];')
+
+
+# ---------------------------------------------------------------- 075 observability 2
+
+def cardinality_pic():
+    from backend_express import p95_of, series
+    two = ['/v2/orders/42', '/v2/orders/43']
+    assert series(two, True) == {'/v2/orders/:id'} and len(series(two, False)) == 2
+    day = [f'/v2/orders/{i}' for i in range(1, 10_001)]
+    assert len(series(day, True)) == 1 and len(series(day, False)) == 10_000
+    reqs = [40] * 940 + [2000] * 60
+    assert round(sum(reqs) / len(reqs), 1) == 157.6 and p95_of(reqs) == 2000
+    graph('cardinality', 'Route label is the pattern (request.scope route), not the URL: two order urls make one '
+          'series, a day of 10,000 orders makes 10,000 series that never go away; and of 1,000 requests (940 at '
+          '40 ms, 60 at 2 s) the average is about 158 ms while the p95 is 2 s, so percentiles, not averages',
+          f"""
+      r [label="GET /v2/orders/42\\nGET /v2/orders/43", fillcolor="{FILL['client']}"];
+      good [label="route=/v2/orders/:id\\n(pattern from scope) 1 series", fillcolor="{FILL['ok']}"];
+      bad [label="real URL as label\\n2 series now, 10,000/day", fillcolor="{FILL['bad']}"];
+      pc [label="940 x 40 ms + 60 x 2000 ms\\navg 157.6 ms, p95 2000 ms", fillcolor="{FILL['cache']}"];
+      r -> good; r -> bad;""", rankdir='TB')
+
+
+# ---------------------------------------------------------------- 076 observability 3
+
+def trace_pic():
+    from backend_express import TRACE
+    for name, (total, kids) in TRACE.items():
+        assert sum(kids.values()) <= total, name
+    slow = max(((k, v) for _, (_, ks) in TRACE.items() for k, v in ks.items()), key=lambda kv: kv[1])
+    assert slow == ('email POST', 398)
+    graph('trace', 'One payment\'s trace: the webhook 48 ms in the API (Postgres 12 ms of it), the relay 3 ms, and '
+          'handling order.paid in notifications 412 ms, of which GetContact 6 ms, GetDish 3 ms and the email '
+          'provider POST 398 ms, the slow step; traceparent crosses HTTP and gRPC automatically, and is carried '
+          'by hand in the outbox envelope across the stream', f"""
+      w [label="POST /webhooks/paystack  [api]  48 ms\\npg 2 ms, transaction 9 ms, redis 1 ms"];
+      r [label="outbox relay: publish order.paid  [api-worker]  3 ms"];
+      h [label="handle order.paid  [notifications]  412 ms", fillcolor="{FILL['lb']}"];
+      e [label="POST email-provider  398 ms\\nthere it is", fillcolor="{FILL['bad']}"];
+      w -> r -> h -> e;""", rankdir='TB')
+
+
+# ---------------------------------------------------------------- 077 profiling
+
+def loop_block_pic():
+    from backend_express import minute_waits, p95_of
+    w = minute_waits(3, 3)
+    assert len(w) == 3000 and sum(1 for x in w if x > 0.002 + 1e-9) == 450
+    assert round(p95_of(w, 0.5), 3) == 0.002 and round(p95_of(w), 2) == 2.0 and round(p95_of(w, 0.99), 1) == 2.8
+    once = minute_waits(3, 1)
+    assert round(p95_of(once), 3) == 0.002
+    graph('loop-block', 'One minute of menu requests at 50 a second while a 3 s report runs three times: 450 of '
+          '3,000 requests arrive during a run and wait for the rest of it; the median stays 2 ms, the p95 becomes '
+          '2 s and the p99 2.8 s; one run a minute (150 of 3,000 = 5%) lets the p95 just escape while the p99 shows it; '
+          'in Python one blocked loop stalls every awaiter on the single event loop', f"""
+      a [label="report runs 3 s\\n150 wait", fillcolor="{FILL['bad']}"];
+      b [label="17 s free:\\nmenu answers in 2 ms", fillcolor="{FILL['ok']}"];
+      c [label="report again: 150 wait", fillcolor="{FILL['bad']}"];
+      r [label="450 of 3,000 waited (15%)\\nmedian 2 ms, p95 2 s, p99 2.8 s", fillcolor="{FILL['cache']}"];
+      a -> b -> c -> r;""")
+
+
+def heap_leak_pic():
+    rate, leak_kb, per_hour_reconnects = 300, 50, 1
+    assert rate * leak_kb == 15_000                        # KB per hour
+    assert 15 * 8 == 120                                   # MB in 8 hours
+    assert round(512 / 15, 1) == 34.1
+    graph('heap-leak', 'Used heap over 8 hours: a healthy process saws and always comes back down; with 300 '
+          'reconnects an hour each leaking about 50 KB (an unsubscribed listener holding a dead response), the '
+          'floor climbs 300 x 50 KB = 15 MB an hour, 15 x 8 = 120 MB in 8 hours, and a 512 MB container dies '
+          'about 34 hours after starting; watch the floor (min over time), and find retainers with tracemalloc snapshots',
+          f"""
+      h [label="healthy: sawtooth 90-130 MB\\nalways returns down", fillcolor="{FILL['ok']}"];
+      l [label="leaking: floor +15 MB/h\\n120 MB in 8 h", fillcolor="{FILL['bad']}"];
+      die [label="512 MB container:\\nkilled ~34 h after start", fillcolor="{FILL['cache']}"];
+      h -> l [style=invis]; l -> die;""")
+
+
+# ---------------------------------------------------------------- 078 load testing 1
+
+def lunch_shape_pic():
+    from backend_express import LUNCH, lunch_total
+    assert lunch_total(LUNCH) == 66_000
+    assert 40 / 4 == 10
+    graph('lunch-shape', 'The lunch-rush test as an arrival rate: visits a second rise 0 to 40 over 10 minutes, hold '
+          '40 for 20 minutes, fall over 5; total 40 x 1200 + (10 min ramp avg 20 x 600) + (5 min down avg 20 x 300) '
+          '= 66,000 visits; at 40 visits/s with 1 in 4 ordering, 40 / 4 = 10 orders a second at the peak; each visit '
+          'lasts ~12 s so ~480 VUs are in flight (40 x 12)', f"""
+      rise [label="0 -> 40/s over 10 min\\n(600 s, avg 20)"];
+      hold [label="40/s for 20 min\\n(1200 s)"];
+      fall [label="40 -> 0 over 5 min\\n(300 s, avg 20)", fillcolor="{FILL['cache']}"];
+      tot [label="66,000 visits\\npeak 10 orders/s", fillcolor="{FILL['ok']}"];
+      rise -> hold -> fall -> tot;""")
+
+
+# ---------------------------------------------------------------- 079 load testing 2
+
+def spike_pic():
+    from backend_express import queue_after, spike
+    assert spike(200, 40, 400, 30) == (6000, 0, 37.5, 30.0)
+    assert spike(200, 40, 400, 30, shed_at=200) == (200, 5800, 1.25, 1.0)
+    assert queue_after(100, 80, 120) == 2400 and queue_after(120, 80, 120) == 4800
+    graph('spike', 'A promotion brings 400 requests a second for 30 s to a server that does 200: queued, (400 - 200) '
+          'x 30 = 6,000 waiting, last waited 30 s, 37.5 s to recover at 40 a second; shedding at 1 s of queue keeps '
+          '200 waiting, refuses 5,800 at once with 503 and Retry-After, recovers in 1.25 s; logins cliff the same '
+          'way at 80 hashes/s (4 workers / 0.05 s), queue 2,400 at 100/s', f"""
+      sp [label="spike 400/s x 30 s\\ncapacity 200/s, normal 40/s", fillcolor="{FILL['client']}"];
+      qd [label="queue all:\\n6,000 wait, 37.5 s recover", fillcolor="{FILL['bad']}"];
+      sh [label="shed past 1 s:\\n5,800 x 503, 1.25 s recover", fillcolor="{FILL['ok']}"];
+      sp -> qd; sp -> sh;""")
+
+
+# ---------------------------------------------------------------- 080 SLOs 1
+
+def error_budget_pic():
+    from backend_express import PERIOD_H, budget_used
+    budget = round(60_000 * (1 - 0.995))
+    assert budget == 300 and round(0.05 / 0.005, 6) == 10 and PERIOD_H / 10 == 72
+    assert [round(budget_used(b, h), 3) for b, h in [(14.4, 1), (6, 6), (1, 72)]] == [0.02, 0.05, 0.1]
+    assert PERIOD_H / 14.4 == 50 and (1 / 5) / 0.005 == 40
+    graph('error-budget', '30 days (720 h), about 60,000 orders, SLO 99.5%: budget 0.005 x 60,000 = 300 bad orders; '
+          '5% failing is burn 0.05 / 0.005 = 10, gone in 720 / 10 = 72 h; alerts: burn 14.4 x 1 h spends '
+          '14.4 x 1 / 720 = 2% (page), 6 x 6 h spends 5% (page), 1 x 72 h spends 10% (ticket), each with a short '
+          'window still burning and a minimum count (1 failure in 5 night orders is a burn of 40, so counts matter)',
+          f"""
+      o [label="60,000 orders / 30 days", fillcolor="{FILL['client']}"];
+      b [label="budget: 300 bad orders", fillcolor="{FILL['cache']}"];
+      r [label="5% failing: burn 10\\ngone in 72 h", fillcolor="{FILL['bad']}"];
+      a [label="14.4x1h=2% page\\n6x6h=5% page\\n1x72h=10% ticket"];
+      o -> b -> r; r -> a;""")
+
+
+# ---------------------------------------------------------------- 081 chaos 2
+
+def toxiproxy_pic():
+    cap = lambda trips, ms: round(10 / (trips * ms / 1000), 2)
+    assert cap(5, 10) == 200.0 and cap(5, 110) == 18.18 and cap(5, 210) == 9.52
+    graph('toxiproxy', 'Toxiproxy between the API and each dependency, driven by an httpx chaos script: Paystack '
+          'latency 5 s never trips a failure-counting breaker (deadline must become 2 s and timeouts must count); '
+          'Postgres +200 ms per trip cuts pool capacity 10 conns / (5 x 0.21 s) = 9.52 orders/s, below the rush\'s '
+          '10, so the queue grows without limit (fix: 2 s acquire timeout, fewer round trips); a hanging cache '
+          'makes every request pay its 200 ms timeout before falling through (fix: breaker around the cache); '
+          'notifications stopped loses nothing (outbox + stream wait) but needs a consumer-lag gauge to alert', f"""
+      api [label="api (load env)\\npoints at proxies", fillcolor="{FILL['client']}"];
+      px [label="toxiproxy\\nlatency / timeout / cut presets", fillcolor="{FILL['lb']}"];
+      pg [label="postgres via :25432\\n+200 ms: 9.52 orders/s"];
+      ps [label="fake paystack via :24010\\n5 s latency, 2 s deadline fix"];
+      cr [label="cache redis via :26379\\nhang: breaker fix"];
+      api -> px; px -> pg; px -> ps; px -> cr;""")
+
+
+# ---------------------------------------------------------------- 082 breaking it 1
+
+def reset_rules_pic():
+    from backend_express import reset_model
+    got = reset_model([0, 5, 10, 15], [(0, 12), (2, 45), (2, 20), (3, 16)])
+    assert got == ['replaced', 'expired', 'works', 'never sent']
+    graph('reset-rules', 'Reset links at 12:00, 12:05, 12:10, 12:15 (at most 3 sent an hour, each replaces older '
+          'unused ones, 30-minute expiry, one use): the 12:00 link clicked at 12:12 is replaced; the 12:10 link '
+          'works at 12:20 and would be expired at 12:45; the 12:15 request still answers 202 but sends nothing',
+          f"""
+      r [label="asked: 12:00, 12:05, 12:10, 12:15", fillcolor="{FILL['client']}"];
+      a [label="12:00 link at 12:12:\\nreplaced", fillcolor="{FILL['bad']}"];
+      b [label="12:10 link at 12:20:\\nworks, once", fillcolor="{FILL['ok']}"];
+      c [label="12:10 link at 12:45:\\nexpired (30 min)"];
+      d [label="12:15 request (4th):\\nsame 202, nothing sent", fillcolor="{FILL['cache']}"];
+      r -> a; r -> b; r -> c; r -> d;""", rankdir='TB')
+
+
+def session_end_pic():
+    from backend_express import token_ok
+    assert token_ok(3, 3, False) and not token_ok(3, 4, False) and token_ok(4, 4, False)
+    assert 15 - 2 == 13
+    graph('session-end', 'Token version: login at 11:58 mints tv 3 valid to 12:13; logout at 12:00 bumps the user to '
+          'tv 4 (Redis tv:<id> written, DB authoritative); without a check the copied token works 15 - 2 = 13 more '
+          'minutes; with the check (current_user in Depends chain + gateway) it is refused at once with 401 '
+          'session-ended; a fresh login mints tv 4 and works', f"""
+      l [label="11:58 login\\ntoken tv 3 until 12:13", fillcolor="{FILL['client']}"];
+      o [label="12:00 logout / reset / delete\\ntv 3 -> 4"];
+      w [label="no check: copied token\\nworks 13 more min", fillcolor="{FILL['bad']}"];
+      c [label="with check: 401 at once\\n(session-ended)", fillcolor="{FILL['ok']}"];
+      n [label="new login: tv 4 works"];
+      l -> o; o -> w; o -> c; o -> n;""")
+
+
+# ---------------------------------------------------------------- 083 breaking it 2
+
+def scenario_results_pic():
+    from backend_express import RESULTS_2, SCENARIOS
+    assert set(RESULTS_2) == set(SCENARIOS['part 2'])
+    gaps = {k: v for k, v in RESULTS_2.items() if v}
+    held = [k for k, v in RESULTS_2.items() if not v]
+    assert (len(gaps), len(held)) == (3, 11)
+    fastapi_notes = {k: v for k, v in gaps.items()}
+    fastapi_notes['missing or invalid URLs'] = 'FastAPI int path param: 422, not a 500 (route declares int)'
+    g = '\\n'.join(f'{k}: {v}' for k, v in fastapi_notes.items())
+    h = '\\n'.join(held)
+    graph('scenario-results', 'Breaking It 2\'s 14 scenarios on their first run: 11 defences held (empty forms, file '
+          'type and size, long text doors (422 field vs 413 body), empty states, double taps, refresh mid-payment, '
+          'disconnects, error records, private data, backup restore) and 3 found a gap: an over-long id reaching '
+          'Postgres, the gateway\'s missing request timeouts, and no signup email; in FastAPI an int-declared path '
+          'param turns the over-long id into a 422 at the router, taught honestly rather than copied', f"""
+      a [label="held on the first run (11)\\n{h}", fillcolor="{FILL['ok']}"];
+      b [label="found a gap (3)\\n{g}", fillcolor="{FILL['bad']}"];
+      a -> b [style=invis];""")
+
+
+# ---------------------------------------------------------------- 084 prod config 1
+
+def health_pic():
+    from backend_express import SHUTDOWN_WAIT_S, health_answers, load_config
+    cases = [('all up', (True, True, True)), ('Postgres down', (False, True, True)),
+             ('queue Redis down', (True, False, True)), ('cache Redis down', (True, True, False))]
+    got = {name: health_answers(*c) for name, c in cases}
+    assert got == {'all up': (200, 200), 'Postgres down': (200, 503), 'queue Redis down': (200, 503),
+                   'cache Redis down': (200, 200)}
+    assert health_answers(True, True, True, shutting_down=True) == (200, 503)
+    issues = load_config({'NODE_ENV': 'production', 'PAYSTACK_SECRET_KEY': 'sk_test_x'})
+    assert [n for n, _ in issues] == ['JWT_SECRET', 'PAYSTACK_SECRET_KEY']
+    rows = ''.join(f'<tr><td align="left">{n}</td><td>{l}</td><td bgcolor="{FILL["ok"] if r == 200 else FILL["bad"]}">{r}</td></tr>'
+                   for n, (l, r) in list(got.items()) + [('shutting down', health_answers(True, True, True, True))])
+    graph('health', f'Liveness stays 200 whatever dependencies do; readiness 503 when Postgres or queue Redis down or '
+          f'shutting down, 200 when only cache Redis down; config problems refuse startup by name (never values); '
+          f'polite shutdown waits {SHUTDOWN_WAIT_S} s after ready flips before draining', f"""
+      t [shape=plaintext, style="", label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="6">
+        <tr><td><b>what is wrong</b></td><td><b>/livez</b></td><td><b>/readyz</b></td></tr>{rows}
+        <tr><td colspan="3">live fails: restart it. ready fails: no traffic. shutdown waits {SHUTDOWN_WAIT_S} s.</td></tr></table>>];""")
+
+
+# ---------------------------------------------------------------- 085 prod config 2
+
+def db_users_pic():
+    from backend_express import ROLES, docker_cache, rebuilt
+    assert 'DROP' not in ROLES['mama_put_app']['mama_put'] and 'mama_put' not in ROLES['notifications']
+    verbatim = rebuilt({'package.json'})
+    assert verbatim[0] == 'COPY package.json files'
+    graph('db-users', 'Three database users: migrator owns mama_put and runs migrations as their own step; '
+          'mama_put_app (API + worker) can only SELECT/INSERT/UPDATE/DELETE rows via default privileges, never '
+          'CREATE/DROP/ALTER; notifications owns its own database and cannot connect to mama_put at all; in Python '
+          'the image is multi-stage uv-based (deps stage copies pyproject/lock first for cache, final slim runs '
+          'non-root via exec-form CMD)',
+          f"""
+      m [label="migrator\\nCREATE ALTER DROP\\n(migrations only)", fillcolor="{FILL['cache']}"];
+      a [label="mama_put_app\\nrows only, no DDL", fillcolor="{FILL['ok']}"];
+      n [label="notifications\\nowns its own DB"];
+      d1 [label="mama_put", shape=cylinder, fillcolor="{FILL['db']}"];
+      d2 [label="mama_put_notifications", shape=cylinder, fillcolor="{FILL['db']}"];
+      m -> d1 [label="owns"]; a -> d1 [label="rows only"]; n -> d2 [label="owns"];
+      n -> d1 [label="cannot connect", style=dotted, color="#dc2626", fontcolor="#dc2626"];""")
+
+
+# ---------------------------------------------------------------- 086 prod config 3
+
+def compose_pic():
+    graph('compose', 'The whole system in Compose: postgres healthy, then one-shot migrate (as migrator) exits 0, '
+          'then api and worker start (app user, never migrator); notifications and the gateway service are in the '
+          'file too; only the gateway\'s port (127.0.0.1:8080) and the Jaeger/Prometheus dashboards are published — '
+          'API, Postgres, both Redis servers, gRPC 50051 and metrics stay on the internal network; Caddy later '
+          'fronts the gateway alone on 443', f"""
+      pg [label="postgres:17\\nhealthy checkpoint", fillcolor="{FILL['db']}"];
+      mig [label="migrate (one-shot)\\nas migrator, exits 0"];
+      api [label="api + worker\\n(app user)"];
+      notif [label="notifications"];
+      gw [label="gateway 127.0.0.1:8080\\n(the one door)", fillcolor="{FILL['lb']}"];
+      pg -> mig -> api; api -> gw; notif -> gw;""", rankdir='TB')
+
+
+def redact_pic():
+    from backend_express import redact_fields
+    out = redact_fields({'orderId': '42', 'result': 'paid', 'req': {'headers': {'authorization': 'Bearer eyJ...'}},
+                         'user': {'password': 'x', 'email': 'ada@test.example'}})
+    assert out['orderId'] == '42' and out['result'] == 'paid'
+    assert out['req']['headers']['authorization'] == out['user']['password'] == out['user']['email'] == '[hidden]'
+    graph('redact', 'A log call with an order id, a result, an authorization header, a password and an email; the '
+          'line that comes out is one line of JSON with time, level, service and reqId added, the id and result '
+          'kept, and the three secrets replaced with [hidden] by the redacting filter', f"""
+      call [label="logger.info(orderId=42, result=paid,\\nauthorization, password, email)", fillcolor="{FILL['client']}"];
+      lg [label="dictConfig JSON formatter\\n+ RedactingFilter", fillcolor="{FILL['lb']}"];
+      line [label="JSON line: time, level, service, reqId,\\norderId 42, result paid,\\nsecrets: [hidden]", fillcolor="{FILL['ok']}"];
+      out [label="stdout\\n(the platform collects it)", fillcolor="{FILL['cache']}"];
+      call -> lg -> line -> out;""", rankdir='TB')
+
+
+# ---------------------------------------------------------------- 087 scaling out 1
+
+def lb_sick_pic():
+    from backend_express import lb_pick
+    rr, lif = lb_pick('round robin'), lb_pick('least in-flight')
+    assert rr == [334, 333, 333] and lif == [500, 5, 495]
+    assert lb_pick('round robin', n=600)[1] == 200
+    graph('lb-sick', '1,000 requests in 10 s to three copies, copy 2 sick and taking 2 s per answer: round robin '
+          'sends 333 customers to the sick copy; least-in-flight (counters mutated only between awaits, no lock on '
+          'one loop) sends 5; the gateway finds copies by asyncio DNS every 5 s and checks /readyz every 2 s',
+          f"""
+      rr_ [label="round robin:\\n333 wait 2 s", fillcolor="{FILL['bad']}"];
+      lif [label="least in-flight:\\n5 wait 2 s", fillcolor="{FILL['ok']}"];
+      note [label="DNS (getaddrinfo, 5 s) + /readyz (2 s)\\ncounts mutate between awaits only"];
+      rr_ -> note; lif -> note;""")
+
+
+# ---------------------------------------------------------------- 088 scaling out 2
+
+def pg_budget_pic():
+    from backend_express import OTHER_POOLS, PG_MAX, PG_RESERVED, POOL, pg_budget
+    usable = PG_MAX - PG_RESERVED
+    assert POOL == 10 and pg_budget(3) == 50 and pg_budget(3) <= usable
+    max_copies = (usable - sum(OTHER_POOLS.values())) // POOL
+    assert max_copies == 7 and pg_budget(8) == 100 > usable
+    graph('pg-budget', 'This stack\'s connection budget, recomputed from its actual pools: API copies x 10 '
+          '(asyncpg max_size from batch 2), worker 10, notifications 10 (own DB, same server), gateway 0 Postgres '
+          'connections; Postgres allows 100, keeps 3 for superuser, so 97 usable: 3 copies use 30 + 20 = 50, seven '
+          'copies 90, an eighth needs 100 > 97 and can never connect; alert at 80% of 100', f"""
+      a [label="3 API copies x 10\\n+ worker 10 + notifications 10\\n= 50 connections", fillcolor="{FILL['ok']}"];
+      b [label="7 copies: 90 of 97\\nno room for your psql"];
+      c [label="8 copies: 100 > 97\\npool cannot connect", fillcolor="{FILL['bad']}"];
+      a -> b -> c;""")
+
+
+# ---------------------------------------------------------------- 089 replicas 1
+
+def replica_route_pic():
+    from backend_express import FRESH_S, LAG_LIMIT_S, read_from
+    assert read_from(None, 0.3) == 'replica'
+    assert read_from(0.1, 0.3) == 'primary'
+    assert read_from(6, 0.3) == 'replica'
+    assert read_from(None, 7) == 'primary'
+    assert read_from(None, 0.1, route_ok_for_replica=False) == 'primary'
+    assert LAG_LIMIT_S <= FRESH_S
+    graph('replica-route', 'Where a read goes: writes and primary-only routes (token version, idempotency, payment '
+          'decisions, anything transactional) always primary; a customer who wrote within 5 s (fresh:<user> key) '
+          'reads primary; replica lag >= 5 s or a failed probe sends everything primary; otherwise the replica '
+          'answers, lag gauged every 2 s from pg_last_wal_replay positions on a dedicated probe query', f"""
+      w [label="writes + primary-only reads\\nalways primary", fillcolor="{FILL['lb']}"];
+      f [label="fresh:<user> set (5 s)\\n-> primary", fillcolor="{FILL['cache']}"];
+      lag [label="lag >= 5 s or probe fails\\n-> primary (gauge alerts)"];
+      r [label="otherwise: replica", fillcolor="{FILL['ok']}"];
+      w -> r [style=invis]; f -> r [style=dotted]; lag -> r [style=dotted];""", rankdir='TB')
+
+
+# ---------------------------------------------------------------- 090 partitioning 2
+
+def partition_prune_pic():
+    from backend_express import months_touched
+    from datetime import date
+    today = date(2027, 6, 10)
+    assert months_touched(today, 7) == ['2027_06']
+    assert months_touched(today, 30) == ['2027_05', '2027_06']
+    assert months_touched(today, 90) == ['2027_03', '2027_04', '2027_05', '2027_06']
+    graph('partition-prune', 'On 10 June 2027 a replay of the last 7 days reads only outbox_2027_06; the last 30 '
+          'days read May and June; a by-id lookup with no occurred_at condition reads every partition; months are '
+          'made ahead by a daily timetable job and detached after 90 days once fully published (DETACH '
+          'CONCURRENTLY on a dedicated connection, never inside a transaction)', f"""
+      a [label="last 7 days\\n2027_06 only", fillcolor="{FILL['ok']}"];
+      b [label="last 30 days\\n2027_05 + 2027_06"];
+      c [label="no date condition\\nevery partition", fillcolor="{FILL['bad']}"];
+      j [label="daily job 03:00 Lagos:\\nmake next month, detach old"];
+      a -> j [style=invis]; b -> j [style=invis]; c -> j [style=invis];""")
+
+
+# ---------------------------------------------------------------- 091 CI 1
+
+def ci_pipeline_pic():
+    graph('ci-pipeline', 'Every pull request and push to main runs the check job with read-only permissions (ruff, '
+          'compileall, both services\' test scripts against real Postgres/Redis service containers, OpenAPI diff, '
+          'uv audit); only on main after check passes do images build in parallel (api, notifications, gateway) '
+          'tagged by commit sha, never latest; the deploy job (093) runs only from the production environment',
+          f"""
+      pr [label="pull request / push to main", fillcolor="{FILL['client']}"];
+      chk [label="check job (read-only)\\nruff + compileall, fast tests,\\nintegration vs real PG/Redis,\\nOpenAPI diff, uv audit"];
+      img [label="images job (main only)\\nmatrix build, tagged by sha\\npackages: write"];
+      dep [label="deploy job (093)\\nproduction environment"];
+      pr -> chk -> img -> dep;""")
+
+
+# ---------------------------------------------------------------- 092 DNS/TLS
+
+def ttl_move_pic():
+    from datetime import date, timedelta
+    old_ttl, new_ttl = 3600, 300
+    assert 26 * 3600 >= old_ttl
+    assert 10 - 7200 // 3600 == 8
+    issued, exp = date(2026, 12, 14), date(2026, 12, 14) + timedelta(days=90)
+    renew = exp - timedelta(days=30)
+    assert exp == date(2027, 3, 14) and renew == date(2027, 2, 12)
+    graph('ttl-move', 'Moving servers safely: lower TTL 3,600 -> 300 a day before (every cached long answer expires), '
+          'change the A record, at most 300 s of phones still reach the old server which keeps serving until quiet; '
+          'certificates: Caddy HTTP-01 on port 80, issued 14 Dec 2026, expires 14 Mar 2027 (90 days), renews at '
+          '30 days left (12 Feb), alert under 14 days left; DNS-only records (no proxy hop) keep hops honest',
+          f"""
+      a [label="day before:\\nTTL 3600 -> 300", fillcolor="{FILL['client']}"];
+      b [label="move day:\\nA record -> new server"];
+      c [label="<= 300 s stale\\nold server still serving"];
+      d [label="old log quiet:\\nretire, TTL back to 3600", fillcolor="{FILL['ok']}"];
+      cert [label="cert issued 14 Dec 2026\\nrenew 12 Feb (30 d left)\\nexpire 14 Mar 2027"];
+      a -> b -> c -> d; d -> cert [style=dashed];""")
+
+
+# ---------------------------------------------------------------- 093 CI 2
+
+def production_server_pic():
+    graph('production', 'The production server: firewall admits 22/80/443; Caddy (443, cert-manager-free ACME HTTP-01) '
+          'proxies gateway x2 with /readyz health checks every 2 s; gateways proxy to three API copies and '
+          'notifications; only Caddy publishes ports, everything else is internal-network only; hops: Caddy is 1 '
+          'proxy for the gateway, 2 for the API (TRUST_PROXY_HOPS)', f"""
+      net_ [label="internet\\n443 (80 -> https)"];
+      cad [label="Caddy :443\\ncertificates self-renew", fillcolor="{FILL['lb']}"];
+      gw [label="gateway x2\\nhttp://gateway:8080"];
+      api [label="api x3 (8000) + worker\\nnotifications (8100)", fillcolor="{FILL['svc']}"];
+      db [label="postgres + replica\\nredis x2 (internal only)", shape=cylinder, fillcolor="{FILL['db']}"];
+      net_ -> cad -> gw -> api -> db;""")
+
+
+# ---------------------------------------------------------------- 094 CI 3
+
+def expand_contract_pic():
+    graph('expand-contract', 'Renaming dishes.name to dishes.title in three deploys: expand (add title, copy, new '
+          'code writes both and reads title, old code unaffected), move over (stop writing name once all copies are '
+          'new), contract (drop name); in Python the compiler-visible version is the Pydantic models on both copies '
+          'during the window (v1+v2 schemas simultaneously importable), and rollback is an older image tag, migrations roll forward',
+          f"""
+      d1 [label="deploy 1 expand:\\nname + title\\nnew writes both, reads title", fillcolor="{FILL['ok']}"];
+      d2 [label="deploy 2 move over:\\nstop writing name"];
+      d3 [label="deploy 3 contract:\\ndrop name", fillcolor="{FILL['cache']}"];
+      d1 -> d2 -> d3;""", rankdir='TB')
+
+
+# ---------------------------------------------------------------- 095 K8s/Terraform 1
+
+def tf_plan_pic():
+    from backend_express import TF_RESOURCES
+    total = sum(TF_RESOURCES.values())
+    assert total == 17 and TF_RESOURCES['hcloud_server'] == 5
+    graph('tf-plan', 'What the Terraform files describe: an SSH key, one private network, two firewalls (SSH and the '
+          'Kubernetes API from your address only), five servers (three cluster nodes, two data servers), a load '
+          'balancer on the private network sending ports 80 and 443 to the nodes, and DNS A and AAAA records for '
+          'api: 17 resources in all, with state in a locked S3/R2 bucket; plan is reviewed on every PR, applied '
+          'only from an approved saved plan', f"""
+      dns [label="DNS api A+AAAA -> load balancer", fillcolor="{FILL['client']}"];
+      lb [label="load balancer :80 :443\\nprivate network, PROXY protocol", fillcolor="{FILL['lb']}"];
+      k [label="3 k3s nodes (servers)\\npublic: 22 + 6443 from you only"];
+      d [label="2 data servers\\nPostgres primary+replica, Redis, MinIO", shape=cylinder, fillcolor="{FILL['db']}"];
+      dns -> lb -> k -> d [label="10.0.1.0/24"];""")
+
+
+# ---------------------------------------------------------------- 096 K8s/Terraform 2
+
+def k8s_rolling_pic():
+    from backend_express import PRESTOP_S, APP_DEADLINE_S, K8S_GRACE_S, rolling_steps
+    steps = rolling_steps(3, 1, 0)
+    assert steps == [(3, 0), (3, 1), (2, 1), (2, 2), (1, 2), (1, 3), (0, 3)]
+    assert min(o + n for o, n in steps) == 3 and max(o + n for o, n in steps) == 4
+    q = rolling_steps(4, 1, 0)
+    assert min(o + n for o, n in q) == 4 and max(o + n for o, n in q) == 5
+    assert PRESTOP_S + APP_DEADLINE_S < K8S_GRACE_S and 10 + 25 > K8S_GRACE_S
+    label = '\\n'.join(f'old {o} / new {n} ({o + n} ready)' for o, n in steps)
+    graph('k8s-rolling', 'Rolling update with 3 replicas, maxSurge 1, maxUnavailable 0: never fewer than 3 ready, '
+          'never more than 4 pods; pod stop: preStop sleeps 5 s (gateway DNS re-read), then SIGTERM drain with its '
+          '20 s deadline: 5 + 20 = 25 s inside the 30 s grace; a 10 s + 25 s pairing would be killed at 30 s',
+          f"""
+      s [label="{label}", fillcolor="{FILL['client']}", fontname="monospace"];
+      r [label="surge 1: at most 4 pods\\nunavailable 0: never under 3", fillcolor="{FILL['ok']}"];
+      p [label="pod stop: 5 s preStop + 20 s drain\\n= 25 s < 30 s grace", fillcolor="{FILL['cache']}"];
+      s -> r; s -> p [style=dashed];""")
+
+
 if __name__ == '__main__':
     setup()
     four_layers()
@@ -1933,6 +2414,11 @@ if __name__ == '__main__':
     ws_upgrade(); chat_seq(); chat_bus(); chat_gap(); backpressure()
     consumer_groups(); quiet_hours_pic(); rabbit_retries(); kafka_partitions(); in_flight_pic()
     breaker_pic(); service_token(); gateway_routes(); saga_states(); saga_late(); board_versions(); board_gap()
+    redact_pic(); one_id_pic(); cardinality_pic(); trace_pic(); loop_block_pic(); heap_leak_pic(); lunch_shape_pic()
+    spike_pic(); error_budget_pic(); toxiproxy_pic(); reset_rules_pic(); session_end_pic(); scenario_results_pic()
+    health_pic(); db_users_pic(); compose_pic()
+    lb_sick_pic(); pg_budget_pic(); replica_route_pic(); partition_prune_pic(); ci_pipeline_pic(); ttl_move_pic()
+    production_server_pic(); expand_contract_pic(); tf_plan_pic(); k8s_rolling_pic()
     graphql_doors(); dataloader_pic(); grpc_call(); grpc_status(); mcp_roles()
     mcp_stateless(); mcp_login(); quote_confirm(); blast_radius(); service_split(); outbox_pic()
     validation_door()

@@ -1,0 +1,57 @@
+<svg role="img" width="673pt" height="259pt"
+ viewBox="0.00 0.00 673.00 259.00" xmlns="http://www.w3.org/2000/svg">
+<title>mama-put.orders has 6 partitions keyed by order id (same key, same partition, in order); 2 consumer copies get 3 partitions each, 4 copies get 2, 2, 1 and 1, 7 copies leave one idle; retrying in place keeps order but one stuck message blocks its partition, so after 5 tries in about 15 s it dead-letters and the partition moves on</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 241.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-241.08 655.3,-241.08 655.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M162.6,-130.08C162.6,-130.08 12,-130.08 12,-130.08 6,-130.08 0,-124.08 0,-118.08 0,-118.08 0,-105 0,-105 0,-99 6,-93 12,-93 12,-93 162.6,-93 162.6,-93 168.6,-93 174.6,-99 174.6,-105 174.6,-105 174.6,-118.08 174.6,-118.08 174.6,-124.08 168.6,-130.08 162.6,-130.08"/>
+<text xml:space="preserve" text-anchor="middle" x="87.3" y="-112.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">topic mama&#45;put.orders</text>
+<text xml:space="preserve" text-anchor="middle" x="87.3" y="-99.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 partitions, key = order id</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M399.2,-223.08C399.2,-223.08 218.6,-223.08 218.6,-223.08 212.6,-223.08 206.6,-217.08 206.6,-211.08 206.6,-211.08 206.6,-198 206.6,-198 206.6,-192 212.6,-186 218.6,-186 218.6,-186 399.2,-186 399.2,-186 405.2,-186 411.2,-192 411.2,-198 411.2,-198 411.2,-211.08 411.2,-211.08 411.2,-217.08 405.2,-223.08 399.2,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order 42: paid, ready, collected</text>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same partition, in order</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M120.66,-130.59C144.01,-143.82 176.57,-161.2 206.6,-173.54 214.22,-176.67 222.28,-179.66 230.38,-182.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="229.27,-185.03 237.74,-184.92 231.05,-179.72 229.27,-185.03"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M332.82,-161.08C332.82,-161.08 284.97,-161.08 284.97,-161.08 278.97,-161.08 272.97,-155.08 272.97,-149.08 272.97,-149.08 272.97,-136 272.97,-136 272.97,-130 278.97,-124 284.97,-124 284.97,-124 332.82,-124 332.82,-124 338.82,-124 344.82,-130 344.82,-136 344.82,-136 344.82,-149.08 344.82,-149.08 344.82,-155.08 338.82,-161.08 332.82,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 copies</text>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 + 3</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M175.09,-123.79C205.28,-128.05 237.9,-132.66 263.26,-136.24"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="262.79,-139 271.1,-137.35 263.57,-133.45 262.79,-139"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M345.2,-99.08C345.2,-99.08 272.6,-99.08 272.6,-99.08 266.6,-99.08 260.6,-93.08 260.6,-87.08 260.6,-87.08 260.6,-74 260.6,-74 260.6,-68 266.6,-62 272.6,-62 272.6,-62 345.2,-62 345.2,-62 351.2,-62 357.2,-68 357.2,-74 357.2,-74 357.2,-87.08 357.2,-87.08 357.2,-93.08 351.2,-99.08 345.2,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 copies</text>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 + 2 + 1 + 1</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M175.09,-99.29C200.59,-95.69 227.82,-91.84 250.95,-88.58"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="251.23,-91.37 258.76,-87.48 250.45,-85.82 251.23,-91.37"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M347.82,-37.08C347.82,-37.08 269.97,-37.08 269.97,-37.08 263.97,-37.08 257.97,-31.08 257.97,-25.08 257.97,-25.08 257.97,-12 257.97,-12 257.97,-6 263.97,0 269.97,0 269.97,0 347.82,0 347.82,0 353.82,0 359.82,-6 359.82,-12 359.82,-12 359.82,-25.08 359.82,-25.08 359.82,-31.08 353.82,-37.08 347.82,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">7 copies</text>
+<text xml:space="preserve" text-anchor="middle" x="308.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 each, 1 idle</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M120.66,-92.49C144.01,-79.26 176.57,-61.88 206.6,-49.54 219.93,-44.06 234.58,-39.04 248.51,-34.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="249.25,-37.4 256.08,-32.39 247.62,-32.04 249.25,-37.4"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M625.3,-223.08C625.3,-223.08 455.2,-223.08 455.2,-223.08 449.2,-223.08 443.2,-217.08 443.2,-211.08 443.2,-211.08 443.2,-198 443.2,-198 443.2,-192 449.2,-186 455.2,-186 455.2,-186 625.3,-186 625.3,-186 631.3,-186 637.3,-192 637.3,-198 637.3,-198 637.3,-211.08 637.3,-211.08 637.3,-217.08 631.3,-223.08 625.3,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="540.25" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stuck head message:</text>
+<text xml:space="preserve" text-anchor="middle" x="540.25" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 tries ~15 s, then dead topic</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M411.83,-204.54C419.07,-204.54 426.37,-204.54 433.62,-204.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="433.26,-207.34 441.26,-204.54 433.26,-201.74 433.26,-207.34"/>
+</g>
+</g>
+</svg>

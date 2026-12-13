@@ -1,0 +1,57 @@
+<svg role="img" width="444pt" height="321pt"
+ viewBox="0.00 0.00 444.00 321.00" xmlns="http://www.w3.org/2000/svg">
+<title>Quiet hours 21:00 to 07:00 Lagos (zoneinfo by name, never the container clock): normal at 22:30 held to 07:00 next day, at 06:59 waits 1 minute, at 07:00 goes; urgent at 23:00 goes; marketing at 20:50 goes; and marketing is also capped at 1 a Lagos day and 3 in any rolling 7 days</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 303.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-303.08 426.2,-303.08 426.2,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M191.85,-161.08C191.85,-161.08 12,-161.08 12,-161.08 6,-161.08 0,-155.08 0,-149.08 0,-149.08 0,-136 0,-136 0,-130 6,-124 12,-124 12,-124 191.85,-124 191.85,-124 197.85,-124 203.85,-130 203.85,-136 203.85,-136 203.85,-149.08 203.85,-149.08 203.85,-155.08 197.85,-161.08 191.85,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="101.93" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">quiet hours 21:00&#45;07:00 Lagos</text>
+<text xml:space="preserve" text-anchor="middle" x="101.93" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">only urgent goes</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M386.07,-285.08C386.07,-285.08 257.97,-285.08 257.97,-285.08 251.97,-285.08 245.97,-279.08 245.97,-273.08 245.97,-273.08 245.97,-260 245.97,-260 245.97,-254 251.97,-248 257.97,-248 257.97,-248 386.07,-248 386.07,-248 392.07,-248 398.07,-254 398.07,-260 398.07,-260 398.07,-273.08 398.07,-273.08 398.07,-279.08 392.07,-285.08 386.07,-285.08"/>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-267.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">normal 22:30</text>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-254.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">held to 07:00 (+1 day)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M126.21,-161.68C151.85,-182.05 194.87,-214.22 235.85,-235.54 241.61,-238.54 247.72,-241.37 253.93,-244.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="252.56,-246.48 261.02,-246.94 254.69,-241.31 252.56,-246.48"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M363.2,-223.08C363.2,-223.08 280.85,-223.08 280.85,-223.08 274.85,-223.08 268.85,-217.08 268.85,-211.08 268.85,-211.08 268.85,-198 268.85,-198 268.85,-192 274.85,-186 280.85,-186 280.85,-186 363.2,-186 363.2,-186 369.2,-186 375.2,-192 375.2,-198 375.2,-198 375.2,-211.08 375.2,-211.08 375.2,-217.08 369.2,-223.08 363.2,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">normal 06:59</text>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">waits 1 minute</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M170.14,-161.65C198.6,-169.74 231.54,-179.1 259.37,-187.01"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="258.3,-189.62 266.76,-189.11 259.83,-184.23 258.3,-189.62"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M359.82,-161.08C359.82,-161.08 284.22,-161.08 284.22,-161.08 278.22,-161.08 272.22,-155.08 272.22,-149.08 272.22,-149.08 272.22,-136 272.22,-136 272.22,-130 278.22,-124 284.22,-124 284.22,-124 359.82,-124 359.82,-124 365.82,-124 371.82,-130 371.82,-136 371.82,-136 371.82,-149.08 371.82,-149.08 371.82,-155.08 365.82,-161.08 359.82,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">normal 07:00</text>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">goes now</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M204.31,-142.54C224.3,-142.54 244.63,-142.54 262.61,-142.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="262.26,-145.34 270.26,-142.54 262.26,-139.74 262.26,-145.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M358.7,-99.08C358.7,-99.08 285.35,-99.08 285.35,-99.08 279.35,-99.08 273.35,-93.08 273.35,-87.08 273.35,-87.08 273.35,-74 273.35,-74 273.35,-68 279.35,-62 285.35,-62 285.35,-62 358.7,-62 358.7,-62 364.7,-62 370.7,-68 370.7,-74 370.7,-74 370.7,-87.08 370.7,-87.08 370.7,-93.08 364.7,-99.08 358.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">urgent 23:00</text>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">goes now</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M170.14,-123.43C200.07,-114.92 234.95,-105.01 263.64,-96.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="264.33,-99.57 271.26,-94.69 262.8,-94.18 264.33,-99.57"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M396.2,-37.08C396.2,-37.08 247.85,-37.08 247.85,-37.08 241.85,-37.08 235.85,-31.08 235.85,-25.08 235.85,-25.08 235.85,-12 235.85,-12 235.85,-6 241.85,0 247.85,0 247.85,0 396.2,0 396.2,0 402.2,0 408.2,-6 408.2,-12 408.2,-12 408.2,-25.08 408.2,-25.08 408.2,-31.08 402.2,-37.08 396.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">marketing cap</text>
+<text xml:space="preserve" text-anchor="middle" x="322.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1/day, 3 per rolling 7 days</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M126.21,-123.4C151.85,-103.03 194.87,-70.86 235.85,-49.54 241.61,-46.54 247.72,-43.71 253.93,-41.06"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="254.69,-43.77 261.02,-38.14 252.56,-38.6 254.69,-43.77"/>
+</g>
+</g>
+</svg>

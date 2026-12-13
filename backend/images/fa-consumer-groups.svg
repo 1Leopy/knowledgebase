@@ -1,0 +1,64 @@
+<svg role="img" width="592pt" height="279pt"
+ viewBox="0.00 0.00 592.00 279.00" xmlns="http://www.w3.org/2000/svg">
+<title>One stream, two groups, each message pending until acked: events:orders feeds the notifications group (copies share the work) and partner-webhooks, each with its own bookmark; a handler that throws leaves the message pending, XAUTOCLAIM reclaims it after 60 s from a crashed copy, a message that can never parse is acked and logged, and one that keeps failing goes to the dead stream for a person</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 261.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-261.24 573.98,-261.24 573.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M397.85,-243.24C397.85,-243.24 276.5,-243.24 276.5,-243.24 270.5,-243.24 264.5,-237.24 264.5,-231.24 264.5,-231.24 264.5,-219.24 264.5,-219.24 264.5,-213.24 270.5,-207.24 276.5,-207.24 276.5,-207.24 397.85,-207.24 397.85,-207.24 403.85,-207.24 409.85,-213.24 409.85,-219.24 409.85,-219.24 409.85,-231.24 409.85,-231.24 409.85,-237.24 403.85,-243.24 397.85,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="337.18" y="-219.64" font-family="Helvetica,Arial,sans-serif" font-size="13.00">events:orders stream</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M309.23,-175.24C309.23,-175.24 181.12,-175.24 181.12,-175.24 175.12,-175.24 169.12,-169.24 169.12,-163.24 169.12,-163.24 169.12,-150.16 169.12,-150.16 169.12,-144.16 175.12,-138.16 181.12,-138.16 181.12,-138.16 309.23,-138.16 309.23,-138.16 315.23,-138.16 321.23,-144.16 321.23,-150.16 321.23,-150.16 321.23,-163.24 321.23,-163.24 321.23,-169.24 315.23,-175.24 309.23,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="245.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">group notifications</text>
+<text xml:space="preserve" text-anchor="middle" x="245.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy 1 + copy 2 share</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M313,-206.76C302.17,-198.92 289.24,-189.57 277.59,-181.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="279.5,-179.07 271.37,-176.65 276.22,-183.61 279.5,-179.07"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M500.35,-175.24C500.35,-175.24 358,-175.24 358,-175.24 352,-175.24 346,-169.24 346,-163.24 346,-163.24 346,-150.16 346,-150.16 346,-144.16 352,-138.16 358,-138.16 358,-138.16 500.35,-138.16 500.35,-138.16 506.35,-138.16 512.35,-144.16 512.35,-150.16 512.35,-150.16 512.35,-163.24 512.35,-163.24 512.35,-169.24 506.35,-175.24 500.35,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="429.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">group partner&#45;webhooks</text>
+<text xml:space="preserve" text-anchor="middle" x="429.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">its own bookmark</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M361.35,-206.76C372.18,-198.92 385.11,-189.57 396.76,-181.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="398.13,-183.61 402.98,-176.65 394.85,-179.07 398.13,-183.61"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M307.35,-106.16C307.35,-106.16 183,-106.16 183,-106.16 177,-106.16 171,-100.16 171,-94.16 171,-94.16 171,-81.08 171,-81.08 171,-75.08 177,-69.08 183,-69.08 183,-69.08 307.35,-69.08 307.35,-69.08 313.35,-69.08 319.35,-75.08 319.35,-81.08 319.35,-81.08 319.35,-94.16 319.35,-94.16 319.35,-100.16 313.35,-106.16 307.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="245.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pending: handed out,</text>
+<text xml:space="preserve" text-anchor="middle" x="245.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not yet acked</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M245.18,-137.72C245.18,-130.96 245.18,-123.1 245.18,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="247.98,-116.16 245.18,-108.16 242.38,-116.16 247.98,-116.16"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M112.35,-36.54C112.35,-36.54 12,-36.54 12,-36.54 6,-36.54 0,-30.54 0,-24.54 0,-24.54 0,-12.54 0,-12.54 0,-6.54 6,-0.54 12,-0.54 12,-0.54 112.35,-0.54 112.35,-0.54 118.35,-0.54 124.35,-6.54 124.35,-12.54 124.35,-12.54 124.35,-24.54 124.35,-24.54 124.35,-30.54 118.35,-36.54 112.35,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="62.18" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handled &#45;&gt; XACK</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M195.65,-68.47C171.99,-59.79 143.54,-49.37 119,-40.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="120.05,-37.77 111.58,-37.65 118.12,-43.03 120.05,-37.77"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M329.1,-37.08C329.1,-37.08 161.25,-37.08 161.25,-37.08 155.25,-37.08 149.25,-31.08 149.25,-25.08 149.25,-25.08 149.25,-12 149.25,-12 149.25,-6 155.25,0 161.25,0 161.25,0 329.1,0 329.1,0 335.1,0 341.1,-6 341.1,-12 341.1,-12 341.1,-25.08 341.1,-25.08 341.1,-31.08 335.1,-37.08 329.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="245.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">crashed copy: XAUTOCLAIM</text>
+<text xml:space="preserve" text-anchor="middle" x="245.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">after 60 s hands it on</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M245.18,-68.64C245.18,-61.88 245.18,-54.02 245.18,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="247.98,-47.08 245.18,-39.08 242.38,-47.08 247.98,-47.08"/>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M543.98,-37.08C543.98,-37.08 378.38,-37.08 378.38,-37.08 372.38,-37.08 366.38,-31.08 366.38,-25.08 366.38,-25.08 366.38,-12 366.38,-12 366.38,-6 372.38,0 378.38,0 378.38,0 543.98,0 543.98,0 549.98,0 555.98,-6 555.98,-12 555.98,-12 555.98,-25.08 555.98,-25.08 555.98,-31.08 549.98,-37.08 543.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="461.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">keeps failing &#45;&gt; dead stream</text>
+<text xml:space="preserve" text-anchor="middle" x="461.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">for a person</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M303.63,-68.47C331.48,-59.82 364.95,-49.42 393.86,-40.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="394.42,-43.2 401.23,-38.16 392.76,-37.85 394.42,-43.2"/>
+</g>
+</g>
+</svg>
