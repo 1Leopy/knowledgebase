@@ -1,0 +1,39 @@
+<svg role="img" width="1084pt" height="73pt"
+ viewBox="0.00 0.00 1084.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Access and refresh tokens: login gives a 15-minute signed access token (expiresIn 900) and a 30-day refresh token stored as a SHA-256 hash; refreshing marks the old refresh token used and issues a new pair; an old refresh token used again revokes every refresh token for that user with 401 refresh-token-reused</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1065.9,-55.08 1065.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M299.1,-37.08C299.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 299.1,0 299.1,0 305.1,0 311.1,-6 311.1,-12 311.1,-12 311.1,-25.08 311.1,-25.08 311.1,-31.08 305.1,-37.08 299.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="155.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">login</text>
+<text xml:space="preserve" text-anchor="middle" x="155.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">access token 900s + refresh token (30d, hashed)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M519.2,-37.08C519.2,-37.08 355.1,-37.08 355.1,-37.08 349.1,-37.08 343.1,-31.08 343.1,-25.08 343.1,-25.08 343.1,-12 343.1,-12 343.1,-6 349.1,0 355.1,0 355.1,0 519.2,0 519.2,0 525.2,0 531.2,-6 531.2,-12 531.2,-12 531.2,-25.08 531.2,-25.08 531.2,-31.08 525.2,-37.08 519.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="437.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">requests send access token</text>
+<text xml:space="preserve" text-anchor="middle" x="437.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">expired &#45;&gt; refresh once</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M311.48,-18.54C318.92,-18.54 326.3,-18.54 333.54,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="333.12,-21.34 341.12,-18.54 333.12,-15.74 333.12,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M769.3,-37.08C769.3,-37.08 575.2,-37.08 575.2,-37.08 569.2,-37.08 563.2,-31.08 563.2,-25.08 563.2,-25.08 563.2,-12 563.2,-12 563.2,-6 569.2,0 575.2,0 575.2,0 769.3,0 769.3,0 775.3,0 781.3,-6 781.3,-12 781.3,-12 781.3,-25.08 781.3,-25.08 781.3,-31.08 775.3,-37.08 769.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="672.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refresh: mark old used (1 winner)</text>
+<text xml:space="preserve" text-anchor="middle" x="672.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">issue new pair</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M531.62,-18.54C538.83,-18.54 546.17,-18.54 553.51,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="553.29,-21.34 561.29,-18.54 553.29,-15.74 553.29,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1035.9,-37.08C1035.9,-37.08 825.3,-37.08 825.3,-37.08 819.3,-37.08 813.3,-31.08 813.3,-25.08 813.3,-25.08 813.3,-12 813.3,-12 813.3,-6 819.3,0 825.3,0 825.3,0 1035.9,0 1035.9,0 1041.9,0 1047.9,-6 1047.9,-12 1047.9,-12 1047.9,-25.08 1047.9,-25.08 1047.9,-31.08 1041.9,-37.08 1035.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="930.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reuse of old refresh: theft signal</text>
+<text xml:space="preserve" text-anchor="middle" x="930.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">revoke all, 401 refresh&#45;token&#45;reused</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M781.59,-18.54C788.9,-18.54 796.29,-18.54 803.67,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="803.49,-21.34 811.49,-18.54 803.49,-15.74 803.49,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg role="img" width="425pt" height="73pt"
+ viewBox="0.00 0.00 425.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two rate limits: everything shares 600 requests per 15 minutes per caller, about 40 a minute; login allows 5 failed attempts per 15 minutes, so the sixth wrong password gets 429 Too Many Requests with RateLimit headers</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 406.7,-55.08 406.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M161.85,-37.08C161.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 161.85,0 161.85,0 167.85,0 173.85,-6 173.85,-12 173.85,-12 173.85,-25.08 173.85,-25.08 173.85,-31.08 167.85,-37.08 161.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="86.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">general: 600 / 15 min</text>
+<text xml:space="preserve" text-anchor="middle" x="86.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">= 40 per minute per caller</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M376.7,-37.08C376.7,-37.08 217.85,-37.08 217.85,-37.08 211.85,-37.08 205.85,-31.08 205.85,-25.08 205.85,-25.08 205.85,-12 205.85,-12 205.85,-6 211.85,0 217.85,0 217.85,0 376.7,0 376.7,0 382.7,0 388.7,-6 388.7,-12 388.7,-12 388.7,-25.08 388.7,-25.08 388.7,-31.08 382.7,-37.08 376.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="297.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">login: 5 failed / 15 min</text>
+<text xml:space="preserve" text-anchor="middle" x="297.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6th wrong password &#45;&gt; 429</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.47,-18.54C181.63,-18.54 188.9,-18.54 196.14,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="195.77,-21.34 203.77,-18.54 195.77,-15.74 195.77,-21.34"/>
+</g>
+</g>
+</svg>

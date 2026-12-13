@@ -1,0 +1,40 @@
+<svg role="img" width="1094pt" height="87pt"
+ viewBox="0.00 0.00 1094.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Depends chain: oauth2_scheme reads the bearer token (absent is allowed), current_user verifies it (bad is 401 invalid-token), and require_user on protected routes turns an anonymous caller into 401 login-required before the handler runs</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 1076.4,-68.58 1076.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M219.6,-43.83C219.6,-43.83 12,-43.83 12,-43.83 6,-43.83 0,-37.83 0,-31.83 0,-31.83 0,-18.75 0,-18.75 0,-12.75 6,-6.75 12,-6.75 12,-6.75 219.6,-6.75 219.6,-6.75 225.6,-6.75 231.6,-12.75 231.6,-18.75 231.6,-18.75 231.6,-31.83 231.6,-31.83 231.6,-37.83 225.6,-43.83 219.6,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">oauth2_scheme (auto_error=False)</text>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no header &#45;&gt; token None</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M450.95,-50.58C450.95,-50.58 275.6,-50.58 275.6,-50.58 269.6,-50.58 263.6,-44.58 263.6,-38.58 263.6,-38.58 263.6,-12 263.6,-12 263.6,-6 269.6,0 275.6,0 275.6,0 450.95,0 450.95,0 456.95,0 462.95,-6 462.95,-12 462.95,-12 462.95,-38.58 462.95,-38.58 462.95,-44.58 456.95,-50.58 450.95,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="363.28" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">current_user dependency</text>
+<text xml:space="preserve" text-anchor="middle" x="363.28" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bad token &#45;&gt; 401 invalid&#45;token</text>
+<text xml:space="preserve" text-anchor="middle" x="363.28" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">valid &#45;&gt; AuthUser</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M231.99,-25.29C239.35,-25.29 246.74,-25.29 254.06,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="253.78,-28.09 261.78,-25.29 253.78,-22.49 253.78,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M699.55,-43.83C699.55,-43.83 506.95,-43.83 506.95,-43.83 500.95,-43.83 494.95,-37.83 494.95,-31.83 494.95,-31.83 494.95,-18.75 494.95,-18.75 494.95,-12.75 500.95,-6.75 506.95,-6.75 506.95,-6.75 699.55,-6.75 699.55,-6.75 705.55,-6.75 711.55,-12.75 711.55,-18.75 711.55,-18.75 711.55,-31.83 711.55,-31.83 711.55,-37.83 705.55,-43.83 699.55,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="603.25" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">require_user on protected routes</text>
+<text xml:space="preserve" text-anchor="middle" x="603.25" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">None &#45;&gt; 401 login&#45;required</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M463.47,-25.29C470.65,-25.29 477.92,-25.29 485.18,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="484.86,-28.09 492.86,-25.29 484.86,-22.49 484.86,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1046.4,-43.83C1046.4,-43.83 755.55,-43.83 755.55,-43.83 749.55,-43.83 743.55,-37.83 743.55,-31.83 743.55,-31.83 743.55,-18.75 743.55,-18.75 743.55,-12.75 749.55,-6.75 755.55,-6.75 755.55,-6.75 1046.4,-6.75 1046.4,-6.75 1052.4,-6.75 1058.4,-12.75 1058.4,-18.75 1058.4,-18.75 1058.4,-31.83 1058.4,-31.83 1058.4,-37.83 1052.4,-43.83 1046.4,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="900.98" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler: user: AuthUser = Depends(require_user)</text>
+<text xml:space="preserve" text-anchor="middle" x="900.98" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cannot run unauthenticated</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M711.85,-25.29C718.99,-25.29 726.27,-25.29 733.61,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="733.42,-28.09 741.42,-25.29 733.42,-22.49 733.42,-28.09"/>
+</g>
+</g>
+</svg>

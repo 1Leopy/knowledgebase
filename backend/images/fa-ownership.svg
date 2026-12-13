@@ -1,0 +1,37 @@
+<svg role="img" width="907pt" height="73pt"
+ viewBox="0.00 0.00 907.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing the refusal: not logged in is 401; logged in but not allowed is 403 when the thing is public (customer deleting a dish); 404 when its existence is private (Ada asking for Bayo order 7 gets 404, own order 200, staff 200)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 888.9,-55.08 888.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M116.1,-36.54C116.1,-36.54 12,-36.54 12,-36.54 6,-36.54 0,-30.54 0,-24.54 0,-24.54 0,-12.54 0,-12.54 0,-6.54 6,-0.54 12,-0.54 12,-0.54 116.1,-0.54 116.1,-0.54 122.1,-0.54 128.1,-6.54 128.1,-12.54 128.1,-12.54 128.1,-24.54 128.1,-24.54 128.1,-30.54 122.1,-36.54 116.1,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="64.05" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">401: not logged in</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M358.7,-37.08C358.7,-37.08 172.1,-37.08 172.1,-37.08 166.1,-37.08 160.1,-31.08 160.1,-25.08 160.1,-25.08 160.1,-12 160.1,-12 160.1,-6 166.1,0 172.1,0 172.1,0 358.7,0 358.7,0 364.7,0 370.7,-6 370.7,-12 370.7,-12 370.7,-25.08 370.7,-25.08 370.7,-31.08 364.7,-37.08 358.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="265.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">403: public thing, action refused</text>
+<text xml:space="preserve" text-anchor="middle" x="265.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customer DELETE menu</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M128.67,-18.54C135.64,-18.54 142.89,-18.54 150.24,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="150.08,-21.34 158.08,-18.54 150.08,-15.74 150.08,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M575.05,-37.08C575.05,-37.08 414.7,-37.08 414.7,-37.08 408.7,-37.08 402.7,-31.08 402.7,-25.08 402.7,-25.08 402.7,-12 402.7,-12 402.7,-6 408.7,0 414.7,0 414.7,0 575.05,0 575.05,0 581.05,0 587.05,-6 587.05,-12 587.05,-12 587.05,-25.08 587.05,-25.08 587.05,-31.08 581.05,-37.08 575.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="494.87" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404: private thing, not yours</text>
+<text xml:space="preserve" text-anchor="middle" x="494.87" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ada &#45;&gt; Bayo order 7</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M371.15,-18.54C378.45,-18.54 385.79,-18.54 393.07,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="392.72,-21.34 400.72,-18.54 392.72,-15.74 392.72,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M858.9,-36.54C858.9,-36.54 631.05,-36.54 631.05,-36.54 625.05,-36.54 619.05,-30.54 619.05,-24.54 619.05,-24.54 619.05,-12.54 619.05,-12.54 619.05,-6.54 625.05,-0.54 631.05,-0.54 631.05,-0.54 858.9,-0.54 858.9,-0.54 864.9,-0.54 870.9,-6.54 870.9,-12.54 870.9,-12.54 870.9,-24.54 870.9,-24.54 870.9,-30.54 864.9,-36.54 858.9,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="744.97" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200: own order (Ada) or staff any order</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M587.55,-18.54C594.64,-18.54 601.88,-18.54 609.16,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="608.9,-21.34 616.9,-18.54 608.9,-15.74 608.9,-21.34"/>
+</g>
+</g>
+</svg>

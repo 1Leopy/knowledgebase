@@ -1,0 +1,39 @@
+<svg role="img" width="507pt" height="197pt"
+ viewBox="0.00 0.00 507.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>What CORS does and does not do: a page on evil.example can send a request in Ada browser but the browser hides the answer unless our server lists that origin; a page on kitchen.mamaput.example is listed and can read it; the phone app and curl never ask about CORS, so only authentication decides for them</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 489.2,-179.08 489.2,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M225.6,-161.08C225.6,-161.08 12,-161.08 12,-161.08 6,-161.08 0,-155.08 0,-149.08 0,-149.08 0,-136 0,-136 0,-130 6,-124 12,-124 12,-124 225.6,-124 225.6,-124 231.6,-124 237.6,-130 237.6,-136 237.6,-136 237.6,-149.08 237.6,-149.08 237.6,-155.08 231.6,-161.08 225.6,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">evil.example page</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sends, cannot read (no CORS grant)</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M459.2,-99.08C459.2,-99.08 281.6,-99.08 281.6,-99.08 275.6,-99.08 269.6,-93.08 269.6,-87.08 269.6,-87.08 269.6,-74 269.6,-74 269.6,-68 275.6,-62 281.6,-62 281.6,-62 459.2,-62 459.2,-62 465.2,-62 471.2,-68 471.2,-74 471.2,-74 471.2,-87.08 471.2,-87.08 471.2,-93.08 465.2,-99.08 459.2,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="370.4" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the API</text>
+<text xml:space="preserve" text-anchor="middle" x="370.4" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">auth decides for non&#45;browsers</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M196.72,-123.43C224.13,-116.63 255.16,-108.92 283.28,-101.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.74,-104.7 290.83,-100.06 282.39,-99.27 283.74,-104.7"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M194.48,-99.08C194.48,-99.08 43.12,-99.08 43.12,-99.08 37.12,-99.08 31.13,-93.08 31.13,-87.08 31.13,-87.08 31.13,-74 31.13,-74 31.13,-68 37.13,-62 43.13,-62 43.13,-62 194.48,-62 194.48,-62 200.48,-62 206.48,-68 206.48,-74 206.48,-74 206.48,-87.08 206.48,-87.08 206.48,-93.08 200.48,-99.08 194.48,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen.mamaput.example</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">listed origin: can read</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M207.1,-80.54C224.22,-80.54 242.37,-80.54 260.11,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="259.82,-83.34 267.82,-80.54 259.82,-77.74 259.82,-83.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M197.1,-37.08C197.1,-37.08 40.5,-37.08 40.5,-37.08 34.5,-37.08 28.5,-31.08 28.5,-25.08 28.5,-25.08 28.5,-12 28.5,-12 28.5,-6 34.5,0 40.5,0 40.5,0 197.1,0 197.1,0 203.1,0 209.1,-6 209.1,-12 209.1,-12 209.1,-25.08 209.1,-25.08 209.1,-31.08 203.1,-37.08 197.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phone app / curl</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CORS does not apply at all</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M196.72,-37.65C224.13,-44.45 255.16,-52.16 283.28,-59.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="282.39,-61.81 290.83,-61.02 283.74,-56.38 282.39,-61.81"/>
+</g>
+</g>
+</svg>
