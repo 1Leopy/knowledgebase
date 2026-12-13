@@ -1,0 +1,59 @@
+<svg role="img" width="434pt" height="133pt"
+ viewBox="0.00 0.00 434.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>An activity-on-node diagram: P 2 days leads to Q 3 days and R 5 days, and Q and R both lead to T 2 days</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 416,-115 416,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M42,-66C42,-66 12,-66 12,-66 6,-66 0,-60 0,-54 0,-54 0,-42 0,-42 0,-36 6,-30 12,-30 12,-30 42,-30 42,-30 48,-30 54,-36 54,-42 54,-42 54,-54 54,-54 54,-60 48,-66 42,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-42.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Start</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M128,-66C128,-66 98,-66 98,-66 92,-66 86,-60 86,-54 86,-54 86,-42 86,-42 86,-36 92,-30 98,-30 98,-30 128,-30 128,-30 134,-30 140,-36 140,-42 140,-42 140,-54 140,-54 140,-60 134,-66 128,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="113" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">P</text>
+<text xml:space="preserve" text-anchor="middle" x="113" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2 days</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M54.58,-48C60.92,-48 67.81,-48 74.54,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="74.08,-51.5 84.08,-48 74.08,-44.5 74.08,-51.5"/>
+</g>
+<g id="node2" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M386,-66C386,-66 356,-66 356,-66 350,-66 344,-60 344,-54 344,-54 344,-42 344,-42 344,-36 350,-30 356,-30 356,-30 386,-30 386,-30 392,-30 398,-36 398,-42 398,-42 398,-54 398,-54 398,-60 392,-66 386,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="371" y="-42.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">End</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M214,-97C214,-97 184,-97 184,-97 178,-97 172,-91 172,-85 172,-85 172,-73 172,-73 172,-67 178,-61 184,-61 184,-61 214,-61 214,-61 220,-61 226,-67 226,-73 226,-73 226,-85 226,-85 226,-91 220,-97 214,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="199" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Q</text>
+<text xml:space="preserve" text-anchor="middle" x="199" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3 days</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.58,-57.81C147.08,-60.21 154.15,-62.82 161.03,-65.36"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="159.58,-68.55 170.17,-68.73 162.01,-61.99 159.58,-68.55"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M214,-36C214,-36 184,-36 184,-36 178,-36 172,-30 172,-24 172,-24 172,-12 172,-12 172,-6 178,0 184,0 184,0 214,0 214,0 220,0 226,-6 226,-12 226,-12 226,-24 226,-24 226,-30 220,-36 214,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="199" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R</text>
+<text xml:space="preserve" text-anchor="middle" x="199" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5 days</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.58,-38.51C147.08,-36.19 154.15,-33.66 161.03,-31.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.93,-34.6 170.17,-27.94 159.57,-28.01 161.93,-34.6"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M300,-66C300,-66 270,-66 270,-66 264,-66 258,-60 258,-54 258,-54 258,-42 258,-42 258,-36 264,-30 270,-30 270,-30 300,-30 300,-30 306,-30 312,-36 312,-42 312,-42 312,-54 312,-54 312,-60 306,-66 300,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="285" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">T</text>
+<text xml:space="preserve" text-anchor="middle" x="285" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2 days</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M226.58,-69.19C233.08,-66.79 240.15,-64.18 247.03,-61.64"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="248.01,-65.01 256.17,-58.27 245.58,-58.45 248.01,-65.01"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M226.58,-27.49C233.08,-29.81 240.15,-32.34 247.03,-34.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="245.57,-37.99 256.17,-38.06 247.93,-31.4 245.57,-37.99"/>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M312.58,-48C318.92,-48 325.81,-48 332.54,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="332.08,-51.5 342.08,-48 332.08,-44.5 332.08,-51.5"/>
+</g>
+</g>
+</svg>

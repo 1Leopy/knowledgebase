@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" width="560" height="430" role="img">
+<title>Scope, time and cost as the three corners of a triangle, with quality in the middle</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="280.0" y1="70.0" x2="90.0" y2="330.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="90.0" y1="330.0" x2="470.0" y2="330.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="470.0" y1="330.0" x2="280.0" y2="70.0" stroke="#1f2933" stroke-width="2.2"/>
+<circle cx="280.0" cy="70.0" r="40" fill="#ffffff" stroke="#1f2933"/>
+<text x="280.0" y="75.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">SCOPE</text>
+<text x="280.0" y="22.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">fence length, gates, paint</text>
+<circle cx="90.0" cy="330.0" r="40" fill="#ffffff" stroke="#1f2933"/>
+<text x="90.0" y="335.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">TIME</text>
+<text x="90.0" y="380.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">finished by the day</text>
+<circle cx="470.0" cy="330.0" r="40" fill="#ffffff" stroke="#1f2933"/>
+<text x="470.0" y="335.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">COST</text>
+<text x="470.0" y="380.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">materials, workers</text>
+<circle cx="280.0" cy="240.0" r="34" fill="#fde68a" stroke="#f59e0b"/>
+<text x="280.0" y="245.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">quality</text>
+<text x="280.0" y="418.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Pull one corner and the shape must change somewhere else.</text>
+</svg>

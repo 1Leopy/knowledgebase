@@ -4,7 +4,7 @@ id: a15b7eb1-6bdb-4285-b8a3-7a394322526f
 
 # The Work Breakdown Structure
 
-A work breakdown structure (WBS) is a big project split into smaller and smaller pieces until each piece is a job you can estimate, schedule and give to someone.
+"How long will the whole fence take?" — why does that question get a guess, while "how long to dig the holes?" gets an answer?
 
 ## Before you start
 <!-- bite: 209ab0b6-450e-4fb7-bab8-0b5361b14039 -->
@@ -23,6 +23,13 @@ After this lesson you will be able to:
 You can't schedule what you haven't listed. Ask someone "how long will the fence take?" and they guess. Ask them "how long to dig the holes? to buy the wood? to paint?" and the answers get much better, because small jobs are easier to picture than big ones.
 
 That is the whole idea of a WBS. A major cause of project failure is wrong estimates of time and cost, and the WBS is the best tool to fix that. You keep splitting a big, complicated task into smaller tasks until you reach a level that can't sensibly be split any further. Those lowest-level pieces are the **activities** that go into the network diagrams of part 3.
+
+## Think of it like this
+<!-- bite: 0667629a-7176-43d7-b788-6bb5780032fb -->
+
+Think of cooking jollof rice for a party. "Cook the party food" is too big to time or price in one breath. "Buy the rice, peppers and chicken", "blend the peppers", "parboil the rice", "fry and simmer" — those you can picture, time and cost. Splitting the meal into jobs is what a WBS does to a project.
+
+**Where the analogy stops working.** A recipe's jobs come in cooking order, but a WBS deliberately has no order: it is a tree of what will be delivered, not a sequence. The order — what must wait for what — comes later, in the network diagram. If your WBS has arrows showing sequence, you have drawn a network and called it a WBS.
 
 ## The fence and gate, broken down
 <!-- bite: 0a5db9ad-0a39-4b1a-b951-4f82bd1c6a0a -->
@@ -74,6 +81,64 @@ Estimating at the lowest level is what makes durations and costs believable. The
 
 The WBS works well when the whole project can be seen clearly at the start. When the far end of a project is still foggy, you plan it differently, and that's rolling wave planning in the next lesson.
 
+## Worked example 1: counting the fence tree level by level
+<!-- bite: 52444543-ae88-422c-93de-858f5949e080 -->
+
+**The rule in words.** Count what each level holds, then check the bottom level against the activities you will schedule.
+
+**Knowns:** the fence tree in the picture above — one project, three level-2 parts (Fence, Gate, Painting), and the activities under them.
+
+**Want:** the boxes at each level, and the total $=$ ?
+
+| Level | What it holds | Boxes |
+|---|---|---|
+| Level 1 | The whole fence and gate project | $1$ |
+| Level 2 | Fence, Gate, Painting | $3$ |
+| Level 3 | A, B, D under Fence; C, F under Gate; E, G, H under Painting | $3 + 2 + 3 = 8$ |
+| **Total** | | $1 + 3 + 8 = \mathbf{12}$ boxes |
+
+Meaning: twelve boxes, but only the eight at the bottom are estimable jobs. The higher boxes are never estimated directly; they inherit their totals from below, which is the next example.
+
+## Worked example 2: rolling the fence costs up
+<!-- bite: 08b4e4cc-a55b-4542-ac11-7d65e95756c6 -->
+
+**The rule in words.** A branch total is the sum of the costs of everything under it, and the project total is the sum of the branch totals. Costs roll up because branches partition the work — nothing is counted twice and nothing is left out.
+
+**Knowns:** example costs in thousands of naira for the eight activities: A ₦60,000, B ₦240,000, C ₦150,000, D ₦180,000, E ₦40,000, F ₦90,000, G ₦70,000, H ₦30,000.
+
+**Want:** each branch total, and the project total $=$ ?
+
+## Worked example 2 continued: the roll-up
+<!-- bite: 4ef232cd-d8e4-495b-ae77-d684ee044dd1 -->
+
+| Branch | Activities (thousands of naira) | Branch total |
+|---|---|---|
+| Fence | A $60$ + B $240$ + D $180$ | $\mathbf{480}$ |
+| Gate | C $150$ + F $90$ | $\mathbf{240}$ |
+| Painting | E $40$ + G $70$ + H $30$ | $\mathbf{140}$ |
+| **Project** | $480 + 240 + 140$ | $\mathbf{860}$ |
+
+![The fence work breakdown structure with example costs in thousands of naira on every box: A 60, B 240 and D 180 roll up to Fence 480; C 150 and F 90 roll up to Gate 240; E 40, G 70 and H 30 roll up to Painting 140, and the three branches roll up to a project total of 860](images/ps-wbs-rollup.svg)
+
+In naira the project total is ₦860,000. Read the tree bottom-up in the picture: every parent box is exactly the sum of its children, so the estimate at the top is built from estimable pieces, never guessed in one go.
+
+## Worked example 3: breaking down a classroom block
+<!-- bite: 199ef2ee-8352-4946-9487-3218dc248f09 -->
+
+**The rule in words.** Split by what will be handed over, level by level, until each bottom box has one owner and one clear duration.
+
+**Knowns:** a classroom block to be handed over working and furnished.
+
+**Want:** a three-level WBS $=$ ?
+
+| Level 2 deliverable | Level 3 activities under it |
+|---|---|
+| **Structure** | Foundations; walls; roofing |
+| **Finishes** | Plastering; painting; electrical wiring |
+| **Outside** | Site clearing; path to the block |
+
+Level 3 holds $3 + 3 + 2 = 8$ activities, so the tree has $1 + 3 + 8 = 12$ boxes, like the fence. Notice every box names a thing produced or a job that produces one — none of them says "in week 2" or "before the roof", because order is not a WBS's job. The dictionary would then say, for "electrical wiring", exactly which rooms, how many points, and who signs it off.
+
 ## Common pitfalls
 <!-- bite: 72f5224d-572f-471b-bd53-b774f38d1ad3 -->
 
@@ -81,6 +146,15 @@ The WBS works well when the whole project can be seen clearly at the start. When
 2. **Stopping too high.** "Build gate" is still too big to estimate well. Keep going until each box has one owner and one clear duration.
 3. **Putting order into the WBS.** The WBS says *what*, not *in which order*. The order comes in the network diagram.
 4. **Skipping the dictionary.** Vague box names cause arguments later about what was included.
+5. **Splitting by date or by department instead of by deliverable.** "Week 1 work" and "the carpentry department" scramble the tree; split by the parts handed over, so branch totals mean something.
+6. **Splitting past the work package.** Turning "dig holes" into twenty minute-by-minute rows buries the estimate in clerical detail. Stop where one owner can price and time the box.
+
+## Limits: what a WBS cannot do
+<!-- bite: ee165da9-10c9-4ff1-b6b1-9499ea4d903e -->
+
+- **It assumes the scope can be seen.** When the far end of a project is genuinely foggy, a full bottom-level tree pretends to knowledge nobody has — the next lesson's rolling wave planning exists for exactly that case.
+- **Costs roll up; durations do not simply add.** Branch costs add because money spent on parallel work is still money spent. Elapsed time does not add that way when branches run side by side; how long the project takes is a network question, from lesson 08 onwards.
+- **A complete-looking tree can still miss work.** Splitting forces the "what else does this need?" question, but it cannot guarantee the answer. The dictionary and a walkthrough with the people who will do the work are the checks.
 
 ## Check your understanding
 <!-- bite: a16b1a7d-361d-483e-8361-f2701f445eb5 -->
@@ -148,6 +222,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: e26c6226-4427-4b98-af79-b9b5e56912bf -->
+
+Work each one out on paper first, then type your answer.
+
+1. <!-- q: exact id="b818530a" answer="300000" -->
+   Under one branch of a WBS, three activities are estimated at ₦120,000, ₦85,000 and ₦95,000. What is the branch total, in naira?
+
+   <details><summary>Answer</summary>
+
+   A branch total is the sum of its children: $120{,}000 + 85{,}000 + 95{,}000 = \mathbf{₦300{,}000}$.
+
+   </details>
+
+2. <!-- q: exact id="58cca668" answer="650000" -->
+   A project's three branches total ₦300,000, ₦200,000 and ₦150,000. What is the project total, in naira?
+
+   <details><summary>Answer</summary>
+
+   $300{,}000 + 200{,}000 + 150{,}000 = \mathbf{₦650{,}000}$.
+
+   </details>
+
+3. <!-- q: exact id="df82e594" answer="16" -->
+   A WBS has 1 box at level 1, 3 boxes at level 2, and level-3 activities numbering 4, 3 and 5 under the three level-2 boxes. How many boxes are in the whole tree?
+
+   <details><summary>Answer</summary>
+
+   Level 3 holds $4 + 3 + 5 = 12$ boxes. The tree holds $1 + 3 + 12 = \mathbf{16}$ boxes.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 1b108feb-b86e-4b93-9092-30bd6e7717f5 -->
 
@@ -156,14 +262,15 @@ You can break a project into a WBS and explain the WBS dictionary. **Next:** [[p
 ## Related
 <!-- bite: 921c7849-a030-4cd3-aa61-7a614262f4e7 -->
 
+- Previous: [[planning-and-scheduling/05-pmbok-2|05 — PMBOK 2]] — Scope is the knowledge area this tree serves.
 - [[planning-and-scheduling/index|Planning and scheduling map]]
 - [[systems-engineering/index|Systems Engineering]]: breaking down whole systems, not just the work.
 
 ## About this lesson
 <!-- bite: e7211d66-db75-4a28-91d8-de487d13f2b8 -->
 
-**Level:** Beginner. **Covers:** why the WBS comes first, the fence and gate broken down, work packages, decomposition, the WBS dictionary and why bottom-up estimating works.
+**Level:** Beginner. **Covers:** why the WBS comes first, the fence and gate broken down, work packages, decomposition, the WBS dictionary and why bottom-up estimating works, with a cost roll-up worked example and a classroom-block breakdown.
 
 **Where it sits:** lesson 6 of 35, in part 2 (breaking down the work).
 
-**Source:** the author's own SSG 513 study notes, section 2. The fence's grouping into fence, gate and painting is added for this lesson; the eight activities are Class Exercise 2. The tree comes from `scripts/diagrams/planning_scheduling.py`.
+**Source:** the author's own SSG 513 study notes, section 2. The fence's grouping into fence, gate and painting is added for this lesson; the eight activities are Class Exercise 2. The tree comes from `scripts/diagrams/planning_scheduling.py`. Brought to standard on 2026-12-13: an everyday picture, three worked examples (tree counts, the asserted cost roll-up picture in the same script, and a classroom block), pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.

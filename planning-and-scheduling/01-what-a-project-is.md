@@ -4,7 +4,7 @@ id: 4ed98840-dc0b-4b5f-ba11-054417d44fb4
 
 # What a Project Is
 
-A project is a temporary effort to create something unique, and it ends when that thing is handed over.
+Building one fence that ends with a handover, or baking bread every morning with no end in sight — which one is a project, and which is an operation?
 
 ## Before you start
 <!-- bite: baa69e33-82cd-4ee4-9c4e-b9d14d8fc7ea -->
@@ -25,6 +25,25 @@ Think of building a fence and a gate around a compound. You dig the holes, buy t
 Now think of the bakery down the road that bakes bread every morning. Nobody hands over "the bread" and closes the bakery. The work goes on and repeats. That is an **operation**, not a project.
 
 We'll keep coming back to the fence and gate. By the end of the subject you'll have broken it into activities, drawn it as a network, found how long it takes and which jobs can't slip, and fitted it to the workers you really have.
+
+## Think of it like this
+<!-- bite: c469b182-734e-4e5f-bfa5-022f1e418ebe -->
+
+Think of one birthday cake baked for one party. The baker mixes, bakes, decorates, hands the cake over, and that job is finished. Now think of the bakery that bakes bread every morning and sells it every day. Nobody hands over "the bread" and closes the bakery.
+
+A **project** is the birthday cake: one piece of work with a start, a finish and a handover. An **operation** is the bakery's daily baking: the same work going on and on.
+
+**Where the analogy stops working.** A project can last five years, so "temporary" does not mean "over by Friday". And the thing handed over need not be a cake you can touch — it can be a working app, a taught class, or a fence standing around a compound.
+
+## Terms used in projects and operations
+<!-- bite: 10c0a27e-1f9c-4c82-9482-e4e83fba88cd -->
+
+1. **Project**: This is a temporary effort undertaken to create a unique product, service or result. It ends when that result is handed over.
+2. **Operation**: This is work that carries on and repeats, like a bakery baking every morning. It has no handover day that closes it.
+3. **Temporary**: This means the effort has a definite end. It does not mean the effort is short; a dam build can run for years.
+4. **Unique**: This means this piece of work is done once, in this form, for this handover. A second fence on different ground is still a new project.
+5. **Deliverable**: This is something that must be handed over for the project to finish, such as the finished fence and gate.
+6. **Objective**: This is the mission the project exists to achieve, such as a closed, painted compound.
 
 ## How the standards bodies say it
 <!-- bite: e9a5cba4-2cd9-48d3-8b50-6f843e865573 -->
@@ -59,6 +78,59 @@ An operation carries on and repeats. A project ends when its deliverables are ha
 
 The test: ask "when does this end, and what gets handed over?" If there is no answer, it is probably an operation.
 
+## Worked example 1: the fence against the bakery
+<!-- bite: f8747491-9240-40cd-a6e9-ae4b5b32e05e -->
+
+**The test.** Ask two questions: when does this end, and what gets handed over?
+
+**Knowns:** the fence and gate for one compound, and the bakery down the road that bakes every morning.
+
+**Want:** the verdict for each one $=$ project or operation?
+
+## Worked example 1 continued: the two verdicts
+<!-- bite: ea484b24-928e-4014-a99f-f56c521fc36e -->
+
+| The work | When does it end? | What gets handed over? | Verdict |
+|---|---|---|---|
+| Building the fence and gate | When the last coat of paint is dry | The finished fence and gate | **Project** |
+| Baking bread every morning | It does not end; tomorrow it starts again | Nothing that closes the work | **Operation** |
+
+![A fence project drawn as one bar from start to handover, against a bakery operation drawn as repeating bake-and-sell boxes with no end, the fence bar labelled dig holes, buy, erect, paint and ending at handover while the bakery boxes repeat with dots showing the work carries on](images/ps-project-vs-operation.svg)
+
+The fence passes both questions and the bakery passes neither. That is the whole separation in one picture.
+
+## Worked example 2: a new banking app against running its servers
+<!-- bite: f657b018-0cee-4a19-bbe4-f5116bee81af -->
+
+**The test.** The same two questions, on a piece of work nobody can touch.
+
+**Knowns:** writing a new banking app for launch, and running the bank's servers every day after launch.
+
+**Want:** the verdict for each one $=$ project or operation?
+
+| The work | When does it end? | What gets handed over? | Verdict |
+|---|---|---|---|
+| Writing the new app | At launch, when the app is handed to the bank's users | The working app | **Project** |
+| Running the servers daily | It does not end; the servers must run tomorrow too | Nothing that closes the work | **Operation** |
+
+Notice the app is a service, not a thing you can hold, and it is still a project. The test is the end and the handover, not touchability. The next example is the tricky one, where the same work gives two different verdicts.
+
+## Worked example 3: the caterer, seen from two seats
+<!-- bite: f4b9cb0d-357e-4f6c-bb3f-2928d351e6fe -->
+
+**The test.** Ask the two questions twice: once for the couple, once for the caterer.
+
+**Knowns:** one wedding is being organised by a couple. A caterer cooks for a wedding every weekend.
+
+**Want:** the verdict from each seat $=$ project or operation?
+
+| Whose work? | When does it end? | What gets handed over? | Verdict |
+|---|---|---|---|
+| Organising this wedding, for the couple | On the wedding day | The wedding itself, once | **Project** |
+| Cooking weddings every weekend, for the caterer | It does not end; next weekend there is another | Each meal, but the work carries on | **Operation** |
+
+So "unique" alone is not the test: every wedding the caterer cooks is different, and it is still an operation for them. Ask about the end and the handover from the seat of the person doing the work.
+
 ## The nine characteristics of a project
 <!-- bite: 91bff1e6-00c5-4c63-a752-13563ef63891 -->
 
@@ -88,6 +160,16 @@ The characteristics already hint at the rest of the subject. Complexity is why w
 1. **Calling repeated work a project.** If it never ends and nothing is handed over, it is an operation.
 2. **Thinking "temporary" means "short".** A refinery build can run for years and still be temporary, because it has an end.
 3. **Listing characteristics without explaining them.** "Uniqueness" alone gets little; "no two projects are the same, the next fence has different ground" gets the mark.
+4. **Using "unique" as the only test.** Every wedding a caterer cooks is different, yet for the caterer it is an operation (worked example 3). Ask about the end and the handover too.
+5. **Mixing up the lifecycle and the time frame.** The lifecycle is the phases the work moves through, from plan to handover. The time frame is simply its start and finish dates.
+6. **Quoting five definitions instead of the shared core.** The marks are for what all five bodies agree on — temporary and unique — with an example, not for a list of names.
+
+## Limits: where "project or operation?" gets blurry
+<!-- bite: 14607164-f2c3-4cc4-b65f-cd0da1404ef7 -->
+
+- **Same work, two seats.** Worked example 3 is the warning: one wedding is a project for the couple and an operation for the caterer. Always ask which organisation's work you are classifying.
+- **A project can sit inside an operation.** A bakery's project to open a second shop is temporary and handed over, even though the bakery itself is an operation. The words classify pieces of work, not whole companies.
+- **"Temporary" is about the end, not the length.** A five-year dam build is temporary because it ends at handover. Do not let a long, difficult project talk you into calling it an operation.
 
 ## Check your understanding
 <!-- bite: a240d1ed-c112-46d8-86ea-e0a45aef3655 -->
@@ -149,6 +231,18 @@ Try each one before you open the answer.
 
    </details>
 
+6. <!-- q: mcq id="62ed4ba4" -->
+   A contractor has built one fence for a compound. Next month the same contractor builds a second, almost identical fence for the neighbouring compound, with its own start, finish and handover. What is the second fence?
+   - [ ] An operation, because the contractor has fenced before
+   - [x] A project, because this piece of work is temporary and ends at its own handover
+   - [ ] Neither, because identical work cannot be unique
+
+   <details><summary>Answer</summary>
+
+   A project. Building fences is the contractor's business, but each fence is one temporary effort ending at a handover. The contractor's business carrying on is the operation around it.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 3d47b6d3-d976-4dfe-bfae-691cec6a8fc2 -->
 
@@ -163,8 +257,8 @@ You can say what a project is, tell it from an operation, and explain the nine c
 ## About this lesson
 <!-- bite: 1be4e105-1a92-482b-b286-f8f865ab9fe5 -->
 
-**Level:** Beginner. **Covers:** the definition of a project from five bodies, projects against operations, and the nine characteristics.
+**Level:** Beginner. **Covers:** the definition of a project from five bodies, projects against operations tested in three traced examples (the fence and bakery, a banking app and its servers, and the caterer seen from two seats), an everyday picture and a terms list, and the nine characteristics.
 
 **Where it sits:** lesson 1 of 35, in part 1 (projects and project management).
 
-**Source:** the author's own SSG 513 study notes, section 1. The fence and gate is Class Exercise 2 from the course.
+**Source:** the author's own SSG 513 study notes, section 1. The fence and gate is Class Exercise 2 from the course. Brought to standard on 2026-12-13: an everyday picture, a terms list, three traced examples with the project-versus-operation picture from `scripts/diagrams/planning_scheduling.py`, pitfalls extended from three to six, and a limits section. Existing quiz ids are unchanged; one question was added.

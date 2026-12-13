@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" role="img">
+<title>Four types of dependency drawn as fence and building waits: mandatory, discretionary, external and internal</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="24.0" width="300.0" height="150.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="170.0" y="52.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Mandatory (hard logic)</text>
+<rect x="38.0" y="76.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="90.0" y="99.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">dig holes</text>
+<rect x="198.0" y="76.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="250.0" y="99.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">erect fence</text>
+<line x1="142.0" y1="94.0" x2="198.0" y2="94.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="89.0" x2="198.0" y2="94.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="99.0" x2="198.0" y2="94.0" stroke="#1f2933" stroke-width="2.2"/>
+<text x="170.0" y="142.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the nature of the work requires it</text>
+<rect x="340.0" y="24.0" width="300.0" height="150.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="490.0" y="52.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Discretionary (soft logic)</text>
+<rect x="358.0" y="76.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="410.0" y="99.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">paint fence</text>
+<rect x="518.0" y="76.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="570.0" y="99.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">paint gate</text>
+<line x1="462.0" y1="94.0" x2="518.0" y2="94.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="510.0" y1="89.0" x2="518.0" y2="94.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="510.0" y1="99.0" x2="518.0" y2="94.0" stroke="#1f2933" stroke-width="2.2"/>
+<text x="490.0" y="142.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the order the team chose</text>
+<rect x="20.0" y="194.0" width="300.0" height="150.0" fill="#fde68a" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="170.0" y="222.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">External</text>
+<rect x="38.0" y="246.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="90.0" y="269.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">supplier delivers</text>
+<rect x="198.0" y="246.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="250.0" y="269.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">buy wood</text>
+<line x1="142.0" y1="264.0" x2="198.0" y2="264.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="259.0" x2="198.0" y2="264.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="190.0" y1="269.0" x2="198.0" y2="264.0" stroke="#1f2933" stroke-width="2.2"/>
+<text x="170.0" y="312.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">depends on people outside</text>
+<rect x="340.0" y="194.0" width="300.0" height="150.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="490.0" y="222.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Internal</text>
+<rect x="358.0" y="246.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="410.0" y="269.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">team builds fence</text>
+<rect x="518.0" y="246.0" width="104.0" height="36.0" fill="#ffffff" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="570.0" y="269.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">team paints it</text>
+<line x1="462.0" y1="264.0" x2="518.0" y2="264.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="510.0" y1="259.0" x2="518.0" y2="264.0" stroke="#1f2933" stroke-width="2.2"/>
+<line x1="510.0" y1="269.0" x2="518.0" y2="264.0" stroke="#1f2933" stroke-width="2.2"/>
+<text x="490.0" y="312.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">both waits inside the team</text>
+<text x="330.0" y="358.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Each arrow says "this waits for that". The type says why, and how free the team is to change it.</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg role="img" width="1060pt" height="208pt"
+ viewBox="0.00 0.00 1060.00 208.00" xmlns="http://www.w3.org/2000/svg">
+<title>The fence work breakdown structure with example costs in thousands of naira: A 60, B 240 and D 180 roll up to Fence 480; C 150 and F 90 roll up to Gate 240; E 40, G 70 and H 30 roll up to Painting 140; the branches roll up to a project total of 860</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 190)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-190 1042.25,-190 1042.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M589.75,-172C589.75,-172 447,-172 447,-172 441,-172 435,-166 435,-160 435,-160 435,-148 435,-148 435,-142 441,-136 447,-136 447,-136 589.75,-136 589.75,-136 595.75,-136 601.75,-142 601.75,-148 601.75,-148 601.75,-160 601.75,-160 601.75,-166 595.75,-172 589.75,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="518.38" y="-148.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Fence and gate project 860k</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M276.5,-104C276.5,-104 222.25,-104 222.25,-104 216.25,-104 210.25,-98 210.25,-92 210.25,-92 210.25,-80 210.25,-80 210.25,-74 216.25,-68 222.25,-68 222.25,-68 276.5,-68 276.5,-68 282.5,-68 288.5,-74 288.5,-80 288.5,-80 288.5,-92 288.5,-92 288.5,-98 282.5,-104 276.5,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="249.38" y="-80.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Fence 480k</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M446.99,-135.49C400.66,-124.12 341.39,-109.58 299.9,-99.4"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="300.98,-96.06 290.43,-97.07 299.31,-102.85 300.98,-96.06"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M541.75,-104C541.75,-104 495,-104 495,-104 489,-104 483,-98 483,-92 483,-92 483,-80 483,-80 483,-74 489,-68 495,-68 495,-68 541.75,-68 541.75,-68 547.75,-68 553.75,-74 553.75,-80 553.75,-80 553.75,-92 553.75,-92 553.75,-98 547.75,-104 541.75,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="518.38" y="-80.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Gate 240k</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M518.38,-135.66C518.38,-129.57 518.38,-122.55 518.38,-115.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="521.88,-115.97 518.38,-105.97 514.88,-115.97 521.88,-115.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M807.75,-104C807.75,-104 743,-104 743,-104 737,-104 731,-98 731,-92 731,-92 731,-80 731,-80 731,-74 737,-68 743,-68 743,-68 807.75,-68 807.75,-68 813.75,-68 819.75,-74 819.75,-80 819.75,-80 819.75,-92 819.75,-92 819.75,-98 813.75,-104 807.75,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="775.38" y="-80.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Painting 140k</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M586.57,-135.49C628.21,-124.79 680.78,-111.29 719.86,-101.26"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="720.49,-104.71 729.3,-98.83 718.74,-97.93 720.49,-104.71"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M88.75,-36C88.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 88.75,0 88.75,0 94.75,0 100.75,-6 100.75,-12 100.75,-12 100.75,-24 100.75,-24 100.75,-30 94.75,-36 88.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="50.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">A Dig holes 60k</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M210.06,-71.96C182.07,-62.68 143.91,-50.02 111.91,-39.41"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="113.35,-36.2 102.76,-36.37 111.15,-42.84 113.35,-36.2"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M222.88,-36C222.88,-36 137.88,-36 137.88,-36 131.88,-36 125.88,-30 125.88,-24 125.88,-24 125.88,-12 125.88,-12 125.88,-6 131.88,0 137.88,0 137.88,0 222.88,0 222.88,0 228.88,0 234.88,-6 234.88,-12 234.88,-12 234.88,-24 234.88,-24 234.88,-30 228.88,-36 222.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="180.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">B Buy wood 240k</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M231.25,-67.66C223.78,-60.52 214.98,-52.1 206.82,-44.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.36,-41.88 199.72,-37.5 204.52,-46.94 209.36,-41.88"/>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M365,-36C365,-36 271.75,-36 271.75,-36 265.75,-36 259.75,-30 259.75,-24 259.75,-24 259.75,-12 259.75,-12 259.75,-6 265.75,0 271.75,0 271.75,0 365,0 365,0 371,0 377,-6 377,-12 377,-12 377,-24 377,-24 377,-30 371,-36 365,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="318.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">D Erect fence 180k</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M267.5,-67.66C274.97,-60.52 283.77,-52.1 291.93,-44.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="294.23,-46.94 299.03,-37.5 289.39,-41.88 294.23,-46.94"/>
+</g>
+<g id="node8" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M494.62,-36C494.62,-36 414.12,-36 414.12,-36 408.12,-36 402.12,-30 402.12,-24 402.12,-24 402.12,-12 402.12,-12 402.12,-6 408.12,0 414.12,0 414.12,0 494.62,0 494.62,0 500.62,0 506.62,-6 506.62,-12 506.62,-12 506.62,-24 506.62,-24 506.62,-30 500.62,-36 494.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="454.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">C Buy gate 150k</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M501.56,-67.66C494.71,-60.59 486.64,-52.28 479.14,-44.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="481.83,-42.28 472.35,-37.54 476.8,-47.16 481.83,-42.28"/>
+</g>
+<g id="node9" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M622.88,-36C622.88,-36 543.88,-36 543.88,-36 537.88,-36 531.88,-30 531.88,-24 531.88,-24 531.88,-12 531.88,-12 531.88,-6 537.88,0 543.88,0 543.88,0 622.88,0 622.88,0 628.88,0 634.88,-6 634.88,-12 634.88,-12 634.88,-24 634.88,-24 634.88,-30 628.88,-36 622.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="583.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">F Erect gate 90k</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#1f2933" d="M535.45,-67.66C542.41,-60.59 550.6,-52.28 558.22,-44.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="560.6,-47.11 565.12,-37.53 555.61,-42.2 560.6,-47.11"/>
+</g>
+<g id="node10" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M748.38,-36C748.38,-36 672.38,-36 672.38,-36 666.38,-36 660.38,-30 660.38,-24 660.38,-24 660.38,-12 660.38,-12 660.38,-6 666.38,0 672.38,0 672.38,0 748.38,0 748.38,0 754.38,0 760.38,-6 760.38,-12 760.38,-12 760.38,-24 760.38,-24 760.38,-30 754.38,-36 748.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="710.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">E Buy paint 40k</text>
+</g>
+<g id="edge9" class="edge">
+<path fill="none" stroke="#1f2933" d="M758.3,-67.66C751.34,-60.59 743.15,-52.28 735.53,-44.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="738.14,-42.2 728.63,-37.53 733.15,-47.11 738.14,-42.2"/>
+</g>
+<g id="node11" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M883.25,-36C883.25,-36 797.5,-36 797.5,-36 791.5,-36 785.5,-30 785.5,-24 785.5,-24 785.5,-12 785.5,-12 785.5,-6 791.5,0 797.5,0 797.5,0 883.25,0 883.25,0 889.25,0 895.25,-6 895.25,-12 895.25,-12 895.25,-24 895.25,-24 895.25,-30 889.25,-36 883.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="840.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">G Paint fence 70k</text>
+</g>
+<g id="edge10" class="edge">
+<path fill="none" stroke="#1f2933" d="M792.45,-67.66C799.41,-60.59 807.6,-52.28 815.22,-44.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="817.6,-47.11 822.12,-37.53 812.61,-42.2 817.6,-47.11"/>
+</g>
+<g id="node12" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M1012.25,-36C1012.25,-36 932.5,-36 932.5,-36 926.5,-36 920.5,-30 920.5,-24 920.5,-24 920.5,-12 920.5,-12 920.5,-6 926.5,0 932.5,0 932.5,0 1012.25,0 1012.25,0 1018.25,0 1024.25,-6 1024.25,-12 1024.25,-12 1024.25,-24 1024.25,-24 1024.25,-30 1018.25,-36 1012.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="972.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">H Paint gate 30k</text>
+</g>
+<g id="edge11" class="edge">
+<path fill="none" stroke="#1f2933" d="M820.08,-70.02C846.45,-61.19 880.25,-49.87 909.3,-40.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="910.37,-43.46 918.74,-36.97 908.15,-36.83 910.37,-43.46"/>
+</g>
+</g>
+</svg>

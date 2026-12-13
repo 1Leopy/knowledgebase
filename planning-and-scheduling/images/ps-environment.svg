@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" role="img">
+<title>The fence project inside an organisation, surrounded by the external environment</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="36.0" width="620.0" height="296.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="34.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">External environment: weather, wood prices, estate rules, permits, interest rates</text>
+<rect x="90.0" y="92.0" width="480.0" height="196.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="104.0" y="118.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Internal environment</text>
+<text x="104.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">own templates</text>
+<text x="104.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">own workers</text>
+<text x="104.0" y="202.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">own yard and tools</text>
+<text x="452.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">scheduling software</text>
+<text x="452.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">resource availability</text>
+<text x="452.0" y="202.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">employee skills</text>
+<rect x="232.0" y="222.0" width="196.0" height="44.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.6" fill-opacity="1"/>
+<text x="330.0" y="250.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Fence project</text>
+<text x="330.0" y="314.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">The organisation can decide the inner ring. It can only cope with, or influence, the outer one.</text>
+</svg>
