@@ -1,0 +1,40 @@
+<svg role="img" width="423pt" height="237pt"
+ viewBox="0.00 0.00 423.00 237.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two doors, one kitchen: REST routes and Strawberry GraphQL resolvers are both thin, and both call the same menu, orders and payments services, so every rule (the 20-plate limit, ownership, paid before ready) holds in both; the schema is built from Python types at start-up</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 219.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-219.16 405.35,-219.16 405.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M180.6,-194.41C180.6,-194.41 12,-194.41 12,-194.41 6,-194.41 0,-188.41 0,-182.41 0,-182.41 0,-169.33 0,-169.33 0,-163.33 6,-157.33 12,-157.33 12,-157.33 180.6,-157.33 180.6,-157.33 186.6,-157.33 192.6,-163.33 192.6,-169.33 192.6,-169.33 192.6,-182.41 192.6,-182.41 192.6,-188.41 186.6,-194.41 180.6,-194.41"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-177.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REST: /v2/orders, /v2/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-163.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">routes, validation, presenters</text>
+</g>
+<g id="node3" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M273.48,-118.58C273.48,-118.58 125.12,-118.58 125.12,-118.58 119.12,-118.58 113.13,-112.58 113.13,-106.58 113.13,-106.58 113.13,-80 113.13,-80 113.13,-74 119.13,-68 125.13,-68 125.13,-68 273.48,-68 273.48,-68 279.48,-68 285.48,-74 285.48,-80 285.48,-80 285.48,-106.58 285.48,-106.58 285.48,-112.58 279.48,-118.58 273.48,-118.58"/>
+<text xml:space="preserve" text-anchor="middle" x="199.3" y="-101.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the same services</text>
+<text xml:space="preserve" text-anchor="middle" x="199.3" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu · orders · payments</text>
+<text xml:space="preserve" text-anchor="middle" x="199.3" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(every rule lives here)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M119.42,-156.79C131.43,-147.39 146.43,-135.65 160.19,-124.89"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.9,-127.1 166.48,-119.97 158.45,-122.69 161.9,-127.1"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M375.35,-201.16C375.35,-201.16 229.25,-201.16 229.25,-201.16 223.25,-201.16 217.25,-195.16 217.25,-189.16 217.25,-189.16 217.25,-162.58 217.25,-162.58 217.25,-156.58 223.25,-150.58 229.25,-150.58 229.25,-150.58 375.35,-150.58 375.35,-150.58 381.35,-150.58 387.35,-156.58 387.35,-162.58 387.35,-162.58 387.35,-189.16 387.35,-189.16 387.35,-195.16 381.35,-201.16 375.35,-201.16"/>
+<text xml:space="preserve" text-anchor="middle" x="302.3" y="-183.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GraphQL: POST /graphql</text>
+<text xml:space="preserve" text-anchor="middle" x="302.3" y="-170.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Strawberry schema from</text>
+<text xml:space="preserve" text-anchor="middle" x="302.3" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Python types, resolvers</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M270.56,-150.04C260.37,-142.07 248.98,-133.16 238.34,-124.83"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="240.33,-122.84 232.31,-120.11 236.88,-127.25 240.33,-122.84"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M268.98,-36C268.98,-36 129.62,-36 129.62,-36 123.62,-36 117.63,-30 117.63,-24 117.63,-24 117.63,-12 117.63,-12 117.63,-6 123.63,0 129.62,0 129.62,0 268.98,0 268.98,0 274.98,0 280.98,-6 280.98,-12 280.98,-12 280.98,-24 280.98,-24 280.98,-30 274.98,-36 268.98,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="199.3" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">repositories &#45;&gt; Postgres</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M199.3,-67.48C199.3,-60.51 199.3,-52.91 199.3,-45.83"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="202.1,-46.13 199.3,-38.13 196.5,-46.13 202.1,-46.13"/>
+</g>
+</g>
+</svg>

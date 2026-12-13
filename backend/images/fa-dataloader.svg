@@ -1,0 +1,55 @@
+<svg role="img" width="554pt" height="279pt"
+ viewBox="0.00 0.00 554.00 279.00" xmlns="http://www.w3.org/2000/svg">
+<title>The N+1 problem and its fix: 20 orders each asking for their dish run 1 query for the orders and 20 for the dishes, 21 in all (30 orders: 31); a per-request DataLoader collects every load(id) in one tick into one findByIds WHERE id = ANY, so it is 2 queries; a cost budget of 300 also refuses the worked example costing 50 x 8 + 2 = 402 before any resolver runs</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 261.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-261.24 536.35,-261.24 536.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M399.48,-243.24C399.48,-243.24 194.88,-243.24 194.88,-243.24 188.88,-243.24 182.88,-237.24 182.88,-231.24 182.88,-231.24 182.88,-219.24 182.88,-219.24 182.88,-213.24 188.88,-207.24 194.88,-207.24 194.88,-207.24 399.48,-207.24 399.48,-207.24 405.48,-207.24 411.48,-213.24 411.48,-219.24 411.48,-219.24 411.48,-231.24 411.48,-231.24 411.48,-237.24 405.48,-243.24 399.48,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="297.18" y="-219.64" font-family="Helvetica,Arial,sans-serif" font-size="13.00">query: 20 orders with dish { name }</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M254.6,-174.7C254.6,-174.7 125.75,-174.7 125.75,-174.7 119.75,-174.7 113.75,-168.7 113.75,-162.7 113.75,-162.7 113.75,-150.7 113.75,-150.7 113.75,-144.7 119.75,-138.7 125.75,-138.7 125.75,-138.7 254.6,-138.7 254.6,-138.7 260.6,-138.7 266.6,-144.7 266.6,-150.7 266.6,-150.7 266.6,-162.7 266.6,-162.7 266.6,-168.7 260.6,-174.7 254.6,-174.7"/>
+<text xml:space="preserve" text-anchor="middle" x="190.18" y="-151.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 query: the 20 orders</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M269.06,-206.76C256.02,-198.65 240.35,-188.9 226.43,-180.25"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="228.03,-177.94 219.76,-176.1 225.07,-182.7 228.03,-177.94"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M506.35,-175.24C506.35,-175.24 304,-175.24 304,-175.24 298,-175.24 292,-169.24 292,-163.24 292,-163.24 292,-150.16 292,-150.16 292,-144.16 298,-138.16 304,-138.16 304,-138.16 506.35,-138.16 506.35,-138.16 512.35,-138.16 518.35,-144.16 518.35,-150.16 518.35,-150.16 518.35,-163.24 518.35,-163.24 518.35,-169.24 512.35,-175.24 506.35,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="405.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cost guard: 50 x 8 + 2 = 402 &gt; 300</text>
+<text xml:space="preserve" text-anchor="middle" x="405.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refused before resolvers</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M325.55,-206.76C338.51,-198.77 354.03,-189.21 367.91,-180.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="369.23,-183.14 374.57,-176.56 366.29,-178.37 369.23,-183.14"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M178.35,-106.16C178.35,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 178.35,-69.08 178.35,-69.08 184.35,-69.08 190.35,-75.08 190.35,-81.08 190.35,-81.08 190.35,-94.16 190.35,-94.16 190.35,-100.16 184.35,-106.16 178.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="95.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">without a loader:</text>
+<text xml:space="preserve" text-anchor="middle" x="95.17" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Order.dish x 20 = 21 queries</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.21,-138.08C153.94,-130.11 140.46,-120.6 128.35,-112.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="130.02,-109.79 121.87,-107.47 126.79,-114.37 130.02,-109.79"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M342.85,-106.16C342.85,-106.16 227.5,-106.16 227.5,-106.16 221.5,-106.16 215.5,-100.16 215.5,-94.16 215.5,-94.16 215.5,-81.08 215.5,-81.08 215.5,-75.08 221.5,-69.08 227.5,-69.08 227.5,-69.08 342.85,-69.08 342.85,-69.08 348.85,-69.08 354.85,-75.08 354.85,-81.08 354.85,-81.08 354.85,-94.16 354.85,-94.16 354.85,-100.16 348.85,-106.16 342.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="285.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">loader.load(id) x 20</text>
+<text xml:space="preserve" text-anchor="middle" x="285.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">collected in one tick</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M215.14,-138.08C226.41,-130.11 239.89,-120.6 252,-112.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="253.56,-114.37 258.48,-107.47 250.33,-109.79 253.56,-114.37"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M348.48,-37.08C348.48,-37.08 221.88,-37.08 221.88,-37.08 215.88,-37.08 209.88,-31.08 209.88,-25.08 209.88,-25.08 209.88,-12 209.88,-12 209.88,-6 215.88,0 221.88,0 221.88,0 348.48,0 348.48,0 354.48,0 360.48,-6 360.48,-12 360.48,-12 360.48,-25.08 360.48,-25.08 360.48,-31.08 354.48,-37.08 348.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="285.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 query: findByIds</text>
+<text xml:space="preserve" text-anchor="middle" x="285.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WHERE id = ANY($1)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M285.18,-68.64C285.18,-61.88 285.18,-54.02 285.18,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="287.98,-47.08 285.18,-39.08 282.38,-47.08 287.98,-47.08"/>
+</g>
+</g>
+</svg>
