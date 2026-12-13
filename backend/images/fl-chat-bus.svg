@@ -1,0 +1,51 @@
+<svg role="img" width="229pt" height="371pt"
+ viewBox="0.00 0.00 229.00 371.00" xmlns="http://www.w3.org/2000/svg">
+<title>Ada on server 1, Tunde on server 2: server 2 stores Tunde message in Postgres first, then publishes on Redis channel chat:42; each server subscribed when its first member joined that chat (commands queued to the pump thread) and unsubscribes on the last leave; one subscriber connection per server however many chats</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 352.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-352.66 210.6,-352.66 210.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M134.1,-334.66C134.1,-334.66 58.5,-334.66 58.5,-334.66 52.5,-334.66 46.5,-328.66 46.5,-322.66 46.5,-322.66 46.5,-310.66 46.5,-310.66 46.5,-304.66 52.5,-298.66 58.5,-298.66 58.5,-298.66 134.1,-298.66 134.1,-298.66 140.1,-298.66 146.1,-304.66 146.1,-310.66 146.1,-310.66 146.1,-322.66 146.1,-322.66 146.1,-328.66 140.1,-334.66 134.1,-334.66"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-311.06" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Tunde phone</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M180.6,-265.66C180.6,-265.66 12,-265.66 12,-265.66 6,-265.66 0,-259.66 0,-253.66 0,-253.66 0,-240.58 0,-240.58 0,-234.58 6,-228.58 12,-228.58 12,-228.58 180.6,-228.58 180.6,-228.58 186.6,-228.58 192.6,-234.58 192.6,-240.58 192.6,-240.58 192.6,-253.66 192.6,-253.66 192.6,-259.66 186.6,-265.66 180.6,-265.66"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-248.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">server 2</text>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-234.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">store, then PUBLISH chat:42</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.3,-298.27C96.3,-291.34 96.3,-283.2 96.3,-275.52"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="99.1,-275.67 96.3,-267.67 93.5,-275.67 99.1,-275.67"/>
+</g>
+<g id="node2" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M127.35,-36C127.35,-36 65.25,-36 65.25,-36 59.25,-36 53.25,-30 53.25,-24 53.25,-24 53.25,-12 53.25,-12 53.25,-6 59.25,0 65.25,0 65.25,0 127.35,0 127.35,0 133.35,0 139.35,-6 139.35,-12 139.35,-12 139.35,-24 139.35,-24 139.35,-30 133.35,-36 127.35,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ada phone</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M135.6,-185.33C135.6,-185.33 57,-185.33 57,-185.33 51,-185.33 45,-179.33 45,-173.33 45,-173.33 45,-161.33 45,-161.33 45,-155.33 51,-149.33 57,-149.33 57,-149.33 135.6,-149.33 135.6,-149.33 141.6,-149.33 147.6,-155.33 147.6,-161.33 147.6,-161.33 147.6,-173.33 147.6,-173.33 147.6,-179.33 141.6,-185.33 135.6,-185.33"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-161.73" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Redis chat:42</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M93.48,-228.27C92.5,-220.07 91.76,-210.21 92.3,-201.33 92.42,-199.27 92.59,-197.14 92.79,-195.01"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="95.55,-195.52 93.63,-187.27 89.98,-194.92 95.55,-195.52"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M171.6,-106.08C171.6,-106.08 21,-106.08 21,-106.08 15,-106.08 9,-100.08 9,-94.08 9,-94.08 9,-81 9,-81 9,-75 15,-69 21,-69 21,-69 171.6,-69 171.6,-69 177.6,-69 183.6,-75 183.6,-81 183.6,-81 183.6,-94.08 183.6,-94.08 183.6,-100.08 177.6,-106.08 171.6,-106.08"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-88.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">server 1</text>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-75.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">writer pump &#45;&gt; Ada socket</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.3,-68.44C96.3,-61.41 96.3,-53.21 96.3,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="99.1,-45.73 96.3,-37.73 93.5,-45.73 99.1,-45.73"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M96.3,-185.74C96.3,-195.49 96.3,-207.86 96.3,-218.86"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="93.5,-218.56 96.3,-226.56 99.1,-218.56 93.5,-218.56"/>
+<text xml:space="preserve" text-anchor="middle" x="125.55" y="-202.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">own sub too</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.3,-149.07C96.3,-139.3 96.3,-126.87 96.3,-115.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="99.1,-116.08 96.3,-108.08 93.5,-116.08 99.1,-116.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.05" y="-122.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">message</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<svg role="img" width="684pt" height="223pt"
+ viewBox="0.00 0.00 684.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>Every answer GET /l/&lt;code&gt; can give, mounted once outside the versioned API: a code of the wrong shape or one never made is a 404 HTML page; a disabled link or a promo past its end is 410 Gone; anything else is redirect(url, code=302) chosen explicitly (Flask defaults to 302, verified, but the intent is stated), because 301 would be cached by the browser and later clicks would never reach us</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 666.35,-205.49 666.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M371.85,-187.49C371.85,-187.49 207,-187.49 207,-187.49 201,-187.49 195,-181.49 195,-175.49 195,-175.49 195,-162.41 195,-162.41 195,-156.41 201,-150.41 207,-150.41 207,-150.41 371.85,-150.41 371.85,-150.41 377.85,-150.41 383.85,-156.41 383.85,-162.41 383.85,-162.41 383.85,-175.49 383.85,-175.49 383.85,-181.49 377.85,-187.49 371.85,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="289.43" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /l/&lt;code&gt;</text>
+<text xml:space="preserve" text-anchor="middle" x="289.43" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one mount, outside versions</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M152.85,-117.41C152.85,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 152.85,-80.33 152.85,-80.33 158.85,-80.33 164.85,-86.33 164.85,-92.33 164.85,-92.33 164.85,-105.41 164.85,-105.41 164.85,-111.41 158.85,-117.41 152.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="82.42" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bad shape / never made</text>
+<text xml:space="preserve" text-anchor="middle" x="82.42" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404 HTML page</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M234.22,-149.8C207.21,-140.91 174.53,-130.16 146.42,-120.92"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="147.38,-118.29 138.91,-118.45 145.63,-123.61 147.38,-118.29"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M377.48,-117.41C377.48,-117.41 201.38,-117.41 201.38,-117.41 195.38,-117.41 189.38,-111.41 189.38,-105.41 189.38,-105.41 189.38,-92.33 189.38,-92.33 189.38,-86.33 195.38,-80.33 201.38,-80.33 201.38,-80.33 377.48,-80.33 377.48,-80.33 383.48,-80.33 389.48,-86.33 389.48,-92.33 389.48,-92.33 389.48,-105.41 389.48,-105.41 389.48,-111.41 383.48,-117.41 377.48,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="289.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">disabled or expired</text>
+<text xml:space="preserve" text-anchor="middle" x="289.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">410 Gone: promo ended page</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M289.43,-150.06C289.43,-143.08 289.43,-134.92 289.43,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="292.23,-127.39 289.43,-119.39 286.63,-127.39 292.23,-127.39"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M636.35,-117.41C636.35,-117.41 426.5,-117.41 426.5,-117.41 420.5,-117.41 414.5,-111.41 414.5,-105.41 414.5,-105.41 414.5,-92.33 414.5,-92.33 414.5,-86.33 420.5,-80.33 426.5,-80.33 426.5,-80.33 636.35,-80.33 636.35,-80.33 642.35,-80.33 648.35,-86.33 648.35,-92.33 648.35,-92.33 648.35,-105.41 648.35,-105.41 648.35,-111.41 642.35,-117.41 636.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="531.42" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">302 Found + Location</text>
+<text xml:space="preserve" text-anchor="middle" x="531.42" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Cache&#45;Control: no&#45;store, count click</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M353.96,-149.8C386.09,-140.76 425.07,-129.79 458.31,-120.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="458.67,-123.25 465.61,-118.38 457.15,-117.86 458.67,-123.25"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M609.35,-37.08C609.35,-37.08 453.5,-37.08 453.5,-37.08 447.5,-37.08 441.5,-31.08 441.5,-25.08 441.5,-25.08 441.5,-12 441.5,-12 441.5,-6 447.5,0 453.5,0 453.5,0 609.35,0 609.35,0 615.35,0 621.35,-6 621.35,-12 621.35,-12 621.35,-25.08 621.35,-25.08 621.35,-31.08 615.35,-37.08 609.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="531.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">301 would be remembered</text>
+<text xml:space="preserve" text-anchor="middle" x="531.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">by browsers: clicks lost</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="1,5" d="M531.42,-79.7C531.42,-70.01 531.42,-57.89 531.42,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="534.23,-47.12 531.43,-39.12 528.63,-47.12 534.23,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="549.42" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">not 301</text>
+</g>
+</g>
+</svg>

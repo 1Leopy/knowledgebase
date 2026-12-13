@@ -1,0 +1,39 @@
+<svg role="img" width="252pt" height="280pt"
+ viewBox="0.00 0.00 252.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>A one-use stream ticket: the kitchen screen asks POST /kitchen/stream-tickets with its normal Bearer token and the kitchen:watch permission; the server stores a random ticket in the limits Redis for 30 seconds and redeems it with GETDEL at connect time, so it works exactly once and a logged URL is worthless afterwards; a reconnect fetches a fresh ticket instead of reusing a dead one</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 233.85,-262.32 233.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M190.73,-244.32C190.73,-244.32 25.12,-244.32 25.12,-244.32 19.12,-244.32 13.13,-238.32 13.13,-232.32 13.13,-232.32 13.13,-219.24 13.13,-219.24 13.13,-213.24 19.13,-207.24 25.13,-207.24 25.13,-207.24 190.73,-207.24 190.73,-207.24 196.73,-207.24 202.73,-213.24 202.73,-219.24 202.73,-219.24 202.73,-232.32 202.73,-232.32 202.73,-238.32 196.73,-244.32 190.73,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">screen: POST stream&#45;tickets</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Bearer + kitchen:watch</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M203.85,-175.24C203.85,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 203.85,-138.16 203.85,-138.16 209.85,-138.16 215.85,-144.16 215.85,-150.16 215.85,-150.16 215.85,-163.24 215.85,-163.24 215.85,-169.24 209.85,-175.24 203.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">limits Redis SET ticket:&lt;random&gt;</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EX 30 (noeviction store)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.93,-206.8C107.93,-200.04 107.93,-192.18 107.93,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="110.73,-185.24 107.93,-177.24 105.13,-185.24 110.73,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M196.73,-106.16C196.73,-106.16 19.12,-106.16 19.12,-106.16 13.12,-106.16 7.13,-100.16 7.13,-94.16 7.13,-94.16 7.13,-81.08 7.13,-81.08 7.13,-75.08 13.13,-69.08 19.13,-69.08 19.13,-69.08 196.73,-69.08 196.73,-69.08 202.73,-69.08 208.73,-75.08 208.73,-81.08 208.73,-81.08 208.73,-94.16 208.73,-94.16 208.73,-100.16 202.73,-106.16 196.73,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EventSource /stream?ticket=...</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GETDEL redeems once</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.93,-137.72C107.93,-130.96 107.93,-123.1 107.93,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="110.73,-116.16 107.93,-108.16 105.13,-116.16 110.73,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M174.98,-37.08C174.98,-37.08 40.88,-37.08 40.88,-37.08 34.88,-37.08 28.88,-31.08 28.88,-25.08 28.88,-25.08 28.88,-12 28.88,-12 28.88,-6 34.88,0 40.88,0 40.88,0 174.98,0 174.98,0 180.98,0 186.98,-6 186.98,-12 186.98,-12 186.98,-25.08 186.98,-25.08 186.98,-31.08 180.98,-37.08 174.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">second use / after 30 s</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">401 bad&#45;stream&#45;ticket</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.93,-68.64C107.93,-61.88 107.93,-54.02 107.93,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="110.73,-47.08 107.93,-39.08 105.13,-47.08 110.73,-47.08"/>
+</g>
+</g>
+</svg>

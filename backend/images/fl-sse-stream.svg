@@ -1,0 +1,53 @@
+<svg role="img" width="494pt" height="223pt"
+ viewBox="0.00 0.00 494.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>The kitchen stream in Flask: a streaming generator Response blocks one gunicorn worker thread for the connection life; the hub thread reads Postgres LISTEN on a dedicated connection (pooled connections cannot LISTEN) fed by pg_notify inside the paying transaction; subscribe happens BEFORE the snapshot so no change falls between; : ping every 25 seconds; disconnect runs the generator finally and unsubscribes</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 475.98,-205.49 475.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M173.1,-187.49C173.1,-187.49 96.75,-187.49 96.75,-187.49 90.75,-187.49 84.75,-181.49 84.75,-175.49 84.75,-175.49 84.75,-162.41 84.75,-162.41 84.75,-156.41 90.75,-150.41 96.75,-150.41 96.75,-150.41 173.1,-150.41 173.1,-150.41 179.1,-150.41 185.1,-156.41 185.1,-162.41 185.1,-162.41 185.1,-175.49 185.1,-175.49 185.1,-181.49 179.1,-187.49 173.1,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen tablet</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EventSource</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M244.73,-117.41C244.73,-117.41 25.12,-117.41 25.12,-117.41 19.12,-117.41 13.13,-111.41 13.13,-105.41 13.13,-105.41 13.13,-92.33 13.13,-92.33 13.13,-86.33 19.13,-80.33 25.13,-80.33 25.13,-80.33 244.73,-80.33 244.73,-80.33 250.73,-80.33 256.73,-86.33 256.73,-92.33 256.73,-92.33 256.73,-105.41 256.73,-105.41 256.73,-111.41 250.73,-117.41 244.73,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">streaming generator (1 thread)</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">retry &#45;&gt; subscribe &#45;&gt; snapshot &#45;&gt; loop</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-150.06C134.93,-143.08 134.93,-134.92 134.93,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-127.39 134.93,-119.39 132.13,-127.39 137.73,-127.39"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M338.6,-37.08C338.6,-37.08 169.25,-37.08 169.25,-37.08 163.25,-37.08 157.25,-31.08 157.25,-25.08 157.25,-25.08 157.25,-12 157.25,-12 157.25,-6 163.25,0 169.25,0 169.25,0 338.6,0 338.6,0 344.6,0 350.6,-6 350.6,-12 350.6,-12 350.6,-25.08 350.6,-25.08 350.6,-31.08 344.6,-37.08 338.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="253.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">listen thread: dedicated conn</text>
+<text xml:space="preserve" text-anchor="middle" x="253.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LISTEN orders (committed)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M166,-79.85C174.19,-74.94 182.96,-69.54 190.93,-64.33 201.12,-57.67 212,-50.1 221.8,-43.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="223.31,-45.48 228.17,-38.53 220.04,-40.93 223.31,-45.48"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M119.85,-37.08C119.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 119.85,0 119.85,0 125.85,0 131.85,-6 131.85,-12 131.85,-12 131.85,-25.08 131.85,-25.08 131.85,-31.08 125.85,-37.08 119.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="65.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">: ping every 25 s</text>
+<text xml:space="preserve" text-anchor="middle" x="65.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">proxies stay happy</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M118.92,-79.7C109.69,-69.22 97.95,-55.9 87.87,-44.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="90.23,-42.9 82.84,-38.74 86.03,-46.6 90.23,-42.9"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M176.24,-37.68C167.92,-41.81 160.08,-46.87 153.43,-53.08 148.18,-57.97 144.38,-64.57 141.64,-71.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="139.02,-70.2 139.02,-78.67 144.31,-72.05 139.02,-70.2"/>
+<text xml:space="preserve" text-anchor="middle" x="169.18" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">events</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M445.98,-117.41C445.98,-117.41 293.88,-117.41 293.88,-117.41 287.88,-117.41 281.88,-111.41 281.88,-105.41 281.88,-105.41 281.88,-92.33 281.88,-92.33 281.88,-86.33 287.88,-80.33 293.88,-80.33 293.88,-80.33 445.98,-80.33 445.98,-80.33 451.98,-80.33 457.98,-86.33 457.98,-92.33 457.98,-92.33 457.98,-105.41 457.98,-105.41 457.98,-111.41 451.98,-117.41 445.98,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="369.93" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres LISTEN/NOTIFY</text>
+<text xml:space="preserve" text-anchor="middle" x="369.93" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pg_notify inside settle tx</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M343.02,-79.7C326.77,-68.73 305.89,-54.63 288.44,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="290.13,-40.61 281.94,-38.46 287,-45.25 290.13,-40.61"/>
+</g>
+</g>
+</svg>

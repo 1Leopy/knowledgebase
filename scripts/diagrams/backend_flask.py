@@ -1259,6 +1259,244 @@ def reconcile_kinds():
       src [label="9 Dec (Lagos): Paystack list vs our payments\\ncompare() is a plain function"];
       src -> m; src -> w; src -> x; src -> y;''', rankdir='TB')
 
+
+# ---------------------------------------------------------------- batch 8: caching, links, real-time, sockets
+
+def cache_aside():
+    loads = []
+    in_flight = {}
+
+    def get_or_load(key, load):
+        if key in in_flight:
+            loads.append('waited')
+            return in_flight[key]
+        in_flight[key] = load()
+        loads.append('loaded')
+        return in_flight[key]
+
+    for _ in range(20):
+        get_or_load('menu', lambda: 'rows')
+    assert loads.count('loaded') == 1 and len(loads) == 20
+    graph('cache-aside', 'Cache-aside for the menu, sync redis-py: the menu service asks get_or_load with a 10-second TTL; '
+          'a hit returns the copy in about a millisecond; on a miss one thread per process loads from Postgres while the '
+          'others wait on its threading.Event, then stores with SET EX 10 plus jitter; if the cache Redis is down, a read '
+          'fails open after a 200 ms socket timeout and Postgres answers instead', f'''
+      req [label="menu service list(query)\\nsync request threads", fillcolor="{FILL['client']}"];
+      hit [label="GET menu:<gen>:list:<hash>\\nhit: JSON rows back, about 1 ms", fillcolor="{FILL['ok']}"];
+      miss [label="miss: first thread loads (lock + Event\\nsingle-flight per process)"];
+      pg [label="Postgres\\nsame SQL as uncached"];
+      store [label="SET key value EX 10 + jitter\\nwrite failure ignored"];
+      down [label="Redis down: timeout 0.2 s,\\nlog it, use Postgres (fail open)", fillcolor="{FILL['bad']}"];
+      req -> hit; req -> miss; miss -> pg -> store; req -> down [style=dashed]; down -> pg [style=dashed];''', rankdir='TB')
+
+
+def generations():
+    gen = 7
+    keys = lambda g: f"menu:{g}:list:abc"
+    assert keys(gen) == 'menu:7:list:abc'
+    gen += 1                      # bump: one INCR, old keys unreachable
+    assert keys(gen) == 'menu:8:list:abc'
+    graph('generations', 'Invalidation with generations: reads use keys under menu generation 7; staff update the dish '
+          'in Postgres FIRST, then bump (INCR gen:menu) makes it 8, so the next request builds a menu:8 key, misses and '
+          'loads the new price, while menu:7 keys are never read again and expire within the 10-second TTL backstop', f'''
+      w [label="staff PATCH price\\nPostgres write first", fillcolor="{FILL['client']}"];
+      b [label="bump AFTER the write\\nINCR gen:menu 7 -> 8", fillcolor="{FILL['cache']}"];
+      old [label="menu:7:... keys orphaned\\nexpire in <=10 s (TTL backstop)"];
+      new [label="next request: menu:8 key\\nmiss -> load fresh -> SET EX 10", fillcolor="{FILL['ok']}"];
+      w -> b -> new; b -> old [style=dashed];''', rankdir='TB')
+
+
+def etag_check():
+    import hashlib
+    body = b'{"data": []}'
+    tag = hashlib.sha256(body).hexdigest()[:16]
+    assert len(tag) == 16
+    graph('etag', 'HTTP caching on the menu list in Flask: the route fingerprints the exact response body with '
+          'set_etag and calls make_conditional(request), so a matching If-None-Match gets a 304 with no body; '
+          'Cache-Control is public max-age=10 for logged-out visitors and private for logged-in ones; revalidation '
+          'saves bandwidth, not our work — Redis is what saves the work', f'''
+      f [label="first GET /v2/menu\\n200 + ETag fingerprint\\nCache-Control: public, max-age=10", fillcolor="{FILL['client']}"];
+      v [label="phone revalidates\\nIf-None-Match: <tag>"];
+      ok304 [label="match: 304, empty body\\n( bandwidth saved )", fillcolor="{FILL['ok']}"];
+      ch [label="changed: 200 new body\\n+ new ETag"];
+      f -> v -> ok304; v -> ch;''', rankdir='TB')
+
+
+def base62_codes():
+    from backend_express import b62
+    assert b62(238328) == '1000' and b62(238329) == '1001' and b62(1000000) == '4c92'
+    assert b62(62 ** 4 - 1) == 'ZZZZ'
+    graph('base62', 'Codes from a Postgres sequence: id 238328 (62 cubed, where the sequence starts) is 1000 in base 62, '
+          '238329 is 1001 and 1,000,000 is 4c92; four characters run until 62^4 = 14,776,336 codes; nextval never repeats, '
+          'so no two links share a code and nothing needs a clash retry', f'''
+      seq [label="link_ids sequence\\nSTART 238328 (62^3)", fillcolor="{FILL['db']}"];
+      a [label="238328 -> 1000"];
+      b [label="238329 -> 1001"];
+      c [label="1000000 -> 4c92"];
+      seq -> a; seq -> b; seq -> c;''', rankdir='TB')
+
+
+def redirect_codes():
+    graph('redirect-codes', 'Every answer GET /l/<code> can give, mounted once outside the versioned API: a code of the '
+          'wrong shape or one never made is a 404 HTML page; a disabled link or a promo past its end is 410 Gone; '
+          'anything else is redirect(url, code=302) chosen explicitly (Flask defaults to 302, verified, but the intent '
+          'is stated), because 301 would be cached by the browser and later clicks would never reach us', f'''
+      r [label="GET /l/<code>\\none mount, outside versions", fillcolor="{FILL['client']}"];
+      nf [label="bad shape / never made\\n404 HTML page"];
+      gone [label="disabled or expired\\n410 Gone: promo ended page", fillcolor="{FILL['cache']}"];
+      ok [label="302 Found + Location\\nCache-Control: no-store, count click", fillcolor="{FILL['ok']}"];
+      bad [label="301 would be remembered\\nby browsers: clicks lost", fillcolor="{FILL['bad']}"];
+      r -> nf; r -> gone; r -> ok; ok -> bad [style=dotted, label="not 301"];''', rankdir='TB')
+
+
+def hot_link():
+    from backend_express import hot_link_reads
+    total, redis_reads, pg = hot_link_reads(3, 300, 60, 30, 3600)
+    assert (total, redis_reads, pg) == (18_000, 6, 1)
+    graph('hot-link', "Today's promo at 300 redirects a second for a minute: 18,000 redirects; each of 3 servers keeps "
+          'the code in its own thread-safe local cache for 30 seconds, so Redis is asked 3 servers x 2 windows = 6 times; '
+          'Redis keeps it for an hour, so Postgres is asked once; Redis alone would have had all 18,000 on one key', f'''
+      u [label="{total:,} redirects\\n(300 a second, 60 s)", fillcolor="{FILL['client']}"];
+      l [label="3 servers, each with a\\nLocalCache (30 s, locked)", fillcolor="{FILL['ok']}"];
+      r [label="Redis (1 hour)\\n{redis_reads} reads", fillcolor="{FILL['cache']}"];
+      p [label="Postgres\\n{pg} read", fillcolor="{FILL['db']}"];
+      u -> l; l -> r [label="miss"]; r -> p [label="miss"];''')
+
+
+def click_flush():
+    from backend_express import flush_counts
+    statements, lost = flush_counts(3, 300)
+    assert (statements, lost) == (3, 100)
+    graph('click-flush', '300 clicks a second over 3 servers: each web process adds clicks in a locked dict and its '
+          'composition-root flush thread writes them once a second in one UPDATE...FROM unnest, so Postgres gets 3 '
+          'statements a second instead of 300; a crash loses at most one server-second, about 100 clicks; a polite stop '
+          'flushes first via atexit and loses none', f'''
+      c [label="300 clicks a second", fillcolor="{FILL['client']}"];
+      s [label="each web process:\\npending[code] += 1 (locked)", fillcolor="{FILL['ok']}"];
+      f [label="flush thread, every second:\\none UPDATE FROM unnest(...)\\n(atexit: final flush)"];
+      p [label="Postgres: {statements} statements\\na second (not 300)", fillcolor="{FILL['db']}"];
+      x [label="crash: up to ~{lost} clicks lost\\nSIGTERM: flush first, 0 lost", fillcolor="{FILL['cache']}"];
+      c -> s -> f -> p; s -> x [style=dashed];''')
+
+
+def sse_stream():
+    graph('sse-stream', 'The kitchen stream in Flask: a streaming generator Response blocks one gunicorn worker thread '
+          'for the connection life; the hub thread reads Postgres LISTEN on a dedicated connection (pooled connections '
+          'cannot LISTEN) fed by pg_notify inside the paying transaction; subscribe happens BEFORE the snapshot so no '
+          'change falls between; : ping every 25 seconds; disconnect runs the generator finally and unsubscribes', f'''
+      tab [label="kitchen tablet\\nEventSource", fillcolor="{FILL['client']}"];
+      gen [label="streaming generator (1 thread)\\nretry -> subscribe -> snapshot -> loop"];
+      hub [label="listen thread: dedicated conn\\nLISTEN orders (committed)", fillcolor="{FILL['db']}"];
+      pg [label="Postgres LISTEN/NOTIFY\\npg_notify inside settle tx"];
+      ping [label=": ping every 25 s\\nproxies stay happy"];
+      tab -> gen; gen -> hub; pg -> hub; hub -> gen [label="events"]; gen -> ping [style=dashed];''', rankdir='TB')
+
+
+def ticket_once():
+    graph('ticket-once', 'A one-use stream ticket: the kitchen screen asks POST /kitchen/stream-tickets with its normal '
+          'Bearer token and the kitchen:watch permission; the server stores a random ticket in the limits Redis for 30 '
+          'seconds and redeems it with GETDEL at connect time, so it works exactly once and a logged URL is worthless '
+          'afterwards; a reconnect fetches a fresh ticket instead of reusing a dead one', f'''
+      ask [label="screen: POST stream-tickets\\nBearer + kitchen:watch", fillcolor="{FILL['client']}"];
+      store [label="limits Redis SET ticket:<random>\\nEX 30 (noeviction store)", fillcolor="{FILL['cache']}"];
+      open [label="EventSource /stream?ticket=...\\nGETDEL redeems once"];
+      dead [label="second use / after 30 s\\n401 bad-stream-ticket"];
+      ask -> store -> open -> dead;''', rankdir='TB')
+
+
+def pubsub_servers():
+    graph('pubsub', 'Two servers, one feed: Paystack webhook lands on server B, whose settle publishes order.paid on the '
+          'Redis channel kitchen AFTER commit; each server holds ONE pubsub subscription (a pump thread in the factory) '
+          'however many screens watch; server A fans the event out to its listener queues', f'''
+      wh [label="webhook on server B\\nsettle commits, THEN publish", fillcolor="{FILL['client']}"];
+      redis [label="Redis channel kitchen\\n(limits store)", fillcolor="{FILL['cache']}"];
+      a [label="server A: one subscription\\n-> tablet queue"];
+      b [label="server B: one subscription\\n-> its queues"];
+      wh -> redis; redis -> a; redis -> b;''', rankdir='TB')
+
+
+def ws_upgrade():
+    graph('ws-upgrade', 'A chat connection in Flask: flask-sock completes the handshake before the handler runs, so '
+          'checks (Origin allow-list, one-use ticket GETDEL, per-user cap) run at handler entry and a refusal is an '
+          'immediately closed socket before any message — verified behaviour, not an assumed HTTP status; after that, '
+          'every frame is validated by the Pydantic discriminated union in the handler thread', f'''
+      ph [label="phone opens ws://.../chat?ticket=...", fillcolor="{FILL['client']}"];
+      hs [label="handshake completes\\n(flask-sock/simple-websocket)"];
+      chk [label="Origin? ticket GETDEL?\\ncap ok? else close 1008"];
+      serve [label="serve_chat in handler thread\\nhistory, then typed frames", fillcolor="{FILL['ok']}"];
+      ph -> hs -> chk; chk -> serve [label="pass"]; chk -> hs [style=dashed, label="refuse: closed"];''', rankdir='TB')
+
+
+def chat_seq():
+    from backend_express import store_chat
+    chat = {'last_seq': 6, 'messages': []}
+    a = store_chat(chat, 'ada', 'c1', 'the gate is on the left')
+    again = store_chat(chat, 'ada', 'c1', 'the gate is on the left')
+    t = store_chat(chat, 'tunde', 'c1', "I'm outside")
+    assert (a, again, t) == (7, 7, 8) and len(chat['messages']) == 2
+    graph('chat-seq', 'Ada sends with her phone id c1; stored as 7 under the FOR UPDATE chat-row lock and the ack is '
+          'lost, so the phone resends c1; the (order, ada, c1) unique key finds it and acks 7 again with nothing new '
+          'stored; Tunde message is 8', f'''
+      a [label="Ada: send c1", fillcolor="{FILL['client']}"];
+      s [label="stored as 7 (FOR UPDATE lock)\\nack lost", fillcolor="{FILL['db']}"];
+      r [label="phone resends c1"];
+      k [label="(order, ada, c1) exists:\\nack 7, store nothing", fillcolor="{FILL['ok']}"];
+      t [label="Tunde: stored as 8", fillcolor="{FILL['db']}"];
+      a -> s -> r -> k -> t;''', rankdir='TB')
+
+
+def chat_bus():
+    subs = {1: set(), 2: set()}
+
+    def join(server, order):
+        first = not subs[server]
+        subs[server].add(order)
+        return first
+
+    assert join(1, 42) and join(2, 42) and not join(1, 42)
+    graph('chat-bus', 'Ada on server 1, Tunde on server 2: server 2 stores Tunde message in Postgres first, then '
+          'publishes on Redis channel chat:42; each server subscribed when its first member joined that chat (commands '
+          'queued to the pump thread) and unsubscribes on the last leave; one subscriber connection per server however '
+          'many chats', f'''
+      t [label="Tunde phone", fillcolor="{FILL['client']}"];
+      a [label="Ada phone", fillcolor="{FILL['client']}"];
+      s2 [label="server 2\\nstore, then PUBLISH chat:42"];
+      s1 [label="server 1\\nwriter pump -> Ada socket"];
+      r [label="Redis chat:42", fillcolor="{FILL['cache']}"];
+      t -> s2; s2 -> r; r -> s1 [label="message"]; r -> s2 [label="own sub too", style=dashed]; s1 -> a;''', rankdir='TB')
+
+
+def chat_gap():
+    last, shown, held = 9, [], {}
+    for seq in (12, 10, 11):
+        held[seq] = True
+        while last + 1 in held:
+            last += 1
+            shown.append(last)
+            del held[last]
+    assert shown == [10, 11, 12] and last == 12
+    graph('chat-gap', 'Tunde phone has shown up to message 9 when 12 arrives: 10 and 11 are missing, so it holds 12 and '
+          'asks history after 9; 10 and 11 come back from Postgres and are shown in order before 12; a repeat is ignored; '
+          'the same after= works on reconnect', f'''
+      p [label="phone last=9\\n12 arrives: hold it", fillcolor="{FILL['client']}"];
+      h [label="history after=9\\nPostgres answers 10, 11", fillcolor="{FILL['db']}"];
+      s [label="show 10, 11, 12\\nin order"];
+      p -> h -> s;''', rankdir='TB')
+
+
+def backpressure():
+    per_sec, cap = 10 * 200, 1024 * 1024
+    assert cap / per_sec == 524.288
+    graph('backpressure', 'A phone that stops reading in the threaded model: typing and chat frames pile in that '
+          'socket writer queue counted under a lock (no bufferedAmount to ask); typing is dropped past 64 KiB '
+          'pending, everything is closed 1013 past 1 MiB; at 2,000 bytes a second that is about 524 seconds; the '
+          'phone reconnects with after=last and Postgres gap-fills, so closing the slow socket protects the rest', f'''
+      s [label="server: 10 updates a second", fillcolor="{FILL['svc']}"];
+      b [label="writer pending bytes (locked counter)\\ngrows 2,000 bytes a second", fillcolor="{FILL['cache']}"];
+      c [label="typing dropped >64 KiB\\nclose 1013 > 1 MiB (~524 s)", fillcolor="{FILL['bad']}"];
+      p [label="phone reconnects ?after=last\\ngap-fill from Postgres", fillcolor="{FILL['ok']}"];
+      s -> b -> c -> p;''', rankdir='TB')
+
 if __name__ == '__main__':
     setup()
     four_layers()
@@ -1325,3 +1563,18 @@ if __name__ == '__main__':
     refund_states()
     lagos_window()
     reconcile_kinds()
+    cache_aside()
+    generations()
+    etag_check()
+    base62_codes()
+    redirect_codes()
+    hot_link()
+    click_flush()
+    sse_stream()
+    ticket_once()
+    pubsub_servers()
+    ws_upgrade()
+    chat_seq()
+    chat_bus()
+    chat_gap()
+    backpressure()
