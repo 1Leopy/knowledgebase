@@ -60,6 +60,17 @@ When a signal splits, goes through two blocks side by side, and the results meet
 
 $$\frac{C}{R} = G_1 \pm G_2$$
 
+## Worked example 1: series outside, parallel inside
+<!-- bite: caf87d9f-5cb9-47ec-9d03-89c9cb24027b -->
+
+**Formula.** Series multiplies, parallel adds: $C/R = G_1(G_2 + G_3)$ for this shape.
+
+**Knowns:** $G_1 = 2$, $G_2 = 3$, $G_3 = 1$ (constant gains). **Want:** $C/R = ?$
+
+**Put in the values:** parallel pair first: $3 + 1 = 4$; then series: $2 \times 4 = \mathbf{8}$. The slip is multiplying all three ($2 \times 3 \times 1 = 6$): the diagram's *shape* decides which rule applies where — inner parallel, outer series.
+
+![Worked example 1: block 2 in series with a parallel pair 3 and 1 added at a junction, overall gain 2 x (3 + 1) = 8](images/model-bd-we1.svg)
+
 ## Rule 3: a feedback loop gives a fraction
 <!-- bite: 70f7ece8-2dd6-4199-b9ec-6475c979a58b -->
 
@@ -73,6 +84,17 @@ $$\frac{C}{R} = \frac{G}{1 + GH}$$
 
 In words: **forward gain over one plus loop gain.** For positive feedback (a + at the junction) the denominator is 1 − G·H.
 
+## Worked example 2: one loop, with numbers — and its positive twin
+<!-- bite: eeed1c5b-8ca9-4c0a-af39-6f89598bd45a -->
+
+**Formula.** Negative feedback: $C/R = G/(1 + GH)$. Positive feedback: $C/R = G/(1 - GH)$.
+
+**Knowns:** $G = 6$, $H = 0.5$ (negative feedback). **Want:** $C/R = ?$
+
+**Put in the values:** $6 / (1 + 6 \times 0.5) = 6 / 4 = \mathbf{1.5}$. Now the slip case: the *same* $G$ with positive feedback at $H = 0.1$ gives $6 / (1 - 0.6) = \mathbf{15}$ — and at $H = 1/6$ the denominator vanishes entirely. Negative feedback tames gain toward $1/H$; positive feedback amplifies toward instability. The sign at the junction is not decoration.
+
+![Worked example 2: forward block 6 with feedback 0.5 subtracted gives 6/(1+3) = 1.5; positive feedback at 0.1 would give 15](images/model-bd-we2.svg)
+
 ## The signal method for any diagram
 <!-- bite: 1c05e221-e0f5-46c0-8158-c4b4df5783af -->
 
@@ -85,6 +107,22 @@ Rules 1–3 reduce simple diagrams, and textbooks add more rules for moving junc
 5. **Divide** to get C/R and tidy it up.
 
 It is the same elimination we used for transfer functions. Let us use it on the quiz.
+
+## Worked example 3: the signal method with numbers in
+<!-- bite: fafb201f-cc3c-4308-8e55-6aa14fe50c13 -->
+
+A small tangled diagram, reduced by naming signals — the rehearsal for Quiz 1 below. $R$ minus $C$ (unity feedback) passes through $G_1 = 2$; then $H_1 C$ with $H_1 = 0.25$ is subtracted; the result passes through $G_2 = 3$ to give $C$.
+
+**Formula.** Name the second junction's output $E_2$. Then $E_2 = G_1(R - C) - H_1C$ and $C = G_2E_2$.
+
+**Knowns:** $G_1 = 2$, $G_2 = 3$, $H_1 = 0.25$. **Want:** $C/R = ?$
+
+**Put in the values:** $C = 3\big(2(R - C) - 0.25C\big) = 6R - 6C - 0.75C$, so $C(1 + 6 + 0.75) = 6R$ and $C/R = 6/7.75 = \mathbf{0.774}$. Every term in the denominator is one loop: $6$ the unity loop through both blocks, $0.75$ the $H_1$ loop. That reading of the answer is the check that the elimination was done right.
+
+## Seeing worked example 3
+<!-- bite: e82a71b5-7b53-45a4-b1c8-1ad47d10e751 -->
+
+![Worked example 3: two summing junctions in a row with blocks 2 and 3, unity feedback of C to the first junction and 0.25 times C subtracted at the second, giving C/R = 6/7.75 = 0.774](images/model-bd-we3.svg)
 
 ## Quiz 1, figures 1 and 2: the diagram
 <!-- bite: a04e7e3e-c533-4e9c-bf38-386eadf6c71c -->
@@ -156,6 +194,14 @@ Each term in the bracket is one loop: H₂ around the parallel pair, G₁G₃ fo
 - **Treating a pick-off point as a junction.** A pick-off point copies; it never adds.
 - **Moving a pick-off point past a block without compensating.** If you move it, you must add a block (G or 1/G) on the branch. The signal method avoids this trap entirely.
 - **Not checking a special case.** Set one block to zero and see if the answer reduces to something you know.
+- **Reducing by shape instead of by signals.** “It looks like series” fails on tangled diagrams. Name every junction output and eliminate — the method below the rules exists precisely for diagrams the rules cannot see into.
+
+## Limits: reduction preserves the input–output map, nothing else
+<!-- bite: 711d57e8-10c7-4e53-b238-a33441776619 -->
+
+- **Internal signals vanish.** $C/R$ says nothing about intermediate signals saturating, clipping or overheating inside the real blocks. Reduction is algebra on transfer functions, not a physical licence.
+- **Signs are load-bearing.** One flipped $+$ in a junction changes denominators from $1 + GH$ to $1 - GH$ (worked example 2). Copy signs from the diagram into the signal equations junction by junction.
+- **Positive feedback has a cliff.** As $GH \to 1$ from below, gain explodes; past it, the sign flips. The formula still computes — the physics (instability) is the warning.
 
 ## Check your understanding
 <!-- bite: 37c4f287-3dba-4346-926d-cf08c82236d4 -->
@@ -235,6 +281,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 0700cd87-72da-4a6a-9ab1-9faae02b0e3b -->
+
+Constant gains, fresh numbers. $C/R$ is a plain number in each case.
+
+1. <!-- q: exact id="ebc88da8" answer="12" tolerance="0.01" -->
+   Two blocks are in series, $G_1 = 3$ then $G_2 = 4$, with no feedback. What is $C/R$?
+
+   <details><summary>Answer</summary>
+
+   Series blocks multiply: $C/R = 3 \times 4 = \mathbf{12}$.
+
+   </details>
+
+2. <!-- q: exact id="f19bc744" answer="3" tolerance="0.01" -->
+   A signal passes through $5/(s + 2)$ and, in parallel, through $2/(s + 2)$; the two outputs are subtracted. The pair acts as one block $k/(s + 2)$. What is $k$?
+
+   <details><summary>Answer</summary>
+
+   Parallel blocks subtract: $5/(s + 2) - 2/(s + 2) = \mathbf{3}/(s + 2)$, so $k = 3$.
+
+   </details>
+
+3. <!-- q: exact id="1fd3c5de" answer="3.3333" sigfigs="3" -->
+   A negative feedback loop has forward gain $G = 10$ and feedback block $H = 0.2$ (both constant). What is $C/R$, to three significant figures?
+
+   <details><summary>Answer</summary>
+
+   $C/R = G/(1 + GH) = 10 / (1 + 10 \times 0.2) = 10/3 = \mathbf{3.33}$.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 0b4b8ee4-8459-4122-b537-eae01bb68eaf -->
 
@@ -268,6 +346,7 @@ That closes section C.
 ## Related
 <!-- bite: fd0c0b59-bb91-476f-8e83-12e717ef7bce -->
 
+- Previous: [[mechatronics/16-rotational-systems|16 — Rotational Systems]] — the transfer functions that go inside these blocks.
 - [[control-theory/09-block-diagrams-1|Control Theory: Block Diagrams 1]]: block-diagram algebra in more depth.
 - [[mechatronics/15-transfer-functions|Transfer Functions]]: what goes inside each block.
 

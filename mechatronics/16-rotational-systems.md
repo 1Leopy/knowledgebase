@@ -61,6 +61,17 @@ $$\frac{\theta(s)}{T(s)} = \frac{1}{Js^2 + fs + K}$$
 
 Put it next to X(s)/F(s) = 1/(Ms² + fs + K). It is the same equation with new letters — which is the point.
 
+## Worked example 1: the disc, with numbers in
+<!-- bite: 816f20e0-5d46-4a38-bc91-8e003379f827 -->
+
+**Formula.** $\theta(s)/T(s) = 1/(Js^2 + fs + K)$; at steady state a held torque settles at $\theta = T/K$.
+
+**Knowns:** $J = 2\ \text{kg·m}^2$, $f = 8\ \text{N·m·s/rad}$, $K = 40\ \text{N·m/rad}$; held torque $T = 20\ \text{N·m}$. **Want:** transfer function and steady angle $= ?$
+
+**Put in the values:** $\theta(s)/T(s) = \mathbf{1/(2s^2 + 8s + 40)}$ and $\theta = 20 / 40 = \mathbf{0.5\ \text{rad}}$. Same shape as lesson 15's worked numbers — the analogy is doing exactly the work it promises.
+
+![Worked example 1: a disc with J = 2, f = 8, K = 40 has transfer function 1/(2s squared + 8s + 40) and a held torque of 20 settles at 0.5 rad](images/model-rot-we1.svg)
+
 ## The exam's system: J, K and f in a line
 <!-- bite: 67140011-0c25-4132-9229-2720b7451c4f -->
 
@@ -122,6 +133,17 @@ That lone factor s is a **pole at s = 0**, and it has a plain physical meaning. 
 Compare the disc-on-shaft system: there K is connected to ground, so it has no pole at zero and a steady torque gives a steady angle T/K.
 
 
+## Worked example 2: the steady turning speed, with numbers
+<!-- bite: 3a7a8131-4d5e-4c9c-9206-90872cdcdad4 -->
+
+**Formula.** In the $J$–$K$–$f$ system nothing springs $\theta_1$ to the wall, so once the shaft has wound up, the damper alone balances the torque: $f\omega = T$, i.e. $\omega = T/f$.
+
+**Knowns:** $T = 10\ \text{N·m}$ held, $f = 5\ \text{N·m·s/rad}$. **Want:** steady speed $= ?$
+
+**Put in the values:** $\omega = 10 / 5 = \mathbf{2\ \text{rad/s}}$, kept up for ever. Contrast worked example 1: there $K$ held the disc to a fixed angle; here there is no $K$ to the wall at $\theta_1$, so the answer is a speed, not a position. That difference *is* the pole at $s = 0$.
+
+![Worked example 2: in the J-K-f system a held torque of 10 with damper 5 keeps the assembly turning at 2 rad/s for ever](images/model-rot-we2.svg)
+
 ## Seeing the s in the denominator
 <!-- bite: 05211d8e-1225-4602-9f60-49a585bae028 -->
 
@@ -148,6 +170,17 @@ From the second, θ₂ = Kθ₁/(J₂s² + K). Substituting and simplifying:
 $$\frac{\theta_1(s)}{T(s)} = \frac{J_2s^2 + K}{s^2\left[J_1J_2s^2 + K(J_1 + J_2)\right]}$$
 
 The s² says: with no friction and no ground spring, a steady torque spins the whole pair up faster and faster. The bracket gives the twisting vibration between the two inertias.
+
+## Worked example 3: the twisting-mode frequency, with numbers
+<!-- bite: 0e4c2385-464b-4620-84bc-f4e7db1c469c -->
+
+**Formula.** The twisting vibration is the bracket set to zero: $J_1J_2s^2 + K(J_1 + J_2) = 0$. With $s^2 = -\omega^2$ for an oscillation, $\omega = \sqrt{K(J_1 + J_2)/(J_1J_2)}$.
+
+**Knowns:** $J_1 = 1\ \text{kg·m}^2$, $J_2 = 3\ \text{kg·m}^2$, $K = 8\ \text{N·m/rad}$. **Want:** twist frequency $\omega = ?$
+
+**Put in the values:** $\omega = \sqrt{8 \times (1 + 3) / (1 \times 3)} = \sqrt{32/3} = \mathbf{3.27\ \text{rad/s}}$. The slip to avoid: this oscillation sits *on top of* the free spin-up from the $s^2$ factor — relative twist at $3.27\ \text{rad/s}$, whole-pair acceleration from $T$ at the same time. Two motions, one transfer function.
+
+![Worked example 3: inertias 1 and 3 on a shaft of 8 twist relative to each other at 3.27 rad/s](images/model-rot-we3.svg)
 
 ## The class example: three inertias
 <!-- bite: 6722d8f1-86c5-46f6-9ded-3abcbfe8f1ed -->
@@ -219,6 +252,14 @@ Read it physically: the s² is the whole assembly spinning up freely (no ground 
 - **Mixing up K₁ and K₂ in the three-inertia system.** K₁ goes to J₁, K₂ to J₂. Swapping them still "looks right" but gives a different answer.
 - **Not cancelling the constant terms.** If your three-inertia denominator has a constant K₁²K₂ term, you have made an algebra slip: it must cancel.
 - **Units.** Torque in N·m, angle in rad, J in kg·m² — never degrees in the equations.
+- **Expecting a settled angle where there is no ground spring.** In the $J$–$K$–$f$ and two-inertia systems a held torque gives a held *speed* (or endless spin-up), never a fixed angle. Check what is actually connected to the wall before quoting a steady value.
+
+## Limits: swapped letters, same assumptions
+<!-- bite: 6f8355d5-c93b-4eb6-8089-b0276a2ac28c -->
+
+- **Linear torsion.** Shaft stiffness $K$ and viscous $f$ are the ideal-element assumptions again: real shafts yield, real fluid dampers heat up and change viscosity.
+- **One axis.** Torsional models carry torque along a straight axis only. Bending, gyroscopic effects and gear-mesh compliance are outside this lesson's networks.
+- **Massless points still count.** Shaft ends and coupling points without inertia keep their equations (worked examples and the pitfalls both press this); deleting them silently changes the order of the system.
 
 ## Check your understanding
 <!-- bite: 5937d780-8443-4742-a490-c902be9657f9 -->
@@ -310,6 +351,24 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="85e6bece" answer="4" tolerance="0.01" -->
+   A disc has $J = 3.5\ \text{kg·m}^2$. A torque of $14\ \text{N·m}$ is suddenly applied with the shaft untwisted and the disc at rest, so the spring and damper exert nothing yet. What is its angular acceleration at that instant, in rad/s²?
+
+   <details><summary>Answer</summary>
+
+   $T = J\alpha$ with the other terms zero: $\alpha = 14 / 3.5 = \mathbf{4\ \text{rad/s}^2}$.
+
+   </details>
+
+3. <!-- q: exact id="5af18709" answer="0.5" tolerance="0.01" -->
+   A disc on a shaft has $\theta(s)/T(s) = 1/(Js^2 + fs + K)$ with $K = 60\ \text{N·m/rad}$. A held torque of $30\ \text{N·m}$ is applied. Once settled, what is the angle, in radians?
+
+   <details><summary>Answer</summary>
+
+   At steady state $\theta = T/K = 30 / 60 = \mathbf{0.5\ \text{rad}}$.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 4b72f8a9-ae2c-4bc5-ba48-72ab58dcb9e7 -->
 
@@ -329,6 +388,7 @@ Recap: torque, angle and inertia replace force, displacement and mass; one node 
 ## Related
 <!-- bite: 9e95b575-b7ab-4e03-afd6-98fa1b02b548 -->
 
+- Previous: [[mechatronics/15-transfer-functions|15 — Transfer Functions]] — the derivation method used here.
 - [[mechatronics/18-electrical-systems-and-analogies|Electrical Systems and the Two Analogies]]: the exam's "analogous electrical circuits" for these rotational systems.
 - [[robotics/09-dynamics|Robotics: Dynamics]]: torques in a robot arm.
 

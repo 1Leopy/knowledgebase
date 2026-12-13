@@ -128,12 +128,37 @@ From the notes' Example 1. In **force–voltage**, the force becomes a voltage s
 
 ![Force-voltage analogue of the mass-spring-damper: a voltage source e = F drives loop current i = v through L = M, R = f and C = 1/K in series](images/model-msd-fv.svg)
 
+## Worked example 1: force–voltage, with numbers in
+<!-- bite: 86136f01-4d23-436e-b707-9d9cc39882c6 -->
+
+**Formula.** From the table: $L = M$, $R = f$, $C = 1/K$, source $e = F$, loop current $i = v$.
+
+**Knowns:** $M = 2\ \text{kg}$, $f = 5\ \text{N·s/m}$, $K = 20\ \text{N/m}$. **Want:** the three element values $= ?$
+
+**Put in the values:** $L = \mathbf{2\ \text{H}}$, $R = \mathbf{5\ \Omega}$, $C = 1/20 = \mathbf{0.05\ \text{F}}$, in series around one loop. The reciprocal is the whole point: stiffness $20$ becomes capacitance $0.05$, not $20\ \text{F}$ — pitfall number one, with numbers on it.
+
+![Worked example 1: force-voltage circuit with numbers: L = 2, R = 5, C = 0.05 in series, source e = F, loop current i = v](images/model-ana-we1.svg)
+
 ## The mass–spring–damper: the force–current circuit
 <!-- bite: 9d0b259c-f207-454f-a807-c03153d9648b -->
 
 In **force–current**, the force becomes a current source, and everything sharing the mass's velocity shares one node voltage, so the elements go **in parallel**: C = M, R = 1/f, L = 1/K.
 
 ![Force-current analogue of the mass-spring-damper: a current source i = F feeds a node with voltage e = v, which connects to ground through C = M, R = 1/f and L = 1/K in parallel](images/model-msd-fi.svg)
+
+## Worked example 2: force–current, same system, numbers in
+<!-- bite: 0ba3a5dd-6ab9-4bd9-af48-b945661bfdaa -->
+
+**Formula.** From the other column: $C = M$, $R = 1/f$, $L = 1/K$, source $i = F$, node voltage $e = v$.
+
+**Knowns:** the same $M = 2\ \text{kg}$, $f = 5\ \text{N·s/m}$, $K = 20\ \text{N/m}$. **Want:** the three element values $= ?$
+
+**Put in the values:** $C = \mathbf{2\ \text{F}}$, $R = 1/5 = \mathbf{0.2\ \Omega}$, $L = 1/20 = \mathbf{0.05\ \text{H}}$, all in parallel at one node. Compare worked example 1: the mass is now a capacitor, the damper is now a *conductance* ($1/R = f$, hence $R = 0.2$), and the spring is an inductor. Same machine, dual circuit — both obey the same equation.
+
+## Seeing worked example 2
+<!-- bite: 5e400a3d-eef1-4e25-8fb3-df30bb103fcb -->
+
+![Worked example 2: force-current circuit with numbers: C = 2, R = 0.2, L = 0.05 in parallel, source i = F, node voltage e = v](images/model-ana-we2.svg)
 
 ## How to draw any analogous circuit
 <!-- bite: 3a552722-b712-4161-99f1-c6ec13f999d8 -->
@@ -169,6 +194,17 @@ Two nodes in the network, so two loops. Loop 1 (current i₁ = ω₁) holds the 
 ![Torque-voltage analogue of the J-K-f system: two meshes. The left mesh, with current omega1, holds the voltage source e = T and the inductor L = J; the middle branch shared by both meshes is the capacitor C = 1/K; the right mesh, with current omega2, holds the resistor R = f](images/model-rot-tv.svg)
 
 Its loop equations, L di₁/dt + (1/C)∫(i₁ − i₂)dt = e and (1/C)∫(i₂ − i₁)dt + Ri₂ = 0, match the torque equations letter for letter.
+
+## Worked example 3: torque–voltage for J–K–f, with numbers
+<!-- bite: b4192d5d-a167-4188-acdd-8b17da599fba -->
+
+**Formula.** Torque–voltage: $L = J$ in loop 1, shared capacitor $C = 1/K$ between the loops, $R = f$ in loop 2.
+
+**Knowns:** $J = 2\ \text{kg·m}^2$, $K = 10\ \text{N·m/rad}$, $f = 4\ \text{N·m·s/rad}$. **Want:** the three element values $= ?$
+
+**Put in the values:** $L = \mathbf{2\ \text{H}}$, $C = 1/10 = \mathbf{0.1\ \text{F}}$ (the shared branch, because the shaft joins two nodes), $R = \mathbf{4\ \Omega}$. This is the exam's rotational circuit with the numbers filled in — the drawing does not change, only the labels gain values.
+
+![Worked example 3: torque-voltage circuit with numbers: L = 2 in the first loop, shared capacitor C = 0.1, R = 4 in the second loop, loop currents omega1 and omega2](images/model-ana-we3.svg)
 
 ## The torque–current circuit
 <!-- bite: 4c3a9bc8-54a9-4ecc-9dc4-49778abbdc28 -->
@@ -206,6 +242,14 @@ The 2025/26 exam asks how the choice of analogy affects the representation. Both
 - **Drawing the force–voltage circuit with the network's shape.** It must be the dual: elements in parallel mechanically are in series in the loop.
 - **Forgetting the shared branch.** An element between two nodes goes in the branch shared by both loops in force–voltage, and between the two nodes in force–current.
 - **Velocity, not displacement, is the circuit variable you draw.** Loop currents and node voltages are velocities; charge and flux are the displacements.
+- **Reading the table row-wise across analogies.** Mass is $L$ in one column and $C$ in the other; velocity is current in one and voltage in the other. Pick the column first, then read down it — mixing columns mid-circuit is the quiet way to be wrong.
+
+## Limits: analogies rename, they do not repair
+<!-- bite: 670f1940-f43a-4ef8-8528-2ba36c133da2 -->
+
+- **Ideal elements only.** The tables map linear $M$, $f$, $K$ to linear $L$, $R$, $C$. Nonlinear mechanics (stiffening springs, stiction) has no single bilinear electrical twin here.
+- **Units travel awkwardly.** $C = 1/K$ in farads-from-newtons-per-metre is a formal mapping, not a buildable capacitor value to order from a catalogue. These circuits are for equations and simulation.
+- **Two correct answers.** Force–voltage and force–current both exactly reproduce the mechanical equations; an exam mark scheme that accepts one must accept the other. Choose per the drawing rule you can execute without slips.
 
 ## Check your understanding
 <!-- bite: 51152ae3-87f7-45b8-96fc-8e138276bb1f -->
@@ -301,6 +345,24 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="cc97868f" answer="0.0125" tolerance="0.0001" -->
+   In a force–voltage analogue, a spring has $K = 80\ \text{N/m}$. What capacitance, in farads, represents it?
+
+   <details><summary>Answer</summary>
+
+   $C = 1/K = 1/80 = \mathbf{0.0125\ \text{F}}$.
+
+   </details>
+
+3. <!-- q: exact id="d2017da8" answer="0.125" tolerance="0.0001" -->
+   In a force–current analogue, a damper has $f = 8\ \text{N·s/m}$. What resistance, in ohms, represents it?
+
+   <details><summary>Answer</summary>
+
+   Friction maps to conductance in force–current, so $R = 1/f = 1/8 = \mathbf{0.125\ \Omega}$ (not $8\ \Omega$ — that is the force–voltage value).
+
+   </details>
+
 ## Before moving on
 <!-- bite: afa1b3ed-f824-4132-9f0d-999a552d9c16 -->
 
@@ -313,6 +375,7 @@ Recap: series RLC ↔ force–voltage (L = M, R = f, C = 1/K, velocity ↔ curre
 ## Related
 <!-- bite: 3bf28500-ccb4-4cf5-9e10-6ffa470db59e -->
 
+- Previous: [[mechatronics/17-block-diagram-reduction|17 — Block Diagram Reduction]] — the algebra that also manipulates these circuits' transfer functions.
 - [[mechatronics/16-rotational-systems|Rotational Systems]]: the J–K–f system's torque equations.
 - [[control-theory/05-modelling-3|Control Theory: Modelling 3]]: electrical modelling from the control side.
 

@@ -81,6 +81,17 @@ Here is the mass–spring–damper next to its transfer function. Everything abo
 
 ![Left: the mass-spring-damper, mass M hanging from spring K and damper f, pulled by force F(t), moving x(t). Right: the same system as one transfer-function box: F(s) goes in, the box holds 1/(Ms² + fs + K), and X(s) comes out](images/model-msd-tf.svg)
 
+## Worked example: the running example, with numbers
+<!-- bite: 8ad29ce9-3da3-4ff1-a03f-d27a38a3e68d -->
+
+**Formula.** $X(s)/F(s) = 1/(Ms^2 + fs + K)$; at steady state ($s \to 0$) it becomes $1/K$, so a held force settles at $x = F/K$.
+
+**Knowns:** $M = 3\ \text{kg}$, $f = 9\ \text{N·s/m}$, $K = 27\ \text{N/m}$; held force $F = 54\ \text{N}$. **Want:** the transfer function and the steady displacement $= ?$
+
+**Put in the values:** $X(s)/F(s) = \mathbf{1/(3s^2 + 9s + 27)}$, and $x = 54 / 27 = \mathbf{2\ \text{m}}$. Numbers do not change the derivation — they make its checks possible: units, order, and the $s \to 0$ limit can all be exercised on a concrete fraction.
+
+![The running example with numbers: M = 3, f = 9, K = 27 gives the box 1/(3s squared + 9s + 27), and a held force of 54 N settles at 2 m](images/model-tf-we-num.svg)
+
 ## The impulse response
 <!-- bite: 3a6d7201-de49-4222-810e-013f3c3c388b -->
 
@@ -154,6 +165,20 @@ Its roots are the **poles**, and they decide how the system behaves: how fast it
 Three mass–spring–dampers with different values, and the roots of $Ms^2 + fs + K = 0$ for each. Where the poles sit tells you how the mass moves.
 
 ![Poles of the mass-spring-damper characteristic equation M s squared plus f s plus K = 0, on the s-plane, for three example values. With M = 1, f = 4, K = 3 the poles are -1 and -3 on the real axis: the mass settles without oscillating. With M = 1, f = 2, K = 5 they are -1 plus and minus 2j: it oscillates while settling. With no damper, f = 0 and K = 4, they are plus and minus 2j on the imaginary axis: it oscillates for ever, like the tapped mass](images/sweep-poles.svg)
+
+## Worked example: poles with numbers
+<!-- bite: e8be25ec-9469-45ab-8f2a-4f5f1acaf356 -->
+
+**Formula.** Characteristic equation $Ms^2 + fs + K = 0$; divide through, then factor or use the quadratic formula.
+
+**Knowns:** $M = 2\ \text{kg}$, $f = 10\ \text{N·s/m}$, $K = 12\ \text{N/m}$. **Want:** the poles $= ?$
+
+**Put in the values:** $2s^2 + 10s + 12 = 0$, divide by $2$: $s^2 + 5s + 6 = 0 = (s + 2)(s + 3)$, so the poles are $\mathbf{s = -2}$ and $\mathbf{s = -3}$. Both real and negative: the mass settles without oscillating, the slow pole ($-2$) setting the settling pace. Contrast the picture above: equal-ish poles on the real axis settle plainly; a complex pair rings while it settles; a pole on the imaginary axis never settles at all.
+
+## Seeing the poles with numbers
+<!-- bite: 23496a77-bea3-4711-90d1-73dc7ed676fe -->
+
+![Poles with numbers: M = 2, f = 10, K = 12 gives poles at s = -2 and s = -3 on the real axis, so the system settles without oscillating](images/model-tf-we-poles.svg)
 
 ## Systems with several inputs and outputs
 <!-- bite: d9a7787c-b215-4fde-82ab-cac170679a80 -->
@@ -266,6 +291,14 @@ The 2024/25 exam asks how the transfer function helps analyse the response and d
 - **Stopping before eliminating.** For two masses, the answer must contain only X₁ and F — eliminate X₂ completely.
 - **Confusing the characteristic equation with the transfer function.** It is just the denominator, set to zero.
 - **Using the cart's u as a force.** In the cart, u is a displacement, so the input appears through the spring and damper, not as a force.
+- **Reading poles off the wrong polynomial.** Poles come from the denominator only. Numerator roots are zeros — they shape the response but do not decide stability.
+
+## Limits: when the fraction stops telling the truth
+<!-- bite: d61ada42-2f7a-4993-8f8e-f3aa561d3f94 -->
+
+- **Linear, time-invariant, at rest.** Everything in this lesson assumes an LTI system with zero initial conditions. Stiffening springs, sticking friction, or a system already moving add terms the bare fraction does not contain.
+- **Properness is physics.** Strictly proper transfer functions (denominator degree above numerator) are the buildable ones; an improper answer in an exam usually means an algebra slip upstream, not a discovery.
+- **Poles locate, they do not finish.** Pole positions say settle/ring/never-settle and how fast; amplitudes still need the input's transform multiplied in and inverted.
 
 ## Check your understanding
 <!-- bite: 88dabff2-3d15-4465-8c02-1472ac29a76d -->
@@ -372,6 +405,15 @@ Try each one before you open the answer.
 
    </details>
 
+3. <!-- q: exact id="f9cd9224" answer="0.5" tolerance="0.01" -->
+   A mass–spring–damper has $X(s)/F(s) = 1/(Ms^2 + fs + K)$ with $K = 40\ \text{N/m}$. A constant force of $20\ \text{N}$ is applied and held. Once the motion has died away, what is the displacement in metres?
+
+   <details><summary>Answer</summary>
+
+   At steady state $s \to 0$, so $x = F/K = 20 / 40 = \mathbf{0.5\ \text{m}}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: df011c18-6815-41b8-8b4e-f91aba3e7b9a -->
 
@@ -384,6 +426,7 @@ Recap: G(s) = C(s)/R(s) with zero initial conditions, and G(s) = L[g(t)]; d/dt �
 ## Related
 <!-- bite: 838b4161-44dc-4372-b7d5-60fde2802167 -->
 
+- Previous: [[mechatronics/14-translational-systems|14 — Translational Systems]] — the equations this lesson transforms.
 - [[control-theory/index|Control Theory]]: poles, step responses and stability in depth.
 - [[mechatronics/17-block-diagram-reduction|Block Diagram Reduction]]: combining transfer functions into one.
 

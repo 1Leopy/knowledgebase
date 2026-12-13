@@ -65,6 +65,28 @@ $$F = M\frac{d^2x}{dt^2} + f\frac{dx}{dt} + Kx$$
 
 In words: the applied force is used up three ways — accelerating the mass, pushing the damper and stretching the spring. In velocity form (v = dx/dt), the same equation is F = M dv/dt + f v + K∫v dt, which is the form we will need for the electrical analogies.
 
+## Worked example 1: the equation of motion, with numbers in
+<!-- bite: d3e8b806-6d25-4e2b-b073-360a399f02b3 -->
+
+**Formula.** $F = M\ddot{x} + f\dot{x} + Kx$.
+
+**Knowns:** $M = 3\ \text{kg}$, $f = 5\ \text{N·s/m}$, $K = 12\ \text{N/m}$; at this instant $x = 0.05\ \text{m}$, $\dot{x} = 0.4\ \text{m/s}$, $\ddot{x} = 1.2\ \text{m/s}^2$. **Want:** $F = ?$
+
+**Put in the values:**
+
+| Term | Working | Value |
+| --- | --- | --- |
+| $M\ddot{x}$ | $3 \times 1.2$ | $3.6\ \text{N}$ |
+| $f\dot{x}$ | $5 \times 0.4$ | $2.0\ \text{N}$ |
+| $Kx$ | $12 \times 0.05$ | $0.6\ \text{N}$ |
+
+$F = 3.6 + 2.0 + 0.6 = \mathbf{6.2\ \text{N}}$. The table is the point: each element contributes one term, and the exam's "at this instant" questions are exactly this substitution, in this order.
+
+## Seeing worked example 1
+<!-- bite: bf2fdb98-4175-4be7-a555-de33f71ea7cc -->
+
+![Worked example 1: with M = 3, f = 5, K = 12 at x = 0.05, velocity 0.4, acceleration 1.2, the three terms are 3.6, 2.0 and 0.6 N, total F = 6.2 N](images/model-trans-we1.svg)
+
 ## Step 3: the mechanical network
 <!-- bite: 10736ac3-3c2d-48ab-8df7-51962c784043 -->
 
@@ -84,6 +106,22 @@ The network gives a rule that writes the equation for you:
 > **At each node, the sum of the forces through every element attached to it equals the applied force at that node.** An element between the node and the reference uses that node's displacement. An element between two nodes uses the difference: this node's displacement minus the other's.
 
 For our one node: M d²x/dt² + f dx/dt + Kx = F. The same answer as the free-body diagram, without drawing a single arrow. The rule really pays off when there are several masses.
+
+## Worked example 2: two nodes, writing both equations
+<!-- bite: 5839267e-f28b-44e6-a5c7-66880b96df35 -->
+
+A fresh topology: spring $K_1$ and force $F$ act at mass $M_1$ (node $x_1$); spring $K_2$ and damper $f_2$ join $M_1$ to $M_2$ (node $x_2$); there is no spring from $M_2$ to the ceiling.
+
+**Formula.** At each node: element forces sum to the applied force there; between-node elements use the difference.
+
+**Knowns:** the network below. **Want:** both equations $= ?$
+
+**Put in the values (node by node):** node $x_1$: $M_1\ddot{x}_1 + K_1x_1 + K_2(x_1 - x_2) + f_2(\dot{x}_1 - \dot{x}_2) = \mathbf{F}$. Node $x_2$: $M_2\ddot{x}_2 + K_2(x_2 - x_1) + f_2(\dot{x}_2 - \dot{x}_1) = \mathbf{0}$. The coupler terms are mirror images — that check, from the “Checking the equations” section, is how you know the signs are right before any numbers appear.
+
+## Seeing worked example 2
+<!-- bite: a8d940c6-274f-4088-937f-dea587510632 -->
+
+![Worked example 2: mechanical network with node x1 carrying spring K1, force F and mass M1, spring K2 and damper f2 joining x1 to x2, and mass M2 at x2, all masses to the reference](images/model-trans-we2.svg)
 
 ## A three-mass system
 <!-- bite: 05631010-3e17-4994-a09b-174a6b4fe6b3 -->
@@ -132,6 +170,20 @@ Two quick checks catch most mistakes:
 
 The equations are **coupled**: x₂ appears in the equation for x₁, so you cannot solve one mass without the others. That coupling is the whole reason a train or a suspension behaves the way it does.
 
+## Worked example 3: the massless node, fresh topology
+<!-- bite: df7bb462-d8b4-41cb-8cab-2af5029486ee -->
+
+**Formula.** The node rule again — but the massless node's equation has no $M\ddot{x}$ term, only the forces through its elements.
+
+**Knowns:** damper $f_1$ joins the ceiling to a massless point $P$ (node $x_2$); spring $K_1$ joins $P$ to mass $M_1$ (node $x_1$); spring $K_2$ joins $M_1$ to the ceiling; force $F$ acts on $M_1$. **Want:** both equations $= ?$
+
+**Put in the values:** massless node $x_2$: $f_1\dot{x}_2 + K_1(x_2 - x_1) = \mathbf{0}$ (no inertia term — $P$ has no mass). Mass node $x_1$: $M_1\ddot{x}_1 + K_2x_1 + K_1(x_1 - x_2) = \mathbf{F}$. Dropping the massless equation entirely — “$P$ is nothing, so nothing to write” — loses the link between $f_1$ and $K_1$ and makes the system unsolvable. Massless is not equationless.
+
+## Seeing worked example 3
+<!-- bite: 9a007454-e122-4627-9966-e74600776c36 -->
+
+![Worked example 3: network with massless node x2 joined by damper f1 to the reference and spring K1 to mass M1 at node x1, which also carries force F, mass M1 and spring K2; the massless node has no mass box](images/model-trans-we3.svg)
+
 ## Terms used in translational modelling
 <!-- bite: 4fe35d91-816b-4c5c-93c4-e2142de19678 -->
 
@@ -149,6 +201,14 @@ The equations are **coupled**: x₂ appears in the equation for x₁, so you can
 - **Forgetting an element that touches the ceiling or wall.** It goes from the node to the reference, not nowhere.
 - **Leaving gravity in.** Measure displacements from the rest position, and the static weight is already balanced by the springs.
 - **Inventing a mass at a joint.** A point between a spring and a damper with no mass is a massless node: its equation has no M d²x/dt² term, but it still needs an equation.
+- **Writing a ceiling element as a difference.** An element whose far end is the ceiling or wall uses the node's displacement alone ($K_1x_1$, not $K_1(x_1 - x_2)$). The reference is a node that never moves.
+
+## Limits: what the network quietly assumes
+<!-- bite: a30f11cb-9bbc-4b3f-b844-604331c8524e -->
+
+- **Displacements from rest.** Gravity has been balanced away by measuring from the static rest position. Measure from somewhere else and a constant gravity term re-enters every equation.
+- **Rigid joints, linear elements.** Nodes assume everything attached to a part shares its displacement exactly, and springs/dampers stay linear. Flexible mountings and stiffening springs need extra nodes or nonlinear terms.
+- **One direction.** The network models motion along one line. Sideways forces, friction direction changes and rotations each need their own modelling pass.
 
 ## Check your understanding
 <!-- bite: 990e9593-6fc0-4ef5-b03f-4cc8d8b1d5b4 -->
@@ -241,6 +301,29 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="229f967b" answer="5.4" tolerance="0.01" -->
+   A hanging mass–spring–damper obeys $F = M\ddot{x} + f\dot{x} + Kx$ with $M = 4\ \text{kg}$, $f = 6\ \text{N·s/m}$, $K = 20\ \text{N/m}$. At one instant $x = 0.02\ \text{m}$, $\dot{x} = 0.3\ \text{m/s}$, $\ddot{x} = 0.8\ \text{m/s}^2$. What applied force $F$, in newtons, is acting?
+
+   <details><summary>Answer</summary>
+
+   $F = 4 \times 0.8 + 6 \times 0.3 + 20 \times 0.02 = 3.2 + 1.8 + 0.4 = \mathbf{5.4\ \text{N}}$.
+
+   </details>
+
+3. <!-- q: mcq id="c13e3df6" -->
+   Spring $K_1$ and force $F$ act at mass $M_1$ (displacement $x_1$, down). Spring $K_2$ **and** damper $f_2$ join $M_1$ to mass $M_2$ below ($x_2$, down). Nothing connects $M_2$ to the ceiling except through $M_1$. Which is the equation for $M_2$?
+
+   - [ ] $M_2\ddot{x}_2 + K_2x_2 + f_2\dot{x}_2 = 0$
+   - [x] $M_2\ddot{x}_2 + K_2(x_2 - x_1) + f_2(\dot{x}_2 - \dot{x}_1) = 0$
+   - [ ] $M_2\ddot{x}_2 + K_2(x_1 - x_2) + f_2(\dot{x}_1 - \dot{x}_2) = F$
+   - [ ] $M_2\ddot{x}_2 + K_2(x_2 - x_1) = F$
+
+   <details><summary>Answer</summary>
+
+   $M_2$ touches only the coupler elements, so both use differences $x_2 - x_1$, and there is no applied force on $M_2$. The first option wrongly treats the coupler as if it went to the ceiling.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 7fb2ec9a-5b82-4033-aebc-1821e7400a17 -->
 
@@ -263,6 +346,7 @@ Recap: list the forces on each mass (free-body diagram) or draw the network (nod
 ## Related
 <!-- bite: 44f4f4aa-fa0b-41b4-830f-8ca47bf9def7 -->
 
+- Previous: [[mechatronics/13-mechanical-system-elements|13 — Mechanical System Elements]] — the element laws this lesson connects.
 - [[mechatronics/19-two-mass-coupled-systems|Two-Mass Coupled Systems and Analogies]]: the two-train-car system, done end to end.
 - [[control-theory/04-modelling-2|Control Theory: Modelling 2]]: more modelling practice from the control side.
 

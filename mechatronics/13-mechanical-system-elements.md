@@ -53,6 +53,17 @@ If you know the weight W instead, use M = W/g. A block that weighs 98.1 N has ma
 
 One thing to notice: a mass has only **one** end. Its acceleration is measured against the fixed ground, never against another mass. Hold on to that, because it decides how masses are drawn in a mechanical network later.
 
+## Worked example 1: from weight to mass to force
+<!-- bite: 8443b003-5113-4166-883d-bc99ad99b474 -->
+
+**Formula.** Weight to mass: $M = W/g$. Force to accelerate: $F = M\,d^2x/dt^2$, here with a given acceleration $a$.
+
+**Knowns:** $W = 117.72\ \text{N}$, $g = 9.81\ \text{m/s}^2$, $a = 1.5\ \text{m/s}^2$. **Want:** $M = ?$, then $F = ?$
+
+**Put in the values:** $M = 117.72 / 9.81 = \mathbf{12\ \text{kg}}$, then $F = 12 \times 1.5 = \mathbf{18\ \text{N}}$. The slip this guards against is feeding the weight ($117.72$) straight into $F = Ma$: newtons of weight and newtons of accelerating force are different quantities that happen to share a unit.
+
+![Worked example 1: a block weighs 117.72 N so its mass is 12 kg, and accelerating it at 1.5 metres per second squared needs 18 N](images/model-elem-we1.svg)
+
 ## The spring, K
 <!-- bite: 17b62e77-7ae4-4cb2-bf9b-1efe225d56cf -->
 
@@ -71,6 +82,17 @@ The spring's two ends, at $x_1$ and $x_2$, and the damper's two ends, at $v_1$ a
 
 ![The three translational elements: a mass M with force F and displacement x, a spring K between ends x1 and x2, and a damper f between ends with velocities v1 and v2, each with its force equation underneath](images/model-elements.svg)
 
+## Worked example 2: a spring whose far end is ahead (the sign slip case)
+<!-- bite: 48287d0d-845f-4a78-b707-ea4ea107d679 -->
+
+**Formula.** $F = K(x_1 - x_2)$ — the *difference*, in that order.
+
+**Knowns:** $K = 300\ \text{N/m}$, $x_1 = 0.02\ \text{m}$, $x_2 = 0.05\ \text{m}$. **Want:** $F = ?$
+
+**Put in the values:** $F = 300 \times (0.02 - 0.05) = 300 \times (-0.03) = \mathbf{-9\ \text{N}}$. The magnitude is $9\ \text{N}$; the minus sign is the information that end 2 has moved further than end 1, so the spring pushes the other way. Taking $|x_1 - x_2|$ and guessing the direction afterwards is how sign errors are born.
+
+![Worked example 2: ends at 0.02 m and 0.05 m on a 300 N per metre spring give F = 300 x (0.02 - 0.05) = -9 N, the push reversed because the second end is ahead](images/model-elem-we2.svg)
+
 ## The damper, f
 <!-- bite: e871917e-0892-4d6c-a2fa-b97bd2a0d51c -->
 
@@ -79,6 +101,17 @@ The **damper**, also called friction, is the element that **dissipates** energy 
 $$F = f(v_1 - v_2) = f\left(\frac{dx_1}{dt} - \frac{dx_2}{dt}\right)$$
 
 f is the **viscous friction coefficient**, in N·s/m. A shock absorber is a damper: oil forced through small holes. With f = 20 N·s/m and the ends moving at 0.5 m/s and 0.2 m/s, it resists with 20 × 0.3 = 6 N.
+
+## Worked example 3: damper ends moving opposite ways
+<!-- bite: 1f6b9a41-72e9-4552-bf95-e3c474aabb64 -->
+
+**Formula.** $F = f(v_1 - v_2)$, with signed velocities.
+
+**Knowns:** $f = 25\ \text{N·s/m}$, $v_1 = 0.6\ \text{m/s}$, $v_2 = -0.2\ \text{m/s}$ (opposite direction, hence the sign). **Want:** $F = ?$
+
+**Put in the values:** $v_1 - v_2 = 0.6 - (-0.2) = 0.8\ \text{m/s}$, so $F = 25 \times 0.8 = \mathbf{20\ \text{N}}$. Ends moving *apart* separate faster than either moves alone — the difference adds their speeds. Writing $0.6 - 0.2$ here (dropping the minus sign on $v_2$) is the slip.
+
+![Worked example 3: ends at 0.6 and -0.2 metres per second on a 25 unit damper give a difference of 0.8 and a force of 20 N](images/model-elem-we3.svg)
 
 ## Here are the three rotational elements
 <!-- bite: f51722e8-92ff-47be-ae8c-4085faa6889a -->
@@ -109,6 +142,17 @@ $$T = f(\omega_1 - \omega_2) = f\left(\frac{d\theta_1}{dt} - \frac{d\theta_2}{dt
 
 Here f is in N·m·s/rad. Look at the pattern across both sets: the mass and inertia use the **second** derivative, the dampers use the **first**, and the springs use the variable **itself**. That pattern is the whole of the next lesson in disguise.
 
+## Worked example 4: torque from angular acceleration
+<!-- bite: 4e1e159a-7b14-4ffb-942e-93cb4e509c27 -->
+
+**Formula.** $T = J\alpha$, with $\alpha = d\omega/dt$ the angular acceleration.
+
+**Knowns:** $J = 0.8\ \text{kg·m}^2$, $\alpha = 15\ \text{rad/s}^2$. **Want:** $T = ?$
+
+**Put in the values:** $T = 0.8 \times 15 = \mathbf{12\ \text{N·m}}$. This is worked example 1 with the letters swapped — mass to inertia, force to torque, acceleration to angular acceleration. The torsional spring and rotational damper twins work the same way, with differences: $T = K(\theta_1 - \theta_2)$ and $T = f(\omega_1 - \omega_2)$.
+
+![Worked example 4: inertia 0.8 at angular acceleration 15 needs torque 12 N m](images/model-elem-we4.svg)
+
 ## Seeing the rotational elements again
 <!-- bite: c0412802-07bd-4f13-b31a-41c9fd55c93e -->
 
@@ -126,6 +170,17 @@ $$D = \frac{d}{dt}, \qquad \frac{1}{D}(\cdot) = \int_{t_0}^{t}(\cdot)\,d\tau$$
 In D form the three elements become F = M·D²x, F = fDx and F = Kx. A whole equation shortens too: the notes' example d²x/dt² − 6 dx/dt + x = dr/dt − 1 is written D²x(t) − 6Dx(t) + x(t) = Dr(t) − 1, and dx/dt + x − ∫x dt + r = 0 becomes Dx(t) + x(t) − (1/D)x(t) + r(t) = 0.
 
 This is not just neat writing. When we take the Laplace transform with zero initial conditions, D simply becomes s. That is how we will turn these equations into transfer functions.
+
+## Worked example 5: a whole equation in D form
+<!-- bite: 928622a5-5840-409e-b001-559c4d12c64e -->
+
+**Formula.** Mass term $M\,D^2x$, damper term $f\,Dx$, spring term $Kx$ — second derivative, first derivative, itself.
+
+**Knowns:** $2\ddot{x} + 3\dot{x} + 5x = F(t)$. **Want:** the D-operator form $= ?$
+
+**Put in the values (term by term):** $2D^2x + 3Dx + 5x = F(t)$, so in D form the equation is $\mathbf{2D^2x + 3Dx + 5x = F}$. The slip is attaching $D$ to the spring term: a spring answers displacement, not its rate, so its term stays bare. When lesson 15 replaces $D$ by $s$, this line becomes the denominator $2s^2 + 3s + 5$ unchanged.
+
+![Worked example 5: the equation 2 second-derivative plus 3 first-derivative plus 5x becomes 2 D squared x plus 3 D x plus 5 x equals F](images/model-elem-we5.svg)
 
 ## Terms used for mechanical elements
 <!-- bite: 4b6acc6b-8185-4b38-bf86-7e463bd74d67 -->
@@ -146,6 +201,14 @@ This is not just neat writing. When we take the Laplace transform with zero init
 - **Mixing up which element uses which derivative.** Mass: second derivative. Damper: first derivative. Spring: none.
 - **Modelling Coulomb friction or stiction as f·v.** They are not linear; f·v is viscous friction only.
 - **Mismatched units.** Grams, millimetres and rpm must become kg, m and rad/s before using the equations.
+- **Feeding weight into $F = Ma$ (or $T = J\alpha$ with degrees).** Convert weight to mass first ($M = W/g$, worked example 1), and angles to radians before any rotational law.
+
+## Limits: ideal elements, honest ranges
+<!-- bite: e6831913-9d0a-4e62-bb26-dac3e1748a02 -->
+
+- **Linear means linear.** $F = Kx$ and $F = fv$ hold for the ideal elements. Real springs stiffen, real dampers fade with heat, and Coulomb friction and stiction are not $fv$ at all — the model says so in the damper section.
+- **Masses are measured from the ground.** The one-ended mass law assumes a fixed frame. In a moving vehicle the "ground" is the moving body, and the equations must be written about the right frame (lesson 14's networks handle this by drawing every mass to the reference).
+- **D is only shorthand.** $D^2x$ still means the second derivative; nothing here solves anything yet. Solving is lessons 14–15's work.
 
 ## Check your understanding
 <!-- bite: a1d513e4-56b0-4844-8bd2-7884a2136e39 -->
@@ -218,6 +281,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: da01be9c-46d3-4eb3-98ca-56c63f0402dd -->
+
+Fresh numbers. Work each one out before you type.
+
+1. <!-- q: exact id="474ebd19" answer="6.42" sigfigs="3" -->
+   A block weighs $63\ \text{N}$. Taking $g = 9.81\ \text{m/s}^2$, what is its mass, in kg, to three significant figures?
+
+   <details><summary>Answer</summary>
+
+   $M = W/g = 63 / 9.81 = \mathbf{6.42\ \text{kg}}$.
+
+   </details>
+
+2. <!-- q: exact id="d324e5db" answer="25" tolerance="0.01" -->
+   A spring has $K = 500\ \text{N/m}$ with ends at $x_1 = 0.09\ \text{m}$ and $x_2 = 0.04\ \text{m}$. What force, in newtons, does it exert?
+
+   <details><summary>Answer</summary>
+
+   $F = K(x_1 - x_2) = 500 \times 0.05 = \mathbf{25\ \text{N}}$.
+
+   </details>
+
+3. <!-- q: exact id="1ea1e6c9" answer="16" tolerance="0.01" -->
+   A torsional spring has $K = 40\ \text{N·m/rad}$. Its ends are twisted to $\theta_1 = 0.5\ \text{rad}$ and $\theta_2 = 0.1\ \text{rad}$. What torque, in N·m, is in the shaft?
+
+   <details><summary>Answer</summary>
+
+   $T = K(\theta_1 - \theta_2) = 40 \times 0.4 = \mathbf{16\ \text{N·m}}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 04250679-d851-476a-9d52-18f0f00540c4 -->
 
@@ -230,6 +325,7 @@ Recap: mass F = M d²x/dt² (kinetic energy); spring F = K(x₁ − x₂) (poten
 ## Related
 <!-- bite: c5bd0f7f-1c56-4134-a4ee-55cab2bb5cb4 -->
 
+- Previous: [[mechatronics/12-designing-a-sensor-system|12 — Designing a Sensor System]] — the sensor systems these elements will be modelled for.
 - [[control-theory/03-modelling-1|Control Theory: Modelling 1]]: the same element laws from the control side.
 - [[mechatronics/16-rotational-systems|Rotational Systems]]: the rotational elements put to work.
 

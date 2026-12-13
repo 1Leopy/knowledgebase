@@ -145,6 +145,39 @@ $$F = B'D + AD + A'BD' + AB'C'$$
 
 — still four terms, but now two of them need three-input ANDs: 10 literals instead of 8. The don't-cares let groups of two grow into groups of four, and each doubling removes a literal.
 
+## Worked example 1: all the odd minterms
+<!-- bite: 0253915a-3f54-4bc6-9350-e046415929db -->
+
+**Method.** Fill the map, group the largest rectangle you honestly can, then keep only the variables that do not change inside the group.
+
+**Knowns:** $F(A,B,C,D) = \sum m(1,3,5,7,9,11,13,15)$, no don't-cares. **Want:** a minimal expression $= ?$
+
+**Put in the values:** every listed minterm is odd, so $D = 1$ in all eight cells and nothing else is constant. The eight 1s form the right-hand half of the map — one group of 8 — keeping only $D$: $\mathbf{F = D}$, one literal. The check: group-of-8 $\Rightarrow$ $4 - 3 = 1$ literal, matching the term read off.
+
+![Worked example 1: the eight odd minterms fill the D = 1 half of the map as one group of eight, so F = D](images/model-kmap-we1.svg)
+
+## Worked example 2: the four corners (wrap-around)
+<!-- bite: 56a04afa-01c7-40fc-a2bd-557f06303e27 -->
+
+**Method.** Same steps — but now the group lives on the corners, which only works because the map wraps in both directions.
+
+**Knowns:** $F = \sum m(0,2,8,10)$, no don't-cares. **Want:** a minimal expression $= ?$
+
+**Put in the values:** the four 1s are the corners: $B = 0$ and $D = 0$ in all of them, while $A$ and $C$ vary. Corners are neighbours through the wrap (00 next to 10 in Gray order, in both axes), so they form one group of 4: $\mathbf{F = B'D'}$, two literals. Without wrap-around thinking this looks like four isolated minterms — the map's edges are joins, not walls.
+
+![Worked example 2: minterms 0, 2, 8, 10 occupy the four corners, one group of four through wrap-around in both directions, so F = B prime D prime](images/model-kmap-we2.svg)
+
+## Worked example 3: don't-cares completing a group
+<!-- bite: 508910b8-2d4a-46fd-88e9-54a6c07e58f0 -->
+
+**Method.** Fill the map with X in the don't-care cells, then use the same grouping rules — an X may be treated as 1 when it enlarges a group.
+
+**Knowns:** $F = \sum m(0,1,4,5,8,9) + \sum d(12,13)$. **Want:** a minimal expression, and what the don't-cares saved $= ?$
+
+**Put in the values:** the six 1s plus the two Xs exactly fill the left half ($C = 0$ columns), one group of 8: $\mathbf{F = C'}$, one literal. Forced to 0, the don't-cares would block that group, leaving two terms ($A'C' + B'C'$, four literals). Measured saving: one term and three literals — bought entirely by two cells whose output does not matter.
+
+![Worked example 3: minterms 0,1,4,5,8,9 with don't-cares 12,13 fill the C prime half; one group of eight through the X cells gives F = C prime](images/model-kmap-we3.svg)
+
 ## The robotic-arm function: a surprise
 <!-- bite: e5b86bdd-8670-4a81-b88b-e25fca9b18b7 -->
 
@@ -216,6 +249,13 @@ The exam also asks for the system-level impact (2024/25 Q4c, 2025/26 Q4d). The c
 - **Covering a don't-care for its own sake.** Use an X only when it makes a group bigger.
 - **Keeping a variable that changes inside the group.** Only the variables that stay fixed across the whole group survive.
 - **Stopping at "F = 1" without comment.** Say what it means for the hardware, and whether the don't-cares are safe to use.
+
+## Limits: minimal on paper, judged in hardware
+<!-- bite: bdb1af29-7d1a-4c9f-b1c3-c490dbefea6e -->
+
+- **Don't-cares are a safety claim.** Treating an X as 1 is free only if that input truly cannot occur — including under sensor faults. Worked example 3's saving is legitimate only under that condition; the robotic-arm section shows the careful alternative.
+- **Minimal ≠ unique, and ≠ every cost.** Alternative minimal expressions share term/literal counts but differ in glitching and sharing with other outputs; gate count also depends on available gate types.
+- **Two-level logic has a shape.** Sum-of-products fixes a NOT→AND→OR path; other technologies (multiplexers, ROMs, PLCs) cost differently, but the minimised function is still the right starting point.
 
 ## Check your understanding
 <!-- bite: 4dfcbef2-7b51-4226-a676-849b343eef81 -->
@@ -319,6 +359,15 @@ Try each one before you open the answer.
 
    </details>
 
+3. <!-- q: exact id="bf776a66" answer="26" tolerance="0.01" -->
+   A minimal sum-of-products is built as inverters, then AND gates, then one OR gate. The inverter delay is $6\ \text{ns}$, the AND delay $9\ \text{ns}$ and the OR delay $11\ \text{ns}$. What is the worst-case propagation delay, in ns?
+
+   <details><summary>Answer</summary>
+
+   The slowest path goes through all three levels: $6 + 9 + 11 = \mathbf{26\ \text{ns}}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 2d72fd4c-2b01-4d73-a718-41320e89b489 -->
 
@@ -328,11 +377,12 @@ Recap: Gray-coded map; group 1s in rectangles of powers of two, as big and as fe
 
 That closes section E and the SSG 415 core.
 
-**Next:** [[mechatronics/29-serial-and-parallel-manipulators|Serial and Parallel Manipulators]], which starts section F, the robotics follow-on course. (Lessons 21–28 are planned but not written yet, and nothing in section F depends on them.)
+**Next:** section F begins with [[mechatronics/21-analogue-signal-processing|Analogue Signal Processing]] — amplifiers and op-amp circuits that condition a sensor's signal before any logic like this lesson's has to act on it. (Lesson 21 is planned but not yet written; the robotics follow-on at lesson 29 comes after lessons 21–28.)
 
 ## Related
 <!-- bite: 4dc46cc3-e9e1-4912-aba9-52b907035ea8 -->
 
+- Previous: [[mechatronics/19-two-mass-coupled-systems|19 — Two-Mass Coupled Systems and Analogies]] — the last of the analogue modelling lessons before this digital one.
 - [[how-computers-work/index|How Computers Work]]: logic gates from the ground up.
 - [[mechatronics/02-the-five-elements-of-mechatronics|The Five Elements of Mechatronics]]: computers and logic systems, the element this lesson belongs to.
 

@@ -64,6 +64,28 @@ $$M_1\frac{dv_1}{dt} + f_1(v_1 - v_2) + K_1\int(v_1 - v_2)\,dt = F$$
 
 $$M_2\frac{dv_2}{dt} + f_2v_2 + K_2\int v_2\,dt + f_1(v_2 - v_1) + K_1\int(v_2 - v_1)\,dt = 0$$
 
+## Worked example 1: car 1's force at one instant, with numbers
+<!-- bite: 89634915-458f-4b26-84b0-f893dea3754d -->
+
+**Formula.** Car 1: $F = M_1\ddot{y}_1 + f_1(\dot{y}_1 - \dot{y}_2) + K_1(y_1 - y_2)$.
+
+**Knowns:** $M_1 = 2\ \text{kg}$ with $\ddot{y}_1 = 1.5\ \text{m/s}^2$; coupler $f_1 = 2\ \text{N·s/m}$ with relative velocity $\dot{y}_1 - \dot{y}_2 = 3\ \text{m/s}$; coupler $K_1 = 4\ \text{N/m}$ with relative displacement $y_1 - y_2 = 0.25\ \text{m}$. **Want:** $F = ?$
+
+**Put in the values:**
+
+| Term | Working | Value |
+| --- | --- | --- |
+| $M_1\ddot{y}_1$ | $2 \times 1.5$ | $3\ \text{N}$ |
+| $f_1(\dot{y}_1 - \dot{y}_2)$ | $2 \times 3$ | $6\ \text{N}$ |
+| $K_1(y_1 - y_2)$ | $4 \times 0.25$ | $1\ \text{N}$ |
+
+$F = 3 + 6 + 1 = \mathbf{10\ \text{N}}$. At this instant the coupler damper does twice the work of the inertia term — which is why the coupling, not the mass, dominates this system's instant behaviour.
+
+## Seeing worked example 1
+<!-- bite: 653de3bd-2f9c-40d4-ba51-2ddb2eff760b -->
+
+![Worked example 1: car 1 at one instant needs 3 N for its mass, 6 N against the coupler damper and 1 N against the coupler spring, total force 10 N](images/model-train-we1.svg)
+
 ## How the interaction forces couple the cars
 <!-- bite: 4eb8f844-0438-4a42-8a4e-3970db3e1c52 -->
 
@@ -129,6 +151,17 @@ The exam asks you to compare the models and evaluate their structural difference
 3. **Different analysis.** Force–current is solved by node analysis (KCL); force–voltage by mesh analysis (KVL).
 4. **Practical choice.** Force–current is quicker to draw and check against the machine. Force–voltage reads more intuitively for a force-driven system ("force is the push, like a voltage"), and the masses appear as inductors, which, like masses, resist sudden changes.
 
+## Worked example 2: both circuits' element values, with numbers
+<!-- bite: ee1d012a-6967-4a5d-b8ef-21db9e7e3fe9 -->
+
+**Formula.** Lesson 18's tables, applied row by row to both cars and both couplers.
+
+**Knowns:** $M_1 = 2\ \text{kg}$, $M_2 = 3\ \text{kg}$, $f_1 = 1$, $f_2 = 2\ \text{N·s/m}$, $K_1 = 4$, $K_2 = 10\ \text{N/m}$. **Want:** every element value in both circuits $= ?$
+
+**Put in the values:** force–voltage: $L_1 = \mathbf{2}$, $L_2 = \mathbf{3}$, $R_1 = \mathbf{1}$, $R_2 = \mathbf{2}$, $C_1 = 1/4 = \mathbf{0.25}$, $C_2 = 1/10 = \mathbf{0.1}$. Force–current: $C_1 = \mathbf{2}$, $C_2 = \mathbf{3}$, $R_1 = 1/1 = \mathbf{1}$, $R_2 = 1/2 = \mathbf{0.5}$, $L_1 = \mathbf{0.25}$, $L_2 = \mathbf{0.1}$. Only the damper row differs by a reciprocal between the columns ($R_2$: $2$ vs $0.5$) — the row the exam probes.
+
+![Worked example 2: analogy values for both circuits: force-voltage L1 = 2, L2 = 3, R1 = 1, R2 = 2, C1 = 0.25, C2 = 0.1; force-current capacitors 2 and 3, resistors 1 and 0.5, inductors 0.25 and 0.1](images/model-train-we2.svg)
+
 ## Step 5: the transfer function
 <!-- bite: 92c84768-6ac8-4432-a8b7-4bc78f210861 -->
 
@@ -164,6 +197,20 @@ The 2025/26 exam asks for its order, coupling effects and dynamic response, and 
 3. **Dynamic response.** The four poles decide how the cars ring and settle. Light damping means a slow, wobbly approach; the two modes can make the response beat.
 4. **Control design.** A controller that measures only y₁ sees one car and can push the other into oscillation. Good designs measure both cars, add damping in the coupler (bigger f₁), or place the controller's poles away from the two natural frequencies so it does not excite them.
 
+## Worked example 3: the steady position (springs in series)
+<!-- bite: c1e541d4-bfb4-4683-bfd2-267f0cc441fc -->
+
+**Formula.** At steady state $s \to 0$: $Y_1/F$ becomes $A_2(0)/(A_1(0)A_2(0) - B(0)^2) = (K_1 + K_2)/(K_1(K_1 + K_2) - K_1^2) = (K_1 + K_2)/(K_1K_2) = 1/K_1 + 1/K_2$.
+
+**Knowns:** $K_1 = 4\ \text{N/m}$, $K_2 = 12\ \text{N/m}$; held force $F = 24\ \text{N}$. **Want:** steady $y_1 = ?$
+
+**Put in the values:** $y_1 = 24 \times (1/4 + 1/12) = 24 \times (1/3) = \mathbf{8\ \text{m}}$. The physics in one line: at rest the dampers carry nothing, so the two springs are simply in series between the force and the wall, and series stiffnesses add as compliances. The transfer function's $s \to 0$ limit and the static picture agree — the check step 9 of lesson 15 insists on.
+
+## Seeing worked example 3
+<!-- bite: ae5b70f7-1377-43e9-b636-69560087fe16 -->
+
+![Worked example 3: steady state gives Y1 = F x (1/K1 + 1/K2); with K1 = 4, K2 = 12 and F = 24, y1 = 8 m, the two springs in series](images/model-train-we3.svg)
+
 ## Terms used for coupled systems
 <!-- bite: 05910932-f320-4f39-af03-c63875f52e0f -->
 
@@ -180,6 +227,14 @@ The 2025/26 exam asks for its order, coupling effects and dynamic response, and 
 - **Forgetting (f₁ + f₂) and (K₁ + K₂) in A₂.** Car M₂ feels both its wall connections and the coupler.
 - **Leaving Y₂ in the answer.** The transfer function contains only Y₁, F and the constants.
 - **Calling it second order.** Two masses give fourth order.
+- **Putting the wall elements ($f_2$, $K_2$) in the coupler's place.** They join $M_2$ to the wall (node $y_2$ to reference); only $f_1$, $K_1$ join the cars. Swapping the pairs still “looks coupled” but answers a different system.
+
+## Limits: the coupled model, honestly bounded
+<!-- bite: 26d45d70-4bf0-4173-9aa3-358985065d9b -->
+
+- **Frictionless wheels, linear couplers.** Real couplings have backlash and stiffness that changes with load; the linear $f_1$, $K_1$ terms are the exam model's terms, stated plainly.
+- **Steady checks are only steady checks.** Worked example 3's series-spring result holds at rest ($s \to 0$). Dynamically the two modes (together / against) still ring, and the poles from step 6 govern that transient.
+- **One force, one direction.** Longitudinal coupling only; vertical bounce and pitch would need their own masses and nodes.
 
 ## Check your understanding
 <!-- bite: e9a6c9d4-9dec-4fdb-bd45-91f4fdc24ea0 -->
@@ -271,6 +326,24 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="cfd47386" answer="5.3333" sigfigs="3" -->
+   $K_1 = 10\ \text{N/m}$ and $K_2 = 30\ \text{N/m}$ in a two-train-car system. A held force $F = 40\ \text{N}$ settles the cars. Using the steady-state result $Y_1/F = 1/K_1 + 1/K_2$, what is $y_1$, in metres, to three significant figures?
+
+   <details><summary>Answer</summary>
+
+   $y_1 = 40 \times (1/10 + 1/30) = 40 \times 0.13333 = \mathbf{5.33\ \text{m}}$.
+
+   </details>
+
+3. <!-- q: exact id="62b2f6c0" answer="7" tolerance="0.01" -->
+   At one instant in a two-train-car system, $\dot{y}_1 - \dot{y}_2 = 2\ \text{m/s}$ and $y_1 - y_2 = 0.5\ \text{m}$, with coupler $f_1 = 2\ \text{N·s/m}$ and $K_1 = 6\ \text{N/m}$. What force, in newtons, does the coupler exert on car 1 (spring plus damper)?
+
+   <details><summary>Answer</summary>
+
+   Coupler force $= f_1(\dot{y}_1 - \dot{y}_2) + K_1(y_1 - y_2) = 2 \times 2 + 6 \times 0.5 = 4 + 3 = \mathbf{7\ \text{N}}$ (pulling car 1 back; car 2 feels the same $7\ \text{N}$ forward).
+
+   </details>
+
 ## Before moving on
 <!-- bite: 6e943a06-d3d1-4d69-8c47-cb103ef9d194 -->
 
@@ -285,6 +358,7 @@ That closes section D.
 ## Related
 <!-- bite: 65212fea-31e0-4ddc-ab09-a32c6703f8ec -->
 
+- Previous: [[mechatronics/18-electrical-systems-and-analogies|18 — Electrical Systems and the Two Analogies]] — the tables used in steps 3–4.
 - [[mechatronics/14-translational-systems|Translational Systems]]: the node rule used here.
 - [[mechatronics/18-electrical-systems-and-analogies|Electrical Systems and the Two Analogies]]: the analogy tables.
 
