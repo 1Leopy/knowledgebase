@@ -1,0 +1,59 @@
+<svg role="img" width="194pt" height="438pt"
+ viewBox="0.00 0.00 194.00 438.00" xmlns="http://www.w3.org/2000/svg">
+<title>Checkpoint 2 GPSS block diagram: GENERATE 8,2 flows to QUEUE Line, SEIZE Bay, DEPART Line, ADVANCE 6,1, RELEASE Bay and TERMINATE 1, the single-server heart of lesson 23</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 420)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-420 176.4,-420 176.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-402C146.4,-402 12,-402 12,-402 6,-402 0,-396 0,-390 0,-390 0,-378 0,-378 0,-372 6,-366 12,-366 12,-366 146.4,-366 146.4,-366 152.4,-366 158.4,-372 158.4,-378 158.4,-378 158.4,-390 158.4,-390 158.4,-396 152.4,-402 146.4,-402"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-378.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GENERATE 8,2</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-341C146.4,-341 12,-341 12,-341 6,-341 0,-335 0,-329 0,-329 0,-317 0,-317 0,-311 6,-305 12,-305 12,-305 146.4,-305 146.4,-305 152.4,-305 158.4,-311 158.4,-317 158.4,-317 158.4,-329 158.4,-329 158.4,-335 152.4,-341 146.4,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-317.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">QUEUE Line</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.2,-365.62C79.2,-361.57 79.2,-357.16 79.2,-352.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="82.7,-352.98 79.2,-342.98 75.7,-352.98 82.7,-352.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-280C146.4,-280 12,-280 12,-280 6,-280 0,-274 0,-268 0,-268 0,-256 0,-256 0,-250 6,-244 12,-244 12,-244 146.4,-244 146.4,-244 152.4,-244 158.4,-250 158.4,-256 158.4,-256 158.4,-268 158.4,-268 158.4,-274 152.4,-280 146.4,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-256.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">SEIZE Bay</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.2,-304.62C79.2,-300.57 79.2,-296.16 79.2,-291.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="82.7,-291.98 79.2,-281.98 75.7,-291.98 82.7,-291.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-219C146.4,-219 12,-219 12,-219 6,-219 0,-213 0,-207 0,-207 0,-195 0,-195 0,-189 6,-183 12,-183 12,-183 146.4,-183 146.4,-183 152.4,-183 158.4,-189 158.4,-195 158.4,-195 158.4,-207 158.4,-207 158.4,-213 152.4,-219 146.4,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">DEPART Line</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.2,-243.62C79.2,-239.57 79.2,-235.16 79.2,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="82.7,-230.98 79.2,-220.98 75.7,-230.98 82.7,-230.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-158C146.4,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 146.4,-122 146.4,-122 152.4,-122 158.4,-128 158.4,-134 158.4,-134 158.4,-146 158.4,-146 158.4,-152 152.4,-158 146.4,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ADVANCE 6,1</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.2,-182.62C79.2,-178.57 79.2,-174.16 79.2,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="82.7,-169.98 79.2,-159.98 75.7,-169.98 82.7,-169.98"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-97C146.4,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 146.4,-61 146.4,-61 152.4,-61 158.4,-67 158.4,-73 158.4,-73 158.4,-85 158.4,-85 158.4,-91 152.4,-97 146.4,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">RELEASE Bay</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.2,-121.62C79.2,-117.57 79.2,-113.16 79.2,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="82.7,-108.98 79.2,-98.98 75.7,-108.98 82.7,-108.98"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M146.4,-36C146.4,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 146.4,0 146.4,0 152.4,0 158.4,-6 158.4,-12 158.4,-12 158.4,-24 158.4,-24 158.4,-30 152.4,-36 146.4,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">TERMINATE 1</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.2,-60.62C79.2,-56.57 79.2,-52.16 79.2,-47.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="82.7,-47.98 79.2,-37.98 75.7,-47.98 82.7,-47.98"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img">
+<title>The three Arena working areas side by side: the project bar holding module templates such as Basic Process, the model window where flowchart modules are dropped and connected, and the spreadsheet data window where data modules such as RESOURCE and QUEUE are filled in</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="40.0" width="230.0" height="150.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="135.0" y="72.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Project bar</text>
+<text x="135.0" y="104.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">templates panel</text>
+<text x="135.0" y="130.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Basic Process</text>
+<text x="135.0" y="156.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Advanced Process</text>
+<rect x="270.0" y="40.0" width="230.0" height="150.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="385.0" y="72.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Model window</text>
+<text x="385.0" y="104.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">drop modules here</text>
+<text x="385.0" y="130.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">connect the</text>
+<text x="385.0" y="156.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">flowchart</text>
+<rect x="520.0" y="40.0" width="230.0" height="150.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="635.0" y="72.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Spreadsheet window</text>
+<text x="635.0" y="104.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">rows and columns</text>
+<text x="635.0" y="130.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">fill data modules</text>
+<text x="635.0" y="156.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">RESOURCE, QUEUE</text>
+</svg>

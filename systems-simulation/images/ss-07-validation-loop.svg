@@ -1,0 +1,41 @@
+<svg role="img" width="445pt" height="250pt"
+ viewBox="0.00 0.00 445.00 250.00" xmlns="http://www.w3.org/2000/svg">
+<title>A validation failure traced: the model runs and its average queue is compared with the real bank; if the model queue is three times the real queue the study goes back to conceptualisation and data collection, and only a match proceeds to experimental design</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 231.5)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-231.5 427.25,-231.5 427.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M267.62,-213.5C267.62,-213.5 132.38,-213.5 132.38,-213.5 126.38,-213.5 120.38,-207.5 120.38,-201.5 120.38,-201.5 120.38,-189.5 120.38,-189.5 120.38,-183.5 126.38,-177.5 132.38,-177.5 132.38,-177.5 267.62,-177.5 267.62,-177.5 273.62,-177.5 279.62,-183.5 279.62,-189.5 279.62,-189.5 279.62,-201.5 279.62,-201.5 279.62,-207.5 273.62,-213.5 267.62,-213.5"/>
+<text xml:space="preserve" text-anchor="middle" x="200" y="-196.85" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Run the model and</text>
+<text xml:space="preserve" text-anchor="middle" x="200" y="-184.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">compare with the real bank</text>
+</g>
+<g id="node2" class="node">
+<polygon fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" points="200,-150.5 100,-117 200,-83.5 300,-117 200,-150.5"/>
+<text xml:space="preserve" text-anchor="middle" x="200" y="-118.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Average queue</text>
+<text xml:space="preserve" text-anchor="middle" x="200" y="-105.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">close to reality?</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M200,-177.14C200,-172.66 200,-167.62 200,-162.42"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="203.5,-162.47 200,-152.47 196.5,-162.47 203.5,-162.47"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M172,-41.12C172,-41.12 12,-41.12 12,-41.12 6,-41.12 0,-35.12 0,-29.12 0,-29.12 0,-17.12 0,-17.12 0,-11.12 6,-5.12 12,-5.12 12,-5.12 172,-5.12 172,-5.12 178,-5.12 184,-11.12 184,-17.12 184,-17.12 184,-29.13 184,-29.13 184,-35.12 178,-41.12 172,-41.12"/>
+<text xml:space="preserve" text-anchor="middle" x="92" y="-18.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Proceed to experimental design</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M172.19,-92.34C156.47,-78.97 136.85,-62.28 120.96,-48.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.59,-46.4 113.71,-42.59 119.06,-51.74 123.59,-46.4"/>
+<text xml:space="preserve" text-anchor="middle" x="155.75" y="-60.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> yes</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" d="M397.25,-46.25C397.25,-46.25 220.75,-46.25 220.75,-46.25 214.75,-46.25 208.75,-40.25 208.75,-34.25 208.75,-34.25 208.75,-12 208.75,-12 208.75,-6 214.75,0 220.75,0 220.75,0 397.25,0 397.25,0 403.25,0 409.25,-6 409.25,-12 409.25,-12 409.25,-34.25 409.25,-34.25 409.25,-40.25 403.25,-46.25 397.25,-46.25"/>
+<text xml:space="preserve" text-anchor="middle" x="309" y="-30.85" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Model queue is 3 times</text>
+<text xml:space="preserve" text-anchor="middle" x="309" y="-18.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the real queue</text>
+<text xml:space="preserve" text-anchor="middle" x="309" y="-5.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">back to conceptualisation and data</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M228.07,-92.34C241.99,-80.61 258.95,-66.31 273.73,-53.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="275.6,-56.85 281,-47.73 271.09,-51.5 275.6,-56.85"/>
+<text xml:space="preserve" text-anchor="middle" x="271.76" y="-60.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> no</text>
+</g>
+</g>
+</svg>

@@ -4,7 +4,7 @@ id: 1ce3803a-0891-465c-80e6-2ada5a4a5815
 
 # When to Simulate
 
-Simulation is worth it when experimenting on the real system is impossible or unwise, and not worth it when something simpler gives the answer.
+Why not just try it on the real thing? Simulation is worth it when real experiments fail, and not when something simpler answers.
 
 ## Before you start
 <!-- bite: 317854be-0165-4727-b105-bf20e6ca443d -->
@@ -21,6 +21,22 @@ After this lesson you will be able to:
 <!-- bite: b30c01b5-50eb-4959-94e2-525653ce9764 -->
 
 Lesson 01 said simulation is what you use when you can't easily study the real system. This lesson makes that precise. First, the reasons real experiments fail. Then what simulation gives you in return, what it costs, and the cases where you should not use it at all. Exams like to ask all three as lists, so each one is grouped to make it easy to remember.
+
+## Think of it like this
+<!-- bite: adac75e9-93b6-44f6-8ccb-a7fed5e817b7 -->
+
+Imagine closing a busy city street on Monday morning to test a new one-way layout. By nine o'clock the whole centre is jammed, deliveries are late, and if the layout fails you have to change every sign back again. Simulation is testing that layout first in a model of the streets, where a jam costs nothing and every sign can be moved back with a keypress.
+
+**Where the analogy stops working.** A street model only jams where you told it to: if your model assumes drivers obey every sign instantly, it will miss the real confusion at the first junction. Safe to run does not mean right about the real streets.
+
+## Terms used in deciding to simulate
+<!-- bite: 9b18fc57-e46e-4f42-a855-1c7aaaed10fa -->
+
+1. **Experiment on the actual system:** This is trying a change on the real thing and measuring what happens there.
+2. **Disruption:** This is the upset to normal life that a real experiment causes while it runs.
+3. **Irreversible:** This means the change cannot be undone once it has been applied, like a tax policy on a whole economy.
+4. **Sampling error:** This is the wobble in an answer that comes from using random runs, so each run gives a slightly different number.
+5. **Time compression:** This is running time faster or slower than real time in a model, such as squeezing a year into seconds.
 
 ## Why not just experiment on the real thing?
 <!-- bite: 2e2dba81-7589-4b51-9906-6f6b1e7d296c -->
@@ -88,14 +104,80 @@ You only need two or three examples per area in an exam.
 5. **Business processes:** gate assignment at airports, workforce planning.
 6. **Human systems:** human performance in complex systems, traffic control.
 
+## Worked example 1: a large tax cut, traced to its reason
+<!-- bite: 631d004b-86f3-47c8-a764-b8e0993769ce -->
+
+**Setup.** A government wants to know how a large tax cut would affect the economy, unemployment and prices over the following years.
+
+1. **Experiment on the real economy?** Apply the cut and watch. But once applied to a whole economy, the policy cannot simply be taken back.
+2. **Blocking reason:** irreversible. The experiment changes the thing being measured, for good.
+3. **Decision:** model the economy first, try the cut in the model, and only then decide what to do for real.
+
+## Seeing worked example 1
+<!-- bite: c07eab95-6381-4746-b5ad-9d1b140969b0 -->
+
+![A large tax cut traced to its blocking reason: a real experiment applies the policy to the whole economy and cannot be taken back, so the change is irreversible and the economy is modelled first.](images/ss-02-tax-trace.svg)
+
+## Worked example 2: a new reactor control, risk and ethics
+<!-- bite: 50ce6adb-626b-4bca-be7d-1174c789720a -->
+
+**Setup.** Engineers have a new way to control a reactor, and a new evacuation plan for an epidemic. Both need testing before they are trusted.
+
+1. **Experiment on the real reactor or the real town?** That is too dangerous: a failed control could kill people. Causing a leak or an outbreak just to measure it is also not acceptable.
+2. **Blocking reasons:** risk, and ethics. The first says the people could be harmed; the second says the experiment must not be run at all.
+3. **Decision:** simulation. Test the control and rehearse the evacuation on a model, where mistakes hurt nobody.
+
+## Seeing worked example 2
+<!-- bite: b66f957f-3f4c-4116-9a20-baa7e2169c32 -->
+
+![Testing a new reactor control: running it on the real reactor is too dangerous and experimenting with real harm is not acceptable, so the control is tested on a simulation model first.](images/ss-02-reactor-branch.svg)
+
+## Worked example 3: two cashiers, when not to simulate
+<!-- bite: 88e17b34-8744-4ce9-8276-716ce0c1ac5b -->
+
+**Setup.** A shop owner asks whether two cashiers serve customers faster than one. Arrivals and service follow the neat patterns a standard queueing formula needs.
+
+1. **Check the simpler routes first.** Common sense will not give a number, and a direct experiment means hiring and measuring.
+2. **Analytical route:** the queueing formula already answers this, directly and with no sampling error.
+3. **Decision:** do not simulate. Simulation would cost more time and add random wobble to an answer the formula gives exactly.
+
+## Seeing worked example 3
+<!-- bite: 28de9abb-bf73-4e6c-b105-fc7872cdb7d8 -->
+
+![The two-cashier question: because arrivals and service follow neat patterns, an analytical formula answers how much faster two cashiers are directly and without sampling error, so simulation is not appropriate here.](images/ss-02-cashier-trace.svg)
+
+## Worked example 4: a hunting season, too slow to wait for
+<!-- bite: b366e1a0-9fe1-4e97-a565-f6faebf22f5d -->
+
+**Setup.** Wildlife managers want to know how a hunting season affects animal numbers over the years that follow.
+
+1. **Experiment on the real population?** Change the season, then wait to see the effect. That takes years, while decisions are needed now.
+2. **Blocking reason:** time. The real experiment is too slow, not wrong in principle.
+3. **Decision:** simulation, with time compressed: years of births, hunting and deaths run through the model in seconds.
+
+## Seeing worked example 4
+<!-- bite: 5df79231-0782-45ab-930b-c3df5268291f -->
+
+![The hunting season question traced to its blocking reason: a real experiment would take years to show its effect, so it is too slow, and a simulation compresses those years into seconds on a model.](images/ss-02-hunting-trace.svg)
+
 ## Common pitfalls
 <!-- bite: 1bef718e-61fe-44a5-ba3e-3ea16432e117 -->
 
 1. **Listing advantages with no example.** In a case question, tie each advantage to the case: "the hospital can test a new triage rule without risking patients".
 2. **Forgetting the interpretation problem.** Random outputs mean one run proves nothing on its own.
 3. **Simulating what a formula already answers.** It wastes time and adds sampling error.
+4. **Naming a reason without tying it to the case.** Say why it blocks the experiment here: "irreversible, because the tax cut applies to the whole economy".
+5. **Treating "safe to run" as "correct".** A simulation harms nobody, but wrong assumptions still give a wrong answer.
+6. **Forgetting the cost of the model itself.** Data collection and building can take weeks, so check the savings before committing.
 
 Now we know when simulation is worth it. Next lesson looks inside a system: the different types of system, and the five components every system is described with.
+
+## Limits: when simulation still cannot save you
+<!-- bite: a60fd72d-998b-44fa-863c-db51a2088cfc -->
+
+- **No data, no model.** If the numbers the model needs are missing, simulation cannot invent them; it can only carry the gap into its answers.
+- **Random answers need repetitions.** One run varies from the next, so a single long queue proves nothing about the system.
+- **The seven reasons point away from reality, not towards truth.** Avoiding a dangerous experiment is right, but the model still has to be checked against the real system later.
 
 ## Check your understanding
 <!-- bite: 57cb846c-94e4-4446-be84-044d1af1391a -->
@@ -165,6 +247,57 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 69f9f3c7-339b-48e7-b93e-f0df30661faf -->
+
+Decide from the reason in each case before you open the answer.
+
+1. <!-- q: mcq id="e54081ce" -->
+   A town wants to test whether a new bridge evacuation plan clears the town faster. Running the real evacuation on the whole town, with real families and real panic, is the proposal. Which reason blocks it best?
+
+   - [ ] Too slow
+   - [x] Risk: running it for real could harm people
+   - [ ] Impossible
+   - [ ] Too expensive to model at all
+
+   <details><summary>Answer</summary>
+
+   Risk. A full real evacuation can cause injuries and panic, so the plan is rehearsed on a model first.
+
+   </details>
+
+2. <!-- q: gap id="9944ea3d" answers="impossible;cost" -->
+   Nobody can experiment on a star to see what happens inside it, so that experiment is ___. Replacing every switch in a large data network just to see what happens fails for a different reason: ___.
+
+   <details><summary>Answer</summary>
+
+   Impossible, then cost. A star cannot be manipulated, while the network upgrade can be done but would cost a fortune just to learn from it.
+
+   </details>
+
+3. <!-- q: open id="68b68aa1" -->
+   A dam operator wants to test a new emergency spillway procedure. Trying it for real means opening the spillway on a full dam above a town. Give two of the seven reasons why the operator should simulate first, and say what the simulation gives instead.
+
+   <details><summary>Answer</summary>
+
+   Risk: a wrong opening could flood the town. Disruption: even a successful test sends a surge downstream and upsets everyone below the dam. Cost would also serve, since resetting a full dam is expensive. The simulation tests the procedure on a model of the dam and river, shows the downstream surge, and lets the operator change the procedure without touching real water.
+
+   </details>
+
+4. <!-- q: mcq id="7c1e8235" -->
+   A fuel station queue follows the neat exponential patterns of the first queueing formula in this subject, and the question only asks for the average wait. What is the right tool?
+
+   - [x] The analytical queueing formula
+   - [ ] A simulation, because it is always more accurate
+   - [ ] A scale model of the forecourt
+   - [ ] A month-long experiment on the real station
+
+   <details><summary>Answer</summary>
+
+   The formula. When a problem can be solved analytically, simulation is not appropriate: it is slower and its random runs add sampling error.
+
+   </details>
+
 ## Before moving on
 <!-- bite: ba0a6e30-e9fd-42cc-9ce5-e8d2002bfc2e -->
 
@@ -173,6 +306,7 @@ You can say why real experiments often fail, what simulation gives and costs, an
 ## Related
 <!-- bite: 49417751-c373-4cad-8c28-887b0cadcc93 -->
 
+- Previous: [[systems-simulation/01-what-simulation-is|01 — What Simulation Is]] — the tree of ways to study a system, and where simulation sits on it.
 - [[systems-simulation/index|Systems simulation map]]
 
 ## About this lesson
@@ -183,3 +317,5 @@ You can say why real experiments often fail, what simulation gives and costs, an
 **Where it sits:** lesson 02 of 38, in part 1 (systems and models).
 
 **Source:** the author's own SSG 418 and SSG 517 study notes, sections A and 1. The memory hook is added for this lesson.
+
+Brought to standard on 2026-12-13: a question opening line, an everyday-picture bite and a numbered terms list, four traced worked examples (a tax cut, a reactor control, two cashiers and a hunting season) each pictured from `scripts/diagrams/systems_simulation.py`, pitfalls extended from three to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.

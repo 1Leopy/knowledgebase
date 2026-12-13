@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 326" width="640" height="326" role="img">
+<title>Arena event calendar traces for the bank of lesson 09: the clock sits at 0, jumps to 3, 4, 5, 10 and 15, moving exactly one entity at each event while the calendar holds the future events in time order</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="320.0" y="34.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">event calendar: clock jumps, one entity moves</text>
+<rect x="90.0" y="58.0" width="460.0" height="30.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="78.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">0</text>
+<line x1="170.0" y1="63.0" x2="170.0" y2="83.0" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="185.0" y="78.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">arrival 1: service starts</text>
+<rect x="90.0" y="94.0" width="460.0" height="30.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="114.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<line x1="170.0" y1="99.0" x2="170.0" y2="119.0" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="185.0" y="114.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">arrival 2: waits</text>
+<rect x="90.0" y="130.0" width="460.0" height="30.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">4</text>
+<line x1="170.0" y1="135.0" x2="170.0" y2="155.0" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="185.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">arrival 3: waits</text>
+<rect x="90.0" y="166.0" width="460.0" height="30.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="186.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">5</text>
+<line x1="170.0" y1="171.0" x2="170.0" y2="191.0" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="185.0" y="186.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">departure 1: customer 2 starts</text>
+<rect x="90.0" y="202.0" width="460.0" height="30.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="222.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">10</text>
+<line x1="170.0" y1="207.0" x2="170.0" y2="227.0" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="185.0" y="222.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">departure 2: customer 3 starts</text>
+<rect x="90.0" y="238.0" width="460.0" height="30.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="258.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">15</text>
+<line x1="170.0" y1="243.0" x2="170.0" y2="263.0" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="185.0" y="258.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">departure 3: queue empty</text>
+</svg>

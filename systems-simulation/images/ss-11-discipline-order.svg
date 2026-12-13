@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img">
+<title>One server, three waiting customers A needing 6 minutes, B needing 2 and C needing 4, all waiting at minute 0: under FIFO they are served A then B then C departing at 6, 8 and 12, while under shortest processing time first they are served B then C then A departing at 2, 6 and 12</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="118.0" y="77.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">FIFO</text>
+<rect x="130.0" y="55.0" width="295.0" height="34.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="277.5" y="77.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A (6)</text>
+<rect x="425.0" y="55.0" width="98.3" height="34.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="474.2" y="77.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">B (2)</text>
+<rect x="523.3" y="55.0" width="196.7" height="34.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="621.7" y="77.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C (4)</text>
+<text x="118.0" y="172.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">SPT</text>
+<rect x="130.0" y="150.0" width="98.3" height="34.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="179.2" y="172.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">B (2)</text>
+<rect x="228.3" y="150.0" width="196.7" height="34.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="326.7" y="172.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">C (4)</text>
+<rect x="425.0" y="150.0" width="295.0" height="34.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="572.5" y="172.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A (6)</text>
+<line x1="130.0" y1="40.0" x2="130.0" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="130.0" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="228.3" y1="40.0" x2="228.3" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="228.3" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="326.7" y1="40.0" x2="326.7" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="326.7" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="425.0" y1="40.0" x2="425.0" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="425.0" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="523.3" y1="40.0" x2="523.3" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="523.3" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="621.7" y1="40.0" x2="621.7" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="621.7" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="720.0" y1="40.0" x2="720.0" y2="190.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="720.0" y="212.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">12</text>
+<text x="425.0" y="242.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">minute</text>
+<text x="425.0" y="275.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">FIFO departs: A 6, B 8, C 12    SPT departs: B 2, C 6, A 12</text>
+</svg>

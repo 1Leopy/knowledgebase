@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 236" width="560" height="236" role="img">
+<title>Comparing a simulation with the M/M/1 formula at lambda 4 and mu 6 per hour: the formula average wait is 20 minutes, the simulation reports 19.2 minutes, a gap of 4 percent explained by sampling randomness, so the model logic passes this validation check</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="280.0" y="34.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Analytic check: lambda = 4, mu = 6 per hour</text>
+<rect x="60.0" y="62.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">M/M/1 Wq formula</text>
+<text x="482.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">20 minutes</text>
+<rect x="60.0" y="104.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">simulation run</text>
+<text x="482.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">19.2 minutes</text>
+<rect x="60.0" y="146.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">gap</text>
+<text x="482.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">4% (sampling randomness)</text>
+</svg>

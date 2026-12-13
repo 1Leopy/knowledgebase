@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" role="img">
+<title>Periods of the multiplicative generator a 13, modulus 64, by seed: seeds 1 and 3 give the maximum period 16, even seed 2 gives 8, and even seed 4 gives only 4</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="270.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="286.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="185.0" y1="40.0" x2="185.0" y2="270.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="185.0" y="286.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="290.0" y1="40.0" x2="290.0" y2="270.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="290.0" y="286.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="395.0" y1="40.0" x2="395.0" y2="270.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="395.0" y="286.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="500.0" y1="40.0" x2="500.0" y2="270.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="500.0" y="286.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="80.0" y1="270.0" x2="500.0" y2="270.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="274.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="218.9" x2="500.0" y2="218.9" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="222.9" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="80.0" y1="167.8" x2="500.0" y2="167.8" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="171.8" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="80.0" y1="116.7" x2="500.0" y2="116.7" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="120.7" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">12</text>
+<line x1="80.0" y1="65.6" x2="500.0" y2="65.6" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="69.6" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">16</text>
+<line x1="80.0" y1="270.0" x2="500.0" y2="270.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="270.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="290.0" y="306.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">seed</text>
+<text x="34.0" y="155.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 155.0)">period</text>
+<rect x="95.8" y="65.6" width="73.5" height="204.4" fill="#059669" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="132.5" y="57.6" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">16</text>
+<rect x="200.8" y="167.8" width="73.5" height="102.2" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="237.5" y="159.8" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">8</text>
+<rect x="305.8" y="65.6" width="73.5" height="204.4" fill="#059669" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="342.5" y="57.6" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">16</text>
+<rect x="410.8" y="218.9" width="73.5" height="51.1" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="447.5" y="210.9" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4</text>
+<text x="280.0" y="24.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">a = 13, m = 64: even seeds shorten the period</text>
+</svg>

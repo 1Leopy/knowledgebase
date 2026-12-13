@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" role="img">
+<title>An expert triangular distribution for a new consultation time: minimum 8 minutes, most likely 14 minutes, maximum 30 minutes, rising linearly to its peak at 14 and falling to zero at 30, used when no records exist yet</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="178.8" y1="35.0" x2="178.8" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="178.8" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="252.9" y1="35.0" x2="252.9" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="252.9" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">14</text>
+<line x1="327.1" y1="35.0" x2="327.1" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="327.1" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">20</text>
+<line x1="450.6" y1="35.0" x2="450.6" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="450.6" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">30</text>
+<line x1="80.0" y1="295.0" x2="500.0" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="299.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.00</text>
+<line x1="80.0" y1="208.3" x2="500.0" y2="208.3" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="212.3" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.04</text>
+<line x1="80.0" y1="121.7" x2="500.0" y2="121.7" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="125.7" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.08</text>
+<line x1="80.0" y1="35.0" x2="500.0" y2="35.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="39.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.12</text>
+<line x1="80.0" y1="295.0" x2="500.0" y2="295.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="295.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="290.0" y="331.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">minutes</text>
+<text x="34.0" y="165.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 165.0)">density</text>
+<path d="M 178.8 295.0 L 252.9 98.0 L 450.6 295.0" stroke="#3b82f6" stroke-width="3" fill="none"/>
+<text x="178.8" y="321.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">min 8</text>
+<text x="252.9" y="86.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">mode 14</text>
+<text x="450.6" y="321.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">max 30</text>
+</svg>

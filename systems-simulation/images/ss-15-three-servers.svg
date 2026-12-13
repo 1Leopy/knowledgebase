@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img">
+<title>A fresh three-server case per minute with lambda 6 and mu 3: offered load 2, utilisation per server two thirds, empty probability one ninth, waiting probability four ninths, average queue eight ninths, average wait 0.148 minutes</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="280.0" y="34.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Three servers: lambda = 6, mu = 3, c = 3</text>
+<rect x="60.0" y="62.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">a = lambda/mu</text>
+<text x="482.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<rect x="60.0" y="104.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">rho = a/c</text>
+<text x="482.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">0.667</text>
+<rect x="60.0" y="146.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">P0 (empty)</text>
+<text x="482.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">0.111</text>
+<rect x="60.0" y="188.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="211.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">P(wait)</text>
+<text x="482.0" y="211.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">0.444</text>
+<rect x="60.0" y="230.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="253.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Lq / Wq</text>
+<text x="482.0" y="253.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">0.889 customers / 0.148 min</text>
+</svg>

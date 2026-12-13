@@ -1,0 +1,30 @@
+<svg role="img" width="571pt" height="72pt"
+ viewBox="0.00 0.00 571.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>How Proof Animation-style playback is driven, schematically: simulation events supply the times and states, shape positions update only at those events, and playback frames add speed controls and frame stepping without moving any event earlier or later</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 552.5,-54 552.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M145,-36C145,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 145,0 145,0 151,0 157,-6 157,-12 157,-12 157,-24 157,-24 157,-30 151,-36 145,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="78.5" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulation events</text>
+<text xml:space="preserve" text-anchor="middle" x="78.5" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">arrivals, seizures, releases</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M318.75,-36C318.75,-36 194,-36 194,-36 188,-36 182,-30 182,-24 182,-24 182,-12 182,-12 182,-6 188,0 194,0 194,0 318.75,0 318.75,0 324.75,0 330.75,-6 330.75,-12 330.75,-12 330.75,-24 330.75,-24 330.75,-30 324.75,-36 318.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="256.38" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Shape positions updated</text>
+<text xml:space="preserve" text-anchor="middle" x="256.38" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">only at those events</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M157.41,-18C161.66,-18 165.93,-18 170.2,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.94,-21.5 179.94,-18 169.94,-14.5 169.94,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M522.5,-36C522.5,-36 367.75,-36 367.75,-36 361.75,-36 355.75,-30 355.75,-24 355.75,-24 355.75,-12 355.75,-12 355.75,-6 361.75,0 367.75,0 367.75,0 522.5,0 522.5,0 528.5,0 534.5,-6 534.5,-12 534.5,-12 534.5,-24 534.5,-24 534.5,-30 528.5,-36 522.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="445.12" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Playback frames</text>
+<text xml:space="preserve" text-anchor="middle" x="445.12" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">speed controls, frame stepping</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M331.18,-18C335.41,-18 339.69,-18 343.99,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="343.88,-21.5 353.88,-18 343.88,-14.5 343.88,-21.5"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg role="img" width="447pt" height="316pt"
+ viewBox="0.00 0.00 447.00 316.00" xmlns="http://www.w3.org/2000/svg">
+<title>A traffic lane decision traced through the simplicity and accuracy balance: fix the purpose and the journey-time measure first, start with flows per minute, move to individual cars only if junction spillback matters, and keep only the detail the question needs</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 298)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-298 429.25,-298 429.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M329.88,-280C329.88,-280 81.38,-280 81.38,-280 75.38,-280 69.38,-274 69.38,-268 69.38,-268 69.38,-256 69.38,-256 69.38,-250 75.38,-244 81.38,-244 81.38,-244 329.88,-244 329.88,-244 335.88,-244 341.88,-250 341.88,-256 341.88,-256 341.88,-268 341.88,-268 341.88,-274 335.88,-280 329.88,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="205.63" y="-256.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Question: would an extra lane cut journey times?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M399.25,-219C399.25,-219 12,-219 12,-219 6,-219 0,-213 0,-207 0,-207 0,-195 0,-195 0,-189 6,-183 12,-183 12,-183 399.25,-183 399.25,-183 405.25,-183 411.25,-189 411.25,-195 411.25,-195 411.25,-207 411.25,-207 411.25,-213 405.25,-219 399.25,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="205.63" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Purpose and measure first: average journey time, with and without the lane</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M205.63,-243.62C205.63,-239.57 205.63,-235.16 205.63,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.13,-230.98 205.63,-220.98 202.13,-230.98 209.13,-230.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M347.88,-158C347.88,-158 63.38,-158 63.38,-158 57.38,-158 51.38,-152 51.38,-146 51.38,-146 51.38,-134 51.38,-134 51.38,-128 57.38,-122 63.38,-122 63.38,-122 347.88,-122 347.88,-122 353.88,-122 359.88,-128 359.88,-134 359.88,-134 359.88,-146 359.88,-146 359.88,-152 353.88,-158 347.88,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="205.63" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Coarse model: flows per minute, quick to run and check</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M205.63,-182.62C205.63,-178.57 205.63,-174.16 205.63,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.13,-169.98 205.63,-159.98 202.13,-169.98 209.13,-169.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M392.88,-97C392.88,-97 18.38,-97 18.38,-97 12.38,-97 6.38,-91 6.38,-85 6.38,-85 6.38,-73 6.38,-73 6.38,-67 12.38,-61 18.38,-61 18.38,-61 392.88,-61 392.88,-61 398.88,-61 404.88,-67 404.88,-73 404.88,-73 404.88,-85 404.88,-85 404.88,-91 398.88,-97 392.88,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="205.63" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Detailed model: individual cars, needed only if junction spillback matters</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M205.63,-121.62C205.63,-117.57 205.63,-113.16 205.63,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.13,-108.98 205.63,-98.98 202.13,-108.98 209.13,-108.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M366.25,-36C366.25,-36 45,-36 45,-36 39,-36 33,-30 33,-24 33,-24 33,-12 33,-12 33,-6 39,0 45,0 45,0 366.25,0 366.25,0 372.25,0 378.25,-6 378.25,-12 378.25,-12 378.25,-24 378.25,-24 378.25,-30 372.25,-36 366.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="205.63" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Decision: keep only the detail the journey&#45;time question needs</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M205.63,-60.62C205.63,-56.76 205.63,-52.57 205.63,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.13,-48.39 205.63,-38.39 202.13,-48.39 209.13,-48.39"/>
+</g>
+</g>
+</svg>

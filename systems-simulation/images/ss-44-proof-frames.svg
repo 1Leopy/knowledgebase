@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img">
+<title>Four schematic Proof Animation frames for the bank of lesson 09, labelled schematic traces and not screenshots: shapes move Entrance to Queue to Service to Exit as events fire, with customer 1 at Service at t 0, customer 2 joining the Queue at t 3, customer 2 at Service with customer 3 queued at t 5, and customer 3 at Service at t 10</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="40.0" width="170.0" height="130.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="105.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t = 0</text>
+<circle cx="128.0" cy="100.0" r="11" fill="#3b82f6" stroke="#1f2933"/>
+<text x="128.0" y="104.0" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<text x="48.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Entrance</text>
+<text x="88.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Queue</text>
+<line x1="70.0" y1="100.0" x2="74.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="128.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Service</text>
+<line x1="110.0" y1="100.0" x2="114.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="168.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Exit</text>
+<line x1="150.0" y1="100.0" x2="154.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<rect x="205.0" y="40.0" width="170.0" height="130.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="290.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t = 3</text>
+<circle cx="313.0" cy="100.0" r="11" fill="#3b82f6" stroke="#1f2933"/>
+<text x="313.0" y="104.0" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<circle cx="273.0" cy="100.0" r="11" fill="#f59e0b" stroke="#1f2933"/>
+<text x="273.0" y="104.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<text x="233.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Entrance</text>
+<text x="273.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Queue</text>
+<line x1="255.0" y1="100.0" x2="259.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="313.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Service</text>
+<line x1="295.0" y1="100.0" x2="299.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="353.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Exit</text>
+<line x1="335.0" y1="100.0" x2="339.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<rect x="390.0" y="40.0" width="170.0" height="130.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="475.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t = 5</text>
+<circle cx="498.0" cy="100.0" r="11" fill="#f59e0b" stroke="#1f2933"/>
+<text x="498.0" y="104.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<circle cx="458.0" cy="100.0" r="11" fill="#059669" stroke="#1f2933"/>
+<text x="458.0" y="104.0" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<text x="418.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Entrance</text>
+<text x="458.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Queue</text>
+<line x1="440.0" y1="100.0" x2="444.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="498.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Service</text>
+<line x1="480.0" y1="100.0" x2="484.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="538.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Exit</text>
+<line x1="520.0" y1="100.0" x2="524.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<rect x="575.0" y="40.0" width="170.0" height="130.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="660.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">t = 10</text>
+<circle cx="683.0" cy="100.0" r="11" fill="#059669" stroke="#1f2933"/>
+<text x="683.0" y="104.0" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<text x="603.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Entrance</text>
+<text x="643.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Queue</text>
+<line x1="625.0" y1="100.0" x2="629.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="683.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Service</text>
+<line x1="665.0" y1="100.0" x2="669.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="723.0" y="132.0" font-size="8" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Exit</text>
+<line x1="705.0" y1="100.0" x2="709.0" y2="100.0" stroke="#9ca3af" stroke-width="1"/>
+<text x="380.0" y="208.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">schematic positions from the event trace, not screenshots</text>
+</svg>

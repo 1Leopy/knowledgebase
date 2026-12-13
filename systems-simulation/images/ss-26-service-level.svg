@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img">
+<title>Service level traced from stock 150 under the part-served loss policy: demands 60 and 80 are met in full, demand 50 gets only the last 10 units, demand 40 gets nothing, so 2 of 4 customers are fully met, a service level of 50 percent</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="280.0" y="34.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Stock 150, part-served loss policy</text>
+<rect x="60.0" y="62.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">demand 60</text>
+<text x="482.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">served 60, stock 90</text>
+<rect x="60.0" y="104.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">demand 80</text>
+<text x="482.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">served 80, stock 10</text>
+<rect x="60.0" y="146.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">demand 50</text>
+<text x="482.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">served 10, stock 0</text>
+<rect x="60.0" y="188.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="211.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">demand 40</text>
+<text x="482.0" y="211.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">served 0, stock 0</text>
+<rect x="60.0" y="230.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="253.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">service level</text>
+<text x="482.0" y="253.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">2 of 4 fully met = 50%</text>
+</svg>

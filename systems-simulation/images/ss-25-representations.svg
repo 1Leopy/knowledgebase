@@ -1,0 +1,38 @@
+<svg role="img" width="779pt" height="145pt"
+ viewBox="0.00 0.00 779.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three ways to write a model down in step 1 matched to their jobs: a flow diagram when logic and decision order matter, a state chart when equipment moves between modes such as a battery charging, idle or discharging, and an entity-relationship model when data and components and their relations must be shown</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 761.12,-127.25 761.12,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M413.62,-109.25C413.62,-109.25 295.62,-109.25 295.62,-109.25 289.62,-109.25 283.62,-103.25 283.62,-97.25 283.62,-97.25 283.62,-85.25 283.62,-85.25 283.62,-79.25 289.62,-73.25 295.62,-73.25 295.62,-73.25 413.62,-73.25 413.62,-73.25 419.62,-73.25 425.62,-79.25 425.62,-85.25 425.62,-85.25 425.62,-97.25 425.62,-97.25 425.62,-103.25 419.62,-109.25 413.62,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="354.62" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Write the problem down</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M207.25,-36C207.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 207.25,0 207.25,0 213.25,0 219.25,-6 219.25,-12 219.25,-12 219.25,-24 219.25,-24 219.25,-30 213.25,-36 207.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="109.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Flow diagram: renewable, battery, grid</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M283.25,-73.8C266.49,-69.64 248.75,-65 232.38,-60.25 211.7,-54.25 189.31,-46.97 169.39,-40.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="170.63,-36.92 160.04,-37 168.36,-43.55 170.63,-36.92"/>
+<text xml:space="preserve" text-anchor="middle" x="290.5" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> logic and decision order</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M452.62,-36C452.62,-36 256.62,-36 256.62,-36 250.62,-36 244.62,-30 244.62,-24 244.62,-24 244.62,-12 244.62,-12 244.62,-6 250.62,0 256.62,0 256.62,0 452.62,0 452.62,0 458.62,0 464.62,-6 464.62,-12 464.62,-12 464.62,-24 464.62,-24 464.62,-30 458.62,-36 452.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="354.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">State chart: charging, idle, discharging</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M354.62,-73C354.62,-65.5 354.62,-56.5 354.62,-48.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="358.13,-48.1 354.63,-38.1 351.13,-48.1 358.13,-48.1"/>
+<text xml:space="preserve" text-anchor="middle" x="422.5" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> equipment modes over time</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M731.12,-36C731.12,-36 502.12,-36 502.12,-36 496.12,-36 490.12,-30 490.12,-24 490.12,-24 490.12,-12 490.12,-12 490.12,-6 496.12,0 502.12,0 502.12,0 731.12,0 731.12,0 737.12,0 743.12,-6 743.12,-12 743.12,-12 743.12,-24 743.12,-24 743.12,-30 737.12,-36 731.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="616.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Entity&#45;relationship: generators, loads, meters</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M426.19,-76.92C448.85,-72.22 473.92,-66.53 496.62,-60.25 517.32,-54.53 539.65,-47.19 559.37,-40.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="560.34,-43.65 568.6,-37.02 558,-37.06 560.34,-43.65"/>
+<text xml:space="preserve" text-anchor="middle" x="595.95" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> how data and parts relate</text>
+</g>
+</g>
+</svg>

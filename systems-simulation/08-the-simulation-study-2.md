@@ -4,7 +4,7 @@ id: 8e4428c2-3ecb-4aa5-95df-44a0146895bb
 
 # The Simulation Study 2: The Ten Steps, the Challenges and the Tools
 
-The SSG 517 class uses a ten-step version of the simulation study, which says the same thing as the twelve steps in fewer words.
+Twelve steps or ten — same study? The SSG 517 class uses a ten-step version of the simulation study.
 
 ## Before you start
 <!-- bite: d8e496fc-64e5-4b18-b9ce-32c0a02e5e4d -->
@@ -21,6 +21,23 @@ After this lesson you will be able to:
 <!-- bite: 67566106-c569-4bb4-938f-0e7df57b36be -->
 
 The twelve steps came from the textbook. Your class notes use ten, and an exam may ask for either. This lesson gives the ten, shows exactly where they merge the twelve, then covers two things every study meets whatever list you use: the challenges, and the choice of software.
+
+## Think of it like this
+<!-- bite: 69a3b157-a3c3-4251-abd6-e17a258528a2 -->
+
+Think of packing for a trip with two lists. One list names every single thing to pack in its own line. The other says "washbag" once and trusts you to put the toothbrush, soap and razor inside it. Both lists get you packed; the short one just merges lines that always travel together.
+
+The ten steps merge the twelve the same way: design, production runs and more runs always travel together inside experimentation. **Where the analogy stops working.** Merging lines on a list does not merge the work. Step 9 still contains all of step 8's designing and step 10's precision check inside it; the short list is a memory aid, not a shortcut.
+
+## Terms used in the ten-step study
+<!-- bite: 0ab3e640-6c72-464c-bb8f-e8b9dd75a18d -->
+
+1. **Formulation:** This is designing the model: its structure, logic, assumptions, equations, approach and software tool.
+2. **Implementation:** This is also called translation. It is building the model in the chosen software, including coding, testing and documenting.
+3. **Experimentation:** This is running the model under different scenarios to answer the problem, including analysis and optimisation.
+4. **Communication:** This is presenting the model and its results to the audience who must act on them.
+5. **Scalability:** This is whether a model still runs usefully as it grows bigger.
+6. **Sensitivity:** This is how much the results move when uncertain inputs or parameters move.
 
 ## The ten steps
 <!-- bite: 9f025e70-4010-4506-81c7-2013db43d29d -->
@@ -99,14 +116,77 @@ Software can be sorted four ways:
 
 Choose by the type of system, the level of detail you need, the purpose, your budget and your experience. Good software gives ready-made building blocks, input and output analysis tools and animation, so models are built and checked faster, and results are easier to show to stakeholders.
 
+## Worked example 1: a clinic study on the ten steps
+<!-- bite: 2a332749-e02e-46ad-b45c-fe73fddbe7a9 -->
+
+**Setup.** A clinic asks whether a fourth doctor at night would cut waiting. Run the ten steps on it, in order.
+
+1. **Define, aim, analyse (steps 1–3):** the problem is night waiting; the objective is a criterion such as average wait; conceptualise arrivals, doctors and the emergencies-first rule.
+2. **Gather and formulate (steps 4–5):** collect arrival and consultation data, then design the model with its assumptions and choose the software.
+
+## Worked example 1 continued: build, check, experiment
+<!-- bite: 58ee1612-6c16-481c-b7bc-ecee5563aa75 -->
+
+3. **Build and check (steps 6–8):** implement the model, verify it was built right, then validate it against the clinic's real waits.
+4. **Experiment and communicate (steps 9–10):** run three-doctor and four-doctor scenarios, analyse the waits, and present the comparison to the people who must fund the post.
+
+## Seeing worked example 1
+<!-- bite: 5952502a-79ab-4830-a672-715956a676af -->
+
+![The ten steps of the simulation study in order: problem definition, objectives, conceptualisation, data collection, formulation, implementation, verification, validation, experimentation, and documentation and communication.](images/ss-08-ten-steps.svg)
+
+## Worked example 2: translating between the two lists
+<!-- bite: 148cfbca-7631-45af-af05-fc035f6871a9 -->
+
+**Setup.** An answer was written up with the twelve steps, and the exam expects the ten. Translate it without losing a step.
+
+1. **The core matches one-to-one:** steps 1–4 are the same in both lists, and verification and validation follow in both.
+2. **One split:** twelve-step translation (step 5) becomes formulation plus implementation (steps 5 and 6), because designing the model and coding it are now named separately.
+
+## Worked example 2 continued: the two merges
+<!-- bite: 23872009-1403-4dfa-98a6-f341e9ec3788 -->
+
+3. **One merge:** experimental design, production runs and more runs (12 steps 8–10) merge into experimentation (10 step 9). The precision loop does not vanish; it lives inside step 9.
+4. **The other merge:** documentation and implementation (12 steps 11–12) merge into documentation and communication (10 step 10), ending in telling people rather than acting.
+
+## Seeing worked example 2
+<!-- bite: 14514f08-554b-457c-85b1-d58eba882623 -->
+
+![Where the ten steps merge and split the twelve: translation splits into formulation and implementation, design with runs and more runs merge into experimentation, and documentation with implementation merge into documentation and communication.](images/ss-08-mapping.svg)
+
+## Worked example 3: choosing software for two jobs
+<!-- bite: e13a02d2-3e30-484e-a7c4-18ecaab492e8 -->
+
+**Setup.** One team has two jobs: heat flowing through a furnace wall, and a bank queue of arriving customers. Choosing by habit gives one tool for both; choosing by the lesson's criteria gives two.
+
+1. **Furnace heat:** a continuous process (lesson 06), needing a continuous tool such as Simulink, not a discrete-event package.
+2. **Bank queue:** arrivals and departures at instants, needing a discrete-event tool such as Arena or SimPy.
+
+Detail, purpose, budget and experience then choose within each kind. The type of system decides first.
+
+## Seeing worked example 3
+<!-- bite: 7a227b86-c91e-4d74-827b-25187895bf61 -->
+
+![Choosing simulation software by the job: furnace heat is continuous and suits Simulink, a bank queue is discrete-event and suits Arena or SimPy, and the type, detail, purpose, budget and experience decide before habit does.](images/ss-08-choose-tool.svg)
+
 ## Common pitfalls
 <!-- bite: 596b4369-af2d-4402-9b09-0d65961b2a1e -->
 
 1. **Mixing the two lists in one answer.** Pick one and use it all the way through.
 2. **Leaving out communication.** Both lists end with telling people; the ten-step version names it outright.
 3. **Choosing software by habit.** A continuous process doesn't belong in a discrete-event package.
+4. **Reading experimentation as only running.** Step 9 also contains the design, the analysis, the optimisation and the precision check.
+5. **Choosing by looks or fashion.** Budget and experience are criteria too; a powerful tool nobody can build in is the wrong tool.
+6. **Presenting one run as an exact answer.** Random results need ranges; managers who get a single number were not communicated with, only handed a guess.
 
 That completes the overview. Next lesson starts the core of SSG 517: discrete-event simulation, and how a computer jumps from one event to the next.
+
+## Limits: merging steps does not merge the work
+<!-- bite: 7e37df09-0df3-4d05-805c-c686b8e0146a -->
+
+- **The ends of the lists differ.** The twelve end by putting the answer into practice; the ten end by communicating it. Say which list you are using and stay on it.
+- **Challenges survive every merge.** Missing data, sensitivity and communication problems are inside step 9 and step 10, unnamed when the lists merge them.
+- **Software criteria can conflict.** The best-typed tool may exceed the budget or the team's experience, and that trade-off belongs in the answer.
 
 ## Check your understanding
 <!-- bite: 3278e43d-ac6e-4096-9de0-d727cb72742a -->
@@ -168,6 +248,57 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 146ac67d-3a67-47f9-90c1-7171cd119119 -->
+
+Work from the steps themselves before you open the answer.
+
+1. <!-- q: mcq id="44671785" -->
+   A team using the ten steps decides, before running anything, how long each run will last and how many runs each alternative needs. Which step is that decision part of?
+
+   - [ ] Model formulation
+   - [ ] Model validation
+   - [x] Model experimentation
+   - [ ] Documentation and communication
+
+   <details><summary>Answer</summary>
+
+   Model experimentation, step 9. It merges the twelve steps' experimental design, production runs and more-runs check, so the design of the runs lives inside it.
+
+   </details>
+
+2. <!-- q: gap id="a8d64212" answers="communicate" -->
+   The class memory hook runs: define, aim, analyse, gather, formulate, build, verify, validate, experiment, ___.
+
+   <details><summary>Answer</summary>
+
+   Communicate. The tenth step is documentation and communication: presenting the model and its results to the audience.
+
+   </details>
+
+3. <!-- q: mcq id="4e7de0b5" -->
+   A study must show how a flu spreads person to person, each contact following simple rules. Which kind of tool suits it best?
+
+   - [ ] Arena, because it draws modules
+   - [ ] Simulink, because it is graphical too
+   - [x] NetLogo, built for agent-based models
+   - [ ] A discrete-event queueing package
+
+   <details><summary>Answer</summary>
+
+   NetLogo. The behaviour comes from individuals reacting to each other, which is agent-based, and NetLogo is a specific-purpose agent-based tool. Arena and the queueing packages are discrete-event.
+
+   </details>
+
+4. <!-- q: open id="560d63de" -->
+   A hospital simulation gives managers a different average wait on every run, and the managers demand one number to put in a report. Name two of the common challenges in this situation and say how each shows up.
+
+   <details><summary>Answer</summary>
+
+   Uncertainty and sensitivity: the inputs are random, so the outputs vary from run to run, and the honest answer is an average with its variation, not a single run's number. Communication of results: managers need a decision-ready figure, so the team must present the range and what it means for the decision (for example, "a fourth doctor cuts the average wait, on every run we made"), rather than handing over one run or refusing to summarise at all.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 70be6d25-f409-4e65-9c8d-11934fbee4f2 -->
 
@@ -176,6 +307,7 @@ You can give the ten steps, map them onto the twelve, name the challenges and ch
 ## Related
 <!-- bite: 432f3da1-b587-4245-8a3e-24e96b953ea8 -->
 
+- Previous: [[systems-simulation/07-the-simulation-study-1|07 — The Simulation Study 1]] — the twelve steps in four phases, and their loops.
 - [[systems-simulation/index|Systems simulation map]]
 
 ## About this lesson
@@ -186,3 +318,5 @@ You can give the ten steps, map them onto the twelve, name the challenges and ch
 **Where it sits:** lesson 08 of 38, part 2 of 2 on the simulation study.
 
 **Source:** the author's own SSG 418 and SSG 517 study notes, sections 1 and D.
+
+Brought to standard on 2026-12-13: a question opening line, an everyday-picture bite and a numbered terms list, three traced worked examples (a clinic study on the ten steps, the twelve-to-ten translation, and software chosen for a furnace and a bank queue) each pictured from `scripts/diagrams/systems_simulation.py`, pitfalls extended from three to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.

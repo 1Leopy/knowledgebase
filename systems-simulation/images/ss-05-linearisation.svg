@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" role="img">
+<title>The curve y equals x squared with its tangent line at the operating point x equals 2: near the point the tangent value 4.4 at x equals 2.1 is close to the exact 4.41, but far away at x equals 4 the tangent gives 12 against the exact 16</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="30.0" x2="80.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="185.0" y1="30.0" x2="185.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="185.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="290.0" y1="30.0" x2="290.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="290.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="395.0" y1="30.0" x2="395.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="395.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="500.0" y1="30.0" x2="500.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="500.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="80.0" y1="310.0" x2="500.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="314.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="240.0" x2="500.0" y2="240.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="244.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="80.0" y1="170.0" x2="500.0" y2="170.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="174.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="80.0" y1="100.0" x2="500.0" y2="100.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="104.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">12</text>
+<line x1="80.0" y1="30.0" x2="500.0" y2="30.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="34.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">16</text>
+<line x1="80.0" y1="310.0" x2="500.0" y2="310.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="30.0" x2="80.0" y2="310.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="290.0" y="346.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">x</text>
+<text x="34.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 170.0)">y</text>
+<path d="M 80.0 310.0 L 85.2 310.0 L 90.5 309.8 L 95.8 309.6 L 101.0 309.3 L 106.2 308.9 L 111.5 308.4 L 116.8 307.9 L 122.0 307.2 L 127.2 306.5 L 132.5 305.6 L 137.8 304.7 L 143.0 303.7 L 148.2 302.6 L 153.5 301.4 L 158.8 300.2 L 164.0 298.8 L 169.2 297.4 L 174.5 295.8 L 179.8 294.2 L 185.0 292.5 L 190.2 290.7 L 195.5 288.8 L 200.8 286.9 L 206.0 284.8 L 211.2 282.7 L 216.5 280.4 L 221.8 278.1 L 227.0 275.7 L 232.2 273.2 L 237.5 270.6 L 242.8 268.0 L 248.0 265.2 L 253.2 262.4 L 258.5 259.4 L 263.8 256.4 L 269.0 253.3 L 274.2 250.1 L 279.5 246.8 L 284.8 243.5 L 290.0 240.0 L 295.2 236.5 L 300.5 232.8 L 305.8 229.1 L 311.0 225.3 L 316.2 221.4 L 321.5 217.4 L 326.8 213.4 L 332.0 209.2 L 337.2 205.0 L 342.5 200.6 L 347.8 196.2 L 353.0 191.7 L 358.2 187.1 L 363.5 182.4 L 368.8 177.7 L 374.0 172.8 L 379.2 167.9 L 384.5 162.8 L 389.8 157.7 L 395.0 152.5 L 400.2 147.2 L 405.5 141.8 L 410.8 136.4 L 416.0 130.8 L 421.2 125.2 L 426.5 119.4 L 431.8 113.6 L 437.0 107.7 L 442.2 101.7 L 447.5 95.6 L 452.8 89.5 L 458.0 83.2 L 463.2 76.9 L 468.5 70.4 L 473.8 63.9 L 479.0 57.3 L 484.2 50.6 L 489.5 43.8 L 494.8 37.0 L 500.0 30.0" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<path d="M 185.0 310.0 L 290.0 240.0 L 447.5 135.0" stroke="#059669" stroke-width="2.5" fill="none"/>
+<path d="M 447.5 135.0 L 500.0 100.0" stroke="#059669" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+<circle cx="290.0" cy="240.0" r="4.5" fill="#dc2626" stroke="#ffffff"/>
+<text x="298.4" y="227.8" font-size="11" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">operating point (2, 4)</text>
+<circle cx="500.0" cy="30.0" r="4.5" fill="#f59e0b" stroke="#ffffff"/>
+<circle cx="500.0" cy="100.0" r="4.5" fill="#059669" stroke="#ffffff"/>
+<text x="442.2" y="42.2" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">exact 16</text>
+<text x="426.5" y="115.8" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">linear 12</text>
+<text x="116.8" y="91.2" font-size="11" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">tangent (linear model)</text>
+<text x="190.2" y="201.5" font-size="11" fill="#3b82f6" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">curve y = x^2</text>
+</svg>

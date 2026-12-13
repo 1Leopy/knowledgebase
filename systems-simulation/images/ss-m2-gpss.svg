@@ -1,0 +1,83 @@
+<svg role="img" width="337pt" height="491pt"
+ viewBox="0.00 0.00 337.00 491.00" xmlns="http://www.w3.org/2000/svg">
+<title>Mock 2 telephone block diagram: GENERATE flows to a GATE checking the two-line storage; a free line goes through ENTER, ADVANCE 3,1, LEAVE, TABULATE and TERMINATE, while both lines busy sends the caller to Occupied for the redial wait and back through TRANSFER to the GATE</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 473.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-473.25 318.78,-473.25 318.78,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M185,-455.25C185,-455.25 84.25,-455.25 84.25,-455.25 78.25,-455.25 72.25,-449.25 72.25,-443.25 72.25,-443.25 72.25,-431.25 72.25,-431.25 72.25,-425.25 78.25,-419.25 84.25,-419.25 84.25,-419.25 185,-419.25 185,-419.25 191,-419.25 197,-425.25 197,-431.25 197,-431.25 197,-443.25 197,-443.25 197,-449.25 191,-455.25 185,-455.25"/>
+<text xml:space="preserve" text-anchor="middle" x="134.62" y="-432.23" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GENERATE 1.667,1</text>
+</g>
+<g id="node2" class="node">
+<polygon fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" points="134.62,-392.25 32.38,-358.75 134.62,-325.25 236.88,-358.75 134.62,-392.25"/>
+<text xml:space="preserve" text-anchor="middle" x="134.62" y="-360.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GATE SNF Sets</text>
+<text xml:space="preserve" text-anchor="middle" x="134.62" y="-347.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">(a line free?)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.62,-418.89C134.62,-414.41 134.62,-409.37 134.62,-404.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="138.13,-404.22 134.63,-394.22 131.13,-404.22 138.13,-404.22"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M93.75,-288C93.75,-288 33.5,-288 33.5,-288 27.5,-288 21.5,-282 21.5,-276 21.5,-276 21.5,-264 21.5,-264 21.5,-258 27.5,-252 33.5,-252 33.5,-252 93.75,-252 93.75,-252 99.75,-252 105.75,-258 105.75,-264 105.75,-264 105.75,-276 105.75,-276 105.75,-282 99.75,-288 93.75,-288"/>
+<text xml:space="preserve" text-anchor="middle" x="63.62" y="-264.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ENTER Sets</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M113.32,-331.72C104.39,-320.8 94.02,-308.13 85.07,-297.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.95,-295.19 78.9,-289.67 82.53,-299.62 87.95,-295.19"/>
+<text xml:space="preserve" text-anchor="middle" x="106.75" y="-301.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> yes</text>
+</g>
+<g id="node8" class="node">
+<path fill="#fde68a" stroke="#1f2933" stroke-width="1.2" d="M270.12,-288C270.12,-288 143.12,-288 143.12,-288 137.12,-288 131.12,-282 131.12,-276 131.12,-276 131.12,-264 131.12,-264 131.12,-258 137.12,-252 143.12,-252 143.12,-252 270.12,-252 270.12,-252 276.12,-252 282.12,-258 282.12,-264 282.12,-264 282.12,-276 282.12,-276 282.12,-282 276.12,-288 270.12,-288"/>
+<text xml:space="preserve" text-anchor="middle" x="206.62" y="-271.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Occupied: ADVANCE 5,1</text>
+<text xml:space="preserve" text-anchor="middle" x="206.62" y="-258.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">(wait to redial)</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M156.23,-331.72C165.29,-320.8 175.81,-308.13 184.88,-297.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="187.44,-299.59 191.14,-289.66 182.06,-295.12 187.44,-299.59"/>
+<text xml:space="preserve" text-anchor="middle" x="215.03" y="-301.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> no, both busy</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M111.25,-225C111.25,-225 12,-225 12,-225 6,-225 0,-219 0,-213 0,-213 0,-201 0,-201 0,-195 6,-189 12,-189 12,-189 111.25,-189 111.25,-189 117.25,-189 123.25,-195 123.25,-201 123.25,-201 123.25,-213 123.25,-213 123.25,-219 117.25,-225 111.25,-225"/>
+<text xml:space="preserve" text-anchor="middle" x="61.62" y="-201.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ADVANCE 3,1 (talk)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M63.06,-251.68C62.91,-247.09 62.74,-242 62.57,-236.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="66.08,-236.96 62.25,-227.08 59.08,-237.19 66.08,-236.96"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M90.25,-162C90.25,-162 33,-162 33,-162 27,-162 21,-156 21,-150 21,-150 21,-138 21,-138 21,-132 27,-126 33,-126 33,-126 90.25,-126 90.25,-126 96.25,-126 102.25,-132 102.25,-138 102.25,-138 102.25,-150 102.25,-150 102.25,-156 96.25,-162 90.25,-162"/>
+<text xml:space="preserve" text-anchor="middle" x="61.62" y="-138.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">LEAVE Sets</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M61.62,-188.68C61.62,-184.09 61.62,-179 61.62,-173.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="65.13,-174.09 61.63,-164.09 58.13,-174.09 65.13,-174.09"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M107.12,-99C107.12,-99 16.12,-99 16.12,-99 10.12,-99 4.12,-93 4.12,-87 4.12,-87 4.12,-75 4.12,-75 4.12,-69 10.12,-63 16.12,-63 16.12,-63 107.12,-63 107.12,-63 113.12,-63 119.12,-69 119.12,-75 119.12,-75 119.12,-87 119.12,-87 119.12,-93 113.12,-99 107.12,-99"/>
+<text xml:space="preserve" text-anchor="middle" x="61.62" y="-75.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">TABULATE Transit</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M61.62,-125.68C61.62,-121.09 61.62,-116 61.62,-110.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="65.13,-111.09 61.63,-101.09 58.13,-111.09 65.13,-111.09"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M96.25,-36C96.25,-36 27,-36 27,-36 21,-36 15,-30 15,-24 15,-24 15,-12 15,-12 15,-6 21,0 27,0 27,0 96.25,0 96.25,0 102.25,0 108.25,-6 108.25,-12 108.25,-12 108.25,-24 108.25,-24 108.25,-30 102.25,-36 96.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="61.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">TERMINATE 1</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M61.62,-62.68C61.62,-58.09 61.62,-53 61.62,-47.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="65.13,-48.09 61.63,-38.09 58.13,-48.09 65.13,-48.09"/>
+</g>
+<g id="node9" class="node">
+<path fill="#fde68a" stroke="#1f2933" stroke-width="1.2" d="M255,-225C255,-225 160.25,-225 160.25,-225 154.25,-225 148.25,-219 148.25,-213 148.25,-213 148.25,-201 148.25,-201 148.25,-195 154.25,-189 160.25,-189 160.25,-189 255,-189 255,-189 261,-189 267,-195 267,-201 267,-201 267,-213 267,-213 267,-219 261,-225 255,-225"/>
+<text xml:space="preserve" text-anchor="middle" x="207.62" y="-201.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">TRANSFER ,Again</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#1f2933" d="M206.91,-251.68C206.98,-247.09 207.07,-242 207.15,-236.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="210.65,-237.14 207.31,-227.09 203.65,-237.03 210.65,-237.14"/>
+</g>
+<g id="edge9" class="edge">
+<path fill="none" stroke="#b45309" stroke-dasharray="5,2" d="M264.39,-225.44C276.38,-231.84 287.53,-240.47 294.62,-252 303.01,-265.63 302.48,-274.06 294.62,-288 278.13,-317.29 245.89,-334.29 214.65,-344.15"/>
+<polygon fill="#b45309" stroke="#b45309" points="213.74,-340.77 205.12,-346.93 215.7,-347.49 213.74,-340.77"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg role="img" width="503pt" height="194pt"
+ viewBox="0.00 0.00 503.00 194.00" xmlns="http://www.w3.org/2000/svg">
+<title>Separate random-number streams for one source each: arrivals, service times and breakdowns each draw from their own seed into the model, so comparing two cashiers against three replays identical customers and any difference in waiting comes from the design, not from luck</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 176)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-176 485,-176 485,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M96.62,-158C96.62,-158 25.12,-158 25.12,-158 19.12,-158 13.12,-152 13.12,-146 13.12,-146 13.12,-134 13.12,-134 13.12,-128 19.12,-122 25.12,-122 25.12,-122 96.62,-122 96.62,-122 102.62,-122 108.62,-128 108.62,-134 108.62,-134 108.62,-146 108.62,-146 108.62,-152 102.62,-158 96.62,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-141.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Arrivals stream</text>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-128.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">own seed</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M269.25,-97C269.25,-97 158.75,-97 158.75,-97 152.75,-97 146.75,-91 146.75,-85 146.75,-85 146.75,-73 146.75,-73 146.75,-67 152.75,-61 158.75,-61 158.75,-61 269.25,-61 269.25,-61 275.25,-61 281.25,-67 281.25,-73 281.25,-73 281.25,-85 281.25,-85 281.25,-91 275.25,-97 269.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="214" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Model: 2 cashiers vs 3</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.63,-121.53C123.09,-115.29 140.54,-108.25 156.72,-101.72"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="157.78,-105.07 165.74,-98.08 155.16,-98.57 157.78,-105.07"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M97,-97C97,-97 24.75,-97 24.75,-97 18.75,-97 12.75,-91 12.75,-85 12.75,-85 12.75,-73 12.75,-73 12.75,-67 18.75,-61 24.75,-61 24.75,-61 97,-61 97,-61 103,-61 109,-67 109,-73 109,-73 109,-85 109,-85 109,-91 103,-97 97,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Service stream</text>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">own seed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M109.28,-79C117.46,-79 126.16,-79 134.91,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="134.88,-82.5 144.88,-79 134.88,-75.5 134.88,-82.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M109.75,-36C109.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 109.75,0 109.75,0 115.75,0 121.75,-6 121.75,-12 121.75,-12 121.75,-24 121.75,-24 121.75,-30 115.75,-36 109.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Breakdowns stream</text>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">own seed</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.63,-36.47C123.09,-42.71 140.54,-49.75 156.72,-56.28"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="155.16,-59.43 165.74,-59.92 157.78,-52.93 155.16,-59.43"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M455,-97C455,-97 318.25,-97 318.25,-97 312.25,-97 306.25,-91 306.25,-85 306.25,-85 306.25,-73 306.25,-73 306.25,-67 312.25,-61 318.25,-61 318.25,-61 455,-61 455,-61 461,-61 467,-67 467,-73 467,-73 467,-85 467,-85 467,-91 461,-97 455,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="386.62" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Same customers both runs:</text>
+<text xml:space="preserve" text-anchor="middle" x="386.62" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">difference is the design</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M281.46,-79C285.63,-79 289.87,-79 294.13,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="293.91,-82.5 303.91,-79 293.91,-75.5 293.91,-82.5"/>
+</g>
+</g>
+</svg>

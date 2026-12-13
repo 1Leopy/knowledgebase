@@ -1,0 +1,51 @@
+<svg role="img" width="897pt" height="163pt"
+ viewBox="0.00 0.00 897.00 163.00" xmlns="http://www.w3.org/2000/svg">
+<title>Translating a GPSS/H queue into Arena: GENERATE becomes CREATE, the five-block heart QUEUE, SEIZE, DEPART, ADVANCE and RELEASE becomes one PROCESS module set to Seize, Delay, Release, and TERMINATE becomes DISPOSE</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 145)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-145 879.25,-145 879.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M108.25,-96C108.25,-96 12,-96 12,-96 6,-96 0,-90 0,-84 0,-84 0,-72 0,-72 0,-66 6,-60 12,-60 12,-60 108.25,-60 108.25,-60 114.25,-60 120.25,-66 120.25,-72 120.25,-72 120.25,-84 120.25,-84 120.25,-90 114.25,-96 108.25,-96"/>
+<text xml:space="preserve" text-anchor="middle" x="60.12" y="-72.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GPSS: GENERATE</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M344.62,-127C344.62,-127 266.38,-127 266.38,-127 260.38,-127 254.38,-121 254.38,-115 254.38,-115 254.38,-103 254.38,-103 254.38,-97 260.38,-91 266.38,-91 266.38,-91 344.62,-91 344.62,-91 350.62,-91 356.62,-97 356.62,-103 356.62,-103 356.62,-115 356.62,-115 356.62,-121 350.62,-127 344.62,-127"/>
+<text xml:space="preserve" text-anchor="middle" x="305.5" y="-103.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Arena: CREATE</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M120.66,-85.58C157.65,-90.29 205.1,-96.34 242.53,-101.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="241.94,-104.56 252.3,-102.35 242.82,-97.62 241.94,-104.56"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M453.75,-66C453.75,-66 157.25,-66 157.25,-66 151.25,-66 145.25,-60 145.25,-54 145.25,-54 145.25,-42 145.25,-42 145.25,-36 151.25,-30 157.25,-30 157.25,-30 453.75,-30 453.75,-30 459.75,-30 465.75,-36 465.75,-42 465.75,-42 465.75,-54 465.75,-54 465.75,-60 459.75,-66 453.75,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="305.5" y="-42.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GPSS: QUEUE+SEIZE+DEPART+ADVANCE+RELEASE</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M120.66,-70.66C127.66,-69.8 135.03,-68.89 142.64,-67.95"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="142.94,-71.44 152.43,-66.74 142.08,-64.49 142.94,-71.44"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M716.75,-97C716.75,-97 502.75,-97 502.75,-97 496.75,-97 490.75,-91 490.75,-85 490.75,-85 490.75,-73 490.75,-73 490.75,-67 496.75,-61 502.75,-61 502.75,-61 716.75,-61 716.75,-61 722.75,-61 728.75,-67 728.75,-73 728.75,-73 728.75,-85 728.75,-85 728.75,-91 722.75,-97 716.75,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="609.75" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Arena: PROCESS (Seize, Delay, Release)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M466.03,-64.36C470.41,-64.81 474.77,-65.26 479.11,-65.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="478.72,-69.18 489.02,-66.72 479.43,-62.22 478.72,-69.18"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M658.62,-36C658.62,-36 560.88,-36 560.88,-36 554.88,-36 548.88,-30 548.88,-24 548.88,-24 548.88,-12 548.88,-12 548.88,-6 554.88,0 560.88,0 560.88,0 658.62,0 658.62,0 664.62,0 670.62,-6 670.62,-12 670.62,-12 670.62,-24 670.62,-24 670.62,-30 664.62,-36 658.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="609.75" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GPSS: TERMINATE</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M466.03,-32.17C490.93,-29.69 515.53,-27.25 537.1,-25.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="537.32,-28.61 546.92,-24.14 536.62,-21.64 537.32,-28.61"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M849.25,-36C849.25,-36 765.75,-36 765.75,-36 759.75,-36 753.75,-30 753.75,-24 753.75,-24 753.75,-12 753.75,-12 753.75,-6 759.75,0 765.75,0 765.75,0 849.25,0 849.25,0 855.25,0 861.25,-6 861.25,-12 861.25,-12 861.25,-24 861.25,-24 861.25,-30 855.25,-36 849.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="807.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Arena: DISPOSE</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M671.08,-18C693.57,-18 719.17,-18 742.02,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="741.82,-21.5 751.82,-18 741.82,-14.5 741.82,-21.5"/>
+</g>
+</g>
+</svg>

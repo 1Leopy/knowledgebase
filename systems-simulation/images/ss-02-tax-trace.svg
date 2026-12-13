@@ -1,0 +1,35 @@
+<svg role="img" width="472pt" height="255pt"
+ viewBox="0.00 0.00 472.00 255.00" xmlns="http://www.w3.org/2000/svg">
+<title>A large tax cut traced to its blocking reason: a real experiment applies the policy to the whole economy and cannot be taken back, so the change is irreversible and the economy is modelled first</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 237)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-237 454,-237 454,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M363.62,-219C363.62,-219 72.38,-219 72.38,-219 66.38,-219 60.38,-213 60.38,-207 60.38,-207 60.38,-195 60.38,-195 60.38,-189 66.38,-183 72.38,-183 72.38,-183 363.62,-183 363.62,-183 369.62,-183 375.62,-189 375.62,-195 375.62,-195 375.62,-207 375.62,-207 375.62,-213 369.62,-219 363.62,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="218" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Question: how would a large tax cut affect the economy?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M424,-158C424,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 424,-122 424,-122 430,-122 436,-128 436,-134 436,-134 436,-146 436,-146 436,-152 430,-158 424,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="218" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Experiment on the real economy: once applied, the policy cannot be taken back</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M218,-182.62C218,-178.57 218,-174.16 218,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.5,-169.98 218,-159.98 214.5,-169.98 221.5,-169.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M267.25,-97C267.25,-97 168.75,-97 168.75,-97 162.75,-97 156.75,-91 156.75,-85 156.75,-85 156.75,-73 156.75,-73 156.75,-67 162.75,-61 168.75,-61 168.75,-61 267.25,-61 267.25,-61 273.25,-61 279.25,-67 279.25,-73 279.25,-73 279.25,-85 279.25,-85 279.25,-91 273.25,-97 267.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="218" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Reason: irreversible</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M218,-121.62C218,-117.57 218,-113.16 218,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.5,-108.98 218,-98.98 214.5,-108.98 221.5,-108.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M342.62,-36C342.62,-36 93.38,-36 93.38,-36 87.38,-36 81.38,-30 81.38,-24 81.38,-24 81.38,-12 81.38,-12 81.38,-6 87.38,0 93.38,0 93.38,0 342.62,0 342.62,0 348.62,0 354.62,-6 354.62,-12 354.62,-12 354.62,-24 354.62,-24 354.62,-30 348.62,-36 342.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="218" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulation: model the economy first, then decide</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M218,-60.62C218,-56.76 218,-52.57 218,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.5,-48.39 218,-38.39 214.5,-48.39 221.5,-48.39"/>
+</g>
+</g>
+</svg>

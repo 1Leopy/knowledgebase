@@ -1,0 +1,47 @@
+<svg role="img" width="585pt" height="133pt"
+ viewBox="0.00 0.00 585.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>A supermarket checkout as a simulation model: a shopper arrives with a basket, waits in a till line, is served by the till resource, then leaves; the model is judged by the average wait and till utilisation</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 567.25,-115 567.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M133,-66C133,-66 12,-66 12,-66 6,-66 0,-60 0,-54 0,-54 0,-42 0,-42 0,-36 6,-30 12,-30 12,-30 133,-30 133,-30 139,-30 145,-36 145,-42 145,-42 145,-54 145,-54 145,-60 139,-66 133,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="72.5" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Shopper arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="72.5" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">attribute: items in basket</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M233.25,-66C233.25,-66 182,-66 182,-66 176,-66 170,-60 170,-54 170,-54 170,-42 170,-42 170,-36 176,-30 182,-30 182,-30 233.25,-30 233.25,-30 239.25,-30 245.25,-36 245.25,-42 245.25,-42 245.25,-54 245.25,-54 245.25,-60 239.25,-66 233.25,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="207.62" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Till lines</text>
+<text xml:space="preserve" text-anchor="middle" x="207.62" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the queues</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M145.52,-48C149.81,-48 154.08,-48 158.24,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="158.13,-51.5 168.13,-48 158.13,-44.5 158.13,-51.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M367.25,-66C367.25,-66 282.25,-66 282.25,-66 276.25,-66 270.25,-60 270.25,-54 270.25,-54 270.25,-42 270.25,-42 270.25,-36 276.25,-30 282.25,-30 282.25,-30 367.25,-30 367.25,-30 373.25,-30 379.25,-36 379.25,-42 379.25,-42 379.25,-54 379.25,-54 379.25,-60 373.25,-66 367.25,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="324.75" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Checkout</text>
+<text xml:space="preserve" text-anchor="middle" x="324.75" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">till is the resource</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M245.68,-48C249.93,-48 254.34,-48 258.81,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="258.48,-51.5 268.48,-48 258.48,-44.5 258.48,-51.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M514.75,-97C514.75,-97 438.75,-97 438.75,-97 432.75,-97 426.75,-91 426.75,-85 426.75,-85 426.75,-73 426.75,-73 426.75,-67 432.75,-61 438.75,-61 438.75,-61 514.75,-61 514.75,-61 520.75,-61 526.75,-67 526.75,-73 526.75,-73 526.75,-85 526.75,-85 526.75,-91 520.75,-97 514.75,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="476.75" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Shopper leaves</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M379.48,-59.1C391.07,-61.5 403.41,-64.05 415.24,-66.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="414.41,-69.9 424.91,-68.49 415.83,-63.04 414.41,-69.9"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M537.25,-36C537.25,-36 416.25,-36 416.25,-36 410.25,-36 404.25,-30 404.25,-24 404.25,-24 404.25,-12 404.25,-12 404.25,-6 410.25,0 416.25,0 416.25,0 537.25,0 537.25,0 543.25,0 549.25,-6 549.25,-12 549.25,-12 549.25,-24 549.25,-24 549.25,-30 543.25,-36 537.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="476.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Measures: average wait,</text>
+<text xml:space="preserve" text-anchor="middle" x="476.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">till utilisation</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M379.48,-37.25C383.8,-36.39 388.23,-35.5 392.69,-34.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="393.22,-38.08 402.34,-32.68 391.85,-31.21 393.22,-38.08"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" role="img">
+<title>The exponential cdf with mean 5 rising from 0 towards 1; a horizontal line from R equal to 0.8 meets the curve and drops to X equal to 8.05 minutes, far into the tail because four fifths of the probability sits below it</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="30.0" x2="80.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="180.0" y1="30.0" x2="180.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="180.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="280.0" y1="30.0" x2="280.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="280.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="380.0" y1="30.0" x2="380.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="380.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">15</text>
+<line x1="480.0" y1="30.0" x2="480.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="480.0" y="326.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">20</text>
+<line x1="80.0" y1="310.0" x2="480.0" y2="310.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="314.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.0</text>
+<line x1="80.0" y1="254.0" x2="480.0" y2="254.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="258.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.2</text>
+<line x1="80.0" y1="198.0" x2="480.0" y2="198.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="202.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.4</text>
+<line x1="80.0" y1="142.0" x2="480.0" y2="142.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="146.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.6</text>
+<line x1="80.0" y1="86.0" x2="480.0" y2="86.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="90.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0.8</text>
+<line x1="80.0" y1="30.0" x2="480.0" y2="30.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="34.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1.0</text>
+<line x1="80.0" y1="310.0" x2="480.0" y2="310.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="30.0" x2="80.0" y2="310.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="280.0" y="346.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">x (minutes)</text>
+<text x="34.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 170.0)">F(x)</text>
+<path d="M 80.0 310.0 L 82.0 304.5 L 84.0 299.0 L 86.0 293.7 L 88.0 288.5 L 90.0 283.4 L 92.0 278.3 L 94.0 273.4 L 96.0 268.6 L 98.0 263.9 L 100.0 259.2 L 102.0 254.7 L 104.0 250.3 L 106.0 245.9 L 108.0 241.6 L 110.0 237.4 L 112.0 233.3 L 114.0 229.3 L 116.0 225.3 L 118.0 221.5 L 120.0 217.7 L 122.0 214.0 L 124.0 210.3 L 126.0 206.8 L 128.0 203.3 L 130.0 199.8 L 132.0 196.5 L 134.0 193.2 L 136.0 189.9 L 138.0 186.8 L 140.0 183.7 L 142.0 180.6 L 144.0 177.6 L 146.0 174.7 L 148.0 171.9 L 150.0 169.0 L 152.0 166.3 L 154.0 163.6 L 156.0 160.9 L 158.0 158.4 L 160.0 155.8 L 162.0 153.3 L 164.0 150.9 L 166.0 148.5 L 168.0 146.1 L 170.0 143.8 L 172.0 141.6 L 174.0 139.4 L 176.0 137.2 L 178.0 135.1 L 180.0 133.0 L 182.0 131.0 L 184.0 129.0 L 186.0 127.0 L 188.0 125.1 L 190.0 123.2 L 192.0 121.4 L 194.0 119.5 L 196.0 117.8 L 198.0 116.0 L 200.0 114.3 L 202.0 112.7 L 204.0 111.0 L 206.0 109.4 L 208.0 107.9 L 210.0 106.3 L 212.0 104.8 L 214.0 103.3 L 216.0 101.9 L 218.0 100.4 L 220.0 99.0 L 222.0 97.7 L 224.0 96.3 L 226.0 95.0 L 228.0 93.7 L 230.0 92.5 L 232.0 91.2 L 234.0 90.0 L 236.0 88.8 L 238.0 87.7 L 240.0 86.5 L 242.0 85.4 L 244.0 84.3 L 246.0 83.2 L 248.0 82.2 L 250.0 81.2 L 252.0 80.1 L 254.0 79.1 L 256.0 78.2 L 258.0 77.2 L 260.0 76.3 L 262.0 75.4 L 264.0 74.5 L 266.0 73.6 L 268.0 72.7 L 270.0 71.9 L 272.0 71.0 L 274.0 70.2 L 276.0 69.4 L 278.0 68.7 L 280.0 67.9 L 282.0 67.1 L 284.0 66.4 L 286.0 65.7 L 288.0 65.0 L 290.0 64.3 L 292.0 63.6 L 294.0 62.9 L 296.0 62.3 L 298.0 61.7 L 300.0 61.0 L 302.0 60.4 L 304.0 59.8 L 306.0 59.2 L 308.0 58.6 L 310.0 58.1 L 312.0 57.5 L 314.0 57.0 L 316.0 56.4 L 318.0 55.9 L 320.0 55.4 L 322.0 54.9 L 324.0 54.4 L 326.0 53.9 L 328.0 53.4 L 330.0 53.0 L 332.0 52.5 L 334.0 52.1 L 336.0 51.6 L 338.0 51.2 L 340.0 50.8 L 342.0 50.4 L 344.0 50.0 L 346.0 49.6 L 348.0 49.2 L 350.0 48.8 L 352.0 48.4 L 354.0 48.1 L 356.0 47.7 L 358.0 47.4 L 360.0 47.0 L 362.0 46.7 L 364.0 46.4 L 366.0 46.0 L 368.0 45.7 L 370.0 45.4 L 372.0 45.1 L 374.0 44.8 L 376.0 44.5 L 378.0 44.2 L 380.0 43.9 L 382.0 43.7 L 384.0 43.4 L 386.0 43.1 L 388.0 42.9 L 390.0 42.6 L 392.0 42.4 L 394.0 42.1 L 396.0 41.9 L 398.0 41.6 L 400.0 41.4 L 402.0 41.2 L 404.0 41.0 L 406.0 40.7 L 408.0 40.5 L 410.0 40.3 L 412.0 40.1 L 414.0 39.9 L 416.0 39.7 L 418.0 39.5 L 420.0 39.3 L 422.0 39.2 L 424.0 39.0 L 426.0 38.8 L 428.0 38.6 L 430.0 38.5 L 432.0 38.3 L 434.0 38.1 L 436.0 38.0 L 438.0 37.8 L 440.0 37.7 L 442.0 37.5 L 444.0 37.4 L 446.0 37.2 L 448.0 37.1 L 450.0 36.9 L 452.0 36.8 L 454.0 36.7 L 456.0 36.5 L 458.0 36.4 L 460.0 36.3 L 462.0 36.1 L 464.0 36.0 L 466.0 35.9 L 468.0 35.8 L 470.0 35.7 L 472.0 35.6 L 474.0 35.4 L 476.0 35.3 L 478.0 35.2 L 480.0 35.1" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<path d="M 80.0 86.0 L 240.9 86.0" stroke="#dc2626" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<path d="M 240.9 86.0 L 240.9 310.0" stroke="#dc2626" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<circle cx="240.9" cy="86.0" r="4.5" fill="#dc2626" stroke="#ffffff"/>
+<text x="88.0" y="72.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">R = 0.8</text>
+<text x="246.9" y="302.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">X = 8.05</text>
+</svg>

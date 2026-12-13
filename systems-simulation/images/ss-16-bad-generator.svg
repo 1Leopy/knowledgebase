@@ -1,0 +1,38 @@
+<svg role="img" width="491pt" height="145pt"
+ viewBox="0.00 0.00 491.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>A bad generator alternating 0.0 and 0.5: it fails uniformity because only two values ever occur, fails independence because the values alternate predictably, and its mean of 0.25 is caught against the ideal mean of 0.5</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 472.67,-127.25 472.67,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M295.5,-109.25C295.5,-109.25 157.25,-109.25 157.25,-109.25 151.25,-109.25 145.25,-103.25 145.25,-97.25 145.25,-97.25 145.25,-85.25 145.25,-85.25 145.25,-79.25 151.25,-73.25 157.25,-73.25 157.25,-73.25 295.5,-73.25 295.5,-73.25 301.5,-73.25 307.5,-79.25 307.5,-85.25 307.5,-85.25 307.5,-97.25 307.5,-97.25 307.5,-103.25 301.5,-109.25 295.5,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="226.38" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Outputs: 0.0, 0.5, 0.0, 0.5, ...</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M130.75,-36C130.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 130.75,0 130.75,0 136.75,0 142.75,-6 142.75,-12 142.75,-12 142.75,-24 142.75,-24 142.75,-30 136.75,-36 130.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="71.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Uniformity fails: discrete</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M149.77,-72.7C139.7,-69.19 129.73,-65.07 120.62,-60.25 112.31,-55.85 104.12,-49.87 96.89,-43.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="99.24,-41.24 89.43,-37.26 94.62,-46.49 99.24,-41.24"/>
+<text xml:space="preserve" text-anchor="middle" x="170.5" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> only two values ever</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M273,-36C273,-36 179.75,-36 179.75,-36 173.75,-36 167.75,-30 167.75,-24 167.75,-24 167.75,-12 167.75,-12 167.75,-6 173.75,0 179.75,0 179.75,0 273,0 273,0 279,0 285,-6 285,-12 285,-12 285,-24 285,-24 285,-30 279,-36 273,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="226.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Independence fails</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M226.38,-73C226.38,-65.5 226.38,-56.5 226.38,-48.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="229.88,-48.1 226.38,-38.1 222.88,-48.1 229.88,-48.1"/>
+<text xml:space="preserve" text-anchor="middle" x="278.88" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> alternates predictably</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M432.25,-36C432.25,-36 322.5,-36 322.5,-36 316.5,-36 310.5,-30 310.5,-24 310.5,-24 310.5,-12 310.5,-12 310.5,-6 316.5,0 322.5,0 322.5,0 432.25,0 432.25,0 438.25,0 444.25,-6 444.25,-12 444.25,-12 444.25,-24 444.25,-24 444.25,-30 438.25,-36 432.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="377.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Mean check catches it</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.88,-73.71C318.16,-70.05 328.26,-65.62 337.38,-60.25 344.3,-56.17 350.84,-50.57 356.53,-44.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="359.03,-47.26 363.21,-37.53 353.87,-42.53 359.03,-47.26"/>
+<text xml:space="preserve" text-anchor="middle" x="402.92" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> mean is 0.25, not 0.5</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 236" width="560" height="236" role="img">
+<title>Expected officer utilisation at airport security: the ID check TRIA(0.75, 1.5, 3) has mean 1.75 minutes against EXPO(2) arrivals with mean gap 2 minutes, so utilisation is about 1.75 divided by 2 equals 0.875</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="280.0" y="34.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Airport officer: expect about 0.875 busy</text>
+<rect x="60.0" y="62.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">TRIA mean (0.75+1.5+3)/3</text>
+<text x="482.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">1.75 min</text>
+<rect x="60.0" y="104.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">mean gap EXPO(2)</text>
+<text x="482.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">2 min</text>
+<rect x="60.0" y="146.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">utilisation</text>
+<text x="482.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">0.875</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 302" width="620" height="302" role="img">
+<title>One news vendor day with order 70 and demand 60 at prices 50 selling, 5 scrap and 30 cost: sales revenue 3000 plus salvage 50 minus ordering cost 2100 leaves a profit of 950 naira</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="310.0" y="36.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Order 70, demand 60</text>
+<text x="150.0" y="80.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">sales 60 x 50</text>
+<rect x="160.0" y="62.0" width="340.0" height="26.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="508.0" y="80.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">3,000</text>
+<text x="150.0" y="128.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">salvage 10 x 5</text>
+<rect x="160.0" y="110.0" width="5.7" height="26.0" fill="#f59e0b" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="173.7" y="128.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">50</text>
+<text x="150.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">cost 70 x 30</text>
+<rect x="160.0" y="158.0" width="238.0" height="26.0" fill="#dc2626" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="406.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">2,100</text>
+<text x="150.0" y="224.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">profit</text>
+<rect x="160.0" y="206.0" width="107.7" height="26.0" fill="#059669" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="275.7" y="224.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">950</text>
+</svg>

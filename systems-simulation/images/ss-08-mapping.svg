@@ -1,0 +1,54 @@
+<svg role="img" width="757pt" height="133pt"
+ viewBox="0.00 0.00 757.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>Where the ten steps merge and split the twelve: twelve-step translation splits into formulation and implementation, experimental design with production runs and more runs merge into experimentation, and documentation with implementation merge into documentation and communication</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 738.62,-115 738.62,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M217.5,-97C217.5,-97 103.25,-97 103.25,-97 97.25,-97 91.25,-91 91.25,-85 91.25,-85 91.25,-73 91.25,-73 91.25,-67 97.25,-61 103.25,-61 103.25,-61 217.5,-61 217.5,-61 223.5,-61 229.5,-67 229.5,-73 229.5,-73 229.5,-85 229.5,-85 229.5,-91 223.5,-97 217.5,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="160.38" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12 steps: 5. Translation</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M130.75,-36C130.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 130.75,0 130.75,0 136.75,0 142.75,-6 142.75,-12 142.75,-12 142.75,-24 142.75,-24 142.75,-30 136.75,-36 130.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="71.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">10 steps: 5. Formulation</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.15,-60.62C125.72,-55.03 116.22,-48.73 107.22,-42.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="109.25,-39.91 98.98,-37.3 105.38,-45.74 109.25,-39.91"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M317.12,-36C317.12,-36 179.62,-36 179.62,-36 173.62,-36 167.62,-30 167.62,-24 167.62,-24 167.62,-12 167.62,-12 167.62,-6 173.62,0 179.62,0 179.62,0 317.12,0 317.12,0 323.12,0 329.12,-6 329.12,-12 329.12,-12 329.12,-24 329.12,-24 329.12,-30 323.12,-36 317.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="248.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">10 steps: 6. Implementation</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M186.3,-60.62C194.64,-55.03 204.03,-48.73 212.93,-42.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="214.72,-45.78 221.07,-37.31 210.82,-39.97 214.72,-45.78"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M495.62,-97C495.62,-97 379.12,-97 379.12,-97 373.12,-97 367.12,-91 367.12,-85 367.12,-85 367.12,-73 367.12,-73 367.12,-67 373.12,-61 379.12,-61 379.12,-61 495.62,-61 495.62,-61 501.62,-61 507.62,-67 507.62,-73 507.62,-73 507.62,-85 507.62,-85 507.62,-91 501.62,-97 495.62,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="437.38" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12 steps: 8, 9, 10</text>
+<text xml:space="preserve" text-anchor="middle" x="437.38" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">design, runs, more runs</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M508.75,-36C508.75,-36 366,-36 366,-36 360,-36 354,-30 354,-24 354,-24 354,-12 354,-12 354,-6 360,0 366,0 366,0 508.75,0 508.75,0 514.75,0 520.75,-6 520.75,-12 520.75,-12 520.75,-24 520.75,-24 520.75,-30 514.75,-36 508.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="437.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">10 steps: 9. Experimentation</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M437.38,-60.62C437.38,-56.76 437.38,-52.57 437.38,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="440.88,-48.39 437.38,-38.39 433.88,-48.39 440.88,-48.39"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M708.62,-97C708.62,-97 550.12,-97 550.12,-97 544.12,-97 538.12,-91 538.12,-85 538.12,-85 538.12,-73 538.12,-73 538.12,-67 544.12,-61 550.12,-61 550.12,-61 708.62,-61 708.62,-61 714.62,-61 720.62,-67 720.62,-73 720.62,-73 720.62,-85 720.62,-85 720.62,-91 714.62,-97 708.62,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="629.38" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12 steps: 11, 12</text>
+<text xml:space="preserve" text-anchor="middle" x="629.38" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">documentation, implementation</text>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M701.12,-36C701.12,-36 557.62,-36 557.62,-36 551.62,-36 545.62,-30 545.62,-24 545.62,-24 545.62,-12 545.62,-12 545.62,-6 551.62,0 557.62,0 557.62,0 701.12,0 701.12,0 707.12,0 713.12,-6 713.12,-12 713.12,-12 713.12,-24 713.12,-24 713.12,-30 707.12,-36 701.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="629.38" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">10 steps: 10. Documentation</text>
+<text xml:space="preserve" text-anchor="middle" x="629.38" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">and communication</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M629.38,-60.62C629.38,-56.76 629.38,-52.57 629.38,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="632.88,-48.39 629.38,-38.39 625.88,-48.39 632.88,-48.39"/>
+</g>
+</g>
+</svg>

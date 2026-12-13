@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img">
+<title>Customers counted at a kiosk over one day by two methods: the ticket machine records 180 customers while manual observation counts 200, so 20 customers, 10 percent, who saw the queue and left without a ticket are invisible to the automated data</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="255.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="271.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="280.0" y1="35.0" x2="280.0" y2="255.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="280.0" y="271.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="80.0" y1="255.0" x2="480.0" y2="255.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="259.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="155.0" x2="480.0" y2="155.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="159.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">100</text>
+<line x1="80.0" y1="55.0" x2="480.0" y2="55.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="59.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">200</text>
+<line x1="80.0" y1="255.0" x2="480.0" y2="255.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="255.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="280.0" y="291.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">method</text>
+<text x="34.0" y="145.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 145.0)">customers counted</text>
+<rect x="110.0" y="75.0" width="140.0" height="180.0" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="180.0" y="67.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">180</text>
+<text x="180.0" y="289.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ticket machine</text>
+<rect x="310.0" y="55.0" width="140.0" height="200.0" fill="#059669" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="380.0" y="47.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">200</text>
+<text x="380.0" y="289.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">manual watch</text>
+<text x="280.0" y="24.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">20 balkers (10%) invisible to the ticket machine</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg role="img" width="609pt" height="72pt"
+ viewBox="0.00 0.00 609.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Poisson-exponential link at 15 arrivals per hour: counting arrivals in one hour gives a Poisson count with mean 15, while measuring the gaps between the same arrivals gives exponential gaps with mean 60 divided by 15 equals 4 minutes, which is why M means both in queueing notation</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 591.25,-54 591.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M169,-36C169,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 169,0 169,0 175,0 181,-6 181,-12 181,-12 181,-24 181,-24 181,-30 175,-36 169,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Count in one hour: Poisson(15)</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">mean count 15 per hour</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M561.25,-36C561.25,-36 386.25,-36 386.25,-36 380.25,-36 374.25,-30 374.25,-24 374.25,-24 374.25,-12 374.25,-12 374.25,-6 380.25,0 386.25,0 386.25,0 561.25,0 561.25,0 567.25,0 573.25,-6 573.25,-12 573.25,-12 573.25,-24 573.25,-24 573.25,-30 567.25,-36 561.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="473.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Gap between arrivals: Exponential</text>
+<text xml:space="preserve" text-anchor="middle" x="473.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">mean gap 60/15 = 4 minutes</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M192.75,-18C245.05,-18 308.96,-18 362.51,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="192.88,-14.5 182.88,-18 192.88,-21.5 192.88,-14.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="362.26,-21.5 372.26,-18 362.26,-14.5 362.26,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="277.62" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">same process, measured two ways</text>
+</g>
+</g>
+</svg>

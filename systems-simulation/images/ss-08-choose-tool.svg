@@ -1,0 +1,38 @@
+<svg role="img" width="627pt" height="145pt"
+ viewBox="0.00 0.00 627.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing simulation software by the job: heat flowing through a furnace wall is continuous and suits Simulink, a bank queue of arrivals is discrete-event and suits Arena or SimPy, and in every case the type of system, level of detail, purpose, budget and experience decide before habit does</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 608.88,-127.25 608.88,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M311.62,-109.25C311.62,-109.25 173.38,-109.25 173.38,-109.25 167.38,-109.25 161.38,-103.25 161.38,-97.25 161.38,-97.25 161.38,-85.25 161.38,-85.25 161.38,-79.25 167.38,-73.25 173.38,-73.25 173.38,-73.25 311.62,-73.25 311.62,-73.25 317.62,-73.25 323.62,-79.25 323.62,-85.25 323.62,-85.25 323.62,-97.25 323.62,-97.25 323.62,-103.25 317.62,-109.25 311.62,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="242.5" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Choose software for the job</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M115,-36C115,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 115,0 115,0 121,0 127,-6 127,-12 127,-12 127,-24 127,-24 127,-30 121,-36 115,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="63.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulink: continuous</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.12,-80.91C141.52,-76.46 121.22,-69.91 103.75,-60.25 96.41,-56.19 89.55,-50.36 83.66,-44.36"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="86.59,-42.38 77.28,-37.34 81.41,-47.09 86.59,-42.38"/>
+<text xml:space="preserve" text-anchor="middle" x="170.12" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> heat through a furnace wall</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M321,-36C321,-36 164,-36 164,-36 158,-36 152,-30 152,-24 152,-24 152,-12 152,-12 152,-6 158,0 164,0 164,0 321,0 321,0 327,0 333,-6 333,-12 333,-12 333,-24 333,-24 333,-30 327,-36 321,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="242.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Arena or SimPy: discrete&#45;event</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M242.5,-73C242.5,-65.5 242.5,-56.5 242.5,-48.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246,-48.1 242.5,-38.1 239,-48.1 246,-48.1"/>
+<text xml:space="preserve" text-anchor="middle" x="301.38" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> a bank queue of arrivals</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M578.88,-36C578.88,-36 370.12,-36 370.12,-36 364.12,-36 358.12,-30 358.12,-24 358.12,-24 358.12,-12 358.12,-12 358.12,-6 364.12,0 370.12,0 370.12,0 578.88,0 578.88,0 584.88,0 590.88,-6 590.88,-12 590.88,-12 590.88,-24 590.88,-24 590.88,-30 584.88,-36 578.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="474.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Type, detail, purpose, budget, experience</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M321.63,-72.7C336.63,-68.93 352.12,-64.72 366.5,-60.25 384.75,-54.58 404.37,-47.42 421.82,-40.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="422.92,-43.99 430.95,-37.08 420.37,-37.47 422.92,-43.99"/>
+<text xml:space="preserve" text-anchor="middle" x="447.59" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> decide the type first</text>
+</g>
+</g>
+</svg>

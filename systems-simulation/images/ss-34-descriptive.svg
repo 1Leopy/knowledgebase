@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 278" width="560" height="278" role="img">
+<title>Descriptive statistics for five replication waits 5, 7, 6, 8 and 6 minutes: mean 6.4 minutes, median 6 minutes, range 5 to 8 minutes, sample standard deviation 1.14 minutes from a sample variance of 1.3</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="280.0" y="34.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Five replication waits: 5, 7, 6, 8, 6</text>
+<rect x="60.0" y="62.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">mean</text>
+<text x="482.0" y="85.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">6.4 min</text>
+<rect x="60.0" y="104.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">median (sorted middle)</text>
+<text x="482.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">6 min</text>
+<rect x="60.0" y="146.0" width="440.0" height="34.0" fill="#dbeafe" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">range</text>
+<text x="482.0" y="169.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">5 to 8 min</text>
+<rect x="60.0" y="188.0" width="440.0" height="34.0" fill="#ffffff" stroke="#cbd2d9" stroke-width="1" fill-opacity="1"/>
+<text x="78.0" y="211.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">sample s (n-1)</text>
+<text x="482.0" y="211.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">1.14 min</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg role="img" width="537pt" height="145pt"
+ viewBox="0.00 0.00 537.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>A validation trace: the program is verified against its design, yet the model average wait is 6 minutes against the real clinic 12 minutes, half the reality, so validation fails and the assumptions or input data, not the code, must change</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 519,-127.25 519,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M366,-109.25C366,-109.25 139.25,-109.25 139.25,-109.25 133.25,-109.25 127.25,-103.25 127.25,-97.25 127.25,-97.25 127.25,-85.25 127.25,-85.25 127.25,-79.25 133.25,-73.25 139.25,-73.25 139.25,-73.25 366,-73.25 366,-73.25 372,-73.25 378,-79.25 378,-85.25 378,-85.25 378,-97.25 378,-97.25 378,-103.25 372,-109.25 366,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="252.62" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Verified model waits 6 min, real clinic 12 min</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M231.25,-36C231.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 231.25,0 231.25,0 237.25,0 243.25,-6 243.25,-12 243.25,-12 243.25,-24 243.25,-24 243.25,-30 237.25,-36 231.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="121.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Validation fails: assumptions or data wrong</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M193.2,-72.66C184.36,-69.09 175.57,-64.96 167.62,-60.25 160.14,-55.81 152.78,-50.04 146.22,-44.24"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="148.63,-41.7 138.93,-37.44 143.86,-46.82 148.63,-41.7"/>
+<text xml:space="preserve" text-anchor="middle" x="260.62" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> design vs reality: wait 6 against 12 min</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M489,-36C489,-36 280.25,-36 280.25,-36 274.25,-36 268.25,-30 268.25,-24 268.25,-24 268.25,-12 268.25,-12 268.25,-6 274.25,0 280.25,0 280.25,0 489,0 489,0 495,0 501,-6 501,-12 501,-12 501,-24 501,-24 501,-30 495,-36 489,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="384.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">No: the code already matches the design</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M333.04,-72.75C341.03,-69.3 348.73,-65.18 355.62,-60.25 360.97,-56.43 365.67,-51.31 369.64,-45.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="372.56,-47.91 375.17,-37.64 366.72,-44.05 372.56,-47.91"/>
+<text xml:space="preserve" text-anchor="middle" x="398.04" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> fix the code?</text>
+</g>
+</g>
+</svg>

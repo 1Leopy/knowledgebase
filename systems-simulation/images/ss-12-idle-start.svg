@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 204" width="620" height="204" role="img">
+<title>A timeline of a run whose first customer arrives at minute 3: customer 1 is served 3 to 5, customer 2 waits 4 to 5 and is served 5 to 7, the server is idle for the first 3 minutes, and utilisation over the 7 minute run is 4 busy minutes out of 7</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="110.0" y1="30.0" x2="110.0" y2="114.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="110.0" y="130.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="244.3" y1="30.0" x2="244.3" y2="114.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="244.3" y="130.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="378.6" y1="30.0" x2="378.6" y2="114.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="378.6" y="130.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="512.9" y1="30.0" x2="512.9" y2="114.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="512.9" y="130.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="110.0" y1="114.0" x2="580.0" y2="114.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="345.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time (minutes)</text>
+<text x="100.0" y="55.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">customer 1</text>
+<rect x="311.4" y="42.0" width="134.3" height="18.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="378.6" y="55.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3–5</text>
+<circle cx="311.4" cy="51.0" r="3.5" fill="#1f2933" stroke="none"/>
+<text x="100.0" y="97.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">customer 2</text>
+<rect x="378.6" y="84.0" width="67.1" height="18.0" fill="#9ca3af" stroke="none" stroke-width="1" fill-opacity="0.6"/>
+<rect x="445.7" y="84.0" width="134.3" height="18.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="512.9" y="97.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">5–7</text>
+<circle cx="378.6" cy="93.0" r="3.5" fill="#1f2933" stroke="none"/>
+<rect x="110.0" y="156.0" width="22.0" height="12.0" fill="#9ca3af" stroke="none" stroke-width="1" fill-opacity="0.6"/>
+<text x="138.0" y="166.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">waiting</text>
+<rect x="210.0" y="156.0" width="22.0" height="12.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="238.0" y="166.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">in service</text>
+<circle cx="330.0" cy="162.0" r="3.5" fill="#1f2933" stroke="none"/>
+<text x="340.0" y="166.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">arrival</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" width="540" height="260" role="img">
+<title>An aircraft wing modelled as a deformable body: the wing bends and vibrates, drawn wavy against its straight position, which is the model wanted to find the critical flutter speed</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="500.0" height="170.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<rect x="60.0" y="80.0" width="24.0" height="60.0" fill="#9ca3af" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<path d="M 84 110 L 92 110 L 100 110 L 108 109 L 116 108 L 124 108 L 132 109 L 140 110 L 148 112 L 156 113 L 164 115 L 172 115 L 180 114 L 188 112 L 196 110 L 204 106 L 212 103 L 220 102 L 228 101 L 236 103 L 244 107 L 252 111 L 260 116 L 268 120 L 276 122 L 284 122 L 292 119 L 300 114 L 308 108 L 316 102 L 324 96 L 332 94 L 340 95 L 348 99 L 356 106 L 364 113 L 372 121 L 380 127 L 388 130 L 396 128 L 404 123 L 412 114 L 420 105 L 428 96 L 436 89 L 444 87" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<line x1="84.0" y1="110.0" x2="444.0" y2="110.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="270.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">wing bends and vibrates, shown wavy</text>
+<text x="270.0" y="215.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Find the critical flutter speed</text>
+</svg>

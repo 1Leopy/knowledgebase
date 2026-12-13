@@ -1,0 +1,39 @@
+<svg role="img" width="389pt" height="72pt"
+ viewBox="0.00 0.00 389.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>A multiplicative sequence with seed 7, multiplier 5, increment 0 and modulus 16: the whole numbers 3, 15 and 11 scale to random numbers 0.1875, 0.9375 and 0.6875, with no increment added at any step</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 370.5,-54 370.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M42,-36C42,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 42,0 42,0 48,0 54,-6 54,-12 54,-12 54,-24 54,-24 54,-30 48,-36 42,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X0 = 7</text>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">seed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M141.5,-36C141.5,-36 91,-36 91,-36 85,-36 79,-30 79,-24 79,-24 79,-12 79,-12 79,-6 85,0 91,0 91,0 141.5,0 141.5,0 147.5,0 153.5,-6 153.5,-12 153.5,-12 153.5,-24 153.5,-24 153.5,-30 147.5,-36 141.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="116.25" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X1 = 3</text>
+<text xml:space="preserve" text-anchor="middle" x="116.25" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.1875</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M54.18,-18C58.35,-18 62.78,-18 67.27,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="66.93,-21.5 76.93,-18 66.93,-14.5 66.93,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M241,-36C241,-36 190.5,-36 190.5,-36 184.5,-36 178.5,-30 178.5,-24 178.5,-24 178.5,-12 178.5,-12 178.5,-6 184.5,0 190.5,0 190.5,0 241,0 241,0 247,0 253,-6 253,-12 253,-12 253,-24 253,-24 253,-30 247,-36 241,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="215.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X2 = 15</text>
+<text xml:space="preserve" text-anchor="middle" x="215.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.9375</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M153.83,-18C158.02,-18 162.34,-18 166.66,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="166.45,-21.5 176.45,-18 166.45,-14.5 166.45,-21.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M340.5,-36C340.5,-36 290,-36 290,-36 284,-36 278,-30 278,-24 278,-24 278,-12 278,-12 278,-6 284,0 290,0 290,0 340.5,0 340.5,0 346.5,0 352.5,-6 352.5,-12 352.5,-12 352.5,-24 352.5,-24 352.5,-30 346.5,-36 340.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="315.25" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X3 = 11</text>
+<text xml:space="preserve" text-anchor="middle" x="315.25" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.6875</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M253.33,-18C257.47,-18 261.72,-18 265.98,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="265.62,-21.5 275.62,-18 265.62,-14.5 265.62,-21.5"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg role="img" width="608pt" height="72pt"
+ viewBox="0.00 0.00 608.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>One step of the linear congruential method: the seed X0 is multiplied by a, incremented by c, and reduced modulo m to give the next whole number, which divided by m scales into the interval 0 to 1; with seed 37, a 17, c 29 and m 100 the first value is 58 and the random number is 0.58</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 589.75,-54 589.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M49.75,-36C49.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 49.75,0 49.75,0 55.75,0 61.75,-6 61.75,-12 61.75,-12 61.75,-24 61.75,-24 61.75,-30 55.75,-36 49.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="30.88" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X0</text>
+<text xml:space="preserve" text-anchor="middle" x="30.88" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the seed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M286.5,-36C286.5,-36 98.75,-36 98.75,-36 92.75,-36 86.75,-30 86.75,-24 86.75,-24 86.75,-12 86.75,-12 86.75,-6 92.75,0 98.75,0 98.75,0 286.5,0 286.5,0 292.5,0 298.5,-6 298.5,-12 298.5,-12 298.5,-24 298.5,-24 298.5,-30 292.5,-36 286.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="192.62" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X(i+1) = (aX + c) mod m</text>
+<text xml:space="preserve" text-anchor="middle" x="192.62" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">one multiply, one add, one remainder</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M62.3,-18C66.26,-18 70.49,-18 74.91,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="74.74,-21.5 84.74,-18 74.74,-14.5 74.74,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M446,-36C446,-36 335.5,-36 335.5,-36 329.5,-36 323.5,-30 323.5,-24 323.5,-24 323.5,-12 323.5,-12 323.5,-6 329.5,0 335.5,0 335.5,0 446,0 446,0 452,0 458,-6 458,-12 458,-12 458,-24 458,-24 458,-30 452,-36 446,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="390.75" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">seed 37 gives X1 = 58</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M298.86,-18C303.21,-18 307.53,-18 311.81,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="311.46,-21.5 321.46,-18 311.46,-14.5 311.46,-21.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M559.75,-36C559.75,-36 495,-36 495,-36 489,-36 483,-30 483,-24 483,-24 483,-12 483,-12 483,-6 489,0 495,0 495,0 559.75,0 559.75,0 565.75,0 571.75,-6 571.75,-12 571.75,-12 571.75,-24 571.75,-24 571.75,-30 565.75,-36 559.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="527.38" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = X/m</text>
+<text xml:space="preserve" text-anchor="middle" x="527.38" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">58/100 = 0.58</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M458.27,-18C462.44,-18 466.61,-18 470.72,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="470.59,-21.5 480.58,-18 470.58,-14.5 470.59,-21.5"/>
+</g>
+</g>
+</svg>

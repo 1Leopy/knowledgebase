@@ -1,0 +1,58 @@
+<svg role="img" width="837pt" height="133pt"
+ viewBox="0.00 0.00 837.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>The data a hospital model needs traced station by station: arrivals by hour and service times at triage, consultation, lab and pharmacy from databases and time studies, resource data for beds, doctors and nurses, and routing logic checked across every step so a patient holding an emergency bed while awaiting lab results exposes the circular bottleneck</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 819.25,-115 819.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M98.5,-97C98.5,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 98.5,-61 98.5,-61 104.5,-61 110.5,-67 110.5,-73 110.5,-73 110.5,-85 110.5,-85 110.5,-91 104.5,-97 98.5,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="55.25" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Arrivals by hour</text>
+<text xml:space="preserve" text-anchor="middle" x="55.25" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">hospital database</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M265.62,-97C265.62,-97 177.62,-97 177.62,-97 171.62,-97 165.62,-91 165.62,-85 165.62,-85 165.62,-73 165.62,-73 165.62,-67 171.62,-61 177.62,-61 177.62,-61 265.62,-61 265.62,-61 271.62,-61 277.62,-67 277.62,-73 277.62,-73 277.62,-85 277.62,-85 277.62,-91 271.62,-97 265.62,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="221.62" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Triage</text>
+<text xml:space="preserve" text-anchor="middle" x="221.62" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">service time study</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M110.98,-79C124.76,-79 139.71,-79 154,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="153.77,-82.5 163.77,-79 153.77,-75.5 153.77,-82.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M521,-50C521,-50 448,-50 448,-50 442,-50 436,-44 436,-38 436,-38 436,-26 436,-26 436,-20 442,-14 448,-14 448,-14 521,-14 521,-14 527,-14 533,-20 533,-26 533,-26 533,-38 533,-38 533,-44 527,-50 521,-50"/>
+<text xml:space="preserve" text-anchor="middle" x="484.5" y="-33.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Consultation</text>
+<text xml:space="preserve" text-anchor="middle" x="484.5" y="-20.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">doctors, nurses</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M278.08,-70.85C318.4,-64.68 374.23,-55.65 423,-46 423.52,-45.9 424.03,-45.79 424.55,-45.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="425.12,-49.15 434.19,-43.68 423.69,-42.3 425.12,-49.15"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M673.5,-50C673.5,-50 572,-50 572,-50 566,-50 560,-44 560,-38 560,-38 560,-26 560,-26 560,-20 566,-14 572,-14 572,-14 673.5,-14 673.5,-14 679.5,-14 685.5,-20 685.5,-26 685.5,-26 685.5,-38 685.5,-38 685.5,-44 679.5,-50 673.5,-50"/>
+<text xml:space="preserve" text-anchor="middle" x="622.75" y="-33.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Lab</text>
+<text xml:space="preserve" text-anchor="middle" x="622.75" y="-20.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">capacity, results wait</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M533.54,-32C538.28,-32 543.16,-32 548.08,-32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="548.08,-35.5 558.08,-32 548.08,-28.5 548.08,-35.5"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M789.25,-50C789.25,-50 724.5,-50 724.5,-50 718.5,-50 712.5,-44 712.5,-38 712.5,-38 712.5,-26 712.5,-26 712.5,-20 718.5,-14 724.5,-14 724.5,-14 789.25,-14 789.25,-14 795.25,-14 801.25,-20 801.25,-26 801.25,-26 801.25,-38 801.25,-38 801.25,-44 795.25,-50 789.25,-50"/>
+<text xml:space="preserve" text-anchor="middle" x="756.88" y="-33.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Pharmacy</text>
+<text xml:space="preserve" text-anchor="middle" x="756.88" y="-20.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">resource data</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M685.94,-32C690.91,-32 695.91,-32 700.83,-32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="700.58,-35.5 710.58,-32 700.58,-28.5 700.58,-35.5"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M293.75,-36C293.75,-36 149.5,-36 149.5,-36 143.5,-36 137.5,-30 137.5,-24 137.5,-24 137.5,-12 137.5,-12 137.5,-6 143.5,0 149.5,0 149.5,0 293.75,0 293.75,0 299.75,0 305.75,-6 305.75,-12 305.75,-12 305.75,-24 305.75,-24 305.75,-30 299.75,-36 293.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="221.62" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Routing logic across stations</text>
+<text xml:space="preserve" text-anchor="middle" x="221.62" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">catch circular bottlenecks</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M306.24,-22.49C344.67,-24.55 389.35,-26.95 424.24,-28.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="423.99,-32.31 434.16,-29.35 424.36,-25.32 423.99,-32.31"/>
+<text xml:space="preserve" text-anchor="middle" x="370.88" y="-29.42" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">checked at every step</text>
+</g>
+</g>
+</svg>

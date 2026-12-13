@@ -1,0 +1,43 @@
+<svg role="img" width="285pt" height="316pt"
+ viewBox="0.00 0.00 285.00 316.00" xmlns="http://www.w3.org/2000/svg">
+<title>The step 1 problem-analysis sequence: identify the system and decide its performance measures, generate likely questions and define the problem, list components with assumptions and properties, draw a complete flow chart of parameters, then decide the inputs and collect the data</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 298)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-298 267.25,-298 267.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M223.38,-280C223.38,-280 25.88,-280 25.88,-280 19.88,-280 13.88,-274 13.88,-268 13.88,-268 13.88,-256 13.88,-256 13.88,-250 19.88,-244 25.88,-244 25.88,-244 223.38,-244 223.38,-244 229.38,-244 235.38,-250 235.38,-256 235.38,-256 235.38,-268 235.38,-268 235.38,-274 229.38,-280 223.38,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="124.62" y="-256.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1. Identify the system and its measures</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M231.62,-219C231.62,-219 17.62,-219 17.62,-219 11.62,-219 5.62,-213 5.62,-207 5.62,-207 5.62,-195 5.62,-195 5.62,-189 11.62,-183 17.62,-183 17.62,-183 231.62,-183 231.62,-183 237.62,-183 243.62,-189 243.62,-195 243.62,-195 243.62,-207 243.62,-207 243.62,-213 237.62,-219 231.62,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="124.62" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2. Generate questions, define the problem</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.62,-243.62C124.62,-239.57 124.62,-235.16 124.62,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="128.13,-230.98 124.63,-220.98 121.13,-230.98 128.13,-230.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M237.25,-158C237.25,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 237.25,-122 237.25,-122 243.25,-122 249.25,-128 249.25,-134 249.25,-134 249.25,-146 249.25,-146 249.25,-152 243.25,-158 237.25,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="124.62" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3. List components, assumptions, properties</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.62,-182.62C124.62,-178.57 124.62,-174.16 124.62,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="128.13,-169.98 124.63,-159.98 121.13,-169.98 128.13,-169.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M216.25,-97C216.25,-97 33,-97 33,-97 27,-97 21,-91 21,-85 21,-85 21,-73 21,-73 21,-67 27,-61 33,-61 33,-61 216.25,-61 216.25,-61 222.25,-61 228.25,-67 228.25,-73 228.25,-73 228.25,-85 228.25,-85 228.25,-91 222.25,-97 216.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="124.62" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4. Draw the flow chart of parameters</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.62,-121.62C124.62,-117.57 124.62,-113.16 124.62,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="128.13,-108.98 124.63,-98.98 121.13,-108.98 128.13,-108.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M210.25,-36C210.25,-36 39,-36 39,-36 33,-36 27,-30 27,-24 27,-24 27,-12 27,-12 27,-6 33,0 39,0 39,0 210.25,0 210.25,0 216.25,0 222.25,-6 222.25,-12 222.25,-12 222.25,-24 222.25,-24 222.25,-30 216.25,-36 210.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="124.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5. Decide inputs, then collect data</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M124.62,-60.62C124.62,-56.76 124.62,-52.57 124.62,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="128.13,-48.39 124.63,-38.39 121.13,-48.39 128.13,-48.39"/>
+</g>
+</g>
+</svg>

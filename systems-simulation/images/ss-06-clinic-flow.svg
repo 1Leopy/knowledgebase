@@ -1,0 +1,48 @@
+<svg role="img" width="711pt" height="133pt"
+ viewBox="0.00 0.00 711.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>A clinic as a simulation model: a patient arrives with attributes such as age and illness, waits in the queue of the waiting room, is consulted by the doctor resource in the consulting room under a rule that serves emergencies first, then leaves; the model is judged by average wait and doctor utilisation</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 693.25,-115 693.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M178.75,-66C178.75,-66 12,-66 12,-66 6,-66 0,-60 0,-54 0,-54 0,-42 0,-42 0,-36 6,-30 12,-30 12,-30 178.75,-30 178.75,-30 184.75,-30 190.75,-36 190.75,-42 190.75,-42 190.75,-54 190.75,-54 190.75,-60 184.75,-66 178.75,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="95.38" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Patient arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="95.38" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">attribute: age, illness, arrival time</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M290.25,-66C290.25,-66 227.75,-66 227.75,-66 221.75,-66 215.75,-60 215.75,-54 215.75,-54 215.75,-42 215.75,-42 215.75,-36 221.75,-30 227.75,-30 227.75,-30 290.25,-30 290.25,-30 296.25,-30 302.25,-36 302.25,-42 302.25,-42 302.25,-54 302.25,-54 302.25,-60 296.25,-66 290.25,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="259" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Waiting room</text>
+<text xml:space="preserve" text-anchor="middle" x="259" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the queue</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M191.33,-48C195.65,-48 199.92,-48 204.08,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="203.96,-51.5 213.96,-48 203.96,-44.5 203.96,-51.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M493.25,-66C493.25,-66 339.25,-66 339.25,-66 333.25,-66 327.25,-60 327.25,-54 327.25,-54 327.25,-42 327.25,-42 327.25,-36 333.25,-30 339.25,-30 339.25,-30 493.25,-30 493.25,-30 499.25,-30 505.25,-36 505.25,-42 505.25,-42 505.25,-54 505.25,-54 505.25,-60 499.25,-66 493.25,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="416.25" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Consultation</text>
+<text xml:space="preserve" text-anchor="middle" x="416.25" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">doctor and room are resources</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M302.83,-48C306.84,-48 311,-48 315.26,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="315.21,-51.5 325.21,-48 315.21,-44.5 315.21,-51.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M659.88,-97C659.88,-97 545.62,-97 545.62,-97 539.62,-97 533.62,-91 533.62,-85 533.62,-85 533.62,-73 533.62,-73 533.62,-67 539.62,-61 545.62,-61 545.62,-61 659.88,-61 659.88,-61 665.88,-61 671.88,-67 671.88,-73 671.88,-73 671.88,-85 671.88,-85 671.88,-91 665.88,-97 659.88,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="602.75" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Patient leaves</text>
+<text xml:space="preserve" text-anchor="middle" x="602.75" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">logic: emergencies first</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M505.72,-62.86C511.21,-63.79 516.72,-64.71 522.17,-65.63"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="521.31,-69.03 531.75,-67.24 522.47,-62.13 521.31,-69.03"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M663.25,-36C663.25,-36 542.25,-36 542.25,-36 536.25,-36 530.25,-30 530.25,-24 530.25,-24 530.25,-12 530.25,-12 530.25,-6 536.25,0 542.25,0 542.25,0 663.25,0 663.25,0 669.25,0 675.25,-6 675.25,-12 675.25,-12 675.25,-24 675.25,-24 675.25,-30 669.25,-36 663.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="602.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Measures: average wait,</text>
+<text xml:space="preserve" text-anchor="middle" x="602.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">doctor utilisation</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M505.72,-33.62C509.99,-32.92 514.28,-32.22 518.54,-31.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="518.92,-35.01 528.23,-29.95 517.8,-28.1 518.92,-35.01"/>
+</g>
+</g>
+</svg>

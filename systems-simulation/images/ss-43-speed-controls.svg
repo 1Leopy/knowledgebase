@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" width="620" height="360" role="img">
+<title>Wall-clock seconds needed to play a 60 simulation-minute run at four playback speeds: slow motion at half speed takes 120 seconds, real speed 60, triple speed 20, and five times 12</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="280.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="296.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="190.0" y1="40.0" x2="190.0" y2="280.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="190.0" y="296.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="300.0" y1="40.0" x2="300.0" y2="280.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="300.0" y="296.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="410.0" y1="40.0" x2="410.0" y2="280.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="410.0" y="296.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="80.0" y1="280.0" x2="520.0" y2="280.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="284.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="169.2" x2="520.0" y2="169.2" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="173.2" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">60</text>
+<line x1="80.0" y1="58.5" x2="520.0" y2="58.5" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="62.5" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">120</text>
+<line x1="80.0" y1="280.0" x2="520.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="280.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="300.0" y="316.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif"></text>
+<text x="34.0" y="160.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 160.0)">wall seconds for 60 sim-min</text>
+<rect x="96.5" y="58.5" width="77.0" height="221.5" fill="#dc2626" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="135.0" y="50.5" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">120</text>
+<text x="135.0" y="314.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.5x slow</text>
+<rect x="206.5" y="169.2" width="77.0" height="110.8" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="245.0" y="161.2" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">60</text>
+<text x="245.0" y="314.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1x real</text>
+<rect x="316.5" y="243.1" width="77.0" height="36.9" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="355.0" y="235.1" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">20</text>
+<text x="355.0" y="314.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3x</text>
+<rect x="426.5" y="257.8" width="77.0" height="22.2" fill="#059669" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="465.0" y="249.8" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">12</text>
+<text x="465.0" y="314.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5x</text>
+<text x="310.0" y="24.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">same run, four playback speeds</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" role="img">
+<title>Observed counts in five equal classes from 200 uniform numbers, 38, 42, 39, 41 and 40, against the expected count of 40 per class drawn dashed; the counts hug the expected line</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="35.0" x2="70.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="70.0" y="281.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="156.0" y1="35.0" x2="156.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="156.0" y="281.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="242.0" y1="35.0" x2="242.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="242.0" y="281.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="328.0" y1="35.0" x2="328.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="328.0" y="281.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="414.0" y1="35.0" x2="414.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="414.0" y="281.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="500.0" y1="35.0" x2="500.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="500.0" y="281.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="70.0" y1="265.0" x2="500.0" y2="265.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="269.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="70.0" y1="219.0" x2="500.0" y2="219.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="223.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="70.0" y1="173.0" x2="500.0" y2="173.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="177.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">20</text>
+<line x1="70.0" y1="127.0" x2="500.0" y2="127.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="131.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">30</text>
+<line x1="70.0" y1="81.0" x2="500.0" y2="81.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="85.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">40</text>
+<line x1="70.0" y1="35.0" x2="500.0" y2="35.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="64.0" y="39.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">50</text>
+<line x1="70.0" y1="265.0" x2="500.0" y2="265.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="70.0" y1="35.0" x2="70.0" y2="265.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="285.0" y="301.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">class</text>
+<text x="24.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 24.0 150.0)">count</text>
+<rect x="82.9" y="90.2" width="60.2" height="174.8" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="113.0" y="83.2" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">38</text>
+<rect x="168.9" y="71.8" width="60.2" height="193.2" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="199.0" y="64.8" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">42</text>
+<rect x="254.9" y="85.6" width="60.2" height="179.4" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="285.0" y="78.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">39</text>
+<rect x="340.9" y="76.4" width="60.2" height="188.6" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="371.0" y="69.4" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">41</text>
+<rect x="426.9" y="81.0" width="60.2" height="184.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="0.85"/>
+<text x="457.0" y="74.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">40</text>
+<line x1="70.0" y1="81.0" x2="500.0" y2="81.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="76.9" y="73.0" font-size="11" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">expected 40</text>
+</svg>

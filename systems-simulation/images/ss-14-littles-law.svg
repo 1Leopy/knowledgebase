@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300" role="img">
+<title>Little law for a shop: customers arrive at 20 per hour, each stays on average 0.3 hours, so on average 20 times 0.3 equals 6 customers are inside, drawn here as six shoppers in the shop</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="120.0" y="70.0" width="380.0" height="170.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="310.0" y="58.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">inside the shop on average: L = 6</text>
+<circle cx="170.0" cy="120.0" r="16" fill="#3b82f6" stroke="#1f2933"/>
+<text x="170.0" y="125.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<circle cx="280.0" cy="120.0" r="16" fill="#3b82f6" stroke="#1f2933"/>
+<text x="280.0" y="125.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2</text>
+<circle cx="390.0" cy="120.0" r="16" fill="#3b82f6" stroke="#1f2933"/>
+<text x="390.0" y="125.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<circle cx="170.0" cy="190.0" r="16" fill="#3b82f6" stroke="#1f2933"/>
+<text x="170.0" y="195.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4</text>
+<circle cx="280.0" cy="190.0" r="16" fill="#3b82f6" stroke="#1f2933"/>
+<text x="280.0" y="195.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">5</text>
+<circle cx="390.0" cy="190.0" r="16" fill="#3b82f6" stroke="#1f2933"/>
+<text x="390.0" y="195.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">6</text>
+<line x1="45.0" y1="155.0" x2="115.0" y2="155.0" stroke="#1f2933" stroke-width="2.5"/>
+<path d="M 103 148 L 118 155 L 103 162 Z" stroke="#1f2933" stroke-width="1.5" fill="#1f2933"/>
+<text x="80.0" y="132.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">arrive</text>
+<text x="80.0" y="190.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">20/hr</text>
+<line x1="505.0" y1="155.0" x2="575.0" y2="155.0" stroke="#1f2933" stroke-width="2.5"/>
+<path d="M 563 148 L 578 155 L 563 162 Z" stroke="#1f2933" stroke-width="1.5" fill="#1f2933"/>
+<text x="540.0" y="132.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">leave</text>
+<text x="310.0" y="272.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">each stays W = 0.3 h on average:  L = 20 x 0.3 = 6</text>
+</svg>

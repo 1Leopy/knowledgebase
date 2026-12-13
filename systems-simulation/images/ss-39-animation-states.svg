@@ -1,0 +1,39 @@
+<svg role="img" width="829pt" height="72pt"
+ viewBox="0.00 0.00 829.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>Animation states for customer 2 in the traced bank: the animation shows the customer entering at minute 3, standing in the queue until minute 5, at the teller in service until minute 10, then leaving, mirroring the event trace step for step</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 811,-54 811,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M147.25,-36C147.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 147.25,0 147.25,0 153.25,0 159.25,-6 159.25,-12 159.25,-12 159.25,-24 159.25,-24 159.25,-30 153.25,-36 147.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="79.62" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Customer 2 arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="79.62" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">minute 3, animation: enters</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M373.5,-36C373.5,-36 196.25,-36 196.25,-36 190.25,-36 184.25,-30 184.25,-24 184.25,-24 184.25,-12 184.25,-12 184.25,-6 190.25,0 196.25,0 196.25,0 373.5,0 373.5,0 379.5,0 385.5,-6 385.5,-12 385.5,-12 385.5,-24 385.5,-24 385.5,-30 379.5,-36 373.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="284.88" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Waiting</text>
+<text xml:space="preserve" text-anchor="middle" x="284.88" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">minutes 3 to 5, animation: in queue</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M159.79,-18C163.99,-18 168.25,-18 172.53,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="172.39,-21.5 182.39,-18 172.39,-14.5 172.39,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M599,-36C599,-36 422.5,-36 422.5,-36 416.5,-36 410.5,-30 410.5,-24 410.5,-24 410.5,-12 410.5,-12 410.5,-6 416.5,0 422.5,0 422.5,0 599,0 599,0 605,0 611,-6 611,-12 611,-12 611,-24 611,-24 611,-30 605,-36 599,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="510.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">In service</text>
+<text xml:space="preserve" text-anchor="middle" x="510.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">minutes 5 to 10, animation: at teller</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M386.03,-18C390.29,-18 394.58,-18 398.87,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="398.69,-21.5 408.69,-18 398.69,-14.5 398.69,-21.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M781,-36C781,-36 648,-36 648,-36 642,-36 636,-30 636,-24 636,-24 636,-12 636,-12 636,-6 642,0 648,0 648,0 781,0 781,0 787,0 793,-6 793,-12 793,-12 793,-24 793,-24 793,-30 787,-36 781,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="714.5" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Leaves</text>
+<text xml:space="preserve" text-anchor="middle" x="714.5" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">minute 10, animation: exits</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M611.44,-18C615.77,-18 620.1,-18 624.39,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="624.17,-21.5 634.17,-18 624.17,-14.5 624.17,-21.5"/>
+</g>
+</g>
+</svg>

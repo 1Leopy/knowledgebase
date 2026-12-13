@@ -1,0 +1,66 @@
+<svg role="img" width="204pt" height="438pt"
+ viewBox="0.00 0.00 204.00 438.00" xmlns="http://www.w3.org/2000/svg">
+<title>One blocked telephone caller traced through the model: the call finds both lines busy at the GATE, waits about 5 minutes in Occupied, transfers back to try again, finds a free line, talks for about 3 minutes, and is tabulated with a total time in the system of 8 minutes</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 420)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-420 186.25,-420 186.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M115.75,-402C115.75,-402 52.5,-402 52.5,-402 46.5,-402 40.5,-396 40.5,-390 40.5,-390 40.5,-378 40.5,-378 40.5,-372 46.5,-366 52.5,-366 52.5,-366 115.75,-366 115.75,-366 121.75,-366 127.75,-372 127.75,-378 127.75,-378 127.75,-390 127.75,-390 127.75,-396 121.75,-402 115.75,-402"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-385.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Call arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-372.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">M1 starts at 0</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" d="M144.25,-341C144.25,-341 24,-341 24,-341 18,-341 12,-335 12,-329 12,-329 12,-317 12,-317 12,-311 18,-305 24,-305 24,-305 144.25,-305 144.25,-305 150.25,-305 156.25,-311 156.25,-317 156.25,-317 156.25,-329 156.25,-329 156.25,-335 150.25,-341 144.25,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-324.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GATE SNF Sets</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-311.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">both lines busy: no pass</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.12,-365.62C84.12,-361.57 84.12,-357.16 84.12,-352.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.63,-352.98 84.13,-342.98 80.63,-352.98 87.63,-352.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M149.12,-280C149.12,-280 19.12,-280 19.12,-280 13.12,-280 7.12,-274 7.12,-268 7.12,-268 7.12,-256 7.12,-256 7.12,-250 13.12,-244 19.12,-244 19.12,-244 149.12,-244 149.12,-244 155.12,-244 161.12,-250 161.12,-256 161.12,-256 161.12,-268 161.12,-268 161.12,-274 155.12,-280 149.12,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-263.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Occupied: ADVANCE 5,1</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-250.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">redial wait drawn as 5 min</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.12,-304.62C84.12,-300.57 84.12,-296.16 84.12,-291.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.63,-291.98 84.13,-281.98 80.63,-291.98 87.63,-291.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M131.5,-219C131.5,-219 36.75,-219 36.75,-219 30.75,-219 24.75,-213 24.75,-207 24.75,-207 24.75,-195 24.75,-195 24.75,-189 30.75,-183 36.75,-183 36.75,-183 131.5,-183 131.5,-183 137.5,-183 143.5,-189 143.5,-195 143.5,-195 143.5,-207 143.5,-207 143.5,-213 137.5,-219 131.5,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-202.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">TRANSFER ,Again</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-189.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">try the GATE again</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.12,-243.62C84.12,-239.57 84.12,-235.16 84.12,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.63,-230.98 84.13,-220.98 80.63,-230.98 87.63,-230.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M125.12,-158C125.12,-158 43.12,-158 43.12,-158 37.12,-158 31.12,-152 31.12,-146 31.12,-146 31.12,-134 31.12,-134 31.12,-128 37.12,-122 43.12,-122 43.12,-122 125.12,-122 125.12,-122 131.12,-122 137.12,-128 137.12,-134 137.12,-134 137.12,-146 137.12,-146 137.12,-152 131.12,-158 125.12,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-141.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GATE SNF Sets</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-128.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">a line is free now</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.12,-182.62C84.12,-178.57 84.12,-174.16 84.12,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.63,-169.98 84.13,-159.98 80.63,-169.98 87.63,-169.98"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M156.25,-97C156.25,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 156.25,-61 156.25,-61 162.25,-61 168.25,-67 168.25,-73 168.25,-73 168.25,-85 168.25,-85 168.25,-91 162.25,-97 156.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ENTER Sets, ADVANCE 3,1</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">talk drawn as 3 min</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.12,-121.62C84.12,-117.57 84.12,-113.16 84.12,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.63,-108.98 84.13,-98.98 80.63,-108.98 87.63,-108.98"/>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M151.75,-36C151.75,-36 16.5,-36 16.5,-36 10.5,-36 4.5,-30 4.5,-24 4.5,-24 4.5,-12 4.5,-12 4.5,-6 10.5,0 16.5,0 16.5,0 151.75,0 151.75,0 157.75,0 163.75,-6 163.75,-12 163.75,-12 163.75,-24 163.75,-24 163.75,-30 157.75,-36 151.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">LEAVE, TABULATE Transit</text>
+<text xml:space="preserve" text-anchor="middle" x="84.12" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">M1 = 5 + 3 = 8 min</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.12,-60.62C84.12,-56.76 84.12,-52.57 84.12,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.63,-48.39 84.13,-38.39 80.63,-48.39 87.63,-48.39"/>
+</g>
+</g>
+</svg>

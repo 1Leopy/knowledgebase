@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" width="540" height="260" role="img">
+<title>An aircraft modelled as a rigid body: the whole aircraft keeps its shape and rotates as a gust hits it, which is the model wanted for flight stability in small disturbances</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="500.0" height="170.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<path d="M 110 118 L 400 118 L 425 108 L 400 98 L 150 98 L 110 108 Z" stroke="#3b82f6" stroke-width="2" fill="#bfdbfe"/>
+<path d="M 235 108 L 265 142 L 295 142 L 270 108 Z" stroke="#3b82f6" stroke-width="2" fill="#bfdbfe"/>
+<path d="M 115 104 L 95 72 L 118 72 L 135 100 Z" stroke="#3b82f6" stroke-width="2" fill="#bfdbfe"/>
+<path d="M 438 74 A 58 58 0 0 1 448 124" stroke="#dc2626" stroke-width="2" fill="none"/>
+<text x="458.0" y="96.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">gust</text>
+<text x="270.0" y="162.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">whole aircraft keeps its shape and rotates</text>
+<text x="270.0" y="215.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Small disturbances, for stability</text>
+</svg>

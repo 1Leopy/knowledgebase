@@ -1,0 +1,66 @@
+<svg role="img" width="609pt" height="72pt"
+ viewBox="0.00 0.00 609.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>The class exercise sequence with seed 37, multiplier 17, increment 29 and modulus 100: the whole numbers 58, 15, 84, 57, 98 and 95 scale to random numbers 0.58, 0.15, 0.84, 0.57, 0.98 and 0.95, each value feeding the next step</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 591.25,-54 591.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M45.25,-36C45.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 45.25,0 45.25,0 51.25,0 57.25,-6 57.25,-12 57.25,-12 57.25,-24 57.25,-24 57.25,-30 51.25,-36 45.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="28.62" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X0 = 37</text>
+<text xml:space="preserve" text-anchor="middle" x="28.62" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">seed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M131.25,-36C131.25,-36 94.25,-36 94.25,-36 88.25,-36 82.25,-30 82.25,-24 82.25,-24 82.25,-12 82.25,-12 82.25,-6 88.25,0 94.25,0 94.25,0 131.25,0 131.25,0 137.25,0 143.25,-6 143.25,-12 143.25,-12 143.25,-24 143.25,-24 143.25,-30 137.25,-36 131.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="112.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X1 = 58</text>
+<text xml:space="preserve" text-anchor="middle" x="112.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.58</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M57.43,-18C61.58,-18 65.94,-18 70.3,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="70.21,-21.5 80.21,-18 70.21,-14.5 70.21,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M217.25,-36C217.25,-36 180.25,-36 180.25,-36 174.25,-36 168.25,-30 168.25,-24 168.25,-24 168.25,-12 168.25,-12 168.25,-6 174.25,0 180.25,0 180.25,0 217.25,0 217.25,0 223.25,0 229.25,-6 229.25,-12 229.25,-12 229.25,-24 229.25,-24 229.25,-30 223.25,-36 217.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="198.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X2 = 15</text>
+<text xml:space="preserve" text-anchor="middle" x="198.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.15</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.6,-18C147.76,-18 152.09,-18 156.42,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="156.2,-21.5 166.2,-18 156.2,-14.5 156.2,-21.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M303.25,-36C303.25,-36 266.25,-36 266.25,-36 260.25,-36 254.25,-30 254.25,-24 254.25,-24 254.25,-12 254.25,-12 254.25,-6 260.25,0 266.25,0 266.25,0 303.25,0 303.25,0 309.25,0 315.25,-6 315.25,-12 315.25,-12 315.25,-24 315.25,-24 315.25,-30 309.25,-36 303.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="284.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X3 = 84</text>
+<text xml:space="preserve" text-anchor="middle" x="284.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.84</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M229.6,-18C233.76,-18 238.09,-18 242.42,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="242.2,-21.5 252.2,-18 242.2,-14.5 242.2,-21.5"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M389.25,-36C389.25,-36 352.25,-36 352.25,-36 346.25,-36 340.25,-30 340.25,-24 340.25,-24 340.25,-12 340.25,-12 340.25,-6 346.25,0 352.25,0 352.25,0 389.25,0 389.25,0 395.25,0 401.25,-6 401.25,-12 401.25,-12 401.25,-24 401.25,-24 401.25,-30 395.25,-36 389.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="370.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X4 = 57</text>
+<text xml:space="preserve" text-anchor="middle" x="370.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.57</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M315.6,-18C319.76,-18 324.09,-18 328.42,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="328.2,-21.5 338.2,-18 328.2,-14.5 328.2,-21.5"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M475.25,-36C475.25,-36 438.25,-36 438.25,-36 432.25,-36 426.25,-30 426.25,-24 426.25,-24 426.25,-12 426.25,-12 426.25,-6 432.25,0 438.25,0 438.25,0 475.25,0 475.25,0 481.25,0 487.25,-6 487.25,-12 487.25,-12 487.25,-24 487.25,-24 487.25,-30 481.25,-36 475.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="456.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X5 = 98</text>
+<text xml:space="preserve" text-anchor="middle" x="456.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.98</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M401.6,-18C405.76,-18 410.09,-18 414.42,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="414.2,-21.5 424.2,-18 414.2,-14.5 414.2,-21.5"/>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M561.25,-36C561.25,-36 524.25,-36 524.25,-36 518.25,-36 512.25,-30 512.25,-24 512.25,-24 512.25,-12 512.25,-12 512.25,-6 518.25,0 524.25,0 524.25,0 561.25,0 561.25,0 567.25,0 573.25,-6 573.25,-12 573.25,-12 573.25,-24 573.25,-24 573.25,-30 567.25,-36 561.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="542.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">X6 = 95</text>
+<text xml:space="preserve" text-anchor="middle" x="542.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">R = 0.95</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M487.6,-18C491.71,-18 495.99,-18 500.26,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="499.91,-21.5 509.91,-18 499.91,-14.5 499.91,-21.5"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg role="img" width="818pt" height="145pt"
+ viewBox="0.00 0.00 818.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing animation support by how tightly it is coupled: integrated animation driven by the same engine cannot drift from the events, standalone animation replaying a logged event list is faithful only if that log is complete, and charts with reports alone offer no entity pictures at all</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 800.38,-127.25 800.38,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M464.25,-109.25C464.25,-109.25 317.75,-109.25 317.75,-109.25 311.75,-109.25 305.75,-103.25 305.75,-97.25 305.75,-97.25 305.75,-85.25 305.75,-85.25 305.75,-79.25 311.75,-73.25 317.75,-73.25 317.75,-73.25 464.25,-73.25 464.25,-73.25 470.25,-73.25 476.25,-79.25 476.25,-85.25 476.25,-85.25 476.25,-97.25 476.25,-97.25 476.25,-103.25 470.25,-109.25 464.25,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="391" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">How is the animation driven?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M226,-36C226,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 226,0 226,0 232,0 238,-6 238,-12 238,-12 238,-24 238,-24 238,-30 232,-36 226,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="119" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Integrated: frames cannot drift from events</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M305.52,-73.72C286.66,-69.66 266.83,-65.09 248.5,-60.25 226.25,-54.38 202.17,-47 180.87,-40.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.04,-36.81 171.45,-37.03 179.87,-43.46 182.04,-36.81"/>
+<text xml:space="preserve" text-anchor="middle" x="316.75" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> same engine drives pictures</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M506.62,-36C506.62,-36 275.38,-36 275.38,-36 269.38,-36 263.38,-30 263.38,-24 263.38,-24 263.38,-12 263.38,-12 263.38,-6 269.38,0 275.38,0 275.38,0 506.62,0 506.62,0 512.62,0 518.62,-6 518.62,-12 518.62,-12 518.62,-24 518.62,-24 518.62,-30 512.62,-36 506.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="391" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Standalone: faithful only if the log is complete</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M391,-73C391,-65.5 391,-56.5 391,-48.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="394.5,-48.1 391,-38.1 387.5,-48.1 394.5,-48.1"/>
+<text xml:space="preserve" text-anchor="middle" x="454.38" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> replays a logged event list</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M770.38,-36C770.38,-36 555.62,-36 555.62,-36 549.62,-36 543.62,-30 543.62,-24 543.62,-24 543.62,-12 543.62,-12 543.62,-6 549.62,0 555.62,0 555.62,0 770.38,0 770.38,0 776.38,0 782.38,-6 782.38,-12 782.38,-12 782.38,-24 782.38,-24 782.38,-30 776.38,-36 770.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="663" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">No entity pictures: statistics, not animation</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M472.8,-72.7C489.77,-68.81 507.51,-64.55 524,-60.25 547.65,-54.08 573.36,-46.66 596.16,-39.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="597.09,-43.19 605.65,-36.95 595.07,-36.49 597.09,-43.19"/>
+<text xml:space="preserve" text-anchor="middle" x="618.65" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> charts and reports only</text>
+</g>
+</g>
+</svg>

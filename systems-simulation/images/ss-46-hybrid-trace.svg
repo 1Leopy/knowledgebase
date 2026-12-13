@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img">
+<title>A hybrid crossing trace: the tank level stepped by Euler falls from 10 through 5.625 at t 1.0 to 4.219 at t 1.5, crossing the pump threshold level 5 about t 1.22 by interpolation between the steps, where a discrete pump-on event fires and changes the continuous equation thereafter</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="233.3" y1="35.0" x2="233.3" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="233.3" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="310.0" y1="35.0" x2="310.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="310.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1.5</text>
+<line x1="386.7" y1="35.0" x2="386.7" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="386.7" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="540.0" y1="35.0" x2="540.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="540.0" y="331.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="80.0" y1="315.0" x2="540.0" y2="315.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="319.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="187.7" x2="540.0" y2="187.7" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="191.7" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="80.0" y1="60.5" x2="540.0" y2="60.5" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="64.5" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="80.0" y1="315.0" x2="540.0" y2="315.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="315.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="310.0" y="351.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time</text>
+<text x="34.0" y="175.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 175.0)">tank level y</text>
+<path d="M 80.0 60.5 L 87.7 66.7 L 95.3 72.9 L 103.0 78.8 L 110.7 84.7 L 118.3 90.4 L 126.0 95.9 L 133.7 101.3 L 141.3 106.6 L 149.0 111.7 L 156.7 116.8 L 164.3 121.7 L 172.0 126.4 L 179.7 131.1 L 187.3 135.6 L 195.0 140.1 L 202.7 144.4 L 210.3 148.6 L 218.0 152.7 L 225.7 156.7 L 233.3 160.6 L 241.0 164.4 L 248.7 168.1 L 256.3 171.8 L 264.0 175.3 L 271.7 178.8 L 279.3 182.1 L 287.0 185.4 L 294.7 188.6 L 302.3 191.7 L 310.0 194.8 L 317.7 197.7 L 325.3 200.6 L 333.0 203.4 L 340.7 206.2 L 348.3 208.9 L 356.0 211.5 L 363.7 214.1 L 371.3 216.6 L 379.0 219.0 L 386.7 221.4 L 394.3 223.7 L 402.0 225.9 L 409.7 228.1 L 417.3 230.3 L 425.0 232.4 L 432.7 234.4 L 440.3 236.4 L 448.0 238.3 L 455.7 240.2 L 463.3 242.1 L 471.0 243.9 L 478.7 245.6 L 486.3 247.3 L 494.0 249.0 L 501.7 250.6 L 509.3 252.2 L 517.0 253.8 L 524.7 255.3 L 532.3 256.8 L 540.0 258.2" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<line x1="80.0" y1="187.7" x2="540.0" y2="187.7" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="534.0" y="179.7" font-size="11" fill="#dc2626" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">pump threshold y = 5</text>
+<line x1="267.4" y1="35.0" x2="267.4" y2="315.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="275.4" y="59.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">crossing near t = 1.22: pump ON</text>
+</svg>

@@ -4,7 +4,7 @@ id: bdb76f96-b5e8-4bdb-ada5-92b41b1f2b23
 
 # Queueing Systems 1: Configurations and Characteristics
 
-A queueing system is any system where customers ask for service from a resource with limited capacity, so some of them have to wait.
+Why do queues form at all? A queueing system is where customers ask for service from a resource with limited capacity.
 
 ## Before you start
 <!-- bite: 3d0a7558-084e-49aa-a51c-d2d08ac4be5c -->
@@ -25,6 +25,13 @@ A **queueing system**, also called a system of flow, is any system where a custo
 A waiting line forms for two reasons: arrivals are unpredictable, and service often takes longer than the gap between arrivals. If everyone arrived exactly when the server became free, nobody would ever wait.
 
 This lesson describes the shape of a queueing system: its events, its layout and its characteristics. Lesson 11 then covers how customers behave while waiting, and the shorthand for writing a queue down.
+
+## Think of it like this
+<!-- bite: c937a74e-670a-4bfe-b48d-f2472da0a580 -->
+
+Think of a popular food stall at lunchtime. Customers arrive whenever they wish, the cook can only plate one meal at a time, and a line grows whenever people arrive faster than meals come off. If every customer arrived exactly as the cook became free, the line would never exist — and real lunchtimes are never that tidy.
+
+That untidiness is the whole subject: unpredictable arrivals meeting a limited server. **Where the analogy stops working.** A cook's speed varies with the order, and customers sometimes walk away from the line entirely. Those variations — random service, leaving customers — are characteristics the next lesson names properly.
 
 ## The three major events
 <!-- bite: 156b6699-8c6f-41bc-a878-32e1749f57aa -->
@@ -48,11 +55,11 @@ Queues come in three common layouts.
 | Single queue, multiple servers | One line feeding several servers | Banks, supermarkets with one snake line |
 | Multiple queues, multiple servers | Each server has its own line | Fuel pumps, ATMs |
 
-![Three queue configurations side by side: one line of customers feeding one server; one line feeding three servers; and three separate lines each feeding its own server](images/ss-queue-configurations.svg)
+![Three queue configurations side by side: one line of customers feeding one server; one line feeding three servers; and three separate lines each feeding its own server.](images/ss-queue-configurations.svg)
 
 The middle layout is usually fairer and faster, because no server sits idle while someone waits in another line. Lesson 11's jockeying only happens in the third layout.
 
-## The seven characteristics
+## Terms used in queueing systems: the seven characteristics
 <!-- bite: 942a8d76-b990-4ed7-8a9a-f3dd2324d9f7 -->
 
 These describe any queueing system.
@@ -70,6 +77,66 @@ The other four describe the timing, and how the line itself behaves.
 6. **Queue behaviour:** This is what customers do while waiting (lesson 11).
 7. **Queue discipline:** This is the order in which waiting customers are picked when a server becomes free (lesson 11).
 
+## Worked example 1: from an arrival rate to a mean gap
+<!-- bite: d3c9683b-2246-4d69-8d95-f5e606ea71c3 -->
+
+**Formula.** Mean inter-arrival time is one hour's worth of time divided by the arrivals in that hour: $\text{mean gap} = \frac{60\ \text{minutes}}{\text{arrivals per hour}}$, the reciprocal of the arrival rate.
+
+**Knowns:** an average of $12$ arrivals per hour. **Want:** the mean inter-arrival time $=?$
+
+## Worked example 1 continued: twelve an hour means five minutes apart, on average
+<!-- bite: a8823bd8-4ede-4052-b4b7-60ea4f13d2de -->
+
+**Put in the values:** $60 / 12 = \mathbf{5\ \text{minutes}}$.
+
+Meaning: on average a customer arrives every $5$ minutes. "On average" is doing real work here: real arrivals bunch up and leave gaps, even though the mean gap is $5$ minutes.
+
+## Seeing worked example 1
+<!-- bite: a606ccc8-bf88-44a0-87d0-d5388dc2bad0 -->
+
+![An arrival timeline at an average rate of 12 per hour: arrivals fall on average every 5 minutes, at minutes 0, 5, 10, 15, 20, 25 and 30, so the mean gap is 60 divided by 12 equals 5 minutes.](images/ss-10-rate-gap.svg)
+
+## Worked example 2: from a mean service time to a service rate
+<!-- bite: 78c7a325-1d4a-45e0-95b9-8f5eeba4ec9a -->
+
+**Formula.** A service rate is the reciprocal of the mean service time, in matching units: $\text{service rate} = 1 / \text{mean service time}$.
+
+**Knowns:** one server's mean service time is $4$ minutes per customer. **Want:** the service rate, in customers per hour $=?$
+
+## Worked example 2 continued: one per four minutes is fifteen an hour
+<!-- bite: 632e0494-af09-49e5-b892-651fedd487b7 -->
+
+**Put in the values:** $1 / 4 = 0.25$ customers per minute, and $0.25 \times 60 = \mathbf{15\ \text{customers per hour}}$.
+
+Meaning: working flat out, this server finishes $15$ customers in an hour. Compare that with an arrival rate of $12$ per hour from worked example 1: the server can just keep up on average, which is why waits stay small. Lesson 14 puts a name and a formula on that comparison.
+
+## Seeing worked example 2
+<!-- bite: 77d45dca-ce71-4b4f-b6ec-0361f0d28b3f -->
+
+![One server taking a mean service time of 4 minutes per customer, back to back from minute 0 to 12: a service rate of one customer per 4 minutes, or 15 per hour.](images/ss-10-service-rate.svg)
+
+## Worked example 3: twenty booked, ten chairs
+<!-- bite: f9495be2-a621-48e3-9cdd-d92500c9123a -->
+
+**Setup.** A doctor has $20$ booked appointments today (a finite calling population), and the waiting room has $10$ chairs (the system capacity). By mid-morning $18$ patients have arrived, and $8$ chairs are filled.
+
+**Want:** how many more patients can still arrive from the population $=?$, and how many more can the room hold $=?$
+
+## Worked example 3 continued: two different limits, both counted
+<!-- bite: 881fcdb8-2996-4355-9165-e7eab5ece15e -->
+
+**Put in the values:**
+
+1. **Population:** $20 - 18 = \mathbf{2}$ patients can still arrive. With a finite population, arrivals depend on how many are already in.
+2. **Capacity:** $10 - 8 = \mathbf{2}$ chairs are free, and at $10$ in the room nobody else can wait here, however many are still to come.
+
+Same answer, different reasons: the first $2$ is who is left to come, the second $2$ is how many fit.
+
+## Seeing worked example 3
+<!-- bite: e071dcca-8e2f-4a49-80b2-0a9e98d9d1d6 -->
+
+![Two different limits side by side: a calling population of 20 booked patients with 18 arrived leaving 2 who can still arrive, and a waiting room capacity of 10 chairs with 8 filled, full at 10 however large the population is.](images/ss-10-population-capacity.svg)
+
 ## Common pitfalls
 <!-- bite: 17f9509d-110e-43d7-a48b-e4e6d745fba2 -->
 
@@ -77,7 +144,21 @@ The other four describe the timing, and how the line itself behaves.
 2. **Treating arrival rate and inter-arrival time as unrelated.** An average of 12 arrivals per hour means an average gap of 5 minutes.
 3. **Assuming service is constant.** In nearly every real queue it is random.
 
+## Common pitfalls continued: averages, capacity and populations
+<!-- bite: f7db7486-5779-4d8f-a39e-1b77ff2e1a5b -->
+
+4. **Treating the mean gap as every gap.** A mean of $5$ minutes still allows two arrivals a minute apart, then none for ten (worked example 1).
+5. **Confusing capacity with the number of servers.** Capacity limits how many fit in the system; servers are who serves them. Ten chairs and two doctors are different numbers.
+6. **Keeping a finite arrival rate constant.** Once $18$ of $20$ booked patients have come, only $2$ arrivals remain possible (worked example 3).
+
 Next lesson covers what happens inside the line: customers who leave, switch lines, or never join, the rules for who goes next, and Kendall's shorthand for writing a queue in a few letters.
+
+## Limits: averages hide the bunching that makes queues
+<!-- bite: befc9c4b-d92b-4f49-9ba0-682eb06a4824 -->
+
+- **A mean gap is not a timetable.** Queues form in the bunching the average hides: three arrivals in one minute still queue, even at a polite mean rate.
+- **Rates move.** An arrival rate of $12$ per hour over a day can be $30$ at lunchtime and $3$ in the evening; one reciprocal describes one period only.
+- **Finite and infinite are modelling choices.** Calling a fuel station's population infinite says the expected number is not known, not that customers are literally endless.
 
 ## Check your understanding
 <!-- bite: b32cb575-4490-4545-b7fd-ff648183fcd5 -->
@@ -139,6 +220,47 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: dcde98c4-edba-43d7-8106-f7866fd2d6c5 -->
+
+Formula first, then the values, on each calculable one.
+
+1. <!-- q: exact id="156c424a" answer="3" -->
+   Customers arrive at an average rate of $20$ per hour. What is the average inter-arrival time, in minutes?
+
+   <details><summary>Answer</summary>
+
+   Formula: mean gap $= 60 / \text{rate} = 60 / 20 = \mathbf{3}$ minutes.
+
+   </details>
+
+2. <!-- q: exact id="b59bbb27" answer="10" -->
+   Arrivals at a kiosk average one every $6$ minutes. What is the arrival rate, in arrivals per hour?
+
+   <details><summary>Answer</summary>
+
+   Formula: rate $= 60 / \text{mean gap} = 60 / 6 = \mathbf{10}$ arrivals per hour — the same reciprocal, read backwards.
+
+   </details>
+
+3. <!-- q: exact id="d2934f08" answer="15" -->
+   A server's mean service time is $4$ minutes per customer. What is the service rate, in customers per hour, working flat out?
+
+   <details><summary>Answer</summary>
+
+   Formula: service rate $= 1 / \text{mean service time} = 1/4$ per minute $= 0.25 \times 60 = \mathbf{15}$ customers per hour.
+
+   </details>
+
+4. <!-- q: open id="b33d9aa8" -->
+   A theatre has $300$ seats filled from booked tickets, and its foyer can hold $80$ people. Its turnstiles are $12$ in a row, each with its own line. Name the calling population, the system capacity and the configuration, and give one number that is none of those three.
+
+   <details><summary>Answer</summary>
+
+   Calling population: $300$ booked ticket holders (finite — once they have all come, nobody else can arrive). System capacity: $80$, the foyer limit on how many can be in the system. Configuration: multiple queues, multiple servers, since each turnstile has its own line. The number of servers is $12$ turnstiles, which is none of the three characteristics above.
+
+   </details>
+
 ## Before moving on
 <!-- bite: d12ccc19-04bc-46e7-ad45-fb6ba743f023 -->
 
@@ -147,6 +269,7 @@ You can describe a queueing system's events, configuration and characteristics. 
 ## Related
 <!-- bite: 28f8f7ce-f34c-4e57-8f7b-e0c2bd170480 -->
 
+- Previous: [[systems-simulation/09-discrete-event-simulation|09 — Discrete-Event Simulation]] — the clock jumping from event to event.
 - [[systems-simulation/index|Systems simulation map]]
 
 ## About this lesson
@@ -157,3 +280,5 @@ You can describe a queueing system's events, configuration and characteristics. 
 **Where it sits:** lesson 10 of 38, part 1 of 2 on queueing systems.
 
 **Source:** the author's own SSG 418 and SSG 517 study notes, section 2. The diagram comes from `scripts/diagrams/systems_simulation.py`.
+
+Brought to standard on 2026-12-13: a question opening line, an everyday-picture bite, the seven characteristics retitled as the terms list, three formula-first worked examples (an arrival rate turned into a mean gap, a mean service time turned into a service rate, and a population of $20$ traced against a capacity of $10$ chairs) each pictured from `scripts/diagrams/systems_simulation.py`, pitfalls extended from three to six in two bites, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.

@@ -1,0 +1,35 @@
+<svg role="img" width="394pt" height="255pt"
+ viewBox="0.00 0.00 394.00 255.00" xmlns="http://www.w3.org/2000/svg">
+<title>The hunting season question traced to its blocking reason: a real experiment would take years to show its effect, so it is too slow, and a simulation compresses those years into seconds on a model</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 237)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-237 376,-237 376,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M314.88,-219C314.88,-219 43.12,-219 43.12,-219 37.12,-219 31.12,-213 31.12,-207 31.12,-207 31.12,-195 31.12,-195 31.12,-189 37.12,-183 43.12,-183 43.12,-183 314.88,-183 314.88,-183 320.88,-183 326.88,-189 326.88,-195 326.88,-195 326.88,-207 326.88,-207 326.88,-213 320.88,-219 314.88,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="179" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Question: how does a hunting season affect wildlife?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M346,-158C346,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 346,-122 346,-122 352,-122 358,-128 358,-134 358,-134 358,-146 358,-146 358,-152 352,-158 346,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="179" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Experiment on the real population: the effect takes years to show</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M179,-182.62C179,-178.57 179,-174.16 179,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.5,-169.98 179,-159.98 175.5,-169.98 182.5,-169.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M220.75,-97C220.75,-97 137.25,-97 137.25,-97 131.25,-97 125.25,-91 125.25,-85 125.25,-85 125.25,-73 125.25,-73 125.25,-67 131.25,-61 137.25,-61 137.25,-61 220.75,-61 220.75,-61 226.75,-61 232.75,-67 232.75,-73 232.75,-73 232.75,-85 232.75,-85 232.75,-91 226.75,-97 220.75,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="179" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Reason: too slow</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M179,-121.62C179,-117.57 179,-113.16 179,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.5,-108.98 179,-98.98 175.5,-108.98 182.5,-108.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M324.62,-36C324.62,-36 33.38,-36 33.38,-36 27.38,-36 21.38,-30 21.38,-24 21.38,-24 21.38,-12 21.38,-12 21.38,-6 27.38,0 33.38,0 33.38,0 324.62,0 324.62,0 330.62,0 336.62,-6 336.62,-12 336.62,-12 336.62,-24 336.62,-24 336.62,-30 330.62,-36 324.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="179" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulation: compress the years into seconds on a model</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M179,-60.62C179,-56.76 179,-52.57 179,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.5,-48.39 179,-38.39 175.5,-48.39 182.5,-48.39"/>
+</g>
+</g>
+</svg>

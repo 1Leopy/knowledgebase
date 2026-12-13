@@ -1,0 +1,29 @@
+<svg role="img" width="402pt" height="145pt"
+ viewBox="0.00 0.00 402.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>A verification trace: the conceptual design sends 20 percent of patients to the lab, but tracing the program shows only 2 percent sent, so the program does not match its design and verification fails before any comparison with the real clinic is reached</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 384.38,-127.25 384.38,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M288.88,-109.25C288.88,-109.25 83.88,-109.25 83.88,-109.25 77.88,-109.25 71.87,-103.25 71.87,-97.25 71.87,-97.25 71.87,-85.25 71.87,-85.25 71.87,-79.25 77.87,-73.25 83.87,-73.25 83.87,-73.25 288.88,-73.25 288.88,-73.25 294.88,-73.25 300.88,-79.25 300.88,-85.25 300.88,-85.25 300.88,-97.25 300.88,-97.25 300.88,-103.25 294.88,-109.25 288.88,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="186.38" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Trace: code sends 2%, design says 20%</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M154.75,-36C154.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 154.75,0 154.75,0 160.75,0 166.75,-6 166.75,-12 166.75,-12 166.75,-24 166.75,-24 166.75,-30 160.75,-36 154.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="83.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Verification fails: fix the code</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.03,-72.85C91.06,-69.35 86.58,-65.19 82.88,-60.25 80.15,-56.62 78.8,-52.25 78.32,-47.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="81.81,-48.16 78.57,-38.07 74.81,-47.98 81.81,-48.16"/>
+<text xml:space="preserve" text-anchor="middle" x="170.62" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> program vs design: 2% against 20%</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M354.38,-36C354.38,-36 224.38,-36 224.38,-36 218.38,-36 212.38,-30 212.38,-24 212.38,-24 212.38,-12 212.38,-12 212.38,-6 218.38,0 224.38,0 224.38,0 354.38,0 354.38,0 360.38,0 366.38,-6 366.38,-12 366.38,-12 366.38,-24 366.38,-24 366.38,-30 360.38,-36 354.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="289.38" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Validation not yet reached</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M240.17,-72.77C247.34,-69.23 254.3,-65.08 260.38,-60.25 265.43,-56.23 269.98,-51.11 273.89,-45.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="276.7,-47.94 279.38,-37.69 270.9,-44.03 276.7,-47.94"/>
+<text xml:space="preserve" text-anchor="middle" x="317.51" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> model vs real clinic</text>
+</g>
+</g>
+</svg>

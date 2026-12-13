@@ -1,0 +1,30 @@
+<svg role="img" width="485pt" height="133pt"
+ viewBox="0.00 0.00 485.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>Catching a verification error by animation: a frame showing customer 2 in service at minute 3 disagrees with the event trace, where the teller is busy until minute 5 and customer 2 is waiting, so the picture logic, not the queue arithmetic, is what must be fixed</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 466.5,-115 466.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" d="M177.25,-97C177.25,-97 33.75,-97 33.75,-97 27.75,-97 21.75,-91 21.75,-85 21.75,-85 21.75,-73 21.75,-73 21.75,-67 27.75,-61 33.75,-61 33.75,-61 177.25,-61 177.25,-61 183.25,-61 189.25,-67 189.25,-73 189.25,-73 189.25,-85 189.25,-85 189.25,-91 183.25,-97 177.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="105.5" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">WRONG frame at t = 3</text>
+<text xml:space="preserve" text-anchor="middle" x="105.5" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">customer 2 shown in service</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M436.5,-66C436.5,-66 248,-66 248,-66 242,-66 236,-60 236,-54 236,-54 236,-42 236,-42 236,-36 242,-30 248,-30 248,-30 436.5,-30 436.5,-30 442.5,-30 448.5,-36 448.5,-42 448.5,-42 448.5,-54 448.5,-54 448.5,-60 442.5,-66 436.5,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="342.25" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Animation disagrees with calendar:</text>
+<text xml:space="preserve" text-anchor="middle" x="342.25" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">verify the picture logic against events</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M189.59,-68.03C200.89,-66.54 212.65,-64.98 224.4,-63.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="224.69,-66.92 234.15,-62.14 223.78,-59.98 224.69,-66.92"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M199,-36C199,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 199,0 199,0 205,0 211,-6 211,-12 211,-12 211,-24 211,-24 211,-30 205,-36 199,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="105.5" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Event trace at t = 3</text>
+<text xml:space="preserve" text-anchor="middle" x="105.5" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">teller busy until 5, customer 2 waiting</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.52,-31.42C215.73,-31.96 219.97,-32.5 224.2,-33.04"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="223.54,-36.49 233.9,-34.28 224.43,-29.54 223.54,-36.49"/>
+</g>
+</g>
+</svg>

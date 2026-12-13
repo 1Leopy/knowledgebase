@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img">
+<title>Two traces side by side: on the left the number of people in a bank queue jumps from 3 to 4 to 5 at separate instants, a discrete system; on the right the water level behind a dam rises smoothly from 2 to 5.6, a continuous system</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="75.0" y1="40.0" x2="75.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="75.0" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="147.5" y1="40.0" x2="147.5" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="147.5" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="220.0" y1="40.0" x2="220.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="220.0" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="292.5" y1="40.0" x2="292.5" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="292.5" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="365.0" y1="40.0" x2="365.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="365.0" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="75.0" y1="250.0" x2="365.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="69.0" y="254.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="75.0" y1="180.0" x2="365.0" y2="180.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="69.0" y="184.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="75.0" y1="110.0" x2="365.0" y2="110.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="69.0" y="114.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="75.0" y1="40.0" x2="365.0" y2="40.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="69.0" y="44.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="75.0" y1="250.0" x2="365.0" y2="250.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="75.0" y1="40.0" x2="75.0" y2="250.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="220.0" y="286.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time (minutes)</text>
+<text x="29.0" y="145.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 29.0 145.0)">people in system</text>
+<path d="M 75.0 145.0 L 147.5 145.0 L 147.5 145.0 L 220.0 145.0 L 220.0 110.0 L 292.5 110.0 L 292.5 110.0 L 365.0 110.0 L 365.0 75.0" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<circle cx="75.0" cy="145.0" r="3.5" fill="#dc2626" stroke="#ffffff"/>
+<circle cx="147.5" cy="145.0" r="3.5" fill="#dc2626" stroke="#ffffff"/>
+<circle cx="220.0" cy="110.0" r="3.5" fill="#dc2626" stroke="#ffffff"/>
+<circle cx="292.5" cy="110.0" r="3.5" fill="#dc2626" stroke="#ffffff"/>
+<circle cx="365.0" cy="75.0" r="3.5" fill="#dc2626" stroke="#ffffff"/>
+<text x="220.0" y="24.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Discrete: queue count jumps</text>
+<line x1="450.0" y1="40.0" x2="450.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="450.0" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="546.7" y1="40.0" x2="546.7" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="546.7" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="643.3" y1="40.0" x2="643.3" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="643.3" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="740.0" y1="40.0" x2="740.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="740.0" y="266.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="450.0" y1="250.0" x2="740.0" y2="250.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="444.0" y="254.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="450.0" y1="180.0" x2="740.0" y2="180.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="444.0" y="184.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="450.0" y1="110.0" x2="740.0" y2="110.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="444.0" y="114.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="450.0" y1="40.0" x2="740.0" y2="40.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="444.0" y="44.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="450.0" y1="250.0" x2="740.0" y2="250.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="450.0" y1="40.0" x2="450.0" y2="250.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="595.0" y="286.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">time (minutes)</text>
+<text x="404.0" y="145.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 404.0 145.0)">water level (metres)</text>
+<path d="M 450.0 180.0 L 454.8 177.9 L 459.7 175.8 L 464.5 173.7 L 469.3 171.6 L 474.2 169.5 L 479.0 167.4 L 483.8 165.3 L 488.7 163.2 L 493.5 161.1 L 498.3 159.0 L 503.2 156.9 L 508.0 154.8 L 512.8 152.7 L 517.7 150.6 L 522.5 148.5 L 527.3 146.4 L 532.2 144.3 L 537.0 142.2 L 541.8 140.1 L 546.7 138.0 L 551.5 135.9 L 556.3 133.8 L 561.2 131.7 L 566.0 129.6 L 570.8 127.5 L 575.7 125.4 L 580.5 123.3 L 585.3 121.2 L 590.2 119.1 L 595.0 117.0 L 599.8 114.9 L 604.7 112.8 L 609.5 110.7 L 614.3 108.6 L 619.2 106.5 L 624.0 104.4 L 628.8 102.3 L 633.7 100.2 L 638.5 98.1 L 643.3 96.0 L 648.2 93.9 L 653.0 91.8 L 657.8 89.7 L 662.7 87.6 L 667.5 85.5 L 672.3 83.4 L 677.2 81.3 L 682.0 79.2 L 686.8 77.1 L 691.7 75.0 L 696.5 72.9 L 701.3 70.8 L 706.2 68.7 L 711.0 66.6 L 715.8 64.5 L 720.7 62.4 L 725.5 60.3 L 730.3 58.2 L 735.2 56.1 L 740.0 54.0" stroke="#059669" stroke-width="2.5" fill="none"/>
+<text x="595.0" y="24.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Continuous: level rises smoothly</text>
+</svg>

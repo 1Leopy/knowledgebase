@@ -1,0 +1,44 @@
+<svg role="img" width="585pt" height="104pt"
+ viewBox="0.00 0.00 585.00 104.00" xmlns="http://www.w3.org/2000/svg">
+<title>The RC state equation as a loop: the input minus the output state y, divided by the time constant RC equals 2, is integrated to advance y, whose exact solution rises exponentially toward 10 volts; Euler and RK4 are two ways of stepping that integrator forward</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 86.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-86.16 566.5,-86.16 566.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M87.25,-68.16C87.25,-68.16 12,-68.16 12,-68.16 6,-68.16 0,-62.16 0,-56.16 0,-56.16 0,-44.16 0,-44.16 0,-38.16 6,-32.16 12,-32.16 12,-32.16 87.25,-32.16 87.25,-32.16 93.25,-32.16 99.25,-38.16 99.25,-44.16 99.25,-44.16 99.25,-56.16 99.25,-56.16 99.25,-62.16 93.25,-68.16 87.25,-68.16"/>
+<text xml:space="preserve" text-anchor="middle" x="49.62" y="-51.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Input uin = 10 V</text>
+<text xml:space="preserve" text-anchor="middle" x="49.62" y="-38.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">(step)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M224.75,-68.16C224.75,-68.16 138.25,-68.16 138.25,-68.16 132.25,-68.16 126.25,-62.16 126.25,-56.16 126.25,-56.16 126.25,-44.16 126.25,-44.16 126.25,-38.16 132.25,-32.16 138.25,-32.16 138.25,-32.16 224.75,-32.16 224.75,-32.16 230.75,-32.16 236.75,-38.16 236.75,-44.16 236.75,-44.16 236.75,-56.16 236.75,-56.16 236.75,-62.16 230.75,-68.16 224.75,-68.16"/>
+<text xml:space="preserve" text-anchor="middle" x="181.5" y="-51.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Error uin &#45; y</text>
+<text xml:space="preserve" text-anchor="middle" x="181.5" y="-38.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">divided by RC = 2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M99.73,-50.16C104.49,-50.16 109.38,-50.16 114.28,-50.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="114.16,-53.66 124.16,-50.16 114.16,-46.66 114.16,-53.66"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M372.75,-68.16C372.75,-68.16 275.75,-68.16 275.75,-68.16 269.75,-68.16 263.75,-62.16 263.75,-56.16 263.75,-56.16 263.75,-44.16 263.75,-44.16 263.75,-38.16 269.75,-32.16 275.75,-32.16 275.75,-32.16 372.75,-32.16 372.75,-32.16 378.75,-32.16 384.75,-38.16 384.75,-44.16 384.75,-44.16 384.75,-56.16 384.75,-56.16 384.75,-62.16 378.75,-68.16 372.75,-68.16"/>
+<text xml:space="preserve" text-anchor="middle" x="324.25" y="-51.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">INTEG: dy/dt</text>
+<text xml:space="preserve" text-anchor="middle" x="324.25" y="-38.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">state y accumulates</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M237.32,-50.16C242.1,-50.16 246.97,-50.16 251.86,-50.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="251.7,-53.66 261.7,-50.16 251.7,-46.66 251.7,-53.66"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M536.5,-68.16C536.5,-68.16 423.75,-68.16 423.75,-68.16 417.75,-68.16 411.75,-62.16 411.75,-56.16 411.75,-56.16 411.75,-44.16 411.75,-44.16 411.75,-38.16 417.75,-32.16 423.75,-32.16 423.75,-32.16 536.5,-32.16 536.5,-32.16 542.5,-32.16 548.5,-38.16 548.5,-44.16 548.5,-44.16 548.5,-56.16 548.5,-56.16 548.5,-62.16 542.5,-68.16 536.5,-68.16"/>
+<text xml:space="preserve" text-anchor="middle" x="480.12" y="-51.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Output y (volts)</text>
+<text xml:space="preserve" text-anchor="middle" x="480.12" y="-38.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">RC output of lesson 05</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M385.18,-50.16C389.98,-50.16 394.86,-50.16 399.76,-50.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="399.67,-53.66 409.67,-50.16 399.67,-46.66 399.67,-53.66"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#b45309" stroke-dasharray="5,2" d="M446.17,-31.76C428.54,-22.95 406.1,-13.38 384.75,-8.91 332.11,2.09 316.05,3.6 263.75,-8.91 249.06,-12.43 234.03,-19.06 220.95,-25.99"/>
+<polygon fill="#b45309" stroke="#b45309" points="219.29,-22.91 212.25,-30.83 222.69,-29.03 219.29,-22.91"/>
+<text xml:space="preserve" text-anchor="middle" x="324.25" y="-9.71" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#b45309"> feedback</text>
+</g>
+</g>
+</svg>

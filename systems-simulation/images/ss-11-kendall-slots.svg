@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img">
+<title>Kendall notation A/B/c/N/K read slot by slot for the code M/M/3/10 with an infinite calling population: exponential arrivals, exponential service, three servers, a capacity of 10 in the system, and an unlimited population</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="18.0" y="45.0" width="138.0" height="95.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="87.0" y="72.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A</text>
+<text x="87.0" y="108.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">M</text>
+<text x="87.0" y="168.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">arrival dist.</text>
+<text x="161.0" y="100.0" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">/</text>
+<rect x="166.0" y="45.0" width="138.0" height="95.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="235.0" y="72.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">B</text>
+<text x="235.0" y="108.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">M</text>
+<text x="235.0" y="168.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">service dist.</text>
+<text x="309.0" y="100.0" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">/</text>
+<rect x="314.0" y="45.0" width="138.0" height="95.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="383.0" y="72.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">c</text>
+<text x="383.0" y="108.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<text x="383.0" y="168.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">servers</text>
+<text x="457.0" y="100.0" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">/</text>
+<rect x="462.0" y="45.0" width="138.0" height="95.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="531.0" y="72.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">N</text>
+<text x="531.0" y="108.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">10</text>
+<text x="531.0" y="168.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">capacity</text>
+<text x="605.0" y="100.0" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">/</text>
+<rect x="610.0" y="45.0" width="138.0" height="95.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.4" fill-opacity="1"/>
+<text x="679.0" y="72.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">K</text>
+<text x="679.0" y="108.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">inf.</text>
+<text x="679.0" y="168.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">population</text>
+<text x="380.0" y="210.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">M/M/3/10, with K left off when the population is infinite</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 180" width="990" height="180" role="img">
+<title>The lecturer six study questions for a job shop making products A and B on machines M1 M2 and M3, one per starting word: What is each machine utilisation, How long does a job spend in the system, Why do jobs queue at M2, Can different routing reduce delay, Does a breakdown block the others, and Should a machine be added</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="10.0" y="28.0" width="150.0" height="118.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="85.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">What</text>
+<text x="85.0" y="76.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">utilisation</text>
+<text x="85.0" y="96.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">of M1 M2 M3?</text>
+<rect x="170.0" y="28.0" width="150.0" height="118.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="245.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">How</text>
+<text x="245.0" y="76.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">long in</text>
+<text x="245.0" y="96.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the system?</text>
+<rect x="330.0" y="28.0" width="150.0" height="118.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="405.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Why</text>
+<text x="405.0" y="76.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">queue</text>
+<text x="405.0" y="96.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">at M2?</text>
+<rect x="490.0" y="28.0" width="150.0" height="118.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="565.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Can</text>
+<text x="565.0" y="76.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">rerouting</text>
+<text x="565.0" y="96.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cut delay?</text>
+<rect x="650.0" y="28.0" width="150.0" height="118.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="725.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Does</text>
+<text x="725.0" y="76.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">breakdown</text>
+<text x="725.0" y="96.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">block others?</text>
+<rect x="810.0" y="28.0" width="150.0" height="118.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="885.0" y="52.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Should</text>
+<text x="885.0" y="76.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">add a</text>
+<text x="885.0" y="96.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">machine?</text>
+</svg>

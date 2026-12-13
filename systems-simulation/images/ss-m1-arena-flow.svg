@@ -1,0 +1,30 @@
+<svg role="img" width="496pt" height="72pt"
+ viewBox="0.00 0.00 496.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>The mock 1 bank flowchart: CREATE with exponential arrivals of mean 5 minutes feeds PROCESS where the teller seizes, delays NORM(4,1) and releases, then DISPOSE removes the customer</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 478.25,-54 478.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M145,-36C145,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 145,0 145,0 151,0 157,-6 157,-12 157,-12 157,-24 157,-24 157,-30 151,-36 145,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="78.5" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">CREATE</text>
+<text xml:space="preserve" text-anchor="middle" x="78.5" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Customers arrive EXPO(5)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M317.25,-36C317.25,-36 194,-36 194,-36 188,-36 182,-30 182,-24 182,-24 182,-12 182,-12 182,-6 188,0 194,0 194,0 317.25,0 317.25,0 323.25,0 329.25,-6 329.25,-12 329.25,-12 329.25,-24 329.25,-24 329.25,-30 323.25,-36 317.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="255.62" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">PROCESS</text>
+<text xml:space="preserve" text-anchor="middle" x="255.62" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Teller serves NORM(4,1)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M157.59,-18C161.8,-18 166.05,-18 170.28,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.93,-21.5 179.93,-18 169.93,-14.5 169.93,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" d="M448.25,-36C448.25,-36 366.25,-36 366.25,-36 360.25,-36 354.25,-30 354.25,-24 354.25,-24 354.25,-12 354.25,-12 354.25,-6 360.25,0 366.25,0 366.25,0 448.25,0 448.25,0 454.25,0 460.25,-6 460.25,-12 460.25,-12 460.25,-24 460.25,-24 460.25,-30 454.25,-36 448.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="407.25" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">DISPOSE</text>
+<text xml:space="preserve" text-anchor="middle" x="407.25" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Customers leave</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M329.68,-18C334.02,-18 338.36,-18 342.65,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="342.35,-21.5 352.35,-18 342.35,-14.5 342.35,-21.5"/>
+</g>
+</g>
+</svg>

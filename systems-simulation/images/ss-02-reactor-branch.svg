@@ -1,0 +1,38 @@
+<svg role="img" width="803pt" height="145pt"
+ viewBox="0.00 0.00 803.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Testing a new reactor control: running it on the real reactor is too dangerous and experimenting with real harm is not acceptable, so the control is tested on a simulation model first</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 785.38,-127.25 785.38,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M399.75,-109.25C399.75,-109.25 265.25,-109.25 265.25,-109.25 259.25,-109.25 253.25,-103.25 253.25,-97.25 253.25,-97.25 253.25,-85.25 253.25,-85.25 253.25,-79.25 259.25,-73.25 265.25,-73.25 265.25,-73.25 399.75,-73.25 399.75,-73.25 405.75,-73.25 411.75,-79.25 411.75,-85.25 411.75,-85.25 411.75,-97.25 411.75,-97.25 411.75,-103.25 405.75,-109.25 399.75,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="332.5" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Test a new reactor control?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M151,-36C151,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 151,0 151,0 157,0 163,-6 163,-12 163,-12 163,-24 163,-24 163,-30 157,-36 151,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="81.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Risk: people could be killed</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M270.78,-72.73C235.5,-62.72 191.07,-50.1 154.13,-39.62"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="155.45,-36.35 144.88,-36.99 153.54,-43.09 155.45,-36.35"/>
+<text xml:space="preserve" text-anchor="middle" x="258.03" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> too dangerous</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M464.62,-36C464.62,-36 200.38,-36 200.38,-36 194.38,-36 188.38,-30 188.38,-24 188.38,-24 188.38,-12 188.38,-12 188.38,-6 194.38,0 200.38,0 200.38,0 464.62,0 464.62,0 470.62,0 476.62,-6 476.62,-12 476.62,-12 476.62,-24 476.62,-24 476.62,-30 470.62,-36 464.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="332.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Ethics: some experiments must not be run on reality</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M332.5,-73C332.5,-65.5 332.5,-56.5 332.5,-48.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="336,-48.1 332.5,-38.1 329,-48.1 336,-48.1"/>
+<text xml:space="preserve" text-anchor="middle" x="368.88" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> not acceptable</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M755.38,-36C755.38,-36 513.62,-36 513.62,-36 507.62,-36 501.62,-30 501.62,-24 501.62,-24 501.62,-12 501.62,-12 501.62,-6 507.62,0 513.62,0 513.62,0 755.38,0 755.38,0 761.38,0 767.38,-6 767.38,-12 767.38,-12 767.38,-24 767.38,-24 767.38,-30 761.38,-36 755.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="634.5" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulation: test the new control on a model first</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M406.76,-72.73C449.75,-62.59 504.04,-49.78 548.83,-39.21"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="549.6,-42.63 558.53,-36.92 547.99,-35.81 549.6,-42.63"/>
+<text xml:space="preserve" text-anchor="middle" x="558.58" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> test on a model instead</text>
+</g>
+</g>
+</svg>

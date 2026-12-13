@@ -1,0 +1,83 @@
+<svg role="img" width="260pt" height="621pt"
+ viewBox="0.00 0.00 260.00 621.00" xmlns="http://www.w3.org/2000/svg">
+<title>The ten steps of the simulation study in order: problem definition, setting of objectives, conceptualisation, data collection, formulation, implementation, verification, validation, experimentation, and documentation and communication</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 603)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-603 241.75,-603 241.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M162.62,-585C162.62,-585 61.12,-585 61.12,-585 55.12,-585 49.12,-579 49.12,-573 49.12,-573 49.12,-561 49.12,-561 49.12,-555 55.12,-549 61.12,-549 61.12,-549 162.62,-549 162.62,-549 168.62,-549 174.62,-555 174.62,-561 174.62,-561 174.62,-573 174.62,-573 174.62,-579 168.62,-585 162.62,-585"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-561.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1. Problem definition</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M168.25,-524C168.25,-524 55.5,-524 55.5,-524 49.5,-524 43.5,-518 43.5,-512 43.5,-512 43.5,-500 43.5,-500 43.5,-494 49.5,-488 55.5,-488 55.5,-488 168.25,-488 168.25,-488 174.25,-488 180.25,-494 180.25,-500 180.25,-500 180.25,-512 180.25,-512 180.25,-518 174.25,-524 168.25,-524"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-500.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2. Setting of objectives</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-548.62C111.88,-544.57 111.88,-540.16 111.88,-535.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-535.98 111.88,-525.98 108.38,-535.98 115.38,-535.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M179.12,-463C179.12,-463 44.62,-463 44.62,-463 38.62,-463 32.62,-457 32.62,-451 32.62,-451 32.62,-439 32.62,-439 32.62,-433 38.62,-427 44.62,-427 44.62,-427 179.12,-427 179.12,-427 185.12,-427 191.12,-433 191.12,-439 191.12,-439 191.12,-451 191.12,-451 191.12,-457 185.12,-463 179.12,-463"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-439.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3. Model conceptualisation</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-487.62C111.88,-483.57 111.88,-479.16 111.88,-474.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-474.98 111.88,-464.98 108.38,-474.98 115.38,-474.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M153.62,-402C153.62,-402 70.12,-402 70.12,-402 64.12,-402 58.12,-396 58.12,-390 58.12,-390 58.12,-378 58.12,-378 58.12,-372 64.12,-366 70.12,-366 70.12,-366 153.62,-366 153.62,-366 159.62,-366 165.62,-372 165.62,-378 165.62,-378 165.62,-390 165.62,-390 165.62,-396 159.62,-402 153.62,-402"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-378.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4. Data collection</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-426.62C111.88,-422.57 111.88,-418.16 111.88,-413.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-413.98 111.88,-403.98 108.38,-413.98 115.38,-413.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M161.88,-341C161.88,-341 61.88,-341 61.88,-341 55.88,-341 49.88,-335 49.88,-329 49.88,-329 49.88,-317 49.88,-317 49.88,-311 55.88,-305 61.88,-305 61.88,-305 161.88,-305 161.88,-305 167.88,-305 173.88,-311 173.88,-317 173.88,-317 173.88,-329 173.88,-329 173.88,-335 167.88,-341 161.88,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-317.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5. Model formulation</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-365.62C111.88,-361.57 111.88,-357.16 111.88,-352.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-352.98 111.88,-342.98 108.38,-352.98 115.38,-352.98"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M173.12,-280C173.12,-280 50.62,-280 50.62,-280 44.62,-280 38.62,-274 38.62,-268 38.62,-268 38.62,-256 38.62,-256 38.62,-250 44.62,-244 50.62,-244 50.62,-244 173.12,-244 173.12,-244 179.12,-244 185.12,-250 185.12,-256 185.12,-256 185.12,-268 185.12,-268 185.12,-274 179.12,-280 173.12,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-256.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">6. Model implementation</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-304.62C111.88,-300.57 111.88,-296.16 111.88,-291.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-291.98 111.88,-281.98 108.38,-291.98 115.38,-291.98"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M161.12,-219C161.12,-219 62.62,-219 62.62,-219 56.62,-219 50.62,-213 50.62,-207 50.62,-207 50.62,-195 50.62,-195 50.62,-189 56.62,-183 62.62,-183 62.62,-183 161.12,-183 161.12,-183 167.12,-183 173.12,-189 173.12,-195 173.12,-195 173.12,-207 173.12,-207 173.12,-213 167.12,-219 161.12,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">7. Model verification</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-243.62C111.88,-239.57 111.88,-235.16 111.88,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-230.98 111.88,-220.98 108.38,-230.98 115.38,-230.98"/>
+</g>
+<g id="node8" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M158.12,-158C158.12,-158 65.62,-158 65.62,-158 59.62,-158 53.62,-152 53.62,-146 53.62,-146 53.62,-134 53.62,-134 53.62,-128 59.62,-122 65.62,-122 65.62,-122 158.12,-122 158.12,-122 164.12,-122 170.12,-128 170.12,-134 170.12,-134 170.12,-146 170.12,-146 170.12,-152 164.12,-158 158.12,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8. Model validation</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-182.62C111.88,-178.57 111.88,-174.16 111.88,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-169.98 111.88,-159.98 108.38,-169.98 115.38,-169.98"/>
+</g>
+<g id="node9" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M174.62,-97C174.62,-97 49.12,-97 49.12,-97 43.12,-97 37.12,-91 37.12,-85 37.12,-85 37.12,-73 37.12,-73 37.12,-67 43.12,-61 49.12,-61 49.12,-61 174.62,-61 174.62,-61 180.62,-61 186.62,-67 186.62,-73 186.62,-73 186.62,-85 186.62,-85 186.62,-91 180.62,-97 174.62,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9. Model experimentation</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-121.62C111.88,-117.57 111.88,-113.16 111.88,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-108.98 111.88,-98.98 108.38,-108.98 115.38,-108.98"/>
+</g>
+<g id="node10" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M211.75,-36C211.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 211.75,0 211.75,0 217.75,0 223.75,-6 223.75,-12 223.75,-12 223.75,-24 223.75,-24 223.75,-30 217.75,-36 211.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="111.88" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">10. Documentation and communication</text>
+</g>
+<g id="edge9" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.88,-60.62C111.88,-56.76 111.88,-52.57 111.88,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.38,-48.39 111.88,-38.39 108.38,-48.39 115.38,-48.39"/>
+</g>
+</g>
+</svg>

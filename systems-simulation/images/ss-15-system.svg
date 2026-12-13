@@ -1,0 +1,52 @@
+<svg role="img" width="549pt" height="133pt"
+ viewBox="0.00 0.00 549.00 133.00" xmlns="http://www.w3.org/2000/svg">
+<title>The M/M/c system the formulas describe: customers arrive at rate lambda to one shared line, are served by c identical servers each at rate mu, giving offered load a and per-server utilisation rho, and the probability an arrival must wait is the Erlang C probability</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 115)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-115 530.5,-115 530.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M94.75,-66C94.75,-66 12,-66 12,-66 6,-66 0,-60 0,-54 0,-54 0,-42 0,-42 0,-36 6,-30 12,-30 12,-30 94.75,-30 94.75,-30 100.75,-30 106.75,-36 106.75,-42 106.75,-42 106.75,-54 106.75,-54 106.75,-60 100.75,-66 94.75,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="53.38" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Customer arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="53.38" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">rate lambda</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M220.5,-66C220.5,-66 143.75,-66 143.75,-66 137.75,-66 131.75,-60 131.75,-54 131.75,-54 131.75,-42 131.75,-42 131.75,-36 137.75,-30 143.75,-30 143.75,-30 220.5,-30 220.5,-30 226.5,-30 232.5,-36 232.5,-42 232.5,-42 232.5,-54 232.5,-54 232.5,-60 226.5,-66 220.5,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="182.12" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">One shared line</text>
+<text xml:space="preserve" text-anchor="middle" x="182.12" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the queue Lq</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.03,-48C111.29,-48 115.62,-48 119.94,-48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="119.77,-51.5 129.77,-48 119.77,-44.5 119.77,-51.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M332.75,-97C332.75,-97 295,-97 295,-97 289,-97 283,-91 283,-85 283,-85 283,-73 283,-73 283,-67 289,-61 295,-61 295,-61 332.75,-61 332.75,-61 338.75,-61 344.75,-67 344.75,-73 344.75,-73 344.75,-85 344.75,-85 344.75,-91 338.75,-97 332.75,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="313.88" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Server 1</text>
+<text xml:space="preserve" text-anchor="middle" x="313.88" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">rate mu</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.92,-59.9C245.72,-62.96 259.36,-66.21 271.67,-69.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="270.53,-72.48 281.07,-71.4 272.16,-65.67 270.53,-72.48"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M358.25,-36C358.25,-36 269.5,-36 269.5,-36 263.5,-36 257.5,-30 257.5,-24 257.5,-24 257.5,-12 257.5,-12 257.5,-6 263.5,0 269.5,0 269.5,0 358.25,0 358.25,0 364.25,0 370.25,-6 370.25,-12 370.25,-12 370.25,-24 370.25,-24 370.25,-30 364.25,-36 358.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="313.88" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Server 2 (shown)</text>
+<text xml:space="preserve" text-anchor="middle" x="313.88" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">c identical servers</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.92,-36.49C237.22,-35.49 241.61,-34.48 246.02,-33.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246.51,-36.94 255.47,-31.27 244.94,-30.12 246.51,-36.94"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M500.5,-66C500.5,-66 407.25,-66 407.25,-66 401.25,-66 395.25,-60 395.25,-54 395.25,-54 395.25,-42 395.25,-42 395.25,-36 401.25,-30 407.25,-30 407.25,-30 500.5,-30 500.5,-30 506.5,-30 512.5,-36 512.5,-42 512.5,-42 512.5,-54 512.5,-54 512.5,-60 506.5,-66 500.5,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="453.88" y="-49.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Leaves</text>
+<text xml:space="preserve" text-anchor="middle" x="453.88" y="-36.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">wait prob: Erlang C</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M345.16,-72.2C356.68,-69.61 370.33,-66.54 383.97,-63.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="384.4,-66.97 393.39,-61.36 382.87,-60.14 384.4,-66.97"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M370.61,-30.12C374.94,-31.06 379.35,-32.02 383.76,-32.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="382.69,-36.32 393.2,-35.03 384.18,-29.48 382.69,-36.32"/>
+</g>
+</g>
+</svg>

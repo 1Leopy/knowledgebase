@@ -1,0 +1,51 @@
+<svg role="img" width="438pt" height="377pt"
+ viewBox="0.00 0.00 438.00 377.00" xmlns="http://www.w3.org/2000/svg">
+<title>The emergency department question walked down the tree: experimenting is risky, a scale building shows rooms not flow, and bunching arrivals with patients leaving break the neat patterns a formula needs, so the mathematical model is run as a simulation</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-359 420.25,-359 420.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M332.5,-341C332.5,-341 69.75,-341 69.75,-341 63.75,-341 57.75,-335 57.75,-329 57.75,-329 57.75,-317 57.75,-317 57.75,-311 63.75,-305 69.75,-305 69.75,-305 332.5,-305 332.5,-305 338.5,-305 344.5,-311 344.5,-317 344.5,-317 344.5,-329 344.5,-329 344.5,-335 338.5,-341 332.5,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="201.12" y="-317.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Question: how long do patients wait in emergency?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M295.38,-280C295.38,-280 106.88,-280 106.88,-280 100.88,-280 94.88,-274 94.88,-268 94.88,-268 94.88,-256 94.88,-256 94.88,-250 100.88,-244 106.88,-244 106.88,-244 295.38,-244 295.38,-244 301.38,-244 307.38,-250 307.38,-256 307.38,-256 307.38,-268 307.38,-268 307.38,-274 301.38,-280 295.38,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="201.12" y="-256.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Actual system: closing a ward is risky</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.12,-304.62C201.12,-300.57 201.12,-296.16 201.12,-291.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="204.63,-291.98 201.13,-281.98 197.63,-291.98 204.63,-291.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M362.12,-219C362.12,-219 40.12,-219 40.12,-219 34.12,-219 28.12,-213 28.12,-207 28.12,-207 28.12,-195 28.12,-195 28.12,-189 34.12,-183 40.12,-183 40.12,-183 362.12,-183 362.12,-183 368.12,-183 374.12,-189 374.12,-195 374.12,-195 374.12,-207 374.12,-207 374.12,-213 368.12,-219 362.12,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="201.12" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Physical model: a scale building shows rooms, not patient flow</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.12,-243.62C201.12,-239.57 201.12,-235.16 201.12,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="204.63,-230.98 201.13,-220.98 197.63,-230.98 204.63,-230.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M322.75,-158C322.75,-158 79.5,-158 79.5,-158 73.5,-158 67.5,-152 67.5,-146 67.5,-146 67.5,-134 67.5,-134 67.5,-128 73.5,-122 79.5,-122 79.5,-122 322.75,-122 322.75,-122 328.75,-122 334.75,-128 334.75,-134 334.75,-134 334.75,-146 334.75,-146 334.75,-152 328.75,-158 322.75,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="201.12" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Mathematical model: arrival and treatment rates</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.12,-182.62C201.12,-178.57 201.12,-174.16 201.12,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="204.63,-169.98 201.13,-159.98 197.63,-169.98 204.63,-169.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M390.25,-97C390.25,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 390.25,-61 390.25,-61 396.25,-61 402.25,-67 402.25,-73 402.25,-73 402.25,-85 402.25,-85 402.25,-91 396.25,-97 390.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="201.12" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Analytical formula needs neat patterns: bunching and leaving break them</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.12,-121.62C201.12,-117.57 201.12,-113.16 201.12,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="204.63,-108.98 201.13,-98.98 197.63,-108.98 204.63,-108.98"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M323.12,-36C323.12,-36 79.12,-36 79.12,-36 73.12,-36 67.12,-30 67.12,-24 67.12,-24 67.12,-12 67.12,-12 67.12,-6 73.12,0 79.12,0 79.12,0 323.12,0 323.12,0 329.12,0 335.12,-6 335.12,-12 335.12,-12 335.12,-24 335.12,-24 335.12,-30 329.12,-36 323.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="201.12" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulation: run the model and measure the wait</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.12,-60.62C201.12,-56.76 201.12,-52.57 201.12,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="204.63,-48.39 201.13,-38.39 197.63,-48.39 204.63,-48.39"/>
+</g>
+</g>
+</svg>

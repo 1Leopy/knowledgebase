@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" width="680" height="240" role="img">
+<title>The newspaper demand bands on the interval 0 to 1: demand 40 takes width 0.2, demand 50 takes width 0.5 and demand 60 takes width 0.3; R 0.15 lands in the 40 band and R 0.83 lands in the 60 band</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="60.0" y="85.0" width="112.0" height="54.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="116.0" y="109.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">40</text>
+<text x="116.0" y="158.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.00-0.20</text>
+<rect x="172.0" y="85.0" width="280.0" height="54.0" fill="#f59e0b" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="312.0" y="109.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">50</text>
+<text x="312.0" y="158.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.20-0.70</text>
+<rect x="452.0" y="85.0" width="168.0" height="54.0" fill="#059669" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="536.0" y="109.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">60</text>
+<text x="536.0" y="158.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.70-1.00</text>
+<text x="60.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.0</text>
+<text x="116.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.1</text>
+<text x="172.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.2</text>
+<text x="228.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.3</text>
+<text x="284.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.4</text>
+<text x="340.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.5</text>
+<text x="396.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.6</text>
+<text x="452.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.7</text>
+<text x="508.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.8</text>
+<text x="564.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.9</text>
+<text x="620.0" y="173.0" font-size="10" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1.0</text>
+<line x1="144.0" y1="59.0" x2="144.0" y2="147.0" stroke="#dc2626" stroke-width="2.5"/>
+<text x="144.0" y="49.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R=0.15</text>
+<line x1="524.8" y1="59.0" x2="524.8" y2="147.0" stroke="#dc2626" stroke-width="2.5"/>
+<text x="524.8" y="49.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">R=0.83</text>
+<text x="340.0" y="209.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R ranges on [0, 1], widths = probabilities</text>
+</svg>

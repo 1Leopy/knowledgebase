@@ -1,0 +1,30 @@
+<svg role="img" width="613pt" height="72pt"
+ viewBox="0.00 0.00 613.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>How animation software sits on a model, schematically: the model logic of events, states and statistics is shared, an animation layer ties entity pictures to those states, and screen playback adds speed controls and frame stepping without changing any event time</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 594.5,-54 594.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M175.75,-36C175.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 175.75,0 175.75,0 181.75,0 187.75,-6 187.75,-12 187.75,-12 187.75,-24 187.75,-24 187.75,-30 181.75,-36 175.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="93.88" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Model logic</text>
+<text xml:space="preserve" text-anchor="middle" x="93.88" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">events, states, statistics (shared)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M360.75,-36C360.75,-36 224.75,-36 224.75,-36 218.75,-36 212.75,-30 212.75,-24 212.75,-24 212.75,-12 212.75,-12 212.75,-6 218.75,0 224.75,0 224.75,0 360.75,0 360.75,0 366.75,0 372.75,-6 372.75,-12 372.75,-12 372.75,-24 372.75,-24 372.75,-30 366.75,-36 360.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="292.75" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Animation layer</text>
+<text xml:space="preserve" text-anchor="middle" x="292.75" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">entity pictures tied to states</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.12,-18C192.4,-18 196.69,-18 200.96,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="200.68,-21.5 210.68,-18 200.68,-14.5 200.68,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M564.5,-36C564.5,-36 409.75,-36 409.75,-36 403.75,-36 397.75,-30 397.75,-24 397.75,-24 397.75,-12 397.75,-12 397.75,-6 403.75,0 409.75,0 409.75,0 564.5,0 564.5,0 570.5,0 576.5,-6 576.5,-12 576.5,-12 576.5,-24 576.5,-24 576.5,-30 570.5,-36 564.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="487.12" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Screen playback</text>
+<text xml:space="preserve" text-anchor="middle" x="487.12" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">speed controls, frame stepping</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M373.11,-18C377.34,-18 381.62,-18 385.91,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="385.75,-21.5 395.75,-18 385.75,-14.5 385.75,-21.5"/>
+</g>
+</g>
+</svg>

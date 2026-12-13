@@ -1,0 +1,35 @@
+<svg role="img" width="442pt" height="255pt"
+ viewBox="0.00 0.00 442.00 255.00" xmlns="http://www.w3.org/2000/svg">
+<title>The bank third-teller study traced through the twelve steps in four phases: planning steps 1 to 2, building steps 3 to 7 with conceptualisation data translation verification and validation, running steps 8 to 10 with experimental design production runs and the more-runs check, and reporting steps 11 to 12 with documentation and implementation</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 237)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-237 424,-237 424,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M380.5,-219C380.5,-219 25.5,-219 25.5,-219 19.5,-219 13.5,-213 13.5,-207 13.5,-207 13.5,-195 13.5,-195 13.5,-189 19.5,-183 25.5,-183 25.5,-183 380.5,-183 380.5,-183 386.5,-183 392.5,-189 392.5,-195 392.5,-195 392.5,-207 392.5,-207 392.5,-213 386.5,-219 380.5,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Planning (steps 1&#45;2): formulate the third&#45;teller problem, set objectives</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M391.38,-158C391.38,-158 14.62,-158 14.62,-158 8.62,-158 2.62,-152 2.62,-146 2.62,-146 2.62,-134 2.62,-134 2.62,-128 8.62,-122 14.62,-122 14.62,-122 391.38,-122 391.38,-122 397.38,-122 403.38,-128 403.38,-134 403.38,-134 403.38,-146 403.38,-146 403.38,-152 397.38,-158 391.38,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Building (steps 3&#45;7): conceptualise, collect data, translate, verify, validate</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-182.62C203,-178.57 203,-174.16 203,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-169.98 203,-159.98 199.5,-169.98 206.5,-169.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M386.12,-97C386.12,-97 19.88,-97 19.88,-97 13.88,-97 7.88,-91 7.88,-85 7.88,-85 7.88,-73 7.88,-73 7.88,-67 13.88,-61 19.88,-61 19.88,-61 386.12,-61 386.12,-61 392.12,-61 398.12,-67 398.12,-73 398.12,-73 398.12,-85 398.12,-85 398.12,-91 392.12,-97 386.12,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Running (steps 8&#45;10): design experiments, production runs, more runs?</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-121.62C203,-117.57 203,-113.16 203,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-108.98 203,-98.98 199.5,-108.98 206.5,-108.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M394,-36C394,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 394,0 394,0 400,0 406,-6 406,-12 406,-12 406,-24 406,-24 406,-30 400,-36 394,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Reporting (steps 11&#45;12): document and report, then implement the answer</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-60.62C203,-56.76 203,-52.57 203,-48.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-48.39 203,-38.39 199.5,-48.39 206.5,-48.39"/>
+</g>
+</g>
+</svg>

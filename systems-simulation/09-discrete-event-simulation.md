@@ -4,7 +4,7 @@ id: 6e708829-7d8c-485e-b160-a6ae24376e58
 
 # Discrete-Event Simulation
 
-Discrete-event simulation moves a model forward by jumping from one event to the next, because nothing changes in between.
+Why tick every second when nothing changes? Discrete-event simulation jumps from one event to the next.
 
 ## Before you start
 <!-- bite: ade937bf-a4b2-4acc-8527-8ed69eff7b6e -->
@@ -24,7 +24,14 @@ After this lesson you will be able to:
 
 That skipping is why a model can cover weeks of a real bank in a few seconds: if the next customer arrives in 7 minutes, the computer jumps 7 minutes in one step. This lesson gives the four building blocks, then runs a tiny example by hand.
 
-## The four building blocks
+## Think of it like this
+<!-- bite: 1f9b37b7-043f-4dde-9ae7-431e2baa9ed9 -->
+
+Think of the floor display in a lift. It sits showing "3" for a while, then changes to "6", then to "1". Nobody needs the display to tick through every fraction of a second in between, because the floor number is not changing then. You only look again when something has happened.
+
+Discrete-event simulation is that display with a memory: the clock jumps straight to the next change, because between changes the state just stays put. **Where the analogy stops working.** A real lift moves smoothly between floors, so its true position does change between display changes. In a discrete-event model the state really is constant between events, because the model only contains events — that is an assumption, and it is the model's to own.
+
+## Terms used in discrete-event simulation: the four building blocks
 <!-- bite: 8512efe5-ea4c-4251-aac5-63ba24bf736a -->
 
 1. **Event:** This is an instant that may change the state of the system, such as an arrival, the start of service, a departure, a breakdown or a repair.
@@ -48,10 +55,17 @@ The whole method is one loop:
 4. Remove it from the list, and add any new events it causes (an arrival schedules the next arrival).
 5. Repeat until a stopping time or condition.
 
-## Example: a one-teller bank, by hand
+## Worked example 1: a one-teller bank, by hand
+<!-- bite: 6869cf09-e5bf-4561-bfa2-202837f4896b -->
+
+**Formula.** For one teller serving in arrival order, each customer starts at the later of their arrival and the previous departure, and leaves one service time after starting: $\text{start}_i = \max(\text{arrival}_i, \text{dep}_{i-1})$, $\text{dep}_i = \text{start}_i + \text{service}_i$.
+
+**Knowns:** arrivals at minutes $0$, $3$ and $4$; each service takes $5$ minutes. **Want:** each departure time $=?$, and the clock times the simulation actually visits.
+
+## Worked example 1 continued: the event list, event by event
 <!-- bite: f538539f-85f3-4327-9abe-feb1dcb69d35 -->
 
-Customers arrive at minutes 0, 3 and 4. Each service takes 5 minutes. The state is the number in the system and whether the teller is busy.
+The state is the number in the system and whether the teller is busy, traced event by event:
 
 | Clock | Event | What happens | In system | Teller | Event list after |
 | --- | --- | --- | --- | --- | --- |
@@ -64,6 +78,71 @@ Customers arrive at minutes 0, 3 and 4. Each service takes 5 minutes. The state 
 
 Notice the clock went 0, 3, 4, 5, 10, 15. It never visited minutes 1, 2, 6 to 9 or 11 to 14, because nothing happened then. Each departure scheduled the next customer's departure, 5 minutes later.
 
+## Seeing worked example 1
+<!-- bite: d5a63163-977c-4bc9-8625-ba4509d0b6b8 -->
+
+![A timeline of the one-teller bank from minute 0 to 15: customer 1 is served 0 to 5 with no wait, customer 2 waits 3 to 5 and is served 5 to 10, and customer 3 waits 4 to 10 and is served 10 to 15, so the clock visits only the event minutes.](images/ss-09-bank-timeline.svg)
+
+## Worked example 2: a traffic light, traced by its switches
+<!-- bite: cee79075-5cc4-477e-a944-49c18f7bcb19 -->
+
+**Setup.** The state variable is the light's colour. Green lasts $20$ minutes, then yellow for $3$, then red for $20$, then green again, starting green at minute $0$.
+
+1. **Switch to yellow at minute $20$:** green $0$–$20$ is over.
+2. **Switch to red at minute $23$:** yellow lasted $23 - 20 = 3$ minutes.
+3. **Switch to green at minute $43$:** red lasted $43 - 23 = 20$ minutes.
+
+**Want:** the state at any minute — green before $20$, yellow $20$–$23$, red $23$–$43$ — with no ticking through the minutes in between.
+
+## Seeing worked example 2
+<!-- bite: d0e1e26e-d80a-4745-8d54-15a941d5e9a0 -->
+
+![A traffic light state trace from minute 0 to 46: green from 0 to 20, yellow from 20 to 23, red from 23 to 43, then green again; the colour changes only at the three switch events.](images/ss-09-traffic-light.svg)
+
+## Worked example 3: an idle teller, the clock jumps the gap
+<!-- bite: afc51fd7-1633-417f-ac69-540834317af7 -->
+
+**Formula.** The same two lines: $\text{start}_i = \max(\text{arrival}_i, \text{dep}_{i-1})$, $\text{dep}_i = \text{start}_i + \text{service}_i$.
+
+**Knowns:** customer $1$ arrives at $0$ and needs $4$ minutes; customer $2$ arrives at $10$ and needs $3$. **Want:** both departures $=?$
+
+## Worked example 3 continued: six idle minutes, one jump
+<!-- bite: c2aeae8a-dea9-4792-9d33-4457b4048f51 -->
+
+**Put in the values:**
+
+1. **Customer 1:** starts at $0$, departs at $0 + 4 = \mathbf{4}$.
+2. **Customer 2:** starts at $\max(10, 4) = \mathbf{10}$, departs at $10 + 3 = \mathbf{13}$.
+
+The teller is idle from $4$ to $10$, a gap of $6$ minutes, and the simulation visits neither $5$, $6$, $7$, $8$ nor $9$: with an empty event list except the next arrival, the clock jumps straight there.
+
+## Seeing worked example 3
+<!-- bite: cf7174f7-6cfe-45fb-aa46-f06e1f07dd8e -->
+
+![A timeline of a bank with an idle gap from minute 0 to 13: customer 1 is served 0 to 4, the teller is idle from 4 to 10 while the clock jumps to the next arrival, and customer 2 is served 10 to 13 with no wait.](images/ss-09-idle-bank.svg)
+
+## Worked example 4: a machine that breaks down
+<!-- bite: 0651eb37-f334-48cb-9812-875b12aa5602 -->
+
+**Formula.** Downtime for one breakdown is $\text{repair done} - \text{breakdown}$. The state variable is whether the machine is running or down.
+
+**Knowns:** the machine runs from $0$; it breaks down at $6$ and is repaired by $9$; it breaks down again at $15$ and is repaired by $18$. **Want:** the state at minute $7$, and the downtime each time.
+
+## Worked example 4 continued: down at minute 7, down for 3 minutes
+<!-- bite: f8eef714-16ab-4c2e-b314-d019127475da -->
+
+**Put in the values:**
+
+1. **At minute $7$:** between the breakdown at $6$ and the repair at $9$, so the machine is **down**.
+2. **First downtime:** $9 - 6 = \mathbf{3}$ minutes. **Second downtime:** $18 - 15 = \mathbf{3}$ minutes.
+
+Nothing changes at minutes $1$ to $5$ or $10$ to $14$: the machine just runs, and the clock skips over all of it.
+
+## Seeing worked example 4
+<!-- bite: d6a2aaf8-f05a-4e5d-9ec5-182ed00cc847 -->
+
+![A machine state trace from minute 0 to 24: running 0 to 6, down for repair 6 to 9, running 9 to 15, down again 15 to 18, then running to 24, with each repair taking 3 minutes.](images/ss-09-breakdown.svg)
+
 ## Common pitfalls
 <!-- bite: 42eddd4a-a088-4a86-b899-996bb7e8584f -->
 
@@ -71,7 +150,21 @@ Notice the clock went 0, 3, 4, 5, 10, 15. It never visited minutes 1, 2, 6 to 9 
 2. **Confusing simulation time with real time.** A 15-minute bank day may take a millisecond to simulate.
 3. **Forgetting the events an event causes.** A service start must schedule its departure, or the customer never leaves.
 
+## Common pitfalls continued: ties, idleness and the horizon
+<!-- bite: 4c3135d9-e2a2-43d6-96bd-9c64d002a894 -->
+
+4. **Running simultaneous events in an unstated order.** If an arrival and a departure share a minute, the model must say which runs first; the count in the system differs between the two orders.
+5. **Letting an empty list stop the clock.** When the teller goes idle, the next arrival is still on the list, and the clock must jump to it (worked example 3).
+6. **Counting events past the stopping time.** A run that ends at minute $60$ should not quietly include a departure scheduled for minute $75$.
+
 Every example so far has been a queue, and that is no accident: queues are the most common thing simulated. Next lesson describes queueing systems properly.
+
+## Limits: constant between events is an assumption
+<!-- bite: 6bc23aae-58f4-46ce-b2da-3fadf64043fc -->
+
+- **Smooth change is invisible here.** A tank level rising between events does not exist in a discrete-event model; modelling it needs the continuous kind from lesson 06.
+- **Ties need a stated rule.** Two events at one minute have an order in any real system, and the model must pick the same one on purpose.
+- **The event list is only as complete as the scheduling.** Forget to schedule the departure a service start causes, and that customer never leaves, however long the clock runs.
 
 ## Check your understanding
 <!-- bite: dd45a75f-9ac6-4927-9a87-04131235aeab -->
@@ -128,6 +221,61 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 259e6ff2-5ade-4ffd-96cb-b5ae0e4f7ec4 -->
+
+Run each clock by hand before you open the answer.
+
+1. <!-- q: exact id="e23a4722" answer="11" -->
+   A one-teller bank, served in order of arrival: customers arrive at minutes $0$, $5$ and $6$, and each service takes $3$ minutes. At what minute does the third customer leave?
+
+   <details><summary>Answer</summary>
+
+   Formula: $\text{start}_i = \max(\text{arrival}_i, \text{dep}_{i-1})$, $\text{dep}_i = \text{start}_i + 3$. Customer $1$: $0$ to $3$. Customer $2$: $\max(5, 3) = 5$ to $8$. Customer $3$: $\max(6, 8) = 8$ to $\mathbf{11}$.
+
+   </details>
+
+2. <!-- q: exact id="c2605d62" answer="8" -->
+   A teller finishes a customer at minute $12$. The next arrival is at minute $20$. For how many minutes is the teller idle, and the clock jumping over empty time?
+
+   <details><summary>Answer</summary>
+
+   Formula: idle gap $=$ next arrival $-$ previous departure $= 20 - 12 = \mathbf{8}$ minutes. The simulation visits minute $12$, then jumps straight to $20$.
+
+   </details>
+
+3. <!-- q: mcq id="a5374c27" -->
+   An event list holds: repair-done at $25$, breakdown at $25$, next arrival at $31$. The clock is at $20$, and the model runs the breakdown first at a tie. What is the state at minute $26$?
+
+   - [ ] Running, because the repair also happened
+   - [x] Down, because breakdown ran first at $25$ and no repair is complete yet
+   - [ ] The simulation has stopped
+   - [ ] Both events are still waiting to run
+
+   <details><summary>Answer</summary>
+
+   Down. At the tie at minute $25$ the stated order runs the breakdown first, so the machine is down from $25$ until its repair finishes; the repair-done event at the same minute belongs to the earlier breakdown. A tie at one minute needs the model's stated order.
+
+   </details>
+
+4. <!-- q: exact id="2e3ad828" answer="23" -->
+   A traffic light starts green at minute $0$. Green lasts $20$ minutes and yellow lasts $3$ minutes. At what minute does it switch to red?
+
+   <details><summary>Answer</summary>
+
+   Formula: switch to red $=$ green end $+$ yellow length $= 20 + 3 = \mathbf{23}$. The simulation jumps $0 \to 20 \to 23$ and never visits the minutes in between.
+
+   </details>
+
+5. <!-- q: open id="bd377f75" -->
+   A machine runs, breaks down at minute $15$, is repaired by minute $18$, and breaks down again at $19$. Name the state variable, list the events in order, and give the state at minute $17$.
+
+   <details><summary>Answer</summary>
+
+   State variable: running or down. Events: breakdown at $15$, repair done at $18$, breakdown at $19$. At minute $17$ the machine is **down**, between the breakdown and its repair — and the clock visits only $15$, $18$ and $19$, never the quiet minutes in between.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 09d65cf0-f220-4f48-b3f9-34ecf0f31ac6 -->
 
@@ -136,6 +284,7 @@ You can name the four building blocks and step a small event list by hand. **Nex
 ## Related
 <!-- bite: 6465f345-5287-416a-bb66-c1968be53310 -->
 
+- Previous: [[systems-simulation/08-the-simulation-study-2|08 — The Simulation Study 2]] — the ten steps, the challenges, and choosing software.
 - [[systems-simulation/index|Systems simulation map]]
 - [[operations-research/17-queueing-theory|Queueing Theory]]: the formulas behind queues, from the operations research side.
 
@@ -147,3 +296,5 @@ You can name the four building blocks and step a small event list by hand. **Nex
 **Where it sits:** lesson 09 of 38, the start of part 3 (discrete-event simulation and queues).
 
 **Source:** the author's own SSG 418 and SSG 517 study notes, sections E and 2. The hand-run bank example is added for this lesson.
+
+Brought to standard on 2026-12-13: a question opening line, an everyday-picture bite, the four building blocks retitled as the terms list, four formula-first worked examples (the one-teller bank event trace, a traffic light's switches, an idle teller's clock jump, and a breaking-down machine) each pictured from `scripts/diagrams/systems_simulation.py`, pitfalls extended from three to six in two bites, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 10 questions.

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img">
+<title>The autocorrelation lag pattern for N 30, start i 3 and lag m 5: the numbers at positions 3, 8, 13, 18, 23 and 28 are the subsequence whose neighbouring products the test averages</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="50.0" y1="100.0" x2="640.0" y2="100.0" stroke="#1f2933" stroke-width="2"/>
+<circle cx="50.0" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="70.3" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="90.7" cy="100.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="90.7" y="76.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<circle cx="111.0" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="131.4" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="151.7" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="172.1" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="192.4" cy="100.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="192.4" y="76.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">8</text>
+<circle cx="212.8" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="233.1" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="253.4" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="273.8" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="294.1" cy="100.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="294.1" y="76.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">13</text>
+<circle cx="314.5" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="334.8" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="355.2" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="375.5" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="395.9" cy="100.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="395.9" y="76.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">18</text>
+<circle cx="416.2" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="436.6" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="456.9" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="477.2" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="497.6" cy="100.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="497.6" y="76.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">23</text>
+<circle cx="517.9" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="538.3" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="558.6" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="579.0" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="599.3" cy="100.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="599.3" y="76.0" font-size="11" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">28</text>
+<circle cx="619.7" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<circle cx="640.0" cy="100.0" r="3.5" fill="#9ca3af" stroke="none"/>
+<line x1="90.7" y1="86.0" x2="192.4" y2="86.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="192.4" y1="86.0" x2="294.1" y2="86.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="294.1" y1="86.0" x2="395.9" y2="86.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="395.9" y1="86.0" x2="497.6" y2="86.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="497.6" y1="86.0" x2="599.3" y2="86.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="345.0" y="152.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">positions 1 to 30, lag m = 5 from i = 3: M = 4 pairs</text>
+</svg>

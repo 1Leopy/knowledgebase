@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img">
+<title>A nonhomogeneous Poisson arrival rate by hour of day: 10 per hour from 8 to 9, 15 per hour from 9 to 12, a peak of 25 per hour from 12 to 13, and 12 per hour from 13 to 17; the expected total from 8 to 13 is 10 plus 45 plus 25 equals 80 arrivals</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="80.0" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="133.3" y1="35.0" x2="133.3" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="133.3" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="293.3" y1="35.0" x2="293.3" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="293.3" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">12</text>
+<line x1="346.7" y1="35.0" x2="346.7" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="346.7" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">13</text>
+<line x1="560.0" y1="35.0" x2="560.0" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="560.0" y="311.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">17</text>
+<line x1="80.0" y1="295.0" x2="560.0" y2="295.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="299.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="80.0" y1="208.3" x2="560.0" y2="208.3" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="212.3" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="80.0" y1="121.7" x2="560.0" y2="121.7" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="125.7" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">20</text>
+<line x1="80.0" y1="78.3" x2="560.0" y2="78.3" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="82.3" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">25</text>
+<line x1="80.0" y1="35.0" x2="560.0" y2="35.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="74.0" y="39.0" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">30</text>
+<line x1="80.0" y1="295.0" x2="560.0" y2="295.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="80.0" y1="35.0" x2="80.0" y2="295.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="320.0" y="331.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">hour of day</text>
+<text x="34.0" y="165.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 34.0 165.0)">arrivals per hour</text>
+<rect x="80.0" y="208.3" width="53.3" height="86.7" fill="#3b82f6" stroke="#1f2933" stroke-width="1" fill-opacity="0.8"/>
+<text x="106.7" y="201.3" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">10</text>
+<rect x="133.3" y="165.0" width="160.0" height="130.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1" fill-opacity="0.8"/>
+<text x="213.3" y="158.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">15</text>
+<rect x="293.3" y="78.3" width="53.3" height="216.7" fill="#3b82f6" stroke="#1f2933" stroke-width="1" fill-opacity="0.8"/>
+<text x="320.0" y="71.3" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">25</text>
+<rect x="346.7" y="191.0" width="213.3" height="104.0" fill="#3b82f6" stroke="#1f2933" stroke-width="1" fill-opacity="0.8"/>
+<text x="453.3" y="184.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">12</text>
+</svg>

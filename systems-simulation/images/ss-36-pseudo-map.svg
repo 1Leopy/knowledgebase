@@ -1,0 +1,29 @@
+<svg role="img" width="594pt" height="72pt"
+ viewBox="0.00 0.00 594.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>The single-server queue pseudo-code as three Arena modules: CREATE customers with exponential arrivals of mean 6 minutes, PROCESS seizing one server, delaying a NORM(5,1) service time and releasing it, then DISPOSE the customer</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 575.75,-54 575.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M109.75,-36C109.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 109.75,0 109.75,0 115.75,0 121.75,-6 121.75,-12 121.75,-12 121.75,-24 121.75,-24 121.75,-30 115.75,-36 109.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">CREATE customers</text>
+<text xml:space="preserve" text-anchor="middle" x="60.88" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">EXPO(6)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M399.75,-36C399.75,-36 158.75,-36 158.75,-36 152.75,-36 146.75,-30 146.75,-24 146.75,-24 146.75,-12 146.75,-12 146.75,-6 152.75,0 158.75,0 158.75,0 399.75,0 399.75,0 405.75,0 411.75,-6 411.75,-12 411.75,-12 411.75,-24 411.75,-24 411.75,-30 405.75,-36 399.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="279.25" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">PROCESS customers</text>
+<text xml:space="preserve" text-anchor="middle" x="279.25" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">SEIZE 1 server, DELAY NORM(5,1), RELEASE</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M122.15,-18C126.39,-18 130.75,-18 135.2,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="134.91,-21.5 144.91,-18 134.91,-14.5 134.91,-21.5"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M545.75,-36C545.75,-36 448.75,-36 448.75,-36 442.75,-36 436.75,-30 436.75,-24 436.75,-24 436.75,-12 436.75,-12 436.75,-6 442.75,0 448.75,0 448.75,0 545.75,0 545.75,0 551.75,0 557.75,-6 557.75,-12 557.75,-12 557.75,-24 557.75,-24 557.75,-30 551.75,-36 545.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="497.25" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">DISPOSE customer</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M412.12,-18C416.6,-18 421.02,-18 425.35,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="425.07,-21.5 435.07,-18 425.07,-14.5 425.07,-21.5"/>
+</g>
+</g>
+</svg>

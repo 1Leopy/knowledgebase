@@ -1,0 +1,56 @@
+<svg role="img" width="624pt" height="145pt"
+ viewBox="0.00 0.00 624.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing a simulation model type by what changes and how: changes at instants with queues are discrete-event, smooth flows are continuous, many individuals reacting to each other are agent-based, uncertainty with no clock is Monte Carlo, and a system with both instants and flows is hybrid</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 605.97,-127.25 605.97,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M339.75,-109.25C339.75,-109.25 213.5,-109.25 213.5,-109.25 207.5,-109.25 201.5,-103.25 201.5,-97.25 201.5,-97.25 201.5,-85.25 201.5,-85.25 201.5,-79.25 207.5,-73.25 213.5,-73.25 213.5,-73.25 339.75,-73.25 339.75,-73.25 345.75,-73.25 351.75,-79.25 351.75,-85.25 351.75,-85.25 351.75,-97.25 351.75,-97.25 351.75,-103.25 345.75,-109.25 339.75,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="276.62" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">What changes, and how?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M81.25,-36C81.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 81.25,0 81.25,0 87.25,0 93.25,-6 93.25,-12 93.25,-12 93.25,-24 93.25,-24 93.25,-30 87.25,-36 81.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="46.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Discrete&#45;event</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.04,-89.02C165.04,-85.81 122.38,-78.03 87.62,-60.25 80.09,-56.39 73.09,-50.63 67.08,-44.64"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="69.93,-42.56 60.58,-37.58 64.78,-47.3 69.93,-42.56"/>
+<text xml:space="preserve" text-anchor="middle" x="137.12" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> instants and queues</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M199.38,-36C199.38,-36 145.88,-36 145.88,-36 139.88,-36 133.88,-30 133.88,-24 133.88,-24 133.88,-12 133.88,-12 133.88,-6 139.88,0 145.88,0 145.88,0 199.38,0 199.38,0 205.38,0 211.38,-6 211.38,-12 211.38,-12 211.38,-24 211.38,-24 211.38,-30 205.38,-36 199.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="172.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Continuous</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M224.07,-72.71C216.85,-69.16 209.8,-65.03 203.62,-60.25 198.27,-56.11 193.37,-50.82 189.13,-45.41"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="192.21,-43.7 183.53,-37.63 186.53,-47.79 192.21,-43.7"/>
+<text xml:space="preserve" text-anchor="middle" x="236.62" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> smooth flows</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M308.38,-36C308.38,-36 248.88,-36 248.88,-36 242.88,-36 236.88,-30 236.88,-24 236.88,-24 236.88,-12 236.88,-12 236.88,-6 242.88,0 248.88,0 248.88,0 308.38,0 308.38,0 314.38,0 320.38,-6 320.38,-12 320.38,-12 320.38,-24 320.38,-24 320.38,-30 314.38,-36 308.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="278.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Agent&#45;based</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M275.82,-72.98C275.6,-65.59 275.52,-56.87 275.88,-49 275.89,-48.62 275.91,-48.23 275.93,-47.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="279.42,-48.17 276.65,-37.94 272.44,-47.66 279.42,-48.17"/>
+<text xml:space="preserve" text-anchor="middle" x="322.75" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> individuals reacting</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M428.88,-36C428.88,-36 372.38,-36 372.38,-36 366.38,-36 360.38,-30 360.38,-24 360.38,-24 360.38,-12 360.38,-12 360.38,-6 366.38,0 372.38,0 372.38,0 428.88,0 428.88,0 434.88,0 440.88,-6 440.88,-12 440.88,-12 440.88,-24 440.88,-24 440.88,-30 434.88,-36 428.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="400.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Monte Carlo</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M349.59,-72.73C357.4,-69.27 364.93,-65.15 371.62,-60.25 376.92,-56.37 381.61,-51.23 385.58,-45.89"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="388.49,-47.83 391.11,-37.56 382.66,-43.96 388.49,-47.83"/>
+<text xml:space="preserve" text-anchor="middle" x="430.1" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> no clock, average it</text>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M540.62,-36C540.62,-36 510.62,-36 510.62,-36 504.62,-36 498.62,-30 498.62,-24 498.62,-24 498.62,-12 498.62,-12 498.62,-6 504.62,0 510.62,0 510.62,0 540.62,0 540.62,0 546.62,0 552.62,-6 552.62,-12 552.62,-12 552.62,-24 552.62,-24 552.62,-30 546.62,-36 540.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="525.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Hybrid</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M352.11,-84.25C401.5,-79.4 460.93,-71.5 483.62,-60.25 491.31,-56.44 498.46,-50.7 504.61,-44.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="506.98,-47.3 511.29,-37.62 501.89,-42.5 506.98,-47.3"/>
+<text xml:space="preserve" text-anchor="middle" x="543.72" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> instants and flows</text>
+</g>
+</g>
+</svg>

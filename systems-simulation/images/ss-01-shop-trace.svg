@@ -1,0 +1,51 @@
+<svg role="img" width="411pt" height="377pt"
+ viewBox="0.00 0.00 411.00 377.00" xmlns="http://www.w3.org/2000/svg">
+<title>The shop question walked down the tree: with neat arrival and service patterns the mathematical model is solved by an analytical formula that gives the average wait directly, so simulation is unnecessary and would only add sampling error</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-359 393.25,-359 393.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M301.38,-341C301.38,-341 73.87,-341 73.87,-341 67.88,-341 61.88,-335 61.88,-329 61.88,-329 61.88,-317 61.88,-317 61.88,-311 67.88,-305 73.88,-305 73.88,-305 301.38,-305 301.38,-305 307.38,-305 313.38,-311 313.38,-317 313.38,-317 313.38,-329 313.38,-329 313.38,-335 307.38,-341 301.38,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="187.62" y="-317.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Question: will a second cashier cut the wait?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M313.75,-280C313.75,-280 61.5,-280 61.5,-280 55.5,-280 49.5,-274 49.5,-268 49.5,-268 49.5,-256 49.5,-256 49.5,-250 55.5,-244 61.5,-244 61.5,-244 313.75,-244 313.75,-244 319.75,-244 325.75,-250 325.75,-256 325.75,-256 325.75,-268 325.75,-268 325.75,-274 319.75,-280 313.75,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="187.62" y="-256.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Actual system: hire and measure, slow and costly</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.62,-304.62C187.62,-300.57 187.62,-296.16 187.62,-291.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.13,-291.98 187.63,-281.98 184.13,-291.98 191.13,-291.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M340.75,-219C340.75,-219 34.5,-219 34.5,-219 28.5,-219 22.5,-213 22.5,-207 22.5,-207 22.5,-195 22.5,-195 22.5,-189 28.5,-183 34.5,-183 34.5,-183 340.75,-183 340.75,-183 346.75,-183 352.75,-189 352.75,-195 352.75,-195 352.75,-207 352.75,-207 352.75,-213 346.75,-219 340.75,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="187.62" y="-195.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Physical model: a scale shop shows layout, not waiting time</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.62,-243.62C187.62,-239.57 187.62,-235.16 187.62,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.13,-230.98 187.63,-220.98 184.13,-230.98 191.13,-230.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M304,-158C304,-158 71.25,-158 71.25,-158 65.25,-158 59.25,-152 59.25,-146 59.25,-146 59.25,-134 59.25,-134 59.25,-128 65.25,-122 71.25,-122 71.25,-122 304,-122 304,-122 310,-122 316,-128 316,-134 316,-134 316,-146 316,-146 316,-152 310,-158 304,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="187.62" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Mathematical model: arrival and service rates</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.62,-182.62C187.62,-178.57 187.62,-174.16 187.62,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.13,-169.98 187.63,-159.98 184.13,-169.98 191.13,-169.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="2" d="M363.25,-97C363.25,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 363.25,-61 363.25,-61 369.25,-61 375.25,-67 375.25,-73 375.25,-73 375.25,-85 375.25,-85 375.25,-91 369.25,-97 363.25,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="187.62" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Analytical solution: neat patterns, the formula gives the average wait</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.62,-121.62C187.62,-117.76 187.62,-113.57 187.62,-109.38"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.13,-109.39 187.63,-99.39 184.13,-109.39 191.13,-109.39"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M335.88,-36C335.88,-36 39.38,-36 39.38,-36 33.38,-36 27.38,-30 27.38,-24 27.38,-24 27.38,-12 27.38,-12 27.38,-6 33.38,0 39.38,0 39.38,0 335.88,0 335.88,0 341.88,0 347.88,-6 347.88,-12 347.88,-12 347.88,-24 347.88,-24 347.88,-30 341.88,-36 335.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="187.62" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Simulation: unnecessary here, it only adds sampling error</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.62,-60.3C187.62,-56.26 187.62,-51.87 187.62,-47.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.13,-47.8 187.63,-37.8 184.13,-47.8 191.13,-47.8"/>
+</g>
+</g>
+</svg>

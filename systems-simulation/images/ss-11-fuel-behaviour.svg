@@ -1,0 +1,38 @@
+<svg role="img" width="531pt" height="145pt"
+ viewBox="0.00 0.00 531.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three impatient drivers at a fuel station: a driver who sees six cars and drives past has balked, a driver who waits ten minutes and then leaves has reneged, and a driver who moves to the next pump shorter line has jockeyed</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 512.62,-127.25 512.62,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M311.75,-109.25C311.75,-109.25 152.5,-109.25 152.5,-109.25 146.5,-109.25 140.5,-103.25 140.5,-97.25 140.5,-97.25 140.5,-85.25 140.5,-85.25 140.5,-79.25 146.5,-73.25 152.5,-73.25 152.5,-73.25 311.75,-73.25 311.75,-73.25 317.75,-73.25 323.75,-79.25 323.75,-85.25 323.75,-85.25 323.75,-97.25 323.75,-97.25 323.75,-103.25 317.75,-109.25 311.75,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="232.12" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">A driver reaches the fuel station</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M108.25,-36C108.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 108.25,0 108.25,0 114.25,0 120.25,-6 120.25,-12 120.25,-12 120.25,-24 120.25,-24 120.25,-30 114.25,-36 108.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="60.12" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Balking: drives past</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.2,-73.44C128.93,-69.84 117.8,-65.49 107.62,-60.25 99.43,-56.03 91.48,-50.11 84.5,-44.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="87.08,-41.69 77.35,-37.5 82.34,-46.84 87.08,-41.69"/>
+<text xml:space="preserve" text-anchor="middle" x="166.88" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> line too long: never joins</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M306.88,-36C306.88,-36 157.38,-36 157.38,-36 151.38,-36 145.38,-30 145.38,-24 145.38,-24 145.38,-12 145.38,-12 145.38,-6 151.38,0 157.38,0 157.38,0 306.88,0 306.88,0 312.88,0 318.88,-6 318.88,-12 318.88,-12 318.88,-24 318.88,-24 318.88,-30 312.88,-36 306.88,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="232.12" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Reneging: gives up in the line</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.12,-73C232.12,-65.5 232.12,-56.5 232.12,-48.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="235.63,-48.1 232.13,-38.1 228.63,-48.1 235.63,-48.1"/>
+<text xml:space="preserve" text-anchor="middle" x="292.88" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> joins, then leaves waiting</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M482.62,-36C482.62,-36 355.62,-36 355.62,-36 349.62,-36 343.62,-30 343.62,-24 343.62,-24 343.62,-12 343.62,-12 343.62,-6 349.62,0 355.62,0 355.62,0 482.62,0 482.62,0 488.62,0 494.62,-6 494.62,-12 494.62,-12 494.62,-24 494.62,-24 494.62,-30 488.62,-36 482.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Jockeying: switches lines</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M324.08,-73.18C336.44,-69.6 348.77,-65.32 360.12,-60.25 370.1,-55.79 380.14,-49.57 389.03,-43.31"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="390.98,-46.22 396.97,-37.48 386.84,-40.58 390.98,-46.22"/>
+<text xml:space="preserve" text-anchor="middle" x="435.04" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> moves to a shorter line</text>
+</g>
+</g>
+</svg>

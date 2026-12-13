@@ -1,0 +1,32 @@
+<svg role="img" width="409pt" height="143pt"
+ viewBox="0.00 0.00 409.00 143.00" xmlns="http://www.w3.org/2000/svg">
+<title>The two GPSS/H resource kinds: a facility is one unit captured with SEIZE and freed with RELEASE, while a storage is a capacity of identical parallel units taken with ENTER and freed with LEAVE, such as four repair bays, where a fifth transaction must wait</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 125.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-125.25 390.5,-125.25 390.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M218.12,-107.25C218.12,-107.25 109.88,-107.25 109.88,-107.25 103.88,-107.25 97.88,-101.25 97.88,-95.25 97.88,-95.25 97.88,-83.25 97.88,-83.25 97.88,-77.25 103.88,-71.25 109.88,-71.25 109.88,-71.25 218.12,-71.25 218.12,-71.25 224.12,-71.25 230.12,-77.25 230.12,-83.25 230.12,-83.25 230.12,-95.25 230.12,-95.25 230.12,-101.25 224.12,-107.25 218.12,-107.25"/>
+<text xml:space="preserve" text-anchor="middle" x="164" y="-90.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Transactions compete</text>
+<text xml:space="preserve" text-anchor="middle" x="164" y="-77.85" font-family="Helvetica,Arial,sans-serif" font-size="12.00">for resources</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M118,-46.25C118,-46.25 12,-46.25 12,-46.25 6,-46.25 0,-40.25 0,-34.25 0,-34.25 0,-12 0,-12 0,-6 6,0 12,0 12,0 118,0 118,0 124,0 130,-6 130,-12 130,-12 130,-34.25 130,-34.25 130,-40.25 124,-46.25 118,-46.25"/>
+<text xml:space="preserve" text-anchor="middle" x="65" y="-30.85" font-family="Helvetica,Arial,sans-serif" font-size="12.00">FACILITY: one drill</text>
+<text xml:space="preserve" text-anchor="middle" x="65" y="-18.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">SEIZE it, RELEASE it</text>
+<text xml:space="preserve" text-anchor="middle" x="65" y="-5.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">capacity 1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M136.95,-70.73C128.45,-65.22 118.83,-58.99 109.46,-52.92"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="111.4,-50.01 101.1,-47.51 107.59,-55.88 111.4,-50.01"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M360.5,-46.25C360.5,-46.25 167.5,-46.25 167.5,-46.25 161.5,-46.25 155.5,-40.25 155.5,-34.25 155.5,-34.25 155.5,-12 155.5,-12 155.5,-6 161.5,0 167.5,0 167.5,0 360.5,0 360.5,0 366.5,0 372.5,-6 372.5,-12 372.5,-12 372.5,-34.25 372.5,-34.25 372.5,-40.25 366.5,-46.25 360.5,-46.25"/>
+<text xml:space="preserve" text-anchor="middle" x="264" y="-30.85" font-family="Helvetica,Arial,sans-serif" font-size="12.00">STORAGE: repair bays</text>
+<text xml:space="preserve" text-anchor="middle" x="264" y="-18.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ENTER takes one unit, LEAVE frees it</text>
+<text xml:space="preserve" text-anchor="middle" x="264" y="-5.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">capacity 4</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M191.33,-70.73C200,-65.17 209.83,-58.86 219.39,-52.73"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.01,-55.85 227.54,-47.5 217.23,-49.96 221.01,-55.85"/>
+</g>
+</g>
+</svg>

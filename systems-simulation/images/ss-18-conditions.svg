@@ -1,0 +1,29 @@
+<svg role="img" width="378pt" height="145pt"
+ viewBox="0.00 0.00 378.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>A mixed generator with modulus 32, multiplier 5 and increment 6 checked against the longest-period rules: the multiplier passes but increment 6 shares a factor with 32, so from seed 1 the period is only 16 instead of the maximum 32</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 359.79,-127.25 359.79,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M221.62,-109.25C221.62,-109.25 94.62,-109.25 94.62,-109.25 88.62,-109.25 82.62,-103.25 82.62,-97.25 82.62,-97.25 82.62,-85.25 82.62,-85.25 82.62,-79.25 88.62,-73.25 94.62,-73.25 94.62,-73.25 221.62,-73.25 221.62,-73.25 227.62,-73.25 233.62,-79.25 233.62,-85.25 233.62,-85.25 233.62,-97.25 233.62,-97.25 233.62,-103.25 227.62,-109.25 221.62,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="158.12" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Mixed m = 32, a = 5, c = 6</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M126.25,-36C126.25,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 126.25,0 126.25,0 132.25,0 138.25,-6 138.25,-12 138.25,-12 138.25,-24 138.25,-24 138.25,-30 132.25,-36 126.25,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="69.12" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Coprime condition fails</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M82.06,-73.33C76.81,-69.76 72.12,-65.45 68.38,-60.25 65.72,-56.56 64.43,-52.17 63.98,-47.65"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="67.47,-48.09 64.29,-37.98 60.47,-47.86 67.47,-48.09"/>
+<text xml:space="preserve" text-anchor="middle" x="142.25" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> c = 6 shares a factor 2 with 32</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M312.12,-36C312.12,-36 182.12,-36 182.12,-36 176.12,-36 170.12,-30 170.12,-24 170.12,-24 170.12,-12 170.12,-12 170.12,-6 176.12,0 182.12,0 182.12,0 312.12,0 312.12,0 318.12,0 324.12,-6 324.12,-12 324.12,-12 324.12,-24 324.12,-24 324.12,-30 318.12,-36 312.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="247.12" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Period 16 of a possible 32</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M199.84,-72.79C206.31,-69.15 212.65,-64.96 218.12,-60.25 222.93,-56.11 227.35,-51 231.2,-45.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="233.91,-48.06 236.64,-37.82 228.12,-44.12 233.91,-48.06"/>
+<text xml:space="preserve" text-anchor="middle" x="285.16" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> a = 5 = 1 + 4x1 passes</text>
+</g>
+</g>
+</svg>

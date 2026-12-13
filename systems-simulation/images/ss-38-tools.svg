@@ -1,0 +1,38 @@
+<svg role="img" width="468pt" height="145pt"
+ viewBox="0.00 0.00 468.00 145.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing Arena analysis tools by job: fitting distributions to data is the Input Analyzer job, running and comparing named scenarios such as one, two and three tellers is the Process Analyzer, and searching automatically for the best design configuration is OptQuest</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 127.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-127.25 449.59,-127.25 449.59,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M256.88,-109.25C256.88,-109.25 108.88,-109.25 108.88,-109.25 102.88,-109.25 96.88,-103.25 96.88,-97.25 96.88,-97.25 96.88,-85.25 96.88,-85.25 96.88,-79.25 102.88,-73.25 108.88,-73.25 108.88,-73.25 256.88,-73.25 256.88,-73.25 262.88,-73.25 268.88,-79.25 268.88,-85.25 268.88,-85.25 268.88,-97.25 268.88,-97.25 268.88,-103.25 262.88,-109.25 256.88,-109.25"/>
+<text xml:space="preserve" text-anchor="middle" x="182.88" y="-86.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Which Arena tool for this job?</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M79.75,-36C79.75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 79.75,0 79.75,0 85.75,0 91.75,-6 91.75,-12 91.75,-12 91.75,-24 91.75,-24 91.75,-30 85.75,-36 79.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="45.88" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Input Analyzer</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.29,-75.71C86.37,-71.73 76.88,-66.68 68.62,-60.25 63.91,-56.57 60.03,-51.63 56.89,-46.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="60.13,-45.09 52.45,-37.8 53.91,-48.29 60.13,-45.09"/>
+<text xml:space="preserve" text-anchor="middle" x="122.25" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> fit distributions to data</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M225.38,-36C225.38,-36 140.38,-36 140.38,-36 134.38,-36 128.38,-30 128.38,-24 128.38,-24 128.38,-12 128.38,-12 128.38,-6 134.38,0 140.38,0 140.38,0 225.38,0 225.38,0 231.38,0 237.38,-6 237.38,-12 237.38,-12 237.38,-24 237.38,-24 237.38,-30 231.38,-36 225.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="182.88" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Process Analyzer</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M182.54,-72.8C182.47,-68.69 182.41,-64.31 182.38,-60.25 182.34,-56.19 182.35,-51.9 182.38,-47.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="185.87,-47.81 182.49,-37.77 178.88,-47.73 185.87,-47.81"/>
+<text xml:space="preserve" text-anchor="middle" x="237.12" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> compare 1, 2, 3 tellers</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M344.38,-36C344.38,-36 301.38,-36 301.38,-36 295.38,-36 289.38,-30 289.38,-24 289.38,-24 289.38,-12 289.38,-12 289.38,-6 295.38,0 301.38,0 301.38,0 344.38,0 344.38,0 350.38,0 356.38,-6 356.38,-12 356.38,-12 356.38,-24 356.38,-24 356.38,-30 350.38,-36 344.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="322.88" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">OptQuest</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M269.23,-73.44C277.95,-69.86 286.35,-65.52 293.88,-60.25 299.25,-56.48 303.97,-51.38 307.95,-46.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="310.87,-47.99 313.47,-37.72 305.03,-44.12 310.87,-47.99"/>
+<text xml:space="preserve" text-anchor="middle" x="368.21" y="-49.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> search for the best design</text>
+</g>
+</g>
+</svg>

@@ -4,7 +4,7 @@ id: 96e4c1a0-0c5b-4c4b-8745-72e0c8b518c8
 
 # Types and Components of Simulation Models
 
-There are five types of simulation model, and every one is assembled from the same set of components.
+Discrete, continuous, or a crowd of agents? There are five types of simulation model, built from the same components.
 
 ## Before you start
 <!-- bite: 2d964f8e-647f-41b8-a1f2-c8a49fdd55dc -->
@@ -21,6 +21,22 @@ After this lesson you will be able to:
 <!-- bite: 37f9cfe2-bb27-441a-9e58-590177f3f65c -->
 
 Lessons 03 to 05 were about systems and models in general. From here on the focus is simulation models specifically, the ones you run over time on a computer. This lesson is the map of what kinds exist and what they are made of. Part 2 of the course (SSG 517) mostly uses one type, discrete-event simulation, so that one gets the most space later.
+
+## Think of it like this
+<!-- bite: ed7cadda-5321-4bac-8dfe-68e7fb226588 -->
+
+Think of watching a junction three ways. You can count the cars that arrive and leave, event by event, and know the queue length at every moment. You can also watch the river under the bridge and note how smoothly its level rises. And you can watch the drivers themselves, each deciding to brake, overtake or give way, and see a jam form from their choices.
+
+Those are three different models of traffic, and none is the "real" one. Each keeps a different thing: the events, the smooth flow, or the individuals. **Where the analogy stops working.** One system can need all three at once, which is why the fifth type in this lesson, hybrid, exists.
+
+## Terms used in simulation models
+<!-- bite: 57311664-65f5-456c-8167-48c3b6463dce -->
+
+1. **Discrete-event model:** This is a model in which the system changes only at specific moments, such as a customer arriving or a machine breaking.
+2. **Continuous model:** This is a model in which quantities change smoothly with time, described by differential equations.
+3. **Agent-based model:** This is a model of many autonomous agents, each following its own rules and reacting to the others and its surroundings.
+4. **Monte Carlo model:** This is repeated random sampling to get a numerical answer, usually where time does not matter.
+5. **Hybrid model:** This is a mix of the other types, for a system with both discrete and continuous parts.
 
 ## The five types
 <!-- bite: ee50be98-13c9-4728-8dac-4dfeb5d01b61 -->
@@ -64,7 +80,7 @@ The last four components say how the model is judged and how it runs.
 
 The model also needs a **boundary**: what is inside the system, and what is outside in its environment.
 
-## Example: a clinic, in components
+## Worked example 1: a clinic, in components
 <!-- bite: 11290442-64bc-4e0b-aa47-357506c2e43f -->
 
 A small clinic, described with the list:
@@ -82,6 +98,50 @@ A small clinic, described with the list:
 | Performance measures | Average wait, doctor utilisation |
 | Boundary | Inside: reception to exit. Outside: the pharmacy down the road |
 
+## Seeing worked example 1
+<!-- bite: 5f243a6f-4688-4156-9b59-afbc0edcfe8c -->
+
+![A clinic as a simulation model: a patient arrives with attributes such as age and illness, waits in the waiting room queue, is consulted by the doctor resource, then leaves under a rule serving emergencies first, judged by average wait and doctor utilisation.](images/ss-06-clinic-flow.svg)
+
+## Worked example 2: choosing the type for three systems
+<!-- bite: 8558ccb6-4526-4bfb-ab7d-6698900013a4 -->
+
+**Setup.** Use the choosing questions from the lesson on three systems: a dam's water level, a bank queue, and flu spreading through a town.
+
+1. **Dam level:** the level flows smoothly with no instants to list. **Continuous.** A discrete-event model would have nothing to jump between.
+2. **Bank queue:** everything that matters happens at arrivals, service starts and departures. **Discrete-event.**
+
+## Worked example 2 continued: the crowd case
+<!-- bite: a7bd30ce-cffa-4720-a4a0-43a2d6ff980b -->
+
+3. **Flu in a town:** each person meets others, may get infected, and reacts to them. The interesting behaviour comes from individuals interacting. **Agent-based.**
+
+The rule behind all three: ask what changes, and how, then pick the type that changes that way. Software comes after, never before.
+
+## Seeing worked example 2
+<!-- bite: fdbad719-1bd5-4a96-955c-cb6c218c175f -->
+
+![Choosing a simulation model type by what changes and how: changes at instants with queues are discrete-event, smooth flows are continuous, many individuals reacting are agent-based, uncertainty with no clock is Monte Carlo, and both together are hybrid.](images/ss-06-choose-type.svg)
+
+## Worked example 3: a supermarket checkout, in components
+<!-- bite: 2641b063-524b-4373-a26b-6148d587ff22 -->
+
+**Setup.** Fill the components list for supermarket checkouts, where the question is whether another till should open at peak time.
+
+1. **Entities and attributes:** shoppers, each with a basket size.
+2. **Resources and queues:** tills as resources, with a line held at each till.
+
+## Worked example 3 continued: activity, logic and measures
+<!-- bite: c89c90eb-eb11-4d36-af21-fe850d78d4dd -->
+
+3. **Activity and events:** scanning and payment last for a time; shopper arrives and shopper leaves are its instants.
+4. **Logic, boundary and measures:** serve each line in order, inside the boundary from entrance to exit; judge by average waiting time and till utilisation.
+
+## Seeing worked example 3
+<!-- bite: 915805bb-a9f1-43d5-a5a4-d02e819793ba -->
+
+![A supermarket checkout as a simulation model: a shopper arrives with a basket, waits in a till line, is served by the till resource, then leaves, judged by the average wait and till utilisation.](images/ss-06-supermarket-flow.svg)
+
 ## Tools
 <!-- bite: 3d3a8457-0aa7-4631-9e51-8118cb9950b9 -->
 
@@ -93,8 +153,18 @@ Common tools for building and running simulation models: **Arena**, **AnyLogic**
 1. **Using discrete-event for everything.** A dam's water level is continuous; an epidemic driven by individual contacts may need agent-based.
 2. **Forgetting resources and queues.** In a queueing model they are where the waiting happens.
 3. **No boundary.** Without one, the model keeps growing.
+4. **Choosing the type by software habit.** The type follows how the system changes; the software is chosen afterwards to match.
+5. **Leaving out the performance measures.** Without them there are no numbers to judge one alternative against another.
+6. **Reaching for hybrid by default.** Mixing types is for systems with both kinds of change, not a shortcut around choosing.
 
 We know what a simulation model is made of. Next lesson is about the *process* of a simulation study: the twelve steps from stating the problem to putting the answer into practice.
+
+## Limits: five ideal types, one messy world
+<!-- bite: 103b2c88-4d60-4aea-a9a7-66ecd1bb42ed -->
+
+- **Real systems mix the types.** A hospital has discrete patients, continuous drug levels and reacting staff in one building, so a pure type may be only an approximation.
+- **The components list does not choose for you.** It names the parts every model needs, but the purpose still decides which parts matter and how much detail they get.
+- **The boundary excludes effects.** Putting the pharmacy outside the clinic boundary, as in worked example 1, means its queues cannot explain the clinic's results.
 
 ## Check your understanding
 <!-- bite: a2c327d0-a764-4fbf-8d53-c4559e423350 -->
@@ -161,6 +231,57 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 82f3ccb3-1bd1-4bc7-a0a1-5c47d903af4c -->
+
+Choose from the case itself before you open the answer.
+
+1. <!-- q: mcq id="77a14092" -->
+   A warehouse study asks how long forklifts wait when parts arrive at a packing station. Forklift arrivals, service starts and departures are the whole story. Which type fits?
+
+   - [x] Discrete-event
+   - [ ] Continuous
+   - [ ] Agent-based
+   - [ ] Monte Carlo
+
+   <details><summary>Answer</summary>
+
+   Discrete-event. The system changes at instants — a forklift arrives, packing starts, packing ends — and between them nothing changes.
+
+   </details>
+
+2. <!-- q: mcq id="c0d1546c" -->
+   A chemical reactor's concentration rises smoothly as reagents are fed in, and the question is about the level over time. Which type fits?
+
+   - [ ] Discrete-event
+   - [x] Continuous
+   - [ ] Agent-based
+   - [ ] Monte Carlo
+
+   <details><summary>Answer</summary>
+
+   Continuous. Concentration flows smoothly with time and is described by differential equations, with no instants to jump between.
+
+   </details>
+
+3. <!-- q: gap id="26de9fea" answers="agent-based;Monte Carlo" -->
+   Traders in a market each react to the prices the others set, so that model is ___. Estimating next year's total claims by sampling them thousands of times, with no clock, is a ___ model.
+
+   <details><summary>Answer</summary>
+
+   Agent-based, then Monte Carlo. The market behaviour comes from individuals reacting; the claims estimate averages random sampling with no role for time.
+
+   </details>
+
+4. <!-- q: open id="103b1608" -->
+   For a library loan desk, name the entities, one resource, one queue, one activity and two performance measures.
+
+   <details><summary>Answer</summary>
+
+   Entities: borrowers. Resource: the loan desk staff (or the desk itself). Queue: the line of borrowers waiting to borrow or return. Activity: issuing or returning a book. Performance measures: average waiting time at the desk, and desk utilisation (or books issued per hour as a throughput).
+
+   </details>
+
 ## Before moving on
 <!-- bite: 1496d764-8dab-4f63-adf6-5c9de43874ef -->
 
@@ -169,6 +290,7 @@ You can name the five types of simulation model, choose between them, and list t
 ## Related
 <!-- bite: 05da7ebc-4494-40c4-8abf-839059fec633 -->
 
+- Previous: [[systems-simulation/05-modelling-2|05 — Modelling 2]] — mathematical models built from balance equations and constitutive relations.
 - [[systems-simulation/index|Systems simulation map]]
 
 ## About this lesson
@@ -179,3 +301,5 @@ You can name the five types of simulation model, choose between them, and list t
 **Where it sits:** lesson 06 of 38, the end of part 1 (systems and models).
 
 **Source:** the author's own SSG 418 and SSG 517 study notes, section 1 and the class 1 review. The clinic and car wash examples are added for this lesson.
+
+Brought to standard on 2026-12-13: a question opening line, an everyday-picture bite and a numbered terms list, three traced worked examples (a clinic filled in with components, the type chosen for a dam, a bank queue and flu, and a supermarket checkout filled in with components) each pictured from `scripts/diagrams/systems_simulation.py`, pitfalls extended from three to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.

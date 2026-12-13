@@ -1,0 +1,66 @@
+<svg role="img" width="217pt" height="438pt"
+ viewBox="0.00 0.00 217.00 438.00" xmlns="http://www.w3.org/2000/svg">
+<title>The heart of a single-server queue in GPSS/H: a transaction is generated, joins the named queue so waiting is counted, seizes the facility, departs the queue so waiting stops, advances through the service time, releases the facility, and terminates</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 420)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-420 199,-420 199,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M133,-402C133,-402 48,-402 48,-402 42,-402 36,-396 36,-390 36,-390 36,-378 36,-378 36,-372 42,-366 48,-366 48,-366 133,-366 133,-366 139,-366 145,-372 145,-378 145,-378 145,-390 145,-390 145,-396 139,-402 133,-402"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-385.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">GENERATE</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-372.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">casting is created</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M139.75,-341C139.75,-341 41.25,-341 41.25,-341 35.25,-341 29.25,-335 29.25,-329 29.25,-329 29.25,-317 29.25,-317 29.25,-311 35.25,-305 41.25,-305 41.25,-305 139.75,-305 139.75,-305 145.75,-305 151.75,-311 151.75,-317 151.75,-317 151.75,-329 151.75,-329 151.75,-335 145.75,-341 139.75,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-324.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">QUEUE DRILLQUE</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-311.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">wait counting starts</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.5,-365.62C90.5,-361.57 90.5,-357.16 90.5,-352.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="94,-352.98 90.5,-342.98 87,-352.98 94,-352.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M169,-280C169,-280 12,-280 12,-280 6,-280 0,-274 0,-268 0,-268 0,-256 0,-256 0,-250 6,-244 12,-244 12,-244 169,-244 169,-244 175,-244 181,-250 181,-256 181,-256 181,-268 181,-268 181,-274 175,-280 169,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-263.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">SEIZE DRILL</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-250.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">capture the server (wait if busy)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.5,-304.62C90.5,-300.57 90.5,-296.16 90.5,-291.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="94,-291.98 90.5,-281.98 87,-291.98 94,-291.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" d="M141.62,-219C141.62,-219 39.38,-219 39.38,-219 33.38,-219 27.38,-213 27.38,-207 27.38,-207 27.38,-195 27.38,-195 27.38,-189 33.38,-183 39.38,-183 39.38,-183 141.62,-183 141.62,-183 147.62,-183 153.62,-189 153.62,-195 153.62,-195 153.62,-207 153.62,-207 153.62,-213 147.62,-219 141.62,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-202.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">DEPART DRILLQUE</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-189.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">wait counting stops</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.5,-243.62C90.5,-239.57 90.5,-235.16 90.5,-230.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="94,-230.98 90.5,-220.98 87,-230.98 94,-230.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M133.75,-158C133.75,-158 47.25,-158 47.25,-158 41.25,-158 35.25,-152 35.25,-146 35.25,-146 35.25,-134 35.25,-134 35.25,-128 41.25,-122 47.25,-122 47.25,-122 133.75,-122 133.75,-122 139.75,-122 145.75,-128 145.75,-134 145.75,-134 145.75,-146 145.75,-146 145.75,-152 139.75,-158 133.75,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-141.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ADVANCE 13.5,3</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-128.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the service itself</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.5,-182.62C90.5,-178.57 90.5,-174.16 90.5,-169.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="94,-169.98 90.5,-159.98 87,-169.98 94,-169.98"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M132.62,-97C132.62,-97 48.38,-97 48.38,-97 42.38,-97 36.38,-91 36.38,-85 36.38,-85 36.38,-73 36.38,-73 36.38,-67 42.38,-61 48.38,-61 48.38,-61 132.62,-61 132.62,-61 138.62,-61 144.62,-67 144.62,-73 144.62,-73 144.62,-85 144.62,-85 144.62,-91 138.62,-97 132.62,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-80.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">RELEASE DRILL</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-67.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">free the server</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.5,-121.62C90.5,-117.57 90.5,-113.16 90.5,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="94,-108.98 90.5,-98.98 87,-108.98 94,-108.98"/>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M125.12,-36C125.12,-36 55.88,-36 55.88,-36 49.88,-36 43.88,-30 43.88,-24 43.88,-24 43.88,-12 43.88,-12 43.88,-6 49.88,0 55.88,0 55.88,0 125.12,0 125.12,0 131.12,0 137.12,-6 137.12,-12 137.12,-12 137.12,-24 137.12,-24 137.12,-30 131.12,-36 125.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">TERMINATE 1</text>
+<text xml:space="preserve" text-anchor="middle" x="90.5" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">casting leaves</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M90.5,-60.62C90.5,-56.57 90.5,-52.16 90.5,-47.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="94,-47.98 90.5,-37.98 87,-47.98 94,-47.98"/>
+</g>
+</g>
+</svg>

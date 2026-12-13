@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" width="540" height="260" role="img">
+<title>An aircraft modelled as a particle: a single point with mass m follows the flight path curve, which is enough when only fuel use along the path is wanted</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="500.0" height="170.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<path d="M 70 170 L 79 159 L 88 149 L 97 139 L 106 129 L 115 120 L 124 112 L 133 104 L 142 97 L 151 90 L 160 84 L 169 79 L 178 74 L 187 70 L 196 66 L 205 63 L 214 60 L 223 58 L 232 57 L 241 56 L 250 55 L 259 56 L 268 57 L 277 58 L 286 60 L 295 63 L 304 66 L 313 70 L 322 74 L 331 79 L 340 84 L 349 90 L 358 97 L 367 104 L 376 112 L 385 120 L 394 129 L 403 139 L 412 149 L 421 159 L 430 170" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
+<circle cx="250.0" cy="55.0" r="9" fill="#dc2626" stroke="#1f2933"/>
+<text x="250.0" y="38.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">one point with mass m</text>
+<text x="270.0" y="215.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Follow the flight path only, for fuel use</text>
+</svg>

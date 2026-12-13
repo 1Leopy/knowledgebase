@@ -1,0 +1,39 @@
+<svg role="img" width="272pt" height="267pt"
+ viewBox="0.00 0.00 272.00 267.00" xmlns="http://www.w3.org/2000/svg">
+<title>A hierarchical block opened up: the Queue+Server block used as one tile on the diagram contains a queue sub-block feeding a server sub-block that seizes a resource, delays and releases, with the entity source outside its entrance and the sink outside its exit</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 248.75)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-248.75 254,-248.75 254,18 -18,18"/>
+<g id="clust1" class="cluster">
+<path fill="white" stroke="#9ca3af" stroke-dasharray="5,2" d="M20,-53C20,-53 216,-53 216,-53 222,-53 228,-59 228,-65 228,-65 228,-174.75 228,-174.75 228,-180.75 222,-186.75 216,-186.75 216,-186.75 20,-186.75 20,-186.75 14,-186.75 8,-180.75 8,-174.75 8,-174.75 8,-65 8,-65 8,-59 14,-53 20,-53"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Queue+Server: one hierarchical block</text>
+</g>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M151.5,-158C151.5,-158 84.5,-158 84.5,-158 78.5,-158 72.5,-152 72.5,-146 72.5,-146 72.5,-134 72.5,-134 72.5,-128 78.5,-122 84.5,-122 84.5,-122 151.5,-122 151.5,-122 157.5,-122 163.5,-128 163.5,-134 163.5,-134 163.5,-146 163.5,-146 163.5,-152 157.5,-158 151.5,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-134.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">inside: Queue</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M208.12,-97C208.12,-97 27.88,-97 27.88,-97 21.88,-97 15.87,-91 15.87,-85 15.87,-85 15.87,-73 15.87,-73 15.87,-67 21.87,-61 27.87,-61 27.87,-61 208.12,-61 208.12,-61 214.12,-61 220.12,-67 220.12,-73 220.12,-73 220.12,-85 220.12,-85 220.12,-91 214.12,-97 208.12,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-73.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">inside: Server (seize&#45;delay&#45;release)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M118,-121.62C118,-117.57 118,-113.16 118,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121.5,-108.98 118,-98.98 114.5,-108.98 121.5,-108.98"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M149.62,-36C149.62,-36 86.38,-36 86.38,-36 80.38,-36 74.38,-30 74.38,-24 74.38,-24 74.38,-12 74.38,-12 74.38,-6 80.38,0 86.38,0 86.38,0 149.62,0 149.62,0 155.62,0 161.62,-6 161.62,-12 161.62,-12 161.62,-24 161.62,-24 161.62,-30 155.62,-36 149.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Outside: Sink</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M118,-60.62C118,-56.57 118,-52.16 118,-47.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121.5,-47.98 118,-37.98 114.5,-47.98 121.5,-47.98"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M172.5,-230.75C172.5,-230.75 63.5,-230.75 63.5,-230.75 57.5,-230.75 51.5,-224.75 51.5,-218.75 51.5,-218.75 51.5,-206.75 51.5,-206.75 51.5,-200.75 57.5,-194.75 63.5,-194.75 63.5,-194.75 172.5,-194.75 172.5,-194.75 178.5,-194.75 184.5,-200.75 184.5,-206.75 184.5,-206.75 184.5,-218.75 184.5,-218.75 184.5,-224.75 178.5,-230.75 172.5,-230.75"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-207.72" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Outside: Entity source</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M118,-194.26C118,-186.81 118,-177.92 118,-169.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121.5,-169.8 118,-159.8 114.5,-169.8 121.5,-169.8"/>
+</g>
+</g>
+</svg>

@@ -4,7 +4,7 @@ id: 7821b634-632a-47a4-9979-11073dd7003c
 
 # Modelling 1: Why We Model and How Purpose Shapes the Model
 
-Modelling is abstracting a real system into a form you can study, and the question you are asking decides what the model must keep.
+Can we measure it, or must we model it? Modelling is abstracting a system into a form you can study, shaped by the question.
 
 ## Before you start
 <!-- bite: 2a9deb0d-e222-4b2a-8699-1befc67657fe -->
@@ -23,6 +23,23 @@ After this lesson you will be able to:
 **Modelling** is the process of abstracting a real system: organising what you know about it into a form useful for science and engineering. The word comes from the Latin for a mould or pattern.
 
 This lesson is about the thinking behind a model, before any equations. Why build one at all, what pulls a model in two directions at once, and how to pick the right kind of model for your question. Lesson 05 then builds mathematical models from physical laws.
+
+## Think of it like this
+<!-- bite: 04ff7a0d-3def-4daa-9daa-51df92554a69 -->
+
+Think of deciding how to drive across a town you do not know. A line on a map showing the route is enough to plan the journey: you do not need the height of every kerb, shop sign and parked car along the way. But the closer you get to the last street, the more detail you need, until you need the actual turning.
+
+A model works the same way. Start with the line that answers your question, and add detail only where the question needs it. **Where the analogy stops working.** A map's detail is fixed by scale, while a model's detail changes its equations and its cost: every extra detail in an aircraft model is extra physics to check and extra data to find.
+
+## Terms used in modelling
+<!-- bite: a4a9309c-ccba-4810-aef7-b51ad0722e91 -->
+
+1. **Modelling:** This is abstracting a real system into a form useful for science and engineering, organised around what you know about it.
+2. **Abstract (to):** This is taking a real system apart in your head and keeping only the features the question needs.
+3. **Simplicity:** This is how quick a model is to build, how easy to understand, and how cheap to run.
+4. **Accuracy:** This is also called faithfulness. It is how well the model behaves like the real system in more situations.
+5. **Physical model:** This is a model you can touch, such as a prototype or a scale model.
+6. **Abstract model:** This is a model held in symbols or words, such as equations, a flow chart, or a drawing.
 
 ## Why we need models
 <!-- bite: d9fa928f-0a6f-4f3b-9649-ba239961c033 -->
@@ -88,14 +105,82 @@ Different kinds of model suit different jobs.
 
 A mathematical model is hard to read like prose, but it has one meaning only and you can manipulate it, which is why simulation is built on it.
 
+## Worked example 1: fuel use, the aircraft as a particle
+<!-- bite: e5c7e327-f02c-4d4a-80c4-183db29f4d02 -->
+
+**Setup.** An engineer only wants to estimate how much fuel an aircraft uses on a flight. What must the model keep?
+
+1. **Question first:** fuel used along the route, not how the aircraft behaves in a gust.
+2. **Keep:** the flight path and the mass, as a single point moving along that path.
+3. **Leave out:** rotation, stability and wing bending. None of them changes the path enough to matter here.
+
+## Seeing worked example 1
+<!-- bite: 41492785-a037-4aef-b3ca-e31ed60932d4 -->
+
+![An aircraft modelled as a particle: a single point with mass m follows the flight path curve, which is enough when only fuel use along the path is wanted.](images/ss-04-aircraft-particle.svg)
+
+## Worked example 2: stability, the aircraft as rigid bodies
+<!-- bite: 99a5a661-0296-473e-a59a-96d4548d29d3 -->
+
+**Setup.** Now the question changes: how does the aircraft react to a small disturbance such as a gust?
+
+1. **Question first:** stability, meaning how the whole aircraft rotates and recovers. A point has no rotation to study.
+2. **Keep:** the aircraft as rigid bodies, parts that move together and keep their shape.
+3. **Leave out:** wing bending. For small gusts the shape barely changes, so the extra detail would only slow the work.
+
+## Seeing worked example 2
+<!-- bite: 7b014b2d-5844-4de1-9a32-714025dd251a -->
+
+![An aircraft modelled as a rigid body: the whole aircraft keeps its shape and rotates as a gust hits it, which is the model wanted for flight stability in small disturbances.](images/ss-04-aircraft-rigid.svg)
+
+## Worked example 3: flutter, the deformable aircraft
+<!-- bite: af692590-243a-4752-b54a-82e45fe8b9d8 -->
+
+**Setup.** The question changes again: find the critical speed at which the wings start to vibrate dangerously, the flutter speed.
+
+1. **Question first:** wing vibration. A rigid wing cannot vibrate, so the rigid model is blind to this question.
+2. **Keep:** the wings as deformable bodies that bend and vibrate.
+3. **Leave out:** everything the flutter speed does not depend on, such as the route and the fuel load along it.
+
+## Seeing worked example 3
+<!-- bite: be156c10-b082-4754-a555-0ea1855a25dd -->
+
+![An aircraft wing modelled as a deformable body: the wing bends and vibrates, drawn wavy against its straight position, which is the model wanted to find the critical flutter speed.](images/ss-04-aircraft-deformable.svg)
+
+## Worked example 4: an extra traffic lane, detail on purpose
+<!-- bite: 9793bbdc-44c2-4871-8bee-e9846c807b5d -->
+
+**Setup.** A city wants to model traffic to decide whether to add a lane on one road. The simplicity–accuracy balance decides the detail.
+
+1. **Purpose and measure first:** average journey time, with and without the lane. Without a measure, "enough detail" means nothing.
+2. **Coarse model:** traffic as flows per minute past the road. Quick to build and check, and enough for an average journey time.
+3. **Detail only where needed:** individual cars become necessary only if queues spilling back through junctions are part of the question.
+
+## Seeing worked example 4
+<!-- bite: a8718574-6f73-48b1-94ea-b6aa25db30c6 -->
+
+![A traffic lane decision traced through the simplicity and accuracy balance: fix the purpose and the journey-time measure first, start with flows per minute, move to individual cars only if junction spillback matters, and keep only the detail the question needs.](images/ss-04-traffic-detail.svg)
+
+None of the three aircraft models is "the" model; each is right for its question. The next section of the lesson sorts these model kinds into families.
+
 ## Common pitfalls
 <!-- bite: cb4130cd-caab-4097-b96e-c3c484b884e3 -->
 
 1. **Thinking more detail is always better.** Detail costs time, data and checking. Keep only what the question needs.
 2. **Picking the model before the question.** Decide the purpose first; the purpose picks the model.
 3. **Treating "model" as only equations.** Drawings, flow charts and scale prototypes are models too.
+4. **Judging a model against reality instead of the question.** A particle aircraft is not "wrong" for fuel use; it is wrong for flutter.
+5. **Adding detail everywhere.** Detail costs time, data and checking, so add it only where it can change the answer.
+6. **Forgetting the performance measure.** Without one, there is no test for whether the detail you kept is enough.
 
 So far the model is an idea. Next lesson turns it into equations: how to build a mathematical model from physical laws, and when a simple linear version is good enough.
+
+## Limits: the purpose is not a detail you can add later
+<!-- bite: 9fcef95e-9fa2-4ae8-ae7e-a28d82bd70b7 -->
+
+- **A model outside its purpose misleads.** The particle model that is perfect for fuel says nothing about stability, however accurate its path is.
+- **Detail is not free.** More faithful means more data to find, more to check, and slower runs, so accuracy has to be bought only where it matters.
+- **A physical scale model may not scale.** A small model in a wind tunnel need not behave exactly like the full-size thing in every respect.
 
 ## Check your understanding
 <!-- bite: 1b4aaafd-775c-4ef1-9474-fe65c408a25c -->
@@ -162,6 +247,57 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 46ec2331-921b-4b59-b25d-d03f3242baf2 -->
+
+Match each question to its model before you open the answer.
+
+1. <!-- q: mcq id="f4938609" -->
+   A satellite operator only needs the fuel its satellite uses to follow a planned orbit. Which aircraft-style model is enough?
+
+   - [x] A particle: one point with mass on the orbit path
+   - [ ] A system of rigid bodies
+   - [ ] A system of deformable bodies
+   - [ ] A full-size satellite built for testing
+
+   <details><summary>Answer</summary>
+
+   A particle. Fuel use along a path needs the path and the mass; rotation and flexing are detail this question does not use.
+
+   </details>
+
+2. <!-- q: mcq id="7574b82c" -->
+   An engineer must find the speed at which a drone's arms start to vibrate dangerously in flight. Which model can even show that?
+
+   - [ ] A particle on the flight path
+   - [ ] Rigid bodies that keep their shape
+   - [x] Deformable bodies whose arms bend and vibrate
+   - [ ] An English-text description of the drone
+
+   <details><summary>Answer</summary>
+
+   Deformable bodies. Vibration is bending over time, and neither a point nor a rigid shape can bend, so those models are blind to this question.
+
+   </details>
+
+3. <!-- q: open id="7c07b17f" -->
+   A hospital wants a model to decide whether its emergency department needs a fourth doctor at night. Using the lecture's list of what goes into developing a model, name the system boundary, the performance measure, and the design alternatives for this model.
+
+   <details><summary>Answer</summary>
+
+   System and boundary: patients from arrival at the department to leaving it, inside; the wards they go to afterwards, outside. Performance measure: average waiting time before treatment, or the longest wait. Design alternatives: three doctors at night against four, compared on that measure. Purpose and level of detail sit behind all three: the question is night waiting, so individual patients matter, not the hospital's whole year.
+
+   </details>
+
+4. <!-- q: gap id="9b525572" answers="physical;abstract" -->
+   A one-tenth scale submarine tested in a towing tank is a ___ model. The equations of its drag are an ___ model.
+
+   <details><summary>Answer</summary>
+
+   Physical, then abstract. The tank model can be touched; the drag equations live in symbols.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 2dd38b68-a5e7-4256-a12d-f0736411ef75 -->
 
@@ -170,6 +306,7 @@ You can say why we model, describe the simplicity–accuracy balance, and match 
 ## Related
 <!-- bite: edc3e1e8-b90a-418f-82d5-31a796ac8c13 -->
 
+- Previous: [[systems-simulation/03-systems-and-their-components|03 — Systems and Their Components]] — sorting a system into types and describing it with five components.
 - [[systems-simulation/index|Systems simulation map]]
 
 ## About this lesson
@@ -180,3 +317,5 @@ You can say why we model, describe the simplicity–accuracy balance, and match 
 **Where it sits:** lesson 04 of 38, part 1 of 2 on modelling.
 
 **Source:** the author's own SSG 418 and SSG 517 study notes, section C.
+
+Brought to standard on 2026-12-13: a question opening line, an everyday-picture bite and a numbered terms list, four traced worked examples (the aircraft as a particle, as rigid bodies and as deformable bodies, and an extra traffic lane traced through the simplicity–accuracy balance) each pictured from `scripts/diagrams/systems_simulation.py`, pitfalls extended from three to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.
