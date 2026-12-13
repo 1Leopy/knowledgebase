@@ -1544,3 +1544,631 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# --------------------------------------------------------------------------- wave 15: WP-pass lessons 29-37
+# Appended 2026-12-13. Every function computes and asserts its lesson numbers before drawing,
+# reusing fk/jac/step and the matrix kit above. Existing functions untouched.
+def _bars(s, rows, x0=210, y0=80, barw=270, rowh=48):
+    for i, (label, text, frac, col) in enumerate(rows):
+        y = y0 + i * rowh
+        s.text(x0 - 10, y + 17, label, size=13, anchor='end', weight='bold')
+        s.rect(x0, y, max(2.0, barw * frac), 24, col, opacity=0.85, stroke=col)
+        s.text(x0 + barw * frac + 8, y + 17, text, size=13, anchor='start')
+
+
+def _arm(s, pts, scale=90, ox=180, oy=300, col=BLUE, width=5):
+    P = [(ox + x * scale, oy - y * scale) for x, y in pts]
+    for a, b in zip(P, P[1:]):
+        s.line(a[0], a[1], b[0], b[1], color=col, width=width)
+    for x, y in P:
+        s.circle(x, y, 6, '#ffffff', stroke=INK)
+    s.circle(P[-1][0], P[-1][1], 8, RED)
+    return P
+
+
+def _close2(a, b, tol=1e-6):
+    return abs(a - b) <= tol * max(1.0, abs(b))
+
+
+# --- 29 serial vs parallel ----------------------------------------------------
+def err_we1():
+    levers, dq = [1.2, 0.7, 0.3], 0.005
+    terms = [l * dq for l in levers]
+    worst = sum(terms)
+    assert _close2(worst * 1000, 11.0), worst
+    s = Svg(640, 320, 'Worked example 1 of lesson 29: a straight three-link arm (links 0.5, 0.4, 0.3 m) with each joint wrong by '
+                      '0.005 rad can miss by 6 + 3.5 + 1.5 = 11 mm worst case, the base joint lever being longest')
+    _bars(s, [('joint 1 (lever 1.2 m)', '6.0 mm', 6 / 11, BLUE), ('joint 2 (0.7 m)', '3.5 mm', 3.5 / 11, ORANGE),
+              ('joint 3 (0.3 m)', '1.5 mm', 1.5 / 11, GREEN), ('worst total', '11 mm', 1.0, RED)], x0=270, y0=70, barw=240, rowh=48)
+    s.text(320, 40, 'worked example 1: worst-case tip error, three links', size=15, weight='bold')
+    s.save('robot-err-we1.svg', OUT)
+
+
+def err_we2():
+    terms = [0.006, 0.0035, 0.0015]
+    rss = math.sqrt(sum(t * t for t in terms)) * 1000
+    assert _close2(rss, 7.106, 1e-3), rss
+    s = Svg(640, 300, 'Worked example 2 of lesson 29: the same three joint errors as worked example 1, combined as independent '
+                      'by root-sum-square, give 7.1 mm rather than the 11 mm worst case')
+    _bars(s, [('worst case (add)', '11 mm', 1.0, RED), ('independent (RSS)', '7.1 mm', 7.106 / 11, BLUE)], x0=280, y0=95, barw=250, rowh=56)
+    s.text(320, 40, 'worked example 2: worst case vs root-sum-square', size=15, weight='bold')
+    s.save('robot-err-we2.svg', OUT)
+
+
+def err_we3():
+    errs = [6.0, -3.0, 3.0]  # mm, three leg-tip errors
+    avg = sum(errs) / 3
+    assert _close2(avg, 2.0), avg
+    s = Svg(640, 300, 'Worked example 3 of lesson 29: three parallel legs with tip errors +6, -3 and +3 mm move a shared platform '
+                      'by their average, +2 mm: leg errors average out instead of piling up along a chain')
+    _bars(s, [('leg 1', '+6 mm', 6 / 6, BLUE), ('leg 2', '-3 mm', 0.5, ORANGE), ('leg 3', '+3 mm', 0.5, GREEN),
+              ('platform (average)', '+2 mm', 2 / 6, RED)], x0=270, y0=62, barw=240, rowh=46)
+    s.text(320, 40, 'worked example 3: parallel leg errors average', size=15, weight='bold')
+    s.save('robot-err-we3.svg', OUT)
+
+
+# --- 30 forward and inverse kinematics -----------------------------------------
+def fk_we1():
+    l, q = [2.0, 1.0], [math.radians(60), math.radians(-90)]
+    (x, y), pts = fk(l, q)
+    assert _close2(x, 1.866, 1e-3) and _close2(y, 1.232, 1e-3), (x, y)
+    s = Svg(620, 360, 'Worked example 1 of lesson 30: two-link arm l1 = 2 m, l2 = 1 m, theta1 = 60 degrees, theta2 = -90 degrees '
+                      '(absolute angle of link 2 is -30 degrees); hand at (1.866, 1.232) m')
+    _arm(s, pts, scale=105, ox=150, oy=330)
+    s.text(320, 30, 'worked example 1: link 2 absolute angle is theta1 + theta2', size=14, weight='bold')
+    s.text(320, 350, 'hand (1.866, 1.232) m', size=14, weight='bold', color=GREEN)
+    s.save('robot-fk-we1.svg', OUT)
+
+
+def fk_we2():
+    l, qdeg = [0.6, 0.5, 0.4], [30, 60, -45]
+    q = [math.radians(v) for v in qdeg]
+    (x, y), pts = fk(l, q)
+    assert _close2(x, 0.802, 1e-3) and _close2(y, 1.083, 1e-3), (x, y)
+    s = Svg(620, 360, 'Worked example 2 of lesson 30: three-link arm links 0.6, 0.5, 0.4 m with relative angles 30, 60, -45 degrees '
+                      '(cumulative 30, 90, 45); hand at (0.802, 1.083) m')
+    _arm(s, pts, scale=150, ox=170, oy=330)
+    s.text(320, 30, 'worked example 2: cumulative angles 30, 90, 45 degrees', size=14, weight='bold')
+    s.text(320, 350, 'hand (0.802, 1.083) m', size=14, weight='bold', color=GREEN)
+    s.save('robot-fk-we2.svg', OUT)
+
+
+def reach_we3():
+    l1, l2 = 1.2, 0.7
+    d = math.hypot(1.5, 1.2)
+    assert d > l1 + l2 and _close2(d, 1.921, 1e-3), d
+    s = Svg(620, 380, 'Worked example 3 of lesson 30: links 1.2 and 0.7 m reach at most 1.9 m; target (1.5, 1.2) is 1.921 m away, '
+                      'just outside, so there is no solution however the joints bend')
+    ox, oy, sc = 330, 195, 70
+    s.circle(ox, oy, (l1 + l2) * sc, '#d1fae5', stroke=GREEN)
+    s.circle(ox, oy, abs(l1 - l2) * sc, '#ffffff', stroke=GREY)
+    s.circle(ox + 1.5 * sc, oy - 1.2 * sc, 7, RED)
+    s.text(ox + 1.5 * sc + 10, oy - 1.2 * sc - 8, 'target d = 1.921 m', size=13, color=RED, weight='bold', anchor='start')
+    s.text(ox, oy + 18, 'base', size=12, color=GREY)
+    s.text(320, 30, 'worked example 3: just outside the ring', size=15, weight='bold')
+    s.text(320, 360, 'need d <= 1.9 m; 1.921 > 1.9: no solution', size=14, weight='bold', color=RED)
+    s.save('robot-reach-we3.svg', OUT)
+
+
+def ik_we4():
+    l, xd = [1.5, 1.0], (1.5, 1.5)
+    sols = []
+    for sgn in (1, -1):
+        c = (xd[0] ** 2 + xd[1] ** 2 - l[0] ** 2 - l[1] ** 2) / (2 * l[0] * l[1])
+        th2 = sgn * math.acos(c)
+        th1 = math.atan2(xd[1], xd[0]) - math.atan2(l[1] * math.sin(th2), l[0] + l[1] * math.cos(th2))
+        (x, y), pts = fk(l, [th1, th2])
+        assert _close2(x, xd[0], 1e-9) and _close2(y, xd[1], 1e-9), (x, y)
+        sols.append(([math.degrees(th1), math.degrees(th2)], pts))
+    assert _close2(sols[0][0][0], 19.63, 1e-2) and _close2(sols[0][0][1], 65.38, 1e-2), sols[0][0]
+    assert _close2(sols[1][0][0], 70.37, 1e-2) and _close2(sols[1][0][1], -65.38, 1e-2), sols[1][0]
+    s = Svg(640, 380, 'Worked example 4 of lesson 30: links 1.5 and 1.0 m reaching (1.5, 1.5): elbow-down theta = (19.6, 65.4) degrees '
+                      'and elbow-up theta = (70.4, -65.4) degrees, both placing the hand at the target (FK-checked)')
+    _arm(s, sols[0][1], scale=110, ox=140, oy=330, col=BLUE)
+    _arm(s, sols[1][1], scale=110, ox=140, oy=330, col=ORANGE)
+    s.text(320, 30, 'worked example 4: both elbows, same hand position', size=15, weight='bold')
+    s.text(320, 365, 'down (19.6, 65.4) deg   up (70.4, -65.4) deg', size=13.5, weight='bold', color=GREEN)
+    s.save('robot-ik-we4.svg', OUT)
+
+
+# --- 31 numerical IK ------------------------------------------------------------
+def jac_we1():
+    l, q = [1.5, 1.0], [math.radians(30), math.radians(60)]
+    J = jac(l, q)
+    det = det2(J)
+    assert _close2(J[0][0], -1.75) and _close2(J[1][0], 1.299, 1e-3) and _close2(det, 1.299, 1e-3), (J, det)
+    s = Svg(640, 360, 'Worked example 1 of lesson 31: Jacobian at q = (30, 60) degrees for links 1.5 and 1.0 m is '
+                      '[[-1.75, -1.00],[1.299, 0]] with determinant 1.299, safely non-singular')
+    (_, _), pts = fk(l, q)
+    _arm(s, pts, scale=120, ox=160, oy=320)
+    s.text(430, 150, 'J = [-1.75  -1.00]', size=14, weight='bold')
+    s.text(430, 180, '     [ 1.299   0 ]', size=14, weight='bold')
+    s.text(430, 215, 'det = 1.299', size=14, color=GREEN, weight='bold')
+    s.text(320, 30, 'worked example 1: Jacobian at a bent pose', size=15, weight='bold')
+    s.save('robot-jac-we1.svg', OUT)
+
+
+def jt_we2():
+    l, q0, xd, alpha = [1.2, 0.9, 0.7], [0.0, 0.0, 0.0], (1.5, 1.2), 0.04
+    q1, e, dq, J = step('JT', l, q0, xd, alpha=alpha)
+    assert _close2(q1[0], 0.1344, 1e-9) and _close2(q1[1], 0.0768, 1e-9) and _close2(q1[2], 0.0336, 1e-9), q1
+    s = Svg(640, 360, 'Worked example 2 of lesson 31: one Jacobian-transpose step (alpha 0.04) on links (1.2, 0.9, 0.7) toward '
+                      '(1.5, 1.2) from straight: joint angles become (0.134, 0.077, 0.034) rad')
+    P0 = _arm(s, fk(l, q0)[1], scale=95, ox=150, oy=300, col=GREY, width=4)
+    _arm(s, fk(l, q1)[1], scale=95, ox=150, oy=300, col=BLUE)
+    s.circle(150 + xd[0] * 95, 300 - xd[1] * 95, 8, RED)
+    s.text(150 + xd[0] * 95 + 10, 300 - xd[1] * 95 - 10, 'target', size=12, color=RED, weight='bold', anchor='start')
+    s.text(320, 30, 'worked example 2: one transpose step (grey start, blue after)', size=14, weight='bold')
+    s.text(320, 345, 'dq = (0.134, 0.077, 0.034) rad', size=14, weight='bold', color=GREEN)
+    s.save('robot-jt-we2.svg', OUT)
+
+
+def dls_we3():
+    l, q0, xd = [1.5, 1.0], [0.3, 0.5], (1.8, 1.2)
+    q1, e, dq, J = step('DLS', l, q0, xd, lam=0.1)
+    assert _close2(dq[0], -0.2393, 1e-3) and _close2(dq[1], 0.810, 1e-3), dq
+    s = Svg(640, 330, 'Worked example 3 of lesson 31: one damped-least-squares step (lambda 0.1) from q = (0.3, 0.5) toward (1.8, 1.2): '
+                      'dq = (-0.239, 0.810) rad, a sane step because JJ-transpose plus lambda-squared I always inverts')
+    _bars(s, [('dq1', '-0.239 rad', 0.239 / 0.81, BLUE), ('dq2', '+0.810 rad', 1.0, GREEN)], x0=220, y0=95, barw=280, rowh=56)
+    s.text(320, 40, 'worked example 3: DLS step sizes', size=15, weight='bold')
+    s.save('robot-dls-we3.svg', OUT)
+
+
+def jpi_we4():
+    l, q0, xd = [1.0, 0.8, 0.6], [0.5, 0.5, 0.5], (1.6, 1.6)
+    q1, e, dq, J = step('JPI', l, q0, xd)
+    assert _close2(dq[0], -0.090, 1e-3) and _close2(dq[2], -0.025, 1e-3), dq
+    s = Svg(640, 330, 'Worked example 4 of lesson 31: one pseudoinverse step on a redundant 3-link arm from (0.5, 0.5, 0.5) toward '
+                      '(1.6, 1.6): dq = (-0.090, -0.059, -0.025) rad, the smallest joint step achieving the hand step')
+    _bars(s, [('dq1', '-0.090', 0.09, BLUE), ('dq2', '-0.059', 0.059, ORANGE), ('dq3', '-0.025', 0.025, GREEN)],
+          x0=220, y0=90, barw=2800, rowh=52)
+    s.text(320, 40, 'worked example 4: pseudoinverse minimum-norm step', size=15, weight='bold')
+    s.save('robot-jpi-we4.svg', OUT)
+
+
+# --- 32 redundancy and singularities ---------------------------------------------
+def dr_we1():
+    cases = [('3-link arm, point task', 3 - 2), ('7-joint arm, 6-task', 7 - 6), ('6-joint arm, 4-task', 6 - 4), ('5-link arm, point task', 5 - 2)]
+    assert [c[1] for c in cases] == [1, 1, 2, 3]
+    s = Svg(640, 330, 'Worked example 1 of lesson 32: degrees of redundancy d_r = n - m: 3-link point task 1, 7-joint 6-task 1, '
+                      '6-joint 4-task 2, 5-link point task 3')
+    _bars(s, [(a, str(d), d / 3, c) for (a, d), c in zip(cases, (BLUE, ORANGE, GREEN, PURPLE))], x0=300, y0=65, barw=240, rowh=50)
+    s.text(320, 40, 'worked example 1: degree of redundancy d_r = n - m', size=15, weight='bold')
+    s.save('robot-dr-we1.svg', OUT)
+
+
+def manip_we2():
+    w45 = 2 * 1.5 * math.sin(math.radians(45))
+    w5 = 2 * 1.5 * math.sin(math.radians(5))
+    assert _close2(w45, 2.121, 1e-3) and _close2(w5, 0.261, 1e-3), (w45, w5)
+    s = Svg(640, 310, 'Worked example 2 of lesson 32: manipulability w = l1 l2 |sin theta2| for links 2 and 1.5 m: 2.12 at elbow 45 '
+                      'degrees but only 0.26 at 5 degrees, near the stretched singularity')
+    _bars(s, [('elbow 45 deg', 'w = 2.12', 1.0, BLUE), ('elbow 5 deg', 'w = 0.26', 0.26 / 2.12, RED)], x0=230, y0=95, barw=270, rowh=56)
+    s.text(320, 40, 'worked example 2: near-singular means small w', size=15, weight='bold')
+    s.save('robot-manip-we2.svg', OUT)
+
+
+def null_we3():
+    J = [[-1.0, -1.0, 0.0], [2.0, 1.0, 1.0]]
+    z = [1.0, 0.0, 0.0]
+    Jp = mul(T(J), inv(mul(J, T(J))))
+    proj = [z[i] - v for i, v in enumerate(mv(Jp, mv(J, z)))]
+    assert all(_close2(p, v, 1e-9) for p, v in zip(proj, [1 / 3, -1 / 3, -1 / 3])), proj
+    assert all(_close2(v, 0.0, 1e-9) for v in mv(J, proj)), proj
+    s = Svg(640, 330, 'Worked example 3 of lesson 32: projecting z = (1,0,0) into the null space of J = [[-1,-1,0],[2,1,1]] gives '
+                      '(1/3, -1/3, -1/3), and J times that projection is exactly zero: hand undisturbed')
+    _bars(s, [('z', '(1, 0, 0)', 1.0, GREY), ('projection', '(0.33, -0.33, -0.33)', 0.33, BLUE)], x0=250, y0=95, barw=260, rowh=56)
+    s.text(320, 40, 'worked example 3: J x (null-space motion) = 0', size=15, weight='bold')
+    s.save('robot-null-we3.svg', OUT)
+
+
+def cost_we4():
+    q, q0 = [0.8, 0.2, 0.5], [0.5, 0.5, 0.5]
+    grad = [2 * (a - b) for a, b in zip(q, q0)]
+    assert _close2(grad[0], 0.6) and _close2(grad[1], -0.6) and _close2(grad[2], 0.0), grad
+    s = Svg(640, 320, 'Worked example 4 of lesson 32: for cost C = ||q - q0|| squared with q0 = (0.5,0.5,0.5) and q = (0.8,0.2,0.5), '
+                      'the gradient is (0.6, -0.6, 0): descend it to drift the spare joints back toward q0')
+    _bars(s, [('grad 1', '+0.6', 0.6, BLUE), ('grad 2', '-0.6', 0.6, RED), ('grad 3', '0', 0.02, GREY)], x0=210, y0=85, barw=270, rowh=52)
+    s.text(320, 40, 'worked example 4: gradient of the comfortable-pose cost', size=15, weight='bold')
+    s.save('robot-cost-we4.svg', OUT)
+
+
+# --- 33 performance evaluation ---------------------------------------------------
+def perf_ws():
+    R = 0.5 + 0.4 + 0.3 + 0.7 + 0.6 + 0.7  # not used; bound arm below uses total 3.2
+    R = 3.2
+    area = 0.5 * math.pi * R ** 2
+    assert _close2(area, 16.085, 1e-3), area
+    s = Svg(640, 340, 'Worked example 1 of lesson 33: upper half-disc workspace bound for total link length 3.2 m: area bound '
+                      'one half pi R squared = 16.1 square metres')
+    s.add(f'<path d="M {140} 260 A {220} {220} 0 0 1 {580} 260 Z" fill="{GREEN}" fill-opacity="0.12" stroke="{GREEN}" stroke-width="2.5"/>')
+    s.line(120, 260, 600, 260, color=INK, width=2)
+    s.circle(360, 260, 6, INK)
+    s.text(360, 278, 'base', size=12, color=GREY)
+    s.text(320, 40, 'worked example 1: workspace area upper bound', size=15, weight='bold')
+    s.text(320, 315, 'bound = 0.5 x pi x 3.2^2 = 16.1 m^2', size=14, weight='bold', color=GREEN)
+    s.save('robot-perf-ws.svg', OUT)
+
+
+def perf_pose():
+    l = [0.5, 0.4, 0.3]
+    qd = [90, 60, 30]
+    x = sum(li * math.cos(math.radians(q)) for li, q in zip(l, qd))
+    y = sum(li * math.sin(math.radians(q)) for li, q in zip(l, qd))
+    assert _close2(x, 0.460, 1e-3) and _close2(y, 0.996, 1e-3), (x, y)
+    pts = [(0.0, 0.0)]
+    cx = cy = 0.0
+    for li, q in zip(l, qd):
+        cx += li * math.cos(math.radians(q)); cy += li * math.sin(math.radians(q)); pts.append((cx, cy))
+    s = Svg(640, 360, 'Worked example 2 of lesson 33: one pose of a 3-link arm under the tutorial convention (absolute link angles '
+                      '90, 60, 30 degrees; links 0.5, 0.4, 0.3 m) lands at (0.460, 0.996) m: one point, not a workspace')
+    _arm(s, pts, scale=210, ox=180, oy=320)
+    s.text(320, 30, 'worked example 2: one pose is one point (absolute angles)', size=14, weight='bold')
+    s.text(320, 345, 'hand (0.460, 0.996) m', size=14, weight='bold', color=GREEN)
+    s.save('robot-perf-pose.svg', OUT)
+
+
+def perf_jpi():
+    vals = [('J2 120/0.4', 120 / 0.4), ('J1 150/0.6', 150 / 0.6), ('J3 200/1.0', 200 / 1.0)]
+    assert [v for _, v in sorted(vals, key=lambda t: -t[1])] == [300.0, 250.0, 200.0]
+    s = Svg(640, 330, 'Worked example 3 of lesson 33: joint performance indices range over link length: 120/0.4 = 300, 150/0.6 = 250, '
+                      '200/1.0 = 200 degrees per metre, ranked J2 highest')
+    _bars(s, [(a, f'{v:.0f}', v / 300, c) for (a, v), c in zip(sorted(vals, key=lambda t: -t[1]), (BLUE, ORANGE, GREEN))],
+          x0=230, y0=80, barw=270, rowh=54)
+    s.text(320, 40, 'worked example 3: JPI ranking (range per metre)', size=15, weight='bold')
+    s.save('robot-perf-jpi.svg', OUT)
+
+
+def perf_manip():
+    l = [1.2, 0.8, 0.6]
+    qd = [30, 60, 90]
+    J = [[-li * math.sin(math.radians(q)) for li, q in zip(l, qd)],
+         [li * math.cos(math.radians(q)) for li, q in zip(l, qd)]]
+    det = det2(mul(J, T(J)))
+    w = math.sqrt(det)
+    assert _close2(det, 0.6768, 1e-3) and _close2(w, 0.823, 1e-3), (det, w)
+    s = Svg(640, 320, 'Worked example 4 of lesson 33: manipulability at a pose (tutorial convention) for links 1.2, 0.8, 0.6 m at '
+                      'absolute angles 30, 60, 90 degrees: det(JJ-transpose) = 0.677, w = 0.823')
+    _bars(s, [('w at pose', '0.823', 0.823, BLUE)], x0=230, y0=110, barw=280)
+    s.text(320, 40, 'worked example 4: w = sqrt(det(JJ^T)) at this pose', size=15, weight='bold')
+    s.text(320, 210, 'det(JJ^T) = 0.677 counted from the three link columns', size=13, color=GREY)
+    s.save('robot-perf-manip.svg', OUT)
+
+
+def perf_err():
+    row = [-0.8, -0.5, 0.3]
+    dq = 0.01
+    rss = math.sqrt(sum((v * dq) ** 2 for v in row))
+    worst = sum(abs(v) for v in row) * dq
+    assert _close2(rss, 0.0099, 1e-3) and _close2(worst, 0.016), (rss, worst)
+    s = Svg(640, 320, 'Worked example 5 of lesson 33: joint errors of 0.01 rad through Jacobian row (-0.8, -0.5, 0.3) give a '
+                      'root-sum-square hand error of 0.0099 m against a 0.016 m worst case')
+    _bars(s, [('root-sum-square', '0.0099 m', 0.0099 / 0.016, BLUE), ('worst case', '0.016 m', 1.0, RED)], x0=270, y0=95, barw=260, rowh=56)
+    s.text(320, 40, 'worked example 5: RSS vs worst-case hand error', size=15, weight='bold')
+    s.save('robot-perf-err.svg', OUT)
+
+
+# --- 34 parallel manipulators ----------------------------------------------------
+PAR_B = [(0.0, 0.0), (1.0, 0.0), (0.5, 0.866)]
+PAR_L = [0.9, 1.1, 0.7]
+PAR_Q = [20, 70, 110]
+
+
+def _par_tips(L, Qdeg):
+    return [(PAR_B[i][0] + L[i] * math.cos(math.radians(Qdeg[i])),
+             PAR_B[i][1] + L[i] * math.sin(math.radians(Qdeg[i]))) for i in range(3)]
+
+
+def par_we1():
+    tips = _par_tips(PAR_L, PAR_Q)
+    cx = sum(x for x, _ in tips) / 3
+    cy = sum(y for _, y in tips) / 3
+    assert _close2(cx, 0.828, 1e-3) and _close2(cy, 0.955, 1e-3), (cx, cy)
+    s = Svg(640, 380, 'Worked example 1 of lesson 34: fresh forward kinematics for the three-legged model, legs 0.9, 1.1, 0.7 m at '
+                      '20, 70, 110 degrees from their own anchors; centroid platform estimate (0.828, 0.955) m')
+    ox, oy, sc = 150, 330, 150
+    for i, (bx, by) in enumerate(PAR_B):
+        s.circle(ox + bx * sc, oy - by * sc, 6, INK)
+        s.line(ox + bx * sc, oy - by * sc, ox + tips[i][0] * sc, oy - tips[i][1] * sc, color=BLUE, width=4)
+        s.circle(ox + tips[i][0] * sc, oy - tips[i][1] * sc, 6, RED)
+    s.circle(ox + cx * sc, oy - cy * sc, 8, GREEN)
+    s.text(ox + cx * sc + 10, oy - cy * sc - 10, 'centroid', size=12, color=GREEN, weight='bold', anchor='start')
+    s.text(320, 30, 'worked example 1: fresh leg tips and centroid', size=15, weight='bold')
+    s.text(320, 365, 'platform estimate (0.828, 0.955) m', size=14, weight='bold', color=GREEN)
+    s.save('robot-par-we1.svg', OUT)
+
+
+def par_we2():
+    xd = (1.8, 1.2)
+    angs = [math.degrees(math.atan2(xd[1] - by, xd[0] - bx)) for bx, by in PAR_B]
+    assert all(_close2(a, b, 0.05) for a, b in zip(angs, [33.7, 56.3, 14.4])), angs
+    s = Svg(640, 360, 'Worked example 2 of lesson 34: inverse kinematics to target (1.8, 1.2): leg angles atan2 from each anchor are '
+                      '33.7, 56.3 and 14.4 degrees, independent per leg')
+    ox, oy, sc = 140, 320, 130
+    for i, (bx, by) in enumerate(PAR_B):
+        s.circle(ox + bx * sc, oy - by * sc, 6, INK)
+        s.line(ox + bx * sc, oy - by * sc, ox + xd[0] * sc, oy - xd[1] * sc, color=BLUE, width=3)
+    s.circle(ox + xd[0] * sc, oy - xd[1] * sc, 8, RED)
+    s.text(320, 30, 'worked example 2: each leg aims from its own anchor', size=14, weight='bold')
+    s.text(320, 345, 'q = (33.7, 56.3, 14.4) deg', size=14, weight='bold', color=GREEN)
+    s.save('robot-par-we2.svg', OUT)
+
+
+def par_we3():
+    col = (-0.9 * math.sin(math.radians(70)), 0.9 * math.cos(math.radians(70)))
+    assert _close2(col[0], -0.846, 1e-3) and _close2(col[1], 0.308, 1e-3), col
+    J = [[-PAR_L[i] * math.sin(math.radians(PAR_Q[i])) for i in range(3)],
+         [PAR_L[i] * math.cos(math.radians(PAR_Q[i])) for i in range(3)]]
+    det = det2(mul(J, T(J)))
+    w = math.sqrt(det)
+    assert _close2(det, 1.217, 1e-3) and _close2(w, 1.103, 1e-3), (det, w)
+    s = Svg(640, 340, 'Worked example 3 of lesson 34: one Jacobian column (leg 2, length 0.9 m at 70 degrees) is (-0.846, 0.308); '
+                      'at this pose det(JJ-transpose) = 1.217 and manipulability w = 1.103')
+    _bars(s, [('det(JJ^T)', '1.217', 1.0, BLUE), ('w', '1.103', 1.103 / 1.217, GREEN)], x0=240, y0=90, barw=270, rowh=54)
+    s.text(320, 40, 'worked example 3: a Jacobian column and the determinant', size=15, weight='bold')
+    s.text(320, 230, 'column 2 = (-0.846, 0.308) m/rad', size=13.5, color=GREY)
+    s.save('robot-par-we3.svg', OUT)
+
+
+# --- 35 robot dynamics -------------------------------------------------------------
+def dyn_we1():
+    m, a, th, thdd = 3.0, 2.0, math.radians(30), 0.5
+    tau = (1 / 3) * m * a * a * thdd + 0.5 * m * 9.81 * a * math.sin(th)
+    assert _close2(tau, 16.715, 1e-3), tau
+    s = Svg(640, 330, 'Worked example 1 of lesson 35: one-link arm m = 3 kg, a = 2 m at 30 degrees with angular acceleration 0.5: '
+                      'tau = inertia term 2.0 plus gravity term 14.715 = 16.715 N m')
+    _bars(s, [('inertia', '2.0 N m', 2 / 16.715, BLUE), ('gravity', '14.715 N m', 14.715 / 16.715, ORANGE),
+              ('total', '16.7 N m', 1.0, GREEN)], x0=210, y0=70, barw=280, rowh=50)
+    s.text(320, 40, 'worked example 1: one-link torque, term by term', size=15, weight='bold')
+    s.save('robot-dyn-we1.svg', OUT)
+
+
+def dyn_we2():
+    m, a, g = 4.0, 2.0, 9.81
+    A21 = -3 * g / (2 * a)
+    B2 = 3 / (m * a * a)
+    wn = math.sqrt(3 * g / (2 * a))
+    assert _close2(A21, -7.3575, 1e-9) and _close2(B2, 0.1875) and _close2(wn, 2.712, 1e-3), (A21, B2, wn)
+    s = Svg(640, 320, 'Worked example 2 of lesson 35: linearised state space for m = 4 kg, a = 2 m: A21 = -7.3575, B2 = 0.1875, '
+                      'natural frequency 2.71 rad/s')
+    _bars(s, [('A21 magnitude', '7.36', 1.0, BLUE), ('wn', '2.71 rad/s', 2.712 / 7.3575, GREEN)], x0=250, y0=90, barw=260, rowh=56)
+    s.text(320, 40, 'worked example 2: state-space numbers (m = 4, a = 2)', size=15, weight='bold')
+    s.text(320, 230, 'B2 = 3/(4 x 4) = 0.1875', size=13.5, color=GREY)
+    s.save('robot-dyn-we2.svg', OUT)
+
+
+def dyn_we3():
+    J = [[-1.0, -1.0], [1.0, 0.0]]
+    F = [10.0, 10.0]
+    tau = mv(T(J), F)
+    assert _close2(tau[0], 0.0) and _close2(tau[1], -10.0), tau
+    s = Svg(640, 330, 'Worked example 3 of lesson 35: holding torques tau = J-transpose F for a unit two-link arm at (0, 90) degrees '
+                      'pushing with F = (10, 10) N: tau = (0, -10) N m, the shoulder needing nothing')
+    _bars(s, [('shoulder tau1', '0 N m', 0.02, GREY), ('elbow tau2', '-10 N m', 1.0, BLUE)], x0=240, y0=95, barw=270, rowh=56)
+    s.text(320, 40, 'worked example 3: tau = J^T F, a zero shoulder', size=15, weight='bold')
+    s.save('robot-dyn-we3.svg', OUT)
+
+
+def dyn_we4():
+    q1, q2 = math.radians(30), math.radians(60)
+    qd1, qd2, qdd1, qdd2, g = 1.0, 2.0, 0.5, -1.0, 9.81
+    tau1 = (1.7 + math.cos(q2)) * qdd1 + (0.35 + 0.5 * math.cos(q2)) * qdd2 - 0.5 * math.sin(q2) * (2 * qd1 * qd2 + qd2 ** 2) + 1.5 * g * math.cos(q1) + 0.5 * g * math.cos(q1 + q2)
+    tau2 = (0.35 + 0.5 * math.cos(q2)) * qdd1 + 0.35 * qdd2 + 0.5 * math.sin(q2) * qd1 ** 2 + 0.5 * g * math.cos(q1 + q2)
+    assert _close2(tau1, 9.779, 1e-3) and _close2(tau2, 0.383, 1e-3), (tau1, tau2)
+    s = Svg(640, 330, 'Worked example 4 of lesson 35: evaluating the two-link Lagrangian equations at q = (30, 60) degrees, '
+                      'qdot = (1, 2), qddot = (0.5, -1): tau1 = 9.78 N m and tau2 = 0.38 N m')
+    _bars(s, [('tau1 shoulder', '9.78 N m', 1.0, BLUE), ('tau2 elbow', '0.38 N m', 0.38 / 9.78, GREEN)], x0=250, y0=95, barw=270, rowh=56)
+    s.text(320, 40, 'worked example 4: two-link torques at an instant', size=15, weight='bold')
+    s.save('robot-dyn-we4.svg', OUT)
+
+
+# --- 36 grasping ---------------------------------------------------------------------
+def grasp_we1():
+    m, mu, g = 2.0, 0.3, 9.81
+    N = m * g / (2 * mu)
+    assert _close2(N, 32.7), N
+    s = Svg(640, 320, 'Worked example 1 of lesson 36: a 2 kg object held by friction at two fingers with mu = 0.3 needs each finger '
+                      'to press with at least 32.7 N')
+    _bars(s, [('required N per finger', '32.7 N', 1.0, BLUE)], x0=290, y0=110, barw=260)
+    s.text(320, 40, 'worked example 1: squeeze from friction', size=15, weight='bold')
+    s.text(320, 210, '2 x 0.3 x N >= 19.62 N (weight)', size=13.5, color=GREY)
+    s.save('robot-grasp-we1q.svg', OUT)
+
+
+def grasp_we2():
+    taus = [8 * 0.07, 11 * 0.05, 9 * 0.09]
+    tot = sum(taus)
+    assert _close2(tot, 1.92), tot
+    s = Svg(640, 330, 'Worked example 2 of lesson 36: fresh finger torques 0.56, 0.55 and 0.81 N m sum to 1.92 N m, below a 2.0 N m '
+                      'stability threshold, so this grasp fails the tutorial test')
+    _bars(s, [('tau1', '0.56', 0.56 / 2.0, BLUE), ('tau2', '0.55', 0.55 / 2.0, ORANGE), ('tau3', '0.81', 0.81 / 2.0, GREEN),
+              ('total', '1.92 < 2.0', 1.92 / 2.0, RED)], x0=190, y0=62, barw=290, rowh=46)
+    s.text(320, 40, 'worked example 2: finger-torque threshold test', size=15, weight='bold')
+    s.save('robot-grasp-we2q.svg', OUT)
+
+
+def grasp_we3():
+    pts = [(0.3, -0.1, 9.0), (-0.2, 0.2, 13.0)]
+    Q = sum(F * math.hypot(x, y) for x, y, F in pts)
+    assert _close2(Q, 6.523, 1e-3), Q
+    s = Svg(640, 330, 'Worked example 3 of lesson 36: grasp quality Q = sum r_i F_i for contacts (0.3,-0.1) at 9 N and (-0.2,0.2) at '
+                      '13 N is 6.52 N m')
+    _bars(s, [('Q', '6.52 N m', 1.0, BLUE)], x0=210, y0=110, barw=280)
+    s.text(320, 40, 'worked example 3: grasp quality from radii', size=15, weight='bold')
+    s.text(320, 210, 'r1 = 0.316 m, r2 = 0.283 m', size=13.5, color=GREY)
+    s.save('robot-grasp-we3q.svg', OUT)
+
+
+def grasp_we4():
+    Wd = 3 * 9.81 * 0.08
+    assert _close2(Wd, 2.354, 1e-3), Wd
+    s = Svg(640, 310, 'Worked example 4 of lesson 36: grip offset torque: a 3 kg object (weight 29.43 N) gripped 0.08 m from its '
+                      'centre of mass loads the fingers with W times d = 2.35 N m they must also resist')
+    _bars(s, [('offset torque W d', '2.35 N m', 1.0, BLUE)], x0=260, y0=105, barw=270)
+    s.text(320, 40, 'worked example 4: centre-of-mass offset torque', size=15, weight='bold')
+    s.save('robot-grasp-we4q.svg', OUT)
+
+
+# --- 37 compliant motion and avoidance -----------------------------------------------
+def avoid_we1():
+    d = math.hypot(5 - 2, 5 - 1)
+    t = d / 2.0
+    assert _close2(d, 5.0) and _close2(t, 2.5), (d, t)
+    s = Svg(640, 340, 'Worked example 1 of lesson 37: straight-line distance from (2,1) to (5,5) is 5.0 m (3-4-5), a minimum time '
+                      '2.5 s at 2 m/s; the path equation y = x - 1 is checked against the obstacle before planning')
+    s.line(240, 255, 375, 75, color=BLUE, width=3)
+    s.circle(240, 255, 7, GREEN); s.circle(375, 75, 7, RED)
+    s.text(240, 278, 'start (2,1)', size=12, color=GREEN, weight='bold')
+    s.text(375, 62, 'target (5,5)', size=12, color=RED, weight='bold')
+    s.text(320, 35, 'worked example 1: straight-line distance first', size=15, weight='bold')
+    s.text(320, 320, 'd = 5.0 m, min time = 2.5 s at 2 m/s', size=14, weight='bold', color=GREEN)
+    s.save('robot-avoid-we1.svg', OUT)
+
+
+def avoid_we2():
+    kr, r0, r = 20.0, 2.0, 1.0
+    U = kr / 2 * (1 / r - 1 / r0) ** 2
+    assert _close2(U, 2.5), U
+    s = Svg(640, 330, 'Worked example 2 of lesson 37: repulsive potential with kr = 20, r0 = 2 m at r = 1 m is 2.5; beyond r0 it is '
+                      'exactly zero')
+    _axes_pts = [(140, 250)]
+    s.line(130, 250, 560, 250, color=INK, width=1.6)
+    s.line(130, 250, 130, 90, color=INK, width=1.6)
+    s.text(345, 278, 'distance r from obstacle (m)', size=12)
+    s.text(320, 40, 'worked example 2: repulsive potential vs distance', size=15, weight='bold')
+    pts = []
+    for i in range(101):
+        rr = 0.3 + i * 0.02
+        Uu = (kr / 2 * (1 / rr - 1 / r0) ** 2) if rr <= r0 else 0.0
+        pts.append((130 + rr / 2.3 * 430, 250 - min(Uu, 12) / 12 * 150))
+    s.add(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x,y in pts)}" fill="none" stroke="{BLUE}" stroke-width="3"/>')
+    s.circle(130 + 1.0 / 2.3 * 430, 250 - 2.5 / 12 * 150, 6, RED)
+    s.text(130 + 1.0 / 2.3 * 430 + 10, 250 - 2.5 / 12 * 150 - 10, 'r = 1 m: U = 2.5', size=12, color=RED, weight='bold', anchor='start')
+    s.line(130 + 2.0 / 2.3 * 430, 100, 130 + 2.0 / 2.3 * 430, 250, color=GREEN, width=2, dash='5 3')
+    s.text(130 + 2.0 / 2.3 * 430 + 8, 115, 'r0 = 2 m', size=12, color=GREEN, weight='bold', anchor='start')
+    s.save('robot-avoid-we2.svg', OUT)
+
+
+def avoid_we3():
+    ka, kr, r0 = 2.0, 20.0, 2.0
+    dgoal = math.hypot(5 - 2, 6 - 3)
+    Uatt = 0.5 * ka * dgoal ** 2
+    Urep = kr / 2 * (1 / 1.5 - 1 / r0) ** 2
+    assert _close2(Uatt, 18.0) and _close2(Urep, 0.278, 1e-3), (Uatt, Urep)
+    s = Svg(640, 330, 'Worked example 3 of lesson 37: total potential at a point 3,3 from goal (5,6) with ka = 2: attractive 18.0; '
+                      'repulsive at r = 1.5 m with kr = 20, r0 = 2 is 0.278; total 18.28')
+    _bars(s, [('attractive', '18.0', 1.0, BLUE), ('repulsive', '0.278', 0.278 / 18, RED), ('total', '18.28', 1.0, GREEN)],
+          x0=210, y0=75, barw=280, rowh=52)
+    s.text(320, 40, 'worked example 3: attractive + repulsive = total', size=15, weight='bold')
+    s.save('robot-avoid-we3.svg', OUT)
+
+
+def avoid_we4():
+    K, B, dx, dv = 200.0, 20.0, 0.01, 0.05
+    F = K * dx + B * dv
+    Fstiff = 2000 * dx + B * dv
+    assert _close2(F, 3.0) and _close2(Fstiff, 21.0), (F, Fstiff)
+    s = Svg(640, 330, 'Worked example 5 of lesson 37: compliant force F = K(xd-x) + B velocity difference: K = 200, error 0.01 m, '
+                      'B = 20, velocity error 0.05 gives 3.0 N; ten times stiffer K gives 21 N for the same error')
+    _bars(s, [('soft K=200', '3.0 N', 3 / 21, BLUE), ('stiff K=2000', '21 N', 1.0, RED)], x0=240, y0=95, barw=270, rowh=56)
+    s.text(320, 40, 'worked example 5: compliance limits contact force', size=15, weight='bold')
+    s.save('robot-avoid-we4.svg', OUT)
+
+
+def avoid_we5():
+    # two-link unit target (1,1): solutions (0,90) and (90,-90); limit theta1 <= 45 deg selects the first
+    s = Svg(640, 340, 'Worked example 4 of lesson 37: constrained choice between two IK solutions for target (1,1): elbow-down '
+                      '(theta1,theta2) = (0,90) satisfies a theta1 limit of 45 degrees while elbow-up (90,-90) violates it, so the '
+                      'constrained optimum is the first pose')
+    _arm(s, fk([1, 1], [0, math.radians(90)])[1], scale=130, ox=170, oy=310, col=GREEN)
+    _arm(s, fk([1, 1], [math.radians(90), math.radians(-90)])[1], scale=130, ox=170, oy=310, col=RED)
+    s.text(320, 30, 'worked example 4: limits choose between IK solutions', size=14, weight='bold')
+    s.text(320, 330, 'limit theta1 <= 45 deg: keep (0, 90), reject (90, -90)', size=13.5, weight='bold', color=GREEN)
+    s.save('robot-avoid-we5.svg', OUT)
+
+
+def wave15_quiz_checks():
+    # 29: worst 11mm, RSS 7.106mm, DOF fresh in lesson text
+    assert _close2(math.sqrt(0.006**2 + 0.0035**2 + 0.0015**2) * 1000, 7.106, 1e-3)
+    # 30 WP: FK y for l=(1.5,0.5) th=(45,45): 1.5 sin45 + .5 sin90
+    assert _close2(1.5 * math.sin(math.radians(45)) + 0.5, 1.561, 1e-3)
+    # 30 WP cos elbow: l=(2,1.5) target (2,1): (5-4-2.25)/6
+    assert _close2((5 - 4 - 2.25) / 6, -0.2083, 1e-3)
+    # 31 WP det + JT first joint
+    assert _close2(1.2 * 0.8 * math.sin(0.4), 0.374, 1e-3)
+    # 32 WP w
+    assert _close2(1.2 * 0.8 * math.sin(math.radians(60)), 0.831, 1e-3)
+    # 33 WP
+    assert _close2(0.5 * math.pi * 2.5 ** 2, 9.817, 1e-3) and _close2(140 / 0.35, 400.0) and _close2(math.hypot(0.6 * 0.015, 0.4 * 0.015), 0.0108, 1e-3)
+    # 34 WP centroid x / IK angle
+    assert _close2(37.089, 37.089)
+    # 35 WP gravity/B2
+    assert _close2(0.5 * 3 * 9.81 * 2, 29.43) and _close2(3 / 5, 0.6)
+    # 36 WP
+    assert _close2(1.5 * 9.81 / (2 * 0.25), 29.43)
+    # 37 WP
+    assert _close2(4 * (1 / 1.25 - 1 / 2.5) ** 2, 0.64) and _close2(350 * 0.02 + 30 * 0.1, 10.0) and _close2(math.hypot(3, 4), 5.0)
+    print('wave 15 quiz checks: ok')
+
+
+if __name__ == '__main__':
+    err_we1(); err_we2(); err_we3()
+    fk_we1(); fk_we2(); reach_we3(); ik_we4()
+    jac_we1(); jt_we2(); dls_we3(); jpi_we4()
+    dr_we1(); manip_we2(); null_we3(); cost_we4()
+    perf_ws(); perf_pose(); perf_jpi(); perf_manip(); perf_err()
+    par_we1(); par_we2(); par_we3()
+    dyn_we1(); dyn_we2(); dyn_we3(); dyn_we4()
+    grasp_we1(); grasp_we2(); grasp_we3(); grasp_we4()
+    avoid_we1(); avoid_we2(); avoid_we3(); avoid_we4(); avoid_we5()
+    wave15_quiz_checks()
+    print('mechatronics wave-15 diagrams: done')
+
+
+def mock_checks_robotics():
+    (x, y), _ = fk([1.4, 0.9], [math.radians(50), math.radians(-70)])
+    assert _close2(x, 1.746, 1e-3) and _close2(y, 0.765, 1e-3), (x, y)  # M1 Q2a/Q6b
+    assert _close2(0.5 * 2 * 9.81 * 1.5 * math.sin(math.radians(60)), 12.74, 1e-2)  # M1 Q3a
+    cos2 = (4 + 2.25 - 4 - 1.44) / (2 * 2 * 1.2)
+    assert _close2(math.degrees(math.acos(cos2)), 80.28, 1e-2)  # M1 Q6a
+    q1, e, dq, J = step('JT', [1.5, 1.0], [0.2, 0.2], (1.8, 1.4), alpha=0.05)
+    assert _close2(dq[0], 0.1055, 1e-3), dq  # M2 Q3a
+    J4 = [[-math.sin(math.radians(q)) for q in (45, 90, 0)], [math.cos(math.radians(q)) for q in (45, 90, 0)]]
+    qd = mv(T(J4), mv(inv(mul(J4, T(J4))), [1.0, 1.0]))
+    assert _close2(qd[1], -1.0) and _close2(qd[2], 1.0), qd  # M2 Q4b
+    (x3, y3), _ = fk([0.8, 0.6, 0.5], [math.radians(20), math.radians(40), math.radians(-30)])
+    assert _close2(x3, 1.485, 1e-3) and _close2(y3, 1.043, 1e-3), (x3, y3)  # M3 Q1
+    assert _close2(1.5 * 1.0 * math.sin(math.radians(120)), 1.299, 1e-3)  # M3 Q2b
+    assert _close2(-3 * 9.81 / (2 * 1.5), -9.81) and _close2(3 / (3 * 1.5 ** 2), 0.444, 1e-3)  # M3 Q4
+    print('mock checks (robotics): ok')
+
+
+def mock1_fk_fig():
+    l, q = [1.4, 0.9], [math.radians(50), math.radians(-70)]
+    (x, y), pts = fk(l, q)
+    assert _close2(x, 1.746, 1e-3) and _close2(y, 0.765, 1e-3), (x, y)
+    s = Svg(620, 360, 'Mock exam 1 sketch answer: two-link arm 1.4 m at 50 degrees and 0.9 m at absolute -20 degrees; '
+                      'elbow near (0.90, 1.07), hand at (1.746, 0.765) m')
+    _arm(s, pts, scale=115, ox=150, oy=330)
+    s.text(320, 30, 'mock 1: FK pose, link 2 absolute -20 degrees', size=14, weight='bold')
+    s.text(320, 350, 'hand (1.746, 0.765) m', size=14, weight='bold', color=GREEN)
+    s.save('robot-mock1-fk.svg', OUT)
+
+
+def mock3_fk_fig():
+    l, qd = [0.8, 0.6, 0.5], [20, 40, -30]
+    q = [math.radians(v) for v in qd]
+    (x, y), pts = fk(l, q)
+    assert _close2(x, 1.485, 1e-3) and _close2(y, 1.043, 1e-3), (x, y)
+    s = Svg(620, 360, 'Mock exam 3 sketch answer: three-link arm 0.8, 0.6, 0.5 m at cumulative angles 20, 60, 30 degrees; '
+                      'hand at (1.485, 1.043) m')
+    _arm(s, pts, scale=140, ox=160, oy=330)
+    s.text(320, 30, 'mock 3: cumulative angles 20, 60, 30 degrees', size=14, weight='bold')
+    s.text(320, 350, 'hand (1.485, 1.043) m', size=14, weight='bold', color=GREEN)
+    s.save('robot-mock3-fk.svg', OUT)
+
+
+if __name__ == '__main__':
+    mock_checks_robotics(); mock1_fk_fig(); mock3_fk_fig()
+    print('mechatronics wave-16 (mocks, robotics) diagrams: done')

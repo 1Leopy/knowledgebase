@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>Worked example 3 of lesson 35: holding torques tau = J-transpose F for a unit two-link arm at (0, 90) degrees pushing with F = (10, 10) N: tau = (0, -10) N m, the shoulder needing nothing</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="230.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">shoulder tau1</text>
+<rect x="240.0" y="95.0" width="5.4" height="24.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" fill-opacity="0.85"/>
+<text x="253.4" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0 N m</text>
+<text x="230.0" y="168.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">elbow tau2</text>
+<rect x="240.0" y="151.0" width="270.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="518.0" y="168.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">-10 N m</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: tau = J^T F, a zero shoulder</text>
+</svg>

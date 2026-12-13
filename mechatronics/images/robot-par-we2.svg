@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img">
+<title>Worked example 2 of lesson 34: inverse kinematics to target (1.8, 1.2): leg angles atan2 from each anchor are 33.7, 56.3 and 14.4 degrees, independent per leg</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<circle cx="140.0" cy="320.0" r="6" fill="#1f2933" stroke="none"/>
+<line x1="140.0" y1="320.0" x2="374.0" y2="164.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="270.0" cy="320.0" r="6" fill="#1f2933" stroke="none"/>
+<line x1="270.0" y1="320.0" x2="374.0" y2="164.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="205.0" cy="207.4" r="6" fill="#1f2933" stroke="none"/>
+<line x1="205.0" y1="207.4" x2="374.0" y2="164.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="374.0" cy="164.0" r="8" fill="#dc2626" stroke="none"/>
+<text x="320.0" y="30.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: each leg aims from its own anchor</text>
+<text x="320.0" y="345.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">q = (33.7, 56.3, 14.4) deg</text>
+</svg>

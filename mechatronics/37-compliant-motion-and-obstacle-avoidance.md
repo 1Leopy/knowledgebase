@@ -42,6 +42,17 @@ $$d = \sqrt{(x_d - x_0)^2 + (y_d - y_0)^2} = \sqrt{(5 - 1)^2 + (6 - 2)^2} = \sqr
 
 At the top speed of 1.0 m/s, no path can take less than 5.66 s. But check the line itself: it runs along y = x + 1, and the obstacle's centre (3, 4) is **on it**. The straight path drives straight through the obstacle, so a detour is unavoidable.
 
+## Worked example 1: straight-line distance and minimum time (fresh)
+<!-- bite: 3fbac906-05a3-4190-8110-e15f748fb8ff -->
+
+**Formula.** $d = \sqrt{(x_d - x_0)^2 + (y_d - y_0)^2}$; minimum time $= d / v_{max}$.
+
+**Knowns:** start $(2, 1)$, target $(5, 5)$, top speed $2\ \text{m/s}$. **Want:** $d$ and minimum time $= ?$
+
+**Put in the values:** $d = \sqrt{3^2 + 4^2} = \mathbf{5.0\ \text{m}}$ (the 3-4-5 triangle); time $\ge 5.0/2 = \mathbf{2.5\ \text{s}}$. The straight line has slope $4/3$; check it against any obstacle's centre/radius before celebrating — distance-first is a lower bound and a collision warning in one subtraction.
+
+![Worked example 1: straight line from (2,1) to (5,5) is 5.0 m, minimum time 2.5 s at 2 m/s](images/robot-avoid-we1.svg)
+
 ## Seeing the path and the field
 <!-- bite: b39c19e5-32b2-4d13-8372-26da3674ce55 -->
 
@@ -73,6 +84,28 @@ $$U_{rep} = \frac{10}{2}\left(\frac{1}{1.414} - \frac{1}{1.5}\right)^2 = 5\,(0.7
 The tutorial gives no attractive constant, so the "total" here is just the repulsive part; with an attractive field you would add ½k_a × (distance to goal)².
 
 Notice the assumption: r was measured to the obstacle's **centre**. If you measure to its **surface** instead (r = 1.414 − 1.0 = 0.414 m), the same formula gives 15.27 — a very different number. The tutorial measures between robot and obstacle positions, so use the centre, and state it.
+
+## Worked example 2: repulsive potential, fresh numbers (and the cut-off)
+<!-- bite: 6841dd0a-1534-419c-a86c-ff4ce1d7ad53 -->
+
+**Formula.** $U_{rep} = \frac{k_r}{2}\left(\frac1r - \frac1{r_0}\right)^2$ for $r \le r_0$, else $0$.
+
+**Knowns:** $k_r = 20$, $r_0 = 2.0\ \text{m}$; robot at $r = 1.0\ \text{m}$ (centre convention, stated), then at $r = 2.5\ \text{m}$. **Want:** both $U_{rep} = ?$
+
+**Put in the values:** at $1.0\ \text{m}$: $10 \times (1 - 0.5)^2 = \mathbf{2.5}$. At $2.5\ \text{m} > r_0$: $\mathbf{0}$ exactly — the field switches off, it does not fade. Reporting a small nonzero value beyond $r_0$ (by evaluating the formula anyway) is the cut-off slip of pitfall 2.
+
+![Worked example 2: repulsive potential 2.5 at r = 1 m with kr = 20, r0 = 2 m, and zero beyond r0](images/robot-avoid-we2.svg)
+
+## Worked example 3: total potential at a point
+<!-- bite: f22cd6ea-dbf3-4564-aff3-626568bb4398 -->
+
+**Formula.** $U = U_{att} + U_{rep}$ with $U_{att} = \tfrac12 k_a \|x - x_d\|^2$.
+
+**Knowns:** robot at $(2, 3)$, goal $(5, 6)$, $k_a = 2$; obstacle repulsion as in worked example 2 but at $r = 1.5\ \text{m}$. **Want:** both parts and total $= ?$
+
+**Put in the values:** distance to goal $= \sqrt{9 + 9} = 4.24\ \text{m}$, so $U_{att} = \tfrac12 \times 2 \times 18 = \mathbf{18.0}$; $U_{rep} = 10 \times (1/1.5 - 1/2)^2 = 10 \times (0.167)^2 = \mathbf{0.28}$; total $\approx \mathbf{18.3}$. Far from the obstacle the attractive bowl dominates — which is precisely why its pull can balance the repulsion into the local minimum of step 3's picture when geometry aligns.
+
+![Worked example 3: at this point attractive potential 18.0 dominates repulsive 0.278, total 18.28](images/robot-avoid-we3.svg)
 
 ## Seeing the field at work
 <!-- bite: 4df2351f-2dd0-4783-8bed-ead58be1529e -->
@@ -134,6 +167,19 @@ Practical ways to solve it:
 2. **Use the redundancy**: with spare joints, the null-space term from lesson 32 can push joints away from their limits while the hand still tracks the target.
 3. **Add a barrier** to the cost, like the repulsive potential, that grows steeply as a joint nears its limit or the hand nears $x_{\max} = 4.0$ m (Q2(c)) — so the path bends away before it violates the constraint.
 
+## Worked example 4: limits choose between IK solutions (traced)
+<!-- bite: 0941dd17-cfb9-4489-80a2-a48ee13f5afc -->
+
+A traced constrained choice, using lesson 30's two solutions. Target $(1, 1)$ with unit links has $(\theta_1, \theta_2) = (0^\circ, 90^\circ)$ and $(90^\circ, -90^\circ)$.
+
+**Formula (the constraint test).** Accept a solution only if every joint satisfies its limits; among accepted, optimise as before.
+
+**Knowns:** joint 1 limited to $\theta_1 \le 45^\circ$. **Want:** which solution is admissible $= ?$
+
+**Put in the values:** $(0^\circ, 90^\circ)$ — $\theta_1 = 0 \le 45^\circ$ ✓ keep. $(90^\circ, -90^\circ)$ — $\theta_1 = 90^\circ > 45^\circ$ ✗ reject. The constrained optimum is the first pose, reached by filtering the unconstrained solution set — the discrete version of the clamped/barrier optimisation above. Limits do not perturb IK here; they *select* it.
+
+![Worked example 4: two IK poses for target (1,1); a theta1 limit of 45 degrees keeps (0, 90) and rejects (90, -90)](images/robot-avoid-we5.svg)
+
 ## Compliance: a robot that gives
 <!-- bite: c4b23cdf-1e5a-4243-b3ec-50766f9c5de5 -->
 
@@ -142,6 +188,17 @@ When a robot touches something, a pure position controller is dangerous: if the 
 $$F = K\,(x_d - x) + B\,(\dot{x}_d - \dot{x})$$
 
 Remember the mass–spring–damper of lesson 14? This is the same element laws, now programmed into the controller. Small K makes the hand soft (good for contact); large K makes it stiff (good for accuracy in free space). **Hybrid position/force control** goes further: control force in the direction you touch (pressing on the table) and position in the directions you move (sliding across it).
+
+## Worked example 5: compliant force, soft vs stiff
+<!-- bite: e4a13637-acec-4f24-8933-8aeeadc8f64b -->
+
+**Formula.** $F = K(x_d - x) + B(\dot{x}_d - \dot{x})$.
+
+**Knowns:** position error $x_d - x = 0.01\ \text{m}$ (table 1 cm high), velocity error $0.05\ \text{m/s}$, $B = 20\ \text{N·s/m}$; compare $K = 200$ vs $2000\ \text{N/m}$. **Want:** contact force $= ?$
+
+**Put in the values:** soft: $200 \times 0.01 + 20 \times 0.05 = 2 + 1 = \mathbf{3.0\ \text{N}}$; stiff: $2000 \times 0.01 + 1 = \mathbf{21\ \text{N}}$ — same table, same error, seven times the force. Compliance gain $K$ is a safety dial measured in newtons per metre of modelling mistake.
+
+![Worked example 5: compliant force 3.0 N with soft K = 200 versus 21 N with stiff K = 2000 for the same 1 cm error](images/robot-avoid-we4.svg)
 
 ## Seeing compliance
 <!-- bite: 861672a8-00cf-4289-872c-78724ec01f4b -->
@@ -170,6 +227,13 @@ The controller joins the hand to its desired position by a virtual spring K and 
 - **Trusting a potential field blindly.** It can stall in a local minimum, especially when the obstacle sits on the straight line.
 - **Solving IK before checking reach.** In T_6 Q2 no joint limits matter, because the target is out of reach.
 - **Using stiff position control for contact tasks.** Use compliance so small model errors do not become large forces.
+
+## Limits: fields locally, compliance carefully
+<!-- bite: 3bd2ae44-681e-43b9-8fbf-4d69754dfdae -->
+
+- **Potential fields are local.** Gradient descent sees no global structure; local minima (worked example 3's balance point) and oscillation corridors are inherent. Global planning first (roadmaps, grids), field second, is the robust stack — whether those planners exist is a later course topic, named in Related.
+- **Radius convention is load-bearing.** Centre-measured $r$ vs surface-measured $r$ changed Q1(c)'s answer from $0.0082$ to $15.27$. State the convention in every potential calculation, as T_6 Q3's inside-the-obstacle case shows why.
+- **Compliance trades accuracy for safety.** Soft $K$ caps contact force (worked example 5) but lets position drift under load. Hybrid position/force splits the directions; the split itself needs care at contact transitions, beyond this lesson's arithmetic.
 
 ## Check your understanding
 <!-- bite: 1874816d-230a-4f4d-b102-0b1bb46eff12 -->
@@ -240,6 +304,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 768482bc-88d9-4211-805e-3d8f4fb69dac -->
+
+Fresh numbers.
+
+1. <!-- q: exact id="73635acd" answer="0.64" tolerance="0.001" -->
+   With $k_r = 8$ and $r_0 = 2.5\ \text{m}$, what is $U_{rep}$ at $r = 1.25\ \text{m}$ (centre convention)?
+
+   <details><summary>Answer</summary>
+
+   $U = 4 \times (1/1.25 - 1/2.5)^2 = 4 \times (0.8 - 0.4)^2 = 4 \times 0.16 = \mathbf{0.64}$.
+
+   </details>
+
+2. <!-- q: exact id="9bd1ae8f" answer="10" tolerance="0.01" -->
+   Compliant control has $K = 350\ \text{N/m}$, $B = 30\ \text{N·s/m}$, position error $0.02\ \text{m}$, velocity error $0.1\ \text{m/s}$. What contact force, in newtons, results?
+
+   <details><summary>Answer</summary>
+
+   $F = 350 \times 0.02 + 30 \times 0.1 = 7 + 3 = \mathbf{10\ \text{N}}$.
+
+   </details>
+
+3. <!-- q: exact id="da9e79e2" answer="5" tolerance="0.001" -->
+   A robot travels from $(2, 1)$ to $(5, 5)$. What is the straight-line distance in metres?
+
+   <details><summary>Answer</summary>
+
+   $\sqrt{3^2 + 4^2} = \mathbf{5\ \text{m}}$ (the same 3-4-5 of worked example 1, recognised in a new start).
+
+   </details>
+
 ## Before moving on
 <!-- bite: 010439cf-1b53-444e-b961-f9bff7b183a0 -->
 
@@ -252,6 +348,7 @@ Recap: $d = \sqrt{\Delta x^2 + \Delta y^2}$ gives the minimum path and time; $U_
 ## Related
 <!-- bite: 94b592d0-c396-4e60-b871-4e8cc863231e -->
 
+- Previous: [[mechatronics/36-multi-fingered-grasping|36 — Multi-Fingered Grasping]] — the hand this lesson now moves compliantly.
 - [[robotics/13-motion-planning|Robotics: Motion Planning]]: road maps and sampling-based planners beyond potential fields.
 - [[mechatronics/14-translational-systems|Translational Systems]]: the spring–damper behind compliance.
 

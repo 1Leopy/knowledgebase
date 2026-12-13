@@ -73,6 +73,17 @@ $$x_{FK} = \frac{x_1 + x_2 + x_3}{3}, \qquad y_{FK} = \frac{y_1 + y_2 + y_3}{3}$
 
 ![Forward kinematics for tutorial Q3: legs of 1.0, 0.8 and 1.1 m at 30, 45 and 60 degrees put the tips at (0.866, 0.500), (1.566, 0.566) and (1.050, 1.819); dashed lines join each tip to their centroid (1.161, 0.962), which is the estimated platform position](images/robot-parallel-fk-centroid.svg)
 
+## Worked example 1: FK centroid, fresh pose
+<!-- bite: 3469c147-e7d2-4d9d-869a-abd7b8aa0cdf -->
+
+**Formula.** Per leg: tip $= B_i + l_i(\cos q_i, \sin q_i)$; platform $\approx$ centroid of tips (course model, stated).
+
+**Knowns:** $l = (0.9, 1.1, 0.7)\ \text{m}$ at $q = (20^\circ, 70^\circ, 110^\circ)$ from anchors $B_1(0,0), B_2(1,0), B_3(0.5, 0.866)$. **Want:** platform estimate $= ?$
+
+**Put in the values:** tips: leg 1 $(0.846, 0.308)$; leg 2 $(1 + 1.1\cos 70^\circ, 1.1\sin 70^\circ) = (1.376, 1.034)$; leg 3 $(0.5 + 0.7\cos 110^\circ, 0.866 + 0.7\sin 110^\circ) = (0.261, 1.524)$. Centroid $= \mathbf{(0.828,\ 0.955)\ \text{m}}$. Angles are independent per leg — no cumulative sums anywhere in this arithmetic.
+
+![Worked example 1: fresh leg tips (0.846, 0.308), (1.376, 1.034), (0.261, 1.524) and their centroid platform estimate (0.828, 0.955) m](images/robot-par-we1.svg)
+
 ## Inverse kinematics, leg by leg
 <!-- bite: 920e6f6d-d1b8-46a0-b1e0-a27b175534a0 -->
 
@@ -90,6 +101,17 @@ Here are those three angles on the base. Each leg turns, from its own anchor, un
 ![Inverse kinematics for tutorial Q1: each leg turns to point from its own anchor at the target (2.0, 1.5), giving q1 = 36.9, q2 = 56.3 and q3 = 22.9 degrees; the legs, 1.0, 0.8 and 1.2 m long, point at the target but stop short of it, shown by the dashed gaps](images/robot-parallel-ik-pointing.svg)
 
 Notice the link lengths never appear in the formula. That is the simplified model again: the anchors are 2.5, 1.80 and 1.63 m from the target, but the legs are only 1.0, 0.8 and 1.2 m long, so they **point at** the target without reaching it. Part (c) of that tutorial — the challenges of parallel IK — is really about this: in a real mechanism, the geometry of all the legs together decides what is reachable, and the platform's workspace is only where every leg can reach at once.
+
+## Worked example 2: IK to a fresh target
+<!-- bite: c19ea3ab-8d6f-4718-ab4f-e5cc51e76110 -->
+
+**Formula.** $q_i = \operatorname{atan2}(y_d - B_{iy}, x_d - B_{ix})$ per leg.
+
+**Knowns:** target $(1.8, 1.2)$, standard anchors. **Want:** $(q_1, q_2, q_3) = ?$
+
+**Put in the values:** $q_1 = \operatorname{atan2}(1.2, 1.8) = \mathbf{33.7^\circ}$; $q_2 = \operatorname{atan2}(1.2, 0.8) = \mathbf{56.3^\circ}$; $q_3 = \operatorname{atan2}(1.2 - 0.866, 1.8 - 0.5) = \operatorname{atan2}(0.334, 1.3) = \mathbf{14.4^\circ}$. Three one-line atan2s — the easy direction for parallel robots, exactly as advertised. (Reach is a separate question: in this simplified model the legs point at the target whether or not they can reach it, as the Q1 section warns.)
+
+![Worked example 2: each leg aims from its own anchor at target (1.8, 1.2), angles 33.7, 56.3 and 14.4 degrees](images/robot-par-we2.svg)
 
 ## The Jacobian of the legs
 <!-- bite: b296ccd8-2a2e-46da-8e31-01f7397a5af9 -->
@@ -117,6 +139,20 @@ J is 2 × 3: three leg speeds, two platform speeds. There are infinitely many wa
 $$\dot{\mathbf{q}} = J^{T}\left(JJ^{T}\right)^{-1}\dot{\mathbf{x}}$$
 
 In practice, do it in two steps: solve v = (JJᵀ)⁻¹ẋ, a 2 × 2 problem, then q̇ = Jᵀv.
+
+## Worked example 3: one Jacobian column and the determinant
+<!-- bite: b2a62db8-3509-4f8e-9b93-252e43f921c0 -->
+
+**Formula.** Column $i = (-l_i\sin q_i, l_i\cos q_i)$; health from $\det(JJᵀ)$ and $w = \sqrt{\det(JJᵀ)}$.
+
+**Knowns:** worked example 1's pose ($l = (0.9, 1.1, 0.7)$, $q = (20^\circ, 70^\circ, 110^\circ)$). **Want:** column 2, $\det(JJᵀ)$ and $w = ?$
+
+**Put in the values:** leg 2's column is $(-1.1\sin 70^\circ, 1.1\cos 70^\circ) = \mathbf{(-1.034, 0.376)}$ — at right angles to its leg, as long as its leg, as every column is. (The picture's labelled column, $(-0.846, 0.308)$, is the same formula for a $0.9\ \text{m}$ leg at $70^\circ$.) For the full pose, $\det(JJᵀ) = \mathbf{1.217}$ and $w = \mathbf{1.103}$ — healthy, well clear of a type-1 singularity.
+
+## Seeing worked example 3
+<!-- bite: 742e5af3-dc5b-45b7-aef3-8ffdb4e8fc13 -->
+
+![Worked example 3: at this pose det(JJᵀ) = 1.217 and manipulability w = 1.103; each Jacobian column is at right angles to its leg](images/robot-par-we3.svg)
 
 ## Exam Q4: the Jacobian and its health
 <!-- bite: 21ee48a4-399d-4468-aa2b-f3189c53a940 -->
@@ -181,7 +217,7 @@ The pattern repeats: the outer legs do the work, the middle one hardly turns.
 
 A parallel manipulator can go wrong in two different ways — and the second never happens to a serial arm:
 
-1. **Type 1 (inverse, IK) singularity:** $\det(J_q) = 0$, seen here as $\det(JJ^T) = 0$. It happens when two or more legs line up parallel. The legs lose the ability to move the platform in some direction, and the required **joint velocities go to infinity** — just like a serial singularity.
+1. **Type 1 (inverse, IK) singularity:** $\det(J_q) = 0$, seen here as $\det(JJᵀ) = 0$. It happens when two or more legs line up parallel. The legs lose the ability to move the platform in some direction, and the required **joint velocities go to infinity** — just like a serial singularity.
 2. **Type 2 (direct, FK) singularity — unique to parallel:** $\det(J_x) = 0$. It happens when the legs' **lines of action all pass through one point** (they are concurrent). Then the platform gains an **uncontrollable degree of freedom**: it can wobble or turn **even with every actuator locked**. This is the dangerous one, because the robot loses control of the load, not just its speed.
 
 ## Seeing the two singularities
@@ -210,6 +246,14 @@ On the left, all three legs are parallel: every tip can only be pushed the same 
 - **Inverting J directly.** It is 2 × 3; invert the 2 × 2 JJᵀ instead and multiply by Jᵀ.
 - **Mixing up the singularity types.** Legs parallel = Type 1 (infinite joint speed). Lines of action concurrent = Type 2 (platform moves with actuators locked).
 - **Treating the simplified model as a real mechanism.** In it, the legs need not reach the target; say so when asked about IK challenges.
+- **Reading centroid FK as exact platform pose.** The centroid is this course model's estimate; a real rigid platform's pose must satisfy all legs simultaneously (FK-hard, lesson text).
+
+## Limits: the teaching model, stated plainly
+<!-- bite: eb0eb5bc-6e4b-44a6-ab43-0c45bfaa5234 -->
+
+- **One rigid link per leg, centroid platform.** Real 3-RRR legs have two links with a passive joint and meet at a rigid platform. The model keeps per-leg kinematics, the $2 \times 3$ Jacobian and both singularity types while dropping the closure constraints — every number here is inside that simplification.
+- **Pointing is not reaching.** IK angles exist for any target direction; leg lengths and the other legs decide reachable workspace. State reach limits separately from angle formulas.
+- **Minimum-norm is a choice.** Pseudoinverse joint velocities minimise total joint motion; other secondary goals (stay clear of type-2 poses) need null-space terms as in lesson 32.
 
 ## Check your understanding
 <!-- bite: 7bafce70-c09f-4bca-9fc6-0ceadc14597a -->
@@ -292,18 +336,37 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="ced1911b" answer="1.145" sigfigs="3" -->
+   Legs $l = (1.2, 0.9, 1.0)\ \text{m}$ at $q = (10^\circ, 50^\circ, 80^\circ)$ from the standard anchors. Using the centroid estimate, what is the platform $x$-coordinate in metres (3 s.f.)?
+
+   <details><summary>Answer</summary>
+
+   Tips' $x$: $1.2\cos 10^\circ = 1.182$; $1 + 0.9\cos 50^\circ = 1.579$; $0.5 + 1.0\cos 80^\circ = 0.674$. Centroid $x = (1.182 + 1.579 + 0.674)/3 = \mathbf{1.14\ \text{m}}$.
+
+   </details>
+
+3. <!-- q: exact id="7ed73ed0" answer="37.089" sigfigs="3" -->
+   Leg 3 is anchored at $B_3 = (0.5, 0.866)$. Using the course IK, what angle in degrees (3 s.f.) points it at target $(2, 2)$?
+
+   <details><summary>Answer</summary>
+
+   $q_3 = \operatorname{atan2}(2 - 0.866,\ 2 - 0.5) = \operatorname{atan2}(1.134, 1.5) = \mathbf{37.1^\circ}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 74bf1c00-c9bd-4412-a42d-b44835cdd74c -->
 
 You are done when you can write each leg's FK and IK, build the 2 × 3 Jacobian, compute the minimum-norm joint velocities in the exam's step-by-step format, and explain both singularity types.
 
-Recap: legs are independent (no cumulative angles); FK per leg $x_i = B_i + l_i(\cos q_i, \sin q_i)$, platform ≈ centroid; IK $q_i = \operatorname{atan2}(y_d - B_{iy},\ x_d - B_{ix})$; $J$ columns $(-l_i \sin q_i,\ l_i \cos q_i)$; $\dot{q} = J^T (JJ^T)^{-1} \dot{x}$; Type 1 legs parallel, Type 2 lines concurrent.
+Recap: legs are independent (no cumulative angles); FK per leg $x_i = B_i + l_i(\cos q_i, \sin q_i)$, platform ≈ centroid; IK $q_i = \operatorname{atan2}(y_d - B_{iy},\ x_d - B_{ix})$; $J$ columns $(-l_i \sin q_i,\ l_i \cos q_i)$; $\dot{q} = J^T (JJᵀ)^{-1} \dot{x}$; Type 1 legs parallel, Type 2 lines concurrent.
 
 **Next:** [[mechatronics/35-robot-dynamics|Robot Dynamics]] adds the forces: how much torque the joints need, by the Newton–Euler and Lagrangian methods.
 
 ## Related
 <!-- bite: c792244b-87c6-4d5f-841a-7d9d014732f6 -->
 
+- Previous: [[mechatronics/33-manipulator-performance-evaluation|33 — Manipulator Performance Evaluation]] — the indices (workspace, manipulability) used to judge this build.
 - [[mechatronics/29-serial-and-parallel-manipulators|Serial and Parallel Manipulators]]: why build parallel at all.
 
 ## About this lesson

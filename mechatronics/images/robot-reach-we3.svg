@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" width="620" height="380" role="img">
+<title>Worked example 3 of lesson 30: links 1.2 and 0.7 m reach at most 1.9 m; target (1.5, 1.2) is 1.921 m away, just outside, so there is no solution however the joints bend</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<circle cx="330.0" cy="195.0" r="133.0" fill="#d1fae5" stroke="#059669"/>
+<circle cx="330.0" cy="195.0" r="35.0" fill="#ffffff" stroke="#6b7280"/>
+<circle cx="435.0" cy="111.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="445.0" y="103.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">target d = 1.921 m</text>
+<text x="330.0" y="213.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">base</text>
+<text x="320.0" y="30.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: just outside the ring</text>
+<text x="320.0" y="360.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">need d &lt;= 1.9 m; 1.921 &gt; 1.9: no solution</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Worked example 1 of lesson 37: straight-line distance from (2,1) to (5,5) is 5.0 m (3-4-5), a minimum time 2.5 s at 2 m/s; the path equation y = x - 1 is checked against the obstacle before planning</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="240.0" y1="255.0" x2="375.0" y2="75.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="240.0" cy="255.0" r="7" fill="#059669" stroke="none"/>
+<circle cx="375.0" cy="75.0" r="7" fill="#dc2626" stroke="none"/>
+<text x="240.0" y="278.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">start (2,1)</text>
+<text x="375.0" y="62.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">target (5,5)</text>
+<text x="320.0" y="35.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 1: straight-line distance first</text>
+<text x="320.0" y="320.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">d = 5.0 m, min time = 2.5 s at 2 m/s</text>
+</svg>

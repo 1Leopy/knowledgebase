@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>Worked example 3 of lesson 37: total potential at a point 3,3 from goal (5,6) with ka = 2: attractive 18.0; repulsive at r = 1.5 m with kr = 20, r0 = 2 is 0.278; total 18.28</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="200.0" y="92.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">attractive</text>
+<rect x="210.0" y="75.0" width="280.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="498.0" y="92.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">18.0</text>
+<text x="200.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">repulsive</text>
+<rect x="210.0" y="127.0" width="4.3" height="24.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.85"/>
+<text x="222.3" y="144.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.278</text>
+<text x="200.0" y="196.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">total</text>
+<rect x="210.0" y="179.0" width="280.0" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="498.0" y="196.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">18.28</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: attractive + repulsive = total</text>
+</svg>

@@ -75,6 +75,20 @@ Here is the formula for an arm with $l_1 = 1.0$, $\theta_1 = 30°$, $l_2 = 0.8$,
 
 ![Forward kinematics of a two-link arm with l1 = 1.0 m at theta1 = 30 degrees and l2 = 0.8 m at theta2 = 45 degrees: theta1 is measured from the x-axis, theta2 from the line of link 1; the hand is at x = l1 cos theta1 + l2 cos(theta1 + theta2) = 0.866 + 0.207 = 1.073 and y = l1 sin theta1 + l2 sin(theta1 + theta2) = 0.5 + 0.773 = 1.273, shown as green steps across and orange steps up](images/robot-fk-two-link.svg)
 
+## Worked example 1: FK with a negative elbow angle
+<!-- bite: 404879d1-a52b-4a28-b597-1411fb43350c -->
+
+**Formula.** $x = l_1\cos\theta_1 + l_2\cos(\theta_1 + \theta_2)$, $y = l_1\sin\theta_1 + l_2\sin(\theta_1 + \theta_2)$.
+
+**Knowns:** $l_1 = 2\ \text{m}$, $l_2 = 1\ \text{m}$, $\theta_1 = 60^\circ$, $\theta_2 = -90^\circ$. **Want:** hand position $= ?$
+
+**Put in the values:** link 2's absolute angle is $60^\circ + (-90^\circ) = -30^\circ$, so $x = 2\cos 60^\circ + \cos(-30^\circ) = 1 + 0.866 = \mathbf{1.866\ \text{m}}$ and $y = 2\sin 60^\circ + \sin(-30^\circ) = 1.732 - 0.5 = \mathbf{1.232\ \text{m}}$. The slip guarded against: feeding $-90^\circ$ alone into link 2's cosine (absolute vs relative — pitfall one). Negative relative angles are ordinary poses, not errors.
+
+## Seeing worked example 1
+<!-- bite: b7ed2711-f1aa-4edf-88fb-09c1cf297079 -->
+
+![Worked example 1: links 2 m and 1 m at theta1 = 60 degrees, theta2 = -90 degrees (link 2 absolute -30 degrees); hand at (1.866, 1.232) m](images/robot-fk-we1.svg)
+
 ## Forward kinematics of an n-link arm
 <!-- bite: a54d679f-ce4e-4e34-94b7-6013e40ebde5 -->
 
@@ -95,6 +109,17 @@ In words: add up each link as a little arrow pointing at its absolute angle. The
 Each joint angle $q_i$ is measured from the link before it, so to get a link's direction from the x-axis you add up every joint angle so far. The arcs show $\varphi_1$, $\varphi_2$ and $\varphi_3$, each measured from a horizontal line at its joint:
 
 ![Cumulative angles in a three-link arm: each joint angle q is measured from the link before, so each link's direction from the x-axis is the sum of all the joint angles up to it: phi1 = q1 = 30 degrees, phi2 = q1 + q2 = 60 degrees, phi3 = q1 + q2 + q3 = 40 degrees, shown as arcs from a dashed horizontal line at each joint](images/robot-fk-cumulative.svg)
+
+## Worked example 2: three-link FK by cumulative angles
+<!-- bite: e8f2a52c-12da-471e-8fb7-a79cc8797cac -->
+
+**Formula.** $x = \sum l_i\cos\varphi_i$, $y = \sum l_i\sin\varphi_i$ with cumulative $\varphi$.
+
+**Knowns:** links $0.6, 0.5, 0.4\ \text{m}$; relative angles $30^\circ, 60^\circ, -45^\circ$. **Want:** hand position $= ?$
+
+**Put in the values:** cumulatives are $30^\circ, 90^\circ, 45^\circ$, so $x = 0.6\cos 30^\circ + 0.5\cos 90^\circ + 0.4\cos 45^\circ = 0.520 + 0 + 0.283 = \mathbf{0.802\ \text{m}}$ and $y = 0.6\sin 30^\circ + 0.5\sin 90^\circ + 0.4\sin 45^\circ = 0.300 + 0.500 + 0.283 = \mathbf{1.083\ \text{m}}$. Build the cumulative column first; every later error in FK traces to skipping it.
+
+![Worked example 2: three links 0.6, 0.5, 0.4 m with relative angles 30, 60, -45 degrees (cumulative 30, 90, 45); hand at (0.802, 1.083) m](images/robot-fk-we2.svg)
 
 ## The four challenges of inverse kinematics
 <!-- bite: 10bbe6ab-7dde-4f30-b227-ce67b9caa4fd -->
@@ -124,6 +149,17 @@ For any planar arm, $R_{\max} = l_1 + l_2 + \dots + l_n$ is the furthest it can 
 Fully stretched, the arm reaches $l_1 + l_2$; fully folded back, it still reaches $|l_1 - l_2|$. Everything in between is reachable, so the workspace is a ring:
 
 ![Which points a two-link arm with l1 = 1.0 m and l2 = 0.6 m can reach: every point whose distance d from the base satisfies 0.4 ≤ d ≤ 1.6, the shaded ring between a circle of radius l1 - l2 = 0.4 and one of radius l1 + l2 = 1.6. The target (1.0, 0.8), d = 1.28, is inside the ring; (1.6, 0.9), d = 1.84, is too far; and (0.2, 0.1), d = 0.22, is too close](images/robot-reach-annulus.svg)
+
+## Worked example 3: reachable? (just outside counts as out)
+<!-- bite: 0bb95149-80e4-4823-acd9-31ec3a7fcd76 -->
+
+**Formula.** $|l_1 - l_2| \le d \le l_1 + l_2$ with $d = \sqrt{x^2 + y^2}$.
+
+**Knowns:** $l_1 = 1.2\ \text{m}$, $l_2 = 0.7\ \text{m}$; target $(1.5, 1.2)$. **Want:** reachable $= ?$
+
+**Put in the values:** $d = \sqrt{1.5^2 + 1.2^2} = \sqrt{3.69} = \mathbf{1.921\ \text{m}}$, but $l_1 + l_2 = 1.9\ \text{m}$: **unreachable**, by $21\ \text{mm}$. No elbow choice, iteration or optimism changes a length inequality. The slip is rounding $1.921$ to “about $1.9$” and proceeding — reachability is exact arithmetic, checked first, always.
+
+![Worked example 3: links 1.2 and 0.7 m reach at most 1.9 m (ring from 0.5 m); target (1.5, 1.2) at d = 1.921 m lies just outside, so no solution exists](images/robot-reach-we3.svg)
 
 ## Solving the two-link arm: the elbow angle
 <!-- bite: 09a1d4b9-cfb4-4020-96e1-1e4c5bbad5bf -->
@@ -174,6 +210,20 @@ The interactive example from the slides: $l_1 = l_2 = 1$, target $(x_d, y_d) = (
 4. **Shoulder for θ₂ = −90°:** atan2(1, 1) − atan2(−1, 1) = 45° + 45° = 90°.
 
 Check the first with FK: x = cos 0° + cos 90° = 1, y = sin 0° + sin 90° = 1. ✓
+
+## Worked example 4: two-link IK, fresh numbers, both elbows checked
+<!-- bite: c1c7c40e-be1a-46ff-81e6-908db05c3d45 -->
+
+**Formula.** $\cos\theta_2 = (x^2 + y^2 - l_1^2 - l_2^2)/(2l_1l_2)$, then $\theta_1 = \operatorname{atan2}(y,x) - \operatorname{atan2}(l_2\sin\theta_2,\ l_1 + l_2\cos\theta_2)$, for both signs of $\theta_2$.
+
+**Knowns:** $l_1 = 1.5\ \text{m}$, $l_2 = 1.0\ \text{m}$; target $(1.5, 1.5)$. **Want:** both $(\theta_1, \theta_2) = ?$
+
+**Put in the values:** $\cos\theta_2 = (2.25 + 2.25 - 2.25 - 1)/(2 \times 1.5 \times 1) = 1.25/3 = 0.417$, so $\theta_2 = \pm 65.38^\circ$. For $+65.38^\circ$: $\theta_1 = 45^\circ - \operatorname{atan2}(0.909, 1.917) = 45^\circ - 25.37^\circ = \mathbf{19.6^\circ}$. For $-65.38^\circ$: $\theta_1 = 45^\circ + 25.37^\circ = \mathbf{70.4^\circ}$. FK-checking the first: $x = 1.5\cos 19.6^\circ + \cos 85^\circ = 1.413 + 0.087 = 1.500$, $y = 1.5\sin 19.6^\circ + \sin 85^\circ = 0.504 + 0.996 = 1.500$ ✓ (the second checks the same way). Two solutions, one target — report both, then let joint limits choose.
+
+## Seeing worked example 4
+<!-- bite: 49269e9f-5964-4f93-ade2-0dd7741f9a42 -->
+
+![Worked example 4: links 1.5 and 1.0 m reaching (1.5, 1.5) two ways: elbow-down (19.6, 65.4) degrees in blue and elbow-up (70.4, -65.4) degrees in orange, both FK-checked](images/robot-ik-we4.svg)
 
 ## Seeing both solutions
 <!-- bite: 81003cee-f641-4ea5-b34d-fb99f01edfad -->
@@ -232,6 +282,14 @@ The slides end the topic by asking why all this modelling is worth it. Four reas
 - **Using tan⁻¹(y/x) instead of atan2.** It puts the arm in the wrong quadrant for targets with negative x.
 - **Skipping the reachability check.** If |cos θ₂| > 1 the target is unreachable — no answer exists.
 - **Mixing degrees and radians.** Calculators and MATLAB's cos use radians unless told otherwise.
+- **Rounding a reachability miss away.** $1.921 > 1.9$ is unreachable (worked example 3), however “close” it looks. Length inequalities do not round kindly.
+
+## Limits: formulas for two links, methods beyond
+<!-- bite: 4a6b9735-c5db-4d52-b7ca-b8818f0a8881 -->
+
+- **Planar, serial, two-link closed form.** The exact IK above belongs to the planar two-link arm. Three or more links (or 3-D arms with DH parameters) need numerical methods — lesson 31 — because the closed form stops existing.
+- **Ideal joints.** FK assumes rigid links and angles exactly as commanded. Encoder error (lesson 29), backlash and compliance all move the real hand off the formula.
+- **Reach ring assumes free joints.** Joint limits shrink the reachable ring to patches; reachability by distance is necessary, not sufficient, once limits bind (lesson 37 handles constrained choices).
 
 ## Check your understanding
 <!-- bite: 2a1accc0-bae4-4529-88ae-f6c50d5f4024 -->
@@ -297,6 +355,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 0be7347c-6ef0-4a5d-81d0-c090ef1980d1 -->
+
+Fresh numbers. Degrees throughout.
+
+1. <!-- q: exact id="143e0a93" answer="1.561" sigfigs="3" -->
+   A two-link arm has $l_1 = 1.5\ \text{m}$, $l_2 = 0.5\ \text{m}$, $\theta_1 = 45^\circ$, $\theta_2 = 45^\circ$. What is the hand's $y$-coordinate, in metres (3 s.f.)?
+
+   <details><summary>Answer</summary>
+
+   Absolute angle of link 2 is $90^\circ$: $y = 1.5\sin 45^\circ + 0.5\sin 90^\circ = 1.061 + 0.5 = \mathbf{1.56\ \text{m}}$.
+
+   </details>
+
+2. <!-- q: exact id="10388b6f" answer="-0.2083" sigfigs="3" -->
+   For $l_1 = 2\ \text{m}$, $l_2 = 1.5\ \text{m}$ and target $(2, 1)$, what is $\cos\theta_2$ from the elbow formula?
+
+   <details><summary>Answer</summary>
+
+   $\cos\theta_2 = (4 + 1 - 4 - 2.25)/(2 \times 2 \times 1.5) = -1.25/6 = \mathbf{-0.208}$.
+
+   </details>
+
+3. <!-- q: exact id="ae393f65" answer="1.92" tolerance="0.01" -->
+   An arm with links $1.2\ \text{m}$ and $0.7\ \text{m}$ must reach $(1.5, 1.2)$. What is the target distance $d$ from the base, in metres? (Compare with $l_1 + l_2 = 1.9\ \text{m}$ in your answer.)
+
+   <details><summary>Answer</summary>
+
+   $d = \sqrt{1.5^2 + 1.2^2} = \sqrt{3.69} = \mathbf{1.92\ \text{m}} > 1.9\ \text{m}$: unreachable (worked example 3's numbers, recognised).
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 412a7584-96b9-4597-a2e4-6ec89ec324de -->
 
@@ -324,6 +414,7 @@ Recap: FK x = Σ lᵢ cos φᵢ, y = Σ lᵢ sin φᵢ with cumulative angles; I
 ## Related
 <!-- bite: 74050962-bde4-455f-8498-7c51b7db8ac3 -->
 
+- Previous: [[mechatronics/29-serial-and-parallel-manipulators|29 — Serial and Parallel Manipulators]] — the builds whose hands this lesson places.
 - [[robotics/06-forward-kinematics-and-dh-parameters|Forward Kinematics]] and [[robotics/08-inverse-kinematics|Inverse Kinematics]]: the same ideas in 3D, with Denavit–Hartenberg parameters.
 
 ## About this lesson

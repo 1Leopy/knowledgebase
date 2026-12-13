@@ -70,6 +70,20 @@ That first row of zeros is a warning. With every link along the x-axis, turning 
 
 For a square Jacobian this shows up as **det(J) = 0**, which happens when **all the links are collinear**. For a two-link arm, det(J) = l₁l₂ sin θ₂, zero when θ₂ = 0 (stretched) or 180° (folded). A method that needs J⁻¹ or (JJᵀ)⁻¹ cannot even start at such a pose — the usual fix is to **perturb** the starting guess slightly, for example to q = (0.1, 0.1).
 
+## Worked example 1: the Jacobian at a bent pose
+<!-- bite: c9606abf-85dd-41e9-85d3-e1fabd33d1cd -->
+
+**Formula.** $J_{1k} = -\sum_{j\ge k} l_j\sin\varphi_j$, $J_{2k} = +\sum_{j\ge k} l_j\cos\varphi_j$ with cumulative $\varphi$.
+
+**Knowns:** $l = (1.5, 1.0)$, $q = (30^\circ, 60^\circ)$ so $\varphi = (30^\circ, 90^\circ)$. **Want:** $J$ and $\det J = ?$
+
+**Put in the values:** $J_{11} = -(1.5\sin 30^\circ + 1.0\sin 90^\circ) = -(0.75 + 1) = -1.75$; $J_{12} = -1.0$; $J_{21} = 1.5\cos 30^\circ + \cos 90^\circ = 1.299$; $J_{22} = 0$. So $J = \begin{bmatrix} -1.75 & -1.00 \\ 1.299 & 0 \end{bmatrix}$ and $\det J = l_1l_2\sin\theta_2 = 1.5 \times 1 \times \sin 60^\circ = \mathbf{1.299}$ — comfortably invertible, unlike the stretched start above. Bent poses are where Newton–Raphson earns its speed.
+
+## Seeing worked example 1
+<!-- bite: 20401731-13f0-41ac-b5b6-16f317b2771c -->
+
+![Worked example 1: Jacobian at q = (30, 60) degrees for links 1.5 and 1.0 m is [[-1.75, -1.00],[1.299, 0]] with determinant 1.299](images/robot-jac-we1.svg)
+
 ## The universal loop
 <!-- bite: 5af1b938-7c5b-4a13-9d68-082f070984ba -->
 
@@ -136,6 +150,20 @@ $$\Delta\boldsymbol{\theta} = J^{T}\left(JJ^{T} + \lambda^2 I\right)^{-1}\Delta\
 
 JJᵀ + λ²I is **always invertible**, so DLS has the **best stability** and works straight through singular poses, at **medium** speed — the damping trades a little accuracy per step for never blowing up. Stop when **‖Δx‖ < ε**.
 
+## Worked example 3: one DLS step (sane sizes, by construction)
+<!-- bite: 292ef6b6-4643-4adc-8910-7b8960dac4dd -->
+
+**Formula.** $\Delta\theta = J^T(JJ^T + \lambda^2 I)^{-1} e$.
+
+**Knowns:** $l = (1.5, 1.0)$ at $q = (0.3, 0.5)$ rad, target $(1.8, 1.2)$, $\lambda = 0.1$. FK gives hand $\approx (2.130, 1.161)$, so $e \approx (-0.330, 0.039)$. **Want:** $\Delta\theta = ?$
+
+**Put in the values:** $J \approx \begin{bmatrix} -1.161 & -0.717 \\ 2.130 & 0.697 \end{bmatrix}$; forming $JJ^T + 0.01I$, inverting the $2 \times 2$, and multiplying gives $\Delta\theta \approx \mathbf{(-0.239,\ +0.810)\ \text{rad}}$, so $q_1 \approx (0.061, 1.310)$. Compare the Newton–Raphson blow-up below ($-7.58, +14.09$ rad near a singularity): DLS steps stay the size of the problem because $\lambda^2 I$ caps the inverse. That trade — a little accuracy per step for always-sane steps — is the method in one step.
+
+## Seeing worked example 3
+<!-- bite: b1a41bbc-53ac-467e-8a2b-d53b7d3d0046 -->
+
+![Worked example 3: one damped-least-squares step from q = (0.3, 0.5) toward (1.8, 1.2) gives dq = (-0.239, 0.810) rad](images/robot-dls-we3.svg)
+
 ## Seeing the methods converge
 <!-- bite: 3d5a28c5-2dd1-4424-beec-516b544ac5b4 -->
 
@@ -198,6 +226,17 @@ The error is now ‖e₁‖ = √((2.8 − 3.43)² + (2.0 − 2.17)²) = 0.654 �
 
 ![Jacobian-transpose solution of the 3-link arm (1.8, 1.3, 1.0 m) reaching (2.8, 2.0): the start pose lies straight along the x-axis, the pose after one iteration has joint angles 0.41, 0.23 and 0.10 rad and ends near (3.43, 2.17), and the converged pose reaches the target](images/robot-jt-iterations.svg)
 
+## Worked example 2: one transpose step, fresh arm
+<!-- bite: 910d6a66-0f2b-445f-a1be-788544f5c065 -->
+
+**Formula.** $\Delta q = \alpha J^T e$ with $e = x_d - x(q)$ from FK.
+
+**Knowns:** $l = (1.2, 0.9, 0.7)$, $q_0 = (0,0,0)$, target $(1.5, 1.2)$, $\alpha = 0.04$. **Want:** $q_1 = ?$
+
+**Put in the values:** hand starts at $(2.8, 0)$, so $e = (-1.3, 1.2)$ and $J = [0\ 0\ 0;\ 2.8\ 1.6\ 0.7]$. Then $J^Te = (3.36, 1.92, 0.84)$ and $\Delta q = 0.04 \times$ that $= \mathbf{(0.134,\ 0.077,\ 0.034)\ \text{rad}}$. Same shape as Exam Q5 iteration 1 — the exam's exact routine, on new numbers. (FK at $q_1$ puts the hand near $(2.75, 0.52)$: closer, still far — linear convergence, as advertised.)
+
+![Worked example 2: one Jacobian-transpose step on links (1.2, 0.9, 0.7) toward (1.5, 1.2) gives joint angles (0.134, 0.077, 0.034) rad](images/robot-jt-we2.svg)
+
 ## How the methods compare on the exam arm
 <!-- bite: c17b8ab7-0507-4fae-a75d-30199f29323f -->
 
@@ -231,6 +270,20 @@ With clipping at 0.5 rad, Newton–Raphson and DLS each converge in **5** iterat
 Tutorials Q3 and Q9 use four links on a 2-D target: $n = 4$ joints, $m = 2$ coordinates, so the **degree of redundancy** is $d_r = n - m = 2$. $J$ is $2 \times 4$, which has no ordinary inverse — this is exactly what the pseudoinverse is for.
 
 Q9 checks reachability first: $l = (1.5, 2.0, 1.5, 1.0)$, so $R_{\max} = 6.0 > d = \sqrt{5^2 + 1^2} = 5.099$. Q3 meets the usual trap: at $q = 0$ the Jacobian's first row is all zeros, so $JJ^T$ is singular. Perturb to $q = (0.1, 0.1, 0.1, 0.1)$ before the first pseudoinverse step.
+
+## Worked example 4: one pseudoinverse step (redundant arm, sane start)
+<!-- bite: 40864374-2301-46b8-93a0-2e460c5f8f86 -->
+
+**Formula.** $\Delta q = J^T(JJ^T)^{-1} e$ for the $2 \times 3$ Jacobian.
+
+**Knowns:** $l = (1.0, 0.8, 0.6)$, $q_0 = (0.5, 0.5, 0.5)$ rad (bent — deliberately away from the singular straight pose), target $(1.6, 1.6)$. **Want:** $\Delta q = ?$
+
+**Put in the values:** FK at $q_0$ gives $(1.352, 1.751)$, so $e = (0.248, -0.151)$, and the pseudoinverse step is $\Delta q \approx \mathbf{(-0.090,\ -0.059,\ -0.025)\ \text{rad}}$ — the smallest joint step (in the least-squares sense) achieving the hand step, exactly the pseudoinverse's promise. Contrast starting near-straight, at $q = (0.1, 0.1, 0.1)$ toward a comparable target, where the pseudoinverse step explodes past $5\ \text{rad}$: redundancy helps only away from singularities, which is lesson 32's whole point.
+
+## Seeing worked example 4
+<!-- bite: e694f117-4e4e-40ce-aada-4690d1accb67 -->
+
+![Worked example 4: one pseudoinverse step on a redundant 3-link arm gives dq = (-0.090, -0.059, -0.025) rad, the minimum-norm step](images/robot-jpi-we4.svg)
 
 ## The Newton–Raphson loop in MATLAB
 <!-- bite: 9ca2ace7-fb00-424b-938c-57659837ba0e -->
@@ -275,6 +328,13 @@ Swapping the step line gives the other methods: `0.05 * J' * e` for the transpos
 - **Using Newton–Raphson on a redundant arm.** A 2 × 3 Jacobian has no inverse — that is the pseudoinverse's job.
 - **Skipping reachability.** If $d > R_{\max}$ no method converges; it will just stretch the arm and stall at a singularity.
 - **Getting the sign pattern wrong.** Row 1 of the planar Jacobian is all negative sines, row 2 all positive cosines.
+
+## Limits: iteration is a promise with conditions
+<!-- bite: c0b182f3-2ecb-4777-a4ef-150b1a499e33 -->
+
+- **Local methods, local truths.** All four methods improve a guess; none guarantees the global solution, a joint-limited solution, or any solution at all for unreachable targets. Reachability first, limits checked after.
+- **Stopping tests differ by method.** Step-size tests (NR, pseudoinverse) can stop on a small step that still misses if the Jacobian is poor; error tests (transpose, DLS) stop on what you actually care about. Match the test to the method (table above).
+- **Clipping changes guarantees.** Step clipping tames Newton–Raphson near singularities but voids its quadratic-convergence story. Report clipped runs as clipped.
 
 ## Check your understanding
 <!-- bite: 8eb63839-c65a-4d1e-ac2a-0dc1c016bc38 -->
@@ -357,6 +417,24 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="222ea243" answer="0.374" sigfigs="3" -->
+   For a two-link arm with $l_1 = 1.2\ \text{m}$, $l_2 = 0.8\ \text{m}$ at $\theta_2 = 0.4\ \text{rad}$, what is $\det J = l_1l_2\sin\theta_2$ (3 s.f.)?
+
+   <details><summary>Answer</summary>
+
+   $\det J = 1.2 \times 0.8 \times \sin 0.4 = 0.96 \times 0.389 = \mathbf{0.374}$.
+
+   </details>
+
+3. <!-- q: exact id="ea12ca03" answer="0.45" tolerance="0.001" -->
+   A 3-link arm $l = (2.0, 1.0, 1.5)$ starts at $q = 0$ toward $(3.0, 2.0)$ with Jacobian transpose, $\alpha = 0.05$. What is the first joint angle after one iteration, in radians?
+
+   <details><summary>Answer</summary>
+
+   Hand starts at $(4.5, 0)$, $e = (-1.5, 2.0)$, $J = [0\ 0\ 0;\ 4.5\ 2.5\ 1.5]$, so $\Delta q_1 = 0.05 \times 4.5 \times 2.0 = \mathbf{0.45\ \text{rad}}$.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 2c5e1ecf-c083-4bd3-85c3-1ae41d80f4e4 -->
 
@@ -382,6 +460,7 @@ Recap: Δx ≈ JΔθ; J row 1 = −Σ l sin φ, row 2 = +Σ l cos φ; NR J⁻¹�
 ## Related
 <!-- bite: 1befd765-c760-47fd-9429-31515b3275f1 -->
 
+- Previous: [[mechatronics/30-forward-and-inverse-kinematics|30 — Forward and Inverse Kinematics]] — the FK every iteration calls.
 - [[robotics/07-jacobians-and-singularities|Jacobians and Singularities]]: the Jacobian in 3D.
 - [[mechatronics/30-forward-and-inverse-kinematics|Forward and Inverse Kinematics]]: the forward kinematics every iteration calls.
 

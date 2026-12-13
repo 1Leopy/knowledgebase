@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Worked example 3 of lesson 34: one Jacobian column (leg 2, length 0.9 m at 70 degrees) is (-0.846, 0.308); at this pose det(JJ-transpose) = 1.217 and manipulability w = 1.103</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="230.0" y="107.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">det(JJ^T)</text>
+<rect x="240.0" y="90.0" width="270.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="518.0" y="107.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1.217</text>
+<text x="230.0" y="161.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">w</text>
+<rect x="240.0" y="144.0" width="244.7" height="24.0" fill="#059669" stroke="#059669" stroke-width="1" fill-opacity="0.85"/>
+<text x="492.7" y="161.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1.103</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 3: a Jacobian column and the determinant</text>
+<text x="320.0" y="230.0" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">column 2 = (-0.846, 0.308) m/rad</text>
+</svg>

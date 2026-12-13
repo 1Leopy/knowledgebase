@@ -95,6 +95,17 @@ $$\tau = \tfrac{1}{3}ma^2\ddot{\theta} + \tfrac{1}{2}mga\sin\theta$$
 
 exactly the exam's model. The first term is the rod's inertia; the second is gravity, acting at the centre of mass a/2 from the pivot.
 
+## Worked example 1: one-link torque at an instant, with numbers
+<!-- bite: cfaf35dc-4472-48c1-ab8b-66ef0ec526d1 -->
+
+**Formula.** $\tau = \tfrac13 m a^2 \ddot\theta + \tfrac12 m g a \sin\theta$.
+
+**Knowns:** $m = 3\ \text{kg}$, $a = 2\ \text{m}$, $\theta = 30^\circ$, $\ddot\theta = 0.5\ \text{rad/s}^2$, $g = 9.81$. **Want:** $\tau = ?$
+
+**Put in the values:** inertia term $= \tfrac13 \times 3 \times 4 \times 0.5 = 2.0\ \text{N·m}$; gravity term $= 0.5 \times 3 \times 9.81 \times 2 \times \sin 30^\circ = 14.715\ \text{N·m}$; total $\mathbf{\tau = 16.7\ \text{N·m}}$. Gravity dominates here (slow acceleration, raised rod) — the term table shows which physics owns the number before any controller is tuned.
+
+![Worked example 1: one-link torque at the instant: inertia 2.0 N m plus gravity 14.715 N m gives 16.7 N m](images/robot-dyn-we1.svg)
+
 ## Making it first order: the state variables
 <!-- bite: 2fa6d926-0b89-4da2-83c9-ecf4da3066ef -->
 
@@ -137,6 +148,20 @@ $$\begin{bmatrix}\dot{x}_1\\ \dot{x}_2\end{bmatrix} = \begin{bmatrix}0 & 1\\ -\d
 
 That is ẋ = Ax + Bu, y = Cx. With m = 2 kg, a = 1 m and g = 9.81 m/s²: A₂₁ = −3(9.81)/2 = −14.715 and B₂ = 3/2 = 1.5. The arm swings at √14.715 = 3.84 rad/s.
 
+## Worked example 2: state-space numbers for a heavier, longer rod
+<!-- bite: 9f2dfffd-b33d-405c-940e-be770a12a45c -->
+
+**Formula.** $A_{21} = -3g/(2a)$, $B_2 = 3/(ma^2)$, natural frequency $\omega_n = \sqrt{3g/(2a)}$.
+
+**Knowns:** $m = 4\ \text{kg}$, $a = 2\ \text{m}$, $g = 9.81$. **Want:** $A_{21}$, $B_2$, $\omega_n = ?$
+
+**Put in the values:** $A_{21} = -3 \times 9.81 / 4 = \mathbf{-7.36}$; $B_2 = 3/(4 \times 4) = \mathbf{0.1875}$; $\omega_n = \sqrt{7.3575} = \mathbf{2.71\ \text{rad/s}}$. Note $B_2$ shrank eightfold from the $m{=}2, a{=}1$ case ($1.5 \to 0.1875$): the same torque now buys far less angular acceleration. State-space entries are where “heavier and longer” becomes arithmetic.
+
+## Seeing worked example 2
+<!-- bite: 562ddad5-dd7d-4161-ba22-36b3b9b9b298 -->
+
+![Worked example 2: linearised entries A21 = -7.36, B2 = 0.1875, natural frequency 2.71 rad/s for m = 4 kg, a = 2 m](images/robot-dyn-we2.svg)
+
 ## How good is the linear model?
 <!-- bite: 8555fb2d-53d1-4563-90c5-c6a448764327 -->
 
@@ -165,6 +190,20 @@ $$\tau_2 = (0.35 + 0.5\cos q_2)\ddot{q}_1 + 0.35\,\ddot{q}_2 + 0.5\sin q_2\,\dot
 
 You can see the three parts of τ = Mq̈ + Cq̇ + g: the mass matrix (which changes with the elbow angle q₂), the velocity-coupling terms in sin q₂, and gravity. Both equations are checked against a numerical Euler–Lagrange calculation in `scripts/diagrams/mechatronics_robotics.py`.
 
+## Worked example 4: evaluating the two-link equations at an instant
+<!-- bite: 22c5964f-fd8f-4fc2-9cbf-28f64d8f7205 -->
+
+**Formula.** The two $\tau$ equations from the Lagrange section above, with numbers substituted.
+
+**Knowns:** $q = (30^\circ, 60^\circ)$, $\dot q = (1, 2)\ \text{rad/s}$, $\ddot q = (0.5, -1)\ \text{rad/s}^2$, $g = 9.81$, in the slides' model ($l_1=l_2=m_1=m_2=1$, $I_1=I_2=0.1$). **Want:** $\tau_1, \tau_2 = ?$
+
+**Put in the values:** $\tau_1 = (1.7 + \cos 60^\circ)(0.5) + (0.35 + 0.5\cos 60^\circ)(-1) - 0.5\sin 60^\circ (2 \times 1 \times 2 + 4) + 1.5g\cos 30^\circ + 0.5g\cos 90^\circ \approx \mathbf{9.78\ \text{N·m}}$; $\tau_2 = (0.35 + 0.5\cos 60^\circ)(0.5) + 0.35(-1) + 0.5\sin 60^\circ (1) + 0.5g\cos 90^\circ \approx \mathbf{0.38\ \text{N·m}}$. The elbow needs almost nothing at this instant — gravity on link 2 and its coupling terms happen to nearly cancel. Instant-by-instant evaluation is how the model earns its place in a controller loop.
+
+## Seeing worked example 4
+<!-- bite: e75fc3d4-ec24-4caa-8d18-083f235372f9 -->
+
+![Worked example 4: two-link Lagrangian torques evaluated at the instant are tau1 = 9.78 N m and tau2 = 0.38 N m](images/robot-dyn-we4.svg)
+
 ## Torques to hold a load: τ = JᵀF
 <!-- bite: b32d7fa2-1a99-4059-b098-eda19da150d1 -->
 
@@ -176,6 +215,20 @@ $$\boldsymbol{\tau} = J^{T}F = \begin{bmatrix}-1 & 1\\ -1 & 0\end{bmatrix}\begin
 
 The shoulder works hard; the elbow needs nothing, because the load is directly above it — no lever arm.
 
+
+## Worked example 3: τ = JᵀF with a zero shoulder (fresh force)
+<!-- bite: 787a9247-2bb0-4ebf-ac63-246eddb569fb -->
+
+**Formula.** $\boldsymbol\tau = J^T\mathbf{F}$ at the same pose $q = (0^\circ, 90^\circ)$, $l_1 = l_2 = 1$, so $J = \begin{bmatrix} -1 & -1 \\ 1 & 0 \end{bmatrix}$.
+
+**Knowns:** hand force $\mathbf{F} = (10, 10)\ \text{N}$ (diagonal push, not just up). **Want:** $\boldsymbol\tau = ?$
+
+**Put in the values:** $\boldsymbol\tau = \begin{bmatrix} -1 & 1 \\ -1 & 0 \end{bmatrix} \begin{bmatrix} 10 \\ 10 \end{bmatrix} = \mathbf{(0,\ -10)\ \text{N·m}}$. Row by row: $\tau_1 = -F_x + F_y = -10 + 10 = 0$ (the diagonal push passes through the shoulder's leverage balance exactly), while $\tau_2 = -F_x = -10\ \text{N·m}$. A zero entry is a result, not a mistake — check it against lever arms in the picture below.
+
+## Seeing worked example 3
+<!-- bite: c04579a7-daa4-464f-9d31-b1e54537eddb -->
+
+![Worked example 3: tau = J-transpose F at q = (0, 90) degrees with F = (10, 10) N gives tau = (0, -10) N m](images/robot-dyn-we3.svg)
 
 ## Seeing the lever arms
 <!-- bite: 27986d34-200f-4e93-8cb6-11335d39c618 -->
@@ -230,6 +283,14 @@ The slides list four challenges:
 - **Linearising with sin θ ≈ θ in degrees.** It only works in radians.
 - **Forgetting the operating point.** sin θ ≈ θ linearises about θ = 0; about another angle, you need a different approximation.
 - **Writing τ = J·F.** It is τ = J**ᵀ**F.
+- **Treating a zero torque entry as an error.** $\tau = J^TF$ legitimately returns zeros (worked example 3); verify by lever arms, do not “fix” the algebra.
+
+## Limits: models with stated reach
+<!-- bite: 2bc82c2d-07d2-4f86-8f50-68da3fa6e381 -->
+
+- **Two-link coefficients are model-specific.** Worked example 4's numbers belong to the slides' stated masses/inertias; change a link and the coefficients change. The method (energies → Euler–Lagrange) is the transferable part.
+- **Linearisation is local.** $A, B$ from $\sin\theta \approx \theta$ hold near the hanging pose in radians; large swings need the nonlinear model (the 60° drift in the picture above).
+- **No friction, flexibility or motor limits here.** Real inverse dynamics adds joint friction, gear elasticity and torque saturation — extensions of, not replacements for, $\tau = M\ddot q + C\dot q + g$.
 
 ## Check your understanding
 <!-- bite: 80f1d9ee-ca4d-4a07-bfb9-e80dc47d69a7 -->
@@ -312,6 +373,24 @@ Try each one before you open the answer.
 
    </details>
 
+2. <!-- q: exact id="6b383b8a" answer="29.43" tolerance="0.01" -->
+   A one-link arm has $m = 3\ \text{kg}$, $a = 2\ \text{m}$ held horizontal ($\theta = 90^\circ$ from hanging) at rest. What gravity torque, in N·m, must the joint supply to hold it?
+
+   <details><summary>Answer</summary>
+
+   $\tau_g = \tfrac12 m g a \sin 90^\circ = 0.5 \times 3 \times 9.81 \times 2 = \mathbf{29.43\ \text{N·m}}$ (inertia term zero at rest).
+
+   </details>
+
+3. <!-- q: exact id="ea721520" answer="0.6" tolerance="0.001" -->
+   For a one-link arm with $m = 5\ \text{kg}$, $a = 1\ \text{m}$, what is $B_2 = 3/(ma^2)$ in its state-space form?
+
+   <details><summary>Answer</summary>
+
+   $B_2 = 3/(5 \times 1^2) = \mathbf{0.6}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 6578dce4-7f20-4a21-b4ce-28f48777d659 -->
 
@@ -324,6 +403,7 @@ Recap: τ = M(q)q̈ + C(q, q̇)q̇ + g(q); Newton–Euler is recursive (forward 
 ## Related
 <!-- bite: ed528611-771e-4c3e-bd12-6c1bb3015563 -->
 
+- Previous: [[mechatronics/34-parallel-manipulators|34 — Parallel Manipulators]] — the other build whose dynamics this lesson's methods also serve.
 - [[robotics/09-dynamics|Robotics: Dynamics]]: robot dynamics in 3-D.
 - [[mechatronics/16-rotational-systems|Rotational Systems]]: the same inertia–spring–damper physics on a shaft.
 - [[control-theory/index|Control Theory]]: what to do with a state-space model.

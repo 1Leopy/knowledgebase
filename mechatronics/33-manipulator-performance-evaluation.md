@@ -61,6 +61,17 @@ Each $q_i$ is measured from the horizontal at the start of its own link, so link
 
 The reachable region lies inside the upper half-disc of radius $R_{\max} = 4.2$ m, whose area $\tfrac{1}{2}\pi R^2 = 27.7\text{ m}^2$ is an **upper bound** on the workspace area.
 
+## Worked example 1: workspace bound for a fresh arm
+<!-- bite: b17f626f-96fa-4fd1-86e2-6c21ced4f460 -->
+
+**Formula.** Half-disc bound (links confined to a half-plane): $\text{area} \le \tfrac12\pi R_{\max}^2$ with $R_{\max} = \sum l_i$.
+
+**Knowns:** total link length $3.2\ \text{m}$, all absolute angles in $[0^\circ, 180^\circ]$. **Want:** bound $= ?$
+
+**Put in the values:** $x \in [-3.2, 3.2]$, $y \in [0, 3.2]$, bound $= \tfrac12\pi \times 3.2^2 = \mathbf{16.1\ \text{m}^2}$. It is an *upper bound*: the ring/disc argument of lesson 30 plus the half-plane restriction. Quoting it as the workspace area (rather than its bound) is the slip — gaps and the $y = 0$ axis (next sections) shrink the true set.
+
+![Worked example 1: upper half-disc workspace bound for total length 3.2 m is 16.1 square metres](images/robot-perf-ws.svg)
+
 ## A single pose is a point, not a volume
 <!-- bite: b7f04d70-795b-4fe5-8d62-b3fc936e2f36 -->
 
@@ -78,6 +89,17 @@ The workspace is the set of *all* such points as the joints sweep their ranges �
 The six links at the tutorial's angles, ending at the one point the sums give: $(-1.076, 2.729)$ m.
 
 ![The six-link arm of tutorial T_4 at q = 45, 60, 90, 120, 150 and 180 degrees, with links 0.5, 0.7, 0.8, 0.6, 0.9 and 0.7 m. The links climb up and curl back to the left, and the hand ends at x = -1.076 m, y = 2.729 m: one point, not an area](images/sweep-t4-pose.svg)
+
+## Worked example 2: one pose under the absolute-angle convention
+<!-- bite: 0254877b-b833-45c0-821d-82a766278cb7 -->
+
+**Formula.** $x = \sum l_i\cos q_i$, $y = \sum l_i\sin q_i$ with $q_i$ *absolute* (tutorial convention — do not cumulate).
+
+**Knowns:** links $(0.5, 0.4, 0.3)\ \text{m}$ at absolute angles $(90^\circ, 60^\circ, 30^\circ)$. **Want:** hand point $= ?$
+
+**Put in the values:** $x = 0.5\cos 90^\circ + 0.4\cos 60^\circ + 0.3\cos 30^\circ = 0 + 0.200 + 0.260 = \mathbf{0.460\ \text{m}}$; $y = 0.5\sin 90^\circ + 0.4\sin 60^\circ + 0.3\sin 30^\circ = 0.500 + 0.346 + 0.150 = \mathbf{0.996\ \text{m}}$. One pose, one point — the workspace is the sweep of all such points, never this single sum.
+
+![Worked example 2: three links at absolute angles 90, 60, 30 degrees land at (0.460, 0.996) m: one point, not an area](images/robot-perf-pose.svg)
 
 ## Estimating the workspace numerically
 <!-- bite: ff69da18-127c-4879-8c14-35e8e94b7516 -->
@@ -110,6 +132,17 @@ With ranges (180°, 150°, 160°, 170°, 180°, 180°) and the six link lengths:
 
 (units: degrees per metre). Highest to lowest: J1, J4, J6, J2, then J3 = J5. A high index means a lot of angular freedom for a short link — fine, controllable motion; a low one means a long link with comparatively little range.
 
+## Worked example 3: JPI ranking, fresh joints
+<!-- bite: e8e92eaa-3637-44fd-bc34-baf102971f8a -->
+
+**Formula.** $\text{JPI} = \text{joint range} / \text{link length}$ (degrees per metre here).
+
+**Knowns:** J1: $150^\circ$ on $0.6\ \text{m}$; J2: $200^\circ$ on $1.0\ \text{m}$; J3: $120^\circ$ on $0.4\ \text{m}$. **Want:** ranking $= ?$
+
+**Put in the values:** J1 $= 150/0.6 = 250$; J2 $= 200/1.0 = 200$; J3 $= 120/0.4 = \mathbf{300}$. Ranking highest first: $\mathbf{J3 > J1 > J2}$. The largest *range* (J2's $200^\circ$) ranks last — JPI rewards range per metre, so short links with honest travel win. Confusing raw range with JPI is the slip this ranking exists to catch.
+
+![Worked example 3: joint performance indices 300, 250 and 200 degrees per metre, ranked J3 above J1 above J2](images/robot-perf-jpi.svg)
+
 ## Manipulability at a pose
 <!-- bite: 73ae2509-453c-4d5d-8f33-913c74cb5a9c -->
 
@@ -120,6 +153,20 @@ $$w = \sqrt{\det(JJ^{T})}$$
 With the tutorial's convention, the columns of J are (−lᵢ sin qᵢ, lᵢ cos qᵢ). Working it through, det(JJᵀ) = 5.35, so **w = 2.31**.
 
 **Q3(b)** — its significance: w measures how freely the hand can move and push in every direction at this pose. Large w means the arm can move quickly and precisely in any direction; w near zero means it is close to a singularity, with some directions almost lost and joint speeds blowing up. So a task should be planned in poses with high w.
+
+## Worked example 4: manipulability at a fresh pose
+<!-- bite: ac8a6faa-4237-45ac-a6b3-2f16f14f7b06 -->
+
+**Formula.** $w = \sqrt{\det(JJ^T)}$ with tutorial-convention columns $(-l_i\sin q_i,\ l_i\cos q_i)$.
+
+**Knowns:** links $(1.2, 0.8, 0.6)\ \text{m}$ at absolute angles $(30^\circ, 60^\circ, 90^\circ)$. **Want:** $w = ?$
+
+**Put in the values:** $J = \begin{bmatrix} -0.600 & -0.693 & -0.600 \\ 1.039 & 0.400 & 0 \end{bmatrix}$; $JJ^T$ has determinant $0.677$, so $w = \sqrt{0.677} = \mathbf{0.823}$. Modest and nonzero: this pose moves the hand reasonably in all directions, neither stretched (w near 0) nor at the arm's best. Compute the determinant from $JJ^T$ — $J$ is $2 \times 3$ and has no determinant of its own.
+
+## Seeing worked example 4
+<!-- bite: 58f1fc17-6ee2-4d2c-a994-28b88963ce2d -->
+
+![Worked example 4: manipulability at the pose is sqrt(0.677) = 0.823](images/robot-perf-manip.svg)
 
 ## Seeing manipulability
 <!-- bite: ba4e87ea-be8b-451c-ae08-190dee90cd38 -->
@@ -140,6 +187,20 @@ A **task-based performance index** scores the arm at the poses the task actually
 $$\delta x = 0.0169\ \text{m}, \qquad \delta y = 0.0125\ \text{m}, \qquad \lVert\delta\mathbf{x}\rVert = 0.021\ \text{m}$$
 
 In the worst case, with every error pushing the same way, δx = Σ|J₁ₖ| × 0.01 = 0.035 m.
+
+## Worked example 5: error propagation, root-sum-square vs worst case
+<!-- bite: 0c81c0b5-a9f4-4f3c-aee4-58ca13969db7 -->
+
+**Formula.** $\delta x \approx J\,\delta q$ per coordinate; independent errors combine root-sum-square per row.
+
+**Knowns:** one Jacobian row $(-0.8, -0.5, 0.3)\ \text{m/rad}$; every joint may err by $0.01\ \text{rad}$. **Want:** hand error root-sum-square and worst case $= ?$
+
+**Put in the values:** contributions $0.008, 0.005, 0.003\ \text{m}$; root-sum-square $= \sqrt{0.008^2 + 0.005^2 + 0.003^2} = \mathbf{0.0099\ \text{m}}$; worst case (all conspiring) $= (0.8 + 0.5 + 0.3) \times 0.01 = \mathbf{0.016\ \text{m}}$. Report both with their assumptions — lesson 8's discipline, now with Jacobian rows. The largest entry ($-0.8$, the longest lever) dominates either way: that entry is where encoder money goes.
+
+## Seeing worked example 5
+<!-- bite: 5d761e64-b4a6-4408-9bfb-a4e531147423 -->
+
+![Worked example 5: root-sum-square hand error 0.0099 m versus worst-case 0.016 m for joint errors of 0.01 rad](images/robot-perf-err.svg)
 
 ## Using the indices to improve a design
 <!-- bite: 62ad9510-5362-4769-8962-fdf17cd09aa3 -->
@@ -173,6 +234,14 @@ For Q5's 3-D workspace, the same reasoning gives an upper bound: a sphere of rad
 - **Trusting naive random sampling.** Uniform random joint angles barely reach the workspace edge and underestimate its size.
 - **Using det(J) for a non-square J.** Use √det(JJᵀ).
 - **Adding joint errors linearly and calling it "the" error.** That is the worst case; independent errors combine by root-sum-square.
+- **Quoting the half-disc bound as the area.** $16.1\ \text{m}^2$ bounds worked example 1's arm; gaps on the axis and unlined-up poses shrink the true workspace (the Monte Carlo lesson of this tutorial).
+
+## Limits: indices compare, they do not certify
+<!-- bite: f76c69c1-bb4d-4e88-966b-8d5b51d2aa90 -->
+
+- **Convention-bound numbers.** JPI in degrees/metre, $w$ mixing metres and radians, absolute vs relative angles (T_4 vs lesson 30): indices are comparable only inside one stated convention.
+- **Bounds are not estimates.** Half-disc and sphere bounds overshoot; Monte Carlo under-samples the rim from below. Report method with number, as Q5 demands.
+- **Pose-local scores.** Manipulability and error propagation describe the pose evaluated. A good score at one pose, near-singular half a metre away, certifies nothing about the task path.
 
 ## Check your understanding
 <!-- bite: 1f1ad436-228f-4424-ad8d-f2ddcdec8877 -->
@@ -243,6 +312,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 3ea12354-d910-496f-9612-ea4f848a8b0e -->
+
+Fresh numbers, tutorial convention (absolute angles) where stated.
+
+1. <!-- q: exact id="d38e3611" answer="9.817" sigfigs="3" -->
+   A planar arm's links point into the upper half-plane and total $2.5\ \text{m}$. What is the workspace area upper bound $\tfrac12\pi R_{\max}^2$, in $\text{m}^2$ (3 s.f.)?
+
+   <details><summary>Answer</summary>
+
+   $\tfrac12\pi \times 2.5^2 = \mathbf{9.82\ \text{m}^2}$ (an upper bound, not the area).
+
+   </details>
+
+2. <!-- q: exact id="94b02c35" answer="400" tolerance="0.01" -->
+   A joint has range $140^\circ$ driving a $0.35\ \text{m}$ link. What is its joint performance index in degrees per metre?
+
+   <details><summary>Answer</summary>
+
+   $140 / 0.35 = \mathbf{400}$ degrees per metre.
+
+   </details>
+
+3. <!-- q: exact id="8d7a1a58" answer="0.0108" sigfigs="3" -->
+   One Jacobian row is $(0.6, -0.4)\ \text{m/rad}$; each of two joints may err by $0.015\ \text{rad}$ independently. Using root-sum-square, what is the hand-coordinate error in metres (3 s.f.)?
+
+   <details><summary>Answer</summary>
+
+   $\sqrt{(0.6 \times 0.015)^2 + (0.4 \times 0.015)^2} = \sqrt{0.009^2 + 0.006^2} = \mathbf{0.0108\ \text{m}}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 91ec4f0e-d010-40b7-88a8-12c9c93b6269 -->
 
@@ -255,6 +356,7 @@ Recap: workspace bound ½πR_max² (planar, half-plane links); one pose is one p
 ## Related
 <!-- bite: 5b3abaac-a024-48a9-bef0-33fbd9214cc8 -->
 
+- Previous: [[mechatronics/32-redundancy-and-singularities|32 — Redundancy and Singularities]] — the manipulability this lesson scores with.
 - [[mechatronics/08-measurement-uncertainty|Measurement Uncertainty and Error Propagation]]: the root-sum-square rule used here.
 - [[mechatronics/32-redundancy-and-singularities|Redundancy and Singularities]]: manipulability.
 

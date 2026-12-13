@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>Worked example 4 of lesson 32: for cost C = ||q - q0|| squared with q0 = (0.5,0.5,0.5) and q = (0.8,0.2,0.5), the gradient is (0.6, -0.6, 0): descend it to drift the spare joints back toward q0</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="200.0" y="102.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">grad 1</text>
+<rect x="210.0" y="85.0" width="162.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="380.0" y="102.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">+0.6</text>
+<text x="200.0" y="154.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">grad 2</text>
+<rect x="210.0" y="137.0" width="162.0" height="24.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.85"/>
+<text x="380.0" y="154.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">-0.6</text>
+<text x="200.0" y="206.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">grad 3</text>
+<rect x="210.0" y="189.0" width="5.4" height="24.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" fill-opacity="0.85"/>
+<text x="223.4" y="206.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 4: gradient of the comfortable-pose cost</text>
+</svg>

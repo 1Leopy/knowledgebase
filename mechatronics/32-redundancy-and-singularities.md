@@ -43,6 +43,17 @@ $$d_r = n - m$$
 A 3-link planar arm placing its hand at a point ($m = 2$) has $d_r = 1$. A 7-joint arm placing and orienting its hand in space ($m = 6$) has $d_r = 1$. A 6-joint arm doing a 4-coordinate task has $d_r = 2$. With $d_r$ spare freedoms, there are infinitely many joint solutions for the same hand position — a family of poses with $d_r$ "dimensions" of choice.
 
 
+## Worked example 1: degrees of redundancy, fresh cases
+<!-- bite: 3d4bc016-4a08-4460-8d4e-6b04db0194fd -->
+
+**Formula.** $d_r = n - m$.
+
+**Knowns:** (a) 3-link planar arm, point task $m=2$; (b) 7-joint arm, spatial task $m=6$; (c) 6-joint arm, 4-coordinate task; (d) 5-link planar arm, point task. **Want:** each $d_r = ?$
+
+**Put in the values:** (a) $3-2 = \mathbf{1}$; (b) $7-6 = \mathbf{1}$; (c) $6-4 = \mathbf{2}$; (d) $5-2 = \mathbf{3}$. Each spare freedom is a dimension along which the pose family (same hand, different joints) can move — (d) has a three-parameter family of elbow stories for one hand position. $d_r$ counts options before any of them is used wisely.
+
+![Worked example 1: degrees of redundancy 1, 1, 2 and 3 for the four stated arms](images/robot-dr-we1.svg)
+
 ## Seeing redundancy
 <!-- bite: 6d7fc176-6e3c-4eca-af6c-b3d9cb506c62 -->
 
@@ -123,6 +134,17 @@ It is zero at a singularity and grows the further away you are. For a two-link a
 
 Best at a right-angled elbow, worst stretched or folded. For our three-link arm at q = (0.3, 0.6, 0.4) rad, w = 1.91 — well clear of zero.
 
+## Worked example 2: manipulability near the stretched pose
+<!-- bite: 553a834a-8f67-47c1-b9fa-696f122174fd -->
+
+**Formula.** Two-link: $w = l_1l_2|\sin\theta_2|$.
+
+**Knowns:** $l_1 = 2\ \text{m}$, $l_2 = 1.5\ \text{m}$; elbow $\theta_2 = 45^\circ$ vs $5^\circ$. **Want:** $w$ at both $= ?$
+
+**Put in the values:** at $45^\circ$: $2 \times 1.5 \times \sin 45^\circ = \mathbf{2.12}$; at $5^\circ$: $3 \times \sin 5^\circ = \mathbf{0.26}$. Same arm, same links — eight times less freedom five degrees from straight. $w$ is the early-warning gauge: it collapses *before* the exact singular pose, which is the whole point of monitoring it.
+
+![Worked example 2: manipulability 2.12 at a 45-degree elbow falls to 0.26 at 5 degrees, near the stretched singularity](images/robot-manip-we2.svg)
+
 ## Strategy 1: optimisation
 <!-- bite: 10fe588b-79b0-41a1-b7ce-945baec6c93e -->
 
@@ -163,6 +185,28 @@ The "something useful" is a gradient step on the secondary objective:
 
 The notes write the formula with $\nabla C$; the sign just depends on whether $C$ is something to shrink or to grow. With $d_r$ spare joints, the null space has $d_r$ dimensions — so a 6-joint arm with $d_r = 2$ can pursue two secondary objectives at once.
 
+## Worked example 3: projecting a joint motion into the null space
+<!-- bite: bc8c5cc3-9159-4ff6-80e5-396a0c759cec -->
+
+**Formula.** Null-space part $= (I - J^+J)z$; verify $J \times (\text{projection}) = 0$.
+
+**Knowns:** $J = \begin{bmatrix} -1 & -1 & 0 \\ 2 & 1 & 1 \end{bmatrix}$ (a three-link pose), desired spare motion $z = (1, 0, 0)$. **Want:** the projected motion $= ?$
+
+**Put in the values:** $Jz = (-1, 2)$; the pseudoinverse part is $J^+Jz = (2/3, 1/3, 1/3)$; subtracting, the projection is $\mathbf{(1/3,\ -1/3,\ -1/3)}$. Check: $J \times (1/3, -1/3, -1/3) = (-1/3 + 1/3 + 0,\ 2/3 - 1/3 - 1/3) = (0, 0)$ exactly. The joints move — clearly — and the hand does not. That identity, verified by arithmetic, is null-space projection.
+
+![Worked example 3: projecting z = (1,0,0) into the null space of J gives (0.33, -0.33, -0.33), and J times the projection is zero](images/robot-null-we3.svg)
+
+## Worked example 4: the comfortable-pose gradient
+<!-- bite: 10368745-0b6c-4f37-9a60-b05c279a4896 -->
+
+**Formula.** $C = \|q - q_0\|^2$, $\nabla C = 2(q - q_0)$; null-space step uses $z = -k\nabla C$.
+
+**Knowns:** $q = (0.8, 0.2, 0.5)$ rad, $q_0 = (0.5, 0.5, 0.5)$ rad. **Want:** $\nabla C = ?$
+
+**Put in the values:** $\nabla C = 2 \times (0.3, -0.3, 0) = \mathbf{(0.6,\ -0.6,\ 0)}$. Descending it (with the minus sign, projected) pulls joint 1 down and joint 2 up, both toward $0.5$, while joint 3 — already comfortable — is left alone. The gradient *is* the secondary objective's steering wheel.
+
+![Worked example 4: gradient (0.6, -0.6, 0) of the comfortable-pose cost at q = (0.8, 0.2, 0.5) toward q0 = (0.5, 0.5, 0.5)](images/robot-cost-we4.svg)
+
 ## Strategy 3: singularity avoidance
 <!-- bite: c8a57f0e-fefd-4a97-8ff8-2dba8046b7db -->
 
@@ -202,6 +246,14 @@ Topic 2's tutorials set these up on 6- and 7-joint arms. Each one is about choos
 - **Putting the secondary task outside the null space.** Adding z directly, without (I − J⁺J), drags the hand off the target.
 - **The sign of the gradient.** Descend a cost (−∇C), ascend a benefit (+∇w).
 - **Confusing the types.** Fully stretched or folded elbow = arm singularity; aligned wrist axes = wrist singularity; target above the base = base singularity.
+- **Monitoring only at the singularity.** $w$ warns early (worked example 2: still $0.26$ at $5^\circ$ from straight, joint speeds already large). Plan poses by $w$, not by det ≠ 0 alone.
+
+## Limits: index numbers, honest scope
+<!-- bite: a6d916e9-15a8-4317-8d64-3ef045c3cd7f -->
+
+- **Manipulability is pose-local and unit-dependent.** $w = \sqrt{\det(JJ^T)}$ mixes metres and radians as the Jacobian does; compare poses of one arm, or arms with stated units — not bare numbers across conventions.
+- **Null-space freedom needs redundancy.** With $d_r = 0$ the projector $(I - J^+J)$ is the zero matrix: there is nowhere spare to move. Strategies 1–3 all spend $d_r$; none creates it.
+- **Costs are choices.** Comfortable pose, manipulability ascent and condition-number penalties steer differently; the mathematics guarantees the hand task, the cost choice is engineering judgement stated in the answer.
 
 ## Check your understanding
 <!-- bite: c3eedaa5-be00-473b-9f8e-b0357d472a53 -->
@@ -294,6 +346,24 @@ Try each one before you open the answer.
 
    </details>
 
+3. <!-- q: exact id="d0fc6a0a" answer="2" tolerance="0.01" -->
+   A 6-joint arm must satisfy a 4-coordinate task. What is its degree of redundancy?
+
+   <details><summary>Answer</summary>
+
+   $d_r = 6 - 4 = \mathbf{2}$ — a two-dimensional null space is available for secondary objectives.
+
+   </details>
+
+4. <!-- q: exact id="c7377360" answer="0.831" sigfigs="3" -->
+   A two-link arm has $l_1 = 1.2\ \text{m}$, $l_2 = 0.8\ \text{m}$ with elbow $\theta_2 = 60^\circ$. What is $w = l_1l_2|\sin\theta_2|$ (3 s.f.)?
+
+   <details><summary>Answer</summary>
+
+   $w = 1.2 \times 0.8 \times \sin 60^\circ = 0.96 \times 0.866 = \mathbf{0.831}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: 81b1517f-a431-440e-8716-4d99be9b6592 -->
 
@@ -306,6 +376,7 @@ Recap: $d_r = n - m$; singular when $\det(J)$ or $\det(JJ^T) = 0$, causing lost 
 ## Related
 <!-- bite: 2f654045-1e2a-4cd2-aeaa-a21855632f02 -->
 
+- Previous: [[mechatronics/31-numerical-inverse-kinematics|31 — Numerical Methods for Inverse Kinematics]] — the pseudoinverse and DLS this lesson builds on.
 - [[robotics/07-jacobians-and-singularities|Jacobians and Singularities]]: singularities in 3-D arms.
 - [[mechatronics/31-numerical-inverse-kinematics|Numerical Methods for Inverse Kinematics]]: damped least squares and the pseudoinverse.
 

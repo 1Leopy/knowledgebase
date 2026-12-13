@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img">
+<title>Worked example 2 of lesson 32: manipulability w = l1 l2 |sin theta2| for links 2 and 1.5 m: 2.12 at elbow 45 degrees but only 0.26 at 5 degrees, near the stretched singularity</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="220.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">elbow 45 deg</text>
+<rect x="230.0" y="95.0" width="270.0" height="24.0" fill="#2563eb" stroke="#2563eb" stroke-width="1" fill-opacity="0.85"/>
+<text x="508.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">w = 2.12</text>
+<text x="220.0" y="168.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">elbow 5 deg</text>
+<rect x="230.0" y="151.0" width="33.1" height="24.0" fill="#dc2626" stroke="#dc2626" stroke-width="1" fill-opacity="0.85"/>
+<text x="271.1" y="168.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">w = 0.26</text>
+<text x="320.0" y="40.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">worked example 2: near-singular means small w</text>
+</svg>

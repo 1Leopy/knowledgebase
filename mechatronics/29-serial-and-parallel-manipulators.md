@@ -72,6 +72,39 @@ Here is the cumulative-error idea with numbers. A two-link arm is stretched stra
 
 In the worst case both errors push the same way: 0.010 + 0.004 = **0.014 m = 14 mm**. The joint nearest the base matters most, because its error is multiplied by the longest lever. Add more joints and the errors keep piling up.
 
+## Worked example 1: worst-case tip error, three links (fresh numbers)
+<!-- bite: 004b9006-17d4-4586-b3f8-a281682b45b4 -->
+
+**Formula.** Each joint's tip contribution is (distance from that joint to the tip) × (angle error). Worst case adds them.
+
+**Knowns:** straight arm, links $0.5, 0.4, 0.3\ \text{m}$ (tip levers $1.2, 0.7, 0.3\ \text{m}$); every joint may be off by $0.005\ \text{rad}$. **Want:** worst-case tip error $= ?$
+
+**Put in the values:** $1.2 \times 0.005 = 6.0\ \text{mm}$, $0.7 \times 0.005 = 3.5\ \text{mm}$, $0.3 \times 0.005 = 1.5\ \text{mm}$; total $\mathbf{11\ \text{mm}}$. The base joint alone contributes over half — precision money belongs at the base first, exactly as lesson 33 will formalise.
+
+![Worked example 1: joint errors of 0.005 rad with levers 1.2, 0.7, 0.3 m contribute 6, 3.5 and 1.5 mm, worst total 11 mm](images/robot-err-we1.svg)
+
+## Worked example 2: independent errors combine by root-sum-square
+<!-- bite: 52068dae-1ff7-4c13-8209-b9337030151f -->
+
+**Formula.** Independent errors: $\sqrt{6.0^2 + 3.5^2 + 1.5^2}\ \text{mm}$ (lesson 8's rule), instead of the plain sum.
+
+**Knowns:** worked example 1's three contributions. **Want:** combined tip error $= ?$
+
+**Put in the values:** $\sqrt{36 + 12.25 + 2.25} = \sqrt{50.5} = \mathbf{7.1\ \text{mm}}$, against the $11\ \text{mm}$ worst case. The slip is quoting the worst case as *the* error: worst case assumes every error conspires one way, root-sum-square assumes independence. State which you computed.
+
+![Worked example 2: worst-case addition gives 11 mm where independent root-sum-square gives 7.1 mm](images/robot-err-we2.svg)
+
+## Worked example 3: parallel leg errors average instead
+<!-- bite: fbd516c9-382b-460e-9ac7-f90b48251228 -->
+
+**Formula.** A shared platform averages its legs' tip errors: $\text{platform error} = (\text{sum of leg errors})/(\text{number of legs})$ in this teaching picture.
+
+**Knowns:** three legs carry tip errors $+6, -3, +3\ \text{mm}$ at one pose. **Want:** platform displacement $= ?$
+
+**Put in the values:** $(6 - 3 + 3)/3 = \mathbf{+2\ \text{mm}}$. Compare the serial chain above: errors there *accumulate* down the levers; here they *average* across legs sharing one platform. That contrast — pile-up versus averaging — is the precision half of the serial/parallel choice in one calculation.
+
+![Worked example 3: leg errors +6, -3, +3 mm average to a +2 mm platform displacement](images/robot-err-we3.svg)
+
 ## Parallel manipulators: strengths
 <!-- bite: 789370ab-3e61-463e-b91b-f5718f4e8746 -->
 
@@ -118,6 +151,15 @@ Put the two lists together and the choice usually makes itself:
 - **Assuming more joints always means better.** Each extra joint adds reach and flexibility, but also error, flexibility and complexity.
 - **Saying parallel robots are easier because they are stiffer.** They are stiffer, but their kinematics and control are harder.
 - **Forgetting that serial error grows with distance from the joint.** A base-joint error is multiplied by the whole arm's length.
+- **Quoting worst case as the error.** Worst-case addition and root-sum-square answer different questions (worked example 2); name which one you computed.
+- **Assuming parallel averaging fixes everything.** Leg errors average at the platform, but a rigid parallel platform also *constrains* legs: mismatched leg lengths bind instead of merely averaging (lesson 34's model says so plainly).
+
+## Limits: error sketches, not error budgets
+<!-- bite: 15623700-2153-4fa5-9ac2-1cb0292ff829 -->
+
+- **Small-angle sketch.** Tip error $\approx$ lever × angle error assumes small errors and a stretched pose; bent poses project only part of each error onto a given direction (the Jacobian of lesson 31 does this properly).
+- **Teaching averages.** Worked example 3's platform average is the course's simplified centroid picture, not a full parallel-mechanism constraint solve (lesson 34 states the simplification).
+- **Counting joints is not dexterity.** DOF counts freedom, not quality: a 6-DOF arm can still be singular (lesson 32) at the pose that matters.
 
 ## Check your understanding
 <!-- bite: 697094da-cf8c-429c-8c01-e07a259df6dc -->
@@ -188,6 +230,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 34092ea1-013d-4e4d-8701-81217c7ebbac -->
+
+Fresh numbers. Worst case unless stated otherwise.
+
+1. <!-- q: exact id="a5ed6385" answer="24" tolerance="0.01" -->
+   A straight three-link arm has links $0.8, 0.5, 0.2\ \text{m}$ (tip levers $1.5, 0.7, 0.2\ \text{m}$). Each joint may be wrong by $0.01\ \text{rad}$. What is the worst-case tip error, in mm?
+
+   <details><summary>Answer</summary>
+
+   Contributions: $1.5 \times 0.01 = 15\ \text{mm}$, $0.7 \times 0.01 = 7\ \text{mm}$, $0.2 \times 0.01 = 2\ \text{mm}$; total $\mathbf{24\ \text{mm}}$.
+
+   </details>
+
+2. <!-- q: exact id="8bc5075c" answer="16.673" sigfigs="3" -->
+   For the same arm and errors, what is the root-sum-square tip error, in mm (3 s.f.), treating the joint errors as independent?
+
+   <details><summary>Answer</summary>
+
+   $\sqrt{15^2 + 7^2 + 2^2} = \sqrt{278} = \mathbf{16.7\ \text{mm}}$.
+
+   </details>
+
+3. <!-- q: exact id="4c8047ed" answer="2" tolerance="0.01" -->
+   A planar serial arm has four revolute joints and must place its hand at a point $(x, y)$ (2 task coordinates). What is its degree of redundancy $d_r = n - m$?
+
+   <details><summary>Answer</summary>
+
+   $d_r = 4 - 2 = \mathbf{2}$ spare freedoms — a two-parameter family of poses reaches the same point (lesson 32 uses this).
+
+   </details>
+
 ## Before moving on
 <!-- bite: bffe1d12-3d96-4e8c-a7ee-c307460ce5b0 -->
 
@@ -200,6 +274,7 @@ Recap: serial = one chain, wide workspace and easy modelling, but singularities,
 ## Related
 <!-- bite: 8dcbbe87-3427-4314-8bd8-54d5d9c565b5 -->
 
+- Previous: [[mechatronics/28-supervisory-and-sequential-control|28 — Supervisory and Sequential Control]] — the sequenced actuators this section now moves.
 - [[robotics/01-what-robotics-actually-is|What Robotics Actually Is]]: the wider picture of robots.
 - [[mechatronics/34-parallel-manipulators|Parallel Manipulators]]: the parallel build analysed.
 

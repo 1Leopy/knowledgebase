@@ -59,6 +59,17 @@ The fingers press sideways with N; friction at each contact pushes up with at mo
 
 ![Two fingers holding a 0.5 kg block from opposite sides: each presses inward with a normal force N, and friction at each contact can push up by at most mu N with mu = 0.4. The two friction forces must hold up the weight W = 4.905 N, so 2 times 0.4 times N must be at least 4.905, giving N at least 6.13 N](images/sweep-two-finger-friction.svg)
 
+## Worked example 1: squeeze for a heavier object
+<!-- bite: 1f588569-2119-4351-ab74-ed955ecfce1f -->
+
+**Formula.** $2\mu N \ge W = mg$ for a two-finger antipodal hold by friction alone.
+
+**Knowns:** $m = 2\ \text{kg}$, $\mu = 0.3$, $g = 9.81$. **Want:** minimum $N$ per finger $= ?$
+
+**Put in the values:** $W = 19.62\ \text{N}$, so $N \ge 19.62 / (2 \times 0.3) = \mathbf{32.7\ \text{N}}$. Quadrupling the textbook example's mass (0.5 → 2 kg) while cutting $\mu$ (0.4 → 0.3) multiplies the squeeze fivefold — friction grasps are unforgiving about surface condition, which is why pads and margin exist.
+
+![Worked example 1: a 2 kg object held by two fingers with mu = 0.3 needs at least 32.7 N of squeeze per finger](images/robot-grasp-we1q.svg)
+
 ## Equilibrium of the grasped object
 <!-- bite: 38a5139d-6509-4fe5-a9fe-64560e4d4e5e -->
 
@@ -100,6 +111,17 @@ Three fingers press with F = (10, 12, 8) N at contact points 0.05, 0.06 and 0.04
 2. **Total torque:** 0.50 + 0.72 + 0.32 = **1.54 N·m**.
 3. **Stability test:** 1.54 < τ_threshold = 2.0 N·m, so by the tutorial's criterion this grasp is **not** strong enough. The fix is to press harder or place the fingers further from the centre.
 
+## Worked example 2: finger-torque test, a fresh fail case
+<!-- bite: 058e8e1d-17e6-4832-8b7b-15e44b5ac621 -->
+
+**Formula.** $\tau_i = r_iF_i$ (perpendicular, tutorial assumption); compare $\sum\tau_i$ with the threshold.
+
+**Knowns:** forces $(8, 11, 9)\ \text{N}$ at radii $(0.07, 0.05, 0.09)\ \text{m}$; threshold $2.0\ \text{N·m}$. **Want:** verdict $= ?$
+
+**Put in the values:** $\tau = (0.56, 0.55, 0.81)\ \text{N·m}$, total $\mathbf{1.92\ \text{N·m}} < 2.0$ — **fails**, narrowly. Narrow failures are the dangerous kind: one finger $1\ \text{N}$ harder at the largest radius ($+0.09$) would pass ($2.01$) on paper while remaining a marginal grasp in hardware. Thresholds judge; margins protect.
+
+![Worked example 2: finger torques 0.56, 0.55, 0.81 sum to 1.92 N m, below the 2.0 threshold](images/robot-grasp-we2q.svg)
+
 ## Tutorials Q2 and Q3: total grasp force
 <!-- bite: d1b753c9-416b-4e51-bddf-2ff6357b5d93 -->
 
@@ -121,6 +143,28 @@ $$Q = 12(0.224) + 10(0.316) + 15(0.224) = 9.20\ \text{N·m}$$
 $$Q = 2.24 + 3.79 + 3.25 + 4.92 = 14.20\ \text{N·m}$$
 
 Against Q_threshold = 50 N·m, Q = 14.2 is **far from sufficient** to prevent slipping by that test — the fingers would need to press roughly 3.5 times harder, or sit further out.
+
+## Worked example 3: grasp quality from contact points (fresh)
+<!-- bite: 0915071a-0d8d-4b07-9ac0-9579f28010a8 -->
+
+**Formula.** $Q = \sum r_iF_i$ with $r_i = |P_i|$ from the object's centre.
+
+**Knowns:** $P_1 = (0.3, -0.1)\ \text{m}$ at $9\ \text{N}$; $P_2 = (-0.2, 0.2)\ \text{m}$ at $13\ \text{N}$. **Want:** $Q = ?$
+
+**Put in the values:** $r_1 = \sqrt{0.3^2 + 0.1^2} = 0.316\ \text{m}$, $r_2 = \sqrt{0.2^2 + 0.2^2} = 0.283\ \text{m}$; $Q = 9(0.316) + 13(0.283) = 2.85 + 3.68 = \mathbf{6.52\ \text{N·m}}$. Distance first (Pythagoras), then multiply — swapping the order (force × coordinate) is the usual slip.
+
+![Worked example 3: grasp quality Q = 6.52 N m from radii 0.316 m at 9 N and 0.283 m at 13 N](images/robot-grasp-we3q.svg)
+
+## Worked example 4: the centre-of-mass offset torque
+<!-- bite: 247118b5-6e66-417d-bbd6-ce422c1051cc -->
+
+**Formula.** Offset torque $= W \times d$, weight times grip offset from the centre of mass (the Q2(b) idea, quantified).
+
+**Knowns:** object $3\ \text{kg}$, grip centred $d = 0.08\ \text{m}$ from its centre of mass. **Want:** torque the fingers must also resist $= ?$
+
+**Put in the values:** $W = 29.43\ \text{N}$; $Wd = 29.43 \times 0.08 = \mathbf{2.35\ \text{N·m}}$. Centre the grip ($d \to 0$) and this term vanishes; grip the rim of a mug by its lip instead and it dominates. Placement is a torque decision before it is a strength decision.
+
+![Worked example 4: offset torque W times d = 29.43 times 0.08 = 2.35 N m for a 3 kg object gripped 8 cm off-centre](images/robot-grasp-we4q.svg)
 
 ## Seeing the three-fingered grasp
 <!-- bite: e7da9500-eed5-4a53-9344-a321736e8640 -->
@@ -157,6 +201,14 @@ Q3(b–c) and Q5(b) ask about **dexterity** — how well the hand can move the o
 - **Treating "total grasp force" as the net force.** The squeeze (sum of magnitudes) is large in a good grasp; the net force on a still object must be zero.
 - **Claiming force closure from a single number.** Q = Σ rᵢFᵢ is the course's simplified index. Say so, and say what a full check would need (friction cones and the grasp matrix).
 - **Bunching the fingers.** Close or collinear fingers give poor resistance to turning and low manipulability.
+- **Judging by total force alone.** $\sum F_i$ measures squeeze, not stability: worked example 2 fails its torque test while squeezing respectably. Torque, quality and friction cones judge; total force merely describes.
+
+## Limits: tutorial indices, stated plainly
+<!-- bite: ec1f95eb-62bb-4360-a522-3133b6918826 -->
+
+- **Course simplifications.** $\tau_i = r_iF_i$ assumes perpendicular forces; $Q = \sum r_iF_i$ is the tutorial's index, not a force-closure proof. A full check needs the grasp matrix $G$ and friction-cone membership per contact (section above).
+- **Friction cones move.** $\mu$ varies with surface, pressure and contamination; squeeze calculations inherit that uncertainty — hence margins over the bare $\ge$ values.
+- **Rigid-object assumption.** Equilibrium here treats the object as rigid and the contacts as points. Soft fingertips and deformable objects need contact models beyond this lesson.
 
 ## Check your understanding
 <!-- bite: 46cc9e69-9ee4-4b5f-8ed4-38f795eff30f -->
@@ -227,6 +279,38 @@ Try each one before you open the answer.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 5527c336-8e58-4cdd-8a27-d36674646d1e -->
+
+Fresh numbers.
+
+1. <!-- q: exact id="6d09806e" answer="29.43" tolerance="0.01" -->
+   A $1.5\ \text{kg}$ object is held between two fingers by friction alone, $\mu = 0.25$, $g = 9.81$. What smallest normal force, in newtons, must each finger apply?
+
+   <details><summary>Answer</summary>
+
+   $N \ge mg/(2\mu) = 14.715 / 0.5 = \mathbf{29.4\ \text{N}}$.
+
+   </details>
+
+2. <!-- q: exact id="7c67aa56" answer="0.6" tolerance="0.001" -->
+   A finger presses with $20\ \text{N}$ at right angles to its radius at a contact $0.03\ \text{m}$ from the centre. What torque, in N·m, does it produce?
+
+   <details><summary>Answer</summary>
+
+   $\tau = rF = 0.03 \times 20 = \mathbf{0.6\ \text{N·m}}$.
+
+   </details>
+
+3. <!-- q: exact id="b54ae00d" answer="10" tolerance="0.01" -->
+   Finger 1 applies $10\ \text{N}$ at $P_1 = (0.4, 0)\ \text{m}$; finger 2 applies $20\ \text{N}$ at $P_2 = (0, 0.3)\ \text{m}$. Using $Q = \sum r_iF_i$, what is $Q$ in N·m?
+
+   <details><summary>Answer</summary>
+
+   $r_1 = 0.4$, $r_2 = 0.3$: $Q = 10(0.4) + 20(0.3) = 4 + 6 = \mathbf{10\ \text{N·m}}$.
+
+   </details>
+
 ## Before moving on
 <!-- bite: e3930f60-b020-4348-9053-98e50aca6c9c -->
 
@@ -239,6 +323,7 @@ Recap: friction holds if 2μN ≥ W; a still object needs zero net force and tor
 ## Related
 <!-- bite: bb964255-e0b1-47bd-aa9a-97582cc2907b -->
 
+- Previous: [[mechatronics/35-robot-dynamics|35 — Robot Dynamics]] — the torque physics of the arm whose hand this is.
 - [[robotics/02-sensors-and-perception|Sensors and Perception]]: force and touch sensors in robot hands.
 - [[mechatronics/32-redundancy-and-singularities|Redundancy and Singularities]]: the manipulability index used for dexterity.
 
