@@ -1,0 +1,48 @@
+<svg role="img" width="1083pt" height="73pt"
+ viewBox="0.00 0.00 1083.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Marketing limit of 1 a Lagos day and 3 in any 7 days: specials on Monday 7, Wednesday 9 and Thursday 10 December are sent; Friday 11 is refused because the last 7 days already hold 3; on Tuesday 15 December the window starts on Tuesday 8, so only 2 are inside it and the special is sent</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1064.75,-55.08 1064.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M166.35,-37.08C166.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 166.35,0 166.35,0 172.35,0 178.35,-6 178.35,-12 178.35,-12 178.35,-25.08 178.35,-25.08 178.35,-31.08 172.35,-37.08 166.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="89.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Mon 7 Dec: sent</text>
+<text xml:space="preserve" text-anchor="middle" x="89.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first that day, week count 1</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M318.2,-37.08C318.2,-37.08 222.35,-37.08 222.35,-37.08 216.35,-37.08 210.35,-31.08 210.35,-25.08 210.35,-25.08 210.35,-12 210.35,-12 210.35,-6 216.35,0 222.35,0 222.35,0 318.2,0 318.2,0 324.2,0 330.2,-6 330.2,-12 330.2,-12 330.2,-25.08 330.2,-25.08 330.2,-31.08 324.2,-37.08 318.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="270.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Wed 9 Dec: sent</text>
+<text xml:space="preserve" text-anchor="middle" x="270.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">week count 2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.94,-18.54C186.13,-18.54 193.34,-18.54 200.36,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="200.3,-21.34 208.3,-18.54 200.3,-15.74 200.3,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M473.8,-37.08C473.8,-37.08 374.2,-37.08 374.2,-37.08 368.2,-37.08 362.2,-31.08 362.2,-25.08 362.2,-25.08 362.2,-12 362.2,-12 362.2,-6 368.2,0 374.2,0 374.2,0 473.8,0 473.8,0 479.8,0 485.8,-6 485.8,-12 485.8,-12 485.8,-25.08 485.8,-25.08 485.8,-31.08 479.8,-37.08 473.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="424" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Thu 10 Dec: sent</text>
+<text xml:space="preserve" text-anchor="middle" x="424" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">week count 3</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M330.81,-18.54C337.93,-18.54 345.25,-18.54 352.51,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="352.13,-21.34 360.13,-18.54 352.13,-15.74 352.13,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M723.9,-37.08C723.9,-37.08 529.8,-37.08 529.8,-37.08 523.8,-37.08 517.8,-31.08 517.8,-25.08 517.8,-25.08 517.8,-12 517.8,-12 517.8,-6 523.8,0 529.8,0 529.8,0 723.9,0 723.9,0 729.9,0 735.9,-6 735.9,-12 735.9,-12 735.9,-25.08 735.9,-25.08 735.9,-31.08 729.9,-37.08 723.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="626.85" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Fri 11 Dec: REFUSED (recorded)</text>
+<text xml:space="preserve" text-anchor="middle" x="626.85" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">last 7 days already hold 3</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M486.35,-18.54C493.33,-18.54 500.6,-18.54 508.01,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="507.93,-21.34 515.93,-18.54 507.93,-15.74 507.93,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1034.75,-37.08C1034.75,-37.08 779.9,-37.08 779.9,-37.08 773.9,-37.08 767.9,-31.08 767.9,-25.08 767.9,-25.08 767.9,-12 767.9,-12 767.9,-6 773.9,0 779.9,0 779.9,0 1034.75,0 1034.75,0 1040.75,0 1046.75,-6 1046.75,-12 1046.75,-12 1046.75,-25.08 1046.75,-25.08 1046.75,-31.08 1040.75,-37.08 1034.75,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="907.33" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Tue 15 Dec: sent</text>
+<text xml:space="preserve" text-anchor="middle" x="907.33" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">window starts Tue 8: Mon 7 fell out, count 2</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M736.31,-18.54C743.51,-18.54 750.82,-18.54 758.16,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="757.96,-21.34 765.96,-18.54 757.96,-15.74 757.96,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg role="img" width="1160pt" height="73pt"
+ viewBox="0.00 0.00 1160.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Order 42's events arriving out of order against the version rule: paid at version 2 sets waiting-for-rider; ready at version 4 sets the card to ready; booked at version 3 arrives late with rider Tunde, too old to move the column back but still filling in the rider; repeating ready changes nothing; the card ends ready at version 4 with rider Tunde, where a last-one-wins board would have ended back at to-cook</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1142,-55.08 1142,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M156.6,-37.08C156.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 156.6,0 156.6,0 162.6,0 168.6,-6 168.6,-12 168.6,-12 168.6,-25.08 168.6,-25.08 168.6,-31.08 162.6,-37.08 156.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="84.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order.paid v2 arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="84.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">card: waiting&#45;for&#45;rider, v2</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M368.45,-37.08C368.45,-37.08 212.6,-37.08 212.6,-37.08 206.6,-37.08 200.6,-31.08 200.6,-25.08 200.6,-25.08 200.6,-12 200.6,-12 200.6,-6 206.6,0 212.6,0 212.6,0 368.45,0 368.45,0 374.45,0 380.45,-6 380.45,-12 380.45,-12 380.45,-25.08 380.45,-25.08 380.45,-31.08 374.45,-37.08 368.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="290.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order.ready v4 arrives next</text>
+<text xml:space="preserve" text-anchor="middle" x="290.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">card: ready, v4</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M168.96,-18.54C176.16,-18.54 183.49,-18.54 190.8,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.51,-21.34 198.51,-18.54 190.51,-15.74 190.51,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M671.05,-37.08C671.05,-37.08 424.45,-37.08 424.45,-37.08 418.45,-37.08 412.45,-31.08 412.45,-25.08 412.45,-25.08 412.45,-12 412.45,-12 412.45,-6 418.45,0 424.45,0 424.45,0 671.05,0 671.05,0 677.05,0 683.05,-6 683.05,-12 683.05,-12 683.05,-25.08 683.05,-25.08 683.05,-31.08 677.05,-37.08 671.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="547.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">delivery.booked v3 arrives late rider Tunde</text>
+<text xml:space="preserve" text-anchor="middle" x="547.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">column stays ready, rider filled in</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M380.79,-18.54C387.97,-18.54 395.32,-18.54 402.75,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="402.68,-21.34 410.68,-18.54 402.68,-15.74 402.68,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M867.15,-37.08C867.15,-37.08 727.05,-37.08 727.05,-37.08 721.05,-37.08 715.05,-31.08 715.05,-25.08 715.05,-25.08 715.05,-12 715.05,-12 715.05,-6 721.05,0 727.05,0 727.05,0 867.15,0 867.15,0 873.15,0 879.15,-6 879.15,-12 879.15,-12 879.15,-25.08 879.15,-25.08 879.15,-31.08 873.15,-37.08 867.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="797.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order.ready v4 repeated</text>
+<text xml:space="preserve" text-anchor="middle" x="797.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nothing changes</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M683.64,-18.54C690.87,-18.54 698.05,-18.54 705.07,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="705.04,-21.34 713.04,-18.54 705.04,-15.74 705.04,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1112,-36.54C1112,-36.54 923.15,-36.54 923.15,-36.54 917.15,-36.54 911.15,-30.54 911.15,-24.54 911.15,-24.54 911.15,-12.54 911.15,-12.54 911.15,-6.54 917.15,-0.54 923.15,-0.54 923.15,-0.54 1112,-0.54 1112,-0.54 1118,-0.54 1124,-6.54 1124,-12.54 1124,-12.54 1124,-24.54 1124,-24.54 1124,-30.54 1118,-36.54 1112,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="1017.58" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">final card: ready, v4, rider Tunde</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M879.76,-18.54C886.84,-18.54 894.07,-18.54 901.35,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="901.06,-21.34 909.06,-18.54 901.06,-15.74 901.06,-21.34"/>
+</g>
+</g>
+</svg>

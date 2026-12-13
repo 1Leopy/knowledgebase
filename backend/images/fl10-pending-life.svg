@@ -1,0 +1,70 @@
+<svg role="img" width="599pt" height="349pt"
+ viewBox="0.00 0.00 599.00 349.00" xmlns="http://www.w3.org/2000/svg">
+<title>A message handed out by XREADGROUP is pending until it is acked: if the handler succeeds it is acked; if the handler throws it stays pending; if the copy crashes, after 60 seconds another copy claims it with XAUTOCLAIM and handles it; a message that cannot parse is acked and logged; one that keeps failing is copied to events:dead for a person</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 331.4)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-331.4 580.73,-331.4 580.73,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M388.1,-313.4C388.1,-313.4 176.75,-313.4 176.75,-313.4 170.75,-313.4 164.75,-307.4 164.75,-301.4 164.75,-301.4 164.75,-288.32 164.75,-288.32 164.75,-282.32 170.75,-276.32 176.75,-276.32 176.75,-276.32 388.1,-276.32 388.1,-276.32 394.1,-276.32 400.1,-282.32 400.1,-288.32 400.1,-288.32 400.1,-301.4 400.1,-301.4 400.1,-307.4 394.1,-313.4 388.1,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="282.43" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">XREADGROUP hands out message</text>
+<text xml:space="preserve" text-anchor="middle" x="282.43" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">now pending for this copy</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M170.85,-244.32C170.85,-244.32 12,-244.32 12,-244.32 6,-244.32 0,-238.32 0,-232.32 0,-232.32 0,-219.24 0,-219.24 0,-213.24 6,-207.24 12,-207.24 12,-207.24 170.85,-207.24 170.85,-207.24 176.85,-207.24 182.85,-213.24 182.85,-219.24 182.85,-219.24 182.85,-232.32 182.85,-232.32 182.85,-238.32 176.85,-244.32 170.85,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="91.43" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler succeeds</text>
+<text xml:space="preserve" text-anchor="middle" x="91.43" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">XACK, bookmark moves on</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M230.74,-275.71C206.43,-267.17 177.28,-256.93 151.94,-248.03"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="153.06,-245.46 144.58,-245.45 151.2,-250.74 153.06,-245.46"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M345.35,-244.32C345.35,-244.32 219.5,-244.32 219.5,-244.32 213.5,-244.32 207.5,-238.32 207.5,-232.32 207.5,-232.32 207.5,-219.24 207.5,-219.24 207.5,-213.24 213.5,-207.24 219.5,-207.24 219.5,-207.24 345.35,-207.24 345.35,-207.24 351.35,-207.24 357.35,-213.24 357.35,-219.24 357.35,-219.24 357.35,-232.32 357.35,-232.32 357.35,-238.32 351.35,-244.32 345.35,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="282.43" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler throws</text>
+<text xml:space="preserve" text-anchor="middle" x="282.43" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no ack: stays pending</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M282.43,-275.88C282.43,-269.12 282.43,-261.26 282.43,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="285.23,-254.32 282.43,-246.32 279.63,-254.32 285.23,-254.32"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M550.73,-244.32C550.73,-244.32 394.12,-244.32 394.12,-244.32 388.12,-244.32 382.12,-238.32 382.12,-232.32 382.12,-232.32 382.12,-219.24 382.12,-219.24 382.12,-213.24 388.12,-207.24 394.12,-207.24 394.12,-207.24 550.73,-207.24 550.73,-207.24 556.73,-207.24 562.73,-213.24 562.73,-219.24 562.73,-219.24 562.73,-232.32 562.73,-232.32 562.73,-238.32 556.73,-244.32 550.73,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="472.43" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cannot parse envelope</text>
+<text xml:space="preserve" text-anchor="middle" x="472.43" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">XACK and log (never valid)</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M333.84,-275.71C358.03,-267.17 387.02,-256.93 412.22,-248.03"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="412.93,-250.75 419.54,-245.45 411.06,-245.47 412.93,-250.75"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M284.98,-175.24C284.98,-175.24 147.88,-175.24 147.88,-175.24 141.88,-175.24 135.88,-169.24 135.88,-163.24 135.88,-163.24 135.88,-150.16 135.88,-150.16 135.88,-144.16 141.88,-138.16 147.88,-138.16 147.88,-138.16 284.98,-138.16 284.98,-138.16 290.98,-138.16 296.98,-144.16 296.98,-150.16 296.98,-150.16 296.98,-163.24 296.98,-163.24 296.98,-169.24 290.98,-175.24 284.98,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="216.43" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy crashes</text>
+<text xml:space="preserve" text-anchor="middle" x="216.43" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pending messages wait</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M264.74,-206.8C257.34,-199.28 248.62,-190.42 240.64,-182.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="242.83,-180.54 235.22,-176.8 238.84,-184.47 242.83,-180.54"/>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M369.1,-37.08C369.1,-37.08 181.75,-37.08 181.75,-37.08 175.75,-37.08 169.75,-31.08 169.75,-25.08 169.75,-25.08 169.75,-12 169.75,-12 169.75,-6 175.75,0 181.75,0 181.75,0 369.1,0 369.1,0 375.1,0 381.1,-6 381.1,-12 381.1,-12 381.1,-25.08 381.1,-25.08 381.1,-31.08 375.1,-37.08 369.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="275.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">delivered 5+ times (XPENDING)</text>
+<text xml:space="preserve" text-anchor="middle" x="275.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy to events:dead, then XACK</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M293.83,-207.04C311.2,-177.66 340.37,-117.33 321.43,-69.08 317.75,-59.71 311.37,-51.06 304.52,-43.7"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="306.85,-42.08 299.22,-38.39 302.89,-46.03 306.85,-42.08"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M297.35,-106.16C297.35,-106.16 111.5,-106.16 111.5,-106.16 105.5,-106.16 99.5,-100.16 99.5,-94.16 99.5,-94.16 99.5,-81.08 99.5,-81.08 99.5,-75.08 105.5,-69.08 111.5,-69.08 111.5,-69.08 297.35,-69.08 297.35,-69.08 303.35,-69.08 309.35,-75.08 309.35,-81.08 309.35,-81.08 309.35,-94.16 309.35,-94.16 309.35,-100.16 303.35,-106.16 297.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="204.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">other copy: XAUTOCLAIM</text>
+<text xml:space="preserve" text-anchor="middle" x="204.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">min_idle_time 60 s, then handle</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M213.21,-137.72C212,-130.96 210.59,-123.1 209.27,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="212.08,-115.52 207.92,-108.14 206.57,-116.5 212.08,-115.52"/>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M223.45,-68.64C231.49,-61.05 240.98,-52.09 249.63,-43.91"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="251.35,-46.13 255.25,-38.61 247.51,-42.06 251.35,-46.13"/>
+</g>
+</g>
+</svg>

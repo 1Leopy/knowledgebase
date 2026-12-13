@@ -1,0 +1,70 @@
+<svg role="img" width="1658pt" height="73pt"
+ viewBox="0.00 0.00 1658.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A failed order.paid message for order 42 on RabbitMQ: attempt 1 at 0 seconds fails because the API is down; it waits 10 seconds in retry.10s and attempt 2 fails at about 10 seconds; it waits 60 seconds and attempt 3 fails at about 70 seconds; it waits 300 seconds and attempt 4 at about 370 seconds succeeds once the API is back; had attempt 4 failed too, the message would have gone to the dead-letter queue, and a permanent failure goes there on attempt 1</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1639.55,-55.08 1639.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M142.35,-37.08C142.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 142.35,0 142.35,0 148.35,0 154.35,-6 154.35,-12 154.35,-12 154.35,-25.08 154.35,-25.08 154.35,-31.08 148.35,-37.08 142.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="77.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attempt 1 at 0 s: FAILS</text>
+<text xml:space="preserve" text-anchor="middle" x="77.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">API down (transient)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M371.45,-37.08C371.45,-37.08 198.35,-37.08 198.35,-37.08 192.35,-37.08 186.35,-31.08 186.35,-25.08 186.35,-25.08 186.35,-12 186.35,-12 186.35,-6 192.35,0 198.35,0 198.35,0 371.45,0 371.45,0 377.45,0 383.45,-6 383.45,-12 383.45,-12 383.45,-25.08 383.45,-25.08 383.45,-31.08 377.45,-37.08 371.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="284.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy to retry.10s, confirm, ack</text>
+<text xml:space="preserve" text-anchor="middle" x="284.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">message waits out its TTL</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M154.78,-18.54C161.93,-18.54 169.26,-18.54 176.62,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="176.43,-21.34 184.43,-18.54 176.43,-15.74 176.43,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M572.8,-36.54C572.8,-36.54 427.45,-36.54 427.45,-36.54 421.45,-36.54 415.45,-30.54 415.45,-24.54 415.45,-24.54 415.45,-12.54 415.45,-12.54 415.45,-6.54 421.45,-0.54 427.45,-0.54 427.45,-0.54 572.8,-0.54 572.8,-0.54 578.8,-0.54 584.8,-6.54 584.8,-12.54 584.8,-12.54 584.8,-24.54 584.8,-24.54 584.8,-30.54 578.8,-36.54 572.8,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="500.12" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attempt 2 at ~10 s: FAILS</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M384.09,-18.54C391.31,-18.54 398.59,-18.54 405.78,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="405.33,-21.34 413.33,-18.54 405.33,-15.74 405.33,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M723.15,-36.54C723.15,-36.54 628.8,-36.54 628.8,-36.54 622.8,-36.54 616.8,-30.54 616.8,-24.54 616.8,-24.54 616.8,-12.54 616.8,-12.54 616.8,-6.54 622.8,-0.54 628.8,-0.54 628.8,-0.54 723.15,-0.54 723.15,-0.54 729.15,-0.54 735.15,-6.54 735.15,-12.54 735.15,-12.54 735.15,-24.54 735.15,-24.54 735.15,-30.54 729.15,-36.54 723.15,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="675.97" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy to retry.60s</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M585.25,-18.54C592.68,-18.54 600.15,-18.54 607.42,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="607,-21.34 615,-18.54 607,-15.74 607,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M924.5,-36.54C924.5,-36.54 779.15,-36.54 779.15,-36.54 773.15,-36.54 767.15,-30.54 767.15,-24.54 767.15,-24.54 767.15,-12.54 767.15,-12.54 767.15,-6.54 773.15,-0.54 779.15,-0.54 779.15,-0.54 924.5,-0.54 924.5,-0.54 930.5,-0.54 936.5,-6.54 936.5,-12.54 936.5,-12.54 936.5,-24.54 936.5,-24.54 936.5,-30.54 930.5,-36.54 924.5,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="851.82" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attempt 3 at ~70 s: FAILS</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M735.35,-18.54C742.42,-18.54 749.78,-18.54 757.21,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="757.11,-21.34 765.11,-18.54 757.11,-15.74 757.11,-21.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1082.35,-36.54C1082.35,-36.54 980.5,-36.54 980.5,-36.54 974.5,-36.54 968.5,-30.54 968.5,-24.54 968.5,-24.54 968.5,-12.54 968.5,-12.54 968.5,-6.54 974.5,-0.54 980.5,-0.54 980.5,-0.54 1082.35,-0.54 1082.35,-0.54 1088.35,-0.54 1094.35,-6.54 1094.35,-12.54 1094.35,-12.54 1094.35,-24.54 1094.35,-24.54 1094.35,-30.54 1088.35,-36.54 1082.35,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="1031.42" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy to retry.300s</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M936.94,-18.54C944.32,-18.54 951.74,-18.54 959,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="958.57,-21.34 966.57,-18.54 958.57,-15.74 958.57,-21.34"/>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1364.7,-36.54C1364.7,-36.54 1138.35,-36.54 1138.35,-36.54 1132.35,-36.54 1126.35,-30.54 1126.35,-24.54 1126.35,-24.54 1126.35,-12.54 1126.35,-12.54 1126.35,-6.54 1132.35,-0.54 1138.35,-0.54 1138.35,-0.54 1364.7,-0.54 1364.7,-0.54 1370.7,-0.54 1376.7,-6.54 1376.7,-12.54 1376.7,-12.54 1376.7,-24.54 1376.7,-24.54 1376.7,-30.54 1370.7,-36.54 1364.7,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="1251.52" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attempt 4 at ~370 s: API back, handled</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M1094.92,-18.54C1101.83,-18.54 1109.04,-18.54 1116.41,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1116.31,-21.34 1124.31,-18.54 1116.31,-15.74 1116.31,-21.34"/>
+</g>
+<g id="node8" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1609.55,-37.08C1609.55,-37.08 1420.7,-37.08 1420.7,-37.08 1414.7,-37.08 1408.7,-31.08 1408.7,-25.08 1408.7,-25.08 1408.7,-12 1408.7,-12 1408.7,-6 1414.7,0 1420.7,0 1420.7,0 1609.55,0 1609.55,0 1615.55,0 1621.55,-6 1621.55,-12 1621.55,-12 1621.55,-25.08 1621.55,-25.08 1621.55,-31.08 1615.55,-37.08 1609.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1515.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attempt 4 fails &#45;&gt; dead queue</text>
+<text xml:space="preserve" text-anchor="middle" x="1515.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PermanentError &#45;&gt; dead at once</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M1377.2,-18.54C1384.51,-18.54 1391.84,-18.54 1399.11,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1398.76,-21.34 1406.76,-18.54 1398.76,-15.74 1398.76,-21.34"/>
+</g>
+</g>
+</svg>

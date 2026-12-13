@@ -1,0 +1,48 @@
+<svg role="img" width="1601pt" height="73pt"
+ viewBox="0.00 0.00 1601.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Ada's bad Friday: she pays at 12:00 and attempt 1 is requested and accepted as ok-881; at 12:03 Okada Riders reject it with no riders, so attempt 2 is requested with a deadline of 12:13; it is accepted as ok-905 and then nothing comes; the 30-second sweep finds attempt 2's deadline passed at about 12:13, so the saga moves to compensating and queues cancel-booking ok-905, release-order, refund-payment and publish order.cancelled; when all are done, compensated moves it to cancelled</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1583,-55.08 1583,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M304.35,-37.08C304.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 304.35,0 304.35,0 310.35,0 316.35,-6 316.35,-12 316.35,-12 316.35,-25.08 316.35,-25.08 316.35,-31.08 310.35,-37.08 304.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="158.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:00 paid; attempt 1 requested, accepted ok&#45;881</text>
+<text xml:space="preserve" text-anchor="middle" x="158.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deadline 12:10</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M571.7,-37.08C571.7,-37.08 360.35,-37.08 360.35,-37.08 354.35,-37.08 348.35,-31.08 348.35,-25.08 348.35,-25.08 348.35,-12 348.35,-12 348.35,-6 354.35,0 360.35,0 360.35,0 571.7,0 571.7,0 577.7,0 583.7,-6 583.7,-12 583.7,-12 583.7,-25.08 583.7,-25.08 583.7,-31.08 577.7,-37.08 571.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="466.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:03 booking.rejected (no riders)</text>
+<text xml:space="preserve" text-anchor="middle" x="466.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attempt 2 requested, deadline 12:13</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M316.58,-18.54C323.99,-18.54 331.39,-18.54 338.7,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="338.4,-21.34 346.4,-18.54 338.4,-15.74 338.4,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M851.05,-37.08C851.05,-37.08 627.7,-37.08 627.7,-37.08 621.7,-37.08 615.7,-31.08 615.7,-25.08 615.7,-25.08 615.7,-12 615.7,-12 615.7,-6 621.7,0 627.7,0 627.7,0 851.05,0 851.05,0 857.05,0 863.05,-6 863.05,-12 863.05,-12 863.05,-25.08 863.05,-25.08 863.05,-31.08 857.05,-37.08 851.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="739.37" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ok&#45;905 accepted, then silence</text>
+<text xml:space="preserve" text-anchor="middle" x="739.37" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sweep every 30 s notices the deadline</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M584.07,-18.54C591.33,-18.54 598.67,-18.54 605.99,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="605.73,-21.34 613.73,-18.54 605.73,-15.74 605.73,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1245.9,-37.08C1245.9,-37.08 907.05,-37.08 907.05,-37.08 901.05,-37.08 895.05,-31.08 895.05,-25.08 895.05,-25.08 895.05,-12 895.05,-12 895.05,-6 901.05,0 907.05,0 907.05,0 1245.9,0 1245.9,0 1251.9,0 1257.9,-6 1257.9,-12 1257.9,-12 1257.9,-25.08 1257.9,-25.08 1257.9,-31.08 1251.9,-37.08 1245.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1076.47" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">~12:13 compensating</text>
+<text xml:space="preserve" text-anchor="middle" x="1076.47" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cancel ok&#45;905, release portions, refund, publish cancelled</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M863.25,-18.54C870.47,-18.54 877.82,-18.54 885.22,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="885.11,-21.34 893.11,-18.54 885.11,-15.74 885.11,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1553,-37.08C1553,-37.08 1301.9,-37.08 1301.9,-37.08 1295.9,-37.08 1289.9,-31.08 1289.9,-25.08 1289.9,-25.08 1289.9,-12 1289.9,-12 1289.9,-6 1295.9,0 1301.9,0 1301.9,0 1553,0 1553,0 1559,0 1565,-6 1565,-12 1565,-12 1565,-25.08 1565,-25.08 1565,-31.08 1559,-37.08 1553,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1427.45" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">all compensations done &#45;&gt; compensated</text>
+<text xml:space="preserve" text-anchor="middle" x="1427.45" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">saga cancelled, refund row is Payments 4&#39;s</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1258.35,-18.54C1265.71,-18.54 1273.05,-18.54 1280.33,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1279.99,-21.34 1287.99,-18.54 1279.99,-15.74 1279.99,-21.34"/>
+</g>
+</g>
+</svg>

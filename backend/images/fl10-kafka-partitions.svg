@@ -1,0 +1,45 @@
+<svg role="img" width="861pt" height="194pt"
+ viewBox="0.00 0.00 861.00 194.00" xmlns="http://www.w3.org/2000/svg">
+<title>The topic mama-put.orders has 6 partitions and every event of order 42 goes to the same partition because the key is the order id: with 2 copies of notifications each gets 3 partitions; with 4 copies they get 2, 2, 1 and 1; with 7 copies the seventh gets no partition and sits idle, because a partition is read by only one member of a group</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 176)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-176 842.8,-176 842.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M263.1,-97.54C263.1,-97.54 12,-97.54 12,-97.54 6,-97.54 0,-91.54 0,-85.54 0,-85.54 0,-72.46 0,-72.46 0,-66.46 6,-60.46 12,-60.46 12,-60.46 263.1,-60.46 263.1,-60.46 269.1,-60.46 275.1,-66.46 275.1,-72.46 275.1,-72.46 275.1,-85.54 275.1,-85.54 275.1,-91.54 269.1,-97.54 263.1,-97.54"/>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-80.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">topic mama&#45;put.orders</text>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-66.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 partitions, key = order id, retention 7 days</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M544.7,-97.54C544.7,-97.54 319.1,-97.54 319.1,-97.54 313.1,-97.54 307.1,-91.54 307.1,-85.54 307.1,-85.54 307.1,-72.46 307.1,-72.46 307.1,-66.46 313.1,-60.46 319.1,-60.46 319.1,-60.46 544.7,-60.46 544.7,-60.46 550.7,-60.46 556.7,-66.46 556.7,-72.46 556.7,-72.46 556.7,-85.54 556.7,-85.54 556.7,-91.54 550.7,-97.54 544.7,-97.54"/>
+<text xml:space="preserve" text-anchor="middle" x="431.9" y="-80.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">partitions 0&#45;5</text>
+<text xml:space="preserve" text-anchor="middle" x="431.9" y="-66.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order 42 always lands in the same one</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M275.74,-79C283.04,-79 290.37,-79 297.66,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="297.35,-81.8 305.35,-79 297.35,-76.2 297.35,-81.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M778.3,-158C778.3,-158 635.2,-158 635.2,-158 629.2,-158 623.2,-152 623.2,-146 623.2,-146 623.2,-134 623.2,-134 623.2,-128 629.2,-122 635.2,-122 635.2,-122 778.3,-122 778.3,-122 784.3,-122 790.3,-128 790.3,-134 790.3,-134 790.3,-146 790.3,-146 790.3,-152 784.3,-158 778.3,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="706.75" y="-134.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 copies: 3 + 3 partitions</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M518.48,-98.13C548.78,-104.91 582.98,-112.55 613.79,-119.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="612.91,-122.11 621.33,-121.13 614.13,-116.65 612.91,-122.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M760.3,-97C760.3,-97 653.2,-97 653.2,-97 647.2,-97 641.2,-91 641.2,-85 641.2,-85 641.2,-73 641.2,-73 641.2,-67 647.2,-61 653.2,-61 653.2,-61 760.3,-61 760.3,-61 766.3,-61 772.3,-67 772.3,-73 772.3,-73 772.3,-85 772.3,-85 772.3,-91 766.3,-97 760.3,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="706.75" y="-73.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 copies: 2, 2, 1, 1</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M557.35,-79C582.67,-79 608.55,-79 631.46,-79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="631.23,-81.8 639.23,-79 631.23,-76.2 631.23,-81.8"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M812.8,-36C812.8,-36 600.7,-36 600.7,-36 594.7,-36 588.7,-30 588.7,-24 588.7,-24 588.7,-12 588.7,-12 588.7,-6 594.7,0 600.7,0 600.7,0 812.8,0 812.8,0 818.8,0 824.8,-6 824.8,-12 824.8,-12 824.8,-24 824.8,-24 824.8,-30 818.8,-36 812.8,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="706.75" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">7 copies: 1 each for six, seventh idle</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M518.48,-59.87C548.64,-53.12 582.66,-45.52 613.35,-38.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="613.67,-41.46 620.86,-36.98 612.44,-35.99 613.67,-41.46"/>
+</g>
+</g>
+</svg>

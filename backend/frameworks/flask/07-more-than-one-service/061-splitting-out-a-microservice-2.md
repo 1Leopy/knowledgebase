@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 **An outbox is a table where a service writes the events it wants to publish, in the same database transaction as the change itself. A separate loop, the relay, then publishes them.** Because the change and its event are saved together, they can never disagree.
 
-This is part 2 of 4 in this subject's arc (the consumer side is next batch's lesson). We see the gap a crash falls through, close it with an outbox, write the relay, and look back at the gaps from earlier lessons it closes.
+This is part 2 of 4 in this subject's arc (the consumer side is lesson 062's). We see the gap a crash falls through, close it with an outbox, write the relay, and look back at the gaps from earlier lessons it closes.
 
 ## Where we stopped
 <!-- bite: e8db2e88-ffe5-4002-880e-94a43143b696 -->
@@ -199,7 +199,7 @@ Next batch builds the reader: a consumer group on `events:orders` that dedupes b
 2. **`FOR UPDATE SKIP LOCKED` + claim-then-mark in one transaction**: The claim locks the batch; XADD and the `published_at` update commit or roll back together. A crash after XADD but before commit republishes next run — same envelope id, duplicate in the stream, consumer dedupes. At-least-once is the *result* of this shape, not a hope.
 3. **`maxlen=100_000, approximate=True` on XADD**: redis-py's spelling of `MAXLEN ~ 100000` — approximate trimming keeps Redis efficient at the cost of occasionally keeping a little more than the cap. Bounded history, not unbounded growth.
 4. **`stop.wait(0.5)` idle rest**: The interruptible sleep again (click flush, sender, planner): an empty relay wakes instantly at shutdown, a busy one never sleeps.
-5. **Envelope `id` is the outbox row's UUID**: Generated once, at write time, in Postgres; carried through every republication unchanged. It is the dedupe key next batch's consumer will use — identity assigned at commit, not at publish.
+5. **Envelope `id` is the outbox row's UUID**: Generated once, at write time, in Postgres; carried through every republication unchanged. It is the dedupe key the consumer in 062 uses — identity assigned at commit, not at publish.
 
 ## Your project so far
 <!-- bite: de938622-6900-488f-99e4-ad482eab02f5 -->
@@ -226,7 +226,7 @@ Only the new and changed files are shown. No new HTTP routes; the pin stays at *
 3. **Marking published before XADD.** Invert the relay's order and a crash loses events instead of duplicating them. Claim, publish, mark — in that order, in one transaction.
 4. **Expecting exactly-once.** The relay can duplicate (crash after XADD); it cannot lose. Consumers dedupe by envelope id — designed for, not surprised by, the second copy.
 5. **Putting the relay in the web process by default.** It works there (like the flush thread), but the worker is its natural home: it already runs loops against the same pool, and a busy relay must not compete with request threads. (Either placement is defensible; the state — the outbox table — is shared, which is the point.)
-6. **Trimming the stream to nothing.** `MAXLEN` bounds history deliberately (100k events); removing the stream on a whim deletes the past next batch's consumer-groups rely on for lagging readers.
+6. **Trimming the stream to nothing.** `MAXLEN` bounds history deliberately (100k events); removing the stream on a whim deletes the past 062's consumer groups rely on for lagging readers.
 
 ## Check your understanding
 <!-- bite: c5ccfb69-f97f-49bf-afea-400cf7eb0ec1 -->
@@ -292,7 +292,7 @@ Try each one before you open the answer.
 <!-- bite: cc0453b8-20e3-439a-99ad-f5accab0269c -->
 
 1. Place and pay an order, stop the relay (don't start the worker), and inspect `outbox` — both event rows sit unpublished. Start the relay thread and watch `published_at` fill and `XRANGE events:orders` grow.
-2. Simulate the crash: XADD one envelope by hand without marking its row, run the relay, and confirm the stream holds that envelope id twice while the row ends published — then note which id next batch's consumer must dedupe on.
+2. Simulate the crash: XADD one envelope by hand without marking its row, run the relay, and confirm the stream holds that envelope id twice while the row ends published — then note which id the consumer in 062 must dedupe on.
 
 **Done when** place/pay/ready each commit their event row atomically (kill the process mid-settle in a scratch copy and find either both rows or neither), the relay drains the outbox to the stream exactly once per row under two concurrent relays, a simulated crash duplicates rather than loses, and XRANGE shows envelopes whose ids match the outbox rows they came from.
 
@@ -301,9 +301,9 @@ Try each one before you open the answer.
 
 Events now cross the boundary without a crash-shaped hole: written with the change, relayed at-least-once into a durable stream, dedupe-ready by envelope id. The API can ring the bell and trust the letter.
 
-What remains is the reader: a consumer that takes each event once (by id), sends the text or email, and keeps its own place — and gets stuck messages unstuck. That's next batch's Splitting Out 3.
+What remains is the reader: a consumer that takes each event once (by id), sends the text or email, and keeps its own place — and gets stuck messages unstuck. That's Splitting Out 3 (062).
 
-**Next:** [[backend/frameworks/flask/07-more-than-one-service/062-splitting-out-a-microservice-3|Splitting Out a Microservice 3: Consumers and the Notifications Service]] (next batch). Redis Streams consumer groups, acks and stuck messages, and the notifications service itself.
+**Next:** [[backend/frameworks/flask/07-more-than-one-service/062-splitting-out-a-microservice-3|Splitting Out a Microservice 3: Consumers and the Notifications Service]] (062). Redis Streams consumer groups, acks and stuck messages, and the notifications service itself.
 
 ## Related
 <!-- bite: 45e85e96-6cf9-44e7-a810-8ff521d46894 -->
@@ -314,5 +314,5 @@ What remains is the reader: a consumer that takes each event once (by id), sends
 ## About this lesson
 <!-- bite: 1dc214e1-75f7-44e0-8acb-6ccdfbf393d4 -->
 
-- **Not run yet:** written from [[backend/frameworks/express/07-more-than-one-service/061-splitting-out-a-microservice-2|Splitting Out 2]] in Flask idiom (outbox rows written on the caller's psycopg transaction connection via `add_to_outbox(conn, …)` — the ledger-`post` rule; relay as a daemon thread in `worker.py` beside the job loop, claiming `FOR UPDATE SKIP LOCKED` batches and XADD-ing envelopes with the outbox UUID as their id, marking published in the same transaction), and not run as a whole. Verified in scratch while writing against real Postgres + Redis: place/settle/ready each commit their event row with the change, the relay drains once (second run finds nothing), a hand-simulated crash-after-XADD republishes the same envelope id (at-least-once, duplicate present), and the canceller's portions restore. Scratch ran on locally-present `postgres:16-alpine` + `redis:7-alpine`; lessons pin `postgres:17` / `redis:7` (official runs queued in LIVE-RUNS). Migration added: `020_outbox.sql`. No HTTP routes added; pin stays 56. The consumer side (062) is next batch's first lesson — this one's Next points at it untouched.
-- **Level:** Advanced. Lesson 61, part 2 of 4 in this subject's splitting arc (part 3 is written in the next batch), in [[backend/frameworks/flask/index|Flask]]. Covers the two-write crash gap, the outbox table and same-transaction event writes on the caller's connection (placed/paid/ready/collected), the SKIP LOCKED relay into a bounded Redis Stream publishing at-least-once with envelope-id identity, and why duplicates — never losses — are the remaining failure mode.
+- **Not run yet:** written from [[backend/frameworks/express/07-more-than-one-service/061-splitting-out-a-microservice-2|Splitting Out 2]] in Flask idiom (outbox rows written on the caller's psycopg transaction connection via `add_to_outbox(conn, …)` — the ledger-`post` rule; relay as a daemon thread in `worker.py` beside the job loop, claiming `FOR UPDATE SKIP LOCKED` batches and XADD-ing envelopes with the outbox UUID as their id, marking published in the same transaction), and not run as a whole. Verified in scratch while writing against real Postgres + Redis: place/settle/ready each commit their event row with the change, the relay drains once (second run finds nothing), a hand-simulated crash-after-XADD republishes the same envelope id (at-least-once, duplicate present), and the canceller's portions restore. Scratch ran on locally-present `postgres:16-alpine` + `redis:7-alpine`; lessons pin `postgres:17` / `redis:7` (official runs queued in LIVE-RUNS). Migration added: `020_outbox.sql`. No HTTP routes added; pin stays 56. The consumer side is 062 (batch 10) — this one's Next points at it.
+- **Level:** Advanced. Lesson 61, part 2 of 4 in this subject's splitting arc (part 3 is 062), in [[backend/frameworks/flask/index|Flask]]. Covers the two-write crash gap, the outbox table and same-transaction event writes on the caller's connection (placed/paid/ready/collected), the SKIP LOCKED relay into a bounded Redis Stream publishing at-least-once with envelope-id identity, and why duplicates — never losses — are the remaining failure mode.

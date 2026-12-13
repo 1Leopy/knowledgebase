@@ -1,0 +1,48 @@
+<svg role="img" width="1329pt" height="73pt"
+ viewBox="0.00 0.00 1329.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One dish-name lookup from the outside in: the 10-minute in-memory cache is asked first; on a miss the circuit breaker wraps the retries, which wrap one call with a 300 ms deadline; if it all fails the dish name is None and the message is worded without it; with the retries inside the breaker, one failed message counts as one failure, while retries outside would count it three times</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1310.75,-55.08 1310.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M202.35,-37.08C202.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 202.35,0 202.35,0 208.35,0 214.35,-6 214.35,-12 214.35,-12 214.35,-25.08 214.35,-25.08 214.35,-31.08 208.35,-37.08 202.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="107.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cache: dish name for 10 minutes</text>
+<text xml:space="preserve" text-anchor="middle" x="107.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">hit means no call at all</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M482.45,-37.08C482.45,-37.08 258.35,-37.08 258.35,-37.08 252.35,-37.08 246.35,-31.08 246.35,-25.08 246.35,-25.08 246.35,-12 246.35,-12 246.35,-6 252.35,0 258.35,0 258.35,0 482.45,0 482.45,0 488.45,0 494.45,-6 494.45,-12 494.45,-12 494.45,-25.08 494.45,-25.08 494.45,-31.08 488.45,-37.08 482.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="370.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">circuit breaker (outside)</text>
+<text xml:space="preserve" text-anchor="middle" x="370.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one message = one success or failure</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M214.8,-18.54C222.04,-18.54 229.39,-18.54 236.74,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="236.53,-21.34 244.53,-18.54 236.53,-15.74 236.53,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M677.8,-37.08C677.8,-37.08 538.45,-37.08 538.45,-37.08 532.45,-37.08 526.45,-31.08 526.45,-25.08 526.45,-25.08 526.45,-12 526.45,-12 526.45,-6 532.45,0 538.45,0 538.45,0 677.8,0 677.8,0 683.8,0 689.8,-6 689.8,-12 689.8,-12 689.8,-25.08 689.8,-25.08 689.8,-31.08 683.8,-37.08 677.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="608.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">retries: 2, backoff + jitter</text>
+<text xml:space="preserve" text-anchor="middle" x="608.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNAVAILABLE only</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M494.79,-18.54C502.23,-18.54 509.64,-18.54 516.9,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="516.5,-21.34 524.5,-18.54 516.5,-15.74 516.5,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1012.65,-37.08C1012.65,-37.08 733.8,-37.08 733.8,-37.08 727.8,-37.08 721.8,-31.08 721.8,-25.08 721.8,-25.08 721.8,-12 721.8,-12 721.8,-6 727.8,0 733.8,0 733.8,0 1012.65,0 1012.65,0 1018.65,0 1024.65,-6 1024.65,-12 1024.65,-12 1024.65,-25.08 1024.65,-25.08 1024.65,-31.08 1018.65,-37.08 1012.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="873.22" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one call: deadline 300 ms</text>
+<text xml:space="preserve" text-anchor="middle" x="873.22" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gRPC timeout= as a blocking call on this thread</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M690.21,-18.54C697.22,-18.54 704.45,-18.54 711.81,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="711.68,-21.34 719.68,-18.54 711.68,-15.74 711.68,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1280.75,-37.08C1280.75,-37.08 1068.65,-37.08 1068.65,-37.08 1062.65,-37.08 1056.65,-31.08 1056.65,-25.08 1056.65,-25.08 1056.65,-12 1056.65,-12 1056.65,-6 1062.65,0 1068.65,0 1068.65,0 1280.75,0 1280.75,0 1286.75,0 1292.75,-6 1292.75,-12 1292.75,-12 1292.75,-25.08 1292.75,-25.08 1292.75,-31.08 1286.75,-37.08 1280.75,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1174.7" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fallback: dish name None</text>
+<text xml:space="preserve" text-anchor="middle" x="1174.7" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">message says order 42, not the dish</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1025.28,-18.54C1032.54,-18.54 1039.79,-18.54 1046.97,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1046.51,-21.34 1054.51,-18.54 1046.51,-15.74 1046.51,-21.34"/>
+</g>
+</g>
+</svg>

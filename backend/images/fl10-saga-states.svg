@@ -1,0 +1,60 @@
+<svg role="img" width="851pt" height="139pt"
+ viewBox="0.00 0.00 851.00 139.00" xmlns="http://www.w3.org/2000/svg">
+<title>The delivery saga states: it starts in booking, booking-accepted stays in booking with the booking id recorded, booking-confirmed for the current attempt moves to booked, picked-up moves to picked-up and delivered to delivered; a rejection or a passed deadline on attempt 1 stays in booking as attempt 2; on attempt 2, or when the customer cancels in booking, it moves to compensating; compensated moves to cancelled; the happy path booking, booked, picked-up, delivered is the only path that delivers food</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 121.33)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-121.33 832.73,-121.33 832.73,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M178.43,-67.08C178.43,-67.08 15.82,-67.08 15.82,-67.08 9.82,-67.08 3.83,-61.08 3.83,-55.08 3.83,-55.08 3.83,-42 3.83,-42 3.83,-36 9.83,-30 15.83,-30 15.83,-30 178.43,-30 178.43,-30 184.43,-30 190.43,-36 190.43,-42 190.43,-42 190.43,-55.08 190.43,-55.08 190.43,-61.08 184.43,-67.08 178.43,-67.08"/>
+<text xml:space="preserve" text-anchor="middle" x="97.12" y="-49.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">booking (attempt 1 or 2)</text>
+<text xml:space="preserve" text-anchor="middle" x="97.12" y="-36.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deadline 10 min per attempt</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M78.35,-67.34C73.07,-79.88 79.33,-92.08 97.12,-92.08 110.47,-92.08 117.33,-85.21 117.7,-76.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="120.48,-76.13 116.19,-68.82 114.98,-77.21 120.48,-76.13"/>
+<text xml:space="preserve" text-anchor="middle" x="97.12" y="-92.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">reject/deadline on attempt 1 &#45;&gt; attempt 2</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M420.53,-99.08C420.53,-99.08 282.68,-99.08 282.68,-99.08 276.68,-99.08 270.68,-93.08 270.68,-87.08 270.68,-87.08 270.68,-74 270.68,-74 270.68,-68 276.68,-62 282.68,-62 282.68,-62 420.53,-62 420.53,-62 426.53,-62 432.53,-68 432.53,-74 432.53,-74 432.53,-87.08 432.53,-87.08 432.53,-93.08 426.53,-99.08 420.53,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="351.6" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">booked: rider confirmed</text>
+<text xml:space="preserve" text-anchor="middle" x="351.6" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">start&#45;cooking queued</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M191.06,-60.32C213.92,-63.22 238.35,-66.31 261.05,-69.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="260.54,-71.95 268.83,-70.18 261.24,-66.39 260.54,-71.95"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M467.78,-37.08C467.78,-37.08 235.43,-37.08 235.43,-37.08 229.43,-37.08 223.43,-31.08 223.43,-25.08 223.43,-25.08 223.43,-12 223.43,-12 223.43,-6 229.43,0 235.43,0 235.43,0 467.78,0 467.78,0 473.78,0 479.78,-6 479.78,-12 479.78,-12 479.78,-25.08 479.78,-25.08 479.78,-31.08 473.78,-37.08 467.78,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="351.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">compensating</text>
+<text xml:space="preserve" text-anchor="middle" x="351.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cancel booking, release, refund, publish</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M191.06,-37.5C198.46,-36.62 206.02,-35.72 213.63,-34.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="213.82,-37.61 221.44,-33.89 213.16,-32.05 213.82,-37.61"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M694.13,-99.08C694.13,-99.08 524.78,-99.08 524.78,-99.08 518.78,-99.08 512.78,-93.08 512.78,-87.08 512.78,-87.08 512.78,-74 512.78,-74 512.78,-68 518.78,-62 524.78,-62 524.78,-62 694.13,-62 694.13,-62 700.13,-62 706.13,-68 706.13,-74 706.13,-74 706.13,-87.08 706.13,-87.08 706.13,-93.08 700.13,-99.08 694.13,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="609.45" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">picked&#45;up: rider has the food</text>
+<text xml:space="preserve" text-anchor="middle" x="609.45" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PIVOT: no undoing after here</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M432.85,-80.54C455.1,-80.54 479.6,-80.54 503.06,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="502.82,-83.34 510.82,-80.54 502.82,-77.74 502.82,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M802.73,-98.54C802.73,-98.54 751.13,-98.54 751.13,-98.54 745.13,-98.54 739.13,-92.54 739.13,-86.54 739.13,-86.54 739.13,-74.54 739.13,-74.54 739.13,-68.54 745.13,-62.54 751.13,-62.54 751.13,-62.54 802.73,-62.54 802.73,-62.54 808.73,-62.54 814.73,-68.54 814.73,-74.54 814.73,-74.54 814.73,-86.54 814.73,-86.54 814.73,-92.54 808.73,-98.54 802.73,-98.54"/>
+<text xml:space="preserve" text-anchor="middle" x="776.93" y="-74.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">delivered</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M706.71,-80.54C714.43,-80.54 721.99,-80.54 729.11,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="729.01,-83.34 737.01,-80.54 729.01,-77.74 729.01,-83.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M636.75,-36.54C636.75,-36.54 582.15,-36.54 582.15,-36.54 576.15,-36.54 570.15,-30.54 570.15,-24.54 570.15,-24.54 570.15,-12.54 570.15,-12.54 570.15,-6.54 576.15,-0.54 582.15,-0.54 582.15,-0.54 636.75,-0.54 636.75,-0.54 642.75,-0.54 648.75,-6.54 648.75,-12.54 648.75,-12.54 648.75,-24.54 648.75,-24.54 648.75,-30.54 642.75,-36.54 636.75,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="609.45" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cancelled</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M480.15,-18.54C508.74,-18.54 537.35,-18.54 560.27,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="560.22,-21.34 568.22,-18.54 560.22,-15.74 560.22,-21.34"/>
+</g>
+</g>
+</svg>

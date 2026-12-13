@@ -1,0 +1,57 @@
+<svg role="img" width="1882pt" height="73pt"
+ viewBox="0.00 0.00 1882.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>PUT /notifications/preferences from Ada's phone carrying a spoofed X-Mama-Put-Service header: the gateway gives it a request id, deletes the spoofed header, applies security headers, CORS, the per-IP limit and the 2 MB size check, verifies her ES256 token with the API's published public key, strips /notifications and proxies PUT /preferences with her token unchanged and the body streamed byte for byte; notifications verifies the same token again and reads her customer id from it; the answer comes back with the request id</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1863.85,-55.08 1863.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M295.35,-37.08C295.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 295.35,0 295.35,0 301.35,0 307.35,-6 307.35,-12 307.35,-12 307.35,-25.08 307.35,-25.08 307.35,-31.08 301.35,-37.08 295.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="153.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ada&#39;s phone</text>
+<text xml:space="preserve" text-anchor="middle" x="153.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PUT /notifications/preferences + spoofed header</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M695.45,-37.08C695.45,-37.08 351.35,-37.08 351.35,-37.08 345.35,-37.08 339.35,-31.08 339.35,-25.08 339.35,-25.08 339.35,-12 339.35,-12 339.35,-6 345.35,0 351.35,0 351.35,0 695.45,0 695.45,0 701.45,0 707.45,-6 707.45,-12 707.45,-12 707.45,-25.08 707.45,-25.08 707.45,-31.08 701.45,-37.08 695.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="523.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway edge jobs</text>
+<text xml:space="preserve" text-anchor="middle" x="523.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">request id, delete x&#45;mama&#45;put&#45;*, headers, CORS, limit, size</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.96,-18.54C315.17,-18.54 322.44,-18.54 329.72,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="329.45,-21.34 337.45,-18.54 329.45,-15.74 329.45,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M962.8,-37.08C962.8,-37.08 751.45,-37.08 751.45,-37.08 745.45,-37.08 739.45,-31.08 739.45,-25.08 739.45,-25.08 739.45,-12 739.45,-12 739.45,-6 745.45,0 751.45,0 751.45,0 962.8,0 962.8,0 968.8,0 974.8,-6 974.8,-12 974.8,-12 974.8,-25.08 974.8,-25.08 974.8,-31.08 968.8,-37.08 962.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="857.13" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway login check (ES256, JWKS)</text>
+<text xml:space="preserve" text-anchor="middle" x="857.13" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check only: it cannot mint tokens</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M707.73,-18.54C715.21,-18.54 722.64,-18.54 729.96,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="729.66,-21.34 737.66,-18.54 729.66,-15.74 729.66,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1250.4,-37.08C1250.4,-37.08 1018.8,-37.08 1018.8,-37.08 1012.8,-37.08 1006.8,-31.08 1006.8,-25.08 1006.8,-25.08 1006.8,-12 1006.8,-12 1006.8,-6 1012.8,0 1018.8,0 1018.8,0 1250.4,0 1250.4,0 1256.4,0 1262.4,-6 1262.4,-12 1262.4,-12 1262.4,-25.08 1262.4,-25.08 1262.4,-31.08 1256.4,-37.08 1250.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1134.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sync httpx stream proxy</text>
+<text xml:space="preserve" text-anchor="middle" x="1134.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">body streamed, never parsed or re&#45;sent</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M975.35,-18.54C982.56,-18.54 989.84,-18.54 997.12,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="996.82,-21.34 1004.82,-18.54 996.82,-15.74 996.82,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1590.5,-37.08C1590.5,-37.08 1306.4,-37.08 1306.4,-37.08 1300.4,-37.08 1294.4,-31.08 1294.4,-25.08 1294.4,-25.08 1294.4,-12 1294.4,-12 1294.4,-6 1300.4,0 1306.4,0 1306.4,0 1590.5,0 1590.5,0 1596.5,0 1602.5,-6 1602.5,-12 1602.5,-12 1602.5,-25.08 1602.5,-25.08 1602.5,-31.08 1596.5,-37.08 1590.5,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1448.45" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">notifications service</text>
+<text xml:space="preserve" text-anchor="middle" x="1448.45" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">verifies the same token again, reads customer id</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1262.89,-18.54C1270.06,-18.54 1277.3,-18.54 1284.57,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1284.27,-21.34 1292.27,-18.54 1284.27,-15.74 1284.27,-21.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1833.85,-37.08C1833.85,-37.08 1646.5,-37.08 1646.5,-37.08 1640.5,-37.08 1634.5,-31.08 1634.5,-25.08 1634.5,-25.08 1634.5,-12 1634.5,-12 1634.5,-6 1640.5,0 1646.5,0 1646.5,0 1833.85,0 1833.85,0 1839.85,0 1845.85,-6 1845.85,-12 1845.85,-12 1845.85,-25.08 1845.85,-25.08 1845.85,-31.08 1839.85,-37.08 1833.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1740.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">answer back through gateway</text>
+<text xml:space="preserve" text-anchor="middle" x="1740.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">request id preserved end to end</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M1602.8,-18.54C1610.24,-18.54 1617.65,-18.54 1624.96,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1624.64,-21.34 1632.64,-18.54 1624.64,-15.74 1624.64,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<svg role="img" width="888pt" height="135pt"
+ viewBox="0.00 0.00 888.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>The relay publishes to the topic exchange mama-put.events with the event type as routing key: the queue notifications.events is bound to order.* and promotion.* and the queue api.partner-webhooks to order.ready only; a failed notifications message is copied only back to its own queue's retry queues at 10, 60 and 300 seconds, each sending it back when its time runs out; after the last retry, or at once for a permanent error, it goes to notifications.events.dead</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 869.8,-117.08 869.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M238.35,-68.08C238.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 238.35,-31 238.35,-31 244.35,-31 250.35,-37 250.35,-43 250.35,-43 250.35,-56.08 250.35,-56.08 250.35,-62.08 244.35,-68.08 238.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="125.17" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">exchange mama&#45;put.events</text>
+<text xml:space="preserve" text-anchor="middle" x="125.17" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">topic, durable; routing key = event type</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M506.45,-99.08C506.45,-99.08 294.35,-99.08 294.35,-99.08 288.35,-99.08 282.35,-93.08 282.35,-87.08 282.35,-87.08 282.35,-74 282.35,-74 282.35,-68 288.35,-62 294.35,-62 294.35,-62 506.45,-62 506.45,-62 512.45,-62 518.45,-68 518.45,-74 518.45,-74 518.45,-87.08 518.45,-87.08 518.45,-93.08 512.45,-99.08 506.45,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="400.4" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">queue notifications.events</text>
+<text xml:space="preserve" text-anchor="middle" x="400.4" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">quorum, bound order.* + promotion.*</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M250.79,-63.68C258.12,-64.51 265.49,-65.35 272.82,-66.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="272.31,-68.94 280.57,-67.06 272.94,-63.37 272.31,-68.94"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M494.45,-37.08C494.45,-37.08 306.35,-37.08 306.35,-37.08 300.35,-37.08 294.35,-31.08 294.35,-25.08 294.35,-25.08 294.35,-12 294.35,-12 294.35,-6 300.35,0 306.35,0 306.35,0 494.45,0 494.45,0 500.45,0 506.45,-6 506.45,-12 506.45,-12 506.45,-25.08 506.45,-25.08 506.45,-31.08 500.45,-37.08 494.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="400.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">queue api.partner&#45;webhooks</text>
+<text xml:space="preserve" text-anchor="middle" x="400.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">quorum, bound order.ready only</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M250.79,-35.4C262.01,-34.13 273.33,-32.84 284.46,-31.58"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="284.62,-34.38 292.25,-30.7 283.99,-28.82 284.62,-34.38"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M839.8,-99.08C839.8,-99.08 562.45,-99.08 562.45,-99.08 556.45,-99.08 550.45,-93.08 550.45,-87.08 550.45,-87.08 550.45,-74 550.45,-74 550.45,-68 556.45,-62 562.45,-62 562.45,-62 839.8,-62 839.8,-62 845.8,-62 851.8,-68 851.8,-74 851.8,-74 851.8,-87.08 851.8,-87.08 851.8,-93.08 845.8,-99.08 839.8,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="701.12" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">retry queues 10s / 60s / 300s</text>
+<text xml:space="preserve" text-anchor="middle" x="701.12" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nobody consumes; TTL dead&#45;letters back to q1</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M519.04,-71.36C526.15,-71.27 533.37,-71.21 540.62,-71.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="540.31,-73.98 548.3,-71.17 540.3,-68.39 540.31,-73.98"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M792.55,-37.08C792.55,-37.08 609.7,-37.08 609.7,-37.08 603.7,-37.08 597.7,-31.08 597.7,-25.08 597.7,-25.08 597.7,-12 597.7,-12 597.7,-6 603.7,0 609.7,0 609.7,0 792.55,0 792.55,0 798.55,0 804.55,-6 804.55,-12 804.55,-12 804.55,-25.08 804.55,-25.08 804.55,-31.08 798.55,-37.08 792.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="701.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">queue notifications.events.dead</text>
+<text xml:space="preserve" text-anchor="middle" x="701.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a person looks, then replays</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M493.23,-61.43C512.15,-57.49 531.95,-53.38 550.45,-49.54 566.02,-46.31 582.49,-42.89 598.6,-39.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="598.76,-42.38 606.02,-38.02 597.62,-36.9 598.76,-42.38"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M549.82,-89.91C542.55,-89.91 535.29,-89.88 528.1,-89.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="528.58,-87.02 520.55,-89.74 528.52,-92.62 528.58,-87.02"/>
+</g>
+</g>
+</svg>

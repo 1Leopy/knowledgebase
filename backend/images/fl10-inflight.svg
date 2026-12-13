@@ -1,0 +1,30 @@
+<svg role="img" width="536pt" height="135pt"
+ viewBox="0.00 0.00 536.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Little's law at 100 calls a second: calls taking 5 ms leave about half a call in progress at any moment; calls taking 4 seconds leave 400 in progress (100 multiplied by 4), each holding its worker thread and resources: 800 times as much from slowness alone</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 517.7,-117.08 517.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M165.6,-99.08C165.6,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 165.6,-62 165.6,-62 171.6,-62 177.6,-68 177.6,-74 177.6,-74 177.6,-87.08 177.6,-87.08 177.6,-93.08 171.6,-99.08 165.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">healthy: 100 calls/s x 5 ms</text>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">= 0.5 calls in progress</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M487.7,-68.08C487.7,-68.08 221.6,-68.08 221.6,-68.08 215.6,-68.08 209.6,-62.08 209.6,-56.08 209.6,-56.08 209.6,-43 209.6,-43 209.6,-37 215.6,-31 221.6,-31 221.6,-31 487.7,-31 487.7,-31 493.7,-31 499.7,-37 499.7,-43 499.7,-43 499.7,-56.08 499.7,-56.08 499.7,-62.08 493.7,-68.08 487.7,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same traffic, 800x the resources</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a slow dependency is worse than a dead one</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.03,-70.17C185.08,-69.35 192.33,-68.49 199.67,-67.63"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="199.89,-70.43 207.5,-66.71 199.23,-64.86 199.89,-70.43"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M155.1,-37.08C155.1,-37.08 22.5,-37.08 22.5,-37.08 16.5,-37.08 10.5,-31.08 10.5,-25.08 10.5,-25.08 10.5,-12 10.5,-12 10.5,-6 16.5,0 22.5,0 22.5,0 155.1,0 155.1,0 161.1,0 167.1,-6 167.1,-12 167.1,-12 167.1,-25.08 167.1,-25.08 167.1,-31.08 161.1,-37.08 155.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">slow: 100 calls/s x 4 s</text>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">= 400 calls in progress</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M167.54,-27.67C177.87,-28.89 188.74,-30.16 199.82,-31.47"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="199.39,-34.24 207.67,-32.39 200.05,-28.67 199.39,-34.24"/>
+</g>
+</g>
+</svg>

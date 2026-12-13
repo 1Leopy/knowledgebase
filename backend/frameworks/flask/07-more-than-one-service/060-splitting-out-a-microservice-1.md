@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 **A microservice is a separate program, with its own code, its own data and its own deploys, that does one part of a bigger system's job and talks to the other parts only through the network. Splitting one out means taking a job your main app does today and giving it to a new service of its own.** This lesson makes Mama Put two services, and the hard part isn't writing the second one. It's how they talk without becoming one program again, tangled across a network.
 
-This is part 1 of 4 in this subject's arc (this batch writes parts 1–2: the cut, and the outbox that publishes across it). Here we decide whether to split at all, what to split out first, who owns which data, and what the events between the services look like. Part 2 publishes those events reliably with an outbox. The consumer side is next batch's lesson.
+This is part 1 of 4 in this subject's arc (this batch writes parts 1–2: the cut, and the outbox that publishes across it). Here we decide whether to split at all, what to split out first, who owns which data, and what the events between the services look like. Part 2 publishes those events reliably with an outbox. The consumer side is [[backend/frameworks/flask/07-more-than-one-service/062-splitting-out-a-microservice-3|062 — Splitting Out 3]].
 
 ## Where we stopped
 <!-- bite: cdc269ad-dbf2-4e07-a915-8936b3604e81 -->
@@ -50,7 +50,7 @@ If the boy's phone runs out of credit, Mama keeps cooking. The orders don't stop
 
 The bell and the call into the room are **events**. The boy is the notifications service. "Mama doesn't care who's listening" is the point.
 
-**Where the picture stops working.** In a room, if the boy steps out, he misses the call. Our events must wait for him: when he comes back, everything called while he was away must still be there, in order. That's what a stream with consumer groups gives us (next batch).
+**Where the picture stops working.** In a room, if the boy steps out, he misses the call. Our events must wait for him: when he comes back, everything called while he was away must still be there, in order. That's what a stream with consumer groups gives us — consumer groups are what 062 builds, over this stream.
 
 ## Terms used in microservices
 <!-- bite: 6c0262e5-7e83-458d-88b6-ad0c4b82ae17 -->
@@ -142,10 +142,10 @@ GRANT CREATE ON SCHEMA public TO notifications;   -- PG16: DATABASE grant alone 
 
 It owns, from its own first migration (`notifications/migrations/001_notifications.sql` — its own sequence, starting at 001, tracked by its own tiny runner in `notifications/migrate.py`):
 
-1. **`sent_notifications`**: every message sent, so we never send the same one twice and support can see what a customer got.
-2. **`preferences`**: whether each customer wants texts, emails or both. The API doesn't need to know.
+1. **`sent_notifications`**: every message sent, so we never send the same one twice and support can see what a customer got. Columns (as 062 prints the table): `event_id`, `kind`, `customer_id`, `sent_at`, with primary key (`event_id`, `kind`).
+2. **`preferences`**: whether each customer wants texts, emails or both (columns `customer_id`, `wants_email` and `wants_sms`, the shape 062's repository reads). The API doesn't need to know.
 
-It does **not** own customers' email addresses and phone numbers. Those belong to the API, which is where people edit them. When notifications needs them, it asks (next batch) — over gRPC, the door built for exactly this in gRPC 1.
+It does **not** own customers' email addresses and phone numbers. Those belong to the API, which is where people edit them. When notifications needs them, it asks (062 shows the asking) — over gRPC, the door built for exactly this in gRPC 1.
 
 ## Seeing the two services
 <!-- bite: ecc2b3de-ecd8-4752-9082-7d422d423701 -->
@@ -274,7 +274,7 @@ Try each one before you open the answer.
 2. <!-- q: mcq id="fd2a6c37" -->
    Notifications needs a customer's email address to send a receipt. Under this lesson's rules, how does it get it?
 
-   - [x] It doesn't read the API's `users` table: the event carries facts (order, customer id), and details come back over an API — gRPC `GetDish`-style for menu, a contact lookup next batch
+   - [x] It doesn't read the API's `users` table: the event carries facts (order, customer id), and details come back over an API — gRPC `GetDish`-style for menu, a contact lookup (062)
    - [ ] Direct SQL on `mama_put.users` with the notifications user
    - [ ] The email rides inside the `order.paid` event payload
    - [ ] A shared `customers` table both services write

@@ -1,0 +1,51 @@
+<svg role="img" width="597pt" height="412pt"
+ viewBox="0.00 0.00 597.00 412.00" xmlns="http://www.w3.org/2000/svg">
+<title>Ada's delivery order on the happy path: at 12:00 the payment transaction also sets order 42 to awaiting-rider, starts the saga in booking and queues request-booking:1; the command runner calls Okada Riders and gets booking ok-881; at 12:02 their signed booking.confirmed webhook moves the saga to booked, queueing start-cooking; the order becomes pending and the kitchen cooks; picked-up moves the saga to picked-up and marks the order collected; delivered ends it</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 394)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-394 578.85,-394 578.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M545.85,-376C545.85,-376 15,-376 15,-376 9,-376 3,-370 3,-364 3,-364 3,-352 3,-352 3,-346 9,-340 15,-340 15,-340 545.85,-340 545.85,-340 551.85,-340 557.85,-346 557.85,-352 557.85,-352 557.85,-364 557.85,-364 557.85,-370 551.85,-376 545.85,-376"/>
+<text xml:space="preserve" text-anchor="middle" x="280.43" y="-352.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:00 paid &#45;&gt; awaiting&#45;rider + saga booking + request&#45;booking:1 queued (one transaction)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M463.73,-308C463.73,-308 97.12,-308 97.12,-308 91.12,-308 85.12,-302 85.12,-296 85.12,-296 85.12,-284 85.12,-284 85.12,-278 91.12,-272 97.12,-272 97.12,-272 463.73,-272 463.73,-272 469.73,-272 475.73,-278 475.73,-284 475.73,-284 475.73,-296 475.73,-296 475.73,-302 469.73,-308 463.73,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="280.43" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">command runner books ok&#45;881 with the saga idempotency key</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M280.43,-339.66C280.43,-332.89 280.43,-324.98 280.43,-317.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.23,-317.97 280.43,-309.97 277.63,-317.97 283.23,-317.97"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M548.85,-240C548.85,-240 12,-240 12,-240 6,-240 0,-234 0,-228 0,-228 0,-216 0,-216 0,-210 6,-204 12,-204 12,-204 548.85,-204 548.85,-204 554.85,-204 560.85,-210 560.85,-216 560.85,-216 560.85,-228 560.85,-228 560.85,-234 554.85,-240 548.85,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="280.43" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:02 signed booking.confirmed &#45;&gt; booked; start&#45;cooking + publish delivery.booked queued</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M280.43,-271.66C280.43,-264.89 280.43,-256.98 280.43,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.23,-249.97 280.43,-241.97 277.63,-249.97 283.23,-249.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M365.1,-172C365.1,-172 195.75,-172 195.75,-172 189.75,-172 183.75,-166 183.75,-160 183.75,-160 183.75,-148 183.75,-148 183.75,-142 189.75,-136 195.75,-136 195.75,-136 365.1,-136 365.1,-136 371.1,-136 377.1,-142 377.1,-148 377.1,-148 377.1,-160 377.1,-160 377.1,-166 371.1,-172 365.1,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="280.43" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order pending, kitchen cooks</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M280.43,-203.66C280.43,-196.89 280.43,-188.98 280.43,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.23,-181.97 280.43,-173.97 277.63,-181.97 283.23,-181.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M410.85,-104C410.85,-104 150,-104 150,-104 144,-104 138,-98 138,-92 138,-92 138,-80 138,-80 138,-74 144,-68 150,-68 150,-68 410.85,-68 410.85,-68 416.85,-68 422.85,-74 422.85,-80 422.85,-80 422.85,-92 422.85,-92 422.85,-98 416.85,-104 410.85,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="280.43" y="-80.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">picked&#45;up &#45;&gt; saga picked&#45;up, order collected</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M280.43,-135.66C280.43,-128.89 280.43,-120.98 280.43,-113.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.23,-113.97 280.43,-105.97 277.63,-113.97 283.23,-113.97"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M359.1,-36C359.1,-36 201.75,-36 201.75,-36 195.75,-36 189.75,-30 189.75,-24 189.75,-24 189.75,-12 189.75,-12 189.75,-6 195.75,0 201.75,0 201.75,0 359.1,0 359.1,0 365.1,0 371.1,-6 371.1,-12 371.1,-12 371.1,-24 371.1,-24 371.1,-30 365.1,-36 359.1,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="280.43" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">delivered &#45;&gt; saga delivered</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M280.43,-67.66C280.43,-60.89 280.43,-52.98 280.43,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.23,-45.97 280.43,-37.97 277.63,-45.97 283.23,-45.97"/>
+</g>
+</g>
+</svg>

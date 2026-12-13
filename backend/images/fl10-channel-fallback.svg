@@ -1,0 +1,57 @@
+<svg role="img" width="1264pt" height="135pt"
+ viewBox="0.00 0.00 1264.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Ada's urgent order-ready message with channels WhatsApp then SMS: it is sent on WhatsApp first; the provider's signed receipt says failed; a new delivery row is planned on SMS with the same event id and template; the SMS receipt says delivered; a second failed receipt for the WhatsApp message changes nothing because the SMS row already exists under the unique key</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1246.25,-117.08 1246.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M215.85,-68.08C215.85,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 215.85,-31 215.85,-31 221.85,-31 227.85,-37 227.85,-43 227.85,-43 227.85,-56.08 227.85,-56.08 227.85,-62.08 221.85,-68.08 215.85,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plan urgent delivery</text>
+<text xml:space="preserve" text-anchor="middle" x="113.92" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ada channels: whatsapp, then sms</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M453.95,-68.08C453.95,-68.08 271.85,-68.08 271.85,-68.08 265.85,-68.08 259.85,-62.08 259.85,-56.08 259.85,-56.08 259.85,-43 259.85,-43 259.85,-37 265.85,-31 271.85,-31 271.85,-31 453.95,-31 453.95,-31 459.95,-31 465.95,-37 465.95,-43 465.95,-43 465.95,-56.08 465.95,-56.08 465.95,-62.08 459.95,-68.08 453.95,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="362.9" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">send on whatsapp</text>
+<text xml:space="preserve" text-anchor="middle" x="362.9" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">provider_message_id recorded</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M228.29,-49.54C235.6,-49.54 242.96,-49.54 250.27,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="249.97,-52.34 257.97,-49.54 249.97,-46.74 249.97,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M701.05,-68.08C701.05,-68.08 509.95,-68.08 509.95,-68.08 503.95,-68.08 497.95,-62.08 497.95,-56.08 497.95,-56.08 497.95,-43 497.95,-43 497.95,-37 503.95,-31 509.95,-31 509.95,-31 701.05,-31 701.05,-31 707.05,-31 713.05,-37 713.05,-43 713.05,-43 713.05,-56.08 713.05,-56.08 713.05,-62.08 707.05,-68.08 701.05,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="605.5" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">receipt: failed</text>
+<text xml:space="preserve" text-anchor="middle" x="605.5" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">signed, forward&#45;only status move</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M466.28,-49.54C473.57,-49.54 480.94,-49.54 488.3,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="488.08,-52.34 496.08,-49.54 488.08,-46.74 488.08,-52.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1022.02,-99.08C1022.02,-99.08 784.42,-99.08 784.42,-99.08 778.42,-99.08 772.42,-93.08 772.42,-87.08 772.42,-87.08 772.42,-74 772.42,-74 772.42,-68 778.42,-62 784.42,-62 784.42,-62 1022.02,-62 1022.02,-62 1028.02,-62 1034.02,-68 1034.02,-74 1034.02,-74 1034.02,-87.08 1034.02,-87.08 1034.02,-93.08 1028.02,-99.08 1022.02,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="903.22" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plan same event on sms</text>
+<text xml:space="preserve" text-anchor="middle" x="903.22" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unique (event_id, template_key, channel)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M713.68,-60.78C729.65,-62.45 746.31,-64.2 762.82,-65.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="762.22,-68.68 770.47,-66.73 762.81,-63.11 762.22,-68.68"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1049.4,-37.08C1049.4,-37.08 757.05,-37.08 757.05,-37.08 751.05,-37.08 745.05,-31.08 745.05,-25.08 745.05,-25.08 745.05,-12 745.05,-12 745.05,-6 751.05,0 757.05,0 757.05,0 1049.4,0 1049.4,0 1055.4,0 1061.4,-6 1061.4,-12 1061.4,-12 1061.4,-25.08 1061.4,-25.08 1061.4,-31.08 1055.4,-37.08 1049.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="903.22" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">repeat failed receipt</text>
+<text xml:space="preserve" text-anchor="middle" x="903.22" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no second SMS row: ON CONFLICT does nothing</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M713.68,-38.3C720.77,-37.56 728,-36.8 735.28,-36.04"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="735.37,-38.85 743.04,-35.23 734.79,-33.28 735.37,-38.85"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1216.25,-99.08C1216.25,-99.08 1105.4,-99.08 1105.4,-99.08 1099.4,-99.08 1093.4,-93.08 1093.4,-87.08 1093.4,-87.08 1093.4,-74 1093.4,-74 1093.4,-68 1099.4,-62 1105.4,-62 1105.4,-62 1216.25,-62 1216.25,-62 1222.25,-62 1228.25,-68 1228.25,-74 1228.25,-74 1228.25,-87.08 1228.25,-87.08 1228.25,-93.08 1222.25,-99.08 1216.25,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1160.83" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sender sends SMS</text>
+<text xml:space="preserve" text-anchor="middle" x="1160.83" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">receipt: delivered</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1034.65,-80.54C1051.36,-80.54 1068.02,-80.54 1083.47,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1083.41,-83.34 1091.41,-80.54 1083.41,-77.74 1083.41,-83.34"/>
+</g>
+</g>
+</svg>

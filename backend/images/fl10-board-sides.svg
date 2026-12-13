@@ -1,0 +1,48 @@
+<svg role="img" width="1433pt" height="73pt"
+ viewBox="0.00 0.00 1433.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The write side and the read side: POST orders, the Paystack webhook, the cook's ready tap and the delivery saga change orders, payments and delivery_sagas and write events to the outbox in the same transaction; the relay puts them on events:orders; the kitchen-board projector in its own consumer group applies each event to kitchen_board with the version rule and announces on the kitchen:board channel; the kitchen tablets read only kitchen_board with one indexed query and no joins, plus their own tapped version</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1415,-55.08 1415,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M290.1,-37.08C290.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 290.1,0 290.1,0 296.1,0 302.1,-6 302.1,-12 302.1,-12 302.1,-25.08 302.1,-25.08 302.1,-31.08 296.1,-37.08 290.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="151.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WRITE SIDE: orders, payments, delivery_sagas</text>
+<text xml:space="preserve" text-anchor="middle" x="151.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">commands + outbox in one transaction</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M543.2,-37.08C543.2,-37.08 346.1,-37.08 346.1,-37.08 340.1,-37.08 334.1,-31.08 334.1,-25.08 334.1,-25.08 334.1,-12 334.1,-12 334.1,-6 340.1,0 346.1,0 346.1,0 543.2,0 543.2,0 549.2,0 555.2,-6 555.2,-12 555.2,-12 555.2,-25.08 555.2,-25.08 555.2,-31.08 549.2,-37.08 543.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="444.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">relay (worker.py thread)</text>
+<text xml:space="preserve" text-anchor="middle" x="444.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">XADD envelopes to events:orders</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M302.55,-18.54C309.89,-18.54 317.22,-18.54 324.46,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="324.06,-21.34 332.06,-18.54 324.06,-15.74 324.06,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M892.3,-37.08C892.3,-37.08 599.2,-37.08 599.2,-37.08 593.2,-37.08 587.2,-31.08 587.2,-25.08 587.2,-25.08 587.2,-12 587.2,-12 587.2,-6 593.2,0 599.2,0 599.2,0 892.3,0 892.3,0 898.3,0 904.3,-6 904.3,-12 904.3,-12 904.3,-25.08 904.3,-25.08 904.3,-31.08 898.3,-37.08 892.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="745.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">READ SIDE: kitchen&#45;board projector</text>
+<text xml:space="preserve" text-anchor="middle" x="745.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">consumer group kitchen&#45;board, upsert whole card</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M555.75,-18.54C562.84,-18.54 570.05,-18.54 577.32,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="577.04,-21.34 585.04,-18.54 577.04,-15.74 577.04,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1125.15,-37.08C1125.15,-37.08 948.3,-37.08 948.3,-37.08 942.3,-37.08 936.3,-31.08 936.3,-25.08 936.3,-25.08 936.3,-12 936.3,-12 936.3,-6 942.3,0 948.3,0 948.3,0 1125.15,0 1125.15,0 1131.15,0 1137.15,-6 1137.15,-12 1137.15,-12 1137.15,-25.08 1137.15,-25.08 1137.15,-31.08 1131.15,-37.08 1125.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1036.72" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen_board</text>
+<text xml:space="preserve" text-anchor="middle" x="1036.72" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one row per card, partial index</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M904.77,-18.54C912.18,-18.54 919.54,-18.54 926.78,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="926.36,-21.34 934.36,-18.54 926.36,-15.74 926.36,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1385,-37.08C1385,-37.08 1181.15,-37.08 1181.15,-37.08 1175.15,-37.08 1169.15,-31.08 1169.15,-25.08 1169.15,-25.08 1169.15,-12 1169.15,-12 1169.15,-6 1175.15,0 1181.15,0 1181.15,0 1385,0 1385,0 1391,0 1397,-6 1397,-12 1397,-12 1397,-25.08 1397,-25.08 1397,-31.08 1391,-37.08 1385,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1283.08" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen tablets</text>
+<text xml:space="preserve" text-anchor="middle" x="1283.08" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">snapshot + live cards only, no joins</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1137.46,-18.54C1144.7,-18.54 1152.05,-18.54 1159.4,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1159.18,-21.34 1167.18,-18.54 1159.18,-15.74 1159.18,-21.34"/>
+</g>
+</g>
+</svg>
