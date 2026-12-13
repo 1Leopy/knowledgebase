@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img">
+<title>Answer state chain for unstack(c, a) then putdown(c) from the first blocks state: c leaves a, then c is put on the table, leaving all three blocks clear to move</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="90.0" y="30.0" width="500.0" height="62.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="340.0" y="50.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">start</text>
+<text x="340.0" y="72.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Clear(b), Clear(c), HandEmpty, On(c,a), OnTable(a), OnTable(b)</text>
+<line x1="340.0" y1="92.0" x2="340.0" y2="130.0" stroke="#1f2933" stroke-width="1.8"/>
+<text x="352.0" y="116.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">unstack(c,a)</text>
+<rect x="90.0" y="130.0" width="500.0" height="62.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="340.0" y="150.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">after unstack(c,a)</text>
+<text x="340.0" y="172.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Clear(a), Clear(b), Holding(c), OnTable(a), OnTable(b)</text>
+<line x1="340.0" y1="192.0" x2="340.0" y2="230.0" stroke="#1f2933" stroke-width="1.8"/>
+<text x="352.0" y="216.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">putdown(c)</text>
+<rect x="90.0" y="230.0" width="500.0" height="62.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="340.0" y="250.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">after putdown(c)</text>
+<text x="340.0" y="272.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Clear(a), Clear(b), Clear(c), HandEmpty, OnTable(a), OnTable(b), OnTable(c)</text>
+</svg>

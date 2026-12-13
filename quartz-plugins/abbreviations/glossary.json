@@ -1082,6 +1082,7 @@
   "STL": "a 3D file format of triangles, used to send models to 3D printers",
   "STM32": "a family of 32-bit microcontrollers from STMicroelectronics",
   "STRIDE": "spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege: a threat-modelling checklist",
+  "STRIPS": "Stanford Research Institute Problem Solver, a classic planning system and its operator representation",
   "SV": "salvage value, what an asset is expected to be worth at the end of its life; also schedule variance (earned value analysis): earned value minus planned value; negative means behind schedule",
   "SVD": "singular value decomposition",
   "SVG": "Scalable Vector Graphics, an XML-based image format that can contain scripts",

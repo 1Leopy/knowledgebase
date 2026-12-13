@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img">
+<title>Answer explanation tree for drain soil: derived by rule R4 from root rot, which rule R2 derived from the observed facts stems soft and roots brown</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="280.0" y1="72.0" x2="280.0" y2="124.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="280.0" y1="164.0" x2="185.0" y2="216.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="280.0" y1="164.0" x2="375.0" y2="216.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="97.0" y="216.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="185.0" y="241.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">stemsSoft ✓</text>
+<rect x="287.0" y="216.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="375.0" y="241.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rootsBrown ✓</text>
+<rect x="192.0" y="124.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="280.0" y="149.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rootRot ✓</text>
+<rect x="192.0" y="32.0" width="176.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="280.0" y="57.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">drainSoil ✓</text>
+<text x="280.0" y="292.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">why drain the soil? root rot, from soft stems and brown roots</text>
+</svg>

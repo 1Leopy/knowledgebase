@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img">
+<title>The recursion of my-length on (a b c): each call adds 1 and recurses on the cdr until the empty list returns 0, then the additions unwind 1, 2, 3</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="90.0" y="40.0" width="540.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="66.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(my-length '(a b c)) → 1 + (my-length '(b c)) → 1 + (1 + …)</text>
+<line x1="360.0" y1="80.0" x2="360.0" y2="98.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="90.0" y="98.0" width="540.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="124.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(my-length '(b c)) → 1 + (my-length '(c))</text>
+<line x1="360.0" y1="138.0" x2="360.0" y2="156.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="90.0" y="156.0" width="540.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="182.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(my-length '(c)) → 1 + (my-length '())</text>
+<line x1="360.0" y1="196.0" x2="360.0" y2="214.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="90.0" y="214.0" width="540.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="240.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">(my-length '()) → 0  (base case)</text>
+<line x1="360.0" y1="254.0" x2="360.0" y2="272.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="90.0" y="272.0" width="540.0" height="40.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="298.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">unwind: 1 + 0 = 1, then 1 + 1 = 2, then 1 + 2 = 3</text>
+</svg>

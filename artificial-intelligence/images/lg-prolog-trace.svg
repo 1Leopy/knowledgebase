@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" width="740" height="360" role="img">
+<title>A Prolog trace for the query ancestor(ann, dee): trying the direct parent rule fails, then the transitive rule binds Z to ben and parent(ben, dee) succeeds, so the query answers true</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="370.0" y1="64.0" x2="240.0" y2="100.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="370.0" y1="64.0" x2="530.0" y2="100.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="560.0" y1="146.0" x2="560.0" y2="184.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="260.0" y="22.0" width="220.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="370.0" y="47.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">?- ancestor(ann, dee).</text>
+<rect x="70.0" y="104.0" width="220.0" height="40.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="180.0" y="129.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rule 1: parent(ann, dee)?  no</text>
+<rect x="420.0" y="104.0" width="280.0" height="40.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="560.0" y="129.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rule 2: parent(ann, Z), Z = ben</text>
+<rect x="450.0" y="188.0" width="220.0" height="40.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="560.0" y="213.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">?- parent(ben, dee).  yes</text>
+<text x="370.0" y="272.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">true — found through ben, exactly as in the Python simulator of lesson 04</text>
+<text x="370.0" y="298.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">; would ask for the next proof on backtracking</text>
+</svg>

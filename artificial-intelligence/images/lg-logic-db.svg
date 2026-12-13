@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img">
+<title>A small logic database: five employees and four manages facts as tables, with the query senior(ana, Who) joining manages to engineering employees to give the single answer Who is cy</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="40.0" y="44.0" width="220.0" height="196.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="150.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">employee(E, D)</text>
+<text x="150.0" y="98.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ana, sales</text>
+<text x="150.0" y="124.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ben, sales</text>
+<text x="150.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cy, eng</text>
+<text x="150.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">dee, eng</text>
+<text x="150.0" y="202.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">eli, ops</text>
+<rect x="300.0" y="44.0" width="220.0" height="196.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="410.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">manages(M, E)</text>
+<text x="410.0" y="98.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ana, ben</text>
+<text x="410.0" y="124.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ana, cy</text>
+<text x="410.0" y="150.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cy, dee</text>
+<text x="410.0" y="176.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">cy, eli</text>
+<rect x="560.0" y="44.0" width="170.0" height="110.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="645.0" y="72.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">senior(ana, Who)</text>
+<text x="645.0" y="100.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">?- answer: Who = cy</text>
+<text x="645.0" y="126.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">ben is sales, excluded</text>
+<line x1="520.0" y1="120.0" x2="556.0" y2="104.0" stroke="#1f2933" stroke-width="1.8"/>
+<text x="380.0" y="282.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">a join: manages picks ana’s two reports, the eng test keeps only cy</text>
+<text x="380.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the same search as lesson 04, over database-shaped clauses</text>
+</svg>
