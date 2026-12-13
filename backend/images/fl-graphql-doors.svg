@@ -1,0 +1,38 @@
+<svg role="img" width="445pt" height="210pt"
+ viewBox="0.00 0.00 445.00 210.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two doors, one kitchen: REST routes with validation and presenters, and sync Strawberry GraphQL resolvers behind POST /graphql (GraphQLView subclass, fresh loaders per request), both call the same menu, orders and payments services where every rule lives, and those call the repositories and Postgres</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 192.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-192.16 426.85,-192.16 426.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M170.1,-174.16C170.1,-174.16 12,-174.16 12,-174.16 6,-174.16 0,-168.16 0,-162.16 0,-162.16 0,-149.08 0,-149.08 0,-143.08 6,-137.08 12,-137.08 12,-137.08 170.1,-137.08 170.1,-137.08 176.1,-137.08 182.1,-143.08 182.1,-149.08 182.1,-149.08 182.1,-162.16 182.1,-162.16 182.1,-168.16 176.1,-174.16 170.1,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="91.05" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REST + flasgger</text>
+<text xml:space="preserve" text-anchor="middle" x="91.05" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">presenters, version mounts</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M273.23,-105.08C273.23,-105.08 124.88,-105.08 124.88,-105.08 118.88,-105.08 112.88,-99.08 112.88,-93.08 112.88,-93.08 112.88,-80 112.88,-80 112.88,-74 118.88,-68 124.88,-68 124.88,-68 273.23,-68 273.23,-68 279.23,-68 285.23,-74 285.23,-80 285.23,-80 285.23,-93.08 285.23,-93.08 285.23,-99.08 279.23,-105.08 273.23,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="199.05" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">services (the rules)</text>
+<text xml:space="preserve" text-anchor="middle" x="199.05" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu / orders / payments</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M120.28,-136.47C133.12,-128.49 148.36,-119.03 161.99,-110.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="163.2,-113.11 168.51,-106.51 160.24,-108.35 163.2,-113.11"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M396.85,-174.16C396.85,-174.16 219.25,-174.16 219.25,-174.16 213.25,-174.16 207.25,-168.16 207.25,-162.16 207.25,-162.16 207.25,-149.08 207.25,-149.08 207.25,-143.08 213.25,-137.08 219.25,-137.08 219.25,-137.08 396.85,-137.08 396.85,-137.08 402.85,-137.08 408.85,-143.08 408.85,-149.08 408.85,-149.08 408.85,-162.16 408.85,-162.16 408.85,-168.16 402.85,-174.16 396.85,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="308.05" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GraphQL /graphql</text>
+<text xml:space="preserve" text-anchor="middle" x="308.05" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sync resolvers, primed loaders</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M278.55,-136.47C265.59,-128.49 250.21,-119.03 236.45,-110.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="238.14,-108.31 229.86,-106.5 235.21,-113.08 238.14,-108.31"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M268.73,-36C268.73,-36 129.38,-36 129.38,-36 123.38,-36 117.38,-30 117.38,-24 117.38,-24 117.38,-12 117.38,-12 117.38,-6 123.38,0 129.38,0 129.38,0 268.73,0 268.73,0 274.73,0 280.73,-6 280.73,-12 280.73,-12 280.73,-24 280.73,-24 280.73,-30 274.73,-36 268.73,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="199.05" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">repositories &#45;&gt; Postgres</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M199.05,-67.36C199.05,-60.69 199.05,-53 199.05,-45.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="201.85,-45.76 199.05,-37.76 196.25,-45.76 201.85,-45.76"/>
+</g>
+</g>
+</svg>

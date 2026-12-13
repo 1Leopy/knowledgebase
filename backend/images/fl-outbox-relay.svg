@@ -1,0 +1,52 @@
+<svg role="img" width="487pt" height="296pt"
+ viewBox="0.00 0.00 487.00 296.00" xmlns="http://www.w3.org/2000/svg">
+<title>The outbox and relay: mark_succeeded writes the payment and the order.paid outbox row in ONE transaction; the relay claims unpublished rows FOR UPDATE SKIP LOCKED, XADDs the envelope to events:orders, then marks published in the same transaction; a crash between XADD and mark republishes the row (at-least-once, consumer dedupes by envelope id), but a crash can never lose an event whose change committed</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 277.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-277.74 469.23,-277.74 469.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M318.48,-259.74C318.48,-259.74 167.12,-259.74 167.12,-259.74 161.12,-259.74 155.12,-253.74 155.12,-247.74 155.12,-247.74 155.12,-234.66 155.12,-234.66 155.12,-228.66 161.12,-222.66 167.12,-222.66 167.12,-222.66 318.48,-222.66 318.48,-222.66 324.48,-222.66 330.48,-228.66 330.48,-234.66 330.48,-234.66 330.48,-247.74 330.48,-247.74 330.48,-253.74 324.48,-259.74 318.48,-259.74"/>
+<text xml:space="preserve" text-anchor="middle" x="242.8" y="-242.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one tx: payment + capture</text>
+<text xml:space="preserve" text-anchor="middle" x="242.8" y="-228.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ outbox row order.paid</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M337.23,-189.66C337.23,-189.66 148.38,-189.66 148.38,-189.66 142.38,-189.66 136.38,-183.66 136.38,-177.66 136.38,-177.66 136.38,-164.58 136.38,-164.58 136.38,-158.58 142.38,-152.58 148.38,-152.58 148.38,-152.58 337.23,-152.58 337.23,-152.58 343.23,-152.58 349.23,-158.58 349.23,-164.58 349.23,-164.58 349.23,-177.66 349.23,-177.66 349.23,-183.66 343.23,-189.66 337.23,-189.66"/>
+<text xml:space="preserve" text-anchor="middle" x="242.8" y="-172.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">relay: SELECT ... SKIP LOCKED</text>
+<text xml:space="preserve" text-anchor="middle" x="242.8" y="-158.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LIMIT 100</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M242.8,-222.31C242.8,-215.33 242.8,-207.17 242.8,-199.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="245.6,-199.64 242.8,-191.64 240,-199.64 245.6,-199.64"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M270.35,-119.58C270.35,-119.58 37.25,-119.58 37.25,-119.58 31.25,-119.58 25.25,-113.58 25.25,-107.58 25.25,-107.58 25.25,-95.58 25.25,-95.58 25.25,-89.58 31.25,-83.58 37.25,-83.58 37.25,-83.58 270.35,-83.58 270.35,-83.58 276.35,-83.58 282.35,-89.58 282.35,-95.58 282.35,-95.58 282.35,-107.58 282.35,-107.58 282.35,-113.58 276.35,-119.58 270.35,-119.58"/>
+<text xml:space="preserve" text-anchor="middle" x="153.8" y="-95.98" font-family="Helvetica,Arial,sans-serif" font-size="13.00">XADD events:orders MAXLEN ~100000</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.95,-152.02C208.32,-143.96 195.68,-134.36 184.37,-125.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="186.06,-123.55 178,-120.94 182.68,-128.01 186.06,-123.55"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M177.6,-43.29C177.6,-43.29 12,-43.29 12,-43.29 6,-43.29 0,-37.29 0,-31.29 0,-31.29 0,-19.29 0,-19.29 0,-13.29 6,-7.29 12,-7.29 12,-7.29 177.6,-7.29 177.6,-7.29 183.6,-7.29 189.6,-13.29 189.6,-19.29 189.6,-19.29 189.6,-31.29 189.6,-31.29 189.6,-37.29 183.6,-43.29 177.6,-43.29"/>
+<text xml:space="preserve" text-anchor="middle" x="94.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mark published_at (same tx)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M139.82,-82.97C132.25,-73.44 122.78,-61.52 114.48,-51.06"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="116.79,-49.48 109.62,-44.95 112.41,-52.96 116.79,-49.48"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M439.23,-50.58C439.23,-50.58 226.38,-50.58 226.38,-50.58 220.38,-50.58 214.38,-44.58 214.38,-38.58 214.38,-38.58 214.38,-12 214.38,-12 214.38,-6 220.38,0 226.38,0 226.38,0 439.23,0 439.23,0 445.23,0 451.23,-6 451.23,-12 451.23,-12 451.23,-38.58 451.23,-38.58 451.23,-44.58 445.23,-50.58 439.23,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="332.8" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">crash after XADD, before mark:</text>
+<text xml:space="preserve" text-anchor="middle" x="332.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">row still unpublished &#45;&gt; republished</text>
+<text xml:space="preserve" text-anchor="middle" x="332.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(duplicate; consumer dedupes by id)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M196.22,-82.97C216.48,-74.57 241.24,-64.29 264.09,-54.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="265.02,-57.45 271.34,-51.8 262.87,-52.28 265.02,-57.45"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M325.82,-51.03C319.57,-70.67 309.17,-98.26 294.8,-119.58 288.48,-128.96 280.19,-137.98 272.09,-145.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="270.47,-143.42 266.49,-150.91 274.27,-147.54 270.47,-143.42"/>
+<text xml:space="preserve" text-anchor="middle" x="326.58" y="-96.75" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">again</text>
+</g>
+</g>
+</svg>

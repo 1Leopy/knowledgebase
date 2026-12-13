@@ -77,19 +77,19 @@ This subject builds **one production backend** from the first lesson to the last
 - [[backend/frameworks/flask/05-what-real-products-need/050-websockets-2|050 — WebSockets 2: Many Servers, Slow Phones and Missed Messages]]: a Redis channel per chat, filling gaps, backpressure, limits and polite closing.
 
 ### Part 5: other ways to talk
-- [[backend/frameworks/flask/06-other-ways-to-talk/051-graphql-1|051 — GraphQL 1: A Schema on the Same Services]]: the schema, a GraphQL server in the app, and resolvers over the same services. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/052-graphql-2|052 — GraphQL 2: N+1, Errors and Limits]]: DataLoader, errors with REST's codes, depth and cost limits, and when GraphQL wins. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/053-grpc-1|053 — gRPC 1: A .proto and a Server]]: what gRPC is for, the `.proto` file, and a gRPC server next to the HTTP API. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/054-grpc-2|054 — gRPC 2: Errors, Deadlines, Streams and Safe Changes]]: status codes, a client with deadlines, streaming, and changing a `.proto` safely. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/055-mcp-server-1|055 — Building an MCP Server 1: Tools an AI Can Use]]: what MCP is, tools designed for a model, and errors it can recover from. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/056-mcp-server-2|056 — Building an MCP Server 2: Resources, Prompts and Streamable HTTP]]: a resource and a prompt, a stateless `/mcp` endpoint, trying it, and tests. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/057-mcp-in-production-1|057 — MCP in Production 1: Logging In as the Person]]: OAuth for MCP, token checks, a customer-only actor, and scopes. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/058-mcp-in-production-2|058 — MCP in Production 2: No Spending on a Guess]]: quotes, confirmation through elicitation, and payment kept with the person. *Coming soon.*
-- [[backend/frameworks/flask/06-other-ways-to-talk/059-mcp-in-production-3|059 — MCP in Production 3: Prompt Injection, Limits and an Audit Trail]]: blast radius, per-user limits, a daily cap, and a record of what the AI did. *Coming soon.*
+- [[backend/frameworks/flask/06-other-ways-to-talk/051-graphql-1|051 — GraphQL 1: A Schema on the Same Services]]: the schema, a GraphQL server in the app, and resolvers over the same services.
+- [[backend/frameworks/flask/06-other-ways-to-talk/052-graphql-2|052 — GraphQL 2: N+1, Errors and Limits]]: DataLoader, errors with REST's codes, depth and cost limits, and when GraphQL wins.
+- [[backend/frameworks/flask/06-other-ways-to-talk/053-grpc-1|053 — gRPC 1: A .proto and a Server]]: what gRPC is for, the `.proto` file, and a gRPC server next to the HTTP API.
+- [[backend/frameworks/flask/06-other-ways-to-talk/054-grpc-2|054 — gRPC 2: Errors, Deadlines, Streams and Safe Changes]]: status codes, a client with deadlines, streaming, and changing a `.proto` safely.
+- [[backend/frameworks/flask/06-other-ways-to-talk/055-mcp-server-1|055 — Building an MCP Server 1: Tools an AI Can Use]]: what MCP is, tools designed for a model, and errors it can recover from.
+- [[backend/frameworks/flask/06-other-ways-to-talk/056-mcp-server-2|056 — Building an MCP Server 2: Resources, Prompts and Streamable HTTP]]: a resource and a prompt, a stateless `/mcp` endpoint, trying it, and tests.
+- [[backend/frameworks/flask/06-other-ways-to-talk/057-mcp-in-production-1|057 — MCP in Production 1: Logging In as the Person]]: OAuth for MCP, token checks, a customer-only actor, and scopes.
+- [[backend/frameworks/flask/06-other-ways-to-talk/058-mcp-in-production-2|058 — MCP in Production 2: No Spending on a Guess]]: quotes, confirmation through elicitation, and payment kept with the person.
+- [[backend/frameworks/flask/06-other-ways-to-talk/059-mcp-in-production-3|059 — MCP in Production 3: Prompt Injection, Limits and an Audit Trail]]: blast radius, per-user limits, a daily cap, and a record of what the AI did.
 
 ### Part 6: more than one service
-- [[backend/frameworks/flask/07-more-than-one-service/060-splitting-out-a-microservice-1|060 — Splitting Out a Microservice 1: Where to Cut]]: when to split at all, a good first service, a monorepo, private databases, and designing events. *Coming soon.*
-- [[backend/frameworks/flask/07-more-than-one-service/061-splitting-out-a-microservice-2|061 — Splitting Out a Microservice 2: The Outbox and the Relay]]: events written in the same transaction as the change, and a relay that publishes them at least once. *Coming soon.*
+- [[backend/frameworks/flask/07-more-than-one-service/060-splitting-out-a-microservice-1|060 — Splitting Out a Microservice 1: Where to Cut]]: when to split at all, a good first service, a monorepo, private databases, and designing events.
+- [[backend/frameworks/flask/07-more-than-one-service/061-splitting-out-a-microservice-2|061 — Splitting Out a Microservice 2: The Outbox and the Relay]]: events written in the same transaction as the change, and a relay that publishes them at least once.
 - [[backend/frameworks/flask/07-more-than-one-service/062-splitting-out-a-microservice-3|062 — Splitting Out a Microservice 3: Consumers and the Notifications Service]]: Redis Streams consumer groups, acks and stuck messages, and the notifications service itself. *Coming soon.*
 - [[backend/frameworks/flask/07-more-than-one-service/063-splitting-out-a-microservice-4|063 — Splitting Out a Microservice 4: A Notification Platform]]: versioned templates, channels per customer, quiet hours, marketing limits, and delivery receipts with fallback. *Coming soon.*
 - [[backend/frameworks/flask/07-more-than-one-service/064-message-brokers-1|064 — Message Brokers 1: RabbitMQ, Retries and Dead Letters]]: one interface for the bus, publisher confirms, retries that wait, and dead letters. *Coming soon.*

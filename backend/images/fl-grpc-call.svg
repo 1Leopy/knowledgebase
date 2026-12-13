@@ -1,0 +1,38 @@
+<svg role="img" width="273pt" height="279pt"
+ viewBox="0.00 0.00 273.00 279.00" xmlns="http://www.w3.org/2000/svg">
+<title>One gRPC call: both sides build from menu.proto (grpc_tools.protoc generates the committed stubs); the notifications service calls GetDish with a 500 ms deadline over 127.0.0.1:50051, the message travels as small binary with field numbers, and the main app sync gRPC server (thread pool, started beside Flask from the composition root) calls the same menu service as REST</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 261.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-261.24 254.85,-261.24 254.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M224.85,-243.24C224.85,-243.24 12,-243.24 12,-243.24 6,-243.24 0,-237.24 0,-231.24 0,-231.24 0,-218.16 0,-218.16 0,-212.16 6,-206.16 12,-206.16 12,-206.16 224.85,-206.16 224.85,-206.16 230.85,-206.16 236.85,-212.16 236.85,-218.16 236.85,-218.16 236.85,-231.24 236.85,-231.24 236.85,-237.24 230.85,-243.24 224.85,-243.24"/>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-225.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">notifications service</text>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-212.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuClient.get_dish(1, timeout=0.5)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M216.23,-174.16C216.23,-174.16 20.62,-174.16 20.62,-174.16 14.62,-174.16 8.62,-168.16 8.62,-162.16 8.62,-162.16 8.62,-149.08 8.62,-149.08 8.62,-143.08 14.62,-137.08 20.62,-137.08 20.62,-137.08 216.23,-137.08 216.23,-137.08 222.23,-137.08 228.23,-143.08 228.23,-149.08 228.23,-149.08 228.23,-162.16 228.23,-162.16 228.23,-168.16 222.23,-174.16 216.23,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HTTP/2 binary, field numbers</text>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">127.0.0.1:50051, deadline travels</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M118.42,-205.72C118.42,-198.96 118.42,-191.1 118.42,-183.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121.23,-184.16 118.43,-176.16 115.63,-184.16 121.23,-184.16"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M206.1,-105.08C206.1,-105.08 30.75,-105.08 30.75,-105.08 24.75,-105.08 18.75,-99.08 18.75,-93.08 18.75,-93.08 18.75,-80 18.75,-80 18.75,-74 24.75,-68 30.75,-68 30.75,-68 206.1,-68 206.1,-68 212.1,-68 218.1,-74 218.1,-80 218.1,-80 218.1,-93.08 218.1,-93.08 218.1,-99.08 212.1,-105.08 206.1,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sync grpc.server (thread pool)</text>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">interceptor, then thin handler</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M118.42,-136.64C118.42,-129.88 118.42,-122.02 118.42,-114.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121.23,-115.08 118.43,-107.08 115.63,-115.08 121.23,-115.08"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M202.72,-36C202.72,-36 34.12,-36 34.12,-36 28.12,-36 22.12,-30 22.12,-24 22.12,-24 22.12,-12 22.12,-12 22.12,-6 28.12,0 34.12,0 34.12,0 202.72,0 202.72,0 208.72,0 214.72,-6 214.72,-12 214.72,-12 214.72,-24 214.72,-24 214.72,-30 208.72,-36 202.72,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same menu service as REST</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M118.42,-67.36C118.42,-60.69 118.42,-53 118.42,-45.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121.23,-45.76 118.43,-37.76 115.63,-45.76 121.23,-45.76"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg role="img" width="289pt" height="234pt"
+ viewBox="0.00 0.00 289.00 234.00" xmlns="http://www.w3.org/2000/svg">
+<title>Who owns what after the split: the API owns orders, payments, customers and the menu in mama_put; notifications owns sent_notifications and preferences in mama_put_notifications under its own database user (GRANTs enforce it); events flow API -&gt; notifications via the outbox relay to a Redis Stream, details flow back over gRPC, and neither service reads the other database</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 215.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-215.74 271.02,-215.74 271.02,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M172.97,-197.74C172.97,-197.74 56.12,-197.74 56.12,-197.74 50.12,-197.74 44.12,-191.74 44.12,-185.74 44.12,-185.74 44.12,-172.66 44.12,-172.66 44.12,-166.66 50.12,-160.66 56.12,-160.66 56.12,-160.66 172.97,-160.66 172.97,-160.66 178.97,-160.66 184.97,-166.66 184.97,-172.66 184.97,-172.66 184.97,-185.74 184.97,-185.74 184.97,-191.74 178.97,-197.74 172.97,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="114.55" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">API (Flask)</text>
+<text xml:space="preserve" text-anchor="middle" x="114.55" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">owns mama_put DB</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M89.1,-117.41C89.1,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 89.1,-80.33 89.1,-80.33 95.1,-80.33 101.1,-86.33 101.1,-92.33 101.1,-92.33 101.1,-105.41 101.1,-105.41 101.1,-111.41 95.1,-117.41 89.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="50.55" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Redis Stream</text>
+<text xml:space="preserve" text-anchor="middle" x="50.55" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">events:orders</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M99.71,-160.03C91.22,-149.65 80.46,-136.48 71.17,-125.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="73.5,-123.53 66.27,-119.11 69.16,-127.08 73.5,-123.53"/>
+<text xml:space="preserve" text-anchor="middle" x="115.63" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">outbox relay</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M186.35,-37.08C186.35,-37.08 14.75,-37.08 14.75,-37.08 8.75,-37.08 2.75,-31.08 2.75,-25.08 2.75,-25.08 2.75,-12 2.75,-12 2.75,-6 8.75,0 14.75,0 14.75,0 186.35,0 186.35,0 192.35,0 198.35,-6 198.35,-12 198.35,-12 198.35,-25.08 198.35,-25.08 198.35,-31.08 192.35,-37.08 186.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="100.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">notifications (Flask)</text>
+<text xml:space="preserve" text-anchor="middle" x="100.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">owns mama_put_notifications</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M135.5,-37.71C140.76,-42.02 145.45,-47.13 148.55,-53.08 167.36,-89.17 164.25,-107.11 148.55,-144.66 147.37,-147.49 145.81,-150.2 144.03,-152.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="141.94,-150.9 139.04,-158.86 146.28,-154.45 141.94,-150.9"/>
+<text xml:space="preserve" text-anchor="middle" x="207.27" y="-94.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">gRPC GetDish etc.</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M37.33,-80.09C32.67,-71.54 29.72,-61.37 34.8,-53.08 37.07,-49.38 39.88,-46.08 43.06,-43.12"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="44.36,-45.67 48.86,-38.49 40.86,-41.29 44.36,-45.67"/>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">consumer groups (062)</text>
+</g>
+</g>
+</svg>

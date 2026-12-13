@@ -1,0 +1,27 @@
+<svg role="img" width="299pt" height="223pt"
+ viewBox="0.00 0.00 299.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>AppError kinds as gRPC status codes, following this subject STATUS table: conflict is ABORTED, rule_broken FAILED_PRECONDITION, upstream UNAVAILABLE; our stable code (dish-not-found) travels in error-code trailing metadata set BEFORE abort (abort raises); unrecognised errors are INTERNAL with details only in logs; a completeness test pins every kind</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.16 281.1,-205.16 281.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M251.1,-187.16C251.1,-187.16 12,-187.16 12,-187.16 6,-187.16 0,-181.16 0,-175.16 0,-175.16 0,-94.58 0,-94.58 0,-88.58 6,-82.58 12,-82.58 12,-82.58 251.1,-82.58 251.1,-82.58 257.1,-82.58 263.1,-88.58 263.1,-94.58 263.1,-94.58 263.1,-175.16 263.1,-175.16 263.1,-181.16 257.1,-187.16 251.1,-187.16"/>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-169.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">invalid &#45;&gt; INVALID_ARGUMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-156.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unauthenticated &#45;&gt; UNAUTHENTICATED</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-142.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">forbidden &#45;&gt; PERMISSION_DENIED</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-129.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not_found &#45;&gt; NOT_FOUND</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-115.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">conflict &#45;&gt; ABORTED</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rule_broken &#45;&gt; FAILED_PRECONDITION</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">upstream &#45;&gt; UNAVAILABLE</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M228.6,-50.58C228.6,-50.58 34.5,-50.58 34.5,-50.58 28.5,-50.58 22.5,-44.58 22.5,-38.58 22.5,-38.58 22.5,-12 22.5,-12 22.5,-6 28.5,0 34.5,0 34.5,0 228.6,0 228.6,0 234.6,0 240.6,-6 240.6,-12 240.6,-12 240.6,-38.58 240.6,-38.58 240.6,-44.58 234.6,-50.58 228.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">set_trailing_metadata(error&#45;code)</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BEFORE context.abort(...)</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">abort raises: nothing after runs</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M131.55,-81.97C131.55,-74.58 131.55,-67.15 131.55,-60.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="134.35,-60.66 131.55,-52.66 128.75,-60.66 134.35,-60.66"/>
+</g>
+</g>
+</svg>

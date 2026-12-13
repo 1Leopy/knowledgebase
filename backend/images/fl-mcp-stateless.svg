@@ -1,0 +1,37 @@
+<svg role="img" width="291pt" height="210pt"
+ viewBox="0.00 0.00 291.00 210.00" xmlns="http://www.w3.org/2000/svg">
+<title>A stateless MCP endpoint in its own process: FastMCP streamable-HTTP with stateless_http=True on uvicorn, so every POST (initialize, tools/call) is independent with no session to resume, and any copy of the server can answer any request; it cannot mount into the WSGI Flask app (ASGI), which is why mcp_server.py is a second entry point sharing code by import</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 192.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-192.16 273.35,-192.16 273.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M217.22,-174.16C217.22,-174.16 38.12,-174.16 38.12,-174.16 32.12,-174.16 26.12,-168.16 26.12,-162.16 26.12,-162.16 26.12,-149.08 26.12,-149.08 26.12,-143.08 32.12,-137.08 38.12,-137.08 38.12,-137.08 217.22,-137.08 217.22,-137.08 223.22,-137.08 229.22,-143.08 229.22,-149.08 229.22,-149.08 229.22,-162.16 229.22,-162.16 229.22,-168.16 223.22,-174.16 217.22,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="127.67" y="-156.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /mcp initialize / tools/call</text>
+<text xml:space="preserve" text-anchor="middle" x="127.67" y="-143.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no session between copies</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M198.47,-105.08C198.47,-105.08 56.88,-105.08 56.88,-105.08 50.88,-105.08 44.88,-99.08 44.88,-93.08 44.88,-93.08 44.88,-80 44.88,-80 44.88,-74 50.88,-68 56.88,-68 56.88,-68 198.47,-68 198.47,-68 204.47,-68 210.47,-74 210.47,-80 210.47,-80 210.47,-93.08 210.47,-93.08 210.47,-99.08 204.47,-105.08 198.47,-105.08"/>
+<text xml:space="preserve" text-anchor="middle" x="127.67" y="-87.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mcp_server.py + uvicorn</text>
+<text xml:space="preserve" text-anchor="middle" x="127.67" y="-74.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stateless_http=True</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M127.67,-136.64C127.67,-129.88 127.67,-122.02 127.67,-114.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="130.48,-115.08 127.68,-107.08 124.88,-115.08 130.48,-115.08"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M103.35,-36C103.35,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 103.35,0 103.35,0 109.35,0 115.35,-6 115.35,-12 115.35,-12 115.35,-24 115.35,-24 115.35,-30 109.35,-36 103.35,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="57.67" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy A answers</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M108.55,-67.36C100.58,-59.78 91.22,-50.88 82.71,-42.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="84.64,-40.77 76.91,-37.29 80.78,-44.83 84.64,-40.77"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M243.35,-36C243.35,-36 152,-36 152,-36 146,-36 140,-30 140,-24 140,-24 140,-12 140,-12 140,-6 146,0 152,0 152,0 243.35,0 243.35,0 249.35,0 255.35,-6 255.35,-12 255.35,-12 255.35,-24 255.35,-24 255.35,-30 249.35,-36 243.35,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="197.68" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy B answers</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.8,-67.36C154.77,-59.78 164.13,-50.88 172.64,-42.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="174.57,-44.83 178.44,-37.29 170.71,-40.77 174.57,-44.83"/>
+</g>
+</g>
+</svg>

@@ -1497,6 +1497,173 @@ def backpressure():
       p [label="phone reconnects ?after=last\\ngap-fill from Postgres", fillcolor="{FILL['ok']}"];
       s -> b -> c -> p;''', rankdir='TB')
 
+
+# ---------------------------------------------------------------- batch 9: GraphQL, gRPC, MCP, splitting
+
+def graphql_doors():
+    graph('graphql-doors', 'Two doors, one kitchen: REST routes with validation and presenters, and sync Strawberry '
+          'GraphQL resolvers behind POST /graphql (GraphQLView subclass, fresh loaders per request), both call the '
+          'same menu, orders and payments services where every rule lives, and those call the repositories and Postgres', f'''
+      rest [label="REST + flasgger\\npresenters, version mounts", fillcolor="{FILL['client']}"];
+      gql [label="GraphQL /graphql\\nsync resolvers, primed loaders"];
+      svc [label="services (the rules)\\nmenu / orders / payments", fillcolor="{FILL['ok']}"];
+      repo [label="repositories -> Postgres", fillcolor="{FILL['db']}"];
+      rest -> svc; gql -> svc; svc -> repo;''', rankdir='TB')
+
+
+def dataloader():
+    from backend_express import n_plus_one
+    assert n_plus_one(20, False) == 21 and n_plus_one(20, True) == 2
+    assert n_plus_one(30, False) == 31
+    graph('dataloader', 'The N+1 problem, sync spelling: 20 orders each asking for their dish run 1 query for the orders '
+          'plus 20 per-dish loads (21 in all, 31 for 30 orders) without care; sync execution has no tick to collect in, '
+          'so the orders resolver PRIMES the per-request DishLoader with all dish ids (one find_by_ids ANY query) and '
+          'every dish field then hits the request cache: 2 queries (verified with a counting repository)', f'''
+      q [label="me {{ orders(first: 20) {{ dish {{ name }} }} }}", fillcolor="{FILL['client']}"];
+      o [label="1 query: the 20 orders", fillcolor="{FILL['db']}"];
+      n [label="without priming: dish load per order\\n21 queries (31 for 30)", fillcolor="{FILL['bad']}"];
+      p [label="prime([dish ids]) once\\n1 find_by_ids ANY query", fillcolor="{FILL['ok']}"];
+      q -> o; o -> n; o -> p;''', rankdir='TB')
+
+
+def graphql_cost():
+    menu_subtree = 8
+    cost = 1 + menu_subtree * 50 + 2
+    assert cost == 403 and cost > 300
+    graph('graphql-cost', 'Cost limiting before any resolver runs: menu(first: 50) subtree holds 8 fields multiplied '
+          'by first=50 gives 400, plus the menu field itself and me { name } at 2 = 403 > 300, refused with '
+          'query-too-expensive; depth over 6 and aliases over 10 refused the same way in the sync extension '
+          '(which parses the query itself: graphql_document is still None in on_operation, scratch-verified)', f'''
+      q [label="query: menu(first: 50) {8} fields\\n+ me {2}", fillcolor="{FILL['client']}"];
+      cost [label="cost = 1 + 8 x 50 + 2 = {cost}", fillcolor="{FILL['cache']}"];
+      ref [label="{cost} > 300: refused\\nquery-too-expensive, no resolver ran", fillcolor="{FILL['bad']}"];
+      q -> cost -> ref;''', rankdir='TB')
+
+
+def grpc_call():
+    graph('grpc-call', 'One gRPC call: both sides build from menu.proto (grpc_tools.protoc generates the committed '
+          'stubs); the notifications service calls GetDish with a 500 ms deadline over 127.0.0.1:50051, the message '
+          'travels as small binary with field numbers, and the main app sync gRPC server (thread pool, started beside '
+          'Flask from the composition root) calls the same menu service as REST', f'''
+      cli [label="notifications service\\nMenuClient.get_dish(1, timeout=0.5)", fillcolor="{FILL['client']}"];
+      wire [label="HTTP/2 binary, field numbers\\n127.0.0.1:50051, deadline travels"];
+      srv [label="sync grpc.server (thread pool)\\ninterceptor, then thin handler"];
+      svc [label="same menu service as REST", fillcolor="{FILL['ok']}"];
+      cli -> wire -> srv -> svc;''', rankdir='TB')
+
+
+def grpc_status():
+    mapping = [('invalid', 'INVALID_ARGUMENT'), ('unauthenticated', 'UNAUTHENTICATED'),
+               ('forbidden', 'PERMISSION_DENIED'), ('not_found', 'NOT_FOUND'),
+               ('conflict', 'ABORTED'), ('rule_broken', 'FAILED_PRECONDITION'),
+               ('upstream', 'UNAVAILABLE')]
+    assert dict(mapping)['conflict'] == 'ABORTED' and len(mapping) == 7
+    rows = '\\n'.join(f'{k} -> {v}' for k, v in mapping)
+    graph('grpc-status', 'AppError kinds as gRPC status codes, following this subject STATUS table: conflict is '
+          'ABORTED, rule_broken FAILED_PRECONDITION, upstream UNAVAILABLE; our stable code (dish-not-found) travels '
+          'in error-code trailing metadata set BEFORE abort (abort raises); unrecognised errors are INTERNAL with '
+          'details only in logs; a completeness test pins every kind', f'''
+      t [label="{rows}", fillcolor="{FILL['db']}"];
+      m [label="set_trailing_metadata(error-code)\\nBEFORE context.abort(...)\\nabort raises: nothing after runs", fillcolor="{FILL['cache']}"];
+      t -> m;''', rankdir='TB')
+
+
+def mcp_roles():
+    graph('mcp-roles', 'Who is who in MCP, Flask shape: Bayo asks the host (AI app); its MCP client speaks JSON-RPC '
+          '(tools/list, tools/call) over streamable HTTP to mcp_server.py, a SEPARATE uvicorn process (ASGI cannot '
+          'mount into WSGI Flask), which shares the same services by import from the one uv project; tools call the '
+          'same menu and orders services as REST', f'''
+      host [label="host app (the assistant)\\nmodel chooses tools", fillcolor="{FILL['client']}"];
+      cli [label="MCP client in host\\nJSON-RPC over HTTP"];
+      srv [label="mcp_server.py (second process)\\nFastMCP stateless, uvicorn"];
+      svc [label="same services by import\\nmenu / orders / payments", fillcolor="{FILL['ok']}"];
+      host -> cli -> srv -> svc;''', rankdir='TB')
+
+
+def mcp_stateless():
+    graph('mcp-stateless', 'A stateless MCP endpoint in its own process: FastMCP streamable-HTTP with '
+          'stateless_http=True on uvicorn, so every POST (initialize, tools/call) is independent with no session to '
+          'resume, and any copy of the server can answer any request; it cannot mount into the WSGI Flask app (ASGI), '
+          'which is why mcp_server.py is a second entry point sharing code by import', f'''
+      post [label="POST /mcp initialize / tools/call\\nno session between copies", fillcolor="{FILL['client']}"];
+      srv [label="mcp_server.py + uvicorn\\nstateless_http=True"];
+      any1 [label="copy A answers"];
+      any2 [label="copy B answers"];
+      post -> srv; srv -> any1; srv -> any2;''', rankdir='TB')
+
+
+def mcp_login():
+    graph('mcp-login', 'How an assistant logs in as Bayo: POST /mcp with no token gets 401 with WWW-Authenticate '
+          'pointing at /.well-known/oauth-protected-resource (public, before auth); the metadata names the '
+          'authorization server whose JWKS signs tokens; PyJWT verifies signature, issuer, audience (the /mcp URL) '
+          'and algorithms in the MCP process (sync verify via to_thread), mapping sub to a local user and building '
+          'an always-customer actor with scopes', f'''
+      call [label="POST /mcp, no token", fillcolor="{FILL['client']}"];
+      chal [label="401 + WWW-Authenticate\\nresource_metadata=...well-known"];
+      meta [label="metadata names the AS\\nscopes_supported listed"];
+      tok [label="token (aud = /mcp URL)\\nPyJWT: sig + iss + aud + alg", fillcolor="{FILL['cache']}"];
+      act [label="McpActor: local user, role customer always\\nscopes from token"];
+      call -> chal -> meta -> tok -> act;''', rankdir='TB')
+
+
+def quote_confirm():
+    from backend_express import APP_QTY_MAX, MCP_QTY_MAX
+    assert MCP_QTY_MAX == 5 and APP_QTY_MAX == 20 and MCP_QTY_MAX < APP_QTY_MAX
+    graph('quote-confirm', 'An AI must not spend money on a guess: prepare_order (quantity at most 5) checks dish, '
+          'availability and price and saves a quote in Redis for 5 minutes; place_order takes only the quoteId with '
+          'GETDEL (once, per user), elicits confirmation from the person through the host dialog (True/False/None '
+          'three-valued), checks the daily cap fail-closed, and places exactly what was quoted, unpaid, '
+          'placed_via mcp; the person pays via the returned link and unpaid orders are cancelled after 30 minutes', f'''
+      prep [label="prepare_order (qty <= 5)\\nquote saved 5 min in Redis", fillcolor="{FILL['client']}"];
+      place [label="place_order(quoteId only)\\nGETDEL take-once, per user"];
+      elic [label="elicit: accept / decline / unsupported\\nNone falls through to other layers", fillcolor="{FILL['cache']}"];
+      order [label="order placed unpaid\\nplaced_via=mcp + client id"];
+      pay [label="person opens pay link\\nonly then money moves", fillcolor="{FILL['ok']}"];
+      prep -> place -> elic -> order -> pay;''', rankdir='TB')
+
+
+def blast_radius():
+    graph('blast-radius', 'Layers around an injected order-20-plates: token and scopes bound authority (text carries '
+          'none), quantity cap 5 against the app 20, quote-then-place take-once, human elicitation outside the model, '
+          '60 tool calls a minute per user, daily cap 5 orders or 20000 naira FAILING CLOSED when Redis is down '
+          '(search still fails open), payment only by the person with 30-minute unpaid cancellation, and placed_via '
+          'plus client id in the audit trail', f'''
+      inj [label="injected text: order 20 plates", fillcolor="{FILL['bad']}"];
+      tok [label="token + scopes: text has no authority"];
+      cap [label="quantity <= 5, quote take-once\\nelicit person, daily cap fail-closed"];
+      pay [label="payment link to the person only\\nunpaid cancelled in 30 min"];
+      inj -> tok -> cap -> pay;''', rankdir='TB')
+
+
+def service_split():
+    graph('service-split', 'Who owns what after the split: the API owns orders, payments, customers and the menu in '
+          'mama_put; notifications owns sent_notifications and preferences in mama_put_notifications under its own '
+          'database user (GRANTs enforce it); events flow API -> notifications via the outbox relay to a Redis '
+          'Stream, details flow back over gRPC, and neither service reads the other database', f'''
+      api [label="API (Flask)\\nowns mama_put DB", fillcolor="{FILL['svc']}"];
+      notif [label="notifications (Flask)\\nowns mama_put_notifications", fillcolor="{FILL['cache']}"];
+      stream [label="Redis Stream\\nevents:orders", fillcolor="{FILL['db']}"];
+      api -> stream [label="outbox relay"];
+      stream -> notif [label="consumer groups (062)"];
+      notif -> api [label="gRPC GetDish etc."];''', rankdir='TB')
+
+
+def outbox_relay():
+    from backend_express import relay_with_crash
+    stream, published = relay_with_crash(['e1', 'e2'], crash_after_xadd_of='e1')
+    assert stream == ['e1', 'e1', 'e2'] and published == {'e1', 'e2'}   # at-least-once: e1 twice, same id
+    graph('outbox-relay', 'The outbox and relay: mark_succeeded writes the payment and the order.paid outbox row in '
+          'ONE transaction; the relay claims unpublished rows FOR UPDATE SKIP LOCKED, XADDs the envelope to '
+          'events:orders, then marks published in the same transaction; a crash between XADD and mark republishes '
+          'the row (at-least-once, consumer dedupes by envelope id), but a crash can never lose an event whose '
+          'change committed', f'''
+      tx [label="one tx: payment + capture\\n+ outbox row order.paid", fillcolor="{FILL['db']}"];
+      claim [label="relay: SELECT ... SKIP LOCKED\\nLIMIT 100"];
+      xadd [label="XADD events:orders MAXLEN ~100000"];
+      mark [label="mark published_at (same tx)"];
+      crash [label="crash after XADD, before mark:\\nrow still unpublished -> republished\\n(duplicate; consumer dedupes by id)", fillcolor="{FILL['bad']}"];
+      tx -> claim -> xadd -> mark; xadd -> crash [style=dashed]; crash -> claim [style=dashed, label="again"];''', rankdir='TB')
+
 if __name__ == '__main__':
     setup()
     four_layers()
@@ -1578,3 +1745,15 @@ if __name__ == '__main__':
     chat_bus()
     chat_gap()
     backpressure()
+    graphql_doors()
+    dataloader()
+    graphql_cost()
+    grpc_call()
+    grpc_status()
+    mcp_roles()
+    mcp_stateless()
+    mcp_login()
+    quote_confirm()
+    blast_radius()
+    service_split()
+    outbox_relay()
