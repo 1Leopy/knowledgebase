@@ -1,0 +1,30 @@
+<svg role="img" width="699pt" height="73pt"
+ viewBox="0.00 0.00 699.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Retiring v1: from 1 December 2026 every v1 answer carries Deprecation, Sunset and Link headers; from 1 June 2027, 182 days later, v1 answers 410 Gone with a problem pointing to the migration guide</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 680.8,-55.08 680.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M248.85,-37.08C248.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 248.85,0 248.85,0 254.85,0 260.85,-6 260.85,-12 260.85,-12 260.85,-25.08 260.85,-25.08 260.85,-31.08 254.85,-37.08 248.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="130.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Dec 2026: Deprecation @1796083200</text>
+<text xml:space="preserve" text-anchor="middle" x="130.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Sunset + Link on every v1 answer</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M460.7,-37.08C460.7,-37.08 304.85,-37.08 304.85,-37.08 298.85,-37.08 292.85,-31.08 292.85,-25.08 292.85,-25.08 292.85,-12 292.85,-12 292.85,-6 298.85,0 304.85,0 304.85,0 460.7,0 460.7,0 466.7,0 472.7,-6 472.7,-12 472.7,-12 472.7,-25.08 472.7,-25.08 472.7,-31.08 466.7,-37.08 460.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="382.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">182 days to migrate</text>
+<text xml:space="preserve" text-anchor="middle" x="382.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">usage counted per version</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M261.37,-18.54C268.73,-18.54 276.08,-18.54 283.3,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="282.86,-21.34 290.86,-18.54 282.86,-15.74 282.86,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M650.8,-37.08C650.8,-37.08 516.7,-37.08 516.7,-37.08 510.7,-37.08 504.7,-31.08 504.7,-25.08 504.7,-25.08 504.7,-12 504.7,-12 504.7,-6 510.7,0 516.7,0 516.7,0 650.8,0 650.8,0 656.8,0 662.8,-6 662.8,-12 662.8,-12 662.8,-25.08 662.8,-25.08 662.8,-31.08 656.8,-37.08 650.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="583.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Jun 2027: 410 Gone</text>
+<text xml:space="preserve" text-anchor="middle" x="583.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">version&#45;retired problem</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M473.08,-18.54C480.34,-18.54 487.68,-18.54 494.93,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="494.55,-21.34 502.55,-18.54 494.55,-15.74 494.55,-21.34"/>
+</g>
+</g>
+</svg>

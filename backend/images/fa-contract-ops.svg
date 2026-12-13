@@ -1,0 +1,30 @@
+<svg role="img" width="660pt" height="73pt"
+ viewBox="0.00 0.00 660.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The generated document operations count: 8 menu and 6 orders operations per mount, mounted three ways (legacy v1, /v1, /v2), for 42 operations the contract test pins by counting paths and methods in app.openapi()</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 641.8,-55.08 641.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M158.85,-37.08C158.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 158.85,0 158.85,0 164.85,0 170.85,-6 170.85,-12 170.85,-12 170.85,-25.08 170.85,-25.08 170.85,-31.08 164.85,-37.08 158.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="85.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 mounts: legacy, /v1, /v2</text>
+<text xml:space="preserve" text-anchor="middle" x="85.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(8 menu + 6 orders) x 3</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M345.2,-37.08C345.2,-37.08 214.85,-37.08 214.85,-37.08 208.85,-37.08 202.85,-31.08 202.85,-25.08 202.85,-25.08 202.85,-12 202.85,-12 202.85,-6 208.85,0 214.85,0 214.85,0 345.2,0 345.2,0 351.2,0 357.2,-6 357.2,-12 357.2,-12 357.2,-25.08 357.2,-25.08 357.2,-31.08 351.2,-37.08 345.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="280.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">app.openapi()</text>
+<text xml:space="preserve" text-anchor="middle" x="280.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">42 operations counted</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M171.46,-18.54C178.69,-18.54 186,-18.54 193.24,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="192.83,-21.34 200.83,-18.54 192.83,-15.74 192.83,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M611.8,-37.08C611.8,-37.08 401.2,-37.08 401.2,-37.08 395.2,-37.08 389.2,-31.08 389.2,-25.08 389.2,-25.08 389.2,-12 389.2,-12 389.2,-6 395.2,0 401.2,0 401.2,0 611.8,0 611.8,0 617.8,0 623.8,-6 623.8,-12 623.8,-12 623.8,-25.08 623.8,-25.08 623.8,-31.08 617.8,-37.08 611.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="506.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">contract test</text>
+<text xml:space="preserve" text-anchor="middle" x="506.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">42, DishOutV2 fields, maxLength 80</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M357.65,-18.54C364.7,-18.54 371.97,-18.54 379.31,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="379.14,-21.34 387.14,-18.54 379.14,-15.74 379.14,-21.34"/>
+</g>
+</g>
+</svg>

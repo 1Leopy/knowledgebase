@@ -1,0 +1,31 @@
+<svg role="img" width="676pt" height="87pt"
+ viewBox="0.00 0.00 676.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>The generated DishOutV2 component: id, name, price (an amount and currency object), available and portions_left, with the model Field limits (name maxLength 80, price maximum 100000 in the input schema) carried into the document automatically</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 657.55,-68.58 657.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M149.85,-43.83C149.85,-43.83 12,-43.83 12,-43.83 6,-43.83 0,-37.83 0,-31.83 0,-31.83 0,-18.75 0,-18.75 0,-12.75 6,-6.75 12,-6.75 12,-6.75 149.85,-6.75 149.85,-6.75 155.85,-6.75 161.85,-12.75 161.85,-18.75 161.85,-18.75 161.85,-31.83 161.85,-31.83 161.85,-37.83 155.85,-43.83 149.85,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="80.92" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DishOutV2 model</text>
+<text xml:space="preserve" text-anchor="middle" x="80.92" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Field(description, limits)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M415.7,-50.58C415.7,-50.58 205.85,-50.58 205.85,-50.58 199.85,-50.58 193.85,-44.58 193.85,-38.58 193.85,-38.58 193.85,-12 193.85,-12 193.85,-6 199.85,0 205.85,0 205.85,0 415.7,0 415.7,0 421.7,0 427.7,-6 427.7,-12 427.7,-12 427.7,-38.58 427.7,-38.58 427.7,-44.58 421.7,-50.58 415.7,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="310.77" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">app.openapi() document</text>
+<text xml:space="preserve" text-anchor="middle" x="310.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">components.schemas.DishOutV2</text>
+<text xml:space="preserve" text-anchor="middle" x="310.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">id name price available portions_left</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M162.26,-25.29C169.37,-25.29 176.68,-25.29 184.06,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="183.91,-28.09 191.91,-25.29 183.91,-22.49 183.91,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M627.55,-43.83C627.55,-43.83 471.7,-43.83 471.7,-43.83 465.7,-43.83 459.7,-37.83 459.7,-31.83 459.7,-31.83 459.7,-18.75 459.7,-18.75 459.7,-12.75 465.7,-6.75 471.7,-6.75 471.7,-6.75 627.55,-6.75 627.55,-6.75 633.55,-6.75 639.55,-12.75 639.55,-18.75 639.55,-18.75 639.55,-31.83 639.55,-31.83 639.55,-37.83 633.55,-43.83 627.55,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="549.62" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/docs Swagger UI + /redoc</text>
+<text xml:space="preserve" text-anchor="middle" x="549.62" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">served by FastAPI itself</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M428.12,-25.29C435.44,-25.29 442.77,-25.29 450,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="449.58,-28.09 457.58,-25.29 449.58,-22.49 449.58,-28.09"/>
+</g>
+</g>
+</svg>
