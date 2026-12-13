@@ -1,0 +1,62 @@
+<svg role="img" width="505pt" height="423pt"
+ viewBox="0.00 0.00 505.00 423.00" xmlns="http://www.w3.org/2000/svg">
+<title>One PATCH /menu/2 through the stack: the log_requests middleware is outermost, the menu router takes the path, the kitchen_only and load_dish dependencies run before the handler, and the logger prints the status on the way back out</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 405.48)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-405.48 487.18,-405.48 487.18,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M421.85,-387.48C421.85,-387.48 236,-387.48 236,-387.48 230,-387.48 224,-381.48 224,-375.48 224,-375.48 224,-362.4 224,-362.4 224,-356.4 230,-350.4 236,-350.4 236,-350.4 421.85,-350.4 421.85,-350.4 427.85,-350.4 433.85,-356.4 433.85,-362.4 433.85,-362.4 433.85,-375.48 433.85,-375.48 433.85,-381.48 427.85,-387.48 421.85,-387.48"/>
+<text xml:space="preserve" text-anchor="middle" x="328.93" y="-370.09" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PATCH /menu/2</text>
+<text xml:space="preserve" text-anchor="middle" x="328.93" y="-356.59" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ JSON body + staff key header</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M419.23,-317.4C419.23,-317.4 238.62,-317.4 238.62,-317.4 232.62,-317.4 226.62,-311.4 226.62,-305.4 226.62,-305.4 226.62,-292.32 226.62,-292.32 226.62,-286.32 232.62,-280.32 238.62,-280.32 238.62,-280.32 419.23,-280.32 419.23,-280.32 425.23,-280.32 431.23,-286.32 431.23,-292.32 431.23,-292.32 431.23,-305.4 431.23,-305.4 431.23,-311.4 425.23,-317.4 419.23,-317.4"/>
+<text xml:space="preserve" text-anchor="middle" x="328.93" y="-300.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">log_requests middleware</text>
+<text xml:space="preserve" text-anchor="middle" x="328.93" y="-286.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">notes the time, awaits call_next</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M328.93,-350.05C328.93,-343.07 328.93,-334.91 328.93,-327.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="331.73,-327.38 328.93,-319.38 326.13,-327.38 331.73,-327.38"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M317.6,-247.32C317.6,-247.32 166.25,-247.32 166.25,-247.32 160.25,-247.32 154.25,-241.32 154.25,-235.32 154.25,-235.32 154.25,-222.24 154.25,-222.24 154.25,-216.24 160.25,-210.24 166.25,-210.24 166.25,-210.24 317.6,-210.24 317.6,-210.24 323.6,-210.24 329.6,-216.24 329.6,-222.24 329.6,-222.24 329.6,-235.32 329.6,-235.32 329.6,-241.32 323.6,-247.32 317.6,-247.32"/>
+<text xml:space="preserve" text-anchor="middle" x="241.93" y="-229.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu router</text>
+<text xml:space="preserve" text-anchor="middle" x="241.93" y="-216.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PATCH /{dish_id} matches</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M306.07,-279.97C295.76,-271.91 283.44,-262.26 272.36,-253.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="274.15,-251.44 266.12,-248.72 270.7,-255.85 274.15,-251.44"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M421.23,-37.08C421.23,-37.08 210.62,-37.08 210.62,-37.08 204.62,-37.08 198.62,-31.08 198.62,-25.08 198.62,-25.08 198.62,-12 198.62,-12 198.62,-6 204.62,0 210.62,0 210.62,0 421.23,0 421.23,0 427.23,0 433.23,-6 433.23,-12 433.23,-12 433.23,-25.08 433.23,-25.08 433.23,-31.08 427.23,-37.08 421.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="315.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200 JSON back out</text>
+<text xml:space="preserve" text-anchor="middle" x="315.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logger prints PATCH /menu/2 &#45;&gt; 200</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M359.69,-279.83C375.68,-267.94 391.93,-250.71 391.93,-229.78 391.93,-229.78 391.93,-229.78 391.93,-87.62 391.93,-68.74 378.76,-53.79 363.38,-42.75"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="365.18,-40.59 356.97,-38.49 362.08,-45.25 365.18,-40.59"/>
+<text xml:space="preserve" text-anchor="middle" x="430.55" y="-153.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">on the way back</text>
+</g>
+<g id="node4" class="node">
+<path fill="#e0e7ff" stroke="#1f2933" stroke-width="1.3" d="M329.85,-177.24C329.85,-177.24 12,-177.24 12,-177.24 6,-177.24 0,-171.24 0,-165.24 0,-165.24 0,-152.16 0,-152.16 0,-146.16 6,-140.16 12,-140.16 12,-140.16 329.85,-140.16 329.85,-140.16 335.85,-140.16 341.85,-146.16 341.85,-152.16 341.85,-152.16 341.85,-165.24 341.85,-165.24 341.85,-171.24 335.85,-177.24 329.85,-177.24"/>
+<text xml:space="preserve" text-anchor="middle" x="170.93" y="-159.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dependencies first:</text>
+<text xml:space="preserve" text-anchor="middle" x="170.93" y="-146.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen_only (401 if wrong), load_dish (404 if missing)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M223.27,-209.89C215.1,-202.06 205.38,-192.74 196.55,-184.27"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="198.51,-182.27 190.79,-178.75 194.63,-186.31 198.51,-182.27"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M319.35,-107.16C319.35,-107.16 160.5,-107.16 160.5,-107.16 154.5,-107.16 148.5,-101.16 148.5,-95.16 148.5,-95.16 148.5,-82.08 148.5,-82.08 148.5,-76.08 154.5,-70.08 160.5,-70.08 160.5,-70.08 319.35,-70.08 319.35,-70.08 325.35,-70.08 331.35,-76.08 331.35,-82.08 331.35,-82.08 331.35,-95.16 331.35,-95.16 331.35,-101.16 325.35,-107.16 319.35,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="239.93" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">change_dish(dish, patch)</text>
+<text xml:space="preserve" text-anchor="middle" x="239.93" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">changes the dish, returns it</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M189.05,-139.81C196.99,-131.98 206.44,-122.66 215.02,-114.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="216.87,-116.3 220.6,-108.69 212.94,-112.31 216.87,-116.3"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M259.89,-69.73C268.72,-61.82 279.25,-52.39 288.78,-43.86"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="290.61,-45.98 294.7,-38.55 286.87,-41.81 290.61,-45.98"/>
+</g>
+</g>
+</svg>

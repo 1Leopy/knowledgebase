@@ -1,0 +1,67 @@
+<svg role="img" width="1172pt" height="135pt"
+ viewBox="0.00 0.00 1172.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>One request, GET /menu: curl reaches uvicorn, Starlette matches it to the menu handler, FastAPI turns the returned list into JSON; an unknown path is 404 and a known path with the wrong method is 405</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1153.85,-117.08 1153.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M76.35,-51.08C76.35,-51.08 12,-51.08 12,-51.08 6,-51.08 0,-45.08 0,-39.08 0,-39.08 0,-26 0,-26 0,-20 6,-14 12,-14 12,-14 76.35,-14 76.35,-14 82.35,-14 88.35,-20 88.35,-26 88.35,-26 88.35,-39.08 88.35,-39.08 88.35,-45.08 82.35,-51.08 76.35,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="44.17" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1. curl</text>
+<text xml:space="preserve" text-anchor="middle" x="44.17" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M273.45,-51.08C273.45,-51.08 133.35,-51.08 133.35,-51.08 127.35,-51.08 121.35,-45.08 121.35,-39.08 121.35,-39.08 121.35,-26 121.35,-26 121.35,-20 127.35,-14 133.35,-14 133.35,-14 273.45,-14 273.45,-14 279.45,-14 285.45,-20 285.45,-26 285.45,-26 285.45,-39.08 285.45,-39.08 285.45,-45.08 279.45,-51.08 273.45,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="203.4" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2. uvicorn + asyncio</text>
+<text xml:space="preserve" text-anchor="middle" x="203.4" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bytes become a request</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M88.97,-32.54C96.08,-32.54 103.66,-32.54 111.4,-32.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="111.4,-35.34 119.4,-32.54 111.4,-29.74 111.4,-35.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#f3f4f6" stroke="#1f2933" stroke-width="1.3" d="M382.05,-51.08C382.05,-51.08 330.45,-51.08 330.45,-51.08 324.45,-51.08 318.45,-45.08 318.45,-39.08 318.45,-39.08 318.45,-26 318.45,-26 318.45,-20 324.45,-14 330.45,-14 330.45,-14 382.05,-14 382.05,-14 388.05,-14 394.05,-20 394.05,-26 394.05,-26 394.05,-39.08 394.05,-39.08 394.05,-45.08 388.05,-51.08 382.05,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="356.25" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">3. GET /</text>
+<text xml:space="preserve" text-anchor="middle" x="356.25" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00" fill="#6b7280">no match</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M286.01,-32.54C293.64,-32.54 301.19,-32.54 308.34,-32.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="308.3,-35.34 316.3,-32.54 308.3,-29.74 308.3,-35.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M557.4,-51.08C557.4,-51.08 439.05,-51.08 439.05,-51.08 433.05,-51.08 427.05,-45.08 427.05,-39.08 427.05,-39.08 427.05,-26 427.05,-26 427.05,-20 433.05,-14 439.05,-14 439.05,-14 557.4,-14 557.4,-14 563.4,-14 569.4,-20 569.4,-26 569.4,-26 569.4,-39.08 569.4,-39.08 569.4,-45.08 563.4,-51.08 557.4,-51.08"/>
+<text xml:space="preserve" text-anchor="middle" x="498.22" y="-33.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3. GET /menu</text>
+<text xml:space="preserve" text-anchor="middle" x="498.22" y="-20.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">match &#45;&gt; list_menu()</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M394.39,-32.54C401.55,-32.54 409.31,-32.54 417.24,-32.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="417.08,-35.34 425.08,-32.54 417.08,-29.74 417.08,-35.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M831.12,-99.08C831.12,-99.08 699.27,-99.08 699.27,-99.08 693.27,-99.08 687.27,-93.08 687.27,-87.08 687.27,-87.08 687.27,-74 687.27,-74 687.27,-68 693.27,-62 699.27,-62 699.27,-62 831.12,-62 831.12,-62 837.12,-62 843.12,-68 843.12,-74 843.12,-74 843.12,-87.08 843.12,-87.08 843.12,-93.08 837.12,-99.08 831.12,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="765.2" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4. your handler returns</text>
+<text xml:space="preserve" text-anchor="middle" x="765.2" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a list of dicts</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M569.89,-45.34C602.96,-51.33 642.66,-58.52 677.53,-64.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="676.89,-67.57 685.26,-66.24 677.89,-62.06 676.89,-67.57"/>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M870.5,-37.08C870.5,-37.08 659.9,-37.08 659.9,-37.08 653.9,-37.08 647.9,-31.08 647.9,-25.08 647.9,-25.08 647.9,-12 647.9,-12 647.9,-6 653.9,0 659.9,0 659.9,0 870.5,0 870.5,0 876.5,0 882.5,-6 882.5,-12 882.5,-12 882.5,-25.08 882.5,-25.08 882.5,-31.08 876.5,-37.08 870.5,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="765.2" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">path unknown: 404 detail Not Found</text>
+<text xml:space="preserve" text-anchor="middle" x="765.2" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">path known, method wrong: 405</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M569.89,-28.81C590.93,-27.69 614.66,-26.44 638.12,-25.2"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="638.09,-28.01 645.93,-24.79 637.79,-22.41 638.09,-28.01"/>
+<text xml:space="preserve" text-anchor="middle" x="608.65" y="-28.41" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#dc2626">otherwise</text>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1123.85,-99.08C1123.85,-99.08 927.5,-99.08 927.5,-99.08 921.5,-99.08 915.5,-93.08 915.5,-87.08 915.5,-87.08 915.5,-74 915.5,-74 915.5,-68 921.5,-62 927.5,-62 927.5,-62 1123.85,-62 1123.85,-62 1129.85,-62 1135.85,-68 1135.85,-74 1135.85,-74 1135.85,-87.08 1135.85,-87.08 1135.85,-93.08 1129.85,-99.08 1123.85,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1025.67" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5. FastAPI sends JSON</text>
+<text xml:space="preserve" text-anchor="middle" x="1025.67" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200, application/json, back to curl</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M843.75,-80.54C863.31,-80.54 884.76,-80.54 905.84,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="905.65,-83.34 913.65,-80.54 905.65,-77.74 905.65,-83.34"/>
+</g>
+</g>
+</svg>

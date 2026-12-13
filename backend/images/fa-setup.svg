@@ -1,0 +1,59 @@
+<svg role="img" width="591pt" height="420pt"
+ viewBox="0.00 0.00 591.00 420.00" xmlns="http://www.w3.org/2000/svg">
+<title>Setting up for FastAPI: uv and Python, an editor and curl, the mama-put project, a check that the starter runs, then Docker and PostgreSQL with a check of their own</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 402)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-402 572.5,-402 572.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M533.12,-384C533.12,-384 21.38,-384 21.38,-384 15.38,-384 9.38,-378 9.38,-372 9.38,-372 9.38,-360 9.38,-360 9.38,-354 15.38,-348 21.38,-348 21.38,-348 533.12,-348 533.12,-348 539.12,-348 545.12,-354 545.12,-360 545.12,-360 545.12,-372 545.12,-372 545.12,-378 539.12,-384 533.12,-384"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-360.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">uv, the Python tool manager (docs.astral.sh), and a Python 3.11 or newer for the project</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M380.45,-326C380.45,-326 174.05,-326 174.05,-326 168.05,-326 162.05,-320 162.05,-314 162.05,-314 162.05,-302 162.05,-302 162.05,-296 168.05,-290 174.05,-290 174.05,-290 380.45,-290 380.45,-290 386.45,-290 392.45,-296 392.45,-302 392.45,-302 392.45,-314 392.45,-314 392.45,-320 386.45,-326 380.45,-326"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-302.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check: uv &#45;&#45;version prints a version</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.25,-347.59C277.25,-344.56 277.25,-341.34 277.25,-338.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="280.75,-338.11 277.25,-328.11 273.75,-338.11 280.75,-338.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M443.88,-268C443.88,-268 110.62,-268 110.62,-268 104.62,-268 98.62,-262 98.62,-256 98.62,-256 98.62,-244 98.62,-244 98.62,-238 104.62,-232 110.62,-232 110.62,-232 443.88,-232 443.88,-232 449.88,-232 455.88,-238 455.88,-244 455.88,-244 455.88,-256 455.88,-256 455.88,-262 449.88,-268 443.88,-268"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-244.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VS Code with the Python extension, and curl in a terminal</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.25,-289.59C277.25,-286.56 277.25,-283.34 277.25,-280.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="280.75,-280.11 277.25,-270.11 273.75,-280.11 280.75,-280.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M500.5,-210C500.5,-210 54,-210 54,-210 48,-210 42,-204 42,-198 42,-198 42,-186 42,-186 42,-180 48,-174 54,-174 54,-174 500.5,-174 500.5,-174 506.5,-174 512.5,-180 512.5,-186 512.5,-186 512.5,-198 512.5,-198 512.5,-204 506.5,-210 500.5,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mama&#45;put/: uv init mama&#45;put (pyproject.toml, the starter main.py, a .gitignore)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.25,-231.59C277.25,-228.56 277.25,-225.34 277.25,-222.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="280.75,-222.11 277.25,-212.11 273.75,-222.11 280.75,-222.11"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M421.75,-152C421.75,-152 132.75,-152 132.75,-152 126.75,-152 120.75,-146 120.75,-140 120.75,-140 120.75,-128 120.75,-128 120.75,-122 126.75,-116 132.75,-116 132.75,-116 421.75,-116 421.75,-116 427.75,-116 433.75,-122 433.75,-128 433.75,-128 433.75,-140 433.75,-140 433.75,-146 427.75,-152 421.75,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check: the starter runs, and check.py prints its line</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.25,-173.59C277.25,-170.56 277.25,-167.34 277.25,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="280.75,-164.11 277.25,-154.11 273.75,-164.11 280.75,-164.11"/>
+</g>
+<g id="node6" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M542.5,-94C542.5,-94 12,-94 12,-94 6,-94 0,-88 0,-82 0,-82 0,-70 0,-70 0,-64 6,-58 12,-58 12,-58 542.5,-58 542.5,-58 548.5,-58 554.5,-64 554.5,-70 554.5,-70 554.5,-82 554.5,-82 554.5,-88 548.5,-94 542.5,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Docker (or Podman), and the PostgreSQL 17 image (needed from Data with PostgreSQL 1)</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.25,-115.59C277.25,-112.56 277.25,-109.34 277.25,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="280.75,-106.11 277.25,-96.11 273.75,-106.11 280.75,-106.11"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M418.38,-36C418.38,-36 136.12,-36 136.12,-36 130.12,-36 124.12,-30 124.12,-24 124.12,-24 124.12,-12 124.12,-12 124.12,-6 130.12,0 136.12,0 136.12,0 418.38,0 418.38,0 424.38,0 430.38,-6 430.38,-12 430.38,-12 430.38,-24 430.38,-24 430.38,-30 424.38,-36 418.38,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="277.25" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check: docker run hello&#45;world, then psql &#45;&#45;version</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.25,-57.59C277.25,-54.56 277.25,-51.34 277.25,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="280.75,-48.11 277.25,-38.11 273.75,-48.11 280.75,-48.11"/>
+</g>
+</g>
+</svg>
