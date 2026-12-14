@@ -1,0 +1,24 @@
+<svg role="img" width="247pt" height="225pt"
+ viewBox="0.00 0.00 247.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>SQL injection, two ways: pasting a client value into the SQL text lets a value like 1;DROP TABLE orders becomes a second statement, while a named placeholder sends the SQL and the value separately, so the same text is just a strange id that matches no dish</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.83 228.6,-206.83 228.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M193.72,-50.58C193.72,-50.58 16.88,-50.58 16.88,-50.58 10.88,-50.58 4.88,-44.58 4.88,-38.58 4.88,-38.58 4.88,-12 4.88,-12 4.88,-6 10.88,0 16.88,0 16.88,0 193.72,0 193.72,0 199.72,0 205.72,-6 205.72,-12 205.72,-12 205.72,-38.58 205.72,-38.58 205.72,-44.58 199.72,-50.58 193.72,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pasted into the SQL text</text>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">... id = 1; DROP TABLE orders</text>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">two statements run</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M195.22,-126.58C195.22,-126.58 15.38,-126.58 15.38,-126.58 9.38,-126.58 3.38,-120.58 3.38,-114.58 3.38,-114.58 3.38,-88 3.38,-88 3.38,-82 9.38,-76 15.38,-76 15.38,-76 195.22,-76 195.22,-76 201.22,-76 207.22,-82 207.22,-88 207.22,-88 207.22,-114.58 207.22,-114.58 207.22,-120.58 201.22,-126.58 195.22,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">named placeholder :id</text>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SQL and value sent separately</text>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the value matches no dish</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M198.6,-188.83C198.6,-188.83 12,-188.83 12,-188.83 6,-188.83 0,-182.83 0,-176.83 0,-176.83 0,-163.75 0,-163.75 0,-157.75 6,-151.75 12,-151.75 12,-151.75 198.6,-151.75 198.6,-151.75 204.6,-151.75 210.6,-157.75 210.6,-163.75 210.6,-163.75 210.6,-176.83 210.6,-176.83 210.6,-182.83 204.6,-188.83 198.6,-188.83"/>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-171.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">values come from the request</text>
+<text xml:space="preserve" text-anchor="middle" x="105.3" y="-157.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">columns and keywords never do</text>
+</g>
+</g>
+</svg>

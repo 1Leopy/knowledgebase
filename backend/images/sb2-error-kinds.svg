@@ -1,0 +1,60 @@
+<svg role="img" width="360pt" height="481pt"
+ viewBox="0.00 0.00 360.00 481.00" xmlns="http://www.w3.org/2000/svg">
+<title>Services throw named exceptions carrying a kind and a code in business words; the one advice handler looks the status up by kind: invalid 400, unauthenticated 401, forbidden 403, not_found 404, conflict 409, rule_broken 422</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 463.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-463.08 341.85,-463.08 341.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M311.85,-445.08C311.85,-445.08 12,-445.08 12,-445.08 6,-445.08 0,-439.08 0,-433.08 0,-433.08 0,-420 0,-420 0,-414 6,-408 12,-408 12,-408 311.85,-408 311.85,-408 317.85,-408 323.85,-414 323.85,-420 323.85,-420 323.85,-433.08 323.85,-433.08 323.85,-439.08 317.85,-445.08 311.85,-445.08"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-427.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a service throws</text>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-414.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DishNotFoundException, BadQuantityException, ...</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M200.1,-376C200.1,-376 123.75,-376 123.75,-376 117.75,-376 111.75,-370 111.75,-364 111.75,-364 111.75,-352 111.75,-352 111.75,-346 117.75,-340 123.75,-340 123.75,-340 200.1,-340 200.1,-340 206.1,-340 212.1,-346 212.1,-352 212.1,-352 212.1,-364 212.1,-364 212.1,-370 206.1,-376 200.1,-376"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-352.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">invalid &#45;&gt; 400</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.93,-407.36C161.93,-400.69 161.93,-393 161.93,-385.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.73,-385.76 161.93,-377.76 159.13,-385.76 164.73,-385.76"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M229.35,-308C229.35,-308 94.5,-308 94.5,-308 88.5,-308 82.5,-302 82.5,-296 82.5,-296 82.5,-284 82.5,-284 82.5,-278 88.5,-272 94.5,-272 94.5,-272 229.35,-272 229.35,-272 235.35,-272 241.35,-278 241.35,-284 241.35,-284 241.35,-296 241.35,-296 241.35,-302 235.35,-308 229.35,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unauthenticated &#45;&gt; 401</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.93,-339.66C161.93,-332.89 161.93,-324.98 161.93,-317.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.73,-317.97 161.93,-309.97 159.13,-317.97 164.73,-317.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M209.85,-240C209.85,-240 114,-240 114,-240 108,-240 102,-234 102,-228 102,-228 102,-216 102,-216 102,-210 108,-204 114,-204 114,-204 209.85,-204 209.85,-204 215.85,-204 221.85,-210 221.85,-216 221.85,-216 221.85,-228 221.85,-228 221.85,-234 215.85,-240 209.85,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">forbidden &#45;&gt; 403</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.93,-271.66C161.93,-264.89 161.93,-256.98 161.93,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.73,-249.97 161.93,-241.97 159.13,-249.97 164.73,-249.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M211.35,-172C211.35,-172 112.5,-172 112.5,-172 106.5,-172 100.5,-166 100.5,-160 100.5,-160 100.5,-148 100.5,-148 100.5,-142 106.5,-136 112.5,-136 112.5,-136 211.35,-136 211.35,-136 217.35,-136 223.35,-142 223.35,-148 223.35,-148 223.35,-160 223.35,-160 223.35,-166 217.35,-172 211.35,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not_found &#45;&gt; 404</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.93,-203.66C161.93,-196.89 161.93,-188.98 161.93,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.73,-181.97 161.93,-173.97 159.13,-181.97 164.73,-181.97"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M202.73,-104C202.73,-104 121.13,-104 121.13,-104 115.13,-104 109.13,-98 109.13,-92 109.13,-92 109.13,-80 109.13,-80 109.13,-74 115.13,-68 121.13,-68 121.13,-68 202.73,-68 202.73,-68 208.73,-68 214.73,-74 214.73,-80 214.73,-80 214.73,-92 214.73,-92 214.73,-98 208.73,-104 202.73,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-80.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">conflict &#45;&gt; 409</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.93,-135.66C161.93,-128.89 161.93,-120.98 161.93,-113.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.73,-113.97 161.93,-105.97 159.13,-113.97 164.73,-113.97"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M216.98,-36C216.98,-36 106.88,-36 106.88,-36 100.88,-36 94.88,-30 94.88,-24 94.88,-24 94.88,-12 94.88,-12 94.88,-6 100.88,0 106.88,0 106.88,0 216.98,0 216.98,0 222.98,0 228.98,-6 228.98,-12 228.98,-12 228.98,-24 228.98,-24 228.98,-30 222.98,-36 216.98,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="161.93" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rule_broken &#45;&gt; 422</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.93,-67.66C161.93,-60.89 161.93,-52.98 161.93,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.73,-45.97 161.93,-37.97 159.13,-45.97 164.73,-45.97"/>
+</g>
+</g>
+</svg>

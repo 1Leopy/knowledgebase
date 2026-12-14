@@ -1,0 +1,52 @@
+<svg role="img" width="473pt" height="413pt"
+ viewBox="0.00 0.00 473.00 413.00" xmlns="http://www.w3.org/2000/svg">
+<title>The advice handlers in the order Spring picks them, most specific first: our ApiException subclasses become problems by kind, then the binding failures (validation, type mismatch, unreadable body) answer 400, an unknown path answers 404 route-not-found, a known path with the wrong method answers 405, and anything unrecognised is logged in full and answered 500 with only the request ID</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 395.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-395.08 455.1,-395.08 455.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M330.23,-377.08C330.23,-377.08 106.88,-377.08 106.88,-377.08 100.88,-377.08 94.88,-371.08 94.88,-365.08 94.88,-365.08 94.88,-352 94.88,-352 94.88,-346 100.88,-340 106.88,-340 106.88,-340 330.23,-340 330.23,-340 336.23,-340 342.23,-346 342.23,-352 342.23,-352 342.23,-365.08 342.23,-365.08 342.23,-371.08 336.23,-377.08 330.23,-377.08"/>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-359.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">exception thrown</text>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-346.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Spring picks the most specific handler</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M411.98,-308C411.98,-308 25.12,-308 25.12,-308 19.12,-308 13.12,-302 13.12,-296 13.12,-296 13.12,-284 13.12,-284 13.12,-278 19.12,-272 25.12,-272 25.12,-272 411.98,-272 411.98,-272 417.98,-272 423.98,-278 423.98,-284 423.98,-284 423.98,-296 423.98,-296 423.98,-302 417.98,-308 411.98,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ApiException: kind picks the status, code and message ride along</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.55,-339.36C218.55,-332.69 218.55,-325 218.55,-317.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.35,-317.76 218.55,-309.76 215.75,-317.76 221.35,-317.76"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M425.1,-240C425.1,-240 12,-240 12,-240 6,-240 0,-234 0,-228 0,-228 0,-216 0,-216 0,-210 6,-204 12,-204 12,-204 425.1,-204 425.1,-204 431.1,-204 437.1,-210 437.1,-216 437.1,-216 437.1,-228 437.1,-228 437.1,-234 431.1,-240 425.1,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">binding door: validation 400, type mismatch 400, unreadable body 400</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.55,-271.66C218.55,-264.89 218.55,-256.98 218.55,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.35,-249.97 218.55,-241.97 215.75,-249.97 221.35,-249.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M391.35,-172C391.35,-172 45.75,-172 45.75,-172 39.75,-172 33.75,-166 33.75,-160 33.75,-160 33.75,-148 33.75,-148 33.75,-142 39.75,-136 45.75,-136 45.75,-136 391.35,-136 391.35,-136 397.35,-136 403.35,-142 403.35,-148 403.35,-148 403.35,-160 403.35,-160 403.35,-166 397.35,-172 391.35,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no route: NoResourceFoundException 404 route&#45;not&#45;found</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.55,-203.66C218.55,-196.89 218.55,-188.98 218.55,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.35,-181.97 218.55,-173.97 215.75,-181.97 221.35,-181.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M383.48,-104C383.48,-104 53.62,-104 53.62,-104 47.62,-104 41.62,-98 41.62,-92 41.62,-92 41.62,-80 41.62,-80 41.62,-74 47.62,-68 53.62,-68 53.62,-68 383.48,-68 383.48,-68 389.48,-68 395.48,-74 395.48,-80 395.48,-80 395.48,-92 395.48,-92 395.48,-98 389.48,-104 383.48,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-80.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">wrong method on a known path: 405 method&#45;not&#45;allowed</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.55,-135.66C218.55,-128.89 218.55,-120.98 218.55,-113.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.35,-113.97 218.55,-105.97 215.75,-113.97 221.35,-113.97"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M384.23,-36C384.23,-36 52.88,-36 52.88,-36 46.88,-36 40.88,-30 40.88,-24 40.88,-24 40.88,-12 40.88,-12 40.88,-6 46.88,0 52.88,0 52.88,0 384.23,0 384.23,0 390.23,0 396.23,-6 396.23,-12 396.23,-12 396.23,-24 396.23,-24 396.23,-30 390.23,-36 384.23,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="218.55" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">anything else: logged in full, answered 500 internal&#45;error</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M218.55,-67.66C218.55,-60.89 218.55,-52.98 218.55,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.35,-45.97 218.55,-37.97 215.75,-45.97 221.35,-45.97"/>
+</g>
+</g>
+</svg>

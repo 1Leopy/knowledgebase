@@ -1,0 +1,30 @@
+<svg role="img" width="987pt" height="73pt"
+ viewBox="0.00 0.00 987.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing the status for POST /orders in the order the code checks: text or negative quantity is 400 at the binding and validation door; more than 20 plates is a business refusal answered 422 by the service; a missing dish is 404 and a finished dish is 422 dish-unavailable; otherwise 201 Created</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 968.8,-55.08 968.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M248.1,-37.08C248.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 248.1,0 248.1,0 254.1,0 260.1,-6 260.1,-12 260.1,-12 260.1,-25.08 260.1,-25.08 260.1,-31.08 254.1,-37.08 248.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="130.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door: Jackson binding + Bean Validation</text>
+<text xml:space="preserve" text-anchor="middle" x="130.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">quantity text or &#45;3 &#45;&gt; 400 invalid&#45;request</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M730.7,-37.08C730.7,-37.08 304.1,-37.08 304.1,-37.08 298.1,-37.08 292.1,-31.08 292.1,-25.08 292.1,-25.08 292.1,-12 292.1,-12 292.1,-6 298.1,0 304.1,0 304.1,0 730.7,0 730.7,0 736.7,0 742.7,-6 742.7,-12 742.7,-12 742.7,-25.08 742.7,-25.08 742.7,-31.08 736.7,-37.08 730.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="517.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">service checks, in order</text>
+<text xml:space="preserve" text-anchor="middle" x="517.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">21 plates &#45;&gt; 422 bad&#45;quantity &#160;&#160;missing dish &#45;&gt; 404 &#160;&#160;finished dish &#45;&gt; 422</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M260.71,-18.54C267.78,-18.54 274.97,-18.54 282.25,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="282,-21.34 290,-18.54 282,-15.74 282,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M938.8,-37.08C938.8,-37.08 786.7,-37.08 786.7,-37.08 780.7,-37.08 774.7,-31.08 774.7,-25.08 774.7,-25.08 774.7,-12 774.7,-12 774.7,-6 780.7,0 786.7,0 786.7,0 938.8,0 938.8,0 944.8,0 950.8,-6 950.8,-12 950.8,-12 950.8,-25.08 950.8,-25.08 950.8,-31.08 944.8,-37.08 938.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="862.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order placed</text>
+<text xml:space="preserve" text-anchor="middle" x="862.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">201 Created with Location</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M743.11,-18.54C750.52,-18.54 757.78,-18.54 764.84,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="764.81,-21.34 772.81,-18.54 764.81,-15.74 764.81,-21.34"/>
+</g>
+</g>
+</svg>

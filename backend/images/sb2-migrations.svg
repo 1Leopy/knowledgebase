@@ -1,0 +1,39 @@
+<svg role="img" width="898pt" height="135pt"
+ viewBox="0.00 0.00 898.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Flyway at startup: it lists the numbered migration files, skips the ones its history table already records, runs each new file in order, and records it; a second start with nothing new applies nothing, and a later table change is a new numbered file, never an edit</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 879.55,-117.08 879.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M401.1,-99.08C401.1,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 401.1,-62 401.1,-62 407.1,-62 413.1,-68 413.1,-74 413.1,-74 413.1,-87.08 413.1,-87.08 413.1,-93.08 407.1,-99.08 401.1,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="206.55" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">db/migration</text>
+<text xml:space="preserve" text-anchor="middle" x="206.55" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">V001__create_dishes.sql, V002__create_orders.sql (+ V003 later)</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M645.2,-68.08C645.2,-68.08 457.1,-68.08 457.1,-68.08 451.1,-68.08 445.1,-62.08 445.1,-56.08 445.1,-56.08 445.1,-43 445.1,-43 445.1,-37 451.1,-31 457.1,-31 457.1,-31 645.2,-31 645.2,-31 651.2,-31 657.2,-37 657.2,-43 657.2,-43 657.2,-56.08 657.2,-56.08 657.2,-62.08 651.2,-68.08 645.2,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="551.15" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">apply only the unrecorded files</text>
+<text xml:space="preserve" text-anchor="middle" x="551.15" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">in name order, then record them</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M413.27,-61.93C420.76,-61.25 428.17,-60.58 435.42,-59.92"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="435.29,-62.74 443.01,-59.23 434.79,-57.17 435.29,-62.74"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M336.6,-37.08C336.6,-37.08 76.5,-37.08 76.5,-37.08 70.5,-37.08 64.5,-31.08 64.5,-25.08 64.5,-25.08 64.5,-12 64.5,-12 64.5,-6 70.5,0 76.5,0 76.5,0 336.6,0 336.6,0 342.6,0 348.6,-6 348.6,-12 348.6,-12 348.6,-25.08 348.6,-25.08 348.6,-31.08 342.6,-37.08 336.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="206.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">flyway_schema_history</text>
+<text xml:space="preserve" text-anchor="middle" x="206.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the files already applied, recorded by Flyway</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M348.88,-31.33C377.61,-33.93 407.5,-36.63 435.19,-39.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="434.76,-41.91 442.98,-39.84 435.26,-36.33 434.76,-41.91"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M849.55,-68.08C849.55,-68.08 701.2,-68.08 701.2,-68.08 695.2,-68.08 689.2,-62.08 689.2,-56.08 689.2,-56.08 689.2,-43 689.2,-43 689.2,-37 695.2,-31 701.2,-31 701.2,-31 849.55,-31 849.55,-31 855.55,-31 861.55,-37 861.55,-43 861.55,-43 861.55,-56.08 861.55,-56.08 861.55,-62.08 855.55,-68.08 849.55,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="775.38" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">next start</text>
+<text xml:space="preserve" text-anchor="middle" x="775.38" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no new files: nothing runs</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M657.73,-49.54C665.05,-49.54 672.41,-49.54 679.67,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="679.29,-52.34 687.29,-49.54 679.29,-46.74 679.29,-52.34"/>
+</g>
+</g>
+</svg>
