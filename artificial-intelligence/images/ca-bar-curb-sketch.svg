@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" width="780" height="430" role="img">
+<title>Answer sketch for the carry-branching tree fragment for BAR plus CAR equals CURB: the root gives C equals 1, the units branches give B equals twice R with no carry and R at least 5 with a carry, and the tens branches under no units carry give R equals twice A with no carry and A at least 5 with a carry.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="390.0" y1="80.0" x2="195.0" y2="113.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="390.0" y1="80.0" x2="585.0" y2="113.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="195.0" y1="197.0" x2="102.0" y2="258.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="195.0" y1="197.0" x2="292.0" y2="258.0" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="235.0" y="16.0" width="310.0" height="64.0" fill="#fde68a" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="390.0" y="42.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">BAR + CAR = CURB</text>
+<text x="390.0" y="62.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">C = 1, the final carry</text>
+<rect x="40.0" y="113.0" width="310.0" height="84.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="195.0" y="139.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">units, no carry (c1 = 0)</text>
+<text x="195.0" y="159.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R + R = B</text>
+<text x="195.0" y="179.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">so B = 2R</text>
+<rect x="430.0" y="113.0" width="310.0" height="84.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="585.0" y="139.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">units, carry (c1 = 1)</text>
+<text x="585.0" y="159.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">R + R = B + 10</text>
+<text x="585.0" y="179.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">so R is at least 5</text>
+<rect x="9.5" y="258.0" width="185.0" height="84.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="102.0" y="284.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">tens, no carry (c2 = 0)</text>
+<text x="102.0" y="304.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">A + A = R</text>
+<text x="102.0" y="324.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">so R = 2A</text>
+<rect x="199.5" y="258.0" width="185.0" height="84.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="292.0" y="284.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">tens, carry (c2 = 1)</text>
+<text x="292.0" y="304.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">A + A = R + 10</text>
+<text x="292.0" y="324.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">so A is at least 5</text>
+<text x="390.0" y="392.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">the true path is c1 = 0 then c2 = 1, giving B = 2R and R = 2A - 10</text>
+<text x="390.0" y="416.0" font-size="13" fill="#047857" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">full solution: R = 4, B = 8, A = 7, C = 1, U = 0, so 874 + 174 = 1048</text>
+</svg>
