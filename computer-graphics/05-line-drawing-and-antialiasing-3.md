@@ -74,6 +74,45 @@ It always goes in the same six steps. Learn them as a list, because an exam give
 
 Let $dx$ and $dy$ be the changes along the line, with $0 < dy < dx$ (a gentle slope), and write the line as $y = mx + b$ with $m = dy/dx$.
 
+## Small steps 1 to 5: set up and find the true line (gentle slope)
+<!-- bite: a2bd9dda-fc39-47a1-8f5f-baebcbea7ea7 -->
+
+Yes, there are six big steps. But do not write them as six big steps. Break each big step into one small job at a time, like this. Do one job, finish it, then do the next one.
+
+1. Write the square you have just coloured: $(x_k, y_k)$.
+2. This line is gentle, so it moves to the right, column by column. The next column is $x_k + 1$. Write $x_k + 1$.
+3. You do not know the height yet. The thing you are looking for is $y$. Write: "At column $x_k + 1$, the true line is at height $y$."
+4. Put $x_k + 1$ into $y = mx + b$. Now you have the true height.
+5. Write the two squares you may colour next: the **lower square** $(x_k + 1, y_k)$ — same height as before, and the **upper square** $(x_k + 1, y_k + 1)$ — one row higher.
+
+## Small steps 6 to 9: the two gaps and $p_k$ (gentle slope)
+<!-- bite: fa814d54-2428-426a-b2e3-8a2e910ff968 -->
+
+Now measure the gaps to the true line.
+
+6. Measure the gap from the true line down to the lower square. Call it $d_{lower}$.
+7. Measure the gap from the true line up to the upper square. Call it $d_{upper}$.
+8. Subtract the gaps: $d_{lower} - d_{upper}$. Open the brackets slowly and collect like terms.
+9. Multiply the whole answer by $dx$. This removes the fraction in $m$. Call the answer $p_k$. In short: $p_k = dx\,(d_{lower} - d_{upper})$, written out in full.
+
+## Small steps 10 to 12: the rule and how $p$ changes (gentle slope)
+<!-- bite: 7d14ab60-66cf-4666-a6b2-5bdbfa16601f -->
+
+Continue. Do not jump to the end.
+
+10. Write the rule in words first: "If $p_k < 0$, the lower square is nearer, so colour the lower square. If $p_k \ge 0$, colour the upper square."
+11. Now work out how $p$ changes. Write the formula for $p_{k+1}$. Under it, write the formula for $p_k$. Subtract the second from the first. The letter $c$ is in both formulas, so it cancels. You now have $p_{k+1} - p_k$.
+12. $y$ can only do two things: stay the same, or go up by 1. Put each one into $p_{k+1} - p_k$. You get two answers. That is why the update is written as pieces: one piece for $p_k < 0$, one piece for $p_k \ge 0$.
+
+## Small steps 13 to 15: the first value, collecting, and checking (gentle slope)
+<!-- bite: c3d8243e-f953-48b1-b90b-e1d19ff599c0 -->
+
+13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c$ out in full; do not leave it as only "$c$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. The $x_0$ and $y_0$ parts cancel in pairs, leaving $p_0 = 2dy - dx$.
+14. Stop deriving here. Write every equation you found together in one list: the two gaps, their difference, $p_k$, the rule, the two updates, and $p_0$.
+15. Last job: check with real numbers. Pick one line, put its numbers into every equation in your list, and see whether the squares chosen really are the squares nearest the true line. The worked tables below are that check.
+
+That is more than six steps, and that is the point: no step asks you to do two things at once.
+
 ## Step 1: the true line height and the two candidates
 <!-- bite: 1bfaf5da-bce9-4267-95ce-ccc99029c331 -->
 
@@ -461,7 +500,7 @@ You can derive $p_k$, its update and $p_0$ for a gentle slope, and trace a table
 ## About this lesson
 <!-- bite: b18c21e0-bd9d-4324-8fb8-a77f2952ea38 -->
 
-**Level:** Intermediate. **Covers:** Why Bresenham beats DDA; the two distances, decision parameter, update and start value for $0 < m < 1$, derived in full in six steps, every line of algebra written out and checked with numbers; five worked tables, each drawn on the grid (a typical line, a second shallow line, a tie at $p = 0$, a very flat line, a nearly diagonal line).
+**Level:** Intermediate. **Covers:** Why Bresenham beats DDA; the two distances, decision parameter, update and start value for $0 < m < 1$, derived in full in six steps and again as fifteen plain, one-action-at-a-time steps, every line of algebra written out and checked with numbers; five worked tables, each drawn on the grid (a typical line, a second shallow line, a tie at $p = 0$, a very flat line, a nearly diagonal line).
 
 Part 3 of 6 on line drawing and antialiasing, in Part 1 of the course. **Line drawing is the most-examined topic in SSG 511.**
 

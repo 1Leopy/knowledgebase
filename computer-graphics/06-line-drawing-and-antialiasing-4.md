@@ -50,6 +50,45 @@ This is the 15-mark exam question, so here it is in full. It's the same six step
 
 Now $0 < dx < dy$ (a steep slope). The line is still $y = mx + b$ with $m = dy/dx$, but $m > 1$.
 
+## Small steps 1 to 5: set up and find the true line (steep slope)
+<!-- bite: 3dc94087-61d2-461c-a538-9068222259b3 -->
+
+This is the same slow way as part 3, only turned sideways. Do one small job at a time.
+
+1. Write the square you have just coloured: $(x_k, y_k)$.
+2. This line is steep, so it moves up, row by row. The next row is $y_k + 1$. Write $y_k + 1$.
+3. You do not know the sideways position yet. The thing you are looking for is $x$. Write: "On row $y_k + 1$, the true line is at position $x$."
+4. Now make $x$ the subject. Turn $y = mx + b$ round to $x = (y - b)/m$, then put $y = y_k + 1$ in.
+5. Write the two squares you may colour next: the **left square** $(x_k, y_k + 1)$ — same column as before, and the **right square** $(x_k + 1, y_k + 1)$ — one column to the right.
+
+## Small steps 6 to 9: the two gaps and $p_k$ (steep slope)
+<!-- bite: 6e405040-3703-4aec-a1ff-b8599804bc31 -->
+
+Now measure the gaps to the true line.
+
+6. Measure the gap sideways from the left square across to the true line. Call it $d_{left}$.
+7. Measure the gap sideways from the true line across to the right square. Call it $d_{right}$.
+8. Subtract the gaps: $d_{left} - d_{right}$. Open the brackets slowly and collect like terms.
+9. Multiply the whole answer by $dy$. This removes the fraction. Call the answer $p_k$. In short: $p_k = dy\,(d_{left} - d_{right})$, written out in full.
+
+## Small steps 10 to 12: the rule and how $p$ changes (steep slope)
+<!-- bite: 002fd960-709a-47d6-b90c-20563d0cebe2 -->
+
+Continue. Do not jump to the end.
+
+10. Write the rule in words first: "If $p_k < 0$, the left square is nearer, so colour the left square and $x$ stays. If $p_k \ge 0$, colour the right square and $x$ goes up by 1."
+11. Now work out how $p$ changes. Write the formula for $p_{k+1}$. Under it, write the formula for $p_k$. Subtract the second from the first. The letter $c'$ is in both formulas, so it cancels. You now have $p_{k+1} - p_k$.
+12. $x$ can only do two things: stay the same, or move right by 1. Put each one into $p_{k+1} - p_k$. You get two answers. That is why the update is written as pieces: one piece for $p_k < 0$, one piece for $p_k \ge 0$.
+
+## Small steps 13 to 15: the first value, collecting, and checking (steep slope)
+<!-- bite: 0810f3c1-3aa7-4b0b-b208-0c7914bbb7b2 -->
+
+13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c'$ out in full; do not leave it as only "$c'$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. The $x_0$ and $y_0$ parts cancel in pairs, leaving $p_0 = 2dx - dy$.
+14. Stop deriving here. Write every equation you found together in one list: the two gaps, their difference, $p_k$, the rule, the two updates, and $p_0$.
+15. Last job: check with real numbers. Pick one line, put its numbers into every equation in your list, and see whether the squares chosen really are the squares nearest the true line. The worked table below is that check.
+
+That is more than six steps, and that is the point: no step asks you to do two things at once.
+
 ## Step 1 and Step 2: the candidates and the two distances
 <!-- bite: 353b71b5-f20a-424e-a913-754ffc28c8c9 -->
 
@@ -513,7 +552,7 @@ You can derive the steep case, draw a line in any of the eight directions, and r
 ## About this lesson
 <!-- bite: 398a74e2-f867-4598-b202-2424e4888e04 -->
 
-**Level:** Intermediate. **Covers:** Bresenham for $m > 1$ derived in full in six steps, every line of algebra written out, with the exam write-up and the gentle and steep cases side by side; lines in every direction with $sx$ and $sy$, five steep worked tables drawn on the grid (a typical steep line, going left, going down, nearly vertical, nearly diagonal going down and left), and one integer-only program for every slope with its test cases.
+**Level:** Intermediate. **Covers:** Bresenham for $m > 1$ derived in full in six steps and again as fifteen plain, one-action-at-a-time steps, every line of algebra written out, with the exam write-up and the gentle and steep cases side by side; lines in every direction with $sx$ and $sy$, five steep worked tables drawn on the grid (a typical steep line, going left, going down, nearly vertical, nearly diagonal going down and left), and one integer-only program for every slope with its test cases.
 
 Part 4 of 6 on line drawing and antialiasing, in Part 1 of the course. **In the 2025/26 SSG 511 paper, Bresenham for slope > 1 was a 15-mark question: 8 for the derivation, 4 for the table, 3 for the plot.**
 

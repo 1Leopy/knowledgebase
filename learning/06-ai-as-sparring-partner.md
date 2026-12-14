@@ -36,6 +36,12 @@ This matters most for **DSA and technical fundamentals**, where the whole point 
 
 I should say which mode I'm in. If I don't, and it's clearly study, default to **sparring**.
 
+## When he shows how he learned it
+
+When Kingsley shows, in his own words, how he worked something out — the order he did it in, broken into the small steps he actually took — that showing is the trigger to update the digital notes. Not before: a polished note written before he has reconstructed the material by hand is a note about something he doesn't know yet (step 3 of [[learning/02-the-learning-loop|the loop]]).
+
+Update with his breakdown preserved, not compressed. If he broke the six steps into fifteen small ones so that even a primary-school or high-school reader can follow with no abstract jumps — one plain action at a time, in plain words — the note keeps the fifteen small steps. The AI may tidy the spelling and check the maths, but it does not turn his plain steps back into abstractions.
+
 ## The tell that I'm in the wrong mode
 
 If I've read three good explanations and still can't reconstruct the idea on a blank board — I've been consuming, not learning. Close everything and go to step 3 of the loop.
