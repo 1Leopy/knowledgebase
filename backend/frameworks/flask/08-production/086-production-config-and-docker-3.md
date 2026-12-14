@@ -312,7 +312,7 @@ One file, one command, ordered start, least-power credentials, one door. Mama Pu
 
 Next, the system stops being one copy of everything: three API copies behind the gateway, sharing nothing they shouldn't, deploying one at a time.
 
-**Next:** [[backend/frameworks/flask/08-production/087-scaling-out-1|Scaling Out 1: Three Copies Behind the Gateway]] (not written yet, the next batch). Three API copies under one name, a gateway that finds, checks and picks the least busy, and deploys one copy at a time.
+**Next:** [[backend/frameworks/flask/08-production/087-scaling-out-1|Scaling Out 1: Three Copies Behind the Gateway]]. Three API copies under one name, a gateway that finds, checks and picks the least busy, and deploys one copy at a time.
 
 ## Related
 <!-- bite: b19c4d3a-72b6-4fbc-a183-123a91667bd6 -->

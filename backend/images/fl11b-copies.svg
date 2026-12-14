@@ -1,0 +1,47 @@
+<svg role="img" width="623pt" height="170pt"
+ viewBox="0.00 0.00 623.00 170.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three API copies behind the gateway: the gateway finds the copies by looking up the name api in a background thread every 5 seconds and gets three addresses; it checks each copy readiness endpoint every 2 seconds and a new copy takes no traffic until its first check passes; for each request it picks the healthy copy with the fewest requests in flight, counted under a lock because gateway threads run at the same time, and each parked gateway thread is one request in flight</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 152.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-152.16 605.1,-152.16 605.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M390.23,-134.16C390.23,-134.16 196.88,-134.16 196.88,-134.16 190.88,-134.16 184.88,-128.16 184.88,-122.16 184.88,-122.16 184.88,-82.08 184.88,-82.08 184.88,-76.08 190.88,-70.08 196.88,-70.08 196.88,-70.08 390.23,-70.08 390.23,-70.08 396.23,-70.08 402.23,-76.08 402.23,-82.08 402.23,-82.08 402.23,-122.16 402.23,-122.16 402.23,-128.16 396.23,-134.16 390.23,-134.16"/>
+<text xml:space="preserve" text-anchor="middle" x="293.55" y="-116.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gateway (one Flask factory)</text>
+<text xml:space="preserve" text-anchor="middle" x="293.55" y="-103.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">find: DNS every 5 s, in a thread</text>
+<text xml:space="preserve" text-anchor="middle" x="293.55" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check: /readyz every 2 s</text>
+<text xml:space="preserve" text-anchor="middle" x="293.55" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pick: fewest in flight, under a lock</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M402.64,-110.19C417.4,-108.84 427.23,-106.15 427.23,-102.12 427.23,-99 421.35,-96.69 411.86,-95.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="412.43,-92.42 404.15,-94.23 411.75,-97.98 412.43,-92.42"/>
+<text xml:space="preserve" text-anchor="middle" x="461.35" y="-102.92" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">name api</text>
+<text xml:space="preserve" text-anchor="middle" x="461.35" y="-91.67" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">= 3 addresses</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M167.1,-37.08C167.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 167.1,0 167.1,0 173.1,0 179.1,-6 179.1,-12 179.1,-12 179.1,-25.08 179.1,-25.08 179.1,-31.08 173.1,-37.08 167.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="89.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api&#45;1</text>
+<text xml:space="preserve" text-anchor="middle" x="89.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 workers x 4 threads = 16</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M214.39,-69.46C190.66,-59.98 165.2,-49.79 143.5,-41.12"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.64,-38.55 136.17,-38.18 142.56,-43.75 144.64,-38.55"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M371.1,-37.08C371.1,-37.08 216,-37.08 216,-37.08 210,-37.08 204,-31.08 204,-25.08 204,-25.08 204,-12 204,-12 204,-6 210,0 216,0 216,0 371.1,0 371.1,0 377.1,0 383.1,-6 383.1,-12 383.1,-12 383.1,-25.08 383.1,-25.08 383.1,-31.08 377.1,-37.08 371.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="293.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api&#45;2</text>
+<text xml:space="preserve" text-anchor="middle" x="293.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 workers x 4 threads = 16</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M293.55,-69.81C293.55,-62.27 293.55,-54.28 293.55,-46.94"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="296.35,-46.94 293.55,-38.94 290.75,-46.94 296.35,-46.94"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M575.1,-37.08C575.1,-37.08 420,-37.08 420,-37.08 414,-37.08 408,-31.08 408,-25.08 408,-25.08 408,-12 408,-12 408,-6 414,0 420,0 420,0 575.1,0 575.1,0 581.1,0 587.1,-6 587.1,-12 587.1,-12 587.1,-25.08 587.1,-25.08 587.1,-31.08 581.1,-37.08 575.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="497.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">api&#45;3</text>
+<text xml:space="preserve" text-anchor="middle" x="497.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 workers x 4 threads = 16</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M372.71,-69.46C396.44,-59.98 421.9,-49.79 443.6,-41.12"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="444.54,-43.75 450.93,-38.18 442.46,-38.55 444.54,-43.75"/>
+</g>
+</g>
+</svg>

@@ -13,14 +13,14 @@
 This subject builds **one production backend** from the first lesson to the last, the Spring Boot way: a food-ordering API with a well-designed REST interface, GraphQL, an MCP server for AI assistants, payments and webhooks, background jobs, a live kitchen screen and a second, separate service for notifications reached over gRPC and events, then tested, observed and deployed. Every lesson ends with the project's folder structure so far, and explains the language features it used. Each stop below is one lesson. A link means a lesson already covers it, at least in part; the rest are still to write.
 
 ### Getting set up
-- [[backend/frameworks/spring-boot/01-getting-set-up/001-installing-and-setting-up-spring-boot|001 — Installing and Setting Up Spring Boot]]: the language toolchain, an editor and curl, the `mama-put-api` project with Spring Boot, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
+- [[backend/frameworks/spring-boot/01-getting-set-up/001-installing-and-setting-up-spring-boot|001 — Installing and Setting Up Spring Boot]]: the language toolchain, an editor and curl, the `mama-put` project with Spring Boot, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend
 - [[backend/frameworks/spring-boot/02-the-core-backend/002-spring-boot|002 — Spring Boot & Scheduling]]
 - [[backend/frameworks/spring-boot/02-the-core-backend/003-web-frameworks|003 — Web Frameworks]]
-- [[backend/frameworks/spring-boot/02-the-core-backend/004-routing|004 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes. *Coming soon.*
-- [[backend/frameworks/spring-boot/02-the-core-backend/005-middleware|005 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers. *Coming soon.*
-- [[backend/frameworks/spring-boot/02-the-core-backend/006-structuring-a-spring-boot-app|006 — Structuring a Spring Boot App]]: feature folders, routes, services and repositories, and the app versus the server. *Coming soon.*
+- [[backend/frameworks/spring-boot/02-the-core-backend/004-routing|004 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes.
+- [[backend/frameworks/spring-boot/02-the-core-backend/005-middleware|005 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers.
+- [[backend/frameworks/spring-boot/02-the-core-backend/006-structuring-a-spring-boot-app|006 — Structuring a Spring Boot App]]: feature folders, routes, services and repositories, and the app versus the server.
 - [[backend/frameworks/spring-boot/02-the-core-backend/007-wiring-dependencies|007 — Wiring Dependencies]]: building parts from their dependencies, a composition root, and a first test with a fake. *Coming soon.*
 - [[backend/frameworks/spring-boot/02-the-core-backend/008-validation-1|008 — Input Validation 1: Describing Good Input]]: describing good input, stripping unknown fields, coercing URL text, and one schema giving one type. *Coming soon.*
 - [[backend/frameworks/spring-boot/02-the-core-backend/009-validation-2|009 — Input Validation 2: Checking Every Request]]: one validation helper, a 400 that lists every problem, and the line between validation (400) and business rules (422). *Coming soon.*

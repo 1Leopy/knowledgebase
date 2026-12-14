@@ -1,0 +1,103 @@
+<svg role="img" width="811pt" height="480pt"
+ viewBox="0.00 0.00 811.00 480.00" xmlns="http://www.w3.org/2000/svg">
+<title>One PATCH /menu/2 through Spring MVC: the LogRequestsFilter is outermost and logs on the way out either way; inside it, the kitchen-only interceptor guards the write routes (401 stops the controller, accepted requests run postHandle and afterCompletion on the way out)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 462)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-462 792.98,-462 792.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M353.85,-376C353.85,-376 22.5,-376 22.5,-376 16.5,-376 10.5,-370 10.5,-364 10.5,-364 10.5,-352 10.5,-352 10.5,-346 16.5,-340 22.5,-340 22.5,-340 353.85,-340 353.85,-340 359.85,-340 365.85,-346 365.85,-352 365.85,-352 365.85,-364 365.85,-364 365.85,-370 359.85,-376 353.85,-376"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-352.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LogRequestsFilter (stamps start, runs first on the way in)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M291.23,-308C291.23,-308 85.12,-308 85.12,-308 79.12,-308 73.12,-302 73.12,-296 73.12,-296 73.12,-284 73.12,-284 73.12,-278 79.12,-272 85.12,-272 85.12,-272 291.23,-272 291.23,-272 297.23,-272 303.23,-278 303.23,-284 303.23,-284 303.23,-296 303.23,-296 303.23,-302 297.23,-308 291.23,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DispatcherServlet finds the handler</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.18,-339.66C188.18,-332.89 188.18,-324.98 188.18,-317.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.98,-317.97 188.18,-309.97 185.38,-317.97 190.98,-317.97"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M323.48,-240C323.48,-240 52.88,-240 52.88,-240 46.88,-240 40.88,-234 40.88,-228 40.88,-228 40.88,-216 40.88,-216 40.88,-210 46.88,-204 52.88,-204 52.88,-204 323.48,-204 323.48,-204 329.48,-204 335.48,-210 335.48,-216 335.48,-216 335.48,-228 335.48,-228 335.48,-234 329.48,-240 323.48,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">KitchenOnlyInterceptor.preHandle returns true</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.18,-271.66C188.18,-264.89 188.18,-256.98 188.18,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.98,-249.97 188.18,-241.97 185.38,-249.97 190.98,-249.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M270.98,-172C270.98,-172 105.38,-172 105.38,-172 99.38,-172 93.38,-166 93.38,-160 93.38,-160 93.38,-148 93.38,-148 93.38,-142 99.38,-136 105.38,-136 105.38,-136 270.98,-136 270.98,-136 276.98,-136 282.98,-142 282.98,-148 282.98,-148 282.98,-160 282.98,-160 282.98,-166 276.98,-172 270.98,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuController method runs</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.18,-203.66C188.18,-196.89 188.18,-188.98 188.18,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.98,-181.97 188.18,-173.97 185.38,-181.97 190.98,-181.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M364.35,-104C364.35,-104 12,-104 12,-104 6,-104 0,-98 0,-92 0,-92 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 364.35,-68 364.35,-68 370.35,-68 376.35,-74 376.35,-80 376.35,-80 376.35,-92 376.35,-92 376.35,-98 370.35,-104 364.35,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-80.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">interceptor postHandle, then afterCompletion on the way out</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.18,-135.66C188.18,-128.89 188.18,-120.98 188.18,-113.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.98,-113.97 188.18,-105.97 185.38,-113.97 190.98,-113.97"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M346.73,-36C346.73,-36 29.62,-36 29.62,-36 23.62,-36 17.62,-30 17.62,-24 17.62,-24 17.62,-12 17.62,-12 17.62,-6 23.62,0 29.62,0 29.62,0 346.73,0 346.73,0 352.73,0 358.73,-6 358.73,-12 358.73,-12 358.73,-24 358.73,-24 358.73,-30 352.73,-36 346.73,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LogRequestsFilter logs status and time on the way out</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.18,-67.66C188.18,-60.89 188.18,-52.98 188.18,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.98,-45.97 188.18,-37.97 185.38,-45.97 190.98,-45.97"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M737.85,-376C737.85,-376 406.5,-376 406.5,-376 400.5,-376 394.5,-370 394.5,-364 394.5,-364 394.5,-352 394.5,-352 394.5,-346 400.5,-340 406.5,-340 406.5,-340 737.85,-340 737.85,-340 743.85,-340 749.85,-346 749.85,-352 749.85,-352 749.85,-364 749.85,-364 749.85,-370 743.85,-376 737.85,-376"/>
+<text xml:space="preserve" text-anchor="middle" x="572.17" y="-352.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LogRequestsFilter (stamps start, runs first on the way in)</text>
+</g>
+<g id="node8" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M675.22,-308C675.22,-308 469.12,-308 469.12,-308 463.12,-308 457.12,-302 457.12,-296 457.12,-296 457.12,-284 457.12,-284 457.12,-278 463.12,-272 469.12,-272 469.12,-272 675.22,-272 675.22,-272 681.22,-272 687.22,-278 687.22,-284 687.22,-284 687.22,-296 687.22,-296 687.22,-302 681.22,-308 675.22,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="572.17" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DispatcherServlet finds the handler</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#1f2933" d="M572.17,-339.66C572.17,-332.89 572.17,-324.98 572.17,-317.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="574.98,-317.97 572.18,-309.97 569.38,-317.97 574.98,-317.97"/>
+</g>
+<g id="node9" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M762.97,-240C762.97,-240 381.37,-240 381.37,-240 375.37,-240 369.37,-234 369.37,-228 369.37,-228 369.37,-216 369.37,-216 369.37,-210 375.37,-204 381.37,-204 381.37,-204 762.97,-204 762.97,-204 768.97,-204 774.97,-210 774.97,-216 774.97,-216 774.97,-228 774.97,-228 774.97,-234 768.97,-240 762.97,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="572.17" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">KitchenOnlyInterceptor.preHandle answers 401 and returns false</text>
+</g>
+<g id="edge9" class="edge">
+<path fill="none" stroke="#1f2933" d="M572.17,-271.66C572.17,-264.89 572.17,-256.98 572.17,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="574.98,-249.97 572.18,-241.97 569.38,-249.97 574.98,-249.97"/>
+</g>
+<g id="node10" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M631.72,-172C631.72,-172 512.62,-172 512.62,-172 506.62,-172 500.62,-166 500.62,-160 500.62,-160 500.62,-148 500.62,-148 500.62,-142 506.62,-136 512.62,-136 512.62,-136 631.72,-136 631.72,-136 637.72,-136 643.72,-142 643.72,-148 643.72,-148 643.72,-160 643.72,-160 643.72,-166 637.72,-172 631.72,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="572.17" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">controller never runs</text>
+</g>
+<g id="edge10" class="edge">
+<path fill="none" stroke="#1f2933" d="M572.17,-203.66C572.17,-196.89 572.17,-188.98 572.17,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="574.98,-181.97 572.18,-173.97 569.38,-181.97 574.98,-181.97"/>
+</g>
+<g id="node11" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M730.72,-104C730.72,-104 413.62,-104 413.62,-104 407.62,-104 401.62,-98 401.62,-92 401.62,-92 401.62,-80 401.62,-80 401.62,-74 407.62,-68 413.62,-68 413.62,-68 730.72,-68 730.72,-68 736.72,-68 742.72,-74 742.72,-80 742.72,-80 742.72,-92 742.72,-92 742.72,-98 736.72,-104 730.72,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="572.17" y="-80.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LogRequestsFilter logs status and time on the way out</text>
+</g>
+<g id="edge11" class="edge">
+<path fill="none" stroke="#1f2933" d="M572.17,-135.66C572.17,-128.89 572.17,-120.98 572.17,-113.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="574.98,-113.97 572.18,-105.97 569.38,-113.97 574.98,-113.97"/>
+</g>
+<g id="node12" class="node">
+<path fill="#d1fae5" stroke="none" stroke-width="1.3" d="M266.85,-444C266.85,-444 109.5,-444 109.5,-444 103.5,-444 97.5,-438 97.5,-432 97.5,-432 97.5,-420 97.5,-420 97.5,-414 103.5,-408 109.5,-408 109.5,-408 266.85,-408 266.85,-408 272.85,-408 278.85,-414 278.85,-420 278.85,-420 278.85,-432 278.85,-432 278.85,-438 272.85,-444 266.85,-444"/>
+<text xml:space="preserve" text-anchor="middle" x="188.18" y="-420.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">accepted: staff key present</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M188.18,-408C188.18,-401.24 188.18,-393.28 188.18,-385.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.98,-386.14 188.18,-378.14 185.38,-386.14 190.98,-386.14"/>
+</g>
+<g id="node13" class="node">
+<path fill="#fee2e2" stroke="none" stroke-width="1.3" d="M705.6,-444C705.6,-444 438.75,-444 438.75,-444 432.75,-444 426.75,-438 426.75,-432 426.75,-432 426.75,-420 426.75,-420 426.75,-414 432.75,-408 438.75,-408 438.75,-408 705.6,-408 705.6,-408 711.6,-408 717.6,-414 717.6,-420 717.6,-420 717.6,-432 717.6,-432 717.6,-438 711.6,-444 705.6,-444"/>
+<text xml:space="preserve" text-anchor="middle" x="572.17" y="-420.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refused: no staff key, the controller never runs</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M572.17,-408C572.17,-401.24 572.17,-393.28 572.17,-385.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="574.98,-386.14 572.18,-378.14 569.38,-386.14 574.98,-386.14"/>
+</g>
+</g>
+</svg>

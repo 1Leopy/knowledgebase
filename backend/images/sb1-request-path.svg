@@ -1,0 +1,48 @@
+<svg role="img" width="1352pt" height="73pt"
+ viewBox="0.00 0.00 1352.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One request, GET /menu: curl reaches the embedded Tomcat, the DispatcherServlet matches it to the menu controller method, Jackson writes the returned records as JSON; an unknown path is 404 and a known path with the wrong method is 405</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1334,-55.08 1334,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M152.1,-37.08C152.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 152.1,0 152.1,0 158.1,0 164.1,-6 164.1,-12 164.1,-12 164.1,-25.08 164.1,-25.08 164.1,-31.08 158.1,-37.08 152.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="82.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">curl</text>
+<text xml:space="preserve" text-anchor="middle" x="82.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu to port 8080</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M487.7,-37.08C487.7,-37.08 208.1,-37.08 208.1,-37.08 202.1,-37.08 196.1,-31.08 196.1,-25.08 196.1,-25.08 196.1,-12 196.1,-12 196.1,-6 202.1,0 208.1,0 208.1,0 487.7,0 487.7,0 493.7,0 499.7,-6 499.7,-12 499.7,-12 499.7,-25.08 499.7,-25.08 499.7,-31.08 493.7,-37.08 487.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="347.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EMBEDDED TOMCAT</text>
+<text xml:space="preserve" text-anchor="middle" x="347.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">accepts the connection, one thread per request</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M164.73,-18.54C171.75,-18.54 179,-18.54 186.37,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="186.25,-21.34 194.25,-18.54 186.25,-15.74 186.25,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M778.3,-37.08C778.3,-37.08 543.7,-37.08 543.7,-37.08 537.7,-37.08 531.7,-31.08 531.7,-25.08 531.7,-25.08 531.7,-12 531.7,-12 531.7,-6 537.7,0 543.7,0 543.7,0 778.3,0 778.3,0 784.3,0 790.3,-6 790.3,-12 790.3,-12 790.3,-25.08 790.3,-25.08 790.3,-31.08 784.3,-37.08 778.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="661" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DISPATCHER SERVLET</text>
+<text xml:space="preserve" text-anchor="middle" x="661" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">finds the handler method for GET /menu</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M500.35,-18.54C507.63,-18.54 514.92,-18.54 522.16,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="521.78,-21.34 529.78,-18.54 521.78,-15.74 521.78,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M999.15,-37.08C999.15,-37.08 834.3,-37.08 834.3,-37.08 828.3,-37.08 822.3,-31.08 822.3,-25.08 822.3,-25.08 822.3,-12 822.3,-12 822.3,-6 828.3,0 834.3,0 834.3,0 999.15,0 999.15,0 1005.15,0 1011.15,-6 1011.15,-12 1011.15,-12 1011.15,-25.08 1011.15,-25.08 1011.15,-31.08 1005.15,-37.08 999.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="916.72" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">YOUR CONTROLLER</text>
+<text xml:space="preserve" text-anchor="middle" x="916.72" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">returns a list of Dish records</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M790.72,-18.54C798.05,-18.54 805.38,-18.54 812.59,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="812.16,-21.34 820.16,-18.54 812.16,-15.74 812.16,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1304,-37.08C1304,-37.08 1055.15,-37.08 1055.15,-37.08 1049.15,-37.08 1043.15,-31.08 1043.15,-25.08 1043.15,-25.08 1043.15,-12 1043.15,-12 1043.15,-6 1049.15,0 1055.15,0 1055.15,0 1304,0 1304,0 1310,0 1316,-6 1316,-12 1316,-12 1316,-25.08 1316,-25.08 1316,-31.08 1310,-37.08 1304,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1179.58" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JACKSON</text>
+<text xml:space="preserve" text-anchor="middle" x="1179.58" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">writes JSON; the answer goes back to curl</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1011.53,-18.54C1018.72,-18.54 1026.07,-18.54 1033.48,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1033.39,-21.34 1041.39,-18.54 1033.39,-15.74 1033.39,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg role="img" width="562pt" height="211pt"
+ viewBox="0.00 0.00 562.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>What the Terraform files describe: an SSH key, one private network with its subnet, two firewalls admitting SSH and the Kubernetes API from your address only, five servers (three cluster nodes and two data servers), a load balancer on the private network sending ports 80 and 443 to the nodes, and DNS A and AAAA records for api: 17 resources in all, with the state in a locked bucket</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 544.35,-193.24 544.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M71.85,-174.7C71.85,-174.7 12,-174.7 12,-174.7 6,-174.7 0,-168.7 0,-162.7 0,-162.7 0,-150.7 0,-150.7 0,-144.7 6,-138.7 12,-138.7 12,-138.7 71.85,-138.7 71.85,-138.7 77.85,-138.7 83.85,-144.7 83.85,-150.7 83.85,-150.7 83.85,-162.7 83.85,-162.7 83.85,-168.7 77.85,-174.7 71.85,-174.7"/>
+<text xml:space="preserve" text-anchor="middle" x="41.93" y="-151.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ssh key x1</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M288.6,-106.16C288.6,-106.16 119.25,-106.16 119.25,-106.16 113.25,-106.16 107.25,-100.16 107.25,-94.16 107.25,-94.16 107.25,-81.08 107.25,-81.08 107.25,-75.08 113.25,-69.08 119.25,-69.08 119.25,-69.08 288.6,-69.08 288.6,-69.08 294.6,-69.08 300.6,-75.08 300.6,-81.08 300.6,-81.08 300.6,-94.16 300.6,-94.16 300.6,-100.16 294.6,-106.16 288.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="203.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">servers x5</text>
+<text xml:space="preserve" text-anchor="middle" x="203.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 k3s nodes + 2 data servers</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.49,-138.08C105,-129.58 129.8,-119.31 151.48,-110.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="152.52,-112.94 158.84,-107.29 150.37,-107.76 152.52,-112.94"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M477.98,-174.7C477.98,-174.7 361.88,-174.7 361.88,-174.7 355.88,-174.7 349.88,-168.7 349.88,-162.7 349.88,-162.7 349.88,-150.7 349.88,-150.7 349.88,-144.7 355.88,-138.7 361.88,-138.7 361.88,-138.7 477.98,-138.7 477.98,-138.7 483.98,-138.7 489.98,-144.7 489.98,-150.7 489.98,-150.7 489.98,-162.7 489.98,-162.7 489.98,-168.7 483.98,-174.7 477.98,-174.7"/>
+<text xml:space="preserve" text-anchor="middle" x="419.93" y="-151.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">network + subnet x2</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M363.17,-138.08C334.97,-129.32 300.69,-118.67 271.17,-109.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="272.09,-106.86 263.62,-107.16 270.43,-112.21 272.09,-106.86"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M514.35,-106.16C514.35,-106.16 337.5,-106.16 337.5,-106.16 331.5,-106.16 325.5,-100.16 325.5,-94.16 325.5,-94.16 325.5,-81.08 325.5,-81.08 325.5,-75.08 331.5,-69.08 337.5,-69.08 337.5,-69.08 514.35,-69.08 514.35,-69.08 520.35,-69.08 526.35,-75.08 526.35,-81.08 526.35,-81.08 526.35,-94.16 526.35,-94.16 526.35,-100.16 520.35,-106.16 514.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="425.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">load balancer x5</text>
+<text xml:space="preserve" text-anchor="middle" x="425.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ports 80 and 443 to the nodes</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M421.5,-138.08C422.11,-131.27 422.82,-123.34 423.49,-115.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="426.28,-116.08 424.2,-107.87 420.7,-115.59 426.28,-116.08"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M301.23,-175.24C301.23,-175.24 120.62,-175.24 120.62,-175.24 114.62,-175.24 108.63,-169.24 108.63,-163.24 108.63,-163.24 108.63,-150.16 108.63,-150.16 108.63,-144.16 114.63,-138.16 120.63,-138.16 120.63,-138.16 301.23,-138.16 301.23,-138.16 307.23,-138.16 313.23,-144.16 313.23,-150.16 313.23,-150.16 313.23,-163.24 313.23,-163.24 313.23,-169.24 307.23,-175.24 301.23,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="210.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">firewalls x2</text>
+<text xml:space="preserve" text-anchor="middle" x="210.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(SSH + API from your address)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M209.05,-137.72C208.34,-130.96 207.52,-123.1 206.75,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.58,-115.82 205.96,-108.15 204.01,-116.4 209.58,-115.82"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M482.85,-37.08C482.85,-37.08 369,-37.08 369,-37.08 363,-37.08 357,-31.08 357,-25.08 357,-25.08 357,-12 357,-12 357,-6 363,0 369,0 369,0 482.85,0 482.85,0 488.85,0 494.85,-6 494.85,-12 494.85,-12 494.85,-25.08 494.85,-25.08 494.85,-31.08 488.85,-37.08 482.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="425.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DNS records x2</text>
+<text xml:space="preserve" text-anchor="middle" x="425.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A and AAAA for api</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M425.93,-68.64C425.93,-61.88 425.93,-54.02 425.93,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="428.73,-47.08 425.93,-39.08 423.13,-47.08 428.73,-47.08"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg role="img" width="794pt" height="87pt"
+ viewBox="0.00 0.00 794.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>The menu as a resource: /menu is the collection, where GET lists dishes (200) and POST adds one (201 Created with a Location header); /menu/{dishId} is one dish, where GET returns it (200), PATCH changes some fields (200) and DELETE removes it (204)</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 775.7,-68.58 775.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M216.6,-50.58C216.6,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 216.6,0 216.6,0 222.6,0 228.6,-6 228.6,-12 228.6,-12 228.6,-38.58 228.6,-38.58 228.6,-44.58 222.6,-50.58 216.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu &#160;(the collection)</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET list dishes &#45;&gt; 200</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST add a dish &#45;&gt; 201 + Location</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M745.7,-43.83C745.7,-43.83 481.85,-43.83 481.85,-43.83 475.85,-43.83 469.85,-37.83 469.85,-31.83 469.85,-31.83 469.85,-18.75 469.85,-18.75 469.85,-12.75 475.85,-6.75 481.85,-6.75 481.85,-6.75 745.7,-6.75 745.7,-6.75 751.7,-6.75 757.7,-12.75 757.7,-18.75 757.7,-18.75 757.7,-31.83 757.7,-31.83 757.7,-37.83 751.7,-43.83 745.7,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="613.78" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu/{dishId} &#160;(one dish)</text>
+<text xml:space="preserve" text-anchor="middle" x="613.78" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET &#45;&gt; 200 &#160;&#160;PATCH &#45;&gt; 200 &#160;&#160;DELETE &#45;&gt; 204</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M229.12,-25.29C297.61,-25.29 385.66,-25.29 460.13,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="460.1,-28.09 468.1,-25.29 460.1,-22.49 460.1,-28.09"/>
+<text xml:space="preserve" text-anchor="middle" x="349.23" y="-26.09" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same path, different method = different job</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<svg role="img" width="995pt" height="135pt"
+ viewBox="0.00 0.00 995.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Feature packages in Spring Boot: each controller talks only to its service and each service only to its repository, one-way arrows; the orders service asks the menu service for dishes, never the menu repository; only repositories know where data really lives</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 977.4,-117.08 977.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M331.7,-99.08C331.7,-99.08 205.85,-99.08 205.85,-99.08 199.85,-99.08 193.85,-93.08 193.85,-87.08 193.85,-87.08 193.85,-74 193.85,-74 193.85,-68 199.85,-62 205.85,-62 205.85,-62 331.7,-62 331.7,-62 337.7,-62 343.7,-68 343.7,-74 343.7,-74 343.7,-87.08 343.7,-87.08 343.7,-93.08 337.7,-99.08 331.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="268.78" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/MenuController</text>
+<text xml:space="preserve" text-anchor="middle" x="268.78" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">talks HTTP</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M573.17,-99.08C573.17,-99.08 460.07,-99.08 460.07,-99.08 454.07,-99.08 448.07,-93.08 448.07,-87.08 448.07,-87.08 448.07,-74 448.07,-74 448.07,-68 454.07,-62 460.07,-62 460.07,-62 573.17,-62 573.17,-62 579.17,-62 585.17,-68 585.17,-74 585.17,-74 585.17,-87.08 585.17,-87.08 585.17,-93.08 579.17,-99.08 573.17,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="516.62" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/MenuService</text>
+<text xml:space="preserve" text-anchor="middle" x="516.62" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the rules, no HTTP</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M344.21,-80.54C374.05,-80.54 408.43,-80.54 438.53,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="438.22,-83.34 446.22,-80.54 438.22,-77.74 438.22,-83.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M947.4,-99.08C947.4,-99.08 701.55,-99.08 701.55,-99.08 695.55,-99.08 689.55,-93.08 689.55,-87.08 689.55,-87.08 689.55,-74 689.55,-74 689.55,-68 695.55,-62 701.55,-62 701.55,-62 947.4,-62 947.4,-62 953.4,-62 959.4,-68 959.4,-74 959.4,-74 959.4,-87.08 959.4,-87.08 959.4,-93.08 953.4,-99.08 947.4,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="824.48" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/MenuRepository (+ in&#45;memory impl)</text>
+<text xml:space="preserve" text-anchor="middle" x="824.48" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">where dishes live today</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M585.5,-80.54C613.41,-80.54 646.86,-80.54 679.75,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="679.49,-83.34 687.49,-80.54 679.49,-77.74 679.49,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M149.85,-37.08C149.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 149.85,0 149.85,0 155.85,0 161.85,-6 161.85,-12 161.85,-12 161.85,-25.08 161.85,-25.08 161.85,-31.08 155.85,-37.08 149.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="80.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/OrdersController</text>
+<text xml:space="preserve" text-anchor="middle" x="80.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">talks HTTP</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M331.33,-37.08C331.33,-37.08 206.23,-37.08 206.23,-37.08 200.23,-37.08 194.23,-31.08 194.23,-25.08 194.23,-25.08 194.23,-12 194.23,-12 194.23,-6 200.23,0 206.23,0 206.23,0 331.33,0 331.33,0 337.33,0 343.33,-6 343.33,-12 343.33,-12 343.33,-25.08 343.33,-25.08 343.33,-31.08 337.33,-37.08 331.33,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="268.78" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/OrdersService</text>
+<text xml:space="preserve" text-anchor="middle" x="268.78" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the rules, no HTTP</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M162.36,-18.54C169.67,-18.54 177.09,-18.54 184.43,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="184.15,-21.34 192.15,-18.54 184.15,-15.74 184.15,-21.34"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M332.6,-37.67C346.73,-41.77 361.69,-45.94 375.7,-49.54 395.87,-54.72 417.8,-59.82 438.19,-64.35"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="437.55,-67.08 445.96,-66.06 438.75,-61.61 437.55,-67.08"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M645.55,-37.08C645.55,-37.08 387.7,-37.08 387.7,-37.08 381.7,-37.08 375.7,-31.08 375.7,-25.08 375.7,-25.08 375.7,-12 375.7,-12 375.7,-6 381.7,0 387.7,0 387.7,0 645.55,0 645.55,0 651.55,0 657.55,-6 657.55,-12 657.55,-12 657.55,-25.08 657.55,-25.08 657.55,-31.08 651.55,-37.08 645.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="516.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders/OrdersRepository (+ in&#45;memory impl)</text>
+<text xml:space="preserve" text-anchor="middle" x="516.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">where orders live today</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M343.87,-18.54C350.93,-18.54 358.24,-18.54 365.7,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="365.69,-21.34 373.69,-18.54 365.69,-15.74 365.69,-21.34"/>
+</g>
+</g>
+</svg>
