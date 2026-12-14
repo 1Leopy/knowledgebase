@@ -1,0 +1,38 @@
+<svg role="img" width="522pt" height="152pt"
+ viewBox="0.00 0.00 522.00 152.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two batch restocks in opposite orders deadlock: Tunde locks jollof then wants rice while Kemi locks rice then wants jollof, each waits for the other until Postgres stops one with 40P01; sorted by dish id, both lock jollof first, so Kemi waits before holding anything and Tunde finishes</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 134.33)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-134.33 503.85,-134.33 503.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M208.35,-116.33C208.35,-116.33 12,-116.33 12,-116.33 6,-116.33 0,-110.33 0,-104.33 0,-104.33 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 208.35,-80.33 208.35,-80.33 214.35,-80.33 220.35,-86.33 220.35,-92.33 220.35,-92.33 220.35,-104.33 220.35,-104.33 220.35,-110.33 214.35,-116.33 208.35,-116.33"/>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-92.73" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Tunde: lock jollof (1), then rice (2)</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M189.23,-37.08C189.23,-37.08 31.12,-37.08 31.12,-37.08 25.12,-37.08 19.13,-31.08 19.13,-25.08 19.13,-25.08 19.13,-12 19.13,-12 19.13,-6 25.13,0 31.13,0 31.13,0 189.23,0 189.23,0 195.23,0 201.23,-6 201.23,-12 201.23,-12 201.23,-25.08 201.23,-25.08 201.23,-31.08 195.23,-37.08 189.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each waits for the other</text>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Postgres stops one: 40P01</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M110.18,-80.07C110.18,-70.3 110.18,-57.87 110.18,-46.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="112.98,-47.08 110.18,-39.08 107.38,-47.08 112.98,-47.08"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M448.98,-116.33C448.98,-116.33 259.38,-116.33 259.38,-116.33 253.38,-116.33 247.38,-110.33 247.38,-104.33 247.38,-104.33 247.38,-92.33 247.38,-92.33 247.38,-86.33 253.38,-80.33 259.38,-80.33 259.38,-80.33 448.98,-80.33 448.98,-80.33 454.98,-80.33 460.98,-86.33 460.98,-92.33 460.98,-92.33 460.98,-104.33 460.98,-104.33 460.98,-110.33 454.98,-116.33 448.98,-116.33"/>
+<text xml:space="preserve" text-anchor="middle" x="354.18" y="-92.73" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Kemi: lock rice (2), then jollof (1)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M299.11,-79.78C262.68,-68.16 214.71,-52.87 176.22,-40.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="177.07,-37.93 168.6,-38.17 175.37,-43.26 177.07,-37.93"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M473.85,-37.08C473.85,-37.08 238.5,-37.08 238.5,-37.08 232.5,-37.08 226.5,-31.08 226.5,-25.08 226.5,-25.08 226.5,-12 226.5,-12 226.5,-6 232.5,0 238.5,0 238.5,0 473.85,0 473.85,0 479.85,0 485.85,-6 485.85,-12 485.85,-12 485.85,-25.08 485.85,-25.08 485.85,-31.08 479.85,-37.08 473.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="356.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sorted by id: both lock jollof first</text>
+<text xml:space="preserve" text-anchor="middle" x="356.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Kemi waits holding nothing: no deadlock</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M354.62,-80.07C354.87,-70.3 355.19,-57.87 355.47,-46.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="358.27,-47.15 355.67,-39.08 352.67,-47.01 358.27,-47.15"/>
+<text xml:space="preserve" text-anchor="middle" x="373.29" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;sorted</text>
+</g>
+</g>
+</svg>

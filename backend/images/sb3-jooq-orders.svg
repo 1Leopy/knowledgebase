@@ -1,0 +1,39 @@
+<svg role="img" width="841pt" height="135pt"
+ viewBox="0.00 0.00 841.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Placing an order with jOOQ: inside the same Spring transaction as the JDBC track, one guarded UPDATE decrements portions_left only where enough remain and returns price_naira, then the order is inserted at that price; no row back means too late; the kitchen list is one explicit join, one statement</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 822.55,-117.08 822.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M278.85,-68.08C278.85,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 278.85,-31 278.85,-31 284.85,-31 290.85,-37 290.85,-43 290.85,-43 290.85,-56.08 290.85,-56.08 290.85,-62.08 284.85,-68.08 278.85,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="145.42" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">guarded UPDATE ... RETURNING price_naira</text>
+<text xml:space="preserve" text-anchor="middle" x="145.42" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">portions taken, price in the same statement</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M489.57,-99.08C489.57,-99.08 372.72,-99.08 372.72,-99.08 366.72,-99.08 360.72,-93.08 360.72,-87.08 360.72,-87.08 360.72,-74 360.72,-74 360.72,-68 366.72,-62 372.72,-62 372.72,-62 489.57,-62 489.57,-62 495.57,-62 501.57,-68 501.57,-74 501.57,-74 501.57,-87.08 501.57,-87.08 501.57,-93.08 495.57,-99.08 489.57,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="431.15" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">insert the order</text>
+<text xml:space="preserve" text-anchor="middle" x="431.15" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">at the returned price</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M291.2,-65.36C311.77,-67.61 332.25,-69.84 350.93,-71.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="350.47,-74.65 358.73,-72.74 351.08,-69.08 350.47,-74.65"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M527.45,-37.08C527.45,-37.08 334.85,-37.08 334.85,-37.08 328.85,-37.08 322.85,-31.08 322.85,-25.08 322.85,-25.08 322.85,-12 322.85,-12 322.85,-6 328.85,0 334.85,0 334.85,0 527.45,0 527.45,0 533.45,0 539.45,-6 539.45,-12 539.45,-12 539.45,-25.08 539.45,-25.08 539.45,-31.08 533.45,-37.08 527.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="431.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no row back</text>
+<text xml:space="preserve" text-anchor="middle" x="431.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">too late: the service answers 422</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M291.2,-33.72C298.59,-32.91 305.98,-32.11 313.27,-31.31"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="313.31,-34.12 320.96,-30.47 312.7,-28.56 313.31,-34.12"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M792.55,-99.08C792.55,-99.08 583.45,-99.08 583.45,-99.08 577.45,-99.08 571.45,-93.08 571.45,-87.08 571.45,-87.08 571.45,-74 571.45,-74 571.45,-68 577.45,-62 583.45,-62 583.45,-62 792.55,-62 792.55,-62 798.55,-62 804.55,-68 804.55,-74 804.55,-74 804.55,-87.08 804.55,-87.08 804.55,-93.08 798.55,-99.08 792.55,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="688" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kitchen list: one join</text>
+<text xml:space="preserve" text-anchor="middle" x="688" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders joined to dishes, 1 statement</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M502.13,-80.54C520.65,-80.54 541.23,-80.54 561.74,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="561.63,-83.34 569.63,-80.54 561.63,-77.74 561.63,-83.34"/>
+</g>
+</g>
+</svg>

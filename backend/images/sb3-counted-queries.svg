@@ -1,0 +1,27 @@
+<svg role="img" width="829pt" height="73pt"
+ viewBox="0.00 0.00 829.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Counting statements for 50 orders with their dish names: lazy loading inside a transaction sends 51 statements (1 for the orders plus 1 per dish, 50 distinct dishes), a two-step load sends 2 (orders, then one IN query for the dishes), and JOIN FETCH sends 1 joined query; if all 50 orders pointed at one dish, lazy loading would send 2, because the persistence context already holds that dish</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 811.35,-55.08 811.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M145.35,-37.08C145.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 145.35,0 145.35,0 151.35,0 157.35,-6 157.35,-12 157.35,-12 157.35,-25.08 157.35,-25.08 157.35,-31.08 151.35,-37.08 145.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="78.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lazy, in a loop</text>
+<text xml:space="preserve" text-anchor="middle" x="78.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 + 50 = 51 statements</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M428.98,-37.08C428.98,-37.08 194.38,-37.08 194.38,-37.08 188.38,-37.08 182.38,-31.08 182.38,-25.08 182.38,-25.08 182.38,-12 182.38,-12 182.38,-6 188.38,0 194.38,0 194.38,0 428.98,0 428.98,0 434.98,0 440.98,-6 440.98,-12 440.98,-12 440.98,-25.08 440.98,-25.08 440.98,-31.08 434.98,-37.08 428.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="311.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">two&#45;step batch</text>
+<text xml:space="preserve" text-anchor="middle" x="311.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders, then dishes WHERE id IN (...): 2</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M575.35,-37.08C575.35,-37.08 478,-37.08 478,-37.08 472,-37.08 466,-31.08 466,-25.08 466,-25.08 466,-12 466,-12 466,-6 472,0 478,0 478,0 575.35,0 575.35,0 581.35,0 587.35,-6 587.35,-12 587.35,-12 587.35,-25.08 587.35,-25.08 587.35,-31.08 581.35,-37.08 575.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="526.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JOIN FETCH</text>
+<text xml:space="preserve" text-anchor="middle" x="526.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one joined query</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M781.35,-37.08C781.35,-37.08 624,-37.08 624,-37.08 618,-37.08 612,-31.08 612,-25.08 612,-25.08 612,-12 612,-12 612,-6 618,0 624,0 624,0 781.35,0 781.35,0 787.35,0 793.35,-6 793.35,-12 793.35,-12 793.35,-25.08 793.35,-25.08 793.35,-31.08 787.35,-37.08 781.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="702.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">caveat: 50 orders, one dish</text>
+<text xml:space="preserve" text-anchor="middle" x="702.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lazy = 2 (identity map)</text>
+</g>
+</g>
+</svg>

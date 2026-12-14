@@ -1,0 +1,39 @@
+<svg role="img" width="1258pt" height="73pt"
+ viewBox="0.00 0.00 1258.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Spring Data JPA in Mama Put: DishEntity, written by hand against the Flyway tables, is turned by Spring Data into a bean at startup; JpaMenuRepository implements the same MenuRepository interface and maps entities back to Dish records, so services and routes never notice; Hibernate validates the mapping against the tables and never creates them</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1239.9,-55.08 1239.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M271.35,-37.08C271.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 271.35,0 271.35,0 277.35,0 283.35,-6 283.35,-12 283.35,-12 283.35,-25.08 283.35,-25.08 283.35,-31.08 277.35,-37.08 271.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="141.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/DishEntity</text>
+<text xml:space="preserve" text-anchor="middle" x="141.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">@Entity against dishes (V001), hand&#45;written</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M632.45,-37.08C632.45,-37.08 327.35,-37.08 327.35,-37.08 321.35,-37.08 315.35,-31.08 315.35,-25.08 315.35,-25.08 315.35,-12 315.35,-12 315.35,-6 321.35,0 327.35,0 327.35,0 632.45,0 632.45,0 638.45,0 644.45,-6 644.45,-12 644.45,-12 644.45,-25.08 644.45,-25.08 644.45,-31.08 638.45,-37.08 632.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="479.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/JpaDishRepository</text>
+<text xml:space="preserve" text-anchor="middle" x="479.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">extends JpaRepository: the bean Spring Data builds</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M283.8,-18.54C291.01,-18.54 298.28,-18.54 305.56,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="305.27,-21.34 313.27,-18.54 305.27,-15.74 305.27,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M938.05,-37.08C938.05,-37.08 688.45,-37.08 688.45,-37.08 682.45,-37.08 676.45,-31.08 676.45,-25.08 676.45,-25.08 676.45,-12 676.45,-12 676.45,-6 682.45,0 688.45,0 688.45,0 938.05,0 938.05,0 944.05,0 950.05,-6 950.05,-12 950.05,-12 950.05,-25.08 950.05,-25.08 950.05,-31.08 944.05,-37.08 938.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="813.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/JpaMenuRepository (@Profile jpa)</text>
+<text xml:space="preserve" text-anchor="middle" x="813.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">implements MenuRepository, maps to Dish</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M644.63,-18.54C651.97,-18.54 659.31,-18.54 666.6,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="666.29,-21.34 674.29,-18.54 666.29,-15.74 666.29,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1209.9,-37.08C1209.9,-37.08 994.05,-37.08 994.05,-37.08 988.05,-37.08 982.05,-31.08 982.05,-25.08 982.05,-25.08 982.05,-12 982.05,-12 982.05,-6 988.05,0 994.05,0 994.05,0 1209.9,0 1209.9,0 1215.9,0 1221.9,-6 1221.9,-12 1221.9,-12 1221.9,-25.08 1221.9,-25.08 1221.9,-31.08 1215.9,-37.08 1209.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1101.97" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService and routes</text>
+<text xml:space="preserve" text-anchor="middle" x="1101.97" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unchanged: they speak Dish records</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M950.47,-18.54C957.79,-18.54 965.13,-18.54 972.42,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="972.1,-21.34 980.1,-18.54 972.1,-15.74 972.1,-21.34"/>
+</g>
+</g>
+</svg>

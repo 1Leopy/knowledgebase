@@ -1,0 +1,21 @@
+<svg role="img" width="950pt" height="73pt"
+ viewBox="0.00 0.00 950.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>28 plates waiting against a limit of 30: at Read Committed Ada and Bayo each count 28, each add 2 to different rows, both commit, and 32 plates are waiting; at Serializable Ada commits, Bayo is refused with 40001, his retry counts 30, and he is told the kitchen is full</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 932.47,-55.08 932.47,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M326.1,-37.08C326.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 326.1,0 326.1,0 332.1,0 338.1,-6 338.1,-12 338.1,-12 338.1,-25.08 338.1,-25.08 338.1,-31.08 332.1,-37.08 326.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Read Committed</text>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">both count 28, both add 2 to different rows: 32 waiting</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M659.1,-37.08C659.1,-37.08 375,-37.08 375,-37.08 369,-37.08 363,-31.08 363,-25.08 363,-25.08 363,-12 363,-12 363,-6 369,0 375,0 375,0 659.1,0 659.1,0 665.1,0 671.1,-6 671.1,-12 671.1,-12 671.1,-25.08 671.1,-25.08 671.1,-31.08 665.1,-37.08 659.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="517.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Serializable</text>
+<text xml:space="preserve" text-anchor="middle" x="517.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Bayo refused 40001, retry counts 30: kitchen&#45;full</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M902.47,-36.54C902.47,-36.54 707.62,-36.54 707.62,-36.54 701.62,-36.54 695.62,-30.54 695.62,-24.54 695.62,-24.54 695.62,-12.54 695.62,-12.54 695.62,-6.54 701.62,-0.54 707.62,-0.54 707.62,-0.54 902.47,-0.54 902.47,-0.54 908.47,-0.54 914.47,-6.54 914.47,-12.54 914.47,-12.54 914.47,-24.54 914.47,-24.54 914.47,-30.54 908.47,-36.54 902.47,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="805.05" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the rule: at most 30 plates waiting</text>
+</g>
+</g>
+</svg>

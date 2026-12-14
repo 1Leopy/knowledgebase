@@ -1,0 +1,29 @@
+<svg role="img" width="533pt" height="135pt"
+ viewBox="0.00 0.00 533.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Offset pagination on 37 dishes, 20 per page: page 1 is LIMIT 20 OFFSET 0, page 2 is OFFSET 20 and holds the last 17, meta says total 37 and totalPages 2, and page 4 would skip (4 - 1) times 20 = 60 rows</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 514.7,-117.08 514.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M180.6,-99.08C180.6,-99.08 15.75,-99.08 15.75,-99.08 9.75,-99.08 3.75,-93.08 3.75,-87.08 3.75,-87.08 3.75,-74 3.75,-74 3.75,-68 9.75,-62 15.75,-62 15.75,-62 180.6,-62 180.6,-62 186.6,-62 192.6,-68 192.6,-74 192.6,-74 192.6,-87.08 192.6,-87.08 192.6,-93.08 186.6,-99.08 180.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="98.18" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">page 1: OFFSET 0 LIMIT 20</text>
+<text xml:space="preserve" text-anchor="middle" x="98.18" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">20 dishes</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M484.7,-67.54C484.7,-67.54 240.35,-67.54 240.35,-67.54 234.35,-67.54 228.35,-61.54 228.35,-55.54 228.35,-55.54 228.35,-43.54 228.35,-43.54 228.35,-37.54 234.35,-31.54 240.35,-31.54 240.35,-31.54 484.7,-31.54 484.7,-31.54 490.7,-31.54 496.7,-37.54 496.7,-43.54 496.7,-43.54 496.7,-55.54 496.7,-55.54 496.7,-61.54 490.7,-67.54 484.7,-67.54"/>
+<text xml:space="preserve" text-anchor="middle" x="362.53" y="-43.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">meta: page, limit 20, total 37, totalPages 2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M193.15,-69.44C201.46,-68.45 209.99,-67.45 218.59,-66.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="218.82,-69.22 226.44,-65.5 218.17,-63.66 218.82,-69.22"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M184.35,-37.08C184.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 184.35,0 184.35,0 190.35,0 196.35,-6 196.35,-12 196.35,-12 196.35,-25.08 196.35,-25.08 196.35,-31.08 190.35,-37.08 184.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="98.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">page 2: OFFSET 20 LIMIT 20</text>
+<text xml:space="preserve" text-anchor="middle" x="98.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">17 dishes (the last of 37)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M196.86,-30.08C204.03,-30.93 211.35,-31.79 218.71,-32.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="218.28,-35.43 226.55,-33.59 218.94,-29.87 218.28,-35.43"/>
+</g>
+</g>
+</svg>
