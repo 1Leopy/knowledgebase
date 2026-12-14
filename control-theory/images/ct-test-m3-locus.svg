@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" role="img">
+<title>Answer: root locus for K(s+3)/(s(s+2)(s+4))</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="90.7" y1="296.0" x2="90.7" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="90.7" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-5</text>
+<line x1="160.1" y1="296.0" x2="160.1" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="160.1" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-4</text>
+<line x1="229.6" y1="296.0" x2="229.6" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="229.6" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-3</text>
+<line x1="299.0" y1="296.0" x2="299.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="299.0" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="368.4" y1="296.0" x2="368.4" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="368.4" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="437.9" y1="296.0" x2="437.9" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="437.9" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="507.3" y1="296.0" x2="507.3" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="507.3" y="312.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="268.2" x2="542.0" y2="268.2" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="272.2" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="56.0" y1="212.6" x2="542.0" y2="212.6" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="216.6" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="56.0" y1="157.0" x2="542.0" y2="157.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="161.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="101.4" x2="542.0" y2="101.4" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="105.4" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="45.8" x2="542.0" y2="45.8" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="49.8" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="56.0" y1="157.0" x2="542.0" y2="157.0" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="437.9" y1="296.0" x2="437.9" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="299.0" y="332.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Re(s)</text>
+<text x="14" y="157.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 157.0)" font-family="system-ui, sans-serif">Im(s)</text>
+<path d="M333.7,157.0 L333.7,148.7 L333.7,140.3 L333.7,132.0 L333.7,123.6 L333.7,115.3 L333.7,107.0 L333.7,98.6 L333.7,90.3 L333.7,81.9 L333.7,73.6 L333.7,65.3 L333.7,56.9 L333.7,48.6 L333.7,40.2 L333.7,31.9 L333.7,23.6" stroke="#9ca3af" stroke-width="1.4" fill="none" stroke-dasharray="6,4"/>
+<path d="M333.7,157.0 L333.7,165.3 L333.7,173.7 L333.7,182.0 L333.7,190.4 L333.7,198.7 L333.7,207.0 L333.7,215.4 L333.7,223.7 L333.7,232.1 L333.7,240.4 L333.7,248.7 L333.7,257.1 L333.7,265.4 L333.7,273.8 L333.7,282.1 L333.7,290.4" stroke="#9ca3af" stroke-width="1.4" fill="none" stroke-dasharray="6,4"/>
+<path d="M160.1,157.0 L229.6,157.0" stroke="#dc2626" stroke-width="3.2" fill="none"/>
+<path d="M299.0,157.0 L437.9,157.0" stroke="#dc2626" stroke-width="3.2" fill="none"/>
+<line x1="430.9" y1="150.0" x2="444.9" y2="164.0" stroke="#dc2626" stroke-width="2.2"/>
+<line x1="430.9" y1="164.0" x2="444.9" y2="150.0" stroke="#dc2626" stroke-width="2.2"/>
+<text x="437.9" y="137.5" font-size="10" fill="#dc2626" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">pole</text>
+<line x1="292.0" y1="150.0" x2="306.0" y2="164.0" stroke="#dc2626" stroke-width="2.2"/>
+<line x1="292.0" y1="164.0" x2="306.0" y2="150.0" stroke="#dc2626" stroke-width="2.2"/>
+<text x="299.0" y="137.5" font-size="10" fill="#dc2626" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">pole</text>
+<line x1="153.1" y1="150.0" x2="167.1" y2="164.0" stroke="#dc2626" stroke-width="2.2"/>
+<line x1="153.1" y1="164.0" x2="167.1" y2="150.0" stroke="#dc2626" stroke-width="2.2"/>
+<text x="160.1" y="137.5" font-size="10" fill="#dc2626" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">pole</text>
+<circle cx="229.6" cy="157.0" r="6" fill="white" stroke="#2563eb" stroke-width="2.2"/>
+<text x="229.6" y="187.6" font-size="10" fill="#2563eb" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">zero</text>
+<text x="333.7" y="126.4" font-size="11" fill="#f59e0b" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">centroid -1.5</text>
+<text x="280.0" y="16.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Answer: root locus for K(s+3)/(s(s+2)(s+4))</text>
+<text x="280.0" y="326.0" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">centroid s = -1.5; asymptotes vertical; real locus segments in red</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" role="img">
+<title>Nyquist sketch answer</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="137.0" y1="316.0" x2="137.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="137.0" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="272.0" y1="316.0" x2="272.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="272.0" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="407.0" y1="316.0" x2="407.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="407.0" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="542.0" y1="316.0" x2="542.0" y2="18.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="542.0" y="332.0" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="281.6" x2="542.0" y2="281.6" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="285.6" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-2</text>
+<line x1="56.0" y1="224.3" x2="542.0" y2="224.3" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="228.3" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<line x1="56.0" y1="167.0" x2="542.0" y2="167.0" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="171.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="56.0" y1="109.7" x2="542.0" y2="109.7" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="113.7" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="56.0" y1="52.4" x2="542.0" y2="52.4" stroke="#cbd2d9" stroke-width="1"/>
+<text x="50.0" y="56.4" font-size="11" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="56.0" y1="167.0" x2="542.0" y2="167.0" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="407.0" y1="316.0" x2="407.0" y2="18.0" stroke="#1f2933" stroke-width="1.3"/>
+<text x="299.0" y="352.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Re G(jw)</text>
+<text x="14" y="167.0" font-size="12" fill="#1f2933" text-anchor="middle" transform="rotate(-90 14 167.0)" font-family="system-ui, sans-serif">Im G(jw)</text>
+<path d="M95.5,191.8 L142.2,179.7 L184.2,170.7 L221.7,164.2 L254.5,159.9 L282.8,157.3 L307.0,155.9 L327.3,155.5 L344.2,155.8 L358.1,156.5 L369.3,157.5 L378.2,158.6 L385.2,159.7 L390.7,160.8 L394.9,161.8 L398.1,162.7 L400.5,163.5 L402.3,164.2 L404.6,165.2 L406.1,166.1 L407.0,167.0" stroke="#2563eb" stroke-width="2.2" fill="none"/>
+<path d="M95.5,142.2 L142.2,154.3 L184.2,163.3 L221.7,169.8 L254.5,174.1 L282.8,176.7 L307.0,178.1 L327.3,178.5 L344.2,178.2 L358.1,177.5 L369.3,176.5 L378.2,175.4 L385.2,174.3 L390.7,173.2 L394.9,172.2 L398.1,171.3 L400.5,170.5 L402.3,169.8 L404.6,168.8 L406.1,167.9 L407.0,167.0" stroke="#2563eb" stroke-width="2.2" fill="none" stroke-dasharray="5,4"/>
+<circle cx="204.5" cy="167.0" r="4" fill="#dc2626" stroke="none"/>
+<text x="191.0" y="151.0" font-size="11" fill="#dc2626" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">crossing -1.5 at w = 2</text>
+<circle cx="272.0" cy="167.0" r="5" fill="#dc2626" stroke="none"/>
+<text x="285.5" y="149.8" font-size="12" fill="#dc2626" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">-1</text>
+<text x="76.2" y="301.7" font-size="11" fill="#f59e0b" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">curve leaves frame: G -&gt; -j infinity as w -&gt; 0</text>
+<text x="280.0" y="16.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Answer: Nyquist plot of 30/(s(s+1)(s+4)) (solid w&gt;0, dashed mirror)</text>
+</svg>

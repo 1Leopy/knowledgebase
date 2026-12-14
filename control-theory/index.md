@@ -57,6 +57,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 14. [[control-theory/14-time-response-1|14 — Time Response 1: First- and Second-Order Systems]]: how first- and second-order systems respond to a step, and the numbers you design against.
 15. [[control-theory/15-time-response-2|15 — Time Response 2: Dominant Poles, Delay and Step Tests]]: when high-order plants act like second-order ones, why delay is so harmful, and models from step tests.
 16. [[control-theory/16-stability-1|16 — Stability 1: What Stability Means and Routh–Hurwitz]]: what makes a loop stable, and testing it without solving for the poles.
+- [[control-theory/checkpoint-1|Checkpoint 1: Feedback, Modelling, Diagrams and Time Response]]: a 1-hour test on lessons 01–16.
 17. [[control-theory/17-stability-2|17 — Stability 2: Routh's Special Cases and Stability Design]]: the two ways the Routh table breaks, and finding the range of a gain that keeps a loop stable.
 
 ### Part 5: Steady-state error and PID control
@@ -86,6 +87,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 ### Part 8: State space and estimation
 
 33. [[control-theory/33-state-space-1|33 — State Space 1: States and the State Equation]]: describing a system by a list of numbers, its state, and matrix equations.
+- [[control-theory/checkpoint-2|Checkpoint 2: Stability Design, PID, Root Locus and Frequency Response]]: a 1-hour test on lessons 01–33, leaning on lessons 17–33.
 34. [[control-theory/34-state-space-2|34 — State Space 2: Solution, Eigenvalues and Conversions]]: solving the state equation, and why the eigenvalues are the poles.
 35. [[control-theory/35-state-space-3|35 — State Space 3: From Transfer Function to State Space]]: turning a transfer function into a state-space model.
 36. [[control-theory/36-state-space-4|36 — State Space 4: Solving the State Equation with Laplace]]: solving the state equation with Laplace, and diagonalising.
@@ -112,6 +114,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 ### Part 11: Nonlinear systems
 
 50. [[control-theory/50-nonlinear-systems|50 — Nonlinear Systems]]: what nonlinearity is, equilibrium points, and why stability becomes local.
+- [[control-theory/checkpoint-3|Checkpoint 3: State Space, Optimal and Digital Control, Nonlinear Systems]]: a 1-hour test on lessons 01–50, leaning on lessons 34–50.
 51. [[control-theory/51-phase-plane-1|51 — Phase Plane 1: Trajectories, Vector Fields and Isoclines]]: drawing every motion of a two-state system as curves in one picture.
 52. [[control-theory/52-phase-plane-2|52 — Phase Plane 2: The Equilibria of Linear Systems]]: the six shapes a linear system's portrait can take.
 53. [[control-theory/53-phase-plane-3|53 — Phase Plane 3: Linearising Around an Equilibrium]]: classifying a nonlinear system's equilibria from its linearisation, and when that fails.
@@ -135,6 +138,14 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 - **The best first experiment:** a motor that follows a knob. Close the loop yourself, turn up the gain, and watch it start to swing. Lessons 21 and 22 become concrete in an afternoon.
 - [[control-theory/optimal-control-problem-bank|Optimal control problem bank]]: worked problems with answers to check against.
 
+## Test yourself
+
+- [[control-theory/mock-exam-1|Mock Exam 1]]: a 3-hour whole-subject paper — answer any four of six questions, with worked answers.
+- [[control-theory/mock-exam-2|Mock Exam 2]]: a second 3-hour whole-subject paper in the same format, with new questions.
+- [[control-theory/mock-exam-3|Mock Exam 3]]: a third 3-hour whole-subject paper in the same format, with new questions.
+- [[control-theory/question-bank|Control Theory Question Bank]]: extra worked practice questions for every part, with fresh numbers. No timer, no points.
+- **Checkpoint exams**: 1-hour papers after lessons 16, 33 and 50, each covering everything so far. Each sits in the lesson list above at its point: [[control-theory/checkpoint-1|Checkpoint 1]], [[control-theory/checkpoint-2|Checkpoint 2]] and [[control-theory/checkpoint-3|Checkpoint 3]].
+
 ## Key ideas to remember
 
 1. **Feedback is measure, compare, correct.** It handles disturbances and imperfect models, and it can also cause swinging. → [[control-theory/01-what-control-theory-is-1|01]]
@@ -156,7 +167,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 
 ## About this course
 
-- **Size:** 66 lessons, plus an optimal-control problem bank and projects.
+- **Size:** 66 lessons, plus an optimal-control problem bank, a question bank, checkpoint and mock exams, and projects.
 - **Where it came from:** first written in August 2026 from reference sources (13 lessons). Rebuilt in November 2026 to the course standard and extended from the author's course materials: A. M. Hussein's *Control Engineering* chapters (Benha University) for modelling, block diagrams, signal flow graphs, state variables, time response, steady-state error, stability, the root locus, Bode and Nyquist; F. Abdollahi's *Nonlinear Control* lecture on phase-plane analysis; the MIT OpenCourseWare 6.241J chapter on Lyapunov stability; and problem sheets from F. L. Lewis's *Optimal Control*.
-- **Checked:** every worked number, quiz answer and diagram is computed in `scripts/diagrams/control_theory.py`, `control_sweep.py` and `control_wave30.py`–`control_wave34.py`, which assert the lessons' values before drawing.
+- **Checked:** every worked number, quiz answer and diagram is computed in `scripts/diagrams/control_theory.py`, `control_sweep.py` and `control_wave30.py`–`control_wave34.py` and `control_testing.py` (the question bank and papers), which assert the lessons' values before drawing.
 - **What's still `[reference]`:** nothing here has been validated on real hardware by the author; the hardware warnings come from other people's experience.
