@@ -70,7 +70,7 @@ Define symbols before equations. Write all maths as formatted maths, never as pl
 - **Formula first, then the values.** Wherever a formula is used (worked examples and quiz answers alike), lay it out in this order, never as one bare "plug in and solve" line:
   1. **The formula**, written out.
   2. **What we know**: each parameter and its value. **What we want**: the unknown written as an equation with a question mark, such as $Entropy(S) = ?$.
-  3. **Rearrange** if the unknown is not already the subject: one step per line, saying what was done to both sides, nothing skipped.
+  3. **Rearrange** if the unknown is not already the subject: one operation per line, saying what was done to both sides, nothing skipped (see [Show the smallest possible next step: one operation per line](#show-the-smallest-possible-next-step-one-operation-per-line)).
   4. **The formula** again, in the form we will use.
   5. **Put in the values**, then work it to the answer.
 
@@ -257,6 +257,34 @@ sentence, and a reader who has not yet got the sentence cannot decompress it:
 > principle because each edge connects exactly two vertices.
 >
 > $$\sum_{v \in V} \deg(v) = 2\lvert E\rvert$$
+
+### Show the smallest possible next step: one operation per line
+
+**Added 2026-12-14 at the author's request.** The author does not like how AI usually writes working: a line appears with an addition, a multiplication and a cancellation already done inside it, and the text only tells the reader that those things "were done". The reader still has to invent the missing lines. That is a jump, and jumps are banned. If the next step is an addition, the lesson shows the addition — as its own line, with everything else copied unchanged.
+
+1. **One operation per line.** Each line differs from the line above it by exactly one thing: one addition or subtraction, one multiplication or division by one quantity, one substitution of one symbol or value, opening one bracket, cancelling one term or factor, collecting one pair of like terms. If two operations are needed, write two lines.
+2. **Show the operation; do not narrate it after doing it.** Never write "cancelling gives…", "expanding and simplifying…", "solving gives…", or "substituting and cancelling $b$ gives…" *instead of* the lines. Name the operation beside its line in plain words **and** show the line it produces. The words alone do not count.
+3. **Copy everything else unchanged.** If a line adds $2dy$, every other term appears exactly as it was. The reader checks the step by comparing two neighbouring lines, never by replaying mental arithmetic the writer did and threw away.
+4. **Arithmetic is working too, and gets the same treatment.** Substitution is one line, each multiplication is one line, each addition or subtraction is one line:
+
+   Bad — four operations hidden in one sentence:
+
+   > Substituting the values and cancelling gives $p_0 = 2dy - dx$. With $dx = 7$ and $dy = 4$, $p_0 = 1$.
+
+   Good — each line changes exactly one thing:
+
+   $$\begin{aligned}
+   p_0 &= 2dy - dx &&\text{the formula} \\
+   p_0 &= 2(4) - 7 &&\text{put the values in} \\
+   p_0 &= 8 - 7 &&\text{multiply} \\
+   p_0 &= 1 &&\text{subtract}
+   \end{aligned}$$
+
+5. **Brackets and like terms are operations too.** Open one bracket on its own line; collect like terms after that, on the next line. Do not expand, collect and cancel in a single jump from one line to the next.
+6. **The cover test decides.** Cover every line except the one above and the operation named beside the next line. A reader who knows only what the lesson has already taught — assume a primary-school or high-school reader, not a graduate — must be able to write that next line exactly. If they would have to guess an intermediate line, the step is too big: split it. If you would write the step on paper for a pupil, write it in the lesson.
+7. **More lines is better than bigger steps.** This rule applies to all written working: derivations, rearrangements, substitutions, simplifying, arithmetic, and table updates (show the row before and after, with the one change visible). If honouring it makes a bite or a section too long, split the bite or the section — never compress the steps to fit.
+
+This strengthens "one step per line, saying what was done to both sides, nothing skipped" in worked examples: *one step* means *one operation*, shown.
 
 ### Every acronym carries its full meaning, on every use
 
@@ -863,6 +891,7 @@ The project notes in the private repo use the same interview banks and mock inte
 - [ ] Every bite fits one screen (`python3 scripts/long-bites.py <subject>`), apart from quizzes and whole lab programs.
 - [ ] Every new `##` section has a bite id (`python3 scripts/lesson-ids.py --assign`, then `python3 scripts/lesson-ids.py` reports 0 problems).
 - [ ] Every method the learner can calculate has 3 to 5 worked examples, each a different case with every line of working and its own asserted picture.
+- [ ] Every line of working changes exactly one operation from the line above it, shown on the page — never an addition, multiplication and cancellation done invisibly and only narrated afterwards ("Show the smallest possible next step: one operation per line"; the cover test passes).
 - [ ] The lesson ends with a tagged quiz whose questions each stand on their own, and a lesson with a calculable method has a worked-problems set of calculations.
 - [ ] All maths is formatted, not plain text like `P_b` or n^2 (`python3 scripts/plain-maths.py <subject>` reports 0).
 - [ ] The lesson has pictures, and every equation block has a picture of what it describes (the system, geometry, graph or vectors, with its symbols labelled).

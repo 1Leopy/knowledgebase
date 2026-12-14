@@ -40,7 +40,7 @@ I should say which mode I'm in. If I don't, and it's clearly study, default to *
 
 When Kingsley shows, in his own words, how he worked something out — the order he did it in, broken into the small steps he actually took — that showing is the trigger to update the digital notes. Not before: a polished note written before he has reconstructed the material by hand is a note about something he doesn't know yet (step 3 of [[learning/02-the-learning-loop|the loop]]).
 
-Update with his breakdown preserved, not compressed. If he broke the six steps into fifteen small ones so that even a primary-school or high-school reader can follow with no abstract jumps — one plain action at a time, in plain words — the note keeps the fifteen small steps. The AI may tidy the spelling and check the maths, but it does not turn his plain steps back into abstractions.
+Update with his breakdown preserved, not compressed. If he broke the six steps into fifteen small ones so that even a primary-school or high-school reader can follow with no abstract jumps — one plain action at a time, in plain words — the note keeps the fifteen small steps. The AI may tidy the spelling and check the maths, but it does not turn his plain steps back into abstractions. The detailed form of this rule — the smallest possible next step, one operation per line, shown rather than narrated — is written in `COURSE-STANDARD.md` under Writing conventions ("Show the smallest possible next step: one operation per line").
 
 ## The tell that I'm in the wrong mode
 
