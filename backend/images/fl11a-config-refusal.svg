@@ -1,0 +1,39 @@
+<svg role="img" width="1185pt" height="73pt"
+ viewBox="0.00 0.00 1185.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>An environment with production set, no jwt secret and a test Paystack key goes through the settings model, validation finds the secret missing and the production rule finds the test key, so the API prints those two setting names and problems and never their values, then exits before taking a single request.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1167.15,-55.08 1167.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M296.85,-37.08C296.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 296.85,0 296.85,0 302.85,0 308.85,-6 308.85,-12 308.85,-12 308.85,-25.08 308.85,-25.08 308.85,-31.08 302.85,-37.08 296.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="154.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">environment: production, JWT_SECRET missing</text>
+<text xml:space="preserve" text-anchor="middle" x="154.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PAYSTACK_SECRET_KEY is a test key</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M605.45,-37.08C605.45,-37.08 352.85,-37.08 352.85,-37.08 346.85,-37.08 340.85,-31.08 340.85,-25.08 340.85,-25.08 340.85,-12 340.85,-12 340.85,-6 346.85,0 352.85,0 352.85,0 605.45,0 605.45,0 611.45,0 617.45,-6 617.45,-12 617.45,-12 617.45,-25.08 617.45,-25.08 617.45,-31.08 611.45,-37.08 605.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="479.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Settings() validates everything once</text>
+<text xml:space="preserve" text-anchor="middle" x="479.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">coercion, required secrets, cross&#45;field rules</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M309.23,-18.54C316.53,-18.54 323.86,-18.54 331.14,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="330.84,-21.34 338.84,-18.54 330.84,-15.74 330.84,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M905.8,-37.08C905.8,-37.08 661.45,-37.08 661.45,-37.08 655.45,-37.08 649.45,-31.08 649.45,-25.08 649.45,-25.08 649.45,-12 649.45,-12 649.45,-6 655.45,0 661.45,0 661.45,0 905.8,0 905.8,0 911.8,0 917.8,-6 917.8,-12 917.8,-12 917.8,-25.08 917.8,-25.08 917.8,-31.08 911.8,-37.08 905.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="783.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REFUSE TO START</text>
+<text xml:space="preserve" text-anchor="middle" x="783.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">jwt_secret required; test key in production</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M617.67,-18.54C625.02,-18.54 632.42,-18.54 639.79,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="639.59,-21.34 647.59,-18.54 639.59,-15.74 639.59,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1137.15,-37.08C1137.15,-37.08 961.8,-37.08 961.8,-37.08 955.8,-37.08 949.8,-31.08 949.8,-25.08 949.8,-25.08 949.8,-12 949.8,-12 949.8,-6 955.8,0 961.8,0 961.8,0 1137.15,0 1137.15,0 1143.15,0 1149.15,-6 1149.15,-12 1149.15,-12 1149.15,-25.08 1149.15,-25.08 1149.15,-31.08 1143.15,-37.08 1137.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1049.48" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">names and problems only</text>
+<text xml:space="preserve" text-anchor="middle" x="1049.48" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SecretStr values never printed</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M918.1,-18.54C925.47,-18.54 932.83,-18.54 940.09,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="939.72,-21.34 947.72,-18.54 939.72,-15.74 939.72,-21.34"/>
+</g>
+</g>
+</svg>

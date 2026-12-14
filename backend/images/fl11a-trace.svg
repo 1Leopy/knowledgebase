@@ -1,0 +1,48 @@
+<svg role="img" width="395pt" height="358pt"
+ viewBox="0.00 0.00 395.00 358.00" xmlns="http://www.w3.org/2000/svg">
+<title>One payment trace: the webhook takes forty eight milliseconds in the API of which the database and redis steps are small, the relay takes three, and handling the paid event in notifications takes four hundred twelve milliseconds of which the email provider call is three hundred ninety eight, the slow step.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 340.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-340.25 377.18,-340.25 377.18,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M261.23,-322.25C261.23,-322.25 35.62,-322.25 35.62,-322.25 29.62,-322.25 23.63,-316.25 23.63,-310.25 23.63,-310.25 23.63,-298.25 23.63,-298.25 23.63,-292.25 29.63,-286.25 35.63,-286.25 35.63,-286.25 261.23,-286.25 261.23,-286.25 267.23,-286.25 273.23,-292.25 273.23,-298.25 273.23,-298.25 273.23,-310.25 273.23,-310.25 273.23,-316.25 267.23,-322.25 261.23,-322.25"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-298.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /webhooks/paystack 48 ms (api)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M284.85,-253.25C284.85,-253.25 12,-253.25 12,-253.25 6,-253.25 0,-247.25 0,-241.25 0,-241.25 0,-229.25 0,-229.25 0,-223.25 6,-217.25 12,-217.25 12,-217.25 284.85,-217.25 284.85,-217.25 290.85,-217.25 296.85,-223.25 296.85,-229.25 296.85,-229.25 296.85,-241.25 296.85,-241.25 296.85,-247.25 290.85,-253.25 284.85,-253.25"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-229.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pg settle transaction 9 ms + redis publish 1 ms</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.43,-285.65C148.43,-278.67 148.43,-270.49 148.43,-262.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.23,-263.02 148.43,-255.02 145.63,-263.02 151.23,-263.02"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M265.73,-184.25C265.73,-184.25 31.13,-184.25 31.13,-184.25 25.12,-184.25 19.12,-178.25 19.12,-172.25 19.12,-172.25 19.12,-160.25 19.12,-160.25 19.12,-154.25 25.12,-148.25 31.12,-148.25 31.12,-148.25 265.73,-148.25 265.73,-148.25 271.73,-148.25 277.73,-154.25 277.73,-160.25 277.73,-160.25 277.73,-172.25 277.73,-172.25 277.73,-178.25 271.73,-184.25 265.73,-184.25"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-160.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">relay publishes order.paid 3 ms (worker)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.43,-216.65C148.43,-209.67 148.43,-201.49 148.43,-193.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.23,-194.02 148.43,-186.02 145.63,-194.02 151.23,-194.02"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M264.23,-115.25C264.23,-115.25 32.63,-115.25 32.63,-115.25 26.63,-115.25 20.63,-109.25 20.63,-103.25 20.63,-103.25 20.63,-91.25 20.63,-91.25 20.63,-85.25 26.63,-79.25 32.63,-79.25 32.63,-79.25 264.23,-79.25 264.23,-79.25 270.23,-79.25 276.23,-85.25 276.23,-91.25 276.23,-91.25 276.23,-103.25 276.23,-103.25 276.23,-109.25 270.23,-115.25 264.23,-115.25"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-91.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handle order.paid 412 ms (notifications)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.43,-147.65C148.43,-140.67 148.43,-132.49 148.43,-124.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.23,-125.02 148.43,-117.02 145.63,-125.02 151.23,-125.02"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M271.73,-36C271.73,-36 25.12,-36 25.12,-36 19.12,-36 13.12,-30 13.12,-24 13.12,-24 13.12,-12 13.12,-12 13.12,-6 19.12,0 25.12,0 25.12,0 271.73,0 271.73,0 277.73,0 283.73,-6 283.73,-12 283.73,-12 283.73,-24 283.73,-24 283.73,-30 277.73,-36 271.73,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="148.43" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST email provider 398 ms &#45; THERE it is</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M145.91,-78.82C145.3,-73.8 144.73,-68.32 144.43,-63.25 144.09,-57.63 144.27,-51.61 144.7,-45.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="147.46,-46.38 145.46,-38.14 141.89,-45.83 147.46,-46.38"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.43,-78.72C148.43,-69.04 148.43,-56.81 148.43,-45.95"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.23,-45.97 148.43,-37.97 145.63,-45.97 151.23,-45.97"/>
+<text xml:space="preserve" text-anchor="middle" x="253.8" y="-52.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> 6 ms contact + 3 ms dish + 5 ms own code </text>
+</g>
+</g>
+</svg>

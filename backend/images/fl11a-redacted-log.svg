@@ -1,0 +1,39 @@
+<svg role="img" width="1211pt" height="73pt"
+ viewBox="0.00 0.00 1211.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A payment log call carrying an order id, a result, a password and an email goes through the configured logger, and the one JSON line that comes out keeps the ids and the result while the password and the email never appear because the formatter emits only allow-listed fields and the redacting filter scrubs secret-looking keys first</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1193.4,-55.08 1193.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M339.6,-37.08C339.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 339.6,0 339.6,0 345.6,0 351.6,-6 351.6,-12 351.6,-12 351.6,-25.08 351.6,-25.08 351.6,-31.08 345.6,-37.08 339.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="175.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logger.info payment settled</text>
+<text xml:space="preserve" text-anchor="middle" x="175.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orderId 42, result paid, password and email riding along</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M600.95,-37.08C600.95,-37.08 395.6,-37.08 395.6,-37.08 389.6,-37.08 383.6,-31.08 383.6,-25.08 383.6,-25.08 383.6,-12 383.6,-12 383.6,-6 389.6,0 395.6,0 395.6,0 600.95,0 600.95,0 606.95,0 612.95,-6 612.95,-12 612.95,-12 612.95,-25.08 612.95,-25.08 612.95,-31.08 606.95,-37.08 600.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="498.28" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RedactingFilter</text>
+<text xml:space="preserve" text-anchor="middle" x="498.28" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">secret&#45;looking keys become hidden</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M352.04,-18.54C359.44,-18.54 366.79,-18.54 374.04,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="373.65,-21.34 381.65,-18.54 373.65,-15.74 373.65,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M910.3,-37.08C910.3,-37.08 656.95,-37.08 656.95,-37.08 650.95,-37.08 644.95,-31.08 644.95,-25.08 644.95,-25.08 644.95,-12 644.95,-12 644.95,-6 650.95,0 656.95,0 656.95,0 910.3,0 910.3,0 916.3,0 922.3,-6 922.3,-12 922.3,-12 922.3,-25.08 922.3,-25.08 922.3,-31.08 916.3,-37.08 910.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="783.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JsonLinesFormatter</text>
+<text xml:space="preserve" text-anchor="middle" x="783.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">allow&#45;listed fields only: reqId, orderId, result</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M613.3,-18.54C620.54,-18.54 627.89,-18.54 635.25,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="635.08,-21.34 643.08,-18.54 635.08,-15.74 635.08,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1163.4,-37.08C1163.4,-37.08 966.3,-37.08 966.3,-37.08 960.3,-37.08 954.3,-31.08 954.3,-25.08 954.3,-25.08 954.3,-12 954.3,-12 954.3,-6 960.3,0 966.3,0 966.3,0 1163.4,0 1163.4,0 1169.4,0 1175.4,-6 1175.4,-12 1175.4,-12 1175.4,-25.08 1175.4,-25.08 1175.4,-31.08 1169.4,-37.08 1163.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1064.85" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one JSON line on stdout</text>
+<text xml:space="preserve" text-anchor="middle" x="1064.85" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">searchable, countable, no secrets</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M922.6,-18.54C929.94,-18.54 937.29,-18.54 944.56,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="944.22,-21.34 952.22,-18.54 944.22,-15.74 944.22,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,66 @@
+<svg role="img" width="839pt" height="212pt"
+ viewBox="0.00 0.00 839.00 212.00" xmlns="http://www.w3.org/2000/svg">
+<title>A fault proxy sits between the API and Postgres, the cache redis and the fake Paystack on local override ports while the load generator sends the lunch rush and a sync client drives the proxy control API, and the pool arithmetic behind the slow-database experiment is ten connections divided by five trips at two hundred ten milliseconds each, about nine point five orders a second, below the rush ten a second.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 194.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-194.08 820.55,-194.08 820.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M182.1,-151.08C182.1,-151.08 12,-151.08 12,-151.08 6,-151.08 0,-145.08 0,-139.08 0,-139.08 0,-126 0,-126 0,-120 6,-114 12,-114 12,-114 182.1,-114 182.1,-114 188.1,-114 194.1,-120 194.1,-126 194.1,-126 194.1,-139.08 194.1,-139.08 194.1,-145.08 188.1,-151.08 182.1,-151.08"/>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-133.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">load generator</text>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-120.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lunch rush, steady 40 visits/s</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M415.2,-151.08C415.2,-151.08 256.35,-151.08 256.35,-151.08 250.35,-151.08 244.35,-145.08 244.35,-139.08 244.35,-139.08 244.35,-126 244.35,-126 244.35,-120 250.35,-114 256.35,-114 256.35,-114 415.2,-114 415.2,-114 421.2,-114 427.2,-120 427.2,-126 427.2,-126 427.2,-139.08 427.2,-139.08 427.2,-145.08 421.2,-151.08 415.2,-151.08"/>
+<text xml:space="preserve" text-anchor="middle" x="335.77" y="-133.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">API (threaded Flask)</text>
+<text xml:space="preserve" text-anchor="middle" x="335.77" y="-120.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pool 10 per worker process</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M194.68,-132.54C207.74,-132.54 221.17,-132.54 234.3,-132.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="234.29,-135.34 242.29,-132.54 234.29,-129.74 234.29,-135.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M790.55,-109.08C790.55,-109.08 526.7,-109.08 526.7,-109.08 520.7,-109.08 514.7,-103.08 514.7,-97.08 514.7,-97.08 514.7,-84 514.7,-84 514.7,-78 520.7,-72 526.7,-72 526.7,-72 790.55,-72 790.55,-72 796.55,-72 802.55,-78 802.55,-84 802.55,-84 802.55,-97.08 802.55,-97.08 802.55,-103.08 796.55,-109.08 790.55,-109.08"/>
+<text xml:space="preserve" text-anchor="middle" x="658.62" y="-91.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fault proxy &#45;&gt; Postgres</text>
+<text xml:space="preserve" text-anchor="middle" x="658.62" y="-78.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+200 ms toxic: 10 / (5 x 0.21) = 9.52 orders/s</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M427.43,-120.67C451.55,-117.52 478.28,-114.02 504.74,-110.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="505.01,-113.34 512.58,-109.53 504.29,-107.79 505.01,-113.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M732.8,-176.08C732.8,-176.08 584.45,-176.08 584.45,-176.08 578.45,-176.08 572.45,-170.08 572.45,-164.08 572.45,-164.08 572.45,-151 572.45,-151 572.45,-145 578.45,-139 584.45,-139 584.45,-139 732.8,-139 732.8,-139 738.8,-139 744.8,-145 744.8,-151 744.8,-151 744.8,-164.08 744.8,-164.08 744.8,-170.08 738.8,-176.08 732.8,-176.08"/>
+<text xml:space="preserve" text-anchor="middle" x="658.62" y="-158.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fault proxy &#45;&gt; cache redis</text>
+<text xml:space="preserve" text-anchor="middle" x="658.62" y="-145.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refused vs hanging toxics</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M427.56,-143.42C438.63,-144.56 449.79,-145.64 460.45,-146.54 493.72,-149.35 530.21,-151.61 562.66,-153.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="562.5,-156.13 570.63,-153.76 562.79,-150.54 562.5,-156.13"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M738.42,-37.08C738.42,-37.08 578.83,-37.08 578.83,-37.08 572.83,-37.08 566.83,-31.08 566.83,-25.08 566.83,-25.08 566.83,-12 566.83,-12 566.83,-6 572.83,0 578.83,0 578.83,0 738.42,0 738.42,0 744.42,0 750.42,-6 750.42,-12 750.42,-12 750.42,-25.08 750.42,-25.08 750.42,-31.08 744.42,-37.08 738.42,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="658.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fault proxy &#45;&gt; fake Paystack</text>
+<text xml:space="preserve" text-anchor="middle" x="658.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 s latency toxic</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M379.41,-113.5C415.14,-97.92 467.71,-75.87 514.7,-59.54 534.45,-52.68 556.02,-46.05 576.27,-40.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="576.79,-42.97 583.71,-38.07 575.25,-37.58 576.79,-42.97"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M432.45,-60.08C432.45,-60.08 239.1,-60.08 239.1,-60.08 233.1,-60.08 227.1,-54.08 227.1,-48.08 227.1,-48.08 227.1,-35 227.1,-35 227.1,-29 233.1,-23 239.1,-23 239.1,-23 432.45,-23 432.45,-23 438.45,-23 444.45,-29 444.45,-35 444.45,-35 444.45,-48.08 444.45,-48.08 444.45,-54.08 438.45,-60.08 432.45,-60.08"/>
+<text xml:space="preserve" text-anchor="middle" x="335.77" y="-42.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">chaos runner (sync httpx)</text>
+<text xml:space="preserve" text-anchor="middle" x="335.77" y="-29.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">add/remove toxics, undo in finally</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M444.95,-58.06C470.01,-61.89 496.99,-66.01 523.03,-69.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="522.36,-72.72 530.7,-71.16 523.21,-67.18 522.36,-72.72"/>
+<text xml:space="preserve" text-anchor="middle" x="479.57" y="-66.84" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> control </text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M374.17,-60.68C409.64,-78.28 464.8,-104.19 514.7,-121.54 530.1,-126.89 546.68,-131.81 562.91,-136.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="561.96,-138.83 570.41,-138.16 563.39,-133.41 561.96,-138.83"/>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M415.89,-22.37C430.62,-19.53 445.94,-17.05 460.45,-15.54 491.91,-12.27 526.34,-11.75 557.5,-12.42"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="557.04,-15.21 565.11,-12.62 557.19,-9.61 557.04,-15.21"/>
+</g>
+</g>
+</svg>

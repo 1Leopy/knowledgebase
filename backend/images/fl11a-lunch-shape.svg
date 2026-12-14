@@ -1,0 +1,39 @@
+<svg role="img" width="932pt" height="73pt"
+ viewBox="0.00 0.00 932.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The lunch rush generator shape: visits a second rise from zero to forty over ten minutes, hold at forty for twenty minutes, and fall to zero over five, for sixty six thousand visits in all, peaking at ten orders a second because one visit in four orders, with about four hundred eighty visits in flight at the peak so the generator pre-allocates five hundred threads.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 913.65,-55.08 913.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M167.85,-37.08C167.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 167.85,0 167.85,0 173.85,0 179.85,-6 179.85,-12 179.85,-12 179.85,-25.08 179.85,-25.08 179.85,-31.08 173.85,-37.08 167.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="89.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 &#45;&gt; 40 visits/s over 10 min</text>
+<text xml:space="preserve" text-anchor="middle" x="89.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">about 12000 visits</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M414.95,-37.08C414.95,-37.08 223.85,-37.08 223.85,-37.08 217.85,-37.08 211.85,-31.08 211.85,-25.08 211.85,-25.08 211.85,-12 211.85,-12 211.85,-6 217.85,0 223.85,0 223.85,0 414.95,0 414.95,0 420.95,0 426.95,-6 426.95,-12 426.95,-12 426.95,-25.08 426.95,-25.08 426.95,-31.08 420.95,-37.08 414.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="319.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">40/s for 20 min</text>
+<text xml:space="preserve" text-anchor="middle" x="319.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">48000 visits; 10 orders/s at peak</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M180.18,-18.54C187.35,-18.54 194.67,-18.54 201.99,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="201.76,-21.34 209.76,-18.54 201.76,-15.74 201.76,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M575.05,-37.08C575.05,-37.08 470.95,-37.08 470.95,-37.08 464.95,-37.08 458.95,-31.08 458.95,-25.08 458.95,-25.08 458.95,-12 458.95,-12 458.95,-6 464.95,0 470.95,0 470.95,0 575.05,0 575.05,0 581.05,0 587.05,-6 587.05,-12 587.05,-12 587.05,-25.08 587.05,-25.08 587.05,-31.08 581.05,-37.08 575.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="523" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">40 &#45;&gt; 0 over 5 min</text>
+<text xml:space="preserve" text-anchor="middle" x="523" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">about 6000 visits</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M427.4,-18.54C434.65,-18.54 441.87,-18.54 448.89,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="448.81,-21.34 456.81,-18.54 448.81,-15.74 448.81,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M883.65,-37.08C883.65,-37.08 631.05,-37.08 631.05,-37.08 625.05,-37.08 619.05,-31.08 619.05,-25.08 619.05,-25.08 619.05,-12 619.05,-12 619.05,-6 625.05,0 631.05,0 631.05,0 883.65,0 883.65,0 889.65,0 895.65,-6 895.65,-12 895.65,-12 895.65,-25.08 895.65,-25.08 895.65,-31.08 889.65,-37.08 883.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="757.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">66000 visits; in flight 40 x 12 s = about 480</text>
+<text xml:space="preserve" text-anchor="middle" x="757.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">hence 500 pre&#45;allocated generator threads</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M587.49,-18.54C594.39,-18.54 601.6,-18.54 608.99,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="608.93,-21.34 616.93,-18.54 608.93,-15.74 608.93,-21.34"/>
+</g>
+</g>
+</svg>

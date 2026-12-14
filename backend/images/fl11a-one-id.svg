@@ -1,0 +1,48 @@
+<svg role="img" width="1147pt" height="73pt"
+ viewBox="0.00 0.00 1147.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One request id crosses five hops of Bayo payment story: it arrives on the webhook as the X-Request-Id header, is stored as the correlation id in the outbox row, travels in the event envelope through the orders stream, is logged by notifications, and goes back to the API in gRPC metadata, so one search for that id finds every line.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1128.5,-55.08 1128.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M162.6,-37.08C162.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 162.6,0 162.6,0 168.6,0 174.6,-6 174.6,-12 174.6,-12 174.6,-25.08 174.6,-25.08 174.6,-31.08 168.6,-37.08 162.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="87.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">webhook arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="87.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">X&#45;Request&#45;Id header 9f1c</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M428.45,-37.08C428.45,-37.08 218.6,-37.08 218.6,-37.08 212.6,-37.08 206.6,-31.08 206.6,-25.08 206.6,-25.08 206.6,-12 206.6,-12 206.6,-6 212.6,0 218.6,0 218.6,0 428.45,0 428.45,0 434.45,0 440.45,-6 440.45,-12 440.45,-12 440.45,-25.08 440.45,-25.08 440.45,-31.08 434.45,-37.08 428.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="323.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">outbox row</text>
+<text xml:space="preserve" text-anchor="middle" x="323.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">correlationId 9f1c, same transaction</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M175.18,-18.54C182.32,-18.54 189.63,-18.54 196.97,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="196.78,-21.34 204.78,-18.54 196.78,-15.74 196.78,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M628.3,-37.08C628.3,-37.08 484.45,-37.08 484.45,-37.08 478.45,-37.08 472.45,-31.08 472.45,-25.08 472.45,-25.08 472.45,-12 472.45,-12 472.45,-6 478.45,0 484.45,0 484.45,0 628.3,0 628.3,0 634.3,0 640.3,-6 640.3,-12 640.3,-12 640.3,-25.08 640.3,-25.08 640.3,-31.08 634.3,-37.08 628.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="556.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">relay publishes envelope</text>
+<text xml:space="preserve" text-anchor="middle" x="556.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stream events:orders</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M440.96,-18.54C448.29,-18.54 455.61,-18.54 462.81,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="462.34,-21.34 470.34,-18.54 462.34,-15.74 462.34,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M891.9,-37.08C891.9,-37.08 684.3,-37.08 684.3,-37.08 678.3,-37.08 672.3,-31.08 672.3,-25.08 672.3,-25.08 672.3,-12 672.3,-12 672.3,-6 678.3,0 684.3,0 684.3,0 891.9,0 891.9,0 897.9,0 903.9,-6 903.9,-12 903.9,-12 903.9,-25.08 903.9,-25.08 903.9,-31.08 897.9,-37.08 891.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="788.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">notifications handles</text>
+<text xml:space="preserve" text-anchor="middle" x="788.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logs and gRPC metadata carry 9f1c</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M640.64,-18.54C647.77,-18.54 655.08,-18.54 662.44,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="662.27,-21.34 670.27,-18.54 662.27,-15.74 662.27,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1098.5,-37.08C1098.5,-37.08 947.9,-37.08 947.9,-37.08 941.9,-37.08 935.9,-31.08 935.9,-25.08 935.9,-25.08 935.9,-12 935.9,-12 935.9,-6 941.9,0 947.9,0 947.9,0 1098.5,0 1098.5,0 1104.5,0 1110.5,-6 1110.5,-12 1110.5,-12 1110.5,-25.08 1110.5,-25.08 1110.5,-31.08 1104.5,-37.08 1098.5,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1023.2" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">API answers the call back</text>
+<text xml:space="preserve" text-anchor="middle" x="1023.2" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same id in its logs</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M904.28,-18.54C911.62,-18.54 918.97,-18.54 926.21,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="925.79,-21.34 933.79,-18.54 925.79,-15.74 925.79,-21.34"/>
+</g>
+</g>
+</svg>
