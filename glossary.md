@@ -125,6 +125,7 @@ everywhere at once.
 | **NTFS** | new technology file system |
 | **ODE** | ordinary differential equation |
 | **OLTP** | online transaction processing: short, frequent writes and reads against live data |
+| **ORC** | Optimized Row Columnar, a columnar file format (stripes of row groups, columns within) for analytic data |
 | **ORM** | object-relational mapping |
 | **OS** | operating system |
 | **PB** | proportional band: PB = 100/Kp percent, the same knob as Kp turned upside down |
@@ -167,6 +168,7 @@ everywhere at once.
 | **TCP** | transmission control protocol |
 | **TLB** | translation lookaside buffer |
 | **TLS** | transport layer security |
+| **TOAST** | The Oversized-Attribute Storage Technique: PostgreSQL compresses large values or stores them out of line in chunks |
 | **TSP** | travelling salesman problem |
 | **TTL** | time to live |
 | **TUN** | a virtual network interface carrying IP packets |
