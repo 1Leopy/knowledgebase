@@ -27,6 +27,7 @@ everywhere at once.
 | **AI** | artificial intelligence |
 | **ALU** | arithmetic logic unit |
 | **AMQP** | Advanced Message Queuing Protocol, the protocol RabbitMQ speaks |
+| **AOP** | aspect-oriented programming, adding behaviour such as transactions around methods without editing them |
 | **API** | application programming interface |
 | **ARP** | address resolution protocol |
 | **ASCII** | American standard code for information interchange |
@@ -54,6 +55,7 @@ everywhere at once.
 | **DDL** | data definition language: the SQL statements that create or change tables and other objects |
 | **DFS** | depth-first search |
 | **DHCP** | dynamic host configuration protocol |
+| **DI** | dependency injection, handing a class its dependencies instead of letting it create them |
 | **DMA** | direct memory access |
 | **DNS** | domain name system |
 | **DOM** | document object model |
@@ -81,9 +83,13 @@ everywhere at once.
 | **ICMP** | internet control message protocol |
 | **IDE** | integrated development environment |
 | **IIR** | infinite impulse response |
+| **IO** | input/output: reading, writing and moving data |
 | **IP** | internet protocol |
 | **ISA** | instruction set architecture |
+| **JDBC** | Java Database Connectivity |
+| **JDK** | Java development kit |
 | **JIT** | just-in-time compilation |
+| **JPA** | Jakarta Persistence API, Java's standard interface for ORMs such as Hibernate |
 | **JSON** | JavaScript object notation |
 | **JVM** | Java virtual machine |
 | **JWT** | JSON web token |
@@ -94,6 +100,7 @@ everywhere at once.
 | **LLM** | large language model |
 | **LRU** | least recently used |
 | **LTI** | linear time-invariant |
+| **LTS** | long-term support, a release kept patched for years rather than months |
 | **LZ77** | Lempel-Ziv 1977, the sliding-window compression algorithm |
 | **MDN** | MDN Web Docs (originally Mozilla Developer Network), the standard free reference for HTML, CSS and JavaScript |
 | **ML** | machine learning |
@@ -130,6 +137,7 @@ everywhere at once.
 | **SCC** | strongly connected component |
 | **SCCs** | strongly connected components |
 | **SDK** | software development kit |
+| **SDKMAN** | a version manager for software development kits, used here to install a JDK |
 | **SIMD** | single instruction, multiple data |
 | **SPI** | serial peripheral interface |
 | **SQL** | structured query language |
