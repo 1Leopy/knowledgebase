@@ -36,7 +36,8 @@ NOT_ACRONYMS = {"ID", "C11", "C17", "C23", "C99", "ASP", "NET", "OK", "II", "NVI
                 "PROCESS", "DECIDE", "BATCH", "SEPARATE", "ASSIGN", "RECORD",
                 "ENTITY", "RESOURCE", "VARIABLE", "EXPO", "UNIF", "NORM", "TRIA", "DISC", "NQ", "MN", "MX",
                 # cryptarithm puzzle words (SEND + MORE = MONEY and kin) are the puzzle's words, not abbreviations
-                "AB", "APPLE", "BAD", "BAR", "BEER", "BOMB", "CAR", "CURB", "DAM", "EAT", "RAY", "RYE", "THAT"}
+                "AB", "APPLE", "BAD", "BAR", "BEER", "BOMB", "CAR", "CURB", "DAM", "EAT", "RAY", "RYE", "THAT",
+                "IS"}  # the English word and SQL IS NULL, not an acronym
 
 
 def lessons_from_courses() -> list[pathlib.Path]:

@@ -29,6 +29,7 @@ everywhere at once.
 | **AMQP** | Advanced Message Queuing Protocol, the protocol RabbitMQ speaks |
 | **AOP** | aspect-oriented programming, adding behaviour such as transactions around methods without editing them |
 | **API** | application programming interface |
+| **ARIES** | Algorithm for Recovery and Isolation Exploiting Semantics, the write-ahead-log recovery method in lesson 10 |
 | **ARP** | address resolution protocol |
 | **ASCII** | American standard code for information interchange |
 | **AST** | abstract syntax tree |
@@ -40,6 +41,7 @@ everywhere at once.
 | **BLAS** | basic linear algebra subprograms |
 | **BST** | binary search tree |
 | **BVH** | bounding volume hierarchy |
+| **CAP** | consistency, availability and partition tolerance: under a network partition a distributed system must give up consistency or availability |
 | **CDN** | content delivery network |
 | **CI** | continuous integration |
 | **CLI** | command-line interface |
@@ -47,6 +49,7 @@ everywhere at once.
 | **CMS** | content management system |
 | **CORS** | cross-origin resource sharing |
 | **CPU** | central processing unit |
+| **CQL** | Cassandra Query Language, Cassandra's SQL-like language |
 | **CRC** | cyclic redundancy check |
 | **CRUD** | create, read, update, delete |
 | **CSRF** | cross-site request forgery |
@@ -67,16 +70,19 @@ everywhere at once.
 | **DWARF** | the debugging data format that accompanies ELF binaries |
 | **ELF** | executable and linkable format |
 | **ETA** | estimated time of arrival: here, how many minutes until the rider reaches the kitchen |
+| **ETL** | extract, transform, load: move data out of a source, reshape it, and load it into a store |
 | **FDM** | finite difference method |
 | **FEM** | finite element method |
 | **FFT** | fast Fourier transform |
 | **FIFO** | first in, first out |
 | **FIN** | finish, the TCP flag that begins a connection teardown |
 | **FIR** | finite impulse response |
+| **FTL** | flash translation layer, the SSD firmware that maps logical blocks to physical flash pages |
 | **GC** | garbage collection |
 | **GLSL** | OpenGL Shading Language, the language GPU shader programs are written in |
 | **GPT** | generative pre-trained transformer |
 | **GPU** | graphics processing unit |
+| **HTAP** | hybrid transactional and analytical processing: one store for both row writes and analytic scans |
 | **HTML** | hypertext markup language |
 | **HTTP** | hypertext transfer protocol |
 | **HTTPS** | hypertext transfer protocol secure |
@@ -84,8 +90,10 @@ everywhere at once.
 | **IDE** | integrated development environment |
 | **IIR** | infinite impulse response |
 | **IO** | input/output: reading, writing and moving data |
+| **IOPS** | input/output operations per second, how many reads or writes a disk sustains |
 | **IP** | internet protocol |
 | **ISA** | instruction set architecture |
+| **ISBN** | International Standard Book Number, the everywhere-unique book identifier |
 | **JDBC** | Java Database Connectivity |
 | **JDK** | Java development kit |
 | **JIT** | just-in-time compilation |
@@ -95,9 +103,11 @@ everywhere at once.
 | **JWT** | JSON web token |
 | **KB** | kilobyte |
 | **KV** | key-value |
+| **LALR** | lookahead LR, a parser-generation method that is fast and small (SQL parsers are usually LALR) |
 | **LAPACK** | linear algebra package |
 | **LIFO** | last in, first out |
 | **LLM** | large language model |
+| **LLVM** | compiler infrastructure (originally Low Level Virtual Machine) that database engines build query compilers on |
 | **LRU** | least recently used |
 | **LTI** | linear time-invariant |
 | **LTS** | long-term support, a release kept patched for years rather than months |
@@ -114,6 +124,7 @@ everywhere at once.
 | **NP** | nondeterministic polynomial time |
 | **NTFS** | new technology file system |
 | **ODE** | ordinary differential equation |
+| **OLTP** | online transaction processing: short, frequent writes and reads against live data |
 | **ORM** | object-relational mapping |
 | **OS** | operating system |
 | **PB** | proportional band: PB = 100/Kp percent, the same knob as Kp turned upside down |
@@ -122,6 +133,7 @@ everywhere at once.
 | **PEM** | privacy-enhanced mail, the text format for keys and certificates that starts with -----BEGIN |
 | **PID** | proportional-integral-derivative |
 | **PIE** | position-independent executable |
+| **PITR** | point-in-time recovery: restore a backup, then replay logs up to a chosen moment |
 | **PPM** | portable pixmap, a plain-text image format |
 | **PWM** | pulse-width modulation |
 | **RAG** | retrieval-augmented generation |
@@ -132,8 +144,11 @@ everywhere at once.
 | **RGB** | red, green, blue |
 | **RK4** | Runge-Kutta 4, a fourth-order ODE integrator |
 | **RPC** | remote procedure call |
+| **RPO** | recovery point objective: how much committed data a failure may lose, measured as a time |
 | **RST** | reset, the TCP flag that aborts a connection |
+| **RTO** | recovery time objective: how long restoring service may take after a failure |
 | **RTOS** | real-time operating system |
+| **RUM** | read-update-memory: the conjecture that a storage design trades read cost, update cost and memory against each other |
 | **SCC** | strongly connected component |
 | **SCCs** | strongly connected components |
 | **SDK** | software development kit |
@@ -144,9 +159,11 @@ everywhere at once.
 | **SRAM** | static random-access memory |
 | **SSD** | solid-state drive |
 | **SSH** | secure shell |
+| **STONITH** | shoot the other node in the head: forcibly stop a node before promoting its replacement (fencing) |
 | **SVD** | singular value decomposition |
 | **SYN** | synchronise, the TCP flag that opens a connection |
 | **TAP** | a virtual network interface carrying Ethernet frames |
+| **TB** | terabyte, about 10^12 bytes (1024^4 bytes in the binary sense) |
 | **TCP** | transmission control protocol |
 | **TLB** | translation lookaside buffer |
 | **TLS** | transport layer security |
@@ -165,6 +182,7 @@ everywhere at once.
 | **XOR** | exclusive or |
 | **XSS** | cross-site scripting |
 | **YAML** | YAML Ain't Markup Language (a data format, JSON's readable cousin) |
+| **ZFS** | Zettabyte File System, a copy-on-write filesystem with checksums and snapshots |
 | **ZOH** | zero-order hold |
 
 ## Deliberately not expanded
