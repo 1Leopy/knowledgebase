@@ -4,7 +4,7 @@ id: 86a01ae5-0e15-4957-ae6e-14fe7235350c
 
 # MVCC and Concurrency Control
 
-Concurrency control is how a database lets many people read and change data at the same time without mixing up each other's work. MVCC is the common method: the database keeps more than one version of a row, so readers see a steady picture while writers make changes. It is why thousands of people can use the same app at once without seeing half-finished updates.
+Lesson 08 named the isolation levels — so how does a database actually show each transaction its own steady picture while others write?
 
 ## Before you start
 <!-- bite: da26d241-e75b-4651-b081-948bf5033d11 -->
@@ -24,10 +24,22 @@ After this lesson you will be able to:
 
 **Study route:** sections 1–4 explain versions and snapshots. Stop at the predictions in sections 5, 6 and 8 and try them before reading on. Section 10 is the lab.
 
+## What MVCC is
+<!-- bite: 5531544b-427a-4f6d-887c-f944e540ce1d -->
+
+Concurrency control is how a database lets many people read and change data at the same time without mixing up each other's work. MVCC is the common method: the database keeps more than one version of a row, so readers see a steady picture while writers make changes. It is why thousands of people can use the same app at once without seeing half-finished updates.
+
+![A timeline of three snapshots reading one row: a snapshot at transaction 150 sees balance 100, a snapshot at 250 sees balance 90, and a snapshot at 350 sees balance 80, all while newer versions exist.](../images/db-09-snapshots.svg)
+
 ## Think of it like this
 <!-- bite: a035c5ae-f8ea-4176-a624-3bda773d3ddf -->
 
 A class notice board has one sheet per pupil. Instead of rubbing out and rewriting a sheet, the teacher pins a new one on top, marked with the time, and leaves the old one underneath. Anyone who started reading at 9:00 keeps reading the sheets as they were at 9:00, even if new ones go up at 9:05, so nobody has to wait for the teacher to finish, and the teacher doesn't wait for the readers. At the end of the day a caretaker takes down the old sheets nobody is still reading.
+
+## Where the analogy stops working
+<!-- bite: 0d68792b-67a4-474c-9d6b-b32f25ad4331 -->
+
+On a notice board the pile of old sheets is visible. In PostgreSQL the old versions build up silently inside the table, and one forgotten reader can stop the caretaker (`VACUUM`) from removing any of them, anywhere.
 
 **Where the analogy stops working.** On a notice board you'd notice the pile getting thick. In PostgreSQL, the old versions build up silently inside the table's pages, and if one reader never finishes, say a forgotten open transaction, the caretaker may take down *nothing*, anywhere in the database, until that reader leaves.
 
@@ -45,6 +57,11 @@ The shop's nightly report reads every order for twenty minutes. Meanwhile, custo
 4. **Dead tuple**: This is a row version that no current or future snapshot can see any more. It still takes up space until it's cleaned up.
 5. **`VACUUM`**: This is PostgreSQL's clean-up: it removes dead tuples so their space can be reused, updates the visibility map, and freezes old transaction IDs.
 6. **`ctid`**: This is a row version's physical address in PostgreSQL: (page number, position on the page).
+## More terms used in this lesson
+<!-- bite: bed7a434-5145-4767-b2e8-b05e0138b43b -->
+
+Four more terms the locking and clean-up sections use:
+
 7. **HOT update**: This stands for heap-only tuple. It's an update where no indexed column changed and the new version fits on the same page, so the indexes don't need new entries.
 8. **Pruning**: This is PostgreSQL removing dead versions from a page during an ordinary read or write of that page, without waiting for `VACUUM`.
 9. **Deadlock**: This is two or more transactions each waiting for a lock another one holds, so none can ever continue.
@@ -63,6 +80,11 @@ The shop's nightly report reads every order for twenty minutes. Meanwhile, custo
 > **Readers never block writers. Writers never block readers.**
 >
 > **Writers still block writers** on the same row; that part is unavoidable.
+
+## The lab version of the rule
+<!-- bite: f3f20692-9d24-47a1-84ee-d440be22a8e8 -->
+
+The blockquote above is the whole idea in one line. The lab paragraph that follows runs it on a real PostgreSQL: a reader at 100 while a writer commits 50, and writers still blocking writers on the same row.
 
 In the lab, session A opens a Repeatable Read transaction and reads a balance of 100. Session B, with a 100 ms lock timeout so any wait would fail, updates the balance to 50 and finishes at once. A reads again: still 100. A commits and reads: 50. But when A holds an uncommitted update on row 1, B's update of row 1 fails its lock timeout, while B's update of row 2 goes straight through.
 
@@ -90,9 +112,35 @@ In the lab, session A opens a Repeatable Read transaction and reads a balance of
  version C: xmin=300, xmax=null  balance=80    ← current
 ```
 
+## One snapshot, one version
+<!-- bite: e8ef41a3-e4c2-4c0b-a1b7-425293f500d7 -->
+
+The visibility rule in words: a version is visible when its creator had committed by your snapshot and its replacer had not. The worked example next applies that rule three times.
+
 **A transaction whose snapshot was taken when 200 was the latest committed transaction sees version B**, whatever has happened since. **That's a consistent snapshot with no locks taken.**
 
+## Looking at versions directly
+<!-- bite: f96e871c-80a2-46e1-85dc-2aec0ea5e1b6 -->
+
+The lab paragraph below inspects the hidden columns and counts versions on a page. It is the same chain, seen through pageinspect instead of the table above.
+
 The lab looks at this directly. Every row exposes the hidden columns `xmin` and `ctid`, and the `pageinspect` extension shows every version stored on a page. After an update, the row has a new `xmin` and a new `ctid`: a new version, in a new place. While another session's snapshot still needs the old version, the page holds **one more version than before**. Once that snapshot ends and `VACUUM` runs, the count is back to where it started.
+
+## Worked example 1: three snapshots, three balances
+<!-- bite: 66aa3a1b-113e-475a-95d0-15327e4463f7 -->
+
+**Formula.** A version is visible to a snapshot when $xmin \leq \text{snapshot} < xmax$ (with an empty xmax meaning current).
+
+**Knowns:** one row, three versions. A: created by 100, replaced by 200, balance 100. B: created by 200, replaced by 300, balance 90. C: created by 300, current, balance 80. Snapshots taken at 150, 250 and 350.
+
+**Want:** the balance each snapshot sees $= ?$
+
+## Worked example 1 continued: three snapshots, three balances
+<!-- bite: b5d8aac8-bb30-4160-87aa-0b71200273fb -->
+
+**Put in the values:** snapshot 150: version A ($100 \leq 150 < 200$) is visible — **100**. Snapshot 250: version B ($200 \leq 250 < 300$) — **90**. Snapshot 350: version C ($300 \leq 350$, no xmax) — **80**. No locks were taken by any reader; the snapshot alone picks the version. Writers still block writers on the same row, because two new versions cannot both replace the same current one.
+
+![A table of one row's three versions: version A created by transaction 100 and replaced by 200 holds balance 100, version B created by 200 and replaced by 300 holds 90, and version C created by 300 holds 80 as the current version.](../images/db-09-version-chain.svg)
 
 ## 4. PostgreSQL and InnoDB
 <!-- bite: 0a229a73-fe74-45e6-aa03-11046e8576d1 -->
@@ -107,6 +155,11 @@ The lab looks at this directly. Every row exposes the hidden columns `xmin` and 
 | Clean-up | **`VACUUM`** | the purge thread |
 | Indexes on update | **every index gets a new entry** (unless HOT) | **only the affected indexes** |
 
+## The consequences of where old versions live
+<!-- bite: 4d6e5919-9f70-4461-87cc-b717912bd48b -->
+
+PostgreSQL keeps old versions in the table; InnoDB keeps them in an undo log. Every operational difference in the list below follows from that one placement decision.
+
 **The consequences:**
 
 - **PostgreSQL updates can be expensive.** A new row version has a new address, so **every index needs an entry pointing to it**, even indexes on columns that didn't change. **HOT updates avoid this** when no indexed column changed *and* the new version fits on the same page, which is why a lower fill factor (leaving free space in each page) helps update-heavy tables → [[databases/03-storage-and-page-layout|fill factor]].
@@ -114,6 +167,11 @@ The lab looks at this directly. Every row exposes the hidden columns `xmin` and 
 - **InnoDB's long-running transactions bloat the undo log instead**, and reading very old versions gets slower as more undo records must be applied.
 
 **Neither is strictly better.** They're different trades, and knowing which engine you're on tells you which operational problem to expect.
+
+## Predict: index entries after a HOT and a non-HOT update
+<!-- bite: 11bf9a93-04ae-4046-af83-2f83ea7a11ef -->
+
+Row 1 is updated twice — first a non-indexed column, then the indexed email column. Predict the primary-key entry count after each; the details block is the lab's answer.
 
 **Predict before reading on.** A table has a primary key on `id` and an index on `email`, and was created with `fillfactor = 90`. Row 1 is updated twice: first its `balance` (not indexed), then its `email`. How many entries for row 1 does the *primary key* index hold after each update?
 
@@ -123,6 +181,22 @@ The lab looks at this directly. Every row exposes the hidden columns `xmin` and 
 After the `balance` update: still **1**. It was a HOT update: no indexed column changed and the new version fit on the page, so no index was touched, and PostgreSQL follows a chain from the old version to the new one. After the `email` update: **2**. Changing an indexed column means a non-HOT update, and then *every* index gets an entry for the new version, including the primary key, whose value didn't change. The lab counts the entries with `pageinspect`'s `bt_page_items`.
 
 </details>
+
+## Worked example 2: counting index entries through two updates
+<!-- bite: e7062324-9e85-4293-b2e4-975a5eddac03 -->
+
+**Formula.** A HOT update (no indexed column changed, room on the same page) adds no index entries; a non-HOT update adds one entry to every index, including indexes whose columns did not change.
+
+**Knowns:** row 1 starts with 1 primary-key entry under a table with indexes on id and email. Update 1 changes balance only (HOT). Update 2 changes email. Update 3 changes email again.
+
+**Want:** primary-key entries after each update $= ?$
+
+## Worked example 2 continued: counting index entries through two updates
+<!-- bite: 87d9e28d-261e-40b2-b8df-8fcf1104e2f0 -->
+
+**Put in the values:** start **1**. After the HOT balance update: still **1** — the new version chains from the old one on the same page, so the existing entry still reaches it. After the email update (non-HOT, new physical address): **2**. After the second email update: **3**. The entries grow by one per non-HOT update, which is why updating an indexed column on a hot row is expensive even when the index it touches seems unrelated.
+
+![A table counting primary-key index entries for row 1: 1 at the start, 1 after a HOT balance update, 2 after an email update, and 3 after a second email update, because each non-HOT update adds an entry to every index.](../images/db-09-index-entries.svg)
 
 ## 5. `VACUUM`, and what stops it
 <!-- bite: 7f1e2fc7-6e55-4f61-9740-0e8f89612c22 -->
@@ -134,7 +208,17 @@ After the `balance` update: still **1**. It was a HOT update: no indexed column 
 3. **Updates statistics**, with `ANALYZE`.
 4. **Freezes old transaction IDs**, and this one is critical (section 6).
 
+## Pruning: the opportunistic half of clean-up
+<!-- bite: 7114e390-546d-4761-bc8a-c31a2998b727 -->
+
+`VACUUM` is the guarantee, but a page being read or written may shed dead versions nobody can see on the spot. It is opportunistic, and only `VACUUM` promises it.
+
 Dead versions can also disappear sooner: when a page is nearly full, an ordinary read or write of it may **prune** dead versions that no snapshot can see. It's opportunistic, and only `VACUUM` guarantees it.
+
+## Predict: what one idle snapshot does to `VACUUM`
+<!-- bite: 7e0b34e1-70a7-479d-a834-eef5cc7d8491 -->
+
+Session A has touched no table at all. Session B updates 1,000 rows and vacuums. Predict the dead count that survives; the details block follows.
 
 **Predict before reading on.** Session A opens a Repeatable Read transaction and runs `SELECT 1`, touching no table at all. Session B updates all 1,000 rows of `accounts`, then runs `VACUUM accounts`. How many dead versions does `VACUUM` leave?
 
@@ -145,6 +229,11 @@ Dead versions can also disappear sooner: when a page is nearly full, an ordinary
 
 </details>
 
+## What blocks vacuum
+<!-- bite: 4e066a21-9107-4247-ad73-b83f2e6994b4 -->
+
+Any open snapshot blocks it, whatever that snapshot has read. The list below is the cast of usual suspects, from long transactions to abandoned replication slots.
+
 **What blocks vacuum:**
 
 - **A long-running transaction**, whatever it reads.
@@ -153,6 +242,22 @@ Dead versions can also disappear sooner: when a page is nearly full, an ordinary
 - **Long queries on replicas** with `hot_standby_feedback = on`.
 
 **Autovacuum** runs vacuum automatically, triggered by the fraction of rows changed. **The defaults are conservative for large tables**: 20% of a billion-row table is 200 million dead rows before it starts. **Tune `autovacuum_vacuum_scale_factor` down for big tables**, or set per-table thresholds. **Monitor** `pg_stat_user_tables` for `n_dead_tup` and `last_autovacuum`, and `pg_stat_activity` for long transactions.
+
+## Worked example 3: 250 dead versions, kept and then freed
+<!-- bite: 286c9ad4-3bc4-410d-9d50-41960766ea7c -->
+
+**Formula.** Dead versions kept = versions no open snapshot can still need are removable; all others stay. Count = rows updated while the snapshot was open.
+
+**Knowns:** a snapshot opens (and reads nothing). Another session updates 250 rows. `VACUUM` runs. Then the snapshot commits and `VACUUM` runs again.
+
+**Want:** dead versions after each vacuum $= ?$
+
+## Worked example 3 continued: 250 dead versions, kept and then freed
+<!-- bite: c16b951d-99c0-4aed-8bcd-3eb5f0b73d05 -->
+
+**Put in the values:** after the first `VACUUM`, **250 dead versions remain** — the open snapshot might still read any of them, so PostgreSQL keeps every one, in every table, not just this one. After the snapshot ends and `VACUUM` runs again: **0**. The count is the whole database's problem, not the table's, which is why one forgotten `BEGIN` is the classic bloat story.
+
+![A bar chart of dead versions after updating 250 rows: 250 dead versions remain while a snapshot is still open, and 0 remain after the snapshot commits and vacuum runs.](../images/db-09-vacuum-block.svg)
 
 ## 6. Transaction ID wraparound
 <!-- bite: 8b38b1ba-9086-4dbe-a786-2f1fe0933da8 -->
@@ -164,6 +269,22 @@ Dead versions can also disappear sooner: when a page is nearly full, an ordinary
 > ERROR: database is not accepting commands that assign new transaction IDs to avoid wraparound data loss
 > ```
 > **This has taken down production systems**, famously Sentry in 2015 and Mailchimp's Mandrill in 2019. **It happens when autovacuum can't keep up or has been disabled.** **Monitor `age(datfrozenxid)`.** Modern versions handle it far better and the risk is lower, but the failure mode is worth knowing.
+
+## Worked example 4: how fast do transaction IDs wrap?
+<!-- bite: 73c9635f-f247-47b6-8273-95bc6d71a838 -->
+
+**Formula.** Wrap time $= 2^{32} / \text{transactions per second}$; IDs are compared inside a window of about $2^{31}$ either side, so rows must be frozen before their ID leaves that window.
+
+**Knowns:** 32-bit transaction IDs, so $2^{32} = 4{,}294{,}967{,}296$ IDs in total. The system commits 10,000 transactions per second.
+
+**Want:** time to exhaust the ID space $= ?$
+
+## Worked example 4 continued: how fast do transaction IDs wrap?
+<!-- bite: b652c39c-1551-445f-849d-2b2f8f61168f -->
+
+**Put in the values:** $4{,}294{,}967{,}296 / 10{,}000 = 429{,}497$ seconds $\approx \mathbf{119.3}$ **hours** — about 5 days of continuous committing. PostgreSQL refuses new writes as the window closes rather than let old rows turn invisible, which is why a healthy autovacuum (freezing before the window matters) is an availability requirement, not housekeeping.
+
+![A table of transaction ID wraparound quantities: 4,294,967,296 total 32-bit IDs, a comparison window of about 2,147,483,648, and a wrap time of 119.3 hours at 10,000 transactions per second.](../images/db-09-wraparound.svg)
 
 ## 7. Locking
 <!-- bite: 9fa707c5-bf9b-4827-8871-66d2579b3bf5 -->
@@ -216,6 +337,11 @@ T2: locks row B ─────────► wants row A
 
 **After waiting `deadlock_timeout` (1 second by default), PostgreSQL looks for a cycle in the graph of who is waiting for whom, and cancels one transaction**, the *deadlock victim*, with a `deadlock detected` error. The other gets its lock and continues. In the lab, exactly one of the two sessions gets `DeadlockDetected`. **This is a normal outcome, not a bug**, and the application must retry the victim's transaction.
 
+## Preventing the cycle
+<!-- bite: 54a8db64-46cc-4c1d-80c5-77e734901100 -->
+
+Deadlock detection picks a victim; prevention never forms the cycle. Consistent lock ordering is the structural fix, and the worked example next traces both shapes.
+
 **Prevention:**
 
 - **Lock rows in a consistent order.** If every transaction locks accounts in ascending ID order, **no cycle can form**: the second transaction simply waits its turn at the first row. In the lab, two sessions both running `SELECT … WHERE id IN (1, 2) ORDER BY id FOR UPDATE` never deadlock; the second just waits. This is the structural fix, worth enforcing as a convention.
@@ -223,7 +349,28 @@ T2: locks row B ─────────► wants row A
 - **Take the strongest lock first**, rather than upgrading a shared lock to an exclusive one mid-transaction, a classic deadlock source.
 - **Use `SELECT … FOR UPDATE` deliberately**, rather than relying on whatever order statements happen to lock rows in.
 
+## Debugging a deadlock after the fact
+<!-- bite: cd541e54-db45-45c7-bcc9-fbbc4016ec76 -->
+
+The database logs both statements of a detected deadlock, which usually makes the ordering fix obvious. Read the log pair before changing any code.
+
 **Debug them:** PostgreSQL logs both queries of a deadlock by default, and `SHOW ENGINE INNODB STATUS` shows the last one in MySQL. **The log tells you exactly which two statements conflicted**, which usually makes the ordering fix obvious.
+
+## Worked example 5: one cycle, and the ordering that cannot form it
+<!-- bite: 7b2d1075-428f-4aaf-a15d-94e276e83fbe -->
+
+**Formula.** A deadlock needs a cycle in the waits-for graph: T1 holds row 1 and wants row 2 while T2 holds row 2 and wants row 1.
+
+**Knowns:** two accounts, 1 and 2, and two transfers between them. First each transfer locks in the order its statements happen to mention the accounts (opposite orders). Then both lock in ascending id order.
+
+**Want:** waits and cycles in each shape $= ?$
+
+## Worked example 5 continued: one cycle, and the ordering that cannot form it
+<!-- bite: febfdf7d-3d57-4134-a639-a61fdcfec097 -->
+
+**Put in the values:** unordered, T1 holds 1 and waits for 2 while T2 holds 2 and waits for 1 — a **cycle of length 2**, and the database cancels one victim. Ordered, the second transfer reaches for row 1 first, finds it held, and simply **waits 1 time** (one wait, zero cycles) until the first transfer commits. Same locks, same rows; the order is the entire difference.
+
+![A diagram contrasting two locking shapes: unordered locking forms a waits-for cycle between transactions holding rows 1 and 2, while ordered locking has the second transaction wait its turn at row 1 with no cycle.](../images/db-09-deadlock.svg)
 
 ## 10. The lab: MVCC, looked at directly
 <!-- bite: 7e85529a-3534-45ec-8bb4-6957a9b863aa -->
@@ -242,14 +389,11 @@ import unittest
 import psycopg
 from psycopg import errors
 
-
 def connect() -> psycopg.Connection:
     return psycopg.connect(autocommit=True)  # every BEGIN and COMMIT below is explicit
 
-
 def value(conn: psycopg.Connection, sql: str, params=()) -> object:
     return conn.execute(sql, params).fetchone()[0]
-
 
 def wait_until_blocked(watcher: psycopg.Connection, pid: int) -> None:
     """Waits until the session with this backend pid is waiting for a lock: the moment to take the next step."""
@@ -258,7 +402,6 @@ def wait_until_blocked(watcher: psycopg.Connection, pid: int) -> None:
             return
         time.sleep(0.01)
     raise AssertionError(f"session {pid} never waited for a lock")
-
 
 class Mvcc(unittest.TestCase):
     def setUp(self):
@@ -406,7 +549,6 @@ class Mvcc(unittest.TestCase):
         self.a.execute("COMMIT")
         c.close()
 
-
 if __name__ == "__main__":
     unittest.main()
 ```
@@ -423,6 +565,14 @@ if __name__ == "__main__":
 5. **Treating deadlocks and serialization failures as bugs.** They're expected: retry.
 6. **Leaving autovacuum at its defaults for a billion-row table.** Hundreds of millions of dead rows build up before it starts.
 7. **Forgetting replication slots for replicas that no longer exist.** They hold back vacuum and fill the disk with log.
+
+## Limits: versions are not free
+<!-- bite: e9f8f90c-0249-40b9-b583-621d380582f7 -->
+
+- **Old versions cost space and scans.** Until `VACUUM` runs, indexes point at dead versions too, and reads pay to skip them.
+- **One snapshot gates the whole database.** Cleanup horizons are global: an idle reader in one corner blocks reclamation everywhere.
+- **HOT is conditional.** It needs no indexed column changed and room on the same page; a full page makes even a small update non-HOT.
+- **Writers still queue.** MVCC removes reader-writer blocking, not writer-writer blocking on the same row, and DDL lock queues remain a production hazard.
 
 ## Check your understanding
 <!-- bite: ee2cf0c6-cd6f-4b11-a8a0-67faed20b0c6 -->
@@ -488,6 +638,52 @@ Attempt these without the note, then compare your reasoning with the answers.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: e1a46700-e697-470a-877f-ded717229747 -->
+
+Work each one on paper first, then open the answer. Fresh numbers, same rules.
+
+1. <!-- q: exact id="f5560ef2" answer="200" -->
+   A row has version X created by transaction 50 (balance 200) and replaced by transaction 80, and version Y created by 80 with balance 150. What balance does a snapshot taken at transaction 70 see?
+
+   <details><summary>Answer</summary>
+
+   200. Snapshot 70 satisfies $50 \leq 70 < 80$, so version X is the visible one — worked example 1's rule with fresh transaction numbers.
+
+   </details>
+
+2. <!-- q: exact id="60534cf6" answer="239" sigfigs="3" -->
+   A system commits 5,000 transactions per second. After how many hours does it exhaust the $2^{32}$ transaction ID space? Give hours to three significant figures.
+
+   <details><summary>Answer</summary>
+
+   239 hours. $2^{32} = 4{,}294{,}967{,}296$ IDs at 5,000 per second is $858{,}993$ seconds, and $858{,}993 / 3600 \approx \mathbf{239}$ hours — worked example 4's division at half the rate.
+
+   </details>
+
+3. <!-- q: exact id="a220a1f3" answer="3" -->
+   Row 1 starts with 1 entry in its primary-key index. Update 1 changes a non-indexed column (a HOT update). Updates 2 and 3 each change the indexed email column. How many primary-key entries does row 1 have after update 3?
+
+   <details><summary>Answer</summary>
+
+   3. The HOT update adds none (still 1); each non-HOT update adds one entry to every index — **2**, then **3** — exactly worked example 2's count.
+
+   </details>
+
+4. <!-- q: mcq id="c2f273c5" -->
+   Two transfers both lock accounts 1 and 2 in ascending id order. What happens when the second transfer starts while the first is mid-transaction?
+
+   - [ ] A deadlock cycle opens and one is cancelled
+   - [x] The second simply waits at account 1; no cycle can form
+   - [ ] Both proceed by reading different versions
+   - [ ] The first is automatically rolled back
+
+   <details><summary>Answer</summary>
+
+   It waits at account 1. With one agreed order there is no way to hold 2 while wanting 1, so the waits-for graph stays acyclic — worked example 5's ordered shape.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 506a345a-c284-481a-8938-ffec4b71be37 -->
 
@@ -518,6 +714,8 @@ You can explain how versions and snapshots let readers and writers work without 
 
 ## Related
 <!-- bite: f85e100f-eb3b-40eb-9edb-b8b8a64a8cc0 -->
+
+- Previous: [[databases/08-transactions-and-acid/index|08 — Transactions and ACID]] — the guarantees this lesson implements.
 
 - [[databases/08-transactions-and-acid/index|Transactions and ACID]]: the guarantees this implements
 - [[databases/10-durability-and-recovery|Durability and recovery]]: the log underneath

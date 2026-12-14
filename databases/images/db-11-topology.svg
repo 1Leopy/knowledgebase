@@ -1,0 +1,38 @@
+<svg role="img" width="371pt" height="194pt"
+ viewBox="0.00 0.00 371.00 194.00" xmlns="http://www.w3.org/2000/svg">
+<title>One primary ships its WAL to replicas; readers can use the replicas</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 176)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-176 353.2,-176 353.2,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M146.85,-97C146.85,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 146.85,-61 146.85,-61 152.85,-61 158.85,-67 158.85,-73 158.85,-73 158.85,-85 158.85,-85 158.85,-91 152.85,-97 146.85,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="79.42" y="-73.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Primary: accepts writes</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M323.2,-158C323.2,-158 270.1,-158 270.1,-158 264.1,-158 258.1,-152 258.1,-146 258.1,-146 258.1,-134 258.1,-134 258.1,-128 264.1,-122 270.1,-122 270.1,-122 323.2,-122 323.2,-122 329.2,-122 335.2,-128 335.2,-134 335.2,-134 335.2,-146 335.2,-146 335.2,-152 329.2,-158 323.2,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="296.65" y="-134.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Replica 1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#374151" d="M146.17,-97.63C179.22,-107 218.51,-118.14 248.51,-126.64"/>
+<polygon fill="#374151" stroke="#374151" points="247.59,-129.29 256.05,-128.78 249.12,-123.9 247.59,-129.29"/>
+<text xml:space="preserve" text-anchor="middle" x="208.47" y="-124.44" font-family="Helvetica,Arial,sans-serif" font-size="11.00">WAL stream</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M323.2,-97C323.2,-97 270.1,-97 270.1,-97 264.1,-97 258.1,-91 258.1,-85 258.1,-85 258.1,-73 258.1,-73 258.1,-67 264.1,-61 270.1,-61 270.1,-61 323.2,-61 323.2,-61 329.2,-61 335.2,-67 335.2,-73 335.2,-73 335.2,-85 335.2,-85 335.2,-91 329.2,-97 323.2,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="296.65" y="-73.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Replica 2</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#374151" d="M159.34,-79C189.16,-79 222.14,-79 248.19,-79"/>
+<polygon fill="#374151" stroke="#374151" points="247.94,-81.8 255.94,-79 247.94,-76.2 247.94,-81.8"/>
+<text xml:space="preserve" text-anchor="middle" x="208.47" y="-79.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00">WAL stream</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M323.2,-36C323.2,-36 270.1,-36 270.1,-36 264.1,-36 258.1,-30 258.1,-24 258.1,-24 258.1,-12 258.1,-12 258.1,-6 264.1,0 270.1,0 270.1,0 323.2,0 323.2,0 329.2,0 335.2,-6 335.2,-12 335.2,-12 335.2,-24 335.2,-24 335.2,-30 329.2,-36 323.2,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="296.65" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Replica 3</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#374151" d="M146.17,-60.37C179.22,-51 218.51,-39.86 248.51,-31.36"/>
+<polygon fill="#374151" stroke="#374151" points="249.12,-34.1 256.05,-29.22 247.59,-28.71 249.12,-34.1"/>
+<text xml:space="preserve" text-anchor="middle" x="208.47" y="-51.13" font-family="Helvetica,Arial,sans-serif" font-size="11.00">WAL stream</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 208" width="680" height="208" role="img">
+<title>Seconds per day per query shape: sort pg_stat_statements by this, not by mean</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="340.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Seconds per day per query shape: sort pg_stat_statements by this, not by mean</text>
+<text x="220.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">A: 500 ms x 200 calls</text>
+<rect x="230.0" y="45.0" width="64.0" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="302.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">100 s</text>
+<text x="220.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">B: 3 ms x 100,000 calls</text>
+<rect x="230.0" y="87.0" width="192.0" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="430.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">300 s</text>
+<text x="220.0" y="146.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">C: 50 ms x 10,000 calls</text>
+<rect x="230.0" y="129.0" width="320.0" height="24.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="558.0" y="146.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">500 s</text>
+</svg>

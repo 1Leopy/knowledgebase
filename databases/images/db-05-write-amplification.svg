@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 166" width="680" height="166" role="img">
+<title>One 25-byte change in an 8 KB page: bytes written</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="340.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">One 25-byte change in an 8 KB page: bytes written</text>
+<text x="220.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Bytes changed</text>
+<rect x="230.0" y="45.0" width="2.0" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="240.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">25</text>
+<text x="220.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Whole page written</text>
+<rect x="230.0" y="87.0" width="320.0" height="24.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="558.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">8,000</text>
+</svg>

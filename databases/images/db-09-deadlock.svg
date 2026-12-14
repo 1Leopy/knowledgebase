@@ -1,0 +1,36 @@
+<svg role="img" width="459pt" height="159pt"
+ viewBox="0.00 0.00 459.00 159.00" xmlns="http://www.w3.org/2000/svg">
+<title>Unordered locking forms a cycle; ordered locking cannot</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 141.25)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-141.25 441.48,-141.25 441.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M187.35,-123.25C187.35,-123.25 24,-123.25 24,-123.25 18,-123.25 12,-117.25 12,-111.25 12,-111.25 12,-99.25 12,-99.25 12,-93.25 18,-87.25 24,-87.25 24,-87.25 187.35,-87.25 187.35,-87.25 193.35,-87.25 199.35,-93.25 199.35,-99.25 199.35,-99.25 199.35,-111.25 199.35,-111.25 199.35,-117.25 193.35,-123.25 187.35,-123.25"/>
+<text xml:space="preserve" text-anchor="middle" x="105.68" y="-99.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">T1 holds row 1, wants row 2</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M175.35,-36C175.35,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 175.35,0 175.35,0 181.35,0 187.35,-6 187.35,-12 187.35,-12 187.35,-24 187.35,-24 187.35,-30 181.35,-36 175.35,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="93.68" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">T2 holds row 2, wants row 1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#374151" d="M85.52,-86.88C80.33,-81.21 75.43,-74.49 72.68,-67.25 69.82,-59.76 71.39,-51.75 74.68,-44.44"/>
+<polygon fill="#374151" stroke="#374151" points="77.05,-45.95 78.45,-37.59 72.14,-43.25 77.05,-45.95"/>
+<text xml:space="preserve" text-anchor="middle" x="84.68" y="-56.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00">waits</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#374151" d="M96.14,-36.52C97.81,-48.4 100.06,-64.33 101.95,-77.76"/>
+<polygon fill="#374151" stroke="#374151" points="99.15,-77.97 103.04,-85.5 104.69,-77.19 99.15,-77.97"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M407.35,-123.25C407.35,-123.25 238,-123.25 238,-123.25 232,-123.25 226,-117.25 226,-111.25 226,-111.25 226,-99.25 226,-99.25 226,-93.25 232,-87.25 238,-87.25 238,-87.25 407.35,-87.25 407.35,-87.25 413.35,-87.25 419.35,-93.25 419.35,-99.25 419.35,-99.25 419.35,-111.25 419.35,-111.25 419.35,-117.25 413.35,-123.25 407.35,-123.25"/>
+<text xml:space="preserve" text-anchor="middle" x="322.68" y="-99.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ordered: both take row 1 first</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M411.48,-36C411.48,-36 233.88,-36 233.88,-36 227.88,-36 221.88,-30 221.88,-24 221.88,-24 221.88,-12 221.88,-12 221.88,-6 227.88,0 233.88,0 233.88,0 411.48,0 411.48,0 417.48,0 423.48,-6 423.48,-12 423.48,-12 423.48,-24 423.48,-24 423.48,-30 417.48,-36 411.48,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="322.68" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Second waits its turn, no cycle</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#374151" d="M322.68,-87C322.68,-75.17 322.68,-59.26 322.68,-45.79"/>
+<polygon fill="#374151" stroke="#374151" points="325.48,-46.03 322.68,-38.03 319.88,-46.03 325.48,-46.03"/>
+</g>
+</g>
+</svg>
