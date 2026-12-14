@@ -82,6 +82,7 @@ everywhere at once.
 | **GLSL** | OpenGL Shading Language, the language GPU shader programs are written in |
 | **GPT** | generative pre-trained transformer |
 | **GPU** | graphics processing unit |
+| **HBA** | host-based authentication, PostgreSQL's client-access rules in pg_hba.conf |
 | **HTAP** | hybrid transactional and analytical processing: one store for both row writes and analytic scans |
 | **HTML** | hypertext markup language |
 | **HTTP** | hypertext transfer protocol |
@@ -180,6 +181,7 @@ everywhere at once.
 | **USB** | universal serial bus |
 | **UTF** | unicode transformation format |
 | **UTC** | Coordinated Universal Time |
+| **VACUUM** | PostgreSQL's cleanup command, which reclaims space from dead rows (VACUUM FULL rewrites the whole table to shrink it) |
 | **VM** | virtual machine |
 | **XOR** | exclusive or |
 | **XSS** | cross-site scripting |
