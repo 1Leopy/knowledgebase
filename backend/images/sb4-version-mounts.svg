@@ -1,0 +1,44 @@
+<svg role="img" width="648pt" height="259pt"
+ viewBox="0.00 0.00 648.00 259.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three menu controller classes mount the same eight operations on one shared MenuService: /menu (the legacy alias), /v1/menu and /v2/menu, each presenting through its own view records. Orders are not versioned in this arc, so the one OrdersController keeps serving /orders unchanged</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 241.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-241.08 630.2,-241.08 630.2,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M242.85,-161.08C242.85,-161.08 32.25,-161.08 32.25,-161.08 26.25,-161.08 20.25,-155.08 20.25,-149.08 20.25,-149.08 20.25,-136 20.25,-136 20.25,-130 26.25,-124 32.25,-124 32.25,-124 242.85,-124 242.85,-124 248.85,-124 254.85,-130 254.85,-136 254.85,-136 254.85,-149.08 254.85,-149.08 254.85,-155.08 248.85,-161.08 242.85,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu (legacy alias)</text>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuController, v1 shape by default</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M600.2,-99.08C600.2,-99.08 319.1,-99.08 319.1,-99.08 313.1,-99.08 307.1,-93.08 307.1,-87.08 307.1,-87.08 307.1,-74 307.1,-74 307.1,-68 313.1,-62 319.1,-62 319.1,-62 600.2,-62 600.2,-62 606.2,-62 612.2,-68 612.2,-74 612.2,-74 612.2,-87.08 612.2,-87.08 612.2,-93.08 606.2,-99.08 600.2,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="459.65" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one MenuService, one repository, one database</text>
+<text xml:space="preserve" text-anchor="middle" x="459.65" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">versions differ only at the edge</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M237.2,-123.43C273.1,-116.48 313.86,-108.58 350.54,-101.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="350.96,-104.25 358.29,-99.98 349.9,-98.75 350.96,-104.25"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M220.73,-99.08C220.73,-99.08 54.38,-99.08 54.38,-99.08 48.38,-99.08 42.38,-93.08 42.38,-87.08 42.38,-87.08 42.38,-74 42.38,-74 42.38,-68 48.38,-62 54.38,-62 54.38,-62 220.73,-62 220.73,-62 226.73,-62 232.73,-68 232.73,-74 232.73,-74 232.73,-87.08 232.73,-87.08 232.73,-93.08 226.73,-99.08 220.73,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/v1/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuV1Controller, v1 shape</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M233.29,-80.54C253.46,-80.54 275.29,-80.54 297.16,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="297.01,-83.34 305.01,-80.54 297.01,-77.74 297.01,-83.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M220.73,-37.08C220.73,-37.08 54.38,-37.08 54.38,-37.08 48.38,-37.08 42.38,-31.08 42.38,-25.08 42.38,-25.08 42.38,-12 42.38,-12 42.38,-6 48.38,0 54.38,0 54.38,0 220.73,0 220.73,0 226.73,0 232.73,-6 232.73,-12 232.73,-12 232.73,-25.08 232.73,-25.08 232.73,-31.08 226.73,-37.08 220.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/v2/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuV2Controller, v2 shape</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M233.29,-36.89C270.16,-44.03 312.6,-52.25 350.64,-59.62"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="349.83,-62.31 358.22,-61.09 350.9,-56.82 349.83,-62.31"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M263.1,-223.08C263.1,-223.08 12,-223.08 12,-223.08 6,-223.08 0,-217.08 0,-211.08 0,-211.08 0,-198 0,-198 0,-192 6,-186 12,-186 12,-186 263.1,-186 263.1,-186 269.1,-186 275.1,-192 275.1,-198 275.1,-198 275.1,-211.08 275.1,-211.08 275.1,-217.08 269.1,-223.08 263.1,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/orders (unchanged)</text>
+<text xml:space="preserve" text-anchor="middle" x="137.55" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the one OrdersController, all six operations</text>
+</g>
+</g>
+</svg>

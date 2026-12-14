@@ -1,0 +1,30 @@
+<svg role="img" width="933pt" height="73pt"
+ viewBox="0.00 0.00 933.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Retiring v1: from 1 December 2026 every v1 and legacy answer carries Deprecation (@1796083200), Sunset (Tue, 01 Jun 2027 00:00:00 GMT) and Link headers, and the LogRequestsFilter access lines are counted per mount; from 1 June 2027, 182 days later, v1 answers 410 Gone with a problem pointing at the migration guide</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 914.8,-55.08 914.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M280.35,-37.08C280.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 280.35,0 280.35,0 286.35,0 292.35,-6 292.35,-12 292.35,-12 292.35,-25.08 292.35,-25.08 292.35,-31.08 286.35,-37.08 280.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="146.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Dec 2026: v1 deprecated</text>
+<text xml:space="preserve" text-anchor="middle" x="146.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Deprecation, Sunset, Link on every v1 answer</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M635.45,-37.08C635.45,-37.08 336.35,-37.08 336.35,-37.08 330.35,-37.08 324.35,-31.08 324.35,-25.08 324.35,-25.08 324.35,-12 324.35,-12 324.35,-6 330.35,0 336.35,0 336.35,0 635.45,0 635.45,0 641.45,0 647.45,-6 647.45,-12 647.45,-12 647.45,-25.08 647.45,-25.08 647.45,-31.08 641.45,-37.08 635.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="485.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">count v1 callers</text>
+<text xml:space="preserve" text-anchor="middle" x="485.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">grep the LogRequestsFilter access lines per mount</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M292.85,-18.54C300.07,-18.54 307.34,-18.54 314.62,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="314.33,-21.34 322.33,-18.54 314.33,-15.74 314.33,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M884.8,-37.08C884.8,-37.08 691.45,-37.08 691.45,-37.08 685.45,-37.08 679.45,-31.08 679.45,-25.08 679.45,-25.08 679.45,-12 679.45,-12 679.45,-6 685.45,0 691.45,0 691.45,0 884.8,0 884.8,0 890.8,0 896.8,-6 896.8,-12 896.8,-12 896.8,-25.08 896.8,-25.08 896.8,-31.08 890.8,-37.08 884.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="788.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Jun 2027 (182 days): v1 retired</text>
+<text xml:space="preserve" text-anchor="middle" x="788.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">410 version&#45;retired problem</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M648,-18.54C655.33,-18.54 662.63,-18.54 669.83,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="669.37,-21.34 677.37,-18.54 669.37,-15.74 669.37,-21.34"/>
+</g>
+</g>
+</svg>

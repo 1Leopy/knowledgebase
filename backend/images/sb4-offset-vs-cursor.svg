@@ -1,0 +1,39 @@
+<svg role="img" width="847pt" height="135pt"
+ viewBox="0.00 0.00 847.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>On a changing list offset pagination skips: the cook sees pending orders 1 to 20, order 7 is marked ready, and page 2 (skip 20, take 20) starts at order 22, so order 21 is never cooked; a cursor saying "after order 20" starts at order 21, because the bookmark is a real position in the list, not a count</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 829.3,-117.08 829.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M199.35,-68.08C199.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 199.35,-31 199.35,-31 205.35,-31 211.35,-37 211.35,-43 211.35,-43 211.35,-56.08 211.35,-56.08 211.35,-62.08 205.35,-68.08 199.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="105.67" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">page 1 (both ways)</text>
+<text xml:space="preserve" text-anchor="middle" x="105.67" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pending orders 1&#45;20, oldest first</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M466.7,-68.08C466.7,-68.08 255.35,-68.08 255.35,-68.08 249.35,-68.08 243.35,-62.08 243.35,-56.08 243.35,-56.08 243.35,-43 243.35,-43 243.35,-37 249.35,-31 255.35,-31 255.35,-31 466.7,-31 466.7,-31 472.7,-31 478.7,-37 478.7,-43 478.7,-43 478.7,-56.08 478.7,-56.08 478.7,-62.08 472.7,-68.08 466.7,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="361.02" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order 7 marked ready</text>
+<text xml:space="preserve" text-anchor="middle" x="361.02" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pending list shrinks behind the cook</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.92,-49.54C219.09,-49.54 226.35,-49.54 233.61,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="233.29,-52.34 241.29,-49.54 233.29,-46.74 233.29,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M749.05,-99.08C749.05,-99.08 572.95,-99.08 572.95,-99.08 566.95,-99.08 560.95,-93.08 560.95,-87.08 560.95,-87.08 560.95,-74 560.95,-74 560.95,-68 566.95,-62 572.95,-62 572.95,-62 749.05,-62 749.05,-62 755.05,-62 761.05,-68 761.05,-74 761.05,-74 761.05,-87.08 761.05,-87.08 761.05,-93.08 755.05,-99.08 749.05,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="661" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">offset page 2: skip 20, take 20</text>
+<text xml:space="preserve" text-anchor="middle" x="661" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">starts at 22: order 21 skipped</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M478.94,-61.7C502.69,-64.17 527.58,-66.76 551.04,-69.2"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="550.55,-71.97 558.8,-70.01 551.13,-66.4 550.55,-71.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M799.3,-37.08C799.3,-37.08 522.7,-37.08 522.7,-37.08 516.7,-37.08 510.7,-31.08 510.7,-25.08 510.7,-25.08 510.7,-12 510.7,-12 510.7,-6 516.7,0 522.7,0 522.7,0 799.3,0 799.3,0 805.3,0 811.3,-6 811.3,-12 811.3,-12 811.3,-25.08 811.3,-25.08 811.3,-31.08 805.3,-37.08 799.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="661" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cursor page 2: after (created_at, id) of order 20</text>
+<text xml:space="preserve" text-anchor="middle" x="661" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">starts at 21: nobody skipped</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M478.94,-37.38C486.16,-36.63 493.49,-35.86 500.85,-35.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="501.01,-37.9 508.68,-34.28 500.43,-32.33 501.01,-37.9"/>
+</g>
+</g>
+</svg>

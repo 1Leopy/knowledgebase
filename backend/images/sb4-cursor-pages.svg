@@ -1,0 +1,39 @@
+<svg role="img" width="1178pt" height="73pt"
+ viewBox="0.00 0.00 1178.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Cursor pages over 45 pending orders at 20 per page: each request fetches limit + 1 rows, sends 20, and bookmarks the 20th; the last page fetches only 5, so nextCursor comes back null and meta honestly carries just the limit and the next cursor, no total</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1160.4,-55.08 1160.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M248.85,-37.08C248.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 248.85,0 248.85,0 254.85,0 260.85,-6 260.85,-12 260.85,-12 260.85,-25.08 260.85,-25.08 260.85,-31.08 254.85,-37.08 248.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="130.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fetch 21, send 20: orders 1&#45;20</text>
+<text xml:space="preserve" text-anchor="middle" x="130.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">meta.nextCursor = bookmark of order 20</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M513.95,-37.08C513.95,-37.08 304.85,-37.08 304.85,-37.08 298.85,-37.08 292.85,-31.08 292.85,-25.08 292.85,-25.08 292.85,-12 292.85,-12 292.85,-6 298.85,0 304.85,0 304.85,0 513.95,0 513.95,0 519.95,0 525.95,-6 525.95,-12 525.95,-12 525.95,-25.08 525.95,-25.08 525.95,-31.08 519.95,-37.08 513.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="409.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">after order 20: fetch 21, send 20</text>
+<text xml:space="preserve" text-anchor="middle" x="409.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders 21&#45;40, bookmark of order 40</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M261.4,-18.54C268.71,-18.54 276.06,-18.54 283.35,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.04,-21.34 291.04,-18.54 283.04,-15.74 283.04,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M784.3,-37.08C784.3,-37.08 569.95,-37.08 569.95,-37.08 563.95,-37.08 557.95,-31.08 557.95,-25.08 557.95,-25.08 557.95,-12 557.95,-12 557.95,-6 563.95,0 569.95,0 569.95,0 784.3,0 784.3,0 790.3,0 796.3,-6 796.3,-12 796.3,-12 796.3,-25.08 796.3,-25.08 796.3,-31.08 790.3,-37.08 784.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="677.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">after order 40: fetch 21, only 5 arrive</text>
+<text xml:space="preserve" text-anchor="middle" x="677.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders 41&#45;45, meta.nextCursor = null</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M526.56,-18.54C533.73,-18.54 540.97,-18.54 548.18,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="547.79,-21.34 555.79,-18.54 547.79,-15.74 547.79,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1130.4,-37.08C1130.4,-37.08 840.3,-37.08 840.3,-37.08 834.3,-37.08 828.3,-31.08 828.3,-25.08 828.3,-25.08 828.3,-12 828.3,-12 828.3,-6 834.3,0 840.3,0 840.3,0 1130.4,0 1130.4,0 1136.4,0 1142.4,-6 1142.4,-12 1142.4,-12 1142.4,-25.08 1142.4,-25.08 1142.4,-31.08 1136.4,-37.08 1130.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="985.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no total, no page 9 of 12</text>
+<text xml:space="preserve" text-anchor="middle" x="985.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a count would cost a scan and lie by next request</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M796.52,-18.54C803.74,-18.54 811.07,-18.54 818.43,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="818.27,-21.34 826.27,-18.54 818.27,-15.74 818.27,-21.34"/>
+</g>
+</g>
+</svg>

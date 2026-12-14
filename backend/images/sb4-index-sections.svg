@@ -1,0 +1,39 @@
+<svg role="img" width="955pt" height="135pt"
+ viewBox="0.00 0.00 955.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Entries in the (status, created_at, id) index run as three sections, each in time order: collected, then pending, then ready. "Pending, oldest first" reads 21 entries from the start of one section, but "any status, oldest first" would need the oldest entry of all three sections merged, so Postgres reads the whole table and sorts; an index on (created_at, id) alone is one time-ordered list, and that page reads 21</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 936.55,-117.08 936.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M295.35,-68.08C295.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 295.35,-31 295.35,-31 301.35,-31 307.35,-37 307.35,-43 307.35,-43 307.35,-56.08 307.35,-56.08 307.35,-62.08 301.35,-68.08 295.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="153.67" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(status, created_at, id): three sections</text>
+<text xml:space="preserve" text-anchor="middle" x="153.67" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">collected ... pending ... ready, each in time order</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M594.2,-99.08C594.2,-99.08 355.1,-99.08 355.1,-99.08 349.1,-99.08 343.1,-93.08 343.1,-87.08 343.1,-87.08 343.1,-74 343.1,-74 343.1,-68 349.1,-62 355.1,-62 355.1,-62 594.2,-62 594.2,-62 600.2,-62 606.2,-68 606.2,-74 606.2,-74 606.2,-87.08 606.2,-87.08 606.2,-93.08 600.2,-99.08 594.2,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="474.65" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pending, oldest first</text>
+<text xml:space="preserve" text-anchor="middle" x="474.65" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">21 entries from one section (Index Scan)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.62,-64.4C316.19,-65.24 324.79,-66.07 333.31,-66.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="332.79,-69.66 341.02,-67.65 333.33,-64.09 332.79,-69.66"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M597.95,-37.08C597.95,-37.08 351.35,-37.08 351.35,-37.08 345.35,-37.08 339.35,-31.08 339.35,-25.08 339.35,-25.08 339.35,-12 339.35,-12 339.35,-6 345.35,0 351.35,0 351.35,0 597.95,0 597.95,0 603.95,0 609.95,-6 609.95,-12 609.95,-12 609.95,-25.08 609.95,-25.08 609.95,-31.08 603.95,-37.08 597.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="474.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">any status, oldest first</text>
+<text xml:space="preserve" text-anchor="middle" x="474.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">500,000 rows read and sorted (Seq Scan)</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.62,-34.68C314.93,-33.97 322.26,-33.25 329.54,-32.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="329.54,-35.36 337.23,-31.8 329,-29.79 329.54,-35.36"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M906.55,-37.08C906.55,-37.08 653.95,-37.08 653.95,-37.08 647.95,-37.08 641.95,-31.08 641.95,-25.08 641.95,-25.08 641.95,-12 641.95,-12 641.95,-6 647.95,0 653.95,0 653.95,0 906.55,0 906.55,0 912.55,0 918.55,-6 918.55,-12 918.55,-12 918.55,-25.08 918.55,-25.08 918.55,-31.08 912.55,-37.08 906.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="780.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(created_at, id) alone: one time&#45;ordered list</text>
+<text xml:space="preserve" text-anchor="middle" x="780.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">any&#45;status page reads 21 (Index Scan)</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M610.58,-18.54C617.82,-18.54 625.11,-18.54 632.38,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="632.07,-21.34 640.07,-18.54 632.07,-15.74 632.07,-21.34"/>
+</g>
+</g>
+</svg>

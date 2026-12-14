@@ -40,13 +40,13 @@ This subject builds **one production backend** from the first lesson to the last
 
 ### Part 2: designing the API properly
 - [[backend/frameworks/spring-boot/03-designing-the-api-properly/017-listing-1|017 — Pagination, Filtering, Searching, Sorting and Field Selection 1: Filters, Sorting and Pages]]: the query contract, allow-lists, safe SQL, offset pages and field selection.
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/018-listing-2|018 — Pagination, Filtering, Searching, Sorting and Field Selection 2: Cursors for the Kitchen]]: where page numbers skip orders, cursor pagination, and indexes. *Coming soon.*
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/019-indexes-and-query-plans-1|019 — Indexes and Query Plans 1: Reading Mama Put's Plans]]: 500,000 test orders, `EXPLAIN ANALYZE` read from the bottom, and the rule for column order. *Coming soon.*
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/020-indexes-and-query-plans-2|020 — Indexes and Query Plans 2: Live Tables, Unused Indexes and Search]]: `CREATE INDEX CONCURRENTLY` through the runner, what every index costs, and trigram search. *Coming soon.*
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/021-versioning-1|021 — Versioning 1: Breaking Changes and Presenters]]: what breaks clients, the four ways to ask for a version, and one dish shown two ways. *Coming soon.*
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/022-versioning-2|022 — Versioning 2: Running Two Versions and Retiring One]]: a router per version, the header way with `Vary`, and deprecating v1 with a sunset date. *Coming soon.*
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/023-api-docs-1|023 — API Docs with OpenAPI 1: Schemas That Describe Themselves]]: schemas that describe themselves, response schemas that type the presenters, and JSON Schema from the code. *Coming soon.*
-- [[backend/frameworks/spring-boot/03-designing-the-api-properly/024-api-docs-2|024 — API Docs with OpenAPI 2: Building, Serving and Checking the Document]]: the document, Swagger UI for both versions, committed spec files, linting, and client types. *Coming soon.*
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/018-listing-2|018 — Pagination, Filtering, Searching, Sorting and Field Selection 2: Cursors for the Kitchen]]: where page numbers skip orders, cursor pagination, and indexes.
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/019-indexes-and-query-plans-1|019 — Indexes and Query Plans 1: Reading Mama Put's Plans]]: 500,000 test orders, `EXPLAIN ANALYZE` read from the bottom, and the rule for column order.
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/020-indexes-and-query-plans-2|020 — Indexes and Query Plans 2: Live Tables, Unused Indexes and Search]]: `CREATE INDEX CONCURRENTLY` through the runner, what every index costs, and trigram search.
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/021-versioning-1|021 — Versioning 1: Breaking Changes and Presenters]]: what breaks clients, the four ways to ask for a version, and one dish shown two ways.
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/022-versioning-2|022 — Versioning 2: Running Two Versions and Retiring One]]: a router per version, the header way with `Vary`, and deprecating v1 with a sunset date.
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/023-api-docs-1|023 — API Docs with OpenAPI 1: Schemas That Describe Themselves]]: schemas that describe themselves, response schemas that type the presenters, and JSON Schema from the code.
+- [[backend/frameworks/spring-boot/03-designing-the-api-properly/024-api-docs-2|024 — API Docs with OpenAPI 2: Building, Serving and Checking the Document]]: the document, Swagger UI for both versions, committed spec files, linting, and client types.
 - [[backend/frameworks/spring-boot/03-designing-the-api-properly/025-api-design-and-documentation|025 — API Design & Documentation]]
 
 ### Part 3: who can do what
