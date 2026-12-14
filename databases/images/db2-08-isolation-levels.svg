@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 212" width="700" height="212" role="img">
+<title>What PostgreSQL prevents at each level (the anomalies from this lesson)</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="350.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">What PostgreSQL prevents at each level (the anomalies from this lesson)</text>
+<rect x="20.0" y="44.0" width="170.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Level</text>
+<rect x="190.0" y="44.0" width="120.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="250.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Dirty read</text>
+<rect x="310.0" y="44.0" width="130.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="375.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Non-repeatable</text>
+<rect x="440.0" y="44.0" width="120.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="500.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Phantom</text>
+<rect x="560.0" y="44.0" width="120.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Write skew</text>
+<rect x="20.0" y="74.0" width="170.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Read Committed</text>
+<rect x="190.0" y="74.0" width="120.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="250.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="310.0" y="74.0" width="130.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="375.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">allowed</text>
+<rect x="440.0" y="74.0" width="120.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="500.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">allowed</text>
+<rect x="560.0" y="74.0" width="120.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">allowed</text>
+<rect x="20.0" y="104.0" width="170.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Repeatable Read</text>
+<rect x="190.0" y="104.0" width="120.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="250.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="310.0" y="104.0" width="130.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="375.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="440.0" y="104.0" width="120.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="500.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="560.0" y="104.0" width="120.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">allowed</text>
+<rect x="20.0" y="134.0" width="170.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Serializable</text>
+<rect x="190.0" y="134.0" width="120.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="250.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="310.0" y="134.0" width="130.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="375.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="440.0" y="134.0" width="120.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="500.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+<rect x="560.0" y="134.0" width="120.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">prevented</text>
+</svg>

@@ -4,7 +4,7 @@ id: dfd05b9f-299a-461f-8aa2-e5b573736893
 
 # Transactions and ACID
 
-A transaction is a group of database changes that must all happen together or not at all. ACID is the short name for the four promises a transaction makes, about being complete, valid, kept separate from other work and saved safely. When you send money in a bank app, the money leaving your account and arriving in the other one is one transaction.
+You send money in a bank app — so what guarantees that the money leaving one account is the same money arriving in the other, even if the app crashes or two people act at once?
 
 ## Before you start
 <!-- bite: 6f482701-ee1b-43f7-9260-4653b6c3bb85 -->
@@ -23,6 +23,13 @@ After this lesson you will be able to:
 4. Fix a lost update four ways, and write the retry loop that Repeatable Read and Serializable require.
 
 **Study route:** sections 1–4 build the vocabulary. Stop at the predictions in sections 5 and 7 and try them before reading on. Section 10 is the lab. The next lesson, MVCC, shows *how* PostgreSQL does all this.
+
+## What a transaction and ACID is
+<!-- bite: 18e120cc-92bb-45a8-8540-2730a1a0ff29 -->
+
+A transaction is a group of database changes that must all happen together or not at all. ACID is the short name for the four promises a transaction makes, about being complete, valid, kept separate from other work and saved safely. When you send money in a bank app, the money leaving your account and arriving in the other one is one transaction.
+
+![A transaction flow with one start and two endings: BEGIN starts the updates, COMMIT keeps every update, and ROLLBACK undoes every update.](../images/db2-08-transaction-flow.svg)
 
 ## Think of it like this
 <!-- bite: 292d67ff-45dc-4d94-aa63-93f83b06515f -->
@@ -45,6 +52,10 @@ The shop has a gift-card balance. Checkout reads the balance, checks it covers t
 4. **Consistency**: This means a transaction moves the database from one valid state to another, where "valid" is defined by its constraints, such as `CHECK (balance >= 0)`.
 5. **Isolation**: This means concurrent transactions don't see each other's half-finished work. How much they're shielded from each other is the isolation level.
 6. **Durability**: This means a committed change survives a crash.
+
+## More terms used in this lesson
+<!-- bite: f61d18cb-1ab0-4599-af3c-de338cb44d26 -->
+
 7. **Isolation level**: This is a setting that chooses which interference between concurrent transactions is allowed. The standard ones are Read Uncommitted, Read Committed, Repeatable Read and Serializable.
 8. **Snapshot**: This is the consistent picture of the database a statement or transaction reads from: everything committed before a certain moment, and nothing after.
 9. **Anomaly**: This is a result that couldn't happen if the transactions had run one after the other.
@@ -70,6 +81,22 @@ COMMIT;
 - **Failures**: a crash, an error, a lost connection halfway through. Handled by **atomicity and durability**, through the write-ahead log → [[databases/10-durability-and-recovery|durability and recovery]].
 - **Concurrency**: another transaction reading or writing the same data at the same time. Handled by **isolation**, and that's the rest of this lesson.
 
+## Worked example 1: a transfer that fails halfway
+<!-- bite: 0ac6ff5a-fef4-4a08-9d0c-03c83093b284 -->
+
+**Formula.** A transaction is atomic: either every update commits, or the whole transaction rolls back and every balance returns to its start value. Check the total before and after.
+
+**Knowns:** account 1 holds 100 and account 2 holds 50, a total of 150, with a `CHECK (balance >= 0)` on each account. The transfer credits account 2 by 150 first, then tries to debit account 1 by 150.
+
+**Want:** both balances after the failed debit and rollback $= ?$
+
+## Worked example 1 continued: a transfer that fails halfway
+<!-- bite: 091aff5b-34f7-4f3a-a298-65f4f2b80851 -->
+
+**Put in the values:** after the credit, the uncommitted state is $(100, 200)$. The debit would give account 1 a balance of $100 - 150 = -50$, which fails its check, so PostgreSQL aborts the transaction. Rollback undoes the credit too: the final balances are $\mathbf{(100, 50)}$, total $\mathbf{150}$, exactly as at the start. Not even the successful-looking credit happened.
+
+![The failed transfer traced step by step: starting from accounts 100 and 50, crediting the second account by 150 is rolled back when the debit fails, ending again at 100 and 50.](../images/db2-08-atomic-transfer.svg)
+
 ## 3. The anomalies
 <!-- bite: d7cd6cc3-68cf-4e19-b8d2-acf7d5ad8456 -->
 
@@ -81,6 +108,10 @@ COMMIT;
 
 > **A non-repeatable read is about a row's *value* changing. A phantom is about the *set of rows* changing.** They're prevented by different mechanisms: row locks stop the first; range locks or snapshots stop the second.
 
+
+## Lost update: read, compute, overwrite
+<!-- bite: d0b0d8cf-45b8-44a9-a063-a32cc6d26366 -->
+
 4. **Lost update**: two transactions read the same value, both change it, and the second write overwrites the first:
 
 ```text
@@ -89,6 +120,10 @@ T2: read balance = 100
 T1: write balance = 100 - 10 = 90
 T2: write balance = 100 - 20 = 80    ← T1's deduction is gone
 ```
+
+
+## Write skew: valid alone, broken together
+<!-- bite: bff91c72-cc44-43d9-8321-bdcbce9ae46d -->
 
 5. **Write skew**: the subtle one, and the one that survives Snapshot Isolation:
 
@@ -104,6 +139,22 @@ Both commit. Zero doctors on call. Each transaction was valid on its own.
 
 **Neither transaction changed a row the other one changed**: they read the same rows, but wrote *different* ones. **Snapshot Isolation allows this**, and it's why Serializable exists as a separate level.
 
+## Worked example 2: the lost-update schedule
+<!-- bite: 88906086-95b0-454f-b2b1-e2ec4178e88e -->
+
+**Formula.** Run one at a time, the final balance is the start value minus both deductions. Interleaved as read-compute-write, the second write overwrites the first with a value computed from a stale read.
+
+**Knowns:** a balance of 100. Transaction 1 reads 100, computes $100 - 10 = 90$ and writes 90. Transaction 2 reads 100 before transaction 1 commits, computes $100 - 20 = 80$ and writes 80.
+
+**Want:** the final balance, against the one-at-a-time result $= ?$
+
+## Worked example 2 continued: the lost-update schedule
+<!-- bite: 48c0a72f-0e36-4c17-ac57-cf3e38082736 -->
+
+**Put in the values:** one at a time the balance would be $100 - 10 - 20 = \mathbf{70}$. In the interleaved schedule transaction 2 writes its stale $\mathbf{80}$ last, so the final balance is **80** and transaction 1's deduction of 10 is lost, with no error anywhere. The reads were right; the writes were computed too early.
+
+![The lost-update schedule on a balance of 100: both transactions read 100, the first writes 90 and commits, then the second writes its stale 80 so the final balance is 80.](../images/db2-08-lost-update.svg)
+
 ## 4. The isolation levels
 <!-- bite: 06448ee0-f401-49ce-ac96-f0333f0f8031 -->
 
@@ -116,11 +167,25 @@ Both commit. Zero doctors on call. Each transaction was valid on its own.
 | **Repeatable Read** | ❌ | ❌ | ✅* | ✅ |
 | **Serializable** | ❌ | ❌ | ❌ | ❌ |
 
+
+![What PostgreSQL prevents at each isolation level: Read Committed prevents dirty reads only, Repeatable Read also prevents non-repeatable reads and phantoms but allows write skew, and Serializable prevents all four anomalies.](../images/db2-08-isolation-levels.svg)
+
+## The asterisk: stronger than the standard
+<!-- bite: db9729ba-86c5-4536-99bb-592bcd140d14 -->
+
 **\*The asterisk matters.** The standard says Repeatable Read allows phantoms. **PostgreSQL's Repeatable Read is Snapshot Isolation, and prevents phantoms**: in the lab, a Read Committed transaction counts 2 accounts, another session inserts one, and the second count says 3; under Repeatable Read it still says 2. **InnoDB's Repeatable Read prevents them too**, by locking the gaps between index entries. **So both are stronger than the standard requires**, in different ways.
+
+
+## The standard, and why its table misleads
+<!-- bite: 338332be-3359-4d1f-b22d-d13aca2f4afe -->
 
 > **The standard is widely regarded as poorly specified.** It was written around a lock-based implementation and doesn't cleanly describe snapshot-based systems, which is why "Repeatable Read" means noticeably different things in PostgreSQL, MySQL and Oracle. **Berenson and others' 1995 paper *A Critique of ANSI SQL Isolation Levels* is the standard reference for why**, and it's where Snapshot Isolation was formally named.
 
 **Read Uncommitted is essentially unused.** PostgreSQL runs it as Read Committed: in the lab, a session asking for Read Uncommitted still can't see another session's uncommitted change.
+
+
+## What the defaults actually are
+<!-- bite: f149b8bb-9215-480d-8dbb-8b2233e41325 -->
 
 **What the defaults actually are:**
 
@@ -146,6 +211,10 @@ Both commit. Zero doctors on call. Each transaction was valid on its own.
 - **Read Committed**: each *statement* sees a snapshot taken when that statement starts, **so two queries in the same transaction can see different data.** It's cheap, with high concurrency. In the lab, a Read Committed transaction reads 100, another session commits 70, and the same transaction's next read says 70.
 - **Repeatable Read (Snapshot Isolation)**: the *transaction* takes one snapshot at its first statement and sees it throughout. The second read in the same scenario says 100. **A consistent view, with no read locks.**
 
+
+## Predicting the lost update at two levels
+<!-- bite: 9f5aa5f6-035a-4f0f-a192-3108df195b9f -->
+
 **Predict before reading on.** Two Read Committed transactions each read a balance of 100. The first writes 90 (it read 100, minus 10) and commits. The second writes 80 (it read 100, minus 20) and commits. What's the final balance? What happens to the second transaction if both run at Repeatable Read instead?
 
 <details>
@@ -161,12 +230,32 @@ Its snapshot says 100, but the row has changed since, so PostgreSQL refuses rath
 
 </details>
 
+
+## Retrying, and how Serializable is built
+<!-- bite: d1f0bfaa-c64c-49db-b3b9-39e9e3c079a1 -->
+
 > **Your application must be ready to retry.** This is the part people miss when they raise the isolation level: **the database is now telling you to try again, and code that doesn't handle it just fails.** Retry the whole transaction with backoff, and keep its body free of side effects (no emails sent from inside it) so running it twice is safe. The lab's `with_retry` does this.
 
 **Serializable**: the result is equivalent to *some* order of running the transactions one at a time. There are two ways to implement it:
 
 - **Two-phase locking**: take locks as you go, release them only at commit. **It's correct, and it serialises heavily**: readers block writers.
 - **Serializable Snapshot Isolation (SSI)**, PostgreSQL 9.1+: **optimistic**. Run under snapshot isolation, track which transactions read what the others wrote, and abort one if a dangerous cycle forms. **No read locks, and much better concurrency**, at the cost of more aborts under contention. It still needs retry logic.
+
+## Worked example 3: two reads, one commit between them
+<!-- bite: 58f612c8-62bb-432d-acef-9b0fb849eca7 -->
+
+**Formula.** Read Committed takes a fresh snapshot per statement, so the second read sees everything committed since the first. Repeatable Read takes one snapshot per transaction, so every read in the transaction sees the same committed state.
+
+**Knowns:** a balance of 100. A transaction reads it, another transaction commits a new balance of 70, then the first transaction reads again — once at Read Committed and once at Repeatable Read.
+
+**Want:** the second read at each level $= ?$
+
+## Worked example 3 continued: two reads, one commit between them
+<!-- bite: 8e910349-0b79-4334-be2f-d036921fa510 -->
+
+**Put in the values:** both first reads see $\mathbf{100}$. At Read Committed the second statement takes a new snapshot and sees $\mathbf{70}$: a non-repeatable read. At Repeatable Read the transaction keeps its starting snapshot and the second read still sees $\mathbf{100}$. Same statements, same interleaving, different snapshot rule.
+
+![Two reads with a commit between them: both levels first read 100, then Read Committed reads 70 on the second read while Repeatable Read still reads 100.](../images/db2-08-snapshot-reads.svg)
 
 ## 6. Four ways to fix the lost update
 <!-- bite: ede84223-972d-4bfa-a440-74798dfdaf9a -->
@@ -175,6 +264,10 @@ The lab runs each against the same two-transaction race:
 
 1. **Let the database do the arithmetic.** `UPDATE accounts SET balance = balance - 20` re-reads the row as it updates it, so both deductions land: **70**. The simplest fix, whenever the new value can be expressed in SQL.
 2. **Lock the row when you read it.** `SELECT balance FROM accounts WHERE id = 1 FOR UPDATE` takes a row lock, so a second `FOR UPDATE` waits until the first transaction commits, then reads the new value. In the lab, the second reader, given a 100 ms `lock_timeout`, gets `LockNotAvailable`: proof it would have waited. **This is the standard fix** when the application must read, decide, then write. `FOR SHARE` lets other readers in but blocks writers.
+
+## The other two fixes for the lost update
+<!-- bite: 9134efe3-b6e5-445d-ad79-8b39caaad936 -->
+
 3. **Raise the isolation level** to Repeatable Read, and retry on the serialization failure.
 4. **Optimistic concurrency with a version column**:
 
@@ -200,6 +293,22 @@ At Repeatable Read, **0**: each counted 2 in its own snapshot, and they updated 
 
 Without Serializable, write skew needs a lock on what the check reads: `SELECT … FOR UPDATE` on the rows counted, or a constraint the database enforces itself.
 
+## Worked example 4: write skew, schedule by schedule
+<!-- bite: f8a3a2cf-84e6-4396-a65a-316019e14e67 -->
+
+**Formula.** Each transaction checks a rule over rows it reads, then writes a different row than the other transaction. Compare the interleaved result with every one-at-a-time order.
+
+**Knowns:** Alice and Bob are both on call, so the count is 2. The rule is that at least one doctor stays on call. Each transaction counts the doctors on call; if the count is at least 2, it takes itself off call — Alice updates Alice's row, Bob updates Bob's row.
+
+**Want:** doctors on call after both commit at Repeatable Read, and after Serializable with a retry $= ?$
+
+## Worked example 4 continued: write skew, schedule by schedule
+<!-- bite: 7482316e-8488-4033-8eef-26e0f0e449c4 -->
+
+**Put in the values:** at Repeatable Read each transaction counts 2 in its own snapshot and takes itself off, and because they write different rows nothing conflicts. Both commit, leaving $\mathbf{0}$ doctors on call — a result no one-at-a-time order can produce. Under Serializable the first commit succeeds, the second transaction's commit fails with a serialization failure, and its retry counts 1 on call, so it stays: $\mathbf{1}$ doctor remains, and the rule holds.
+
+![The write-skew schedule for two doctors: at Repeatable Read both commit leaving 0 doctors on call, while under Serializable the retry leaves 1 doctor on call.](../images/db2-08-write-skew.svg)
+
 ## 8. Choosing a level
 <!-- bite: 7a73e4e0-26e7-4f1d-b0db-b37196c04d4b -->
 
@@ -217,6 +326,10 @@ Without Serializable, write skew needs a lock on what the check reads: `SELECT �
 - **Never hold a transaction open across a network call.** Calling an external API inside a transaction ties database locks to someone else's latency and timeouts.
 - **Never hold one across user interaction.** Use optimistic concurrency instead.
 - **Access rows in a consistent order** everywhere in your code. **Deadlocks happen when two transactions lock the same rows in opposite orders**; consistent ordering prevents them structurally.
+
+## Practical notes continued: retries and timeouts
+<!-- bite: 92201215-707f-450f-abb8-4f5282f900f7 -->
+
 - **Retry serialization failures and deadlocks.** Both are *expected* outcomes, not bugs: exponential backoff, a retry limit, and transaction bodies that are safe to run twice.
 - **Set timeouts.** `statement_timeout` and `idle_in_transaction_session_timeout` stop one stuck session holding locks indefinitely. **The second is especially important**: an application that opens a transaction and stalls blocks vacuum across the whole database.
 - **Know your framework's default.** ORMs and connection poolers may set an isolation level, wrap statements in transactions, or leave auto-commit on. **Check rather than assume** → [[databases/12-operating-a-database|operating a database]].
@@ -429,6 +542,14 @@ if __name__ == "__main__":
 6. **Holding a transaction open across a network call or a user's think time.**
 7. **Checking a multi-row rule at Repeatable Read.** Write skew gets through. Use Serializable or lock what you read.
 
+## Limits: what isolation levels do not promise
+<!-- bite: 59ec458d-5354-4cdf-8bf9-387dbf8f2c54 -->
+
+- **Read Committed is the default almost everywhere.** It prevents dirty reads and allows non-repeatable reads, phantoms, lost updates and write skew; code written as if transactions were serializable is exposed.
+- **Repeatable Read means different things.** In PostgreSQL it is snapshot isolation and also prevents phantoms; the standard's version allows them. Read the database's own documentation.
+- **Stronger levels need retry code.** A serialization failure is the database asking you to run the transaction again, and its body must be safe to run twice.
+- **No level fixes a check that reads the wrong rows.** Write skew survives snapshot isolation because the transactions write different rows; locking what the check reads, or a database constraint, closes that gap.
+
 ## Check your understanding
 <!-- bite: 0bb92b32-de91-4101-85b0-7292e63fd3d5 -->
 
@@ -498,6 +619,47 @@ Attempt these without the note, then compare your reasoning with the answers.
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: 482ff946-13b8-43b9-9de9-bcdefcaa9037 -->
+
+Trace each schedule on paper first, then open the answer. Fresh balances, same interleavings as the worked examples.
+
+1. <!-- q: exact id="25229550" answer="200" -->
+   A balance is 250. Transaction 1 reads 250, computes a deduction of 30 and writes 220, then commits. Transaction 2 had already read 250 before that commit, and writes its computed $250 - 50 = 200$. What is the final balance, and what would one-at-a-time have given?
+
+   <details><summary>Answer</summary>
+
+   200 here, against 170 one at a time. Transaction 2's stale write overwrites transaction 1's 30 deduction: $250 - 30 - 50 = 170$ would be correct, so the $\mathbf{200}$ loses 30 — worked example 2's schedule.
+
+   </details>
+
+2. <!-- q: exact id="1d02b212" answer="180" -->
+   A transaction at Read Committed reads a balance of 240. Another transaction commits a balance of 180. The first transaction reads the balance again. What does it see?
+
+   <details><summary>Answer</summary>
+
+   180. Read Committed takes a fresh snapshot per statement, so the second read sees the newly committed $\mathbf{180}$ — a non-repeatable read. At Repeatable Read it would still see 240, as in worked example 3.
+
+   </details>
+
+3. <!-- q: exact id="36f0b30f" answer="500" -->
+   Account 1 holds 300 and account 2 holds 200. A transfer of 400 credits account 2 first, then the debit from account 1 fails its balance check, and the transaction rolls back. What is the total of the two accounts afterwards?
+
+   <details><summary>Answer</summary>
+
+   500. Rollback undoes the credit with the failed debit, restoring $(300, 200)$, so the total is $300 + 200 = \mathbf{500}$ — worked example 1's atomicity with fresh amounts.
+
+   </details>
+
+4. <!-- q: exact id="d911a534" answer="0" -->
+   Optimistic concurrency: a row has version 7. Two updates both run `... SET balance = ..., version = version + 1 WHERE id = 1 AND version = 7`. The first runs and commits. How many rows does the second update change?
+
+   <details><summary>Answer</summary>
+
+   0 rows. The first update changed 1 row and moved the version to 8, so the second update's condition `version = 7` matches nothing. Zero rows changed is the signal to reload and retry the whole transaction.
+
+   </details>
+
 ## Practice — independent task
 <!-- bite: 9243a4d6-662d-45ef-af7b-9fbb57a912b7 -->
 
@@ -530,6 +692,7 @@ You can say what each part of ACID guards against, name the five anomalies from 
 ## Related
 <!-- bite: 69f892a7-2be4-4137-a78e-757efe624bba -->
 
+- Previous: [[databases/07-join-algorithms-and-the-optimiser/index|07 — Join Algorithms and the Optimiser]] — how queries are combined and planned before transactions enter.
 - [[databases/09-mvcc-and-concurrency-control/index|MVCC and concurrency control]]: how isolation is actually implemented
 - [[databases/10-durability-and-recovery|Durability and recovery]]: the A and D of ACID
 - [[architecture/04-distributed-systems/04-consistency-models|Consistency models]]: the same problem across machines

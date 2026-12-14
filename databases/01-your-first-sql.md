@@ -4,7 +4,7 @@ id: 673b7a26-e345-4ae6-a38d-b43b670d9fdb
 
 # Your First SQL Queries
 
-SQL is the language you use to ask a database questions and to change what is stored in it. You write short commands like "show me every student older than 18" and the database answers with a table. In this lesson you will set up a small database, make a table, fill it and write your first queries.
+You own a little shop with one notebook per customer and one per sale — so how do you ask it a question and get a table back?
 
 ## Before you start
 <!-- bite: 7938da36-8a38-4d3d-a150-022f13fa965a -->
@@ -23,6 +23,13 @@ You don't need to know any programming.
 5. change and delete rows without destroying the wrong ones.
 
 **How to study it:** type every query yourself rather than copying and pasting. Before each result, guess what it will show, then check.
+
+## What SQL is
+<!-- bite: e93f976d-ee51-4bd1-bc8b-ed47562455e5 -->
+
+SQL is the language you use to ask a database questions and to change what is stored in it. You write short commands like "show me every student older than 18" and the database answers with a table. In this lesson you will set up a small database, make a table, fill it and write your first queries.
+
+![The shop database from this lesson: five customers named Ada Okafor, Tunde Bakare, Chioma Eze, Musa Bello and Ngozi Obi, with the two Lagos customers highlighted.](images/db2-01-shop-tables.svg)
 
 ## Think of it like this
 <!-- bite: 6e7bc0ec-6799-4b8e-be9e-03962422424a -->
@@ -48,6 +55,10 @@ A database stores the same information safely, and SQL lets you ask that whole q
 3. **Row**: This is also known as a **record**. This is one entry in a table: one customer, or one order.
 4. **Column**: This is one piece of information that every row has, such as `name` or `city`. Each column has a type, such as text (`TEXT`) or whole number (`INTEGER`).
 5. **Primary key**: This is a column whose value is different for every row, so it picks out exactly one row. Our tables use a column called `id` for this. Two customers can share a name, but never an `id`.
+
+## More terms used in this lesson
+<!-- bite: 38a82559-e779-4549-b8bb-1d00f3c74715 -->
+
 6. **Foreign key**: This is a column in one table that holds the primary key of a row in another table. In `orders`, the column `customer_id` holds the `id` of the customer who placed the order. That's how an order "points at" its customer.
 7. **SQL**: The letters stand for structured query language. It is the language used to create tables, add information and ask questions of a database. People say it as "S-Q-L" or "sequel".
 8. **Query**: This is one question or instruction written in SQL, such as "give me every customer in Lagos". It ends with a semicolon (`;`).
@@ -71,6 +82,10 @@ On Windows, download the "command-line tools" bundle from [sqlite.org/download.h
 
 **Create the shop.** Make a folder for this lesson, and save the following as `shop.sql` inside it. It creates the two tables and fills them in. You'll understand every line by the end of section 3.
 
+
+## Creating the shop database
+<!-- bite: 3162f5d3-6d87-4684-a70d-ebe5bbb8ca20 -->
+
 ```sql
 CREATE TABLE customers (
   id   INTEGER PRIMARY KEY,
@@ -83,6 +98,14 @@ INSERT INTO customers (id, name, city) VALUES
   (3, 'Chioma Eze',   'Lagos'),
   (4, 'Musa Bello',   'Kano'),
   (5, 'Ngozi Obi',    'Enugu');
+```
+
+## Adding the orders table
+<!-- bite: fc508146-d705-4af9-a88e-fd06eda27b43 -->
+
+Add this to the same `shop.sql` file, after the customers statements:
+
+```sql
 CREATE TABLE orders (
   id          INTEGER PRIMARY KEY,
   customer_id INTEGER REFERENCES customers(id),
@@ -100,6 +123,10 @@ INSERT INTO orders (id, customer_id, item, amount, ordered_on) VALUES
   (7, 4, 'Groundnut oil',    12000, '2026-11-02'),
   (8, 1, 'Sugar',             4500, '2026-11-05');
 ```
+
+
+## Opening the shop database
+<!-- bite: 4de7f5c8-fb17-4737-a043-ca4b7e5b4743 -->
 
 Then, in a terminal in that folder:
 
@@ -134,6 +161,10 @@ CREATE TABLE customers (
 
 Read it as: "make a table called `customers`. Every row has an `id`, a whole number that's different for every row; a `name`, which is text and must always be filled in (`NOT NULL`); and a `city`, which is text and may be left empty."
 
+
+## Filling a table with INSERT
+<!-- bite: aa959ebb-ee6d-4b74-8e26-c4f745103e1d -->
+
 **`INSERT INTO` adds rows.** You list the columns, then the values in the same order:
 
 ```sql
@@ -142,6 +173,10 @@ INSERT INTO customers (id, name, city) VALUES
 ```
 
 Text goes in **single quotes** (`'Lagos'`). Numbers don't.
+
+
+## Two choices in the orders table
+<!-- bite: 1e0b2e77-2b2c-4bc7-b274-5e9bf980032d -->
 
 Notice two choices in the `orders` table:
 - **`amount` is a whole number of naira** (`85000`), never a decimal. Computers store decimals slightly inaccurately, which is fine for measurements and wrong for money.
@@ -170,13 +205,19 @@ The `*` means "every column".
 +----+--------------+--------+
 ```
 
+
+## Choosing columns
+<!-- bite: fcb4506a-aac0-4fb0-9e38-0b84af4eb128 -->
+
 To get only some columns, name them:
 
 ```sql
 SELECT name, city FROM customers;
 ```
 
-### Picking rows: `WHERE`
+
+## Picking rows: WHERE
+<!-- bite: 47b1e79d-05b1-42c1-bee3-c65450fa4004 -->
 
 `WHERE` keeps only the rows that match a condition.
 
@@ -201,7 +242,9 @@ SELECT item, amount FROM orders WHERE amount > 10000 AND ordered_on >= '2026-10-
 
 Dates written as `'YYYY-MM-DD'` sort correctly as text, which is why `>=` works on them.
 
-### Sorting and limiting: `ORDER BY` and `LIMIT`
+
+## Sorting and limiting: ORDER BY and LIMIT
+<!-- bite: 7199fea8-b362-4760-82da-12e1114df8bc -->
 
 **Predict first:** which orders cost more than ₦10,000, most expensive first?
 
@@ -221,6 +264,9 @@ SELECT item, amount FROM orders WHERE amount > 10000 ORDER BY amount DESC;
 +---------------+--------+
 ```
 
+## Descending order and the limit
+<!-- bite: 5c8b642f-a293-4b58-86f6-d64e089d4d94 -->
+
 `ORDER BY amount` sorts smallest first; `DESC` (descending) flips it. `LIMIT` keeps only the first few rows of the result, so here are the three most recent orders:
 
 ```sql
@@ -237,6 +283,22 @@ SELECT item, ordered_on FROM orders ORDER BY ordered_on DESC LIMIT 3;
 +---------------+------------+
 ```
 
+## Worked example 1: Lagos customers, names only
+<!-- bite: 8f203b21-97ac-468c-b2df-48480e76371d -->
+
+**Formula.** Selection keeps rows matching a condition; projection then keeps the named columns.
+
+**Knowns:** the 5 customers pictured in "What SQL is" (Ada Okafor of Lagos, Tunde Bakare of Ibadan, Chioma Eze of Lagos, Musa Bello of Kano and Ngozi Obi of Enugu). This is standard SQL, run here against a tiny SQLite dataset; every engine gives the same result for these statements.
+
+**Want:** `SELECT name, city FROM customers WHERE city = 'Lagos'` $= ?$
+
+## Worked example 1 continued: Lagos customers, names only
+<!-- bite: ba3ed6df-82e3-4d6c-9aa6-556f6bbdc983 -->
+
+**Put in the values:** the filter keeps **2 of the 5** customers, because only Ada Okafor and Chioma Eze have city `'Lagos'`. The projection keeps their names and cities. Before you run a query like this, that count is worth predicting: 5 rows in, 2 rows out.
+
+![The Lagos filter result: two rows, Ada Okafor and Chioma Eze, each with city Lagos.](images/db2-01-lagos-filter.svg)
+
 ## 5. Counting and adding up
 <!-- bite: 3a289f13-90db-414f-8514-61639967b0ec -->
 
@@ -249,7 +311,25 @@ SELECT SUM(amount) FROM orders;   -- total takings?     → 297500
 
 The others you'll use most are `AVG` (average), `MIN` (smallest) and `MAX` (largest). Anything after `--` on a line is a comment, which the database ignores.
 
-### One answer per group: `GROUP BY`
+
+## Worked example 2: counting and adding the whole table
+<!-- bite: c2553ed9-a599-4d6f-bc43-71b1b240f8a8 -->
+
+**Formula.** An aggregate squashes many rows into one value: `COUNT(*)` counts rows, `SUM(amount)` adds the amounts.
+
+**Knowns:** the 8 shop orders, with amounts 85000, 12000, 85000, 9500, 85000, 4500, 12000 and 4500.
+
+**Want:** `SELECT COUNT(*), SUM(amount) FROM orders` $= ?$
+
+## Worked example 2 continued: counting and adding the whole table
+<!-- bite: e618d5f2-d6bf-4ca5-a81f-d1ceab4cc964 -->
+
+**Put in the values:** there are **8** orders, so `COUNT(*)` is $\mathbf{8}$. The amounts add up: $85000 + 12000 + 85000 + 9500 + 85000 + 4500 + 12000 + 4500 = \mathbf{297500}$. Two aggregates, two different questions: how many rows, and how much money.
+
+![Whole-table aggregates over the eight orders: a count of 8 orders and a sum of 297,500.](images/db2-01-whole-totals.svg)
+
+## One answer per group: `GROUP BY`
+<!-- bite: 76f9aeda-d1b1-431f-9ca5-5b93b407bd86 -->
 
 "How much did *each* customer spend?" needs one total per customer. `GROUP BY` puts the rows into piles, one pile per value, and runs the aggregate on each pile:
 
@@ -271,6 +351,26 @@ GROUP BY customer_id;
 ```
 
 `AS` gives a result column a name. A query can run across several lines; it ends at the semicolon.
+
+
+## Worked example 3: one total per customer
+<!-- bite: f421d1e2-10ea-4392-b140-fa623b77c61b -->
+
+**Formula.** `GROUP BY` piles the rows by a column value, then runs the aggregate on each pile separately.
+
+**Knowns:** the same 8 orders. Customer 1 placed orders 1, 2 and 8; customer 2 placed order 3; customer 3 placed orders 4, 5 and 6; customer 4 placed order 7; customer 5 placed none.
+
+**Want:** orders and total per `customer_id` $= ?$
+
+## Worked example 3 continued: one total per customer
+<!-- bite: 5caf5817-1781-4872-9ac9-e5ea7424f9e4 -->
+
+**Put in the values:** customer 1 totals $85000 + 12000 + 4500 = \mathbf{101500}$ over **3** orders; customer 2 totals $\mathbf{85000}$ over **1** order; customer 3 totals $9500 + 85000 + 4500 = \mathbf{99000}$ over **3** orders; customer 4 totals $\mathbf{12000}$ over **1** order. The four totals add back up to 297500, and Ngozi Obi (customer 5) has no group at all, because she has no orders. A plain `JOIN` section below shows the same thing from the customers side.
+
+![Totals grouped by customer: customer 1 has 3 orders totalling 101,500, customer 2 has 1 totalling 85,000, customer 3 has 3 totalling 99,000, and customer 4 has 1 totalling 12,000.](images/db2-01-group-totals.svg)
+
+## Filtering groups with `HAVING`
+<!-- bite: 98a26761-8337-4cca-860e-79d8acf9b20f -->
 
 **Filtering groups: `HAVING`.** `WHERE` filters rows *before* they're grouped. To filter the groups themselves, for example "customers who spent over ₦50,000", use `HAVING`, which runs *after* grouping:
 
@@ -294,6 +394,9 @@ FROM orders
 JOIN customers ON orders.customer_id = customers.id;
 ```
 
+## Reading a join
+<!-- bite: cc93dda6-befe-4121-89f3-e1f827d5d972 -->
+
 Read it as: "for every order, find the customer whose `id` equals the order's `customer_id`, and put them side by side." When two tables both have a column called `id`, you write `table.column` so the database knows which you mean.
 
 ```text
@@ -310,6 +413,10 @@ Read it as: "for every order, find the customer whose `id` equals the order's `c
 | Ada Okafor   | Sugar            | 4500   |
 +--------------+------------------+--------+
 ```
+
+
+## Looking for who is missing from the join
+<!-- bite: 1128d7ac-6ced-41d6-9d6c-1a0840fe5835 -->
 
 **Look for who's missing.** Ngozi Obi is a customer, but she isn't in the result. A plain `JOIN` only keeps rows that found a match, and she has no orders. Section 8 shows how to keep her.
 
@@ -330,8 +437,14 @@ DELETE FROM orders WHERE id = 8;
 
 **The `WHERE` is doing all the safety work here.** Without it, `UPDATE customers SET city = 'Abuja';` moves *every* customer to Abuja, and `DELETE FROM orders;` deletes every order. The database won't ask "are you sure?". Before any `UPDATE` or `DELETE`, run a `SELECT` with the same `WHERE` and check it picks exactly the rows you mean.
 
-## Worked example: who is the best customer?
+## Worked example 4: who is the best customer?
 <!-- bite: 2b2ad5af-a958-4d95-9c6d-b9ae3c06b149 -->
+
+**Formula.** Join to bring names beside orders, group by customer, add up each group, sort by that total and limit to the top row.
+
+**Knowns:** the 5 customers and 8 orders from the shop database, in standard SQL run on SQLite.
+
+**Want:** the highest-spending customer and their total $= ?$
 
 Build the query one step at a time, running it after each step.
 
@@ -346,6 +459,10 @@ GROUP BY customers.id;
 
 We group by `customers.id`, not by `name`, because two different customers could share a name.
 
+
+## Worked example 4 continued: who is the best customer?
+<!-- bite: 4c555d72-9a1a-45f9-a46d-e4e45f74a3ec -->
+
 **Step 2: biggest first.** Add `ORDER BY total DESC`:
 
 ```text
@@ -358,6 +475,9 @@ We group by `customers.id`, not by `name`, because two different customers could
 | Musa Bello   | 12000  |
 +--------------+--------+
 ```
+
+## Worked example 4 finished: the top customer
+<!-- bite: da683639-930c-4921-b51f-0037c7d5fb6c -->
 
 **Step 3: just the top one.** Add `LIMIT 1`:
 
@@ -378,6 +498,12 @@ LIMIT 1;
 +------------+--------+
 ```
 
+
+## Seeing the best customer
+<!-- bite: abf5fa48-f000-44ef-9f73-eebc3981fd60 -->
+
+![Customers ranked by total spending: Ada Okafor first with 101,500, then Chioma Eze with 99,000, Tunde Bakare with 85,000 and Musa Bello with 12,000.](images/db2-01-best-customer.svg)
+
 That's the shape of most real queries: **join** to get everything you need side by side, **filter** the rows, **group** and add up, **sort**, and **limit**. The clauses always go in this order:
 
 ```text
@@ -394,6 +520,14 @@ SELECT … FROM … JOIN … ON … WHERE … GROUP BY … HAVING … ORDER BY �
 5. **Forgetting the `ON` in a join.** Without it you get every customer paired with every order: 5 × 8 = 40 rows of nonsense.
 6. **Checking for an empty value with `=`.** An empty value is called `NULL`, and `city = NULL` is never true, not even for an empty city. Write `city IS NULL`.
 7. **Expecting a plain `JOIN` to keep unmatched rows.** It drops them, as Ngozi showed.
+
+## Limits: where hand-written SQL bends
+<!-- bite: 7d3ec8fc-83fa-4036-aa07-ad491f98da93 -->
+
+- **The grammar is strict.** A real assistant forgives a sloppy question; SQL either errors or, worse, quietly answers a different question.
+- **Order is not promised without `ORDER BY`.** A query with no sort may return rows in any order, whatever order you saw last time.
+- **`UPDATE` and `DELETE` need their `WHERE`.** Without it, the change applies to every row, and the database will not ask if you meant that.
+- **Aggregates hide the rows.** `COUNT` and `SUM` give one number per group, so check the group totals against the whole-table total when a number looks wrong.
 
 ## Check your understanding
 <!-- bite: 17ca259a-69b0-446d-9176-6e8d6235e207 -->
@@ -483,6 +617,47 @@ Each question carries its own small table, so you can answer on paper or rebuild
 
    </details>
 
+## Check your understanding: worked problems
+<!-- bite: dbf43984-fa01-49a1-bc6d-ae0985b3d568 -->
+
+Work each one out on paper first, then open the answer. Fresh tables, same methods as the worked examples.
+
+1. <!-- q: exact id="a500772a" answer="3" -->
+   The `students` table has 6 rows: Amaka Nwosu (Enugu), Chidi Eze (Lagos), Fatima Sani (Kaduna), Bola Ade (Lagos), Sani Musa (Oyo) and Ego Obi (Lagos). How many rows does `SELECT name FROM students WHERE state = 'Lagos';` return?
+
+   <details><summary>Answer</summary>
+
+   3. The filter keeps Chidi Eze, Bola Ade and Ego Obi — worked example 1's method, with 3 of 6 rows passing instead of 2 of 5.
+
+   </details>
+
+2. <!-- q: exact id="7a9c3bd9" answer="8000" accept="8,000" -->
+   The `sales` table has 5 rows: Bread 2000, Eggs 3000, Bread 2500, Milk 1000 and Bread 3500. What does `SELECT SUM(amount) FROM sales WHERE item = 'Bread';` return?
+
+   <details><summary>Answer</summary>
+
+   8000. Filter first, then add: $2000 + 2500 + 3500 = \mathbf{8000}$, as in worked example 2.
+
+   </details>
+
+3. <!-- q: exact id="d4111804" answer="2" -->
+   The `spends` table has 5 rows: customer 1 spends 40000 and 25000, customer 2 spends 30000, and customer 3 spends 20000 and 35000. How many customers spent more than 50000 in total, using `GROUP BY customer_id HAVING SUM(amount) > 50000`?
+
+   <details><summary>Answer</summary>
+
+   2. Customer 1 totals $40000 + 25000 = 65000$ and customer 3 totals $20000 + 35000 = 55000$, so both pass the `HAVING` filter; customer 2 totals 30000 and does not. `HAVING` filters the groups, as in worked example 3's totals.
+
+   </details>
+
+4. <!-- q: exact id="e0c62806" answer="4" -->
+   The `cust` table has customers with ids 1, 2, 3 and 4. The `ord` table has rows with `customer_id` values 1, 2 and 3 only. How many rows does `SELECT cust.name, ord.id FROM cust LEFT JOIN ord ON ord.customer_id = cust.id;` return?
+
+   <details><summary>Answer</summary>
+
+   4 — one row per customer. Customers 1 to 3 match an order, and customer 4 matches none but is kept by the `LEFT JOIN` with a null order id, where a plain `JOIN` would return only 3 rows.
+
+   </details>
+
 ## Practice: answer the shop owner's questions
 <!-- bite: 50a9a593-6a6e-4320-ba2b-e8b2e2b90689 -->
 
@@ -537,6 +712,7 @@ You're ready for the next note when you can, without looking:
 ## Related
 <!-- bite: 3a9d3317-d7b7-4860-82ef-f07760198eaa -->
 
+- Previous: [[databases/00-what-a-database-is|00 — What a Database Is]] — why files are not enough, and the promises a database makes.
 - [[databases/sql-reference|SQL reference]]: every part of SQL, for looking things up.
 - [[databases/database-design-reference|Database design reference]]: deciding what tables and columns to make.
 - [[backend/05-database-internals/index|Backend: data and persistence]]: using a database from an app's code.

@@ -83,8 +83,8 @@ These reference files are for looking things up, not reading through.
 
 ## About this course
 
-- **Size:** the course is 15 lessons (00 to the solutions page), about 67,000 words, written in August 2026 and brought to standard in December 2026. The five reference files are older and much longer (about 11,600 lines).
+- **Size:** the course is 15 lessons (00 to the solutions page), about 75,000 words, written in August 2026 and brought to standard in December 2026. The five reference files are older and much longer (about 11,600 lines).
 - **Where it came from:** the standard books (*Database Internals*, *Designing Data-Intensive Applications*, *Architecture of a Database System*) and the Postgres and MySQL documentation, not from running a large database in production. It's strongest on how things work, and thinner on judgement, such as how bad a given slowdown is in practice.
-- **Teaching quality:** lessons 00, 01, 02, 03 and 05–07, 09–12 meet the full lesson standard (worked examples, practice, checks) after the December 2026 standard pass; 04, 08, 13 and the solutions page are still old-style. Your First SQL was added in November 2026 and moved after What a Database Is in December 2026.
+- **Teaching quality:** lessons 00–13 meet the full lesson standard (worked examples, practice, checks) after the December 2026 standard pass, and the solutions page (14) now carries a picture for its one equation; Your First SQL was added in November 2026 and moved after What a Database Is in December 2026.
 - **Not covered yet:** data warehouses, stream processing, vector databases, and time-series databases.
 - **Further reading:** *Database Internals* (Petrov), *Designing Data-Intensive Applications* (Kleppmann), *The Art of PostgreSQL*.

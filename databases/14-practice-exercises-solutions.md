@@ -23,6 +23,13 @@ speedup    9,327×
 
 Without the index, each lookup reads all 500,000 rows: 200 × 500,000 = 100 million row inspections. With it, each is a B-tree descent of about $\log_{\text{fanout}}(500{,}000) \approx 3$ page reads.
 
+## Seeing the fanout descent
+<!-- bite: 4cff1ca9-0b0c-46f3-a8ca-ffb4257e00be -->
+
+The logarithm counts levels, and each level multiplies how many rows the descent can reach. Take a fanout of 80 as one example that gives the quoted depth: one level reaches 80 rows, two levels reach $80^2 = 6400$ rows, and three levels reach $80^3 = 512000$ rows — just past the 500,000 rows here. That is the "about 3" in the equation: three levels of descent, so about three page reads per lookup instead of 500,000 row inspections.
+
+![Fanout 80 traced level by level: one level reaches 80 rows, two levels reach 6,400 rows, and three levels reach 512,000 rows, which covers the 500,000 rows.](images/db2-14-fanout-descent.svg)
+
 **Note the plan says *covering*** — the index contains `email` and, implicitly, the rowid, so SQLite answered `SELECT id` from the index alone without touching the table. That's exercise 5, for free.
 
 **The plan changing is more reliable evidence than the clock**, because a warm cache can make a bad plan look acceptable → [[databases/04-b-trees-and-indexes/index|note 04]].
