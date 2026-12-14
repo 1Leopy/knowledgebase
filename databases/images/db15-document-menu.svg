@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img">
+<title>Menu as documents: variants embedded, one read per dish</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="26.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Menu as documents: variants embedded inside each dish</text>
+<rect x="30.0" y="48.0" width="330.0" height="82.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="50.0" y="76.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Jollof</text>
+<text x="50.0" y="100.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Small  2500</text>
+<text x="50.0" y="120.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Large  4500</text>
+<text x="380.0" y="92.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">1 read for the dish</text>
+<text x="380.0" y="114.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">with both variants</text>
+<rect x="30.0" y="148.0" width="330.0" height="82.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="50.0" y="176.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Egusi</text>
+<text x="50.0" y="200.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Small  3000</text>
+<text x="50.0" y="220.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">Large  5500</text>
+<text x="380.0" y="192.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">1 read for the dish</text>
+<text x="380.0" y="214.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">with both variants</text>
+<rect x="30.0" y="248.0" width="330.0" height="82.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" fill-opacity="1"/>
+<text x="50.0" y="276.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Suya</text>
+<text x="50.0" y="300.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">5 sticks  2000</text>
+<text x="50.0" y="320.0" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">10 sticks  3800</text>
+<text x="380.0" y="292.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">1 read for the dish</text>
+<text x="380.0" y="314.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">with both variants</text>
+<text x="360.0" y="348.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">referenced instead: 9 documents and 3 reads per dish   |   price change: 1 update, not 3 stale copies</text>
+</svg>

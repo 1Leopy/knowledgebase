@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>A session and a cart as keys with a time to live</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="26.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Exact-key lookup, and each key dies on its own clock</text>
+<line x1="170.0" y1="70.0" x2="170.0" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="170.0" y="262.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10:00</text>
+<line x1="307.1" y1="70.0" x2="307.1" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="307.1" y="262.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10:10</text>
+<line x1="444.3" y1="70.0" x2="444.3" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="444.3" y="262.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10:20</text>
+<line x1="581.4" y1="70.0" x2="581.4" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="581.4" y="262.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10:30</text>
+<line x1="170.0" y1="60.0" x2="170.0" y2="240.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="444.3" y1="60.0" x2="444.3" y2="240.0" stroke="#f59e0b" stroke-width="2"/>
+<text x="444.3" y="52.0" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">now: 10:20</text>
+<rect x="170.0" y="100.0" width="274.3" height="34.0" fill="#059669" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<rect x="444.3" y="100.0" width="137.1" height="34.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="158.0" y="123.0" font-size="12.5" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">session:ada</text>
+<rect x="238.6" y="170.0" width="205.7" height="34.0" fill="#059669" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="158.0" y="193.0" font-size="12.5" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">cart:ada-42</text>
+<text x="581.4" y="92.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10:30: 600 s left at 10:20</text>
+<text x="444.3" y="162.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10:20: gone</text>
+<text x="360.0" y="288.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">session: TTL 1800 s from 10:00   |   cart: TTL 900 s from 10:05</text>
+</svg>

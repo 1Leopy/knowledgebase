@@ -29,6 +29,7 @@ By the end you will be able to:
 0. [[databases/00-what-a-database-is|What a Database Is]]: why not just use files, the promises a database makes (called ACID), and the different kinds of database.
 1. [[databases/01-your-first-sql|Your First SQL Queries]]: creating tables, asking questions, totals, combining two tables, and changing data safely. Everything you need before the rest of the course.
 2. [[databases/02-the-relational-model|The Relational Model]]: the idea behind tables, and why you describe *what* you want instead of *how* to get it.
+15. [[databases/15-nosql-models|NoSQL Models]]: the four shapes data takes beside tables — document, wide-column, key-value and graph — taught on Mama Put, and choosing between them by access pattern.
 3. [[databases/03-storage-and-page-layout|Storage and Page Layout]]: how rows are actually laid out on disk, in fixed-size blocks called pages. It has a hands-on lab you can do without installing a database; do it before moving on.
 4. [[databases/04-b-trees-and-indexes/index|B-Trees and Indexes]]: how an index lets the database find one row among millions in a few steps, like the index at the back of a book. And when an index makes things worse.
 5. [[databases/05-lsm-trees|LSM Trees]]: a different way of storing data that's built for writing very fast.
@@ -83,8 +84,8 @@ These reference files are for looking things up, not reading through.
 
 ## About this course
 
-- **Size:** the course is 15 lessons (00 to the solutions page), about 75,000 words, written in August 2026 and brought to standard in December 2026. The five reference files are older and much longer (about 11,600 lines).
+- **Size:** the course is 16 lessons (00–15, solutions page included), about 79,000 words, written in August 2026 and brought to standard in December 2026. The five reference files are older and much longer (about 11,600 lines).
 - **Where it came from:** the standard books (*Database Internals*, *Designing Data-Intensive Applications*, *Architecture of a Database System*) and the Postgres and MySQL documentation, not from running a large database in production. It's strongest on how things work, and thinner on judgement, such as how bad a given slowdown is in practice.
-- **Teaching quality:** lessons 00–13 meet the full lesson standard (worked examples, practice, checks) after the December 2026 standard pass, and the solutions page (14) now carries a picture for its one equation; Your First SQL was added in November 2026 and moved after What a Database Is in December 2026.
+- **Teaching quality:** lessons 00–13 and 15 (NoSQL Models, placed after 02 in reading order) meet the full lesson standard (worked examples, practice, checks) after the December 2026 standard pass, and the solutions page (14) now carries a picture for its one equation; Your First SQL was added in November 2026 and moved after What a Database Is in December 2026.
 - **Not covered yet:** data warehouses, stream processing, vector databases, and time-series databases.
 - **Further reading:** *Database Internals* (Petrov), *Designing Data-Intensive Applications* (Kleppmann), *The Art of PostgreSQL*.

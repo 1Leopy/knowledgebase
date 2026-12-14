@@ -492,6 +492,8 @@ Work each one out on paper first, then open the answer. Fresh numbers, same meth
 
 You can turn a table into algebra by hand, count a product before filtering it, push a filter below a join, and say exactly what NULL does to comparisons and averages.
 
+For the shapes tables replace — document, wide-column, key-value and graph — read [[databases/15-nosql-models|NoSQL Models]], placed after this lesson in reading order.
+
 **Next:** [[databases/03-storage-and-page-layout|Storage and Page Layout]]. A table is an idea; next you see what it really is on disk, rows packed into fixed-size pages, because every later trick (indexes, joins, crash safety) works on those pages.
 
 ## Related
