@@ -83,7 +83,7 @@ Continue. Do not jump to the end.
 ## Small steps 13 to 15: the first value, collecting, and checking (steep slope)
 <!-- bite: 0810f3c1-3aa7-4b0b-b208-0c7914bbb7b2 -->
 
-13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c'$ out in full; do not leave it as only "$c'$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. The $x_0$ and $y_0$ parts cancel in pairs, leaving $p_0 = 2dx - dy$.
+13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c'$ out in full; do not leave it as only "$c'$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. Cancel the $y_0$ pair on its own line. Then cancel the $x_0$ pair on its own line. That leaves $p_0 = 2dx - dy$.
 14. Stop deriving here. Write every equation you found together in one list: the two gaps, their difference, $p_k$, the rule, the two updates, and $p_0$.
 15. Last job: check with real numbers. Pick one line, put its numbers into every equation in your list, and see whether the squares chosen really are the squares nearest the true line. The worked table below is that check.
 
@@ -92,9 +92,23 @@ That is more than six steps, and that is the point: no step asks you to do two t
 ## Step 1 and Step 2: the candidates and the two distances
 <!-- bite: 353b71b5-f20a-424e-a913-754ffc28c8c9 -->
 
-**Step 1.** Pixel $(x_k, y_k)$ has just been plotted. The line is steep, so $y$ goes up by 1 every step: the next row is $y_k + 1$. We need the line's $x$ on that row, so turn $y = mx + b$ round to $x = (y - b)/m$ and put $y = y_k + 1$ in: **on row $y_k + 1$ the true line is at $x = \dfrac{y_k + 1 - b}{m}$**. The candidates are the left pixel $(x_k, y_k + 1)$ and the right pixel $(x_k + 1, y_k + 1)$.
+**Step 1.** Pixel $(x_k, y_k)$ has just been plotted.
 
-**Step 2.** The distances are now sideways: from $x_k$ across to the line, and from the line across to $x_k + 1$:
+The line is steep, so $y$ goes up by 1 every step. The next row is $y_k + 1$.
+
+We need the line's $x$ on that row. The unknown is $x$, so make $x$ the subject of the line equation, one operation at a time. Start with $y = mx + b$. Subtract $b$ from both sides: $y - b = mx$. Divide both sides by $m$: $x = (y - b)/m$.
+
+Now put $y = y_k + 1$ in. **On row $y_k + 1$ the true line is at $x = \dfrac{y_k + 1 - b}{m}$.**
+
+The two squares you may colour next are:
+
+- **the left pixel** $(x_k, y_k + 1)$: $x$ stays where it was;
+- **the right pixel** $(x_k + 1, y_k + 1)$: $x$ goes up by 1.
+
+## Step 2 continued: the two distances (steep slope)
+<!-- bite: 4848e677-cde5-43d1-8843-e7d8ac308aee -->
+
+**Step 2.** The distances are now sideways. First, the gap from the left square across to the line: that is $x - x_k$. Next, the gap from the line across to the right square: that is $(x_k + 1) - x$:
 
 ![For a steep line the pixel at row y_k is plotted; at row y_k + 1 the true line sits at x between the left candidate x_k and the right candidate x_k + 1; d_left is the gap back to x_k and d_right the gap on to x_k + 1.](images/bresenham-two-distances-steep.svg)
 
@@ -103,13 +117,39 @@ $$d_{left} = x - x_k \qquad d_{right} = (x_k + 1) - x$$
 ## Step 3: the difference
 <!-- bite: 09632725-8871-46d8-b6b5-76d4f2d0d013 -->
 
-**The left pixel is closer when $d_{left} - d_{right} < 0$.** Expand it the same way as before, then put in the line's $x$ from Step 1:
+**The left pixel is closer exactly when $d_{left} - d_{right} < 0$.** So we work out $d_{left} - d_{right}$, one operation per line.
+
+First, put the two distances in, each in its own brackets:
 
 $$\begin{aligned}
-d_{left} - d_{right} &= (x - x_k) - (x_k + 1 - x) \\
-&= x - x_k - x_k - 1 + x \\
-&= 2x - 2x_k - 1 \\
-&= \frac{2(y_k + 1 - b)}{m} - 2x_k - 1
+d_{left} - d_{right} &= (x - x_k) - (x_k + 1 - x) && \text{put the two distances in}
+\end{aligned}$$
+
+Next, open the second bracket. The minus sign in front of it flips every sign inside it:
+
+$$\begin{aligned}
+&= x - x_k - x_k - 1 + x && \text{open the second bracket}
+\end{aligned}$$
+
+## Step 3 continued: collect the like terms (steep slope)
+<!-- bite: ba177b38-e85e-40c1-871b-d132a98112b8 -->
+
+Now collect the like terms, one pair at a time. First the two $x$ terms:
+
+$$\begin{aligned}
+&= 2x - x_k - x_k - 1 && \text{collect the } x \text{ terms}
+\end{aligned}$$
+
+Next the two $x_k$ terms:
+
+$$\begin{aligned}
+&= 2x - 2x_k - 1 && \text{collect the } x_k \text{ terms}
+\end{aligned}$$
+
+Last, put the line's $x$ from Step 1 in, in place of $x$:
+
+$$\begin{aligned}
+&= \frac{2(y_k + 1 - b)}{m} - 2x_k - 1 && \text{put } x = \frac{y_k + 1 - b}{m} \text{ in}
 \end{aligned}$$
 
 In the picture for Steps 1 and 2: negative means the red dot is nearer the left square, so $x$ stays.
@@ -117,12 +157,37 @@ In the picture for Steps 1 and 2: negative means the red dot is nearer the left 
 ## Step 4: clear the fraction to get the decision parameter
 <!-- bite: 70f55dbd-3d09-4d43-b932-122ebaa4794d -->
 
-Dividing by $m = dy/dx$ is the same as multiplying by $dx/dy$, so the fraction is now $dx/dy$. **Multiply the whole difference by $dy$.** It's positive, so the sign doesn't change:
+The difference still has a fraction in it: $1/m$. First, rewrite that one fraction. Since $m = dy/dx$, dividing by $m$ is the same as multiplying by $dx/dy$ — so $1/m = dx/dy$, and $2/m = 2dx/dy$.
+
+**Multiply the whole difference by $dy$.** Do that one operation now, and look at what it does to the first term: the $dy$ cancels the bottom of $2dx/dy$, leaving $2dx$:
 
 $$\begin{aligned}
-p_k = dy\,(d_{left} - d_{right}) &= dy\left[\frac{2dx}{dy}(y_k + 1 - b) - 2x_k - 1\right] \\
-&= 2dx\,(y_k + 1 - b) - 2dy\,x_k - dy \\
-&= 2dx\,y_k - 2dy\,x_k + c', \qquad c' = 2dx(1 - b) - dy
+p_k = dy\,(d_{left} - d_{right}) &= dy\left[\frac{2dx}{dy}(y_k + 1 - b) - 2x_k - 1\right] && \text{put the difference in} \\
+&= 2dx\,(y_k + 1 - b) - 2dy\,x_k - dy && \text{multiply by } dy
+\end{aligned}$$
+
+Multiplying by $dy$ is safe because $dy$ is positive, so the sign does not change — and the sign is all we use.
+
+## Step 4 continued: open the bracket and collect $c'$
+<!-- bite: c7ff37bc-3a7d-46f8-af52-a3e145279bcd -->
+
+Next, open the first bracket, $2dx\,(y_k + 1 - b)$ — and only that bracket:
+
+$$\begin{aligned}
+&= 2dx\,y_k + 2dx - 2dx\,b - 2dy\,x_k - dy && \text{open } 2dx(y_k + 1 - b)
+\end{aligned}$$
+
+Now collect every term that has no $y_k$ and no $x_k$ in it, and call that collection $c'$:
+
+$$\begin{aligned}
+&= 2dx\,y_k - 2dy\,x_k + c' && \text{collect the terms without } y_k \text{ or } x_k
+\end{aligned}$$
+
+Written out, the collected terms are $2dx - 2dx\,b - dy$. Now factor $2dx$ out of the first two of those terms — one operation:
+
+$$\begin{aligned}
+c' &= 2dx - 2dx\,b - dy && \text{the collected terms} \\
+c' &= 2dx(1 - b) - dy && \text{factor out } 2dx \text{ from the first two terms}
 \end{aligned}$$
 
 $c'$ is the same number at every step. The rule:
@@ -140,19 +205,38 @@ For a steep line $p_k$ is $dy$ times the difference of these two gaps. When the 
 ## Step 5: the update
 <!-- bite: 41135f05-5502-4bb0-9a56-7117f1bdd9dc -->
 
-**Write $p$ for the next step and take $p_k$ away; $c'$ cancels:**
+We work out how $p$ *changes* from one step to the next, the same way as part 3.
+
+First, write the formula for the next step, $p_{k+1}$:
+
+$$p_{k+1} = 2dx\,y_{k+1} - 2dy\,x_{k+1} + c'$$
+
+Now write the formula for this step, $p_k$, underneath it:
+
+$$p_k = 2dx\,y_k - 2dy\,x_k + c'$$
+
+Now subtract the second formula from the first, term by term:
 
 $$\begin{aligned}
-p_{k+1} &= 2dx\,y_{k+1} - 2dy\,x_{k+1} + c' \\
-p_k &= 2dx\,y_k - 2dy\,x_k + c' \\
-p_{k+1} - p_k &= 2dx\,(y_{k+1} - y_k) - 2dy\,(x_{k+1} - x_k) \\
-&= 2dx - 2dy\,(x_{k+1} - x_k) \qquad \text{because } y_{k+1} = y_k + 1
+p_{k+1} - p_k &= \big(2dx\,y_{k+1} - 2dy\,x_{k+1} + c'\big) - \big(2dx\,y_k - 2dy\,x_k + c'\big) && \text{put both formulas in} \\
+&= 2dx\,(y_{k+1} - y_k) - 2dy\,(x_{k+1} - x_k) && \text{subtract term by term; the } c' \text{ terms cancel}
+\end{aligned}$$
+
+Last, put $y_{k+1} - y_k = 1$ in — $y$ always goes up by 1 on a steep line:
+
+$$\begin{aligned}
+&= 2dx - 2dy\,(x_{k+1} - x_k) && \text{put } y_{k+1} - y_k = 1 \text{ in}
 \end{aligned}$$
 
 ## Step 5: the two updates
 <!-- bite: 23e0458f-5f6c-40d2-99ef-79a52a12aaa9 -->
 
-$x_{k+1} - x_k$ is 0 if $x$ stayed and 1 if it moved:
+$x_{k+1} - x_k$ can only be 0 or 1. Work out each case on its own line:
+
+- **$x$ stayed:** then $x_{k+1} - x_k = 0$. Put 0 in: $p_{k+1} - p_k = 2dx - 2dy(0)$. That is $p_{k+1} = p_k + 2dx$.
+- **$x$ went up by 1:** then $x_{k+1} - x_k = 1$. Put 1 in: $p_{k+1} - p_k = 2dx - 2dy$. That is $p_{k+1} = p_k + 2dx - 2dy$.
+
+So there are only two updates, written together as pieces:
 
 ![Steep line: y always goes up 1; if x stays p grows by 2dx, if x goes up p grows by 2dx − 2dy](images/bresenham-update-steep.svg)
 
@@ -161,22 +245,96 @@ $$p_{k+1} = \begin{cases} p_k + 2dx & p_k < 0 \;\;(x \text{ stays}) \\ p_k + 2dx
 ## Step 6: the start value
 <!-- bite: ce996902-7670-4061-acad-cbd6436c8bb5 -->
 
-**Put the start point $(x_0, y_0)$ into $p_k$**, with $c'$ written out:
+We need $c'$ only once — for the very first value, $p_0$.
 
-$$p_0 = 2dx\,y_0 - 2dy\,x_0 + 2dx - 2dx\,b - dy$$
+First, put the start point $(x_0, y_0)$ into the $p_k$ formula. That one substitution gives:
 
-**The start point is on the line**, exactly as in part 3: $b = y_0 - \frac{dy}{dx}x_0$, so $2dx\,b = 2dx\,y_0 - 2dy\,x_0$. This time it comes with a minus sign in front, so the bracket flips, in the next bite.
+$$\begin{aligned}
+p_0 &= 2dx\,y_0 - 2dy\,x_0 + c' && \text{put } x_0, y_0 \text{ in}
+\end{aligned}$$
+
+Now write $c'$ out in full, in place of the letter $c'$:
+
+$$\begin{aligned}
+&= 2dx\,y_0 - 2dy\,x_0 + 2dx(1 - b) - dy && \text{write } c' \text{ out in full}
+\end{aligned}$$
+
+Now open the bracket $2dx(1 - b)$ — and only that bracket:
+
+$$\begin{aligned}
+&= 2dx\,y_0 - 2dy\,x_0 + 2dx - 2dx\,b - dy && \text{open } 2dx(1-b)
+\end{aligned}$$
+
+## Step 6 continued: finding $2dx\,b$ without $b$ (steep slope)
+<!-- bite: 2b53b5de-5959-4b8d-9e67-19322dcfe5ce -->
+
+Next, we need $2dx\,b$ without $b$ in it. **The start point is on the line**, exactly as in part 3, so $y_0 = m x_0 + b$.
+
+Subtract $m x_0$ from both sides:
+
+$$\begin{aligned}
+b &= y_0 - m x_0 && \text{subtract } m x_0 \text{ from both sides}
+\end{aligned}$$
+
+Put $m = \dfrac{dy}{dx}$ in:
+
+$$\begin{aligned}
+b &= y_0 - \frac{dy}{dx}x_0 && \text{put } m = \frac{dy}{dx} \text{ in}
+\end{aligned}$$
+
+## Step 6 continued: multiplying by $2dx$ (steep slope)
+<!-- bite: 5e54b63b-ea81-4947-8d43-ad564fd2a277 -->
+
+Multiply both sides by $2dx$:
+
+$$\begin{aligned}
+2dx\,b &= 2dx\,y_0 - 2dx\left(\frac{dy}{dx}x_0\right) && \text{multiply both sides by } 2dx
+\end{aligned}$$
+
+Now simplify only the second term, where the $dx$ cancels:
+
+$$\begin{aligned}
+2dx\,b &= 2dx\,y_0 - 2dy\,x_0 && \text{cancel the } dx \text{ in the second term}
+\end{aligned}$$
+
+In the next bite, put that in place of $2dx\,b$ in $p_0$. Watch the minus sign in front of it this time.
 
 ## Step 6: b cancels
 <!-- bite: a46d43b5-7d84-4434-a501-9183a2de6935 -->
 
-Replace $2dx\,b$ in $p_0$ with $2dx\,y_0 - 2dy\,x_0$, keeping the minus sign in front of it:
+Now replace $2dx\,b$ in $p_0$ with $2dx\,y_0 - 2dy\,x_0$ — that replacement only, keeping the minus sign in front of the bracket:
 
 ![The start point (x_0, y_0) is on the line y = mx + b, so b = y_0 − m x_0; for (1, 1) to (8, 5) that is 3/7](images/bresenham-start-point.svg)
 
 $$\begin{aligned}
-p_0 &= 2dx\,y_0 - 2dy\,x_0 + 2dx - (2dx\,y_0 - 2dy\,x_0) - dy \\
-&= 2dx - dy
+p_0 &= 2dx\,y_0 - 2dy\,x_0 + 2dx - (2dx\,y_0 - 2dy\,x_0) - dy && \text{put } 2dx\,b \text{ in}
+\end{aligned}$$
+
+Now open the bracket. The minus sign in front of it flips every sign inside it:
+
+$$\begin{aligned}
+&= 2dx\,y_0 - 2dy\,x_0 + 2dx - 2dx\,y_0 + 2dy\,x_0 - dy && \text{open the bracket}
+\end{aligned}$$
+
+## Step 6 continued: the cancellations (steep slope)
+<!-- bite: 7e2d293a-b4e0-43ab-9662-0176f6014ac0 -->
+
+Now bring the cancelling pairs next to each other — collect the $y_0$ terms together, and the $x_0$ terms together:
+
+$$\begin{aligned}
+&= 2dx\,y_0 - 2dx\,y_0 - 2dy\,x_0 + 2dy\,x_0 + 2dx - dy && \text{collect the pairs}
+\end{aligned}$$
+
+Now cancel the $y_0$ pair only:
+
+$$\begin{aligned}
+&= -2dy\,x_0 + 2dy\,x_0 + 2dx - dy && \text{cancel the } y_0 \text{ terms}
+\end{aligned}$$
+
+Now cancel the $x_0$ pair only:
+
+$$\begin{aligned}
+p_0 &= 2dx - dy && \text{cancel the } x_0 \text{ terms}
 \end{aligned}$$
 
 (The picture is part 3's gentle line; the reasoning, "the start point is on the line", is the same for any line.)
@@ -184,11 +342,63 @@ p_0 &= 2dx\,y_0 - 2dy\,x_0 + 2dx - (2dx\,y_0 - 2dy\,x_0) - dy \\
 ## Check it with numbers
 <!-- bite: 90386b13-a838-430a-95fc-526fd376cba1 -->
 
-Take $(2, 1)$ to $(5, 8)$: $dx = 3$, $dy = 7$. The start point is on the line, so $b = 1 - \frac{7}{3}(2) = -\frac{11}{3}$, and
+Take $(2, 1)$ to $(5, 8)$.
 
-$$c' = 2dx(1 - b) - dy = 6\left(1 + \tfrac{11}{3}\right) - 7 = 28 - 7 = 21$$
+Subtract the $x$ values: $dx = 5 - 2 = 3$. Subtract the $y$ values: $dy = 8 - 1 = 7$. Divide: $m = dy/dx = 7/3$.
 
-Long formula at $(2, 1)$: $p_0 = 2(3)(1) - 2(7)(2) + 21 = -1$. Short: $2dx - dy = 6 - 7 = -1$. At $(2, 2)$: $2(3)(2) - 2(7)(2) + 21 = 5$, the same as $-1 + 2dx = 5$ in the table below.
+Now find $b$. The start point is on the line, so $b = y_0 - m x_0$. Put the start point $(2, 1)$ and $m = 7/3$ in:
+
+$$\begin{aligned}
+b &= 1 - \tfrac73(2) && \text{put } y_0 = 1,\ x_0 = 2,\ m = \tfrac73 \text{ in} \\
+b &= 1 - \tfrac{14}{3} && \text{multiply: } \tfrac73(2) = \tfrac{14}{3} \\
+b &= -\tfrac{11}{3} && \text{subtract}
+\end{aligned}$$
+
+## Check it with numbers: working out $c'$
+<!-- bite: ab29ca2e-8002-48f5-9893-416ae01d3c25 -->
+
+Now work out $c' = 2dx(1 - b) - dy$, one operation per line:
+
+$$\begin{aligned}
+c' &= 2dx(1 - b) - dy && \text{the formula} \\
+c' &= 2(3)(1 - b) - 7 && \text{put } dx = 3,\ dy = 7 \text{ in} \\
+c' &= 6(1 - b) - 7 && \text{multiply: } 2(3) = 6 \\
+c' &= 6\left(1 - \left(-\tfrac{11}{3}\right)\right) - 7 && \text{put } b = -\tfrac{11}{3} \text{ in} \\
+c' &= 6\left(1 + \tfrac{11}{3}\right) - 7 && \text{subtract inside the bracket} \\
+c' &= 6\left(\tfrac{14}{3}\right) - 7 && \text{add inside the bracket} \\
+c' &= 28 - 7 && \text{multiply: } 6\left(\tfrac{14}{3}\right) = 28 \\
+c' &= 21 && \text{subtract}
+\end{aligned}$$
+
+## Check it with numbers: $p_0$, long way and short way
+<!-- bite: 9c81360f-47af-4d4e-a17b-25b8c0811542 -->
+
+**Long way, at the start pixel $(2, 1)$.** Put $y_0 = 1$, $x_0 = 2$, $dx = 3$, $dy = 7$ and $c' = 21$ into $p_0 = 2dx\,y_0 - 2dy\,x_0 + c'$:
+
+$$\begin{aligned}
+p_0 &= 2(3)(1) - 2(7)(2) + 21 && \text{put the values in}
+\end{aligned}$$
+
+Multiply the first product: $2(3) = 6$, then $6(1) = 6$. Multiply the second product: $2(7) = 14$, then $14(2) = 28$. Subtract: $6 - 28 = -22$. Add: $-22 + 21 = -1$.
+
+**Short way.** $p_0 = 2dx - dy$. Put the values in: $p_0 = 2(3) - 7$. Multiply: $2(3) = 6$, giving $p_0 = 6 - 7$. Subtract: $p_0 = -1$.
+
+Same answer, long way and short way: $p_0 = -1$.
+
+## Check it with numbers: the next pixel, long way and by the update (steep slope)
+<!-- bite: 13f697ef-3810-4a46-a2dc-4fa303707d45 -->
+
+**At the next pixel, $(2, 2)$, long way.** Put $y_k = 2$, $x_k = 2$ into $p_k = 2dx\,y_k - 2dy\,x_k + c'$:
+
+$$\begin{aligned}
+p_1 &= 2(3)(2) - 2(7)(2) + 21 && \text{put the values in}
+\end{aligned}$$
+
+Multiply the first product: $2(3) = 6$, then $6(2) = 12$. Multiply the second product: $2(7) = 14$, then $14(2) = 28$. Subtract: $12 - 28 = -16$. Add: $-16 + 21 = 5$.
+
+**At the next pixel, by the update.** $p_0 = -1 < 0$, so $x$ stays, and the update adds $2dx$. Multiply: $2dx = 2(3) = 6$. Add it to $p_0$: $-1 + 6 = 5$.
+
+Same answer again: $5$, long way and update — the same $5$ as in the table below.
 
 ## The two cases side by side
 <!-- bite: 403099d7-298b-4146-9d2a-b34974e5a55f -->
@@ -222,7 +432,7 @@ The real paper's question: "With illustration, derive an expression to execute B
 ## Bresenham worked: steep line (2, 1) to (5, 8)
 <!-- bite: af68eaef-2e20-44f0-b934-d2f06f52db74 -->
 
-$dx = 3$, $dy = 7$, $m = 7/3 > 1$, so step $y$. $p_0 = 2dx - dy = -1$. Updates: $+2dx = +6$ ($x$ stays) or $2dx - 2dy = -8$ ($x$ goes up).
+Subtract the $x$ values: $dx = 5 - 2 = 3$. Subtract the $y$ values: $dy = 8 - 1 = 7$. Divide: $m = 7/3 > 1$, so step $y$. Find $p_0$: put the values in, $p_0 = 2(3) - 7$; multiply, $2(3) = 6$, giving $p_0 = 6 - 7$; subtract, $p_0 = -1$. If $p < 0$, $x$ stays: multiply, $2dx = 2(3) = 6$, and add $+6$. If $p \ge 0$, $x$ goes up: $2dx$ is already 6; multiply, $2dy = 2(7) = 14$; subtract, $6 - 14 = -8$, and add $-8$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -264,7 +474,7 @@ Each arrow is a line leaving the start point. Blue ones are gentle and step $x$;
 ## Bresenham worked: steep, going left, (12, 3) to (5, 19)
 <!-- bite: c58f1104-4caa-4064-a1bd-17ad1c2dbe14 -->
 
-$dx = 7$, $dy = 16$: step $y$; $x$ moves left ($sx = -1$). $p_0 = 2dx - dy = -2$. If $p < 0$: $p \mathrel{+}= 14$, $x$ stays. If $p \ge 0$: $x \mathrel{-}= 1$, $p \mathrel{+}= -18$. Then $y \mathrel{+}= 1$.
+Subtract the $x$ values: $5 - 12 = -7$; take the absolute value, $dx = 7$. Subtract the $y$ values: $dy = 19 - 3 = 16$. Since $dy > dx$, step $y$. $x$ goes from 12 down to 5, so $sx = -1$: when $x$ moves, it moves left. Find $p_0$: put the values in, $p_0 = 2(7) - 16$; multiply, $2(7) = 14$, giving $p_0 = 14 - 16$; subtract, $p_0 = -2$. If $p < 0$, $x$ stays: multiply, $2dx = 2(7) = 14$, and add it, $p \mathrel{+}= 14$. If $p \ge 0$, $x$ moves left: $2dx$ is already 14; multiply, $2dy = 2(16) = 32$; subtract, $14 - 32 = -18$, and add it, $p \mathrel{+}= -18$; then $x \mathrel{-}= 1$. Then $y \mathrel{+}= 1$.
 
 | k | p | pixel | k | p | pixel |
 |---|---|---|---|---|---|
@@ -292,7 +502,7 @@ The same table on the grid. $y$ goes up one row each step, and $x$ moves one col
 
 **Knowns:** start $(3, 9)$, end $(5, 2)$. **Unknowns:** $dx = ?$, $dy = ?$, $sx = ?$, $sy = ?$, $p_0 = ?$ and the two updates.
 
-$dx = |5 - 3| = 2$, $dy = |2 - 9| = 7$. $dy > dx$, so step $y$. $y$ goes from 9 down to 2, so $sy = -1$; $x$ goes right, so $sx = +1$. $p_0 = 2dx - dy = 4 - 7 = -3$. Updates: $+2dx = +4$ ($x$ stays) or $2dx - 2dy = 4 - 14 = -10$ ($x + 1$).
+Subtract the $x$ values: $dx = |5 - 3| = 2$. Subtract the $y$ values: $dy = |2 - 9| = 7$. Compare: $dy > dx$, so step $y$. $x$ goes from 3 up to 5, so $sx = +1$. $y$ goes from 9 down to 2, so $sy = -1$. Find $p_0$: put the values in, $p_0 = 2(2) - 7$; multiply, $2(2) = 4$, giving $p_0 = 4 - 7$; subtract, $p_0 = -3$. If $p < 0$, $x$ stays: multiply, $2dx = 2(2) = 4$, and add $+4$. If $p \ge 0$, $x$ goes up by 1: $2dx$ is already 4; multiply, $2dy = 2(7) = 14$; subtract, $4 - 14 = -10$, and add $-10$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -317,7 +527,7 @@ $dx = |5 - 3| = 2$, $dy = |2 - 9| = 7$. $dy > dx$, so step $y$. $y$ goes from 9 
 
 **Knowns:** start $(4, 0)$, end $(5, 9)$. **Unknowns:** $dx$, $dy$, $p_0$, the updates.
 
-$dx = 5 - 4 = 1$, $dy = 9 - 0 = 9$. Step $y$, both signs $+1$. $p_0 = 2(1) - 9 = -7$. Updates: $+2$ ($x$ stays) or $2 - 18 = -16$ ($x + 1$).
+Subtract the $x$ values: $dx = 5 - 4 = 1$. Subtract the $y$ values: $dy = 9 - 0 = 9$. Compare: $dy > dx$, so step $y$. $x$ goes up and $y$ goes up, so both signs are $+1$. Find $p_0$: put the values in, $p_0 = 2(1) - 9$; multiply, $2(1) = 2$, giving $p_0 = 2 - 9$; subtract, $p_0 = -7$. If $p < 0$, $x$ stays: multiply, $2dx = 2(1) = 2$, and add $+2$. If $p \ge 0$, $x$ goes up by 1: $2dx$ is already 2; multiply, $2dy = 2(9) = 18$; subtract, $2 - 18 = -16$, and add $-16$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -344,7 +554,7 @@ $p$ climbs slowly by $+2$ until it reaches 0 or more, then drops hard by $-16$. 
 
 **Knowns:** start $(8, 9)$, end $(2, 2)$. **Unknowns:** $dx$, $dy$, $sx$, $sy$, $p_0$, the updates.
 
-$dx = |2 - 8| = 6$, $dy = |2 - 9| = 7$. $dy > dx$, so step $y$ (only just: $m = 7/6$). Both go down: $sx = -1$, $sy = -1$. $p_0 = 2(6) - 7 = 5$. Updates: $+12$ ($x$ stays) or $12 - 14 = -2$ ($x$ moves left).
+Subtract the $x$ values: $dx = |2 - 8| = 6$. Subtract the $y$ values: $dy = |2 - 9| = 7$. Compare: $dy > dx$, so step $y$ — only just, since $m = 7/6$ (divide: $7/6$). $x$ goes from 8 down to 2, so $sx = -1$. $y$ goes from 9 down to 2, so $sy = -1$. Find $p_0$: put the values in, $p_0 = 2(6) - 7$; multiply, $2(6) = 12$, giving $p_0 = 12 - 7$; subtract, $p_0 = 5$. If $p < 0$, $x$ stays: multiply, $2dx = 2(6) = 12$, and add $+12$. If $p \ge 0$, $x$ moves left: $2dx$ is already 12; multiply, $2dy = 2(7) = 14$; subtract, $12 - 14 = -2$, and add $-2$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -437,7 +647,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   dx = 4, dy = 13, steep, so step y: dy + 1 = 14 pixels.
+   Subtract the $x$ values: $dx = 7 - 3 = 4$. Subtract the $y$ values: $dy = 15 - 2 = 13$. Compare: $dy > dx$, so the line is steep and Bresenham steps $y$. Add: $dy + 1 = 13 + 1 = 14$ pixels.
 
    </details>
 
@@ -446,7 +656,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   −3. dx = 3 and dy = 9, so p₀ = 2(3) − 9 = −3. Since p₀ < 0, x stays at the next row: the second pixel is (3, 3).
+   −3. Subtract the $x$ values: $dx = 6 - 3 = 3$. Subtract the $y$ values: $dy = 11 - 2 = 9$. Multiply: $2dx = 2(3) = 6$. Subtract: $p_0 = 6 - 9 = -3$. Since $p_0 < 0$, $x$ stays at the next row: the second pixel is $(3, 3)$.
 
    </details>
 
@@ -459,7 +669,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Step x, going left and up. |dx| = 4 and |dy| = 3, so the line is gentle and x is stepped. It goes from x = 5 to x = 1 (left, sx = −1) and from y = 5 to y = 8 (up, sy = +1).
+   Step $x$, going left and up. Subtract the $x$ values: $1 - 5 = -4$; take the absolute value, $|dx| = 4$. Subtract the $y$ values: $8 - 5 = 3$; take the absolute value, $|dy| = 3$. Compare: $|dx| > |dy|$, so the line is gentle and $x$ is stepped. $x$ goes from 5 down to 1, so $sx = -1$ (left). $y$ goes from 5 up to 8, so $sy = +1$ (up).
 
    </details>
 
@@ -468,7 +678,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   (1,0) (1,1) (2,2) (2,3) (2,4) (3,5) (3,6). It steps y, so there is one pixel per row: dy + 1 = 7. p₀ = 2dx − dy = −2; add 4 when p < 0 (x stays), add −8 when p ≥ 0 (x goes right).
+   (1,0) (1,1) (2,2) (2,3) (2,4) (3,5) (3,6). It steps $y$, so there is one pixel per row: subtract, $dy = 6 - 0 = 6$; add, $dy + 1 = 6 + 1 = 7$ pixels. Subtract the $x$ values: $dx = 3 - 1 = 2$. Multiply: $2dx = 2(2) = 4$. Subtract: $p_0 = 4 - 6 = -2$. Stay update ($p < 0$, $x$ stays): add $2dx = 4$. Go-right update ($p \ge 0$): multiply, $2dy = 2(6) = 12$; subtract, $4 - 12 = -8$; add $-8$.
 
    </details>
 
@@ -477,7 +687,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   (1,6) (2,5) (2,4) (3,3) (3,2) (4,1) (4,0). |dx| = 3, |dy| = 6, so step y with sy = −1, and sx = +1. p₀ = 2(3) − 6 = 0, so x moves straight away. Then p alternates −6, 0, −6, 0, −6: x moves after every 0 and stays after every −6.
+   (1,6) (2,5) (2,4) (3,3) (3,2) (4,1) (4,0). Subtract the $x$ values: $dx = 4 - 1 = 3$. Subtract the $y$ values: $0 - 6 = -6$; take the absolute value, $|dy| = 6$. Compare: $dy > dx$, so step $y$. $y$ goes down, so $sy = -1$. $x$ goes right, so $sx = +1$. Multiply: $2dx = 2(3) = 6$. Subtract: $p_0 = 6 - 6 = 0$, so $x$ moves straight away. The move update adds $2dx - 2dy$: multiply, $2dy = 2(6) = 12$; subtract, $6 - 12 = -6$. So $p$ alternates $-6, 0, -6, 0, -6$: $x$ moves after every 0 and stays after every $-6$.
 
    </details>
 
@@ -486,7 +696,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   −1. dx = |6 − 2| = 4 and dy = |1 − 10| = 9, so the line is steep and p₀ = 2dx − dy = 8 − 9 = −1. The line goes down, but that only makes sy = −1; p₀ uses |dx| and |dy|. Negative, so x stays: the second pixel is (2, 9).
+   −1. Subtract the $x$ values: $dx = 6 - 2 = 4$. Subtract the $y$ values: $1 - 10 = -9$; take the absolute value, $dy = 9$. Compare: $dy > dx$, so the line is steep. Multiply: $2dx = 2(4) = 8$. Subtract: $p_0 = 8 - 9 = -1$. The line goes down, but that only makes $sy = -1$; $p_0$ uses $|dx|$ and $|dy|$. Negative, so $x$ stays: the second pixel is $(2, 9)$.
 
    </details>
 
@@ -495,7 +705,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   dx = 5, dy = 11, steep. p₀ = 2(5) − 11 = −1. Stay: add 2dx = 10. Move across: add 2dx − 2dy = 10 − 22 = −12.
+   Subtract the $x$ values: $dx = 5 - 0 = 5$. Subtract the $y$ values: $dy = 11 - 0 = 11$. Compare: $dy > dx$, so steep. Multiply: $2dx = 2(5) = 10$. Subtract: $p_0 = 10 - 11 = -1$. Stay: add $2dx = 10$ (already multiplied above). Move across: multiply, $2dy = 2(11) = 22$; subtract, $2dx - 2dy = 10 - 22 = -12$; add $-12$.
 
    </details>
 
@@ -504,7 +714,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   3. dx = 4, dy = 5, so the line is steep (only just) and y is stepped. p₀ = 2(4) − 5 = 3, which is ≥ 0, so x moves on: (3, 2).
+   3. Subtract the $x$ values: $dx = 6 - 2 = 4$. Subtract the $y$ values: $dy = 6 - 1 = 5$. Compare: $dy > dx$ (only just), so the line is steep and $y$ is stepped. Multiply: $2dx = 2(4) = 8$. Subtract: $p_0 = 8 - 5 = 3$, which is $\ge 0$, so $x$ moves on: $(3, 2)$.
 
    </details>
 
@@ -513,7 +723,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   (4,0) (4,1) (3,2) (3,3) (2,4) (2,5). |dx| = 2, |dy| = 5, so step y with sy = +1 and sx = −1. p₀ = 4 − 5 = −1. Add 4 when p < 0, add −6 when p ≥ 0: p runs −1, 3, −3, 1, −5. x moves left twice (dx = 2) and stays three times (dy − dx = 3).
+   (4,0) (4,1) (3,2) (3,3) (2,4) (2,5). Subtract the $x$ values: $2 - 4 = -2$; take the absolute value, $|dx| = 2$. Subtract the $y$ values: $dy = 5 - 0 = 5$. Compare: $dy > dx$, so step $y$. $y$ goes up, so $sy = +1$. $x$ goes left, so $sx = -1$. Multiply: $2dx = 2(2) = 4$. Subtract: $p_0 = 4 - 5 = -1$. Stay update: add $2dx = 4$. Move update: multiply, $2dy = 2(5) = 10$; subtract, $4 - 10 = -6$; add $-6$. So $p$ runs $-1, 3, -3, 1, -5$. $x$ moves left $dx = 2$ times. $x$ stays $dy - dx$ times: subtract, $5 - 2 = 3$ times.
 
    </details>
 
@@ -522,7 +732,7 @@ Try each one before you open the answer.
 
     <details><summary>Answer</summary>
 
-    pₖ = 2 is 0 or more, so x moves: (7, 5). The update for "move" is + 2dx − 2dy = 6 − 16 = −10, so the next p is 2 − 10 = −8.
+    $p_k = 2$ is 0 or more, so $x$ moves: $(7, 5)$. The move update adds $2dx - 2dy$. Multiply: $2dx = 2(3) = 6$. Multiply: $2dy = 2(8) = 16$. Subtract: $6 - 16 = -10$. Add it: next $p = 2 + (-10) = -8$.
 
     </details>
 

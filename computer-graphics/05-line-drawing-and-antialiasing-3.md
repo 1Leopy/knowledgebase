@@ -107,7 +107,7 @@ Continue. Do not jump to the end.
 ## Small steps 13 to 15: the first value, collecting, and checking (gentle slope)
 <!-- bite: c3d8243e-f953-48b1-b90b-e1d19ff599c0 -->
 
-13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c$ out in full; do not leave it as only "$c$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. The $x_0$ and $y_0$ parts cancel in pairs, leaving $p_0 = 2dy - dx$.
+13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c$ out in full; do not leave it as only "$c$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. Cancel the $x_0$ pair on its own line. Then cancel the $y_0$ pair on its own line. That leaves $p_0 = 2dy - dx$.
 14. Stop deriving here. Write every equation you found together in one list: the two gaps, their difference, $p_k$, the rule, the two updates, and $p_0$.
 15. Last job: check with real numbers. Pick one line, put its numbers into every equation in your list, and see whether the squares chosen really are the squares nearest the true line. The worked tables below are that check.
 
@@ -151,12 +151,39 @@ Whichever distance is smaller, that pixel is closer to the line, and that is the
 ## Step 3: the difference
 <!-- bite: 0a425702-9bce-4d1d-99d7-c9c3b79c2c78 -->
 
-**The lower pixel is closer when $d_{lower}$ is smaller than $d_{upper}$, that is when $d_{lower} - d_{upper} < 0$.** So work out the difference. Put the two distances in, in brackets; the minus sign in front of the second bracket flips every sign inside it; then collect like terms:
+**The lower pixel is closer exactly when $d_{lower} - d_{upper} < 0$.** So we work out $d_{lower} - d_{upper}$, one operation per line:
+
+First, put the two distances in, each in its own brackets:
 
 $$\begin{aligned}
-d_{lower} - d_{upper} &= \big[m(x_k+1) + b - y_k\big] - \big[y_k + 1 - m(x_k+1) - b\big] \\
-&= m(x_k+1) + b - y_k - y_k - 1 + m(x_k+1) + b \\
-&= 2m(x_k+1) - 2y_k + 2b - 1
+d_{lower} - d_{upper} &= \big[m(x_k+1) + b - y_k\big] - \big[y_k + 1 - m(x_k+1) - b\big] && \text{put the two distances in}
+\end{aligned}$$
+
+Next, open the second bracket. The minus sign in front of it flips every sign inside it:
+
+$$\begin{aligned}
+&= m(x_k+1) + b - y_k - y_k - 1 + m(x_k+1) + b && \text{open the second bracket}
+\end{aligned}$$
+
+## Step 3 continued: collect the like terms
+<!-- bite: 471fc433-38a8-4d7a-bfb4-39140bb6b53b -->
+
+Now collect the like terms, one pair at a time. First the two $m(x_k+1)$ terms:
+
+$$\begin{aligned}
+&= 2m(x_k+1) + b - y_k - y_k - 1 + b && \text{collect the } m(x_k+1) \text{ terms}
+\end{aligned}$$
+
+Next the two $y_k$ terms:
+
+$$\begin{aligned}
+&= 2m(x_k+1) - 2y_k + b - 1 + b && \text{collect the } y_k \text{ terms}
+\end{aligned}$$
+
+Next the two $b$ terms:
+
+$$\begin{aligned}
+&= 2m(x_k+1) - 2y_k + 2b - 1 && \text{collect the } b \text{ terms}
 \end{aligned}$$
 
 In the picture for Step 2: negative means the red dot is nearer the bottom square, so plot the lower pixel.
@@ -164,13 +191,35 @@ In the picture for Step 2: negative means the red dot is nearer the bottom squar
 ## Step 4: clear the fraction to get the decision parameter
 <!-- bite: 8a00848a-b236-430f-acfb-7c1220873120 -->
 
-The difference still contains $m = dy/dx$, a fraction. **Multiply the whole difference by $dx$.** That is safe because $dx$ is positive, so the sign, which is all we use, doesn't change. The $dx$ cancels the bottom of $m$:
+The difference still contains $m = dy/dx$, a fraction.
+
+**Multiply the whole difference by $dx$.** Do that one operation now, and look at what it does to the first term: the $dx$ cancels the bottom of $m = dy/dx$, leaving $dy$:
 
 $$\begin{aligned}
-p_k = dx\,(d_{lower} - d_{upper}) &= dx\left[2\frac{dy}{dx}(x_k+1) - 2y_k + 2b - 1\right] \\
-&= 2dy\,(x_k + 1) - 2dx\,y_k + dx(2b - 1) \\
-&= 2dy\,x_k - 2dx\,y_k + c, \qquad c = 2dy + dx(2b - 1)
+p_k = dx\,(d_{lower} - d_{upper}) &= dx\left[2\frac{dy}{dx}(x_k+1) - 2y_k + 2b - 1\right] && \text{put the difference in} \\
+&= 2dy\,(x_k + 1) - 2dx\,y_k + dx(2b - 1) && \text{multiply by } dx
 \end{aligned}$$
+
+Multiplying by $dx$ is safe because $dx$ is positive, so the sign does not change — and the sign is all we use.
+
+## Step 4 continued: open the bracket and collect $c$
+<!-- bite: 206fc0fc-99c4-4c9a-9aee-75229d0b0ef0 -->
+
+Next, open the first bracket, $2dy\,(x_k + 1)$ — and only that bracket:
+
+$$\begin{aligned}
+&= 2dy\,x_k + 2dy - 2dx\,y_k + dx(2b - 1) && \text{open } 2dy(x_k+1)
+\end{aligned}$$
+
+Now collect every term that has no $x_k$ and no $y_k$ in it, and call that collection $c$:
+
+$$\begin{aligned}
+&= 2dy\,x_k - 2dx\,y_k + c && \text{collect the terms without } x_k \text{ or } y_k
+\end{aligned}$$
+
+Written out, $c$ is:
+
+$$c = 2dy + dx(2b - 1)$$
 
 $c$ is made of $dx$, $dy$ and $b$ only, so it is **the same number at every step**. The rule:
 
@@ -187,19 +236,38 @@ $p_k$ is $dx$ times the difference of these two gaps. When the true line sits ne
 ## Step 5: the update
 <!-- bite: 1c8fb45b-fd7e-42ad-94d5-aea79dd8c120 -->
 
-We don't want to work out $p_k$ from scratch each time, because $c$ holds the fraction $b$. **Write $p$ for the next step and take $p_k$ away: $c$ is in both, so it cancels.**
+We don't want to work out $p_k$ from scratch each time, because $c$ holds the fraction $b$. Instead, we work out how $p$ *changes* from one step to the next.
+
+First, write the formula for the next step, $p_{k+1}$:
+
+$$p_{k+1} = 2dy\,x_{k+1} - 2dx\,y_{k+1} + c$$
+
+Now write the formula for this step, $p_k$, underneath it:
+
+$$p_k = 2dy\,x_k - 2dx\,y_k + c$$
+
+Now subtract the second formula from the first, term by term:
 
 $$\begin{aligned}
-p_{k+1} &= 2dy\,x_{k+1} - 2dx\,y_{k+1} + c \\
-p_k &= 2dy\,x_k - 2dx\,y_k + c \\
-p_{k+1} - p_k &= 2dy\,(x_{k+1} - x_k) - 2dx\,(y_{k+1} - y_k) \\
-&= 2dy - 2dx\,(y_{k+1} - y_k) \qquad \text{because } x_{k+1} = x_k + 1
+p_{k+1} - p_k &= \big(2dy\,x_{k+1} - 2dx\,y_{k+1} + c\big) - \big(2dy\,x_k - 2dx\,y_k + c\big) && \text{put both formulas in} \\
+&= 2dy\,(x_{k+1} - x_k) - 2dx\,(y_{k+1} - y_k) && \text{subtract term by term; the } c \text{ terms cancel}
+\end{aligned}$$
+
+Last, put $x_{k+1} - x_k = 1$ in — $x$ always goes up by 1 on a gentle line:
+
+$$\begin{aligned}
+&= 2dy - 2dx\,(y_{k+1} - y_k) && \text{put } x_{k+1} - x_k = 1 \text{ in}
 \end{aligned}$$
 
 ## Step 5: the two updates
 <!-- bite: 5ac86a46-678b-473a-bc08-fe84f8fea6fe -->
 
-$y_{k+1} - y_k$ is 0 if $y$ stayed and 1 if it went up, so there are only two updates:
+$y_{k+1} - y_k$ can only be 0 or 1. Work out each case on its own line:
+
+- **$y$ stayed:** then $y_{k+1} - y_k = 0$. Put 0 in: $p_{k+1} - p_k = 2dy - 2dx(0)$. That is $p_{k+1} = p_k + 2dy$.
+- **$y$ went up by 1:** then $y_{k+1} - y_k = 1$. Put 1 in: $p_{k+1} - p_k = 2dy - 2dx$. That is $p_{k+1} = p_k + 2dy - 2dx$.
+
+So there are only two updates, written together as pieces:
 
 ![Gentle line: x always goes up 1; if y stays p grows by 2dy, if y goes up p grows by 2dy − 2dx](images/bresenham-update-gentle.svg)
 
@@ -208,41 +276,171 @@ $$p_{k+1} = \begin{cases} p_k + 2dy & p_k < 0 \;\;(y \text{ stays}) \\ p_k + 2dy
 ## Step 6: the start value
 <!-- bite: 722f078d-d6e1-4d9e-8cd0-119b721e37d3 -->
 
-$c$ still holds $b$, and $b$ is usually a fraction. But we only ever need $c$ once, for $p_0$. **Put the start point $(x_0, y_0)$ into $p_k$:**
+$c$ still holds $b$, and $b$ is usually a fraction. But we only ever need $c$ once — for the very first value, $p_0$.
 
-$$p_0 = 2dy\,x_0 - 2dx\,y_0 + 2dy + 2dx\,b - dx$$
+First, put the start point $(x_0, y_0)$ into the $p_k$ formula. That one substitution gives:
 
-**The start point is on the line**, so $y_0 = m x_0 + b$, which gives $b = y_0 - \frac{dy}{dx}x_0$. Multiply by $2dx$: $2dx\,b = 2dx\,y_0 - 2dy\,x_0$. Put that in place of $2dx\,b$, in the next bite.
+$$\begin{aligned}
+p_0 &= 2dy\,x_0 - 2dx\,y_0 + c && \text{put } x_0, y_0 \text{ in}
+\end{aligned}$$
+
+Now write $c$ out in full, in place of the letter $c$:
+
+$$\begin{aligned}
+&= 2dy\,x_0 - 2dx\,y_0 + 2dy + dx(2b - 1) && \text{write } c \text{ out in full}
+\end{aligned}$$
+
+Now open the bracket $dx(2b - 1)$ — and only that bracket:
+
+$$\begin{aligned}
+&= 2dy\,x_0 - 2dx\,y_0 + 2dy + 2dx\,b - dx && \text{open } dx(2b-1)
+\end{aligned}$$
+
+## Step 6 continued: finding $2dx\,b$ without $b$
+<!-- bite: a57ba621-c845-4efc-84a1-35c2c2fcb2b7 -->
+
+Next, we need $2dx\,b$ without $b$ in it. **The start point is on the line**, so $y_0 = m x_0 + b$.
+
+Subtract $m x_0$ from both sides:
+
+$$\begin{aligned}
+b &= y_0 - m x_0 && \text{subtract } m x_0 \text{ from both sides}
+\end{aligned}$$
+
+Put $m = \dfrac{dy}{dx}$ in:
+
+$$\begin{aligned}
+b &= y_0 - \frac{dy}{dx}x_0 && \text{put } m = \frac{dy}{dx} \text{ in}
+\end{aligned}$$
+
+## Step 6 continued: multiplying by $2dx$
+<!-- bite: 1ac72ccd-04f8-46c6-93c8-c005d5020cdd -->
+
+Multiply both sides by $2dx$:
+
+$$\begin{aligned}
+2dx\,b &= 2dx\,y_0 - 2dx\left(\frac{dy}{dx}x_0\right) && \text{multiply both sides by } 2dx
+\end{aligned}$$
+
+Now simplify only the second term, where the $dx$ cancels:
+
+$$\begin{aligned}
+2dx\,b &= 2dx\,y_0 - 2dy\,x_0 && \text{cancel the } dx \text{ in the second term}
+\end{aligned}$$
+
+In the next bite, put that in place of $2dx\,b$ in $p_0$.
 
 ## Step 6: b cancels
 <!-- bite: c38856ba-9453-4737-b37d-97da17e60927 -->
 
-Replace $2dx\,b$ in $p_0$ with $2dx\,y_0 - 2dy\,x_0$:
+Now replace $2dx\,b$ in $p_0$ with $2dx\,y_0 - 2dy\,x_0$ — that replacement only:
 
 ![The start point (x_0, y_0) is on the line y = mx + b, so b = y_0 − m x_0; for (1, 1) to (8, 5) that is 3/7](images/bresenham-start-point.svg)
 
 $$\begin{aligned}
-p_0 &= 2dy\,x_0 - 2dx\,y_0 + 2dy + (2dx\,y_0 - 2dy\,x_0) - dx \\
-&= 2dy - dx
+p_0 &= 2dy\,x_0 - 2dx\,y_0 + 2dy + (2dx\,y_0 - 2dy\,x_0) - dx && \text{put } 2dx\,b \text{ in}
 \end{aligned}$$
 
-The $x_0$ and $y_0$ terms cancel in pairs. **No $b$, no fraction: $p_0 = 2dy - dx$.**
+Now open the bracket. The plus sign in front of it changes nothing:
+
+$$\begin{aligned}
+&= 2dy\,x_0 - 2dx\,y_0 + 2dy + 2dx\,y_0 - 2dy\,x_0 - dx && \text{open the bracket}
+\end{aligned}$$
+
+## Step 6 continued: the cancellations
+<!-- bite: 5aa309e3-aa8d-4e75-a45f-7706594b7132 -->
+
+Now bring the cancelling pairs next to each other — collect the $x_0$ terms together, and the $y_0$ terms together:
+
+$$\begin{aligned}
+&= 2dy\,x_0 - 2dy\,x_0 - 2dx\,y_0 + 2dx\,y_0 + 2dy - dx && \text{collect the pairs}
+\end{aligned}$$
+
+Now cancel the $x_0$ pair only:
+
+$$\begin{aligned}
+&= -2dx\,y_0 + 2dx\,y_0 + 2dy - dx && \text{cancel the } x_0 \text{ terms}
+\end{aligned}$$
+
+Now cancel the $y_0$ pair only:
+
+$$\begin{aligned}
+p_0 &= 2dy - dx && \text{cancel the } y_0 \text{ terms}
+\end{aligned}$$
+
+**No $b$, no fraction: $p_0 = 2dy - dx$.**
 
 ## Check it with numbers
 <!-- bite: 672479e0-ad66-4ef7-9774-7c1b36e734b8 -->
 
-Take $(1, 1)$ to $(8, 5)$: $dx = 7$, $dy = 4$, $m = 4/7$. The picture in Step 6 gives $b = 1 - 4/7 = 3/7$, so
+Take $(1, 1)$ to $(8, 5)$.
 
-$$c = 2dy + dx(2b - 1) = 8 + 7\left(\tfrac{6}{7} - 1\right) = 8 + 6 - 7 = 7$$
+Subtract the $x$ values: $dx = 8 - 1 = 7$.
 
-The long formula at the start pixel $(1, 1)$: $p_0 = 2(4)(1) - 2(7)(1) + 7 = 1$. The short one: $p_0 = 2(4) - 7 = 1$. Same answer. At the next pixel, $(2, 2)$: $2(4)(2) - 2(7)(2) + 7 = -5$, which is what the update gives below: $1 + 2dy - 2dx = 1 + 8 - 14 = -5$.
+Subtract the $y$ values: $dy = 5 - 1 = 4$.
+
+Divide: $m = dy/dx = 4/7$.
+
+Now find $b$. The start point is on the line, so $b = y_0 - m x_0$. Put the start point $(1, 1)$ and $m = 4/7$ in:
+
+$$\begin{aligned}
+b &= 1 - \tfrac47(1) && \text{put } y_0 = 1,\ x_0 = 1,\ m = \tfrac47 \text{ in} \\
+b &= 1 - \tfrac47 && \text{multiply: } \tfrac47(1) = \tfrac47 \\
+b &= \tfrac37 && \text{subtract}
+\end{aligned}$$
+
+## Check it with numbers: working out $c$
+<!-- bite: 01a06b7c-9fc2-4eac-9906-58f342efcb1f -->
+
+Now work out $c = 2dy + dx(2b - 1)$, one operation per line:
+
+$$\begin{aligned}
+c &= 2dy + dx(2b - 1) && \text{the formula} \\
+c &= 2(4) + 7(2b - 1) && \text{put } dy = 4,\ dx = 7 \text{ in} \\
+c &= 8 + 7(2b - 1) && \text{multiply: } 2(4) = 8 \\
+c &= 8 + 7\left(2\cdot\tfrac37 - 1\right) && \text{put } b = \tfrac37 \text{ in} \\
+c &= 8 + 7\left(\tfrac67 - 1\right) && \text{multiply inside the bracket} \\
+c &= 8 + 7\left(-\tfrac17\right) && \text{subtract inside the bracket} \\
+c &= 8 - 1 && \text{multiply: } 7\left(-\tfrac17\right) = -1 \\
+c &= 7 && \text{add}
+\end{aligned}$$
+
+## Check it with numbers: $p_0$, long way and short way
+<!-- bite: f6348338-3750-4622-ac36-685537cfc395 -->
+
+**Long way, at the start pixel $(1, 1)$.** Put $x_0 = 1$, $y_0 = 1$, $dy = 4$, $dx = 7$ and $c = 7$ into $p_0 = 2dy\,x_0 - 2dx\,y_0 + c$:
+
+$$\begin{aligned}
+p_0 &= 2(4)(1) - 2(7)(1) + 7 && \text{put the values in}
+\end{aligned}$$
+
+Multiply the first product: $2(4) = 8$, then $8(1) = 8$. Multiply the second product: $2(7) = 14$, then $14(1) = 14$. Now work left to right: subtract, $8 - 14 = -6$. Then add, $-6 + 7 = 1$.
+
+**Short way.** $p_0 = 2dy - dx$. Put the values in: $p_0 = 2(4) - 7$. Multiply: $2(4) = 8$, giving $p_0 = 8 - 7$. Subtract: $p_0 = 1$.
+
+Same answer, long way and short way: $p_0 = 1$.
+
+## Check it with numbers: the next pixel, long way and by the update
+<!-- bite: f5bb7b4b-ba26-4e09-9b0c-5e55732477eb -->
+
+**At the next pixel, $(2, 2)$, long way.** Put $x_k = 2$, $y_k = 2$ into $p_k = 2dy\,x_k - 2dx\,y_k + c$:
+
+$$\begin{aligned}
+p_1 &= 2(4)(2) - 2(7)(2) + 7 && \text{put the values in}
+\end{aligned}$$
+
+Multiply the first product: $2(4) = 8$, then $8(2) = 16$. Multiply the second product: $2(7) = 14$, then $14(2) = 28$. Subtract: $16 - 28 = -12$. Add: $-12 + 7 = -5$.
+
+**At the next pixel, by the update.** $p_0 = 1$ is $\ge 0$, so $y$ goes up. The update adds $2dy - 2dx$. Multiply: $2dy = 2(4) = 8$. Multiply: $2dx = 2(7) = 14$. Subtract: $8 - 14 = -6$. Add it to $p_0$: $1 + (-6) = -5$.
+
+Same answer again: $-5$, long way and update.
 
 **Done when** you can write all six steps from memory, starting from a blank page, and get $p_0 = 2dy - dx$ at the end.
 
 ## Bresenham worked: the table for (1, 1) to (8, 5)
 <!-- bite: 0c9d766c-f4c6-4f45-9936-6327b72b8145 -->
 
-Now run it on DDA's line from part 1. $dx = 7$, $dy = 4$, $p_0 = 2dy - dx = 2(4) - 7 = 1$. Add $2dy = 8$ when $p < 0$ ($y$ stays), and $2dy - 2dx = -6$ when $p \ge 0$ ($y$ goes up).
+Now run it on DDA's line from part 1. Subtract the $x$ values: $dx = 8 - 1 = 7$. Subtract the $y$ values: $dy = 5 - 1 = 4$. Find $p_0$: put the values in, $p_0 = 2(4) - 7$; multiply, $2(4) = 8$, giving $p_0 = 8 - 7$; subtract, $p_0 = 1$. If $p < 0$, $y$ stays, and the update adds $2dy$: multiply, $2dy = 2(4) = 8$. If $p \ge 0$, $y$ goes up, and the update adds $2dy - 2dx$: $2dy$ is already 8; multiply, $2dx = 2(7) = 14$; subtract, $8 - 14 = -6$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -267,7 +465,7 @@ Here is the same table on the grid. Each $p$ is written under the column where i
 ## Bresenham worked: a second line, (2, 3) to (9, 8)
 <!-- bite: 99946edf-1a72-4754-91d5-b570b228bd6f -->
 
-$dx = 7$, $dy = 5$, $p_0 = 2dy - dx = 3$. Updates: $+10$ ($y$ stays) or $-4$ ($y$ up).
+Subtract the $x$ values: $dx = 9 - 2 = 7$. Subtract the $y$ values: $dy = 8 - 3 = 5$. Find $p_0$: put the values in, $p_0 = 2(5) - 7$; multiply, $2(5) = 10$, giving $p_0 = 10 - 7$; subtract, $p_0 = 3$. If $p < 0$, $y$ stays: multiply, $2dy = 2(5) = 10$, and add $+10$. If $p \ge 0$, $y$ goes up: $2dy$ is already 10; multiply, $2dx = 2(7) = 14$; subtract, $10 - 14 = -4$, and add $-4$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -292,7 +490,7 @@ These are the 8 pixels from the table above, with the true line drawn over them.
 
 **Knowns:** start $(0, 0)$, end $(6, 3)$. **Unknowns:** $dx = ?$, $dy = ?$, $p_0 = ?$ and the two updates.
 
-$dx = 6 - 0 = 6$, $dy = 3 - 0 = 3$. $p_0 = 2dy - dx = 2(3) - 6 = 0$. Updates: $2dy = +6$ ($y$ stays) or $2dy - 2dx = 6 - 12 = -6$ ($y$ up).
+Subtract the $x$ values: $dx = 6 - 0 = 6$. Subtract the $y$ values: $dy = 3 - 0 = 3$. Find $p_0$: put the values in, $p_0 = 2(3) - 6$; multiply, $2(3) = 6$, giving $p_0 = 6 - 6$; subtract, $p_0 = 0$. If $p < 0$, $y$ stays: multiply, $2dy = 2(3) = 6$, and add $+6$. If $p \ge 0$, $y$ goes up: $2dy$ is already 6; multiply, $2dx = 2(6) = 12$; subtract, $6 - 12 = -6$, and add $-6$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -316,7 +514,7 @@ $p = 0$ three times. At $x = 1$ the true line is at $y = \tfrac{3}{6} \times 1 =
 
 **Knowns:** start $(3, 2)$, end $(12, 4)$. **Unknowns:** $dx$, $dy$, $p_0$, the updates.
 
-$dx = 12 - 3 = 9$, $dy = 4 - 2 = 2$. $p_0 = 2(2) - 9 = -5$. Updates: $+4$ ($y$ stays) or $4 - 18 = -14$ ($y$ up).
+Subtract the $x$ values: $dx = 12 - 3 = 9$. Subtract the $y$ values: $dy = 4 - 2 = 2$. Find $p_0$: put the values in, $p_0 = 2(2) - 9$; multiply, $2(2) = 4$, giving $p_0 = 4 - 9$; subtract, $p_0 = -5$. If $p < 0$, $y$ stays: multiply, $2dy = 2(2) = 4$, and add $+4$. If $p \ge 0$, $y$ goes up: $2dy$ is already 4; multiply, $2dx = 2(9) = 18$; subtract, $4 - 18 = -14$, and add $-14$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -343,7 +541,7 @@ $m = 2/9$ is small, so $p$ climbs slowly by $+4$ and drops hard by $-14$. **$y$ 
 
 **Knowns:** start $(1, 2)$, end $(9, 9)$. **Unknowns:** $dx$, $dy$, $p_0$, the updates.
 
-$dx = 9 - 1 = 8$, $dy = 9 - 2 = 7$. $p_0 = 2(7) - 8 = 6$. Updates: $+14$ ($y$ stays) or $14 - 16 = -2$ ($y$ up).
+Subtract the $x$ values: $dx = 9 - 1 = 8$. Subtract the $y$ values: $dy = 9 - 2 = 7$. Find $p_0$: put the values in, $p_0 = 2(7) - 8$; multiply, $2(7) = 14$, giving $p_0 = 14 - 8$; subtract, $p_0 = 6$. If $p < 0$, $y$ stays: multiply, $2dy = 2(7) = 14$, and add $+14$. If $p \ge 0$, $y$ goes up: $2dy$ is already 14; multiply, $2dx = 2(8) = 16$; subtract, $14 - 16 = -2$, and add $-2$.
 
 | k | $p_k$ | Decision | Plot | $p_{k+1}$ |
 |---|---|---|---|---|
@@ -412,7 +610,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   dx = 8, dy = 3, so p₀ = 2(3) − 8 = −2. p < 0, so y stays: (1, 0), and p becomes −2 + 6 = 4. p ≥ 0, so y goes up: (2, 1).
+   Subtract the $x$ values: $dx = 8 - 0 = 8$. Subtract the $y$ values: $dy = 3 - 0 = 3$. Multiply: $2dy = 2(3) = 6$. Subtract: $p_0 = 6 - 8 = -2$. $p < 0$, so $y$ stays: $(1, 0)$. The stay update adds $2dy = 6$ (already multiplied above): add, $p = -2 + 6 = 4$. $p \ge 0$, so $y$ goes up: $(2, 1)$.
 
    </details>
 
@@ -430,7 +628,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   (0,0) (1,0) (2,1) (3,1) (4,2) (5,2) (6,2) (7,3) (8,3). p starts at −2; add 6 when p < 0 (y stays), add −10 when p ≥ 0 (y goes up). One pixel per column, 9 in all.
+   (0,0) (1,0) (2,1) (3,1) (4,2) (5,2) (6,2) (7,3) (8,3). Work it out: $dx = 8$, $dy = 3$. Multiply: $2dy = 2(3) = 6$. Subtract: $p$ starts at $6 - 8 = -2$. Stay update ($p < 0$, $y$ stays): add $2dy = 6$. Go-up update ($p \ge 0$): multiply, $2dx = 2(8) = 16$; subtract, $6 - 16 = -10$; add $-10$. One pixel per column, 9 in all.
 
    </details>
 
@@ -439,7 +637,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   −3. dx = 11 − 4 = 7, dy = 3 − 1 = 2, so p₀ = 2dy − dx = 4 − 7 = −3. Negative, so the first step stays level: (5, 1).
+   −3. Subtract the $x$ values: $dx = 11 - 4 = 7$. Subtract the $y$ values: $dy = 3 - 1 = 2$. Multiply: $2dy = 2(2) = 4$. Subtract: $p_0 = 4 - 7 = -3$. Negative, so the first step stays level: $(5, 1)$.
 
    </details>
 
@@ -448,7 +646,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   dx = 7, dy = 6. p₀ = 2(6) − 7 = 5. Stay: add 2dy = 12. Up: add 2dy − 2dx = 12 − 14 = −2.
+   Subtract the $x$ values: $dx = 7 - 0 = 7$. Subtract the $y$ values: $dy = 6 - 0 = 6$. Multiply: $2dy = 2(6) = 12$. Subtract: $p_0 = 12 - 7 = 5$. Stay: add $2dy = 12$ (already multiplied above). Up: multiply, $2dx = 2(7) = 14$; subtract, $2dy - 2dx = 12 - 14 = -2$; add $-2$.
 
    </details>
 
@@ -457,7 +655,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   2. dx = 6, dy = 3, so p₀ = 6 − 6 = 0. That is a tie (the line is at y = 1.5, exactly halfway), and p ≥ 0 takes the upper pixel: (3, 2).
+   2. Subtract the $x$ values: $dx = 8 - 2 = 6$. Subtract the $y$ values: $dy = 4 - 1 = 3$. Multiply: $2dy = 2(3) = 6$. Subtract: $p_0 = 6 - 6 = 0$. That is a tie. Check the tie: divide, $m = 3/6 = 0.5$; from the start, $x = 3$ is $3 - 2 = 1$ further; multiply, $1 \times 0.5 = 0.5$; add, the true line is at $y = 1 + 0.5 = 1.5$, exactly halfway. And $p \ge 0$ takes the upper pixel: $(3, 2)$.
 
    </details>
 
@@ -466,7 +664,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   (0,0) (1,0) (2,1) (3,1) (4,2) (5,2). dx = 5, dy = 2, p₀ = −1. Add 4 when p < 0, add −6 when p ≥ 0: p runs −1, 3, −3, 1, −5. y goes up twice (dy = 2) and stays three times (dx − dy = 3).
+   (0,0) (1,0) (2,1) (3,1) (4,2) (5,2). Subtract the $x$ values: $dx = 5 - 0 = 5$. Subtract the $y$ values: $dy = 2 - 0 = 2$. Multiply: $2dy = 2(2) = 4$. Subtract: $p_0 = 4 - 5 = -1$. Stay update: add $2dy = 4$. Go-up update: multiply, $2dx = 2(5) = 10$; subtract, $4 - 10 = -6$; add $-6$. So $p$ runs $-1, 3, -3, 1, -5$. $y$ goes up $dy = 2$ times. $y$ stays $dx - dy$ times: subtract, $5 - 2 = 3$ times.
 
    </details>
 
@@ -475,7 +673,7 @@ Try each one before you open the answer.
 
     <details><summary>Answer</summary>
 
-    pₖ = −3 is negative, so y stays: (6, 3). The update for "stay" is + 2dy = + 8, so the next p is −3 + 8 = 5.
+    $p_k = -3$ is negative, so $y$ stays: $(6, 3)$. The stay update adds $2dy$. Multiply: $2dy = 2(4) = 8$. Add: next $p = -3 + 8 = 5$.
 
     </details>
 

@@ -39,12 +39,22 @@ Two pixels are fighting to be part of the line. Instead of measuring how far eac
 ## The midpoint line algorithm
 <!-- bite: 04dafa87-8f3d-4f1f-989b-562fee5a94a4 -->
 
-**Same result, different way of seeing it.** Write the line as $F(x, y) = dy\,x - dx\,y + dx\,b = 0$. Points above the line give $F < 0$; below give $F > 0$. **Evaluate $F$ at the midpoint between the two candidates**, $M = (x_k + 1,\; y_k + \tfrac12)$:
+**Same result, different way of seeing it.** Write the line as $F(x, y) = dy\,x - dx\,y + dx\,b = 0$.
+
+Points above the line give $F < 0$. Points below the line give $F > 0$.
+
+**Evaluate $F$ at the midpoint between the two candidates**, $M = (x_k + 1,\; y_k + \tfrac12)$:
 
 - $F(M) < 0$: the midpoint is above the line, so the line is nearer the lower pixel — plot $(x_k + 1, y_k)$.
 - $F(M) \ge 0$: plot $(x_k + 1, y_k + 1)$.
 
-With $d = 2F(M)$: $d_0 = 2dy - dx$, then $d \mathrel{+}= 2dy$ (lower) or $d \mathrel{+}= 2(dy - dx)$ (upper). **For lines it is exactly Bresenham. Its advantage is that it extends to circles and ellipses** → [[computer-graphics/09-circle-drawing|note 09]].
+Now make a whole-number score out of it. Multiply $F(M)$ by 2, and call the answer $d$: $d = 2F(M)$.
+
+The start value is $d_0 = 2dy - dx$ — the same start value as Bresenham's $p_0$ in part 3.
+
+After a lower pixel, add $2dy$. After an upper pixel, add $2(dy - dx)$. Open that bracket before you use it: $2(dy - dx) = 2dy - 2dx$. Then add that.
+
+**For lines it is exactly Bresenham. Its advantage is that it extends to circles and ellipses** → [[computer-graphics/09-circle-drawing|note 09]].
 
 ## Seeing the midpoint test
 <!-- bite: cda7ae38-01c6-4b4f-ad98-196d707a7c1a -->
@@ -58,24 +68,45 @@ The green dot is $M$, halfway between the two candidates. On the left the line p
 
 **Knowns:** start $(2, 1)$, end $(9, 4)$. **Unknowns:** $F(x, y) = ?$, then $F(M)$ at each step.
 
-$dx = 7$, $dy = 3$, so the line is gentle. The constant is $dx\,b$, with $b = y_0 - m x_0 = 1 - \tfrac37(2) = \tfrac17$, so $dx\,b = 7 \cdot \tfrac17 = 1$. That gives $F(x, y) = 3x - 7y + 1$. **Check it on the end points:** $F(2, 1) = 6 - 7 + 1 = 0$ and $F(9, 4) = 27 - 28 + 1 = 0$. Both lie on the line.
+Subtract the $x$ values: $dx = 9 - 2 = 7$. Subtract the $y$ values: $dy = 4 - 1 = 3$. Compare: $dy < dx$, so the line is gentle. Divide: $m = dy/dx = 3/7$.
+
+Now find the constant $dx\,b$. First find $b$. The start point is on the line, so $b = y_0 - m x_0$. Put the start point $(2, 1)$ and $m = 3/7$ in: $b = 1 - \tfrac37(2)$. Multiply: $\tfrac37(2) = \tfrac67$. Subtract: $b = 1 - \tfrac67 = \tfrac17$. Now multiply by $dx$: $dx\,b = 7 \cdot \tfrac17 = 1$.
+
+Put $dy = 3$, $dx = 7$ and $dx\,b = 1$ into $F(x, y) = dy\,x - dx\,y + dx\,b$. That gives $F(x, y) = 3x - 7y + 1$.
+
+## Midpoint worked: checking $F$ on the end points
+<!-- bite: 25983355-1d48-42ee-8c25-6c1cc60b7a27 -->
+
+**Check it on the end points.** Put $x = 2$, $y = 1$ in: $F(2, 1) = 3(2) - 7(1) + 1$. Multiply: $3(2) = 6$ and $7(1) = 7$. Subtract: $6 - 7 = -1$. Add: $-1 + 1 = 0$. Now put $x = 9$, $y = 4$ in: $F(9, 4) = 3(9) - 7(4) + 1$. Multiply: $3(9) = 27$ and $7(4) = 28$. Subtract: $27 - 28 = -1$. Add: $-1 + 1 = 0$. Both end points lie on the line.
+
+In the table, each $F(M)$ is worked in the same order: multiply $dy$ by the $x$ of $M$, multiply $dx$ by the $y$ of $M$, subtract, then add 1. Row 0, spelled out: $3(3) = 9$; $7(1.5) = 10.5$; $9 - 10.5 = -1.5$; $-1.5 + 1 = -0.5$. Every other row does the same four operations.
+
+## Midpoint worked: the table, (2, 1) to (9, 4)
+<!-- bite: d6759661-9005-4447-a9c5-a82b0c361593 -->
 
 | k | Last pixel | $M$ | $F(M)$ | Next pixel |
 |---|---|---|---|---|
-| 0 | (2, 1) | (3, 1.5) | 9 − 10.5 + 1 = −0.5 | lower (3, 1) |
-| 1 | (3, 1) | (4, 1.5) | 12 − 10.5 + 1 = 2.5 | upper (4, 2) |
-| 2 | (4, 2) | (5, 2.5) | 15 − 17.5 + 1 = −1.5 | lower (5, 2) |
-| 3 | (5, 2) | (6, 2.5) | 18 − 17.5 + 1 = 1.5 | upper (6, 3) |
-| 4 | (6, 3) | (7, 3.5) | 21 − 24.5 + 1 = −2.5 | lower (7, 3) |
-| 5 | (7, 3) | (8, 3.5) | 24 − 24.5 + 1 = 0.5 | upper (8, 4) |
-| 6 | (8, 4) | (9, 4.5) | 27 − 31.5 + 1 = −3.5 | lower (9, 4) |
+| 0 | (2, 1) | (3, 1.5) | 9 − 10.5 = −1.5, then −1.5 + 1 = −0.5 | lower (3, 1) |
+| 1 | (3, 1) | (4, 1.5) | 12 − 10.5 = 1.5, then 1.5 + 1 = 2.5 | upper (4, 2) |
+| 2 | (4, 2) | (5, 2.5) | 15 − 17.5 = −2.5, then −2.5 + 1 = −1.5 | lower (5, 2) |
+| 3 | (5, 2) | (6, 2.5) | 18 − 17.5 = 0.5, then 0.5 + 1 = 1.5 | upper (6, 3) |
+| 4 | (6, 3) | (7, 3.5) | 21 − 24.5 = −3.5, then −3.5 + 1 = −2.5 | lower (7, 3) |
+| 5 | (7, 3) | (8, 3.5) | 24 − 24.5 = −0.5, then −0.5 + 1 = 0.5 | upper (8, 4) |
+| 6 | (8, 4) | (9, 4.5) | 27 − 31.5 = −4.5, then −4.5 + 1 = −3.5 | lower (9, 4) |
 
 ## Seeing F(M) on the grid
 <!-- bite: 41f92ba8-3066-49e5-bba5-09014ea7530c -->
 
 Each green dot is a midpoint $M$. Where the red line passes below the dot, $F(M)$ is negative and the pixel stays on its row. Where it passes above, $F(M) \ge 0$ and the pixel moves up (orange outline).
 
-**Now double every $F(M)$:** $-1, 5, -3, 3, -5, 1, -7$. That is $d = 2F(M)$, and it is exactly Bresenham's $p$ for this line: $d_0 = 2dy - dx = 6 - 7 = -1$, then $+6$ after a lower pixel and $6 - 14 = -8$ after an upper one. Doubling clears the halves, so the computer never needs a fraction.
+## Doubling $F(M)$ gives Bresenham's $p$
+<!-- bite: 89ded321-5f24-4371-a37d-df974e88d61a -->
+
+**Now double every $F(M)$** — multiply each value by 2, one at a time: $-0.5 \times 2 = -1$. $2.5 \times 2 = 5$. $-1.5 \times 2 = -3$. $1.5 \times 2 = 3$. $-2.5 \times 2 = -5$. $0.5 \times 2 = 1$. $-3.5 \times 2 = -7$.
+
+That list — $-1, 5, -3, 3, -5, 1, -7$ — is $d = 2F(M)$. Check it against Bresenham's $p$ for this line, operation by operation. Start value: multiply, $2dy = 2(3) = 6$; subtract, $d_0 = 6 - 7 = -1$. After a lower pixel: add $2dy = 6$ (already multiplied above). After an upper pixel: multiply, $2dx = 2(7) = 14$; subtract, $2dy - 2dx = 6 - 14 = -8$; add $-8$. Same numbers, every step.
+
+Doubling clears the halves, so the computer never needs a fraction.
 
 ![The midpoint algorithm from (2,1) to (9,4). Green dots mark the midpoint tested at each step; F(M) is written under each column: −0.5, 2.5, −1.5, 1.5, −2.5, 0.5, −3.5. After each F(M) of 0 or more, the next pixel moves up and is outlined in orange.](images/midpoint-2-1-to-9-4.svg)
 
@@ -120,15 +151,15 @@ Here is a small hexagon: centre $(10, 10)$, radius 8, $\theta_0 = 0$. The six ve
 
 **Knowns:** $n = 5$, centre $(10, 10)$, $r = 8$, $\theta_0 = 90°$ (the first vertex straight up). **Unknowns:** the angle step $= ?$, the five vertices $= ?$
 
-Angle step $= \tfrac{360°}{n} = \tfrac{360°}{5} = 72°$. Put each angle into $x_i = 10 + 8\cos\theta$, $y_i = 10 + 8\sin\theta$, then round:
+Divide: angle step $= 360°/5 = 72°$. Put each angle into $x_i = 10 + 8\cos\theta$ and $y_i = 10 + 8\sin\theta$ — multiply first, then add, then round to the nearest whole pixel:
 
 | i | $\theta$ | $x$ | $y$ | Vertex |
 |---|---|---|---|---|
-| 0 | 90° | 10 + 8(0) = 10 | 10 + 8(1) = 18 | (10, 18) |
-| 1 | 162° | 10 + 8(−0.951) = 2.39 | 10 + 8(0.309) = 12.47 | (2, 12) |
-| 2 | 234° | 10 + 8(−0.588) = 5.30 | 10 + 8(−0.809) = 3.53 | (5, 4) |
-| 3 | 306° | 10 + 8(0.588) = 14.70 | 10 + 8(−0.809) = 3.53 | (15, 4) |
-| 4 | 378° = 18° | 10 + 8(0.951) = 17.61 | 10 + 8(0.309) = 12.47 | (18, 12) |
+| 0 | 90° | 10 + 8(0) = 10 + 0 = 10 | 10 + 8(1) = 10 + 8 = 18 | (10, 18) |
+| 1 | 162° | 10 + 8(−0.951) = 10 − 7.608 = 2.39 | 10 + 8(0.309) = 10 + 2.472 = 12.47 | (2, 12) |
+| 2 | 234° | 10 + 8(−0.588) = 10 − 4.704 = 5.30 | 10 + 8(−0.809) = 10 − 6.472 = 3.53 | (5, 4) |
+| 3 | 306° | 10 + 8(0.588) = 10 + 4.704 = 14.70 | 10 + 8(−0.809) = 10 − 6.472 = 3.53 | (15, 4) |
+| 4 | 378° − 360° = 18° | 10 + 8(0.951) = 10 + 7.608 = 17.61 | 10 + 8(0.309) = 10 + 2.472 = 12.47 | (18, 12) |
 
 Then five line calls: $(10,18)\to(2,12)$, $(2,12)\to(5,4)$, $(5,4)\to(15,4)$, $(15,4)\to(18,12)$, and $(18,12)\to(10,18)$, the one `% n` adds to close the shape.
 
@@ -164,7 +195,7 @@ The same 14-pixel line. The orange number above each pixel is its position in th
 
 **Knowns:** $(0, 0)$ to $(11, 4)$, on $= 3$, off $= 2$. **Unknowns:** Bresenham's pixels, $k \bmod 5$ for each, which are drawn.
 
-**Step 1, the pixels.** $dx = 11$, $dy = 4$, $p_0 = 8 - 11 = -3$, updates $+8$ or $-14$. The 12 pixels are $(0,0)$ $(1,0)$ $(2,1)$ $(3,1)$ $(4,1)$ $(5,2)$ $(6,2)$ $(7,3)$ $(8,3)$ $(9,3)$ $(10,4)$ $(11,4)$.
+**Step 1, the pixels.** Subtract the $x$ values: $dx = 11 - 0 = 11$. Subtract the $y$ values: $dy = 4 - 0 = 4$. Find $p_0$: multiply, $2dy = 2(4) = 8$; subtract, $p_0 = 8 - 11 = -3$. Stay update: $2dy = 8$ (already multiplied), add $+8$. Go-up update: multiply, $2dx = 2(11) = 22$; subtract, $8 - 22 = -14$; add $-14$. The 12 pixels are $(0,0)$ $(1,0)$ $(2,1)$ $(3,1)$ $(4,1)$ $(5,2)$ $(6,2)$ $(7,3)$ $(8,3)$ $(9,3)$ $(10,4)$ $(11,4)$.
 
 **Step 2, the pattern.** It repeats every $3 + 2 = 5$ pixels. Number the pixels $k = 0, 1, \dots, 11$ in the order they are drawn and keep those with $k \bmod 5 < 3$:
 
@@ -217,7 +248,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   −2. dx = 8 and dy = 3, so d₀ = 6 − 8 = −2. It is the same start value as Bresenham's p₀, because for lines the two algorithms are the same.
+   −2. Subtract the $x$ values: $dx = 8 - 0 = 8$. Subtract the $y$ values: $dy = 3 - 0 = 3$. Multiply: $2dy = 2(3) = 6$. Subtract: $d_0 = 6 - 8 = -2$. It is the same start value as Bresenham's $p_0$, because for lines the two algorithms are the same.
 
    </details>
 
@@ -257,7 +288,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   dx = 6, dy = 3, and b = 2 − ½(1) = 1.5, so dx·b = 9 and F(x, y) = 3x − 6y + 9. F(2, 2.5) = 6 − 15 + 9 = 0. That is 0 or more (the line passes exactly through M), so take the upper pixel: (2, 3).
+   Subtract the $x$ values: $dx = 7 - 1 = 6$. Subtract the $y$ values: $dy = 5 - 2 = 3$. Find $b$: multiply, $\tfrac12(1) = 0.5$; subtract, $b = 2 - 0.5 = 1.5$. Multiply: $dx \cdot b = 6 \times 1.5 = 9$. So $F(x, y) = 3x - 6y + 9$. Put $M = (2, 2.5)$ in: $F(2, 2.5) = 3(2) - 6(2.5) + 9$. Multiply: $3(2) = 6$ and $6(2.5) = 15$. Subtract: $6 - 15 = -9$. Add: $-9 + 9 = 0$. That is 0 or more (the line passes exactly through $M$), so take the upper pixel: $(2, 3)$.
 
    </details>
 
@@ -266,7 +297,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   dx = 9, dy = 2. d₀ = 2dy − dx = 4 − 9 = −5. Negative, so lower pixel and add 2dy = 4: d₁ = −1. Negative again, add 4: d₂ = 3.
+   Subtract the $x$ values: $dx = 9 - 0 = 9$. Subtract the $y$ values: $dy = 2 - 0 = 2$. Multiply: $2dy = 2(2) = 4$. Subtract: $d_0 = 4 - 9 = -5$. Negative, so take the lower pixel. Add the stay update, $2dy = 4$ (already multiplied): $d_1 = -5 + 4 = -1$. Negative again, so take the lower pixel again. Add 4 again: $d_2 = -1 + 4 = 3$.
 
    </details>
 
@@ -275,7 +306,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The angle step is 360°/8 = 45°, so vertex 1 is at 45°. x = 20 + 10 cos 45° = 20 + 7.07 = 27.07, and y = 20 + 10 sin 45° = 27.07. Both round to 27: (27, 27).
+   Divide: angle step $= 360°/8 = 45°$. Add it to $\theta_0 = 0°$: vertex 1 is at $45°$. For $x$: multiply, $10 \cos 45° = 7.07$; add, $x = 20 + 7.07 = 27.07$; round, $27$. For $y$: multiply, $10 \sin 45° = 7.07$; add, $y = 20 + 7.07 = 27.07$; round, $27$. Vertex 1 is $(27, 27)$.
 
    </details>
 
@@ -284,7 +315,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   (0,0) (1,0) (3,1) (4,1) (6,2) (7,2). Bresenham gives (0,0) (1,0) (2,1) (3,1) (4,1) (5,1) (6,2) (7,2), with p₀ = 4 − 7 = −3. The pattern repeats every 3 pixels and keeps k mod 3 < 2, so k = 2 and k = 5, at (2,1) and (5,1), are skipped.
+   (0,0) (1,0) (3,1) (4,1) (6,2) (7,2). Bresenham gives (0,0) (1,0) (2,1) (3,1) (4,1) (5,1) (6,2) (7,2). Its start value: multiply, $2dy = 2(2) = 4$; subtract, $p_0 = 4 - 7 = -3$. Add the pattern parts: on + off $= 2 + 1 = 3$, so the pattern repeats every 3 pixels. Keep $k \bmod 3 < 2$. So $k = 2$ and $k = 5$ are skipped — at $(2,1)$ and $(5,1)$.
 
    </details>
 
@@ -293,7 +324,7 @@ Try each one before you open the answer.
 
     <details><summary>Answer</summary>
 
-    14. The pattern repeats every 8 pixels. k = 0–4 and 8–12 are two full dashes of 5; k = 16–19 is a third dash cut short at 4 pixels. 5 + 5 + 4 = 14.
+    14. Add the pattern parts: on + off $= 5 + 3 = 8$, so the pattern repeats every 8 pixels. $k = 0$–$4$ is one full dash of 5 pixels. $k = 8$–$12$ is a second full dash of 5. $k = 16$–$19$ is a third dash cut short at 4 pixels. Add them one at a time: $5 + 5 = 10$, then $10 + 4 = 14$.
 
     </details>
 
