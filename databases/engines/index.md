@@ -8,7 +8,7 @@ subject_group: true
 
 **A database engine is one real database product, like PostgreSQL or MongoDB, and this folder gives each one its own subject.** The [[databases/index|databases subject]] teaches the ideas true of every database. Each subject here teaches the same ideas the way one engine does them, and builds the same project, the data layer for Mama Put, so you can compare engines the way [[backend/frameworks/index|the backend frameworks]] compare.
 
-More is coming: for now each subject has its lesson plan.
+PostgreSQL is written (10 lessons); the other subjects have their lesson plans and are coming in batches.
 
 ## The engines
 

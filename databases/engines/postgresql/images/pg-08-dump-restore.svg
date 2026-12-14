@@ -1,0 +1,35 @@
+<svg role="img" width="271pt" height="246pt"
+ viewBox="0.00 0.00 271.00 246.00" xmlns="http://www.w3.org/2000/svg">
+<title>A logical dump and restore: write rows out, read them back</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 228)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-228 253,-228 253,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M220.7,-210C220.7,-210 14.3,-210 14.3,-210 8.3,-210 2.3,-204 2.3,-198 2.3,-198 2.3,-186 2.3,-186 2.3,-180 8.3,-174 14.3,-174 14.3,-174 220.7,-174 220.7,-174 226.7,-174 232.7,-180 232.7,-186 232.7,-186 232.7,-198 232.7,-198 232.7,-204 226.7,-210 220.7,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="117.5" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pg_dump writes the database</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M220.7,-152C220.7,-152 14.3,-152 14.3,-152 8.3,-152 2.3,-146 2.3,-140 2.3,-140 2.3,-128 2.3,-128 2.3,-122 8.3,-116 14.3,-116 14.3,-116 220.7,-116 220.7,-116 226.7,-116 232.7,-122 232.7,-128 232.7,-128 232.7,-140 232.7,-140 232.7,-146 226.7,-152 220.7,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="117.5" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Custom format file</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M117.5,-173.59C117.5,-170.56 117.5,-167.34 117.5,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121,-164.11 117.5,-154.11 114,-164.11 121,-164.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M220.7,-94C220.7,-94 14.3,-94 14.3,-94 8.3,-94 2.3,-88 2.3,-82 2.3,-82 2.3,-70 2.3,-70 2.3,-64 8.3,-58 14.3,-58 14.3,-58 220.7,-58 220.7,-58 226.7,-58 232.7,-64 232.7,-70 232.7,-70 232.7,-82 232.7,-82 232.7,-88 226.7,-94 220.7,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="117.5" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pg_restore into a new database</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M117.5,-115.59C117.5,-112.56 117.5,-109.34 117.5,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121,-106.11 117.5,-96.11 114,-106.11 121,-106.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M223,-36C223,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 223,0 223,0 229,0 235,-6 235,-12 235,-12 235,-24 235,-24 235,-30 229,-36 223,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="117.5" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Row counts checked equal: 5, 6, 8, 7</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M117.5,-57.59C117.5,-54.56 117.5,-51.34 117.5,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="121,-48.11 117.5,-38.11 114,-48.11 121,-48.11"/>
+</g>
+</g>
+</svg>

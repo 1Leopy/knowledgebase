@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="720" height="170" role="img">
+<title>Point-in-time recovery: base backup, then replay up to the chosen transaction</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="26.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Point-in-time recovery: base backup, then replay up to the chosen transaction</text>
+<line x1="50.0" y1="95.0" x2="670.0" y2="95.0" stroke="#1f2933" stroke-width="2"/>
+<circle cx="81.0" cy="95.0" r="7" fill="#1f2933" stroke="#1f2933"/>
+<text x="81.0" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">base backup</text>
+<text x="81.0" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">consistent copy</text>
+<circle cx="298.0" cy="95.0" r="7" fill="#059669" stroke="#1f2933"/>
+<text x="298.0" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">marker dish</text>
+<text x="298.0" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">kept at recovery</text>
+<circle cx="484.0" cy="95.0" r="7" fill="#dc2626" stroke="#1f2933"/>
+<text x="484.0" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">bad row, xid 741</text>
+<text x="484.0" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">excluded by the target</text>
+<circle cx="639.0" cy="95.0" r="7" fill="#3b82f6" stroke="#1f2933"/>
+<text x="639.0" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">promoted</text>
+<text x="639.0" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">writable again</text>
+</svg>
