@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img">
+<title>The five parts of an intro video on a timeline: opening, the problem, who you are, how you'd help, and proof, adding up to about 57 seconds in his timed run</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Five parts in under 90 seconds (his run: about 57)</text>
+<rect x="30.0" y="50.0" width="81.0" height="50.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="70.5" y="72.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">opening</text>
+<text x="70.5" y="90.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">9 s</text>
+<rect x="111.0" y="50.0" width="90.0" height="50.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="156.0" y="72.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">the problem</text>
+<text x="156.0" y="90.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">10 s</text>
+<rect x="201.0" y="50.0" width="117.0" height="50.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="259.5" y="72.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">who you are</text>
+<text x="259.5" y="90.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">13 s</text>
+<rect x="318.0" y="50.0" width="117.0" height="50.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="376.5" y="72.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">how you'd help</text>
+<text x="376.5" y="90.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">13 s</text>
+<rect x="435.0" y="50.0" width="108.0" height="50.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="489.0" y="72.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">proof</text>
+<text x="489.0" y="90.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">12 s</text>
+<line x1="30.0" y1="120.0" x2="840.0" y2="120.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="30.0" y1="115.0" x2="30.0" y2="125.0" stroke="#6b7280" stroke-width="1.5"/>
+<text x="30.0" y="142.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0 s</text>
+<line x1="300.0" y1="115.0" x2="300.0" y2="125.0" stroke="#6b7280" stroke-width="1.5"/>
+<text x="300.0" y="142.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">30 s</text>
+<line x1="570.0" y1="115.0" x2="570.0" y2="125.0" stroke="#6b7280" stroke-width="1.5"/>
+<text x="570.0" y="142.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">60 s</text>
+<line x1="840.0" y1="115.0" x2="840.0" y2="125.0" stroke="#6b7280" stroke-width="1.5"/>
+<text x="840.0" y="142.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">90 s</text>
+<rect x="570.0" y="104.0" width="270.0" height="8.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="705.0" y="160.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">aim: 60 to 90 seconds</text>
+</svg>

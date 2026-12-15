@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img">
+<title>Three kinds of proof, from least to most effort: past work you've already done, a walk-through of how you'd approach their task, and something made for them</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="430.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Three kinds of proof, by effort</text>
+<rect x="40.0" y="125.0" width="240.0" height="75.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="160.0" y="151.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Past work</text>
+<text x="160.0" y="173.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">already done: a case study or sample</text>
+<rect x="310.0" y="90.0" width="240.0" height="110.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="430.0" y="116.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A walk-through</text>
+<text x="430.0" y="138.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">how you'd tackle their task, recorded</text>
+<rect x="580.0" y="55.0" width="240.0" height="145.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="700.0" y="81.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Made for them</text>
+<text x="700.0" y="103.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">a sample built for their need</text>
+<text x="160.0" y="214.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">priority 2</text>
+<text x="560.0" y="214.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">priority 1</text>
+</svg>

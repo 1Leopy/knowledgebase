@@ -56,17 +56,18 @@ By the end you will be able to:
 
 ## Part 6: Outreach
 
-20. [[job-search/20-the-four-part-outreach-message|20 — The Four-Part Outreach Message]]: opening, intro video, proof, closing.
-21. [[job-search/21-openings-and-intro-videos|21 — Openings and Intro Videos]]: getting read.
-22. [[job-search/22-proof-and-closing|22 — Proof and Closing]]: showing you can do it, and asking for the next step.
-23. [[job-search/23-outreach-at-volume|23 — Outreach at Volume]]: doing it every week without losing quality.
-24. [[job-search/24-outreach-case-files|24 — Outreach Case Files]]: real messages, taken apart.
+20. [[job-search/20-the-four-part-outreach-message|20 — The Four-Part Outreach Message]]: the four parts, and an opening that gets the rest read.
+21. [[job-search/21-intro-videos|21 — Intro Videos]]: 60 to 90 seconds in five parts, recorded without memorising.
+22. [[job-search/22-proof-and-closing|22 — Proof and Closing]]: three kinds of proof, and one clear next step.
+23. [[job-search/23-outreach-at-volume|23 — Outreach at Volume]]: personalised for priority 1, reusable kits for priority 2.
+24. [[job-search/24-two-messages-worked-through|24 — Two Messages, Worked Through]]: two real messages written start to finish.
+25. [[job-search/25-following-up|25 — Following Up]]: the cadence, open tracking, and when to stop.
 
 ## Part 7: Running your job search
 
-25. [[job-search/25-your-weekly-routine|25 — Your Weekly Routine]]: the search as a habit.
-26. [[job-search/26-targets-and-reading-your-numbers|26 — Targets and Reading Your Numbers]]: what your rates tell you to fix.
-27. [[job-search/27-when-things-go-sideways|27 — When Things Go Sideways]]: silence, rejections and follow-ups.
+26. [[job-search/26-your-weekly-routine|26 — Your Weekly Routine]]: the search as a habit.
+27. [[job-search/27-targets-and-reading-your-numbers|27 — Targets and Reading Your Numbers]]: what your rates tell you to fix.
+28. [[job-search/28-when-things-go-sideways|28 — When Things Go Sideways]]: silence and rejections.
 
 ## Downloads
 
@@ -84,5 +85,5 @@ By the end you will be able to:
 
 - **Source:** A Timmy's job search video, which teaches the method in seven modules. He introduces himself as the founder of a staffing agency that places people in remote jobs, and as a former recruiter; his figures (people placed, interviews run, applicant counts) are his own claims and are labelled as such in each lesson.
 - **How it was made:** the lessons are written in our own words, following his module order, with pictures, questions and your own job search as the project. The video transcript is kept outside the published vault (`jobsearch.md`, gitignored), as with [[tech-careers/index|Tech Careers]].
-- **Status (2026-12-15):** 00–19 written (his Modules 1–5). Long modules were split as they were written (LinkedIn into 07–08; company research into 11–17), so the later stubs moved down. 20–27 are stubs planned from the video's module outline; titles and splits may change as each module is written.
+- **Status (2026-12-15):** 00–25 written (his Modules 1–6). Long modules were split as they were written (LinkedIn into 07–08; company research into 11–17; outreach into 20–25), so the later stubs moved down. 26–28 are stubs planned from the video's module outline; titles and splits may change as each module is written.
 - **Earlier version:** on 2026-12-15 this subject was first published as the verbatim transcript, split into seven pages. It was replaced the same day by these lessons.

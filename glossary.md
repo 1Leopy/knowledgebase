@@ -15,8 +15,10 @@ everywhere at once.
 
 | Symbol | Means |
 | :--- | :--- |
+| **B2C** | business to consumer: a company that sells to individual shoppers, not to other businesses |
 | **COO** | chief operating officer |
 | **CTO** | chief technology officer |
+| **PS** | postscript: a line added after the signature at the end of a letter or email |
 | **VP** | vice president |
 | **§** | section. "Note 02 §4" means note 02, section 4. |
 

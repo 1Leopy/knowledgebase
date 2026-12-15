@@ -105,7 +105,7 @@ One more check he'd make: **join the waitlist** and wait a week. Does any email 
 1. **Problem:** two of them. Getting more women to hear about the app and join the waitlist; and keeping the women who've joined interested until they use it or pay.
 2. **Fit:** in this person's plan: persuasive writing, email list segmentation, drip campaigns, and deep experience writing about mental health.
 3. **Help:** a steady stream of content to bring people in, and emails to nurture the waitlist.
-4. **Proof:** past mental health writing; a **sample email** "I'd have liked to receive after joining your waitlist"; and a short content plan for their blog and the founders' LinkedIn.
+4. **Proof:** past mental health writing; a **sample email** "I'd have liked to receive after joining your waitlist"; and a short content plan for a blog (they don't have one yet) and the founders' LinkedIn.
 
 He'd make this priority 1. The opening might be: "I just joined your waitlist and was excited by the idea, but I haven't heard anything since..." It's specific, true, and shows the gap.
 

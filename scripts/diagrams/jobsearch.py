@@ -218,8 +218,8 @@ def lesson04():
 
     # Where each step is taught in this subject.
     where = [('1. Research companies', 'part 4, lessons 11 to 15'), ('2. Find the right contact', 'part 5, lessons 18 and 19'),
-             ('3. Understand their needs', 'lessons 16 and 17'), ('4. Craft and send outreach', 'part 6, lessons 20 to 24'),
-             ('5. Repeat and improve', 'part 7, lessons 25 to 27')]
+             ('3. Understand their needs', 'lessons 16 and 17'), ('4. Craft and send outreach', 'part 6, lessons 20 to 25'),
+             ('5. Repeat and improve', 'part 7, lessons 26 to 28')]
     assert [a for a, _ in where] == [n for n, _, _ in steps]
     w, h = 700, 60 + len(where) * 44
     s = Svg(w, h, 'Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lessons 16 and 17, '
@@ -867,6 +867,222 @@ def lesson19():
                  [(n, f) for n, f in zip(names, formats)], label_w=200, w=640)
 
 
+def flow_boxes(name, title, heading, boxes, colour=BLUE, w=900, box_h=64):
+    """A left-to-right row of boxes joined by arrows; each box has a bold label and a smaller line."""
+    n = len(boxes)
+    gap = 30
+    bw = (w - 40 - gap * (n - 1)) / n
+    h = 60 + box_h + 20
+    s = Svg(w, h, title)
+    s.text(w / 2, 28, heading, size=16, weight='bold')
+    for i, (lab, sub) in enumerate(boxes):
+        x = 20 + i * (bw + gap)
+        s.rect(x, 50, bw, box_h, TINT[colour], stroke=colour)
+        s.text(x + bw / 2, 76, lab, size=14, weight='bold')
+        s.text(x + bw / 2, 98, sub, size=12)
+        if i < n - 1:
+            ax = x + bw
+            s.line(ax + 2, 82, ax + gap - 4, 82, INK, 2)
+            s.path(f'M{ax + gap - 10} 76 L{ax + gap - 2} 82 L{ax + gap - 10} 88', INK, 2)
+    s.save(name, OUT)
+
+
+def lesson20():
+    """20: the four parts; where to find an opening."""
+    parts = [('1. Opening', 'gets it read'), ('2. Intro video', 'shows how you talk'),
+             ('3. Proof', 'shows you can do it'), ('4. Closing', 'asks for a next step')]
+    assert len(parts) == 4
+    flow_boxes('js-four-parts.svg',
+               'The four parts of an outreach message: an opening that gets it read, an intro video that shows how '
+               'you communicate, proof that you can do the work, and a closing that asks for a next step',
+               'The four parts of an outreach message', parts)
+    rows_picture('js-opener-sources.svg',
+                 'Where to find an opening: their LinkedIn activity, company news and blog, interviews, podcasts and '
+                 'articles, and their personal website',
+                 'Where to find something to open with',
+                 [('LinkedIn activity', 'recent posts, comments, shared articles, milestones, opinions'),
+                  ('Company news', 'announcements, launches, projects, the company blog'),
+                  ('Interviews', 'podcasts, articles by or about them: their story and priorities'),
+                  ('Personal website', 'often more detail than LinkedIn')], label_w=180)
+
+
+def lesson21():
+    """21: the five parts on a timeline (his 57-second run; the split is ours); recording without memorising."""
+    parts = [('opening', 9), ('the problem', 10), ('who you are', 13), ('how you\'d help', 13), ('proof', 12)]
+    total = sum(sec for _, sec in parts)
+    assert total == 57 and total <= 90   # his timed run: about 57 seconds, inside the 90-second limit
+    w, h, x0, scale = 900, 170, 30, 9.0
+    s = Svg(w, h, 'The five parts of an intro video on a timeline: opening, the problem, who you are, how you\'d '
+                  'help, and proof, adding up to about 57 seconds in his timed run')
+    s.text(w / 2, 28, 'Five parts in under 90 seconds (his run: about 57)', size=16, weight='bold')
+    cols = [BLUE, ORANGE, GREEN, BLUE, ORANGE]
+    x = x0
+    for (lab, sec), col in zip(parts, cols):
+        s.rect(x, 50, sec * scale, 50, TINT[col], stroke=col)
+        s.text(x + sec * scale / 2, 72, lab, size=12, weight='bold')
+        s.text(x + sec * scale / 2, 90, f'{sec} s', size=12)
+        x += sec * scale
+    s.line(x0, 120, x0 + 90 * scale, 120, GREY, 1.5)
+    for mark in (0, 30, 60, 90):
+        s.line(x0 + mark * scale, 115, x0 + mark * scale, 125, GREY, 1.5)
+        s.text(x0 + mark * scale, 142, f'{mark} s', size=12, color=GREY)
+    s.rect(x0 + 60 * scale, 104, 30 * scale, 8, TINT[GREEN], stroke=GREEN)
+    s.text(x0 + 75 * scale, 160, 'aim: 60 to 90 seconds', size=12, color=GREEN)
+    s.save('js-video-five-parts.svg', OUT)
+
+    steps = [('1. Read the script', 'into your webcam'), ('2. Add slides', 'behind you, in an editor'),
+             ('3. Add captions', 'for muted viewers'), ('4. Upload', 'anyone with the link can view')]
+    flow_boxes('js-split-recording.svg',
+               'Record without memorising: read the script from your laptop screen into the webcam, then in an editing '
+               'app put slide pictures behind your video, switch them at each point, add captions, and upload',
+               'Record without memorising', steps, colour=GREEN)
+
+
+def lesson22():
+    """22: three kinds of proof by effort; research mapped onto the message."""
+    proofs = [('Past work', 'already done: a case study or sample', 1),
+              ('A walk-through', 'how you\'d tackle their task, recorded', 2),
+              ('Made for them', 'a sample built for their need', 3)]
+    assert [p[2] for p in proofs] == sorted(p[2] for p in proofs)
+    w, h = 860, 220
+    s = Svg(w, h, 'Three kinds of proof, from least to most effort: past work you\'ve already done, a walk-through of '
+                  'how you\'d approach their task, and something made for them')
+    s.text(w / 2, 28, 'Three kinds of proof, by effort', size=16, weight='bold')
+    for i, (lab, sub, level) in enumerate(proofs):
+        x, bh = 40 + i * 270, 40 + level * 35
+        y = 200 - bh
+        col = BLUE if level == 1 else GREEN
+        s.rect(x, y, 240, bh, TINT[col], stroke=col)
+        s.text(x + 120, y + 26, lab, size=14, weight='bold')
+        s.text(x + 120, y + 48, sub, size=12)
+    s.text(160, 214, 'priority 2', size=12, color=BLUE)
+    s.text(560, 214, 'priority 1', size=12, color=GREEN)
+    s.save('js-three-proofs.svg', OUT)
+
+    pairs = [('Problem', 'opening and reason for writing'), ('Fit', 'who you are'), ('Help', 'how you\'d help'),
+             ('Proof', 'the proof you attach'), ('(new)', 'closing: ask for a short call')]
+    assert len(pairs) == 5
+    w, h = 820, 60 + len(pairs) * 44
+    s = Svg(w, h, 'Your research mapped onto the message: the problem becomes the opening and the reason, fit becomes '
+                  'who you are, help becomes how you\'d help, proof becomes the proof you attach, and the closing asks '
+                  'for a next step')
+    s.text(w / 2, 28, 'Your research, mapped onto the message', size=16, weight='bold')
+    for i, (q, m) in enumerate(pairs):
+        y = 46 + i * 44
+        s.rect(40, y, 220, 34, TINT[BLUE], stroke=BLUE)
+        s.text(150, y + 22, q, size=13, weight='bold')
+        s.line(262, y + 17, 338, y + 17, INK, 2)
+        s.path(f'M330 {y + 11} L340 {y + 17} L330 {y + 23}', INK, 2)
+        s.rect(342, y, 440, 34, TINT[GREEN], stroke=GREEN)
+        s.text(562, y + 22, m, size=13)
+    s.save('js-research-to-message.svg', OUT)
+
+
+def lesson23():
+    """23: personalised against reusable, part by part; kits by group."""
+    rows = [('Opening', 'deeper research, real common ground', 'template, or straight to the point'),
+            ('Video', 'recorded for them: name, logo', 'recorded once for the group'),
+            ('Proof', 'made for them, or a walk-through', 'past work: case study, portfolio'),
+            ('Closing', 'one clear next step', 'one clear next step')]
+    assert rows[-1][1] == rows[-1][2]   # the closing is the same for both
+    w, h = 900, 80 + len(rows) * 40
+    s = Svg(w, h, 'Personalised against targeted reusable outreach, part by part: opening, video, proof and closing, '
+                  'with what each kind does')
+    s.text(w / 2, 28, 'Personalised (priority 1) against targeted reusable (priority 2)', size=16, weight='bold')
+    s.text(345, 60, 'Personalised', size=14, weight='bold', color=GREEN)
+    s.text(690, 60, 'Targeted reusable', size=14, weight='bold', color=BLUE)
+    for i, (lab, p1, p2) in enumerate(rows):
+        y = 72 + i * 40
+        s.rect(20, y, 150, 32, TINT[GREY], stroke=GREY)
+        s.text(95, y + 21, lab, size=13, weight='bold')
+        s.text(190, y + 21, p1, size=12, anchor='start')
+        s.text(530, y + 21, p2, size=12, anchor='start')
+    s.save('js-personal-vs-reusable.svg', OUT)
+
+    rows_picture('js-kits-by-group.svg',
+                 'Reusable kits by group: a media buyer has one kit for B2B companies and one for B2C companies; a '
+                 'backend developer has one kit per stack',
+                 'One reusable kit per group of similar need',
+                 [('Media buyer: B2B', 'a video and case study about Meta ads for business buyers'),
+                  ('Media buyer: B2C', 'a video and case study about Meta ads for shoppers'),
+                  ('Backend: Node.js', 'a video and a project in the Node.js stack', GREEN),
+                  ('Backend: Java', 'a video and a project in the Java stack', GREEN)], label_w=200)
+
+
+def lesson24():
+    """24: the two emails mapped onto their parts; the two-column script."""
+    rows_picture('js-email-1-parts.svg',
+                 'Message 1 mapped onto the four parts: a straight-to-the-point opening, who he is with a pipeline '
+                 'figure, a walk-through video as proof, and a closing question',
+                 'Message 1 (SDR advert), part by part',
+                 [('Opening', 'hiring an SDR to work alongside Femi; I\'ve applied, writing here too'),
+                  ('Who he is', '3 years at B2B SaaS companies, over 1 million dollars in pipeline'),
+                  ('Proof', 'a walk-through video of his AI workflow and results (no separate intro video)', GREEN),
+                  ('Closing', 'would you have some time next week to chat?', ORANGE)], label_w=140)
+    script = [('"Hey Bisi, Tolu here."', 'their logo'),
+              ('"I saw you\'re hiring an SDR…"', 'the advert'),
+              ('"Over the past 3 years…"', 'his experience section'),
+              ('"…tools like HubSpot, Sales Navigator, Clay."', 'the tools\' logos'),
+              ('"So I put together a video…"', 'the walk-through'),
+              ('"…75 qualified meetings in one month…"', 'the numbers, large'),
+              ('"Looking forward to hearing from you."', 'a closing slide')]
+    assert len(script) == 7
+    w, h = 900, 80 + len(script) * 36
+    s = Svg(w, h, 'A video script in two columns: each line he says beside the slide shown, from the company logo and '
+                  'the advert to his experience, the tools, the walk-through video, his numbers, and a closing slide')
+    s.text(w / 2, 28, 'A video script in two columns', size=16, weight='bold')
+    s.text(280, 58, 'What he says', size=14, weight='bold', color=BLUE)
+    s.text(720, 58, 'On the slide', size=14, weight='bold', color=GREEN)
+    for i, (say, slide) in enumerate(script):
+        y = 70 + i * 36
+        s.rect(20, y, 540, 30, TINT[BLUE], stroke=BLUE)
+        s.text(32, y + 20, say, size=12, anchor='start')
+        s.rect(580, y, 300, 30, TINT[GREEN], stroke=GREEN)
+        s.text(730, y + 20, slide, size=12)
+    s.save('js-script-two-columns.svg', OUT)
+
+    rows_picture('js-email-2-parts.svg',
+                 'Message 2 mapped onto the parts: a personal opening about her networking and joining the waitlist, '
+                 'the reason and who he is, a document made for them, a closing tied to her goal, and a PS with a number',
+                 'Message 2 (no advert), part by part',
+                 [('Opening', 'your networking to get the word out; I\'ve joined the waitlist'),
+                  ('Reason + who', 'you want more sign-ups; 3 years as a mental health content marketer'),
+                  ('Proof', 'a doc made for them: blog strategy + the email sequence he wished for', GREEN),
+                  ('Closing', 'looking for roles; chat about her goal, in her words', ORANGE),
+                  ('PS', 'the one result: over 700 sign-ups in two weeks', ORANGE)], label_w=140)
+
+
+def lesson25():
+    """25: the follow-up cadence; reading open tracking."""
+    gaps = [2, 3]                       # his sample: 2 days, then 3 more
+    days = [0, gaps[0], gaps[0] + gaps[1]]
+    assert days == [0, 2, 5]
+    labels = ['original message', 'first follow-up', 'final follow-up']
+    w, h, x0, scale = 860, 170, 80, 130
+    s = Svg(w, h, 'A follow-up cadence on a timeline: the original message on day 0, the first follow-up 2 days later '
+                  'on day 2, and the final follow-up 3 days after that on day 5')
+    s.text(w / 2, 28, 'A follow-up cadence: day 0, day 2, day 5', size=16, weight='bold')
+    s.line(x0, 100, x0 + 5.6 * scale, 100, GREY, 2)
+    for d in range(6):
+        s.line(x0 + d * scale, 95, x0 + d * scale, 105, GREY, 1.5)
+        s.text(x0 + d * scale, 125, f'day {d}', size=12, color=GREY)
+    for d, lab, col in zip(days, labels, [BLUE, GREEN, ORANGE]):
+        s.rect(x0 + d * scale - 70, 52, 140, 32, TINT[col], stroke=col)
+        s.text(x0 + d * scale, 73, lab, size=12, weight='bold')
+    for a, b, g in zip(days, days[1:], gaps):
+        s.text(x0 + (a + b) / 2 * scale, 150, f'+{g} days', size=12)
+    s.save('js-follow-up-cadence.svg', OUT)
+
+    rows_picture('js-opened-or-not.svg',
+                 'Reading open tracking: if neither the original nor the first follow-up was opened, the address may be '
+                 'wrong or the email in spam, so try LinkedIn; if they opened it but didn\'t reply, send the final '
+                 'follow-up by email or on LinkedIn',
+                 'What the open tracking tells you',
+                 [('Not opened, twice', 'wrong address, or in spam: move to LinkedIn', RED),
+                  ('Opened, no reply', 'they\'ve seen it: send the final follow-up, email or LinkedIn', GREEN),
+                  ('Almost none opened', 'across many emails: check your sending account', ORANGE)], label_w=200)
+
+
 if __name__ == '__main__':
     intro()
     lesson01()
@@ -888,3 +1104,9 @@ if __name__ == '__main__':
     lesson17()
     lesson18()
     lesson19()
+    lesson20()
+    lesson21()
+    lesson22()
+    lesson23()
+    lesson24()
+    lesson25()

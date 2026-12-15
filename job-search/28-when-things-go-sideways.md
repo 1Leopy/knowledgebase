@@ -5,7 +5,7 @@ status: stub
 
 # When Things Go Sideways
 
-**Not written yet. This lesson will cover follow-ups, silence, rejections and other situations you'll meet, and what to do in each.**
+**Not written yet. This lesson will cover silence, rejections and other situations you'll meet, and what to do in each.**
 
 ## About this lesson
 <!-- bite: 7699801a-cf37-4427-af01-9c097ceacdf1 -->

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" role="img">
+<title>The four parts of an outreach message: an opening that gets it read, an intro video that shows how you communicate, proof that you can do the work, and a closing that asks for a next step</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">The four parts of an outreach message</text>
+<rect x="20.0" y="50.0" width="192.5" height="64.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="116.2" y="76.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1. Opening</text>
+<text x="116.2" y="98.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">gets it read</text>
+<line x1="214.5" y1="82.0" x2="238.5" y2="82.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M232.5 76 L240.5 82 L232.5 88" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="242.5" y="50.0" width="192.5" height="64.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="338.8" y="76.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2. Intro video</text>
+<text x="338.8" y="98.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">shows how you talk</text>
+<line x1="437.0" y1="82.0" x2="461.0" y2="82.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M455.0 76 L463.0 82 L455.0 88" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="465.0" y="50.0" width="192.5" height="64.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="561.2" y="76.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3. Proof</text>
+<text x="561.2" y="98.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">shows you can do it</text>
+<line x1="659.5" y1="82.0" x2="683.5" y2="82.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M677.5 76 L685.5 82 L677.5 88" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="687.5" y="50.0" width="192.5" height="64.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="783.8" y="76.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">4. Closing</text>
+<text x="783.8" y="98.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">asks for a next step</text>
+</svg>
