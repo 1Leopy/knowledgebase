@@ -4,7 +4,7 @@ id: 4ed98840-dc0b-4b5f-ba11-054417d44fb4
 
 # What a Project Is
 
-Building one fence that ends with a handover, or baking bread every morning with no end in sight — which one is a project, and which is an operation?
+**A project is temporary, unique work: it is done once to create one particular result, such as a fence, an app or a building, and it ends when that result is handed over.**
 
 ## Before you start
 <!-- bite: baa69e33-82cd-4ee4-9c4e-b9d14d8fc7ea -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What a project is
 <!-- bite: 0ddcb780-cb82-4102-bc4a-4aff668f3adc -->
+
+Building one fence that ends with a handover, or baking bread every morning with no end in sight — which one is a project, and which is an operation?
 
 Think of building a fence and a gate around a compound. You dig the holes, buy the wood and the gate, put them up and paint them. When the last coat of paint is dry, the job is done and the workers go home. That is a project: it has a start, a finish, and it produces one particular thing.
 
@@ -55,9 +57,7 @@ A one-sentence version for an exam: a project is a **temporary endeavour underta
 ## Five bodies, one idea
 <!-- bite: 7fbe8d1d-b513-48e1-be58-c288d6ddce12 -->
 
-The other standards bodies define a project in their own words, and they agree on the core.
-
-Other bodies say the same thing from their own angle:
+Different bodies word it differently, but all five agree on the core:
 
 1. **PMBOK (PMI)**: temporary, and it creates a unique product, service or result.
 2. **IPMA**: it is limited by time and cost, and it delivers a set of defined deliverables to quality standards.
