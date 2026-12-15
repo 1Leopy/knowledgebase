@@ -1,0 +1,39 @@
+<svg role="img" width="747pt" height="142pt"
+ viewBox="0.00 0.00 747.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three parse results and their boundaries: a valid body trimmed and stripped, a body with a text price listing 2 issues at once, and the query available maybe refused with 1 issue instead of silently listing everything, with name lengths 80 passing and 81 failing and prices 100000 passing and 100001 failing.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 729.35,-124.16 729.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M206.85,-106.16C206.85,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 206.85,-69.08 206.85,-69.08 212.85,-69.08 218.85,-75.08 218.85,-81.08 218.85,-81.08 218.85,-94.16 218.85,-94.16 218.85,-100.16 212.85,-106.16 206.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="109.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">valid: spaces trimmed, id stripped</text>
+<text xml:space="preserve" text-anchor="middle" x="109.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ofada rice at 2000, 0 issues</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M457.85,-37.08C457.85,-37.08 239,-37.08 239,-37.08 233,-37.08 227,-31.08 227,-25.08 227,-25.08 227,-12 227,-12 227,-6 233,0 239,0 239,0 457.85,0 457.85,0 463.85,0 469.85,-6 469.85,-12 469.85,-12 469.85,-25.08 469.85,-25.08 469.85,-31.08 463.85,-37.08 457.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">boundaries: name 80 passes, 81 fails</text>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">price 100000 passes, 100001 fails</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.1,-68.47C205.19,-59.74 242.59,-49.24 274.77,-40.21"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="275.29,-42.97 282.24,-38.12 273.78,-37.58 275.29,-42.97"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M440.6,-106.16C440.6,-106.16 256.25,-106.16 256.25,-106.16 250.25,-106.16 244.25,-100.16 244.25,-94.16 244.25,-94.16 244.25,-81.08 244.25,-81.08 244.25,-75.08 250.25,-69.08 256.25,-69.08 256.25,-69.08 440.6,-69.08 440.6,-69.08 446.6,-69.08 452.6,-75.08 452.6,-81.08 452.6,-81.08 452.6,-94.16 452.6,-94.16 452.6,-100.16 446.6,-106.16 440.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">priceNaira free as text</text>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 issues: name, then priceNaira</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M348.43,-68.64C348.43,-61.88 348.43,-54.02 348.43,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="351.23,-47.08 348.43,-39.08 345.63,-47.08 351.23,-47.08"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M699.35,-106.16C699.35,-106.16 489.5,-106.16 489.5,-106.16 483.5,-106.16 477.5,-100.16 477.5,-94.16 477.5,-94.16 477.5,-81.08 477.5,-81.08 477.5,-75.08 483.5,-69.08 489.5,-69.08 489.5,-69.08 699.35,-69.08 699.35,-69.08 705.35,-69.08 711.35,-75.08 711.35,-81.08 711.35,-81.08 711.35,-94.16 711.35,-94.16 711.35,-100.16 705.35,-106.16 699.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="594.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">available equals maybe in the query</text>
+<text xml:space="preserve" text-anchor="middle" x="594.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 issue, not an unfiltered list</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M527.85,-68.47C495.72,-59.71 457.03,-49.15 423.81,-40.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="424.96,-37.51 416.51,-38.11 423.49,-42.91 424.96,-37.51"/>
+</g>
+</g>
+</svg>

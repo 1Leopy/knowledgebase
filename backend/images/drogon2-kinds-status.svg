@@ -1,0 +1,39 @@
+<svg role="img" width="701pt" height="211pt"
+ viewBox="0.00 0.00 701.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Services throw kinds in business words and one handler turns each kind into its status: invalid 400, unauthenticated 401, forbidden 403, not_found 404, conflict 409 and rule_broken 422, 6 kinds in all, with no status code stored on any error the service throws.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 683.48,-193.24 683.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M528.85,-106.16C528.85,-106.16 143.5,-106.16 143.5,-106.16 137.5,-106.16 131.5,-100.16 131.5,-94.16 131.5,-94.16 131.5,-81.08 131.5,-81.08 131.5,-75.08 137.5,-69.08 143.5,-69.08 143.5,-69.08 528.85,-69.08 528.85,-69.08 534.85,-69.08 540.85,-75.08 540.85,-81.08 540.85,-81.08 540.85,-94.16 540.85,-94.16 540.85,-100.16 534.85,-106.16 528.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="336.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">thrown kinds, no statuses</text>
+<text xml:space="preserve" text-anchor="middle" x="336.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">invalid, unauthenticated, forbidden, not found, conflict, rule broken</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M316.35,-37.08C316.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 316.35,0 316.35,0 322.35,0 328.35,-6 328.35,-12 328.35,-12 328.35,-25.08 328.35,-25.08 328.35,-31.08 322.35,-37.08 316.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="164.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one lookup by kind</text>
+<text xml:space="preserve" text-anchor="middle" x="164.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">400, 401, 403, 404, 409, 422: 6 statuses for 6 kinds</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M289.63,-68.47C268.02,-60.04 242.17,-49.96 219.57,-41.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="220.64,-38.56 212.17,-38.26 218.6,-43.77 220.64,-38.56"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M653.48,-37.08C653.48,-37.08 364.88,-37.08 364.88,-37.08 358.88,-37.08 352.88,-31.08 352.88,-25.08 352.88,-25.08 352.88,-12 352.88,-12 352.88,-6 358.88,0 364.88,0 364.88,0 653.48,0 653.48,0 659.48,0 665.48,-6 665.48,-12 665.48,-12 665.48,-25.08 665.48,-25.08 665.48,-31.08 659.48,-37.08 653.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="509.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a forgotten status would be a compile&#45;visible</text>
+<text xml:space="preserve" text-anchor="middle" x="509.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">row missing from the table, not a runtime surprise</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M382.99,-68.47C404.72,-60.04 430.72,-49.96 453.46,-41.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="454.46,-43.76 460.91,-38.25 452.44,-38.54 454.46,-43.76"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M463.23,-175.24C463.23,-175.24 209.12,-175.24 209.12,-175.24 203.12,-175.24 197.12,-169.24 197.12,-163.24 197.12,-163.24 197.12,-150.16 197.12,-150.16 197.12,-144.16 203.12,-138.16 209.12,-138.16 209.12,-138.16 463.23,-138.16 463.23,-138.16 469.23,-138.16 475.23,-144.16 475.23,-150.16 475.23,-150.16 475.23,-163.24 475.23,-163.24 475.23,-169.24 469.23,-175.24 463.23,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="336.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">services throw, handlers unwrap nothing</text>
+<text xml:space="preserve" text-anchor="middle" x="336.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">store absence becomes 1 thrown not found</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M336.18,-137.72C336.18,-130.96 336.18,-123.1 336.18,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="338.98,-116.16 336.18,-108.16 333.38,-116.16 338.98,-116.16"/>
+</g>
+</g>
+</svg>

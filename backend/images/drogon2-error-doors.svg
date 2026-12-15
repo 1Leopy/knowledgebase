@@ -1,0 +1,39 @@
+<svg role="img" width="385pt" height="280pt"
+ viewBox="0.00 0.00 385.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>One handler, three doors inside the chain plus the framework door outside it: an AppError becomes its problem, the guard answer and the bug catch-all are the other inner doors, unmatched paths earn the framework 404 with 0 filters visited, and every matched answer carries the same request id.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 367.35,-262.32 367.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M337.35,-244.32C337.35,-244.32 12,-244.32 12,-244.32 6,-244.32 0,-238.32 0,-232.32 0,-232.32 0,-219.24 0,-219.24 0,-213.24 6,-207.24 12,-207.24 12,-207.24 337.35,-207.24 337.35,-207.24 343.35,-207.24 349.35,-213.24 349.35,-219.24 349.35,-219.24 349.35,-232.32 349.35,-232.32 349.35,-238.32 343.35,-244.32 337.35,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door 1: AppError by kind</text>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404 dish&#45;not&#45;found, code and detail, requestId attached</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M317.48,-175.24C317.48,-175.24 31.88,-175.24 31.88,-175.24 25.88,-175.24 19.88,-169.24 19.88,-163.24 19.88,-163.24 19.88,-150.16 19.88,-150.16 19.88,-144.16 25.88,-138.16 31.88,-138.16 31.88,-138.16 317.48,-138.16 317.48,-138.16 323.48,-138.16 329.48,-144.16 329.48,-150.16 329.48,-150.16 329.48,-163.24 329.48,-163.24 329.48,-169.24 323.48,-175.24 317.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door 2: the guard answers 401</text>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">problem shape now, endpoint visits 0, log lines 1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.68,-206.8C174.68,-200.04 174.68,-192.18 174.68,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="177.48,-185.24 174.68,-177.24 171.88,-185.24 177.48,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M321.23,-106.16C321.23,-106.16 28.12,-106.16 28.12,-106.16 22.12,-106.16 16.12,-100.16 16.12,-94.16 16.12,-94.16 16.12,-81.08 16.12,-81.08 16.12,-75.08 22.12,-69.08 28.12,-69.08 28.12,-69.08 321.23,-69.08 321.23,-69.08 327.23,-69.08 333.23,-75.08 333.23,-81.08 333.23,-81.08 333.23,-94.16 333.23,-94.16 333.23,-100.16 327.23,-106.16 321.23,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">door 3: anything else is a bug</text>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">client sees 6 fields, 0 stack lines; the log keeps all</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.68,-137.72C174.68,-130.96 174.68,-123.1 174.68,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="177.48,-116.16 174.68,-108.16 171.88,-116.16 177.48,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M315.23,-37.08C315.23,-37.08 34.12,-37.08 34.12,-37.08 28.12,-37.08 22.12,-31.08 22.12,-25.08 22.12,-25.08 22.12,-12 22.12,-12 22.12,-6 28.12,0 34.12,0 34.12,0 315.23,0 315.23,0 321.23,0 327.23,-6 327.23,-12 327.23,-12 327.23,-25.08 327.23,-25.08 327.23,-31.08 321.23,-37.08 315.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">outside: framework 404</text>
+<text xml:space="preserve" text-anchor="middle" x="174.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no template matched, filters visited 0, log lines 0</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.68,-68.64C174.68,-61.88 174.68,-54.02 174.68,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="177.48,-47.08 174.68,-39.08 171.88,-47.08 177.48,-47.08"/>
+</g>
+</g>
+</svg>

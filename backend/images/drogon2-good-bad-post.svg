@@ -1,0 +1,30 @@
+<svg role="img" width="613pt" height="142pt"
+ viewBox="0.00 0.00 613.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two create requests through the wired door: a valid body trimmed and stripped passes with 0 issues, 1 service call and a 201 with Location taking the list from 3 to 4, while an empty change body refuses with 1 issue, 0 service calls and the price staying 1200.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 595.23,-124.16 595.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M235.35,-106.16C235.35,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 235.35,-69.08 235.35,-69.08 241.35,-69.08 247.35,-75.08 247.35,-81.08 247.35,-81.08 247.35,-94.16 247.35,-94.16 247.35,-100.16 241.35,-106.16 235.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="123.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">valid create: Ofada rice at 2000</text>
+<text xml:space="preserve" text-anchor="middle" x="123.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 issues, service 1 call, 201, list 3 to 4</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M428.48,-37.08C428.48,-37.08 118.88,-37.08 118.88,-37.08 112.88,-37.08 106.88,-31.08 106.88,-25.08 106.88,-25.08 106.88,-12 106.88,-12 106.88,-6 112.88,0 118.88,0 118.88,0 428.48,0 428.48,0 434.48,0 440.48,-6 440.48,-12 440.48,-12 440.48,-25.08 440.48,-25.08 440.48,-31.08 434.48,-37.08 428.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="273.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the count between them</text>
+<text xml:space="preserve" text-anchor="middle" x="273.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 issues runs the journey, 1 issue stops it at the door</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M164.27,-68.47C182.86,-60.15 205.05,-50.23 224.58,-41.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="225.51,-44.15 231.67,-38.33 223.22,-39.04 225.51,-44.15"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M565.23,-106.16C565.23,-106.16 284.12,-106.16 284.12,-106.16 278.12,-106.16 272.12,-100.16 272.12,-94.16 272.12,-94.16 272.12,-81.08 272.12,-81.08 272.12,-75.08 278.12,-69.08 284.12,-69.08 284.12,-69.08 565.23,-69.08 565.23,-69.08 571.23,-69.08 577.23,-75.08 577.23,-81.08 577.23,-81.08 577.23,-94.16 577.23,-94.16 577.23,-100.16 571.23,-106.16 565.23,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="424.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">empty PATCH body</text>
+<text xml:space="preserve" text-anchor="middle" x="424.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 issue: send at least one field, price stays 1200</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M383.81,-68.47C365.1,-60.15 342.75,-50.23 323.1,-41.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="324.4,-39.01 315.95,-38.32 322.13,-44.13 324.4,-39.01"/>
+</g>
+</g>
+</svg>
