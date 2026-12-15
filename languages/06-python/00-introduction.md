@@ -100,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 0a8706bd-3e92-4d9d-bbf6-900538977db5 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what Python is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the Python subject index and lesson 01.
+**Level:** Beginner. **Covers:** what Python is, what it is for, and the route through this subject. **Sources:** the Python subject index and lesson 01.

@@ -9,7 +9,7 @@ id: 9a6bf032-ee0f-43f2-be55-28a7ee8ce93e
 ## Before you start
 <!-- bite: 2e66a730-13c6-4888-9e8c-987c3ea66e13 -->
 
-The index asks for basic programming first, taught in [[programming-fundamentals/index|Programming Fundamentals]]. Some [[frontend/index|Frontend]] experience helps, because modern mobile screens are built in a similar declarative way to modern web screens, but it is not presented as a hard requirement.
+You need basic programming first, taught in [[programming-fundamentals/index|Programming Fundamentals]]. Some [[frontend/index|Frontend]] experience helps, because modern mobile screens are built in a similar declarative way to modern web screens, but it is not required.
 
 After this lesson you will be able to:
 
@@ -18,7 +18,7 @@ After this lesson you will be able to:
 - name the route through the core lessons in its main groups;
 - say what to decide, and what to read, before you commit to one platform or to both.
 
-Start with the first three core lessons, which the index presents as the limits phones put on you. Everything after them works within those limits.
+Start with the first three core lessons, which cover the limits phones put on you. Everything after them works within those limits.
 
 ## What Mobile is
 <!-- bite: 358d1301-8b13-4384-a967-2ddc124b21c4 -->
@@ -27,7 +27,7 @@ Mobile is building apps for the two main platforms. You can build separately for
 
 What makes the subject different from websites is loss of control. The operating system can pause or close your app, refuse background work, and deny access to the camera, location, and contacts. Networks come and go, and Apple and Google review every app before publication. An app that ignores those facts may still lose user work or fail review.
 
-The core lessons are platform-neutral. The index separately presents framework guides for the individual platforms and shared frameworks, so you can enter a specific platform after the core ideas are in place.
+The core lessons are platform-neutral. Separate framework subjects cover the individual platforms and shared frameworks, so you can enter a specific platform after the core ideas are in place.
 
 ## Think of it like this
 <!-- bite: 5064e141-e3d2-48d3-9303-bd347528c2b5 -->
@@ -39,7 +39,7 @@ Where the analogy stops working: a stall does not resume itself where it stopped
 ## What you'll learn in this subject
 <!-- bite: f54fb0e0-8241-494d-8ef4-be84916b7f85 -->
 
-The core route, in the order the index presents it:
+The core lessons, in order:
 
 1. **What Makes Mobile Different** — the limits of building for phones, and what is actually nicer than on the web.
 2. **The Two Platforms** — the two systems compared on what affects your work, how much they share, and where to start.
@@ -56,7 +56,7 @@ The core route, in the order the index presents it:
 13. **Release and Distribution** — store review, releasing to a few users first, and switches built in early.
 14. **Native vs Cross-Platform** — separate apps against one app for both, based on team and app.
 
-The index also presents framework guides for the individual platforms and shared building.
+Separate framework subjects then cover the individual platforms and shared building.
 
 ## Check your understanding
 <!-- bite: 0b6ff3c9-f8f2-4faa-8581-a7db72ae5bf2 -->
@@ -76,7 +76,7 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: open id="20a49a49" -->
-   In your own words, why does the index put offline behaviour near the centre of the route rather than at the end?
+   In your own words, why does offline behaviour sit near the centre of the route rather than at the end?
 
    <details><summary>Answer</summary>
 
@@ -85,7 +85,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: gap id="9ebe8641" answers="offline-first" -->
-   The core design decision in this subject is to keep data on the phone first: in the index's term, design ___.
+   The core design decision in this subject is to keep data on the phone first: design ___.
 
    <details><summary>Answer</summary>
 
@@ -109,4 +109,4 @@ Done when you can summarise in your own words, without looking: what mobile deve
 ## About this lesson
 <!-- bite: f0ddba56-002c-42e8-9e60-2ab106a517b8 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what mobile development is, why phones limit what an app may assume, and the core route through this subject. The framework folders named in the index are mentioned only as the index presents them, with no claim about their lesson contents, because this introduction has no lessons or introductions of its own to route there. Nothing is installed and no app is built here. **Sources:** the Mobile subject index and its first core lesson, What Makes Mobile Different.
+**Level:** Beginner. **Covers:** what mobile development is, why phones limit what an app may assume, and the core route through this subject. **Sources:** the Mobile subject index and its first core lesson, What Makes Mobile Different.

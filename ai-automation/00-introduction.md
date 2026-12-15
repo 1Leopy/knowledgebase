@@ -58,7 +58,7 @@ By the end you will be able to decide when a task deserves a platform, build wor
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="07b65510" -->
-   According to this introduction, what does an automation platform mainly sell you?
+   What does an automation platform mainly sell you?
    - [x] The machinery around each step: logins, history, retries and alerts
    - [ ] A guarantee that every service will always agree with every other
    - [ ] An AI step that removes the need for any human judgement
@@ -106,4 +106,4 @@ This subject is about making multi-app tasks run by themselves with n8n, adding 
 ## About this lesson
 <!-- bite: 2d05f3d3-a4b0-4608-961c-d0c25819403a -->
 
-**Level:** Beginner. **Covers:** orientation only — what this subject is about, where it sits beside using AI as a chat tool and building AI features in code, and the route to self-hosting. Nothing is installed and no workflow is run here. **Sources:** the AI Automation subject index and lesson 01.
+**Level:** Beginner. **Covers:** what this subject is about, where it sits beside using AI as a chat tool and building AI features in code, and the route to self-hosting. **Sources:** the AI Automation subject index and lesson 01.

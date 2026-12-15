@@ -9,13 +9,13 @@ id: 917253f5-cb34-4fff-b06e-670f37d19f01
 ## Before you start
 <!-- bite: f0ea0c1b-bbe1-4398-a110-deed263fd57c -->
 
-The index asks for programming first, and ideally some [[backend/index|Backend]] and [[cybersecurity/05-cryptography/index|Cryptography]]. Programming is presented as the requirement, while the other two are presented as strong helps rather than gates, because a blockchain app still has a normal web side and still rests on cryptographic primitives. The first section of the route is written to disentangle the vocabulary before any chain-specific detail arrives.
+You need programming first, and ideally some [[backend/index|Backend]] and [[cybersecurity/05-cryptography/index|Cryptography]]. Programming is required, while the other two are strong helps rather than requirements, because a blockchain app still has a normal web side and still rests on cryptographic primitives. The first section of the route is written to disentangle the vocabulary before any chain-specific detail arrives.
 
 After this lesson you will be able to:
 
 - say in your own words what a blockchain is and what problem it removes a single keeper for;
 - state the honest test this subject applies to any blockchain idea before building on it;
-- name the core sections of the route in order, including which section the index tells you to read early;
+- name the core sections of the route in order, including which section to read early;
 
 Read foundations first, then the honest assessment lesson placed second.
 
@@ -40,7 +40,7 @@ Where the analogy stops working: a blockchain must get automatic agreement from 
 ## What you'll learn in this subject
 <!-- bite: fb126397-5e57-49ef-85e8-178231d19c76 -->
 
-The core route, in the order the index presents it:
+The core lessons, in order:
 
 1. **Foundations** — how blockchains reach agreement, the cryptography they use, blocks, and what a token really is.
 2. **What Blockchains Are Actually Good For** — read next, before going further: its four-question test rules out most blockchain ideas in seconds.
@@ -52,7 +52,7 @@ The core route, in the order the index presents it:
 8. **The Application Layer** — finance on the chain, tokens for unique items, groups run by token votes, and other uses, with a test for new proposals.
 9. **The Honest Assessment** — what survives the question of whether a database would do, how people actually lose money, regulation, and energy use.
 
-The index also presents framework guides organised by language.
+Separate framework subjects, organised by language, come after the core.
 
 ## Check your understanding
 <!-- bite: a68220e7-11b6-45b5-a91a-7595deabc577 -->
@@ -105,4 +105,4 @@ Done when you can summarise in your own words, without looking: what a blockchai
 ## About this lesson
 <!-- bite: b71b7c4a-039b-4aed-ae26-cec230f12eb3 -->
 
-**Level:** Beginner to intermediate, after programming. **Covers:** Orientation only: what a blockchain and web3 are, the honest test for using one, and the core section route. The framework folders named in the index are mentioned only as the index presents them, with no claim about lesson contents inside them, because this introduction routes the core sections only. Nothing is deployed and no contract is written here. **Sources:** the Web3 subject index and the first lesson of its Foundations section, What Web3 Actually Is.
+**Level:** Beginner to intermediate, after programming. **Covers:** what a blockchain and web3 are, the honest test for using one, and the core section route. **Sources:** the Web3 subject index and the first lesson of its Foundations section, What Web3 Actually Is.

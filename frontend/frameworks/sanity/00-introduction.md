@@ -16,16 +16,14 @@ The next lesson, 01 — Installing and Setting Up Sanity, is planned around crea
 - say what you will build: a modelled content store an app can fetch from;
 - know what to ready before lesson 01.
 
-Read the Sanity subject index if you want the full lesson list, and the content-modelling material it points to if you have never modelled content before.
-
 ## What Sanity is
 <!-- bite: c2f0ec91-658c-40c0-9835-1d4386403d6c -->
 
 Sanity is a hosted document store whose schema is written in JavaScript and generates its own admin interface, the Studio. It has no opinion about presentation — that split is what "headless" means — and your app fetches content with Sanity's own query language, GROQ.
 
-It exists so that the people who write a site's content do not have to edit the site's code, and so an app is not tied to one presentation: the same content can be fetched by a website today and another application tomorrow. Three consequences follow, and the index names them: the schema is at once validation, the editor's form and the only documentation a non-technical editor will ever read; its required-field rule is enforced by the Studio, not the data store, so fetched content still needs guarding; and query performance lives in asking for only the shape you need.
+It exists so that the people who write a site's content do not have to edit the site's code, and so an app is not tied to one presentation: the same content can be fetched by a website today and another application tomorrow. Three consequences follow: the schema is at once validation, the editor's form and the only documentation a non-technical editor will ever read; its required-field rule is enforced by the Studio, not the data store, so fetched content still needs guarding; and query performance lives in asking for only the shape you need.
 
-Sanity is the implementation. The framework-agnostic half — what a headless content system is for, and how to model content — lives in the core material the index links to. Sanity is usually paired with [[frontend/frameworks/next/index|Next.js]], which has its own lesson here.
+Sanity is the implementation. The framework-agnostic half — what a headless content system is for, and how to model content — lives in the core frontend material. Sanity is usually paired with [[frontend/frameworks/next/index|Next.js]], which has its own lesson here.
 
 ## Think of it like this
 <!-- bite: 755e1756-4b51-46d3-aaa6-c1aed12ecdc6 -->
@@ -37,7 +35,7 @@ Think of a restaurant's stores, separate from its dining room. Editors stock and
 ## What you'll learn in this subject
 <!-- bite: dad26ccf-a16b-4023-9148-f10928db7b71 -->
 
-The route, taken from the subject index, is six lessons:
+There are six lessons, in order:
 
 - **01 — Installing and Setting Up Sanity:** creating a project and a dataset, running the Studio locally, an API token kept out of the browser, and a first document fetched from a script. Still a stub.
 - **02 — The Sanity Model:** projects, datasets and the dated API version, schemas written in JavaScript, caching flags, singletons by convention, what the required-field rule does and does not enforce, and the embedded Studio.
@@ -54,7 +52,7 @@ By the end you will be able to model a site's content in Sanity, fetch exactly t
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="2a2fdb15" -->
-   What does "headless" mean for Sanity, in the index's terms?
+   What does "headless" mean for Sanity?
 
    - [x] It stores and serves content separately, with no opinion about presentation
    - [ ] It runs without any server at all
@@ -101,4 +99,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 860a5ad4-7152-4843-ba7e-6ac7c168f5eb -->
 
-**Level:** beginner orientation. **Covers:** what Sanity is, why the content-and-presentation split exists, and the route through this subject only — it creates nothing and fetches nothing. **Sources:** the [[frontend/frameworks/sanity/index|Sanity subject index]] for the definition, the one-idea summary and the lesson route, and the planned 01 stub for what to ready before it.
+**Level:** beginner. **Covers:** what Sanity is, why the content-and-presentation split exists, and the route through this subject only. **Sources:** the [[frontend/frameworks/sanity/index|Sanity subject index]] for the definition, the one-idea summary and the lesson route, and the planned 01 stub for what to ready before it.

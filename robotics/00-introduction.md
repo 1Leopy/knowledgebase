@@ -9,9 +9,9 @@ id: 3d624e2b-4e1c-4136-b981-a3c3a9aa9496
 ## Before you start
 <!-- bite: c80752d4-0e9f-45a2-8547-2c946fa09ba1 -->
 
-The index asks for programming, and some [[mathematics/04-linear-algebra/index|linear algebra]] — vectors and matrices — plus trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]]. Notes 01 to 03 need little mathematics; the position-and-movement notes are the mathematical core and build strictly on each other. [[control-theory/index|Control Theory]] covers the theory behind making things move smoothly, and this subject points to it where needed.
+You need programming, and some [[mathematics/04-linear-algebra/index|linear algebra]] — vectors and matrices — plus trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]]. Notes 01 to 03 need little mathematics; the position-and-movement notes are the mathematical core and build strictly on each other. [[control-theory/index|Control Theory]] covers the theory behind making things move smoothly, and this subject points to it where needed.
 
-1. say what a robot does, in the sense–plan–act terms the index uses;
+1. say what a robot does, in sense–plan–act terms;
 2. name the broad groups of the route in order;
 3. say why robotics is harder than ordinary software, in your own words.
 
@@ -20,7 +20,7 @@ Study route: read in order. Do not jump straight to the mathematics without the 
 ## What robotics is
 <!-- bite: b8c20762-5137-4b82-88f6-7c6fb431f049 -->
 
-Every robot runs a repeating loop: sense the world, plan what to do, act by driving motors, then sense again. The index stresses that this loop, repeated many times a second, is the real structure of robot software, not just a teaching picture.
+Every robot runs a repeating loop: sense the world, plan what to do, act by driving motors, then sense again. This loop, repeated many times a second, is the real structure of robot software, not just a teaching picture.
 
 Robotics is harder than ordinary software because the world will not behave like a program. Sensors give slightly wrong readings. Motors do not move exactly as told. Wheels slip. Timing matters in a way it does not for a web page: a late answer can be a wrong answer. And a mistake that would be a bug report elsewhere can break hardware or injure someone. That is why the subject spends so much time on position, movement, estimation under uncertainty, planning, and safety — the geometry of where things are, the forces behind motion, and honest methods for combining imperfect readings.
 
@@ -36,15 +36,15 @@ Think of a robot vacuum. It feels for walls and obstacles, works out which parts
 ## What you'll learn in this subject
 <!-- bite: d124e18f-b5f4-4c63-8445-e30c9e786f08 -->
 
-Read the route in order; only some stops are written in full, and the index marks the others as coming soon.
+Read the lessons in order; some are still coming soon.
 
 - **The basics** — what robotics actually is and the sense–plan–act loop; sensors and perception; actuators, gears, motor drivers and power; and, coming soon, robot manufacturers and kits.
 - **Position and movement** — rigid-body transforms and coordinate frames; forward kinematics; Jacobians and singularities; inverse kinematics; dynamics; and, coming soon, kinematic calibration.
-- **Making it move** — robot control in layers, planning smooth movements, what goes wrong on real hardware, and finding paths around obstacles; the human-operator note is marked coming soon in the index.
+- **Making it move** — robot control in layers, planning smooth movements, what goes wrong on real hardware, and finding paths around obstacles; the human-operator note is still coming soon.
 - **Knowing where you are** — state estimation and filtering, combining readings instead of trusting wheel counts alone; localisation and building a map while exploring.
 - **Building it properly** — the standard robot software framework and what not to write yourself; safety, real-time deadlines, and stopping safely when something fails.
 
-The index also lists practice built around making something move, starting cheaply and simulating before risking hardware. Treat those practice suggestions as the point where the notes earn their keep: robotics is only trusted once something has actually moved.
+After the notes comes practice built around making something move, starting cheaply and simulating before risking hardware. Treat those practice suggestions as the point where the notes earn their keep: robotics is only trusted once something has actually moved.
 
 By the end you should be able to explain the loop, choose sensors and motors sensibly, describe positions and orientations without mixing frames, work out hand positions both ways, control motors and plan paths, estimate position from combined readings, and use the standard robot software framework with safety in mind.
 
@@ -101,5 +101,5 @@ Done when you can summarise this subject in your own words: what a robot does in
 ## About this lesson
 <!-- bite: 42a0e1c0-d0d0-4e65-961d-acdaf57c67e5 -->
 
-- **Level:** orientation only. It covers what robotics is, the route groups, and the preparation needed; it builds nothing and works no example.
+- **Level:** Beginner. It covers what robotics is, the route groups, and the preparation needed.
 - **Sources:** the [[robotics/index|subject index]] and lesson 01. Read this first, then lesson 01.

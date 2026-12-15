@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what DynamoDB is for, name the ro
 ## About this lesson
 <!-- bite: 2ad461dc-bbef-4c89-b489-8d0a58d07c6d -->
 
-**Level:** Beginner. This introduction covers what DynamoDB is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here, and this written-not-run subject claims no live behaviour from the real service.
+**Level:** Beginner. **Covers:** what DynamoDB is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what SQLite is for, name the rout
 ## About this lesson
 <!-- bite: b8cfa7d4-e5d9-4505-a0b5-58dad80045a7 -->
 
-**Level:** Beginner. This introduction covers what SQLite is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.
+**Level:** Beginner. **Covers:** what SQLite is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

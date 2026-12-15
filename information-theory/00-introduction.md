@@ -9,7 +9,7 @@ id: a95fe937-995a-4592-974a-21767b5958d4
 ## Before you start
 <!-- bite: 13dc7fdc-e81c-4d7b-b843-a4fbcc85e1a5 -->
 
-The index asks for [[mathematics/01-core/01-numbers/03-indices-and-logarithms/01-indices-and-logarithms|logarithms]] and basic [[mathematics/05-probability-statistics/index|probability]]. It directs readers to take the first two notes in order, then treat the next four as separate applications in any order, with the final note bringing them together. No other subject is needed to begin.
+You need [[mathematics/01-core/01-numbers/03-indices-and-logarithms/01-indices-and-logarithms|logarithms]] and basic [[mathematics/05-probability-statistics/index|probability]]. Take the first two notes in order, then treat the next four as separate applications in any order, with the final note bringing them together. No other subject is needed to begin.
 
 1. say, in your own words, what information is measured by, separate from what a message means;
 2. name the two foundation lessons and the four applications that follow them;
@@ -17,7 +17,7 @@ The index asks for [[mathematics/01-core/01-numbers/03-indices-and-logarithms/01
 ## What information theory is
 <!-- bite: 87cdb789-1709-42e1-8dc8-e6b09e3badc3 -->
 
-The index gives the central idea as information is surprise, turned into a number measured in bits. That one measure governs ranges that look unrelated: the smallest size a file can be squeezed to, the top speed of a noisy connection, error-correcting codes that let damaged stored data still be read, password strength, and the loss that almost every artificial intelligence model is trained to reduce.
+The central idea: information is surprise, turned into a number measured in bits. That one measure governs ranges that look unrelated: the smallest size a file can be squeezed to, the top speed of a noisy connection, error-correcting codes that let damaged stored data still be read, password strength, and the loss that almost every artificial intelligence model is trained to reduce.
 
 Here the aim is to show why one measure of surprise has limits to teach about compression, prediction, channels and codes.
 
@@ -35,7 +35,7 @@ The two foundations, in order, are **What Information Is**, covering surprise, t
 
 Four separate applications follow, readable in any order: **Source Coding and Compression** for the hard limit on squeezing data, **Cross-Entropy and KL Divergence** for why models are trained as they are, **Channel Capacity and Noise** for the top speed of a noisy connection, and **Error-Correcting Codes** for finding and fixing mistakes with a little extra data.
 
-The route closes with **Where It Shows Up**, gathering the same measure across fields, and the index lists practice exercises and solutions after the notes.
+The route closes with **Where It Shows Up**, gathering the same measure across fields, and practice exercises and solutions come after the notes.
 
 ## Check your understanding
 <!-- bite: b36b2d0a-4d9f-4803-8a41-5439feabf322 -->
@@ -79,7 +79,7 @@ Try each one before you open the answer.
 
 Done when you can summarise information theory in your own words as the mathematics of surprise with limits on squeezing and sending, and can name the two foundations and four applications in the route.
 
-**Next:** [[information-theory/01-what-information-is|What Information Is]]. That lesson builds the measure itself; this introduction only showed what the measure will be used for.
+**Next:** [[information-theory/01-what-information-is|What Information Is]]. It builds the measure itself.
 
 ## Related
 <!-- bite: 4e1e0cf6-e760-4361-acc6-d6aa6c42ea14 -->
@@ -90,6 +90,6 @@ Done when you can summarise information theory in your own words as the mathemat
 ## About this lesson
 <!-- bite: 5630cc65-94fd-4965-a4f5-a44bd5e3cc1c -->
 
-**Level:** introductory orientation. **Covers:** what the subject is about, its central idea of information as surprise, and its route from two foundations through four applications to a gathering lesson. Orientation only; it teaches no first topic.
+**Level:** introductory. **Covers:** what the subject is about, its central idea of information as surprise, and its route from two foundations through four applications to a gathering lesson.
 
 **Sources:** the subject index for the definition, prerequisites, reading order, route and practice material, and the first lesson's title and place at the head of the foundations.

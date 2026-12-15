@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What human factors and ergonomics is
 <!-- bite: 3339d6de-231a-4a30-bdd5-6b9061bfa01d -->
 
-The subject index defines ergonomics as designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well. Three design targets are named in the route from the start: work itself, the tools and equipment, and the products people use.
+Ergonomics is designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well. It has three design targets: work itself, the tools and equipment, and the products people use.
 
 The planned route opens with meaning and origins, then the sciences behind ergonomics and its principles, applied to whole human-work systems. A middle block studies work closely: method analysis, time and motion, time standards, manual work, workstations, and equipment and control design. Four environment parts follow — noise and vibration, illumination, climate and ventilation, radiation and chemicals — with health and safety alongside. Cognitive work, shiftwork, problem-solving tools, global products and visual inspection close the route.
 
@@ -73,7 +73,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Ergonomics. The index aim is fitting work, tools and products to people so work is safe, comfortable and done well.
+   Ergonomics. Its aim is fitting work, tools and products to people so work is safe, comfortable and done well.
 
    </details>
 
@@ -91,7 +91,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -111,4 +111,4 @@ Done when you can summarise, in your own words, what ergonomics aims at, name th
 ## About this lesson
 <!-- bite: e1f4346e-5c57-450e-b5b3-a986e6ea7cdb -->
 
-**Level:** Beginner orientation. **Covers:** what ergonomics is, the planned twenty-lesson route, its stub status, and what to read first. It teaches no first topic and redesigns nothing. **Sources:** the Human Factors and Ergonomics subject index, planned on 2026-12-05 from the SSG 537 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what ergonomics is, the planned twenty-lesson route, its stub status, and what to read first. **Sources:** the Human Factors and Ergonomics subject index, planned on 2026-12-05 from the SSG 537 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

@@ -11,7 +11,7 @@ id: a7ec7972-1d8d-4110-997b-2edcbe957fa1
 
 The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up .NET, is planned around the language and tools .NET needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
-The subject index pitches this as intermediate work in C# with declarative markup — `XAML` plus a view-model pattern. Check that starting point there before you commit.
+This is intermediate work in C# with declarative markup — `XAML` plus a view-model pattern.
 
 - say what .NET is for, in your own words;
 - name the route through this subject, from setting up to shipping;
@@ -23,9 +23,9 @@ The subject index pitches this as intermediate work in C# with declarative marku
 
 .NET sits on the desktop core: a display part and a logic part on the user's computer. This subject is one way of building both, in C#, with the platform's own controls doing the drawing.
 
-It exists because a desktop app needs more than a window. The index puts the model plainly: declarative markup, data binding, and a view-model holding presentation state. Binding is central — the interface is a function of state, so you change state rather than wrestling with widgets. The index also notes that ahead-of-time compilation and single-file publishing can produce self-contained programs without a separate runtime install.
+It exists because a desktop app needs more than a window. The model is plain: declarative markup, data binding, and a view-model holding presentation state. Binding is central — the interface is a function of state, so you change state rather than wrestling with widgets. Ahead-of-time compilation and single-file publishing can produce self-contained programs without a separate runtime install.
 
-When is it right among the frameworks? The index calls it the default in Windows-heavy and enterprise settings, strongest if your users are on Windows. The honest constraint: a Windows-first ecosystem whose documentation, samples and hiring market assume Windows. Cross-platform work is possible, and the index singles out third-party Avalonia — community-driven, able to target Linux, drawing its own controls so rendering is identical everywhere, with the accessibility caveat that implies. If your users are not mainly on Windows, weigh that caveat.
+When is it right among the frameworks? It is the default in Windows-heavy and enterprise settings, strongest if your users are on Windows. The honest constraint: a Windows-first ecosystem whose documentation, samples and hiring market assume Windows. Cross-platform work is possible, and the main route is third-party Avalonia — community-driven, able to target Linux, drawing its own controls so rendering is identical everywhere, with the accessibility caveat that implies. If your users are not mainly on Windows, weigh that caveat.
 
 ## Think of it like this
 <!-- bite: 2a0e9d00-3590-4898-9b3e-1d4c5667a69f -->
@@ -41,7 +41,7 @@ That string is data binding: markup describes the screen, bindings tie it to sta
 
 This subject builds one real app from the first lesson to the last: **Mama Put Till**, the counter app for the roadside food seller whose backend the backend frameworks build. It takes orders with no internet, prints receipts, shows the kitchen new orders live, and syncs to the Mama Put API — its application programming interface, the service the till talks to — when the connection comes back. Every desktop framework builds it in the same order, so they compare.
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Getting set up, then the first window:** installing and setting up; your first .NET app and one click's journey from mouse to code; windows and layout; input and shortcuts; menus and the tray; structuring the app.
 - **The till's insides:** state and data flow; the app's split and messages across it; local data; settings and files; talking to the Mama Put service; offline orders, conflicts and retries.
@@ -49,7 +49,7 @@ The route, taken from the subject index, is:
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index.
+Most of those lessons are still coming soon.
 
 ## Check your understanding
 <!-- bite: f536492f-e41f-4416-b3f8-76375742604f -->
@@ -79,11 +79,11 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: gap id="606ca53d" answers="Windows" -->
-   The subject index calls .NET a Windows-first ecosystem, so it is the strongest choice when your users are mainly on ___.
+   .NET is a Windows-first ecosystem, so it is the strongest choice when your users are mainly on ___.
 
    <details><summary>Answer</summary>
 
-   Windows. The index's honest constraint is that documentation, samples and the hiring market assume Windows, even though cross-platform options exist.
+   Windows. The honest constraint is that documentation, samples and the hiring market assume Windows, even though cross-platform options exist.
 
    </details>
 
@@ -104,4 +104,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 9511595e-dc8e-4765-87c1-66153f29b1e6 -->
 
-**Level:** intermediate orientation. **Covers:** what .NET is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[desktop/frameworks/dotnet/index|.NET subject index]] for the definition and lesson route, its source line citing Microsoft and Avalonia documentation, and the planned 01 stub for what to ready before it. Most lessons on that route are still stubs.
+**Level:** intermediate. **Covers:** what .NET is, why it exists, and the route through this subject only. **Sources:** the [[desktop/frameworks/dotnet/index|.NET subject index]] for the definition and lesson route, its source line citing Microsoft and Avalonia documentation, and the planned 01 stub for what to ready before it. Most lessons on that route are still stubs.

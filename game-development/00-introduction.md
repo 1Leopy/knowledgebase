@@ -95,4 +95,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: fc1a2079-6e16-49f6-bf1d-b4b9b1ffb0a1 -->
 
-**Level:** beginner orientation for the core subject. **Covers:** what game development is, the frame budget, the core route, and the engine and library subjects beneath the core. It builds no game, installs nothing, and teaches no first topic. **Sources:** the [[game-development/index|subject index]] for the definition and route, and [[game-development/01-what-game-development-actually-is|01 — What Game Development Actually Is]] for the opening lesson it hands you to.
+**Level:** beginner for the core subject. **Covers:** what game development is, the frame budget, the core route, and the engine and library subjects beneath the core. **Sources:** the [[game-development/index|subject index]] for the definition and route, and [[game-development/01-what-game-development-actually-is|01 — What Game Development Actually Is]] for the opening lesson it hands you to.

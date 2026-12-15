@@ -95,4 +95,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: a8b17b26-f3ed-4dbd-a4dc-799eb45ab573 -->
 
-**Level:** beginner orientation. **Covers:** what English writing is for, the four-part route, and the running-example and own-piece method. It fixes no sentence and sets up no folder. **Sources:** the [[english-writing/index|subject index]] for the definition and route, and [[english-writing/01-what-good-writing-is|01 — What Good Writing Is]] for the three tests and what to bring.
+**Level:** beginner. **Covers:** what English writing is for, the four-part route, and the running-example and own-piece method. **Sources:** the [[english-writing/index|subject index]] for the definition and route, and [[english-writing/01-what-good-writing-is|01 — What Good Writing Is]] for the three tests and what to bring.

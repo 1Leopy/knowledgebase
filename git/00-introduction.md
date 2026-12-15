@@ -16,7 +16,7 @@ As a hand-off only: the first lesson looks at how Git works, and the setup lesso
 - say what Git is for, in your own words;
 - name the groups of the route in order;
 - say which lesson comes first and which lesson teaches setup;
-- know the one rule the index puts before anything else: never rewrite history that someone else may already have downloaded.
+- know the one rule that comes before anything else: never rewrite history that someone else may already have downloaded.
 
 ## What Git is
 <!-- bite: 5d939ed5-3ca2-4d09-ac0d-9916a2ad3a23 -->
@@ -78,7 +78,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: lesson 01, How Git Actually Works, comes first and shows what Git stores when you save. Lesson 02, Configuration and Setup, follows it and teaches getting Git working. This introduction does not move setup earlier.
+   Model answer: lesson 01, How Git Actually Works, comes first and shows what Git stores when you save. Lesson 02, Configuration and Setup, follows it and teaches getting Git working.
 
    </details>
 
@@ -87,7 +87,7 @@ Try each one before you open the answer.
 
 **Done when** you can summarise Git in your own words: snapshots and history, the groups of the route in order, and why the first two lessons stay in their present order.
 
-**Next:** [[git/01-how-git-works|How Git Actually Works]] is the first lesson by the index, exactly as listed.
+**Next:** [[git/01-how-git-works|How Git Actually Works]] is the first lesson: what Git stores when you save.
 
 ## Related
 <!-- bite: 98209db3-78fb-4316-ae69-39588e9a606f -->
@@ -98,4 +98,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: b9ff09b3-5ab6-4140-aeef-975cb90b5823 -->
 
-**Level:** beginner orientation. **Covers:** what Git is for, the route groups, and the unchanged order of the first two lessons. It installs nothing, saves nothing, and teaches no first topic. **Sources:** the [[git/index|subject index]] for the definition, route and practice project, and [[git/01-how-git-works|How Git Actually Works]] for the opening lesson it hands you to.
+**Level:** beginner. **Covers:** what Git is for, the route groups, and the unchanged order of the first two lessons. **Sources:** the [[git/index|subject index]] for the definition, route and practice project, and [[git/01-how-git-works|How Git Actually Works]] for the opening lesson it hands you to.

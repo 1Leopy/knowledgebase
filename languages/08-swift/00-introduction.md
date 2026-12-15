@@ -24,7 +24,7 @@ This short introduction says what it is for, where this subject goes next, and w
 
 Swift is Apple's replacement for Objective-C and was opened for use beyond Apple in 2015. In this subject the important point is simpler: it is a modern, type-checked compiled language made first for building iPhone, iPad and Mac apps, with related Apple platforms following the same tools and habits.
 
-Its design goal is safe by default, quick and expressive: safe, in the index's phrase, by making unsafety explicit. A possibly missing value is described as possibly missing, and copied values are the default while shared objects remain available when sharing is really meant. Deliberate ways outside the safer path stand out rather than blending into ordinary code.
+Its design goal is safe by default, quick and expressive: safe by making unsafety explicit. A possibly missing value is described as possibly missing, and copied values are the default while shared objects remain available when sharing is really meant. Deliberate ways outside the safer path stand out rather than blending into ordinary code.
 
 The honest limit matters as much as the praise. Swift is a strong language tied in practice to one company's platforms. Learn it to build for Apple platforms; as a general-purpose language its ecosystem is centred elsewhere and server use is niche.
 
@@ -41,7 +41,7 @@ Where the analogy stops working is that a real workshop depends on people rememb
 This subject has twelve lessons. Read the first three in order, because they set up the mental model that the feature lessons rely on. Lessons four to nine cover the main language features. Lessons ten to twelve turn to running several things at once, testing and tools, and working with older Apple and C code.
 
 1. Why Swift exists and the toolchain questions that come with it.
-2. Values, references and missing values, the two ideas the index calls defining.
+2. Values, references and missing values, the two ideas that define Swift.
 3. How memory is managed, including the shared-object trap that the safer defaults do not remove.
 4. Protocols and generics for shared behaviour without a large base class.
 5. Enums and matching patterns, so possible states are listed and handled deliberately.
@@ -107,4 +107,4 @@ Done when you can summarise, in your own words, what Swift is for, why missing v
 ## About this lesson
 <!-- bite: 42786e5c-7931-47c6-8546-f14cd9842c4f -->
 
-**Level:** Beginner orientation. **Covers:** what Swift is for, the route through the twelve lessons, and what to have ready in mind before lesson 01. It teaches no syntax and sets nothing up. **Sources:** the Swift subject index and lesson 01 in this subject.
+**Level:** Beginner. **Covers:** what Swift is for, the route through the twelve lessons, and what to have ready in mind before lesson 01. **Sources:** the Swift subject index and lesson 01 in this subject.

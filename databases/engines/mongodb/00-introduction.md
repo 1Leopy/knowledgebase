@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what MongoDB is for, name the rou
 ## About this lesson
 <!-- bite: 1e789196-52ac-44f8-a96a-5e8c3234a9cb -->
 
-**Level:** Beginner. This introduction covers what MongoDB is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.
+**Level:** Beginner. **Covers:** what MongoDB is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

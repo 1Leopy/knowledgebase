@@ -16,8 +16,6 @@ The next lesson, 01 — Setting Up Styling, is planned around PostCSS, Tailwind 
 - say what you will build: a proved styling setup, then a working knowledge of each approach;
 - know what to ready before lesson 01.
 
-Read the CSS subject index if you want the choosing guidance in advance.
-
 ## What CSS is
 <!-- bite: 29e504ec-f12d-46e9-97ab-5ebabb23a3c0 -->
 
@@ -29,7 +27,7 @@ Three approaches get their own lessons here:
 - **Tailwind:** a utility-first approach, where small ready-made utility classes are combined in the markup, with its own honest objection and a silent dynamic-class-name bug to watch for.
 - **Sass:** an older extension of CSS that adds things such as loops; the lesson weighs what it gave CSS, what is now native, and whether a new project should start with it.
 
-The index's choosing guidance comes down to one rule: whatever you choose, choose one approach for the project, rather than mixing several styling systems at once.
+Choosing comes down to one rule: whatever you choose, choose one approach for the project, rather than mixing several styling systems at once.
 
 ## Think of it like this
 <!-- bite: 37f52808-27ac-47d6-83ba-a9821e4ee661 -->
@@ -41,9 +39,9 @@ Think of a web page's content as the words and furniture in a room. Styling is t
 ## What you'll learn in this subject
 <!-- bite: fc2d086c-49df-4341-8b24-5631c5777565 -->
 
-The route, taken from the subject index, has four lessons:
+There are four lessons, in order:
 
-- **01 — Setting Up Styling:** PostCSS, Tailwind v4 and Sass added to a Vite and a Next.js project, editor support, and a page that proves each one works. This lesson is still a stub, marked *Coming soon* in the index.
+- **01 — Setting Up Styling:** PostCSS, Tailwind v4 and Sass added to a Vite and a Next.js project, editor support, and a page that proves each one works. This lesson is still coming soon.
 - **02 — CSS Modules:** `.module.css` files, class names scoped by the build, composing classes, and why they are the plain default in Next.js. Also still a stub.
 - **03 — Tailwind CSS:** the utility-first argument and the honest objection, the move of Tailwind into CSS itself, and the dynamic-class-name bug that fails silently.
 - **04 — Sass:** what Sass gave CSS, how much of it is now native, what it still does better, and whether to start a new project with it.
@@ -69,11 +67,11 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: open id="364f0252" -->
-   In your own words, why does the index insist on choosing one styling approach for a project?
+   In your own words, why should you choose one styling approach for a project?
 
    <details><summary>Answer</summary>
 
-   Because mixing several systems — the index names Tailwind alongside styled components and several global stylesheets — leaves nobody able to predict what a change will do. One approach keeps styling predictable.
+   Because mixing several systems — for example Tailwind alongside styled components and several global stylesheets — leaves nobody able to predict what a change will do. One approach keeps styling predictable.
 
    </details>
 
@@ -102,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 4d98437b-e979-4131-a487-a01d17ecf38d -->
 
-**Level:** beginner orientation. **Covers:** what this styling subject is, why it exists beside the core styling concepts, and the route through its four lessons only — it sets nothing up and teaches no tool. **Sources:** the [[frontend/frameworks/css/index|CSS subject index]] for the definition, choosing guidance and lesson route, and the planned 01 stub for what to ready before it.
+**Level:** beginner. **Covers:** what this styling subject is, why it exists beside the core styling concepts, and the route through its four lessons only. **Sources:** the [[frontend/frameworks/css/index|CSS subject index]] for the definition, choosing guidance and lesson route, and the planned 01 stub for what to ready before it.

@@ -21,9 +21,9 @@ You need basic programming first: variables, functions, conditionals and loops �
 
 Godot sits on the game-development core, as one engine's way of doing what the core course explains once. Lesson 01 states its terms plainly: free and open-source under the MIT licence — no fee and no share of your sales, ever — in one download of around 100 megabytes. There are two builds; these lessons use the standard GDScript build, not the .NET build that adds C#.
 
-It exists at the small, legible end of the engines. The engines index makes the axis explicit: each engine decides more for you, and Godot decides plenty — but it is small enough to read, and the editor is itself a Godot application. Its defining idea is that everything is a node: a scene *is* the reusable unit, with no separate prefab concept. Signals point upward from child to parent, keeping children ignorant of their context.
+It exists at the small, legible end of the engines. Each engine decides more for you than a library does, and Godot decides plenty — but it is small enough to read, and the editor is itself a Godot application. Its defining idea is that everything is a node: a scene *is* the reusable unit, with no separate prefab concept. Signals point upward from child to parent, keeping children ignorant of their context.
 
-When is it chosen? The engines index answers: for learning, for 2D, or when you want to read the engine you are using. Honest costs from the subject index: 3D behind Unity and Unreal, a smaller ecosystem, console export not first-party, fewer jobs. For 2D, arguably the best option available; for 3D, a real trade.
+When is it chosen? The answer: for learning, for 2D, or when you want to read the engine you are using. Honest costs: 3D behind Unity and Unreal, a smaller ecosystem, console export not first-party, fewer jobs. For 2D, arguably the best option available; for 3D, a real trade.
 
 ## Think of it like this
 <!-- bite: 2dfdbb29-806a-41f0-9b98-42d04e62aaad -->
@@ -39,12 +39,12 @@ That is the Godot picture: a node does one job, a scene is a tree of nodes, and 
 
 This subject builds the same two games as the library subjects, the Godot way, in GDScript, and ships both to itch.io in the lessons. The ideas behind each step are taught once in [[game-development/index|Game Development]].
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Rooftop Runner (2D):** setting up; first scene from nodes; nodes, scenes and the game loop, per-frame against fixed-step hooks; input and running; jumping that feels good; tile-map level; camera; sprites and animation; goats; sound; menus and saving; shipping.
 - **Market Maze (3D):** into 3D; market from a map; third-person character and camera; crates and physics; goats that find their way; shopping list and clock; performance and shipping.
 
-All 19 lessons on that route are written, but written, not run, as the index says plainly — each carries that warning until it has been built and run in the editor.
+All 19 lessons on that route are written, but written, not run — each carries that warning until it has been built and run in the editor.
 
 ## Check your understanding
 <!-- bite: ab634004-da2b-4aa6-b849-7ae64f00ef1a -->
@@ -99,4 +99,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 2403c916-ba86-4abf-bc1c-a9998c02755b -->
 
-**Level:** beginner orientation; the full subject is pitched from beginner to intermediate in its index. **Covers:** what Godot is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[game-development/engines/godot/index|Godot subject index]] and [[game-development/engines/index|engines index]] for the definition and lesson route, the subject index's source line citing the Godot documentation, and lesson 01 for what to ready before it. The route's lessons are written, not run yet.
+**Level:** beginner; the full subject runs beginner to intermediate. **Covers:** what Godot is, why it exists, and the route through this subject only. **Sources:** the [[game-development/engines/godot/index|Godot subject index]] and [[game-development/engines/index|engines index]] for the definition and lesson route, the subject index's source line citing the Godot documentation, and lesson 01 for what to ready before it. The route's lessons are written, not run yet.

@@ -39,7 +39,7 @@ The analogy stops at trust. A good translator signals uncertainty and asks when 
 ## What you'll learn in this subject
 <!-- bite: 98270c87-8441-451e-9049-88a386af24a0 -->
 
-The index has three parts. Part I is the core path to an AI feature end to end. Part II separates a shipped product from a demo. Part III is the reps. Some lessons live in section folders, partly with companion pages in other languages and lab material beside the main lesson; follow the index order below.
+The subject has three parts. Part I is the core path to an AI feature end to end. Part II separates a shipped product from a demo. Part III is the reps. Some lessons live in section folders, partly with companion pages in other languages and lab material beside the main lesson; follow the order below.
 
 **Part I — Building:** **The AI Engineer Role**, **How LLMs Work**, **The Model Landscape**, **Calling Models**, **Prompt Engineering**, **RAG & Embeddings**, **Tools & MCP**, **Agents**, **Multimodal AI**, **Safety & Production** — from deciding whether a model is needed, through prompting, retrieval, tools and agents, to production checks.
 
@@ -47,7 +47,7 @@ The index has three parts. Part I is the core path to an AI feature end to end. 
 
 **Part III — Reps:** **Lab Setup**, **Practice Exercises**, **Solutions** — an environment, fifteen exercises, and answers.
 
-By the end you will have the map and reps for building an AI feature on pre-trained models: choosing when a model is worth it, calling it well, grounding it in your material, giving it tools safely, evaluating it, and running it as a product rather than a demo.
+By the end you will have the knowledge and practice for building an AI feature on pre-trained models: choosing when a model is worth it, calling it well, grounding it in your material, giving it tools safely, evaluating it, and running it as a product rather than a demo.
 
 ## Check your understanding
 <!-- bite: ff43c9bb-2165-459d-9be2-18a8298518d4 -->
@@ -103,4 +103,4 @@ This subject is about shipping app features on pre-trained models: choosing the 
 ## About this lesson
 <!-- bite: d4d9a4db-433a-4d1f-a2c1-82a83f0f389b -->
 
-**Level:** Beginner at the start. **Covers:** orientation only — what this subject is about, its neighbours, and the route through building, depth and practice. Nothing is installed or called here. **Sources:** the AI Engineering index and lesson 01.
+**Level:** Beginner at the start. **Covers:** what this subject is about, its neighbours, and the route through building, depth and practice. **Sources:** the AI Engineering index and lesson 01.

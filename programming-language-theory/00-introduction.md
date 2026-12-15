@@ -9,7 +9,7 @@ id: 013e3a05-89b0-4e3e-8a02-120df00b4cb5
 ## Before you start
 <!-- bite: 205d692b-6965-4c43-a004-4e699d0b9e4c -->
 
-You need logic and proof techniques, and confidence in at least one programming language. [[mathematics/02-discrete-math/02-logic|Logic]] and [[mathematics/02-discrete-math/03-proof-techniques|Proof Techniques]] from discrete mathematics teach the first two. [[theory-of-computation/index|Theory of Computation]] helps, but the index does not require it before you start.
+You need logic and proof techniques, and confidence in at least one programming language. [[mathematics/02-discrete-math/02-logic|Logic]] and [[mathematics/02-discrete-math/03-proof-techniques|Proof Techniques]] from discrete mathematics teach the first two. [[theory-of-computation/index|Theory of Computation]] helps, but you do not need it before you start.
 
 After this lesson you will be able to:
 
@@ -40,7 +40,7 @@ That is the spirit here, applied to languages. Instead of saying a program feels
 ## What you'll learn in this subject
 <!-- bite: a283e912-ce90-4098-bd5b-452723809d21 -->
 
-The route follows the index in order:
+The lessons, in order:
 
 - **Foundations:** **What PL Theory Is**, why describe languages mathematically; **Lambda Calculus**, a tiny language of just functions that can still compute anything; **Semantics**, three ways to define exactly what a program means.
 - **Types:** **Type Systems Formally**, what makes a type system safe; **Type Inference**, how languages work out types you did not write; **Curry–Howard and Proofs**, types as statements and programs as proofs of them.
@@ -99,4 +99,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 024c10d9-fdf0-4023-b5d6-6ee6deefb182 -->
 
-**Level:** Intermediate. **Covers:** Orientation only: what programming language theory is, what it is for, and the route through this subject. Nothing is installed, no proof is written, and no notation is taught here. **Sources:** the programming language theory subject index and its first lesson, What PL Theory Is.
+**Level:** Intermediate. **Covers:** what programming language theory is, what it is for, and the route through this subject. **Sources:** the programming language theory subject index and its first lesson, What PL Theory Is.

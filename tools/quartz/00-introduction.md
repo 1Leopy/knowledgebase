@@ -95,5 +95,5 @@ Done when you can summarise this subject in your own words: what Quartz turns no
 ## About this lesson
 <!-- bite: 24cc5d79-eeff-4e0a-9464-7001c3ae54f3 -->
 
-- **Level:** intermediate orientation. It covers what Quartz is, how these notes are grounded, and the route through all six; it installs nothing.
+- **Level:** intermediate. It covers what Quartz is, how these notes are grounded, and the route through all six.
 - **Sources:** the [[tools/quartz/index|Quartz subject index]] and lesson 01. Read this first, then lesson 01.

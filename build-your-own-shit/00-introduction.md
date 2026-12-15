@@ -35,7 +35,7 @@ Think of an apprentice who learns about hammers by making one. Reading about ham
 ## What you'll learn in this subject
 <!-- bite: 8098a07e-4c88-4fd7-a335-98ce1df783e8 -->
 
-You do not have to build all 24 in order. Pick by what you are curious about, as the index suggests. The route falls into these groups:
+You do not have to build all 24 in order. Pick by what you are curious about. The guides fall into these groups:
 
 - **Web Server**, **Git** and **Redis**: everyday tools you can run or connect to and compare with the real thing.
 - **Programming Language**, **Database** and **Shell**: the tools that run and store programs themselves.
@@ -85,7 +85,7 @@ Try each one before you open the answer.
 
 **Done when** you can summarise this series in your own words: what you will build, how the build-along steps work, and which group of builds you want first.
 
-**Next:** [[build-your-own-shit/01-http-server|Web Server]] is the first guide in the index list, and the index calls it the best first project.
+**Next:** [[build-your-own-shit/01-http-server|Web Server]] is the best first project.
 
 ## Related
 <!-- bite: d301e3bb-cc1a-4e53-8b6d-8e828da7ef8e -->
@@ -96,4 +96,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 08f0a5b9-f1ea-4b8c-b424-ceb8af039bd9 -->
 
-**Level:** beginner orientation for someone who can already write small programs. **Covers:** what this series is, the build-along way each guide works, and the groups of builds. It builds nothing, installs nothing, and teaches no first build step. **Sources:** the [[build-your-own-shit/index|subject index]] for the guide plan and route, and the first guide, [[build-your-own-shit/01-http-server|Web Server]], for what a guide asks of you first.
+**Level:** beginner for someone who can already write small programs. **Covers:** what this series is, the build-along way each guide works, and the groups of builds. **Sources:** the [[build-your-own-shit/index|subject index]] for the guide plan and route, and the first guide, [[build-your-own-shit/01-http-server|Web Server]], for what a guide asks of you first.

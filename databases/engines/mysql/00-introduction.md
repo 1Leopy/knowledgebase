@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what MySQL is for, name the route
 ## About this lesson
 <!-- bite: 9a47c8cb-d4b7-421e-a17f-ea7c908b9218 -->
 
-**Level:** Beginner. This introduction covers what MySQL is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.
+**Level:** Beginner. **Covers:** what MySQL is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

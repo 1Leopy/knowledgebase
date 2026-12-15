@@ -23,7 +23,7 @@ Before lesson 01, have one question in mind that data could genuinely settle: wh
 
 The subject exists because many questions are not settled by looking at a total. Something changed, a subgroup behaved differently, two things moved together, or an average hides the people who matter. Answering well enough to act needs statistics, exploration and, for causal claims, experimental or careful observational reasoning.
 
-Its distinctive pillars, as the index lists them, are statistics, exploratory analysis, visualisation, experimentation and causal inference. Shared modelling is cross-linked from [[machine-learning/index|Machine Learning]] rather than duplicated, because a data scientist uses simpler models mainly for insight.
+Its distinctive pillars are statistics, exploratory analysis, visualisation, experimentation and causal inference. Shared modelling is cross-linked from [[machine-learning/index|Machine Learning]] rather than duplicated, because a data scientist uses simpler models mainly for insight.
 
 That is the boundary with neighbours. The analyst mainly describes what happened and turns stored data into decisions. The machine-learning engineer trains a model and ships it as reliable software. The data scientist's deliverable is usually an answer, recommendation or communicated finding, with an honest statement of uncertainty.
 
@@ -49,7 +49,7 @@ Read in order, from the role into honest summarising, judging whether results ar
 - **Experimentation & A/B Testing** — experiments that give trustworthy answers.
 - **Causal Inference & Econometrics** — causation versus correlation, confounding, inference by regression, and time series.
 
-Beyond its own lessons, the index points to probability foundations, to working with data, and to classical models used for insight rather than deployment. By the end you will frame answerable questions, summarise and explore honestly, judge noise against reality, test causation, and present answers with uncertainty intact.
+Beyond its own lessons, it links out to probability foundations, to working with data, and to classical models used for insight rather than deployment. By the end you will frame answerable questions, summarise and explore honestly, judge noise against reality, test causation, and present answers with uncertainty intact.
 
 ## Check your understanding
 <!-- bite: 7e05c33b-9ea7-497f-bcaf-74379b8ea734 -->
@@ -105,4 +105,4 @@ This subject answers real questions from data with statistical honesty: frame, s
 ## About this lesson
 <!-- bite: 17b45905-0b5b-4a83-b9f3-95268713c942 -->
 
-**Level:** Beginner at the start of the route. **Covers:** orientation only — what this subject is about, its pillars of statistics, exploration, visualisation, experimentation and causal inference, and what it borrows from machine learning. Nothing is installed and no analysis is run here. **Sources:** the Data Science subject index and lesson 01.
+**Level:** Beginner at the start of the route. **Covers:** what this subject is about, its pillars of statistics, exploration, visualisation, experimentation and causal inference, and what it borrows from machine learning. **Sources:** the Data Science subject index and lesson 01.

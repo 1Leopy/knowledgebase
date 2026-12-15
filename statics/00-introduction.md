@@ -9,13 +9,13 @@ id: 240e6e20-673c-4820-84a7-cfc78b3f1a4a
 ## Before you start
 <!-- bite: a440e4d4-3753-485e-9a59-440172797363 -->
 
-What you can do now is orient yourself and refresh the other-subject mathematics the plan will lean on: basic algebra, and [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]] for angles and resolving forces into parts. [[mathematics/04-linear-algebra/index|Linear algebra]] vectors may also help later, but lesson 02 in the plan is about coplanar forces, so plane geometry and trigonometry come first.
+Refresh the mathematics the lessons will lean on: basic algebra, and [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]] for angles and resolving forces into parts. [[mathematics/04-linear-algebra/index|Linear algebra]] vectors may also help later, but lesson 02 in the plan is about coplanar forces, so plane geometry and trigonometry come first.
 
 1. say what statics is and give an everyday example of a thing that must stay still;
 2. describe the planned route in order, and say honestly that it is planned;
 3. say which mathematics to refresh before the first written lesson arrives.
 
-Study route: keep this page as the map. When lesson 01 is written, start there and read in order; do not treat the planned titles below as lessons you can already study.
+When lesson 01 is written, start there and read in order. The lessons below are planned, not yet written.
 
 ## What statics is
 <!-- bite: cd2d545b-977c-4b99-ade6-cf854fb75c9b -->
@@ -34,7 +34,7 @@ Think of a ladder leaning against a wall with someone standing on it. The ladder
 ## What you'll learn in this subject
 <!-- bite: dabe4cdd-6255-4587-82b3-7b0f1994a92b -->
 
-Everything below is planned and coming soon. Titles are taken from the index and the stub list; no lesson content is claimed beyond those titles.
+Every lesson below is planned and coming soon.
 
 - **Forces and Newton's laws** — coming soon: what a force is, and Newton's three laws of motion, as the planned opening.
 - **Equilibrium of coplanar forces** — coming soon: the conditions for forces in one plane to balance.
@@ -52,7 +52,7 @@ By the end of the planned subject, you would be expected to draw the forces on a
 ## Check your understanding
 <!-- bite: f251cae9-b068-48a0-9089-c1d22d5bead0 -->
 
-Try each one before you open the answer. These questions test this orientation only; there are no written lessons yet to calculate from.
+Try each one before you open the answer.
 
 1. <!-- q: mcq id="d1c2868d" -->
    What does statics study?
@@ -73,7 +73,7 @@ Try each one before you open the answer. These questions test this orientation o
 
    <details><summary>Answer</summary>
 
-   Model answer: they are planned but not written yet. The route comes from the index and stub titles, each lesson shows as coming soon, and this introduction invents no lesson content, examples or results.
+   Model answer: they are planned but not written yet; each lesson shows as coming soon.
 
    </details>
 
@@ -102,5 +102,5 @@ Done when you can summarise this subject in your own words: what statics is, one
 ## About this lesson
 <!-- bite: 58754de4-6d91-48ff-b218-42307151fd72 -->
 
-- **Level:** orientation only for a planned subject. It covers what statics is and the planned route from the index; it teaches no method, works no example, and claims no results.
+- **Level:** Beginner. It covers what statics is and the planned route.
 - **Sources:** the [[statics/index|subject index]] and lesson 01 stub. Read this first; lesson 01 is coming soon.

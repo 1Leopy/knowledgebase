@@ -106,4 +106,4 @@ This subject is about using AI chatbots well without code: understanding them, a
 ## About this lesson
 <!-- bite: 1f0b78fd-cee5-40f0-8e9f-dd0a1a263d6d -->
 
-**Level:** Beginner, for a non-programmer. **Covers:** orientation only — what this subject is about, who it is for, its neighbours, and the route to checking and privacy. Nothing is installed or used here. **Sources:** the Using AI index and lesson 01.
+**Level:** Beginner, for a non-programmer. **Covers:** what this subject is about, who it is for, its neighbours, and the route to checking and privacy. **Sources:** the Using AI index and lesson 01.

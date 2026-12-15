@@ -25,7 +25,7 @@ Read in order. Nothing here needs code, and nothing installs anything.
 
 Go is quick to learn and easy to read, even when someone else wrote the code.
 
-Go's design idea is simplicity bought on purpose. It accepts less expressiveness than larger languages in exchange for code of a manageable size, very fast building of programs, and one fixed formatting style that everybody uses. The subject index puts the concurrency point just as plainly: in Go you write blocking code and it scales anyway, because many tasks can run at the same time without splitting every library into separate waiting and non-waiting versions.
+Go's design idea is simplicity bought on purpose. It accepts less expressiveness than larger languages in exchange for code of a manageable size, very fast building of programs, and one fixed formatting style that everybody uses. The concurrency point is just as plain: in Go you write blocking code and it scales anyway, because many tasks can run at the same time without splitting every library into separate waiting and non-waiting versions.
 
 That shape suits network services, command-line tools and infrastructure software, where deployment has to stay simple and many connections have to be handled at the same time. It is deliberately not a language for heavy generic abstraction, graphical applications, or rich domain models built on inheritance. Lesson 01 names the deliberate omissions in full: no exceptions, with errors returned as ordinary values instead, and no inheritance, with composition and interfaces instead.
 
@@ -100,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 06570b3e-1def-4dfb-8ab5-5b969cc355e0 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what Go is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the Go subject index and lesson 01.
+**Level:** Beginner. **Covers:** what Go is, what it is for, and the route through this subject. **Sources:** the Go subject index and lesson 01.

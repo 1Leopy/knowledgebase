@@ -91,5 +91,5 @@ Done when you can summarise this subject in your own words: what Pygame provides
 ## About this lesson
 <!-- bite: bb69973d-5e15-4b54-ac23-a7776f6fd45f -->
 
-- **Level:** beginner orientation. It covers what Pygame is, the route and what to have ready; it installs nothing and teaches no first topic.
+- **Level:** beginner. It covers what Pygame is, the route and what to have ready.
 - **Sources:** the [[game-development/libraries/pygame/index|Pygame subject index]] and lesson 01. Read this first, then lesson 01.

@@ -14,7 +14,7 @@ The subject itself starts at the beginning, with the families of numbers and the
 After this lesson you will be able to:
 
 - say in your own words what mathematics is for in computing;
-- name the main sections of this subject in the order the index presents them;
+- name the main sections of this subject in order;
 - explain why each section depends on the ones before it;
 - say what you are meant to do at the end of every lesson, rather than only reading it.
 
@@ -27,9 +27,9 @@ Nothing is proved, calculated, or practised here.
 
 Mathematics in this subject is not a list of rules to memorise. It is a sequence of questions, each one forcing a new way of representing or reasoning about the world, and then proofs and problems that show whether the new way actually works. Counting in different bases explains how computers store numbers. Logic and proof explain how anyone can be sure a program is correct. Matrices move shapes in graphics. Probability supports decisions under uncertainty. Calculus describes rates of change and accumulated totals, including the gradients used when models learn.
 
-The index follows two curricula at once, a secondary school syllabus and a university degree, school level first within each topic. It keeps the full shape visible even where lessons are not written yet, so a topic marked as coming soon should be read as planned.
+The subject follows two curricula at once, a secondary school syllabus and a university degree, school level first within each topic. A topic marked as coming soon is planned but not written yet.
 
-Control theory, continuum mechanics, and operations research are not branches of this subject. They use mathematics, but the index keeps them as their own courses at the vault root.
+Control theory, continuum mechanics, and operations research are not branches of this subject. They use mathematics, but they are their own subjects.
 
 ## Think of it like this
 <!-- bite: 5f4b59d7-218d-4f09-98e8-b30cd94039dc -->
@@ -41,7 +41,7 @@ Where the analogy stops working: tools can be picked up in any order from a shel
 ## What you'll learn in this subject
 <!-- bite: 7cc34127-8cd4-4b7b-994c-f6a066971078 -->
 
-The route, in the order the index presents its sections:
+The sections, in order:
 
 1. **Foundations** — number systems and the question each one answers, variables, algebraic manipulation, and approximation and standard form.
 2. **Numbers and algebra** — number bases including binary and hexadecimal, indices and logarithms, sets, complex numbers, linear equations, and systems of inequalities.
@@ -49,10 +49,10 @@ The route, in the order the index presents its sections:
 4. **Geometry and Trigonometry** — shapes and measurement, from angles and circles to trigonometry, areas, volumes, and distances on the globe.
 5. **Linear Algebra** — matrices and vectors, including how a matrix moves and stretches space.
 6. **Probability and Statistics** — describing data, reasoning about chance, distributions, estimating from samples, and processes that change over time.
-7. **Calculus** — limits and derivatives, integration, several variables, differential equations, vector calculus, complex analysis, series and transforms, and partial differential equations, in index order.
+7. **Calculus** — limits and derivatives, integration, several variables, differential equations, vector calculus, complex analysis, series and transforms, and partial differential equations, in that order.
 8. **Numerical Methods** — useful answers on a computer when no exact formula exists.
 
-Some items are marked as coming soon in the index, and their places are kept so the whole shape stays visible.
+Some items are still coming soon.
 
 ## Check your understanding
 <!-- bite: 4ae92576-1955-4b3c-82ac-3dba936aa335 -->
@@ -81,7 +81,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: gap id="2fdb65a9" answers="problems" -->
-   According to the index, you understand mathematics by working through the ___ at the end of every lesson, not by only reading.
+   You understand mathematics by working through the ___ at the end of every lesson, not by only reading.
 
    <details><summary>Answer</summary>
 
@@ -105,4 +105,4 @@ Done when you can summarise in your own words, without looking: what mathematics
 ## About this lesson
 <!-- bite: 237d4ee5-6cf5-433c-ad35-fe512cfedcc1 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what mathematics is, what it is used for across computing, and the section route from foundations through numerical methods. Nothing is proved or calculated here. **Sources:** the Mathematics subject index and its first lesson, Number Systems, together with the separate outline-style mathematics/intro.md file already in this folder, cited here as a source. That outline file is not this lesson and this lesson does not replace it; this 00-introduction is the short orientation lesson placed before Number Systems in the lesson order.
+**Level:** Beginner. **Covers:** what mathematics is, what it is used for across computing, and the section route from foundations through numerical methods. **Sources:** the Mathematics subject index and its first lesson, Number Systems, together with the separate outline-style mathematics/intro.md file already in this folder, cited here as a source. That outline file is not this lesson and this lesson does not replace it; this 00-introduction is the short orientation lesson placed before Number Systems in the lesson order.

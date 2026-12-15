@@ -16,8 +16,6 @@ The next lesson, 01 — Installing and Setting Up Three.js, is planned around in
 - say what you will build: a drawn three-dimensional scene in the browser;
 - know what to ready before lesson 01.
 
-Read the Three.js subject index if you want the full lesson list in advance.
-
 ## What Three.js is
 <!-- bite: a392ef93-084a-46e8-8738-7f740a07e682 -->
 
@@ -37,7 +35,7 @@ Think of a theatre stage. Objects sit on the stage, lights shine on them, and a 
 ## What you'll learn in this subject
 <!-- bite: c3bb766f-a5ba-4faa-bdf7-356db84b90f3 -->
 
-The route, taken from the subject index, is ten lessons:
+There are ten lessons, in order:
 
 - **01 — Installing and Setting Up Three.js:** installing `three` in a Vite project, importing the add-ons, a dev server, and an empty scene that proves the renderer works. Still a stub.
 - **02 — Intro:** the browser's three-dimensional drawing layer, the scene, camera and renderer trio, and the coordinate system.
@@ -58,7 +56,7 @@ By the end you will be able to build, light, texture and animate a scene, load a
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="45789c26" -->
-   What three things, in the index's account, does a Three.js scene get built from and drawn with?
+   What three things does a Three.js scene get built from and drawn with?
 
    - [ ] Text, styles and scripts
    - [x] Objects, lights and a camera, drawn by the renderer
@@ -105,4 +103,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 583e830b-870e-4943-b325-f6e700acb49f -->
 
-**Level:** beginner orientation. **Covers:** what Three.js is, why a scene-building library exists over the browser's drawing layer, and the route through this subject only — it installs nothing and draws nothing. **Sources:** the [[frontend/frameworks/threejs/index|Three.js subject index]] for the definition and lesson route, and the planned 01 stub for what to ready before it.
+**Level:** beginner. **Covers:** what Three.js is, why a scene-building library exists over the browser's drawing layer, and the route through this subject only. **Sources:** the [[frontend/frameworks/threejs/index|Three.js subject index]] for the definition and lesson route, and the planned 01 stub for what to ready before it.

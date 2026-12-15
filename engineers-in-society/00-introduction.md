@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 This short introduction orients you to those two questions, while being clear that the two lessons themselves are still to be written.
 
-The subject index makes the claim in one sentence: where engineering knowledge comes from, and what engineers owe the society they build for. Those are the only two parts, and they explain why the subject has just two planned lessons.
+The subject asks two questions: where engineering knowledge comes from, and what engineers owe the society they build for. Each question gets one planned lesson.
 
 The first planned lesson is the philosophy of science — observation, theory, falsification and paradigms. The second is engineers in nation building, with Nigerian examples. Knowledge first, contribution second.
 
@@ -58,7 +58,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The first pairing. The index defines the subject by those two questions, and its two lessons follow them in order.
+   The first pairing. The subject is defined by those two questions, and its two lessons follow them in order.
 
    </details>
 
@@ -67,7 +67,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Observation. The index lists observation first among the ways science claims to know things.
+   Observation. Observation comes first among the ways science claims to know things.
 
    </details>
 
@@ -76,7 +76,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: the subject first asks where engineering knowledge comes from and how science justifies its claims, and only then asks what engineers contribute to a country's development. Knowledge questions come before contribution questions in the index order. Both lessons are still stubs, so this is the planned order rather than finished teaching.
+   Model answer: the subject first asks where engineering knowledge comes from and how science justifies its claims, and only then asks what engineers contribute to a country's development. Knowledge questions come before contribution questions. Both lessons are still stubs, so this is the planned order rather than finished teaching.
 
    </details>
 
@@ -96,4 +96,4 @@ Done when you can summarise, in your own words, the two questions this subject a
 ## About this lesson
 <!-- bite: 8b65707f-90de-4290-83cc-e953ef8833f4 -->
 
-**Level:** Beginner orientation. **Covers:** the two questions this subject asks, the planned two-lesson route, its stub status, and what to read first. It teaches no first topic. **Sources:** the Engineers in Society subject index, planned on 2026-12-05 from the GEG 228 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** the two questions this subject asks, the planned two-lesson route, its stub status, and what to read first. **Sources:** the Engineers in Society subject index, planned on 2026-12-05 from the GEG 228 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

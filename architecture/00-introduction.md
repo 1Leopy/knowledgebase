@@ -41,7 +41,7 @@ That is the shape of architecture for software. The plan comes before the buildi
 ## What you'll learn in this subject
 <!-- bite: 00d2e66e-35b1-4b7e-a674-5134bb36bb92 -->
 
-The route follows the subject index in order:
+The lessons, in order:
 
 - **System design fundamentals:** **How to Approach System Design**; **Scalability & Performance**; **Availability & Reliability**; **CAP & Consistency**.
 - **Building blocks:** **Load Balancing & Proxies**; **Caching**; **Databases at Scale**; **Messaging & Async**; **Communication**.
@@ -102,4 +102,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 3f1ee2c9-e87a-4e24-a824-18642eccab24 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what software architecture is, what it is for, and the route through this subject. Nothing is installed and no design is worked through here. **Sources:** the architecture subject index and its first lesson, How to Approach System Design.
+**Level:** Beginner. **Covers:** what software architecture is, what it is for, and the route through this subject. **Sources:** the architecture subject index and its first lesson, How to Approach System Design.

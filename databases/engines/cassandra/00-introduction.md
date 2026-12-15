@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what Cassandra is for, name the r
 ## About this lesson
 <!-- bite: 47b2c43f-b020-4874-b667-bfa9487f3393 -->
 
-**Level:** Beginner. This introduction covers what Cassandra is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.
+**Level:** Beginner. **Covers:** what Cassandra is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

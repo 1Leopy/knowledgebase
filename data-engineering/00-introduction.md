@@ -23,7 +23,7 @@ Before lesson 01, picture a business whose records live in several places: an ap
 
 The subject exists because systems that run a business are built for doing business quickly, not for answering questions across many systems. Asking the live app database how last year's campaign customers are doing would burden real users, and the answer is spread across tools anyway. So data engineers build pipelines: automatic processes that copy data out, tidy it, and load it into a data warehouse, a database built for analysis.
 
-Below this subject sit [[databases/index|databases]]. Above it sit its customers: [[data-analysis/index|Data Analysis]] on one side, and the modelling subjects on the other, with [[machine-learning/index|Machine Learning]] named in the index as a major consumer. The boundary is practical: get data to the right place, in a shape people can trust, and be able to say where every number came from.
+Below this subject sit [[databases/index|databases]]. Above it sit its customers: [[data-analysis/index|Data Analysis]] on one side, and the modelling subjects on the other, with [[machine-learning/index|Machine Learning]] as a major consumer. The boundary is practical: get data to the right place, in a shape people can trust, and be able to say where every number came from.
 
 Modern practice, taught in lesson 01, loads raw data into the warehouse first and transforms it there. That habit shapes the route: storage first, then movement, then transformation, scheduling, modelling and checking.
 
@@ -39,7 +39,7 @@ The analogy stops at copying. Data can be copied and re-shaped without being con
 ## What you'll learn in this subject
 <!-- bite: 33989484-de18-4095-b45e-89dc4cbf93ca -->
 
-Read note 01 first; it is the map. Next come where data lives and how it moves, then how it is shaped and made right.
+Read note 01 first; it lays out the whole field. Next come where data lives and how it moves, then how it is shaped and made right.
 
 - **What Data Engineering Is** — running versus analysing, the pipeline shape, and loading raw first.
 - **Warehouses, Lakes and Lakehouses** — where analytical data lives, and why column storage makes analysis fast.
@@ -52,7 +52,7 @@ Read note 01 first; it is the map. Next come where data lives and how it moves, 
 - **Data Modelling for Analytics** — warehouse tables designed for fast, simple analysis.
 - **Data Quality, Governance and the Stack** — correctness, provenance, and today's popular tools honestly assessed.
 
-The index also lists projects and interview preparation after the route. By the end you will explain the operational split, choose storage and processing, move and transform data safely, and check the data itself.
+After the lessons come projects and interview preparation. By the end you will explain the operational split, choose storage and processing, move and transform data safely, and check the data itself.
 
 ## Check your understanding
 <!-- bite: aa1e783b-42a0-4904-bbcf-86b1cb40a775 -->
@@ -108,4 +108,4 @@ This subject keeps data flowing reliably from where it is created to where it ca
 ## About this lesson
 <!-- bite: a6473626-9ddb-49ae-bc48-a4fc2469ab37 -->
 
-**Level:** Beginner. **Covers:** orientation only — what this subject is about, its neighbours, and the route to quality. Nothing is installed or run here. **Sources:** the Data Engineering index and lesson 01.
+**Level:** Beginner. **Covers:** what this subject is about, its neighbours, and the route to quality. **Sources:** the Data Engineering index and lesson 01.

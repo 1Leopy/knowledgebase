@@ -104,4 +104,4 @@ Done when: you can summarise in your own words what Elasticsearch is for, name t
 ## About this lesson
 <!-- bite: f9d636b9-84fe-4085-82be-bda5a788b60c -->
 
-**Level:** Beginner. This introduction covers what Elasticsearch is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here, and this written-not-run subject claims no live behaviour from any server.
+**Level:** Beginner. **Covers:** what Elasticsearch is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

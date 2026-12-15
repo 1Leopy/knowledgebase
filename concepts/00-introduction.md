@@ -35,7 +35,7 @@ Think of a shared workshop where tools are cleaned, labelled and put back in the
 ## What you'll learn in this subject
 <!-- bite: efd57750-969e-469b-a751-d06398806a13 -->
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 1. **Clean Code**, **Habits That Make Change Easier**, **Testing Fundamentals** and **PR Structure**: write code for the next reader, keep each change reviewable, and know which kind of test answers which question.
 2. **Documentation Practices**, **Coupling and Cohesion**, **SOLID Principles** and **Data Migrations**: write things down where they last, untangle parts that know too much about each other, and move data between systems without losing it.
@@ -83,7 +83,7 @@ Try each one before you open the answer.
 
 **Done when** you can summarise this subject in your own words: the habits it teaches, the two groups in order, and when a pattern earns its place.
 
-**Next:** [[concepts/01-best-practices/01-clean-code/index|Clean Code]] is the first lesson by the index reading order, and it starts with writing code for the reader.
+**Next:** [[concepts/01-best-practices/01-clean-code/index|Clean Code]] is the first lesson, and it starts with writing code for the reader.
 
 ## Related
 <!-- bite: c56f7bac-44b5-4b4a-a1af-060009bd8908 -->
@@ -94,4 +94,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 3e0c2b55-4ebf-4cdd-ba7a-074390e22f4c -->
 
-**Level:** beginner orientation. **Covers:** what concepts are, the best-practices and design-patterns groups, and their order. It teaches no habit and sets nothing up. **Sources:** the [[concepts/index|subject index]] for the definition and route, and [[concepts/01-best-practices/01-clean-code/index|Clean Code]] for what the first lesson assumes.
+**Level:** beginner. **Covers:** what concepts are, the best-practices and design-patterns groups, and their order. **Sources:** the [[concepts/index|subject index]] for the definition and route, and [[concepts/01-best-practices/01-clean-code/index|Clean Code]] for what the first lesson assumes.

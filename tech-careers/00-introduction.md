@@ -37,7 +37,7 @@ Where the analogy stops working: skills carry between tech roles, so you can mov
 ## What you'll learn in this subject
 <!-- bite: 7653bd5a-6a69-432f-8d07-9d31725e87ce -->
 
-The route, in the order the index presents its groups:
+The groups of jobs, in order:
 
 1. **How to Choose a Tech Career** — the patterns that hold across every job, read before any single job.
 2. **Building Software** — Software Engineer; Frontend Developer and Design Engineer; Mobile Developer; Game Developer.
@@ -49,7 +49,7 @@ The route, in the order the index presents its groups:
 8. **Jobs Losing Ground** — the shrinking end of the map, and where people in those jobs can move.
 9. **Making Your Plan** — picking your direction and writing a study plan with a project that proves you can do the work.
 
-The index places two later-added career lessons beside their nearest jobs rather than at the end of the list, so the group order above follows where each lesson sits in the index, not the number in its filename.
+Two lessons, 25 (space) and 26 (biomedical), sit beside their nearest jobs in the groups above rather than at the end.
 
 ## Check your understanding
 <!-- bite: 4be151e8-4bdc-4760-a11a-45b2549738a7 -->
@@ -89,7 +89,7 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: 1ccda9c1-7938-4828-bcc5-4162ac37aece -->
 
-Done when you can summarise in your own words, without looking: what this subject is for, the five parts every career lesson shares, the groups of jobs on the route, and why this introduction quotes no pay or market figure of its own.
+Done when you can summarise in your own words, without looking: what this subject is for, the five parts every career lesson shares, the groups of jobs on the route, and where each job's pay and market figures are given.
 
 **Next:** [[tech-careers/01-how-to-choose-a-tech-career|How to Choose a Tech Career]]. It sets out the patterns that hold across every job before you look at any one of them.
 
@@ -102,4 +102,4 @@ Done when you can summarise in your own words, without looking: what this subjec
 ## About this lesson
 <!-- bite: 9a9bda0a-ede8-44ef-aad7-88278c5ab9fd -->
 
-**Level:** Beginner. **Covers:** Orientation only: what this career-choice subject covers, how its lessons are structured for comparison, and the grouped route through the jobs. It makes no salary or market claim beyond what the index itself presents, and it teaches no job skill. **Sources:** the Tech Careers subject index and its first lesson, How to Choose a Tech Career.
+**Level:** Beginner. **Covers:** what this career-choice subject covers, how its lessons are structured for comparison, and the grouped route through the jobs. **Sources:** the Tech Careers subject index and its first lesson, How to Choose a Tech Career.

@@ -41,10 +41,10 @@ You could redecorate the dining room completely and the kitchen would not change
 ## What you'll learn in this subject
 <!-- bite: 5f1b7266-4428-472b-a2e1-8162c50d06f4 -->
 
-The core route follows the subject index:
+The core lessons, in order:
 
 - **Foundations** and **Networking and Protocols:** how a request is received, how it travels, and how connections stay reliable and secure.
-- **API Engineering** and **Structuring a Backend:** designing the requests your backend accepts, then organising its code so it stays easy to change. The index calls this structuring section the heart of the course.
+- **API Engineering** and **Structuring a Backend:** designing the requests your backend accepts, then organising its code so it stays easy to change. The structuring section is the heart of the course.
 - **Database Internals** and **Data Modelling:** using a database safely from your code, and shaping stored data.
 - **Auth** and **Things Every Feature Needs:** logging in, permissions, checking input, handling errors, and limiting abuse.
 - **Caching** and **Messaging and Async:** keeping popular answers ready, and moving slow work out of the request.
@@ -81,7 +81,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: gap id="1f125f5b" answers="core" -->
-   This introduction routes the ___ backend sections, from foundations to building real systems, while the framework subjects below are separate choices.
+   The core subject has ___ backend sections, from foundations to building real systems, while the framework subjects below are separate choices.
 
    <details><summary>Answer</summary>
 
@@ -105,4 +105,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 2bec728d-1ccf-4602-af4e-4185d916a106 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what the core backend subject is, what it is for, and its route through sections 01 to 16. Nothing is installed and no code is run here. The separate framework subjects below the core subject are mentioned only as existing below it. **Sources:** the backend subject index and its first core lesson, What a Backend Is.
+**Level:** Beginner. **Covers:** what the core backend subject is, what it is for, and its route through sections 01 to 16. **Sources:** the backend subject index and its first core lesson, What a Backend Is.

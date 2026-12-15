@@ -89,5 +89,5 @@ Done when you can summarise this subject in your own words: what raylib provides
 ## About this lesson
 <!-- bite: 59c42ef2-4ffb-4b7c-bfba-b6e397841771 -->
 
-- **Level:** beginner orientation for readers who know C basics. It covers what raylib is, the route and what to have ready; it installs nothing.
+- **Level:** beginner for readers who know C basics. It covers what raylib is, the route and what to have ready.
 - **Sources:** the [[game-development/libraries/raylib/index|raylib subject index]] and lesson 01. Read this first, then lesson 01.

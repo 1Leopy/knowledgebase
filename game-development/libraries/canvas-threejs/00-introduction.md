@@ -18,7 +18,7 @@ The canvas is the part of a web page your code paints on directly — a rectangl
 
 Three.js is a library for drawing three-dimensional scenes in the browser. Together they cover both games here: you write the loop, physics, collisions and enemies yourself, with no game editor in between.
 
-One honest note on the lessons: they are not all stored the same way. Some are single files in this folder; many middle lessons live in their own folders. The numbering and the order on the subject index are the route either way — follow the numbers, not the file shapes.
+One honest note on the lessons: they are not all stored the same way. Some are single files in this folder; many middle lessons live in their own folders. The lesson numbers give the order either way — follow the numbers, not the file shapes.
 
 ## Think of it like this
 <!-- bite: 658f85f1-c707-42f8-aeff-4d2a94ca564e -->
@@ -91,5 +91,5 @@ Done when you can summarise this subject in your own words: what each tool draws
 ## About this lesson
 <!-- bite: 7d3c6895-6845-4dbd-a5ab-e211e49527a6 -->
 
-- **Level:** beginner orientation. It covers what Canvas and Three.js are, the route and what to have ready; it installs nothing.
+- **Level:** beginner. It covers what Canvas and Three.js are, the route and what to have ready.
 - **Sources:** the [[game-development/libraries/canvas-threejs/index|Canvas and Three.js subject index]] and lesson 01. Read this first, then lesson 01 by number.

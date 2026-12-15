@@ -9,21 +9,21 @@ id: 4ccf9c98-d88c-4eb3-8850-40897fb2b2cc
 ## Before you start
 <!-- bite: 1b435483-cdc9-4bd6-92e3-ff022a14aee3 -->
 
-The honest preparation is to know the status before you plan any study around this subject: the index was planned on 2026-12-05 from a university course outline, and every lesson in it is a stub for now. A reader who needs the history, manufacturing, space, or small-scale engineering material today should treat this subject as a placeholder and look elsewhere in the vault for written coverage.
+Know the status before you plan any study around this subject: the lessons were planned on 2026-12-05 from a university course outline, and none is written yet. A reader who needs the history, manufacturing, space, or small-scale engineering material today should treat this subject as a placeholder and look elsewhere in the vault for written coverage.
 
 After this lesson you will be able to:
 
 - say in your own words what this subject is intended to cover;
-- name the four planned lessons in the order the index presents them;
+- name the four planned lessons in order;
 - explain why a planned route is not the same thing as written material;
 - say what you should do instead of relying on this subject for study right now.
 
 ## What Emerging Concepts and Technologies is
 <!-- bite: 0c61772a-db82-4aa4-b277-0fffa331c4d1 -->
 
-Every lesson it routes to is planned but not written yet, so each one shows as coming soon and none of them can yet be studied.
+Every lesson in this subject is planned but not written yet, so each one shows as coming soon and none of them can yet be studied.
 
-Emerging Concepts and Technologies is intended to be a short tour, not a deep specialism. Its first planned lesson looks back at the big turns in technology from hand tools to computers, so that later topics have a history to stand on. Its remaining planned lessons look outward at three fields the index presents as changing engineering now: a manufacturing philosophy built around waste, flow, pull, and continuous improvement; the engineering of orbits, launch vehicles, and satellites; and the changes that appear when things are built and measured at the nanometre scale.
+Emerging Concepts and Technologies is intended to be a short tour, not a deep specialism. Its first planned lesson looks back at the big turns in technology from hand tools to computers, so that later topics have a history to stand on. Its remaining planned lessons look outward at three fields changing engineering now: a manufacturing philosophy built around waste, flow, pull, and continuous improvement; the engineering of orbits, launch vehicles, and satellites; and the changes that appear when things are built and measured at the nanometre scale.
 
 That combination is the whole subject, and it is intentionally brief. It comes from a university course outline kept elsewhere in the vault, which is where its lesson list and its descriptions originate. Nothing in this subject is presently written beyond stubs, so the correct present-tense statement is narrow: this is a planned short tour with four named stops, whose content has yet to be produced.
 
@@ -37,14 +37,14 @@ Where the analogy stops working: a visitor still sees the room itself, while a r
 ## What you'll learn in this subject
 <!-- bite: 26594a6e-33ad-4c49-b740-6b2a1ae4c549 -->
 
-The planned route, in the order the index presents it.
+The planned lessons, in order:
 
 1. **The History of Technology** — planned: the big turns in technology from tools to computers.
 2. **Lean Manufacturing** — planned: the founding ideas of lean, namely waste, flow, pull, and continuous improvement.
 3. **Space Technology** — planned: orbits, launch vehicles, and satellites.
 4. **Nanotechnology** — planned: what changes at the nanometre scale and what is built there.
 
-Until those lessons are written, this list is a statement of intent drawn from the index and its source outline, not a syllabus you can study from. The descriptions above repeat the index's own one-line account of each planned lesson and add no content of their own.
+Until those lessons are written, this list is a plan drawn from the course outline, not a syllabus you can study from.
 
 ## Check your understanding
 <!-- bite: 2a9d3022-9d25-4935-9912-2367581c930a -->
@@ -52,23 +52,23 @@ Until those lessons are written, this list is a statement of intent drawn from t
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="f680adf7" -->
-   What is the present status of the lessons this introduction routes to?
+   What is the present status of the four lessons in this subject?
    - [x] All four are planned stubs, shown as coming soon, and none is written yet
    - [ ] All four are written in full and ready to study in order
    - [ ] Only the history lesson is written, and the rest await a final edit
 
    <details><summary>Answer</summary>
 
-   All four are planned but not written yet. The index says every lesson here is planned and shows as coming soon, and its note says every lesson is a stub for now.
+   All four are planned but not written yet. Every lesson here is planned and still coming soon.
 
    </details>
 
 2. <!-- q: open id="86afb042" -->
-   In your own words, why does this introduction refuse to summarise what each planned lesson will teach in detail?
+   In your own words, why can't you yet study what each planned lesson will teach in detail?
 
    <details><summary>Answer</summary>
 
-   Model answer: the lessons do not exist yet, so a detailed summary would invent content. The honest move is to repeat only the index's one-line account of intent and label the whole route as planned.
+   Model answer: the lessons do not exist yet. Only a one-line plan for each is written, so any detailed summary would be invented.
 
    </details>
 
@@ -97,4 +97,4 @@ Done when you can summarise in your own words, without looking: what this subjec
 ## About this lesson
 <!-- bite: 05fab78d-157c-4720-83f1-b0387ecba65f -->
 
-**Level:** Beginner. **Covers:** Orientation only, and planned-route honesty above all: what this subject intends to tour, and the clear statement that every lesson it names is a stub shown as coming soon. No history, manufacturing, space, or nanometre-scale material is taught here, because none of it is written in this subject yet. **Sources:** the Emerging Concepts and Technologies subject index and its first planned lesson, The History of Technology, which originate in the university course outline the index cites.
+**Level:** Beginner. **Covers:** what this subject intends to tour, and the clear statement that every lesson it names is a stub shown as coming soon. **Sources:** the Emerging Concepts and Technologies subject index and its first planned lesson, The History of Technology, which originate in the university course outline the index cites.

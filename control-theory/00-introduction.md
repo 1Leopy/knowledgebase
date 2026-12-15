@@ -9,7 +9,7 @@ id: 2a5a2b6e-79d6-466c-a143-aeaddd43c392
 ## Before you start
 <!-- bite: f62a988f-51ed-4fd5-8b53-928d2f939787 -->
 
-For lesson 01 you need nothing beyond school algebra. For the subject as a whole, the index asks for [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]], including derivatives and complex numbers. From the state-space part onward you will also need [[mathematics/04-linear-algebra/index|linear algebra]], especially matrices and eigenvalues.
+For lesson 01 you need nothing beyond school algebra. For the subject as a whole you need [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]], including derivatives and complex numbers. From the state-space part onward you will also need [[mathematics/04-linear-algebra/index|linear algebra]], especially matrices and eigenvalues.
 
 1. say in plain words what control theory is for and where you have met it already;
 2. name the broad parts of the route, from modelling to nonlinear systems;
@@ -48,7 +48,7 @@ The route is long, so read it only as an order of travel. The lessons build on e
 - **Digital control** — what sampling does to a loop when the controller runs on a computer, and turning a design into safe code.
 - **Nonlinear systems** — systems whose behaviour changes with size, phase pictures, oscillations that sustain themselves, stability proofs, and designs that cope with nonlinearity.
 
-Along the way the index lists three checkpoint papers, later a question bank, a problem bank for optimal control, projects, and mock exams. Treat those as checks on the route, not extra lessons to read first.
+Along the way come three checkpoint papers, and later a question bank, a problem bank for optimal control, projects and mock exams. These test what you have learned; they are not extra lessons to read first.
 
 By the end you should be able to model a system, predict its response, judge stability and margins, tune or design a controller, and analyse nonlinear behaviour.
 
@@ -105,5 +105,5 @@ Done when you can summarise this subject in your own words: what control theory 
 ## About this lesson
 <!-- bite: 83c74d8c-3a01-4cf1-956b-2ba9be08d8d5 -->
 
-- **Level:** orientation only. It covers what control theory is, the broad route, and the mathematics to have ready; it teaches no method and works no example.
+- **Level:** Beginner. It covers what control theory is, the broad route, and the mathematics to have ready.
 - **Sources:** the [[control-theory/index|subject index]] and lesson 01. Read this first, then lesson 01.

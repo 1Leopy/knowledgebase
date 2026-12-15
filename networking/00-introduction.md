@@ -18,7 +18,7 @@ After this lesson you will be able to:
 - name the four parts of the route and what each part is chiefly about;
 - say what to do alongside the reading, so the ideas become observations rather than slogans.
 
-Read the parts in order. The index names the second part as the heart of the course, and later parts assume it.
+Read the parts in order. The second part is the heart of the course, and later parts assume it.
 
 ## What Networking is
 <!-- bite: dba6dbdb-0943-4e2d-a8df-b5221bccde13 -->
@@ -41,14 +41,14 @@ Where the analogy stops working: postcards are handled by people and firms with 
 ## What you'll learn in this subject
 <!-- bite: 8ad9c428-7347-48c5-b8be-65133c6591f5 -->
 
-The route, in the order the index presents it:
+The lessons, in order:
 
 1. **Part A: How a Message Reaches the Next Machine** — what a network is, the link layer on a local network, addressing and subnetting including how many devices share one public address, and routing across the internet.
 2. **Part B: Getting Messages There Reliably** — the simplest sending with no guarantees and ports, how reliable connections open and close, how lost pieces are resent, how flow and congestion are controlled so the whole network does not jam, and how programs actually open connections.
 3. **Part C: Names, Security and the Web** — how names become addresses, the language browsers and servers speak and how it has evolved, how encrypted web traffic stays private and proves identity, and the newest transport built for speed, especially on phones.
 4. **Part D: Speed and Fixing Problems** — the boxes that sit in the middle of connections and the problems they cause, what makes a connection fast or slow and why distance matters, and finding what is broken layer by layer with real tools.
 
-The index pairs the reading with watching traffic happen on your own machine and with building small servers, so several lessons are meant to be read beside an observation rather than alone.
+The reading is paired with watching traffic happen on your own machine and with building small servers, so several lessons are meant to be read beside an observation rather than alone.
 
 ## Check your understanding
 <!-- bite: c64427c0-e4c1-4cf0-b8fd-c6328914a588 -->
@@ -101,4 +101,4 @@ Done when you can summarise in your own words, without looking: what networking 
 ## About this lesson
 <!-- bite: b8c71e9e-105d-4b23-a9a8-7e2fc3ec6768 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what networking is, the packet and layering pictures in plain words, and the four-part route from reaching the next machine to names, security, speed, and fixing problems. Nothing is sent and no diagnostic tool is run here. **Sources:** the Networking subject index and its first lesson, What a Network Actually Is.
+**Level:** Beginner. **Covers:** what networking is, the packet and layering pictures in plain words, and the four-part route from reaching the next machine to names, security, speed, and fixing problems. **Sources:** the Networking subject index and its first lesson, What a Network Actually Is.

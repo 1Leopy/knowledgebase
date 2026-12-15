@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what PostgreSQL is for, name the 
 ## About this lesson
 <!-- bite: 74bbf79f-1f05-40b6-83c1-4160f88ebbac -->
 
-**Level:** Beginner. This introduction covers what PostgreSQL is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.
+**Level:** Beginner. **Covers:** what PostgreSQL is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

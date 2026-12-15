@@ -18,7 +18,7 @@ After this lesson you will be able to:
 - say what you will have done by the end: protect accounts and devices, secure a website or service, and describe how a security team responds;
 - say what to have ready before lesson 01: nothing to install here, and only the everyday experience above.
 
-Read the fundamentals first. After them, the later sections can be read in any order, following your interest. The index also offers a separate protecting-yourself section for readers who mainly want to keep themselves and their family safe.
+Read the fundamentals first. After them, the later sections can be read in any order, following your interest. There is also a separate protecting-yourself section for readers who mainly want to keep themselves and their family safe.
 
 ## What cybersecurity is
 <!-- bite: def51db1-ad63-4e58-9e22-383c63b818f9 -->
@@ -41,7 +41,7 @@ Cybersecurity is that same thinking, for computers and data: know what is valuab
 ## What you'll learn in this subject
 <!-- bite: dd88fd1b-993d-48d6-a7e6-1e89bdff4a3a -->
 
-The route follows the index. Fundamentals come first, then you follow your interest:
+Fundamentals come first, then you follow your interest:
 
 - **Fundamentals:** **What Is Cybersecurity**; **The CIA Triad**, the three things security protects; **Attacker and Hacker Types**; **Security Principles**; **Threat Modelling**, listing what could go wrong.
 - **Protecting yourself:** **Protecting Yourself**, passwords, scams, backups and privacy for you and your family.
@@ -103,4 +103,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: dec7ca6b-7ec9-4d3d-8304-48dd7e49a142 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what cybersecurity is, what it is for, and the route through this subject. Nothing is installed, no system is tested, and no attack method is taught here. **Sources:** the cybersecurity subject index and its first lesson, What Is Cybersecurity.
+**Level:** Beginner. **Covers:** what cybersecurity is, what it is for, and the route through this subject. **Sources:** the cybersecurity subject index and its first lesson, What Is Cybersecurity.

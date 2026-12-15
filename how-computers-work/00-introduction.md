@@ -97,4 +97,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 08518c0e-cae4-4546-b9a5-f69535690bcc -->
 
-**Level:** beginner orientation. **Covers:** the layer-by-layer idea, the three stages, and the starting prerequisites. It builds no circuit, installs nothing, and teaches no first topic. **Sources:** the [[how-computers-work/index|subject index]] for the definition, stages and prerequisites, and [[how-computers-work/01-electricity/01-charge-current-and-voltage|Charge, Current and Voltage]] for the first lesson it hands you to.
+**Level:** beginner. **Covers:** the layer-by-layer idea, the three stages, and the starting prerequisites. **Sources:** the [[how-computers-work/index|subject index]] for the definition, stages and prerequisites, and [[how-computers-work/01-electricity/01-charge-current-and-voltage|Charge, Current and Voltage]] for the first lesson it hands you to.

@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What MATLAB is
 <!-- bite: 17448317-43c4-4f33-b73c-036b43d46d16 -->
 
-MATLAB is described in the subject index as a programming environment built for numbers. You type maths on matrices, which are tables of numbers treated as single working objects, plot the results, and reach for toolboxes for control, signals and more. In short: calculation, picture and specialist extension belong together.
+MATLAB is a programming environment built for numbers. You type maths on matrices, which are tables of numbers treated as single working objects, plot the results, and reach for toolboxes for control, signals and more. In short: calculation, picture and specialist extension belong together.
 
 The word environment matters. The planned first lesson is about the desktop, the command window and the workspace, the places where you type, see inputs and inspect what is currently held. Only after that does the route move to saved script and function files, then to programming with variables, matrices, loops, conditions and functions. In other words, the subject is planned to start by showing you where work happens before asking you to save and structure that work.
 
@@ -72,7 +72,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Matrices. Working with tables of numbers as single objects is central to the index description.
+   Matrices. Working with tables of numbers as single objects is central to MATLAB.
 
    </details>
 
@@ -81,7 +81,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -101,4 +101,4 @@ Done when you can summarise, in your own words, what MATLAB is for, name the sev
 ## About this lesson
 <!-- bite: 8da4a4ef-7d1b-4c67-bf4e-07b040865626 -->
 
-**Level:** Beginner orientation. **Covers:** what MATLAB is for, the planned seven-lesson route, its stub status, and what to check before lesson 01. It teaches no syntax and sets nothing up. **Sources:** the MATLAB subject index, planned on 2026-12-05 from the SSG 340 Technical Computing Laboratory outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.
+**Level:** Beginner. **Covers:** what MATLAB is for, the planned seven-lesson route, its stub status, and what to check before lesson 01. **Sources:** the MATLAB subject index, planned on 2026-12-05 from the SSG 340 Technical Computing Laboratory outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

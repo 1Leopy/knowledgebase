@@ -9,7 +9,7 @@ id: f9798e07-754b-44f2-8b31-0335f31c57ac
 ## Before you start
 <!-- bite: e63fa07b-4112-491a-93f2-7f7d759b9923 -->
 
-You need basic programming, and an understanding of how code slows down as its input grows. [[dsa/03-algorithms/01-complexity-analysis/01-growth-and-asymptotic-notation|Big-O notation]] teaches that measuring language. Reading [[how-computers-work/index|How Computers Work]] first helps a lot, but the index does not require it.
+You need basic programming, and an understanding of how code slows down as its input grows. [[dsa/03-algorithms/01-complexity-analysis/01-growth-and-asymptotic-notation|Big-O notation]] teaches that measuring language. Reading [[how-computers-work/index|How Computers Work]] first helps a lot, but it is not required.
 
 After this lesson you will be able to:
 
@@ -39,7 +39,7 @@ That bench-versus-storeroom difference is most of this subject. The processor is
 ## What you'll learn in this subject
 <!-- bite: 6502cac7-4c75-427b-a98f-ffbf72d1f135 -->
 
-The route follows the index in order:
+The lessons, in order:
 
 - **Foundations:** **What Computer Architecture Is**; **Data Representation**, how numbers, decimals and text are stored as bits; **Instruction Sets**, the instructions a processor understands; **Assembly**, reading the processor's instructions; **Macro Assemblers and Conditional Assembly** (planned).
 - **How a processor goes fast:** **The Datapath**, the steps taken to run each instruction; **Pipelining**, working on several instructions at once; **Branch Prediction and Speculation**, guessing which way a conditional will go.
@@ -99,4 +99,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 5963022e-18d4-454a-a36f-0fa75b32cac8 -->
 
-**Level:** Beginner to Intermediate. **Covers:** Orientation only: what computer architecture is, what it is for, and the route through this subject. Nothing is installed and no program is run here. One route title, Macro Assemblers and Conditional Assembly, is marked planned from the index. **Sources:** the computer architecture subject index and its first lesson, What Computer Architecture Is.
+**Level:** Beginner to Intermediate. **Covers:** what computer architecture is, what it is for, and the route through this subject. **Sources:** the computer architecture subject index and its first lesson, What Computer Architecture Is.

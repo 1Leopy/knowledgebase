@@ -209,6 +209,12 @@ Read that lesson before writing or rewriting any other.
 8. **When the author gives his own text, use his exact words.** Only add `##`
    headings (taken from his own phrases, so the platform can cut bites) and fix
    clear typos.
+9. **No meta statements, and never "the index says".** EruditeMe does not show the
+   subject index, so don't write "the index lists/divides/names…" in teaching text.
+   Say the actual fact: the parts, when the checkpoints come, what the question bank
+   holds. Also cut lines where the lesson talks about itself ("the aim here is to show
+   the whole map", "this introduction only showed the map"). Linking the index under
+   Related is fine.
 
 ### The everyday picture comes first
 

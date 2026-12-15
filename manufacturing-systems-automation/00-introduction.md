@@ -14,13 +14,13 @@ The useful preparation is modest: picture a part being made step by step, and no
 After this lesson you will be able to:
 
 - say what manufacturing systems automation is, in one plain sentence;
-- name the three means the index definition lists — computers, machine controllers and robots;
+- name the three tools the subject uses — computers, machine controllers and robots;
 - describe the planned order, from levels of automation through machine control, handling and grouping, to flexible systems and joined-up computer control;
 
 ## What manufacturing systems automation is
 <!-- bite: 09bee9b3-e602-4673-b119-ff2240f2e6f7 -->
 
-The subject index defines the subject as using computers, machine controllers and robots to run production with as little manual work as possible. The planned opening lesson takes up the levels of automation in a factory, which is the framing idea for everything after it.
+Manufacturing systems automation is using computers, machine controllers and robots to run production with as little manual work as possible. The planned opening lesson takes up the levels of automation in a factory, which is the framing idea for everything after it.
 
 Machine control follows. Numerical control covers how machines follow coded instructions, and direct numerical control covers one computer feeding many machines. Materials handling then takes up conveyors and automated storage, group technology groups similar parts into families and cells, and flexible manufacturing systems join machines, handling and control that switch between parts. Process planning and control follows, including computer-aided process planning, and computer integrated manufacturing closes the route by joining design, planning and production into one computer system.
 
@@ -41,7 +41,7 @@ Read the list as a map of intent, not as finished teaching. Levels come first, t
 1. **What Manufacturing Systems Automation Is** (planned) — the levels of automation in a factory.
 2. **Numerical Control** (planned) — how machines follow coded instructions.
 3. **Direct Numerical Control** (planned) — one computer feeding many machines.
-4. **Materials Handling** (planned) — conveyors and automated storage, as named in the index route.
+4. **Materials Handling** (planned) — conveyors and automated storage.
 5. **Group Technology** (planned) — grouping similar parts into families and cells.
 6. **Flexible Manufacturing Systems** (planned) — machines, handling and control that switch between parts.
 7. **Process Planning and Control** (planned) — planning how a part is made, and computer-aided process planning.
@@ -63,7 +63,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Manufacturing systems automation. The index definition names computers, machine controllers and robots running production, and direct numerical control is planned as one computer feeding many machines.
+   Manufacturing systems automation. It uses computers, machine controllers and robots to run production, and direct numerical control is planned as one computer feeding many machines.
 
    </details>
 
@@ -81,7 +81,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -101,4 +101,4 @@ Done when you can summarise, in your own words, what this subject is, name the e
 ## About this lesson
 <!-- bite: da6e7910-fcba-4536-9876-9af32ba52b96 -->
 
-**Level:** Beginner orientation. **Covers:** what manufacturing systems automation is, the planned eight-lesson route, its stub status, and what to read first. It teaches no first topic and sets up no machine. **Sources:** the Manufacturing Systems Automation subject index, planned on 2026-12-05 from the SSG 528 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what manufacturing systems automation is, the planned eight-lesson route, its stub status, and what to read first. **Sources:** the Manufacturing Systems Automation subject index, planned on 2026-12-05 from the SSG 528 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

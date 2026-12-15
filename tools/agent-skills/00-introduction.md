@@ -36,7 +36,7 @@ This is a small subject with a single lesson:
 
 By its end you will have a working skill file of your own — correctly headed, with a description that routes to it — and a way to check that every skill you keep still parses.
 
-Its index is honest about what is not covered yet: several skills applying at once without contradicting each other, and testing that a skill actually fires when intended.
+Two things are not covered yet: several skills applying at once without contradicting each other, and testing that a skill actually fires when intended.
 
 ## Check your understanding
 <!-- bite: 34cf995d-a64e-4165-af5b-b99ddefd3fbd -->
@@ -92,5 +92,5 @@ Done when you can summarise this subject in your own words: what a skill file is
 ## About this lesson
 <!-- bite: 632a0b85-e3a9-4287-ab3b-5f0980fd8350 -->
 
-- **Level:** orientation only. It covers what skills are, how small this subject is, and what you will have made; it installs nothing.
+- **Level:** Beginner. It covers what skills are, how small this subject is, and what you will have made.
 - **Sources:** the [[tools/agent-skills/index|Agent Skills index]] and the lesson itself. Read this first, then the lesson.

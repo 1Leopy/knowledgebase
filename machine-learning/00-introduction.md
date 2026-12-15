@@ -37,7 +37,7 @@ The analogy stops at understanding. An apprentice can explain a judgement and re
 ## What you'll learn in this subject
 <!-- bite: df8bf852-a53c-47bd-872d-84c259634afb -->
 
-Go in order. Maths sits just before its first need, and evaluation precedes the classic models. The index notes the first section is in project shape now, later sections are being converted section by section, and photo, text and game projects are planned.
+Go in order. Maths sits just before its first need, and evaluation precedes the classic models. The first section is built around a project; later sections are being converted one by one, and photo, text and game projects are planned.
 
 **Modelling half:**
 
@@ -114,4 +114,4 @@ This subject trains models from examples and ships them as dependable software: 
 ## About this lesson
 <!-- bite: 3516288f-7662-462d-894e-04a22ac858e5 -->
 
-**Level:** Beginner at the start. **Covers:** orientation only — what this subject is about, its two halves, the Mama Put thread, and thirteen sections. Nothing is installed or trained here. **Sources:** the Machine Learning index, its first section, and lesson 01.
+**Level:** Beginner at the start. **Covers:** what this subject is about, its two halves, the Mama Put thread, and thirteen sections. **Sources:** the Machine Learning index, its first section, and lesson 01.

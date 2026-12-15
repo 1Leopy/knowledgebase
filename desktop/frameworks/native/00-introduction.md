@@ -11,7 +11,7 @@ id: daa80b3e-7a08-4deb-9119-9fb31140f013
 
 The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Xcode and Visual Studio, is planned around Xcode for SwiftUI and AppKit on the Mac, Visual Studio for WinUI on Windows, the `mama-put-till` project on each, and a check that an empty window opens.
 
-The index pitches this as intermediate moving to advanced: cross-platform toolkits ask you to learn one system; this subject asks each platform's conventions where you use them.
+This is intermediate moving to advanced work: cross-platform toolkits ask you to learn one system; this subject asks each platform's conventions where you use them.
 
 - say what native development is for, in your own words;
 - name the route through this subject, from setting up to shipping;
@@ -21,9 +21,9 @@ The index pitches this as intermediate moving to advanced: cross-platform toolki
 ## What Native is
 <!-- bite: ddc7490e-b4e5-4016-8ee7-c48e0f6267c5 -->
 
-There is no single tool here. This subject sits on the desktop core — the same display and logic halves — and refuses the cross-platform shortcut: the Mac app with the Mac's tools, the Windows app with Windows tools, Linux with its own native traditions. Its index lists the stacks side by side.
+There is no single tool here. This subject sits on the desktop core — the same display and logic halves — and refuses the cross-platform shortcut: the Mac app with the Mac's tools, the Windows app with Windows tools, Linux with its own native traditions. Its lessons take the stacks side by side.
 
-It exists where fit matters more than uniformity. The index names the cases: the app *is* the platform experience and expert users notice every convention; you need system facilities nobody wraps elsewhere; performance or size is genuinely critical; or you ship to one platform only, making cross-platform support a cost with no benefit. Accessibility, localisation and conventions then come from the platform itself.
+It exists where fit matters more than uniformity. The cases: the app *is* the platform experience and expert users notice every convention; you need system facilities nobody wraps elsewhere; performance or size is genuinely critical; or you ship to one platform only, making cross-platform support a cost with no benefit. Accessibility, localisation and conventions then come from the platform itself.
 
 The honest price: cost grows per platform and does not amortise — three platforms means three interfaces, pipelines, bug sets and expertise areas. The usual compromise is a shared core for the logic with a native interface per platform, the boundary where platforms genuinely differ. Among its siblings, Native trades the most work for the most platform fit.
 
@@ -34,14 +34,14 @@ Think of opening the same small shop in three towns, hiring builders in each who
 
 That is the native bet: each platform's own interface tools make the app feel at home on that platform.
 
-**Where the analogy stops working.** Shelves and stock can be identical in all three towns. Likewise the ordering logic, offline queue and data rules are the same ideas everywhere; only interface and platform wiring are redone. It is not quite "write everything three times" — the index describes a shared core with only the interface per platform.
+**Where the analogy stops working.** Shelves and stock can be identical in all three towns. Likewise the ordering logic, offline queue and data rules are the same ideas everywhere; only interface and platform wiring are redone. It is not quite "write everything three times" — the core is shared, and only the interface is built per platform.
 
 ## What you'll learn in this subject
 <!-- bite: acce76bf-ed83-4292-bcb6-d07a7e670190 -->
 
 This subject builds one real app from the first lesson to the last: **Mama Put Till**, the counter app for the roadside food seller whose backend the backend frameworks build. It takes orders with no internet, prints receipts, shows the kitchen new orders live, and syncs to the Mama Put API — its application programming interface, the service the till talks to — when the connection comes back. Every framework builds it in the same order; here, with each platform's own tools.
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Getting set up, then the first window:** installing and setting up on each platform; your first native app and how each platform draws the screen and answers a click; windows and layout; input and shortcuts; menus and the tray; structuring the app.
 - **The till's insides:** state and data flow; each platform's split and messages across it; local data; settings and files; talking to the Mama Put service; offline orders, conflicts and retries.
@@ -55,7 +55,7 @@ The route, taken from the subject index, is:
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="a0066113" -->
-   An app must run on several operating systems, but repeating everything per platform is too costly. Which compromise does the subject index describe?
+   An app must run on several operating systems, but repeating everything per platform is too costly. Which compromise does native development use?
 
    - [x] A shared core for the logic, with a native interface per platform
    - [ ] One interface drawn identically everywhere, with no platform conventions
@@ -102,4 +102,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: ddee9d66-17fa-406b-8ef3-4b2b6add8ff4 -->
 
-**Level:** intermediate to advanced orientation. **Covers:** what native development is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[desktop/frameworks/native/index|Native subject index]] for the definition and lesson route, its source line citing Apple, Microsoft and `GNOME` documentation, and the planned 01 stub. Most route lessons are still stubs.
+**Level:** intermediate to advanced. **Covers:** what native development is, why it exists, and the route through this subject only. **Sources:** the [[desktop/frameworks/native/index|Native subject index]] for the definition and lesson route, its source line citing Apple, Microsoft and `GNOME` documentation, and the planned 01 stub. Most route lessons are still stubs.

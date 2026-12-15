@@ -9,7 +9,7 @@ id: a02a03cc-5f5b-44a2-87a0-7d39b9e8e161
 ## Before you start
 <!-- bite: 6add417e-87a2-4882-bc8c-d45112a7a130 -->
 
-The index asks for basic programming from [[programming-fundamentals/index|Programming Fundamentals]] and for [[git/index|Git]], because every change starts in a repository. Knowing [[networking/index|Networking]] and [[os/index|Operating Systems]] makes everything here easier, because the theory behind putting a site on a server and what happens underneath system commands both sit below this subject.
+You need basic programming from [[programming-fundamentals/index|Programming Fundamentals]] and [[git/index|Git]], because every change starts in a repository. Knowing [[networking/index|Networking]] and [[os/index|Operating Systems]] makes everything here easier, because the theory behind putting a site on a server and what happens underneath system commands both sit below this subject.
 
 After this lesson you will be able to:
 
@@ -18,7 +18,7 @@ After this lesson you will be able to:
 - explain why the physical layer comes first, before any command is typed;
 - say what the subject expects you to automate, protect, and observe, in one sentence each.
 
-Read in index order: networking comes early, and many-machines material comes late because it builds on everything else.
+Read the lessons in order: networking comes early, and many-machines material comes late because it builds on everything else.
 
 ## What DevOps is
 <!-- bite: cfb4debd-39cf-4a8f-9ed0-be9cb34e6dd0 -->
@@ -39,7 +39,7 @@ Where the analogy stops working: a server must stay up, restart after failures, 
 ## What you'll learn in this subject
 <!-- bite: 30661ede-55f5-487a-8c1b-5d0c017b606d -->
 
-The route, in the order the index presents it:
+The lessons, in order:
 
 1. **The Physical Layer** — the real machines, buildings, and cables under the cloud, and how one physical computer is split into many virtual ones.
 2. **Linux** — command line, files, users, services, and remote login.
@@ -106,4 +106,4 @@ Done when you can summarise in your own words, without looking: what DevOps cove
 ## About this lesson
 <!-- bite: d16d7862-b5d8-4d33-8f51-650b6b80258e -->
 
-**Level:** Beginner. **Covers:** Orientation only: what DevOps is, why building and operating were joined, and the thirteen-lesson route from the physical layer to platform ways of working. It routes only the lessons the index lists, not the reference files kept in this folder. Nothing is deployed and no server is touched here. **Sources:** the DevOps subject index and the first lesson of its opening section, Servers, and What Actually Makes Them Servers.
+**Level:** Beginner. **Covers:** what DevOps is, why building and operating were joined, and the thirteen-lesson route from the physical layer to platform ways of working. **Sources:** the DevOps subject index and the first lesson of its opening section, Servers, and What Actually Makes Them Servers.

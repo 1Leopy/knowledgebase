@@ -9,7 +9,7 @@ id: cf2a8240-babf-4093-ad6f-392228d361ae
 ## Before you start
 <!-- bite: 34d63f3f-64d0-4f38-8cb9-3b5ed14c7001 -->
 
-The index asks for [[mathematics/02-discrete-math/index|Discrete Mathematics]] first, especially logic, proof, and sets, and says plainly that this course is mostly proofs. It also says to read strictly in order, because the early notes climb from simple machines to more powerful ones, the middle notes reach the most powerful machine and its limits, and the late notes turn to speed.
+You need [[mathematics/02-discrete-math/index|Discrete Mathematics]] first, especially logic, proof, and sets, because this course is mostly proofs. Read strictly in order, because the early notes climb from simple machines to more powerful ones, the middle notes reach the most powerful machine and its limits, and the late notes turn to speed.
 
 After this lesson you will be able to:
 
@@ -41,7 +41,7 @@ Where the analogy stops working: real workers improvise, while these machines ar
 ## What you'll learn in this subject
 <!-- bite: d9dab0d1-a2c4-4cbf-80d5-5422b389bcc7 -->
 
-The route, in the order the index presents it and to be read strictly in order:
+The lessons, to be read strictly in order:
 
 1. **What Computation Is** — problems as sets of strings, the ladder of machine types, and why every programming language can compute the same things.
 2. **Finite Automata** — machines with no memory beyond their current state, what pattern matching really is, and how a badly written pattern can freeze a server.
@@ -52,7 +52,7 @@ The route, in the order the index presents it and to be read strictly in order:
 7. **Complexity Classes** — the standard classes for fast enough against slow, what completeness in the harder class means, and what to do in practice when your problem is one.
 8. **Beyond P vs NP** — algorithms that use randomness, what quantum machines mean for encryption, and proofs that reveal nothing but their truth.
 
-After the eight lessons, the index presents practice exercises and worked solutions, including proofs built from scratch rather than merely read.
+After the eight lessons come practice exercises and worked solutions, including proofs built from scratch rather than merely read.
 
 ## Check your understanding
 <!-- bite: c98ab2bc-6dea-4e46-b286-cd1ee7ad665a -->
@@ -105,4 +105,4 @@ Done when you can summarise in your own words, without looking: the two founding
 ## About this lesson
 <!-- bite: b9d051cc-00cc-4dec-a214-086242ea55b8 -->
 
-**Level:** Intermediate, building on discrete mathematics. **Covers:** Orientation only: what the subject asks, why its limits matter to working programmers, and the machine ladder and eight-lesson route. No proof is attempted and no machine is built here. **Sources:** the Theory of Computation subject index and its first lesson, What Computation Is.
+**Level:** Intermediate, building on discrete mathematics. **Covers:** what the subject asks, why its limits matter to working programmers, and the machine ladder and eight-lesson route. **Sources:** the Theory of Computation subject index and its first lesson, What Computation Is.

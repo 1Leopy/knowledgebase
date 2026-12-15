@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the finite element method is
 <!-- bite: 613fef0a-6c76-4109-a65f-5a0ab0522d91 -->
 
-The subject index defines the method as solving for stresses, movements or temperatures in a complex part by splitting it into many small simple pieces and solving them together. Three kinds of answer are named there — stresses, movements and temperatures — and the planned route visits each kind.
+The finite element method is solving for stresses, movements or temperatures in a complex part by splitting it into many small simple pieces and solving them together. It gives three kinds of answer — stresses, movements and temperatures — and the planned lessons visit each kind.
 
 The planned opening introduces elements, nodes, the stiffness matrix and the steps of every analysis. Elements are the small pieces and nodes are where they join. Truss and beam elements follow, each with its stiffness matrix. Later lessons assemble larger structures under steady loads, recast time-varying problems as systems of ordinary differential equations, study vibration, and take up temperature fields.
 
@@ -62,7 +62,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The finite element method. The index definition is splitting a complex part into small pieces and solving them together.
+   The finite element method. It is splitting a complex part into small pieces and solving them together.
 
    </details>
 
@@ -80,7 +80,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet. This introduction also claims nothing about the named programme in the final title beyond the index line.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -100,4 +100,4 @@ Done when you can summarise, in your own words, what the method does, name the n
 ## About this lesson
 <!-- bite: c09f43f3-3c86-45af-a31f-67800564af96 -->
 
-**Level:** Beginner orientation. **Covers:** what the finite element method is, the planned nine-lesson route and its stub status, and what to read first. It teaches no first topic, solves nothing and sets up no programme. **Sources:** the Finite Element Method subject index, planned on 2026-12-05 from the SSG 533 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what the finite element method is, the planned nine-lesson route and its stub status, and what to read first. **Sources:** the Finite Element Method subject index, planned on 2026-12-05 from the SSG 533 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

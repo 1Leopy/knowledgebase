@@ -102,4 +102,4 @@ Done when you can summarise, in your own words, what Dart is for, why the same s
 ## About this lesson
 <!-- bite: 432aadcb-0872-4ba5-aa08-19416d1dae42 -->
 
-**Level:** Beginner orientation. **Covers:** what Dart is for, why it belongs with Flutter, the route through the six lessons, and what to have ready in mind before lesson 01. It teaches no syntax and sets nothing up. **Sources:** the Dart subject index and lesson 01 in this subject.
+**Level:** Beginner. **Covers:** what Dart is for, why it belongs with Flutter, the route through the six lessons, and what to have ready in mind before lesson 01. **Sources:** the Dart subject index and lesson 01 in this subject.

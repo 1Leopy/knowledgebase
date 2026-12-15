@@ -25,7 +25,7 @@ The wider field covers systems that do what would need intelligence in a person,
 
 The other side, where a system learns its rules from examples, is [[machine-learning/index|Machine Learning]]. [[ai-engineering/index|AI Engineering]] builds products on today's large language models trained by other people. Those neighbours are not this subject's job: a searching route planner or game player already does the work studied here.
 
-That focus explains the running case in the index: a hand-traced trip from Lagos to Abuja on a seven-city map.
+That focus explains the running example: a hand-traced trip from Lagos to Abuja on a seven-city map.
 
 ## Think of it like this
 <!-- bite: 2c6159d5-8992-48ba-a6cb-61cf23fcae7b -->
@@ -39,7 +39,7 @@ The analogy stops where the notebook fills up. Real search spaces grow explosive
 ## What you'll learn in this subject
 <!-- bite: 5082a7a0-0d67-47de-83e2-04166102a1dc -->
 
-Read the sections in order. Section 01 sets up the shared words, the small map recurs, and the index places a checkpoint after each of the first three sections.
+Read the sections in order. Section 01 sets up the shared words, the small map recurs, and a checkpoint test comes after each of the first three sections.
 
 - **01 Foundations** — what AI is, ways of knowing, approaches, history, agents, problem solving, and why possibilities multiply out of reach.
 - **02 Uninformed search** — what search is, measuring methods, the basic methods on a map, comparisons, and puzzles as search.
@@ -50,7 +50,7 @@ Read the sections in order. Section 01 sets up the shared words, the small map r
 - **07 Planning** — states, actions and goals, and searching for a plan.
 - **08 Reasoning under uncertainty** — degrees of belief when rules must not be all or nothing.
 
-The index notes further classical growth as later work. Approach the closing sections as the later edge of the listed route.
+More classical AI topics will be added later; the closing sections are where the subject currently ends.
 
 By the end you will describe a task as a solvable problem, run the main searches by hand and choose between them, use estimates knowing when they keep the best answer, choose a game move by looking ahead, and backtrack through rule-defined puzzles.
 
@@ -60,7 +60,7 @@ By the end you will describe a task as a solvable problem, run the main searches
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="5c5e45c1" -->
-   A timetable program tries assignments of rooms and times, backs out when a clash appears, and keeps going until every constraint is satisfied. It learns nothing between runs. How does this introduction classify it?
+   A timetable program tries assignments of rooms and times, backs out when a clash appears, and keeps going until every constraint is satisfied. It learns nothing between runs. How should it be classified?
    - [x] Classical AI: a described problem solved by searching possibilities
    - [ ] Machine learning, because timetables involve data
    - [ ] Not AI, because nothing was learned from examples
@@ -108,4 +108,4 @@ This subject is the classical side of artificial intelligence: describe a proble
 ## About this lesson
 <!-- bite: e0619b21-2d59-42c0-b448-fd116e9a0e18 -->
 
-**Level:** introductory, no maths needed to begin. **Covers:** orientation only — what this subject is about, its classical neighbours, and the route through eight sections. Nothing is installed or run here. **Sources:** the Artificial Intelligence subject index and lesson 01.
+**Level:** introductory, no maths needed to begin. **Covers:** what this subject is about, its classical neighbours, and the route through eight sections. **Sources:** the Artificial Intelligence subject index and lesson 01.

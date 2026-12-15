@@ -9,7 +9,7 @@ id: 1558c855-4cdb-4f3d-92a5-3a3c91bb1243
 ## Before you start
 <!-- bite: 0d48706a-2352-4e1f-9baf-b7fa0a89ed21 -->
 
-These are four short notes, and the subject index says they need no programming and should be read in order. They are also described there as optional reading alongside [[learning/swe-101/index|SWE 101]]. If you have written code before, the first lesson will speak directly to that experience; if you have not, the notes still stand as an introduction to the job around the code.
+These are four short notes. They need no programming and should be read in order. They are optional reading alongside [[learning/swe-101/index|SWE 101]]. If you have written code before, the first lesson will speak directly to that experience; if you have not, the notes still stand as an introduction to the job around the code.
 
 1. say, in your own words, how building software for years differs from simply getting a program to run;
 2. name the four notes in this subject and what each one is for;
@@ -17,7 +17,7 @@ These are four short notes, and the subject index says they need no programming 
 ## What software engineering is
 <!-- bite: 15775838-43a7-4a1c-bef7-6e6786577607 -->
 
-The index draws the line this way: programming is writing code that works, while software engineering is everything around that — deciding what to build, planning it, working with other people, testing it, releasing it, fixing it when it breaks, and changing it when needs change. A script written for yourself is programming; a banking application used by millions and changed over ten years is software engineering.
+The line is this: programming is writing code that works, while software engineering is everything around that — deciding what to build, planning it, working with other people, testing it, releasing it, fixing it when it breaks, and changing it when needs change. A script written for yourself is programming; a banking application used by millions and changed over ten years is software engineering.
 
 ## Think of it like this
 <!-- bite: adc3bc75-1d9e-413d-8838-10daa824f444 -->
@@ -29,11 +29,11 @@ Think of a small neighbourhood library that must stay open for years. Opening th
 ## What you'll learn in this subject
 <!-- bite: 45e32ec0-fab0-4493-9d5b-c42fc98574b6 -->
 
-The whole route is four notes, read in order as the index directs.
+The whole subject is four notes, read in order.
 
 First, **What Software Engineering Is** separates programming from engineering and names where time in the job really goes. Second, **The Software Development Lifecycle** walks through the stages software passes through from idea to maintenance, and what goes wrong when a stage is skipped. Third, **The Engineering Roles** explains what the common roles on a software team are responsible for and how seniority works. Fourth, **The Kinds of Software Engineering** describes areas a person can specialise in and which are hard to move into later.
 
-That is the entire subject, by the index. There is no separate practice set listed for it; what comes after is a choice of other subjects, which the index names, rather than more notes here.
+That is the entire subject. There is no separate practice set; after it you choose another subject to study.
 
 ## Check your understanding
 <!-- bite: 8b088072-0ea8-4b4c-bf82-87ba7eaeaad5 -->
@@ -77,7 +77,7 @@ Try each one before you open the answer.
 
 Done when you can summarise software engineering in your own words as the long-life teamwork around programming, and can name the four notes in order: what it is, the lifecycle, the roles, and the kinds.
 
-**Next:** [[software-engineering/01-what-software-engineering-is|What Software Engineering Is]]. That lesson makes the programming-versus-engineering distinction properly; this page only set out the map.
+**Next:** [[software-engineering/01-what-software-engineering-is|What Software Engineering Is]]. It explains the difference between programming and software engineering.
 
 ## Related
 <!-- bite: 2abb75e2-12d2-4b9e-90a7-a378e67578f1 -->
@@ -88,6 +88,6 @@ Done when you can summarise software engineering in your own words as the long-l
 ## About this lesson
 <!-- bite: a910cf5a-3d66-4435-8f50-06c7c2d65319 -->
 
-**Level:** introductory orientation. **Covers:** what the subject is about and its complete four-note route, as listed in the subject index. Orientation only; it teaches no first topic.
+**Level:** introductory. **Covers:** what the subject is about and its complete four-note route.
 
 **Sources:** the subject index, which describes the four short notes, their order, and their place as optional reading, and the first lesson's title and place at the head of the list.

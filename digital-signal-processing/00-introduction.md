@@ -9,18 +9,18 @@ id: 34621732-3b29-43bb-a097-1f06588cd8a0
 ## Before you start
 <!-- bite: aa4f2cfe-542b-4e99-95b1-2b6fed737e5f -->
 
-The subject index asks for some [[mathematics/03-geometry-trigonometry/index|trigonometry]], especially sine waves, and basic programming in [[languages/06-python/index|Python]]; complex numbers help for later notes. The first five notes are the core and should be read in order, with the later notes applying the core.
+You need some [[mathematics/03-geometry-trigonometry/index|trigonometry]], especially sine waves, and basic programming in [[languages/06-python/index|Python]]; complex numbers help for later notes. The first five notes are the core and should be read in order, with the later notes applying the core.
 
 1. say, in your own words, what a signal is and what processing it means once it has become numbers;
-2. name the two ideas the index calls the keys to the whole subject;
-3. describe the route from signals and sampling to practice, without treating this page as a lesson in any of it.
+2. name the two ideas that unlock the whole subject;
+3. describe the route from signals and sampling to practice.
 
 ## What digital signal processing is
 <!-- bite: 5db2c0d9-b00a-414c-a3ae-2acc6040c82b -->
 
-The index defines the subject as turning sound, radio waves and sensor readings into numbers, then using mathematics to clean, analyse or change them. A microphone signal measured thousands of times a second becomes a list of numbers; processing that list is what removes background noise, compresses sound for sending, and decodes what arrives. The same ideas run in music applications, noise-cancelling headphones, wireless links, medical scanners and the image-recognition layers of artificial intelligence models.
+Digital signal processing is turning sound, radio waves and sensor readings into numbers, then using mathematics to clean, analyse or change them. A microphone signal measured thousands of times a second becomes a list of numbers; processing that list is what removes background noise, compresses sound for sending, and decodes what arrives. The same ideas run in music applications, noise-cancelling headphones, wireless links, medical scanners and the image-recognition layers of artificial intelligence models.
 
-The index names two unlocking ideas: any signal can be described as a mix of simple waves at different frequencies, and convolution is how a sliding comparison acts as a filter.
+Two ideas unlock the whole subject: any signal can be described as a mix of simple waves at different frequencies, and convolution is how a sliding comparison acts as a filter.
 
 ## Think of it like this
 <!-- bite: e3beaf5c-89b4-4337-8547-9a26672d3da1 -->
@@ -32,9 +32,9 @@ Think of listening to a choir. The combined sound you hear is a mixture of indiv
 ## What you'll learn in this subject
 <!-- bite: 1ceba9f8-a95f-424f-9697-3fc70c808af5 -->
 
-The core five, read in order, are **Signals and Systems**, **Sampling and Aliasing**, **The Frequency Domain**, **The FFT**, and **Convolution and LTI Systems**. The FFT is the fast method for breaking a signal into its frequencies, and the last of the five is written in the index in full as convolution with linear time-invariant systems, kept here in the words of its title.
+The core five, read in order, are **Signals and Systems**, **Sampling and Aliasing**, **The Frequency Domain**, **The FFT**, and **Convolution and LTI Systems**. The FFT is the fast method for breaking a signal into its frequencies, and the last of the five is convolution with linear time-invariant systems.
 
-The applying notes that follow are **Spectral Analysis** for measuring frequencies in real recordings, **Digital Filters** for keeping some frequencies and removing others, **Modulation and SDR** for data carried on radio waves with software-defined radio, and **DSP in Practice** for tools and everyday uses. The index also lists practice exercises, solutions and projects after the nine notes.
+The applying notes that follow are **Spectral Analysis** for measuring frequencies in real recordings, **Digital Filters** for keeping some frequencies and removing others, **Modulation and SDR** for data carried on radio waves with software-defined radio, and **DSP in Practice** for tools and everyday uses. After the nine notes come practice exercises, solutions and projects.
 
 ## Check your understanding
 <!-- bite: 66d1da21-398d-4143-bf67-acf7ac6d66e1 -->
@@ -69,7 +69,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Frequencies. That description is one of the two ideas the index says unlock the whole subject; the other is convolution.
+   Frequencies. That description is one of the two ideas that unlock the whole subject; the other is convolution.
 
    </details>
 
@@ -78,7 +78,7 @@ Try each one before you open the answer.
 
 Done when you can summarise the subject in your own words as mathematics done on signals turned into numbers, and can name the five core lessons and the applying lessons that follow them.
 
-**Next:** [[digital-signal-processing/01-signals-and-systems|Signals and Systems]]. That lesson defines signal and system properly; this introduction only pointed at the whole subject.
+**Next:** [[digital-signal-processing/01-signals-and-systems|Signals and Systems]]. It defines what a signal and a system are.
 
 ## Related
 <!-- bite: b57d6d9d-a257-4a56-9499-48ebff982c72 -->
@@ -89,6 +89,6 @@ Done when you can summarise the subject in your own words as mathematics done on
 ## About this lesson
 <!-- bite: eba3e836-a172-4972-8766-f02774a76bbb -->
 
-**Level:** introductory orientation. **Covers:** what the subject is about, its two unlocking ideas as named in the index, and its route from core ideas to applying them. Orientation only; it teaches no first topic.
+**Level:** introductory. **Covers:** what the subject is about, its two unlocking ideas, and its route from core ideas to applying them.
 
 **Sources:** the subject index for the definition, prerequisites, route and practice material, and the first lesson's title and place at the head of the core.

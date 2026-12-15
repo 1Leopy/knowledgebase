@@ -50,7 +50,7 @@ Read in order. The first lesson sets the frame, the second is the main skill, an
 - **Dashboards and BI** — one agreed definition per number, and why most dashboards go unused.
 - **Communicating Analysis** — leading with the answer and turning findings into action.
 
-The index also lists practice exercises and solutions, projects, and interview preparation after the route. By the end you will turn a vague request into a decision-tied question, investigate a changed number, analyse movement and return over time, and present findings people act on.
+After the lessons come practice exercises with solutions, projects, and interview preparation. By the end you will turn a vague request into a decision-tied question, investigate a changed number, analyse movement and return over time, and present findings people act on.
 
 ## Check your understanding
 <!-- bite: adfd9321-c3c8-4348-ba67-760c5f6cfbf2 -->
@@ -58,7 +58,7 @@ The index also lists practice exercises and solutions, projects, and interview p
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="54a800a3" -->
-   An analyst produces an accurate figure, shows it to the team, and nothing changes as a result. How does this introduction judge that piece of work?
+   An analyst produces an accurate figure, shows it to the team, and nothing changes as a result. How should that piece of work be judged?
    - [x] It has not finished its job, because the deliverable is a decision
    - [ ] It is complete, because accuracy is the whole point of analysis
    - [ ] It belongs to data engineering, because a database produced the figure
@@ -106,4 +106,4 @@ This subject turns stored data into decisions: frame a question worth answering,
 ## About this lesson
 <!-- bite: 9f8ed7ec-8084-4358-b335-ed51e4a4354e -->
 
-**Level:** Beginner. **Covers:** orientation only — what this subject is about, its neighbours, and the route to dashboards and communication. Nothing is installed or run here. **Sources:** the Data Analysis index and lesson 01.
+**Level:** Beginner. **Covers:** what this subject is about, its neighbours, and the route to dashboards and communication. **Sources:** the Data Analysis index and lesson 01.

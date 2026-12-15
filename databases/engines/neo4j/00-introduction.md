@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what Neo4j is for, name the route
 ## About this lesson
 <!-- bite: 2148abe4-dbbd-4bdf-b1df-192f88b71c38 -->
 
-**Level:** Beginner. This introduction covers what Neo4j is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here, and this written-not-run subject claims no live behaviour from any server.
+**Level:** Beginner. **Covers:** what Neo4j is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

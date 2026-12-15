@@ -17,9 +17,7 @@ id: 1f0ce64f-fd44-44c8-af94-dd2dd3f7b8af
 ## What image processing is
 <!-- bite: dee04542-a7aa-4e5f-98c4-cdd4bad68cdf -->
 
-The subject index defines the field as using a computer to improve, measure and understand pictures. Its planned route begins with vision and the properties of images, turns a scene into pixels, then moves through geometric and algebraic processing, spatial filtering, black-and-white image analysis, segmentation, and describing lines and shapes, before representation, scene analysis, and the software and hardware used for the work.
-
-Nothing in this page should be mistaken for the lesson that will one day teach its topic.
+Image processing is using a computer to improve, measure and understand pictures. The planned lessons begin with vision and the properties of images, turn a scene into pixels, then move through geometric and algebraic processing, spatial filtering, black-and-white image analysis, segmentation, and describing lines and shapes, before representation, scene analysis, and the software and hardware used for the work.
 
 ## Think of it like this
 <!-- bite: d6b3a647-e2d4-48c7-b7e1-7693f138f6f5 -->
@@ -31,11 +29,11 @@ Think of a photo workshop with many ordinary tools. One tool brightens a dull pr
 ## What you'll learn in this subject
 <!-- bite: 2d134991-3176-4d56-b72a-3ab011ba2665 -->
 
-When the planned lessons are written, the index route runs as follows — every title below is planned and not yet written.
+Every lesson below is planned and not yet written. In order:
 
 It opens with **What Image Processing Is**, **The Psychophysics of Vision** and **Properties of Images**, then **Digitising Images**. Processing proper follows through **Geometric Processing**, **Algebraic Processing** and **Spatial Filtering**, and **Binary Image Analysis** on black-and-white images.
 
-Finding and understanding content comes next in the plan: **Segmentation** splits an image into objects and regions, **Describing Lines and Shapes** measures what was found, **Representation** stores boundaries, regions and descriptors, and **Scene Analysis** puts the pieces together. The planned route closes with **Image Processing Software and Hardware**, covering cameras, frame grabbers and image processing libraries as the index lists them.
+Finding and understanding content comes next in the plan: **Segmentation** splits an image into objects and regions, **Describing Lines and Shapes** measures what was found, **Representation** stores boundaries, regions and descriptors, and **Scene Analysis** puts the pieces together. The planned route closes with **Image Processing Software and Hardware**, covering cameras, frame grabbers and image processing libraries.
 
 ## Check your understanding
 <!-- bite: f793e349-bf2f-41de-850e-f7da646883c1 -->
@@ -43,7 +41,7 @@ Finding and understanding content comes next in the plan: **Segmentation** split
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="60cb30eb" -->
-   What does image processing do with pictures, in the subject index's definition?
+   What does image processing do with pictures?
 
    - [x] Improve, measure and understand them using a computer
    - [ ] Only display them on a screen
@@ -52,7 +50,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The first answer. The index's examples are sharpening a photo, finding the edges of a part, and counting cells on a slide.
+   The first answer. Examples are sharpening a photo, finding the edges of a part, and counting cells on a slide.
 
    </details>
 
@@ -61,7 +59,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: they are stubs. The index states that every lesson in the planned route is planned but not written yet and shows as coming soon, so this introduction orients you to a plan rather than to studyable lessons.
+   Model answer: every lesson is planned but not written yet, and shows as coming soon. There is a plan, but nothing to study yet.
 
    </details>
 
@@ -77,9 +75,9 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: fcd0d9db-ae57-4f76-b240-d447bc0795c9 -->
 
-Done when you can summarise image processing in your own words as improving, measuring and understanding pictures by acting on their numbers, and can say honestly that the route after this page is planned stub lessons, not written teaching.
+Done when you can summarise image processing in your own words as improving, measuring and understanding pictures by acting on their numbers, and can say that the lessons after this one are planned, not yet written.
 
-**Next:** [[image-processing/01-what-image-processing-is|What Image Processing Is]]. You are pointed there because it is the planned first lesson; at present it is a stub, and this introduction is the only written teaching page in the subject.
+**Next:** [[image-processing/01-what-image-processing-is|What Image Processing Is]]. It is still coming soon.
 
 ## Related
 <!-- bite: 242c893a-bfdd-4cf1-9a03-d02b72499aca -->
@@ -90,6 +88,6 @@ Done when you can summarise image processing in your own words as improving, mea
 ## About this lesson
 <!-- bite: 6eb01430-97df-4c31-a55c-174635f87037 -->
 
-**Level:** introductory orientation to a planned subject. **Covers:** what image processing is about, in the index's definition, and the full planned route through digitising, processing, segmentation, representation and scene analysis. Orientation only; it teaches no first topic.
+**Level:** introductory. **Covers:** what image processing is about, and the full planned route through digitising, processing, segmentation, representation and scene analysis.
 
 **Sources:** the subject index, which states that every lesson is planned but not written yet, lists the planned titles used here, and records that the subject was planned from the SSG 542 outline in the Old UNILAG Systems Engineering course guide. The first planned lesson is a stub, as its own page states.

@@ -9,7 +9,7 @@ id: 49b07415-8a51-4589-ab59-bef708fa5a81
 ## Before you start
 <!-- bite: 5d93fcf0-f056-4fd0-8458-221be583e988 -->
 
-You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them. You also need C itself. The C++ subject index is direct about this: read the C course first, because C++ only makes sense as a reaction to C, and every lesson here assumes you know what it is fixing. That course is [[languages/04-c/index|C]].
+You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them. You also need C itself. Read the C course first, because C++ only makes sense as a reaction to C, and every lesson here assumes you know what it is fixing. That course is [[languages/04-c/index|C]].
 
 After this lesson you will be able to:
 
@@ -101,4 +101,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 7179254f-51c2-4caa-b7fb-2e05d6e2c8d0 -->
 
-**Level:** Beginner to Intermediate. **Covers:** Orientation only: what C++ is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the C++ subject index and lesson 01.
+**Level:** Beginner to Intermediate. **Covers:** what C++ is, what it is for, and the route through this subject. **Sources:** the C++ subject index and lesson 01.

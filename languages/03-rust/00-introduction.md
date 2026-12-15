@@ -25,7 +25,7 @@ Read in order, and expect the early ownership lessons to take longer than the re
 
 Rust checks your code very strictly before it runs, so many bugs never reach your users.
 
-Rust is built on one bet: that the old choice between managing memory by hand and accepting a garbage collector was a false choice. Instead, ownership is part of the type system, so memory safety is checked before the program runs, with no garbage collector and no running cost paid for that check. The subject index notes a second result of the same rules: the rule that allows one writer or many readers, but never both together, makes data races impossible to write in ordinary safe code.
+Rust is built on one bet: that the old choice between managing memory by hand and accepting a garbage collector was a false choice. Instead, ownership is part of the type system, so memory safety is checked before the program runs, with no garbage collector and no running cost paid for that check. The same rules have a second result: the rule that allows one writer or many readers, but never both together, makes data races impossible to write in ordinary safe code.
 
 That shape suits systems software, tools where speed matters, embedded work, game engines and services where a pause, a crash or a memory bug is genuinely unacceptable. It is deliberately not the quickest way to prototype or to script. Lesson 01 is blunt about the price: a real learning curve, slow building on large projects, and designs that sometimes fight the ownership rules.
 
@@ -100,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 8e5869c4-e9aa-453a-b7a5-494a5265e472 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what Rust is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the Rust subject index and lesson 01.
+**Level:** Beginner. **Covers:** what Rust is, what it is for, and the route through this subject. **Sources:** the Rust subject index and lesson 01.

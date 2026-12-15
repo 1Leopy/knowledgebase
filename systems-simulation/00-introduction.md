@@ -9,7 +9,7 @@ id: 826aae60-3c5a-4a54-97ed-26370d4a6c13
 ## Before you start
 <!-- bite: 61c0c3d4-e2ae-4801-b2b9-85c2f3afb772 -->
 
-No background is needed beyond school mathematics and basic probability, according to the index. If probability feels rusty, [[mathematics/05-probability-statistics/index|probability and statistics]] is the other-subject refresh to use first. Lesson 01 itself needs no background.
+No background is needed beyond school mathematics and basic probability. If probability feels rusty, [[mathematics/05-probability-statistics/index|probability and statistics]] is the place to refresh it first. Lesson 01 itself needs no background.
 
 1. say what a system, a model and a simulation are, in plain words;
 2. name the broad parts of the route in order;
@@ -46,7 +46,7 @@ The route has nine parts, followed by exam support. Read it in order.
 - **Verification, validation and output** — checking the model was built right and is the right model, the limits of its validity, and reading random output with replications and confidence intervals.
 - **Arena and continuous systems** — building and running models in Arena, other simulation languages, animating models, and simulating systems that change smoothly.
 
-The index lists checkpoint papers after the queue, first-language and data/checking parts, plus a question bank and mock exams. Use those after the lessons they cover, not instead of them.
+Checkpoint papers come after the queue, first-language and data/checking parts, and there is a question bank and mock exams. Use them after the lessons they cover, not instead of them.
 
 By the end you should be able to plan a study, simulate queues, make and test random numbers, build discrete-event models, choose input distributions, and check a model honestly.
 
@@ -103,5 +103,5 @@ Done when you can summarise this subject in your own words: what a system, a mod
 ## About this lesson
 <!-- bite: 32da75bf-70fc-455d-9d80-f8152c67ed90 -->
 
-- **Level:** orientation only. It covers what systems simulation is, the nine-part route, and where the checkpoint and bank stops sit; it builds no model and works no example.
+- **Level:** Beginner. It covers what systems simulation is, the nine-part route, and where the checkpoint and bank stops sit.
 - **Sources:** the [[systems-simulation/index|subject index]] and lesson 01. Read this first, then lesson 01.

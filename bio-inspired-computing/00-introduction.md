@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What bio-inspired computing is
 <!-- bite: 6a1a5e0e-5aaa-4956-ae11-79d107ffcea3 -->
 
-The subject index puts the definition in one sentence: building algorithms by copying how living things solve problems. It names four sources in that sentence — evolution, swarms, brains and bodies — and the planned route follows those names. In short: living problem-solving first, computer method second.
+In one sentence: bio-inspired computing is building algorithms by copying how living things solve problems. Those living things are four: evolution, swarms, brains and bodies, and the planned lessons follow them in turn. In short: living problem-solving first, computer method second.
 
 The route then widens the definition in stages. Embodiment asks why intelligence might depend on having a body in a world. Biological neural networks turn to real neurons, synapses and how they learn. Two later lessons are planned around models, one in computational neuroscience and one in cognitive neuroscience, covering models of neurons and circuits, and models of perception, memory and decision. The final planned lesson turns to biological computation in bioinformatics, computing with and about living molecules.
 
@@ -61,7 +61,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Bio-inspired computing. The index definition is building algorithms by copying how living things solve problems, and it names swarms as one source.
+   Bio-inspired computing. It is building algorithms by copying how living things solve problems, and swarms are one of its four sources.
 
    </details>
 
@@ -79,7 +79,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -88,7 +88,7 @@ Try each one before you open the answer.
 
 Done when you can summarise, in your own words, what bio-inspired computing is, name the six planned steps in order, and state honestly that those lessons are stubs for now rather than finished material.
 
-**Next:** [[bio-inspired-computing/01-what-bio-inspired-computing-is|01 — What Bio-Inspired Computing Is]] — because the framing idea and the map of methods come first in the planned route, even though that lesson is presently a stub showing the intent.
+**Next:** [[bio-inspired-computing/01-what-bio-inspired-computing-is|01 — What Bio-Inspired Computing Is]] — what the field is and the main families of methods. That lesson is still coming soon.
 
 ## Related
 <!-- bite: aa556b4c-c3a0-4ca9-82ba-64385dc26ff7 -->
@@ -99,4 +99,4 @@ Done when you can summarise, in your own words, what bio-inspired computing is, 
 ## About this lesson
 <!-- bite: 7bfee651-98f8-4736-8635-b78e7a10ced9 -->
 
-**Level:** Beginner orientation. **Covers:** what bio-inspired computing is, the planned six-lesson route, its stub status, and what to read first. It teaches no first topic and builds nothing. **Sources:** the Bio-Inspired Computing subject index, planned on 2026-12-05 from the SSG 438 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what bio-inspired computing is, the planned six-lesson route, its stub status, and what to read first. **Sources:** the Bio-Inspired Computing subject index, planned on 2026-12-05 from the SSG 438 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

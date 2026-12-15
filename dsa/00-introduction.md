@@ -18,7 +18,7 @@ After this lesson you will be able to:
 - say what you will have done by the end: pick the right container for a job, estimate how code slows down, and solve practice problems with a repeatable process;
 - say what to have ready before lesson 01: nothing to install here, and only the short-program reading above.
 
-Read in the index order. Measuring cost comes first, because everything after it uses that language. Short question banks sit beside many lessons in this subject. They are practice for after a lesson, not lessons in the route, so the route below names no question bank.
+Read the lessons in order. Measuring cost comes first, because everything after it uses that language. Short question banks sit beside many lessons in this subject. They are practice for after a lesson, not lessons in their own right.
 
 ## What data structures and algorithms are
 <!-- bite: 6cffa279-14dc-4e54-9b23-f99d5d8b0c1d -->
@@ -39,7 +39,7 @@ Neither way is best at everything. Each way of organising is good at some jobs a
 ## What you'll learn in this subject
 <!-- bite: 9391eac0-945e-4483-a8e0-1589c0d727ee -->
 
-The route follows the index reading order:
+The lessons, in order:
 
 - **Measuring how fast code is:** **Loops and What They Cost**; **Growth and Asymptotic Notation**, the shorthand for how code slows down.
 - **The basic containers:** **Arrays**; **Dynamic Arrays**; **Hash Maps & Hash Sets**; **Linked Lists**; **Stacks and Queues**.
@@ -102,4 +102,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 5373e9cd-aacf-43e8-a207-94fec7e39c7c -->
 
-**Level:** Beginner. **Covers:** Orientation only: what data structures and algorithms are, what they are for, and the route through this subject in index reading order. Nothing is installed and no problem is solved here. The question banks interleaved through the index are practice companions to lessons, never the hand-off target. One route title, Sparse Matrices, is marked planned from the index. **Sources:** the data structures and algorithms subject index and its first real lesson, Loops and What They Cost.
+**Level:** Beginner. **Covers:** what data structures and algorithms are, what they are for, and the route through this subject in order. **Sources:** the data structures and algorithms subject index and its first real lesson, Loops and What They Cost.

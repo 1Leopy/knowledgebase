@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What facility planning is
 <!-- bite: 2e6987f5-6789-47f2-bfd4-9da2ca7aa444 -->
 
-The subject index defines facility planning as deciding where a factory, warehouse or office should be, and how its machines, people and paths should be laid out inside. Two levels are named there: the outer decision of where, and the inner decision of how things stand and move inside.
+Facility planning is deciding where a factory, warehouse or office should be, and how its machines, people and paths should be laid out inside. It works at two levels: the outer decision of where, and the inner decision of how things stand and move inside.
 
 The planned opening lesson presents location, layout and material handling as three parts that fit together. Layout follows with its types and the principles of a good layout. Material handling systems design then takes up moving materials through a facility and choosing the equipment. Only after those come methods for producing a layout: analytical procedures solved by hand, using from-to charts and relationship charts, and computerised approaches.
 
@@ -42,7 +42,7 @@ Read the list as a map of intent, not as finished teaching.
 2. **Facility Layout** (planned) — the layout types and the principles of a good layout.
 3. **Material Handling Systems Design** (planned) — moving materials through a facility, and choosing the equipment.
 4. **Analytical Layout Procedures** (planned) — from-to charts, relationship charts and solving a layout by hand.
-5. **Computerised Layout Approaches** (planned) — the named computer methods in the index and other computer methods for layout.
+5. **Computerised Layout Approaches** (planned) — named computer methods for laying out a facility.
 
 Done properly, that route takes you from framing the decision, through types and principles, to hand methods and then computer methods. Until the stubs are written, treat each step as a planned destination rather than a lesson you can study today.
 
@@ -60,7 +60,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Facility planning. The index definition joins the where decision to the layout of machines, people and paths inside.
+   Facility planning. It joins the where decision to the layout of machines, people and paths inside.
 
    </details>
 
@@ -78,7 +78,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -98,4 +98,4 @@ Done when you can summarise, in your own words, what facility planning decides, 
 ## About this lesson
 <!-- bite: 1ce33d77-3179-4265-85ad-d562c10bc7c6 -->
 
-**Level:** Beginner orientation. **Covers:** what facility planning decides, the planned five-lesson route, its stub status, and what to read first. It teaches no first topic and designs no layout. **Sources:** the Facility Planning subject index, planned on 2026-12-05 from the SSG 525 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what facility planning decides, the planned five-lesson route, its stub status, and what to read first. **Sources:** the Facility Planning subject index, planned on 2026-12-05 from the SSG 525 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

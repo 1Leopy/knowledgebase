@@ -86,7 +86,7 @@ Try each one before you open the answer.
 
 **Done when** you can summarise this subject in your own words: what a frontend is, the three languages under every page, and the core route in order.
 
-**Next:** [[frontend/01-foundations/00-your-first-web-page|Your First Web Page]] is the first core lesson by the index. Its name begins with a zero inside the foundations section, and this root introduction still comes before it.
+**Next:** [[frontend/01-foundations/00-your-first-web-page|Your First Web Page]] is the first core lesson.
 
 ## Related
 <!-- bite: 48f5a27f-c60b-46a6-9d3c-fa717f7f702c -->
@@ -97,4 +97,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: a25f279c-1eb2-4ffd-abcb-574b5275b921 -->
 
-**Level:** beginner orientation for the core subject. **Covers:** what a frontend is, the three languages beneath it, the core route, and the framework subjects beneath the core. It builds no page, installs nothing, and teaches no first topic. **Sources:** the [[frontend/index|subject index]] for the definition and route, and [[frontend/01-foundations/00-your-first-web-page|Your First Web Page]] for the opening lesson it hands you to.
+**Level:** beginner for the core subject. **Covers:** what a frontend is, the three languages beneath it, the core route, and the framework subjects beneath the core. **Sources:** the [[frontend/index|subject index]] for the definition and route, and [[frontend/01-foundations/00-your-first-web-page|Your First Web Page]] for the opening lesson it hands you to.

@@ -91,5 +91,5 @@ Done when you can summarise this subject in your own words: what a package name 
 ## About this lesson
 <!-- bite: 67685bd7-85fb-4fe0-a670-d74cdee2855d -->
 
-- **Level:** intermediate orientation. It covers what npm is, the settings layer this subject teaches, and the route; it installs nothing.
+- **Level:** intermediate. It covers what npm is, the settings layer this subject teaches, and the route.
 - **Sources:** the [[tools/npm/index|npm subject index]] and lesson 01. Read this first, then lesson 01.

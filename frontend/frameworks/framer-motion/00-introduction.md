@@ -16,8 +16,6 @@ The next lesson, 01 — Installing and Setting Up Motion, is planned around inst
 - say what you will build: animated React components in a real project;
 - know what to ready before lesson 01.
 
-Read the Framer Motion subject index if you want the full lesson list in advance.
-
 ## What Framer Motion is
 <!-- bite: 30deab87-a8b3-42c3-a4c8-b8488063425e -->
 
@@ -25,21 +23,21 @@ Framer Motion is a declarative animation library built for React: animation expr
 
 It exists because animation tied by hand to component changes is easy to get out of sync: a component appears, changes state or leaves the page, and the movement that should match each moment has to be remembered and triggered separately. Describing the poses alongside the component keeps the animation and the state telling the same story.
 
-It sits on top of React in the browser, and in a Next.js project it belongs on the client side — lesson 01 plans for client components for exactly that reason. It is chosen for component-driven animation inside React: entrances, exits, gestures, layout changes and scroll-linked movement expressed declaratively. The index contrasts it with [[frontend/frameworks/gsap/index|GSAP]], the imperative alternative that is stronger for timeline, scroll-scrubbing and path work.
+It sits on top of React in the browser, and in a Next.js project it belongs on the client side — lesson 01 plans for client components for exactly that reason. It is chosen for component-driven animation inside React: entrances, exits, gestures, layout changes and scroll-linked movement expressed declaratively. Compare it with [[frontend/frameworks/gsap/index|GSAP]], the imperative alternative that is stronger for timeline, scroll-scrubbing and path work.
 
 ## Think of it like this
 <!-- bite: d1be933e-19f2-49c6-9136-1c06df14ef5b -->
 
 Think of the difference between telling a dancer the poses — standing here, then there, then gone — and pulling the dancer's arms through every movement yourself. Framer Motion is the first way: you describe the starting pose, the ending pose and the exit, and the library works out the movement in between.
 
-That is the declarative idea the subject index stresses: animation expressed as props that stay in sync with component state, rather than as imperative calls you must remember to fire at the right moment.
+That is the declarative idea: animation expressed as props that stay in sync with component state, rather than as imperative calls you must remember to fire at the right moment.
 
 **Where the analogy stops working.** A dancer tires and can improvise. The library does exactly what the described poses and timing say, every render, and if the description is wrong it will faithfully animate the wrong thing.
 
 ## What you'll learn in this subject
 <!-- bite: 3fbd29b4-b6db-4a68-9c1e-d0a84f4616f4 -->
 
-The route, taken from the subject index, is ten lessons:
+There are ten lessons, in order:
 
 - **01 — Installing and Setting Up Motion:** installing `motion` in a Vite and a Next.js project, the import paths after the rename, client components, and a first animation that proves it works. Still a stub.
 - **02 — Intro:** the `motion` component, the Motion rebrand, and declarative versus imperative animation.
@@ -60,7 +58,7 @@ By the end you will be able to add component-driven animation to a React app and
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="98d8da50" -->
-   What makes Framer Motion declarative, in the index's terms?
+   What makes Framer Motion declarative?
 
    - [x] Animation is expressed as props that stay in sync with component state
    - [ ] Animation is triggered only by imperative calls made by hand
@@ -73,11 +71,11 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: open id="51f9ddf4" -->
-   In your own words, when would you reach for Framer Motion instead of the imperative alternative named in the index?
+   In your own words, when would you reach for Framer Motion instead of the imperative alternative, GSAP?
 
    <details><summary>Answer</summary>
 
-   For component-driven animation inside React — entrances, exits, gestures and layout changes described alongside the component. The index names GSAP as the stronger choice for timeline sequencing, scroll-scrubbing and path-based work.
+   For component-driven animation inside React — entrances, exits, gestures and layout changes described alongside the component. GSAP is the stronger choice for timeline sequencing, scroll-scrubbing and path-based work.
 
    </details>
 
@@ -107,4 +105,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 7785d30e-a9d2-478f-917e-1545ad8eceab -->
 
-**Level:** beginner orientation. **Covers:** what Framer Motion is, why its declarative style fits React, and the route through this subject only — it installs nothing and animates nothing. **Sources:** the [[frontend/frameworks/framer-motion/index|Framer Motion subject index]] for the definition and lesson route, and the planned 01 stub for what to ready before it.
+**Level:** beginner. **Covers:** what Framer Motion is, why its declarative style fits React, and the route through this subject only. **Sources:** the [[frontend/frameworks/framer-motion/index|Framer Motion subject index]] for the definition and lesson route, and the planned 01 stub for what to ready before it.

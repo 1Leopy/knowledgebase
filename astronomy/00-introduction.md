@@ -9,7 +9,7 @@ id: e0cb0c51-fc53-4fe6-bf29-cca1a7c082de
 ## Before you start
 <!-- bite: 9523e134-c52b-4077-80d2-27e3823c8b77 -->
 
-No background is needed. The subject index says this course needs no physics background, stands on its own, and should be read in order. Interest in the night sky is enough to start; formal equipment is not, and the index's own later lesson advises beginning without buying a telescope first.
+No background is needed: no physics, and no other subject first. Read the lessons in order. Interest in the night sky is enough to start; you do not need equipment, and a later lesson advises beginning without buying a telescope first.
 
 1. say, in your own words, why astronomy works by observing rather than by experimenting on its subject;
 2. describe the outward route of the subject, from the moving sky to stars, planets, gravity, the universe and spaceflight;
@@ -17,7 +17,7 @@ No background is needed. The subject index says this course needs no physics bac
 ## What astronomy is
 <!-- bite: 0320162e-c3a3-40e7-b61f-ab638ec28c27 -->
 
-The index defines astronomy as the science of everything beyond Earth, and gives its central fact: astronomers cannot visit stars or run experiments on them, so almost everything known comes from studying light that reaches us, which also means looking further away means seeing further back in time. The course covers the sky, light and instruments, stars, planets, gravity, cosmology, spaceflight, an honest treatment of astrology, and getting started in the subject yourself.
+Astronomy is the science of everything beyond Earth. Its central fact: astronomers cannot visit stars or run experiments on them, so almost everything known comes from studying light that reaches us, which also means looking further away means seeing further back in time. The course covers the sky, light and instruments, stars, planets, gravity, cosmology, spaceflight, an honest treatment of astrology, and getting started in the subject yourself.
 
 ## Think of it like this
 <!-- bite: e3159349-2f98-468e-8e83-9288d8cc2309 -->
@@ -75,7 +75,7 @@ Try each one before you open the answer.
 
 Done when you can summarise astronomy in your own words as learning about everything beyond Earth from arriving light, and can name the route from the moving sky outward to spaceflight and getting started yourself.
 
-**Next:** [[astronomy/01-what-astronomy-is|What Astronomy Is]]. That lesson teaches the subject's foundations; this introduction only sketched the journey.
+**Next:** [[astronomy/01-what-astronomy-is|What Astronomy Is]]. It starts with what astronomers study and how they know it.
 
 ## Related
 <!-- bite: 3c223f7e-2f7b-4c2e-b3aa-b39fe64941cd -->
@@ -86,6 +86,6 @@ Done when you can summarise astronomy in your own words as learning about everyt
 ## About this lesson
 <!-- bite: d6d8b3e1-14e7-48c3-8a80-a043ef6c8713 -->
 
-**Level:** introductory orientation, for a reader with no physics background. **Covers:** what the subject is about and its ten-lesson route outward from Earth to the universe and back to doing astronomy yourself. Orientation only; it teaches no first topic.
+**Level:** introductory, for a reader with no physics background. **Covers:** what the subject is about and its ten-lesson route outward from Earth to the universe and back to doing astronomy yourself.
 
 **Sources:** the subject index for the definition, the no-background starting point, the route and the honest treatment of astrology, and the first lesson's title and place in the list.

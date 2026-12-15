@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What reliability engineering is
 <!-- bite: 74487e78-22df-46a9-874a-25efb28f9a74 -->
 
-The subject index defines reliability engineering as predicting and improving how long a system works before it fails, and how quickly it can be repaired when it does. The planned opening lesson takes up what reliability and maintainability mean and why they are measured — the two-word foundation for the whole route.
+Reliability engineering is predicting and improving how long a system works before it fails, and how quickly it can be repaired when it does. The planned opening lesson takes up what reliability and maintainability mean and why they are measured, the foundation for everything after.
 
 Deterministic reliability follows — reliability from the physics of stress and strength. The Arrhenius model covers temperature speeding failure and accelerated life testing, and screening covers burn-in tests removing weak parts before they ship. Life distribution measurements estimate failure from test and field data. Two lessons divide systems by repair: never repaired, or maintained with availability and repair rates. Maintenance management and evaluation methods close the route.
 
@@ -62,7 +62,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Reliability engineering. The index definition joins predicting how long a system works before it fails to how quickly it can be repaired.
+   Reliability engineering. It joins predicting how long a system works before it fails to how quickly it can be repaired.
 
    </details>
 
@@ -80,7 +80,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -100,4 +100,4 @@ Done when you can summarise, in your own words, the double aim of this subject, 
 ## About this lesson
 <!-- bite: 74dff03d-ef98-4f1e-9712-6d5970f2eea7 -->
 
-**Level:** Beginner orientation. **Covers:** what reliability engineering is, the planned nine-lesson route, its stub status, and what to read first. It teaches no first topic and measures no system. **Sources:** the Reliability Engineering subject index, planned on 2026-12-05 from the SSG 549 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what reliability engineering is, the planned nine-lesson route, its stub status, and what to read first. **Sources:** the Reliability Engineering subject index, planned on 2026-12-05 from the SSG 549 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

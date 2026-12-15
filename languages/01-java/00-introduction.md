@@ -27,7 +27,7 @@ The trade is deliberate verbosity for readability at scale: explicit types slow 
 
 One honesty distinction runs through the subject. Project-grounded notes are distilled from two things actually built during SIWES @ IT Consortium: a Spring Boot payment sandbox, direct-debit-sandbox-java, and a high-throughput CSV to MySQL pipeline over RabbitMQ, record-id-generator-java. They carry a Source line and real code, and the full project-embedded originals, with debugging narratives this domain trims, still live under record-id-generator-java/learning/ and direct-debit-sandbox-java/learning/.
 
-Reference notes fill the [roadmap.sh Java](https://roadmap.sh/java) topics the projects never exercised, such as generics, collections, GC internals, testing, ORM and virtual threads. They are marked [reference — not yet exercised] where honest, and tied to project code wherever the link is genuine rather than forced. Reading about them is not having reps; the index points to the concurrency exercises for where that distinction bites.
+Reference notes fill the [roadmap.sh Java](https://roadmap.sh/java) topics the projects never exercised, such as generics, collections, GC internals, testing, ORM and virtual threads. They are marked [reference — not yet exercised] where honest, and tied to project code wherever the link is genuine rather than forced. Reading about them is not having reps; the concurrency exercises are where that distinction bites.
 
 ## Think of it like this
 <!-- bite: 3487df44-a060-4454-9843-b9f8ee4e99ef -->
@@ -42,7 +42,7 @@ Where the analogy stops working is that the JVM does more than read the page alo
 The reading order runs through six themed sections, from the language itself, to how it runs, to the tooling around it, then persistence, web and API material, and finally applied systems.
 
 1. **01 — Language:** beginner to fluent, from fundamentals and object-oriented programming through generics, collections, functional programming, exceptions, modern Java and core APIs.
-2. **02 — JVM and concurrency:** how Java runs, including internals, threads and the memory model, virtual threads, and unsolved exercises. The index calls this the key section for a low-latency or systems target.
+2. **02 — JVM and concurrency:** how Java runs, including internals, threads and the memory model, virtual threads, and unsolved exercises. This is the key section for a low-latency or systems target.
 3. **03 — Tooling:** building, wiring, testing and observing, covering build tools, dependency injection, Lombok and builders, testing, and logging.
 4. **04 — Persistence:** JDBC and data modelling, then ORM work with JPA and Hibernate.
 5. **05 — Web and API:** moved, not duplicated, to the backend frameworks subject, because the language subject teaches the language and the frameworks subject teaches frameworks built on it. A signpost remains.
@@ -64,7 +64,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Project-grounded. The subject index reserves reference marking for topics the two projects never exercised.
+   Project-grounded. Reference marking is kept for topics the two projects never exercised.
 
    </details>
 
@@ -78,7 +78,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: open id="227966b5" -->
-   In your own words, what does the index mean when it warns that reading reference notes is not the same as having reps?
+   In your own words, what does it mean that reading reference notes is not the same as having reps?
 
    <details><summary>Answer</summary>
 
@@ -102,4 +102,4 @@ Done when you can summarise, in your own words, what Java and the JVM are for, n
 ## About this lesson
 <!-- bite: 4a701dd5-e879-4dd8-a6c4-41afb42d08fa -->
 
-**Level:** Beginner to advanced orientation. **Covers:** what Java and the JVM are for, the six-section route, and the project-grounded versus reference distinction. It teaches no syntax and sets nothing up. **Sources:** the Java subject index, and Fundamentals for the typed, compiled and portable description.
+**Level:** Beginner to advanced. **Covers:** what Java and the JVM are for, the six-section route, and the project-grounded versus reference distinction. **Sources:** the Java subject index, and Fundamentals for the typed, compiled and portable description.

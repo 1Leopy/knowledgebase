@@ -11,7 +11,7 @@ id: 2842fe5d-d8f4-4d27-a29c-cb8f46d60618
 
 The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Qt, is planned around the language and tools Qt needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
-The subject index pitches this as intermediate moving to advanced work. It offers two working languages — C++ as the home ground, and Python through bindings it describes as first-class, an official one and a third-party one. Which of those you bring matters for what lesson 01 will ask you to ready, so settle that choice from the index before you arrive there.
+This is intermediate moving to advanced work. Qt has two working languages — C++ as the home ground, and Python through first-class bindings, an official one and a third-party one. Lesson 01 sets up whichever you choose, so decide which you will use before you get there.
 
 - say what Qt is for, in your own words;
 - name the route through this subject, from setting up to shipping;
@@ -21,9 +21,9 @@ The subject index pitches this as intermediate moving to advanced work. It offer
 ## What Qt is
 <!-- bite: 2b4fe8ea-7e93-4aac-9edf-dc632a024c7e -->
 
-Qt sits on the desktop core — display half and logic half on the user's computer — with the toolkit supplying real native widgets: the platform's own controls, with their accessibility and feel, rather than a web page or a custom drawing. That is the axis the frameworks index uses to separate Qt from the web-renderer approaches.
+Qt sits on the desktop core — display half and logic half on the user's computer — with the toolkit supplying real native widgets: the platform's own controls, with their accessibility and feel, rather than a web page or a custom drawing. That is what separates Qt from the web-renderer approaches.
 
-The index describes two interface models. The classic control model suits tool-shaped, information-dense applications; the declarative model it names as `QML` suits animated, touch-friendly and embedded interfaces. Its signals and slots are called the index's most-copied idea: a decoupled, type-checked observer pattern predating most web reinventions. Qt is also more than an interface toolkit — broader facilities for networking, threads, data and testing make it closer to a platform.
+Qt has two interface models. The classic control model suits tool-shaped, information-dense applications; the declarative model, `QML`, suits animated, touch-friendly and embedded interfaces. Its signals and slots are its most-copied idea: a decoupled, type-checked observer pattern predating most web reinventions. Qt is also more than an interface toolkit — broader facilities for networking, threads, data and testing make it closer to a platform.
 
 When is Qt chosen? For mature, information-dense tools; for industrial and embedded control screens where a bundled browser is not an option; and for Python developers wanting a genuinely native app. Honest warnings: a smaller ecosystem than the web approaches, and licensing that needs attention before you build a product — the free form carries obligations around relinking, the commercial form removes them.
 
@@ -41,7 +41,7 @@ That is Qt's signals and slots: one part announces something happened, intereste
 
 This subject builds one real app from the first lesson to the last: **Mama Put Till**, the counter app for the roadside food seller whose backend the backend frameworks build. It takes orders with no internet, prints receipts, shows the kitchen new orders live, and syncs to the Mama Put API — its application programming interface, the service the till talks to — when the connection comes back. Every desktop framework builds it in the same order, so they compare.
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Getting set up, then the first window:** installing and setting up; your first Qt app and one click's journey from mouse to code; windows and layout; input and shortcuts; menus and the tray; structuring the app.
 - **The till's insides:** state and data flow; the app's split and messages across it; local data; settings and files; talking to the Mama Put service; offline orders, conflicts and retries.
@@ -49,7 +49,7 @@ The route, taken from the subject index, is:
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index.
+Most of those lessons are still coming soon.
 
 ## Check your understanding
 <!-- bite: fae4554c-788b-4ee9-af2b-81277766e131 -->
@@ -79,7 +79,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: gap id="b341721f" answers="before" -->
-   The subject index advises checking Qt's licence ___ building a product on it, not after.
+   Check Qt's licence ___ building a product on it, not after.
 
    <details><summary>Answer</summary>
 
@@ -104,4 +104,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 2bcf9943-d40e-4273-b193-1a468949c00a -->
 
-**Level:** intermediate to advanced orientation. **Covers:** what Qt is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[desktop/frameworks/qt/index|Qt subject index]] for the definition and lesson route, its source line citing the Qt documentation, and the planned 01 stub for what to ready before it. Most lessons on that route are still stubs.
+**Level:** intermediate to advanced. **Covers:** what Qt is, why it exists, and the route through this subject only. **Sources:** the [[desktop/frameworks/qt/index|Qt subject index]] for the definition and lesson route, its source line citing the Qt documentation, and the planned 01 stub for what to ready before it. Most lessons on that route are still stubs.

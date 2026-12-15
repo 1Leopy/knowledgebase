@@ -35,7 +35,7 @@ Think of the difference between renting a market stall you can fix overnight and
 ## What you'll learn in this subject
 <!-- bite: 601491df-e9d7-4c10-bc70-f48d67c08eb8 -->
 
-The core route falls into five parts. Read it as a planned route, honestly: lesson 01 is written, and lessons 02 onward are stubs marked as coming soon in the index.
+The core route falls into five parts. Lesson 01 is written; lessons 02 onward are still coming soon.
 
 - **How a Desktop App Works**: what differs from the web and how an app starts and responds.
 - **The Apps Insides**: separate parts talking to each other, local files and data, settings, working offline, and reaching a server.
@@ -67,16 +67,16 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Planned. Lesson 01 is written. The later core lessons are stubs marked as coming soon in the index, so follow the route as a plan.
+   Planned. Lesson 01 is written. The later core lessons are still coming soon.
 
    </details>
 
 3. <!-- q: open id="eab15c0f" -->
-   In your own words, what sits beneath this core subject, and why does this introduction leave it alone?
+   In your own words, what sits beneath this core subject, and why is it taught separately?
 
    <details><summary>Answer</summary>
 
-   Model answer: five framework subjects sit beneath the core, each with its own introduction. This introduction routes only the core ideas above them, so the framework introductions are not duplicated here.
+   Model answer: five framework subjects sit beneath the core, each with its own introduction. The core teaches the shared ideas once; each framework subject then shows how its tool does them.
 
    </details>
 
@@ -96,4 +96,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: b2972271-dbdd-43dd-9703-8aac2b2aa499 -->
 
-**Level:** orientation for readers who already have some web experience. **Covers:** what desktop development is, the five-part core route, and the stub honesty around it. It builds and installs nothing and teaches no first topic. The framework subjects beneath the core are mentioned only to say they exist. **Sources:** the [[desktop/index|subject index]] for the definition, route and stub marks, and [[desktop/01-what-desktop-development-is|01 — What Desktop Development Is]] for the opening distinction.
+**Level:** for readers who already have some web experience. **Covers:** what desktop development is, the five-part core route, and the stub honesty around it. The framework subjects beneath the core are mentioned only to say they exist. **Sources:** the [[desktop/index|subject index]] for the definition, route and stub marks, and [[desktop/01-what-desktop-development-is|01 — What Desktop Development Is]] for the opening distinction.

@@ -9,7 +9,7 @@ id: 043bf18a-056c-4c7d-8e23-af0f37cddca3
 ## Before you start
 <!-- bite: 2b199231-5491-45eb-abbe-1d90a767d740 -->
 
-You need solid programming first, and some knowledge of data structures, trees especially. [[dsa/index|Data Structures and Algorithms]] teaches the structures this subject builds on. [[theory-of-computation/index|Theory of Computation]] explains why compilers are built in these steps, but the index does not require it before you start.
+You need solid programming first, and some knowledge of data structures, trees especially. [[dsa/index|Data Structures and Algorithms]] teaches the structures this subject builds on. [[theory-of-computation/index|Theory of Computation]] explains why compilers are built in these steps, but you do not need it before you start.
 
 After this lesson you will be able to:
 
@@ -41,7 +41,7 @@ No one worker has to understand the whole job. Each step passes a tidier result 
 ## What you'll learn in this subject
 <!-- bite: 57c56864-b748-41d8-bbae-094a9c28ef01 -->
 
-The route follows the index in three groups:
+The lessons fall into three groups:
 
 - **The front end: understanding your code:** **What a Compiler Is**; **Lexical Analysis**, splitting text into words; **Parsing**, building a tree from the grammar; **ASTs and Semantic Analysis**, working out what each name refers to; **Type Systems and Checking**, checking that values are used correctly.
 - **The back end: producing instructions:** **Intermediate Representations**, the simpler in-between form; **Optimisation**, making code faster without changing what it does; **Code Generation**, choosing processor instructions and deciding where values live; **Linking and Loading**, joining compiled pieces into one program.
@@ -100,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 23f2bf87-93c7-417e-8bcc-c905641dfc7d -->
 
-**Level:** Beginner to Intermediate. **Covers:** Orientation only: what a compiler is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the compilers subject index and its first lesson, What a Compiler Is.
+**Level:** Beginner to Intermediate. **Covers:** what a compiler is, what it is for, and the route through this subject. **Sources:** the compilers subject index and its first lesson, What a Compiler Is.

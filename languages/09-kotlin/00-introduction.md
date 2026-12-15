@@ -25,7 +25,7 @@ This short introduction says what it is for, why this subject is shorter than th
 
 Kotlin was built by JetBrains as a language on the JVM. Google made it Android's official language in 2017 and Kotlin-first in 2019. It runs everywhere Java runs and can call Java, while Java can call Kotlin, in the same project. That is why a team could adopt it gradually instead of rewriting everything at once.
 
-The design aim is concise, null-safe code without giving up Java's ecosystem. The subject index describes the pattern as a series of inverted defaults: classes are closed unless opened, a value is non-null unless you say it might be missing, properties replace much of the older getter and setter ceremony, choices return values as expressions, and background work is expressed with coroutines rather than raw thread handling.
+The design aim is concise, null-safe code without giving up Java's ecosystem. The pattern is a series of inverted defaults: classes are closed unless opened, a value is non-null unless you say it might be missing, properties replace much of the older getter and setter ceremony, choices return values as expressions, and background work is expressed with coroutines rather than raw thread handling.
 
 Being honest about the limits helps. Kotlin is still on the JVM, so startup, memory use and clean-up pauses belong to that world. Null safety also stops at the Java boundary, because Kotlin cannot prove what older Java code will hand back. The subject is deliberately short for that reason: the Java subject already covers the shared platform, and these eight Kotlin lessons cover what Kotlin adds.
 
@@ -39,7 +39,7 @@ Where the analogy stops working is that a nicer set of labels does not change th
 ## What you'll learn in this subject
 <!-- bite: a985ac56-9b56-467b-9dd0-51df65988dd8 -->
 
-This subject has eight lessons. Lessons two and five carry the most weight. Lesson two is the missing-value safety Kotlin is known for. Lesson five, on background work, is the lesson the index calls the most important note here and the one that takes longest to learn properly.
+This subject has eight lessons. Lessons two and five carry the most weight. Lesson two is the missing-value safety Kotlin is known for. Lesson five, on background work, is the most important lesson here and the one that takes longest to learn properly.
 
 1. Why Kotlin exists, what transfers from Java, and the toolchain questions.
 2. Missing values in the type system, and the hole where Java code crosses the boundary.
@@ -104,4 +104,4 @@ Done when you can summarise, in your own words, what Kotlin is for, what it keep
 ## About this lesson
 <!-- bite: f6716cb2-ae21-4807-adc4-2c70815df2f1 -->
 
-**Level:** Beginner orientation. **Covers:** what Kotlin is for, the route through the eight lessons, and what to have ready in mind before lesson 01. It teaches no syntax and sets nothing up. **Sources:** the Kotlin subject index and lesson 01 in this subject.
+**Level:** Beginner. **Covers:** what Kotlin is for, the route through the eight lessons, and what to have ready in mind before lesson 01. **Sources:** the Kotlin subject index and lesson 01 in this subject.

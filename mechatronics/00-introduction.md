@@ -9,7 +9,7 @@ id: 1995f6e5-4809-4a5f-ab47-6cda0b4c5466
 ## Before you start
 <!-- bite: fe146ced-5d32-42a5-b523-3507e45b4cc5 -->
 
-The opening sections need almost no mathematics. The subject as a whole assumes some [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]] — differentiation and integration — basic trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]], and a little [[mathematics/04-linear-algebra/index|linear algebra]], mainly vectors and matrices. The Laplace transform is introduced where it is first needed, so you do not need it in advance, according to the index.
+The opening sections need almost no mathematics. The subject as a whole assumes some [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]] — differentiation and integration — basic trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]], and a little [[mathematics/04-linear-algebra/index|linear algebra]], mainly vectors and matrices. The Laplace transform is introduced where it is first needed, so you do not need it in advance.
 
 1. say what mechatronics is and give an everyday example without being prompted;
 2. name the broad sections of the route in order;
@@ -44,7 +44,7 @@ The route is organised in sections that should be read in order.
 - **Signals, actuators and control** — analogue signal processing, counters and timers, prototyping, solenoids and relays, hydraulic and pneumatic actuators, smart actuators, designing an actuator system, and supervisory and sequential control.
 - **Robotic systems** — serial and parallel manipulators, forward and inverse kinematics, numerical methods for the inverse problem, redundancy and singularities, performance evaluation, robot dynamics, grasping, compliant motion and obstacle avoidance.
 
-The index places checkpoint papers after the sensors, modelling and signals sections, and lists mock exams and a question bank at the end. Use those only when you reach them; they are checks on the route, not substitutes for it.
+Checkpoint papers come after the sensors, modelling and signals sections, and mock exams and a question bank come at the end. Use them when you reach them; they test the lessons, they don't replace them.
 
 By the end you should be able to explain what makes a system mechatronic, choose a sensor for a job, model a mechanical system and turn it into a transfer function, minimise simple control logic, allow for measurement uncertainty, and work through the kinematics and dynamics ideas used for robot arms.
 
@@ -101,5 +101,5 @@ Done when you can summarise this subject in your own words: what mechatronics is
 ## About this lesson
 <!-- bite: 3ac80cc4-3bbd-4c5c-b94b-1c89058b469f -->
 
-- **Level:** orientation only. It covers what mechatronics is, the section route, and the mathematics to have ready; it installs nothing and works no example.
+- **Level:** Beginner. It covers what mechatronics is, the section route, and the mathematics to have ready.
 - **Sources:** the [[mechatronics/index|subject index]] and lesson 01. Read this first, then lesson 01.

@@ -11,7 +11,7 @@ id: 162c3b7b-4bd6-48a4-8dbf-fd4635da0ee4
 
 The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Tauri, is planned around the language and tools Tauri needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
-The subject index pitches this as intermediate work and is plain about the entry fee: you need some Rust — not deep Rust, but the parts the later lessons use for the commands the interface calls. It also calls this its current recommendation for new desktop work by a web developer: comfortable with a web interface, new to Rust behind it.
+This is intermediate work, and the entry fee is plain: you need some Rust — not deep Rust, but the parts the later lessons use for the commands the interface calls. It is the current recommendation for new desktop work by a web developer: comfortable with a web interface, new to Rust behind it.
 
 - say what Tauri is for, in your own words;
 - name the route through this subject, from setting up to shipping;
@@ -21,11 +21,11 @@ The subject index pitches this as intermediate work and is plain about the entry
 ## What Tauri is
 <!-- bite: 4c0af713-800a-4b22-95cb-f2e4f2ec5a21 -->
 
-Tauri sits on the desktop core: display half and logic half on the user's computer, the display half a web page, the logic half in Rust. The index describes a web frontend — any of them — calling exposed Rust functions across that boundary.
+Tauri sits on the desktop core: display half and logic half on the user's computer, the display half a web page, the logic half in Rust. A web frontend — any of them — calls exposed Rust functions across that boundary.
 
-Why does it exist? Among the web-renderer frameworks, it answers the size objection. Electron bundles a whole browser into every app; Tauri reuses the webview already on the machine, so the index puts its programs at roughly 5–15 megabytes against Electron's 120–200. Security follows the same shape: the frontend can call only exposed commands — allowlist-based by design, stronger than settings you must switch on elsewhere.
+Why does it exist? Among the web-renderer frameworks, it answers the size objection. Electron bundles a whole browser into every app; Tauri reuses the webview already on the machine, so its programs are roughly 5–15 megabytes against Electron's 120–200. Security follows the same shape: the frontend can call only exposed commands — allowlist-based by design, stronger than settings you must switch on elsewhere.
 
-The honest price leads the index: you have swapped "bundle one browser" for "test against three". Each operating system supplies a different webview engine, weakest on Linux, and browser-compatibility problems come back. You also need some Rust if you have only written TypeScript. Choose Tauri when you want a web interface, a small program and a locked-down boundary, accepting three-way testing as the cost.
+The honest price comes first: you have swapped "bundle one browser" for "test against three". Each operating system supplies a different webview engine, weakest on Linux, and browser-compatibility problems come back. You also need some Rust if you have only written TypeScript. Choose Tauri when you want a web interface, a small program and a locked-down boundary, accepting three-way testing as the cost.
 
 ## Think of it like this
 <!-- bite: e85d2737-03f5-4131-b0ac-33e60ba07923 -->
@@ -41,7 +41,7 @@ Your web page is counter and menu. The hall's seating is the operating system's 
 
 This subject builds one real app from the first lesson to the last: **Mama Put Till**, the counter app for the roadside food seller whose backend the backend frameworks build. It takes orders with no internet, prints receipts, shows the kitchen new orders live, and syncs to the Mama Put API — its application programming interface, the service the till talks to — when the connection comes back. Every desktop framework builds it in the same order, so they compare.
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Getting set up, then the first window:** installing and setting up; your first Tauri app and one request's journey from page to Rust side and back; windows and layout; input and shortcuts; menus and the tray; structuring the app.
 - **The till's insides:** state and data flow; the app's split and messages across it; local data; settings and files; talking to the Mama Put service; offline orders, conflicts and retries.
@@ -63,7 +63,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Allowlist-based. Only the exposed commands can be reached from the frontend, which is the security shape the index describes for Tauri.
+   Allowlist-based. Only the exposed commands can be reached from the frontend, which is Tauri's security shape.
 
    </details>
 
@@ -102,4 +102,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 10248f48-1449-451d-a782-a345d0840e2d -->
 
-**Level:** intermediate orientation. **Covers:** what Tauri is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[desktop/frameworks/tauri/index|Tauri subject index]] for the definition and lesson route, its source line citing the Tauri documentation, and the planned 01 stub for what to ready before it. Most lessons on that route are still stubs.
+**Level:** intermediate. **Covers:** what Tauri is, why it exists, and the route through this subject only. **Sources:** the [[desktop/frameworks/tauri/index|Tauri subject index]] for the definition and lesson route, its source line citing the Tauri documentation, and the planned 01 stub for what to ready before it. Most lessons on that route are still stubs.

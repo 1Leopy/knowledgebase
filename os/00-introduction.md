@@ -15,9 +15,9 @@ After this lesson you will be able to:
 - say in your own words what an operating system is for;
 - name the route through this subject, from organisation to memory, files, and putting it together;
 - say what you will have done by the end: explain how programs share a machine, get private memory, and save data safely;
-- say what to have ready before lesson 01: just this index and lesson 01 open beside it.
+- say what to have ready before lesson 01: nothing beyond the lesson itself.
 
-Read the numbered notes in order. The details throughout are Linux's, the index says, while other systems work on the same ideas and differ in detail. Two numbered route titles are marked planned below, from the index.
+Read the numbered notes in order. The details throughout are Linux's, while other systems work on the same ideas and differ in detail. Two lessons below are still planned.
 
 ## What an operating system is
 <!-- bite: ce402de9-a14f-48b6-a7d2-a4076d77cdc3 -->
@@ -38,7 +38,7 @@ That deciding, separating and sharing is the daily work of an operating system. 
 ## What you'll learn in this subject
 <!-- bite: 2420dc97-3c8c-4631-a7da-6f40d23377f3 -->
 
-The route follows the numbered notes in the index:
+The lessons, in order:
 
 - **How the operating system is organised:** **What an OS Is**; **Processes and Threads**, what a running program is made of; **Scheduling**, deciding which program runs next.
 - **Memory:** **Virtual Memory**, private memory for every program; **Memory Allocation**, asking for memory and giving it back.
@@ -100,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 51acbf79-9692-4ad5-9c10-fe8c5d16a376 -->
 
-**Level:** Beginner to Intermediate. **Covers:** Orientation only: what an operating system is, what it is for, and the route through this subject. Nothing is installed and no program is run here. Two route titles, Job Control Languages and Record Formats and Blocking, are marked planned from the index. **Sources:** the operating systems subject index and its first numbered lesson, What an OS Is.
+**Level:** Beginner to Intermediate. **Covers:** what an operating system is, what it is for, and the route through this subject. **Sources:** the operating systems subject index and its first numbered lesson, What an OS Is.

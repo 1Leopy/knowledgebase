@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What production planning and inventory control is
 <!-- bite: f3649b46-ceca-4925-b952-779c292b4609 -->
 
-The subject index defines the subject as deciding what to make, when, and how much stock to hold, so customers are served without tying up money in shelves of unused parts. The planned opening lesson asks why stock exists at all, and how factory and distribution inventories depend on each other.
+Production planning and inventory control is deciding what to make, when, and how much stock to hold, so customers are served without tying up money in shelves of unused parts. The planned opening lesson asks why stock exists at all, and how factory and distribution inventories depend on each other.
 
 Objectives and planning levels follow, then demand types — independent and dependent — and forecasting by moving averages and exponential smoothing, with forecast error measured. Material requirements planning then explodes a bill of materials into a time-phased plan, followed by inventory costs, ranking items by annual value, purchasing, capacity planning, distribution requirements planning, and warehouse control.
 
@@ -64,7 +64,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Production planning and inventory control, by the index definition quoted in the question's first option.
+   Production planning and inventory control, as defined in the first option.
 
    </details>
 
@@ -82,7 +82,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -102,4 +102,4 @@ Done when you can summarise, in your own words, what this subject decides, name 
 ## About this lesson
 <!-- bite: 7cf85690-1d10-4968-9b1e-339cafaf5999 -->
 
-**Level:** Beginner orientation. **Covers:** what this subject decides, the planned eleven-lesson route, its stub status, and what to read first. It teaches no first topic and makes no forecast. **Sources:** the Production Planning and Inventory Control subject index, planned on 2026-12-05 from the SSG 439 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what this subject decides, the planned eleven-lesson route, its stub status, and what to read first. **Sources:** the Production Planning and Inventory Control subject index, planned on 2026-12-05 from the SSG 439 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

@@ -16,8 +16,6 @@ The next lesson, 01 — Installing and Setting Up GSAP, is planned around instal
 - say what you will build: timed, sequenced animation on a real page;
 - know what to ready before lesson 01.
 
-Read the GSAP subject index if you want the full lesson list in advance.
-
 ## What GSAP is
 <!-- bite: abeb3521-a0d8-4086-9968-fe3e9ea7a721 -->
 
@@ -25,7 +23,7 @@ GSAP is a JavaScript animation engine for tweening any numeric property, with re
 
 It exists for the cases where a simple transition is not enough control: several movements sequenced precisely, tied to scrolling, or built from reusable plugins. Its style is imperative: you call for a movement, `to`, `from` or `set`, and GSAP carries it out on the target you named.
 
-It sits in the browser on top of the page's own content, in any framework or in none — the subject includes a lesson on using it inside React. It is chosen when exact timing and sequencing matter most. The index contrasts it with [[frontend/frameworks/framer-motion/index|Framer Motion]], the declarative, React-native alternative for component-driven animation.
+It sits in the browser on top of the page's own content, in any framework or in none — the subject includes a lesson on using it inside React. It is chosen when exact timing and sequencing matter most. Compare it with [[frontend/frameworks/framer-motion/index|Framer Motion]], the declarative, React-native alternative for component-driven animation.
 
 ## Think of it like this
 <!-- bite: 5469a396-572e-46d0-9155-45c96376216b -->
@@ -37,7 +35,7 @@ Think of building a short film from shots. A tween is one shot: this object move
 ## What you'll learn in this subject
 <!-- bite: 79b9559b-3457-4015-b889-e5c441e1ec0e -->
 
-The route, taken from the subject index, is nine lessons:
+There are nine lessons, in order:
 
 - **01 — Installing and Setting Up GSAP:** installing GSAP and its free plugins in a Vite and a Next.js project, registering plugins once, and a first tween that proves it works. Still a stub.
 - **02 — Intro:** what GSAP is, its basic movement calls, and transform versus layout properties.
@@ -57,7 +55,7 @@ By the end you will be able to build a timed sequence on a page — tween by twe
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="de79ea59" -->
-   Which need is GSAP chosen for, in the index's terms?
+   Which need is GSAP chosen for?
 
    - [x] Exact control over timing, sequencing and scroll-linked animation
    - [ ] Storing page content separately from the page's code
@@ -70,7 +68,7 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: open id="9c75d619" -->
-   In your own words, how is GSAP's imperative style different from the declarative alternative the index names?
+   In your own words, how is GSAP's imperative style different from the declarative alternative, Framer Motion?
 
    <details><summary>Answer</summary>
 
@@ -104,4 +102,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 49054cde-88d5-4439-be7d-b9f78fa38af5 -->
 
-**Level:** beginner orientation. **Covers:** what GSAP is, why timeline control exists, and the route through this subject only — it installs nothing and animates nothing. **Sources:** the [[frontend/frameworks/gsap/index|GSAP subject index]] for the definition and lesson route, and the planned 01 stub for what to ready before it.
+**Level:** beginner. **Covers:** what GSAP is, why timeline control exists, and the route through this subject only. **Sources:** the [[frontend/frameworks/gsap/index|GSAP subject index]] for the definition and lesson route, and the planned 01 stub for what to ready before it.

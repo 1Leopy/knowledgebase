@@ -25,7 +25,7 @@ Read in order. Lessons 01 to 03 are the model, the next four are the features th
 
 C# runs on a platform that works on Windows, Mac and Linux.
 
-The subject index puts C#'s design idea in one line: it is what Java would look like if it had shipped its good ideas faster. Value types, generics that keep their type information while running, records, pattern matching, querying data in the language itself, and asynchronous code all arrived years earlier than in its closest neighbour. Lesson 01 calls it a statically typed, garbage-collected language, and the fair summary it gives is the one to carry: C# began as Microsoft's answer to Java and has since overtaken it on language design.
+C#'s design idea in one line: it is what Java would look like if it had shipped its good ideas faster. Value types, generics that keep their type information while running, records, pattern matching, querying data in the language itself, and asynchronous code all arrived years earlier than in its closest neighbour. Lesson 01 calls it a statically typed, garbage-collected language, and the fair summary it gives is the one to carry: C# began as Microsoft's answer to Java and has since overtaken it on language design.
 
 That shape suits large company backends, business applications, websites and games, across Windows, Mac and Linux. It is deliberately not a language for systems work that must run without a runtime underneath, for scripting and data science, or for places where a garbage collector pause is unacceptable. The web frameworks built on C# and the game engine work itself live in their own subjects; this one teaches the language and the platform around it.
 
@@ -98,4 +98,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: d8c3807d-03d3-4814-b217-b9ea93d9a74b -->
 
-**Level:** Beginner. **Covers:** Orientation only: what C# is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the C# subject index and lesson 01.
+**Level:** Beginner. **Covers:** what C# is, what it is for, and the route through this subject. **Sources:** the C# subject index and lesson 01.

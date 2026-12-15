@@ -20,11 +20,11 @@ After this lesson you will be able to:
 ## What engineering materials and the environment is
 <!-- bite: c820b5da-94a7-4700-ba2b-7808341966b4 -->
 
-The subject index makes the claim in four parts: what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment. The planned route follows that order exactly, so the title is a contents list in miniature.
+The subject has four parts: what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment. The planned lessons follow that order exactly.
 
 The opening lessons introduce the four families, then metals and alloys, ceramics and glasses, and composites. Three property lessons follow: mechanical behaviour such as strength, toughness and stiffness; chemical behaviour including oxidation and corrosion; and physical behaviour such as density, conductivity and magnetism. Selection lessons then cover why selection matters, cost, mechanical demands, surface durability and case studies.
 
-The second half turns outward to degradation and safety, the standards named ISO 14000 in the index, waste and recycling, new materials, environmental impact assessment in Nigeria, and flue gas and carbon dioxide.
+The second half turns outward to degradation and safety, the ISO 14000 standards, waste and recycling, new materials, environmental impact assessment in Nigeria, and flue gas and carbon dioxide.
 
 ## Think of it like this
 <!-- bite: 6ef2e024-e115-4d11-98f8-dc1ce590dfb2 -->
@@ -73,7 +73,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The first sentence. The index spans structure, behaviour, selection and environmental effects.
+   The first sentence. The subject spans structure, behaviour, selection and environmental effects.
 
    </details>
 
@@ -91,7 +91,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: every lesson after this introduction is currently a stub marked Coming soon. The index gives the intended order and topics, planned from a course outline, but the lessons have not been written yet.
+   Model answer: every lesson after this introduction is still coming soon. The order and topics are planned from a course outline, but the lessons have not been written yet.
 
    </details>
 
@@ -111,4 +111,4 @@ Done when you can summarise, in your own words, the four-part span of this subje
 ## About this lesson
 <!-- bite: 48f3be33-39c9-49d4-b0cc-c43b8df12672 -->
 
-**Level:** Beginner orientation. **Covers:** what this subject spans, the planned eighteen-lesson route, its stub status, and what to read first. It teaches no first topic and makes no measurement. **Sources:** the Engineering Materials and the Environment subject index, planned on 2026-12-05 from the SSG 326 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject. Orientation only; the route is planned.
+**Level:** Beginner. **Covers:** what this subject spans, the planned eighteen-lesson route, its stub status, and what to read first. **Sources:** the Engineering Materials and the Environment subject index, planned on 2026-12-05 from the SSG 326 outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide, and lesson 01 in this subject.

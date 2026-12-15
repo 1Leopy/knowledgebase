@@ -9,7 +9,7 @@ id: d3e5e451-308b-4946-af08-6481793da9d5
 ## Before you start
 <!-- bite: 988da60d-9fba-4d16-9d52-6b9babc1d910 -->
 
-Nothing from another subject is required before the first lesson, because it starts with electricity itself. You need only to read carefully and respect limits as the lessons state them. One habit the index puts before wiring anything is worth knowing now: read a part's limits sheet and the maker's example circuit before you connect a real part, because mistakes here are physical and a part can burn out.
+Nothing from another subject is required before the first lesson, because it starts with electricity itself. You need only to read carefully and respect limits as the lessons state them. One habit comes before wiring anything: read a part's limits sheet and the maker's example circuit before you connect a real part, because mistakes here are physical and a part can burn out.
 
 - say what hardware and embedded systems are, in your own words;
 - name the route in order;
@@ -97,4 +97,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 461d70a0-7c1f-4e07-8772-91ba1d5b9691 -->
 
-**Level:** beginner orientation. **Covers:** what hardware and embedded systems are, the route in order, and the limits habit. It wires nothing, installs nothing, and teaches no first circuit. **Sources:** the [[hardware/index|subject index]] for the definition, route and golden rule, and [[hardware/01-electricity|Electricity]] for the starting point it hands you to.
+**Level:** beginner. **Covers:** what hardware and embedded systems are, the route in order, and the limits habit. **Sources:** the [[hardware/index|subject index]] for the definition, route and golden rule, and [[hardware/01-electricity|Electricity]] for the starting point it hands you to.

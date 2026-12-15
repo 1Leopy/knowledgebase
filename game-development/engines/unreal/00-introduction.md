@@ -21,9 +21,9 @@ You need basic programming first: variables, functions, conditionals and loops �
 
 Unreal sits on the game-development core, as one engine's way of doing what the core course explains once. Lesson 01 states its terms plainly: Epic Games' engine, free to use with a royalty above a high threshold — check its current terms — and 3D-first, with a built-in plugin, Paper2D, providing the 2D sprites and tile maps Rooftop Runner needs.
 
-Its model is Actor plus component, with a heavier framework than its siblings. The design to understand early is the pawn and controller split: a body driven by a player or by artificial intelligence without changing the body. Two programming routes run through everything. Its C++ is a dialect with its own system and memory rules, so ordinary C++ transfers about half. Blueprints are not a toy: the index's mature convention is systems work in C++, exposed so designers compose gameplay in Blueprints.
+Its model is Actor plus component, with a heavier framework than its siblings. The design to understand early is the pawn and controller split: a body driven by a player or by artificial intelligence without changing the body. Two programming routes run through everything. Its C++ is a dialect with its own system and memory rules, so ordinary C++ transfers about half. Blueprints are not a toy: the mature convention is systems work in C++, exposed so designers compose gameplay in Blueprints.
 
-When is Unreal chosen? The engines index answers: photorealism, and employment on large productions. The reason is what you get by default — the index stresses visual quality before you configure anything, naming its lighting, geometry, physics and networking systems. Honest costs: scale and steepness — tens of gigabytes, long compiles, a wide learning curve, large builds, overkill for 2D and small games — and a royalty to model, not discover.
+When is Unreal chosen? The answer: photorealism, and employment on large productions. The reason is what you get by default — high visual quality before you configure anything, from its lighting, geometry, physics and networking systems. Honest costs: scale and steepness — tens of gigabytes, long compiles, a wide learning curve, large builds, overkill for 2D and small games — and a royalty to model, not discover.
 
 ## Think of it like this
 <!-- bite: f5785294-adca-4906-b94e-748c38a7a93b -->
@@ -37,14 +37,14 @@ That separation is the heart of it. Actors are the placeable pieces, components 
 ## What you'll learn in this subject
 <!-- bite: 660ed7eb-1c8f-4c96-b915-c63f78c87095 -->
 
-This subject builds the same two games as the library subjects, the Unreal way, in Blueprints and C++, and ships both within the lessons — Rooftop Runner as a download, since the index notes Unreal 5 does not build for the web. The ideas behind each step are taught once in [[game-development/index|Game Development]].
+This subject builds the same two games as the library subjects, the Unreal way, in Blueprints and C++, and ships both within the lessons — Rooftop Runner as a download, since Unreal 5 does not build for the web. The ideas behind each step are taught once in [[game-development/index|Game Development]].
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Rooftop Runner (2D):** setting up; first level and Blueprint; Actors, components and the game loop; Blueprints and C++ side by side; input and running; jumping that feels good; tile-map level; camera; flipbook animation; goats; sound; menus and saving; packaging.
 - **Market Maze (3D):** into 3D with the third-person template; market from a map; materials and lights; crates and physics; goats and behaviour trees; shopping list and clock; performance and shipping.
 
-All 21 lessons on that route are written, but written, not run, as the index says plainly — each carries that warning until it has been built and played in the editor.
+All 21 lessons on that route are written, but written, not run — each carries that warning until it has been built and played in the editor.
 
 ## Check your understanding
 <!-- bite: 629fe649-4177-4404-a5c5-b7725665b877 -->
@@ -99,4 +99,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: e2183baf-3d47-44a6-9832-43993a43c886 -->
 
-**Level:** beginner orientation in this lesson; the full subject is pitched as advanced in its index. **Covers:** what Unreal Engine is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[game-development/engines/unreal/index|Unreal Engine subject index]] and [[game-development/engines/index|engines index]] for the definition and lesson route, the subject index's source line citing the Unreal Engine documentation, and lesson 01 for what to ready before it. The route's lessons are written, not run yet.
+**Level:** beginner in this lesson; the full subject is advanced. **Covers:** what Unreal Engine is, why it exists, and the route through this subject only. **Sources:** the [[game-development/engines/unreal/index|Unreal Engine subject index]] and [[game-development/engines/index|engines index]] for the definition and lesson route, the subject index's source line citing the Unreal Engine documentation, and lesson 01 for what to ready before it. The route's lessons are written, not run yet.

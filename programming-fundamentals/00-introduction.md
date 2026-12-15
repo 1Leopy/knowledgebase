@@ -9,7 +9,7 @@ id: 02aa3eb8-0b21-4fcd-aa17-3beeb8bafb08
 ## Before you start
 <!-- bite: 284d14e0-e1d2-409c-a2b6-5e69df6adf13 -->
 
-No earlier subject in this vault is required. The index presents this as the starting course for a reader who has never written code, and says to read its notes in order and slowly because each one builds on the one before.
+No earlier subject in this vault is required. This is the starting course for a reader who has never written code. Read its notes in order and slowly, because each one builds on the one before.
 
 After this lesson you will be able to:
 
@@ -41,7 +41,7 @@ Where the analogy stops working: a helper can be asked a question and can notice
 ## What you'll learn in this subject
 <!-- bite: a3979e54-83ba-495c-9605-87e3d1e2456d -->
 
-The route, in the order the index presents it:
+The lessons, in order:
 
 1. **What a Program Actually Is** — instructions for something with no judgement, and why that fact explains every bug.
 2. **Languages and the Translation Problem** — why so many languages, and picking a first one quickly.
@@ -109,4 +109,4 @@ Done when you can summarise in your own words, without looking: what a program i
 ## About this lesson
 <!-- bite: b36d32c5-a855-4196-bee3-2e816ea27f48 -->
 
-**Level:** Beginner. **Covers:** Orientation only: what programming is, why precision matters to a machine with no judgement, and the core, bridging, and practice route through this subject. Nothing is installed and no code is written here. **Sources:** the Programming Fundamentals subject index and its first lesson, What a Program Actually Is.
+**Level:** Beginner. **Covers:** what programming is, why precision matters to a machine with no judgement, and the core, bridging, and practice route through this subject. **Sources:** the Programming Fundamentals subject index and its first lesson, What a Program Actually Is.

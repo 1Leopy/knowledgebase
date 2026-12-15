@@ -105,4 +105,4 @@ Done when: you can summarise in your own words what Redis is for, name the route
 ## About this lesson
 <!-- bite: 89f4f412-f2ad-4183-9490-4e4358c6f5dc -->
 
-**Level:** Beginner. This introduction covers what Redis is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.
+**Level:** Beginner. **Covers:** what Redis is, where it sits beside the databases core, and the route through this subject. Sources: this subject's index and lesson 01 of this subject.

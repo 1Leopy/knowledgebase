@@ -9,16 +9,16 @@ id: a1456fc9-54de-4164-90c2-6fa8467bf615
 ## Before you start
 <!-- bite: 7c9fd3f6-b459-40e8-a58a-6198f54544ed -->
 
-Solid programming is the starting point the index asks for, together with [[computer-architecture/index|Computer Architecture]], especially [[computer-architecture/09-the-memory-hierarchy|the memory hierarchy]]. The notes should be read in order: the first two are the ideas, the next three write and tune code, the sixth diagnoses speed, and the seventh uses many such processors together.
+You need solid programming, together with [[computer-architecture/index|Computer Architecture]], especially [[computer-architecture/09-the-memory-hierarchy|the memory hierarchy]]. The notes should be read in order: the first two are the ideas, the next three write and tune code, the sixth diagnoses speed, and the seventh uses many such processors together.
 
 1. say, in your own words, why splitting work became the main way to get more speed;
-2. explain why fast parallel work is not automatic, without mistaking this page for a lesson in the idea;
-3. name the seven lessons in the route and the practice material the index lists after them.
+2. explain why fast parallel work is not automatic;
+3. name the seven lessons in order and the practice material after them.
 
 ## What graphics processing units and parallel computing are
 <!-- bite: dc95fa06-e970-40ac-b8c7-71147008b93b -->
 
-The index contrasts an ordinary processor, with a few clever cores each working through one task quickly, with a graphics processing unit, which has thousands of simpler ones. It was built to draw graphics, where millions of pixels each need the same small calculation; training artificial intelligence models turned out to be the same kind of work, vast amounts of identical arithmetic, which is why these processors now power almost all of that training.
+Compare an ordinary processor, with a few clever cores each working through one task quickly, with a graphics processing unit, which has thousands of simpler ones. It was built to draw graphics, where millions of pixels each need the same small calculation; training artificial intelligence models turned out to be the same kind of work, vast amounts of identical arithmetic, which is why these processors now power almost all of that training.
 
 Getting speed from one is not automatic. Much of the time the bottleneck is moving data to and from memory, not calculating.
 
@@ -34,7 +34,7 @@ Think of preparing food for a large gathering. One skilled cook can only chop so
 
 The route is seven lessons in order. It opens with **Why Parallelism** and **GPU Architecture**, covering why processors stopped getting faster in the old way, how such a processor is organised, and when it is the wrong tool. Then **The Programming Model** and **Parallel Patterns** write the work and its standard building blocks, and **Memory and Data Movement** arranges data so the processor can read it quickly.
 
-**Performance and the Roofline** diagnoses whether code is limited by calculation or by memory, and **Distributed and Multi-GPU** closes the route with training across many such processors and serving models at scale. The index also lists practice exercises and solutions after the notes.
+**Performance and the Roofline** diagnoses whether code is limited by calculation or by memory, and **Distributed and Multi-GPU** closes the route with training across many such processors and serving models at scale. After the notes come practice exercises and solutions.
 
 ## Check your understanding
 <!-- bite: 9db689d8-7652-4fcd-8180-41a2d33fe8c6 -->
@@ -78,7 +78,7 @@ Try each one before you open the answer.
 
 Done when you can summarise the subject in your own words as doing the same small calculation on vast data at once, and can name why data movement decides whether that actually pays.
 
-**Next:** [[gpu-and-parallel-computing/01-why-parallelism|Why Parallelism]]. That lesson explains why the old road to speed ended; this introduction only showed where the subject goes from there.
+**Next:** [[gpu-and-parallel-computing/01-why-parallelism|Why Parallelism]]. It explains why the old road to speed ended.
 
 ## Related
 <!-- bite: 514b3fce-ace0-489a-b69f-42029440e3c7 -->
@@ -89,6 +89,6 @@ Done when you can summarise the subject in your own words as doing the same smal
 ## About this lesson
 <!-- bite: ccfa2acf-0379-431c-b28f-dd10a76f00e3 -->
 
-**Level:** introductory orientation, for a reader with solid programming. **Covers:** what the subject is about, why the bottleneck is so often memory rather than calculation, and the seven-lesson route plus practice listed in the index. Orientation only; it teaches no first topic.
+**Level:** introductory, for a reader with solid programming. **Covers:** what the subject is about, why the bottleneck is so often memory rather than calculation, and the seven-lesson route plus practice.
 
 **Sources:** the subject index for the definition, prerequisites, route and practice material, and the first lesson's title and place at the head of the route.

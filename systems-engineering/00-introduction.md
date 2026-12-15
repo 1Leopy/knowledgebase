@@ -9,13 +9,13 @@ id: dfadaa96-eeb4-4dc9-87ed-a6ce5ab735db
 ## Before you start
 <!-- bite: c1ef0dd8-cd10-4991-ac5e-b353c612f0e8 -->
 
-No special background is needed, according to the index, though some experience building software or hardware helps everything click. There is no mathematics prerequisite to refresh first; the subject is mainly about clear language, requirements, interfaces and honest checking.
+No special background is needed, though some experience building software or hardware helps everything click. There is no mathematics prerequisite to refresh first; the subject is mainly about clear language, requirements, interfaces and honest checking.
 
 1. say what systems engineering is for, in one plain sentence;
 2. explain why a system can fail even when every part passes its own test;
 3. name the broad order of the route from framing a need to handling risk.
 
-Study route: read in order. Some planned notes are marked coming soon in the index; do not treat the route list as proof that every stop is written.
+Read the lessons in order. Some are still coming soon.
 
 ## What systems engineering is
 <!-- bite: 592179d5-22be-40b6-b953-938b634a3793 -->
@@ -37,9 +37,9 @@ Think of a large building project with separate teams for structure, power, plum
 The route should be read in order.
 
 - **What systems engineering is** — behaviour no single part has, classic system-level failures, and why early decisions lock in cost.
-- **The postulates of systems analysis** — coming soon in the index: the basic assumptions the analysis starts from.
-- **Systems in nature** — coming soon in the index: natural systems seen with the same vocabulary.
-- **System dynamics** — coming soon in the index: stocks, flows and feedback loops over time.
+- **The postulates of systems analysis** — coming soon: the basic assumptions the analysis starts from.
+- **Systems in nature** — coming soon: natural systems seen with the same vocabulary.
+- **System dynamics** — coming soon: stocks, flows and feedback loops over time.
 - **Requirements** — what makes a requirement good, why "can it be tested?" catches most bad ones, and tracing each requirement through the design.
 - **The lifecycle and the V-model** — the standard stages, checking you built it right versus built the right thing, and how this relates to agile work.
 - **Architecture and interfaces** — splitting a system by what it does, writing down exactly how parts connect, and leaving spare capacity.
@@ -47,7 +47,7 @@ The route should be read in order.
 - **Verification and validation** — the ways of checking a system, testing in realistic conditions, and why passing component tests is not the same as confidence in the whole.
 - **Model-based systems engineering and modelling** — describing a system as a model instead of only documents, and digital twins.
 - **Risk and failure analysis** — failure-mode tables, fault trees, failures hitting several parts at once, and how warning signs become normal.
-- **Case study of an operational system** — coming soon in the index: one real system followed through its whole life.
+- **Case study of an operational system** — coming soon: one real system followed through its whole life.
 
 By the end you should be able to explain whole-system failure, write testable requirements and trace them, describe a lifecycle, break a system into parts with owned interfaces, compare options fairly, distinguish building it right from building the right thing, and find likely failures early with simple structured methods.
 
@@ -104,5 +104,5 @@ Done when you can summarise this subject in your own words: what systems enginee
 ## About this lesson
 <!-- bite: 624b76d8-f2a4-4064-a08a-eba168010b00 -->
 
-- **Level:** orientation only. It covers what systems engineering is, the route in outline, and the honest coming-soon stops; it teaches no method in full.
+- **Level:** Beginner. It covers what systems engineering is, the route in outline, and the honest coming-soon stops.
 - **Sources:** the [[systems-engineering/index|subject index]] and lesson 01. Read this first, then lesson 01.

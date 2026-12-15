@@ -9,7 +9,7 @@ id: 98115231-0c5a-4fc0-b9c7-dd305a9f78d2
 ## Before you start
 <!-- bite: 5e6bde74-2b4b-46f8-b17e-da6fdd1c04fe -->
 
-For the lessons that follow, the subject index asks for school algebra, some basic probability, and enough experience to run a script. The [[mathematics/index|Mathematics]] index is the route to the algebra and probability underneath, and [[languages/06-python/index|Python]] is the programming route named for running work later.
+For the lessons that follow, you need school algebra, some basic probability, and enough experience to run a script. [[mathematics/index|Mathematics]] covers the algebra and probability, and [[languages/06-python/index|Python]] covers the programming.
 
 1. say, in your own words, what kind of problem operations research deals with;
 3. name which later lessons are still stubs, so you do not plan around material that is not written yet.
@@ -17,9 +17,7 @@ For the lessons that follow, the subject index asks for school algebra, some bas
 ## What operations research is
 <!-- bite: a111e6ef-fb9f-43d2-a0c0-cb0b93663d28 -->
 
-The subject index puts the idea plainly: work out the best decision under limited resources. The recurring shape is a choice to describe, a goal to judge that choice by, and limits that the choice must respect. Naming those parts in words, with units, comes before any solver or formula; most later lessons are different ways of handling different shapes of choice, limit and uncertainty.
-
-The first lesson introduces the field and its project steps; this page merely places that lesson at the start of the route and shows where the rest of the subject goes.
+Operations research is working out the best decision under limited resources. The recurring shape is a choice to describe, a goal to judge that choice by, and limits that the choice must respect. Naming those parts in words, with units, comes before any solver or formula; most later lessons are different ways of handling different shapes of choice, limit and uncertainty.
 
 ## Think of it like this
 <!-- bite: cf5f7d51-11c6-4fb8-b4c0-f1ca22efb30d -->
@@ -31,11 +29,11 @@ Think of planning a journey with a fixed amount of money and a fixed number of h
 ## What you'll learn in this subject
 <!-- bite: fc26f871-ce18-4299-b89d-2d53a53c82c9 -->
 
-The route in the index begins with **What Operations Research Is**, then builds linear programming in order through **Formulating Linear Programs**, **The Geometry of Linear Programs**, **The Simplex Method**, and **Duality and Sensitivity**.
+The lessons begin with **What Operations Research Is**, then builds linear programming in order through **Formulating Linear Programs**, **The Geometry of Linear Programs**, **The Simplex Method**, and **Duality and Sensitivity**.
 
-After that core, the index groups other kinds of decision: **Network Models**, **Integer Programming**, **Dynamic Programming**, **Nonlinear Optimisation**, **Heuristics and Metaheuristics**. The uncertainty group then covers **Decision Analysis and Game Theory**, **Queueing Theory**, **Inventory Models**, and **Simulation**.
+After that core come other kinds of decision: **Network Models**, **Integer Programming**, **Dynamic Programming**, **Nonlinear Optimisation**, **Heuristics and Metaheuristics**. The uncertainty group then covers **Decision Analysis and Game Theory**, **Queueing Theory**, **Inventory Models**, and **Simulation**.
 
-Five titles in the current index are marked as coming soon and are stubs at present: **Direct Search and the Complex Method**, **Separable Programming**, **SUMT**, **The Analytic Hierarchy Process**, and **Decision Support Systems**. They are named here only so the map is honest. Plan your study around the written lessons; treat those five as planned, not available. The index also lists a projects page for hands-on work after the route.
+Five lessons are still coming soon: **Direct Search and the Complex Method**, **Separable Programming**, **SUMT**, **The Analytic Hierarchy Process**, and **Decision Support Systems**. Plan your study around the written lessons. A projects page for hands-on work comes after the lessons.
 
 ## Check your understanding
 <!-- bite: c1277dee-ed42-4506-9e2e-6585d4eba124 -->
@@ -79,7 +77,7 @@ Try each one before you open the answer.
 
 Done when you can summarise this subject in your own words as decision-making with limited resources, name the broad route from linear programming to uncertainty, and say which five listed lessons are not written yet.
 
-**Next:** [[operations-research/01-what-operations-research-is|What Operations Research Is]]. That lesson begins the subject proper; this introduction only pointed at the door.
+**Next:** [[operations-research/01-what-operations-research-is|What Operations Research Is]]. It introduces the field and the steps of an operations research project.
 
 ## Related
 <!-- bite: 318dd726-add3-47e2-a36c-92bfb19ff067 -->
@@ -90,6 +88,6 @@ Done when you can summarise this subject in your own words as decision-making wi
 ## About this lesson
 <!-- bite: 007242d0-afc7-4646-8714-c45e53582f55 -->
 
-**Level:** introductory orientation. **Covers:** what this subject is about and the route through it, taken from the subject index and the first lesson's title and opening. It teaches no first topic and contains no worked lesson material.
+**Level:** introductory. **Covers:** what this subject is about and the route through it, taken from the subject index and the first lesson's title and opening.
 
 **Sources:** the subject index, including its list of coming-soon stubs and its statement of prerequisites, and the first lesson in the subject. The first lesson notes that it was assembled from standard textbooks and solver documentation.
