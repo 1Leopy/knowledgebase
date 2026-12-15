@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 272" width="680" height="272" role="img">
+<title>The five affinities turn written values into stored types</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="340.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">The five affinities turn written values into stored types</text>
+<rect x="20.0" y="44.0" width="200.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Column affinity</text>
+<rect x="220.0" y="44.0" width="240.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">42 written in</text>
+<rect x="460.0" y="44.0" width="200.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="560.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Stored typeof</text>
+<rect x="20.0" y="74.0" width="200.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">TEXT</text>
+<rect x="220.0" y="74.0" width="240.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">42 (number)</text>
+<rect x="460.0" y="74.0" width="200.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="560.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">text</text>
+<rect x="20.0" y="104.0" width="200.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">NUMERIC</text>
+<rect x="220.0" y="104.0" width="240.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">text 042</text>
+<rect x="460.0" y="104.0" width="200.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="560.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">integer 42</text>
+<rect x="20.0" y="134.0" width="200.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">INTEGER</text>
+<rect x="220.0" y="134.0" width="240.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">text 42, then 42.5</text>
+<rect x="460.0" y="134.0" width="200.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="560.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">integer, then real</text>
+<rect x="20.0" y="164.0" width="200.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="184.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">REAL</text>
+<rect x="220.0" y="164.0" width="240.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="184.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">42 (number)</text>
+<rect x="460.0" y="164.0" width="200.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="560.0" y="184.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">real 42.0</text>
+<rect x="20.0" y="194.0" width="200.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">BLOB and none</text>
+<rect x="220.0" y="194.0" width="240.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="340.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">42 (number)</text>
+<rect x="460.0" y="194.0" width="200.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="560.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">integer, untouched</text>
+</svg>

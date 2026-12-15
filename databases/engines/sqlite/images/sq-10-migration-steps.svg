@@ -1,0 +1,35 @@
+<svg role="img" width="268pt" height="246pt"
+ viewBox="0.00 0.00 268.00 246.00" xmlns="http://www.w3.org/2000/svg">
+<title>Expand, backfill in batches, then contract: every step deployable</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 228)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-228 250,-228 250,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M220,-210C220,-210 12,-210 12,-210 6,-210 0,-204 0,-198 0,-198 0,-186 0,-186 0,-180 6,-174 12,-174 12,-174 220,-174 220,-174 226,-174 232,-180 232,-186 232,-186 232,-198 232,-198 232,-204 226,-210 220,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ADD COLUMN description (nullable)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M219.2,-152C219.2,-152 12.8,-152 12.8,-152 6.8,-152 0.8,-146 0.8,-140 0.8,-140 0.8,-128 0.8,-128 0.8,-122 6.8,-116 12.8,-116 12.8,-116 219.2,-116 219.2,-116 225.2,-116 231.2,-122 231.2,-128 231.2,-128 231.2,-140 231.2,-140 231.2,-146 225.2,-152 219.2,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Backfill 6 dishes, 2 at a time</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M116,-173.59C116,-170.56 116,-167.34 116,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="119.5,-164.11 116,-154.11 112.5,-164.11 119.5,-164.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M219.2,-94C219.2,-94 12.8,-94 12.8,-94 6.8,-94 0.8,-88 0.8,-82 0.8,-82 0.8,-70 0.8,-70 0.8,-64 6.8,-58 12.8,-58 12.8,-58 219.2,-58 219.2,-58 225.2,-58 231.2,-64 231.2,-70 231.2,-70 231.2,-82 231.2,-82 231.2,-88 225.2,-94 219.2,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Read the new column, write both</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M116,-115.59C116,-112.56 116,-109.34 116,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="119.5,-106.11 116,-96.11 112.5,-106.11 119.5,-106.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M219.2,-36C219.2,-36 12.8,-36 12.8,-36 6.8,-36 0.8,-30 0.8,-24 0.8,-24 0.8,-12 0.8,-12 0.8,-6 6.8,0 12.8,0 12.8,0 219.2,0 219.2,0 225.2,0 231.2,-6 231.2,-12 231.2,-12 231.2,-24 231.2,-24 231.2,-30 225.2,-36 219.2,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="116" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DROP COLUMN when done</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M116,-57.59C116,-54.56 116,-51.34 116,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="119.5,-48.11 116,-38.11 112.5,-48.11 119.5,-48.11"/>
+</g>
+</g>
+</svg>
