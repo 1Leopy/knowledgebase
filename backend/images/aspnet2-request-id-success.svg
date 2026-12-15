@@ -1,0 +1,39 @@
+<svg role="img" width="1178pt" height="73pt"
+ viewBox="0.00 0.00 1178.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Request ids and success envelopes together: the framework trace identifier is echoed in a header and carried in every problem under the same value the log line uses, the 5 menu successes wrap their values in data, the delete answer stays empty and the 2 root answers stay plain text, 5 plus 1 plus 2 operations in all.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1159.65,-55.08 1159.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M355.35,-37.08C355.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 355.35,0 355.35,0 361.35,0 367.35,-6 367.35,-12 367.35,-12 367.35,-25.08 367.35,-25.08 367.35,-31.08 361.35,-37.08 355.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="183.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each request carries its trace identifier</text>
+<text xml:space="preserve" text-anchor="middle" x="183.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">echoed as X&#45;Request&#45;Id, same value in problems and logs</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M599.45,-37.08C599.45,-37.08 411.35,-37.08 411.35,-37.08 405.35,-37.08 399.35,-31.08 399.35,-25.08 399.35,-25.08 399.35,-12 399.35,-12 399.35,-6 405.35,0 411.35,0 411.35,0 599.45,0 599.45,0 605.45,0 611.45,-6 611.45,-12 611.45,-12 611.45,-25.08 611.45,-25.08 611.45,-31.08 605.45,-37.08 599.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="505.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 menu successes in data</text>
+<text xml:space="preserve" text-anchor="middle" x="505.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 lists with meta, 3 single dishes</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M367.88,-18.54C375.34,-18.54 382.72,-18.54 389.97,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="389.57,-21.34 397.57,-18.54 389.57,-15.74 389.57,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M829.3,-37.08C829.3,-37.08 655.45,-37.08 655.45,-37.08 649.45,-37.08 643.45,-31.08 643.45,-25.08 643.45,-25.08 643.45,-12 643.45,-12 643.45,-6 649.45,0 655.45,0 655.45,0 829.3,0 829.3,0 835.3,0 841.3,-6 841.3,-12 841.3,-12 841.3,-25.08 841.3,-25.08 841.3,-31.08 835.3,-37.08 829.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="742.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DELETE stays 204 empty</text>
+<text xml:space="preserve" text-anchor="middle" x="742.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no content means exactly that</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M611.86,-18.54C619.15,-18.54 626.5,-18.54 633.81,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="633.51,-21.34 641.51,-18.54 633.51,-15.74 633.51,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1129.65,-37.08C1129.65,-37.08 885.3,-37.08 885.3,-37.08 879.3,-37.08 873.3,-31.08 873.3,-25.08 873.3,-25.08 873.3,-12 873.3,-12 873.3,-6 879.3,0 885.3,0 885.3,0 1129.65,0 1129.65,0 1135.65,0 1141.65,-6 1141.65,-12 1141.65,-12 1141.65,-25.08 1141.65,-25.08 1141.65,-31.08 1135.65,-37.08 1129.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1007.48" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">root and health stay plain text</text>
+<text xml:space="preserve" text-anchor="middle" x="1007.48" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 answers outside the envelope, pin still 8</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M841.72,-18.54C848.9,-18.54 856.23,-18.54 863.6,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="863.44,-21.34 871.44,-18.54 863.44,-15.74 863.44,-21.34"/>
+</g>
+</g>
+</svg>

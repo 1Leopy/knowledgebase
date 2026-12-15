@@ -1,0 +1,39 @@
+<svg role="img" width="301pt" height="280pt"
+ viewBox="0.00 0.00 301.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>Services throw app errors in business words and one handler turns the kind into a status: invalid 400, unauthenticated 401, forbidden 403, not found 404, conflict 409 and rule broken 422, six kinds in all, and no status code ever appears in the service.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 282.6,-262.32 282.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M246.23,-244.32C246.23,-244.32 18.38,-244.32 18.38,-244.32 12.38,-244.32 6.38,-238.32 6.38,-232.32 6.38,-232.32 6.38,-219.24 6.38,-219.24 6.38,-213.24 12.38,-207.24 18.38,-207.24 18.38,-207.24 246.23,-207.24 246.23,-207.24 252.23,-207.24 258.23,-213.24 258.23,-219.24 258.23,-219.24 258.23,-232.32 258.23,-232.32 258.23,-238.32 252.23,-244.32 246.23,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">invalid &#45;&gt; 400</text>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the request is not valid, problems listed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M252.6,-175.24C252.6,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 252.6,-138.16 252.6,-138.16 258.6,-138.16 264.6,-144.16 264.6,-150.16 264.6,-150.16 264.6,-163.24 264.6,-163.24 264.6,-169.24 258.6,-175.24 252.6,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unauthenticated &#45;&gt; 401, forbidden &#45;&gt; 403</text>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the guard answers, in the same shape</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M132.3,-206.8C132.3,-200.04 132.3,-192.18 132.3,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="135.1,-185.24 132.3,-177.24 129.5,-185.24 135.1,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M195.98,-106.16C195.98,-106.16 68.62,-106.16 68.62,-106.16 62.62,-106.16 56.63,-100.16 56.63,-94.16 56.63,-94.16 56.63,-81.08 56.63,-81.08 56.63,-75.08 62.63,-69.08 68.63,-69.08 68.63,-69.08 195.98,-69.08 195.98,-69.08 201.98,-69.08 207.98,-75.08 207.98,-81.08 207.98,-81.08 207.98,-94.16 207.98,-94.16 207.98,-100.16 201.98,-106.16 195.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not_found &#45;&gt; 404</text>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dish 99 was not found</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M132.3,-137.72C132.3,-130.96 132.3,-123.1 132.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="135.1,-116.16 132.3,-108.16 129.5,-116.16 135.1,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M233.1,-37.08C233.1,-37.08 31.5,-37.08 31.5,-37.08 25.5,-37.08 19.5,-31.08 19.5,-25.08 19.5,-25.08 19.5,-12 19.5,-12 19.5,-6 25.5,0 31.5,0 31.5,0 233.1,0 233.1,0 239.1,0 245.1,-6 245.1,-12 245.1,-12 245.1,-25.08 245.1,-25.08 245.1,-31.08 239.1,-37.08 233.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">conflict &#45;&gt; 409, rule_broken &#45;&gt; 422</text>
+<text xml:space="preserve" text-anchor="middle" x="132.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">duplicate name, house rules</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M132.3,-68.64C132.3,-61.88 132.3,-54.02 132.3,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="135.1,-47.08 132.3,-39.08 129.5,-47.08 135.1,-47.08"/>
+</g>
+</g>
+</svg>

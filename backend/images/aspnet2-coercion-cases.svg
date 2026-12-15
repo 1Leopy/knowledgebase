@@ -1,0 +1,35 @@
+<svg role="img" width="675pt" height="142pt"
+ viewBox="0.00 0.00 675.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Coercing URL text into typed values at the door: the dish slot in /menu/2 becomes the integer 2 and available true becomes a boolean, while /menu/abc fits no route and available maybe cannot become a boolean, 2 coercions accepted and 2 refused in all.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 657.35,-124.16 657.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M272.1,-106.16C272.1,-106.16 24,-106.16 24,-106.16 18,-106.16 12,-100.16 12,-94.16 12,-94.16 12,-81.08 12,-81.08 12,-75.08 18,-69.08 24,-69.08 24,-69.08 272.1,-69.08 272.1,-69.08 278.1,-69.08 284.1,-75.08 284.1,-81.08 284.1,-81.08 284.1,-94.16 284.1,-94.16 284.1,-100.16 278.1,-106.16 272.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="148.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu/2</text>
+<text xml:space="preserve" text-anchor="middle" x="148.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">route text 2 becomes int 2, dish 2 answers</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M284.1,-37.08C284.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 284.1,0 284.1,0 290.1,0 296.1,-6 296.1,-12 296.1,-12 296.1,-25.08 296.1,-25.08 296.1,-31.08 290.1,-37.08 284.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="148.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu/abc</text>
+<text xml:space="preserve" text-anchor="middle" x="148.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">abc is not int&#45;shaped: no route, framework 404</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.05,-68.64C148.05,-61.88 148.05,-54.02 148.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="150.85,-47.08 148.05,-39.08 145.25,-47.08 150.85,-47.08"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M624.73,-106.16C624.73,-106.16 335.38,-106.16 335.38,-106.16 329.38,-106.16 323.38,-100.16 323.38,-94.16 323.38,-94.16 323.38,-81.08 323.38,-81.08 323.38,-75.08 329.38,-69.08 335.38,-69.08 335.38,-69.08 624.73,-69.08 624.73,-69.08 630.73,-69.08 636.73,-75.08 636.73,-81.08 636.73,-81.08 636.73,-94.16 636.73,-94.16 636.73,-100.16 630.73,-106.16 624.73,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="480.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">?available=true</text>
+<text xml:space="preserve" text-anchor="middle" x="480.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">query text true becomes bool true, 2 dishes listed</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M627.35,-37.08C627.35,-37.08 332.75,-37.08 332.75,-37.08 326.75,-37.08 320.75,-31.08 320.75,-25.08 320.75,-25.08 320.75,-12 320.75,-12 320.75,-6 326.75,0 332.75,0 332.75,0 627.35,0 627.35,0 633.35,0 639.35,-6 639.35,-12 639.35,-12 639.35,-25.08 639.35,-25.08 639.35,-31.08 633.35,-37.08 627.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="480.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">?available=maybe</text>
+<text xml:space="preserve" text-anchor="middle" x="480.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">maybe is not bool&#45;shaped: the door refuses it, 400</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M480.05,-68.64C480.05,-61.88 480.05,-54.02 480.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="482.85,-47.08 480.05,-39.08 477.25,-47.08 482.85,-47.08"/>
+</g>
+</g>
+</svg>

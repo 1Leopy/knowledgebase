@@ -1,0 +1,39 @@
+<svg role="img" width="1203pt" height="73pt"
+ viewBox="0.00 0.00 1203.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Describing good input on the records: NewDish carries 3 rules and DishChanges carries 2 rules for fields that are present, 5 described rules in all, and unknown JSON fields are stripped at binding so a sent id of 999 and available false never reach the store.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1185.15,-55.08 1185.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M296.1,-37.08C296.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 296.1,0 296.1,0 302.1,0 308.1,-6 308.1,-12 308.1,-12 308.1,-25.08 308.1,-25.08 308.1,-31.08 302.1,-37.08 296.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="154.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST body arrives</text>
+<text xml:space="preserve" text-anchor="middle" x="154.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">name, priceNaira, plus id 999 and available false</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M580.7,-37.08C580.7,-37.08 352.1,-37.08 352.1,-37.08 346.1,-37.08 340.1,-31.08 340.1,-25.08 340.1,-25.08 340.1,-12 340.1,-12 340.1,-6 346.1,0 352.1,0 352.1,0 580.7,0 580.7,0 586.7,0 592.7,-6 592.7,-12 592.7,-12 592.7,-25.08 592.7,-25.08 592.7,-31.08 586.7,-37.08 580.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">binding to the NewDish record</text>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unknown fields stripped, 2 fields bound</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M308.41,-18.54C315.82,-18.54 323.23,-18.54 330.58,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="330.34,-21.34 338.34,-18.54 330.34,-15.74 330.34,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M865.3,-37.08C865.3,-37.08 636.7,-37.08 636.7,-37.08 630.7,-37.08 624.7,-31.08 624.7,-25.08 624.7,-25.08 624.7,-12 624.7,-12 624.7,-6 630.7,0 636.7,0 636.7,0 865.3,0 865.3,0 871.3,0 877.3,-6 877.3,-12 877.3,-12 877.3,-25.08 877.3,-25.08 877.3,-31.08 871.3,-37.08 865.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="751" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the description on the record</text>
+<text xml:space="preserve" text-anchor="middle" x="751" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">name 1 to 80 characters, price above 0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M593,-18.54C600.25,-18.54 607.57,-18.54 614.85,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="614.56,-21.34 622.56,-18.54 614.56,-15.74 614.56,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1155.15,-37.08C1155.15,-37.08 921.3,-37.08 921.3,-37.08 915.3,-37.08 909.3,-31.08 909.3,-25.08 909.3,-25.08 909.3,-12 909.3,-12 909.3,-6 915.3,0 921.3,0 921.3,0 1155.15,0 1155.15,0 1161.15,0 1167.15,-6 1167.15,-12 1167.15,-12 1167.15,-25.08 1167.15,-25.08 1167.15,-31.08 1161.15,-37.08 1155.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1038.23" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the store assigns id 4 and available true</text>
+<text xml:space="preserve" text-anchor="middle" x="1038.23" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sent values 999 and false are gone</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M877.93,-18.54C885.17,-18.54 892.47,-18.54 899.75,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="899.45,-21.34 907.45,-18.54 899.45,-15.74 899.45,-21.34"/>
+</g>
+</g>
+</svg>

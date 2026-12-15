@@ -1,0 +1,39 @@
+<svg role="img" width="1213pt" height="73pt"
+ viewBox="0.00 0.00 1213.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The migration runner on a fresh database: 001 creates dishes and 002 creates orders, each file applied once inside its own transaction and recorded in schema migrations, so a second run applies 0 new files.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1194.9,-55.08 1194.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M283.35,-37.08C283.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 283.35,0 283.35,0 289.35,0 295.35,-6 295.35,-12 295.35,-12 295.35,-25.08 295.35,-25.08 295.35,-31.08 289.35,-37.08 283.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="147.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">migrations folder</text>
+<text xml:space="preserve" text-anchor="middle" x="147.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">001_create_dishes.sql, 002_create_orders.sql</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M612.2,-37.08C612.2,-37.08 339.35,-37.08 339.35,-37.08 333.35,-37.08 327.35,-31.08 327.35,-25.08 327.35,-25.08 327.35,-12 327.35,-12 327.35,-6 333.35,0 339.35,0 339.35,0 612.2,0 612.2,0 618.2,0 624.2,-6 624.2,-12 624.2,-12 624.2,-25.08 624.2,-25.08 624.2,-31.08 618.2,-37.08 612.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="475.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first migrate run</text>
+<text xml:space="preserve" text-anchor="middle" x="475.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 files applied, 2 rows recorded, tables created</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M295.98,-18.54C303.16,-18.54 310.38,-18.54 317.59,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="317.19,-21.34 325.19,-18.54 317.19,-15.74 317.19,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M881.05,-37.08C881.05,-37.08 668.2,-37.08 668.2,-37.08 662.2,-37.08 656.2,-31.08 656.2,-25.08 656.2,-25.08 656.2,-12 656.2,-12 656.2,-6 662.2,0 668.2,0 668.2,0 881.05,0 881.05,0 887.05,0 893.05,-6 893.05,-12 893.05,-12 893.05,-25.08 893.05,-25.08 893.05,-31.08 887.05,-37.08 881.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="774.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">second migrate run</text>
+<text xml:space="preserve" text-anchor="middle" x="774.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 new files applied, nothing changes</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M624.77,-18.54C632.12,-18.54 639.47,-18.54 646.75,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="646.42,-21.34 654.42,-18.54 646.42,-15.74 646.42,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1164.9,-37.08C1164.9,-37.08 937.05,-37.08 937.05,-37.08 931.05,-37.08 925.05,-31.08 925.05,-25.08 925.05,-25.08 925.05,-12 925.05,-12 925.05,-6 931.05,0 937.05,0 937.05,0 1164.9,0 1164.9,0 1170.9,0 1176.9,-6 1176.9,-12 1176.9,-12 1176.9,-25.08 1176.9,-25.08 1176.9,-31.08 1170.9,-37.08 1164.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1050.97" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">seed inserts follow</text>
+<text xml:space="preserve" text-anchor="middle" x="1050.97" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 dishes with ids 1, 2, 3, next identity 4</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M893.57,-18.54C900.82,-18.54 908.14,-18.54 915.45,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="915.19,-21.34 923.19,-18.54 915.19,-15.74 915.19,-21.34"/>
+</g>
+</g>
+</svg>

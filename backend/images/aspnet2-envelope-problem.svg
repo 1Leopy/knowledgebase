@@ -1,0 +1,30 @@
+<svg role="img" width="862pt" height="73pt"
+ viewBox="0.00 0.00 862.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The two answer shapes chosen once: every success carries its value in data, lists adding meta with the count 3 over the seed, and every failure is a problem details body with type, title, status, detail, code and requestId, plus errors on a validation failure.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 843.55,-55.08 843.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M266.85,-37.08C266.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 266.85,0 266.85,0 272.85,0 278.85,-6 278.85,-12 278.85,-12 278.85,-25.08 278.85,-25.08 278.85,-31.08 272.85,-37.08 266.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="139.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">success: data, and meta on lists</text>
+<text xml:space="preserve" text-anchor="middle" x="139.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu answers data with meta count 3</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M553.7,-37.08C553.7,-37.08 322.85,-37.08 322.85,-37.08 316.85,-37.08 310.85,-31.08 310.85,-25.08 310.85,-25.08 310.85,-12 310.85,-12 310.85,-6 316.85,0 322.85,0 322.85,0 553.7,0 553.7,0 559.7,0 565.7,-6 565.7,-12 565.7,-12 565.7,-25.08 565.7,-25.08 565.7,-31.08 559.7,-37.08 553.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="438.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">failure: problem details</text>
+<text xml:space="preserve" text-anchor="middle" x="438.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">type, title, status, detail, code, requestId</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M279.29,-18.54C286.61,-18.54 293.96,-18.54 301.27,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="300.99,-21.34 308.99,-18.54 300.99,-15.74 300.99,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M813.55,-37.08C813.55,-37.08 609.7,-37.08 609.7,-37.08 603.7,-37.08 597.7,-31.08 597.7,-25.08 597.7,-25.08 597.7,-12 597.7,-12 597.7,-6 603.7,0 609.7,0 609.7,0 813.55,0 813.55,0 819.55,0 825.55,-6 825.55,-12 825.55,-12 825.55,-25.08 825.55,-25.08 825.55,-31.08 819.55,-37.08 813.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="711.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">validation failure adds errors</text>
+<text xml:space="preserve" text-anchor="middle" x="711.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the list of problems from the helper</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M566.21,-18.54C573.48,-18.54 580.79,-18.54 588.05,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="587.69,-21.34 595.69,-18.54 587.69,-15.74 587.69,-21.34"/>
+</g>
+</g>
+</svg>

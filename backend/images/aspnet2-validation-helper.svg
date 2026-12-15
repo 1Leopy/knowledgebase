@@ -1,0 +1,39 @@
+<svg role="img" width="948pt" height="135pt"
+ viewBox="0.00 0.00 948.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>One validation helper at every door: a body that binds is checked by rules on its record, the empty name and zero price dish collects 2 problems and answers 400 naming both, a clean dish collects 0 and reaches the service, and a body that cannot bind never reaches the helper.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 929.8,-117.08 929.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M239.85,-68.08C239.85,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 239.85,-31 239.85,-31 245.85,-31 251.85,-37 251.85,-43 251.85,-43 251.85,-56.08 251.85,-56.08 251.85,-62.08 245.85,-68.08 239.85,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="125.92" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the body binds to its record</text>
+<text xml:space="preserve" text-anchor="middle" x="125.92" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">or binding fails first: price text free, 400</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M591.95,-68.08C591.95,-68.08 295.85,-68.08 295.85,-68.08 289.85,-68.08 283.85,-62.08 283.85,-56.08 283.85,-56.08 283.85,-43 283.85,-43 283.85,-37 289.85,-31 295.85,-31 295.85,-31 591.95,-31 591.95,-31 597.95,-31 603.95,-37 603.95,-43 603.95,-43 603.95,-56.08 603.95,-56.08 603.95,-62.08 597.95,-68.08 591.95,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="443.9" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">InputValidator.Validate</text>
+<text xml:space="preserve" text-anchor="middle" x="443.9" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">runs every rule on the record, collects all problems</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M252.26,-49.54C259.47,-49.54 266.77,-49.54 274.11,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="273.9,-52.34 281.9,-49.54 273.9,-46.74 273.9,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M888.55,-99.08C888.55,-99.08 659.2,-99.08 659.2,-99.08 653.2,-99.08 647.2,-93.08 647.2,-87.08 647.2,-87.08 647.2,-74 647.2,-74 647.2,-68 653.2,-62 659.2,-62 659.2,-62 888.55,-62 888.55,-62 894.55,-62 900.55,-68 900.55,-74 900.55,-74 900.55,-87.08 900.55,-87.08 900.55,-93.08 894.55,-99.08 888.55,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="773.88" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 problems: name, priceNaira</text>
+<text xml:space="preserve" text-anchor="middle" x="773.88" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">answer 400 listing both, service visits 0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M604.56,-64.63C615.53,-65.67 626.51,-66.71 637.33,-67.73"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="637.05,-70.51 645.28,-68.48 637.58,-64.94 637.05,-70.51"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M899.8,-37.08C899.8,-37.08 647.95,-37.08 647.95,-37.08 641.95,-37.08 635.95,-31.08 635.95,-25.08 635.95,-25.08 635.95,-12 635.95,-12 635.95,-6 641.95,0 647.95,0 647.95,0 899.8,0 899.8,0 905.8,0 911.8,-6 911.8,-12 911.8,-12 911.8,-25.08 911.8,-25.08 911.8,-31.08 905.8,-37.08 899.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="773.88" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 problems</text>
+<text xml:space="preserve" text-anchor="middle" x="773.88" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the service runs once with a trusted record</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M604.56,-34.45C611.89,-33.76 619.24,-33.06 626.53,-32.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="626.54,-35.18 634.24,-31.64 626.01,-29.61 626.54,-35.18"/>
+</g>
+</g>
+</svg>

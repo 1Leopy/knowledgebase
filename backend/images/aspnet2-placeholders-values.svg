@@ -1,0 +1,39 @@
+<svg role="img" width="1231pt" height="73pt"
+ viewBox="0.00 0.00 1231.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Why placeholders stop injection: the insert SQL carries the placeholders @name and @priceNaira, the payload text travels as the name value and is stored word for word, and the dishes table stands afterwards with its count grown by the insert alone, 3 to 4.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1212.9,-55.08 1212.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M374.85,-37.08C374.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 374.85,0 374.85,0 380.85,0 386.85,-6 386.85,-12 386.85,-12 386.85,-25.08 386.85,-25.08 386.85,-31.08 380.85,-37.08 374.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="193.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the SQL text</text>
+<text xml:space="preserve" text-anchor="middle" x="193.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">INSERT ... VALUES (@name, @priceNaira), no client text in it</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M651.95,-37.08C651.95,-37.08 430.85,-37.08 430.85,-37.08 424.85,-37.08 418.85,-31.08 418.85,-25.08 418.85,-25.08 418.85,-12 418.85,-12 418.85,-6 424.85,0 430.85,0 430.85,0 651.95,0 651.95,0 657.95,0 663.95,-6 663.95,-12 663.95,-12 663.95,-25.08 663.95,-25.08 663.95,-31.08 657.95,-37.08 651.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="541.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the values, sent separately</text>
+<text xml:space="preserve" text-anchor="middle" x="541.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the payload travels as the name value</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M387.39,-18.54C394.8,-18.54 402.16,-18.54 409.42,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="409.03,-21.34 417.03,-18.54 409.03,-15.74 409.03,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M921.55,-37.08C921.55,-37.08 707.95,-37.08 707.95,-37.08 701.95,-37.08 695.95,-31.08 695.95,-25.08 695.95,-25.08 695.95,-12 695.95,-12 695.95,-6 701.95,0 707.95,0 707.95,0 921.55,0 921.55,0 927.55,0 933.55,-6 933.55,-12 933.55,-12 933.55,-25.08 933.55,-25.08 933.55,-31.08 927.55,-37.08 921.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="814.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stored word for word as a dish name</text>
+<text xml:space="preserve" text-anchor="middle" x="814.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dishes count 3 to 4 by this insert</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M664.58,-18.54C671.8,-18.54 679.07,-18.54 686.31,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="685.95,-21.34 693.95,-18.54 685.95,-15.74 685.95,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1182.9,-37.08C1182.9,-37.08 977.55,-37.08 977.55,-37.08 971.55,-37.08 965.55,-31.08 965.55,-25.08 965.55,-25.08 965.55,-12 965.55,-12 965.55,-6 971.55,0 977.55,0 977.55,0 1182.9,0 1182.9,0 1188.9,0 1194.9,-6 1194.9,-12 1194.9,-12 1194.9,-25.08 1194.9,-25.08 1194.9,-31.08 1188.9,-37.08 1182.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1080.23" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the table was never parsed as SQL</text>
+<text xml:space="preserve" text-anchor="middle" x="1080.23" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SELECT still answers the menu</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M934,-18.54C941.31,-18.54 948.68,-18.54 956.01,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="955.75,-21.34 963.75,-18.54 955.75,-15.74 955.75,-21.34"/>
+</g>
+</g>
+</svg>
