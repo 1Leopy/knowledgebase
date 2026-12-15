@@ -262,12 +262,12 @@ If your role has little to show, your "portfolio" can be one or two case studies
 
 You can say what a portfolio is and who needs one most, lay it out top to bottom, choose and prove your strongest work, and learn from four real portfolios. Your LinkedIn, CV and portfolio now link to each other and tell one story.
 
-**Next:** [[job-search/11-advertised-roles|Advertised Roles: Finding and Reading Openings]], which starts part 4: finding the companies to send all this to.
+**Next:** [[job-search/11-two-ways-to-find-opportunities|Two Ways to Find Opportunities]], which starts part 4: finding the companies to send all this to.
 
 ## About this lesson
 <!-- bite: 39d89c59-c35d-411b-9261-cb934e4d24bb -->
 
 - **Level:** beginner. Lesson 10 of [[job-search/index|Job Search]], part 3 (profile).
-- **Source:** A Timmy's job search video, Module 3: his case file on portfolios (two engineers his company says it placed days before recording, a go-to-market engineer friend, a product designer he found online), his advice on websites, strongest work, live apps and walk-through videos, and linking profiles together. The placements and the 35-company run are his own account, not independently checked; the people are left unnamed, and his pitch for his company's training programme is left out. The tailor's shop picture, the page order as a numbered list and the quiz examples are ours. The video has no separate lesson on making proof of work for one application; that comes in part 6 ([[job-search/19-proof-and-closing|Proof and Closing]]).
+- **Source:** A Timmy's job search video, Module 3: his case file on portfolios (two engineers his company says it placed days before recording, a go-to-market engineer friend, a product designer he found online), his advice on websites, strongest work, live apps and walk-through videos, and linking profiles together. The placements and the 35-company run are his own account, not independently checked; the people are left unnamed, and his pitch for his company's training programme is left out. The tailor's shop picture, the page order as a numbered list and the quiz examples are ours. The video has no separate lesson on making proof of work for one application; that comes in part 6 ([[job-search/22-proof-and-closing|Proof and Closing]]).
 - **Pictures:** made by `scripts/diagrams/jobsearch.py`.
 - **Written:** 2026-12-15, in our own words from the video.

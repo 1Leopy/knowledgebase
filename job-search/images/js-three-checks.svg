@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 192" width="860" height="192" role="img">
+<title>Three checks before applying to an advert: you can do the job, they are open to hiring from abroad, and it was posted recently</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="430.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Is this advert worth applying to? Three checks</text>
+<rect x="30.0" y="46.0" width="180.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">1. Skill fit</text>
+<text x="230.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">read the full advert on their careers page; apply only if you can do it</text>
+<rect x="30.0" y="90.0" width="180.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">2. Open to abroad</text>
+<text x="230.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">look for clues; check where their people already work</text>
+<rect x="30.0" y="134.0" width="180.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="120.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">3. Recent</text>
+<text x="230.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">posted in the past week, ideally; old adverts are often nearly filled</text>
+</svg>

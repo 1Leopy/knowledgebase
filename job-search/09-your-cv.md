@@ -97,7 +97,7 @@ The rules from lesson 08 apply here too:
 
 **Proofread everything.** Typos are a red flag on anything with your name on it: the CV, your LinkedIn, your portfolio, every message.
 
-**Follow up on your applications.** Lesson 24 covers how; staying in the reviewer's mind is part of the work.
+**Follow up on your applications.** Lesson 27 covers how; staying in the reviewer's mind is part of the work.
 
 ## Don't spray and pray
 <!-- bite: edb6d3c2-c13e-4d30-8e9c-181a1320e527 -->
@@ -116,7 +116,7 @@ Whether to tailor your CV for every single application is a matter of taste. His
 1. **Keep one main CV for your target role**, with the tools and skills that apply in most adverts for it. Your plan makes this possible: you know the role.
 2. **When an advert stresses a few particular things,** add them. With an AI assistant, that takes minutes: you ask it to help you make the edit, not to think for you.
 
-There's a second reason to tailor: the screening system. If an advert asks for a tool and your CV never names it, a machine can reject you before a person ever reads it. Lesson 11 shows how to read an advert for these words.
+There's a second reason to tailor: the screening system. If an advert asks for a tool and your CV never names it, a machine can reject you before a person ever reads it. Lessons 13 and 16 show how to read an advert closely.
 
 ## Link everything together
 <!-- bite: 1f625042-c563-4ddd-8510-0a9e507781e4 -->

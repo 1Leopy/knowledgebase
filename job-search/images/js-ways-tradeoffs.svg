@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img">
+<title>Advertised and created opportunities compared on timing, what they want, competition, flexibility and choice</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Advertised or created: the trade-offs</text>
+<text x="345.0" y="60.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Advertised</text>
+<text x="690.0" y="60.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Created</text>
+<rect x="20.0" y="72.0" width="150.0" height="32.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="93.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Timing</text>
+<text x="190.0" y="93.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">right: they need someone now</text>
+<text x="530.0" y="93.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">may be wrong: no budget, not a priority yet</text>
+<rect x="20.0" y="112.0" width="150.0" height="32.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="133.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">What they want</text>
+<text x="190.0" y="133.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">written in the advert</text>
+<text x="530.0" y="133.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">you work it out from research</text>
+<rect x="20.0" y="152.0" width="150.0" height="32.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="173.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Competition</text>
+<text x="190.0" y="173.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">high: many applicants</text>
+<text x="530.0" y="173.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">low: often just you</text>
+<rect x="20.0" y="192.0" width="150.0" height="32.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="213.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Flexibility</text>
+<text x="190.0" y="213.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">fixed role and fixed process</text>
+<text x="530.0" y="213.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">you can shape the role; shorter process</text>
+<rect x="20.0" y="232.0" width="150.0" height="32.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="253.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Choice</text>
+<text x="190.0" y="253.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">only companies with openings</text>
+<text x="530.0" y="253.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">any company you choose</text>
+</svg>

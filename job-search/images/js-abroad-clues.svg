@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 324" width="860" height="324" role="img">
+<title>Clues that a company may or may not hire from abroad: three good signs and three warning signs</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="430.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Will they hire from abroad? Clues</text>
+<rect x="30.0" y="46.0" width="130.0" height="34.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">good sign</text>
+<text x="180.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">staff already working in other countries (People tab)</text>
+<rect x="30.0" y="90.0" width="130.0" height="34.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">good sign</text>
+<text x="180.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">"available on Slack from 9 to 5 Central European Time"</text>
+<rect x="30.0" y="134.0" width="130.0" height="34.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">good sign</text>
+<text x="180.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">pay pitched for offshore hires, or "distributed global team"</text>
+<rect x="30.0" y="178.0" width="130.0" height="34.0" fill="#fee2e2" stroke="#dc2626" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">warning</text>
+<text x="180.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">very high local pay for the level</text>
+<rect x="30.0" y="222.0" width="130.0" height="34.0" fill="#fee2e2" stroke="#dc2626" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">warning</text>
+<text x="180.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">local-only benefits: pension, local health insurance</text>
+<rect x="30.0" y="266.0" width="130.0" height="34.0" fill="#fee2e2" stroke="#dc2626" stroke-width="1" fill-opacity="1"/>
+<text x="95.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">warning</text>
+<text x="180.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">their other adverts say on-site or hybrid; everyone in one country</text>
+</svg>

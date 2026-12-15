@@ -217,12 +217,12 @@ def lesson04():
     s.save('js-five-steps.svg', OUT)
 
     # Where each step is taught in this subject.
-    where = [('1. Research companies', 'part 4, lessons 11 to 13'), ('2. Find the right contact', 'part 5, lessons 15 and 16'),
-             ('3. Understand their needs', 'lesson 14'), ('4. Craft and send outreach', 'part 6, lessons 17 to 21'),
-             ('5. Repeat and improve', 'part 7, lessons 22 to 24')]
+    where = [('1. Research companies', 'part 4, lessons 11 to 15'), ('2. Find the right contact', 'part 5, lessons 18 and 19'),
+             ('3. Understand their needs', 'lessons 16 and 17'), ('4. Craft and send outreach', 'part 6, lessons 20 to 24'),
+             ('5. Repeat and improve', 'part 7, lessons 25 to 27')]
     assert [a for a, _ in where] == [n for n, _, _ in steps]
     w, h = 700, 60 + len(where) * 44
-    s = Svg(w, h, 'Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lesson 14, '
+    s = Svg(w, h, 'Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lessons 16 and 17, '
                   'outreach in part 6, and repeating and improving in part 7')
     s.text(w / 2, 28, 'Where this subject teaches each step', size=16, weight='bold')
     for i, (st, at) in enumerate(where):
@@ -289,7 +289,7 @@ def lesson06():
         s.rect(x, 110, 220, 90, TINT[col], stroke=col)
         s.text(x + 110, 145, how, size=14, weight='bold')
         s.text(x + 110, 172, f'e.g. {who}', size=12, color=GREY)
-    s.text(w / 2, 232, 'created openings: companies with no advert that you pitch anyway (lesson 12)', size=12, color=GREY)
+    s.text(w / 2, 232, 'created openings: companies with no advert that you pitch anyway (lessons 11 and 14)', size=12, color=GREY)
     s.save('js-plan-to-sources.svg', OUT)
 
     # Case file 2 (his claims): five applications, two roles.
@@ -510,6 +510,272 @@ def lesson10():
     s.save('js-case-file-3.svg', OUT)
 
 
+def rows_picture(name, title, heading, rows, label_w=190, w=860, colour=BLUE):
+    """A simple two-column picture: a coloured label box and a line of text per row."""
+    h = 60 + len(rows) * 44
+    s = Svg(w, h, title)
+    s.text(w / 2, 28, heading, size=16, weight='bold')
+    for i, row in enumerate(rows):
+        lab, text = row[0], row[1]
+        col = row[2] if len(row) > 2 else colour
+        y = 46 + i * 44
+        s.rect(30, y, label_w, 34, TINT[col], stroke=col)
+        s.text(30 + label_w / 2, y + 22, lab, size=13, weight='bold')
+        s.text(50 + label_w, y + 22, text, size=13, anchor='start')
+    s.save(name, OUT)
+
+
+def lesson11():
+    """11: the two ways to find opportunities; their trade-offs."""
+    w, h = 900, 250
+    s = Svg(w, h, 'Two ways to find opportunities. Advertised: career pages, LinkedIn Jobs, job boards, hiring posts. '
+                  'Created: companies that often need your skill, companies in a field you know, companies you would love to join')
+    s.text(w / 2, 28, 'Two ways to find opportunities', size=16, weight='bold')
+    sides = [('Advertised: they posted a role', BLUE, ['company career pages', 'LinkedIn Jobs', 'job boards',
+                                                        'hiring posts on LinkedIn or X']),
+             ('Created: no role posted yet', GREEN, ['companies that often need your skill (skill fit)',
+                                                     'companies in a field you know (mission fit)',
+                                                     'companies you would love to join'])]
+    for i, (head, col, items) in enumerate(sides):
+        x = 20 + i * 440
+        s.rect(x, 48, 420, 34, TINT[col], stroke=col)
+        s.text(x + 210, 71, head, size=14, weight='bold')
+        for j, it in enumerate(items):
+            s.text(x + 16, 110 + j * 30, f'- {it}', size=13, anchor='start')
+    s.save('js-two-ways.svg', OUT)
+
+    rows = [('Timing', 'right: they need someone now', 'may be wrong: no budget, not a priority yet'),
+            ('What they want', 'written in the advert', 'you work it out from research'),
+            ('Competition', 'high: many applicants', 'low: often just you'),
+            ('Flexibility', 'fixed role and fixed process', 'you can shape the role; shorter process'),
+            ('Choice', 'only companies with openings', 'any company you choose')]
+    w, h = 900, 80 + len(rows) * 40
+    s = Svg(w, h, 'Advertised and created opportunities compared on timing, what they want, competition, flexibility '
+                  'and choice')
+    s.text(w / 2, 28, 'Advertised or created: the trade-offs', size=16, weight='bold')
+    s.text(345, 60, 'Advertised', size=14, weight='bold', color=BLUE)
+    s.text(690, 60, 'Created', size=14, weight='bold', color=GREEN)
+    for i, (lab, adv, cre) in enumerate(rows):
+        y = 72 + i * 40
+        s.rect(20, y, 150, 32, TINT[GREY], stroke=GREY)
+        s.text(95, y + 21, lab, size=13, weight='bold')
+        s.text(190, y + 21, adv, size=12, anchor='start')
+        s.text(530, y + 21, cre, size=12, anchor='start')
+    s.save('js-ways-tradeoffs.svg', OUT)
+
+
+def lesson12():
+    """12: search operators on a set of example adverts; start narrow, then widen (example counts)."""
+    adverts = {
+        1: 'content writer, software company',
+        2: 'content marketer, software company',
+        3: 'content writer, internship',
+        4: 'content writer, property company',
+        5: 'video editor, software company',
+    }
+
+    def has(i, word):
+        return word in adverts[i]
+    every = set(adverts)
+    writer = {i for i in every if has(i, 'content writer')}
+    marketer = {i for i in every if has(i, 'content marketer')}
+    software = {i for i in every if has(i, 'software')}
+    intern = {i for i in every if has(i, 'intern')}
+    either = writer | marketer
+    both = writer & software
+    grouped = (either & software) - intern
+    assert writer == {1, 3, 4} and either == {1, 2, 3, 4} and both == {1} and grouped == {1, 2}
+    rows = [('"content writer"', 'adverts 1, 3, 4', 'exact words'),
+            ('... OR "content marketer"', 'adverts 1, 2, 3, 4', 'either: widens'),
+            ('"content writer" AND software', 'advert 1', 'both: narrows'),
+            ('(writer OR marketer) AND software NOT intern', 'adverts 1, 2', 'group, then exclude')]
+    assert [len(writer), len(either), len(both), len(grouped)] == [3, 4, 1, 2]
+    w, h = 900, 230 + len(rows) * 40
+    s = Svg(w, h, 'Search operators on five example adverts: quotes find exact words, OR widens, AND narrows, NOT '
+                  'excludes, and brackets group')
+    s.text(w / 2, 28, 'Search operators on five example adverts', size=16, weight='bold')
+    for j, (i, text) in enumerate(adverts.items()):
+        s.text(40, 62 + j * 26, f'advert {i}: {text}', size=13, anchor='start')
+    for k, (query, result, note) in enumerate(rows):
+        y = 210 + k * 40
+        s.rect(20, y, 420, 32, TINT[BLUE], stroke=BLUE)
+        s.text(30, y + 21, query, size=12, anchor='start', weight='bold')
+        s.text(460, y + 21, result, size=13, anchor='start')
+        s.text(640, y + 21, note, size=12, anchor='start', color=GREY)
+    s.save('js-search-operators.svg', OUT)
+
+    steps = [('past 24 hours + under 10 applicants', 6), ('past 24 hours', 18), ('past week + under 10 applicants', 25),
+             ('past week', 70)]   # example counts
+    assert all(a[1] < b[1] for a, b in zip(steps, steps[1:]))
+    w, h = 820, 60 + len(steps) * 44
+    s = Svg(w, h, 'Start with tight filters and widen them step by step: 6, then 18, then 25, then 70 example adverts')
+    s.text(w / 2, 28, 'Start narrow, then widen (example counts)', size=16, weight='bold')
+    for i, (lab, n) in enumerate(steps):
+        y = 46 + i * 44
+        s.text(30, y + 22, lab, size=13, anchor='start')
+        s.rect(330, y + 4, n * 6, 26, TINT[BLUE], stroke=BLUE)
+        s.text(340 + n * 6, y + 22, f'{n} adverts', size=13, anchor='start', weight='bold')
+    s.save('js-start-narrow.svg', OUT)
+
+
+def lesson13():
+    """13: the three checks for an advert; clues about hiring abroad."""
+    rows_picture('js-three-checks.svg',
+                 'Three checks before applying to an advert: you can do the job, they are open to hiring from abroad, '
+                 'and it was posted recently',
+                 'Is this advert worth applying to? Three checks',
+                 [('1. Skill fit', 'read the full advert on their careers page; apply only if you can do it'),
+                  ('2. Open to abroad', 'look for clues; check where their people already work'),
+                  ('3. Recent', 'posted in the past week, ideally; old adverts are often nearly filled')], label_w=180)
+    rows_picture('js-abroad-clues.svg',
+                 'Clues that a company may or may not hire from abroad: three good signs and three warning signs',
+                 'Will they hire from abroad? Clues',
+                 [('good sign', 'staff already working in other countries (People tab)', GREEN),
+                  ('good sign', '"available on Slack from 9 to 5 Central European Time"', GREEN),
+                  ('good sign', 'pay pitched for offshore hires, or "distributed global team"', GREEN),
+                  ('warning', 'very high local pay for the level', RED),
+                  ('warning', 'local-only benefits: pension, local health insurance', RED),
+                  ('warning', 'their other adverts say on-site or hybrid; everyone in one country', RED)],
+                 label_w=130)
+
+
+def lesson14():
+    """14: plan to company type to constraints to a list; each constraint shrinks the list (example counts)."""
+    rows_picture('js-plan-to-list.svg',
+                 'From job search plan to a company list: plan, company type, constraints, then a list from Sales '
+                 'Navigator, AI research or directories',
+                 'From your plan to a list of companies',
+                 [('Your plan', '"data analyst; I like online retail"'),
+                  ('Company type', 'data analytics consultancies'),
+                  ('Constraints', '5 to 30 staff, based in the UK, serve online shops'),
+                  ('Find them', 'Sales Navigator, AI deep research, directories'),
+                  ('Your list', 'company names in your tracker, ready to qualify')], label_w=170)
+    steps = [('data analytics consultancies', 2000), ('+ based in the UK', 600), ('+ 5 to 30 staff', 150),
+             ('+ serve online shops', 40), ('+ use one niche tool + founded this year', 3)]   # example counts
+    assert all(a[1] > b[1] for a, b in zip(steps, steps[1:]))
+    w, h = 900, 80 + len(steps) * 44
+    s = Svg(w, h, 'Each constraint shrinks the list: 2,000, then 600, 150, 40, and finally 3 example companies, '
+                  'which is too few')
+    s.text(w / 2, 28, 'Each constraint shrinks the list (example counts)', size=16, weight='bold')
+    for i, (lab, n) in enumerate(steps):
+        y = 46 + i * 44
+        col = RED if n < 10 else GREEN
+        s.text(30, y + 22, lab, size=13, anchor='start')
+        bw = max(4, n / 2000 * 420)
+        s.rect(380, y + 4, bw, 26, TINT[col], stroke=col)
+        s.text(390 + bw, y + 22, f'{n:,}', size=13, anchor='start', weight='bold')
+    s.text(w / 2, h - 16, 'three companies is too few: drop a constraint, or widen once you have tried them',
+           size=12, color=RED)
+    s.save('js-constraints-shrink.svg', OUT)
+    rows_picture('js-three-finders.svg',
+                 'Where to find companies: Sales Navigator when the constraints are filters, AI deep research when '
+                 'they are not, and directories always first',
+                 'Where to find the companies',
+                 [('Directories', 'check first, whatever you want: ready-made lists'),
+                  ('Sales Navigator', 'constraints you can filter: size, place, industry, keywords'),
+                  ('AI deep research', 'constraints you cannot filter: what they sell, who they serve, how')],
+                 label_w=180)
+
+
+def lesson15():
+    """15: Sales Navigator's two searches; the peer search (his counts); qualifying a company."""
+    peers_na, peers_both = 99, 128   # his on-screen counts
+    assert peers_both > peers_na
+    rows_picture('js-salesnav-two-searches.svg',
+                 'Sales Navigator has two searches: accounts finds companies, leads finds people such as founders',
+                 'Sales Navigator: two searches',
+                 [('Accounts', 'companies: headcount, location, industry, growth, keywords'),
+                  ('Leads', 'people: job title, location, company size, years in the company'),
+                  ('Peer search', f'people like you, at firms abroad: {peers_na} at North American firms, '
+                                  f'{peers_both} with Europe added')], label_w=150)
+    rows_picture('js-qualify-company.svg',
+                 'Five checks on a company before reaching out: you can help, they hire from abroad, they work '
+                 'remotely, they need more people like you, and size and place',
+                 'Qualifying a company: five checks',
+                 [('1. You can help', 'you can say what problem you would solve'),
+                  ('2. Hire abroad?', 'People tab; under 15 staff, try anyway'),
+                  ('3. Remote?', 'all on-site in one city: skip'),
+                  ('4. Need more of you?', 'they sell your skill, or that team is growing'),
+                  ('5. Size and place', 'small firms decide faster; busy hubs get more applicants')], label_w=200)
+
+
+def lesson16():
+    """16: effort by priority; the four questions map onto the message; the outcome behind a task."""
+    rows = [('Research', 'deeper: founder posts, news, podcasts', 'focused: the advert and the website'),
+            ('Message', 'written for this company, maybe a video', 'targeted, adapted from a reusable one'),
+            ('Proof', 'made for them, e.g. a sample', 'your best existing work')]
+    w, h = 900, 80 + len(rows) * 40
+    s = Svg(w, h, 'Effort by priority: priority 1 gets deeper research, a message written for them and proof made '
+                  'for them; priority 2 gets focused research, an adapted message and existing proof')
+    s.text(w / 2, 28, 'Match effort to conviction', size=16, weight='bold')
+    s.text(345, 60, 'Priority 1: strong fit', size=14, weight='bold', color=GREEN)
+    s.text(690, 60, 'Priority 2: other good fits', size=14, weight='bold', color=BLUE)
+    for i, (lab, p1, p2) in enumerate(rows):
+        y = 72 + i * 40
+        s.rect(20, y, 150, 32, TINT[GREY], stroke=GREY)
+        s.text(95, y + 21, lab, size=13, weight='bold')
+        s.text(190, y + 21, p1, size=12, anchor='start')
+        s.text(530, y + 21, p2, size=12, anchor='start')
+    s.save('js-effort-by-priority.svg', OUT)
+
+    pairs = [('What problem might they need help with?', 'your reason for reaching out'),
+             ('Why are you a fit?', 'what you say about yourself'),
+             ('How could you help?', 'your offer'),
+             ('What proof can you show?', 'the work or results you attach')]
+    assert len(pairs) == 4
+    w, h = 900, 60 + len(pairs) * 48
+    s = Svg(w, h, 'The four research questions map one to one onto the message: problem to reason, fit to what you '
+                  'say about yourself, help to offer, proof to evidence')
+    s.text(w / 2, 28, 'Your research becomes your message, one to one', size=16, weight='bold')
+    for i, (q, m) in enumerate(pairs):
+        y = 46 + i * 48
+        s.rect(20, y, 380, 36, TINT[BLUE], stroke=BLUE)
+        s.text(210, y + 23, q, size=13, weight='bold')
+        s.line(402, y + 18, 478, y + 18, INK, 2)
+        s.path(f'M470 {y + 12} L480 {y + 18} L470 {y + 24}', INK, 2)
+        s.rect(482, y, 398, 36, TINT[GREEN], stroke=GREEN)
+        s.text(681, y + 23, m, size=13)
+    s.save('js-four-questions.svg', OUT)
+
+    rows_picture('js-outcome-behind.svg',
+                 'The outcome behind the task: product tutorials help customers use the product and stay; sales '
+                 'dashboards show where to focus; booking calls gives sales more conversations',
+                 'The task in the advert, and the outcome behind it',
+                 [('Write tutorials', 'customers understand new features, use them, and stay'),
+                  ('Build dashboards', 'the team sees performance gaps and decides where to focus'),
+                  ('Book calls', 'sales gets more conversations with buyers, so more revenue')], label_w=180)
+
+
+def lesson17():
+    """17: the four answers for the worked advert; case file 4's board."""
+    rows_picture('js-worked-sdr.svg',
+                 'The four questions answered for a sales development role at an AI stock-planning company for '
+                 'fashion retailers',
+                 'Worked example: a sales development role, four answers',
+                 [('Problem', 'more revenue: more meetings for account executives with fashion retailers'),
+                  ('Fit', 'cold-calling software buyers; serious AI tool use; HubSpot, Sales Navigator'),
+                  ('Help', 'build lists, call buyers showing interest, follow up by email and LinkedIn'),
+                  ('Proof', 'a video of past results: meetings booked, conversion, pipeline')], label_w=110)
+    stages = ['not started', 'in progress', 'outreach', 'follow-up 1', 'call', 'follow-up 2']
+    assert len(stages) == 6
+    w, h = 900, 230
+    s = Svg(w, h, 'Case file 4: a board with six stages, from not started to follow-up 2, and for each company '
+                  'the criteria, the problems found, how she could help, and the proof she would send')
+    s.text(w / 2, 28, 'Case file 4: one board, one card per company', size=16, weight='bold')
+    for i, st in enumerate(stages):
+        x = 20 + i * 145
+        s.rect(x, 48, 135, 32, TINT[BLUE], stroke=BLUE)
+        s.text(x + 67, 69, st, size=12, weight='bold')
+    card = ['criteria: 2 to 10 staff, funded in the last 24 months, remote team',
+            'problems: no welcome emails, no re-engagement emails',
+            'help: set up lifecycle emails',
+            'proof: a short video of the gap, a plan, and a test email']
+    s.rect(165, 96, 600, 118, TINT[GREY], stroke=GREY)
+    for j, line in enumerate(card):
+        s.text(180, 122 + j * 26, line, size=13, anchor='start')
+    s.save('js-case-file-4.svg', OUT)
+
+
 if __name__ == '__main__':
     intro()
     lesson01()
@@ -522,3 +788,10 @@ if __name__ == '__main__':
     lesson08()
     lesson09()
     lesson10()
+    lesson11()
+    lesson12()
+    lesson13()
+    lesson14()
+    lesson15()
+    lesson16()
+    lesson17()
