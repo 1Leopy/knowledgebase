@@ -2,11 +2,9 @@
 
 ## What Cassandra is
 
-**Cassandra is a wide-column database built to spread huge amounts of writes across many machines with no single leader. This subject's lessons are coming soon.**
+**Cassandra is a wide-column database built to spread huge amounts of writes across many machines with no single leader.**
 
-This subject will teach every idea in the [[databases/index|databases subject]] from Cassandra's side: how you model data in it, query it, index it, keep it correct when many people write at once, and run it in production. The databases subject stays the theory that is true of every engine; this one is what Cassandra actually does. Kind of database: wide-column.
-
-**To read today:** [[databases/nosql-reference|the NoSQL reference]] covers much of this already, as one long reference page. It will be folded into the lessons.
+This subject teaches every idea in the [[databases/index|databases subject]] from Cassandra's side: how you model data in it, query it, index it, keep it correct when many people write at once, and run it in production. The databases subject stays the theory that is true of every engine; this one is what Cassandra actually does. Kind of database: wide-column.
 
 ## The project
 
@@ -14,19 +12,19 @@ Every database engine subject builds the same thing: **the data layer for Mama P
 
 ## Lesson plan
 
-The lessons aren't written yet. This is the plan.
+All 10 lessons are written: about 32,300 words and 40 diagrams across the subject. Written, not run: no Cassandra image existed on the author's machine, so lesson commands pin `cassandra:5.0` and every count is a Python model asserted in the subject diagram script, labelled modelled in the lessons and queued for live runs.
 
-1. **01 — Installing Cassandra and connecting**: running it on your laptop and talking to it for the first time.
-2. **02 — Modelling the data**: keyspaces, tables and partition keys, designed from the queries backwards.
-3. **03 — Querying**: CQL and why some queries are refused.
-4. **04 — Indexes**: primary keys, clustering columns and secondary indexes.
-5. **05 — Transactions and concurrency**: tunable consistency (`ONE`, `QUORUM`, `ALL`) and lightweight transactions.
-6. **06 — How it stores data**: the commit log, memtables, SSTables and compaction (an LSM tree).
-7. **07 — Replication and scaling**: replication across nodes and data centres, and repair.
-8. **08 — Backups and recovery**: snapshots, incremental backups and replacing a dead node.
-9. **09 — Operating it**: monitoring, tuning and the mistakes that take it down.
-10. **10 — From a backend**: using it from application code, with connection pooling and migrations.
+1. [[databases/engines/cassandra/01-installing-cassandra-and-connecting|01 — Installing Cassandra and Connecting]]: running it on your laptop and talking to it for the first time.
+2. [[databases/engines/cassandra/02-modelling-the-data|02 — Modelling the Data]]: keyspaces, tables and partition keys, designed from the queries backwards.
+3. [[databases/engines/cassandra/03-querying|03 — Querying]]: CQL and why some queries are refused.
+4. [[databases/engines/cassandra/04-indexes|04 — Indexes]]: primary keys, clustering columns and secondary indexes.
+5. [[databases/engines/cassandra/05-transactions-and-concurrency|05 — Transactions and Concurrency]]: tunable consistency (`ONE`, `QUORUM`, `ALL`) and lightweight transactions.
+6. [[databases/engines/cassandra/06-how-it-stores-data|06 — How It Stores Data]]: the commit log, memtables, SSTables and compaction (an LSM tree).
+7. [[databases/engines/cassandra/07-replication-and-scaling|07 — Replication and Scaling]]: replication across nodes and data centres, and repair.
+8. [[databases/engines/cassandra/08-backups-and-recovery|08 — Backups and Recovery]]: snapshots, incremental backups and replacing a dead node.
+9. [[databases/engines/cassandra/09-operating-it|09 — Operating It]]: monitoring, tuning and the mistakes that take it down.
+10. [[databases/engines/cassandra/10-from-a-backend|10 — From a Backend]]: using it from application code, with connection pooling and migrations.
 
 ## About this subject
 
-Status: scaffold, lessons coming soon (2026-12-01). Part of [[databases/engines/index|database engines]].
+Status: complete, 10 lessons (2026-12-14). Part of [[databases/engines/index|database engines]].
