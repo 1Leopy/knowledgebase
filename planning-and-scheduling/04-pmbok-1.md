@@ -160,7 +160,7 @@ The process groups tell you *when* things happen. The ten knowledge areas tell y
 ## Limits: editions and what the humps are not
 <!-- bite: 5412388b-cb80-417a-9f00-1f7eff9de843 -->
 
-- **The exam picture is the 6th edition's.** The 7th edition replaced process groups with eight performance domains. Mixing the two vocabularies in one answer loses marks even when the underlying work is described correctly.
+- **The exam picture is the 6th edition's.** The 7th edition replaced process groups with eight performance domains. Mixing the two vocabularies in one answer loses marks even when the underlying work is described correctly. The 8th edition exists and the class slides name it, but this subject teaches the 7th-edition domains and the 6th-edition exam picture as before, and claims no 8th-edition domains.
 - **The humps are a pattern, not measurements.** No project measured these exact curves; the diagram teaches the shape — early planning, a big executing middle, monitoring throughout. Draw that shape and label it, and do not invent numbers on the vertical axis.
 - **Groups overlap in real work.** A plan is revised during executing and a small closing check happens at each phase. The diagram is a map of emphasis, not five sealed compartments.
 

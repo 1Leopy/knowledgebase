@@ -60,6 +60,19 @@ The slides list these internal factors:
 9. **Resource availability**: how many workers and machines are free.
 10. **Employee skills**: what the team can actually do.
 
+## Project governance
+<!-- bite: cddeee70-5b09-4692-92d1-a36c20ce60ae -->
+
+Project governance is how a company decides which projects start, how they are run, and who steps in when a problem is too big for the project team. For the fence company, the approval rules and the standard fence-building checklist are part of it.
+
+A PMO is the company office that oversees its projects. There are three types:
+
+1. **Supportive PMO**: This helps the team with templates, guidance and advice, while the project manager still runs the fence job.
+2. **Controlling PMO**: This sets the rules every project must follow and checks that the project is following them, while the project manager still runs the fence job within those rules.
+3. **Directive PMO**: This takes direct charge of the project and manages the fence job itself, rather than only advising or checking the company's own project manager.
+
+A **steering committee** is the group of senior people who approve a project and settle the big questions its team cannot settle alone. An **escalation path** is the route a problem takes upward when it gets too big: from the builder to the project manager, and then to the steering committee if it still cannot be settled.
+
 ## Outside the organisation
 <!-- bite: 320b4379-e662-46bb-89c9-95d9f1b3842c -->
 
@@ -69,7 +82,7 @@ And these external ones:
 2. **Social and cultural issues**: what the community expects.
 3. **Regulations**: building codes, permits, estate rules.
 4. **Commercial databases**: published cost and productivity data.
-5. **Academic research**: new methods and materials.
+5. **Academic research**: new methods and materials, including industry studies, publications and benchmarking results.
 6. **Industry standards**: the agreed ways of doing the work.
 7. **Financial factors**: exchange rates, interest, inflation and taxes.
 8. **Physical environment**: weather and working conditions.
@@ -86,6 +99,25 @@ These come up in definitions questions, and they sound alike.
 3. **Project**: This is one unique, temporary effort, like the fence.
 4. **Program**: This is a group of related projects managed together to get benefits you wouldn't get by running them one by one. An estate developer's "fence every plot" program shares one wood supplier and one crew.
 5. **Portfolio**: This is a collection of projects, programs and operations managed as a group to meet strategic goals. The developer's whole business is its portfolio.
+
+## Product management
+<!-- bite: 1154b26a-14b2-44f4-85ec-96733a12625d -->
+
+Product management brings people, data, processes and business systems together to create, maintain and develop a product through its life. For the fence company, its builders are the people, its order records are the data, its fence-building method is the process, and its ordering and payment system is the business system, all brought together for the finished fence and gate.
+
+## Product life cycle
+<!-- bite: 1969990f-7185-42b7-a229-d5accd8775a3 -->
+
+A product life cycle is the series of phases that follows a product from its introduction to its retirement. The four phases, in order, are:
+
+1. Introduction
+2. Growth
+3. Maturity
+4. Retirement
+
+![A horizontal arrow timeline with four boxes in order, introduction, growth, maturity and retirement, showing a product moving through its life cycle from introduction to retirement](images/ps-product-life-cycle.svg)
+
+A temporary project ends at handover; the fence as a product can live on beyond it.
 
 ## Project management and the project manager
 <!-- bite: b7cced00-ac8d-4b5b-9e93-1e376906b5b5 -->

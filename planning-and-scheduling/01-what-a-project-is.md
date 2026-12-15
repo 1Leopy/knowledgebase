@@ -154,6 +154,43 @@ When the exam says "explain", one line of meaning plus one example like these ea
 
 The characteristics already hint at the rest of the subject. Complexity is why we break work down and draw networks. Risk and uncertainty is why PERT exists. Change is why plans are revised. But before any of that, a project sits inside an organisation and a wider world, and the next lesson looks at what surrounds it.
 
+## One word from a term paper to a Mars mission
+<!-- bite: f9f1c93f-38e0-4a01-92cc-f50e0cf6b5cc -->
+
+A term paper and a Manned Mars mission share one name, even though almost everything about the work differs.
+
+The shared shape is the definition from earlier: temporary work, done once, ending in a handover. A term paper ends when it is submitted. A Mars mission ends only when its result is handed over, however far away that day sits. Nothing in that shape fixes how many people are involved, or how well the cost, time and final performance can be predicted beforehand.
+
+So when someone calls a piece of work a project, ask two more questions. How large and tangled is it? And how unsure are its cost, time and performance? Those two answers place it very differently, even while the word stays the same.
+
+## Reading size against uncertainty
+<!-- bite: fc809bed-537e-49f4-b136-addb6f48b3af -->
+
+Across the bottom, complexity and size grow from Individual to Group, Organization, Multiorganization and Multination. The same scale is also shown in labour hours of cost and time, running from tens at the small end to billions at the large end. Up the side, uncertainty in cost, time and performance grows from Little through Some and Much to Very Much.
+
+![A plot with complexity and size running from individual at the left through group and organization to multination at the right and uncertainty in cost, time and performance running from little at the bottom to very much at the top, with term papers, weddings and books at the lower left, construction in the middle, basic research at the upper left and the Manhattan Project, Apollo, the Space Station and a manned Mars mission at the upper right](images/ps-typology.svg)
+
+Term papers sit at the lower left and basic research at the upper left, while the largest missions sit at the upper right.
+
+## Where the named jobs sit
+<!-- bite: b3b79ac3-c38d-48f7-9ddf-600bbf9354fe -->
+
+Jobs near the lower left share small size and low uncertainty, while jobs near the upper right share the opposite.
+
+- **Lower left:** term papers, family moves, house remodelling, weddings and books: small efforts with fairly predictable cost and time.
+- **Middle:** construction, putting a new system in place across an organisation, mergers and major litigations.
+- **Upper left:** basic research, with applied research and exploration expeditions nearby: the effort may be small while much is still unknown.
+- **Upper right:** military campaigns such as Normandy and the Panama Canal, and in the far corner the Manhattan Project, Apollo, the Space Station and a Manned Mars mission.
+
+## What moving right or up does to planning
+<!-- bite: f8645d99-af41-4517-90b3-3b95875af049 -->
+
+Moving right means more people and more organisations must pull together, across a much larger pool of labour hours. Even a well-understood job becomes a coordination problem: who waits for whom, and who hands what to whom, across groups that do not sit in one room.
+
+Moving up means the early numbers cannot be trusted as firm promises. Cost, time and performance are all uncertain, so an early estimate is a rough range to be revised as unknowns clear, not a date or a budget to be locked in at the start. A small piece of basic research can sit high here: few people, but nobody yet knows what will be found or how long finding it will take.
+
+Moving both ways at once is the hardest case in the top right corner: many organisations coordinating around estimates that keep moving. The definition stays the same. The planning burden does not: it grows with size, and it grows again with uncertainty.
+
 ## Common pitfalls
 <!-- bite: 10f95a17-68b8-4265-b237-e83ea4592da8 -->
 

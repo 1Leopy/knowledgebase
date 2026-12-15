@@ -41,6 +41,33 @@ Think of a football captain who is also the coach. On match day she shouts clear
 4. **Influence**: This is persuading people you cannot order — suppliers, officials, neighbours — by reasons, options and consequences they care about.
 5. **Authority**: This is formal power to instruct. Project managers often hold little over key people, which is why the other three moves exist.
 
+## Who commissions the work and who leads it
+<!-- bite: 19730b4e-9adf-4b73-b7d0-5b1b21a6cb43 -->
+
+The sponsor is the person or organisation that commissions the project, provides its funds and is accountable for its outcome. The project manager leads the delivery of that work day to day. The project team — on the fence job, the diggers and the painter — does the work itself. Stakeholders are everyone else affected by the project or interested in it: on the fence job, the neighbours and the estate association, as well as suppliers whose work the fence depends on.
+
+On the fence job the owner sits in the sponsor seat: the owner commissioned the fence and funds it, so decisions that change the scope or the money — a second gate, for example — are the owner's to approve. That does not make the owner part of the delivery team, and it does not make the project manager the owner of the fence: the manager leads the crew that builds it, prices the trade-offs and brings each decision back to the sponsor when the change is the sponsor's to make. The owner is also a stakeholder, as the person who will live with the finished fence, but the label that matters for a decision is the seat the person sits in for that decision.
+
+## Responsible, accountable, consulted, informed (RACI)
+<!-- bite: 40e61db9-ca72-4834-a030-1c7afe7d3044 -->
+
+Who decides what, on a project with several people involved, stops being vague when each person's part in a decision is named with one letter:
+
+- **Responsible (R)** does the work of carrying the decision through: gathering the options, updating the plan, or preparing the handover.
+- **Accountable (A)** owns the final say on the decision. Exactly one role is accountable for each decision, even when others do the work.
+- **Consulted (C)** is asked before the decision is made: the input is considered, but the final say lies elsewhere.
+- **Informed (I)** is told after the decision is made: no input is sought beforehand.
+
+On the fence job, three decisions look like this:
+
+| Decision | Sponsor | Project manager | Team | Stakeholders |
+|---|---|---|---|---|
+| Approve an extra gate | **A**: approves the extra gate and its cost | **R**: prices the options and updates the plan | **C**: crew lead asked whether the date and sequence can hold | **I**: neighbours and association told after approval |
+| Choose the paint colour | **A**: has the final say on the colour | **C**: asked on cost and time before the choice is settled | **R**: prepares the sample board and chosen paint, and coats the gate | **I**: told after the colour is picked |
+| Sign off the handover | **A**: accepts the finished fence | **R**: runs the walk-through and the list of unfinished items | **C**: crew lead asked about the unfinished items | **I**: told the handover is complete |
+
+Each row has exactly one **A**: the sponsor owns all three fence decisions, while the responsible, consulted and informed seats move between decisions.
+
 ## Seeing the four moves
 <!-- bite: f1681d75-2b59-46b2-aa68-880e5f3c2125 -->
 
@@ -91,6 +118,17 @@ Neither conversation used authority, because none existed. Both moved the projec
 The leader decides with the crew present, out loud: dig the remaining holes tomorrow morning, stack spoil covered, and set a midday check — if the rain lands early, stop, cover, and re-inspect edges before resuming; the one-day float C and E hold (lesson 14) absorbs a morning lost, but a collapsed trench absorbs nothing. The decision, its reason and its trigger are said before the rain tests them, so nobody improvises at midday.
 
 Deciding under uncertainty is not predicting the weather. It is choosing now, with the reasoning visible, so the team moves as one when the future arrives — whichever way it arrives.
+
+## Five skills a project manager uses
+<!-- bite: ab688733-4edb-4fce-86a8-a5d0f562ccef -->
+
+Five skills carry the moves traced above: communication, interpersonal skill, leadership, team building and problem solving.
+
+1. **Communication**: saying the next step, the decision, the reason and the trigger clearly enough that the crew can repeat the work back and act without the manager present, as in directing the first morning and deciding in the rain forecast above.
+2. **Interpersonal**: working with people's concerns and skill levels without blame, and without orders you do not hold, as in coaching the uneven painter and influencing the owner and the estate association above.
+3. **Leadership**: setting direction and choosing between directing, coaching, influencing and deciding as the situation demands, as traced in the four moves above.
+4. **Team building**: forming the crew into a team that can work as one. Lesson 39 takes up building that team.
+5. **Problem solving**: when the plan meets an obstacle, naming the problem, putting the options and their trade-offs side by side, choosing, and stating the trigger that would change the course, as in pricing the second gate and deciding under the rain forecast above.
 
 ## Common pitfalls
 <!-- bite: c2907077-3540-46f7-8b44-2e50d61a227f -->

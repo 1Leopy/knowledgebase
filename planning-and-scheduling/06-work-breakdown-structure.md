@@ -51,6 +51,27 @@ Look at what each level does:
 
 Every activity you later draw, estimate, crash or level starts its life as a box at the bottom of this tree.
 
+## Two ways to split a work breakdown structure
+<!-- bite: 9eb20f33-8ab0-4399-900e-947b65cc0321 -->
+
+Slide language calls the first split under the whole project level 1, and the boxes under those level 2. The fence tree above numbers the same boxes one higher — its level 2 is slide level 1, and its level 3 is slide level 2 — so keep that offset in mind when the two namings sit side by side.
+
+1. **Deliverable-based** (the preferred and common way): the level-1 elements are summary deliverables, the major parts handed over. Each level-2 element is a unique deliverable required to produce its summary deliverable. On the fence: Fence holds $3$ children, Gate holds $2$ and Painting holds $3$, so $3 + 2 + 3 = 8$ level-2 elements and $1 + 3 + 8 = 12$ boxes in all.
+2. **Phase-based**: the level-1 elements are project phases, stretches of the work. Each level-2 element is a unique deliverable inside its phase.
+
+Either way, every element below level 1 is a deliverable, and a dictionary entry is created for every element in every leg.
+
+![A deliverable-based work breakdown structure tree for the fence and gate project: one project box splits into three summary deliverables, Fence with three children, Gate with two children and Painting with three children, eight children in all and twelve boxes in total](images/ps-wbs-deliverable.svg)
+
+## The same fence split by phase
+<!-- bite: 59665acb-fe68-4972-a4c7-68c84e89251a -->
+
+Grouping the same eight activities by phase gives Procurement with $3$ children (B Buy wood, C Buy gate, E Buy paint), Building with $3$ (A Dig holes, D Erect fence, F Erect gate) and Finishing with $2$ (G Paint fence, H Paint gate) — again $3 + 3 + 2 = 8$ children and $1 + 3 + 8 = 12$ boxes. No activity has been added or dropped; the first split has changed, from parts handed over to stretches of the work, so a branch total now totals a phase rather than a deliverable.
+
+Phase-based legs may repeat a short name across legs. The house example in the slides runs through five project phases, and Electrical sits under both Design and Procurement: two different pieces of work, each unique inside its own phase but sharing one short name across the tree. The codes in that figure start again in each leg, so the repeated Electrical boxes are told apart by their full code and leg, not by the name alone. Unique at level 2 means unique within its level-1 element, not unique across the whole tree. The fence activities carry no repeated name in either tree; the repetition belongs to the house figure.
+
+![A phase-based work breakdown structure tree for the same fence and gate project: one project box splits into three phases, Procurement with three children, Building with three children and Finishing with two children, the same eight activities regrouped, eight children in all and twelve boxes in total](images/ps-wbs-phase.svg)
+
 ## Terms used in the WBS
 <!-- bite: 0cd64f2f-a12c-425a-8d9d-2e34d7f0a2ff -->
 
@@ -69,6 +90,14 @@ It describes each element's milestones, deliverables, activities and scope, and 
 A one-sentence version for an exam: the WBS dictionary is a document that provides detailed deliverable, activity and scheduling information about each component in the work breakdown structure.
 
 For "G Paint fence" an entry might say: two coats of white exterior paint on all 40 metres; starts after the gate is up; two days; one painter; done when the owner signs off the finish.
+
+## Core rules for a sound work breakdown structure
+<!-- bite: d7cdebd4-0cd4-4cf5-bcb8-c33495043099 -->
+
+1. **The 100% rule**: capture 100% of the project scope and nothing outside it. A missing piece surfaces later as unplanned extra work; pieces from outside the scope invite scope creep, agreed work quietly swelling with things nobody agreed to include.
+2. **Deliverable-oriented**: name the outcome handed over, not the day-to-day action of the moment. "Gate" names a thing that will exist; "fit the gate on Tuesday" names a diary entry. Parent boxes stay as outcomes, while the lowest boxes hold the activities that produce them.
+3. **Right depth**: most trees run to $3$–$5$ levels, deep enough to be clear and practical and no deeper. The fence stops at three rows of boxes — project, major parts, activities — because each bottom box already has one owner and can be timed and priced. Splitting past that point turns estimates into minute-by-minute clerical detail.
+4. **Work packages at the bottom**: the lowest elements are the work packages from Terms used in the WBS, each assigned to one owner, estimated and tracked as one unit.
 
 ## Why estimating at the bottom works
 <!-- bite: 38b8e350-e267-4149-b99a-fd467d370f11 -->

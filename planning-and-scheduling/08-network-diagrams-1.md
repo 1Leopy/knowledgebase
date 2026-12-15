@@ -66,6 +66,27 @@ In **activity on node** (AON), each activity is a box, and arrows show only "thi
 
 To draw one: put a box for each activity, then draw an arrow into it from each of its predecessors. Activities with no predecessor hang off a Start box; activities nothing waits for lead to an End box. AON is also called the **precedence diagramming method** (PDM).
 
+## The exam box on an activity-on-node diagram
+<!-- bite: 6d642d41-3dde-4558-968d-38e092476558 -->
+
+Exams draw each activity-on-node box with the same fields in the same places, so a box reads at a glance:
+
+1. **Earliest start (ES)**, top-left: the soonest the activity can begin.
+2. **Duration**, top-middle: the days the activity takes.
+3. **Earliest finish (EF)**, top-right: the soonest it can end, its ES plus its duration.
+4. **Middle**: the activity description or its WBS reference, with float beside it. Float is how long the activity can slip without delaying the project.
+5. **Latest start (LS)**, bottom-left: the latest it can begin without delaying the project.
+6. **Latest finish (LF)**, bottom-right: the latest it can end without delaying the project.
+
+On the fence, C Buy gate takes $1$ day. Its earliest start is $3$, so $EF = 3 + 1 = 4$. Its latest start is $6$ and its latest finish is $7$, giving float $6 - 3 = 3$ days, checked by $7 - 4 = 3$:
+
+| ES $3$ | $1$ day | EF $4$ |
+|---|---|---|
+|  | C Buy gate — float $3$ |  |
+| LS $6$ |  | LF $7$ |
+
+Top row earliest times, bottom row latest times, middle names the work and its room to slip.
+
 ## Drawing it as activity on arrow
 <!-- bite: 5d67b754-6098-4cbe-890f-759cd29a1ed2 -->
 

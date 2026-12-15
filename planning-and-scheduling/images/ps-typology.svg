@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 482" width="720" height="482" role="img">
+<title>Projects plotted by size and complexity against uncertainty in cost, time and performance, from term papers at the lower left to the Manhattan Project and a manned Mars mission at the upper right, with basic research at the upper left</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="28.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Project size and complexity against uncertainty</text>
+<rect x="112.0" y="249.7" width="232.3" height="170.3" fill="#dbeafe" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<rect x="112.0" y="60.0" width="232.3" height="141.1" fill="#fef3c7" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<rect x="439.7" y="60.0" width="232.3" height="141.1" fill="#fee2e2" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<rect x="439.7" y="249.7" width="232.3" height="170.3" fill="#d1fae5" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<line x1="153.7" y1="60.0" x2="153.7" y2="420.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="153.7" y="437.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Individual</text>
+<line x1="272.9" y1="60.0" x2="272.9" y2="420.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="272.9" y="437.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Group</text>
+<line x1="392.0" y1="60.0" x2="392.0" y2="420.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="392.0" y="437.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Organization</text>
+<line x1="511.1" y1="60.0" x2="511.1" y2="420.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="511.1" y="437.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Multiorganization</text>
+<line x1="630.3" y1="60.0" x2="630.3" y2="420.0" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="630.3" y="437.0" font-size="11" fill="#374151" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Multination</text>
+<line x1="112.0" y1="385.9" x2="672.0" y2="385.9" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="104.0" y="389.9" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Little</text>
+<line x1="112.0" y1="288.6" x2="672.0" y2="288.6" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="104.0" y="292.6" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Some</text>
+<line x1="112.0" y1="191.4" x2="672.0" y2="191.4" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="104.0" y="195.4" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Much</text>
+<line x1="112.0" y1="94.1" x2="672.0" y2="94.1" stroke="#cbd2d9" stroke-width="0.8"/>
+<text x="104.0" y="98.1" font-size="11" fill="#374151" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Very Much</text>
+<line x1="112.0" y1="420.0" x2="672.0" y2="420.0" stroke="#1f2933" stroke-width="1.6"/>
+<line x1="112.0" y1="60.0" x2="112.0" y2="420.0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="392.0" y="460.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">complexity and size (labour hours, from tens on the left to billions on the right)</text>
+<text x="28" y="240.0" font-size="12" fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" transform="rotate(-90 28 240.0)">uncertainty in cost, time and performance</text>
+<text x="156.1" y="376.2" font-size="11" fill="#6b7280" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">small and fairly predictable</text>
+<text x="156.1" y="76.5" font-size="11" fill="#6b7280" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">basic research region</text>
+<text x="663.7" y="183.6" font-size="11" fill="#6b7280" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">huge and very uncertain</text>
+<text x="663.7" y="376.2" font-size="11" fill="#6b7280" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">bigger, but steadier</text>
+<circle cx="183.5" cy="342.2" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="193.5" y="346.2" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Term paper</text>
+<circle cx="213.3" cy="293.5" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="223.3" y="289.5" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Book</text>
+<circle cx="255.0" cy="356.8" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="265.0" y="348.8" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Family move</text>
+<circle cx="290.7" cy="327.6" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="300.7" y="331.6" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Wedding</text>
+<circle cx="338.4" cy="278.9" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="348.4" y="282.9" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">House remodelling</text>
+<circle cx="398.0" cy="240.0" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="408.0" y="244.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Construction</text>
+<circle cx="469.4" cy="191.4" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="459.4" y="181.4" font-size="11" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Organization/system</text>
+<text x="459.4" y="195.4" font-size="11" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">implementation</text>
+<circle cx="308.6" cy="137.8" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="318.6" y="141.8" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Applied research</text>
+<text x="318.6" y="155.8" font-size="11" fill="#374151" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">exploration expeditions</text>
+<circle cx="225.2" cy="103.8" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="235.2" y="107.8" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Basic research</text>
+<circle cx="523.1" cy="152.4" r="5" fill="#3b82f6" stroke="#ffffff"/>
+<text x="533.1" y="156.4" font-size="11" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">Military campaigns</text>
+<circle cx="576.7" cy="113.5" r="5.5" fill="#f59e0b" stroke="#ffffff"/>
+<circle cx="618.4" cy="98.9" r="5.5" fill="#f59e0b" stroke="#ffffff"/>
+<circle cx="627.9" cy="123.2" r="5.5" fill="#f59e0b" stroke="#ffffff"/>
+<circle cx="600.5" cy="94.1" r="5.5" fill="#f59e0b" stroke="#ffffff"/>
+<text x="663.7" y="62.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Manhattan Project, Apollo,</text>
+<text x="663.7" y="77.0" font-size="11" fill="#1f2933" text-anchor="end" font-weight="bold" font-family="system-ui, sans-serif">Space Station, Manned Mars mission</text>
+</svg>

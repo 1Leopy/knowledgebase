@@ -39,7 +39,7 @@ Ten jobs, one head cook. Those are the ten knowledge areas: ten subjects she mus
 1. **Knowledge area**: This is a subject the project manager must manage throughout the project, such as Cost. PMBOK's 6th edition has ten of them.
 2. **Integration**: This is holding all the other areas together. It owns the overall project plan and change control, so a change in one area is carried through the others.
 3. **Stakeholder**: This is anyone affected by the project — the owner, the neighbours, the estate association — who must be identified and engaged, not just informed.
-4. **Methodology**: This is an agreed way of running projects, such as predictive planning everything up front, or agile delivering in short cycles.
+4. **Methodology**: This is an agreed way of running projects, such as predictive planning everything up front, hybrid mixing that plan with short cycles, or adaptive — the agile end — delivering in short cycles and adjusting as you learn.
 5. **Certification**: This is a qualification awarded after study and an exam, such as PMP, that shows a project manager knows a recognised way of working.
 
 ## The ten knowledge areas, 1 to 5
@@ -139,11 +139,21 @@ Stakeholder is about engagement, not just messages: the neighbours are affected,
 PMBOK is not the only way to run a project. Methodologies named in class:
 
 1. **Predictive (waterfall)**: This is planning everything up front and following the plan in order. PMBOK-based work is usually this.
-2. **Agile**: This is delivering in short cycles and adjusting as you learn. Scrum and Kanban are the common forms.
+2. **Adaptive (agile)**: This is the agile-family end of the range: delivering in short cycles and adjusting as you learn. Scrum and Kanban are the common forms.
 3. **Hybrid**: This mixes the two, such as a predictive plan for the building and agile for its software.
 4. **Lean Six Sigma**: This is cutting waste and variation from processes.
 
 Certifications named in class: PMP and CAPM (from PMI), PRINCE2 Foundation and Practitioner (PeopleCert/Axelos), CSM (Scrum Alliance), PSM I (Scrum.org), CompTIA Project+, the Google Project Management Certificate, and IPMA Level D. The exam fees on the slide change often, so check them before quoting.
+
+The renewal terms are:
+
+1. **PMP and CAPM**: renewal asks for 60 PDUs every 3 years.
+2. **PRINCE2**: valid for 3 years, then renewed by keeping a CPD log or retaking the exam.
+3. **CSM**: renewal asks for 20 SEUs every 2 years.
+4. **PSM I**: lifetime; there is no renewal term.
+5. **CompTIA Project+**: lasts 3 years, renewed with CEUs.
+6. **Google Project Management Certificate**: no expiry; it does not expire.
+7. **IPMA Level D**: recertification every 5 years.
 
 That finishes the big picture. Part 2 starts the real planning: you can't schedule what you haven't listed, and the work breakdown structure is how you list it.
 
