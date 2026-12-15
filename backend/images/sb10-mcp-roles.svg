@@ -1,0 +1,39 @@
+<svg role="img" width="980pt" height="73pt"
+ viewBox="0.00 0.00 980.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Who is who in MCP: Bayo asks the host, its client sends JSON-RPC to the MCP server tools, every tool calls the same menu service REST calls, and the results go back as text the model reads and structured data the client can rely on.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 962.4,-55.08 962.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M188.85,-37.08C188.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 188.85,0 188.85,0 194.85,0 200.85,-6 200.85,-12 200.85,-12 200.85,-25.08 200.85,-25.08 200.85,-31.08 194.85,-37.08 188.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="100.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the host Bayo uses</text>
+<text xml:space="preserve" text-anchor="middle" x="100.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the model chooses tools there</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M471.95,-37.08C471.95,-37.08 244.85,-37.08 244.85,-37.08 238.85,-37.08 232.85,-31.08 232.85,-25.08 232.85,-25.08 232.85,-12 232.85,-12 232.85,-6 238.85,0 244.85,0 244.85,0 471.95,0 471.95,0 477.95,0 483.95,-6 483.95,-12 483.95,-12 483.95,-25.08 483.95,-25.08 483.95,-31.08 477.95,-37.08 471.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="358.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">its MCP client</text>
+<text xml:space="preserve" text-anchor="middle" x="358.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">tools list and tools call over JSON&#45;RPC</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M201.49,-18.54C208.59,-18.54 215.81,-18.54 223.06,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="222.73,-21.34 230.73,-18.54 222.73,-15.74 222.73,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M697.3,-37.08C697.3,-37.08 527.95,-37.08 527.95,-37.08 521.95,-37.08 515.95,-31.08 515.95,-25.08 515.95,-25.08 515.95,-12 515.95,-12 515.95,-6 521.95,0 527.95,0 527.95,0 697.3,0 697.3,0 703.3,0 709.3,-6 709.3,-12 709.3,-12 709.3,-25.08 709.3,-25.08 709.3,-31.08 703.3,-37.08 697.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="612.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">search_menu and get_dish</text>
+<text xml:space="preserve" text-anchor="middle" x="612.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">described for a model reader</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M484.4,-18.54C491.72,-18.54 499.04,-18.54 506.27,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="505.85,-21.34 513.85,-18.54 505.85,-15.74 505.85,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M932.4,-37.08C932.4,-37.08 753.3,-37.08 753.3,-37.08 747.3,-37.08 741.3,-31.08 741.3,-25.08 741.3,-25.08 741.3,-12 741.3,-12 741.3,-6 747.3,0 753.3,0 753.3,0 932.4,0 932.4,0 938.4,0 944.4,-6 944.4,-12 944.4,-12 944.4,-25.08 944.4,-25.08 944.4,-31.08 938.4,-37.08 932.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="842.85" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same menu service and cache</text>
+<text xml:space="preserve" text-anchor="middle" x="842.85" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no rules in the tool layer</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M709.75,-18.54C716.95,-18.54 724.24,-18.54 731.51,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="731.19,-21.34 739.19,-18.54 731.19,-15.74 731.19,-21.34"/>
+</g>
+</g>
+</svg>

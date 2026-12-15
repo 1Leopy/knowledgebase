@@ -1,0 +1,30 @@
+<svg role="img" width="754pt" height="73pt"
+ viewBox="0.00 0.00 754.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A resource and a prompt: the person or app attaches todays menu as context under its URI, and picks plan lunch with a budget of 3000 whole naira, while only tools are the models own choice during a conversation.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 735.55,-55.08 735.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M193.35,-37.08C193.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 193.35,0 193.35,0 199.35,0 205.35,-6 205.35,-12 205.35,-12 205.35,-25.08 205.35,-25.08 205.35,-31.08 199.35,-37.08 193.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="102.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">resource mamaput menu today</text>
+<text xml:space="preserve" text-anchor="middle" x="102.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attached by the person or app</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M438.2,-37.08C438.2,-37.08 249.35,-37.08 249.35,-37.08 243.35,-37.08 237.35,-31.08 237.35,-25.08 237.35,-25.08 237.35,-12 237.35,-12 237.35,-6 243.35,0 249.35,0 249.35,0 438.2,0 438.2,0 444.2,0 450.2,-6 450.2,-12 450.2,-12 450.2,-25.08 450.2,-25.08 450.2,-31.08 444.2,-37.08 438.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="343.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">prompt plan lunch, budget 3000</text>
+<text xml:space="preserve" text-anchor="middle" x="343.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ready&#45;made words for the model</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M205.77,-18.54C213,-18.54 220.31,-18.54 227.61,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="227.31,-21.34 235.31,-18.54 227.31,-15.74 227.31,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M705.55,-37.08C705.55,-37.08 494.2,-37.08 494.2,-37.08 488.2,-37.08 482.2,-31.08 482.2,-25.08 482.2,-25.08 482.2,-12 482.2,-12 482.2,-6 488.2,0 494.2,0 494.2,0 705.55,0 705.55,0 711.55,0 717.55,-6 717.55,-12 717.55,-12 717.55,-25.08 717.55,-25.08 717.55,-31.08 711.55,-37.08 705.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="599.88" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">tools stay the model choice</text>
+<text xml:space="preserve" text-anchor="middle" x="599.88" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">search_menu reads the same menu</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M450.7,-18.54C457.88,-18.54 465.15,-18.54 472.42,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="472.11,-21.34 480.11,-18.54 472.11,-15.74 472.11,-21.34"/>
+</g>
+</g>
+</svg>

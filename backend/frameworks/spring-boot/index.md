@@ -84,12 +84,12 @@ This subject builds **one production backend** from the first lesson to the last
 ### Part 5: other ways to talk
 - [[backend/frameworks/spring-boot/06-other-ways-to-talk/053-graphql-1|053 — GraphQL 1: A Schema on the Same Services]]: the schema, a GraphQL server in the app, and resolvers over the same services.
 - [[backend/frameworks/spring-boot/06-other-ways-to-talk/054-graphql-2|054 — GraphQL 2: N+1, Errors and Limits]]: DataLoader, errors with REST's codes, depth and cost limits, and when GraphQL wins.
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/055-grpc-1|055 — gRPC 1: A .proto and a Server]]: what gRPC is for, the `.proto` file, and a gRPC server next to the HTTP API. *Coming soon.*
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/056-grpc-2|056 — gRPC 2: Errors, Deadlines, Streams and Safe Changes]]: status codes, a client with deadlines, streaming, and changing a `.proto` safely. *Coming soon.*
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/057-mcp-server-1|057 — Building an MCP Server 1: Tools an AI Can Use]]: what MCP is, tools designed for a model, and errors it can recover from. *Coming soon.*
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/058-mcp-server-2|058 — Building an MCP Server 2: Resources, Prompts and Streamable HTTP]]: a resource and a prompt, a stateless `/mcp` endpoint, trying it, and tests. *Coming soon.*
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/059-mcp-in-production-1|059 — MCP in Production 1: Logging In as the Person]]: OAuth for MCP, token checks, a customer-only actor, and scopes. *Coming soon.*
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/060-mcp-in-production-2|060 — MCP in Production 2: No Spending on a Guess]]: quotes, confirmation through elicitation, and payment kept with the person. *Coming soon.*
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/055-grpc-1|055 — gRPC 1: A .proto and a Server]]: what gRPC is for, the `.proto` file, and a gRPC server next to the HTTP API.
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/056-grpc-2|056 — gRPC 2: Errors, Deadlines, Streams and Safe Changes]]: status codes, a client with deadlines, streaming, and changing a `.proto` safely.
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/057-mcp-server-1|057 — Building an MCP Server 1: Tools an AI Can Use]]: what MCP is, tools designed for a model, and errors it can recover from.
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/058-mcp-server-2|058 — Building an MCP Server 2: Resources, Prompts and Streamable HTTP]]: a resource and a prompt, a stateless `/mcp` endpoint, trying it, and tests.
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/059-mcp-in-production-1|059 — MCP in Production 1: Logging In as the Person]]: OAuth for MCP, token checks, a customer-only actor, and scopes.
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/060-mcp-in-production-2|060 — MCP in Production 2: No Spending on a Guess]]: quotes, confirmation through elicitation, and payment kept with the person.
 - [[backend/frameworks/spring-boot/06-other-ways-to-talk/061-mcp-in-production-3|061 — MCP in Production 3: Prompt Injection, Limits and an Audit Trail]]: blast radius, per-user limits, a daily cap, and a record of what the AI did. *Coming soon.*
 
 ### Part 6: more than one service
