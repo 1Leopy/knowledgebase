@@ -1,0 +1,38 @@
+<svg role="img" width="433pt" height="197pt"
+ viewBox="0.00 0.00 433.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>What tsc emits as JavaScript from four declarations: an interface and a type alias vanish completely because they exist only in the checker, a type annotation on a variable is erased leaving the plain JavaScript variable, and a numeric enum survives as a real object created at runtime with forward and reverse mappings.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 414.95,-179.08 414.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M334.7,-161.08C334.7,-161.08 194.6,-161.08 194.6,-161.08 188.6,-161.08 182.6,-155.08 182.6,-149.08 182.6,-149.08 182.6,-136 182.6,-136 182.6,-130 188.6,-124 194.6,-124 194.6,-124 334.7,-124 334.7,-124 340.7,-124 346.7,-130 346.7,-136 346.7,-136 346.7,-149.08 346.7,-149.08 346.7,-155.08 340.7,-161.08 334.7,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="264.65" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">interface and type alias</text>
+<text xml:space="preserve" text-anchor="middle" x="264.65" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VANISH from the output</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M344.08,-99.08C344.08,-99.08 185.23,-99.08 185.23,-99.08 179.23,-99.08 173.23,-93.08 173.23,-87.08 173.23,-87.08 173.23,-74 173.23,-74 173.23,-68 179.23,-62 185.23,-62 185.23,-62 344.08,-62 344.08,-62 350.08,-62 356.08,-68 356.08,-74 356.08,-74 356.08,-87.08 356.08,-87.08 356.08,-93.08 350.08,-99.08 344.08,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="264.65" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">variable annotation</text>
+<text xml:space="preserve" text-anchor="middle" x="264.65" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ERASED, plain JS remains</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M384.95,-37.08C384.95,-37.08 144.35,-37.08 144.35,-37.08 138.35,-37.08 132.35,-31.08 132.35,-25.08 132.35,-25.08 132.35,-12 132.35,-12 132.35,-6 138.35,0 144.35,0 144.35,0 384.95,0 384.95,0 390.95,0 396.95,-6 396.95,-12 396.95,-12 396.95,-25.08 396.95,-25.08 396.95,-31.08 390.95,-37.08 384.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="264.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">numeric enum</text>
+<text xml:space="preserve" text-anchor="middle" x="264.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RUNTIME OBJECT with reverse mapping</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M88.35,-98.54C88.35,-98.54 12,-98.54 12,-98.54 6,-98.54 0,-92.54 0,-86.54 0,-86.54 0,-74.54 0,-74.54 0,-68.54 6,-62.54 12,-62.54 12,-62.54 88.35,-62.54 88.35,-62.54 94.35,-62.54 100.35,-68.54 100.35,-74.54 100.35,-74.54 100.35,-86.54 100.35,-86.54 100.35,-92.54 94.35,-98.54 88.35,-98.54"/>
+<text xml:space="preserve" text-anchor="middle" x="50.18" y="-74.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE .ts FILE</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.74,-99.16C108.26,-103.53 120.67,-107.95 132.35,-111.54 145.48,-115.58 159.49,-119.39 173.28,-122.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="172.39,-125.54 180.83,-124.75 173.74,-120.1 172.39,-125.54"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M100.99,-80.54C119.77,-80.54 141.87,-80.54 163.62,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="163.39,-83.34 171.39,-80.54 163.39,-77.74 163.39,-83.34"/>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M96.74,-61.92C108.26,-57.55 120.67,-53.13 132.35,-49.54 143.21,-46.2 154.68,-43.01 166.12,-40.04"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="166.76,-42.77 173.82,-38.07 165.37,-37.34 166.76,-42.77"/>
+</g>
+</g>
+</svg>

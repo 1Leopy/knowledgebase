@@ -1,0 +1,42 @@
+<svg role="img" width="544pt" height="239pt"
+ viewBox="0.00 0.00 544.00 239.00" xmlns="http://www.w3.org/2000/svg">
+<title>How TypeScript infers the type argument T in first for three call sites: passing numbers gives the candidate number so T is number and the result is number or undefined, passing strings gives T as string, and passing an empty array gives no candidate so T is never and the result collapses to undefined alone.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 220.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-220.58 525.95,-220.58 525.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M258.6,-119.83C258.6,-119.83 12,-119.83 12,-119.83 6,-119.83 0,-113.83 0,-107.83 0,-107.83 0,-94.75 0,-94.75 0,-88.75 6,-82.75 12,-82.75 12,-82.75 258.6,-82.75 258.6,-82.75 264.6,-82.75 270.6,-88.75 270.6,-94.75 270.6,-94.75 270.6,-107.83 270.6,-107.83 270.6,-113.83 264.6,-119.83 258.6,-119.83"/>
+<text xml:space="preserve" text-anchor="middle" x="135.3" y="-102.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">function first</text>
+<text xml:space="preserve" text-anchor="middle" x="135.3" y="-88.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">items: readonly T[], returns T or undefined</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M495.95,-202.58C495.95,-202.58 314.6,-202.58 314.6,-202.58 308.6,-202.58 302.6,-196.58 302.6,-190.58 302.6,-190.58 302.6,-164 302.6,-164 302.6,-158 308.6,-152 314.6,-152 314.6,-152 495.95,-152 495.95,-152 501.95,-152 507.95,-158 507.95,-164 507.95,-164 507.95,-190.58 507.95,-190.58 507.95,-196.58 501.95,-202.58 495.95,-202.58"/>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-185.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first of 1, 2, 3</text>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-171.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">candidate number, T is number</text>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-158.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">result number | undefined</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M203.92,-120.47C234.24,-129.07 270.62,-139.38 304.01,-148.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="302.97,-151.47 311.43,-150.96 304.5,-146.08 302.97,-151.47"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M483.95,-126.58C483.95,-126.58 326.6,-126.58 326.6,-126.58 320.6,-126.58 314.6,-120.58 314.6,-114.58 314.6,-114.58 314.6,-88 314.6,-88 314.6,-82 320.6,-76 326.6,-76 326.6,-76 483.95,-76 483.95,-76 489.95,-76 495.95,-82 495.95,-88 495.95,-88 495.95,-114.58 495.95,-114.58 495.95,-120.58 489.95,-126.58 483.95,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first of x, y</text>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">candidate string, T is string</text>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">result string | undefined</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M271.07,-101.29C282.48,-101.29 293.87,-101.29 304.93,-101.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="304.62,-104.09 312.62,-101.29 304.62,-98.49 304.62,-104.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M474.58,-50.58C474.58,-50.58 335.98,-50.58 335.98,-50.58 329.98,-50.58 323.98,-44.58 323.98,-38.58 323.98,-38.58 323.98,-12 323.98,-12 323.98,-6 329.98,0 335.98,0 335.98,0 474.58,0 474.58,0 480.58,0 486.58,-6 486.58,-12 486.58,-12 486.58,-38.58 486.58,-38.58 486.58,-44.58 480.58,-50.58 474.58,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first of empty array</text>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no candidate, T is never</text>
+<text xml:space="preserve" text-anchor="middle" x="405.28" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">result undefined alone</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M203.92,-82.11C237.51,-72.59 278.55,-60.95 314.71,-50.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="315.41,-53.4 322.34,-48.53 313.88,-48.02 315.41,-53.4"/>
+</g>
+</g>
+</svg>

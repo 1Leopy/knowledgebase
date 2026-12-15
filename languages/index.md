@@ -23,6 +23,8 @@ These courses teach the language itself and its core tools. Web frameworks built
 - **Swift:** iPhone and Mac apps.
 - **Kotlin:** Android apps.
 - **Dart:** apps for phones and the web with Flutter.
+- **JavaScript:** the language of the web and of Node backends. Learn this before TypeScript.
+- **TypeScript:** JavaScript with types checked before it runs — the default for serious web apps. Learn JavaScript first.
 
 If you're unsure, start with Python, and learn a second language once you're comfortable. The second one is much faster to learn than the first.
 
@@ -42,6 +44,8 @@ Every course goes from beginner to advanced.
 10. [[languages/10-dart/index|Dart]]: 6 notes. How hot reload works, safety from missing values, and how Dart runs several things at once. Written for Flutter.
 11. [[languages/11-matlab/index|MATLAB]]: 7 lessons, all coming soon. The environment, m-files, programming, plotting, toolboxes and symbolic maths, from the SSG 340 outline.
 12. [[languages/12-r/index|R]]: 4 lessons, all coming soon. The R lab for engineering statistics: basics, sampling, probability by simulation and modelling real data, from the GEG 222 outline.
+13. [[languages/13-javascript/index|JavaScript]]: 24 lessons (00–23). Values, coercion, closures, prototypes and classes — and the event loop, promises and the runtime underneath, with the caveats taught as first-class content and every example run on Node. The language of the web and of half the backends in this vault.
+14. [[languages/14-typescript/index|TypeScript]]: 17 lessons. A typed layer over JavaScript that vanishes at compile time — structural typing, narrowing, generics, conditional types — with every claim compiled and checked before it was printed. Assumes the JavaScript course.
 
 ## Practice
 
@@ -59,4 +63,4 @@ Every course goes from beginner to advanced.
 
 - **Why frameworks live elsewhere:** in August 2026 Java's Spring Boot material moved from here into [[backend/frameworks/spring-boot/index|Backend: Java]], so frameworks in different languages sit side by side. Spring's `@RestController` and Nest's `@Controller` are the same idea in different spelling, which is obvious when they share a folder.
 - **Where it came from:** the Java course was checked against the [roadmap.sh Java roadmap](https://roadmap.sh/java), and its applied section comes from two real internship projects (record ID generator and direct debit sandbox). The others were written from reference sources.
-- **Not covered yet:** JavaScript and TypeScript (the languages of the web, used throughout [[frontend/index|Frontend]]), and others such as Zig and Elixir.
+- **Not covered yet:** others such as Zig and Elixir.

@@ -1,0 +1,29 @@
+<svg role="img" width="557pt" height="135pt"
+ viewBox="0.00 0.00 557.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Function parameter checking differs by syntax: an interface method written with method syntax accepts a handler whose parameter is the narrower subtype because methods are checked bivariantly, while the identical handler written as a property holding an arrow function is refused under strict function types because the narrower parameter cannot safely accept every wide event.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 538.7,-117.08 538.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M203.85,-67.54C203.85,-67.54 12,-67.54 12,-67.54 6,-67.54 0,-61.54 0,-55.54 0,-55.54 0,-43.54 0,-43.54 0,-37.54 6,-31.54 12,-31.54 12,-31.54 203.85,-31.54 203.85,-31.54 209.85,-31.54 215.85,-37.54 215.85,-43.54 215.85,-43.54 215.85,-55.54 215.85,-55.54 215.85,-61.54 209.85,-67.54 203.85,-67.54"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-43.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EXPECTED &#160;handler takes Event</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M489.58,-99.08C489.58,-99.08 278.98,-99.08 278.98,-99.08 272.98,-99.08 266.98,-93.08 266.98,-87.08 266.98,-87.08 266.98,-74 266.98,-74 266.98,-68 272.98,-62 278.98,-62 278.98,-62 489.58,-62 489.58,-62 495.58,-62 501.58,-68 501.58,-74 501.58,-74 501.58,-87.08 501.58,-87.08 501.58,-93.08 495.58,-99.08 489.58,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="384.28" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">METHOD SYNTAX &#160;handle(e)</text>
+<text xml:space="preserve" text-anchor="middle" x="384.28" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler taking MyEvent ACCEPTED</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M216.17,-61.66C229.61,-63.18 243.44,-64.74 257.13,-66.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="256.81,-69.07 265.07,-67.18 257.43,-63.5 256.81,-69.07"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M508.7,-37.08C508.7,-37.08 259.85,-37.08 259.85,-37.08 253.85,-37.08 247.85,-31.08 247.85,-25.08 247.85,-25.08 247.85,-12 247.85,-12 247.85,-6 253.85,0 259.85,0 259.85,0 508.7,0 508.7,0 514.7,0 520.7,-6 520.7,-12 520.7,-12 520.7,-25.08 520.7,-25.08 520.7,-31.08 514.7,-37.08 508.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="384.28" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PROPERTY SYNTAX &#160;onEvent: (e) =&gt; void</text>
+<text xml:space="preserve" text-anchor="middle" x="384.28" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same handler REFUSED</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M216.17,-37.42C223.36,-36.61 230.66,-35.78 237.99,-34.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="238.15,-37.76 245.79,-34.08 237.52,-32.19 238.15,-37.76"/>
+</g>
+</g>
+</svg>

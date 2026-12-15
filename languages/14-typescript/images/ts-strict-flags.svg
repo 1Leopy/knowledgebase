@@ -1,0 +1,38 @@
+<svg role="img" width="456pt" height="197pt"
+ viewBox="0.00 0.00 456.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three compiler switches and what each one changes: strict turns on the null and undefined checks so reading a possibly null value is refused, noUncheckedIndexedAccess adds undefined to every indexed read so an array element is no longer plainly a number, and exactOptionalPropertyTypes refuses assigning an explicit undefined to a property declared optional.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 438.2,-179.08 438.2,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M403.7,-161.08C403.7,-161.08 193.1,-161.08 193.1,-161.08 187.1,-161.08 181.1,-155.08 181.1,-149.08 181.1,-149.08 181.1,-136 181.1,-136 181.1,-130 187.1,-124 193.1,-124 193.1,-124 403.7,-124 403.7,-124 409.7,-124 415.7,-130 415.7,-136 415.7,-136 415.7,-149.08 415.7,-149.08 415.7,-155.08 409.7,-161.08 403.7,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="298.4" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strict</text>
+<text xml:space="preserve" text-anchor="middle" x="298.4" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">null and undefined must be handled</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M384.57,-99.08C384.57,-99.08 212.22,-99.08 212.22,-99.08 206.22,-99.08 200.22,-93.08 200.22,-87.08 200.22,-87.08 200.22,-74 200.22,-74 200.22,-68 206.22,-62 212.22,-62 212.22,-62 384.57,-62 384.57,-62 390.57,-62 396.57,-68 396.57,-74 396.57,-74 396.57,-87.08 396.57,-87.08 396.57,-93.08 390.57,-99.08 384.57,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="298.4" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">noUncheckedIndexedAccess</text>
+<text xml:space="preserve" text-anchor="middle" x="298.4" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">indexed read gains undefined</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M408.2,-37.08C408.2,-37.08 188.6,-37.08 188.6,-37.08 182.6,-37.08 176.6,-31.08 176.6,-25.08 176.6,-25.08 176.6,-12 176.6,-12 176.6,-6 182.6,0 188.6,0 188.6,0 408.2,0 408.2,0 414.2,0 420.2,-6 420.2,-12 420.2,-12 420.2,-25.08 420.2,-25.08 420.2,-31.08 414.2,-37.08 408.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="298.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">exactOptionalPropertyTypes</text>
+<text xml:space="preserve" text-anchor="middle" x="298.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">explicit undefined refused for optional</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M132.6,-98.54C132.6,-98.54 12,-98.54 12,-98.54 6,-98.54 0,-92.54 0,-86.54 0,-86.54 0,-74.54 0,-74.54 0,-68.54 6,-62.54 12,-62.54 12,-62.54 132.6,-62.54 132.6,-62.54 138.6,-62.54 144.6,-68.54 144.6,-74.54 144.6,-74.54 144.6,-86.54 144.6,-86.54 144.6,-92.54 138.6,-98.54 132.6,-98.54"/>
+<text xml:space="preserve" text-anchor="middle" x="72.3" y="-74.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">tsc with tsconfig.json</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M133.81,-99.15C147.83,-103.33 162.71,-107.68 176.6,-111.54 187.99,-114.71 200.01,-117.93 211.88,-121.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="211,-123.72 219.45,-123.03 212.42,-118.3 211,-123.72"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M145.13,-80.54C159.55,-80.54 174.99,-80.54 190.31,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.31,-83.34 198.31,-80.54 190.31,-77.74 190.31,-83.34"/>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M133.81,-61.93C147.83,-57.75 162.71,-53.4 176.6,-49.54 187.99,-46.37 200.01,-43.15 211.88,-40.03"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="212.42,-42.78 219.45,-38.05 211,-37.36 212.42,-42.78"/>
+</g>
+</g>
+</svg>

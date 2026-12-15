@@ -1,0 +1,105 @@
+---
+id: 994b3d1b-1e4e-40e2-bf12-e3cf7f6de38e
+---
+
+# TypeScript
+
+## What TypeScript is
+
+**TypeScript is JavaScript with a checker that refuses programs whose values do not match their promised shapes, before anything runs.** The JavaScript underneath stays exactly as [[languages/13-javascript/index|JavaScript]] teaches it. What changes is where mistakes are found: at compile time, at the desk, instead of in production.
+
+This subject assumes that JavaScript course and never re-teaches it. Every lesson here is about the labels, what the checker proves from them, and — stated plainly, with repros — what it cannot prove. The checker earns its keep at function boundaries, object shapes, unions, and the edges where data enters. Its blind spots are collected in lesson 13 rather than whispered along the way.
+
+**By the end you'll be able to:**
+
+- predict what the checker infers, widens and refuses, before compiling;
+- type functions, objects, unions and classes so every call site is checked;
+- narrow unions safely, including the guards that lie;
+- trace generic inference call by call, empty calls included;
+- build utility, mapped and conditional types from their mechanisms;
+- run the strictness flags deliberately and test typed code on its emitted JavaScript;
+- state, caveat by caveat, exactly what a green compile does not prove.
+
+## Reading order
+
+Lessons 00–08 are the working core and are worth reading in order. Lessons 09–12 are the type-level machinery. Lesson 13 collects every caveat with a repro, and assumes the rest. Lessons 14–15 take the checker to the boundary with untyped code and to the toolchain. Lessons 16–17 are the reps, then their solutions worked line by line.
+
+0. [[languages/14-typescript/00-introduction|00 — Introduction to TypeScript]] — **[Beginner]** — what the checker adds, what emit erases, and the route through the subject
+1. [[languages/14-typescript/01-installing-and-setting-up-typescript|01 — Installing and Setting Up TypeScript]] — **[Beginner]** — Node, the local compiler install, a strict `tsconfig.json`, and a first compile
+2. [[languages/14-typescript/02-why-types-what-ts-adds|02 — Why Types: What TypeScript Adds]] — **[Beginner]** — wrong-kind values, missing properties, impossible claims, and the boundary the checker cannot see past
+3. [[languages/14-typescript/03-basic-types-and-inference|03 — Basic Types and Inference]] — **[Beginner]** — primitives, literal types, widening line by line, and `as const`
+4. [[languages/14-typescript/04-functions-typing|04 — Typing Functions]] — **[Beginner → Intermediate]** — parameters and return promises, optional against nullable, rest arguments, and overloads
+5. [[languages/14-typescript/05-objects-interfaces-and-type-aliases|05 — Objects, Interfaces and Type Aliases]] — **[Beginner → Intermediate]** — structural typing, width subtyping, the fresh-literal excess check, and `satisfies` against `as`
+6. [[languages/14-typescript/06-unions-literals-and-null|06 — Unions, Literals and Null]] — **[Intermediate]** — literal unions, discriminated shapes, strict null checks, and `any` against `unknown` against `never` by permitted operations
+7. [[languages/14-typescript/07-narrowing-and-control-flow|07 — Narrowing and Control Flow]] — **[Intermediate]** — typeof, tag, `in`, `Array.isArray` and predicate guards, plus the guards that lie
+8. [[languages/14-typescript/08-arrays-tuples-and-enums|08 — Arrays, Tuples and Enums]] — **[Intermediate]** — array and readonly contracts, the tuple push-through, labelled tuples, and enums decided against literal unions
+9. [[languages/14-typescript/09-generics|09 — Generics]] — **[Intermediate]** — type parameters traced through inference candidates, constraints, defaults, and the empty call settled to `never`
+10. [[languages/14-typescript/10-classes-typing|10 — Classes, Typed]] — **[Intermediate]** — fields and parameter properties, `implements`, and the private-field nominal island
+11. [[languages/14-typescript/11-utility-types-and-mapped-types|11 — Utility Types and Mapped Types]] — **[Intermediate → Advanced]** — Partial, Required, Readonly, Pick, Omit and Record built by hand as mapped types, shallowness included
+12. [[languages/14-typescript/12-conditional-types-and-infer|12 — Conditional Types and infer]] — **[Advanced]** — pattern-settled type variables, distribution over unions, and NonNullable by hand
+13. [[languages/14-typescript/13-the-caveats-collected|13 — The Caveats, Collected]] — **[Intermediate → Advanced]** — every caveat of the subject re-run with its repro and its defence: erasure, assertions, bivariance, lying guards, tuple push, enum leaks, flag-gated reads
+14. [[languages/14-typescript/14-modules-types-and-declaration-files|14 — Modules, Types and Declaration Files]] — **[Intermediate]** — typing an untyped JavaScript helper side-by-side, ambient claims, and `import type`
+15. [[languages/14-typescript/15-tooling-emit-and-testing|15 — Tooling, Emit and Testing]] — **[Intermediate]** — check-only against emit, `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes`, and `node:test` suites compiled then run
+16. [[languages/14-typescript/16-practice-exercises|16 — Practice Exercises]] — **[Beginner → Advanced]** — prediction, repair and design exercises with scored prediction sheets
+17. [[languages/14-typescript/17-practice-exercises-solutions|17 — Practice Exercises: Solutions]] — **[Beginner → Advanced]** — every exercise worked, misses routed to their parent lessons
+
+**Then the reps:** predict before compiling on every exercise in 16, and let 17 score the sheets. A miss is calibration information, not failure.
+
+## The project
+
+One project grows through the subject: `menu-card`, a small typed menu program. It ends with eight files: `package.json`, `tsconfig.json`, `src/menu.ts`, `src/prices.ts`, `src/orders.ts`, `src/legacy.d.ts`, `src/legacy.js`, and `tests/prices.test.ts`. The one JavaScript helper is deliberate: it is the boundary lesson 14 types with a declaration file, and the place where the checker trusts a label instead of a proof.
+
+![The course project map showing eight files at the end of the subject: a package file and a configuration file, four source files, an untyped helper with its declaration file, and one test file.](images/ts-project-map.svg)
+
+## The things worth carrying
+
+1. **The checker proves labels agree; it never proves reality does.** Boundaries arrive as `unknown` and earn their types by narrowing → [[languages/14-typescript/06-unions-literals-and-null|06]]
+2. **Widening follows mutability.** `let` widens, `const` keeps literals, properties widen, `as const` fixes → [[languages/14-typescript/03-basic-types-and-inference|03]]
+3. **Width subtyping passes variables; the excess check audits fresh literals.** Same object, opposite verdicts, on purpose → [[languages/14-typescript/05-objects-interfaces-and-type-aliases|05]]
+4. **`satisfies` verifies and preserves; annotation replaces; `as` trusts.** Three verbs, choose deliberately → [[languages/14-typescript/05-objects-interfaces-and-type-aliases|05]]
+5. **`any` permits five of six probed operations, `unknown` permits none, `never` permits four.** Permission is the distinction → [[languages/14-typescript/06-unions-literals-and-null|06]]
+6. **typeof null is object, and `in` proves keys, not values.** The lying guards, named with survivors → [[languages/14-typescript/07-narrowing-and-control-flow|07]]
+7. **Tuples bind reads, not `push`.** Declared-kind pushes grow the runtime array past the declared length → [[languages/14-typescript/08-arrays-tuples-and-enums|08]]
+8. **Numeric enums leak number variables; literal unions admit exactly their members.** Closed data sets take the union → [[languages/14-typescript/08-arrays-tuples-and-enums|08]]
+9. **Inference silence settles type parameters to `never`.** `first([])` returns plain `undefined` → [[languages/14-typescript/09-generics|09]]
+10. **Private fields are the nominal island.** Everywhere else, shapes match structurally → [[languages/14-typescript/10-classes-typing|10]]
+11. **Utility types are one mapped clause each, and all of them are shallow.** Depth is applied level by level, deliberately → [[languages/14-typescript/11-utility-types-and-mapped-types|11]]
+12. **Distribution judges naked parameters member by member.** One pair of brackets switches it off → [[languages/14-typescript/12-conditional-types-and-infer|12]]
+13. **Two strictness flags are opt-in promises.** Indexed reads and exact optionality exist only when switched on → [[languages/14-typescript/15-tooling-emit-and-testing|15]]
+14. **Declaration files are defended claims about unseen code.** Write them from behaviour, test them at run time → [[languages/14-typescript/14-modules-types-and-declaration-files|14]]
+
+## Where this connects
+
+- [[languages/13-javascript/02-values-types-and-typeof|02 — Values, Types and typeof]] — the dynamic values the checker labels, typeof wart included.
+- [[languages/13-javascript/04-operators-coercion-and-equality|04 — Operators, Coercion and Equality]] — the silent cooperation unannotated mistakes hide behind.
+- [[languages/13-javascript/09-functions-scope-and-closures|09 — Functions, Scope and Closures]] — the functions lesson 04 annotates.
+- [[languages/13-javascript/10-this-and-arrow-functions|10 — This and Arrow Functions]] — arrow values behind the bivariance caveat.
+- [[languages/13-javascript/11-prototypes-and-inheritance|11 — Prototypes and Inheritance]] — the runtime classes lesson 10 types.
+- [[languages/13-javascript/15-modules-esm-and-cjs|15 — Modules, ESM and CJS]] — the module runtime declaration files describe.
+- [[languages/13-javascript/16-the-event-loop|16 — The Event Loop]] — the runtime driving emitted output and tests.
+- [[languages/13-javascript/17-promises-and-async-await|17 — Promises and Async/Await]] — async code the test suites await.
+- [[languages/06-python/08-typing-and-type-hints|Typing and Type Hints]] — gradual typing from the Python side, where hints never refuse a program.
+
+## About this course
+
+**~50,100 words across 18 lessons plus this page.** Built December 2026 on top of the parallel JavaScript course. Every lesson is a full teaching lesson in the vault's standard shape: definition first, everyday picture, terms, stepped work on the project, worked examples traced one operation per line, pitfalls, a tagged quiz with worked problems, independent practice with a finish line, tradeoffs, and a hand-off to the next lesson.
+
+**Verification status — run, not written-not-run.** A TypeScript compiler was available offline in a neighbouring project's local `node_modules` (which is also the resolution lesson 01 teaches): `tsc --version` printed **Version 5.9.3** under **Node v26.13.1**. Every compiles-or-refused claim in the lessons comes from an actual run of that compiler over scratch files, mostly with `--strict --target es2022 --module esnext --moduleResolution bundler --noEmit --skipLibCheck`, plus a compiled-and-run `node:test` probe project whose output was one test, one pass. The two beyond-strict flags were run both ways: `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes` each refused exactly the lines their lessons predict, with the flags on, and compiled them with the flags off. Nothing here is queued for a first live check on compiler behaviour.
+
+**What that verification does not cover:** the lessons teach with the project-pinned compiler the way lesson 01 installs it, so a reader's own version may phrase an error differently while keeping the same verdict. Editors beyond the VS Code pattern are named as check-and-record; Vitest and `tsx` are named in lesson 15 as alternatives that must not replace the flagged `tsc --noEmit` gate, and were deliberately not run. Large-codebase concerns — project references, declaration emit at library scale, recursive conditional types beyond one level, checker performance — are out of scope rather than silently promised.
+
+**What would close the remaining gaps:**
+
+1. **Run the `menu-card` project end to end on a second machine** with only lesson 01's steps, and diff every error message against the lessons. Wording drift is the expected finding.
+2. **Adopt the flagged settings on a real older codebase** and count the refusals per flag. Lesson 15 predicts the categories; the count is the argument.
+3. **Write one recursive conditional type with a test at each level.** Lesson 12 stops at one level of distribution by design; depth is the honest next exercise.
+4. **Type one published untyped package with a hand-written stub**, then verify the stub against its runtime with tests. Lesson 14's honesty burden, practised at library scale.
+
+*Source: [reference] — the TypeScript Handbook, exercised against the compiler version recorded above; compile verdicts are that run's, terminology is the Handbook's.*
+
+## Related
+
+- [[languages/index|languages/]] — every language course, and which language suits which work.
+- [[languages/13-javascript/index|JavaScript]] — the runtime underneath every lesson here.
+- [[languages/06-python/08-typing-and-type-hints|Typing and Type Hints]] — the same annotations where no compiler refuses.
+- [[BUILD-PLAN|Build Plan]]

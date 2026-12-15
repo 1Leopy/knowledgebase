@@ -1,0 +1,39 @@
+<svg role="img" width="437pt" height="197pt"
+ viewBox="0.00 0.00 437.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>Structural typing in TypeScript: a Point needing x and y accepts a variable holding x, y and z because the extra property is allowed by width subtyping, but the same three properties written as a fresh object literal are refused for the extra z, while a class with a private field refuses a plain object entirely because the private field demands that class origin.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 418.7,-179.08 418.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M137.1,-99.08C137.1,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 137.1,-62 137.1,-62 143.1,-62 149.1,-68 149.1,-74 149.1,-74 149.1,-87.08 149.1,-87.08 149.1,-93.08 143.1,-99.08 137.1,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="74.55" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Point NEEDS x and y</text>
+<text xml:space="preserve" text-anchor="middle" x="74.55" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 required properties</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M379.7,-161.08C379.7,-161.08 202.1,-161.08 202.1,-161.08 196.1,-161.08 190.1,-155.08 190.1,-149.08 190.1,-149.08 190.1,-136 190.1,-136 190.1,-130 196.1,-124 202.1,-124 202.1,-124 379.7,-124 379.7,-124 385.7,-124 391.7,-130 391.7,-136 391.7,-136 391.7,-149.08 391.7,-149.08 391.7,-155.08 385.7,-161.08 379.7,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="290.9" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VARIABLE {x, y, z}</text>
+<text xml:space="preserve" text-anchor="middle" x="290.9" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">passes: extra property allowed</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.56,-99.72C153.96,-103.65 167.98,-107.74 181.1,-111.54 191.49,-114.55 202.45,-117.69 213.24,-120.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="212.34,-123.44 220.81,-122.94 213.88,-118.05 212.34,-123.44"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M385.7,-99.08C385.7,-99.08 196.1,-99.08 196.1,-99.08 190.1,-99.08 184.1,-93.08 184.1,-87.08 184.1,-87.08 184.1,-74 184.1,-74 184.1,-68 190.1,-62 196.1,-62 196.1,-62 385.7,-62 385.7,-62 391.7,-62 397.7,-68 397.7,-74 397.7,-74 397.7,-87.08 397.7,-87.08 397.7,-93.08 391.7,-99.08 385.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="290.9" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FRESH LITERAL {x, y, z}</text>
+<text xml:space="preserve" text-anchor="middle" x="290.9" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refused: excess z in a new literal</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M149.62,-80.54C157.62,-80.54 165.89,-80.54 174.23,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="174.16,-83.34 182.16,-80.54 174.16,-77.74 174.16,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M388.7,-37.08C388.7,-37.08 193.1,-37.08 193.1,-37.08 187.1,-37.08 181.1,-31.08 181.1,-25.08 181.1,-25.08 181.1,-12 181.1,-12 181.1,-6 187.1,0 193.1,0 193.1,0 388.7,0 388.7,0 394.7,0 400.7,-6 400.7,-12 400.7,-12 400.7,-25.08 400.7,-25.08 400.7,-31.08 394.7,-37.08 388.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="290.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CLASS WITH PRIVATE FIELD</text>
+<text xml:space="preserve" text-anchor="middle" x="290.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain {x} refused: no private origin</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.56,-61.36C153.96,-57.43 167.98,-53.34 181.1,-49.54 191.49,-46.53 202.45,-43.39 213.24,-40.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="213.88,-43.03 220.81,-38.14 212.34,-37.64 213.88,-43.03"/>
+</g>
+</g>
+</svg>

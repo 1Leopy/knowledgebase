@@ -1,0 +1,38 @@
+<svg role="img" width="869pt" height="73pt"
+ viewBox="0.00 0.00 869.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A mapped type built one operation per line: start from a point with x and y both numbers, copy each key of the point in turn, read the value type for that key so x and y stay numbers, then make every key optional for Partial or read-only for Readonly, which is how the utility types are built.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 850.65,-55.08 850.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M153.6,-36.54C153.6,-36.54 12,-36.54 12,-36.54 6,-36.54 0,-30.54 0,-24.54 0,-24.54 0,-12.54 0,-12.54 0,-6.54 6,-0.54 12,-0.54 12,-0.54 153.6,-0.54 153.6,-0.54 159.6,-0.54 165.6,-6.54 165.6,-12.54 165.6,-12.54 165.6,-24.54 165.6,-24.54 165.6,-30.54 159.6,-36.54 153.6,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="82.8" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Pt &#160;x: number, y: number</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M345.2,-37.08C345.2,-37.08 209.6,-37.08 209.6,-37.08 203.6,-37.08 197.6,-31.08 197.6,-25.08 197.6,-25.08 197.6,-12 197.6,-12 197.6,-6 203.6,0 209.6,0 209.6,0 345.2,0 345.2,0 351.2,0 357.2,-6 357.2,-12 357.2,-12 357.2,-25.08 357.2,-25.08 357.2,-31.08 351.2,-37.08 345.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="277.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy each K in keyof Pt</text>
+<text xml:space="preserve" text-anchor="middle" x="277.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">keys x then y</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M166.04,-18.54C173.3,-18.54 180.67,-18.54 187.98,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="187.68,-21.34 195.68,-18.54 187.68,-15.74 187.68,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M585.55,-37.08C585.55,-37.08 401.2,-37.08 401.2,-37.08 395.2,-37.08 389.2,-31.08 389.2,-25.08 389.2,-25.08 389.2,-12 389.2,-12 389.2,-6 395.2,0 401.2,0 401.2,0 585.55,0 585.55,0 591.55,0 597.55,-6 597.55,-12 597.55,-12 597.55,-25.08 597.55,-25.08 597.55,-31.08 591.55,-37.08 585.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="493.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">read Pt at K</text>
+<text xml:space="preserve" text-anchor="middle" x="493.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">x gives number, y gives number</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M357.77,-18.54C364.88,-18.54 372.16,-18.54 379.48,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="379.25,-21.34 387.25,-18.54 379.25,-15.74 379.25,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M820.65,-37.08C820.65,-37.08 641.55,-37.08 641.55,-37.08 635.55,-37.08 629.55,-31.08 629.55,-25.08 629.55,-25.08 629.55,-12 629.55,-12 629.55,-6 635.55,0 641.55,0 641.55,0 820.65,0 820.65,0 826.65,0 832.65,-6 832.65,-12 832.65,-12 832.65,-25.08 832.65,-25.08 832.65,-31.08 826.65,-37.08 820.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="731.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">add question mark or readonly</text>
+<text xml:space="preserve" text-anchor="middle" x="731.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Partial, Readonly, Required</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M598.11,-18.54C605.32,-18.54 612.6,-18.54 619.84,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="619.47,-21.34 627.47,-18.54 619.47,-15.74 619.47,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg role="img" width="662pt" height="197pt"
+ viewBox="0.00 0.00 662.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>Six exact operations run through tsc under strict mode for a value of type any, unknown and never: any permits 5 of 6 and refuses only assigning it to never, unknown permits 0 of 6 until narrowed, and never permits 4 of 6, refusing property reads and calls but assignable to string, addable, indexable and assignable to never itself. The six operations in order are assign to string, read a property, call it, add 1, index it, assign to never.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 643.7,-179.08 643.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M390.6,-99.08C390.6,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 390.6,-62 390.6,-62 396.6,-62 402.6,-68 402.6,-74 402.6,-74 402.6,-87.08 402.6,-87.08 402.6,-93.08 396.6,-99.08 390.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="201.3" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SIX OPERATIONS</text>
+<text xml:space="preserve" text-anchor="middle" x="201.3" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">assign to string, read property, call, add 1, index, assign to never</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M603.95,-161.08C603.95,-161.08 456.35,-161.08 456.35,-161.08 450.35,-161.08 444.35,-155.08 444.35,-149.08 444.35,-149.08 444.35,-136 444.35,-136 444.35,-130 450.35,-124 456.35,-124 456.35,-124 603.95,-124 603.95,-124 609.95,-124 615.95,-130 615.95,-136 615.95,-136 615.95,-149.08 615.95,-149.08 615.95,-155.08 609.95,-161.08 603.95,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ANY &#160;5 of 6 permitted</text>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">yes, yes, yes, yes, yes, no</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M303.03,-99.65C344.97,-107.6 393.4,-116.79 434.66,-124.62"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="434.02,-127.34 442.4,-126.08 435.07,-121.84 434.02,-127.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M613.7,-99.08C613.7,-99.08 446.6,-99.08 446.6,-99.08 440.6,-99.08 434.6,-93.08 434.6,-87.08 434.6,-87.08 434.6,-74 434.6,-74 434.6,-68 440.6,-62 446.6,-62 446.6,-62 613.7,-62 613.7,-62 619.7,-62 625.7,-68 625.7,-74 625.7,-74 625.7,-87.08 625.7,-87.08 625.7,-93.08 619.7,-99.08 613.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNKNOWN &#160;0 of 6 permitted</text>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no, no, no, no, no, no</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M403.25,-80.54C410.5,-80.54 417.64,-80.54 424.62,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="424.51,-83.34 432.51,-80.54 424.51,-77.74 424.51,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M601.7,-37.08C601.7,-37.08 458.6,-37.08 458.6,-37.08 452.6,-37.08 446.6,-31.08 446.6,-25.08 446.6,-25.08 446.6,-12 446.6,-12 446.6,-6 452.6,0 458.6,0 458.6,0 601.7,0 601.7,0 607.7,0 613.7,-6 613.7,-12 613.7,-12 613.7,-25.08 613.7,-25.08 613.7,-31.08 607.7,-37.08 601.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NEVER &#160;4 of 6 permitted</text>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">yes, no, no, yes, yes, yes</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M303.03,-61.43C345.67,-53.34 395.02,-43.98 436.71,-36.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="437.21,-38.83 444.55,-34.59 436.17,-33.33 437.21,-38.83"/>
+</g>
+</g>
+</svg>

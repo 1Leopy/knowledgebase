@@ -1,0 +1,39 @@
+<svg role="img" width="482pt" height="197pt"
+ viewBox="0.00 0.00 482.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>A tuple Pair holding a string then a number has length 2: pushing another string or a number compiles because push accepts any element type and the real array grows to length 3, pushing a boolean is refused, and reading index 2 is refused because a length 2 tuple has no element at index 2.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 464.45,-179.08 464.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M139.35,-99.08C139.35,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 139.35,-62 139.35,-62 145.35,-62 151.35,-68 151.35,-74 151.35,-74 151.35,-87.08 151.35,-87.08 151.35,-93.08 145.35,-99.08 139.35,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="75.68" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PAIR &#160;[string, number]</text>
+<text xml:space="preserve" text-anchor="middle" x="75.68" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">length 2</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M408.2,-161.08C408.2,-161.08 221.6,-161.08 221.6,-161.08 215.6,-161.08 209.6,-155.08 209.6,-149.08 209.6,-149.08 209.6,-136 209.6,-136 209.6,-130 215.6,-124 221.6,-124 221.6,-124 408.2,-124 408.2,-124 414.2,-124 420.2,-130 420.2,-136 420.2,-136 420.2,-149.08 420.2,-149.08 420.2,-155.08 414.2,-161.08 408.2,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">push a string, push a number</text>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">COMPILES: array grows anyway</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.56,-99.66C154.62,-103.72 169.46,-107.87 183.35,-111.54 195.7,-114.8 208.76,-118.09 221.64,-121.24"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="220.62,-123.87 229.05,-123.04 221.94,-118.43 220.62,-123.87"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M428.83,-99.08C428.83,-99.08 200.98,-99.08 200.98,-99.08 194.98,-99.08 188.98,-93.08 188.98,-87.08 188.98,-87.08 188.98,-74 188.98,-74 188.98,-68 194.98,-62 200.98,-62 200.98,-62 428.83,-62 428.83,-62 434.83,-62 440.83,-68 440.83,-74 440.83,-74 440.83,-87.08 440.83,-87.08 440.83,-93.08 434.83,-99.08 428.83,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">push true</text>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REFUSED: boolean is no element type</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M151.73,-80.54C160.59,-80.54 169.82,-80.54 179.19,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="179.09,-83.34 187.09,-80.54 179.09,-77.74 179.09,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M434.45,-37.08C434.45,-37.08 195.35,-37.08 195.35,-37.08 189.35,-37.08 183.35,-31.08 183.35,-25.08 183.35,-25.08 183.35,-12 183.35,-12 183.35,-6 189.35,0 195.35,0 195.35,0 434.45,0 434.45,0 440.45,0 446.45,-6 446.45,-12 446.45,-12 446.45,-25.08 446.45,-25.08 446.45,-31.08 440.45,-37.08 434.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pair at index 2</text>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REFUSED: tuple length 2 has no index 2</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.56,-61.42C154.62,-57.36 169.46,-53.21 183.35,-49.54 195.7,-46.28 208.76,-42.99 221.64,-39.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="221.94,-42.65 229.05,-38.04 220.62,-37.21 221.94,-42.65"/>
+</g>
+</g>
+</svg>

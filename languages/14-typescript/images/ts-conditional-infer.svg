@@ -1,0 +1,38 @@
+<svg role="img" width="608pt" height="197pt"
+ viewBox="0.00 0.00 608.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>The conditional type Elem tested against three inputs one line at a time: string array matches the array pattern with U inferred as string so the result is string, a plain number does not match the pattern so the result is never, and an empty array gives the element type never.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 590.45,-179.08 590.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M316.35,-98.54C316.35,-98.54 12,-98.54 12,-98.54 6,-98.54 0,-92.54 0,-86.54 0,-86.54 0,-74.54 0,-74.54 0,-68.54 6,-62.54 12,-62.54 12,-62.54 316.35,-62.54 316.35,-62.54 322.35,-62.54 328.35,-68.54 328.35,-74.54 328.35,-74.54 328.35,-86.54 328.35,-86.54 328.35,-92.54 322.35,-98.54 316.35,-98.54"/>
+<text xml:space="preserve" text-anchor="middle" x="164.18" y="-74.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Elem of T is &#160;T extends readonly U array ? U : never</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M560.45,-161.08C560.45,-161.08 372.35,-161.08 372.35,-161.08 366.35,-161.08 360.35,-155.08 360.35,-149.08 360.35,-149.08 360.35,-136 360.35,-136 360.35,-130 366.35,-124 372.35,-124 372.35,-124 560.45,-124 560.45,-124 566.45,-124 572.45,-130 572.45,-136 572.45,-136 572.45,-149.08 572.45,-149.08 572.45,-155.08 566.45,-161.08 560.45,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">T is string array</text>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">U inferred as string, result string</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M255.25,-99.14C289.26,-106.17 328.19,-114.21 363.23,-121.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="362.64,-124.18 371.04,-123.05 363.77,-118.69 362.64,-124.18"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M537.58,-99.08C537.58,-99.08 395.23,-99.08 395.23,-99.08 389.23,-99.08 383.23,-93.08 383.23,-87.08 383.23,-87.08 383.23,-74 383.23,-74 383.23,-68 389.23,-62 395.23,-62 395.23,-62 537.58,-62 537.58,-62 543.58,-62 549.58,-68 549.58,-74 549.58,-74 549.58,-87.08 549.58,-87.08 549.58,-93.08 543.58,-99.08 537.58,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">T is number</text>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pattern fails, result never</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M328.9,-80.54C344.21,-80.54 359.33,-80.54 373.61,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="373.36,-83.34 381.36,-80.54 373.36,-77.74 373.36,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M532.7,-37.08C532.7,-37.08 400.1,-37.08 400.1,-37.08 394.1,-37.08 388.1,-31.08 388.1,-25.08 388.1,-25.08 388.1,-12 388.1,-12 388.1,-6 394.1,0 400.1,0 400.1,0 532.7,0 532.7,0 538.7,0 544.7,-6 544.7,-12 544.7,-12 544.7,-25.08 544.7,-25.08 544.7,-31.08 538.7,-37.08 532.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">T is empty array</text>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">U is never, result never</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M255.25,-61.94C294.27,-53.88 339.76,-44.49 378.42,-36.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="378.83,-39.28 386.1,-34.92 377.7,-33.79 378.83,-39.28"/>
+</g>
+</g>
+</svg>

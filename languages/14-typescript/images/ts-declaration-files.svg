@@ -1,0 +1,30 @@
+<svg role="img" width="706pt" height="73pt"
+ viewBox="0.00 0.00 706.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Typing an untyped JavaScript module: the JavaScript file exports an untyped greet function, a neighbouring declaration file states that greet takes a string and returns a string, and the TypeScript caller is then checked against that statement, so passing a string passes and passing a number is refused before the program runs.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 687.55,-55.08 687.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M173.1,-37.08C173.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 173.1,0 173.1,0 179.1,0 185.1,-6 185.1,-12 185.1,-12 185.1,-25.08 185.1,-25.08 185.1,-31.08 179.1,-37.08 173.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">legacy.js</text>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">export function greet(name)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M477.95,-37.08C477.95,-37.08 229.1,-37.08 229.1,-37.08 223.1,-37.08 217.1,-31.08 217.1,-25.08 217.1,-25.08 217.1,-12 217.1,-12 217.1,-6 223.1,0 229.1,0 229.1,0 477.95,0 477.95,0 483.95,0 489.95,-6 489.95,-12 489.95,-12 489.95,-25.08 489.95,-25.08 489.95,-31.08 483.95,-37.08 477.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="353.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">legacy.d.ts</text>
+<text xml:space="preserve" text-anchor="middle" x="353.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">declare function greet(name: string): string</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M185.58,-18.54C192.74,-18.54 200.06,-18.54 207.45,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="207.33,-21.34 215.33,-18.54 207.33,-15.74 207.33,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M657.55,-37.08C657.55,-37.08 533.95,-37.08 533.95,-37.08 527.95,-37.08 521.95,-31.08 521.95,-25.08 521.95,-25.08 521.95,-12 521.95,-12 521.95,-6 527.95,0 533.95,0 533.95,0 657.55,0 657.55,0 663.55,0 669.55,-6 669.55,-12 669.55,-12 669.55,-25.08 669.55,-25.08 669.55,-31.08 663.55,-37.08 657.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="595.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">use.ts imports greet</text>
+<text xml:space="preserve" text-anchor="middle" x="595.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">checks every call site</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M490.43,-18.54C497.73,-18.54 504.95,-18.54 511.98,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="511.92,-21.34 519.92,-18.54 511.92,-15.74 511.92,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg role="img" width="443pt" height="197pt"
+ viewBox="0.00 0.00 443.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three ways to name a direction: a numeric enum accepts any number variable and the member literals 0 and 1 but refuses the literal 5, which leaks numbers in, a string enum refuses the plain string up and accepts only its own members, and a union of the literals up and down accepts exactly those two strings and nothing else.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 425.45,-179.08 425.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M395.45,-161.08C395.45,-161.08 194.6,-161.08 194.6,-161.08 188.6,-161.08 182.6,-155.08 182.6,-149.08 182.6,-149.08 182.6,-136 182.6,-136 182.6,-130 188.6,-124 194.6,-124 194.6,-124 395.45,-124 395.45,-124 401.45,-124 407.45,-130 407.45,-136 407.45,-136 407.45,-149.08 407.45,-149.08 407.45,-155.08 401.45,-161.08 395.45,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="295.03" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NUMERIC ENUM Dir</text>
+<text xml:space="preserve" text-anchor="middle" x="295.03" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">number variable slips in, 5 refused</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M359.83,-99.08C359.83,-99.08 230.23,-99.08 230.23,-99.08 224.23,-99.08 218.23,-93.08 218.23,-87.08 218.23,-87.08 218.23,-74 218.23,-74 218.23,-68 224.23,-62 230.23,-62 230.23,-62 359.83,-62 359.83,-62 365.83,-62 371.83,-68 371.83,-74 371.83,-74 371.83,-87.08 371.83,-87.08 371.83,-93.08 365.83,-99.08 359.83,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="295.03" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STRING ENUM Dir</text>
+<text xml:space="preserve" text-anchor="middle" x="295.03" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain string up refused</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M365.83,-37.08C365.83,-37.08 224.23,-37.08 224.23,-37.08 218.23,-37.08 212.23,-31.08 212.23,-25.08 212.23,-25.08 212.23,-12 212.23,-12 212.23,-6 218.23,0 224.23,0 224.23,0 365.83,0 365.83,0 371.83,0 377.83,-6 377.83,-12 377.83,-12 377.83,-25.08 377.83,-25.08 377.83,-31.08 371.83,-37.08 365.83,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="295.03" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNION up | down</text>
+<text xml:space="preserve" text-anchor="middle" x="295.03" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">exactly those two literals</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M138.6,-98.54C138.6,-98.54 12,-98.54 12,-98.54 6,-98.54 0,-92.54 0,-86.54 0,-86.54 0,-74.54 0,-74.54 0,-68.54 6,-62.54 12,-62.54 12,-62.54 138.6,-62.54 138.6,-62.54 144.6,-62.54 150.6,-68.54 150.6,-74.54 150.6,-74.54 150.6,-86.54 150.6,-86.54 150.6,-92.54 144.6,-98.54 138.6,-98.54"/>
+<text xml:space="preserve" text-anchor="middle" x="75.3" y="-74.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A DIRECTION VALUE</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M139.5,-99.11C153.67,-103.24 168.64,-107.56 182.6,-111.54 193.34,-114.6 204.68,-117.79 215.84,-120.92"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="214.83,-123.54 223.28,-123 216.33,-118.15 214.83,-123.54"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M151.23,-80.54C169.64,-80.54 189.5,-80.54 208.38,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="208.34,-83.34 216.34,-80.54 208.34,-77.74 208.34,-83.34"/>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M139.5,-61.97C153.67,-57.84 168.64,-53.52 182.6,-49.54 193.34,-46.48 204.68,-43.29 215.84,-40.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="216.33,-42.93 223.28,-38.08 214.83,-37.54 216.33,-42.93"/>
+</g>
+</g>
+</svg>
