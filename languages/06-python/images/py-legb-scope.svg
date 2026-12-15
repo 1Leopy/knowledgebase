@@ -1,0 +1,39 @@
+<svg role="img" width="851pt" height="73pt"
+ viewBox="0.00 0.00 851.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The LEGB scope search: a name is looked up in the local scope first, then the enclosing function scope, then the global module scope, then the built-in scope, and inside inner the name x is found holding enclosing in the outer function before the global x is ever reached.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 832.65,-55.08 832.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M107.1,-37.08C107.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 107.1,0 107.1,0 113.1,0 119.1,-6 119.1,-12 119.1,-12 119.1,-25.08 119.1,-25.08 119.1,-31.08 113.1,-37.08 107.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="59.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LOCAL</text>
+<text xml:space="preserve" text-anchor="middle" x="59.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">this function first</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M387.95,-37.08C387.95,-37.08 163.1,-37.08 163.1,-37.08 157.1,-37.08 151.1,-31.08 151.1,-25.08 151.1,-25.08 151.1,-12 151.1,-12 151.1,-6 157.1,0 163.1,0 163.1,0 387.95,0 387.95,0 393.95,0 399.95,-6 399.95,-12 399.95,-12 399.95,-25.08 399.95,-25.08 399.95,-31.08 393.95,-37.08 387.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="275.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ENCLOSING</text>
+<text xml:space="preserve" text-anchor="middle" x="275.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">outer holds x as enclosing, found here</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M119.59,-18.54C126.46,-18.54 133.66,-18.54 141.04,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="140.97,-21.34 148.97,-18.54 140.97,-15.74 140.97,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M587.8,-37.08C587.8,-37.08 443.95,-37.08 443.95,-37.08 437.95,-37.08 431.95,-31.08 431.95,-25.08 431.95,-25.08 431.95,-12 431.95,-12 431.95,-6 437.95,0 443.95,0 443.95,0 587.8,0 587.8,0 593.8,0 599.8,-6 599.8,-12 599.8,-12 599.8,-25.08 599.8,-25.08 599.8,-31.08 593.8,-37.08 587.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="515.88" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GLOBAL</text>
+<text xml:space="preserve" text-anchor="middle" x="515.88" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the module x says global</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M400.59,-18.54C407.74,-18.54 414.87,-18.54 421.88,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="421.83,-21.34 429.83,-18.54 421.83,-15.74 421.83,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M802.65,-37.08C802.65,-37.08 643.8,-37.08 643.8,-37.08 637.8,-37.08 631.8,-31.08 631.8,-25.08 631.8,-25.08 631.8,-12 631.8,-12 631.8,-6 637.8,0 643.8,0 643.8,0 802.65,0 802.65,0 808.65,0 814.65,-6 814.65,-12 814.65,-12 814.65,-25.08 814.65,-25.08 814.65,-31.08 808.65,-37.08 802.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="723.23" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BUILT&#45;IN</text>
+<text xml:space="preserve" text-anchor="middle" x="723.23" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the ready&#45;made names last</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M600.4,-18.54C607.58,-18.54 614.89,-18.54 622.19,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="621.89,-21.34 629.89,-18.54 621.89,-15.74 621.89,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg role="img" width="775pt" height="135pt"
+ viewBox="0.00 0.00 775.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>The mutable default argument traced over two calls: the empty list is created once when the function is defined, the apple call appends into it, the bread call appends into the same list so it returns apple and bread together, while the fixed version using a None default creates a fresh list each call.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 757.3,-117.08 757.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M184.35,-68.08C184.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 184.35,-31 184.35,-31 190.35,-31 196.35,-37 196.35,-43 196.35,-43 196.35,-56.08 196.35,-56.08 196.35,-62.08 190.35,-68.08 184.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FUNCTION DEFINED</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">default list created once, here</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M441.2,-99.08C441.2,-99.08 265.1,-99.08 265.1,-99.08 259.1,-99.08 253.1,-93.08 253.1,-87.08 253.1,-87.08 253.1,-74 253.1,-74 253.1,-68 259.1,-62 265.1,-62 265.1,-62 441.2,-62 441.2,-62 447.2,-62 453.2,-68 453.2,-74 453.2,-74 453.2,-87.08 453.2,-87.08 453.2,-93.08 447.2,-99.08 441.2,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="353.15" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALL 1 &#160;add apple</text>
+<text xml:space="preserve" text-anchor="middle" x="353.15" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the shared list becomes apple</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M196.98,-61.53C212.21,-63.39 228.02,-65.33 243.47,-67.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="242.73,-69.95 251.01,-68.15 243.41,-64.39 242.73,-69.95"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M465.95,-37.08C465.95,-37.08 240.35,-37.08 240.35,-37.08 234.35,-37.08 228.35,-31.08 228.35,-25.08 228.35,-25.08 228.35,-12 228.35,-12 228.35,-6 234.35,0 240.35,0 240.35,0 465.95,0 465.95,0 471.95,0 477.95,-6 477.95,-12 477.95,-12 477.95,-25.08 477.95,-25.08 477.95,-31.08 471.95,-37.08 465.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="353.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE FIX &#160;basket None then a fresh list</text>
+<text xml:space="preserve" text-anchor="middle" x="353.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each call starts empty</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M196.98,-37.55C204.12,-36.68 211.38,-35.79 218.68,-34.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="218.83,-37.7 226.43,-33.95 218.15,-32.14 218.83,-37.7"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M727.3,-99.08C727.3,-99.08 521.95,-99.08 521.95,-99.08 515.95,-99.08 509.95,-93.08 509.95,-87.08 509.95,-87.08 509.95,-74 509.95,-74 509.95,-68 515.95,-62 521.95,-62 521.95,-62 727.3,-62 727.3,-62 733.3,-62 739.3,-68 739.3,-74 739.3,-74 739.3,-87.08 739.3,-87.08 739.3,-93.08 733.3,-99.08 727.3,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="624.62" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALL 2 &#160;add bread</text>
+<text xml:space="preserve" text-anchor="middle" x="624.62" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the same list becomes apple bread</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M453.73,-80.54C468.89,-80.54 484.7,-80.54 500.29,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="499.94,-83.34 507.94,-80.54 499.94,-77.74 499.94,-83.34"/>
+</g>
+</g>
+</svg>

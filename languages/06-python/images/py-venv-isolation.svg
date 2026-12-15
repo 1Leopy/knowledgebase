@@ -1,0 +1,41 @@
+<svg role="img" width="625pt" height="211pt"
+ viewBox="0.00 0.00 625.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two projects hold two versions of one library in two virtual environments while the system copy stands untouched: project A has requests 2.32.3 in its own site-packages, project B has 2.31.0 in its own, the system site-packages still holds 2.31.0, and neither install can break the other project.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 192.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-192.83 606.95,-192.83 606.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M225.6,-174.83C225.6,-174.83 12,-174.83 12,-174.83 6,-174.83 0,-168.83 0,-162.83 0,-162.83 0,-136.25 0,-136.25 0,-130.25 6,-124.25 12,-124.25 12,-124.25 225.6,-124.25 225.6,-124.25 231.6,-124.25 237.6,-130.25 237.6,-136.25 237.6,-136.25 237.6,-162.83 237.6,-162.83 237.6,-168.83 231.6,-174.83 225.6,-174.83"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-157.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SYSTEM PYTHON</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-143.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">site&#45;packages holds requests 2.31.0</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-130.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">never sudo pip install here</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M576.95,-99.08C576.95,-99.08 388.1,-99.08 388.1,-99.08 382.1,-99.08 376.1,-93.08 376.1,-87.08 376.1,-87.08 376.1,-74 376.1,-74 376.1,-68 382.1,-62 388.1,-62 388.1,-62 576.95,-62 576.95,-62 582.95,-62 588.95,-68 588.95,-74 588.95,-74 588.95,-87.08 588.95,-87.08 588.95,-93.08 582.95,-99.08 576.95,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="482.53" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ACTIVATE ONE ENVIRONMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="482.53" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">python and pip resolve inside it</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M238.24,-126.95C281.24,-118.74 329.6,-109.52 371.82,-101.47"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="372.18,-104.25 379.52,-100 371.13,-98.75 372.18,-104.25"/>
+<text xml:space="preserve" text-anchor="middle" x="306.85" y="-124.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;leave the other alone</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M220.35,-99.08C220.35,-99.08 17.25,-99.08 17.25,-99.08 11.25,-99.08 5.25,-93.08 5.25,-87.08 5.25,-87.08 5.25,-74 5.25,-74 5.25,-68 11.25,-62 17.25,-62 17.25,-62 220.35,-62 220.35,-62 226.35,-62 232.35,-68 232.35,-74 232.35,-74 232.35,-87.08 232.35,-87.08 232.35,-93.08 226.35,-99.08 220.35,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PROJECT A &#160;.venv</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">its own site&#45;packages holds 2.32.3</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.76,-80.54C275.25,-80.54 323.59,-80.54 366.28,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="366.07,-83.34 374.07,-80.54 366.07,-77.74 366.07,-83.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M220.35,-37.08C220.35,-37.08 17.25,-37.08 17.25,-37.08 11.25,-37.08 5.25,-31.08 5.25,-25.08 5.25,-25.08 5.25,-12 5.25,-12 5.25,-6 11.25,0 17.25,0 17.25,0 220.35,0 220.35,0 226.35,0 232.35,-6 232.35,-12 232.35,-12 232.35,-25.08 232.35,-25.08 232.35,-31.08 226.35,-37.08 220.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PROJECT B &#160;.venv</text>
+<text xml:space="preserve" text-anchor="middle" x="118.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">its own site&#45;packages holds 2.31.0</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M231.28,-37.65C274.21,-45.01 323.28,-53.42 366.53,-60.83"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="365.82,-63.55 374.18,-62.14 366.77,-58.03 365.82,-63.55"/>
+</g>
+</g>
+</svg>

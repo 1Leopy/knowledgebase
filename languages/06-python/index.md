@@ -6,7 +6,7 @@
 
 The language and its core ecosystem. **Not the data stack** — that lives in [[machine-learning/02-python-and-data-tools/index|Python and Data Tools]] — and **not the web frameworks**, which live in [[backend/frameworks/index|backend/frameworks/]] per [[languages/index|the rule]].
 
-**~18,800 words across 19 notes.** Built August 2026, extended the same week after a [roadmap.sh](https://roadmap.sh/python) audit. `[reference]`.
+**~39,900 words across 19 notes** (plus the 00 introduction). Built August 2026, extended the same week after a [roadmap.sh](https://roadmap.sh/python) audit. Lessons 01–06 revised to the teaching standard (01–05 converted Dec 2026, 06 the earlier pilot); 07–19 still in reference shape. `[reference]`.
 
 > **The one idea:** Python trades machine time for programmer time, and **every quirk in this course is that trade showing through.** Names bind to objects (so assignment aliases), types are checked at runtime (so errors reach production), and one lock protects the interpreter (so threads don't parallelise). Knowing _why_ turns a list of gotchas into one model.
 
@@ -20,7 +20,7 @@ The language and its core ecosystem. **Not the data stack** — that lives in [[
 
 **01–04 are the model and are worth reading in order.** 05–11 are the language's features and can be dipped into. 12–14 are the runtime, and assume the rest.
 
-**Self-study pilot:** [[languages/06-python/06-iterators-generators-and-comprehensions|Iterators, Generators and Laziness]] now has a state trace, runnable examples, and independent implementation checks. Follow its prerequisites and complete its local practice before moving on; you do not need to wait until note 18 to start practising. The remaining lessons have not yet received the same teaching-quality revision.
+**Revised so far:** lessons 01–05 were converted to the full teaching standard in Dec 2026 (What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete example run on Python 3.14), joining the earlier self-study pilot [[languages/06-python/06-iterators-generators-and-comprehensions|Iterators, Generators and Laziness]], which has a state trace, runnable examples, and independent implementation checks in its own shape. Follow the prerequisites in Before you start and complete each lesson's practice before moving on; you do not need to wait until note 18 to start practising. Lessons 07–19 have not yet received the same revision — read them as reference for now.
 
 0. [[languages/06-python/00-introduction|Introduction to Python]] — **[Beginner]** — what Python is, what it is for, and the route through this subject
 1. [[languages/06-python/01-why-python-and-the-toolchain|Why Python, and the Toolchain]] — **[Beginner]** — what it's for, versions, and **virtual environments, which is where beginners lose days**
