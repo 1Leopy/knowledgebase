@@ -8,6 +8,7 @@ Two lessons, written to [[COURSE-STANDARD|the course standard]]. This folder is 
 
 ## The lessons
 
+0. [[00-introduction|00 — Introduction]] — what npm is, the settings layer this subject covers instead of everyday use, and the two lessons in order
 1. [[01-registries-and-the-npmrc-file|Registries and the `.npmrc` File]] — **[Intermediate]** — what a registry is and why `npm install lodash` has to choose one; the precedence order across global, user and project `.npmrc` files and how they **merge per key**; what "the project" actually means (the local prefix, not the nearest `.npmrc` — the monorepo trap); scoped registries routing one project to several servers; and `${VAR}` substitution, which is what makes the file safe to commit.
 2. [[02-authentication-and-private-packages|Authentication and Private Packages]] — **[Intermediate]** — tokens and where they should live; the four causes of a 401 in order of likelihood; GitHub Packages' three rules; publishing safely with `--dry-run`; keeping credentials out of Docker layers; and Git URLs as dependencies, with what they cost.
 

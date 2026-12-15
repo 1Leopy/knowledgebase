@@ -8,6 +8,7 @@ The static site generator that publishes this vault. These notes exist because a
 
 ## Reading order
 
+0. [[tools/quartz/00-introduction|00 — Introduction]] — what Quartz is and what these notes cover, the route through all six, and what to have ready before lesson 01
 1. [[tools/quartz/01-how-quartz-works|How Quartz Works]] — **[Intermediate]** — the build pipeline (glob → parse → filter → emit), why some plugins must be emitters, the `"nav"` event, and how v5 differs from every v4 tutorial online
 2. [[tools/quartz/02-configuration|Configuration]] — **[Intermediate]** — `quartz.config.yaml` section by section; `order` vs `priority`; the transformer chain and why its sequence matters
 3. [[tools/quartz/03-theming-and-styling|Theming and Styling]] — **[Intermediate]** — the eight colour variables and what each *actually* drives, palette choices for long-form reading, and `custom.scss` as the extension point
