@@ -25,6 +25,7 @@ No special background is needed, though some experience building software or har
 
 Read in order. Notes 01–06 set the frame, 04–05 are about design, and 06–08 are about proving it works and handling what you missed.
 
+0. [[systems-engineering/00-introduction|Introduction to Systems Engineering]]: what systems engineering is, why correct parts can still fail as a whole, the route in outline, and what to have ready before 01.
 1. [[systems-engineering/01-what-systems-engineering-is|What Systems Engineering Is]]: behaviour no single part has, the three classic failures, and why most of a project's cost is decided before anyone feels sure.
 2. [[systems-engineering/02-the-postulates-of-systems-analysis|The Postulates of Systems Analysis]]: coming soon — the basic assumptions systems analysis starts from.
 3. [[systems-engineering/03-systems-in-nature|Systems in Nature]]: coming soon — the solar system and the body's circulatory and nervous systems seen as systems.

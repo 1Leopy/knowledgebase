@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[statistical-quality-control/00-introduction|00 — Introduction to Statistical Quality Control]]: what statistical quality control is, the planned route from modelling quality to improvement, and what mathematics to refresh before lesson 01 is written.
 1. [[statistical-quality-control/01-what-statistical-quality-control-is|01 — What Statistical Quality Control Is]]: what quality means in manufacturing and how statistics controls it.
 2. [[statistical-quality-control/02-modelling-process-quality|02 — Modelling Process Quality]]: describing a process's output with distributions.
 3. [[statistical-quality-control/03-statistical-process-control|03 — Statistical Process Control]]: designing a system that watches a process and signals when it changes.

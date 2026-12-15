@@ -32,6 +32,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 
 ### Part 1: Getting oriented
 
+0. [[control-theory/00-introduction|00 — Introduction to Control Theory]]: what control theory is, why feedback exists, the broad route through all eleven parts, and what mathematics to have ready before 01.
 1. [[control-theory/01-what-control-theory-is-1|01 — What Control Theory Is 1: The Feedback Loop]]: the feedback loop: open versus closed loops, the names of each part, and what feedback does to a disturbance.
 2. [[control-theory/02-what-control-theory-is-2|02 — What Control Theory Is 2: Costs, Feedforward and Requirements]]: what feedback costs, acting ahead with feedforward, and the six numbers a good loop must meet.
 

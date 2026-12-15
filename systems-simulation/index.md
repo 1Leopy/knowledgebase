@@ -25,6 +25,7 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 
 ### Part 1: Systems and models
 
+0. [[systems-simulation/00-introduction|00 — Introduction to Systems Simulation]]: what systems simulation is, when a model beats trying the real thing, the nine-part route, and what to have ready before 01.
 1. [[systems-simulation/01-what-simulation-is|01 — What Simulation Is]]: what a system, a model and a simulation are, and the ways to study a system.
 2. [[systems-simulation/02-when-to-simulate|02 — When to Simulate]]: why experimenting on the real thing often fails, and what simulation gives and costs.
 3. [[systems-simulation/03-systems-and-their-components|03 — Systems and Their Components]]: the types of system, and the five parts used to describe any system.

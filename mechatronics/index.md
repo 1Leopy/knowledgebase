@@ -30,6 +30,7 @@ Read in order within a section. The first two sections (fundamentals and sensors
 
 ### A. Mechatronics fundamentals
 
+0. [[mechatronics/00-introduction|00 — Introduction to Mechatronics]]: what mechatronics is, why integration is the point, the section route, and what mathematics to have ready before 01.
 1. [[mechatronics/01-what-mechatronics-is|01 — What Mechatronics Is]]: where the word comes from, the synergy of mechanical, electronic, control and computing, and how the field grew from pure machines to today's integrated systems.
 2. [[mechatronics/02-the-five-elements-of-mechatronics|02 — The Five Elements of Mechatronics]]: the five building blocks every mechatronic system is made of — physical modelling, sensors and actuators, signals and systems, computers and logic, and software and data acquisition.
 3. [[mechatronics/03-the-mechatronic-design-process|03 — The Mechatronic Design Process]]: how a mechatronic product is actually designed, from recognising the need to hardware-in-the-loop testing and optimisation.

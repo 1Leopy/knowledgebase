@@ -27,6 +27,7 @@ Read in order. Notes 01–03 need little maths. Notes 05–09 are the mathematic
 
 ### The basics
 
+0. [[robotics/00-introduction|Introduction to Robotics]]: what robotics is, the sense-plan-act loop, the route groups, and what to have ready before 01.
 1. [[robotics/01-what-robotics-actually-is|What Robotics Actually Is]]: the sense-plan-act loop, how many ways a robot can move, and why this is harder than software.
 2. [[robotics/02-sensors-and-perception|Sensors and Perception]]: wheel counters, motion sensors, laser scanners, cameras and force sensors, and why combining sensors works better than trusting one.
 3. [[robotics/03-actuators-and-motion|Actuators and Motion]]: the main kinds of motor, gears, motor drivers, and the power surge that can reset your electronics.

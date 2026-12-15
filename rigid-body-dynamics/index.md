@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[rigid-body-dynamics/00-introduction|00 — Introduction to Rigid Body Dynamics]]: what rigid body dynamics is, the planned route from particles to spinning tops, and what mathematics to refresh before lesson 01 is written.
 1. [[rigid-body-dynamics/01-kinematics-of-a-particle|01 — Kinematics of a Particle]]: position, velocity and acceleration along straight and curved paths.
 2. [[rigid-body-dynamics/02-kinetics-of-a-particle|02 — Kinetics of a Particle]]: forces and acceleration: writing the equations of motion.
 3. [[rigid-body-dynamics/03-energy-and-momentum-methods|03 — Energy and Momentum Methods]]: work and energy, and impulse and momentum, as shortcuts to motion.

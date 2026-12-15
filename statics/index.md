@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[statics/00-introduction|00 — Introduction to Statics]]: what statics is, the planned route from forces to friction, and what mathematics to refresh before lesson 01 is written.
 1. [[statics/01-forces-and-newtons-laws|01 — Forces and Newton's Laws]]: what a force is, and Newton's three laws of motion.
 2. [[statics/02-equilibrium-of-coplanar-forces|02 — Equilibrium of Coplanar Forces]]: the conditions for forces in one plane to balance.
 3. [[statics/03-lamis-theorem-and-the-polygon-of-forces|03 — Lami's Theorem and the Polygon of Forces]]: three balanced forces, and finding a resultant by drawing.
