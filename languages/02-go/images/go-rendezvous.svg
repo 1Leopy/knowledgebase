@@ -1,0 +1,42 @@
+<svg role="img" width="415pt" height="234pt"
+ viewBox="0.00 0.00 415.00 234.00" xmlns="http://www.w3.org/2000/svg">
+<title>The unbuffered channel rendezvous from the lesson program: a goroutine reaches its send and blocks because nobody is receiving yet, main arrives at the receive, the value garri is ready hands over exactly once through the channel with capacity zero, and main prints it.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 215.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-215.74 396.85,-215.74 396.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M140.85,-197.74C140.85,-197.74 12,-197.74 12,-197.74 6,-197.74 0,-191.74 0,-185.74 0,-185.74 0,-172.66 0,-172.66 0,-166.66 6,-160.66 12,-160.66 12,-160.66 140.85,-160.66 140.85,-160.66 146.85,-160.66 152.85,-166.66 152.85,-172.66 152.85,-172.66 152.85,-185.74 152.85,-185.74 152.85,-191.74 146.85,-197.74 140.85,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="76.43" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GOROUTINE SENDS</text>
+<text xml:space="preserve" text-anchor="middle" x="76.43" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">blocks, no receiver yet</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M261.35,-117.41C261.35,-117.41 93.5,-117.41 93.5,-117.41 87.5,-117.41 81.5,-111.41 81.5,-105.41 81.5,-105.41 81.5,-92.33 81.5,-92.33 81.5,-86.33 87.5,-80.33 93.5,-80.33 93.5,-80.33 261.35,-80.33 261.35,-80.33 267.35,-80.33 273.35,-86.33 273.35,-92.33 273.35,-92.33 273.35,-105.41 273.35,-105.41 273.35,-111.41 267.35,-117.41 261.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="177.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNBUFFERED CHANNEL</text>
+<text xml:space="preserve" text-anchor="middle" x="177.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">capacity 0, the meeting point</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M99.85,-160.03C113.87,-149.16 131.85,-135.22 146.97,-123.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="148.33,-125.98 152.93,-118.87 144.89,-121.56 148.33,-125.98"/>
+<text xml:space="preserve" text-anchor="middle" x="161.1" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;send waits</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M217.85,-37.08C217.85,-37.08 137,-37.08 137,-37.08 131,-37.08 125,-31.08 125,-25.08 125,-25.08 125,-12 125,-12 125,-6 131,0 137,0 137,0 217.85,0 217.85,0 223.85,0 229.85,-6 229.85,-12 229.85,-12 229.85,-25.08 229.85,-25.08 229.85,-31.08 223.85,-37.08 217.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="177.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAIN PRINTS</text>
+<text xml:space="preserve" text-anchor="middle" x="177.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">garri is ready</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M177.43,-79.7C177.43,-70.01 177.43,-57.89 177.43,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="180.23,-47.12 177.43,-39.12 174.63,-47.12 180.23,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="224.68" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;both sides unblock</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M366.85,-197.74C366.85,-197.74 190,-197.74 190,-197.74 184,-197.74 178,-191.74 178,-185.74 178,-185.74 178,-172.66 178,-172.66 178,-166.66 184,-160.66 190,-160.66 190,-160.66 366.85,-160.66 366.85,-160.66 372.85,-160.66 378.85,-166.66 378.85,-172.66 378.85,-172.66 378.85,-185.74 378.85,-185.74 378.85,-191.74 372.85,-197.74 366.85,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="278.43" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAIN RECEIVES</text>
+<text xml:space="preserve" text-anchor="middle" x="278.43" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">arrives, the handover happens</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M255,-160.03C240.98,-149.16 223,-135.22 207.88,-123.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.96,-121.56 201.92,-118.87 206.52,-125.98 209.96,-121.56"/>
+<text xml:space="preserve" text-anchor="middle" x="271.85" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;receive arrives</text>
+</g>
+</g>
+</svg>

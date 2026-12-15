@@ -355,6 +355,188 @@ def status_map():
       err -> s500;''')
 
 
+# ---------------------------------------------------------------- batch 2: concurrency (lessons 06-08)
+# Appended 2026-12-15 for lessons 06-08. The numbers modelled here were run
+# on the authoring machine with go1.26.10-X:nodwarf5 linux/amd64, standard
+# library only (the errgroup fragment in lesson 07 was run in a scratch
+# module against golang.org/x/sync v0.25.0 and is labelled a fragment in
+# the lesson, because the menu thread stays standard-library only).
+# Modelled values are asserted below; measured values (the race detector
+# report, the deadlock fatal error, the context elapsed inequalities) are
+# quoted in the lessons as trimmed real output and are not asserted here.
+
+RENDEZVOUS_VALUE = 'garri is ready'
+
+
+def rendezvous_model():
+    """Lesson 06 worked example 1, traced step by step. An unbuffered
+    channel has capacity 0, so the sender blocks until a receiver arrives.
+    The goroutine reaches its send first and blocks; main then receives;
+    the value hands over exactly once and both sides proceed. The order of
+    the first two arrivals is modelled as goroutine-first, which is the
+    trace the lesson draws; the rendezvous itself is symmetric."""
+    capacity = 0
+    steps = []
+    steps.append(('goroutine', 'send blocks, no receiver yet'))
+    assert capacity == 0
+    steps.append(('main', 'receive arrives'))
+    steps.append(('channel', f'hands over {RENDEZVOUS_VALUE!r}'))
+    steps.append(('main', 'prints the message'))
+    assert len(steps) == 4
+    transferred = [label for _, label in steps if RENDEZVOUS_VALUE in label]
+    assert len(transferred) == 1
+
+
+def rendezvous():
+    rendezvous_model()
+    graph('rendezvous', 'The unbuffered channel rendezvous from the lesson program: a goroutine reaches its '
+          'send and blocks because nobody is receiving yet, main arrives at the receive, the value garri is '
+          'ready hands over exactly once through the channel with capacity zero, and main prints it', f'''
+      sender [label="GOROUTINE SENDS\\nblocks, no receiver yet"];
+      channel [label="UNBUFFERED CHANNEL\\ncapacity 0, the meeting point", fillcolor="{FILL['ok']}"];
+      receiver [label="MAIN RECEIVES\\narrives, the handover happens"];
+      printed [label="MAIN PRINTS\\ngarri is ready"];
+      sender -> channel [label="  send waits"];
+      receiver -> channel [label="  receive arrives"];
+      channel -> printed [label="  both sides unblock"];''', rankdir='TB')
+
+
+WORKER_JOBS = [('jollof', 2700), ('rice', 2250), ('beans', 1620),
+               ('garri', 900), ('semo', 1800), ('yam', 1350)]
+
+
+def worker_pool_model():
+    """Lesson 07 worker-pool numbers, discounted in the lesson program
+    (price minus price over 10). The assignment drawn is one modelled
+    round-robin distribution for the picture: three workers, six jobs,
+    each job exactly once, two per worker. The lesson is explicit that
+    the real distribution is dynamic (a free worker takes the next job),
+    so the picture models the topology, not a promised assignment."""
+    prices = {'jollof': 3000, 'rice': 2500, 'beans': 1800,
+              'garri': 1000, 'semo': 2000, 'yam': 1500}
+    discounted = [(name, price - price // 10) for name, price in prices.items()]
+    assert discounted == WORKER_JOBS
+    assert sum(price for _, price in discounted) == 10620
+    workers = [[], [], []]
+    for i, (name, _) in enumerate(discounted):
+        workers[i % 3].append(name)
+    flat = [name for worker in workers for name in worker]
+    assert sorted(flat) == sorted(name for name, _ in discounted)
+    assert all(len(worker) == 2 for worker in workers)
+    assert len(workers) == 3 and len(discounted) == 6
+
+
+def worker_pool():
+    worker_pool_model()
+    graph('worker-pool', 'The worker pool topology from the lesson program: one producer feeds six jobs into '
+          'one shared jobs channel, three workers range over that channel and each takes the next job it can '
+          'reach, results flow into one results channel, and the collector closes the loop and sorts by name, '
+          'with the discounted cents totalling 10620 over the six dishes pictured', f'''
+      producer [label="PRODUCER\\n6 jobs, then closes the jobs channel"];
+      jobs [label="JOBS CHANNEL\\nshared by all workers"];
+      w1 [label="WORKER 1\\njollof 2700, garri 900 in the picture"];
+      w2 [label="WORKER 2\\nrice 2250, semo 1800 in the picture"];
+      w3 [label="WORKER 3\\nbeans 1620, yam 1350 in the picture"];
+      results [label="RESULTS CHANNEL\\nbuffered for 6", fillcolor="{FILL['ok']}"];
+      collector [label="COLLECTOR\\nranges the results and sorts by name"];
+      producer -> jobs;
+      jobs -> w1;
+      jobs -> w2;
+      jobs -> w3;
+      w1 -> results;
+      w2 -> results;
+      w3 -> results;
+      results -> collector;''', rankdir='TB')
+
+
+def race_before_after_model():
+    """Lesson 07 race numbers, modelled as one lost-update interleaving.
+    Before: both goroutines read 0 before either writes, both write 1, so
+    one increment is lost and the pair ends at 1. The programme ran four
+    goroutines by 25000 increments expecting 100000 and printed less,
+    varying run to run, which is the measured shape the lesson quotes.
+    After: the mutex serialises the increment, the same interleaving is
+    impossible, and the fixed programme printed exactly 100000."""
+    counter = 0
+    read_a, read_b = counter, counter
+    counter = read_a + 1
+    counter = read_b + 1
+    assert (read_a, read_b) == (0, 0)
+    assert counter == 1                      # one increment lost
+    fixed = 0
+    for _ in range(2):
+        fixed += 1                           # serialised by the mutex
+    assert fixed == 2
+    assert 4 * 25000 == 100000
+
+
+def race_before_after():
+    race_before_after_model()
+    graph('race-before-after', 'The data race before and after from the lesson programs: before, two goroutines '
+          'both read the counter at 0 and both write 1 so one increment is lost and the race detector reports '
+          'both accesses, after, a mutex lets only one goroutine increment at a time so four goroutines by '
+          '25000 increments reach exactly 100000 with the detector silent', f'''
+      before [label="BEFORE, NO SYNC\\nboth read 0, both write 1, final 1 of 2", fillcolor="#fee2e2"];
+      detector [label="go run with race flag\\nWARNING DATA RACE, both stacks shown"];
+      after [label="AFTER, MUTEX\\none increment at a time, final 100000 of 100000", fillcolor="{FILL['ok']}"];
+      clean [label="go run with race flag\\nno report, detector silent"];
+      before -> detector;
+      after -> clean;''', rankdir='TB')
+
+
+CONTEXT_TREE = {
+    'parent': ['childA', 'childB'],
+    'childA': ['grandchild'],
+    'childB': [],
+    'grandchild': [],
+}
+
+
+def context_descendants(node):
+    seen = []
+    queue = list(CONTEXT_TREE[node])
+    while queue:
+        current = queue.pop(0)
+        seen.append(current)
+        queue.extend(CONTEXT_TREE[current])
+    return set(seen)
+
+
+def context_tree_model():
+    """Lesson 08 propagation, modelled on the tree in propagation_check.
+    Cancelling childA reaches childA and its grandchild and nothing else:
+    childB and parent keep a nil error. Cancelling the parent then reaches
+    every descendant. The Go program printed exactly these err values;
+    the model asserts the reach sets the lesson draws."""
+    assert CONTEXT_TREE['parent'] == ['childA', 'childB']
+    assert context_descendants('childA') == {'grandchild'}
+    assert context_descendants('parent') == {'childA', 'childB', 'grandchild'}
+    assert 'childB' not in context_descendants('childA')
+    assert 'parent' not in context_descendants('parent')
+
+
+def context_tree():
+    context_tree_model()
+    graph('context-tree', 'The context cancellation tree from the lesson program: a parent context with two '
+          'children, childA which has its own grandchild, and childB, where cancelling childA cancels the '
+          'grandchild and leaves childB and the parent untouched, while cancelling the parent cancels every '
+          'descendant', f'''
+      parent [label="PARENT CONTEXT\\ncancel reaches everybody below"];
+      childa [label="CHILD A\\ncancel reaches grandchild only"];
+      childb [label="CHILD B\\nuntouched by child A cancel"];
+      grandchild [label="GRANDCHILD\\ncancelled with child A", fillcolor="#fee2e2"];
+      parent -> childa;
+      parent -> childb;
+      childa -> grandchild;''', rankdir='TB')
+
+
+def batch2_models():
+    rendezvous_model()
+    worker_pool_model()
+    race_before_after_model()
+    context_tree_model()
+
+
 def all_models():
     toolchain_model()
     zero_values_model()
@@ -378,5 +560,13 @@ if __name__ == '__main__':
     nil_interface()
     error_chain()
     status_map()
+    batch2_models()
+    rendezvous()
+    worker_pool()
+    race_before_after()
+    context_tree()
     print('go course models passed; caps 2 2 4 4 8; chain layers', len(CHAIN),
           '; statuses', list(STATUSES.values()))
+    print('go batch 2 models passed; rendezvous value', RENDEZVOUS_VALUE,
+          '; worker jobs', len(WORKER_JOBS), 'discounted total',
+          sum(price for _, price in WORKER_JOBS))

@@ -6,7 +6,7 @@
 
 A small language that made a deliberate trade: less expressiveness, in exchange for code a stranger can read at 3am during an incident. Whether that trade is worth it is the only interesting argument about Go, and you can't have it honestly until you've written some.
 
-**~37,600 words across 13 notes** (plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh Go](https://roadmap.sh/golang). Lessons 01–05 revised to the teaching standard Dec 2026 (batch 1: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run); 06–13 still in reference shape.
+**~53,200 words across 13 notes** (plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh Go](https://roadmap.sh/golang). Lessons 01–08 revised to the teaching standard Dec 2026 (batches 1–2: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run — concurrency claims measured, race detector output real); 09–13 still in reference shape.
 
 **Source: `[reference]`.** There is no Go project in this vault yet, and this domain is honest about that — nothing here has been argued with under real constraints. The first Go build belongs in [[project-ideas|Project Ideas]] before these notes claim to be knowledge. The vault's own rule: [[PRIMETECHIE|reading is not a rank]].
 
