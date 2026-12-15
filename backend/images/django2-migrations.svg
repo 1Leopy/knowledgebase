@@ -1,0 +1,39 @@
+<svg role="img" width="1291pt" height="73pt"
+ viewBox="0.00 0.00 1291.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Django migrations in this subject: the Dish and Order models are the source, makemigrations derives menu 0001 and orders 0001 from them, the generated files are read before anything runs, migrate applies them in dependency order and records both in django_migrations, and a second migrate run applies nothing.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1272.9,-55.08 1272.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M298.35,-37.08C298.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 298.35,0 298.35,0 304.35,0 310.35,-6 310.35,-12 310.35,-12 310.35,-25.08 310.35,-25.08 310.35,-31.08 304.35,-37.08 298.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="155.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MODELS menu/models.py, orders/models.py</text>
+<text xml:space="preserve" text-anchor="middle" x="155.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Dish fields and checks, Order foreign key to Dish</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M672.95,-37.08C672.95,-37.08 354.35,-37.08 354.35,-37.08 348.35,-37.08 342.35,-31.08 342.35,-25.08 342.35,-25.08 342.35,-12 342.35,-12 342.35,-6 348.35,0 354.35,0 354.35,0 672.95,0 672.95,0 678.95,0 684.95,-6 684.95,-12 684.95,-12 684.95,-25.08 684.95,-25.08 684.95,-31.08 678.95,-37.08 672.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="513.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">makemigrations</text>
+<text xml:space="preserve" text-anchor="middle" x="513.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">derives 0001_initial per app; orders depends on menu</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M310.97,-18.54C318.18,-18.54 325.43,-18.54 332.68,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="332.36,-21.34 340.36,-18.54 332.36,-15.74 332.36,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M918.55,-37.08C918.55,-37.08 728.95,-37.08 728.95,-37.08 722.95,-37.08 716.95,-31.08 716.95,-25.08 716.95,-25.08 716.95,-12 716.95,-12 716.95,-6 722.95,0 728.95,0 728.95,0 918.55,0 918.55,0 924.55,0 930.55,-6 930.55,-12 930.55,-12 930.55,-25.08 930.55,-25.08 930.55,-31.08 924.55,-37.08 918.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="823.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">READ THE GENERATED FILES</text>
+<text xml:space="preserve" text-anchor="middle" x="823.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">before migrate runs anything</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M685.37,-18.54C692.79,-18.54 700.16,-18.54 707.4,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="706.99,-21.34 714.99,-18.54 706.99,-15.74 706.99,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1242.9,-37.08C1242.9,-37.08 974.55,-37.08 974.55,-37.08 968.55,-37.08 962.55,-31.08 962.55,-25.08 962.55,-25.08 962.55,-12 962.55,-12 962.55,-6 968.55,0 974.55,0 974.55,0 1242.9,0 1242.9,0 1248.9,0 1254.9,-6 1254.9,-12 1254.9,-12 1254.9,-25.08 1254.9,-25.08 1254.9,-31.08 1248.9,-37.08 1242.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1108.72" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">migrate</text>
+<text xml:space="preserve" text-anchor="middle" x="1108.72" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">applies in order, records in django_migrations</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M930.92,-18.54C938.09,-18.54 945.39,-18.54 952.73,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="952.55,-21.34 960.55,-18.54 952.55,-15.74 952.55,-21.34"/>
+</g>
+</g>
+</svg>

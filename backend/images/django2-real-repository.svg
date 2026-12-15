@@ -1,0 +1,39 @@
+<svg role="img" width="1022pt" height="73pt"
+ viewBox="0.00 0.00 1022.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The menu repository on Postgres: views still talk only to the service, the service still talks only to the repository interface, and PostgresMenuRepository now implements that interface with the Dish model, mapping each row to a plain dict in one function while Django reuses one persistent connection per thread within CONN_MAX_AGE.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1003.65,-55.08 1003.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M176.85,-37.08C176.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 176.85,0 176.85,0 182.85,0 188.85,-6 188.85,-12 188.85,-12 188.85,-25.08 188.85,-25.08 188.85,-31.08 182.85,-37.08 176.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="94.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/views.py</text>
+<text xml:space="preserve" text-anchor="middle" x="94.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unchanged, talks HTTP only</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M391.7,-37.08C391.7,-37.08 232.85,-37.08 232.85,-37.08 226.85,-37.08 220.85,-31.08 220.85,-25.08 220.85,-25.08 220.85,-12 220.85,-12 220.85,-6 226.85,0 232.85,0 232.85,0 391.7,0 391.7,0 397.7,0 403.7,-6 403.7,-12 403.7,-12 403.7,-25.08 403.7,-25.08 403.7,-31.08 397.7,-37.08 391.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="312.28" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService</text>
+<text xml:space="preserve" text-anchor="middle" x="312.28" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unchanged, holds the rules</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M189.47,-18.54C196.66,-18.54 203.93,-18.54 211.16,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="210.76,-21.34 218.76,-18.54 210.76,-15.74 210.76,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M630.55,-37.08C630.55,-37.08 447.7,-37.08 447.7,-37.08 441.7,-37.08 435.7,-31.08 435.7,-25.08 435.7,-25.08 435.7,-12 435.7,-12 435.7,-6 441.7,0 447.7,0 447.7,0 630.55,0 630.55,0 636.55,0 642.55,-6 642.55,-12 642.55,-12 642.55,-25.08 642.55,-25.08 642.55,-31.08 636.55,-37.08 630.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="539.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PostgresMenuRepository</text>
+<text xml:space="preserve" text-anchor="middle" x="539.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same five methods, ORM inside</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M404.08,-18.54C411.28,-18.54 418.6,-18.54 425.92,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="425.67,-21.34 433.67,-18.54 425.67,-15.74 425.67,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M973.65,-37.08C973.65,-37.08 686.55,-37.08 686.55,-37.08 680.55,-37.08 674.55,-31.08 674.55,-25.08 674.55,-25.08 674.55,-12 674.55,-12 674.55,-6 680.55,0 686.55,0 686.55,0 973.65,0 973.65,0 979.65,0 985.65,-6 985.65,-12 985.65,-12 985.65,-25.08 985.65,-25.08 985.65,-31.08 979.65,-37.08 973.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="830.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POSTGRESQL</text>
+<text xml:space="preserve" text-anchor="middle" x="830.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the dishes table, parameters bound never pasted</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M642.82,-18.54C649.95,-18.54 657.23,-18.54 664.58,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="664.4,-21.34 672.4,-18.54 664.4,-15.74 664.4,-21.34"/>
+</g>
+</g>
+</svg>
