@@ -99,7 +99,7 @@ Say your tracker shows, over a month: 40 applications and messages, 8 replies, 3
 
 **Interview rate.** Formula: interview rate = interviews ÷ replies. Knowns: interviews = 3, replies = 8; interview rate = ?. Put in the values: $3 \div 8 = 0.375$, which is $37.5\%$.
 
-Now you can see *where* people stop saying yes. Each stage has its own fix, and lesson 27 shows how to read them.
+Now you can see *where* people stop saying yes. Each stage has its own fix, and lesson 28 shows how to read them.
 
 ## The caveat: be good at the work
 <!-- bite: d76fdd1f-75cc-413b-a746-f18eedb6422e -->

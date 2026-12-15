@@ -1083,6 +1083,134 @@ def lesson25():
                   ('Almost none opened', 'across many emails: check your sending account', ORANGE)], label_w=200)
 
 
+def lesson26():
+    """26: the loop you repeat; his sample week; how long 100 qualified opportunities take."""
+    loop = [('1. Find', 'advert or company'), ('2. Qualify', 'is it a fit?'), ('3. Person', 'who decides'),
+            ('4. Email', 'find and verify'), ('5. Research', 'four questions'), ('6. Send', 'then follow up')]
+    assert len(loop) == 6
+    flow_boxes('js-the-loop.svg',
+               'The loop you repeat for every opportunity: find it, qualify it, find the right person, find and verify '
+               'their email, research the four questions, then send and follow up',
+               'The loop you repeat for every opportunity', loop, w=960)
+
+    find_weekend, send_per_day, weekdays = 15, 3, 5
+    assert send_per_day * weekdays == find_weekend      # what you find at the weekend is what you send in the week
+    days = [('Sat', 'find', GREEN), ('Sun', 'find', GREEN)] + [(d, 'send', BLUE) for d in ('Mon', 'Tue', 'Wed', 'Thu', 'Fri')]
+    w, h, bw = 880, 190, 110
+    s = Svg(w, h, 'His sample week: on Saturday and Sunday, find and qualify 15 opportunities; on each weekday, '
+                  'Monday to Friday, research, apply and reach out to 3 of them, which uses up the 15')
+    s.text(w / 2, 28, 'His sample week: find 15 at the weekend, send 3 every weekday', size=16, weight='bold')
+    for i, (d, job, col) in enumerate(days):
+        x = 30 + i * (bw + 8)
+        s.rect(x, 50, bw, 70, TINT[col], stroke=col)
+        s.text(x + bw / 2, 78, d, size=14, weight='bold')
+        s.text(x + bw / 2, 102, job, size=12)
+    s.text(30 + bw + 4, 150, 'find and qualify 15', size=13, weight='bold', color=GREEN)
+    s.text(30 + 2 * (bw + 8) + (5 * bw + 32) / 2, 150, '3 a day × 5 days = 15 sent', size=13, weight='bold', color=BLUE)
+    s.text(w / 2, 178, 'If you have no job right now, raise both numbers.', size=12, color=GREY)
+    s.save('js-sample-week.svg', OUT)
+
+    target, per_week = 100, send_per_day * weekdays
+    weeks = -(-target // per_week)                       # round up
+    totals = [per_week * k for k in range(1, weeks + 1)]
+    assert weeks == 7 and totals[-2] < target <= totals[-1]
+    w, h, x0, y0, scale = 860, 260, 70, 210, 1.5
+    s = Svg(w, h, 'Reaching 100 qualified opportunities at 15 a week: 15 after week 1, 30, 45, 60, 75, 90, and 105 '
+                  'after week 7, so the target is passed in week 7, a little under two months')
+    s.text(w / 2, 28, '100 qualified opportunities at 15 a week: 7 weeks', size=16, weight='bold')
+    s.line(x0, y0 - target * scale, x0 + weeks * 100, y0 - target * scale, RED, 1.5, dash='6 4')
+    s.text(x0 + weeks * 100 + 10, y0 - target * scale + 5, 'target 100', size=12, anchor='start', color=RED)
+    for k, t in enumerate(totals):
+        x = x0 + 20 + k * 100
+        col = GREEN if t >= target else BLUE
+        s.rect(x, y0 - t * scale, 60, t * scale, TINT[col], stroke=col)
+        s.text(x + 30, y0 - t * scale + 18, str(t), size=12, weight='bold')
+        s.text(x + 30, y0 + 20, f'week {k + 1}', size=12, color=GREY)
+    s.line(x0, y0, x0 + weeks * 100, y0, GREY, 1.5)
+    s.save('js-hundred-target.svg', OUT)
+
+
+def lesson27():
+    """27: five kinds of reply and what to do; a vague against a specific feedback question."""
+    rows_picture('js-reply-situations.svg',
+                 'What to do with each kind of reply: not hiring now, ask when and record a date; copied into the '
+                 'thread with someone else, thank them and carry on with that person; given a name, write to them and '
+                 'say who sent you; not interested, ask one specific feedback question; no reply, finish the follow-ups '
+                 'and move on',
+                 'Five kinds of reply, and what you do next',
+                 [('Not hiring now', 'thank them, ask when, record a check-back date', BLUE),
+                  ('Copied in a colleague', 'thank them, carry on with the new person in the thread', GREEN),
+                  ('Gave you a name', 'write to them, say who sent you, give the context again', GREEN),
+                  ('Not interested', 'ask one specific, easy feedback question', ORANGE),
+                  ('No reply', 'finish your follow-ups, record it, move on', RED)], label_w=220, w=900)
+
+    w, h = 900, 200
+    s = Svg(w, h, 'A vague feedback question against a specific one: "Do you have any feedback for me?" makes them think '
+                  'and write a lot; "Was it mainly my experience, or a different skill set?" gives them two answers to '
+                  'pick from, so they are more likely to reply')
+    s.text(w / 2, 28, 'Asking for feedback: vague against specific', size=16, weight='bold')
+    for x, col, head, line1, line2 in [
+            (20, RED, 'Vague: hard to answer', '"Thanks for letting me know.', 'Do you have any feedback for me?"'),
+            (460, GREEN, 'Specific: easy to answer', '"Thanks for letting me know. Was it mainly',
+             'my experience, or a different skill set?"')]:
+        s.rect(x, 50, 420, 110, TINT[col], stroke=col)
+        s.text(x + 210, 78, head, size=14, weight='bold', color=col)
+        s.text(x + 210, 108, line1, size=13)
+        s.text(x + 210, 130, line2, size=13)
+    s.text(w / 2, 186, 'Give them something to pick from, and they are more likely to answer.', size=12, color=GREY)
+    s.save('js-vague-vs-specific.svg', OUT)
+
+
+def lesson28():
+    """28: enough data per category; where it's stuck and what to fix; the spam test."""
+    minimum = 20
+    counts = [('Advertised', 24), ('No opening', 9), ('Personalised', 11), ('Reusable', 22)]   # example
+    ready = [c for c, n in counts if n >= minimum]
+    assert ready == ['Advertised', 'Reusable']
+    w, h, x0, y0, scale = 860, 280, 60, 220, 6
+    s = Svg(w, h, 'An example tracker after four weeks, counted by category: advertised roles 24, no opening 9, '
+                  'personalised 11, reusable 22. Only advertised and reusable have reached 20, so only those two are '
+                  'ready to judge')
+    s.text(w / 2, 28, 'At least 20 in a category before you judge it (example tracker)', size=16, weight='bold')
+    s.line(x0, y0 - minimum * scale, x0 + 4 * 190, y0 - minimum * scale, RED, 1.5, dash='6 4')
+    s.text(w - 6, y0 - minimum * scale + 18, 'at least 20', size=12, anchor='end', color=RED)
+    for i, (cat, n) in enumerate(counts):
+        x = x0 + 40 + i * 190
+        col = GREEN if n >= minimum else GREY
+        s.rect(x, y0 - n * scale, 110, n * scale, TINT[col], stroke=col)
+        s.text(x + 55, y0 - n * scale - 8, str(n), size=13, weight='bold')
+        s.text(x + 55, y0 + 20, cat, size=13)
+        s.text(x + 55, y0 + 40, 'ready' if n >= minimum else 'too early', size=12, color=col)
+    s.line(x0, y0, x0 + 4 * 190, y0, GREY, 1.5)
+    s.save('js-enough-data.svg', OUT)
+
+    rows = [('Can\'t find any', 'criteria too narrow: widen titles, sources, search terms', ORANGE),
+            ('Not sending enough', 'too slow or too perfect: set a daily target, less per message', ORANGE),
+            ('Sent, not opened', 'delivery: verify emails, run the spam test', RED),
+            ('Opened, no replies', 'the message or the fit: rework the message', RED),
+            ('Replies, no interest', 'ask specific feedback, look for a pattern', BLUE),
+            ('Interviews, no offers', 'interview skills (beyond this subject), and keep volume up', BLUE)]
+    assert len(rows) == 6
+    rows_picture('js-where-its-stuck.svg',
+                 'Where your search is stuck, and what to fix, stage by stage: can\'t find opportunities, widen the '
+                 'criteria; not sending enough, set a daily target; sent but not opened, check delivery; opened but no '
+                 'replies, rework the message; replies but no interest, ask for feedback and look for a pattern; '
+                 'interviews but no offers, work on interviews and keep the volume up',
+                 'Where it\'s stuck, and what to fix', rows, label_w=220, w=900)
+
+    steps = [('1. Write', 'from your sending address'), ('2. Send', 'to a friend never emailed'),
+             ('3. Check', 'inbox or spam?'), ('4. If spam', 'send from a new address')]
+    flow_boxes('js-spam-test.svg',
+               'The spam test: write from the address you send outreach from, send it to a friend\'s address you have '
+               'never emailed, check whether it landed in the inbox or in spam, and if it landed in spam, send from a '
+               'new address',
+               'The spam test', steps, colour=ORANGE)
+
+    # Worked examples in the lesson: open rate = opened / sent.
+    assert round(4 / 30 * 100) == 13 and round(26 / 30 * 100) == 87
+    assert 8 / 40 == 0.2 and round(3 / 25 * 100) == 12          # quiz answers
+
+
 if __name__ == '__main__':
     intro()
     lesson01()
@@ -1110,3 +1238,6 @@ if __name__ == '__main__':
     lesson23()
     lesson24()
     lesson25()
+    lesson26()
+    lesson27()
+    lesson28()

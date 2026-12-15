@@ -65,9 +65,9 @@ By the end you will be able to:
 
 ## Part 7: Running your job search
 
-26. [[job-search/26-your-weekly-routine|26 — Your Weekly Routine]]: the search as a habit.
-27. [[job-search/27-targets-and-reading-your-numbers|27 — Targets and Reading Your Numbers]]: what your rates tell you to fix.
-28. [[job-search/28-when-things-go-sideways|28 — When Things Go Sideways]]: silence and rejections.
+26. [[job-search/26-your-weekly-routine|26 — Your Weekly Routine]]: the loop you repeat, a weekly cadence, and the 100-opportunity target.
+27. [[job-search/27-handling-replies|27 — Handling Replies]]: not now, referrals, no, and silence; keeping going whatever the latest reply says.
+28. [[job-search/28-reading-your-numbers|28 — Reading Your Numbers]]: the weekly review, where your search is stuck and what to fix, and your first send.
 
 ## Downloads
 
@@ -85,5 +85,5 @@ By the end you will be able to:
 
 - **Source:** A Timmy's job search video, which teaches the method in seven modules. He introduces himself as the founder of a staffing agency that places people in remote jobs, and as a former recruiter; his figures (people placed, interviews run, applicant counts) are his own claims and are labelled as such in each lesson.
 - **How it was made:** the lessons are written in our own words, following his module order, with pictures, questions and your own job search as the project. The video transcript is kept outside the published vault (`jobsearch.md`, gitignored), as with [[tech-careers/index|Tech Careers]].
-- **Status (2026-12-15):** 00–25 written (his Modules 1–6). Long modules were split as they were written (LinkedIn into 07–08; company research into 11–17; outreach into 20–25), so the later stubs moved down. 26–28 are stubs planned from the video's module outline; titles and splits may change as each module is written.
+- **Status (2026-12-15):** all 29 lessons (00–28) written, covering his seven modules. Long modules were split as they were written (LinkedIn into 07–08; company research into 11–17; outreach into 20–25). In Module 7 handling replies comes before reading your numbers, so the diagnosis can use the feedback question it teaches.
 - **Earlier version:** on 2026-12-15 this subject was first published as the verbatim transcript, split into seven pages. It was replaced the same day by these lessons.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" width="900" height="324" role="img">
+<title>Where your search is stuck, and what to fix, stage by stage: can't find opportunities, widen the criteria; not sending enough, set a daily target; sent but not opened, check delivery; opened but no replies, rework the message; replies but no interest, ask for feedback and look for a pattern; interviews but no offers, work on interviews and keep the volume up</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Where it's stuck, and what to fix</text>
+<rect x="30.0" y="46.0" width="220.0" height="34.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Can't find any</text>
+<text x="270.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">criteria too narrow: widen titles, sources, search terms</text>
+<rect x="30.0" y="90.0" width="220.0" height="34.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Not sending enough</text>
+<text x="270.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">too slow or too perfect: set a daily target, less per message</text>
+<rect x="30.0" y="134.0" width="220.0" height="34.0" fill="#fee2e2" stroke="#dc2626" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Sent, not opened</text>
+<text x="270.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">delivery: verify emails, run the spam test</text>
+<rect x="30.0" y="178.0" width="220.0" height="34.0" fill="#fee2e2" stroke="#dc2626" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Opened, no replies</text>
+<text x="270.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">the message or the fit: rework the message</text>
+<rect x="30.0" y="222.0" width="220.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Replies, no interest</text>
+<text x="270.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">ask specific feedback, look for a pattern</text>
+<rect x="30.0" y="266.0" width="220.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Interviews, no offers</text>
+<text x="270.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">interview skills (beyond this subject), and keep volume up</text>
+</svg>
