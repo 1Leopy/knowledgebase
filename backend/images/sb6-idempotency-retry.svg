@@ -1,0 +1,30 @@
+<svg role="img" width="919pt" height="73pt"
+ viewBox="0.00 0.00 919.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Ada in a tunnel: her first POST /orders with key 9b2f creates order 41 but the 201 is lost; her app retries with the same key and the same bytes, and the server replays the stored 201 for order 41 with Idempotent-Replayed true instead of making a second order</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 900.55,-55.08 900.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M295.35,-37.08C295.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 295.35,0 295.35,0 301.35,0 307.35,-6 307.35,-12 307.35,-12 307.35,-25.08 307.35,-25.08 307.35,-31.08 301.35,-37.08 295.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="153.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first attempt: claim (user, key), run, store the 201</text>
+<text xml:space="preserve" text-anchor="middle" x="153.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the answer is lost in the tunnel</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M579.95,-37.08C579.95,-37.08 351.35,-37.08 351.35,-37.08 345.35,-37.08 339.35,-31.08 339.35,-25.08 339.35,-25.08 339.35,-12 339.35,-12 339.35,-6 345.35,0 351.35,0 351.35,0 579.95,0 579.95,0 585.95,0 591.95,-6 591.95,-12 591.95,-12 591.95,-25.08 591.95,-25.08 591.95,-31.08 585.95,-37.08 579.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="465.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">retry: same user, same key, same bytes</text>
+<text xml:space="preserve" text-anchor="middle" x="465.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the stored answer is replayed</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.85,-18.54C315.14,-18.54 322.44,-18.54 329.68,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="329.3,-21.34 337.3,-18.54 329.3,-15.74 329.3,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M870.55,-37.08C870.55,-37.08 635.95,-37.08 635.95,-37.08 629.95,-37.08 623.95,-31.08 623.95,-25.08 623.95,-25.08 623.95,-12 623.95,-12 623.95,-6 629.95,0 635.95,0 635.95,0 870.55,0 870.55,0 876.55,0 882.55,-6 882.55,-12 882.55,-12 882.55,-25.08 882.55,-25.08 882.55,-31.08 876.55,-37.08 870.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="753.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one order, portions taken once</text>
+<text xml:space="preserve" text-anchor="middle" x="753.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Idempotent&#45;Replayed: true on the replay</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M592.33,-18.54C599.59,-18.54 606.91,-18.54 614.22,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="613.94,-21.34 621.94,-18.54 613.94,-15.74 613.94,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg role="img" width="1042pt" height="73pt"
+ viewBox="0.00 0.00 1042.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>What CORS does and does not do: a page on evil.example can send a request in Ada's browser, but the browser hides the answer unless our server lists that origin; a page on kitchen.mamaput.example is listed and can read it; the phone app and curl never ask about CORS, so only authentication decides for them</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1024.3,-55.08 1024.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M311.85,-37.08C311.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 311.85,0 311.85,0 317.85,0 323.85,-6 323.85,-12 323.85,-12 323.85,-25.08 323.85,-25.08 323.85,-31.08 317.85,-37.08 311.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="161.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a page on evil.example</text>
+<text xml:space="preserve" text-anchor="middle" x="161.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the browser hides the response (no allow&#45;list entry)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M627.95,-37.08C627.95,-37.08 367.85,-37.08 367.85,-37.08 361.85,-37.08 355.85,-31.08 355.85,-25.08 355.85,-25.08 355.85,-12 355.85,-12 355.85,-6 361.85,0 367.85,0 367.85,0 627.95,0 627.95,0 633.95,0 639.95,-6 639.95,-12 639.95,-12 639.95,-25.08 639.95,-25.08 639.95,-31.08 633.95,-37.08 627.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="497.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the kitchen dashboard origin</text>
+<text xml:space="preserve" text-anchor="middle" x="497.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">listed: browser JavaScript may read answers</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M324.04,-18.54C331.43,-18.54 338.84,-18.54 346.2,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="345.98,-21.34 353.98,-18.54 345.98,-15.74 345.98,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M994.3,-37.08C994.3,-37.08 683.95,-37.08 683.95,-37.08 677.95,-37.08 671.95,-31.08 671.95,-25.08 671.95,-25.08 671.95,-12 671.95,-12 671.95,-6 677.95,0 683.95,0 683.95,0 994.3,0 994.3,0 1000.3,0 1006.3,-6 1006.3,-12 1006.3,-12 1006.3,-25.08 1006.3,-25.08 1006.3,-31.08 1000.3,-37.08 994.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="839.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the phone app and curl</text>
+<text xml:space="preserve" text-anchor="middle" x="839.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no Origin asking: auth and limits decide, CORS silent</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M640.31,-18.54C647.53,-18.54 654.82,-18.54 662.13,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="661.88,-21.34 669.88,-18.54 661.88,-15.74 661.88,-21.34"/>
+</g>
+</g>
+</svg>

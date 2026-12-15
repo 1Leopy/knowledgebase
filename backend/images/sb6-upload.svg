@@ -1,0 +1,39 @@
+<svg role="img" width="1294pt" height="73pt"
+ viewBox="0.00 0.00 1294.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A dish photo checked at every step: the permission gate refuses before any bytes are read, the 2 MB cap answers 413, magic-byte sniffing decides the real type so an HTML file renamed .jpg is refused 400 unsupported-image, and the photo is saved under a random name of our own with the extension from the real type</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1275.9,-55.08 1275.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M311.85,-37.08C311.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 311.85,0 311.85,0 317.85,0 323.85,-6 323.85,-12 323.85,-12 323.85,-25.08 323.85,-25.08 323.85,-31.08 317.85,-37.08 311.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="161.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">permission gate first</text>
+<text xml:space="preserve" text-anchor="middle" x="161.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MENU_WRITE checked before MultipartFile is read</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M577.7,-37.08C577.7,-37.08 367.85,-37.08 367.85,-37.08 361.85,-37.08 355.85,-31.08 355.85,-25.08 355.85,-25.08 355.85,-12 355.85,-12 355.85,-6 361.85,0 367.85,0 367.85,0 577.7,0 577.7,0 583.7,0 589.7,-6 589.7,-12 589.7,-12 589.7,-25.08 589.7,-25.08 589.7,-31.08 583.7,-37.08 577.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="472.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 MB cap (2,097,152 bytes)</text>
+<text xml:space="preserve" text-anchor="middle" x="472.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a 3 MB photo gets 413 file&#45;too&#45;large</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M324.13,-18.54C331.54,-18.54 338.92,-18.54 346.22,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="345.89,-21.34 353.89,-18.54 345.89,-15.74 345.89,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M921.55,-37.08C921.55,-37.08 633.7,-37.08 633.7,-37.08 627.7,-37.08 621.7,-31.08 621.7,-25.08 621.7,-25.08 621.7,-12 621.7,-12 621.7,-6 627.7,0 633.7,0 633.7,0 921.55,0 921.55,0 927.55,0 933.55,-6 933.55,-12 933.55,-12 933.55,-25.08 933.55,-25.08 933.55,-31.08 927.55,-37.08 921.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="777.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">magic bytes: JPEG, PNG or WebP</text>
+<text xml:space="preserve" text-anchor="middle" x="777.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HTML renamed .jpg gets 400 unsupported&#45;image</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M590,-18.54C597.21,-18.54 604.54,-18.54 611.91,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="611.74,-21.34 619.74,-18.54 611.74,-15.74 611.74,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1245.9,-37.08C1245.9,-37.08 977.55,-37.08 977.55,-37.08 971.55,-37.08 965.55,-31.08 965.55,-25.08 965.55,-25.08 965.55,-12 965.55,-12 965.55,-6 971.55,0 977.55,0 977.55,0 1245.9,0 1245.9,0 1251.9,0 1257.9,-6 1257.9,-12 1257.9,-12 1257.9,-25.08 1257.9,-25.08 1257.9,-31.08 1251.9,-37.08 1245.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1111.72" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">our own random file name</text>
+<text xml:space="preserve" text-anchor="middle" x="1111.72" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">extension from the real type, never the client&#39;s</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M933.98,-18.54C941.28,-18.54 948.61,-18.54 955.91,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="955.62,-21.34 963.62,-18.54 955.62,-15.74 955.62,-21.34"/>
+</g>
+</g>
+</svg>

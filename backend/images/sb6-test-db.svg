@@ -1,0 +1,39 @@
+<svg role="img" width="1232pt" height="73pt"
+ viewBox="0.00 0.00 1232.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Integration tests on a throwaway container: Testcontainers starts postgres 17 for the test class and wires its datasource, Flyway runs versions 1 to 9 against it, ordinary tests roll back, but the race test opts out of the test-managed transaction so two real connections really commit and the serializable refusal for the 32nd plate can be observed</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1214.4,-55.08 1214.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M280.35,-37.08C280.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 280.35,0 280.35,0 286.35,0 292.35,-6 292.35,-12 292.35,-12 292.35,-25.08 292.35,-25.08 292.35,-31.08 286.35,-37.08 280.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="146.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Testcontainers: postgres 17, started per class</text>
+<text xml:space="preserve" text-anchor="middle" x="146.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no shared development database to empty</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M534.2,-37.08C534.2,-37.08 336.35,-37.08 336.35,-37.08 330.35,-37.08 324.35,-31.08 324.35,-25.08 324.35,-25.08 324.35,-12 324.35,-12 324.35,-6 330.35,0 336.35,0 336.35,0 534.2,0 534.2,0 540.2,0 546.2,-6 546.2,-12 546.2,-12 546.2,-25.08 546.2,-25.08 546.2,-31.08 540.2,-37.08 534.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="435.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Flyway runs V001 to V009</text>
+<text xml:space="preserve" text-anchor="middle" x="435.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the schema the tests race against</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M292.83,-18.54C300.15,-18.54 307.46,-18.54 314.69,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="314.28,-21.34 322.28,-18.54 314.28,-15.74 314.28,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M892.3,-37.08C892.3,-37.08 590.2,-37.08 590.2,-37.08 584.2,-37.08 578.2,-31.08 578.2,-25.08 578.2,-25.08 578.2,-12 578.2,-12 578.2,-6 584.2,0 590.2,0 590.2,0 892.3,0 892.3,0 898.3,0 904.3,-6 904.3,-12 904.3,-12 904.3,-25.08 904.3,-25.08 904.3,-31.08 898.3,-37.08 892.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="741.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the trap: a test&#45;managed transaction hides commits</text>
+<text xml:space="preserve" text-anchor="middle" x="741.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the race test opts out so both connections commit</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M546.45,-18.54C553.61,-18.54 560.92,-18.54 568.28,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="568.13,-21.34 576.13,-18.54 568.13,-15.74 568.13,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1184.4,-37.08C1184.4,-37.08 948.3,-37.08 948.3,-37.08 942.3,-37.08 936.3,-31.08 936.3,-25.08 936.3,-25.08 936.3,-12 936.3,-12 936.3,-6 942.3,0 948.3,0 948.3,0 1184.4,0 1184.4,0 1190.4,0 1196.4,-6 1196.4,-12 1196.4,-12 1196.4,-25.08 1196.4,-25.08 1196.4,-31.08 1190.4,-37.08 1184.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1066.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">28 pending + 2 + 2 = 32 over the 30 limit</text>
+<text xml:space="preserve" text-anchor="middle" x="1066.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">exactly one refusal, SQLSTATE 40001</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M904.75,-18.54C912.04,-18.54 919.33,-18.54 926.56,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="926.16,-21.34 934.16,-18.54 926.16,-15.74 926.16,-21.34"/>
+</g>
+</g>
+</svg>
