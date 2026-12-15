@@ -1,0 +1,39 @@
+<svg role="img" width="1402pt" height="73pt"
+ viewBox="0.00 0.00 1402.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Reconciling 9 December: mp-41 and mp-42 match, mp-43 was paid at Paystack but is still started here so settle fixes it, mp-44 collected 200000 where 250000 was asked so a person is told, and mp-45 is succeeded here with no Paystack record, the most serious line in the report.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1383.9,-55.08 1383.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M287.1,-37.08C287.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 287.1,0 287.1,0 293.1,0 299.1,-6 299.1,-12 299.1,-12 299.1,-25.08 299.1,-25.08 299.1,-31.08 293.1,-37.08 287.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Paystack day list: mp&#45;41, mp&#45;42, mp&#45;43, mp&#45;44</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mp&#45;45 is not on it at all</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M621.95,-37.08C621.95,-37.08 343.1,-37.08 343.1,-37.08 337.1,-37.08 331.1,-31.08 331.1,-25.08 331.1,-25.08 331.1,-12 331.1,-12 331.1,-6 337.1,0 343.1,0 343.1,0 621.95,0 621.95,0 627.95,0 633.95,-6 633.95,-12 633.95,-12 633.95,-25.08 633.95,-25.08 633.95,-31.08 627.95,-37.08 621.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="482.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mp&#45;41 and mp&#45;42: matched</text>
+<text xml:space="preserve" text-anchor="middle" x="482.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same reference, same amount, both succeeded</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M299.58,-18.54C306.82,-18.54 314.1,-18.54 321.36,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="321.04,-21.34 329.04,-18.54 321.04,-15.74 321.04,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M969.55,-37.08C969.55,-37.08 677.95,-37.08 677.95,-37.08 671.95,-37.08 665.95,-31.08 665.95,-25.08 665.95,-25.08 665.95,-12 665.95,-12 665.95,-6 671.95,0 677.95,0 677.95,0 969.55,0 969.55,0 975.55,0 981.55,-6 981.55,-12 981.55,-12 981.55,-25.08 981.55,-25.08 981.55,-31.08 975.55,-37.08 969.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="823.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mp&#45;43: missed webhook</text>
+<text xml:space="preserve" text-anchor="middle" x="823.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">amount matches, settle fixes it now, fixed counts 1</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M634.29,-18.54C641.57,-18.54 648.89,-18.54 656.21,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="655.96,-21.34 663.96,-18.54 655.96,-15.74 655.96,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1353.9,-37.08C1353.9,-37.08 1025.55,-37.08 1025.55,-37.08 1019.55,-37.08 1013.55,-31.08 1013.55,-25.08 1013.55,-25.08 1013.55,-12 1013.55,-12 1013.55,-6 1019.55,0 1025.55,0 1025.55,0 1353.9,0 1353.9,0 1359.9,0 1365.9,-6 1365.9,-12 1365.9,-12 1365.9,-25.08 1365.9,-25.08 1365.9,-31.08 1359.9,-37.08 1353.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1189.73" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mp&#45;44 amount mismatch, mp&#45;45 ours only after re&#45;verify</text>
+<text xml:space="preserve" text-anchor="middle" x="1189.73" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a person is told about both</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M982.01,-18.54C989.25,-18.54 996.53,-18.54 1003.82,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1003.55,-21.34 1011.55,-18.54 1003.55,-15.74 1003.55,-21.34"/>
+</g>
+</g>
+</svg>

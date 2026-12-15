@@ -1,0 +1,38 @@
+<svg role="img" width="1571pt" height="73pt"
+ viewBox="0.00 0.00 1571.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Order 42 paid then refunded in full: the capture moves minus 300000 kobo from customers, plus 285500 to mama_put and plus 14500 to paystack_fees, and the full refund moves 300000 back, so mama_put ends at minus 14500 and the refunded order cost Mama the 145 fee Paystack kept.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1553.4,-55.08 1553.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M458.85,-36.54C458.85,-36.54 12,-36.54 12,-36.54 6,-36.54 0,-30.54 0,-24.54 0,-24.54 0,-12.54 0,-12.54 0,-6.54 6,-0.54 12,-0.54 12,-0.54 458.85,-0.54 458.85,-0.54 464.85,-0.54 470.85,-6.54 470.85,-12.54 470.85,-12.54 470.85,-24.54 470.85,-24.54 470.85,-30.54 464.85,-36.54 458.85,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="235.42" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order 42 paid: N3,000 = 300000 kobo, fee 14500 kobo reported by Paystack</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M894.2,-37.08C894.2,-37.08 514.85,-37.08 514.85,-37.08 508.85,-37.08 502.85,-31.08 502.85,-25.08 502.85,-25.08 502.85,-12 502.85,-12 502.85,-6 508.85,0 514.85,0 514.85,0 894.2,0 894.2,0 900.2,0 906.2,-6 906.2,-12 906.2,-12 906.2,-25.08 906.2,-25.08 906.2,-31.08 900.2,-37.08 894.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="704.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">capture movement adds to zero</text>
+<text xml:space="preserve" text-anchor="middle" x="704.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customers &#45;300000, mama_put +285500, paystack_fees +14500</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M471.34,-18.54C478.61,-18.54 485.88,-18.54 493.11,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="492.75,-21.34 500.75,-18.54 492.75,-15.74 492.75,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1188.55,-37.08C1188.55,-37.08 950.2,-37.08 950.2,-37.08 944.2,-37.08 938.2,-31.08 938.2,-25.08 938.2,-25.08 938.2,-12 938.2,-12 938.2,-6 944.2,0 950.2,0 950.2,0 1188.55,0 1188.55,0 1194.55,0 1200.55,-6 1200.55,-12 1200.55,-12 1200.55,-25.08 1200.55,-25.08 1200.55,-31.08 1194.55,-37.08 1188.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.37" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">full refund movement adds to zero</text>
+<text xml:space="preserve" text-anchor="middle" x="1069.37" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">customers +300000, mama_put &#45;300000</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M906.85,-18.54C914.2,-18.54 921.5,-18.54 928.71,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="928.28,-21.34 936.28,-18.54 928.28,-15.74 928.28,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1523.4,-37.08C1523.4,-37.08 1244.55,-37.08 1244.55,-37.08 1238.55,-37.08 1232.55,-31.08 1232.55,-25.08 1232.55,-25.08 1232.55,-12 1232.55,-12 1232.55,-6 1238.55,0 1244.55,0 1244.55,0 1523.4,0 1523.4,0 1529.4,0 1535.4,-6 1535.4,-12 1535.4,-12 1535.4,-25.08 1535.4,-25.08 1535.4,-31.08 1529.4,-37.08 1523.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1383.97" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mama_put total for this order: &#45;14500</text>
+<text xml:space="preserve" text-anchor="middle" x="1383.97" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the fee is kept even when the money goes back</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M1201.13,-18.54C1208.31,-18.54 1215.56,-18.54 1222.82,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1222.51,-21.34 1230.51,-18.54 1222.51,-15.74 1222.51,-21.34"/>
+</g>
+</g>
+</svg>

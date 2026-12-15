@@ -1,0 +1,39 @@
+<svg role="img" width="1406pt" height="73pt"
+ viewBox="0.00 0.00 1406.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Which Lagos day is a payment in: Paystack paid_at is UTC, so 23:15 UTC on 8 December is 00:15 on 9 December in Lagos and belongs to the 9th, 23:30 UTC on the 9th belongs to the 10th, and the job fetches a day either side and keeps only its Lagos day.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1387.65,-55.08 1387.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M335.1,-37.08C335.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 335.1,0 335.1,0 341.1,0 347.1,-6 347.1,-12 347.1,-12 347.1,-25.08 347.1,-25.08 347.1,-31.08 341.1,-37.08 335.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="173.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fetch Paystack successes for day minus 1 to day plus 1</text>
+<text xml:space="preserve" text-anchor="middle" x="173.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">100 a page, day report keeps one Lagos day</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M671.45,-37.08C671.45,-37.08 391.1,-37.08 391.1,-37.08 385.1,-37.08 379.1,-31.08 379.1,-25.08 379.1,-25.08 379.1,-12 379.1,-12 379.1,-6 385.1,0 391.1,0 391.1,0 671.45,0 671.45,0 677.45,0 683.45,-6 683.45,-12 683.45,-12 683.45,-25.08 683.45,-25.08 683.45,-31.08 677.45,-37.08 671.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="531.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">23:15 UTC on the 8th is 00:15 Lagos on the 9th</text>
+<text xml:space="preserve" text-anchor="middle" x="531.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">belongs to the 9 December report</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M347.72,-18.54C354.99,-18.54 362.27,-18.54 369.51,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="369.14,-21.34 377.14,-18.54 369.14,-15.74 369.14,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1015.3,-37.08C1015.3,-37.08 727.45,-37.08 727.45,-37.08 721.45,-37.08 715.45,-31.08 715.45,-25.08 715.45,-25.08 715.45,-12 715.45,-12 715.45,-6 721.45,0 727.45,0 727.45,0 1015.3,0 1015.3,0 1021.3,0 1027.3,-6 1027.3,-12 1027.3,-12 1027.3,-25.08 1027.3,-25.08 1027.3,-31.08 1021.3,-37.08 1015.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="871.37" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">23:30 UTC on the 9th is 00:30 Lagos on the 10th</text>
+<text xml:space="preserve" text-anchor="middle" x="871.37" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">belongs to the 10 December report</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M684.02,-18.54C691.24,-18.54 698.5,-18.54 705.75,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="705.42,-21.34 713.42,-18.54 705.42,-15.74 705.42,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1357.65,-37.08C1357.65,-37.08 1071.3,-37.08 1071.3,-37.08 1065.3,-37.08 1059.3,-31.08 1059.3,-25.08 1059.3,-25.08 1059.3,-12 1059.3,-12 1059.3,-6 1065.3,0 1071.3,0 1071.3,0 1357.65,0 1357.65,0 1363.65,0 1369.65,-6 1369.65,-12 1369.65,-12 1369.65,-25.08 1369.65,-25.08 1369.65,-31.08 1363.65,-37.08 1357.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1214.47" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">22:59 UTC on the 8th is 23:59 Lagos on the 8th</text>
+<text xml:space="preserve" text-anchor="middle" x="1214.47" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the ours&#45;only lookup searches the whole window</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M1027.45,-18.54C1034.76,-18.54 1042.09,-18.54 1049.42,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1049.17,-21.34 1057.17,-18.54 1049.17,-15.74 1049.17,-21.34"/>
+</g>
+</g>
+</svg>
