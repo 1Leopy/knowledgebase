@@ -16,14 +16,14 @@ This subject builds **one production backend** from the first lesson to the last
 
 ### Getting set up
 - [[backend/frameworks/aspnet-core/01-getting-set-up/000-introduction|000 — Introduction to ASP.NET Core]]: what ASP.NET Core is, what you will be learning in this subject, and what to have ready before installing it.
-- [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]]: the language toolchain, an editor and curl, the `mama-put-api` project with ASP.NET Core, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
+- [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]]: the language toolchain, an editor and curl, the `mama-put-api` project with ASP.NET Core, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend
 - [[backend/frameworks/aspnet-core/02-the-core-backend/002-aspnet-core-and-the-pipeline|002 — ASP.NET Core and the Pipeline]]
-- [[backend/frameworks/aspnet-core/02-the-core-backend/003-routing|003 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes. *Coming soon.*
+- [[backend/frameworks/aspnet-core/02-the-core-backend/003-routing|003 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes.
 - [[backend/frameworks/aspnet-core/02-the-core-backend/004-minimal-apis-and-mvc|004 — Minimal APIs and MVC]]
-- [[backend/frameworks/aspnet-core/02-the-core-backend/005-middleware|005 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers. *Coming soon.*
-- [[backend/frameworks/aspnet-core/02-the-core-backend/006-structuring-an-aspnet-core-app|006 — Structuring an ASP.NET Core App]]: feature folders, routes, services and repositories, and the app versus the server. *Coming soon.*
+- [[backend/frameworks/aspnet-core/02-the-core-backend/005-middleware|005 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers.
+- [[backend/frameworks/aspnet-core/02-the-core-backend/006-structuring-an-aspnet-core-app|006 — Structuring an ASP.NET Core App]]: feature folders, routes, services and repositories, and the app versus the server.
 - [[backend/frameworks/aspnet-core/02-the-core-backend/007-wiring-dependencies|007 — Wiring Dependencies]]: building parts from their dependencies, a composition root, and a first test with a fake. *Coming soon.*
 - [[backend/frameworks/aspnet-core/02-the-core-backend/008-validation-1|008 — Input Validation 1: Describing Good Input]]: describing good input, stripping unknown fields, coercing URL text, and one schema giving one type. *Coming soon.*
 - [[backend/frameworks/aspnet-core/02-the-core-backend/009-validation-2|009 — Input Validation 2: Checking Every Request]]: one validation helper, a 400 that lists every problem, and the line between validation (400) and business rules (422). *Coming soon.*

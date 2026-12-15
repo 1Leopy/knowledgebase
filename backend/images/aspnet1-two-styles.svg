@@ -1,0 +1,39 @@
+<svg role="img" width="531pt" height="211pt"
+ viewBox="0.00 0.00 531.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>The same one-dish GET declared two ways: the Minimal fragment as printed is 4 lines and the controller fragment is 8 lines, and converting every operation keeps the pin at 8 because a pin counts operations declared, not the style that declares them.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 513.35,-193.24 513.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M227.1,-175.24C227.1,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 227.1,-138.16 227.1,-138.16 233.1,-138.16 239.1,-144.16 239.1,-150.16 239.1,-150.16 239.1,-163.24 239.1,-163.24 239.1,-169.24 233.1,-175.24 227.1,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="119.55" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Minimal API fragment: 4 printed lines</text>
+<text xml:space="preserve" text-anchor="middle" x="119.55" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MapGet with a handler lambda</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M411.48,-106.16C411.48,-106.16 87.62,-106.16 87.62,-106.16 81.62,-106.16 75.62,-100.16 75.62,-94.16 75.62,-94.16 75.62,-81.08 75.62,-81.08 75.62,-75.08 81.62,-69.08 87.62,-69.08 87.62,-69.08 411.48,-69.08 411.48,-69.08 417.48,-69.08 423.48,-75.08 423.48,-81.08 423.48,-81.08 423.48,-94.16 423.48,-94.16 423.48,-100.16 417.48,-106.16 411.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="249.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same operation once the prefix is set to menu</text>
+<text xml:space="preserve" text-anchor="middle" x="249.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu/{dishId:int} answering 200 or a handler 404</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M154.73,-137.55C170.63,-129.34 189.56,-119.57 206.32,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="207.17,-113.64 213,-107.48 204.6,-108.66 207.17,-113.64"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M483.35,-175.24C483.35,-175.24 275.75,-175.24 275.75,-175.24 269.75,-175.24 263.75,-169.24 263.75,-163.24 263.75,-163.24 263.75,-150.16 263.75,-150.16 263.75,-144.16 269.75,-138.16 275.75,-138.16 275.75,-138.16 483.35,-138.16 483.35,-138.16 489.35,-138.16 495.35,-144.16 495.35,-150.16 495.35,-150.16 495.35,-163.24 495.35,-163.24 495.35,-169.24 489.35,-175.24 483.35,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="379.55" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">controller fragment: 8 printed lines</text>
+<text xml:space="preserve" text-anchor="middle" x="379.55" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">class, route attribute, action method</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M344.37,-137.55C328.47,-129.34 309.54,-119.57 292.78,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="294.5,-108.66 286.1,-107.48 291.93,-113.64 294.5,-108.66"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M390.48,-37.08C390.48,-37.08 108.62,-37.08 108.62,-37.08 102.62,-37.08 96.62,-31.08 96.62,-25.08 96.62,-25.08 96.62,-12 96.62,-12 96.62,-6 102.62,0 108.62,0 108.62,0 390.48,0 390.48,0 396.48,0 402.48,-6 402.48,-12 402.48,-12 402.48,-25.08 402.48,-25.08 402.48,-31.08 396.48,-37.08 390.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="249.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pin counts operations, not style</text>
+<text xml:space="preserve" text-anchor="middle" x="249.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 main&#45;track operations under either declaration</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M249.55,-68.64C249.55,-61.88 249.55,-54.02 249.55,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="252.35,-47.08 249.55,-39.08 246.75,-47.08 252.35,-47.08"/>
+</g>
+</g>
+</svg>

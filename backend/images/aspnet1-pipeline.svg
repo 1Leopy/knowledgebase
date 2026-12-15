@@ -1,0 +1,48 @@
+<svg role="img" width="1602pt" height="73pt"
+ viewBox="0.00 0.00 1602.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The two phases of a Minimal API program: CreateBuilder, then register services before Build, then Build, then compose endpoints and middleware after Build, then Run starts the server, and registering after Build is the move the program refuses.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1583.75,-55.08 1583.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M239.1,-37.08C239.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 239.1,0 239.1,0 245.1,0 251.1,-6 251.1,-12 251.1,-12 251.1,-25.08 251.1,-25.08 251.1,-31.08 245.1,-37.08 239.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="125.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WebApplication.CreateBuilder(args)</text>
+<text xml:space="preserve" text-anchor="middle" x="125.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phase 1 opens: registering comes next</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M624.2,-37.08C624.2,-37.08 295.1,-37.08 295.1,-37.08 289.1,-37.08 283.1,-31.08 283.1,-25.08 283.1,-25.08 283.1,-12 283.1,-12 283.1,-6 289.1,0 295.1,0 295.1,0 624.2,0 624.2,0 630.2,0 636.2,-6 636.2,-12 636.2,-12 636.2,-25.08 636.2,-25.08 636.2,-31.08 630.2,-37.08 624.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="459.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phase 1, before Build: register what exists</text>
+<text xml:space="preserve" text-anchor="middle" x="459.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">empty in this lesson: the root endpoint needs no service</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M251.63,-18.54C258.74,-18.54 265.96,-18.54 273.23,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="272.94,-21.34 280.94,-18.54 272.94,-15.74 272.94,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M913.3,-37.08C913.3,-37.08 680.2,-37.08 680.2,-37.08 674.2,-37.08 668.2,-31.08 668.2,-25.08 668.2,-25.08 668.2,-12 668.2,-12 668.2,-6 674.2,0 680.2,0 680.2,0 913.3,0 913.3,0 919.3,0 925.3,-6 925.3,-12 925.3,-12 925.3,-25.08 925.3,-25.08 925.3,-31.08 919.3,-37.08 913.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="796.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">builder.Build()</text>
+<text xml:space="preserve" text-anchor="middle" x="796.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the boundary: the app object now exists</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M636.54,-18.54C643.99,-18.54 651.41,-18.54 658.75,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="658.49,-21.34 666.49,-18.54 658.49,-15.74 658.49,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1231.65,-37.08C1231.65,-37.08 969.3,-37.08 969.3,-37.08 963.3,-37.08 957.3,-31.08 957.3,-25.08 957.3,-25.08 957.3,-12 957.3,-12 957.3,-6 963.3,0 969.3,0 969.3,0 1231.65,0 1231.65,0 1237.65,0 1243.65,-6 1243.65,-12 1243.65,-12 1243.65,-25.08 1243.65,-25.08 1243.65,-31.08 1237.65,-37.08 1231.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1100.47" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">phase 2, after Build: compose what happens</text>
+<text xml:space="preserve" text-anchor="middle" x="1100.47" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MapGet / and the middleware of Middleware</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M925.71,-18.54C932.94,-18.54 940.24,-18.54 947.54,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="947.27,-21.34 955.27,-18.54 947.27,-15.74 947.27,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1553.75,-37.08C1553.75,-37.08 1287.65,-37.08 1287.65,-37.08 1281.65,-37.08 1275.65,-31.08 1275.65,-25.08 1275.65,-25.08 1275.65,-12 1275.65,-12 1275.65,-6 1281.65,0 1287.65,0 1287.65,0 1553.75,0 1553.75,0 1559.75,0 1565.75,-6 1565.75,-12 1565.75,-12 1565.75,-25.08 1565.75,-25.08 1565.75,-31.08 1559.75,-37.08 1553.75,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1420.7" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">app.Run()</text>
+<text xml:space="preserve" text-anchor="middle" x="1420.7" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the server starts listening here, and only here</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1244.3,-18.54C1251.5,-18.54 1258.75,-18.54 1265.98,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1265.62,-21.34 1273.62,-18.54 1265.62,-15.74 1265.62,-21.34"/>
+</g>
+</g>
+</svg>

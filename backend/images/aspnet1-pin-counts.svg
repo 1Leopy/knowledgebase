@@ -1,0 +1,39 @@
+<svg role="img" width="1229pt" height="73pt"
+ viewBox="0.00 0.00 1229.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Counting the operations before anyone pins them: the main track declares 8 operations over 5 templates, classified 5 reads and 3 writes and by success status 6 answers of 200, 1 of 201 and 1 of 204, and a project that did the orders practice adds 3 operations for a pin of 11.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1211.4,-55.08 1211.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M233.1,-37.08C233.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 233.1,0 233.1,0 239.1,0 245.1,-6 245.1,-12 245.1,-12 245.1,-25.08 245.1,-25.08 245.1,-31.08 239.1,-37.08 233.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="122.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">main track: 1 + 1 + 2 + 1 + 3</text>
+<text xml:space="preserve" text-anchor="middle" x="122.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 operations over 5 templates, pin is 8</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M547.7,-37.08C547.7,-37.08 289.1,-37.08 289.1,-37.08 283.1,-37.08 277.1,-31.08 277.1,-25.08 277.1,-25.08 277.1,-12 277.1,-12 277.1,-6 283.1,0 289.1,0 289.1,0 547.7,0 547.7,0 553.7,0 559.7,-6 559.7,-12 559.7,-12 559.7,-25.08 559.7,-25.08 559.7,-31.08 553.7,-37.08 547.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">by effect and status</text>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 reads + 3 writes; 6 x 200, 1 x 201, 1 x 204</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M245.62,-18.54C252.82,-18.54 260.11,-18.54 267.41,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="267.14,-21.34 275.14,-18.54 267.14,-15.74 267.14,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M902.05,-37.08C902.05,-37.08 603.7,-37.08 603.7,-37.08 597.7,-37.08 591.7,-31.08 591.7,-25.08 591.7,-25.08 591.7,-12 591.7,-12 591.7,-6 597.7,0 603.7,0 603.7,0 902.05,0 902.05,0 908.05,0 914.05,-6 914.05,-12 914.05,-12 914.05,-25.08 914.05,-25.08 914.05,-31.08 908.05,-37.08 902.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="752.87" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders practice adds</text>
+<text xml:space="preserve" text-anchor="middle" x="752.87" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST /orders, GET one order, PATCH its status: +3</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M559.92,-18.54C567.21,-18.54 574.56,-18.54 581.93,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="581.75,-21.34 589.75,-18.54 581.75,-15.74 581.75,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1181.4,-37.08C1181.4,-37.08 958.05,-37.08 958.05,-37.08 952.05,-37.08 946.05,-31.08 946.05,-25.08 946.05,-25.08 946.05,-12 946.05,-12 946.05,-6 952.05,0 958.05,0 958.05,0 1181.4,0 1181.4,0 1187.4,0 1193.4,-6 1193.4,-12 1193.4,-12 1193.4,-25.08 1193.4,-25.08 1193.4,-31.08 1187.4,-37.08 1181.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1069.72" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">practice&#45;complete project: 8 + 3 = 11</text>
+<text xml:space="preserve" text-anchor="middle" x="1069.72" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 reads + 5 writes, same counting rule</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M914.53,-18.54C921.88,-18.54 929.23,-18.54 936.5,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="936.16,-21.34 944.16,-18.54 936.16,-15.74 936.16,-21.34"/>
+</g>
+</g>
+</svg>
