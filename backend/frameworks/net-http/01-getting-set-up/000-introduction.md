@@ -4,30 +4,19 @@ id: 9ba325bf-b119-4ffe-aed0-fa703f322d13
 
 # Introduction to net/http
 
-net/http is the package that comes with Go for writing web servers, and in Go it is often all you need.
+**net/http is the package that comes with Go for writing web servers, and in Go it is often all you need.**
 
 ## Before you start
 <!-- bite: 647cdab0-c72c-4678-a54a-dea9122f4d98 -->
 
 Lesson 001 is already written, and its opening sets the prerequisites plainly. You can open a terminal and type a command. You know basic programming — variables, functions, conditionals and loops — from [[programming-fundamentals/index|Programming Fundamentals]]. You do not need Go yet; each lesson explains the Go it uses. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-Nothing needs installing to read this introduction. Installing is 001's job only.
-
-After this introduction you will be able to:
+Installing is 001's job only.
 
 1. Say in your own words what net/http is, and why no download is involved.
 2. Explain why Go can often stop here.
 3. Describe the route and the one app it builds throughout.
 4. Name the next step, 001, and what it sets up.
-
-## Think of it like this
-<!-- bite: d35a5850-3814-462a-8022-bbae3a3672fa -->
-
-Think of a house that comes with its plumbing fitted. You do not order pipes on the day you move in; the taps in the kitchen already run, and your job is cooking, not plumbing. Later you may fit a better tap or add a filter, but the water was never something you had to go shopping for.
-
-net/http is fitted plumbing of exactly that kind. It arrives with Go itself, because Go was made for writing network servers, and the subject can start cooking — answering requests — without a shopping trip for a framework first.
-
-Where the analogy stops: fitted plumbing still needs decisions at each tap. net/http gives the server and router; what each route does, and which outside packages to add, are choices the lessons take one by one.
 
 ## What net/http is
 <!-- bite: 8d993a76-1153-4ecc-aa64-64bc232961fb -->
@@ -37,6 +26,15 @@ Where the analogy stops: fitted plumbing still needs decisions at each tap. net/
 Why does Go get away with this when most languages need a framework on day one? The index's answer: Go was made for network servers, so its standard library carries a production-grade HTTP server and router built in, good enough that many companies run it in production with nothing on top. In Go, the standard library is often all you need.
 
 When is net/http chosen, then? To start with, almost always. This subject builds a full production backend on it, adding only small, focused packages where the standard library really has nothing. The index's own advice keeps the same order: start with the standard library, and reach for a router on top later only when route groups start hurting.
+
+## Think of it like this
+<!-- bite: d35a5850-3814-462a-8022-bbae3a3672fa -->
+
+Think of a house that comes with its plumbing fitted. You do not order pipes on the day you move in; the taps in the kitchen already run, and your job is cooking, not plumbing. Later you may fit a better tap or add a filter, but the water was never something you had to go shopping for.
+
+net/http is fitted plumbing of exactly that kind. It arrives with Go itself, because Go was made for writing network servers, and the subject can start cooking — answering requests — without a shopping trip for a framework first.
+
+Where the analogy stops: fitted plumbing still needs decisions at each tap. net/http gives the server and router; what each route does, and which outside packages to add, are choices the lessons take one by one.
 
 ## What you'll learn in this subject
 <!-- bite: ad861201-9ee8-4715-b5d1-d59c585190ed -->

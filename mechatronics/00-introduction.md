@@ -4,14 +4,12 @@ id: 1995f6e5-4809-4a5f-ab47-6cda0b4c5466
 
 # Introduction to Mechatronics
 
-Mechatronics is designing moving products by joining mechanical parts, electronics, control and software into one system from the start.
+**Mechatronics is designing moving products by joining mechanical parts, electronics, control and software into one system from the start.**
 
 ## Before you start
 <!-- bite: fe146ced-5d32-42a5-b523-3507e45b4cc5 -->
 
 The opening sections need almost no mathematics. The subject as a whole assumes some [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]] — differentiation and integration — basic trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]], and a little [[mathematics/04-linear-algebra/index|linear algebra]], mainly vectors and matrices. The Laplace transform is introduced where it is first needed, so you do not need it in advance, according to the index.
-
-After this introduction you will be able to:
 
 1. say what mechatronics is and give an everyday example without being prompted;
 2. name the broad sections of the route in order;
@@ -19,19 +17,19 @@ After this introduction you will be able to:
 
 Study route: read in order within each section. The modelling sections build strictly on each other, and the final robotic-systems section comes last because it reuses earlier ideas.
 
-## Think of it like this
-<!-- bite: 58206334-804d-4e8a-985f-9470b098809b -->
-
-Think of three friends building a small motorised kart. One handles the frame and wheels, another the battery, motor and wiring, and another a small computer that reads a button and switches the motor. Working separately and bolting the parts together at the end gives a clumsy kart. Sitting together from the first sketch — choosing the motor weight, frame shape and sensing together — gives a product none of them could have designed alone.
-
-**Where the analogy stops working.** Friends stay separate people. In a real mechatronic product the boundaries blur: one physical part can be mechanical and electronic at once, and the software, sensing and structure are often designed as a single choice rather than three separate contributions.
-
 ## What mechatronics is
 <!-- bite: d05ab3ba-427c-4da4-86f5-cf36ed61ad48 -->
 
 Mechatronics is about integrated products and processes, not about a machine with electronics added afterwards. The mechanical parts carry loads and do physical work. Electronics sense the world and switch power. Control and software decide what to do next. When those pieces are designed together, the whole can do things none of them could do alone: a washing machine that senses its load, brakes that react faster than a foot could, a printer that moves precisely, or a drone that holds itself level.
 
 That integration is why the subject is wider than any one engineering field. It needs enough mechanics to model moving parts, enough electronics and sensing to measure them, enough mathematics to predict behaviour, and enough control and computing to act sensibly. This course follows that mixture in order, from fundamentals and sensors into modelling, analogies, logic, signals and actuators, and finally robotic systems. The point is not to collect five separate subjects, but to learn how they constrain and enable one another in a single working system.
+
+## Think of it like this
+<!-- bite: 58206334-804d-4e8a-985f-9470b098809b -->
+
+Think of three friends building a small motorised kart. One handles the frame and wheels, another the battery, motor and wiring, and another a small computer that reads a button and switches the motor. Working separately and bolting the parts together at the end gives a clumsy kart. Sitting together from the first sketch — choosing the motor weight, frame shape and sensing together — gives a product none of them could have designed alone.
+
+**Where the analogy stops working.** Friends stay separate people. In a real mechatronic product the boundaries blur: one physical part can be mechanical and electronic at once, and the software, sensing and structure are often designed as a single choice rather than three separate contributions.
 
 ## What you'll learn in this subject
 <!-- bite: 81301fac-c401-4d1f-b6cc-152bfa3ccda1 -->

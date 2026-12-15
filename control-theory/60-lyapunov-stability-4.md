@@ -18,14 +18,6 @@ After this lesson you will be able to:
 3. state Lyapunov's indirect method and explain why it works;
 4. apply the direct method to gradient systems and to gradient descent.
 
-## Terms used in the Lyapunov equation
-<!-- bite: e102fad7-9b14-4739-af8d-d138489ee0c8 -->
-
-1. **Continuous Lyapunov equation**: This is also known as **Lyapunov's equation** in its continuous form. It is $PA + A^TP = -Q$, linear in the entries of the unknown symmetric matrix $P$.
-2. **Weighting matrix $Q$**: This is the symmetric positive definite matrix you choose on the right-hand side (often $Q = I$). It fixes how fast the energy $V = x^TPx$ must drain at each state: $\dot{V} = -x^TQx$.
-3. **Discrete Lyapunov equation**: This is the one-step version $A^TPA - P = -Q$ for $x(k+1) = Ax(k)$, where the energy drop is measured per step: $\Delta V = -x^TQx$.
-4. **Indirect method**: This is also known as **Lyapunov's indirect method**. It transfers the linear system's $V$ to a nonlinear system near an equilibrium, where the higher-order terms are too small to spoil $\dot{V} < 0$.
-
 ## What the Lyapunov equation is
 <!-- bite: 8f9498d1-4654-4e5f-a253-a8cbaee477cf -->
 
@@ -54,6 +46,14 @@ The trajectory from $(2, 0)$ crosses every ellipse inwards. That's $\dot{V} = -x
 Lessons 58 and 59 were like searching for a bowl that fits a ball's motion by trial and error. For linear systems there's a machine that *makes* the bowl for you: you feed in the system and the rate you want the energy to drain, and it returns the bowl's exact shape, or tells you no bowl exists.
 
 **Where the analogy stops working.** The machine only works for linear systems. For nonlinear ones you can still use the bowl it makes, but only close to the equilibrium, which is the indirect method.
+
+## Terms used in the Lyapunov equation
+<!-- bite: e102fad7-9b14-4739-af8d-d138489ee0c8 -->
+
+1. **Continuous Lyapunov equation**: This is also known as **Lyapunov's equation** in its continuous form. It is $PA + A^TP = -Q$, linear in the entries of the unknown symmetric matrix $P$.
+2. **Weighting matrix $Q$**: This is the symmetric positive definite matrix you choose on the right-hand side (often $Q = I$). It fixes how fast the energy $V = x^TPx$ must drain at each state: $\dot{V} = -x^TQx$.
+3. **Discrete Lyapunov equation**: This is the one-step version $A^TPA - P = -Q$ for $x(k+1) = Ax(k)$, where the energy drop is measured per step: $\Delta V = -x^TQx$.
+4. **Indirect method**: This is also known as **Lyapunov's indirect method**. It transfers the linear system's $V$ to a nonlinear system near an equilibrium, where the higher-order terms are too small to spoil $\dot{V} < 0$.
 
 ## The theorem, both ways
 <!-- bite: 86f3b9c4-01c7-402e-82a3-4fa645f18b1b -->

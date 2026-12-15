@@ -4,12 +4,12 @@ id: 9cc38acc-8e90-4eda-bc91-2c716d64be69
 
 # Introduction to Kotlin
 
-Kotlin is a programming language for Android apps that runs on the same platform as Java, with shorter and safer code. This short introduction says what it is for, why this subject is shorter than the Java subject, and where the Kotlin lessons go next.
+**Kotlin is a programming language for Android apps that runs on the same platform as Java, with shorter and safer code.**
 
 ## Before you start
 <!-- bite: bd5ca698-f40b-4861-96ee-7460dab84725 -->
 
-You should already know the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if you need a refresher. Experience with Java helps a lot in this subject, because Kotlin runs on the Java platform, but this introduction does not assume you have already studied Android itself.
+You should already know the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if you need a refresher.
 
 After this lesson you will be able to:
 
@@ -18,7 +18,16 @@ After this lesson you will be able to:
 - say what you will write, which is small Kotlin programs and examples for app-style problems, data holders and background work, while the Android platform itself is taught in the mobile track;
 - know what to ready before the first lesson, which is an honest note of your starting point, either Java experience to build on or no Java experience and a willingness to use the [[languages/01-java/index|Java subject]] when a shared platform idea needs explaining.
 
-Read this introduction first, then stop and try the check near the end before moving on.
+## What Kotlin is
+<!-- bite: d2e433b8-558e-4aa3-8ee7-f286ed50c1f8 -->
+
+This short introduction says what it is for, why this subject is shorter than the Java subject, and where the Kotlin lessons go next.
+
+Kotlin was built by JetBrains as a language on the JVM. Google made it Android's official language in 2017 and Kotlin-first in 2019. It runs everywhere Java runs and can call Java, while Java can call Kotlin, in the same project. That is why a team could adopt it gradually instead of rewriting everything at once.
+
+The design aim is concise, null-safe code without giving up Java's ecosystem. The subject index describes the pattern as a series of inverted defaults: classes are closed unless opened, a value is non-null unless you say it might be missing, properties replace much of the older getter and setter ceremony, choices return values as expressions, and background work is expressed with coroutines rather than raw thread handling.
+
+Being honest about the limits helps. Kotlin is still on the JVM, so startup, memory use and clean-up pauses belong to that world. Null safety also stops at the Java boundary, because Kotlin cannot prove what older Java code will hand back. The subject is deliberately short for that reason: the Java subject already covers the shared platform, and these eight Kotlin lessons cover what Kotlin adds.
 
 ## Think of it like this
 <!-- bite: 8598a8ad-6cea-48a0-8519-a35e89f4fe6b -->
@@ -27,19 +36,10 @@ Think of moving into the same house with the same foundations, pipes and road ou
 
 Where the analogy stops working is that a nicer set of labels does not change the foundations. The house still has the costs of the platform underneath it, and a doorway inherited from older Java code can still surprise you. Kotlin improves the everyday writing experience a great deal. It does not make the shared platform disappear.
 
-## What Kotlin is
-<!-- bite: d2e433b8-558e-4aa3-8ee7-f286ed50c1f8 -->
-
-Kotlin was built by JetBrains as a language on the JVM. Google made it Android's official language in 2017 and Kotlin-first in 2019. It runs everywhere Java runs and can call Java, while Java can call Kotlin, in the same project. That is why a team could adopt it gradually instead of rewriting everything at once.
-
-The design aim is concise, null-safe code without giving up Java's ecosystem. The subject index describes the pattern as a series of inverted defaults: classes are closed unless opened, a value is non-null unless you say it might be missing, properties replace much of the older getter and setter ceremony, choices return values as expressions, and background work is expressed with coroutines rather than raw thread handling.
-
-Being honest about the limits helps. Kotlin is still on the JVM, so startup, memory use and clean-up pauses belong to that world. Null safety also stops at the Java boundary, because Kotlin cannot prove what older Java code will hand back. The subject is deliberately short for that reason: the Java subject already covers the shared platform, and these eight Kotlin lessons cover what Kotlin adds.
-
 ## What you'll learn in this subject
 <!-- bite: a985ac56-9b56-467b-9dd0-51df65988dd8 -->
 
-This subject has eight lessons after this introduction. Lessons two and five carry the most weight. Lesson two is the missing-value safety Kotlin is known for. Lesson five, on background work, is the lesson the index calls the most important note here and the one that takes longest to learn properly.
+This subject has eight lessons. Lessons two and five carry the most weight. Lesson two is the missing-value safety Kotlin is known for. Lesson five, on background work, is the lesson the index calls the most important note here and the one that takes longest to learn properly.
 
 1. Why Kotlin exists, what transfers from Java, and the toolchain questions.
 2. Missing values in the type system, and the hole where Java code crosses the boundary.

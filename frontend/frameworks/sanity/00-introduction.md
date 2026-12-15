@@ -4,28 +4,19 @@ id: 6891023b-6fc3-4abf-ad94-45692237327b
 
 # Introduction to Sanity
 
-Sanity is a headless content management system: a hosted place where people write and manage a website's content, separate from the website's code, which fetches that content when it needs it.
+**Sanity is a headless content management system: a hosted place where people write and manage a website's content, separate from the website's code, which fetches that content when it needs it.**
 
 ## Before you start
 <!-- bite: 4e2ee930-77cb-4f9f-b32c-1dd87491f9de -->
 
-The next lesson, 01 — Installing and Setting Up Sanity, is planned around creating a project and a dataset, running the Studio locally, keeping an API token out of the browser, and fetching a first document from a script. This introduction creates none of that; it only names what to have ready before that lesson: somewhere to work on the project, and the understanding that tokens stay out of browser-facing code.
-
-After this introduction you will be able to:
+The next lesson, 01 — Installing and Setting Up Sanity, is planned around creating a project and a dataset, running the Studio locally, keeping an API token out of the browser, and fetching a first document from a script.
 
 - say what Sanity is for, in your own words;
 - name the route through this subject, from setting up to visual editing;
 - say what you will build: a modelled content store an app can fetch from;
 - know what to ready before lesson 01.
 
-No separate preparation is needed for this lesson itself. Read the Sanity subject index if you want the full lesson list, and the content-modelling material it points to if you have never modelled content before.
-
-## Think of it like this
-<!-- bite: 755e1756-4b51-46d3-aaa6-c1aed12ecdc6 -->
-
-Think of a restaurant's stores, separate from its dining room. Editors stock and label the shelves — today's special, the story about the chef, a photograph of a dish. The website is the dining room that brings items out and arranges them for guests. The same stock can be served in a new dining room without restocking the shelves.
-
-**Where the analogy stops working.** Stock on a shelf is finished goods. Sanity content is structured documents described by a schema you write, which also becomes the form editors fill in — so what goes on the shelf is shaped by your design, not just bought in.
+Read the Sanity subject index if you want the full lesson list, and the content-modelling material it points to if you have never modelled content before.
 
 ## What Sanity is
 <!-- bite: c2f0ec91-658c-40c0-9835-1d4386403d6c -->
@@ -35,6 +26,13 @@ Sanity is a hosted document store whose schema is written in JavaScript and gene
 It exists so that the people who write a site's content do not have to edit the site's code, and so an app is not tied to one presentation: the same content can be fetched by a website today and another application tomorrow. Three consequences follow, and the index names them: the schema is at once validation, the editor's form and the only documentation a non-technical editor will ever read; its required-field rule is enforced by the Studio, not the data store, so fetched content still needs guarding; and query performance lives in asking for only the shape you need.
 
 Sanity is the implementation. The framework-agnostic half — what a headless content system is for, and how to model content — lives in the core material the index links to. Sanity is usually paired with [[frontend/frameworks/next/index|Next.js]], which has its own lesson here.
+
+## Think of it like this
+<!-- bite: 755e1756-4b51-46d3-aaa6-c1aed12ecdc6 -->
+
+Think of a restaurant's stores, separate from its dining room. Editors stock and label the shelves — today's special, the story about the chef, a photograph of a dish. The website is the dining room that brings items out and arranges them for guests. The same stock can be served in a new dining room without restocking the shelves.
+
+**Where the analogy stops working.** Stock on a shelf is finished goods. Sanity content is structured documents described by a schema you write, which also becomes the form editors fill in — so what goes on the shelf is shaped by your design, not just bought in.
 
 ## What you'll learn in this subject
 <!-- bite: dad26ccf-a16b-4023-9148-f10928db7b71 -->

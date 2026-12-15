@@ -6,12 +6,10 @@ id: 32db55b4-2987-43cb-87f8-8a040364c1e6
 
 **Mathematics is the language the rest of computing is written in: counting, measuring, reasoning about change and chance, and proving that something is always true.**
 
-This short lesson is only a map. It says what this subject is about and what route it takes, so the first lesson can begin with number systems itself. Nothing is proved, calculated, or practised here.
-
 ## Before you start
 <!-- bite: d4776ffd-559f-45b2-867c-51837712ff70 -->
 
-No earlier subject in this vault is required for this orientation. The subject itself starts at the beginning, with the families of numbers and the question each family was invented to answer. You should be comfortable doing ordinary arithmetic with whole numbers and fractions before the problems begin, because later lessons build on that fluency rather than teaching it from zero.
+The subject itself starts at the beginning, with the families of numbers and the question each family was invented to answer. You should be comfortable doing ordinary arithmetic with whole numbers and fractions before the problems begin, because later lessons build on that fluency rather than teaching it from zero.
 
 After this lesson you will be able to:
 
@@ -20,7 +18,18 @@ After this lesson you will be able to:
 - explain why each section depends on the ones before it;
 - say what you are meant to do at the end of every lesson, rather than only reading it.
 
-Read this introduction, then stop and attempt the first lesson in order. The order matters more here than in most subjects because each idea is there to answer a question the earlier ideas could not.
+The order matters more here than in most subjects because each idea is there to answer a question the earlier ideas could not.
+
+## What Mathematics is
+<!-- bite: 518e9b3a-2746-452b-9f5f-953b6f1bb5d7 -->
+
+Nothing is proved, calculated, or practised here.
+
+Mathematics in this subject is not a list of rules to memorise. It is a sequence of questions, each one forcing a new way of representing or reasoning about the world, and then proofs and problems that show whether the new way actually works. Counting in different bases explains how computers store numbers. Logic and proof explain how anyone can be sure a program is correct. Matrices move shapes in graphics. Probability supports decisions under uncertainty. Calculus describes rates of change and accumulated totals, including the gradients used when models learn.
+
+The index follows two curricula at once, a secondary school syllabus and a university degree, school level first within each topic. It keeps the full shape visible even where lessons are not written yet, so a topic marked as coming soon should be read as planned.
+
+Control theory, continuum mechanics, and operations research are not branches of this subject. They use mathematics, but the index keeps them as their own courses at the vault root.
 
 ## Think of it like this
 <!-- bite: 5f4b59d7-218d-4f09-98e8-b30cd94039dc -->
@@ -28,15 +37,6 @@ Read this introduction, then stop and attempt the first lesson in order. The ord
 Think of mathematics as a toolkit that grew one tool at a time. Whole numbers count things, but they cannot show owing something, so negative numbers were added. Whole numbers cannot always be shared evenly, so fractions were added. Later tools answer later questions about shape, change, chance, and impossibility, and a new tool is only useful when you know which old problem it solves.
 
 Where the analogy stops working: tools can be picked up in any order from a shelf, while these ideas have a real order. Using a later tool before the earlier one it rests on usually produces memorised moves with no understanding behind them, and the subject is designed to prevent exactly that.
-
-## What Mathematics is
-<!-- bite: 518e9b3a-2746-452b-9f5f-953b6f1bb5d7 -->
-
-Mathematics in this subject is not a list of rules to memorise. It is a sequence of questions, each one forcing a new way of representing or reasoning about the world, and then proofs and problems that show whether the new way actually works. Counting in different bases explains how computers store numbers. Logic and proof explain how anyone can be sure a program is correct. Matrices move shapes in graphics. Probability supports decisions under uncertainty. Calculus describes rates of change and accumulated totals, including the gradients used when models learn.
-
-The index follows two curricula at once, a secondary school syllabus and a university degree, school level first within each topic. It keeps the full shape visible even where lessons are not written yet, so a topic marked as coming soon should be read as planned.
-
-Control theory, continuum mechanics, and operations research are not branches of this subject. They use mathematics, but the index keeps them as their own courses at the vault root.
 
 ## What you'll learn in this subject
 <!-- bite: 7cc34127-8cd4-4b7b-994c-f6a066971078 -->

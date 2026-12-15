@@ -4,19 +4,26 @@ id: 02f3452d-3eb5-4f1e-8dd3-aaae750c02c4
 
 # Introduction to Game Development
 
-Game development is making video games: designing how they play, then writing the software that draws the world, moves things, runs the characters and responds to the player, dozens of times every second. What makes games special as software is the clock. Each new picture has a tiny budget of time, and missing it is visible at once. This introduction builds no game and installs nothing. It puts you on the map before the first core lesson.
+**Game development is making video games: designing how they play, then writing the software that draws the world, moves things, runs the characters and responds to the player, dozens of times every second.**
 
 ## Before you start
 <!-- bite: 92d190bd-8afb-4ea7-b9ce-8f2e914936a7 -->
 
 Bring basic programming, covered by [[programming-fundamentals/index|Programming Fundamentals]], and some comfort with vectors, covered by [[mathematics/04-linear-algebra/index|Vectors]]. You do not need an engine before you start, because this core subject teaches every idea once, without any engine, and the tool subjects beneath it come later.
 
-After this introduction you will be able to:
-
 - say what game development is, in your own words;
 - name the frame budget problem in plain words;
 - name the parts of the core route in order;
 - say that engine and library subjects exist beneath the core, with introductions of their own.
+
+## What game development is
+<!-- bite: c466e321-447c-4408-9fc8-8ce16f49bb0c -->
+
+What makes games special as software is the clock. Each new picture has a tiny budget of time, and missing it is visible at once.
+
+Game development is software engineering under a hard time limit, in service of a goal that is felt rather than proved: the game must be fun and look smooth. To look smooth, a game must draw a new picture about sixty times a second, which leaves roughly sixteen thousandths of a second per frame for everything. One slow frame is a visible stutter, so the slowest frame is what players feel, and the worst case is the experience.
+
+Most of game programming is techniques for fitting a world into that budget: running the logic in steady steps, faking things that look right instead of calculating them exactly, and skipping anything the player cannot see. This core subject teaches those ideas once. Beneath it sit six tool subjects, three engines and three libraries, and each builds the same two games its own way. Each already has its own introduction, so this one routes only the core above them and does not repeat those introductions.
 
 ## Think of it like this
 <!-- bite: 941672b5-b186-4138-9086-a1833f44278f -->
@@ -24,13 +31,6 @@ After this introduction you will be able to:
 Think of an artist flipping a thick pad of drawings. Turn the pages slowly and the figure crawls. Turn them fast and steady enough and the figure moves. A game is that pad with a strict rule: a fresh drawing must be ready every fraction of a second, every time, while the player is also pushing buttons.
 
 **Where the analogy stops working:** a flip-book artist only draws pictures. A game must also read the controls, move everything, decide what touches what, and work out what the enemies should do, all inside the same sliver of time. That is why games fake and skip things aggressively instead of calculating a perfect world.
-
-## What game development is
-<!-- bite: c466e321-447c-4408-9fc8-8ce16f49bb0c -->
-
-Game development is software engineering under a hard time limit, in service of a goal that is felt rather than proved: the game must be fun and look smooth. To look smooth, a game must draw a new picture about sixty times a second, which leaves roughly sixteen thousandths of a second per frame for everything. One slow frame is a visible stutter, so the slowest frame is what players feel, and the worst case is the experience.
-
-Most of game programming is techniques for fitting a world into that budget: running the logic in steady steps, faking things that look right instead of calculating them exactly, and skipping anything the player cannot see. This core subject teaches those ideas once. Beneath it sit six tool subjects, three engines and three libraries, and each builds the same two games its own way. Each already has its own introduction, so this one routes only the core above them and does not repeat those introductions.
 
 ## What you'll learn in this subject
 <!-- bite: 82c6cb27-fb14-4f81-81b7-5c1135796a50 -->

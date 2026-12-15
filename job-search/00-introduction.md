@@ -9,7 +9,7 @@ You've sent application after application and heard nothing back. Is that becaus
 ## Before you start
 <!-- bite: e90a6f0f-a81e-47dd-a1ac-90b0696ed6b3 -->
 
-Nothing is required. This lesson is a map of the subject; it teaches no method yet.
+Nothing is required.
 
 After this lesson you will be able to:
 

@@ -4,28 +4,18 @@ id: 00eb36bb-382f-4050-918f-758ba721a335
 
 # Introduction to Reliability Engineering
 
-Reliability engineering is predicting and improving how long a system works before it fails, and how quickly it can be repaired when it does. This introduction orients you to that double aim and to the planned route, while being clear that the lessons themselves are still to be written.
+**Reliability engineering is predicting and improving how long a system works before it fails, and how quickly it can be repaired when it does.**
 
 ## Before you start
 <!-- bite: f43d8db0-31f0-4ea8-9158-43fb6d1d384f -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The preparation is modest: think of things that fail — a bulb, a pump, a battery — and notice that some are thrown away while others are repaired. If you have spent time with [[statistical-quality-control/index|Statistical Quality Control]], that neighbour subject may help, but it is not required here.
+The preparation is modest: think of things that fail — a bulb, a pump, a battery — and notice that some are thrown away while others are repaired. If you have spent time with [[statistical-quality-control/index|Statistical Quality Control]], that neighbour subject may help, but it is not required here.
 
 After this lesson you will be able to:
 
 - say what reliability engineering predicts and improves, in one plain sentence;
 - distinguish lasting before failure from repair after it;
 - describe the planned order, from meanings through physics, testing and life data to maintenance and evaluation;
-- state honestly that the lessons after this introduction are stubs for now.
-
-Read this introduction first, then stop and try the check near the end before moving on.
-
-## Think of it like this
-<!-- bite: 2dababc1-3ad6-44f6-81d6-fcff79f4ed1c -->
-
-Think of rain boots. You want them to last through the season without leaking — that is lasting. But you also notice how quickly a leak can be found and patched, because boots that are out of use only while being mended still serve you most days. Lasting long and mending fast are different virtues, and a good pair needs both.
-
-Where the analogy stops working is that a system may be used by thousands of people, tested before it ships, and repaired under a managed plan, so its virtues must be measured rather than felt. This subject is planned to make both virtues countable: how long before failure, and how quickly back in service.
 
 ## What reliability engineering is
 <!-- bite: 74487e78-22df-46a9-874a-25efb28f9a74 -->
@@ -34,12 +24,17 @@ The subject index defines reliability engineering as predicting and improving ho
 
 Deterministic reliability follows — reliability from the physics of stress and strength. The Arrhenius model covers temperature speeding failure and accelerated life testing, and screening covers burn-in tests removing weak parts before they ship. Life distribution measurements estimate failure from test and field data. Two lessons divide systems by repair: never repaired, or maintained with availability and repair rates. Maintenance management and evaluation methods close the route.
 
-This introduction sets no target life and promises no improvement, because the index sets none. It claims only that the subject is planned around measuring failure and repair.
+## Think of it like this
+<!-- bite: 2dababc1-3ad6-44f6-81d6-fcff79f4ed1c -->
+
+Think of rain boots. You want them to last through the season without leaking — that is lasting. But you also notice how quickly a leak can be found and patched, because boots that are out of use only while being mended still serve you most days. Lasting long and mending fast are different virtues, and a good pair needs both.
+
+Where the analogy stops working is that a system may be used by thousands of people, tested before it ships, and repaired under a managed plan, so its virtues must be measured rather than felt. This subject is planned to make both virtues countable: how long before failure, and how quickly back in service.
 
 ## What you'll learn in this subject
 <!-- bite: 9f1ef763-8f60-4b66-83d7-819c90c44b82 -->
 
-The planned route has nine lessons after this introduction, and at the time of writing each one is a stub marked Coming soon. Read the list as a map of intent, not as finished teaching. Meanings come before physics, physics and testing before life data, and life data before the repaired and unrepaired divide.
+Read the list as a map of intent, not as finished teaching. Meanings come before physics, physics and testing before life data, and life data before the repaired and unrepaired divide.
 
 1. **What Reliability Engineering Is** (planned) — what reliability and maintainability mean and why they are measured.
 2. **Deterministic Reliability** (planned) — reliability from the physics of stress and strength.

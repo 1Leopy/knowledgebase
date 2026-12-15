@@ -4,28 +4,18 @@ id: 6e28272e-51fb-4ffd-8361-8e8cffc2a2c4
 
 # Introduction to Human Factors and Ergonomics
 
-Human Factors and Ergonomics is designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well. This introduction orients you to that aim and to the planned route, while being clear that the lessons themselves are still to be written.
+**Human Factors and Ergonomics is designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well.**
 
 ## Before you start
 <!-- bite: 4b97cc9b-203b-4b95-af37-b2558e1656fd -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The useful preparation is modest: notice where a handle, screen, chair or timetable fits the person badly. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, but it is not required here.
+The useful preparation is modest: notice where a handle, screen, chair or timetable fits the person badly. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, but it is not required here.
 
 After this lesson you will be able to:
 
 - say what ergonomics is, in one plain sentence;
 - name the broad areas the planned route covers;
 - describe the planned order, from principles through design and environment to wider applications;
-- state honestly that the lessons after this introduction are stubs for now.
-
-Read this introduction first, then stop and try the check near the end before moving on.
-
-## Think of it like this
-<!-- bite: b2f6192b-6794-4040-b305-216b463cfcb4 -->
-
-Think of a chair made for one particular person. Seat height, back shape and arm position follow that body, so sitting for hours is not a punishment. A chair that fits nobody in particular may look fine, but it quietly argues with every body that uses it.
-
-Where the analogy stops working is that fit at work is more than furniture. Tools, controls, lighting, noise, hours and screens also press on the person, and a good fit means safe, comfortable, well-done work. This subject treats that whole fit as one design problem.
 
 ## What human factors and ergonomics is
 <!-- bite: 3339d6de-231a-4a30-bdd5-6b9061bfa01d -->
@@ -34,12 +24,17 @@ The subject index defines ergonomics as designing work, tools and products to fi
 
 The planned route opens with meaning and origins, then the sciences behind ergonomics and its principles, applied to whole human-work systems. A middle block studies work closely: method analysis, time and motion, time standards, manual work, workstations, and equipment and control design. Four environment parts follow — noise and vibration, illumination, climate and ventilation, radiation and chemicals — with health and safety alongside. Cognitive work, shiftwork, problem-solving tools, global products and visual inspection close the route.
 
-This introduction promises no particular workplace improvement, because the index does not. It claims only that the subject is planned around fitting work to people.
+## Think of it like this
+<!-- bite: b2f6192b-6794-4040-b305-216b463cfcb4 -->
+
+Think of a chair made for one particular person. Seat height, back shape and arm position follow that body, so sitting for hours is not a punishment. A chair that fits nobody in particular may look fine, but it quietly argues with every body that uses it.
+
+Where the analogy stops working is that fit at work is more than furniture. Tools, controls, lighting, noise, hours and screens also press on the person, and a good fit means safe, comfortable, well-done work. This subject treats that whole fit as one design problem.
 
 ## What you'll learn in this subject
 <!-- bite: ee2d46af-8c3f-42c4-994e-046347837952 -->
 
-The planned route has twenty lessons after this introduction, each a stub marked Coming soon. Read it as a map of intent, not finished teaching.
+The planned route has twenty lessons, each a stub marked Coming soon. Read it as a map of intent, not finished teaching.
 
 1. **What Ergonomics Is** (planned) — meaning, origins, and what it buys a workplace.
 2. **The Science Behind Ergonomics** (planned) — supporting sciences and core principles.

@@ -4,21 +4,12 @@ id: 18630534-f72c-4ce7-b34a-5ddc45bc7695
 
 # Introduction to Agent Skills
 
-An agent skill is a reusable instruction file that tells a coding agent how to handle a particular kind of task, so you write the instructions once instead of explaining them every session.
+**An agent skill is a reusable instruction file that tells a coding agent how to handle a particular kind of task, so you write the instructions once instead of explaining them every session.**
 
 ## Before you start
 <!-- bite: 8b5d5a36-3932-4c01-9179-c71a2cbb8163 -->
 
-Nothing needs installing for this introduction. The one lesson assumes you have used an AI coding assistant and can edit a plain text file such as a markdown note. It introduces the skill file format as it goes, so no earlier reading is required.
-
-After this introduction you will be able to say what a skill is and where it lives, explain in outline how an agent chooses among skills, and name what you will have made by the end of the lesson.
-
-## Think of it like this
-<!-- bite: a4a09aa1-2e1b-48c4-98ce-cbb2943492c0 -->
-
-Think of a row of labelled folders in a filing cabinet. Each label says what is inside and when to reach for it, without opening the folder. A librarian glances at every label, picks the one folder that fits your request, and only then reads everything inside. A skill works the same way: the agent reads the short structured header of every installed skill up front, and loads the full instructions only when a header says it matches your task.
-
-The analogy stops at the label. A librarian can read a smudged label and guess. This header is machine-read in a strict format, so a small punctuation slip can make it unreadable — and the folder is never opened at all.
+The one lesson assumes you have used an AI coding assistant and can edit a plain text file such as a markdown note. It introduces the skill file format as it goes, so no earlier reading is required.
 
 ## What agent skills are
 <!-- bite: e76e1a69-cde6-4459-b87f-cb54a48dbdcc -->
@@ -28,6 +19,13 @@ An agent skill is a folder containing a file named `SKILL.md`: a markdown file w
 Below the header is ordinary markdown, loaded in full once selected. Skills hold standing preferences, project workflows and review checklists, kept in version control rather than re-explained each session, and one canonical copy can be linked into each client's skills folder.
 
 The failure this subject centres on is quiet: a skill that silently does not load, usually because an unquoted colon in a prose description breaks the header. The lesson shows how to spot that and check a whole set of skills at once.
+
+## Think of it like this
+<!-- bite: a4a09aa1-2e1b-48c4-98ce-cbb2943492c0 -->
+
+Think of a row of labelled folders in a filing cabinet. Each label says what is inside and when to reach for it, without opening the folder. A librarian glances at every label, picks the one folder that fits your request, and only then reads everything inside. A skill works the same way: the agent reads the short structured header of every installed skill up front, and loads the full instructions only when a header says it matches your task.
+
+The analogy stops at the label. A librarian can read a smudged label and guess. This header is machine-read in a strict format, so a small punctuation slip can make it unreadable — and the folder is never opened at all.
 
 ## What you'll learn in this subject
 <!-- bite: a21875a6-7cdb-448e-a695-7e2fd174173b -->

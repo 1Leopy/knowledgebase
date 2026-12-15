@@ -4,19 +4,26 @@ id: d3e5e451-308b-4946-af08-6481793da9d5
 
 # Introduction to Hardware
 
-Hardware here means the physical layer under all software: electricity, signals, small chips that control everyday devices, and the wireless links between them. Embedded systems are small computers built into things like a microwave, a smartwatch or a smart meter, running one program that controls that device. This introduction wires nothing and installs nothing. It puts you on the map before the first lesson.
+**Hardware here means the physical layer under all software: electricity, signals, small chips that control everyday devices, and the wireless links between them.**
 
 ## Before you start
 <!-- bite: 988da60d-9fba-4d16-9d52-6b9babc1d910 -->
 
-Nothing from another subject is required before the first lesson, because it starts with electricity itself. You need only to read carefully and respect limits as the lessons state them. One habit the index puts before wiring anything is worth naming now as orientation: read a part's limits sheet and the maker's example circuit before you connect a real part, because mistakes here are physical and a part can burn out.
-
-After this introduction you will be able to:
+Nothing from another subject is required before the first lesson, because it starts with electricity itself. You need only to read carefully and respect limits as the lessons state them. One habit the index puts before wiring anything is worth knowing now: read a part's limits sheet and the maker's example circuit before you connect a real part, because mistakes here are physical and a part can burn out.
 
 - say what hardware and embedded systems are, in your own words;
 - name the route in order;
 - say how this subject differs from software work;
 - know the electrical starting point of the first lesson.
+
+## What hardware is
+<!-- bite: b97500b1-051c-429b-aa12-5b4114524eba -->
+
+Embedded systems are small computers built into things like a microwave, a smartwatch or a smart meter, running one program that controls that device.
+
+Hardware and embedded systems are about computers that live inside physical things and deal with the real world directly. The computer inside is usually a microcontroller: a tiny, cheap chip holding a processor, a little memory and pins to the outside world. Through those pins it reads sensors such as temperature, light and buttons, and controls actuators such as lights, motors and relays. Many such devices also talk wirelessly, which is what makes the internet of things.
+
+This subject covers that physical layer from the ground up: electricity, signals, microcontrollers, how chips talk to each other, radio, choosing connections, designing a connected device that lasts on a battery, and turning a circuit into a board that can be manufactured. It differs from software in one important way: mistakes are physical, and you debug with measurements rather than error messages.
 
 ## Think of it like this
 <!-- bite: f49d5b27-4873-48dc-9313-3ef7bdf1dbf2 -->
@@ -24,13 +31,6 @@ After this introduction you will be able to:
 Think of a devices senses, hands and nerves. Sensors are the senses: they feel heat, light and touch. A tiny chip is the part that decides, in its small and focused way. Motors, lights and relays are the hands that act on the decision. Wires and wireless links are the nerves carrying feeling in and instructions out.
 
 **Where the analogy stops working:** a body heals and forgives rough treatment. A circuit does neither quite so kindly. Push too much electricity through a part and it gets hot and dies, which is why this subject treats limits, measurements and careful reading as part of the work, not as paperwork before the work.
-
-## What hardware is
-<!-- bite: b97500b1-051c-429b-aa12-5b4114524eba -->
-
-Hardware and embedded systems are about computers that live inside physical things and deal with the real world directly. The computer inside is usually a microcontroller: a tiny, cheap chip holding a processor, a little memory and pins to the outside world. Through those pins it reads sensors such as temperature, light and buttons, and controls actuators such as lights, motors and relays. Many such devices also talk wirelessly, which is what makes the internet of things.
-
-This subject covers that physical layer from the ground up: electricity, signals, microcontrollers, how chips talk to each other, radio, choosing connections, designing a connected device that lasts on a battery, and turning a circuit into a board that can be manufactured. It differs from software in one important way: mistakes are physical, and you debug with measurements rather than error messages.
 
 ## What you'll learn in this subject
 <!-- bite: 9f6fa10d-ff75-41cd-9c67-89f382df5493 -->

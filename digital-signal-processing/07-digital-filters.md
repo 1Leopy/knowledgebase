@@ -6,13 +6,6 @@ id: 7393d50c-1e00-471d-bd9d-48317b0db733
 
 A digital filter is a calculation on a signal's numbers that lets some frequencies through and blocks others. It is how a computer removes hum, cuts noise or boosts bass. The bass boost on a speaker and the background-noise removal on a video call are digital filters.
 
-## Think of it like this
-<!-- bite: b6d80128-55d8-4618-9ce0-1a8c1048d186 -->
-
-A filter passes some frequencies and blocks others. A bass boost, a hum remover, a noise cleaner, the tone controls on a stereo — all filters. **A digital filter does this with arithmetic on the samples**: each output is a weighted combination of recent input (and sometimes output) samples.
-
-The weights *are* the filter. Choosing them so the filter passes what you want and blocks what you don't is **filter design**, and the two ways of structuring the arithmetic give the two great families: FIR and IIR.
-
 ## What a filter is
 <!-- bite: d99eef22-a6e3-4f66-ba1a-5b5127fbdd33 -->
 
@@ -26,6 +19,13 @@ By type of what it passes:
 ```
 
 The **cutoff frequency** is where it transitions; the **transition band** is how sharply (a real filter can't cut instantly); the **passband** and **stopband** are what it keeps and rejects. A filter is fundamentally a [[digital-signal-processing/05-convolution-and-lti-systems|frequency response `H(f)`]] — a gain to apply at each frequency — and applying it is [[digital-signal-processing/05-convolution-and-lti-systems|convolution]] with its impulse response.
+
+## Think of it like this
+<!-- bite: b6d80128-55d8-4618-9ce0-1a8c1048d186 -->
+
+A filter passes some frequencies and blocks others. A bass boost, a hum remover, a noise cleaner, the tone controls on a stereo — all filters. **A digital filter does this with arithmetic on the samples**: each output is a weighted combination of recent input (and sometimes output) samples.
+
+The weights *are* the filter. Choosing them so the filter passes what you want and blocks what you don't is **filter design**, and the two ways of structuring the arithmetic give the two great families: FIR and IIR.
 
 ## FIR — Finite Impulse Response
 <!-- bite: 0e50cb99-29e5-4f8c-a313-90592e6fd0e1 -->

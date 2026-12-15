@@ -18,13 +18,6 @@ After this lesson you will be able to:
 3. state Lyapunov's theorem and use it to prove stability or asymptotic stability;
 4. explain why failing to find a Lyapunov function proves nothing.
 
-## Terms used in the direct method
-<!-- bite: 1365f6ce-fa0c-4844-944e-03acaf471f11 -->
-
-1. **Lyapunov function $V(x)$**: This is also known as a **Lyapunov candidate** before it is verified. It is a scalar, energy-like function, zero at the equilibrium and positive near it, whose rate of change along trajectories you can check for sign.
-2. **Positive definite**: A function is **locally positive definite (lpd)** near the origin when $V(0) = 0$ and $V(x) > 0$ for small nonzero $x$: a bowl shape. **Locally positive semidefinite (lpsd)** allows flat parts where $V = 0$ away from the origin.
-3. **$\dot{V}$ along trajectories**: This is the derivative of $V$ computed from the state and the vector field, $\dot{V} = \sum_i \frac{\partial V}{\partial x_i} f_i(x)$, without solving for the trajectory. It is **negative definite** when $\dot{V} < 0$ away from the origin, and only **negative semidefinite** when $\dot{V} \le 0$ with equality somewhere away from it.
-
 ## What the direct method is
 <!-- bite: 2858065f-2d07-4dc8-947a-246bd52dff9f -->
 
@@ -40,6 +33,13 @@ It's called the **direct** method to contrast it with Lyapunov's **indirect** me
 A ball rolls inside a bowl with a little friction. You don't need to calculate its path to know where it ends up: its height can only go down, the bottom is the lowest point, so it ends at the bottom. Lyapunov's method is exactly that argument, with "height" replaced by any function shaped like a bowl.
 
 **Where the analogy stops working.** For a real ball, the bowl's shape is its actual height. For a system, *you* choose the bowl, and choosing a shape that works is the hard part: a bad choice proves nothing, even if the system is perfectly stable.
+
+## Terms used in the direct method
+<!-- bite: 1365f6ce-fa0c-4844-944e-03acaf471f11 -->
+
+1. **Lyapunov function $V(x)$**: This is also known as a **Lyapunov candidate** before it is verified. It is a scalar, energy-like function, zero at the equilibrium and positive near it, whose rate of change along trajectories you can check for sign.
+2. **Positive definite**: A function is **locally positive definite (lpd)** near the origin when $V(0) = 0$ and $V(x) > 0$ for small nonzero $x$: a bowl shape. **Locally positive semidefinite (lpsd)** allows flat parts where $V = 0$ away from the origin.
+3. **$\dot{V}$ along trajectories**: This is the derivative of $V$ computed from the state and the vector field, $\dot{V} = \sum_i \frac{\partial V}{\partial x_i} f_i(x)$, without solving for the trajectory. It is **negative definite** when $\dot{V} < 0$ away from the origin, and only **negative semidefinite** when $\dot{V} \le 0$ with equality somewhere away from it.
 
 ## Positive definite functions
 <!-- bite: 3657d10b-710a-4606-8d86-c46bf426db4b -->

@@ -4,28 +4,19 @@ id: 86581ad1-6a62-4a81-8121-1b8cb21b9be6
 
 # Introduction to Gin
 
-Gin is a popular web framework for Go that gives you routing, request binding and validation, and its own context type for handlers.
+**Gin is a popular web framework for Go that gives you routing, request binding and validation, and its own context type for handlers.**
 
 ## Before you start
 <!-- bite: 7e636c1d-7a8d-4e64-a6a1-076108dd5dc4 -->
 
-Gin sits on Go, so this subject is easiest once Go is familiar ground. The index links [[languages/02-go/index|the Go course]] and [[backend/frameworks/net-http/index|net/http]], what Gin sits on. Nothing needs installing to read this introduction.
+Gin sits on Go, so this subject is easiest once Go is familiar ground. The index links [[languages/02-go/index|the Go course]] and [[backend/frameworks/net-http/index|net/http]], what Gin sits on.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked. Until then, this lesson is the map.
-
-After this introduction you will be able to:
+Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 
 1. Say in your own words what Gin adds to a Go backend.
 2. Name the index's trade-off: helpers, in exchange for code that belongs to Gin.
 3. Describe the planned route, and tell which of it is still to write.
 4. Name the next step, 001, and what it will cover when written.
-
-## Think of it like this
-<!-- bite: d87740a4-c2a3-4859-9e22-57e2c28e8e09 -->
-
-Think of Go's standard web package as a plain kitchen that already works, and Gin as a set of fitted helpers bolted onto its counters. The helpers sort incoming orders into neat piles, check the ticket before it reaches the cook, and hand everything over on a Gin-shaped tray. Cooking gets faster because the sorting and checking are done for you, in one place, every time.
-
-Where the analogy stops: the tray really is Gin-shaped. Your handlers use Gin's context type, not the standard types, so helpers and tray come as a pair — as the index puts it, you get a lot of helpers, but your code belongs to Gin.
 
 ## What Gin is
 <!-- bite: bd444d3b-6a13-4d59-bc09-20f159decf06 -->
@@ -35,6 +26,13 @@ The subject index calls Gin the most popular web framework for Go. It gives you 
 Why does it exist? Because those three jobs — matching a request to a handler, turning the request into values you can work with, and checking those values — arrive in every backend, and Gin does them with helpers you call directly instead of wiring up yourself. The index is equally clear about the cost: the helpers are convenient precisely because your code is written Gin's way.
 
 When is Gin chosen, then? On the index's evidence: when a Go team wants those helpers and the popular, well-trodden path they come with, and is happy to write handlers in Gin's idiom to get them. Teams that would rather stay on the standard types have a plainer road available, and this subject's neighbour net/http is exactly that road.
+
+## Think of it like this
+<!-- bite: d87740a4-c2a3-4859-9e22-57e2c28e8e09 -->
+
+Think of Go's standard web package as a plain kitchen that already works, and Gin as a set of fitted helpers bolted onto its counters. The helpers sort incoming orders into neat piles, check the ticket before it reaches the cook, and hand everything over on a Gin-shaped tray. Cooking gets faster because the sorting and checking are done for you, in one place, every time.
+
+Where the analogy stops: the tray really is Gin-shaped. Your handlers use Gin's context type, not the standard types, so helpers and tray come as a pair — as the index puts it, you get a lot of helpers, but your code belongs to Gin.
 
 ## What you'll learn in this subject
 <!-- bite: 9baf2263-a854-4e25-bc9d-815077a7f6f7 -->

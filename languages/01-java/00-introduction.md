@@ -4,7 +4,7 @@ id: dee1db7d-3907-477e-b49c-9515be111ea5
 
 # Introduction to Java
 
-Java is a programming language for building large programs that run on almost any computer, from bank servers to Android phones, and a program called the JVM runs code written once on different machines. This introduction says what that combination is for, how the six sections are ordered, and how to tell project lessons from reference material.
+**Java is a programming language for building large programs that run on almost any computer, from bank servers to Android phones, and a program called the JVM runs code written once on different machines.**
 
 ## Before you start
 <!-- bite: 4eb53b13-952a-43a7-b140-56e1d414b3a7 -->
@@ -18,15 +18,6 @@ After this lesson you will be able to:
 - say what you will write and study, small Java programs first and later system-shaped work from real projects, without mistaking reference summaries for practice;
 - know what to ready before the first lesson: programming basics if you have them, and a clear grip on the project-grounded versus reference distinction below.
 
-Read this introduction first, then stop and try the check near the end before moving on.
-
-## Think of it like this
-<!-- bite: 3487df44-a060-4454-9843-b9f8ee4e99ef -->
-
-Think of sheet music carried between orchestras. The music is written once in a shared notation, and each orchestra knows how to play it on its own instruments. Java code is similar in spirit: you write it once in a portable form, and the JVM on each machine is the player that turns that form into action there.
-
-Where the analogy stops working is that the JVM does more than read the page aloud: later sections show it loading code, preparing it for speed, and cleaning up unused memory. Libraries, file habits and performance also still differ between machines, which is why this subject does not stop at the language.
-
 ## What Java is
 <!-- bite: f5994d05-757c-4f8f-baba-cd309f70f421 -->
 
@@ -37,6 +28,13 @@ The trade is deliberate verbosity for readability at scale: explicit types slow 
 One honesty distinction runs through the subject. Project-grounded notes are distilled from two things actually built during SIWES @ IT Consortium: a Spring Boot payment sandbox, direct-debit-sandbox-java, and a high-throughput CSV to MySQL pipeline over RabbitMQ, record-id-generator-java. They carry a Source line and real code, and the full project-embedded originals, with debugging narratives this domain trims, still live under record-id-generator-java/learning/ and direct-debit-sandbox-java/learning/.
 
 Reference notes fill the [roadmap.sh Java](https://roadmap.sh/java) topics the projects never exercised, such as generics, collections, GC internals, testing, ORM and virtual threads. They are marked [reference — not yet exercised] where honest, and tied to project code wherever the link is genuine rather than forced. Reading about them is not having reps; the index points to the concurrency exercises for where that distinction bites.
+
+## Think of it like this
+<!-- bite: 3487df44-a060-4454-9843-b9f8ee4e99ef -->
+
+Think of sheet music carried between orchestras. The music is written once in a shared notation, and each orchestra knows how to play it on its own instruments. Java code is similar in spirit: you write it once in a portable form, and the JVM on each machine is the player that turns that form into action there.
+
+Where the analogy stops working is that the JVM does more than read the page aloud: later sections show it loading code, preparing it for speed, and cleaning up unused memory. Libraries, file habits and performance also still differ between machines, which is why this subject does not stop at the language.
 
 ## What you'll learn in this subject
 <!-- bite: a16b4e04-cd0c-4156-b082-2f369b113059 -->

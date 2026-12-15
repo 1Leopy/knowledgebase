@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `pandas_groups.py`, which adds takings, months and busy levels to Mama Put's table, and prints her averages by rain, by weekday and by month.
 
-## Where we stopped
-<!-- bite: c1329d22-f6b5-474c-882d-515d9e2adc45 -->
-
-`pandas_look.py` describes the table, picks rows by label and position, and finds the rainy weekends and the biggest days. Every answer came from the seven columns already in the file. Now we add our own.
-
 ## What new columns and groupby are
 <!-- bite: 277a5706-6191-4ff7-aa4f-c43252d89303 -->
 
@@ -41,6 +36,11 @@ At the end of the month Mama Put wants to know: do Saturdays really sell more th
 Sort into piles, work out each pile, write the results together. pandas calls that **split, apply, combine**, and `groupby` does all three in one line.
 
 **Where the picture stops working.** She'd put the piles in Monday-to-Sunday order without thinking. pandas sorts the groups by their names, so the days come out A to Z: Friday, Monday, Saturday… You have to tell it the order you want.
+
+## Where we stopped
+<!-- bite: c1329d22-f6b5-474c-882d-515d9e2adc45 -->
+
+`pandas_look.py` describes the table, picks rows by label and position, and finds the rainy weekends and the biggest days. Every answer came from the seven columns already in the file. Now we add our own.
 
 ## Terms used in this lesson
 <!-- bite: ff239cdb-52ec-4645-b86d-ade30a0f3943 -->

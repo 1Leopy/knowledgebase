@@ -4,9 +4,7 @@ id: 49b07415-8a51-4589-ab59-bef708fa5a81
 
 # Introduction to C++
 
-**C++ is C with extra tools for organising big programs, while staying just as fast.** Games, web browsers and trading systems are written in it.
-
-This short lesson is only a map. It says what C++ is for and what route this subject takes through it, so lesson 01 can get straight to what C++ added to C and why that matters.
+**C++ is C with extra tools for organising big programs, while staying just as fast.**
 
 ## Before you start
 <!-- bite: 5d93fcf0-f056-4fd0-8458-221be583e988 -->
@@ -22,19 +20,21 @@ After this lesson you will be able to:
 
 Read in order. Nothing here installs anything or asks you to write code.
 
+## What C++ is
+<!-- bite: b8d3fd3e-b5a7-4477-aacc-4ebee8e86129 -->
+
+Games, web browsers and trading systems are written in it.
+
+C++ began with a clear premise, stated in lesson 01 as a principle it has never compromised: what you do not use, you do not pay for, and what you do use, you could not hand-code any better. There is no garbage collector and no runtime doing work for you. Instead, abstraction is built into types, so a container or a string manages its own memory, and a resource is acquired when an object is created and released when that object ends. Putting the clean-up in the type, rather than at every place the resource is used, is the central idea of this subject, and everything else is in service of it or in reaction to it.
+
+Just as important is what C++ kept. It is almost a superset of C, so raw pointers, manual memory handling and the hazards they bring are all still there. C++ is safer than C when used well, and it is not safe: nothing checks you. It is also, in effect, several languages accumulated over decades, which is why learning C++ is mostly learning which subset to write. It suits game engines, browsers, trading systems, databases and any large existing codebase where speed and abstraction are both needed. It is a poor fit where building speed and easy onboarding matter more.
+
 ## Think of it like this
 <!-- bite: 4c21f965-422c-4d2b-8995-44990a464837 -->
 
 Think of an old workshop that gained a whole new set of well-made tools, while every old tool stayed on the wall. Nothing was taken away, because too much work depends on it, so the room now holds several ways to do the same job. Skilled use of C++ is largely knowing which tool on that wall to reach for, and leaving the rest alone.
 
 The analogy stops at safety. Tools on a wall do not quietly become dangerous when picked up a certain way, but old habits carried into C++ can waste the very protection the new tools offer. The subject returns to that gap often, and a later lesson names the subset to actually write.
-
-## What C++ is
-<!-- bite: b8d3fd3e-b5a7-4477-aacc-4ebee8e86129 -->
-
-C++ began with a clear premise, stated in lesson 01 as a principle it has never compromised: what you do not use, you do not pay for, and what you do use, you could not hand-code any better. There is no garbage collector and no runtime doing work for you. Instead, abstraction is built into types, so a container or a string manages its own memory, and a resource is acquired when an object is created and released when that object ends. Putting the clean-up in the type, rather than at every place the resource is used, is the central idea of this subject, and everything else is in service of it or in reaction to it.
-
-Just as important is what C++ kept. It is almost a superset of C, so raw pointers, manual memory handling and the hazards they bring are all still there. C++ is safer than C when used well, and it is not safe: nothing checks you. It is also, in effect, several languages accumulated over decades, which is why learning C++ is mostly learning which subset to write. It suits game engines, browsers, trading systems, databases and any large existing codebase where speed and abstraction are both needed. It is a poor fit where building speed and easy onboarding matter more.
 
 ## What you'll learn in this subject
 <!-- bite: aca2b86a-fada-4b70-a8d4-6dc61b5a62bb -->

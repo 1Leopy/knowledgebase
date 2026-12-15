@@ -4,9 +4,7 @@ id: e612eafc-0375-4a78-a7d9-39195d28ebf1
 
 # Introduction to Rust
 
-**Rust is a programming language for fast programs that do not crash from memory mistakes.** It checks your code very strictly before it runs, so many bugs never reach your users.
-
-This short lesson is only a map. It says what Rust is for and what route this subject takes through it, so lesson 01 can get straight to why Rust exists and to its toolchain.
+**Rust is a programming language for fast programs that do not crash from memory mistakes.**
 
 ## Before you start
 <!-- bite: 30e9868f-6176-49d4-b023-3a29a519c80c -->
@@ -22,19 +20,21 @@ After this lesson you will be able to:
 
 Read in order, and expect the early ownership lessons to take longer than the rest combined. Nothing here installs anything or asks you to write code.
 
+## What Rust is
+<!-- bite: d2ef29cf-a063-41f3-8f89-6711cb1449e8 -->
+
+Rust checks your code very strictly before it runs, so many bugs never reach your users.
+
+Rust is built on one bet: that the old choice between managing memory by hand and accepting a garbage collector was a false choice. Instead, ownership is part of the type system, so memory safety is checked before the program runs, with no garbage collector and no running cost paid for that check. The subject index notes a second result of the same rules: the rule that allows one writer or many readers, but never both together, makes data races impossible to write in ordinary safe code.
+
+That shape suits systems software, tools where speed matters, embedded work, game engines and services where a pause, a crash or a memory bug is genuinely unacceptable. It is deliberately not the quickest way to prototype or to script. Lesson 01 is blunt about the price: a real learning curve, slow building on large projects, and designs that sometimes fight the ownership rules.
+
 ## Think of it like this
 <!-- bite: 3155f5c3-b3d8-4f2f-bd3c-c4e70233df5f -->
 
 Think of a strict proofreader who will not let a manuscript go to the printer until every page is accounted for. Someone has to own each page, nobody else can quietly rewrite a page that somebody else is still reading, and missing pages are treated as a serious problem rather than a surprise later. Rust's checker is strict in a similar spirit about memory: who owns each piece of data is stated, and sharing follows rules.
 
 The analogy stops where a proofreader would stop. The checker does not understand what your program means, only the ownership relationships you have written. When it refuses a design, the fix is often to redesign the data sharing itself, which is why the early part of this subject feels like learning a new way to think, not just new spelling.
-
-## What Rust is
-<!-- bite: d2ef29cf-a063-41f3-8f89-6711cb1449e8 -->
-
-Rust is built on one bet: that the old choice between managing memory by hand and accepting a garbage collector was a false choice. Instead, ownership is part of the type system, so memory safety is checked before the program runs, with no garbage collector and no running cost paid for that check. The subject index notes a second result of the same rules: the rule that allows one writer or many readers, but never both together, makes data races impossible to write in ordinary safe code.
-
-That shape suits systems software, tools where speed matters, embedded work, game engines and services where a pause, a crash or a memory bug is genuinely unacceptable. It is deliberately not the quickest way to prototype or to script. Lesson 01 is blunt about the price: a real learning curve, slow building on large projects, and designs that sometimes fight the ownership rules.
 
 ## What you'll learn in this subject
 <!-- bite: 40977b91-4064-45a6-87ab-8d52d859c46a -->

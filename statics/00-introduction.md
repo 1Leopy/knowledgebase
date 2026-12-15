@@ -4,14 +4,12 @@ id: 240e6e20-673c-4820-84a7-cfc78b3f1a4a
 
 # Introduction to Statics
 
-Statics is working out the forces on things that are not moving, so they can be built to stay still.
+**Statics is working out the forces on things that are not moving, so they can be built to stay still.**
 
 ## Before you start
 <!-- bite: a440e4d4-3753-485e-9a59-440172797363 -->
 
-This subject is planned but its lessons are not written yet, so there is no lesson to read after this introduction today. What you can do now is orient yourself and refresh the other-subject mathematics the plan will lean on: basic algebra, and [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]] for angles and resolving forces into parts. [[mathematics/04-linear-algebra/index|Linear algebra]] vectors may also help later, but lesson 02 in the plan is about coplanar forces, so plane geometry and trigonometry come first.
-
-After this introduction you will be able to:
+What you can do now is orient yourself and refresh the other-subject mathematics the plan will lean on: basic algebra, and [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]] for angles and resolving forces into parts. [[mathematics/04-linear-algebra/index|Linear algebra]] vectors may also help later, but lesson 02 in the plan is about coplanar forces, so plane geometry and trigonometry come first.
 
 1. say what statics is and give an everyday example of a thing that must stay still;
 2. describe the planned route in order, and say honestly that it is planned;
@@ -19,19 +17,19 @@ After this introduction you will be able to:
 
 Study route: keep this page as the map. When lesson 01 is written, start there and read in order; do not treat the planned titles below as lessons you can already study.
 
+## What statics is
+<!-- bite: cd2d545b-977c-4b99-ade6-cf854fb75c9b -->
+
+Statics is the part of mechanics concerned with bodies at rest. Its central question is simple to state and often hard to answer: given the loads on a bridge, a beam, a truss, a ladder or a loaded structure, what forces must its supports and members provide so that everything balances and stays still? The planned lessons move from what a force is, through balancing forces in one plane, to rigid bodies, distributed loads, balance points, trusses, beams and cables, and friction.
+
+The subject exists because "it is not moving" is a design requirement, not an accident. A shelf, crane, bridge or frame must carry its loads without sliding, tipping or collapsing, and guessing is not enough when people trust it with weight. Statics gives a disciplined way to draw every force acting on a body, require balance, and solve for the unknowns. Honesty matters here: every lesson in this subject is currently a stub, planned from a course outline.
+
 ## Think of it like this
 <!-- bite: fcc55eff-9c20-413e-b616-57b3d9c8a377 -->
 
 Think of a ladder leaning against a wall with someone standing on it. The ladder is not meant to move, yet several things push and pull on it at once: weight pulls down, the wall pushes sideways, the ground pushes up, and friction grips where it touches. For the ladder to stay put, those pushes and pulls must cancel in a balanced way, with no leftover force dragging it one way and no leftover turning effect twisting it over.
 
 **Where the analogy stops working.** A real ladder bends a little, surfaces grip unevenly, and the person shifts position. School statics usually starts by picturing bodies as rigid — not bending — and forces as acting at clear points in one plane. That simplification is what makes the planned problems solvable; later subjects deal with bending, motion and materials that this subject leaves alone.
-
-## What statics is
-<!-- bite: cd2d545b-977c-4b99-ade6-cf854fb75c9b -->
-
-Statics is the part of mechanics concerned with bodies at rest. Its central question is simple to state and often hard to answer: given the loads on a bridge, a beam, a truss, a ladder or a loaded structure, what forces must its supports and members provide so that everything balances and stays still? The planned lessons move from what a force is, through balancing forces in one plane, to rigid bodies, distributed loads, balance points, trusses, beams and cables, and friction.
-
-The subject exists because "it is not moving" is a design requirement, not an accident. A shelf, crane, bridge or frame must carry its loads without sliding, tipping or collapsing, and guessing is not enough when people trust it with weight. Statics gives a disciplined way to draw every force acting on a body, require balance, and solve for the unknowns. Honesty matters here: every lesson in this subject is currently a stub, planned from a course outline. This introduction describes that plan; it does not pretend the lessons, examples or results already exist.
 
 ## What you'll learn in this subject
 <!-- bite: dabe4cdd-6255-4587-82b3-7b0f1994a92b -->

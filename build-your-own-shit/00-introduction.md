@@ -4,19 +4,26 @@ id: 0f1c3a94-ddcb-44a2-9d70-012fa7a9a435
 
 # Introduction to Build Your Own
 
-Building your own small version of a familiar tool is how a tool stops being mysterious. This series gives you one build at a time: you make a simple version of something you use every day, watch it work in small steps, and learn what the real thing is doing underneath. This introduction builds nothing and installs nothing. It puts you on the map before the first guide asks you to build along.
+**Building your own small version of a familiar tool is how a tool stops being mysterious.**
 
 ## Before you start
 <!-- bite: 78d05f27-b8d2-4ce2-a349-096188814432 -->
 
 You should be able to write and run small programs in at least one language. [[programming-fundamentals/index|Programming Fundamentals]] covers that starting point if you need it. Each guide names anything else it needs first, and links to the subject that teaches it, so you do not need to have finished another whole subject before you start.
 
-After this introduction you will be able to:
-
 - say what this series is for, in your own words;
 - describe the build-along way each guide works;
 - name the groups the builds fall into;
 - pick a sensible first build for your goal.
+
+## What this series is
+<!-- bite: 90540dcd-f45d-4fc7-a11c-0b80d26c2830 -->
+
+This series gives you one build at a time: you make a simple version of something you use every day, watch it work in small steps, and learn what the real thing is doing underneath.
+
+This is a build-a-tool-per-guide series. There are 24 guides, and every one is written. Each guide builds a small version of a tool you may already rely on, such as a web server, a shell, a database or even a processor, in whatever programming language you choose. Everywhere else in the vault is mostly reading. Here, reading turns into building, because you write the small version yourself, step by step.
+
+Each guide follows the same plan. It says what you are building and what you are deliberately leaving out. It names what you need to know first, with links. Then it gives a build order of small steps, each of which is meant to run and be tested, so you always have something working. It notes what common languages give you, warns in advance about what will trip you up, says how to know the build works, usually by checking it against the real tool, and says where to stop.
 
 ## Think of it like this
 <!-- bite: 0be92438-2f46-4b7f-ab62-5bb3ae82be41 -->
@@ -24,13 +31,6 @@ After this introduction you will be able to:
 Think of an apprentice who learns about hammers by making one. Reading about hammer shapes helps, but holding a handle you fitted yourself, striking a nail, and noticing why the head must be heavy teaches things a picture cannot. The mistakes are cheap because the apprentice hammer is not yet expected to do a builder's whole week of work.
 
 **Where the analogy stops working:** a finished hammer is meant to be used for years, while these small builds are meant to be learned from. Each guide deliberately leaves out hard parts of the real tool, says so in advance, and tells you where to stop, before a learning project turns into a never-ending one.
-
-## What this series is
-<!-- bite: 90540dcd-f45d-4fc7-a11c-0b80d26c2830 -->
-
-This is a build-a-tool-per-guide series. There are 24 guides, and every one is written. Each guide builds a small version of a tool you may already rely on, such as a web server, a shell, a database or even a processor, in whatever programming language you choose. Everywhere else in the vault is mostly reading. Here, reading turns into building, because you write the small version yourself, step by step.
-
-Each guide follows the same plan. It says what you are building and what you are deliberately leaving out. It names what you need to know first, with links. Then it gives a build order of small steps, each of which is meant to run and be tested, so you always have something working. It notes what common languages give you, warns in advance about what will trip you up, says how to know the build works, usually by checking it against the real tool, and says where to stop.
 
 ## What you'll learn in this subject
 <!-- bite: 8098a07e-4c88-4fd7-a335-98ce1df783e8 -->

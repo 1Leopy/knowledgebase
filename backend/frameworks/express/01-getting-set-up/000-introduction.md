@@ -6,19 +6,28 @@ id: 46c1e0e8-dcde-4690-8a32-52b3072c7f27
 
 **Express is a small web framework for Node.js that gives you a router and a chain of middleware, and leaves the rest of the backend design to you.**
 
-This subject builds one app, step by step: **Mama Put API**, the backend for a roadside food seller whose customers now order on their phones. This introduction is the map before the installing lesson. It says what Express is for, what you will build, and how the subject is laid out. Nothing is installed or run here.
-
 ## Before you start
 <!-- bite: 00b9c8e3-9c68-4585-b58a-0fbc795723bf -->
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know TypeScript yet; each lesson explains the TypeScript it uses. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-After this introduction you will be able to:
-
 1. Say what Express is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API, from a first server to a production system.
 4. Say what to have ready before the installing lesson: a terminal you can use, and an idea of what that lesson will set up for you.
+
+## What Express is
+<!-- bite: dc56d53b-bfd8-4499-9c0c-b2a9fb2a04ff -->
+
+This subject builds one app, step by step: **Mama Put API**, the backend for a roadside food seller whose customers now order on their phones.
+
+Express exists so you do not have to write the parts every web server needs by hand. You say, in effect, “when someone asks for this address, run this function”, and Express does that routing for you. It also gives you the chain of middleware: functions a request passes through, in order, before it is answered.
+
+Everything else is yours to choose and build: how the code is organised, how input is checked, how errors are shaped, and how the pieces are wired together. That is freedom when you know what you are building, and a mess when you do not. This subject shows you how to build it well, starting by imposing structure early, with feature folders and a composition root still coming up in the core lessons.
+
+Express runs on **Node.js**, the program that runs JavaScript outside a browser. The installing lesson therefore starts with Node.js, at version 24 LTS or newer, although any version from 23.6 works. Many companies run Express, and many newer frameworks copy its shape, so what you learn here carries over.
+
+People choose Express when they want a router and freedom, rather than a framework that decides their structure for them. NestJS is the same platform with the structure decided for you, which is the choice to make when many people will touch the code and a shared layout matters more than freedom.
 
 ## Think of it like this
 <!-- bite: 489e8a4c-07ea-4ad6-9d35-c69140d9a265 -->
@@ -28,17 +37,6 @@ Think of a food stall with one clear ordering counter. Express gives you that co
 That is the shape of an Express app. You decide who serves what, what the menu rules are, and where the food is stored. Express itself only routes each request to the right function and runs your functions in the chain you arranged.
 
 The picture stops where software begins. In code, each step can pass a request on, change it, answer it, or hand a problem to the error handler, so the order you arrange becomes part of the behaviour. Waiting for a database has no physical equivalent either. The counter pictures routing and order, not the whole system.
-
-## What Express is
-<!-- bite: dc56d53b-bfd8-4499-9c0c-b2a9fb2a04ff -->
-
-Express exists so you do not have to write the parts every web server needs by hand. You say, in effect, “when someone asks for this address, run this function”, and Express does that routing for you. It also gives you the chain of middleware: functions a request passes through, in order, before it is answered.
-
-Everything else is yours to choose and build: how the code is organised, how input is checked, how errors are shaped, and how the pieces are wired together. That is freedom when you know what you are building, and a mess when you do not. This subject shows you how to build it well, starting by imposing structure early, with feature folders and a composition root still coming up in the core lessons.
-
-Express runs on **Node.js**, the program that runs JavaScript outside a browser. The installing lesson therefore starts with Node.js, at version 24 LTS or newer, although any version from 23.6 works. Many companies run Express, and many newer frameworks copy its shape, so what you learn here carries over.
-
-People choose Express when they want a router and freedom, rather than a framework that decides their structure for them. NestJS is the same platform with the structure decided for you, which is the choice to make when many people will touch the code and a shared layout matters more than freedom.
 
 ## What you will learn in this subject
 <!-- bite: aa1028ad-c185-41fc-9394-75946304dcb2 -->

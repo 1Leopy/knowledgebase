@@ -4,18 +4,22 @@ id: 1f0ce64f-fd44-44c8-af94-dd2dd3f7b8af
 
 # Introduction to Image Processing
 
-Image processing is using a computer to improve, measure and understand pictures, such as sharpening a photo, finding the edges of a part, or counting cells on a slide.
+**Image processing is using a computer to improve, measure and understand pictures, such as sharpening a photo, finding the edges of a part, or counting cells on a slide.**
 
 ## Before you start
 <!-- bite: b133b03a-5a59-43d2-8c5b-b1ac40d6fbbd -->
 
-This orientation needs no special background. It is a map of a planned subject, and the honest fact about that map comes first: as the subject index states, every lesson in the planned route is a stub at present, shown as coming soon. This introduction is the one written page; it does not make the lessons after it available to study yet.
-
-After this introduction you will be able to:
 
 1. say, in your own words, what image processing does with a picture;
 2. describe the planned route from how people see, through digitising and processing, to describing and understanding scenes;
 3. state clearly which parts of the subject can be read now and which are only planned.
+
+## What image processing is
+<!-- bite: dee04542-a7aa-4e5f-98c4-cdd4bad68cdf -->
+
+The subject index defines the field as using a computer to improve, measure and understand pictures. Its planned route begins with vision and the properties of images, turns a scene into pixels, then moves through geometric and algebraic processing, spatial filtering, black-and-white image analysis, segmentation, and describing lines and shapes, before representation, scene analysis, and the software and hardware used for the work.
+
+Nothing in this page should be mistaken for the lesson that will one day teach its topic.
 
 ## Think of it like this
 <!-- bite: d6b3a647-e2d4-48c7-b7e1-7693f138f6f5 -->
@@ -23,13 +27,6 @@ After this introduction you will be able to:
 Think of a photo workshop with many ordinary tools. One tool brightens a dull print, another crops and straightens it, another cleans spots, and another helps count the objects in a crowded picture. Each tool changes a picture in a targeted way instead of merely looking at it.
 
 **Where the analogy stops working.** A workshop worker sees a picture as a picture. A computer holds an image as numbers arranged in a grid, so every operation in this subject is performed on those numbers, and what looks obvious to a person seeing a scene must be built up step by step by the planned methods.
-
-## What image processing is
-<!-- bite: dee04542-a7aa-4e5f-98c4-cdd4bad68cdf -->
-
-The subject index defines the field as using a computer to improve, measure and understand pictures. Its planned route begins with vision and the properties of images, turns a scene into pixels, then moves through geometric and algebraic processing, spatial filtering, black-and-white image analysis, segmentation, and describing lines and shapes, before representation, scene analysis, and the software and hardware used for the work.
-
-This introduction is orientation to that plan only. It does not teach what image processing is; that is the first planned lesson, and that lesson is a stub. Nothing in this page should be mistaken for the lesson that will one day teach its topic.
 
 ## What you'll learn in this subject
 <!-- bite: 2d134991-3176-4d56-b72a-3ab011ba2665 -->

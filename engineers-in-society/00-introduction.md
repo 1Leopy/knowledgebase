@@ -4,12 +4,12 @@ id: 84c102ee-3e09-4e05-8352-f88c781c9d43
 
 # Introduction to Engineers in Society
 
-Engineers in Society is about where engineering knowledge comes from and what engineers owe the society they build for. This short introduction orients you to those two questions, while being clear that the two lessons themselves are still to be written.
+**Engineers in Society is about where engineering knowledge comes from and what engineers owe the society they build for.**
 
 ## Before you start
 <!-- bite: 9dbf1f2a-f3c1-495a-ac09-de296e8a5caf -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The preparation is a willingness to ask two plain questions: how do we claim to know something, and what does a builder for everyone owe everyone. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, but it is not required here.
+The preparation is a willingness to ask two plain questions: how do we claim to know something, and what does a builder for everyone owe everyone. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, but it is not required here.
 
 After this lesson you will be able to:
 
@@ -18,7 +18,14 @@ After this lesson you will be able to:
 - explain why the first comes before the second;
 - state honestly that both planned lessons are stubs for now.
 
-Read this introduction first, then stop and try the check near the end before moving on.
+## What engineers in society is
+<!-- bite: df4aa4f0-c39d-499f-aad9-439cf34a2cd4 -->
+
+This short introduction orients you to those two questions, while being clear that the two lessons themselves are still to be written.
+
+The subject index makes the claim in one sentence: where engineering knowledge comes from, and what engineers owe the society they build for. Those are the only two parts, and they explain why the subject has just two planned lessons.
+
+The first planned lesson is the philosophy of science — observation, theory, falsification and paradigms. The second is engineers in nation building, with Nigerian examples. Knowledge first, contribution second.
 
 ## Think of it like this
 <!-- bite: 5ac005ed-e88d-46f5-9774-85bc3c7074d7 -->
@@ -27,19 +34,10 @@ Think of a bridge builder in a town. Sound knowledge makes the bridge stand, but
 
 Where the analogy stops working is that a country is larger than one bridge, and what engineers owe society cannot be measured like a load. This subject starts with how knowledge is claimed, then asks what engineers contribute to development.
 
-## What engineers in society is
-<!-- bite: df4aa4f0-c39d-499f-aad9-439cf34a2cd4 -->
-
-The subject index makes the claim in one sentence: where engineering knowledge comes from, and what engineers owe the society they build for. Those are the only two parts, and they explain why the subject has just two planned lessons.
-
-The first planned lesson is the philosophy of science — observation, theory, falsification and paradigms. The second is engineers in nation building, with Nigerian examples. Knowledge first, contribution second.
-
-This introduction adds no duties or examples beyond that pairing, because the index lists none.
-
 ## What you'll learn in this subject
 <!-- bite: 248a3f32-9308-46e7-ada3-1cfe58d39da3 -->
 
-The planned route has two lessons after this introduction, and at the time of writing each one is a stub marked Coming soon. Read the list as a map of intent, not as finished teaching.
+Read the list as a map of intent, not as finished teaching.
 
 1. **The Philosophy of Science** (planned) — how science claims to know things: observation, theory, falsification and paradigms.
 2. **Engineers in Nation Building** (planned) — what engineers contribute to a country's development, with Nigerian examples.

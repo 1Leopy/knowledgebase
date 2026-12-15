@@ -4,28 +4,19 @@ id: ecf3ea26-9676-4be9-b51a-ca923727a358
 
 # Introduction to Three.js
 
-Three.js is a JavaScript library for drawing three-dimensional graphics in the browser, by building a scene of objects, lights and a camera and having the library draw it on the page.
+**Three.js is a JavaScript library for drawing three-dimensional graphics in the browser, by building a scene of objects, lights and a camera and having the library draw it on the page.**
 
 ## Before you start
 <!-- bite: c1557e4e-1b29-4861-b522-2643b9a7e6f4 -->
 
-The next lesson, 01 — Installing and Setting Up Three.js, is planned around installing `three` in a Vite project, importing the add-ons, a dev server, and an empty scene that proves the renderer works. This introduction installs none of that; it only names what to have ready before that lesson: a Vite project to add Three.js to.
-
-After this introduction you will be able to:
+The next lesson, 01 — Installing and Setting Up Three.js, is planned around installing `three` in a Vite project, importing the add-ons, a dev server, and an empty scene that proves the renderer works.
 
 - say what Three.js is for, in your own words;
 - name the route through this subject, from setting up to performance;
 - say what you will build: a drawn three-dimensional scene in the browser;
 - know what to ready before lesson 01.
 
-No separate preparation is needed for this lesson itself. Read the Three.js subject index if you want the full lesson list in advance.
-
-## Think of it like this
-<!-- bite: e9b8b40a-acad-4913-9ddd-b5ef303d824d -->
-
-Think of a theatre stage. Objects sit on the stage, lights shine on them, and a camera in the audience decides what the audience sees. Move a chair, swing a spotlight, or move the camera, and the picture changes even though the room itself has not. Three.js builds that stage in the browser: scene, lights and camera first, pictures second.
-
-**Where the analogy stops working.** A real stage is lit by real lamps whether anyone watches or not. A Three.js scene exists only as the drawing happens, frame by frame, on a canvas — stop drawing, and there is no picture left at all.
+Read the Three.js subject index if you want the full lesson list in advance.
 
 ## What Three.js is
 <!-- bite: a392ef93-084a-46e8-8738-7f740a07e682 -->
@@ -35,6 +26,13 @@ Three.js is a JavaScript library wrapping WebGL: scenes, cameras, lights, geomet
 It exists because drawing three-dimensional graphics with the browser's lower-level drawing tools directly would mean rebuilding the ideas of scenes, cameras, lighting and materials for every project. Three.js supplies those ideas as objects you assemble, and leaves the actual drawing to the browser's graphics hardware path.
 
 It is a different domain from the two-dimensional animation libraries in this folder: real-time three-dimensional rendering, rather than moving page elements around. It is chosen when the page needs a scene that can be orbited, lit, textured, loaded with models and drawn continuously — not when it needs a menu to slide in. The subject ends by meeting React, through a declarative renderer for Three.js, once the plain library form is understood.
+
+## Think of it like this
+<!-- bite: e9b8b40a-acad-4913-9ddd-b5ef303d824d -->
+
+Think of a theatre stage. Objects sit on the stage, lights shine on them, and a camera in the audience decides what the audience sees. Move a chair, swing a spotlight, or move the camera, and the picture changes even though the room itself has not. Three.js builds that stage in the browser: scene, lights and camera first, pictures second.
+
+**Where the analogy stops working.** A real stage is lit by real lamps whether anyone watches or not. A Three.js scene exists only as the drawing happens, frame by frame, on a canvas — stop drawing, and there is no picture left at all.
 
 ## What you'll learn in this subject
 <!-- bite: c3bb766f-a5ba-4faa-bdf7-356db84b90f3 -->

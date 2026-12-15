@@ -4,21 +4,12 @@ id: 2f9e963d-8214-4a71-b58d-58ac17b42129
 
 # Introduction to Pygame
 
-Pygame is a Python library for making two-dimensional games: it opens a window, draws pictures, plays sounds and reads the keyboard, and leaves the rest of the game to you.
+**Pygame is a Python library for making two-dimensional games: it opens a window, draws pictures, plays sounds and reads the keyboard, and leaves the rest of the game to you.**
 
 ## Before you start
 <!-- bite: 157b949f-4c33-4b68-8d76-be41cb17d6cb -->
 
-Nothing needs installing for this introduction. Lesson 01 assumes Python basics such as variables, functions, conditionals and loops (see [[languages/06-python/index|Python]]), and that you can open a terminal and run a command (see [[devops/01-linux/index|Linux and the shell]]). Lesson 01 then sets up Python, Pygame and an editor on your system.
-
-After this introduction you will be able to say what Pygame does and does not do, name the two games this subject builds, and say what to have ready before lesson 01.
-
-## Think of it like this
-<!-- bite: 1ba14ecc-2384-4d2c-9708-d152bf58a56c -->
-
-Think of Pygame as a workbench handed to a carpenter. The bench is ready to work on, the tools for drawing and playing sound are laid out, and the keys are within reach. You still design the furniture and build every piece yourself: the running, jumping, colliding and scoring are your code.
-
-The analogy stops there. A carpenter's tools mostly wait to be picked up, but a game must call its drawing and input tools again and again, every frame, in a loop you write and time yourself.
+Lesson 01 assumes Python basics such as variables, functions, conditionals and loops (see [[languages/06-python/index|Python]]), and that you can open a terminal and run a command (see [[devops/01-linux/index|Linux and the shell]]). Lesson 01 then sets up Python, Pygame and an editor on your system.
 
 ## What Pygame is
 <!-- bite: 90c329ab-6e47-4a92-9a43-56cc3025e288 -->
@@ -28,6 +19,13 @@ Pygame is a library — other people's code your Python program can use — for 
 There is no editor and no scene tree. You write the game loop, physics and collisions yourself, which is the point of the library subjects: once you have written a jump or a camera, an engine's version is easier to read.
 
 Pygame is excellent for two-dimensional games, but it does not draw three-dimensional scenes itself.
+
+## Think of it like this
+<!-- bite: 1ba14ecc-2384-4d2c-9708-d152bf58a56c -->
+
+Think of Pygame as a workbench handed to a carpenter. The bench is ready to work on, the tools for drawing and playing sound are laid out, and the keys are within reach. You still design the furniture and build every piece yourself: the running, jumping, colliding and scoring are your code.
+
+The analogy stops there. A carpenter's tools mostly wait to be picked up, but a game must call its drawing and input tools again and again, every frame, in a loop you write and time yourself.
 
 ## What you'll learn in this subject
 <!-- bite: f32ce5d8-8a79-4bc7-82ae-1eaa102a422f -->

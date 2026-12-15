@@ -4,21 +4,29 @@ id: 59bd071e-0531-45b1-91ec-43bce405274d
 
 # Introduction to Swift
 
-Swift is Apple's programming language for building apps for the iPhone, iPad and Mac. This short introduction says what it is for, where this subject goes next, and what to have in mind before the first lesson gets practical.
+**Swift is Apple's programming language for building apps for the iPhone, iPad and Mac.**
 
 ## Before you start
 <!-- bite: 0096b484-1542-4158-97f2-b908a72af6a8 -->
 
-You should already be comfortable with the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if they still feel shaky. You do not need any earlier Apple app experience for this introduction.
+You should already be comfortable with the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if they still feel shaky.
 
 After this lesson you will be able to:
 
 - say what Swift is for, and say plainly where it is not the natural choice outside Apple platforms;
 - name the route through this subject, from the first three lessons that set up the language model to the later lessons on language features, running several things at once, testing and working with older code;
-- say what you will write, which is small Swift programs and code examples while you learn Apple app development, rather than a finished app in this introduction;
 - know what to ready before the first lesson: a clear iPhone, iPad or Mac target, and a check that you will have regular access to the Apple setup lesson 01 explains.
 
-Read this introduction first, then stop and try the check near the end before moving on.
+## What Swift is
+<!-- bite: 2010edd4-3f9d-4d66-b504-ae6b74bea8e6 -->
+
+This short introduction says what it is for, where this subject goes next, and what to have in mind before the first lesson gets practical.
+
+Swift is Apple's replacement for Objective-C and was opened for use beyond Apple in 2015. In this subject the important point is simpler: it is a modern, type-checked compiled language made first for building iPhone, iPad and Mac apps, with related Apple platforms following the same tools and habits.
+
+Its design goal is safe by default, quick and expressive: safe, in the index's phrase, by making unsafety explicit. A possibly missing value is described as possibly missing, and copied values are the default while shared objects remain available when sharing is really meant. Deliberate ways outside the safer path stand out rather than blending into ordinary code.
+
+The honest limit matters as much as the praise. Swift is a strong language tied in practice to one company's platforms. Learn it to build for Apple platforms; as a general-purpose language its ecosystem is centred elsewhere and server use is niche.
 
 ## Think of it like this
 <!-- bite: ac262506-fc09-4feb-b5ad-a99818e93c25 -->
@@ -27,19 +35,10 @@ Think of Swift as a well-run workshop for making Apple apps. Every tool has a la
 
 Where the analogy stops working is that a real workshop depends on people remembering habits every time. Swift checks many habits automatically, so the checking does not get tired. It still cannot make your app well designed; it can only stop familiar mistakes.
 
-## What Swift is
-<!-- bite: 2010edd4-3f9d-4d66-b504-ae6b74bea8e6 -->
-
-Swift is Apple's replacement for Objective-C and was opened for use beyond Apple in 2015. In this subject the important point is simpler: it is a modern, type-checked compiled language made first for building iPhone, iPad and Mac apps, with related Apple platforms following the same tools and habits.
-
-Its design goal is safe by default, quick and expressive: safe, in the index's phrase, by making unsafety explicit. A possibly missing value is described as possibly missing, and copied values are the default while shared objects remain available when sharing is really meant. Deliberate ways outside the safer path stand out rather than blending into ordinary code.
-
-The honest limit matters as much as the praise. Swift is a strong language tied in practice to one company's platforms. Learn it to build for Apple platforms; as a general-purpose language its ecosystem is centred elsewhere and server use is niche.
-
 ## What you'll learn in this subject
 <!-- bite: c2ebf6bd-a7aa-4ff6-841f-439c1d73c0d8 -->
 
-This subject has twelve lessons after this introduction. Read the first three in order, because they set up the mental model that the feature lessons rely on. Lessons four to nine cover the main language features. Lessons ten to twelve turn to running several things at once, testing and tools, and working with older Apple and C code.
+This subject has twelve lessons. Read the first three in order, because they set up the mental model that the feature lessons rely on. Lessons four to nine cover the main language features. Lessons ten to twelve turn to running several things at once, testing and tools, and working with older Apple and C code.
 
 1. Why Swift exists and the toolchain questions that come with it.
 2. Values, references and missing values, the two ideas the index calls defining.

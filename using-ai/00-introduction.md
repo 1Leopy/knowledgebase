@@ -6,8 +6,6 @@ id: dcda013c-7dae-4561-81de-f7a97d056de4
 
 **Using AI is making good use of AI chatbots — programs you talk to in plain language that can write, explain, summarise and answer questions — while knowing where they mislead and what should never be pasted into one.**
 
-This short lesson is only a map: what the subject is about, who it is for, and its route to checking answers and keeping information safe. Lesson 01 then gives the plain vocabulary.
-
 ## Before you start
 <!-- bite: 89449f1f-fa4f-4c72-97f9-334d926810f1 -->
 
@@ -15,21 +13,10 @@ This course is for someone who has never seriously used a chatbot and does not w
 
 Have one ordinary job in mind if you can: a letter, a document summary, an explanation. You do not need to attempt it here. Programmers who want to build with AI belong in a different subject; this one stays on the user side.
 
-After this introduction you will be able to:
-
 - say in your own words what this subject is for, and who it is for;
 - name the route from what a chatbot is to living with it;
 - say what you will be able to do by the end;
 - know what to have ready before lesson 01, and what can wait.
-
-## Think of it like this
-<!-- bite: 765b8bbf-c0f9-40a8-8630-43e6042c0f17 -->
-
-Think of a very fast letter-writer beside you who has read a great deal but cannot look anything up. Hand them the actual facts you want used, and the result is usually far better than asking them to reconstruct those facts themselves.
-
-That is close to a chatbot. Give it the task, background and source material, and check anything you would not want wrong.
-
-The analogy stops at self-knowledge. A careful letter-writer knows when they are guessing and remembers your corrections tomorrow. A chatbot produces plausible text with the same confidence whether right or inventing, and a fresh conversation does not retain your correction. Those habits are facts to plan around, not flaws to argue with.
 
 ## What using chatbots well is
 <!-- bite: 7cce6bb3-dcd3-4313-be58-31450e8bbc3d -->
@@ -39,6 +26,15 @@ The subject exists because these tools are genuinely useful and wrong in ways ea
 That user-side job sits beside two neighbours. Building products on AI models through code belongs to [[ai-engineering/index|AI Engineering]]. Making AI tasks run automatically belongs to [[ai-automation/index|AI Automation]]. This subject is earlier and simpler than both: eight short notes, readable in an evening, with practice on something real.
 
 Lesson 01 draws the boundary keeping the rest honest. AI is the goal, machine learning is one way there, and deep learning is one way within that. Feeling general is not being reliable everywhere.
+
+## Think of it like this
+<!-- bite: 765b8bbf-c0f9-40a8-8630-43e6042c0f17 -->
+
+Think of a very fast letter-writer beside you who has read a great deal but cannot look anything up. Hand them the actual facts you want used, and the result is usually far better than asking them to reconstruct those facts themselves.
+
+That is close to a chatbot. Give it the task, background and source material, and check anything you would not want wrong.
+
+The analogy stops at self-knowledge. A careful letter-writer knows when they are guessing and remembers your corrections tomorrow. A chatbot produces plausible text with the same confidence whether right or inventing, and a fresh conversation does not retain your correction. Those habits are facts to plan around, not flaws to argue with.
 
 ## What you'll learn in this subject
 <!-- bite: e7646bdb-3d4b-410a-9fe2-6af2a2becf1f -->

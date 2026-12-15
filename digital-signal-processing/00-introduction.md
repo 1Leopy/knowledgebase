@@ -4,18 +4,23 @@ id: 34621732-3b29-43bb-a097-1f06588cd8a0
 
 # Introduction to Digital Signal Processing
 
-Digital signal processing is turning real-world signals such as sound, radio waves and sensor readings into numbers, then using mathematics to clean them up, analyse them or change them.
+**Digital signal processing is turning real-world signals such as sound, radio waves and sensor readings into numbers, then using mathematics to clean them up, analyse them or change them.**
 
 ## Before you start
 <!-- bite: aa4f2cfe-542b-4e99-95b1-2b6fed737e5f -->
 
 The subject index asks for some [[mathematics/03-geometry-trigonometry/index|trigonometry]], especially sine waves, and basic programming in [[languages/06-python/index|Python]]; complex numbers help for later notes. The first five notes are the core and should be read in order, with the later notes applying the core.
 
-After this introduction you will be able to:
-
 1. say, in your own words, what a signal is and what processing it means once it has become numbers;
 2. name the two ideas the index calls the keys to the whole subject;
 3. describe the route from signals and sampling to practice, without treating this page as a lesson in any of it.
+
+## What digital signal processing is
+<!-- bite: 5db2c0d9-b00a-414c-a3ae-2acc6040c82b -->
+
+The index defines the subject as turning sound, radio waves and sensor readings into numbers, then using mathematics to clean, analyse or change them. A microphone signal measured thousands of times a second becomes a list of numbers; processing that list is what removes background noise, compresses sound for sending, and decodes what arrives. The same ideas run in music applications, noise-cancelling headphones, wireless links, medical scanners and the image-recognition layers of artificial intelligence models.
+
+The index names two unlocking ideas: any signal can be described as a mix of simple waves at different frequencies, and convolution is how a sliding comparison acts as a filter.
 
 ## Think of it like this
 <!-- bite: e3beaf5c-89b4-4337-8547-9a26672d3da1 -->
@@ -23,13 +28,6 @@ After this introduction you will be able to:
 Think of listening to a choir. The combined sound you hear is a mixture of individual notes, and you can pick out one voice or notice a harsh high note hiding in the blend. Much of signal processing is a disciplined version of that listening: take a mixed signal apart, keep what you want, and remove what you do not.
 
 **Where the analogy stops working.** A listener hears the choir as it happens, but a computer holds measurements taken at chosen moments. Those measurements must be frequent enough to represent the original faithfully, and the same mathematics must work for sound, radio, sensor readings and pictures alike, not just music.
-
-## What digital signal processing is
-<!-- bite: 5db2c0d9-b00a-414c-a3ae-2acc6040c82b -->
-
-The index defines the subject as turning sound, radio waves and sensor readings into numbers, then using mathematics to clean, analyse or change them. A microphone signal measured thousands of times a second becomes a list of numbers; processing that list is what removes background noise, compresses sound for sending, and decodes what arrives. The same ideas run in music applications, noise-cancelling headphones, wireless links, medical scanners and the image-recognition layers of artificial intelligence models.
-
-The index names two unlocking ideas: any signal can be described as a mix of simple waves at different frequencies, and convolution is how a sliding comparison acts as a filter. This introduction is orientation only and teaches neither idea; the first lesson defines signals and systems, and the rest builds from there.
 
 ## What you'll learn in this subject
 <!-- bite: 1ceba9f8-a95f-424f-9697-3fc70c808af5 -->

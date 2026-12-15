@@ -4,18 +4,20 @@ id: e0cb0c51-fc53-4fe6-bf29-cca1a7c082de
 
 # Introduction to Astronomy
 
-Astronomy is the science of everything beyond Earth — the Moon and planets, the Sun and other stars, galaxies, and the universe as a whole — learned almost entirely from light that reaches us.
+**Astronomy is the science of everything beyond Earth — the Moon and planets, the Sun and other stars, galaxies, and the universe as a whole — learned almost entirely from light that reaches us.**
 
 ## Before you start
 <!-- bite: 9523e134-c52b-4077-80d2-27e3823c8b77 -->
 
 No background is needed. The subject index says this course needs no physics background, stands on its own, and should be read in order. Interest in the night sky is enough to start; formal equipment is not, and the index's own later lesson advises beginning without buying a telescope first.
 
-After this introduction you will be able to:
-
 1. say, in your own words, why astronomy works by observing rather than by experimenting on its subject;
 2. describe the outward route of the subject, from the moving sky to stars, planets, gravity, the universe and spaceflight;
-3. explain why this orientation page is separate from the first lesson, which teaches what astronomy is.
+
+## What astronomy is
+<!-- bite: 0320162e-c3a3-40e7-b61f-ab638ec28c27 -->
+
+The index defines astronomy as the science of everything beyond Earth, and gives its central fact: astronomers cannot visit stars or run experiments on them, so almost everything known comes from studying light that reaches us, which also means looking further away means seeing further back in time. The course covers the sky, light and instruments, stars, planets, gravity, cosmology, spaceflight, an honest treatment of astrology, and getting started in the subject yourself.
 
 ## Think of it like this
 <!-- bite: e3159349-2f98-468e-8e83-9288d8cc2309 -->
@@ -23,13 +25,6 @@ After this introduction you will be able to:
 Think of reading letters that arrive after a long journey. The sender cannot be visited or questioned, and the letter describes the sender as they were when it was sent, not as they are now. Even so, handwriting, content, timing and every repeated message can reveal a great deal about the person at the other end.
 
 **Where the analogy stops working.** Letters are written to be read, while starlight was not sent as a message. Astronomers must infer composition, temperature, motion and distance from physical effects in arriving light, and living with uncertainty about what cannot be measured directly is part of the science.
-
-## What astronomy is
-<!-- bite: 0320162e-c3a3-40e7-b61f-ab638ec28c27 -->
-
-The index defines astronomy as the science of everything beyond Earth, and gives its central fact: astronomers cannot visit stars or run experiments on them, so almost everything known comes from studying light that reaches us, which also means looking further away means seeing further back in time. The course covers the sky, light and instruments, stars, planets, gravity, cosmology, spaceflight, an honest treatment of astrology, and getting started in the subject yourself.
-
-This introduction is subject orientation only. It does not teach what astronomy is; that is lesson one. It shows the whole journey before the first step, including the constraint — observation without experiment — that shapes every part of it.
 
 ## What you'll learn in this subject
 <!-- bite: 510a79e9-958a-4abc-ab07-59b79acba015 -->

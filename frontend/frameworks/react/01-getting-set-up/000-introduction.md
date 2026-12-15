@@ -4,28 +4,19 @@ id: cfca9d87-e28d-4501-bc91-15f5299e2d0d
 
 # Introduction to React
 
-React is a JavaScript library for building user interfaces out of components, where you describe what the page should look like for the current data and React works out what to change on the screen when that data changes.
+**React is a JavaScript library for building user interfaces out of components, where you describe what the page should look like for the current data and React works out what to change on the screen when that data changes.**
 
 ## Before you start
 <!-- bite: 9f9fbf53-dd38-4e26-8ade-8957ca49c770 -->
 
-The next lesson, 001 — Installing and Setting Up React, is planned around Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with React and TypeScript, and the Mama Put API running beside it. This introduction installs none of that; it only names what to have ready before that lesson.
-
-After this introduction you will be able to:
+The next lesson, 001 — Installing and Setting Up React, is planned around Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with React and TypeScript, and the Mama Put API running beside it.
 
 - say what React is for, in your own words;
 - name the route through this subject, from setting up to deployment;
 - say what you will build: Mama Put Web, the customer site for the Mama Put API;
 - know what to ready before lesson 001.
 
-No separate preparation is needed for this lesson itself. Read the React subject index if you want the full lesson list in advance.
-
-## Think of it like this
-<!-- bite: ff6d17a0-44c5-4392-af7c-e90536a253e8 -->
-
-Think of a React component as a recipe card for one small piece of a page. The card says what that piece looks like for the ingredients it is given right now. When the ingredients change, you hand the card the new ingredients and the piece is described again — you do not reach in and repaint the old result by hand.
-
-**Where the analogy stops working.** A recipe card does not decide which pages a whole application has, where data is fetched from, or how the finished app is deployed. React on its own also does not: those surrounding decisions are yours to make, or to leave to a framework built on React.
+Read the React subject index if you want the full lesson list in advance.
 
 ## What React is
 <!-- bite: db6c972e-ccf0-44d2-81db-b09b77e488e3 -->
@@ -33,6 +24,13 @@ Think of a React component as a recipe card for one small piece of a page. The c
 React gives you components, state and hooks, and nothing else: no routing, no data fetching, no server. You describe what the page should look like for the current data, and React works out what to change on the screen when that data changes.
 
 That narrowness is the point. React exists so that interface code can be built from components whose output follows from their inputs, instead of every change to the screen being written by hand. It sits on the browser and on core frontend material, and it is chosen when you want to pick the routing, data and server pieces yourself — or when you want only the interface library, with a framework such as [[frontend/frameworks/next/index|Next.js]] supplying the rest around it.
+
+## Think of it like this
+<!-- bite: ff6d17a0-44c5-4392-af7c-e90536a253e8 -->
+
+Think of a React component as a recipe card for one small piece of a page. The card says what that piece looks like for the ingredients it is given right now. When the ingredients change, you hand the card the new ingredients and the piece is described again — you do not reach in and repaint the old result by hand.
+
+**Where the analogy stops working.** A recipe card does not decide which pages a whole application has, where data is fetched from, or how the finished app is deployed. React on its own also does not: those surrounding decisions are yours to make, or to leave to a framework built on React.
 
 ## What you'll learn in this subject
 <!-- bite: 9b17d3bd-ea37-47ef-a6a1-0ad69467a696 -->
@@ -49,7 +47,7 @@ The route, taken from the subject index, is:
 - **Where the page gets built:** rendering strategies, server and client components, hydration, server actions, caching, streaming, and sharing.
 - **Practices:** performance, testing, working offline, observability, production configuration, and deployment.
 
-Nearly all of those lessons are still stubs, marked *Coming soon* in the index; only a couple are written. This introduction routes you through the planned list honestly; it does not pretend the stops are already written.
+Nearly all of those lessons are still stubs, marked *Coming soon* in the index; only a couple are written.
 
 ## Check your understanding
 <!-- bite: 8ee520e5-10fb-4d09-887c-fe4680a97c20 -->

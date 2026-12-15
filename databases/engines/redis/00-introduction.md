@@ -6,8 +6,6 @@ id: d1e2675e-371c-412a-af23-d92ac03b32a8
 
 **Redis is an in-memory key-value store, used as a cache, a queue and a fast counter beside a main database.**
 
-This subject is the Redis side of the databases subject: what this fast helper does beside a main database, and how it is modelled, queried, kept safe and run. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: 94315bb6-d22c-4bd3-bef8-8da9d1233cca -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what Redis is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What Redis is
+<!-- bite: efa97c52-43c5-43b6-8c4f-0ce50ecc828c -->
+
+This subject is the Redis side of the databases subject: what this fast helper does beside a main database, and how it is modelled, queried, kept safe and run.
+
+Redis exists to answer a small number of questions extremely fast, from memory, beside the database that keeps the lasting records. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Redis's job here is the fast lane only: the menu cache, sessions, rate-limit counters, the dish leaderboard and the order-events stream, with the order book staying in PostgreSQL throughout.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the key-value idea. This subject is narrower: it teaches what Redis specifically does with that idea. Reach for Redis when a main database is already keeping the lasting records and you need a cache, a queue or a fast counter beside it. Reach for a relational engine instead as the home of the records themselves, especially when orders and payments must agree and be questioned together.
 
 ## Think of it like this
 <!-- bite: 6c7d7308-1820-4e34-98f5-ac61a3c6db68 -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture the whiteboard on the wall of the Mama Put kitchen, right beside the order book in the back office. Tickets for dishes cooking right now go up on the board, most-ordered dish counts are chalked where everyone can glance at them, and finished tickets are wiped clean. The board is not the order book: if there is ever a doubt about what was sold, the book, not the board, settles it.
 
 **Where the analogy stops working:** a whiteboard cannot be wiped by accident and rediscovered later, while Redis data lives in memory and needs deliberate choices about saving, copying and letting things expire. This subject teaches those choices, and keeps one rule throughout: here Redis is the fast lane beside PostgreSQL, never the record of what Mama Put sold.
-
-## What Redis is
-<!-- bite: efa97c52-43c5-43b6-8c4f-0ce50ecc828c -->
-
-Redis exists to answer a small number of questions extremely fast, from memory, beside the database that keeps the lasting records. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Redis's job here is the fast lane only: the menu cache, sessions, rate-limit counters, the dish leaderboard and the order-events stream, with the order book staying in PostgreSQL throughout.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the key-value idea. This subject is narrower: it teaches what Redis specifically does with that idea. Reach for Redis when a main database is already keeping the lasting records and you need a cache, a queue or a fast counter beside it. Reach for a relational engine instead as the home of the records themselves, especially when orders and payments must agree and be questioned together.
 
 ## What you'll learn in this subject
 <!-- bite: 7f809e43-a977-4e5c-b726-afd52de42758 -->

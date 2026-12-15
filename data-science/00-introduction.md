@@ -6,8 +6,6 @@ id: 66c7892a-cea6-4013-b8b5-900e6270095c
 
 **Data science is using data, statistics and simple models to answer real questions, so people can make better decisions and know how sure we can be.**
 
-This short lesson is only a map. It says what the subject is about, which pillars are distinctive to it, and what it borrows from neighbours instead of repeating. Lesson 01 then teaches the scientist's role, the analytics spectrum, and why communication is half the job.
-
 ## Before you start
 <!-- bite: 20883b3c-a5f5-4306-85d7-09dabb4a5bbe -->
 
@@ -15,21 +13,10 @@ This subject stands on foundations built elsewhere. Its probability and statisti
 
 Before lesson 01, have one question in mind that data could genuinely settle: whether a change worked, why customers left, what is likely next. You need neither data nor method here. A real question lets each later topic be tested against honest answering.
 
-After this introduction you will be able to:
-
 - say in your own words what data science is for;
 - say how a data scientist differs from an analyst and a machine-learning engineer;
 - name the route and what it borrows elsewhere;
 - say what you will have done, and what to have ready before lesson 01.
-
-## Think of it like this
-<!-- bite: dc8ec85b-2fae-4371-a2a9-59f662cbb5de -->
-
-Think of a careful investigator with a notebook. They begin with a sharp question, gather evidence wider than the first striking clue, test a favoured explanation against awkward facts, and report not only the conclusion but how much weight it can bear.
-
-Data science shares that discipline. A pattern in a spreadsheet is a clue, not yet an answer. The work is to frame the question, explore without fooling yourself, choose a method strong enough for the claim, and communicate both finding and uncertainty.
-
-The analogy stops at repeatability. A case is usually closed once; business data keeps arriving, samples can be biased by who was recorded, and last quarter's answer may not survive new conditions. Investigators also rarely get a controlled experiment on demand, which is why experimentation and causal reasoning occupy the later route.
 
 ## What data science is
 <!-- bite: 77f89e73-5b2a-43c6-bf63-8d5c62f64c5e -->
@@ -39,6 +26,15 @@ The subject exists because many questions are not settled by looking at a total.
 Its distinctive pillars, as the index lists them, are statistics, exploratory analysis, visualisation, experimentation and causal inference. Shared modelling is cross-linked from [[machine-learning/index|Machine Learning]] rather than duplicated, because a data scientist uses simpler models mainly for insight.
 
 That is the boundary with neighbours. The analyst mainly describes what happened and turns stored data into decisions. The machine-learning engineer trains a model and ships it as reliable software. The data scientist's deliverable is usually an answer, recommendation or communicated finding, with an honest statement of uncertainty.
+
+## Think of it like this
+<!-- bite: dc8ec85b-2fae-4371-a2a9-59f662cbb5de -->
+
+Think of a careful investigator with a notebook. They begin with a sharp question, gather evidence wider than the first striking clue, test a favoured explanation against awkward facts, and report not only the conclusion but how much weight it can bear.
+
+Data science shares that discipline. A pattern in a spreadsheet is a clue, not yet an answer. The work is to frame the question, explore without fooling yourself, choose a method strong enough for the claim, and communicate both finding and uncertainty.
+
+The analogy stops at repeatability. A case is usually closed once; business data keeps arriving, samples can be biased by who was recorded, and last quarter's answer may not survive new conditions. Investigators also rarely get a controlled experiment on demand, which is why experimentation and causal reasoning occupy the later route.
 
 ## What you'll learn in this subject
 <!-- bite: a4c7517e-a93e-44e0-ad63-5cab919d3def -->

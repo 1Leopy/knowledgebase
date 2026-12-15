@@ -4,18 +4,22 @@ id: d98f66a6-3f77-4d7d-a718-91dde6b4cff6
 
 # Introduction to Planning and Scheduling
 
-Planning and scheduling is deciding, before work starts, what must be done, in what order, by whom, for how long, and at what cost, then keeping that plan honest as the work proceeds.
+**Planning and scheduling is deciding, before work starts, what must be done, in what order, by whom, for how long, and at what cost, then keeping that plan honest as the work proceeds.**
 
 ## Before you start
 <!-- bite: ffa8153c-f79c-4457-b9ff-c2b1ccfcee3f -->
 
 No background beyond school mathematics is needed to begin. The subject index says that a little probability helps in one later part, and that the lessons should be read in order because one continuing example runs through the subject. The [[mathematics/index|Mathematics]] index is the route to any school mathematics you want to refresh.
 
-After this introduction you will be able to:
-
 1. say what planning and scheduling adds to ordinary common sense about a job;
-2. describe the eight parts of the route without treating this orientation as a lesson in any of them;
 3. name where the checkpoint papers, mock examinations and the SSG 513 question bank sit in the index, using only the names the index gives them.
+
+## What planning and scheduling is
+<!-- bite: 464bb914-d2d3-4d09-a1c0-4bdec39c8e4c -->
+
+The index defines the field as working out, before a project starts, what has to be done, in what order, how long it will take, what it will cost and who will do it, and then keeping the plan true while work goes on. Every later technique serves one of those questions: breaking work down, drawing dependencies, finding the jobs that cannot slip, allowing for uncertainty, shortening a project at a cost, fitting work to real resources, or tracking progress in money and time.
+
+Here, the aim is simply to show the whole map before you enter it.
 
 ## Think of it like this
 <!-- bite: b62b5641-3050-4e13-9b24-331329dee1d3 -->
@@ -23,13 +27,6 @@ After this introduction you will be able to:
 Think of moving house on a fixed day. Boxes cannot be sealed before they are packed, the van cannot load before the boxes are ready, and the keys cannot be collected before the paperwork is done. A good mover lists the jobs, puts them in order, allows time for delays, and asks who is actually available to help.
 
 **Where the analogy stops working.** A house move is familiar and short. A project may involve hundreds of activities, shared workers and machines, uncertain durations, a tight budget, and people who join and leave. The methods in this subject exist for that larger, messier case, where memory and goodwill are not enough.
-
-## What planning and scheduling is
-<!-- bite: 464bb914-d2d3-4d09-a1c0-4bdec39c8e4c -->
-
-The index defines the field as working out, before a project starts, what has to be done, in what order, how long it will take, what it will cost and who will do it, and then keeping the plan true while work goes on. Every later technique serves one of those questions: breaking work down, drawing dependencies, finding the jobs that cannot slip, allowing for uncertainty, shortening a project at a cost, fitting work to real resources, or tracking progress in money and time.
-
-This introduction is only orientation. It does not teach what a project is; that is the first lesson. Here, the aim is simply to show the whole map before you enter it.
 
 ## What you'll learn in this subject
 <!-- bite: 08c728e7-cb27-4a96-9f1d-696a8b101f6c -->

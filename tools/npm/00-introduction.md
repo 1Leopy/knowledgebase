@@ -4,21 +4,12 @@ id: 7c5d26e3-97fd-4cd7-b540-27fec57e5959
 
 # Introduction to npm
 
-npm is JavaScript's package manager, and this subject is about the settings underneath it: where packages are downloaded from, and how you prove you are allowed to have them.
+**npm is JavaScript's package manager, and this subject is about the settings underneath it: where packages are downloaded from, and how you prove you are allowed to have them.**
 
 ## Before you start
 <!-- bite: 839c1cd0-b183-4a20-981d-6d142a752285 -->
 
-Nothing needs installing for this introduction, and no package commands run in it. The two lessons assume you can use npm at the everyday level, you know what an environment variable is and how to set one for a single command (see [[devops/01-linux/10-environment-variables|Environment Variables]]), and you know the difference between a web address's host and its path, since registries are addressed that way.
-
-After this introduction you will be able to say what this subject covers instead of everyday use, explain in outline where a package name resolves and where the secret stays, and name the two lessons in order.
-
-## Think of it like this
-<!-- bite: 5f126cd5-7e5e-425c-ab44-4f4a565a7887 -->
-
-Think of a busy mail-sorting office. A package name says what is wanted, but not which depot holds it, so each parcel is collected from a depot — a registry — chosen by standing instructions pinned up in the office. Instructions come in layers and merge line by line, and different kinds of parcels can route to different depots. The staff badge for a guarded depot is never pinned to the wall with the instructions: the note names where the badge is kept, and the badge stays in the environment, out of the shared file.
-
-The analogy stops at the counter. A missing badge gets you turned away with an explanation. Here an unset variable raises no error; its placeholder text is silently used as the badge, and the failure looks like a permissions problem.
+The two lessons assume you can use npm at the everyday level, you know what an environment variable is and how to set one for a single command (see [[devops/01-linux/10-environment-variables|Environment Variables]]), and you know the difference between a web address's host and its path, since registries are addressed that way.
 
 ## What npm is
 <!-- bite: dc33d9ba-6c29-477b-b54c-d561119091fa -->
@@ -28,6 +19,13 @@ npm downloads a project's packages from servers called registries. The everyday 
 That layer is a settings file in several copies — machine-wide, per user and per project — merging per setting with a defined order for which copy wins. Different package scopes can route to different registries in one project. And because the project file is normally committed, it names an environment variable for any credential instead of containing one.
 
 The rule the subject hangs on: configuration belongs in the repository, credentials belong in the environment.
+
+## Think of it like this
+<!-- bite: 5f126cd5-7e5e-425c-ab44-4f4a565a7887 -->
+
+Think of a busy mail-sorting office. A package name says what is wanted, but not which depot holds it, so each parcel is collected from a depot — a registry — chosen by standing instructions pinned up in the office. Instructions come in layers and merge line by line, and different kinds of parcels can route to different depots. The staff badge for a guarded depot is never pinned to the wall with the instructions: the note names where the badge is kept, and the badge stays in the environment, out of the shared file.
+
+The analogy stops at the counter. A missing badge gets you turned away with an explanation. Here an unset variable raises no error; its placeholder text is silently used as the badge, and the failure looks like a permissions problem.
 
 ## What you'll learn in this subject
 <!-- bite: 14aed134-2925-4ca3-aea6-5d78dd1ed4e6 -->

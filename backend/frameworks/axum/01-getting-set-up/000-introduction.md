@@ -6,21 +6,30 @@ id: f242bb81-717b-4649-ae9d-5a416c43f957
 
 **Axum is a framework for building web servers in Rust that is very fast, and catches many mistakes before the code ever runs.**
 
-You say which function answers an address. Axum turns each request into a call to it, and its return value into a response.
-
-This subject builds one app, step by step: the Mama Put API in Rust. This introduction is the map before the installing lesson. It says what Axum is for, what you will build, and how the subject is laid out. Nothing is installed or run here.
-
 ## Before you start
 <!-- bite: f8a4d24d-86e3-4edc-8db2-73e111c7b098 -->
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Rust yet; each lesson explains the Rust it uses, and [[languages/03-rust/01-why-rust-and-the-toolchain|Why Rust, and the Toolchain]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-After this introduction you will be able to:
-
 1. Say what Axum is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Rust, from a first server to a production system.
 4. Say what to have ready before the installing lesson: a terminal you can use, and an idea of what that lesson will set up for you. It works with Rust 1.85 or newer.
+
+## What Axum is
+<!-- bite: 7b94cf21-e8cf-4835-917f-479c3d8d4486 -->
+
+You say which function answers an address. Axum turns each request into a call to it, and its return value into a response.
+
+This subject builds one app, step by step: the Mama Put API in Rust.
+
+Axum exists to add the missing piece to a fast Rust web stack. It is small on purpose, and it sits on top of three other Rust libraries that each do one job: Tokio, hyper, and Tower. Axum adds routing requests to your functions, in a way the compiler can check.
+
+The index makes one claim sharply. A handler that takes a signed-in user as a parameter cannot be called unauthenticated. There is no path into the function body that skips that check. Forgetting the check, a classic cause of authorization bugs, is a compile error here, not a review comment.
+
+Axum does not come with Rust. It is a crate you add to your project, which is why the installing lesson only sets up Rust and makes the empty project. Your first Axum server lesson is where Axum, Tokio, and tower-http are added and the first server is written.
+
+Its concurrency model is async work on a runtime, usually Tokio. The costs are real: slower development for an ordinary service, compile times in minutes, and async complexity everywhere. The index’s honest verdict is that Rust is usually the wrong tool for an ordinary service with a small team and a deadline. It earns its keep for infrastructure many services depend on.
 
 ## Think of it like this
 <!-- bite: a60d9942-efb1-42fb-9e96-42f924258508 -->
@@ -30,17 +39,6 @@ Think of a professional kitchen where every ticket is checked before cooking sta
 That is the picture behind Axum’s extractors. By the time your handler’s first line runs, the path parameter is already the right kind of value and the body has already been checked. Anything that failed never reached you.
 
 The picture stops working on timing, and that difference is the whole point. A kitchen checks the ticket in the moment, when the order arrives. Axum’s compiler checks your code before anything runs at all, so a whole class of mistakes is refused at build time instead of being caught, or missed, during service.
-
-## What Axum is
-<!-- bite: 7b94cf21-e8cf-4835-917f-479c3d8d4486 -->
-
-Axum exists to add the missing piece to a fast Rust web stack. It is small on purpose, and it sits on top of three other Rust libraries that each do one job: Tokio, hyper, and Tower. Axum adds routing requests to your functions, in a way the compiler can check.
-
-The index makes one claim sharply. A handler that takes a signed-in user as a parameter cannot be called unauthenticated. There is no path into the function body that skips that check. Forgetting the check, a classic cause of authorization bugs, is a compile error here, not a review comment.
-
-Axum does not come with Rust. It is a crate you add to your project, which is why the installing lesson only sets up Rust and makes the empty project. Your first Axum server lesson is where Axum, Tokio, and tower-http are added and the first server is written.
-
-Its concurrency model is async work on a runtime, usually Tokio. The costs are real: slower development for an ordinary service, compile times in minutes, and async complexity everywhere. The index’s honest verdict is that Rust is usually the wrong tool for an ordinary service with a small team and a deadline. It earns its keep for infrastructure many services depend on.
 
 ## What you will learn in this subject
 <!-- bite: a5910964-675b-497f-bb6f-415f52c989b7 -->

@@ -17,11 +17,6 @@ After this lesson you will be able to:
 - make Mama Put's dataset, load it into a pandas table, and answer simple questions about it;
 - draw a chart of the data and say what it shows.
 
-## Where we stopped
-<!-- bite: 17c6c824-787d-4f2d-91d1-2e6a5c2df359 -->
-
-Your `mama-put-ml` folder has a working `.venv`, six installed packages, a `check_setup.py` that prints "All good.", and an empty notebook. In this lesson the project gets its **data**: two years of Mama Put's daily sales. Then you'll look at it with each tool in the kit.
-
 ## What the ML toolkit is
 <!-- bite: 2a5201d6-3e81-40eb-b973-18c959ba0b16 -->
 
@@ -37,6 +32,11 @@ Mama Put doesn't cook with one tool. She has a knife for cutting, a pot for boil
 The ML toolkit is the same: **pandas** holds the table, **NumPy** does the sums, **Matplotlib** draws the pictures, **scikit-learn** makes the models. You pick up whichever one the job needs.
 
 **Where the picture stops working.** Kitchen tools don't know about each other. These libraries do: they're built on top of one another, so the table from pandas goes straight into scikit-learn with no copying.
+
+## Where we stopped
+<!-- bite: 17c6c824-787d-4f2d-91d1-2e6a5c2df359 -->
+
+Your `mama-put-ml` folder has a working `.venv`, six installed packages, a `check_setup.py` that prints "All good.", and an empty notebook. In this lesson the project gets its **data**: two years of Mama Put's daily sales. Then you'll look at it with each tool in the kit.
 
 ## Why Python
 <!-- bite: 3c55e906-2ee3-464b-98c2-fff1f832e349 -->

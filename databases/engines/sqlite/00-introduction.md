@@ -6,8 +6,6 @@ id: 6836b0d1-3831-484b-8e4c-b00c698a8a69
 
 **SQLite is a whole SQL database in one file, built into phones, browsers and many apps, with no server to run.**
 
-This subject is the SQLite side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to open anything.
-
 ## Before you start
 <!-- bite: 1e56a552-1e42-4558-ab2a-640eebb55890 -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language beyond the small Python snippets shown in lesson 01, and you do not need to install anything for it.
 
-After this introduction you will be able to:
-
 1. say what SQLite is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What SQLite is
+<!-- bite: 24c2e35a-8376-405b-9bfe-10937d72ec67 -->
+
+This subject is the SQLite side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production.
+
+SQLite exists for the many places where an application needs a real database but cannot justify a separate server. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so SQLite's job here is to hold those connected records in a single file inside the app's own world.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and SQLite speaks SQL like other relational engines. This subject is narrower: it teaches what SQLite specifically does, including living as a library rather than a server. Reach for SQLite when one file in one application is enough and simplicity matters most. Reach for a server-based relational engine instead when many separate programs must share one database over a network, which is the shape the server subjects assume.
 
 ## Think of it like this
 <!-- bite: 35cdce37-4285-489b-aaa2-39c45e6675c0 -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture a food truck with one well-organised ring binder riding in the cab. The binder holds the day's stock list, the regulars, the orders taken and what they paid, all in one place that travels with the truck. There is no head-office computer to phone first: open the binder, find the page, write the new order in.
 
 **Where the analogy stops working:** a binder is read slowly by one person at a time, while SQLite still answers SQL questions, keeps records safe when writing, and must be honest about its single-writer limit. Copying a file is easy, but this subject also teaches backing it up and using it from a backend without fooling yourself.
-
-## What SQLite is
-<!-- bite: 24c2e35a-8376-405b-9bfe-10937d72ec67 -->
-
-SQLite exists for the many places where an application needs a real database but cannot justify a separate server. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so SQLite's job here is to hold those connected records in a single file inside the app's own world.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and SQLite speaks SQL like other relational engines. This subject is narrower: it teaches what SQLite specifically does, including living as a library rather than a server. Reach for SQLite when one file in one application is enough and simplicity matters most. Reach for a server-based relational engine instead when many separate programs must share one database over a network, which is the shape the server subjects assume.
 
 ## What you'll learn in this subject
 <!-- bite: dba56a83-91c6-4bd0-bccf-8a98467f211f -->

@@ -4,18 +4,20 @@ id: 1558c855-4cdb-4f3d-92a5-3a3c91bb1243
 
 # Introduction to Software Engineering
 
-Software engineering is building software that real people rely on, as a team, in a way that keeps working and can keep changing for years.
+**Software engineering is building software that real people rely on, as a team, in a way that keeps working and can keep changing for years.**
 
 ## Before you start
 <!-- bite: 0d48706a-2352-4e1f-9baf-b7fa0a89ed21 -->
 
 These are four short notes, and the subject index says they need no programming and should be read in order. They are also described there as optional reading alongside [[learning/swe-101/index|SWE 101]]. If you have written code before, the first lesson will speak directly to that experience; if you have not, the notes still stand as an introduction to the job around the code.
 
-After this introduction you will be able to:
-
 1. say, in your own words, how building software for years differs from simply getting a program to run;
 2. name the four notes in this subject and what each one is for;
-3. explain why this page is orientation only, and why the first lesson still has its own job to do.
+
+## What software engineering is
+<!-- bite: 15775838-43a7-4a1c-bef7-6e6786577607 -->
+
+The index draws the line this way: programming is writing code that works, while software engineering is everything around that — deciding what to build, planning it, working with other people, testing it, releasing it, fixing it when it breaks, and changing it when needs change. A script written for yourself is programming; a banking application used by millions and changed over ten years is software engineering.
 
 ## Think of it like this
 <!-- bite: adc3bc75-1d9e-413d-8838-10daa824f444 -->
@@ -23,13 +25,6 @@ After this introduction you will be able to:
 Think of a small neighbourhood library that must stay open for years. Opening the doors on the first day is only the beginning. Someone must catalogue the books so others can find them, staff must know how to help visitors, shelves must be rearranged as needs change, and a broken lock must be fixed without closing the library for a week.
 
 **Where the analogy stops working.** A library is physical and its stock is mostly finished when it arrives. Software can be copied, changed and released continuously, and most of its life is spent being read, tested, repaired and altered after its first version works. The long-life part is much larger than the first-day part.
-
-## What software engineering is
-<!-- bite: 15775838-43a7-4a1c-bef7-6e6786577607 -->
-
-The index draws the line this way: programming is writing code that works, while software engineering is everything around that — deciding what to build, planning it, working with other people, testing it, releasing it, fixing it when it breaks, and changing it when needs change. A script written for yourself is programming; a banking application used by millions and changed over ten years is software engineering.
-
-This introduction is orientation only. It does not teach what software engineering is; that is the first lesson. It only places that lesson, and the three that follow it, in one short map of the job.
 
 ## What you'll learn in this subject
 <!-- bite: 45e32ec0-fab0-4493-9d5b-c42fc98574b6 -->

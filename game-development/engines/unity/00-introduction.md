@@ -4,30 +4,17 @@ id: 20c37c6d-e35b-499a-9d37-788aebe12032
 
 # Introduction to Unity
 
-Unity is a game engine you program in C#, in which scenes are built from GameObjects — empty containers that gain behaviour from components attached to them.
+**Unity is a game engine you program in C#, in which scenes are built from GameObjects — empty containers that gain behaviour from components attached to them.**
 
 ## Before you start
 <!-- bite: 2fc961ef-5409-4231-9005-413b2bf7f8b8 -->
 
-You need basic programming first: variables, functions, conditionals and loops → [[programming-fundamentals/index|Programming Fundamentals]]. Unity's language is [[languages/07-csharp/index|C#]], and you should have read the core lesson [[game-development/02-engines-and-the-game-loop|Engines and the Game Loop]], because this subject teaches the same course ideas the Unity way rather than re-teaching them here. Lesson 01 is built around Unity 6 in its long-term support form — 6000.0 or later — with the Hub, an account, a code editor and a few gigabytes of free disk space in the picture, and this introduction sets none of that up; it only names what to have ready before that lesson.
-
-After this introduction you will be able to:
+You need basic programming first: variables, functions, conditionals and loops → [[programming-fundamentals/index|Programming Fundamentals]]. Unity's language is [[languages/07-csharp/index|C#]], and you should have read the core lesson [[game-development/02-engines-and-the-game-loop|Engines and the Game Loop]], because this subject teaches the same course ideas the Unity way rather than re-teaching them here.
 
 - say what Unity is for, in your own words;
 - name the route through this subject, from first scene to two shipped games;
 - say what you will build: Rooftop Runner in 2D, then Market Maze in 3D;
 - know what to ready before lesson 01: the programming and core reading above, disk space, and the Unity 6 pieces that lesson is planned around.
-
-No separate preparation is needed for this lesson itself.
-
-## Think of it like this
-<!-- bite: d4dfdc8c-25a5-4a2c-af7d-8bcf763efd21 -->
-
-Think of a film set built around empty crates. A crate by itself does nothing — it just sits there with a label. Tape a lamp to it and it lights the scene; strap wheels to it and it can be rolled across the floor; pin a script page to it and it follows written instructions. The crate is the container, and everything it can do comes from what you attach.
-
-That is a GameObject and its components: the GameObject is the container in the scene, and components give it a transform, a renderer, a body, or behaviour written in C#.
-
-**Where the analogy stops working.** Crates do not run code on a schedule. Unity components do: the engine calls lifecycle hooks on your scripts, and putting work in the per-frame hook instead of the fixed-step one is a real design distinction with real consequences. The analogy also hides Unity's size — the Hub, editor versions, modules and licences around the crates are part of the bargain.
 
 ## What Unity is
 <!-- bite: b9fa805c-c5a2-49ce-a7b1-2ca2a4b7a3e3 -->
@@ -37,6 +24,15 @@ Unity sits on the game-development core, as one engine's way of doing what the c
 Its model is GameObject plus component — composition over inheritance. Behaviour comes from components attached to a container, many of them C# scripts you write, called by lifecycle hooks: per-frame work in one hook, fixed-step physics in another.
 
 When is Unity chosen? The engines index answers: for a job, for mobile or virtual reality work, and for the largest asset ecosystem. The honest warning it puts first is fragmentation — three render pipelines, two input systems, two interface systems — so assets and tutorials for one part often miss another. Choose the modern combination at project start; that previews why lesson 01 pins a specific editor line.
+
+## Think of it like this
+<!-- bite: d4dfdc8c-25a5-4a2c-af7d-8bcf763efd21 -->
+
+Think of a film set built around empty crates. A crate by itself does nothing — it just sits there with a label. Tape a lamp to it and it lights the scene; strap wheels to it and it can be rolled across the floor; pin a script page to it and it follows written instructions. The crate is the container, and everything it can do comes from what you attach.
+
+That is a GameObject and its components: the GameObject is the container in the scene, and components give it a transform, a renderer, a body, or behaviour written in C#.
+
+**Where the analogy stops working.** Crates do not run code on a schedule. Unity components do: the engine calls lifecycle hooks on your scripts, and putting work in the per-frame hook instead of the fixed-step one is a real design distinction with real consequences. The analogy also hides Unity's size — the Hub, editor versions, modules and licences around the crates are part of the bargain.
 
 ## What you'll learn in this subject
 <!-- bite: 927a145f-6690-4d70-9c90-50d8619ac473 -->
@@ -48,7 +44,7 @@ The route, taken from the subject index, is:
 - **Rooftop Runner (2D):** setting up; first scene and C# script; GameObjects, components and the game loop; input and running; jumping that feels good; tilemap level; camera; sprites and animation; goats; sound; menus and saving; shipping.
 - **Market Maze (3D):** into 3D; market from a map; third-person character and camera; crates and physics; goats that find their way; shopping list and clock; performance and shipping.
 
-All 19 lessons on that route are written, but written, not run, as the index says plainly — each carries that warning until it has been built and played in the editor. This introduction routes you through the list honestly, in that light.
+All 19 lessons on that route are written, but written, not run, as the index says plainly — each carries that warning until it has been built and played in the editor.
 
 ## Check your understanding
 <!-- bite: 892ed482-1bb0-479a-9072-3739d806fb09 -->

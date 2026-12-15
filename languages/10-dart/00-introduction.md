@@ -4,12 +4,12 @@ id: 6829975f-baa9-407b-a6c2-98425eafacb0
 
 # Introduction to Dart
 
-Dart is the programming language you write Flutter apps in, so one Dart codebase can become an Android app, an iPhone app and a website. This short introduction says what Dart is for, why it exists beside Flutter, and where this subject goes next.
+**Dart is the programming language you write Flutter apps in, so one Dart codebase can become an Android app, an iPhone app and a website.**
 
 ## Before you start
 <!-- bite: b00584ba-26e5-47b0-8671-cca6099d7c5a -->
 
-You should already know the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if you need a refresher. You do not need Flutter experience for this introduction, because Flutter itself is taught in the mobile track, but you do need to be honest about whether Flutter is the app toolkit you actually want.
+You should already know the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if you need a refresher.
 
 After this lesson you will be able to:
 
@@ -18,7 +18,16 @@ After this lesson you will be able to:
 - say what you will write, which is small Dart programs and examples that later become Flutter app code, rather than a whole Flutter interface in this language subject;
 - know what to ready before the first lesson: a clear decision that Flutter is your target, knowing lesson 01 explains the tools first.
 
-Read this introduction first, then stop and try the check near the end before moving on.
+## What Dart is
+<!-- bite: cb5bbbf4-fed6-4671-a355-70f8b64b504b -->
+
+This short introduction says what Dart is for, why it exists beside Flutter, and where this subject goes next.
+
+Dart is Google's language for client applications, and in practice it is the language you learn in order to use Flutter. It is statically typed, cleans up memory automatically, and is organised around objects. If you already know Java, C# or TypeScript, the surface should feel familiar. This short subject therefore spends less time on what is unsurprising and more on what is different.
+
+Dart's one clever decision is shipping both a JIT compiler and an AOT compiler from the same source. JIT is used while developing and buys Flutter's sub-second stateful hot reload, where the interface updates while keeping its current state. AOT is used for release and buys native performance without an interpreter warming up. Most languages pick one of those trades. Dart choosing both is what justifies the language here.
+
+The honest scope note belongs in the introduction, not as a surprise later. Learning Dart means committing to Flutter. Dart on the server is niche, Dart for the web outside Flutter is legacy, and as a general-purpose language Dart has no strong argument against Kotlin, TypeScript or Go. That commitment can be a very reasonable one. Just make it knowingly.
 
 ## Think of it like this
 <!-- bite: b2250a6b-395f-432c-a679-0751702d71dc -->
@@ -27,19 +36,10 @@ Think of one script used in two ways. During rehearsals, the actors can change a
 
 Where the analogy stops working is that Dart is not two languages and the prepared version is not just the rehearsal version read faster. The same Dart code is handled in two different ways at different moments, one friendly to quick change while you build and one friendly to a finished app. The script picture helps you remember why both ways matter. It does not explain how either way works.
 
-## What Dart is
-<!-- bite: cb5bbbf4-fed6-4671-a355-70f8b64b504b -->
-
-Dart is Google's language for client applications, and in practice it is the language you learn in order to use Flutter. It is statically typed, cleans up memory automatically, and is organised around objects. If you already know Java, C# or TypeScript, the surface should feel familiar. This short subject therefore spends less time on what is unsurprising and more on what is different.
-
-Dart's one clever decision is shipping both a JIT compiler and an AOT compiler from the same source. JIT is used while developing and buys Flutter's sub-second stateful hot reload, where the interface updates while keeping its current state. AOT is used for release and buys native performance without an interpreter warming up. Most languages pick one of those trades. Dart choosing both is what justifies the language here.
-
-The honest scope note belongs in the introduction, not as a surprise later. Learning Dart means committing to Flutter. Dart on the server is niche, Dart for the web outside Flutter is legacy, and as a general-purpose language Dart has no strong argument against Kotlin, TypeScript or Go. That commitment can be a very reasonable one. Just make it knowingly.
-
 ## What you'll learn in this subject
 <!-- bite: ad659b7c-4ed3-4fbd-84ab-31753a7f6443 -->
 
-This subject has six lessons after this introduction. It is shorter than the other language subjects on purpose, because Dart holds few surprises for anyone who knows a mainstream typed language. The lessons concentrate on the parts that affect Flutter work every day.
+This subject has six lessons. It is shorter than the other language subjects on purpose, because Dart holds few surprises for anyone who knows a mainstream typed language. The lessons concentrate on the parts that affect Flutter work every day.
 
 1. Why Dart exists, the two compilation modes that make hot reload possible, the package tools, and where Dart is weaker.
 2. Types and missing-value safety with no platform-type hole, plus records, patterns and sealed classes.

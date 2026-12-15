@@ -6,8 +6,6 @@ id: 043bf18a-056c-4c7d-8e23-af0f37cddca3
 
 **A compiler is a program that translates code you write into instructions a computer can actually run.**
 
-This short lesson is only a map. It says what compilers are for and what route this subject takes, so lesson 01 can get straight to the steps a compiler takes.
-
 ## Before you start
 <!-- bite: 2b199231-5491-45eb-abbe-1d90a767d740 -->
 
@@ -18,9 +16,18 @@ After this lesson you will be able to:
 - say in your own words what a compiler does;
 - name the route through this subject, from understanding code to producing instructions to running programs;
 - say what you will have done by the end: explain each step, and build a small language of your own that runs on a simple imaginary machine;
-- say what to have ready before lesson 01: nothing to install in this introduction, and your programming and tree knowledge from the earlier work above.
+- say what to have ready before lesson 01: your programming and tree knowledge from the earlier work above.
 
 Read in order. The early lessons understand your code. The middle lessons produce processor instructions. The last lessons run code with the help of runtimes.
+
+## What a compiler is
+<!-- bite: 293e1739-c6a5-437c-b4bf-3976981f7456 -->
+
+A processor only understands very simple instructions in binary, such as adding two numbers or jumping to another instruction. You write something much easier to read. A compiler bridges that gap: it reads your text, checks it makes sense, and works out the processor instructions that do the same thing, often making them faster along the way.
+
+The steps are split into a front half and a back half. The front half understands the language you wrote in. The back half produces instructions for a particular processor. They meet at a simpler in-between form, which is why one back half can serve many languages, and one front half can aim at many processors.
+
+This subject covers both compiled languages and interpreted ones, and the mix of the two that most real languages use. Lesson 01 teaches the steps themselves, and the range from interpreters to compilers.
 
 ## Think of it like this
 <!-- bite: b66d7e9a-a234-49f9-b690-de448bc5b599 -->
@@ -30,15 +37,6 @@ Think of a careful translator working on a factory line. Your code arrives as re
 No one worker has to understand the whole job. Each step passes a tidier result to the next.
 
 **Where the analogy stops working.** A translator usually passes meaning into another human language. A compiler must preserve exactly what the program does while changing its form completely, and it may also make the result faster. Some languages also mix in a program that reads and runs code directly, without producing a separate file first.
-
-## What a compiler is
-<!-- bite: 293e1739-c6a5-437c-b4bf-3976981f7456 -->
-
-A processor only understands very simple instructions in binary, such as adding two numbers or jumping to another instruction. You write something much easier to read. A compiler bridges that gap: it reads your text, checks it makes sense, and works out the processor instructions that do the same thing, often making them faster along the way.
-
-The steps are split into a front half and a back half. The front half understands the language you wrote in. The back half produces instructions for a particular processor. They meet at a simpler in-between form, which is why one back half can serve many languages, and one front half can aim at many processors.
-
-This subject covers both compiled languages and interpreted ones, and the mix of the two that most real languages use. Lesson 01 is distinct from this introduction: it teaches the steps themselves, and the range from interpreters to compilers.
 
 ## What you'll learn in this subject
 <!-- bite: 57c56864-b748-41d8-bbae-094a9c28ef01 -->

@@ -4,18 +4,23 @@ id: efd18108-eec5-4ae4-ae68-58c1d2276579
 
 # Introduction to Research
 
-Research is finding out something nobody knew yet, and writing it up so clearly that other people can check it and build on it.
+**Research is finding out something nobody knew yet, and writing it up so clearly that other people can check it and build on it.**
 
 ## Before you start
 <!-- bite: 1810b44b-a54c-4dd7-a1f3-8385c243de87 -->
 
 The first lessons need nothing else; the index describes the subject as beginner to advanced, with later lessons building on earlier ones in order. You do need a willingness to do a small study yourself, because this subject is learned by doing it, not only by reading about it. No particular field is required: the index says the same skills work across fields.
 
-After this introduction you will be able to:
-
 1. say what this subject is for, in your own words;
 2. describe its four parts — doing the research, writing it, getting it out, and reports — without treating this page as a lesson in any of them;
 3. explain what kind of finished piece of work the subject expects you to produce by the end.
+
+## What research is
+<!-- bite: 3fba42b7-3b08-422c-b296-51a9a2d7537f -->
+
+As the index puts it, research differs from a report in two ways: it produces a small piece of new knowledge, and it explains how that knowledge was found so precisely that anyone can follow and check the steps. This subject teaches both halves — how to find a good question and run a fair study, and how to write the result so a reader can follow it.
+
+The distinctive promise of this subject, as the index states it, is that you do the work as you read: every lesson moves one real study forward, following either a default study using just a phone or a question of your own, until you have finished a small piece of research and written it up as a short paper.
 
 ## Think of it like this
 <!-- bite: 529d75d0-305c-4d7c-a4f7-4cb285be20e6 -->
@@ -23,13 +28,6 @@ After this introduction you will be able to:
 Think of following a walking trail while learning to walk it well. Reading a guidebook helps, but you only learn the trail by walking, noticing where you went wrong, and adjusting. Showing a friend exactly which path you took lets them repeat the walk and see whether they reach the same view.
 
 **Where the analogy stops working.** A walk is personal experience; research must add something new to what is known and show its steps so others can check them, rule out other explanations, and build further. Simply having done something yourself is a start, not yet research.
-
-## What research is
-<!-- bite: 3fba42b7-3b08-422c-b296-51a9a2d7537f -->
-
-As the index puts it, research differs from a report in two ways: it produces a small piece of new knowledge, and it explains how that knowledge was found so precisely that anyone can follow and check the steps. This subject teaches both halves — how to find a good question and run a fair study, and how to write the result so a reader can follow it.
-
-This introduction is subject orientation only. It does not teach what research is; that is the first lesson. The distinctive promise of this subject, as the index states it, is that you do the work as you read: every lesson moves one real study forward, following either a default study using just a phone or a question of your own, until you have finished a small piece of research and written it up as a short paper.
 
 ## What you'll learn in this subject
 <!-- bite: 16780dbc-4b28-4255-ae31-911d4ba56277 -->

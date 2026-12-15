@@ -6,8 +6,6 @@ id: add5ac94-5161-48ce-b83b-a7070d478bfa
 
 **Networking is how computers send information to each other.**
 
-This short lesson is only a map. It says what a network does, in layers a beginner can follow, and what route this subject takes from the wire to the web, so the first lesson can get straight to packets and layering. Nothing is sent and no tool is run here.
-
 ## Before you start
 <!-- bite: 552bea0f-3b4c-4194-a108-6fe74f320cc5 -->
 
@@ -22,21 +20,23 @@ After this lesson you will be able to:
 
 Read the parts in order. The index names the second part as the heart of the course, and later parts assume it.
 
-## Think of it like this
-<!-- bite: 4457131f-3674-4d9d-8bd7-82688912ba54 -->
-
-Think of sending a long letter by ordinary post instead of reserving a private road. You chop the letter into numbered postcards, each carrying an address, and drop them into the general mail. Each postcard finds much of its own way, shares the roads with everyone else's mail, and may arrive late, out of order, or not at all. At the far end, somebody reassembles the numbered pieces into the letter you meant to send.
-
-Where the analogy stops working: postcards are handled by people and firms with their own rules, while packets are handled by layered rules that every machine follows automatically. The subject is largely about those layers, what each one promises, what it refuses to promise, and who repairs the damage when a piece goes missing.
-
 ## What Networking is
 <!-- bite: dba6dbdb-0943-4e2d-a8df-b5221bccde13 -->
+
+Nothing is sent and no tool is run here.
 
 Networking is the set of agreed rules and layered machinery by which computers send information to each other across wires, radio links, and the wider internet. A message is broken into packets. Each packet carries an address, passes from machine to machine, and is reassembled at its destination, even if pieces were lost or arrived jumbled. Protocols are the agreements that make the pieces arrive complete, reach the right program on the right machine, and stay private where privacy is required.
 
 Layering is the idea that makes the whole thing buildable. Each layer does one job and relies on the layer below it, from signals, to the next machine, to a host anywhere, to reliable delivery to the right program, to meaning in an application. Because the middle does as little as possible, reliability and meaning are handled at the ends.
 
 To understand networking here is to walk one request from name to answer, layer by layer, saying what can go wrong at each layer.
+
+## Think of it like this
+<!-- bite: 4457131f-3674-4d9d-8bd7-82688912ba54 -->
+
+Think of sending a long letter by ordinary post instead of reserving a private road. You chop the letter into numbered postcards, each carrying an address, and drop them into the general mail. Each postcard finds much of its own way, shares the roads with everyone else's mail, and may arrive late, out of order, or not at all. At the far end, somebody reassembles the numbered pieces into the letter you meant to send.
+
+Where the analogy stops working: postcards are handled by people and firms with their own rules, while packets are handled by layered rules that every machine follows automatically. The subject is largely about those layers, what each one promises, what it refuses to promise, and who repairs the damage when a piece goes missing.
 
 ## What you'll learn in this subject
 <!-- bite: 8ad9c428-7347-48c5-b8be-65133c6591f5 -->

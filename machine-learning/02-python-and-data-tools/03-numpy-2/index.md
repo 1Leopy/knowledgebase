@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `numpy_weeks.py`, which compares rainy and dry days, folds the two years into 104 weeks, finds the usual Monday to Sunday, and finds the busiest week.
 
-## Where we stopped
-<!-- bite: 93ed177b-6823-4480-a990-f4b6211f14c3 -->
-
-`numpy_basics.py` loads all 731 days of plates and works out totals, takings and busy days with no loops. All of it treated the days as one long row. Now we add the `rained` column, and give the array a second dimension: weeks.
-
 ## What masks, axes and broadcasting are
 <!-- bite: 749fc66e-05d7-4653-91a9-c54fe8341455 -->
 
@@ -43,6 +38,11 @@ To answer "how does a usual Saturday go?", she runs her finger **down** the Satu
 And to see "how much better than usual was each day?", she writes the usual Monday-to-Sunday numbers on a strip of paper, and slides the strip down the page, taking it away from every week in turn. That strip, reused for every row, is broadcasting.
 
 **Where the picture stops working.** She slides the strip by hand, one week at a time. NumPy never copies the strip 104 times. It just reads the same 7 numbers again for each row, which is why broadcasting is fast and uses almost no extra memory.
+
+## Where we stopped
+<!-- bite: 93ed177b-6823-4480-a990-f4b6211f14c3 -->
+
+`numpy_basics.py` loads all 731 days of plates and works out totals, takings and busy days with no loops. All of it treated the days as one long row. Now we add the `rained` column, and give the array a second dimension: weeks.
 
 ## Terms used in this lesson
 <!-- bite: 3f93ae7e-2996-4d38-a95e-b2948c681728 -->

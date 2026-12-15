@@ -4,30 +4,19 @@ id: 162c3b7b-4bd6-48a4-8dbf-fd4635da0ee4
 
 # Introduction to Tauri
 
-Tauri is a way of building a desktop app whose interface is a web page shown in the operating system's own webview, while the logic behind it is written in Rust.
+**Tauri is a way of building a desktop app whose interface is a web page shown in the operating system's own webview, while the logic behind it is written in Rust.**
 
 ## Before you start
 <!-- bite: 10b39daa-05ac-4d6f-8fae-c57197812561 -->
 
-The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Tauri, is planned around the language and tools Tauri needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. This introduction installs none of that; it only names what to have ready before that lesson.
+The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Tauri, is planned around the language and tools Tauri needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
 The subject index pitches this as intermediate work and is plain about the entry fee: you need some Rust — not deep Rust, but the parts the later lessons use for the commands the interface calls. It also calls this its current recommendation for new desktop work by a web developer: comfortable with a web interface, new to Rust behind it.
-
-After this introduction you will be able to:
 
 - say what Tauri is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;
 - know what to ready before lesson 01: core reading, some Rust readiness, tools and editor.
-
-## Think of it like this
-<!-- bite: e85d2737-03f5-4131-b0ac-33e60ba07923 -->
-
-Think of a small food stall inside an existing market hall. The hall provides seating and lights — you build none of that. Behind the counter is your own kitchen, and the menu lists exactly what it will hand over. Customers order from the menu; they cannot wander in and cook.
-
-Your web page is counter and menu. The hall's seating is the operating system's webview, already on the machine. The kitchen is the Rust side; the menu is the short exposed list.
-
-**Where the analogy stops working.** Halls differ, and so do webviews: a page may shift between them, so you test all three. The wiring between page and kitchen is a later-lesson topic, not something the hall provides.
 
 ## What Tauri is
 <!-- bite: 4c0af713-800a-4b22-95cb-f2e4f2ec5a21 -->
@@ -37,6 +26,15 @@ Tauri sits on the desktop core: display half and logic half on the user's comput
 Why does it exist? Among the web-renderer frameworks, it answers the size objection. Electron bundles a whole browser into every app; Tauri reuses the webview already on the machine, so the index puts its programs at roughly 5–15 megabytes against Electron's 120–200. Security follows the same shape: the frontend can call only exposed commands — allowlist-based by design, stronger than settings you must switch on elsewhere.
 
 The honest price leads the index: you have swapped "bundle one browser" for "test against three". Each operating system supplies a different webview engine, weakest on Linux, and browser-compatibility problems come back. You also need some Rust if you have only written TypeScript. Choose Tauri when you want a web interface, a small program and a locked-down boundary, accepting three-way testing as the cost.
+
+## Think of it like this
+<!-- bite: e85d2737-03f5-4131-b0ac-33e60ba07923 -->
+
+Think of a small food stall inside an existing market hall. The hall provides seating and lights — you build none of that. Behind the counter is your own kitchen, and the menu lists exactly what it will hand over. Customers order from the menu; they cannot wander in and cook.
+
+Your web page is counter and menu. The hall's seating is the operating system's webview, already on the machine. The kitchen is the Rust side; the menu is the short exposed list.
+
+**Where the analogy stops working.** Halls differ, and so do webviews: a page may shift between them, so you test all three. The wiring between page and kitchen is a later-lesson topic, not something the hall provides.
 
 ## What you'll learn in this subject
 <!-- bite: ff9a5e94-be2e-4804-a051-6a0829b90b76 -->
@@ -50,8 +48,6 @@ The route, taken from the subject index, is:
 - **The counter:** taking orders, payments, printing receipts, the live kitchen screen, notifications.
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
-
-Most of those lessons are still stubs, marked *Coming soon* in the index; this introduction routes through the planned list honestly.
 
 ## Check your understanding
 <!-- bite: 5c2a66e9-0781-419a-af19-6d7b0a190271 -->

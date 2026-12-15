@@ -6,15 +6,6 @@ id: a8d81f2f-bce7-40c5-94b8-ee4b187764fa
 
 A port is a number that says which app on a device a message is for, and UDP is the simplest way of sending messages to that app. Your phone runs many apps at once, so it needs a way to hand each message to the right one. Online games and voice calls often use UDP because it is quick.
 
-## Think of it like this
-<!-- bite: 30800e11-356d-4d7a-b396-2dccb28794a6 -->
-
-IP gets a packet to a **house**. But a house has many people in it — the browser, the game, the music app, the SSH session. IP has no idea which one wants this packet.
-
-A **port number** is the name on the door inside the house. IP delivers to the building; the transport layer delivers to the room.
-
-That's it. That's the one thing the transport layer *must* do, and UDP does exactly that and nothing else.
-
 ## What UDP is
 <!-- bite: 62329b1c-4c0c-4ff4-8fdf-cc0378383c41 -->
 
@@ -33,6 +24,15 @@ Eight bytes of header. That's the entire protocol:
 Ports for **multiplexing** (which program), length, and a checksum for **integrity** (did the bits get corrupted). Nothing else. No connection, no ordering, no retransmission, no flow control, no congestion control.
 
 So UDP inherits IP's promises exactly: your datagram **may be lost, may arrive out of order, may arrive twice**, and you will not be told which. What UDP adds over raw IP is only: *the right program gets it, and it wasn't corrupted in transit.*
+
+## Think of it like this
+<!-- bite: 30800e11-356d-4d7a-b396-2dccb28794a6 -->
+
+IP gets a packet to a **house**. But a house has many people in it — the browser, the game, the music app, the SSH session. IP has no idea which one wants this packet.
+
+A **port number** is the name on the door inside the house. IP delivers to the building; the transport layer delivers to the room.
+
+That's it. That's the one thing the transport layer *must* do, and UDP does exactly that and nothing else.
 
 ## The socket 4-tuple — how the OS demultiplexes
 <!-- bite: 919facb3-d659-440c-83f9-a533932184c7 -->

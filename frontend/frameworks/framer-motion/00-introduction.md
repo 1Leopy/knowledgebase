@@ -4,30 +4,19 @@ id: d9df00c7-c832-400c-bba6-a64ee3f128a1
 
 # Introduction to Framer Motion
 
-Framer Motion, now presented through the `motion` package, is a library for adding animation to React apps by describing how something should look when it appears, changes or leaves.
+**Framer Motion, now presented through the `motion` package, is a library for adding animation to React apps by describing how something should look when it appears, changes or leaves.**
 
 ## Before you start
 <!-- bite: 4c209df4-d6b9-4788-8887-d106966b0a76 -->
 
-The next lesson, 01 — Installing and Setting Up Motion, is planned around installing `motion` in a Vite and a Next.js project, the import paths after the rename, client components, and a first animation that proves it works. This introduction installs none of that; it only names what to have ready before that lesson: a Vite or a Next.js React project to add motion to.
-
-After this introduction you will be able to:
+The next lesson, 01 — Installing and Setting Up Motion, is planned around installing `motion` in a Vite and a Next.js project, the import paths after the rename, client components, and a first animation that proves it works.
 
 - say what Framer Motion is for, in your own words;
 - name the route through this subject, from setting up to performance;
 - say what you will build: animated React components in a real project;
 - know what to ready before lesson 01.
 
-No separate preparation is needed for this lesson itself. Read the Framer Motion subject index if you want the full lesson list in advance.
-
-## Think of it like this
-<!-- bite: d1be933e-19f2-49c6-9136-1c06df14ef5b -->
-
-Think of the difference between telling a dancer the poses — standing here, then there, then gone — and pulling the dancer's arms through every movement yourself. Framer Motion is the first way: you describe the starting pose, the ending pose and the exit, and the library works out the movement in between.
-
-That is the declarative idea the subject index stresses: animation expressed as props that stay in sync with component state, rather than as imperative calls you must remember to fire at the right moment.
-
-**Where the analogy stops working.** A dancer tires and can improvise. The library does exactly what the described poses and timing say, every render, and if the description is wrong it will faithfully animate the wrong thing.
+Read the Framer Motion subject index if you want the full lesson list in advance.
 
 ## What Framer Motion is
 <!-- bite: 30deab87-a8b3-42c3-a4c8-b8488063425e -->
@@ -37,6 +26,15 @@ Framer Motion is a declarative animation library built for React: animation expr
 It exists because animation tied by hand to component changes is easy to get out of sync: a component appears, changes state or leaves the page, and the movement that should match each moment has to be remembered and triggered separately. Describing the poses alongside the component keeps the animation and the state telling the same story.
 
 It sits on top of React in the browser, and in a Next.js project it belongs on the client side — lesson 01 plans for client components for exactly that reason. It is chosen for component-driven animation inside React: entrances, exits, gestures, layout changes and scroll-linked movement expressed declaratively. The index contrasts it with [[frontend/frameworks/gsap/index|GSAP]], the imperative alternative that is stronger for timeline, scroll-scrubbing and path work.
+
+## Think of it like this
+<!-- bite: d1be933e-19f2-49c6-9136-1c06df14ef5b -->
+
+Think of the difference between telling a dancer the poses — standing here, then there, then gone — and pulling the dancer's arms through every movement yourself. Framer Motion is the first way: you describe the starting pose, the ending pose and the exit, and the library works out the movement in between.
+
+That is the declarative idea the subject index stresses: animation expressed as props that stay in sync with component state, rather than as imperative calls you must remember to fire at the right moment.
+
+**Where the analogy stops working.** A dancer tires and can improvise. The library does exactly what the described poses and timing say, every render, and if the description is wrong it will faithfully animate the wrong thing.
 
 ## What you'll learn in this subject
 <!-- bite: 3fbd29b4-b6db-4a68-9c1e-d0a84f4616f4 -->

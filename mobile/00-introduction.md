@@ -6,8 +6,6 @@ id: 9a6bf032-ee0f-43f2-be55-28a7ee8ce93e
 
 **Mobile development is building apps for phones and tablets: the apps you install from an app store.**
 
-This short lesson is only a map. It says what makes phone apps different from websites, and what route this subject takes, so the first lesson can get straight to those differences. Nothing is installed and no app is built here.
-
 ## Before you start
 <!-- bite: 2e66a730-13c6-4888-9e8c-987c3ea66e13 -->
 
@@ -22,13 +20,6 @@ After this lesson you will be able to:
 
 Start with the first three core lessons, which the index presents as the limits phones put on you. Everything after them works within those limits.
 
-## Think of it like this
-<!-- bite: 5064e141-e3d2-48d3-9303-bd347528c2b5 -->
-
-Think of building a shop instead of a website. A website sits in a building you control, plugged in, with reliable power and a staff member always present. A phone app is a market stall packed up and carried away between customers: it runs on a battery, it can be folded away the moment its owner turns to something else, it may have no connection to the rest of the market, and the market owner can refuse to let it set up at all.
-
-Where the analogy stops working: a stall does not resume itself where it stopped, and a phone app is expected to look as though nothing interrupted it. Restoring the user's place and keeping work safe while closed occupy much of the route.
-
 ## What Mobile is
 <!-- bite: 358d1301-8b13-4384-a967-2ddc124b21c4 -->
 
@@ -37,6 +28,13 @@ Mobile is building apps for the two main platforms. You can build separately for
 What makes the subject different from websites is loss of control. The operating system can pause or close your app, refuse background work, and deny access to the camera, location, and contacts. Networks come and go, and Apple and Google review every app before publication. An app that ignores those facts may still lose user work or fail review.
 
 The core lessons are platform-neutral. The index separately presents framework guides for the individual platforms and shared frameworks, so you can enter a specific platform after the core ideas are in place.
+
+## Think of it like this
+<!-- bite: 5064e141-e3d2-48d3-9303-bd347528c2b5 -->
+
+Think of building a shop instead of a website. A website sits in a building you control, plugged in, with reliable power and a staff member always present. A phone app is a market stall packed up and carried away between customers: it runs on a battery, it can be folded away the moment its owner turns to something else, it may have no connection to the rest of the market, and the market owner can refuse to let it set up at all.
+
+Where the analogy stops working: a stall does not resume itself where it stopped, and a phone app is expected to look as though nothing interrupted it. Restoring the user's place and keeping work safe while closed occupy much of the route.
 
 ## What you'll learn in this subject
 <!-- bite: f54fb0e0-8241-494d-8ef4-be84916b7f85 -->
@@ -58,7 +56,7 @@ The core route, in the order the index presents it:
 13. **Release and Distribution** — store review, releasing to a few users first, and switches built in early.
 14. **Native vs Cross-Platform** — separate apps against one app for both, based on team and app.
 
-The index also presents framework guides for the individual platforms and shared building. This introduction routes only the core lessons above.
+The index also presents framework guides for the individual platforms and shared building.
 
 ## Check your understanding
 <!-- bite: 0b6ff3c9-f8f2-4faa-8581-a7db72ae5bf2 -->

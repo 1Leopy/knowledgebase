@@ -4,28 +4,18 @@ id: 200ff1a9-c411-47fb-819c-11e1b3cdb575
 
 # Introduction to Production Planning and Inventory Control
 
-Production planning and inventory control is deciding what to make, when, and how much stock to hold, so customers are served without tying up money in shelves of unused parts. This introduction orients you to that balancing act and to the planned route, while being clear that the lessons themselves are still to be written.
+**Production planning and inventory control is deciding what to make, when, and how much stock to hold, so customers are served without tying up money in shelves of unused parts.**
 
 ## Before you start
 <!-- bite: f3bbcd7b-57e3-4d43-a7ed-3107719b514b -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The preparation is modest: picture a small workshop and ask what must be made, what must be bought in, and what full shelves cost. If you have spent time with [[operations-research/index|Operations Research]], that neighbour subject may help, but it is not required here.
+The preparation is modest: picture a small workshop and ask what must be made, what must be bought in, and what full shelves cost. If you have spent time with [[operations-research/index|Operations Research]], that neighbour subject may help, but it is not required here.
 
 After this lesson you will be able to:
 
 - say what this subject decides, in one plain sentence;
 - name its central tension, serving customers versus tying up money in shelves;
 - describe the planned order, from why stock exists to costs, purchasing, capacity and distribution;
-- state honestly that the lessons after this introduction are stubs for now.
-
-Read this introduction first, then stop and try the check near the end before moving on.
-
-## Think of it like this
-<!-- bite: 5bc5339e-a8f7-4893-b5e4-21714f23a88b -->
-
-Think of cooking for friends you have invited but not yet told you the menu. Cook too little and guests go hungry. Cook far too much and money, fridge space and food are wasted on dishes nobody eats. A sensible cook plans quantities from who is coming, what each dish needs, and what spoils if kept.
-
-Where the analogy stops working is that a factory plans over weeks and months, buys parts from suppliers with waiting times, and must check that its machines have enough hours for the plan. Guessing appetite becomes forecasting demand, and recipes become lists of parts. This subject is planned to make that planning systematic, from objectives down to the warehouse shelf.
 
 ## What production planning and inventory control is
 <!-- bite: f3649b46-ceca-4925-b952-779c292b4609 -->
@@ -34,12 +24,17 @@ The subject index defines the subject as deciding what to make, when, and how mu
 
 Objectives and planning levels follow, then demand types — independent and dependent — and forecasting by moving averages and exponential smoothing, with forecast error measured. Material requirements planning then explodes a bill of materials into a time-phased plan, followed by inventory costs, ranking items by annual value, purchasing, capacity planning, distribution requirements planning, and warehouse control.
 
-This introduction promises no savings and names no software, because the index names none. It claims only that the subject is planned around balancing customer service against the cost of holding stock.
+## Think of it like this
+<!-- bite: 5bc5339e-a8f7-4893-b5e4-21714f23a88b -->
+
+Think of cooking for friends you have invited but not yet told you the menu. Cook too little and guests go hungry. Cook far too much and money, fridge space and food are wasted on dishes nobody eats. A sensible cook plans quantities from who is coming, what each dish needs, and what spoils if kept.
+
+Where the analogy stops working is that a factory plans over weeks and months, buys parts from suppliers with waiting times, and must check that its machines have enough hours for the plan. Guessing appetite becomes forecasting demand, and recipes become lists of parts. This subject is planned to make that planning systematic, from objectives down to the warehouse shelf.
 
 ## What you'll learn in this subject
 <!-- bite: 0e5eb9d0-0689-482f-973a-01a29fcd9f46 -->
 
-The planned route has eleven lessons after this introduction, and at the time of writing each one is a stub marked Coming soon. Read the list as a map of intent, not as finished teaching. Why stock exists comes before aims, aims before demand and forecasting, and planning before costs and control.
+Read the list as a map of intent, not as finished teaching. Why stock exists comes before aims, aims before demand and forecasting, and planning before costs and control.
 
 1. **Inventory in Manufacturing and Distribution** (planned) — why stock exists and how factory and distribution inventories depend on each other.
 2. **Objectives and Planning Levels** (planned) — what inventory management aims for, and planning from long range to day to day.

@@ -4,9 +4,7 @@ id: 63b03fad-a4e7-401d-aaea-c7a406ff9e1c
 
 # Introduction to Go
 
-**Go is a small, simple programming language made at Google for building servers and tools.** It is quick to learn and easy to read, even when someone else wrote the code.
-
-This short lesson is only a map. It says what Go is for, and what route this subject takes through it, so lesson 01 can get straight to why Go exists and to its toolchain.
+**Go is a small, simple programming language made at Google for building servers and tools.**
 
 ## Before you start
 <!-- bite: 1c4a0fd3-5dbd-4aa9-be19-e7988a9370a8 -->
@@ -22,19 +20,21 @@ After this lesson you will be able to:
 
 Read in order. Nothing here needs code, and nothing installs anything.
 
+## What Go is
+<!-- bite: 618da38c-43e0-4b92-bc60-99cca176cdc1 -->
+
+Go is quick to learn and easy to read, even when someone else wrote the code.
+
+Go's design idea is simplicity bought on purpose. It accepts less expressiveness than larger languages in exchange for code of a manageable size, very fast building of programs, and one fixed formatting style that everybody uses. The subject index puts the concurrency point just as plainly: in Go you write blocking code and it scales anyway, because many tasks can run at the same time without splitting every library into separate waiting and non-waiting versions.
+
+That shape suits network services, command-line tools and infrastructure software, where deployment has to stay simple and many connections have to be handled at the same time. It is deliberately not a language for heavy generic abstraction, graphical applications, or rich domain models built on inheritance. Lesson 01 names the deliberate omissions in full: no exceptions, with errors returned as ordinary values instead, and no inheritance, with composition and interfaces instead.
+
 ## Think of it like this
 <!-- bite: c028b51b-66d8-449e-af7d-32699d5ac4d4 -->
 
 Think of one small workbench where every tool is laid out in the same place, in every workshop, every time. You do not wander looking for the familiar tool, and you do not argue about where things belong. A good part of Go is the same bet: keep the language small and the habits fixed, so code written by a stranger is still easy to find your way around at three in the morning.
 
 The analogy stops at doing many things at once. A workbench does not run several jobs at the same time, and it cannot explain Go's way of handling waiting and concurrent work. That is a later part of the route, not something a picture on a bench can carry.
-
-## What Go is
-<!-- bite: 618da38c-43e0-4b92-bc60-99cca176cdc1 -->
-
-Go's design idea is simplicity bought on purpose. It accepts less expressiveness than larger languages in exchange for code of a manageable size, very fast building of programs, and one fixed formatting style that everybody uses. The subject index puts the concurrency point just as plainly: in Go you write blocking code and it scales anyway, because many tasks can run at the same time without splitting every library into separate waiting and non-waiting versions.
-
-That shape suits network services, command-line tools and infrastructure software, where deployment has to stay simple and many connections have to be handled at the same time. It is deliberately not a language for heavy generic abstraction, graphical applications, or rich domain models built on inheritance. Lesson 01 names the deliberate omissions in full: no exceptions, with errors returned as ordinary values instead, and no inheritance, with composition and interfaces instead.
 
 ## What you'll learn in this subject
 <!-- bite: 509a0cff-1885-48ff-8302-82d9882eb7e1 -->

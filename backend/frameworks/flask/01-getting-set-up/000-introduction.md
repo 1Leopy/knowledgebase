@@ -6,21 +6,30 @@ id: f14ce5c2-d51d-48c0-9c71-cfce7e4d49c4
 
 **Flask is a small Python web framework that gives you routing and very little else.**
 
-You add a database, validation, and structure yourself, usually through packages. That makes Flask easy to start with, and it grows in whatever direction you push it.
-
-This subject builds one app, step by step: the Mama Put API in Python. This introduction is the map before the installing lesson. It says what Flask is for, what you will build, and how the subject is laid out. Nothing is installed or run here.
-
 ## Before you start
 <!-- bite: 22dfa82d-d2a0-4e91-9221-26872c0dd72f -->
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Python well yet; each lesson explains the Python it uses, and [[languages/06-python/01-why-python-and-the-toolchain|Why Python, and the Toolchain]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-After this introduction you will be able to:
-
 1. Say what Flask is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Python, from a first server to a production system.
 4. Say what to have ready before the installing lesson: a terminal you can use, and an idea of what that lesson will set up for you. It works with Python 3.11 or newer.
+
+## What Flask is
+<!-- bite: aa7841c8-f69f-4d6b-8266-6a8e6d85791a -->
+
+You add a database, validation, and structure yourself, usually through packages. That makes Flask easy to start with, and it grows in whatever direction you push it.
+
+This subject builds one app, step by step: the Mama Put API in Python.
+
+Flask exists to do one job well: matching a request to the function that answers it. You write a function for an address, and Flask works out which function answers each request. How input is checked, how the code is organised, and how the pieces are wired together are choices you make and build yourself.
+
+Flask does not come with Python. It is a package you add to your project, which is why the installing lesson only sets up Python and makes the empty project. Your first Flask server lesson is where Flask itself is added and the first server is written.
+
+Its concurrency model is WSGI and blocking: one request per worker thread or process. That is the honest starting point for scaling and deploying a Flask app in this subject, and later lessons in the route deal with running many copies of the app.
+
+People choose Flask for server-rendered pages and small services, where its strongest remaining case sits. For a brand-new JSON API, the subject index says FastAPI usually wins. The subject still builds the full Mama Put API in Flask, so you can see exactly what the minimalist trade costs and buys at every step.
 
 ## Think of it like this
 <!-- bite: 63689a7f-d6e7-42d6-919c-91e70ea036bb -->
@@ -30,17 +39,6 @@ Picture a small roadside table with signposts. Each signpost says which address 
 Everything else at the table is yours to bring. Your own notebooks for keeping records, your own way of checking an order form before you act on it, and your own helpers for anything the signposts do not cover. This subject adds those things one at a time, usually by adding a package.
 
 The picture stops working where requests stop being simple. Signposts do not wait for a supplier, keep the books, or decide what to do when two customers want the last plate. Those are the database, validation, and business-rule jobs that this subject builds for you on top of Flask’s routing.
-
-## What Flask is
-<!-- bite: aa7841c8-f69f-4d6b-8266-6a8e6d85791a -->
-
-Flask exists to do one job well: matching a request to the function that answers it. You write a function for an address, and Flask works out which function answers each request. How input is checked, how the code is organised, and how the pieces are wired together are choices you make and build yourself.
-
-Flask does not come with Python. It is a package you add to your project, which is why the installing lesson only sets up Python and makes the empty project. Your first Flask server lesson is where Flask itself is added and the first server is written.
-
-Its concurrency model is WSGI and blocking: one request per worker thread or process. That is the honest starting point for scaling and deploying a Flask app in this subject, and later lessons in the route deal with running many copies of the app.
-
-People choose Flask for server-rendered pages and small services, where its strongest remaining case sits. For a brand-new JSON API, the subject index says FastAPI usually wins. The subject still builds the full Mama Put API in Flask, so you can see exactly what the minimalist trade costs and buys at every step.
 
 ## What you will learn in this subject
 <!-- bite: 879aacf9-7e3f-4214-a42d-f12b332f06a6 -->

@@ -4,18 +4,23 @@ id: a1456fc9-54de-4164-90c2-6fa8467bf615
 
 # Introduction to GPU and Parallel Computing
 
-A graphics processing unit is a processor built to do thousands of simple calculations at the same time, and parallel computing is splitting work so many processors can do it at once.
+**A graphics processing unit is a processor built to do thousands of simple calculations at the same time, and parallel computing is splitting work so many processors can do it at once.**
 
 ## Before you start
 <!-- bite: 7c9fd3f6-b459-40e8-a58a-6198f54544ed -->
 
-Solid programming is the starting point the index asks for, together with [[computer-architecture/index|Computer Architecture]], especially [[computer-architecture/09-the-memory-hierarchy|the memory hierarchy]]. The notes should be read in order: the first two are the ideas, the next three write and tune code, the sixth diagnoses speed, and the seventh uses many such processors together. Later work expects access to a graphics processing unit; this introduction itself needs none.
-
-After this introduction you will be able to:
+Solid programming is the starting point the index asks for, together with [[computer-architecture/index|Computer Architecture]], especially [[computer-architecture/09-the-memory-hierarchy|the memory hierarchy]]. The notes should be read in order: the first two are the ideas, the next three write and tune code, the sixth diagnoses speed, and the seventh uses many such processors together.
 
 1. say, in your own words, why splitting work became the main way to get more speed;
 2. explain why fast parallel work is not automatic, without mistaking this page for a lesson in the idea;
 3. name the seven lessons in the route and the practice material the index lists after them.
+
+## What graphics processing units and parallel computing are
+<!-- bite: dc95fa06-e970-40ac-b8c7-71147008b93b -->
+
+The index contrasts an ordinary processor, with a few clever cores each working through one task quickly, with a graphics processing unit, which has thousands of simpler ones. It was built to draw graphics, where millions of pixels each need the same small calculation; training artificial intelligence models turned out to be the same kind of work, vast amounts of identical arithmetic, which is why these processors now power almost all of that training.
+
+Getting speed from one is not automatic. Much of the time the bottleneck is moving data to and from memory, not calculating.
 
 ## Think of it like this
 <!-- bite: 150c1043-cb57-4aa6-b35d-d2753b0d9264 -->
@@ -23,13 +28,6 @@ After this introduction you will be able to:
 Think of preparing food for a large gathering. One skilled cook can only chop so fast, however talented. A room full of helpers can each prepare one vegetable in parallel, and the meal arrives far sooner, provided everyone has ingredients, clear instructions and somewhere to put the finished work.
 
 **Where the analogy stops working.** Helpers can each do a different task and improvise; parallel processors mostly do the same small calculation on many pieces of data, must be fed data in the order they can use, and gain nothing from the part of a job that must stay sequential. Moving data to and from the workers can cost more than the work itself.
-
-## What graphics processing units and parallel computing are
-<!-- bite: dc95fa06-e970-40ac-b8c7-71147008b93b -->
-
-The index contrasts an ordinary processor, with a few clever cores each working through one task quickly, with a graphics processing unit, which has thousands of simpler ones. It was built to draw graphics, where millions of pixels each need the same small calculation; training artificial intelligence models turned out to be the same kind of work, vast amounts of identical arithmetic, which is why these processors now power almost all of that training.
-
-Getting speed from one is not automatic. Much of the time the bottleneck is moving data to and from memory, not calculating. This introduction is orientation only: it does not teach why parallelism arose, which is the first lesson, and it only maps the route.
 
 ## What you'll learn in this subject
 <!-- bite: 3ff07e82-3946-4391-bd9d-12fe5abbaab4 -->

@@ -4,32 +4,21 @@ id: 6aed79fb-2326-4fda-b0f4-205e8360a6cf
 
 # Introduction to libmicrohttpd
 
-libmicrohttpd is a small GNU library that adds an HTTP server to a C program, calling one callback you provide for every request.
+**libmicrohttpd is a small GNU library that adds an HTTP server to a C program, calling one callback you provide for every request.**
 
 ## Before you start
 <!-- bite: 15cf0fa7-0de5-4bdd-af06-fac3b44c77ab -->
 
-This subject lives in C: the index links [[languages/04-c/index|the C course]]. Read this introduction from that course, not instead of it. Nothing needs installing to read it.
+This subject lives in C: the index links [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked. Until then, this lesson is the map.
+Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 
-One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely. A warning for later, not a gate for this introduction.
-
-After this introduction you will be able to:
+One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
 
 1. Say in your own words what libmicrohttpd is and how a request reaches your code.
 2. Explain when its smallness is the attraction.
 3. Distinguish it from the fuller framework built on top of it.
 4. Describe the planned route, and name the next step, 001.
-
-## Think of it like this
-<!-- bite: daeae211-7bab-4866-9774-3f67855382ae -->
-
-Think of a workshop that already runs well — benches busy, tools in order — and now needs to take orders from the street. libmicrohttpd is a small serving hatch cut into the wall: one opening, one bell, and a single person whose job is to step to the hatch whenever the bell rings. You do not rebuild the workshop around the hatch; the workshop carries on, and the hatch simply calls you over when someone arrives.
-
-That person is the callback: one callback from you, called for every request. Everything else is still yours to handle.
-
-Where the analogy stops: a hatch does not sort orders or keep a ledger. The library adds the HTTP server; routing and JSON handling are what a fuller framework adds on top. Knowing where the hatch's job ends is the point.
 
 ## What libmicrohttpd is
 <!-- bite: ab225502-4f9d-4f01-8254-b0de29279d7b -->
@@ -39,6 +28,15 @@ The subject index calls libmicrohttpd a small GNU library that adds an HTTP serv
 Why does something so small exist? For the existing program: it is the usual choice when a program already running needs a web interface, because it fits inside the event loop you already have. No rebuild — add the hatch and answer the bell.
 
 When is it chosen? When the program is already there, in C and running its own loop, and needs a web face without a rebuild. Ulfius shows the other direction: fuller, built on this library, adding routes, JSON and a middleware-style chain. Small and added-on, versus full and on top — that contrast places libmicrohttpd.
+
+## Think of it like this
+<!-- bite: daeae211-7bab-4866-9774-3f67855382ae -->
+
+Think of a workshop that already runs well — benches busy, tools in order — and now needs to take orders from the street. libmicrohttpd is a small serving hatch cut into the wall: one opening, one bell, and a single person whose job is to step to the hatch whenever the bell rings. You do not rebuild the workshop around the hatch; the workshop carries on, and the hatch simply calls you over when someone arrives.
+
+That person is the callback: one callback from you, called for every request. Everything else is still yours to handle.
+
+Where the analogy stops: a hatch does not sort orders or keep a ledger. The library adds the HTTP server; routing and JSON handling are what a fuller framework adds on top. Knowing where the hatch's job ends is the point.
 
 ## What you'll learn in this subject
 <!-- bite: 99429ca4-def8-4a9b-8c36-0ed8f4843864 -->

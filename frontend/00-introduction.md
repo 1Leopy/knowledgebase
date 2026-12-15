@@ -4,19 +4,26 @@ id: 17e8f055-f860-44db-b189-35b7386bb4ef
 
 # Introduction to Frontend
 
-The frontend is the part of an app you see and touch: the screens, buttons, text and pictures, and everything that happens when you click or type. On a website, it is what your browser shows you, built from three languages every browser understands. This introduction builds no page and installs nothing. It puts you on the map before the first core lesson, and it keeps this core subject apart from the framework subjects beneath it.
+**The frontend is the part of an app you see and touch: the screens, buttons, text and pictures, and everything that happens when you click or type.**
 
 ## Before you start
 <!-- bite: 11a81053-a154-4ccd-84a8-b765a539af63 -->
 
 No earlier frontend work is assumed. Basic programming helps for the part that makes a page respond, so [[programming-fundamentals/index|Programming Fundamentals]] is a useful companion, but the first core lesson does not require it. If you have never built a web page, this subject starts there.
 
-After this introduction you will be able to:
-
 - say what a frontend is, in your own words;
 - name the three languages underneath every page;
 - name the parts of the core route in order;
 - say that framework subjects exist beneath the core, with introductions of their own.
+
+## What a frontend is
+<!-- bite: 336384d0-c063-449c-9262-37e0daeec499 -->
+
+On a website, it is what your browser shows you, built from three languages every browser understands.
+
+A frontend is the part of an app that runs in the user's browser and meets the user directly. HTML describes what is on the page, CSS describes how it looks, and JavaScript makes it respond to clicks, typing and scrolling, and fetches new information without reloading the page. For anything it cannot do alone, such as logging you in or saving an order, the frontend talks to a backend.
+
+Frontend work is harder than it looks because your code runs on someone else's device, on a cheap phone or a fast laptop, over a strong or weak connection, for a user who may be in a hurry or using a screen reader. This core subject teaches the ideas that are true whichever tool you use. Beneath it sit seven framework subjects, covering React, Next.js, styling tools, content editing, animation and 3D graphics in the browser. Each has its own introduction. This one routes only the core above them and does not repeat those introductions.
 
 ## Think of it like this
 <!-- bite: be350eef-17fe-4671-a84b-58d07ea1b784 -->
@@ -24,13 +31,6 @@ After this introduction you will be able to:
 Think of a shopfront inside a market hall. The shelves, signs and counter are what is there. The paint, lighting and layout decide how it looks. The assistants who answer, fetch and carry things out are what happens when you ask. A shop needs all three, and a web page does too: structure, look and response.
 
 **Where the analogy stops working:** shelves in a shop stay where you put them, while a page can rearrange itself in front of you. Press a button and the structure can change without reloading anything. That moving part is also why this subject spends so much time on the information a page keeps track of.
-
-## What a frontend is
-<!-- bite: 336384d0-c063-449c-9262-37e0daeec499 -->
-
-A frontend is the part of an app that runs in the user's browser and meets the user directly. HTML describes what is on the page, CSS describes how it looks, and JavaScript makes it respond to clicks, typing and scrolling, and fetches new information without reloading the page. For anything it cannot do alone, such as logging you in or saving an order, the frontend talks to a backend.
-
-Frontend work is harder than it looks because your code runs on someone else's device, on a cheap phone or a fast laptop, over a strong or weak connection, for a user who may be in a hurry or using a screen reader. This core subject teaches the ideas that are true whichever tool you use. Beneath it sit seven framework subjects, covering React, Next.js, styling tools, content editing, animation and 3D graphics in the browser. Each has its own introduction. This one routes only the core above them and does not repeat those introductions.
 
 ## What you'll learn in this subject
 <!-- bite: 7651b3f5-c24e-4cb1-bf6f-5e56f0341850 -->

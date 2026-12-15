@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `charts.py`, which saves two pictures to `plots/`: Mama Put's weekday bar chart, and three views side by side (the trend, the spread of her days, and temperature against plates).
 
-## Where we stopped
-<!-- bite: 129fc594-d095-46c9-bfa4-3f8cf3613099 -->
-
-`pandas_prices.py` joined in the 2025 price, worked out the real takings and found her best days. Across the pandas lessons you've printed a lot of tables. In this lesson those same numbers become charts.
-
 ## What data visualisation is
 <!-- bite: cef4b3bb-c4cc-41e5-be68-aec3a0575611 -->
 
@@ -39,6 +34,11 @@ Mama Put pins her charts on a noticeboard behind the counter. The board itself i
 To change a chart, you go to that chart and write on it: a title on this one, a label on that one. You don't shout at the whole board.
 
 **Where the picture stops working.** On a real board, "axes" would mean the two lines along the edges of a chart. In matplotlib, an Axes (with the s, even for one) means the **whole chart**. The two edge lines are called the x axis and the y axis. Yes, it's confusing. Everybody gets it wrong once.
+
+## Where we stopped
+<!-- bite: 129fc594-d095-46c9-bfa4-3f8cf3613099 -->
+
+`pandas_prices.py` joined in the 2025 price, worked out the real takings and found her best days. Across the pandas lessons you've printed a lot of tables. In this lesson those same numbers become charts.
 
 ## Terms used in matplotlib
 <!-- bite: 6d421b79-03f2-4964-b4bc-0fdc1c8ff2c0 -->

@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `eda.py`, which saves one picture of four charts to `plots/eda.png` and prints how strongly each column moves with plates sold. The heat question gets its answer.
 
-## Where we stopped
-<!-- bite: 31687428-b72b-4e8e-9393-237a043bdfe5 -->
-
-`charts.py` draws Mama Put's weekday bars, her trend, the spread of her days and a two-coloured scatter, each set up by hand in matplotlib. The scatter showed hot days selling more, but the hot days were also the dry days.
-
 ## What seaborn and the EDA loop are
 <!-- bite: 3c92c33d-4b1d-415c-bafb-f934cad7606c -->
 
@@ -39,6 +34,11 @@ Before Mama Put buys a new stall, she visits the street at different times. Morn
 The EDA loop is those visits, for a dataset. Each chart is a different time of day: the shape of one column, the groups, two columns together, everything against everything. seaborn makes each visit quick.
 
 **Where the picture stops working.** She can ask the shopkeepers *why* the street is quiet. A chart can show that two things move together, but never why. That's the most important limit in this lesson, and the heatmap below shows it.
+
+## Where we stopped
+<!-- bite: 31687428-b72b-4e8e-9393-237a043bdfe5 -->
+
+`charts.py` draws Mama Put's weekday bars, her trend, the spread of her days and a two-coloured scatter, each set up by hand in matplotlib. The scatter showed hot days selling more, but the hot days were also the dry days.
 
 ## Terms used in this lesson
 <!-- bite: edab4292-daf9-47a9-92ed-ce522e3edd33 -->

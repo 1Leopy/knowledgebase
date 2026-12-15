@@ -4,30 +4,19 @@ id: fb2254b6-8525-4497-bd9e-6d7bdfcbaedc
 
 # Introduction to Node.js
 
-Node.js is the program that runs JavaScript outside the browser, and it can be a web server on its own, with no framework at all.
+**Node.js is the program that runs JavaScript outside the browser, and it can be a web server on its own, with no framework at all.**
 
 ## Before you start
 <!-- bite: a8e3c143-f01c-4758-91bb-3ecb0413dad8 -->
 
-Node.js is the ground floor here: the program everything else runs on. Nothing needs installing to read this introduction; lesson 001, still to write, will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
+Node.js is the ground floor here: the program everything else runs on.
 
 Carry in two index facts: Node.js has a built-in http module, so a server needs nothing else installed; and the bigger JavaScript frameworks sit on top of it, so what you learn here stays true in them.
-
-After this introduction you will be able to:
 
 1. Say in your own words what Node.js is and why it can double as a web server.
 2. Place the built-in http module and the frameworks on it in one picture.
 3. Describe the planned route, and tell which of it is still to write.
 4. Name the next step, 001, and what it will cover when written.
-
-## Think of it like this
-<!-- bite: 672da343-46ca-401f-9880-d8d6c75848b6 -->
-
-Think of Node.js as the electricity supply a whole street depends on. One supply runs into every house, and each house wires it into lamps, heaters and kitchens of its own design. Express and NestJS, the frameworks built on Node.js, are two houses on that supply: different fittings, same current underneath.
-
-That is why this subject comes first, before any framework subject. Learn how the supply behaves — one thread running your JavaScript, waiting handed off to be woken when the answer arrives — and the houses make sense afterwards.
-
-Where the analogy stops: a supply does not decide what you plug in. Below every framework is the built-in http module, and many plain Node.js servers never grow a framework. Same current; the wiring is your choice.
 
 ## What Node.js is
 <!-- bite: be2cd630-bf15-43cf-857e-4093645935e4 -->
@@ -37,6 +26,15 @@ The subject index defines Node.js plainly: the program that runs JavaScript outs
 Why does it exist in that form? Because JavaScript outside the browser still needs a runtime to execute it, and for backend work that runtime is itself server-shaped: it can sit listening for requests from the moment it starts. No framework is required to begin, which is what makes this subject the foundation under the framework subjects beside it.
 
 Its concurrency model follows: one thread runs your JavaScript; waiting goes to libuv and returns as callbacks — hence async APIs everywhere, and never block the event loop. Node.js is chosen when the backend is JavaScript, when you want a server with no framework in the way, and whenever a subject builds on it: Express and NestJS both do, so what you learn here is true in both.
+
+## Think of it like this
+<!-- bite: 672da343-46ca-401f-9880-d8d6c75848b6 -->
+
+Think of Node.js as the electricity supply a whole street depends on. One supply runs into every house, and each house wires it into lamps, heaters and kitchens of its own design. Express and NestJS, the frameworks built on Node.js, are two houses on that supply: different fittings, same current underneath.
+
+That is why this subject comes first, before any framework subject. Learn how the supply behaves — one thread running your JavaScript, waiting handed off to be woken when the answer arrives — and the houses make sense afterwards.
+
+Where the analogy stops: a supply does not decide what you plug in. Below every framework is the built-in http module, and many plain Node.js servers never grow a framework. Same current; the wiring is your choice.
 
 ## What you'll learn in this subject
 <!-- bite: c220f398-238b-49a1-b2ff-60ec58250e4d -->

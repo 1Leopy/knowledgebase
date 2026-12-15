@@ -6,8 +6,6 @@ id: 2a5192ae-1a98-481c-a428-8154806552f2
 
 **DynamoDB is Amazon's key-value and document database, reached over an API instead of a SQL connection, where every table is designed around named keys and the queries you must answer.**
 
-This subject is the DynamoDB side of the databases subject. This opening lesson installs and runs nothing and claims no live behaviour from the real service.
-
 ## Before you start
 <!-- bite: 66d090b9-3a08-4a56-801a-3ced627a095a -->
 
@@ -17,14 +15,21 @@ Before lesson 01, you will need:
 - Docker, so the stand-in can run in a container instead of being installed as a system service;
 - the theory counterparts first: [[databases/00-what-a-database-is|00 — What a Database Is]] explains why a database beats loose files, and [[databases/15-nosql-models|15 — NoSQL Models]] owns the key-value idea, exact key in and value out. This subject teaches what DynamoDB does with that idea, and links back instead of repeating the survey.
 
-You do not need an AWS account for any lesson in this subject. Lesson 01 teaches only the local endpoint, and this introduction asks you to ready nothing beyond the terminal and Docker above.
-
-After this introduction you will be able to:
+You do not need an AWS account for any lesson in this subject.
 
 1. say what DynamoDB is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What DynamoDB is
+<!-- bite: f936257d-f574-44b0-a369-135005da6341 -->
+
+This subject is the DynamoDB side of the databases subject.
+
+DynamoDB exists as a managed key-value and document database, reached over an API rather than a SQL connection. In this vault every engine subject builds the same project, the data layer for Mama Put, so DynamoDB's job here is that business held as items in one designed table, rehearsed against its laptop stand-in.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the key-value idea. This subject is narrower: it teaches what DynamoDB specifically does with that idea. Reach for DynamoDB when you already know the questions your tables must answer, can name the keys for them, and want the service to carry the scaling. Reach for a relational engine instead when the questions are still open-ended and join many kinds of record freely, which is the shape the relational subjects assume. This subject is written-not-run against the local stand-in, so it claims no live behaviour from the real service.
 
 ## Think of it like this
 <!-- bite: 88355292-c7fd-48e1-9ef4-b4cba09ecfd8 -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture a wall of labelled pigeonholes behind the Mama Put counter. Staff decide in advance what goes in each hole — one for a customer's orders, one for a dish, one for a payment — and label every hole with the key needed to find it again. Ask for something the labels were designed for and it is in hand at once. Ask for something nobody planned a label for, and someone has to pull shelves down and read every slip.
 
 **Where the analogy stops working:** pigeonholes do not charge by the handful, spread across a huge building, or refuse a badly labelled request. DynamoDB makes an unplanned question expensive, so this subject designs keys from the questions first.
-
-## What DynamoDB is
-<!-- bite: f936257d-f574-44b0-a369-135005da6341 -->
-
-DynamoDB exists as a managed key-value and document database, reached over an API rather than a SQL connection. In this vault every engine subject builds the same project, the data layer for Mama Put, so DynamoDB's job here is that business held as items in one designed table, rehearsed against its laptop stand-in.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the key-value idea. This subject is narrower: it teaches what DynamoDB specifically does with that idea. Reach for DynamoDB when you already know the questions your tables must answer, can name the keys for them, and want the service to carry the scaling. Reach for a relational engine instead when the questions are still open-ended and join many kinds of record freely, which is the shape the relational subjects assume. This subject is written-not-run against the local stand-in, so it claims no live behaviour from the real service.
 
 ## What you'll learn in this subject
 <!-- bite: ae6e2c90-c6ed-48d9-8992-c38605d6529a -->

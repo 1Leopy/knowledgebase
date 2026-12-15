@@ -17,11 +17,6 @@ After this lesson you will be able to:
 - build `X` and `y` from a DataFrame and train a scikit-learn model on them;
 - read the numbers a model learned, and use them to predict a new day by hand and by code.
 
-## Where we stopped
-<!-- bite: 0d2c6f6a-1bfa-4e6f-a0c1-7204d737014e -->
-
-The project has two years of sales in `data/mama_put_sales.csv`, and `explore.py` showed the hidden rule's parts in a chart: payday up, weekends up, rain down, slow growth. By grouping, we found that rain costs about 16 plates. In this lesson a model finds **all** the parts of the rule at once, and predicts a day it has never seen.
-
 ## What scikit-learn is
 <!-- bite: e57171fe-18aa-4c4e-83c8-2e263eb81d64 -->
 
@@ -38,6 +33,11 @@ The next evening she asks: "Tomorrow is Saturday and the radio says rain. How ma
 
 **Where the picture stops working.** Chidi might remember a special day ("the wedding in March!"). A scikit-learn model only keeps the few numbers its method allows. A linear regression keeps one number per feature, and nothing else about any single day.
 
+## Where we stopped
+<!-- bite: 0d2c6f6a-1bfa-4e6f-a0c1-7204d737014e -->
+
+The project has two years of sales in `data/mama_put_sales.csv`, and `explore.py` showed the hidden rule's parts in a chart: payday up, weekends up, rain down, slow growth. By grouping, we found that rain costs about 16 plates. In this lesson a model finds **all** the parts of the rule at once, and predicts a day it has never seen.
+
 ## Terms used in scikit-learn
 <!-- bite: 0b2ac7d4-1335-493c-82ee-a47251d64280 -->
 
@@ -48,6 +48,7 @@ These words show up in every scikit-learn program. Each comes with what it looks
 3. **Method**: This is an action an object can do, written with a dot and brackets: `model.fit(...)`.
 4. **Attribute**: This is a value stored inside an object, written with a dot and no brackets: `model.coef_`.
 5. **Estimator**: This is scikit-learn's word for any object that learns from data, that is, anything with a `fit` method. Every model is an estimator.
+
 ## Terms used in scikit-learn: X, y and the learned numbers
 <!-- bite: 6c2c3f12-0a6f-439c-aab3-65bd8b184a8f -->
 

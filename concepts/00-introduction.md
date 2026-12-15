@@ -4,19 +4,26 @@ id: c1acea0d-91e1-470a-9336-4f572674318e
 
 # Introduction to Concepts
 
-Concepts are the habits and ideas that make code easy to read, test and change, whatever you are building and whichever language you use. Code that merely works today is not the finish line, because someone, often you in six months, will have to read it, fix it and add to it. This introduction installs nothing and teaches no habit yet. It puts you on the map before the first lesson.
+**Concepts are the habits and ideas that make code easy to read, test and change, whatever you are building and whichever language you use.**
 
 ## Before you start
 <!-- bite: 0b5ba6a7-b5fb-480b-8cb8-5faa32d127e9 -->
 
 You should be able to write small programs first. [[programming-fundamentals/index|Programming Fundamentals]] is that starting point. You do not need a design pattern before you start, because this subject teaches best practices first and patterns after them.
 
-After this introduction you will be able to:
-
 - say what this subject is for, in your own words;
 - name the best-practices group and the design-patterns group;
 - say why best practices come before patterns;
 - know what kind of outcome to expect from the subject.
+
+## What concepts are
+<!-- bite: 93e17033-4246-4aea-b646-7d7857dca215 -->
+
+Code that merely works today is not the finish line, because someone, often you in six months, will have to read it, fix it and add to it.
+
+These are the habits and ideas that experienced developers use so that code stays readable and changeable. One group teaches best practices: writing clear code, testing it, shaping a proposed change so a teammate can review it, writing documentation that lasts, and keeping parts of a program from depending too much on each other's insides. The other group teaches design patterns, which are proven designs for problems that come up again and again, grouped by the kind of problem they solve.
+
+Some lessons in this subject are folder lessons, with their material kept together in one folder. The reading order is what matters, not the shape of the file. Read best practices before design patterns: they are simpler, and the patterns build on them.
 
 ## Think of it like this
 <!-- bite: 41ea53e8-70a8-4a8a-b5df-21821a993fef -->
@@ -24,13 +31,6 @@ After this introduction you will be able to:
 Think of a shared workshop where tools are cleaned, labelled and put back in the same place after every use. The next person can find what they need fast, see at once what is missing, and add their own work without tripping over yours. The habits are boring on their own. Together they are what makes the workshop usable by more than one person.
 
 **Where the analogy stops working:** a workshop mostly stays the same, while code changes under you as requirements move. Tidying is therefore not a one-off chore here. A proven design is also not a rule to apply everywhere: using one where the problem it solves is not actually in front of you is its own kind of mess.
-
-## What concepts are
-<!-- bite: 93e17033-4246-4aea-b646-7d7857dca215 -->
-
-These are the habits and ideas that experienced developers use so that code stays readable and changeable. One group teaches best practices: writing clear code, testing it, shaping a proposed change so a teammate can review it, writing documentation that lasts, and keeping parts of a program from depending too much on each other's insides. The other group teaches design patterns, which are proven designs for problems that come up again and again, grouped by the kind of problem they solve.
-
-Some lessons in this subject are folder lessons, with their material kept together in one folder. The reading order is what matters, not the shape of the file. Read best practices before design patterns: they are simpler, and the patterns build on them.
 
 ## What you'll learn in this subject
 <!-- bite: efd57750-969e-469b-a751-d06398806a13 -->

@@ -6,21 +6,28 @@ id: e37d3396-621c-4f4e-812e-3eed54a13eb9
 
 **NestJS is a TypeScript framework for building backends on Node.js, and it decides a lot for you.**
 
-It comes with modules, decorators, and a container that wires your classes together. The controller, service, and repository layers that Express leaves to you are built in as convention.
-
-This introduction is the map before the project setup lesson. It says what NestJS is for, what this subject plans to build, and how the subject is laid out. Nothing is installed or run here.
-
 ## Before you start
 <!-- bite: 87be08f3-2e9a-4171-901c-032d03c27af2 -->
 
-The project setup lesson that follows this introduction states no reading prerequisites. It is written as a sequence to follow from a terminal, written from experience building a real project, and made to be started on every new project. In that sequence you choose npm or pnpm, and stay consistent with your team.
-
-After this introduction you will be able to:
+In that sequence you choose npm or pnpm, and stay consistent with your team.
 
 1. Say what NestJS is for, in your own words.
 2. Name the planned route through sections 01 to 08, and say what each section covers.
 3. Say what this subject plans to build: the Mama Put API in NestJS, a food-ordering backend from a first project to production.
 4. Say what to have ready before the project setup lesson: a terminal you can work from, and a choice between npm and pnpm ready to make.
+
+## What NestJS is
+<!-- bite: 243a8971-ac33-4be2-9585-0fe372257521 -->
+
+NestJS comes with modules, decorators, and a container that wires your classes together. The controller, service, and repository layers that Express leaves to you are built in as convention.
+
+NestJS exists for teams who would rather have the structure decided than invent it. Express gives you a router and leaves structure, validation, and wiring to you. NestJS builds the controller, service, and repository layers in as convention, with modules, decorators, and a container that wires your classes together. The subject index calls it Angular’s architecture for the backend: modules, providers, and decorator-based dependency injection.
+
+It still runs on Node.js, and underneath it runs on Express, or Fastify, so the Node.js runtime rules all still apply. The framework adds the explicit request pipeline on top: middleware, then guards, then interceptors, then pipes, then the handler, with exception filters shaping errors.
+
+People choose NestJS when many people touch the code and a shared structure pays for itself. The cost is working inside the container’s opinions, with problems like circular dependencies surfaced as design problems.
+
+One honest note: the project setup lesson is a short reference sequence, not yet a full lesson, and the index marks many later stops still to write. The route below is the plan, from its lesson titles.
 
 ## Think of it like this
 <!-- bite: 01c46944-5934-4572-a9d1-e3559d1bf93c -->
@@ -30,17 +37,6 @@ Think of a franchised restaurant. The stations are fixed, the uniforms are fixed
 That is the picture of NestJS. Modules group a feature, controllers receive requests, services hold the rules, and a container wires the classes together. Everyone, including a new starter, finds the same layout in every feature.
 
 The picture stops at the recipes. A franchise manual does not cook the meal, and NestJS does not write your business rules or data model. It decides how pieces are arranged and wired. What each piece does is still your code.
-
-## What NestJS is
-<!-- bite: 243a8971-ac33-4be2-9585-0fe372257521 -->
-
-NestJS exists for teams who would rather have the structure decided than invent it. Express gives you a router and leaves structure, validation, and wiring to you. NestJS builds the controller, service, and repository layers in as convention, with modules, decorators, and a container that wires your classes together. The subject index calls it Angular’s architecture for the backend: modules, providers, and decorator-based dependency injection.
-
-It still runs on Node.js, and underneath it runs on Express, or Fastify, so the Node.js runtime rules all still apply. The framework adds the explicit request pipeline on top: middleware, then guards, then interceptors, then pipes, then the handler, with exception filters shaping errors.
-
-People choose NestJS when many people touch the code and a shared structure pays for itself. The cost is working inside the container’s opinions, with problems like circular dependencies surfaced as design problems.
-
-One honest note: the project setup lesson is a short reference sequence, not yet a full lesson, and the index marks many later stops still to write. The route below is the plan, from its lesson titles. Where a stop is still to write, this introduction claims nothing beyond its title.
 
 ## What you will learn in this subject
 <!-- bite: fb6a38c8-4a7b-465d-9588-a84a793ea6f0 -->

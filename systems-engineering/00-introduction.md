@@ -4,27 +4,18 @@ id: dfadaa96-eeb4-4dc9-87ed-a6ce5ab735db
 
 # Introduction to Systems Engineering
 
-Systems engineering is making a large, complicated thing work as a whole when many teams build its parts and nobody understands every part alone.
+**Systems engineering is making a large, complicated thing work as a whole when many teams build its parts and nobody understands every part alone.**
 
 ## Before you start
 <!-- bite: c1ef0dd8-cd10-4991-ac5e-b353c612f0e8 -->
 
 No special background is needed, according to the index, though some experience building software or hardware helps everything click. There is no mathematics prerequisite to refresh first; the subject is mainly about clear language, requirements, interfaces and honest checking.
 
-After this introduction you will be able to:
-
 1. say what systems engineering is for, in one plain sentence;
 2. explain why a system can fail even when every part passes its own test;
 3. name the broad order of the route from framing a need to handling risk.
 
 Study route: read in order. Some planned notes are marked coming soon in the index; do not treat the route list as proof that every stop is written.
-
-## Think of it like this
-<!-- bite: ed0b2330-e762-4059-aa8f-a8abe4e3e9cf -->
-
-Think of a large building project with separate teams for structure, power, plumbing and lifts. Each team can finish its own work correctly, yet the finished building can still fail people: the lift shaft was not left where the lift team expected, or the power room cannot be reached for maintenance. Somebody has to own the joins between the teams, not just the work inside each team.
-
-**Where the analogy stops working.** A building mostly stands still once finished. Many systems keep changing, being operated, upgraded and repaired for years, and their failures often appear only in use, under load, or when two changes meet. That is why this subject follows a system through its whole life, not only to the day it is handed over.
 
 ## What systems engineering is
 <!-- bite: 592179d5-22be-40b6-b953-938b634a3793 -->
@@ -33,10 +24,17 @@ Systems engineering exists because failures often live between the parts. One te
 
 It began in aerospace and defence, where nobody can hold a whole aircraft or power grid in one head, but the same problem now appears in software and industry. A system can also have behaviour no single part has — flight, throughput, deadlock or a cascading failure. Because that behaviour belongs to the whole, it cannot be proved by inspecting parts one at a time. Most lifetime cost is also decided early, which is why clear requirements matter most when they feel like mere paperwork.
 
+## Think of it like this
+<!-- bite: ed0b2330-e762-4059-aa8f-a8abe4e3e9cf -->
+
+Think of a large building project with separate teams for structure, power, plumbing and lifts. Each team can finish its own work correctly, yet the finished building can still fail people: the lift shaft was not left where the lift team expected, or the power room cannot be reached for maintenance. Somebody has to own the joins between the teams, not just the work inside each team.
+
+**Where the analogy stops working.** A building mostly stands still once finished. Many systems keep changing, being operated, upgraded and repaired for years, and their failures often appear only in use, under load, or when two changes meet. That is why this subject follows a system through its whole life, not only to the day it is handed over.
+
 ## What you'll learn in this subject
 <!-- bite: b66e9ef3-b9ce-469b-a25a-462e1a462f6b -->
 
-The route should be read in order. The index marks a few planned notes as coming soon, and this introduction does not pretend otherwise.
+The route should be read in order.
 
 - **What systems engineering is** — behaviour no single part has, classic system-level failures, and why early decisions lock in cost.
 - **The postulates of systems analysis** — coming soon in the index: the basic assumptions the analysis starts from.

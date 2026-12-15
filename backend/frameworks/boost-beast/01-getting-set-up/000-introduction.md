@@ -4,7 +4,7 @@ id: 23a26a90-3bd3-4532-9bf3-3415f2bb6acb
 
 # Introduction to Boost.Beast
 
-**Boost.Beast is a C++ library that reads and writes HTTP and WebSocket messages on top of asio. It is a toolkit, not a framework.** This subject builds a backend on that toolkit: orientation here, setup next, then the planned route below. This lesson installs nothing; its job is to say what this subject is about, what you will be learning, and what comes next.
+**Boost.Beast is a C++ library that reads and writes HTTP and WebSocket messages on top of asio. It is a toolkit, not a framework.**
 
 ## Before you start
 <!-- bite: ec1fa83b-0fbb-4893-8481-3020b84ab3ad -->
@@ -16,19 +16,19 @@ You need the host language and a basic backend picture, and no new software for 
 
 After this lesson you will be able to say what Boost.Beast is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson — still a stub, its description taken from the index — will cover the C++ toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
 
-## Think of it like this
-<!-- bite: 52ede5a1-f9d5-4c8d-adaf-e17950246523 -->
-
-Think of buying excellent measuring tools and a sturdy workbench instead of finished furniture. The tools read accurately and the bench holds work steady, but no shelves have been assembled for you. Want shelves? You design and build them on that bench.
-
-The analogy stops at the workshop door. Boost.Beast is software for messages, not physical tools, and the shelves are program parts such as routing. It only carries the index's distinction: a toolkit for the lower layer, framework parts left to you.
-
 ## What Boost.Beast is
 <!-- bite: a7b993b9-5ab4-43c9-92f8-8ef532bfe363 -->
 
 The index is careful: Boost.Beast has no routing, middleware or JSON, so you build those yourself. What you get is a correct, well-tested parser — code that reads incoming messages and checks their shape — and asio's async model. Asio is the networking library it sits on; async means starting work and returning when it finishes, rather than waiting in place.
 
 That lower layer is why, the index says, other frameworks and proxies are built on it. Choosing Boost.Beast means accepting the framework-shaped work as yours, in exchange for working directly with reading and writing messages.
+
+## Think of it like this
+<!-- bite: 52ede5a1-f9d5-4c8d-adaf-e17950246523 -->
+
+Think of buying excellent measuring tools and a sturdy workbench instead of finished furniture. The tools read accurately and the bench holds work steady, but no shelves have been assembled for you. Want shelves? You design and build them on that bench.
+
+The analogy stops at the workshop door. Boost.Beast is software for messages, not physical tools, and the shelves are program parts such as routing. It only carries the index's distinction: a toolkit for the lower layer, framework parts left to you.
 
 ## What you'll learn in this subject
 <!-- bite: fa60f238-7254-4b11-9e00-a9c329025885 -->
@@ -37,7 +37,7 @@ The subject index lays out a planned route, and most stops there are still marke
 
 Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
 
-Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests. That build is the plan the stubs describe — this introduction does not claim it already exists.
+Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests.
 
 ## Check your understanding
 <!-- bite: a1af87bd-b293-49fe-9e62-2b98e32ddfa4 -->

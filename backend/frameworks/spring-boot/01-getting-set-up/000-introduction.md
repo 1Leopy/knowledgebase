@@ -6,21 +6,28 @@ id: 24df1255-88aa-4894-9666-6c80cdf55a2b
 
 **Spring Boot is the framework most Java companies use to build web servers and APIs, and it gives you a lot ready-made.**
 
-That ready-made part is the point: routing, database access, security, and configuration come from defaults, not file-by-file assembly.
-
-This subject builds one app, step by step: the Mama Put API in Java. This introduction is the map before the installing lesson. It says what Spring Boot is for, what you will build, and how the subject is laid out. Nothing is installed or run here.
-
 ## Before you start
 <!-- bite: 54873c76-88b3-482d-9443-d44736bfc8ba -->
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Java well yet; each lesson explains the Java it uses, and [[languages/01-java/01-language/01-fundamentals|Java Fundamentals]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-After this introduction you will be able to:
-
 1. Say what Spring Boot is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Java, from a first route to a production system.
 4. Say what to have ready before the installing lesson: a terminal you can use, and an idea of what that lesson will set up for you. It works with Java 21.
+
+## What Spring Boot is
+<!-- bite: 5c97ffaa-2c54-4759-855d-8e52e64202ae -->
+
+That ready-made part is the point: routing, database access, security, and configuration come from defaults, not file-by-file assembly.
+
+This subject builds one app, step by step: the Mama Put API in Java.
+
+Spring Boot exists because building the same server scaffolding in every Java project is wasted work. It sits on the older Spring Framework and adds the defaults: instead of writing server code, dependency wiring, and configuration file by file, you declare what you need and Boot assembles and starts it. In the installing lesson, that declaration is a single web starter.
+
+Its concurrency model is thread-per-request. Spring’s web layer gives every request its own operating-system thread, which is simple to reason about and expensive at scale. From Java 21, virtual threads turn that into green threads without a code change. These lessons use Java 21, and they work in the Spring Boot 3.5 line, using 3.5.0 as the starting example in the installing lesson.
+
+People choose Spring Boot when they are doing backend work in Java. The subject index calls it the framework most Java companies use for web servers and APIs, and the deepest framework section here. If you are learning Java backends, this is where to start.
 
 ## Think of it like this
 <!-- bite: 98074de1-a5e3-4e1f-9f20-9d9e7bcad43c -->
@@ -30,15 +37,6 @@ Think of a restaurant kitchen handed over by a contractor with the basics alread
 That is the picture of Spring Boot’s defaults. The web server is started for you, your classes are wired together, and Java objects are turned into JSON for the caller, without you writing each of those steps by hand. You declare what you need, and Boot assembles and starts it.
 
 The picture stops where defaults stop being enough. A fitted kitchen does not decide your menu, and Boot does not decide your routes, rules, or data model. The Java underneath also remains, and the installing lesson is mostly about setting it up.
-
-## What Spring Boot is
-<!-- bite: 5c97ffaa-2c54-4759-855d-8e52e64202ae -->
-
-Spring Boot exists because building the same server scaffolding in every Java project is wasted work. It sits on the older Spring Framework and adds the defaults: instead of writing server code, dependency wiring, and configuration file by file, you declare what you need and Boot assembles and starts it. In the installing lesson, that declaration is a single web starter.
-
-Its concurrency model is thread-per-request. Spring’s web layer gives every request its own operating-system thread, which is simple to reason about and expensive at scale. From Java 21, virtual threads turn that into green threads without a code change. These lessons use Java 21, and they work in the Spring Boot 3.5 line, using 3.5.0 as the starting example in the installing lesson. The exact patch the generator offers you is a check that lesson makes with you, not a claim this introduction repeats.
-
-People choose Spring Boot when they are doing backend work in Java. The subject index calls it the framework most Java companies use for web servers and APIs, and the deepest framework section here. If you are learning Java backends, this is where to start.
 
 ## What you will learn in this subject
 <!-- bite: ee9bd1d2-c2f6-4f91-b1f2-c07cf80e13f6 -->

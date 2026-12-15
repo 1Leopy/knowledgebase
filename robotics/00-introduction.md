@@ -4,27 +4,18 @@ id: 3d624e2b-4e1c-4136-b981-a3c3a9aa9496
 
 # Introduction to Robotics
 
-Robotics is building machines that sense the world, decide what to do, and move to do it on their own.
+**Robotics is building machines that sense the world, decide what to do, and move to do it on their own.**
 
 ## Before you start
 <!-- bite: c80752d4-0e9f-45a2-8547-2c946fa09ba1 -->
 
 The index asks for programming, and some [[mathematics/04-linear-algebra/index|linear algebra]] — vectors and matrices — plus trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]]. Notes 01 to 03 need little mathematics; the position-and-movement notes are the mathematical core and build strictly on each other. [[control-theory/index|Control Theory]] covers the theory behind making things move smoothly, and this subject points to it where needed.
 
-After this introduction you will be able to:
-
 1. say what a robot does, in the sense–plan–act terms the index uses;
 2. name the broad groups of the route in order;
 3. say why robotics is harder than ordinary software, in your own words.
 
 Study route: read in order. Do not jump straight to the mathematics without the basics; the later notes assume the vocabulary and pictures built earlier.
-
-## Think of it like this
-<!-- bite: 24e7e62e-a510-4a84-a999-9456f8a333db -->
-
-Think of a robot vacuum. It feels for walls and obstacles, works out which parts of the room it has not cleaned, drives toward them, feels again, and revises its plan. A factory arm does the same kind of thing faster and more precisely: sense where a part is, work out how its joints must bend to reach it, and move.
-
-**Where the analogy stops working.** A good worker can improvise when a measurement looks wrong. A robot only has the readings, models and rules it was given. If a sensor is wrong, a wheel slips, or a coordinate frame is mixed up, the robot cannot "know" in the human sense — it will act confidently on bad information. Much of robotics is coping with that gap.
 
 ## What robotics is
 <!-- bite: b8c20762-5137-4b82-88f6-7c6fb431f049 -->
@@ -34,6 +25,13 @@ Every robot runs a repeating loop: sense the world, plan what to do, act by driv
 Robotics is harder than ordinary software because the world will not behave like a program. Sensors give slightly wrong readings. Motors do not move exactly as told. Wheels slip. Timing matters in a way it does not for a web page: a late answer can be a wrong answer. And a mistake that would be a bug report elsewhere can break hardware or injure someone. That is why the subject spends so much time on position, movement, estimation under uncertainty, planning, and safety — the geometry of where things are, the forces behind motion, and honest methods for combining imperfect readings.
 
 No robot in this subject is a single trick. A working robot needs sensing, actuation, a model of its own shape, a way to decide movements, a way to estimate where it is, and software that meets its deadlines and stops safely when something fails. The route below is the order in which those needs appear.
+
+## Think of it like this
+<!-- bite: 24e7e62e-a510-4a84-a999-9456f8a333db -->
+
+Think of a robot vacuum. It feels for walls and obstacles, works out which parts of the room it has not cleaned, drives toward them, feels again, and revises its plan. A factory arm does the same kind of thing faster and more precisely: sense where a part is, work out how its joints must bend to reach it, and move.
+
+**Where the analogy stops working.** A good worker can improvise when a measurement looks wrong. A robot only has the readings, models and rules it was given. If a sensor is wrong, a wheel slips, or a coordinate frame is mixed up, the robot cannot "know" in the human sense — it will act confidently on bad information. Much of robotics is coping with that gap.
 
 ## What you'll learn in this subject
 <!-- bite: d124e18f-b5f4-4c63-8445-e30c9e786f08 -->

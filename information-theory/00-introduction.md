@@ -4,18 +4,22 @@ id: a95fe937-995a-4592-974a-21767b5958d4
 
 # Introduction to Information Theory
 
-Information theory is the mathematics of measuring information: how much a message really tells you, how small it can be squeezed, and how fast it can be sent through a noisy line without errors.
+**Information theory is the mathematics of measuring information: how much a message really tells you, how small it can be squeezed, and how fast it can be sent through a noisy line without errors.**
 
 ## Before you start
 <!-- bite: 13dc7fdc-e81c-4d7b-b843-a4fbcc85e1a5 -->
 
 The index asks for [[mathematics/01-core/01-numbers/03-indices-and-logarithms/01-indices-and-logarithms|logarithms]] and basic [[mathematics/05-probability-statistics/index|probability]]. It directs readers to take the first two notes in order, then treat the next four as separate applications in any order, with the final note bringing them together. No other subject is needed to begin.
 
-After this introduction you will be able to:
-
 1. say, in your own words, what information is measured by, separate from what a message means;
 2. name the two foundation lessons and the four applications that follow them;
-3. explain why this orientation page teaches no part of the measuring itself.
+
+## What information theory is
+<!-- bite: 87cdb789-1709-42e1-8dc8-e6b09e3badc3 -->
+
+The index gives the central idea as information is surprise, turned into a number measured in bits. That one measure governs ranges that look unrelated: the smallest size a file can be squeezed to, the top speed of a noisy connection, error-correcting codes that let damaged stored data still be read, password strength, and the loss that almost every artificial intelligence model is trained to reduce.
+
+Here the aim is to show why one measure of surprise has limits to teach about compression, prediction, channels and codes.
 
 ## Think of it like this
 <!-- bite: 3d5a00f4-8bc9-459b-bb4f-1e303ede1ac2 -->
@@ -23,13 +27,6 @@ After this introduction you will be able to:
 Think of waiting for news from a friend. A message saying exactly what you already expected tells you almost nothing new, while a message saying the opposite of what you expected changes what you know a great deal. The surprise in the news, not its importance to you, is what gets measured here.
 
 **Where the analogy stops working.** Surprise in ordinary speech mixes meaning, emotion and relevance. This subject deliberately leaves meaning aside: the measure depends on how likely outcomes were, so the same surprising result can be counted whether the message is about weather, a signal or a stored file.
-
-## What information theory is
-<!-- bite: 87cdb789-1709-42e1-8dc8-e6b09e3badc3 -->
-
-The index gives the central idea as information is surprise, turned into a number measured in bits. That one measure governs ranges that look unrelated: the smallest size a file can be squeezed to, the top speed of a noisy connection, error-correcting codes that let damaged stored data still be read, password strength, and the loss that almost every artificial intelligence model is trained to reduce.
-
-This introduction is orientation only. It does not teach what information is; that is the first lesson. Here the aim is to show why one measure of surprise has limits to teach about compression, prediction, channels and codes.
 
 ## What you'll learn in this subject
 <!-- bite: 785c0c46-1a20-4194-b621-c4ec478bedad -->

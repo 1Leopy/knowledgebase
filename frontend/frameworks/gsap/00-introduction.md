@@ -4,28 +4,19 @@ id: 859e3baf-5eea-435c-b263-0ead490ee64b
 
 # Introduction to GSAP
 
-GSAP is a JavaScript library for animating anything on a web page with exact control over timing, sequencing and scroll-linked movement.
+**GSAP is a JavaScript library for animating anything on a web page with exact control over timing, sequencing and scroll-linked movement.**
 
 ## Before you start
 <!-- bite: d48d7cd4-bb1d-4209-ab69-5efe8aa293df -->
 
-The next lesson, 01 — Installing and Setting Up GSAP, is planned around installing GSAP and its free plugins in a Vite and a Next.js project, registering plugins once, and a first tween that proves it works. This introduction installs none of that; it only names what to have ready before that lesson: a Vite or a Next.js project to add GSAP to.
-
-After this introduction you will be able to:
+The next lesson, 01 — Installing and Setting Up GSAP, is planned around installing GSAP and its free plugins in a Vite and a Next.js project, registering plugins once, and a first tween that proves it works.
 
 - say what GSAP is for, in your own words;
 - name the route through this subject, from setting up to performance;
 - say what you will build: timed, sequenced animation on a real page;
 - know what to ready before lesson 01.
 
-No separate preparation is needed for this lesson itself. Read the GSAP subject index if you want the full lesson list in advance.
-
-## Think of it like this
-<!-- bite: 5469a396-572e-46d0-9155-45c96376216b -->
-
-Think of building a short film from shots. A tween is one shot: this object moves from here to there over this long. A timeline is the edit: the shots in order, with overlaps and pauses where you place them. GSAP is the editing bench — you give direct instructions for each movement and when it happens.
-
-**Where the analogy stops working.** A film is fixed once edited. Page animation answers to the live page: it can be tied to scroll position, interrupted by a user, or played differently for someone who has asked for reduced motion, because the browser is performing it, not playing back a recording.
+Read the GSAP subject index if you want the full lesson list in advance.
 
 ## What GSAP is
 <!-- bite: abeb3521-a0d8-4086-9968-fe3e9ea7a721 -->
@@ -35,6 +26,13 @@ GSAP is a JavaScript animation engine for tweening any numeric property, with re
 It exists for the cases where a simple transition is not enough control: several movements sequenced precisely, tied to scrolling, or built from reusable plugins. Its style is imperative: you call for a movement, `to`, `from` or `set`, and GSAP carries it out on the target you named.
 
 It sits in the browser on top of the page's own content, in any framework or in none — the subject includes a lesson on using it inside React. It is chosen when exact timing and sequencing matter most. The index contrasts it with [[frontend/frameworks/framer-motion/index|Framer Motion]], the declarative, React-native alternative for component-driven animation.
+
+## Think of it like this
+<!-- bite: 5469a396-572e-46d0-9155-45c96376216b -->
+
+Think of building a short film from shots. A tween is one shot: this object moves from here to there over this long. A timeline is the edit: the shots in order, with overlaps and pauses where you place them. GSAP is the editing bench — you give direct instructions for each movement and when it happens.
+
+**Where the analogy stops working.** A film is fixed once edited. Page animation answers to the live page: it can be tied to scroll position, interrupted by a user, or played differently for someone who has asked for reduced motion, because the browser is performing it, not playing back a recording.
 
 ## What you'll learn in this subject
 <!-- bite: 79b9559b-3457-4015-b889-e5c441e1ec0e -->

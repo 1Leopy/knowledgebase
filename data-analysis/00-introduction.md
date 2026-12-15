@@ -6,8 +6,6 @@ id: f5a2ee22-34f5-4434-ad69-bb668b5f0977
 
 **Data analysis is using stored data to answer a business question, so that someone can make a better decision.**
 
-This short lesson is only a map. It says what the subject is about, where the analyst sits between building data systems and modelling rigorously, and the route from framing a question to presenting findings people act on. Lesson 01 then teaches the analyst's role and workflow properly.
-
 ## Before you start
 <!-- bite: 0607a9fe-02ea-4964-9fee-6eaf2ca447d1 -->
 
@@ -15,21 +13,10 @@ You should be able to write basic SQL before the main skill lessons. [[databases
 
 Before lesson 01, have one business question in mind if you can: why a number changed, where people drop out, whether a change helped. You need neither its data nor answer here.
 
-After this introduction you will be able to:
-
 - say in your own words what data analysis is for;
 - say how an analyst differs from a data engineer and a data scientist;
 - name the route from framing to communicating;
 - say what you will have done, and what to have ready before lesson 01.
-
-## Think of it like this
-<!-- bite: 70f23a4d-a2b9-4cfa-a9c3-9eb4f068561f -->
-
-Think of a coach reviewing a match recording between games. The recording already exists; the coach's job is not to build the stadium. It is to watch with a question in mind, find where the pattern changed, and turn that into one clear instruction the team can act on.
-
-Analysis is close. The records already exist somewhere. The analyst frames the question, checks whether the records can be trusted, breaks the number down until the change has a cause, and presents a decision rather than a pile of figures.
-
-The analogy stops at the scoreboard. A match has one obvious result; business numbers move for seasonal, weekly and accidental reasons that look exactly like a real change. The coach also sees the players directly, while the analyst sees only what was recorded, which may be incomplete or defined in a disputed way. Much of the route is separating a real change from normal ups and downs.
 
 ## What data analysis is
 <!-- bite: 5e028d8e-d034-45f7-b735-1fc06eb40767 -->
@@ -39,6 +26,15 @@ The subject exists because companies collect more records than anyone can read, 
 SQL is the main tool, because data usually lives in databases. Spreadsheets and dashboards help explore and present, and clear writing matters as much as the query. This is the most common data job, and most of the route is daily descriptive and diagnostic work: what happened, and why.
 
 Its neighbours hold the two ends. [[data-engineering/index|Data engineers]] build the systems that collect and store the data. [[data-science/index|Data scientists]] build statistical models and run careful experiments. Analysts turn stored data into decisions, borrowing rigour from the science side when a question needs it.
+
+## Think of it like this
+<!-- bite: 70f23a4d-a2b9-4cfa-a9c3-9eb4f068561f -->
+
+Think of a coach reviewing a match recording between games. The recording already exists; the coach's job is not to build the stadium. It is to watch with a question in mind, find where the pattern changed, and turn that into one clear instruction the team can act on.
+
+Analysis is close. The records already exist somewhere. The analyst frames the question, checks whether the records can be trusted, breaks the number down until the change has a cause, and presents a decision rather than a pile of figures.
+
+The analogy stops at the scoreboard. A match has one obvious result; business numbers move for seasonal, weekly and accidental reasons that look exactly like a real change. The coach also sees the players directly, while the analyst sees only what was recorded, which may be incomplete or defined in a disputed way. Much of the route is separating a real change from normal ups and downs.
 
 ## What you'll learn in this subject
 <!-- bite: 5ac7c9b6-3d97-43b6-b006-35c1626bab7c -->

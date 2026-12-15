@@ -4,21 +4,12 @@ id: 31bfc85d-a380-4651-b0a5-ade17b9ba45d
 
 # Introduction to raylib
 
-raylib is a small library, written in C, for making games: it opens a window, draws in two and three dimensions, plays sound and reads input, with nothing hidden behind an editor.
+**raylib is a small library, written in C, for making games: it opens a window, draws in two and three dimensions, plays sound and reads input, with nothing hidden behind an editor.**
 
 ## Before you start
 <!-- bite: 1681d3cc-0481-4244-868a-fe6b57ff24fe -->
 
-Nothing needs installing for this introduction. Lesson 01 assumes C basics such as variables, functions, conditionals, loops and structs (see [[languages/04-c/index|C]]), and that you can open a terminal and run a command (see [[devops/01-linux/index|Linux and the shell]]). Lesson 01 then sets up a C compiler, raylib itself and an editor on your system.
-
-After this introduction you will be able to say what raylib provides and leaves to you, name the two games this subject builds, and say what to have ready before lesson 01.
-
-## Think of it like this
-<!-- bite: 6f63a2c2-48d6-4bf3-ad61-7cbc965d1700 -->
-
-Think of raylib as a bicycle with its chain guard taken off. You can watch the pedals push the chain and the chain drive the back wheel, because nothing is covered over. A full game engine is more like a car with the bonnet shut: comfortable, but the working parts are out of sight. raylib does the window, drawing, sound and input, and leaves the moving parts visible in your own code, frame by frame.
-
-The analogy stops there. raylib is not an unfinished machine: its drawing, sound and input tools are finished. What stays visible is what your game does every frame, not every bolt underneath.
+Lesson 01 assumes C basics such as variables, functions, conditionals, loops and structs (see [[languages/04-c/index|C]]), and that you can open a terminal and run a command (see [[devops/01-linux/index|Linux and the shell]]). Lesson 01 then sets up a C compiler, raylib itself and an editor on your system.
 
 ## What raylib is
 <!-- bite: 60375c7b-6574-477f-b7e5-14474cc9f09d -->
@@ -26,6 +17,13 @@ The analogy stops there. raylib is not an unfinished machine: its drawing, sound
 raylib is a small C library for making games, written in plain C so you see exactly what a game does every frame. Many people use it to learn how engines work underneath. There is no editor and nothing hidden: you write the game loop, physics and collisions yourself, and you manage your own memory.
 
 Unlike Pygame, raylib draws in both two and three dimensions, so both games here use its own drawing. It has no physics engine, so falling and bouncing things are written by hand where needed.
+
+## Think of it like this
+<!-- bite: 6f63a2c2-48d6-4bf3-ad61-7cbc965d1700 -->
+
+Think of raylib as a bicycle with its chain guard taken off. You can watch the pedals push the chain and the chain drive the back wheel, because nothing is covered over. A full game engine is more like a car with the bonnet shut: comfortable, but the working parts are out of sight. raylib does the window, drawing, sound and input, and leaves the moving parts visible in your own code, frame by frame.
+
+The analogy stops there. raylib is not an unfinished machine: its drawing, sound and input tools are finished. What stays visible is what your game does every frame, not every bolt underneath.
 
 ## What you'll learn in this subject
 <!-- bite: fd6e080d-10dc-4cd2-b608-05d8d4959fae -->

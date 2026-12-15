@@ -6,8 +6,6 @@ id: fe5cf4ff-df80-4a17-a28f-0607c39e0a2f
 
 **Neo4j is a graph database where entities are nodes and the relationships between them are stored first-class, so questions about paths and connections are traversals instead of joins.**
 
-This subject is the Neo4j side of the databases subject: what this engine does when the connections between things are the main event. This opening lesson installs and runs nothing, and claims no live behaviour from any server. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: baa10808-3dca-4ca5-bcdc-3964ea912505 -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what Neo4j is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What Neo4j is
+<!-- bite: aab3a3d1-9bef-4906-967b-6a774cda7051 -->
+
+This subject is the Neo4j side of the databases subject: what this engine does when the connections between things are the main event.
+
+Neo4j exists for questions that are really about paths and connections: who is linked to whom, through what, and how far apart two things are. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Neo4j's job here is that business as a graph of nodes joined by relationships.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the graph idea. This subject is narrower: it teaches what Neo4j specifically does with that idea. Reach for a graph database when following relationships is the question itself, and storing each connection first-class saves rebuilding it every time. Reach for a relational engine instead when the main work is records in tables and joining them with SQL, which is the shape the relational subjects assume. This subject is written-not-run, so it claims no live server behaviour; its graphs are modelled shapes to verify when you run them.
 
 ## Think of it like this
 <!-- bite: 01891628-a93d-4cbc-9757-e682422bf0e3 -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture a wall map in the Mama Put office. Each customer, dish and order is a pin, and lengths of string join the pins that are connected: this customer placed that order, that order contains this dish. To answer who has ever ordered the jollof, or which customers are connected through a shared dish, you follow the string from pin to pin rather than hunting through separate notebooks for matching names.
 
 **Where the analogy stops working:** string on a wall tangles, cannot be searched, and cannot be counted safely when two people edit it at once. Neo4j stores the connections themselves as data, so following them is a query the engine answers directly — and this subject teaches modelling those connections honestly, in lessons written without running a server.
-
-## What Neo4j is
-<!-- bite: aab3a3d1-9bef-4906-967b-6a774cda7051 -->
-
-Neo4j exists for questions that are really about paths and connections: who is linked to whom, through what, and how far apart two things are. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Neo4j's job here is that business as a graph of nodes joined by relationships.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the graph idea. This subject is narrower: it teaches what Neo4j specifically does with that idea. Reach for a graph database when following relationships is the question itself, and storing each connection first-class saves rebuilding it every time. Reach for a relational engine instead when the main work is records in tables and joining them with SQL, which is the shape the relational subjects assume. This subject is written-not-run, so it claims no live server behaviour; its graphs are modelled shapes to verify when you run them.
 
 ## What you'll learn in this subject
 <!-- bite: b7af85e1-cd63-4bf7-b443-a0957c816e68 -->

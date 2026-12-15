@@ -4,30 +4,19 @@ id: a7ec7972-1d8d-4110-997b-2edcbe957fa1
 
 # Introduction to .NET
 
-.NET is a family of tools for building desktop apps in C#, where the interface is described in markup and data binding keeps the screen in step with the app's state.
+**.NET is a family of tools for building desktop apps in C#, where the interface is described in markup and data binding keeps the screen in step with the app's state.**
 
 ## Before you start
 <!-- bite: 155fc871-d010-4b8e-9701-7342642f30d2 -->
 
-The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up .NET, is planned around the language and tools .NET needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. This introduction installs none of that; it only names what to have ready before that lesson.
+The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up .NET, is planned around the language and tools .NET needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
 The subject index pitches this as intermediate work in C# with declarative markup — `XAML` plus a view-model pattern. Check that starting point there before you commit.
-
-After this introduction you will be able to:
 
 - say what .NET is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;
 - know what to ready before lesson 01: core reading, language, tools and editor.
-
-## Think of it like this
-<!-- bite: 2a0e9d00-3590-4898-9b3e-1d4c5667a69f -->
-
-Think of the till screen as a printed price list tied by string to the order pad behind the counter. The list shows which labels exist and where they sit; the pad holds the current total. Write a new total on the pad and the label changes to match, without repainting the list each time.
-
-That string is data binding: markup describes the screen, bindings tie it to state, and changing state changes what shows.
-
-**Where the analogy stops working.** String does not decide what to write on the pad. Binding keeps screen and state in step; ordering rules, the offline queue and the receipt layout still have to be designed in later lessons.
 
 ## What .NET is
 <!-- bite: 7c400c86-10af-4426-8249-1604eba22b6a -->
@@ -37,6 +26,15 @@ That string is data binding: markup describes the screen, bindings tie it to sta
 It exists because a desktop app needs more than a window. The index puts the model plainly: declarative markup, data binding, and a view-model holding presentation state. Binding is central — the interface is a function of state, so you change state rather than wrestling with widgets. The index also notes that ahead-of-time compilation and single-file publishing can produce self-contained programs without a separate runtime install.
 
 When is it right among the frameworks? The index calls it the default in Windows-heavy and enterprise settings, strongest if your users are on Windows. The honest constraint: a Windows-first ecosystem whose documentation, samples and hiring market assume Windows. Cross-platform work is possible, and the index singles out third-party Avalonia — community-driven, able to target Linux, drawing its own controls so rendering is identical everywhere, with the accessibility caveat that implies. If your users are not mainly on Windows, weigh that caveat.
+
+## Think of it like this
+<!-- bite: 2a0e9d00-3590-4898-9b3e-1d4c5667a69f -->
+
+Think of the till screen as a printed price list tied by string to the order pad behind the counter. The list shows which labels exist and where they sit; the pad holds the current total. Write a new total on the pad and the label changes to match, without repainting the list each time.
+
+That string is data binding: markup describes the screen, bindings tie it to state, and changing state changes what shows.
+
+**Where the analogy stops working.** String does not decide what to write on the pad. Binding keeps screen and state in step; ordering rules, the offline queue and the receipt layout still have to be designed in later lessons.
 
 ## What you'll learn in this subject
 <!-- bite: e9f786a1-0ada-40da-9367-1023b3c5131b -->
@@ -51,7 +49,7 @@ The route, taken from the subject index, is:
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index. This introduction routes you through the planned list honestly; it does not pretend the stops are already written.
+Most of those lessons are still stubs, marked *Coming soon* in the index.
 
 ## Check your understanding
 <!-- bite: f536492f-e41f-4416-b3f8-76375742604f -->

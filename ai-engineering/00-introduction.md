@@ -6,8 +6,6 @@ id: 4eed1307-5e17-4ea9-8097-59cdf63dfb61
 
 **AI engineering is building apps on top of AI models that someone else has already trained, and making the result dependable enough to ship.**
 
-This short lesson is only a map. It says what the subject is about, how it differs from training your own models, and how the route runs from calling a model to evaluating and securing a real product. Lesson 01 then teaches the role and the decision every AI feature starts with.
-
 ## Before you start
 <!-- bite: aea01d82-e163-4360-853b-6bac3809df0c -->
 
@@ -15,23 +13,10 @@ Lesson 01 assumes you can build and test an ordinary web feature end to end, and
 
 Before lesson 01, have one plausible AI feature in mind from your project: a helper, a document search, a drafting aid. You do not need to design it here.
 
-After this introduction you will be able to:
-
 - say in your own words what AI engineering is for;
 - say how it differs from training models and analysing data;
 - name the route in its three parts;
 - say what you will have built, and what to have ready before lesson 01.
-
-Nothing is installed here and no model is called.
-
-## Think of it like this
-<!-- bite: 1998e14d-a2bc-496f-82c6-88ab1c3a4007 -->
-
-Think of hiring a brilliant specialist translator for a busy office. The translator is fast and fluent; your job is not to become the translator. You brief them clearly, hand them the right documents, decide which jobs they should touch, check work where errors would hurt, and keep private papers private.
-
-Building with a pre-trained model is close. The model supplies capability you did not train. You supply instructions, documents, tools, checks and the product around it.
-
-The analogy stops at trust. A good translator signals uncertainty and asks when a brief is unclear. A model may answer differently next time, follow an instruction hidden in text you pass it, or sound certain when wrong. Most of this subject is office discipline around that risk: briefs, sources, tools, tests, cost limits and guardrails.
 
 ## What building on existing models is
 <!-- bite: 079379bb-a288-4ed9-8c8f-7accbdc56e02 -->
@@ -41,6 +26,15 @@ The subject exists because training a capable model is no longer the first step 
 That boundary separates three neighbours. Data science asks what the data tells us and usually produces an answer. Machine learning trains models and runs them as software. AI engineering builds a product on models others trained. The deliverable here is an app feature that uses existing models.
 
 So the engineering questions become product questions: which model is enough, what cheaper option it must beat, what information it may see, how output is checked, what it costs at volume, and what happens when a call is slow or wrong. The route is organised around those questions, not around training algorithms.
+
+## Think of it like this
+<!-- bite: 1998e14d-a2bc-496f-82c6-88ab1c3a4007 -->
+
+Think of hiring a brilliant specialist translator for a busy office. The translator is fast and fluent; your job is not to become the translator. You brief them clearly, hand them the right documents, decide which jobs they should touch, check work where errors would hurt, and keep private papers private.
+
+Building with a pre-trained model is close. The model supplies capability you did not train. You supply instructions, documents, tools, checks and the product around it.
+
+The analogy stops at trust. A good translator signals uncertainty and asks when a brief is unclear. A model may answer differently next time, follow an instruction hidden in text you pass it, or sound certain when wrong. Most of this subject is office discipline around that risk: briefs, sources, tools, tests, cost limits and guardrails.
 
 ## What you'll learn in this subject
 <!-- bite: 98270c87-8441-451e-9049-88a386af24a0 -->

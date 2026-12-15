@@ -6,8 +6,6 @@ id: a764a599-b5a6-4de5-9fad-cfa5076246bc
 
 **PostgreSQL is a free relational database, the one most new backends pick and the one this vault's backend lessons use.**
 
-This subject is the PostgreSQL side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: c85cf775-824d-4721-9793-be2e99238ec6 -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what PostgreSQL is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What PostgreSQL is
+<!-- bite: 36483c2c-e656-423d-8caf-a7f794798abb -->
+
+This subject is the PostgreSQL side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production.
+
+PostgreSQL exists to be the dependable relational home for an application's core records. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so PostgreSQL's job here is to hold those connected records and answer questions across them.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its SQL lessons teach the shared language. This subject is narrower: it teaches what PostgreSQL actually does with those ideas. Reach for a relational engine such as PostgreSQL when your records belong together in tables, when an order and its payment must agree, and when questions join customers, dishes and orders. A different engine is the better first reach when the main job is not relational at all, which the later engine subjects cover.
 
 ## Think of it like this
 <!-- bite: d96c6342-43e5-483e-aa1b-ecea39ce1e52 -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture the back office of a busy restaurant. There are bound ledgers for the menu, for customers, for orders and for payments, and nobody scribbles a new order on a loose scrap of paper. When an order is taken, the matching pages are filled in together, so the order book and the payment book never disagree about what was sold. A careful clerk can also find every order placed by one customer without reading the whole book, because the ledgers are kept in a tidy order.
 
 **Where the analogy stops working:** real ledgers are read by people, while PostgreSQL is driven by SQL, keeps several kinds of indexes, and has to stay correct when many writers arrive at once. The subject takes those differences one lesson at a time rather than pretending a paper book is a running server.
-
-## What PostgreSQL is
-<!-- bite: 36483c2c-e656-423d-8caf-a7f794798abb -->
-
-PostgreSQL exists to be the dependable relational home for an application's core records. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so PostgreSQL's job here is to hold those connected records and answer questions across them.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its SQL lessons teach the shared language. This subject is narrower: it teaches what PostgreSQL actually does with those ideas. Reach for a relational engine such as PostgreSQL when your records belong together in tables, when an order and its payment must agree, and when questions join customers, dishes and orders. A different engine is the better first reach when the main job is not relational at all, which the later engine subjects cover.
 
 ## What you'll learn in this subject
 <!-- bite: d8f16003-ae59-42a0-8759-f5dbaef78534 -->

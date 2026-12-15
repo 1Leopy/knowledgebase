@@ -4,28 +4,18 @@ id: 8c441b09-c79a-4c32-aba3-dc3f013e4f07
 
 # Introduction to Engineering Materials and the Environment
 
-Engineering Materials and the Environment is about what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment. This introduction orients you to that whole span, while being clear that the lessons themselves are still to be written.
+**Engineering Materials and the Environment is about what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment.**
 
 ## Before you start
 <!-- bite: 4523341a-7f6e-4420-a9f4-00f603b78325 -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The useful preparation is modest: handle everyday objects and ask what they are made of, how they behave, and what happens when they are thrown away. If you have spent time with [[continuum-mechanics/index|Continuum Mechanics]], that neighbour subject may help, but it is not required here.
+The useful preparation is modest: handle everyday objects and ask what they are made of, how they behave, and what happens when they are thrown away. If you have spent time with [[continuum-mechanics/index|Continuum Mechanics]], that neighbour subject may help, but it is not required here.
 
 After this lesson you will be able to:
 
 - say, in one sentence, what this subject covers from structure to environmental impact;
 - name the four families of materials as the planned opening presents them;
 - describe the planned order, from families and properties through selection to environment;
-- state honestly that the lessons after this introduction are stubs for now.
-
-Read this introduction first, then stop and try the check near the end before moving on.
-
-## Think of it like this
-<!-- bite: 6ef2e024-e115-4d11-98f8-dc1ce590dfb2 -->
-
-Think of choosing a shoe. Leather, rubber, canvas and plastic each do some jobs well and others badly, and the right choice depends on grip, rough paths or weight. A good chooser knows what each material is, how it behaves, and what happens when the shoe wears out.
-
-Where the analogy stops working is that an engineer chooses for bridges, engines, tools and aircraft, and must justify the choice with measured properties and costs. Throwing a material away also matters beyond the bin. This subject is planned to turn everyday choosing into checked choosing.
 
 ## What engineering materials and the environment is
 <!-- bite: c820b5da-94a7-4700-ba2b-7808341966b4 -->
@@ -34,12 +24,19 @@ The subject index makes the claim in four parts: what engineering materials are 
 
 The opening lessons introduce the four families, then metals and alloys, ceramics and glasses, and composites. Three property lessons follow: mechanical behaviour such as strength, toughness and stiffness; chemical behaviour including oxidation and corrosion; and physical behaviour such as density, conductivity and magnetism. Selection lessons then cover why selection matters, cost, mechanical demands, surface durability and case studies.
 
-The second half turns outward to degradation and safety, the standards named ISO 14000 in the index, waste and recycling, new materials, environmental impact assessment in Nigeria, and flue gas and carbon dioxide. This introduction only reports the span the index sets out.
+The second half turns outward to degradation and safety, the standards named ISO 14000 in the index, waste and recycling, new materials, environmental impact assessment in Nigeria, and flue gas and carbon dioxide.
+
+## Think of it like this
+<!-- bite: 6ef2e024-e115-4d11-98f8-dc1ce590dfb2 -->
+
+Think of choosing a shoe. Leather, rubber, canvas and plastic each do some jobs well and others badly, and the right choice depends on grip, rough paths or weight. A good chooser knows what each material is, how it behaves, and what happens when the shoe wears out.
+
+Where the analogy stops working is that an engineer chooses for bridges, engines, tools and aircraft, and must justify the choice with measured properties and costs. Throwing a material away also matters beyond the bin. This subject is planned to turn everyday choosing into checked choosing.
 
 ## What you'll learn in this subject
 <!-- bite: ed57afc5-3ec2-43f6-870f-9b3171d3f938 -->
 
-The planned route has eighteen lessons after this introduction, and at the time of writing each one is a stub marked Coming soon. Read the list as a map of intent, not as finished teaching. Families and properties come before selection, and selection before the environmental half.
+Read the list as a map of intent, not as finished teaching. Families and properties come before selection, and selection before the environmental half.
 
 1. **What Engineering Materials Are** (planned) — the four families, their structure and uses.
 2. **Metals and Alloys** (planned) — metal structure, properties, and why alloys are made.

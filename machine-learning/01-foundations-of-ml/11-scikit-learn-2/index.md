@@ -17,11 +17,6 @@ After this lesson you will be able to:
 - swap one model for another by changing one line, and compare them against a simple baseline;
 - explain what `transform` does, work out a scaler by hand, and join a scaler and a model into a pipeline.
 
-## Where we stopped
-<!-- bite: 60273cdf-c914-4b28-b9e7-b02ed4b107c9 -->
-
-`first_model.py` trains a linear regression on all 731 days and finds the hidden rule: $+25.3$ weekend, $-15.6$ rain, $+21.0$ payday. But we never checked how good its predictions are, and we only tried one kind of model. This lesson does both, and ends with a pipeline that prepares the data and predicts in one go.
-
 ## What this lesson is about
 <!-- bite: 5e794c8f-6d32-4d3f-bbcc-0e1fc79200cc -->
 
@@ -39,6 +34,11 @@ Back to the apprentice. To know if Chidi is any good, Mama Put doesn't quiz him 
 And before either of them cooks, someone has to wash the rice. Washing isn't cooking, but cooking needs it, and it always comes first. That's `transform`: a preparation step that runs before the model, every time.
 
 **Where the picture stops working.** Chidi and Bisi may learn in very different ways inside their heads, and we'd have to train each one differently. scikit-learn models also learn in very different ways inside, but from the outside you train every one with exactly the same `fit` line.
+
+## Where we stopped
+<!-- bite: 60273cdf-c914-4b28-b9e7-b02ed4b107c9 -->
+
+`first_model.py` trains a linear regression on all 731 days and finds the hidden rule: $+25.3$ weekend, $-15.6$ rain, $+21.0$ payday. But we never checked how good its predictions are, and we only tried one kind of model. This lesson does both, and ends with a pipeline that prepares the data and predicts in one go.
 
 ## A fair test: train on 2024, test on 2025
 <!-- bite: 8c4876f4-bfbf-46ba-a644-e5cc196cfa67 -->

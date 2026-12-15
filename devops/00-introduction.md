@@ -6,8 +6,6 @@ id: a02a03cc-5f5b-44a2-87a0-7d39b9e8e161
 
 **DevOps is everything involved in getting code off a developer's laptop and running reliably on servers for real users, and keeping it running.**
 
-This short lesson is only a map. It says who does that work and what route this subject takes from physical machines to working at larger scale. Nothing is deployed and no server is touched here. Writing an app is only half the job.
-
 ## Before you start
 <!-- bite: 6add417e-87a2-4882-bc8c-d45112a7a130 -->
 
@@ -22,19 +20,21 @@ After this lesson you will be able to:
 
 Read in index order: networking comes early, and many-machines material comes late because it builds on everything else.
 
+## What DevOps is
+<!-- bite: cfb4debd-39cf-4a8f-9ed0-be9cb34e6dd0 -->
+
+Nothing is deployed and no server is touched here. Writing an app is only half the job.
+
+DevOps is the joined discipline of building software and operating it for real users. Its tools in this subject include the operating system most servers run, a way of packaging an app with everything it needs so it runs the same everywhere, rented servers instead of bought ones, and automatic testing and releasing of every change. None of those tools is the point on its own. Automate anything you would otherwise do by hand twice, keep passwords and keys out of version control, and set up the ability to see a live app before you need to fix it: those habits are the point, and the tools are how the route teaches them.
+
+The subject also insists on the layer underneath the abstractions. The cloud is still physical machines in physical buildings, and knowing the constraint tells you where a rented abstraction leaks. Describing servers in code means they can be rebuilt automatically rather than recreated from memory.
+
 ## Think of it like this
 <!-- bite: ba2146f8-97eb-4669-b91a-606b2e906987 -->
 
 Think of a playwright who assumed the performance ended when the script was handed over. In the old arrangement, writers wrote and a separate crew staged the play, ran the lights, and dealt with every failure in front of a live audience. DevOps joins those roles: the people who build the software also care about shipping it, running it, and hearing about trouble first, and they automate as much of that work as they can.
 
 Where the analogy stops working: a server must stay up, restart after failures, and accept new versions while in use. Automation, monitoring, and safe release carry the joined roles into a working habit.
-
-## What DevOps is
-<!-- bite: cfb4debd-39cf-4a8f-9ed0-be9cb34e6dd0 -->
-
-DevOps is the joined discipline of building software and operating it for real users. Its tools in this subject include the operating system most servers run, a way of packaging an app with everything it needs so it runs the same everywhere, rented servers instead of bought ones, and automatic testing and releasing of every change. None of those tools is the point on its own. Automate anything you would otherwise do by hand twice, keep passwords and keys out of version control, and set up the ability to see a live app before you need to fix it: those habits are the point, and the tools are how the route teaches them.
-
-The subject also insists on the layer underneath the abstractions. The cloud is still physical machines in physical buildings, and knowing the constraint tells you where a rented abstraction leaks. Describing servers in code means they can be rebuilt automatically rather than recreated from memory.
 
 ## What you'll learn in this subject
 <!-- bite: 30661ede-55f5-487a-8c1b-5d0c017b606d -->
@@ -54,8 +54,6 @@ The route, in the order the index presents it:
 11. **Orchestration and Kubernetes** — running many containers across many machines, and restarting or moving them automatically.
 12. **Delivery and Advanced Topics** — releasing by updating a repository, storing build outputs, and service meshes.
 13. **SRE and Platform Engineering** — the ways of working rather than the tools: sharing on-call duty, cutting repetitive work, and building internal platforms for other developers.
-
-This introduction routes only those index lessons, not reference files elsewhere in this folder.
 
 ## Check your understanding
 <!-- bite: 5188b9a2-4222-429b-b33e-6adebe6c4f49 -->

@@ -4,21 +4,28 @@ id: 0c3ed20d-d639-4c65-811d-abac0e4993bb
 
 # Introduction to Drogon
 
-Drogon is a complete web framework for C++ backends, putting routing, data access, live connections and coroutines in one package.
+**Drogon is a complete web framework for C++ backends, putting routing, data access, live connections and coroutines in one package.**
 
 ## Before you start
 <!-- bite: 53eac615-06cb-4fb4-be0a-415529a04cff -->
 
-This subject assumes [[languages/05-cpp/index|the C++ course]]. Read this introduction off the back of it, not instead of it: C++ is the host language, treated throughout as something you already have.
+This subject assumes [[languages/05-cpp/index|the C++ course]].
 
 Nothing needs installing to read this lesson. Installing is the next lesson, 001, still to write. This lesson only orients you: what Drogon is, and what route the index lays out.
-
-After this introduction you will be able to:
 
 1. Say in your own words what Drogon is and why it exists.
 2. Place it in C++ and name the work the framework does around the language.
 3. Describe the planned route, and tell which of it is still to write.
 4. Name the next step, 001, and what it will cover when written.
+
+## What Drogon is
+<!-- bite: c350cbf8-2d94-49a7-9522-923d7b199674 -->
+
+The subject index calls Drogon the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package. That completeness is the reason it exists. People write C++ backends for services that must be very fast, such as trading systems and game servers, and for a real application of that kind the index presents Drogon as the usual choice.
+
+C++ has no runtime of its own for web work, so the framework brings one: usually an async event loop underneath, nearly always with asio doing the waiting. The index also singles out coroutines as what most changes C++ web work today.
+
+When is Drogon chosen? On the evidence of its own index: when the backend is in C++ and needs to be very fast, typically a serious service rather than a small side project. The same subject also holds lessons that are true of any C++ backend, such as JSON and when to choose C++ at all — the framework lessons and the host-language lessons sit side by side.
 
 ## Think of it like this
 <!-- bite: f3633f86-dc63-4945-ace9-11deecf255d7 -->
@@ -26,15 +33,6 @@ After this introduction you will be able to:
 Think of Drogon as moving into a fully fitted kitchen rather than an empty room with a tap. The counters are already there: a place for requests to arrive, a way to look things up in storage, and a way to keep a live conversation open while other work goes on. Your job is cooking — deciding what each dish should be — instead of first building every counter from boards.
 
 Where the analogy stops: a fitted kitchen leaves every recipe choice to the cook. Drogon does not decide your routes or data — those choices are the later lessons — and how coroutines change the code's rhythm still has to be learned.
-
-## What Drogon is
-<!-- bite: c350cbf8-2d94-49a7-9522-923d7b199674 -->
-
-The subject index calls Drogon the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package. That completeness is the reason it exists. People write C++ backends for services that must be very fast, such as trading systems and game servers, and for a real application of that kind the index presents Drogon as the usual choice.
-
-C++ has no runtime of its own for web work, so the framework brings one: usually an async event loop underneath, nearly always with asio doing the waiting. The index also singles out coroutines as what most changes C++ web work today. This introduction does not teach that; it only marks why the framework matters.
-
-When is Drogon chosen? On the evidence of its own index: when the backend is in C++ and needs to be very fast, typically a serious service rather than a small side project. The same subject also holds lessons that are true of any C++ backend, such as JSON and when to choose C++ at all — the framework lessons and the host-language lessons sit side by side.
 
 ## What you'll learn in this subject
 <!-- bite: 7c5f0cec-0636-4fbd-b183-ff5b49bb389e -->

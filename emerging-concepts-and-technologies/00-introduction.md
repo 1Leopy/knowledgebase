@@ -6,12 +6,10 @@ id: 4ccf9c98-d88c-4eb3-8850-40897fb2b2cc
 
 **This subject is a short tour of where technology came from and of fields that are changing engineering now: lean manufacturing, space technology, and nanotechnology.**
 
-This short lesson is only a map, and in this subject the map is also the warning label. Every lesson it routes to is planned but not written yet, so each one shows as coming soon and none of them can yet be studied. This introduction therefore describes the planned route exactly as the index presents it, and nothing more. It does not summarise lessons that do not exist, and it must not be mistaken for evidence that the tour has already been taught.
-
 ## Before you start
 <!-- bite: 1b435483-cdc9-4bd6-92e3-ff022a14aee3 -->
 
-No earlier subject in this vault is required for this orientation, because there is as yet no written lesson for it to prepare you for. The honest preparation is to know the status before you plan any study around this subject: the index was planned on 2026-12-05 from a university course outline, and every lesson in it is a stub for now. A reader who needs the history, manufacturing, space, or small-scale engineering material today should treat this subject as a placeholder and look elsewhere in the vault for written coverage.
+The honest preparation is to know the status before you plan any study around this subject: the index was planned on 2026-12-05 from a university course outline, and every lesson in it is a stub for now. A reader who needs the history, manufacturing, space, or small-scale engineering material today should treat this subject as a placeholder and look elsewhere in the vault for written coverage.
 
 After this lesson you will be able to:
 
@@ -20,7 +18,14 @@ After this lesson you will be able to:
 - explain why a planned route is not the same thing as written material;
 - say what you should do instead of relying on this subject for study right now.
 
-The outcomes are deliberately about orientation and honesty rather than about the planned topics themselves, because the topics have not been written up to learn from.
+## What Emerging Concepts and Technologies is
+<!-- bite: 0c61772a-db82-4aa4-b277-0fffa331c4d1 -->
+
+Every lesson it routes to is planned but not written yet, so each one shows as coming soon and none of them can yet be studied.
+
+Emerging Concepts and Technologies is intended to be a short tour, not a deep specialism. Its first planned lesson looks back at the big turns in technology from hand tools to computers, so that later topics have a history to stand on. Its remaining planned lessons look outward at three fields the index presents as changing engineering now: a manufacturing philosophy built around waste, flow, pull, and continuous improvement; the engineering of orbits, launch vehicles, and satellites; and the changes that appear when things are built and measured at the nanometre scale.
+
+That combination is the whole subject, and it is intentionally brief. It comes from a university course outline kept elsewhere in the vault, which is where its lesson list and its descriptions originate. Nothing in this subject is presently written beyond stubs, so the correct present-tense statement is narrow: this is a planned short tour with four named stops, whose content has yet to be produced.
 
 ## Think of it like this
 <!-- bite: 7bf70534-32cd-448e-8766-36879732e7ce -->
@@ -29,17 +34,10 @@ Think of a museum gallery that has been labelled and lit but whose display cases
 
 Where the analogy stops working: a visitor still sees the room itself, while a reader of this subject today sees only the labels. There is no exhibit text behind them yet, and pretending otherwise would send a student to study from empty cases. The floor plan is real planning; the tour is not yet available.
 
-## What Emerging Concepts and Technologies is
-<!-- bite: 0c61772a-db82-4aa4-b277-0fffa331c4d1 -->
-
-Emerging Concepts and Technologies is intended to be a short tour, not a deep specialism. Its first planned lesson looks back at the big turns in technology from hand tools to computers, so that later topics have a history to stand on. Its remaining planned lessons look outward at three fields the index presents as changing engineering now: a manufacturing philosophy built around waste, flow, pull, and continuous improvement; the engineering of orbits, launch vehicles, and satellites; and the changes that appear when things are built and measured at the nanometre scale.
-
-That combination is the whole subject, and it is intentionally brief. It comes from a university course outline kept elsewhere in the vault, which is where its lesson list and its descriptions originate. Nothing in this subject is presently written beyond stubs, so the correct present-tense statement is narrow: this is a planned short tour with four named stops, whose content has yet to be produced.
-
 ## What you'll learn in this subject
 <!-- bite: 26594a6e-33ad-4c49-b740-6b2a1ae4c549 -->
 
-The planned route, in the order the index presents it. Every item below is planned and unwritten at the time of writing, and each shows as coming soon:
+The planned route, in the order the index presents it.
 
 1. **The History of Technology** — planned: the big turns in technology from tools to computers.
 2. **Lean Manufacturing** — planned: the founding ideas of lean, namely waste, flow, pull, and continuous improvement.

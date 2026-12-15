@@ -6,8 +6,6 @@ id: 3843b066-bc37-47ff-837d-ff322137e49b
 
 **Artificial intelligence is building computer systems that do things we would call intelligent if a person did them, and this subject teaches the classical side: describing a problem exactly, then searching, reasoning and planning your way to a good answer.**
 
-This short lesson is only a map: what the subject is about, which side of artificial intelligence it covers, and its route. Lesson 01 then teaches the definition and the two families of AI.
-
 ## Before you start
 <!-- bite: 90b3a50d-4771-4a53-b5cc-86b48c46e66e -->
 
@@ -15,23 +13,10 @@ Nothing beyond school maths is needed to start. A few lessons use simple sums an
 
 Before lesson 01, think of one familiar intelligent-seeming system: finding a route, playing a computer game, building a clash-free timetable. You do not need to analyse it here.
 
-After this introduction you will be able to:
-
 - say in your own words what this subject is about;
 - say how it differs from the learning side of AI;
 - name its sections in order;
 - say what you will have done, and what to have ready before lesson 01.
-
-Nothing is installed or run here.
-
-## Think of it like this
-<!-- bite: 2c6159d5-8992-48ba-a6cb-61cf23fcae7b -->
-
-Think of a careful travel planner with a map and a notebook. At each junction they note roads tried, cost so far, and where they turned back. They carry a method for working a journey out, rather than memorising every journey.
-
-Classical AI often works in that spirit. The problem is written down as named places, roads, states and rules, and the system explores possibilities in an organised way until it finds a route, move, plan or proof.
-
-The analogy stops where the notebook fills up. Real search spaces grow explosively, information may be hidden, an opponent may change the position, and some problems have no single best exit. The route therefore covers measuring, guiding and pruning search, and representing knowledge.
 
 ## What artificial intelligence is
 <!-- bite: eab355b1-758e-4215-bcb7-2dfeb0beb4f9 -->
@@ -41,6 +26,15 @@ The wider field covers systems that do what would need intelligence in a person,
 The other side, where a system learns its rules from examples, is [[machine-learning/index|Machine Learning]]. [[ai-engineering/index|AI Engineering]] builds products on today's large language models trained by other people. Those neighbours are not this subject's job: a searching route planner or game player already does the work studied here.
 
 That focus explains the running case in the index: a hand-traced trip from Lagos to Abuja on a seven-city map.
+
+## Think of it like this
+<!-- bite: 2c6159d5-8992-48ba-a6cb-61cf23fcae7b -->
+
+Think of a careful travel planner with a map and a notebook. At each junction they note roads tried, cost so far, and where they turned back. They carry a method for working a journey out, rather than memorising every journey.
+
+Classical AI often works in that spirit. The problem is written down as named places, roads, states and rules, and the system explores possibilities in an organised way until it finds a route, move, plan or proof.
+
+The analogy stops where the notebook fills up. Real search spaces grow explosively, information may be hidden, an opponent may change the position, and some problems have no single best exit. The route therefore covers measuring, guiding and pruning search, and representing knowledge.
 
 ## What you'll learn in this subject
 <!-- bite: 5082a7a0-0d67-47de-83e2-04166102a1dc -->

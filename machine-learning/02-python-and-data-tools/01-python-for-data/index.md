@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `first_week.py`, which reports Mama Put's first week of sales using nothing but plain Python.
 
-## Where we stopped
-<!-- bite: 783ff724-1529-44d7-91fa-62ccd783fc27 -->
-
-In section 01 you made two years of Mama Put's sales, trained your first models on them, and compared them fairly on 2025. You typed every line, but most of it was copied: `df[["weekend", "rained"]]`, `{name:>12}`, `for name, model in models.items()`. This section slows down and teaches the tools those lines use, starting with Python itself.
-
 ## What Python for data is
 <!-- bite: e811954d-2e67-4975-b7a0-0d959a09451f -->
 
@@ -39,6 +34,11 @@ Mama Put lines up seven coolers of jollof on her counter, one for each day of th
 A Python list is that row of coolers. Each item has a number, starting from 0, and you can pick one cooler or a run of them.
 
 **Where the picture stops working.** Real coolers stay where you put them. A Python list can grow, shrink and be rearranged in one line, and the numbers shift when it does.
+
+## Where we stopped
+<!-- bite: 783ff724-1529-44d7-91fa-62ccd783fc27 -->
+
+In section 01 you made two years of Mama Put's sales, trained your first models on them, and compared them fairly on 2025. You typed every line, but most of it was copied: `df[["weekend", "rained"]]`, `{name:>12}`, `for name, model in models.items()`. This section slows down and teaches the tools those lines use, starting with Python itself.
 
 ## Terms used in Python for data
 <!-- bite: d6e87880-ea14-432a-b19b-6ccbcf86315f -->

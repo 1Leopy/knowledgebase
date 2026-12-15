@@ -618,7 +618,11 @@ Older text in the vault says "course index" where it means a **subject** index, 
 5. **`## Where we stopped`**, in a hands-on lesson: the state of the project.
 6. The teaching, the Step N sections and the rest of the lesson shape.
 
-Never put the analogy, the project state or a terms list before the "What … is" bite. `python3 scripts/long-bites.py <subject>` prints each lesson's first bite, so a lesson that opens with anything else is easy to find.
+Never put the analogy, the project state or a terms list before the "What … is" bite.
+
+**The lead is one thing only (his call, 2026-12-15).** The text between `# Title` and the first `##` is either the bold one-sentence definition or the short question hand-off, nothing more. EruditeMe shows it in the green bar on top of the first bite, so a second paragraph there swells the bar. Everything else about the thing goes in the `## What <thing> is` bite.
+
+**Don't describe the lesson to the reader.** No sentences about the page itself: "This opening lesson installs and runs nothing", "This short lesson is only a map", "This introduction is orientation only", "This introduction routes you through the list honestly", "Lesson 01 is distinct from this introduction". They state the obvious and push the teaching down. Say what the thing *is*, and let the route and "Before you start" show what the lesson does. `python3 scripts/long-bites.py <subject>` prints each lesson's first bite, so a lesson that opens with anything else is easy to find.
 
 ## Fitting a bite on one screen
 

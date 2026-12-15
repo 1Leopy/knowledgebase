@@ -4,14 +4,12 @@ id: 826aae60-3c5a-4a54-97ed-26370d4a6c13
 
 # Introduction to Systems Simulation
 
-Systems simulation is building a model of a real or planned system on a computer and running it over time, so you can compare ways of running it without touching the real thing.
+**Systems simulation is building a model of a real or planned system on a computer and running it over time, so you can compare ways of running it without touching the real thing.**
 
 ## Before you start
 <!-- bite: 61c0c3d4-e2ae-4801-b2b9-85c2f3afb772 -->
 
 No background is needed beyond school mathematics and basic probability, according to the index. If probability feels rusty, [[mathematics/05-probability-statistics/index|probability and statistics]] is the other-subject refresh to use first. Lesson 01 itself needs no background.
-
-After this introduction you will be able to:
 
 1. say what a system, a model and a simulation are, in plain words;
 2. name the broad parts of the route in order;
@@ -19,19 +17,19 @@ After this introduction you will be able to:
 
 Study route: start with lesson 01 and read in order. The early parts give the vocabulary everything else uses.
 
-## Think of it like this
-<!-- bite: dcdd93da-b777-4ce2-a165-37d59ce233bf -->
-
-Think of a flight simulator. A pilot sits in a fake cockpit, moves the controls, and the instruments behave as they would in the air. She can practise bad weather, make mistakes, crash, and walk away unhurt, because nothing real is at risk. A simulation does the same kind of thing for a bank, a hospital ward or a factory: build a working copy, try changes in it, and learn there instead of on the real system.
-
-**Where the analogy stops working.** A flight simulator copies one cockpit closely. A simulation model only ever keeps the parts you chose to keep for your question. Leave out the queue rule, the arrival pattern or a way customers give up waiting, and the copy will run smoothly while giving you the wrong answer. That is why much of this subject is about choosing inputs and checking the model, not only running it.
-
 ## What systems simulation is
 <!-- bite: b533d3d1-f662-45f3-ba60-a6e82ce36829 -->
 
 A system is a collection of elements that together produce results the elements cannot produce alone — tellers, customers and rules in a bank, for example. A model is a copy of something, real or imagined, used instead of the real thing. A simulation is running that model over time, experimenting on the copy instead of on the real system.
 
 The subject exists for questions that are expensive, slow or dangerous to try directly: would a third teller cut the queue, how many beds are needed on a busy night, will new traffic lights clear a junction faster? Hiring, rebuilding or closing things to find out would take time and money and could harm people. A model lets you try several answers in seconds, provided the model keeps the right features and its random inputs resemble reality. Simulation is not always the right tool — a formula or common sense may answer a simple question better — and knowing when not to simulate is part of the subject.
+
+## Think of it like this
+<!-- bite: dcdd93da-b777-4ce2-a165-37d59ce233bf -->
+
+Think of a flight simulator. A pilot sits in a fake cockpit, moves the controls, and the instruments behave as they would in the air. She can practise bad weather, make mistakes, crash, and walk away unhurt, because nothing real is at risk. A simulation does the same kind of thing for a bank, a hospital ward or a factory: build a working copy, try changes in it, and learn there instead of on the real system.
+
+**Where the analogy stops working.** A flight simulator copies one cockpit closely. A simulation model only ever keeps the parts you chose to keep for your question. Leave out the queue rule, the arrival pattern or a way customers give up waiting, and the copy will run smoothly while giving you the wrong answer. That is why much of this subject is about choosing inputs and checking the model, not only running it.
 
 ## What you'll learn in this subject
 <!-- bite: 23de9366-a504-41a1-878d-568dd89484c2 -->

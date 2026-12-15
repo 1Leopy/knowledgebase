@@ -6,8 +6,6 @@ id: a7b85d9f-0a45-475f-9b7b-0996179e8640
 
 **MongoDB is a document database: it stores records as JSON-like documents instead of rows in tables.**
 
-This subject is the MongoDB side of the databases subject: what this engine does with documents, queries, indexes, safe writing and running something in production. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: d794110d-abe7-4ef2-a637-1f1a8a34164c -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what MongoDB is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What MongoDB is
+<!-- bite: a89e2384-eb8e-44ba-a9d4-2dbfab1c0bee -->
+
+This subject is the MongoDB side of the databases subject: what this engine does with documents, queries, indexes, safe writing and running something in production.
+
+MongoDB exists for records that sit naturally as one self-contained document, read and written as a unit. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so MongoDB's job here is to hold that business as documents whose names, prices and totals match the relational subject's seed throughout.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its document-model lesson owns the idea itself. This subject is narrower: it teaches what MongoDB specifically does with that idea. Reach for a document database such as MongoDB when the thing you read together also changes together, and when the shape of one record may vary from the next. Reach for a relational engine instead when the main work is asking questions that join many kinds of record, or when one fact must live in exactly one place, which is the shape the relational subjects assume.
 
 ## Think of it like this
 <!-- bite: 1730afdb-fab1-449b-893e-1cf636c24584 -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture a stack of order cards on the Mama Put counter. Each card is one order, complete in itself: the customer, the dishes, the extras tucked inside that card, and what was paid. Most cards look alike, but one order notes an allergy in a corner while another lists a second delivery address, and neither card needs a whole new form. Cards are gathered into piles by kind, so finding a customer's orders means going to that pile, not rebuilding the order from separate books.
 
 **Where the analogy stops working:** paper cards cannot be searched, counted and grouped quickly across thousands of orders, and loose cards can be lost or copied badly. MongoDB keeps the document shape in software, with queries and indexes over those documents, and this subject teaches when to keep related facts inside one document and when to point to another.
-
-## What MongoDB is
-<!-- bite: a89e2384-eb8e-44ba-a9d4-2dbfab1c0bee -->
-
-MongoDB exists for records that sit naturally as one self-contained document, read and written as a unit. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so MongoDB's job here is to hold that business as documents whose names, prices and totals match the relational subject's seed throughout.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its document-model lesson owns the idea itself. This subject is narrower: it teaches what MongoDB specifically does with that idea. Reach for a document database such as MongoDB when the thing you read together also changes together, and when the shape of one record may vary from the next. Reach for a relational engine instead when the main work is asking questions that join many kinds of record, or when one fact must live in exactly one place, which is the shape the relational subjects assume.
 
 ## What you'll learn in this subject
 <!-- bite: d3f52789-e8f9-43d0-a65b-82dbae714550 -->

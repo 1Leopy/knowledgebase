@@ -6,8 +6,6 @@ id: 2c4b93d7-25cd-4d58-9b85-d686eabb7316
 
 **Cassandra is a wide-column database built to spread huge amounts of writes across many machines with no single leader.**
 
-This subject is the Cassandra side of the databases subject: what this engine does with tables designed around queries, safe writing across machines, and running something in production. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: aa4b6495-865c-4e5f-86a2-006ac79935f6 -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what Cassandra is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What Cassandra is
+<!-- bite: 67cdec94-f4db-4a5d-9ec4-21ccae0cb4ee -->
+
+This subject is the Cassandra side of the databases subject: what this engine does with tables designed around queries, safe writing across machines, and running something in production.
+
+Cassandra exists for workloads where writes arrive in huge volume and must be spread across many machines, with no single leader to become a bottleneck. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Cassandra's job here is to hold that business in tables designed backwards from the questions they must answer.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the wide-column idea. This subject is narrower: it teaches what Cassandra specifically does with that idea, in its own query language. Reach for Cassandra when a flood of writes across many machines is the problem, and when you know the questions in advance well enough to design tables for them. Reach for a relational engine instead when the main work is flexible questions joining many kinds of record on one well-run server, which is the shape the relational subjects assume.
 
 ## Think of it like this
 <!-- bite: 6d416915-bbae-4f63-aa2d-ac0c0b7155af -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture a chain of busy Mama Put branches, each with its own order counter and its own stack of order slips. No single head office has to approve every order: a branch takes the order, writes it down, and shares copies with the other branches when it can. If one counter closes for the night, the chain keeps trading, and the slips that arrive late are still sorted into the piles when they turn up.
 
 **Where the analogy stops working:** paper slips do not reconcile themselves, and a branch cannot be allowed to invent its own filing system. Cassandra decides in advance which machine holds which rows, how copies are kept in step, and which questions a table was built to answer quickly — and refuses the rest, which is the habit this subject teaches you to design around.
-
-## What Cassandra is
-<!-- bite: 67cdec94-f4db-4a5d-9ec4-21ccae0cb4ee -->
-
-Cassandra exists for workloads where writes arrive in huge volume and must be spread across many machines, with no single leader to become a bottleneck. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Cassandra's job here is to hold that business in tables designed backwards from the questions they must answer.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the wide-column idea. This subject is narrower: it teaches what Cassandra specifically does with that idea, in its own query language. Reach for Cassandra when a flood of writes across many machines is the problem, and when you know the questions in advance well enough to design tables for them. Reach for a relational engine instead when the main work is flexible questions joining many kinds of record on one well-run server, which is the shape the relational subjects assume.
 
 ## What you'll learn in this subject
 <!-- bite: 3abeddb5-82b5-4683-92aa-2c27c4d95bc3 -->

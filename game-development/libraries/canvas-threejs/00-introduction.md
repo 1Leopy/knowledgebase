@@ -4,21 +4,12 @@ id: d862ffe3-d413-4de6-acb1-6951b07956ce
 
 # Introduction to Canvas and Three.js
 
-Canvas and Three.js are how this subject builds two complete games in TypeScript in the browser: the first drawn on the browser's canvas, the second drawn in three dimensions with Three.js.
+**Canvas and Three.js are how this subject builds two complete games in TypeScript in the browser: the first drawn on the browser's canvas, the second drawn in three dimensions with Three.js.**
 
 ## Before you start
 <!-- bite: 53ddc33c-420b-4ec2-a5cc-731db6939d72 -->
 
-Nothing needs installing for this introduction. The subject assumes TypeScript or JavaScript basics such as variables, functions, objects, conditionals and loops (see [[programming-fundamentals/index|Programming Fundamentals]]). Before lesson 01 you will need Node and npm ready, since Node runs the TypeScript lessons; lesson 01 sets up the project itself. The theory lives in [[game-development/index|Game Development]], whose opening notes lesson 01 asks you to read.
-
-After this introduction you will be able to say what each tool draws, name the two games in order, and say what to have ready before lesson 01.
-
-## Think of it like this
-<!-- bite: 658f85f1-c707-42f8-aeff-4d2a94ca564e -->
-
-Think of the browser as a stage almost every computer and phone already has in the room. The canvas is a drawing board on that stage: your code paints every pixel, frame after frame, and nothing appears unless you paint it. Three.js dresses the same stage in three dimensions, with a camera looking at lit objects placed in space. Because the stage is the browser, there is little to bring with you, and shipping a game means handing over the finished files.
-
-The analogy stops at the stage doors. A set stays put once built; a browser game must redraw many times a second, at the same speed on a slow laptop and a fast monitor, on screens of many sizes.
+The subject assumes TypeScript or JavaScript basics such as variables, functions, objects, conditionals and loops (see [[programming-fundamentals/index|Programming Fundamentals]]). Before lesson 01 you will need Node and npm ready, since Node runs the TypeScript lessons; lesson 01 sets up the project itself. The theory lives in [[game-development/index|Game Development]], whose opening notes lesson 01 asks you to read.
 
 ## What Canvas and Three.js are
 <!-- bite: b8011508-73c5-4f5d-88cc-abb3cac33aec -->
@@ -28,6 +19,13 @@ The canvas is the part of a web page your code paints on directly — a rectangl
 Three.js is a library for drawing three-dimensional scenes in the browser. Together they cover both games here: you write the loop, physics, collisions and enemies yourself, with no game editor in between.
 
 One honest note on the lessons: they are not all stored the same way. Some are single files in this folder; many middle lessons live in their own folders. The numbering and the order on the subject index are the route either way — follow the numbers, not the file shapes.
+
+## Think of it like this
+<!-- bite: 658f85f1-c707-42f8-aeff-4d2a94ca564e -->
+
+Think of the browser as a stage almost every computer and phone already has in the room. The canvas is a drawing board on that stage: your code paints every pixel, frame after frame, and nothing appears unless you paint it. Three.js dresses the same stage in three dimensions, with a camera looking at lit objects placed in space. Because the stage is the browser, there is little to bring with you, and shipping a game means handing over the finished files.
+
+The analogy stops at the stage doors. A set stays put once built; a browser game must redraw many times a second, at the same speed on a slow laptop and a fast monitor, on screens of many sizes.
 
 ## What you'll learn in this subject
 <!-- bite: 508ef91d-3f8e-4a7b-bd3b-53a921130bcc -->

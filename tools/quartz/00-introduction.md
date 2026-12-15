@@ -4,21 +4,12 @@ id: 814910d1-3c47-498d-b510-4f1e46a00551
 
 # Introduction to Quartz
 
-Quartz is a static site generator: it turns markdown notes into a website of pages, with no server and no database behind it.
+**Quartz is a static site generator: it turns markdown notes into a website of pages, with no server and no database behind it.**
 
 ## Before you start
 <!-- bite: 447220f8-3e1f-4267-ba1a-28c3fd3efe20 -->
 
-Nothing needs installing for this introduction. These are intermediate notes about one real site — this vault's publishing setup — so they assume you keep notes in markdown and can open a configuration file. Lesson 01 starts with what happens between a markdown file and a page on the internet, before any configuration is touched.
-
-After this introduction you will be able to say what Quartz does and why every change needs a rebuild, sketch the stages a note passes through, and list the six notes in order.
-
-## Think of it like this
-<!-- bite: 7303b770-4c67-4e2e-b874-eedda8885aad -->
-
-Think of Quartz as a printing press in a back room. Manuscripts — your markdown notes — go in at one end, are found, read and cleaned up, and come out at the other as finished pages. Nobody edits the printed copies; to change the book you change a manuscript and run the press again. Some jobs can only be done on one manuscript at a time, while others, like the index of links between pages, need every manuscript read first.
-
-The analogy stops at the press room door. A printed page is fixed, but a Quartz page still carries interactive pieces that run in the reader's browser, from scripts the press bundled in.
+These are intermediate notes about one real site — this vault's publishing setup — so they assume you keep notes in markdown and can open a configuration file. Lesson 01 starts with what happens between a markdown file and a page on the internet, before any configuration is touched.
 
 ## What Quartz is
 <!-- bite: 923933ba-c372-43a3-8f38-9ae63e494095 -->
@@ -28,6 +19,13 @@ Quartz reads markdown, runs it through a chain of plugins, and writes finished w
 The build runs in stages — find the files, parse each one, filter out what should not be published, then assemble and write the pages — and a plugin can only do what its stage allows. Anything needing all the notes at once, such as backlinks or the graph view, waits for the final stage.
 
 In the current major version, pieces such as the explorer, graph and search are separate installed packages, so when documentation is ambiguous you can read the shipped code. These notes are grounded in this site's actual configuration, not generic documentation.
+
+## Think of it like this
+<!-- bite: 7303b770-4c67-4e2e-b874-eedda8885aad -->
+
+Think of Quartz as a printing press in a back room. Manuscripts — your markdown notes — go in at one end, are found, read and cleaned up, and come out at the other as finished pages. Nobody edits the printed copies; to change the book you change a manuscript and run the press again. Some jobs can only be done on one manuscript at a time, while others, like the index of links between pages, need every manuscript read first.
+
+The analogy stops at the press room door. A printed page is fixed, but a Quartz page still carries interactive pieces that run in the reader's browser, from scripts the press bundled in.
 
 ## What you'll learn in this subject
 <!-- bite: aa42691e-3d8b-47d3-be6e-31f0bcf4acf8 -->

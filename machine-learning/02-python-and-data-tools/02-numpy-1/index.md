@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `numpy_basics.py`, which loads all 731 days of plates and works out totals, takings and busy days without a single loop, then times itself against plain Python.
 
-## Where we stopped
-<!-- bite: 292da2e2-cfb7-4569-be82-bf94a4d96321 -->
-
-`first_week.py` reports Mama Put's first week with plain Python lists. Every calculation went through the week one number at a time. Now we take the whole `plates_sold` column, all 731 days, and do the same jobs the NumPy way.
-
 ## What NumPy is
 <!-- bite: bc4343b0-1130-4f9f-812a-728bbcd47ff8 -->
 
@@ -39,6 +34,11 @@ A Python list is like a sack. You can put anything in it: a yam, a phone, a bag 
 A NumPy array is like a crate of identical bottles in fixed slots. Every slot holds the same kind of thing, in the same size, side by side. Because of that, a machine can stamp every bottle in one pass, without checking what each one is.
 
 **Where the picture stops working.** A crate has a fixed number of slots and only takes bottles. That part is true of arrays too: they hold one type and don't grow. But the "machine" isn't magic. It's a fast loop written in C, hidden inside NumPy, still going item by item, just millions of times faster than Python.
+
+## Where we stopped
+<!-- bite: 292da2e2-cfb7-4569-be82-bf94a4d96321 -->
+
+`first_week.py` reports Mama Put's first week with plain Python lists. Every calculation went through the week one number at a time. Now we take the whole `plates_sold` column, all 731 days, and do the same jobs the NumPy way.
 
 ## Terms used in NumPy
 <!-- bite: 975dc788-bcad-4b42-9007-8b361ff3dc9b -->

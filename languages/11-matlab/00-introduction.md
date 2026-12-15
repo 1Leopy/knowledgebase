@@ -4,12 +4,12 @@ id: 0100d668-7b14-4614-bc38-975842784dfd
 
 # Introduction to MATLAB
 
-MATLAB is a programming environment built for numbers, where you work with matrices, plot the results, and reach for specialist toolboxes when a problem needs them. This introduction orients you to that purpose and to the planned route, while being clear that the lessons themselves are not written yet.
+**MATLAB is a programming environment built for numbers, where you work with matrices, plot the results, and reach for specialist toolboxes when a problem needs them.**
 
 ## Before you start
 <!-- bite: b9b2ff29-3e8c-49d8-812f-f8a9d3adfbd8 -->
 
-One status point comes first: every lesson in this subject is currently a stub marked as coming soon, so this introduction can show you the intended route but cannot honestly promise finished teaching. With that understood, the useful preparation is modest. Be comfortable reading a table of numbers and a simple graph. No earlier programming experience is assumed, because the planned route teaches programming after the environment and saved files.
+With that understood, the useful preparation is modest. Be comfortable reading a table of numbers and a simple graph. No earlier programming experience is assumed, because the planned route teaches programming after the environment and saved files.
 
 After this lesson you will be able to:
 
@@ -18,7 +18,14 @@ After this lesson you will be able to:
 - say what you will eventually write and draw once the lessons are written, namely short saved scripts and functions, plots of data and functions, and later examples that work with symbols instead of only numbers;
 - know what to ready before the first lesson: check what MATLAB access your course or university provides, and bring one numerical question or data table you want to explore.
 
-Read this introduction first, then stop and try the check near the end before moving on.
+## What MATLAB is
+<!-- bite: 17448317-43c4-4f33-b73c-036b43d46d16 -->
+
+MATLAB is described in the subject index as a programming environment built for numbers. You type maths on matrices, which are tables of numbers treated as single working objects, plot the results, and reach for toolboxes for control, signals and more. In short: calculation, picture and specialist extension belong together.
+
+The word environment matters. The planned first lesson is about the desktop, the command window and the workspace, the places where you type, see inputs and inspect what is currently held. Only after that does the route move to saved script and function files, then to programming with variables, matrices, loops, conditions and functions. In other words, the subject is planned to start by showing you where work happens before asking you to save and structure that work.
+
+No wider claim is needed here.
 
 ## Think of it like this
 <!-- bite: a431a2eb-4f4c-45ae-be74-9a853eb7cd6b -->
@@ -27,19 +34,10 @@ Think of a well-equipped workbench for someone who works with numbers all day. T
 
 Where the analogy stops working is that a bench mostly holds objects, while MATLAB also remembers your working and lets you save repeatable steps. The planned script lessons turn a one-off calculation into something you can run again. The toolbox lessons then add specialist drawers for areas such as control and signals, and the final planned lesson steps away from measuring with numbers at all and works with symbols.
 
-## What MATLAB is
-<!-- bite: 17448317-43c4-4f33-b73c-036b43d46d16 -->
-
-MATLAB is described in the subject index as a programming environment built for numbers. You type maths on matrices, which are tables of numbers treated as single working objects, plot the results, and reach for toolboxes for control, signals and more. That sentence is the whole orientation in miniature: calculation, picture and specialist extension belong together.
-
-The word environment matters. The planned first lesson is about the desktop, the command window and the workspace, the places where you type, see inputs and inspect what is currently held. Only after that does the route move to saved script and function files, then to programming with variables, matrices, loops, conditions and functions. In other words, the subject is planned to start by showing you where work happens before asking you to save and structure that work.
-
-No wider claim is needed here. This introduction does not compare MATLAB with other numerical tools, because the subject index does not make that comparison. It makes the narrower, supported claim that MATLAB is for matrix-based numerical work with plotting and specialist toolboxes, and that this subject is planned around that purpose.
-
 ## What you'll learn in this subject
 <!-- bite: f7458d8a-677b-44aa-8864-076b62779497 -->
 
-The planned route has seven lessons after this introduction, and at the time of writing each one is a stub. Read the list as a map of intent, not as finished teaching. Environment comes before saved files, saved files before programming, and programming before the richer visualisation and toolbox work.
+Read the list as a map of intent, not as finished teaching. Environment comes before saved files, saved files before programming, and programming before the richer visualisation and toolbox work.
 
 1. The MATLAB environment: the desktop, the command window and the workspace.
 2. Saved script and function files: keeping work so it can be run again.

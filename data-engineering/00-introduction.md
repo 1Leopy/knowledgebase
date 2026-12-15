@@ -6,8 +6,6 @@ id: 593ad788-ce8f-48b4-82da-ba3d101cecb7
 
 **Data engineering is building the systems that collect a company's data from everywhere it is created, clean it up, and deliver it to the people and programs that analyse it.**
 
-This short lesson is only a map. It says what the subject is about, why systems that run a business are kept separate from systems that analyse it, and the route from where data lives to checking it is right. Lesson 01 then teaches that split and the pipeline shape properly.
-
 ## Before you start
 <!-- bite: ef75406e-e13c-4990-9777-284dddec505d -->
 
@@ -15,21 +13,10 @@ You should know [[databases/01-your-first-sql|basic SQL]] and what a [[databases
 
 Before lesson 01, picture a business whose records live in several places: an app here, payments there, logs elsewhere. That scattered picture makes each later lesson placeable.
 
-After this introduction you will be able to:
-
 - say in your own words what data engineering is for;
 - say why running a business and analysing it pull towards different systems;
 - name the route from storage to data quality;
 - say what you will have done, and what to have ready before lesson 01.
-
-## Think of it like this
-<!-- bite: c4bc771c-694c-4106-92d3-d04912b34c01 -->
-
-Think of the supply chain behind a busy kitchen. Ingredients arrive from many suppliers, in different packaging, at different times. Somebody checks them in, sorts what needs sorting, keeps raw deliveries raw where they should stay raw, and stores everything in a pantry the cooks can work from. The cooks are not the meal's whole story, but nothing they serve exists without that chain.
-
-Data engineering is that chain for company records. Sources are copied out, combined and tidied into a place built for analysis, so analysts, dashboards and models cook from kept ingredients rather than supplier packaging.
-
-The analogy stops at copying. Data can be copied and re-shaped without being consumed, and a bad delivery can be traced and redone. Pipelines must also survive partial failure, so safe rerunning, scheduling and checking the data itself are core plumbing.
 
 ## What data engineering is
 <!-- bite: f6f2d643-dc38-4b9b-a153-688090ceb7d5 -->
@@ -39,6 +26,15 @@ The subject exists because systems that run a business are built for doing busin
 Below this subject sit [[databases/index|databases]]. Above it sit its customers: [[data-analysis/index|Data Analysis]] on one side, and the modelling subjects on the other, with [[machine-learning/index|Machine Learning]] named in the index as a major consumer. The boundary is practical: get data to the right place, in a shape people can trust, and be able to say where every number came from.
 
 Modern practice, taught in lesson 01, loads raw data into the warehouse first and transforms it there. That habit shapes the route: storage first, then movement, then transformation, scheduling, modelling and checking.
+
+## Think of it like this
+<!-- bite: c4bc771c-694c-4106-92d3-d04912b34c01 -->
+
+Think of the supply chain behind a busy kitchen. Ingredients arrive from many suppliers, in different packaging, at different times. Somebody checks them in, sorts what needs sorting, keeps raw deliveries raw where they should stay raw, and stores everything in a pantry the cooks can work from. The cooks are not the meal's whole story, but nothing they serve exists without that chain.
+
+Data engineering is that chain for company records. Sources are copied out, combined and tidied into a place built for analysis, so analysts, dashboards and models cook from kept ingredients rather than supplier packaging.
+
+The analogy stops at copying. Data can be copied and re-shaped without being consumed, and a bad delivery can be traced and redone. Pipelines must also survive partial failure, so safe rerunning, scheduling and checking the data itself are core plumbing.
 
 ## What you'll learn in this subject
 <!-- bite: 33989484-de18-4095-b45e-89dc4cbf93ca -->

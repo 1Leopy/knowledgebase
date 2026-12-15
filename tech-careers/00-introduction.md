@@ -6,12 +6,10 @@ id: fe19ee88-1652-4fc2-9755-a0d9630daf4b
 
 **A tech career is the kind of work you do with computers for a living: building software, working with data, keeping systems safe and running, or designing the machines themselves.**
 
-This short lesson is only a map. It says what this subject covers, how its lessons are built so jobs can be compared, and what route it takes. This subject teaches no job skill itself; it points to the subjects that teach the skills, so it works as a map of the whole vault.
-
 ## Before you start
 <!-- bite: 6af20f05-d04a-4600-b252-74d9400271c8 -->
 
-Nothing is required. The first lesson of this subject says it is meant to be read before you have picked anything, and this introduction is meant the same way. It helps to have a rough sense of work you currently do or have done, because the first lesson asks what suits you, but no prior subject in this vault and no job experience is assumed.
+Nothing is required.
 
 After this lesson you will be able to:
 
@@ -20,7 +18,14 @@ After this lesson you will be able to:
 - name the groups of jobs the route passes through, and where the choosing lessons sit;
 - say what your next step is if you have not yet picked a direction.
 
-This introduction makes no promise about any particular job and quotes no pay or market figure; those belong in the career lessons, with their sources attached.
+## What Tech Careers is
+<!-- bite: 8ec29a71-e65d-4b24-85e6-9629cf9c0260 -->
+
+This subject teaches no job skill itself; it points to the subjects that teach the skills, so it works as a map of the whole vault.
+
+Tech careers is a career-choice subject, not a skills subject. Each lesson takes one job, or a small family of jobs that do the same work, and treats it the same way every time: what the job is, with a picture of a normal day; where it is heading, with the reason given in the lesson; what you need to know, as links to lessons in this vault that teach it; how people actually get in; and the local angle, including remote work and what the job pays here, as reported in that lesson's sources.
+
+Because every lesson asks the same five questions, lessons can be compared honestly. Because each skill is taught once, in its own subject, this subject links rather than repeats, and says so where no subject exists yet.
 
 ## Think of it like this
 <!-- bite: 21d69b95-6128-4b0a-9e9a-507f1443c93e -->
@@ -28,15 +33,6 @@ This introduction makes no promise about any particular job and quotes no pay or
 Think of choosing where to trade in a busy market town. You would not ask only which stall makes the most money. You would ask which market has the customers, whether that trade is bringing in more or fewer people than it used to, what you need in start-up stock and skills to begin, and whether you would enjoy standing in that stall every day for years. The richest trade you hate, you will leave.
 
 Where the analogy stops working: skills carry between tech roles, so you can move between jobs more easily than between market trades. Choosing a direction matters more than choosing a title for life.
-
-## What Tech Careers is
-<!-- bite: 8ec29a71-e65d-4b24-85e6-9629cf9c0260 -->
-
-Tech careers is a career-choice subject, not a skills subject. Each lesson takes one job, or a small family of jobs that do the same work, and treats it the same way every time: what the job is, with a picture of a normal day; where it is heading, with the reason given in the lesson; what you need to know, as links to lessons in this vault that teach it; how people actually get in; and the local angle, including remote work and what the job pays here, as reported in that lesson's sources.
-
-Because every lesson asks the same five questions, lessons can be compared honestly. Because each skill is taught once, in its own subject, this subject links rather than repeats, and says so where no subject exists yet.
-
-This introduction leaves every specific claim about growth, pay, and demand to the individual career lesson that cites its report.
 
 ## What you'll learn in this subject
 <!-- bite: 7653bd5a-6a69-432f-8d07-9d31725e87ce -->

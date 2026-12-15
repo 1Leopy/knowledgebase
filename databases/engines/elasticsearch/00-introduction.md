@@ -6,8 +6,6 @@ id: 6ec09060-945b-4b42-9974-ef50f715ea30
 
 **Elasticsearch is a distributed search and analytics engine (built on Lucene) that stores JSON documents in inverted indexes, so text questions are answered by relevance ranking instead of table scans.**
 
-This subject is the Elasticsearch side of the databases subject: what this search engine does beside a main database, and how its copies are modelled, queried, kept in step and run. This opening lesson installs and runs nothing, and claims no live behaviour from any server. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: 631f048b-cec4-4c93-adbb-d7e840e62bff -->
 
@@ -18,12 +16,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what Elasticsearch is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What Elasticsearch is
+<!-- bite: c58df166-1776-42a7-a3e9-8120f5b2c47c -->
+
+This subject is the Elasticsearch side of the databases subject: what this search engine does beside a main database, and how its copies are modelled, queried, kept in step and run.
+
+Elasticsearch exists to answer text questions by relevance ranking rather than by scanning rows one by one. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Elasticsearch's job here is the searchable copy: a dish index first, then customer search, with everything held here a rebuildable copy of a PostgreSQL row.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the document and search ideas. This subject is narrower: it teaches what Elasticsearch specifically does with those ideas. Reach for a search engine when the question is "find the text most like this, best matches first" and a rebuilt copy is acceptable. Reach for a relational engine instead as the home of the records themselves, where orders and payments must agree, which is why PostgreSQL stays the system of record throughout this subject. This subject is written-not-run, so it claims no live server behaviour; its replies are modelled shapes to verify when you run them.
 
 ## Think of it like this
 <!-- bite: 334ba4b8-3fc1-4a97-ac61-637488d314aa -->
@@ -31,13 +36,6 @@ After this introduction you will be able to:
 Picture the index at the back of a fat cookbook. The recipes themselves sit in page order, but at the back every ingredient and keyword lists the pages where it appears, so finding everything with jollof or chicken takes seconds. The index cards are even sorted into likely usefulness, so the best matches are promised first instead of every page being read in order.
 
 **Where the analogy stops working:** a printed index never changes, while menus change daily and must be re-indexed, kept in step with the kitchen's real order book, and copied across machines. Here PostgreSQL stays that order book, and Elasticsearch is a rebuildable search copy beside it — a habit this subject teaches from the first index to keeping the copy in sync.
-
-## What Elasticsearch is
-<!-- bite: c58df166-1776-42a7-a3e9-8120f5b2c47c -->
-
-Elasticsearch exists to answer text questions by relevance ranking rather than by scanning rows one by one. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so Elasticsearch's job here is the searchable copy: a dish index first, then customer search, with everything held here a rebuildable copy of a PostgreSQL row.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the document and search ideas. This subject is narrower: it teaches what Elasticsearch specifically does with those ideas. Reach for a search engine when the question is "find the text most like this, best matches first" and a rebuilt copy is acceptable. Reach for a relational engine instead as the home of the records themselves, where orders and payments must agree, which is why PostgreSQL stays the system of record throughout this subject. This subject is written-not-run, so it claims no live server behaviour; its replies are modelled shapes to verify when you run them.
 
 ## What you'll learn in this subject
 <!-- bite: f0170616-97e4-4481-8e83-c555b60723d8 -->

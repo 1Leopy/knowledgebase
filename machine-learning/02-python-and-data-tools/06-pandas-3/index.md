@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `pandas_prices.py`, which joins the price change to the sales, works out the real takings for each year, lists the five best days, looks up Christmas Day, and times a row loop against a vectorised sum.
 
-## Where we stopped
-<!-- bite: 3d42129b-f334-4426-92a4-bfe26b8f3176 -->
-
-`pandas_groups.py` added takings, months and busy levels, and printed averages by group. But the takings assumed ₦1,500 for every plate, and in 2025 that's wrong. The right price is in a second, tiny table.
-
 ## What joining is
 <!-- bite: 4ed75329-e992-47b5-9d23-15e2c0182cd8 -->
 
@@ -41,6 +36,11 @@ To work out each day's takings, she goes down the notebook, reads each day's yea
 That's a merge: for each row on the left, find the matching row on the right by a shared key, and copy its columns across.
 
 **Where the picture stops working.** If the card had no line for 2025, she'd notice and stop. pandas doesn't stop: depending on the kind of join, it either quietly drops every 2025 day, or keeps them with an empty price. You have to choose, and check.
+
+## Where we stopped
+<!-- bite: 3d42129b-f334-4426-92a4-bfe26b8f3176 -->
+
+`pandas_groups.py` added takings, months and busy levels, and printed averages by group. But the takings assumed ₦1,500 for every plate, and in 2025 that's wrong. The right price is in a second, tiny table.
 
 ## Terms used in this lesson
 <!-- bite: 4e67c2c3-4a2b-4796-96de-0953e5ad73c0 -->

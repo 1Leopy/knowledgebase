@@ -4,9 +4,7 @@ id: bc798b85-34ea-4ce4-9d98-7cc61185cdfb
 
 # Introduction to C#
 
-**C# is Microsoft's programming language, used for business applications, websites and games made with the Unity engine.** It runs on a platform that works on Windows, Mac and Linux.
-
-This short lesson is only a map. It says what C# is for and what route this subject takes through it, so lesson 01 can get straight to why C# exists and to its toolchain.
+**C# is Microsoft's programming language, used for business applications, websites and games made with the Unity engine.**
 
 ## Before you start
 <!-- bite: e2849d4c-730d-4102-95aa-8da3f0d1d12b -->
@@ -22,19 +20,21 @@ After this lesson you will be able to:
 
 Read in order. Lessons 01 to 03 are the model, the next four are the features that define the language, and the rest are runtime and practice. Nothing here installs anything or asks you to write code.
 
+## What C# is
+<!-- bite: 0e98ccaf-54e5-4337-b326-42be6cdc5df6 -->
+
+C# runs on a platform that works on Windows, Mac and Linux.
+
+The subject index puts C#'s design idea in one line: it is what Java would look like if it had shipped its good ideas faster. Value types, generics that keep their type information while running, records, pattern matching, querying data in the language itself, and asynchronous code all arrived years earlier than in its closest neighbour. Lesson 01 calls it a statically typed, garbage-collected language, and the fair summary it gives is the one to carry: C# began as Microsoft's answer to Java and has since overtaken it on language design.
+
+That shape suits large company backends, business applications, websites and games, across Windows, Mac and Linux. It is deliberately not a language for systems work that must run without a runtime underneath, for scripting and data science, or for places where a garbage collector pause is unacceptable. The web frameworks built on C# and the game engine work itself live in their own subjects; this one teaches the language and the platform around it.
+
 ## Think of it like this
 <!-- bite: 4b642f42-5e23-49f0-80f5-eaf5c4f5d14d -->
 
 Think of a well-run office building that has been modernised steadily for years. The same building houses a busy reception desk, where files move constantly, and a quiet archive floor, where boxes sit undisturbed for a long time. C# lets you choose, type by type, whether a value is copied when handed over or shared by reference, so small values can travel the cheap way and larger shared things the other way.
 
 The analogy stops at the cost hidden inside it. Shared values are kept alive by a garbage collector, and in a place where every spare moment counts, such as a game loop, creating endless short-lived values can slow everything down. That tension between convenience and cost runs through the later lessons.
-
-## What C# is
-<!-- bite: 0e98ccaf-54e5-4337-b326-42be6cdc5df6 -->
-
-The subject index puts C#'s design idea in one line: it is what Java would look like if it had shipped its good ideas faster. Value types, generics that keep their type information while running, records, pattern matching, querying data in the language itself, and asynchronous code all arrived years earlier than in its closest neighbour. Lesson 01 calls it a statically typed, garbage-collected language, and the fair summary it gives is the one to carry: C# began as Microsoft's answer to Java and has since overtaken it on language design.
-
-That shape suits large company backends, business applications, websites and games, across Windows, Mac and Linux. It is deliberately not a language for systems work that must run without a runtime underneath, for scripting and data science, or for places where a garbage collector pause is unacceptable. The web frameworks built on C# and the game engine work itself live in their own subjects; this one teaches the language and the platform around it.
 
 ## What you'll learn in this subject
 <!-- bite: 99a60a23-4173-4d20-b278-cce9302f5b42 -->

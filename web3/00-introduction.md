@@ -6,8 +6,6 @@ id: 917253f5-cb34-4fff-b06e-670f37d19f01
 
 **A blockchain is a shared record of transactions, copied across thousands of computers, that nobody can secretly change and no single company controls.**
 
-This short lesson is only a map. It says what that shared record is for, what this subject builds on it, and when the honest answer is not to use a blockchain at all. Nothing is deployed and no contract is written here.
-
 ## Before you start
 <!-- bite: f0ea0c1b-bbe1-4398-a110-deed263fd57c -->
 
@@ -18,9 +16,19 @@ After this lesson you will be able to:
 - say in your own words what a blockchain is and what problem it removes a single keeper for;
 - state the honest test this subject applies to any blockchain idea before building on it;
 - name the core sections of the route in order, including which section the index tells you to read early;
-- say what this introduction does not cover, and where the framework guides sit beside the core.
 
 Read foundations first, then the honest assessment lesson placed second.
+
+## What Web3 is
+<!-- bite: 75e08358-5fee-4a0a-b216-74a7edde1243 -->
+
+Nothing is deployed and no contract is written here.
+
+Web3 is the umbrella name for applications built on blockchains. Normally one keeper holds the record of who owns what, and you trust it. A blockchain removes that single keeper: many computers hold a copy and follow strict cryptographic rules to agree on transactions and their order. Ethereum also runs small programs, called smart contracts.
+
+That structure buys one real offer: a state anyone can verify, agreed without trust, with no administrator who can rewrite, censor, or switch it off. Remove that need and an ordinary database usually does the job far more cheaply. This subject therefore teaches building properly and judging honestly whether a project needs a blockchain at all.
+
+A released contract cannot simply be patched, and attackers are well funded, so security work happens before release. That shapes much of the route.
 
 ## Think of it like this
 <!-- bite: 99d49b73-d0c0-410e-b517-9ccc30675700 -->
@@ -28,15 +36,6 @@ Read foundations first, then the honest assessment lesson placed second.
 Think of a village noticeboard that every household keeps a copy of. When a new notice goes up, the copies have to agree on what was posted and in what order, and nobody is in charge of the board. Changing an old notice would mean persuading most of the village to accept a different past, which is why what is already agreed is so hard to rewrite in secret.
 
 Where the analogy stops working: a blockchain must get automatic agreement from strangers who may be lying, using cryptographic rules and costly consensus on order. Most engineering and security failures live in that difference.
-
-## What Web3 is
-<!-- bite: 75e08358-5fee-4a0a-b216-74a7edde1243 -->
-
-Web3 is the umbrella name for applications built on blockchains. Normally one keeper holds the record of who owns what, and you trust it. A blockchain removes that single keeper: many computers hold a copy and follow strict cryptographic rules to agree on transactions and their order. Ethereum also runs small programs, called smart contracts.
-
-That structure buys one real offer: a state anyone can verify, agreed without trust, with no administrator who can rewrite, censor, or switch it off. Remove that need and an ordinary database usually does the job far more cheaply. This subject therefore teaches building properly and judging honestly whether a project needs a blockchain at all.
-
-A released contract cannot simply be patched, and attackers are well funded, so security work happens before release. That shapes much of the route.
 
 ## What you'll learn in this subject
 <!-- bite: fb126397-5e57-49ef-85e8-178231d19c76 -->
@@ -53,7 +52,7 @@ The core route, in the order the index presents it:
 8. **The Application Layer** — finance on the chain, tokens for unique items, groups run by token votes, and other uses, with a test for new proposals.
 9. **The Honest Assessment** — what survives the question of whether a database would do, how people actually lose money, regulation, and energy use.
 
-The index also presents framework guides organised by language. This introduction routes only the core sections above.
+The index also presents framework guides organised by language.
 
 ## Check your understanding
 <!-- bite: a68220e7-11b6-45b5-a91a-7595deabc577 -->

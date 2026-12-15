@@ -4,7 +4,7 @@ id: c394c972-b83b-42a1-aee5-30e5b80a1e12
 
 # Introduction to Chi
 
-**Chi is a small router for Go that adds route groups and shared middleware to the standard library, and changes nothing else.** This subject builds a backend the Chi way: orientation here, setup next, then the planned route below. This lesson installs nothing; its job is to say what this subject is about, what you will be learning, and what comes next.
+**Chi is a small router for Go that adds route groups and shared middleware to the standard library, and changes nothing else.**
 
 ## Before you start
 <!-- bite: d82eca3f-f698-47ad-bd92-d3a738196071 -->
@@ -16,19 +16,19 @@ You need the host language and a basic backend picture, and no new software for 
 
 After this lesson you will be able to say what Chi is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson — still a stub, its description taken from the index — will cover the Go toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
 
-## Think of it like this
-<!-- bite: 64c1ff59-6b64-44b8-8bae-09144fbfa710 -->
-
-Think of adding labelled signposts and rope barriers inside a building you already own. Signs show visitors which corridor leads where, and a barrier at one doorway can check everyone passing through it. The building's rooms and doors stay exactly as they were.
-
-The analogy stops at the walls. Chi does not rebuild your server, store your data or write your handlers; it only directs requests and shares steps between routes. That smallness is the claim, and also the limit.
-
 ## What Chi is
 <!-- bite: 02657582-8f13-4134-9df2-6636d3c42de8 -->
 
 A router is the part that looks at a request's address and sends it to the right code. The index stresses how small Chi's change is: its handlers and middleware are ordinary `net/http` types — Go's standard web types — so you can add Chi to a standard-library server, or take it out again, without rewriting a single handler. Shared middleware, for example a check every route in a group needs, can then be attached to a group once.
 
 That restraint is the subject's point. You choose Chi for grouping and sharing, while the rest of your server keeps the shape Go already gave it. The index presents Gin, not Chi, as the batteries-included alternative in Go.
+
+## Think of it like this
+<!-- bite: 64c1ff59-6b64-44b8-8bae-09144fbfa710 -->
+
+Think of adding labelled signposts and rope barriers inside a building you already own. Signs show visitors which corridor leads where, and a barrier at one doorway can check everyone passing through it. The building's rooms and doors stay exactly as they were.
+
+The analogy stops at the walls. Chi does not rebuild your server, store your data or write your handlers; it only directs requests and shares steps between routes. That smallness is the claim, and also the limit.
 
 ## What you'll learn in this subject
 <!-- bite: d05a2c15-9109-4eac-9ba1-75db843e93c6 -->
@@ -37,7 +37,7 @@ The subject index lays out a planned route, and most stops there are still marke
 
 Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
 
-Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests. That build is the plan the stubs describe — this introduction does not claim it already exists.
+Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests.
 
 ## Check your understanding
 <!-- bite: 35a69ec6-00ca-41a7-bb54-82008e851167 -->

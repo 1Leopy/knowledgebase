@@ -6,30 +6,17 @@ id: c321e9fc-5f6a-43d9-9f62-a7f9875fd661
 
 **AI automation is getting tasks that span several apps to run by themselves, when something happens or on a schedule, instead of a person clicking through every step.**
 
-This short lesson is only a map. It says what the subject is about, where it sits beside its neighbours, and the route from a first workflow to running your own server. Lesson 01 then teaches triggers and actions, and when a platform beats a small script.
-
 ## Before you start
 <!-- bite: 3e3ac104-5a85-47d8-a25a-ed86b008e257 -->
 
-Knowing [[backend/03-api-engineering/01-rest-resources-1/index|what an API is]] helps, because workflows spend their time asking one service to do something in another. Nothing needs installing for this introduction or lesson 01. Docker belongs much later, beside the self-hosting lesson, so it is not needed before lesson 01.
+Knowing [[backend/03-api-engineering/01-rest-resources-1/index|what an API is]] helps, because workflows spend their time asking one service to do something in another. Docker belongs much later, beside the self-hosting lesson, so it is not needed before lesson 01.
 
 Have one tedious, repeated task in mind if you can: something moving between forms, spreadsheets, inboxes and chat. You do not need to solve it here. A real candidate makes the route easier to judge.
-
-After this introduction you will be able to:
 
 - say in your own words what this subject is for;
 - name the route from core ideas to self-hosting;
 - say what you will have built by the end;
 - know what to have ready before lesson 01, and what can wait.
-
-## Think of it like this
-<!-- bite: 3ba92a1a-e489-48df-8c33-ee62ff6b1383 -->
-
-Think of a relay team inside one workplace. One person receives a form, passes a tidy note to the next desk, that desk records it, another sends the acknowledgement, and a fourth posts the news where the team will see it. Each person does one station well rather than carrying the whole job.
-
-An automation workflow is that relay drawn as connected steps across apps, with software doing the carrying.
-
-The analogy stops at reliability. Colleagues notice a duplicated message or a missing item; apps do not. A service can be down, a login can expire, the same message can arrive twice, and an AI step can follow misleading instructions hidden in text it reads. Much of this subject is the unglamorous machinery around each step: saved logins, history, retries, alerts, and giving each step only the access it needs.
 
 ## What workflow automation is
 <!-- bite: 44528a9e-d7c1-4598-a735-bd044b04f36d -->
@@ -41,6 +28,15 @@ The tool this course builds with is n8n, which lets you draw the steps as connec
 AI adds a different kind of step. Messy human text can now be sorted, extracted from or drafted against inside the workflow. That is also the risk: an AI step reads text supplied by other people, so it gets as little access as possible and is checked where consequences matter.
 
 Beside its neighbours, this subject is the practical middle ground. [[using-ai/index|Using AI]] is about chatting with AI well, without code. [[ai-engineering/index|AI Engineering]] goes deeper into building AI features in code. This subject uses AI inside workflows that ordinary processes can run, while keeping the human steps that should stay human.
+
+## Think of it like this
+<!-- bite: 3ba92a1a-e489-48df-8c33-ee62ff6b1383 -->
+
+Think of a relay team inside one workplace. One person receives a form, passes a tidy note to the next desk, that desk records it, another sends the acknowledgement, and a fourth posts the news where the team will see it. Each person does one station well rather than carrying the whole job.
+
+An automation workflow is that relay drawn as connected steps across apps, with software doing the carrying.
+
+The analogy stops at reliability. Colleagues notice a duplicated message or a missing item; apps do not. A service can be down, a login can expire, the same message can arrive twice, and an AI step can follow misleading instructions hidden in text it reads. Much of this subject is the unglamorous machinery around each step: saved logins, history, retries, alerts, and giving each step only the access it needs.
 
 ## What you'll learn in this subject
 <!-- bite: a4ff350b-0adf-408c-91ac-e2996c0ec709 -->

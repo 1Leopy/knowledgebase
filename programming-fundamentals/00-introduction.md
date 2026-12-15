@@ -6,12 +6,10 @@ id: 02aa3eb8-0b21-4fcd-aa17-3beeb8bafb08
 
 **Programming is writing instructions that a computer follows, step by step.**
 
-This short lesson is only a map. It says what a program is, why a computer with no judgement makes precision the whole game, and what route this subject takes. This course is for someone who has never written code. Nothing is set up and no code is written here, and no language need be picked first.
-
 ## Before you start
 <!-- bite: 284d14e0-e1d2-409c-a2b6-5e69df6adf13 -->
 
-No earlier subject in this vault is required. The index presents this as the starting course for a reader who has never written code, and says to read its notes in order and slowly because each one builds on the one before. A place to write and run code arrives in its own early lesson, so nothing needs to be installed for this orientation.
+No earlier subject in this vault is required. The index presents this as the starting course for a reader who has never written code, and says to read its notes in order and slowly because each one builds on the one before.
 
 After this lesson you will be able to:
 
@@ -22,21 +20,23 @@ After this lesson you will be able to:
 
 Reading about programming is not practising it; the notes become a skill in the practice that follows them.
 
-## Think of it like this
-<!-- bite: 1e2719f2-60d4-40c3-b047-39015d2abffe -->
-
-Think of giving directions to a tireless helper with no common sense. A person would handle an empty list or a badly typed number and ask about anything odd. The helper does none of that; it does exactly what you wrote.
-
-Where the analogy stops working: a helper can be asked a question and can notice ambiguity. A computer cannot, and a program can run perfectly while computing the wrong answer. Making implicit steps explicit is the core skill taught here.
-
 ## What Programming Fundamentals is
 <!-- bite: 7dc6f56c-9470-4149-8fa2-bf5a6087d0b2 -->
+
+This course is for someone who has never written code. Nothing is set up and no code is written here, and no language need be picked first.
 
 Programming fundamentals is the set of ideas that stay the same whichever language you later learn properly. A program is a sequence of instructions precise enough for a machine with no understanding to follow and produce a useful result. Languages exist because writing the machine's own tiny operations directly would be unreadable and tied to one processor family, so humans write in a notation with a mechanical translation down to what the processor runs. Every language is therefore a bargain between ease of expression and a translation step.
 
 From that fact, everything in the route follows. Strict grammar and readable error messages follow from no judgement. Names for values, decisions, repetition, collections, and reusable packaged steps follow from completeness. A method for finding mistakes, and planning on paper before typing, follow from the fact that complete instructions can still be wrong.
 
 The subject shows the same idea in more than one language so only the surface looks different, and what you learn carries over to the next language.
+
+## Think of it like this
+<!-- bite: 1e2719f2-60d4-40c3-b047-39015d2abffe -->
+
+Think of giving directions to a tireless helper with no common sense. A person would handle an empty list or a badly typed number and ask about anything odd. The helper does none of that; it does exactly what you wrote.
+
+Where the analogy stops working: a helper can be asked a question and can notice ambiguity. A computer cannot, and a program can run perfectly while computing the wrong answer. Making implicit steps explicit is the core skill taught here.
 
 ## What you'll learn in this subject
 <!-- bite: a3979e54-83ba-495c-9605-87e3d1e2456d -->

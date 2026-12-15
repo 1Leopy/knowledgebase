@@ -6,8 +6,6 @@ id: a147a866-7b0a-4849-ad06-05d16c40d74d
 
 **Machine learning is getting a computer to learn a task from examples instead of following rules a programmer wrote by hand, and this subject teaches you to build, train and ship those learned models as real software.**
 
-This short lesson is only a map: what the subject is about, how modelling and operations fit, and the route to a reliably running model. Lesson 01, inside the first section, then teaches what AI is.
-
 ## Before you start
 <!-- bite: 44d62fca-f4cc-4334-8ef4-22fa614ce763 -->
 
@@ -15,12 +13,17 @@ No specialised preparation is needed before lesson 01. The first lessons are ide
 
 One growing case runs through the subject: Mama Put, a roadside food seller deciding each morning how many plates to cook. Her models grow towards a service her app can ask. Before lesson 01, picture any task learnable from examples, such as sorting messages or recognising a photo.
 
-After this introduction you will be able to:
-
 - say in your own words what machine learning is for in this subject;
 - say how it differs from data science and building on pre-trained models;
 - name the route, modelling first and operations last;
 - say what you will have built, and what to have ready before lesson 01.
+
+## What machine learning is
+<!-- bite: 5edafad9-4d54-46da-bb97-3014b12e359c -->
+
+The subject exists because some patterns are easier to learn from examples than to write as rules. Given enough labelled cases, the computer works out a model — a rule with numbers learned from those cases — and can then be asked about cases it has never seen. Unlike the classical-AI subject, where knowledge is written down and searched, here knowledge arrives through training.
+
+The job taught is the machine-learning engineer's: own the model and ship it. [[data-science/index|Data Science]] uses models to find answers and may never ship anything. [[ai-engineering/index|AI Engineering]] builds on pre-trained models without training its own. Here you train models yourself and must run them reliably, hence two halves: modelling, then operations.
 
 ## Think of it like this
 <!-- bite: a361e59c-8250-4f81-bcb1-c72d9598b24a -->
@@ -30,13 +33,6 @@ Think of training an apprentice beside you rather than handing over a rule book 
 Training a model has that shape. You supply examples and a way to judge attempts, and the method adjusts a rule-with-numbers until it handles new examples well.
 
 The analogy stops at understanding. An apprentice can explain a judgement and refuse work outside their competence. A model is fitted numbers: it cannot explain itself, inherits example gaps and bias, and can fail confidently on unlike days. Hence data, fair unseen testing, overfitting and monitoring matter so much here.
-
-## What machine learning is
-<!-- bite: 5edafad9-4d54-46da-bb97-3014b12e359c -->
-
-The subject exists because some patterns are easier to learn from examples than to write as rules. Given enough labelled cases, the computer works out a model — a rule with numbers learned from those cases — and can then be asked about cases it has never seen. Unlike the classical-AI subject, where knowledge is written down and searched, here knowledge arrives through training.
-
-The job taught is the machine-learning engineer's: own the model and ship it. [[data-science/index|Data Science]] uses models to find answers and may never ship anything. [[ai-engineering/index|AI Engineering]] builds on pre-trained models without training its own. Here you train models yourself and must run them reliably, hence two halves: modelling, then operations.
 
 ## What you'll learn in this subject
 <!-- bite: df8bf852-a53c-47bd-872d-84c259634afb -->

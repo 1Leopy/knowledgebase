@@ -6,12 +6,10 @@ id: d70c8ddc-7263-4e72-bb93-c6bd4569cc3c
 
 **Cybersecurity is protecting computers, networks and data from people who want to steal, change or break them.**
 
-This short lesson is only a map. It says what the subject is for and what route it takes, so lesson 01 can get straight to the words the field runs on.
-
 ## Before you start
 <!-- bite: 1581e8db-f4db-456d-82ea-a2133faea721 -->
 
-You do not need anything except having used a website, an app and a password. That is the starting point the first lesson itself names, and this introduction asks for nothing more.
+You do not need anything except having used a website, an app and a password.
 
 After this lesson you will be able to:
 
@@ -22,6 +20,15 @@ After this lesson you will be able to:
 
 Read the fundamentals first. After them, the later sections can be read in any order, following your interest. The index also offers a separate protecting-yourself section for readers who mainly want to keep themselves and their family safe.
 
+## What cybersecurity is
+<!-- bite: def51db1-ad63-4e58-9e22-383c63b818f9 -->
+
+Every day, people try to guess passwords, trick staff into clicking fake links, break into websites, and lock companies' files until a ransom is paid. Cybersecurity is the work of stopping them, and of noticing and recovering when they get through anyway.
+
+The field has two sides that need each other. Defenders build protections, watch for attacks and respond to them. Ethical hackers, working with permission, test systems to find weaknesses before criminals do. The line between the two kinds of testing is permission, and this subject only ever practises on systems you own or have written permission to test.
+
+Nothing is ever perfectly secure. The goal is to make attacks hard, noticeable, and limited in the damage they can do. Lesson 01 teaches the field's basic words and how to rank risks.
+
 ## Think of it like this
 <!-- bite: 8bf75f58-4f13-4aa1-baf0-b24ed65fc72a -->
 
@@ -30,15 +37,6 @@ Think about how you keep a house safe. You know what is valuable inside. You kno
 Cybersecurity is that same thinking, for computers and data: know what is valuable, who wants it, and where you are weak, then fix the most dangerous weak spots first.
 
 **Where the analogy stops working.** A house is on one street. On the internet, every app faces attackers from everywhere at once, and most attempts are automated and indiscriminate. That changes which weak spots matter most, and why noticing trouble quickly matters as much as preventing it.
-
-## What cybersecurity is
-<!-- bite: def51db1-ad63-4e58-9e22-383c63b818f9 -->
-
-Every day, people try to guess passwords, trick staff into clicking fake links, break into websites, and lock companies' files until a ransom is paid. Cybersecurity is the work of stopping them, and of noticing and recovering when they get through anyway.
-
-The field has two sides that need each other. Defenders build protections, watch for attacks and respond to them. Ethical hackers, working with permission, test systems to find weaknesses before criminals do. The line between the two kinds of testing is permission, and this subject only ever practises on systems you own or have written permission to test.
-
-Nothing is ever perfectly secure. The goal is to make attacks hard, noticeable, and limited in the damage they can do. Lesson 01 is distinct from this introduction: it teaches the field's basic words and how to rank risks.
 
 ## What you'll learn in this subject
 <!-- bite: dd88fd1b-993d-48d6-a7e6-1e89bdff4a3a -->

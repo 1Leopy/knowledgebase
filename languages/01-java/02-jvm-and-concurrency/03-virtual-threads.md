@@ -6,13 +6,6 @@ id: 472a3ffa-7ebc-420c-998d-16b9090c04f5
 
 **Source:** **[reference]** — the projects used platform threads and thread pools ([[languages/01-java/02-jvm-and-concurrency/02-concurrency|Concurrency]]); virtual threads (Project Loom, finalized in **Java 21**) postdate them. Included because they're the biggest change to Java concurrency in a decade and directly reframe the thread-pool sizing decisions the projects actually made.
 
-## The problem they solve
-<!-- bite: 9c086f04-6d5e-4bc3-bffd-28919b683ef4 -->
-
-A **platform thread** is a thin wrapper over an OS thread. OS threads are expensive — roughly 1MB of stack each, and context-switching between thousands of them thrashes the scheduler. So the entire ecosystem worked around thread scarcity: bounded thread pools ([[languages/01-java/02-jvm-and-concurrency/02-concurrency|the `ExecutorService` sizing there]]), async/reactive callbacks, `CompletableFuture` chains — all machinery to *avoid* blocking a precious OS thread.
-
-That machinery has a cost: async code is hard to write, hard to read, and hard to debug (stack traces fragment across callbacks). The thread-per-request model is far simpler — but it didn't scale, because you couldn't afford a platform thread per request.
-
 ## What a virtual thread is
 <!-- bite: e506bd84-f750-4f58-b141-f0f68be37ac6 -->
 
@@ -32,6 +25,13 @@ try (var executor = Executors.newVirtualThreadPerTaskExecutor()) {
     }
 }
 ```
+
+## The problem they solve
+<!-- bite: 9c086f04-6d5e-4bc3-bffd-28919b683ef4 -->
+
+A **platform thread** is a thin wrapper over an OS thread. OS threads are expensive — roughly 1MB of stack each, and context-switching between thousands of them thrashes the scheduler. So the entire ecosystem worked around thread scarcity: bounded thread pools ([[languages/01-java/02-jvm-and-concurrency/02-concurrency|the `ExecutorService` sizing there]]), async/reactive callbacks, `CompletableFuture` chains — all machinery to *avoid* blocking a precious OS thread.
+
+That machinery has a cost: async code is hard to write, hard to read, and hard to debug (stack traces fragment across callbacks). The thread-per-request model is far simpler — but it didn't scale, because you couldn't afford a platform thread per request.
 
 ## What actually changes
 <!-- bite: 855c0525-af3e-4980-94ca-c083c3984493 -->

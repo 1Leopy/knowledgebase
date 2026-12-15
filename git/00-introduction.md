@@ -4,21 +4,28 @@ id: c1a3545c-8820-43ad-b78e-7e1a904e7f23
 
 # Introduction to Git
 
-Git is a tool that keeps the full history of your code, so you can see every change ever made and go back to any earlier version. Each save is a snapshot of all your files at that moment, and Git remembers what every file looked like then, who changed it and why. This introduction installs nothing and changes no files. It puts you on the map before the first lesson, and it leaves the reading order exactly as the index has it.
+**Git is a tool that keeps the full history of your code, so you can see every change ever made and go back to any earlier version.**
 
 ## Before you start
 <!-- bite: b2e044e7-39be-4a71-a495-8571a5df2c0c -->
 
 Nothing from this subject is assumed. You need a small project of your own to practise on as the lessons go, and the lessons use a plain text menu project so you are learning Git and not a programming language at the same time. [[programming-fundamentals/index|Programming Fundamentals]] is a useful companion if the project you practise on is code you wrote yourself.
 
-As a hand-off only: the first lesson looks at how Git works, and the setup lesson after it is where working setup is taught. This introduction moves neither of them. It only names that order so you are not surprised by it.
-
-After this introduction you will be able to:
+As a hand-off only: the first lesson looks at how Git works, and the setup lesson after it is where working setup is taught.
 
 - say what Git is for, in your own words;
 - name the groups of the route in order;
 - say which lesson comes first and which lesson teaches setup;
 - know the one rule the index puts before anything else: never rewrite history that someone else may already have downloaded.
+
+## What Git is
+<!-- bite: 5d939ed5-3ca2-4d09-ac0d-9916a2ad3a23 -->
+
+Each save is a snapshot of all your files at that moment, and Git remembers what every file looked like then, who changed it and why.
+
+Git is a version control tool: it stores snapshots called commits, remembers the line of snapshots that leads to the present, and lets several people work on the same code at the same time and combine their work safely. Without it, people end up with folders of final versions that multiply and confuse. With it, every change has a place in one history, and almost any mistake made on your own computer can be undone.
+
+Most people only ever learn a few favourite operations and panic at the rest. This subject explains what Git is actually doing underneath, because once you can picture snapshots, labels and combined lines of work, the confusing parts stop being confusing. The lessons work through one small practice project, a food stall menu kept as plain text, so every idea is done on something real.
 
 ## Think of it like this
 <!-- bite: 1ab7aec2-5986-4c78-aca8-866e471b7038 -->
@@ -26,13 +33,6 @@ After this introduction you will be able to:
 Think of a dated photo album of one folder on a shelf. Every time you save work, Git takes a fresh photograph of the whole folder, labels it with who changed what and why, and shelves it in order. To see an earlier state, you open the earlier photograph. To try a risky idea, you start a second album from the same photograph and compare the two later.
 
 **Where the analogy stops working:** photographs cannot merge. Two people can change the same page in two albums, and Git must help you combine both versions and read the clashes honestly. That combining, and knowing when it is safe, is most of what this subject teaches after the basics.
-
-## What Git is
-<!-- bite: 5d939ed5-3ca2-4d09-ac0d-9916a2ad3a23 -->
-
-Git is a version control tool: it stores snapshots called commits, remembers the line of snapshots that leads to the present, and lets several people work on the same code at the same time and combine their work safely. Without it, people end up with folders of final versions that multiply and confuse. With it, every change has a place in one history, and almost any mistake made on your own computer can be undone.
-
-Most people only ever learn a few favourite operations and panic at the rest. This subject explains what Git is actually doing underneath, because once you can picture snapshots, labels and combined lines of work, the confusing parts stop being confusing. The lessons work through one small practice project, a food stall menu kept as plain text, so every idea is done on something real.
 
 ## What you'll learn in this subject
 <!-- bite: 027743c3-5002-4a2e-a8d5-be22fdbd00ba -->

@@ -4,19 +4,26 @@ id: 1774959e-2511-4319-9777-862ca1ed886c
 
 # Introduction to How Computers Work
 
-A computer is a machine made of billions of tiny electrical switches, and this subject shows how switching electricity on and off adds up to apps, games and websites. Most programming courses never explain how one leads to the other, so the machine stays a mystery that just runs your code. This introduction builds no circuit and installs nothing. It puts you on the map before the first lesson.
+**A computer is a machine made of billions of tiny electrical switches, and this subject shows how switching electricity on and off adds up to apps, games and websites.**
 
 ## Before you start
 <!-- bite: def1a131-e3aa-46f6-bb2f-a8954d4fc501 -->
 
 You need basic arithmetic, basic algebra, and comfort reading a short program. That is all. No electronics and no physics beyond secondary school are assumed, and no equipment is needed, because exercises are done on paper or in a free logic simulator. [[programming-fundamentals/index|Programming Fundamentals]] is the companion for reading programs, and [[mathematics/index|Mathematics]] is where other maths topics are linked when lessons need them. One topic from another subject is worth reading early: how computers store negative numbers, in [[computer-architecture/02-data-representation|Data Representation]].
 
-After this introduction you will be able to:
-
 - say what this subject builds up, layer by layer;
 - name the stages and their order;
 - say what you need before the first lesson;
 - know what you will be able to explain by the end.
+
+## What this subject is
+<!-- bite: 8de16ea7-3c03-4ac3-9fe9-a34cad2abb01 -->
+
+Most programming courses never explain how one leads to the other, so the machine stays a mystery that just runs your code.
+
+This subject starts at the very bottom, with electricity flowing through materials, and builds upwards one layer at a time. Electricity is pushed around in silicon, silicon is made into transistors that act as tiny switches, switches are wired into logic gates that make simple yes and no decisions, and gates are combined into circuits that add numbers and remember them. Those circuits become a processor that follows instructions, and instructions come from programs in languages that a compiler translates.
+
+The course has three stages. The first stage, from electricity to memory, is written here and must be read in order. The second stage is a route through the upper layers in other subjects. The third stage is a design project: you design your own simple computer, then write software for it, so the bottom-up and top-down halves meet.
 
 ## Think of it like this
 <!-- bite: a1577a3e-0a1e-46e7-af78-58afa998a7b8 -->
@@ -24,13 +31,6 @@ After this introduction you will be able to:
 Think of a wall of tiny light switches, each one able to be simply on or off. One switch alone can only say yes or no. Wire switches together so that some control others, and the patterns of on and off can add numbers, remember a result, and follow a list of instructions. The whole machine is that idea, repeated at enormous scale and speed.
 
 **Where the analogy stops working:** switches on a wall do not decide anything, remember anything, or fetch instructions by themselves. Those abilities appear only when switches are combined into gates, gates into circuits that calculate and remember, and circuits into a processor. This subject builds each of those layers from the one below, and never uses a layer before you have seen how it is built.
-
-## What this subject is
-<!-- bite: 8de16ea7-3c03-4ac3-9fe9-a34cad2abb01 -->
-
-This subject starts at the very bottom, with electricity flowing through materials, and builds upwards one layer at a time. Electricity is pushed around in silicon, silicon is made into transistors that act as tiny switches, switches are wired into logic gates that make simple yes and no decisions, and gates are combined into circuits that add numbers and remember them. Those circuits become a processor that follows instructions, and instructions come from programs in languages that a compiler translates.
-
-The course has three stages. The first stage, from electricity to memory, is written here and must be read in order. The second stage is a route through the upper layers in other subjects. The third stage is a design project: you design your own simple computer, then write software for it, so the bottom-up and top-down halves meet.
 
 ## What you'll learn in this subject
 <!-- bite: 24cd68cc-8272-4177-89ec-962abbe3dc1d -->

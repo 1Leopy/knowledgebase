@@ -19,11 +19,6 @@ After this lesson you will be able to:
 
 **What you'll have at the end:** `pandas_look.py`, which describes Mama Put's table and picks out her rainy weekends and her biggest days.
 
-## Where we stopped
-<!-- bite: e03d6052-7bdb-4fb7-ab89-671674869d9b -->
-
-`numpy_weeks.py` compared rainy and dry days, and folded the two years into weeks. It worked, but only because we knew which column number held what. From here on we use pandas, where columns have names and rows have labels.
-
 ## What pandas is
 <!-- bite: 471c46f5-011c-4af0-93e2-6be45b3de81b -->
 
@@ -41,6 +36,11 @@ When she says "the plates column", she runs her finger down one heading. When sh
 That's pandas. The whole page is a **DataFrame**, one column is a **Series**, and the numbers in the margin are the **index**.
 
 **Where the picture stops working.** The margin numbers in her notebook never change. In pandas, the index is a label, not a position: if you sort the rows or filter some out, each row keeps its label, so the label 5 may no longer be the sixth row. That difference is the whole reason `.loc` and `.iloc` both exist.
+
+## Where we stopped
+<!-- bite: e03d6052-7bdb-4fb7-ab89-671674869d9b -->
+
+`numpy_weeks.py` compared rainy and dry days, and folded the two years into weeks. It worked, but only because we knew which column number held what. From here on we use pandas, where columns have names and rows have labels.
 
 ## Terms used in pandas
 <!-- bite: eac6e7b7-5313-4029-ad40-6992268b5f22 -->

@@ -6,21 +6,25 @@ id: 1b7bb611-0067-4871-bcfe-b253a93bd110
 
 **An operating system is the main program that runs a computer and shares it out between all the other programs.**
 
-This short lesson is only a map. It says what operating systems are for and what route this subject takes, so lesson 01 can get straight to what an operating system is.
-
 ## Before you start
 <!-- bite: b86e93a5-122c-4acd-9d89-e6e2e1bf4497 -->
 
-The index lists no required earlier subject before lesson 01, so this introduction needs no preparation beyond having used programs that open, run and close. Nothing is installed here, and no earlier lesson in this subject is assumed.
 
 After this lesson you will be able to:
 
 - say in your own words what an operating system is for;
 - name the route through this subject, from organisation to memory, files, and putting it together;
 - say what you will have done by the end: explain how programs share a machine, get private memory, and save data safely;
-- say what to have ready before lesson 01: nothing to install in this introduction, and just this index and lesson 01 open beside it.
+- say what to have ready before lesson 01: just this index and lesson 01 open beside it.
 
 Read the numbered notes in order. The details throughout are Linux's, the index says, while other systems work on the same ideas and differ in detail. Two numbered route titles are marked planned below, from the index.
+
+## What an operating system is
+<!-- bite: ce402de9-a14f-48b6-a7d2-a4076d77cdc3 -->
+
+When you open several apps at once, something has to decide which one gets the processor right now, give each one its own private memory so they cannot read or wreck each other's, and let them all use the same disk, screen and network without clashing. That is the operating system's job.
+
+The core part in charge of all this is called the kernel. Everything else — your browser, terminal and scripts — runs outside that core and must ask it for the machine's help.
 
 ## Think of it like this
 <!-- bite: 2416560e-1a64-49d3-95fd-f29238035cb0 -->
@@ -30,15 +34,6 @@ Think of a school timetable with one hall, many classes, and one librarian. The 
 That deciding, separating and sharing is the daily work of an operating system. Your programs never touch the machine directly. They ask, and the operating system does the work for them.
 
 **Where the analogy stops working.** A timetable is only a plan on paper. An operating system enforces its rules with the machine itself, so a program that breaks them is stopped rather than merely scolded. That enforcement is why a crash in one program need not bring down the whole machine.
-
-## What an operating system is
-<!-- bite: ce402de9-a14f-48b6-a7d2-a4076d77cdc3 -->
-
-When you open several apps at once, something has to decide which one gets the processor right now, give each one its own private memory so they cannot read or wreck each other's, and let them all use the same disk, screen and network without clashing. That is the operating system's job.
-
-The core part in charge of all this is called the kernel. Everything else — your browser, terminal and scripts — runs outside that core and must ask it for the machine's help.
-
-Lesson 01 is distinct from this introduction. It teaches the three jobs underneath everything else, and why the machine itself enforces the boundary between ordinary programs and the core.
 
 ## What you'll learn in this subject
 <!-- bite: 2420dc97-3c8c-4631-a7da-6f40d23377f3 -->

@@ -4,28 +4,18 @@ id: 69228144-064f-4efb-82c1-ddbab3891054
 
 # Introduction to Manufacturing Systems Automation
 
-Manufacturing systems automation is using computers, machine controllers and robots to run production with as little manual work as possible. This introduction orients you to that aim and to the planned route, while being clear that the lessons themselves are still to be written.
+**Manufacturing systems automation is using computers, machine controllers and robots to run production with as little manual work as possible.**
 
 ## Before you start
 <!-- bite: 5bdcd4a6-47e3-4f88-b02a-635193051d80 -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The useful preparation is modest: picture a part being made step by step, and notice where a person guides, carries, checks, or waits. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, because it also asks how parts work as a whole, but it is not required here.
+The useful preparation is modest: picture a part being made step by step, and notice where a person guides, carries, checks, or waits. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, because it also asks how parts work as a whole, but it is not required here.
 
 After this lesson you will be able to:
 
 - say what manufacturing systems automation is, in one plain sentence;
 - name the three means the index definition lists — computers, machine controllers and robots;
 - describe the planned order, from levels of automation through machine control, handling and grouping, to flexible systems and joined-up computer control;
-- state honestly that the lessons after this introduction are stubs for now, so the route is a map of intent rather than finished teaching.
-
-Read this introduction first, then stop and try the check near the end before moving on.
-
-## Think of it like this
-<!-- bite: 5770d338-07b2-482e-94d3-5ecd80a09dbe -->
-
-Think of carrying water from a well. At one end you carry every bucket yourself. Further along, a machine lifts the bucket while you still guide it. Further still, a chain of pumps and pipes moves the water while you mostly watch the level and fix faults. The job is the same, but the human share shrinks step by step.
-
-Where the analogy stops working is that a factory must also change between different parts, keep pieces in the right order, and join design to production. Automation there is not one machine replacing hands, but levels of control spread across a whole system. This subject is planned to start with those levels, then descend into control, handling and planning.
 
 ## What manufacturing systems automation is
 <!-- bite: 09bee9b3-e602-4673-b119-ff2240f2e6f7 -->
@@ -34,12 +24,19 @@ The subject index defines the subject as using computers, machine controllers an
 
 Machine control follows. Numerical control covers how machines follow coded instructions, and direct numerical control covers one computer feeding many machines. Materials handling then takes up conveyors and automated storage, group technology groups similar parts into families and cells, and flexible manufacturing systems join machines, handling and control that switch between parts. Process planning and control follows, including computer-aided process planning, and computer integrated manufacturing closes the route by joining design, planning and production into one computer system.
 
-No wider claim is needed here. This introduction does not promise cost savings or name particular machines, because the index does not. It makes only the supported claim that this subject is planned around automating production in levels, from single machines to a joined system.
+No wider claim is needed here.
+
+## Think of it like this
+<!-- bite: 5770d338-07b2-482e-94d3-5ecd80a09dbe -->
+
+Think of carrying water from a well. At one end you carry every bucket yourself. Further along, a machine lifts the bucket while you still guide it. Further still, a chain of pumps and pipes moves the water while you mostly watch the level and fix faults. The job is the same, but the human share shrinks step by step.
+
+Where the analogy stops working is that a factory must also change between different parts, keep pieces in the right order, and join design to production. Automation there is not one machine replacing hands, but levels of control spread across a whole system. This subject is planned to start with those levels, then descend into control, handling and planning.
 
 ## What you'll learn in this subject
 <!-- bite: 091fe3fe-0cc7-454e-91bb-9a45837a74e7 -->
 
-The planned route has eight lessons after this introduction, and at the time of writing each one is a stub marked Coming soon. Read the list as a map of intent, not as finished teaching. Levels come first, then control of machines, then movement and grouping, then flexible and joined systems.
+Read the list as a map of intent, not as finished teaching. Levels come first, then control of machines, then movement and grouping, then flexible and joined systems.
 
 1. **What Manufacturing Systems Automation Is** (planned) — the levels of automation in a factory.
 2. **Numerical Control** (planned) — how machines follow coded instructions.

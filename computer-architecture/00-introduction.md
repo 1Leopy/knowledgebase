@@ -6,8 +6,6 @@ id: f9798e07-754b-44f2-8b31-0335f31c57ac
 
 **Computer architecture is how a processor is designed: how it reads and runs your program's instructions, and how it gets data from memory fast enough to keep busy.**
 
-This short lesson is only a map. It says what the subject is for and what route it takes, so lesson 01 can get straight to the agreement between software and processor.
-
 ## Before you start
 <!-- bite: e63fa07b-4112-491a-93f2-7f7d759b9923 -->
 
@@ -22,6 +20,13 @@ After this lesson you will be able to:
 
 Read in order. The early notes are foundations. Then come the parts about how a processor goes fast, the parts about memory, and finally several cores and measuring speed.
 
+## What computer architecture is
+<!-- bite: 1a792576-b25d-47a3-ad2e-42f3ddee5091 -->
+
+Your code is translated into very simple instructions, such as adding two numbers or copying a value from memory. The processor runs billions of them a second. To manage that, it uses tricks: it works on several instructions at once, guesses which way conditional statements will go before it knows, and keeps recently used data in small, very fast memories called caches.
+
+Those tricks are why two pieces of code that look equally fast can differ by ten or thirty times. Measuring how code slows down as input grows explains part of the story. This subject explains the rest, and mostly the answer is memory.
+
 ## Think of it like this
 <!-- bite: 87b8257d-e261-43eb-a42b-fcd7f2159b73 -->
 
@@ -30,15 +35,6 @@ Think of a very fast cook working from recipe cards. The cards tell the cook one
 That bench-versus-storeroom difference is most of this subject. The processor is rarely waiting for its own thinking. It is waiting for data.
 
 **Where the analogy stops working.** A cook decides what to do next. A processor follows simple instructions at enormous speed, and its guesses and shortcuts are built into the machine, not chosen dish by dish. The same program can therefore run at very different speeds on different machines.
-
-## What computer architecture is
-<!-- bite: 1a792576-b25d-47a3-ad2e-42f3ddee5091 -->
-
-Your code is translated into very simple instructions, such as adding two numbers or copying a value from memory. The processor runs billions of them a second. To manage that, it uses tricks: it works on several instructions at once, guesses which way conditional statements will go before it knows, and keeps recently used data in small, very fast memories called caches.
-
-Those tricks are why two pieces of code that look equally fast can differ by ten or thirty times. Measuring how code slows down as input grows explains part of the story. This subject explains the rest, and mostly the answer is memory.
-
-Lesson 01 is distinct from this introduction. It teaches the agreement between software and processor, the two main families of processor design, and how long different operations take.
 
 ## What you'll learn in this subject
 <!-- bite: 6502cac7-4c75-427b-a98f-ffbf72d1f135 -->

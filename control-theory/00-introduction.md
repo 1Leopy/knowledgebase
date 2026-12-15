@@ -4,27 +4,18 @@ id: 2a5a2b6e-79d6-466c-a143-aeaddd43c392
 
 # Introduction to Control Theory
 
-Control theory is the mathematics of making a system do what you want, automatically, by measuring it and correcting it over and over.
+**Control theory is the mathematics of making a system do what you want, automatically, by measuring it and correcting it over and over.**
 
 ## Before you start
 <!-- bite: f62a988f-51ed-4fd5-8b53-928d2f939787 -->
 
 For lesson 01 you need nothing beyond school algebra. For the subject as a whole, the index asks for [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]], including derivatives and complex numbers. From the state-space part onward you will also need [[mathematics/04-linear-algebra/index|linear algebra]], especially matrices and eigenvalues.
 
-After this introduction you will be able to:
-
 1. say in plain words what control theory is for and where you have met it already;
 2. name the broad parts of the route, from modelling to nonlinear systems;
 3. say honestly which mathematics to refresh before the later parts.
 
-Study route: read this introduction first, then lesson 01. Do not try to learn the whole subject from the route list below; it is a map, not the territory.
-
-## Think of it like this
-<!-- bite: cca6b6da-956f-4f7e-bbbb-50f90e1b8050 -->
-
-Think of carrying a full cup of tea across a room. You watch the surface, notice it tilting one way, and tilt your hand the other way. You watch again, and correct again, many times a second. That repeating watch, compare and correct is the heart of feedback control.
-
-**Where the analogy stops working.** Your brain adjusts how hard to correct without writing anything down. A controller only does what its equations say, so correcting too hard can make the system swing back and forth, and correcting with a delay can make it shake itself apart. Much of this subject is about getting "how hard" and "how soon" right, and predicting the result before building it.
+Do not try to learn the whole subject from the route list below; it is a map, not the territory.
 
 ## What control theory is
 <!-- bite: ee55b55f-12fd-4377-990c-abccb80c16da -->
@@ -32,6 +23,13 @@ Think of carrying a full cup of tea across a room. You watch the surface, notice
 Control theory is about behaviour over time. You set a target — a speed, temperature, level or position. Something acts on the system, the result is measured, the difference from the target is found, and a correction is applied. Repeating that loop lets a system cope with imperfect models, disturbances such as wind or a hill, drift, and instability. That is why it appears in a thermostat, cruise control, a drone staying level, and a robot arm.
 
 The subject exists because feedback is powerful but easy to get wrong. Correct too weakly and the system never arrives; too strongly and it overshoots; with delay, a sensible loop can become unsteady. Control theory gives models, stability tests and design methods for judging those dangers in advance.
+
+## Think of it like this
+<!-- bite: cca6b6da-956f-4f7e-bbbb-50f90e1b8050 -->
+
+Think of carrying a full cup of tea across a room. You watch the surface, notice it tilting one way, and tilt your hand the other way. You watch again, and correct again, many times a second. That repeating watch, compare and correct is the heart of feedback control.
+
+**Where the analogy stops working.** Your brain adjusts how hard to correct without writing anything down. A controller only does what its equations say, so correcting too hard can make the system swing back and forth, and correcting with a delay can make it shake itself apart. Much of this subject is about getting "how hard" and "how soon" right, and predicting the result before building it.
 
 ## What you'll learn in this subject
 <!-- bite: 6b612100-a202-45b5-9a94-b23c353bb2ef -->

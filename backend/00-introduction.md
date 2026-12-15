@@ -6,8 +6,6 @@ id: de6a8880-e6bb-4802-a34c-2166cf0ad72d
 
 **Backend is the part of an app that runs on a server, out of sight: it stores the data, applies the rules, and answers requests from the app you see.**
 
-This short lesson is only a map. It introduces the core backend subject and its route, so lesson 01 can get straight to what a backend is responsible for.
-
 ## Before you start
 <!-- bite: 5f9ddb09-fb99-4f25-a4fa-a789ff5a9284 -->
 
@@ -18,9 +16,18 @@ After this lesson you will be able to:
 - say in your own words what a backend is for;
 - name the route through the core sections of this subject, from foundations to building real systems;
 - say what you will have done by the end: explain a request from end to end and design a backend that stays easy to change;
-- say what to have ready before lesson 01: nothing to install in this introduction, and only basic code reading before the first lesson itself.
+- say what to have ready before lesson 01: only basic code reading before the first lesson itself.
 
 Read the core sections in order. Section 04, on structuring a backend, is the heart of the course, and it makes more sense once the earlier sections on requests, protocols and the application programming interface are in place.
+
+## What a backend is
+<!-- bite: b9f02aea-d7e7-45f3-ac56-a097078a8a32 -->
+
+When you press a button in an app, the screen you tap is the frontend. The app sends a message over the internet to the backend. The backend checks that it is really you, checks the rules, updates the data, and sends back an answer. The frontend then shows you that answer.
+
+The backend exists because some things cannot be trusted to the user's device. Anyone can tamper with an app on their own phone, so the rules that matter must be checked on a server you control.
+
+Separate framework subjects also sit below this core subject, in their own folder, and each one teaches this same course in one chosen tool. They are a later choice, after the core ideas here, not part of the route named below.
 
 ## Think of it like this
 <!-- bite: 02001614-cedf-4511-90f4-aca10d4ea9d8 -->
@@ -30,15 +37,6 @@ Think of a restaurant. The dining room is what customers see and touch: the menu
 You could redecorate the dining room completely and the kitchen would not change. A diner can ask for anything, but the kitchen decides what is actually true and what actually happens. That hidden kitchen is the backend.
 
 **Where the analogy stops working.** A diner cannot walk into the kitchen. On the internet, anyone can skip the screen entirely and send requests straight to your backend, with whatever they like written on them. That is why this subject checks everything that matters on the server.
-
-## What a backend is
-<!-- bite: b9f02aea-d7e7-45f3-ac56-a097078a8a32 -->
-
-When you press a button in an app, the screen you tap is the frontend. The app sends a message over the internet to the backend. The backend checks that it is really you, checks the rules, updates the data, and sends back an answer. The frontend then shows you that answer.
-
-The backend exists because some things cannot be trusted to the user's device. Anyone can tamper with an app on their own phone, so the rules that matter must be checked on a server you control.
-
-This introduction covers the core backend subject: the ideas that are true whichever language or framework you later use. Separate framework subjects also sit below this core subject, in their own folder, and each one teaches this same course in one chosen tool. They are a later choice, after the core ideas here, not part of the route named below.
 
 ## What you'll learn in this subject
 <!-- bite: 5f1b7266-4428-472b-a2e1-8162c50d06f4 -->

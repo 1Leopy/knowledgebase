@@ -6,21 +6,30 @@ id: 2939dd00-913b-4987-8246-8218dbf6341a
 
 **FastAPI is a Python framework for building JSON APIs, where your type hints become the rules.**
 
-You write a function with typed parameters, and FastAPI uses those types to read the request, check it, and write the API documentation. Because one set of types does all three jobs, they cannot drift apart.
-
-This subject builds one app, step by step: the Mama Put API in Python. This introduction is the map before the installing lesson. It says what FastAPI is for, what you will build, and how the subject is laid out. Nothing is installed or run here.
-
 ## Before you start
 <!-- bite: f7d4c104-67b4-4c92-aa39-bf7db43adb1c -->
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Python well yet; each lesson explains the Python it uses, and [[languages/06-python/01-why-python-and-the-toolchain|Why Python, and the Toolchain]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-After this introduction you will be able to:
-
 1. Say what FastAPI is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Python, from a first server to a production system.
 4. Say what to have ready before the installing lesson: a terminal you can use, and an idea of what that lesson will set up for you. It works with Python 3.11 or newer.
+
+## What FastAPI is
+<!-- bite: 4fd22df5-a569-4228-8c67-af9a87f87d49 -->
+
+You write a function with typed parameters, and FastAPI uses those types to read the request, check it, and write the API documentation. Because one set of types does all three jobs, they cannot drift apart.
+
+This subject builds one app, step by step: the Mama Put API in Python.
+
+FastAPI exists to take the request boundary off your hands. In many frameworks you read raw input, check it yourself, and write documentation describing checks you already did, so the three can quietly disagree. FastAPI reads your type hints and uses them for all three, which is why the subject index puts it that way: your type hints become the rules.
+
+FastAPI does not come with Python. It is a package you add to your project, which is why the installing lesson only sets up Python and makes the empty project. Your first FastAPI server lesson is where FastAPI and its server program are added, and where the first server is written.
+
+Its concurrency model is ASGI and async. One event loop runs async handlers, and plain handlers run in a thread pool. That split matters early, because a blocking call inside an async handler freezes every other request the loop is serving. The subject meets that trap in its second lesson, so you meet it before it ships.
+
+People choose FastAPI when the main problem is a JSON API whose input must be read, checked, and documented from one description. It gives you no service layer, so the layering of your own app is still yours to build.
 
 ## Think of it like this
 <!-- bite: 269a851b-dc07-40c3-987e-e911f50fca95 -->
@@ -30,17 +39,6 @@ Think of a printed form with labelled boxes. The labels say what belongs in each
 In FastAPI, your type hints are those labels. They tell the framework how to read what arrived, they are turned into checks on the request, and they are also used to write the API documentation. One printed sheet doing all three jobs is the picture to keep.
 
 The picture stops where the form starts acting. A paper form does not run your code or wait for a database. FastAPI’s types describe the doorway into the handler. Everything after that is still your code.
-
-## What FastAPI is
-<!-- bite: 4fd22df5-a569-4228-8c67-af9a87f87d49 -->
-
-FastAPI exists to take the request boundary off your hands. In many frameworks you read raw input, check it yourself, and write documentation describing checks you already did, so the three can quietly disagree. FastAPI reads your type hints and uses them for all three, which is why the subject index puts it that way: your type hints become the rules.
-
-FastAPI does not come with Python. It is a package you add to your project, which is why the installing lesson only sets up Python and makes the empty project. Your first FastAPI server lesson is where FastAPI and its server program are added, and where the first server is written.
-
-Its concurrency model is ASGI and async. One event loop runs async handlers, and plain handlers run in a thread pool. That split matters early, because a blocking call inside an async handler freezes every other request the loop is serving. The subject meets that trap in its second lesson, so you meet it before it ships.
-
-People choose FastAPI when the main problem is a JSON API whose input must be read, checked, and documented from one description. It gives you no service layer, so the layering of your own app is still yours to build.
 
 ## What you will learn in this subject
 <!-- bite: d077d0e0-ce4a-4277-995c-027e696e5f0b -->

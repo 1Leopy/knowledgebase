@@ -4,30 +4,19 @@ id: daa80b3e-7a08-4deb-9119-9fb31140f013
 
 # Introduction to Native
 
-Native development means building each desktop app with the tools its own operating system provides, rather than with one cross-platform toolkit — the best-fitting result, bought with the most repeated work.
+**Native development means building each desktop app with the tools its own operating system provides, rather than with one cross-platform toolkit — the best-fitting result, bought with the most repeated work.**
 
 ## Before you start
 <!-- bite: 240600a9-98c9-4a55-a104-752dd15ed846 -->
 
-The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Xcode and Visual Studio, is planned around Xcode for SwiftUI and AppKit on the Mac, Visual Studio for WinUI on Windows, the `mama-put-till` project on each, and a check that an empty window opens. This introduction sets none of that up; read its readiness list as per-platform — what you ready depends on your target systems.
+The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Xcode and Visual Studio, is planned around Xcode for SwiftUI and AppKit on the Mac, Visual Studio for WinUI on Windows, the `mama-put-till` project on each, and a check that an empty window opens.
 
 The index pitches this as intermediate moving to advanced: cross-platform toolkits ask you to learn one system; this subject asks each platform's conventions where you use them.
-
-After this introduction you will be able to:
 
 - say what native development is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;
 - know what to ready before lesson 01: core reading, plus the tools and editors for your target platforms.
-
-## Think of it like this
-<!-- bite: c1cd7128-4f6f-4566-a30e-b514c907c869 -->
-
-Think of opening the same small shop in three towns, hiring builders in each who know the local code, signs and wiring. Customers feel the shop belongs there, because local rules built it.
-
-That is the native bet: each platform's own interface tools make the app feel at home on that platform.
-
-**Where the analogy stops working.** Shelves and stock can be identical in all three towns. Likewise the ordering logic, offline queue and data rules are the same ideas everywhere; only interface and platform wiring are redone. It is not quite "write everything three times" — the index describes a shared core with only the interface per platform.
 
 ## What Native is
 <!-- bite: ddc7490e-b4e5-4016-8ee7-c48e0f6267c5 -->
@@ -37,6 +26,15 @@ There is no single tool here. This subject sits on the desktop core — the same
 It exists where fit matters more than uniformity. The index names the cases: the app *is* the platform experience and expert users notice every convention; you need system facilities nobody wraps elsewhere; performance or size is genuinely critical; or you ship to one platform only, making cross-platform support a cost with no benefit. Accessibility, localisation and conventions then come from the platform itself.
 
 The honest price: cost grows per platform and does not amortise — three platforms means three interfaces, pipelines, bug sets and expertise areas. The usual compromise is a shared core for the logic with a native interface per platform, the boundary where platforms genuinely differ. Among its siblings, Native trades the most work for the most platform fit.
+
+## Think of it like this
+<!-- bite: c1cd7128-4f6f-4566-a30e-b514c907c869 -->
+
+Think of opening the same small shop in three towns, hiring builders in each who know the local code, signs and wiring. Customers feel the shop belongs there, because local rules built it.
+
+That is the native bet: each platform's own interface tools make the app feel at home on that platform.
+
+**Where the analogy stops working.** Shelves and stock can be identical in all three towns. Likewise the ordering logic, offline queue and data rules are the same ideas everywhere; only interface and platform wiring are redone. It is not quite "write everything three times" — the index describes a shared core with only the interface per platform.
 
 ## What you'll learn in this subject
 <!-- bite: acce76bf-ed83-4292-bcb6-d07a7e670190 -->
@@ -50,8 +48,6 @@ The route, taken from the subject index, is:
 - **The counter:** taking orders, payments, printing receipts, the live kitchen screen, notifications.
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
-
-Most of those lessons are still stubs, marked *Coming soon* in the index; this introduction routes through the planned list honestly.
 
 ## Check your understanding
 <!-- bite: 2cafce94-17d8-4056-882d-955b27b74017 -->

@@ -6,8 +6,6 @@ id: 2614aea5-cec1-455e-a9ee-781df045ab6d
 
 **Software architecture is planning how the parts of a large system fit together, so it can serve many users, keep working when something breaks, and keep its data correct.**
 
-This short lesson is only a map. It says what architecture is for and what route this subject takes, so the first lesson can get straight to its step-by-step method for designing a system.
-
 ## Before you start
 <!-- bite: a630b4a9-88e6-4390-ae8a-23fd554e6129 -->
 
@@ -22,15 +20,6 @@ After this lesson you will be able to:
 
 Read the sections in order. The first half is practical system design. The later theory section is harder and more theoretical, and it makes more sense once the practical half is in place.
 
-## Think of it like this
-<!-- bite: fbc79e73-1290-475d-be7c-258d495c38ff -->
-
-Think of planning a building before anyone picks up a tool. You would not start by choosing paint. You would ask who will use the building, how many people it must hold, where the doors and stairs go, and which parts must keep working if one part fails. Only then would you draw the plan and choose the materials.
-
-That is the shape of architecture for software. The plan comes before the building, and every drawing decision is made knowing what it will cost later.
-
-**Where the analogy stops working.** A building mostly stays as built. A running system changes while it is serving people: its numbers grow, its requirements shift, and parts break in the middle of the day. That is why this subject keeps coming back to estimates, assumptions, and what happens when things fail.
-
 ## What software architecture is
 <!-- bite: 49e5a5e1-bb0e-484b-9571-299c6b40c395 -->
 
@@ -39,6 +28,15 @@ A small app can run on one computer with one database. When millions of people u
 Architecture is choosing those pieces and how they connect, and understanding the trade-off each choice makes. There is no single best design. There is only a design that fits the needs written down first: how many users, how fast answers must be, how often the system may be down, and how fresh its data must be.
 
 This subject has two halves. System design is the practical skill of planning a system for given numbers, and it is also a standard interview for senior roles. The theory half underneath it asks why getting many machines to agree is genuinely hard, and which methods make it work.
+
+## Think of it like this
+<!-- bite: fbc79e73-1290-475d-be7c-258d495c38ff -->
+
+Think of planning a building before anyone picks up a tool. You would not start by choosing paint. You would ask who will use the building, how many people it must hold, where the doors and stairs go, and which parts must keep working if one part fails. Only then would you draw the plan and choose the materials.
+
+That is the shape of architecture for software. The plan comes before the building, and every drawing decision is made knowing what it will cost later.
+
+**Where the analogy stops working.** A building mostly stays as built. A running system changes while it is serving people: its numbers grow, its requirements shift, and parts break in the middle of the day. That is why this subject keeps coming back to estimates, assumptions, and what happens when things fail.
 
 ## What you'll learn in this subject
 <!-- bite: 00d2e66e-35b1-4b7e-a674-5134bb36bb92 -->

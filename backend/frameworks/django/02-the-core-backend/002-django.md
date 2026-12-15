@@ -18,19 +18,19 @@ After this lesson you will be able to:
 3. Derive this subject's initial operation pin — 2 public, 0 login-gated, 0 permission-gated — with the arithmetic shown.
 4. Name Django's furnished parts (ORM, migrations, admin, auth, forms, templates), what this subject uses now, and what arrives in later lessons.
 
-## Think of it like this
-<!-- bite: ca4dd19e-2650-4010-aeb0-a06667a4c356 -->
-
-Think of renting a restaurant that already has the kitchen fitted, the till programmed, the storeroom labelled and a duty manager's office downstairs. You bring a menu and you cook. You do not wire the building, and fighting its layout to cook a different cuisine would cost more than it saves.
-
-**Where the picture stops working.** A fitted building does not care how you organise the recipes. Django does: its project layout, its settings module and its fat-model convention shape where code lives and what it can easily do. That shaping is the trade underneath every section below — most web applications need the same things, so Django provides them, opinionated and integrated, and when your application needs something else you are working with, or against, a framework that has already decided some of it for you.
-
 ## What Django is
 <!-- bite: 361c21fb-c067-4791-b95b-1118237f77af -->
 
 Django is the **maximalist** end of the Python backend trade. Where a minimalist framework gives you routing and leaves the rest to you, Django ships an ORM (object-relational mapping: code that connects database tables to program objects), migrations (recorded steps for changing the database shape), an admin interface, auth with permissions, forms, templates, caching, security middleware and a test framework. Its bet is that most web applications need the same things, so providing them integrated beats assembling them. When the bet pays off, a working authenticated CRUD application with a database and an admin is an afternoon's work. When it does not, you fight the framework.
 
 Its concurrency model, in the index's words, is **WSGI, blocking**, with async support arriving piece by piece. WSGI is Python's standard interface between web server and app: requests arrive as an environment dictionary, apps answer with status, headers and body. Blocking means one request occupies one worker while it waits, rather than the worker moving on to another request. [[backend/frameworks/django/02-the-core-backend/003-routing|003 — Routing]] and the middleware lesson work inside that model; the production lessons deploy it.
+
+## Think of it like this
+<!-- bite: ca4dd19e-2650-4010-aeb0-a06667a4c356 -->
+
+Think of renting a restaurant that already has the kitchen fitted, the till programmed, the storeroom labelled and a duty manager's office downstairs. You bring a menu and you cook. You do not wire the building, and fighting its layout to cook a different cuisine would cost more than it saves.
+
+**Where the picture stops working.** A fitted building does not care how you organise the recipes. Django does: its project layout, its settings module and its fat-model convention shape where code lives and what it can easily do. That shaping is the trade underneath every section below — most web applications need the same things, so Django provides them, opinionated and integrated, and when your application needs something else you are working with, or against, a framework that has already decided some of it for you.
 
 ## Where we stopped
 <!-- bite: 1fd9a2d9-302c-41e6-b204-7cff4454a9e7 -->

@@ -6,8 +6,6 @@ id: 0a94dbb0-8fee-41f4-98d8-4303e75e0161
 
 **MySQL is a free relational database that runs a huge share of the web, from WordPress to large social networks.**
 
-This subject is the MySQL side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to start anything.
-
 ## Before you start
 <!-- bite: ddb77282-3733-42b3-bf45-555968d110e3 -->
 
@@ -19,12 +17,19 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
-After this introduction you will be able to:
-
 1. say what MySQL is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;
 4. know what to have ready before lesson 01.
+
+## What MySQL is
+<!-- bite: f843a9fa-1461-414e-8e65-8f5f0e2903cc -->
+
+This subject is the MySQL side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production.
+
+MySQL exists to be a widely used relational home for application records, the kind of database behind a great deal of the web. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so MySQL's job here is to hold those connected records in its own form.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its SQL lessons teach the shared language. This subject is narrower: it teaches what MySQL actually does with those ideas, including where its dialect differs from PostgreSQL's. Reach for a relational engine such as MySQL when your records belong together in tables and an order and its payment must agree. A different engine is the better first reach when the main job is not relational at all, which the later engine subjects cover.
 
 ## Think of it like this
 <!-- bite: fcb12e26-2568-4f4f-b57e-57930e83788b -->
@@ -32,13 +37,6 @@ After this introduction you will be able to:
 Picture a busy takeaway counter with a well-kept order book behind it. Every order gets its own line, each customer is recognised from earlier visits, and the till totals must match the order book before the food leaves the kitchen. The queue moves fast because the common questions — who ordered, what did they pay, what is still cooking — have a known place to be answered.
 
 **Where the analogy stops working:** a paper order book cannot answer questions across thousands of past orders, cannot keep many writers from stepping on each other, and cannot make backup copies spread across machines. MySQL does those jobs in software, and this subject follows it from a first connection to running it properly.
-
-## What MySQL is
-<!-- bite: f843a9fa-1461-414e-8e65-8f5f0e2903cc -->
-
-MySQL exists to be a widely used relational home for application records, the kind of database behind a great deal of the web. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so MySQL's job here is to hold those connected records in its own form.
-
-The [[databases/index|databases subject]] stays the theory that is true of every engine, and its SQL lessons teach the shared language. This subject is narrower: it teaches what MySQL actually does with those ideas, including where its dialect differs from PostgreSQL's. Reach for a relational engine such as MySQL when your records belong together in tables and an order and its payment must agree. A different engine is the better first reach when the main job is not relational at all, which the later engine subjects cover.
 
 ## What you'll learn in this subject
 <!-- bite: 218bc934-4514-4c85-a95f-926425db952c -->

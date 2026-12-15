@@ -4,9 +4,7 @@ id: bdce822d-b660-4c28-abf5-e9ab223f0ffd
 
 # Introduction to Python
 
-**Python is a programming language that reads almost like English, which makes it one of the easiest to start with.** People use it for scripts, websites, data work and machine learning.
-
-This short lesson is only a map. It says what Python is for and what route this subject takes through it, so lesson 01 can get straight to why Python exists and to its toolchain.
+**Python is a programming language that reads almost like English, which makes it one of the easiest to start with.**
 
 ## Before you start
 <!-- bite: e9c7c69d-6181-4495-a0f5-16f825d0b316 -->
@@ -22,19 +20,21 @@ After this lesson you will be able to:
 
 Lessons 01 to 04 are the model and are worth reading in order. Nothing here installs anything or asks you to write code.
 
+## What Python is
+<!-- bite: 4131e751-8409-4e27-bf82-2e32c06a496c -->
+
+People use it for scripts, websites, data work and machine learning.
+
+Python's design idea is a trade: machine time is cheap, programmer time is precious, so the language spends the first to save the second. It is one of the slowest mainstream languages at raw execution and one of the fastest to write, read and change, and lesson 01 says plainly where each side of that trade wins. It wins for scripting and automation, glue between systems, backends where waiting on input and output dominates, scientific and data work, and anything where the bottleneck is understanding the problem rather than executing the solution. It does not win for heavy computation written in pure Python, hard timing requirements, or mobile work.
+
+That trade also explains the quirks this subject keeps returning to. Assignment binds a name to an object; it never copies the object, so two names can surprise you by sharing. Types are checked while the program runs, so errors a stricter language would refuse before starting can reach production. And one lock protects the interpreter, so separate threads do not speed up computation, though they remain excellent for waiting. Knowing why turns a list of gotchas into one model.
+
 ## Think of it like this
 <!-- bite: 8d701f13-9186-41c4-bc52-ee8aeea9a027 -->
 
 Think of a conductor with a very good orchestra. The conductor reads a score written in plain, readable steps and decides what happens next, while the heavy timed work is done by the players. Much real Python works this way: Python code steers, and fast library code underneath does the heavy numeric work, which is why a language that reads slowly can still sit in front of very fast machinery.
 
 The analogy stops at literalness. An orchestra understands intention; Python does not. Names bind to objects, types are checked only while the program runs, and a second job cannot simply share the same interpreter at full speed for heavy computation. Those three facts, all the same trade showing through, are the subject of most surprises in this course.
-
-## What Python is
-<!-- bite: 4131e751-8409-4e27-bf82-2e32c06a496c -->
-
-Python's design idea is a trade: machine time is cheap, programmer time is precious, so the language spends the first to save the second. It is one of the slowest mainstream languages at raw execution and one of the fastest to write, read and change, and lesson 01 says plainly where each side of that trade wins. It wins for scripting and automation, glue between systems, backends where waiting on input and output dominates, scientific and data work, and anything where the bottleneck is understanding the problem rather than executing the solution. It does not win for heavy computation written in pure Python, hard timing requirements, or mobile work.
-
-That trade also explains the quirks this subject keeps returning to. Assignment binds a name to an object; it never copies the object, so two names can surprise you by sharing. Types are checked while the program runs, so errors a stricter language would refuse before starting can reach production. And one lock protects the interpreter, so separate threads do not speed up computation, though they remain excellent for waiting. Knowing why turns a list of gotchas into one model.
 
 ## What you'll learn in this subject
 <!-- bite: 0a73429f-7224-4c30-8983-265f409147de -->

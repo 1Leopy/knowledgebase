@@ -6,8 +6,6 @@ id: cf2a8240-babf-4093-ad6f-392228d361ae
 
 **Theory of computation asks two questions: what can a computer solve at all, and what can it solve quickly?**
 
-This short lesson is only a map. It says why those two questions matter to working programmers, and what route this subject takes through simple imaginary machines. Nothing is proved here. Some problems are impossible for any computer, however powerful, and others are possible but too slow for big inputs.
-
 ## Before you start
 <!-- bite: 34d63f3f-64d0-4f38-8cb9-3b5ed14c7001 -->
 
@@ -22,21 +20,23 @@ After this lesson you will be able to:
 
 Reading a proof is not producing one; its practice section is built around proving things from scratch.
 
-## Think of it like this
-<!-- bite: f53bcee5-47dd-4419-86d2-8f3de18e2102 -->
-
-Think of asking what different kinds of workers can, in principle, do. A worker with no memory beyond their current state of mind can follow simple patterns. Give that worker a stack of notes to push and pop, and they can match things that nest, the way brackets nest. Give a worker unlimited memory and unlimited time, and they can carry out any method that can be carried out at all.
-
-Where the analogy stops working: real workers improvise, while these machines are defined so precisely that their limits can be proved. Once a problem needs more memory than a simple machine has, no rephrasing will make it succeed.
-
 ## What Theory of Computation is
 <!-- bite: 66527aeb-8276-4bdc-a8a5-41f04874e211 -->
+
+Nothing is proved here. Some problems are impossible for any computer, however powerful, and others are possible but too slow for big inputs.
 
 Theory of computation studies computability and complexity by treating every problem as a set of strings that a machine must recognise or reject. That reframing lets different machines be compared by which sets they can handle, and it makes the central insight visible: the amount of memory a problem needs tells you which tool it needs. A machine with only its current state recognises some patterns and no more. A machine with a stack can match nesting. A machine with unlimited memory stands for every real computer, and even it meets problems it cannot solve.
 
 The limits are the practical payoff. No program can inspect every other program and correctly say whether it will stop, which explains why every code checker must sometimes be wrong. Separately, knowing early that a solvable problem has no known fast exact method lets you choose a good-enough practical method promptly.
 
 The subject also explains everyday frustrations, such as why a pattern tool cannot fully check a nested document language, and ends with randomness, quantum machines, and proofs that reveal a truth while hiding everything else.
+
+## Think of it like this
+<!-- bite: f53bcee5-47dd-4419-86d2-8f3de18e2102 -->
+
+Think of asking what different kinds of workers can, in principle, do. A worker with no memory beyond their current state of mind can follow simple patterns. Give that worker a stack of notes to push and pop, and they can match things that nest, the way brackets nest. Give a worker unlimited memory and unlimited time, and they can carry out any method that can be carried out at all.
+
+Where the analogy stops working: real workers improvise, while these machines are defined so precisely that their limits can be proved. Once a problem needs more memory than a simple machine has, no rephrasing will make it succeed.
 
 ## What you'll learn in this subject
 <!-- bite: d9dab0d1-a2c4-4cbf-80d5-5422b389bcc7 -->

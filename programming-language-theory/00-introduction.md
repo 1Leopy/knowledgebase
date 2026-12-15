@@ -6,8 +6,6 @@ id: 013e3a05-89b0-4e3e-8a02-120df00b4cb5
 
 **Programming language theory studies programming languages with mathematics: what a program means exactly, and what you can prove about it before it ever runs.**
 
-This short lesson is only a map. It says what the subject is for and what route it takes, so lesson 01 can get straight to why languages are described mathematically.
-
 ## Before you start
 <!-- bite: 205d692b-6965-4c43-a004-4e699d0b9e4c -->
 
@@ -18,9 +16,17 @@ After this lesson you will be able to:
 - say in your own words what programming language theory studies;
 - name the route through this subject, from the smallest language to types and where the field is heading;
 - say what you will have done by the end: read the notation researchers use, and explain where everyday language features came from;
-- say what to have ready before lesson 01: the logic and proof work above, and nothing to install in this introduction.
 
 Read in order. The first notes are foundations. The middle notes are about types, with the payoff near their end. The last note is where the field is going.
+
+## What programming language theory is
+<!-- bite: f417dac5-7ce6-45df-8b42-505de931b667 -->
+
+How to make a language run is the compiler's question. This subject asks a different one: what a program means, precisely enough to prove things about it before it runs, such as that a program can never fail with a type error, or that a loop always finishes.
+
+It sounds abstract, and it is the most abstract subject in the vault. But most features you use came out of it, often decades before they appeared in everyday languages: generics, automatic type inference, automatic memory freeing, pattern matching, safe absence values, and ownership checking.
+
+You can be an excellent engineer without this subject. What it gives you is the ability to understand why languages are designed the way they are, and habits such as making impossible states impossible to represent. Lesson 01 teaches why the mathematical description is worth doing, and how to read its notation.
 
 ## Think of it like this
 <!-- bite: dfc5930d-aa86-44c7-9f36-e9188f2d1109 -->
@@ -30,15 +36,6 @@ Think of the rules of a game written down so precisely that nobody has to argue 
 That is the spirit here, applied to languages. Instead of saying a program feels like it should work, the subject writes down exactly what programs mean, then proves claims about them.
 
 **Where the analogy stops working.** A game is small and finished. A programming language keeps growing, and its rules must cover every program anyone might write, including ones nobody has imagined yet. Writing rules that complete is the hard part, and some desirable proofs turn out to be impossible.
-
-## What programming language theory is
-<!-- bite: f417dac5-7ce6-45df-8b42-505de931b667 -->
-
-How to make a language run is the compiler's question. This subject asks a different one: what a program means, precisely enough to prove things about it before it runs, such as that a program can never fail with a type error, or that a loop always finishes.
-
-It sounds abstract, and it is the most abstract subject in the vault. But most features you use came out of it, often decades before they appeared in everyday languages: generics, automatic type inference, automatic memory freeing, pattern matching, safe absence values, and ownership checking.
-
-You can be an excellent engineer without this subject. What it gives you is the ability to understand why languages are designed the way they are, and habits such as making impossible states impossible to represent. Lesson 01 is distinct from this introduction: it teaches why the mathematical description is worth doing, and how to read its notation.
 
 ## What you'll learn in this subject
 <!-- bite: a283e912-ce90-4098-bd5b-452723809d21 -->

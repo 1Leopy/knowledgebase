@@ -4,28 +4,19 @@ id: a4a4bb06-c520-4e19-948e-d7ddd057518a
 
 # Introduction to CSS
 
-CSS is the styling language of the web, and this subject is about the specific tools used to write, scope and build that styling in a real project.
+**CSS is the styling language of the web, and this subject is about the specific tools used to write, scope and build that styling in a real project.**
 
 ## Before you start
 <!-- bite: 19266380-d6b3-4e8d-b3c2-6af99ccc7ceb -->
 
-The next lesson, 01 — Setting Up Styling, is planned around PostCSS, Tailwind v4 and Sass added to a Vite and a Next.js project, editor support, and a page that proves each one works. This introduction sets none of that up; it only names what to have ready before that lesson: a Vite or a Next.js project you are willing to add styling tools to, and an editor ready for the editor-support part.
-
-After this introduction you will be able to:
+The next lesson, 01 — Setting Up Styling, is planned around PostCSS, Tailwind v4 and Sass added to a Vite and a Next.js project, editor support, and a page that proves each one works.
 
 - say what this styling subject is for, in your own words;
 - name the route through this subject, from setting up to Sass;
 - say what you will build: a proved styling setup, then a working knowledge of each approach;
 - know what to ready before lesson 01.
 
-No separate preparation is needed for this lesson itself. Read the CSS subject index if you want the choosing guidance in advance.
-
-## Think of it like this
-<!-- bite: 37f52808-27ac-47d6-83ba-a9821e4ee661 -->
-
-Think of a web page's content as the words and furniture in a room. Styling is the decorating: paint colours, spacing, and where everything sits. Plain CSS is the decorator's own instructions, written directly. The tools in this subject are different ways of organising and delivering those instructions, so they stay tidy as a project grows.
-
-**Where the analogy stops working.** Paint a wall once and it stays painted. Styling rules, by contrast, keep reacting: the same page can be restyled for a narrow phone screen or a dark theme without changing its content, because the browser applies the rules to the content every time it draws the page.
+Read the CSS subject index if you want the choosing guidance in advance.
 
 ## What CSS is
 <!-- bite: 29e504ec-f12d-46e9-97ab-5ebabb23a3c0 -->
@@ -39,6 +30,13 @@ Three approaches get their own lessons here:
 - **Sass:** an older extension of CSS that adds things such as loops; the lesson weighs what it gave CSS, what is now native, and whether a new project should start with it.
 
 The index's choosing guidance comes down to one rule: whatever you choose, choose one approach for the project, rather than mixing several styling systems at once.
+
+## Think of it like this
+<!-- bite: 37f52808-27ac-47d6-83ba-a9821e4ee661 -->
+
+Think of a web page's content as the words and furniture in a room. Styling is the decorating: paint colours, spacing, and where everything sits. Plain CSS is the decorator's own instructions, written directly. The tools in this subject are different ways of organising and delivering those instructions, so they stay tidy as a project grows.
+
+**Where the analogy stops working.** Paint a wall once and it stays painted. Styling rules, by contrast, keep reacting: the same page can be restyled for a narrow phone screen or a dark theme without changing its content, because the browser applies the rules to the content every time it draws the page.
 
 ## What you'll learn in this subject
 <!-- bite: fc2d086c-49df-4341-8b24-5631c5777565 -->

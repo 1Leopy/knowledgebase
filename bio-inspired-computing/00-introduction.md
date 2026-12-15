@@ -4,21 +4,27 @@ id: 565dad79-c95c-4f93-90db-ce7835723dca
 
 # Introduction to Bio-Inspired Computing
 
-Bio-inspired computing is building algorithms by copying how living things solve problems, such as through evolution, swarms, brains and bodies. This introduction orients you to that idea and to the planned route through the subject, while being clear that the lessons themselves are still to be written.
+**Bio-inspired computing is building algorithms by copying how living things solve problems, such as through evolution, swarms, brains and bodies.**
 
 ## Before you start
 <!-- bite: c8165197-fee4-4701-bb27-6e02dd9f232f -->
 
-This introduction is the first item in the subject, so no earlier lesson here is needed before it. The useful preparation is modest: be comfortable with the plain idea of an algorithm as a set of steps a computer follows, and be willing to ask what a living system is doing before asking how a computer might copy it. If you have spent time with [[artificial-intelligence/index|Artificial Intelligence]], that neighbour subject may help, but it is not required here.
+The useful preparation is modest: be comfortable with the plain idea of an algorithm as a set of steps a computer follows, and be willing to ask what a living system is doing before asking how a computer might copy it. If you have spent time with [[artificial-intelligence/index|Artificial Intelligence]], that neighbour subject may help, but it is not required here.
 
 After this lesson you will be able to:
 
 - say what bio-inspired computing is, in one plain sentence;
 - name the broad living sources the planned route draws on, including evolution, swarms, brains and bodies;
 - list the planned route in order, from the idea itself through embodiment and models of nervous systems to biological computation;
-- state honestly that the lessons after this introduction are stubs for now, so the route is a map of intent rather than finished teaching.
 
-Read this introduction first, then stop and try the check near the end before moving on.
+## What bio-inspired computing is
+<!-- bite: 6a1a5e0e-5aaa-4956-ae11-79d107ffcea3 -->
+
+The subject index puts the definition in one sentence: building algorithms by copying how living things solve problems. It names four sources in that sentence — evolution, swarms, brains and bodies — and the planned route follows those names. In short: living problem-solving first, computer method second.
+
+The route then widens the definition in stages. Embodiment asks why intelligence might depend on having a body in a world. Biological neural networks turn to real neurons, synapses and how they learn. Two later lessons are planned around models, one in computational neuroscience and one in cognitive neuroscience, covering models of neurons and circuits, and models of perception, memory and decision. The final planned lesson turns to biological computation in bioinformatics, computing with and about living molecules.
+
+No wider claim is needed here.
 
 ## Think of it like this
 <!-- bite: 87e643c4-91b9-4087-b855-89252696f89a -->
@@ -27,19 +33,10 @@ Think of a gardener who watches how plants and insects manage without instructio
 
 Where the analogy stops working is that a computer program is not alive, and copying a trick still needs a careful translation into steps a machine can follow. A swarm or a brain solves its problems in its own material, with its own limits. This subject is planned to study those living solutions first, then ask what can honestly be borrowed for computing.
 
-## What bio-inspired computing is
-<!-- bite: 6a1a5e0e-5aaa-4956-ae11-79d107ffcea3 -->
-
-The subject index puts the definition in one sentence: building algorithms by copying how living things solve problems. It names four sources in that sentence — evolution, swarms, brains and bodies — and the planned route follows those names. That is the whole orientation in miniature: living problem-solving first, computer method second.
-
-The route then widens the definition in stages. Embodiment asks why intelligence might depend on having a body in a world. Biological neural networks turn to real neurons, synapses and how they learn. Two later lessons are planned around models, one in computational neuroscience and one in cognitive neuroscience, covering models of neurons and circuits, and models of perception, memory and decision. The final planned lesson turns to biological computation in bioinformatics, computing with and about living molecules.
-
-No wider claim is needed here. This introduction does not promise that copying life always beats other methods, because the index does not claim that. It makes only the supported claim that this subject is about algorithms inspired by living problem-solving, planned in the order above.
-
 ## What you'll learn in this subject
 <!-- bite: 13199213-32ec-468d-bf1b-2a115d53639b -->
 
-The planned route has six lessons after this introduction, and at the time of writing each one is a stub marked Coming soon. Read the list as a map of intent, not as finished teaching.
+Read the list as a map of intent, not as finished teaching.
 
 1. **What Bio-Inspired Computing Is** (planned) — the idea, and a map of the methods taught across the vault.
 2. **Embodiment** (planned) — why intelligence depends on having a body in a world.

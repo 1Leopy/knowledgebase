@@ -4,30 +4,19 @@ id: 2842fe5d-d8f4-4d27-a29c-cb8f46d60618
 
 # Introduction to Qt
 
-Qt is a long-established cross-platform toolkit for desktop apps, written with real platform controls, mainly in C++ and also available first-class from Python.
+**Qt is a long-established cross-platform toolkit for desktop apps, written with real platform controls, mainly in C++ and also available first-class from Python.**
 
 ## Before you start
 <!-- bite: dd07aad3-da2d-4d7b-bc6b-7c396d852990 -->
 
-The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Qt, is planned around the language and tools Qt needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. This introduction installs none of that; it only names what to have ready before that lesson.
+The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Qt, is planned around the language and tools Qt needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
 The subject index pitches this as intermediate moving to advanced work. It offers two working languages — C++ as the home ground, and Python through bindings it describes as first-class, an official one and a third-party one. Which of those you bring matters for what lesson 01 will ask you to ready, so settle that choice from the index before you arrive there.
-
-After this introduction you will be able to:
 
 - say what Qt is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;
 - know what to ready before lesson 01: core reading, your language route, tools and editor.
-
-## Think of it like this
-<!-- bite: 12dc6ed6-2f41-4f92-89da-c4f3a5343c20 -->
-
-Think of a market hall of standard stalls, each selling one kind of thing with fittings the hall provides. When a stallholder needs something, they ring a bell; whoever agreed to answer that bell comes over. Stallholders need only know what each bell means, not each other's names.
-
-That is Qt's signals and slots: one part announces something happened, interested parts respond, without tight wiring between them.
-
-**Where the analogy stops working.** A bell says nothing about rental terms. Qt's licence and its two interface models are choices the analogy does not show; later lessons handle them. This introduction gives only the shape.
 
 ## What Qt is
 <!-- bite: 2b4fe8ea-7e93-4aac-9edf-dc632a024c7e -->
@@ -37,6 +26,15 @@ Qt sits on the desktop core — display half and logic half on the user's comput
 The index describes two interface models. The classic control model suits tool-shaped, information-dense applications; the declarative model it names as `QML` suits animated, touch-friendly and embedded interfaces. Its signals and slots are called the index's most-copied idea: a decoupled, type-checked observer pattern predating most web reinventions. Qt is also more than an interface toolkit — broader facilities for networking, threads, data and testing make it closer to a platform.
 
 When is Qt chosen? For mature, information-dense tools; for industrial and embedded control screens where a bundled browser is not an option; and for Python developers wanting a genuinely native app. Honest warnings: a smaller ecosystem than the web approaches, and licensing that needs attention before you build a product — the free form carries obligations around relinking, the commercial form removes them.
+
+## Think of it like this
+<!-- bite: 12dc6ed6-2f41-4f92-89da-c4f3a5343c20 -->
+
+Think of a market hall of standard stalls, each selling one kind of thing with fittings the hall provides. When a stallholder needs something, they ring a bell; whoever agreed to answer that bell comes over. Stallholders need only know what each bell means, not each other's names.
+
+That is Qt's signals and slots: one part announces something happened, interested parts respond, without tight wiring between them.
+
+**Where the analogy stops working.** A bell says nothing about rental terms. Qt's licence and its two interface models are choices the analogy does not show; later lessons handle them.
 
 ## What you'll learn in this subject
 <!-- bite: c622a382-922d-4908-ac23-0337f868acf1 -->
@@ -51,7 +49,7 @@ The route, taken from the subject index, is:
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index. This introduction routes you through the planned list honestly; it does not pretend the stops are already written.
+Most of those lessons are still stubs, marked *Coming soon* in the index.
 
 ## Check your understanding
 <!-- bite: fae4554c-788b-4ee9-af2b-81277766e131 -->

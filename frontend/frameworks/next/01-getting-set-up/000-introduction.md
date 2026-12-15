@@ -4,28 +4,19 @@ id: ee51d78b-4b27-45d6-8412-005fca024cc2
 
 # Introduction to Next.js
 
-Next.js is a framework built on React that adds pages, routing, server rendering and a build and deploy setup, so a React interface becomes a complete multi-page web application.
+**Next.js is a framework built on React that adds pages, routing, server rendering and a build and deploy setup, so a React interface becomes a complete multi-page web application.**
 
 ## Before you start
 <!-- bite: 1842c2c9-ae82-4ded-942f-36cc100af1b3 -->
 
-The next lesson, 001 — Installing and Setting Up Next.js, is planned around Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with Next.js and TypeScript, and the Mama Put API running beside it. This introduction installs none of that; it only names what to have ready before that lesson.
-
-After this introduction you will be able to:
+The next lesson, 001 — Installing and Setting Up Next.js, is planned around Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with Next.js and TypeScript, and the Mama Put API running beside it.
 
 - say what Next.js is for, in your own words;
 - name the route through this subject, from setting up to deployment;
 - say what you will build: Mama Put Web, the customer site for the Mama Put API;
 - know what to ready before lesson 001.
 
-No separate preparation is needed for this lesson itself. Read the Next.js subject index if you want the full lesson list in advance.
-
-## Think of it like this
-<!-- bite: 9c862dba-ceef-4e75-ba96-e2db10e1b8f4 -->
-
-Think of React as the person who arranges the furniture in one room. Next.js is the building around the rooms: it decides which room each doorway leads to, whether a room is prepared before visitors arrive or arranged on the spot, and how the whole building is put together and opened to the public.
-
-**Where the analogy stops working.** A building does not redraw its rooms when the furniture moves. Next.js still relies on React components to describe what each page shows for the current data, and on the browser to display the result; it adds the structure around those components, not a replacement for them.
+Read the Next.js subject index if you want the full lesson list in advance.
 
 ## What Next.js is
 <!-- bite: 80581bfd-86e0-4b39-a757-883f27a8d818 -->
@@ -35,6 +26,13 @@ React draws the interface. Next.js decides which page each address shows, where 
 That is why Next.js exists: a multi-page application needs more than components on their own. It needs pages, routing between them, a choice about where rendering happens, and a build and deploy setup. The subject index describes the current model as the App Router, with file-system routing and Server Components by default.
 
 Next.js sits on top of React and the core frontend material. It is chosen when you want those surrounding decisions made for you as part of the framework, rather than assembling them yourself around a bare React library. The things the index warns are worth knowing — where the server and client boundary falls, why rendering is chosen per route, and why caching needs care — are previews of later lessons, not material for this one.
+
+## Think of it like this
+<!-- bite: 9c862dba-ceef-4e75-ba96-e2db10e1b8f4 -->
+
+Think of React as the person who arranges the furniture in one room. Next.js is the building around the rooms: it decides which room each doorway leads to, whether a room is prepared before visitors arrive or arranged on the spot, and how the whole building is put together and opened to the public.
+
+**Where the analogy stops working.** A building does not redraw its rooms when the furniture moves. Next.js still relies on React components to describe what each page shows for the current data, and on the browser to display the result; it adds the structure around those components, not a replacement for them.
 
 ## What you'll learn in this subject
 <!-- bite: 2e96c2a6-d639-4d28-8d7a-237219879c88 -->
@@ -51,7 +49,7 @@ The route, taken from the subject index, is:
 - **Where the page gets built:** rendering strategies, server and client components, hydration, server actions, caching, streaming, and sharing.
 - **Practices:** performance, testing, working offline, observability, production configuration, and deployment.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index. This introduction routes you through the planned list honestly; it does not pretend the stops are already written.
+Most of those lessons are still stubs, marked *Coming soon* in the index.
 
 ## Check your understanding
 <!-- bite: 98a6726a-ebe5-4490-84fb-855bd2a00d13 -->

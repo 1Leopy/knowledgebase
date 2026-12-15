@@ -4,32 +4,21 @@ id: 1e3a819f-4022-4afa-9c8d-0bbf4a34c0eb
 
 # Introduction to Ulfius
 
-Ulfius is a C framework for building REST APIs, built on top of libmicrohttpd.
+**Ulfius is a C framework for building REST APIs, built on top of libmicrohttpd.**
 
 ## Before you start
 <!-- bite: c8d701e0-4cbf-4a19-9a46-b8b54003b63e -->
 
-This subject lives in C: the index links [[languages/04-c/index|the C course]]. Read this introduction from that course, not instead of it. Nothing needs installing to read it.
+This subject lives in C: the index links [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked. Until then, this lesson is the map.
+Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 
-One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely. A warning for later, not a gate for this introduction.
-
-After this introduction you will be able to:
+One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
 
 1. Say in your own words what Ulfius is and what it sits on.
 2. Name the parts it adds over its underlying library.
 3. Explain why the index calls it the closest thing C has to a normal REST framework.
 4. Describe the planned route, and name the next step, 001.
-
-## Think of it like this
-<!-- bite: 03d2a3e0-010c-4834-b30e-9f5ed818f3bf -->
-
-Think of libmicrohttpd as an empty shop unit with a serving hatch in the wall: someone arrives, a bell rings, and you step to the hatch. Useful, but the unit is bare. Ulfius is the shopfitting that goes into that unit — labelled doors for each kind of customer, a counter form for orders written in JSON, and a chain of helpers who pass each customer along until the right door.
-
-The fitters never touch the walls. Ulfius is built on top of libmicrohttpd, so the hatch and the bell underneath are still the library's; what changes is everything a customer meets above the counter.
-
-Where the analogy stops: fittings do not serve anyone by themselves. Routes, JSON handling and the callback chain are still code you write and wire. The fitting makes the unit feel normal; it does not run the shop.
 
 ## What Ulfius is
 <!-- bite: 219670d9-7061-4f3a-8e8e-9871d2b607c7 -->
@@ -39,6 +28,15 @@ The subject index calls Ulfius a C framework for building REST APIs, built on to
 That is why the index claims Ulfius is the closest thing C has to a normal REST framework: named route parameters, JSON data, and a chain each request passes through — the usual REST shape, brought to C.
 
 When is Ulfius chosen, then? When the backend is in C, the work is a REST API, and you want those normal framework parts present rather than assembling every one yourself around a bare server library. If the underlying library's smallness is exactly what you want, the neighbouring libmicrohttpd subject is that smaller starting point — Ulfius is the fuller one built over it.
+
+## Think of it like this
+<!-- bite: 03d2a3e0-010c-4834-b30e-9f5ed818f3bf -->
+
+Think of libmicrohttpd as an empty shop unit with a serving hatch in the wall: someone arrives, a bell rings, and you step to the hatch. Useful, but the unit is bare. Ulfius is the shopfitting that goes into that unit — labelled doors for each kind of customer, a counter form for orders written in JSON, and a chain of helpers who pass each customer along until the right door.
+
+The fitters never touch the walls. Ulfius is built on top of libmicrohttpd, so the hatch and the bell underneath are still the library's; what changes is everything a customer meets above the counter.
+
+Where the analogy stops: fittings do not serve anyone by themselves. Routes, JSON handling and the callback chain are still code you write and wire. The fitting makes the unit feel normal; it does not run the shop.
 
 ## What you'll learn in this subject
 <!-- bite: 6e7fb810-9151-435f-b82c-2e4401e5332c -->

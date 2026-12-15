@@ -4,21 +4,28 @@ id: fa40e05f-9c38-4147-ab05-44ff5693c42b
 
 # Introduction to Electron
 
-Electron is a way of building a desktop app around a web page: you write the interface as a web page and the logic in JavaScript or TypeScript, and Electron bundles its own browser engine to display it.
+**Electron is a way of building a desktop app around a web page: you write the interface as a web page and the logic in JavaScript or TypeScript, and Electron bundles its own browser engine to display it.**
 
 ## Before you start
 <!-- bite: 7fac3057-14ef-4e43-abb0-ed158cabcea0 -->
 
-The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Electron, is planned around the language and tools Electron needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. This introduction installs none of that; it only names what to have ready before that lesson.
+The ideas behind every desktop framework are taught once in the core material: start with [[desktop/index|Desktop]] for what a desktop app is and how it differs from a website. The next lesson, 01 — Installing and Setting Up Electron, is planned around the language and tools Electron needs, an editor, and the `mama-put-till` project, with a check that an empty window opens.
 
 The subject index pitches this as intermediate work combining a web interface with Node, the JavaScript runtime running the logic side. Check that starting point in the core reading and the index first.
-
-After this introduction you will be able to:
 
 - say what Electron is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;
 - know what to ready before lesson 01: core reading, language, tools and editor.
+
+## What Electron is
+<!-- bite: 4c461436-f099-42f0-967a-f34b22314d01 -->
+
+Electron sits on the desktop core: a display part and a logic part on the user's computer, with the display part a web page and the logic part running in Node.
+
+The index describes three pieces. A main process owns windows, menus, files and system facilities. A renderer — one per window — shows the web interface and should have no direct access to the logic side. A preload script bridges them, exposing only a narrow, deliberate set of requests. That split exists because the window shows content you must not fully trust.
+
+Why does it exist? It lets web developers ship a desktop app with the same rendering everywhere: one bundled browser engine means one set of rendering surprises. The price, honestly: a whole browser per app is heavy in size and memory, and keeping it updated is your responsibility. Its lighter sibling Tauri reuses the operating system's webview instead — identical rendering against smaller programs. Security is the standing warning: in Electron it is largely opt-in, and the index stresses that direct renderer access is where apps get compromised.
 
 ## Think of it like this
 <!-- bite: 34c78698-a3ba-41c7-925b-ca68eeb98530 -->
@@ -28,15 +35,6 @@ Think of an Electron app as a food truck that brings its own kitchen, so the sam
 Your web page is the menu and counter. The bundled browser engine is the kitchen that comes with the truck, included so the page renders the same way everywhere.
 
 **Where the analogy stops working.** A real kitchen is maintained, and so is a bundled browser: it uses memory, enlarges the download, and its security flaws become yours. Updates are yours to ship too.
-
-## What Electron is
-<!-- bite: 4c461436-f099-42f0-967a-f34b22314d01 -->
-
-Electron sits on the desktop core: a display part and a logic part on the user's computer, with the display part a web page and the logic part running in Node.
-
-The index describes three pieces. A main process owns windows, menus, files and system facilities. A renderer — one per window — shows the web interface and should have no direct access to the logic side. A preload script bridges them, exposing only a narrow, deliberate set of requests. That split exists because the window shows content you must not fully trust.
-
-Why does it exist? It lets web developers ship a desktop app with the same rendering everywhere: one bundled browser engine means one set of rendering surprises. The price, honestly: a whole browser per app is heavy in size and memory, and keeping it updated is your responsibility. Its lighter sibling Tauri reuses the operating system's webview instead — identical rendering against smaller programs. Security is the standing warning: in Electron it is largely opt-in, and the index stresses that direct renderer access is where apps get compromised. A later lesson covers that; this introduction only flags it.
 
 ## What you'll learn in this subject
 <!-- bite: 072e1e25-9ccc-4aad-9f36-b42229b08dc5 -->
@@ -51,7 +49,7 @@ The route, taken from the subject index, is:
 - **Quality:** accessibility, themes and high-density screens, security, testing the logic and through the real windows, performance and size, logs and crash reports.
 - **Shipping:** packaging and installers, code signing, safe self-updating, automated builds for every platform.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index. This introduction routes you through the planned list honestly; it does not pretend the stops are already written.
+Most of those lessons are still stubs, marked *Coming soon* in the index.
 
 ## Check your understanding
 <!-- bite: 6ad59b96-74fa-47cf-897c-f232c668dafd -->
