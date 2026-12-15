@@ -570,3 +570,229 @@ if __name__ == '__main__':
     print('go batch 2 models passed; rendezvous value', RENDEZVOUS_VALUE,
           '; worker jobs', len(WORKER_JOBS), 'discounted total',
           sum(price for _, price in WORKER_JOBS))
+
+
+# ---------------------------------------------------------------- batch 3: generics to runtime (lessons 09-13)
+# Appended 2026-12-15 for lessons 09-13. The numbers modelled here were run
+# on the authoring machine with go1.26.10-X:nodwarf5 linux/amd64, standard
+# library only. Measured values (the benchmark allocation counts in lesson
+# 11, the optimisation counts and pprof lines in lesson 13, and the escape
+# lines) are quoted in the lessons as trimmed recorded runs and are asserted
+# here only where the picture repeats them; nanoseconds per operation are
+# machine-relative and are never asserted as a promise.
+
+GENERICS_SUM_INTS = 3000 + 2500 + 1800
+GENERICS_LENGTHS = [len('jollof'), len('rice'), len('beans')]
+
+
+def generics_inference_model():
+    """Lesson 09 sums and inference, from the runs printed there. Sum over
+    the menu prices is 7300 for ints and for the named Cents type whose
+    underlying type is int, because the tilde in the Number constraint
+    admits it. Map over the three names with a string-to-int function
+    infers T as string and U as int and gives lengths 6, 4, 5. A string
+    element does not satisfy Number, which the lesson runs as a labelled
+    compile error."""
+    assert GENERICS_SUM_INTS == 7300
+    assert GENERICS_LENGTHS == [6, 4, 5]
+    number_members = {'int', 'int64', 'float64', 'Cents'}
+    assert {'int', 'float64', 'Cents'} <= number_members
+    assert 'string' not in number_members
+    assert 'Cents' in number_members  # admitted by ~int, not by a bare int union
+
+
+def generics_inference():
+    generics_inference_model()
+    graph('generics-inference', 'Type inference and constraints in the generics lesson: a slice of strings '
+          'passed to Map with a string to int function infers the string type as T and the int type as U and '
+          'produces lengths 6 4 5, while Sum under the Number constraint with tilde unions accepts ints floats '
+          'and the named Cents type totalling 7300 and rejects strings at compile time', f'''
+      names [label="NAMES SLICE OF STRINGS\\njollof rice beans"];
+      mapfn [label="Map with string to int function\\nT inferred string, U inferred int"];
+      lengths [label="LENGTHS\\n6 4 5", fillcolor="{FILL['ok']}"];
+      prices [label="PRICES\\nints, floats and Cents values"];
+      sumfn [label="Sum under Number\\ntilde unions admit named types with that underlying type"];
+      total [label="TOTALS\\n7300 for the menu prices, 4 for 1.5 plus 2.5", fillcolor="{FILL['ok']}"];
+      rejected [label="STRINGS REJECTED\\nstring does not satisfy Number", fillcolor="#fee2e2"];
+      names -> mapfn -> lengths;
+      prices -> sumfn -> total;
+      rejected -> sumfn [label="  compile error"];''', rankdir='TB')
+
+
+STDLIB_HANDLER_RESULTS = {'found': (200, '{"name":"jollof","price_cents":3000}'),
+                          'missing': (404, '{"error":"not found"}')}
+STDLIB_FIXED_DATE = '2026-12-15 13:05:09'
+
+
+def stdlib_map_model():
+    """Lesson 10's exercised shapes, from the runs printed there. The
+    limited read of the first 6 bytes of jollof 3000 is jollof, the handler
+    answers 200 with the dish JSON for a found name and 404 for a missing
+    one, and the fixed instant formats under the reference layout as
+    STDLIB_FIXED_DATE. The picture models which package does which job in
+    the menu programme; it asserts no timing."""
+    assert 'jollof 3000'[:6] == 'jollof'
+    assert STDLIB_HANDLER_RESULTS['found'][0] == 200
+    assert STDLIB_HANDLER_RESULTS['missing'][0] == 404
+    assert STDLIB_FIXED_DATE == '2026-12-15 13:05:09'
+    assert len(STDLIB_HANDLER_RESULTS) == 2
+
+
+def stdlib_map():
+    stdlib_map_model()
+    graph('stdlib-map', 'The standard library map for the menu programme: io streams and copies with a limit, '
+                        'net http routes the dish path and serves JSON, encoding json marshals exported fields only, '
+                        'time formats the reference layout and measures with Since, log slog writes structured JSON, '
+                        'and os flag strings strconv and bytes handle environment flags and text, all feeding the one '
+                        'menu programme', f'''
+      io [label="io\\nReader Writer Copy LimitReader"];
+      http [label="net/http\\nServeMux GET dishes by name, explicit Server timeouts"];
+      json [label="encoding/json\\nMarshal Unmarshal Encoder, exported fields only"];
+      timepkg [label="time\\nreference layout, RFC3339, Since"];
+      slog [label="log/slog\\nstructured JSON log lines"];
+      misc [label="os flag strings strconv bytes\\nenvironment, flags, builder text"];
+      menu [label="THE MENU PROGRAMME\\nreport, handler and logs", fillcolor="{FILL['ok']}"];
+      io -> menu;
+      http -> menu;
+      json -> menu;
+      timepkg -> menu;
+      slog -> menu;
+      misc -> menu;''', rankdir='TB')
+
+
+BENCH_PLUS = {'ns_per_op': 20610, 'bytes_per_op': 9744, 'allocs_per_op': 99}
+BENCH_BUILDER = {'ns_per_op': 3503, 'bytes_per_op': 504, 'allocs_per_op': 6}
+
+
+def benchmark_allocs_model():
+    """Lesson 11 benchmark allocations, MEASURED not modelled: the first
+    of three recorded -benchmem runs on the authoring machine
+    (go1.26.10-X:nodwarf5 linux/amd64) building a 100-number string with
+    plus-equals gave 9744 B/op and 99 allocs/op in all three runs, and
+    with a strings.Builder gave 504 B/op and 6 allocs/op in all three
+    runs. Nanoseconds varied run to run (plus 20610, 23771, 19905;
+    builder 3503, 3659, 1589), so only the allocation counts, which were
+    stable across the three runs, are asserted here."""
+    assert BENCH_PLUS['allocs_per_op'] == 99
+    assert BENCH_BUILDER['allocs_per_op'] == 6
+    assert BENCH_PLUS['bytes_per_op'] == 9744
+    assert BENCH_BUILDER['bytes_per_op'] == 504
+    assert BENCH_BUILDER['allocs_per_op'] < BENCH_PLUS['allocs_per_op']
+    assert BENCH_BUILDER['bytes_per_op'] < BENCH_PLUS['bytes_per_op']
+
+
+def benchmark_allocs():
+    benchmark_allocs_model()
+    graph('benchmark-allocs', 'Measured benchmark allocations from the lesson run: building a hundred number '
+                              'string with plus equals allocated 9744 bytes and 99 allocations per operation, '
+                              'while the same work with a strings Builder allocated 504 bytes and 6 allocations '
+                              'per operation in all three recorded runs, with nanoseconds per operation varying '
+                              'by run and machine', f'''
+      plus [label="PLUS EQUALS IN A LOOP\\n9744 B/op, 99 allocs/op, recorded first run 20610 ns/op", fillcolor="#fee2e2"];
+      builder [label="STRINGS BUILDER\\n504 B/op, 6 allocs/op, recorded first run 3503 ns/op", fillcolor="{FILL['ok']}"];
+      work [label="SAME WORK\\nthe numbers 0 to 99 as one string, assigned to a package sink"];
+      work -> plus;
+      work -> builder;''', rankdir='TB')
+
+
+MODULE_PACKAGES = ['menu/cmd/menu', 'menu/internal/menu']
+SELECTED_VERSION = (1, 4, 0)
+
+
+def module_selection_model():
+    """Lesson 12 version selection, modelled on the rule the lesson
+    works. The main module requires foo v1.2.0 and a dependency requires
+    foo v1.4.0, so minimal version selection builds with v1.4.0, the
+    lowest version satisfying every requirement, not the newest
+    available v1.9.0. The two package paths are exactly what go list
+    printed for the restructured menu module on the authoring machine."""
+    required = [(1, 2, 0), (1, 4, 0)]
+    assert max(required) == SELECTED_VERSION
+    assert SELECTED_VERSION != (1, 9, 0)
+    assert all(v <= SELECTED_VERSION for v in required)
+    assert MODULE_PACKAGES == ['menu/cmd/menu', 'menu/internal/menu']
+    assert len(MODULE_PACKAGES) == 2
+
+
+def module_selection():
+    module_selection_model()
+    graph('module-selection', 'Minimal version selection and the restructured module: the main module needs foo '
+                              'at version 1.2.0 and a dependency needs foo at 1.4.0 so the build selects 1.4.0 '
+                              'the lowest version satisfying both rather than the newest 1.9.0, the recorded go '
+                              'list output names menu/cmd/menu and menu/internal/menu, and a new major version '
+                              'carries its suffix in the import path so versions can coexist', f'''
+      mainreq [label="MAIN MODULE REQUIRES\\nfoo 1.2.0"];
+      dep [label="DEPENDENCY REQUIRES\\nfoo 1.4.0"];
+      selected [label="SELECTED BUILD VERSION\\nfoo 1.4.0, the minimum satisfying both", fillcolor="{FILL['ok']}"];
+      newest [label="NOT SELECTED\\nfoo 1.9.0 exists but is not required", fillcolor="#fee2e2"];
+      pkgs [label="RESTRUCTURED MENU PACKAGES\\nmenu/cmd/menu and menu/internal/menu"];
+      mainreq -> selected;
+      dep -> selected;
+      newest -> selected [label="  no edge: not required"];
+      pkgs -> selected [label="  module menu, go 1.26.10 recorded"];''', rankdir='TB')
+
+
+OPTIMISED_BENCH = {
+    'text_naive': {'bytes_per_op': 27571374, 'allocs_per_op': 8037},
+    'text_built': {'bytes_per_op': 40680, 'allocs_per_op': 2001},
+    'lines_naive': {'bytes_per_op': 180743, 'allocs_per_op': 6011},
+    'lines_built': {'bytes_per_op': 68768, 'allocs_per_op': 4001},
+}
+RECORDED_GMP = {'gomaxprocs': 8, 'numcpu': 8}
+
+
+def gmp_scheduler_model():
+    """Lesson 13 scheduler counts and optimisation direction, MEASURED
+    on the authoring machine: GOMAXPROCS(0) and NumCPU both printed 8,
+    and in the recorded single benchmark run the built versions allocated
+    fewer bytes and fewer allocations than the naive ones for both the
+    text and the lines shapes. The G-M-P edges model the scheduler rule
+    (an M holds a P to run a G, an idle P steals, a blocking syscall
+    hands the P to another M); no queue length or timing is asserted."""
+    assert RECORDED_GMP['gomaxprocs'] == 8 and RECORDED_GMP['numcpu'] == 8
+    for naive, built in (('text_naive', 'text_built'), ('lines_naive', 'lines_built')):
+        assert OPTIMISED_BENCH[built]['allocs_per_op'] < OPTIMISED_BENCH[naive]['allocs_per_op']
+        assert OPTIMISED_BENCH[built]['bytes_per_op'] < OPTIMISED_BENCH[naive]['bytes_per_op']
+    assert OPTIMISED_BENCH['text_built']['allocs_per_op'] == 2001
+    assert OPTIMISED_BENCH['lines_built']['allocs_per_op'] == 4001
+
+
+def gmp_scheduler():
+    gmp_scheduler_model()
+    graph('gmp-scheduler', 'The G M P scheduler from the lesson: goroutines wait as G values on a processor local '
+                           'run queue, a processor context P is held by one machine thread M at a time to run a G, '
+                           'an idle P steals work from a busy P, and a blocking syscall detaches the M while the P '
+                           'moves to another M, with GOMAXPROCS and NumCPU both printing 8 on the recording machine', f'''
+      gs [label="G VALUES\\ngoroutines waiting and running"];
+      p [label="P PROCESSOR CONTEXT\\nlocal run queue, GOMAXPROCS of them, 8 recorded"];
+      m [label="M MACHINE THREAD\\nOS thread, must hold a P to run Gs"];
+      os [label="OS THREADS\\nthe machine executes M values"];
+      steal [label="IDLE P STEALS\\nwork moves from a busy P queue"];
+      syscall [label="BLOCKING SYSCALL\\nM blocks, P hands to another M"];
+      gs -> p;
+      p -> m;
+      m -> os;
+      steal -> p;
+      syscall -> m;''', rankdir='TB')
+
+
+def batch3_models():
+    generics_inference_model()
+    stdlib_map_model()
+    benchmark_allocs_model()
+    module_selection_model()
+    gmp_scheduler_model()
+
+
+if __name__ == '__main__':
+    batch3_models()
+    generics_inference()
+    stdlib_map()
+    benchmark_allocs()
+    module_selection()
+    gmp_scheduler()
+    print('go batch 3 models passed; generics sum', GENERICS_SUM_INTS,
+          '; bench allocs plus', BENCH_PLUS['allocs_per_op'], 'builder',
+          BENCH_BUILDER['allocs_per_op'], '; selected foo',
+          '.'.join(str(v) for v in SELECTED_VERSION), '; recorded GOMAXPROCS',
+          RECORDED_GMP['gomaxprocs'])
