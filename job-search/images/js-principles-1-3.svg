@@ -1,0 +1,34 @@
+<svg role="img" width="710pt" height="77pt"
+ viewBox="0.00 0.00 710.00 77.00" xmlns="http://www.w3.org/2000/svg">
+<title>Principles one to three as a chain: be intentional about where you compete, see yourself as the solution to their problem, and make it easy for them to decide</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 58.5)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-58.5 692.05,-58.5 692.05,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" d="M157,-36C157,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 157,0 157,0 163,0 169,-6 169,-12 169,-12 169,-24 169,-24 169,-30 163,-36 157,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="84.5" y="-19.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1. Be intentional</text>
+<text xml:space="preserve" text-anchor="middle" x="84.5" y="-5.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">about where you compete</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" d="M413.65,-36C413.65,-36 279.25,-36 279.25,-36 273.25,-36 267.25,-30 267.25,-24 267.25,-24 267.25,-12 267.25,-12 267.25,-6 273.25,0 279.25,0 279.25,0 413.65,0 413.65,0 419.65,0 425.65,-6 425.65,-12 425.65,-12 425.65,-24 425.65,-24 425.65,-30 419.65,-36 413.65,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="346.45" y="-19.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2. Be the solution</text>
+<text xml:space="preserve" text-anchor="middle" x="346.45" y="-5.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">to their problem</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M169.18,-18C196.71,-18 227.42,-18 255.39,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="255.27,-21.5 265.27,-18 255.27,-14.5 255.27,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="218.12" y="-30.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00"> fewer, better</text>
+<text xml:space="preserve" text-anchor="middle" x="218.12" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00"> targets</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" d="M662.05,-36C662.05,-36 527.65,-36 527.65,-36 521.65,-36 515.65,-30 515.65,-24 515.65,-24 515.65,-12 515.65,-12 515.65,-6 521.65,0 527.65,0 527.65,0 662.05,0 662.05,0 668.05,0 674.05,-6 674.05,-12 674.05,-12 674.05,-24 674.05,-24 674.05,-30 668.05,-36 662.05,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="594.85" y="-19.15" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3. Make it easy</text>
+<text xml:space="preserve" text-anchor="middle" x="594.85" y="-5.65" font-family="Helvetica,Arial,sans-serif" font-size="13.00">to decide</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M426.09,-18C451,-18 478.71,-18 504.32,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="504.02,-21.5 514.02,-18 504.02,-14.5 504.02,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="470.65" y="-30.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00"> their need,</text>
+<text xml:space="preserve" text-anchor="middle" x="470.65" y="-18.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00"> your skill</text>
+</g>
+</g>
+</svg>

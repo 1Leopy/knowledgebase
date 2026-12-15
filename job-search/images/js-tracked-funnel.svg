@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" width="760" height="278" role="img">
+<title>A tracked job search as a funnel: 40 applications and messages, 8 replies, 3 interviews, 1 offer. The reply rate is 8 out of 40, which is 20 percent</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Tracked, a job search is a funnel (example)</text>
+<rect x="200.0" y="48.0" width="520.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="188.0" y="71.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">applications and outreach</text>
+<text x="730.0" y="71.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">40</text>
+<rect x="200.0" y="100.0" width="104.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="188.0" y="123.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">replies</text>
+<text x="314.0" y="123.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">8</text>
+<rect x="200.0" y="152.0" width="39.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="188.0" y="175.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">interviews</text>
+<text x="249.0" y="175.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">3</text>
+<rect x="200.0" y="204.0" width="13.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="188.0" y="227.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">offers</text>
+<text x="223.0" y="227.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" font-family="system-ui, sans-serif">1</text>
+<text x="380.0" y="268.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">reply rate = 8 / 40 = 20%; replies to interviews = 3 / 8 = 37.5%</text>
+</svg>

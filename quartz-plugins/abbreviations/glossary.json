@@ -77,6 +77,7 @@
   "ASU": "Arizona State University, which runs the free pwn.college course",
   "ASYNCIFY": "an Emscripten flag letting ordinary synchronous C (a blocking loop) run inside the browser's event loop",
   "ATM": "automated teller machine: a cash machine",
+  "ATS": "applicant tracking system: software a company uses to store and sort job applications",
   "ATT": "part of MITRE ATT&CK, a public knowledge base of real-world attacker tactics and techniques",
   "AUC": "area under the curve, here the area under the ROC curve",
   "AV": "antivirus, software that detects and blocks malware (historically by signature)",

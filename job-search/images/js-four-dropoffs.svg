@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img">
+<title>Four places an application drops out before an interview: alignment, positioning, proof and visibility. Each stage lets fewer applications through</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Four places an application can drop out</text>
+<rect x="40.0" y="48.0" width="340.0" height="44.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="210.0" y="75.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Alignment</text>
+<text x="410.0" y="75.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">do your skills fit the role and the company?</text>
+<rect x="70.0" y="106.0" width="280.0" height="44.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="210.0" y="133.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Positioning</text>
+<text x="410.0" y="133.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">does your profile show why you fit?</text>
+<rect x="100.0" y="164.0" width="220.0" height="44.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="210.0" y="191.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Proof</text>
+<text x="410.0" y="191.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">is there evidence you can do the work?</text>
+<rect x="130.0" y="222.0" width="160.0" height="44.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="210.0" y="249.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Visibility</text>
+<text x="410.0" y="249.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">does the decider actually see it?</text>
+<text x="210.0" y="290.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">interview</text>
+</svg>

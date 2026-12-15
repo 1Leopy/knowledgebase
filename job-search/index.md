@@ -1,36 +1,72 @@
 # Job Search
 
-**Job search is finding work deliberately: researching the companies that need you, showing the right person why you solve their problem, and following up systematically instead of applying everywhere and hoping.**
+**Job search is the work of getting from "I want a job" to "I have an offer": choosing where to aim, showing the right person why you fit, and following up until something lands.**
 
-This subject is the word-for-word transcript of A Timmy's job-search video, split into the seven modules he teaches in it. A Timmy is the founder of Ka Talent, a staffing agency. Nothing in the lessons has been rewritten: his words, his fillers ("um", "[music]") and the transcript's errors are kept exactly as they are, so read it as a transcript, not as edited course notes. The source file, `jobsearch.md` at the vault root, is unchanged, and the lessons, in order, are exact slices of it.
+Most people apply everywhere and hope. This subject teaches a deliberate search instead: aim where you can win, see yourself as the answer to a company's problem, reach the person who decides, and track your results so you always know what to fix. The project is your own job search, built a piece at a time.
 
 ## What you'll be able to do
 
 By the end you will be able to:
 
-- see an application the way a recruiter sees it, and judge your own approach against six principles;
-- build your own job search plan: which roles to pursue, which companies to target, and the value you bring;
-- tailor your LinkedIn profile, resume and portfolio to that plan;
-- find companies both with and without job openings, and tell which signals are worth pursuing;
-- identify the right contact inside a company, and find their contact details with free tools;
-- write outreach in a four-part framework: opening, intro video, proof of your ability to do the work, and closing;
-- run the search as a weekly routine, with a tracker, targets to hit, and clear next steps.
+- see an application the way a reviewer sees it, and say where yours drop out;
+- build a job search plan: which roles, which companies, what value you bring;
+- tailor your LinkedIn profile, CV and portfolio to that plan;
+- find companies with and without job adverts, and work out what each really needs;
+- find the right person inside a company, and their contact details;
+- write outreach with proof that you can do the work;
+- run the search as a weekly routine, with a tracker and your own numbers.
 
-## How this subject works
+## Getting started
 
-Each lesson is one module, in the order he teaches it, and the modules build on each other: lesson 02's job search plan is what lessons 03 to 06 use. These are reference pages — one module per page, in his words — so there are no quizzes or exercises added around the transcript. Where he refers to a workbook, templates, or links in the video description, that is his video's material; it is not in this vault, and the references are left as spoken.
+0. [[job-search/00-introduction|00 — Introduction to Job Search]]: what a deliberate job search is, the route, and what you'll have built by the end.
 
-Lesson 01 also carries the video's opening, before Module 1 proper: who he is, and the roadmap of all seven modules.
+## Part 1: How hiring works
 
-## The modules
+1. [[job-search/01-what-reviewers-see|01 — What Reviewers See]]: the spray-and-pray loop, the four places an application drops out, and the reviewer's arithmetic.
+2. [[job-search/02-the-six-principles-1|02 — The Six Principles 1: Where You Compete, and Why They'd Choose You]]: be intentional, be the solution to a problem, make it easy to decide.
+3. [[job-search/03-the-six-principles-2|03 — The Six Principles 2: Act First, Go All In, Count Everything]]: take initiative, let conviction guide effort, run a data-driven search; a case file; your tracker.
 
-- [[job-search/01-introduction|01 — Introduction]]: putting yourself in the recruiter's mind, an exercise, and the six principles behind his approach.
-- [[job-search/02-developing-an-effective-job-search-strategy|02 — Developing an Effective Job Search Strategy]]: the five-step process, and building your own job search plan.
-- [[job-search/03-profile-optimization|03 — Profile Optimization]]: tailoring your LinkedIn profile, resume and portfolio to the plan.
-- [[job-search/04-company-research|04 — Company Research]]: finding opportunities with and without job openings — advertised roles and created opportunities, signals to look for, and working out what a company really needs.
-- [[job-search/05-contact-identification|05 — Contact Identification]]: finding the right person inside a company, and their contact details with free tools.
-- [[job-search/06-outreach-strategy|06 — Outreach Strategy]]: a four-part framework for outreach that gets attention, broken down with real examples.
-- [[job-search/07-running-your-job-search|07 — Running Your Job Search]]: turning everything into a weekly routine, with a tracker, targets, common scenarios, and evaluating your results.
+## Part 2: Strategy
+
+4. [[job-search/04-the-five-step-process|04 — The Five-Step Process]]: the steps you follow for every opportunity.
+5. [[job-search/05-your-job-search-plan-1|05 — Your Job Search Plan 1: Target Roles]]: the roles you'll pursue.
+6. [[job-search/06-your-job-search-plan-2|06 — Your Job Search Plan 2: Target Companies and Your Value]]: the companies to target, and what you bring.
+
+## Part 3: Profile
+
+7. [[job-search/07-your-linkedin-profile|07 — Your LinkedIn Profile]]: a profile aimed at your plan.
+8. [[job-search/08-your-cv|08 — Your CV]]: a CV a reviewer can read in seconds.
+9. [[job-search/09-your-portfolio-and-proof-of-work|09 — Your Portfolio and Proof of Work]]: the right proof, first.
+
+## Part 4: Company research
+
+10. [[job-search/10-advertised-roles|10 — Advertised Roles: Finding and Reading Openings]]: adverts worth your effort.
+11. [[job-search/11-created-opportunities|11 — Created Opportunities: Companies Without an Opening]]: companies that could use you anyway.
+12. [[job-search/12-signals-and-when-to-move-on|12 — Signals and When to Move On]]: which companies to pursue, and when to stop.
+13. [[job-search/13-working-out-what-a-company-needs|13 — Working Out What a Company Needs]]: their problem, and your value.
+
+## Part 5: Contacts
+
+14. [[job-search/14-finding-the-right-person|14 — Finding the Right Person]]: who decides, in a small or large company.
+15. [[job-search/15-finding-contact-details|15 — Finding Contact Details]]: reaching them with free tools.
+
+## Part 6: Outreach
+
+16. [[job-search/16-the-four-part-outreach-message|16 — The Four-Part Outreach Message]]: opening, intro video, proof, closing.
+17. [[job-search/17-openings-and-intro-videos|17 — Openings and Intro Videos]]: getting read.
+18. [[job-search/18-proof-and-closing|18 — Proof and Closing]]: showing you can do it, and asking for the next step.
+19. [[job-search/19-outreach-at-volume|19 — Outreach at Volume]]: doing it every week without losing quality.
+20. [[job-search/20-outreach-case-files|20 — Outreach Case Files]]: real messages, taken apart.
+
+## Part 7: Running your job search
+
+21. [[job-search/21-your-weekly-routine|21 — Your Weekly Routine]]: the search as a habit.
+22. [[job-search/22-targets-and-reading-your-numbers|22 — Targets and Reading Your Numbers]]: what your rates tell you to fix.
+23. [[job-search/23-when-things-go-sideways|23 — When Things Go Sideways]]: silence, rejections and follow-ups.
+
+## Downloads
+
+- [[job-search/data/README|Job Search data]]: the tracker template you start in lesson 03.
 
 ## Related
 
@@ -42,6 +78,7 @@ Lesson 01 also carries the video's opening, before Module 1 proper: who he is, a
 
 ## About this subject
 
-- **Status (2026-12-15):** created from `jobsearch.md` at the vault root, which is unchanged. The transcript was first broken into paragraphs (2026-12-14, no words changed), then split here at its own module headings.
-- **Source:** a video transcript. The speaker introduces himself as A Timmy, founder of Ka Talent, and says he has placed more than 80 people in international remote jobs and conducted almost 500 interviews; those are his claims in the transcript, kept as spoken.
-- **Verbatim, on purpose:** transcription errors stay ("datadriven", "take initiative to get concerned", "sending code emails"). Fixing them would mean changing his words, which this subject does not do. Unlike [[tech-careers/index|Tech Careers]] — where the source video stayed local and the lessons were rewritten around checked reports — this subject carries the transcript itself.
+- **Source:** A Timmy's job search video, which teaches the method in seven modules. He introduces himself as the founder of a staffing agency that places people in remote jobs, and as a former recruiter; his figures (people placed, interviews run, applicant counts) are his own claims and are labelled as such in each lesson.
+- **How it was made:** the lessons are written in our own words, following his module order, with pictures, questions and your own job search as the project. The video transcript is kept outside the published vault (`jobsearch.md`, gitignored), as with [[tech-careers/index|Tech Careers]].
+- **Status (2026-12-15):** 00–03 written (Part 1, his Module 1). 04–23 are stubs planned from the video's module outline; titles and splits may change as each module is written.
+- **Earlier version:** on 2026-12-15 this subject was first published as the verbatim transcript, split into seven pages. It was replaced the same day by these lessons.
