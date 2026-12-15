@@ -1,0 +1,39 @@
+<svg role="img" width="1159pt" height="73pt"
+ viewBox="0.00 0.00 1159.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Checks before the upgrade: the phone asks for GET chat with a one-use ticket, the server refuses a bad Origin with 403 and a used or missing ticket with 401 by writing on the raw socket, and only then answers 101 Switching Protocols, after which no MVC interceptor runs on the frames.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1140.9,-55.08 1140.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M212.85,-37.08C212.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 212.85,0 212.85,0 218.85,0 224.85,-6 224.85,-12 224.85,-12 224.85,-25.08 224.85,-25.08 224.85,-31.08 218.85,-37.08 212.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="112.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET chat with Upgrade websocket</text>
+<text xml:space="preserve" text-anchor="middle" x="112.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">and a one&#45;use ticket for this order</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M602.45,-37.08C602.45,-37.08 268.85,-37.08 268.85,-37.08 262.85,-37.08 256.85,-31.08 256.85,-25.08 256.85,-25.08 256.85,-12 256.85,-12 256.85,-6 262.85,0 268.85,0 268.85,0 602.45,0 602.45,0 608.45,0 614.45,-6 614.45,-12 614.45,-12 614.45,-25.08 614.45,-25.08 614.45,-31.08 608.45,-37.08 602.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="435.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Origin present and not ours: 403</text>
+<text xml:space="preserve" text-anchor="middle" x="435.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no page check exists unless WebSockets have no CORS</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M225.32,-18.54C232.45,-18.54 239.72,-18.54 247.07,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246.9,-21.34 254.9,-18.54 246.9,-15.74 246.9,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M867.55,-37.08C867.55,-37.08 658.45,-37.08 658.45,-37.08 652.45,-37.08 646.45,-31.08 646.45,-25.08 646.45,-25.08 646.45,-12 646.45,-12 646.45,-6 652.45,0 658.45,0 658.45,0 867.55,0 867.55,0 873.55,0 879.55,-6 879.55,-12 879.55,-12 879.55,-25.08 879.55,-25.08 879.55,-31.08 873.55,-37.08 867.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="763" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ticket consumed once, 30 seconds</text>
+<text xml:space="preserve" text-anchor="middle" x="763" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">missing or used: 401, socket closed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M615.03,-18.54C622.42,-18.54 629.76,-18.54 637,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="636.6,-21.34 644.6,-18.54 636.6,-15.74 636.6,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1110.9,-37.08C1110.9,-37.08 923.55,-37.08 923.55,-37.08 917.55,-37.08 911.55,-31.08 911.55,-25.08 911.55,-25.08 911.55,-12 911.55,-12 911.55,-6 917.55,0 923.55,0 923.55,0 1110.9,0 1110.9,0 1116.9,0 1122.9,-6 1122.9,-12 1122.9,-12 1122.9,-25.08 1122.9,-25.08 1122.9,-31.08 1116.9,-37.08 1110.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1017.23" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">101 Switching Protocols</text>
+<text xml:space="preserve" text-anchor="middle" x="1017.23" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">frames flow both ways from here</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M880.15,-18.54C887.42,-18.54 894.74,-18.54 902,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="901.65,-21.34 909.65,-18.54 901.65,-15.74 901.65,-21.34"/>
+</g>
+</g>
+</svg>

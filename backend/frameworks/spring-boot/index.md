@@ -76,14 +76,14 @@ This subject builds **one production backend** from the first lesson to the last
 - [[backend/frameworks/spring-boot/05-what-real-products-need/046-caching-2|046 — Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits]]: generations, `Cache-Control` and `ETag`, and rate limits in Redis.
 - [[backend/frameworks/spring-boot/05-what-real-products-need/047-short-links-1|047 — Short Links 1: Codes, Redirects and Safe Destinations]]: base-62 codes from a sequence, allow-listed destinations, and 302, 404 or 410.
 - [[backend/frameworks/spring-boot/05-what-real-products-need/048-short-links-2|048 — Short Links 2: Hot Links, Click Counts and Many Servers]]: a local cache in front of Redis, caching "not found", and clicks written once a second.
-- [[backend/frameworks/spring-boot/05-what-real-products-need/049-real-time-1|049 — Real-time Updates 1: A Stream for the Kitchen]]: polling, SSE and WebSockets, an SSE stream with heartbeats, and snapshot then changes. *Coming soon.*
-- [[backend/frameworks/spring-boot/05-what-real-products-need/050-real-time-2|050 — Real-time Updates 2: Logins, Many Servers and Customers]]: stream tickets, Redis pub/sub across servers, and a customer stream. *Coming soon.*
-- [[backend/frameworks/spring-boot/05-what-real-products-need/051-websockets-1|051 — WebSockets 1: A Chat Between Ada and Her Rider]]: checks before the upgrade, a typed message protocol, messages numbered once, and heartbeats. *Coming soon.*
-- [[backend/frameworks/spring-boot/05-what-real-products-need/052-websockets-2|052 — WebSockets 2: Many Servers, Slow Phones and Missed Messages]]: a Redis channel per chat, filling gaps, backpressure, limits and polite closing. *Coming soon.*
+- [[backend/frameworks/spring-boot/05-what-real-products-need/049-real-time-1|049 — Real-time Updates 1: A Stream for the Kitchen]]: polling, SSE and WebSockets, an SSE stream with heartbeats, and snapshot then changes.
+- [[backend/frameworks/spring-boot/05-what-real-products-need/050-real-time-2|050 — Real-time Updates 2: Logins, Many Servers and Customers]]: stream tickets, Redis pub/sub across servers, and a customer stream.
+- [[backend/frameworks/spring-boot/05-what-real-products-need/051-websockets-1|051 — WebSockets 1: A Chat Between Ada and Her Rider]]: checks before the upgrade, a typed message protocol, messages numbered once, and heartbeats.
+- [[backend/frameworks/spring-boot/05-what-real-products-need/052-websockets-2|052 — WebSockets 2: Many Servers, Slow Phones and Missed Messages]]: a Redis channel per chat, filling gaps, backpressure, limits and polite closing.
 
 ### Part 5: other ways to talk
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/053-graphql-1|053 — GraphQL 1: A Schema on the Same Services]]: the schema, a GraphQL server in the app, and resolvers over the same services. *Coming soon.*
-- [[backend/frameworks/spring-boot/06-other-ways-to-talk/054-graphql-2|054 — GraphQL 2: N+1, Errors and Limits]]: DataLoader, errors with REST's codes, depth and cost limits, and when GraphQL wins. *Coming soon.*
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/053-graphql-1|053 — GraphQL 1: A Schema on the Same Services]]: the schema, a GraphQL server in the app, and resolvers over the same services.
+- [[backend/frameworks/spring-boot/06-other-ways-to-talk/054-graphql-2|054 — GraphQL 2: N+1, Errors and Limits]]: DataLoader, errors with REST's codes, depth and cost limits, and when GraphQL wins.
 - [[backend/frameworks/spring-boot/06-other-ways-to-talk/055-grpc-1|055 — gRPC 1: A .proto and a Server]]: what gRPC is for, the `.proto` file, and a gRPC server next to the HTTP API. *Coming soon.*
 - [[backend/frameworks/spring-boot/06-other-ways-to-talk/056-grpc-2|056 — gRPC 2: Errors, Deadlines, Streams and Safe Changes]]: status codes, a client with deadlines, streaming, and changing a `.proto` safely. *Coming soon.*
 - [[backend/frameworks/spring-boot/06-other-ways-to-talk/057-mcp-server-1|057 — Building an MCP Server 1: Tools an AI Can Use]]: what MCP is, tools designed for a model, and errors it can recover from. *Coming soon.*

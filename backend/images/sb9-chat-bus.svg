@@ -1,0 +1,39 @@
+<svg role="img" width="1195pt" height="73pt"
+ viewBox="0.00 0.00 1195.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One Redis channel per chat: server 1 holds sockets for orders 42 and 43 so it subscribes to chat 42 and chat 43, server 2 holds 42 and 44, a message stored by server 2 on chat 42 reaches both servers and each passes it to its own sockets in room 42, and the last socket leaving unsubscribes.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1176.9,-55.08 1176.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M229.35,-37.08C229.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 229.35,0 229.35,0 235.35,0 241.35,-6 241.35,-12 241.35,-12 241.35,-25.08 241.35,-25.08 241.35,-31.08 235.35,-37.08 229.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="120.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first socket for order 42 joins a server</text>
+<text xml:space="preserve" text-anchor="middle" x="120.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">that server subscribes to chat:42</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M567.95,-37.08C567.95,-37.08 285.35,-37.08 285.35,-37.08 279.35,-37.08 273.35,-31.08 273.35,-25.08 273.35,-25.08 273.35,-12 273.35,-12 273.35,-6 279.35,0 285.35,0 285.35,0 567.95,0 567.95,0 573.95,0 579.95,-6 579.95,-12 579.95,-12 579.95,-25.08 579.95,-25.08 579.95,-31.08 573.95,-37.08 567.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="426.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Tunde on server 2: stored in Postgres as seq 11</text>
+<text xml:space="preserve" text-anchor="middle" x="426.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then published on chat:42</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M241.81,-18.54C248.99,-18.54 256.27,-18.54 263.57,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="263.32,-21.34 271.32,-18.54 263.32,-15.74 263.32,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M874.3,-37.08C874.3,-37.08 623.95,-37.08 623.95,-37.08 617.95,-37.08 611.95,-31.08 611.95,-25.08 611.95,-25.08 611.95,-12 611.95,-12 611.95,-6 617.95,0 623.95,0 623.95,0 874.3,0 874.3,0 880.3,0 886.3,-6 886.3,-12 886.3,-12 886.3,-25.08 886.3,-25.08 886.3,-31.08 880.3,-37.08 874.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="749.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">servers 1 and 2 both subscribed to chat:42</text>
+<text xml:space="preserve" text-anchor="middle" x="749.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each fans out to its room 42 sockets</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M580.38,-18.54C587.75,-18.54 595.14,-18.54 602.48,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="602.25,-21.34 610.25,-18.54 602.25,-15.74 602.25,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1146.9,-37.08C1146.9,-37.08 930.3,-37.08 930.3,-37.08 924.3,-37.08 918.3,-31.08 918.3,-25.08 918.3,-25.08 918.3,-12 918.3,-12 918.3,-6 924.3,0 930.3,0 930.3,0 1146.9,0 1146.9,0 1152.9,0 1158.9,-6 1158.9,-12 1158.9,-12 1158.9,-25.08 1158.9,-25.08 1158.9,-31.08 1152.9,-37.08 1146.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1038.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">last socket for an order leaves</text>
+<text xml:space="preserve" text-anchor="middle" x="1038.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the server unsubscribes that channel</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M886.71,-18.54C894.04,-18.54 901.4,-18.54 908.71,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="908.42,-21.34 916.42,-18.54 908.42,-15.74 908.42,-21.34"/>
+</g>
+</g>
+</svg>
