@@ -102,6 +102,8 @@ A runnable example includes:
 
 Prefer local, bounded experiments without paid services or credentials. Never require destructive operations on a live system. Label simplified teaching models and state what they deliberately omit.
 
+**Fake secrets must look fake (added 2026-12-15, after GitHub blocked a push).** Any API key, token, password or signing secret in a lesson, lab, data file or diagram script is a made-up value that is obviously not a key: `demo-signing-secret`, `mama-put-test-key`, `change-me`. Never use a real provider's key format (`sk_test_…`, `sk_live_…`, `whsec_…`, `ghp_…`, `AKIA…`, `xoxb-…`), not even a provider's own published example key. GitHub's push protection matches the shape, not whether the key is real, so a key-shaped placeholder blocks every push until someone allows it by hand. Where a lesson must show what a real key looks like, describe the prefix in words ("Stripe test keys start with `sk_test_`") and keep the rest out. Real keys never go in the vault at all; they live in a gitignored `.env`.
+
 ### 5. Gradually remove the help
 
 Use this progression rather than providing only worked solutions:
