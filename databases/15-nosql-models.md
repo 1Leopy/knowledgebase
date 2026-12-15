@@ -192,7 +192,7 @@ For graph data, a traversal meets nodes and edges written at different moments, 
 ## From a model to an engine subject
 <!-- bite: 0723cd97-0500-4328-a7d0-7c5f5f89c44e -->
 
-Models are ideas; engines are products, and each model becomes concrete in its own subject under [[databases/engines/index|database engines]]. The document model is taught by [[databases/engines/mongodb/index|MongoDB]], the wide-column model by [[databases/engines/cassandra/index|Cassandra]] and the key-value model by [[databases/engines/redis/index|Redis]]; each of those subjects builds the same Mama Put data layer, so you can compare what each engine makes easy. The graph model has its home in Neo4j, coming as its engine subject lands, as do DynamoDB (key-value at cloud scale) and Elasticsearch (search): named here in prose until their subjects exist. For engine detail today, [[databases/nosql-reference|the NoSQL reference]] covers all four families in one long page.
+Models are ideas; engines are products, and each model becomes concrete in its own subject under [[databases/engines/index|database engines]]. The document model is taught by [[databases/engines/mongodb/index|MongoDB]], the wide-column model by [[databases/engines/cassandra/index|Cassandra]] and the key-value model by [[databases/engines/redis/index|Redis]]; each of those subjects builds the same Mama Put data layer, so you can compare what each engine makes easy. The graph model has its home in [[databases/engines/neo4j/index|Neo4j]], key-value at cloud scale in [[databases/engines/dynamodb/index|DynamoDB]] and search in [[databases/engines/elasticsearch/index|Elasticsearch]]; with MongoDB, Cassandra and Redis that completes the nine subjects, each building the same Mama Put data layer so the comparison this lesson promises can be played in full.
 
 ## Common pitfalls
 <!-- bite: 2af5cc30-2dad-469d-9d2d-978a86ca63da -->
@@ -343,12 +343,11 @@ You can name the four shapes, count reads against stale copies, partition rows a
 
 - Previous: [[databases/02-the-relational-model|02 — The Relational Model]] — tables, the shape this lesson sets beside its alternatives.
 - Next in reading order: [[databases/03-storage-and-page-layout|03 — Storage and Page Layout]] — what any model becomes on disk.
-- [[databases/engines/index|Database engines]] — MongoDB, Cassandra and Redis subjects, one model each.
-- [[databases/nosql-reference|NoSQL reference]] — all four families in depth, per engine.
+- [[databases/engines/index|Database engines]] — nine subjects (PostgreSQL, MySQL, SQLite, MongoDB, Cassandra, Redis, DynamoDB, Neo4j, Elasticsearch), one Mama Put data layer each.
 - [[databases/11-replication-and-scaling|Replication and Scaling]] — copies across machines, the wide-column lesson's backdrop.
 - [[databases/index|Databases map]]
 
 ## About this lesson
 <!-- bite: 233d6336-432c-4557-8a04-4dafa930185e -->
 
-**Level:** Intermediate. **Covers:** the four NoSQL shapes with Mama Put counts, how their queries differ from relational ones, and choosing by access pattern. Engine detail lives in the engine subjects and the [[databases/nosql-reference|NoSQL reference]].
+**Level:** Intermediate. **Covers:** the four NoSQL shapes with Mama Put counts, how their queries differ from relational ones, and choosing by access pattern. Engine detail lives in the nine [[databases/engines/index|engine subjects]].

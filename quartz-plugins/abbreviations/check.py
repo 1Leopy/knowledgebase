@@ -40,7 +40,11 @@ NOT_ACRONYMS = {"ID", "C11", "C17", "C23", "C99", "ASP", "NET", "OK", "II", "NVI
                 "IS", "FULL", "ALLOW", "IN",
                 # Redis command names and SQLite keywords/plan words are those languages' own words, like SQL's
                 "CONFIG", "MULTI", "EXEC", "WATCH", "EVAL", "MGET", "HGETALL", "DBSIZE", "PONG",
-                "BOOLEAN", "INTO", "NORMAL", "NUMERIC", "PASSIVE", "ROWID", "SEARCH", "SHARED", "STRICT", "WITHOUT"}  # English/SQl words (IS NULL; VACUUM FULL; ALLOW FILTERING; NOT IN), not acronyms
+                "BOOLEAN", "INTO", "NORMAL", "NUMERIC", "PASSIVE", "ROWID", "SEARCH", "SHARED", "STRICT", "WITHOUT",
+                # Cypher keywords and the PLACED relationship type are Cypher's own words, like SQL's (MATCH ... RETURN; MERGE; DETACH DELETE; SHOW INDEXES; PROFILE)
+                "CALL", "DETACH", "INDEXES", "MATCH", "MERGE", "ON", "PLACED", "PROFILE", "RETURN", "SHOW",
+                # ordinary words shouted by context, not abbreviations: DISH# single-table key prefixes, the dish JOLLOF, and the WRITTEN-NOT-RUN honesty label
+                "DISH", "JOLLOF", "RUN", "WRITTEN"}  # English/SQl words (IS NULL; VACUUM FULL; ALLOW FILTERING; NOT IN), not acronyms
 
 
 def lessons_from_courses() -> list[pathlib.Path]:

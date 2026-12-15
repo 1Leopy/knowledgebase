@@ -230,7 +230,7 @@ Running the report on the live shop database is the mistake this split exists to
 | **Search** | inverted index | **full-text**, faceting | as a source of truth |
 | **Time-series** | timestamped points | **append-heavy**, retention, downsampling | updates |
 
-**Full tours of each in [[databases/nosql-reference|nosql-reference]].**
+**Full tours of each are in the [[databases/engines/index|engine subjects]], one per product.**
 
 ## The default: start relational
 <!-- bite: a0f1b157-8b90-4230-8950-5824d7f936bd -->
@@ -293,14 +293,14 @@ The wave ended not with a winner but with borrowing: every family took the best 
 ## Reading this track
 <!-- bite: a7591daa-27bf-446e-afc9-30f6d196d203 -->
 
-**After Your First SQL Queries, the next 12 notes are the *internals* layer — how a database works underneath.** The vault's four reference files cover the surface in depth and are not repeated here:
+**After Your First SQL Queries, the next 12 notes are the *internals* layer — how a database works underneath.** The vault's reference files and engine subjects cover the surface in depth and are not repeated here:
 
 | For | Read |
 |---|---|
 | **SQL syntax**, joins, window functions, CTEs | [[databases/sql-reference\|sql-reference]] (4,200 lines) |
 | **Schema design**, normalisation, keys, patterns | [[databases/database-design-reference\|database-design-reference]] |
 | **MySQL specifics**, admin, replication setup | [[databases/engines/mysql/index\|MySQL engine subject]] |
-| **MongoDB, Redis, Cassandra, Neo4j, Elasticsearch** | [[databases/nosql-reference\|nosql-reference]] |
+| **MongoDB, Redis, Cassandra, Neo4j, Elasticsearch and the rest** | [[databases/engines/index\|the engine subjects]] |
 
 ## How the rest of this course is laid out
 <!-- bite: 77a26b07-59df-4751-adf8-35257cee5a24 -->

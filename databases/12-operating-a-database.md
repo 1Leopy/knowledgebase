@@ -339,7 +339,7 @@ Start with Postgres. The table below is the short list of measured reasons to re
 
 Access patterns, volume and growth, consistency needs, who operates it at 3 a.m., and the migration path off it. If the access patterns are unknown, that itself argues for relational.
 
-**Full tours of each in [[databases/nosql-reference|nosql-reference]] §3–8, and a decision framework in §8.**
+**Full tours of each engine are in the [[databases/engines/index|engine subjects]], and choosing between them by access pattern is [[databases/15-nosql-models|NoSQL Models]].**
 
 **Questions to ask before adopting anything:**
 

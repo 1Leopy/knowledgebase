@@ -147,7 +147,7 @@ SQL or NoSQL: how do you actually decide?
 
 **Detail worth adding:** What PostgreSQL can't do for that feature, measured, not assumed. A second datastore means a second thing to back up, monitor, upgrade and keep consistent with the first, and the data between them can disagree. If `JSONB` and an index cover the need, the cheapest database is the one you already run.
 
-**Revise:** [[databases/00-what-a-database-is|What a Database Is]], [[databases/nosql-reference|NoSQL reference]].
+**Revise:** [[databases/00-what-a-database-is|What a Database Is]], [[databases/15-nosql-models|NoSQL Models]].
 
 </details>
 

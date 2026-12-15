@@ -87,6 +87,7 @@ everywhere at once.
 | **GLSL** | OpenGL Shading Language, the language GPU shader programs are written in |
 | **GPT** | generative pre-trained transformer |
 | **GPU** | graphics processing unit |
+| **GSI** | global secondary index, a DynamoDB index on attributes other than the base table partition key; eventually consistent on reads and billed for its own storage and writes |
 | **HBA** | host-based authentication, PostgreSQL's client-access rules in pg_hba.conf |
 | **HTAP** | hybrid transactional and analytical processing: one store for both row writes and analytic scans |
 | **HTML** | hypertext markup language |
@@ -95,6 +96,7 @@ everywhere at once.
 | **ICMP** | internet control message protocol |
 | **IDE** | integrated development environment |
 | **IIR** | infinite impulse response |
+| **ILM** | Index Lifecycle Management, Elasticsearch policy machinery that rolls over, shrinks and deletes time-based indexes as they age |
 | **INT** | integer numeric type, whole numbers within a stated range |
 | **IO** | input/output: reading, writing and moving data |
 | **IOPS** | input/output operations per second, how many reads or writes a disk sustains |
@@ -118,6 +120,7 @@ everywhere at once.
 | **LLM** | large language model |
 | **LLVM** | compiler infrastructure (originally Low Level Virtual Machine) that database engines build query compilers on |
 | **LRU** | least recently used |
+| **LSI** | local secondary index, a DynamoDB index sharing the base table partition key with a different sort key; defined when the table is created |
 | **LTI** | linear time-invariant |
 | **LTS** | long-term support, a release kept patched for years rather than months |
 | **LWT** | lightweight transaction (Cassandra): a Paxos-backed conditional write on a single row |
@@ -129,9 +132,11 @@ everywhere at once.
 | **MTU** | maximum transmission unit |
 | **MVC** | model-view-controller |
 | **NAT** | network address translation |
+| **NDJSON** | newline-delimited JSON, one JSON object per line, the request-body format of the Elasticsearch bulk API |
 | **NGINX** | NGINX, a web server and reverse proxy often used as a front-door gateway |
 | **NGN** | the ISO currency code for the Nigerian naira |
 | **NP** | nondeterministic polynomial time |
+| **NRT** | near-real-time, Elasticsearch visibility model: a document becomes searchable at the next refresh (about a second by default), not the moment it is indexed |
 | **NTFS** | new technology file system |
 | **ODE** | ordinary differential equation |
 | **OLTP** | online transaction processing: short, frequent writes and reads against live data |
@@ -149,6 +154,7 @@ everywhere at once.
 | **PWM** | pulse-width modulation |
 | **RAG** | retrieval-augmented generation |
 | **RAM** | random-access memory |
+| **RCU** | read capacity unit, DynamoDB billing unit for reads: one strongly consistent read per second of an item up to 4 KB, or two eventually consistent |
 | **RDB** | Redis Database backup snapshot format (point-in-time fork-and-write dumps); with AOF, the persistence pair |
 | **RESP** | REdis Serialization Protocol, the wire format clients speak to a Redis server |
 | **REST** | representational state transfer |
@@ -187,6 +193,7 @@ everywhere at once.
 | **UART** | universal asynchronous receiver-transmitter |
 | **UDP** | user datagram protocol |
 | **UI** | user interface |
+| **ULID** | universally unique lexicographically sortable identifier, a time-ordered random ID (time prefix plus randomness) whose lexicographic order matches creation order |
 | **URI** | uniform resource identifier |
 | **URL** | uniform resource locator |
 | **USB** | universal serial bus |
@@ -194,6 +201,7 @@ everywhere at once.
 | **UTC** | Coordinated Universal Time |
 | **VACUUM** | PostgreSQL's cleanup command, which reclaims space from dead rows (VACUUM FULL rewrites the whole table to shrink it) |
 | **VM** | virtual machine |
+| **WCU** | write capacity unit, DynamoDB billing unit for writes: one write per second of an item up to 1 KB |
 | **XOR** | exclusive or |
 | **XSS** | cross-site scripting |
 | **YAML** | YAML Ain't Markup Language (a data format, JSON's readable cousin) |
