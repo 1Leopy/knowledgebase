@@ -28,6 +28,7 @@ Read in the order below. Inside each folder, the file numbers follow this order.
 
 ### Step 1: Measuring how fast code is
 
+0. [[dsa/00-introduction|00 — Introduction to Data Structures and Algorithms]]: what data structures and algorithms are for and the route through this subject, before lesson 01.
 1. [[dsa/01-loops-and-what-they-cost|01 — Loops and What They Cost]]: counting how many times code repeats, and spotting hidden loops that make code slow.
    - [[dsa/01-loops-and-what-they-cost-qb|Loops and What They Cost: question bank]]
 2. [[dsa/03-algorithms/01-complexity-analysis/01-growth-and-asymptotic-notation|01 — Growth and Asymptotic Notation]]: the shorthand everyone uses to describe how code slows down as the input grows. Everything after this uses it.

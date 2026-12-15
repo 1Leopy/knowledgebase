@@ -24,6 +24,7 @@ By the end you will be able to:
 
 Read in order. Notes 02–03 are the foundations; 04–06 are about types, with 06 as the payoff; 07 is where the field is going.
 
+0. [[programming-language-theory/00-introduction|Introduction to Programming Language Theory]]: what programming language theory is for and the route through this subject, before lesson 01.
 1. [[programming-language-theory/01-what-pl-theory-is|What PL Theory Is]]: why describe languages mathematically, how to read the notation, and how a function's type alone can tell you what it does.
 2. [[programming-language-theory/02-lambda-calculus|Lambda Calculus]]: a tiny language made only of functions that can still compute anything, and how adding types made it always finish but less powerful.
 3. [[programming-language-theory/03-semantics|Semantics]]: three ways to define exactly what a program means, and how loop invariants become a method of proof.

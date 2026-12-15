@@ -30,6 +30,7 @@ Read the sections in order. Section 04 is the heart of the course.
 
 ### 01. Foundations
 
+- [[backend/00-introduction|00 — Introduction to Backend]]: what the core backend subject is for and its route through sections 01 to 16, before lesson 01.
 - [[backend/01-foundations/01-what-a-backend-is/index|01 — What a Backend Is]]: The backend's four jobs, and the one rule behind them: never trust the client.
 - [[backend/01-foundations/02-http-servers/index|02 — HTTP Servers]]: A server, a router and middleware written by hand.
 - [[backend/01-foundations/03-the-request-lifecycle-1/index|03 — The Request Lifecycle 1: Nine Stages and the Onion]]: Every stage a request passes, and middleware that runs on the way in and out.

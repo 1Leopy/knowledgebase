@@ -24,6 +24,7 @@ By the end you will be able to:
 
 Read in order. Notes 02–06 are the foundations; 06, 07 and 10 are how a processor goes fast; 08 and 09 are memory, the most useful part in practice; 11 and 12 are multiple cores and measuring speed.
 
+0. [[computer-architecture/00-introduction|Introduction to Computer Architecture]]: what computer architecture is for and the route through this subject, before lesson 01.
 1. [[computer-architecture/01-what-architecture-is|What Computer Architecture Is]]: the agreement between software and processor, the two main families of processor design, and how long different operations take, scaled to human time so you can feel the difference.
 2. [[computer-architecture/02-data-representation|Data Representation]]: how negative numbers, decimals and text are stored as bits, and why the order of fields in your data can matter.
 3. [[computer-architecture/03-instruction-sets|Instruction Sets]]: the instructions a processor understands, how functions pass values to each other, and doing one operation on many values at once.

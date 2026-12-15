@@ -27,6 +27,7 @@ Read in order.
 
 ### The front end: understanding your code
 
+0. [[compilers/00-introduction|Introduction to Compilers]]: what a compiler is for and the route through this subject, before lesson 01.
 1. [[compilers/01-what-a-compiler-is|What a Compiler Is]]: the steps, why they're split into a front half and a back half, and the range from interpreters to compilers that most languages sit on.
 2. [[compilers/02-lexical-analysis|Lexical Analysis]]: splitting text into words (tokens), such as names, numbers and symbols.
 3. [[compilers/03-parsing|Parsing]]: building a tree from the grammar, with a simple method for working out which operations come first, like `*` before `+`.

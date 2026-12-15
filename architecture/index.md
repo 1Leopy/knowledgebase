@@ -26,6 +26,7 @@ Read the sections in order. Sections 01–03 are system design; section 04 is th
 
 ### 01. System design fundamentals
 
+0. [[architecture/00-introduction|00 — Introduction to Architecture]]: what software architecture is for and the route through this subject, before lesson 01.
 1. [[architecture/01-system-design-fundamentals/01-how-to-approach-system-design/index|01 — How to Approach System Design]]: a step-by-step method for designing a system, which is also how to pass the interview.
 2. [[architecture/01-system-design-fundamentals/02-scalability-and-performance/index|02 — Scalability & Performance]]: making a system handle more by using bigger machines or more machines, and the difference between fast and able-to-handle-a-lot.
 3. [[architecture/01-system-design-fundamentals/03-availability-and-reliability|03 — Availability & Reliability]]: keeping a system up, measuring uptime, and having spares ready when something fails.

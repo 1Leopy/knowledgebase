@@ -27,6 +27,7 @@ By the end you will be able to:
 
 ### Fundamentals (start here)
 
+0. [[cybersecurity/00-introduction|Introduction to Cybersecurity]]: what cybersecurity is for and the route through this subject, before lesson 01.
 1. [[cybersecurity/01-fundamentals/01-what-is-cybersecurity|What Is Cybersecurity]]: defenders and attackers, the main areas of the field, and why nothing is ever "fully secure".
 2. [[cybersecurity/01-fundamentals/02-cia-triad|The CIA Triad]]: the three things security protects: keeping data secret, keeping it correct, and keeping it available.
 3. [[cybersecurity/01-fundamentals/03-attacker-and-hacker-types|Attacker and Hacker Types]]: who attacks and why, from beginners using ready-made tools to government-backed groups and insiders.

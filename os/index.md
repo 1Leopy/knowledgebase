@@ -24,6 +24,7 @@ By the end you will be able to:
 
 ### How the operating system is organised
 
+0. [[os/00-introduction|Introduction to Operating Systems]]: what an operating system is for and the route through this subject, before lesson 01.
 1. [[os/01-what-an-os-is|What an OS Is]]: the kernel, why apps aren't allowed to touch the hardware directly, and how the hardware enforces that.
 2. [[os/02-processes-and-threads|Processes and Threads]]: what a running program is made of, how a new one is started, and how threads let one program do several things at once.
 3. [[os/03-scheduling|Scheduling]]: how the operating system decides which program runs next, and why apps can run mysteriously slowly in cloud setups that limit CPU time.
