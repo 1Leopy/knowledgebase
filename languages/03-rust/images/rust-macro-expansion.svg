@@ -1,0 +1,50 @@
+<svg role="img" width="943pt" height="153pt"
+ viewBox="0.00 0.00 943.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>The macro expansion sketch from lesson 17: one dish_table invocation with four dish and price rows expands into a generated price_of match with four arms and a generated is_known check with four alternatives so the two functions cannot disagree, a price_vec over the four prices expands into four pushes totalling 3900, and the hygiene pair shows the macros own x at 5 beside the callers x at 10 in separate contexts.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 924.85,-135.41 924.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M569.1,-117.41C569.1,-117.41 378.75,-117.41 378.75,-117.41 372.75,-117.41 366.75,-111.41 366.75,-105.41 366.75,-105.41 366.75,-92.33 366.75,-92.33 366.75,-86.33 372.75,-80.33 378.75,-80.33 378.75,-80.33 569.1,-80.33 569.1,-80.33 575.1,-80.33 581.1,-86.33 581.1,-92.33 581.1,-92.33 581.1,-105.41 581.1,-105.41 581.1,-111.41 575.1,-117.41 569.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="473.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dish_table INVOCATION</text>
+<text xml:space="preserve" text-anchor="middle" x="473.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">four rows: jollof beans yam salad</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M203.85,-37.08C203.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 203.85,0 203.85,0 209.85,0 215.85,-6 215.85,-12 215.85,-12 215.85,-25.08 215.85,-25.08 215.85,-31.08 209.85,-37.08 203.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="107.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GENERATED price_of</text>
+<text xml:space="preserve" text-anchor="middle" x="107.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">match with four arms, unknown 0</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M389.04,-79.7C333.01,-67.71 259.57,-51.99 201.8,-39.63"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="202.56,-36.93 194.15,-37.99 201.39,-42.41 202.56,-36.93"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M470.6,-37.08C470.6,-37.08 253.25,-37.08 253.25,-37.08 247.25,-37.08 241.25,-31.08 241.25,-25.08 241.25,-25.08 241.25,-12 241.25,-12 241.25,-6 247.25,0 253.25,0 253.25,0 470.6,0 470.6,0 476.6,0 482.6,-6 482.6,-12 482.6,-12 482.6,-25.08 482.6,-25.08 482.6,-31.08 476.6,-37.08 470.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="361.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GENERATED is_known</text>
+<text xml:space="preserve" text-anchor="middle" x="361.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">four alternatives, yam true pizza false</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M447.95,-79.7C432.26,-68.73 412.1,-54.63 395.25,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="397.16,-40.77 389,-38.48 393.95,-45.36 397.16,-40.77"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M654.35,-37.08C654.35,-37.08 519.5,-37.08 519.5,-37.08 513.5,-37.08 507.5,-31.08 507.5,-25.08 507.5,-25.08 507.5,-12 507.5,-12 507.5,-6 513.5,0 519.5,0 519.5,0 654.35,0 654.35,0 660.35,0 666.35,-6 666.35,-12 666.35,-12 666.35,-25.08 666.35,-25.08 666.35,-31.08 660.35,-37.08 654.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="586.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">price_vec EXPANSION</text>
+<text xml:space="preserve" text-anchor="middle" x="586.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">four pushes, total 3900</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M500.13,-79.7C515.96,-68.73 536.3,-54.63 553.31,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="554.64,-45.33 559.61,-38.47 551.44,-40.73 554.64,-45.33"/>
+<text xml:space="preserve" text-anchor="middle" x="595.32" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;one push per repetition</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M894.85,-37.08C894.85,-37.08 703,-37.08 703,-37.08 697,-37.08 691,-31.08 691,-25.08 691,-25.08 691,-12 691,-12 691,-6 697,0 703,0 703,0 894.85,0 894.85,0 900.85,0 906.85,-6 906.85,-12 906.85,-12 906.85,-25.08 906.85,-25.08 906.85,-31.08 900.85,-37.08 894.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="798.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HYGIENE</text>
+<text xml:space="preserve" text-anchor="middle" x="798.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">macro x is 5 beside caller x is 10</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M581.65,-80.96C607.44,-76.22 634.78,-70.62 659.92,-64.33 686.32,-57.73 715.02,-48.79 739.44,-40.63"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="740.11,-43.36 746.8,-38.15 738.32,-38.06 740.11,-43.36"/>
+<text xml:space="preserve" text-anchor="middle" x="743.94" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;separate contexts</text>
+</g>
+</g>
+</svg>

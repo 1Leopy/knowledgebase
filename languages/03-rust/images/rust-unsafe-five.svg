@@ -1,0 +1,57 @@
+<svg role="img" width="1270pt" height="142pt"
+ viewBox="0.00 0.00 1270.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>The five powers that unsafe permits pictured against what stays enforced: dereferencing a raw pointer, calling an unsafe function, touching a mutable static, implementing an unsafe trait and reading a union field are the five additional abilities, while ownership borrowing lifetimes and type checking remain enforced inside the block.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 1252.22,-124.16 1252.22,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M255.6,-106.16C255.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 255.6,-69.08 255.6,-69.08 261.6,-69.08 267.6,-75.08 267.6,-81.08 267.6,-81.08 267.6,-94.16 267.6,-94.16 267.6,-100.16 261.6,-106.16 255.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="133.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 DEREFERENCE A RAW POINTER</text>
+<text xml:space="preserve" text-anchor="middle" x="133.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the bill programme and worked example 1</text>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M780.1,-37.08C780.1,-37.08 545.5,-37.08 545.5,-37.08 539.5,-37.08 533.5,-31.08 533.5,-25.08 533.5,-25.08 533.5,-12 533.5,-12 533.5,-6 539.5,0 545.5,0 545.5,0 780.1,0 780.1,0 786.1,0 792.1,-6 792.1,-12 792.1,-12 792.1,-25.08 792.1,-25.08 792.1,-31.08 786.1,-37.08 780.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="662.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STILL ENFORCED INSIDE THE BLOCK</text>
+<text xml:space="preserve" text-anchor="middle" x="662.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ownership borrowing lifetimes types</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M267.97,-69.61C346.23,-59.68 444.77,-47.19 523.83,-37.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="523.8,-39.99 531.38,-36.2 523.09,-34.43 523.8,-39.99"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M512.6,-106.16C512.6,-106.16 305,-106.16 305,-106.16 299,-106.16 293,-100.16 293,-94.16 293,-94.16 293,-81.08 293,-81.08 293,-75.08 299,-69.08 305,-69.08 305,-69.08 512.6,-69.08 512.6,-69.08 518.6,-69.08 524.6,-75.08 524.6,-81.08 524.6,-81.08 524.6,-94.16 524.6,-94.16 524.6,-100.16 518.6,-106.16 512.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="408.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 CALL AN UNSAFE FUNCTION</text>
+<text xml:space="preserve" text-anchor="middle" x="408.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">contracts discharged at the call site</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M477.54,-68.47C510.71,-59.71 550.66,-49.15 584.96,-40.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="585.53,-42.84 592.55,-38.09 584.1,-37.43 585.53,-42.84"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M764.35,-106.16C764.35,-106.16 561.25,-106.16 561.25,-106.16 555.25,-106.16 549.25,-100.16 549.25,-94.16 549.25,-94.16 549.25,-81.08 549.25,-81.08 549.25,-75.08 555.25,-69.08 561.25,-69.08 561.25,-69.08 764.35,-69.08 764.35,-69.08 770.35,-69.08 776.35,-75.08 776.35,-81.08 776.35,-81.08 776.35,-94.16 776.35,-94.16 776.35,-100.16 770.35,-106.16 764.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="662.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 TOUCH A MUTABLE STATIC</text>
+<text xml:space="preserve" text-anchor="middle" x="662.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">worked example 2, single threaded</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M662.8,-68.64C662.8,-61.88 662.8,-54.02 662.8,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="665.6,-47.08 662.8,-39.08 660,-47.08 665.6,-47.08"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1026.6,-106.16C1026.6,-106.16 813,-106.16 813,-106.16 807,-106.16 801,-100.16 801,-94.16 801,-94.16 801,-81.08 801,-81.08 801,-75.08 807,-69.08 813,-69.08 813,-69.08 1026.6,-69.08 1026.6,-69.08 1032.6,-69.08 1038.6,-75.08 1038.6,-81.08 1038.6,-81.08 1038.6,-94.16 1038.6,-94.16 1038.6,-100.16 1032.6,-106.16 1026.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="919.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 IMPLEMENT AN UNSAFE TRAIT</text>
+<text xml:space="preserve" text-anchor="middle" x="919.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the impl is the programmers promise</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M850.25,-68.47C816.68,-59.71 776.26,-49.15 741.56,-40.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="742.32,-37.4 733.87,-38.09 740.9,-42.82 742.32,-37.4"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1222.22,-106.16C1222.22,-106.16 1075.38,-106.16 1075.38,-106.16 1069.38,-106.16 1063.38,-100.16 1063.38,-94.16 1063.38,-94.16 1063.38,-81.08 1063.38,-81.08 1063.38,-75.08 1069.38,-69.08 1075.38,-69.08 1075.38,-69.08 1222.22,-69.08 1222.22,-69.08 1228.22,-69.08 1234.22,-75.08 1234.22,-81.08 1234.22,-81.08 1234.22,-94.16 1234.22,-94.16 1234.22,-100.16 1228.22,-106.16 1222.22,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="1148.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 READ A UNION FIELD</text>
+<text xml:space="preserve" text-anchor="middle" x="1148.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the field that was written</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M1062.8,-70.98C1058.74,-70.32 1054.73,-69.68 1050.8,-69.08 968.4,-56.45 875.82,-44.55 801.76,-35.57"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="802.14,-32.8 793.86,-34.62 801.47,-38.36 802.14,-32.8"/>
+</g>
+</g>
+</svg>
