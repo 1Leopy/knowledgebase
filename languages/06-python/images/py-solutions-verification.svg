@@ -1,0 +1,48 @@
+<svg role="img" width="716pt" height="259pt"
+ viewBox="0.00 0.00 716.00 259.00" xmlns="http://www.w3.org/2000/svg">
+<title>The eighteen solutions re-run on Python 3.14.10 during conversion: fifteen reproduced exactly as printed including the generator memory sizes and the venv installs; exercise 7 needed its TypeError wording updated, exercise 16 its four regex timings corrected to lower values with the same doubling shape, and exercise 17 its CPU-bound threads claim corrected from twice as slow as serial to about the same as serial, while its I/O-bound timings reproduced.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 241.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-241.08 697.7,-241.08 697.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M356.1,-130.08C356.1,-130.08 12,-130.08 12,-130.08 6,-130.08 0,-124.08 0,-118.08 0,-118.08 0,-105 0,-105 0,-99 6,-93 12,-93 12,-93 356.1,-93 356.1,-93 362.1,-93 368.1,-99 368.1,-105 368.1,-105 368.1,-118.08 368.1,-118.08 368.1,-124.08 362.1,-130.08 356.1,-130.08"/>
+<text xml:space="preserve" text-anchor="middle" x="184.05" y="-112.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">18 SOLUTIONS RE&#45;RUN</text>
+<text xml:space="preserve" text-anchor="middle" x="184.05" y="-99.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Python 3.14.10, scratch folder, every programme extracted</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M649.7,-223.08C649.7,-223.08 430.1,-223.08 430.1,-223.08 424.1,-223.08 418.1,-217.08 418.1,-211.08 418.1,-211.08 418.1,-198 418.1,-198 418.1,-192 424.1,-186 430.1,-186 430.1,-186 649.7,-186 649.7,-186 655.7,-186 661.7,-192 661.7,-198 661.7,-198 661.7,-211.08 661.7,-211.08 661.7,-217.08 655.7,-223.08 649.7,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">15 REPRODUCED AS PRINTED</text>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ex 9 still 43947864 bytes against 208</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M247.35,-130.59C290.14,-143.41 348.34,-160.31 400.1,-173.54 413.15,-176.88 426.94,-180.2 440.56,-183.36"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="439.58,-186.01 448.01,-185.07 440.84,-180.55 439.58,-186.01"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M650.83,-161.08C650.83,-161.08 428.98,-161.08 428.98,-161.08 422.98,-161.08 416.98,-155.08 416.98,-149.08 416.98,-149.08 416.98,-136 416.98,-136 416.98,-130 422.98,-124 428.98,-124 428.98,-124 650.83,-124 650.83,-124 656.83,-124 662.83,-130 662.83,-136 662.83,-136 662.83,-149.08 662.83,-149.08 662.83,-155.08 656.83,-161.08 650.83,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EX 7 WORDING</text>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TypeError now names the set element</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M368.71,-127.63C381.71,-128.77 394.66,-129.9 407.28,-131.01"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="406.69,-133.77 414.9,-131.68 407.18,-128.19 406.69,-133.77"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M655.7,-99.08C655.7,-99.08 424.1,-99.08 424.1,-99.08 418.1,-99.08 412.1,-93.08 412.1,-87.08 412.1,-87.08 412.1,-74 412.1,-74 412.1,-68 418.1,-62 424.1,-62 424.1,-62 655.7,-62 655.7,-62 661.7,-62 667.7,-68 667.7,-74 667.7,-74 667.7,-87.08 667.7,-87.08 667.7,-93.08 661.7,-99.08 655.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EX 16 TIMINGS CORRECTED</text>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">n 28 is 13.4s here, doubling shape kept</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M368.71,-95.45C380.02,-94.46 391.29,-93.47 402.34,-92.5"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="402.33,-95.32 410.05,-91.83 401.84,-89.74 402.33,-95.32"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M667.7,-37.08C667.7,-37.08 412.1,-37.08 412.1,-37.08 406.1,-37.08 400.1,-31.08 400.1,-25.08 400.1,-25.08 400.1,-12 400.1,-12 400.1,-6 406.1,0 412.1,0 412.1,0 667.7,0 667.7,0 673.7,0 679.7,-6 679.7,-12 679.7,-12 679.7,-25.08 679.7,-25.08 679.7,-31.08 673.7,-37.08 667.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EX 17 THREADS CORRECTED</text>
+<text xml:space="preserve" text-anchor="middle" x="539.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CPU threads about serial, not twice as slow</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M247.35,-92.49C290.14,-79.67 348.34,-62.77 400.1,-49.54 413.15,-46.2 426.94,-42.88 440.56,-39.72"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="440.84,-42.53 448.01,-38.01 439.58,-37.07 440.84,-42.53"/>
+</g>
+</g>
+</svg>

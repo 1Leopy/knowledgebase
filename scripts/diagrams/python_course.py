@@ -1313,3 +1313,105 @@ if __name__ == '__main__':
     backtracking_growth()
     async_timeline()
     print('python course batch 4 models passed; atomic ORIGINAL intact, backtracking grows')
+
+
+# ---------------------------------------------------------------- batch 5 (appended)
+# Lessons 18-19 (exercise lessons). The functions above are unchanged; everything
+# below was appended in batch 5. The exercise-map model asserts, as data, that
+# the eight gotcha families partition the exercise list 1..18 exactly once, so
+# the picture's counts come from the lesson's actual exercise list. The
+# verification model asserts the rerun verdicts recorded in lesson 19: which
+# exercises reproduced as printed on Python 3.14.10 and which needed a correction
+# (exercise 7's TypeError wording, exercise 16's timings, exercise 17's CPU-bound
+# threads figure). No timing is redrawn here, so this picture is stable.
+
+def exercise_map_model():
+    """Lesson 18's exercise list, grouped by gotcha family. The families are
+    data here; the assert checks the grouping covers exercises 1 to 18 exactly
+    once, with no exercise dropped, duplicated or renumbered."""
+    families = {
+        'Environment and the toolchain': [1],
+        'Identity, defaults and copies': [2, 3, 4],
+        'Scope and closures': [5, 6],
+        'Classes, sets and dataclasses': [7, 8],
+        'Laziness and generators': [9, 10],
+        'Decorators, context managers and typing': [11, 12, 13],
+        'Files, imports and regular expressions': [14, 15, 16],
+        'Concurrency: the GIL and asyncio': [17, 18],
+    }
+    flat = [n for numbers in families.values() for n in numbers]
+    assert flat == list(range(1, 19)), flat
+    assert len(flat) == 18 and len(set(flat)) == 18
+    assert sum(len(v) for v in families.values()) == 18
+    # Family sizes as drawn: 1, 3, 2, 2, 2, 3, 3, 2.
+    assert [len(v) for v in families.values()] == [1, 3, 2, 2, 2, 3, 3, 2]
+    return families
+
+
+def exercise_map():
+    exercise_map_model()
+    graph('exercise-map', 'The eighteen practice exercises grouped by gotcha family: environment, identity '
+          'defaults and copies, scope and closures, classes sets and dataclasses, laziness and generators, '
+          'decorators context managers and typing, files imports and regular expressions, and concurrency, '
+          'with every exercise from 1 to 18 appearing exactly once', f'''
+      env [label="ENVIRONMENT\\nEx 1: two venvs, requests 2.28.0 beside 2.31.0"];
+      data [label="IDENTITY, DEFAULTS, COPIES\\nEx 2 is, Ex 3 mutable default, Ex 4 shallow copies"];
+      scope [label="SCOPE AND CLOSURES\\nEx 5 UnboundLocalError, Ex 6 late binding"];
+      classes [label="CLASSES, SETS, DATACLASSES\\nEx 7 eq without hash, Ex 8 the refused default"];
+      lazy [label="LAZINESS AND GENERATORS\\nEx 9 list against generator memory, Ex 10 consumed once"];
+      idioms [label="DECORATORS, WITH, TYPING\\nEx 11 wraps, Ex 12 finally, Ex 13 mypy"];
+      real [label="FILES, IMPORTS, REGEX\\nEx 14 atomic write, Ex 15 circular import, Ex 16 backtracking"];
+      conc [label="CONCURRENCY\\nEx 17 the GIL, Ex 18 the blocked event loop"];
+      env -> data -> scope -> classes;
+      lazy -> idioms -> real -> conc;''', rankdir='TB')
+
+
+def solutions_verification_model():
+    """Lesson 19's rerun verdicts on Python 3.14.10. Every solution was
+    extracted and run in scratch during the batch 5 conversion. Fifteen
+    exercises reproduced as printed; three needed a correction in the text:
+    exercise 7 read the TypeError wording from an older run (3.14.10 says
+    cannot use Point as a set element), exercise 16's four ReDoS timings came
+    out roughly 40 percent lower (same doubling shape), and exercise 17's
+    CPU-bound threads figure (twice as slow as serial) did not reproduce --
+    with a defined workload of four chunks of two million iterations, threads
+    matched serial at about 0.6 to 0.8 seconds while processes ran in 0.17
+    seconds, and the I/O-bound shape (4.00 serial, 1.00 threads, 1.16
+    processes) reproduced as printed. The lists below are asserted to
+    partition 1..18 so the picture counts cannot drift from the lesson."""
+    verified_as_printed = [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 18]
+    corrected = [7, 16, 17]
+    assert sorted(verified_as_printed + corrected) == list(range(1, 19))
+    assert len(verified_as_printed) == 15 and len(corrected) == 3
+    assert 18 not in corrected and 9 in verified_as_printed
+    return verified_as_printed, corrected
+
+
+def solutions_verification():
+    solutions_verification_model()
+    graph('solutions-verification', 'The eighteen solutions re-run on Python 3.14.10 during conversion: fifteen '
+          'reproduced exactly as printed including the generator memory sizes and the venv installs; exercise 7 '
+          'needed its TypeError wording updated, exercise 16 its four regex timings corrected to lower values '
+          'with the same doubling shape, and exercise 17 its CPU-bound threads claim corrected from twice as '
+          'slow as serial to about the same as serial, while its I/O-bound timings reproduced', f'''
+      all18 [label="18 SOLUTIONS RE-RUN\\nPython 3.14.10, scratch folder, every programme extracted"];
+      ok15 [label="15 REPRODUCED AS PRINTED\\nEx 9 still 43947864 bytes against 208", fillcolor="{FILL['ok']}"];
+      fix7 [label="EX 7 WORDING\\nTypeError now names the set element"];
+      fix16 [label="EX 16 TIMINGS CORRECTED\\nn 28 is 13.4s here, doubling shape kept", fillcolor="#fee2e2"];
+      fix17 [label="EX 17 THREADS CORRECTED\\nCPU threads about serial, not twice as slow", fillcolor="#fee2e2"];
+      all18 -> ok15;
+      all18 -> fix7;
+      all18 -> fix16;
+      all18 -> fix17;''')
+
+
+def all_batch5_models():
+    exercise_map_model()
+    solutions_verification_model()
+
+
+if __name__ == '__main__':
+    all_batch5_models()
+    exercise_map()
+    solutions_verification()
+    print('python course batch 5 models passed; 18 exercises mapped, 15 verified 3 corrected')
