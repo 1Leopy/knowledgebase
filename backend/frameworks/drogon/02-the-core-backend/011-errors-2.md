@@ -97,12 +97,14 @@ public:
 ```
 
 ## Step 1: the attribute bag, chosen out loud
+<!-- bite: be64a488-2051-4188-999b-a99cebf6b325 -->
 
 The minter stands written; why the id travels on the request itself is stated here.
 
 The attribute bag is this subject's chosen shape for carrying the id — the request object itself is the one carrier every filter and handler already shares, so no thread-local and no signature threading is needed. Whether your recorded Drogon package spells request attributes exactly so is a first-compile item on LIVE entry 172; the contract taught — mint once, read anywhere downstream — is package-independent.
 
 ## Step 1: register the widened chain
+<!-- bite: 0e1b5043-b9d6-4bbb-81e0-0795c8c40ef7 -->
 
 The minter stands written; the four-filter registration order is fixed here.
 
@@ -161,12 +163,14 @@ public:
 ```
 
 ## Step 2: two finishings, stated
+<!-- bite: 1f7ccb7c-a8f9-4487-9c81-b18f4471aaa8 -->
 
 The catch stands written; the content-type and title finishings it rides with are named here.
 
 Two finishings ride along, both stated rather than smuggled. The problem content type becomes `application/problem+json` — `problemResponse` gains an overload setting it, replacing lesson 010's interim JSON type — and `title` stops repeating the code: a small `titleFor` in the header turns `dish-not-found` into `Dish not found` by the same first-letter rule `Errors.h` already uses. The bug catch's placeholder kind is ugly on purpose in the sketch: the finished helper takes the $500$ explicitly (the overload's third argument above), because no kind maps to $500$ — bugs are not a kind, and forcing one into the enum would teach the lookup a lie.
 
 ## Step 2: the guard throws into the catch
+<!-- bite: c0a16a07-4d02-4529-a267-d81ee13a6bfb -->
 
 The catch filter stands; the guard now throws its kind into it instead of answering in the old shape.
 
@@ -211,6 +215,7 @@ drogon::Task<> MenuController::getDish(
 Validation failures throw `ValidationError` from the parse branch the same way — lesson 009's direct `validationError` callback call is gone, its issues riding in the thrown error. The two finishings from step 2 land here in the shared helper: problem content type `application/problem+json`, human titles from codes. Successes were already enveloped in lesson 010; $204$s stay empty and the text roots stay text, exemptions restated once so the finished app's shape is sayable in one sentence: *every JSON answer is enveloped or a problem, $204$ is empty, text is text.*
 
 ## Step 3: the headers-sent divergence, named
+<!-- bite: 96ffb744-e3d8-4675-b05a-5d06757710dd -->
 
 The interim catches are deleted; the one case this shape cannot answer perfectly is named here.
 
@@ -248,6 +253,7 @@ curl -s http://localhost:8080/suya
 ```
 
 ## Step 4: break it on purpose
+<!-- bite: 7ea5d22c-03ef-41a0-b947-c17d2317aa4d -->
 
 The four curls stand predicted; the deliberate bug is the fifth journey, tried now.
 
@@ -277,6 +283,7 @@ The framework door is the count that keeps this honest: an Express-shaped lesson
 
 
 ## Seeing doors and visits counted
+<!-- bite: 45770395-7946-4990-94a8-5b0d2b1ced9a -->
 
 The counts as one picture, beside the worked example that derives them.
 
@@ -325,6 +332,7 @@ Classification carried whole: $5$ reads $+$ $3$ writes $= 8$; $6 \times 200$, $1
 2. **Throwing from a filter (`throw AppError(...)` in the guard)**: Refusal becomes data carried by an exception to the one answerer. The guard's two exits from lesson 005 — pass on, or answer — gain a third spelling in this subject's shape: throw, and let the outside catch answer uniformly.
 3. **Catching by const reference (`catch (const AppError &err)`)**: Softer and cheaper than by value — no copy of the error object on its way to the answer, and slicing is impossible through a reference to the base. The derived `ValidationError` arrives whole through the same catch.
 ## The C++ in this lesson: continued
+<!-- bite: 59eacfdc-4875-4c44-83a3-4c3275a9c249 -->
 
 The last three language points, numbering on from the first half.
 
@@ -339,6 +347,7 @@ The last three language points, numbering on from the first half.
 2. **Sending `err.what()` for unknown errors.** An unrecognised exception's message can hold table names, paths or data. Door three's promise is generic outside, complete inside — a `std::runtime_error`'s text belongs only in the log line.
 3. **Keeping one interim per-handler catch.** A leftover catch answers that handler's failures in lesson 010's shape (empty id, JSON type) while its neighbours wear the finished shape — two dialects of the same problem. Step 3's greps exist to prove $0$ remain.
 ## Common pitfalls and traps: continued
+<!-- bite: d8af8695-7ba9-4cab-b230-e83781990591 -->
 
 The remaining pitfalls, numbering on from the first half.
 

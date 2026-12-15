@@ -82,6 +82,7 @@ inline drogon::HttpResponsePtr validationError(const std::vector<Issue> &issues)
 ```
 
 ## Step 1: an interim shape, labelled
+<!-- bite: 4289c8c8-9ee5-4c52-a06c-e75942164c11 -->
 
 The helper stands written; its interim status is stated here so the reshape in lesson 010 arrives as a promise kept.
 
@@ -125,6 +126,7 @@ drogon::Task<> MenuController::createDish(
 ```
 
 ## Step 2: two doors at the create handler
+<!-- bite: 76f0cf36-1f69-4c34-b7a1-a5f0d4162e7d -->
 
 The parse stands wired; the object check beside it is the second door, and both earn their place.
 
@@ -158,6 +160,7 @@ drogon::Task<> MenuController::listMenu(
 ```
 
 ## Step 3: the change handler, wired
+<!-- bite: 8ee34d5f-8284-4e58-a7c8-d687bde1a14d -->
 
 Create stands wired; the change handler follows the same pattern over its sent fields.
 
@@ -249,6 +252,7 @@ The pair is the lesson in miniature: $0$ issues lets the whole journey run, $1$ 
 
 
 ## Seeing the good and empty requests
+<!-- bite: fb2de66d-5015-485f-9b1e-09ab15c8ec3c -->
 
 The pair from worked example 2 as one picture: one journey runs, one stops at the door.
 
@@ -273,6 +277,7 @@ Classification carried whole: $5$ reads $+$ $3$ writes $= 8$, and by success sta
 
 
 ## Seeing the pin recounted
+<!-- bite: d0e83107-ac4b-4892-a6e5-777fb4b70ba2 -->
 
 The derivation as a picture, so this recount and the steps cannot drift apart.
 
@@ -285,6 +290,7 @@ The derivation as a picture, so this recount and the steps cannot drift apart.
 2. **`parsed.value.value()`**: The double unwrap — optional inside the result wrapper, then the shape inside that. Verbose, and deliberately so: the type at the service call says `NewDish`, never `Json::Value`, so the compiler enforces the trust boundary the parse established.
 3. **A helper returning a response (`validationError`)**: Lesson 006's `jsonError` generalised from one message to a list. It lives in the shared header with the other translations, so the $400$'s shape is written once and lesson 010 can reshape it in one file.
 ## The C++ in this lesson: continued
+<!-- bite: 11761c08-c4c4-4e34-807b-a40baf6b43e7 -->
 
 The last two language points, numbering on from the first half.
 
@@ -298,6 +304,7 @@ The last two language points, numbering on from the first half.
 2. **Validating inside the service as well.** A second check below the door either duplicates the parse or, worse, disagrees with it. Pick the door; inside, trust the shapes.
 3. **Putting business rules in parses.** A $20$-plate limit written into `parseQuantity` makes Mama's owambe-season change a hunt through descriptions, and breaks the moment orders arrive from a GraphQL route or a background job that never parses. Rules live in services.
 ## Common pitfalls and traps: continued
+<!-- bite: 4d46c215-8d7c-486f-84e3-fe1dac8f478f -->
 
 The remaining pitfalls, numbering on from the first half.
 

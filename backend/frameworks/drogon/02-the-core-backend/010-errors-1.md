@@ -55,6 +55,7 @@ And success is a bare dish here, a bare list there. Put yourself in the shoes of
 3. **App error**: The thrown object services raise instead of returning absences: a kind in business words, a machine-readable code, a human detail, and optionally the validation issues. It carries no HTTP status.
 4. **Kind**: The business category of a failure — invalid, unauthenticated, forbidden, not found, conflict, rule broken. One lookup turns kinds into statuses; the lookup lives with the handler, not the service.
 ## Terms used in error handling: continued
+<!-- bite: 615036f5-2655-4e16-9516-ffa0e460af90 -->
 
 The remaining two terms, numbering on from the first half.
 
@@ -90,6 +91,7 @@ Lists carry their count beside the data, in a `meta` object whose later lessons 
 ```
 
 ## Step 1: reading the problem fields
+<!-- bite: c1ffeaf6-0b53-4c98-b12b-180991de4f56 -->
 
 Both shapes stand written; each problem field's job is named here.
 
@@ -192,6 +194,7 @@ inline AppError conflict(const std::string &code, const std::string &message)
 ```
 
 ## Step 2: the factories, and validation joins
+<!-- bite: 16a04fd3-bbae-47c0-83c4-a547adbbf9df -->
 
 The class stands; the code strings and the validation subclass are finished here.
 
@@ -215,6 +218,7 @@ bool remove(int64_t id);                                // becomes:
 ```
 
 ## Step 3: the three translated methods
+<!-- bite: 04bce9b1-4f09-4eac-a793-24684e2dcae6 -->
 
 The new signatures stand declared; the three methods now translate absence into throws.
 
@@ -325,6 +329,7 @@ inline drogon::HttpResponsePtr problemResponse(const AppError &err,
 ```
 
 ## Step 4: reshape the handlers to the pattern
+<!-- bite: 0adfb0bb-d9d7-4cb4-9ec8-716fb8058c60 -->
 
 The helpers stand ready; two handlers now try the work and catch the one error type, to be generalised in lesson 011.
 
@@ -416,6 +421,7 @@ Classification carried whole: $5$ reads $+$ $3$ writes $= 8$; $6 \times 200$, $1
 
 
 ## Seeing the pin recounted
+<!-- bite: 13d5a662-4118-4ea6-8e99-645caa136c24 -->
 
 The derivation as a picture, so this recount and the steps cannot drift apart.
 
@@ -428,6 +434,7 @@ The derivation as a picture, so this recount and the steps cannot drift apart.
 2. **An enum class for kinds (`enum class ErrorKind`)**: Scoped names (`ErrorKind::NotFound`), no implicit conversion to integers leaking into code. The lookup `switch` over it is exhaustive by construction — add a seventh kind and forget its status, and the compiler's warning is the reminder.
 3. **Deriving from `std::exception` (`class AppError : public std::exception`)**: `what()` carries the human message for logs and for any catch-all that only knows the base. `noexcept` on the override is required by the base's contract — a throwing `what()` would terminate the program mid-answer.
 ## The C++ in this lesson: continued
+<!-- bite: b2c73f98-e755-4ddb-aa99-9d2697c28a94 -->
 
 The last three language points, numbering on from the first half.
 
@@ -442,6 +449,7 @@ The last three language points, numbering on from the first half.
 2. **Keeping the optional and throwing beside it.** A service returning `std::optional<Dish>` *and* throwing on absence gives handlers two contracts to honour and guarantees one is forgotten. Pick the throw; the optional stays inside the store where absence is a fact.
 3. **Catching `AppError` and doing nothing useful.** An empty catch, or one that answers success, hides the failure the throw was carrying. Catch to answer through the helper — or, in lesson 011, do not catch at all and let the one handler answer.
 ## Common pitfalls and traps: continued
+<!-- bite: c2457b8d-9e1a-4a84-a2cd-668c7c3bd6b1 -->
 
 The remaining pitfalls, numbering on from the first half.
 

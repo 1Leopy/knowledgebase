@@ -56,6 +56,7 @@ Three problems come out of it. A test that wants the specials rule over controll
 3. **Composition root**: The one place where real objects are built and connected before the server starts — here, the top of `main.cpp`, before `run()`. Everything the running app *is* gets decided there.
 4. **Holder**: The small named place the built objects are installed so framework-created parts can reach them. Lesson 006's composition-root term named the assembly; the holder is its storage half, defined in step 2.
 ## Terms used in wiring: continued
+<!-- bite: e14f4b94-7e7f-4b88-9493-d361c97cb7a3 -->
 
 The remaining two terms, numbering on from the first half.
 
@@ -98,6 +99,7 @@ public:
 ```
 
 ## Step 1: the seam: point the service at it
+<!-- bite: 8f5fb183-7180-4f39-a3c4-f5bd11b1d896 -->
 
 The interface stands; now the service's constructor names it instead of the concrete store.
 
@@ -161,6 +163,7 @@ inline AppServices &appServices()
 ```
 
 ## Step 2: the root builds and installs it
+<!-- bite: d0469ce2-1c05-4e8a-a1aa-88d3568ceebc -->
 
 The holder header stands; now the composition root builds one instance and installs it before any filter line.
 
@@ -211,6 +214,7 @@ MenuService &menuService()
 Read what changed and what did not. The handlers' bodies are untouched — lesson 006's translation code stands. What left the file is the decision: which store class, seeded how, shared with whom. That decision now sits in `shared::AppServices`' construction, executed once from `main`. The forwarder is kept as a named seam on purpose: when lesson 014 swaps the store's chair for Postgres, the change lands in the root's construction, and this line still reads the same.
 
 ## Step 3: the test target joins the build
+<!-- bite: 8c2eb91b-a563-4439-813f-60fa86f605de -->
 
 The controller reads the holder; the build file now gains the standalone test target beside the app.
 
@@ -304,6 +308,7 @@ int main()
 ```
 
 ## Step 4: build and run the fake test
+<!-- bite: 80ef2353-a8ac-4184-af5b-e0345f8a03fb -->
 
 The test file stands; building both targets and running the test target is the check that the seam works.
 
@@ -359,6 +364,7 @@ Classification, re-stated so this lesson carries it forward whole: $5$ reads $+$
 
 
 ## Seeing the pin recounted
+<!-- bite: 4e2cd8a9-76cb-4fcd-a059-a3d3cc4ee398 -->
 
 The derivation as a picture, so this recount and the steps cannot drift apart.
 
@@ -385,6 +391,7 @@ Counts at the end: constructions on this journey $0$, dishes in the list $3$ (a 
 2. **`override` on every implementation**: Each `MenuStore` method and each fake method is marked `override`, so a signature drifting from the interface is a compile error at the method, not a silent non-implementation at runtime.
 3. **Member declaration order (`MenuStore store; MenuService service;`)**: Members construct in declaration order, always. Declaring the store first is what lets the service's constructor safely take its reference — swap the two lines and the program still compiles and uses an unconstructed store. Order here is a correctness fact.
 ## The C++ in this lesson: continued
+<!-- bite: a38fe45e-78ef-49d0-8edb-66d229e861d4 -->
 
 The last three language points, numbering on from the first half.
 
@@ -399,6 +406,7 @@ The last three language points, numbering on from the first half.
 2. **Swapping the member order in `AppServices`.** Service before store compiles and reads an unconstructed store. Declaration order is construction order; the store line stands first on purpose.
 3. **Depending on the concrete store from a new part.** A second feature whose constructor names `MenuStore` cannot be tested over a fake and cannot swap implementations later. New dependencies take `IMenuStore`; the root stays the one place that names the real class.
 ## Common pitfalls and traps: continued
+<!-- bite: 4346b474-9ed6-4512-aa4a-fa45204b930d -->
 
 The remaining pitfalls, numbering on from the first half.
 

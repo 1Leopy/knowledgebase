@@ -74,6 +74,7 @@ docker exec mama-put-db psql --version    # record this output beside the tag
 ```
 
 ## Step 1: why your recorded tag, in your command
+<!-- bite: a6ce6b30-906b-46d1-a3b0-ae8f42003720 -->
 
 The container command stands written; the untagged placeholder in it is explained here.
 
@@ -103,6 +104,7 @@ POSTGRES_USER=postgres
 Add `.env` to a new `.gitignore` at the project root (with `build/` beside it — the compiled output was never source). The value `change-me` is a made-up teaching placeholder in both files' examples; your real local `.env` holds your own choice, and production secrets arrive through the deployment arc's own channel, never through a committed file.
 
 ## Step 2: who reads .env, stated plainly
+<!-- bite: 7f1555b7-dd45-401f-8fbc-a3ea12804e85 -->
 
 Both files stand written and the ignore rule set; the reader of `.env` in this lesson is named here.
 
@@ -128,6 +130,7 @@ CREATE TABLE dishes (
 `db/migrations/002_create_orders.sql`:
 
 ## Step 3: the orders table
+<!-- bite: 3c8c59f7-ebe4-4381-b768-baa37528730e -->
 
 The dishes table stands written; the orders table and its foreign key follow.
 
@@ -182,6 +185,7 @@ done
 ```
 
 ## Step 4: reading the runner's contract
+<!-- bite: 86b91745-17e6-466f-8473-5d5464e2a009 -->
 
 The runner stands written; its exactly-once contract is read line by line here.
 
@@ -219,6 +223,7 @@ docker exec -i mama-put-db psql -U postgres -d mama_put -c \
 ```
 
 ## Step 5: the probes refuse
+<!-- bite: 393c5174-d262-4d71-a0a1-adf314da8f1e -->
 
 The runner and the seed stand proven; the two refusal probes finish the step.
 
@@ -305,6 +310,7 @@ Classification carried whole: $5$ reads $+$ $3$ writes $= 8$; $6 \times 200$, $1
 2. **Committing the password.** The real `.env` in git, a screenshot of its contents, the container command with the secret inline in a committed script — each writes the secret into history where removal is archaeology. `change-me` placeholders in `.env.example`, your own values in the ignored `.env`, rotate on any leak.
 3. **Running `postgres` untagged forever.** Floating `latest` changes beneath a working setup. Record the tag from lesson 001's check, pin it in your commands, and upgrade on purpose.
 ## Common pitfalls and traps: continued
+<!-- bite: 4438bce5-c4a4-4113-946d-995eb30e3388 -->
 
 The remaining pitfalls, numbering on from the first half.
 

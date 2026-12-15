@@ -82,6 +82,7 @@ The decision, stated against its alternatives rather than inherited by accretion
 1. The hand work is identical either way. A macro-listed mapping (the next section's `NLOHMANN_DEFINE_TYPE_NON_INTRUSIVE`) still spells every field by name, twice if the shape changes — the person still pays per field, now with a macro invocation to maintain beside the struct.
 2. The current mappings already work through the whole arc: writers in `Responses.h`, readers guarded in `MenuSchemas.cpp`, problems and envelopes included. Switching libraries now would rewrite $4 + 6 + 1$ spelled assignments to arrive at the same spelled assignments in different syntax.
 ## Step 2: the dependency reason
+<!-- bite: 166a6268-0021-42c2-ae82-b1bcea22297a -->
 
 The first two reasons stand weighed; the third — the install record a new library would reopen — finishes the decision.
 
@@ -134,6 +135,7 @@ User u = j.get<User>();
 That macro is as close as C++ gets to `#[derive(Serialize)]` — and note you still **list every field by name**, twice if the struct changes. Add a field, forget the macro, and it silently doesn't serialise. There's no compiler check.
 
 ## nlohmann/json: parsing safely (continued)
+<!-- bite: 4266eb4e-650b-4ea5-bb54-323e37e2b467 -->
 
 The weighed alternative's builders stand shown; its safe-parse rules finish the section.
 
@@ -180,6 +182,7 @@ This closes the gap properly. **It is not usable today** — compiler support is
 Until then, the options are:
 
 ## The reflection situation: the four options today
+<!-- bite: 75a56a0d-257f-4f09-a502-b822b0ecf733 -->
 
 Reflection itself is future work; the four options available today are weighed here.
 
@@ -214,6 +217,7 @@ The failure mode step 1's inventory exposes has a mechanical guard: assert the w
 ```
 
 ## Step 3: what the count test cannot prove
+<!-- bite: 4b4e73cd-5c29-427f-978e-f1e31da6c44a -->
 
 The test stands written; its reach — and the two things it cannot reach — are stated here.
 
@@ -243,6 +247,7 @@ Thirteen spelled names is the whole hand system at menu scale — small enough t
 
 
 ## Seeing the mappings counted
+<!-- bite: 78569fdf-acd4-4278-b41d-6ee784ca9f55 -->
 
 The count as one picture, beside the worked example that derives it.
 
@@ -267,6 +272,7 @@ Classification carried whole: $5$ reads $+$ $3$ writes $= 8$; $6 \times 200$, $1
 
 
 ## Seeing the pin recounted
+<!-- bite: 2ad2e037-4dd0-42af-8509-404e44b11f08 -->
 
 The derivation as a picture, so this recount and the steps cannot drift apart.
 
@@ -304,6 +310,7 @@ struct CreateUser {
 Verbose, and it has one real virtue: **a static factory returning `std::expected` means an invalid `CreateUser` cannot be constructed.** Make the constructor private and the type itself carries the guarantee — the C++ version of [[backend/frameworks/axum/02-the-core-backend/003-routing-and-extractors|parse-don't-validate]].
 
 ## Validation: parse, don't validate — in this project
+<!-- bite: ba74c5a8-b5ac-4a8f-b460-b870bbfe4c29 -->
 
 The factory stands shown; its virtue, deliberately kept, is translated to this project's C++20 parses here.
 
@@ -328,6 +335,7 @@ void handle(std::string_view body);           // no copy, no allocation
 `std::string_view` and `std::span` are ideal for request parsing — a pointer and a length into the buffer that already exists. That's the C++ answer to [[languages/04-c/06-arrays-strings-and-decay|C's array decay]], and it removes a real cost on every request.
 
 ## Strings and zero-copy: the two hazards
+<!-- bite: d733590e-9055-4410-8aa1-32b7fc0ab975 -->
 
 The borrowing view stands introduced; its two hazards finish the section.
 
@@ -380,6 +388,7 @@ Frameworks handle this; Beast doesn't. If you're on Beast you implement `Accept-
 2. **Guard-then-read (`isMember` + `isString()` before `asString()`)**: Lesson 008's parse order, restated as the JSON rule: a conversion read on an unchecked value trusts the sender completely. Presence and type first, value second, every field.
 3. **A discarded sentinel (`is_discarded()` in the weighed alternative)**: The non-throwing parse's shape — failure as a checkable value rather than an exception through a coroutine handler. This project's equivalent is lesson 008's `issues` list beside an empty value: same contract, collected instead of discarded.
 ## The C++ in this lesson: continued
+<!-- bite: 21b534b5-6d1a-4b6b-b31c-0ff4e38e269a -->
 
 The last three language points, numbering on from the first half.
 
@@ -394,6 +403,7 @@ The last three language points, numbering on from the first half.
 2. **Reading a missing key as a value.** Bracket reads on absent keys and unchecked conversions trust the sender's shape. Guard presence and type first (lesson 008), or the parse is decoration.
 3. **Adopting a library to avoid spelling fields.** Macro lists still spell them, with a second list to keep in step. The saving is syntax, not attention — step 2's decision prices it honestly.
 ## Common pitfalls and traps: continued
+<!-- bite: 7909b238-6f46-4fc7-95f2-754df2d90730 -->
 
 The remaining pitfalls, numbering on from the first half.
 

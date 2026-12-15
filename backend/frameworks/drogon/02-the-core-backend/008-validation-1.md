@@ -95,6 +95,7 @@ struct Parsed
 ```
 
 ## Step 1: why not std::expected, out loud
+<!-- bite: 68a2dd26-c378-4824-bbdb-6732e39c2040 -->
 
 The wrapper stands; the standard-version decision behind its shape is stated here rather than discovered at a compile error.
 
@@ -129,6 +130,7 @@ shared::Parsed<std::optional<bool>> parseAvailableQuery(const std::string &text)
 ```
 
 ## Step 2: the create parse, field by field
+<!-- bite: e7746215-038c-41c1-951e-2ac4378b2ea8 -->
 
 The declarations stand; the implementation now reads the helper's script, field by field.
 
@@ -296,6 +298,7 @@ shared::Parsed<std::optional<bool>> parseAvailableQuery(const std::string &text)
 ```
 
 ## Step 3: the honesty note on hasName
+<!-- bite: 9d108e70-3d69-44b1-a8e9-d713b1f5f705 -->
 
 All three parses stand written; one coupling inside the changes parse is named before it can be mistaken for a clean split.
 
@@ -324,6 +327,7 @@ target_link_libraries(mama-put-test PRIVATE Drogon::Drogon)
 ```
 
 ## Step 4: the parse checks in the test
+<!-- bite: 17808019-c8d1-4d1a-b46d-b3852c475f47 -->
 
 The build lines stand; the three parse checks now join the test target's main.
 
@@ -350,6 +354,7 @@ The build lines stand; the three parse checks now join the test target's main.
 ```
 
 ## Step 4: predict, then build
+<!-- bite: 47f03f33-71e5-43e9-93e6-3e9f04554290 -->
 
 The build lines stand; the three verdicts are predicted in words before any target runs.
 
@@ -445,6 +450,7 @@ Classification carried whole: $5$ reads $+$ $3$ writes $= 8$; $6 \times 200$, $1
 
 
 ## Seeing the pin recounted
+<!-- bite: a3bc73ae-5a02-49c4-8e0b-34dcff17c46d -->
 
 The derivation as a picture, so this recount and the steps cannot drift apart.
 
@@ -457,6 +463,7 @@ The derivation as a picture, so this recount and the steps cannot drift apart.
 2. **Type check before conversion (`isString()`, `isIntegral()`, `isBool()`)**: Each JSON accessor runs only after its guard passes. An unchecked `asString()` on a numeric field is undefined territory in the library's terms; the parse's order — guard, then read — is the whole safety story.
 3. **`find_first_not_of` / `substr` trimming**: Hand-trimming with the string algorithms the standard library already carries. No regex engine is needed to remove four whitespace characters, and none is introduced.
 ## The C++ in this lesson: continued
+<!-- bite: 3c8ee6d0-56f3-41cd-928e-d77d0352cc6b -->
 
 The last three language points, numbering on from the first half.
 
@@ -471,6 +478,7 @@ The last three language points, numbering on from the first half.
 2. **Stopping at the first issue.** Returning early on a bad name hides the bad price behind it, and the client fixes one problem per round trip. Collect all, then answer once.
 3. **Validating the path id anyway.** The typed slot already refuses non-integer text by matching. A schema on top checks a shape that cannot arrive and teaches the wrong lesson about which door refused.
 ## Common pitfalls and traps: continued
+<!-- bite: 86b2fde4-9772-41d6-b69f-31a4d593f4f2 -->
 
 The remaining pitfalls, numbering on from the first half.
 
