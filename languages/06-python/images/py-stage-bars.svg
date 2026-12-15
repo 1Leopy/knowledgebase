@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img">
+<title>Measured on this machine with Python 3.14.10: stage 1 fixes the algorithm, stage 2 overlaps waiting. Each pair is scaled to its own slower bar, labels give seconds, stage 3 vectorise is measured in the lesson with NumPy.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="34.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Fix the algorithm, then fix the waiting: measured stages</text>
+<text x="380.0" y="70.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">STAGE 1  ALGORITHM: 5000 lookups, hits at the far end</text>
+<text x="150.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">in a list</text>
+<rect x="160.0" y="84.0" width="400.0" height="28.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="576.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.2s</text>
+<text x="150.0" y="148.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">in a set</text>
+<rect x="160.0" y="128.0" width="3.0" height="28.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="179.0" y="148.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.5ms</text>
+<text x="380.0" y="215.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">STAGE 2  WAITING: 8 simulated fetches of 0.05s</text>
+<text x="150.0" y="249.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">one at a time</text>
+<rect x="160.0" y="229.0" width="400.0" height="28.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="576.0" y="249.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.402s</text>
+<text x="150.0" y="293.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8 threads</text>
+<rect x="160.0" y="273.0" width="57.0" height="28.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="233.0" y="293.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.0581s</text>
+<text x="380.0" y="352.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Each pair scaled to its own slower bar. Seconds are this run on this machine.</text>
+</svg>

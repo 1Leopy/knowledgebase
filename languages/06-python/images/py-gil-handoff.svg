@@ -1,0 +1,39 @@
+<svg role="img" width="1031pt" height="73pt"
+ viewBox="0.00 0.00 1031.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The GIL handed between two threads in one process: only one thread runs Python code at a time, the default switch interval on this machine is five thousandths of a second, and a thread waiting on input or output releases the lock early so another thread can run.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1013.4,-55.08 1013.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M180.6,-37.08C180.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 180.6,0 180.6,0 186.6,0 192.6,-6 192.6,-12 192.6,-12 192.6,-25.08 192.6,-25.08 192.6,-31.08 186.6,-37.08 180.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THREAD A HOLDS THE GIL</text>
+<text xml:space="preserve" text-anchor="middle" x="96.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">runs Python code alone</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M419.45,-37.08C419.45,-37.08 236.6,-37.08 236.6,-37.08 230.6,-37.08 224.6,-31.08 224.6,-25.08 224.6,-25.08 224.6,-12 224.6,-12 224.6,-6 230.6,0 236.6,0 236.6,0 419.45,0 419.45,0 425.45,0 431.45,-6 431.45,-12 431.45,-12 431.45,-25.08 431.45,-25.08 431.45,-31.08 425.45,-37.08 419.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="328.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SWITCH INTERVAL PASSES</text>
+<text xml:space="preserve" text-anchor="middle" x="328.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the lock hands over to thread B</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M193.06,-18.54C200.25,-18.54 207.53,-18.54 214.81,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="214.49,-21.34 222.49,-18.54 214.49,-15.74 214.49,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M671.8,-37.08C671.8,-37.08 475.45,-37.08 475.45,-37.08 469.45,-37.08 463.45,-31.08 463.45,-25.08 463.45,-25.08 463.45,-12 463.45,-12 463.45,-6 469.45,0 475.45,0 475.45,0 671.8,0 671.8,0 677.8,0 683.8,-6 683.8,-12 683.8,-12 683.8,-25.08 683.8,-25.08 683.8,-31.08 677.8,-37.08 671.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="573.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">B WAITS ON I/O</text>
+<text xml:space="preserve" text-anchor="middle" x="573.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the GIL is released early, not held</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M431.98,-18.54C439.19,-18.54 446.5,-18.54 453.79,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="453.49,-21.34 461.49,-18.54 453.49,-15.74 453.49,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M983.4,-37.08C983.4,-37.08 727.8,-37.08 727.8,-37.08 721.8,-37.08 715.8,-31.08 715.8,-25.08 715.8,-25.08 715.8,-12 715.8,-12 715.8,-6 721.8,0 727.8,0 727.8,0 983.4,0 983.4,0 989.4,0 995.4,-6 995.4,-12 995.4,-12 995.4,-25.08 995.4,-25.08 995.4,-31.08 989.4,-37.08 983.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="855.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE AT A TIME</text>
+<text xml:space="preserve" text-anchor="middle" x="855.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">four cores cannot help pure Python threads</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M684.07,-18.54C691.3,-18.54 698.64,-18.54 706.01,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="705.84,-21.34 713.84,-18.54 705.84,-15.74 705.84,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>Measured on this machine with Python 3.14.10 and 8 cores: four chunks of pure Python arithmetic. Processes finish well under the sequential time, threads never come near the processes bar. Bar lengths and labels are the seconds of the run that drew this picture.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="34.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">CPU chunks measured here: processes win, threads do not</text>
+<text x="118.0" y="92.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">sequential</text>
+<rect x="130.0" y="70.0" width="235.0" height="30.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="383.0" y="92.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.89s</text>
+<text x="118.0" y="144.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4 threads</text>
+<rect x="130.0" y="122.0" width="430.0" height="30.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="578.0" y="144.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1.63s</text>
+<text x="118.0" y="196.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4 processes</text>
+<rect x="130.0" y="174.0" width="152.0" height="30.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="300.0" y="196.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.58s</text>
+<text x="360.0" y="252.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Pure Python arithmetic, 4 chunks x 2000000. Your seconds will differ;</text>
+<text x="360.0" y="274.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the ordering is the claim, asserted above before drawing.</text>
+</svg>
