@@ -42,7 +42,7 @@ Name the artifact: a working function, a proof, a circuit measurement, a query p
 
 ### 2. Open with the everyday picture, then a problem worth solving
 
-Every lesson opens with **an everyday picture**, in a section called "Think of it like this": the whole idea explained in a few sentences a twelve-year-old could follow, using something from everyday life (a toolbox, a queue at a shop, a library card index). It comes before the definitions and before any code. Then say where the picture stops matching the real mechanism — an analogy left unchecked teaches the wrong edge cases. See [Writing conventions](#the-everyday-picture-comes-first).
+Right after the `## What <thing> is` intro (see [Opening order](#opening-order-what-it-is-comes-first)), every lesson gives **an everyday picture**, in a section called "Think of it like this": the whole idea explained in a few sentences a twelve-year-old could follow, using something from everyday life (a toolbox, a queue at a shop, a library card index). It comes before the definitions and before any code. Then say where the picture stops matching the real mechanism — an analogy left unchecked teaches the wrong edge cases. See [Writing conventions](#the-everyday-picture-comes-first).
 
 After the everyday picture, use one concrete situation and show why the simpler approach is insufficient.
 
@@ -142,7 +142,7 @@ How to build a subject this way:
 
 1. **At least one project, often several.** A subject needs a concrete default project the lessons demonstrate, so nobody is stuck choosing. Many subjects are better with more than one: machine learning can forecast sales from a table in one project, sort photos in another and train a game-playing agent in a third; DevOps can ship one app and then run a second system on top of it. Each project covers a run of lessons that belong together, and the subject index lists them all. The learner can swap in their own project as long as it has the same steps.
 2. **Pick each project for its field, not out of habit.** Mama Put is the backend frameworks' app on purpose: building the same API in Express, Go, Axum and the rest is what lets you compare frameworks. Other subjects pick a project that fits their own field and feels real: a study for research, a penetration test for cybersecurity, a photo classifier or a game agent for machine learning. Reuse an earlier project only where the link teaches something (machine learning's sales forecast is served to the Mama Put API, so the two subjects meet in production). Nigerian settings are welcome; variety is too.
-3. **Every lesson moves its project forward.** Open with **"Where we stopped"**: a short bite saying the state of the project. Teach the idea, then walk through it as numbered **"Step N"** sections the reader actually carries out on their own project. A "Your project so far" bite shows what exists now: files, folders, a running program, a document with sections filled in. That bite is the learner's map of the whole project at that point, not just a record of this lesson: it lists **every** file and folder that exists by then, with a line saying what each file is for, so nobody finishes a lesson lost about where things live or what a file from lessons ago contains. Write it as a ` ```text ` tree — branch glyphs (`├──`, `└──`, `│`), the file name first on its line, then `← what it is for` — so EruditeMe can render it as a browsable tree: tapping a file shows its line and jumps to the bite that first shows it. A tree written any other way renders as plain text and does not meet this item. The jump is a labelled best-effort finding aid, never a promise: a file the lesson never prints in full (such as one set as Practice) is only ever "mentioned in" a bite, not presented as shown there.
+3. **Every lesson moves its project forward.** After the `## What <thing> is` intro and "Think of it like this", give **"Where we stopped"**: a short bite saying the state of the project. Teach the idea, then walk through it as numbered **"Step N"** sections the reader actually carries out on their own project. A "Your project so far" bite shows what exists now: files, folders, a running program, a document with sections filled in. That bite is the learner's map of the whole project at that point, not just a record of this lesson: it lists **every** file and folder that exists by then, with a line saying what each file is for, so nobody finishes a lesson lost about where things live or what a file from lessons ago contains. Write it as a ` ```text ` tree — branch glyphs (`├──`, `└──`, `│`), the file name first on its line, then `← what it is for` — so EruditeMe can render it as a browsable tree: tapping a file shows its line and jumps to the bite that first shows it. A tree written any other way renders as plain text and does not meet this item. The jump is a labelled best-effort finding aid, never a promise: a file the lesson never prints in full (such as one set as Practice) is only ever "mentioned in" a bite, not presented as shown there.
 4. **Every practice section ends with "Done when …"**: a concrete, checkable finish line, so the learner knows they've finished and isn't guessing.
 5. **The subject ends with the real artifact**: a running service, a finished report of findings, a written paper. The last lessons say how to share it (deploy, publish, present).
 6. **Make the reader do, not watch.** Prefer "write your three research questions now" over "here are three research questions". Give templates and examples, but leave the filling-in to the reader.
@@ -367,6 +367,11 @@ or source up here: a reader opening the lesson wants to know what it is first.
 Prerequisites as things you can already do, each with one direct link.
 "After this lesson you will be able to:" — two to four observable outcomes.
 Study route: which sections to read, where to stop and attempt.
+
+## What <thing> is
+
+The first bite. In plain words, what the lesson's thing is and what's coming,
+before any analogy or detail.
 
 ## Think of it like this
 
@@ -602,6 +607,19 @@ The vault and the EruditeMe platform use these five words, and each one means on
 
 Older text in the vault says "course index" where it means a **subject** index, and SWE 101–103 are study plans with their courses built in. Both get renamed as files are revised.
 
+## Opening order: what it is comes first
+
+**His rule, 2026-12-15:** a lesson says what its thing is before it says what the thing is like. Every lesson opens in this order:
+
+1. `# Title`, then one to three short lines that hand off from the last lesson with a question (see Bite above).
+2. `## Before you start`: prerequisites and outcomes. It never becomes a bite.
+3. **`## What <thing> is`**: the first bite. In plain words, what the lesson's thing is and what's coming.
+4. **`## Think of it like this`**: the everyday picture, and where it stops matching.
+5. **`## Where we stopped`**, in a hands-on lesson: the state of the project.
+6. The teaching, the Step N sections and the rest of the lesson shape.
+
+Never put the analogy, the project state or a terms list before the "What … is" bite. `python3 scripts/long-bites.py <subject>` prints each lesson's first bite, so a lesson that opens with anything else is easy to find.
+
 ## Fitting a bite on one screen
 
 A bite should fit on one phone screen. `python3 scripts/long-bites.py <subject>` lists the bites that probably scroll (LONG), the borderline ones (BORDER), and lessons with too much text above the first `##` (INTRO). When a bite is too long, split it like this:
@@ -627,6 +645,7 @@ This is a rule for the whole vault. A topic usually makes one lesson, but when a
 3. **How to name it.** The topic name, the part number, then a colon and what this part does: `# Decision Trees 5: Gini Impurity and the Weekend Root Node`. Files follow the folder's numbering with the part in the name: `12-decision-trees-5.md`. Every part is a full lesson with its own id, "Before you start", checks and "About this lesson", which says "Part 5 of 8 on decision trees".
 4. **How the parts connect.** Each part's "Before you start" names the part before it, and its "Before moving on" hands off to the next with the reason it is needed, the same way each idea hands off to the next inside a lesson. The subject or section index lists every part, with one plain line each.
 5. **Keep ids and links.** When an existing lesson is split, the old lesson's `id` goes to the part that keeps most of its content, its sections keep their bite ids, and every link to the old path is updated across the vault in the same change.
+6. **Tool subjects: flag during batches, split once at the end (his decision, 2026-12-15).** In a framework or other tool subject that follows a shared numbered list (Express's 96 lessons, the 59-slot React/Next list and the like), the limit is **about 3,300 words** per lesson, because these lessons carry a lot of code (2,400–2,900 words is about 15 minutes). While the subject is still being written in batches, a lesson over the limit is **flagged and left whole**: record its word count in the subject's BUILD-PLAN thread under "Left for his call", and don't split or renumber, because every split shifts the numbers after it. When **every batch of that subject is written**, do **one split-and-renumber pass** over the whole subject, using rules 2–5 above, and renumber once at the end. Express and net/http were done this way. Agents writing batches are told this in their instructions; it isn't a choice to make per batch.
 
 [[machine-learning/06-classical-ml/index|Classical ML]] is the first section built this way: KNN 1–4, Learning Vector Quantization 1–2, Decision Trees 1–8, Naive Bayes 1–4, Bayesian Networks 1–2, Linear Models 1–2, Kernel Machines 1–2, Clustering 1–3, Pattern Recognition 1–3 and Parametric and Non-Parametric Classifiers 1–4. Its long lessons were split in one pass on 2026-12-04, after worked examples were added.
 
@@ -889,7 +908,7 @@ The project notes in the private repo use the same interview banks and mock inte
 - [ ] Experiments are safe, bounded, and labelled with any unverified requirements.
 - [ ] Core and advanced material have a clear reading route.
 - [ ] Existing useful links still resolve; runnable examples were checked where possible.
-- [ ] The first bite is a `## What <thing> is` intro, and the line under the title opens with a question that hands off from the last lesson (one to three short sentences).
+- [ ] The first bite is a `## What <thing> is` intro, then "Think of it like this", then (in a hands-on lesson) "Where we stopped" — never the analogy or the project state first; and the line under the title opens with a question that hands off from the last lesson (one to three short sentences).
 - [ ] Every bite fits one screen (`python3 scripts/long-bites.py <subject>`), apart from quizzes and whole lab programs.
 - [ ] Every new `##` section has a bite id (`python3 scripts/lesson-ids.py --assign`, then `python3 scripts/lesson-ids.py` reports 0 problems).
 - [ ] Every method the learner can calculate has 3 to 5 worked examples, each a different case with every line of working and its own asserted picture.
