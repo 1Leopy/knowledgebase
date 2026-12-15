@@ -26,6 +26,7 @@ The core lessons explain each idea on its own. Each [[desktop/frameworks/index|f
 
 ### Part 1: how a desktop app works
 
+- [[desktop/00-introduction|00 — Introduction]]: what desktop development is, the five-part core route, and how much of it is still planned.
 - [[desktop/01-what-desktop-development-is|01 — What Desktop Development Is]]: how it differs from the web, the three ways to build, the fair version of the Electron memory argument, and how to choose.
 - [[desktop/02-how-a-desktop-app-runs|02 — How a Desktop App Runs]]: the operating system starting your app, the event loop, the one UI thread, and why a slow click handler freezes the whole window. *Coming soon.*
 - [[desktop/03-windows-views-and-layout|03 — Windows, Views and Layout]]: windows and their sizes, a tree of views, layouts that grow and shrink, and remembering where the user put the window. *Coming soon.*

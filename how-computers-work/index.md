@@ -40,6 +40,7 @@ The course has three stages. **Go in order through Stage 1**: each module depend
 
 **Electricity**
 
+0. [[how-computers-work/00-introduction|Introduction]]: what this subject builds, layer by layer, and what you will be learning in it.
 1. [[how-computers-work/01-electricity/01-charge-current-and-voltage|Charge, Current and Voltage]]: what's actually moving in a wire, and what voltage means.
 2. [[how-computers-work/01-electricity/02-resistance-and-ohms-law|Resistance and Ohm's Law]]: the one equation you need, and why heat limits every chip.
 3. [[how-computers-work/01-electricity/03-circuit-laws|Circuit Laws: Kirchhoff, Series and Parallel]]: how voltage and current split around a circuit.

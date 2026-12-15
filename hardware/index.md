@@ -25,6 +25,7 @@ By the end you will be able to:
 
 Read in order; each note builds on the one before.
 
+0. [[hardware/00-introduction|Introduction]]: what hardware and embedded systems are and what you will be learning in this subject.
 1. [[hardware/01-electricity|Electricity]]: voltage, current and resistance, Ohm's law, power, the difference between mains and battery power, and the small capacitors that keep chips stable.
 2. [[hardware/02-digital-and-analog|Digital vs Analog]]: how a chip that only knows numbers measures a smooth real-world signal, and produces one.
 3. [[hardware/03-embedded-systems|Embedded Systems]]: what "embedded" means, running with or without a small operating system, working with very little memory, and controlling pins.

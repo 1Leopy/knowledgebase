@@ -22,6 +22,7 @@ You should be able to write small programs first ([[programming-fundamentals/ind
 
 ### Best practices
 
+0. [[concepts/00-introduction|Introduction]]: what concepts are and what you will be learning in this subject.
 1. [[concepts/01-best-practices/01-clean-code/index|Clean Code]]: code is read far more often than it's written, so write it for the reader: clear names, small functions, honest comments.
 2. [[concepts/01-best-practices/02-habits-that-make-change-easier|Habits That Make Change Easier]]: seven small habits that separate code that merely works from code that survives fifty more changes.
 3. [[concepts/01-best-practices/03-testing-fundamentals/index|Testing Fundamentals]]: the kinds of automated test, fake stand-ins for slow or risky parts, and writing tests first.

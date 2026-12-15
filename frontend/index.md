@@ -34,6 +34,7 @@ Read in the order below; the section numbers follow it.
 
 ### The browser
 
+00. [[frontend/00-introduction|Introduction]]: what a frontend is and what you will be learning in this core subject.
 0. [[frontend/01-foundations/00-your-first-web-page|Your First Web Page]]: build a small menu page with a working order total, using HTML, CSS and JavaScript, and look inside it with the browser's developer tools.
 1. [[frontend/01-foundations/01-what-a-frontend-is|What a Frontend Actually Is]]: a frontend's four jobs, and why the browser itself lasts longer than any framework.
 2. [[frontend/01-foundations/02-the-browser-and-the-dom|The Browser and the DOM]]: how a browser goes from a web address to pixels on screen, and the page structure your code changes (the DOM).

@@ -38,6 +38,7 @@ Start at lesson 01 and read in order: each lesson uses only what came before. Pa
 
 ### Part A: Sentences
 
+0. [[english-writing/00-introduction|00 — Introduction]]: what good English writing is and what you will be learning in this subject.
 1. [[english-writing/01-what-good-writing-is|01 — What Good Writing Is]]: writing for a reader who can't ask you anything, Ada's draft, and choosing your own piece.
 2. [[english-writing/02-parts-of-speech|02 — Parts of Speech]]: the jobs words do in a sentence: nouns, verbs, adjectives, adverbs and the rest.
 3. [[english-writing/03-the-sentence|03 — The Sentence]]: subject and verb, complete sentences, fragments and run-ons.

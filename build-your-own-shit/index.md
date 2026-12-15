@@ -34,6 +34,7 @@ Each guide works in any programming language, and follows the same plan:
 
 ## The guides
 
+0. [[build-your-own-shit/00-introduction|Introduction]]: what this build-along series is and what you will be learning in it.
 1. [[build-your-own-shit/01-http-server|Web Server]]: a server that answers real browsers: reading requests, sending pages, handling many visitors. The best first project.
 2. [[build-your-own-shit/02-your-own-git|Git]]: your own version control. Real Git can read the repository you create.
 3. [[build-your-own-shit/03-your-own-redis|Redis]]: an in-memory database server. The real `redis-cli` can connect to it.

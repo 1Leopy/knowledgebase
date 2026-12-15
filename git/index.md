@@ -34,6 +34,7 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 ### The basics
 
+0. [[git/00-introduction|Introduction]]: what Git is and what you will be learning in this subject.
 1. [[git/01-how-git-works|How Git Actually Works]]: what Git stores when you commit, and what's inside the hidden `.git` folder. It feels like theory, but it makes everything after it easier.
 2. [[git/02-configuration-and-setup|Configuration and Setup]]: installing and setting up Git, and starting or copying a project.
 3. [[git/03-the-three-trees|The Three Trees]]: the three places your files live (your folder, the staging area, and the last commit), and how files move between them.

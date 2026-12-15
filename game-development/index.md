@@ -35,6 +35,7 @@ Every build subject makes the same two games, so you can compare tools: **Roofto
 
 ### Foundations
 
+0. [[game-development/00-introduction|00 — Introduction]]: what game development is and what you will be learning in this core subject.
 1. [[game-development/01-what-game-development-actually-is|01 — What Game Development Actually Is]]: the 16 ms budget, the jobs in game making, the maths you need, and an honest picture of the industry.
 2. [[game-development/02-engines-and-the-game-loop|02 — Engines and the Game Loop]]: the loop every game runs, Entity Component System, and choosing an engine.
 3. [[game-development/03-frame-time-and-delta-time|03 — Frame Time and Delta Time]]: moving in units per second, so speed doesn't depend on the screen.
