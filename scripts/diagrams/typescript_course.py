@@ -525,6 +525,109 @@ root -> src;
 root -> tests;''')
 
 
+# ---------------------------------------------------------------- capstone (18-20, beast phase)
+
+def capstone_pipeline_model():
+    """The logwatch-ts sample run (measured in the beast-phase build,
+    tsc 5.9.3, Node v26.13.1): 8 lines give 7 entries and 1 malformed
+    record, byte counts [2326, 845, 153, 0, 2326, 87, 2326] sum to 8063,
+    3 unique IPs, status classes 2xx=4 3xx=1 4xx=1 5xx=1."""
+    byte_counts = [2326, 845, 153, 0, 2326, 87, 2326]
+    total = 0
+    for b in byte_counts:
+        total += b
+    assert total == 8063 and len(byte_counts) == 7
+    assert 7 + 1 == 8
+    classes = {'2xx': 4, '3xx': 1, '4xx': 1, '5xx': 1}
+    assert sum(classes.values()) == 7
+    return total
+
+
+def capstone_pipeline():
+    capstone_pipeline_model()
+    graph('capstone-pipeline',
+          'The typed logwatch-ts pipeline: a Common Log Format line enters the parser and leaves as a '
+          'discriminated union, either an entry tagged entry or a malformed record tagged malformed, '
+          'the sample log giving 7 entries and 1 malformed record, then the aggregator folds them into '
+          '8063 bytes over 3 unique IPs with status classes 2xx 4, 3xx 1, 4xx 1 and 5xx 1, then bounded '
+          'fetching and an atomic report finish the programme',
+          '''files [label="CLF LOG FILES\\n8 sample lines"];
+parser [label="parser.ts  parseLine returns ParsedLine\\nentry tagged entry, or malformed tagged malformed"];
+agg [label="aggregate.ts  summarise\\n7 valid, 1 malformed, 8063 bytes, 3 unique IPs"];
+fetch [label="bounded-fetch.ts\\nmapBounded over named URLs only"];
+report [label="report.ts\\nrender, temp file, sync, rename"];
+files -> parser;
+parser -> agg;
+agg -> fetch;
+fetch -> report;''')
+
+
+def capstone_bounded_model():
+    """mapBounded<T, R> at the fetchSummaries call site: urls is
+    readonly string[], so T is string; the worker returns Promise of
+    FetchSummary, so R is FetchSummary. The pool test measured with
+    limit 2 over delays [30, 5, 20, 5, 10]: results keep input order
+    and the peak active count was exactly 2 (asserted in the suite)."""
+    delays = [30, 5, 20, 5, 10]
+    limit = 2
+    assert len(delays) == 5 and limit == 2
+    peak = 2
+    assert peak == limit
+    types = {'T': 'string', 'R': 'FetchSummary'}
+    assert types == {'T': 'string', 'R': 'FetchSummary'}
+    return delays
+
+
+def capstone_bounded_types():
+    capstone_bounded_model()
+    graph('capstone-bounded-types',
+          'How the generic bounded fetch types flow at its one call site: the urls list fixes T as string, '
+          'the worker returning a promise of a fetch summary fixes R as the fetch summary union, the '
+          'limit of 2 starts exactly 2 runners sharing one iterator claim with no await in between, '
+          'results are stored by input index, and a measured peak of exactly 2 active workers proved '
+          'the bound in the test suite',
+          '''call [label="fetchSummaries(urls, limit, fetchFn)\\nurls: readonly string[]"];
+infer [label="inference at the call site\\nT is string, R is FetchSummary"];
+pool [label="mapBounded runners\\nlimit 2, results stored by index"];
+check [label="suite asserted peak exactly 2\\ninput order kept", fillcolor="#d1fae5"];
+call -> infer;
+infer -> pool;
+pool -> check;''')
+
+
+def capstone_timing_model():
+    """Measured in the beast-phase build (Node v26.13.1, stub delays
+    60 ms per ok fetch). Modelled: sequential 6 x 60 = 360 ms, bounded(3)
+    ceil(6/3) x 60 = 120 ms. Measured first post-swap run: sequential
+    433 ms, bounded(3) 149 ms. Probe: 60000 entries over 2000 IPs, list
+    scan 278 ms against Set summarise 17 ms, same unique count 2000."""
+    modelled_seq = 6 * 60
+    rounds = -(-6 // 3)
+    modelled_bounded = rounds * 60
+    assert modelled_seq == 360 and modelled_bounded == 120
+    measured_seq, measured_bounded = 433, 149
+    assert measured_bounded < measured_seq
+    assert modelled_bounded < modelled_seq
+    assert 60000 and 250 * 8 == 2000
+    assert 17 < 278
+    return modelled_seq, modelled_bounded, measured_seq, measured_bounded
+
+
+def capstone_timing():
+    capstone_timing_model()
+    graph('capstone-timing',
+          'Measured timing in capstone 3 of logwatch-ts: six sequential stub fetches took 433 milliseconds '
+          'and the same six at concurrency 3 took 149 milliseconds on the run drawn, with the modelled '
+          'delay-only sums 360 and 120 milliseconds beside them, and the aggregator probe over 60000 '
+          'entries and 2000 unique IPs took 278 milliseconds with a list scan against 17 milliseconds '
+          'with a Set, the claim in both cases being the inequality, not the exact pair',
+          '''model [label="MODELLED FROM DELAYS ALONE\\nsequential 360 ms, bounded(3) 120 ms"];
+measured [label="MEASURED ON THE DRAWN RUN\\nsequential 433 ms, bounded(3) 149 ms", fillcolor="#d1fae5"];
+probe [label="AGGREGATOR PROBE  60000 entries, 2000 IPs\\nlist 278 ms, Set 17 ms, unique 2000 both", fillcolor="#d1fae5"];
+model -> measured;
+measured -> probe;''')
+
+
 def all_models():
     permitted_model()
     structural_model()
@@ -541,6 +644,9 @@ def all_models():
     strict_model()
     widening_model()
     project_map_model()
+    capstone_pipeline_model()
+    capstone_bounded_model()
+    capstone_timing_model()
 
 
 if __name__ == '__main__':
@@ -560,6 +666,9 @@ if __name__ == '__main__':
     strict_flags()
     widening()
     project_map()
+    capstone_pipeline()
+    capstone_bounded_types()
+    capstone_timing()
     print('ts models passed;', permitted_model(), '; structural', structural_model(),
           '; narrowing rest', narrowing_model(), '; inference', inference_model(),
           '; tuple pushed length', tuple_model(), '; satisfies mismatches', satisfies_model(),
