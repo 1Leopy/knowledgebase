@@ -27,6 +27,7 @@ everywhere at once.
 | **AI** | artificial intelligence |
 | **ALU** | arithmetic logic unit |
 | **AMQP** | Advanced Message Queuing Protocol, the protocol RabbitMQ speaks |
+| **AOF** | append-only file, Redis's durability log of write commands (AOF + RDB together are the persistence pair) |
 | **AOP** | aspect-oriented programming, adding behaviour such as transactions around methods without editing them |
 | **API** | application programming interface |
 | **ARIES** | Algorithm for Recovery and Isolation Exploiting Semantics, the write-ahead-log recovery method in lesson 10 |
@@ -53,6 +54,7 @@ everywhere at once.
 | **CPU** | central processing unit |
 | **CQL** | Cassandra Query Language, Cassandra's SQL-like language |
 | **CRC** | cyclic redundancy check |
+| **CRC16** | the 16-bit cyclic redundancy check Redis Cluster uses to slot a key |
 | **CRUD** | create, read, update, delete |
 | **CSRF** | cross-site request forgery |
 | **CSS** | cascading style sheets |
@@ -147,6 +149,8 @@ everywhere at once.
 | **PWM** | pulse-width modulation |
 | **RAG** | retrieval-augmented generation |
 | **RAM** | random-access memory |
+| **RDB** | Redis Database backup snapshot format (point-in-time fork-and-write dumps); with AOF, the persistence pair |
+| **RESP** | REdis Serialization Protocol, the wire format clients speak to a Redis server |
 | **REST** | representational state transfer |
 | **RF** | radio frequency |
 | **RFC** | request for comments, the document series that specifies internet protocols |
