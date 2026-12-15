@@ -128,6 +128,13 @@ Trace the generator independently of the assertions:
 
 Before continuing, explain why the generator is not yet exhausted immediately after yielding `1`.
 
+## Seeing a generator suspended and exhausted
+<!-- bite: 59de0437-36ca-4a31-a7de-38bddfe1f8ec -->
+
+The same trace as one picture: created but not started, suspended after each yield, and exhausted only on the fourth call.
+
+![A generator suspended at each yield: countdown created with n equal to 3 has not started its body, three next calls return 3 then 2 then 1 and suspend after each yield with n still holding the yielded value, and the fourth call raises StopIteration leaving it exhausted](images/py-generator-suspension.svg)
+
 ## 4. Comprehensions versus generator expressions
 <!-- bite: 3535d2a0-ecab-4286-9296-654a94059532 -->
 

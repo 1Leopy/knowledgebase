@@ -1,0 +1,57 @@
+<svg role="img" width="1257pt" height="73pt"
+ viewBox="0.00 0.00 1257.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>How an import searches: import foo walks the script directory first, then the PYTHONPATH entries, then the standard library, then site-packages, the first match wins, and the loaded module is cached in sys.modules so importing it again in one process runs its top level only once.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1239.1,-55.08 1239.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M93.6,-37.08C93.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 93.6,0 93.6,0 99.6,0 105.6,-6 105.6,-12 105.6,-12 105.6,-25.08 105.6,-25.08 105.6,-31.08 99.6,-37.08 93.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="52.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">IMPORT FOO</text>
+<text xml:space="preserve" text-anchor="middle" x="52.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">search begins</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M350.45,-37.08C350.45,-37.08 149.6,-37.08 149.6,-37.08 143.6,-37.08 137.6,-31.08 137.6,-25.08 137.6,-25.08 137.6,-12 137.6,-12 137.6,-6 143.6,0 149.6,0 149.6,0 350.45,0 350.45,0 356.45,0 362.45,-6 362.45,-12 362.45,-12 362.45,-25.08 362.45,-25.08 362.45,-31.08 356.45,-37.08 350.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="250.03" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 &#160;THE SCRIPT DIRECTORY</text>
+<text xml:space="preserve" text-anchor="middle" x="250.03" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a local json.py shadows the library</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M106.12,-18.54C112.95,-18.54 120.16,-18.54 127.56,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="127.52,-21.34 135.52,-18.54 127.52,-15.74 127.52,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M540.55,-37.08C540.55,-37.08 406.45,-37.08 406.45,-37.08 400.45,-37.08 394.45,-31.08 394.45,-25.08 394.45,-25.08 394.45,-12 394.45,-12 394.45,-6 400.45,0 406.45,0 406.45,0 540.55,0 540.55,0 546.55,0 552.55,-6 552.55,-12 552.55,-12 552.55,-25.08 552.55,-25.08 552.55,-31.08 546.55,-37.08 540.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 &#160;PYTHONPATH</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">entries you set yourself</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M363.06,-18.54C370.22,-18.54 377.36,-18.54 384.38,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="384.35,-21.34 392.35,-18.54 384.35,-15.74 384.35,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M770.4,-37.08C770.4,-37.08 596.55,-37.08 596.55,-37.08 590.55,-37.08 584.55,-31.08 584.55,-25.08 584.55,-25.08 584.55,-12 584.55,-12 584.55,-6 590.55,0 596.55,0 596.55,0 770.4,0 770.4,0 776.4,0 782.4,-6 782.4,-12 782.4,-12 782.4,-25.08 782.4,-25.08 782.4,-31.08 776.4,-37.08 770.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="683.48" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 &#160;THE STANDARD LIBRARY</text>
+<text xml:space="preserve" text-anchor="middle" x="683.48" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">json and pathlib live here</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M553.13,-18.54C560.24,-18.54 567.53,-18.54 574.84,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="574.59,-21.34 582.59,-18.54 574.59,-15.74 574.59,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M977,-37.08C977,-37.08 826.4,-37.08 826.4,-37.08 820.4,-37.08 814.4,-31.08 814.4,-25.08 814.4,-25.08 814.4,-12 814.4,-12 814.4,-6 820.4,0 826.4,0 826.4,0 977,0 977,0 983,0 989,-6 989,-12 989,-12 989,-25.08 989,-25.08 989,-31.08 983,-37.08 977,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="901.7" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 &#160;SITE&#45;PACKAGES</text>
+<text xml:space="preserve" text-anchor="middle" x="901.7" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">your venv copies live here</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M782.78,-18.54C790.08,-18.54 797.43,-18.54 804.71,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="804.37,-21.34 812.37,-18.54 804.37,-15.74 804.37,-21.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1209.1,-37.08C1209.1,-37.08 1033,-37.08 1033,-37.08 1027,-37.08 1021,-31.08 1021,-25.08 1021,-25.08 1021,-12 1021,-12 1021,-6 1027,0 1033,0 1033,0 1209.1,0 1209.1,0 1215.1,0 1221.1,-6 1221.1,-12 1221.1,-12 1221.1,-25.08 1221.1,-25.08 1221.1,-31.08 1215.1,-37.08 1209.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1121.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CACHED IN SYS.MODULES</text>
+<text xml:space="preserve" text-anchor="middle" x="1121.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the top level runs exactly once</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M989.54,-18.54C996.69,-18.54 1003.97,-18.54 1011.25,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1010.95,-21.34 1018.95,-18.54 1010.95,-15.74 1010.95,-21.34"/>
+</g>
+</g>
+</svg>

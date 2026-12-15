@@ -1,0 +1,44 @@
+<svg role="img" width="711pt" height="135pt"
+ viewBox="0.00 0.00 711.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Look Before You Leap against Easier to Ask Forgiveness than Permission: the check then use version leaves a window where another process can delete the file between the check and the open, while the try version opens directly and handles FileNotFoundError with no window at all.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 692.8,-117.08 692.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M146.47,-37.08C146.47,-37.08 13.87,-37.08 13.87,-37.08 7.87,-37.08 1.87,-31.08 1.87,-25.08 1.87,-25.08 1.87,-12 1.87,-12 1.87,-6 7.87,0 13.87,0 13.87,0 146.47,0 146.47,0 152.47,0 158.47,-6 158.47,-12 158.47,-12 158.47,-25.08 158.47,-25.08 158.47,-31.08 152.47,-37.08 146.47,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="80.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LBYL &#160;CHECK EXISTS</text>
+<text xml:space="preserve" text-anchor="middle" x="80.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the file is there now</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M409.7,-37.08C409.7,-37.08 207.35,-37.08 207.35,-37.08 201.35,-37.08 195.35,-31.08 195.35,-25.08 195.35,-25.08 195.35,-12 195.35,-12 195.35,-6 201.35,0 207.35,0 207.35,0 409.7,0 409.7,0 415.7,0 421.7,-6 421.7,-12 421.7,-12 421.7,-25.08 421.7,-25.08 421.7,-31.08 415.7,-37.08 409.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE WINDOW</text>
+<text xml:space="preserve" text-anchor="middle" x="308.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">another process may delete it here</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M159.07,-18.54C167.71,-18.54 176.65,-18.54 185.67,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="185.56,-21.34 193.56,-18.54 185.56,-15.74 185.56,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M662.8,-37.08C662.8,-37.08 468.7,-37.08 468.7,-37.08 462.7,-37.08 456.7,-31.08 456.7,-25.08 456.7,-25.08 456.7,-12 456.7,-12 456.7,-6 462.7,0 468.7,0 468.7,0 662.8,0 662.8,0 668.8,0 674.8,-6 674.8,-12 674.8,-12 674.8,-25.08 674.8,-25.08 674.8,-31.08 668.8,-37.08 662.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="565.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LBYL &#160;OPEN IT</text>
+<text xml:space="preserve" text-anchor="middle" x="565.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">finds nothing and fails unhandled</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M422.21,-18.54C430.46,-18.54 438.79,-18.54 447.07,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="446.87,-21.34 454.87,-18.54 446.87,-15.74 446.87,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M148.35,-99.08C148.35,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 148.35,-62 148.35,-62 154.35,-62 160.35,-68 160.35,-74 160.35,-74 160.35,-87.08 160.35,-87.08 160.35,-93.08 154.35,-99.08 148.35,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="80.17" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EAFP &#160;TRY THE OPEN</text>
+<text xml:space="preserve" text-anchor="middle" x="80.17" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no check, no window</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M412.7,-99.08C412.7,-99.08 204.35,-99.08 204.35,-99.08 198.35,-99.08 192.35,-93.08 192.35,-87.08 192.35,-87.08 192.35,-74 192.35,-74 192.35,-68 198.35,-62 204.35,-62 204.35,-62 412.7,-62 412.7,-62 418.7,-62 424.7,-68 424.7,-74 424.7,-74 424.7,-87.08 424.7,-87.08 424.7,-93.08 418.7,-99.08 412.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.52" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EAFP &#160;HANDLE THE FAILURE</text>
+<text xml:space="preserve" text-anchor="middle" x="308.52" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FileNotFoundError handled in place</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M160.98,-80.54C168.05,-80.54 175.31,-80.54 182.64,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.43,-83.34 190.43,-80.54 182.43,-77.74 182.43,-83.34"/>
+</g>
+</g>
+</svg>

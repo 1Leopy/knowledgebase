@@ -1,0 +1,48 @@
+<svg role="img" width="1316pt" height="73pt"
+ viewBox="0.00 0.00 1316.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A generator suspended at each yield: countdown created with n equal to 3 has not started its body, three next calls return 3 then 2 then 1 and suspend after each yield with n still holding the yielded value, and the fourth call raises StopIteration leaving it exhausted.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1298,-55.08 1298,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M169.35,-37.08C169.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 169.35,0 169.35,0 175.35,0 181.35,-6 181.35,-12 181.35,-12 181.35,-25.08 181.35,-25.08 181.35,-31.08 175.35,-37.08 169.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CREATED &#160;countdown 3</text>
+<text xml:space="preserve" text-anchor="middle" x="90.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">body has not run yet, n is 3</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M408.2,-37.08C408.2,-37.08 225.35,-37.08 225.35,-37.08 219.35,-37.08 213.35,-31.08 213.35,-25.08 213.35,-25.08 213.35,-12 213.35,-12 213.35,-6 219.35,0 225.35,0 225.35,0 408.2,0 408.2,0 414.2,0 420.2,-6 420.2,-12 420.2,-12 420.2,-25.08 420.2,-25.08 420.2,-31.08 414.2,-37.08 408.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="316.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FIRST NEXT &#160;returns 3</text>
+<text xml:space="preserve" text-anchor="middle" x="316.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">suspended at yield with n still 3</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M181.86,-18.54C189.04,-18.54 196.35,-18.54 203.66,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="203.39,-21.34 211.39,-18.54 203.39,-15.74 203.39,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M668.8,-37.08C668.8,-37.08 464.2,-37.08 464.2,-37.08 458.2,-37.08 452.2,-31.08 452.2,-25.08 452.2,-25.08 452.2,-12 452.2,-12 452.2,-6 458.2,0 464.2,0 464.2,0 668.8,0 668.8,0 674.8,0 680.8,-6 680.8,-12 680.8,-12 680.8,-25.08 680.8,-25.08 680.8,-31.08 674.8,-37.08 668.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="566.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SECOND NEXT &#160;returns 2</text>
+<text xml:space="preserve" text-anchor="middle" x="566.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">resumed, subtracted, yielded again</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M420.68,-18.54C427.88,-18.54 435.17,-18.54 442.46,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="442.17,-21.34 450.17,-18.54 442.17,-15.74 442.17,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1018.65,-37.08C1018.65,-37.08 724.8,-37.08 724.8,-37.08 718.8,-37.08 712.8,-31.08 712.8,-25.08 712.8,-25.08 712.8,-12 712.8,-12 712.8,-6 718.8,0 724.8,0 724.8,0 1018.65,0 1018.65,0 1024.65,0 1030.65,-6 1030.65,-12 1030.65,-12 1030.65,-25.08 1030.65,-25.08 1030.65,-31.08 1024.65,-37.08 1018.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="871.72" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THIRD NEXT &#160;returns 1</text>
+<text xml:space="preserve" text-anchor="middle" x="871.72" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">suspended at yield with n still 1, not yet exhausted</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M681.27,-18.54C688.42,-18.54 695.69,-18.54 703.01,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="702.79,-21.34 710.79,-18.54 702.79,-15.74 702.79,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1268,-37.08C1268,-37.08 1074.65,-37.08 1074.65,-37.08 1068.65,-37.08 1062.65,-31.08 1062.65,-25.08 1062.65,-25.08 1062.65,-12 1062.65,-12 1062.65,-6 1068.65,0 1074.65,0 1074.65,0 1268,0 1268,0 1274,0 1280,-6 1280,-12 1280,-12 1280,-25.08 1280,-25.08 1280,-31.08 1274,-37.08 1268,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1171.33" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FOURTH NEXT &#160;StopIteration</text>
+<text xml:space="preserve" text-anchor="middle" x="1171.33" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">loop ended, generator exhausted</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1031.11,-18.54C1038.53,-18.54 1045.91,-18.54 1053.19,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1052.84,-21.34 1060.84,-18.54 1052.84,-15.74 1052.84,-21.34"/>
+</g>
+</g>
+</svg>

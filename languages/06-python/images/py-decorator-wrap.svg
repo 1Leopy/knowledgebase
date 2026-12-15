@@ -1,0 +1,39 @@
+<svg role="img" width="788pt" height="73pt"
+ viewBox="0.00 0.00 788.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A decorator wrapping a call: the caller reaches the wrapper first, the wrapper logs the call, runs the real function once, logs its result and returns that same result, and wraps keeps the original name process while a wrapper that forgets to return would hand back None.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 769.65,-55.08 769.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M75.6,-37.08C75.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 75.6,0 75.6,0 81.6,0 87.6,-6 87.6,-12 87.6,-12 87.6,-25.08 87.6,-25.08 87.6,-31.08 81.6,-37.08 75.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="43.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALLER</text>
+<text xml:space="preserve" text-anchor="middle" x="43.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">process 41</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M272.45,-37.08C272.45,-37.08 131.6,-37.08 131.6,-37.08 125.6,-37.08 119.6,-31.08 119.6,-25.08 119.6,-25.08 119.6,-12 119.6,-12 119.6,-6 125.6,0 131.6,0 131.6,0 272.45,0 272.45,0 278.45,0 284.45,-6 284.45,-12 284.45,-12 284.45,-25.08 284.45,-25.08 284.45,-31.08 278.45,-37.08 272.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="202.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WRAPPER &#160;log_calls</text>
+<text xml:space="preserve" text-anchor="middle" x="202.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logs calling process first</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M87.9,-18.54C94.91,-18.54 102.4,-18.54 110.05,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="109.59,-21.34 117.59,-18.54 109.58,-15.74 109.59,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M456.55,-37.08C456.55,-37.08 328.45,-37.08 328.45,-37.08 322.45,-37.08 316.45,-31.08 316.45,-25.08 316.45,-25.08 316.45,-12 316.45,-12 316.45,-6 322.45,0 328.45,0 328.45,0 456.55,0 456.55,0 462.55,0 468.55,-6 468.55,-12 468.55,-12 468.55,-25.08 468.55,-25.08 468.55,-31.08 462.55,-37.08 456.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="392.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE REAL PROCESS</text>
+<text xml:space="preserve" text-anchor="middle" x="392.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">returns 42</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M284.87,-18.54C292.14,-18.54 299.5,-18.54 306.79,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="306.45,-21.34 314.45,-18.54 306.45,-15.74 306.45,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M739.65,-37.08C739.65,-37.08 512.55,-37.08 512.55,-37.08 506.55,-37.08 500.55,-31.08 500.55,-25.08 500.55,-25.08 500.55,-12 500.55,-12 500.55,-6 506.55,0 512.55,0 512.55,0 739.65,0 739.65,0 745.65,0 751.65,-6 751.65,-12 751.65,-12 751.65,-25.08 751.65,-25.08 751.65,-31.08 745.65,-37.08 739.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="626.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WRAPPER AGAIN</text>
+<text xml:space="preserve" text-anchor="middle" x="626.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">logs process returned 42 and returns it</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M469.01,-18.54C476.07,-18.54 483.35,-18.54 490.73,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="490.62,-21.34 498.62,-18.54 490.62,-15.74 490.62,-21.34"/>
+</g>
+</g>
+</svg>
