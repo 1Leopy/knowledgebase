@@ -1,0 +1,51 @@
+<svg role="img" width="426pt" height="304pt"
+ viewBox="0.00 0.00 426.00 304.00" xmlns="http://www.w3.org/2000/svg">
+<title>The future poll state trace from lesson 14: creating a future runs nothing at all, the first poll answers Pending and the second poll answers Pending again, the third poll answers Ready with the value 7, an async block with no await inside is Ready with 9 on its first poll, and a real runtime repolls only after the waker says the future can progress while the hand driven loop in the lesson polls again at once and says so.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 285.82)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-285.82 408.23,-285.82 408.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M279.73,-267.82C279.73,-267.82 164.38,-267.82 164.38,-267.82 158.38,-267.82 152.38,-261.82 152.38,-255.82 152.38,-255.82 152.38,-242.74 152.38,-242.74 152.38,-236.74 158.38,-230.74 164.38,-230.74 164.38,-230.74 279.73,-230.74 279.73,-230.74 285.73,-230.74 291.73,-236.74 291.73,-242.74 291.73,-242.74 291.73,-255.82 291.73,-255.82 291.73,-261.82 285.73,-267.82 279.73,-267.82"/>
+<text xml:space="preserve" text-anchor="middle" x="222.05" y="-250.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FUTURE CREATED</text>
+<text xml:space="preserve" text-anchor="middle" x="222.05" y="-236.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nothing has run yet</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M121.35,-187.49C121.35,-187.49 12.75,-187.49 12.75,-187.49 6.75,-187.49 0.75,-181.49 0.75,-175.49 0.75,-175.49 0.75,-162.41 0.75,-162.41 0.75,-156.41 6.75,-150.41 12.75,-150.41 12.75,-150.41 121.35,-150.41 121.35,-150.41 127.35,-150.41 133.35,-156.41 133.35,-162.41 133.35,-162.41 133.35,-175.49 133.35,-175.49 133.35,-181.49 127.35,-187.49 121.35,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="67.05" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POLL 1</text>
+<text xml:space="preserve" text-anchor="middle" x="67.05" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Pending, not ready</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M186.1,-230.11C163.8,-218.84 134.98,-204.28 111.28,-192.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="112.56,-189.81 104.16,-188.7 110.03,-194.81 112.56,-189.81"/>
+<text xml:space="preserve" text-anchor="middle" x="189.83" y="-204.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;executor polls</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M378.23,-187.49C378.23,-187.49 169.88,-187.49 169.88,-187.49 163.88,-187.49 157.88,-181.49 157.88,-175.49 157.88,-175.49 157.88,-162.41 157.88,-162.41 157.88,-156.41 163.88,-150.41 169.88,-150.41 169.88,-150.41 378.23,-150.41 378.23,-150.41 384.23,-150.41 390.23,-156.41 390.23,-162.41 390.23,-162.41 390.23,-175.49 390.23,-175.49 390.23,-181.49 384.23,-187.49 378.23,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="274.05" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ASYNC BLOCK, NO AWAIT INSIDE</text>
+<text xml:space="preserve" text-anchor="middle" x="274.05" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ready with 9 on poll 1</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M234.11,-230.11C240.87,-219.93 249.42,-207.06 256.87,-195.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="259.13,-197.49 261.22,-189.28 254.46,-194.4 259.13,-197.49"/>
+<text xml:space="preserve" text-anchor="middle" x="299.54" y="-204.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same rule, one poll</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M108.23,-107.16C108.23,-107.16 25.88,-107.16 25.88,-107.16 19.88,-107.16 13.88,-101.16 13.88,-95.16 13.88,-95.16 13.88,-82.08 13.88,-82.08 13.88,-76.08 19.88,-70.08 25.88,-70.08 25.88,-70.08 108.23,-70.08 108.23,-70.08 114.23,-70.08 120.23,-76.08 120.23,-82.08 120.23,-82.08 120.23,-95.16 120.23,-95.16 120.23,-101.16 114.23,-107.16 108.23,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="67.05" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POLL 2</text>
+<text xml:space="preserve" text-anchor="middle" x="67.05" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Pending again</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M67.05,-149.78C67.05,-140.09 67.05,-127.97 67.05,-117.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="69.85,-117.2 67.05,-109.2 64.25,-117.2 69.85,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="139.8" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;pending, executor asks again</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M122.1,-37.08C122.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 122.1,0 122.1,0 128.1,0 134.1,-6 134.1,-12 134.1,-12 134.1,-25.08 134.1,-25.08 134.1,-31.08 128.1,-37.08 122.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="67.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POLL 3</text>
+<text xml:space="preserve" text-anchor="middle" x="67.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ready with value 7</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M67.05,-69.73C67.05,-62.75 67.05,-54.59 67.05,-46.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="69.85,-47.06 67.05,-39.06 64.25,-47.06 69.85,-47.06"/>
+</g>
+</g>
+</svg>

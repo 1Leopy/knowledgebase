@@ -1,0 +1,50 @@
+<svg role="img" width="354pt" height="374pt"
+ viewBox="0.00 0.00 354.00 374.00" xmlns="http://www.w3.org/2000/svg">
+<title>The iterator pull model from lesson 11: building an adapter chain runs no closure at all, and the consumer pulls items one at a time through take and map back to the source slice, so taking 3 items calls the expensive step exactly 3 times and leaves the rest untouched, while the filter and map chain over the bill amounts totals 10800 exactly like the hand loop.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 355.9)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-355.9 335.85,-355.9 335.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M233.48,-257.57C233.48,-257.57 84.38,-257.57 84.38,-257.57 78.38,-257.57 72.38,-251.57 72.38,-245.57 72.38,-245.57 72.38,-232.49 72.38,-232.49 72.38,-226.49 78.38,-220.49 84.38,-220.49 84.38,-220.49 233.48,-220.49 233.48,-220.49 239.48,-220.49 245.48,-226.49 245.48,-232.49 245.48,-232.49 245.48,-245.57 245.48,-245.57 245.48,-251.57 239.48,-257.57 233.48,-257.57"/>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-240.18" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE CONSUMER PULLS</text>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-226.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">collect, sum, or take 3</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M245.48,-177.24C245.48,-177.24 72.38,-177.24 72.38,-177.24 66.38,-177.24 60.38,-171.24 60.38,-165.24 60.38,-165.24 60.38,-152.16 60.38,-152.16 60.38,-146.16 66.38,-140.16 72.38,-140.16 72.38,-140.16 245.48,-140.16 245.48,-140.16 251.48,-140.16 257.48,-146.16 257.48,-152.16 257.48,-152.16 257.48,-165.24 257.48,-165.24 257.48,-171.24 251.48,-177.24 245.48,-177.24"/>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-159.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TAKE 3</text>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-146.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stops asking after three items</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.93,-219.86C158.93,-210.17 158.93,-198.05 158.93,-187.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.73,-187.28 158.93,-179.28 156.13,-187.28 161.73,-187.28"/>
+<text xml:space="preserve" text-anchor="middle" x="189.3" y="-194.04" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;next please</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M261.23,-107.16C261.23,-107.16 56.62,-107.16 56.62,-107.16 50.62,-107.16 44.63,-101.16 44.63,-95.16 44.63,-95.16 44.63,-82.08 44.63,-82.08 44.63,-76.08 50.63,-70.08 56.63,-70.08 56.63,-70.08 261.23,-70.08 261.23,-70.08 267.23,-70.08 273.23,-76.08 273.23,-82.08 273.23,-82.08 273.23,-95.16 273.23,-95.16 273.23,-101.16 267.23,-107.16 261.23,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAP STEP</text>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">runs only when pulled, 3 calls in all</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.93,-139.81C158.93,-132.83 158.93,-124.67 158.93,-116.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.73,-117.14 158.93,-109.14 156.13,-117.14 161.73,-117.14"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M305.85,-37.08C305.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 305.85,0 305.85,0 311.85,0 317.85,-6 317.85,-12 317.85,-12 317.85,-25.08 317.85,-25.08 317.85,-31.08 311.85,-37.08 305.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE SOURCE SLICE</text>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">amounts 1500 900 2400 1500 600, untouched tail</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.93,-69.73C158.93,-62.75 158.93,-54.59 158.93,-46.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.73,-47.06 158.93,-39.06 156.13,-47.06 161.73,-47.06"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M270.6,-337.9C270.6,-337.9 47.25,-337.9 47.25,-337.9 41.25,-337.9 35.25,-331.9 35.25,-325.9 35.25,-325.9 35.25,-312.82 35.25,-312.82 35.25,-306.82 41.25,-300.82 47.25,-300.82 47.25,-300.82 270.6,-300.82 270.6,-300.82 276.6,-300.82 282.6,-306.82 282.6,-312.82 282.6,-312.82 282.6,-325.9 282.6,-325.9 282.6,-331.9 276.6,-337.9 270.6,-337.9"/>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-320.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CHAIN BUILT, NOTHING CONSUMED</text>
+<text xml:space="preserve" text-anchor="middle" x="158.93" y="-307.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">map closure calls equal 0</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.93,-300.19C158.93,-290.5 158.93,-278.38 158.93,-267.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.73,-267.61 158.93,-259.61 156.13,-267.61 161.73,-267.61"/>
+<text xml:space="preserve" text-anchor="middle" x="199.43" y="-274.37" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;no pull, no work</text>
+</g>
+</g>
+</svg>

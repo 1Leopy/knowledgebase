@@ -1,0 +1,73 @@
+<svg role="img" width="1484pt" height="234pt"
+ viewBox="0.00 0.00 1484.00 234.00" xmlns="http://www.w3.org/2000/svg">
+<title>The thread and channel topology and the Send Sync boundary from lesson 13: scoped threads borrow the dish list inside the scope and return prices through their handles, plain spawned threads take owned values by move, ten Arc clones share one Mutex counter that ends at 10 after every join, and three channel producers send their prices by move to one receiver that sorts before printing, while Rc and RefCell are refused at the thread boundary with error E0277.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 215.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-215.74 1465.5,-215.74 1465.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M815.47,-197.74C815.47,-197.74 715.88,-197.74 715.88,-197.74 709.88,-197.74 703.88,-191.74 703.88,-185.74 703.88,-185.74 703.88,-172.66 703.88,-172.66 703.88,-166.66 709.88,-160.66 715.88,-160.66 715.88,-160.66 815.47,-160.66 815.47,-160.66 821.47,-160.66 827.47,-166.66 827.47,-172.66 827.47,-172.66 827.47,-185.74 827.47,-185.74 827.47,-191.74 821.47,-197.74 815.47,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="765.67" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAIN THREAD</text>
+<text xml:space="preserve" text-anchor="middle" x="765.67" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">owns the dish list</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M217.35,-117.41C217.35,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 217.35,-80.33 217.35,-80.33 223.35,-80.33 229.35,-86.33 229.35,-92.33 229.35,-92.33 229.35,-105.41 229.35,-105.41 229.35,-111.41 223.35,-117.41 217.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="114.67" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SCOPED THREADS</text>
+<text xml:space="preserve" text-anchor="middle" x="114.67" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">borrow dishes, scope joins them all</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M703.51,-171.43C605.33,-160.64 408.39,-138.59 241.67,-117.41 240.83,-117.3 239.98,-117.19 239.13,-117.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="239.71,-114.34 231.42,-116.09 238.99,-119.89 239.71,-114.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M484.72,-117.41C484.72,-117.41 266.62,-117.41 266.62,-117.41 260.62,-117.41 254.62,-111.41 254.62,-105.41 254.62,-105.41 254.62,-92.33 254.62,-92.33 254.62,-86.33 260.62,-80.33 266.62,-80.33 266.62,-80.33 484.72,-80.33 484.72,-80.33 490.72,-80.33 496.72,-86.33 496.72,-92.33 496.72,-92.33 496.72,-105.41 496.72,-105.41 496.72,-111.41 490.72,-117.41 484.72,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="375.67" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SPAWNED FETCH</text>
+<text xml:space="preserve" text-anchor="middle" x="375.67" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">owned value moved in, price returned</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M703.45,-165.7C641.99,-153.36 547.02,-134.28 475.1,-119.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="475.88,-117.14 467.49,-118.31 474.78,-122.63 475.88,-117.14"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M745.35,-117.41C745.35,-117.41 534,-117.41 534,-117.41 528,-117.41 522,-111.41 522,-105.41 522,-105.41 522,-92.33 522,-92.33 522,-86.33 528,-80.33 534,-80.33 534,-80.33 745.35,-80.33 745.35,-80.33 751.35,-80.33 757.35,-86.33 757.35,-92.33 757.35,-92.33 757.35,-105.41 757.35,-105.41 757.35,-111.41 751.35,-117.41 745.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="639.67" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TEN THREADS ONE COUNTER</text>
+<text xml:space="preserve" text-anchor="middle" x="639.67" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Arc and Mutex clones, final value 10</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M736.45,-160.03C718.64,-148.96 695.72,-134.71 676.65,-122.86"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="678.3,-120.58 670.03,-118.74 675.34,-125.34 678.3,-120.58"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M989.47,-117.41C989.47,-117.41 793.88,-117.41 793.88,-117.41 787.88,-117.41 781.88,-111.41 781.88,-105.41 781.88,-105.41 781.88,-92.33 781.88,-92.33 781.88,-86.33 787.88,-80.33 793.88,-80.33 793.88,-80.33 989.47,-80.33 989.47,-80.33 995.47,-80.33 1001.47,-86.33 1001.47,-92.33 1001.47,-92.33 1001.47,-105.41 1001.47,-105.41 1001.47,-111.41 995.47,-117.41 989.47,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="891.67" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THREE CHANNEL PRODUCERS</text>
+<text xml:space="preserve" text-anchor="middle" x="891.67" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each sends its price by move</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M794.9,-160.03C812.71,-148.96 835.63,-134.71 854.7,-122.86"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="856.01,-125.34 861.32,-118.74 853.05,-120.58 856.01,-125.34"/>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1275.1,-117.41C1275.1,-117.41 1038.25,-117.41 1038.25,-117.41 1032.25,-117.41 1026.25,-111.41 1026.25,-105.41 1026.25,-105.41 1026.25,-92.33 1026.25,-92.33 1026.25,-86.33 1032.25,-80.33 1038.25,-80.33 1038.25,-80.33 1275.1,-80.33 1275.1,-80.33 1281.1,-80.33 1287.1,-86.33 1287.1,-92.33 1287.1,-92.33 1287.1,-105.41 1287.1,-105.41 1287.1,-111.41 1281.1,-117.41 1275.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="1156.67" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REFUSED AT THE SPAWN BOUNDARY</text>
+<text xml:space="preserve" text-anchor="middle" x="1156.67" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Rc and RefCell, error E0277</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M828.06,-165.7C889.68,-153.36 984.89,-134.28 1056.99,-119.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1057.34,-122.63 1064.63,-118.31 1056.24,-117.14 1057.34,-122.63"/>
+<text xml:space="preserve" text-anchor="middle" x="1034.08" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;spawn rejects them</text>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1188.85,-37.08C1188.85,-37.08 1040.5,-37.08 1040.5,-37.08 1034.5,-37.08 1028.5,-31.08 1028.5,-25.08 1028.5,-25.08 1028.5,-12 1028.5,-12 1028.5,-6 1034.5,0 1040.5,0 1040.5,0 1188.85,0 1188.85,0 1194.85,0 1200.85,-6 1200.85,-12 1200.85,-12 1200.85,-25.08 1200.85,-25.08 1200.85,-31.08 1194.85,-37.08 1188.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1114.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE RECEIVER</text>
+<text xml:space="preserve" text-anchor="middle" x="1114.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">collects, sorts, then prints</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M943.4,-79.7C976.61,-68.04 1019.87,-52.84 1054.6,-40.64"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1055.19,-43.4 1061.81,-38.11 1053.33,-38.12 1055.19,-43.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1052.53" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;mpsc channel</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M1201.43,-34.77C1265.49,-49.73 1335.77,-76.33 1299.67,-117.41 1269.67,-151.56 975.84,-168.95 837.29,-175.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="837.37,-172.49 829.5,-175.65 837.62,-178.09 837.37,-172.49"/>
+<text xml:space="preserve" text-anchor="middle" x="1378.5" y="-94.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;sorted report 3200 for three</text>
+</g>
+</g>
+</svg>

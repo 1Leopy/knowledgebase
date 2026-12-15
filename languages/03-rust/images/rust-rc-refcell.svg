@@ -1,0 +1,64 @@
+<svg role="img" width="631pt" height="304pt"
+ viewBox="0.00 0.00 631.00 304.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Rc reference counts and the RefCell runtime states from lesson 12: one Rc starts at strong count 1, each clone raises it to 2 and then 3, dropping the clones brings it back through 2 and 1 to zero where the value drops, a Weak pointer beside it counts weakly without keeping the value alive so its upgrade is None at the end, and the RefCell moves between unborrowed and shared and one mutable borrow held where a second mutable borrow panics at runtime.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 285.82)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-285.82 613.23,-285.82 613.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M350.35,-267.82C350.35,-267.82 267.25,-267.82 267.25,-267.82 261.25,-267.82 255.25,-261.82 255.25,-255.82 255.25,-255.82 255.25,-242.74 255.25,-242.74 255.25,-236.74 261.25,-230.74 267.25,-230.74 267.25,-230.74 350.35,-230.74 350.35,-230.74 356.35,-230.74 362.35,-236.74 362.35,-242.74 362.35,-242.74 362.35,-255.82 362.35,-255.82 362.35,-261.82 356.35,-267.82 350.35,-267.82"/>
+<text xml:space="preserve" text-anchor="middle" x="308.8" y="-250.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Rc CREATED</text>
+<text xml:space="preserve" text-anchor="middle" x="308.8" y="-236.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strong count 1</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M399.48,-197.74C399.48,-197.74 218.12,-197.74 218.12,-197.74 212.12,-197.74 206.12,-191.74 206.12,-185.74 206.12,-185.74 206.12,-172.66 206.12,-172.66 206.12,-166.66 212.12,-160.66 218.12,-160.66 218.12,-160.66 399.48,-160.66 399.48,-160.66 405.48,-160.66 411.48,-166.66 411.48,-172.66 411.48,-172.66 411.48,-185.74 411.48,-185.74 411.48,-191.74 405.48,-197.74 399.48,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="308.8" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TILL AND KITCHEN CLONE IT</text>
+<text xml:space="preserve" text-anchor="middle" x="308.8" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strong count 2 then 3</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M308.8,-230.39C308.8,-223.41 308.8,-215.25 308.8,-207.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="311.6,-207.72 308.8,-199.72 306,-207.72 311.6,-207.72"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M297.6,-117.41C297.6,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 297.6,-80.33 297.6,-80.33 303.6,-80.33 309.6,-86.33 309.6,-92.33 309.6,-92.33 309.6,-105.41 309.6,-105.41 309.6,-111.41 303.6,-117.41 297.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="154.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SHARED ENTRIES VIA REFCELL</text>
+<text xml:space="preserve" text-anchor="middle" x="154.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">jollof and beans pushed through shared handles</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M273.08,-160.03C250.92,-148.76 222.29,-134.2 198.75,-122.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="200.07,-119.76 191.67,-118.63 197.53,-124.75 200.07,-119.76"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M583.23,-117.41C583.23,-117.41 346.38,-117.41 346.38,-117.41 340.38,-117.41 334.38,-111.41 334.38,-105.41 334.38,-105.41 334.38,-92.33 334.38,-92.33 334.38,-86.33 340.38,-80.33 346.38,-80.33 346.38,-80.33 583.23,-80.33 583.23,-80.33 589.23,-80.33 595.23,-86.33 595.23,-92.33 595.23,-92.33 595.23,-105.41 595.23,-105.41 595.23,-111.41 589.23,-117.41 583.23,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="464.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE WEAK POINTER</text>
+<text xml:space="preserve" text-anchor="middle" x="464.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">weak count 1, upgrade Some while alive</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M344.98,-160.03C367.53,-148.71 396.69,-134.07 420.6,-122.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="421.57,-124.71 427.46,-118.62 419.06,-119.71 421.57,-124.71"/>
+<text xml:space="preserve" text-anchor="middle" x="478.64" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;downgrade costs no strong count</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M500.85,-37.08C500.85,-37.08 324.75,-37.08 324.75,-37.08 318.75,-37.08 312.75,-31.08 312.75,-25.08 312.75,-25.08 312.75,-12 312.75,-12 312.75,-6 318.75,0 324.75,0 324.75,0 500.85,0 500.85,0 506.85,0 512.85,-6 512.85,-12 512.85,-12 512.85,-25.08 512.85,-25.08 512.85,-31.08 506.85,-37.08 500.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="412.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LAST OWNER DROPS</text>
+<text xml:space="preserve" text-anchor="middle" x="412.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strong count 0, upgrade None</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M233.58,-79.74C250.32,-75.24 267.78,-70.04 283.8,-64.33 295.09,-60.31 297.13,-57.42 308.3,-53.08 319.48,-48.74 331.48,-44.5 343.22,-40.58"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="343.97,-43.28 350.7,-38.13 342.22,-37.97 343.97,-43.28"/>
+<text xml:space="preserve" text-anchor="middle" x="375.05" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;clones and owner dropped</text>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M225.1,-37.08C225.1,-37.08 26.5,-37.08 26.5,-37.08 20.5,-37.08 14.5,-31.08 14.5,-25.08 14.5,-25.08 14.5,-12 14.5,-12 14.5,-6 20.5,0 26.5,0 26.5,0 225.1,0 225.1,0 231.1,0 237.1,-6 237.1,-12 237.1,-12 237.1,-25.08 237.1,-25.08 237.1,-31.08 231.1,-37.08 225.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="125.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REFCELL MUTABLY BORROWED</text>
+<text xml:space="preserve" text-anchor="middle" x="125.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a second borrow_mut panics</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.78,-80.01C130.81,-75.34 127.2,-70.01 125.05,-64.33 122.95,-58.8 122.16,-52.59 122.1,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="124.88,-47.14 122.43,-39.02 119.28,-46.89 124.88,-47.14"/>
+<text xml:space="preserve" text-anchor="middle" x="203.43" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;runtime check, not compile time</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M460.03,-79.99C457.25,-71.42 453.22,-61.26 447.8,-53.08 445.88,-50.17 443.66,-47.33 441.29,-44.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="443.34,-42.7 435.82,-38.8 439.27,-46.54 443.34,-42.7"/>
+</g>
+</g>
+</svg>
