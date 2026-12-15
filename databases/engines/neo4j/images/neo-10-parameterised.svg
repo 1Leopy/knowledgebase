@@ -5,15 +5,15 @@
 <rect x="80.0" y="48.0" width="580.0" height="86.0" fill="#dc2626" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="74.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">String-built: values glued into the text</text>
 <text x="370.0" y="98.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0 parameters</text>
-<text x="370.0" y="120.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">injection and caching hazards</text>
+<text x="370.0" y="120.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">injection and caching hazards</text>
 <line x1="370.0" y1="134.0" x2="370.0" y2="164.0" stroke="#1f2933" stroke-width="2"/>
-<path d="M 364 154 L 370 164" L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
+<path d="M 364 154 L 370 164 L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
 <rect x="80.0" y="164.0" width="580.0" height="86.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="190.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Parameterised: $customerId and $dishId</text>
 <text x="370.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">values travel beside the text</text>
 <text x="370.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">one reusable query shape</text>
 <line x1="370.0" y1="250.0" x2="370.0" y2="280.0" stroke="#1f2933" stroke-width="2"/>
-<path d="M 364 270 L 370 280" L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
+<path d="M 364 270 L 370 280 L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
 <rect x="80.0" y="280.0" width="580.0" height="86.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="306.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Result records mapped by alias</text>
 <text x="370.0" y="330.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">record.get names each column</text>

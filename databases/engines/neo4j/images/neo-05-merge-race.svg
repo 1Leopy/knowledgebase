@@ -7,13 +7,13 @@
 <text x="370.0" y="98.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">neither has committed yet</text>
 <text x="370.0" y="120.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the find-then-create window is open</text>
 <line x1="370.0" y1="134.0" x2="370.0" y2="164.0" stroke="#1f2933" stroke-width="2"/>
-<path d="M 364 154 L 370 164" L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
+<path d="M 364 154 L 370 164 L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
 <rect x="80.0" y="164.0" width="580.0" height="86.0" fill="#dc2626" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="190.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Both CREATE their Customer</text>
 <text x="370.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Customer count 5 to 7 in the model</text>
-<text x="370.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">two nodes, one phone</text>
+<text x="370.0" y="236.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">two nodes, one phone</text>
 <line x1="370.0" y1="250.0" x2="370.0" y2="280.0" stroke="#1f2933" stroke-width="2"/>
-<path d="M 364 270 L 370 280" L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
+<path d="M 364 270 L 370 280 L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
 <rect x="80.0" y="280.0" width="580.0" height="86.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="306.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">With the lesson 04 unique constraint</text>
 <text x="370.0" y="330.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">second create refused at commit</text>

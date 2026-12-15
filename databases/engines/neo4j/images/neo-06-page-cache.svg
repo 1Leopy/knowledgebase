@@ -7,13 +7,13 @@
 <text x="370.0" y="98.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">120 accesses in the stated model</text>
 <text x="370.0" y="120.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">records live in pages on disk</text>
 <line x1="370.0" y1="134.0" x2="370.0" y2="164.0" stroke="#1f2933" stroke-width="2"/>
-<path d="M 364 154 L 370 164" L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
+<path d="M 364 154 L 370 164 L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
 <rect x="80.0" y="164.0" width="580.0" height="86.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="190.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">20 pages are not cached</text>
 <text x="370.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">20 loads from the store files</text>
 <text x="370.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">the only disk reads</text>
 <line x1="370.0" y1="250.0" x2="370.0" y2="280.0" stroke="#1f2933" stroke-width="2"/>
-<path d="M 364 270 L 370 280" L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
+<path d="M 364 270 L 370 280 L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
 <rect x="80.0" y="280.0" width="580.0" height="86.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
 <text x="370.0" y="306.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">100 accesses hit the cache</text>
 <text x="370.0" y="330.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">hit rate 100 of 120</text>
