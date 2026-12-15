@@ -1,0 +1,39 @@
+<svg role="img" width="553pt" height="211pt"
+ viewBox="0.00 0.00 553.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Measured struct layout on the recording machine: Bad puts char a at offset 0 padding to int b at offset 4 and char c at 8 for size 12, Good reorders to b at 0 a at 4 c at 5 for size 8, the menu Order is dish at 0 cents at 8 spice at 12 size 16, and the packed Bad is size 6 with offsets 0 1 and 5.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 534.85,-193.24 534.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M361.35,-175.24C361.35,-175.24 128.25,-175.24 128.25,-175.24 122.25,-175.24 116.25,-169.24 116.25,-163.24 116.25,-163.24 116.25,-150.16 116.25,-150.16 116.25,-144.16 122.25,-138.16 128.25,-138.16 128.25,-138.16 361.35,-138.16 361.35,-138.16 367.35,-138.16 373.35,-144.16 373.35,-150.16 373.35,-150.16 373.35,-163.24 373.35,-163.24 373.35,-169.24 367.35,-175.24 361.35,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="244.8" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BAD &#160;size 12 align 4</text>
+<text xml:space="preserve" text-anchor="middle" x="244.8" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a 0 &#160;pad pad pad &#160;b 4 &#160;c 8 &#160;pad pad pad</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M183.97,-106.16C183.97,-106.16 59.62,-106.16 59.62,-106.16 53.62,-106.16 47.62,-100.16 47.62,-94.16 47.62,-94.16 47.62,-81.08 47.62,-81.08 47.62,-75.08 53.62,-69.08 59.62,-69.08 59.62,-69.08 183.97,-69.08 183.97,-69.08 189.97,-69.08 195.97,-75.08 195.97,-81.08 195.97,-81.08 195.97,-94.16 195.97,-94.16 195.97,-100.16 189.97,-106.16 183.97,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="121.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GOOD &#160;size 8 align 4</text>
+<text xml:space="preserve" text-anchor="middle" x="121.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">b 0 &#160;a 4 &#160;c 5 &#160;pad pad</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.51,-137.55C196.61,-129.42 178.88,-119.75 163.14,-111.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="164.81,-108.88 156.44,-107.51 162.12,-113.8 164.81,-108.88"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M504.85,-106.16C504.85,-106.16 232.75,-106.16 232.75,-106.16 226.75,-106.16 220.75,-100.16 220.75,-94.16 220.75,-94.16 220.75,-81.08 220.75,-81.08 220.75,-75.08 226.75,-69.08 232.75,-69.08 232.75,-69.08 504.85,-69.08 504.85,-69.08 510.85,-69.08 516.85,-75.08 516.85,-81.08 516.85,-81.08 516.85,-94.16 516.85,-94.16 516.85,-100.16 510.85,-106.16 504.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="368.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PACKED BAD &#160;size 6 align 1</text>
+<text xml:space="preserve" text-anchor="middle" x="368.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a 0 &#160;b 1 &#160;c 5 &#160;no padding, external formats only</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M278.36,-137.55C293.38,-129.42 311.25,-119.75 327.12,-111.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="328.18,-113.78 333.89,-107.51 325.52,-108.85 328.18,-113.78"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M231.6,-37.08C231.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 231.6,0 231.6,0 237.6,0 243.6,-6 243.6,-12 243.6,-12 243.6,-25.08 243.6,-25.08 243.6,-31.08 237.6,-37.08 231.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="121.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MENU ORDER &#160;size 16 align 4</text>
+<text xml:space="preserve" text-anchor="middle" x="121.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dish 0 to 7 &#160;cents 8 &#160;spice 12 &#160;tail pad</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.8,-68.64C121.8,-61.88 121.8,-54.02 121.8,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="124.6,-47.08 121.8,-39.08 119,-47.08 124.6,-47.08"/>
+</g>
+</g>
+</svg>

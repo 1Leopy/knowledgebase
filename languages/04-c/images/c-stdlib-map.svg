@@ -1,0 +1,39 @@
+<svg role="img" width="570pt" height="280pt"
+ viewBox="0.00 0.00 570.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>The standard library mapped over the menu programme: stdio formats the receipt with snprintf and handles the orders file with fopen fgets and perror, stdlib sorts and searches the bills and parses numbers with strtol, the string and memory functions tokenise the dish list with strtok r and copy bytes, math and time serve calculations and timestamps, and errno reports failures.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 551.85,-262.32 551.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M461.85,-244.32C461.85,-244.32 72,-244.32 72,-244.32 66,-244.32 60,-238.32 60,-232.32 60,-232.32 60,-219.24 60,-219.24 60,-213.24 66,-207.24 72,-207.24 72,-207.24 461.85,-207.24 461.85,-207.24 467.85,-207.24 473.85,-213.24 473.85,-219.24 473.85,-219.24 473.85,-232.32 473.85,-232.32 473.85,-238.32 467.85,-244.32 461.85,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STDIO H</text>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">snprintf receipt 28 of 64 &#160;fopen fgets orders file &#160;perror after failure</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M521.85,-175.24C521.85,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 521.85,-138.16 521.85,-138.16 527.85,-138.16 533.85,-144.16 533.85,-150.16 533.85,-150.16 533.85,-163.24 533.85,-163.24 533.85,-169.24 527.85,-175.24 521.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STDLIB H</text>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">qsort 1800 2500 3000 3000 &#160;bsearch &#160;strtol codes 0 minus1 minus2 &#160;rand seeded only</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M266.93,-206.8C266.93,-200.04 266.93,-192.18 266.93,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="269.73,-185.24 266.93,-177.24 264.13,-185.24 269.73,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M501.6,-106.16C501.6,-106.16 32.25,-106.16 32.25,-106.16 26.25,-106.16 20.25,-100.16 20.25,-94.16 20.25,-94.16 20.25,-81.08 20.25,-81.08 20.25,-75.08 26.25,-69.08 32.25,-69.08 32.25,-69.08 501.6,-69.08 501.6,-69.08 507.6,-69.08 513.6,-75.08 513.6,-81.08 513.6,-81.08 513.6,-94.16 513.6,-94.16 513.6,-100.16 507.6,-106.16 501.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STRING H</text>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strtok r tokens jollof rice beans &#160;memcpy memmove memset &#160;strlen strcmp strchr</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M266.93,-137.72C266.93,-130.96 266.93,-123.1 266.93,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="269.73,-116.16 266.93,-108.16 264.13,-116.16 269.73,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M468.23,-37.08C468.23,-37.08 65.62,-37.08 65.62,-37.08 59.62,-37.08 53.62,-31.08 53.62,-25.08 53.62,-25.08 53.62,-12 53.62,-12 53.62,-6 59.62,0 65.62,0 65.62,0 468.23,0 468.23,0 474.23,0 480.23,-6 480.23,-12 480.23,-12 480.23,-25.08 480.23,-25.08 480.23,-31.08 474.23,-37.08 468.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MATH TIME ERRNO CTYPE</text>
+<text xml:space="preserve" text-anchor="middle" x="266.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sqrt 1.414214 &#160;pow 1024 &#160;localtime r &#160;monotonic &#160;unsigned char cast</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M266.93,-68.64C266.93,-61.88 266.93,-54.02 266.93,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="269.73,-47.08 266.93,-39.08 264.13,-47.08 269.73,-47.08"/>
+</g>
+</g>
+</svg>

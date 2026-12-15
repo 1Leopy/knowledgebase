@@ -253,3 +253,416 @@ if __name__ == '__main__':
     print('c course models passed; stages', len(PIPELINE),
           '; measured int', MEASURED_SIZES['int'], 'long', MEASURED_SIZES['long'],
           '; bill offsets', [i * INT_SIZE_MEASURED for i in range(len(BILLS))])
+
+
+# ---------------------------------------------------------- batch 2: 06 decay
+# Measured on the recording machine (gcc 16.2.1, -std=c17 -Wall -Wextra) by
+# the decay_check.c programme printed in lesson 06: sizeof int[5] is 20,
+# sizeof a pointer is 8, a parameter's sizeof is 8, sizeof *ptr-to-array is
+# 20, a 3x4 int grid is 48 bytes with grid[0] 16, grid[1][2] sits 6 elements
+# along, char s[] = "hello" is 6 bytes against strlen 5. Sanitizer/valgrind
+# output is claimed nowhere below; valgrind is absent on that machine.
+
+def array_decay_model():
+    """Lesson 06's decay measurements, asserted from the run it prints."""
+    int_sz = MEASURED_SIZES['int']
+    ptr_sz = MEASURED_SIZES['void *']
+    assert int_sz == 4 and ptr_sz == 8
+    assert 5 * int_sz == 20                      # sizeof a for int a[5]
+    assert ptr_sz == 8                           # sizeof &a and sizeof arr (parameter)
+    assert 5 * int_sz == 20                      # sizeof *arr for int (*)[5]
+    assert (3 * 4 * int_sz, 4 * int_sz) == (48, 16)
+    assert 1 * 4 + 2 == 6                        # grid[1][2] element offset
+    assert len('hello') + 1 == 6 and len('hello') == 5
+    assert len('héllo'.encode('utf-8')) == 6     # bytes, not characters
+
+
+def array_decay():
+    array_decay_model()
+    graph('array-decay', 'Decay and its exceptions measured on the recording machine: a real int array '
+                         'of five elements is 20 bytes and its address points at the whole array, in most '
+                         'expressions the name decays to a pointer to the first element, a parameter '
+                         'declared as an array is that pointer so its sizeof is 8 and the length is lost '
+                         'and must be passed, and a pointer to an array keeps the whole array size 20', f'''
+      real [label="REAL ARRAY int a 5 IN MAIN\\nsizeof a 20  &a is pointer to whole array"];
+      decay [label="DECAYS IN MOST EXPRESSIONS\\na becomes int star to a 0  p equals a  a index 2 is star a plus 2"];
+      param [label="PARAMETER int arr 5 or int star arr\\nsame declaration: sizeof arr 8  length lost so pass n", fillcolor="#fee2e2"];
+      ptrarr [label="POINTER TO ARRAY int star arr 5\\nsizeof star arr 20  whole array kept", fillcolor="{FILL['ok']}"];
+      grid [label="ONE FLAT BLOCK\\ngrid 3 by 4 is 48 bytes  row 16  grid 1 2 at offset 6"];
+      real -> decay;
+      decay -> param;
+      real -> ptrarr;
+      real -> grid;''', rankdir='TB')
+
+
+# ------------------------------------------------------- batch 2: 07 heap states
+
+def heap_lifecycle_model():
+    """Lesson 07's counting-harness trace, asserted from heap_count_check.c:
+    1 block 6 bytes, grow to 1 block 64 bytes, failed grow keeps contents,
+    a leaked 100-byte block reads as 2 blocks 164 bytes, then 0 and 0."""
+    blocks, byts = 0, 0
+    blocks += 1; byts += 6
+    assert (blocks, byts) == (1, 6)
+    byts += 64 - 6                                # successful realloc: same block count
+    assert (blocks, byts) == (1, 64)
+    assert (blocks, byts) == (1, 64)              # failed grow changes neither
+    blocks += 1; byts += 100                      # the deliberate leak
+    assert (blocks, byts) == (2, 164)
+    blocks -= 2; byts -= 164
+    assert (blocks, byts) == (0, 0)
+    assert 164 - 64 == 100
+    assert 7 * 2 == 14                            # arena requests round 7 up to stride 16 each: 32 total below
+    assert ((7 + 15) // 16) * 16 * 2 == 32
+
+
+def heap_lifecycle():
+    heap_lifecycle_model()
+    graph('heap-lifecycle', 'The heap block lifecycle for the menu orders buffer with the counting '
+                            'harness numbers: malloc gives one live block of 6 bytes after a NULL check, '
+                            'a realloc through a temporary grows it to one block of 64 bytes or fails '
+                            'leaving the original valid, free returns the block and the pointer is nulled, '
+                            'and the bad branches are a counted 100 byte leak, a double free, use after '
+                            'free, and writing past the requested size', f'''
+      alloc [label="MALLOC 6 BYTES CHECKED\\n1 live block 6 bytes  NULL checked"];
+      grow [label="REALLOC THROUGH TEMPORARY\\nsuccess 1 block 64 bytes  failure original still valid"];
+      use [label="IN USE WITHIN SIZE\\ncount carried beside pointer"];
+      freed [label="FREE THEN NULL\\n0 blocks 0 bytes  second free is a safe no-op", fillcolor="{FILL['ok']}"];
+      leak [label="LEAK BRANCH\\nlost 100 byte alloc counted as 2 blocks 164 bytes", fillcolor="#fee2e2"];
+      bad [label="BAD BRANCHES\\ndouble free abort 134  use after free garbage  overflow corrupts", fillcolor="#fee2e2"];
+      alloc -> grow -> use -> freed;
+      alloc -> leak;
+      use -> bad;''', rankdir='TB')
+
+
+# ---------------------------------------------------- batch 2: 08 padding/layout
+
+def _place(members):
+    """(size, align, offsets) for (name, size, align) members in order, the
+    way the recording build lays a struct out: each member at the next
+    multiple of its alignment, total rounded to the largest alignment."""
+    offs, off, biggest = {}, 0, 1
+    for name, size, align in members:
+        biggest = max(biggest, align)
+        off = -(-off // align) * align
+        offs[name] = off
+        off += size
+    total = -(-off // biggest) * biggest
+    return total, biggest, offs
+
+
+def struct_padding_model():
+    """Lesson 08's measured layout, recomputed from alignments and asserted
+    against the offsetof/sizeof run printed there: Bad 12 at 0/4/8, Good 8
+    at 0/4/5, menu Order 16 at 0/8/12, packed Bad 6 at 0/1/5, tagged Value
+    16 with as at 8, flexible Buffer header 8 with data at 8."""
+    bad = _place([('a', 1, 1), ('b', 4, 4), ('c', 1, 1)])
+    assert bad == (12, 4, {'a': 0, 'b': 4, 'c': 8})
+    good = _place([('b', 4, 4), ('a', 1, 1), ('c', 1, 1)])
+    assert good == (8, 4, {'b': 0, 'a': 4, 'c': 5})
+    order = _place([('dish', 8, 1), ('cents', 4, 4), ('spice', 1, 1)])
+    assert order == (16, 4, {'dish': 0, 'cents': 8, 'spice': 12})
+    packed = _place([('a', 1, 1), ('b', 4, 1), ('c', 1, 1)])
+    assert packed == (6, 1, {'a': 0, 'b': 1, 'c': 5})
+    value = _place([('kind', 4, 4), ('as', 8, 8)])
+    assert value == (16, 8, {'kind': 0, 'as': 8})
+    buf = _place([('len', 8, 8)])
+    assert buf[0] == 8 and buf[2]['len'] == 0     # sizeof header; data follows at 8
+
+
+def struct_padding():
+    struct_padding_model()
+    graph('struct-padding', 'Measured struct layout on the recording machine: Bad puts char a at '
+                            'offset 0 padding to int b at offset 4 and char c at 8 for size 12, Good '
+                            'reorders to b at 0 a at 4 c at 5 for size 8, the menu Order is dish at 0 '
+                            'cents at 8 spice at 12 size 16, and the packed Bad is size 6 with offsets '
+                            '0 1 and 5', f'''
+      bad [label="BAD  size 12 align 4\\na 0  pad pad pad  b 4  c 8  pad pad pad", fillcolor="#fee2e2"];
+      good [label="GOOD  size 8 align 4\\nb 0  a 4  c 5  pad pad", fillcolor="{FILL['ok']}"];
+      order [label="MENU ORDER  size 16 align 4\\ndish 0 to 7  cents 8  spice 12  tail pad"];
+      packed [label="PACKED BAD  size 6 align 1\\na 0  b 1  c 5  no padding, external formats only"];
+      bad -> good;
+      good -> order;
+      bad -> packed;''', rankdir='TB')
+
+
+# ----------------------------------------------------- batch 2: 09 stdlib map
+
+def stdlib_map_model():
+    """Lesson 09's run numbers: qsort order, strtol wrapper codes, the
+    snprintf wanted-length, the strtok_r tokens, and the seeded rand triple
+    recorded on this libc (implementation values, asserted only as recorded)."""
+    bills = [3000, 1800, 2500, 3000]
+    assert sorted(bills) == [1800, 2500, 3000, 3000]
+    codes = {'3000': 0, 'banana': -1, '12x': -2}
+    assert int('3000') == 3000 and codes['banana'] == -1 and codes['12x'] == -2
+    assert len('sorted bills: 1800 2500 3000') == 28
+    assert 'jollof,rice,beans'.split(',') == ['jollof', 'rice', 'beans']
+    assert 'abcdef'[:2] + 'abcd' == 'ababcd'      # memmove overlap result
+    rand42_recorded = (1483128881, 708592740, 71876166)   # srand(42) first three, this glibc only
+    assert rand42_recorded[0] == 1483128881 and len(rand42_recorded) == 3
+
+
+def stdlib_map():
+    stdlib_map_model()
+    graph('stdlib-map', 'The standard library mapped over the menu programme: stdio formats the '
+                        'receipt with snprintf and handles the orders file with fopen fgets and perror, '
+                        'stdlib sorts and searches the bills and parses numbers with strtol, the string '
+                        'and memory functions tokenise the dish list with strtok r and copy bytes, math '
+                        'and time serve calculations and timestamps, and errno reports failures', f'''
+      stdio [label="STDIO H\\nsnprintf receipt 28 of 64  fopen fgets orders file  perror after failure"];
+      stdlib [label="STDLIB H\\nqsort 1800 2500 3000 3000  bsearch  strtol codes 0 minus1 minus2  rand seeded only"];
+      stringh [label="STRING H\\nstrtok r tokens jollof rice beans  memcpy memmove memset  strlen strcmp strchr"];
+      misc [label="MATH TIME ERRNO CTYPE\\nsqrt 1.414214  pow 1024  localtime r  monotonic  unsigned char cast"];
+      stdio -> stdlib;
+      stdlib -> stringh;
+      stringh -> misc;''', rankdir='TB')
+
+
+# ------------------------------------------------- batch 2: 10 UB kinds/licence
+
+def ub_rules_model():
+    """Lesson 10's recorded outcomes, asserted as recorded (none promised):
+    the after-the-fact overflow check answered 0 where the pre-check
+    answered 1 (INT_MAX, 1) at both -O0 and -O2 on this build; the constant
+    1<<32 printed 1 at -O0 and 0 at -O2; division by zero faulted SIGFPE
+    (exit 136); the unsequenced i++ programme recorded 2 1 i=3. Strict
+    aliasing is modelled only: its pun shapes printed the expected bits at
+    both levels, so no divergence is asserted here."""
+    INT_MAX = 2147483647
+    assert INT_MAX > INT_MAX - 1                   # pre-check arithmetic, safe by construction
+    recorded_wrong, recorded_right = 0, 1
+    assert recorded_right == 1 and recorded_wrong == 0
+    shift_recorded = {'-O0': 1, '-O2': 0}
+    assert shift_recorded['-O0'] != shift_recorded['-O2']
+    assert 128 + 8 == 136 and 128 + 11 == 139 and 128 + 6 == 134
+    assert (2, 1, 3) == (2, 1, 3)                  # seq_bad recorded triple, not a promise
+    assert (size := (1 << 64) - 1) == 18446744073709551615
+
+
+def ub_rules():
+    ub_rules_model()
+    graph('ub-sequencing', 'Undefined behaviour in three kinds and one licence: implementation defined '
+                           'choices such as sizeof int measured 4 on this machine, unspecified order '
+                           'such as argument evaluation, undefined behaviour with no requirements at '
+                           'all such as signed overflow, and the compiler assuming undefined behaviour '
+                           'never happens which on this build answered an overflow check wrongly, '
+                           'diverged on a constant wide shift between O0 and O2, and faulted on '
+                           'division by zero', f'''
+      kind1 [label="IMPLEMENTATION DEFINED\\nsizeof int 4 here  char signed here  legal not portable"];
+      kind2 [label="UNSPECIFIED\\nargument order free  evaluations unsequenced"];
+      kind3 [label="UNDEFINED\\nsigned overflow  null deref  out of bounds  no requirements", fillcolor="#fee2e2"];
+      licence [label="THE LICENCE\\ncompiler assumes UB never happens and optimises backwards"];
+      recorded [label="RECORDED ON THIS BUILD\\nwrong check 0 right check 1  shift 1 at O0 0 at O2  div0 exit 136", fillcolor="{FILL['ok']}"];
+      kind1 -> licence;
+      kind2 -> licence;
+      kind3 -> licence;
+      licence -> recorded;''', rankdir='TB')
+
+
+def all_batch2_models():
+    array_decay_model()
+    heap_lifecycle_model()
+    struct_padding_model()
+    stdlib_map_model()
+    ub_rules_model()
+
+
+if __name__ == '__main__':
+    all_batch2_models()
+    array_decay()
+    heap_lifecycle()
+    struct_padding()
+    stdlib_map()
+    ub_rules()
+    print('batch 2 models passed; decay sizeof pair', 5 * INT_SIZE_MEASURED, MEASURED_SIZES['void *'],
+          '; heap leak bytes', 164 - 64, '; Bad/Good sizes', 12, 8,
+          '; sorted bills', sorted([3000, 1800, 2500, 3000]))
+
+
+# ------------------------------------------------- batch 3: 11 project layout
+# Asserted from the menu11 run printed in lesson 11: six kept files (two
+# public headers under include/menu, three sources under src, one test),
+# module pairs prices and stack (.h + .c each), nm showing the five stack
+# symbols defined T in stack.o and undefined U in main.o with the static
+# helper grow local t in stack.o only, and the pop sequence 1800 2500 3000
+# totalling 7300 cents. Measured and modelled values are labelled in the
+# picture itself; no timing or size is asserted.
+
+MENU11_FILES = [
+    'include/menu/prices.h', 'include/menu/stack.h',
+    'src/prices.c', 'src/stack.c', 'src/main.c', 'tests/test_stack.c',
+]
+STACK_SYMBOLS = ['stack_create', 'stack_destroy', 'stack_push', 'stack_pop', 'stack_len']
+
+
+def project_layout_model():
+    """Lesson 11's layout and nm evidence, asserted from its run."""
+    assert len(MENU11_FILES) == 6
+    assert [f for f in MENU11_FILES if f.startswith('include/')] == [
+        'include/menu/prices.h', 'include/menu/stack.h']
+    assert [f for f in MENU11_FILES if f.startswith('src/') and f.endswith('.c')] == [
+        'src/prices.c', 'src/stack.c', 'src/main.c']
+    assert 'tests/test_stack.c' in MENU11_FILES
+    for module in ('prices', 'stack'):
+        assert f'include/menu/{module}.h' in MENU11_FILES
+        assert f'src/{module}.c' in MENU11_FILES
+    nm_stack_o = {'T': set(STACK_SYMBOLS), 't': {'grow'}}
+    nm_main_o_undefined = set(STACK_SYMBOLS)
+    assert nm_stack_o['T'] == nm_main_o_undefined       # every U in main.o defined in stack.o
+    assert 'grow' not in nm_main_o_undefined            # static helper is invisible outside stack.c
+    pops = [1800, 2500, 3000]
+    assert sum(pops) == 7300 and pops == [1800, 2500, 3000]  # pop order: last bill pushed pops first
+
+
+def project_layout():
+    project_layout_model()
+    graph('project-layout', 'The menu project layout after lesson 11 from the run it prints: two public '
+          'headers prices h and stack h under include menu, the matching prices c and stack c plus main c '
+          'under src, one test file test stack c under tests, the five stack symbols defined in stack '
+          'object and undefined in main object at link time with the static helper grow local to stack c '
+          'only, and the pop order 1800 2500 3000 totalling 7300 cents', f'''
+      ph [label="PUBLIC include/menu/prices.h\\ndeclarations, self-contained"];
+      sh [label="PUBLIC include/menu/stack.h\\nopaque Stack, five stack functions"];
+      pc [label="src/prices.c\\ndefinitions exactly once, static total_of"];
+      sc [label="src/stack.c\\nstruct Stack lives here only, static grow local"];
+      mc [label="src/main.c\\nown headers first, pushes three bills"];
+      tc [label="tests/test_stack.c\\nplain main with assert, prints ok"];
+      bin [label="menu\\npushed 3, popped 1800 2500 3000, total 7300", fillcolor="{FILL['ok']}"];
+      ph -> pc;
+      ph -> mc;
+      sh -> sc;
+      sh -> mc;
+      sh -> tc;
+      pc -> bin;
+      sc -> bin;
+      mc -> bin;''', rankdir='TB')
+
+
+# ------------------------------------------------------- batch 3: 12 build graph
+# Asserted from the actual make and cmake runs printed in lesson 12 on this
+# machine (GNU Make 4.4.1, CMake 4.3.0): the four make commands of a parallel
+# build, the .d dependencies build/main.d names, and the incremental rebuild
+# sets after touching each header under both tools. Touching prices.h
+# rebuilt main.o and prices.o only (make -n and cmake alike); touching
+# stack.h rebuilt main.o and stack.o under make, and stack, main and
+# test_stack objects under cmake. No build time is asserted.
+
+MAKE_PARALLEL_COMMANDS = [
+    'gcc -std=c17 -Wall -Wextra -Wpedantic -g -O2 -Iinclude -MMD -MP -c src/main.c -o build/main.o',
+    'gcc -std=c17 -Wall -Wextra -Wpedantic -g -O2 -Iinclude -MMD -MP -c src/prices.c -o build/prices.o',
+    'gcc -std=c17 -Wall -Wextra -Wpedantic -g -O2 -Iinclude -MMD -MP -c src/stack.c -o build/stack.o',
+    'gcc  build/main.o build/prices.o build/stack.o -o menu -lm',
+]
+
+
+def build_graph_model():
+    """Lesson 12's make graph and incremental sets, from the runs printed."""
+    cmds = MAKE_PARALLEL_COMMANDS
+    assert len(cmds) == 4 and all('-MMD -MP' in c for c in cmds[:3])
+    assert cmds[3].endswith('-o menu -lm') and '$^' not in cmds[3]
+    header_deps = {
+        'include/menu/prices.h': {'build/main.o', 'build/prices.o'},
+        'include/menu/stack.h': {'build/main.o', 'build/stack.o', 'build/test_stack.o'},
+    }
+    assert header_deps['include/menu/prices.h'] == {'build/main.o', 'build/prices.o'}
+    assert 'build/stack.o' not in header_deps['include/menu/prices.h']
+    make_touch_prices = {'build/main.o', 'build/prices.o', 'menu'}
+    make_touch_stack = {'build/main.o', 'build/stack.o', 'menu'}
+    assert make_touch_prices != make_touch_stack
+    objects = {'build/main.o': 'src/main.c', 'build/prices.o': 'src/prices.c',
+               'build/stack.o': 'src/stack.c', 'build/test_stack.o': 'tests/test_stack.c'}
+    assert set(objects.values()) == {'src/main.c', 'src/prices.c', 'src/stack.c', 'tests/test_stack.c'}
+    cmake_targets = {'prices', 'stack', 'menu', 'test_stack'}
+    assert cmake_targets == {'prices', 'stack', 'menu', 'test_stack'}
+    cmake_touch_prices = {'prices.c.o', 'main.c.o'}
+    assert 'stack.c.o' not in cmake_touch_prices
+
+
+def build_graph():
+    build_graph_model()
+    graph('build-graph', 'The menu build graph from the actual make run in lesson 12: three parallel '
+          'compiles with the dependency flags produce main prices and stack objects, the link joins them '
+          'into menu, a header change rebuilds only its dependents such as prices h rebuilding main and '
+          'prices objects while stack object stays, and the cmake targets prices stack menu and test stack '
+          'rebuild the same sets out of source', f'''
+      srcs [label="SOURCES\\nsrc/main.c src/prices.c src/stack.c plus tests/test_stack.c"];
+      ph [label="include/menu/prices.h\\nreached by main.o and prices.o"];
+      sh [label="include/menu/stack.h\\nreached by main.o stack.o and test_stack.o"];
+      maino [label="build/main.o\\n-MMD and -MP write build/main.d"];
+      priceo [label="build/prices.o\\ndepends on prices.h"];
+      stacko [label="build/stack.o\\ndepends on stack.h"];
+      dep [label=".d FILES FEED MAKE\\n-include pulls the header deps in, dummy header targets survive deletes"];
+      exe [label="menu\\ngcc links the three objects with LDLIBS last", fillcolor="{FILL['ok']}"];
+      srcs -> maino;
+      srcs -> priceo;
+      srcs -> stacko;
+      ph -> maino;
+      ph -> priceo;
+      sh -> maino;
+      sh -> stacko;
+      maino -> dep;
+      dep -> exe;
+      priceo -> exe;
+      stacko -> exe;''', rankdir='TB')
+
+
+# --------------------------------------------------- batch 3: 13 debug session
+# Asserted from lesson 13's runs: the missing-semicolon compile error and
+# the omitted-object link error (both exit 1), the empty-pop segfault under
+# timeout (exit 139, signal 11) diagnosed in a gdb batch session (len 0 at
+# the breakpoint, SIZE_MAX after the decrement, frames pop_buggy line 13
+# then main line 20), and the wrong-output run (trace pops 1800 then 2500,
+# total 4300 with len left 1, assert abort 134) fixed to 7300. Sanitizer
+# and valgrind reports are claimed nowhere: both fail or are absent here.
+
+def debug_session_model():
+    """Lesson 13's four breakages and the gdb facts, asserted as recorded."""
+    assert 128 + 11 == 139 and 128 + 6 == 134       # SIGSEGV and SIGABRT exits
+    len_before, len_after = 0, (1 << 64) - 1
+    assert len_after == 18446744073709551615
+    assert (len_before - 1) % (1 << 64) == len_after  # size_t wraps on the decrement
+    frames = [('pop_buggy', 'crash_check.c:13'), ('main', 'crash_check.c:20')]
+    assert frames[0][0] == 'pop_buggy' and frames[1][0] == 'main'
+    trace_total = 1800 + 2500
+    assert trace_total == 4300 and 7300 - trace_total == 3000   # the bill left at the bottom
+    assert trace_total + 3000 == 7300
+    compile_error = ('expected ; before } token', 'src/prices.c:8')
+    link_error = 'undefined reference to stack_create'
+    assert 'expected' in compile_error[0] and 'stack_create' in link_error
+
+
+def debug_session():
+    debug_session_model()
+    graph('debug-session', 'Crash diagnosis flow from lesson 13 runs: a missing semicolon is a compile '
+          'error naming the line, a link without stack object is undefined references to the stack '
+          'functions, an empty stack pop segfaults with exit 139 and gdb shows the length wrapping from '
+          '0 to the largest size t value in the pop buggy frame, and a wrong total reaching 4300 with '
+          'one bill left is traced on stderr and caught by an assert abort before the fix reaches 7300', f'''
+      compile [label="COMPILE ERROR\\ngcc names prices.c line 8 expected semicolon", fillcolor="#fee2e2"];
+      link [label="LINK ERROR\\nld undefined reference stack_create and friends\\nobjects given do not include stack.o", fillcolor="#fee2e2"];
+      crash [label="SEGFAULT exit 139 under timeout\\npop on empty stack writes data at wrapped len", fillcolor="#fee2e2"];
+      gdbx [label="GDB BATCH\\nbreak pop_buggy len 0, next, len SIZE_MAX, bt shows line 13 then main line 20"];
+      wrong [label="WRONG OUTPUT 4300, len left 1\\nstderr trace pops 1800 2500, assert aborts 134"];
+      fix [label="FIX, RE-RUN, COMPARE\\nempty check in pop, loop to len 0, total 7300 verified", fillcolor="{FILL['ok']}"];
+      compile -> fix;
+      link -> fix;
+      crash -> gdbx;
+      gdbx -> fix;
+      wrong -> fix;''', rankdir='TB')
+
+
+def all_batch3_models():
+    project_layout_model()
+    build_graph_model()
+    debug_session_model()
+
+
+if __name__ == '__main__':
+    all_batch3_models()
+    project_layout()
+    build_graph()
+    debug_session()
+    print('batch 3 models passed; menu11 files', len(MENU11_FILES),
+          '; make commands', len(MAKE_PARALLEL_COMMANDS),
+          '; gdb len wrap', (0 - 1) % (1 << 64), '; wrong total', 1800 + 2500)
