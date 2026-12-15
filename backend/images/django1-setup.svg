@@ -1,0 +1,43 @@
+<svg role="img" width="661pt" height="304pt"
+ viewBox="0.00 0.00 661.00 304.00" xmlns="http://www.w3.org/2000/svg">
+<title>Setting up for Django: a current Python with a version check and no version pinned by this subject, VS Code with the Python extension and curl, the mama-put-api folder holding a mama_put_api project made with django-admin, checks that Django and the project run, then Docker checked on its own.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 286)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-286 643,-286 643,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M566.5,-268C566.5,-268 58.5,-268 58.5,-268 52.5,-268 46.5,-262 46.5,-256 46.5,-256 46.5,-244 46.5,-244 46.5,-238 52.5,-232 58.5,-232 58.5,-232 566.5,-232 566.5,-232 572.5,-232 578.5,-238 578.5,-244 578.5,-244 578.5,-256 578.5,-256 578.5,-262 572.5,-268 566.5,-268"/>
+<text xml:space="preserve" text-anchor="middle" x="312.5" y="-244.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A current Python, checked with python3 &#45;&#45;version and no version pinned by this subject</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M479.12,-210C479.12,-210 145.88,-210 145.88,-210 139.88,-210 133.88,-204 133.88,-198 133.88,-198 133.88,-186 133.88,-186 133.88,-180 139.88,-174 145.88,-174 145.88,-174 479.12,-174 479.12,-174 485.12,-174 491.12,-180 491.12,-186 491.12,-186 491.12,-198 491.12,-198 491.12,-204 485.12,-210 479.12,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="312.5" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VS Code with the Python extension, and curl in a terminal</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M312.5,-231.59C312.5,-228.56 312.5,-225.34 312.5,-222.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="316,-222.11 312.5,-212.11 309,-222.11 316,-222.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M613,-152C613,-152 12,-152 12,-152 6,-152 0,-146 0,-140 0,-140 0,-128 0,-128 0,-122 6,-116 12,-116 12,-116 613,-116 613,-116 619,-116 625,-122 625,-128 625,-128 625,-140 625,-140 625,-146 619,-152 613,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="312.5" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mama&#45;put&#45;api/: python &#45;m venv .venv, pip install django, then django&#45;admin startproject mama_put_api .</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M312.5,-173.59C312.5,-170.56 312.5,-167.34 312.5,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="316,-164.11 312.5,-154.11 309,-164.11 316,-164.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M545.88,-94C545.88,-94 79.12,-94 79.12,-94 73.12,-94 67.12,-88 67.12,-82 67.12,-82 67.12,-70 67.12,-70 67.12,-64 73.12,-58 79.12,-58 79.12,-58 545.88,-58 545.88,-58 551.88,-58 557.88,-64 557.88,-70 557.88,-70 557.88,-82 557.88,-82 557.88,-88 551.88,-94 545.88,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="312.5" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">checks: django&#45;admin &#45;&#45;version, python manage.py check, a throwaway check.py</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M312.5,-115.59C312.5,-112.56 312.5,-109.34 312.5,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="316,-106.11 312.5,-96.11 309,-106.11 316,-106.11"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M581.12,-36C581.12,-36 43.88,-36 43.88,-36 37.88,-36 31.88,-30 31.88,-24 31.88,-24 31.88,-12 31.88,-12 31.88,-6 37.88,0 43.88,0 43.88,0 581.12,0 581.12,0 587.12,0 593.12,-6 593.12,-12 593.12,-12 593.12,-24 593.12,-24 593.12,-30 587.12,-36 581.12,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="312.5" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Docker checked with hello&#45;world; the PostgreSQL image is pulled in Data with PostgreSQL 1</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M312.5,-57.59C312.5,-54.56 312.5,-51.34 312.5,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="316,-48.11 312.5,-38.11 309,-48.11 316,-48.11"/>
+</g>
+</g>
+</svg>

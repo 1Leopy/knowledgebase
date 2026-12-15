@@ -12,14 +12,14 @@ This subject builds **one production backend** from the first lesson to the last
 
 ### Getting set up
 - [[backend/frameworks/django/01-getting-set-up/000-introduction|000 — Introduction to Django]]: what Django is, what you will be learning in this subject, and what to have ready before installing it.
-- [[backend/frameworks/django/01-getting-set-up/001-installing-and-setting-up-django|001 — Installing and Setting Up Django]]: the language toolchain, an editor and curl, the `mama-put-api` project with Django, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
+- [[backend/frameworks/django/01-getting-set-up/001-installing-and-setting-up-django|001 — Installing and Setting Up Django]]: the language toolchain, an editor and curl, the `mama-put-api` project with Django, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend
 - [[backend/frameworks/django/02-the-core-backend/002-django|002 — Django]]
-- [[backend/frameworks/django/02-the-core-backend/003-routing|003 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes. *Coming soon.*
-- [[backend/frameworks/django/02-the-core-backend/004-middleware|004 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers. *Coming soon.*
-- [[backend/frameworks/django/02-the-core-backend/005-structuring-a-django-app|005 — Structuring a Django App]]: feature folders, routes, services and repositories, and the app versus the server. *Coming soon.*
-- [[backend/frameworks/django/02-the-core-backend/006-wiring-dependencies|006 — Wiring Dependencies]]: building parts from their dependencies, a composition root, and a first test with a fake. *Coming soon.*
+- [[backend/frameworks/django/02-the-core-backend/003-routing|003 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes.
+- [[backend/frameworks/django/02-the-core-backend/004-middleware|004 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers.
+- [[backend/frameworks/django/02-the-core-backend/005-structuring-a-django-app|005 — Structuring a Django App]]: feature folders, routes, services and repositories, and the app versus the server.
+- [[backend/frameworks/django/02-the-core-backend/006-wiring-dependencies|006 — Wiring Dependencies]]: building parts from their dependencies, a composition root, and a first test with a fake.
 - [[backend/frameworks/django/02-the-core-backend/007-validation-1|007 — Input Validation 1: Describing Good Input]]: describing good input, stripping unknown fields, coercing URL text, and one schema giving one type. *Coming soon.*
 - [[backend/frameworks/django/02-the-core-backend/008-validation-2|008 — Input Validation 2: Checking Every Request]]: one validation helper, a 400 that lists every problem, and the line between validation (400) and business rules (422). *Coming soon.*
 - [[backend/frameworks/django/02-the-core-backend/009-errors-1|009 — Errors and Structured Responses 1: One Shape, in Business Words]]: the `{ data, meta }` envelope, problem details, and services that raise app errors with kinds instead of statuses. *Coming soon.*

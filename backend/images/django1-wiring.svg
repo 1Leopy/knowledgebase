@@ -1,0 +1,50 @@
+<svg role="img" width="1225pt" height="149pt"
+ viewBox="0.00 0.00 1225.00 149.00" xmlns="http://www.w3.org/2000/svg">
+<title>Wiring the menu app: one composition root in the project package builds the in-memory repository and hands it to the menu service, the views receive the finished service, and a test builds the same service over a fake repository that records its calls instead of touching dishes.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130.83 1206.65,-130.83 1206.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M230.85,-112.83C230.85,-112.83 12,-112.83 12,-112.83 6,-112.83 0,-106.83 0,-100.83 0,-100.83 0,-87.75 0,-87.75 0,-81.75 6,-75.75 12,-75.75 12,-75.75 230.85,-75.75 230.85,-75.75 236.85,-75.75 242.85,-81.75 242.85,-87.75 242.85,-87.75 242.85,-100.83 242.85,-100.83 242.85,-106.83 236.85,-112.83 230.85,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="121.42" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mama_put_api/wiring.py</text>
+<text xml:space="preserve" text-anchor="middle" x="121.42" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">build_menu_service builds both parts</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M467.7,-112.83C467.7,-112.83 314.85,-112.83 314.85,-112.83 308.85,-112.83 302.85,-106.83 302.85,-100.83 302.85,-100.83 302.85,-87.75 302.85,-87.75 302.85,-81.75 308.85,-75.75 314.85,-75.75 314.85,-75.75 467.7,-75.75 467.7,-75.75 473.7,-75.75 479.7,-81.75 479.7,-87.75 479.7,-87.75 479.7,-100.83 479.7,-100.83 479.7,-106.83 473.7,-112.83 467.7,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="391.27" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">InMemoryMenuRepository</text>
+<text xml:space="preserve" text-anchor="middle" x="391.27" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">where dishes live today</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M243.42,-94.29C259.99,-94.29 276.83,-94.29 292.91,-94.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="292.77,-97.09 300.77,-94.29 292.77,-91.49 292.77,-97.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M903.05,-57.83C903.05,-57.83 676.7,-57.83 676.7,-57.83 670.7,-57.83 664.7,-51.83 664.7,-45.83 664.7,-45.83 664.7,-32.75 664.7,-32.75 664.7,-26.75 670.7,-20.75 676.7,-20.75 676.7,-20.75 903.05,-20.75 903.05,-20.75 909.05,-20.75 915.05,-26.75 915.05,-32.75 915.05,-32.75 915.05,-45.83 915.05,-45.83 915.05,-51.83 909.05,-57.83 903.05,-57.83"/>
+<text xml:space="preserve" text-anchor="middle" x="789.87" y="-40.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService</text>
+<text xml:space="preserve" text-anchor="middle" x="789.87" y="-26.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">receives the repository, holds the rules</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M480.29,-82.08C531.63,-74.96 597.43,-65.84 655.07,-57.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="655.21,-60.65 662.75,-56.78 654.44,-55.11 655.21,-60.65"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1176.65,-57.83C1176.65,-57.83 960.05,-57.83 960.05,-57.83 954.05,-57.83 948.05,-51.83 948.05,-45.83 948.05,-45.83 948.05,-32.75 948.05,-32.75 948.05,-26.75 954.05,-20.75 960.05,-20.75 960.05,-20.75 1176.65,-20.75 1176.65,-20.75 1182.65,-20.75 1188.65,-26.75 1188.65,-32.75 1188.65,-32.75 1188.65,-45.83 1188.65,-45.83 1188.65,-51.83 1182.65,-57.83 1176.65,-57.83"/>
+<text xml:space="preserve" text-anchor="middle" x="1068.35" y="-40.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/views.py</text>
+<text xml:space="preserve" text-anchor="middle" x="1068.35" y="-26.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">receives the built service, talks HTTP</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M915.36,-39.29C923.01,-39.29 930.7,-39.29 938.36,-39.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="938.17,-42.09 946.17,-39.29 938.17,-36.49 938.17,-42.09"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M494.7,-50.58C494.7,-50.58 287.85,-50.58 287.85,-50.58 281.85,-50.58 275.85,-44.58 275.85,-38.58 275.85,-38.58 275.85,-12 275.85,-12 275.85,-6 281.85,0 287.85,0 287.85,0 494.7,0 494.7,0 500.7,0 506.7,-6 506.7,-12 506.7,-12 506.7,-38.58 506.7,-38.58 506.7,-44.58 500.7,-50.58 494.7,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="391.27" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TEST</text>
+<text xml:space="preserve" text-anchor="middle" x="391.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService over a fake repository</text>
+<text xml:space="preserve" text-anchor="middle" x="391.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">calls recorded, no server</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M507.25,-29.35C553.36,-30.98 606.81,-32.86 654.68,-34.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="654.56,-37.35 662.66,-34.83 654.76,-31.75 654.56,-37.35"/>
+<text xml:space="preserve" text-anchor="middle" x="585.7" y="-34.76" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same service, fake inside</text>
+</g>
+</g>
+</svg>

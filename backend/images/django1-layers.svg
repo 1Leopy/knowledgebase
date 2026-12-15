@@ -1,0 +1,49 @@
+<svg role="img" width="1283pt" height="87pt"
+ viewBox="0.00 0.00 1283.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>The menu app in Django: the project package holds settings, the root urls and the wsgi application the server loads, the menu app is one feature folder whose urls are included by the project, and inside the app the views talk HTTP only to the service, which alone talks to the repository where dishes live today.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 1265,-68.58 1265,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M202.35,-50.58C202.35,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 202.35,0 202.35,0 208.35,0 214.35,-6 214.35,-12 214.35,-12 214.35,-38.58 214.35,-38.58 214.35,-44.58 208.35,-50.58 202.35,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="107.17" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PROJECT mama_put_api</text>
+<text xml:space="preserve" text-anchor="middle" x="107.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">settings.py, urls.py, wsgi.py</text>
+<text xml:space="preserve" text-anchor="middle" x="107.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the server loads wsgi.application</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M432.2,-43.83C432.2,-43.83 258.35,-43.83 258.35,-43.83 252.35,-43.83 246.35,-37.83 246.35,-31.83 246.35,-31.83 246.35,-18.75 246.35,-18.75 246.35,-12.75 252.35,-6.75 258.35,-6.75 258.35,-6.75 432.2,-6.75 432.2,-6.75 438.2,-6.75 444.2,-12.75 444.2,-18.75 444.2,-18.75 444.2,-31.83 444.2,-31.83 444.2,-37.83 438.2,-43.83 432.2,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="345.27" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PROJECT URLS</text>
+<text xml:space="preserve" text-anchor="middle" x="345.27" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">path with include of menu.urls</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M214.83,-25.29C222.13,-25.29 229.49,-25.29 236.8,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="236.51,-28.09 244.51,-25.29 236.51,-22.49 236.51,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M689.8,-43.83C689.8,-43.83 488.2,-43.83 488.2,-43.83 482.2,-43.83 476.2,-37.83 476.2,-31.83 476.2,-31.83 476.2,-18.75 476.2,-18.75 476.2,-12.75 482.2,-6.75 488.2,-6.75 488.2,-6.75 689.8,-6.75 689.8,-6.75 695.8,-6.75 701.8,-12.75 701.8,-18.75 701.8,-18.75 701.8,-31.83 701.8,-31.83 701.8,-37.83 695.8,-43.83 689.8,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="589" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/views.py</text>
+<text xml:space="preserve" text-anchor="middle" x="589" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">talks HTTP, returns JsonResponse</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M444.59,-25.29C451.85,-25.29 459.23,-25.29 466.6,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="466.43,-28.09 474.42,-25.29 466.42,-22.49 466.43,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M939.15,-43.83C939.15,-43.83 745.8,-43.83 745.8,-43.83 739.8,-43.83 733.8,-37.83 733.8,-31.83 733.8,-31.83 733.8,-18.75 733.8,-18.75 733.8,-12.75 739.8,-6.75 745.8,-6.75 745.8,-6.75 939.15,-6.75 939.15,-6.75 945.15,-6.75 951.15,-12.75 951.15,-18.75 951.15,-18.75 951.15,-31.83 951.15,-31.83 951.15,-37.83 945.15,-43.83 939.15,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="842.47" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/services.py</text>
+<text xml:space="preserve" text-anchor="middle" x="842.47" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService: the rules, no HTTP</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M702.13,-25.29C709.41,-25.29 716.74,-25.29 724.04,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="723.75,-28.09 731.75,-25.29 723.75,-22.49 723.75,-28.09"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1235,-43.83C1235,-43.83 995.15,-43.83 995.15,-43.83 989.15,-43.83 983.15,-37.83 983.15,-31.83 983.15,-31.83 983.15,-18.75 983.15,-18.75 983.15,-12.75 989.15,-6.75 995.15,-6.75 995.15,-6.75 1235,-6.75 1235,-6.75 1241,-6.75 1247,-12.75 1247,-18.75 1247,-18.75 1247,-31.83 1247,-31.83 1247,-37.83 1241,-43.83 1235,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="1115.08" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/repositories.py</text>
+<text xml:space="preserve" text-anchor="middle" x="1115.08" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuRepository: where dishes live today</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M951.59,-25.29C958.84,-25.29 966.19,-25.29 973.56,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="973.4,-28.09 981.4,-25.29 973.4,-22.49 973.4,-28.09"/>
+</g>
+</g>
+</svg>

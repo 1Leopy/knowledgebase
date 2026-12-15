@@ -1,0 +1,57 @@
+<svg role="img" width="1761pt" height="73pt"
+ viewBox="0.00 0.00 1761.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One request, GET /menu: curl reaches the development server, the WSGI application runs the middleware list, the root URLconf matches the path to a view, and the view returns a JsonResponse; an unknown path is answered 404 before any view runs and a known path with the wrong method reaches the view, which must answer 405 itself.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1743.1,-55.08 1743.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M152.1,-37.08C152.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 152.1,0 152.1,0 158.1,0 164.1,-6 164.1,-12 164.1,-12 164.1,-25.08 164.1,-25.08 164.1,-31.08 158.1,-37.08 152.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="82.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">curl</text>
+<text xml:space="preserve" text-anchor="middle" x="82.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET /menu to port 8000</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M411.95,-37.08C411.95,-37.08 208.1,-37.08 208.1,-37.08 202.1,-37.08 196.1,-31.08 196.1,-25.08 196.1,-25.08 196.1,-12 196.1,-12 196.1,-6 202.1,0 208.1,0 208.1,0 411.95,0 411.95,0 417.95,0 423.95,-6 423.95,-12 423.95,-12 423.95,-25.08 423.95,-25.08 423.95,-31.08 417.95,-37.08 411.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="310.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DEVELOPMENT SERVER</text>
+<text xml:space="preserve" text-anchor="middle" x="310.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">manage.py runserver in this lesson</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M164.63,-18.54C171.74,-18.54 179.03,-18.54 186.38,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="186.19,-21.34 194.19,-18.54 186.19,-15.74 186.19,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M837.55,-37.08C837.55,-37.08 467.95,-37.08 467.95,-37.08 461.95,-37.08 455.95,-31.08 455.95,-25.08 455.95,-25.08 455.95,-12 455.95,-12 455.95,-6 461.95,0 467.95,0 467.95,0 837.55,0 837.55,0 843.55,0 849.55,-6 849.55,-12 849.55,-12 849.55,-25.08 849.55,-25.08 849.55,-31.08 843.55,-37.08 837.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="652.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WSGI APPLICATION</text>
+<text xml:space="preserve" text-anchor="middle" x="652.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">mama_put_api.wsgi application, one worker thread per request</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M424.48,-18.54C431.56,-18.54 438.79,-18.54 446.1,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="445.9,-21.34 453.9,-18.54 445.9,-15.74 445.9,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1093.65,-37.08C1093.65,-37.08 893.55,-37.08 893.55,-37.08 887.55,-37.08 881.55,-31.08 881.55,-25.08 881.55,-25.08 881.55,-12 881.55,-12 881.55,-6 887.55,0 893.55,0 893.55,0 1093.65,0 1093.65,0 1099.65,0 1105.65,-6 1105.65,-12 1105.65,-12 1105.65,-25.08 1105.65,-25.08 1105.65,-31.08 1099.65,-37.08 1093.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="993.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MIDDLEWARE LIST</text>
+<text xml:space="preserve" text-anchor="middle" x="993.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">settings MIDDLEWARE, outside in</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M849.88,-18.54C857.39,-18.54 864.83,-18.54 872.14,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="871.81,-21.34 879.81,-18.54 871.81,-15.74 871.81,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1455.5,-37.08C1455.5,-37.08 1149.65,-37.08 1149.65,-37.08 1143.65,-37.08 1137.65,-31.08 1137.65,-25.08 1137.65,-25.08 1137.65,-12 1137.65,-12 1137.65,-6 1143.65,0 1149.65,0 1149.65,0 1455.5,0 1455.5,0 1461.5,0 1467.5,-6 1467.5,-12 1467.5,-12 1467.5,-25.08 1467.5,-25.08 1467.5,-31.08 1461.5,-37.08 1455.5,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1302.57" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ROOT URLCONF</text>
+<text xml:space="preserve" text-anchor="middle" x="1302.57" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">urlpatterns in mama_put_api/urls.py, first match wins</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1106.29,-18.54C1113.41,-18.54 1120.65,-18.54 1127.95,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1127.71,-21.34 1135.71,-18.54 1127.71,-15.74 1127.71,-21.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1713.1,-37.08C1713.1,-37.08 1511.5,-37.08 1511.5,-37.08 1505.5,-37.08 1499.5,-31.08 1499.5,-25.08 1499.5,-25.08 1499.5,-12 1499.5,-12 1499.5,-6 1505.5,0 1511.5,0 1511.5,0 1713.1,0 1713.1,0 1719.1,0 1725.1,-6 1725.1,-12 1725.1,-12 1725.1,-25.08 1725.1,-25.08 1725.1,-31.08 1719.1,-37.08 1713.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1612.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">YOUR VIEW</text>
+<text xml:space="preserve" text-anchor="middle" x="1612.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">returns JsonResponse with dishes</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M1467.8,-18.54C1475.25,-18.54 1482.67,-18.54 1489.99,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1489.68,-21.34 1497.68,-18.54 1489.68,-15.74 1489.68,-21.34"/>
+</g>
+</g>
+</svg>

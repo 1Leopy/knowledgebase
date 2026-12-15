@@ -1,0 +1,79 @@
+<svg role="img" width="567pt" height="412pt"
+ viewBox="0.00 0.00 567.00 412.00" xmlns="http://www.w3.org/2000/svg">
+<title>One write request through the Django middleware list: RequestIdMiddleware is outermost and stamps the answer on the way out either way, KitchenOnlyMiddleware inside it either passes the request to the view or answers 401 itself so the view never runs, and the list order in settings decides which of those two journeys a request takes.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 394)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-394 548.98,-394 548.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M185.48,-308C185.48,-308 46.12,-308 46.12,-308 40.12,-308 34.13,-302 34.13,-296 34.13,-296 34.13,-284 34.13,-284 34.13,-278 40.13,-272 46.13,-272 46.13,-272 185.48,-272 185.48,-272 191.48,-272 197.48,-278 197.48,-284 197.48,-284 197.48,-296 197.48,-296 197.48,-302 191.48,-308 185.48,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RequestIdMiddleware in</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M191.1,-240C191.1,-240 40.5,-240 40.5,-240 34.5,-240 28.5,-234 28.5,-228 28.5,-228 28.5,-216 28.5,-216 28.5,-210 34.5,-204 40.5,-204 40.5,-204 191.1,-204 191.1,-204 197.1,-204 203.1,-210 203.1,-216 203.1,-216 203.1,-228 203.1,-228 203.1,-234 197.1,-240 191.1,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">KitchenOnlyMiddleware in</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.8,-271.66C115.8,-264.89 115.8,-256.98 115.8,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.6,-249.97 115.8,-241.97 113,-249.97 118.6,-249.97"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M142.73,-172C142.73,-172 88.88,-172 88.88,-172 82.88,-172 76.88,-166 76.88,-160 76.88,-160 76.88,-148 76.88,-148 76.88,-142 82.88,-136 88.88,-136 88.88,-136 142.73,-136 142.73,-136 148.73,-136 154.73,-142 154.73,-148 154.73,-148 154.73,-160 154.73,-160 154.73,-166 148.73,-172 142.73,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">view runs</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.8,-203.66C115.8,-196.89 115.8,-188.98 115.8,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.6,-181.97 115.8,-173.97 113,-181.97 118.6,-181.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M195.23,-104C195.23,-104 36.38,-104 36.38,-104 30.38,-104 24.38,-98 24.38,-92 24.38,-92 24.38,-80 24.38,-80 24.38,-74 30.38,-68 36.38,-68 36.38,-68 195.23,-68 195.23,-68 201.23,-68 207.23,-74 207.23,-80 207.23,-80 207.23,-92 207.23,-92 207.23,-98 201.23,-104 195.23,-104"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-80.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">KitchenOnlyMiddleware out</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.8,-135.66C115.8,-128.89 115.8,-120.98 115.8,-113.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.6,-113.97 115.8,-105.97 113,-113.97 118.6,-113.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M189.6,-36C189.6,-36 42,-36 42,-36 36,-36 30,-30 30,-24 30,-24 30,-12 30,-12 30,-6 36,0 42,0 42,0 189.6,0 189.6,0 195.6,0 201.6,-6 201.6,-12 201.6,-12 201.6,-24 201.6,-24 201.6,-30 195.6,-36 189.6,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RequestIdMiddleware out</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.8,-67.66C115.8,-60.89 115.8,-52.98 115.8,-45.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.6,-45.97 115.8,-37.97 113,-45.97 118.6,-45.97"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M463.48,-308C463.48,-308 324.12,-308 324.12,-308 318.12,-308 312.12,-302 312.12,-296 312.12,-296 312.12,-284 312.12,-284 312.12,-278 318.12,-272 324.12,-272 324.12,-272 463.48,-272 463.48,-272 469.48,-272 475.48,-278 475.48,-284 475.48,-284 475.48,-296 475.48,-296 475.48,-302 469.48,-308 463.48,-308"/>
+<text xml:space="preserve" text-anchor="middle" x="393.8" y="-284.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RequestIdMiddleware in</text>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M501.73,-240C501.73,-240 285.88,-240 285.88,-240 279.88,-240 273.88,-234 273.88,-228 273.88,-228 273.88,-216 273.88,-216 273.88,-210 279.88,-204 285.88,-204 285.88,-204 501.73,-204 501.73,-204 507.73,-204 513.73,-210 513.73,-216 513.73,-216 513.73,-228 513.73,-228 513.73,-234 507.73,-240 501.73,-240"/>
+<text xml:space="preserve" text-anchor="middle" x="393.8" y="-216.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">KitchenOnlyMiddleware answers 401</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M393.8,-271.66C393.8,-264.89 393.8,-256.98 393.8,-249.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="396.6,-249.97 393.8,-241.97 391,-249.97 396.6,-249.97"/>
+</g>
+<g id="node8" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M467.6,-172C467.6,-172 320,-172 320,-172 314,-172 308,-166 308,-160 308,-160 308,-148 308,-148 308,-142 314,-136 320,-136 320,-136 467.6,-136 467.6,-136 473.6,-136 479.6,-142 479.6,-148 479.6,-148 479.6,-160 479.6,-160 479.6,-166 473.6,-172 467.6,-172"/>
+<text xml:space="preserve" text-anchor="middle" x="393.8" y="-148.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RequestIdMiddleware out</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M393.8,-203.66C393.8,-196.89 393.8,-188.98 393.8,-181.53"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="396.6,-181.97 393.8,-173.97 391,-181.97 396.6,-181.97"/>
+</g>
+<g id="node9" class="node">
+<path fill="#d1fae5" stroke="none" stroke-width="1.3" d="M219.6,-376C219.6,-376 12,-376 12,-376 6,-376 0,-370 0,-364 0,-364 0,-352 0,-352 0,-346 6,-340 12,-340 12,-340 219.6,-340 219.6,-340 225.6,-340 231.6,-346 231.6,-352 231.6,-352 231.6,-364 231.6,-364 231.6,-370 225.6,-376 219.6,-376"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-352.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">accepted: write with the kitchen key</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.8,-340C115.8,-333.24 115.8,-325.28 115.8,-317.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="118.6,-318.14 115.8,-310.14 113,-318.14 118.6,-318.14"/>
+</g>
+<g id="node10" class="node">
+<path fill="#fee2e2" stroke="none" stroke-width="1.3" d="M518.98,-376C518.98,-376 268.62,-376 268.62,-376 262.62,-376 256.62,-370 256.62,-364 256.62,-364 256.62,-352 256.62,-352 256.62,-346 262.62,-340 268.62,-340 268.62,-340 518.98,-340 518.98,-340 524.98,-340 530.98,-346 530.98,-352 530.98,-352 530.98,-364 530.98,-364 530.98,-370 524.98,-376 518.98,-376"/>
+<text xml:space="preserve" text-anchor="middle" x="393.8" y="-352.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refused: write without the key, no view runs</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#1f2933" d="M393.8,-340C393.8,-333.24 393.8,-325.28 393.8,-317.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="396.6,-318.14 393.8,-310.14 391,-318.14 396.6,-318.14"/>
+</g>
+</g>
+</svg>

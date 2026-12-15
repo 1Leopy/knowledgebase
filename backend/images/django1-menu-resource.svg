@@ -1,0 +1,32 @@
+<svg role="img" width="1016pt" height="135pt"
+ viewBox="0.00 0.00 1016.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>The menu as a resource: menu is the collection, where GET lists dishes with the available filter and POST adds one answering 201, and menu with a dish id is one dish, where GET answers 200 or 404, PATCH changes some fields, and DELETE answers 204 with no body; specials is a literal path the int converter can never swallow.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 997.7,-117.08 997.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M289.35,-74.83C289.35,-74.83 12,-74.83 12,-74.83 6,-74.83 0,-68.83 0,-62.83 0,-62.83 0,-36.25 0,-36.25 0,-30.25 6,-24.25 12,-24.25 12,-24.25 289.35,-24.25 289.35,-24.25 295.35,-24.25 301.35,-30.25 301.35,-36.25 301.35,-36.25 301.35,-62.83 301.35,-62.83 301.35,-68.83 295.35,-74.83 289.35,-74.83"/>
+<text xml:space="preserve" text-anchor="middle" x="150.67" y="-57.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu &#160;(the collection)</text>
+<text xml:space="preserve" text-anchor="middle" x="150.67" y="-43.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET list dishes &#45;&gt; 200, optional ?available=true</text>
+<text xml:space="preserve" text-anchor="middle" x="150.67" y="-30.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">POST add a dish &#45;&gt; 201 + Location</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M967.7,-99.08C967.7,-99.08 577.85,-99.08 577.85,-99.08 571.85,-99.08 565.85,-93.08 565.85,-87.08 565.85,-87.08 565.85,-74 565.85,-74 565.85,-68 571.85,-62 577.85,-62 577.85,-62 967.7,-62 967.7,-62 973.7,-62 979.7,-68 979.7,-74 979.7,-74 979.7,-87.08 979.7,-87.08 979.7,-93.08 973.7,-99.08 967.7,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="772.78" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/&lt;int:dish_id&gt; &#160;(one dish)</text>
+<text xml:space="preserve" text-anchor="middle" x="772.78" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET &#45;&gt; 200 or 404 &#160;&#160;PATCH &#45;&gt; 200 or 404 &#160;&#160;DELETE &#45;&gt; 204 or 404</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M301.78,-57.04C378.05,-60.86 472.1,-65.56 555.97,-69.75"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="555.72,-72.54 563.85,-70.15 556,-66.95 555.72,-72.54"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M893.08,-37.08C893.08,-37.08 652.48,-37.08 652.48,-37.08 646.48,-37.08 640.48,-31.08 640.48,-25.08 640.48,-25.08 640.48,-12 640.48,-12 640.48,-6 646.48,0 652.48,0 652.48,0 893.08,0 893.08,0 899.08,0 905.08,-6 905.08,-12 905.08,-12 905.08,-25.08 905.08,-25.08 905.08,-31.08 899.08,-37.08 893.08,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="772.78" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/specials &#160;(literal)</text>
+<text xml:space="preserve" text-anchor="middle" x="772.78" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET &#45;&gt; 200, digits converter falls through</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M301.58,-41.12C306.9,-40.83 312.17,-40.56 317.35,-40.29 422.29,-34.85 540.89,-29.19 630.61,-25.01"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="630.65,-27.81 638.51,-24.64 630.39,-22.21 630.65,-27.81"/>
+<text xml:space="preserve" text-anchor="middle" x="433.6" y="-41.09" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same collection, different method = different job</text>
+</g>
+</g>
+</svg>
