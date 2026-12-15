@@ -1,0 +1,43 @@
+<svg role="img" width="740pt" height="135pt"
+ viewBox="0.00 0.00 740.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>An order for 2 plates is edited to 3 and to 4 at the same moment: without a lock both edits read 2 and take 3 portions in all while the order ends at 4 plates, which needed only 2 more, and with select_for_update the second edit waits, reads 3, takes 1 more, so 2 portions are taken in all and the books match.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 722.05,-117.08 722.05,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M140.85,-68.08C140.85,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 140.85,-31 140.85,-31 146.85,-31 152.85,-37 152.85,-43 152.85,-43 152.85,-56.08 152.85,-56.08 152.85,-62.08 146.85,-68.08 140.85,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="76.42" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ORDER AT 2 PLATES</text>
+<text xml:space="preserve" text-anchor="middle" x="76.42" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dish holds 10 portions</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M434.45,-99.08C434.45,-99.08 196.85,-99.08 196.85,-99.08 190.85,-99.08 184.85,-93.08 184.85,-87.08 184.85,-87.08 184.85,-74 184.85,-74 184.85,-68 190.85,-62 196.85,-62 196.85,-62 434.45,-62 434.45,-62 440.45,-62 446.45,-68 446.45,-74 446.45,-74 446.45,-87.08 446.45,-87.08 446.45,-93.08 440.45,-99.08 434.45,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="315.65" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NO LOCK</text>
+<text xml:space="preserve" text-anchor="middle" x="315.65" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">both read 2, take 1 and 2, pot drops by 3</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M153.46,-59.48C160.51,-60.4 167.8,-61.35 175.19,-62.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="174.81,-65.09 183.11,-63.35 175.54,-59.54 174.81,-65.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M433.7,-37.08C433.7,-37.08 197.6,-37.08 197.6,-37.08 191.6,-37.08 185.6,-31.08 185.6,-25.08 185.6,-25.08 185.6,-12 185.6,-12 185.6,-6 191.6,0 197.6,0 197.6,0 433.7,0 433.7,0 439.7,0 445.7,-6 445.7,-12 445.7,-12 445.7,-25.08 445.7,-25.08 445.7,-31.08 439.7,-37.08 433.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="315.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">select_for_update</text>
+<text xml:space="preserve" text-anchor="middle" x="315.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">second edit waits, reads 3, takes 1 more</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M153.46,-39.6C160.77,-38.65 168.32,-37.66 175.99,-36.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="175.97,-39.49 183.54,-35.67 175.24,-33.93 175.97,-39.49"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M692.05,-68.08C692.05,-68.08 490.45,-68.08 490.45,-68.08 484.45,-68.08 478.45,-62.08 478.45,-56.08 478.45,-56.08 478.45,-43 478.45,-43 478.45,-37 484.45,-31 490.45,-31 490.45,-31 692.05,-31 692.05,-31 698.05,-31 704.05,-37 704.05,-43 704.05,-43 704.05,-56.08 704.05,-56.08 704.05,-62.08 698.05,-68.08 692.05,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="591.25" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FINAL 4 PLATES, 2 MORE TAKEN</text>
+<text xml:space="preserve" text-anchor="middle" x="591.25" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pot and order agree</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M447.04,-65.77C454.3,-64.94 461.58,-64.12 468.8,-63.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="468.78,-66.12 476.41,-62.44 468.15,-60.56 468.78,-66.12"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M446.24,-33.22C453.72,-34.07 461.22,-34.92 468.67,-35.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="468.29,-38.54 476.56,-36.66 468.92,-32.98 468.29,-38.54"/>
+</g>
+</g>
+</svg>

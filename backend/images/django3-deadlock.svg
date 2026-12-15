@@ -1,0 +1,39 @@
+<svg role="img" width="640pt" height="135pt"
+ viewBox="0.00 0.00 640.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two batch restocks in opposite orders and in the same order: Tunde locks jollof then wants rice while Kemi locks rice then wants jollof, each waiting for the other in a circle until Postgres stops one with 40P01, while sorted by dish id both lock jollof first so Kemi waits before holding anything and Tunde finishes.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 621.95,-117.08 621.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M173.1,-99.08C173.1,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 173.1,-62 173.1,-62 179.1,-62 185.1,-68 185.1,-74 185.1,-74 185.1,-87.08 185.1,-87.08 185.1,-93.08 179.1,-99.08 173.1,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TUNDE BATCH</text>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">jollof id 1 first, then rice id 2</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M591.95,-99.08C591.95,-99.08 229.1,-99.08 229.1,-99.08 223.1,-99.08 217.1,-93.08 217.1,-87.08 217.1,-87.08 217.1,-74 217.1,-74 217.1,-68 223.1,-62 229.1,-62 229.1,-62 591.95,-62 591.95,-62 597.95,-62 603.95,-68 603.95,-74 603.95,-74 603.95,-87.08 603.95,-87.08 603.95,-93.08 597.95,-99.08 591.95,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="410.53" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE CIRCLE</text>
+<text xml:space="preserve" text-anchor="middle" x="410.53" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each waits for a lock the other holds, one stopped with 40P01</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M185.37,-80.54C192.41,-80.54 199.67,-80.54 207.08,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="207.01,-83.34 215.01,-80.54 207.01,-77.74 207.01,-83.34"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M173.1,-37.08C173.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 173.1,0 173.1,0 179.1,0 185.1,-6 185.1,-12 185.1,-12 185.1,-25.08 185.1,-25.08 185.1,-31.08 179.1,-37.08 173.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">KEMI BATCH</text>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rice id 2 first, then jollof id 1</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.5,-37.7C182.37,-41.89 200.31,-46.09 217.1,-49.54 234.68,-53.15 253.23,-56.6 271.61,-59.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="271.05,-62.54 279.4,-61.14 272,-57.02 271.05,-62.54"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M547.33,-37.08C547.33,-37.08 273.73,-37.08 273.73,-37.08 267.73,-37.08 261.73,-31.08 261.73,-25.08 261.73,-25.08 261.73,-12 261.73,-12 261.73,-6 267.73,0 273.73,0 273.73,0 547.33,0 547.33,0 553.33,0 559.33,-6 559.33,-12 559.33,-12 559.33,-25.08 559.33,-25.08 559.33,-31.08 553.33,-37.08 547.33,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="410.53" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SORTED BY DISH ID</text>
+<text xml:space="preserve" text-anchor="middle" x="410.53" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">both take jollof first, Kemi waits holding nothing</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M185.37,-18.54C206.27,-18.54 229.05,-18.54 251.83,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="251.72,-21.34 259.72,-18.54 251.72,-15.74 251.72,-21.34"/>
+</g>
+</g>
+</svg>

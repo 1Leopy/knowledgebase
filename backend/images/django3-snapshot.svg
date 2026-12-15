@@ -1,0 +1,46 @@
+<svg role="img" width="1083pt" height="135pt"
+ viewBox="0.00 0.00 1083.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>The summary three queries with order 13 committed after the first one: at Read Committed the first says 12 orders waiting and 26 plates, the takings then include order 13 at 25500, and the dish list shows a pot 2 portions lower, while at Repeatable Read all three see the snapshot from the first query and order 13 appears whole in the next summary.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1065.15,-117.08 1065.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M230.1,-68.08C230.1,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 230.1,-31 230.1,-31 236.1,-31 242.1,-37 242.1,-43 242.1,-43 242.1,-56.08 242.1,-56.08 242.1,-62.08 236.1,-68.08 230.1,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">QUERY 1 &#160;pending orders and plates</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12 orders, 26 plates</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M427.7,-67.54C427.7,-67.54 286.1,-67.54 286.1,-67.54 280.1,-67.54 274.1,-61.54 274.1,-55.54 274.1,-55.54 274.1,-43.54 274.1,-43.54 274.1,-37.54 280.1,-31.54 286.1,-31.54 286.1,-31.54 427.7,-31.54 427.7,-31.54 433.7,-31.54 439.7,-37.54 439.7,-43.54 439.7,-43.54 439.7,-55.54 439.7,-55.54 439.7,-61.54 433.7,-67.54 427.7,-67.54"/>
+<text xml:space="preserve" text-anchor="middle" x="356.9" y="-43.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">QUERY 2 &#160;takings today</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M242.74,-49.54C249.88,-49.54 257,-49.54 264,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="263.94,-52.34 271.94,-49.54 263.94,-46.74 263.94,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M641.05,-67.54C641.05,-67.54 483.7,-67.54 483.7,-67.54 477.7,-67.54 471.7,-61.54 471.7,-55.54 471.7,-55.54 471.7,-43.54 471.7,-43.54 471.7,-37.54 477.7,-31.54 483.7,-31.54 483.7,-31.54 641.05,-31.54 641.05,-31.54 647.05,-31.54 653.05,-37.54 653.05,-43.54 653.05,-43.54 653.05,-55.54 653.05,-55.54 653.05,-61.54 647.05,-67.54 641.05,-67.54"/>
+<text xml:space="preserve" text-anchor="middle" x="562.38" y="-43.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">QUERY 3 &#160;available dishes</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M440.07,-49.54C447.29,-49.54 454.64,-49.54 461.97,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="461.72,-52.34 469.72,-49.54 461.72,-46.74 461.72,-52.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1035.15,-99.08C1035.15,-99.08 697.05,-99.08 697.05,-99.08 691.05,-99.08 685.05,-93.08 685.05,-87.08 685.05,-87.08 685.05,-74 685.05,-74 685.05,-68 691.05,-62 697.05,-62 697.05,-62 1035.15,-62 1035.15,-62 1041.15,-62 1047.15,-68 1047.15,-74 1047.15,-74 1047.15,-87.08 1047.15,-87.08 1047.15,-93.08 1041.15,-99.08 1035.15,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="866.1" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">READ COMMITTED</text>
+<text xml:space="preserve" text-anchor="middle" x="866.1" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12 and 26, then 25500 with order 13, then the pot 2 lower</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M653.49,-58.8C660.51,-59.52 667.75,-60.26 675.11,-61.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="674.76,-63.8 683,-61.83 675.33,-58.23 674.76,-63.8"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M984.9,-37.08C984.9,-37.08 747.3,-37.08 747.3,-37.08 741.3,-37.08 735.3,-31.08 735.3,-25.08 735.3,-25.08 735.3,-12 735.3,-12 735.3,-6 741.3,0 747.3,0 747.3,0 984.9,0 984.9,0 990.9,0 996.9,-6 996.9,-12 996.9,-12 996.9,-25.08 996.9,-25.08 996.9,-31.08 990.9,-37.08 984.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="866.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REPEATABLE READ READ ONLY</text>
+<text xml:space="preserve" text-anchor="middle" x="866.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12, 26 and 22500, all from one snapshot</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M653.49,-40.28C676.13,-37.96 700.95,-35.4 725.39,-32.89"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="725.55,-35.69 733.22,-32.09 724.98,-30.12 725.55,-35.69"/>
+</g>
+</g>
+</svg>
