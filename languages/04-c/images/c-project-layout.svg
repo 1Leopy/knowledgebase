@@ -1,0 +1,74 @@
+<svg role="img" width="1082pt" height="211pt"
+ viewBox="0.00 0.00 1082.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>The menu project layout after lesson 11 from the run it prints: two public headers prices h and stack h under include menu, the matching prices c and stack c plus main c under src, one test file test stack c under tests, the five stack symbols defined in stack object and undefined in main object at link time with the static helper grow local to stack c only, and the pop order 1800 2500 3000 totalling 7300 cents.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 1063.72,-193.24 1063.72,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M344.73,-175.24C344.73,-175.24 165.62,-175.24 165.62,-175.24 159.62,-175.24 153.62,-169.24 153.62,-163.24 153.62,-163.24 153.62,-150.16 153.62,-150.16 153.62,-144.16 159.62,-138.16 165.62,-138.16 165.62,-138.16 344.73,-138.16 344.73,-138.16 350.73,-138.16 356.73,-144.16 356.73,-150.16 356.73,-150.16 356.73,-163.24 356.73,-163.24 356.73,-169.24 350.73,-175.24 344.73,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="255.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PUBLIC include/menu/prices.h</text>
+<text xml:space="preserve" text-anchor="middle" x="255.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">declarations, self&#45;contained</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M232.35,-106.16C232.35,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 232.35,-69.08 232.35,-69.08 238.35,-69.08 244.35,-75.08 244.35,-81.08 244.35,-81.08 244.35,-94.16 244.35,-94.16 244.35,-100.16 238.35,-106.16 232.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">src/prices.c</text>
+<text xml:space="preserve" text-anchor="middle" x="122.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">definitions exactly once, static total_of</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M219.18,-137.55C202.92,-129.34 183.55,-119.57 166.41,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="167.95,-108.57 159.55,-107.47 165.43,-113.57 167.95,-108.57"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M493.23,-106.16C493.23,-106.16 281.12,-106.16 281.12,-106.16 275.12,-106.16 269.12,-100.16 269.12,-94.16 269.12,-94.16 269.12,-81.08 269.12,-81.08 269.12,-75.08 275.12,-69.08 281.12,-69.08 281.12,-69.08 493.23,-69.08 493.23,-69.08 499.23,-69.08 505.23,-75.08 505.23,-81.08 505.23,-81.08 505.23,-94.16 505.23,-94.16 505.23,-100.16 499.23,-106.16 493.23,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="387.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">src/main.c</text>
+<text xml:space="preserve" text-anchor="middle" x="387.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">own headers first, pushes three bills</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M290.9,-137.55C307.04,-129.34 326.26,-119.57 343.28,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="344.21,-113.59 350.08,-107.47 341.68,-108.6 344.21,-113.59"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M771.22,-175.24C771.22,-175.24 571.12,-175.24 571.12,-175.24 565.12,-175.24 559.12,-169.24 559.12,-163.24 559.12,-163.24 559.12,-150.16 559.12,-150.16 559.12,-144.16 565.12,-138.16 571.12,-138.16 571.12,-138.16 771.22,-138.16 771.22,-138.16 777.22,-138.16 783.22,-144.16 783.22,-150.16 783.22,-150.16 783.22,-163.24 783.22,-163.24 783.22,-169.24 777.22,-175.24 771.22,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="671.17" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PUBLIC include/menu/stack.h</text>
+<text xml:space="preserve" text-anchor="middle" x="671.17" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">opaque Stack, five stack functions</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M799.72,-106.16C799.72,-106.16 542.62,-106.16 542.62,-106.16 536.62,-106.16 530.62,-100.16 530.62,-94.16 530.62,-94.16 530.62,-81.08 530.62,-81.08 530.62,-75.08 536.62,-69.08 542.62,-69.08 542.62,-69.08 799.72,-69.08 799.72,-69.08 805.72,-69.08 811.72,-75.08 811.72,-81.08 811.72,-81.08 811.72,-94.16 811.72,-94.16 811.72,-100.16 805.72,-106.16 799.72,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="671.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">src/stack.c</text>
+<text xml:space="preserve" text-anchor="middle" x="671.17" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">struct Stack lives here only, static grow local</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M671.17,-137.72C671.17,-130.96 671.17,-123.1 671.17,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="673.98,-116.16 671.18,-108.16 668.38,-116.16 673.98,-116.16"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M594.32,-137.55C556.91,-128.71 511.79,-118.05 473.23,-108.95"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="473.99,-106.25 465.56,-107.14 472.71,-111.7 473.99,-106.25"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1033.72,-106.16C1033.72,-106.16 848.62,-106.16 848.62,-106.16 842.62,-106.16 836.62,-100.16 836.62,-94.16 836.62,-94.16 836.62,-81.08 836.62,-81.08 836.62,-75.08 842.62,-69.08 848.62,-69.08 848.62,-69.08 1033.72,-69.08 1033.72,-69.08 1039.72,-69.08 1045.72,-75.08 1045.72,-81.08 1045.72,-81.08 1045.72,-94.16 1045.72,-94.16 1045.72,-100.16 1039.72,-106.16 1033.72,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="941.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">tests/test_stack.c</text>
+<text xml:space="preserve" text-anchor="middle" x="941.17" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain main with assert, prints ok</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M744.24,-137.55C779.66,-128.75 822.34,-118.14 858.9,-109.06"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="859.49,-111.8 866.58,-107.15 858.14,-106.36 859.49,-111.8"/>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M523.6,-37.08C523.6,-37.08 250.75,-37.08 250.75,-37.08 244.75,-37.08 238.75,-31.08 238.75,-25.08 238.75,-25.08 238.75,-12 238.75,-12 238.75,-6 244.75,0 250.75,0 250.75,0 523.6,0 523.6,0 529.6,0 535.6,-6 535.6,-12 535.6,-12 535.6,-25.08 535.6,-25.08 535.6,-31.08 529.6,-37.08 523.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="387.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu</text>
+<text xml:space="preserve" text-anchor="middle" x="387.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pushed 3, popped 1800 2500 3000, total 7300</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M193.89,-68.47C228.65,-59.67 270.54,-49.06 306.42,-39.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="306.87,-42.76 313.94,-38.08 305.5,-37.33 306.87,-42.76"/>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M594.32,-68.47C556.91,-59.63 511.79,-48.97 473.23,-39.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="473.99,-37.17 465.56,-38.06 472.71,-42.62 473.99,-37.17"/>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#1f2933" d="M387.18,-68.64C387.18,-61.88 387.18,-54.02 387.18,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="389.98,-47.08 387.18,-39.08 384.38,-47.08 389.98,-47.08"/>
+</g>
+</g>
+</svg>
