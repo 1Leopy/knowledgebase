@@ -6,7 +6,7 @@
 
 A language built on a single bet: that "manual memory management *or* a garbage collector" was a false choice. Rust gets memory safety at compile time, with no GC and no runtime cost, by making ownership part of the type system.
 
-**~22,000 words across 18 notes.** Built August 2026, cross-referenced against [roadmap.sh Rust](https://roadmap.sh/rust).
+**~46,200 words across 18 notes** (plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh Rust](https://roadmap.sh/rust). Lessons 01–05 revised to the teaching standard Dec 2026 (batch 1: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run on rustc 1.96.0 — intentional borrow/move failures quoted from real compiler output); 06–18 still in reference shape.
 
 **Source: `[reference]`.** No Rust project in this vault yet, and nothing here has been argued with under real constraints. The first Rust build belongs in [[project-ideas|Project Ideas]] before these notes claim to be knowledge — [[PRIMETECHIE|reading is not a rank]].
 

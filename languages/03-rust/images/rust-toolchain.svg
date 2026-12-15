@@ -1,0 +1,58 @@
+<svg role="img" width="1182pt" height="223pt"
+ viewBox="0.00 0.00 1182.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Rust toolchain commands map: rustup manages the toolchains themselves while cargo runs and builds the bill program, checks it without code generation, tests it, formats it, lints it with clippy and builds its documentation, and rustc is the compiler underneath them all.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 1163.85,-205.49 1163.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M664.35,-107.16C664.35,-107.16 474,-107.16 474,-107.16 468,-107.16 462,-101.16 462,-95.16 462,-95.16 462,-82.08 462,-82.08 462,-76.08 468,-70.08 474,-70.08 474,-70.08 664.35,-70.08 664.35,-70.08 670.35,-70.08 676.35,-76.08 676.35,-82.08 676.35,-82.08 676.35,-95.16 676.35,-95.16 676.35,-101.16 670.35,-107.16 664.35,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="569.17" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">YOUR SOURCE</text>
+<text xml:space="preserve" text-anchor="middle" x="569.17" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bill src main.rs in a cargo project</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M208.35,-37.08C208.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 208.35,0 208.35,0 214.35,0 220.35,-6 220.35,-12 220.35,-12 220.35,-25.08 220.35,-25.08 220.35,-31.08 214.35,-37.08 208.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="110.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cargo run and cargo build</text>
+<text xml:space="preserve" text-anchor="middle" x="110.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">run it, or leave the binary in target</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M461.56,-71.66C392.06,-61.35 301.56,-47.93 229.8,-37.28"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="230.53,-34.56 222.2,-36.16 229.7,-40.1 230.53,-34.56"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M554.6,-37.08C554.6,-37.08 257.75,-37.08 257.75,-37.08 251.75,-37.08 245.75,-31.08 245.75,-25.08 245.75,-25.08 245.75,-12 245.75,-12 245.75,-6 251.75,0 257.75,0 257.75,0 554.6,0 554.6,0 560.6,0 566.6,-6 566.6,-12 566.6,-12 566.6,-25.08 566.6,-25.08 566.6,-31.08 560.6,-37.08 554.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="406.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cargo check</text>
+<text xml:space="preserve" text-anchor="middle" x="406.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">type&#45;checks with no code generation, the fast loop</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M525.92,-69.55C505.11,-60.86 479.99,-50.37 458.14,-41.24"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="459.49,-38.77 451.03,-38.27 457.33,-43.94 459.49,-38.77"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M861.1,-37.08C861.1,-37.08 603.25,-37.08 603.25,-37.08 597.25,-37.08 591.25,-31.08 591.25,-25.08 591.25,-25.08 591.25,-12 591.25,-12 591.25,-6 597.25,0 603.25,0 603.25,0 861.1,0 861.1,0 867.1,0 873.1,-6 873.1,-12 873.1,-12 873.1,-25.08 873.1,-25.08 873.1,-31.08 867.1,-37.08 861.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="732.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cargo test</text>
+<text xml:space="preserve" text-anchor="middle" x="732.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unit tests and doc tests, 0 tests in lesson 01</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M612.43,-69.55C633.24,-60.86 658.36,-50.37 680.21,-41.24"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="681.02,-43.94 687.32,-38.27 678.86,-38.77 681.02,-43.94"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1133.85,-37.08C1133.85,-37.08 910.5,-37.08 910.5,-37.08 904.5,-37.08 898.5,-31.08 898.5,-25.08 898.5,-25.08 898.5,-12 898.5,-12 898.5,-6 904.5,0 910.5,0 910.5,0 1133.85,0 1133.85,0 1139.85,0 1145.85,-6 1145.85,-12 1145.85,-12 1145.85,-25.08 1145.85,-25.08 1145.85,-31.08 1139.85,-37.08 1133.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1022.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cargo fmt and cargo clippy</text>
+<text xml:space="preserve" text-anchor="middle" x="1022.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">format it, then lint for real bug patterns</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M676.82,-71.44C741.43,-61.73 824.04,-49.32 892.26,-39.06"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="892.37,-41.88 899.87,-37.92 891.54,-36.34 892.37,-41.88"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M712.35,-187.49C712.35,-187.49 426,-187.49 426,-187.49 420,-187.49 414,-181.49 414,-175.49 414,-175.49 414,-162.41 414,-162.41 414,-156.41 420,-150.41 426,-150.41 426,-150.41 712.35,-150.41 712.35,-150.41 718.35,-150.41 724.35,-156.41 724.35,-162.41 724.35,-162.41 724.35,-175.49 724.35,-175.49 724.35,-181.49 718.35,-187.49 712.35,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="569.17" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rustup</text>
+<text xml:space="preserve" text-anchor="middle" x="569.17" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">installs and switches toolchains, stable or nightly</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M569.17,-149.78C569.17,-140.09 569.17,-127.97 569.17,-117.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="571.98,-117.2 569.18,-109.2 566.38,-117.2 571.98,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="630.3" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;supplies rustc and cargo</text>
+</g>
+</g>
+</svg>

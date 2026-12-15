@@ -1,0 +1,45 @@
+<svg role="img" width="722pt" height="153pt"
+ viewBox="0.00 0.00 722.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>The anatomy of a Rust String and a string slice: an owned String is a pointer length and capacity triple on the stack pointing at heap data hello with length 5 and capacity 5, while a string slice is only a pointer and a length borrowing into existing data, and the word héllo needs 6 bytes for 5 characters so byte offsets can split a character.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 703.6,-135.41 703.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M300.85,-117.41C300.85,-117.41 52,-117.41 52,-117.41 46,-117.41 40,-111.41 40,-105.41 40,-105.41 40,-92.33 40,-92.33 40,-86.33 46,-80.33 52,-80.33 52,-80.33 300.85,-80.33 300.85,-80.33 306.85,-80.33 312.85,-86.33 312.85,-92.33 312.85,-92.33 312.85,-105.41 312.85,-105.41 312.85,-111.41 306.85,-117.41 300.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="176.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ON THE STACK</text>
+<text xml:space="preserve" text-anchor="middle" x="176.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">String header: pointer, length 5, capacity 5</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M110.85,-37.08C110.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 110.85,0 110.85,0 116.85,0 122.85,-6 122.85,-12 122.85,-12 122.85,-25.08 122.85,-25.08 122.85,-31.08 116.85,-37.08 110.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="61.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ON THE HEAP</text>
+<text xml:space="preserve" text-anchor="middle" x="61.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the bytes h e l l o</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M149.75,-79.7C133.64,-68.73 112.95,-54.63 95.64,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="97.39,-40.65 89.2,-38.46 94.24,-45.28 97.39,-40.65"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M422.98,-37.08C422.98,-37.08 159.88,-37.08 159.88,-37.08 153.88,-37.08 147.88,-31.08 147.88,-25.08 147.88,-25.08 147.88,-12 147.88,-12 147.88,-6 153.88,0 159.88,0 159.88,0 422.98,0 422.98,0 428.98,0 434.98,-6 434.98,-12 434.98,-12 434.98,-25.08 434.98,-25.08 434.98,-31.08 428.98,-37.08 422.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="291.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">héllo IN UTF&#45;8</text>
+<text xml:space="preserve" text-anchor="middle" x="291.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 bytes, 5 characters, second char is e&#45;acute</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M203.1,-79.7C219.21,-68.73 239.9,-54.63 257.21,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="258.61,-45.28 263.65,-38.46 255.46,-40.65 258.61,-45.28"/>
+<text xml:space="preserve" text-anchor="middle" x="282.44" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;len counts bytes</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M673.6,-117.41C673.6,-117.41 465.25,-117.41 465.25,-117.41 459.25,-117.41 453.25,-111.41 453.25,-105.41 453.25,-105.41 453.25,-92.33 453.25,-92.33 453.25,-86.33 459.25,-80.33 465.25,-80.33 465.25,-80.33 673.6,-80.33 673.6,-80.33 679.6,-80.33 685.6,-86.33 685.6,-92.33 685.6,-92.33 685.6,-105.41 685.6,-105.41 685.6,-111.41 679.6,-117.41 673.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="569.42" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A SLICE ON THE STACK</text>
+<text xml:space="preserve" text-anchor="middle" x="569.42" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pointer and length only, no capacity</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M666.47,-37.08C666.47,-37.08 472.37,-37.08 472.37,-37.08 466.37,-37.08 460.37,-31.08 460.37,-25.08 460.37,-25.08 460.37,-12 460.37,-12 460.37,-6 466.37,0 472.37,0 472.37,0 666.47,0 666.47,0 672.47,0 678.47,-6 678.47,-12 678.47,-12 678.47,-25.08 678.47,-25.08 678.47,-31.08 672.47,-37.08 666.47,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="569.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BORROWED DATA</text>
+<text xml:space="preserve" text-anchor="middle" x="569.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">static text or a Strings heap bytes</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M569.42,-79.7C569.42,-70.01 569.42,-57.89 569.42,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="572.23,-47.12 569.43,-39.12 566.63,-47.12 572.23,-47.12"/>
+</g>
+</g>
+</svg>

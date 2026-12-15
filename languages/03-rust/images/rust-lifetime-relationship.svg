@@ -1,0 +1,37 @@
+<svg role="img" width="636pt" height="153pt"
+ viewBox="0.00 0.00 636.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>The lifetime relationship in the longest example: the shared lifetime a is the intersection of the two input scopes, so the returned reference ends when the shorter input s2 ends and using it afterwards is rejected with error E0597, while a static reference spans the whole program and the annotation describes the relationship without changing how long anything lives.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 618.23,-135.41 618.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M171.6,-117.41C171.6,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 171.6,-80.33 171.6,-80.33 177.6,-80.33 183.6,-86.33 183.6,-92.33 183.6,-92.33 183.6,-105.41 183.6,-105.41 183.6,-111.41 177.6,-117.41 171.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="91.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">s1 LIVES LONG</text>
+<text xml:space="preserve" text-anchor="middle" x="91.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">outer scope, the long string</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M270.73,-37.08C270.73,-37.08 120.88,-37.08 120.88,-37.08 114.88,-37.08 108.88,-31.08 108.88,-25.08 108.88,-25.08 108.88,-12 108.88,-12 108.88,-6 114.88,0 120.88,0 120.88,0 270.73,0 270.73,0 276.73,0 282.73,-6 282.73,-12 282.73,-12 282.73,-25.08 282.73,-25.08 282.73,-31.08 276.73,-37.08 270.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="195.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RESULT OF LONGEST</text>
+<text xml:space="preserve" text-anchor="middle" x="195.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">valid only to the end of s2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.92,-79.7C130.36,-68.83 148.87,-54.89 164.44,-43.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="165.9,-45.57 170.6,-38.52 162.53,-41.1 165.9,-45.57"/>
+<text xml:space="preserve" text-anchor="middle" x="197.28" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;input x with label a</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M380.6,-117.41C380.6,-117.41 221,-117.41 221,-117.41 215,-117.41 209,-111.41 209,-105.41 209,-105.41 209,-92.33 209,-92.33 209,-86.33 215,-80.33 221,-80.33 221,-80.33 380.6,-80.33 380.6,-80.33 386.6,-80.33 392.6,-86.33 392.6,-92.33 392.6,-92.33 392.6,-105.41 392.6,-105.41 392.6,-111.41 386.6,-117.41 380.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="300.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">s2 LIVES SHORT</text>
+<text xml:space="preserve" text-anchor="middle" x="300.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">inner block, the short string</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M282.5,-80.01C273.32,-71.44 261.84,-61.28 250.8,-53.08 245.91,-49.45 240.62,-45.85 235.31,-42.42"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="237.12,-40.25 228.85,-38.36 234.13,-44.99 237.12,-40.25"/>
+<text xml:space="preserve" text-anchor="middle" x="311.02" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;input y with label a</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M588.23,-117.41C588.23,-117.41 429.38,-117.41 429.38,-117.41 423.38,-117.41 417.38,-111.41 417.38,-105.41 417.38,-105.41 417.38,-92.33 417.38,-92.33 417.38,-86.33 423.38,-80.33 429.38,-80.33 429.38,-80.33 588.23,-80.33 588.23,-80.33 594.23,-80.33 600.23,-86.33 600.23,-92.33 600.23,-92.33 600.23,-105.41 600.23,-105.41 600.23,-111.41 594.23,-117.41 588.23,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="508.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STATIC REFERENCE</text>
+<text xml:space="preserve" text-anchor="middle" x="508.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">valid for the whole program</text>
+</g>
+</g>
+</svg>
