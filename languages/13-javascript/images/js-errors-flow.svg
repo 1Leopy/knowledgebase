@@ -1,0 +1,52 @@
+<svg role="img" width="825pt" height="135pt"
+ viewBox="0.00 0.00 825.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>One try catch finally flow where a throw skips to catch, finally always runs on the way out, and a return or throw inside finally replaces the original outcome.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 807.15,-117.08 807.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M128.1,-68.08C128.1,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 128.1,-31 128.1,-31 134.1,-31 140.1,-37 140.1,-43 140.1,-43 140.1,-56.08 140.1,-56.08 140.1,-62.08 134.1,-68.08 128.1,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="70.05" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TRY</text>
+<text xml:space="preserve" text-anchor="middle" x="70.05" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">code that may throw</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M317.45,-97.08C317.45,-97.08 184.1,-97.08 184.1,-97.08 178.1,-97.08 172.1,-91.08 172.1,-85.08 172.1,-85.08 172.1,-72 172.1,-72 172.1,-66 178.1,-60 184.1,-60 184.1,-60 317.45,-60 317.45,-60 323.45,-60 329.45,-66 329.45,-72 329.45,-72 329.45,-85.08 329.45,-85.08 329.45,-91.08 323.45,-97.08 317.45,-97.08"/>
+<text xml:space="preserve" text-anchor="middle" x="250.77" y="-79.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CATCH</text>
+<text xml:space="preserve" text-anchor="middle" x="250.77" y="-66.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">only if something threw</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.66,-60.84C147.76,-61.99 155.03,-63.17 162.29,-64.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.62,-67.07 169.96,-65.59 162.52,-61.54 161.62,-67.07"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M530.05,-68.08C530.05,-68.08 373.45,-68.08 373.45,-68.08 367.45,-68.08 361.45,-62.08 361.45,-56.08 361.45,-56.08 361.45,-43 361.45,-43 361.45,-37 367.45,-31 373.45,-31 373.45,-31 530.05,-31 530.05,-31 536.05,-31 542.05,-37 542.05,-43 542.05,-43 542.05,-56.08 542.05,-56.08 542.05,-62.08 536.05,-68.08 530.05,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="451.75" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FINALLY</text>
+<text xml:space="preserve" text-anchor="middle" x="451.75" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">always runs on the way out</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M140.63,-47.98C151.17,-47.8 161.92,-47.64 172.1,-47.54 242.03,-46.85 259.52,-46.96 329.45,-47.54 336.63,-47.6 344.05,-47.68 351.52,-47.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="351.44,-50.57 359.48,-47.87 351.52,-44.97 351.44,-50.57"/>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M329.84,-67.16C337.04,-66.11 344.39,-65.04 351.74,-63.97"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="352.03,-66.76 359.54,-62.83 351.22,-61.22 352.03,-66.76"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M762.9,-99.08C762.9,-99.08 600.3,-99.08 600.3,-99.08 594.3,-99.08 588.3,-93.08 588.3,-87.08 588.3,-87.08 588.3,-74 588.3,-74 588.3,-68 594.3,-62 600.3,-62 600.3,-62 762.9,-62 762.9,-62 768.9,-62 774.9,-68 774.9,-74 774.9,-74 774.9,-87.08 774.9,-87.08 774.9,-93.08 768.9,-99.08 762.9,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="681.6" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">return or throw IN finally</text>
+<text xml:space="preserve" text-anchor="middle" x="681.6" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REPLACES the try outcome</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M542.48,-61.75C554.38,-63.37 566.66,-65.04 578.76,-66.68"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="578.16,-69.43 586.46,-67.73 578.91,-63.88 578.16,-69.43"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M777.15,-37.08C777.15,-37.08 586.05,-37.08 586.05,-37.08 580.05,-37.08 574.05,-31.08 574.05,-25.08 574.05,-25.08 574.05,-12 574.05,-12 574.05,-6 580.05,0 586.05,0 586.05,0 777.15,0 777.15,0 783.15,0 789.15,-6 789.15,-12 789.15,-12 789.15,-25.08 789.15,-25.08 789.15,-31.08 783.15,-37.08 777.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="681.6" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no finally return or throw</text>
+<text xml:space="preserve" text-anchor="middle" x="681.6" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">original result or throw continues</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M542.48,-37.33C549.66,-36.36 556.97,-35.36 564.3,-34.36"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="564.53,-37.16 572.08,-33.3 563.77,-31.61 564.53,-37.16"/>
+</g>
+</g>
+</svg>

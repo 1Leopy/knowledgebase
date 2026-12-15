@@ -1,0 +1,39 @@
+<svg role="img" width="614pt" height="163pt"
+ viewBox="0.00 0.00 614.00 163.00" xmlns="http://www.w3.org/2000/svg">
+<title>A Map holding number 1 and string 1 as two keys in insertion order beside a Set that drops the duplicate 1 keeping first order, while WeakMap and WeakSet keys must be objects.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 144.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-144.58 596.45,-144.58 596.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M238.35,-50.58C238.35,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 238.35,0 238.35,0 244.35,0 250.35,-6 250.35,-12 250.35,-12 250.35,-38.58 250.35,-38.58 250.35,-44.58 244.35,-50.58 238.35,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="125.18" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAP</text>
+<text xml:space="preserve" text-anchor="middle" x="125.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">key 1 gives num, key 1 as text gives str</text>
+<text xml:space="preserve" text-anchor="middle" x="125.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">insertion order kept</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M540.58,-50.58C540.58,-50.58 382.48,-50.58 382.48,-50.58 376.48,-50.58 370.48,-44.58 370.48,-38.58 370.48,-38.58 370.48,-12 370.48,-12 370.48,-6 376.48,0 382.48,0 382.48,0 540.58,0 540.58,0 546.58,0 552.58,-6 552.58,-12 552.58,-12 552.58,-38.58 552.58,-38.58 552.58,-44.58 546.58,-50.58 540.58,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="461.53" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PLAIN OBJECT KEYS</text>
+<text xml:space="preserve" text-anchor="middle" x="461.53" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">number 1 and text 1 collide</text>
+<text xml:space="preserve" text-anchor="middle" x="461.53" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">keys are strings or symbols</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M250.67,-25.29C286.98,-25.29 326.16,-25.29 360.72,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="360.36,-28.09 368.36,-25.29 360.36,-22.49 360.36,-28.09"/>
+<text xml:space="preserve" text-anchor="middle" x="297.48" y="-26.09" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;the contrast</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M202.35,-119.83C202.35,-119.83 48,-119.83 48,-119.83 42,-119.83 36,-113.83 36,-107.83 36,-107.83 36,-94.75 36,-94.75 36,-88.75 42,-82.75 48,-82.75 48,-82.75 202.35,-82.75 202.35,-82.75 208.35,-82.75 214.35,-88.75 214.35,-94.75 214.35,-94.75 214.35,-107.83 214.35,-107.83 214.35,-113.83 208.35,-119.83 202.35,-119.83"/>
+<text xml:space="preserve" text-anchor="middle" x="125.18" y="-102.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SET of 1, 1, 2, text 2</text>
+<text xml:space="preserve" text-anchor="middle" x="125.18" y="-88.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deduplicated to 1, 2, text 2</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M566.45,-126.58C566.45,-126.58 356.6,-126.58 356.6,-126.58 350.6,-126.58 344.6,-120.58 344.6,-114.58 344.6,-114.58 344.6,-88 344.6,-88 344.6,-82 350.6,-76 356.6,-76 356.6,-76 566.45,-76 566.45,-76 572.45,-76 578.45,-82 578.45,-88 578.45,-88 578.45,-114.58 578.45,-114.58 578.45,-120.58 572.45,-126.58 566.45,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="461.53" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WEAKMAP KEY MUST BE OBJECT</text>
+<text xml:space="preserve" text-anchor="middle" x="461.53" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">string key throws TypeError</text>
+<text xml:space="preserve" text-anchor="middle" x="461.53" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">entry can vanish with its key</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M214.9,-101.29C251.52,-101.29 294.65,-101.29 334.46,-101.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="334.45,-104.09 342.45,-101.29 334.45,-98.49 334.45,-104.09"/>
+</g>
+</g>
+</svg>

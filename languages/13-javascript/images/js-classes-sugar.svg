@@ -1,0 +1,47 @@
+<svg role="img" width="881pt" height="73pt"
+ viewBox="0.00 0.00 881.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>A Square instance chain running instance then Square prototype then Rectangle prototype then Object prototype then null, showing classes build the same prototype chain by hand with named syntax.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 863.15,-55.08 863.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M126.6,-37.08C126.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 126.6,0 126.6,0 132.6,0 138.6,-6 138.6,-12 138.6,-12 138.6,-25.08 138.6,-25.08 138.6,-31.08 132.6,-37.08 126.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="69.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sq = new Square(5)</text>
+<text xml:space="preserve" text-anchor="middle" x="69.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">area() reads 25</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M314.7,-37.08C314.7,-37.08 183.6,-37.08 183.6,-37.08 177.6,-37.08 171.6,-31.08 171.6,-25.08 171.6,-25.08 171.6,-12 171.6,-12 171.6,-6 177.6,0 183.6,0 183.6,0 314.7,0 314.7,0 320.7,0 326.7,-6 326.7,-12 326.7,-12 326.7,-25.08 326.7,-25.08 326.7,-31.08 320.7,-37.08 314.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="249.15" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Square.prototype</text>
+<text xml:space="preserve" text-anchor="middle" x="249.15" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">own: describe override</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M139.06,-18.54C146.42,-18.54 153.96,-18.54 161.49,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="161.48,-21.34 169.48,-18.54 161.48,-15.74 161.48,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M594.8,-37.08C594.8,-37.08 462.95,-37.08 462.95,-37.08 456.95,-37.08 450.95,-31.08 450.95,-25.08 450.95,-25.08 450.95,-12 450.95,-12 450.95,-6 456.95,0 462.95,0 462.95,0 594.8,0 594.8,0 600.8,0 606.8,-6 606.8,-12 606.8,-12 606.8,-25.08 606.8,-25.08 606.8,-31.08 600.8,-37.08 594.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="528.87" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Rectangle.prototype</text>
+<text xml:space="preserve" text-anchor="middle" x="528.87" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">own: area, width getter</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M327.14,-18.54C362.66,-18.54 404.97,-18.54 441.56,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="441.22,-21.34 449.22,-18.54 441.22,-15.74 441.22,-21.34"/>
+<text xml:space="preserve" text-anchor="middle" x="388.82" y="-19.34" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;extends links here</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M746.15,-36.54C746.15,-36.54 651.8,-36.54 651.8,-36.54 645.8,-36.54 639.8,-30.54 639.8,-24.54 639.8,-24.54 639.8,-12.54 639.8,-12.54 639.8,-6.54 645.8,-0.54 651.8,-0.54 651.8,-0.54 746.15,-0.54 746.15,-0.54 752.15,-0.54 758.15,-6.54 758.15,-12.54 758.15,-12.54 758.15,-24.54 758.15,-24.54 758.15,-30.54 752.15,-36.54 746.15,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="698.97" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Object.prototype</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M607.04,-18.54C614.68,-18.54 622.41,-18.54 629.95,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="629.88,-21.34 637.88,-18.54 629.88,-15.74 629.88,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M833.15,-36.54C833.15,-36.54 803.15,-36.54 803.15,-36.54 797.15,-36.54 791.15,-30.54 791.15,-24.54 791.15,-24.54 791.15,-12.54 791.15,-12.54 791.15,-6.54 797.15,-0.54 803.15,-0.54 803.15,-0.54 833.15,-0.54 833.15,-0.54 839.15,-0.54 845.15,-6.54 845.15,-12.54 845.15,-12.54 845.15,-24.54 845.15,-24.54 845.15,-30.54 839.15,-36.54 833.15,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="818.15" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">null</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M758.56,-18.54C766.27,-18.54 773.98,-18.54 781.16,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="781.05,-21.34 789.05,-18.54 781.05,-15.74 781.05,-21.34"/>
+</g>
+</g>
+</svg>

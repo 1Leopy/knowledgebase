@@ -1,0 +1,50 @@
+<svg role="img" width="720pt" height="225pt"
+ viewBox="0.00 0.00 720.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two kept environments side by side: three closures from a var loop share one binding and all read 3, while three closures from a let loop each keep their own binding reading 0, 1 and 2.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.83 701.8,-206.83 701.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M188.1,-119.83C188.1,-119.83 12,-119.83 12,-119.83 6,-119.83 0,-113.83 0,-107.83 0,-107.83 0,-94.75 0,-94.75 0,-88.75 6,-82.75 12,-82.75 12,-82.75 188.1,-82.75 188.1,-82.75 194.1,-82.75 200.1,-88.75 200.1,-94.75 200.1,-94.75 200.1,-107.83 200.1,-107.83 200.1,-113.83 194.1,-119.83 188.1,-119.83"/>
+<text xml:space="preserve" text-anchor="middle" x="100.05" y="-102.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">OUTER CALL</text>
+<text xml:space="preserve" text-anchor="middle" x="100.05" y="-88.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">environment holds secret = 42</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M465.2,-188.83C465.2,-188.83 244.1,-188.83 244.1,-188.83 238.1,-188.83 232.1,-182.83 232.1,-176.83 232.1,-176.83 232.1,-163.75 232.1,-163.75 232.1,-157.75 238.1,-151.75 244.1,-151.75 244.1,-151.75 465.2,-151.75 465.2,-151.75 471.2,-151.75 477.2,-157.75 477.2,-163.75 477.2,-163.75 477.2,-176.83 477.2,-176.83 477.2,-182.83 471.2,-188.83 465.2,-188.83"/>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-171.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RETURNED FUNCTION</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-157.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">keeps a reference to that environment</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.59,-120.46C186.74,-126.62 210.39,-133.37 232.1,-139.29 243.65,-142.44 255.85,-145.66 267.88,-148.79"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="267.13,-151.48 275.57,-150.78 268.53,-146.06 267.13,-151.48"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M430.32,-126.58C430.32,-126.58 278.97,-126.58 278.97,-126.58 272.97,-126.58 266.97,-120.58 266.97,-114.58 266.97,-114.58 266.97,-88 266.97,-88 266.97,-82 272.97,-76 278.97,-76 278.97,-76 430.32,-76 430.32,-76 436.32,-76 442.32,-82 442.32,-88 442.32,-88 442.32,-114.58 442.32,-114.58 442.32,-120.58 436.32,-126.58 430.32,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">var LOOP 3 TIMES</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE binding, final value 3</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">all closures print 3</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M200.52,-101.29C219.18,-101.29 238.66,-101.29 257.23,-101.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="257.04,-104.09 265.04,-101.29 257.04,-98.49 257.04,-104.09"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M423.2,-50.58C423.2,-50.58 286.1,-50.58 286.1,-50.58 280.1,-50.58 274.1,-44.58 274.1,-38.58 274.1,-38.58 274.1,-12 274.1,-12 274.1,-6 280.1,0 286.1,0 286.1,0 423.2,0 423.2,0 429.2,0 435.2,-6 435.2,-12 435.2,-12 435.2,-38.58 435.2,-38.58 435.2,-44.58 429.2,-50.58 423.2,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">let LOOP 3 TIMES</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THREE bindings 0, 1, 2</text>
+<text xml:space="preserve" text-anchor="middle" x="354.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">closures print 0, 1, 2</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M164.79,-82.11C195.11,-72.99 231.87,-61.93 264.87,-52"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="265.31,-54.79 272.17,-49.81 263.7,-49.43 265.31,-54.79"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M671.8,-188.83C671.8,-188.83 521.2,-188.83 521.2,-188.83 515.2,-188.83 509.2,-182.83 509.2,-176.83 509.2,-176.83 509.2,-163.75 509.2,-163.75 509.2,-157.75 515.2,-151.75 521.2,-151.75 521.2,-151.75 671.8,-151.75 671.8,-151.75 677.8,-151.75 683.8,-157.75 683.8,-163.75 683.8,-163.75 683.8,-176.83 683.8,-176.83 683.8,-182.83 677.8,-188.83 671.8,-188.83"/>
+<text xml:space="preserve" text-anchor="middle" x="596.5" y="-171.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALLING IT LATER</text>
+<text xml:space="preserve" text-anchor="middle" x="596.5" y="-157.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reads secret and gives 42</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M477.68,-170.29C485.01,-170.29 492.32,-170.29 499.51,-170.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="499.04,-173.09 507.04,-170.29 499.04,-167.49 499.04,-173.09"/>
+</g>
+</g>
+</svg>

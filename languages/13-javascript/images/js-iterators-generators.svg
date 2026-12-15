@@ -1,0 +1,40 @@
+<svg role="img" width="902pt" height="87pt"
+ viewBox="0.00 0.00 902.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>A generator trace where creating it runs no body, the first next call runs to the first yield, later next calls resume after each yield, and a return value arrives with done true.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 884.4,-68.58 884.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M164.1,-43.83C164.1,-43.83 12,-43.83 12,-43.83 6,-43.83 0,-37.83 0,-31.83 0,-31.83 0,-18.75 0,-18.75 0,-12.75 6,-6.75 12,-6.75 12,-6.75 164.1,-6.75 164.1,-6.75 170.1,-6.75 176.1,-12.75 176.1,-18.75 176.1,-18.75 176.1,-31.83 176.1,-31.83 176.1,-37.83 170.1,-43.83 164.1,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="88.05" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">call the generator function</text>
+<text xml:space="preserve" text-anchor="middle" x="88.05" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NO body code runs yet</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M399.95,-43.83C399.95,-43.83 220.1,-43.83 220.1,-43.83 214.1,-43.83 208.1,-37.83 208.1,-31.83 208.1,-31.83 208.1,-18.75 208.1,-18.75 208.1,-12.75 214.1,-6.75 220.1,-6.75 220.1,-6.75 399.95,-6.75 399.95,-6.75 405.95,-6.75 411.95,-12.75 411.95,-18.75 411.95,-18.75 411.95,-31.83 411.95,-31.83 411.95,-37.83 405.95,-43.83 399.95,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="310.02" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">first next()</text>
+<text xml:space="preserve" text-anchor="middle" x="310.02" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">body runs to yield 1, suspends</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M176.62,-25.29C183.78,-25.29 191.08,-25.29 198.37,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="198.09,-28.09 206.09,-25.29 198.09,-22.49 198.09,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M615.55,-43.83C615.55,-43.83 455.95,-43.83 455.95,-43.83 449.95,-43.83 443.95,-37.83 443.95,-31.83 443.95,-31.83 443.95,-18.75 443.95,-18.75 443.95,-12.75 449.95,-6.75 455.95,-6.75 455.95,-6.75 615.55,-6.75 615.55,-6.75 621.55,-6.75 627.55,-12.75 627.55,-18.75 627.55,-18.75 627.55,-31.83 627.55,-31.83 627.55,-37.83 621.55,-43.83 615.55,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="535.75" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">second next()</text>
+<text xml:space="preserve" text-anchor="middle" x="535.75" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">resumes after yield, gives 2</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M412.41,-25.29C419.73,-25.29 427.11,-25.29 434.42,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="434.12,-28.09 442.12,-25.29 434.12,-22.49 434.12,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M854.4,-50.58C854.4,-50.58 671.55,-50.58 671.55,-50.58 665.55,-50.58 659.55,-44.58 659.55,-38.58 659.55,-38.58 659.55,-12 659.55,-12 659.55,-6 665.55,0 671.55,0 671.55,0 854.4,0 854.4,0 860.4,0 866.4,-6 866.4,-12 866.4,-12 866.4,-38.58 866.4,-38.58 866.4,-44.58 860.4,-50.58 854.4,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="762.97" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">third next()</text>
+<text xml:space="preserve" text-anchor="middle" x="762.97" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">return 99 arrives with done true</text>
+<text xml:space="preserve" text-anchor="middle" x="762.97" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">for&#45;of ignores the 99</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M628.03,-25.29C635.23,-25.29 642.56,-25.29 649.88,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="649.62,-28.09 657.62,-25.29 649.62,-22.49 649.62,-28.09"/>
+</g>
+</g>
+</svg>

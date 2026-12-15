@@ -1,0 +1,38 @@
+<svg role="img" width="766pt" height="121pt"
+ viewBox="0.00 0.00 766.00 121.00" xmlns="http://www.w3.org/2000/svg">
+<title>The event loop queues in puzzle 1 where synchronous lines print 1 start and 2 end, the drained microtask queue prints 3 promise, and only then does the timer queue print 4 timeout.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 102.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-102.83 748.3,-102.83 748.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M160.35,-37.08C160.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 160.35,0 160.35,0 166.35,0 172.35,-6 172.35,-12 172.35,-12 172.35,-25.08 172.35,-25.08 172.35,-31.08 166.35,-37.08 160.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="86.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALL STACK (sync code)</text>
+<text xml:space="preserve" text-anchor="middle" x="86.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 start, then 2 end</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M411.95,-84.83C411.95,-84.83 287.6,-84.83 287.6,-84.83 281.6,-84.83 275.6,-78.83 275.6,-72.83 275.6,-72.83 275.6,-46.25 275.6,-46.25 275.6,-40.25 281.6,-34.25 287.6,-34.25 287.6,-34.25 411.95,-34.25 411.95,-34.25 417.95,-34.25 423.95,-40.25 423.95,-46.25 423.95,-46.25 423.95,-72.83 423.95,-72.83 423.95,-78.83 417.95,-84.83 411.95,-84.83"/>
+<text xml:space="preserve" text-anchor="middle" x="349.77" y="-67.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MICROTASK QUEUE</text>
+<text xml:space="preserve" text-anchor="middle" x="349.77" y="-53.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">drains completely</text>
+<text xml:space="preserve" text-anchor="middle" x="349.77" y="-40.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 promise</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M172.83,-31.96C202.81,-36.66 236.4,-41.93 266.13,-46.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="265.39,-49.3 273.72,-47.78 266.25,-43.77 265.39,-49.3"/>
+<text xml:space="preserve" text-anchor="middle" x="223.97" y="-45.91" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;stack empties</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M718.3,-37.08C718.3,-37.08 536.2,-37.08 536.2,-37.08 530.2,-37.08 524.2,-31.08 524.2,-25.08 524.2,-25.08 524.2,-12 524.2,-12 524.2,-6 530.2,0 536.2,0 536.2,0 718.3,0 718.3,0 724.3,0 730.3,-6 730.3,-12 730.3,-12 730.3,-25.08 730.3,-25.08 730.3,-31.08 724.3,-37.08 718.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="627.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TIMER QUEUE (macrotask)</text>
+<text xml:space="preserve" text-anchor="middle" x="627.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 timeout, only after microtasks</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M424.6,-48.55C452.18,-44.45 484.17,-39.69 514.42,-35.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="514.75,-37.97 522.25,-34.02 513.92,-32.43 514.75,-37.97"/>
+<text xml:space="preserve" text-anchor="middle" x="474.07" y="-45.91" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;queue empty</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M523.62,-13.54C491.69,-12.21 456.37,-10.95 423.95,-10.29 358.03,-8.95 341.52,-8.85 275.6,-10.29 245.19,-10.96 212.04,-12.22 182.14,-13.57"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.35,-10.76 174.49,-13.92 182.61,-16.35 182.35,-10.76"/>
+<text xml:space="preserve" text-anchor="middle" x="349.77" y="-11.09" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;next callback pushed</text>
+</g>
+</g>
+</svg>

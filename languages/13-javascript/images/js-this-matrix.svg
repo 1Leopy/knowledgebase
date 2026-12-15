@@ -1,0 +1,50 @@
+<svg role="img" width="1249pt" height="73pt"
+ viewBox="0.00 0.00 1249.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The this rules as a matrix: a method call takes the object before the dot, a plain strict call gets undefined so extracting a method loses its base, call and bind name the base, new builds it, and an arrow inherits it from where it was written.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1231,-55.08 1231,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M93.6,-37.08C93.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 93.6,0 93.6,0 99.6,0 105.6,-6 105.6,-12 105.6,-12 105.6,-25.08 105.6,-25.08 105.6,-31.08 99.6,-37.08 93.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="52.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">person.greet()</text>
+<text xml:space="preserve" text-anchor="middle" x="52.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">this is person</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M513.95,-37.08C513.95,-37.08 284.6,-37.08 284.6,-37.08 278.6,-37.08 272.6,-31.08 272.6,-25.08 272.6,-25.08 272.6,-12 272.6,-12 272.6,-6 278.6,0 284.6,0 284.6,0 513.95,0 513.95,0 519.95,0 525.95,-6 525.95,-12 525.95,-12 525.95,-25.08 525.95,-25.08 525.95,-31.08 519.95,-37.08 513.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="399.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">extracted() in strict code</text>
+<text xml:space="preserve" text-anchor="middle" x="399.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">this is undefined, reading .name throws</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M106.12,-18.54C147.66,-18.54 207.69,-18.54 262.53,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="262.48,-21.34 270.48,-18.54 262.48,-15.74 262.48,-21.34"/>
+<text xml:space="preserve" text-anchor="middle" x="189.1" y="-19.34" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;extraction changes the rule</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M800.05,-37.08C800.05,-37.08 644.2,-37.08 644.2,-37.08 638.2,-37.08 632.2,-31.08 632.2,-25.08 632.2,-25.08 632.2,-12 632.2,-12 632.2,-6 638.2,0 644.2,0 644.2,0 800.05,0 800.05,0 806.05,0 812.05,-6 812.05,-12 812.05,-12 812.05,-25.08 812.05,-25.08 812.05,-31.08 806.05,-37.08 800.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="722.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fn.call(obj), fn.bind(obj)</text>
+<text xml:space="preserve" text-anchor="middle" x="722.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">this is the object you name</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M526.16,-18.54C558.14,-18.54 592.04,-18.54 622.45,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="622.26,-21.34 630.26,-18.54 622.26,-15.74 622.26,-21.34"/>
+<text xml:space="preserve" text-anchor="middle" x="579.07" y="-19.34" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;naming fixes it</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M985.15,-37.08C985.15,-37.08 857.05,-37.08 857.05,-37.08 851.05,-37.08 845.05,-31.08 845.05,-25.08 845.05,-25.08 845.05,-12 845.05,-12 845.05,-6 851.05,0 857.05,0 857.05,0 985.15,0 985.15,0 991.15,0 997.15,-6 997.15,-12 997.15,-12 997.15,-25.08 997.15,-25.08 997.15,-31.08 991.15,-37.08 985.15,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="921.1" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">new Maker(name)</text>
+<text xml:space="preserve" text-anchor="middle" x="921.1" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">this is the fresh object</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M812.68,-18.54C820.18,-18.54 827.75,-18.54 835.22,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="835.09,-21.34 843.09,-18.54 835.09,-15.74 835.09,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M1201,-37.08C1201,-37.08 1042.15,-37.08 1042.15,-37.08 1036.15,-37.08 1030.15,-31.08 1030.15,-25.08 1030.15,-25.08 1030.15,-12 1030.15,-12 1030.15,-6 1036.15,0 1042.15,0 1042.15,0 1201,0 1201,0 1207,0 1213,-6 1213,-12 1213,-12 1213,-25.08 1213,-25.08 1213,-31.08 1207,-37.08 1201,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1121.57" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">() =&gt; this.name in a method</text>
+<text xml:space="preserve" text-anchor="middle" x="1121.57" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">this is the enclosing this</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M997.7,-18.54C1005.02,-18.54 1012.52,-18.54 1020.03,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1020.02,-21.34 1028.02,-18.54 1020.02,-15.74 1020.02,-21.34"/>
+</g>
+</g>
+</svg>
