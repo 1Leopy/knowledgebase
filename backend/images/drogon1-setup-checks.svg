@@ -1,0 +1,48 @@
+<svg role="img" width="1416pt" height="73pt"
+ viewBox="0.00 0.00 1416.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The four setup checks in order: compiler and CMake recorded, editor and curl checked, a Drogon package found with the project built and run, Docker and its PostgreSQL image checked, so the count of checked groups goes 0 to 4 and lesson 002 can build on a ready folder.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1398.5,-55.08 1398.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M141.6,-37.08C141.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 141.6,0 141.6,0 147.6,0 153.6,-6 153.6,-12 153.6,-12 153.6,-25.08 153.6,-25.08 153.6,-31.08 147.6,-37.08 141.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="76.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 of 4 groups checked</text>
+<text xml:space="preserve" text-anchor="middle" x="76.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nothing recorded yet</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M489.2,-37.08C489.2,-37.08 197.6,-37.08 197.6,-37.08 191.6,-37.08 185.6,-31.08 185.6,-25.08 185.6,-25.08 185.6,-12 185.6,-12 185.6,-6 191.6,0 197.6,0 197.6,0 489.2,0 489.2,0 495.2,0 501.2,-6 501.2,-12 501.2,-12 501.2,-25.08 501.2,-25.08 501.2,-31.08 495.2,-37.08 489.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="343.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 of 4: toolchain</text>
+<text xml:space="preserve" text-anchor="middle" x="343.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">g++ or clang++ and cmake printed, lines recorded</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M153.98,-18.54C160.96,-18.54 168.19,-18.54 175.58,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="175.5,-21.34 183.5,-18.54 175.5,-15.74 175.5,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M746.05,-37.08C746.05,-37.08 545.2,-37.08 545.2,-37.08 539.2,-37.08 533.2,-31.08 533.2,-25.08 533.2,-25.08 533.2,-12 533.2,-12 533.2,-6 539.2,0 545.2,0 545.2,0 746.05,0 746.05,0 752.05,0 758.05,-6 758.05,-12 758.05,-12 758.05,-25.08 758.05,-25.08 758.05,-31.08 752.05,-37.08 746.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="645.62" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 of 4: editor and curl</text>
+<text xml:space="preserve" text-anchor="middle" x="645.62" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">folder opens, curl &#45;&#45;version printed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M501.55,-18.54C508.93,-18.54 516.29,-18.54 523.55,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="523.19,-21.34 531.19,-18.54 523.19,-15.74 523.19,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1090.65,-37.08C1090.65,-37.08 802.05,-37.08 802.05,-37.08 796.05,-37.08 790.05,-31.08 790.05,-25.08 790.05,-25.08 790.05,-12 790.05,-12 790.05,-6 796.05,0 802.05,0 802.05,0 1090.65,0 1090.65,0 1096.65,0 1102.65,-6 1102.65,-12 1102.65,-12 1102.65,-25.08 1102.65,-25.08 1102.65,-31.08 1096.65,-37.08 1090.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="946.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 of 4: Drogon and project</text>
+<text xml:space="preserve" text-anchor="middle" x="946.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">package recorded, mama&#45;put&#45;api builds and runs</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M758.28,-18.54C765.45,-18.54 772.74,-18.54 780.08,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="779.89,-21.34 787.89,-18.54 779.89,-15.74 779.89,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1368.5,-37.08C1368.5,-37.08 1146.65,-37.08 1146.65,-37.08 1140.65,-37.08 1134.65,-31.08 1134.65,-25.08 1134.65,-25.08 1134.65,-12 1134.65,-12 1134.65,-6 1140.65,0 1146.65,0 1146.65,0 1368.5,0 1368.5,0 1374.5,0 1380.5,-6 1380.5,-12 1380.5,-12 1380.5,-25.08 1380.5,-25.08 1380.5,-31.08 1374.5,-37.08 1368.5,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1257.57" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">4 of 4: Docker and PostgreSQL image</text>
+<text xml:space="preserve" text-anchor="middle" x="1257.57" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a version printed inside the image</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1102.87,-18.54C1110.27,-18.54 1117.67,-18.54 1125,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1124.73,-21.34 1132.73,-18.54 1124.73,-15.74 1124.73,-21.34"/>
+</g>
+</g>
+</svg>

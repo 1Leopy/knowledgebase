@@ -1,0 +1,57 @@
+<svg role="img" width="1436pt" height="142pt"
+ viewBox="0.00 0.00 1436.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>The C++ web options as the subject index lists them: Drogon the most complete, Crow and cpp-httplib for embedding small things, oat-plus-plus documented first, Pistache for Linux REST, and Boost.Beast as primitives you build a framework on rather than a framework itself.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 1417.97,-124.16 1417.97,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M853.6,-106.16C853.6,-106.16 536.5,-106.16 536.5,-106.16 530.5,-106.16 524.5,-100.16 524.5,-94.16 524.5,-94.16 524.5,-81.08 524.5,-81.08 524.5,-75.08 530.5,-69.08 536.5,-69.08 536.5,-69.08 853.6,-69.08 853.6,-69.08 859.6,-69.08 865.6,-75.08 865.6,-81.08 865.6,-81.08 865.6,-94.16 865.6,-94.16 865.6,-100.16 859.6,-106.16 853.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="695.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Drogon</text>
+<text xml:space="preserve" text-anchor="middle" x="695.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">most complete: routing, ORM, WebSockets, coroutines</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M278.1,-37.08C278.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 278.1,0 278.1,0 284.1,0 290.1,-6 290.1,-12 290.1,-12 290.1,-25.08 290.1,-25.08 290.1,-31.08 284.1,-37.08 278.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="145.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Crow</text>
+<text xml:space="preserve" text-anchor="middle" x="145.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">header&#45;only, Flask&#45;like routing, for embedding</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M546.21,-68.47C469.94,-59.16 377.13,-47.85 300,-38.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="300.46,-35.67 292.18,-37.48 299.78,-41.23 300.46,-35.67"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M546.85,-37.08C546.85,-37.08 327.25,-37.08 327.25,-37.08 321.25,-37.08 315.25,-31.08 315.25,-25.08 315.25,-25.08 315.25,-12 315.25,-12 315.25,-6 321.25,0 327.25,0 327.25,0 546.85,0 546.85,0 552.85,0 558.85,-6 558.85,-12 558.85,-12 558.85,-25.08 558.85,-25.08 558.85,-31.08 552.85,-37.08 546.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="437.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">oat++</text>
+<text xml:space="preserve" text-anchor="middle" x="437.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">zero&#45;dependency, documentation first</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M625.23,-68.47C591.53,-59.71 550.95,-49.15 516.12,-40.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="516.84,-37.39 508.39,-38.09 515.43,-42.81 516.84,-37.39"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M793.97,-37.08C793.97,-37.08 596.12,-37.08 596.12,-37.08 590.12,-37.08 584.12,-31.08 584.12,-25.08 584.12,-25.08 584.12,-12 584.12,-12 584.12,-6 590.12,0 596.12,0 596.12,0 793.97,0 793.97,0 799.97,0 805.97,-6 805.97,-12 805.97,-12 805.97,-25.08 805.97,-25.08 805.97,-31.08 799.97,-37.08 793.97,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="695.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Pistache</text>
+<text xml:space="preserve" text-anchor="middle" x="695.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">modern C++ REST, Linux&#45;focused</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M695.05,-68.64C695.05,-61.88 695.05,-54.02 695.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="697.85,-47.08 695.05,-39.08 692.25,-47.08 697.85,-47.08"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1177.6,-37.08C1177.6,-37.08 842.5,-37.08 842.5,-37.08 836.5,-37.08 830.5,-31.08 830.5,-25.08 830.5,-25.08 830.5,-12 830.5,-12 830.5,-6 836.5,0 842.5,0 842.5,0 1177.6,0 1177.6,0 1183.6,0 1189.6,-6 1189.6,-12 1189.6,-12 1189.6,-25.08 1189.6,-25.08 1189.6,-31.08 1183.6,-37.08 1177.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1010.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Boost.Beast</text>
+<text xml:space="preserve" text-anchor="middle" x="1010.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not a framework: HTTP and WebSocket primitives on asio</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M780.29,-68.47C822.14,-59.56 872.67,-48.79 915.68,-39.64"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="916.02,-42.43 923.26,-38.02 914.85,-36.95 916.02,-42.43"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1387.97,-37.08C1387.97,-37.08 1226.12,-37.08 1226.12,-37.08 1220.12,-37.08 1214.12,-31.08 1214.12,-25.08 1214.12,-25.08 1214.12,-12 1214.12,-12 1214.12,-6 1220.12,0 1226.12,0 1226.12,0 1387.97,0 1387.97,0 1393.97,0 1399.97,-6 1399.97,-12 1399.97,-12 1399.97,-25.08 1399.97,-25.08 1399.97,-31.08 1393.97,-37.08 1387.97,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1307.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cpp&#45;httplib</text>
+<text xml:space="preserve" text-anchor="middle" x="1307.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">single header, blocking, tiny</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M866.12,-72.83C964.56,-64.16 1090.48,-51.83 1202.05,-37.08 1202.75,-36.99 1203.46,-36.89 1204.17,-36.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1204.46,-39.58 1212,-35.71 1203.69,-34.04 1204.46,-39.58"/>
+</g>
+</g>
+</svg>

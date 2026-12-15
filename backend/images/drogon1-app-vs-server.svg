@@ -1,0 +1,39 @@
+<svg role="img" width="616pt" height="142pt"
+ viewBox="0.00 0.00 616.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Building the app and starting the server are different statements: the filter and handler registration lines in main build what the app will do, and run alone starts listening, so everything before run can be read and checked without a port.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 598.35,-124.16 598.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M551.35,-106.16C551.35,-106.16 351.25,-106.16 351.25,-106.16 345.25,-106.16 339.25,-100.16 339.25,-94.16 339.25,-94.16 339.25,-81.08 339.25,-81.08 339.25,-75.08 345.25,-69.08 351.25,-69.08 351.25,-69.08 551.35,-69.08 551.35,-69.08 557.35,-69.08 563.35,-75.08 563.35,-81.08 563.35,-81.08 563.35,-94.16 563.35,-94.16 563.35,-100.16 557.35,-106.16 551.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="451.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">before run: 4 registration lines</text>
+<text xml:space="preserve" text-anchor="middle" x="451.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 filters, the / and /health handlers</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M289.35,-37.08C289.35,-37.08 23.25,-37.08 23.25,-37.08 17.25,-37.08 11.25,-31.08 11.25,-25.08 11.25,-25.08 11.25,-12 11.25,-12 11.25,-6 17.25,0 23.25,0 23.25,0 289.35,0 289.35,0 295.35,0 301.35,-6 301.35,-12 301.35,-12 301.35,-25.08 301.35,-25.08 301.35,-31.08 295.35,-37.08 289.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="156.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">app().run()</text>
+<text xml:space="preserve" text-anchor="middle" x="156.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the server starts listening here, and only here</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M371.47,-68.47C332.53,-59.61 285.55,-48.93 245.44,-39.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="246.09,-37.09 237.67,-38.04 244.85,-42.55 246.09,-37.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M568.35,-37.08C568.35,-37.08 338.25,-37.08 338.25,-37.08 332.25,-37.08 326.25,-31.08 326.25,-25.08 326.25,-25.08 326.25,-12 326.25,-12 326.25,-6 332.25,0 338.25,0 338.25,0 568.35,0 568.35,0 574.35,0 580.35,-6 580.35,-12 580.35,-12 580.35,-25.08 580.35,-25.08 580.35,-31.08 574.35,-37.08 568.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="453.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no run, no listener</text>
+<text xml:space="preserve" text-anchor="middle" x="453.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the built app is what later tests exercise</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M451.84,-68.64C452.04,-61.88 452.27,-54.02 452.49,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="455.28,-47.16 452.72,-39.08 449.68,-46.99 455.28,-47.16"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M300.6,-106.16C300.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 300.6,-69.08 300.6,-69.08 306.6,-69.08 312.6,-75.08 312.6,-81.08 312.6,-81.08 312.6,-94.16 312.6,-94.16 312.6,-100.16 306.6,-106.16 300.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="156.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the controller methods declare 6 more operations</text>
+<text xml:space="preserve" text-anchor="middle" x="156.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">registered by their macro list, counted in Routing</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M156.3,-68.64C156.3,-61.88 156.3,-54.02 156.3,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="159.1,-47.08 156.3,-39.08 153.5,-47.08 159.1,-47.08"/>
+</g>
+</g>
+</svg>

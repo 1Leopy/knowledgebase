@@ -1,0 +1,30 @@
+<svg role="img" width="682pt" height="73pt"
+ viewBox="0.00 0.00 682.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Illustrative arithmetic with numbers chosen to make the step visible and not measured anywhere: 100 time units split 95 waiting and 5 computing, halving the compute saves 2 and a half units, so speed claims about the language only ever touch the compute slice until the measurement says otherwise.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 664.3,-55.08 664.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M217.35,-37.08C217.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 217.35,0 217.35,0 223.35,0 229.35,-6 229.35,-12 229.35,-12 229.35,-25.08 229.35,-25.08 229.35,-31.08 223.35,-37.08 217.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="114.67" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">100 units, chosen for the arithmetic</text>
+<text xml:space="preserve" text-anchor="middle" x="114.67" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">95 waiting on I/O, 5 computing</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M390.2,-37.08C390.2,-37.08 273.35,-37.08 273.35,-37.08 267.35,-37.08 261.35,-31.08 261.35,-25.08 261.35,-25.08 261.35,-12 261.35,-12 261.35,-6 267.35,0 273.35,0 273.35,0 390.2,0 390.2,0 396.2,0 402.2,-6 402.2,-12 402.2,-12 402.2,-25.08 402.2,-25.08 402.2,-31.08 396.2,-37.08 390.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">halve the computing</text>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 divided by 2 is 2.5</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M229.84,-18.54C237.1,-18.54 244.32,-18.54 251.36,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="251.33,-21.34 259.33,-18.54 251.33,-15.74 251.33,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M634.3,-37.08C634.3,-37.08 446.2,-37.08 446.2,-37.08 440.2,-37.08 434.2,-31.08 434.2,-25.08 434.2,-25.08 434.2,-12 434.2,-12 434.2,-6 440.2,0 446.2,0 446.2,0 634.3,0 634.3,0 640.3,0 646.3,-6 646.3,-12 646.3,-12 646.3,-25.08 646.3,-25.08 646.3,-31.08 640.3,-37.08 634.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="540.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">new total: 100 minus 2.5 is 97.5</text>
+<text xml:space="preserve" text-anchor="middle" x="540.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2.5 units saved, in any language</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M402.68,-18.54C409.75,-18.54 417.06,-18.54 424.45,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="424.33,-21.34 432.33,-18.54 424.33,-15.74 424.33,-21.34"/>
+</g>
+</g>
+</svg>

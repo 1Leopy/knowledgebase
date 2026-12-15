@@ -1,0 +1,39 @@
+<svg role="img" width="1112pt" height="73pt"
+ viewBox="0.00 0.00 1112.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two guard outcomes and an order experiment: a DELETE without the staff key is refused by the guard with 401 and the endpoint never runs while the logger outside it still logs once, swapping the guard outside the logger loses that log line, and filters add no operations so the pin stays 8.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1094.4,-55.08 1094.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M293.85,-37.08C293.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 293.85,0 293.85,0 299.85,0 305.85,-6 305.85,-12 305.85,-12 305.85,-25.08 305.85,-25.08 305.85,-31.08 299.85,-37.08 293.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="152.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DELETE /menu/1, no key</text>
+<text xml:space="preserve" text-anchor="middle" x="152.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">guard answers 401, endpoint visits 0, dish stays</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M569.45,-37.08C569.45,-37.08 349.85,-37.08 349.85,-37.08 343.85,-37.08 337.85,-31.08 337.85,-25.08 337.85,-25.08 337.85,-12 337.85,-12 337.85,-6 343.85,0 349.85,0 349.85,0 569.45,0 569.45,0 575.45,0 581.45,-6 581.45,-12 581.45,-12 581.45,-25.08 581.45,-25.08 581.45,-31.08 575.45,-37.08 569.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="459.65" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DELETE /menu/1, with key</text>
+<text xml:space="preserve" text-anchor="middle" x="459.65" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">guard passes on, endpoint runs once</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M306.29,-18.54C313.61,-18.54 320.93,-18.54 328.19,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="327.83,-21.34 335.83,-18.54 327.83,-15.74 327.83,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M825.55,-37.08C825.55,-37.08 625.45,-37.08 625.45,-37.08 619.45,-37.08 613.45,-31.08 613.45,-25.08 613.45,-25.08 613.45,-12 613.45,-12 613.45,-6 619.45,0 625.45,0 625.45,0 825.55,0 825.55,0 831.55,0 837.55,-6 837.55,-12 837.55,-12 837.55,-25.08 837.55,-25.08 837.55,-31.08 831.55,-37.08 825.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="725.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">guard registered first</text>
+<text xml:space="preserve" text-anchor="middle" x="725.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the refusal is never logged: 0 lines</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M581.76,-18.54C589.1,-18.54 596.48,-18.54 603.81,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="603.55,-21.34 611.55,-18.54 603.55,-15.74 603.55,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1064.4,-37.08C1064.4,-37.08 881.55,-37.08 881.55,-37.08 875.55,-37.08 869.55,-31.08 869.55,-25.08 869.55,-25.08 869.55,-12 869.55,-12 869.55,-6 875.55,0 881.55,0 881.55,0 1064.4,0 1064.4,0 1070.4,0 1076.4,-6 1076.4,-12 1076.4,-12 1076.4,-25.08 1076.4,-25.08 1076.4,-31.08 1070.4,-37.08 1064.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="972.98" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 writes guarded, 5 reads open</text>
+<text xml:space="preserve" text-anchor="middle" x="972.98" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 operations added: pin stays 8</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M838.1,-18.54C845.32,-18.54 852.58,-18.54 859.8,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="859.39,-21.34 867.39,-18.54 859.39,-15.74 859.39,-21.34"/>
+</g>
+</g>
+</svg>

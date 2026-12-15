@@ -16,14 +16,14 @@ This subject builds **one production backend** from the first lesson to the last
 
 ### Getting set up
 - [[backend/frameworks/drogon/01-getting-set-up/000-introduction|000 — Introduction to Drogon]]: what Drogon is, why a fast C++ backend would choose it, and the planned route of this subject.
-- [[backend/frameworks/drogon/01-getting-set-up/001-installing-and-setting-up-drogon|001 — Installing and Setting Up Drogon]]: the language toolchain, an editor and curl, the `mama-put-api` project with Drogon, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
+- [[backend/frameworks/drogon/01-getting-set-up/001-installing-and-setting-up-drogon|001 — Installing and Setting Up Drogon]]: the language toolchain, an editor and curl, the `mama-put-api` project with Drogon, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend
 - [[backend/frameworks/drogon/02-the-core-backend/002-drogon|002 — Drogon and the C++ Landscape]]
 - [[backend/frameworks/drogon/02-the-core-backend/003-when-to-choose-cpp|003 — When to Choose C++]]
-- [[backend/frameworks/drogon/02-the-core-backend/004-routing|004 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes. *Coming soon.*
-- [[backend/frameworks/drogon/02-the-core-backend/005-middleware|005 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers. *Coming soon.*
-- [[backend/frameworks/drogon/02-the-core-backend/006-structuring-a-drogon-app|006 — Structuring a Drogon App]]: feature folders, routes, services and repositories, and the app versus the server. *Coming soon.*
+- [[backend/frameworks/drogon/02-the-core-backend/004-routing|004 — Routing]]: REST resources, methods, path parameters, query parameters, bodies, status codes and grouping routes.
+- [[backend/frameworks/drogon/02-the-core-backend/005-middleware|005 — Middleware]]: the chain, passing a request on, why order is behaviour, and the 404 and error handlers.
+- [[backend/frameworks/drogon/02-the-core-backend/006-structuring-a-drogon-app|006 — Structuring a Drogon App]]: feature folders, routes, services and repositories, and the app versus the server.
 - [[backend/frameworks/drogon/02-the-core-backend/007-wiring-dependencies|007 — Wiring Dependencies]]: building parts from their dependencies, a composition root, and a first test with a fake. *Coming soon.*
 - [[backend/frameworks/drogon/02-the-core-backend/008-validation-1|008 — Input Validation 1: Describing Good Input]]: describing good input, stripping unknown fields, coercing URL text, and one schema giving one type. *Coming soon.*
 - [[backend/frameworks/drogon/02-the-core-backend/009-validation-2|009 — Input Validation 2: Checking Every Request]]: one validation helper, a 400 that lists every problem, and the line between validation (400) and business rules (422). *Coming soon.*
