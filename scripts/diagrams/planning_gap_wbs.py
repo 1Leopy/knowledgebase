@@ -8,7 +8,10 @@ count the lesson quotes is asserted before anything is drawn: legs, children
 per leg, the eight-activity total and the twelve-box total for each tree, plus
 the same set of activities in both trees. Codes restart from 1 in each leg.
 Networks and trees are drawn with Graphviz (`dot`, which must be installed).
-Output: planning-and-scheduling/images/ps-wbs-deliverable.svg and
+Every tree carries Level 1 / Level 2 / Level 3 labels down its left side, the
+one numbering the lesson uses: Level 1 is the whole project.
+Output: planning-and-scheduling/images/ps-wbs-levels.svg,
+planning-and-scheduling/images/ps-wbs-deliverable.svg and
 planning-and-scheduling/images/ps-wbs-phase.svg.
 """
 import os
@@ -60,8 +63,31 @@ def dot_graph(body, name, title):
     save_dot(src, name, title, OUT)
 
 
-def draw_tree(tree, name, title, prefix):
+LEVELS = [
+    ('Level 1', 'the whole project'),
+    ('Level 2', 'the major parts'),
+    ('Level 3', 'the activities'),
+]
+
+
+def level_labels(prefix, rows, level2):
+    """A column of plain labels, one per row of boxes, held level with that row."""
+    body = []
+    for n, ((lvl, what), row_node) in enumerate(zip(LEVELS, rows)):
+        if n == 1:
+            what = level2
+        body.append(f'{prefix}L{n} [shape=plaintext, style="", fontcolor="#374151", '
+                    f'label=<<b>{lvl}</b><br/>{what}>];')
+        body.append(f'{{ rank=same; {prefix}L{n}; {row_node}; }}')
+    for n in range(len(rows) - 1):
+        body.append(f'{prefix}L{n} -> {prefix}L{n + 1} [style=invis];')
+    return body
+
+
+def draw_tree(tree, name, title, prefix, level2='the major parts'):
+    assert len(LEVELS) == 3  # project, parts, activities
     body = [f'{prefix}root [label="Fence and gate project", fillcolor="#e5e7eb"];']
+    body += level_labels(prefix, [f'{prefix}root', f'{prefix}1', f'{prefix}1_1'], level2)
     for i, (leg, children) in enumerate(tree, 1):
         lid = f'{prefix}{i}'
         body.append(f'{lid} [label="{i} {leg}"];')
@@ -73,10 +99,17 @@ def draw_tree(tree, name, title, prefix):
     dot_graph(body, name, title)
 
 
+def levels_tree():
+    draw_tree(DELIVERABLE, 'ps-wbs-levels.svg',
+              'The fence and gate work breakdown structure with its three levels labelled down '
+              'the left: Level 1 is the whole project, one box; Level 2 is the major parts, '
+              'Fence, Gate and Painting; Level 3 is the eight activities A to H under them', 'v')
+
+
 def deliverable_tree():
     draw_tree(DELIVERABLE, 'ps-wbs-deliverable.svg',
               'A deliverable-based work breakdown structure tree for the fence and gate project: '
-              'one project box splits into three summary deliverables, Fence with three children, '
+              'Level 1, one project box, splits into three Level 2 summary deliverables, Fence with three children, '
               'Gate with two children and Painting with three children, eight children in all '
               'and twelve boxes in total', 'd')
 
@@ -84,12 +117,14 @@ def deliverable_tree():
 def phase_tree():
     draw_tree(PHASE, 'ps-wbs-phase.svg',
               'A phase-based work breakdown structure tree for the same fence and gate project: '
-              'one project box splits into three phases, Procurement with three children, '
+              'Level 1, one project box, splits into three Level 2 phases, Procurement with three children, '
               'Building with three children and Finishing with two children, the same eight '
-              'activities regrouped, eight children in all and twelve boxes in total', 'p')
+              'activities regrouped, eight children in all and twelve boxes in total', 'p',
+              level2='the phases')
 
 
 if __name__ == '__main__':
     check_counts()
+    levels_tree()
     deliverable_tree()
     phase_tree()
