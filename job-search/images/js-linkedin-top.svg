@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 324" width="760" height="324" role="img">
+<title>The top of a LinkedIn profile, part by part: name, photo, banner, headline, about and featured, with what each one should do</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">The top of your profile: what each part should do</text>
+<rect x="30.0" y="46.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="68.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Name</text>
+<text x="200.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">the name you want to be called</text>
+<rect x="30.0" y="90.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="112.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Photo</text>
+<text x="200.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">plain head shot, looking at the camera</text>
+<rect x="30.0" y="134.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="156.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Banner</text>
+<text x="200.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">calm; plain or about your field</text>
+<rect x="30.0" y="178.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="200.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Headline</text>
+<text x="200.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">what you do, plus your focus</text>
+<rect x="30.0" y="222.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="244.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">About</text>
+<text x="200.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">who you are, what you bring, next step</text>
+<rect x="30.0" y="266.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="288.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Featured</text>
+<text x="200.0" y="288.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">one to three items: portfolio first</text>
+</svg>

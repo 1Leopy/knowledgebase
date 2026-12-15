@@ -273,7 +273,7 @@ Look at it against the earlier lessons:
 
 Your job search plan is complete: role, work environment, skills and pay, every answer labelled and checkable, and a line saying where you'll look. You've seen a real plan lead to five applications and two pieces of work.
 
-**Next:** [[job-search/07-your-linkedin-profile|Your LinkedIn Profile]], which points your profile at the plan you've just written.
+**Next:** [[job-search/07-your-linkedin-profile-1|Your LinkedIn Profile 1: The Top of Your Profile]], which points your profile at the plan you've just written.
 
 ## About this lesson
 <!-- bite: e3eb6775-aebc-4abe-957b-0164e7c11943 -->

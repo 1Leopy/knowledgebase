@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img">
+<title>An about section in three parts: who you are, what you bring, and a next step</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">The about section, in three parts</text>
+<rect x="20.0" y="50.0" width="260.0" height="80.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="150.0" y="82.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Who you are</text>
+<text x="150.0" y="108.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">role, years, where you work</text>
+<line x1="282.0" y1="90.0" x2="311.0" y2="90.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="313.0" y="50.0" width="260.0" height="80.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="443.0" y="82.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">What you bring</text>
+<text x="443.0" y="108.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">industries, tools, projects, results</text>
+<line x1="575.0" y1="90.0" x2="604.0" y2="90.0" stroke="#1f2933" stroke-width="2"/>
+<rect x="606.0" y="50.0" width="260.0" height="80.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="736.0" y="82.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Next step</text>
+<text x="736.0" y="108.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">what you are open to, how to reach you</text>
+</svg>

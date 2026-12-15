@@ -217,12 +217,12 @@ def lesson04():
     s.save('js-five-steps.svg', OUT)
 
     # Where each step is taught in this subject.
-    where = [('1. Research companies', 'part 4, lessons 10 to 12'), ('2. Find the right contact', 'part 5, lessons 14 and 15'),
-             ('3. Understand their needs', 'lesson 13'), ('4. Craft and send outreach', 'part 6, lessons 16 to 20'),
-             ('5. Repeat and improve', 'part 7, lessons 21 to 23')]
+    where = [('1. Research companies', 'part 4, lessons 11 to 13'), ('2. Find the right contact', 'part 5, lessons 15 and 16'),
+             ('3. Understand their needs', 'lesson 14'), ('4. Craft and send outreach', 'part 6, lessons 17 to 21'),
+             ('5. Repeat and improve', 'part 7, lessons 22 to 24')]
     assert [a for a, _ in where] == [n for n, _, _ in steps]
     w, h = 700, 60 + len(where) * 44
-    s = Svg(w, h, 'Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lesson 13, '
+    s = Svg(w, h, 'Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lesson 14, '
                   'outreach in part 6, and repeating and improving in part 7')
     s.text(w / 2, 28, 'Where this subject teaches each step', size=16, weight='bold')
     for i, (st, at) in enumerate(where):
@@ -289,7 +289,7 @@ def lesson06():
         s.rect(x, 110, 220, 90, TINT[col], stroke=col)
         s.text(x + 110, 145, how, size=14, weight='bold')
         s.text(x + 110, 172, f'e.g. {who}', size=12, color=GREY)
-    s.text(w / 2, 232, 'created openings: companies with no advert that you pitch anyway (lesson 11)', size=12, color=GREY)
+    s.text(w / 2, 232, 'created openings: companies with no advert that you pitch anyway (lesson 12)', size=12, color=GREY)
     s.save('js-plan-to-sources.svg', OUT)
 
     # Case file 2 (his claims): five applications, two roles.
@@ -312,6 +312,204 @@ def lesson06():
     s.save('js-case-file-2.svg', OUT)
 
 
+def lesson07():
+    """07: the three rules for every profile; the parts of a LinkedIn profile; the about section's three parts."""
+    rules = [('1. The plan is the blueprint', 'keep your job search plan open', 'while you edit'),
+             ('2. Ask what they need to see', 'it picks your skills, projects', 'and the words you use'),
+             ('3. One story everywhere', 'LinkedIn, CV and portfolio', 'say the same thing')]
+    assert len(rules) == 3
+    w, h = 900, 170
+    s = Svg(w, h, 'Three rules for every profile: the job search plan is the blueprint, ask what your ideal employer '
+                  'needs to see, and tell one consistent story across LinkedIn, CV and portfolio')
+    s.text(w / 2, 28, 'Three rules for LinkedIn, CV and portfolio', size=16, weight='bold')
+    for i, (name, a, b) in enumerate(rules):
+        x = 20 + i * 293
+        s.rect(x, 48, 275, 36, TINT[BLUE], stroke=BLUE)
+        s.text(x + 137, 72, name, size=14, weight='bold')
+        s.rect(x, 90, 275, 60, TINT[GREY], stroke=GREY)
+        s.text(x + 137, 115, a, size=12)
+        s.text(x + 137, 135, b, size=12)
+    s.save('js-profile-rules.svg', OUT)
+
+    parts = [('Name', 'the name you want to be called'),
+             ('Photo', 'plain head shot, looking at the camera'),
+             ('Banner', 'calm; plain or about your field'),
+             ('Headline', 'what you do, plus your focus'),
+             ('About', 'who you are, what you bring, next step'),
+             ('Featured', 'one to three items: portfolio first')]
+    assert len(parts) == 6
+    w, h = 760, 60 + len(parts) * 44
+    s = Svg(w, h, 'The top of a LinkedIn profile, part by part: name, photo, banner, headline, about and featured, '
+                  'with what each one should do')
+    s.text(w / 2, 28, 'The top of your profile: what each part should do', size=16, weight='bold')
+    for i, (name, job) in enumerate(parts):
+        y = 46 + i * 44
+        s.rect(30, y, 150, 34, TINT[BLUE], stroke=BLUE)
+        s.text(105, y + 22, name, size=14, weight='bold')
+        s.text(200, y + 22, job, size=13, anchor='start')
+    s.save('js-linkedin-top.svg', OUT)
+
+    about = [('Who you are', 'role, years, where you work', BLUE),
+             ('What you bring', 'industries, tools, projects, results', GREEN),
+             ('Next step', 'what you are open to, how to reach you', ORANGE)]
+    assert len(about) == 3
+    w, h = 900, 150
+    s = Svg(w, h, 'An about section in three parts: who you are, what you bring, and a next step')
+    s.text(w / 2, 28, 'The about section, in three parts', size=16, weight='bold')
+    for i, (name, inside, col) in enumerate(about):
+        x = 20 + i * 293
+        s.rect(x, 50, 260, 80, TINT[col], stroke=col)
+        s.text(x + 130, 82, name, size=14, weight='bold')
+        s.text(x + 130, 108, inside, size=12)
+        if i < 2:
+            s.line(x + 262, 90, x + 291, 90, INK, 2)
+    s.save('js-about-three-parts.svg', OUT)
+
+
+def months(y, m):
+    return y * 12 + (m - 1)
+
+
+def lesson08():
+    """08: an overlap on a timeline (example); a duty rewritten as an outcome with a number (example)."""
+    # Example timeline: (label, start (y, m), end (y, m)); an end month may equal the next start month.
+    clean = [('Sales assistant', (2021, 3), (2022, 8)),
+             ('Junior analyst', (2022, 8), (2024, 5)),
+             ('Data analyst', (2024, 6), (2026, 12))]
+    clash = [('Junior analyst', (2026, 1), (2026, 2)),
+             ('Graduate programme', (2026, 1), (2026, 12))]
+
+    def overlaps(jobs):
+        out = []
+        for a in range(len(jobs)):
+            for b in range(a + 1, len(jobs)):
+                s1, e1 = months(*jobs[a][1]), months(*jobs[a][2])
+                s2, e2 = months(*jobs[b][1]), months(*jobs[b][2])
+                if max(s1, s2) < min(e1, e2):   # sharing only an end/start month is fine
+                    out.append((jobs[a][0], jobs[b][0]))
+        return out
+    assert overlaps(clean) == []
+    assert overlaps(clash) == [('Junior analyst', 'Graduate programme')]
+    assert months(2026, 2) - months(2026, 1) + 1 == 2   # the two-month stint
+
+    w, h = 900, 300
+    s = Svg(w, h, 'Two work histories on a timeline. Top: three jobs one after another, no overlap. Bottom: a two-month '
+                  'job and a graduate programme both starting January 2026, an overlap a reviewer will ask about')
+    s.text(w / 2, 26, 'Overlaps: one job after another, or two at once?', size=16, weight='bold')
+    x0, x1 = 200, 870
+    lo, hi = months(2021, 1), months(2027, 1)
+
+    def xm(v):
+        return x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    for yr in range(2021, 2028):
+        x = xm(months(yr, 1))
+        s.line(x, 44, x, 280, GREY, 0.6, dash='3 3')
+        s.text(x, 292, str(yr), size=11, color=GREY)
+    s.text(20, 62, 'No overlap', size=13, anchor='start', weight='bold', color=GREEN)
+    for i, (lab, a, b) in enumerate(clean):
+        y = 72 + i * 30
+        s.rect(xm(months(*a)), y, xm(months(*b)) - xm(months(*a)), 22, TINT[GREEN], stroke=GREEN)
+        s.text(20, y + 16, lab, size=12, anchor='start')
+    s.text(20, 192, 'Overlap', size=13, anchor='start', weight='bold', color=RED)
+    for i, (lab, a, b) in enumerate(clash):
+        y = 202 + i * 30
+        s.rect(xm(months(*a)), y, xm(months(*b)) - xm(months(*a)), 22, TINT[RED], stroke=RED)
+        s.text(20, y + 16, lab, size=12, anchor='start')
+    s.text(xm(months(2026, 1)) - 8, 192, 'both start Jan 2026', size=12, anchor='end', color=RED)
+    s.save('js-overlap-timeline.svg', OUT)
+
+    # Example: a duty, the same line as an outcome, then with a number.
+    before, after = 18, 31   # reply rate, per cent (example)
+    assert after > before and after - before == 13
+    rows = [('Duty', 'Sent follow-up emails to customers.', RED),
+            ('Outcome', 'Rewrote the follow-up emails, so more customers replied.', ORANGE),
+            ('With a number', f'Rewrote the follow-up emails; replies rose from {before}% to {after}%.', GREEN)]
+    w, h = 900, 60 + len(rows) * 50
+    s = Svg(w, h, f'One line of work history, three ways: a duty, an outcome, and an outcome with a number '
+                  f'(replies rose from {before} to {after} per cent)')
+    s.text(w / 2, 28, 'From duty to outcome to number', size=16, weight='bold')
+    for i, (lab, line, col) in enumerate(rows):
+        y = 46 + i * 50
+        s.rect(30, y, 150, 38, TINT[col], stroke=col)
+        s.text(105, y + 24, lab, size=14, weight='bold')
+        s.text(200, y + 24, line, size=13, anchor='start')
+    s.save('js-duty-to-outcome.svg', OUT)
+
+
+def lesson09():
+    """09: what goes on the CV and what stays off; the monthly arithmetic of tailored applications (his figures)."""
+    keep = ['professional email, checked contact details', 'outcomes with numbers', 'only relevant work',
+            'keywords from the adverts you target', 'links to LinkedIn and portfolio', 'one page, proofread']
+    cut = ['jokey email address', 'duties copied from the job description', 'unrelated jobs',
+           'buzzwords: "strong team player"', 'a photo', 'secondary school, once you have a degree']
+    assert len(keep) == len(cut) == 6
+    w, h = 900, 80 + len(keep) * 30
+    s = Svg(w, h, 'What goes on your CV and what stays off: six of each, from a professional email and outcomes with '
+                  'numbers to leaving off photos and buzzwords')
+    s.text(w / 2, 28, 'Your CV: keep and cut', size=16, weight='bold')
+    for col, (head, items, c) in enumerate([('Keep', keep, GREEN), ('Cut', cut, RED)]):
+        x = 20 + col * 440
+        s.rect(x, 44, 420, 30, TINT[c], stroke=c)
+        s.text(x + 210, 64, head, size=14, weight='bold')
+        for j, it in enumerate(items):
+            s.text(x + 14, 98 + j * 30, f'- {it}', size=13, anchor='start')
+    s.save('js-cv-keep-cut.svg', OUT)
+
+    per_day, days = 5, 20   # his "three to five a day"; 20 working days in a month (example)
+    assert per_day * days == 100
+    w, h = 820, 200
+    s = Svg(w, h, 'Five tailored applications a day on 20 working days makes 100 in a month')
+    s.text(w / 2, 28, 'Five a day, every working day: 100 in a month', size=16, weight='bold')
+    for d in range(days):
+        x = 40 + (d % 10) * 74
+        y = 52 + (d // 10) * 60
+        s.rect(x, y, 66, 46, TINT[BLUE], stroke=BLUE)
+        s.text(x + 33, y + 20, f'day {d + 1}', size=11, color=GREY)
+        s.text(x + 33, y + 38, f'{per_day}', size=14, weight='bold')
+    s.text(w / 2, 188, f'{per_day} x {days} = {per_day * days} tailored applications', size=13, weight='bold')
+    s.save('js-five-a-day.svg', OUT)
+
+
+def lesson10():
+    """10: what a portfolio page holds, top to bottom; case file 3 (his claims)."""
+    blocks = [('Who you are', 'one line: what you build, for whom'),
+              ('Tools', 'your stack, near the top'),
+              ('Best work', 'two to four strong projects, each with its outcome'),
+              ('Proof', 'live demo, short video walk-through, code or screenshots'),
+              ('Work history', 'short; matches LinkedIn and CV'),
+              ('Contact', 'email, LinkedIn, and one clear next step')]
+    assert len(blocks) == 6
+    w, h = 760, 60 + len(blocks) * 44
+    s = Svg(w, h, 'A portfolio page, top to bottom: who you are, tools, best work, proof, work history and contact')
+    s.text(w / 2, 28, 'A portfolio page, top to bottom', size=16, weight='bold')
+    for i, (name, job) in enumerate(blocks):
+        y = 46 + i * 44
+        col = GREEN if name in ('Best work', 'Proof') else BLUE
+        s.rect(30, y, 150, 34, TINT[col], stroke=col)
+        s.text(105, y + 22, name, size=14, weight='bold')
+        s.text(200, y + 22, job, size=13, anchor='start')
+    s.save('js-portfolio-page.svg', OUT)
+
+    cases = [('Automation engineer 1', 'live app + case study', 'placed'),
+             ('Automation engineer 2', 'projects + how they work', 'placed'),
+             ('Go-to-market engineer', 'video walk-throughs + real stats', 'strong'),
+             ('Product designer', 'case studies, spread over pages', 'mixed')]
+    assert sum(1 for c in cases if c[2] == 'placed') == 2
+    w, h = 820, 60 + len(cases) * 44
+    s = Svg(w, h, 'Case file 3: four portfolios. Two engineers placed in remote roles, a go-to-market engineer with videos '
+                  'and real stats, and a product designer whose work is spread over several pages')
+    s.text(w / 2, 28, 'Case file 3: four portfolios', size=16, weight='bold')
+    colour = {'placed': GREEN, 'strong': BLUE, 'mixed': ORANGE}
+    for i, (who, what, verdict) in enumerate(cases):
+        y = 46 + i * 44
+        s.rect(30, y, 220, 34, TINT[GREY], stroke=GREY)
+        s.text(140, y + 22, who, size=13, weight='bold')
+        s.text(270, y + 22, what, size=13, anchor='start')
+        s.rect(640, y, 150, 34, TINT[colour[verdict]], stroke=colour[verdict])
+        s.text(715, y + 22, verdict, size=13, weight='bold')
+    s.save('js-case-file-3.svg', OUT)
+
+
 if __name__ == '__main__':
     intro()
     lesson01()
@@ -320,3 +518,7 @@ if __name__ == '__main__':
     lesson04()
     lesson05()
     lesson06()
+    lesson07()
+    lesson08()
+    lesson09()
+    lesson10()

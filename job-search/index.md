@@ -34,35 +34,36 @@ By the end you will be able to:
 
 ## Part 3: Profile
 
-7. [[job-search/07-your-linkedin-profile|07 — Your LinkedIn Profile]]: a profile aimed at your plan.
-8. [[job-search/08-your-cv|08 — Your CV]]: a CV a reviewer can read in seconds.
-9. [[job-search/09-your-portfolio-and-proof-of-work|09 — Your Portfolio and Proof of Work]]: the right proof, first.
+7. [[job-search/07-your-linkedin-profile-1|07 — Your LinkedIn Profile 1: The Top of Your Profile]]: three rules for every profile; name, photo, banner, headline, about and featured.
+8. [[job-search/08-your-linkedin-profile-2|08 — Your LinkedIn Profile 2: Your Experience]]: a work history with no overlaps, written as outcomes with numbers.
+9. [[job-search/09-your-cv|09 — Your CV]]: one tailored page a reviewer can read in seconds.
+10. [[job-search/10-your-portfolio-and-proof-of-work|10 — Your Portfolio and Proof of Work]]: your strongest work, shown first; case file 3.
 
 ## Part 4: Company research
 
-10. [[job-search/10-advertised-roles|10 — Advertised Roles: Finding and Reading Openings]]: adverts worth your effort.
-11. [[job-search/11-created-opportunities|11 — Created Opportunities: Companies Without an Opening]]: companies that could use you anyway.
-12. [[job-search/12-signals-and-when-to-move-on|12 — Signals and When to Move On]]: which companies to pursue, and when to stop.
-13. [[job-search/13-working-out-what-a-company-needs|13 — Working Out What a Company Needs]]: their problem, and your value.
+11. [[job-search/11-advertised-roles|11 — Advertised Roles: Finding and Reading Openings]]: adverts worth your effort.
+12. [[job-search/12-created-opportunities|12 — Created Opportunities: Companies Without an Opening]]: companies that could use you anyway.
+13. [[job-search/13-signals-and-when-to-move-on|13 — Signals and When to Move On]]: which companies to pursue, and when to stop.
+14. [[job-search/14-working-out-what-a-company-needs|14 — Working Out What a Company Needs]]: their problem, and your value.
 
 ## Part 5: Contacts
 
-14. [[job-search/14-finding-the-right-person|14 — Finding the Right Person]]: who decides, in a small or large company.
-15. [[job-search/15-finding-contact-details|15 — Finding Contact Details]]: reaching them with free tools.
+15. [[job-search/15-finding-the-right-person|15 — Finding the Right Person]]: who decides, in a small or large company.
+16. [[job-search/16-finding-contact-details|16 — Finding Contact Details]]: reaching them with free tools.
 
 ## Part 6: Outreach
 
-16. [[job-search/16-the-four-part-outreach-message|16 — The Four-Part Outreach Message]]: opening, intro video, proof, closing.
-17. [[job-search/17-openings-and-intro-videos|17 — Openings and Intro Videos]]: getting read.
-18. [[job-search/18-proof-and-closing|18 — Proof and Closing]]: showing you can do it, and asking for the next step.
-19. [[job-search/19-outreach-at-volume|19 — Outreach at Volume]]: doing it every week without losing quality.
-20. [[job-search/20-outreach-case-files|20 — Outreach Case Files]]: real messages, taken apart.
+17. [[job-search/17-the-four-part-outreach-message|17 — The Four-Part Outreach Message]]: opening, intro video, proof, closing.
+18. [[job-search/18-openings-and-intro-videos|18 — Openings and Intro Videos]]: getting read.
+19. [[job-search/19-proof-and-closing|19 — Proof and Closing]]: showing you can do it, and asking for the next step.
+20. [[job-search/20-outreach-at-volume|20 — Outreach at Volume]]: doing it every week without losing quality.
+21. [[job-search/21-outreach-case-files|21 — Outreach Case Files]]: real messages, taken apart.
 
 ## Part 7: Running your job search
 
-21. [[job-search/21-your-weekly-routine|21 — Your Weekly Routine]]: the search as a habit.
-22. [[job-search/22-targets-and-reading-your-numbers|22 — Targets and Reading Your Numbers]]: what your rates tell you to fix.
-23. [[job-search/23-when-things-go-sideways|23 — When Things Go Sideways]]: silence, rejections and follow-ups.
+22. [[job-search/22-your-weekly-routine|22 — Your Weekly Routine]]: the search as a habit.
+23. [[job-search/23-targets-and-reading-your-numbers|23 — Targets and Reading Your Numbers]]: what your rates tell you to fix.
+24. [[job-search/24-when-things-go-sideways|24 — When Things Go Sideways]]: silence, rejections and follow-ups.
 
 ## Downloads
 
@@ -80,5 +81,5 @@ By the end you will be able to:
 
 - **Source:** A Timmy's job search video, which teaches the method in seven modules. He introduces himself as the founder of a staffing agency that places people in remote jobs, and as a former recruiter; his figures (people placed, interviews run, applicant counts) are his own claims and are labelled as such in each lesson.
 - **How it was made:** the lessons are written in our own words, following his module order, with pictures, questions and your own job search as the project. The video transcript is kept outside the published vault (`jobsearch.md`, gitignored), as with [[tech-careers/index|Tech Careers]].
-- **Status (2026-12-15):** 00–03 written (Part 1, his Module 1). 04–23 are stubs planned from the video's module outline; titles and splits may change as each module is written.
+- **Status (2026-12-15):** 00–10 written (his Modules 1–3). His Module 3 LinkedIn section was split into two lessons (07–08), so the later stubs moved down one number, to 11–24. 11–24 are stubs planned from the video's module outline; titles and splits may change as each module is written.
 - **Earlier version:** on 2026-12-15 this subject was first published as the verbatim transcript, split into seven pages. It was replaced the same day by these lessons.

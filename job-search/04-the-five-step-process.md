@@ -43,7 +43,7 @@ Your tracker has your next roles, each rated high or lower conviction. Today you
 1. **Opportunity**: An opportunity is one role at one company that you decide to pursue. It gets one row in your tracker.
 2. **Advertised role**: An advertised role is a job the company has posted publicly, with an advert you can apply to.
 3. **Created opportunity**: A created opportunity is a company with no advert that you approach anyway, because you can see it needs what you do.
-4. **Qualified company**: A qualified company is one that fits your plan and is worth your effort. Lesson 12 shows how to check.
+4. **Qualified company**: A qualified company is one that fits your plan and is worth your effort. Lesson 13 shows how to check.
 5. **Hiring manager**: The hiring manager is the person who leads the team the role sits in, and who decides who joins it.
 6. **Outreach**: Outreach is a message you send to a person directly, by email, LinkedIn or another channel, instead of only filling in a form.
 
@@ -113,12 +113,12 @@ And you track every action, so you can see which step is letting you down. If no
 It looks like a lot of work per opportunity. Two things make it lighter:
 
 1. **Not every role gets every step in full.** Conviction decides. A high-conviction role gets all five steps done properly. A lower-conviction role gets a solid application from step 4, and a short note if the contact from step 2 is easy to find.
-2. **Much of it gets quicker.** Templates, a few saved AI prompts and free tools cut the time for steps 1 to 3. Lesson 19 shows how to do outreach every week without losing quality.
+2. **Much of it gets quicker.** Templates, a few saved AI prompts and free tools cut the time for steps 1 to 3. Lesson 20 shows how to do outreach every week without losing quality.
 
 ## Where each step is taught
 <!-- bite: 0bf9eeee-9fd2-48bb-8058-240fb070d183 -->
 
-![Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lesson 13, outreach in part 6, and repeating and improving in part 7](images/js-five-steps-where.svg)
+![Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lesson 14, outreach in part 6, and repeating and improving in part 7](images/js-five-steps-where.svg)
 
 This lesson only names the steps. The rest of the subject teaches each one properly, in the parts the picture shows.
 
