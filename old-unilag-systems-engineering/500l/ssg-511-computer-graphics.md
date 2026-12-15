@@ -54,25 +54,27 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/04-line-drawing-and-antialiasing-2#Drift example 2: rounded up, (0, 0) to (600, 400)|Drift worked examples]] (4): start at the first and work through all 4
    - [[computer-graphics/04-line-drawing-and-antialiasing-2#How much real computers drift|How much real computers drift]]
    - [[computer-graphics/04-line-drawing-and-antialiasing-2#Disadvantage 2: computationally expensive|Disadvantage 2: computationally expensive]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Deriving Bresenham for 0 < m < 1: the six steps|Bresenham for 0 < m < 1]] *(asked in past papers)*
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 1 and Step 2: the candidates and the two distances|Step 1 and Step 2: the candidates and the two distances]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 3: the difference|Step 3: the difference]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 4: clear the fraction to get the decision parameter|Step 4: clear the fraction to get the decision parameter]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 5: the update|Step 5: the update]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 5: the two updates|Step 5: the two updates]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 6: the start value|Step 6: the start value]]
-   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 6: b cancels|Step 6: b cancels]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Deriving Bresenham for 0 < m < 1: step by step|Bresenham for 0 < m < 1]] *(asked in past papers)*
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Steps 1 to 5: the true line height and the two candidates|Steps 1 to 5: the true line height and the two candidates]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Steps 6 and 7: the two gaps|Steps 6 and 7: the two gaps]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 8: the difference|Step 8: the difference]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 9: clear the fraction to get the decision parameter|Step 9: clear the fraction to get the decision parameter]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 11: how $p$ changes|Step 11: how $p$ changes]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 12: the two updates|Step 12: the two updates]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 13: the start value|Step 13: the start value]]
+   - [[computer-graphics/05-line-drawing-and-antialiasing-3#Step 13 continued: $b$ cancels|Step 13 continued: $b$ cancels]]
    - [[computer-graphics/05-line-drawing-and-antialiasing-3#Check it with numbers|Check it with numbers]]
    - [[computer-graphics/05-line-drawing-and-antialiasing-3#Bresenham worked: the table for (1, 1) to (8, 5)|Bresenham worked examples]] (2): start at the first and work through all 2
    - [[computer-graphics/05-line-drawing-and-antialiasing-3#Complexity of the line algorithms|Complexity of the line algorithms]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Deriving Bresenham for m > 1: the same six steps|Bresenham for m > 1]] *(asked in past papers)*
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 1 and Step 2: the candidates and the two distances|Step 1 and Step 2: the candidates and the two distances]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 3: the difference|Step 3: the difference]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 4: clear the fraction to get the decision parameter|Step 4: clear the fraction to get the decision parameter]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 5: the update|Step 5: the update]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 5: the two updates|Step 5: the two updates]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 6: the start value|Step 6: the start value]]
-   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 6: b cancels|Step 6: b cancels]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Deriving Bresenham for m > 1: step by step|Bresenham for m > 1]] *(asked in past papers)*
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Steps 1 to 5: the true line position and the two candidates|Steps 1 to 5: the true line position and the two candidates]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Steps 6 and 7: the two gaps (steep slope)|Steps 6 and 7: the two gaps]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 8: the difference|Step 8: the difference]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 9: clear the fraction to get the decision parameter|Step 9: clear the fraction to get the decision parameter]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 11: how $p$ changes|Step 11: how $p$ changes]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 12: the two updates|Step 12: the two updates]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 13: the start value|Step 13: the start value]]
+   - [[computer-graphics/06-line-drawing-and-antialiasing-4#Step 13 continued: $b$ cancels|Step 13 continued: $b$ cancels]]
    - [[computer-graphics/06-line-drawing-and-antialiasing-4#Check it with numbers|Check it with numbers]]
    - [[computer-graphics/06-line-drawing-and-antialiasing-4#The two cases side by side|The two cases side by side]]
    - [[computer-graphics/06-line-drawing-and-antialiasing-4#Writing it in the exam|Writing Bresenham in the exam]] *(asked in past papers)*

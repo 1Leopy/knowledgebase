@@ -58,26 +58,19 @@ Remember the 4K line from part 2? Here it is again. Blue is Bresenham, sitting o
 
 One small change before the maths. In part 1 the end points were $(x_1, y_1)$ and $(x_2, y_2)$. Bresenham numbers its steps $k = 0, 1, 2, \ldots$, and then $x_1$ would mean two things: the end point, and $x$ after step 1. So from here, **the start point is $(x_0, y_0)$** and $x_k, y_k$ is the pixel plotted at step $k$. Nothing else changes: $dx = \Delta x$ and $dy = \Delta y$.
 
-## Deriving Bresenham for 0 < m < 1: the six steps
+## Deriving Bresenham for 0 < m < 1: step by step
 <!-- bite: ed806e91-cd10-45c2-aaa2-8962343af0e7 -->
 
 At every column we ask "lower pixel or upper pixel?". The honest way to answer is to measure how far each one is from the true line, but those distances are fractions. The derivation turns that comparison into a whole number, $p_k$, that we can keep up to date by adding whole numbers.
 
-It always goes in the same six steps. Learn them as a list, because an exam gives marks for each one:
-
-1. **Set up**: where the true line is at the next column, and the two candidate pixels.
-2. **The two distances** from the line to each candidate.
-3. **Their difference**, expanded.
-4. **Clear the fraction**: multiply by $dx$, and call the result $p_k$.
-5. **The update**: how $p$ changes from one step to the next.
-6. **The start value** $p_0$.
+We do it one small job at a time. The step-by-step guide below lists every job, then each step is worked in full, one operation per line.
 
 Let $dx$ and $dy$ be the changes along the line, with $0 < dy < dx$ (a gentle slope), and write the line as $y = mx + b$ with $m = dy/dx$.
 
-## Small steps 1 to 5: set up and find the true line (gentle slope)
+## Step-by-step guide: steps 1 to 5, set up and find the true line (gentle slope)
 <!-- bite: a2bd9dda-fc39-47a1-8f5f-baebcbea7ea7 -->
 
-Yes, there are six big steps. But do not write them as six big steps. Break each big step into one small job at a time, like this. Do one job, finish it, then do the next one.
+Each step is one small job. Do one job, finish it, then do the next one.
 
 1. Write the square you have just coloured: $(x_k, y_k)$.
 2. This line is gentle, so it moves to the right, column by column. The next column is $x_k + 1$. Write $x_k + 1$.
@@ -85,7 +78,7 @@ Yes, there are six big steps. But do not write them as six big steps. Break each
 4. Put $x_k + 1$ into $y = mx + b$. Now you have the true height.
 5. Write the two squares you may colour next: the **lower square** $(x_k + 1, y_k)$ — same height as before, and the **upper square** $(x_k + 1, y_k + 1)$ — one row higher.
 
-## Small steps 6 to 9: the two gaps and $p_k$ (gentle slope)
+## Step-by-step guide: steps 6 to 9, the two gaps and $p_k$ (gentle slope)
 <!-- bite: fa814d54-2428-426a-b2e3-8a2e910ff968 -->
 
 Now measure the gaps to the true line.
@@ -95,7 +88,7 @@ Now measure the gaps to the true line.
 8. Subtract the gaps: $d_{lower} - d_{upper}$. Open the brackets slowly and collect like terms.
 9. Multiply the whole answer by $dx$. This removes the fraction in $m$. Call the answer $p_k$. In short: $p_k = dx\,(d_{lower} - d_{upper})$, written out in full.
 
-## Small steps 10 to 12: the rule and how $p$ changes (gentle slope)
+## Step-by-step guide: steps 10 to 12, the rule and how $p$ changes (gentle slope)
 <!-- bite: 7d14ab60-66cf-4666-a6b2-5bdbfa16601f -->
 
 Continue. Do not jump to the end.
@@ -104,16 +97,16 @@ Continue. Do not jump to the end.
 11. Now work out how $p$ changes. Write the formula for $p_{k+1}$. Under it, write the formula for $p_k$. Subtract the second from the first. The letter $c$ is in both formulas, so it cancels. You now have $p_{k+1} - p_k$.
 12. $y$ can only do two things: stay the same, or go up by 1. Put each one into $p_{k+1} - p_k$. You get two answers. That is why the update is written as pieces: one piece for $p_k < 0$, one piece for $p_k \ge 0$.
 
-## Small steps 13 to 15: the first value, collecting, and checking (gentle slope)
+## Step-by-step guide: steps 13 to 15, the first value, collecting and checking (gentle slope)
 <!-- bite: c3d8243e-f953-48b1-b90b-e1d19ff599c0 -->
 
 13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c$ out in full; do not leave it as only "$c$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. Cancel the $x_0$ pair on its own line. Then cancel the $y_0$ pair on its own line. That leaves $p_0 = 2dy - dx$.
 14. Stop deriving here. Write every equation you found together in one list: the two gaps, their difference, $p_k$, the rule, the two updates, and $p_0$.
 15. Last job: check with real numbers. Pick one line, put its numbers into every equation in your list, and see whether the squares chosen really are the squares nearest the true line. The worked tables below are that check.
 
-That is more than six steps, and that is the point: no step asks you to do two things at once.
+No step asks you to do two things at once.
 
-## Step 1: the true line height and the two candidates
+## Steps 1 to 5: the true line height and the two candidates
 <!-- bite: 1bfaf5da-bce9-4267-95ce-ccc99029c331 -->
 
 We have just plotted the pixel $(x_k, y_k)$. Now we want the next pixel.
@@ -131,7 +124,7 @@ Now we identify our candidates. The true line height is almost never a whole num
 
 One of these two will be our next pixel. To choose, we need to know which one the true line height is closer to.
 
-## Step 2: the two distances
+## Steps 6 and 7: the two gaps
 <!-- bite: f27961b3-96e1-4a16-bbac-d7a5fc6676f1 -->
 
 Now we calculate the distances between the $y$ values of the candidates and our true line height.
@@ -146,9 +139,9 @@ The upper pixel sits at $y_k + 1$, above the line. So its distance is $y_k + 1$ 
 
 $$d_{upper} = (y_k + 1) - y = y_k + 1 - m(x_k+1) - b$$
 
-Whichever distance is smaller, that pixel is closer to the line, and that is the one we plot. Step 3 compares them.
+Whichever distance is smaller, that pixel is closer to the line, and that is the one we plot. Step 8 compares them.
 
-## Step 3: the difference
+## Step 8: the difference
 <!-- bite: 0a425702-9bce-4d1d-99d7-c9c3b79c2c78 -->
 
 **The lower pixel is closer exactly when $d_{lower} - d_{upper} < 0$.** So we work out $d_{lower} - d_{upper}$, one operation per line:
@@ -165,7 +158,7 @@ $$\begin{aligned}
 &= m(x_k+1) + b - y_k - y_k - 1 + m(x_k+1) + b && \text{open the second bracket}
 \end{aligned}$$
 
-## Step 3 continued: collect the like terms
+## Step 8 continued: collect the like terms
 <!-- bite: 471fc433-38a8-4d7a-bfb4-39140bb6b53b -->
 
 Now collect the like terms, one pair at a time. First the two $m(x_k+1)$ terms:
@@ -186,9 +179,9 @@ $$\begin{aligned}
 &= 2m(x_k+1) - 2y_k + 2b - 1 && \text{collect the } b \text{ terms}
 \end{aligned}$$
 
-In the picture for Step 2: negative means the red dot is nearer the bottom square, so plot the lower pixel.
+In the picture for steps 6 and 7: negative means the red dot is nearer the bottom square, so plot the lower pixel.
 
-## Step 4: clear the fraction to get the decision parameter
+## Step 9: clear the fraction to get the decision parameter
 <!-- bite: 8a00848a-b236-430f-acfb-7c1220873120 -->
 
 The difference still contains $m = dy/dx$, a fraction.
@@ -202,7 +195,7 @@ p_k = dx\,(d_{lower} - d_{upper}) &= dx\left[2\frac{dy}{dx}(x_k+1) - 2y_k + 2b -
 
 Multiplying by $dx$ is safe because $dx$ is positive, so the sign does not change — and the sign is all we use.
 
-## Step 4 continued: open the bracket and collect $c$
+## Step 9 continued: open the bracket and collect $c$
 <!-- bite: 206fc0fc-99c4-4c9a-9aee-75229d0b0ef0 -->
 
 Next, open the first bracket, $2dy\,(x_k + 1)$ — and only that bracket:
@@ -221,7 +214,7 @@ Written out, $c$ is:
 
 $$c = 2dy + dx(2b - 1)$$
 
-$c$ is made of $dx$, $dy$ and $b$ only, so it is **the same number at every step**. The rule:
+$c$ is made of $dx$, $dy$ and $b$ only, so it is **the same number at every step**. Step 10 is the rule:
 
 - **If $p_k < 0$, plot the lower pixel $(x_k + 1, y_k)$**: $y$ stays.
 - **If $p_k \ge 0$, plot the upper pixel $(x_k + 1, y_k + 1)$**: $y$ goes up by 1.
@@ -233,7 +226,7 @@ $c$ is made of $dx$, $dy$ and $b$ only, so it is **the same number at every step
 
 $p_k$ is $dx$ times the difference of these two gaps. When the true line sits nearer the lower pixel, $d_{lower} < d_{upper}$, so $p_k$ is negative and the lower pixel wins; multiplying by $dx$ only removes the fraction, not the sign.
 
-## Step 5: the update
+## Step 11: how $p$ changes
 <!-- bite: 1c8fb45b-fd7e-42ad-94d5-aea79dd8c120 -->
 
 We don't want to work out $p_k$ from scratch each time, because $c$ holds the fraction $b$. Instead, we work out how $p$ *changes* from one step to the next.
@@ -259,7 +252,7 @@ $$\begin{aligned}
 &= 2dy - 2dx\,(y_{k+1} - y_k) && \text{put } x_{k+1} - x_k = 1 \text{ in}
 \end{aligned}$$
 
-## Step 5: the two updates
+## Step 12: the two updates
 <!-- bite: 5ac86a46-678b-473a-bc08-fe84f8fea6fe -->
 
 $y_{k+1} - y_k$ can only be 0 or 1. Work out each case on its own line:
@@ -273,7 +266,7 @@ So there are only two updates, written together as pieces:
 
 $$p_{k+1} = \begin{cases} p_k + 2dy & p_k < 0 \;\;(y \text{ stays}) \\ p_k + 2dy - 2dx & p_k \ge 0 \;\;(y \text{ goes up by } 1)\end{cases}$$
 
-## Step 6: the start value
+## Step 13: the start value
 <!-- bite: 722f078d-d6e1-4d9e-8cd0-119b721e37d3 -->
 
 $c$ still holds $b$, and $b$ is usually a fraction. But we only ever need $c$ once — for the very first value, $p_0$.
@@ -296,7 +289,7 @@ $$\begin{aligned}
 &= 2dy\,x_0 - 2dx\,y_0 + 2dy + 2dx\,b - dx && \text{open } dx(2b-1)
 \end{aligned}$$
 
-## Step 6 continued: finding $2dx\,b$ without $b$
+## Step 13 continued: finding $2dx\,b$ without $b$
 <!-- bite: a57ba621-c845-4efc-84a1-35c2c2fcb2b7 -->
 
 Next, we need $2dx\,b$ without $b$ in it. **The start point is on the line**, so $y_0 = m x_0 + b$.
@@ -313,7 +306,7 @@ $$\begin{aligned}
 b &= y_0 - \frac{dy}{dx}x_0 && \text{put } m = \frac{dy}{dx} \text{ in}
 \end{aligned}$$
 
-## Step 6 continued: multiplying by $2dx$
+## Step 13 continued: multiplying by $2dx$
 <!-- bite: 1ac72ccd-04f8-46c6-93c8-c005d5020cdd -->
 
 Multiply both sides by $2dx$:
@@ -330,7 +323,7 @@ $$\begin{aligned}
 
 In the next bite, put that in place of $2dx\,b$ in $p_0$.
 
-## Step 6: b cancels
+## Step 13 continued: $b$ cancels
 <!-- bite: c38856ba-9453-4737-b37d-97da17e60927 -->
 
 Now replace $2dx\,b$ in $p_0$ with $2dx\,y_0 - 2dy\,x_0$ — that replacement only:
@@ -347,7 +340,7 @@ $$\begin{aligned}
 &= 2dy\,x_0 - 2dx\,y_0 + 2dy + 2dx\,y_0 - 2dy\,x_0 - dx && \text{open the bracket}
 \end{aligned}$$
 
-## Step 6 continued: the cancellations
+## Step 13 continued: the cancellations
 <!-- bite: 5aa309e3-aa8d-4e75-a45f-7706594b7132 -->
 
 Now bring the cancelling pairs next to each other — collect the $x_0$ terms together, and the $y_0$ terms together:
@@ -435,7 +428,7 @@ Multiply the first product: $2(4) = 8$, then $8(2) = 16$. Multiply the second pr
 
 Same answer again: $-5$, long way and update.
 
-**Done when** you can write all six steps from memory, starting from a blank page, and get $p_0 = 2dy - dx$ at the end.
+**Done when** you can write steps 1 to 13 from memory, starting from a blank page, and get $p_0 = 2dy - dx$ at the end.
 
 ## Bresenham worked: the table for (1, 1) to (8, 5)
 <!-- bite: 0c9d766c-f4c6-4f45-9936-6327b72b8145 -->
@@ -698,7 +691,7 @@ You can derive $p_k$, its update and $p_0$ for a gentle slope, and trace a table
 ## About this lesson
 <!-- bite: b18c21e0-bd9d-4324-8fb8-a77f2952ea38 -->
 
-**Level:** Intermediate. **Covers:** Why Bresenham beats DDA; the two distances, decision parameter, update and start value for $0 < m < 1$, derived in full in six steps and again as fifteen plain, one-action-at-a-time steps, every line of algebra written out and checked with numbers; five worked tables, each drawn on the grid (a typical line, a second shallow line, a tie at $p = 0$, a very flat line, a nearly diagonal line).
+**Level:** Intermediate. **Covers:** Why Bresenham beats DDA; the two distances, decision parameter, update and start value for $0 < m < 1$, derived in full as fifteen plain, one-action-at-a-time steps, every line of algebra written out and checked with numbers; five worked tables, each drawn on the grid (a typical line, a second shallow line, a tie at $p = 0$, a very flat line, a nearly diagonal line).
 
 Part 3 of 6 on line drawing and antialiasing, in Part 1 of the course. **Line drawing is the most-examined topic in SSG 511.**
 

@@ -36,21 +36,14 @@ Now you're climbing a ladder instead of walking along the floor. Every step take
 3. **sx and sy**: These are the step directions, each $+1$ or $-1$. $sx = -1$ means the line goes left; $sy = -1$ means it goes down.
 4. **Octant**: This is one of the eight slices you get by cutting the plane along the $x$ axis, the $y$ axis and the two 45° diagonals. Lines in the same octant are drawn the same way.
 
-## Deriving Bresenham for m > 1: the same six steps
+## Deriving Bresenham for m > 1: step by step
 <!-- bite: cf954b9e-49a5-4bd2-9ab7-7393f7b06849 -->
 
-This is the 15-mark exam question, so here it is in full. It's the same six steps as [[computer-graphics/05-line-drawing-and-antialiasing-3|part 3]], with the jobs of $x$ and $y$ swapped: **$y$ goes up by 1 every step, and we decide whether $x$ moves.**
-
-1. **Set up**: where the true line is at the next *row*, and the two candidates, left and right.
-2. **The two distances**, now measured sideways.
-3. **Their difference**, expanded.
-4. **Clear the fraction**: multiply by $dy$, and call the result $p_k$.
-5. **The update.**
-6. **The start value** $p_0$.
+This is the 15-mark exam question, so here it is in full. It's the same steps as [[computer-graphics/05-line-drawing-and-antialiasing-3|part 3]], with the jobs of $x$ and $y$ swapped: **$y$ goes up by 1 every step, and we decide whether $x$ moves.**
 
 Now $0 < dx < dy$ (a steep slope). The line is still $y = mx + b$ with $m = dy/dx$, but $m > 1$.
 
-## Small steps 1 to 5: set up and find the true line (steep slope)
+## Step-by-step guide: steps 1 to 5, set up and find the true line (steep slope)
 <!-- bite: 3dc94087-61d2-461c-a538-9068222259b3 -->
 
 This is the same slow way as part 3, only turned sideways. Do one small job at a time.
@@ -61,7 +54,7 @@ This is the same slow way as part 3, only turned sideways. Do one small job at a
 4. Now make $x$ the subject. Turn $y = mx + b$ round to $x = (y - b)/m$, then put $y = y_k + 1$ in.
 5. Write the two squares you may colour next: the **left square** $(x_k, y_k + 1)$ — same column as before, and the **right square** $(x_k + 1, y_k + 1)$ — one column to the right.
 
-## Small steps 6 to 9: the two gaps and $p_k$ (steep slope)
+## Step-by-step guide: steps 6 to 9, the two gaps and $p_k$ (steep slope)
 <!-- bite: 6e405040-3703-4aec-a1ff-b8599804bc31 -->
 
 Now measure the gaps to the true line.
@@ -71,7 +64,7 @@ Now measure the gaps to the true line.
 8. Subtract the gaps: $d_{left} - d_{right}$. Open the brackets slowly and collect like terms.
 9. Multiply the whole answer by $dy$. This removes the fraction. Call the answer $p_k$. In short: $p_k = dy\,(d_{left} - d_{right})$, written out in full.
 
-## Small steps 10 to 12: the rule and how $p$ changes (steep slope)
+## Step-by-step guide: steps 10 to 12, the rule and how $p$ changes (steep slope)
 <!-- bite: 002fd960-709a-47d6-b90c-20563d0cebe2 -->
 
 Continue. Do not jump to the end.
@@ -80,19 +73,19 @@ Continue. Do not jump to the end.
 11. Now work out how $p$ changes. Write the formula for $p_{k+1}$. Under it, write the formula for $p_k$. Subtract the second from the first. The letter $c'$ is in both formulas, so it cancels. You now have $p_{k+1} - p_k$.
 12. $x$ can only do two things: stay the same, or move right by 1. Put each one into $p_{k+1} - p_k$. You get two answers. That is why the update is written as pieces: one piece for $p_k < 0$, one piece for $p_k \ge 0$.
 
-## Small steps 13 to 15: the first value, collecting, and checking (steep slope)
+## Step-by-step guide: steps 13 to 15, the first value, collecting and checking (steep slope)
 <!-- bite: 0810f3c1-3aa7-4b0b-b208-0c7914bbb7b2 -->
 
 13. Find the first value, $p_0$. Write the $p_k$ formula again. This time write $c'$ out in full; do not leave it as only "$c'$". Put the first square, $(x_0, y_0)$, into it. The first square is on the line, so you can replace $b$. Cancel the $y_0$ pair on its own line. Then cancel the $x_0$ pair on its own line. That leaves $p_0 = 2dx - dy$.
 14. Stop deriving here. Write every equation you found together in one list: the two gaps, their difference, $p_k$, the rule, the two updates, and $p_0$.
 15. Last job: check with real numbers. Pick one line, put its numbers into every equation in your list, and see whether the squares chosen really are the squares nearest the true line. The worked table below is that check.
 
-That is more than six steps, and that is the point: no step asks you to do two things at once.
+No step asks you to do two things at once.
 
-## Step 1 and Step 2: the candidates and the two distances
+## Steps 1 to 5: the true line position and the two candidates
 <!-- bite: 353b71b5-f20a-424e-a913-754ffc28c8c9 -->
 
-**Step 1.** Pixel $(x_k, y_k)$ has just been plotted.
+**Steps 1 to 5.** Pixel $(x_k, y_k)$ has just been plotted.
 
 The line is steep, so $y$ goes up by 1 every step. The next row is $y_k + 1$.
 
@@ -105,16 +98,16 @@ The two squares you may colour next are:
 - **the left pixel** $(x_k, y_k + 1)$: $x$ stays where it was;
 - **the right pixel** $(x_k + 1, y_k + 1)$: $x$ goes up by 1.
 
-## Step 2 continued: the two distances (steep slope)
+## Steps 6 and 7: the two gaps (steep slope)
 <!-- bite: 4848e677-cde5-43d1-8843-e7d8ac308aee -->
 
-**Step 2.** The distances are now sideways. First, the gap from the left square across to the line: that is $x - x_k$. Next, the gap from the line across to the right square: that is $(x_k + 1) - x$:
+**Steps 6 and 7.** The distances are now sideways. First, the gap from the left square across to the line: that is $x - x_k$. Next, the gap from the line across to the right square: that is $(x_k + 1) - x$:
 
 ![For a steep line the pixel at row y_k is plotted; at row y_k + 1 the true line sits at x between the left candidate x_k and the right candidate x_k + 1; d_left is the gap back to x_k and d_right the gap on to x_k + 1.](images/bresenham-two-distances-steep.svg)
 
 $$d_{left} = x - x_k \qquad d_{right} = (x_k + 1) - x$$
 
-## Step 3: the difference
+## Step 8: the difference
 <!-- bite: 09632725-8871-46d8-b6b5-76d4f2d0d013 -->
 
 **The left pixel is closer exactly when $d_{left} - d_{right} < 0$.** So we work out $d_{left} - d_{right}$, one operation per line.
@@ -131,7 +124,7 @@ $$\begin{aligned}
 &= x - x_k - x_k - 1 + x && \text{open the second bracket}
 \end{aligned}$$
 
-## Step 3 continued: collect the like terms (steep slope)
+## Step 8 continued: collect the like terms (steep slope)
 <!-- bite: ba177b38-e85e-40c1-871b-d132a98112b8 -->
 
 Now collect the like terms, one pair at a time. First the two $x$ terms:
@@ -146,15 +139,15 @@ $$\begin{aligned}
 &= 2x - 2x_k - 1 && \text{collect the } x_k \text{ terms}
 \end{aligned}$$
 
-Last, put the line's $x$ from Step 1 in, in place of $x$:
+Last, put the line's $x$ from step 4 in, in place of $x$:
 
 $$\begin{aligned}
 &= \frac{2(y_k + 1 - b)}{m} - 2x_k - 1 && \text{put } x = \frac{y_k + 1 - b}{m} \text{ in}
 \end{aligned}$$
 
-In the picture for Steps 1 and 2: negative means the red dot is nearer the left square, so $x$ stays.
+In the picture for steps 6 and 7: negative means the red dot is nearer the left square, so $x$ stays.
 
-## Step 4: clear the fraction to get the decision parameter
+## Step 9: clear the fraction to get the decision parameter
 <!-- bite: 70f55dbd-3d09-4d43-b932-122ebaa4794d -->
 
 The difference still has a fraction in it: $1/m$. First, rewrite that one fraction. Since $m = dy/dx$, dividing by $m$ is the same as multiplying by $dx/dy$ — so $1/m = dx/dy$, and $2/m = 2dx/dy$.
@@ -168,7 +161,7 @@ p_k = dy\,(d_{left} - d_{right}) &= dy\left[\frac{2dx}{dy}(y_k + 1 - b) - 2x_k -
 
 Multiplying by $dy$ is safe because $dy$ is positive, so the sign does not change — and the sign is all we use.
 
-## Step 4 continued: open the bracket and collect $c'$
+## Step 9 continued: open the bracket and collect $c'$
 <!-- bite: c7ff37bc-3a7d-46f8-af52-a3e145279bcd -->
 
 Next, open the first bracket, $2dx\,(y_k + 1 - b)$ — and only that bracket:
@@ -190,7 +183,7 @@ c' &= 2dx - 2dx\,b - dy && \text{the collected terms} \\
 c' &= 2dx(1 - b) - dy && \text{factor out } 2dx \text{ from the first two terms}
 \end{aligned}$$
 
-$c'$ is the same number at every step. The rule:
+$c'$ is the same number at every step. Step 10 is the rule:
 
 - **If $p_k < 0$, plot the left pixel $(x_k, y_k + 1)$**: $x$ stays.
 - **If $p_k \ge 0$, plot the right pixel $(x_k + 1, y_k + 1)$**: $x$ goes up by 1.
@@ -202,7 +195,7 @@ $c'$ is the same number at every step. The rule:
 
 For a steep line $p_k$ is $dy$ times the difference of these two gaps. When the true line sits nearer the left pixel, $d_{left} < d_{right}$, so $p_k$ is negative and the left pixel wins.
 
-## Step 5: the update
+## Step 11: how $p$ changes
 <!-- bite: 41135f05-5502-4bb0-9a56-7117f1bdd9dc -->
 
 We work out how $p$ *changes* from one step to the next, the same way as part 3.
@@ -228,7 +221,7 @@ $$\begin{aligned}
 &= 2dx - 2dy\,(x_{k+1} - x_k) && \text{put } y_{k+1} - y_k = 1 \text{ in}
 \end{aligned}$$
 
-## Step 5: the two updates
+## Step 12: the two updates
 <!-- bite: 23e0458f-5f6c-40d2-99ef-79a52a12aaa9 -->
 
 $x_{k+1} - x_k$ can only be 0 or 1. Work out each case on its own line:
@@ -242,7 +235,7 @@ So there are only two updates, written together as pieces:
 
 $$p_{k+1} = \begin{cases} p_k + 2dx & p_k < 0 \;\;(x \text{ stays}) \\ p_k + 2dx - 2dy & p_k \ge 0 \;\;(x \text{ goes up by } 1)\end{cases}$$
 
-## Step 6: the start value
+## Step 13: the start value
 <!-- bite: ce996902-7670-4061-acad-cbd6436c8bb5 -->
 
 We need $c'$ only once — for the very first value, $p_0$.
@@ -265,7 +258,7 @@ $$\begin{aligned}
 &= 2dx\,y_0 - 2dy\,x_0 + 2dx - 2dx\,b - dy && \text{open } 2dx(1-b)
 \end{aligned}$$
 
-## Step 6 continued: finding $2dx\,b$ without $b$ (steep slope)
+## Step 13 continued: finding $2dx\,b$ without $b$ (steep slope)
 <!-- bite: 2b53b5de-5959-4b8d-9e67-19322dcfe5ce -->
 
 Next, we need $2dx\,b$ without $b$ in it. **The start point is on the line**, exactly as in part 3, so $y_0 = m x_0 + b$.
@@ -282,7 +275,7 @@ $$\begin{aligned}
 b &= y_0 - \frac{dy}{dx}x_0 && \text{put } m = \frac{dy}{dx} \text{ in}
 \end{aligned}$$
 
-## Step 6 continued: multiplying by $2dx$ (steep slope)
+## Step 13 continued: multiplying by $2dx$ (steep slope)
 <!-- bite: 5e54b63b-ea81-4947-8d43-ad564fd2a277 -->
 
 Multiply both sides by $2dx$:
@@ -299,7 +292,7 @@ $$\begin{aligned}
 
 In the next bite, put that in place of $2dx\,b$ in $p_0$. Watch the minus sign in front of it this time.
 
-## Step 6: b cancels
+## Step 13 continued: $b$ cancels
 <!-- bite: a46d43b5-7d84-4434-a501-9183a2de6935 -->
 
 Now replace $2dx\,b$ in $p_0$ with $2dx\,y_0 - 2dy\,x_0$ — that replacement only, keeping the minus sign in front of the bracket:
@@ -316,7 +309,7 @@ $$\begin{aligned}
 &= 2dx\,y_0 - 2dy\,x_0 + 2dx - 2dx\,y_0 + 2dy\,x_0 - dy && \text{open the bracket}
 \end{aligned}$$
 
-## Step 6 continued: the cancellations (steep slope)
+## Step 13 continued: the cancellations (steep slope)
 <!-- bite: 7e2d293a-b4e0-43ab-9662-0176f6014ac0 -->
 
 Now bring the cancelling pairs next to each other — collect the $y_0$ terms together, and the $x_0$ terms together:
@@ -418,16 +411,16 @@ Swap $x$ with $y$ and $dx$ with $dy$ in one column, and you get the other.
 ## Writing it in the exam
 <!-- bite: 502bfa71-c246-4d2e-861d-5844055674ae -->
 
-The real paper's question: "With illustration, derive an expression to execute Bresenham's algorithm with slope greater than one" (8 of its 15 marks; the table and plot earn the rest). A marker looks for each step, so write each one as a numbered line:
+The real paper's question: "With illustration, derive an expression to execute Bresenham's algorithm with slope greater than one" — 15 marks for the derivation, the table and the plot together. In the exam, write the derivation as short numbered lines, in the order of the steps above, so the marker can follow it:
 
-1. **Set up (1 mark):** "$m > 1$, so step $y$; at row $y_k + 1$ the line is at $x = (y_k + 1 - b)/m$; the candidates are $x_k$ and $x_k + 1$."
-2. **Distances, with the drawing (2 marks):** draw the two candidate squares, the line crossing between them and $d_{left}$, $d_{right}$ marked; write both formulas.
-3. **Difference (1 mark):** $d_{left} - d_{right} = 2x - 2x_k - 1$.
-4. **Clear the fraction (2 marks):** multiply by $dy > 0$; get $p_k = 2dx\,y_k - 2dy\,x_k + c'$; state the rule ($p_k < 0$: $x$ stays; $p_k \ge 0$: $x + 1$).
-5. **Update (1 mark):** $p_{k+1} = p_k + 2dx$, or $p_k + 2dx - 2dy$.
-6. **Start (1 mark):** $p_0 = 2dx - dy$, saying why: the start point is on the line.
+1. **Set up (steps 1 to 5):** "$m > 1$, so step $y$; at row $y_k + 1$ the line is at $x = (y_k + 1 - b)/m$; the candidates are $x_k$ and $x_k + 1$."
+2. **The two gaps, with the drawing (steps 6 and 7):** draw the two candidate squares, the line crossing between them and $d_{left}$, $d_{right}$ marked; write both formulas.
+3. **The difference (step 8):** $d_{left} - d_{right} = 2x - 2x_k - 1$.
+4. **Clear the fraction and state the rule (steps 9 and 10):** multiply by $dy > 0$; get $p_k = 2dx\,y_k - 2dy\,x_k + c'$; state the rule ($p_k < 0$: $x$ stays; $p_k \ge 0$: $x + 1$).
+5. **The update (steps 11 and 12):** $p_{k+1} = p_k + 2dx$, or $p_k + 2dx - 2dy$.
+6. **The start value (step 13):** $p_0 = 2dx - dy$, saying why: the start point is on the line.
 
-**Done when** you can write the six lines and the drawing from a blank page in under ten minutes, and then check your $p_0$ against the long formula for one line of your own.
+**Done when** you can write these lines and the drawing from a blank page in under ten minutes, and then check your $p_0$ against the long formula for one line of your own.
 
 ## Bresenham worked: steep line (2, 1) to (5, 8)
 <!-- bite: af68eaef-2e20-44f0-b934-d2f06f52db74 -->
@@ -762,8 +755,8 @@ You can derive the steep case, draw a line in any of the eight directions, and r
 ## About this lesson
 <!-- bite: 398a74e2-f867-4598-b202-2424e4888e04 -->
 
-**Level:** Intermediate. **Covers:** Bresenham for $m > 1$ derived in full in six steps and again as fifteen plain, one-action-at-a-time steps, every line of algebra written out, with the exam write-up and the gentle and steep cases side by side; lines in every direction with $sx$ and $sy$, five steep worked tables drawn on the grid (a typical steep line, going left, going down, nearly vertical, nearly diagonal going down and left), and one integer-only program for every slope with its test cases.
+**Level:** Intermediate. **Covers:** Bresenham for $m > 1$ derived in full as fifteen plain, one-action-at-a-time steps, every line of algebra written out, with the exam write-up and the gentle and steep cases side by side; lines in every direction with $sx$ and $sy$, five steep worked tables drawn on the grid (a typical steep line, going left, going down, nearly vertical, nearly diagonal going down and left), and one integer-only program for every slope with its test cases.
 
-Part 4 of 6 on line drawing and antialiasing, in Part 1 of the course. **In the 2025/26 SSG 511 paper, Bresenham for slope > 1 was a 15-mark question: 8 for the derivation, 4 for the table, 3 for the plot.**
+Part 4 of 6 on line drawing and antialiasing, in Part 1 of the course. **In the 2025/26 SSG 511 paper, Bresenham for slope > 1 was a 15-mark question (derivation, table and plot together).**
 
 **Checked:** every line of the derivation (the difference, $p_k$ with its constant $c'$, the update and $p_0$) is checked with exact fractions against the true sideways distances on 400 random steep lines and the lesson's examples, by `scripts/diagrams/cg_bresenham_derivation.py`, which also draws the update picture. The tables for worked examples 3–5 are asserted, step by step, before their pictures are drawn by `scripts/diagrams/cg_more_examples.py`. The quiz answers were checked with the same trace.
