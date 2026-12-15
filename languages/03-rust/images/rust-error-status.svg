@@ -1,0 +1,49 @@
+<svg role="img" width="831pt" height="153pt"
+ viewBox="0.00 0.00 831.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>The error enum to status mapping shape from lesson 08: the not found variant maps to status 404 and the bad quantity variant to 400 with the errors own message as the body, while the Io variant logs its detail and returns status 500 with the generic body internal error so the underlying message never reaches the client.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 813.48,-135.41 813.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M228.6,-117.41C228.6,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 228.6,-80.33 228.6,-80.33 234.6,-80.33 240.6,-86.33 240.6,-92.33 240.6,-92.33 240.6,-105.41 240.6,-105.41 240.6,-111.41 234.6,-117.41 228.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="120.3" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">OrderNotFound</text>
+<text xml:space="preserve" text-anchor="middle" x="120.3" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">status 404, its own message as body</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M525.98,-37.08C525.98,-37.08 230.62,-37.08 230.62,-37.08 224.62,-37.08 218.62,-31.08 218.62,-25.08 218.62,-25.08 218.62,-12 218.62,-12 218.62,-6 224.62,0 230.62,0 230.62,0 525.98,0 525.98,0 531.98,0 537.98,-6 537.98,-12 537.98,-12 537.98,-25.08 537.98,-25.08 537.98,-31.08 531.98,-37.08 525.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="378.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WHAT THE CLIENT SEES</text>
+<text xml:space="preserve" text-anchor="middle" x="378.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">404 or 400 with the message, or 500 internal error</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M180.14,-79.7C218.89,-67.94 269.46,-52.58 309.81,-40.33"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="310.5,-43.05 317.34,-38.05 308.87,-37.69 310.5,-43.05"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M494.6,-117.41C494.6,-117.41 278,-117.41 278,-117.41 272,-117.41 266,-111.41 266,-105.41 266,-105.41 266,-92.33 266,-92.33 266,-86.33 272,-80.33 278,-80.33 278,-80.33 494.6,-80.33 494.6,-80.33 500.6,-80.33 506.6,-86.33 506.6,-92.33 506.6,-92.33 506.6,-105.41 506.6,-105.41 506.6,-111.41 500.6,-117.41 494.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="386.3" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BadQuantity</text>
+<text xml:space="preserve" text-anchor="middle" x="386.3" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">status 400, its own message as body</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M384.44,-79.7C383.46,-70.01 382.22,-57.89 381.11,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="383.9,-46.79 380.3,-39.11 378.33,-47.36 383.9,-46.79"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M783.47,-117.41C783.47,-117.41 557.12,-117.41 557.12,-117.41 551.12,-117.41 545.12,-111.41 545.12,-105.41 545.12,-105.41 545.12,-92.33 545.12,-92.33 545.12,-86.33 551.12,-80.33 557.12,-80.33 557.12,-80.33 783.47,-80.33 783.47,-80.33 789.47,-80.33 795.47,-86.33 795.47,-92.33 795.47,-92.33 795.47,-105.41 795.47,-105.41 795.47,-111.41 789.47,-117.41 783.47,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="670.3" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Io</text>
+<text xml:space="preserve" text-anchor="middle" x="670.3" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">status 500, detail logged, generic body</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M779.22,-37.08C779.22,-37.08 575.38,-37.08 575.38,-37.08 569.38,-37.08 563.38,-31.08 563.38,-25.08 563.38,-25.08 563.38,-12 563.38,-12 563.38,-6 569.38,0 575.38,0 575.38,0 779.22,0 779.22,0 785.22,0 791.22,-6 791.22,-12 791.22,-12 791.22,-25.08 791.22,-25.08 791.22,-31.08 785.22,-37.08 779.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="677.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE LOG LINE</text>
+<text xml:space="preserve" text-anchor="middle" x="677.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">internal error logged with the detail</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M671.92,-79.7C672.79,-70.01 673.87,-57.89 674.84,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="677.63,-47.33 675.55,-39.12 672.05,-46.84 677.63,-47.33"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M602.58,-79.7C558.43,-67.86 500.73,-52.38 454.91,-40.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="455.82,-37.44 447.37,-38.07 454.37,-42.85 455.82,-37.44"/>
+<text xml:space="preserve" text-anchor="middle" x="589.41" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;generic words only</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,40 @@
+<svg role="img" width="459pt" height="223pt"
+ viewBox="0.00 0.00 459.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>The static and dynamic dispatch copies from lesson 09 pictured as a model and not a measurement: the static generic forms stamp one copy of the notify body per concrete type used so Order and Article give two copies the compiler can inline, while the dyn form keeps one copy reached through a vtable lookup per call and lets one boxed collection hold both types.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 440.98,-205.49 440.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M191.1,-187.49C191.1,-187.49 12,-187.49 12,-187.49 6,-187.49 0,-181.49 0,-175.49 0,-175.49 0,-162.41 0,-162.41 0,-156.41 6,-150.41 12,-150.41 12,-150.41 191.1,-150.41 191.1,-150.41 197.1,-150.41 203.1,-156.41 203.1,-162.41 203.1,-162.41 203.1,-175.49 203.1,-175.49 203.1,-181.49 197.1,-187.49 191.1,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STATIC COPY FOR ORDER</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one specialised body, inlinable</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M310.6,-107.16C310.6,-107.16 116.5,-107.16 116.5,-107.16 110.5,-107.16 104.5,-101.16 104.5,-95.16 104.5,-95.16 104.5,-82.08 104.5,-82.08 104.5,-76.08 110.5,-70.08 116.5,-70.08 116.5,-70.08 310.6,-70.08 310.6,-70.08 316.6,-70.08 322.6,-76.08 322.6,-82.08 322.6,-82.08 322.6,-95.16 322.6,-95.16 322.6,-101.16 316.6,-107.16 310.6,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="213.55" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE DYNAMIC COPY</text>
+<text xml:space="preserve" text-anchor="middle" x="213.55" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reached by vtable lookup per call</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M108.51,-149.84C112.76,-140.8 119,-130.29 127.3,-123.16 132.24,-118.91 137.78,-115.17 143.61,-111.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.56,-114.54 150.36,-108.36 141.97,-109.57 144.56,-114.54"/>
+<text xml:space="preserve" text-anchor="middle" x="216.93" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same summarize call, different route</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M410.98,-187.49C410.98,-187.49 240.12,-187.49 240.12,-187.49 234.12,-187.49 228.12,-181.49 228.12,-175.49 228.12,-175.49 228.12,-162.41 228.12,-162.41 228.12,-156.41 234.12,-150.41 240.12,-150.41 240.12,-150.41 410.98,-150.41 410.98,-150.41 416.98,-150.41 422.98,-156.41 422.98,-162.41 422.98,-162.41 422.98,-175.49 422.98,-175.49 422.98,-181.49 416.98,-187.49 410.98,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="325.55" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STATIC COPY FOR ARTICLE</text>
+<text xml:space="preserve" text-anchor="middle" x="325.55" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a second specialised body</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M322.42,-149.81C320.01,-140.76 315.81,-130.25 308.55,-123.16 304.36,-119.07 299.65,-115.47 294.61,-112.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="296.12,-109.96 287.78,-108.45 293.37,-114.83 296.12,-109.96"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M300.1,-37.08C300.1,-37.08 127,-37.08 127,-37.08 121,-37.08 115,-31.08 115,-25.08 115,-25.08 115,-12 115,-12 115,-6 121,0 127,0 127,0 300.1,0 300.1,0 306.1,0 312.1,-6 312.1,-12 312.1,-12 312.1,-25.08 312.1,-25.08 312.1,-31.08 306.1,-37.08 300.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="213.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE BOXED COLLECTION</text>
+<text xml:space="preserve" text-anchor="middle" x="213.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Article and Order side by side</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M213.55,-69.73C213.55,-62.75 213.55,-54.59 213.55,-46.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="216.35,-47.06 213.55,-39.06 210.75,-47.06 216.35,-47.06"/>
+</g>
+</g>
+</svg>

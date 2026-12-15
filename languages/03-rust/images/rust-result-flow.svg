@@ -1,0 +1,47 @@
+<svg role="img" width="441pt" height="234pt"
+ viewBox="0.00 0.00 441.00 234.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Result and question mark propagation flow from lesson 07: the total is computed only on the path where the order is found and the quantity text parses to 3 giving 4500, while a failed parse or a missing order returns the error from the function at once and no total is computed on that path.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 215.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-215.74 422.6,-215.74 422.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M304.85,-197.74C304.85,-197.74 126.5,-197.74 126.5,-197.74 120.5,-197.74 114.5,-191.74 114.5,-185.74 114.5,-185.74 114.5,-172.66 114.5,-172.66 114.5,-166.66 120.5,-160.66 126.5,-160.66 126.5,-160.66 304.85,-160.66 304.85,-160.66 310.85,-160.66 316.85,-166.66 316.85,-172.66 316.85,-172.66 316.85,-185.74 316.85,-185.74 316.85,-191.74 310.85,-197.74 304.85,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="215.68" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">find_order then ok_or</text>
+<text xml:space="preserve" text-anchor="middle" x="215.68" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no such order becomes an Err</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M240.73,-117.41C240.73,-117.41 16.62,-117.41 16.62,-117.41 10.62,-117.41 4.63,-111.41 4.63,-105.41 4.63,-105.41 4.63,-92.33 4.63,-92.33 4.63,-86.33 10.63,-80.33 16.63,-80.33 16.63,-80.33 240.73,-80.33 240.73,-80.33 246.73,-80.33 252.73,-86.33 252.73,-92.33 252.73,-92.33 252.73,-105.41 252.73,-105.41 252.73,-111.41 246.73,-117.41 240.73,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="128.68" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">parse_quantity with the question mark</text>
+<text xml:space="preserve" text-anchor="middle" x="128.68" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">text two fails to parse</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M195.5,-160.03C183.64,-149.36 168.5,-135.72 155.63,-124.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="157.69,-122.22 149.87,-118.95 153.94,-126.39 157.69,-122.22"/>
+<text xml:space="preserve" text-anchor="middle" x="208.13" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;order found</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M392.6,-37.08C392.6,-37.08 212.75,-37.08 212.75,-37.08 206.75,-37.08 200.75,-31.08 200.75,-25.08 200.75,-25.08 200.75,-12 200.75,-12 200.75,-6 206.75,0 212.75,0 212.75,0 392.6,0 392.6,0 398.6,0 404.6,-6 404.6,-12 404.6,-12 404.6,-25.08 404.6,-25.08 404.6,-31.08 398.6,-37.08 392.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="302.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Err path returns at once</text>
+<text xml:space="preserve" text-anchor="middle" x="302.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the error travels up unchanged</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M231.52,-160.26C235.84,-155.26 240.49,-149.79 244.68,-144.66 254.35,-132.82 258.22,-130.76 265.68,-117.41 278.36,-94.68 288.44,-66.73 294.85,-46.52"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="297.49,-47.48 297.17,-39.01 292.14,-45.82 297.49,-47.48"/>
+<text xml:space="preserve" text-anchor="middle" x="293" y="-94.05" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;Err</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M163.35,-37.08C163.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 163.35,0 163.35,0 169.35,0 175.35,-6 175.35,-12 175.35,-12 175.35,-25.08 175.35,-25.08 175.35,-31.08 169.35,-37.08 163.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="87.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ok path continues</text>
+<text xml:space="preserve" text-anchor="middle" x="87.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1500 times 3 equals 4500</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M105.01,-79.97C100.39,-75.37 96.08,-70.08 93.18,-64.33 90.44,-58.92 88.85,-52.68 87.98,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="90.78,-46.57 87.25,-38.87 85.21,-47.09 90.78,-46.57"/>
+<text xml:space="preserve" text-anchor="middle" x="159.93" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;Ok unwraps and continues</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M189.8,-79.76C202.84,-75.23 216.38,-70.03 228.68,-64.33 242.09,-58.11 256.13,-50.06 268.33,-42.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="269.5,-45.06 274.77,-38.42 266.51,-40.33 269.5,-45.06"/>
+<text xml:space="preserve" text-anchor="middle" x="260.27" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;Err</text>
+</g>
+</g>
+</svg>

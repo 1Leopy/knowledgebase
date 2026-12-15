@@ -1,0 +1,61 @@
+<svg role="img" width="589pt" height="223pt"
+ viewBox="0.00 0.00 589.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>The order status sum type from lesson 06: each of its five variants carries exactly the data that state needs, so Preparing holds a station and a started time and Cancelled holds a reason, while the weak struct beside it admits sixteen field combinations including connected and failed at once that no variant can represent, and the match on the enum must cover every variant or rustc refuses it with error E0004.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 571.48,-205.49 571.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M63.6,-187.49C63.6,-187.49 17.25,-187.49 17.25,-187.49 11.25,-187.49 5.25,-181.49 5.25,-175.49 5.25,-175.49 5.25,-162.41 5.25,-162.41 5.25,-156.41 11.25,-150.41 17.25,-150.41 17.25,-150.41 63.6,-150.41 63.6,-150.41 69.6,-150.41 75.6,-156.41 75.6,-162.41 75.6,-162.41 75.6,-175.49 75.6,-175.49 75.6,-181.49 69.6,-187.49 63.6,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="40.43" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Pending</text>
+<text xml:space="preserve" text-anchor="middle" x="40.43" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no data</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M68.85,-107.16C68.85,-107.16 12,-107.16 12,-107.16 6,-107.16 0,-101.16 0,-95.16 0,-95.16 0,-82.08 0,-82.08 0,-76.08 6,-70.08 12,-70.08 12,-70.08 68.85,-70.08 68.85,-70.08 74.85,-70.08 80.85,-76.08 80.85,-82.08 80.85,-82.08 80.85,-95.16 80.85,-95.16 80.85,-101.16 74.85,-107.16 68.85,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="40.43" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Cancelled</text>
+<text xml:space="preserve" text-anchor="middle" x="40.43" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reason</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M40.43,-149.78C40.43,-140.09 40.43,-127.97 40.43,-117.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="43.23,-117.2 40.43,-109.2 37.63,-117.2 43.23,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="74.18" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;customer left</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M220.35,-187.49C220.35,-187.49 112.5,-187.49 112.5,-187.49 106.5,-187.49 100.5,-181.49 100.5,-175.49 100.5,-175.49 100.5,-162.41 100.5,-162.41 100.5,-156.41 106.5,-150.41 112.5,-150.41 112.5,-150.41 220.35,-150.41 220.35,-150.41 226.35,-150.41 232.35,-156.41 232.35,-162.41 232.35,-162.41 232.35,-175.49 232.35,-175.49 232.35,-181.49 226.35,-187.49 220.35,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="166.43" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Preparing</text>
+<text xml:space="preserve" text-anchor="middle" x="166.43" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">station and started</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M187.35,-107.16C187.35,-107.16 145.5,-107.16 145.5,-107.16 139.5,-107.16 133.5,-101.16 133.5,-95.16 133.5,-95.16 133.5,-82.08 133.5,-82.08 133.5,-76.08 139.5,-70.08 145.5,-70.08 145.5,-70.08 187.35,-70.08 187.35,-70.08 193.35,-70.08 199.35,-76.08 199.35,-82.08 199.35,-82.08 199.35,-95.16 199.35,-95.16 199.35,-101.16 193.35,-107.16 187.35,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="166.43" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ready</text>
+<text xml:space="preserve" text-anchor="middle" x="166.43" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no data</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M166.43,-149.78C166.43,-140.09 166.43,-127.97 166.43,-117.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.23,-117.2 166.43,-109.2 163.63,-117.2 169.23,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="211.43" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;station work done</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M187.35,-37.08C187.35,-37.08 145.5,-37.08 145.5,-37.08 139.5,-37.08 133.5,-31.08 133.5,-25.08 133.5,-25.08 133.5,-12 133.5,-12 133.5,-6 139.5,0 145.5,0 145.5,0 187.35,0 187.35,0 193.35,0 199.35,-6 199.35,-12 199.35,-12 199.35,-25.08 199.35,-25.08 199.35,-31.08 193.35,-37.08 187.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="166.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Served</text>
+<text xml:space="preserve" text-anchor="middle" x="166.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no data</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M166.43,-69.73C166.43,-62.75 166.43,-54.59 166.43,-46.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.23,-47.06 166.43,-39.06 163.63,-47.06 169.23,-47.06"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M523.85,-187.49C523.85,-187.49 269,-187.49 269,-187.49 263,-187.49 257,-181.49 257,-175.49 257,-175.49 257,-162.41 257,-162.41 257,-156.41 263,-150.41 269,-150.41 269,-150.41 523.85,-150.41 523.85,-150.41 529.85,-150.41 535.85,-156.41 535.85,-162.41 535.85,-162.41 535.85,-175.49 535.85,-175.49 535.85,-181.49 529.85,-187.49 523.85,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="396.43" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE WEAK STRUCT BY CONTRAST</text>
+<text xml:space="preserve" text-anchor="middle" x="396.43" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">two bools and two options: 16 combinations</text>
+</g>
+<g id="node7" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M541.48,-107.16C541.48,-107.16 251.38,-107.16 251.38,-107.16 245.38,-107.16 239.38,-101.16 239.38,-95.16 239.38,-95.16 239.38,-82.08 239.38,-82.08 239.38,-76.08 245.38,-70.08 251.38,-70.08 251.38,-70.08 541.48,-70.08 541.48,-70.08 547.48,-70.08 553.48,-76.08 553.48,-82.08 553.48,-82.08 553.48,-95.16 553.48,-95.16 553.48,-101.16 547.48,-107.16 541.48,-107.16"/>
+<text xml:space="preserve" text-anchor="middle" x="396.43" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">connected AND failed, socket while disconnected</text>
+<text xml:space="preserve" text-anchor="middle" x="396.43" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">states the enum cannot hold</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M396.43,-149.78C396.43,-140.09 396.43,-127.97 396.43,-117.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="399.23,-117.2 396.43,-109.2 393.63,-117.2 399.23,-117.2"/>
+<text xml:space="preserve" text-anchor="middle" x="435.43" y="-123.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;nothing stops it</text>
+</g>
+</g>
+</svg>
