@@ -1,0 +1,32 @@
+<svg role="img" width="306pt" height="238pt"
+ viewBox="0.00 0.00 306.00 238.00" xmlns="http://www.w3.org/2000/svg">
+<title>The lost restock two ways: Tunde and Kemi each read 3 portions and send totals of 13 and 8, so the last write wins and 10 cooked plates vanish from the books; sent as changes, the second update adds 5 to the 13 already there, and the pot holds the true 18.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 220.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-220.24 287.85,-220.24 287.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M233.1,-202.24C233.1,-202.24 36.75,-202.24 36.75,-202.24 30.75,-202.24 24.75,-196.24 24.75,-190.24 24.75,-190.24 24.75,-163.66 24.75,-163.66 24.75,-157.66 30.75,-151.66 36.75,-151.66 36.75,-151.66 233.1,-151.66 233.1,-151.66 239.1,-151.66 245.1,-157.66 245.1,-163.66 245.1,-163.66 245.1,-190.24 245.1,-190.24 245.1,-196.24 239.1,-202.24 233.1,-202.24"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-184.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sent as totals</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">both read 3, writes land 13 then 8</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the pot holds 18, the books say 8</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M257.85,-119.66C257.85,-119.66 12,-119.66 12,-119.66 6,-119.66 0,-113.66 0,-107.66 0,-107.66 0,-94.58 0,-94.58 0,-88.58 6,-82.58 12,-82.58 12,-82.58 257.85,-82.58 257.85,-82.58 263.85,-82.58 269.85,-88.58 269.85,-94.58 269.85,-94.58 269.85,-107.66 269.85,-107.66 269.85,-113.66 263.85,-119.66 257.85,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the second UPDATE waits on the row lock</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then adds to the new value</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-151.37C134.93,-144.33 134.93,-136.62 134.93,-129.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-129.57 134.93,-121.57 132.13,-129.57 137.73,-129.57"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M225.23,-50.58C225.23,-50.58 44.62,-50.58 44.62,-50.58 38.62,-50.58 32.63,-44.58 32.63,-38.58 32.63,-38.58 32.63,-12 32.63,-12 32.63,-6 38.63,0 44.63,0 44.63,0 225.23,0 225.23,0 231.23,0 237.23,-6 237.23,-12 237.23,-12 237.23,-38.58 237.23,-38.58 237.23,-44.58 231.23,-50.58 225.23,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sent as changes</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">portions_left = portions_left + 5</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 + 10 + 5 = 18, nothing lost</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-82.25C134.93,-75.65 134.93,-67.93 134.93,-60.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-60.48 134.93,-52.48 132.13,-60.48 137.73,-60.48"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg role="img" width="683pt" height="211pt"
+ viewBox="0.00 0.00 683.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two repositories behind one interface: the Dapper repository that main track runs, writing its SQL by hand, and the EF Core repository built behind the same IMenuRepository in this lesson and registered nowhere, so the service and the pin above it cannot tell which one answers.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 664.73,-193.24 664.73,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M452.48,-175.24C452.48,-175.24 184.12,-175.24 184.12,-175.24 178.12,-175.24 172.12,-169.24 172.12,-163.24 172.12,-163.24 172.12,-150.16 172.12,-150.16 172.12,-144.16 178.12,-138.16 184.12,-138.16 184.12,-138.16 452.48,-138.16 452.48,-138.16 458.48,-138.16 464.48,-144.16 464.48,-150.16 464.48,-150.16 464.48,-163.24 464.48,-163.24 464.48,-169.24 458.48,-175.24 452.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="318.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MenuService</text>
+<text xml:space="preserve" text-anchor="middle" x="318.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">asks IMenuRepository, never a concrete class</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M288.6,-106.16C288.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 288.6,-69.08 288.6,-69.08 294.6,-69.08 300.6,-75.08 300.6,-81.08 300.6,-81.08 300.6,-94.16 300.6,-94.16 300.6,-100.16 294.6,-106.16 288.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="150.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PostgresMenuRepository (registered)</text>
+<text xml:space="preserve" text-anchor="middle" x="150.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Dapper, SQL written by hand, aliases map rows</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M272.84,-137.55C251.73,-129.12 226.49,-119.04 204.41,-110.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="205.67,-107.71 197.21,-107.35 203.6,-112.92 205.67,-107.71"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M634.73,-106.16C634.73,-106.16 337.88,-106.16 337.88,-106.16 331.88,-106.16 325.88,-100.16 325.88,-94.16 325.88,-94.16 325.88,-81.08 325.88,-81.08 325.88,-75.08 331.88,-69.08 337.88,-69.08 337.88,-69.08 634.73,-69.08 634.73,-69.08 640.73,-69.08 646.73,-75.08 646.73,-81.08 646.73,-81.08 646.73,-94.16 646.73,-94.16 646.73,-100.16 640.73,-106.16 634.73,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="486.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EfMenuRepository (built here, registered nowhere)</text>
+<text xml:space="preserve" text-anchor="middle" x="486.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EF Core, LINQ translated to SQL</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M363.76,-137.55C384.87,-129.12 410.11,-119.04 432.19,-110.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="433,-112.92 439.39,-107.35 430.93,-107.71 433,-112.92"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M412.35,-37.08C412.35,-37.08 224.25,-37.08 224.25,-37.08 218.25,-37.08 212.25,-31.08 212.25,-25.08 212.25,-25.08 212.25,-12 212.25,-12 212.25,-6 218.25,0 224.25,0 224.25,0 412.35,0 412.35,0 418.35,0 424.35,-6 424.35,-12 424.35,-12 424.35,-25.08 424.35,-25.08 424.35,-31.08 418.35,-37.08 412.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="318.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">swapping is one registration line</text>
+<text xml:space="preserve" text-anchor="middle" x="318.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">nothing above the seam moves</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M195.76,-68.47C216.87,-60.04 242.11,-49.96 264.19,-41.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="265,-43.84 271.39,-38.27 262.93,-38.63 265,-43.84"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M440.84,-68.47C419.73,-60.04 394.49,-49.96 372.41,-41.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="373.67,-38.63 365.21,-38.27 371.6,-43.84 373.67,-38.63"/>
+</g>
+</g>
+</svg>

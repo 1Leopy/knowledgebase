@@ -1,0 +1,32 @@
+<svg role="img" width="581pt" height="156pt"
+ viewBox="0.00 0.00 581.00 156.00" xmlns="http://www.w3.org/2000/svg">
+<title>The N plus 1 in counts: 12 orders each naming a customer cost 13 queries with lazy loading, 1 for the orders and 1 per order, against 1 query with Include, which joins the customers in the same round trip.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 137.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-137.66 563.48,-137.66 563.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M241.35,-119.66C241.35,-119.66 12,-119.66 12,-119.66 6,-119.66 0,-113.66 0,-107.66 0,-107.66 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 241.35,-69.08 241.35,-69.08 247.35,-69.08 253.35,-75.08 253.35,-81.08 253.35,-81.08 253.35,-107.66 253.35,-107.66 253.35,-113.66 247.35,-119.66 241.35,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="126.68" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">without Include</text>
+<text xml:space="preserve" text-anchor="middle" x="126.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 query for the orders, then 1 per order</text>
+<text xml:space="preserve" text-anchor="middle" x="126.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 + 12 = 13 queries</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M387.1,-37.08C387.1,-37.08 150.25,-37.08 150.25,-37.08 144.25,-37.08 138.25,-31.08 138.25,-25.08 138.25,-25.08 138.25,-12 138.25,-12 138.25,-6 144.25,0 150.25,0 150.25,0 387.1,0 387.1,0 393.1,0 399.1,-6 399.1,-12 399.1,-12 399.1,-25.08 399.1,-25.08 399.1,-31.08 393.1,-37.08 387.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="268.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">watch the query count, not the wall clock</text>
+<text xml:space="preserve" text-anchor="middle" x="268.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">on 12 local rows the clock cannot see it</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.35,-68.58C190.96,-59.95 209.48,-50.32 225.68,-41.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="226.77,-44.48 232.57,-38.31 224.18,-39.52 226.77,-44.48"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M533.48,-119.66C533.48,-119.66 289.88,-119.66 289.88,-119.66 283.88,-119.66 277.88,-113.66 277.88,-107.66 277.88,-107.66 277.88,-81.08 277.88,-81.08 277.88,-75.08 283.88,-69.08 289.88,-69.08 289.88,-69.08 533.48,-69.08 533.48,-69.08 539.48,-69.08 545.48,-75.08 545.48,-81.08 545.48,-81.08 545.48,-107.66 545.48,-107.66 545.48,-113.66 539.48,-119.66 533.48,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="411.68" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">with Include</text>
+<text xml:space="preserve" text-anchor="middle" x="411.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 query, the JOIN brings customers along</text>
+<text xml:space="preserve" text-anchor="middle" x="411.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">13 down to 1</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M363.66,-68.58C346.94,-59.95 328.29,-50.32 311.98,-41.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="313.42,-39.49 305.02,-38.31 310.85,-44.46 313.42,-39.49"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg role="img" width="583pt" height="156pt"
+ viewBox="0.00 0.00 583.00 156.00" xmlns="http://www.w3.org/2000/svg">
+<title>The kitchen summary with an order committed between its first and second queries: at Read Committed the counts see 12 orders waiting while the takings already include the 13th; at Repeatable Read all three queries see the one snapshot from the first, and order 13 appears in the next summary.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 137.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-137.66 565.23,-137.66 565.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M261.6,-119.66C261.6,-119.66 12,-119.66 12,-119.66 6,-119.66 0,-113.66 0,-107.66 0,-107.66 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 261.6,-69.08 261.6,-69.08 267.6,-69.08 273.6,-75.08 273.6,-81.08 273.6,-81.08 273.6,-107.66 273.6,-107.66 273.6,-113.66 267.6,-119.66 261.6,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Read Committed</text>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12 orders waiting, takings include order 13</text>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each number true, together false</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M535.23,-119.66C535.23,-119.66 310.38,-119.66 310.38,-119.66 304.38,-119.66 298.38,-113.66 298.38,-107.66 298.38,-107.66 298.38,-81.08 298.38,-81.08 298.38,-75.08 304.38,-69.08 310.38,-69.08 310.38,-69.08 535.23,-69.08 535.23,-69.08 541.23,-69.08 547.23,-75.08 547.23,-81.08 547.23,-81.08 547.23,-107.66 547.23,-107.66 547.23,-113.66 541.23,-119.66 535.23,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="422.8" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Repeatable Read, read only</text>
+<text xml:space="preserve" text-anchor="middle" x="422.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">all three queries see the first snapshot</text>
+<text xml:space="preserve" text-anchor="middle" x="422.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">order 13 waits for the next summary</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M526.6,-37.08C526.6,-37.08 319,-37.08 319,-37.08 313,-37.08 307,-31.08 307,-25.08 307,-25.08 307,-12 307,-12 307,-6 313,0 319,0 319,0 526.6,0 526.6,0 532.6,0 538.6,-6 538.6,-12 538.6,-12 538.6,-25.08 538.6,-25.08 538.6,-31.08 532.6,-37.08 526.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="422.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the next summary</text>
+<text xml:space="preserve" text-anchor="middle" x="422.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">counts order 13 like everything else</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M422.8,-68.79C422.8,-61.75 422.8,-54.04 422.8,-46.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="425.6,-46.99 422.8,-38.99 420,-46.99 425.6,-46.99"/>
+</g>
+</g>
+</svg>
