@@ -1,0 +1,39 @@
+<svg role="img" width="634pt" height="197pt"
+ viewBox="0.00 0.00 634.00 197.00" xmlns="http://www.w3.org/2000/svg">
+<title>One generated document, three consumers: springdoc serves the OpenAPI document at /v3/api-docs (30 operations from API Docs 2), Swagger UI draws it and fires real requests, and a hand-built portal or a code generator reads the same JSON, so no consumer can drift from the API the controllers actually serve</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 179.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-179.08 615.95,-179.08 615.95,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M261.6,-99.08C261.6,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 261.6,-62 261.6,-62 267.6,-62 273.6,-68 273.6,-74 273.6,-74 273.6,-87.08 273.6,-87.08 273.6,-93.08 267.6,-99.08 261.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">springdoc serves /v3/api&#45;docs</text>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one document, 30 operations (API Docs 2)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M542.83,-161.08C542.83,-161.08 360.73,-161.08 360.73,-161.08 354.73,-161.08 348.73,-155.08 348.73,-149.08 348.73,-149.08 348.73,-136 348.73,-136 348.73,-130 354.73,-124 360.73,-124 360.73,-124 542.83,-124 542.83,-124 548.83,-124 554.83,-130 554.83,-136 554.83,-136 554.83,-149.08 554.83,-149.08 554.83,-155.08 548.83,-161.08 542.83,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="451.78" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Swagger UI at /swagger&#45;ui.html</text>
+<text xml:space="preserve" text-anchor="middle" x="451.78" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Try it out fires a real request</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M234.26,-99.65C269.36,-106.6 309.21,-114.5 345.07,-121.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="344.22,-124.29 352.61,-123.09 345.31,-118.79 344.22,-124.29"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M585.95,-99.08C585.95,-99.08 317.6,-99.08 317.6,-99.08 311.6,-99.08 305.6,-93.08 305.6,-87.08 305.6,-87.08 305.6,-74 305.6,-74 305.6,-68 311.6,-62 317.6,-62 317.6,-62 585.95,-62 585.95,-62 591.95,-62 597.95,-68 597.95,-74 597.95,-74 597.95,-87.08 597.95,-87.08 597.95,-93.08 591.95,-99.08 585.95,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="451.78" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a custom portal</text>
+<text xml:space="preserve" text-anchor="middle" x="451.78" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fetches the same JSON, renders its own page</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M274.16,-80.54C281.35,-80.54 288.58,-80.54 295.82,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="295.46,-83.34 303.46,-80.54 295.46,-77.74 295.46,-83.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M573.95,-37.08C573.95,-37.08 329.6,-37.08 329.6,-37.08 323.6,-37.08 317.6,-31.08 317.6,-25.08 317.6,-25.08 317.6,-12 317.6,-12 317.6,-6 323.6,0 329.6,0 329.6,0 573.95,0 573.95,0 579.95,0 585.95,-6 585.95,-12 585.95,-12 585.95,-25.08 585.95,-25.08 585.95,-31.08 579.95,-37.08 573.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="451.78" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">code generators</text>
+<text xml:space="preserve" text-anchor="middle" x="451.78" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">client types in the phone team&#39;s language</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M234.26,-61.43C269.36,-54.48 309.21,-46.58 345.07,-39.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="345.31,-42.29 352.61,-37.99 344.22,-36.79 345.31,-42.29"/>
+</g>
+</g>
+</svg>

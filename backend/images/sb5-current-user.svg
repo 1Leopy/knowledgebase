@@ -1,0 +1,39 @@
+<svg role="img" width="961pt" height="135pt"
+ viewBox="0.00 0.00 961.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Finding the current user and proving no route forgot: the authenticate filter verifies a Bearer token when one is sent, attaches the AuthUser (role re-read from the database) as a request attribute, and stashes a bad-token marker; the gate interceptor reads the handler annotation and throws into the advice (401 login-required or invalid-token with WWW-Authenticate); a handler argument resolver supplies the typed AuthUser; and the audit test enumerates the startup route inventory (35 operations: 30 + 5 auth) and fails when an expected gated handler lacks its annotation</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 943.3,-117.08 943.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M326.1,-99.08C326.1,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 326.1,-62 326.1,-62 332.1,-62 338.1,-68 338.1,-74 338.1,-74 338.1,-87.08 338.1,-87.08 338.1,-93.08 332.1,-99.08 326.1,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">AuthenticateFilter (every request)</text>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no header = anonymous; bad token = marker stashed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M656.45,-68.08C656.45,-68.08 382.1,-68.08 382.1,-68.08 376.1,-68.08 370.1,-62.08 370.1,-56.08 370.1,-56.08 370.1,-43 370.1,-43 370.1,-37 376.1,-31 382.1,-31 382.1,-31 656.45,-31 656.45,-31 662.45,-31 668.45,-37 668.45,-43 668.45,-43 668.45,-56.08 668.45,-56.08 668.45,-62.08 662.45,-68.08 656.45,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="519.27" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GateInterceptor reads @RequiresLogin</text>
+<text xml:space="preserve" text-anchor="middle" x="519.27" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">absent user = 401 login&#45;required (advice door)</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M338.55,-65.54C345.82,-64.89 353.09,-64.25 360.33,-63.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="360.25,-66.42 367.97,-62.92 359.75,-60.84 360.25,-66.42"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M913.3,-68.08C913.3,-68.08 712.45,-68.08 712.45,-68.08 706.45,-68.08 700.45,-62.08 700.45,-56.08 700.45,-56.08 700.45,-43 700.45,-43 700.45,-37 706.45,-31 712.45,-31 712.45,-31 913.3,-31 913.3,-31 919.3,-31 925.3,-37 925.3,-43 925.3,-43 925.3,-56.08 925.3,-56.08 925.3,-62.08 919.3,-68.08 913.3,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="812.88" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler parameter AuthUser</text>
+<text xml:space="preserve" text-anchor="middle" x="812.88" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">resolved from the request attribute</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M669.06,-49.54C676.37,-49.54 683.67,-49.54 690.88,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="690.45,-52.34 698.45,-49.54 690.45,-46.74 690.45,-52.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M303.22,-37.08C303.22,-37.08 34.87,-37.08 34.87,-37.08 28.87,-37.08 22.87,-31.08 22.87,-25.08 22.87,-25.08 22.87,-12 22.87,-12 22.87,-6 28.87,0 34.87,0 34.87,0 303.22,0 303.22,0 309.22,0 315.22,-6 315.22,-12 315.22,-12 315.22,-25.08 315.22,-25.08 315.22,-31.08 309.22,-37.08 303.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">route audit test over the handler inventory</text>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">35 operations; expected gated set must match</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M315.71,-31.51C330.45,-32.82 345.47,-34.16 360.33,-35.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="359.83,-38.25 368.05,-36.17 360.33,-32.67 359.83,-38.25"/>
+</g>
+</g>
+</svg>

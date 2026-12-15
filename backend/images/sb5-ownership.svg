@@ -1,0 +1,38 @@
+<svg role="img" width="1179pt" height="73pt"
+ viewBox="0.00 0.00 1179.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Choosing the refusal: not logged in is 401 login-required; logged in but the thing is public and the action forbidden is 403 not-allowed (a customer deleting a dish, or reading the kitchen summary); someone else's private order is 404 order-not-found, so its existence is never confirmed; the owner and staff read at 200; and the admin role route brings the document pin to 36 operations</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1161.15,-55.08 1161.15,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M197.85,-37.08C197.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 197.85,0 197.85,0 203.85,0 209.85,-6 209.85,-12 209.85,-12 209.85,-25.08 209.85,-25.08 209.85,-31.08 203.85,-37.08 197.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="104.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no login: 401 login&#45;required</text>
+<text xml:space="preserve" text-anchor="middle" x="104.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the app sends the user to log in</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M522.2,-37.08C522.2,-37.08 253.85,-37.08 253.85,-37.08 247.85,-37.08 241.85,-31.08 241.85,-25.08 241.85,-25.08 241.85,-12 241.85,-12 241.85,-6 247.85,0 253.85,0 253.85,0 522.2,0 522.2,0 528.2,0 534.2,-6 534.2,-12 534.2,-12 534.2,-25.08 534.2,-25.08 534.2,-31.08 528.2,-37.08 522.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="388.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">public thing, forbidden action: 403 not&#45;allowed</text>
+<text xml:space="preserve" text-anchor="middle" x="388.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deleting a dish, the kitchen summary</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M210.2,-18.54C217.34,-18.54 224.61,-18.54 231.94,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="231.73,-21.34 239.73,-18.54 231.73,-15.74 231.73,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M838.3,-37.08C838.3,-37.08 578.2,-37.08 578.2,-37.08 572.2,-37.08 566.2,-31.08 566.2,-25.08 566.2,-25.08 566.2,-12 566.2,-12 566.2,-6 572.2,0 578.2,0 578.2,0 838.3,0 838.3,0 844.3,0 850.3,-6 850.3,-12 850.3,-12 850.3,-25.08 850.3,-25.08 850.3,-31.08 844.3,-37.08 838.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="708.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">someone else&#39;s order: 404 order&#45;not&#45;found</text>
+<text xml:space="preserve" text-anchor="middle" x="708.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">as far as you are concerned it does not exist</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M534.63,-18.54C541.88,-18.54 549.17,-18.54 556.43,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="556.11,-21.34 564.11,-18.54 556.1,-15.74 556.11,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1131.15,-36.54C1131.15,-36.54 894.3,-36.54 894.3,-36.54 888.3,-36.54 882.3,-30.54 882.3,-24.54 882.3,-24.54 882.3,-12.54 882.3,-12.54 882.3,-6.54 888.3,-0.54 894.3,-0.54 894.3,-0.54 1131.15,-0.54 1131.15,-0.54 1137.15,-0.54 1143.15,-6.54 1143.15,-12.54 1143.15,-12.54 1143.15,-24.54 1143.15,-24.54 1143.15,-30.54 1137.15,-36.54 1131.15,-36.54"/>
+<text xml:space="preserve" text-anchor="middle" x="1012.72" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">your own order, or staff reading any: 200</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M850.75,-18.54C858.1,-18.54 865.48,-18.54 872.82,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="872.58,-21.34 880.58,-18.54 872.58,-15.74 872.58,-21.34"/>
+</g>
+</g>
+</svg>

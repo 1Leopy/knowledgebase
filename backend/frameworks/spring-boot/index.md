@@ -50,11 +50,11 @@ This subject builds **one production backend** from the first lesson to the last
 - [[backend/frameworks/spring-boot/03-designing-the-api-properly/025-api-design-and-documentation|025 — API Design & Documentation]]
 
 ### Part 3: who can do what
-- [[backend/frameworks/spring-boot/04-who-can-do-what/026-authentication-1|026 — Authentication 1: Passwords, Sessions and Tokens]]: argon2id password hashing, sessions versus tokens, and the tables. *Coming soon.*
-- [[backend/frameworks/spring-boot/04-who-can-do-what/027-authentication-2|027 — Authentication 2: Access and Refresh Tokens]]: signed JWTs, refresh tokens with rotation and reuse detection, and the auth service. *Coming soon.*
-- [[backend/frameworks/spring-boot/04-who-can-do-what/028-authentication-3|028 — Authentication 3: The Current User and the Routes]]: finding the current user on every request, the routes that need one, and attacking your own login. *Coming soon.*
-- [[backend/frameworks/spring-boot/04-who-can-do-what/029-authorization-1|029 — Authorization 1: One Policy, Checked at the Door]]: roles and permissions, a typed policy with no gaps, and permission checks on routes. *Coming soon.*
-- [[backend/frameworks/spring-boot/04-who-can-do-what/030-authorization-2|030 — Authorization 2: Whose Order Is It?]]: ownership checks in services that demand the actor, scoped lists, 401 versus 403 versus 404, and safe role changes. *Coming soon.*
+- [[backend/frameworks/spring-boot/04-who-can-do-what/026-authentication-1|026 — Authentication 1: Passwords, Sessions and Tokens]]: argon2id password hashing, sessions versus tokens, and the tables.
+- [[backend/frameworks/spring-boot/04-who-can-do-what/027-authentication-2|027 — Authentication 2: Access and Refresh Tokens]]: signed JWTs, refresh tokens with rotation and reuse detection, and the auth service.
+- [[backend/frameworks/spring-boot/04-who-can-do-what/028-authentication-3|028 — Authentication 3: The Current User and the Routes]]: finding the current user on every request, the routes that need one, and attacking your own login.
+- [[backend/frameworks/spring-boot/04-who-can-do-what/029-authorization-1|029 — Authorization 1: One Policy, Checked at the Door]]: roles and permissions, a typed policy with no gaps, and permission checks on routes.
+- [[backend/frameworks/spring-boot/04-who-can-do-what/030-authorization-2|030 — Authorization 2: Whose Order Is It?]]: ownership checks in services that demand the actor, scoped lists, 401 versus 403 versus 404, and safe role changes.
 - [[backend/frameworks/spring-boot/04-who-can-do-what/031-security-1|031 — Security 1: Headers, CORS and Rate Limits]]: security headers, what CORS is and isn't, general and login rate limits, and trusting the proxy. *Coming soon.*
 - [[backend/frameworks/spring-boot/04-who-can-do-what/032-security-2|032 — Security 2: Limits, Uploads and the Boring Things]]: size limits and timeouts, safe dish photo uploads, and the everyday habits. *Coming soon.*
 - [[backend/frameworks/spring-boot/04-who-can-do-what/033-idempotency-1|033 — Idempotency 1: Keys and the Store]]: which methods are already safe, the `Idempotency-Key` header, and a store that claims each key once. *Coming soon.*

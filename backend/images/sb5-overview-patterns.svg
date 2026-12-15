@@ -1,0 +1,57 @@
+<svg role="img" width="1810pt" height="73pt"
+ viewBox="0.00 0.00 1810.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The overview note as a map: seven kept sections, each naming where this subject already uses the pattern, from the outbound RestTemplate bean and the runtime error catalogue through config fallback, enum validation shims and business codes, to springdoc generating the OpenAPI document this arc counted at 30 operations</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1791.85,-55.08 1791.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M263.85,-37.08C263.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 263.85,0 263.85,0 269.85,0 275.85,-6 275.85,-12 275.85,-12 275.85,-25.08 275.85,-25.08 275.85,-31.08 269.85,-37.08 263.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="137.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RestTemplate: one @Bean outbound caller</text>
+<text xml:space="preserve" text-anchor="middle" x="137.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">webhooks and provider calls later</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M571.7,-37.08C571.7,-37.08 319.85,-37.08 319.85,-37.08 313.85,-37.08 307.85,-31.08 307.85,-25.08 307.85,-25.08 307.85,-12 307.85,-12 307.85,-6 313.85,0 319.85,0 319.85,0 571.7,0 571.7,0 577.7,0 583.7,-6 583.7,-12 583.7,-12 583.7,-25.08 583.7,-25.08 583.7,-31.08 577.7,-37.08 571.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="445.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the runtime error catalogue</text>
+<text xml:space="preserve" text-anchor="middle" x="445.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">advice doors in Errors 1&#45;2 name most rows</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M276.19,-18.54C283.45,-18.54 290.76,-18.54 298.04,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="297.74,-21.34 305.74,-18.54 297.74,-15.74 297.74,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M847.3,-37.08C847.3,-37.08 627.7,-37.08 627.7,-37.08 621.7,-37.08 615.7,-31.08 615.7,-25.08 615.7,-25.08 615.7,-12 615.7,-12 615.7,-6 621.7,0 627.7,0 627.7,0 847.3,0 847.3,0 853.3,0 859.3,-6 859.3,-12 859.3,-12 859.3,-25.08 859.3,-25.08 859.3,-31.08 853.3,-37.08 847.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="737.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">config fallback: caller wins, gaps filled</text>
+<text xml:space="preserve" text-anchor="middle" x="737.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">per&#45;request over registered defaults</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M584,-18.54C591.3,-18.54 598.63,-18.54 605.91,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="605.58,-21.34 613.58,-18.54 605.58,-15.74 605.58,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1123.65,-37.08C1123.65,-37.08 903.3,-37.08 903.3,-37.08 897.3,-37.08 891.3,-31.08 891.3,-25.08 891.3,-25.08 891.3,-12 891.3,-12 891.3,-6 897.3,0 903.3,0 903.3,0 1123.65,0 1123.65,0 1129.65,0 1135.65,-6 1135.65,-12 1135.65,-12 1135.65,-25.08 1135.65,-25.08 1135.65,-31.08 1129.65,-37.08 1123.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1013.47" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">enum validation + migration shims</text>
+<text xml:space="preserve" text-anchor="middle" x="1013.47" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">StatusChange, Role, Action in this arc</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M859.87,-18.54C867.11,-18.54 874.42,-18.54 881.7,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="881.39,-21.34 889.39,-18.54 881.39,-15.74 881.39,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1433.75,-37.08C1433.75,-37.08 1179.65,-37.08 1179.65,-37.08 1173.65,-37.08 1167.65,-31.08 1167.65,-25.08 1167.65,-25.08 1167.65,-12 1167.65,-12 1167.65,-6 1173.65,0 1179.65,0 1179.65,0 1433.75,0 1433.75,0 1439.75,0 1445.75,-6 1445.75,-12 1445.75,-12 1445.75,-25.08 1445.75,-25.08 1445.75,-31.08 1439.75,-37.08 1433.75,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1306.7" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">business codes over raw status</text>
+<text xml:space="preserve" text-anchor="middle" x="1306.7" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">for APIs that already speak them (sandbox)</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1136.29,-18.54C1143.53,-18.54 1150.84,-18.54 1158.16,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1157.92,-21.34 1165.92,-18.54 1157.92,-15.74 1157.92,-21.34"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1761.85,-37.08C1761.85,-37.08 1489.75,-37.08 1489.75,-37.08 1483.75,-37.08 1477.75,-31.08 1477.75,-25.08 1477.75,-25.08 1477.75,-12 1477.75,-12 1477.75,-6 1483.75,0 1489.75,0 1489.75,0 1761.85,0 1761.85,0 1767.85,0 1773.85,-6 1773.85,-12 1773.85,-12 1773.85,-25.08 1773.85,-25.08 1773.85,-31.08 1767.85,-37.08 1761.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1625.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">springdoc + OpenAPI: generated, pinned at 30</text>
+<text xml:space="preserve" text-anchor="middle" x="1625.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Swagger UI and portals consume one spec</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M1446.32,-18.54C1453.53,-18.54 1460.79,-18.54 1468.05,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1467.72,-21.34 1475.72,-18.54 1467.72,-15.74 1467.72,-21.34"/>
+</g>
+</g>
+</svg>
