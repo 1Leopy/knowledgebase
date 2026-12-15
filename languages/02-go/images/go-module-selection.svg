@@ -1,0 +1,50 @@
+<svg role="img" width="970pt" height="153pt"
+ viewBox="0.00 0.00 970.00 153.00" xmlns="http://www.w3.org/2000/svg">
+<title>Minimal version selection and the restructured module: the main module needs foo at version 1.2.0 and a dependency needs foo at 1.4.0 so the build selects 1.4.0 the lowest version satisfying both rather than the newest 1.9.0, the recorded go list output names menu/cmd/menu and menu/internal/menu, and a new major version carries its suffix in the import path so versions can coexist.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 135.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-135.41 951.72,-135.41 951.72,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M173.85,-117.41C173.85,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 173.85,-80.33 173.85,-80.33 179.85,-80.33 185.85,-86.33 185.85,-92.33 185.85,-92.33 185.85,-105.41 185.85,-105.41 185.85,-111.41 179.85,-117.41 173.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="92.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAIN MODULE REQUIRES</text>
+<text xml:space="preserve" text-anchor="middle" x="92.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">foo 1.2.0</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M526.47,-37.08C526.47,-37.08 305.37,-37.08 305.37,-37.08 299.37,-37.08 293.37,-31.08 293.37,-25.08 293.37,-25.08 293.37,-12 293.37,-12 293.37,-6 299.37,0 305.37,0 305.37,0 526.47,0 526.47,0 532.47,0 538.47,-6 538.47,-12 538.47,-12 538.47,-25.08 538.47,-25.08 538.47,-31.08 532.47,-37.08 526.47,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="415.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SELECTED BUILD VERSION</text>
+<text xml:space="preserve" text-anchor="middle" x="415.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">foo 1.4.0, the minimum satisfying both</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M167.84,-79.7C216.98,-67.79 281.3,-52.19 332.13,-39.86"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="332.55,-42.64 339.67,-38.03 331.23,-37.2 332.55,-42.64"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M381.35,-117.41C381.35,-117.41 222.5,-117.41 222.5,-117.41 216.5,-117.41 210.5,-111.41 210.5,-105.41 210.5,-105.41 210.5,-92.33 210.5,-92.33 210.5,-86.33 216.5,-80.33 222.5,-80.33 222.5,-80.33 381.35,-80.33 381.35,-80.33 387.35,-80.33 393.35,-86.33 393.35,-92.33 393.35,-92.33 393.35,-105.41 393.35,-105.41 393.35,-111.41 387.35,-117.41 381.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="301.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DEPENDENCY REQUIRES</text>
+<text xml:space="preserve" text-anchor="middle" x="301.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">foo 1.4.0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M328.37,-79.7C344.34,-68.73 364.85,-54.63 382.01,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="383.37,-45.3 388.38,-38.47 380.2,-40.69 383.37,-45.3"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M629.22,-117.41C629.22,-117.41 430.62,-117.41 430.62,-117.41 424.62,-117.41 418.62,-111.41 418.62,-105.41 418.62,-105.41 418.62,-92.33 418.62,-92.33 418.62,-86.33 424.62,-80.33 430.62,-80.33 430.62,-80.33 629.22,-80.33 629.22,-80.33 635.22,-80.33 641.22,-86.33 641.22,-92.33 641.22,-92.33 641.22,-105.41 641.22,-105.41 641.22,-111.41 635.22,-117.41 629.22,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="529.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NOT SELECTED</text>
+<text xml:space="preserve" text-anchor="middle" x="529.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">foo 1.9.0 exists but is not required</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M503.48,-79.7C487.51,-68.73 467,-54.63 449.84,-42.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="451.65,-40.69 443.47,-38.47 448.48,-45.3 451.65,-40.69"/>
+<text xml:space="preserve" text-anchor="middle" x="534.13" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;no edge: not required</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M921.72,-117.41C921.72,-117.41 678.12,-117.41 678.12,-117.41 672.12,-117.41 666.12,-111.41 666.12,-105.41 666.12,-105.41 666.12,-92.33 666.12,-92.33 666.12,-86.33 672.12,-80.33 678.12,-80.33 678.12,-80.33 921.72,-80.33 921.72,-80.33 927.72,-80.33 933.72,-86.33 933.72,-92.33 933.72,-92.33 933.72,-105.41 933.72,-105.41 933.72,-111.41 927.72,-117.41 921.72,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="799.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RESTRUCTURED MENU PACKAGES</text>
+<text xml:space="preserve" text-anchor="middle" x="799.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu/cmd/menu and menu/internal/menu</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M719.72,-79.76C681.92,-71.38 636.16,-61.45 594.92,-53.08 572.36,-48.5 548.14,-43.81 525.04,-39.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="525.78,-36.74 517.4,-38.01 524.74,-42.24 525.78,-36.74"/>
+<text xml:space="preserve" text-anchor="middle" x="732.65" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;module menu, go 1.26.10 recorded</text>
+</g>
+</g>
+</svg>

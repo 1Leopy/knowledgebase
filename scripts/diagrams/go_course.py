@@ -796,3 +796,146 @@ if __name__ == '__main__':
           BENCH_BUILDER['allocs_per_op'], '; selected foo',
           '.'.join(str(v) for v in SELECTED_VERSION), '; recorded GOMAXPROCS',
           RECORDED_GMP['gomaxprocs'])
+
+
+# ---------------------------------------------------------------- beast: capstone (lessons 14-16)
+# Appended 2026-12-15 for the capstone. The pipeline totals and the stub fetch
+# results below are the recorded runs of the scratch programme that was built
+# first and printed from (go1.26.10-X:nodwarf5 linux/amd64, standard library
+# only; fetch targets were a local httptest stub and a 127.0.0.1 stub only).
+# The benchmark rows are MEASURED, not modelled: three -benchmem runs on the
+# stated workload of 60000 entries over 2000 unique IPs. Only the inequalities
+# and the first-run values the bars draw are asserted; nanoseconds elsewhere
+# remain per-run observations.
+
+from svgkit import Svg  # noqa: E402
+
+CAPSTONE_SAMPLE_BYTES = [2326, 845, 153, 0, 2326, 87, 2326]
+CAPSTONE_SAMPLE_STATUSES = [200, 200, 404, 302, 200, 500, 200]
+CAPSTONE_FETCHED = [(200, 5), (404, 4)]
+CAPSTONE_BENCH_RUNS = [
+    # (scan_ns, scan_bytes, scan_allocs, map_ns, map_bytes, map_allocs)
+    (109377757, 512849, 60052, 5718311, 412178, 60041),
+    (106048737, 512851, 60052, 5679410, 412177, 60041),
+    (105389796, 512851, 60052, 5719402, 412177, 60041),
+]
+
+
+def capstone_pipeline_model():
+    """Lesson 14 sample totals, from the run printed there: eight lines,
+    seven valid, one malformed, byte counts with the dash as 0 summing to
+    8063, three unique IPs, classes 2xx=4 3xx=1 4xx=1 5xx=1, and the top
+    path /index.html at 3 with the four-way tie at 1 broken by path."""
+    assert sum(CAPSTONE_SAMPLE_BYTES) == 8063
+    assert len(CAPSTONE_SAMPLE_BYTES) == 7 and len(CAPSTONE_SAMPLE_STATUSES) == 7
+    classes = {}
+    for status in CAPSTONE_SAMPLE_STATUSES:
+        key = f"{status // 100}xx"
+        classes[key] = classes.get(key, 0) + 1
+    assert classes == {'2xx': 4, '3xx': 1, '4xx': 1, '5xx': 1}
+    paths = {'/index.html': 3, '/a.css': 1, '/missing': 1, '/login': 1, '/api/items': 1}
+    ranked = sorted(paths.items(), key=lambda kv: (-kv[1], kv[0]))
+    assert ranked[0] == ('/index.html', 3)
+    assert [p for p, _ in ranked[1:]] == ['/a.css', '/api/items', '/login', '/missing']
+
+
+def capstone_pipeline():
+    capstone_pipeline_model()
+    graph('capstone-pipeline', 'The logwatch-go pipeline from the capstone lessons: access log files feed a '
+          'regexp parser yielding a typed entry or a malformed marker per line, an aggregator folds the stream '
+          'into totals status classes top paths and unique IPs, then bounded URL fetching and an atomic report '
+          'writer complete the programme, with the sample totalling 7 valid and 1 malformed and 8063 bytes', f'''
+      files [label="ACCESS LOG FILES\\none CLF line per request"];
+      parser [label="REGEXP PARSER\\nanchored pattern, Entry or malformed"];
+      agg [label="AGGREGATOR\\none pass: totals, classes, top paths, unique IPs", fillcolor="{FILL['ok']}"];
+      fetch [label="BOUNDED FETCH\\nworker pool, results in input order"];
+      report [label="ATOMIC REPORT\\ntemp file, sync, rename over destination"];
+      files -> parser -> agg -> report;
+      agg -> fetch -> report;''', rankdir='TB')
+
+
+def capstone_pool_atomic_model():
+    """Lesson 15 stub run: two fetched URLs in argument order, 200 with
+    5 bytes and 404 with 4 bytes, filed by index although the pool limit
+    was 2. The topology edges model the closing rules; no timing asserted."""
+    assert CAPSTONE_FETCHED == [(200, 5), (404, 4)]
+    assert len(CAPSTONE_FETCHED) == 2
+
+
+def capstone_pool_atomic():
+    capstone_pool_atomic_model()
+    graph('capstone-pool-atomic', 'Bounded fetch and the atomic write in logwatch-go: a producer feeds indexed '
+          'jobs to workers over a jobs channel with at most the limit in flight, results return indexed on a '
+          'buffered channel closed by a coordinator after the workers finish and are filed back in input order, '
+          'then the rendered report is written to a temp file in the same directory, synced, closed and renamed '
+          'over the destination', f'''
+      producer [label="PRODUCER\\nfeeds URL indices, then closes jobs"];
+      jobs [label="JOBS CHANNEL\\nshared by the workers"];
+      workers [label="WORKERS, AT MOST LIMIT\\nfetch one, file an indexed result"];
+      results [label="RESULTS CHANNEL\\nbuffered, closed by coordinator after Wait"];
+      filed [label="FILED BY INDEX\\n200 and 5 bytes, then 404 and 4 bytes", fillcolor="{FILL['ok']}"];
+      tmp [label="TEMP FILE SAME DIRECTORY\\nwrite the whole report, sync, close"];
+      rename [label="RENAME OVER DESTINATION\\nreaders see old report or new one"];
+      producer -> jobs -> workers -> results -> filed -> tmp -> rename;''', rankdir='TB')
+
+
+def capstone_bench_model():
+    """Lesson 16 benchmark rows, MEASURED over three -count=3 runs on the
+    stated workload. Asserted: map below scan in nanoseconds, bytes and
+    allocations on every run, with the allocation gap exactly 11 (the
+    near-tie the lesson reads first). The bars draw run 1 only."""
+    assert len(CAPSTONE_BENCH_RUNS) == 3
+    for scan_ns, scan_b, scan_a, map_ns, map_b, map_a in CAPSTONE_BENCH_RUNS:
+        assert map_ns < scan_ns
+        assert map_b < scan_b
+        assert map_a < scan_a
+        assert scan_a - map_a == 11
+    first = CAPSTONE_BENCH_RUNS[0]
+    assert first == (109377757, 512849, 60052, 5718311, 412178, 60041)
+
+
+def capstone_bench_bars():
+    capstone_bench_model()
+    scan_ns, scan_b, scan_a, map_ns, map_b, map_a = CAPSTONE_BENCH_RUNS[0]
+    s = Svg(780, 360, 'Measured benchmark bars from the capstone runs over 60000 entries and 2000 unique IPs: '
+                      'list scan against map set in nanoseconds and bytes per operation, first recorded run')
+    s.text(390, 26, 'Measured on 60000 entries, 2000 unique IPs — first of three recorded runs', 15, weight='bold')
+    # Rows: label at left (anchor end, short), bar from x=180, value after the bar.
+    # ns bars: scan scaled to 400px, map proportional (min 8px so the bar shows).
+    s.text(172, 62, 'scan ns', 13, anchor='end')
+    s.rect(180, 44, 400, 26, '#fecaca', stroke=INK)
+    s.text(588, 62, f'{scan_ns}', 13, anchor='start')
+    s.text(172, 108, 'map ns', 13, anchor='end')
+    map_ns_w = max(8, 400 * map_ns / scan_ns)
+    s.rect(180, 90, map_ns_w, 26, '#a7f3d0', stroke=INK)
+    s.text(180 + map_ns_w + 8, 108, f'{map_ns}', 13, anchor='start')
+    s.text(172, 154, 'scan bytes', 13, anchor='end')
+    s.rect(180, 136, 400, 26, '#fecaca', stroke=INK)
+    s.text(588, 154, f'{scan_b}', 13, anchor='start')
+    s.text(172, 200, 'map bytes', 13, anchor='end')
+    map_b_w = 400 * map_b / scan_b
+    s.rect(180, 182, map_b_w, 26, '#a7f3d0', stroke=INK)
+    s.text(180 + map_b_w + 8, 200, f'{map_b}', 13, anchor='start')
+    s.text(180, 236, 'nanoseconds per operation, top pair; bytes per operation, bottom pair', 12, anchor='start')
+    s.text(390, 272, f'allocations per operation: scan {scan_a}, map {map_a}, gap 11 in all three runs', 13)
+    s.text(390, 300, '60000 of each count is one status-class string per entry, in both shapes', 12)
+    s.text(390, 326, 'Bars drawn to scale from run 1; orderings held in all three recorded runs', 12)
+    s.text(390, 350, 'go1.26.10-X:nodwarf5 linux/amd64, standard library only', 12)
+    s.save('go-capstone-bench-bars.svg', OUT)
+
+
+def beast_models():
+    capstone_pipeline_model()
+    capstone_pool_atomic_model()
+    capstone_bench_model()
+
+
+if __name__ == '__main__':
+    beast_models()
+    capstone_pipeline()
+    capstone_pool_atomic()
+    capstone_bench_bars()
+    print('go beast models passed; capstone sample bytes', sum(CAPSTONE_SAMPLE_BYTES),
+          '; fetched', CAPSTONE_FETCHED,
+          '; bench first-run scan ns', CAPSTONE_BENCH_RUNS[0][0],
+          'map ns', CAPSTONE_BENCH_RUNS[0][3])

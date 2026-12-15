@@ -1,0 +1,66 @@
+<svg role="img" width="1635pt" height="142pt"
+ viewBox="0.00 0.00 1635.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>The standard library map for the menu programme: io streams and copies with a limit, net http routes the dish path and serves JSON, encoding json marshals exported fields only, time formats the reference layout and measures with Since, log slog writes structured JSON, and os flag strings strconv and bytes handle environment flags and text, all feeding the one menu programme.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 1616.6,-124.16 1616.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M200.85,-106.16C200.85,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 200.85,-69.08 200.85,-69.08 206.85,-69.08 212.85,-75.08 212.85,-81.08 212.85,-81.08 212.85,-94.16 212.85,-94.16 212.85,-100.16 206.85,-106.16 200.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="106.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">io</text>
+<text xml:space="preserve" text-anchor="middle" x="106.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Reader Writer Copy LimitReader</text>
+</g>
+<g id="node7" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M994.35,-37.08C994.35,-37.08 838.5,-37.08 838.5,-37.08 832.5,-37.08 826.5,-31.08 826.5,-25.08 826.5,-25.08 826.5,-12 826.5,-12 826.5,-6 832.5,0 838.5,0 838.5,0 994.35,0 994.35,0 1000.35,0 1006.35,-6 1006.35,-12 1006.35,-12 1006.35,-25.08 1006.35,-25.08 1006.35,-31.08 1000.35,-37.08 994.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="916.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE MENU PROGRAMME</text>
+<text xml:space="preserve" text-anchor="middle" x="916.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">report, handler and logs</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M213.41,-70.46C217.47,-69.98 221.48,-69.51 225.42,-69.08 435.15,-46.14 681.9,-31.38 816.46,-24.36"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="816.6,-27.15 824.45,-23.94 816.31,-21.56 816.6,-27.15"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M577.22,-106.16C577.22,-106.16 249.62,-106.16 249.62,-106.16 243.62,-106.16 237.62,-100.16 237.62,-94.16 237.62,-94.16 237.62,-81.08 237.62,-81.08 237.62,-75.08 243.62,-69.08 249.62,-69.08 249.62,-69.08 577.22,-69.08 577.22,-69.08 583.22,-69.08 589.22,-75.08 589.22,-81.08 589.22,-81.08 589.22,-94.16 589.22,-94.16 589.22,-100.16 583.22,-106.16 577.22,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="413.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">net/http</text>
+<text xml:space="preserve" text-anchor="middle" x="413.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ServeMux GET dishes by name, explicit Server timeouts</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M549.54,-68.47C633.84,-57.23 740.21,-43.04 816.68,-32.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="816.8,-35.65 824.36,-31.82 816.06,-30.1 816.8,-35.65"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M914.72,-106.16C914.72,-106.16 626.12,-106.16 626.12,-106.16 620.12,-106.16 614.12,-100.16 614.12,-94.16 614.12,-94.16 614.12,-81.08 614.12,-81.08 614.12,-75.08 620.12,-69.08 626.12,-69.08 626.12,-69.08 914.72,-69.08 914.72,-69.08 920.72,-69.08 926.72,-75.08 926.72,-81.08 926.72,-81.08 926.72,-94.16 926.72,-94.16 926.72,-100.16 920.72,-106.16 914.72,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="770.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">encoding/json</text>
+<text xml:space="preserve" text-anchor="middle" x="770.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Marshal Unmarshal Encoder, exported fields only</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M809.93,-68.47C827.95,-60.19 849.44,-50.32 868.38,-41.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="869.41,-44.22 875.51,-38.34 867.07,-39.13 869.41,-44.22"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1160.97,-106.16C1160.97,-106.16 963.88,-106.16 963.88,-106.16 957.88,-106.16 951.88,-100.16 951.88,-94.16 951.88,-94.16 951.88,-81.08 951.88,-81.08 951.88,-75.08 957.88,-69.08 963.88,-69.08 963.88,-69.08 1160.97,-69.08 1160.97,-69.08 1166.97,-69.08 1172.97,-75.08 1172.97,-81.08 1172.97,-81.08 1172.97,-94.16 1172.97,-94.16 1172.97,-100.16 1166.97,-106.16 1160.97,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="1062.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">time</text>
+<text xml:space="preserve" text-anchor="middle" x="1062.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reference layout, RFC3339, Since</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M1022.92,-68.47C1004.9,-60.19 983.41,-50.32 964.47,-41.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="965.78,-39.13 957.34,-38.34 963.44,-44.22 965.78,-39.13"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1358.97,-106.16C1358.97,-106.16 1209.88,-106.16 1209.88,-106.16 1203.88,-106.16 1197.88,-100.16 1197.88,-94.16 1197.88,-94.16 1197.88,-81.08 1197.88,-81.08 1197.88,-75.08 1203.88,-69.08 1209.88,-69.08 1209.88,-69.08 1358.97,-69.08 1358.97,-69.08 1364.97,-69.08 1370.97,-75.08 1370.97,-81.08 1370.97,-81.08 1370.97,-94.16 1370.97,-94.16 1370.97,-100.16 1364.97,-106.16 1358.97,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="1284.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">log/slog</text>
+<text xml:space="preserve" text-anchor="middle" x="1284.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">structured JSON log lines</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M1197.68,-70.81C1143.23,-60.88 1072.84,-48.05 1016.1,-37.71"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1016.61,-34.96 1008.24,-36.28 1015.61,-40.47 1016.61,-34.96"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1586.6,-106.16C1586.6,-106.16 1408.25,-106.16 1408.25,-106.16 1402.25,-106.16 1396.25,-100.16 1396.25,-94.16 1396.25,-94.16 1396.25,-81.08 1396.25,-81.08 1396.25,-75.08 1402.25,-69.08 1408.25,-69.08 1408.25,-69.08 1586.6,-69.08 1586.6,-69.08 1592.6,-69.08 1598.6,-75.08 1598.6,-81.08 1598.6,-81.08 1598.6,-94.16 1598.6,-94.16 1598.6,-100.16 1592.6,-106.16 1586.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="1497.42" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">os flag strings strconv bytes</text>
+<text xml:space="preserve" text-anchor="middle" x="1497.42" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">environment, flags, builder text</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M1395.84,-70.74C1391.65,-70.17 1387.5,-69.61 1383.42,-69.08 1257.06,-52.67 1110.92,-37.83 1016.26,-28.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="1016.71,-25.99 1008.48,-28.02 1016.18,-31.57 1016.71,-25.99"/>
+</g>
+</g>
+</svg>
