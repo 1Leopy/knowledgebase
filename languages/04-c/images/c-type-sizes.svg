@@ -1,0 +1,41 @@
+<svg role="img" width="707pt" height="156pt"
+ viewBox="0.00 0.00 707.00 156.00" xmlns="http://www.w3.org/2000/svg">
+<title>Measured type sizes in bytes on the recording machine: char signed char and unsigned char are 1, short is 2, int is 4, long and long long are both 8, float is 4, double is 8, long double is 16, bool is 1, and a void pointer, size t and ptrdiff t are each 8, with int32 t at 4 and uint64 t at 8, values measured there and not promised anywhere else.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 137.66)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-137.66 688.98,-137.66 688.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M173.1,-119.66C173.1,-119.66 12,-119.66 12,-119.66 6,-119.66 0,-113.66 0,-107.66 0,-107.66 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 173.1,-69.08 173.1,-69.08 179.1,-69.08 185.1,-75.08 185.1,-81.08 185.1,-81.08 185.1,-107.66 185.1,-107.66 185.1,-113.66 179.1,-119.66 173.1,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEASURED SMALL</text>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">char 1, short 2, int 4, bool 1</text>
+<text xml:space="preserve" text-anchor="middle" x="92.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">int32_t 4</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M485.73,-37.08C485.73,-37.08 169.38,-37.08 169.38,-37.08 163.38,-37.08 157.38,-31.08 157.38,-25.08 157.38,-25.08 157.38,-12 157.38,-12 157.38,-6 163.38,0 169.38,0 169.38,0 485.73,0 485.73,0 491.73,0 497.73,-6 497.73,-12 497.73,-12 497.73,-25.08 497.73,-25.08 497.73,-31.08 491.73,-37.08 485.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="327.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NOT PROMISED</text>
+<text xml:space="preserve" text-anchor="middle" x="327.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the standard sets minimums only; measure with sizeof</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M171.78,-68.48C200.76,-59.37 233.22,-49.18 260.98,-40.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="261.58,-43.2 268.37,-38.13 259.9,-37.86 261.58,-43.2"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M432.85,-112.91C432.85,-112.91 222.25,-112.91 222.25,-112.91 216.25,-112.91 210.25,-106.91 210.25,-100.91 210.25,-100.91 210.25,-87.83 210.25,-87.83 210.25,-81.83 216.25,-75.83 222.25,-75.83 222.25,-75.83 432.85,-75.83 432.85,-75.83 438.85,-75.83 444.85,-81.83 444.85,-87.83 444.85,-87.83 444.85,-100.91 444.85,-100.91 444.85,-106.91 438.85,-112.91 432.85,-112.91"/>
+<text xml:space="preserve" text-anchor="middle" x="327.55" y="-95.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEASURED LONG</text>
+<text xml:space="preserve" text-anchor="middle" x="327.55" y="-82.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">long 8, long long 8, float 4, double 8</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M327.55,-75.5C327.55,-66.95 327.55,-56.52 327.55,-46.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="330.35,-47.02 327.55,-39.02 324.75,-47.02 330.35,-47.02"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M658.97,-119.66C658.97,-119.66 482.12,-119.66 482.12,-119.66 476.12,-119.66 470.12,-113.66 470.12,-107.66 470.12,-107.66 470.12,-81.08 470.12,-81.08 470.12,-75.08 476.12,-69.08 482.12,-69.08 482.12,-69.08 658.97,-69.08 658.97,-69.08 664.97,-69.08 670.97,-75.08 670.97,-81.08 670.97,-81.08 670.97,-107.66 670.97,-107.66 670.97,-113.66 664.97,-119.66 658.97,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="570.55" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEASURED POINTER KINDS</text>
+<text xml:space="preserve" text-anchor="middle" x="570.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">void star 8, size_t 8, ptrdiff_t 8</text>
+<text xml:space="preserve" text-anchor="middle" x="570.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">uint64_t 8, long double 16</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M488.62,-68.48C458.53,-59.33 424.8,-49.09 396.01,-40.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="397.16,-37.76 388.69,-38.12 395.54,-43.12 397.16,-37.76"/>
+</g>
+</g>
+</svg>

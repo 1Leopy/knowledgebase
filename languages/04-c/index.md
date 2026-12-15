@@ -6,7 +6,7 @@
 
 A language from 1972 that is still underneath everything you use. Small enough to hold entirely in your head, close enough to the machine that reading it teaches you what the machine does, and unsafe enough that it has generated most of the security industry.
 
-**~19,000 words across 13 notes.** Built August 2026, cross-referenced against [roadmap.sh C++](https://roadmap.sh/cpp) and the C standard.
+**~42,000 words across 13 notes** (plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh C++](https://roadmap.sh/cpp) and the C standard. Lessons 01–05 revised to the teaching standard Dec 2026 (batch 1: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run under gcc 16.2.1 `-std=c17 -Wall -Wextra` — sanitizers unavailable on the recording machine, so sanitizer demos are labelled fragments); 06–13 still in reference shape.
 
 **Source: `[reference]`.** No C project in this vault yet. The first one belongs in [[project-ideas|Project Ideas]] — and C is the language where the gap between reading and building is widest, because the failure modes are silent. [[PRIMETECHIE|Reading is not a rank.]]
 
