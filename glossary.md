@@ -57,6 +57,7 @@ everywhere at once.
 | **CMOS** | complementary metal-oxide-semiconductor |
 | **CMS** | content management system |
 | **CORS** | cross-origin resource sharing |
+| **CPD** | continuing professional development, the logged ongoing learning some certifications (such as PRINCE2) require to keep a certification valid |
 | **CPU** | central processing unit |
 | **CQL** | Cassandra Query Language, Cassandra's SQL-like language |
 | **CRC** | cyclic redundancy check |
@@ -162,8 +163,10 @@ everywhere at once.
 | **PID** | proportional-integral-derivative |
 | **PIE** | position-independent executable |
 | **PITR** | point-in-time recovery: restore a backup, then replay logs up to a chosen moment |
+| **PMO** | project management office, the part of an organisation that sets project standards, templates and oversight; supportive PMOs advise, controlling PMOs enforce standards, directive PMOs run projects directly |
 | **PPM** | portable pixmap, a plain-text image format |
 | **PWM** | pulse-width modulation |
+| **RACI** | Responsible, Accountable, Consulted, Informed: a responsibility chart assigning each decision exactly one accountable owner, those who do the work, those asked, and those told afterwards |
 | **RAG** | retrieval-augmented generation |
 | **RAM** | random-access memory |
 | **RCU** | read capacity unit, DynamoDB billing unit for reads: one strongly consistent read per second of an item up to 4 KB, or two eventually consistent |

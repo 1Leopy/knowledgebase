@@ -46,7 +46,9 @@ NOT_ACRONYMS = {"ID", "C11", "C17", "C23", "C99", "ASP", "NET", "OK", "II", "NVI
                 # ordinary words shouted by context, not abbreviations: DISH# single-table key prefixes, the dish JOLLOF, and the WRITTEN-NOT-RUN honesty label
                 "DISH", "JOLLOF", "RUN", "WRITTEN",
                 # expand-and-contract migration step words, ordinary English shouted as step names (EXPAND, DUAL WRITE, MIGRATE, CONTRACT in a LATER deploy)
-                "DUAL", "EXPAND", "LATER", "MIGRATE", "WRITE"}  # English/SQl words (IS NULL; VACUUM FULL; ALLOW FILTERING; NOT IN), not acronyms
+                "DUAL", "EXPAND", "LATER", "MIGRATE", "WRITE",
+                # NEVER as an ordinary emphatic word in prose (never paste values into SQL), not an abbreviation
+                "NEVER"}  # English/SQl words (IS NULL; VACUUM FULL; ALLOW FILTERING; NOT IN), not acronyms
 
 
 def lessons_from_courses() -> list[pathlib.Path]:
