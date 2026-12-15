@@ -5,7 +5,9 @@ kind: interview-bank
 
 # Backend Interview Questions: Production Debugging
 
-These questions ask one thing: when a live system is slow or failing, can you narrow down the cause instead of guessing? Every one of them was asked in a real interview in August 2026, one that went badly, which is why they're worth drilling. It's [[PRIMETECHIE|Rank II, the Diagnostician]].
+**Production debugging is narrowing down why a live system is slow or failing, instead of guessing.**
+
+These questions ask whether you can do it. Every one of them was asked in a real interview in August 2026, one that went badly, which is why they're worth drilling. It's [[PRIMETECHIE|Rank II, the Diagnostician]].
 
 ## Reading the signals
 

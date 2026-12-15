@@ -4,7 +4,7 @@ id: cedfe1fe-34fd-416d-85f8-a62e1f4e0cd1
 
 # Data with PostgreSQL 3: The Last Plate
 
-The menu lives in Postgres now. But Mama has one plate of jollof left, and Ada and Bayo order it at the same moment. So who gets it, and how do we make sure it's never both?
+**A transaction is a group of SQL statements that succeed or fail together, so nothing in between is ever seen half-done.**
 
 ## Before you start
 <!-- bite: 5ff578df-1af8-40d9-93dd-fc1a2c3137d6 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a transaction is
 <!-- bite: 4d097416-0c18-452e-81df-e102f3ef6a3f -->
 
-A transaction is a group of SQL statements that succeed or fail together: `BEGIN`, the statements, then `COMMIT` to keep them all or `ROLLBACK` to undo them all. Nothing in between is ever seen half-done.
+The menu lives in Postgres now. But Mama has one plate of jollof left, and Ada and Bayo order it at the same moment. So who gets it, and how do we make sure it's never both? You open one with `BEGIN`, run the statements, then `COMMIT` to keep them all or `ROLLBACK` to undo them all.
 
 This is part 3 of 3. We meet a race condition, fix it inside one statement, wrap the order in a transaction, build the orders feature on it, and then race two orders for real.
 

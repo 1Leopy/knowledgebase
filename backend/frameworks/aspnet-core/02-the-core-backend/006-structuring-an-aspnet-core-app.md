@@ -4,7 +4,7 @@ id: 80b03033-f80a-45e5-8f71-c45317c7cdd6
 
 # Structuring an ASP.NET Core App
 
-Middleware wrapped the endpoints, and the style lesson named the declarations — but everything still lives in one file. Dishes, rules, HTTP and records share a single `Program.cs` with no rooms. So how does the app get a structure a maintainer can navigate? That giving-of-rooms is this lesson.
+**Structuring an app is giving each job its own file, so a reader finds the dishes, the rules and the HTTP by folder instead of by memory.**
 
 ## Before you start
 <!-- bite: 489c6258-f3c7-4982-868b-d23a4550607f -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What structuring an app is
 <!-- bite: 513e2b2c-c06b-46eb-b8bc-16b76de8d701 -->
 
-**Structuring an app is giving each job its own file, so a reader finds the dishes, the rules and the HTTP by folder instead of by memory.** The menu's data lives in a store, the menu's rules live in a service, and the menu's HTTP lives in an endpoints file that maps a group of routes onto that service. `Program.cs` stops being a room where everything lives and becomes what lesson 002's phases always said it was: the composition root, the short program that builds the pieces, composes the chain in order, and starts the server.
+Middleware wrapped the endpoints, and the style lesson named the declarations, but everything still lives in one file. Dishes, rules, HTTP and records share a single `Program.cs` with no rooms. So how does the app get a structure a maintainer can navigate? The menu's data lives in a store, the menu's rules live in a service, and the menu's HTTP lives in an endpoints file that maps a group of routes onto that service. `Program.cs` stops being a room where everything lives and becomes what lesson 002's phases always said it was: the composition root, the short program that builds the pieces, composes the chain in order, and starts the server.
 
 The framework will not impose any of this for you — that is the subject's one idea, from lesson 004. What it gives you is the raw material: one folder per feature, ordinary classes for the layers, and a composition root whose order is the app's behaviour made readable. Spring Boot prescribes more of this shape; Express prescribes none. This subject imposes it itself, in this lesson, on purpose.
 

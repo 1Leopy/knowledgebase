@@ -4,7 +4,7 @@ id: 81c30995-7061-4320-aa26-49df61d560bf
 
 # Optional 014b: Prisma 1 — The Menu Repository
 
-Optional 014a put Prisma at the far end of the spectrum. What does that look like inside Mama Put's Nest modules? This lesson builds it — starting from the Prisma 7 setup notes this subject began with.
+**Prisma is a schema-first ORM: you describe your models in a schema file, and it generates a typed client and the SQL migrations from it.**
 
 ## Before you start
 <!-- bite: 000416a4-1955-42ff-9726-b3173270d270 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Prisma is, in this lesson
 <!-- bite: e9558d57-eea1-4999-b73b-8881b4e7efa3 -->
 
-Prisma is a schema-first ORM with three moving parts you will touch: a **schema file** describing your models, a **generated client** built from that schema (typed methods like `prisma.dish.findMany`), and **Prisma Migrate** for turning schema changes into SQL migrations. Our tables already exist, created by lesson 012's runner. So in this detour the schema file is a *description* of migrations 001/002, the client is generated from it, and Migrate stays in its box until the last section of 014c, where we decide who owns the table history from now on.
+Optional 014a put Prisma at the far end of the spectrum. What does that look like inside Mama Put's Nest modules? There are three moving parts you will touch: a **schema file** describing your models, a **generated client** built from that schema (typed methods like `prisma.dish.findMany`), and **Prisma Migrate** for turning schema changes into SQL migrations. Our tables already exist, created by lesson 012's runner. So in this detour the schema file is a *description* of migrations 001/002, the client is generated from it, and Migrate stays in its box until the last section of 014c, where we decide who owns the table history from now on.
 
 ## Where we stopped
 <!-- bite: 306461f9-4706-4229-b5b3-f8e0d1b12d51 -->

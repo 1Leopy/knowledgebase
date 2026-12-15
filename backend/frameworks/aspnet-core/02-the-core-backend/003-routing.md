@@ -4,7 +4,7 @@ id: f6d769df-3a72-4294-bc35-03b02f4cf11d
 
 # Routing
 
-Lesson 002's app answered exactly one address. But Mama's customers need the whole menu, one dish by its number, and changes to both. So how does ASP.NET Core decide which declaration answers which request? That deciding is routing.
+**Routing is how the app decides which declared endpoint should answer a request, by matching the request's method and path against the templates it declared.**
 
 ## Before you start
 <!-- bite: eb5690dd-a6b1-44cd-8e22-2e5b19a40d96 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: 7c3b2a10-9c47-4002-8702-bc41e16bde41 -->
 
-**Routing is how the app decides which declared endpoint should answer a request, by matching the request's method and path against the templates it declared.** `/menu` is the collection, `/menu/{dishId:int}` is one item of it, and the same path can mean "list it" or "add to it" depending on the method. In this lesson the menu gets all the jobs a resource needs, data is read from the three places a request carries it — path, query string and body — and every declaration is counted.
+Lesson 002's app answered exactly one address. But Mama's customers need the whole menu, one dish by its number, and changes to both. So how does ASP.NET Core decide which declaration answers which request? `/menu` is the collection, `/menu/{dishId:int}` is one item of it, and the same path can mean "list it" or "add to it" depending on the method. In this lesson the menu gets all the jobs a resource needs, data is read from the three places a request carries it — path, query string and body — and every declaration is counted.
 
 ## Think of it like this
 <!-- bite: 95680600-0577-4135-831b-ea0b343ada58 -->

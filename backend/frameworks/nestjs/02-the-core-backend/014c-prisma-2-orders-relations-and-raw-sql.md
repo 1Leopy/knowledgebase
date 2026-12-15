@@ -4,7 +4,7 @@ id: 4879a739-3264-47de-a965-8e0160312691
 
 # Optional 014c: Prisma 2 — Orders, Relations and Raw SQL
 
-The menu runs on Prisma; orders still run on lesson 014's transaction. Can Prisma carry the last plate? This lesson builds it twice.
+**The Prisma orders repository is the orders repository rewritten on Prisma, so it takes the last plate safely the way lesson 014's hand-written transaction did.**
 
 ## Before you start
 <!-- bite: 3940e789-9dd4-4cf4-8d81-63bead836021 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the Prisma orders repository is
 <!-- bite: ee319363-da3d-46d1-a3a6-8395414806b6 -->
 
-The menu repository is already Prisma's (014b); orders still run on lesson 014's hand-written `pg` transaction — the guarded `UPDATE`, the price read inside the transaction, the whole careful dance. This lesson swaps that second repository in too, and does it honestly: first the idiomatic Prisma way (a guarded `updateMany` inside an interactive transaction), then the version that keeps lesson 014's price guarantee word for word (`$queryRaw`). Along the way: relations with `include`, counted in the log, and who owns your migrations from now on.
+The menu runs on Prisma; orders still run on lesson 014's transaction. Can Prisma carry the last plate? Lesson 014's hand-written `pg` transaction holds the guarded `UPDATE`, the price read inside the transaction, the whole careful dance. It gets built twice: first the idiomatic Prisma way (a guarded `updateMany` inside an interactive transaction), then the version that keeps lesson 014's price guarantee word for word (`$queryRaw`). Along the way: relations with `include`, counted in the log, and who owns your migrations from now on.
 
 ## Where we stopped
 <!-- bite: 3d70e8e8-bef0-4e6b-826a-09809f99a9c0 -->

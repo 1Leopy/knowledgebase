@@ -4,7 +4,7 @@ id: d9c0eb0b-d1e5-49e0-a987-535e30689945
 
 # Installing and Setting Up ASP.NET Core
 
-Lesson 000 told you what ASP.NET Core is and left you with nothing installed. So what do you need on your computer before the first line of Mama Put's code can run? That is this lesson: the toolchain, an editor and curl, the project folder, and Docker — each with a check that it works.
+**Setting up means putting the tools on your machine and proving each one works before you depend on it.**
 
 ## Before you start
 <!-- bite: ad3ce87f-9af3-40e7-8833-e487e699d151 -->
@@ -26,7 +26,7 @@ This lesson installs and sets up only. It builds no Mama Put endpoint; [[backend
 ## What setting up ASP.NET Core is
 <!-- bite: b3854867-e6c7-453e-aad1-fe9872b1e949 -->
 
-**Setting up means putting the tools on your machine and proving each one works before you depend on it.** You install the SDK, which compiles and runs C#, generate one project folder for Mama Put, and pull the PostgreSQL image the data lessons will use — and after each piece, a one-command check says "this works" instead of leaving you to discover a missing tool in the middle of lesson 003.
+Lesson 000 told you what ASP.NET Core is and left you with nothing installed. So what do you need on your computer before the first line of Mama Put's code can run? You install the SDK, which compiles and runs C#, generate one project folder for Mama Put, and pull the PostgreSQL image the data lessons will use — and after each piece, a one-command check says "this works" instead of leaving you to discover a missing tool in the middle of lesson 003.
 
 Two rules run through this whole lesson. First, **no .NET version number is pinned here**: you install the current LTS (long-term support) line, record the exact version your check prints, and build on that. Second, **no editor is named**: whichever editor you already use for the C# course is the right one here. Where the sibling subjects pin a version (Express pins Node 24 LTS; Spring Boot pins Java 21 LTS), this subject records yours instead of inventing one.
 

@@ -4,7 +4,7 @@ id: 75d2ed4c-7e1e-4e16-80d1-a491a091ee19
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-In part 1 we built the tables, but the app still ignores them. So how does a NestJS app talk to Postgres, quickly and safely, without the controllers and services noticing the change underneath?
+**A repository on Postgres is a class with the same functions the menu repository already promises, but each one runs SQL against PostgreSQL instead of touching memory.**
 
 ## Before you start
 <!-- bite: 7dca1000-1a9b-415d-9e99-d8f71ead3b86 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What a repository on Postgres is
 <!-- bite: 9dd62b0b-fe89-40d4-a422-8c37e6a9f334 -->
 
-A repository on Postgres is the same storekeeper the Services lesson described, with a real storeroom: it has exactly the functions `MenuRepository` promises (`list`, `findById`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching memory. Here the storekeeper becomes a class Nest manages: `@Injectable()`, handed the pool by the container, bound to its interface token in `MenuModule`.
+In part 1 we built the tables, but the app still ignores them. So how does a NestJS app talk to Postgres, quickly and safely, without the controllers and services noticing the change underneath? It is the same storekeeper the Services lesson described, with a real storeroom: `list`, `findById`, `create`, `update` and `remove` all stay, and each one now borrows a connection from a shared pool. Here the storekeeper becomes a class Nest manages: `@Injectable()`, handed the pool by the container, bound to its interface token in `MenuModule`.
 
 This is part 2 of 3. We open the pool, write the menu repository, wire the menu feature to it, and see why the way values reach the SQL matters so much. Part 3 adds orders and fixes the last-plate race.
 

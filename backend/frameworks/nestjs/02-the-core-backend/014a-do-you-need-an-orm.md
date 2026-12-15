@@ -4,7 +4,7 @@ id: 6263af40-116c-458a-b9b6-b633f0056c17
 
 # Optional 014a: Do You Need an ORM?
 
-You now have repositories that write their own SQL by hand. But why not let a library write it for you? Meet the ORM — and choosing one on purpose, inside Nest's modules.
+**An ORM (object–relational mapper) is a library that turns database rows into objects in your language and back, and writes the SQL for you.**
 
 ## Before you start
 <!-- bite: 4c2a627d-caf9-4018-aaa4-fe86ca53f334 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an ORM is
 <!-- bite: 088a0650-8d2b-4b8e-bf1f-2e39b8039263 -->
 
-An **ORM** (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you. Instead of `SELECT * FROM dishes WHERE id = $1` and mapping `price_naira` to `priceNaira` yourself, you ask for a dish object and the ORM builds the query, runs it and hands you the object.
+You now have repositories that write their own SQL by hand. But why not let a library write it for you? Instead of `SELECT * FROM dishes WHERE id = $1` and mapping `price_naira` to `priceNaira` yourself, you ask for a dish object and the ORM builds the query, runs it and hands you the object.
 
 Think of it like washing plates. Right now Mama Put washes every plate by hand: that is `pg`, and you have seen every corner of every plate. A query builder hands you a better sponge but you still wash. An ORM is a dishwasher: you load it, press start, and clean plates come out — but you do not see inside while it runs, and anything awkward (a huge pan, a delicate glass) may need hand-washing anyway. Where the picture stops working: a dishwasher either cleans a plate or it doesn't, but an ORM sending the *wrong* queries still returns correct-looking results while quietly doing 501 trips to the database. You have to watch it work — with its query log on — at least while you learn.
 

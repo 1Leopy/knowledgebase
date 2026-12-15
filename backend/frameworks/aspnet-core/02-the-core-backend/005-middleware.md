@@ -4,7 +4,7 @@ id: 8fdef9fe-8b02-48cd-831e-0e3ff0ddf460
 
 # Middleware
 
-Routing's handlers kept repeating the same surrounding work: find the dish or answer 404, and soon — log the request, refuse the writes, shape the failure. Copying that into every handler is how a clean app rots. So how does work run *around* many endpoints without being copied into each? That wrapping work is middleware.
+**Middleware is code composed in a chain around the endpoints: each station may inspect the request, pass it to the next station, answer it itself, or watch the response come back.**
 
 ## Before you start
 <!-- bite: 1c67d375-bc89-4df6-80bb-bb1cb8450b3b -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: 51e17674-344f-48d6-a09f-39003eff9e4e -->
 
-**Middleware is code composed in a chain around the endpoints: each station may inspect the request, pass it to the next station, answer it itself, or watch the response come back.** The request walks down the chain in composition order, the claimed endpoint runs at the centre, and the response unwinds back up through the same stations in reverse. Logging every request, guarding the writes, and catching every failure in one shape are middleware jobs — the same job done once, around all routes, instead of copied into each handler.
+Routing's handlers kept repeating the same surrounding work: find the dish or answer 404, and soon log the request, refuse the writes, shape the failure. Copying that into every handler is how a clean app rots. So how does work run *around* many endpoints without being copied into each? The request walks down the chain in composition order, the claimed endpoint runs at the centre, and the response unwinds back up through the same stations in reverse. Logging every request, guarding the writes, and catching every failure in one shape are middleware jobs — the same job done once, around all routes, instead of copied into each handler.
 
 ASP.NET Core composes the chain with `app.Use(...)` lines between `Build()` and the endpoint declarations, in the order lesson 002 taught: registration closes, composition opens, and among the composing lines the `Use` lines' order *is* the chain's order. This lesson builds three stations: a logger, a staff guard for the writes, and an error handler wrapped outermost. The Express sibling builds the same three jobs as functions in one `next()` chain; the Spring Boot sibling splits them across a filter, an interceptor and an advice class. Here there is one home — the `Use` chain — and its order is behaviour you can read.
 

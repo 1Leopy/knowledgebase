@@ -4,7 +4,7 @@ id: fdf347d1-ccc2-41a4-a496-c28bbc759870
 
 # ASP.NET Core and the Pipeline
 
-Lesson 001 left a template program running and proved the folder works. But what is that program actually made of — and why does every ASP.NET Core program, however large it grows, keep the same two-part shape? That shape is this lesson.
+**A first ASP.NET Core app is a short program that builds an app object, declares which requests it answers, and then starts the server.**
 
 ## Before you start
 <!-- bite: 56052ca5-aad4-4636-9d4e-8c0571041d8d -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a first ASP.NET Core app is
 <!-- bite: 24df01ae-cd73-4f0b-99aa-14bf7b219f3c -->
 
-**A first ASP.NET Core app is a short program that builds an app object, declares which requests it answers, and then starts the server.** There is no separate server file to wire up and no framework class to subclass: the template's `Program.cs` is already the whole shape — build, declare, run — and this lesson replaces its sample contents with Mama Put's first answer, "Mama Put is open!", so every later lesson grows the same program instead of replacing it.
+Lesson 001 left a template program running and proved the folder works. But what is that program actually made of, and why does every ASP.NET Core program, however large it grows, keep the same shape? There is no separate server file to wire up and no framework class to subclass: the template's `Program.cs` is already the whole shape — build, declare, run — and this lesson replaces its sample contents with Mama Put's first answer, "Mama Put is open!", so every later lesson grows the same program instead of replacing it.
 
 That shape has a name you will meet in the subject's [[backend/frameworks/aspnet-core/index|index]]: register before `Build()`, compose after. Registration — telling the program what services exist — happens before `Build()`; composition — declaring endpoints and middleware order — happens after it. This lesson's program needs no service yet, so its first phase is honestly empty, and saying so out loud is part of learning the boundary.
 
