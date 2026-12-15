@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[finite-element-method/00-introduction|00 — Introduction to Finite Element Method]]: what the finite element method is and the planned route through this subject, before lesson 01.
 1. [[finite-element-method/01-what-the-finite-element-method-is|01 — What the Finite Element Method Is]]: elements, nodes, the stiffness matrix and the steps of every analysis.
 2. [[finite-element-method/02-truss-elements|02 — Truss Elements]]: the bar element and solving a truss by hand.
 3. [[finite-element-method/03-beam-elements|03 — Beam Elements]]: the beam element and its stiffness matrix.

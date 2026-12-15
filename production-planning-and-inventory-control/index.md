@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[production-planning-and-inventory-control/00-introduction|00 — Introduction to Production Planning and Inventory Control]]: what production planning and inventory control decides and the planned route through this subject, before lesson 01.
 1. [[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]]: why stock exists and how factory and distribution inventories depend on each other.
 2. [[production-planning-and-inventory-control/02-objectives-and-planning-levels|02 — Objectives and Planning Levels]]: what inventory management aims for, and planning from long range to day to day.
 3. [[production-planning-and-inventory-control/03-demand-types|03 — Demand Types]]: independent and dependent demand, and why the difference matters.

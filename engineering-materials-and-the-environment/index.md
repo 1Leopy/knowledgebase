@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[engineering-materials-and-the-environment/00-introduction|00 — Introduction to Engineering Materials and the Environment]]: what engineering materials are made of, how they behave, how to choose them and their environmental impact, and the planned route through this subject, before lesson 01.
 1. [[engineering-materials-and-the-environment/01-what-engineering-materials-are|01 — What Engineering Materials Are]]: the four families of materials, their structure, and where each is used.
 2. [[engineering-materials-and-the-environment/02-metals-and-alloys|02 — Metals and Alloys]]: the structure and properties of metals, and why alloys are made.
 3. [[engineering-materials-and-the-environment/03-ceramics-and-glasses|03 — Ceramics and Glasses]]: hard, brittle materials and where they win.

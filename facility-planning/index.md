@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[facility-planning/00-introduction|00 — Introduction to Facility Planning]]: what facility planning decides and the planned route through this subject, before lesson 01.
 1. [[facility-planning/01-what-facility-planning-is|01 — What Facility Planning Is]]: location, layout and material handling, and how they fit together.
 2. [[facility-planning/02-facility-layout|02 — Facility Layout]]: the layout types and the principles of a good layout.
 3. [[facility-planning/03-material-handling-systems-design|03 — Material Handling Systems Design]]: moving materials through a facility, and choosing the equipment.

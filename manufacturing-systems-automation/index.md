@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[manufacturing-systems-automation/00-introduction|00 — Introduction to Manufacturing Systems Automation]]: what manufacturing systems automation is and the planned route through this subject, before lesson 01.
 1. [[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|01 — What Manufacturing Systems Automation Is]]: the levels of automation in a factory.
 2. [[manufacturing-systems-automation/02-numerical-control|02 — Numerical Control]]: how NC machines follow coded instructions.
 3. [[manufacturing-systems-automation/03-direct-numerical-control|03 — Direct Numerical Control]]: one computer feeding many machines.

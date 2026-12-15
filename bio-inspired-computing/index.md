@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[bio-inspired-computing/00-introduction|00 — Introduction to Bio-Inspired Computing]]: what bio-inspired computing is and the planned route through this subject, before lesson 01.
 1. [[bio-inspired-computing/01-what-bio-inspired-computing-is|01 — What Bio-Inspired Computing Is]]: the idea, and a map of the methods taught across the vault.
 2. [[bio-inspired-computing/02-embodiment|02 — Embodiment]]: why intelligence depends on having a body in a world.
 3. [[bio-inspired-computing/03-biological-neural-networks|03 — Biological Neural Networks]]: real neurons, synapses and how they learn.

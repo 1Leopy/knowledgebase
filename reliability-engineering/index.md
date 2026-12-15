@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[reliability-engineering/00-introduction|00 — Introduction to Reliability Engineering]]: what reliability engineering is and the planned route through this subject, before lesson 01.
 1. [[reliability-engineering/01-what-reliability-engineering-is|01 — What Reliability Engineering Is]]: what reliability and maintainability mean and why they are measured.
 2. [[reliability-engineering/02-deterministic-reliability|02 — Deterministic Reliability]]: reliability from the physics of stress and strength.
 3. [[reliability-engineering/03-the-arrhenius-model|03 — The Arrhenius Model]]: how temperature speeds up failure, and accelerated life testing.
