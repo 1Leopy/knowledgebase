@@ -18,6 +18,7 @@ In this subject the fast lane grows lesson to lesson: the six dish hashes and co
 
 All 10 lessons are written: about 38,200 words and 43 diagrams across the subject. Lesson commands pin `redis:7`; single-node commands were scratch-verified on `redis:7-alpine` locally (Redis 7.4.9) and are labelled scratch in the lessons, while multi-node replication, Sentinel and Cluster behaviour is modelled in Python and queued live (see lesson 07).
 
+- [[databases/engines/redis/00-introduction|00 — Introduction to Redis]]: what it is and the route through this subject.
 1. [[databases/engines/redis/01-installing-redis-and-connecting|01 — Installing Redis and Connecting]]: running it on your laptop and talking to it for the first time.
 2. [[databases/engines/redis/02-modelling-the-data|02 — Modelling the Data]]: keys and the data structures (strings, hashes, lists, sets, sorted sets, streams).
 3. [[databases/engines/redis/03-querying|03 — Querying]]: commands, pipelines and Lua scripts.

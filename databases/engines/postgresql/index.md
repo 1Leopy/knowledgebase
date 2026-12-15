@@ -16,6 +16,7 @@ In this subject the schema grows lesson to lesson: the four tables in lesson 02,
 
 All 10 lessons are written: about 33,600 words and 40 diagrams across the subject. Lesson commands pin `postgres:17`; the SQL, plans, replication and recovery walkthroughs were checked on scratch PostgreSQL 16.14 containers and are labelled scratch in the lessons.
 
+- [[databases/engines/postgresql/00-introduction|00 — Introduction to PostgreSQL]]: what it is and the route through this subject.
 1. [[databases/engines/postgresql/01-installing-postgresql-and-connecting|01 — Installing PostgreSQL and Connecting]]: running it on your laptop and talking to it for the first time.
 2. [[databases/engines/postgresql/02-modelling-the-data|02 — Modelling the Data]]: tables and types (including `jsonb` and arrays).
 3. [[databases/engines/postgresql/03-querying|03 — Querying]]: SQL with `psql`, CTEs and window functions.

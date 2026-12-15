@@ -16,6 +16,7 @@ In this subject the schema grows lesson to lesson: the five tables in lesson 02,
 
 All 10 lessons are written: about 34,500 words and 40 diagrams across the subject. Lessons run through Python's standard-library `sqlite3` module; the library answered 3.51.2 on scratch, inside the current 3.4x line the lessons pin honestly. The `sqlite3` command-line shell was absent on the authoring machine, so shell-only forms are labelled in the lessons and their Python equivalents were run and quoted.
 
+- [[databases/engines/sqlite/00-introduction|00 — Introduction to SQLite]]: what it is and the route through this subject.
 1. [[databases/engines/sqlite/01-installing-sqlite-and-connecting|01 — Installing SQLite and Connecting]]: running it on your laptop and talking to it for the first time.
 2. [[databases/engines/sqlite/02-modelling-the-data|02 — Modelling the Data]]: tables, type affinity and `STRICT` tables.
 3. [[databases/engines/sqlite/03-querying|03 — Querying]]: SQL through a connection, with the shell labelled where it differs.

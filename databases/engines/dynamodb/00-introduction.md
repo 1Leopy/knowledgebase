@@ -1,0 +1,110 @@
+---
+id: 2a5192ae-1a98-481c-a428-8154806552f2
+---
+
+# Introduction to DynamoDB
+
+**DynamoDB is Amazon's key-value and document database, reached over an API instead of a SQL connection, where every table is designed around named keys and the queries you must answer.**
+
+This subject is the DynamoDB side of the databases subject. This opening lesson installs and runs nothing and claims no live behaviour from the real service.
+
+## Before you start
+<!-- bite: 66d090b9-3a08-4a56-801a-3ced627a095a -->
+
+Before lesson 01, you will need:
+
+- a terminal you can type commands into;
+- Docker, so the stand-in can run in a container instead of being installed as a system service;
+- the theory counterparts first: [[databases/00-what-a-database-is|00 — What a Database Is]] explains why a database beats loose files, and [[databases/15-nosql-models|15 — NoSQL Models]] owns the key-value idea, exact key in and value out. This subject teaches what DynamoDB does with that idea, and links back instead of repeating the survey.
+
+You do not need an AWS account for any lesson in this subject. Lesson 01 teaches only the local endpoint, and this introduction asks you to ready nothing beyond the terminal and Docker above.
+
+After this introduction you will be able to:
+
+1. say what DynamoDB is for, in your own words;
+2. name the route through lessons 01 to 10;
+3. say what you will have built by the end of the subject;
+4. know what to have ready before lesson 01.
+
+## Think of it like this
+<!-- bite: 88355292-c7fd-48e1-9ef4-b4cba09ecfd8 -->
+
+Picture a wall of labelled pigeonholes behind the Mama Put counter. Staff decide in advance what goes in each hole — one for a customer's orders, one for a dish, one for a payment — and label every hole with the key needed to find it again. Ask for something the labels were designed for and it is in hand at once. Ask for something nobody planned a label for, and someone has to pull shelves down and read every slip.
+
+**Where the analogy stops working:** pigeonholes do not charge by the handful, spread across a huge building, or refuse a badly labelled request. DynamoDB makes an unplanned question expensive, so this subject designs keys from the questions first.
+
+## What DynamoDB is
+<!-- bite: f936257d-f574-44b0-a369-135005da6341 -->
+
+DynamoDB exists as a managed key-value and document database, reached over an API rather than a SQL connection. In this vault every engine subject builds the same project, the data layer for Mama Put, so DynamoDB's job here is that business held as items in one designed table, rehearsed against its laptop stand-in.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its model lessons own the key-value idea. This subject is narrower: it teaches what DynamoDB specifically does with that idea. Reach for DynamoDB when you already know the questions your tables must answer, can name the keys for them, and want the service to carry the scaling. Reach for a relational engine instead when the questions are still open-ended and join many kinds of record freely, which is the shape the relational subjects assume. This subject is written-not-run against the local stand-in, so it claims no live behaviour from the real service.
+
+## What you'll learn in this subject
+<!-- bite: ae6e2c90-c6ed-48d9-8992-c38605d6529a -->
+
+By the end you will have built the Mama Put data layer as one DynamoDB table, growing from its first modelled items to a version used from a backend. The route is:
+
+1. **Installing DynamoDB Local and Connecting** — running the local stand-in and pointing the AWS CLI at it for the first time.
+2. **Modelling the Data** — one table, its partition and sort keys, and single-table design for Mama Put.
+3. **Querying** — direct item reads and designed key lookups, and why reading everything is the expensive word.
+4. **Indexes** — extra tables for other questions, sparse indexes and the query-first rule.
+5. **Transactions and Concurrency** — guarded writes across items, and refusing a write whose conditions no longer hold.
+6. **How It Stores Data** — partitions, item sizes and capacity, provisioned or on demand.
+7. **Replication and Scaling** — automatic partitioning at service scale, change streams and worldwide copies.
+8. **Backups and Recovery** — point-in-time recovery, on-demand backup and restore.
+9. **Operating It** — throttling, capacity alarms and keeping cost under control.
+10. **From a Backend** — the client shapes, writes that are safe to repeat, and following the change stream.
+
+## Check your understanding
+<!-- bite: cd6115eb-7e0b-433e-922f-38054e7408e5 -->
+
+Try each one before you open the answer.
+
+1. <!-- q: mcq id="4a6e903f" -->
+   A team already knows the exact questions its table must answer, and can name the keys for each one. Which engine in this group of subjects is designed around that deal?
+   - [ ] DynamoDB, where tables are designed around named keys and known queries
+   - [ ] SQLite, a whole database in one file with no server
+   - [ ] A relational engine queried freely in SQL, joining tables as needed
+
+   <details><summary>Answer</summary>
+
+   DynamoDB. Every table there is designed around named keys and the queries you must answer, and an unplanned question has no designed path.
+
+   </details>
+
+2. <!-- q: open id="7dc52705" -->
+   In your own words, what is the difference between the databases subject and this DynamoDB subject, and what will you practise against?
+   <details><summary>Answer</summary>
+
+   Model answer: the databases subject is the theory true of every engine. This subject is what DynamoDB does with the key-value idea, rehearsed written-not-run against its laptop stand-in, claiming no live behaviour.
+
+   </details>
+
+3. <!-- q: gap id="6d3a5489" answers="API" -->
+   DynamoDB is reached over an ___, instead of a SQL connection.
+   <details><summary>Answer</summary>
+
+   API. That API-only shape is why this subject rehearses against a local stand-in and designs keys before it writes anything.
+
+   </details>
+
+## Before moving on
+<!-- bite: 42fef745-d94b-4958-822e-0c162851fe9d -->
+
+DynamoDB is the managed key-value and document engine this subject uses to build Mama Put's data layer as one designed table, from a first local connection through modelling, querying, extra indexes, guarded writes, capacity, copies, recovery and operating it, to use from a backend.
+
+Done when: you can summarise in your own words what DynamoDB is for, name the route from lesson 01 to lesson 10, and say what you will have built.
+
+**Next:** [[databases/engines/dynamodb/01-installing-dynamodb-local-and-connecting|01 — Installing DynamoDB Local and Connecting]], where you run the local stand-in for the first time.
+
+## Related
+<!-- bite: 360a8fd4-3c5c-47a8-8e46-b6af95bf0789 -->
+
+- [[databases/engines/index|database engines]]
+- [[databases/engines/dynamodb/01-installing-dynamodb-local-and-connecting|01 — Installing DynamoDB Local and Connecting]]
+
+## About this lesson
+<!-- bite: 2ad461dc-bbef-4c89-b489-8d0a58d07c6d -->
+
+**Level:** Beginner. This introduction covers what DynamoDB is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here, and this written-not-run subject claims no live behaviour from the real service.

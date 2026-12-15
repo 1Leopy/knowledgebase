@@ -18,6 +18,7 @@ In this subject the single table grows lesson to lesson: its $26$ modelled items
 
 All 10 lessons are written: about 37,400 words and 47 diagrams across the subject. The stand-in taught here is DynamoDB Local (`amazon/dynamodb-local`) at `http://localhost:8000` with no version number claimed, because no Local image was present locally at authoring time and nothing was pulled or installed: every command is therefore labelled written-not-run and every count is modelled in Python in `scripts/diagrams/db_engines_dynamodb.py`, with AWS API shapes as the production target queued live. Local differs from the service throughout — no Global Tables, different streams, different limits and capacity — and each lesson says where.
 
+- [[databases/engines/dynamodb/00-introduction|00 — Introduction to DynamoDB]]: what it is and the route through this subject.
 1. [[databases/engines/dynamodb/01-installing-dynamodb-local-and-connecting|01 — Installing DynamoDB Local and Connecting]]: running the local stand-in on your laptop and talking to it with the AWS CLI for the first time.
 2. [[databases/engines/dynamodb/02-modelling-the-data|02 — Modelling the Data]]: tables, partition keys and sort keys, single-table design for the Mama Put data layer.
 3. [[databases/engines/dynamodb/03-querying|03 — Querying]]: `GetItem`, `Query` and `Scan`, and why `Scan` is the expensive word.

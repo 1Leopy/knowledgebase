@@ -14,6 +14,7 @@ Every database engine subject builds the same thing: **the data layer for Mama P
 
 All 10 lessons are written: about 32,300 words and 40 diagrams across the subject. Written, not run: no Cassandra image existed on the author's machine, so lesson commands pin `cassandra:5.0` and every count is a Python model asserted in the subject diagram script, labelled modelled in the lessons and queued for live runs.
 
+- [[databases/engines/cassandra/00-introduction|00 — Introduction to Cassandra]]: what it is and the route through this subject.
 1. [[databases/engines/cassandra/01-installing-cassandra-and-connecting|01 — Installing Cassandra and Connecting]]: running it on your laptop and talking to it for the first time.
 2. [[databases/engines/cassandra/02-modelling-the-data|02 — Modelling the Data]]: keyspaces, tables and partition keys, designed from the queries backwards.
 3. [[databases/engines/cassandra/03-querying|03 — Querying]]: CQL and why some queries are refused.

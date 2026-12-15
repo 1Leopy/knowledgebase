@@ -18,6 +18,7 @@ In this subject the search copy grows lesson to lesson: the declared dishes mapp
 
 All 10 lessons are written: about 39,400 words and 47 diagrams across the subject. Lesson commands pin `docker.elastic.co/elasticsearch/elasticsearch:8`, labelled unverified; no Elasticsearch image was present locally at writing time and no server was run, so every REST shape is written-not-run and behaviour is modelled in Python (see lessons 01 and 10).
 
+- [[databases/engines/elasticsearch/00-introduction|00 — Introduction to Elasticsearch]]: what it is and the route through this subject.
 1. [[databases/engines/elasticsearch/01-installing-elasticsearch-and-connecting|01 — Installing Elasticsearch and Connecting]]: running a single node on your laptop and talking to it for the first time.
 2. [[databases/engines/elasticsearch/02-modelling-the-data|02 — Modelling the Data]]: indexes, documents and mappings; Mama Put as searchable documents beside PostgreSQL.
 3. [[databases/engines/elasticsearch/03-querying|03 — Querying]]: `match`, `term` and `bool` queries, sorting and source filtering.

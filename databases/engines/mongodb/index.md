@@ -18,6 +18,7 @@ In this subject the schema grows lesson to lesson as documents: dishes with embe
 
 All 10 lessons are written: about 36,500 words and 41 diagrams across the subject. Lesson commands pin `mongo:7`, labelled unverified, because no mongo image exists locally and nothing was pulled or installed while writing; documents, pipelines and counts are Python models asserted in `scripts/diagrams/db_engines_mongodb.py`, and the first real runs are queued to replace the modelled labels.
 
+- [[databases/engines/mongodb/00-introduction|00 — Introduction to MongoDB]]: what it is and the route through this subject.
 1. [[databases/engines/mongodb/01-installing-mongodb-and-connecting|01 — Installing MongoDB and Connecting]]: running it on your laptop and talking to it for the first time.
 2. [[databases/engines/mongodb/02-modelling-the-data|02 — Modelling the Data]]: documents and collections, and when to embed or reference.
 3. [[databases/engines/mongodb/03-querying|03 — Querying]]: queries and the aggregation pipeline.

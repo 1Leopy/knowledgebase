@@ -18,6 +18,7 @@ In this subject the schema is the canonical one in InnoDB form: the four tables 
 
 All 10 lessons are written: about 39,000 words and 41 diagrams across the subject. Lesson commands pin `mysql:8`, labelled unverified throughout: no MySQL or MariaDB image existed locally when the lessons were written and none was pulled, so every lesson is written-not-run, its counts are asserted models in `scripts/diagrams/db_engines_mysql.py`, and its live-server shapes are queued in LIVE-RUNS-TODO.
 
+- [[databases/engines/mysql/00-introduction|00 — Introduction to MySQL]]: what it is and the route through this subject.
 1. [[databases/engines/mysql/01-installing-mysql-and-connecting|01 — Installing MySQL and Connecting]]: running it on your laptop and talking to it for the first time.
 2. [[databases/engines/mysql/02-modelling-the-data|02 — Modelling the Data]]: tables, types and storage engines (InnoDB).
 3. [[databases/engines/mysql/03-querying|03 — Querying]]: SQL in MySQL's dialect, and where it differs from PostgreSQL.

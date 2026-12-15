@@ -1,0 +1,110 @@
+---
+id: 0a94dbb0-8fee-41f4-98d8-4303e75e0161
+---
+
+# Introduction to MySQL
+
+**MySQL is a free relational database that runs a huge share of the web, from WordPress to large social networks.**
+
+This subject is the MySQL side of the databases subject: what this engine does with tables, queries, indexes, safe writing and running something in production. This opening lesson installs and runs nothing. It puts you on the map before lesson 01 asks you to start anything.
+
+## Before you start
+<!-- bite: ddb77282-3733-42b3-bf45-555968d110e3 -->
+
+Before lesson 01, you will need:
+
+- a terminal you can type commands into;
+- Docker (or Podman, written `podman` where Docker appears below), so MySQL can run in a container instead of being installed as a system service;
+- the theory counterpart first: [[databases/00-what-a-database-is|00 — What a Database Is]] explains why a database beats files, and [[databases/01-your-first-sql|01 — Your First SQL Queries]] teaches the SQL itself. This subject teaches what MySQL does with those ideas, and links back instead of repeating them.
+
+You do not need a programming language for lesson 01.
+
+After this introduction you will be able to:
+
+1. say what MySQL is for, in your own words;
+2. name the route through lessons 01 to 10;
+3. say what you will have built by the end of the subject;
+4. know what to have ready before lesson 01.
+
+## Think of it like this
+<!-- bite: fcb12e26-2568-4f4f-b57e-57930e83788b -->
+
+Picture a busy takeaway counter with a well-kept order book behind it. Every order gets its own line, each customer is recognised from earlier visits, and the till totals must match the order book before the food leaves the kitchen. The queue moves fast because the common questions — who ordered, what did they pay, what is still cooking — have a known place to be answered.
+
+**Where the analogy stops working:** a paper order book cannot answer questions across thousands of past orders, cannot keep many writers from stepping on each other, and cannot make backup copies spread across machines. MySQL does those jobs in software, and this subject follows it from a first connection to running it properly.
+
+## What MySQL is
+<!-- bite: f843a9fa-1461-414e-8e65-8f5f0e2903cc -->
+
+MySQL exists to be a widely used relational home for application records, the kind of database behind a great deal of the web. In this vault every engine subject builds the same project, the data layer for Mama Put, a food-ordering business with a menu, customers, orders, payments and evening reports, so MySQL's job here is to hold those connected records in its own form.
+
+The [[databases/index|databases subject]] stays the theory that is true of every engine, and its SQL lessons teach the shared language. This subject is narrower: it teaches what MySQL actually does with those ideas, including where its dialect differs from PostgreSQL's. Reach for a relational engine such as MySQL when your records belong together in tables and an order and its payment must agree. A different engine is the better first reach when the main job is not relational at all, which the later engine subjects cover.
+
+## What you'll learn in this subject
+<!-- bite: 218bc934-4514-4c85-a95f-926425db952c -->
+
+By the end you will have built the Mama Put data layer in MySQL, in the canonical schema this subject uses, growing to a version used from application code. The route is:
+
+1. **Installing MySQL and Connecting** — running it on your laptop and talking to it for the first time.
+2. **Modelling the Data** — tables, types and the storage engine that holds them.
+3. **Querying** — SQL in MySQL's dialect, and where it differs from PostgreSQL.
+4. **Indexes** — the clustered primary key and other indexes, and reading what the planner chose.
+5. **Transactions and Concurrency** — keeping many writers correct at once, through locking and isolation choices.
+6. **How It Stores Data** — pages, the safety log and the memory that speeds reads.
+7. **Replication and Scaling** — keeping copies up to date, in more than one style.
+8. **Backups and Recovery** — returning to a chosen earlier moment after something goes wrong.
+9. **Operating It** — watching, tuning and avoiding the mistakes that take it down.
+10. **From a Backend** — using it from application code, with connection pooling and safe schema changes.
+
+## Check your understanding
+<!-- bite: 4999222e-9646-482a-9438-264649bd45fb -->
+
+Try each one before you open the answer.
+
+1. <!-- q: mcq id="3a860fd1" -->
+   A website keeps accounts, posts and comments that must stay consistent with each other. Which kind of database is MySQL in this subject?
+   - [ ] A relational database, with related records held across tables
+   - [ ] A store that holds each record as a self-contained document
+   - [ ] A cache that sits beside the real database
+
+   <details><summary>Answer</summary>
+
+   A relational database. MySQL holds connected records in tables, which is why a website's accounts, posts and comments can be kept in agreement.
+
+   </details>
+
+2. <!-- q: open id="6f05d063" -->
+   In your own words, what is the difference between the databases subject and this MySQL subject?
+   <details><summary>Answer</summary>
+
+   Model answer: the databases subject is the theory that is true of every engine, including the shared SQL ideas. This subject is what MySQL specifically does with those ideas, lesson by lesson, on the Mama Put project.
+
+   </details>
+
+3. <!-- q: gap id="f4417ed4" answers="relational" -->
+   MySQL is a free ___ database, and in this subject it holds Mama Put's menu, customers, orders and payments as related records.
+   <details><summary>Answer</summary>
+
+   Relational. That is the kind of database MySQL is here, and the reason the Mama Put records are modelled as related tables rather than loose files.
+
+   </details>
+
+## Before moving on
+<!-- bite: eed27523-7024-4960-b5af-0af27e7aeabd -->
+
+MySQL is the relational engine this subject uses to build Mama Put's core data layer, from a first connection through modelling, querying, indexes, safe writing, storage, copies, recovery and operating it, to use from a backend.
+
+Done when: you can summarise in your own words what MySQL is for, name the route from lesson 01 to lesson 10, and say what you will have built.
+
+**Next:** [[databases/engines/mysql/01-installing-mysql-and-connecting|01 — Installing MySQL and Connecting]], where you start it on your laptop for the first time.
+
+## Related
+<!-- bite: e1bc13e7-0957-4702-b0b6-7fd9b999d4d1 -->
+
+- [[databases/engines/index|database engines]]
+- [[databases/engines/mysql/01-installing-mysql-and-connecting|01 — Installing MySQL and Connecting]]
+
+## About this lesson
+<!-- bite: 9a47c8cb-d4b7-421e-a17f-ea7c908b9218 -->
+
+**Level:** Beginner. This introduction covers what MySQL is, where it sits beside the databases core, and the route through this subject. It sits before lesson 01 and prepares you for it. Sources: this subject's index and lesson 01 of this subject. Orientation only — nothing is installed or run here.

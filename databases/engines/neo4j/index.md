@@ -16,6 +16,7 @@ In this subject the graph grows lesson to lesson: the seeded 26 nodes and 23 rel
 
 All 10 lessons are written: about 35,800 words and 40 diagrams across the subject. Lesson commands pin `neo4j:5`; no Neo4j image was present locally when the subject was written, so every Cypher, Browser, driver and server behaviour is written-not-run and modelled in Python in the diagram script, labelled in every lesson, while causal clustering and online backup are taught as Enterprise features, modelled only (see lessons 07, 08 and 10).
 
+- [[databases/engines/neo4j/00-introduction|00 — Introduction to Neo4j]]: what it is and the route through this subject.
 1. [[databases/engines/neo4j/01-installing-neo4j-and-connecting|01 — Installing Neo4j and Connecting]]: running it on your laptop and talking to it in the Browser and `cypher-shell`.
 2. [[databases/engines/neo4j/02-modelling-the-data|02 — Modelling the Data]]: nodes, labels and relationships with properties; Mama Put as a graph.
 3. [[databases/engines/neo4j/03-querying|03 — Querying]]: Cypher `MATCH` patterns, variable-length paths and aggregations.
