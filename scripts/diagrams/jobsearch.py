@@ -185,8 +185,138 @@ def lesson03():
     s.save('js-case-file-proof.svg', OUT)
 
 
+def lesson04():
+    """04: the five steps, each with what you leave it holding."""
+    steps = [
+        ('1. Research companies', 'a shortlist of', 'qualified companies'),
+        ('2. Find the right contact', 'a person and their', 'contact details'),
+        ('3. Understand their needs', 'a clear reason,', 'backed by evidence'),
+        ('4. Craft and send outreach', 'a message sent to', 'the right person'),
+        ('5. Repeat and improve', 'follow-ups, replies', 'and your numbers'),
+    ]
+    assert len(steps) == 5
+    w, h = 900, 250
+    s = Svg(w, h, 'The five steps for every opportunity: research companies, find the right contact, understand their '
+                  'needs, craft and send outreach, then repeat and improve. Under each step is what you leave it holding')
+    s.text(w / 2, 28, 'The five steps, and what each one leaves you holding', size=16, weight='bold')
+    bw, gap = 170, 7
+    for i, (name, a, b) in enumerate(steps):
+        x = 20 + i * (bw + gap)
+        s.rect(x, 50, bw, 50, TINT[BLUE], stroke=BLUE)
+        s.text(x + bw / 2, 80, name, size=11.5, weight='bold')
+        s.rect(x, 120, bw, 56, TINT[GREEN], stroke=GREEN)
+        s.text(x + bw / 2, 143, a, size=12)
+        s.text(x + bw / 2, 162, b, size=12)
+        s.line(x + bw / 2, 100, x + bw / 2, 120, GREY, 1.5)
+        if i < 4:
+            s.line(x + bw, 75, x + bw + gap, 75, BLUE, 2)
+    # loop back from step 5 to step 1
+    s.path(f'M{20 + 4 * (bw + gap) + bw / 2} 176 L{20 + 4 * (bw + gap) + bw / 2} 215 L100 215 L100 176', ORANGE, 2, dash='6 4')
+    s.path('M94 186 L100 176 L106 186', ORANGE, 2)
+    s.text(w / 2, 235, 'step 5 sends you back to step 1 with better numbers', size=13, color=GREY)
+    s.save('js-five-steps.svg', OUT)
+
+    # Where each step is taught in this subject.
+    where = [('1. Research companies', 'part 4, lessons 10 to 12'), ('2. Find the right contact', 'part 5, lessons 14 and 15'),
+             ('3. Understand their needs', 'lesson 13'), ('4. Craft and send outreach', 'part 6, lessons 16 to 20'),
+             ('5. Repeat and improve', 'part 7, lessons 21 to 23')]
+    assert [a for a, _ in where] == [n for n, _, _ in steps]
+    w, h = 700, 60 + len(where) * 44
+    s = Svg(w, h, 'Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lesson 13, '
+                  'outreach in part 6, and repeating and improving in part 7')
+    s.text(w / 2, 28, 'Where this subject teaches each step', size=16, weight='bold')
+    for i, (st, at) in enumerate(where):
+        y = 46 + i * 44
+        s.rect(30, y, 280, 34, TINT[BLUE], stroke=BLUE)
+        s.text(46, y + 22, st, size=13, anchor='start', weight='bold')
+        s.line(310, y + 17, 370, y + 17, GREY, 1.5)
+        s.rect(370, y, 300, 34, TINT[GREY], stroke=GREY)
+        s.text(386, y + 22, at, size=13, anchor='start')
+    s.save('js-five-steps-where.svg', OUT)
+
+
+def lesson05():
+    """05: the plan's four sections; the three labels."""
+    sections = [
+        ('Role', ['job titles', 'what the role involves', 'seniority', 'day-to-day work']),
+        ('Work environment', ['company size', 'full-time, contract, freelance', 'industries and company types']),
+        ('Skills', ['strengths you bring', 'skills to learn in 12 to 18 months']),
+        ('Pay', ['your range', 'when you would take less']),
+    ]
+    assert len(sections) == 4
+    w, h = 900, 230
+    s = Svg(w, h, 'A job search plan has four sections: role, work environment, skills, and pay, each with a few questions')
+    s.text(w / 2, 28, 'The four sections of a job search plan', size=16, weight='bold')
+    bw = 205
+    for i, (name, qs) in enumerate(sections):
+        x = 20 + i * (bw + 15)
+        s.rect(x, 50, bw, 36, TINT[BLUE], stroke=BLUE)
+        s.text(x + bw / 2, 74, name, size=14, weight='bold')
+        s.rect(x, 92, bw, 120, TINT[GREY], stroke=GREY)
+        for j, q in enumerate(qs):
+            s.text(x + 12, 118 + j * 26, f'- {q}', size=12, anchor='start')
+    s.save('js-plan-sections.svg', OUT)
+
+    labels = [('Non-negotiable', RED, 'must have; you say no without it', '"midsize or bigger only, 50+ staff"'),
+              ('Preferred', ORANGE, 'what you would pick first', '"small business, 5 to 30 staff"'),
+              ('Open', GREEN, 'anything is fine', '"full-time, contract or freelance"')]
+    w, h = 820, 60 + len(labels) * 56
+    s = Svg(w, h, 'Three labels for every answer in the plan: non-negotiable, preferred, and open, each with an example')
+    s.text(w / 2, 28, 'Label every answer: how firm is it?', size=16, weight='bold')
+    for i, (lab, col, means, ex) in enumerate(labels):
+        y = 46 + i * 56
+        s.rect(30, y, 170, 42, TINT[col], stroke=col)
+        s.text(115, y + 27, lab, size=14, weight='bold')
+        s.text(220, y + 18, means, size=13, anchor='start')
+        s.text(220, y + 36, f'example: {ex}', size=12, anchor='start', color=GREY)
+    s.save('js-plan-labels.svg', OUT)
+
+
+def lesson06():
+    """06: how specific the plan is decides where you look; case file 2."""
+    w, h = 860, 250
+    s = Svg(w, h, 'How specific your plan is decides where you look: an open plan leans on job adverts, a very specific '
+                  'plan leans on companies without an advert, and most plans are a mix')
+    s.text(w / 2, 28, 'How specific the plan is decides where you look', size=16, weight='bold')
+    s.line(60, 80, 800, 80, GREY, 2)
+    s.path('M790 74 L800 80 L790 86', GREY, 2)
+    s.text(60, 66, 'open: "anything, as long as I get in"', size=12, anchor='start')
+    s.text(800, 66, 'specific: "5 to 15 staff, mental health"', size=12, anchor='end')
+    cols = [(60, BLUE, 'mostly job adverts', 'entry-level data analyst'),
+            (320, ORANGE, 'a mix of both', 'product marketing manager'),
+            (580, GREEN, 'mostly created openings', 'content writer for health')]
+    for x, col, how, who in cols:
+        s.rect(x, 110, 220, 90, TINT[col], stroke=col)
+        s.text(x + 110, 145, how, size=14, weight='bold')
+        s.text(x + 110, 172, f'e.g. {who}', size=12, color=GREY)
+    s.text(w / 2, 232, 'created openings: companies with no advert that you pitch anyway (lesson 11)', size=12, color=GREY)
+    s.save('js-plan-to-sources.svg', OUT)
+
+    # Case file 2 (his claims): five applications, two roles.
+    sent, roles = 5, [('full-time role', 3250), ('part-time project', 1000)]
+    assert sum(p for _, p in roles) == 4250 and len(roles) == 2
+    w, h = 760, 230
+    s = Svg(w, h, 'Case file 2: five high-conviction applications led to two pieces of work: a full-time role paying '
+                  '3,250 US dollars and a part-time project of about 1,000 US dollars')
+    s.text(w / 2, 28, 'Case file 2: five applications, two pieces of work', size=16, weight='bold')
+    for i in range(sent):
+        s.rect(40, 50 + i * 34, 200, 26, TINT[BLUE], stroke=BLUE)
+        s.text(140, 68 + i * 34, f'application {i + 1}', size=12)
+    s.line(240, 63, 420, 80, GREEN, 2)   # the one re-applied to
+    s.line(240, 97, 420, 150, GREEN, 2, dash='5 4')
+    s.rect(420, 60, 300, 44, TINT[GREEN], stroke=GREEN)
+    s.text(570, 87, 'full-time role: 3,250 US dollars', size=13, weight='bold')
+    s.rect(420, 128, 300, 44, TINT[GREEN], stroke=GREEN)
+    s.text(570, 155, 'later, a project: about 1,000', size=13, weight='bold')
+    s.text(570, 200, 'the project came from a "the role is filled" reply', size=12, color=GREY)
+    s.save('js-case-file-2.svg', OUT)
+
+
 if __name__ == '__main__':
     intro()
     lesson01()
     lesson02()
     lesson03()
+    lesson04()
+    lesson05()
+    lesson06()

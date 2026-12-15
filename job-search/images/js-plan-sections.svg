@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img">
+<title>A job search plan has four sections: role, work environment, skills, and pay, each with a few questions</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">The four sections of a job search plan</text>
+<rect x="20.0" y="50.0" width="205.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="122.5" y="74.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Role</text>
+<rect x="20.0" y="92.0" width="205.0" height="120.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="32.0" y="118.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- job titles</text>
+<text x="32.0" y="144.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- what the role involves</text>
+<text x="32.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- seniority</text>
+<text x="32.0" y="196.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- day-to-day work</text>
+<rect x="240.0" y="50.0" width="205.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="342.5" y="74.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Work environment</text>
+<rect x="240.0" y="92.0" width="205.0" height="120.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="252.0" y="118.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- company size</text>
+<text x="252.0" y="144.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- full-time, contract, freelance</text>
+<text x="252.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- industries and company types</text>
+<rect x="460.0" y="50.0" width="205.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="562.5" y="74.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Skills</text>
+<rect x="460.0" y="92.0" width="205.0" height="120.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="472.0" y="118.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- strengths you bring</text>
+<text x="472.0" y="144.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- skills to learn in 12 to 18 months</text>
+<rect x="680.0" y="50.0" width="205.0" height="36.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="782.5" y="74.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Pay</text>
+<rect x="680.0" y="92.0" width="205.0" height="120.0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" fill-opacity="1"/>
+<text x="692.0" y="118.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- your range</text>
+<text x="692.0" y="144.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">- when you would take less</text>
+</svg>

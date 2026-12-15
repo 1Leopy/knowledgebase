@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 228" width="820" height="228" role="img">
+<title>Three labels for every answer in the plan: non-negotiable, preferred, and open, each with an example</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="410.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Label every answer: how firm is it?</text>
+<rect x="30.0" y="46.0" width="170.0" height="42.0" fill="#fee2e2" stroke="#dc2626" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="73.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Non-negotiable</text>
+<text x="220.0" y="64.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">must have; you say no without it</text>
+<text x="220.0" y="82.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">example: "midsize or bigger only, 50+ staff"</text>
+<rect x="30.0" y="102.0" width="170.0" height="42.0" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="129.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Preferred</text>
+<text x="220.0" y="120.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">what you would pick first</text>
+<text x="220.0" y="138.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">example: "small business, 5 to 30 staff"</text>
+<rect x="30.0" y="158.0" width="170.0" height="42.0" fill="#d1fae5" stroke="#059669" stroke-width="1" fill-opacity="1"/>
+<text x="115.0" y="185.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Open</text>
+<text x="220.0" y="176.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">anything is fine</text>
+<text x="220.0" y="194.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">example: "full-time, contract or freelance"</text>
+</svg>
