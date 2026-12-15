@@ -1,5 +1,5 @@
 ---
-id: @@PAGE@@
+id: 72ed6992-06eb-4c2f-9138-467e2c81ce0b
 ---
 
 # Indexes
@@ -7,7 +7,7 @@ id: @@PAGE@@
 Pending orders and Jollof's orders have no neighbourhood in the base table, so which index shape gives each question a designed path, and what does it charge per write?
 
 ## Before you start
-<!-- bite: @@BITE@@ -->
+<!-- bite: cd437c3d-c684-4ec6-aa31-15a8461750cb -->
 
 You need:
 
@@ -24,26 +24,26 @@ You need:
 **How to study it:** for every question, first name the path, then count the entries that path holds. Every count is modelled in Python over the canonical seed; index consistency in Local is flagged verify-on-first-live-run wherever claimed.
 
 ## What indexes in DynamoDB are
-<!-- bite: @@BITE@@ -->
+<!-- bite: 7de0dcee-dfbf-401e-b0bb-d4144a493227 -->
 
 **An index in DynamoDB is a second keyed place where a projected copy of an item can be found by a different key.** A global secondary index, GSI, is a separate table with its own partition key and sort key: every base item carrying the index key attributes gets an entry there, and the index answers queries the base table cannot, at eventually consistent reads only. A local secondary index, LSI, stays inside the base table sharing its partition key, offering an alternate sort-key ordering of the same partition, readable strongly. Both are maintained by the service on every write to a covered item, so both charge writes, lesson 06 prices the units, and neither is a free B-tree the engine improvises at query time.
 
 That maintenance contract is the design. An index is a promise that a named question will be answered by a neighbourhood read, paid for on every relevant write whether or not the question is asked today.
 
 ## Think of it like this
-<!-- bite: @@BITE@@ -->
+<!-- bite: 9ce908c1-e8c5-48f5-a9e3-5baf4c2e7c3c -->
 
 Think of the base table as Mama Put's cabinet. A GSI is a second cabinet across the room, organised by a different label, holding photocopies of slips that carry that label. The kitchen board's pending-order cabinet holds a photocopy of each order slip, filed under its status. An LSI is a second set of coloured dividers inside the same customer folder, reordering the same slips by status instead of by order number.
 
 **Where the picture stops working.** Photocopies and dividers sound manual and free. Service-maintained indexes are neither: every order write files its base slip and its photocopies together, a status change re-files them, and an index read in the GSI cabinet may show yesterday's photocopy for a moment, because global indexes read eventually. Worked examples count the copies before admiring the filing.
 
 ## Where we stopped
-<!-- bite: @@BITE@@ -->
+<!-- bite: e33061f6-175b-4574-82e5-18f89c4145cd -->
 
 Lesson 03 left two questions scan-priced: all pending orders, and orders by dish. Lesson 02 already declared the answers at table creation: `ByStatus` and `ByDish` global indexes, plus `ByCustomerStatus` as the local index. This lesson puts the canonical seed's entries into each and counts what the maintenance costs.
 
 ## Terms used in this lesson
-<!-- bite: @@BITE@@ -->
+<!-- bite: 23d1945b-0016-451e-a95a-921ad888b633 -->
 
 1. **Global secondary index**: This is a separate table with its own partition key and sort key. Reads against it are eventually consistent only.
 2. **Local secondary index**: This is an alternate sort-key ordering inside the base table, sharing the base partition key. It must be defined at table creation.
@@ -53,27 +53,27 @@ Lesson 03 left two questions scan-priced: all pending orders, and orders by dish
 6. **Designed access path**: This is the named key, partition plus sort-key slice or index, that a question is allowed to read. No path, no query.
 
 ## 1. The global index: a separate table, eventually consistent
-<!-- bite: @@BITE@@ -->
+<!-- bite: badd9f71-5882-4a9d-806c-40ebe7a4747c -->
 
 `ByStatus` keys its entries by `GSI1PK` values such as `STATUS#pending`, with sort key `GSI1SK` holding the order's day and number, so the kitchen board's question, what is pending, is one index partition read. `ByDish` keys by `GSI2PK` such as `DISH#1`, so Jollof's order history is one index partition read, worked example 2. Both are separate tables in the service's accounting: their own capacity, their own throttling, their own eventual lag, and a write to an order updates the base item and both index entries together, three modelled item writes for one order, priced in lesson 06. The eventually consistent restriction is absolute for GSIs: no strong read exists against them, so a just-changed status may answer stale from the index while the base table already tells the truth, a lag lesson 07 models and lesson 10's backend must respect.
 
 ## 2. The local index: same partition, second ordering
-<!-- bite: @@BITE@@ -->
+<!-- bite: 11f6500c-4479-4dd7-b9eb-10b6683c8388 -->
 
 `ByCustomerStatus`, the LSI declared in lesson 02, keeps `PK` as `CUSTOMER#1` and sorts that same partition by an alternate attribute sequenced into the sort key, status first, order number second. Ada's ready orders are therefore the slice of her own partition where the alternate sort key begins with the ready prefix, one modelled item, worked example 4. Three LSI facts govern its use. It shares the base partition key exactly, so it can only reorder questions the base partition already groups. It can only be created with the table, because the base table's partitioning is fixed at birth. And its reads can be strongly consistent, the one consistency advantage it holds over every GSI, at the strong price lesson 03 counted.
 
 ## 3. Sparse indexes: absence as a feature
-<!-- bite: @@BITE@@ -->
+<!-- bite: 4a289c9c-20ff-4323-b463-3d1b4008a208 -->
 
 Because only order items carry `GSI1PK` and `GSI2PK` attributes, only orders enter `ByStatus` and `ByDish`. The $5$ customer profiles, $6$ dishes and $7$ payments in the modelled $26$ simply do not exist in those indexes: $8$ entries present, $18$ items absent, worked example 3. Sparsity is the cheapest index design there is, since maintenance and storage follow entries, not base items, and it is controlled by attribute presence, which makes it a modelling decision: put the index key attributes only on the kind the index serves, and the index stays lean by construction. The matching duty is on the writer: an order written without its index attributes is invisible to the board it was meant to feed, a bug lesson 10's idempotent writes must guard by construction.
 
 ## 4. The rule: no query without a designed access path
-<!-- bite: @@BITE@@ -->
+<!-- bite: b7bec42c-e167-4488-a6b5-cfc38e6ca98d -->
 
 Every question in this subject now names its path. Ada's orders: base partition slice. One dish: exact key. My ready orders: LSI slice inside my partition. All pending orders: `ByStatus` partition. Jollof's orders: `ByDish` partition. Anything else, a question nobody designed for, is answered by scan, audit, export or a new index designed in lesson 02's manner, never by pretending a filter on a scan is a path. The rule sounds stern until worked example 5 prices the alternative across the four standing questions: designed paths evaluate $3$, $2$, $3$ and $1$ modelled items where undirected scans evaluate $26$ each time.
 
 ## Worked example 1: two global indexes, one order write
-<!-- bite: @@BITE@@ -->
+<!-- bite: 884b47f1-abea-43bf-aa6e-1aaf639a9cc1 -->
 
 **Formula.** Modelled item writes per order write $=$ base item $(1)$ $+$ covering GSI entries.
 
@@ -82,7 +82,7 @@ Every question in this subject now names its path. Ada's orders: base partition 
 **Want:** modelled item writes for one order put $= ?$
 
 ## Worked example 1 continued: two global indexes, one order write
-<!-- bite: @@BITE@@ -->
+<!-- bite: b7f87b24-5b96-411a-8f44-822d696c341a -->
 
 **Put in the values:**
 
@@ -96,7 +96,7 @@ One order put is $\mathbf{3}$ modelled item writes: the base order item and its 
 ![A global index as a separate modelled table beside a local index sharing the base partition.](images/dy-04-gsi-vs-lsi.svg)
 
 ## Worked example 2: Jollof's orders through ByDish
-<!-- bite: @@BITE@@ -->
+<!-- bite: 6335f48d-5762-40d6-8aa2-dceef0bd0eb8 -->
 
 **Formula.** Index partition items $=$ base orders carrying `GSI2PK` equal to `DISH#1`. Live takings $=$ their totals minus the cancelled one.
 
@@ -105,7 +105,7 @@ One order put is $\mathbf{3}$ modelled item writes: the base order item and its 
 **Want:** items returned for `DISH#1`, and live takings $= ?$
 
 ## Worked example 2 continued: Jollof's orders through ByDish
-<!-- bite: @@BITE@@ -->
+<!-- bite: fcd6457a-1adc-45da-9ea7-76d3c9c62c66 -->
 
 **Put in the values:**
 
@@ -122,7 +122,7 @@ The `ByDish` partition for `DISH#1` returns $\mathbf{3}$ items with live takings
 ![GSI ByDish partition for Jollof returning three orders with live takings of 7500.](images/dy-04-bydish-gsi.svg)
 
 ## Worked example 3: sparsity counted
-<!-- bite: @@BITE@@ -->
+<!-- bite: 881210af-6b6a-4999-918d-9b0e3f0feee1 -->
 
 **Formula.** Index entries $=$ base items carrying the index key attributes. Absent $=$ base items $-$ entries.
 
@@ -131,7 +131,7 @@ The `ByDish` partition for `DISH#1` returns $\mathbf{3}$ items with live takings
 **Want:** `ByStatus` entries and absent items $= ?$
 
 ## Worked example 3 continued: sparsity counted
-<!-- bite: @@BITE@@ -->
+<!-- bite: 09b96e7a-8fc6-4e44-9ad6-15bf1b385be5 -->
 
 **Put in the values:**
 
@@ -146,7 +146,7 @@ $$\begin{aligned}
 ![Sparse ByStatus index holding 8 order entries with 18 base items absent.](images/dy-04-sparse-gsi.svg)
 
 ## Worked example 4: Ada's ready orders through the local index
-<!-- bite: @@BITE@@ -->
+<!-- bite: 4ce48bfa-cc84-4908-9acd-e34f29b58d67 -->
 
 **Formula.** LSI slice items $=$ items in partition `CUSTOMER#1` whose alternate sort key carries the ready status prefix.
 
@@ -155,7 +155,7 @@ $$\begin{aligned}
 **Want:** items returned for Ada, ready $= ?$
 
 ## Worked example 4 continued: Ada's ready orders through the local index
-<!-- bite: @@BITE@@ -->
+<!-- bite: 108a7025-c37c-41fd-a1cb-6ff8f8dd7925 -->
 
 **Put in the values:**
 
@@ -170,7 +170,7 @@ The local slice returns $\mathbf{1}$ item, order $1$, evaluated inside Ada's own
 ![Local index defined at creation sharing CUSTOMER# partition keys with an alternate status sort.](images/dy-04-lsi-at-creation.svg)
 
 ## Worked example 5: four questions, four designed evaluations
-<!-- bite: @@BITE@@ -->
+<!-- bite: 57d34d54-a0c9-4f1d-b572-c13ee9ab62a5 -->
 
 **Formula.** Designed evaluations $=$ sum of the modelled slice sizes for the four standing questions.
 
@@ -179,7 +179,7 @@ The local slice returns $\mathbf{1}$ item, order $1$, evaluated inside Ada's own
 **Want:** total designed evaluations, against four scans $= ?$
 
 ## Worked example 5 continued: four questions, four designed evaluations
-<!-- bite: @@BITE@@ -->
+<!-- bite: 82365b1b-30b3-4e1a-a028-f2291f1ebdbb -->
 
 **Put in the values:**
 
@@ -195,7 +195,7 @@ Designed paths evaluate $\mathbf{9}$ modelled items across the four questions ag
 ![Four standing questions naming their designed paths against the undirected scan alternative.](images/dy-04-access-path-rule.svg)
 
 ## Common pitfalls
-<!-- bite: @@BITE@@ -->
+<!-- bite: 44c7905e-ce60-49ce-97f3-e2f765693d9c -->
 
 1. **Asking a GSI for freshness.** Global indexes read eventually, with no strong option. A stale board answer inside the lag window is the contract, not a bug to retry against.
 2. **Promising an LSI after creation.** It shares the base partition and alternate sort key fixed at birth. A later need means a new table copy or a GSI, lesson 02's declare-now habit.
@@ -205,7 +205,7 @@ Designed paths evaluate $\mathbf{9}$ modelled items across the four questions ag
 6. **Claiming Local proved index consistency.** GSI behaviour in Local is flagged verify-on-first-live-run in this subject; the eventually-only rule taught here is the service shape.
 
 ## Limits: where these indexes bend
-<!-- bite: @@BITE@@ -->
+<!-- bite: 198baa7f-f48d-45c9-a15e-d5bee95a7ef9 -->
 
 - **GSI reads lag, LSI questions stay home.** Global reach with eventual answers, or local reach with strong answers: every index choice in this subject is that trade restated.
 - **Write amplification is standing, not occasional.** Three modelled writes per order at this design's projection, every order, before capacity units enter in lesson 06.
@@ -213,11 +213,11 @@ Designed paths evaluate $\mathbf{9}$ modelled items across the four questions ag
 - **Limits per table are service-side.** Index counts and key limits taught here are the documented shapes for the production target; Local's enforcement is queued live.
 
 ## Check your understanding
-<!-- bite: @@BITE@@ -->
+<!-- bite: 201b54f8-b929-4162-9809-049d1bde9f27 -->
 
 Try each one before you open the answer.
 
-1. <!-- q: mcq id="@@Q@@" -->
+1. <!-- q: mcq id="c182ff4a" -->
    Which index can answer "all pending orders across customers"?
 
    - [ ] The local index on the customer partition
@@ -230,7 +230,7 @@ Try each one before you open the answer.
    The GSI, whose partition key is status across the whole table. The LSI still groups by customer, and a scan is precisely the undesigned path the rule forbids, worked example 5.
    </details>
 
-2. <!-- q: mcq id="@@Q@@" -->
+2. <!-- q: mcq id="66185705" -->
    Why does `ByStatus` hold $8$ entries rather than $26$?
 
    - [ ] The service samples one item in three
@@ -243,7 +243,7 @@ Try each one before you open the answer.
    Sparsity by attribute presence. $26 - 8 = 18$ modelled items lack the key attributes and are absent, worked example 3.
    </details>
 
-3. <!-- q: mcq id="@@Q@@" -->
+3. <!-- q: mcq id="48fe6f4d" -->
    A status change on order $3$ must appear on the kitchen board. What confirms the board's copy immediately?
 
    - [ ] A strongly consistent read of `ByStatus`
@@ -256,7 +256,7 @@ Try each one before you open the answer.
    The base item. GSIs are eventually consistent only, section 1, so the board treats its index answer as near-current and the base partition as the witness of record.
    </details>
 
-4. <!-- q: mcq id="@@Q@@" -->
+4. <!-- q: mcq id="1f8f0f3d" -->
    Six months in, you need Ada's orders by status sorted differently and wish you had declared more indexes. What is true of the LSI wish?
 
    - [ ] LSIs can be added to a live table freely
@@ -269,7 +269,7 @@ Try each one before you open the answer.
    Creation-time is the LSI rule, section 2. GSIs, as separate tables, can be added later; the local sharing of the base partition is fixed at the table's birth.
    </details>
 
-5. <!-- q: mcq id="@@Q@@" -->
+5. <!-- q: mcq id="41fb1c5d" -->
    An order write in this design costs how many modelled item writes, and why?
 
    - [ ] $1$, indexes are read-only decorations
@@ -283,11 +283,11 @@ Try each one before you open the answer.
    </details>
 
 ## Check your understanding: worked problems
-<!-- bite: @@BITE@@ -->
+<!-- bite: f7658026-8a28-4f64-bca9-74448561be71 -->
 
 Fresh status counts, same methods. Exact answers are modelled over the canonical seed.
 
-1. <!-- q: exact id="@@Q@@" answer="2" -->
+1. <!-- q: exact id="5778c5f4" answer="2" -->
    How many entries sit in the `ByStatus` partition for `STATUS#pending`?
 
    <details><summary>Answer</summary>
@@ -295,7 +295,7 @@ Fresh status counts, same methods. Exact answers are modelled over the canonical
    2: orders $3$ and $7$ are pending, so the partition returns $\mathbf{2}$ items, worked example 5's slice in isolation.
    </details>
 
-2. <!-- q: exact id="@@Q@@" answer="18" -->
+2. <!-- q: exact id="3e173fe5" answer="18" -->
    The base table models $26$ items and `ByDish` is sparse over orders only. How many items are absent from `ByDish`?
 
    <details><summary>Answer</summary>
@@ -303,7 +303,7 @@ Fresh status counts, same methods. Exact answers are modelled over the canonical
    18: $26 - 8 = \mathbf{18}$, worked example 3's subtraction, orders being the $8$ present entries.
    </details>
 
-3. <!-- q: open id="@@Q@@" -->
+3. <!-- q: open id="0de0b723" -->
    A new order for Moi moi is placed. Using this design's projection and index set, state its modelled item writes and name each one.
 
    <details><summary>Answer</summary>
@@ -311,7 +311,7 @@ Fresh status counts, same methods. Exact answers are modelled over the canonical
    Model answer: $\mathbf{3}$ writes, the base order item in its customer partition plus its `ByStatus` entry and its `ByDish` entry for `DISH#6`, worked example 1. The payment put that follows is a separate base item with no GSI attributes, adding $1$ more base write and no index entries.
    </details>
 
-4. <!-- q: open id="@@Q@@" -->
+4. <!-- q: open id="87cb4655" -->
    The kitchen board refreshes the pending question $10$ times an hour. Compare modelled evaluated items for $10$ board reads by `ByStatus` against $10$ scans.
 
    <details><summary>Answer</summary>
@@ -320,7 +320,7 @@ Fresh status counts, same methods. Exact answers are modelled over the canonical
    </details>
 
 ## Practice: file the seed into its indexes
-<!-- bite: @@BITE@@ -->
+<!-- bite: 25f2036b-d448-47d8-b40f-4e9619d5f9a4 -->
 
 1. List the $8$ `ByStatus` entries by status partition and check the counts $2$, $3$, $2$, $1$ across ready, collected, pending and cancelled.
 2. List the `ByDish` partition for `DISH#4`, Suya platter, and state its orders and live takings.
@@ -330,7 +330,7 @@ Fresh status counts, same methods. Exact answers are modelled over the canonical
 **Done when** your status partitions sum to $8$, Suya's partition names its $2$ orders totalling $6000$ live, Ada's collected slice returns $2$ items, and the city question is refused a path with a reason.
 
 ## Before moving on
-<!-- bite: @@BITE@@ -->
+<!-- bite: c9e982b3-3470-4fbe-8c5c-8fd507098c80 -->
 
 You are ready for the next note when you can, without looking:
 
@@ -345,13 +345,13 @@ You are ready for the next note when you can, without looking:
 **Next:** [[databases/engines/dynamodb/05-transactions-and-concurrency|05 — Transactions and Concurrency]]. Reads are designed; now writes must be safe together, with conditions and optimistic locking guarding the portions take.
 
 ## Related
-<!-- bite: @@BITE@@ -->
+<!-- bite: ec78686c-0159-4e12-830e-f23497491d0c -->
 
 - Theory counterpart: [[databases/04-b-trees-and-indexes/index|04 — B-Trees and Indexes]].
 - Access paths priced: [[databases/engines/dynamodb/03-querying|03 — Querying]].
 - Subject home: [[databases/engines/dynamodb/index|DynamoDB]].
 
 ## About this lesson
-<!-- bite: @@BITE@@ -->
+<!-- bite: 9f104a7a-8e89-4978-92f7-510781b7e794 -->
 
 **Level:** Intermediate. Lesson 04 of the DynamoDB subject, after [[databases/engines/dynamodb/03-querying|03 — Querying]] and [[databases/04-b-trees-and-indexes/index|B-Trees and Indexes]] in the databases subject. Covers GSIs as separate eventually consistent tables, the LSI as a creation-time alternate sort ordering with strong reads, sparse indexes by attribute presence, projection `ALL` at triple modelled order-write cost, and the designed-access-path rule, all counted on the canonical seed. The key-lookup framing is folded from the former NoSQL reference §2.2 and its §8.2 slice, credited in plain text rather than linked because that file is deleted at merge; the §8.2 framing of DynamoDB as the larger-than-RAM key lookup is corrected in-lesson, since the indexes here answer designed neighbourhood questions, not memory-size leftovers. Written-not-run throughout: no Local image was present locally, nothing was pulled or installed, and GSI consistency, LSI behaviour and index limits in Local are flagged verify-on-first-live-run wherever claimed. Entry counts are Python-modelled in `scripts/diagrams/db_engines_dynamodb.py` and asserted before drawing.

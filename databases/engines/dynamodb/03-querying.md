@@ -1,5 +1,5 @@
 ---
-id: @@PAGE@@
+id: 19de3c18-2903-44ad-874b-c75b4f5cd7e4
 ---
 
 # Querying
@@ -7,7 +7,7 @@ id: @@PAGE@@
 One dish, one customer's history and every pending order are three different questions, so which read shape answers each one without reading the whole table?
 
 ## Before you start
-<!-- bite: @@BITE@@ -->
+<!-- bite: 15176d88-9eed-4bef-acda-64a9746e1e6a -->
 
 You need:
 
@@ -24,26 +24,26 @@ You need:
 **How to study it:** before each worked example, predict items evaluated and items returned as two different numbers. That split is the lesson. Every count is modelled in Python over the canonical seed; the API shapes are written-not-run against Local.
 
 ## What querying in DynamoDB is
-<!-- bite: @@BITE@@ -->
+<!-- bite: 6900bd36-eeac-4333-876b-71d4f4e3c761 -->
 
 **Querying in DynamoDB is choosing, per question, between an exact-key fetch, a partition neighbourhood read and a whole-table scan, and paying for items evaluated rather than items returned.** `GetItem` takes a full primary key and returns the one item or nothing. `Query` takes a partition key value, optionally conditions on the sort key, and reads the matching slice of one partition, returning items in sort-key order. A filter expression on either read removes items after they have been evaluated, so it changes what comes back but never what the read cost. `Scan` reads the whole table in pages and applies the same filter afterwards, which is why it is the last resort its name deserves.
 
 Writes complete the small vocabulary: `PutItem` stores a whole item, `UpdateItem` changes named attributes, and `DeleteItem` removes by exact key. Each is addressed by key, never by a search, which is lesson 02's design rule enforced by the API itself.
 
 ## Think of it like this
-<!-- bite: @@BITE@@ -->
+<!-- bite: 453b904e-7f8b-4e9d-84e8-6b5211e48997 -->
 
 Think of the filing cabinet again. `GetItem` is asking for one labelled slip by its exact folder and divider. `Query` is opening Ada's folder and taking every slip whose divider begins with `ORDER#`, in folder order. `Scan` is opening every folder in the cabinet and reading every slip to find the pending ones.
 
 **Where the picture stops working.** Paper reading costs your evening either way, so the cabinet hides the difference that matters here: DynamoDB prices evaluated items, so a filter that discards $25$ of $26$ modelled items still paid to evaluate all $26$. Worked examples 3 and 4 count that payment in full.
 
 ## Where we stopped
-<!-- bite: @@BITE@@ -->
+<!-- bite: 61f961b6-08fc-44cf-8b29-627083946b2a -->
 
 Lesson 02 placed $26$ items: Ada's partition `CUSTOMER#1` holds $4$ items, orders $1$, $2$ and $8$ among them, and the whole table holds $8$ orders, $2$ of them pending. This lesson reads those placements three ways and prices each reading in items evaluated.
 
 ## Terms used in this lesson
-<!-- bite: @@BITE@@ -->
+<!-- bite: 954aeaac-9111-493b-a5b3-e055f439b1b1 -->
 
 1. **GetItem**: This is the exact-key read. Given the whole primary key, it returns the one item or no item.
 2. **Query**: This is the partition read. Given one partition key value, it returns the matching sort-key slice of that partition, in sort-key order.
@@ -53,7 +53,7 @@ Lesson 02 placed $26$ items: Ada's partition `CUSTOMER#1` holds $4$ items, order
 6. **Evaluated items**: These are the items a read actually examined and therefore pays for, whether or not a filter later returns them.
 
 ## More terms used in this lesson
-<!-- bite: @@BITE@@ -->
+<!-- bite: b8556d88-2cbf-4c6e-bc8c-17dba09641ca -->
 
 7. **PutItem**: This is the whole-item write. Given a full item under a key, it stores it, replacing any item already there unless a condition says otherwise; lesson 05 owns conditions.
 8. **UpdateItem**: This is the attribute write. It sets, removes or increments named attributes on the item at an exact key, creating the item if a sort-keyed write shape permits in the shapes taught later.
@@ -61,7 +61,7 @@ Lesson 02 placed $26$ items: Ada's partition `CUSTOMER#1` holds $4$ items, order
 10. **Eventually consistent read**: This is the default read shape on most paths. It may answer with slightly stale data shortly after a write, at half the strong read's capacity price.
 
 ## 1. GetItem: the exact ticket
-<!-- bite: @@BITE@@ -->
+<!-- bite: 89a7d1d3-3cad-4dff-9fe1-c153c79606f6 -->
 
 ```json
 {
@@ -73,7 +73,7 @@ Lesson 02 placed $26$ items: Ada's partition `CUSTOMER#1` holds $4$ items, order
 The request is the key-value ticket from [[databases/15-nosql-models|15 — NoSQL Models]] unchanged: whole key in, one value out. A key naming no item returns no item, a normal answer your code must handle, not an error to be surprised by. `PutItem` is the same ticket in the other direction, whole item stored under its key, and `UpdateItem` modifies named attributes at the key, including incrementing `portions_left` for lesson 05's guard and removing attributes when a fact expires. `DeleteItem` removes by the same exact pair. None of the four searches: a read that does not know its key is not one of these operations, which is the API enforcing lesson 02's design discipline.
 
 ## 2. Query: partition first, sort key second, filter last
-<!-- bite: @@BITE@@ -->
+<!-- bite: c9034f8c-6970-4525-ac14-69adab991f69 -->
 
 ```json
 {
@@ -89,7 +89,7 @@ The request is the key-value ticket from [[databases/15-nosql-models|15 — NoSQ
 Three clauses, three different jobs, and only the first two reduce work. The partition-key equality chooses one partition. The sort-key condition, here begins-with on `ORDER#`, chooses a slice inside it and preserves stored order. A filter expression, absent above, would then test attributes on the evaluated slice: worked example 3 adds status `ready` as a filter and watches evaluated stay at $3$ while returned falls to $1$. Pricing follows the same split: capacity is charged on evaluated items' sizes, lesson 06 computes the units, so moving a test from filter position into key position is the cheapest optimisation this engine offers, when the key design allows it.
 
 ## 3. Scan: the whole cabinet, honestly priced
-<!-- bite: @@BITE@@ -->
+<!-- bite: e1381cfe-707d-423e-82a6-58012f11e862 -->
 
 ```json
 {
@@ -102,12 +102,12 @@ Three clauses, three different jobs, and only the first two reduce work. The par
 `Scan` exists, and for a one-off report over $26$ modelled items it is even fine. Its danger is that the filter looks like the query while the bill looks like the table. Every page evaluates up to the documented $1$ MB page shape, lesson 06 counts items per page, and a filter returning $2$ pending orders from $26$ evaluated items is worked example 4's whole argument. The professional habit this subject teaches: a `Scan` in production code is a design smell with a page size, acceptable for audits and exports, never for a till screen, and lesson 04 exists so the pending question gets an index instead.
 
 ## 4. Consistency on reads, chosen per read
-<!-- bite: @@BITE@@ -->
+<!-- bite: a05331b2-3c18-4708-b513-0a4f0c6d1143 -->
 
 The base table offers strongly consistent reads for `GetItem` and `Query` at double the eventually consistent capacity price on the same item, and the eventually consistent default everywhere else that matters. Two boundaries are stated now because later lessons lean on them. A global secondary index is eventually consistent only: there is no strong read against lesson 04's `ByStatus` or `ByDish` indexes. A local secondary index shares the base table's partition and can be read strongly, one of the few things it buys over a GSI. The folded reference slice that called DynamoDB simply eventual is corrected here in the open: eventual is the default and the price-saver, strong is a per-read choice on the paths that support it, and the choice belongs to the question, read-your-own-write after checkout being the classic strong case.
 
 ## Worked example 1: one dish, exact key
-<!-- bite: @@BITE@@ -->
+<!-- bite: 17c62f81-e46f-4cf2-bf11-19a51a204514 -->
 
 **Formula.** Items returned $=$ items stored under the exact primary key, $1$ or $0$.
 
@@ -116,7 +116,7 @@ The base table offers strongly consistent reads for `GetItem` and `Query` at dou
 **Want:** items returned $= ?$
 
 ## Worked example 1 continued: one dish, exact key
-<!-- bite: @@BITE@@ -->
+<!-- bite: 1ed981b8-93fd-440e-8a88-b273b0fbfdb5 -->
 
 **Put in the values:**
 
@@ -130,7 +130,7 @@ The answer is $\mathbf{1}$ item, Jollof rice at $1500$, and the modelled evaluat
 ![An exact-key GetItem for DISH#1 returning the one modelled Jollof item.](images/dy-03-getitem.svg)
 
 ## Worked example 2: Ada's orders by neighbourhood query
-<!-- bite: @@BITE@@ -->
+<!-- bite: c2cd048a-7647-4b5d-8b5b-b609360b9714 -->
 
 **Formula.** Query evaluated $=$ items in the chosen sort-key slice; returned $=$ evaluated when no filter is present.
 
@@ -139,7 +139,7 @@ The answer is $\mathbf{1}$ item, Jollof rice at $1500$, and the modelled evaluat
 **Want:** evaluated and returned $= ?$
 
 ## Worked example 2 continued: Ada's orders by neighbourhood query
-<!-- bite: @@BITE@@ -->
+<!-- bite: 99bdd819-700d-412d-b56b-7033d551d210 -->
 
 **Put in the values:**
 
@@ -154,7 +154,7 @@ The query evaluates $\mathbf{3}$ items and returns $\mathbf{3}$ orders, in store
 ![Query on CUSTOMER#1 evaluating the three ORDER# items and returning all three orders.](images/dy-03-query-ada-orders.svg)
 
 ## Worked example 3: the filter removes, the key condition saves
-<!-- bite: @@BITE@@ -->
+<!-- bite: 0b4a25c9-79fd-4cb0-a8b4-a4d834edb467 -->
 
 **Formula.** Evaluated $=$ items selected by the key condition, unchanged by a filter. Returned $=$ evaluated items passing the filter.
 
@@ -163,7 +163,7 @@ The query evaluates $\mathbf{3}$ items and returns $\mathbf{3}$ orders, in store
 **Want:** evaluated and returned $= ?$
 
 ## Worked example 3 continued: the filter removes, the key condition saves
-<!-- bite: @@BITE@@ -->
+<!-- bite: 6b152ee7-7830-4274-8c2d-fd17bd259c3f -->
 
 **Put in the values:**
 
@@ -178,7 +178,7 @@ Evaluated stays $\mathbf{3}$ and returned falls to $\mathbf{1}$. The filter did 
 ![Key condition evaluating three Ada orders while a status filter returns only the ready one.](images/dy-03-key-vs-filter.svg)
 
 ## Worked example 4: pending orders by scan
-<!-- bite: @@BITE@@ -->
+<!-- bite: e1e56a03-4ef9-49f7-9586-f3feadab8647 -->
 
 **Formula.** Scan evaluated $=$ every item in the table. Returned $=$ evaluated items passing the filter.
 
@@ -187,7 +187,7 @@ Evaluated stays $\mathbf{3}$ and returned falls to $\mathbf{1}$. The filter did 
 **Want:** evaluated, returned, and evaluated-per-returned $= ?$
 
 ## Worked example 4 continued: pending orders by scan
-<!-- bite: @@BITE@@ -->
+<!-- bite: 3b510cff-cdee-4ca4-8b64-75b8524d1d72 -->
 
 **Put in the values:**
 
@@ -203,7 +203,7 @@ The scan evaluates $\mathbf{26}$ items to return $\mathbf{2}$, thirteen evaluate
 ![Scan evaluating all 26 modelled items to return the two pending orders.](images/dy-03-scan-cost.svg)
 
 ## Worked example 5: same answer, two consistency prices
-<!-- bite: @@BITE@@ -->
+<!-- bite: 4be6ddea-ce43-4aed-a86b-a510c3c13e38 -->
 
 **Formula.** Strong read units for a stated $3$ KB item $=$ ceil$(3 \div 4) = 1$ RCU. Eventual read units $=$ strong units $\div 2$.
 
@@ -212,7 +212,7 @@ The scan evaluates $\mathbf{26}$ items to return $\mathbf{2}$, thirteen evaluate
 **Want:** strong units, eventual units, and their ratio $= ?$
 
 ## Worked example 5 continued: same answer, two consistency prices
-<!-- bite: @@BITE@@ -->
+<!-- bite: 4e578b75-3290-41ba-bc1c-096bbfff9897 -->
 
 **Put in the values:**
 
@@ -229,7 +229,7 @@ The same modelled answer costs $\mathbf{1}$ RCU strongly consistent and $\mathbf
 ![One modelled dish read priced at 1 RCU strongly consistent and 0.5 RCU eventually consistent.](images/dy-03-consistency-reads.svg)
 
 ## Common pitfalls
-<!-- bite: @@BITE@@ -->
+<!-- bite: 46caa4ce-4dcc-4041-8da8-4114760f7829 -->
 
 1. **Reading evaluated as returned.** A filter returning $1$ of $3$ evaluated still read $3$. Capacity bills the $3$; lesson 06 turns that sentence into units.
 2. **Querying without the partition key.** A query missing its partition equality is a scan wearing a query's clothes. The key condition's first clause is compulsory for a reason.
@@ -239,7 +239,7 @@ The same modelled answer costs $\mathbf{1}$ RCU strongly consistent and $\mathbf
 6. **Asking a GSI for a strong read.** Global indexes are eventually consistent only. Strong questions are designed onto the base table or its LSI.
 
 ## Limits: where these read shapes bend
-<!-- bite: @@BITE@@ -->
+<!-- bite: 989bc259-8df5-446d-98a6-33b17faf9c1b -->
 
 - **Pages, not partitions, bound a single call.** A query or scan stops at the documented page shape and continues only with its continuation key, lesson 06 counts the items. Code that assumes one call returns a whole neighbourhood will silently truncate large ones.
 - **Key conditions are a small language.** Equality on the partition key plus one sort-key test is the whole neighbourhood grammar. Richer questions need indexes, lesson 04, not cleverer expressions.
@@ -247,11 +247,11 @@ The same modelled answer costs $\mathbf{1}$ RCU strongly consistent and $\mathbf
 - **Local cannot prove the prices.** Capacity units are a service accounting shape; Local's read behaviour is queued live, and every unit figure here is the documented model, asserted in Python.
 
 ## Check your understanding
-<!-- bite: @@BITE@@ -->
+<!-- bite: be6de2ba-db76-4731-ac8b-057e6fdfcbcf -->
 
 Try each one before you open the answer.
 
-1. <!-- q: mcq id="@@Q@@" -->
+1. <!-- q: mcq id="6ee30a68" -->
    A query evaluates $3$ items and its filter returns $1$. What did the read pay for?
 
    - [ ] Only the $1$ returned item
@@ -264,7 +264,7 @@ Try each one before you open the answer.
    The $3$ evaluated. Key conditions reduce evaluation; filters never do, worked example 3.
    </details>
 
-2. <!-- q: mcq id="@@Q@@" -->
+2. <!-- q: mcq id="788bf1e9" -->
    Which read fetches Jollof rice alone by its full key?
 
    - [ ] Scan with a name filter
@@ -277,7 +277,7 @@ Try each one before you open the answer.
    `GetItem`. The whole primary key is in, the one item is out, worked example 1. The query forms evaluate neighbourhoods the question does not need.
    </details>
 
-3. <!-- q: mcq id="@@Q@@" -->
+3. <!-- q: mcq id="305dea15" -->
    Why is `Scan` called the expensive word in this subject's plan?
 
    - [ ] It is eventually consistent only
@@ -290,7 +290,7 @@ Try each one before you open the answer.
    Evaluation is the bill. Worked example 4 evaluated $26$ modelled items to return $2$ pending orders, a $13$-per-returned ratio no till screen should pay per refresh.
    </details>
 
-4. <!-- q: mcq id="@@Q@@" -->
+4. <!-- q: mcq id="76742b7a" -->
    On which path can you not buy a strongly consistent read at any price?
 
    - [ ] `GetItem` on the base table
@@ -303,7 +303,7 @@ Try each one before you open the answer.
    The GSI. Global indexes are eventually consistent only, section 4, while base-table and LSI reads can be bought strong at the doubled price of worked example 5.
    </details>
 
-5. <!-- q: mcq id="@@Q@@" -->
+5. <!-- q: mcq id="073ce323" -->
    `GetItem` for `DISH#99` returns no item. What should checkout do?
 
    - [ ] Crash, because a missing key is a server error
@@ -317,11 +317,11 @@ Try each one before you open the answer.
    </details>
 
 ## Check your understanding: worked problems
-<!-- bite: @@BITE@@ -->
+<!-- bite: f824915e-7c04-4433-9114-979d27981d3c -->
 
 Fresh partitions, same counting. Exact answers are modelled over the canonical seed.
 
-1. <!-- q: exact id="@@Q@@" answer="3" -->
+1. <!-- q: exact id="e1d92a6a" answer="3" -->
    A strongly consistent read of one stated $9$ KB item: lesson 06's rule is one RCU per started $4$ KB block. How many RCU?
 
    <details><summary>Answer</summary>
@@ -329,7 +329,7 @@ Fresh partitions, same counting. Exact answers are modelled over the canonical s
    3: $9$ KB starts ceil$(9 \div 4) = \mathbf{3}$ blocks, so $\mathbf{3}$ RCU strongly, worked example 5's rule at a larger size.
    </details>
 
-2. <!-- q: exact id="@@Q@@" answer="1" -->
+2. <!-- q: exact id="00ff437d" answer="1" -->
    Chioma's order slice evaluates her $3$ orders. A filter for status `collected` is applied; orders $4$, $5$ and $7$ are `ready`, `collected` and `pending`. How many items are returned?
 
    <details><summary>Answer</summary>
@@ -337,7 +337,7 @@ Fresh partitions, same counting. Exact answers are modelled over the canonical s
    1 returned of $\mathbf{3}$ evaluated. Only order $5$ is `collected`; orders $4$ and $7$ are filtered out after evaluation, worked example 3's split. The priced count stays $3$.
    </details>
 
-3. <!-- q: open id="@@Q@@" -->
+3. <!-- q: open id="2e627b6d" -->
    A scan filter for status `ready` over the $26$ modelled items returns orders $1$ and $4$. State evaluated, returned, and evaluated per returned.
 
    <details><summary>Answer</summary>
@@ -345,7 +345,7 @@ Fresh partitions, same counting. Exact answers are modelled over the canonical s
    Model answer: evaluated $\mathbf{26}$, returned $\mathbf{2}$, ratio $26 \div 2 = \mathbf{13}$ per returned order, worked example 4 with the other two-row status. The ratio is the scan's signature at this table size.
    </details>
 
-4. <!-- q: open id="@@Q@@" -->
+4. <!-- q: open id="7eb04b1e" -->
    Your query for Ada's orders adds a filter for fulfilment `delivery`. Orders $1$, $2$, $8$ are delivery, pickup, pickup. State evaluated and returned, and name which clause saved the work.
 
    <details><summary>Answer</summary>
@@ -354,7 +354,7 @@ Fresh partitions, same counting. Exact answers are modelled over the canonical s
    </details>
 
 ## Practice: read the seed three ways
-<!-- bite: @@BITE@@ -->
+<!-- bite: 443bd528-034d-482f-b22f-b98ececf369f -->
 
 1. Write the `GetItem` key for dish $4$, Suya platter, and predict the modelled return count before checking.
 2. Write the `Query` key condition for Chioma's orders, then add a status filter for `pending`; predict evaluated and returned separately.
@@ -364,7 +364,7 @@ Fresh partitions, same counting. Exact answers are modelled over the canonical s
 **Done when** every prediction separates evaluated from returned, the scan ratio is stated as a number, and your strong-read choice names a base-table or LSI path rather than a GSI.
 
 ## Before moving on
-<!-- bite: @@BITE@@ -->
+<!-- bite: 5e0a631a-b3a5-4dee-b229-8f16a1f02d33 -->
 
 You are ready for the next note when you can, without looking:
 
@@ -379,13 +379,13 @@ You are ready for the next note when you can, without looking:
 **Next:** [[databases/engines/dynamodb/04-indexes|04 — Indexes]]. The questions with no designed path, pending orders and orders by dish, get their indexes: global and local, sparse and honest about their write cost.
 
 ## Related
-<!-- bite: @@BITE@@ -->
+<!-- bite: 8be0c4fb-a417-4b11-b840-d48402aeccb9 -->
 
 - Theory counterpart: [[databases/01-your-first-sql|01 — Your First SQL]], for the query freedom this engine deliberately narrows.
 - Index theory: [[databases/04-b-trees-and-indexes/index|04 — B-Trees and Indexes]].
 - Subject home: [[databases/engines/dynamodb/index|DynamoDB]].
 
 ## About this lesson
-<!-- bite: @@BITE@@ -->
+<!-- bite: edc6db95-1ea8-46da-9635-3a25bbd510ed -->
 
 **Level:** Beginner. Lesson 03 of the DynamoDB subject, after [[databases/engines/dynamodb/02-modelling-the-data|02 — Modelling the Data]]. Covers `GetItem`, `PutItem`, `UpdateItem` and `DeleteItem` by exact key, `Query` with key-condition slicing separated from filter expressions and each priced in items evaluated, whole-table `Scan` priced at $26$ evaluated for $2$ returned on the canonical seed, and per-read consistency choice. The exact-key ticket is folded from the former NoSQL reference §2.2, and the eventual-consistency-is-fine slice of §8.4 folded from the same former reference, both credited in plain text rather than linked because that file is deleted at merge; the §8.4 framing is corrected in-lesson, since strong reads are purchasable per read on the base table and LSI while GSIs stay eventually consistent only, so eventual is a default and a price, not the engine's fate. Written-not-run throughout: no Local image was present locally and nothing was pulled or installed, so evaluated and returned counts are Python-modelled in `scripts/diagrams/db_engines_dynamodb.py` and asserted before drawing, request JSON shapes follow the documented API, and page behaviour, GSI consistency in Local and capacity pricing are queued for the first live run.
