@@ -120,7 +120,7 @@ It looks like a lot of work per opportunity. Two things make it lighter:
 
 ![Where each of the five steps is taught: research in part 4, contacts in part 5, needs in lessons 16 and 17, outreach in part 6, and repeating and improving in part 7](images/js-five-steps-where.svg)
 
-This lesson only names the steps. The rest of the subject teaches each one properly, in the parts the picture shows.
+Each step gets its own part of the subject, in the order the picture shows.
 
 Before any of that, part 2 builds your job search plan, and part 3 gets your profile ready. Every step leans on both.
 

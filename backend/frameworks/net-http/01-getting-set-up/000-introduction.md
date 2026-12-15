@@ -23,9 +23,9 @@ Installing is 001's job only.
 
 **net/http is the package that comes with Go for writing web servers** — you say when someone asks for an address, run this, and Go does the rest. It is not a framework you download; it is part of Go's standard library, so installing Go installs it. That single fact shapes the whole subject.
 
-Why does Go get away with this when most languages need a framework on day one? The index's answer: Go was made for network servers, so its standard library carries a production-grade HTTP server and router built in, good enough that many companies run it in production with nothing on top. In Go, the standard library is often all you need.
+Why does Go get away with this when most languages need a framework on day one? Because Go was made for network servers, so its standard library carries a production-grade HTTP server and router built in, good enough that many companies run it in production with nothing on top. In Go, the standard library is often all you need.
 
-When is net/http chosen, then? To start with, almost always. This subject builds a full production backend on it, adding only small, focused packages where the standard library really has nothing. The index's own advice keeps the same order: start with the standard library, and reach for a router on top later only when route groups start hurting.
+When is net/http chosen, then? To start with, almost always. This subject builds a full production backend on it, adding only small, focused packages where the standard library really has nothing. The advice keeps the same order: start with the standard library, and reach for a router on top later only when route groups start hurting.
 
 ## Think of it like this
 <!-- bite: d35a5850-3814-462a-8022-bbae3a3672fa -->
@@ -41,7 +41,7 @@ Where the analogy stops: fitted plumbing still needs decisions at each tap. net/
 
 The whole subject builds one app, step by step: Mama Put API, for a roadside food seller whose customers now order on their phones — the same app the Express subject builds, in Go. Each lesson ends with your project so far and explains the Go it used.
 
-Unlike most framework subjects here, this route is largely written: the index carries no still-to-come marks, and 001 below is a finished lesson.
+Unlike most framework subjects here, this route is written: no lesson is still to come, and 001 below is a finished lesson.
 
 - **Getting set up** — 001: Go toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 - **Part 1: the core backend** — first server, routing, middleware, structuring a Go service, validation, errors, data.
@@ -92,7 +92,7 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: 1197eab3-45d5-415b-aa6f-e030a70c3214 -->
 
-**Done when** you can summarise this introduction in your own words: what net/http is, why nothing needs downloading for it, what the one Mama Put app will grow into, and what lesson 001 sets up.
+**Done when** you can say in your own words: what net/http is, why nothing needs downloading for it, what the one Mama Put app will grow into, and what lesson 001 sets up.
 
 **Next:** [[backend/frameworks/net-http/01-getting-set-up/001-installing-and-setting-up-net-http|001 — Installing and Setting Up net/http]]. That lesson is already written; it installs the toolchain and proves each piece works before any route is written.
 
@@ -105,6 +105,6 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: eb9a673b-d784-40a4-9d69-001f1c6b3dd7 -->
 
-- **Level:** beginner-friendly and introductory — orientation only. It installs nothing; lesson 001 does the setting up.
+- **Level:** beginner-friendly and introductory.
 - **Covers:** what net/http is, where it sits in Go, and the route of this subject built around one Mama Put app.
 - **Sources:** the net/http subject index and its written 001 lesson. The subject is written for Go 1.24 or later, as its index states.

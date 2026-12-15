@@ -1310,7 +1310,7 @@ for c in COURSES:
     elif c.get("outline", True):
         L += [f"**This page is the contents of {c['code']}: every topic in the course outline, the lessons that teach it, and every part of each lesson you read.**", ""]
     else:
-        L += [f"**{c['code']} has no course outline in the departmental document, so this page only gives its details.**", ""]
+        L += [f"**{c['code']} has no course outline in the departmental document. Its details are below.**", ""]
     L += [f"- **Level:** {c['level']} Level, {SEM[c['sem']]}" + (" (a service course for non-engineering departments)" if c.get("service") else ""),
           f"- **Units:** {c['units']}" + (f" ({c['units_note']})" if c.get("units_note") else ""),
           f"- **Status:** {c['status']}"]

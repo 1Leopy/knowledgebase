@@ -5,7 +5,7 @@ kind: guide
 
 # ECN 451: Engineering Economics
 
-**ECN 451 has no course outline in the departmental document, so this page only gives its details.**
+**ECN 451 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 500 Level, first semester
 - **Units:** 2

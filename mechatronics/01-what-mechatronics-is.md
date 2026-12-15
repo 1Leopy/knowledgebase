@@ -11,7 +11,7 @@ You have met mechatronic systems all your life without calling them that: a wash
 ## Before you start
 <!-- bite: 459eaa63-80b2-4913-acfa-27934fa72ad0 -->
 
-You need almost no maths for this lesson — it is the map of the whole subject. It helps to have seen a simple electric circuit and to know roughly what "software" and "a sensor" mean.
+You need almost no maths for this lesson. It helps to have seen a simple electric circuit and to know roughly what "software" and "a sensor" mean.
 
 After this lesson you will be able to:
 

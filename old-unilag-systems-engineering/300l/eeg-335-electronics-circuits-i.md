@@ -5,7 +5,7 @@ kind: guide
 
 # EEG 335: Electronics Circuits I
 
-**EEG 335 has no course outline in the departmental document, so this page only gives its details.**
+**EEG 335 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 2

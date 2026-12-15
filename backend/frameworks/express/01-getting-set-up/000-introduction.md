@@ -58,7 +58,7 @@ The subject has eight sections. Every lesson adds to the same Mama Put API, ends
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="22df03de" -->
-   What does Express give you, according to the subject index?
+   What does Express give you?
 
    - [x] A router and a chain of middleware, and nothing else
    - [ ] A database, validation and project structure built in
@@ -106,4 +106,4 @@ You now know that Express is a small router and middleware chain on Node.js, tha
 ## About this lesson
 <!-- bite: d2df5ef5-3711-47d1-9669-c30da52f44e0 -->
 
-**Level:** orientation, before the installing lesson. **Covers:** what Express is, what you will build, and the route through sections 01 to 08. **Sources:** the Express subject index and the installing lesson that follows this one. This lesson is orientation only: nothing is installed or run in it.
+**Level:** beginner, before the installing lesson. **Covers:** what Express is, what you will build, and the route through sections 01 to 08. **Sources:** the Express subject index and the installing lesson that follows this one.

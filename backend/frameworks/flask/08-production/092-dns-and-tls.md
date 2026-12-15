@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 **DNS is the internet's phone book: names (`api.mamaput.example`) mapped to addresses, in records that resolvers cache for a TTL. TLS is the encryption and identity layer for HTTPS: a certificate, signed by an authority browsers trust, proves "this server really is that name", and encrypts everything after.** ACME is the protocol by which a server proves control of a name and receives such a certificate automatically.
 
-This is a standalone lesson between the CI lessons (the index puts it here deliberately: deployment needs the name and padlock before the server lesson uses them). The records and dates below are taught with their shapes asserted in this batch's diagram script; no live DNS was queried while writing, and the `dig` checks are yours to run when you register a real name (queued live, see About this lesson).
+This is a standalone lesson between the CI lessons (it sits here on purpose: deployment needs the name and padlock before the server lesson uses them). The records and dates below are taught with their shapes asserted in this batch's diagram script; no live DNS was queried while writing, and the `dig` checks are yours to run when you register a real name (queued live, see About this lesson).
 
 ## Where we stopped
 <!-- bite: c1042682-86e7-477f-9fa0-ab63a1ef9718 -->

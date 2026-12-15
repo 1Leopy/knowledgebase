@@ -11,7 +11,7 @@ id: fb2254b6-8525-4497-bd9e-6d7bdfcbaedc
 
 Node.js is the ground floor here: the program everything else runs on.
 
-Carry in two index facts: Node.js has a built-in http module, so a server needs nothing else installed; and the bigger JavaScript frameworks sit on top of it, so what you learn here stays true in them.
+Carry in two facts: Node.js has a built-in http module, so a server needs nothing else installed; and the bigger JavaScript frameworks sit on top of it, so what you learn here stays true in them.
 
 1. Say in your own words what Node.js is and why it can double as a web server.
 2. Place the built-in http module and the frameworks on it in one picture.
@@ -21,7 +21,7 @@ Carry in two index facts: Node.js has a built-in http module, so a server needs 
 ## What Node.js is
 <!-- bite: be2cd630-bf15-43cf-857e-4093645935e4 -->
 
-The subject index defines Node.js plainly: the program that runs JavaScript outside the browser. It comes with a built-in http module, so you can take a request and send a response with nothing else installed. A web server, at the lowest level this folder teaches, is already inside the program.
+Node.js is the program that runs JavaScript outside the browser. It comes with a built-in http module, so you can take a request and send a response with nothing else installed. A web server, at the lowest level this folder teaches, is already inside the program.
 
 Why does it exist in that form? Because JavaScript outside the browser still needs a runtime to execute it, and for backend work that runtime is itself server-shaped: it can sit listening for requests from the moment it starts. No framework is required to begin, which is what makes this subject the foundation under the framework subjects beside it.
 
@@ -39,7 +39,7 @@ Where the analogy stops: a supply does not decide what you plug in. Below every 
 ## What you'll learn in this subject
 <!-- bite: c220f398-238b-49a1-b2ff-60ec58250e4d -->
 
-The index lays out one long build — a food-ordering API, built step by step the Node.js way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the language features it used.
+You build one long project — a food-ordering API, built step by step the Node.js way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the language features it used.
 
 Read this route as a plan: 001 and most stops after it are still to write. Only the titles are fixed so far.
 
@@ -58,7 +58,7 @@ Read this route as a plan: 001 and most stops after it are still to write. Only 
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="cd9f3037" -->
-   You want the smallest possible Node.js web server, with no framework. What, according to the index, do you already have without installing anything extra?
+   You want the smallest possible Node.js web server, with no framework. What do you already have without installing anything extra?
 
    - [x] A built-in http module, enough to take a request and send a response
    - [ ] A framework bundled silently with Node.js
@@ -72,7 +72,7 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: gap id="fcca2a0c" answers="event loop" -->
-   In Node.js, one thread runs your JavaScript, and waiting is handed off and returns later — the running rhythm the index calls the ___.
+   In Node.js, one thread runs your JavaScript, and waiting is handed off and returns later — a running rhythm called the ___.
 
    <details><summary>Answer</summary>
 
@@ -92,7 +92,7 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: d8f28358-c051-43db-a127-e2297e316da1 -->
 
-**Done when** you can summarise this introduction in your own words: what Node.js is, how it can be a server with no framework, why the frameworks sit on top of it, and that the subject route is a plan whose lessons are still to write.
+**Done when** you can say in your own words: what Node.js is, how it can be a server with no framework, why the frameworks sit on top of it, and that the subject route is a plan whose lessons are still to write.
 
 **Next:** [[backend/frameworks/node/01-getting-set-up/001-installing-and-setting-up-node|001 — Installing and Setting Up Node.js]]. That lesson is still to write; when it arrives it will cover the toolchain, the project and the database image, each with a check that it works.
 
@@ -105,6 +105,6 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: b6cdeb1b-ed4a-433a-9886-b491fe9e8486 -->
 
-- **Level:** introductory, orientation only. It teaches no Node.js yet and installs nothing.
-- **Covers:** what Node.js is, its built-in server, its place under the JavaScript frameworks, and the planned route of this subject from its index.
+- **Level:** introductory.
+- **Covers:** what Node.js is, its built-in server, its place under the JavaScript frameworks, and the planned route of this subject.
 - **Sources:** the Node.js subject index and the title and description of its 001 lesson there. No versions, commands or lesson content beyond those titles are claimed here.

@@ -16,16 +16,14 @@ The next lesson, 001 — Installing and Setting Up Next.js, is planned around No
 - say what you will build: Mama Put Web, the customer site for the Mama Put API;
 - know what to ready before lesson 001.
 
-Read the Next.js subject index if you want the full lesson list in advance.
-
 ## What Next.js is
 <!-- bite: 80581bfd-86e0-4b39-a757-883f27a8d818 -->
 
 React draws the interface. Next.js decides which page each address shows, where each page is rendered — in the browser, on the server, or ahead of time — and how it all gets built.
 
-That is why Next.js exists: a multi-page application needs more than components on their own. It needs pages, routing between them, a choice about where rendering happens, and a build and deploy setup. The subject index describes the current model as the App Router, with file-system routing and Server Components by default.
+That is why Next.js exists: a multi-page application needs more than components on their own. It needs pages, routing between them, a choice about where rendering happens, and a build and deploy setup. The current model is the App Router, with file-system routing and Server Components by default.
 
-Next.js sits on top of React and the core frontend material. It is chosen when you want those surrounding decisions made for you as part of the framework, rather than assembling them yourself around a bare React library. The things the index warns are worth knowing — where the server and client boundary falls, why rendering is chosen per route, and why caching needs care — are previews of later lessons, not material for this one.
+Next.js sits on top of React and the core frontend material. It is chosen when you want those surrounding decisions made for you as part of the framework, rather than assembling them yourself around a bare React library. Later lessons cover where the server and client boundary falls, why rendering is chosen per route, and why caching needs care.
 
 ## Think of it like this
 <!-- bite: 9c862dba-ceef-4e75-ba96-e2db10e1b8f4 -->
@@ -39,7 +37,7 @@ Think of React as the person who arranges the furniture in one room. Next.js is 
 
 This subject builds one real web app from the first lesson to the last: **Mama Put Web**. Customers browse the menu, fill a cart, pay with Paystack, track their order live and chat with the rider; the kitchen gets a board of orders that updates itself. Then it is made accessible, fast, tested and deployed. The [[frontend/frameworks/react/index|React subject]] builds the same app in the same order, so the two compare lesson by lesson.
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Getting set up, then the browser:** installing and setting up, your first Next.js page, how a render reaches the screen, events and handlers, and TypeScript for components.
 - **Building pages from pieces:** components and props, composition, lists and keys, routing in two lessons, and structuring a Next.js app.
@@ -49,7 +47,7 @@ The route, taken from the subject index, is:
 - **Where the page gets built:** rendering strategies, server and client components, hydration, server actions, caching, streaming, and sharing.
 - **Practices:** performance, testing, working offline, observability, production configuration, and deployment.
 
-Most of those lessons are still stubs, marked *Coming soon* in the index.
+Most of those lessons are still coming soon.
 
 ## Check your understanding
 <!-- bite: 98a6726a-ebe5-4490-84fb-855bd2a00d13 -->
@@ -83,7 +81,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Per route. Mixing rendering choices deliberately, page by page, is the point the subject index makes.
+   Per route. Mixing rendering choices deliberately, page by page, is the point.
 
    </details>
 
@@ -92,7 +90,7 @@ Try each one before you open the answer.
 
 **Done when** you can summarise this subject in your own words: what Next.js is for, the route from setting up to deployment, and the Mama Put Web app you will build — and you know what lesson 001 will ask you to ready.
 
-**Next:** [[frontend/frameworks/next/01-getting-set-up/001-installing-and-setting-up-next|001 — Installing and Setting Up Next.js]] gets the tool working. That lesson is still a stub, so expect a planned lesson there rather than a written one.
+**Next:** [[frontend/frameworks/next/01-getting-set-up/001-installing-and-setting-up-next|001 — Installing and Setting Up Next.js]] gets the tool working. That lesson is still coming soon.
 
 ## Related
 <!-- bite: 301817ba-6c31-469d-bd2e-28c2af408e5a -->
@@ -104,4 +102,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 8e12d109-901e-4dc9-9109-2f4bd553d069 -->
 
-**Level:** beginner orientation. **Covers:** what Next.js is, why it exists, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[frontend/frameworks/next/index|Next.js subject index]] for the definition and lesson route, and the planned 001 stub for what to ready before it. Most lessons on that route are still stubs.
+**Level:** beginner. **Covers:** what Next.js is, why it exists, and the route through this subject. **Sources:** the [[frontend/frameworks/next/index|Next.js subject index]] for the definition and lesson route, and the planned 001 stub for what to ready before it. Most lessons on that route are still stubs.

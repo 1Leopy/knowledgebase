@@ -9,7 +9,7 @@ id: 6aed79fb-2326-4fda-b0f4-205e8360a6cf
 ## Before you start
 <!-- bite: 15cf0fa7-0de5-4bdd-af06-fac3b44c77ab -->
 
-This subject lives in C: the index links [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
+This subject lives in C: see [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
 Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 
@@ -23,7 +23,7 @@ One caution travels with every C subject here: before shipping any C server, rea
 ## What libmicrohttpd is
 <!-- bite: ab225502-4f9d-4f01-8254-b0de29279d7b -->
 
-The subject index calls libmicrohttpd a small GNU library that adds an HTTP server to a C program. You give it one callback, and it calls that for every request. There is no separate server program to run beside yours: the library sits inside your program and hands each request to your code.
+libmicrohttpd is a small GNU library that adds an HTTP server to a C program. You give it one callback, and it calls that for every request. There is no separate server program to run beside yours: the library sits inside your program and hands each request to your code.
 
 Why does something so small exist? For the existing program: it is the usual choice when a program already running needs a web interface, because it fits inside the event loop you already have. No rebuild — add the hatch and answer the bell.
 
@@ -41,7 +41,7 @@ Where the analogy stops: a hatch does not sort orders or keep a ledger. The libr
 ## What you'll learn in this subject
 <!-- bite: 99429ca4-def8-4a9b-8c36-0ed8f4843864 -->
 
-The index lays out one long build — a food-ordering API, built step by step the libmicrohttpd way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C it used.
+You build one long project — a food-ordering API, built step by step the libmicrohttpd way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C it used.
 
 Read this route as a plan: 001 and most stops after it are still to write. Only the titles are fixed so far — yet they already promise the full backend build, reached from this small starting point.
 
@@ -60,7 +60,7 @@ Read this route as a plan: 001 and most stops after it are still to write. Only 
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="854c588d" -->
-   A program already running in C, with its own event loop, suddenly needs a web interface. Why does the index point at libmicrohttpd?
+   A program already running in C, with its own event loop, suddenly needs a web interface. Why is libmicrohttpd the right fit?
 
    - [x] It is a small library that adds an HTTP server inside the program, and can run inside the event loop you already have
    - [ ] It replaces the program with a complete framework, routing and all
@@ -107,6 +107,6 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: d3832c57-4807-45f2-9953-9df8bd09f600 -->
 
-- **Level:** introductory, orientation only. It teaches no library calls yet and installs nothing.
-- **Covers:** what libmicrohttpd is, when its smallness is the point, and the planned route of this subject from its index.
+- **Level:** introductory.
+- **Covers:** what libmicrohttpd is, when its smallness is the point, and the planned route of this subject.
 - **Sources:** the libmicrohttpd subject index and the title and description of its 001 lesson there. No versions, commands or lesson content beyond those titles are claimed here.

@@ -59,7 +59,7 @@ The honest cost of the chosen runner: the generated files are the generator's Py
 ## Step 1: start Postgres, record the tag
 <!-- bite: 305067e9-7fa8-4219-81b5-29b741484ba0 -->
 
-Lesson 001 checked Docker with `hello-world` and deliberately pulled no database image. That debt comes due now, under 001's rule: this subject pins no PostgreSQL version — the stub and the index state none — so the tag is recorded, not invented. The commands below print `postgres:16-alpine`, the tag recorded while this subject was written. Record the tag you actually pull (`docker images` shows it), use that one tag in every command from here on, and write it in your notes beside the Python and Django versions from 001.
+Lesson 001 checked Docker with `hello-world` and deliberately pulled no database image. That debt comes due now, under 001's rule: this subject pins no PostgreSQL version, so the tag is recorded, not invented. The commands below print `postgres:16-alpine`, the tag recorded while this subject was written. Record the tag you actually pull (`docker images` shows it), use that one tag in every command from here on, and write it in your notes beside the Python and Django versions from 001.
 
 ```bash
 docker run --name mama-put-db -d \
@@ -389,7 +389,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Read generated migrations before applying them — the index's standing rule. A misread rename as drop-and-create loses the column's data; reading while it is still a file is the catch. Nothing is applied until the operations are understood.
+   Read generated migrations before applying them — the standing rule. A misread rename as drop-and-create loses the column's data; reading while it is still a file is the catch. Nothing is applied until the operations are understood.
 
    </details>
 
@@ -425,7 +425,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The subject pins no PostgreSQL version: the stub and the index state none, and 001's rule is check-current-and-record. `postgres:16-alpine` is the tag recorded while writing — usable as printed, replaceable by the recorded tag of whoever runs it, and never a number to copy as doctrine.
+   The subject pins no PostgreSQL version; 001's rule is check-current-and-record. `postgres:16-alpine` is the tag recorded while writing — usable as printed, replaceable by the recorded tag of whoever runs it, and never a number to copy as doctrine.
 
    </details>
 

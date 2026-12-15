@@ -5,7 +5,7 @@ kind: guide
 
 # PHS 121: Introductory Physics II
 
-**PHS 121 has no course outline in the departmental document, so this page only gives its details.**
+**PHS 121 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 100 Level, second semester
 - **Units:** 2

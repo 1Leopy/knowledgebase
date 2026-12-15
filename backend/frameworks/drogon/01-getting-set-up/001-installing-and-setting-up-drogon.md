@@ -26,7 +26,7 @@ After this lesson you will be able to:
 
 **Setting up means putting the tools on your machine and proving each one works before you depend on it.** You record the compiler that turns C++ text into a program and the CMake program that drives that build file by file, you find out what Drogon package your machine can actually install, you make one project folder standing ready, and you pull the PostgreSQL image the data lessons will use — and after each piece, a one-command check says "this works" instead of leaving you to discover a missing tool in the middle of lesson 004.
 
-Two honesty notes govern the whole lesson, because the stub and the subject [[backend/frameworks/drogon/index|index]] pin neither. First, **no compiler version, no CMake version, no C++ standard number, no Drogon version and no install command is fixed here**: the stub says only "the language toolchain", so you check what your machine offers, record the exact lines it prints, and build on those. Second, **no editor is named**: the stub says only "an editor", so whichever editor you already use for the C++ course is the right one here. Where a sibling subject pins a version (Spring Boot pins Java 21 LTS; Express pins Node 24 LTS), this subject records yours instead of inventing one.
+Two rules run through the whole lesson. First, **no compiler version, no CMake version, no C++ standard number, no Drogon version and no install command is fixed here**: you check what your machine offers, record the exact lines it prints, and build on those. Second, **no editor is named**: whichever editor you already use for the C++ course is the right one here. Where a sibling subject pins a version (Spring Boot pins Java 21 LTS; Express pins Node 24 LTS), this subject records yours instead of inventing one.
 
 ## Think of it like this
 <!-- bite: a626343c-fb8d-4ac5-9cb3-a0d351f85a47 -->
@@ -71,7 +71,7 @@ cmake --version
 clang++ --version
 ```
 
-The coroutine lessons (002 and the subject index) are written against a compiler that accepts the coroutine keywords the index names, `co_await` among them. If the compiler you recorded refuses those keywords at the first coroutine compile in lesson 002, that refusal is your signal to upgrade the compiler on this machine and re-record — not to rewrite the lesson around an older compiler.
+The coroutine lessons, starting with 002, need a compiler that accepts the coroutine keywords, `co_await` among them. If the compiler you recorded refuses those keywords at the first coroutine compile in lesson 002, that refusal is your signal to upgrade the compiler on this machine and re-record — not to rewrite the lesson around an older compiler.
 
 **Done when** one compiler command and `cmake --version` each print a version line, and you have written both exact lines down — your toolchain record for this subject.
 
@@ -95,7 +95,7 @@ First, find out what your machine offers. Ask your operating system's own packag
 ## Step 3: make and run the project
 <!-- bite: 9ba404e0-952f-4f69-8c59-e53b0916a9ae -->
 
-Make the folder the stub names and write the two files below into it. `mama-put-api/src/main.cpp` is the smallest program that listens: it names a listener address and a port, asks for one event loop per core (`setThreadNum(0)`), and starts the server with `run()`. It declares no route of its own yet, so every address earns the framework's own answer until lesson 002.
+Make the folder, `mama-put-api`, and write the two files below into it. `mama-put-api/src/main.cpp` is the smallest program that listens: it names a listener address and a port, asks for one event loop per core (`setThreadNum(0)`), and starts the server with `run()`. It declares no route of its own yet, so every address earns the framework's own answer until lesson 002.
 
 ```text
 mama-put-api/
@@ -106,7 +106,7 @@ mama-put-api/
 
 ```cmake
 # CMakeLists.txt -- no floor version number is printed in this lesson, because the
-# stub and index pin no CMake version. Before configuring, uncomment the next line
+# this subject pins no CMake version. Before configuring, uncomment the next line
 # and fill in a floor your recorded `cmake --version` accepts (the major.minor it
 # printed works), and note in your step 1 record that you added it: newer CMake
 # refuses to configure without a floor line at all, older CMake only warns.
@@ -216,7 +216,7 @@ So the count at that moment is $4 - 1 = 3$ groups unaffected at most, and exactl
 ## Common pitfalls and traps
 <!-- bite: 6edbb7a5-d827-43ab-9e76-4ebd9a229881 -->
 
-1. **Copying an install command for Drogon from the internet and calling it the subject's.** The stub and index pin no install method and no version. The record is what your machine offered and accepted; a command copied from a blog is a guess wearing a uniform, and it will not match the next machine.
+1. **Copying an install command for Drogon from the internet and calling it the subject's.** This subject pins no install method and no version. The record is what your machine offered and accepted; a command copied from a blog is a guess wearing a uniform, and it will not match the next machine.
 2. **Checking in the same terminal you installed into.** A terminal opened before an install may not see the new command. If a version command is "not found", open a fresh terminal and check again before reinstalling anything.
 3. **Looking for a prescribed editor or extension.** This stub names only "an editor". Hunting for a named setup wastes the lesson; the requirement is a working editor that opens the folder.
 4. **Reaching for a pinned CMake floor or C++ standard number to copy.** None is pinned here. Record what your machine printed, add only the floor your own CMake accepts if it asks, and let the coroutine compile in lesson 002 be the test of your compiler.
@@ -237,7 +237,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Your own printed lines. The lesson prints no version numbers on purpose: the stub and index pin none, so the record from your machine is the pin.
+   Your own printed lines. The lesson prints no version numbers on purpose: this subject pins none, so the record from your machine is the pin.
 
    </details>
 
@@ -325,7 +325,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The other subjects' stubs pin versions; this subject's stub and index pin none, so this lesson records the compiler, CMake and Drogon package your own machine offers instead of inventing numbers. When the data lessons need a fixed image, they will pin it in the open.
+   Some other subjects pin versions; this one pins none, so you record the compiler, CMake and Drogon package your own machine offers instead of inventing numbers. When the data lessons need a fixed image, they will pin it in the open.
 
    </details>
 

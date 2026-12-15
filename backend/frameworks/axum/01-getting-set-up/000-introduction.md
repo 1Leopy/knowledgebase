@@ -25,11 +25,11 @@ This subject builds one app, step by step: the Mama Put API in Rust.
 
 Axum exists to add the missing piece to a fast Rust web stack. It is small on purpose, and it sits on top of three other Rust libraries that each do one job: Tokio, hyper, and Tower. Axum adds routing requests to your functions, in a way the compiler can check.
 
-The index makes one claim sharply. A handler that takes a signed-in user as a parameter cannot be called unauthenticated. There is no path into the function body that skips that check. Forgetting the check, a classic cause of authorization bugs, is a compile error here, not a review comment.
+One claim stands out. A handler that takes a signed-in user as a parameter cannot be called unauthenticated. There is no path into the function body that skips that check. Forgetting the check, a classic cause of authorization bugs, is a compile error here, not a review comment.
 
 Axum does not come with Rust. It is a crate you add to your project, which is why the installing lesson only sets up Rust and makes the empty project. Your first Axum server lesson is where Axum, Tokio, and tower-http are added and the first server is written.
 
-Its concurrency model is async work on a runtime, usually Tokio. The costs are real: slower development for an ordinary service, compile times in minutes, and async complexity everywhere. The index’s honest verdict is that Rust is usually the wrong tool for an ordinary service with a small team and a deadline. It earns its keep for infrastructure many services depend on.
+Its concurrency model is async work on a runtime, usually Tokio. The costs are real: slower development for an ordinary service, compile times in minutes, and async complexity everywhere. The honest verdict is that Rust is usually the wrong tool for an ordinary service with a small team and a deadline. It earns its keep for infrastructure many services depend on.
 
 ## Think of it like this
 <!-- bite: a60d9942-efb1-42fb-9e96-42f924258508 -->
@@ -86,7 +86,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Tokio. The subject index names it as the usual runtime under Axum’s async model.
+   Tokio. It is the usual runtime under Axum’s async model.
 
    </details>
 
@@ -108,4 +108,4 @@ You now know that Axum adds compiler-checked routing on top of Tokio, hyper, and
 ## About this lesson
 <!-- bite: 1cf6fc00-f47f-4e90-ac0b-022d7f7ec6ec -->
 
-**Level:** orientation, before the installing lesson. **Covers:** what Axum is, what you will build, and the route through sections 01 to 08. **Sources:** the Axum subject index and the installing lesson that follows this one. This lesson is orientation only: nothing is installed or run in it.
+**Level:** beginner, before the installing lesson. **Covers:** what Axum is, what you will build, and the route through sections 01 to 08. **Sources:** the Axum subject index and the installing lesson that follows this one.

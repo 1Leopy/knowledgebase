@@ -102,7 +102,7 @@ Same step size, errors around $0.003$ instead of Euler's $1.07$: RK4 buys its ac
 ## Runnable check: Euler and RK4 in Python
 <!-- bite: 6652c355-7dd7-4b7d-86ae-a08ad5555bfa -->
 
-No continuous‑simulation software is installed here, so this lesson does not pretend to run it. Instead both methods are run in Python on the identical equation, and the output must match the tables above. Save the code as `cont45_check.py` and run `python3 cont45_check.py`; the code is the next bite, its output the one after.
+No continuous‑simulation software is installed here. Instead, both methods are run in Python on the identical equation, and the output must match the tables above. Save the code as `cont45_check.py` and run `python3 cont45_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: fcd0dbe4-4609-47fd-9fa4-cdad88550690 -->

@@ -125,7 +125,7 @@ public class MenuStore
 }
 ```
 
-Two decisions, stated aloud. The lock exists because this app serves requests on a thread pool — the index's concurrency row — and a shared list mutated from many threads at once is a race wearing no uniform; lesson 002's async thread-pool note is the same fact in reverse. And `List()` hands back a copy, not the list itself: the store's shelves are not the callers' to rearrange. The copy's cost at three dishes is nothing; the habit is the point.
+Two decisions, stated aloud. The lock exists because this app serves requests on a thread pool, and a shared list mutated from many threads at once is a race wearing no uniform; lesson 002's async thread-pool note is the same fact in reverse. And `List()` hands back a copy, not the list itself: the store's shelves are not the callers' to rearrange. The copy's cost at three dishes is nothing; the habit is the point.
 
 **Done when** the store compiles-conceptually on its own terms — seeds $3$, next id $4$ — and no rule about specials, filters or merging appears in it.
 

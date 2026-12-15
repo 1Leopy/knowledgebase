@@ -28,7 +28,7 @@ This lesson installs and sets up only. It builds no Mama Put endpoint; [[backend
 
 **Setting up means putting the tools on your machine and proving each one works before you depend on it.** You install the SDK, which compiles and runs C#, generate one project folder for Mama Put, and pull the PostgreSQL image the data lessons will use — and after each piece, a one-command check says "this works" instead of leaving you to discover a missing tool in the middle of lesson 003.
 
-Two honesty notes govern this whole lesson, because the subject's [[backend/frameworks/aspnet-core/index|index]] and this lesson's stub pin neither. First, **no .NET version number is pinned here**: the stub says only "the language toolchain", so this lesson installs the current LTS (long-term support) line — check the current LTS in this lesson's terms, record the exact version your check prints, and build on that. Second, **no editor is named**: the stub says only "an editor", so whichever editor you already use for the C# course is the right one here, and no extension is claimed. Where the sibling subjects pin a version (Express pins Node 24 LTS; Spring Boot pins Java 21 LTS), this subject records yours instead of inventing one.
+Two rules run through this whole lesson. First, **no .NET version number is pinned here**: you install the current LTS (long-term support) line, record the exact version your check prints, and build on that. Second, **no editor is named**: whichever editor you already use for the C# course is the right one here. Where the sibling subjects pin a version (Express pins Node 24 LTS; Spring Boot pins Java 21 LTS), this subject records yours instead of inventing one.
 
 ## Think of it like this
 <!-- bite: e5866563-ff4e-418a-a759-80f0d5a34a9b -->
@@ -49,7 +49,7 @@ The whole lesson as one picture: four pieces, each ending in its own check, befo
 
 1. **SDK**: This is short for **software development kit**. It is the bundle that compiles C# and runs it: the `dotnet` command comes from the SDK.
 2. **LTS**: This is short for **long-term support**. An LTS release gets fixes for years, so it is the safe line to build a course on. This stub pins no number, so "current LTS" means: the LTS line offered when you install, recorded from your own check.
-3. **Template**: A ready-made starting project the SDK generates from a name. The index names this subject's template: `dotnet new webapi`.
+3. **Template**: A ready-made starting project the SDK generates from a name. This subject's template is `dotnet new webapi`.
 4. **Project file**: The file, ending in `.csproj`, that names the project and lists what it needs. The template creates exactly one; step 3 records its exact name from your folder.
 5. **Editor**: The program you write code in. This lesson assumes you already have one from the C# course and names no editor and no extension.
 6. **curl**: A terminal program for making HTTP requests by hand. It is our probe: step 4 asks the running template app a question with it.
@@ -64,7 +64,7 @@ After [[backend/frameworks/aspnet-core/01-getting-set-up/000-introduction|000 �
 ## Step 1: install the .NET SDK, current LTS
 <!-- bite: f4902538-d7fb-404a-8318-ad84add63bf5 -->
 
-Install the **current LTS** .NET SDK: from Microsoft's .NET downloads for your operating system (Windows, macOS or Linux), or from your operating system's own package source where it carries the SDK. This lesson deliberately prints no version number and no per-operating-system install command, because the stub and index pin neither — inventing one here would be a fact about your machine that nobody checked. What does not vary is the check afterwards. In a fresh terminal:
+Install the **current LTS** .NET SDK: from Microsoft's .NET downloads for your operating system (Windows, macOS or Linux), or from your operating system's own package source where it carries the SDK. No version number or per-operating-system install command is given here, because those change; the version that counts is the one your machine prints. What does not vary is the check afterwards. In a fresh terminal:
 
 ```bash
 dotnet --version
@@ -88,7 +88,7 @@ curl --version
 ## Step 3: make the project
 <!-- bite: 64fb071a-fefa-478c-bcd6-06eb20bd04b6 -->
 
-Make the project folder the stub names, step into it, and generate the project with the one template command the index names:
+Make the project folder, `mama-put-api`, step into it, and generate the project with one template command:
 
 ```bash
 mkdir mama-put-api
@@ -201,7 +201,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The current LTS line, with your own printed version recorded. The lesson prints no version number on purpose: the stub and index pin none.
+   The current LTS line, with your own printed version recorded. The lesson prints no version number on purpose: this subject pins none, so your own record is the pin.
 
    </details>
 
@@ -289,7 +289,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The other subjects' stubs pin versions; this subject's stub and index pin none, so this lesson installs the current LTS and records the printed version and the pulled image reference instead of inventing numbers. When the data lessons need a fixed image, they will pin it in the open, the way Express and Spring Boot pinned theirs.
+   Some other subjects pin versions; this one pins none, so you install the current LTS and records the printed version and the pulled image reference instead of inventing numbers. When the data lessons need a fixed image, they will pin it in the open, the way Express and Spring Boot pinned theirs.
 
    </details>
 

@@ -5,7 +5,7 @@ kind: guide
 
 # GST 307: Entrepreneurship and Corporate Governance I
 
-**GST 307 has no course outline in the departmental document, so this page only gives its details.**
+**GST 307 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 2

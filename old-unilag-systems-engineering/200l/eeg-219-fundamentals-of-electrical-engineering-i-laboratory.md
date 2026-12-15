@@ -5,7 +5,7 @@ kind: guide
 
 # EEG 219: Fundamentals of Electrical Engineering I Laboratory
 
-**EEG 219 has no course outline in the departmental document, so this page only gives its details.**
+**EEG 219 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 1

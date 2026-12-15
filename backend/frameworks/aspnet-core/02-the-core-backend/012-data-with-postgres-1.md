@@ -52,7 +52,7 @@ Errors 2 ended with a uniform API over ephemeral data. Three problems wait in th
 ## Step 1: start Postgres
 <!-- bite: d2ee06af-6c01-4536-89d9-a7d21c739cd0 -->
 
-The subject's stub and index pin no PostgreSQL image tag, so none is pinned here either. Lesson 001's record-the-tag check is where the exact image is chosen — pull once, read back what arrived, and write that tag beside the command:
+This subject pins no PostgreSQL image tag. Lesson 001's record-the-tag check is where the exact image is chosen — pull once, read back what arrived, and write that tag beside the command:
 
 ```bash
 docker images | grep postgres    # find the tag your lesson-001 check recorded

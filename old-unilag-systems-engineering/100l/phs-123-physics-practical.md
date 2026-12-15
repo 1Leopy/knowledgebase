@@ -5,7 +5,7 @@ kind: guide
 
 # PHS 123: Physics Practical
 
-**PHS 123 has no course outline in the departmental document, so this page only gives its details.**
+**PHS 123 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 100 Level, second semester
 - **Units:** 2

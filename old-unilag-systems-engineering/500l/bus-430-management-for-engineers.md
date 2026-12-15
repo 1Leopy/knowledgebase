@@ -5,7 +5,7 @@ kind: guide
 
 # BUS 430: Management for Engineers
 
-**BUS 430 has no course outline in the departmental document, so this page only gives its details.**
+**BUS 430 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 500 Level, second semester
 - **Units:** 1

@@ -29,7 +29,7 @@ Flask does not come with Python. It is a package you add to your project, which 
 
 Its concurrency model is WSGI and blocking: one request per worker thread or process. That is the honest starting point for scaling and deploying a Flask app in this subject, and later lessons in the route deal with running many copies of the app.
 
-People choose Flask for server-rendered pages and small services, where its strongest remaining case sits. For a brand-new JSON API, the subject index says FastAPI usually wins. The subject still builds the full Mama Put API in Flask, so you can see exactly what the minimalist trade costs and buys at every step.
+People choose Flask for server-rendered pages and small services, where its strongest remaining case sits. For a brand-new JSON API, FastAPI usually wins. The subject still builds the full Mama Put API in Flask, so you can see exactly what the minimalist trade costs and buys at every step.
 
 ## Think of it like this
 <!-- bite: 63689a7f-d6e7-42d6-919c-91e70ea036bb -->
@@ -60,7 +60,7 @@ The subject has eight sections. Every lesson adds to the same Mama Put API, ends
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="708124d5" -->
-   What does Flask give you, according to the subject index?
+   What does Flask give you?
 
    - [x] Routing, and very little else
    - [ ] A database, validation, and structure built in
@@ -73,7 +73,7 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: open id="156210e8" -->
-   In your own words: when does the subject index say Flask is at its strongest, and what does it say usually wins for a new JSON API?
+   In your own words: when is Flask at its strongest, and what usually wins for a new JSON API?
 
    <details><summary>Answer</summary>
 
@@ -108,4 +108,4 @@ You now know that Flask is routing and very little else, that this subject build
 ## About this lesson
 <!-- bite: 8460590e-9e9d-4026-8c5b-a34a56c67ce8 -->
 
-**Level:** orientation, before the installing lesson. **Covers:** what Flask is, what you will build, and the route through sections 01 to 08. **Sources:** the Flask subject index and the installing lesson that follows this one. This lesson is orientation only: nothing is installed or run in it.
+**Level:** beginner, before the installing lesson. **Covers:** what Flask is, what you will build, and the route through sections 01 to 08. **Sources:** the Flask subject index and the installing lesson that follows this one.

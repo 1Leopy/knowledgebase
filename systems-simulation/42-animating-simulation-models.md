@@ -77,7 +77,7 @@ Every frame change sits on a calendar event ($0$, $3$, $5$, $10$). There is no f
 ## Runnable check: customer 2's states in Python
 <!-- bite: e356f40e-e5e9-43ba-a960-646798f4e13e -->
 
-No animation software is installed here, so this lesson does not pretend to render one. Instead the underlying state logic is run in Python, and its output must match the frames above. Save the code as `anim42_check.py` and run `python3 anim42_check.py`; the code is the next bite, its output the one after.
+No animation software is installed here. Instead, the underlying state logic is run in Python, and its output must match the frames above. Save the code as `anim42_check.py` and run `python3 anim42_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: f1fa0195-3bfd-4038-a0d6-b9d9b7f08f78 -->

@@ -5,7 +5,7 @@ kind: guide
 
 # MEG 211: Engineering Drawing
 
-**MEG 211 has no course outline in the departmental document, so this page only gives its details.**
+**MEG 211 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 2

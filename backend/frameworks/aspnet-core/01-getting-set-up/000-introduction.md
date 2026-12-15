@@ -14,32 +14,32 @@ You need the host language and a basic backend picture, and no new software for 
 - Enough [[languages/07-csharp/index|the C# course]] to follow C# code without the language becoming the puzzle.
 - A sense of what a backend does from [[backend/index|the backend course]]: storing data, applying rules, answering requests. Part 1 revisits those jobs in this subject's terms.
 
-After this lesson you will be able to say what ASP.NET Core is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson — still a stub, its description taken from the index — will cover the C# toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
+After this lesson you will be able to say what ASP.NET Core is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson, still coming soon, will cover the C# toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
 
 ## What ASP.NET Core is
 <!-- bite: e351b4ab-351a-4794-9b58-afc8cc2ce480 -->
 
 This subject teaches building a backend the ASP.NET Core way: setting up in lesson 001, then the planned route below.
 
-The index calls it one of the fastest mainstream frameworks, used by many companies. Its one idea: batteries-included but unopinionated about structure. Dependency injection (handing code the helpers it needs), configuration, logging, health checks, rate limiting and documentation support are in the box; layering, boundaries and where business logic lives are entirely yours.
+ASP.NET Core is one of the fastest mainstream frameworks, used by many companies. Its one idea: batteries-included but unopinionated about structure. Dependency injection (handing code the helpers it needs), configuration, logging, health checks, rate limiting and documentation support are in the box; layering, boundaries and where business logic lives are entirely yours.
 
-Inside the subject sit two styles, Minimal APIs and MVC — MVC means model-view-controller, splitting an app into data, display, and the code joining them. The index is clear: these are styles within ASP.NET Core, not competing frameworks, so they share one subject.
+Inside the subject sit two styles, Minimal APIs and MVC — MVC means model-view-controller, splitting an app into data, display, and the code joining them. These are styles within ASP.NET Core, not competing frameworks, so they share one subject.
 
 ## Think of it like this
 <!-- bite: 944c32f3-d41d-416e-8d17-43b73733681a -->
 
 Think of a fitted kitchen in a new flat. Cooker, sink and worktops arrive plumbed in and working, so you can cook on day one. What arrives undecided is the layout: where things go, and how the work is organised. That arrangement is still yours.
 
-The analogy stops at the layout. Choosing a style inside the framework changes how code is organised, with real consequences. It only carries the index's claim: everyday server jobs are provided, app structure is not.
+The analogy stops at the layout. Choosing a style inside the framework changes how code is organised, with real consequences. It only shows this: everyday server jobs are provided, app structure is not.
 
 ## What you'll learn in this subject
 <!-- bite: c0b8bd1e-9d18-41fd-882b-feee07b870e4 -->
 
-The subject index lays out a planned route, and most stops there are still marked as still to write, so read this as a map rather than a promise that each lesson is finished:
+Most of these lessons are still coming soon. The planned lessons, in order:
 
 Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
 
-Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests.
+Across those lessons you build one growing project: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests.
 
 ## Check your understanding
 <!-- bite: c4b566c2-ab5c-4417-8a19-d18e9781c154 -->
@@ -47,7 +47,7 @@ Across that route the index plans one growing build: a food-ordering API, called
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="a6228f30" -->
-   According to the index, which part is left entirely to you in ASP.NET Core?
+   Which part is left entirely to you in ASP.NET Core?
 
    - [x] Layering, boundaries and where business logic lives
    - [ ] Whether C# exists
@@ -55,7 +55,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Layering, boundaries and where business logic lives. That is this introduction's own claim, in the words used above.
+   Layering, boundaries and where business logic lives.
 
    </details>
 
@@ -82,7 +82,7 @@ Try each one before you open the answer.
 
 **Done when** you can describe ASP.NET Core in your own words, name the planned route, and say what the subject plans to build.
 
-**Next:** [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]], the plan until that lesson is written — read its index description as the plan, not a walkthrough.
+**Next:** [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]]. It is still coming soon.
 
 ## Related
 <!-- bite: bce9d661-22cb-4618-86b7-c1179fa43f55 -->
@@ -93,4 +93,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 14a0f3cb-08fe-41a7-971f-f6f317e9ba69 -->
 
-**Level:** introductory orientation, assuming the host language and a basic backend picture. **Covers:** what ASP.NET Core is and the planned route only — no installs, commands or code. **Sources:** the [[backend/frameworks/aspnet-core/index|subject index]] and its 001 stub. Where lessons are still to write, this lesson says so.
+**Level:** introductory, assuming the host language and a basic backend picture. **Covers:** what ASP.NET Core is and the planned route. **Sources:** the [[backend/frameworks/aspnet-core/index|subject index]] and its 001 stub.

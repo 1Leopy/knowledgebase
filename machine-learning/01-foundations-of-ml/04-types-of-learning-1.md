@@ -232,7 +232,7 @@ Now that we know the types of ML and what a dataset is made of, here are the ste
 ## The steps on the Mama Put project
 <!-- bite: 8db1fd1a-f4ce-48b2-84e5-c68a97ebe369 -->
 
-This list is the map of this whole subject. For Mama Put: the **problem statement** is "how many plates to cook tomorrow". **Data collection** is her notebook. **Cleaning** fixes days she forgot to write down. **Feature engineering** turns the date into "is it the weekend?". **Exploratory data analysis** means drawing charts to see what's going on. **Modeling** and **evaluation** are training and testing. **Deployment** is putting the model online so her app can use it. Each one is a section later in the subject.
+Every one of these steps gets a section later in this subject. For Mama Put: the **problem statement** is "how many plates to cook tomorrow". **Data collection** is her notebook. **Cleaning** fixes days she forgot to write down. **Feature engineering** turns the date into "is it the weekend?". **Exploratory data analysis** means drawing charts to see what's going on. **Modeling** and **evaluation** are training and testing. **Deployment** is putting the model online so her app can use it.
 
 ## Check your understanding
 <!-- bite: 21235145-d5f9-4c98-b8fa-7a0c2a4bffbe -->

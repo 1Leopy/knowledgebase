@@ -5,7 +5,7 @@ kind: guide
 
 # MEG 311: Mechanical Engineering Technology
 
-**MEG 311 has no course outline in the departmental document, so this page only gives its details.**
+**MEG 311 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 3

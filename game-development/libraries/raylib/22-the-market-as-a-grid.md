@@ -298,7 +298,7 @@ gcc -Wall -Wextra -std=c99 test_market.c market.c space3d.c -o test_market -lm
 ## Step 3: build the market from the map
 <!-- bite: 6566c63e-0120-4a6b-8675-bde2f50dc320 -->
 
-Replace `main.c`'s demo. This lesson's job is the map, so everything is still a plain cube or sphere — models and light are next lesson.
+Replace `main.c`'s demo. Everything is still a plain cube or sphere for now — models and light come next lesson.
 
 ```c
 #include <math.h>

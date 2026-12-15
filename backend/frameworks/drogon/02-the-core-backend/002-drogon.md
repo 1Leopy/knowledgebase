@@ -16,7 +16,7 @@ You should already have:
 
 After this lesson you will be able to:
 
-1. Place Drogon among the other C++ web options the index lists, and say when each other one wins.
+1. Place Drogon among the other C++ web options, and say when each other one wins.
 2. Write the first Mama Put route, `GET /`, and answer it with a response you build yourself.
 3. Read a callback-style handler and its coroutine twin, and say what each one costs when calls chain.
 4. Explain why a lambda that captures by reference can read a dead local, and fix it by moving ownership instead.
@@ -48,9 +48,9 @@ Along the way: where Drogon sits among Crow, oat++, Pistache, Boost.Beast and cp
 ## Seeing the landscape
 <!-- bite: b0da2d41-2630-4fd1-ab4d-81bfbae18bef -->
 
-The six options the index lists, as one picture: one complete framework, four smaller answers, and one set of primitives that is not a framework at all.
+The six C++ options, as one picture: one complete framework, four smaller answers, and one set of primitives that is not a framework at all.
 
-![Drogon\'s landscape as the subject index lists it: Drogon the most complete with routing, ORM, WebSockets and coroutines, Crow header-only for embedding, oat++ documentation first, Pistache for Linux REST, Boost.Beast as HTTP and WebSocket primitives on asio rather than a framework, and cpp-httplib single-header and blocking](../../../images/drogon1-landscape.svg)
+![Drogon\'s landscape: Drogon the most complete with routing, ORM, WebSockets and coroutines, Crow header-only for embedding, oat++ documentation first, Pistache for Linux REST, Boost.Beast as HTTP and WebSocket primitives on asio rather than a framework, and cpp-httplib single-header and blocking](../../../images/drogon1-landscape.svg)
 
 ## Terms used in this lesson
 <!-- bite: 27911bfe-02f2-416e-bf6d-113c8675e99a -->
@@ -65,7 +65,7 @@ The six options the index lists, as one picture: one complete framework, four sm
 ## The landscape
 <!-- bite: 77d699d0-8e4c-4cce-aac6-f79758521247 -->
 
-The subject index's table, carried into prose. One row is not a framework at all, and saying so is the point of the table:
+The six options side by side. One is not a framework at all:
 
 | Option | Character | Use it when |
 |---|---|---|
@@ -189,7 +189,7 @@ drogon::Task<> getUser(drogon::HttpRequestPtr req,
 }
 ```
 
-The index's standing advice, carried over whole: **if you are writing Drogon today, use the coroutine API.** The catch the index also names: C++ standardised the coroutine *mechanism* (`co_await`, `co_return`) without a shared awaitable type, so `drogon::Task`, asio's awaitable and cppcoro's task do not interoperate. The coroutine handlers from lesson 004 on stay inside Drogon's own `Task`, and that boundary is never crossed silently in this subject.
+The standing advice: **if you are writing Drogon today, use the coroutine API.** The catch: C++ standardised the coroutine *mechanism* (`co_await`, `co_return`) without a shared awaitable type, so `drogon::Task`, asio's awaitable and cppcoro's task do not interoperate. The coroutine handlers from lesson 004 on stay inside Drogon's own `Task`, and that boundary is never crossed silently in this subject.
 
 ## Step 4: the lifetime trap, and its fix (reading fragment)
 <!-- bite: e128c8ac-0038-4d98-8a6b-8dc9ddadbdaf -->

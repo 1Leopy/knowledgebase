@@ -5,7 +5,7 @@ kind: guide
 
 # MEG 121: Workshop Practice II
 
-**MEG 121 has no course outline in the departmental document, so this page only gives its details.**
+**MEG 121 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 100 Level, second semester
 - **Units:** 1

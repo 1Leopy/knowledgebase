@@ -159,7 +159,7 @@ Before reading on, list the forward paths and the loops.
 
 - **A self-loop must stay a self-loop.** Folding $x_2$ terms across the equals sign before drawing changes the graph, and with it every loop gain in lesson 13.
 
-- **Listing is not solving.** This lesson only lists paths and loops; the transfer function itself is lesson 13's formula.
+- **Listing is not solving.** Finding the paths and loops is only half the job; the transfer function comes from lesson 13's formula.
 
 ## Check your understanding
 <!-- bite: 73e51c0a-038d-4532-9030-609f21120694 -->

@@ -79,7 +79,7 @@ Four tenths low after three steps: the starting slope in each step is steeper th
 ## Runnable check: the integrator in Python
 <!-- bite: 50043139-6740-4a48-889b-8967be179574 -->
 
-No continuous language is installed here, so this lesson does not pretend to run one. Instead the integrator's Euler stepping is run in Python, and its output must match worked example 1. Save the code as `cont46_check.py` and run `python3 cont46_check.py`; the code is the next bite, its output the one after.
+No continuous language is installed here. Instead, the integrator's Euler stepping is run in Python, and its output must match worked example 1. Save the code as `cont46_check.py` and run `python3 cont46_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: c7a9a9e5-b2ec-4e38-99d6-c5de30be24c6 -->
@@ -206,7 +206,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The lessons are complete: the next step is testing — work the [[systems-simulation/ssg-517-question-bank|question bank]] closed‑book, lesson by lesson, as the subject index's exam support directs. Two honest caveats travel with that work: CSMP‑style languages and the animation packages of lessons 42–44 were taught at paradigm level and never run in this vault, so any real enrolment starts by installing the actual software.
+   The lessons are complete: the next step is testing — work the [[systems-simulation/ssg-517-question-bank|question bank]] closed‑book, lesson by lesson. Two honest caveats travel with that work: CSMP‑style languages and the animation packages of lessons 42–44 were taught at paradigm level and never run in this vault, so any real enrolment starts by installing the actual software.
 
    </details>
 

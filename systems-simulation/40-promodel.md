@@ -79,7 +79,7 @@ Entity 1 walks entrance → service → exit with no queue time. Entity 2 waits 
 ## Runnable check: the same locations in Python
 <!-- bite: 801ae7a1-0858-434a-a4dc-b960c17ca310 -->
 
-ProModel itself is not installed here, so this lesson does not pretend to run it. Instead the identical queue logic is run in Python, and its output must match the table above. Save the code as `promodel_bank_check.py` and run `python3 promodel_bank_check.py`; the code is the next bite, its output the one after.
+ProModel itself is not installed here. Instead, the identical queue logic is run in Python, and its output must match the table above. Save the code as `promodel_bank_check.py` and run `python3 promodel_bank_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: 246cc925-35c2-4c04-b72d-040ccab55745 -->

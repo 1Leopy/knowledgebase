@@ -9,25 +9,25 @@ id: 1b09fba0-10bf-43ff-a574-0dc5b3c73b8a
 ## Before you start
 <!-- bite: 4b865f92-c7a0-48ba-a944-56f3e1aa5f2d -->
 
-Kore is a C subject: the index links [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
+Kore is a C subject: see [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
 Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 
 One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
 
 1. Say in your own words what Kore is and what "built around security" means here.
-2. Name the parts the index lists as built in.
+2. Name the parts Kore has built in.
 3. Describe the planned route, and tell which of it is still to write.
 4. Name the next step, 001, and what it will cover when written.
 
 ## What Kore is
 <!-- bite: 11f0507c-12ae-4538-b792-9c934a5505a6 -->
 
-The subject index calls Kore a full web framework for C, built around security. Routing, TLS, WebSockets and PostgreSQL support are built in — not bolted on afterwards. For a C backend, where a bare library often leaves you to assemble the server yourself, that completeness is the point: one framework, with the sensitive parts already inside it.
+Kore is a full web framework for C, built around security. Routing, TLS, WebSockets and PostgreSQL support are built in — not bolted on afterwards. For a C backend, where a bare library often leaves you to assemble the server yourself, that completeness is the point: one framework, with the sensitive parts already inside it.
 
-The security claim is specific, and worth saying plainly. Kore's worker processes run with the least power possible. So the index's promise is not merely that the framework tries to keep attackers out; it is that a successful break-in is contained, because the captured worker reaches little. Damage staying small is a design goal, stated up front in the framework's own description.
+The security claim is specific, and worth saying plainly. Kore's worker processes run with the least power possible. So the promise is not merely that the framework tries to keep attackers out; it is that a successful break-in is contained, because the captured worker reaches little. Damage staying small is a design goal, stated up front in the framework's own description.
 
-When is Kore chosen? On the index's evidence: when the backend is in C and security is the headline concern — when you want a full framework rather than a bare server library, and you want that containment built in. Reader comfort with C comes first; the framework lessons build on it.
+When is Kore chosen? When the backend is in C and security is the headline concern — when you want a full framework rather than a bare server library, and you want that containment built in. Reader comfort with C comes first; the framework lessons build on it.
 
 ## Think of it like this
 <!-- bite: adbdf121-9440-4c64-a45d-0222d64a9727 -->
@@ -41,7 +41,7 @@ Where the analogy stops: a worker reaches exactly what the framework lets it rea
 ## What you'll learn in this subject
 <!-- bite: 9fb03344-3b68-46eb-afdb-2f867b0c31f3 -->
 
-The index lays out one long build — a food-ordering API, built step by step the Kore way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C it used.
+You build one long project — a food-ordering API, built step by step the Kore way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C it used.
 
 Read this route as a plan: 001 and most stops after it are still to write. Only the titles are fixed so far.
 
@@ -60,7 +60,7 @@ Read this route as a plan: 001 and most stops after it are still to write. Only 
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="c8bcd39a" -->
-   The index says Kore is built around security, and gives one concrete reason. Which is it?
+   Kore is built around security, for one concrete reason. Which is it?
 
    - [x] Its worker processes run with the least power possible, so a break-in stays small
    - [ ] It has no workers at all, so nothing can be captured
@@ -94,7 +94,7 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: 0a734a80-936a-4758-a53e-0b1dac361cf9 -->
 
-**Done when** you can summarise this introduction in your own words: what Kore is, what its least-power workers are for, and that the subject route is a plan whose lessons are still to write.
+**Done when** you can say in your own words: what Kore is, what its least-power workers are for, and that the subject route is a plan whose lessons are still to write.
 
 **Next:** [[backend/frameworks/kore/01-getting-set-up/001-installing-and-setting-up-kore|001 — Installing and Setting Up Kore]]. That lesson is still to write; when it arrives it will cover the toolchain, the project and the database image, each with a check that it works.
 
@@ -107,6 +107,6 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 63f1885a-4759-4277-a0b2-a40e79254796 -->
 
-- **Level:** introductory, orientation only. It teaches no Kore yet and installs nothing.
-- **Covers:** what Kore is, its security headline, and the planned route of this subject from its index.
+- **Level:** introductory.
+- **Covers:** what Kore is, its security headline, and the planned route of this subject.
 - **Sources:** the Kore subject index and the title and description of its 001 lesson there. No versions, commands or lesson content beyond those titles are claimed here.

@@ -5,7 +5,7 @@ kind: guide
 
 # GST 201: General African Studies I
 
-**GST 201 has no course outline in the departmental document, so this page only gives its details.**
+**GST 201 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 2

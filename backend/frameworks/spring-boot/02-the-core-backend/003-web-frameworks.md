@@ -70,7 +70,7 @@ The first line is the embedded server reporting for duty, the second is Boot say
 ## Step 2: try virtual threads, then put them back
 <!-- bite: 48056a4a-1b80-4ad5-80f8-5eb9f7321d11 -->
 
-Java 21's virtual threads are the one modern change to the thread-per-request story, and the subject index's claim needs its correction made in-lesson: they do **not** arrive "without a code change". The code is unchanged, but Boot must be told, with one property, to serve requests on virtual threads instead of platform threads from the pool:
+Java 21's virtual threads are the one modern change to the thread-per-request story, and they do **not** arrive "without a code change". The code is unchanged, but Boot must be told, with one property, to serve requests on virtual threads instead of platform threads from the pool:
 
 ```properties
 spring.threads.virtual.enabled=true
@@ -144,7 +144,7 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: mcq id="4f39770e" -->
-   The subject index says virtual threads give reactive-style scaling "without a code change". What is the accurate version?
+   Virtual threads are often said to give reactive-style scaling "without a code change". What is the accurate version?
 
    - [x] Your code is unchanged, but Boot must be told with `spring.threads.virtual.enabled=true`, and it helps waiting work, not CPU-bound work
    - [ ] Virtual threads are on by default in every Java 21 server
@@ -208,7 +208,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   `enabled`. One boolean property, read at startup — which is why the index's "without a code change" needed the footnote this lesson gives it: no code, but a property.
+   `enabled`. One boolean property, read at startup — which is why "without a code change" needs a footnote: no code, but a property.
 
    </details>
 

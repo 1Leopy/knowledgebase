@@ -80,7 +80,7 @@ To send requests to your app you'll use **curl**, a command-line program that se
 ## Step 3: make the project
 <!-- bite: 977f9fb6-2da6-4d12-b9d0-decc2a54ba4b -->
 
-Now the project folder. Every lesson after this one works inside it, and the folder keeps the name `mama-put`, as every later lesson uses it — the subject index's older `mama-put-api` spelling is corrected by this lesson, which is the one that creates the folder.
+Now the project folder. Every lesson after this one works inside it, and the folder keeps the name `mama-put`, as every later lesson uses it.
 
 We generate it with **Spring Initializr** (start.spring.io), the official project generator, for two reasons: it writes a `pom.xml` whose versions agree with each other, and it commits the **Maven wrapper**, so nobody installs Maven globally. The choices, made aloud:
 

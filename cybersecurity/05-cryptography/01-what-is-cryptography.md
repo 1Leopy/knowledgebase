@@ -28,7 +28,7 @@ After this lesson you will be able to:
 
 You've already leaned on cryptography all through this course without stopping to look at it. The WireGuard tunnel to your VPS, the HTTPS certificate, the bcrypt password hashes, the signature on a JWT: each is cryptography doing one particular job.
 
-This section opens the box. This first lesson is the map: the four jobs cryptography does, the two families of tools, the one rule every good design follows, and the three words people mix up most. The next five lessons take the tools one at a time, and every one has something you run.
+This section opens the box, starting with the four jobs cryptography does, the two families of tools, the one rule every good design follows, and the three words people mix up most. The next five lessons take the tools one at a time, and every one has something you run.
 
 ## Think of it like this
 <!-- bite: e508bec3-eb98-4e6c-ac6e-955b3775b6ad -->

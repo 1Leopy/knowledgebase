@@ -21,13 +21,13 @@ In that sequence you choose npm or pnpm, and stay consistent with your team.
 
 NestJS comes with modules, decorators, and a container that wires your classes together. The controller, service, and repository layers that Express leaves to you are built in as convention.
 
-NestJS exists for teams who would rather have the structure decided than invent it. Express gives you a router and leaves structure, validation, and wiring to you. NestJS builds the controller, service, and repository layers in as convention, with modules, decorators, and a container that wires your classes together. The subject index calls it Angular’s architecture for the backend: modules, providers, and decorator-based dependency injection.
+NestJS exists for teams who would rather have the structure decided than invent it. Express gives you a router and leaves structure, validation, and wiring to you. NestJS builds the controller, service, and repository layers in as convention, with modules, decorators, and a container that wires your classes together. It is Angular’s architecture for the backend: modules, providers, and decorator-based dependency injection.
 
 It still runs on Node.js, and underneath it runs on Express, or Fastify, so the Node.js runtime rules all still apply. The framework adds the explicit request pipeline on top: middleware, then guards, then interceptors, then pipes, then the handler, with exception filters shaping errors.
 
 People choose NestJS when many people touch the code and a shared structure pays for itself. The cost is working inside the container’s opinions, with problems like circular dependencies surfaced as design problems.
 
-One honest note: the project setup lesson is a short reference sequence, not yet a full lesson, and the index marks many later stops still to write. The route below is the plan, from its lesson titles.
+The project setup lesson is a short reference sequence, not yet a full lesson, and many later lessons are still coming soon.
 
 ## Think of it like this
 <!-- bite: 01c46944-5934-4572-a9d1-e3559d1bf93c -->
@@ -41,7 +41,7 @@ The picture stops at the recipes. A franchise manual does not cook the meal, and
 ## What you will learn in this subject
 <!-- bite: fb6a38c8-4a7b-465d-9588-a84a793ea6f0 -->
 
-The subject has eight sections, and its plan builds one food-ordering API throughout. The index marks many later stops Coming soon, so read this as the route being written towards, not as finished lessons.
+The subject has eight sections, and its plan builds one food-ordering API throughout. Many later lessons are still coming soon.
 
 - **01 Getting set up**: project setup, the sequence every new NestJS project follows here.
 - **02 The core backend**: TypeScript tips, common issues, controllers, interceptors, folder structure and modules, services, DTOs and pipes, error handling, exception filters, data with PostgreSQL, and database design patterns, with an optional ORM detour. Validation 2 and transactions are still to write.
@@ -106,4 +106,4 @@ You now know that NestJS decides a lot for you, where Express decides almost not
 ## About this lesson
 <!-- bite: a0af1dd6-df33-41e7-9637-a56839ec4c64 -->
 
-**Level:** orientation, before the project setup lesson. **Covers:** what NestJS is, what this subject plans to build, and the planned route through sections 01 to 08. **Sources:** the NestJS subject index and the project setup lesson that follows this one. This lesson is orientation only: nothing is installed or run in it.
+**Level:** beginner, before the project setup lesson. **Covers:** what NestJS is, what this subject plans to build, and the planned route through sections 01 to 08. **Sources:** the NestJS subject index and the project setup lesson that follows this one.

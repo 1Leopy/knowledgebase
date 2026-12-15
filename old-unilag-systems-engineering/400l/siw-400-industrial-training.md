@@ -5,7 +5,7 @@ kind: guide
 
 # SIW 400: Industrial Training
 
-**SIW 400 has no course outline in the departmental document, so this page only gives its details.**
+**SIW 400 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 400 Level, second semester
 - **Units:** 6

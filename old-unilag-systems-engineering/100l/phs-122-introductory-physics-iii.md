@@ -5,7 +5,7 @@ kind: guide
 
 # PHS 122: Introductory Physics III
 
-**PHS 122 has no course outline in the departmental document, so this page only gives its details.**
+**PHS 122 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 100 Level, second semester
 - **Units:** 3

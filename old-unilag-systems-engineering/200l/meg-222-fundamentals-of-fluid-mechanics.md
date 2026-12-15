@@ -5,7 +5,7 @@ kind: guide
 
 # MEG 222: Fundamentals of Fluid Mechanics
 
-**MEG 222 has no course outline in the departmental document, so this page only gives its details.**
+**MEG 222 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 2

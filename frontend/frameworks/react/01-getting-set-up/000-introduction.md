@@ -16,8 +16,6 @@ The next lesson, 001 — Installing and Setting Up React, is planned around Node
 - say what you will build: Mama Put Web, the customer site for the Mama Put API;
 - know what to ready before lesson 001.
 
-Read the React subject index if you want the full lesson list in advance.
-
 ## What React is
 <!-- bite: db6c972e-ccf0-44d2-81db-b09b77e488e3 -->
 
@@ -37,7 +35,7 @@ Think of a React component as a recipe card for one small piece of a page. The c
 
 This subject builds one real web app from the first lesson to the last, the React way: **Mama Put Web**, the customer site for the Mama Put API. Customers browse the menu, fill a cart, pay with Paystack, track their order live and chat with the rider; the kitchen gets a board of orders that updates itself. Then it is made accessible, fast, tested and deployed. [[frontend/frameworks/next/index|Next.js]] builds the same app in the same order, so the two compare lesson by lesson.
 
-The route, taken from the subject index, is:
+The lessons, in order:
 
 - **Getting set up, then the browser:** installing and setting up, the React model, how a render reaches the screen, events and handlers, and TypeScript for components.
 - **Building pages from pieces:** components and props, composition, lists and keys, routing in two lessons, and structuring a React app.
@@ -47,7 +45,7 @@ The route, taken from the subject index, is:
 - **Where the page gets built:** rendering strategies, server and client components, hydration, server actions, caching, streaming, and sharing.
 - **Practices:** performance, testing, working offline, observability, production configuration, and deployment.
 
-Nearly all of those lessons are still stubs, marked *Coming soon* in the index; only a couple are written.
+Nearly all of those lessons are still coming soon; only a couple are written.
 
 ## Check your understanding
 <!-- bite: 8ee520e5-10fb-4d09-887c-fe4680a97c20 -->
@@ -90,7 +88,7 @@ Try each one before you open the answer.
 
 **Done when** you can summarise this subject in your own words: what React is for, what it deliberately leaves out, the route from setting up to deployment, and the Mama Put Web app you will build.
 
-**Next:** [[frontend/frameworks/react/01-getting-set-up/001-installing-and-setting-up-react|001 — Installing and Setting Up React]] gets the tool working. That lesson is still a stub, so expect a planned lesson there rather than a written one.
+**Next:** [[frontend/frameworks/react/01-getting-set-up/001-installing-and-setting-up-react|001 — Installing and Setting Up React]] gets the tool working. That lesson is still coming soon.
 
 ## Related
 <!-- bite: 501b8e5f-bc67-4915-ad5d-ff4616fec17d -->
@@ -102,4 +100,4 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 16f944f9-64d5-47d6-be54-94fe0a10f4ba -->
 
-**Level:** beginner orientation. **Covers:** what React is, why it exists, what it leaves out, and the route through this subject only — it installs nothing and teaches no first topic. **Sources:** the [[frontend/frameworks/react/index|React subject index]] for the definition and lesson route, and the planned 001 stub for what to ready before it. Nearly all lessons on that route are still stubs.
+**Level:** beginner. **Covers:** what React is, why it exists, what it leaves out, and the route through this subject. **Sources:** the [[frontend/frameworks/react/index|React subject index]] for the definition and lesson route, and the planned 001 stub for what to ready before it. Nearly all lessons on that route are still stubs.

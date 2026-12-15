@@ -23,7 +23,7 @@ You write a function with typed parameters, and FastAPI uses those types to read
 
 This subject builds one app, step by step: the Mama Put API in Python.
 
-FastAPI exists to take the request boundary off your hands. In many frameworks you read raw input, check it yourself, and write documentation describing checks you already did, so the three can quietly disagree. FastAPI reads your type hints and uses them for all three, which is why the subject index puts it that way: your type hints become the rules.
+FastAPI exists to take the request boundary off your hands. In many frameworks you read raw input, check it yourself, and write documentation describing checks you already did, so the three can quietly disagree. FastAPI reads your type hints and uses them for all three, so your type hints become the rules.
 
 FastAPI does not come with Python. It is a package you add to your project, which is why the installing lesson only sets up Python and makes the empty project. Your first FastAPI server lesson is where FastAPI and its server program are added, and where the first server is written.
 
@@ -108,4 +108,4 @@ You now know that FastAPI turns your type hints into the rules for reading, chec
 ## About this lesson
 <!-- bite: cc6f8a67-1313-40a4-ba5c-232020171007 -->
 
-**Level:** orientation, before the installing lesson. **Covers:** what FastAPI is, what you will build, and the route through sections 01 to 08. **Sources:** the FastAPI subject index and the installing lesson that follows this one. This lesson is orientation only: nothing is installed or run in it.
+**Level:** beginner, before the installing lesson. **Covers:** what FastAPI is, what you will build, and the route through sections 01 to 08. **Sources:** the FastAPI subject index and the installing lesson that follows this one.

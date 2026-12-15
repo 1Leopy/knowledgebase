@@ -5,7 +5,7 @@ kind: guide
 
 # CEG 211: Mechanics of Materials I
 
-**CEG 211 has no course outline in the departmental document, so this page only gives its details.**
+**CEG 211 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 3

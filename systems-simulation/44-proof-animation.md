@@ -78,7 +78,7 @@ Each jump sits on an event time. A shape gliding slowly from Queue to Service be
 ## Runnable check: customer 2's positions in Python
 <!-- bite: a0d04a58-de51-464c-8ab6-1d2eff2b2cd8 -->
 
-Proof Animation itself is not installed here, so this lesson does not pretend to render it. Instead the position logic is run in Python, and its output must match the frames above. Save the code as `proof44_check.py` and run `python3 proof44_check.py`; the code is the next bite, its output the one after.
+Proof Animation itself is not installed here. Instead, the position logic is run in Python, and its output must match the frames above. Save the code as `proof44_check.py` and run `python3 proof44_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: 2b6a0fca-dfb2-4732-82d1-5ba6d0285b1e -->

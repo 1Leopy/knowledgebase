@@ -71,7 +71,7 @@ Worked example 1 traces that map on the Arena bank of lesson 37, whose CREATE/PR
 ## Runnable check: picture states in Python
 <!-- bite: 64cb1df6-4f19-47ce-ae4e-a1576feeefb9 -->
 
-No animation software is installed here, so this lesson does not pretend to render one. Instead the state logic every picture must obey is run in Python, and its output must match worked example 1. Save the code as `anim43_check.py` and run `python3 anim43_check.py`; the code is the next bite, its output the one after.
+No animation software is installed here. Instead, the state logic every picture must obey is run in Python, and its output must match worked example 1. Save the code as `anim43_check.py` and run `python3 anim43_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: 7beb1ee6-f070-4d8b-9afe-6767ba2fe840 -->

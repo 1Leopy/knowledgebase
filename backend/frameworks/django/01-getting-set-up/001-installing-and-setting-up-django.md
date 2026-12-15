@@ -28,9 +28,9 @@ Think of taking over Mama Put's cooking spot before the first pot goes on. You d
 ## What we install, and in what order
 <!-- bite: 880f88d2-0bbb-4c34-bdf0-7a9c7c442c41 -->
 
-Every lesson in this subject adds to one project, the Mama Put API, built the Django way: the index's furnished framework, but with this subject teaching the API subset honestly — views answering JSON through the URLconf, middleware, services and repositories of our own, and the ORM, migrations and admin arriving in their Data lessons, not pulled forward. Before any of that, the machine needs five things, each with a check that it works: a current Python, an editor with curl, the project folder with its virtual environment and Django inside it, a check that the made project passes Django's own checks, and Docker.
+Every lesson in this subject adds to one project, the Mama Put API, built the Django way: a furnished framework, but with this subject teaching the API subset honestly — views answering JSON through the URLconf, middleware, services and repositories of our own, and the ORM, migrations and admin arriving in their Data lessons, not pulled forward. Before any of that, the machine needs five things, each with a check that it works: a current Python, an editor with curl, the project folder with its virtual environment and Django inside it, a check that the made project passes Django's own checks, and Docker.
 
-One honest word about versions, because this lesson will not print the numbers you may expect. The stub this lesson was planned from, and the [[backend/frameworks/django/index|subject index]], state no Python version and no Django version. So this subject pins neither here: it teaches you to check what current releases give you, and to write down what you actually got. Anything below whose output wording can change between releases is labelled written-not-run, and re-checking it on a current release is the first item on this batch's live-check list. Inventing a version number the sources do not state would be tidier and wrong.
+One honest word about versions, because this lesson will not print the numbers you may expect. This subject pins no Python version and no Django version: it teaches you to check what current releases give you, and to write down what you actually got. Anything below whose output wording can change between releases is labelled written-not-run, and re-checking it on a current release is the first item on this batch's live-check list.
 
 ## Seeing the set-up
 <!-- bite: 08a8adbd-b2bf-4919-a32d-1ba155c88f15 -->
@@ -77,7 +77,7 @@ To send requests to your app in later lessons you will use **curl**, a command-l
 ## Step 3: make the project folder, its environment, and the Django project
 <!-- bite: 0a22e7ee-8de6-404b-a24c-bb477133090a -->
 
-Now the folder every lesson works inside. Its name is `mama-put-api`, the name the index gives the project:
+Now the folder every lesson works inside. Its name is `mama-put-api`, the project's name:
 
 ```bash
 mkdir mama-put-api
@@ -182,7 +182,7 @@ Put the two names one above the other and compare character by character:
 
 Positions 5 and 8 differ — the hyphen becomes an underscore — and the other ten characters are identical, so two characters differ in total. The reason is a rule, not a taste: a Python package name is used inside Python code as an identifier, and identifiers cannot contain a hyphen, because `mama-put-api` in code would be read as subtraction: `mama` minus `put` minus `api`. Folder names on disk face no such rule, so the folder keeps the hyphenated name the index gives the project, and every Python import in this subject writes `mama_put_api`.
 
-![One name written two ways: the folder is mama-put-api with hyphens as the index names the project, and the Python package inside it is mama_put_api with an underscore because a package name must be a Python name, and manage.py sits beside the package and is how every later command runs](../../../images/django1-startproject.svg)
+![One name written two ways: the folder is mama-put-api with hyphens, the project's name, and the Python package inside it is mama_put_api with an underscore because a package name must be a Python name, and manage.py sits beside the package and is how every later command runs](../../../images/django1-startproject.svg)
 
 **Answer: 2 characters differ, and both spellings are correct where they are used.** `cd mama-put-api` on the command line; `import mama_put_api` in code. Mixing them up is pitfall 2 below, and it will find you if you let it.
 
@@ -217,7 +217,7 @@ Plus, on your computer: a current Python (version written in your notes), VS Cod
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="ba9ee2b7" -->
-   This subject's stub and index state no Python or Django version. What does this lesson do about versions?
+   This subject pins no Python or Django version. What does this lesson do about versions?
 
    - [x] It checks what a current release gives you, and you write down the versions you actually got
    - [ ] It pins the newest numbered release by name in step 1

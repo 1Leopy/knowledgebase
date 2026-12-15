@@ -5,7 +5,7 @@ kind: guide
 
 # CIL 524: Introduction to Engineering Contract
 
-**CIL 524 has no course outline in the departmental document, so this page only gives its details.**
+**CIL 524 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 500 Level, second semester
 - **Units:** 1

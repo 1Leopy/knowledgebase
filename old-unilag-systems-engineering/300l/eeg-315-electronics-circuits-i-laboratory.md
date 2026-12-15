@@ -5,7 +5,7 @@ kind: guide
 
 # EEG 315: Electronics Circuits I Laboratory
 
-**EEG 315 has no course outline in the departmental document, so this page only gives its details.**
+**EEG 315 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 1

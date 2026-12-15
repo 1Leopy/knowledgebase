@@ -51,7 +51,7 @@ Lesson 001 stopped with the template's own program running once and then stopped
 ## Step 1: look at the template program before replacing it
 <!-- bite: 8e59a16e-763a-49a5-bae6-ff4a7ff89e2d -->
 
-Open `Program.cs` from lesson 001. Before changing anything, find the four beats the index's whole-program sketch is built from — a builder line, a `Build()` line, endpoint declarations, and a final `Run()` line — and note any `using` lines above them. Predict, then look: which beat does the template's sample endpoint belong to? It belongs after `Build()`, with the declarations, because declaring an answer is composition. Keep the template's `using` lines exactly as generated; this lesson's replacement sits below them, and whether the template's implicit usings already cover the names we use is a first-compile check on LIVE 167, not something to guess-fix here.
+Open `Program.cs` from lesson 001. Before changing anything, find the four beats every ASP.NET Core program is built from — a builder line, a `Build()` line, endpoint declarations, and a final `Run()` line — and note any `using` lines above them. Predict, then look: which beat does the template's sample endpoint belong to? It belongs after `Build()`, with the declarations, because declaring an answer is composition. Keep the template's `using` lines exactly as generated; this lesson's replacement sits below them, and whether the template's implicit usings already cover the names we use is a first-compile check on LIVE 167, not something to guess-fix here.
 
 **Done when** you can point at the builder line, the `Build()` boundary, the sample declaration and the `Run()` line in your own file, whatever sample your template generated.
 

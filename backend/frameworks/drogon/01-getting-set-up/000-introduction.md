@@ -11,7 +11,7 @@ id: 0c3ed20d-d639-4c65-811d-abac0e4993bb
 
 This subject assumes [[languages/05-cpp/index|the C++ course]].
 
-Nothing needs installing to read this lesson. Installing is the next lesson, 001, still to write. This lesson only orients you: what Drogon is, and what route the index lays out.
+Nothing needs installing to read this lesson. Installing is the next lesson, 001, still to write.
 
 1. Say in your own words what Drogon is and why it exists.
 2. Place it in C++ and name the work the framework does around the language.
@@ -21,11 +21,11 @@ Nothing needs installing to read this lesson. Installing is the next lesson, 001
 ## What Drogon is
 <!-- bite: c350cbf8-2d94-49a7-9522-923d7b199674 -->
 
-The subject index calls Drogon the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package. That completeness is the reason it exists. People write C++ backends for services that must be very fast, such as trading systems and game servers, and for a real application of that kind the index presents Drogon as the usual choice.
+Drogon is the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package. That completeness is the reason it exists. People write C++ backends for services that must be very fast, such as trading systems and game servers, and for a real application of that kind Drogon is the usual choice.
 
-C++ has no runtime of its own for web work, so the framework brings one: usually an async event loop underneath, nearly always with asio doing the waiting. The index also singles out coroutines as what most changes C++ web work today.
+C++ has no runtime of its own for web work, so the framework brings one: usually an async event loop underneath, nearly always with asio doing the waiting. Coroutines stand out as what most changes C++ web work today.
 
-When is Drogon chosen? On the evidence of its own index: when the backend is in C++ and needs to be very fast, typically a serious service rather than a small side project. The same subject also holds lessons that are true of any C++ backend, such as JSON and when to choose C++ at all — the framework lessons and the host-language lessons sit side by side.
+When is Drogon chosen? When the backend is in C++ and needs to be very fast, typically a serious service rather than a small side project. This subject also holds lessons that are true of any C++ backend, such as JSON and when to choose C++ at all — the framework lessons and the host-language lessons sit side by side.
 
 ## Think of it like this
 <!-- bite: f3633f86-dc63-4945-ace9-11deecf255d7 -->
@@ -37,7 +37,7 @@ Where the analogy stops: a fitted kitchen leaves every recipe choice to the cook
 ## What you'll learn in this subject
 <!-- bite: 7c5f0cec-0636-4fbd-b183-ff5b49bb389e -->
 
-The index lays out one long build — a food-ordering API, built step by step the Drogon way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C++ it used.
+You build one long project — a food-ordering API, built step by step the Drogon way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C++ it used.
 
 Drogon is in the active framework queue, so read this route as planned, not finished: 001 and most stops after it are still to write. Only the titles are fixed so far.
 
@@ -56,7 +56,7 @@ Drogon is in the active framework queue, so read this route as planned, not fini
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="81128362" -->
-   The index describes Drogon as "the most complete web framework for C++". Which list matches that claim?
+   Drogon is "the most complete web framework for C++". Which list matches that claim?
 
    - [x] Routing, an ORM, WebSockets and coroutines in one package
    - [ ] Routing only, with everything else left to separate libraries
@@ -65,7 +65,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Routing, an ORM, WebSockets and coroutines in one package — that completeness is the index's main claim.
+   Routing, an ORM, WebSockets and coroutines in one package — that completeness is its main claim.
 
    </details>
 
@@ -79,18 +79,18 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: open id="1e02bc44" -->
-   In your own words: why would someone reach for a C++ backend such as Drogon, rather than a calmer stack? Use the reason the index itself gives.
+   In your own words: why would someone reach for a C++ backend such as Drogon, rather than a calmer stack?
 
    <details><summary>Answer</summary>
 
-   Speed: services that must be very fast, like trading systems and game servers, for which the index presents Drogon as the usual choice.
+   Speed: services that must be very fast, like trading systems and game servers, for which Drogon is the usual choice.
 
    </details>
 
 ## Before moving on
 <!-- bite: 6edbae8f-2f67-4fd3-8051-cd794a568447 -->
 
-**Done when** you can summarise this introduction in your own words: what Drogon is, the host language it builds on, why a fast C++ service would choose it, and that the subject route is a plan whose lessons are still to write.
+**Done when** you can say in your own words: what Drogon is, the host language it builds on, why a fast C++ service would choose it, and that the subject route is a plan whose lessons are still to write.
 
 **Next:** [[backend/frameworks/drogon/01-getting-set-up/001-installing-and-setting-up-drogon|001 — Installing and Setting Up Drogon]]. That lesson is still to write; when it arrives it will cover the toolchain, the project and the database image, each with a check that it works.
 
@@ -103,6 +103,6 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: ae5f8b5e-1a61-42ba-86e2-7d8b49773d54 -->
 
-- **Level:** introductory, orientation only. It teaches no Drogon yet and installs nothing.
-- **Covers:** what Drogon is, where it sits in C++, and the planned route of this subject from its index.
+- **Level:** introductory.
+- **Covers:** what Drogon is, where it sits in C++, and the planned route of this subject.
 - **Sources:** the Drogon subject index and the title and description of its 001 lesson there. No versions, commands or lesson content beyond those titles are claimed here.

@@ -9,7 +9,7 @@ id: 1e3a819f-4022-4afa-9c8d-0bbf4a34c0eb
 ## Before you start
 <!-- bite: c8d701e0-4cbf-4a19-9a46-b8b54003b63e -->
 
-This subject lives in C: the index links [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
+This subject lives in C: see [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
 Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
 
@@ -17,15 +17,15 @@ One caution travels with every C subject here: before shipping any C server, rea
 
 1. Say in your own words what Ulfius is and what it sits on.
 2. Name the parts it adds over its underlying library.
-3. Explain why the index calls it the closest thing C has to a normal REST framework.
+3. Explain why it is called the closest thing C has to a normal REST framework.
 4. Describe the planned route, and name the next step, 001.
 
 ## What Ulfius is
 <!-- bite: 219670d9-7061-4f3a-8e8e-9871d2b607c7 -->
 
-The subject index calls Ulfius a C framework for building REST APIs, built on top of libmicrohttpd. Its reason to exist is a gap: the library underneath adds an HTTP server to a C program and calls one callback per request, and leaves the rest to you. Ulfius adds the parts that library leaves out — routes with path parameters, JSON, and a chain of callbacks that works like middleware.
+Ulfius is a C framework for building REST APIs, built on top of libmicrohttpd. Its reason to exist is a gap: the library underneath adds an HTTP server to a C program and calls one callback per request, and leaves the rest to you. Ulfius adds the parts that library leaves out — routes with path parameters, JSON, and a chain of callbacks that works like middleware.
 
-That is why the index claims Ulfius is the closest thing C has to a normal REST framework: named route parameters, JSON data, and a chain each request passes through — the usual REST shape, brought to C.
+That is why Ulfius is the closest thing C has to a normal REST framework: named route parameters, JSON data, and a chain each request passes through — the usual REST shape, brought to C.
 
 When is Ulfius chosen, then? When the backend is in C, the work is a REST API, and you want those normal framework parts present rather than assembling every one yourself around a bare server library. If the underlying library's smallness is exactly what you want, the neighbouring libmicrohttpd subject is that smaller starting point — Ulfius is the fuller one built over it.
 
@@ -41,7 +41,7 @@ Where the analogy stops: fittings do not serve anyone by themselves. Routes, JSO
 ## What you'll learn in this subject
 <!-- bite: 6e7fb810-9151-435f-b82c-2e4401e5332c -->
 
-The index lays out one long build — a food-ordering API, built step by step the Ulfius way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C it used.
+You build one long project — a food-ordering API, built step by step the Ulfius way, in the same order as every framework subject. Each planned lesson ends with the project so far and explains the C it used.
 
 Read this route as a plan: 001 and most stops after it are still to write. Only the titles are fixed so far.
 
@@ -78,7 +78,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   REST — the index's "closest thing C has to a normal REST framework".
+   REST — "the closest thing C has to a normal REST framework".
 
    </details>
 
@@ -94,7 +94,7 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: d76fdb9c-03d0-4c80-b892-82a7a521cdb2 -->
 
-**Done when** you can summarise this introduction in your own words: what Ulfius is, the library underneath it, the parts it adds, and that the subject route is a plan whose lessons are still to write.
+**Done when** you can say in your own words: what Ulfius is, the library underneath it, the parts it adds, and that the subject route is a plan whose lessons are still to write.
 
 **Next:** [[backend/frameworks/ulfius/01-getting-set-up/001-installing-and-setting-up-ulfius|001 — Installing and Setting Up Ulfius]]. That lesson is still to write; when it arrives it will cover the toolchain, the project and the database image, each with a check that it works.
 
@@ -107,6 +107,6 @@ Try each one before you open the answer.
 ## About this lesson
 <!-- bite: 770d5eeb-5afc-4855-b3bc-ef86c953aac4 -->
 
-- **Level:** introductory, orientation only. It teaches no Ulfius yet and installs nothing.
-- **Covers:** what Ulfius is, what it adds over libmicrohttpd, and the planned route of this subject from its index.
+- **Level:** introductory.
+- **Covers:** what Ulfius is, what it adds over libmicrohttpd, and the planned route of this subject.
 - **Sources:** the Ulfius subject index and the title and description of its 001 lesson there. No versions, commands or lesson content beyond those titles are claimed here.

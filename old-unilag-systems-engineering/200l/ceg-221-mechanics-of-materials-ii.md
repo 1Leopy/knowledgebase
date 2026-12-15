@@ -5,7 +5,7 @@ kind: guide
 
 # CEG 221: Mechanics of Materials II
 
-**CEG 221 has no course outline in the departmental document, so this page only gives its details.**
+**CEG 221 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 2

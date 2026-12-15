@@ -5,7 +5,7 @@ kind: guide
 
 # EEG 220: Fundamentals of Electrical Engineering II Laboratory
 
-**EEG 220 has no course outline in the departmental document, so this page only gives its details.**
+**EEG 220 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 1

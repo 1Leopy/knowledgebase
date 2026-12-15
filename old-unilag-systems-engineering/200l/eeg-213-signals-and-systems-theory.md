@@ -5,7 +5,7 @@ kind: guide
 
 # EEG 213: Signals and Systems Theory
 
-**EEG 213 has no course outline in the departmental document, so this page only gives its details.**
+**EEG 213 has no course outline in the departmental document. Its details are below.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 2

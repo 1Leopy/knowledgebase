@@ -85,7 +85,7 @@ Block by block: customer 1 flows source → queue (empty) → service → exit w
 ## Runnable check: the same model in Python
 <!-- bite: 3136ac4b-e1ba-4b09-bdd2-05bca5d44963 -->
 
-SLX itself is not installed here, so this lesson does not pretend to run it. Instead the identical queue logic is run in Python, and its output must match the table above. Save the code as `slx_bank_check.py` and run `python3 slx_bank_check.py`; the code is the next bite, its output the one after.
+SLX itself is not installed here. Instead, the identical queue logic is run in Python, and its output must match the table above. Save the code as `slx_bank_check.py` and run `python3 slx_bank_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: db0d9f2a-b522-4032-92a0-351725f9bf01 -->

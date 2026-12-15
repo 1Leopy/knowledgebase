@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What choosing C++ is
 <!-- bite: 3c50ef44-ea23-4b55-921b-3e18d6da805e -->
 
-**C++'s remaining niche on the server is extending, not starting.** That sentence is the index's own position, and everything in this lesson is the argument under it. C++ on the server is defensible far more often than C — RAII and the standard containers remove the easy memory bugs while keeping the performance, and the index puts it exactly that way. But defensible is not the same as best: for a brand-new standalone service with no existing C++ and no C++-only libraries, the index's honest position is that Rust is the better choice, and Go wins on everything except raw performance and footprint.
+**C++'s remaining niche on the server is extending, not starting.** Everything in this lesson is the argument for that sentence. C++ on the server is defensible far more often than C — RAII and the standard containers remove the easy memory bugs while keeping the performance, and the index puts it exactly that way. But defensible is not the same as best: for a brand-new standalone service with no existing C++ and no C++-only libraries, the index's honest position is that Rust is the better choice, and Go wins on everything except raw performance and footprint.
 
 So the question is never "is C++ fast enough?" It is: *what does C++ give this service that a memory-safe language does not, and is that worth the exposure?* A service that is already C++ answers instantly. A service choosing from scratch has to work for the answer — and most of the working is subtraction: waiting time, build time, and the safety discipline, each counted in the open.
 
@@ -45,15 +45,15 @@ Remember lesson 002? `GET /` answered 200, and every other address knew nothing 
 
 1. **RAII**: This is short for **resource acquisition is initialization**: a resource — a lock, a transaction, a file — is owned by an object whose destructor releases it, so leaving a scope frees the resource even on an early return or an exception. It removes the leak-and-double-free class of bugs by construction, and it is why C++ is a different conversation from C.
 2. **Memory-safe**: A language is memory-safe when the compiler or runtime rules out whole classes of memory mistakes — use-after-free, data races, out-of-bounds writes — before or while the program runs. C++ is **not** memory-safe: those mistakes remain reachable in ordinary modern C++, and nothing checks you.
-3. **Reflection**: A language feature where the program can inspect its own types at runtime — field names, types, order — and act on what it finds. C++ has none usable yet (the index says so plainly), so every struct-to-JSON mapping in this subject is hand-written. That gap is felt on every endpoint, and the JSON lesson prices it.
+3. **Reflection**: A language feature where the program can inspect its own types at runtime — field names, types, order — and act on what it finds. C++ has none usable yet, so every struct-to-JSON mapping in this subject is hand-written. That gap is felt on every endpoint, and the JSON lesson prices it.
 4. **I/O-bound**: A workload whose time is mostly spent waiting — on the network, on a database — rather than computing. The waiting-versus-computing arithmetic below is why "it will be faster" is not yet a reason.
-5. **Garbage collection (GC)**: Automatic reclamation of unused memory by a runtime. Go has it (with pauses the index's earlier note measured as sub-millisecond — a claim about Go's collector, re-checked live before anyone leans on it); C++ and Rust have none, and pay for that with ownership discipline or proof instead.
+5. **Garbage collection (GC)**: Automatic reclamation of unused memory by a runtime. Go has it (with pauses reported as sub-millisecond — a claim about Go's collector, to re-check live before anyone leans on it); C++ and Rust have none, and pay for that with ownership discipline or proof instead.
 6. **Build cost**: Everything a change pays before it can run: configure time, compile time, link time, the package a framework build needs. Lesson 001 made you record your toolchain; this lesson makes you count what building with it actually costs per change, on your machine, measured — never borrowed from a chart.
 
 ## The four scenarios
 <!-- bite: 612efb80-29f1-4061-8a33-802b139fb1ca -->
 
-The test, applied four ways. Each scenario is a service somebody could hand you tomorrow; the verdict reads straight off the index's position:
+The test, applied four ways. Each scenario is a service somebody could hand you tomorrow; the verdict reads straight off that position:
 
 | Scenario | What already exists | Verdict |
 |---|---|---|
@@ -74,7 +74,7 @@ The four scenarios as one picture, grouped by what already exists — because th
 ## Step 1: apply the test to Mama Put
 <!-- bite: 01d9b752-8c21-47f8-96b2-a8b349e60cf2 -->
 
-Write the three facts about Mama Put that the test reads, from the index's own description of this subject: it is a new food-ordering API, built from lesson 001 as a standalone service. Nothing in it already runs in C++. Nothing in its domain — menus, orders, payments — lives in a C++-only library.
+Write the three facts about Mama Put that the test reads: it is a new food-ordering API, built from lesson 001 as a standalone service. Nothing in it already runs in C++. Nothing in its domain — menus, orders, payments — lives in a C++-only library.
 
 So Mama Put itself fails the extending test, and saying so costs nothing, because this subject's reason for building in C++ was never "Mama Put needed C++". It is the same reason the subjects build the same API in Go, in Rust, in Java: one API, many frameworks, so the differences become visible and countable. Lesson 003's job is to make sure nobody leaves believing the blank-page case argues for C++. It does not. The safeguards in step 3 are what a team accepts *when* one of the three passing facts is theirs.
 
@@ -193,7 +193,7 @@ Three pitches for C++, judged by the test alone:
 2. **Confusing "knows C++" with "runs C++ services safely".** Sanitizers, fuzzing, coroutine lifetimes and a reviewer who catches `[&x]` captures are a second skill, and it is the one the safeguards list prices.
 3. **Letting the codebase drift into several dialects of C++.** C++ is several languages at once; without an enforced modern subset the codebase slowly contains all of them, and the safety story goes with it.
 4. **Writing your own HTTP parser to "keep dependencies small".** Untrusted bytes are where memory bugs become breaches. A battle-tested layer (Drogon, Beast) is safeguard 4 for a reason.
-5. **Claiming build and deployment costs from a chart.** Record your own in lesson 001's fashion; the index's container-size note (~100MB, dynamically linked libraries) is a starting observation about this stack, not a measurement of your build.
+5. **Claiming build and deployment costs from a chart.** Record your own in lesson 001's fashion; the commonly quoted container size (~100MB, dynamically linked libraries) is a starting observation about this stack, not a measurement of your build.
 6. **Treating "defensible" as "default".** C++ beats C easily and loses the blank page to Rust and Go just as clearly. The test in step 1 is one sentence — run it before the framework comparison, not after.
 
 ## Check your understanding
@@ -210,7 +210,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The second. The extending test finds nothing existing to extend, and the index's honest position is guarantees (Rust) or shipping speed (Go) from scratch.
+   The second. The extending test finds nothing existing to extend, and the honest position is guarantees (Rust) or shipping speed (Go) from scratch.
 
    </details>
 

@@ -81,7 +81,7 @@ Entity 1 passes source → queue → server → sink untouched. Entity 2 sits in
 ## Runnable check: the same blocks in Python
 <!-- bite: fbdc2279-63eb-4fe4-a3de-50f75c01b0d5 -->
 
-Extend itself is not installed here, so this lesson does not pretend to run it. Instead the identical queue logic is run in Python, and its output must match the table above. Save the code as `extend_bank_check.py` and run `python3 extend_bank_check.py`; the code is the next bite, its output the one after.
+Extend itself is not installed here. Instead, the identical queue logic is run in Python, and its output must match the table above. Save the code as `extend_bank_check.py` and run `python3 extend_bank_check.py`; the code is the next bite, its output the one after.
 
 ## Runnable check continued: the code
 <!-- bite: b3bc6fea-e3cb-440c-8b04-1d154d415b9b -->
