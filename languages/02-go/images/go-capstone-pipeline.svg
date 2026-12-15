@@ -1,0 +1,52 @@
+<svg role="img" width="369pt" height="349pt"
+ viewBox="0.00 0.00 369.00 349.00" xmlns="http://www.w3.org/2000/svg">
+<title>The logwatch-go pipeline from the capstone lessons: access log files feed a regexp parser yielding a typed entry or a malformed marker per line, an aggregator folds the stream into totals status classes top paths and unique IPs, then bounded URL fetching and an atomic report writer complete the programme, with the sample totalling 7 valid and 1 malformed and 8063 bytes.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 331.4)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-331.4 350.98,-331.4 350.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M256.85,-313.4C256.85,-313.4 110.75,-313.4 110.75,-313.4 104.75,-313.4 98.75,-307.4 98.75,-301.4 98.75,-301.4 98.75,-288.32 98.75,-288.32 98.75,-282.32 104.75,-276.32 110.75,-276.32 110.75,-276.32 256.85,-276.32 256.85,-276.32 262.85,-276.32 268.85,-282.32 268.85,-288.32 268.85,-288.32 268.85,-301.4 268.85,-301.4 268.85,-307.4 262.85,-313.4 256.85,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ACCESS LOG FILES</text>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one CLF line per request</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M293.6,-244.32C293.6,-244.32 74,-244.32 74,-244.32 68,-244.32 62,-238.32 62,-232.32 62,-232.32 62,-219.24 62,-219.24 62,-213.24 68,-207.24 74,-207.24 74,-207.24 293.6,-207.24 293.6,-207.24 299.6,-207.24 305.6,-213.24 305.6,-219.24 305.6,-219.24 305.6,-232.32 305.6,-232.32 305.6,-238.32 299.6,-244.32 293.6,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REGEXP PARSER</text>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">anchored pattern, Entry or malformed</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M183.8,-275.88C183.8,-269.12 183.8,-261.26 183.8,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="186.6,-254.32 183.8,-246.32 181,-254.32 186.6,-254.32"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M320.98,-175.24C320.98,-175.24 46.62,-175.24 46.62,-175.24 40.62,-175.24 34.62,-169.24 34.62,-163.24 34.62,-163.24 34.62,-150.16 34.62,-150.16 34.62,-144.16 40.62,-138.16 46.62,-138.16 46.62,-138.16 320.98,-138.16 320.98,-138.16 326.98,-138.16 332.98,-144.16 332.98,-150.16 332.98,-150.16 332.98,-163.24 332.98,-163.24 332.98,-169.24 326.98,-175.24 320.98,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">AGGREGATOR</text>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one pass: totals, classes, top paths, unique IPs</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M183.8,-206.8C183.8,-200.04 183.8,-192.18 183.8,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="186.6,-185.24 183.8,-177.24 181,-185.24 186.6,-185.24"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M207.6,-106.16C207.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 207.6,-69.08 207.6,-69.08 213.6,-69.08 219.6,-75.08 219.6,-81.08 219.6,-81.08 219.6,-94.16 219.6,-94.16 219.6,-100.16 213.6,-106.16 207.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BOUNDED FETCH</text>
+<text xml:space="preserve" text-anchor="middle" x="109.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">worker pool, results in input order</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M163.97,-137.72C155.59,-130.13 145.7,-121.17 136.69,-112.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="138.61,-110.96 130.81,-107.66 134.85,-115.11 138.61,-110.96"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M299.23,-37.08C299.23,-37.08 68.38,-37.08 68.38,-37.08 62.38,-37.08 56.38,-31.08 56.38,-25.08 56.38,-25.08 56.38,-12 56.38,-12 56.38,-6 62.38,0 68.38,0 68.38,0 299.23,0 299.23,0 305.23,0 311.23,-6 311.23,-12 311.23,-12 311.23,-25.08 311.23,-25.08 311.23,-31.08 305.23,-37.08 299.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ATOMIC REPORT</text>
+<text xml:space="preserve" text-anchor="middle" x="183.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">temp file, sync, rename over destination</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M208,-137.65C217.3,-129.23 226.86,-118.37 231.8,-106.16 237.99,-90.89 237.99,-84.35 231.8,-69.08 228.01,-59.73 221.52,-51.17 214.52,-43.9"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="216.79,-42.19 209.09,-38.64 212.89,-46.22 216.79,-42.19"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.63,-68.64C138.01,-61.05 147.9,-52.09 156.91,-43.91"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="158.75,-46.03 162.79,-38.58 154.99,-41.88 158.75,-46.03"/>
+</g>
+</g>
+</svg>

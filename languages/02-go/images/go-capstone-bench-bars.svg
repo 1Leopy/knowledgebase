@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" role="img">
+<title>Measured benchmark bars from the capstone runs over 60000 entries and 2000 unique IPs: list scan against map set in nanoseconds and bytes per operation, first recorded run</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="390.0" y="26.0" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Measured on 60000 entries, 2000 unique IPs — first of three recorded runs</text>
+<text x="172.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">scan ns</text>
+<rect x="180.0" y="44.0" width="400.0" height="26.0" fill="#fecaca" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="588.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">109377757</text>
+<text x="172.0" y="108.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">map ns</text>
+<rect x="180.0" y="90.0" width="20.9" height="26.0" fill="#a7f3d0" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="208.9" y="108.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">5718311</text>
+<text x="172.0" y="154.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">scan bytes</text>
+<rect x="180.0" y="136.0" width="400.0" height="26.0" fill="#fecaca" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="588.0" y="154.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">512849</text>
+<text x="172.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">map bytes</text>
+<rect x="180.0" y="182.0" width="321.5" height="26.0" fill="#a7f3d0" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="509.5" y="200.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">412178</text>
+<text x="180.0" y="236.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">nanoseconds per operation, top pair; bytes per operation, bottom pair</text>
+<text x="390.0" y="272.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">allocations per operation: scan 60052, map 60041, gap 11 in all three runs</text>
+<text x="390.0" y="300.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">60000 of each count is one status-class string per entry, in both shapes</text>
+<text x="390.0" y="326.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Bars drawn to scale from run 1; orderings held in all three recorded runs</text>
+<text x="390.0" y="350.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">go1.26.10-X:nodwarf5 linux/amd64, standard library only</text>
+</svg>

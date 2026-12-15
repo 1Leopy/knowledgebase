@@ -6,7 +6,7 @@
 
 A small language that made a deliberate trade: less expressiveness, in exchange for code a stranger can read at 3am during an incident. Whether that trade is worth it is the only interesting argument about Go, and you can't have it honestly until you've written some.
 
-**~53,200 words across 13 notes** (plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh Go](https://roadmap.sh/golang). Lessons 01–08 revised to the teaching standard Dec 2026 (batches 1–2: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run — concurrency claims measured, race detector output real); 09–13 still in reference shape.
+**~100,600 words across lessons 00–16** (`wc -w` over the 17 lesson files; lessons 00–13 totalled ~83,200 before the capstone). Built August 2026, cross-referenced against [roadmap.sh Go](https://roadmap.sh/golang). **The whole subject revised to the teaching standard Dec 2026** (batches 1–3: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run — race-detector output, benchmark alloc counts and pprof figures measured on the authoring machine and labelled as single-run where they wobble). **Capstone and interview bank added Dec 2026** (beast phase: `logwatch-go` built, tested with a race run, benchmarked on a stated workload and extracted byte-identically from the lesson texts on `go1.26.10-X:nodwarf5`; see lesson 16's About).
 
 **Source: `[reference]`.** There is no Go project in this vault yet, and this domain is honest about that — nothing here has been argued with under real constraints. The first Go build belongs in [[project-ideas|Project Ideas]] before these notes claim to be knowledge. The vault's own rule: [[PRIMETECHIE|reading is not a rank]].
 
@@ -43,6 +43,14 @@ A small language that made a deliberate trade: less expressiveness, in exchange 
 12. [[languages/02-go/12-modules-and-project-layout|Modules and Project Layout]] — **[Intermediate]** — `go.mod`, minimal version selection, and the layout argument (`pkg/` is not official)
 13. [[languages/02-go/13-performance-and-runtime|Performance and the Runtime]] — **[Advanced]** — the G-M-P scheduler, escape analysis, the GC, and pprof
 
+**Capstone — assemble it yourself**
+
+14. [[languages/02-go/14-capstone-1-the-spec-and-the-parser|Capstone 1: The Spec and the Parser]] — **[Intermediate]** — the `logwatch-go` spec written first, a CLF parser and one-pass aggregator, sample totals predicted before running
+15. [[languages/02-go/15-capstone-2-concurrency-tests-and-atomic-reports|Capstone 2: Concurrency, Tests and Atomic Reports]] — **[Intermediate → Advanced]** — bounded worker-pool fetching against a local stub, a deterministic render, an atomic report, and the full test suite including a race run
+16. [[languages/02-go/16-capstone-3-benchmarks-and-shipping|Capstone 3: Benchmarks and Shipping]] — **[Intermediate → Advanced]** — the stated-workload scan-vs-map benchmark pair, the representation swap behind unchanged tests, and shipping from a clean copy
+
+**Interview bank:** [[languages/02-go/interview/index|Go — Interview Prep]] — 32 questions in three files (language & errors; concurrency & runtime; stdlib, testing & modules), every code block run on `go1.26.10-X:nodwarf5`.
+
 ## Where the frameworks are
 
 Following [[languages/index|the vault rule]] — `languages/` teaches the language, `backend/frameworks/` teaches the frameworks:
@@ -77,4 +85,5 @@ The standard library source is famously readable and is the best available Go st
 - [[languages/index|Languages]] — the language/framework split rule
 - [[backend/01-foundations/06-runtime-and-concurrency-models-1/index|Runtime & Concurrency Models]] — goroutines among the alternatives
 - [[languages/01-java/index|Java]] — the other language course here, and a useful contrast on nearly every decision
+- [[languages/02-go/interview/index|Go Interview Prep]] — the question bank for this course
 - [[project-ideas|Project Ideas]] — where the first Go build should be logged
