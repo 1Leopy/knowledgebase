@@ -1,0 +1,49 @@
+<svg role="img" width="531pt" height="261pt"
+ viewBox="0.00 0.00 531.00 261.00" xmlns="http://www.w3.org/2000/svg">
+<title>The three data locations and their flow: calldata is read only transaction input and copying it to memory is the way to mutate it, a storage local points at persistent state so writes survive the call at storage prices, and memory locals alias each other but vanish when the call ends.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 242.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-242.74 513.35,-242.74 513.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M172.72,-224.74C172.72,-224.74 39.38,-224.74 39.38,-224.74 33.38,-224.74 27.38,-218.74 27.38,-212.74 27.38,-212.74 27.38,-186.16 27.38,-186.16 27.38,-180.16 33.38,-174.16 39.38,-174.16 39.38,-174.16 172.72,-174.16 172.72,-174.16 178.72,-174.16 184.72,-180.16 184.72,-186.16 184.72,-186.16 184.72,-212.74 184.72,-212.74 184.72,-218.74 178.72,-224.74 172.72,-224.74"/>
+<text xml:space="preserve" text-anchor="middle" x="106.05" y="-207.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALLDATA</text>
+<text xml:space="preserve" text-anchor="middle" x="106.05" y="-193.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">posted letter, read only</text>
+<text xml:space="preserve" text-anchor="middle" x="106.05" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">cheapest to read</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M200.1,-130.91C200.1,-130.91 12,-130.91 12,-130.91 6,-130.91 0,-124.91 0,-118.91 0,-118.91 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 200.1,-80.33 200.1,-80.33 206.1,-80.33 212.1,-86.33 212.1,-92.33 212.1,-92.33 212.1,-118.91 212.1,-118.91 212.1,-124.91 206.1,-130.91 200.1,-130.91"/>
+<text xml:space="preserve" text-anchor="middle" x="106.05" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEMORY</text>
+<text xml:space="preserve" text-anchor="middle" x="106.05" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">desk, wiped at call end</text>
+<text xml:space="preserve" text-anchor="middle" x="106.05" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">assignment from calldata copies</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M84.36,-173.8C81.15,-168.91 78.33,-163.6 76.55,-158.16 74.53,-151.97 75.3,-145.7 77.61,-139.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="80.07,-141.09 81.25,-132.7 75.09,-138.52 80.07,-141.09"/>
+<text xml:space="preserve" text-anchor="middle" x="90.8" y="-147.71" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;copy</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M106.85,-131.52C107.04,-139.98 107.16,-149.48 107.05,-158.16 107.02,-160.21 106.99,-162.31 106.95,-164.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="104.16,-164.17 106.79,-172.22 109.76,-164.28 104.16,-164.17"/>
+<text xml:space="preserve" text-anchor="middle" x="152.09" y="-147.71" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;cannot write back</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M348.48,-37.08C348.48,-37.08 123.62,-37.08 123.62,-37.08 117.62,-37.08 111.63,-31.08 111.63,-25.08 111.63,-25.08 111.63,-12 111.63,-12 111.63,-6 117.63,0 123.63,0 123.63,0 348.48,0 348.48,0 354.48,0 360.48,-6 360.48,-12 360.48,-12 360.48,-25.08 360.48,-25.08 360.48,-31.08 354.48,-37.08 348.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="236.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">OUTSIDE WORLD</text>
+<text xml:space="preserve" text-anchor="middle" x="236.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reads storage and logs, never memory</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M144,-79.78C161.94,-68.04 183.22,-54.11 200.8,-42.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="202.17,-45.06 207.33,-38.34 199.1,-40.38 202.17,-45.06"/>
+<text xml:space="preserve" text-anchor="middle" x="217.57" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;never directly</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M483.35,-130.91C483.35,-130.91 248.75,-130.91 248.75,-130.91 242.75,-130.91 236.75,-124.91 236.75,-118.91 236.75,-118.91 236.75,-92.33 236.75,-92.33 236.75,-86.33 242.75,-80.33 248.75,-80.33 248.75,-80.33 483.35,-80.33 483.35,-80.33 489.35,-80.33 495.35,-86.33 495.35,-92.33 495.35,-92.33 495.35,-118.91 495.35,-118.91 495.35,-124.91 489.35,-130.91 483.35,-130.91"/>
+<text xml:space="preserve" text-anchor="middle" x="366.05" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STORAGE</text>
+<text xml:space="preserve" text-anchor="middle" x="366.05" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">filing cabinet, persists</text>
+<text xml:space="preserve" text-anchor="middle" x="366.05" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a storage local points, writes go through</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M328.1,-79.78C310.16,-68.04 288.88,-54.11 271.3,-42.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="273,-40.38 264.77,-38.34 269.93,-45.06 273,-40.38"/>
+</g>
+</g>
+</svg>

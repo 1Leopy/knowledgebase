@@ -1,0 +1,51 @@
+<svg role="img" width="738pt" height="250pt"
+ viewBox="0.00 0.00 738.00 250.00" xmlns="http://www.w3.org/2000/svg">
+<title>Value types copy on assignment while reference types must name a location: numbers addresses booleans and bytes32 are stored by value, arrays strings structs and mappings live in storage memory or calldata, and that location decides whether assignment copies or points.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 232.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-232.49 719.85,-232.49 719.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M475.72,-214.49C475.72,-214.49 292.12,-214.49 292.12,-214.49 286.12,-214.49 280.12,-208.49 280.12,-202.49 280.12,-202.49 280.12,-175.91 280.12,-175.91 280.12,-169.91 286.12,-163.91 292.12,-163.91 292.12,-163.91 475.72,-163.91 475.72,-163.91 481.72,-163.91 487.72,-169.91 487.72,-175.91 487.72,-175.91 487.72,-202.49 487.72,-202.49 487.72,-208.49 481.72,-214.49 475.72,-214.49"/>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-197.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VALUE TYPES</text>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">uint256, address, bool, bytes32</text>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">assignment copies the value</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M489.97,-120.66C489.97,-120.66 277.87,-120.66 277.87,-120.66 271.87,-120.66 265.87,-114.66 265.87,-108.66 265.87,-108.66 265.87,-82.08 265.87,-82.08 265.87,-76.08 271.87,-70.08 277.87,-70.08 277.87,-70.08 489.97,-70.08 489.97,-70.08 495.97,-70.08 501.97,-76.08 501.97,-82.08 501.97,-82.08 501.97,-108.66 501.97,-108.66 501.97,-114.66 495.97,-120.66 489.97,-120.66"/>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-103.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REFERENCE TYPES</text>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">array, string, struct, mapping</text>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">assignment depends on the location</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M383.92,-163.59C383.92,-153.4 383.92,-141.41 383.92,-130.4"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="386.73,-130.56 383.93,-122.56 381.13,-130.56 386.73,-130.56"/>
+<text xml:space="preserve" text-anchor="middle" x="419.55" y="-137.46" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;different rules</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M233.85,-37.08C233.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 233.85,0 233.85,0 239.85,0 245.85,-6 245.85,-12 245.85,-12 245.85,-25.08 245.85,-25.08 245.85,-31.08 239.85,-37.08 233.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="122.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STORAGE</text>
+<text xml:space="preserve" text-anchor="middle" x="122.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a local name points at persistent state</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M297.02,-69.45C263.94,-59.97 226.65,-49.28 195.09,-40.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="196.26,-37.65 187.8,-38.14 194.72,-43.04 196.26,-37.65"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M484.72,-37.08C484.72,-37.08 283.12,-37.08 283.12,-37.08 277.12,-37.08 271.12,-31.08 271.12,-25.08 271.12,-25.08 271.12,-12 271.12,-12 271.12,-6 277.12,0 283.12,0 283.12,0 484.72,0 484.72,0 490.72,0 496.72,-6 496.72,-12 496.72,-12 496.72,-25.08 496.72,-25.08 496.72,-31.08 490.72,-37.08 484.72,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEMORY</text>
+<text xml:space="preserve" text-anchor="middle" x="383.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a local name is a call&#45;scoped copy</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M383.92,-69.45C383.92,-62.32 383.92,-54.5 383.92,-47.22"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="386.73,-47.24 383.93,-39.24 381.13,-47.24 386.73,-47.24"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M689.85,-37.08C689.85,-37.08 534,-37.08 534,-37.08 528,-37.08 522,-31.08 522,-25.08 522,-25.08 522,-12 522,-12 522,-6 528,0 534,0 534,0 689.85,0 689.85,0 695.85,0 701.85,-6 701.85,-12 701.85,-12 701.85,-25.08 701.85,-25.08 701.85,-31.08 695.85,-37.08 689.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="611.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CALLDATA</text>
+<text xml:space="preserve" text-anchor="middle" x="611.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">read only transaction input</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M459.85,-69.45C488.37,-60.09 520.48,-49.55 547.82,-40.58"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="548.36,-43.35 555.09,-38.19 546.61,-38.03 548.36,-43.35"/>
+</g>
+</g>
+</svg>

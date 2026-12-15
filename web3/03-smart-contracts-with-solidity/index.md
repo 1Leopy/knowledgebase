@@ -4,6 +4,8 @@
 
 **Read [[web3/04-smart-contract-security/index|section 04]] alongside this one, not after it.** The security material isn't an advanced topic here; it's part of learning the language.
 
+**Conversion status:** lessons 01–05 revised to the teaching standard Dec 2026 (MamaTill contract spine, asserted pictures, tagged quizzes with Done-whens; no Solidity compiler exists on the recording machine, so contracts are written-not-run and labelled as such — selectors, topics and storage costs are computed and asserted, never executed). Lessons 06–10 follow in batch 2.
+
 ## Reading order
 1. [[web3/03-smart-contracts-with-solidity/01-what-a-smart-contract-is|what-a-smart-contract-is]] — **[Beginner]** — immutable, public, permissionless, holding money; what contracts genuinely can't do; and why "code is law" was tested once and lost
 2. [[web3/03-smart-contracts-with-solidity/02-solidity-fundamentals|solidity-fundamentals]] — **[Intermediate]** — the language, assuming you can already program. Types, globals, errors, visibility, and the 0.8 arithmetic change that made SafeMath obsolete

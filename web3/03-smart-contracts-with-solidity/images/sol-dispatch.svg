@@ -1,0 +1,51 @@
+<svg role="img" width="626pt" height="223pt"
+ viewBox="0.00 0.00 626.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>Contract dispatch by four byte selector: an incoming call compares its first four bytes against each function selector and runs the match behind its modifiers, empty data goes to receive when present, and an unmatched call goes to fallback when present or reverts.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 607.98,-205.49 607.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M394.85,-187.49C394.85,-187.49 219.5,-187.49 219.5,-187.49 213.5,-187.49 207.5,-181.49 207.5,-175.49 207.5,-175.49 207.5,-162.41 207.5,-162.41 207.5,-156.41 213.5,-150.41 219.5,-150.41 219.5,-150.41 394.85,-150.41 394.85,-150.41 400.85,-150.41 406.85,-156.41 406.85,-162.41 406.85,-162.41 406.85,-175.49 406.85,-175.49 406.85,-181.49 400.85,-187.49 394.85,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="307.18" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">INCOMING CALL</text>
+<text xml:space="preserve" text-anchor="middle" x="307.18" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">selector bytes plus arguments</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M420.35,-117.41C420.35,-117.41 194,-117.41 194,-117.41 188,-117.41 182,-111.41 182,-105.41 182,-105.41 182,-92.33 182,-92.33 182,-86.33 188,-80.33 194,-80.33 194,-80.33 420.35,-80.33 420.35,-80.33 426.35,-80.33 432.35,-86.33 432.35,-92.33 432.35,-92.33 432.35,-105.41 432.35,-105.41 432.35,-111.41 426.35,-117.41 420.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="307.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SELECTOR MATCHES?</text>
+<text xml:space="preserve" text-anchor="middle" x="307.18" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">withdraw uint256 selector is 2e1a7d4d</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.18,-150.06C307.18,-143.08 307.18,-134.92 307.18,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="309.98,-127.39 307.18,-119.39 304.38,-127.39 309.98,-127.39"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M208.35,-37.08C208.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 208.35,0 208.35,0 214.35,0 220.35,-6 220.35,-12 220.35,-12 220.35,-25.08 220.35,-25.08 220.35,-31.08 214.35,-37.08 208.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MODIFIERS, THEN BODY</text>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">checks first, effects, then sending</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M261.48,-79.7C232.52,-68.19 194.9,-53.23 164.42,-41.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="165.49,-38.52 157.02,-38.17 163.42,-43.73 165.49,-38.52"/>
+<text xml:space="preserve" text-anchor="middle" x="231.72" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;yes</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M356.98,-37.08C356.98,-37.08 257.38,-37.08 257.38,-37.08 251.38,-37.08 245.38,-31.08 245.38,-25.08 245.38,-25.08 245.38,-12 245.38,-12 245.38,-6 251.38,0 257.38,0 257.38,0 356.98,0 356.98,0 362.98,0 368.98,-6 368.98,-12 368.98,-12 368.98,-25.08 368.98,-25.08 368.98,-31.08 362.98,-37.08 356.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="307.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">EMPTY DATA</text>
+<text xml:space="preserve" text-anchor="middle" x="307.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">receive if present</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.18,-79.7C307.18,-70.01 307.18,-57.89 307.18,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="309.98,-47.12 307.18,-39.12 304.38,-47.12 309.98,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="336.8" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;empty data</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M577.98,-37.08C577.98,-37.08 406.38,-37.08 406.38,-37.08 400.38,-37.08 394.38,-31.08 394.38,-25.08 394.38,-25.08 394.38,-12 394.38,-12 394.38,-6 400.38,0 406.38,0 406.38,0 577.98,0 577.98,0 583.98,0 589.98,-6 589.98,-12 589.98,-12 589.98,-25.08 589.98,-25.08 589.98,-31.08 583.98,-37.08 577.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="492.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NO MATCH</text>
+<text xml:space="preserve" text-anchor="middle" x="492.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fallback if present, else revert</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M350.08,-79.7C377.17,-68.23 412.31,-53.36 440.86,-41.26"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="441.83,-43.9 448.11,-38.2 439.65,-38.74 441.83,-43.9"/>
+<text xml:space="preserve" text-anchor="middle" x="419.75" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;no</text>
+</g>
+</g>
+</svg>
