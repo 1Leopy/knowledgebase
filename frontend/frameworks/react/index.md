@@ -11,6 +11,7 @@ React gives you components, state and hooks, and nothing else: no routing, no da
 This subject builds **one real web app** from the first lesson to the last, the React way: **Mama Put Web**, the customer site for the [[backend/frameworks/express/index|Mama Put API]]. Customers browse the menu, fill a cart, pay with Paystack, track their order live and chat with the rider; the kitchen gets a board of orders that updates itself. Then it is made accessible, fast, tested and deployed. [[frontend/frameworks/next/index|Next.js]] builds the same app in the same order, so the two compare lesson by lesson. Each stop below is one lesson; a stop marked *Coming soon* is still to write.
 
 ### Getting set up
+- [[frontend/frameworks/react/01-getting-set-up/000-introduction|000 — Introduction to React]]: what React is, why it exists, the route through this subject building Mama Put Web, and what to have ready before 001.
 - [[frontend/frameworks/react/01-getting-set-up/001-installing-and-setting-up-react|001 — Installing and Setting Up React]]: Node 24 LTS, an editor and the browser's developer tools, the `mama-put-web` project with React and TypeScript, and the Mama Put API running beside it, each with a check that it works. *Coming soon.*
 
 ### Part 1: the browser

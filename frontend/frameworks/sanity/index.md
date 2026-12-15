@@ -10,6 +10,7 @@ Sanity is the **implementation**; the framework-agnostic half — what a headles
 
 ## Lessons
 
+0. [[frontend/frameworks/sanity/00-introduction|00 — Introduction to Sanity]]: what Sanity is, why content is kept separate from presentation, the route through this subject, and what to have ready before 01.
 1. [[frontend/frameworks/sanity/01-installing-and-setting-up-sanity|01 — Installing and Setting Up Sanity]]: creating a project and a dataset, running the Studio locally, an API token kept out of the browser, and a first document fetched from a script. *Coming soon.*
 2. [[frontend/frameworks/sanity/02-the-sanity-model|02 — The Sanity Model]]: projects, datasets and the API version that's a date, schemas as JS, `useCdn` and when it must be `false`, singletons as convention, `required()` is a form check, not a constraint, the embedded Studio
 3. [[frontend/frameworks/sanity/03-groq|03 — GROQ]]: the three parts of every query, `->` as the entire join story, the projection is the optimisation, parameters vs. injection, conditional filters, `count()` and pagination

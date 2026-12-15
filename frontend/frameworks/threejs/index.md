@@ -8,6 +8,7 @@
 
 ## Lessons
 
+0. [[frontend/frameworks/threejs/00-introduction|00 — Introduction to Three.js]]: what Three.js is, why a scene-building library exists, the route through this subject, and what to have ready before 01.
 1. [[frontend/frameworks/threejs/01-installing-and-setting-up-threejs|01 — Installing and Setting Up Three.js]]: installing `three` in a Vite project, importing the add-ons, a dev server, and an empty scene that proves the renderer works. *Coming soon.*
 2. [[frontend/frameworks/threejs/02-intro|02 — Three.js: Intro]]: WebGL, the scene/camera/renderer trio, the right-handed coordinate system
 3. [[frontend/frameworks/threejs/03-geometries-materials-meshes|03 — Geometries, Materials, and Meshes]]: the Mesh = Geometry + Material split, PBR materials

@@ -8,6 +8,7 @@
 
 ## Lessons
 
+0. [[frontend/frameworks/framer-motion/00-introduction|00 — Introduction to Framer Motion]]: what Framer Motion is, why its declarative style fits React, the route through this subject, and what to have ready before 01.
 1. [[frontend/frameworks/framer-motion/01-installing-and-setting-up-motion|01 — Installing and Setting Up Motion]]: installing `motion` in a Vite and a Next.js project, the import paths after the rename, client components, and a first animation that proves it works. *Coming soon.*
 2. [[frontend/frameworks/framer-motion/02-intro|02 — Framer Motion (Motion): Intro]]: the `motion` component, the Motion rebrand, declarative vs. imperative
 3. [[frontend/frameworks/framer-motion/03-animate-props|03 — Animate Props: initial, animate, exit, transition]]: `initial`/`animate`/`exit`/`transition`, spring vs. tween

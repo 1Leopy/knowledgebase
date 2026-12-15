@@ -8,6 +8,7 @@
 
 ## Lessons
 
+0. [[frontend/frameworks/gsap/00-introduction|00 — Introduction to GSAP]]: what GSAP is, why timeline control exists, the route through this subject, and what to have ready before 01.
 1. [[frontend/frameworks/gsap/01-installing-and-setting-up-gsap|01 — Installing and Setting Up GSAP]]: installing GSAP and its free plugins in a Vite and a Next.js project, registering plugins once, and a first tween that proves it works. *Coming soon.*
 2. [[frontend/frameworks/gsap/02-intro|02 — GSAP: Intro]]: what GSAP is, `.to()`/`.from()`/`.fromTo()`/`.set()`, transform vs. layout properties
 3. [[frontend/frameworks/gsap/03-tweens-and-easing|03 — Tweens, Stagger, and Easing]]: repeat/yoyo, staggering multiple targets, the easing vocabulary

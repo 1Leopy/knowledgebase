@@ -6,6 +6,7 @@ The concepts — cascade, specificity, tokens, modern CSS — are in [[frontend/
 
 ## Lessons
 
+0. [[frontend/frameworks/css/00-introduction|00 — Introduction to CSS]]: what this styling subject is, why it exists beside the core styling concepts, the route through CSS Modules, Tailwind and Sass, and what to have ready before 01.
 1. [[frontend/frameworks/css/01-setting-up-styling|01 — Setting Up Styling]]: PostCSS, Tailwind v4 and Sass added to a Vite and a Next.js project, editor support, and a page that proves each one works. *Coming soon.*
 2. [[frontend/frameworks/css/02-css-modules|02 — CSS Modules]]: `.module.css` files, class names scoped by the build, composing classes, and why they are the plain default in Next.js. *Coming soon.*
 3. [[frontend/frameworks/css/03-tailwind|03 — Tailwind CSS]]: the utility-first argument and the honest objection, v4's move into CSS, `cn()`, and the dynamic-class-name bug that fails silently
