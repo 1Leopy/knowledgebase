@@ -523,7 +523,7 @@ You can count lag in seconds, walk a quorum up-count by up-count, count connecti
 
 - [[architecture/04-distributed-systems/index|Distributed Systems]] — the theory: consensus, CAP, consistency
 - [[databases/10-durability-and-recovery|Durability and Recovery]] — the WAL that replication ships
-- [[databases/mysql-reference|MySQL Reference]] — §18, replication setup concretely
+- [[databases/engines/mysql/07-replication-and-scaling|MySQL replication]] — the setup concretely (folded from the former reference's §18)
 - [[databases/index|Databases map]]
 
 ## About this lesson

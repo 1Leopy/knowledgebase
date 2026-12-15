@@ -51,7 +51,7 @@ These reference files are for looking things up, not reading through.
 
 - [[databases/sql-reference|SQL reference]]: how to write queries: joins, window functions, subqueries.
 - [[databases/database-design-reference|Database design reference]]: designing tables: keys, normalisation (organising data to avoid repetition), and common patterns.
-- [[databases/mysql-reference|MySQL reference]]: MySQL-specific setup and administration.
+- [[databases/engines/mysql/index|MySQL engine subject]]: MySQL-specific setup and administration, lesson by lesson.
 - [[databases/nosql-reference|NoSQL reference]]: databases that don't use tables: MongoDB, Redis, Cassandra, Neo4j and Elasticsearch.
 - [[databases/migrations-reference|Migrations reference]]: changing a database's structure safely over time.
 

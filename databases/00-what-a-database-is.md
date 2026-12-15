@@ -299,7 +299,7 @@ The wave ended not with a winner but with borrowing: every family took the best 
 |---|---|
 | **SQL syntax**, joins, window functions, CTEs | [[databases/sql-reference\|sql-reference]] (4,200 lines) |
 | **Schema design**, normalisation, keys, patterns | [[databases/database-design-reference\|database-design-reference]] |
-| **MySQL specifics**, admin, replication setup | [[databases/mysql-reference\|mysql-reference]] |
+| **MySQL specifics**, admin, replication setup | [[databases/engines/mysql/index\|MySQL engine subject]] |
 | **MongoDB, Redis, Cassandra, Neo4j, Elasticsearch** | [[databases/nosql-reference\|nosql-reference]] |
 
 ## How the rest of this course is laid out

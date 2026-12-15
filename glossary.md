@@ -39,11 +39,13 @@ everywhere at once.
 | **BFS** | breadth-first search |
 | **BIOS** | basic input/output system |
 | **BLAS** | basic linear algebra subprograms |
+| **BSON** | Binary JSON, MongoDB's binary document encoding |
 | **BST** | binary search tree |
 | **BVH** | bounding volume hierarchy |
 | **CAP** | consistency, availability and partition tolerance: under a network partition a distributed system must give up consistency or availability |
 | **CDN** | content delivery network |
 | **CI** | continuous integration |
+| **CL** | consistency level (Cassandra): how many replicas must respond for a read or write to succeed |
 | **CLI** | command-line interface |
 | **CMOS** | complementary metal-oxide-semiconductor |
 | **CMS** | content management system |
@@ -68,6 +70,7 @@ everywhere at once.
 | **DSP** | digital signal processing |
 | **DSU** | disjoint set union |
 | **DWARF** | the debugging data format that accompanies ELF binaries |
+| **DYNAMIC** | InnoDB's default row format, storing long column values partly off-page |
 | **ELF** | executable and linkable format |
 | **ETA** | estimated time of arrival: here, how many minutes until the rider reaches the kitchen |
 | **ETL** | extract, transform, load: move data out of a source, reshape it, and load it into a store |
@@ -90,6 +93,7 @@ everywhere at once.
 | **ICMP** | internet control message protocol |
 | **IDE** | integrated development environment |
 | **IIR** | infinite impulse response |
+| **INT** | integer numeric type, whole numbers within a stated range |
 | **IO** | input/output: reading, writing and moving data |
 | **IOPS** | input/output operations per second, how many reads or writes a disk sustains |
 | **IP** | internet protocol |
@@ -98,6 +102,8 @@ everywhere at once.
 | **JDBC** | Java Database Connectivity |
 | **JDK** | Java development kit |
 | **JIT** | just-in-time compilation |
+| **JMX** | Java Management Extensions, the JVM monitoring interface Cassandra exposes metrics over |
+| **JOSE** | JSON Object Signing and Encryption, the standards family behind JWT signing and checking |
 | **JPA** | Jakarta Persistence API, Java's standard interface for ORMs such as Hibernate |
 | **JSON** | JavaScript object notation |
 | **JVM** | Java virtual machine |
@@ -112,6 +118,7 @@ everywhere at once.
 | **LRU** | least recently used |
 | **LTI** | linear time-invariant |
 | **LTS** | long-term support, a release kept patched for years rather than months |
+| **LWT** | lightweight transaction (Cassandra): a Paxos-backed conditional write on a single row |
 | **LZ77** | Lempel-Ziv 1977, the sliding-window compression algorithm |
 | **MDN** | MDN Web Docs (originally Mozilla Developer Network), the standard free reference for HTML, CSS and JavaScript |
 | **ML** | machine learning |
