@@ -34,7 +34,7 @@ A network is drawn with just two kinds of thing. But what are they?
 
 A Bayesian network (BN) is a probabilistic graphical model for representing knowledge about an uncertain domain where each **node** corresponds to a random variable (which can be continuous or discrete), and each **edge** represents the conditional probability for the corresponding random variables.
 
-In plain words: a **node** is a circle, one variable, such as Cloudy or Rain. An **arc** is the arrow between two nodes. The notes also call it an **edge**; arc, edge and arrow all mean the same thing here.
+In plain words: a **node** is a circle, one variable, such as Cloudy or Rain. An **arc** is the arrow between two nodes. It's also called an **edge**; arc, edge and arrow all mean the same thing here.
 
 > **Note:** Arcs show a link between one node and its influence on another.
 

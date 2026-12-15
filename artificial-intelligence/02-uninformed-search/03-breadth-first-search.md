@@ -25,7 +25,7 @@ Back in the general search loop, the only question was "which node comes off the
 
 That one rule makes the search spread out level by level. It checks everything one step from the start, then everything two steps away, then three, like ripples spreading out from a stone dropped in water.
 
-Your notes put it this way: it starts from the root node, explores the neighbouring nodes first, then moves towards the next-level neighbours. You explore all the nodes at the same distance before moving to the next distance. And your notes' tip for remembering the name: the *breadth* of a rectangle is how wide it is, so breadth-first means going across, horizontally, before going down.
+Put simply: it starts from the root node, explores the neighbouring nodes first, then moves towards the next-level neighbours. You explore all the nodes at the same distance before moving to the next distance. A tip for remembering the name: the *breadth* of a rectangle is how wide it is, so breadth-first means going across, horizontally, before going down.
 
 ## Think of it like this
 <!-- bite: 7f201270-060f-4485-9d61-017b9bf4a44e -->
@@ -39,7 +39,7 @@ You're looking for your friend in a big compound. First you knock on every door 
 
 BFS keeps its frontier in a **FIFO queue**: first in, first out. New nodes join at the back; the next node to expand comes off the front. It's the queue at a bank: whoever arrived first is served first.
 
-Here's the tree from your class notes, with the order BFS visits each node:
+Here's an example tree, with the order BFS visits each node:
 
 ![A tree with root A, children B and C, and grandchildren D, E under B and F, G under C; breadth-first visits them in the order A 0, B 1, C 2, D 3, E 4, F 5, G 6, level by level.](../images/se-tree-bfs-order.svg)
 
@@ -48,7 +48,7 @@ Follow the queue. Start with `[A]`. Take A off the front and add its children: `
 ## Do the nodes on a level have to be connected?
 <!-- bite: df9d0c77-ca48-4a24-b5b1-2307d1075731 -->
 
-Your notes ask, about the dashed line drawn across the bottom level: "do these have to be connected?" No. There's no edge between E and F. The dashed line in the notes only shows the *order* BFS visits them, sweeping across the level. BFS moves from E to F because F is next in the queue, not because they're joined.
+A common question about the dashed line drawn across the bottom level: "do these have to be connected?" No. There's no edge between E and F. The dashed line only shows the *order* BFS visits them, sweeping across the level. BFS moves from E to F because F is next in the queue, not because they're joined.
 
 ## BFS on the map
 <!-- bite: 510e0296-ca73-4287-b2de-11d14041adcd -->
@@ -143,7 +143,7 @@ The space is the killer. With $b = 10$ and a goal at depth 6, the queue can hold
 ## Advantages and disadvantages
 <!-- bite: a2e29dd1-a0d6-4334-963f-cc1ba1de590c -->
 
-Your notes list these, and they're asked for directly.
+These are asked for directly.
 
 **Advantages:**
 
@@ -222,7 +222,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="aebd3f1a" -->
-   Give the two advantages and three disadvantages of BFS from your notes.
+   Give the two advantages and three disadvantages of BFS.
 
    <details><summary>Answer</summary>
 

@@ -74,7 +74,7 @@ There are multiple ways to select the best attribute at each node:
 
 When building a decision tree, the big question is: which attribute should we ask about first? Entropy and information gain help us answer this.
 
-In class, this part comes under **information theory**. All its decision tree calculations are in these lessons: the entropy and information gain formulas here, Play Tennis worked by hand in [[machine-learning/06-classical-ml/11-decision-trees-3|Decision Trees 3]] and [[machine-learning/06-classical-ml/12-decision-trees-4|4]], and entropy against Gini in [[machine-learning/06-classical-ml/15-decision-trees-7|Decision Trees 7]].
+This part belongs to **information theory**. All its decision tree calculations are in these lessons: the entropy and information gain formulas here, Play Tennis worked by hand in [[machine-learning/06-classical-ml/11-decision-trees-3|Decision Trees 3]] and [[machine-learning/06-classical-ml/12-decision-trees-4|4]], and entropy against Gini in [[machine-learning/06-classical-ml/15-decision-trees-7|Decision Trees 7]].
 
 ## Entropy
 <!-- bite: 6de61aa5-6eb6-445c-9ab4-fe80b75e7e66 -->

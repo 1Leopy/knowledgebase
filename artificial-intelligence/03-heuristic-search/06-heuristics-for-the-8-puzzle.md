@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 For maps, the heuristic was easy: straight-line distance. But most problems aren't maps. What's the "distance to the goal" for a sliding-tile puzzle?
 
-Your slides give two answers for the 8-puzzle: the number of misplaced tiles, or the sum of Manhattan distances. This lesson computes both, shows why both are safe to use with A\*, and measures how much better the second one is. Along the way you'll learn a general trick for inventing heuristics for any problem.
+The 8-puzzle has two standard answers: the number of misplaced tiles, or the sum of Manhattan distances. This lesson computes both, shows why both are safe to use with A\*, and measures how much better the second one is. Along the way you'll learn a general trick for inventing heuristics for any problem.
 
 ## Think of it like this
 <!-- bite: 3e1fc239-451f-4dff-a9c4-3408211fdd83 -->
@@ -94,7 +94,7 @@ A relaxed problem has *more* possible moves than the real one, so its solutions 
 ## Dominance
 <!-- bite: 9cdf10ce-a35a-4148-9dad-e55e07e6481c -->
 
-For every state, $h_2 \ge h_1$. A tile that's misplaced adds 1 to $h_1$ but at least 1 to $h_2$. When one admissible heuristic is always at least as large as another, we say it **dominates** the other. Your slides put it this way: if $h_2(n) \ge h_1(n)$ for all $n$, then $h_2$ dominates $h_1$, and better heuristics expand fewer nodes.
+For every state, $h_2 \ge h_1$. A tile that's misplaced adds 1 to $h_1$ but at least 1 to $h_2$. When one admissible heuristic is always at least as large as another, we say it **dominates** the other. Put simply: if $h_2(n) \ge h_1(n)$ for all $n$, then $h_2$ dominates $h_1$, and better heuristics expand fewer nodes.
 
 Why does bigger mean better? Remember from the last lesson that A\* expands every node with $f(n) < C^*$. A larger admissible $h$ makes $f$ larger, pushing more nodes above $C^*$, and those nodes are never expanded. As long as it stays admissible, a larger heuristic can only help.
 

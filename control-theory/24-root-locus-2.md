@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What testing points and departure angles are
 <!-- bite: e630b634-7776-409d-87f7-76fabf38fd86 -->
 
-The root locus lesson gave six rules. The course notes use nine steps; the extra ones are below: testing points by measuring vectors, the angle at which a branch leaves a complex pole, and finding the gain at a chosen point. Then a twist: the locus for positive feedback.
+The root locus lesson gave six rules. The full method has nine steps; the extra ones are below: testing points by measuring vectors, the angle at which a branch leaves a complex pole, and finding the gain at a chosen point. Then a twist: the locus for positive feedback.
 
 The nine steps, for reference: (1) poles, (2) zeros, (3) number of asymptotes $|n - m|$, (4) their angles, (5) their centroid, (6) real-axis segments, (7) departure and arrival angles, (8) breakaway and break-in points, (9) imaginary-axis crossings.
 
@@ -49,7 +49,7 @@ $$\sum \angle(s + z_i) - \sum \angle(s + p_j) = \pm180°(2k + 1)$$
 
 with every angle measured from the positive real axis.
 
-The course notes' example: is $s = -3 + 4j$ on the locus of $\dfrac{K(s + 1)}{s(s + 2)}$?
+An example: is $s = -3 + 4j$ on the locus of $\dfrac{K(s + 1)}{s(s + 2)}$?
 
 1. Zero at $-1$: vector $-2 + 4j$, angle 116.57°.
 2. Pole at 0: vector $-3 + 4j$, angle 126.87°.

@@ -36,7 +36,7 @@ Refer to Fig. 1 — a square with vertices $B(-1,1)$, $C(1,1)$, $A(-1,-1)$, $D(1
 
 ### Question 3 *(10 marks)*
 
-The inkjet technology is widely used in industry for marking and coding, and reposes on the emission of charged droplets at high velocity and high frequency. Give a detailed step-by-step account of the numerical modelling of the ink jet breakup process in COMSOL Multiphysics. → [[computer-graphics/38-comsol-ink-jet-breakup|note 38]] *(not in the lecture notes; taken from a published COMSOL paper)*
+The inkjet technology is widely used in industry for marking and coding, and reposes on the emission of charged droplets at high velocity and high frequency. Give a detailed step-by-step account of the numerical modelling of the ink jet breakup process in COMSOL Multiphysics. → [[computer-graphics/38-comsol-ink-jet-breakup|note 38]] *(taken from a published COMSOL paper)*
 
 ### Question 4 *(10 marks)*
 
@@ -62,7 +62,7 @@ Develop a program to implement Bresenham's line drawing algorithm. Ensure it use
 | 1(b) | Bresenham derivation, $m > 1$; table | 06 | **No** |
 | 1(c) | Cubic Bézier: position, velocity, control points, $t = \tfrac12$, first half | 17–18 | Yes (pp. 104–107) |
 | 2 | Transform a square with three matrices | 14 | Yes (ch. 3, pp. 10–16) |
-| 3 | Inkjet breakup in COMSOL | 33 | **No** — needs the lecturer's material |
+| 3 | Inkjet breakup in COMSOL | 33 | **No** — from a published COMSOL paper |
 | 4 | Transform a cone in 3D | 14 | Yes (§5.5, p. 27) |
 | 5 | Cohen–Sutherland: description and five lines | 10 | **No** |
 | 6 | Bresenham program, three use cases | 06 | **No** |
@@ -117,7 +117,7 @@ All in the line drawing notes, [[computer-graphics/03-line-drawing-and-antialias
 4. Describe how to clip a Bézier curve against a screen rectangle.
 5. Apply Cohen–Sutherland to $P_1(40,15)$–$P_2(75,45)$ and $P_3(70,20)$–$P_4(100,10)$ against the window $A(50,10)$, $B(80,10)$, $C(80,40)$, $D(50,40)$.
 
-**B-8.** The derivative of a Bézier curve: $B(t) = \sum_{i=0}^n P_iB_{n,i}(t)$, $B_{n,i}(t) = \frac{n!}{i!(n-i)!}t^i(1-t)^{n-i}$, $\frac{d}{dt}B_{n,i}(t) = n(B_{n-1,i-1}(t) - B_{n-1,i}(t))$, so $B'(t) = \sum_{i=0}^{n-1}B_{n-1,i}(t)\,n(P_{i+1} - P_i)$ — a degree-$(n-1)$ Bézier with control points $Q_i = n(P_{i+1} - P_i)$. *(Signs and ranges in the pasted original were garbled; this is the standard form — check against the slides.)* A particle starts at $(1,0,1)$ at $t = 0$ and arrives at $(5,2,4)$ at $t = 1$, with initial velocity $(6,0,0)$ and final velocity $(0,0,3)$, on a cubic Bézier. → [[computer-graphics/21-curves-3|note 21]]
+**B-8.** The derivative of a Bézier curve: $B(t) = \sum_{i=0}^n P_iB_{n,i}(t)$, $B_{n,i}(t) = \frac{n!}{i!(n-i)!}t^i(1-t)^{n-i}$, $\frac{d}{dt}B_{n,i}(t) = n(B_{n-1,i-1}(t) - B_{n-1,i}(t))$, so $B'(t) = \sum_{i=0}^{n-1}B_{n-1,i}(t)\,n(P_{i+1} - P_i)$ — a degree-$(n-1)$ Bézier with control points $Q_i = n(P_{i+1} - P_i)$. *(Signs and ranges in the pasted original were garbled; this is the standard form)* A particle starts at $(1,0,1)$ at $t = 0$ and arrives at $(5,2,4)$ at $t = 1$, with initial velocity $(6,0,0)$ and final velocity $(0,0,3)$, on a cubic Bézier. → [[computer-graphics/21-curves-3|note 21]]
 - (a) Give $P_0, P_1, P_2, P_3$.
 - (b) Find the position at $t = \tfrac12$ (the source read "t = 12").
 - (c) Express the first half $B_1(t) = B(t/2)$ as a cubic Bézier by its four control points.
@@ -147,10 +147,9 @@ All in the line drawing notes, [[computer-graphics/03-line-drawing-and-antialias
 5. **(b)** A quadratic Bézier $P(t) = (1-t)^2P_1 + 2t(1-t)P_2 + t^2P_3$, $0 \le t \le 1$. Describe an algorithm that draws it with straight lines only, to within tolerance $\sigma$. You may use (a) and assume a line-drawing routine. → [[computer-graphics/22-curves-4|note 22]]
 6. **(c)** Find a Bézier curve through $(0,5)$ with slope 2 and through $(6,1)$ with slope 3. Sketch it. → [[computer-graphics/21-curves-3|note 21]], worked (c)
 
-## Still to confirm with the lecturer
+## Still to confirm
 
 - Rows 2–5 of the "five areas of improvement in GUI operations" list ([[computer-graphics/01-introduction-to-computer-graphics|note 01]]) — written from slide titles only.
-- Whether there are COMSOL slides for Q3.
 - The figures and matrices flagged ⚠️ above.
 
 ## Before moving on

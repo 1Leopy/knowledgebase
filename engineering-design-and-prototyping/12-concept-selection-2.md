@@ -33,7 +33,7 @@ It focuses on understanding user needs and emotions, to predict how satisfied us
 4. Analyse the graph.
 5. Make informed decisions.
 
-The three categories are the heart of it, so let's take them one at a time, on the lecture's example: an app for booking appointments.
+The three categories are the heart of it, so let's take them one at a time, on an example: an app for booking appointments.
 
 ## The three kinds of user needs
 <!-- bite: cc425c4c-2dc4-4b3f-9c5a-afb148d04cfd -->

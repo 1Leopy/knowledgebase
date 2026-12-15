@@ -53,7 +53,7 @@ Ask a friend to walk beside you. If you stand still, they can stop exactly next 
 ## Test inputs
 <!-- bite: 25f55ea1-d6b2-478c-95fc-df840f6a54db -->
 
-Real inputs are messy, so systems are judged on simple **test signals** (chapter 7 of the course notes):
+Real inputs are messy, so systems are judged on simple **test signals**:
 
 1. **Step**, $r(t) = 1$, $R(s) = 1/s$: a sudden change of setpoint.
 2. **Ramp**, $r(t) = t$, $R(s) = 1/s^2$: a steadily moving target, like tracking a satellite.
@@ -165,7 +165,7 @@ One type-1 system, $G = 10/(s(s + 2))$, so $K_p = \infty$, $K_v = 10/2 = 5$ and 
 ## Worked: three inputs, one system
 <!-- bite: 01240129-5261-403d-9e8a-787d0a866680 -->
 
-The course notes' example 1: $G(s) = \dfrac{120(s + 2)}{(s + 3)(s + 4)}$, unity feedback. Find the error for inputs $5u(t)$, $5t\,u(t)$ and $5t^2u(t)$. Predict the type first.
+An example: $G(s) = \dfrac{120(s + 2)}{(s + 3)(s + 4)}$, unity feedback. Find the error for inputs $5u(t)$, $5t\,u(t)$ and $5t^2u(t)$. Predict the type first.
 
 No pole at the origin: type 0. So $K_p = \dfrac{120 \times 2}{3 \times 4} = 20$, $K_v = 0$, $K_a = 0$.
 

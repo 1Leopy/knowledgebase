@@ -31,7 +31,7 @@ The real SSG 535 (Introduction to Machine Learning) first-semester exam for 2025
 | 9 | Youth | Low | Yes | Fair | Yes |
 | 10 | Senior | Medium | Yes | Fair | Yes |
 
-*The table was rebuilt from the day lists in the worked solution, because the notes did not copy it out. Check it against the original paper if you have it.*
+*The table was rebuilt from the day lists in the worked solution, because the original table was not kept. Check it against the original paper if you have it.*
 
 <details><summary>Solution</summary>
 
@@ -257,7 +257,7 @@ $$
 
 <details><summary>Solution</summary>
 
-**A note before we start.** The question gives only the totals (how many are actually sick and how many were predicted sick). It does not say how many of the 40 predicted-sick patients were really sick. That number is the True Positives (TP), and we need it to fill the matrix. So I have **assumed TP = 25**. If your lecturer gave a different number in class, use that one. The method is exactly the same, only the numbers change. The general rules below show how everything follows from TP.
+**A note before we start.** The question gives only the totals (how many are actually sick and how many were predicted sick). It does not say how many of the 40 predicted-sick patients were really sick. That number is the True Positives (TP), and we need it to fill the matrix. So I have **assumed TP = 25**. The method is exactly the same, only the numbers change. The general rules below show how everything follows from TP.
 
 Predicted sick but actually healthy:
 

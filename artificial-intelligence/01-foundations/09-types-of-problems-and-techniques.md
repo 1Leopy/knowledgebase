@@ -38,7 +38,7 @@ Think of three ways to write. With a pencil and a huge sheet of paper, a bad sen
 
 **Ignorable problems** are problems where some solution steps can be skipped, ignored or disregarded without affecting the outcome.
 
-The classic example is **proving a theorem**. Suppose you're proving something and you prove a side fact that turns out not to help. You don't have to undo it. You just carry on, and the useless step sits there harmlessly. Your class notes give another: optimisation tasks where some variables have negligible impact, such as tuning a hyperparameter in a machine-learning model that barely changes the result.
+The classic example is **proving a theorem**. Suppose you're proving something and you prove a side fact that turns out not to help. You don't have to undo it. You just carry on, and the useless step sits there harmlessly. Here's another: optimisation tasks where some variables have negligible impact, such as tuning a hyperparameter in a machine-learning model that barely changes the result.
 
 **Characteristics:**
 
@@ -66,7 +66,7 @@ The classic example is the **8-puzzle** from the last lesson. Slide a tile the w
 
 **Irrecoverable problems** are problems where actions can't be reversed, so the agent has to plan carefully before it acts.
 
-The classic example is **chess**. Once a move is made and your opponent replies, you can't take it back. Your class notes give **autonomous vehicle navigation**: a wrong action at speed can have permanent consequences.
+The classic example is **chess**. Once a move is made and your opponent replies, you can't take it back. Another example is **autonomous vehicle navigation**: a wrong action at speed can have permanent consequences.
 
 **Characteristics:**
 
@@ -78,7 +78,7 @@ The classic example is **chess**. Once a move is made and your opponent replies,
 ## Are games recoverable?
 <!-- bite: c8b21381-87cc-4ea8-99ab-96de66cb3e4c -->
 
-One thing to watch. Your class notes give "decision making in game playing, where moves can be adjusted based on the opponent's actions" as a *recoverable* example. You can adjust your *next* move, but you can't undo the *last* one, so the standard classification puts games like chess under irrecoverable. Use chess as the irrecoverable example in the exam.
+One thing to watch. Some lists give "decision making in game playing, where moves can be adjusted based on the opponent's actions" as a *recoverable* example. You can adjust your *next* move, but you can't undo the *last* one, so the standard classification puts games like chess under irrecoverable. Use chess as the irrecoverable example in the exam.
 
 ## Seeing the three problem types
 <!-- bite: 332542b8-04fb-4960-9632-96fe32cd7f13 -->
@@ -90,7 +90,7 @@ The three types side by side, with the control each one needs:
 ## Techniques of problem solving, part 1
 <!-- bite: b177eb07-6d0f-4064-8b5f-ea01add0f54b -->
 
-Once you know what kind of problem you have, you pick a technique. Your class notes list five families. Here are the first two:
+Once you know what kind of problem you have, you pick a technique. There are five families. Here are the first two:
 
 1. **Search algorithms.** Look through the state space for a path to the goal.
    - **Uninformed search** explores without any knowledge of where the goal is. (Section 02.)
@@ -204,7 +204,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="28b75aff" -->
-   Your class notes list "games where moves can be adjusted based on the opponent's actions" as a recoverable problem. Explain why chess is normally classified as irrecoverable instead.
+   Some lists give "games where moves can be adjusted based on the opponent's actions" as a recoverable problem. Explain why chess is normally classified as irrecoverable instead.
 
    <details><summary>Answer</summary>
 

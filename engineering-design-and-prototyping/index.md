@@ -124,6 +124,6 @@ Once you've read the lessons, these are the points worth keeping. Each links to 
 ## About this course
 
 - **Size:** 36 lessons and a question bank.
-- **History:** written in November 2026 from the author's own SSG 532 study notes (lectures 1 to 4 and the handwritten term paper on the study desk). Extended the same month with ten lessons (05, 07, 16, 20, 24, 28, 29, 30, 32 and 33) so the subject covers the full official SSG 532 outline, and reordered so each topic leads into the next.
-- **Not in the lecture notes:** those ten lessons, plus lessons 06 (requirements), 15 (House of Quality), 21 to 23 (drawings and DFMA, materials, factor of safety), 25 to 27 (testing protocols, rapid prototyping, FMEA), 31 (manufacturing processes), 36 (design thinking) and parts of lessons 01, 02 and 09, were written from general engineering knowledge. Check them against any slides the lecturer gave.
+- **History:** written in November 2026 from the author's own SSG 532 study notes. Extended the same month with ten lessons (05, 07, 16, 20, 24, 28, 29, 30, 32 and 33) so the subject covers the full official SSG 532 outline, and reordered so each topic leads into the next.
+- **Not in the lecture notes:** those ten lessons, plus lessons 06 (requirements), 15 (House of Quality), 21 to 23 (drawings and DFMA, materials, factor of safety), 25 to 27 (testing protocols, rapid prototyping, FMEA), 31 (manufacturing processes), 36 (design thinking) and parts of lessons 01, 02 and 09, were written from general engineering knowledge. Check them against a textbook.
 - **Diagrams** come from `scripts/diagrams/engineering_design.py`, which also checks the worked totals and calculations in the lessons.

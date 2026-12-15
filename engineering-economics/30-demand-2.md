@@ -121,7 +121,7 @@ This is why the market facet of a project study (lesson 36) looks at the elastic
 ## Other elasticities
 <!-- bite: 429e208a-1fdd-40e4-b60c-7c7874fa9598 -->
 
-The handout only names these; the formulas are general knowledge.
+Here are their formulas.
 
 - **Income elasticity** $=$ % change in quantity demanded $\div$ % change in income. Positive for normal goods, negative for inferior goods.
 

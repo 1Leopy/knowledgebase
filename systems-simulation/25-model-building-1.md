@@ -13,14 +13,14 @@ You should have read [[systems-simulation/24-gpss-2|24 — GPSS/H 2]] and [[syst
 
 After this lesson you will be able to:
 
-1. list the lecturer's eight model-building steps and what each produces;
+1. list the eight model-building steps and what each produces;
 2. carry out step 1, problem analysis, as a sequence of questions;
 3. write good study questions for a system, starting with What, How, Why, Can, Does and Should.
 
 ## What model building is
 <!-- bite: bc9ad457-7345-490f-b12a-46bc70d9ffd7 -->
 
-**Model building** is the sequence of steps that turns a real problem into a model you can run and trust. Lessons 07 and 08 gave the twelve-step and ten-step versions of the whole study. The SSG 517 lecturer teaches this eight-step version, which is the same journey seen from the modeller's desk. Each step feeds the next, and you often go back a step when something doesn't fit.
+**Model building** is the sequence of steps that turns a real problem into a model you can run and trust. Lessons 07 and 08 gave the twelve-step and ten-step versions of the whole study. This lesson uses an eight-step version, which is the same journey seen from the modeller's desk. Each step feeds the next, and you often go back a step when something doesn't fit.
 
 This lesson covers the eight steps and goes deep on the first one, because exam case questions mostly test it.
 
@@ -63,7 +63,7 @@ Steps 4 and 5 get their own part (lessons 31–33), because they are where credi
 ## Step 1 in practice
 <!-- bite: 63582125-4b25-4a50-95c6-caeb6a40638e -->
 
-The class notes give this sequence for problem analysis:
+Problem analysis follows this sequence:
 
 1. Identify the system of interest, and decide the performance measures you care about.
 2. Generate likely questions, decide which one you want to answer, then define the problem.
@@ -150,7 +150,7 @@ One problem, three pictures, each earning its place by the question it answers.
 ## Worked example 4: writing good study questions
 <!-- bite: 166d9c56-3f80-47b4-bbfb-d48745a936b0 -->
 
-The lecturer's exercise: a job shop makes two products, A and B, on three machines, M1, M2 and M3, with different routes and processing times. Write six relevant questions.
+An exercise: a job shop makes two products, A and B, on three machines, M1, M2 and M3, with different routes and processing times. Write six relevant questions.
 
 A good set starts with **What, How, Why, Can, Does and Should**:
 
@@ -166,7 +166,7 @@ The six words push you from describing the system (What, How), through understan
 ## Seeing worked example 4
 <!-- bite: a9c897cf-8826-4256-90b5-cf3a4aefa3cb -->
 
-![The lecturer's six study questions for a job shop making products A and B on machines M1, M2 and M3, one per starting word: What is each machine utilisation, How long does a job spend in the system, Why do jobs queue at M2, Can different routing reduce delay, Does a breakdown block the others, and Should a machine be added.](images/ss-25-six-questions.svg)
+![Six study questions for a job shop making products A and B on machines M1, M2 and M3, one per starting word: What is each machine utilisation, How long does a job spend in the system, Why do jobs queue at M2, Can different routing reduce delay, Does a breakdown block the others, and Should a machine be added.](images/ss-25-six-questions.svg)
 
 ## Common pitfalls
 <!-- bite: b9d903ef-75e8-4805-8df3-55ceed50c76a -->
@@ -178,7 +178,7 @@ The six words push you from describing the system (What, How), through understan
 5. **One representation for every job.** Modes need a state chart and relations need an entity-relationship model; forcing flow diagrams onto both hides the structure (worked example 3).
 6. **Recommending without output analysis.** Step 8 advice must carry the step 7 evidence, or it is preference dressed as analysis.
 
-Steps 1 and 2 are easiest to understand on a real case. Next lesson works through the lecturer's production control problem: a packaging line with breakdowns, a warehouse and random customers.
+Steps 1 and 2 are easiest to understand on a real case. Next lesson works through a production control problem: a packaging line with breakdowns, a warehouse and random customers.
 
 ## Limits: eight steps, still a loop in practice
 <!-- bite: 6c303823-1b20-4b56-876d-efdde13655e8 -->
@@ -230,7 +230,7 @@ Try each one before you open the answer.
    </details>
 
 4. <!-- q: open id="bae7fcc4" -->
-   Why does the lecturer say to treat every model as a proposal until it is validated?
+   Why should you treat every model as a proposal until it is validated?
 
    <details><summary>Answer</summary>
 

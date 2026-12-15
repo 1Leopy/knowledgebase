@@ -56,7 +56,7 @@ Castings arrive at a drill every 15 ± 4.5 minutes, uniform. Drilling takes 13.5
         START      100          ; run until 100 have left
 ```
 
-**Correction:** the printed code in the handout says `GENERATE 10.0,2.5`, which matches neither the question (15 ± 4.5) nor the report. The model above uses the question's figures. The report's end time of 1,534.483 minutes is about 15.3 minutes per casting, consistent with 15 ± 4.5.
+**Watch out:** a commonly copied version of this code says `GENERATE 10.0,2.5`, which matches neither the question (15 ± 4.5) nor the report. The model above uses the question's figures. The report's end time of 1,534.483 minutes is about 15.3 minutes per casting, consistent with 15 ± 4.5.
 
 ## Seeing worked example 1
 <!-- bite: 21069bfa-bff8-44bf-ab2e-4c2e596e9017 -->
@@ -140,7 +140,7 @@ To find how long 200 calls take, run it with `START 200` and read the `END TIME`
 ## Common pitfalls
 <!-- bite: 42d750ed-5e47-499a-972d-42e611870516 -->
 
-1. **Leaving the handout's GENERATE 10.0,2.5.** Use the figures in the question.
+1. **Copying GENERATE 10.0,2.5 from an old example.** Use the figures in the question.
 2. **Expecting the utilisation to equal 0.9 exactly.** A run of 100 castings is one random sample.
 3. **Tabulating M1 too early.** It must come after the call ends to capture the whole time.
 4. **Forgetting the correction in the other direction.** `GENERATE 10.0,2.5` would give mean arrivals of $10$ against drilling of $13.5$ — an impossible, ever-growing queue; always re-check operands against the question.
@@ -270,7 +270,7 @@ Operands and expectations first, on each calculable one.
 
    <details><summary>Answer</summary>
 
-   No. Expected utilisation is $13.5/15 = 0.9$, and the drill run in the lesson reported $0.879$ — within sampling randomness of $100$ castings. A report of $0.45$ is half the expectation, far outside what $100$ random castings explain, so suspect the model instead: check the `GENERATE` operands (the handout's wrong $10.0,2.5$ line is exactly this trap), the `ADVANCE` time, and that `SEIZE`/`RELEASE` pair correctly.
+   No. Expected utilisation is $13.5/15 = 0.9$, and the drill run in the lesson reported $0.879$ — within sampling randomness of $100$ castings. A report of $0.45$ is half the expectation, far outside what $100$ random castings explain, so suspect the model instead: check the `GENERATE` operands (a copied $10.0,2.5$ line is exactly this trap), the `ADVANCE` time, and that `SEIZE`/`RELEASE` pair correctly.
 
    </details>
 

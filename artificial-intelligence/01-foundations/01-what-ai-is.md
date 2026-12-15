@@ -49,7 +49,7 @@ A one-sentence version for an exam: AI is the part of computer science concerned
 ## Many definitions, one idea
 <!-- bite: 71613da4-0db0-4e40-b0ef-aae2bead0244 -->
 
-Different books define AI differently. Here are some you'll meet in the course slides:
+Different books define AI differently. Here are some you'll meet:
 
 1. "The art of creating machines that perform functions that require intelligence when performed by people."
 2. "The study of how to make computers do things at which, at the moment, people are better."
@@ -102,7 +102,7 @@ A chess program that looks ahead at every possible move and picks the best one, 
 ## The areas of AI
 <!-- bite: d99cf8ce-4e5e-423d-a25d-95b17627b952 -->
 
-AI is a big field, and the course slides split it into these areas:
+AI is a big field, and it splits into these areas:
 
 1. **Search**, including game playing. This is the fundamental technique of AI: lay out the possible answers or actions as a space, then look through it.
 2. **Knowledge representation and reasoning.** Describing what you know about the world so a program can draw new conclusions from it.
@@ -174,7 +174,7 @@ Try each one before you open the answer.
    </details>
 
 4. <!-- q: exact id="a8494121" answer="search" accept="searching" -->
-   The course slides call one technique "the fundamental technique of AI", and it includes game playing. Which one?
+   One technique is called "the fundamental technique of AI", and it includes game playing. Which one?
 
    <details><summary>Answer</summary>
 

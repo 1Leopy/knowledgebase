@@ -14,14 +14,14 @@ Read [[artificial-intelligence/04-adversarial-search/01-games-as-search|Games as
 After this lesson you will be able to:
 
 1. explain the minimax idea, and where its name comes from;
-2. list the four steps of the minimax algorithm from your class notes;
+2. list the four steps of the minimax algorithm;
 3. back up minimax values by hand through a game tree, level by level;
 4. read MAX's best move and the game's value from the root.
 
 ## What minimax is
 <!-- bite: 33f0aba6-175e-4a00-a739-0796867ed683 -->
 
-Your notes define it: minimax is a decision rule used in artificial intelligence, particularly in game theory and computer games. It is designed to **minimise the possible loss in a worst-case scenario** (hence "min") and **maximise the potential gain** (hence "max"). When dealing with gains, it's called "maximin": maximise the minimum gain.
+Minimax is a decision rule used in artificial intelligence, particularly in game theory and computer games. It is designed to **minimise the possible loss in a worst-case scenario** (hence "min") and **maximise the potential gain** (hence "max"). When dealing with gains, it's called "maximin": maximise the minimum gain.
 
 In plain words: for each move you could make, ask "what's the worst my opponent can do to me after this?". Then pick the move whose worst case is the best. You're not hoping the opponent blunders; you're planning for them to play perfectly.
 
@@ -35,7 +35,7 @@ You and your sister are sharing out sweets. You get to pick one of two bags, and
 ## The four steps
 <!-- bite: 367673f2-d7ff-48d0-a888-0b6247ec4f47 -->
 
-Your notes give the algorithm as four steps, executed recursively until the optimal move is found:
+The algorithm has four steps, executed recursively until the optimal move is found:
 
 1. **Generate the game tree.** Build a tree of all possible moves from the current state.
 2. **Evaluate the terminal states.** Give every leaf its utility value: win, lose or draw, or a score.
@@ -47,16 +47,16 @@ Your notes give the algorithm as four steps, executed recursively until the opti
 ## A correction, and the minimax value
 <!-- bite: 03f6e135-e302-4841-a745-ee8388547612 -->
 
-One correction to the notes: step 4 in the notes says the *minimising* player chooses at the root. The root is MAX's turn, and MAX chooses the highest value, which is what the notes' own example does.
+Watch one detail: some versions of step 4 say the *minimising* player chooses at the root. The root is MAX's turn, and MAX chooses the highest value, which is what the example below does.
 
 The value a node gets in step 3 is its **minimax value**: the utility MAX gets from that position if both players play perfectly from there on.
 
-## Backing up the notes' tree, bottom level
+## Backing up the example tree, bottom level
 <!-- bite: c5d14bff-d981-4570-9bf7-b04901573458 -->
 
-Here's the tree from your notes. Leaves, left to right: 10, 9, 14, 18, 5, 4, 50, 30.
+Here's the example tree. Leaves, left to right: 10, 9, 14, 18, 5, 4, 50, 30.
 
-![The game tree from the class notes: a MAX root, two MIN nodes, four MAX nodes, and leaves 10, 9, 14, 18, 5, 4, 50, 30 from left to right, with the inner values still blank.](../images/gm-notes-tree.svg)
+![The example game tree: a MAX root, two MIN nodes, four MAX nodes, and leaves 10, 9, 14, 18, 5, 4, 50, 30 from left to right, with the inner values still blank.](../images/gm-notes-tree.svg)
 
 Start just above the leaves. These four nodes are MAX nodes, so each takes the **larger** of its two leaves:
 
@@ -65,7 +65,7 @@ Start just above the leaves. These four nodes are MAX nodes, so each takes the *
 3. Over 5 and 4: max is **5**.
 4. Over 50 and 30: max is **50**.
 
-## Backing up the notes' tree, upper levels
+## Backing up the example tree, upper levels
 <!-- bite: 24b51e00-a4ff-43d7-87ec-f09fd738ca45 -->
 
 Next level up: two MIN nodes. Each takes the **smaller** of its two children.
@@ -101,7 +101,7 @@ And notice that the 18 on the left side is never reached either. MIN, on the lef
 
 - **Taking max at every level.** Alternate: max at MAX levels, min at MIN levels. Check which level you're on before each step.
 - **Choosing the move toward the biggest leaf.** MAX can't reach a leaf just by wanting it; MIN gets a say. Choose by the backed-up values.
-- **Letting MIN choose at the root.** The root is always MAX's turn in these trees. (Your notes have a slip here.)
+- **Letting MIN choose at the root.** The root is always MAX's turn in these trees.
 
 ## Check your understanding
 <!-- bite: 6b232a2d-ba94-44e1-9a30-e7f2fbc3f8a1 -->
@@ -150,7 +150,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="7e0c7af9" -->
-   Your notes say minimax minimises the possible loss in a worst-case scenario. Using the notes' tree (root value 10, right branch containing the leaf 50), explain what this means.
+   Minimax minimises the possible loss in a worst-case scenario. Using the example tree (root value 10, right branch containing the leaf 50), explain what this means.
 
    <details><summary>Answer</summary>
 
@@ -163,7 +163,7 @@ Try each one before you open the answer.
 
 You're done when you can list the four steps, back up values through any small tree level by level, and read off MAX's best move and the game's value.
 
-Recap: minimax picks the move whose worst case is best, assuming a perfect opponent. Give the leaves their utilities, then back values up: max at MAX nodes, min at MIN nodes. At the root, MAX takes the move to the highest child. On the notes' tree the root is 10, and MAX goes left, even though the biggest leaf, 50, is on the right.
+Recap: minimax picks the move whose worst case is best, assuming a perfect opponent. Give the leaves their utilities, then back values up: max at MAX nodes, min at MIN nodes. At the root, MAX takes the move to the highest child. On the example tree the root is 10, and MAX goes left, even though the biggest leaf, 50, is on the right.
 
 **Next:** [[artificial-intelligence/04-adversarial-search/03-nim|Nim]] uses minimax to solve a whole small game from start to finish, a question straight from the past papers.
 

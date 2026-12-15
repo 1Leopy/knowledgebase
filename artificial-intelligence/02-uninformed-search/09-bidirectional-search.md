@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What bidirectional search is
 <!-- bite: 6db47ebd-76c9-4791-902c-0f2da992380d -->
 
-Your notes describe it like this: instead of searching from the start all the way to the goal, one search starts at the start node and moves forward, while another starts at the goal node and moves backward, and they meet in the middle. Then your notes say "Explain more!", so that's what this lesson does.
+Here's the idea: instead of searching from the start all the way to the goal, one search starts at the start node and moves forward, while another starts at the goal node and moves backward, and they meet in the middle.
 
 It joins the two directions from lesson 1. The forward half is data-driven search, from the start. The backward half is goal-driven search, from the goal. Run them together, and each only has to cover half the distance.
 
@@ -81,7 +81,7 @@ Join the halves. Forward: Lagos → Benin → Lokoja. Backward: Lokoja → Abuja
 ## When bidirectional search works
 <!-- bite: 412f616d-ac34-4d5d-8f86-c538cfc22bc6 -->
 
-The speed-up is huge, but it comes with two conditions. Your slides name them both:
+The speed-up is huge, but it comes with two conditions. Here they are:
 
 1. **There must be a clear goal state.** The backward search has to start somewhere. "Get to Abuja" works. "Get to any city with an airport" or "checkmate the opponent" doesn't give you one state to start from, so bidirectional search doesn't fit.
 2. **Actions must be reversible**, or at least you must be able to work out predecessors. The backward search asks "which states lead *to* this one?". On a road map with two-way roads, that's easy: the cities that lead to Lokoja are its neighbours. In a problem with one-way actions, working backwards can be hard or impossible.

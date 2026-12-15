@@ -27,7 +27,7 @@ At the end of the last lesson we had equations like M d²x/dt² + f dx/dt + Kx =
 ## The definition
 <!-- bite: cced6b0b-612c-4adc-addc-73a72b7de35f -->
 
-The notes' definition, for a **linear time-invariant (LTI)** system with input r(t) and output c(t):
+The definition, for a **linear time-invariant (LTI)** system with input r(t) and output c(t):
 
 $$G(s) = \frac{C(s)}{R(s)}\quad\text{(with zero initial conditions)}$$
 
@@ -71,7 +71,7 @@ Factor out X(s), then divide:
 
 $$F(s) = (Ms^2 + fs + K)X(s) \qquad\Longrightarrow\qquad \frac{X(s)}{F(s)} = \frac{1}{Ms^2 + fs + K}$$
 
-That fraction is the transfer function. It is the notes' Example 1 answer, and it appears in nearly every exam. Notice that F(s) has disappeared from the right-hand side: the fraction describes the system, whatever the force.
+That fraction is the transfer function. It's a classic worked answer, and it appears in nearly every exam. Notice that F(s) has disappeared from the right-hand side: the fraction describes the system, whatever the force.
 
 
 ## Seeing the running example as a box
@@ -112,7 +112,7 @@ Give the system one sharp tap, the impulse $\delta(t)$, and watch what comes out
 ## Worked example: tapping a mass on a spring
 <!-- bite: b1a370f5-ba19-48ef-9284-d5dbb3c37b89 -->
 
-From the notes' home exercises: a mass M on a spring K, at rest, is given a unit impulse force δ(t). Find the motion.
+Some practice exercises: a mass M on a spring K, at rest, is given a unit impulse force δ(t). Find the motion.
 
 The equation is M d²x/dt² + Kx = δ(t). Transforming, (Ms² + K)X(s) = 1, so
 
@@ -147,7 +147,7 @@ The highest power of s in the denominator, n, is the **order** of the system. Th
 ## Proper, improper and the characteristic equation
 <!-- bite: ff2d4a31-5ed8-476d-be40-67c6c83972cd -->
 
-The notes classify a transfer function by comparing the denominator's degree n with the numerator's degree m:
+A transfer function is classified by comparing the denominator's degree n with the numerator's degree m:
 
 1. **Strictly proper**: n > m. Example: 1/(Ms² + fs + K). Real physical systems are almost always this.
 2. **Proper**: m = n. Example: (s + 2)/(s + 5).
@@ -204,7 +204,7 @@ With two inputs and two outputs there are four paths, one for each input–outpu
 ## The procedure for deriving a transfer function
 <!-- bite: 87fd890d-35ae-4ce4-a8a6-d81fdd17e472 -->
 
-The lecture slides give nine steps. Follow them in order every time:
+There are nine steps. Follow them in order every time:
 
 1. **Define the system** — its elements and how they connect.
 2. **State the assumptions** — linear elements, zero initial conditions, gravity balanced.

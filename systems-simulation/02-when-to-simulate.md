@@ -61,7 +61,7 @@ A memory hook: **E**very **R**eal **C**hange **T**akes **D**ays, **I**s **I**rre
 ## The advantages of simulation
 <!-- bite: 282c9228-5d49-4975-b337-998e42f3505e -->
 
-The lecture lists 18 advantages. Grouped into four, they are easier to recall.
+There are 18 advantages. Grouped into four, they are easier to recall.
 
 1. **Cheap, safe testing of decisions.** You check a decision artificially without committing resources. The real system isn't disturbed, a study costs far less than changing the real system, and design cycles get shorter.
 2. **Flexibility.** The same model can be reused, its rules are easy to change, you can try special cases while it runs, it needs fewer simplifications than a formula, and you can compress or stretch time (a year in seconds, or a millisecond in slow motion).

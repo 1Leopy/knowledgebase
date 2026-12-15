@@ -54,7 +54,7 @@ That last part is the key. You don't ask "how good is this bag out of 10?" You a
 
 The reference design scores 0 everywhere, because it's the same as itself. It's usually the current product or the most obvious concept.
 
-## Lecture example: a new student backpack
+## Example: a new student backpack
 <!-- bite: f0c0735b-ac32-41c3-ad48-87d9ef2db382 -->
 
 Here are three backpack concepts compared with a reference backpack. The weighted total is weight × score, added up.
@@ -85,7 +85,7 @@ Total: 0 + 1 + 1 + 0 + 0 + 0.5 = **2.5**.
 
 Now the roll-top: 2(+1) + 1(−1) + 1(−1) + 1(0) + 0.5(−1) + 0.5(+1) = 2 − 1 − 1 + 0 − 0.5 + 0.5 = **0**. It's better on comfort, which has the biggest weight, but loses on almost everything else.
 
-The padded backpack and the convertible bag come out ahead of the roll-top. The lecture says you may need more analysis or prototyping before the final decision.
+The padded backpack and the convertible bag come out ahead of the roll-top. You may need more analysis or prototyping before the final decision.
 
 ## Benefits and limits
 <!-- bite: a11bba4d-03e8-4d8d-aa8b-483278ad3e72 -->

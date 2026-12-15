@@ -25,7 +25,7 @@ Every method so far has searched for a **path**: the sequence of roads from Lago
 
 Think of an exam timetable. Nobody cares about the order in which you shuffled exams around to build it. They care whether the final timetable has clashes. Or placing eight queens on a chessboard so none attacks another: only the final board matters.
 
-Your slides call these problems where only the final state matters, not the path to it. For them, we don't need a frontier or a search tree. We can keep just *one* state, and keep improving it. That's **local search**. It uses almost no memory and works on enormous problems, but it gives up the guarantee of finding the best answer.
+These are problems where only the final state matters, not the path to it. For them, we don't need a frontier or a search tree. We can keep just *one* state, and keep improving it. That's **local search**. It uses almost no memory and works on enormous problems, but it gives up the guarantee of finding the best answer.
 
 ## Think of it like this
 <!-- bite: b9214d62-c60d-4bce-ba06-fa51b6582a50 -->
@@ -42,7 +42,7 @@ To use hill climbing you need two things:
 1. **An objective function**: a number to maximise for each state, such as "how good is this timetable?". (If you'd rather minimise something, like the number of clashes, just climb on its negative.)
 2. **Neighbours**: the states you can reach from the current one with one small change, such as moving one exam to a different slot.
 
-Then the algorithm, which your slides describe as "move to the best neighbouring state until none is better":
+Then the algorithm, described as "move to the best neighbouring state until none is better":
 
 ```
 current ← a starting state
@@ -77,7 +77,7 @@ Same algorithm, three very different answers. Where you start decides where you 
 ## The three traps
 <!-- bite: bce50b25-bfc3-45cb-b84b-af530a61dfc9 -->
 
-Those last two climbs show two of hill climbing's three classic traps. Your slides name all three:
+Those last two climbs show two of hill climbing's three classic traps. Here are all three:
 
 1. **Local maximum.** A peak that's higher than all its neighbours but lower than the highest peak, the **global maximum**. State 2 is a local maximum. Hill climbing stops there because every step is downhill, even though higher ground exists elsewhere.
 2. **Plateau.** A flat area where neighbours all have the same value. States 4 to 6 form a plateau. With no uphill direction, hill climbing has nothing to choose, and stops.
@@ -100,7 +100,7 @@ There are standard fixes:
 3. **Time:** usually very fast; each step only looks at the current state's neighbours.
 4. **Space:** tiny, just the current state.
 
-Your slides sum it up: very fast and uses almost no memory, but it can get stuck on local maxima, plateaus and ridges. It's used for problems like the n-queens puzzle, timetabling and scheduling, circuit layout and the travelling salesman problem, where a good answer fast is worth more than the perfect answer slowly.
+In short: very fast and uses almost no memory, but it can get stuck on local maxima, plateaus and ridges. It's used for problems like the n-queens puzzle, timetabling and scheduling, circuit layout and the travelling salesman problem, where a good answer fast is worth more than the perfect answer slowly.
 
 ## Terms used in this lesson
 <!-- bite: 39212712-191c-4cf2-a03f-11d6b5c55e02 -->

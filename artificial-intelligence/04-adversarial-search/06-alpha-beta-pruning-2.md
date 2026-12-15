@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What this lesson covers
 <!-- bite: 2a5e16b9-fb74-4ef2-8d8f-d58e10aaeb44 -->
 
-In part 1, alpha-beta pruned 3 of the 8 leaves in your notes' tree. Was that luck? Partly. The amount alpha-beta prunes depends on *when* it meets the good moves. Meet them early, and the bounds tighten fast and cut off a lot. Meet them late, and it prunes almost nothing.
+In part 1, alpha-beta pruned 3 of the 8 leaves in the example tree. Was that luck? Partly. The amount alpha-beta prunes depends on *when* it meets the good moves. Meet them early, and the bounds tighten fast and cut off a lot. Meet them late, and it prunes almost nothing.
 
 This lesson shows that with one tree, examined in two different orders, and then works out how big the saving can get. It also finishes the subject's SSG 518 material.
 
@@ -123,7 +123,7 @@ call it as alphabeta(root, −∞, +∞, MAX)
 ## Minimax, alpha-beta and heuristics together
 <!-- bite: e766818e-702d-41f3-bfec-62f6d530a482 -->
 
-Your notes put minimax, alpha-beta and heuristic approaches to state-space search in one lecture title, and now you can see why they belong together. A real game program uses all three:
+Minimax, alpha-beta and heuristic approaches to state-space search are usually taught together, and now you can see why. A real game program uses all three:
 
 1. **Minimax** decides how to choose against a perfect opponent.
 2. **Alpha-beta** skips branches that can't matter, so the search goes deeper.

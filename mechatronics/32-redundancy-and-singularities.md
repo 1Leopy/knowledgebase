@@ -64,7 +64,7 @@ A 3-link planar arm placing its hand at a point has $d_r = 3 - 2 = 1$: one spare
 ## The six benefits of redundancy
 <!-- bite: 2fc5bf44-edc8-4467-adc2-0b4bbfba38e7 -->
 
-The notes list six:
+There are six:
 
 1. **Increased flexibility** — many ways to do the same task.
 2. **Obstacle avoidance** — swing the elbow round a pillar while the hand stays on the job.
@@ -86,7 +86,7 @@ A configuration is **singular** when the Jacobian loses rank:
 
 $$\det(J) = 0 \;\;\text{(square } J\text{)} \qquad\text{or}\qquad \det(JJ^{T}) = 0 \;\;\text{(any } J\text{)}$$
 
-What it means physically, from the notes:
+What it means physically:
 
 1. **Loss of a degree of freedom** — the hand cannot move in some direction, however the joints turn.
 2. **Infinite joint velocities** — the joint speeds needed are q̇ = J⁻¹ẋ, and as det(J) → 0, J⁻¹ blows up: a modest hand speed demands enormous joint speeds.
@@ -183,7 +183,7 @@ The "something useful" is a gradient step on the secondary objective:
 1. To **reduce** a cost C (stay near q₀), use z = −k∇C. For C = ‖q − q₀‖², the gradient is ∇C = 2(q − q₀), so the spare joints drift towards q₀.
 2. To **increase** a benefit, such as manipulability w, use z = +k∇w — climbing away from singular poses.
 
-The notes write the formula with $\nabla C$; the sign just depends on whether $C$ is something to shrink or to grow. With $d_r$ spare joints, the null space has $d_r$ dimensions — so a 6-joint arm with $d_r = 2$ can pursue two secondary objectives at once.
+The formula is often written with $\nabla C$; the sign just depends on whether $C$ is something to shrink or to grow. With $d_r$ spare joints, the null space has $d_r$ dimensions — so a 6-joint arm with $d_r = 2$ can pursue two secondary objectives at once.
 
 ## Worked example 3: projecting a joint motion into the null space
 <!-- bite: bc8c5cc3-9159-4ff6-80e5-396a0c759cec -->

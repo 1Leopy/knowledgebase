@@ -25,7 +25,7 @@ Your SSG 521 course teaches a project management tool called PMT. Whatever its e
 
 Everything it holds is something this subject has already built by hand.
 
-Your lecturer's lab manual governs the exact clicks in your version. What transfers between versions, and what the exam tests, is the sequence below and the reading of its outputs: enter the work, link it, let the tool schedule it, freeze a baseline, then track reality against that baseline.
+Your own version's manual governs the exact clicks. What transfers between versions, and what the exam tests, is the sequence below and the reading of its outputs: enter the work, link it, let the tool schedule it, freeze a baseline, then track reality against that baseline.
 
 ## Seeing the workflow in one line
 <!-- bite: f2e234f8-02f8-4a8d-94a0-56ade42d1261 -->

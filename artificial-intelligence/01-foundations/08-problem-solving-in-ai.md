@@ -67,7 +67,7 @@ Using that map, here are the five parts:
 4. **Goal test**: how to tell whether a state is a goal. *Am I in Abuja?*
 5. **Path cost**: a number that adds up the cost of the actions along a path. *The total distance in km.*
 
-Your class notes call the third part the "translation model". The standard name is **transition model**, because it describes how an action makes the state *transition* (change) to a new one.
+You may see the third part called the "translation model". The standard name is **transition model**, because it describes how an action makes the state *transition* (change) to a new one.
 
 ## The state space
 <!-- bite: 70aab2a3-010c-4353-bdcd-d6ecd0696281 -->
@@ -136,7 +136,7 @@ Its state space is huge: 9!/2 = 181,440 reachable arrangements. You couldn't dra
 
 1. **Initial state**: This is the state the agent starts in.
 2. **Action**: This is something the agent can do in a state, such as drive to a neighbouring city.
-3. **Transition model**: This is the description of which state each action leads to. Your class notes call it the "translation model".
+3. **Transition model**: This is the description of which state each action leads to. You may see it called the "translation model".
 4. **Successor**: This is a state you can reach from a given state with one action.
 5. **Goal test**: This is the check that tells whether a state is a goal.
 6. **Path cost**: This is the total cost of the actions along a path, such as total distance.

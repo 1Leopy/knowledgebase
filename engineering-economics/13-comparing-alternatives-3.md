@@ -59,7 +59,7 @@ The higher the rate you discount at, the smaller the PW. So PW falls as the rate
 
 **Formula.** Find the rate $i$ with $PW(i) = -500 + \frac{300}{(1+i)} + \frac{300}{(1+i)^2} + \frac{200}{(1+i)^3} = 0$, by trying rates until the returns' present worth equals the ₦500 invested.
 
-**Knowns (slides):** invest ₦500, receive ₦300 in year 1, ₦300 in year 2 and ₦200 in year 3. Desired return (MARR) $15\%$. **Want:** the trial rate where PW of returns $= 500$, i.e. the IRR $=?$
+**Knowns:** invest ₦500, receive ₦300 in year 1, ₦300 in year 2 and ₦200 in year 3. Desired return (MARR) $15\%$. **Want:** the trial rate where PW of returns $= 500$, i.e. the IRR $=?$
 
 ## Worked example 1 continued: the three trials
 <!-- bite: b6fe9632-9ca9-474c-bca8-2c0d262b9832 -->
@@ -72,12 +72,12 @@ The higher the rate you discount at, the smaller the PW. So PW falls as the rate
 
 IRR of 30% is above the 15% target, so accept. That's the point where the curve in the picture crosses zero.
 
-> **Correction:** the slide shows 272 + 247 + 156 = 669 for the 10% row, but the third term should be about 150 and the sum is 671. The IRR of 30% does not change. At 30% the sum is 499, which rounds to 500.
+> **Watch out:** for the 10% row the third term is about 150, not 156, so the sum is 671, not 669. The IRR of 30% does not change. At 30% the sum is 499, which rounds to 500.
 
 ## Worked example 2: closing in by linear interpolation
 <!-- bite: 21f0f5b4-c52e-4319-a143-8352666e0f0d -->
 
-The slide example lands exactly on a round number. Most don't. When one trial rate gives a positive PW and the next gives a negative PW, the IRR lies between them, and you estimate it by drawing a straight line between the two points:
+This example lands exactly on a round number. Most don't. When one trial rate gives a positive PW and the next gives a negative PW, the IRR lies between them, and you estimate it by drawing a straight line between the two points:
 
 $$IRR \approx i_1 + (i_2 - i_1)\frac{PW_1}{PW_1 - PW_2}$$
 
@@ -288,7 +288,7 @@ You can define IRR, find it by trial and interpolation, and use incremental IRR 
 ## About this lesson
 <!-- bite: 19bdd4b5-8e9e-4de8-b6bc-cdc73bc7c2ee -->
 
-**Level:** Beginner to intermediate. **Covers:** MARR, IRR and ERR, the IRR rule, and multiple sign changes, in four formula-first worked examples (trial and error on the slides' example with its correction, linear interpolation on the ₦1,000/₦400 case, a fresh interpolation bracketed at 15–17% pictured on its PW curve, and incremental IRR with PW bars), with pitfalls and limits bites and a worked-problems quiz.
+**Level:** Beginner to intermediate. **Covers:** MARR, IRR and ERR, the IRR rule, and multiple sign changes, in four formula-first worked examples (trial and error on a classic example, linear interpolation on the ₦1,000/₦400 case, a fresh interpolation bracketed at 15–17% pictured on its PW curve, and incremental IRR with PW bars), with pitfalls and limits bites and a worked-problems quiz.
 
 **Where it sits:** lesson 13 of 38, part 3 of 4 on comparing alternatives.
 

@@ -58,7 +58,7 @@ Take a shaft that goes into a bearing. The 3D model says it's 20 mm across. The 
 
 DFMA is designing a product so it is easy and cheap to make and to put together. Remember from lesson 17: manufacturing must be considered at the initial level, not after the design is finished.
 
-Sources word the principles differently, so check which four your lecturer used. A common set:
+Sources word the principles differently, so you may meet other versions of the four. A common set:
 
 1. Minimise the number of parts.
 2. Standardise parts and materials.

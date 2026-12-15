@@ -157,7 +157,7 @@ The law above changes **one** input. **Returns to scale** asks what happens when
 - **Increasing returns:** output rises by more than the proportion. Doubling inputs more than doubles output.
 - **Decreasing returns:** output rises by less than the proportion. Doubling inputs gives less than double output.
 
-On an isoquant map, constant returns means equal gaps between successive isoquants along a straight line from the origin. (Your handout explains the constant case in detail and states the other two briefly.)
+On an isoquant map, constant returns means equal gaps between successive isoquants along a straight line from the origin. (The constant case matters most; the other two are stated briefly.)
 
 Increasing returns to scale is the production side of the economies of scale you met in capacity factoring (lesson 20). Production sets cost, and cost sets what producers will supply. Supply is next.
 

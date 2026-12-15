@@ -57,7 +57,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[artificial-intelligence/02-uninformed-search/06-iterative-deepening-search#IDS in Python: what it prints|IDS in Python: what it prints]]
    - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#What uniform-cost search is|Uniform-cost search]] *(asked in past papers)*
    - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#The priority queue|The priority queue]]
-   - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#The graph from your notes|The graph from your notes]]
+   - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#The example graph|The example graph]]
    - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#The routes through the graph|The routes through the graph]]
    - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#Tracing UCS, steps 1 and 2|Tracing UCS, steps 1 and 2]]
    - [[artificial-intelligence/02-uninformed-search/07-uniform-cost-search-1#Tracing UCS, step 2: a cheaper way to C|Tracing UCS, step 2: a cheaper way to C]]
@@ -85,12 +85,12 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#What greedy best-first search is|Greedy best-first search]] *(asked in past papers)*
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Greedy search on the map|Greedy search on the map]]
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#The route greedy search returns|The route greedy search returns]]
-   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Greedy search on the slides' graph|Greedy search on the slides' graph]]
-   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Tracing greedy search on the slides' graph|Tracing greedy search on the slides' graph]]
+   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Greedy search on the example graph|Greedy search on the example graph]]
+   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Tracing greedy search on the example graph|Tracing greedy search on the example graph]]
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Loops and dead ends|Loops and dead ends]]
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#How good is greedy best-first search?|How good is greedy best-first search?]]
    - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#What A* is|A* search]]
-   - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#The slides' graph|The slides' graph]]
+   - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#The example graph|The example graph]]
    - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#Tracing A*, steps 1 and 2|Tracing A*, steps 1 and 2]]
    - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#Tracing A*, steps 3 and 4|Tracing A*, steps 3 and 4]]
    - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#The route A* returns|The route A* returns]]
@@ -116,12 +116,12 @@ Read the topics in order. Under each topic is every part you read, in the order 
 4. **[[artificial-intelligence/04-adversarial-search/02-minimax-1|The minimax algorithm]]**
    - [[artificial-intelligence/04-adversarial-search/01-games-as-search#MAX and MIN|MAX, MIN and the game tree]] *(asked in past papers)*
    - [[artificial-intelligence/04-adversarial-search/01-games-as-search#The game tree|The game tree]]
-   - [[artificial-intelligence/04-adversarial-search/01-games-as-search#Reading the notes' tree|Reading the notes' tree]]
+   - [[artificial-intelligence/04-adversarial-search/01-games-as-search#Reading the example tree|Reading the example tree]]
    - [[artificial-intelligence/04-adversarial-search/01-games-as-search#How big game trees get|How big game trees get]]
    - [[artificial-intelligence/04-adversarial-search/02-minimax-1#The four steps|The four steps of minimax]] *(asked in past papers)*
    - [[artificial-intelligence/04-adversarial-search/02-minimax-1#A correction, and the minimax value|A correction, and the minimax value]]
-   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the notes' tree, bottom level|Backing up the notes' tree, bottom level]]
-   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the notes' tree, upper levels|Backing up the notes' tree, upper levels]]
+   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the example tree, bottom level|Backing up the example tree, bottom level]]
+   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the example tree, upper levels|Backing up the example tree, upper levels]]
    - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Reading the answer|Reading the answer]]
    - [[artificial-intelligence/04-adversarial-search/03-nim#The game tree|Nim]] *(asked in past papers)*
    - [[artificial-intelligence/04-adversarial-search/03-nim#Giving the terminal states their utilities|Giving the terminal states their utilities]]

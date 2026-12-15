@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What solving with Laplace is
 <!-- bite: 54f4d19b-04bf-417f-9341-a25c407a75e9 -->
 
-Lesson State Space 2 wrote the solution with the matrix exponential, $x(t) = e^{At}x(0) + \int_0^te^{A(t-\tau)}Bu(\tau)\,d\tau$, and warned against computing $e^{At}$ from its series. For hand calculation on small systems there's a cleaner route, the one the course notes use: Laplace.
+Lesson State Space 2 wrote the solution with the matrix exponential, $x(t) = e^{At}x(0) + \int_0^te^{A(t-\tau)}Bu(\tau)\,d\tau$, and warned against computing $e^{At}$ from its series. For hand calculation on small systems there's a cleaner route: Laplace.
 
 ## Think of it like this
 <!-- bite: 82b1dc98-5aaf-439e-b2dc-c3eb0d64a9e5 -->
@@ -114,7 +114,7 @@ and with new states $z = P^{-1}x$ the system splits into $n$ separate first-orde
 
 For our $A$: $\lambda = -1$ has eigenvector $[1,\ -1]^T$ and $\lambda = -2$ has $[1,\ -2]^T$. So $P = \begin{bmatrix}1 & 1 \\ -1 & -2\end{bmatrix}$ and $P^{-1}AP = \begin{bmatrix}-1 & 0 \\ 0 & -2\end{bmatrix}$. In those coordinates, $\Phi$ is simply $\text{diag}(e^{-t}, e^{-2t})$.
 
-The course notes also go the other way: transforming a given $A$ into phase-variable form, with a transformation built from the controllability matrix of lesson 38. Both are the same idea: change coordinates, keep the eigenvalues.
+You can also go the other way: transforming a given $A$ into phase-variable form, with a transformation built from the controllability matrix of lesson 38. Both are the same idea: change coordinates, keep the eigenvalues.
 
 ## Seeing the modes
 <!-- bite: 4351ede3-bbb6-4781-bd5e-c55e0e74a43b -->

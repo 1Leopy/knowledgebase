@@ -43,7 +43,9 @@ Here is the fence and gate as a WBS. The whole project is at the top. The next l
 ## What each level of the tree does
 <!-- bite: ee5db258-44ea-4c09-8744-f73be057dd7c -->
 
-Each level of the fence's WBS has its own job.
+Each level of the fence's WBS has its own job. Count from the top: the whole project is Level 1.
+
+![The fence and gate work breakdown structure with its three levels labelled down the side: Level 1 is the whole project, one box; Level 2 is the major parts, Fence, Gate and Painting; Level 3 is the eight activities A to H under them](images/ps-wbs-levels.svg)
 
 Look at what each level does:
 
@@ -56,23 +58,23 @@ Every activity you later draw, estimate, crash or level starts its life as a box
 ## Two ways to split a work breakdown structure
 <!-- bite: 9eb20f33-8ab0-4399-900e-947b65cc0321 -->
 
-Slide language calls the first split under the whole project level 1, and the boxes under those level 2. The fence tree above numbers the same boxes one higher — its level 2 is slide level 1, and its level 3 is slide level 2 — so keep that offset in mind when the two namings sit side by side.
+The whole project stays at Level 1 either way. What changes is how Level 2, the first split, is chosen.
 
-1. **Deliverable-based** (the preferred and common way): the level-1 elements are summary deliverables, the major parts handed over. Each level-2 element is a unique deliverable required to produce its summary deliverable. On the fence: Fence holds $3$ children, Gate holds $2$ and Painting holds $3$, so $3 + 2 + 3 = 8$ level-2 elements and $1 + 3 + 8 = 12$ boxes in all.
-2. **Phase-based**: the level-1 elements are project phases, stretches of the work. Each level-2 element is a unique deliverable inside its phase.
+1. **Deliverable-based** (the preferred and common way): the Level 2 boxes are summary deliverables, the major parts handed over. Each Level 3 box is a unique deliverable required to produce its summary deliverable. On the fence: Fence holds $3$ children, Gate holds $2$ and Painting holds $3$, so $3 + 2 + 3 = 8$ Level 3 boxes and $1 + 3 + 8 = 12$ boxes in all.
+2. **Phase-based**: the Level 2 boxes are project phases, stretches of the work. Each Level 3 box is a unique deliverable inside its phase.
 
-Either way, every element below level 1 is a deliverable, and a dictionary entry is created for every element in every leg.
+Either way, every Level 3 box is a deliverable, and a dictionary entry is created for every element in every leg.
 
-![A deliverable-based work breakdown structure tree for the fence and gate project: one project box splits into three summary deliverables, Fence with three children, Gate with two children and Painting with three children, eight children in all and twelve boxes in total](images/ps-wbs-deliverable.svg)
+![A deliverable-based work breakdown structure tree for the fence and gate project: Level 1, one project box, splits into three Level 2 summary deliverables, Fence with three children, Gate with two children and Painting with three children, eight children in all and twelve boxes in total](images/ps-wbs-deliverable.svg)
 
 ## The same fence split by phase
 <!-- bite: 59665acb-fe68-4972-a4c7-68c84e89251a -->
 
 Grouping the same eight activities by phase gives Procurement with $3$ children (B Buy wood, C Buy gate, E Buy paint), Building with $3$ (A Dig holes, D Erect fence, F Erect gate) and Finishing with $2$ (G Paint fence, H Paint gate) — again $3 + 3 + 2 = 8$ children and $1 + 3 + 8 = 12$ boxes. No activity has been added or dropped; the first split has changed, from parts handed over to stretches of the work, so a branch total now totals a phase rather than a deliverable.
 
-Phase-based legs may repeat a short name across legs. The house example in the slides runs through five project phases, and Electrical sits under both Design and Procurement: two different pieces of work, each unique inside its own phase but sharing one short name across the tree. The codes in that figure start again in each leg, so the repeated Electrical boxes are told apart by their full code and leg, not by the name alone. Unique at level 2 means unique within its level-1 element, not unique across the whole tree. The fence activities carry no repeated name in either tree; the repetition belongs to the house figure.
+Phase-based legs may repeat a short name across legs. The house example runs through five project phases, and Electrical sits under both Design and Procurement: two different pieces of work, each unique inside its own phase but sharing one short name across the tree. The codes in that figure start again in each leg, so the repeated Electrical boxes are told apart by their full code and leg, not by the name alone. Unique at Level 3 means unique within its Level 2 box, not unique across the whole tree. The fence activities carry no repeated name in either tree; the repetition belongs to the house figure.
 
-![A phase-based work breakdown structure tree for the same fence and gate project: one project box splits into three phases, Procurement with three children, Building with three children and Finishing with two children, the same eight activities regrouped, eight children in all and twelve boxes in total](images/ps-wbs-phase.svg)
+![A phase-based work breakdown structure tree for the same fence and gate project: Level 1, one project box, splits into three Level 2 phases, Procurement with three children, Building with three children and Finishing with two children, the same eight activities regrouped, eight children in all and twelve boxes in total](images/ps-wbs-phase.svg)
 
 ## Terms used in the WBS
 <!-- bite: 0cd64f2f-a12c-425a-8d9d-2e34d7f0a2ff -->

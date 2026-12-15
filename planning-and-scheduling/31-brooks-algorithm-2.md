@@ -146,7 +146,7 @@ Type 1 is the binding resource at every single stop. That sentence — "F needs 
 ## The 2020/21 version
 <!-- bite: ddb5547e-a08a-4891-890d-e8e410b50eb9 -->
 
-The 2020/21 paper (Question 4) asks the same thing with w = 0.4 and limits of 10 and 12. Its marking scheme's table ends at 31.34 weeks; running the algorithm with the question's own figures gives 29.33 weeks. The scheme gives activity S a Type 1 need of 7 where the question says 0, which probably explains the gap. Use the lecturer's layout, and if your figure differs, say why. Either way the conclusion is the one the scheme wants: **limiting resources doesn't shorten a project; it usually lengthens it**, because activities have to wait for each other.
+The 2020/21 paper (Question 4) asks the same thing with w = 0.4 and limits of 10 and 12. Its marking scheme's table ends at 31.34 weeks; running the algorithm with the question's own figures gives 29.33 weeks. The scheme gives activity S a Type 1 need of 7 where the question says 0, which probably explains the gap. Use a clear layout, and if your figure differs, say why. Either way the conclusion is the one the scheme wants: **limiting resources doesn't shorten a project; it usually lengthens it**, because activities have to wait for each other.
 
 ## Worked example 2: a fresh two-resource run with a starved task
 <!-- bite: 2d0c8cd0-8b38-4d95-886e-88f06b36b463 -->

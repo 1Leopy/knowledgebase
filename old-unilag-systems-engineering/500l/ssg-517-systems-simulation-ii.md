@@ -55,7 +55,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/26-model-building-2#How the parts affect each other|How the parts affect each other]]
    - [[systems-simulation/26-model-building-2#Worked example 3: a service level from four demands|Worked examples]] (2): start at the first and work through all 2
    - [[systems-simulation/26-model-building-2#An assumption to defend|An assumption to defend]]
-   - [[systems-simulation/26-model-building-2#Limits: the table is a lecturer's case, not your factory|Limits: the table is a lecturer's case, not your factory]]
+   - [[systems-simulation/26-model-building-2#Limits: the table is a teaching case, not your factory|Limits: the table is a teaching case, not your factory]]
 6. **[[systems-simulation/27-input-analysis-1|Analysis of simulation input data]]**
    - [[systems-simulation/27-input-analysis-1#The four steps|The four steps of input analysis]] *(asked in past papers)*
    - [[systems-simulation/27-input-analysis-1#Look at the data first|Look at the data first]]

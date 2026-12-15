@@ -30,7 +30,7 @@ So design is where the solution is created, and prototyping is where we find out
 ## Where they sit: systems engineering
 <!-- bite: 86b19951-905a-4347-ae93-f9deb826e70d -->
 
-According to the lecture pdf, **systems engineering** is the discipline of designing, developing and managing complex systems that satisfy the needs of customers and stakeholders.
+**Systems engineering** is the discipline of designing, developing and managing complex systems that satisfy the needs of customers and stakeholders.
 
 Design and prototyping sit inside it, and they depend on each other: design creates the solution, prototyping tests it. A design you never test is a guess. A prototype with no design behind it is just a model of nothing in particular.
 

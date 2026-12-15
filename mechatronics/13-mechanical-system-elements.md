@@ -96,7 +96,7 @@ The spring's two ends, at $x_1$ and $x_2$, and the damper's two ends, at $v_1$ a
 ## The damper, f
 <!-- bite: e871917e-0892-4d6c-a2fa-b97bd2a0d51c -->
 
-The **damper**, also called friction, is the element that **dissipates** energy — it turns motion into heat and never gives it back. The notes name three kinds of friction: **viscous** friction, **Coulomb** friction and **stiction**. Only viscous friction is linear, so it is the one we model: the force is proportional to the difference in velocity between the two ends.
+The **damper**, also called friction, is the element that **dissipates** energy — it turns motion into heat and never gives it back. There are three kinds of friction: **viscous** friction, **Coulomb** friction and **stiction**. Only viscous friction is linear, so it is the one we model: the force is proportional to the difference in velocity between the two ends.
 
 $$F = f(v_1 - v_2) = f\left(\frac{dx_1}{dt} - \frac{dx_2}{dt}\right)$$
 
@@ -131,7 +131,7 @@ The **torsional spring** represents the compliance (springiness) of a rod or sha
 
 $$T = K(\theta_1 - \theta_2) = K\int_{-\infty}^{t}(\omega_1 - \omega_2)\,dt$$
 
-Units, from the notes: K in N·m/rad, T in N·m, θ in rad, ω in rad/s.
+Units: K in N·m/rad, T in N·m, θ in rad, ω in rad/s.
 
 ## The rotational damper, f
 <!-- bite: 19bf6d7b-3fd0-4781-8e1a-a0ba4d53b2ac -->
@@ -163,11 +163,11 @@ The rotational damper sits between $\omega_1$ and $\omega_2$, just as the transl
 ## The D operator: a shorthand
 <!-- bite: 348993fb-af83-454e-94c8-d5ea0f8ba0e7 -->
 
-Writing d/dt over and over gets heavy, so the notes use the **D operator**: D stands for "differentiate with respect to time", and 1/D for "integrate from the start time".
+Writing d/dt over and over gets heavy, so we use the **D operator**: D stands for "differentiate with respect to time", and 1/D for "integrate from the start time".
 
 $$D = \frac{d}{dt}, \qquad \frac{1}{D}(\cdot) = \int_{t_0}^{t}(\cdot)\,d\tau$$
 
-In D form the three elements become F = M·D²x, F = fDx and F = Kx. A whole equation shortens too: the notes' example d²x/dt² − 6 dx/dt + x = dr/dt − 1 is written D²x(t) − 6Dx(t) + x(t) = Dr(t) − 1, and dx/dt + x − ∫x dt + r = 0 becomes Dx(t) + x(t) − (1/D)x(t) + r(t) = 0.
+In D form the three elements become F = M·D²x, F = fDx and F = Kx. A whole equation shortens too: the example d²x/dt² − 6 dx/dt + x = dr/dt − 1 is written D²x(t) − 6Dx(t) + x(t) = Dr(t) − 1, and dx/dt + x − ∫x dt + r = 0 becomes Dx(t) + x(t) − (1/D)x(t) + r(t) = 0.
 
 This is not just neat writing. When we take the Laplace transform with zero initial conditions, D simply becomes s. That is how we will turn these equations into transfer functions.
 

@@ -13,7 +13,7 @@ You should have read [[systems-simulation/37-arena-3|37 — Arena 3]].
 
 After this lesson you will be able to:
 
-1. build the lecturer's airport security model with a DECIDE module;
+1. build an airport security model with a DECIDE module;
 2. model balking with a condition-based DECIDE and NQ;
 3. say what the Input Analyzer, Process Analyzer and OptQuest are for.
 
@@ -46,7 +46,7 @@ DECIDE modules are those two moments inside a model: a by‑chance split for the
 ## The airport security problem
 <!-- bite: 5f82a177-6ab5-4253-acfb-dd843a9d4d29 -->
 
-The lecturer's practice problem. Passengers arrive with exponential inter-arrival times, mean 2 minutes. The ID check takes TRIA(0.75, 1.5, 3) minutes. 93% of passengers pass; 7% are denied. Run 20 days and find: average time in system, longest time in system, maximum number waiting, and the proportion of time the officer is busy.
+A practice problem. Passengers arrive with exponential inter-arrival times, mean 2 minutes. The ID check takes TRIA(0.75, 1.5, 3) minutes. 93% of passengers pass; 7% are denied. Run 20 days and find: average time in system, longest time in system, maximum number waiting, and the proportion of time the officer is busy.
 
 ## The airport model in Arena
 <!-- bite: b751ef3f-15b4-45a0-8d99-8ae985bcfd1f -->

@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 Turning the gain moves the closed-loop poles only **along** the locus. If the specification needs a pole at a point B that isn't on the locus, no gain will do: at the right overshoot you can only get the settling time of point A, on the locus. The fix is to **reshape the locus** by adding a **compensator** $G_c(s)$, whose own poles and zeros bend the branches so they pass through B.
 
-Compensators come in three families (the course notes' list):
+Compensators come in three families:
 
 1. **Lead compensator**, a practical PD: improves the transient.
 2. **Lag compensator**, a practical PI: improves the steady-state error.
@@ -78,7 +78,7 @@ A lead with its zero at $-3$ and pole at $-12$, seen from a point above the axis
 ## Lead design worked: the setup
 <!-- bite: 9d1d06cb-0d19-4f2d-bc63-7b3ddfb09c16 -->
 
-The course notes' example 1: $G(s) = \dfrac{K}{s(s + 4)(s + 6)}$, unity feedback. Halve the settling time while keeping 30% overshoot.
+First example: $G(s) = \dfrac{K}{s(s + 4)(s + 6)}$, unity feedback. Halve the settling time while keeping 30% overshoot.
 
 1. 30% overshoot needs $\zeta = 0.358$. Along that line, the locus is crossed at $s = -1.006 + 2.627j$ ($\omega_n = 2.81$), with $K = 63.2$ (Root Locus 2). Settling time: $4/(0.358 \times 2.81) = 3.97$ s.
 2. Halving it needs $\zeta\omega_n$ doubled at the same $\zeta$: $\omega_n = 5.63$, so the target is $s_d = -2.014 + 5.255j$.
@@ -112,7 +112,7 @@ Right: the check the last step asked for, as step responses. Before: 28% over, s
 ## The bisector method
 <!-- bite: f9133ede-4627-443b-b066-568dcafe17f5 -->
 
-The zero at $-5$ above was a free choice, and any zero with a matching pole meets the angle condition. The course notes' example 2 uses the **bisector method** to choose: at the design point $P$, draw the line to the origin and the horizontal line through $P$; bisect the angle between them; then mark lines at $\pm\theta_c/2$ either side of the bisector. Where they hit the real axis are the zero and the pole. It gives the largest $z_c/p_c$ ratio (the gentlest compensator). In their example ($\zeta = 0.5$, $\omega_n = 3$), it put the zero at $-1.94$ and the pole at $-4.65$.
+The zero at $-5$ above was a free choice, and any zero with a matching pole meets the angle condition. A second example uses the **bisector method** to choose: at the design point $P$, draw the line to the origin and the horizontal line through $P$; bisect the angle between them; then mark lines at $\pm\theta_c/2$ either side of the bisector. Where they hit the real axis are the zero and the pole. It gives the largest $z_c/p_c$ ratio (the gentlest compensator). In their example ($\zeta = 0.5$, $\omega_n = 3$), it put the zero at $-1.94$ and the pole at $-4.65$.
 
 ## The lag compensator
 <!-- bite: 599b646c-effe-446c-ba77-e5e0619321d7 -->
@@ -131,7 +131,7 @@ This uses the numbers from the worked example below. The pair sits right next to
 ## Lag design worked
 <!-- bite: 66ae4d05-e8b5-412c-b668-e8967a0495b0 -->
 
-The course notes' second example 2: $G(s) = \dfrac{K}{s(s + 1)(s + 2)}$. At $\zeta = 0.491$ the dominant poles sit at $-0.331 \pm 0.586j$, with $K = 1.06$, so $K_v = 1.06/2 = 0.53$. The specification wants $K_v = 5$.
+A third example: $G(s) = \dfrac{K}{s(s + 1)(s + 2)}$. At $\zeta = 0.491$ the dominant poles sit at $-0.331 \pm 0.586j$, with $K = 1.06$, so $K_v = 1.06/2 = 0.53$. The specification wants $K_v = 5$.
 
 1. **Ratio**: $\beta = 5/0.53 = 9.43$.
 2. **Place the pair near the origin**: with $T = 18.9$, the zero is at $1/T = 0.053$ and the pole at $1/(\beta T) = 0.0056$.

@@ -117,7 +117,7 @@ Even with good techniques, estimates go wrong. The five usual causes:
 1. Ignoring inflation.
 2. Over-optimism bias.
 3. Poor data quality.
-4. **Scope creep:** the project quietly grows beyond what was planned and costed (your lecturer asked you to learn more about this).
+4. **Scope creep:** the project quietly grows beyond what was planned and costed.
 5. Technological uncertainty.
 
 Scope creep is worth a picture. A client asks for a 3-bedroom bungalow. Halfway through: "add a boys' quarters". Then "make the kitchen bigger", then "a small borehole sef". Each request is small, but none was in the estimate, and together they blow the budget.

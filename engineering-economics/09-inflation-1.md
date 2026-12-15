@@ -122,14 +122,14 @@ $$1 + i_{nominal} = (1 + i_{real})(1 + f)$$
 
 f is the inflation rate.
 
-**Example (lecture 3):** nominal 12%, inflation 4%. $1.12 = (1 + i_{\text{real}})(1.04)$, so $i_{\text{real}} = 1.12/1.04 - 1 = 0.0769$, which is **7.69%**.
+**Example:** nominal 12%, inflation 4%. $1.12 = (1 + i_{\text{real}})(1.04)$, so $i_{\text{real}} = 1.12/1.04 - 1 = 0.0769$, which is **7.69%**.
 
 ## Worked example 3: Fisher rearranged for the real rate
 <!-- bite: da786c67-9242-43c4-859c-d801353c6ed3 -->
 
 **Formula.** Start from $1 + i_{\text{nominal}} = (1 + i_{\text{real}})(1 + f)$ and rearrange for $i_{\text{real}}$: divide both sides by $(1+f)$, then subtract $1$: $i_{\text{real}} = \frac{1 + i_{\text{nominal}}}{1 + f} - 1$.
 
-**Knowns:** $i_{\text{nominal}} = 12\%$, $f = 4\%$ (lecture 3). **Want:** $i_{\text{real}} = ?$
+**Knowns:** $i_{\text{nominal}} = 12\%$, $f = 4\%$. **Want:** $i_{\text{real}} = ?$
 
 **Put in the values:** $i_{\text{real}} = \frac{1.12}{1.04} - 1 = 1.07692308 - 1 = \mathbf{0.0769}$, about $7.69\%$.
 

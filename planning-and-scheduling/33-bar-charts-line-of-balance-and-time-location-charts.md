@@ -24,7 +24,7 @@ After this lesson you will be able to:
 
 A network diagram is good for logic: who waits for whom. It is bad at answering "what's happening on Thursday?" You have to run the passes in your head. The site foreman wants a picture with time running across, so they can see at a glance what should be going on today.
 
-All three charts here put time on one axis. They differ in what goes on the other. Your course outline lists them, but your slides and past papers don't cover them, so this is general knowledge; check against your class notes.
+All three charts here put time on one axis. They differ in what goes on the other.
 
 ## Think of it like this
 <!-- bite: 94943e72-8bbc-4fe3-9503-88fbd60fbba8 -->

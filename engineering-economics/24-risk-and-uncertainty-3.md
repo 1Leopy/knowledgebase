@@ -72,7 +72,7 @@ For example, Raise price: $0.35 \times 25 + 0.5 \times 15 + 0.15 \times (-10) = 
 
 So which strategy wins under risk? Raise price has the highest expected return, but it also has the highest spread, and expected value ignores the manager's attitude to risk. A risk-averse manager might take No change: almost the same mean, much less spread.
 
-> **Correction:** your handout shows 9.5 and 9.86 for "No change". Those two numbers are wrong. The mean is 14.5 and the standard deviation is about 8.5. The other two rows are right.
+> **Watch out:** for "No change" the mean is 14.5 and the standard deviation is about 8.5. The other two rows are right.
 
 ## Worked example 2: Laplace under complete ignorance
 <!-- bite: 61aaae1c-5b27-440c-a063-b853e2e93495 -->
@@ -92,7 +92,7 @@ Now suppose the firm has no idea of the probabilities. Under complete ignorance 
 
 Raise and No change tie, so choose **No change** because its spread is smaller (σ 10.80 against 14.72, taking the three states as equally likely).
 
-> **Correction:** the handout simply says "No change is chosen". It is a tie on the average, and No change wins on lower spread.
+> **Watch out:** "No change is chosen" is only half the story. It is a tie on the average, and No change wins on lower spread.
 
 ![Laplace averages under complete ignorance, all states equally likely: Raise price and No change tie at 10 percent, Lower price averages 6.67 percent, and the tie is broken for No change by its smaller spread, 10.80 against 14.72](images/ee-24-laplace-bars.svg)
 
@@ -137,14 +137,14 @@ The best payoffs are 25 (expansion), 20 (stability) and 5 (contraction).
 
 Choose **No change**. Savage is neither too optimistic nor too pessimistic, so it suits long-term capital projects where you want a satisfactory return with moderate risk.
 
-> **Correction:** the handout gives Lower price a contraction regret of 10. It is 0, because the best payoff in contraction is 5 and Lower price earns 5. Its maximum regret is still 20, so No change is still the Savage choice.
+> **Watch out:** Lower price's contraction regret is 0, not 10, because the best payoff in contraction is 5 and Lower price earns 5. Its maximum regret is still 20, so No change is still the Savage choice.
 
 ## Worked example 5: Hurwicz, between the extremes
 <!-- bite: 9f683ef7-e2e5-4618-b8e4-03df1b13a8ab -->
 
-**Hurwicz** (general knowledge, the handout only names it) is a blend of the two extremes. Pick an optimism index α between 0 and 1 and score each strategy as α × best + (1 − α) × worst.
+**Hurwicz** is a blend of the two extremes. Pick an optimism index α between 0 and 1 and score each strategy as α × best + (1 − α) × worst.
 
-α = 1 is maximax and α = 0 is maximin. The handout notes that maximax and maximin are the two extreme cases of Hurwicz.
+α = 1 is maximax and α = 0 is maximin. So maximax and maximin are the two extreme cases of Hurwicz.
 
 ## Worked example 5 continued: scoring at α = 0.6
 <!-- bite: 2bd53cf1-8311-4a95-a3ff-5b779ae04249 -->
@@ -174,7 +174,7 @@ All these rules need probabilities or a full payoff table. There's a simpler tes
 ## Common pitfalls continued: rules misused
 <!-- bite: 609aa094-0221-4980-aea7-f5d67504804c -->
 
-4. **Building regret against the wrong column bests.** Regret is per *state*: best payoff in that column minus yours. The handout's Lower-price contraction regret correction (worked example 4) is exactly this slip.
+4. **Building regret against the wrong column bests.** Regret is per *state*: best payoff in that column minus yours. Worked example 4's Lower-price contraction regret shows how easy this slip is.
 5. **Treating the Hurwicz $\alpha$ as measured.** $\alpha = 0.6$ is a stated temperament, not data. Report the $\alpha$ with the answer, or the score looks objective.
 6. **Forgetting attitudes when rule and manager disagree.** A risk-averse board handed a maximax answer (worked example 3) will not fund it. Match the rule to the organisation, then compute.
 

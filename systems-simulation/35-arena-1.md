@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 **Arena** is commercial simulation software from Rockwell Automation. You build a model by dragging modules into a flowchart, and underneath it runs the **SIMAN** simulation language. You describe the life of an entity as it moves through the system, and Arena handles the clock, the event calendar and the statistics, the same jobs GPSS/H did in lessons 23 and 24.
 
-Arena is in the 2025/26 exam (the bank queue question), the lecturer's notes and the textbook, so these four lessons cover it fully. This one is the vocabulary: the screen, the modules and the functions.
+Arena is in the 2025/26 exam (the bank queue question) and the textbook, so these four lessons cover it fully. This one is the vocabulary: the screen, the modules and the functions.
 
 ## Think of it like this
 <!-- bite: 25439683-8843-46d1-9793-4a98a390f0d9 -->

@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 Remember the question from [[machine-learning/01-foundations-of-ml/04-types-of-learning-1|Types of Learning 1]]: **what does your data come with?** Supervised learning has every answer. Unsupervised learning has none. Real life is usually somewhere in between.
 
-Neither type in this lesson is in my class notes, but you'll hear both all the time. One of them is how chatbots like ChatGPT and Claude learned language. Let's start with the first: semi-supervised learning. But what is that?
+Neither type in this lesson is one of the three main types, but you'll hear both all the time. One of them is how chatbots like ChatGPT and Claude learned language. Let's start with the first: semi-supervised learning. But what is that?
 
 Semi-supervised learning is for when **a few** examples have answers and **many** don't. It uses the few to work out answers for the many.
 

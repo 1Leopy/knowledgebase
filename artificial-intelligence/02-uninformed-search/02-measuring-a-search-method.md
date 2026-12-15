@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 The next eight lessons give you six search methods. You'll want to know which one to use, and "it depends" isn't an answer you can write in an exam. So before meeting any of them, let's fix the questions we'll ask of every one.
 
-There are four, and they come straight from the course slides. Two are about the answer you get. Two are about what it costs you to get it.
+There are four. Two are about the answer you get. Two are about what it costs you to get it.
 
 ## Think of it like this
 <!-- bite: 7b254f95-9f20-426f-92b4-adedfd5334af -->
@@ -44,7 +44,7 @@ Space often matters more than time. You can wait longer for an answer, but if th
 ## The three numbers b, d and m
 <!-- bite: 7a0a6271-86c4-4b4f-8f27-57fed5674a04 -->
 
-Time and space depend on the shape of the search tree, and three numbers describe that shape. The course slides use these letters, and so does every table you'll see:
+Time and space depend on the shape of the search tree, and three numbers describe that shape. These letters are standard, and so does every table you'll see:
 
 1. **$b$, the branching factor**: the maximum number of children (successors) a node has. On our map, Ibadan has three neighbours, more than any other city, so $b = 3$.
 2. **$d$, the depth of the shallowest goal**: how many actions the closest goal is from the root. Abuja is 3 roads from Lagos at the fewest, so $d = 3$.
@@ -61,7 +61,7 @@ The root is 1 node. Level 1 has $b$ nodes. Each of those has $b$ children, so le
 
 $$b + b^2 + b^3 + \dots + b^d$$
 
-Try it with the small tree from your class notes, where $b = 2$ and $d = 2$: $2 + 4 = 6$ nodes below the root. Count them in the picture of that tree in the next lesson and you'll get 6.
+Try it with a small tree where $b = 2$ and $d = 2$: $2 + 4 = 6$ nodes below the root. Count them in the picture of that tree in the next lesson and you'll get 6.
 
 The last term, $b^d$, is bigger than all the others put together (almost), so we write the total as $O(b^d)$. The $O$ means "grows like": we only care about the term that dominates as the tree gets big.
 
@@ -74,7 +74,7 @@ $O(b^d)$ looks harmless until you put numbers in. Take $b = 10$, which is small 
 
 $$10 + 100 + 1{,}000 + 10{,}000 + 100{,}000 + 1{,}000{,}000 = 1{,}111{,}110$$
 
-Over a million. Every extra level multiplies the work by 10. At depth 12, it's over a trillion. This is called **exponential growth**, and it's the enemy of every search method. It's why your notes say uninformed search "may not be very efficient", and why section 03 is about cutting the tree down with heuristics.
+Over a million. Every extra level multiplies the work by 10. At depth 12, it's over a trillion. This is called **exponential growth**, and it's the enemy of every search method. It's why uninformed search may not be very efficient, and why section 03 is about cutting the tree down with heuristics.
 
 ## Reading a complexity
 <!-- bite: 2642fd79-8963-48ab-8b2d-6175597a299d -->

@@ -45,7 +45,7 @@ A **parallel manipulator** has multiple independent kinematic chains — called 
 ## Serial manipulators: strengths
 <!-- bite: 7d000497-3aed-4092-af4e-3edb2dea3d99 -->
 
-The notes list four advantages:
+There are four advantages:
 
 1. **Wide workspace.** A chain can reach far and around things, like your arm reaching behind a box.
 2. **Simpler control.** The kinematic and dynamic models are easier to write: each joint's effect simply adds to the ones before it.
@@ -108,7 +108,7 @@ In the worst case both errors push the same way: 0.010 + 0.004 = **0.014 m = 14 
 ## Parallel manipulators: strengths
 <!-- bite: 789370ab-3e61-463e-b91b-f5718f4e8746 -->
 
-Because several legs share the load and each leg is short, parallel manipulators have the opposite profile. The notes' advantages:
+Because several legs share the load and each leg is short, parallel manipulators have the opposite profile. Its advantages:
 
 1. **High stiffness and precision.** The legs brace each other, like a tripod, so there is little deflection.
 2. **High load-bearing capacity.** The load is shared across the legs.

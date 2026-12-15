@@ -14,7 +14,7 @@ Read [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search|G
 After this lesson you will be able to:
 
 1. state A\*'s evaluation function and say what each part means;
-2. trace A\* by hand on the slides' graph, computing $g$, $h$ and $f$ for every frontier node;
+2. trace A\* by hand on the example graph, computing $g$, $h$ and $f$ for every frontier node;
 3. compare A\*, greedy search and uniform-cost search on the same graph: route, cost and nodes expanded;
 4. list where A\* is used.
 
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 Greedy search looked only ahead, at $h$, and ignored what it had paid. Uniform-cost search looked only behind, at $g$, and had no idea where the goal was. Each one is blind on one side.
 
-A\* looks both ways. Your notes call it the "gold standard" of pathfinding: it combines the actual cost spent to reach a node with the estimated cost to the goal.
+A\* looks both ways. It's called the "gold standard" of pathfinding: it combines the actual cost spent to reach a node with the estimated cost to the goal.
 
 $$f(n) = g(n) + h(n)$$
 
@@ -47,12 +47,12 @@ You're choosing between two bus routes to a friend's house. Route one: you've al
 
 **Where the analogy stops working.** You'd know bus fares fairly well. A\* only has an *estimate* of the cost still to go. If that estimate is too high, A\* can be fooled into skipping the best route, and the next lesson shows exactly when that happens.
 
-## The slides' graph
+## The example graph
 <!-- bite: ca6135f4-ed3d-4d15-8468-a583373a251a -->
 
-Here's the graph from your course slides again. Step costs are on the edges, and $h$ is written in each node.
+Here's the example graph again. Step costs are on the edges, and $h$ is written in each node.
 
-![The A star example from the course slides: S to A costs 1, S to B 4, A to C 2, B to C 1, C to G 3, B to G 6; heuristics S 5, A 4, B 3, C 2, G 0.](../images/hs-slide-graph.svg)
+![The A star example graph: S to A costs 1, S to B 4, A to C 2, B to C 1, C to G 3, B to G 6; heuristics S 5, A 4, B 3, C 2, G 0.](../images/hs-slide-graph.svg)
 
 In the last lesson, greedy search went S → B → G for cost 10. Let's see what A\* does. Like uniform-cost search, A\* tests for the goal when a node comes *off* the frontier.
 
@@ -98,7 +98,7 @@ Follow the parents back: G ← C ← A ← S. The route is **S → A → C → G
 ## Three methods, one graph
 <!-- bite: 159c2e43-5456-4ebe-842d-6bc5bb279db6 -->
 
-Your slides put the three best-first methods side by side on this graph:
+Here are the three best-first methods side by side on this graph:
 
 | Method | Route | Cost | Nodes expanded |
 |---|---|---|---|
@@ -124,14 +124,14 @@ The heuristic told A\* that, from B, there is still at least 3 to go. So any rou
 ## Where A* is used
 <!-- bite: 21287817-5d11-49ec-af57-e72cf44a3d3f -->
 
-Your notes list four applications:
+It has four main applications:
 
 1. **Pathfinding in games**: moving characters around obstacles on a map.
 2. **Robotics**: planning a robot's path through a room or warehouse.
 3. **Bioinformatics**: aligning sequences of DNA, treated as a search for the cheapest alignment.
 4. **Logistics**: planning delivery routes.
 
-And the most familiar of all, from the slides: GPS and map apps use A\* and related methods to find the fastest or shortest route.
+And the most familiar of all: GPS and map apps use A\* and related methods to find the fastest or shortest route.
 
 ## Terms used in this lesson
 <!-- bite: b996df18-d1ed-4a12-b85d-f064d61dd6b5 -->
@@ -170,7 +170,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: mcq id="c0d899fe" -->
-   On the slides' graph, uniform-cost search expands B but A\* doesn't. Why?
+   On the example graph, uniform-cost search expands B but A\* doesn't. Why?
 
    - [ ] B is not connected to G.
    - [x] A\* ranks B by $g + h = 7$, which is worse than the goal's 6, so the goal comes off first.
@@ -193,7 +193,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="45c26525" -->
-   Explain why your notes call A\* the "gold standard" of pathfinding, using greedy search and uniform-cost search as the comparison.
+   Explain why A\* is called the "gold standard" of pathfinding, using greedy search and uniform-cost search as the comparison.
 
    <details><summary>Answer</summary>
 
@@ -206,7 +206,7 @@ Try each one before you open the answer.
 
 You're done when you can trace A\* on a small graph with $g$, $h$ and $f$ written for every frontier node, and explain from the trace why it beats both greedy search and uniform-cost search.
 
-Recap: A\* ranks nodes by $f(n) = g(n) + h(n)$, the estimated cost of the best solution through $n$. It tests for the goal when a node comes off the frontier. On the slides' graph it returns the optimal cost-6 route while expanding three nodes, where uniform-cost search expands four and greedy search returns cost 10.
+Recap: A\* ranks nodes by $f(n) = g(n) + h(n)$, the estimated cost of the best solution through $n$. It tests for the goal when a node comes off the frontier. On the example graph it returns the optimal cost-6 route while expanding three nodes, where uniform-cost search expands four and greedy search returns cost 10.
 
 **Next:** [[artificial-intelligence/03-heuristic-search/05-a-star-search-2|A\* Search 2]] runs A\* on the Lagos-to-Abuja map and answers the big question: when is A\* guaranteed to find the optimal route?
 
@@ -218,6 +218,6 @@ Recap: A\* ranks nodes by $f(n) = g(n) + h(n)$, the estimated cost of the best s
 ## About this lesson
 <!-- bite: 212499ac-6ae6-4b35-9d81-b2656758ccc3 -->
 
-**Level:** introductory to intermediate. Lesson 4 of section 03 (heuristic search), part 1 of 2 on A\*. It covers A\*'s evaluation function, a full trace on the slides' graph, a comparison with greedy and uniform-cost search, and A\*'s applications.
+**Level:** introductory to intermediate. Lesson 4 of section 03 (heuristic search), part 1 of 2 on A\*. It covers A\*'s evaluation function, a full trace on the example graph, a comparison with greedy and uniform-cost search, and A\*'s applications.
 
 **Source:** University of Lagos SSG 518 class notes, *A\* Search* (02/02/26: "gold standard", $f(n) = g(n) + h(n)$ and the applications), and the SSG 518 *Introduction to Search* slides (*Worked Example: A\* on a Small Graph* and its comparison table). The slide's graph was read from the edge labels on the slide; with the edge B–C costing 1, every number in the slide's table is reproduced, and `scripts/diagrams/ai_heuristic.py` asserts them.

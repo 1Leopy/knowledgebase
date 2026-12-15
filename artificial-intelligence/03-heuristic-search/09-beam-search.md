@@ -75,13 +75,13 @@ A wider beam is more likely to keep the path to a good solution, but uses more m
 ## Local beam search
 <!-- bite: 8c40f62f-2f23-4778-a059-54d3e6cb464f -->
 
-Beam search also has a local-search version, which your slides list with hill climbing: **local beam search**. It keeps $k$ states instead of one, and at each step:
+Beam search also has a local-search version, a cousin of hill climbing: **local beam search**. It keeps $k$ states instead of one, and at each step:
 
 1. Generate all the neighbours of all $k$ states.
 2. If any is a goal, stop.
 3. Otherwise, keep the best $k$ of all those neighbours, and repeat.
 
-It isn't the same as running $k$ separate hill climbs. Your slides point out that it shares information among the states: if one state has excellent neighbours and the others don't, most of the next $k$ states come from that good region. The search quickly moves its effort to where things look best.
+It isn't the same as running $k$ separate hill climbs. It shares information among the states: if one state has excellent neighbours and the others don't, most of the next $k$ states come from that good region. The search quickly moves its effort to where things look best.
 
 The danger is the same as before: all $k$ states can end up crowded into one small region, around one local maximum. A variant called **stochastic beam search** picks the $k$ states at random, favouring better ones, to keep some variety.
 

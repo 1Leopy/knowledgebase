@@ -61,7 +61,7 @@ The rule that ties them together: **a customer starts service at the later of th
 3. **Departure time**, dep_i = start of service of i + service time of i.
 4. **Time in system** (residence time) = departure of i − arrival of i, which equals delay + service time.
 
-*Notation warning:* the class notes use d for both delay and departure. Use your own symbols in an exam, such as w for delay and dep for departure, so the marker can follow you.
+*Notation warning:* some texts use d for both delay and departure. Use your own symbols in an exam, such as w for delay and dep for departure, so the marker can follow you.
 
 ## The measures for the whole run
 <!-- bite: bc4ad7f0-ccb3-4e28-abb8-b83b73e7c857 -->

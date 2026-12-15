@@ -147,7 +147,7 @@ How you use it to compare two plans:
 ## Example: two payment plans
 <!-- bite: 5b0da66e-e928-40b7-a685-b2ee58203e4b -->
 
-**Worked example 5: two plans, equal totals, different values (slides).** Plan 1 pays ₦1,000 a year for 5 years (total 5,000). Plan 2 pays ₦5,000 now (total 5,000).
+**Worked example 5: two plans, equal totals, different values.** Plan 1 pays ₦1,000 a year for 5 years (total 5,000). Plan 2 pays ₦5,000 now (total 5,000).
 
 **Formula.** Bring Plan 1 to today one payment at a time: $P = \sum_t \frac{1{,}000}{(1+i)^t}$, with $i = 10\%$.
 
@@ -320,7 +320,7 @@ You can work out simple and compound interest, move a sum forward and back in ti
 ## About this lesson
 <!-- bite: dbb564ae-eb77-4e53-b94a-af9f02ba9f28 -->
 
-**Level:** Beginner. **Covers:** simple interest, compound interest and economic equivalence in five formula-first worked examples (simple interest, a single sum grown forward, a future sum brought back today, the extra interest compounding earns, and the slides' two-plan equivalence sum payment by payment), each pictured, with pitfalls extended to six, a limits bite, and a worked-problems quiz.
+**Level:** Beginner. **Covers:** simple interest, compound interest and economic equivalence in five formula-first worked examples (simple interest, a single sum grown forward, a future sum brought back today, the extra interest compounding earns, and the two-plan equivalence sum payment by payment), each pictured, with pitfalls extended to six, a limits bite, and a worked-problems quiz.
 
 **Where it sits:** lesson 05 of 38, part 2 of 2 on the time value of money.
 

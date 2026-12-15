@@ -68,7 +68,7 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 ### Part 6: Building a model
 
 25. [[systems-simulation/25-model-building-1|25 — Model Building 1: The Eight Steps and the Questions to Ask]]: the eight model-building steps, and the questions to ask first.
-26. [[systems-simulation/26-model-building-2|26 — Model Building 2: The Production Control Case]]: the lecturer's packaging-and-warehouse case worked through.
+26. [[systems-simulation/26-model-building-2|26 — Model Building 2: The Production Control Case]]: a packaging-and-warehouse case worked through.
 
 ### Part 7: Input analysis and data
 
@@ -137,5 +137,5 @@ Once you've read the lessons, these are the points worth keeping. Each links to 
 - **Size:** 46 lessons and a question bank.
 - **History:** written in November 2026 from the author's own study notes for SSG 418 (Systems Simulation 1) and SSG 517 (Systems Simulation 2), which merge his class notes, lecture slides, the Banks, Carson, Nelson and Nicol textbook, the Kelton Arena textbook and past questions.
 - **Corrections:** the GPSS/H handout's drill model printed `GENERATE 10.0,2.5`, which matches neither the question nor the report; lesson 24 uses 15,4.5. The notes' M/M/c worked example left out a 2! and gave P0 = 0.130; lesson 15 shows the corrected P0 = 0.2.
-- **Not in the class notes:** the M/M/c formulas (standard theory, added because the notebook photos were unreadable), the Pollaczek-Khinchine check in lesson 37, the autocorrelation formulas in lesson 20 and the t-based confidence interval in lesson 34 are standard textbook material. Worked examples marked "added for this lesson" are new too. Check them against your lecturer's notes.
+- **Not in the class notes:** the M/M/c formulas (standard theory, added because the notebook photos were unreadable), the Pollaczek-Khinchine check in lesson 37, the autocorrelation formulas in lesson 20 and the t-based confidence interval in lesson 34 are standard textbook material. Worked examples marked "added for this lesson" are new too. Check them against a textbook.
 - **Diagrams** come from `scripts/diagrams/systems_simulation.py`, which also checks the worked numbers in the lessons.

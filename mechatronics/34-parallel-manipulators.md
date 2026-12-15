@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What changes from serial to parallel
 <!-- bite: 34c098c8-c64a-40db-b2e7-818620f76771 -->
 
-In a serial arm, every joint carries the ones after it, so the angles **add up** along the chain (cumulative angles). In a parallel manipulator, each leg goes straight from its own anchor point on the base to the platform. So each joint angle is **independent** — measured from its own leg's anchor, not added to anyone else's. The notes underline it: *not cumulative!*
+In a serial arm, every joint carries the ones after it, so the angles **add up** along the chain (cumulative angles). In a parallel manipulator, each leg goes straight from its own anchor point on the base to the platform. So each joint angle is **independent** — measured from its own leg's anchor, not added to anyone else's. This is worth underlining: *not cumulative!*
 
 That one change flips the difficulty. For a serial arm, FK is easy and IK is hard. For a parallel manipulator, each leg's IK is a one-line formula, and it is FK — working out where the platform ends up from all the legs together — that is hard.
 
@@ -189,7 +189,7 @@ $$\dot q_1 = -0.5(11.62) + 0.866(12.23) = +4.78\ \text{rad/s}$$
 $$\dot q_2 = -0.6364(11.62) + 0.6364(12.23) = +0.39\ \text{rad/s}$$
 $$\dot q_3 = -0.9526(11.62) + 0.55(12.23) = -4.35\ \text{rad/s}$$
 
-Check: J q̇ gives back (1.5, 2.0). (The notes quote +4.783, +0.389, −4.349; small differences in the last digit come from rounding J.)
+Check: J q̇ gives back (1.5, 2.0). (Some worked answers give +4.783, +0.389, −4.349; small differences in the last digit come from rounding J.)
 
 ## Seeing the joint velocities add up
 <!-- bite: c8d2185d-e2ad-4b41-86b0-02b7e4486bf1 -->

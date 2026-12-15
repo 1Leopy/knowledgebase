@@ -88,7 +88,7 @@ That shaded area *is* $\Phi(Z)$ for $T = 21$: everything the project finish coul
 ## The worked example: the data
 <!-- bite: f867ce16-5d21-4853-bdd0-cff19524950f -->
 
-This question appears in 2019/20, 2023/24 and in the slides. Ten activities, days:
+This question appears in 2019/20 and 2023/24. Ten activities, days:
 
 | Activity | A | B | C | D | E | F | G | H | I | J |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

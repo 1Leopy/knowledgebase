@@ -178,7 +178,7 @@ The drill report of part (b) shows utilisation $0.71$ after $100$ castings. A st
 
 <details><summary>Solution</summary>
 
-Probably not buggy (2 marks): expected utilisation is $0.75$ and one run of $100$ castings is a random sample, so a reported $0.71$ sits within sampling variation of the expectation — the same judgement as the drill report's $0.879$ against $0.9$ in lesson 24. Before declaring a bug (2 marks): check the block counts all reach the run count, the queue/facility names pair correctly, and the `GENERATE` operands match the question (the handout trap). A utilisation near half the expectation, by contrast, would indict the model (1 mark).
+Probably not buggy (2 marks): expected utilisation is $0.75$ and one run of $100$ castings is a random sample, so a reported $0.71$ sits within sampling variation of the expectation — the same judgement as the drill report's $0.879$ against $0.9$ in lesson 24. Before declaring a bug (2 marks): check the block counts all reach the run count, the queue/facility names pair correctly, and the `GENERATE` operands match the question (a common trap). A utilisation near half the expectation, by contrast, would indict the model (1 mark).
 
 **Revise:** [[systems-simulation/24-gpss-2|24 — GPSS/H 2]].
 

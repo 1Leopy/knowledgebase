@@ -24,7 +24,7 @@ That formula is all this lesson needs: every new point below is the line formula
 
 Chaikin's algorithm (George Chaikin, 1974) is a way of turning a chain of straight edges into a smooth curve by repeatedly cutting off every corner and throwing the old points away. One round does no curve work at all: on every edge it marks the quarter and three-quarter points, with the line formula, then joins those new points in order. Repeat, and the corners keep shrinking until the polyline looks smooth; the limit is a quadratic uniform B-spline ([[computer-graphics/23-curves-5|Curves 5]]), though nothing in this lesson needs that fact to run the rounds.
 
-Your class notes head this "curve drawing algorithm: George Chaikin's algorithm" — this is that algorithm, at the standard quarter and three-quarter marks.
+You may see it headed "curve drawing algorithm: George Chaikin's algorithm". It cuts corners at the standard quarter and three-quarter marks.
 
 Next: an everyday picture, then the words you need.
 
@@ -430,4 +430,4 @@ You can cut corners by hand with Chaikin's algorithm — one round or two, close
 
 **Level:** Beginner. **Covers:** Chaikin's corner-cutting algorithm ($Q_i$ at $\frac{1}{4}$, $R_i$ at $\frac{3}{4}$) in five worked examples, each pictured (one open corner; a closed square in one round and in a second round, where points leave the original boundary; an open curve with endpoints kept and dropped; a closed triangle with exact halves), open vs. closed polygons, why it precedes Bézier curves, and a runnable check of the hand arithmetic.
 
-Extracted from the curves series and placed before Bézier curves in November 2026 to match the SSG 511 lecture sequence. Brought to standard on 2026-12-12: the five formula-first worked examples with pictures asserted in `scripts/diagrams/cg_sweep.py` (`chaikin_corner`, `chaikin_square`, `chaikin_round2`, `chaikin_open`, `chaikin_triangle`), a runnable check verified against them, the quiz taken from 5 to 10 questions, pitfalls from 3 to 6, and a limits bite. The quarter/three-quarter rule is the standard one, matching the lecture heading in the class notes.
+Extracted from the curves series and placed before Bézier curves in November 2026 to match the SSG 511 lecture sequence. Brought to standard on 2026-12-12: the five formula-first worked examples with pictures asserted in `scripts/diagrams/cg_sweep.py` (`chaikin_corner`, `chaikin_square`, `chaikin_round2`, `chaikin_open`, `chaikin_triangle`), a runnable check verified against them, the quiz taken from 5 to 10 questions, pitfalls from 3 to 6, and a limits bite. The quarter/three-quarter rule is the standard one.

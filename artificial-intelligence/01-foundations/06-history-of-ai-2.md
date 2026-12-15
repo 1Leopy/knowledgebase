@@ -124,7 +124,7 @@ That's also the order this subject and the [[machine-learning/index|Machine Lear
 ## The course's four periods
 <!-- bite: 4ee895e8-b797-4a31-9a9f-8feaf37946ec -->
 
-The SSG 518 slides divide the history into four periods. Learn these names, because they're asked for directly:
+The history is usually divided into four periods. Learn these names, because they're asked for directly:
 
 1. **The early period, 1950s and 60s.** Game playing by brute force (calculate your way out), theorem proving by manipulating symbols, and the first biological models: neural nets.
 2. **The symbolic period, 1970s.** The first expert systems: programs built from a human expert's knowledge.

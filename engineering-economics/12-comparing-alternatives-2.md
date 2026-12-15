@@ -74,7 +74,7 @@ The AW formula above, term by term on one time line: A/P spreads the cost, A/F s
 - $AW(A) = -3{,}000{,}000 \times 0.31547084 + 1{,}200{,}000 = \mathbf{₦253{,}587.59}$ a year
 - $AW(B) = -4{,}200{,}000 \times 0.31547084 + 1{,}700{,}000 = \mathbf{₦375{,}022.62}$ a year
 
-(Your lecture's rounded factor $0.3155$ gives ₦253,500 and ₦374,900.) B is still preferred — AW is PW spread evenly, here by dividing by $(P/A,10\%,4)$, so it must agree with PW when lives are equal.
+(The rounded table factor $0.3155$ gives ₦253,500 and ₦374,900.) B is still preferred — AW is PW spread evenly, here by dividing by $(P/A,10\%,4)$, so it must agree with PW when lives are equal.
 
 ![Annual worths of machines A and B over 4 years at 10 percent with exact factors: A earns 253,587 naira a year and B earns 375,022 naira a year, so B is preferred, exactly as present worth ranked them](images/ee-12-aw-ab.svg)
 

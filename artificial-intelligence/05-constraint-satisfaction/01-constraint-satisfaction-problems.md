@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 In section 02 a state was a black box: the search could only ask "is this the goal?". Many problems have more structure than that. An exam timetable isn't just "good" or "bad": it's a set of exams, each with a slot, and a list of clashes to avoid. If you can see *which* rule a partial timetable breaks, you can stop early, long before the whole timetable is filled in.
 
-That's a **constraint satisfaction problem**. Your class notes give two techniques: **backtracking** (systematically exploring possible solutions) and **constraint propagation** (narrowing down the possibilities by applying the constraints). This lesson covers both.
+That's a **constraint satisfaction problem**. There are two techniques: **backtracking** (systematically exploring possible solutions) and **constraint propagation** (narrowing down the possibilities by applying the constraints). This lesson covers both.
 
 ## Think of it like this
 <!-- bite: 0e38bad5-0cff-4e57-ba16-7367a2161abc -->
@@ -100,7 +100,7 @@ Rerun with forward checking. After Ekiti = red, Ondo's domain becomes empty, so 
 ## Another CSP: the exam timetable
 <!-- bite: f3be59b0-4d27-4447-b097-341ea18235f7 -->
 
-Your notes' example of a CSP is scheduling. Formulate an exam timetable:
+A classic example of a CSP is scheduling. Formulate an exam timetable:
 
 1. **Variables**: the exams (SSG 518, SSG 513, SSG 532, ...).
 2. **Domains**: the available slots (Monday 9am, Monday 2pm, ...).

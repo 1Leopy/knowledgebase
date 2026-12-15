@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What this lesson covers
 <!-- bite: bc594927-f673-46ab-a0cd-bc2e5120b7a1 -->
 
-Pattern Recognition 1 gave you the steps for *building* a pattern-recognition system. Your notes also describe the **phases** of the process, which follow the system from raw data all the way to being used for real. And in step 3, model choice, there are three broad families of model to choose from.
+Pattern Recognition 1 gave you the steps for *building* a pattern-recognition system. The process also has **phases** of the process, which follow the system from raw data all the way to being used for real. And in step 3, model choice, there are three broad families of model to choose from.
 
 This lesson covers the phases and the first family, statistical models, and works one simple statistical model by hand, so the word "model" stops being abstract. The other two families come in Pattern Recognition 3.
 
@@ -35,7 +35,7 @@ Think about three ways to teach a child to recognise a house in a drawing. One: 
 ## The four phases
 <!-- bite: 9f1f67c3-4f6a-4b45-b1e6-e255e0fdfcc5 -->
 
-Your notes list the phases of the pattern-recognition process:
+The pattern-recognition process has these phases:
 
 1. **Preprocessing.** Preparing the data for analysis. This may involve cleaning the data, scaling it, or transforming it in some way to make it more suitable. For example, removing blurry photos, or rescaling weights in grams and sizes in cm so neither swamps the other.
 2. **Training.** Fitting a model to the data. This typically involves selecting a model, choosing appropriate hyperparameters, and optimising the model's parameters to minimise a loss function.
@@ -50,7 +50,7 @@ Two words in phase 2 need explaining. **Parameters** are the numbers the model l
 ## Model 1: statistical models
 <!-- bite: 4ff0d416-14b6-484e-9d2d-6a207eda285d -->
 
-Your notes describe statistical models as based on mathematics and probability, classifying data based on its features. Examples include the Bayes classifier and Gaussian models. [[machine-learning/06-classical-ml/17-naive-bayes-1|Naive Bayes]] from this section is one.
+Statistical models are based on mathematics and probability, classifying data based on its features. Examples include the Bayes classifier and Gaussian models. [[machine-learning/06-classical-ml/17-naive-bayes-1|Naive Bayes]] from this section is one.
 
 **Advantages:**
 
@@ -159,7 +159,7 @@ The red line is the boundary. Everything below it is closer to the ripe mean.
 Try each one before you open the answer.
 
 1. <!-- q: mcq id="bae97f12" -->
-   Which list gives the four phases of the pattern-recognition process from your notes?
+   Which list gives the four phases of the pattern-recognition process?
 
    - [x] Preprocessing, training, testing, deployment
    - [ ] Data collection, feature choice, model choice, evaluation
@@ -187,7 +187,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: mcq id="74838189" -->
-   Which are disadvantages of statistical models listed in your notes? (choose all that apply)
+   Which are disadvantages of statistical models? (choose all that apply)
 
    - [x] They require large training data
    - [x] Their performance drops when assumptions about the data's distribution are wrong

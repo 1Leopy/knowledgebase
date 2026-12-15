@@ -106,7 +106,7 @@ $$\text{Estimated cost} = \text{Cost of similar project} \times \text{adjustment
 
 Both of these lean on someone's judgement. The next lesson's techniques replace judgement with formulas built from data, which makes them more objective.
 
-> Your lecturer said the test on this topic is a combination of fill-in-the-gap and objective questions, so learn the definitions and formulas in lessons 19 to 21 word for word.
+> Tests on this topic are often fill-in-the-gap and objective questions, so learn the definitions and formulas in lessons 19 to 21 word for word.
 
 ## Worked example 2: analogy scaling, fresh figures
 <!-- bite: 1ace5b1e-d783-4bb3-9061-751ff7ec17f4 -->

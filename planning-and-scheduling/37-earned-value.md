@@ -24,7 +24,7 @@ After this lesson you will be able to:
 
 On day 6 of the fence the owner asks, "How are we doing?" The builder says, "We've spent N54,000." Is that good? You can't tell. Spending exactly what was planned could mean the work is on track, or that you've done half the work for the full money. Spending alone mixes up two questions: are we on time, and are we on budget?
 
-Earned value separates them. The trick is to measure the work done in the same unit as the money: **what that work was budgeted to cost**. Your slides name earned value analysis (EVA) as a technique; the measures below are the standard ones. If your lecturer covered it, expect it to be tested.
+Earned value separates them. The trick is to measure the work done in the same unit as the money: **what that work was budgeted to cost**. Earned value analysis (EVA) is a standard technique, and the measures below are the standard ones.
 
 ## Think of it like this
 <!-- bite: 76464509-8344-4f7a-8298-048c4d961a49 -->

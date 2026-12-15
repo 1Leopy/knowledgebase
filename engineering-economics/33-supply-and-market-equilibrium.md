@@ -20,8 +20,6 @@ After this lesson you will be able to:
 ## What supply is
 <!-- bite: 1a991be4-dc9e-413d-8caa-9311cf6f3de3 -->
 
-> **Flag:** your files cover demand but have no section on supply, elasticity of supply or equilibrium price, although they are on the syllabus. This lesson is written from general knowledge, so check it against your lecturer's wording.
-
 **Supply** is the quantity of a good that producers are willing and able to sell **at a given price per unit of time**. It mirrors demand: demand is the buyer's side of the market, supply is the seller's.
 
 ## Think of it like this
@@ -175,7 +173,6 @@ Prices and quantities in markets set the revenues and costs of projects. The las
 
 - **Linear curves are local approximations.** Worked examples' straight lines solve cleanly; real demand/supply bend, kink at capacity, and jump at thresholds. Treat solved prices as centres of ranges, not oracles.
 - **Adjustment takes time and can overshoot.** Surpluses clear by price cuts only if sellers can cut; perishables, contracts and sticky prices delay or distort the return to equilibrium.
-- **This lesson is general knowledge in your notes' place.** As the flag at the top says, your files had no supply/equilibrium section: check formulations (especially elasticity of supply and surplus areas) against your lecturer's wording.
 
 ## Check your understanding
 <!-- bite: df5132cc-0d0a-4e7a-8882-8a73618393ac -->

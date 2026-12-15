@@ -87,7 +87,7 @@ In practice that means a pendulum can in principle be swung up to balance at the
 ## The tunnel-diode circuit: the model
 <!-- bite: 0140814d-df52-409d-947c-83ef125368fd -->
 
-The lecture's main example is a circuit with a **tunnel diode**, a component whose current $h(v)$ rises, falls and rises again as the voltage grows. With the capacitor voltage $x_1$ and inductor current $x_2$ as states, and the given component values ($u = 1.2$ V, $R = 1.5$ kΩ, $C = 2$ pF, $L = 5$ μH, time in nanoseconds, current in mA):
+The main example is a circuit with a **tunnel diode**, a component whose current $h(v)$ rises, falls and rises again as the voltage grows. With the capacitor voltage $x_1$ and inductor current $x_2$ as states, and the given component values ($u = 1.2$ V, $R = 1.5$ kΩ, $C = 2$ pF, $L = 5$ μH, time in nanoseconds, current in mA):
 
 $$\dot{x}_1 = 0.5\big[-h(x_1) + x_2\big], \qquad \dot{x}_2 = 0.2\big[-x_1 - 1.5x_2 + 1.2\big]$$
 
@@ -111,7 +111,7 @@ The Jacobian is
 
 $$A = \begin{bmatrix}-0.5h'(x_1) & 0.5 \\ -0.2 & -0.3\end{bmatrix}$$
 
-(The lecture slide prints the top-left entry as $0.5h'$; the minus sign comes from $-h(x_1)$, and the slide's own numbers only work with it.) Evaluate at each equilibrium (the slide's values differ in the second decimal place because it rounded the equilibria):
+(You may see the top-left entry printed as $0.5h'$; the minus sign comes from $-h(x_1)$, and the numbers only work with it.) Evaluate at each equilibrium (rounding the equilibria first changes the second decimal place):
 
 | Equilibrium | Top-left entry | Eigenvalues | Type |
 | --- | --- | --- | --- |
@@ -135,7 +135,7 @@ In practice only $Q_1$ and $Q_3$ are ever seen. Even if you set the exact starti
 
 Why does the rule exclude centres? Think of a small change in the matrix, $A \to A + \Delta A$. Eigenvalues move continuously, so one with a clearly positive or negative real part keeps its sign under a small nudge: nodes, foci and saddles survive. But an eigenvalue **on the imaginary axis** can be pushed either way by the tiniest nudge, and the higher-order terms we dropped are exactly such a nudge.
 
-The lecture's example:
+An example:
 
 $$\dot{x}_1 = -x_2 - \mu x_1(x_1^2 + x_2^2), \qquad \dot{x}_2 = x_1 - \mu x_2(x_1^2 + x_2^2)$$
 

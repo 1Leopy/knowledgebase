@@ -25,7 +25,7 @@ BFS took the *oldest* node off the frontier. Depth-first search takes the *newes
 
 The node just generated is the deepest one, so DFS always goes one level deeper if it can. It runs straight down one branch until it reaches the bottom. Only then does it come back up to the last node that still has an untried child, and go down that one.
 
-Your notes say it best: basically, you pick one path and follow it as far as you can. When you hit a dead end, you go back to the crossroads and try the other path.
+Basically, you pick one path and follow it as far as you can. When you hit a dead end, you go back to the crossroads and try the other path.
 
 ## Think of it like this
 <!-- bite: fa199110-0a0b-4cd7-b5d7-6e08680a78ac -->
@@ -37,18 +37,18 @@ You're in a maze. At every junction you take the first turning on your left and 
 ## The LIFO stack
 <!-- bite: 843730b3-e77b-419a-b4d1-577bb4f3c4dc -->
 
-DFS keeps its frontier in a **LIFO stack**: last in, first out. The newest node is on top, and it comes off first, like a pile of plates. Your notes add that it's usually implemented with **recursion**: the function calls itself for each child, and the computer's own call stack does the remembering.
+DFS keeps its frontier in a **LIFO stack**: last in, first out. The newest node is on top, and it comes off first, like a pile of plates. It's usually implemented with **recursion**: the function calls itself for each child, and the computer's own call stack does the remembering.
 
 Here's the same tree as in the BFS lesson, with the order DFS visits each node:
 
 ![The same tree visited depth-first: A 0, B 1, D 2, E 3, C 4, F 5, G 6, going all the way down one branch before the next.](../images/se-tree-dfs-order.svg)
 
-Compare it with BFS. BFS went A, B, C, D, E, F, G: across first. DFS goes A, B, D, then back up to B for E, then back up to A for C, F, G: down first. Your notes say DFS creates the same set of nodes as BFS, only in a different order.
+Compare it with BFS. BFS went A, B, C, D, E, F, G: across first. DFS goes A, B, D, then back up to B for E, then back up to A for C, F, G: down first. DFS creates the same set of nodes as BFS, only in a different order.
 
 ## Why the memory is so small
 <!-- bite: 9a302d2c-71a5-4aba-b4fe-6ee27974ca14 -->
 
-Your notes give the key reason DFS is cheap on memory: the nodes it stores are on a single path from the root to a leaf (a **leaf** is a node at the bottom with no children). Plus, at each level, the siblings it hasn't tried yet.
+Here's the key reason DFS is cheap on memory: the nodes it stores are on a single path from the root to a leaf (a **leaf** is a node at the bottom with no children). Plus, at each level, the siblings it hasn't tried yet.
 
 So at depth $m$, it holds about $m$ nodes on the path, and up to $b$ waiting siblings at each of those levels. That's $b \times m$ nodes at most. The space is **linear**:
 
@@ -139,8 +139,6 @@ There's no stack in the code, because recursion is the stack. Each call waits fo
 ## Advantages, disadvantages and uses
 <!-- bite: 93b043dd-c620-4bcc-adac-08aff0dd5b8e -->
 
-Your notes list these.
-
 **Advantages:**
 
 1. It needs less memory, as it only stores a stack of nodes from the root to the current node.
@@ -154,7 +152,7 @@ Your notes list these.
 ## Where DFS is used
 <!-- bite: 1ac9f28b-a374-4367-8f1e-851756b3b73d -->
 
-Your notes give three uses:
+DFS has three uses:
 
 1. **Maze navigation**: follow a corridor until it ends, then back up.
 2. **Working with a DAG (directed acyclic graph)**: a graph with one-way edges and no loops, such as the order courses must be taken in. DFS can't loop forever there, because there are no loops.

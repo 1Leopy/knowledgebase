@@ -56,14 +56,14 @@ A game can be formulated just like the problems in section 01, with a few change
 3. **Actions**: the legal moves in a state.
 4. **Transition model**: the position each move leads to.
 5. **Terminal test**: is the game over? States where it's over are **terminal states**.
-6. **Utility function**: a number for each terminal state, saying how good it is for the player we're helping. Your class notes say these values represent the outcome of the game: win, lose or draw. For example: +1 for a win, 0 for a draw, −1 for a loss.
+6. **Utility function**: a number for each terminal state, saying how good it is for the player we're helping. These values represent the outcome of the game: win, lose or draw. For example: +1 for a win, 0 for a draw, −1 for a loss.
 
 The goal test is replaced by the terminal test, and the path cost by the utility.
 
 ## MAX and MIN
 <!-- bite: c147d2e0-de45-4dc6-a73c-614668e6af51 -->
 
-We call the two players **MAX** and **MIN**, and your notes describe each:
+We call the two players **MAX** and **MIN**:
 
 1. **MAX**, the maximising player, aims to maximise their score or utility value. MAX chooses the move that leads to the highest possible utility, assuming the opponent will play optimally.
 2. **MIN**, the minimising player, aims to minimise MAX's score. MIN chooses the move that leads to the lowest possible utility, assuming the opponent will play optimally.
@@ -73,16 +73,16 @@ There's only *one* utility number, always measured from MAX's point of view. A b
 ## The game tree
 <!-- bite: 12f9ac9a-d7cc-4437-9d45-bff64d0e5e96 -->
 
-As with route finding, we search by building a tree. Your notes describe it: create a tree representing all possible moves from the current game state; each node represents a game state, and each edge represents a possible move.
+As with route finding, we search by building a tree. Create a tree representing all possible moves from the current game state; each node represents a game state, and each edge represents a possible move.
 
 The difference is that the levels alternate. The root is MAX's turn; the next level is MIN's turn; then MAX again; and so on down to the leaves, which are terminal states labelled with their utility.
 
-![The game tree from the class notes: a MAX root, two MIN nodes, four MAX nodes, and leaves 10, 9, 14, 18, 5, 4, 50, 30 from left to right, with the inner values still blank.](../images/gm-notes-tree.svg)
+![The example game tree: a MAX root, two MIN nodes, four MAX nodes, and leaves 10, 9, 14, 18, 5, 4, 50, 30 from left to right, with the inner values still blank.](../images/gm-notes-tree.svg)
 
-## Reading the notes' tree
+## Reading the example tree
 <!-- bite: b78f6f8e-9aba-4a91-945d-4b71a4f93347 -->
 
-This is the tree from your notes, shown above. MAX nodes are drawn pointing up and MIN nodes pointing down. One level of the tree, one player's single move, is called a **ply**. This tree is 3 plies deep: MAX moves, MIN replies, MAX moves again, and the game ends. The next lesson works out what MAX should do here.
+This is the example tree shown above. MAX nodes are drawn pointing up and MIN nodes pointing down. One level of the tree, one player's single move, is called a **ply**. This tree is 3 plies deep: MAX moves, MIN replies, MAX moves again, and the game ends. The next lesson works out what MAX should do here.
 
 ## How big game trees get
 <!-- bite: 8a3a0c41-dec4-4e03-b8f4-c26913a1cc04 -->

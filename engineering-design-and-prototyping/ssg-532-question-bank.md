@@ -63,7 +63,7 @@ Every question from the SSG 532 (Engineering Design and Prototyping) exam paper,
 
 ## Exam coverage
 
-| Question | Topic | Lesson | In the lecture notes? |
+| Question | Topic | Lesson | Core course topic? |
 | --- | --- | --- | --- |
 | 1(a) | Methods for problem definition | 04 | Yes |
 | 1(b), 1(c) | SCAMPER and its benefits | 07 | Yes |
@@ -80,4 +80,4 @@ Every question from the SSG 532 (Engineering Design and Prototyping) exam paper,
 | 6(b) | DFMA | 16 | No |
 | 6(c) | Bicycle frame material | 17 | No |
 
-The questions marked "No" were taught from general engineering knowledge, so check those lessons against any slides the lecturer gave.
+The questions marked "No" go beyond the core course topics.

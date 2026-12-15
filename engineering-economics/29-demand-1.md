@@ -36,7 +36,7 @@ Ask your friend what she would pay for a phone: "₦150,000 — and at ₦100,00
 
 1. **Demand**: This is the quantity people will buy at a given price, per unit of time. Without a price and a period, "demand" is incomplete.
 2. **Individual demand schedule**: This is one person's quantities at different prices, such as $1$ kg at ₦5 rising to $5$ kg at ₦1.
-3. **Market demand schedule**: This is all buyers added together at each price. With buyers A, B and C the lecture totals are $6, 9, 12, 15, 18$ kg at ₦5 down to ₦1.
+3. **Market demand schedule**: This is all buyers added together at each price. With buyers A, B and C the totals are $6, 9, 12, 15, 18$ kg at ₦5 down to ₦1.
 4. **Law of demand**: This states that, other things equal, when price falls quantity demanded rises, and when price rises it falls — opposite directions, no fixed proportion.
 ## Terms used in demand continued: movements and shifts
 <!-- bite: 7b7f761d-17eb-4626-994d-265b8cc6a4b5 -->
@@ -76,7 +76,7 @@ A **demand schedule** is a table of the quantities demanded at different prices.
 ## Worked example 1: building a market schedule from four buyers
 <!-- bite: 25f94761-6b4a-4b8d-b5b8-b28eb7a4ac91 -->
 
-**Formula.** Market quantity at each price $=$ sum of all buyers' quantities at that price. (The lecture's three-buyer version above totals $6,9,12,15,18$ kg the same way.)
+**Formula.** Market quantity at each price $=$ sum of all buyers' quantities at that price. (The three-buyer version above totals $6,9,12,15,18$ kg the same way.)
 
 **Knowns:** four buyers A–D, quantities (kg a week) at prices ₦120/100/80/60: A $1,2,3,4$; B $2,3,4,5$; C $2,2,2,2$; D $3,5,7,9$. **Want:** the market quantity at each price $=?$
 
@@ -96,7 +96,7 @@ Buyer C takes $2$ kg at every price — a necessity buyer whose schedule barely 
 
 Plotting price on the vertical axis and quantity on the horizontal axis gives a downward-sloping **demand curve**. The market curve is the sum of individual curves.
 
-![Market demand curve from the lecture's schedule: price in naira on the vertical axis from 0 to 6 and quantity in kilograms on the horizontal axis from 0 to 20, with points at 6 kg for 5 naira, 9 kg for 4 naira, 12 kg for 3 naira, 15 kg for 2 naira and 18 kg for 1 naira, joined by a straight line sloping down to the right](images/ee-demand-curve.svg)
+![Market demand curve from the three-buyer schedule: price in naira on the vertical axis from 0 to 6 and quantity in kilograms on the horizontal axis from 0 to 20, with points at 6 kg for 5 naira, 9 kg for 4 naira, 12 kg for 3 naira, 15 kg for 2 naira and 18 kg for 1 naira, joined by a straight line sloping down to the right](images/ee-demand-curve.svg)
 
 The curve slopes down: the lower the price, the more people buy. That's the law of demand.
 

@@ -44,7 +44,7 @@ Twist the top of a bottle with a long, rubbery straw stuck in it. The bottle is 
 ## The simplest case: a disc on a shaft
 <!-- bite: 3a33eafe-eb48-450c-9859-0415de6feb9c -->
 
-The notes' first rotational system is a disc of inertia J on a shaft of stiffness K, turning in a viscous fluid damper f, driven by torque T(t).
+The first rotational system is a disc of inertia J on a shaft of stiffness K, turning in a viscous fluid damper f, driven by torque T(t).
 
 ![The disc on a shaft: a disc of inertia J is fixed to a shaft of torsional stiffness K whose far end is held by a wall, and turns in a viscous damper f; a torque T(t) turns the disc through angle theta](images/model-rot-disc.svg)
 
@@ -372,7 +372,7 @@ Try each one before you open the answer.
 ## Practice — independent task
 <!-- bite: 4b72f8a9-ae2c-4bc5-ba48-72ab58dcb9e7 -->
 
-Take the three-inertia equations (4), (5) and (6) and derive θ₁(s)/T(s) yourself with the notes closed.
+Take the three-inertia equations (4), (5) and (6) and derive θ₁(s)/T(s) yourself with the lesson closed.
 
 **Done when** your denominator has a factor s², no constant term, and matches the class answer term by term. If you have a constant K₁²K₂ left over, look again at the −K₁θ₁ term in (4).
 

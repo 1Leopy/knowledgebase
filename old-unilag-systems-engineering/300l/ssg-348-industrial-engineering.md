@@ -37,7 +37,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/01-introduction-to-engineering-economics#Applications|Applications]]
 7. **[[engineering-economics/02-cost-concepts-1|Cost concepts]]**
    - [[engineering-economics/02-cost-concepts-1#What cost concepts are|What cost concepts are]]
-   - [[engineering-economics/02-cost-concepts-1#Basic cost concepts (from your lectures)|Basic cost concepts (from your lectures)]]
+   - [[engineering-economics/02-cost-concepts-1#Basic cost concepts|Basic cost concepts]]
    - [[engineering-economics/02-cost-concepts-1#How the basic costs connect|How the basic costs connect]]
    - [[engineering-economics/02-cost-concepts-1#The simple cost equation|The simple cost equation]]
    - [[engineering-economics/02-cost-concepts-1#Worked example 1: reading a cost equation|Worked examples]] (5): start at the first and work through all 5

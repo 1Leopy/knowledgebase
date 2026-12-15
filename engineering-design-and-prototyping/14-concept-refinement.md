@@ -38,7 +38,7 @@ To refine, use these methods in order:
 2. **Design structure matrix (DSM)**: a visual representation of how different elements of a design interact with each other. It identifies dependencies, potential bottlenecks and chances for modularisation.
 3. **Quality function deployment (QFD)**: translates customer needs and expectations into specific design requirements, and makes sure design changes align with customer needs and priorities.
 
-Decomposition asks *what does it do?* DSM asks *what depends on what?* QFD asks *what does the customer care about?* Let's run all three on the lecture's example: a collapsible water bottle.
+Decomposition asks *what does it do?* DSM asks *what depends on what?* QFD asks *what does the customer care about?* Let's run all three on one example: a collapsible water bottle.
 
 ## 1. Functional decomposition of the bottle
 <!-- bite: b850607c-8f54-4398-80ef-55fd4d723000 -->

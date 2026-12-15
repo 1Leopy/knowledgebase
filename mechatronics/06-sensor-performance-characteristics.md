@@ -24,7 +24,7 @@ After this lesson you will be able to:
 
 In the last lesson the sensor turned the measurand into a signal. But *how faithfully*? A sensor can be slow to notice small changes, can read consistently high, can scatter, or can bend away from a straight line. Each of those faults has a name and a number.
 
-The notes list them as the sensor **quality and performance characteristics**: sensitivity, resolution, accuracy, precision, backlash, repeatability and linearity. We will take them one at a time, with a **temperature sensor** as the running example.
+Together they're called the sensor **quality and performance characteristics**: sensitivity, resolution, accuracy, precision, backlash, repeatability and linearity. We will take them one at a time, with a **temperature sensor** as the running example.
 
 ## Think of it like this
 <!-- bite: cac91c64-39be-4a18-b969-1d754e0ffc07 -->
@@ -36,7 +36,7 @@ Imagine judging a darts player. Do their darts land near the bullseye? That is *
 ## Sensitivity
 <!-- bite: db95e4ac-fc80-4263-862d-457df855ed39 -->
 
-**Sensitivity** is how much the output changes for a given change in the input. A sensitive sensor gives a big output change for a small input change. In symbols, from the notes:
+**Sensitivity** is how much the output changes for a given change in the input. A sensitive sensor gives a big output change for a small input change. In symbols:
 
 $$S = \frac{\Delta\,\text{output}}{\Delta\,\text{input}}$$
 
@@ -118,7 +118,7 @@ Do not confuse it with sensitivity. Sensitivity is *how big* the output change i
 ## Accuracy
 <!-- bite: c3d86785-f5fc-4b89-82bc-526e24761141 -->
 
-**Accuracy** is how close the measured value is to the true, actual value. The notes define it by the difference between them — the **error**:
+**Accuracy** is how close the measured value is to the true, actual value. It's defined by the difference between them — the **error**:
 
 $$\text{error} = \text{measured value} - \text{true value}$$
 
@@ -173,11 +173,11 @@ Sensor B from the table is the third board: a tight group in the wrong place.
 ## Repeatability, backlash and range
 <!-- bite: 31493f2e-4bda-4b96-8867-f786ecb86eb0 -->
 
-The notes finish the list with three more:
+Three more finish the list:
 
 1. **Repeatability** is getting the same output when the same input is applied again, under the same conditions, over a short time. It is precision measured the strict way.
 2. **Backlash** is the dead band in a mechanical sensor or gear train when the direction of movement reverses. Turn a geared dial forward and then back, and for a moment the gears move through their slack without moving the output, so the reading lags.
-3. **Dynamic range** is the span from the smallest to the largest value the sensor can measure properly. A drone's rangefinder that works from 0.2 m to 8 m has that as its range. (The notes list it among the selection criteria, the next lesson.)
+3. **Dynamic range** is the span from the smallest to the largest value the sensor can measure properly. A drone's rangefinder that works from 0.2 m to 8 m has that as its range. (It's also a selection criterion, covered in the next lesson.)
 
 ## Terms used for sensor performance
 <!-- bite: d39a037c-b0d1-46d2-a191-5e70f007d5ee -->

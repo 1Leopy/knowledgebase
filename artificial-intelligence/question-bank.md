@@ -9,7 +9,7 @@ Extra practice questions for the Artificial Intelligence subject, grouped by sec
 
 **How to use this:** when you finish a section, try its questions closed-book, on paper, with a calculator. Open the solution only after you have an answer, then compare step by step. For timed practice on the real SSG 518 paper, sit [[artificial-intelligence/mock-exam-1|SSG 518 Mock Exam 1]].
 
-**Where the questions come from:** the older SSG 503 (Artificial Intelligence) papers, 2012/13, 2014/15, 2015/16, 2016/17, 2017/18 and 2019/20, marked "SSG 503" with their year. SSG 503 was the course before SSG 518, with the same lecturers' topics. Questions it asked that aren't on the SSG 518 outline (speech recognition, speech feature vectors, morphemes and parsing) are left out. The **2026 SSG 518 class test** has its own section. Questions marked **(from the lessons)** were written from the lessons, with fresh numbers, so every written section has practice beyond the past papers. Sections 06 to 08 (logic, planning, uncertainty) were added once their lessons were written, also with fresh numbers and marked (from the lessons).
+**Where the questions come from:** the older SSG 503 (Artificial Intelligence) papers, 2012/13, 2014/15, 2015/16, 2016/17, 2017/18 and 2019/20, marked "SSG 503" with their year. SSG 503 was the course before SSG 518, covering the same topics. Questions it asked that aren't on the SSG 518 outline (speech recognition, speech feature vectors, morphemes and parsing) are left out. The **2026 SSG 518 class test** has its own section. Questions marked **(from the lessons)** were written from the lessons, with fresh numbers, so every written section has practice beyond the past papers. Sections 06 to 08 (logic, planning, uncertainty) were added once their lessons were written, also with fresh numbers and marked (from the lessons).
 
 **One of the papers' tables is broken**, and the solution shows what to do: the 2019/20 entropy table adds up to 2. In an exam, say so in one line, state the fix you're using, and carry on.
 
@@ -732,7 +732,7 @@ Other accepted examples: cellular automata, herds of animals, groupthink, a self
 
 <details><summary>Solution</summary>
 
-**Say how you read the table.** These are ranks, as in the class notes: 1 is the best and 4 the worst on each criterion. So the **lowest** weighted total wins. Write that line in your answer; it is where the marks for method start.
+**Say how you read the table.** These are ranks: 1 is the best and 4 the worst on each criterion. So the **lowest** weighted total wins. Write that line in your answer; it is where the marks for method start.
 
 **Formula:** total = (LST rank × 0.9) + (time rank × 0.6) + (cost rank × 0.3).
 
@@ -747,7 +747,7 @@ Other accepted examples: cellular automata, herds of animals, groupthink, a self
 
 **Answer: increase the size of the existing home (4.2).** It is never the best on any one criterion, but it is second best on the one that matters most and never the worst, so it has the lowest total.
 
-**Worth one more line:** in the class notes the weights were 0.6, 0.3 and 0.1 and the bigger home won (2.2). Here time and cost carry much more weight next to LST (0.6 and 0.3 against 0.9), so the bigger home's bad time and cost ranks pull it down to a tie with storage.
+**Worth one more line:** with weights of 0.6, 0.3 and 0.1 the bigger home wins (2.2). Here time and cost carry much more weight next to LST (0.6 and 0.3 against 0.9), so the bigger home's bad time and cost ranks pull it down to a tie with storage.
 
 </details>
 

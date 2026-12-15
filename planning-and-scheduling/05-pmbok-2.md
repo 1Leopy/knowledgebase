@@ -24,7 +24,7 @@ Signing the steel contract, phoning the client every Friday, planning for rain â
 
 The five process groups from the last lesson say *when* management happens: at the start, during, at the end. The knowledge areas say *what* is being managed. Every knowledge area has work in several process groups. Cost, for example, is estimated in planning, spent in executing and checked in monitoring.
 
-The 2019/20 paper asks you to outline all ten for 10 marks, so one plain line each is worth knowing. Your slides give only the names, so the lines below are written from general project-management knowledge; check them against Assignment 1.
+The 2019/20 paper asks you to outline all ten for 10 marks, so one plain line each is worth knowing.
 
 ## Think of it like this
 <!-- bite: f5ff685b-e5b5-408f-8d8f-98e0ef68d925 -->
@@ -138,14 +138,14 @@ Stakeholder is about engagement, not just messages: the neighbours are affected,
 ## Methodologies and certifications
 <!-- bite: 94acec56-1e9e-4f26-93a8-4e5b3ff28b85 -->
 
-PMBOK is not the only way to run a project. Methodologies named in class:
+PMBOK is not the only way to run a project. Common methodologies:
 
 1. **Predictive (waterfall)**: This is planning everything up front and following the plan in order. PMBOK-based work is usually this.
 2. **Adaptive (agile)**: This is the agile-family end of the range: delivering in short cycles and adjusting as you learn. Scrum and Kanban are the common forms.
 3. **Hybrid**: This mixes the two, such as a predictive plan for the building and agile for its software.
 4. **Lean Six Sigma**: This is cutting waste and variation from processes.
 
-Certifications named in class: PMP and CAPM (from PMI), PRINCE2 Foundation and Practitioner (PeopleCert/Axelos), CSM (Scrum Alliance), PSM I (Scrum.org), CompTIA Project+, the Google Project Management Certificate, and IPMA Level D. The exam fees on the slide change often, so check them before quoting.
+Common certifications: PMP and CAPM (from PMI), PRINCE2 Foundation and Practitioner (PeopleCert/Axelos), CSM (Scrum Alliance), PSM I (Scrum.org), CompTIA Project+, the Google Project Management Certificate, and IPMA Level D. Exam fees change often, so check them before quoting.
 
 The renewal terms are:
 

@@ -128,7 +128,7 @@ And because it is interactive (you act, the screen responds, continuously), the 
 ## Where GUIs can still be improved
 <!-- bite: ff9050ce-5cfc-4b4c-9395-66be5f329382 -->
 
-But GUIs can still be improved. The notes list five areas where work has been done:
+But GUIs can still be improved. Work has been done in five areas:
 
 1. Scrolling interfaces: making it easier to move through large documents
 2. Manipulation of desktop icons: better ways to move, arrange and organise icons and files.

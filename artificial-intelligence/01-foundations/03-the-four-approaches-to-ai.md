@@ -95,7 +95,7 @@ If your program solves a puzzle in the same steps and makes the same mistakes as
 
 The third box wants the machine to think *correctly*, following the laws of logic. This goes back to Aristotle and his patterns of correct argument: "All men are mortal. Socrates is a man. So Socrates is mortal."
 
-The idea is that if you write the problem in logic, a program can reason its way to the answer. There are two problems with this, and the course slides name both:
+The idea is that if you write the problem in logic, a program can reason its way to the answer. There are two problems with this, and both have names:
 
 1. **Not everything fits into logic.** Logic handles "true" and "false" well, but struggles with uncertainty: "the road is *probably* clear."
 2. **It can be too slow.** Even when a problem fits, working through every logical step can take more time than you have. The reasoning needs guidance about which steps to try first.

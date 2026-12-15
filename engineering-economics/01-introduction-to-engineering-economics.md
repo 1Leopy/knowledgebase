@@ -13,7 +13,7 @@ Nothing beyond everyday experience of money: paying for things, saving, borrowin
 
 After this lesson you will be able to:
 
-1. say what engineering economics is, in plain words and in the lecture's exam wording;
+1. say what engineering economics is, in plain words and in exam wording;
 2. list what it covers and how it differs from traditional economics;
 3. describe the engineer's role in decision making and the seven steps of an engineering economic decision.
 
@@ -22,9 +22,9 @@ After this lesson you will be able to:
 
 An engineering solution is only good if it also makes financial sense. A bridge that stands but costs three times what the state can pay is not a good solution. So this course teaches you how to put numbers on that.
 
-**Definition (your lecture version):** the application of economic concepts, principles and analytical tools to evaluate engineering options and guide decision making.
+**Definition (exam wording):** the application of economic concepts, principles and analytical tools to evaluate engineering options and guide decision making.
 
-Another wording in your notes: the application of economic techniques to the evaluation of design and engineering alternatives. Its job is to check whether a project is appropriate, estimate its value, and justify it from an engineering point of view.
+Another wording: the application of economic techniques to the evaluation of design and engineering alternatives. Its job is to check whether a project is appropriate, estimate its value, and justify it from an engineering point of view.
 
 ## Think of it like this
 <!-- bite: 7d1c05be-aac3-4a7e-9545-9ccb8c854d70 -->

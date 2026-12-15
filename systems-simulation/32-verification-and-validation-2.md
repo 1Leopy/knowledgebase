@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What validation and calibration are
 <!-- bite: c5926af8-3602-4d2b-8e68-0ed4cef876ab -->
 
-Lesson 31 checked that the model matches its design. This lesson checks the design against the world. First the toolbox of **validation methods**, then the **three-step approach** from the class notes that puts them in order, then **calibration**, the loop that fixes what validation finds.
+Lesson 31 checked that the model matches its design. This lesson checks the design against the world. First the toolbox of **validation methods**, then the **three-step approach** that puts them in order, then **calibration**, the loop that fixes what validation finds.
 
 ## Think of it like this
 <!-- bite: fd56096e-206c-42e0-9fbf-955465d97ed0 -->
@@ -64,8 +64,6 @@ Sensitivity analysis can test face validity too: ask the expert "if arrivals dou
 
 ## The three-step approach
 <!-- bite: 6c2e81ac-2f4a-40a1-8e3b-277bea082e75 -->
-
-From the class notes:
 
 1. **Build a model with high face validity.** Use all available information: talk to people who know the system, use observations and past studies. Face validity is subjective, but it is where an obviously wrong model is caught.
 2. **Validate the model's assumptions.** There are two kinds. **Structural assumptions** are about how the system works and is simplified: one line or several, how customers are served. **Data assumptions** must rest on reliable data and proper goodness-of-fit tests (lessons 27–29).

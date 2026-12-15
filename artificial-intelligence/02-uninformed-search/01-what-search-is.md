@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 In the last section you formulated the road trip: start in Lagos, drive along roads, stop when you're in Abuja, add up the kilometres. That told the computer *what* the problem is. It didn't tell it *how* to find the answer.
 
-Search is the *how*: the step-by-step method the computer follows to find the path. Formulation describes the puzzle; search is the plan for solving it. Your class notes define it like this:
+Search is the *how*: the step-by-step method the computer follows to find the path. Formulation describes the puzzle; search is the plan for solving it. Put formally:
 
 A one-sentence version for an exam: search is a method that can be used by computers to examine a problem space to find a goal. It is the systematic examination of states to find a path from the start (root) state to the goal state.
 
@@ -47,11 +47,11 @@ You've lost your keys somewhere in the house. You could run around checking rand
 ## Problem space and search space
 <!-- bite: c5dfd9bd-2114-471b-a1c2-12865125190a -->
 
-Your notes write **problem space ⟺ search space**. The two names mean the same thing.
+You'll see it written **problem space ⟺ search space**. The two names mean the same thing.
 
 The **problem space** is the state space you built in the last lesson: every state you can reach and the actions joining them. For the road trip, it's the seven cities and nine roads. When we start searching through it, we call it the **search space**. Same space, different name, depending on whether you're describing the problem or solving it.
 
-Your notes add one more line worth keeping: search forms the core component of many intelligent processes. Route planning, game playing, puzzle solving, timetabling and planning all come down to searching a space.
+One more line worth keeping: search forms the core component of many intelligent processes. Route planning, game playing, puzzle solving, timetabling and planning all come down to searching a space.
 
 ## The search tree
 <!-- bite: 61f153f1-c552-4a25-a353-55226f3e52e3 -->
@@ -93,11 +93,11 @@ loop:
 ## Data-driven search
 <!-- bite: e6489fdc-7e5d-496a-8d13-9e9685d0fd54 -->
 
-There's one more choice before we pick an order: which end do you start from? Your notes give two types of search.
+There's one more choice before we pick an order: which end do you start from? There are two types of search.
 
 **Data-driven search**, also known as **forward-driven** search or **forward chaining**, starts from an initial state and uses the allowed actions to move forward until a goal is reached.
 
-It's most useful when the initial data are given and it isn't clear what the goal is. Your notes' example is a system that analyses astronomical data and makes deductions about stars and planets. It gets a great deal of data but no direct goal. It's expected to work forward from the data and draw its own conclusions, and there's a huge number of possible conclusions it might reach.
+It's most useful when the initial data are given and it isn't clear what the goal is. An example is a system that analyses astronomical data and makes deductions about stars and planets. It gets a great deal of data but no direct goal. It's expected to work forward from the data and draw its own conclusions, and there's a huge number of possible conclusions it might reach.
 
 Our road trip is forward search too: start in Lagos and drive toward Abuja.
 
@@ -106,14 +106,14 @@ Our road trip is forward search too: start in Lagos and drive toward Abuja.
 
 **Goal-driven search**, also known as **backward chaining**, starts at the goal and works backwards toward a start state, by asking which moves could lead to the goal.
 
-It's useful when the goal is clearly specified. Your notes' example is medical diagnosis: the condition to check is known ("does this patient have malaria?"), but the rest of the data, such as the causes and symptoms that would confirm it, must be found. So you start from "malaria", ask "what would cause this?", and work back to the tests you need.
+It's useful when the goal is clearly specified. An example is medical diagnosis: the condition to check is known ("does this patient have malaria?"), but the rest of the data, such as the causes and symptoms that would confirm it, must be found. So you start from "malaria", ask "what would cause this?", and work back to the tests you need.
 
 A simple way to tell them apart: if you know where you're starting and have many possible destinations, go forward. If you know exactly where you want to end up and many places you might have started, go backward.
 
 ## The two main techniques
 <!-- bite: ee2e81e9-3e6b-481a-abc1-0799fe897eee -->
 
-Search methods split into two main families, and your notes name both:
+Search methods split into two main families:
 
 1. **Uninformed search**, also called **blind search**, has no information about how far the current state is from the goal. It only knows how to traverse the tree, visiting every node in a specific order. It's also called **exhaustive** or **brute-force** search. Because it uses nothing about the problem to guide it, it may not be very efficient.
 2. **Informed search**, also called **heuristic search**, uses information about the problem to guess which states are closer to the goal, and looks there first.
@@ -121,7 +121,7 @@ Search methods split into two main families, and your notes name both:
 ## The six uninformed methods
 <!-- bite: 5cba77b7-ed29-4c33-b0d5-3aa8f8b29dfd -->
 
-This section covers the six uninformed methods in your notes:
+This section covers six uninformed methods:
 
 1. Breadth-first search
 2. Depth-first search
@@ -163,7 +163,7 @@ Section 03 covers informed search.
 Try each one before you open the answer.
 
 1. <!-- q: gap id="33a65681" answers="problem space|state space;search space" -->
-   Your notes write ___ ⟺ ___: the space of states is called one name when describing the problem and another when solving it.
+   Fill in ___ ⟺ ___: the space of states is called one name when describing the problem and another when solving it.
 
    <details><summary>Answer</summary>
 
@@ -218,7 +218,7 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: 52c4559f-0afc-450d-a3b7-75f1b6369e1d -->
 
-You're done when you can define search in your notes' words, draw two levels of a search tree from any map, write the general search loop, and pick data-driven or goal-driven search for a given problem.
+You're done when you can define search in your own words, draw two levels of a search tree from any map, write the general search loop, and pick data-driven or goal-driven search for a given problem.
 
 Recap: search systematically examines states to find a path from the start to a goal. It builds a search tree, where one state can appear many times; graph search keeps an explored set to avoid that. Every method runs the same loop and differs only in which frontier node it takes next. Data-driven search goes forward from the data; goal-driven search goes backward from the goal.
 

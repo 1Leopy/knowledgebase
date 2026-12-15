@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What this lesson covers
 <!-- bite: fde35fd5-daf3-45cf-9134-2142b9829c02 -->
 
-In part 1 you traced UCS on the small graph from your notes. Now it's time for the real test: the road trip, where BFS returned 830 km and DFS returned 1,385 km.
+In part 1 you traced UCS on a small example graph. Now it's time for the real test: the road trip, where BFS returned 830 km and DFS returned 1,385 km.
 
 The trace has one moment worth watching closely. Abuja gets onto the frontier early, at a cost that *isn't* the best. What UCS does next is the reason for its "when to stop" rule.
 
@@ -101,8 +101,6 @@ When every step costs the same, UCS expands nodes in the same order as BFS: chea
 ## Advantages and disadvantages
 <!-- bite: 9bbc8bd6-5892-4f85-b863-c2a71091c15b -->
 
-From your notes:
-
 **Advantages:**
 
 1. It finds the cheapest path: the optimal, minimum-cost solution.
@@ -110,7 +108,7 @@ From your notes:
 
 **Disadvantages:**
 
-1. It can be slow, because it explores many possible paths to make sure of optimality. Your slides add that it can expand many cheap but useless nodes.
+1. It can be slow, because it explores many possible paths to make sure of optimality. It can also expand many cheap but useless nodes.
 2. It needs more memory, because it stores many options in the priority queue. It is not memory efficient.
 
 That first disadvantage is the important one. UCS spreads out evenly by cost in every direction, including directions that lead away from Abuja. It has no idea where Abuja *is*. Section 03 fixes that by giving the search a hint about direction.
@@ -242,7 +240,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="7666e51c" -->
-   Give UCS's two advantages and two disadvantages from your notes, and say which disadvantage informed search sets out to fix.
+   Give UCS's two advantages and two disadvantages, and say which disadvantage informed search sets out to fix.
 
    <details><summary>Answer</summary>
 

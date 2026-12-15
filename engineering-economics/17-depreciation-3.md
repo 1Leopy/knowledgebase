@@ -37,7 +37,7 @@ Cut a rope into pieces named by the years left: the first cut gets the longest p
 1. **Sum of the years' digits (SYD)**: This is $1 + 2 + \dots + n = \frac{n(n+1)}{2}$, the denominator every SYD fraction shares.
 2. **Remaining life (RF)**: This is the numerator for a year: $n$ in year 1, $n-1$ in year 2, down to $1$ in the last year. $D_t = \frac{RF}{SYD}(FC-SV)$.
 3. **Units of production**: This is depreciation by use: $\text{per unit} = \frac{FC-SV}{\text{total expected units}}$, times units produced in the year.
-4. **ACRS**: This is the Accelerated Cost Recovery System from the FE review slides — yearly charge $=$ cost $\times$ a table factor, salvage ignored.
+4. **ACRS**: This is the Accelerated Cost Recovery System — yearly charge $=$ cost $\times$ a table factor, salvage ignored.
 5. **MACRS**: This is the US legal successor to ACRS: starts with double declining balance, switches to straight line, half-year rule, salvage not subtracted.
 6. **Accumulated depreciation (AD)**: This is the running total charged so far, $AD(t) = AD(t-1) + D(t)$, and book value is $BV(t) = FC - AD(t)$ under every method.
 
@@ -62,7 +62,7 @@ The SYD formula above with its shrinking fractions made visible: $6/21, 5/21, \d
 
 **Formula.** $D_t = \frac{RF}{SYD}(FC-SV)$ with $SYD = \frac{n(n+1)}{2}$.
 
-**Knowns (lecture 6):** $FC = ₦6{,}000{,}000$, $SV = ₦600{,}000$, $n = 4$. **Want:** each year's charge $=?$
+**Knowns:** $FC = ₦6{,}000{,}000$, $SV = ₦600{,}000$, $n = 4$. **Want:** each year's charge $=?$
 
 ## Worked example 1 continued: fractions 4/10 to 1/10
 <!-- bite: 2d55c324-6c79-4c24-8c1a-9673dc52a5d6 -->
@@ -111,7 +111,7 @@ $$\text{Depreciation per unit} = \frac{FC - SV}{\text{total expected units}} \qq
 
 **Formula.** $\text{Per unit} = \frac{FC-SV}{\text{total expected units}}$, then $D_t = \text{per unit} \times \text{units produced in year } t$.
 
-**Knowns (class exercise, lecture 6):** $FC = ₦15{,}000{,}000$, $SV = ₦3{,}000{,}000$, expected output $120{,}000$ units; actual output $20{,}000$, $30{,}000$, $25{,}000$ in years 1–3. **Want:** each year's charge $=?$ and book value after year 3 $=?$
+**Knowns:** $FC = ₦15{,}000{,}000$, $SV = ₦3{,}000{,}000$, expected output $120{,}000$ units; actual output $20{,}000$, $30{,}000$, $25{,}000$ in years 1–3. **Want:** each year's charge $=?$ and book value after year 3 $=?$
 
 ## Worked example 3 continued: charging by output
 <!-- bite: 6e356567-6e70-4886-8867-bdff064e14e8 -->
@@ -122,14 +122,14 @@ $$\text{Depreciation per unit} = \frac{FC - SV}{\text{total expected units}} \qq
 - Year 3: 25,000 × 100 = ₦2,500,000
 - Book value after year 3 = 15,000,000 − 7,500,000 = **₦7,500,000**
 
-(The cost was hard to read in your lecture note. A classmate's note shows ₦15,000,000, which is what I used. If your question paper says another figure, change the first cost and redo the per-unit depreciation.)
+(If your question paper gives another first cost, change the first cost and redo the per-unit depreciation.)
 
 ![Units-of-production depreciation on a 15,000,000 naira machine at 100 naira per unit: output of 20,000 units charges 2,000,000 naira in year 1, 30,000 units charges 3,000,000 naira in year 2 and 25,000 units charges 2,500,000 naira in year 3, following use rather than time](images/ee-17-units.svg)
 
 ## Other methods: ACRS, MACRS and sinking fund
 <!-- bite: 849b0b06-06bd-4bd7-b229-bcdfbef823db -->
 
-- **ACRS:** the Accelerated Cost Recovery System (used in the FE review slides) takes the depreciation each year as cost times a table factor, and ignores salvage value. Example: cost $9,000 with factors 0.10, 0.18, 0.144 gives $900, $1,620 and $1,296, so book value after 3 years is $5,184. Compare with $6,360 under straight line (lesson 16).
+- **ACRS:** the Accelerated Cost Recovery System takes the depreciation each year as cost times a table factor, and ignores salvage value. Example: cost $9,000 with factors 0.10, 0.18, 0.144 gives $900, $1,620 and $1,296, so book value after 3 years is $5,184. Compare with $6,360 under straight line (lesson 16).
 - **MACRS:** a legal depreciation method used in the USA. It starts with double declining balance and switches to straight line, uses the half-year rule, and does not subtract salvage. In your course the main methods are straight line, double declining balance, sum-of-the-years digits and units of production.
 - **Sinking-fund depreciation:** the yearly charge is the amount you would deposit each year to build up (original value − salvage value) by the end of the life. It uses the A/F factor from lesson 06: D = (FC − SV)(A/F, i, n).
 
@@ -176,7 +176,7 @@ All three end at the same place, ₦600,000. The accelerated methods just get th
 
 - **SYD's pace is arithmetic, not physical.** Fractions $5/15, 4/15, \dots$ front-load depreciation by construction; nothing about the asset's actual wear follows $n, n-1, \dots$. It reaches salvage exactly, which DDB needed a floor to do — that tidiness is its real selling point.
 - **Units-of-production needs a trustworthy lifetime total.** Where output is genuinely measurable (hours, kilometres, units) it is the most honest method here; where it is guessed, it manufactures precision.
-- **ACRS/MACRS are United States tax law.** The FE-review slides use them, but Nigerian tax depreciation follows its own rules and rates. In an exam, use the method the question names; do not import MACRS tables unasked.
+- **ACRS/MACRS are United States tax law.** US exam material uses them, but Nigerian tax depreciation follows its own rules and rates. In an exam, use the method the question names; do not import MACRS tables unasked.
 
 ## Check your understanding
 <!-- bite: 6ffaaaa5-d77a-42ea-8351-44cedd11af87 -->

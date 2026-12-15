@@ -85,7 +85,7 @@ $$PW = \sum_{t=0}^{n} \frac{CF_t}{(1+i)^t} \qquad PW = -C_0 + A\,(P/A,i,n) + S\,
 
 $C_0$ is the first cost, $A$ the yearly net benefit (or cost), $S$ the salvage value and $n$ the life.
 
-> **Correction:** your lecture 5 writes the salvage term as S(F/P, i, n). Salvage comes at the end and you want its present value, so it is S(P/F, i, n).
+> **Watch out:** the salvage term is not S(F/P, i, n). Salvage comes at the end and you want its present value, so it is S(P/F, i, n).
 
 ## Seeing the present worth formula
 <!-- bite: 0bb21bfb-0e8d-446c-9231-e045d974622b -->
@@ -125,7 +125,7 @@ PW is positive, so **accept**: discounted at the 12% MARR, the project pays back
 
 **Formula.** The same $PW = -C_0 + A\,(P/A,i,n)$ for each machine, over the same $n = 4$ years.
 
-**Knowns (lecture 5):** Machine A: $C_0 = ₦3{,}000{,}000$, $A = ₦1{,}200{,}000$ a year. Machine B: $C_0 = ₦4{,}200{,}000$, $A = ₦1{,}700{,}000$ a year. MARR $= 10\%$. **Want:** $PW(A) = ?$ and $PW(B) = ?$
+**Knowns:** Machine A: $C_0 = ₦3{,}000{,}000$, $A = ₦1{,}200{,}000$ a year. Machine B: $C_0 = ₦4{,}200{,}000$, $A = ₦1{,}700{,}000$ a year. MARR $= 10\%$. **Want:** $PW(A) = ?$ and $PW(B) = ?$
 
 ## Worked example 2 continued: both machines discounted
 <!-- bite: e7255346-0552-42b7-9d56-3e96c45c31da -->
@@ -135,7 +135,7 @@ PW is positive, so **accept**: discounted at the 12% MARR, the project pays back
 - $PW(A) = -3{,}000{,}000 + 1{,}200{,}000 \times 3.16986545 = \mathbf{₦803{,}838.54}$
 - $PW(B) = -4{,}200{,}000 + 1{,}700{,}000 \times 3.16986545 = \mathbf{₦1{,}188{,}771.26}$
 
-(Your lecture's rounded table factor $3.1699$ gives ₦803,880 and ₦1,188,830 — the same answers to table rounding.)
+(The rounded table factor $3.1699$ gives ₦803,880 and ₦1,188,830 — the same answers to table rounding.)
 
 PW(B) is bigger, so Machine B is preferred. Both lives are 4 years, so the comparison is fair.
 
@@ -149,7 +149,7 @@ PW(B) is bigger, so Machine B is preferred. Both lives are 4 years, so the compa
 
 **Formula.** $NPW = PW(\text{benefits}) - PW(\text{costs})$, with $PW(\text{costs}) = C_0 + \text{yearly cost}\,(P/A,i,n) - S\,(P/F,i,n)$.
 
-**Knowns (slides):** $i = 9\%$, $n = 10$; first cost $\$50{,}000$, operating cost $\$2{,}000$ a year, income $\$9{,}000$ a year, salvage $\$10{,}000$. $(P/A, 9\%, 10) = 6.41765770$, $(P/F, 9\%, 10) = 0.42241081$. **Want:** NPW $=?$ and the minimum yearly benefit $=?$
+**Knowns:** $i = 9\%$, $n = 10$; first cost $\$50{,}000$, operating cost $\$2{,}000$ a year, income $\$9{,}000$ a year, salvage $\$10{,}000$. $(P/A, 9\%, 10) = 6.41765770$, $(P/F, 9\%, 10) = 0.42241081$. **Want:** NPW $=?$ and the minimum yearly benefit $=?$
 
 ## Worked example 3 continued: benefits against costs
 <!-- bite: 6b9e2657-3f67-4585-a053-8a7a26ae818b -->
@@ -162,7 +162,7 @@ PW(B) is bigger, so Machine B is preferred. Both lives are 4 years, so the compa
 
 The minimum yearly benefit that makes NPW zero is $\frac{58{,}611.21}{6.41765770} = \mathbf{\$9{,}132.80}$ a year — the same rearrangement as worked example 4, next.
 
-> **Correction:** the slides give $9,312.44. 58,612 ÷ 6.418 = $9,132.44 (two digits swapped), on the slides' rounded factors.
+> **Watch out:** 58,612 ÷ 6.418 = $9,132.44 with these rounded factors; it's easy to swap two digits and write $9,312.44.
 
 ## Seeing worked example 3
 <!-- bite: 2273716d-3c5c-46f3-8cb9-9d8a414a7a00 -->
@@ -340,7 +340,7 @@ You can classify alternatives, state the ground rules, explain the MARR, and acc
 ## About this lesson
 <!-- bite: 01ad0ce9-170e-4f82-b216-eaa050d2bf6e -->
 
-**Level:** Beginner. **Covers:** types of alternatives, the four ground rules, the MARR, the present worth method and its decision rules, in four formula-first worked examples (a single-project accept/reject, the lecture's Machine A and B with exact factors, the slides' dump truck benefits-versus-costs with its correction, and rearranging PW = 0 for a minimum benefit), each pictured, with a pitfalls bite and a worked-problems quiz.
+**Level:** Beginner. **Covers:** types of alternatives, the four ground rules, the MARR, the present worth method and its decision rules, in four formula-first worked examples (a single-project accept/reject, Machine A and B with exact factors, the slides' dump truck benefits-versus-costs with its correction, and rearranging PW = 0 for a minimum benefit), each pictured, with a pitfalls bite and a worked-problems quiz.
 
 **Where it sits:** lesson 11 of 38, part 1 of 4 on comparing alternatives.
 

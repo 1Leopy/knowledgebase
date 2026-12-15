@@ -126,7 +126,7 @@ $$\text{Free float} = \min(ES \text{ of successors}) - EF$$
 
 The fence shows the difference. C has total float 3, but its free float is E's ES (4) minus C's EF (4) = **0**. If C slips a day, E must start a day later too, though the project doesn't move. E has free float 8 − 5 = **3**: it can slip three days and nobody else notices.
 
-Use the lecturer's wording in the exam, but know the difference.
+Use whichever wording your exam uses, but know the difference.
 
 ## Worked example 2: when two paths tie for critical
 <!-- bite: fe9ed474-7442-4766-949e-daf2bc1d31ac -->

@@ -58,7 +58,7 @@ Agencies put direct constraints on the designer in the interests of protecting s
 - Consumer Product Safety Commission (CPSC).
 - Department of Homeland Security (DHS).
 
-These are American agencies, because the lecture material follows American textbooks. In Nigeria, bodies like the Standards Organisation of Nigeria (SON) do similar work.
+These are American agencies, because most design textbooks are American. In Nigeria, bodies like the Standards Organisation of Nigeria (SON) do similar work.
 
 If these aspects cannot be covered by the functional design, then warnings must always be attached to the product, and user manuals must ensure safe operating procedures and conditions. That's why a hair dryer says "do not use in the bath".
 

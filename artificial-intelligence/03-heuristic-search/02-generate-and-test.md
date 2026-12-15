@@ -13,7 +13,7 @@ Read [[artificial-intelligence/03-heuristic-search/01-heuristics-and-heuristic-s
 
 After this lesson you will be able to:
 
-1. write the three steps of the generate-and-test algorithm from your class notes;
+1. write the three steps of the generate-and-test algorithm;
 2. run generate-and-test by hand on a small problem and count the tests;
 3. explain why the generator decides whether the method is blind or heuristic;
 4. say how hill climbing grows out of generate-and-test.
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What generate and test is
 <!-- bite: a69dabd8-c1a2-4f54-b270-8efbd5e74800 -->
 
-Your notes put generate-and-test in the heuristic search lecture, and give it as three steps:
+Generate-and-test belongs with heuristic search, and it has three steps:
 
 1. **Generate** a possible solution. This can be either a point in the problem space or a path from the initial state.
 2. **Test** whether the possible solution is a real solution, by comparing the state reached with the set of goal states.
@@ -97,7 +97,7 @@ That's **hill climbing**, lesson 07. It's generate-and-test where the test gives
 <!-- bite: a9249f6e-0910-4d6f-8cb7-c3fca78c01df -->
 
 - **Thinking generate-and-test is always blind.** With an exhaustive generator it is; with a heuristic generator it isn't. The generator decides.
-- **Forgetting it can generate paths, not only states.** Your notes say a candidate can be a point in the problem space *or* a path from the initial state, such as a whole route to test against the goal.
+- **Forgetting it can generate paths, not only states.** A candidate can be a point in the problem space *or* a path from the initial state, such as a whole route to test against the goal.
 - **Using it on a huge space with a blind generator.** It's complete in theory but too slow in practice.
 
 ## Check your understanding

@@ -206,7 +206,7 @@ boundary_fill(x, y, fill, boundary):
 ## 5. 4-connected versus 8-connected
 <!-- bite: af51ec93-1028-42b2-91af-631094e1263f -->
 
-**This is which neighbours the fill spreads to** — what "4-connected polygons, 8-connected polygons" in class notes means.
+**This is which neighbours the fill spreads to** — what "4-connected polygons, 8-connected polygons" means.
 
 **The key difference is leaking.** A boundary drawn as a diagonal line has pixels that touch only at corners:
 

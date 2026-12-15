@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 Imagine a padlock with 3 dials, each with 10 digits. There are $10 \times 10 \times 10 = 1{,}000$ combinations. Add one dial, and there are 10,000. Every extra dial multiplies the work by 10. With 12 dials, there are a trillion combinations, and trying one a second would take over 30,000 years.
 
-That's **combinatorial explosion**: each new variable *multiplies* the number of possibilities instead of adding to it. Your notes define it as an exponential or polynomial increase in complexity depending on the number of input variables and the number of states each input variable can take.
+That's **combinatorial explosion**: each new variable *multiplies* the number of possibilities instead of adding to it. Put formally, it's an exponential or polynomial increase in complexity depending on the number of input variables and the number of states each input variable can take.
 
 It's the single biggest reason AI is hard, and it's why the rest of this subject spends so much time on clever search.
 
@@ -37,7 +37,7 @@ You're choosing an outfit: 3 shirts, 3 trousers, 3 pairs of shoes. That's $3 \ti
 ## The three problems of AI
 <!-- bite: d5a27623-1413-44f7-9822-4507c8204358 -->
 
-Your notes list three central problems AI has to solve:
+AI has three central problems to solve:
 
 1. **Knowledge representation**: how to describe what we know about the world so a program can use it.
 2. **Knowledge acquisition**: how to get that knowledge into the program in the first place.
@@ -48,7 +48,7 @@ The third is where combinatorial explosion hits. Applying knowledge means trying
 ## Counting the explosion: z to the power n
 <!-- bite: 9c7f124a-01b5-4ccf-b880-a2b163e0a6cd -->
 
-Your notes draw it with one parameter that can take 3 different values. One parameter: 3 possibilities. Two parameters: each value of the first goes with each value of the second, so $3 \times 3 = 3^2 = 9$. Three parameters: $3^3 = 27$.
+Picture it with one parameter that can take 3 different values. One parameter: 3 possibilities. Two parameters: each value of the first goes with each value of the second, so $3 \times 3 = 3^2 = 9$. Three parameters: $3^3 = 27$.
 
 In words: if each of $n$ variables can be in any of $z$ states, the total number of combinations is $z$ multiplied by itself $n$ times.
 
@@ -66,7 +66,7 @@ Each extra variable multiplies the possibilities, so the count runs away from qu
 ## Ways a problem can grow
 <!-- bite: df7a3248-0e10-4699-bc71-9eb31195099a -->
 
-Your notes use the $O(\,)$ notation to compare how fast the work grows as the input size $n$ grows:
+The $O(\,)$ notation compares how fast the work grows as the input size $n$ grows:
 
 1. **Constant, $O(1)$**: the work doesn't grow at all, like looking up item number 5 in a list.
 2. **Linear, $O(n)$**: double the input, double the work, like reading every name on a list.

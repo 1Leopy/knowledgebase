@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What reading a Bode plot backwards is
 <!-- bite: 9442b8dd-d436-4dd6-b060-1756c63d866f -->
 
-Lessons 26 and 27 went from a transfer function to its Bode plot and margins. The course notes' chapter 12 also goes the other way: given a *measured* Bode plot, what's the system? And it uses the simplest design tool there is, the gain, to set the margins. Finally it looks at the *closed* loop's frequency response, which connects back to overshoot.
+Lessons 26 and 27 went from a transfer function to its Bode plot and margins. You can also go the other way: given a *measured* Bode plot, what's the system? And it uses the simplest design tool there is, the gain, to set the margins. Finally it looks at the *closed* loop's frequency response, which connects back to overshoot.
 
 ## Think of it like this
 <!-- bite: da751023-beb4-438a-ba83-7f6809a6f8b1 -->
@@ -49,7 +49,7 @@ At low frequency only the gain and the integrators matter, so the first slope gi
 2. **Type 1**: $-20$ dB per decade. Extended, it passes through $20\log K_v$ dB at $\omega = 1$, and crosses 0 dB at $\omega = K_v$.
 3. **Type 2**: $-40$ dB per decade. Extended, it passes through $20\log K_a$ dB at $\omega = 1$, and crosses 0 dB at $\omega = \sqrt{K_a}$.
 
-The course notes' example 2: the plot starts at $-40$ dB per decade (type 2), and its extension crosses 0 dB at 3 rad/s. So $K_a = 3^2 = 9$, matching the 19.1 dB it shows at $\omega = 1$ ($20\log 9 = 19.1$). Their example 3 is flat at 25 dB: type 0, $K_p = 10^{25/20} = 17.8$.
+An example: the plot starts at $-40$ dB per decade (type 2), and its extension crosses 0 dB at 3 rad/s. So $K_a = 3^2 = 9$, matching the 19.1 dB it shows at $\omega = 1$ ($20\log 9 = 19.1$). Their example 3 is flat at 25 dB: type 0, $K_p = 10^{25/20} = 17.8$.
 
 ## The transfer function from the slopes
 <!-- bite: 2a23df7a-1ff9-4556-a881-5140d22a805e -->
@@ -113,7 +113,7 @@ The closed loop from the worked example below, $\zeta = 0.456$ and $\omega_n = 4
 ## Worked: bandwidth from a step specification
 <!-- bite: 3a30a173-4794-46da-8531-1b33c95b563f -->
 
-The course notes' example 6: what closed-loop bandwidth gives 20% overshoot and a 2 s settling time?
+Another example: what closed-loop bandwidth gives 20% overshoot and a 2 s settling time?
 
 1. 20% overshoot: $\zeta = 0.456$.
 2. Settling: $4/(\zeta\omega_n) = 2$, so $\omega_n = 4.39$ rad/s.

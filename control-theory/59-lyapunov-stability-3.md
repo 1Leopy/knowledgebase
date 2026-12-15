@@ -93,7 +93,7 @@ A famous example (MIT 13.5): a crude model of a fluid layer heated from below, w
 
 $$\dot{x} = \sigma(y - x), \qquad \dot{y} = rx - y - xz, \qquad \dot{z} = xy - bz$$
 
-with $\sigma$, $r$, $b$ positive. For $r < 1$ (gentle heating) the notes show the origin is globally stable. Take $V = x^2/\sigma + y^2 + z^2$. The $xz$ and $xy$ terms cancel, leaving
+with $\sigma$, $r$, $b$ positive. For $r < 1$ (gentle heating) the origin is globally stable. Take $V = x^2/\sigma + y^2 + z^2$. The $xz$ and $xy$ terms cancel, leaving
 
 $$\dot{V} = -2\left[\left(x - \tfrac{1+r}{2}y\right)^2 + \left(1 - \left(\tfrac{1+r}{2}\right)^2\right)y^2 + bz^2\right]$$
 

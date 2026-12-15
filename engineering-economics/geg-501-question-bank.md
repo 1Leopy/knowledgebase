@@ -71,7 +71,7 @@ BA produces and sells two products. W sells for ₦8 per unit with a total varia
 
 → [[engineering-economics/28-break-even-analysis-3|28 — Break-Even Analysis 3]]
 
-> The scan does not show the budgeted sales figure for part (i), so your paper may have given it separately. If it did not, ask your lecturer which figure to use. Note too that the fixed cost here (₦43,000) differs from the lecture's similar example (₦43,890), so the number of mixes won't come out whole.
+> The scan does not show the budgeted sales figure for part (i), so your paper may have given it separately. If it did not, state the figure you assume. Note too that the fixed cost here (₦43,000) differs from a similar worked example (₦43,890), so the number of mixes won't come out whole.
 
 ---
 
@@ -84,7 +84,7 @@ The scan has handwritten circles on some answers. They may not be right, so work
 - **Questions 1, 2, 5–8, 10, 13–25, 28–35, 37, 39–50:** projects, planning, the project manager's roles, the charter, communication, contracts, Gantt and WBS, monitoring, evaluation, mission and vision, project analysis. → [[engineering-economics/37-projects-1|37 — Projects 1]] and [[engineering-economics/38-projects-2|38 — Projects 2]], with [[engineering-economics/01-introduction-to-engineering-economics|01]] and [[engineering-economics/35-capital-budgeting-1|35]]
 - **Question 3:** a sum of ₦1,000 at 10% interest compounded annually: its value after 2 years. → [[engineering-economics/05-time-value-of-money-2|05 — Time Value of Money 2]]
 - **Question 4:** the firm's investment decision is generally known as … → [[engineering-economics/35-capital-budgeting-1|35 — Capital Budgeting 1]]
-- **Question 9:** which knowledge area does activity resource estimating occur in? Not covered in the materials. In the standard project management guide (PMBOK), activity resource estimating belongs to time (schedule) management, so the answer circled on the scan (procurement) looks doubtful. Check with your lecturer. → [[engineering-economics/38-projects-2|38 — Projects 2]] for background
+- **Question 9:** which knowledge area does activity resource estimating occur in? Not covered in the materials. In the standard project management guide (PMBOK), activity resource estimating belongs to time (schedule) management, so the answer circled on the scan (procurement) looks doubtful. → [[engineering-economics/38-projects-2|38 — Projects 2]] for background
 - **Question 11:** classification of assets (which is the exception). → [[engineering-economics/38-projects-2|38 — Projects 2]]
 - **Question 12:** cash outlay ₦200,000 and annual inflow ₦50,000 for 10 years: the payback period. → [[engineering-economics/14-comparing-alternatives-4|14 — Comparing Alternatives 4]]
 - **Question 26:** the rate that equates the present value of cash inflows with the present value of cash outflows. → [[engineering-economics/13-comparing-alternatives-3|13 — Comparing Alternatives 3]]
@@ -142,9 +142,9 @@ Amounts are in rupees in the booklet. Indian digit grouping writes 10,00,000 for
 
 </details>
 
-### Lecture practice questions
+### Practice questions
 
-Your own lecture practice questions (the machine in lecture 6, the dump truck, the cost sheet and break-even examples, the decision tables in the risk unit) are worked in lessons 03, 11, 16 to 17, 24 and 26 to 28. Use them for extra practice on the same topics.
+The course practice questions (the units-of-production machine, the dump truck, the cost sheet and break-even examples, the decision tables in the risk unit) are worked in lessons 03, 11, 16 to 17, 24 and 26 to 28. Use them for extra practice on the same topics.
 
 ---
 

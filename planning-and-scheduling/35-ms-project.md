@@ -25,7 +25,7 @@ You have run every pass by hand for 34 lessons. What changes when software runs 
 
 Everything in it is built on the objects this subject has taught: tasks with durations, links between them, resources assigned to tasks, a calendar of working days, and a saved **baseline** to track against.
 
-Those concepts are the same in every version. Button names, menus and ribbon layouts differ between versions and editions, so map each concept to your own version's label when you sit at the machine, and follow your lecturer's lab instructions for the clicks.
+Those concepts are the same in every version. Button names, menus and ribbon layouts differ between versions and editions, so map each concept to your own version's label when you sit at the machine, and follow your lab instructions for the clicks.
 
 ## Think of it like this
 <!-- bite: ffe19542-2154-45f4-b8f7-af751303e108 -->

@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What machine learning is
 <!-- bite: 48abf378-a45e-48a1-ae1f-ad8afed4adc5 -->
 
-You already know machine learning means learning from examples. My class notes put it like this.
+You already know machine learning means learning from examples. Here's a fuller definition.
 
 Machine learning is about extracting knowledge from data. It is also known as predictive analytics or statistical learning. ML teaches systems to think and understand like humans by learning from the data.
 
@@ -30,7 +30,7 @@ Machine learning is about extracting knowledge from data. It is also known as pr
 2. Unsupervised
 3. Reinforcement
 
-My class notes stop at these three. You'll also hear of **semi-supervised** and **self-supervised** learning (it's how chatbots are trained), so this subject teaches all five: supervised here, the rest in the next three lessons.
+Those are the three main types. You'll also hear of **semi-supervised** and **self-supervised** learning (it's how chatbots are trained), so this subject teaches all five: supervised here, the rest in the next three lessons.
 
 ## Think of it like this
 <!-- bite: 4b4e4219-94d6-43ce-85b3-626bd2f9bd66 -->
@@ -43,7 +43,7 @@ Think of three ways a child learns.
 
 ![Three panels. Supervised: animal cards each tagged dog or cat, then a new animal the child names "cat!" alone; every example has its answer. Unsupervised: circles and squares poured out mixed, then sorted into a pile of circles and a pile of squares that nobody named; no answers, find the groups. Reinforcement: a bicycle, then wobble, fall (ouch), try again, ride; the falls are the teacher, only a result after each try. Caption: same child, what changes is what comes with each example.](../images/ml-child-learns.svg)
 
-Those are the three types in my notes: **supervised**, **unsupervised** and **reinforcement**.
+Those are the three main types: **supervised**, **unsupervised** and **reinforcement**.
 
 ## Where the picture stops working
 <!-- bite: 964e661b-3fef-484a-9b4a-22808651d221 -->
@@ -125,7 +125,7 @@ Notice what all four share: somebody, at some point, wrote down the right answer
 ## How supervised learning works
 <!-- bite: 0b89bb84-a81a-4b63-b2bb-b8dbbbdd33f2 -->
 
-So how do you actually do supervised learning, from a notebook to a model you can trust? These are the steps from my notes, in order.
+So how do you actually do supervised learning, from a notebook to a model you can trust? Here are the steps, in order.
 
 1. Collect a dataset
 2. Split the dataset

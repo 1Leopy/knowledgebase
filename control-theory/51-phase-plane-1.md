@@ -74,7 +74,7 @@ Imagine a marble rolling on a tilted, bumpy tray, seen from above. Wherever you 
 
 At each point $x = (x_1, x_2)$, the equations give a velocity $f(x) = (f_1(x), f_2(x))$. Draw it as a small arrow there. Do this at enough points and you get a **vector field diagram**.
 
-A tiny example from the lecture: for $f(x) = (2x_1^2,\ x_2)$, at the point $(1, 1)$ the arrow is $(2, 1)$, so a step of one unit along it takes you to $(1, 1) + (2, 1) = (3, 2)$.
+A tiny example: for $f(x) = (2x_1^2,\ x_2)$, at the point $(1, 1)$ the arrow is $(2, 1)$, so a step of one unit along it takes you to $(1, 1) + (2, 1) = (3, 2)$.
 
 The key fact: the arrow at a point is **tangent to the trajectory through that point**, because the trajectory's slope is
 
@@ -110,7 +110,7 @@ One thing is lost: **time is eliminated.** Isoclines give the shape of trajector
 ## Isoclines of the pendulum
 <!-- bite: 34535fdb-be45-4bc7-bc06-d871c552ef58 -->
 
-Take the lecture's frictionless pendulum with $g/L = 1$: $\dot{x}_1 = x_2$, $\dot{x}_2 = -\sin x_1$. The slope is $S = -\sin x_1/x_2$, so the isocline for slope $c$ is
+Take the frictionless pendulum with $g/L = 1$: $\dot{x}_1 = x_2$, $\dot{x}_2 = -\sin x_1$. The slope is $S = -\sin x_1/x_2$, so the isocline for slope $c$ is
 
 $$x_2 = -\frac{1}{c}\sin x_1$$
 

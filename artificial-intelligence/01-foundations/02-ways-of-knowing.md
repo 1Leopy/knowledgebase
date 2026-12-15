@@ -35,20 +35,20 @@ Imagine three helpers in a kitchen. The first has a huge recipe book and can fin
 ## Defining intelligence
 <!-- bite: a716c7fa-d550-416d-b770-34981570bf19 -->
 
-Your notes start with an honest admission: intelligence **cannot be defined exactly**, but it **can be identified or recognised**. You know an intelligent answer when you see one, even if you can't write a formula for "intelligent".
+Start with an honest admission: intelligence **cannot be defined exactly**, but it **can be identified or recognised**. You know an intelligent answer when you see one, even if you can't write a formula for "intelligent".
 
 So we define intelligence by **intelligent behaviour**: what an intelligent person (or system) does, and how they use their sources of knowledge. That's the same move the course makes for AI in [[artificial-intelligence/01-foundations/03-the-four-approaches-to-ai|The Four Approaches to AI]]: judge the system by what it does.
 
-Why do we need to know things at all? Your notes answer in one line: **we need to know in order to make decisions, and take the necessary actions.**
+Why do we need to know things at all? The answer fits in one line: **we need to know in order to make decisions, and take the necessary actions.**
 
 ## Way 1: recall
 <!-- bite: e36bd8f7-2ebf-426b-aa3c-9e175f252fa0 -->
 
 **Recall** is knowing by remembering: you know it from experience, so you bring it back.
 
-Your notes make a sharp point: **books have more recall capacity than humans**. A library remembers more than any person, and on a computer, recall is handled by a **database** (a collection of data). So recall, on its own, doesn't demand intelligence. Storing and fetching is something machines do better than we do.
+Here's a sharp point: **books have more recall capacity than humans**. A library remembers more than any person, and on a computer, recall is handled by a **database** (a collection of data). So recall, on its own, doesn't demand intelligence. Storing and fetching is something machines do better than we do.
 
-Recall also has problems, which your notes list:
+Recall also has problems:
 
 1. There are **too many things** to recall.
 2. Some experiences are **better not recalled** at all.
@@ -58,14 +58,14 @@ Recall also has problems, which your notes list:
 
 **Calculation** is knowing by working it out with a fixed procedure, like long multiplication.
 
-Your notes point out that **tabulation (calculation) can be routinely mechanised**: a calculator does it faster and more reliably than you. But calculating machines **cannot offer solutions that have not been anticipated**. They do exactly what the procedure says, nothing more.
+**Tabulation (calculation) can be routinely mechanised**: a calculator does it faster and more reliably than you. But calculating machines **cannot offer solutions that have not been anticipated**. They do exactly what the procedure says, nothing more.
 
 And calculation has its own problem: it's **restricted to numbers**. It's numerical manipulation. It can tell you that 1 + 1 = 2, but not what to *conclude* from that, unless someone has written the rule in advance.
 
 ## Way 3: reasoning
 <!-- bite: 9f0d8834-75af-48c8-aa5b-f084af35d503 -->
 
-**Reasoning** is knowing by inferring something new from what you already know. Your notes say it **involves a lot of symbolic manipulation, and it involves intelligence**.
+**Reasoning** is knowing by inferring something new from what you already know. It **involves a lot of symbolic manipulation, and it involves intelligence**.
 
 Their example: 1 apple and 1 cherry. Calculation on its own is stuck: an apple and a cherry aren't the same thing, so you can't just add them. Reasoning says: both are **fruits**, so that's 2 fruits. It manipulates *symbols* (the idea "fruit"), not just numbers, and reaches a conclusion nobody wrote down for this case.
 
@@ -74,7 +74,7 @@ So, to answer the exam question directly: **reasoning is the way of knowing that
 ## From the world to a decision
 <!-- bite: 626af27f-ce14-4890-b5be-5c369d7fe8ec -->
 
-How do these ways of knowing connect to the world? Your notes describe a chain:
+How do these ways of knowing connect to the world? They form a chain:
 
 ![How a person turns the environment into action: sensing, then perception, then knowing by recall, calculation or reasoning, then a decision and an action.](../images/gp-knowing-loop.svg)
 
@@ -93,7 +93,7 @@ That's the agent loop you'll meet properly in [[artificial-intelligence/01-found
 ## Data, information and knowledge
 <!-- bite: a6da32e3-58ea-4d85-802d-add1a295dd2a -->
 
-The exams also ask you to explain the three ways of knowing "in the light of the data–knowledge continuum". Your notes define the three steps:
+The exams also ask you to explain the three ways of knowing "in the light of the data–knowledge continuum". The three steps are:
 
 ![The data to knowledge continuum: data, raw facts and figures, becomes information when processed and organised, and information becomes knowledge when it comes with rules for applying it.](../images/gp-data-knowledge.svg)
 
@@ -111,7 +111,7 @@ Now connect the continuum to the three ways of knowing. Recall mostly brings bac
 
 How does reasoning manage the apple-and-cherry trick? With a **concept**.
 
-A **concept** is a meaningful representation of a class of like objects, based on their core features. "Fruit" is a concept; so is "bird". Using concepts is a way of engaging in symbolic manipulation. Your notes add that **cognition is based on propositions**: statements that connect two or more concepts, such as "birds can fly".
+A **concept** is a meaningful representation of a class of like objects, based on their core features. "Fruit" is a concept; so is "bird". Using concepts is a way of engaging in symbolic manipulation. **Cognition is based on propositions**: statements that connect two or more concepts, such as "birds can fly".
 
 Concepts matter because **we do not have enough memory** to remember every single object separately. With the concept "bird", you know a lot about a bird you've never seen. That's **cognitive efficiency**: the ability to know a lot from the little you know. It measures how much you get out compared with how much you put in.
 

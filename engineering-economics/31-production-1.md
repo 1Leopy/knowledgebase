@@ -282,7 +282,7 @@ You can define production and the production function, tell the short run from t
 ## About this lesson
 <!-- bite: bcb1324b-e169-408b-9c74-d4af2e5048c1 -->
 
-**Level:** Beginner. **Covers:** production and the production function, short/long run, isoquants, MRTS and isoquant properties, in three worked examples (the handout's 20-unit isoquant with MRTS 4-3-2-1 read step by step, a fresh 60-unit isoquant charted with diminishing swaps, and the perfect-substitutes straight line), with pitfalls and limits bites and a worked-problems quiz.
+**Level:** Beginner. **Covers:** production and the production function, short/long run, isoquants, MRTS and isoquant properties, in three worked examples (a 20-unit isoquant with MRTS 4-3-2-1 read step by step, a fresh 60-unit isoquant charted with diminishing swaps, and the perfect-substitutes straight line), with pitfalls and limits bites and a worked-problems quiz.
 
 **Where it sits:** lesson 31 of 38, part 1 of 2 on production.
 

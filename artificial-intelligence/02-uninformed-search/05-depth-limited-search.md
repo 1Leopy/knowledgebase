@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 The last lesson ended with DFS's worst habit: on an infinite branch, it goes down forever and never comes back. Depth-limited search fixes that with a simple rule.
 
-Pick a number $\ell$, the **depth limit**. DLS runs exactly like DFS, except that a node at depth $\ell$ is treated as if it has no children. The search never goes below that line. Your notes put it in one sentence:
+Pick a number $\ell$, the **depth limit**. DLS runs exactly like DFS, except that a node at depth $\ell$ is treated as if it has no children. The search never goes below that line. In one sentence:
 
 A one-sentence version for an exam: DLS is just DFS with a maximum depth. It sets a boundary to prevent an infinite path.
 
@@ -37,7 +37,7 @@ You're exploring a cave with a rope tied to the entrance, and the rope is only 5
 ## Reading the depth-limit diagram
 <!-- bite: 336f5c9e-3940-4c6b-b44d-9a8ca8ca8b93 -->
 
-Your notes ask "explain depth limit search diagram??", so let's read one carefully. Here's the 15-node tree from your notes, with a depth limit of 2:
+A depth-limited search diagram is worth reading carefully. Here's a 15-node tree, with a depth limit of 2:
 
 ![A 15-node tree, A at the top, B and C, then D to G, then H to O; a depth limit of 2 is drawn under D to G, and H to O below it are greyed out because depth-limited search never visits them.](../images/se-dls-tree.svg)
 
@@ -53,7 +53,7 @@ So if the goal were, say, M, DLS with limit 2 would never find it, even though i
 ## Two ways to fail
 <!-- bite: 875e7e0b-78b6-435d-9257-d3319c03c361 -->
 
-When DLS doesn't find the goal, there are two very different reasons, and your notes give each its own name:
+When DLS doesn't find the goal, there are two very different reasons, and each has its own name:
 
 1. **Standard failure value**: the problem has no solution at all. DLS explored everything and never hit the limit, so there's nothing out there.
 2. **Cutoff failure value**: the problem has no solution *within the given depth limit*. DLS hit the limit somewhere, so a solution might exist deeper down.
@@ -87,7 +87,7 @@ The route is Lagos → Benin → Lokoja → Abuja, 830 km, the same as BFS found
 ## Choosing the limit
 <!-- bite: c5f54c12-d412-4969-b4d6-066d50d1cf3b -->
 
-DLS is only as good as its limit. Too small, and you miss the goal (as $\ell = 2$ did). Too big, and you waste time exploring deep branches you didn't need. Your slides say it: if $\ell$ is too small the goal is missed; if too large, the search is wasteful.
+DLS is only as good as its limit. Too small, and you miss the goal (as $\ell = 2$ did). Too big, and you waste time exploring deep branches you didn't need. In short: if $\ell$ is too small the goal is missed; if too large, the search is wasteful.
 
 Sometimes you know a good limit from the problem itself. On our map, every city can reach every other city in at most 3 roads. That number, the most roads you need between any two places, is called the **diameter** of the map. Any limit of at least 3 is guaranteed to find a route to anywhere. On a map of Nigeria's 36 state capitals you'd know roughly how many roads any trip needs, and set the limit from that.
 
@@ -105,8 +105,6 @@ Here $\ell$ is the depth limit:
 
 ## Advantages and disadvantages
 <!-- bite: 52d60cd9-873b-4fc7-8720-3cc362f89cc0 -->
-
-From your notes:
 
 **Advantages:**
 
@@ -186,7 +184,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="e8c68417" -->
-   Your notes say DLS "can solve the drawback of the infinite path of DFS". Explain how, and what new drawback it brings.
+   DLS solves the infinite-path drawback of DFS. Explain how, and what new drawback it brings.
 
    <details><summary>Answer</summary>
 

@@ -213,7 +213,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   There's no rule that letters must be odd. The other three are rules from your notes.
+   There's no rule that letters must be odd. The other three are real rules.
 
    </details>
 

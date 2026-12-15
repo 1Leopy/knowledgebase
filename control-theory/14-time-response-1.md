@@ -80,7 +80,7 @@ Remember this one: **settling time ≈ $4\tau$**. A first-order system can never
 ## Forced and natural response
 <!-- bite: bc01ef7d-9757-4cac-983e-baa9132567e6 -->
 
-Every step response has two parts. Take $T(s) = \dfrac{s + 2}{s + 5}$, with a zero at $-2$ and a pole at $-5$ (the course notes' first example). With a unit step, partial fractions give
+Every step response has two parts. Take $T(s) = \dfrac{s + 2}{s + 5}$, with a zero at $-2$ and a pole at $-5$. With a unit step, partial fractions give
 
 $$C(s) = \frac{s + 2}{s(s + 5)} = \frac{0.4}{s} + \frac{0.6}{s + 5} \quad\Longrightarrow\quad c(t) = 0.4 + 0.6e^{-5t}$$
 
@@ -105,7 +105,7 @@ The constant 0.4 comes from the input's pole at $s = 0$: the **forced** (steady-
 ## Reading a first-order step response
 <!-- bite: 687cc1d9-0b09-4b3d-8932-9f9c0b84b2e0 -->
 
-The course notes' test: a first-order system $K/(Ts + 1)$ is stepped, and its output settles at 0.72. So $K = 0.72$. The time constant is when the output reaches 63.2% of that: $0.632 \times 0.72 = 0.455$, which the plot shows at $T = 0.13$ s. Then the settling time is $4T = 0.52$ s, and the transfer function is $\dfrac{0.72}{0.13s + 1} = \dfrac{5.54}{s + 7.69}$.
+The test: a first-order system $K/(Ts + 1)$ is stepped, and its output settles at 0.72. So $K = 0.72$. The time constant is when the output reaches 63.2% of that: $0.632 \times 0.72 = 0.455$, which the plot shows at $T = 0.13$ s. Then the settling time is $4T = 0.52$ s, and the transfer function is $\dfrac{0.72}{0.13s + 1} = \dfrac{5.54}{s + 7.69}$.
 
 ## Worked example 3: reading a model off a first-order plot
 <!-- bite: 935214a3-e31c-4d9f-8f58-f529dee3fdd7 -->

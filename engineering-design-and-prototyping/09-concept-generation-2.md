@@ -155,7 +155,7 @@ Try each one before you open the answer.
    </details>
 
 4. <!-- q: mcq id="0d8c4a37" -->
-   Which of these are benefits of SCAMPER given in the lecture? Choose all that apply.
+   Which of these are benefits of SCAMPER? Choose all that apply.
 
    - [x] Promotes creative thinking
    - [x] Easy to use

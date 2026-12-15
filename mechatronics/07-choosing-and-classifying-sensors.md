@@ -47,20 +47,20 @@ The first classification is about **what kind of output** the sensor gives.
 
 An **analogue** sensor gives a continuous, uninterrupted output — a voltage that can take any value in its range, like a thermistor's. A **digital** sensor gives discrete steps or events — counts or a binary number, like an encoder's pulses.
 
-The notes point out the advantage of digital sensors: high accuracy and precision, and **no analogue-to-digital converter is needed** to connect them to a computer, because the signal is already digital.
+Digital sensors have an advantage: high accuracy and precision, and **no analogue-to-digital converter is needed** to connect them to a computer, because the signal is already digital.
 
 *Wearable:* the heart-rate sensor's light signal is analogue; a step counter's output is digital.
 
 ## 2. By power supply: active or passive
 <!-- bite: af5a888c-2d06-4c60-83bc-3e46bee4c401 -->
 
-The second classification is about **where the energy for the output comes from**. The notes define it this way:
+The second classification is about **where the energy for the output comes from**. This course defines it this way:
 
 An **active** sensor needs an external power supply — an auxiliary energy source — to work. A **strain gauge** and a **resistance thermometer** are active: their resistance changes, but you must drive a current through them to get a voltage out.
 
 A **passive** sensor produces its output directly from the stimulus, with no external supply. A **piezoelectric** crystal makes a voltage when squeezed; a **thermocouple** (thermoelectric) makes a voltage from a temperature difference; radioactive detectors also count here.
 
-Be careful: some textbooks use the two words the other way round. In this course, use the notes' definitions, and say which convention you are using if in doubt.
+Be careful: some textbooks use the two words the other way round. In this course, use the definitions above, and say which convention you are using if in doubt.
 
 ## 3. By mode of operation: deflection or null
 <!-- bite: 007e77a5-e41f-4ff8-87ab-1aaf4825da89 -->
@@ -93,7 +93,7 @@ The 2025/26 exam asks how each criterion **influences performance**. One line ea
 ## The six selection criteria
 <!-- bite: 4179ae67-d86c-42db-beaa-42814b3824ed -->
 
-Classifying tells you what kind of sensor something is. Choosing one for a job, the notes give six criteria:
+Classifying tells you what kind of sensor something is. Choosing one for a job comes down to six criteria:
 
 1. **The variable to be measured and the application** — what exactly, and where.
 2. **The nature of precision and sensitivity required** — how good the reading must be.
@@ -165,8 +165,8 @@ If any number fails, that sensor is out. The datasheet is how you *know* the sys
 
 1. **Analogue sensor**: this is a sensor whose output is continuous, able to take any value in its range.
 2. **Digital sensor**: this is a sensor whose output is in discrete steps or counts, ready for a computer without conversion.
-3. **Active sensor (as in the notes)**: this is a sensor that needs an external, auxiliary power supply to produce its output.
-4. **Passive sensor (as in the notes)**: this is a sensor that produces its output directly from the stimulus, with no external supply.
+3. **Active sensor (as defined above)**: this is a sensor that needs an external, auxiliary power supply to produce its output.
+4. **Passive sensor (as defined above)**: this is a sensor that produces its output directly from the stimulus, with no external supply.
 5. **Null-type sensor**: this is a sensor that measures by balancing the quantity against a known opposing effect until the result is zero.
 6. **Datasheet**: this is the manufacturer's document listing a sensor's tested characteristics and how to connect and use it.
 
@@ -174,7 +174,7 @@ If any number fails, that sensor is out. The datasheet is how you *know* the sys
 <!-- bite: d501fe52-755f-4057-a94a-07b8c042f0b1 -->
 
 - **Mixing up classification and selection.** The four classification criteria (signal, power, mode, subject) say what a sensor *is*; the six selection criteria say whether it *suits the job*. Exams ask for them separately.
-- **Using the opposite active/passive convention.** Follow the notes: active needs external power (strain gauge), passive generates its own output (thermocouple, piezoelectric).
+- **Using the opposite active/passive convention.** Follow the definitions above: active needs external power (strain gauge), passive generates its own output (thermocouple, piezoelectric).
 - **Reading a datasheet number without its conditions.** "±0.5 °C" may only hold from 0 to 50 °C.
 - **Choosing on one number.** A sensor with superb accuracy that is too slow, too heavy or too power-hungry still fails.
 - **Never dividing.** "Range 60 m, needs 40 m" is not yet a check. Coverage $60/40 = 1.5$ is. Every must-have gets its ratio, and any ratio below $1.0$ fails that requirement outright.

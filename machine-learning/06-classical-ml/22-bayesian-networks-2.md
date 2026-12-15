@@ -199,7 +199,7 @@ $$
 P(J) = 0.90 \times 0.00251644 + 0.05 \times 0.99748 = 0.002265 + 0.049874 = \mathbf{0.05214}
 $$
 
-The notes get $P(\neg A)$ by adding the four not-ringing cases, with 1 minus each Alarm row: $0.05, 0.71, 0.06, 0.999$. That gives the same 0.99748; $1 - P(A)$ is the short way.
+One way to get $P(\neg A)$ is by adding the four not-ringing cases, with 1 minus each Alarm row: $0.05, 0.71, 0.06, 0.999$. That gives the same 0.99748; $1 - P(A)$ is the short way.
 
 ## Seeing example 2 with the numbers in
 <!-- bite: d65296fe-e99d-4033-b1e7-bc1f01c59385 -->

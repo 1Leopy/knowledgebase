@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a project is
 <!-- bite: 59d22a9c-1176-490e-843f-9c28b95f20c7 -->
 
-> **Flag:** your lecture materials don't cover this topic, but your 2017/2018 paper has 50 multiple-choice questions and a written section on it. Lessons 37 and 38 are written from general knowledge, so check them against your lecturer's wording.
+> The 2017/2018 paper has 50 multiple-choice questions and a written section on this topic.
 
 Building a new hostel is a project: it starts, it finishes, it has a budget and one clear goal. Running the hostel afterwards is not a project, it's ongoing operations. That difference, temporary versus ongoing, is the heart of the definition.
 
@@ -148,7 +148,6 @@ Planning says what to do. The next lesson covers the tools that schedule and con
 ## Limits: definitions from general knowledge
 <!-- bite: 158c133b-d8f9-4761-bf9f-32255877fd67 -->
 
-- **Flag stands.** Your lecture materials do not cover lessons 37–38 although the 2017/2018 paper examines them; definitions here are standard general knowledge and should be checked against your lecturer's wording for the exam.
 - **The cycle is a scaffold, not a conveyor.** Real projects loop from execution back to evaluation and overlap stages; the diagram's single feedback arrow understates how messy funded work gets.
 - **Objectives trade off in judgement, not just arithmetic.** Worked example 3's ₦600,000 net gain assumes quality holds under overtime — an assumption the numbers cannot verify.
 

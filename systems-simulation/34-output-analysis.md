@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 **Output analysis** is the statistical reading of a simulation's results. Lesson 02 named the problem: random inputs give random outputs, so a long queue in one run might be the system or just bad luck. Output analysis separates the two.
 
-This lesson covers the four techniques from the class notes (descriptive statistics, confidence intervals, hypothesis tests and optimisation), plus how long and how many runs to do.
+This lesson covers four techniques (descriptive statistics, confidence intervals, hypothesis tests and optimisation), plus how long and how many runs to do.
 
 ## Think of it like this
 <!-- bite: 96780c6e-7000-43fb-8740-7498d40d1edb -->
@@ -126,7 +126,7 @@ The part after ± is the **half-width**, which is what Arena reports beside each
 ## The challenges
 <!-- bite: ce042956-a634-4056-be09-4835e6d4f37a -->
 
-The class notes list four challenges for verifying, validating and analysing: data availability and quality; model complexity and scalability; model uncertainty and variability; and communicating the results. That last one is ticked in the notes: managers want one number, and the honest answer is a range.
+There are four challenges for verifying, validating and analysing: data availability and quality; model complexity and scalability; model uncertainty and variability; and communicating the results. That last one matters most: managers want one number, and the honest answer is a range.
 
 ## Worked example 4: buying a narrower interval, and warming up
 <!-- bite: 6113ec06-9fac-463e-9896-67510a1fbc68 -->

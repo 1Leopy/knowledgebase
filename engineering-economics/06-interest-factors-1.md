@@ -65,7 +65,7 @@ Also, $A/P = A/F + i$, which is a useful check. At 10% for 5 years, $A/P = 0.263
 
 > **Correction:** the 2019 material writes the capital recovery factor once with $(1-i)^n - 1$. It should be $(1+i)^n - 1$, as in the table.
 
-Always say what the answer means. Your lecturer stressed that interpretation is the most important part. The six lecture examples now follow one at a time, formula first, each with its time line.
+Always say what the answer means. Interpretation is the most important part. Six examples now follow one at a time, formula first, each with its time line.
 
 ## Worked example 1: P/F, one future sum brought back today
 <!-- bite: 7fe3a3c5-50a0-4a73-b8b1-ad1595e73725 -->

@@ -25,7 +25,7 @@ Everything from lesson 03 to 45 assumed linearity: double the input, double the 
 
 Real systems aren't linear. Lesson 07 already met the fix for *smooth* curves: linearise around an operating point, $\sin\theta \approx \theta$ for small angles. This part of the subject is about what that fix misses: nonlinearities you can't linearise away, and behaviours that only nonlinear systems have.
 
-The running example from here on is the **pendulum**, the one the source lectures use: with angle $x_1$ and angular speed $x_2$,
+The running example from here on is the **pendulum**: with angle $x_1$ and angular speed $x_2$,
 
 $$\dot{x}_1 = x_2, \qquad \dot{x}_2 = -10\sin x_1$$
 

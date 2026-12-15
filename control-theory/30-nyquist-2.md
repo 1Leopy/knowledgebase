@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What sketching a polar plot is
 <!-- bite: 95a7fc89-4cd4-4698-bad9-ca0a6268b298 -->
 
-Lesson Nyquist 1 used computer-drawn plots. In an exam, and often in design, you sketch them. The course notes' chapter 13 gives a short procedure: you only need a handful of exact points, and the rest follows from the shape.
+Lesson Nyquist 1 used computer-drawn plots. In an exam, and often in design, you sketch them. Here's a short procedure: you only need a handful of exact points, and the rest follows from the shape.
 
 Two words first. A **polar plot** is the curve of $G(j\omega)H(j\omega)$ for $\omega$ from 0 to $\infty$. The **Nyquist plot** is the full curve for $\omega$ from $-\infty$ to $\infty$: the polar plot plus its mirror image in the real axis, plus any closing arcs.
 
@@ -81,7 +81,7 @@ Here is the curve through those four points.
 
 The curve crosses the negative real axis at $-1.25$, **beyond** $-1$. With its mirror image, the Nyquist plot goes around $-1$ twice clockwise ($N = 2$), the plant has $P = 0$, so $Z = 2$: **unstable**. The gain margin is $1/1.25 = 0.8$: the gain must drop to $10 \times 0.8 = 8$ for marginal stability.
 
-(The course notes state that type-0 polar plots don't cross the axes. That's true of their first- and second-order examples, but, as this one shows, not of type-0 plots in general.)
+(You may read that type-0 polar plots don't cross the axes. That's true of simple first- and second-order examples, but, as this one shows, not of type-0 plots in general.)
 
 ## Poles at the origin: closing the contour
 <!-- bite: e5e02e0a-7ec5-4e79-9eb6-dcbc182b098a -->

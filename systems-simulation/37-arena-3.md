@@ -117,7 +117,7 @@ $$W_q = \frac{\lambda\,E[S^2]}{2(1-\rho)}$$
 
 Here λ = 1/5 = 0.2 per minute, ρ = 0.8, and E[S²] = variance + mean² = 1 + 16 = 17. So Wq = 0.2 × 17 ÷ (2 × 0.2) = **8.5 minutes**, and by Little's law Lq = λ Wq = 0.2 × 8.5 = **1.7 customers**.
 
-If Arena's report gives roughly these values, within its half-widths, the model passes a basic validation. This check isn't in the class notes; it was added in the study notes, so confirm with your lecturer whether it is expected.
+If Arena's report gives roughly these values, within its half-widths, the model passes a basic validation. This check is an extra; an exam answer may not need it.
 
 ## Seeing worked example 3
 <!-- bite: 362d8fcd-6d11-4433-9104-23513431cd78 -->
@@ -151,7 +151,7 @@ If Arena's report gives roughly these values, within its half-widths, the model 
 5. **Checking with M/M/1 on normal service.** The $\rho^2/(1-\rho)$ queue length needs exponential service; with NORM service the PK check of worked examples 3–4 is the tool.
 6. **Reading utilisation without its expectation.** $0.8$ means nothing until set against mean service over mean inter‑arrival ($4/5$ here).
 
-The bank has one path through it. Real systems branch: some customers are turned away, some leave the line. Next lesson adds DECIDE modules, the lecturer's airport security problem, and Arena's other tools.
+The bank has one path through it. Real systems branch: some customers are turned away, some leave the line. Next lesson adds DECIDE modules, an airport security problem, and Arena's other tools.
 
 ## Limits: three modules, a long list of settings
 <!-- bite: 5347634b-4b64-4aaa-b493-9cbdbbaa408b -->

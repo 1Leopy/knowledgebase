@@ -24,7 +24,7 @@ After this lesson you will be able to:
 
 Remember the sense → decide → act loop from the car examples? The sensor is the **sense** part. Without it, the controller is blind: it can decide and act, but it has no idea what the world is actually doing.
 
-The notes put it in one line: a transducer **converts a signal from one physical form to a corresponding signal in a different physical form**. "Corresponding" is the key word. The output must follow the input faithfully, so that reading the output tells you the input.
+In one line: a transducer **converts a signal from one physical form to a corresponding signal in a different physical form**. "Corresponding" is the key word. The output must follow the input faithfully, so that reading the output tells you the input.
 
 The running example for this lesson is a **drone holding its height and speed** — the exam asks about choosing its position and speed sensors, so we will keep coming back to it.
 
@@ -38,7 +38,7 @@ Think of a thermometer with red liquid in it. You cannot see "temperature" — i
 ## A spring is a transducer
 <!-- bite: c26b7725-b5cb-49a5-b938-5288e6a9b2af -->
 
-Here is the simplest transducer of all, from the notes: a **spring**. Hang a force F on a spring of stiffness K and it stretches by y, where
+Here is the simplest transducer of all: a **spring**. Hang a force F on a spring of stiffness K and it stretches by y, where
 
 $$F = K\,y$$
 
@@ -106,7 +106,7 @@ The slip this guards against: dividing by 200 instead of 0.20 gives $0.3\ \text{
 ## Sensor or transducer?
 <!-- bite: 84e82bf5-8a84-4413-8644-8e4466d8ad05 -->
 
-The two words are used almost interchangeably in the notes and in exams, but there is a small difference worth knowing.
+The two words are used almost interchangeably, even in exams, but there is a small difference worth knowing.
 
 A **transducer** is any device that changes one form of energy or signal into another — the definition above. A **sensor** is the transducer whose job is to *detect* the measurand at the front of the system. So every sensor is a transducer, but a loudspeaker (electrical to sound) is a transducer that is not a sensor; it is an actuator.
 
@@ -115,7 +115,7 @@ A one-sentence version for an exam: *A sensor is a device that detects a physica
 ## The mechatronic measurement loop
 <!-- bite: 680409cb-b1e1-483d-8571-d4fd405cffe5 -->
 
-A sensor never works alone. In a mechatronic system it sits in a loop, and the notes draw it like this:
+A sensor never works alone. In a mechatronic system it sits in a loop, like this:
 
 ![A mechatronic measurement system: the source feeds a sensor, then signal conditioning, then a display, while a feedback sensor and controller act back on the source to correct it](images/mecha-measurement-loop.svg)
 
@@ -124,7 +124,7 @@ The **source** is the thing being measured. The **sensor/detector** picks it up,
 ## The instrumentation chain
 <!-- bite: 4313be3a-41a3-470b-8dc8-d1aabbcc976e -->
 
-The notes also describe the same idea as a straight chain of **instrumentation elements**, which is useful when you want to say what happens to the signal step by step:
+The same idea can also be drawn as a straight chain of **instrumentation elements**, which is useful when you want to say what happens to the signal step by step:
 
 ![The instrumentation chain: a measurand is picked up by a sensor or transducer, passed through signal processing and an input/output structure, and used by the application](images/mecha-instrumentation-chain.svg)
 
@@ -133,7 +133,7 @@ The **measurand** is the quantity measured: displacement, force, weight, tempera
 ## Families of sensors
 <!-- bite: d239130b-3a7b-4747-bfe7-94ef1ff3bbe4 -->
 
-The notes group the sensors a mechatronic engineer meets by what they measure. Here is the list, with one example each:
+The sensors a mechatronic engineer meets are grouped by what they measure. Here is the list, with one example each:
 
 1. **Motion and position sensors**: measure where something is. The **LVDT** measures straight-line position; a potentiometer measures angle.
 2. **Digital motion sensors**: give position as counts. An **encoder** on a motor shaft gives so many pulses per turn.

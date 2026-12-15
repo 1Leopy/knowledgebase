@@ -39,7 +39,7 @@ You want to describe where children in your class live. One way: "most of them l
 ## The course's tree of classifiers
 <!-- bite: 5474df9e-6395-43aa-9fe8-71235fe1a718 -->
 
-Your notes and the course paper (Kumar and Sahoo, 2012) arrange classifiers in this tree:
+Kumar and Sahoo (2012) arrange classifiers in this tree:
 
 ![The course tree of classifiers: classification splits into supervised and unsupervised; supervised splits into probabilistic and geometric; probabilistic is density based, which splits into parametric (Bayesian, multivariate Gaussian, MLC, naive Bayes, decision tree, SVM, minimal distance) and non-parametric (KNN, kernel density or Parzen, logistic regression, MLP, neural network); unsupervised lists ART, ISODATA, fuzzy C-means, K-means and genetic algorithms.](../images/pr-classifier-tree.svg)
 

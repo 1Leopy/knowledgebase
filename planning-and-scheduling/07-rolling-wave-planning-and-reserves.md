@@ -75,7 +75,7 @@ The 2023/24 paper asks you to tell them apart for 3 marks. One point each:
 2. **Whether it is in the baseline.** Contingency is part of the cost and schedule baseline, the approved plan you measure against. Management reserve is held outside the baseline.
 3. **Who releases it.** The project manager can use contingency when a listed risk happens. Management reserve needs senior management's approval, and once used, it is added to the baseline.
 
-Your slides don't define these two, so this is written from general project-management knowledge.
+
 
 With the work listed and the surprises budgeted for, the next step is to put the activities in order. That's part 3: network diagrams.
 

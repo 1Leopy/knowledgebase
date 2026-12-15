@@ -100,7 +100,7 @@ Then the hand is at
 
 $$x = \sum_{i=1}^{n} l_i\cos\varphi_i, \qquad y = \sum_{i=1}^{n} l_i\sin\varphi_i$$
 
-In words: add up each link as a little arrow pointing at its absolute angle. The notes write joint angles as q in the numerical lessons and θ in the analytical ones; they mean the same thing.
+In words: add up each link as a little arrow pointing at its absolute angle. Joint angles are written as q in the numerical lessons and θ in the analytical ones; they mean the same thing.
 
 
 ## Seeing the cumulative angles
@@ -124,7 +124,7 @@ Each joint angle $q_i$ is measured from the link before it, so to get a link's d
 ## The four challenges of inverse kinematics
 <!-- bite: 10bbe6ab-7dde-4f30-b227-ce67b9caa4fd -->
 
-FK maps $\theta \to x$: direct substitution, a unique answer. IK maps the desired position $x_d \to \theta$, and the notes give four reasons it is hard:
+FK maps $\theta \to x$: direct substitution, a unique answer. IK maps the desired position $x_d \to \theta$, and there are four reasons it is hard:
 
 1. **Nonlinear trigonometric equations.** The unknowns sit inside sines and cosines, so you cannot just rearrange.
 2. **Multiple solutions.** The classic case is **elbow-up** versus **elbow-down**: two different arm shapes put the hand in the same place.
@@ -202,7 +202,7 @@ The first $\tan^{-1}$ is $\gamma$, the direction from the base to the target. Th
 ## Worked example: two links reaching (1, 1)
 <!-- bite: 8ab471ec-b2ab-45d6-93d4-30524b251981 -->
 
-The interactive example from the slides: $l_1 = l_2 = 1$, target $(x_d, y_d) = (1, 1)$.
+An interactive example: $l_1 = l_2 = 1$, target $(x_d, y_d) = (1, 1)$.
 
 1. **Reachable?** d = √2 = 1.414, and 0 ≤ 1.414 ≤ 2. Yes.
 2. **Elbow:** cos θ₂ = (1 + 1 − 1 − 1)/(2 × 1 × 1) = 0, so θ₂ = +90° or −90°.
@@ -256,7 +256,7 @@ Every number in this lesson is checked in `scripts/diagrams/mechatronics_robotic
 ## Why we model at all
 <!-- bite: ac3b1920-357e-426d-b9aa-d14cee4fa9e1 -->
 
-The slides end the topic by asking why all this modelling is worth it. Four reasons:
+End the topic by asking why all this modelling is worth it. Four reasons:
 
 1. **Precision control** — the controller can only command what it can calculate.
 2. **Simulation and testing** — try a motion on the model before risking the real robot.

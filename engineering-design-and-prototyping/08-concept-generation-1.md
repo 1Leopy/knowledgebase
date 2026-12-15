@@ -74,7 +74,7 @@ TRIZ provides a structured framework for identifying and overcoming design chall
 
 A contradiction is when improving one thing makes another worse: a stronger bag is heavier. The matrix says which of the 40 principles have solved that kind of contradiction before, so you don't start from zero.
 
-The next four sections are the 40 principles, as listed in the lecture. Published TRIZ lists name some principles differently, so for the exam use these names.
+The next four sections are the 40 principles. Published TRIZ lists name some principles differently, so for the exam use these names.
 
 ## The 40 principles of TRIZ: 1 to 10
 <!-- bite: 07814a6c-3d36-4d87-b532-09060e68febf -->

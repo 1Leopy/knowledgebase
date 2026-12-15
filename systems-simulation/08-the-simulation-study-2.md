@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the ten-step version is
 <!-- bite: 67566106-c569-4bb4-938f-0e7df57b36be -->
 
-The twelve steps came from the textbook. Your class notes use ten, and an exam may ask for either. This lesson gives the ten, shows exactly where they merge the twelve, then covers two things every study meets whatever list you use: the challenges, and the choice of software.
+The twelve steps came from the textbook. Some texts use ten, and an exam may ask for either. This lesson gives the ten, shows exactly where they merge the twelve, then covers two things every study meets whatever list you use: the challenges, and the choice of software.
 
 ## Think of it like this
 <!-- bite: 69a3b157-a3c3-4251-abd6-e17a258528a2 -->
@@ -58,7 +58,7 @@ The second half builds, checks, runs and presents the model.
 9. **Model experimentation:** run it under different scenarios to answer the problem, including analysis and optimisation.
 10. **Documentation and communication:** present the model and its results to the audience.
 
-Steps 1 to 3 are circled together in the class notes: they are the "understand the problem" block. A memory hook: **define, aim, analyse, gather, formulate, build, verify, validate, experiment, communicate.**
+Steps 1 to 3 belong together: they are the "understand the problem" block. A memory hook: **define, aim, analyse, gather, formulate, build, verify, validate, experiment, communicate.**
 
 ## How the two lists line up
 <!-- bite: 5bdbed7d-8c90-42c0-99d7-5a1ff4db62a9 -->
@@ -102,7 +102,7 @@ Both courses name the same challenges, which apply at every step:
 3. **Uncertainty and sensitivity:** random inputs and uncertain parameters make results vary.
 4. **Scalability and efficiency:** big models can take a long time to run.
 5. **Usability and accessibility:** the people who need the model must be able to use and trust it.
-6. **Communication of results:** presenting random, technical results to managers. The class notes tick this one, so it was probably stressed.
+6. **Communication of results:** presenting random, technical results to managers. This one is often stressed.
 
 ## Simulation software
 <!-- bite: 4316b257-ce76-44e2-a68a-087ec71146ee -->

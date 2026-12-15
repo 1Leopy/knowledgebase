@@ -121,7 +121,7 @@ Here are ten of Mama Put's orders, by number of plates.
 
 Nine orders are 2 to 4 plates (about 2.9 on average). Order 7 is **40 plates**. Nobody labelled it "strange"; it just doesn't look like anything else. Maybe it's a party order, and she should call to confirm before cooking. Maybe it's someone tapping the wrong button. Either way, it's worth a look.
 
-This is the same idea as the third example in my notes, "detecting the abnormal access patterns to a website": a bank flags a card used in Lagos and then in London ten minutes later, without anyone writing a rule for that exact case.
+This is the same idea as the classic example "detecting the abnormal access patterns to a website": a bank flags a card used in Lagos and then in London ten minutes later, without anyone writing a rule for that exact case.
 
 ## The catch: how do you know it worked?
 <!-- bite: d5025d84-153f-4308-900f-020f7eaad043 -->

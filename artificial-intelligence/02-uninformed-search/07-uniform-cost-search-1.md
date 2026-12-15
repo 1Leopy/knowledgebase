@@ -14,7 +14,7 @@ Read [[artificial-intelligence/02-uninformed-search/03-breadth-first-search|Brea
 After this lesson you will be able to:
 
 1. say how uniform-cost search (UCS) chooses the next node, and what a priority queue is;
-2. trace UCS by hand on the graph from your class notes, writing the frontier after each step;
+2. trace UCS by hand on the example graph, writing the frontier after each step;
 3. explain what happens when UCS finds a cheaper way to a node already on the frontier.
 
 ## What uniform-cost search is
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 Every method so far has ignored road lengths. BFS found the fewest roads; DFS found whatever came first. On our map both returned routes longer than the 790 km best.
 
-Uniform-cost search is the first method that cares about cost. Your notes put its rule in four short lines:
+Uniform-cost search is the first method that cares about cost. Its rule fits in four short lines:
 
 1. It cares about total cost, not number of steps.
 2. It expands the node with the lowest total cost so far.
@@ -51,17 +51,17 @@ Compare the three frontiers you've seen:
 
 That's the only change from BFS. The rest of the search loop is the same.
 
-## The graph from your notes
+## The example graph
 <!-- bite: ea393781-8d11-4a9a-853b-aca4746f835f -->
 
-Your notes draw this graph and write "Explain this!" beside it. Let's do exactly that. Start at A; the goal is G. The numbers on the edges are step costs.
+Let's work through this graph. Start at A; the goal is G. The numbers on the edges are step costs.
 
-![The uniform-cost example from the class notes: A to B costs 2, A to C 5, B to C 1, B to D 1, C to D 3, D to G 2.](../images/se-ucs-graph.svg)
+![The uniform-cost example graph: A to B costs 2, A to C 5, B to C 1, B to D 1, C to D 3, D to G 2.](../images/se-ucs-graph.svg)
 
 ## The routes through the graph
 <!-- bite: ea8ea0ef-ba75-407a-aa94-8dd517ee314c -->
 
-Your notes compare two routes through that graph:
+Compare two routes through that graph:
 
 1. A → B → D → G costs 2 + 1 + 2 = **5**.
 2. A → C → D → G costs 5 + 3 + 2 = **10**.
@@ -105,7 +105,7 @@ Frontier: **G 5**.
 ## The route UCS returns
 <!-- bite: a0983f45-d367-4a5e-bac1-df2ef391e0db -->
 
-Follow the parents back: G came from D, D from B, B from A. The route is **A → B → D → G**, cost **5**, exactly the answer your notes ticked.
+Follow the parents back: G came from D, D from B, B from A. The route is **A → B → D → G**, cost **5**, the cheapest route.
 
 ![The same graph with the cheapest path A to B to D to G, cost 5, highlighted in orange.](../images/se-ucs-graph-path.svg)
 
@@ -116,7 +116,7 @@ Notice what UCS never did: it never expanded anything costing more than 5. The r
 
 Here's the argument in words. UCS takes nodes off in order of cost: first everything costing 0, then the cheapest next, and so on, always rising. When G comes off at cost 5, every node on the frontier costs at least 5. Since every step costs something positive, any other path to G would have to pass through one of those frontier nodes and then add more cost, so it would cost *more* than 5. So 5 is the best there is.
 
-This needs every step cost to be positive. Your slides write the condition as "cost > 0". With a zero-cost step, UCS could loop round it forever; with a negative one, the argument above breaks.
+This needs every step cost to be positive. The condition is written as "cost > 0". With a zero-cost step, UCS could loop round it forever; with a negative one, the argument above breaks.
 
 ## Terms used in this lesson
 <!-- bite: 9fa58d92-14a1-4cd0-9b7b-050065d9d448 -->
@@ -198,7 +198,7 @@ Try each one before you open the answer.
 
 You're done when you can trace UCS on a small graph with the frontier written out, including updating a node's cost when a cheaper way appears, and explain why the first goal taken off is the cheapest.
 
-Recap: UCS expands the frontier node with the lowest $g(n)$, using a priority queue. When it finds a cheaper way to a node already waiting, it updates the cost. It tests for the goal when a node comes off the frontier, and as long as every step costs something positive, the first goal it takes off is the cheapest. On your notes' graph it returns A → B → D → G, cost 5.
+Recap: UCS expands the frontier node with the lowest $g(n)$, using a priority queue. When it finds a cheaper way to a node already waiting, it updates the cost. It tests for the goal when a node comes off the frontier, and as long as every step costs something positive, the first goal it takes off is the cheapest. On the example graph it returns A → B → D → G, cost 5.
 
 **Next:** [[artificial-intelligence/02-uninformed-search/08-uniform-cost-search-2|Uniform-Cost Search 2]] runs UCS on the Lagos-to-Abuja map, where it finally finds the 790 km route, and shows what goes wrong if you test for the goal too early.
 

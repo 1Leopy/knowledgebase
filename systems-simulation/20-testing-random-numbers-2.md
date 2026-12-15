@@ -54,7 +54,7 @@ Compare $\chi_0^2$ with the chi-square table value for **n − 1 degrees of free
 
 It needs a large sample: each $E_i$ should be at least 5.
 
-**Example from the notes:** 100 numbers in 10 classes gave $\chi_0^2$ = 3.4. The critical value for 9 degrees of freedom at α = 0.05 is 16.9. Since 3.4 < 16.9, uniformity is not rejected.
+**Example:** 100 numbers in 10 classes gave $\chi_0^2$ = 3.4. The critical value for 9 degrees of freedom at α = 0.05 is 16.9. Since 3.4 < 16.9, uniformity is not rejected.
 
 ## Seeing the chi-square test
 <!-- bite: 8e9dbd84-46c2-4dcf-8de0-36850f827368 -->
@@ -113,7 +113,7 @@ This checks whether numbers a fixed distance apart, the **lag** $m$, are correla
 
 If the estimate is positive, high numbers tend to be followed by high ones. If negative, high ones tend to be followed by low ones.
 
-**Example from the notes:** N = 30, i = 3, m = 5. Then 3 + (M + 1) × 5 ≤ 30 gives M + 1 ≤ 5.4, so M = 4. The test gave Z0 = −1.516, inside ±1.96, so there is no evidence of autocorrelation.
+**Example:** N = 30, i = 3, m = 5. Then 3 + (M + 1) × 5 ≤ 30 gives M + 1 ≤ 5.4, so M = 4. The test gave Z0 = −1.516, inside ±1.96, so there is no evidence of autocorrelation.
 
 ## Seeing worked example 3
 <!-- bite: 171dee07-719d-4f9c-9f18-6e05fe4bb107 -->
@@ -139,7 +139,7 @@ $\sigma = \sqrt{13 \times 8 + 7}/(12 \times 9) = \sqrt{111}/108 \approx \mathbf{
 ## Seeing worked example 4
 <!-- bite: b2112ca4-17bb-4417-85c5-b7f01043c07c -->
 
-![The autocorrelation decision line at alpha 0.05: do not reject between Z minus 1.96 and plus 1.96; the notes example at minus 1.516 sits inside and passes, while a fresh case at plus 2.56 sits outside and is rejected.](images/ss-20-autocorr-z.svg)
+![The autocorrelation decision line at alpha 0.05: do not reject between Z minus 1.96 and plus 1.96; the worked example at minus 1.516 sits inside and passes, while a fresh case at plus 2.56 sits outside and is rejected.](images/ss-20-autocorr-z.svg)
 
 ## Runs tests
 <!-- bite: 24e5242e-e406-4e3b-a2ae-a6123c5475ae -->
@@ -287,7 +287,7 @@ You can carry out chi-square and autocorrelation tests and interpret a failure s
 
 **Level:** Intermediate. **Covers:** the chi-square test, a worked example, the autocorrelation test with its formulas, runs tests, and why one failure isn't proof.
 
-Brought to standard on 2026-12-14: a question opening line, an everyday-picture bite and numbered terms lists; the worked chi-square rebuilt as worked example 1 with a rejecting counts case as worked example 2, and the notes autocorrelation run plus a fresh rejecting lag as worked examples 3 and 4 — each pictured from `scripts/diagrams/systems_simulation.py`, the first Seeing bite also fixing this lesson's previously lonely chi-square equation; pitfalls extended from four to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.
+Brought to standard on 2026-12-14: a question opening line, an everyday-picture bite and numbered terms lists; the worked chi-square rebuilt as worked example 1 with a rejecting counts case as worked example 2, and the autocorrelation run plus a fresh rejecting lag as worked examples 3 and 4 — each pictured from `scripts/diagrams/systems_simulation.py`, the first Seeing bite also fixing this lesson's previously lonely chi-square equation; pitfalls extended from four to six, a limits bite, a Previous link in Related, and a worked-problems quiz taking the lesson from 5 to 9 questions.
 
 **Where it sits:** lesson 20 of 38, part 2 of 2 on testing random numbers.
 

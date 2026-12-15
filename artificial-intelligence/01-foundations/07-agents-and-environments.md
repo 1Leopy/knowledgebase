@@ -25,7 +25,7 @@ In lesson 3 we said this subject builds rational agents. Now let's say exactly w
 
 An agent is anything that takes in information about its surroundings and does something in response. You are an agent: your eyes and ears take things in, and your hands, legs and voice act. A thermostat is an agent: its thermometer takes in the temperature, and its switch acts on the heater. And the map app is an agent: it takes in your location and destination, and it acts by showing a route.
 
-The course slides put it in one line: **an agent is an entity that perceives and acts.** The rest of this lesson builds that line out into something you can design with.
+In one line: **an agent is an entity that perceives and acts.** The rest of this lesson builds that line out into something you can design with.
 
 ## Think of it like this
 <!-- bite: 4c596c6a-7e1c-4f57-b6a6-bfe789509b89 -->

@@ -39,7 +39,7 @@ A decision matrix is a method of evaluating and comparing design concepts by usi
 4. Calculate total scores (weight × score, added up).
 5. Analyse results.
 
-## Lecture example: choosing an office location
+## Example: choosing an office location
 <!-- bite: 4f90d919-3274-40c8-a627-39436c49bfcd -->
 
 | Criteria | Weight | A: Downtown | B: Suburban park | C: Coworking |
@@ -64,7 +64,7 @@ Multiply each score by its weight, then add down the column:
 
 So C (coworking) wins.
 
-> **Correction:** the lecture gives totals of 58, 55 and 58, which would make A and C a tie. Working it out with the lecture's own scores gives 64, 63 and 68, so C wins outright. If an exam uses this table, show the working so the examiner can follow your numbers.
+> **Watch out:** the totals are 64, 63 and 68, so C wins outright. Add them carefully: getting 58, 55 and 58 would wrongly make A and C a tie. If an exam uses this table, show the working so the examiner can follow your numbers.
 
 ## Benefits of the decision matrix
 <!-- bite: 59223173-4cf9-4598-a2ed-240ab9d11f2a -->
@@ -95,7 +95,7 @@ It is best when decisions are complex, with many criteria and perspectives.
 4. **Priority calculation**: calculate the relative importance of each element.
 5. **Perform the overall ranking**: combine the priorities of the criteria with the performance score of the alternatives for every criterion, calculate the overall score of each alternative, then choose the alternative with the highest overall score.
 
-## Lecture example: a fitness tracker
+## Example: a fitness tracker
 <!-- bite: d0c38014-3568-4393-af39-d1d1ad4daf5c -->
 
 - **Objective:** the most popular fitness tracker.

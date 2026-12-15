@@ -47,7 +47,7 @@ Driving the usual Lagos route at rush hour, you do not know today's travel time 
 - **Risk:** the outcome is unknown, but the probability of each outcome is **known or can be estimated**, because there is data (historical records, failure records, market data). Example: steel price has a 40% chance of rising and 60% of falling; a generator has a 10% chance of needing extra repairs each year. A fair coin and the stock market are the textbook examples.
 - **Uncertainty:** the outcome is unknown and the **probability is also unknown**, because there is no history or the situation is new. Example: a brand-new technology, a sudden government policy, a plant in a region with no weather records.
 
-> **Correction:** in one place (section 5.4) the textbook unit defines uncertainty the opposite way, as "probabilities known". That contradicts its own section 5.2 and your lecture. Use the definitions above.
+> **Correction:** in one place (section 5.4) the textbook unit defines uncertainty the opposite way, as "probabilities known". That contradicts its own section 5.2. Use the definitions above.
 
 ## Worked example 1: classifying two futures, traced
 <!-- bite: d4b548b3-b7fd-47e8-87e7-c69159572e1b -->
@@ -149,14 +149,14 @@ Knowing the kinds of risk is step one. Step two is putting a number on how risky
 <!-- bite: 0b1b3fb1-f8b0-4e86-bc08-4e56d6312f5b -->
 
 1. **Calling every unknown a risk.** Without estimable probabilities it is uncertainty, however familiar the words feel. The classification decides which tools are legal (worked example 1).
-2. **Reversing the textbook's one wrong definition.** Section 5.4 of the unit swaps the definitions; the correction box above is the version your lecture uses. Probabilities known $\Rightarrow$ risk.
+2. **Reversing the textbook's one wrong definition.** Section 5.4 of the unit swaps the definitions; the correction box above has the right version. Probabilities known $\Rightarrow$ risk.
 3. **Treating category labels as exclusive.** Subsidy removal is regulatory in source, market in symptoms (worked example 2). Overlapping categories are normal; forced single labels mislead.
 ## Common pitfalls continued: categories and certainty
 <!-- bite: 11e1df78-507a-482e-99cb-1e197df150a4 -->
 
 4. **Assuming certainty because a number was typed.** Earlier lessons' single-value PW assumed certainty for convenience. The estimate being printed does not make the future known.
 5. **Assigning probabilities and calling it risk without data.** Guessed odds are *subjective probabilities under partial ignorance* — legitimate, but label them as guesses, not records.
-6. **Ignoring political/regulatory risk in Nigerian projects.** Subsidy removal, tariffs and sudden bans are lecture-grade examples, not theory. They belong in the category list, not in a footnote.
+6. **Ignoring political/regulatory risk in Nigerian projects.** Subsidy removal, tariffs and sudden bans are real examples, not theory. They belong in the category list, not in a footnote.
 
 ## Limits: classification is a modelling choice
 <!-- bite: 93743552-820d-491e-8694-486acb020bb1 -->
@@ -220,7 +220,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Regulatory or political: a change in government rules. Subsidy removal is the lecture's own example.
+   Regulatory or political: a change in government rules. Subsidy removal is a classic example.
 
    </details>
 

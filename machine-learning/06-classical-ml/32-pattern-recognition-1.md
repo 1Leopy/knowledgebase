@@ -21,11 +21,11 @@ After this lesson you will be able to:
 ## What pattern recognition is
 <!-- bite: 67f7852e-f886-4a38-963c-c43956eae475 -->
 
-Your class notes define it like this: pattern recognition is the ability to classify patterns in data and the environment, and it's a fundamental cognitive skill in humans.
+Put formally: pattern recognition is the ability to classify patterns in data and the environment, and it's a fundamental cognitive skill in humans.
 
 You do it all day. You recognise a friend's face across a busy market, a song from its first two notes, your mother's handwriting on an envelope, the sound of your own phone's ringtone in a room full of phones. In each case your brain finds a **pattern**, a set of regularities, and matches it to something it already knows.
 
-Your notes add that it involves finding similarities, trends and regularities, whether recognising a familiar face or training an algorithm to sort emails. Pattern recognition in computing is getting a machine to do the same.
+It involves finding similarities, trends and regularities, whether recognising a familiar face or training an algorithm to sort emails. Pattern recognition in computing is getting a machine to do the same.
 
 ## Think of it like this
 <!-- bite: 318b2674-1a82-41cb-bd9c-d5bd405d9516 -->
@@ -37,16 +37,16 @@ Imagine sorting a big pile of fruit at the market. You don't measure anything; y
 ## How a machine sees a pattern
 <!-- bite: c8e8bddd-bc14-4e30-b4e3-d72b17742c58 -->
 
-Your notes say that in a typical pattern-recognition application, the raw data is processed and converted into a form that a machine can use.
+In a typical pattern-recognition application, the raw data is processed and converted into a form that a machine can use.
 
-That form is a list of numbers called **features**. Your notes define them as the characteristics or attributes of the data that are relevant for pattern recognition. For a mango, the features might be its sweetness, its firmness and its weight. For an email, they might be how many times each word appears. For a face, they might be the distances between the eyes, nose and mouth.
+That form is a list of numbers called **features**. They are the characteristics or attributes of the data that are relevant for pattern recognition. For a mango, the features might be its sweetness, its firmness and its weight. For an email, they might be how many times each word appears. For a face, they might be the distances between the eyes, nose and mouth.
 
 Once every example is a list of features, a pattern is just a region where similar lists cluster together. Ripe mangoes all have high sweetness and low firmness; unripe ones the opposite.
 
 ## Classification and clustering
 <!-- bite: bafea075-41bc-42c5-bee6-d527f333ca56 -->
 
-Your notes say pattern recognition involves two jobs:
+Pattern recognition involves two jobs:
 
 1. **Classification**: the process of putting items into categories. The categories are known in advance, and the system learns them from labelled examples. "Is this mango ripe or unripe?" This is supervised learning.
 2. **Clustering**: the system groups similar things together *without any labels*. Nobody tells it the categories; it finds the groups itself. "Here are 1,000 customers; which ones behave alike?" This is unsupervised learning, the subject of [[machine-learning/06-classical-ml/27-clustering-1|Clustering 1]].
@@ -56,7 +56,7 @@ Most of this lesson and the next is about classification, because that's where t
 ## What a pattern-recognition system should do
 <!-- bite: dceafbe7-e408-4731-8656-50f4a5929dcd -->
 
-Your notes list four features a good pattern-recognition system should possess:
+There are four features a good pattern-recognition system should possess:
 
 1. It should recognise **familiar patterns** quickly and accurately.
 2. It should recognise and classify **unfamiliar objects**, things it hasn't seen in training.
@@ -68,7 +68,7 @@ Notice how hard the last three are. A face from the side, a mango half-covered b
 ## Training and learning
 <!-- bite: f7b8ff1d-afe8-404d-ba51-75090c547113 -->
 
-Your notes describe learning as the phenomenon through which a system gets trained and becomes adaptable to give accurate results. To make that happen, the whole dataset is divided into two parts:
+Learning is the phenomenon through which a system gets trained and becomes adaptable to give accurate results. To make that happen, the whole dataset is divided into two parts:
 
 1. **The training set** is used to build the model. It's the set of images or data used to train the system, usually about 80% of the dataset.
 2. **The testing set** is used to test the system. It's the data used to check whether the system produces the correct output after being trained.
@@ -78,7 +78,7 @@ The two must be kept apart. If you test on the same examples you trained on, you
 ## Data and information
 <!-- bite: 7da05fe2-c575-4b56-9d93-ed3868a737f1 -->
 
-Your notes also separate two words people often mix up:
+Keep apart two words people often mix up:
 
 1. **Data** is raw facts and figures collected from observations or measurements. "Mango 17: sweetness 8, firmness 3."
 2. **Information** is data that has been processed and organised in a meaningful way, so that it can be understood and used for decision making. "Mango 17 is ripe, sell it today."
@@ -88,7 +88,7 @@ A pattern-recognition system is a machine for turning data into information.
 ## The steps of pattern recognition
 <!-- bite: 79aa6b43-8971-411f-9b85-52db23dfd026 -->
 
-Your notes give the steps for building a pattern-recognition system, from start to termination:
+Here are the steps for building a pattern-recognition system, from start to termination:
 
 ![The steps in pattern recognition: data collection, feature choice, model choice, training the classifier, then evaluating the classifier, after which the process terminates.](../images/pr-steps.svg)
 
@@ -149,7 +149,7 @@ Try each one before you open the answer.
    </details>
 
 2. <!-- q: mcq id="2ff9f413" -->
-   Which of these are features your notes say a pattern-recognition system should have? (choose all that apply)
+   Which of these are features a pattern-recognition system should have? (choose all that apply)
 
    - [x] Recognise familiar patterns quickly and accurately
    - [x] Recognise objects from different angles
@@ -164,7 +164,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: exact id="e6e87045" answer="800" -->
-   A dataset has 1,000 labelled images. Using the usual split from your notes, how many go into the training set?
+   A dataset has 1,000 labelled images. Using the usual split, how many go into the training set?
 
    <details><summary>Answer</summary>
 

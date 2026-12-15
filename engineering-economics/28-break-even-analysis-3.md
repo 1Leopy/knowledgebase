@@ -45,7 +45,7 @@ Mama Put sells a set plate — rice, meat and plantain in fixed amounts — for 
 
 **Formula.** $\text{Contribution per mix} = \sum (\text{mix qty} \times \text{unit contribution})$; $\text{BEP mixes} = \frac{\text{fixed cost}}{\text{contribution per mix}}$, rounded **up** to whole mixes.
 
-**Knowns (lecture 9, example 2):** product M sells at $7$ with variable cost $2.94$; product N sells at $15$ with variable cost $4.50$; ratio $5$ M to $1$ N; fixed cost $36{,}000$. **Want:** contribution per mix, break-even mixes, units and revenue $=?$
+**Knowns:** product M sells at $7$ with variable cost $2.94$; product N sells at $15$ with variable cost $4.50$; ratio $5$ M to $1$ N; fixed cost $36{,}000$. **Want:** contribution per mix, break-even mixes, units and revenue $=?$
 
 **Put in the values:**
 
@@ -61,7 +61,7 @@ Mama Put sells a set plate — rice, meat and plantain in fixed amounts — for 
 ## Seeing worked example 1
 <!-- bite: 3985d575-e918-4766-88b0-d00f4a65905b -->
 
-![Contribution per mix for lecture 9 example 2: five units of M at contribution 4.06 give 20.30 and one unit of N at contribution 10.50 gives 10.50, totalling 30.80 per mix of 5 M plus 1 N against fixed cost 36,000](images/ee-28-mix-contrib.svg)
+![Contribution per mix for worked example 2: five units of M at contribution 4.06 give 20.30 and one unit of N at contribution 10.50 gives 10.50, totalling 30.80 per mix of 5 M plus 1 N against fixed cost 36,000](images/ee-28-mix-contrib.svg)
 
 This is the exact question on the 2025/2026 exam paper (with N called A), so make sure you can do it without looking.
 
@@ -81,7 +81,7 @@ This is the exact question on the 2025/2026 exam paper (with N called A), so mak
 - Average C/S ratio $= 30.80 \div 50 = 61.6\%$.
 - Break-even sales $= 36{,}000 \div 0.616 = \mathbf{58{,}442}$ (58,441.56 before rounding).
 
-![Break-even sales for lecture 9 example 2 by two methods: the mix method, rounding 1,168.8 mixes up to 1,169 whole mixes, gives revenue 58,450, while the average C/S ratio method gives 58,442, the small gap being rounding of whole mixes](images/ee-28-bep-methods.svg)
+![Break-even sales for worked example 2 by two methods: the mix method, rounding 1,168.8 mixes up to 1,169 whole mixes, gives revenue 58,450, while the average C/S ratio method gives 58,442, the small gap being rounding of whole mixes](images/ee-28-bep-methods.svg)
 
 That matches, apart from rounding (the first method rounded 1,168.8 mixes up to 1,169).
 
@@ -106,7 +106,7 @@ That matches, apart from rounding (the first method rounded 1,168.8 mixes up to 
 ## Seeing worked example 3
 <!-- bite: df822da1-bd7a-45a5-8ec4-2048c1bcb3e2 -->
 
-![Margin of safety for lecture 9 example 4: break-even revenue 68,200 against budgeted sales of 74,400, a margin of safety of 6,200 naira or 8.3 percent of budget](images/ee-28-mos-bars.svg)
+![Margin of safety for worked example 4: break-even revenue 68,200 against budgeted sales of 74,400, a margin of safety of 6,200 naira or 8.3 percent of budget](images/ee-28-mos-bars.svg)
 
 ## Worked example 4: target profit for several products
 <!-- bite: be3c31a7-13da-4aee-a7c8-84f9803f28b1 -->
@@ -128,9 +128,9 @@ That matches, apart from rounding (the first method rounded 1,168.8 mixes up to 
 ## Seeing worked example 4
 <!-- bite: 7f11edb4-cb31-4f6c-bd4e-1f0de1f9db8e -->
 
-![Target-profit sales revenue for lecture 9 example 5: 4,000 mixes of 2 F, 1 G and 3 H give 8,000 F at 22, 4,000 G at 15 and 12,000 H at 19, revenues of 176,000, 60,000 and 228,000 totalling 464,000 to cover fixed cost 80,000 plus target profit 52,000](images/ee-28-target-stack.svg)
+![Target-profit sales revenue for worked example 5: 4,000 mixes of 2 F, 1 G and 3 H give 8,000 F at 22, 4,000 G at 15 and 12,000 H at 19, revenues of 176,000, 60,000 and 228,000 totalling 464,000 to cover fixed cost 80,000 plus target profit 52,000](images/ee-28-target-stack.svg)
 
-> **Correction:** the handout's table shows G's variable cost as 19. The solution uses 12 (contribution 3), so 12 is right.
+> **Watch out:** G's variable cost is 12 (contribution 3), not 19.
 
 If the mix changes, the contribution per mix and the break-even point change too. A shift toward products with a lower contribution raises the break-even point and cuts profit.
 
@@ -144,9 +144,9 @@ With a constant mix you can draw one chart for the whole range in three ways: ou
 ## Worked example 5 continued: overall ratio and break-even
 <!-- bite: 7029aa14-dd30-4fad-931c-5e7b35994625 -->
 
-**Knowns:** the lecture's data — X, Y, Z with budgeted revenue $58{,}000$, variable cost $37{,}000$, fixed cost $10{,}000$. **Want:** overall C/S, break-even sales, MOS $=?$
+**Knowns:** X, Y, Z with budgeted revenue $58{,}000$, variable cost $37{,}000$, fixed cost $10{,}000$. **Want:** overall C/S, break-even sales, MOS $=?$
 
-**Put in the values:** overall C/S $= \frac{58{,}000-37{,}000}{58{,}000} = \frac{21{,}000}{58{,}000} = \mathbf{36.21\%}$, so break-even sales $= \frac{10{,}000}{0.3621} = \mathbf{27{,}619}$ (the handout rounds to 27,500) and MOS $= 58{,}000 - 27{,}619 = \mathbf{30{,}381}$.
+**Put in the values:** overall C/S $= \frac{58{,}000-37{,}000}{58{,}000} = \frac{21{,}000}{58{,}000} = \mathbf{36.21\%}$, so break-even sales $= \frac{10{,}000}{0.3621} = \mathbf{27{,}619}$ (about 27,500 if you round early) and MOS $= 58{,}000 - 27{,}619 = \mathbf{30{,}381}$.
 
 ## Seeing worked example 5
 <!-- bite: c2840e2f-cd3f-430d-a637-8de2948b6329 -->

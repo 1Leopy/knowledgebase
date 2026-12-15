@@ -145,7 +145,7 @@ Depth-limited minimax has a known weakness. It can only see as far as its cut-of
 
 This is the **horizon effect**. Real programs reduce it with **quiescence search**: when a position is "noisy" (pieces are about to be captured), they search a bit deeper before evaluating, and only cut off at quiet positions.
 
-Your slides also mention **Monte Carlo tree search**, used in modern Go programs. Instead of an evaluation function, it estimates a position by playing many quick random games from it and counting how often each side wins.
+There's also **Monte Carlo tree search**, used in modern Go programs. Instead of an evaluation function, it estimates a position by playing many quick random games from it and counting how often each side wins.
 
 ## Terms used in this lesson
 <!-- bite: 76cfc987-d4b8-4744-b917-d4c3bf9a0e07 -->

@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a simulation study is
 <!-- bite: ef9ce292-4087-453c-970f-70ded2ade8b3 -->
 
-A **simulation study** is the whole project around a model: understanding the problem, building the model, running it and getting the answer used. Writing the code is one step out of twelve. The list here comes from Banks, Carson, Nelson and Nicol, the standard textbook, and it is the list the SSG 418 lectures use. Exams ask for it directly ("list the steps") and inside case questions ("describe how you would carry out this study").
+A **simulation study** is the whole project around a model: understanding the problem, building the model, running it and getting the answer used. Writing the code is one step out of twelve. The list here comes from Banks, Carson, Nelson and Nicol, the standard textbook. Exams ask for it directly ("list the steps") and inside case questions ("describe how you would carry out this study").
 
 ## Think of it like this
 <!-- bite: 59d890bc-ab14-4379-8587-fd2e0cabd4cf -->

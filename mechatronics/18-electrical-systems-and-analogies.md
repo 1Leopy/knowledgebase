@@ -36,7 +36,7 @@ This is the system the equation describes: mass M, spring K, damper f, force F a
 ## Same shape, different system
 <!-- bite: 626f64a1-708b-41cd-b848-b82c5beeae03 -->
 
-A second derivative, a first derivative, the variable itself, and an input. Now we will find **two** electrical circuits whose equations have exactly this shape. When two systems obey equations of the same form, they are **analogous**: whatever one does, the other does too, with the letters renamed. Remember the notes' list of the five elements of mechatronics? "Physical system analogies" was in the very first one.
+A second derivative, a first derivative, the variable itself, and an input. Now we will find **two** electrical circuits whose equations have exactly this shape. When two systems obey equations of the same form, they are **analogous**: whatever one does, the other does too, with the letters renamed. Remember the five elements of mechatronics? "Physical system analogies" was in the very first one.
 
 The running example stays the mass–spring–damper. At the end, we do the exam's rotational system.
 
@@ -50,7 +50,7 @@ Water in pipes behaves a lot like electricity in wires: pressure pushes water li
 ## The three electrical elements
 <!-- bite: c64c1fce-6fdb-4279-98f5-9ad3021b6ff9 -->
 
-The notes describe the electrical elements the same way as the mechanical ones:
+The electrical elements are described the same way as the mechanical ones:
 
 1. The **resistor** R is **energy dissipative**: it turns electrical energy into heat, like a damper. Voltage across it is Ri.
 2. The **inductor** L stores energy in its magnetic field. Voltage across it is L di/dt.
@@ -101,7 +101,7 @@ Term for term with the mass–spring–damper: C ↔ M, 1/R ↔ f, 1/L ↔ K, φ
 ## The two analogy tables
 <!-- bite: 5fb72515-44ba-4ae3-969e-58a690d394cb -->
 
-Now that you have seen where each pairing comes from, here are both tables from the notes, for memorising. Torque and the rotational quantities follow exactly the same pattern.
+Now that you have seen where each pairing comes from, here are both tables, for memorising. Torque and the rotational quantities follow exactly the same pattern.
 
 | Mechanical | Force–voltage | Force–current |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ Here are the same pairings drawn as the symbols you'll actually draw in an exam.
 ## The mass–spring–damper as two circuits
 <!-- bite: 920f2cc8-ec96-4ec1-9e27-c435c561463f -->
 
-From the notes' Example 1. In **force–voltage**, the force becomes a voltage source, and everything that moves with the mass's single velocity carries the same current, so the elements go **in series** in one loop: L = M, R = f, C = 1/K.
+In **force–voltage**, the force becomes a voltage source, and everything that moves with the mass's single velocity carries the same current, so the elements go **in series** in one loop: L = M, R = f, C = 1/K.
 
 ![Force-voltage analogue of the mass-spring-damper: a voltage source e = F drives loop current i = v through L = M, R = f and C = 1/K in series](images/model-msd-fv.svg)
 

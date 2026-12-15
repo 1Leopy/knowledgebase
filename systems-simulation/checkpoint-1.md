@@ -135,7 +135,7 @@ A particle. Battery use along a path needs the path and the mass; rotation and f
 ## Question 9
 <!-- q: open id="ff27e622" marks="3" -->
 
-A stadium wants a model to decide whether to open a fourth turnstile row on match days. Using the lecture's list for developing a model, name the purpose, one performance measure, and the design alternatives. (3 marks)
+A stadium wants a model to decide whether to open a fourth turnstile row on match days. Using the list for developing a model, name the purpose, one performance measure, and the design alternatives. (3 marks)
 
 <details><summary>Solution</summary>
 

@@ -22,8 +22,6 @@ After this lesson you will be able to:
 
 Remember the three objectives from lesson 37: quality, time and cost? Every tool in this lesson exists to keep one of them on track. Some break the work down, some put it on a calendar, some say who does what, and some check progress against the plan.
 
-> **Flag:** like lesson 37, this is general knowledge. Your lecture materials don't cover it.
-
 ## Think of it like this
 <!-- bite: 27a98839-9394-48b7-9aa9-02358448ddad -->
 

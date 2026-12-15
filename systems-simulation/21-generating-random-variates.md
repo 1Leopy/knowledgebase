@@ -72,7 +72,7 @@ Here is that example on the cdf itself.
 
 Read the picture from the left: start at R = 0.6 on the vertical axis, go across to the curve, then down. Where you land is the variate.
 
-Because 1 − R is also uniform, some books write $X = -\frac{1}{\lambda}\ln R$. Both are correct; use the one your lecturer uses, which here is ln(1 − R).
+Because 1 − R is also uniform, some books write $X = -\frac{1}{\lambda}\ln R$. Both are correct; this lesson uses ln(1 − R).
 
 ## Worked example 2: a longer mean, a bigger R
 <!-- bite: 1d4ab9eb-0f98-4d05-8878-7ce17f0d24c6 -->
@@ -149,7 +149,7 @@ Note that EXPO takes the **mean**, not the rate λ.
 1. **Using the rate where the mean is wanted.** EXPO(5) means a mean of 5, so λ = 0.2.
 2. **Using probabilities instead of cumulative ones.** The ranges come from the cumulative column.
 3. **Forgetting the minus sign.** ln(1 − R) is negative, and −(1/λ) makes X positive.
-4. **Feeding R where 1 − R belongs.** Both are uniform, so the distribution survives, but your hand answers will not match a lecturer's $\ln R$ version draw by draw; use the form stated in the question.
+4. **Feeding R where 1 − R belongs.** Both are uniform, so the distribution survives, but your hand answers will not match an $\ln R$ version draw by draw; use the form stated in the question.
 5. **Reading a discrete band as its probability.** $R = 0.65$ in worked example 4 gives $30$, the value whose band contains it — not $0.65$ of anything.
 6. **Trusting a huge X from R near 1.** As $R \to 1$, $\ln(1-R)$ plunges, so one extreme draw can manufacture an absurd gap; check whether the real distribution's tail deserves it.
 

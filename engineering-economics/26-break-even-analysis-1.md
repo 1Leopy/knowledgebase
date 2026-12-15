@@ -145,9 +145,9 @@ Two methods give the same answers: the **equation method** (sales = variable cos
 
 Plot sales value or units on the horizontal axis and money on the vertical axis. Draw the fixed cost line (flat), then add variable cost to get the total cost line, then draw the total revenue line from the origin. They cross at the break-even point.
 
-![Break-even chart for the lecture 9 exercise: units from 0 to 12,000 on the horizontal axis and naira on the vertical axis, a flat fixed cost line at 340,000, a total cost line rising from 340,000 at 89 naira per unit, and a revenue line rising from zero at 129 naira per unit, crossing total cost at the break-even point of 8,500 units; budgeted sales of 10,000 units are marked, with the gap from 8,500 to 10,000 shaded as the margin of safety](images/ee-break-even-chart.svg)
+![Break-even chart for a factory exercise: units from 0 to 12,000 on the horizontal axis and naira on the vertical axis, a flat fixed cost line at 340,000, a total cost line rising from 340,000 at 89 naira per unit, and a revenue line rising from zero at 129 naira per unit, crossing total cost at the break-even point of 8,500 units; budgeted sales of 10,000 units are marked, with the gap from 8,500 to 10,000 shaded as the margin of safety](images/ee-break-even-chart.svg)
 
-The gap between revenue and total cost is profit (or loss), and the gap from the break-even point to the budgeted sales level is the margin of safety. The picture uses the lecture 9 exercise, which lesson 27 works through.
+The gap between revenue and total cost is profit (or loss), and the gap from the break-even point to the budgeted sales level is the margin of safety. Lesson 27 works through this exercise in full.
 
 The **P/V chart** plots profit against sales instead, starting at a loss equal to the fixed cost, and crosses zero at break-even.
 

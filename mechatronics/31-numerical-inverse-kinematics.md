@@ -45,7 +45,7 @@ The **Jacobian** J is the matrix that turns small joint changes into small hand 
 
 $$\Delta\mathbf{x} \approx J\,\Delta\boldsymbol{\theta}$$
 
-For a planar arm (hand position x, y; n joints) it is 2 × n. Column k says how the hand moves when joint k turns a little, and joint k swings every link from k outwards. Differentiating the FK sums gives the pattern from the notes:
+For a planar arm (hand position x, y; n joints) it is 2 × n. Column k says how the hand moves when joint k turns a little, and joint k swings every link from k outwards. Differentiating the FK sums gives this pattern:
 
 $$J_{1k} = -\sum_{j=k}^{n} l_j\sin\varphi_j \;\;\text{(all negative sines)}, \qquad J_{2k} = +\sum_{j=k}^{n} l_j\cos\varphi_j \;\;\text{(all positive cosines)}$$
 
@@ -255,7 +255,7 @@ Tutorial Q1 is a 2-link arm, l = (1.5, 2.0), target (2, 2), ε = 0.001. Start at
 
 $$\Delta\boldsymbol{\theta} = J^{-1}\Delta\mathbf{x} = \begin{bmatrix} -7.58 \\ +14.09 \end{bmatrix}\ \text{rad}$$
 
-Steps of several whole turns are useless — this is how Newton–Raphson behaves near a singularity. The fix is **step clipping**: scale Δθ down so no joint moves more than, say, 0.5 rad per iteration. (The notes quote −7.595 and +14.120; those come from rounding J before inverting.)
+Steps of several whole turns are useless — this is how Newton–Raphson behaves near a singularity. The fix is **step clipping**: scale Δθ down so no joint moves more than, say, 0.5 rad per iteration. (Some worked answers give −7.595 and +14.120; those come from rounding J before inverting.)
 
 ## Newton–Raphson when it behaves
 <!-- bite: 8081c52e-6d50-4df0-ab25-b374f179c91d -->

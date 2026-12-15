@@ -62,7 +62,7 @@ A town pays ₦12 billion to build a road. Nobody will sell tickets at a gate to
 
 **Put in the values:** $BCR = \frac{18}{12} = \mathbf{1.5}$, so **accept**. Meaning: every ₦1 spent returns ₦1.50 in benefits.
 
-> **Correction:** your lecture 5 writes this as "₦1.50k". It is a ratio: ₦1.50 of benefit per ₦1 of cost.
+> **Watch out:** this is not "₦1.50k". It is a ratio: ₦1.50 of benefit per ₦1 of cost.
 
 ![Benefit-cost ratio of a road project: present value of benefits 18 billion naira against present value of costs 12 billion naira, a ratio of 1.5, so every naira spent returns 1.50 naira of benefit and the project is accepted](images/ee-14-bcr-road.svg)
 
@@ -82,19 +82,19 @@ A town pays ₦12 billion to build a road. Nobody will sell tickets at a gate to
 
 **Formula.** Each project's $BCR = \frac{PV(B)}{PV(C)}$; the incremental step is $BCR_{\text{incr}} = \frac{\Delta PV(B)}{\Delta PV(C)}$ from the smaller project to the bigger.
 
-**Knowns (lecture 5):** mutually exclusive A: $PV(B) = 15$, $PV(C) = 10$. B: $PV(B) = 20$, $PV(C) = 14$. **Want:** both BCRs $=?$ and the incremental BCR $=?$
+**Knowns:** mutually exclusive A: $PV(B) = 15$, $PV(C) = 10$. B: $PV(B) = 20$, $PV(C) = 14$. **Want:** both BCRs $=?$ and the incremental BCR $=?$
 
 ## Worked example 3 continued: the incremental step
 <!-- bite: 43167d71-cd3e-4125-86d3-c4f8283e34cb -->
 
-**Put in the values:** $BCR(A) = \frac{15}{10} = \mathbf{1.50}$ and $BCR(B) = \frac{20}{14} = \mathbf{1.43}$. Both acceptable. Your lecture picks A because it has the highest BCR. Incrementally: extra benefit $= 20 - 15 = 5$, extra cost $= 14 - 10 = 4$, so $BCR_{\text{incr}} = \frac{5}{4} = \mathbf{1.25}$.
+**Put in the values:** $BCR(A) = \frac{15}{10} = \mathbf{1.50}$ and $BCR(B) = \frac{20}{14} = \mathbf{1.43}$. Both acceptable. Picking by highest BCR chooses A. Incrementally: extra benefit $= 20 - 15 = 5$, extra cost $= 14 - 10 = 4$, so $BCR_{\text{incr}} = \frac{5}{4} = \mathbf{1.25}$.
 
 ## Seeing worked example 3
 <!-- bite: 99d9cf14-b9a7-4a79-b4b0-7775be0181b8 -->
 
 ![Two mutually exclusive projects and the extra step between them: A has a benefit-cost ratio of 1.50, B has 1.43, but the incremental step from A to B brings 5 more benefit for 4 more cost, an incremental ratio of 1.25 above 1, so the extra spending adds value when money is not limited](images/ee-14-bcr-mutex.svg)
 
-> **Caution (general knowledge, not from your notes):** choosing by the highest BCR alone can mislead, for the same reason as IRR in lesson 13. The incremental ratio above is $1.25 > 1$, so B adds value if money is not limited. If your exam asks you to pick "the highest BCR", follow the lecture. If it asks for the best use of money, check the incremental BCR too.
+> **Caution:** choosing by the highest BCR alone can mislead, for the same reason as IRR in lesson 13. The incremental ratio above is $1.25 > 1$, so B adds value if money is not limited. If your exam asks you to pick "the highest BCR", do that. If it asks for the best use of money, check the incremental BCR too.
 
 ## Payback period
 <!-- bite: aec11e0e-ed07-4c67-8e02-3ba3fc001422 -->
@@ -166,7 +166,7 @@ That finishes comparing alternatives. All these methods used cash flows. Part 4 
 ## Common pitfalls
 <!-- bite: 0d078f05-e0d0-4542-9c93-42e07e7733ae -->
 
-1. **Picking the highest BCR for mutually exclusive projects without checking the increment.** Worked example 3: A's $1.50$ beats B's $1.43$, yet the extra step earns $1.25$. Follow the lecture when it asks for highest BCR; check incremental when money is not limited.
+1. **Picking the highest BCR for mutually exclusive projects without checking the increment.** Worked example 3: A's $1.50$ beats B's $1.43$, yet the extra step earns $1.25$. Use highest BCR when the question asks for it; check incremental when money is not limited.
 ## Common pitfalls continued: ratios and payback slips
 <!-- bite: 40977a77-ea22-483c-84b0-73a655bb7984 -->
 

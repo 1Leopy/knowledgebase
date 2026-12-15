@@ -63,7 +63,7 @@ A closed orbit would carry the region inside it round and back to itself, with t
 
 **Linear systems.** For $\dot{x} = Ax$, $\nabla \cdot f = a_{11} + a_{22}$, the trace of $A$. If the trace isn't zero, there's no periodic solution. That agrees with lesson 52: a centre needs eigenvalues $\pm j\beta$, which needs trace zero and positive determinant.
 
-**A nonlinear one** from the lecture:
+**A nonlinear one:**
 
 $$\dot{x}_1 = g(x_2) + 4x_1x_2^2, \qquad \dot{x}_2 = h(x_1) + 4x_1^2x_2$$
 
@@ -107,7 +107,7 @@ Here $f \cdot \nabla V = \dfrac{\partial V}{\partial x_1}f_1 + \dfrac{\partial V
 ## Poincaré–Bendixson: worked
 <!-- bite: 1f5835ad-4323-4920-9180-a2130a111b8b -->
 
-The lecture's example:
+An example:
 
 $$\dot{x}_1 = x_1 + x_2 - x_1(x_1^2 + x_2^2), \qquad \dot{x}_2 = -2x_1 + x_2 - x_2(x_1^2 + x_2^2)$$
 

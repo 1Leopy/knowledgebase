@@ -389,7 +389,7 @@ The test set has 100 patients. In reality, 30 have the condition and 70 are heal
 
 <details><summary>Solution</summary>
 
-**A note before we start.** The question gives only the totals (how many are actually sick and how many were predicted sick). It does not say how many of the 40 predicted-sick patients were really sick. That number is the True Positives (TP), and we need it to fill the matrix. So I have **assumed TP = 25**. If your lecturer gave a different number in class, use that one. The method is exactly the same, only the numbers change. The general rules below show how everything follows from TP.
+**A note before we start.** The question gives only the totals (how many are actually sick and how many were predicted sick). It does not say how many of the 40 predicted-sick patients were really sick. That number is the True Positives (TP), and we need it to fill the matrix. So I have **assumed TP = 25**. The method is exactly the same, only the numbers change. The general rules below show how everything follows from TP.
 
 Predicted sick but actually healthy:
 
@@ -577,7 +577,7 @@ KNN, decision trees, naive Bayes, linear models, kernel machines, clustering and
 | 9 | Youth | Low | Yes | Fair | Yes |
 | 10 | Senior | Medium | Yes | Fair | Yes |
 
-*The table was rebuilt from the day lists in the worked solution, because the notes did not copy it out. Check it against the original paper if you have it.*
+*The table was rebuilt from the day lists in the worked solution, because the original table was not kept. Check it against the original paper if you have it.*
 
 <details><summary>Solution</summary>
 
@@ -1699,4 +1699,4 @@ Inductive Logic Programming (ILP) is a branch of machine learning that uses logi
 
 ## About this question bank
 
-The SSG 535 questions are from the 2025/26 first-semester exam and the course's practice questions. Where the notes kept only a worked solution, the question wording was rebuilt from it (the Question 1 table among them), so check them against the original paper if you have it. This page replaced the older `ssg-535-question-bank.md` on 2026-11-29, keeping every question it had. Every number in the solutions is computed and asserted by `scripts/diagrams/ml_papers.py`: `q1()`, `q2()` and `q3()` for the 2025/26 SSG 535 questions, `past_paper_q1()` for the decision tree in the year-unknown paper (it also draws the answer tree) and `bank()` for the new ones. The same script builds Mock Exam 1 from the six exam questions here, so edit this page, then rerun it. More questions get added to each section over time, including any written for a mock that didn't make the final paper.
+The SSG 535 questions are from the 2025/26 first-semester exam and the course's practice questions. Where only a worked solution survived, the question wording was rebuilt from it (the Question 1 table among them), so check them against the original paper if you have it. This page replaced the older `ssg-535-question-bank.md` on 2026-11-29, keeping every question it had. Every number in the solutions is computed and asserted by `scripts/diagrams/ml_papers.py`: `q1()`, `q2()` and `q3()` for the 2025/26 SSG 535 questions, `past_paper_q1()` for the decision tree in the year-unknown paper (it also draws the answer tree) and `bank()` for the new ones. The same script builds Mock Exam 1 from the six exam questions here, so edit this page, then rerun it. More questions get added to each section over time, including any written for a mock that didn't make the final paper.

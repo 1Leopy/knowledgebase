@@ -34,7 +34,7 @@ Think of six friends looking for the same shop in a market. One checks every sta
 ## The comparison table
 <!-- bite: 83dc7d04-9482-49cb-9676-c0d9e5954d37 -->
 
-Here are all six, as in your course slides. $b$ is the branching factor, $d$ the depth of the shallowest goal, $m$ the maximum depth, $\ell$ the depth limit, $C^*$ the optimal cost and $\varepsilon$ the smallest step cost.
+Here are all six. $b$ is the branching factor, $d$ the depth of the shallowest goal, $m$ the maximum depth, $\ell$ the depth limit, $C^*$ the optimal cost and $\varepsilon$ the smallest step cost.
 
 | Method | Complete? | Optimal? | Time | Space |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ The same six results as bars, with the memory each method needs:
 ## Choosing a method
 <!-- bite: a2be2e4c-6752-4814-b4b4-1401432a681d -->
 
-Your slides give a "choosing a search method" table. Here it is as rules:
+A "choosing a search method" table sums it up. Here it is as rules:
 
 1. **Equal step costs, you need the fewest steps, and memory is available:** breadth-first search. It finds the shallowest solution.
 2. **A very large space, tight memory, and any solution will do:** depth-first search, or iterative deepening. Both use little memory.
@@ -93,7 +93,7 @@ Your slides give a "choosing a search method" table. Here it is as rules:
 ## Beyond blind search
 <!-- bite: 5776c79e-8a02-4dc0-a409-2a2fce250904 -->
 
-The slides' table goes on to "a good admissible heuristic is available: A\*" and "speed matters more than the best answer: greedy best-first search". Those are informed methods, and they're the next section.
+The table goes on to "a good admissible heuristic is available: A\*" and "speed matters more than the best answer: greedy best-first search". Those are informed methods, and they're the next section.
 
 ## What all six have in common
 <!-- bite: 8b85ff7e-6987-483e-9b55-163add858b88 -->

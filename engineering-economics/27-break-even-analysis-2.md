@@ -4,7 +4,7 @@ id: ead69028-6ece-4a7c-904a-9a3aecfb4e20
 
 # Break-Even Analysis 2: Worked Examples and Operating Leverage
 
-Exam costs never arrive sorted — so how do you find break-even from a raw list? Operating leverage is how much a firm's profit swings when its sales change, and this lesson works it out alongside the lectures' break-even problems.
+Exam costs never arrive sorted — so how do you find break-even from a raw list? Operating leverage is how much a firm's profit swings when its sales change, and this lesson works it out alongside break-even problems.
 
 ## Before you start
 <!-- bite: ebfa755c-5f97-4420-aecc-d1f30b2771cd -->
@@ -20,14 +20,14 @@ After this lesson you will be able to:
 ## What this lesson does
 <!-- bite: 30374ba1-0041-4b8b-9a15-baa46db88ed5 -->
 
-Lesson 26 gave the formulas. Exam questions rarely hand you "contribution = 40" on a plate, though. They give you a list of costs and you have to sort them into fixed and variable first. That sorting is where marks are lost, so we take the lecture's exercise slowly.
+Lesson 26 gave the formulas. Exam questions rarely hand you "contribution = 40" on a plate, though. They give you a list of costs and you have to sort them into fixed and variable first. That sorting is where marks are lost, so we take one exercise slowly.
 
 ## Think of it like this
 <!-- bite: 8f478b9d-6cc0-40da-9116-8982828662b0 -->
 
 Travelling to Lagos, you can charter a car for a big fixed fee and then pay only fuel per kilometre, or take a regular bus for nothing upfront and a full fare per trip. Which is cheaper depends entirely on how many trips you make a year — there is a break-even number of trips where the lines cross. Break-even between two processes is that crossing, and operating leverage is how violently each choice's yearly profit swings when your trip count wobbles around it.
 
-**Where the analogy stops working.** Trips are countable and identical; factory output mixes products, overtime rates and step costs. The crossing arithmetic (set the two total costs equal) survives, but every input to it must first be sorted into fixed and variable — the sorting this lesson practises on the lecture's exercise.
+**Where the analogy stops working.** Trips are countable and identical; factory output mixes products, overtime rates and step costs. The crossing arithmetic (set the two total costs equal) survives, but every input to it must first be sorted into fixed and variable — the sorting this lesson practises on the exercise.
 
 ## Terms used in worked break-even
 <!-- bite: 8cd17d0f-2de5-4c74-818e-d3d68f22915e -->
@@ -43,7 +43,7 @@ Travelling to Lagos, you can charter a car for a big fixed fee and then pay only
 
 **Formula.** Variable cost per unit $=$ sum of per-unit items; a mixed total's fixed part $=$ total $-$ per-unit part $\times$ budgeted units.
 
-**Knowns (lecture 9, exercise 1):** budget $10{,}000$ units; materials $12$, direct labour $35$, variable production overhead $5$ hours $\times\ 8 = 40$, distribution $2$ a unit; fixed factory cost $120{,}000$, selling and distribution cost $160{,}000$ in total, administration $80{,}000$; selling price $129$. **Want:** variable cost per unit, contribution, and total fixed cost $=?$
+**Knowns:** budget $10{,}000$ units; materials $12$, direct labour $35$, variable production overhead $5$ hours $\times\ 8 = 40$, distribution $2$ a unit; fixed factory cost $120{,}000$, selling and distribution cost $160{,}000$ in total, administration $80{,}000$; selling price $129$. **Want:** variable cost per unit, contribution, and total fixed cost $=?$
 
 ## Worked example 1 continued: adding the per-unit items
 <!-- bite: 20b21d7a-64b2-4434-83bc-44ae23dea424 -->
@@ -55,9 +55,9 @@ Travelling to Lagos, you can charter a car for a big fixed fee and then pay only
 **Fixed cost:** the 160,000 selling and distribution figure is a mixed cost. It includes the 2-a-unit distribution, which is variable, so take that out: 160,000 − 2 × 10,000 = 140,000 is fixed.
 - Fixed costs = 120,000 + 140,000 + 80,000 = **340,000**.
 
-![Lecture 9 exercise 1 decomposed per unit at a price of 129 naira: materials 12, direct labour 35, variable overhead 40 and distribution 2 make variable cost 89 naira, leaving contribution of 40 naira a unit](images/ee-27-var-stack.svg)
+![The factory exercise decomposed per unit at a price of 129 naira: materials 12, direct labour 35, variable overhead 40 and distribution 2 make variable cost 89 naira, leaving contribution of 40 naira a unit](images/ee-27-var-stack.svg)
 
-## Worked example 2: the lecture exercise answered
+## Worked example 2: the factory exercise answered
 <!-- bite: 5a2c5539-1dc8-4238-8cdd-ea6696d3ae03 -->
 
 - (a) Break-even = 340,000 ÷ 40 = **8,500 units**.
@@ -65,7 +65,7 @@ Travelling to Lagos, you can charter a car for a big fixed fee and then pay only
 
 And the margin of safety at the 10,000-unit budget: 10,000 − 8,500 = 1,500 units, or 15%. That's the shaded gap on the break-even chart in lesson 26.
 
-![Lecture 9 exercise 1 quantities: break-even at 8,500 units, 9,500 units for a 40,000 naira profit, against a budget of 10,000 units, leaving a margin of safety of 1,500 units or 15 percent](images/ee-27-units-bars.svg)
+![The factory exercise quantities: break-even at 8,500 units, 9,500 units for a 40,000 naira profit, against a budget of 10,000 units, leaving a margin of safety of 1,500 units or 15 percent](images/ee-27-units-bars.svg)
 
 ## Worked example 3: break-even between two options
 <!-- bite: 8afbdb3f-1329-4a1e-91a6-afb3a57f968c -->
@@ -99,7 +99,7 @@ It tells you how much profit changes for a 1% change in sales. A 10% rise in sal
 
 DOL is not constant (it is infinite at break-even because profit is zero), so recompute it at each sales level.
 
-## Worked example 4: operating leverage on the lecture exercise
+## Worked example 4: operating leverage on the factory exercise
 <!-- bite: f5a00850-eade-4e32-8c27-fef018779b0c -->
 
 **Formula.** $DOL = \frac{\text{total contribution}}{\text{net operating income}}$, recomputed at each sales level.

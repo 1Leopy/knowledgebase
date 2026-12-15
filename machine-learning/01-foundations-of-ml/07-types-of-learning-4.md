@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What reinforcement learning is
 <!-- bite: 48fb103e-9911-403a-a252-351fa341a03f -->
 
-Reinforcement learning is learning from reward. My class notes name it as the third type but don't go into it, so this lesson does.
+Reinforcement learning is learning from reward. It's the third main type, and this lesson goes into it.
 
 There is no table of examples with answers at all. Instead, a learner acts in a world: it tries something, the world answers with a reward (good) or a penalty (bad), and the learner slowly changes what it does so that the rewards add up to as much as possible. Game-playing programs (AlphaGo, which beat the world's best Go players), robots learning to walk, and the step that makes chatbots follow instructions all use it.
 

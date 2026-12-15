@@ -55,7 +55,7 @@ The master schedule is that score: the one agreed timetable from which the const
 ## The steps to prepare it
 <!-- bite: fafd2739-96dc-44d0-a72a-a6d33e791630 -->
 
-From the slides, in order:
+In order:
 
 1. **Study the scope.** Know exactly what is to be delivered (lessons 03 to 07).
 2. **Decide the method.** How will the work be done: by hand or with a hired digger?
@@ -139,7 +139,7 @@ One delivery, one master revision, six updated parts — and the equipment sched
 ## Scheduling software
 <!-- bite: a420869f-71ea-4479-807e-f14dae5cdff5 -->
 
-The software named in class is **MS Project** and **Primavera**. They:
+The best-known software is **MS Project** and **Primavera**. They:
 
 1. run the CPM forward and backward passes, however big the network;
 2. draw Gantt charts and network diagrams from the same data;
@@ -199,7 +199,7 @@ Try each one before you open the answer.
    </details>
 
 3. <!-- q: gap id="0f8e2b5d" answers="MS Project|Microsoft Project|Primavera;Primavera|MS Project|Microsoft Project" -->
-   Two scheduling programs named in class are ___ and ___.
+   Two well-known scheduling programs are ___ and ___.
 
    <details><summary>Answer</summary>
 

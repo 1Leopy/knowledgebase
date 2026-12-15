@@ -182,7 +182,7 @@ Before the equations, here is the arm they describe: two 1 m, 1 kg links in a ve
 ## The two-link arm by Lagrange
 <!-- bite: b05f31e4-2c73-4803-91ad-3dbe5faa7ee4 -->
 
-The slides' interactive example: a 2-link planar arm in a vertical plane with l₁ = l₂ = 1 m, m₁ = m₂ = 1 kg and I₁ = I₂ = 0.1 kg·m², taking each centre of mass at its link's midpoint. Writing K (both links' translation and rotation) and P (both centres of mass) and applying Euler–Lagrange gives
+An interactive example: a 2-link planar arm in a vertical plane with l₁ = l₂ = 1 m, m₁ = m₂ = 1 kg and I₁ = I₂ = 0.1 kg·m², taking each centre of mass at its link's midpoint. Writing K (both links' translation and rotation) and P (both centres of mass) and applying Euler–Lagrange gives
 
 $$\tau_1 = (1.7 + \cos q_2)\ddot{q}_1 + (0.35 + 0.5\cos q_2)\ddot{q}_2 - 0.5\sin q_2\,(2\dot{q}_1\dot{q}_2 + \dot{q}_2^2) + 1.5g\cos q_1 + 0.5g\cos(q_1 + q_2)$$
 
@@ -195,7 +195,7 @@ You can see the three parts of τ = Mq̈ + Cq̇ + g: the mass matrix (which chan
 
 **Formula.** The two $\tau$ equations from the Lagrange section above, with numbers substituted.
 
-**Knowns:** $q = (30^\circ, 60^\circ)$, $\dot q = (1, 2)\ \text{rad/s}$, $\ddot q = (0.5, -1)\ \text{rad/s}^2$, $g = 9.81$, in the slides' model ($l_1=l_2=m_1=m_2=1$, $I_1=I_2=0.1$). **Want:** $\tau_1, \tau_2 = ?$
+**Knowns:** $q = (30^\circ, 60^\circ)$, $\dot q = (1, 2)\ \text{rad/s}$, $\ddot q = (0.5, -1)\ \text{rad/s}^2$, $g = 9.81$, in the example model ($l_1=l_2=m_1=m_2=1$, $I_1=I_2=0.1$). **Want:** $\tau_1, \tau_2 = ?$
 
 **Put in the values:** $\tau_1 = (1.7 + \cos 60^\circ)(0.5) + (0.35 + 0.5\cos 60^\circ)(-1) - 0.5\sin 60^\circ (2 \times 1 \times 2 + 4) + 1.5g\cos 30^\circ + 0.5g\cos 90^\circ \approx \mathbf{9.78\ \text{N·m}}$; $\tau_2 = (0.35 + 0.5\cos 60^\circ)(0.5) + 0.35(-1) + 0.5\sin 60^\circ (1) + 0.5g\cos 90^\circ \approx \mathbf{0.38\ \text{N·m}}$. The elbow needs almost nothing at this instant — gravity on link 2 and its coupling terms happen to nearly cancel. Instant-by-instant evaluation is how the model earns its place in a controller loop.
 
@@ -257,7 +257,7 @@ dL_dthetadot = diff(L, theta_dot);
 ## Why dynamics is hard in practice
 <!-- bite: 731e9b0f-2962-4c1c-a621-2625838006b6 -->
 
-The slides list four challenges:
+There are four challenges:
 
 1. **Real-time computational complexity** — the equations must be evaluated hundreds of times a second.
 2. **Model accuracy** — friction and link flexibility are hard to model.
@@ -288,7 +288,7 @@ The slides list four challenges:
 ## Limits: models with stated reach
 <!-- bite: 2bc82c2d-07d2-4f86-8f50-68da3fa6e381 -->
 
-- **Two-link coefficients are model-specific.** Worked example 4's numbers belong to the slides' stated masses/inertias; change a link and the coefficients change. The method (energies → Euler–Lagrange) is the transferable part.
+- **Two-link coefficients are model-specific.** Worked example 4's numbers belong to the stated masses/inertias; change a link and the coefficients change. The method (energies → Euler–Lagrange) is the transferable part.
 - **Linearisation is local.** $A, B$ from $\sin\theta \approx \theta$ hold near the hanging pose in radians; large swings need the nonlinear model (the 60° drift in the picture above).
 - **No friction, flexibility or motor limits here.** Real inverse dynamics adds joint friction, gear elasticity and torque saturation — extensions of, not replacements for, $\tau = M\ddot q + C\dot q + g$.
 

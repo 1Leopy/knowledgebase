@@ -47,10 +47,10 @@ Think of filling a row of glasses from one jug. Smoothing is pouring a little le
 
 The two words are close, and the sources don't use them quite the same way.
 
-Your sources use the two words slightly differently, so check which one your lecturer means:
+Sources use the two words slightly differently:
 
-1. **Resource smoothing** (in the SIMS and Makwana slides): the end date must not move. Shift non-critical activities within their float to flatten peaks.
-2. **Resource levelling**: demand is limited by what is available. If demand exceeds supply, delay activities, starting with the one with the **most float**. The project may finish later. If two activities tie on float, reschedule the one with the shorter duration. (Lecture 10 and the MGMT 4135 slides use "levelling" more loosely, for any attempt to make daily use as even as possible.)
+1. **Resource smoothing**: the end date must not move. Shift non-critical activities within their float to flatten peaks.
+2. **Resource levelling**: demand is limited by what is available. If demand exceeds supply, delay activities, starting with the one with the **most float**. The project may finish later. If two activities tie on float, reschedule the one with the shorter duration. (Some sources use "levelling" more loosely, for any attempt to make daily use as even as possible.)
 
 ## Worked example 1: smoothing the fence inside its float
 <!-- bite: 24ff5810-829e-4fd2-903b-54c92f1aa5b2 -->
@@ -94,7 +94,7 @@ The peak drops from **4 workers to 3**, a 25% cut, and the project still finishe
 ## A slide example: the botanical garden
 <!-- bite: e7f5b1cb-63ab-4c1a-8e78-d0eddafd4bf6 -->
 
-The MGMT 4135 slides give the same move on a bigger project. One resource, backhoes (digging machines), peaked at 4 in periods 4 to 10. Only two activities had float: Irrigation, and Fence and Walls. The manager delayed Fence and Walls (the less risky one to delay) from period 4 to period 10. The peak fell from 4 backhoes to 3, a 25% saving, with no change in the finish date.
+The same move works on a bigger project. One resource, backhoes (digging machines), peaked at 4 in periods 4 to 10. Only two activities had float: Irrigation, and Fence and Walls. The manager delayed Fence and Walls (the less risky one to delay) from period 4 to period 10. The peak fell from 4 backhoes to 3, a 25% saving, with no change in the finish date.
 
 Notice the manager's judgement in there: both activities had float, but one was riskier to push late. The rules pick candidates; the manager still chooses.
 
@@ -130,14 +130,14 @@ Q has the most float, so Q waits — but even its latest start leaves a day-$5$-
 ## Sharing resources across projects
 <!-- bite: 74e4478c-1f9e-43ff-9c76-0bc496d2fb74 -->
 
-When several projects share staff or equipment, you get overall slippage, uneven demand and bottlenecks. Ways to manage it, from the slides:
+When several projects share staff or equipment, you get overall slippage, uneven demand and bottlenecks. Ways to manage it:
 
 1. **A project office** that controls the shared resources centrally.
 2. **First come, first served.**
 3. **Treat all the projects as one "megaproject"** and schedule them together.
 4. **Outsource** some of the work.
 
-Lecture 10 adds a cost example: one engineer shared between two sites is cheaper than two engineers, but only while the travel time and mileage cost less than a second salary.
+Here's a cost example: one engineer shared between two sites is cheaper than two engineers, but only while the travel time and mileage cost less than a second salary.
 
 ## Common pitfalls
 <!-- bite: 4b0363be-2752-4ac3-aeea-2945ca2c563b -->

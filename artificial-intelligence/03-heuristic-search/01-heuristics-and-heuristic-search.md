@@ -13,7 +13,7 @@ Read [[artificial-intelligence/02-uninformed-search/10-comparing-uninformed-sear
 
 After this lesson you will be able to:
 
-1. define a heuristic and the heuristic function $h(n)$, in the words of your class notes;
+1. define a heuristic and the heuristic function $h(n)$;
 2. give a heuristic for a route problem and check its value for a few cities;
 3. explain the trade-off heuristic search makes: speed in exchange for guarantees;
 4. say how $f(n)$, the evaluation function, decides which node a best-first search expands.
@@ -25,7 +25,7 @@ Look at the map of Nigeria and ask yourself which way to drive from Lagos to Abu
 
 None of the six methods in the last section could do that. Even uniform-cost search spread out in every direction, just because those cities were cheap to reach. What it was missing is a sense of direction: some estimate of how far each city still is from Abuja.
 
-That estimate is a **heuristic**. Your class notes put it simply:
+That estimate is a **heuristic**. Put simply:
 
 A one-sentence version for an exam: a heuristic is a function that estimates how close a state is to the goal state.
 
@@ -39,7 +39,7 @@ You're playing "hot and cold" to find a hidden sweet. Your friend can't tell you
 ## The heuristic function h(n)
 <!-- bite: 621f13c7-88a9-440f-a017-6c7736116a79 -->
 
-In search, the heuristic is written as a function of a node: $h(n)$. Your notes define it: $h(n)$ estimates the cost of the cheapest path from the current node $n$ to a goal state.
+In search, the heuristic is written as a function of a node: $h(n)$. $h(n)$ estimates the cost of the cheapest path from the current node $n$ to a goal state.
 
 Two things follow straight from that:
 
@@ -63,27 +63,27 @@ Why is this a good heuristic? Because it's cheap to compute (just the distance b
 ## Heuristic search in state space
 <!-- bite: 87f90819-e92e-44c6-8ec9-213619cea092 -->
 
-Your notes describe the heuristic approach to state-space search like this: it uses rules of thumb, domain knowledge and an estimation function, $h(n)$, to guide the search toward the goal efficiently, avoiding exhaustive exploration. Unlike blind searches, it prioritises promising paths, reducing the time and complexity needed to find near-optimal solutions faster.
+The heuristic approach to state-space search uses rules of thumb, domain knowledge and an estimation function, $h(n)$, to guide the search toward the goal efficiently, avoiding exhaustive exploration. Unlike blind searches, it prioritises promising paths, reducing the time and complexity needed to find near-optimal solutions faster.
 
 The key words are **domain knowledge**. Blind search uses only the problem definition: states, actions, goal test, cost. Heuristic search adds knowledge about *this kind* of problem. For maps, we know straight lines are shortcuts. For the 8-puzzle, we know a tile far from its place needs many moves. That extra knowledge is what makes it **informed**.
 
-Your notes list the informed algorithms this section covers: greedy best-first search, A\* search, hill-climbing search and beam search. We'll also meet generate-and-test, simulated annealing and genetic algorithms.
+This section covers these informed algorithms: greedy best-first search, A\* search, hill-climbing search and beam search. We'll also meet generate-and-test, simulated annealing and genetic algorithms.
 
 ## The trade-off
 <!-- bite: c29c0a70-c320-43aa-99bb-cf61e2c58c65 -->
 
-Your notes are honest about what heuristic search gives up:
+Be honest about what heuristic search gives up:
 
 A one-sentence version for an exam: a heuristic method might not always find the best solution, but is meant to find a good solution in reasonable time; it sacrifices completeness to increase efficiency.
 
-Your notes write "guaranteed to find a good solution in reasonable time", but no heuristic can promise that for every problem: a misleading heuristic can send a search the wrong way. A safer way to say it is that a heuristic is *designed* to find a good solution quickly, most of the time.
+Heuristic search is often described as "guaranteed to find a good solution in reasonable time", but no heuristic can promise that for every problem: a misleading heuristic can send a search the wrong way. A safer way to say it is that a heuristic is *designed* to find a good solution quickly, most of the time.
 
 And the trade isn't always forced. One method, A\*, keeps the guarantee of the optimal solution as long as its heuristic follows one rule. That's the subject of lessons 04 and 05.
 
 ## The evaluation function f(n)
 <!-- bite: 38469525-ffb7-432e-9ff2-79e7b2358694 -->
 
-Your notes say the most common informed search techniques are variants of **best-first search**, which uses an **evaluation function** $f(n)$ to decide which node to expand next. It's the same search loop as uniform-cost search, with a priority queue, but the priority is $f(n)$ and the lowest $f$ goes first.
+The most common informed search techniques are variants of **best-first search**, which uses an **evaluation function** $f(n)$ to decide which node to expand next. It's the same search loop as uniform-cost search, with a priority queue, but the priority is $f(n)$ and the lowest $f$ goes first.
 
 Different choices of $f$ give different methods:
 
@@ -91,7 +91,7 @@ Different choices of $f$ give different methods:
 2. $f(n) = h(n)$: estimate to the goal only. That's **greedy best-first search**, lesson 03.
 3. $f(n) = g(n) + h(n)$: cost so far plus estimate to go. That's **A\***, lessons 04 and 05.
 
-Your notes' "Note" at the end of the heuristic lecture says exactly this third one: total cost $f(n)$ is calculated from two metrics, the distance from the start to the current node and the estimated cost from there to the goal using a heuristic.
+The third one is the one to remember: total cost $f(n)$ is calculated from two metrics, the distance from the start to the current node and the estimated cost from there to the goal using a heuristic.
 
 ## Terms used in this lesson
 <!-- bite: 8eb0ab3e-dfb7-43f9-8501-dbf3fc1f9c00 -->
@@ -163,7 +163,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="d0059242" -->
-   Your notes say heuristic search "sacrifices completeness to increase efficiency". Explain what that means, in two or three sentences.
+   Heuristic search "sacrifices completeness to increase efficiency". Explain what that means, in two or three sentences.
 
    <details><summary>Answer</summary>
 

@@ -118,7 +118,7 @@ Using both in one project is normal, as the list above noted: PERT estimates whe
 ## What both methods assume
 <!-- bite: 6723827e-8b2b-4f37-bd54-6c61d7abe0af -->
 
-Both rest on the same simplifications. The slides list them:
+Both rest on the same simplifications. Here they are:
 
 1. **Every predecessor must finish before an activity starts.** Plain CPM and PERT use only finish-to-start links. (The precedence relationships of lessons 11 and 12 relax this.)
 2. **Activities can't repeat or loop back.** There is no "if the test fails, redo the design" in the network.
@@ -187,7 +187,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The three limits from the slides. Neither assumes normal activity durations; PERT assumes beta.
+   The three limits. Neither assumes normal activity durations; PERT assumes beta.
 
    </details>
 

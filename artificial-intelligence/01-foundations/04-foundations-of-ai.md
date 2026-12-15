@@ -91,7 +91,7 @@ And here are the disadvantages the course lists:
 3. There are few experienced programmers.
 4. Few practical products have reached the market yet.
 
-The last two points date from when the slides were written. Today there are many AI products, but the cost and difficulty points still hold.
+The last two points date from before the recent AI boom. Today there are many AI products, but the cost and difficulty points still hold.
 
 ## Terms used in this lesson
 <!-- bite: 579a325c-c7e5-4eb8-9682-46e016f654ea -->

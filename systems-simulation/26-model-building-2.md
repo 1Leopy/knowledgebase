@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the production control case is
 <!-- bite: bd7ee586-4c70-4286-926b-46ff22586489 -->
 
-This is model-building steps 1 and 2 on a real case. It is the case the lecturer used, and it is very close in style to the exam's manufacturing question, so learn its shape: the assumptions table, the logic, and the performance questions. First, a short set of rules for collecting the data.
+This is model-building steps 1 and 2 on a real case. It's a classic case, very close in style to the exam's manufacturing question, so learn its shape: the assumptions table, the logic, and the performance questions. First, a short set of rules for collecting the data.
 
 ## Think of it like this
 <!-- bite: 51d05754-919b-4b94-a438-b6dd04d6edb8 -->
@@ -58,7 +58,7 @@ That separation — deterministic rules from stochastic inputs — is the whole 
 
 **Formula.** For a uniform input between $a$ and $b$, the mean is $(a + b)/2$. Deterministic entries need no formula: they are constants.
 
-**Knowns:** the lecturer's table below. **Want:** each stochastic input marked, and its mean $=?$
+**Knowns:** the table below. **Want:** each stochastic input marked, and its mean $=?$
 
 ## Worked example 1 continued: means off the table
 <!-- bite: 665d7d7c-164f-4cc3-96e0-6fb27672ed4c -->
@@ -168,7 +168,7 @@ A normal repair time with mean 90 and standard deviation 45 can, in theory, prod
 
 Step 2 said "make assumptions about the distributions". Next part asks how you choose them properly from data: input analysis.
 
-## Limits: the table is a lecturer's case, not your factory
+## Limits: the table is a teaching case, not your factory
 <!-- bite: 717cd81d-a299-41bc-a688-4d04249ef0ea -->
 
 - **Every number here is an assumption to defend.** Uniform gaps, exponential failures and a normal repair time are choices; another factory earns different ones from its own data (lessons 27–30).

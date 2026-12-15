@@ -23,7 +23,7 @@ After this lesson you will be able to:
 
 Hill climbing and simulated annealing improve one state. Local beam search kept $k$ states. A **genetic algorithm** keeps a whole **population** of states, and makes new ones by *combining* good old ones, the way living things pass on their genes.
 
-Your slides put it in one line: genetic algorithms evolve a population of candidate solutions using selection, crossover and mutation, guided by a fitness score. Your class notes list them under **metaheuristics**: approximate methods for solving complex problems. And lesson 03 of section 01 mentioned their history: evolutionary computing goes back to Friedberg's work in 1958.
+In one line: genetic algorithms evolve a population of candidate solutions using selection, crossover and mutation, guided by a fitness score. They belong to the **metaheuristics**: approximate methods for solving complex problems. And lesson 03 of section 01 mentioned their history: evolutionary computing goes back to Friedberg's work in 1958.
 
 ## Think of it like this
 <!-- bite: 75b96195-df1a-4a95-97a7-76fd15a5864d -->
@@ -119,14 +119,14 @@ Crossover can only shuffle bits that are already in the population. Suppose no i
 ## How good are genetic algorithms?
 <!-- bite: 8d86524c-1f03-4c52-b777-2c3ebdd7eb57 -->
 
-Like the other local methods, a genetic algorithm gives no guarantee of the best answer. Your slides say these methods give good solutions quickly but don't guarantee the best one. Their strength is in huge, bumpy search spaces where hill climbing would get stuck: the population explores many regions at once, and crossover can jump between them.
+Like the other local methods, a genetic algorithm gives no guarantee of the best answer. These methods give good solutions quickly but don't guarantee the best one. Their strength is in huge, bumpy search spaces where hill climbing would get stuck: the population explores many regions at once, and crossover can jump between them.
 
-Typical uses from your slides: the n-queens puzzle, timetabling and scheduling, circuit layout, and the travelling salesman problem.
+Typical uses: the n-queens puzzle, timetabling and scheduling, circuit layout, and the travelling salesman problem.
 
 ## Choosing a heuristic or local method
 <!-- bite: 5b5dd588-3e56-467c-bee7-707ed4ff500a -->
 
-Here's the whole section in one list, following your slides' *Choosing a Search Method* table:
+Here's the whole section in one list, as a *Choosing a Search Method* table:
 
 1. **A good admissible heuristic is available, and you need the best path:** A\*. It's optimal and usually efficient.
 2. **Speed matters more than the best answer:** greedy best-first search. It moves quickly toward the goal.
@@ -199,7 +199,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="43624848" -->
-   Your slides say genetic algorithms, simulated annealing and hill climbing "give good solutions quickly but do not guarantee the best one". For each of the three, say briefly how it tries to avoid getting stuck at a poor solution.
+   Genetic algorithms, simulated annealing and hill climbing "give good solutions quickly but do not guarantee the best one". For each of the three, say briefly how it tries to avoid getting stuck at a poor solution.
 
    <details><summary>Answer</summary>
 

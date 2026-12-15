@@ -44,7 +44,7 @@ A model works the same way. Start with the line that answers your question, and 
 ## Why we need models
 <!-- bite: d9fa928f-0a6f-4f3b-9649-ba239961c033 -->
 
-Some questions can't be answered by direct measurement. The lecture opens with examples like these:
+Some questions can't be answered by direct measurement. Here are some examples:
 
 1. How tall is that tower, without climbing it?
 2. How wide is the river, without crossing it?
@@ -78,7 +78,7 @@ The same aircraft can be modelled three ways, depending on what you want to know
 
 None of the three is "the" model of an aircraft. Each is right for its question, and the other two would be either too crude or wastefully detailed.
 
-What goes into developing a model, from the lecture figure: the system and its boundaries, the purpose, the level of detail, the performance measure, and the design alternatives you want to compare.
+What goes into developing a model: the system and its boundaries, the purpose, the level of detail, the performance measure, and the design alternatives you want to compare.
 
 ## Classifying models
 <!-- bite: 689ecbc3-631f-4419-8759-0843592f84ea -->
@@ -239,7 +239,7 @@ Try each one before you open the answer.
    </details>
 
 5. <!-- q: open id="e78c8ab2" -->
-   A city wants to model traffic to decide whether to add a lane on one road. Name two things that should go into developing this model, using the lecture's list.
+   A city wants to model traffic to decide whether to add a lane on one road. Name two things that should go into developing this model, using the list from this lesson.
 
    <details><summary>Answer</summary>
 
@@ -281,7 +281,7 @@ Match each question to its model before you open the answer.
    </details>
 
 3. <!-- q: open id="7c07b17f" -->
-   A hospital wants a model to decide whether its emergency department needs a fourth doctor at night. Using the lecture's list of what goes into developing a model, name the system boundary, the performance measure, and the design alternatives for this model.
+   A hospital wants a model to decide whether its emergency department needs a fourth doctor at night. Using the list of what goes into developing a model, name the system boundary, the performance measure, and the design alternatives for this model.
 
    <details><summary>Answer</summary>
 

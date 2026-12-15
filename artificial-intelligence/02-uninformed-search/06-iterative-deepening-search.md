@@ -23,9 +23,9 @@ After this lesson you will be able to:
 
 DLS left us with one problem: you have to guess the limit, and you usually can't. Iterative deepening removes the guess. It just tries every limit in turn, starting from 0.
 
-Your notes call it a depth-limited search that "evolves". It runs DLS with a limit; if the solution isn't found, it increases the limit by 1 and runs again; and so on. The full name is **iterative deepening depth-first search**, because each round is a depth-first search, and the depth grows with each round (each **iteration**).
+Think of it as a depth-limited search that "evolves". It runs DLS with a limit; if the solution isn't found, it increases the limit by 1 and runs again; and so on. The full name is **iterative deepening depth-first search**, because each round is a depth-first search, and the depth grows with each round (each **iteration**).
 
-Your notes also give the reason it matters, in red ink: it **combines the best parts of BFS and DFS.** It finds the shallowest goal like BFS, and uses tiny memory like DFS.
+Here's why it matters: it **combines the best parts of BFS and DFS.** It finds the shallowest goal like BFS, and uses tiny memory like DFS.
 
 ## Think of it like this
 <!-- bite: fd251b56-794b-48c1-9773-317df935b5c6 -->
@@ -37,9 +37,9 @@ You're looking for a lost goat in the bush around your village. First you check 
 ## IDS on the tree, round by round
 <!-- bite: 9db61b4c-b468-4161-ae38-7d7411f4192d -->
 
-Here's the 15-node tree from your notes. Say the goal is M, on the bottom level. The dashed lines show where each round's limit cuts the tree.
+Here's the 15-node tree again. Say the goal is M, on the bottom level. The dashed lines show where each round's limit cuts the tree.
 
-![The 15-node tree from the class notes with iterative-deepening limits 0, 1, 2 and 3 drawn as dashed lines between the levels; the goal M is on the bottom level, so it is found only when the limit reaches 3.](../images/se-ids-tree.svg)
+![The 15-node tree with iterative-deepening limits 0, 1, 2 and 3 drawn as dashed lines between the levels; the goal M is on the bottom level, so it is found only when the limit reaches 3.](../images/se-ids-tree.svg)
 
 ## The four rounds
 <!-- bite: dc9b8705-12bb-451d-8920-4babcfa5fe2d -->
@@ -51,7 +51,7 @@ Each round is a fresh DLS from the root:
 3. **Limit 2:** visits A, B, D, E, C, F, G. No goal. Cutoff.
 4. **Limit 3:** visits A, B, D, H, I, E, J, K, C, F, L, M. Goal found!
 
-Your notes draw this tree with an "initial limit" line and a "new limit" line. That's exactly this: each new round moves the line one level down.
+Draw this tree with an "initial limit" line and a "new limit" line. That's exactly this: each new round moves the line one level down.
 
 ## IDS on the map
 <!-- bite: c584d34c-53a1-4e2c-b6a4-d3dc9515e6a2 -->
@@ -82,7 +82,7 @@ $$\text{IDS: } 5(10) + 4(100) + 3(1{,}000) + 2(10{,}000) + 1(100{,}000) = 123{,}
 
 $$\text{BFS: } 10 + 100 + 1{,}000 + 10{,}000 + 100{,}000 = 111{,}110$$
 
-IDS does only about 11% more work than BFS. The reason is that most of the nodes in a tree are on the bottom level. The bottom level here has 100,000 nodes, more than all the levels above it put together. Repeating the small upper levels hardly adds anything. Your slides say it in one line: the repeated work is small because the last level dominates.
+IDS does only about 11% more work than BFS. The reason is that most of the nodes in a tree are on the bottom level. The bottom level here has 100,000 nodes, more than all the levels above it put together. Repeating the small upper levels hardly adds anything. In one line: the repeated work is small because the last level dominates.
 
 ## Seeing the repeated levels
 <!-- bite: 96bc0e55-ad73-4f30-86bd-bce4bc79ceb1 -->
@@ -104,7 +104,7 @@ That's the payoff: BFS's completeness and shallowest-goal guarantee, with DFS's 
 ## The rule of thumb
 <!-- bite: 5ff47265-3085-42f5-a653-58c71562456b -->
 
-Your slides give a rule worth memorising:
+Here's a rule worth memorising:
 
 A one-sentence version for an exam: when the search space is large and the depth of the solution is unknown, iterative deepening is the preferred uninformed search method.
 

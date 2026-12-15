@@ -49,7 +49,7 @@ Equal depreciation every year. You take the depreciable amount and share it equa
 
 $$D = \frac{FC - SV}{n}$$
 
-**Worked example 1: straight line, plain case.** **Knowns (lecture 6):** $FC = ₦5{,}000{,}000$, $SV = ₦500{,}000$, $n = 5$. **Want:** $D = ?$
+**Worked example 1: straight line, plain case.** **Knowns:** $FC = ₦5{,}000{,}000$, $SV = ₦500{,}000$, $n = 5$. **Want:** $D = ?$
 
 **Put in the values:** $D = \frac{5{,}000{,}000 - 500{,}000}{5} = \frac{4{,}500{,}000}{5} = \mathbf{₦900{,}000}$ a year. The slip case with no salvage is identical with $SV = 0$: FC ₦6,000,000 over 6 years gives $D = 6{,}000{,}000 \div 6 = ₦1{,}000{,}000$ a year — the formula does not need a salvage value to work, it needs the *difference*.
 ## Seeing straight line depreciation
@@ -62,17 +62,17 @@ The formula above as steps: equal yearly charges of ₦1,000,000 walk the book v
 ## 1. Straight line (SL) continued: two more cases
 <!-- bite: 4c8fd187-a40b-4bf8-8529-95309f0c8dcb -->
 
-- **Lecture 3 example:** P = ₦2,000,000, S = ₦200,000, n = 5. D = (2,000,000 − 200,000)/5 = ₦360,000 a year.
+- **Example:** P = ₦2,000,000, S = ₦200,000, n = 5. D = (2,000,000 − 200,000)/5 = ₦360,000 a year.
 - **FE review:** cost $9,000, life 10 years, salvage $200. D = 8,800/10 = $880 a year, so book value after 3 years is 9,000 − 3 × 880 = $6,360.
 
-> **Correction:** the FE review slides type "9000 − (3)($800) = $6,360". The yearly depreciation is $880, so it is 9,000 − 3 × 880. The answer is right; the typed number is wrong.
+> **Watch out:** the yearly depreciation is $880, so the book value after 3 years is 9,000 − 3 × 880 = $6,360, not 9,000 − 3 × 800.
 
 ## Worked example 2: straight line book value table
 <!-- bite: cfaae56c-9ad7-4556-a63b-a996c6c286ef -->
 
 **Formula.** $D = \frac{FC-SV}{n}$ each year; book value falls by $D$ a year until it reaches $SV$.
 
-**Knowns (lecture 6 class work):** installed cost $FC = ₦12{,}000{,}000$, $SV = ₦2{,}000{,}000$, $n = 5$. **Want:** $D = ?$ and the book value each year $=?$
+**Knowns:** installed cost $FC = ₦12{,}000{,}000$, $SV = ₦2{,}000{,}000$, $n = 5$. **Want:** $D = ?$ and the book value each year $=?$
 
 ## Worked example 2 continued: the five steps down
 <!-- bite: c6ae7e97-14b8-4b46-9105-f09cdaaf3027 -->
@@ -106,7 +106,7 @@ $$D_t = k \times BV_{t-1} \qquad BV_t = BV_{t-1} - D_t$$
 - For **double declining balance**, k = 2/n (double the straight-line rate). If a question says "use the double declining rate", use k = 2/n.
 - It is popular for tax purposes because it gives bigger deductions early.
 
-> **Correction:** one page of your lecture 6 writes k = 1/n. For double declining balance k = 2/n, and your own later page and example (k = 0.4 for n = 5) use 2/n.
+> **Watch out:** for double declining balance k = 2/n, not 1/n. For n = 5 that gives k = 0.4.
 
 ## The salvage value floor
 <!-- bite: 9598358d-78bf-4df1-9134-2b8eca8c64a3 -->
@@ -120,7 +120,7 @@ This is the rule students forget, so keep it in front of you while you work the 
 
 **Formula.** $D_t = k \times BV_{t-1}$ with $k = 2/n$, applied to each year's *opening* book value.
 
-**Knowns (lecture 6, DDB):** $FC = ₦8{,}500{,}000$, $n = 5$, $SV = ₦500{,}000$, so $k = 2/5 = 0.4$. **Want:** each year's charge and closing book value $=?$
+**Knowns:** $FC = ₦8{,}500{,}000$, $n = 5$, $SV = ₦500{,}000$, so $k = 2/5 = 0.4$. **Want:** each year's charge and closing book value $=?$
 
 ## Worked example 3 continued: year by year at k = 0.4
 <!-- bite: 00bf6aee-f43c-4610-91e8-35092eaa3b56 -->

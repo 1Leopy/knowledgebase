@@ -13,7 +13,7 @@ Read [[artificial-intelligence/04-adversarial-search/02-minimax-1|Minimax 1]] fi
 
 After this lesson you will be able to:
 
-1. define alpha and beta in the words of your class notes;
+1. define alpha and beta;
 2. state the pruning rule, $\alpha \ge \beta$;
 3. trace alpha-beta on the class-notes tree, writing $\alpha$ and $\beta$ at every step, and name the branches it prunes;
 4. explain in plain words why each pruned branch couldn't have changed the answer.
@@ -21,9 +21,9 @@ After this lesson you will be able to:
 ## What alpha-beta pruning is
 <!-- bite: dac19045-28f9-4534-b68b-ce6ed75614ce -->
 
-Your notes put it in one sentence: alpha-beta pruning enhances the minimax algorithm by eliminating branches that do not affect the final decision.
+In one sentence: alpha-beta pruning enhances the minimax algorithm by eliminating branches that do not affect the final decision.
 
-Go back to the notes' tree. Minimax looked at all eight leaves. But some of those leaves never had a chance of mattering, and you can tell *before looking at them*. Alpha-beta spots those moments and skips the rest of the branch. That's called **pruning**, like cutting branches off a tree.
+Go back to the example tree. Minimax looked at all eight leaves. But some of those leaves never had a chance of mattering, and you can tell *before looking at them*. Alpha-beta spots those moments and skips the rest of the branch. That's called **pruning**, like cutting branches off a tree.
 
 The answer doesn't change. Alpha-beta returns the same root value and the same best move as minimax, just with less work.
 
@@ -37,21 +37,21 @@ You're choosing between two market stalls for tomatoes, and you want the stall w
 ## Alpha and beta
 <!-- bite: 3afcdf4a-0a16-40f2-8d8b-eeb9dc73d47b -->
 
-Alpha-beta keeps two numbers as it searches, and your notes define both:
+Alpha-beta keeps two numbers as it searches:
 
 1. **Alpha ($\alpha$)**: the best value that the maximising player can guarantee so far. It starts at $-\infty$ and only goes up.
 2. **Beta ($\beta$)**: the best value that the minimising player can guarantee so far. It starts at $+\infty$ and only goes down.
 
 Think of them as two promises already in hand. MAX can already guarantee at least $\alpha$ somewhere else. MIN can already guarantee at most $\beta$ somewhere else.
 
-And the rule, from your notes: during the search, **if $\alpha \ge \beta$, prune the remaining branches**.
+And the rule: during the search, **if $\alpha \ge \beta$, prune the remaining branches**.
 
 Why? If MAX is already guaranteed at least $\alpha$, and on this branch MIN can hold MAX to at most $\beta$, with $\beta \le \alpha$, then neither player will ever let the game come down this branch. MAX has something at least as good elsewhere. So nothing left on this branch can matter.
 
 ## Tracing the left side
 <!-- bite: 4b5f2b6f-7338-4efb-b485-17a3274b06e6 -->
 
-Here's the notes' tree again: leaves 10, 9, 14, 18, 5, 4, 50, 30. Alpha-beta searches it left to right, depth-first, passing $\alpha$ and $\beta$ down to each child.
+Here's the example tree again: leaves 10, 9, 14, 18, 5, 4, 50, 30. Alpha-beta searches it left to right, depth-first, passing $\alpha$ and $\beta$ down to each child.
 
 Start at the root (MAX) with $\alpha = -\infty$, $\beta = +\infty$, and go down to the left MIN node, then to its first MAX child.
 
@@ -161,7 +161,7 @@ Try each one before you open the answer.
 
 You're done when you can define alpha and beta, state the pruning rule, trace alpha-beta on a small tree writing the bounds at each step, and explain each prune in words.
 
-Recap: alpha is the best MAX can guarantee so far; beta is the best MIN can guarantee so far. MAX nodes raise alpha, MIN nodes lower beta, and the bounds are passed down to children. When $\alpha \ge \beta$, the rest of the branch is pruned. On the notes' tree, alpha-beta prunes the 18 and the whole 50/30 branch, examines 5 of 8 leaves, and returns 10, the same as minimax.
+Recap: alpha is the best MAX can guarantee so far; beta is the best MIN can guarantee so far. MAX nodes raise alpha, MIN nodes lower beta, and the bounds are passed down to children. When $\alpha \ge \beta$, the rest of the branch is pruned. On the example tree, alpha-beta prunes the 18 and the whole 50/30 branch, examines 5 of 8 leaves, and returns 10, the same as minimax.
 
 **Next:** [[artificial-intelligence/04-adversarial-search/06-alpha-beta-pruning-2|Alpha-Beta Pruning 2]] traces a wider tree, shows that the order of the moves decides how much gets pruned, and works out how much faster alpha-beta can be.
 

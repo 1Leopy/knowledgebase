@@ -26,7 +26,7 @@ Each new row of the Routh array is built by dividing by the first entry of the r
 1. **A zero appears in the first column**, but the rest of its row isn't zero. You can't divide by zero.
 2. **A whole row is zero.** There's nothing left to build the next row from.
 
-Both have standard fixes, from the course notes' chapter 9, and the second one turns out to tell you something useful.
+Both have standard fixes, and the second one turns out to tell you something useful.
 
 ## Think of it like this
 <!-- bite: 023fd2c2-49cb-4132-994d-129b9b4b8d1d -->

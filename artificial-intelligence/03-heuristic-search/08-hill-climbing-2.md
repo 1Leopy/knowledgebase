@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What this lesson adds
 <!-- bite: c65438c9-e946-4df1-9c44-98e48af362db -->
 
-Hill Climbing 1 gave you one version of hill climbing: look at the neighbours, move to the best one, stop when none is better. Your classmate's notes, which cover the same SSG 518 lecture, add three more things the exams like:
+Hill Climbing 1 gave you one version of hill climbing: look at the neighbours, move to the best one, stop when none is better. There are three more things the exams like:
 
 1. the **features** that make hill climbing what it is;
 2. a fuller map of the **landscape**, with a region called the **shoulder**;
@@ -50,7 +50,7 @@ Those three features explain both its strength (fast, tiny memory) and its weakn
 ## The regions of the landscape
 <!-- bite: ffed9ead-dedc-441d-b9fc-e0e7691aa59c -->
 
-Here's a landscape with all the regions your notes name. The states are 0 to 14; each state's neighbours are the numbers either side, and its height is its value.
+Here's a landscape with all the named regions. The states are 0 to 14; each state's neighbours are the numbers either side, and its height is its value.
 
 ![A landscape over states 0 to 14 with values 1, 3, 5, 5, 5, 8, 10, 12, 9, 6, 7, 7, 7, 5, 3: a shoulder (a flat stretch of 5 at states 2 to 4 that rises again), the global maximum 12 at state 7, and a flat local maximum of 7 at states 10 to 12.](../images/gp-landscape-shoulder.svg)
 

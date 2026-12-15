@@ -15,13 +15,13 @@ After this lesson you will be able to:
 
 1. trace greedy best-first search on the map, writing the frontier with its $h$ values;
 2. explain why it's fast, and why it isn't optimal;
-3. trace it on the small graph from your slides and compare its answer with the best one;
+3. trace it on a small example graph and compare its answer with the best one;
 4. give its properties.
 
 ## What greedy best-first search is
 <!-- bite: 911b1a56-ac9c-4e90-9d4e-217628c35c20 -->
 
-Your notes describe it like this: it expands the node that appears to be closest to the goal, based solely on the heuristic value. Its goal is to find a solution quickly, even if it isn't the shortest path.
+It expands the node that appears to be closest to the goal, based solely on the heuristic value. Its goal is to find a solution quickly, even if it isn't the shortest path.
 
 It's called **greedy** because it grabs whatever looks best *right now*, without thinking about what it has already spent. It's the uniform-cost search loop with one change: the priority queue is ordered by $h(n)$ instead of $g(n)$.
 
@@ -71,14 +71,14 @@ That's 330 + 300 + 200 = **830 km**. Greedy search expanded only three cities be
 
 Why? At step 1 it chose Benin because Benin is closer to Abuja *as the crow flies*. It ignored that the road to Benin costs 330 km, against 130 km to Ibadan. Greedy search never looks at $g$, the cost already paid.
 
-## Greedy search on the slides' graph
+## Greedy search on the example graph
 <!-- bite: 5d22dba8-d0f9-4d50-a4a5-6c1cd799ecb8 -->
 
-Your course slides use a small graph to compare the methods. The edges have step costs, and each node has a heuristic $h$:
+A small graph is enough to compare the methods. The edges have step costs, and each node has a heuristic $h$:
 
-![The A star example from the course slides: S to A costs 1, S to B 4, A to C 2, B to C 1, C to G 3, B to G 6; heuristics S 5, A 4, B 3, C 2, G 0.](../images/hs-slide-graph.svg)
+![The A star example graph: S to A costs 1, S to B 4, A to C 2, B to C 1, C to G 3, B to G 6; heuristics S 5, A 4, B 3, C 2, G 0.](../images/hs-slide-graph.svg)
 
-## Tracing greedy search on the slides' graph
+## Tracing greedy search on the example graph
 <!-- bite: 37327788-860d-406c-96c0-bc3b43860ced -->
 
 Here's greedy search from S to G on that graph:
@@ -92,7 +92,7 @@ The route is S → B → G, cost 4 + 6 = **10**. It expanded just two nodes befo
 ## Loops and dead ends
 <!-- bite: c36d3884-18ad-4c00-aab7-807b75969cb3 -->
 
-Your notes add a second warning: greedy search can get stuck in infinite loops if it doesn't track visited states.
+A second warning: greedy search can get stuck in infinite loops if it doesn't track visited states.
 
 Imagine a city X whose only road toward the goal is blocked, but which has a neighbour Y slightly further from the goal. Greedy search goes to X (closest), finds nothing new, goes to Y, and from Y the closest-looking neighbour is X again. Without a record of where it has been, it bounces between X and Y forever. Keeping an explored set, as we've done in every trace, prevents that.
 
@@ -104,7 +104,7 @@ Imagine a city X whose only road toward the goal is blocked, but which has a nei
 3. **Time:** $O(b^m)$ in the worst case, when the heuristic is misleading. With a good heuristic it's often dramatically faster than that.
 4. **Space:** $O(b^m)$ in the worst case, since it keeps all generated nodes.
 
-Your slides sum it up: it's fast, but not optimal, and it can get stuck. It's the method to use when speed matters more than the best answer.
+In short: it's fast, but not optimal, and it can get stuck. It's the method to use when speed matters more than the best answer.
 
 ## Terms used in this lesson
 <!-- bite: eed36246-1bfc-4370-b974-ede023a67093 -->
@@ -162,7 +162,7 @@ Try each one before you open the answer.
    </details>
 
 4. <!-- q: open id="c7abde18" -->
-   Your slides say greedy best-first search is "fast, but not optimal". Explain both halves using the slides' S–A–B–C–G example.
+   Greedy best-first search is "fast, but not optimal". Explain both halves using the S–A–B–C–G example.
 
    <details><summary>Answer</summary>
 
@@ -175,7 +175,7 @@ Try each one before you open the answer.
 
 You're done when you can trace greedy search on a map or graph with the $h$-ordered frontier, and explain from the trace why it's fast and why it isn't optimal.
 
-Recap: greedy best-first search expands the node with the smallest $h(n)$. It heads straight for the goal and often expands very few nodes, but it ignores the cost already paid, so it isn't optimal, and without an explored set it can loop. On our map it returns 830 km after expanding three cities; on the slides' graph it returns cost 10 instead of 6.
+Recap: greedy best-first search expands the node with the smallest $h(n)$. It heads straight for the goal and often expands very few nodes, but it ignores the cost already paid, so it isn't optimal, and without an explored set it can loop. On our map it returns 830 km after expanding three cities; on the example graph it returns cost 10 instead of 6.
 
 **Next:** [[artificial-intelligence/03-heuristic-search/04-a-star-search-1|A\* Search 1]] fixes greedy search's blind spot by adding back the cost already paid: $f(n) = g(n) + h(n)$.
 
@@ -187,6 +187,6 @@ Recap: greedy best-first search expands the node with the smallest $h(n)$. It he
 ## About this lesson
 <!-- bite: 568e47c5-a322-46e1-b7ff-56e366324ae7 -->
 
-**Level:** introductory. Lesson 3 of section 03 (heuristic search). It covers greedy best-first search's rule, traces on the map and the slides' graph, the looping problem, and its properties.
+**Level:** introductory. Lesson 3 of section 03 (heuristic search). It covers greedy best-first search's rule, traces on the map and the example graph, the looping problem, and its properties.
 
 **Source:** University of Lagos SSG 518 class notes, *Greedy Best-First Search* (02/02/26), and the SSG 518 *Introduction to Search* slides (*Informed (Heuristic) Search* and *Worked Example: A\* on a Small Graph*). Both traces are computed and asserted by `scripts/diagrams/ai_heuristic.py`.

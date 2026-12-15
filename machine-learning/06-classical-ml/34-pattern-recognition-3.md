@@ -27,7 +27,7 @@ Next: structural models, then neural networks, then how to choose between all th
 ## Model 2: structural models
 <!-- bite: cde3edd5-7c3e-464e-b3d1-b455e7088870 -->
 
-Your notes describe structural models, also called **syntactic** models, as representing patterns using symbols and relationships, similar to grammar rules.
+Structural models, also called **syntactic** models, represent patterns using symbols and relationships, similar to grammar rules.
 
 Instead of numbers, a structural model breaks a pattern into simple parts, called **primitives**, and describes how they fit together. A house in a drawing might be: *a triangle above a square, sharing its top edge*. A handwritten letter A: *two slanted strokes meeting at the top, joined by a horizontal stroke in the middle*. Recognising a pattern means checking whether the parts and their relationships match the rule, much as a grammar checks whether a sentence is well formed.
 
@@ -41,7 +41,7 @@ The letter A as three strokes and two rules, and the house as a triangle on a sq
 ## Structural models: advantages and disadvantages
 <!-- bite: ad85724c-4607-4b00-b1d8-7d2921b7b4f2 -->
 
-Here's what your notes say structural models are good and bad at.
+Here's what structural models are good and bad at.
 
 **Advantages:**
 
@@ -56,14 +56,14 @@ Here's what your notes say structural models are good and bad at.
 ## Model 3: neural network models
 <!-- bite: 5704a724-164c-4e14-9db9-f28c8ef4db68 -->
 
-Your notes describe neural network models as imitating the human brain and learning patterns automatically. You don't write any rules or choose a distribution; the network adjusts its weights from many labelled examples until it gives the right outputs. [[machine-learning/08-deep-learning/01-neural-network-fundamentals-1|Neural Network Fundamentals 1]] covers how.
+Neural network models imitate the human brain and learn patterns automatically. You don't write any rules or choose a distribution; the network adjusts its weights from many labelled examples until it gives the right outputs. [[machine-learning/08-deep-learning/01-neural-network-fundamentals-1|Neural Network Fundamentals 1]] covers how.
 
-**Advantages** (from your notes):
+**Advantages:**
 
 1. High accuracy.
 2. They can handle noisy and complex data, such as photos and speech.
 
-**Disadvantages** (the notes are cut off here, so these are the standard ones):
+**Disadvantages:**
 
 1. They need a lot of training data and computing power.
 2. They are hard to interpret: you can't easily say *why* the network made a decision.

@@ -24,7 +24,7 @@ CPM says the fence takes 12 days — but how many workers does that plan need on
 
 Everything so far assumed the workers are always there. CPM said the fence takes 12 days, but it never asked how many people are on site each day. Suppose the builder has only three workers. Is the 12-day plan even possible?
 
-That's why the notes put it bluntly: **a network with times is not yet a schedule until resources are assigned.** This part is where the plan meets reality. It also carries the longest questions in the 2019/20 and 2020/21 papers.
+Put bluntly: **a network with times is not yet a schedule until resources are assigned.** This part is where the plan meets reality. It also carries the longest questions in the 2019/20 and 2020/21 papers.
 
 ## Think of it like this
 <!-- bite: cef921e6-0412-4cf4-8a49-bf980ea5a66a -->

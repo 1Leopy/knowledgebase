@@ -145,8 +145,6 @@ Point 4 is engineering economics directly: a lower interest rate lowers the MARR
 ## The central bank
 <!-- bite: d9da6ac7-fd1b-41d1-9106-114a1a9f3366 -->
 
-> **Flag:** your handout's central bank section was cut off, and what remains describes the Reserve Bank of India. This part is general knowledge about the Central Bank of Nigeria, so check it against any extra notes you have.
-
 The **Central Bank of Nigeria (CBN)** sits at the top of the banking system. Typical central bank functions:
 
 1. **Issuer of currency:** it is the sole issuer of the naira.
@@ -165,8 +163,6 @@ A central bank should not compete with commercial banks and should keep its asse
 
 ## The money market
 <!-- bite: 9738014b-007b-4d7f-bc17-06e7b5999ae9 -->
-
-> **Flag:** general knowledge; your handout's section was cut off.
 
 The money market is where **short-term funds** (usually up to one year) are borrowed and lent. It gives governments, banks and companies a way to manage short-term cash needs.
 
@@ -194,7 +190,7 @@ That finishes part 8. Part 9 brings the whole course together: how a firm decide
 
 - **Credit creation is a ceiling, not a promise.** The multiple assumes willing borrowers, bankable projects and deposits staying in the system. In a slump, reserves sit idle and the multiple collapses toward the initial deposit.
 - **The CBN's toolkit works through rates with lags.** Worked example 4's clean flip from 15% to 10% abstracts months of transmission and a MARR that is set by firms, not decreed. Directionally true, mechanically simplified.
-- **Your handout's central-bank material was cut off** (its flag stands at the top of that bite): Nigeria-specific details here are general knowledge. Check CBN functions and instruments against your lecturer's current notes.
+- **CBN details change.** Check its current functions and instruments on the CBN website.
 
 ## Check your understanding
 <!-- bite: 9b80dcec-a3b4-4459-9e20-6c5a1d3f8f07 -->

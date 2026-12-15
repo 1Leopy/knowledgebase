@@ -75,7 +75,7 @@ They are different questions but are usually worked on at the same time.
 ## Tracing, stepping and breakpoints
 <!-- bite: fb647428-4b84-4300-aec8-a97d22f58702 -->
 
-The class notes name three techniques for using the run controller:
+There are three techniques for using the run controller:
 
 1. **Tracing:** following the run step by step, watching the state and output change.
 2. **Stepping:** pausing the run at chosen points to examine the state.

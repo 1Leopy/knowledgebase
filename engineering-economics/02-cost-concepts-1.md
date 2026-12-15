@@ -41,7 +41,7 @@ Think of a small food shop. Rent for the shop is the same whether ten customers 
 5. **Incremental cost**: This is the extra cost caused by one specific action, such as expanding production. It can include a new fixed cost like a machine bought for the expansion.
 6. **Semi-variable (mixed) cost**: This is a cost with a fixed part and a variable part in one bill, like a phone bill with line rental plus charges for use.
 
-## Basic cost concepts (from your lectures)
+## Basic cost concepts
 <!-- bite: 011d8d29-95cb-4375-a58e-a43af4a6f4c8 -->
 
 | Cost | Meaning | Example |

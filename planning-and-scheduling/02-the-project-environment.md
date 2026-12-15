@@ -49,7 +49,7 @@ A project is like the fish. What is inside the organisation — your workers, te
 ## Inside the organisation
 <!-- bite: bdead1dc-3ec6-4ecd-8222-551ac513839d -->
 
-The slides list these internal factors:
+The internal factors are:
 
 1. **Process assets**: the tools, templates and methods the organisation already has, such as a standard fence-building checklist.
 2. **Governance documents**: the rules for how projects are approved and run.

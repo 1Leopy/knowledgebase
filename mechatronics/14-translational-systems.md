@@ -29,7 +29,7 @@ In the last lesson each element had its own equation. A machine is those element
 
 The course gives two tools for this. The **free-body diagram** looks at one mass at a time and draws every force on it. The **mechanical network** draws the whole system like a circuit, so the equations can be read off almost mechanically — and so it can later be turned into a real electrical circuit.
 
-The running example is the notes' **translational mass–spring–damper**: a mass M hanging from a fixed ceiling by a spring K and a damper f side by side, with a force F(t) on the mass.
+The running example is the **translational mass–spring–damper**: a mass M hanging from a fixed ceiling by a spring K and a damper f side by side, with a force F(t) on the mass.
 
 ## Think of it like this
 <!-- bite: 1823921a-5e80-4aa3-b03c-68c8c49904fc -->
@@ -55,7 +55,7 @@ Cut the mass free from everything and draw every force on it. Pulling the mass d
 ## Step 2: the equation of motion
 <!-- bite: c5f976b8-726e-45be-9a9c-4fc4f010a08b -->
 
-Now balance the forces. The notes write Newton's law first — the net force equals mass times acceleration:
+Now balance the forces. Write Newton's law first — the net force equals mass times acceleration:
 
 $$F - f\frac{dx}{dt} - Kx = M\frac{d^2x}{dt^2}$$
 

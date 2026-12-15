@@ -21,9 +21,9 @@ After this lesson you will be able to:
 ## What this lesson covers
 <!-- bite: 6cccd5b0-2132-4e01-a552-e77a09787069 -->
 
-In part 1, A\* beat greedy search and uniform-cost search on the slides' small graph. Now two questions. First, does it find the 790 km route on our map? Second, and more important: can we *trust* it? Greedy search used a heuristic too, and got the wrong answer. What makes A\* different?
+In part 1, A\* beat greedy search and uniform-cost search on the small example graph. Now two questions. First, does it find the 790 km route on our map? Second, and more important: can we *trust* it? Greedy search used a heuristic too, and got the wrong answer. What makes A\* different?
 
-The answer is one rule about the heuristic, called **admissibility**. Your notes give it in one line: if $h(n)$ is admissible, A\* is both complete and optimal; it will find the shortest path if one exists.
+The answer is one rule about the heuristic, called **admissibility**. In one line: if $h(n)$ is admissible, A\* is both complete and optimal; it will find the shortest path if one exists.
 
 ## Think of it like this
 <!-- bite: 145b3bd9-e085-49ef-a061-613428deb4cc -->
@@ -76,7 +76,7 @@ Frontier: Abuja 790.
 ## Why A* didn't save work on this map
 <!-- bite: 20ac9d74-3bab-4002-9664-05cd4947a904 -->
 
-Count the expansions: Lagos, Ibadan, Ilorin, Akure, Benin, Lokoja, Abuja. Seven, the same as uniform-cost search. On the slides' graph A\* saved work; here it didn't. Why?
+Count the expansions: Lagos, Ibadan, Ilorin, Akure, Benin, Lokoja, Abuja. Seven, the same as uniform-cost search. On the example graph A\* saved work; here it didn't. Why?
 
 Here's the rule: A\* expands every node whose $f$ is less than $C^*$, the optimal cost. Our optimal cost is 790, and every city on this small map has $f$ below 790. Even Benin, the "wrong" direction, has $f = 700$. There's simply no city on our map that's clearly off the route.
 
@@ -112,7 +112,7 @@ The 790 km route went through Akure, and the overestimate made Akure look too ex
 ## Consistent heuristics
 <!-- bite: 146f01c2-4923-4025-bad6-0c8a298ff16f -->
 
-Your slides give a stronger condition, **consistency** (also called **monotonicity**):
+There's a stronger condition, **consistency** (also called **monotonicity**):
 
 $$h(n) \le c(n, n') + h(n')$$
 
@@ -120,7 +120,7 @@ for every node $n$ and every successor $n'$, where $c(n, n')$ is the step cost b
 
 Check one road: Ibadan to Ilorin. $h(\text{Ibadan}) = 450 \le 160 + h(\text{Ilorin}) = 160 + 300 = 460$. True. The script behind this lesson checks all nine roads in both directions, and the straight-line distances are consistent everywhere.
 
-Your slides add two facts: a consistent heuristic is always admissible, and with graph search (an explored set, as in our traces) A\* needs a *consistent* heuristic to be sure of optimality. Admissible is enough for tree search.
+Two more facts: a consistent heuristic is always admissible, and with graph search (an explored set, as in our traces) A\* needs a *consistent* heuristic to be sure of optimality. Admissible is enough for tree search.
 
 ## Seeing one consistent road
 <!-- bite: 19c359f5-8d30-4f1f-98a1-ff6f8dac802f -->
