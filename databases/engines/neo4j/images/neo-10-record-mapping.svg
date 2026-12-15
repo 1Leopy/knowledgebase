@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 272" width="700" height="272" role="img">
+<title>Per-customer records mapped by the backend model: five rows, two zeros kept</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="350.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Per-customer records mapped by the backend model: five rows, two zeros kept</text>
+<rect x="20.0" y="44.0" width="220.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="130.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Customer record</text>
+<rect x="240.0" y="44.0" width="160.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Live takings</text>
+<rect x="400.0" y="44.0" width="260.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="530.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">In total?</text>
+<rect x="20.0" y="74.0" width="220.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="130.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Chioma Eze</text>
+<rect x="240.0" y="74.0" width="160.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8800</text>
+<rect x="400.0" y="74.0" width="260.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="530.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">yes</text>
+<rect x="20.0" y="104.0" width="220.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="130.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Ada Okafor</text>
+<rect x="240.0" y="104.0" width="160.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">8600</text>
+<rect x="400.0" y="104.0" width="260.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="530.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">yes</text>
+<rect x="20.0" y="134.0" width="220.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="130.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Tunde Bakare</text>
+<rect x="240.0" y="134.0" width="160.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4500</text>
+<rect x="400.0" y="134.0" width="260.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="530.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">yes</text>
+<rect x="20.0" y="164.0" width="220.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="130.0" y="184.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Musa Bello</text>
+<rect x="240.0" y="164.0" width="160.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="184.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<rect x="400.0" y="164.0" width="260.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="530.0" y="184.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">yes, cancelled only</text>
+<rect x="20.0" y="194.0" width="220.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="130.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Ngozi Obi</text>
+<rect x="240.0" y="194.0" width="160.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="320.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<rect x="400.0" y="194.0" width="260.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="530.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">yes, no orders</text>
+</svg>

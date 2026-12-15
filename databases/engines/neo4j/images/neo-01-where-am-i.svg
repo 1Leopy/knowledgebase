@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 212" width="700" height="212" role="img">
+<title>Who answered, and on which door: the two identity answers</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="350.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Who answered, and on which door: the two identity answers</text>
+<rect x="20.0" y="44.0" width="230.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="135.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Question</text>
+<rect x="250.0" y="44.0" width="200.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="350.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Single-server model answer</text>
+<rect x="450.0" y="44.0" width="210.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="555.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Why it matters</text>
+<rect x="20.0" y="74.0" width="230.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="135.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">default database</text>
+<rect x="250.0" y="74.0" width="200.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="350.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">neo4j</text>
+<rect x="450.0" y="74.0" width="210.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="555.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">where lesson 02 creates nodes</text>
+<rect x="20.0" y="104.0" width="230.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="135.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Bolt port inside container</text>
+<rect x="250.0" y="104.0" width="200.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="350.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7687</text>
+<rect x="450.0" y="104.0" width="210.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="555.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">what drivers and cypher-shell dial</text>
+<rect x="20.0" y="134.0" width="230.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="135.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Browser port inside container</text>
+<rect x="250.0" y="134.0" width="200.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="350.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">7474</text>
+<rect x="450.0" y="134.0" width="210.0" height="30.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="555.0" y="154.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">what your browser opens</text>
+</svg>

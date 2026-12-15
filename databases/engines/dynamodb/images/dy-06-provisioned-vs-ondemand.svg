@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 182" width="760" height="182" role="img">
+<title>Provisioned against on-demand in units, modelled shape only</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Provisioned against on-demand in units, modelled shape only</text>
+<rect x="20.0" y="44.0" width="240.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Shape</text>
+<rect x="260.0" y="44.0" width="240.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="380.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Units counted</text>
+<rect x="500.0" y="44.0" width="240.0" height="30.0" fill="#1f2933" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="64.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Peak behaviour</text>
+<rect x="20.0" y="74.0" width="240.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Provisioned steady 10 per second</text>
+<rect x="260.0" y="74.0" width="240.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="380.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">36000 units in one hour</text>
+<rect x="500.0" y="74.0" width="240.0" height="30.0" fill="#fef3c7" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="94.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">peak must be bought in advance</text>
+<rect x="20.0" y="104.0" width="240.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="140.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">On-demand spike</text>
+<rect x="260.0" y="104.0" width="240.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="380.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">units used only, modelled</text>
+<rect x="500.0" y="104.0" width="240.0" height="30.0" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="124.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">peak paid as it happens, different unit price</text>
+</svg>

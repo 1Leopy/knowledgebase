@@ -1,0 +1,35 @@
+<svg role="img" width="368pt" height="246pt"
+ viewBox="0.00 0.00 368.00 246.00" xmlns="http://www.w3.org/2000/svg">
+<title>One parameterised write, modelled: executeWrite creates Order 9 inside one transaction</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 228)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-228 349.75,-228 349.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M295.38,-210C295.38,-210 36.38,-210 36.38,-210 30.38,-210 24.38,-204 24.38,-198 24.38,-198 24.38,-186 24.38,-186 24.38,-180 30.38,-174 36.38,-174 36.38,-174 295.38,-174 295.38,-174 301.38,-174 307.38,-180 307.38,-186 307.38,-186 307.38,-198 307.38,-198 307.38,-204 301.38,-210 295.38,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="165.88" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MATCH customer and dish by $id parameters</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M269.07,-152C269.07,-152 62.68,-152 62.68,-152 56.68,-152 50.67,-146 50.67,-140 50.67,-140 50.67,-128 50.67,-128 50.67,-122 56.67,-116 62.67,-116 62.67,-116 269.07,-116 269.07,-116 275.07,-116 281.07,-122 281.07,-128 281.07,-128 281.07,-140 281.07,-140 281.07,-146 275.07,-152 269.07,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="165.88" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CREATE Order 9</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.88,-173.59C165.88,-170.56 165.88,-167.34 165.88,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.38,-164.11 165.88,-154.11 162.38,-164.11 169.38,-164.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M319.75,-94C319.75,-94 12,-94 12,-94 6,-94 0,-88 0,-82 0,-82 0,-70 0,-70 0,-64 6,-58 12,-58 12,-58 319.75,-58 319.75,-58 325.75,-58 331.75,-64 331.75,-70 331.75,-70 331.75,-82 331.75,-82 331.75,-88 325.75,-94 319.75,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="165.88" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MERGE PLACED and CONTAINS with line properties</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.88,-115.59C165.88,-112.56 165.88,-109.34 165.88,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.38,-106.11 165.88,-96.11 162.38,-106.11 169.38,-106.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M269.07,-36C269.07,-36 62.68,-36 62.68,-36 56.68,-36 50.67,-30 50.67,-24 50.67,-24 50.67,-12 50.67,-12 50.67,-6 56.67,0 62.67,0 62.67,0 269.07,0 269.07,0 275.07,0 281.07,-6 281.07,-12 281.07,-12 281.07,-24 281.07,-24 281.07,-30 275.07,-36 269.07,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="165.88" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Commit or nothing lands</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.88,-57.59C165.88,-54.56 165.88,-51.34 165.88,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="169.38,-48.11 165.88,-38.11 162.38,-48.11 169.38,-48.11"/>
+</g>
+</g>
+</svg>

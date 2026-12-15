@@ -1,0 +1,108 @@
+<svg role="img" width="578pt" height="174pt"
+ viewBox="0.00 0.00 578.00 174.00" xmlns="http://www.w3.org/2000/svg">
+<title>Index-free adjacency modelled: from Ada the store chains PLACED records to orders, then CONTAINS records to dishes</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 170)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-170 573.5,-170 573.5,4 -4,4"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="black" d="M78.25,-101C78.25,-101 12,-101 12,-101 6,-101 0,-95 0,-89 0,-89 0,-77 0,-77 0,-71 6,-65 12,-65 12,-65 78.25,-65 78.25,-65 84.25,-65 90.25,-71 90.25,-77 90.25,-77 90.25,-89 90.25,-89 90.25,-95 84.25,-101 78.25,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="45.12" y="-83.8" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Ada</text>
+<text xml:space="preserve" text-anchor="middle" x="45.12" y="-72.55" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Customer node</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="black" d="M216.5,-166C216.5,-166 138.25,-166 138.25,-166 132.25,-166 126.25,-160 126.25,-154 126.25,-154 126.25,-142 126.25,-142 126.25,-136 132.25,-130 138.25,-130 138.25,-130 216.5,-130 216.5,-130 222.5,-130 228.5,-136 228.5,-142 228.5,-142 228.5,-154 228.5,-154 228.5,-160 222.5,-166 216.5,-166"/>
+<text xml:space="preserve" text-anchor="middle" x="177.38" y="-143.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">PLACED record 1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="black" d="M83.1,-101.45C97.4,-108.59 113.94,-116.84 129.09,-124.4"/>
+<polygon fill="black" stroke="black" points="127.44,-127.49 137.95,-128.83 130.57,-121.23 127.44,-127.49"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="black" d="M216.5,-101C216.5,-101 138.25,-101 138.25,-101 132.25,-101 126.25,-95 126.25,-89 126.25,-89 126.25,-77 126.25,-77 126.25,-71 132.25,-65 138.25,-65 138.25,-65 216.5,-65 216.5,-65 222.5,-65 228.5,-71 228.5,-77 228.5,-77 228.5,-89 228.5,-89 228.5,-95 222.5,-101 216.5,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="177.38" y="-78.17" font-family="Helvetica,Arial,sans-serif" font-size="11.00">PLACED record 2</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="black" d="M90.59,-83C98.3,-83 106.44,-83 114.52,-83"/>
+<polygon fill="black" stroke="black" points="114.33,-86.5 124.33,-83 114.33,-79.5 114.33,-86.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="black" d="M216.5,-36C216.5,-36 138.25,-36 138.25,-36 132.25,-36 126.25,-30 126.25,-24 126.25,-24 126.25,-12 126.25,-12 126.25,-6 132.25,0 138.25,0 138.25,0 216.5,0 216.5,0 222.5,0 228.5,-6 228.5,-12 228.5,-12 228.5,-24 228.5,-24 228.5,-30 222.5,-36 216.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="177.38" y="-13.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">PLACED record 3</text>
+</g>
+<g id="edge9" class="edge">
+<path fill="none" stroke="black" d="M83.1,-64.55C97.4,-57.41 113.94,-49.16 129.09,-41.6"/>
+<polygon fill="black" stroke="black" points="130.57,-44.77 137.95,-37.17 127.44,-38.51 130.57,-44.77"/>
+</g>
+<g id="node5" class="node">
+<path fill="#ffffff" stroke="black" d="M306.5,-166C306.5,-166 276.5,-166 276.5,-166 270.5,-166 264.5,-160 264.5,-154 264.5,-154 264.5,-142 264.5,-142 264.5,-136 270.5,-130 276.5,-130 276.5,-130 306.5,-130 306.5,-130 312.5,-130 318.5,-136 318.5,-142 318.5,-142 318.5,-154 318.5,-154 318.5,-160 312.5,-166 306.5,-166"/>
+<text xml:space="preserve" text-anchor="middle" x="291.5" y="-143.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Order 1</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="black" d="M228.86,-148C236.97,-148 245.23,-148 252.96,-148"/>
+<polygon fill="black" stroke="black" points="252.69,-151.5 262.69,-148 252.69,-144.5 252.69,-151.5"/>
+</g>
+<g id="node6" class="node">
+<path fill="#ffffff" stroke="black" d="M306.5,-101C306.5,-101 276.5,-101 276.5,-101 270.5,-101 264.5,-95 264.5,-89 264.5,-89 264.5,-77 264.5,-77 264.5,-71 270.5,-65 276.5,-65 276.5,-65 306.5,-65 306.5,-65 312.5,-65 318.5,-71 318.5,-77 318.5,-77 318.5,-89 318.5,-89 318.5,-95 312.5,-101 306.5,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="291.5" y="-78.17" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Order 2</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="black" d="M228.86,-83C236.97,-83 245.23,-83 252.96,-83"/>
+<polygon fill="black" stroke="black" points="252.69,-86.5 262.69,-83 252.69,-79.5 252.69,-86.5"/>
+</g>
+<g id="node7" class="node">
+<path fill="#ffffff" stroke="black" d="M306.5,-36C306.5,-36 276.5,-36 276.5,-36 270.5,-36 264.5,-30 264.5,-24 264.5,-24 264.5,-12 264.5,-12 264.5,-6 270.5,0 276.5,0 276.5,0 306.5,0 306.5,0 312.5,0 318.5,-6 318.5,-12 318.5,-12 318.5,-24 318.5,-24 318.5,-30 312.5,-36 306.5,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="291.5" y="-13.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Order 8</text>
+</g>
+<g id="edge10" class="edge">
+<path fill="none" stroke="black" d="M228.86,-18C236.97,-18 245.23,-18 252.96,-18"/>
+<polygon fill="black" stroke="black" points="252.69,-21.5 262.69,-18 252.69,-14.5 252.69,-21.5"/>
+</g>
+<g id="node8" class="node">
+<path fill="#d1fae5" stroke="black" d="M447.75,-166C447.75,-166 366.5,-166 366.5,-166 360.5,-166 354.5,-160 354.5,-154 354.5,-154 354.5,-142 354.5,-142 354.5,-136 360.5,-130 366.5,-130 366.5,-130 447.75,-130 447.75,-130 453.75,-130 459.75,-136 459.75,-142 459.75,-142 459.75,-154 459.75,-154 459.75,-160 453.75,-166 447.75,-166"/>
+<text xml:space="preserve" text-anchor="middle" x="407.12" y="-143.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">CONTAINS record</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="black" d="M318.85,-148C326.24,-148 334.6,-148 343.15,-148"/>
+<polygon fill="black" stroke="black" points="342.91,-151.5 352.91,-148 342.91,-144.5 342.91,-151.5"/>
+</g>
+<g id="node9" class="node">
+<path fill="#d1fae5" stroke="black" d="M447.75,-101C447.75,-101 366.5,-101 366.5,-101 360.5,-101 354.5,-95 354.5,-89 354.5,-89 354.5,-77 354.5,-77 354.5,-71 360.5,-65 366.5,-65 366.5,-65 447.75,-65 447.75,-65 453.75,-65 459.75,-71 459.75,-77 459.75,-77 459.75,-89 459.75,-89 459.75,-95 453.75,-101 447.75,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="407.12" y="-78.17" font-family="Helvetica,Arial,sans-serif" font-size="11.00">CONTAINS record</text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="black" d="M318.85,-83C326.24,-83 334.6,-83 343.15,-83"/>
+<polygon fill="black" stroke="black" points="342.91,-86.5 352.91,-83 342.91,-79.5 342.91,-86.5"/>
+</g>
+<g id="node10" class="node">
+<path fill="#d1fae5" stroke="black" d="M447.75,-36C447.75,-36 366.5,-36 366.5,-36 360.5,-36 354.5,-30 354.5,-24 354.5,-24 354.5,-12 354.5,-12 354.5,-6 360.5,0 366.5,0 366.5,0 447.75,0 447.75,0 453.75,0 459.75,-6 459.75,-12 459.75,-12 459.75,-24 459.75,-24 459.75,-30 453.75,-36 447.75,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="407.12" y="-13.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">CONTAINS record</text>
+</g>
+<g id="edge11" class="edge">
+<path fill="none" stroke="black" d="M318.85,-18C326.24,-18 334.6,-18 343.15,-18"/>
+<polygon fill="black" stroke="black" points="342.91,-21.5 352.91,-18 342.91,-14.5 342.91,-21.5"/>
+</g>
+<g id="node11" class="node">
+<path fill="#dbeafe" stroke="black" d="M551.12,-166C551.12,-166 514.12,-166 514.12,-166 508.12,-166 502.12,-160 502.12,-154 502.12,-154 502.12,-142 502.12,-142 502.12,-136 508.12,-130 514.12,-130 514.12,-130 551.12,-130 551.12,-130 557.12,-130 563.12,-136 563.12,-142 563.12,-142 563.12,-154 563.12,-154 563.12,-160 557.12,-166 551.12,-166"/>
+<text xml:space="preserve" text-anchor="middle" x="532.62" y="-143.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Jollof rice</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="black" d="M460.14,-148C470.27,-148 480.75,-148 490.46,-148"/>
+<polygon fill="black" stroke="black" points="490.34,-151.5 500.34,-148 490.34,-144.5 490.34,-151.5"/>
+</g>
+<g id="node12" class="node">
+<path fill="#dbeafe" stroke="black" d="M557.5,-101C557.5,-101 507.75,-101 507.75,-101 501.75,-101 495.75,-95 495.75,-89 495.75,-89 495.75,-77 495.75,-77 495.75,-71 501.75,-65 507.75,-65 507.75,-65 557.5,-65 557.5,-65 563.5,-65 569.5,-71 569.5,-77 569.5,-77 569.5,-89 569.5,-89 569.5,-95 563.5,-101 557.5,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="532.62" y="-78.17" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Suya platter</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="black" d="M460.14,-83C468.02,-83 476.12,-83 483.9,-83"/>
+<polygon fill="black" stroke="black" points="483.89,-86.5 493.89,-83 483.89,-79.5 483.89,-86.5"/>
+</g>
+<g id="node13" class="node">
+<path fill="#dbeafe" stroke="black" d="M547.62,-36C547.62,-36 517.62,-36 517.62,-36 511.62,-36 505.62,-30 505.62,-24 505.62,-24 505.62,-12 505.62,-12 505.62,-6 511.62,0 517.62,0 517.62,0 547.62,0 547.62,0 553.62,0 559.62,-6 559.62,-12 559.62,-12 559.62,-24 559.62,-24 559.62,-30 553.62,-36 547.62,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="532.62" y="-13.18" font-family="Helvetica,Arial,sans-serif" font-size="11.00">Moi moi</text>
+</g>
+<g id="edge12" class="edge">
+<path fill="none" stroke="black" d="M460.14,-18C471.45,-18 483.2,-18 493.82,-18"/>
+<polygon fill="black" stroke="black" points="493.75,-21.5 503.75,-18 493.75,-14.5 493.75,-21.5"/>
+</g>
+</g>
+</svg>

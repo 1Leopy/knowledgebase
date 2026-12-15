@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 208" width="760" height="208" role="img">
+<title>WCU by stated item size</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">WCU by stated item size</text>
+<text x="240.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Half KB</text>
+<rect x="250.0" y="45.0" width="126.7" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="384.7" y="62.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<text x="240.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">One KB</text>
+<rect x="250.0" y="87.0" width="126.7" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="384.7" y="104.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<text x="240.0" y="146.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Two and a half KB</text>
+<rect x="250.0" y="129.0" width="380.0" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="638.0" y="146.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img">
+<title>Modelled partition spread of 26 items, Python hash only</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Modelled partition spread of 26 items, Python hash only</text>
+<text x="240.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Partition 0</text>
+<rect x="250.0" y="45.0" width="126.7" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="384.7" y="62.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<text x="240.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Partition 1</text>
+<rect x="250.0" y="87.0" width="253.3" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="511.3" y="104.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<text x="240.0" y="146.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Partition 2</text>
+<rect x="250.0" y="129.0" width="337.8" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="595.8" y="146.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<text x="240.0" y="188.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Partition 3</text>
+<rect x="250.0" y="171.0" width="380.0" height="24.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="638.0" y="188.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+</svg>

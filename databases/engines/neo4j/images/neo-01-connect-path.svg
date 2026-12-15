@@ -1,0 +1,35 @@
+<svg role="img" width="330pt" height="246pt"
+ viewBox="0.00 0.00 330.00 246.00" xmlns="http://www.w3.org/2000/svg">
+<title>From docker run to a first answer: four steps</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 228)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-228 311.5,-228 311.5,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M256,-210C256,-210 37.5,-210 37.5,-210 31.5,-210 25.5,-204 25.5,-198 25.5,-198 25.5,-186 25.5,-186 25.5,-180 31.5,-174 37.5,-174 37.5,-174 256,-174 256,-174 262,-174 268,-180 268,-186 268,-186 268,-198 268,-198 268,-204 262,-210 256,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="146.75" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">docker run neo4j:5 with NEO4J_AUTH</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M261.62,-152C261.62,-152 31.88,-152 31.88,-152 25.88,-152 19.87,-146 19.87,-140 19.87,-140 19.87,-128 19.87,-128 19.87,-122 25.87,-116 31.87,-116 31.87,-116 261.62,-116 261.62,-116 267.62,-116 273.62,-122 273.62,-128 273.62,-128 273.62,-140 273.62,-140 273.62,-146 267.62,-152 261.62,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="146.75" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Browser on port 7474, Bolt on port 7687</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.75,-173.59C146.75,-170.56 146.75,-167.34 146.75,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="150.25,-164.11 146.75,-154.11 143.25,-164.11 150.25,-164.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M281.5,-94C281.5,-94 12,-94 12,-94 6,-94 0,-88 0,-82 0,-82 0,-70 0,-70 0,-64 6,-58 12,-58 12,-58 281.5,-58 281.5,-58 287.5,-58 293.5,-64 293.5,-70 293.5,-70 293.5,-82 293.5,-82 293.5,-88 287.5,-94 281.5,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="146.75" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Connect as neo4j from Browser or cypher&#45;shell</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.75,-115.59C146.75,-112.56 146.75,-109.34 146.75,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="150.25,-106.11 146.75,-96.11 143.25,-106.11 150.25,-106.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M249.95,-36C249.95,-36 43.55,-36 43.55,-36 37.55,-36 31.55,-30 31.55,-24 31.55,-24 31.55,-12 31.55,-12 31.55,-6 37.55,0 43.55,0 43.55,0 249.95,0 249.95,0 255.95,0 261.95,-6 261.95,-12 261.95,-12 261.95,-24 261.95,-24 261.95,-30 255.95,-36 249.95,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="146.75" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Run a first RETURN probe</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.75,-57.59C146.75,-54.56 146.75,-51.34 146.75,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="150.25,-48.11 146.75,-38.11 143.25,-48.11 150.25,-48.11"/>
+</g>
+</g>
+</svg>

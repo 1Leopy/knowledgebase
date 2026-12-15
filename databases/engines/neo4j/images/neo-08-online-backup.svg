@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 438" width="740" height="438" role="img">
+<title>Two backup shapes, honestly labelled: file dump you run, online backup Enterprise adds</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="370.0" y="26.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Two backup shapes, honestly labelled: file dump you run, online backup Enterprise adds</text>
+<rect x="80.0" y="48.0" width="580.0" height="86.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="370.0" y="74.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">neo4j-admin database dump</text>
+<text x="370.0" y="98.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">materializes one database as a file</text>
+<text x="370.0" y="120.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Community procedure, written-not-run here</text>
+<line x1="370.0" y1="134.0" x2="370.0" y2="164.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 364 154 L 370 164" L 376 164" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="80.0" y="164.0" width="580.0" height="86.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="370.0" y="190.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Online backup (Enterprise)</text>
+<text x="370.0" y="214.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">backs up a running cluster member</text>
+<text x="370.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">labelled Enterprise, modelled only</text>
+<line x1="370.0" y1="250.0" x2="370.0" y2="280.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 364 270 L 370 280" L 376 280" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="80.0" y="280.0" width="580.0" height="86.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="370.0" y="306.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Restore plus count check</text>
+<text x="370.0" y="330.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">load under a second name, recount</text>
+<text x="370.0" y="352.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">26 nodes and 23 relationships or stop</text>
+</svg>

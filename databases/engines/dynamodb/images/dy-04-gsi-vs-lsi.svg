@@ -1,0 +1,32 @@
+<svg role="img" width="391pt" height="163pt"
+ viewBox="0.00 0.00 391.00 163.00" xmlns="http://www.w3.org/2000/svg">
+<title>LSI shares the table; GSI is a separate modelled table</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 144.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-144.58 372.7,-144.58 372.7,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M136.35,-81.83C136.35,-81.83 12,-81.83 12,-81.83 6,-81.83 0,-75.83 0,-69.83 0,-69.83 0,-56.75 0,-56.75 0,-50.75 6,-44.75 12,-44.75 12,-44.75 136.35,-44.75 136.35,-44.75 142.35,-44.75 148.35,-50.75 148.35,-56.75 148.35,-56.75 148.35,-69.83 148.35,-69.83 148.35,-75.83 142.35,-81.83 136.35,-81.83"/>
+<text xml:space="preserve" text-anchor="middle" x="74.18" y="-64.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Base table mama&#45;put</text>
+<text xml:space="preserve" text-anchor="middle" x="74.18" y="-50.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PK and SK</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M337.45,-126.58C337.45,-126.58 205.6,-126.58 205.6,-126.58 199.6,-126.58 193.6,-120.58 193.6,-114.58 193.6,-114.58 193.6,-88 193.6,-88 193.6,-82 199.6,-76 205.6,-76 205.6,-76 337.45,-76 337.45,-76 343.45,-76 349.45,-82 349.45,-88 349.45,-88 349.45,-114.58 349.45,-114.58 349.45,-120.58 343.45,-126.58 337.45,-126.58"/>
+<text xml:space="preserve" text-anchor="middle" x="271.53" y="-109.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LSI ByCustomerStatus</text>
+<text xml:space="preserve" text-anchor="middle" x="271.53" y="-95.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same PK, alternate SK</text>
+<text xml:space="preserve" text-anchor="middle" x="271.53" y="-82.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strong reads modelled</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#374151" d="M148.75,-77.6C160.19,-79.83 172.09,-82.14 183.79,-84.42"/>
+<polygon fill="#374151" stroke="#374151" points="183.23,-87.16 191.62,-85.94 184.3,-81.67 183.23,-87.16"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M342.7,-50.58C342.7,-50.58 200.35,-50.58 200.35,-50.58 194.35,-50.58 188.35,-44.58 188.35,-38.58 188.35,-38.58 188.35,-12 188.35,-12 188.35,-6 194.35,0 200.35,0 200.35,0 342.7,0 342.7,0 348.7,0 354.7,-6 354.7,-12 354.7,-12 354.7,-38.58 354.7,-38.58 354.7,-44.58 348.7,-50.58 342.7,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="271.53" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GSI ByStatus</text>
+<text xml:space="preserve" text-anchor="middle" x="271.53" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">separate table</text>
+<text xml:space="preserve" text-anchor="middle" x="271.53" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">eventual reads modelled</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#374151" d="M148.75,-48.98C158.52,-47.08 168.64,-45.11 178.67,-43.16"/>
+<polygon fill="#374151" stroke="#374151" points="179.04,-45.94 186.36,-41.66 177.97,-40.44 179.04,-45.94"/>
+</g>
+</g>
+</svg>

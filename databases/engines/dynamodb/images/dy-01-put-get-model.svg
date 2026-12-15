@@ -1,0 +1,30 @@
+<svg role="img" width="580pt" height="73pt"
+ viewBox="0.00 0.00 580.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One modelled PutItem and GetItem round trip</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 561.8,-55.08 561.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M224.85,-37.08C224.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 224.85,0 224.85,0 230.85,0 236.85,-6 236.85,-12 236.85,-12 236.85,-25.08 236.85,-25.08 236.85,-31.08 230.85,-37.08 224.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CLI PutItem</text>
+<text xml:space="preserve" text-anchor="middle" x="118.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PK DISH#1, SK DISH#1, price 1500</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M389.2,-37.08C389.2,-37.08 288.85,-37.08 288.85,-37.08 282.85,-37.08 276.85,-31.08 276.85,-25.08 276.85,-25.08 276.85,-12 276.85,-12 276.85,-6 282.85,0 288.85,0 288.85,0 389.2,0 389.2,0 395.2,0 401.2,-6 401.2,-12 401.2,-12 401.2,-25.08 401.2,-25.08 401.2,-31.08 395.2,-37.08 389.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="339.02" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DynamoDB Local</text>
+<text xml:space="preserve" text-anchor="middle" x="339.02" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">modelled, not run</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#374151" d="M237.36,-18.54C247.42,-18.54 257.38,-18.54 266.9,-18.54"/>
+<polygon fill="#374151" stroke="#374151" points="266.74,-21.34 274.74,-18.54 266.74,-15.74 266.74,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M531.8,-37.08C531.8,-37.08 453.2,-37.08 453.2,-37.08 447.2,-37.08 441.2,-31.08 441.2,-25.08 441.2,-25.08 441.2,-12 441.2,-12 441.2,-6 447.2,0 453.2,0 453.2,0 531.8,0 531.8,0 537.8,0 543.8,-6 543.8,-12 543.8,-12 543.8,-25.08 543.8,-25.08 543.8,-31.08 537.8,-37.08 531.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="492.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CLI GetItem</text>
+<text xml:space="preserve" text-anchor="middle" x="492.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">returns 1 item</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#374151" d="M401.64,-18.54C411.44,-18.54 421.58,-18.54 431.35,-18.54"/>
+<polygon fill="#374151" stroke="#374151" points="431.07,-21.34 439.07,-18.54 431.07,-15.74 431.07,-21.34"/>
+</g>
+</g>
+</svg>
