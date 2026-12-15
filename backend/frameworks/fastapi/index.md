@@ -11,6 +11,7 @@
 This subject builds **one production backend** from the first lesson to the last, the FastAPI way: a food-ordering API with a well-designed REST interface, GraphQL, an MCP server for AI assistants, payments and webhooks, background jobs, a live kitchen screen and a second, separate service for notifications reached over gRPC and events, then tested, observed and deployed. Every lesson ends with the project's folder structure so far, and explains the language features it used. Each stop below is one lesson. A link means a lesson already covers it, at least in part; the rest are still to write.
 
 ### Getting set up
+- [[backend/frameworks/fastapi/01-getting-set-up/000-introduction|000 — Introduction to FastAPI]]: what FastAPI is, what this subject builds, and what to have ready before installing anything.
 - [[backend/frameworks/fastapi/01-getting-set-up/001-installing-and-setting-up-fastapi|001 — Installing and Setting Up FastAPI]]: the language toolchain, an editor and curl, the `mama-put` project with FastAPI, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend

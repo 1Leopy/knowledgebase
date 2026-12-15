@@ -22,6 +22,7 @@ Every lesson ends with **your project so far** (the folder tree and what each fi
 ## Lessons
 
 ### Getting set up
+- [[backend/frameworks/express/01-getting-set-up/000-introduction|000 — Introduction to Express]]: what Express is, what this subject builds, and what to have ready before installing anything.
 - [[backend/frameworks/express/01-getting-set-up/001-installing-and-setting-up-express|001 — Installing and Setting Up Express]]: Node, an editor and curl, the `mama-put-api` project with Express and TypeScript, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend
