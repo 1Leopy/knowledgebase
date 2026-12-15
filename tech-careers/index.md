@@ -31,6 +31,7 @@ These lessons don't teach the skills themselves. Each skill is taught once, in i
 
 ## Start here
 
+- [[tech-careers/00-introduction|00 — Introduction to Tech Careers]]: what this career-choice subject covers, how its lessons are built for comparison, and the grouped route through the jobs, before How to Choose a Tech Career.
 - [[tech-careers/01-how-to-choose-a-tech-career|01 — How to Choose a Tech Career]]: the patterns that hold across every job, before you look at any one of them.
 
 ## Building software

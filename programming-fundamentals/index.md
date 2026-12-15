@@ -26,6 +26,7 @@ Read the notes **in order, and slowly**. Each one builds on the one before.
 
 ### The core
 
+0. [[programming-fundamentals/00-introduction|Introduction to Programming Fundamentals]]: what programming is, why a machine with no judgement makes precision the whole game, and the core route, before What a Program Actually Is.
 1. [[programming-fundamentals/01-what-a-program-actually-is|What a Program Actually Is]]: instructions for something with no judgement, and why that one fact explains every bug.
 2. [[programming-fundamentals/02-languages-and-the-translation-problem|Languages and the Translation Problem]]: why there are so many programming languages, how your code gets turned into something the computer runs, and how to pick a first language quickly.
 3. [[programming-fundamentals/03-where-code-gets-written|Where Code Gets Written]]: the programs you write code in, the terminal, and how to try a line of code instantly.

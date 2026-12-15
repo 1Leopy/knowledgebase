@@ -28,6 +28,7 @@ Read in the order below; the section numbers follow it. Networking and web serve
 
 ### The basics
 
+0. [[devops/00-introduction|Introduction to DevOps]]: what DevOps covers beyond writing code, and the route from the physical layer to working at larger scale, before The Physical Layer.
 1. [[devops/00-the-physical-layer/index|The Physical Layer]]: the real machines, buildings and cables under "the cloud", and how one physical computer is split into many virtual ones.
 2. [[devops/01-linux/index|Linux]]: the command line, files, users, running programs and services, and remote login with SSH, up to the RHCSA certification if you want it.
 3. [[devops/02-networking-and-web/index|Networking and Web Servers]]: domain names, HTTPS, and Nginx, the program that sits in front of your app and passes requests to it.

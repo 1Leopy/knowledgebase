@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[emerging-concepts-and-technologies/00-introduction|00 — Introduction to Emerging Concepts and Technologies]]: what this planned subject intends to tour, and the honest status of its four stub lessons, before The History of Technology.
 1. [[emerging-concepts-and-technologies/01-the-history-of-technology|01 — The History of Technology]]: the big turns in technology from tools to computers.
 2. [[emerging-concepts-and-technologies/02-lean-manufacturing|02 — Lean Manufacturing]]: the founding ideas of lean: waste, flow, pull and continuous improvement.
 3. [[emerging-concepts-and-technologies/03-space-technology|03 — Space Technology]]: orbits, launch vehicles and satellites.

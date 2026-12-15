@@ -27,6 +27,7 @@ The order matters more here than anywhere else in the vault: each subject depend
 
 ### 1. Foundations (start here)
 
+0. [[mathematics/00-introduction|Introduction to Mathematics]]: what mathematics is for across computing, and the section route through this subject, before Number Systems.
 1. [[mathematics/01-core/00-foundations/01-number-systems|Number Systems]]: whole numbers, negatives, fractions and decimals, and the question each one answers.
 2. [[mathematics/01-core/00-foundations/02-variables|Variables]]: using letters for unknown numbers, and why `=` means something different in code.
 3. [[mathematics/01-core/00-foundations/03-algebraic-manipulation|Algebraic Manipulation]]: expanding and factorising expressions.

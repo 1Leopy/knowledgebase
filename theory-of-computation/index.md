@@ -26,6 +26,7 @@ By the end you will be able to:
 
 Read strictly in order. Notes 02–04 climb from simple machines to more powerful ones; 05–06 are the most powerful machine and its limits; 07–08 are about speed.
 
+0. [[theory-of-computation/00-introduction|Introduction to Theory of Computation]]: what can be solved at all and what can be solved quickly, and the strictly ordered route, before What Computation Is.
 1. [[theory-of-computation/01-what-computation-is|What Computation Is]]: treating problems as sets of strings, the ladder of machine types, and why every programming language can compute the same things.
 2. [[theory-of-computation/02-finite-automata|Finite Automata]]: machines with no memory beyond their current state, which is what regular expressions really are, and how a badly written one can freeze a server.
 3. [[theory-of-computation/03-regular-languages|Regular Languages]]: what those machines can and can't recognise, and a proof that HTML can't be fully parsed with a regular expression.

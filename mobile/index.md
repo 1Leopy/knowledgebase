@@ -25,6 +25,7 @@ By the end you will be able to:
 
 The notes work whichever platform you choose. Start with 01–03: they're the limits phones put on you, and everything after is about working within them. **Read 14 right after 02** if you still need to choose between building for each platform separately or for both at once.
 
+0. [[mobile/00-introduction|Introduction to Mobile]]: what mobile development is, the limits phones put on apps, and the core route through this subject, before What Makes Mobile Different.
 1. [[mobile/01-what-makes-mobile-different|What Makes Mobile Different]]: the six limits of building for phones, what changes compared with the web, and what's actually nicer.
 2. [[mobile/02-the-two-platforms|The Two Platforms]]: iOS and Android compared on what affects your work, how much they share, and where to start.
 3. [[mobile/03-the-app-lifecycle|The App Lifecycle]]: the note that shapes the most code. The phone decides when your app runs, pauses and dies, and how to make sure the user loses nothing.

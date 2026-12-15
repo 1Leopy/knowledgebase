@@ -26,6 +26,7 @@ Two other courses cover networking from different angles. This one explains **wh
 
 ### Part A: How a message reaches the next machine
 
+0. [[networking/00-introduction|Introduction to Networking]]: what networking is, packets and layering in plain words, and the four-part route through this subject, before What a Network Actually Is.
 1. [[networking/01-what-a-network-is|What a Network Actually Is]]: packets, how networking is organised in layers, and what happens when you load a webpage.
 2. [[networking/02-the-link-layer|The Link Layer]]: how devices on the same network (like your home Wi-Fi) talk to each other directly.
 3. [[networking/03-ip-addressing-and-subnetting|IP Addressing & Subnetting]]: how addresses work, splitting a network into smaller ones, and how many devices share one public address.
