@@ -15,6 +15,9 @@ everywhere at once.
 
 | Symbol | Means |
 | :--- | :--- |
+| **COO** | chief operating officer |
+| **CTO** | chief technology officer |
+| **VP** | vice president |
 | **§** | section. "Note 02 §4" means note 02, section 4. |
 
 ## The list

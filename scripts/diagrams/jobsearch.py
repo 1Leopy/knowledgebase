@@ -776,6 +776,97 @@ def lesson17():
     s.save('js-case-file-4.svg', OUT)
 
 
+def lesson18():
+    """18: founder or hiring manager by size; hiring-manager titles; where the clues are."""
+    small_max = 50   # his "about 50 or fewer" (the lesson's number)
+    w, h = 900, 200
+    s = Svg(w, h, 'Who to contact: at a company with about 50 staff or fewer, the founder or CEO; at a larger '
+                  'company, the hiring manager, the person you would report to')
+    s.text(w / 2, 28, 'Who to write to depends on company size', size=16, weight='bold')
+    s.rect(330, 48, 240, 40, TINT[GREY], stroke=GREY)
+    s.text(450, 73, 'How many staff?', size=14, weight='bold')
+    for x, label, who, why, col in [
+            (60, f'about {small_max} or fewer', 'the founder or CEO', 'signs off every hire', GREEN),
+            (500, f'more than about {small_max}', 'the hiring manager', 'the person you would report to', BLUE)]:
+        s.line(450, 88, x + 170, 120, INK, 1.5)
+        s.text(x + 170, 112, label, size=12, color=GREY)
+        s.rect(x, 122, 340, 56, TINT[col], stroke=col)
+        s.text(x + 170, 145, who, size=14, weight='bold')
+        s.text(x + 170, 166, why, size=12)
+    s.save('js-who-to-contact.svg', OUT)
+
+    titles = [('Marketing', 'head of growth, marketing director, VP of marketing'),
+              ('Engineering', 'engineering manager, technical lead, director of engineering'),
+              ('Product', 'head of product, VP of product'),
+              ('Sales', 'sales manager, head of sales, business development director, chief revenue officer'),
+              ('HR or people', 'HR manager, head of people, HR director')]
+    assert len(titles) == 5
+    rows_picture('js-titles-by-department.svg',
+                 'Hiring-manager titles by department: marketing, engineering, product, sales, and HR or people, '
+                 'each with the titles to search for',
+                 'Titles to search for: the head of your department', titles, label_w=150, w=900)
+
+    clues = [('1. Hiring team', 'who posted the advert: often a recruiter, worth copying in'),
+             ('2. Advert text', '"you\'ll report to…", "questions to…", who runs the last interview'),
+             ('3. People tab', 'search the company\'s staff by department or title'),
+             ('4. Website', 'a team or about page, when few staff use LinkedIn'),
+             ('5. AI research', 'give it the LinkedIn page and website; check who it names')]
+    assert [c[0][0] for c in clues] == ['1', '2', '3', '4', '5']
+    rows_picture('js-contact-clues.svg',
+                 'Where to look for the right person, in order: the advert\'s hiring team, the advert\'s text, the '
+                 'company\'s people tab, the company website, and AI research',
+                 'Where the clues are: look in this order, stop when sure', clues, label_w=170, w=900)
+
+
+def email_formats(first, last, domain):
+    """The four common formats lesson 19 teaches, in its order."""
+    f, l = first.lower(), last.lower()
+    return [f'{f}@{domain}', f'{f}.{l}@{domain}', f'{f[0]}{l}@{domain}', f'{f}{l}@{domain}']
+
+
+def lesson19():
+    """19: find then verify; free credits; email formats."""
+    src = f'''digraph {{ rankdir=LR; bgcolor="white"; pad=0.25; nodesep=0.4;
+      node [fontname="{FONT}", fontsize=13, shape=box, style="rounded,filled", color="{INK}", fillcolor="{TINT[BLUE]}"];
+      edge [fontname="{FONT}", fontsize=11, color="{INK}"];
+      find [label="1. find\\n(email finder)"]; verify [label="2. verify\\n(email verifier)"];
+      ok [label="deliverable:\\ninto your tracker", fillcolor="{TINT[GREEN]}"];
+      find -> verify; verify -> ok [label="  yes"];
+      verify -> find [label="  not deliverable:\\n  another tool or format", constraint=false, color="{RED}"]; }}'''
+    save_dot(src, 'js-find-then-verify.svg',
+             'Find, then verify, then send: an email finder gives an address, a verifier checks it, and only a '
+             'deliverable address goes into your tracker; an invalid one sends you back to find another', OUT)
+
+    salesql_month, contactout_day, days, bouncer_once = 50, 5, 30, 100   # his figures; 30-day month is ours
+    contactout_month = contactout_day * days
+    assert contactout_month == 150 and salesql_month + contactout_month == 200
+    bars = [('SalesQL', salesql_month, 'finds a month', BLUE),
+            ('ContactOut', contactout_month, f'finds ({contactout_day} a day × {days} days)', BLUE),
+            ('Bouncer', bouncer_once, 'checks, once, at sign-up', GREEN)]
+    w, h = 860, 60 + len(bars) * 46
+    s = Svg(w, h, 'Free credits a month at the time of the video: SalesQL 50 email finds, ContactOut about 5 a day '
+                  'so about 150 in a 30-day month, and Bouncer 100 checks once, when you sign up')
+    s.text(w / 2, 28, 'Free credits (his figures at the time of the video)', size=16, weight='bold')
+    scale = 2.4
+    for i, (name, n, unit, col) in enumerate(bars):
+        y = 46 + i * 46
+        s.text(130, y + 22, name, size=13, anchor='end', weight='bold')
+        s.rect(145, y, n * scale, 32, TINT[col], stroke=col)
+        s.text(155 + n * scale, y + 22, f'{n} {unit}', size=13, anchor='start')
+    s.save('js-free-credits.svg', OUT)
+
+    formats = email_formats('Ada', 'Obi', 'palmledger.com')
+    assert formats == ['ada@palmledger.com', 'ada.obi@palmledger.com', 'aobi@palmledger.com',
+                       'adaobi@palmledger.com']
+    assert email_formats('Musa', 'Danjuma', 'sahelsolar.com')[2] == 'mdanjuma@sahelsolar.com'   # quiz answer
+    names = ['First name', 'First dot last', 'Initial and last', 'First and last joined']
+    rows_picture('js-email-guesses.svg',
+                 'Common email formats for a made-up person, Ada Obi at palmledger.com: first name, first dot last, '
+                 'first initial plus last, and first and last joined',
+                 'Guessing formats for Ada Obi at palmledger.com (made up); verify each',
+                 [(n, f) for n, f in zip(names, formats)], label_w=200, w=640)
+
+
 if __name__ == '__main__':
     intro()
     lesson01()
@@ -795,3 +886,5 @@ if __name__ == '__main__':
     lesson15()
     lesson16()
     lesson17()
+    lesson18()
+    lesson19()

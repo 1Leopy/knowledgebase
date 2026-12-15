@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img">
+<title>Hiring-manager titles by department: marketing, engineering, product, sales, and HR or people, each with the titles to search for</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Titles to search for: the head of your department</text>
+<rect x="30.0" y="46.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Marketing</text>
+<text x="200.0" y="68.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">head of growth, marketing director, VP of marketing</text>
+<rect x="30.0" y="90.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Engineering</text>
+<text x="200.0" y="112.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">engineering manager, technical lead, director of engineering</text>
+<rect x="30.0" y="134.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Product</text>
+<text x="200.0" y="156.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">head of product, VP of product</text>
+<rect x="30.0" y="178.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Sales</text>
+<text x="200.0" y="200.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">sales manager, head of sales, business development director, chief revenue officer</text>
+<rect x="30.0" y="222.0" width="150.0" height="34.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1" fill-opacity="1"/>
+<text x="105.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">HR or people</text>
+<text x="200.0" y="244.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">HR manager, head of people, HR director</text>
+</svg>

@@ -51,8 +51,8 @@ By the end you will be able to:
 
 ## Part 5: Contacts
 
-18. [[job-search/18-finding-the-right-person|18 — Finding the Right Person]]: who decides, in a small or large company.
-19. [[job-search/19-finding-contact-details|19 — Finding Contact Details]]: reaching them with free tools.
+18. [[job-search/18-finding-the-right-person|18 — Finding the Right Person]]: the founder at a small company, the hiring manager at a large one, and where the clues are.
+19. [[job-search/19-finding-contact-details|19 — Finding Contact Details]]: find a work email, verify it, and guess formats when tools find nothing.
 
 ## Part 6: Outreach
 
@@ -84,5 +84,5 @@ By the end you will be able to:
 
 - **Source:** A Timmy's job search video, which teaches the method in seven modules. He introduces himself as the founder of a staffing agency that places people in remote jobs, and as a former recruiter; his figures (people placed, interviews run, applicant counts) are his own claims and are labelled as such in each lesson.
 - **How it was made:** the lessons are written in our own words, following his module order, with pictures, questions and your own job search as the project. The video transcript is kept outside the published vault (`jobsearch.md`, gitignored), as with [[tech-careers/index|Tech Careers]].
-- **Status (2026-12-15):** 00–17 written (his Modules 1–4). Long modules were split as they were written (LinkedIn into 07–08; company research into 11–17), so the later stubs moved down. 18–27 are stubs planned from the video's module outline; titles and splits may change as each module is written.
+- **Status (2026-12-15):** 00–19 written (his Modules 1–5). Long modules were split as they were written (LinkedIn into 07–08; company research into 11–17), so the later stubs moved down. 20–27 are stubs planned from the video's module outline; titles and splits may change as each module is written.
 - **Earlier version:** on 2026-12-15 this subject was first published as the verbatim transcript, split into seven pages. It was replaced the same day by these lessons.
