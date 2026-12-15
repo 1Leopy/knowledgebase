@@ -2,31 +2,33 @@
 
 ## What MongoDB is
 
-**MongoDB is a document database: it stores records as JSON-like documents instead of rows in tables. This subject's lessons are coming soon.**
+**MongoDB is a document database: it stores records as JSON-like documents instead of rows in tables.**
 
-This subject will teach every idea in the [[databases/index|databases subject]] from MongoDB's side: how you model data in it, query it, index it, keep it correct when many people write at once, and run it in production. The databases subject stays the theory that is true of every engine; this one is what MongoDB actually does. Kind of database: document.
+This subject teaches every idea in the [[databases/index|databases subject]] from MongoDB's side: how you model data in it, query it, index it, keep it correct when many people write at once, and run it in production. The databases subject stays the theory that is true of every engine; this one is what MongoDB actually does. Kind of database: document.
 
-**To read today:** [[databases/nosql-reference|the NoSQL reference]] covers much of this already, as one long reference page. It will be folded into the lessons.
+The document model as an idea lives in its home lesson, [[databases/15-nosql-models|15 — NoSQL Models]]; the MongoDB stretches of the former NoSQL reference page are folded into these lessons and credited in each lesson's About note.
 
 ## The project
 
 Every database engine subject builds the same thing: **the data layer for Mama Put**, a food-ordering business. That means the menu, customers, orders, payments and the reports the owner reads each evening. Because every engine builds the same project, you can put two of them side by side and see what each one makes easy and what it makes hard.
 
+In this subject the schema grows lesson to lesson as documents: dishes with embedded variants in lesson 02, a modelled 50,000-order copy for indexes in lesson 04, replica sets and shards in lesson 07, and the expand-contract migration in lesson 10. Names, prices and order totals match the relational subject's seed throughout.
+
 ## Lesson plan
 
-The lessons aren't written yet. This is the plan.
+All 10 lessons are written: about 36,500 words and 41 diagrams across the subject. Lesson commands pin `mongo:7`, labelled unverified, because no mongo image exists locally and nothing was pulled or installed while writing; documents, pipelines and counts are Python models asserted in `scripts/diagrams/db_engines_mongodb.py`, and the first real runs are queued to replace the modelled labels.
 
-1. **01 — Installing MongoDB and connecting**: running it on your laptop and talking to it for the first time.
-2. **02 — Modelling the data**: documents and collections, and when to embed or reference.
-3. **03 — Querying**: queries and the aggregation pipeline.
-4. **04 — Indexes**: single-field, compound and multikey indexes, read with `explain()`.
-5. **05 — Transactions and concurrency**: multi-document transactions and write concerns.
-6. **06 — How it stores data**: WiredTiger and the journal.
-7. **07 — Replication and scaling**: replica sets and sharding.
-8. **08 — Backups and recovery**: `mongodump`, snapshots and restoring.
-9. **09 — Operating it**: monitoring, tuning and the mistakes that take it down.
-10. **10 — From a backend**: using it from application code, with connection pooling and migrations.
+1. [[databases/engines/mongodb/01-installing-mongodb-and-connecting|01 — Installing MongoDB and Connecting]]: running it on your laptop and talking to it for the first time.
+2. [[databases/engines/mongodb/02-modelling-the-data|02 — Modelling the Data]]: documents and collections, and when to embed or reference.
+3. [[databases/engines/mongodb/03-querying|03 — Querying]]: queries and the aggregation pipeline.
+4. [[databases/engines/mongodb/04-indexes|04 — Indexes]]: single-field, compound and multikey indexes, read with `explain()`.
+5. [[databases/engines/mongodb/05-transactions-and-concurrency|05 — Transactions and Concurrency]]: multi-document transactions and write concerns.
+6. [[databases/engines/mongodb/06-how-it-stores-data|06 — How It Stores Data]]: WiredTiger and the journal.
+7. [[databases/engines/mongodb/07-replication-and-scaling|07 — Replication and Scaling]]: replica sets and sharding.
+8. [[databases/engines/mongodb/08-backups-and-recovery|08 — Backups and Recovery]]: `mongodump`, snapshots and restoring.
+9. [[databases/engines/mongodb/09-operating-it|09 — Operating It]]: monitoring, tuning and the mistakes that take it down.
+10. [[databases/engines/mongodb/10-from-a-backend|10 — From a Backend]]: using it from application code, with connection pooling and migrations.
 
 ## About this subject
 
-Status: scaffold, lessons coming soon (2026-12-01). Part of [[databases/engines/index|database engines]].
+Status: complete, 10 lessons (2026-12-14), written not run with modelled counts queued live. Part of [[databases/engines/index|database engines]].

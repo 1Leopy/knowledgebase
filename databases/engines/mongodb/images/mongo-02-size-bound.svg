@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 166" width="680" height="166" role="img">
+<title>Variants that fit by size alone, with illustrative byte estimates</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="340.0" y="24.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Variants that fit by size alone, with illustrative byte estimates</text>
+<text x="240.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Seed dish variants today</text>
+<rect x="250.0" y="45.0" width="2.0" height="24.0" fill="#3b82f6" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="260.0" y="62.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<text x="240.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">Size-only ceiling on the model</text>
+<rect x="250.0" y="87.0" width="300.0" height="24.0" fill="#f59e0b" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="558.0" y="104.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">139,805</text>
+</svg>
