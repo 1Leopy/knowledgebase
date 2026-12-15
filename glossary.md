@@ -21,6 +21,7 @@ everywhere at once.
 
 | Abbreviation | Stands for |
 | :--- | :--- |
+| **ABC** | ABC analysis, inventory ranking: class A items (most valuable or fastest used) get the tightest control, B sits in the middle, C the loosest, so counting effort follows importance |
 | **ABI** | application binary interface |
 | **ACK** | acknowledgement, a TCP flag confirming received data |
 | **ADT** | abstract data type |
@@ -76,6 +77,7 @@ everywhere at once.
 | **ELF** | executable and linkable format |
 | **ETA** | estimated time of arrival: here, how many minutes until the rider reaches the kitchen |
 | **ETL** | extract, transform, load: move data out of a source, reshape it, and load it into a store |
+| **EVM** | Ethereum Virtual Machine, the stack-based virtual machine that executes Ethereum smart-contract bytecode identically on every node |
 | **FDM** | finite difference method |
 | **FEM** | finite element method |
 | **FFT** | fast Fourier transform |
@@ -103,6 +105,7 @@ everywhere at once.
 | **IO** | input/output: reading, writing and moving data |
 | **IOPS** | input/output operations per second, how many reads or writes a disk sustains |
 | **IP** | internet protocol |
+| **IPC** | inter-process communication, the mechanisms (pipes, sockets, shared memory, signals, files) by which processes exchange data and coordinate work |
 | **ISA** | instruction set architecture |
 | **ISBN** | International Standard Book Number, the everywhere-unique book identifier |
 | **JDBC** | Java Database Connectivity |
@@ -115,6 +118,7 @@ everywhere at once.
 | **JVM** | Java virtual machine |
 | **JWT** | JSON web token |
 | **KB** | kilobyte |
+| **KL** | Kullback-Leibler divergence, a measure of how one probability distribution differs from another; cross-entropy minus entropy |
 | **KV** | key-value |
 | **LALR** | lookahead LR, a parser-generation method that is fast and small (SQL parsers are usually LALR) |
 | **LAPACK** | linear algebra package |
@@ -133,6 +137,7 @@ everywhere at once.
 | **MST** | minimum spanning tree |
 | **MTU** | maximum transmission unit |
 | **MVC** | model-view-controller |
+| **NASTRAN** | a finite-element analysis program (from NASA structural analysis) for solving engineering simulation problems such as stresses and deflections |
 | **NAT** | network address translation |
 | **NDJSON** | newline-delimited JSON, one JSON object per line, the request-body format of the Elasticsearch bulk API |
 | **NGINX** | NGINX, a web server and reverse proxy often used as a front-door gateway |
@@ -174,6 +179,7 @@ everywhere at once.
 | **SCCs** | strongly connected components |
 | **SDK** | software development kit |
 | **SDKMAN** | a version manager for software development kits, used here to install a JDK |
+| **SDR** | software-defined radio, a radio whose signal processing runs in software on digitised samples instead of fixed hardware circuits, so behaviour changes with code |
 | **SIMD** | single instruction, multiple data |
 | **SPI** | serial peripheral interface |
 | **SQL** | structured query language |
@@ -181,6 +187,7 @@ everywhere at once.
 | **SSD** | solid-state drive |
 | **SSH** | secure shell |
 | **STONITH** | shoot the other node in the head: forcibly stop a node before promoting its replacement (fencing) |
+| **SUMT** | Sequential Unconstrained Minimization Technique, an optimisation method that replaces a constrained problem with a sequence of unconstrained ones using penalty or barrier terms |
 | **SVD** | singular value decomposition |
 | **SYN** | synchronise, the TCP flag that opens a connection |
 | **TAP** | a virtual network interface carrying Ethernet frames |
@@ -196,6 +203,7 @@ everywhere at once.
 | **UDP** | user datagram protocol |
 | **UI** | user interface |
 | **ULID** | universally unique lexicographically sortable identifier, a time-ordered random ID (time prefix plus randomness) whose lexicographic order matches creation order |
+| **UNILAG** | University of Lagos, the author's university; its course codes (such as SSG 511) appear throughout the school subjects |
 | **URI** | uniform resource identifier |
 | **URL** | uniform resource locator |
 | **USB** | universal serial bus |
