@@ -26,6 +26,7 @@ By the end you will be able to:
 
 Read notes 01 and 02 first, in order. Notes 03–06 are four separate applications and can be read in any order. Note 07 brings them together.
 
+0. [[information-theory/00-introduction|Introduction to Information Theory]]: what the subject is about and the route from two foundations through four applications to one gathering lesson.
 1. [[information-theory/01-what-information-is|What Information Is]]: surprise, the bit, entropy (the average surprise of a source), and why English carries only about 1.1 bits per letter.
 2. [[information-theory/02-entropy-joint-conditional-and-mutual|Joint, Conditional and Mutual Information]]: measuring how much one thing tells you about another, which catches links that ordinary correlation misses.
 3. [[information-theory/03-source-coding-and-compression|Source Coding and Compression]]: the hard limit on compression, and the methods that get close to it.

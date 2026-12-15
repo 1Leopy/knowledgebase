@@ -23,6 +23,8 @@ No background is needed beyond school maths; a little probability helps in part 
 
 If you're revising for the SSG 513 exam, the [[planning-and-scheduling/ssg-513-question-bank|question bank]] points each past question to its lesson.
 
+0. [[planning-and-scheduling/00-introduction|Introduction to Planning and Scheduling]]: what the subject is about, its eight-part route, and where checkpoints, mock examinations and SSG 513 support sit in this list.
+
 ### Part 1: Projects and project management
 
 1. [[planning-and-scheduling/01-what-a-project-is|01 — What a Project Is]]: what makes something a project, and its nine characteristics.

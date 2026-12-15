@@ -25,6 +25,7 @@ By the end you will be able to:
 
 Read in order. Notes 01–02 are the ideas; 03–05 are writing and tuning code; 06 is how to diagnose speed; 07 is using many GPUs.
 
+0. [[gpu-and-parallel-computing/00-introduction|Introduction to GPU and Parallel Computing]]: what the subject is about and the seven-lesson route from why parallelism arose to using many such processors together.
 1. [[gpu-and-parallel-computing/01-why-parallelism|Why Parallelism]]: why processors stopped getting faster, how much splitting work can really speed it up, and which hardware suits which problem.
 2. [[gpu-and-parallel-computing/02-gpu-architecture|GPU Architecture]]: how a GPU is built, why threads run in groups of 32 that must do the same thing, the special units for AI maths, and when a GPU is the wrong answer.
 3. [[gpu-and-parallel-computing/03-the-programming-model|The Programming Model]]: writing GPU functions (kernels), organising threads into grids and blocks, and why threads can't all wait for each other mid-task.

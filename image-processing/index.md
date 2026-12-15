@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+0. [[image-processing/00-introduction|Introduction to Image Processing]]: what the planned subject is about and its planned route, with the state of the planned lessons stated honestly.
 1. [[image-processing/01-what-image-processing-is|01 — What Image Processing Is]]: what an image is to a computer and what image processing does with it.
 2. [[image-processing/02-the-psychophysics-of-vision|02 — The Psychophysics of Vision]]: how the human eye and brain see brightness, colour and detail.
 3. [[image-processing/03-properties-of-images|03 — Properties of Images]]: resolution, grey levels, colour and histograms.

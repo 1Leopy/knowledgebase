@@ -10,6 +10,8 @@ You meet research everywhere at university: a final-year project, a seminar pape
 
 **Where to start:** lesson 01, What Research Is. Then read the course in order: part A is doing the research, part B is writing it, part C is getting it out, and part D is the reports you'll write at university and at work.
 
+0. [[research/00-introduction|Introduction to Research]]: what the subject is about, its four parts, and learning it by completing one small piece of research written up as a short paper.
+
 ## Part A: Doing the research
 
 1. [[research/01-what-research-is|01 — What Research Is]]: the mindset, what a "contribution" means, and the kinds of research (empirical, theoretical, systems, qualitative).

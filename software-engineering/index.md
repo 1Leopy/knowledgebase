@@ -20,6 +20,7 @@ By the end you will be able to:
 
 These notes are short and need no programming. Read them in order. They're optional reading in week 1 of [[learning/swe-101/index|SWE 101]].
 
+0. [[software-engineering/00-introduction|Introduction to Software Engineering]]: what the subject is about and its complete four-note route, from what it is to the kinds you can go into.
 1. [[software-engineering/01-what-software-engineering-is|What Software Engineering Is]]: programming versus engineering, where a software engineer's time really goes, and three habits every good engineer has.
 2. [[software-engineering/02-the-software-development-lifecycle|The Software Development Lifecycle]]: the six stages of building software, what breaks when each is skipped, and the difference between planning everything up front and working in small steps.
 3. [[software-engineering/03-the-engineering-roles|The Engineering Roles]]: the eleven common roles on a software team, what each one worries about, and how seniority works.

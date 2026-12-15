@@ -23,6 +23,7 @@ By the end you will be able to:
 
 No background is needed. Read in order. Notes 01–03 are the foundation, 04–07 move outward from stars to the whole universe, and 08–10 are spaceflight, astrology and getting started yourself.
 
+0. [[astronomy/00-introduction|Introduction to Astronomy]]: what the subject is about and the outward route from the moving sky to spaceflight and doing astronomy yourself.
 1. [[astronomy/01-what-astronomy-is|What Astronomy Is]]: astronomy versus related words, why everything comes from light, the huge scales involved, and why looking far is looking back in time.
 2. [[astronomy/02-the-sky-and-how-it-moves|The Sky and How It Moves]]: how the sky moves through the night and the year, why seasons come from Earth's tilt (not its distance from the Sun), and finding things.
 3. [[astronomy/03-light-and-instruments|Light and Instruments]]: the kinds of light, what a telescope really does, and splitting light into colours to learn what stars are made of.

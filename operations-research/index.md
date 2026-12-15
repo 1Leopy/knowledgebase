@@ -31,6 +31,7 @@ Notes 02–05 build strictly in order. After that, each note lists what it needs
 
 ### Getting oriented
 
+0. [[operations-research/00-introduction|Introduction to Operations Research]]: what the subject is about and the route through it, including which listed lessons are still stubs.
 1. [[operations-research/01-what-operations-research-is|What Operations Research Is]]: unknowns, goals and limits, the steps of a project, and a map of the field.
 
 ### Linear programming

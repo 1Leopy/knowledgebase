@@ -24,6 +24,7 @@ By the end you will be able to:
 
 Read notes 01–05 in order; they're the core. Notes 06–09 apply it.
 
+0. [[digital-signal-processing/00-introduction|Introduction to Digital Signal Processing]]: what the subject is about, its two unlocking ideas, and the route from the five core notes to applying them.
 1. [[digital-signal-processing/01-signals-and-systems|Signals and Systems]]: what a signal and a system are, and the special kind of system you can describe completely by how it responds to one short click.
 2. [[digital-signal-processing/02-sampling-and-aliasing|Sampling and Aliasing]]: turning a smooth signal into numbers, why you must measure more than twice as fast as the highest frequency, and the distortion you can never undo if you don't.
 3. [[digital-signal-processing/03-the-frequency-domain|The Frequency Domain]]: the central idea: any signal is a sum of simple waves, and seeing it that way makes hard problems easy.
