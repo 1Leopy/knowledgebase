@@ -36,6 +36,7 @@
 
 ### Getting set up
 
+- [[desktop/frameworks/native/00-introduction|00 — Introduction to Native]]: what this subject is about and what you will be learning in it.
 - [[desktop/frameworks/native/01-installing-and-setting-up-native|01 — Installing and Setting Up Xcode and Visual Studio]]: Xcode for SwiftUI and AppKit on the Mac, Visual Studio for WinUI on Windows, and the `mama-put-till` project on each, with a check that an empty window opens. *Coming soon.*
 
 ### Part 1: the first window

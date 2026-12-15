@@ -12,6 +12,7 @@ This subject builds the same two games as [[game-development/libraries/canvas-th
 
 ### Rooftop Runner (2D)
 
+0. [[game-development/engines/godot/00-introduction|00 — Introduction to Godot]]: what this subject is about and what you will be learning in it.
 1. [[game-development/engines/godot/01-installing-and-setting-up-godot|01 — Installing and Setting Up Godot]]: Installing everything and checking it runs.
 2. [[game-development/engines/godot/02-your-first-scene|02 — Your First Scene]]: The sky and Ada built from nodes, and a first GDScript script.
 3. [[game-development/engines/godot/03-nodes-scenes-and-the-game-loop|03 — Nodes, Scenes and the Game Loop]]: Ada as a scene of her own, and `_process` vs `_physics_process`.

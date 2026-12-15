@@ -32,6 +32,7 @@ By the end you'll be able to:
 
 ### Rooftop Runner (2D)
 
+0. [[game-development/libraries/canvas-threejs/00-introduction|00 — Introduction]]: what Canvas and Three.js are, the two games this subject builds, and what to have ready before lesson 01.
 1. [[game-development/libraries/canvas-threejs/01-your-first-frame|01 — Your First Frame]]: a Vite project, a 640 × 352 canvas, and Ada as a blue box.
 2. [[game-development/libraries/canvas-threejs/02-the-game-loop-1|02 — The Game Loop 1: Frames and Delta Time]]: `requestAnimationFrame`, and moving in pixels per second instead of per frame.
 3. [[game-development/libraries/canvas-threejs/03-the-game-loop-2/index|03 — The Game Loop 2: a Fixed Timestep]]: the accumulator, so the game moves in exact 1/60 s steps.

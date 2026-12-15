@@ -10,6 +10,7 @@ This subject builds the same two games as [[game-development/libraries/canvas-th
 
 ### Rooftop Runner (2D)
 
+0. [[game-development/libraries/pygame/00-introduction|00 — Introduction]]: What Pygame is, the two games this subject builds, and what to have ready before lesson 01.
 1. [[game-development/libraries/pygame/01-installing-python-and-pygame|01 — Installing Python and Pygame]]: Installing everything and checking it runs.
 2. [[game-development/libraries/pygame/02-your-first-window|02 — Your First Window]]: Opening a 640 × 352 window and drawing the sky and Ada as a box.
 3. [[game-development/libraries/pygame/03-the-game-loop-1|03 — The Game Loop 1: Frames and Delta Time]]: Timing each frame and moving in pixels per second, not per frame.

@@ -32,6 +32,7 @@
 
 ### Getting set up
 
+- [[desktop/frameworks/dotnet/00-introduction|00 — Introduction to .NET]]: what this subject is about and what you will be learning in it.
 - [[desktop/frameworks/dotnet/01-installing-and-setting-up-dotnet|01 — Installing and Setting Up .NET]]: the language and tools .NET needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. *Coming soon.*
 
 ### Part 1: the first window

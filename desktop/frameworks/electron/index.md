@@ -35,6 +35,7 @@ contextBridge.exposeInMainWorld("api", {
 
 ### Getting set up
 
+- [[desktop/frameworks/electron/00-introduction|00 — Introduction to Electron]]: what this subject is about and what you will be learning in it.
 - [[desktop/frameworks/electron/01-installing-and-setting-up-electron|01 — Installing and Setting Up Electron]]: the language and tools Electron needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. *Coming soon.*
 
 ### Part 1: the first window

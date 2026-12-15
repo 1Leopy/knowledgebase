@@ -12,6 +12,7 @@ This subject builds the same two games as [[game-development/libraries/canvas-th
 
 ### Rooftop Runner (2D)
 
+0. [[game-development/engines/unity/00-introduction|00 — Introduction to Unity]]: what this subject is about and what you will be learning in it.
 1. [[game-development/engines/unity/01-installing-and-setting-up-unity|01 — Installing and Setting Up Unity]]: Installing everything and checking it runs.
 2. [[game-development/engines/unity/02-your-first-scene|02 — Your First Scene]]: The sky and Ada as GameObjects, and a first C# script.
 3. [[game-development/engines/unity/03-gameobjects-components-and-the-game-loop|03 — GameObjects, Components and the Game Loop]]: Components, `Update` vs `FixedUpdate`, and `Time.deltaTime`.

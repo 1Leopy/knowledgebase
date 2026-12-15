@@ -39,6 +39,7 @@ app.exec()
 
 ### Getting set up
 
+- [[desktop/frameworks/qt/00-introduction|00 — Introduction to Qt]]: what this subject is about and what you will be learning in it.
 - [[desktop/frameworks/qt/01-installing-and-setting-up-qt|01 — Installing and Setting Up Qt]]: the language and tools Qt needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. *Coming soon.*
 
 ### Part 1: the first window

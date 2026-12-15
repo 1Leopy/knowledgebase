@@ -42,6 +42,7 @@ const cfg = await invoke("read_config", { path: "app.toml" });
 
 ### Getting set up
 
+- [[desktop/frameworks/tauri/00-introduction|00 — Introduction to Tauri]]: what this subject is about and what you will be learning in it.
 - [[desktop/frameworks/tauri/01-installing-and-setting-up-tauri|01 — Installing and Setting Up Tauri]]: the language and tools Tauri needs, an editor, and the `mama-put-till` project, with a check that an empty window opens. *Coming soon.*
 
 ### Part 1: the first window
