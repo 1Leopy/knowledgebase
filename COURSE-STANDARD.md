@@ -16,6 +16,16 @@ A good course note — whether university or high school — does not just list 
 
 This does not mean every note becomes a textbook chapter. A 10-minute pattern note can still be complete if it motivates the pattern, defines the terms, walks through full examples, and gives the learner a task they cannot complete by skimming.
 
+## A subject must do three things at once
+
+Added 2026-12-15 at the author's request. His words: he wants subjects "that good" — beast/chad/boss level, "so professional" — subjects that "cover a lot of topics so it can act as a reference, while still being easy enough to follow (the whole idea of the vault), while still making you an absolute god in the subject… that you can explain to even an ant (an overamplification but you get)". Operationalised, a finished subject keeps **three promises at the same time**:
+
+1. **Reference-complete.** It covers the subject's topics broadly and deeply enough to look anything up in afterwards — including the runtime behaviour and the caveats, taught first-class (JavaScript's event loop is the type specimen: not a sidebar, a centrepiece lesson with traces you can re-run). Breadth is never bought by name-dropping: a topic is either taught with worked examples, or honestly marked as reference-only or as a named gap in the index. A subject that only covers the friendly path is a tutorial, not a reference.
+2. **Beginner-followable.** A determined beginner who holds only the stated prerequisites can walk it top to bottom in strict building order without guessing: plain definition first, everyday picture, terms defined before use, one operation per line, every complete example run before it is printed. Depth is never bought by skipping the on-ramp — the advanced material sits in marked extensions and later lessons, reachable in order, never required to survive lesson 03.
+3. **Mastery — predict it, explain it, build with it.** The finish line is the learner who can predict an unfamiliar output before running it, explain *why* in plain words simple enough for anyone (the author's "explain to an ant" test, kept in his wording as the standard's shorthand for teach-it-plainly), spot the traps unaided, and build the real thing without copying. Lessons carry the teaching; the subject carries the reps — practice tasks with a Done-when, a project that ends in a real artifact ([Hands-on by default](#8-hands-on-by-default-the-learner-does-the-thing)), and an interview bank where the subject has one. Where a layer does not exist yet, the index says so plainly (`[reference]`, named gaps) — finished-looking is not finished.
+
+The tension between the three is the craft: coverage tempts density, density loses beginners, and easy wins too cheaply don't survive contact with a real problem. When a lesson must choose, it chooses order — followable first, reference-depth grown in strict building order, mastery proven by reps — and says what it deferred and where it lives.
+
 ## What to borrow from data structures
 
 The strongest patterns in [[dsa/02-data-structures/01-arrays|arrays]], [[dsa/02-data-structures/02-dynamic-arrays|dynamic arrays]], and [[dsa/02-data-structures/03-hash-maps|hash maps]] are:
