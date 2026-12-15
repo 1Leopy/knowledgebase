@@ -1,0 +1,48 @@
+<svg role="img" width="1085pt" height="135pt"
+ viewBox="0.00 0.00 1085.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>The atomic write sequence: the original file stays untouched while a temp file on the same filesystem is written, flushed and synced to disk, then one atomic rename replaces the original, so a failure before the rename leaves the original intact while a plain write mode open truncates it at once.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1066.65,-117.08 1066.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M274.35,-68.08C274.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 274.35,-31 274.35,-31 280.35,-31 286.35,-37 286.35,-43 286.35,-43 286.35,-56.08 286.35,-56.08 286.35,-62.08 280.35,-68.08 274.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">THE ORIGINAL FILE</text>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">state.txt holds ORIGINAL, untouched for now</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M519.95,-68.08C519.95,-68.08 330.35,-68.08 330.35,-68.08 324.35,-68.08 318.35,-62.08 318.35,-56.08 318.35,-56.08 318.35,-43 318.35,-43 318.35,-37 324.35,-31 330.35,-31 330.35,-31 519.95,-31 519.95,-31 525.95,-31 531.95,-37 531.95,-43 531.95,-43 531.95,-56.08 531.95,-56.08 531.95,-62.08 525.95,-68.08 519.95,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="425.15" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TEMP FILE BESIDE IT</text>
+<text xml:space="preserve" text-anchor="middle" x="425.15" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">same filesystem, a scratch name</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M286.62,-49.54C294.03,-49.54 301.43,-49.54 308.74,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="308.43,-52.34 316.43,-49.54 308.42,-46.74 308.43,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M772.3,-99.08C772.3,-99.08 585.7,-99.08 585.7,-99.08 579.7,-99.08 573.7,-93.08 573.7,-87.08 573.7,-87.08 573.7,-74 573.7,-74 573.7,-68 579.7,-62 585.7,-62 585.7,-62 772.3,-62 772.3,-62 778.3,-62 784.3,-68 784.3,-74 784.3,-74 784.3,-87.08 784.3,-87.08 784.3,-93.08 778.3,-99.08 772.3,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="679" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WRITE, FLUSH, FSYNC</text>
+<text xml:space="preserve" text-anchor="middle" x="679" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the new contents reach the disk</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M532.59,-62.64C542.98,-63.92 553.54,-65.22 563.99,-66.51"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="563.36,-69.25 571.64,-67.45 564.04,-63.69 563.36,-69.25"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M782.05,-37.08C782.05,-37.08 575.95,-37.08 575.95,-37.08 569.95,-37.08 563.95,-31.08 563.95,-25.08 563.95,-25.08 563.95,-12 563.95,-12 563.95,-6 569.95,0 575.95,0 575.95,0 782.05,0 782.05,0 788.05,0 794.05,-6 794.05,-12 794.05,-12 794.05,-25.08 794.05,-25.08 794.05,-31.08 788.05,-37.08 782.05,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="679" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FAILURE BEFORE THE SWAP</text>
+<text xml:space="preserve" text-anchor="middle" x="679" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">temp file removed, ORIGINAL intact</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M532.59,-36.44C539.77,-35.56 547.03,-34.66 554.28,-33.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="554.35,-36.58 561.95,-32.82 553.66,-31.02 554.35,-36.58"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1036.65,-99.08C1036.65,-99.08 838.05,-99.08 838.05,-99.08 832.05,-99.08 826.05,-93.08 826.05,-87.08 826.05,-87.08 826.05,-74 826.05,-74 826.05,-68 832.05,-62 838.05,-62 838.05,-62 1036.65,-62 1036.65,-62 1042.65,-62 1048.65,-68 1048.65,-74 1048.65,-74 1048.65,-87.08 1048.65,-87.08 1048.65,-93.08 1042.65,-99.08 1036.65,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="937.35" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">OS.REPLACE &#160;THE SWAP</text>
+<text xml:space="preserve" text-anchor="middle" x="937.35" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">readers see old or new, never half</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M784.64,-80.54C795.13,-80.54 805.84,-80.54 816.48,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="816.28,-83.34 824.28,-80.54 816.28,-77.74 816.28,-83.34"/>
+</g>
+</g>
+</svg>

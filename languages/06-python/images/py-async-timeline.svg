@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 565" width="780" height="565" role="img">
+<title>Measured on this machine with Python 3.14.10 from timestamps recorded during one run: four simulated fetches of a quarter second awaited one at a time tile the timeline end to end for about one second on one row, while the same four under gather and under a TaskGroup each get their own row and overlap inside a single quarter second span. Segment positions are that run offsets rounded to hundredths of a second.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="390.0" y="34.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Sequential awaits tile the timeline; tasks overlap it</text>
+<text x="390.0" y="70.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">sequential awaits  (1.00s)</text>
+<rect x="210.0" y="82.0" width="117.0" height="30.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="268.0" y="102.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">u1</text>
+<rect x="327.0" y="82.0" width="117.0" height="30.0" fill="#fde68a" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="385.0" y="102.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">u2</text>
+<rect x="444.0" y="82.0" width="117.0" height="30.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="502.0" y="102.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">u3</text>
+<rect x="562.0" y="82.0" width="117.0" height="30.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="620.0" y="102.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">u4</text>
+<text x="390.0" y="180.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">asyncio.gather  (0.25s)</text>
+<text x="200.0" y="210.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u1</text>
+<rect x="210.0" y="192.0" width="117.0" height="26.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="200.0" y="244.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u2</text>
+<rect x="210.0" y="226.0" width="117.0" height="26.0" fill="#fde68a" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="200.0" y="278.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u3</text>
+<rect x="210.0" y="260.0" width="117.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="200.0" y="312.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u4</text>
+<rect x="210.0" y="294.0" width="117.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="390.0" y="360.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">asyncio.TaskGroup  (0.25s)</text>
+<text x="200.0" y="390.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u1</text>
+<rect x="210.0" y="372.0" width="117.0" height="26.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="200.0" y="424.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u2</text>
+<rect x="210.0" y="406.0" width="117.0" height="26.0" fill="#fde68a" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="200.0" y="458.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u3</text>
+<rect x="210.0" y="440.0" width="117.0" height="26.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="200.0" y="492.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">u4</text>
+<rect x="210.0" y="474.0" width="117.0" height="26.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<line x1="210.0" y1="505.0" x2="210.0" y2="513.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="210.0" y="529.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.00s</text>
+<line x1="327.0" y1="505.0" x2="327.0" y2="513.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="327.0" y="529.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.25s</text>
+<line x1="444.0" y1="505.0" x2="444.0" y2="513.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="444.0" y="529.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.50s</text>
+<line x1="561.0" y1="505.0" x2="561.0" y2="513.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="561.0" y="529.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0.75s</text>
+<line x1="678.0" y1="505.0" x2="678.0" y2="513.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="678.0" y="529.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1.00s</text>
+<text x="390.0" y="552.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Simulated 0.25s fetches, timestamps from the run that drew this.</text>
+</svg>

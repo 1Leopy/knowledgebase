@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img">
+<title>Measured on this machine with Python 3.14.10: failing inputs to the nested quantifier pattern take about eight times longer for every three extra characters, while the same inputs to a flat pattern finish in microseconds. Each match ran in a child process stopped at five seconds if it overran. Bar labels are the seconds of the run that drew this picture.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="34.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Catastrophic backtracking: time grows about 8x per 3 chars</text>
+<text x="150.0" y="88.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">n = 14 a-chars + b</text>
+<rect x="160.0" y="66.0" width="3.0" height="30.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="179.0" y="88.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">1.1ms</text>
+<text x="150.0" y="140.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">n = 17 a-chars + b</text>
+<rect x="160.0" y="118.0" width="7.0" height="30.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="183.0" y="140.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">7.9ms</text>
+<text x="150.0" y="192.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">n = 20 a-chars + b</text>
+<rect x="160.0" y="170.0" width="51.0" height="30.0" fill="#fde68a" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="227.0" y="192.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">54.0ms</text>
+<text x="150.0" y="244.0" font-size="14" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">n = 23 a-chars + b</text>
+<rect x="160.0" y="222.0" width="400.0" height="30.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="576.0" y="244.0" font-size="14" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">418.5ms</text>
+<text x="360.0" y="292.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Failing inputs only. A matching input finishes at once, which is the trap.</text>
+</svg>
