@@ -24,6 +24,7 @@ The track is in two parts. **Part I (1–10)** is the core path — everything y
 
 ### Part I — Building
 
+0. [[ai-engineering/00-introduction|Introduction to AI Engineering]] — **[Beginner]** — what this subject is about, where building on pre-trained models sits beside training your own, the three-part route, and what to have ready before lesson 01
 1. [[ai-engineering/01-the-ai-engineer-role|The AI Engineer Role]] — **[Beginner]** — AI engineer vs ML engineer, the "build on pre-trained models" paradigm, and the choose-the-right-tool decision process
 2. [[ai-engineering/02-how-llms-work/index|How LLMs Work]] — **[Beginner → Intermediate]** — tokens, context windows, transformers/attention, autoregression, and the sampling knobs (temperature, top-p/k, penalties) you set on every call
 3. [[ai-engineering/03-the-model-landscape|The Model Landscape]] — **[Beginner]** — kinds of models, the LLM provider ecosystem, open vs closed/self-hosting, and the AI-tools categories

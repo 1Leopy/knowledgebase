@@ -22,6 +22,7 @@ Data science, machine learning and AI engineering used to be one subject called 
 
 ## Reading order
 
+0. [[data-science/00-introduction|Introduction to Data Science]] — **[Beginner]** — what this subject is about, its distinctive pillars, what it borrows from machine learning, and what to have ready before lesson 01
 1. [[data-science/01-the-data-scientist-role|The Data Scientist Role]] — **[Beginner]** — DS vs ML engineer vs analyst, the analytics spectrum (descriptive→prescriptive), the DS workflow, and why communication is half the job
 2. [[data-science/02-descriptive-statistics|Descriptive Statistics]] — **[Beginner → Intermediate]** — central tendency, dispersion, distribution shape, and correlation — summarizing data honestly
 3. [[data-science/03-inferential-statistics|Inferential Statistics]] — **[Intermediate]** — sampling, the CLT, confidence intervals, hypothesis testing, p-values, and the common tests

@@ -37,6 +37,7 @@ Start at section 01 and go in order. Each section uses only what came before it,
 
 **Modeling half:**
 
+0. [[machine-learning/00-introduction|00 — Introduction to Machine Learning]] — **[Beginner]** — what this subject is about, its modelling and operations halves, the Mama Put build thread, and what to have ready before lesson 01
 1. [[machine-learning/01-foundations-of-ml/index|01 — Foundations of ML]] — **[Beginner]** — what AI and a model are, how a model differs from an algorithm, the five types of learning, setting up your computer, and your first models with scikit-learn (the Mama Put project starts here)
 2. [[machine-learning/02-python-and-data-tools/index|02 — Python and Data Tools]] — **[Beginner → Intermediate]** — NumPy arrays, pandas tables and charts, typed out and run
 3. [[machine-learning/03-working-with-data/index|03 — Working with Data]] — **[Intermediate]** — cleaning, feature engineering and scaling, train/validation/test splits (data is where most ML work actually happens)

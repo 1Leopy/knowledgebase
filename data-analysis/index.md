@@ -27,6 +27,7 @@ By the end you will be able to:
 
 Read in order. Note 01 sets the frame, note 02 is the main skill, and notes 04 and 05 are the daily job.
 
+0. [[data-analysis/00-introduction|Introduction to Data Analysis]]: what this subject is about, where analysts sit between engineers and scientists, the route from SQL to communicating findings, and what to have ready before lesson 01.
 1. [[data-analysis/01-what-data-analysis-is|What Data Analysis Is]]: how analysts differ from engineers and scientists, the steps of an analysis, and why the result is a decision, not a number.
 2. [[data-analysis/02-sql-for-analysis|SQL for Analysis]]: the SQL analysts rely on: window functions (calculations across related rows, like running totals) and named sub-queries, plus common patterns and traps.
 3. [[data-analysis/03-metrics-and-kpis|Metrics and KPIs]]: choosing what to measure, numbers that predict versus numbers that report, and why a number stops being useful once people are judged on it.

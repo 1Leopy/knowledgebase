@@ -27,6 +27,7 @@ Read the sections in order. Section 01 sets up the words every later lesson uses
 
 ### 01. Foundations
 
+0. [[artificial-intelligence/00-introduction|00 — Introduction to Artificial Intelligence]]: what this subject is about, the classical side it covers, its eight sections, and what to have ready before lesson 01.
 1. [[artificial-intelligence/01-foundations/01-what-ai-is|01 — What Artificial Intelligence Is]]: the definition, the two words in the name, symbolic versus learned AI, and the areas of the field.
 2. [[artificial-intelligence/01-foundations/02-ways-of-knowing|02 — Ways of Knowing: Recall, Calculation and Reasoning]]: the three ways people know things, which one needs intelligence, and data, information and knowledge.
 3. [[artificial-intelligence/01-foundations/03-the-four-approaches-to-ai|03 — The Four Approaches to AI]]: thinking or acting, like a human or rationally; the Turing test; and why we build rational agents.

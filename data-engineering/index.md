@@ -25,6 +25,7 @@ By the end you will be able to:
 
 Read note 01 first; it's the map. Notes 02–06 are where data lives and how it moves; notes 07–10 are how you shape it and make sure it's right.
 
+0. [[data-engineering/00-introduction|Introduction to Data Engineering]]: what this subject is about, the split between running and analysing a business, the route from warehouses to data quality, and what to have ready before lesson 01.
 1. [[data-engineering/01-what-data-engineering-is|What Data Engineering Is]]: the split between running a business and analysing it, the shape of a pipeline, and the modern habit of loading raw data first and transforming it inside the warehouse.
 2. [[data-engineering/02-warehouses-lakes-and-lakehouses|Warehouses, Lakes and Lakehouses]]: where analytical data lives, why storing it column by column makes analysis fast, and why a single machine is often enough again.
 3. [[data-engineering/03-batch-and-streaming|Batch and Streaming]]: processing data in scheduled chunks versus continuously, and the trade between fresh data and complexity.

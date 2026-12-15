@@ -24,6 +24,7 @@ By the end you will be able to:
 
 Read notes 01–06 in order; each builds on the one before. Notes 07 and 08 can be read any time. If you use these tools at work, read 07 early.
 
+0. [[using-ai/00-introduction|Introduction to Using AI]]: what this subject is about, who it is for, the route from what a chatbot is to privacy and living with it, and what to have ready before lesson 01.
 1. [[using-ai/01-what-this-thing-is|What This Thing Actually Is]]: what AI, machine learning and a "model" mean, and what today's AI can and can't do.
 2. [[using-ai/02-how-llms-work-plainly|How LLMs Work, Plainly]]: these chatbots predict the next word, one at a time, and that one fact explains why they miscount, invent references, and answer differently each time.
 3. [[using-ai/03-choosing-a-tool|Choosing a Tool]]: chat, search, research, document, image and voice tools; free or paid; and three questions that pick the right one.

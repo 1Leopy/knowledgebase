@@ -24,6 +24,7 @@ By the end you will be able to:
 
 Read in order.
 
+0. [[ai-automation/00-introduction|Introduction to AI Automation]]: what this subject is about, where it sits beside its neighbours, the route from core concepts to self-hosting, and what to have ready before lesson 01.
 1. [[ai-automation/01-what-workflow-automation-is|What Workflow Automation Is]]: triggers and actions, the point where a platform beats scripts, the main tools, and what AI changed.
 2. [[ai-automation/02-n8n-core-concepts|n8n Core Concepts]]: boxes (nodes), runs, saved logins, and how data flows between boxes, which confuses almost everyone at first.
 3. [[ai-automation/03-connecting-apis-and-webhooks|Connecting APIs and Webhooks]]: logging in to services, fetching data in pages, staying within rate limits, and making sure a repeated message doesn't do something twice.
