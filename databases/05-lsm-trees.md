@@ -91,25 +91,7 @@ Flash storage cannot overwrite in place either, so the device does its own tidyi
 
 > **Never update in place. Only ever append, and sort later.**
 
-```text
-       WRITES
-         │
-         ▼
-  ┌─────────────┐   in memory, sorted (skiplist / red-black tree)
-  │  MEMTABLE   │   ← writes go here, plus a WAL record for durability
-  └──────┬──────┘
-         │ flush when full — ONE SEQUENTIAL WRITE
-         ▼
-  ┌─────────────┐
-  │ L0: SSTable SSTable SSTable          │  overlapping key ranges
-  ├─────────────┤
-  │ L1: [SSTable][SSTable][SSTable]      │  non-overlapping, sorted
-  ├─────────────┤
-  │ L2: ... 10× larger                   │
-  └─────────────┘
-         ▲
-    COMPACTION merges levels in the background
-```
+![Writes land in the memtable, a sorted in-memory buffer also protected by a write-ahead log, flush as three overlapping SSTables in L0 and three sorted non-overlapping SSTables in L1, with L2 ten times larger, while background compaction merges the levels.](images/db-05-memtable-levels.svg)
 
 ## One write, end to end
 <!-- bite: 9ee10fa4-b5ca-4c86-aaaa-ad7ccb320e28 -->

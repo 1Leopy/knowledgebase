@@ -92,13 +92,11 @@ Anything that cannot be done in one instant step goes through the pictured seque
 
 **The expand–contract pattern** for anything that would otherwise require downtime:
 
-```text
-1. EXPAND    add the new column/table, nullable
-2. BACKFILL  in batches, with pauses
-3. DUAL WRITE application writes both old and new
-4. MIGRATE   switch reads to the new
-5. CONTRACT  drop the old — in a LATER deploy
-```
+1. **EXPAND** — add the new column/table, nullable
+2. **BACKFILL** — in batches, with pauses
+3. **DUAL WRITE** — application writes both old and new
+4. **MIGRATE** — switch reads to the new
+5. **CONTRACT** — drop the old, in a LATER deploy
 
 **The point: every intermediate state is deployable and reversible.** And **step 5 must be a separate release**, because during a rolling deploy both old and new application versions are running simultaneously — **dropping a column the old version still reads breaks it mid-rollout.**
 

@@ -128,16 +128,13 @@ Waiting for a replica makes durability stronger and availability weaker in the s
 ## Read replicas, and the consistency problem
 <!-- bite: 72051b2b-6e00-4bdc-b417-0f021aa152cf -->
 
-Routing reads to replicas scales reads and imports a bug class: your own write may not have arrived yet. The text diagram below is that bug in four lines.
+Routing reads to replicas scales reads and imports a bug class: your own write may not have arrived yet. The diagram below is that bug.
 
 ### Read replicas, and the consistency problem
 
 **Routing reads to replicas scales reads.** It also introduces a real bug class:
 
-```text
-POST /orders    → writes to primary
-GET  /orders    → reads from replica → order isn't there yet
-```
+![A diagram of a read your writes failure: a POST order request writes to the primary, a following GET order request reads from a replica that has not replayed the write yet, so the order is missing even though the write succeeded.](images/db-11-read-your-writes.svg)
 
 **"I saved it and it disappeared."** Read-your-writes violated by replication lag.
 
@@ -353,15 +350,13 @@ Staleness strategies are settled above. Two failure shapes deserve their own nam
 
 **A rough escalation ladder**, and most systems never leave the first three rungs:
 
-```text
-1. Indexes and query fixes         ← most problems die here
-2. Connection pooling
-3. Caching
-4. Bigger machine
-5. Read replicas
-6. Partitioning (within one DB)
-7. Sharding / distributed SQL      ← real complexity starts here
-```
+1. **Indexes and query fixes** — most problems die here
+2. **Connection pooling**
+3. **Caching**
+4. **Bigger machine**
+5. **Read replicas**
+6. **Partitioning (within one DB)**
+7. **Sharding / distributed SQL** — real complexity starts here
 
 **Each step adds operational burden.** Stop as soon as the problem is solved, and **know which specific limit pushed you to the next rung** — "we're at 90% CPU on the largest instance available" is a reason; "we might need to scale someday" is not.
 

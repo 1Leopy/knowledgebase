@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" role="img">
+<title>SQL text to rows: five stages in order</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="26.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">SQL text to rows: five stages in order</text>
+<rect x="260.0" y="46.0" width="200.0" height="36.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="69.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">SQL text</text>
+<line x1="360.0" y1="82.0" x2="360.0" y2="104.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 354 94 L 360 104 L 366 94" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="110.0" y="104.0" width="500.0" height="56.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="128.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">PARSE</text>
+<text x="360.0" y="148.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">syntax to parse tree</text>
+<line x1="360.0" y1="166.0" x2="360.0" y2="188.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 354 178 L 360 188 L 366 178" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="110.0" y="188.0" width="500.0" height="56.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="212.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">BIND/ANALYSE</text>
+<text x="360.0" y="232.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">resolve names, types, permissions</text>
+<line x1="360.0" y1="250.0" x2="360.0" y2="272.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 354 262 L 360 272 L 366 262" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="110.0" y="272.0" width="500.0" height="56.0" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="296.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">REWRITE</text>
+<text x="360.0" y="316.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">expand views, apply rules, simplify</text>
+<line x1="360.0" y1="334.0" x2="360.0" y2="356.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 354 346 L 360 356 L 366 346" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="110.0" y="356.0" width="500.0" height="56.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="380.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">PLAN</text>
+<text x="360.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">choose a physical plan (the expensive part)</text>
+<line x1="360.0" y1="418.0" x2="360.0" y2="440.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 354 430 L 360 440 L 366 430" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="110.0" y="440.0" width="500.0" height="56.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="464.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">EXECUTE</text>
+<text x="360.0" y="484.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">run the plan operator by operator</text>
+<line x1="360.0" y1="496.0" x2="360.0" y2="518.0" stroke="#1f2933" stroke-width="2"/>
+<path d="M 354 508 L 360 518 L 366 508" stroke="#1f2933" stroke-width="2" fill="none"/>
+<rect x="260.0" y="518.0" width="200.0" height="36.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" fill-opacity="1"/>
+<text x="360.0" y="541.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">rows</text>
+</svg>

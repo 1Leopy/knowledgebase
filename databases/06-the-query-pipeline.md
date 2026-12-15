@@ -47,16 +47,7 @@ Think of a kitchen ticket. The waiter's scribble is read aloud (parse), the chef
 ## The stages
 <!-- bite: 10f753d2-2619-4ce0-a1ce-fd0a513b854f -->
 
-```text
- SQL text
-    │
-    ▼  PARSE          syntax → parse tree
-    ▼  BIND/ANALYSE   resolve names, types, permissions
-    ▼  REWRITE        expand views, apply rules, simplify
-    ▼  PLAN           choose a physical plan (the expensive part)
-    ▼  EXECUTE        run the plan operator by operator
- rows
-```
+![SQL text passing through five stages in order: parse turns syntax into a parse tree, bind or analyse resolves names, types and permissions, rewrite expands views and simplifies, plan chooses a physical plan, and execute runs the plan operator by operator before rows come back.](images/db-06-five-stages.svg)
 
 ## A compiler you already know
 <!-- bite: baffe81d-0918-4bbf-9064-6f4d2b05f0fd -->
@@ -184,14 +175,7 @@ Prepared statements reuse a plan instead of rebuilding it, which is a gift for t
 
 **The plan is a tree of operators**, each producing rows for its parent.
 
-```text
-        Aggregate
-            │
-        Hash Join
-        ╱       ╲
-  Seq Scan    Index Scan
-  (orders)    (customers)
-```
+![A plan tree with an aggregate operator at the top, a hash join below it, and two scans at the leaves: a sequential scan of orders and an index scan of customers.](images/db-06-plan-tree.svg)
 
 ## Execution models: pull, batch, compile
 <!-- bite: ea0e3818-910f-4961-92f0-44cba9e3b918 -->

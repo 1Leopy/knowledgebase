@@ -68,16 +68,7 @@ Think of a market trader who writes every sale in a bound day-book before handin
 
 **A commit becomes one sequential append plus one fsync.** The actual pages are written lazily, later, in the background.
 
-```text
- TRANSACTION
-     │
-     ├─► modify page in buffer pool (in memory, marked dirty)
-     │
-     └─► append WAL record ──► fsync ──► COMMIT RETURNS ✅
-                                              │
-                    ... minutes later ...     │
-                    CHECKPOINT writes dirty pages to disk
-```
+![A branching diagram of one transaction: it modifies a page in the buffer pool in memory and appends a WAL record, fsyncs the log and returns the commit, then minutes later a checkpoint writes the dirty pages to disk.](images/db-10-transaction-chain.svg)
 
 ## What one log record says
 <!-- bite: c7765cd4-940f-4bbe-8f3f-558f6c995e9d -->
@@ -173,15 +164,7 @@ The first touch of each page after a checkpoint logs the whole page, which insur
 
 **`fsync()` is the system call that makes durability real** — and there are more layers of caching between your write and the platter than people expect.
 
-```text
- application write()
-      ↓
- OS page cache        ← lost on power failure
-      ↓  fsync()
- disk write cache     ← lost on power failure unless flushed
-      ↓
- persistent media     ← actually durable
-```
+![A vertical stack of four layers a write passes through: the application write call, the OS page cache which loses data on power failure, the disk write cache which also loses data unless flushed, and persistent media which is actually durable.](images/db-10-fsync-layers.svg)
 
 ## The ways the layers below fsync can lie
 <!-- bite: 93896f60-63b6-44d6-8a56-fc4c7c8fcbd6 -->
