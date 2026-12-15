@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="720" height="170" role="img">
+<title>A modelled snapshot excludes the insert that lands during the dump</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="26.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">A modelled snapshot excludes the insert that lands during the dump</text>
+<line x1="50.0" y1="95.0" x2="670.0" y2="95.0" stroke="#1f2933" stroke-width="2"/>
+<circle cx="99.6" cy="95.0" r="7" fill="#3b82f6" stroke="#1f2933"/>
+<text x="99.6" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">orders 8</text>
+<text x="99.6" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">snapshot opens</text>
+<circle cx="310.4" cy="95.0" r="7" fill="#dc2626" stroke="#1f2933"/>
+<text x="310.4" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">order 9 inserted</text>
+<text x="310.4" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">live table now 9</text>
+<circle cx="496.4" cy="95.0" r="7" fill="#059669" stroke="#1f2933"/>
+<text x="496.4" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">dump reads</text>
+<text x="496.4" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">still 8 in model</text>
+<circle cx="645.2" cy="95.0" r="7" fill="#059669" stroke="#1f2933"/>
+<text x="645.2" y="77.0" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">dump done</text>
+<text x="645.2" y="133.0" font-size="11.5" fill="#6b7280" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">file complete</text>
+</svg>
