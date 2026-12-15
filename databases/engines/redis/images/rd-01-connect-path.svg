@@ -1,0 +1,35 @@
+<svg role="img" width="294pt" height="246pt"
+ viewBox="0.00 0.00 294.00 246.00" xmlns="http://www.w3.org/2000/svg">
+<title>From docker run to a first answer: four steps</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 228)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-228 276.25,-228 276.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M232.32,-210C232.32,-210 25.93,-210 25.93,-210 19.93,-210 13.92,-204 13.92,-198 13.92,-198 13.92,-186 13.92,-186 13.92,-180 19.92,-174 25.92,-174 25.92,-174 232.32,-174 232.32,-174 238.32,-174 244.32,-180 244.32,-186 244.32,-186 244.32,-198 244.32,-198 244.32,-204 238.32,-210 232.32,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="129.12" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">docker run redis:7</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M246.25,-152C246.25,-152 12,-152 12,-152 6,-152 0,-146 0,-140 0,-140 0,-128 0,-128 0,-122 6,-116 12,-116 12,-116 246.25,-116 246.25,-116 252.25,-116 258.25,-122 258.25,-128 258.25,-128 258.25,-140 258.25,-140 258.25,-146 252.25,-152 246.25,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="129.12" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Container starts and listens on port 6379</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.12,-173.59C129.12,-170.56 129.12,-167.34 129.12,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="132.63,-164.11 129.13,-154.11 125.63,-164.11 132.63,-164.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M232.32,-94C232.32,-94 25.93,-94 25.93,-94 19.93,-94 13.92,-88 13.92,-82 13.92,-82 13.92,-70 13.92,-70 13.92,-64 19.92,-58 25.92,-58 25.92,-58 232.32,-58 232.32,-58 238.32,-58 244.32,-64 244.32,-70 244.32,-70 244.32,-82 244.32,-82 244.32,-88 238.32,-94 232.32,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="129.12" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">redis&#45;cli connects to database 0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.12,-115.59C129.12,-112.56 129.12,-109.34 129.12,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="132.63,-106.11 129.13,-96.11 125.63,-106.11 132.63,-106.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M232.32,-36C232.32,-36 25.93,-36 25.93,-36 19.93,-36 13.92,-30 13.92,-24 13.92,-24 13.92,-12 13.92,-12 13.92,-6 19.92,0 25.92,0 25.92,0 232.32,0 232.32,0 238.32,0 244.32,-6 244.32,-12 244.32,-12 244.32,-24 244.32,-24 244.32,-30 238.32,-36 232.32,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="129.12" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Server answers PING with PONG</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.12,-57.59C129.12,-54.56 129.12,-51.34 129.12,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="132.63,-48.11 129.13,-38.11 125.63,-48.11 132.63,-48.11"/>
+</g>
+</g>
+</svg>
