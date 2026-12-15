@@ -4,7 +4,7 @@ id: 0fbe1e88-2f7a-4f9b-8adf-a3cacefea40a
 
 # Errors and Structured Responses 1: One Shape, in Business Words
 
-Every route now checks its input, but our app says "something went wrong" in several dialects at once. So how should every answer look, good or bad, and how does a service say what went wrong without knowing about HTTP? By throwing a named exception carrying a kind — and letting one advice turn kinds into statuses.
+**A structured response means every answer your API gives, good or bad, has the same predictable shape, so a client can handle all of them with one piece of code.**
 
 ## Before you start
 <!-- bite: afb41f0d-624c-4fce-86bd-524778429305 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structured responses are
 <!-- bite: 4db11ddb-45f2-4895-b0ee-20f452a9d9f0 -->
 
-**A structured response means every answer your API gives, good or bad, has the same predictable shape, so a client can handle all of them with one piece of code.** Error handling is the part of that for bad answers: deciding what each problem is called, which status it gets, what the client is told, and what only you get to see in the logs.
+Every route now checks its input, but our app says "something went wrong" in several dialects at once. So how should every answer look, good or bad, and how does a service say what went wrong without knowing about HTTP? Error handling is the part of that for bad answers: deciding what each problem is called, which status it gets, what the client is told, and what only you get to see in the logs.
 
 This is part 1 of 2. Here we formalise the two shapes Problem already half-wears, and give the services' exceptions a shared kind. In part 2 one request ID rides on every answer, the remaining doors are named, and every success moves into its envelope.
 

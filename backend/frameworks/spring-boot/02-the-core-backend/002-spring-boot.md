@@ -4,7 +4,7 @@ id: 68094549-5371-431b-879c-134b51480bc1
 
 # Spring Boot & Scheduling
 
-In Installing and Setting Up Spring Boot we generated the `mama-put` project and watched its empty app answer 404. So what does Spring Boot actually do for you, and what does it take to make that project answer a request of your own?
+**A first Spring Boot server is a `@SpringBootApplication` class whose `main` starts the framework, plus your handler methods marked `@RestController`: Boot's embedded Tomcat listens, Spring MVC (model-view-controller, Spring's web layer) matches each request to a method, and Jackson, Spring's JSON library, writes whatever the method returns.**
 
 ## Before you start
 <!-- bite: c284a276-2c1e-4dc1-bc79-b0d49781695d -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a first Spring Boot server is
 <!-- bite: 5e503f8f-0354-44eb-9965-54441bd35228 -->
 
-**A first Spring Boot server is a `@SpringBootApplication` class whose `main` starts the framework, plus your handler methods marked `@RestController`: Boot's embedded Tomcat listens, Spring MVC (model-view-controller, Spring's web layer) matches each request to a method, and Jackson, Spring's JSON library, writes whatever the method returns.** You write no server, no socket code and no JSON text. What you write is methods, and annotations that tell Boot which requests they answer.
+In Installing and Setting Up Spring Boot we generated the `mama-put` project and watched its empty app answer 404. So what does Spring Boot actually do for you, and what does it take to make that project answer a request of your own? You write no server, no socket code and no JSON text. What you write is methods, and annotations that tell Boot which requests they answer.
 
 In this lesson we write that first controller in the generated project, follow one request through the layers, meet dependency injection and the layered shape, and then keep the overview sections this slot arrived with — validation in preview, explicit statuses, header handling, interceptors, `@Async`, `@Scheduled` and a retry pattern — each of which gets its own lesson later in the subject. Scheduling is in the title because the sandbox material this lesson was merged from needed it from day one; Mama Put meets it properly in Background Jobs.
 

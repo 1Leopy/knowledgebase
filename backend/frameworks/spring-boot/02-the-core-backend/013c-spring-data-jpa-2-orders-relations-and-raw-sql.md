@@ -4,7 +4,7 @@ id: aebf4252-9de4-47c5-895d-1b03222c41e8
 
 # Optional 013c: Spring Data JPA 2: Orders, Relations and Raw SQL
 
-The menu runs on JPA; orders still run on Data with PostgreSQL 3's transaction. Can JPA carry the last plate? This lesson builds it twice — and counts what the relations cost.
+**The JPA orders repository is the orders repository rewritten on Spring Data JPA, so it takes the last plate safely the way the hand-written transaction did.**
 
 ## Before you start
 <!-- bite: af6b46f9-97b6-4fa4-b95b-e74f8adb83f0 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the JPA orders repository is
 <!-- bite: 076ecf02-e47f-4f35-8e31-1a61b7ada54d -->
 
-The menu repository is already JPA's (013b); orders still run on the hand-written JDBC transaction — the guarded `UPDATE ... RETURNING price_naira`, the price read inside the transaction, the whole careful dance. This lesson swaps that second repository in too, and does it honestly: first the idiomatic JPA way, then the version that keeps the price guarantee word for word. Along the way: relations counted three ways, and who owns migrations from now on.
+The menu runs on JPA; orders still run on Data with PostgreSQL 3's transaction. Can JPA carry the last plate? The hand-written JDBC transaction holds the guarded `UPDATE ... RETURNING price_naira`, the price read inside the transaction, the whole careful dance. This lesson swaps that second repository in too, and does it honestly: first the idiomatic JPA way, then the version that keeps the price guarantee word for word. Along the way: relations counted three ways, and who owns migrations from now on.
 
 ## Where we stopped
 <!-- bite: 55731b94-2275-423a-bb6c-16a515682091 -->

@@ -4,7 +4,7 @@ id: d12ce6c4-1015-4151-9e10-104626a456ec
 
 # Background Jobs and Queues 3: A Scheduler You Can Trust
 
-Part 2's planner names slots in dedupe keys, so a slot is never queued twice. But queued-twice-anyway jobs still exist, workers still die mid-run, and three-day outages still lose days. So how does a daily job run exactly once per day, in Lagos time, and catch up honestly?
+**A trustworthy schedule is a list of named slots, each claimed exactly once in shared storage, computed in the named time zone from one clock, with a written policy for the slots that passed while nobody ran.**
 
 ## Before you start
 <!-- bite: 41881986-e787-4ea9-a3f2-ff1ae796d2e7 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a trustworthy schedule is
 <!-- bite: 7ac92edd-4d97-481c-a725-0581629bd1db -->
 
-**A trustworthy schedule is a list of named slots, each claimed exactly once in shared storage, computed in the named time zone from one clock, with a written policy for the slots that passed while nobody ran.** "It runs at 06:00" is not a schedule; it's a hope with a clock emoji.
+Part 2's planner names slots in dedupe keys, so a slot is never queued twice. But queued-twice-anyway jobs still exist, workers still die mid-run, and three-day outages still lose days. So how does a daily job run exactly once per day, in Lagos time, and catch up honestly? "It runs at 06:00" is not a schedule; it's a hope with a clock emoji.
 
 This is part 3 of 3. We fix the four holes in part 2's planner one at a time, and the machinery built here is exactly what the morning reconciliation of the payments arc will schedule itself with, later.
 

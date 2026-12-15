@@ -4,7 +4,7 @@ id: ccef21c7-18a5-4679-862a-f008e750cecc
 
 # Input Validation 1: Describing Good Input
 
-Our app is wired cleanly inside, but it still believes every word a client sends. So how do we describe what good input looks like, so a program can check it before any service trusts it? With constraint annotations on the input records.
+**Input validation means checking everything a client sends — the body, the path parameters and the query string — before your code uses it, and refusing the request if it is wrong.**
 
 ## Before you start
 <!-- bite: 48931f97-3c41-4f50-89e4-4376278bf439 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What input validation is
 <!-- bite: e4cc11aa-cf14-4cfa-916e-7e80a106608f -->
 
-**Input validation means checking everything a client sends — the body, the path parameters and the query string — before your code uses it, and refusing the request if it is wrong.** Every form that ever told you "please enter a valid email" did a small piece of this. The backend must do it more strictly, because anyone can send a request straight to your API with curl, skipping every form.
+Our app is wired cleanly inside, but it still believes every word a client sends. So how do we describe what good input looks like, so a program can check it before any service trusts it? Every form that ever told you "please enter a valid email" did a small piece of this. The backend must do it more strictly, because anyone can send a request straight to your API with curl, skipping every form.
 
 This is part 1 of 2. Here we write the **descriptions** of good input, as annotations on the records Structuring already created, and try the pieces that run today. In part 2 we switch the checks on in every handler and answer every refusal in our problem shape.
 

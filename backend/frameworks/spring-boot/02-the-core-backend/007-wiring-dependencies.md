@@ -4,7 +4,7 @@ id: 2e241caf-30a0-4d0c-8228-281f914de937
 
 # Wiring Dependencies
 
-In Structuring a Spring Boot App the constructors declared what each class needs, and Spring quietly built the whole graph at startup. So who does that building, and how do you build the same pieces by hand in a test, with a fake? That is wiring dependencies, the Boot way.
+**Wiring dependencies means deciding where each part of your app gets the things it needs, and who puts them together.**
 
 ## Before you start
 <!-- bite: 3fd255d4-d14e-4ac2-9fd6-4c00db1c7873 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What wiring dependencies is
 <!-- bite: 4746865b-b9cf-477a-96bf-7b700caaaaa5 -->
 
-**Wiring dependencies means deciding where each part of your app gets the things it needs, and who puts them together.** The orders service needs the menu service and the orders repository. Somebody has to call `new OrdersService(ordersRepository, menuService)` with real objects. In Express that somebody is a `buildDeps()` function you write yourself. In Flask it is the factory function that creates the app. In Boot it is a system that already exists: the **container** Spring builds from your classes at startup. This lesson makes that sentence precise, because it is also what makes a test with a fake possible.
+In Structuring a Spring Boot App the constructors declared what each class needs, and Spring quietly built the whole graph at startup. So who does that building, and how do you build the same pieces by hand in a test, with a fake? The orders service needs the menu service and the orders repository. Somebody has to call `new OrdersService(ordersRepository, menuService)` with real objects. In Express that somebody is a `buildDeps()` function you write yourself. In Flask it is the factory function that creates the app. In Boot it is a system that already exists: the **container** Spring builds from your classes at startup. This lesson makes that sentence precise, because it is also what makes a test with a fake possible.
 
 ## Where we stopped
 <!-- bite: 221ee6d2-9879-4b53-bd43-c79e7c3de2ef -->

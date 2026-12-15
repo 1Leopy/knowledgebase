@@ -4,7 +4,7 @@ id: 795b7acd-702b-45f9-aa2a-f3406048e350
 
 # Authorization 1: One Policy, Checked at the Door
 
-We know who's calling now. But knowing it's Ada doesn't say what Ada may do. So where do the rules about who may do what live, and how does a route check them?
+**Authorization is deciding what a logged-in person is allowed to do: which routes they may call, and which particular things they may see or change.**
 
 ## Before you start
 <!-- bite: 96d69cd7-a204-4b89-b945-323ec84ae18a -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What authorization is
 <!-- bite: af0090e6-a1cd-48a3-b960-3e46ed105434 -->
 
-**Authorization is deciding what a logged-in person is allowed to do: which routes they may call, and which particular things they may see or change.** Authentication asked "who are you?"; authorization asks "and are *you* allowed to do *this*?". In a shared document, it's the difference between "you're logged in to Google" and "you can view this doc but not edit it".
+We know who's calling now. But knowing it's Ada doesn't say what Ada may do. So where do the rules about who may do what live, and how does a route check them? Authentication asked "who are you?"; authorization asks "and are *you* allowed to do *this*?". In a shared document, it's the difference between "you're logged in to Google" and "you can view this doc but not edit it".
 
 This is part 1 of 2. Here we write the policy and check it at the door of each route. Part 2 checks the particular order, inside the service, and chooses the right refusal.
 

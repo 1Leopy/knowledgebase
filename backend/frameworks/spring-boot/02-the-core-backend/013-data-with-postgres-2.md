@@ -4,7 +4,7 @@ id: c56aeb74-ee7c-4c3c-9062-3d653e635f30
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-In part 1 we built the tables, but the app still reads its lists. So how does a Boot app talk to Postgres, quickly and safely, without any other file noticing the change? Through the pool Boot already configured, behind the same repository interface — switched on with one profile.
+**A repository on Postgres is a class with the same functions the menu repository already promises, but each one runs SQL against PostgreSQL instead of touching a list.**
 
 ## Before you start
 <!-- bite: dfc20149-11b1-4c49-acae-666b6c30bd78 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a repository on Postgres is
 <!-- bite: ff3b6e9e-f401-4cde-b066-90e56d8816d7 -->
 
-A repository on Postgres is the same storekeeper from Structuring a Spring Boot App, with a real storeroom: exactly the functions `MenuRepository` promises (`list`, `findById`, `create`, `replace`, `remove`), but each one runs SQL through a shared pool of connections instead of touching a list. The service above it cannot tell the difference, because the interface never changed — that is the promise Wiring Dependencies made, kept.
+In part 1 we built the tables, but the app still reads its lists. So how does a Boot app talk to Postgres, quickly and safely, without any other file noticing the change? It is the same storekeeper from Structuring a Spring Boot App, with a real storeroom: `list`, `findById`, `create`, `replace` and `remove` all stay, and each one now borrows a connection from a shared pool. The service above it cannot tell the difference, because the interface never changed — that is the promise Wiring Dependencies made, kept.
 
 This is part 2 of 3. We size the pool, give dishes their `portions_left` everywhere, write the menu repository for real, and switch it on. Part 3 writes the orders repository, fixes the last-plate race with a transaction, and makes the same one-profile move for orders.
 

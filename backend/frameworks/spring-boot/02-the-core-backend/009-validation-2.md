@@ -4,7 +4,7 @@ id: f1bc02b6-db29-4d8c-876d-933cc209411f
 
 # Input Validation 2: Checking Every Request
 
-In part 1 we described good input on the records, but no handler asks for the check yet. So how does every route enforce the description in one annotation, and what should the client hear when input fails — in every one of the three ways it can fail?
+**Checking a request means running each piece of it through its description before the handler body does anything else, and refusing the request if any piece fails.**
 
 ## Before you start
 <!-- bite: 19bcbb5e-5228-4130-b173-dcf901c22b6a -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What checking a request means
 <!-- bite: 4f07d97c-62e8-46cc-95d5-ad867d1f3b61 -->
 
-Checking a request means running each piece of it through its description **before** the handler body does anything else, and stopping with a refusal if any piece fails. In Spring the pieces fail at three different moments, and honest handling starts by naming all three:
+In part 1 we described good input on the records, but no handler asks for the check yet. So how does every route enforce the description in one annotation, and what should the client hear when input fails — in every one of the three ways it can fail? In Spring the pieces fail at three different moments, and honest handling starts by naming all three:
 
 1. **Binding fails.** The body is not JSON, or a field's JSON kind cannot become the declared Java type (`"free"` into an `int`). Spring throws `HttpMessageNotReadableException` while preparing arguments, before any handler code — and before the validation advice of Middleware even existed in named form.
 2. **Validation fails.** The body binds, but breaks a constraint (`@NotBlank`, `@Positive`). `@Valid` makes Spring throw `MethodArgumentNotValidException`, carrying every broken rule at once.

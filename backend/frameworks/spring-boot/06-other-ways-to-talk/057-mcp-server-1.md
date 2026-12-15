@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What MCP is
 <!-- bite: 39c9752d-cd37-43e6-b431-f31280d3071b -->
 
-**MCP, the Model Context Protocol, is an open standard for letting AI assistants use outside systems. A program that speaks it, an MCP server, tells the assistant “here are the things I can do (tools), here is the information I can show (resources), and here are some ready-made requests (prompts)”, and then answers when the assistant calls them.** One MCP server works with any assistant that speaks MCP. Build it once, and Mama Put can be used from any host that supports the standard. Tools and their errors come first; a resource, a prompt and the serving transport follow in the next lesson.
+One MCP server works with any assistant that speaks MCP. Build it once, and Mama Put can be used from any host that supports the standard. Tools and their errors come first; a resource, a prompt and the serving transport follow in the next lesson.
 
 ## Think of it like this
 <!-- bite: a4f0a3b2-a2bf-47bb-bbe3-1094ca2c9a47 -->

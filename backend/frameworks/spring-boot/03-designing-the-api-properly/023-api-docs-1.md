@@ -4,7 +4,7 @@ id: adcfe5f2-4e0f-409e-8c23-c431e58715c6
 
 # API Docs with OpenAPI 1: Schemas That Describe Themselves
 
-The phone team keeps asking on WhatsApp what v2 looks like. Every answer already exists, in our controllers and records. So how do we turn those records into documentation that can never fall out of date?
+**API documentation tells the people who use your API what it can do: every route, what to send, what comes back, and what each error means.**
 
 ## Before you start
 <!-- bite: 23bee509-aeaf-46f6-ba9a-722eb0c67309 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What API docs and OpenAPI are
 <!-- bite: 2a3979d8-39f7-4a75-9b61-270a54e4d598 -->
 
-**API documentation tells the people who use your API what it can do: every route, what to send, what comes back, and what each error means. OpenAPI is the standard file format for that description, so tools can read it too: they can draw a docs website, let you try requests in the browser, and even write client code for you.** If you have ever used a "Try it out" button on a developer website, or seen a page with every endpoint listed in green and blue boxes, that was almost certainly drawn from an OpenAPI file.
+The phone team keeps asking on WhatsApp what v2 looks like. Every answer already exists, in our controllers and records. So how do we turn those records into documentation that can never fall out of date? OpenAPI is the standard file format for that description, so tools can read it too: they can draw a docs website, let you try requests in the browser, and even write client code for you. If you have ever used a "Try it out" button on a developer website, or seen a page with every endpoint listed in green and blue boxes, that was almost certainly drawn from an OpenAPI file.
 
 This is part 1 of 2. Here the records learn to describe themselves and springdoc prints the document from the controllers. Part 2 serves it properly for both versions, counts its operations against a pin of 30, and keeps it honest in the repo.
 

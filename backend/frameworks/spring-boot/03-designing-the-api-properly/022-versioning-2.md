@@ -4,7 +4,7 @@ id: 0c182c17-3fb4-45b7-b7bf-b69d17d623b7
 
 # Versioning 2: Running Two Versions and Retiring One
 
-In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one Spring Boot app, and how do you switch v1 off without stranding anyone?
+**Running two versions means serving old and new clients correctly at the same time, from one controller per version built over the same services.**
 
 ## Before you start
 <!-- bite: de7f433c-86f2-45c2-87f4-9cc63aeb8b32 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running two versions means
 <!-- bite: 9e4e5b1a-2ac3-469b-9890-8ce937093acb -->
 
-Running two versions means mounting one controller per version (`/v1`, `/v2`) built over the same services, each with its own presenter and input record, so old and new clients are both served correctly at the same time.
+In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one Spring Boot app, and how do you switch v1 off without stranding anyone? Each version is mounted at its own path (`/v1`, `/v2`) with its own presenter and input record.
 
 This is part 2 of 2. We build the controllers, try the header way, then retire v1 with a date everyone can see.
 

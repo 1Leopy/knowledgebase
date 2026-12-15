@@ -4,7 +4,7 @@ id: 5d71694d-1a10-4829-81de-e7122abf5172
 
 # Authorization 2: Whose Order Is It?
 
-The policy checks roles at the door. But Ada and Bayo are both customers, and Ada still can read order 7, which is Bayo's. So where does "is this order *yours*?" get checked, and what should Ada hear when it isn't?
+**An ownership check decides by the thing itself, not just the role: a customer may read an order only if it's theirs.**
 
 ## Before you start
 <!-- bite: a3cc8111-decb-48d9-899c-aca8633820a9 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an ownership check is
 <!-- bite: b742e36d-6310-4652-a7b2-ad562a56cf31 -->
 
-An ownership check decides by the thing itself, not just the role: "a customer may read an order *if it's theirs*". It needs the loaded order, so it can't happen before the order is fetched.
+The policy checks roles at the door. But Ada and Bayo are both customers, and Ada still can read order 7, which is Bayo's. So where does "is this order *yours*?" get checked, and what should Ada hear when it isn't? It needs the loaded order, so it can't happen before the order is fetched.
 
 This is part 2 of 2. We move the check into the services, scope lists in the database, pick the right refusal, and handle role changes and what each role sees.
 

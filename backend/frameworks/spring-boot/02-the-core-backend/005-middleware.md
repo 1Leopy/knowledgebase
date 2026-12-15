@@ -4,7 +4,7 @@ id: 8d04a11a-c38a-498f-be63-63228474d347
 
 # Middleware
 
-Our routes work, but some jobs don't belong to any one route: logging every request, "find this dish or 404", soon "is this person kitchen staff?". So where does work that runs around many routes go? In Spring it has three homes with different scopes: a servlet filter wrapped around the whole dispatch, interceptors wrapped around the handler method, and a `@ControllerAdvice` wrapped around every failure.
+**Middleware is code that wraps your app: some of it runs before your handlers, some after, and the response passes back through on its way out.**
 
 ## Before you start
 <!-- bite: c8c5d65c-66d2-4459-abd7-c2e3e6b3df73 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: 249f3b4f-ab25-46b9-ad3c-545c029b06ad -->
 
-**Middleware is code that wraps your app: some of it runs before your handlers, some after, and the response passes back through on its way out.** Spring deliberately has Express's one `next()` chain split into typed layers. A **filter** is a servlet-level wrapper: it sees the request before Spring MVC (model-view-controller) even looks for a handler, and it decides with one line — `chain.doFilter(...)` — whether the request continues inward. An **interceptor** lives inside MVC: it wraps one handler method, with a before (`preHandle`), an after-success (`postHandle`) and an always-on-the-way-out (`afterCompletion`) moment. A **`@ControllerAdvice`** wraps the failures: when a handler throws, the advice turns the exception into your response shape in one place. Knowing which home a job belongs in is most of this lesson.
+Our routes work, but some jobs don't belong to any one route: logging every request, "find this dish or 404", soon "is this person kitchen staff?". So where does work that runs around many routes go? Spring deliberately has Express's one `next()` chain split into typed layers. A **filter** is a servlet-level wrapper: it sees the request before Spring MVC (model-view-controller) even looks for a handler, and it decides with one line — `chain.doFilter(...)` — whether the request continues inward. An **interceptor** lives inside MVC: it wraps one handler method, with a before (`preHandle`), an after-success (`postHandle`) and an always-on-the-way-out (`afterCompletion`) moment. A **`@ControllerAdvice`** wraps the failures: when a handler throws, the advice turns the exception into your response shape in one place. Knowing which home a job belongs in is most of this lesson.
 
 In this lesson we write the logging filter, see why order is behaviour at each layer, turn the repeated find-or-404 into one exception, guard the write routes with an interceptor, and shape both kinds of 404 as problem details.
 

@@ -4,7 +4,7 @@ id: 67553e25-0e46-4163-a38b-373b9be87b44
 
 # Idempotency 2: Replays, Races and a Database Backstop
 
-The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved?
+**The idempotency filter sits in front of `POST /orders` and decides, for every request with a key, whether to do the work or answer from memory.**
 
 ## Before you start
 <!-- bite: 5d7ef500-3328-4314-99b5-3ac776b59072 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the filter decides
 <!-- bite: 77f754ed-35d7-4a47-ad60-7725d043667a -->
 
-The idempotency filter sits in front of `POST /orders`, outside MVC. For every scoped request with a key, it decides between doing the work and answering from memory, using the key's state and the request's fingerprint.
+The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved? It runs outside MVC and decides using the key's state and the request's fingerprint.
 
 This is part 2 of 2. We write the filter, add the database backstop, try every case with `curl`, and finish with the client's half of the deal.
 

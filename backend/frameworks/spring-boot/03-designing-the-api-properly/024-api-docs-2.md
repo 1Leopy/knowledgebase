@@ -4,7 +4,7 @@ id: b010a9e7-2153-4d05-a031-cf44295a09e1
 
 # API Docs with OpenAPI 2: Building, Serving and Checking the Document
 
-In part 1 the records learnt to describe themselves and springdoc printed the document. So how do we serve it for both versions, and make sure it never drifts from the code?
+**An OpenAPI document is one JSON object that describes an API: some information about it, its paths and operations, and the shared components they refer to.**
 
 ## Before you start
 <!-- bite: 944840e3-9d0d-425c-854d-abb6f6d3bcf1 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What an OpenAPI document holds
 <!-- bite: 87e83a34-81f3-418b-9a12-23b08302e7a9 -->
 
-An OpenAPI document is one JSON object: some information about the API, a list of **paths** (each with its operations, parameters, bodies and responses), and **components** that are written once and referred to everywhere.
+In part 1 the records learnt to describe themselves and springdoc printed the document. So how do we serve it for both versions, and make sure it never drifts from the code? Each of the **paths** lists its operations, parameters, bodies and responses; the **components** are written once and referred to everywhere.
 
 This is part 2 of 2. We count the operations before anyone pins them, mark v1 deprecated inside the document, save the document to the repo, and add the test that keeps it true.
 

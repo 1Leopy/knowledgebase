@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What elicitation is
 <!-- bite: 63977cfd-dba4-4ac4-a262-073e525cc673 -->
 
-**Elicitation is an MCP feature where the server asks the person a question through the host's own interface, a dialog the person answers directly, so the model cannot answer it for them.** A quote the person sees, a confirmation outside the model, and payment that never leaves the person's hands are the three locks built here, in that order — because hosts differ in which dialogs they can show, and no single lock is trusted alone.
+A quote the person sees, a confirmation outside the model, and payment that never leaves the person's hands are the three locks built here, in that order — because hosts differ in which dialogs they can show, and no single lock is trusted alone.
 
 ## Think of it like this
 <!-- bite: 8f425eb5-3005-4acb-80d3-5a58e0017a43 -->

@@ -4,7 +4,7 @@ id: 39a57ff2-16e3-483b-afed-cca8e6909263
 
 # Optional 013e: jOOQ 2: Orders, Joins and Raw SQL
 
-The menu is jOOQ's; orders still run on Data with PostgreSQL 3's transaction. Can the DSL carry the last plate? This lesson swaps orders in — and puts the two pairs' counted shapes side by side.
+**The jOOQ orders repository is the orders repository rewritten in jOOQ's DSL, keeping the guarded update and its price guarantee.**
 
 ## Before you start
 <!-- bite: a0ae8b0b-3300-428c-af7b-36385a756cfe -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the jOOQ orders repository is
 <!-- bite: 34c00ca9-be5a-4419-8a4e-c3dc3650ef04 -->
 
-The menu repository is already jOOQ's (013d); orders still run on the JDBC transaction. This lesson swaps that second repository in — and jOOQ's DSL can say Data with PostgreSQL 3's guarded update almost word for word, price guarantee included, because the DSL's surface *is* SQL. Then the two things every detour must answer: what a real join looks like (the kitchen screen, one typed statement), and where the raw door is, for everything the DSL cannot say.
+The menu is jOOQ's; orders still run on Data with PostgreSQL 3's transaction. Can the DSL carry the last plate? jOOQ's DSL can say Data with PostgreSQL 3's guarded update almost word for word, price guarantee included, because the DSL's surface *is* SQL. Then the two things every detour must answer: what a real join looks like (the kitchen screen, one typed statement), and where the raw door is, for everything the DSL cannot say.
 
 ## Where we stopped
 <!-- bite: 15995847-eea0-4d37-9911-638830950661 -->

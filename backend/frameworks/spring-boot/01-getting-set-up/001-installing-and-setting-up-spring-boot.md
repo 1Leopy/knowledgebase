@@ -4,7 +4,7 @@ id: 56c51dbc-aab3-418f-a579-87a7d190a20f
 
 # Installing and Setting Up Spring Boot
 
-Every lesson in this subject adds to one app, the Mama Put API, written in Java. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route?
+**Spring Boot is the Java framework most companies use to build web servers and APIs: it starts an embedded web server for you, wires your classes together, and turns Java objects into JSON (JavaScript object notation).**
 
 ## Before you start
 <!-- bite: c5dacad6-86ca-47fb-8c6e-38483a1ea70b -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Spring Boot is
 <!-- bite: 2eb70c32-76ed-4c7f-9bbc-6ffcd1eeceed -->
 
-**Spring Boot is the Java framework most companies use to build web servers and APIs: it starts an embedded web server for you, wires your classes together, and turns Java objects into JSON (JavaScript object notation).** It sits on the older Spring Framework and adds the defaults: instead of writing server code, dependency wiring and configuration file by file, you declare what you need (here, the Spring Web starter) and Boot assembles and starts it.
+Every lesson in this subject adds to one app, the Mama Put API, written in Java. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route? It sits on the older Spring Framework and adds the defaults: instead of writing server code, dependency wiring and configuration file by file, you declare what you need (here, the Spring Web starter) and Boot assembles and starts it.
 
 Unlike a language library you import freely, the web server is part of what Initializr generates for us, so this lesson is mostly the toolchain and the generated project. The first route comes in [[backend/frameworks/spring-boot/02-the-core-backend/002-spring-boot|Spring Boot & Scheduling]], the next lesson.
 

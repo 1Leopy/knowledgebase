@@ -4,7 +4,7 @@ id: c42edd4b-abb8-41cf-b135-8a25b9f2f7ae
 
 # Real-time Updates 2: Logins, Many Servers and Customers
 
-The kitchen stream works on one server for a client that can send a header. But the browser can't send our login header, and with two servers the payment can land on one while the screen listens on the other. So how do events reach every screen, safely?
+**Publish/subscribe (pub/sub) is a way of sending messages where the sender publishes to a named channel and every subscriber to that channel gets a copy, without the sender knowing who's listening.**
 
 ## Before you start
 <!-- bite: f97bf861-002a-4637-b670-18c8ae60f385 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What pub/sub is
 <!-- bite: 8c1055f7-1a2f-4e20-8a33-9634485410e5 -->
 
-Publish/subscribe is a way of sending messages where the sender publishes to a named channel and every subscriber to that channel gets a copy, without the sender knowing who's listening. Redis has it built in, and Spring Data Redis wraps it in `RedisMessageListenerContainer` — the container being this subject's spelling of the sibling subjects' hand-managed subscribe connection.
+The kitchen stream works on one server for a client that can send a header. But the browser can't send our login header, and with two servers the payment can land on one while the screen listens on the other. So how do events reach every screen, safely? Redis has it built in, and Spring Data Redis wraps it in `RedisMessageListenerContainer` — the container being this subject's spelling of the sibling subjects' hand-managed subscribe connection.
 
 This is part 2 of 2. We add one-use stream tickets, move the events onto Redis pub/sub, add a customer stream, and test it all.
 

@@ -4,7 +4,7 @@ id: e744209a-84d6-43d8-9770-6a76a621c67c
 
 # Indexes and Query Plans 2: Live Tables, Unused Indexes and Search
 
-Part 1 found the index the kitchen needs, and tried it inside a rolled-back transaction. Now it has to go on the real orders table, at lunchtime, with orders arriving every few seconds. So how do you add an index without making every new order wait?
+**Changing a live table means changing its structure (adding an index, a column, a constraint) while the app keeps reading and writing it.**
 
 ## Before you start
 <!-- bite: 00496430-7101-436d-92aa-fb352fb2c834 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What changing a live table means
 <!-- bite: 39f1e66b-1118-426d-9cdc-56ef00258bc6 -->
 
-**Changing a live table means changing its structure (adding an index, a column, a constraint) while the app keeps reading and writing it. Most such changes take a lock on the table, and while a change holds a lock, every query that needs a conflicting lock waits in line behind it.** On your laptop that is a pause you do not notice. On a busy table it is every customer's order hanging until the change finishes.
+Part 1 found the index the kitchen needs, and tried it inside a rolled-back transaction. Now it has to go on the real orders table, at lunchtime, with orders arriving every few seconds. So how do you add an index without making every new order wait? Most such changes take a lock on the table, and while a change holds a lock, every query that needs a conflicting lock waits in line behind it. On your laptop that is a pause you do not notice. On a busy table it is every customer's order hanging until the change finishes.
 
 This is part 2 of 2. We measure the plain build against the concurrent build, decide how `orders_created_id_idx` ships through Flyway, count every index's earnings, and decide about search.
 

@@ -4,7 +4,7 @@ id: f5cca3d9-5f49-46dc-81b3-8959c3106fa5
 
 # Background Jobs and Queues 2: Using Jobs Safely
 
-The queue and worker run. So how do jobs get scheduled for later, what happens to work lost between two writes, how do workers stop politely, and how do we know the queues are healthy?
+**Using a job safely means every producer enqueues at its honest moment under a dedupe key, every delayed or lost piece of work is still findable in Postgres, and every worker can be stopped without losing the job in its hands.**
 
 ## Before you start
 <!-- bite: 0dfc86f0-20de-402f-a0f2-47f78410b53c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What using a job safely means
 <!-- bite: c26c1d22-8f7a-47ed-ae05-fa66a0cebaf6 -->
 
-**Using a job safely means every producer enqueues at its honest moment under a dedupe key, every delayed or lost piece of work is still findable in Postgres, and every worker can be stopped without losing the job in its hands.** The queue mechanics from part 1 are the easy half; this lesson is the discipline around them.
+The queue and worker run. So how do jobs get scheduled for later, what happens to work lost between two writes, how do workers stop politely, and how do we know the queues are healthy? The queue mechanics from part 1 are the easy half; this lesson is the discipline around them.
 
 This is part 2 of 3. Part 3 makes the daily timetable trustworthy.
 

@@ -4,7 +4,7 @@ id: 647fb410-184b-4312-bf99-54f4d3cc5a8f
 
 # Idempotency 1: Keys and the Store
 
-Ada taps "Place order" in a tunnel. The order is made, the answer is lost, and her app tries again. So how can the server tell "Ada wants two orders" from "Ada's phone asked twice"?
+**An operation is idempotent when doing it twice has the same effect as doing it once.**
 
 ## Before you start
 <!-- bite: 9f9fc1cb-a89b-4cc5-9b47-32c20f94a9cb -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What idempotency is
 <!-- bite: 0ac2b4a3-23f3-4309-bb33-de226766f447 -->
 
-**An operation is idempotent when doing it twice has the same effect as doing it once. Making an API request idempotent means that if a client sends the same request again, because it never got the answer, nothing happens twice: no second order, no second payment.** You've seen the opposite. A slow website, a "Pay" button pressed twice, and two charges on your card. Somewhere, a backend wasn't idempotent.
+Ada taps "Place order" in a tunnel. The order is made, the answer is lost, and her app tries again. So how can the server tell "Ada wants two orders" from "Ada's phone asked twice"? Making an API request idempotent means that if a client sends the same request again, because it never got the answer, nothing happens twice: no second order, no second payment. You've seen the opposite. A slow website, a "Pay" button pressed twice, and two charges on your card. Somewhere, a backend wasn't idempotent.
 
 This is part 1 of 2. Here we see which methods need help, plan the key, and build the store. Part 2 writes the filter that uses it, and the database constraint that backs it up.
 

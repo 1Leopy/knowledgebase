@@ -4,7 +4,7 @@ id: 18329fc8-dfb3-451f-bbf8-0bc81b21fc06
 
 # Optional 013d: jOOQ 1: The Menu Repository
 
-Optional 013a chose the second pair: jOOQ, SQL you write yourself, checked by the compiler against classes generated from the schema Flyway already owns. What does that look like inside Mama Put? This lesson builds it.
+**A menu repository on jOOQ is the menu repository rewritten with jOOQ, a typed SQL builder whose tables and columns are classes generated from the live schema.**
 
 ## Before you start
 <!-- bite: 68577a26-172e-4417-af20-82003a6bd1de -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a menu repository on jOOQ is
 <!-- bite: e0201811-33e7-4336-92d8-fc49d59ba364 -->
 
-jOOQ is a typed SQL builder for Java: you write queries in a fluent DSL that looks like SQL (`select(...).from(DISHES).where(...)`), and the library renders and runs them through JDBC. The classes you query against — `DISHES`, `ORDERS`, their column constants — are **generated from the live schema** by jOOQ's code generator. So the checking Optional 013a promised has a precise meaning here: rename `price_naira` in the schema, regenerate, and every query naming the old column fails to compile, listing its own locations. Nothing about the queries becomes automatic — no lazy loading exists, no unit of work tracks your entities, because there are no entities. There are records only where you fetch into them.
+Optional 013a chose the second pair: jOOQ, SQL you write yourself, checked by the compiler against classes generated from the schema Flyway already owns. What does that look like inside Mama Put? With jOOQ you write queries in a fluent DSL that looks like SQL (`select(...).from(DISHES).where(...)`), and the library renders and runs them through JDBC. The classes you query against — `DISHES`, `ORDERS`, their column constants — are **generated from the live schema** by jOOQ's code generator. So the checking Optional 013a promised has a precise meaning here: rename `price_naira` in the schema, regenerate, and every query naming the old column fails to compile, listing its own locations. Nothing about the queries becomes automatic — no lazy loading exists, no unit of work tracks your entities, because there are no entities. There are records only where you fetch into them.
 
 ## Where we stopped
 <!-- bite: 5e23d7e7-34cb-41f5-86c8-60ee2a594cd0 -->

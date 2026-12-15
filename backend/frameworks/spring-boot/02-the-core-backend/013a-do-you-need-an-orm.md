@@ -4,7 +4,7 @@ id: 034cc94e-00c5-4029-ba8d-47dfac523d68
 
 # Optional 013a: Do You Need an ORM?
 
-You now have repositories that write their own SQL by hand, behind interfaces. But why not let a library write it for you? Meet the ORM — and choosing one on purpose, in Spring idiom.
+**An ORM (object–relational mapper) is a library that turns database rows into objects in your language and back, and writes the SQL for you.**
 
 ## Before you start
 <!-- bite: 510c685c-ea37-4c06-a8c0-c1134bf4f8ed -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an ORM is
 <!-- bite: 912caedb-f92a-4d85-ae9b-ef12682d4d36 -->
 
-An **ORM** (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = :id` and mapping the row yourself, you ask for a dish object and the library builds the query, runs it and hands you the object. In Boot the two serious shapes are **Spring Data JPA** (Jakarta Persistence API, implemented by Hibernate: entities, derived queries, a persistence context) and **jOOQ**, which is not quite an ORM at all — a typed SQL builder generated from your schema, where you still write every query. That difference is the detour.
+You now have repositories that write their own SQL by hand, behind interfaces. But why not let a library write it for you? Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = :id` and mapping the row yourself, you ask for a dish object and the library builds the query, runs it and hands you the object. In Boot the two serious shapes are **Spring Data JPA** (Jakarta Persistence API, implemented by Hibernate: entities, derived queries, a persistence context) and **jOOQ**, which is not quite an ORM at all — a typed SQL builder generated from your schema, where you still write every query. That difference is the detour.
 
 Think of it like washing plates. Right now Mama Put washes every plate by hand: that is Spring JDBC, and you have seen every corner of every plate. A query builder hands you a better sponge but you still wash. An ORM is a dishwasher: you load it, press start, and clean plates come out — but you do not see inside while it runs, and anything awkward (the guarded update, a careful join) may need hand-washing anyway. **Where the picture stops working:** a dishwasher either cleans a plate or it does not, but an ORM sending the *wrong* queries still returns correct-looking results while quietly doing 51 trips to the database. In sync Spring that failure is sometimes an exception and sometimes merely slow — which is exactly why it needs counting, below.
 

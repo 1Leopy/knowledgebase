@@ -4,7 +4,7 @@ id: 5754f8f5-8550-40d2-941d-46c2a45df220
 
 # Payments and Webhooks 2: Receiving Paystack's Webhook
 
-Ada has paid on Paystack's page. So how does our server find out, how does it know the message really came from Paystack, and what if the message arrives three times?
+**Receiving a webhook means exposing one route that another system calls when something happens on its side, verifying that the call really is from them, doing the work exactly once, and answering 200 fast enough that they stop retrying.**
 
 ## Before you start
 <!-- bite: 1277c1be-063f-42ed-b506-b9f840f46853 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What receiving a webhook means
 <!-- bite: ea52d6f8-1e39-4311-b99c-dee61d840aaf -->
 
-**Receiving a webhook means exposing one route that another system calls when something happens on its side, verifying that the call really is from them, doing the work exactly once, and answering 200 fast enough that they stop retrying.** Payments are the first place you meet this, because the money moved somewhere you cannot see.
+Ada has paid on Paystack's page. So how does our server find out, how does it know the message really came from Paystack, and what if the message arrives three times? Payments are the first place you meet this, because the money moved somewhere you cannot see.
 
 This is part 2 of 3. We receive Paystack's `charge.success`, check it, settle once, and add the verify-call backup. Part 3 sends our own webhooks out.
 

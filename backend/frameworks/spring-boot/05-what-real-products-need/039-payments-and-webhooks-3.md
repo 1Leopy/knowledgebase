@@ -4,7 +4,7 @@ id: 6690faf8-561a-4690-8787-a7e7aef535ad
 
 # Payments and Webhooks 3: Sending Our Own Webhooks
 
-Paystack tells us when Ada pays. Now we have news of our own: order 42 is ready for pickup. So how do we tell Okada Riders in a way they can trust, and what if their server is down?
+**Sending a webhook means writing the event down first, then delivering it from a background loop that signs it, retries it with growing waits, and only marks it done when the receiver answers 2xx.**
 
 ## Before you start
 <!-- bite: fb20d659-fc3d-4398-981e-6ad9840b9919 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What sending a webhook means
 <!-- bite: fea02d9f-9499-47b9-aa25-4a2ead9392f1 -->
 
-**Sending a webhook means writing the event down first, then delivering it from a background loop that signs it, retries it with growing waits, and only marks it done when the receiver answers 2xx.** The receiver is another company's server; it will sometimes be down, slow, or gone. At-least-once delivery with an event id they can dedupe on is the whole contract.
+Paystack tells us when Ada pays. Now we have news of our own: order 42 is ready for pickup. So how do we tell Okada Riders in a way they can trust, and what if their server is down? The receiver is another company's server; it will sometimes be down, slow, or gone. At-least-once delivery with an event id they can dedupe on is the whole contract.
 
 This is part 3 of 3. We enqueue on `order.ready`, build the sender, claim work so two copies can't double-send, and test it with fakes. The jobs lessons that follow generalise this delivery into the app's job system — and here is the ordering, pinned now so it cannot drift later: **the delivery row owns attempts and backoff permanently; the general worker will own only the wakeup.** One retry owner per delivery, never two competing counters. Here the delivery gets its own loop so the mechanics are visible first.
 

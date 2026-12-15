@@ -4,7 +4,7 @@ id: 06d828a5-52c0-4354-bfa6-3d0e225dcccb
 
 # Web Frameworks
 
-Our first controller answers on embedded Tomcat without you ever choosing a server. But Boot can run two very different web stacks, and other Java frameworks make the same choice other ways. So which stack is Mama Put actually on, what did that choice cost, and when would the neighbours win?
+**The web-framework choice in Spring is mostly one decision — blocking thread-per-request (Spring MVC) or non-blocking event loop (Spring WebFlux) — and Boot makes it from the starter on your classpath.**
 
 ## Before you start
 <!-- bite: 895c2d23-140f-4789-9032-2a6bf769bf50 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the choice actually is
 <!-- bite: 202ee497-e74a-4177-bd75-9772e6c273d0 -->
 
-**The web-framework choice in Spring is mostly one decision — blocking thread-per-request (Spring MVC) or non-blocking event loop (Spring WebFlux) — and Boot makes it from the starter on your classpath.** With `spring-boot-starter-web`, Boot starts an embedded Tomcat and the DispatcherServlet from the previous lesson runs: every request gets a thread, your method blocks freely on the database, and the thread is busy until the answer is written. With `spring-boot-starter-webflux` instead, Boot starts a Netty server (a non-blocking network library) and your handlers run on a small set of event-loop threads that must never block, so the database driver itself must be non-blocking too.
+Our first controller answers on embedded Tomcat without you ever choosing a server. But Boot can run two very different web stacks, and other Java frameworks make the same choice other ways. So which stack is Mama Put actually on, what did that choice cost, and when would the neighbours win? With `spring-boot-starter-web`, Boot starts an embedded Tomcat and the DispatcherServlet from the previous lesson runs: every request gets a thread, your method blocks freely on the database, and the thread is busy until the answer is written. With `spring-boot-starter-webflux` instead, Boot starts a Netty server (a non-blocking network library) and your handlers run on a small set of event-loop threads that must never block, so the database driver itself must be non-blocking too.
 
 This subject builds on **Spring MVC**, decided aloud here: Mama Put's data layer will be blocking JDBC (Java database connectivity, the standard Java database application programming interface (API)) and JPA (Java persistence API, the standard Java object-to-table mapping) on ordinary threads, which is the combination MVC was designed for, and thread-per-request code is the easier model to learn tracing, testing and debugging in. WebFlux is named, compared, and left installed-never — the same posture the Flask subject takes toward async views.
 

@@ -4,7 +4,7 @@ id: edbe9a5b-71cb-4f53-9dda-d40b0332323c
 
 # Routing
 
-Our first controller answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does Spring MVC (model-view-controller) decide which method answers which request, and where does each piece of the request land? That's routing.
+**Routing is how your app decides which method should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/2`).**
 
 ## Before you start
 <!-- bite: c735c497-a519-41d4-b6a6-5f1052fd6007 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: b519ac5a-831d-466e-9865-1069652ad65a -->
 
-**Routing is how your app decides which method should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/2`).** You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/2` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
+Our first controller answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does Spring MVC (model-view-controller) decide which method answers which request, and where does each piece of the request land? You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/2` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
 
 In this lesson the menu gets all five jobs a resource needs, reads data from the three places a request carries it (path, query string and body), answers with the right status, and groups them on one controller class. One honest difference from the Flask subject to watch for: Spring converts what it can from your method signature. A `@PathVariable long dishId` receives a parsed number — or a 400 if the text isn't one. A `@RequestParam Boolean available` receives `true`, the boolean. The query string's `?available=maybe`, silently misread as false in Flask, is a conversion error here. What Spring still does not check is the *sense* of a body — that remains yours, and [[backend/frameworks/spring-boot/02-the-core-backend/008-validation-1|Input Validation 1]] does it properly.
 

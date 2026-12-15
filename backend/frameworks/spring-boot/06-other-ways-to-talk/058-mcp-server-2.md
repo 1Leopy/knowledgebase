@@ -4,7 +4,7 @@ id: 7e7ac0e0-02be-46ae-85bb-1ce0ab4dd0ac
 
 # Building an MCP Server 2: Resources, Prompts and Streamable HTTP
 
-**Streamable HTTP is MCP's transport for servers on the web: the client POSTs each JSON-RPC message to one URL and the server answers in the response, optionally as a stream, and a stateless server keeps no session between those POSTs.**
+**Streamable HTTP is MCP's transport for servers on the web: the client POSTs each JSON-RPC message to one URL, and the server answers in the response, optionally as a stream of events.**
 
 ## Before you start
 <!-- bite: 4ae0979a-64f9-4f1c-a317-8416f34aa7a9 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Streamable HTTP is
 <!-- bite: d74fcc92-a7d8-4be0-840a-6fccfeb2bc45 -->
 
-**Streamable HTTP is MCP's transport for servers on the web: the client POSTs each JSON-RPC message to one URL, and the server answers in the response, optionally as a stream of events. A server that keeps no sessions can answer each POST on its own, so any copy of the app can answer any request.** Tools are joined by a resource the person attaches and a prompt the person picks, and the endpoint is then tried the way real assistants use it.
+A server that keeps no sessions can answer each POST on its own, so any copy of the app can answer any request. Tools are joined by a resource the person attaches and a prompt the person picks, and the endpoint is then tried the way real assistants use it.
 
 ## Think of it like this
 <!-- bite: f58e9962-1a5b-4dab-8a3f-c687069345ea -->

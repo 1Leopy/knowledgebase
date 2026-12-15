@@ -4,7 +4,7 @@ id: 2d870008-8544-428f-8966-400a08e8c293
 
 # Optional 013b: Spring Data JPA 1: The Menu Repository
 
-Optional 013a put Spring Data JPA at the far end of the spectrum. What does that look like inside Mama Put? This lesson builds it.
+**Spring Data JPA is Spring's ORM layer: you write entity classes mapped to tables and declare repository interfaces, and Spring Data and Hibernate write the SQL.**
 
 ## Before you start
 <!-- bite: e5a9b7f1-a9c8-439e-adf1-bdb5bb993e92 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Spring Data JPA is, in this lesson
 <!-- bite: d6b4e27d-4af7-4feb-87f4-f6f612205fa4 -->
 
-Spring Data JPA has three moving parts you will touch: **entities** (classes you write, mapped to tables), **Spring Data repositories** (interfaces you declare, implementations Spring Data builds at startup), and **Hibernate** underneath (the JPA implementation that writes the SQL, owns the persistence context, and flushes changes at transaction boundaries). Our tables already exist, created by Flyway. So in this detour the entities are a *description* of `V001`, Hibernate runs with `ddl-auto=validate` — it checks the description against the real tables at startup and refuses to start if they disagree, and it never creates or alters a table — and Flyway stays the schema's owner. That check is this subject's version of the sibling subjects' "models checked against migrations": drift fails loudly at startup, in either direction.
+Optional 013a put Spring Data JPA at the far end of the spectrum. What does that look like inside Mama Put? There are three moving parts you will touch: **entities** (classes you write, mapped to tables), **Spring Data repositories** (interfaces you declare, implementations Spring Data builds at startup), and **Hibernate** underneath (the JPA implementation that writes the SQL, owns the persistence context, and flushes changes at transaction boundaries). Our tables already exist, created by Flyway. So in this detour the entities are a *description* of `V001`, Hibernate runs with `ddl-auto=validate` — it checks the description against the real tables at startup and refuses to start if they disagree, and it never creates or alters a table — and Flyway stays the schema's owner. That check is this subject's version of the sibling subjects' "models checked against migrations": drift fails loudly at startup, in either direction.
 
 ## Where we stopped
 <!-- bite: 1cb7fc3b-8f02-4701-be07-de2d69282a21 -->

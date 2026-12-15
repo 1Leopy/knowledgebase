@@ -4,7 +4,7 @@ id: ef369475-1fd6-4f88-a4c0-d91a2b5fe000
 
 # Transactions and Isolation 2: Write Skew, Serializable and Deadlocks
 
-Mama's kitchen can only have 30 plates waiting at once. Checking "is there room?" means adding up many orders — and the order that would break the rule does not exist yet. So what do you lock, when there is nothing to lock?
+**Write skew is when two transactions read the same rows, each decides from what it read that its own change is allowed, and each writes something different.**
 
 ## Before you start
 <!-- bite: cd2563bd-ebda-4598-82a8-b3c5ec68eb05 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What write skew is
 <!-- bite: a4e550a6-eb04-4c9e-975e-29ea28bfbd49 -->
 
-**Write skew is when two transactions read the same rows, each decides from what it read that its own change is allowed, and each writes something different. Neither overwrites the other, so no row lock notices — but together they break a rule that each one checked.** It is the race Read Committed and even Repeatable Read let through, and the reason the third isolation level exists.
+Mama's kitchen can only have 30 plates waiting at once. Checking "is there room?" means adding up many orders — and the order that would break the rule does not exist yet. So what do you lock, when there is nothing to lock? Neither overwrites the other, so no row lock notices — but together they break a rule that each one checked. It is the race Read Committed and even Repeatable Read let through, and the reason the third isolation level exists.
 
 This is part 2 of 2. We add Mama's kitchen limit, watch it break, fix it with Serializable and a retry, and then meet the other way two transactions trip over each other: a deadlock.
 

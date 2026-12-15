@@ -4,7 +4,7 @@ id: cb3762e8-3bb2-4682-89d1-87f3b9723716
 
 # Structuring a Spring Boot App
 
-Everything we've built lives in one flat package, and it's getting crowded. Boot will happily run it like that forever — its scan finds sibling classes anywhere in the package. So how should the code be split up, and who decides? In Boot, you do — with packages by feature, and the stereotype annotations naming each layer's job.
+**Structuring an app means deciding which code goes in which package, so that each class has one job and you can find, change and test things without reading everything.**
 
 ## Before you start
 <!-- bite: fb8431b1-a9d9-41b7-943e-7e8c80fcb52b -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structuring an app is
 <!-- bite: 04e7d65a-4fdb-4f7b-87d3-2bc8028ac2bc -->
 
-**Structuring an app means deciding which code goes in which package, so that each class has one job and you can find, change and test things without reading everything.** Boot doesn't decide this for you. It will run a flat package of sibling classes just as happily as a tidy one, so the structure is your job, and the earlier you do it, the cheaper it is.
+Everything we've built lives in one flat package, and it's getting crowded. Boot will happily run it like that forever — its scan finds sibling classes anywhere in the package. So how should the code be split up, and who decides? Boot doesn't decide this for you. It will run a flat package of sibling classes just as happily as a tidy one, so the structure is your job, and the earlier you do it, the cheaper it is.
 
 In this lesson Mama Put gets feature packages (`menu/`, `orders/`), three layers in each (controller, service, repository), and its existing `shared` package keeps the pieces both features use. Boot already told us the layer names in Spring Boot & Scheduling — `@RestController`, `@Service`, `@Repository` — and this lesson gives each of those annotations a class of its own to sit on.
 

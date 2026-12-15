@@ -4,7 +4,7 @@ id: 96630553-bbaf-4daf-927e-a4b6d7cdb8a1
 
 # Data with PostgreSQL 3: The Last Plate
 
-The menu lives in Postgres now. But Mama has one plate of jollof left, and Ada and Bayo order it at the same moment. So who gets it — and how do we make sure it is never both?
+**A transaction is a group of statements that succeed or fail together: started, run, then committed to keep everything or rolled back to undo everything.**
 
 ## Before you start
 <!-- bite: d8e7ab4a-46cb-4e9d-ad71-915028255a24 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a transaction is
 <!-- bite: 42752e91-d766-4a31-829d-55b1f491dd2e -->
 
-**A transaction is a group of statements that succeed or fail together: started, run, then committed to keep everything or rolled back to undo everything.** Spring's spelling of the boundary is the machinery this lesson uses: you hand a piece of work to the framework, and it begins, commits or rolls back, and pins one pooled connection for the duration. Nothing inside the boundary is ever seen half-done from outside.
+The menu lives in Postgres now. But Mama has one plate of jollof left, and Ada and Bayo order it at the same moment. So who gets it — and how do we make sure it is never both? Spring's spelling of the boundary is the machinery this lesson uses: you hand a piece of work to the framework, and it begins, commits or rolls back, and pins one pooled connection for the duration. Nothing inside the boundary is ever seen half-done from outside.
 
 This is part 3 of 3. Part 1 built the tables, part 2 sized the pool and swapped the menu. Here we write the orders repository, fix the last-plate race inside one guarded statement, and complete the profile swap the index promised.
 

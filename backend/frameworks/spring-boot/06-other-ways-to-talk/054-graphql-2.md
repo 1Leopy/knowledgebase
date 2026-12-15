@@ -4,7 +4,7 @@ id: cc1b2434-0515-4dce-88ee-2b26895c6e2d
 
 # GraphQL 2: N+1, Errors and Limits
 
-The schema works and the resolvers call our services. So why does a 20-order query run 21 SQL queries, what happens to our errors, and how do we stop a client asking for the whole database inside one POST?
+**The N+1 problem is when fetching a list of N things runs 1 query for the list and then N more queries, one per item, for something each item needs.**
 
 ## Before you start
 <!-- bite: 2dc6a9de-4f30-4180-b8f0-f5a2153f2791 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the N+1 problem is
 <!-- bite: cf0a558c-0ae4-4520-bf72-da0cb8a0cfcd -->
 
-The N+1 problem is when fetching a list of N things runs 1 query for the list and then N more queries, one per item, for something each item needs. GraphQL makes it easy to fall into, because each field's resolver runs on its own — Part 1's innocent `dish(Order)` method is the whole trap in one line.
+The schema works and the resolvers call our services. So why does a 20-order query run 21 SQL queries, what happens to our errors, and how do we stop a client asking for the whole database inside one POST? GraphQL makes it easy to fall into, because each field's resolver runs on its own — Part 1's innocent `dish(Order)` method is the whole trap in one line.
 
 This is part 2 of 2. We fix N+1, harden the errors under test, add depth and cost limits, fit GraphQL in with the rest of the API, and say when it earns its place.
 

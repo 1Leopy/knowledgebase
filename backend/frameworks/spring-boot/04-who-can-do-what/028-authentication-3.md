@@ -4,7 +4,7 @@ id: 8246cee5-eeea-47c6-92bf-3fcbb386b50f
 
 # Authentication 3: The Current User and the Routes
 
-The auth service can sign people up and log them in. So how does every route find out who's calling — and how do you *prove* that no route forgot to ask?
+**The current user is the logged-in customer or staff member, verified once per request by a filter and handed to handler methods as a typed `AuthUser` parameter.**
 
 ## Before you start
 <!-- bite: 80a1ce6d-9bb1-4346-8881-753e6da87bfe -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the current user is
 <!-- bite: 698a8ca6-c3b7-4eb2-8084-3694aba8f889 -->
 
-The **current user** is the logged-in customer or staff member, verified once per request by a filter and handed to handler methods as a typed `AuthUser` parameter, so every handler after it can read who's calling with no extra work.
+The auth service can sign people up and log them in. So how does every route find out who's calling — and how do you *prove* that no route forgot to ask? So every handler after it can read who's calling with no extra work.
 
 This is part 3 of 3. We write that filter, the gate interceptor and the argument resolver, add the auth routes, and then try every attack from parts 1 and 2 with `curl`. The mechanism is decided aloud in Step 1, because Spring offers a famous alternative (`SecurityContextHolder`) this subject is deliberately not taking.
 

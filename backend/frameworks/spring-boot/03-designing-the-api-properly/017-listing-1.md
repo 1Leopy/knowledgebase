@@ -4,7 +4,7 @@ id: b2174d1f-059c-4611-a4ae-1bf196d96259
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 1: Filters, Sorting and Pages
 
-Mama Put's data lives in Postgres now, but `GET /menu` still sends every dish at once. So how does a client ask for only *part* of a list — the cheap rice dishes, sorted, 20 at a time — without ever writing SQL itself?
+**These five are the ways a client asks for *part* of a list instead of all of it: pagination gives it a page at a time, filtering keeps only matching items, searching matches by text, sorting chooses the order, and field selection chooses which fields of each item come back.**
 
 ## Before you start
 <!-- bite: 9352104b-d955-42cd-9e4d-74625561865d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What pagination, filtering, searching, sorting and field selection are
 <!-- bite: 2884926b-6ff0-4801-a3a3-78293ab441e2 -->
 
-**These five are the ways a client asks for *part* of a list instead of all of it: pagination gives it a page at a time, filtering keeps only matching items, searching matches by text, sorting chooses the order, and field selection chooses which fields of each item come back.** Every one of those is a query parameter the backend has to understand — scrolling a shop's products 20 at a time, ticking "under ₦2,000", typing "egusi" in a search box, choosing "newest first", asking for names and prices only on a slow phone.
+Mama Put's data lives in Postgres now, but `GET /menu` still sends every dish at once. So how does a client ask for only *part* of a list — the cheap rice dishes, sorted, 20 at a time — without ever writing SQL itself? Every one of those is a query parameter the backend has to understand — scrolling a shop's products 20 at a time, ticking "under ₦2,000", typing "egusi" in a search box, choosing "newest first", asking for names and prices only on a slow phone.
 
 This is part 1 of 2. Here we build all five for the menu, with page numbers. Part 2 shows where page numbers break, and builds bookmarks (cursors) for the kitchen's orders.
 

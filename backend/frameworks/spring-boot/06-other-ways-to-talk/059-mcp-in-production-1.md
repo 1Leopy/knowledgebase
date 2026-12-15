@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running MCP in production means
 <!-- bite: 1208e8fc-f74d-4097-9611-1dfef70ceb44 -->
 
-**Running an MCP server in production means letting an AI assistant act for a real person, with that person's permissions and nothing more, while assuming the AI can be confused or tricked. The server's job is to make the worst thing a confused AI can do small, visible and undoable.** The server built so far only reads the menu. Placing orders with people's money means every promise from the auth and payments parts has to hold at this door too, plus a few new ones that exist only because the caller is a model. Identity comes first; confirmation before spending comes next lesson.
+The server's job is to make the worst thing a confused AI can do small, visible and undoable. The server built so far only reads the menu. Placing orders with people's money means every promise from the auth and payments parts has to hold at this door too, plus a few new ones that exist only because the caller is a model. Identity comes first; confirmation before spending comes next lesson.
 
 ## Think of it like this
 <!-- bite: 5748e185-2fbc-42b5-ba08-a448a8462e72 -->

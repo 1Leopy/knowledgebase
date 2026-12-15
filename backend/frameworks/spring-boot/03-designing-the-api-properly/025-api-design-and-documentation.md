@@ -4,7 +4,7 @@ id: 2d058202-4d12-454b-a6a9-8721f3ae9e61
 
 # API Design & Documentation
 
-API Docs with OpenAPI 2 ended with a documented, counted API and one shared staff key standing in for authorship. So what general API-design patterns did the sandbox years actually teach, and how do they read beside the Mama Put API this arc built?
+**API design patterns are proven ways of shaping an API's calls, errors, settings and documentation so every client can rely on it.**
 
 ## Before you start
 <!-- bite: c19cf225-c539-4e63-9faa-307f02139a76 -->
@@ -17,12 +17,12 @@ After this lesson you will be able to:
 2. Tell the difference between this subject's chosen error dialect (a status-carrying problem) and the business-code convention existing fintech APIs speak.
 3. Add the mailing-address pieces of this subject's idiom — Maven dependency blocks, Java usage — wherever the overview's sandbox spelling differs.
 
-## What this overview note is
+## What API design patterns are
 <!-- bite: 7f9ebd20-e8cd-440c-ba63-bad3774ed215 -->
 
-**This is an overview note: a set of patterns gathered from a real payments sandbox, kept in the order they were learned, each one still true where this subject has already built the same thing in its own idiom.** It is not a new feature lesson. Nothing here changes Mama Put's code; the sections below are the shelf the next arc (who can do what) will keep reaching for, read beside what the listing, versioning and docs arcs already settled.
+API Docs with OpenAPI 2 ended with a documented, counted API and one shared staff key standing in for authorship. So what general API-design patterns did the sandbox years actually teach, and how do they read beside the Mama Put API this arc built? Seven of them came out of a real payments sandbox: outbound calls, a catalogue of runtime errors, config fallbacks, enum validation, business codes, OpenAPI and a docs portal. None of them changes Mama Put's code; they are the shelf the next arc (who can do what) will keep reaching for, read beside what the listing, versioning and docs arcs already settled.
 
-One spelling correction, said once here so the sections can stay as written: the sandbox snippet in the OpenAPI section arrived in Kotlin-flavoured Gradle (`implementation(...)`). This subject builds with Maven, so that block is converted below to a Maven `<dependency>` plus Java usage — the same library, this subject's dialect, no re-derivation. The springdoc version it names (`2.8.9`) is the version [[backend/frameworks/spring-boot/03-designing-the-api-properly/023-api-docs-1|API Docs with OpenAPI 1]] already decided aloud; this note links that decision rather than remaking it.
+One spelling correction, said once here so the sections can stay as written: the sandbox snippet in the OpenAPI section arrived in Kotlin-flavoured Gradle (`implementation(...)`). This subject builds with Maven, so that block is converted below to a Maven `<dependency>` plus Java usage — the same library, this subject's dialect, no re-derivation. The springdoc version it names (`2.8.9`) is the version [[backend/frameworks/spring-boot/03-designing-the-api-properly/023-api-docs-1|API Docs with OpenAPI 1]] already decided aloud; that decision stands.
 
 ![The overview note as a map: seven kept sections from the outbound RestTemplate bean through config fallback, enum shims and business codes to springdoc generating the document this subject counted at 30 operations.](../../../images/sb5-overview-patterns.svg)
 

@@ -4,7 +4,7 @@ id: a59b00ab-fc8d-42cb-970a-43726503ad6c
 
 # Errors and Structured Responses 2: One Error Handler
 
-In part 1 the services learnt to speak in kinds. So who stamps every request with an ID the client can quote, which door answers each remaining failure, and what wraps every success? One advice class, finished: the filter stamps, the advice reads, and every answer — good or bad — finally wears one shape.
+**An error handler is the one place every failure is turned into an answer with a status and a shape, so no route has to do it.**
 
 ## Before you start
 <!-- bite: 1e7870fa-5b15-4553-8db0-926d1afc8907 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 7aead546-1d37-4f15-8113-36f16fe28d03 -->
 
-An error handler is the one place every failure is turned into an answer with a status and a shape, so no route has to do it. Express writes that place as one middleware with three doors. Spring writes it as one `@RestControllerAdvice` class whose `@ExceptionHandler` methods Spring selects by exception-type specificity — one handler *set*, several doors, same idea. Middleware built the first three doors; Validation built the binding doors; Errors 1 built the kind door. This lesson finishes the set, adds the request ID that ties answers to logs, and wraps the successes.
+In part 1 the services learnt to speak in kinds. So who stamps every request with an ID the client can quote, which door answers each remaining failure, and what wraps every success? Express writes that place as one middleware with three doors. Spring writes it as one `@RestControllerAdvice` class whose `@ExceptionHandler` methods Spring selects by exception-type specificity — one handler *set*, several doors, same idea. Middleware built the first three doors; Validation built the binding doors; Errors 1 built the kind door. This lesson finishes the set, adds the request ID that ties answers to logs, and wraps the successes.
 
 ## Where we stopped
 <!-- bite: 6cd615ca-6d42-44aa-ba2a-42ffa49ef907 -->

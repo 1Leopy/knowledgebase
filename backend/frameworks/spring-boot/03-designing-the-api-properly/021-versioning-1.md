@@ -4,7 +4,7 @@ id: 3d97767e-58a5-417d-961f-10c79804ee7b
 
 # Versioning 1: Breaking Changes and Presenters
 
-The phone team wants prices in kobo, as `{ amount, currency }`. But last month's app, still on thousands of phones, reads `priceNaira`. So how do you change an API's shape without breaking the apps already using it?
+**API versioning is how you change the shape of your API without breaking the apps that already use it: you keep the old version running for old clients, offer the new one beside it, and retire the old one on a date you announce.**
 
 ## Before you start
 <!-- bite: 3f8d64a8-b918-478e-8ce2-e684bb951231 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What API versioning is
 <!-- bite: 34664b48-d12c-4563-8bef-9f14f4a89a00 -->
 
-**API versioning is how you change the shape of your API without breaking the apps that already use it: you keep the old version running for old clients, offer the new one beside it, and retire the old one on a date you announce.** You have seen this from the other side every time an app said "please update to keep using this". Somewhere behind it, a backend was serving two versions while people moved over.
+The phone team wants prices in kobo, as `{ amount, currency }`. But last month's app, still on thousands of phones, reads `priceNaira`. So how do you change an API's shape without breaking the apps already using it? You have seen this from the other side every time an app said "please update to keep using this". Somewhere behind it, a backend was serving two versions while people moved over.
 
 This is part 1 of 2. Here we decide when a new version is needed, choose how clients ask for one (in Spring's idiom, with the operation-count consequence stated for the documentation lessons), and write the presenters that show each version. Part 2 runs v1 and v2 side by side and retires v1 properly.
 
