@@ -1,0 +1,39 @@
+<svg role="img" width="1117pt" height="73pt"
+ viewBox="0.00 0.00 1117.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>One run per Lagos day: worker A claims the daily-summary slot, a second worker's claim finds the lease held and skips, A dies and after the lease expires B takes over as attempt two and finishes, a stale finish from A matches no row, and any claim after finish finds the slot done forever.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 1098.9,-55.08 1098.9,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M299.1,-37.08C299.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 299.1,0 299.1,0 305.1,0 311.1,-6 311.1,-12 311.1,-12 311.1,-25.08 311.1,-25.08 311.1,-31.08 305.1,-37.08 299.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="155.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A inserts the slot row</text>
+<text xml:space="preserve" text-anchor="middle" x="155.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">daily&#45;summary 2026&#45;12&#45;09, attempt 1, lease held</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M577.7,-37.08C577.7,-37.08 355.1,-37.08 355.1,-37.08 349.1,-37.08 343.1,-31.08 343.1,-25.08 343.1,-25.08 343.1,-12 343.1,-12 343.1,-6 349.1,0 355.1,0 355.1,0 577.7,0 577.7,0 583.7,0 589.7,-6 589.7,-12 589.7,-12 589.7,-25.08 589.7,-25.08 589.7,-31.08 583.7,-37.08 577.7,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">B claims a minute later: nothing</text>
+<text xml:space="preserve" text-anchor="middle" x="466.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lease still running, job reports skipped</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M311.43,-18.54C318.84,-18.54 326.24,-18.54 333.58,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="333.32,-21.34 341.32,-18.54 333.32,-15.74 333.32,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M863.8,-37.08C863.8,-37.08 633.7,-37.08 633.7,-37.08 627.7,-37.08 621.7,-31.08 621.7,-25.08 621.7,-25.08 621.7,-12 621.7,-12 621.7,-6 627.7,0 633.7,0 633.7,0 863.8,0 863.8,0 869.8,0 875.8,-6 875.8,-12 875.8,-12 875.8,-25.08 875.8,-25.08 875.8,-31.08 869.8,-37.08 863.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="748.75" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lease expires, B takes over, attempt 2</text>
+<text xml:space="preserve" text-anchor="middle" x="748.75" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">A late finish: holder name differs, no&#45;op</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M589.96,-18.54C597.21,-18.54 604.53,-18.54 611.83,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="611.55,-21.34 619.55,-18.54 611.55,-15.74 611.55,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M1068.9,-37.08C1068.9,-37.08 919.8,-37.08 919.8,-37.08 913.8,-37.08 907.8,-31.08 907.8,-25.08 907.8,-25.08 907.8,-12 907.8,-12 907.8,-6 913.8,0 919.8,0 919.8,0 1068.9,0 1068.9,0 1074.9,0 1080.9,-6 1080.9,-12 1080.9,-12 1080.9,-25.08 1080.9,-25.08 1080.9,-31.08 1074.9,-37.08 1068.9,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="994.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">B finishes: finished_at set</text>
+<text xml:space="preserve" text-anchor="middle" x="994.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">later claims refuse forever</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M876.19,-18.54C883.6,-18.54 890.99,-18.54 898.25,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="897.85,-21.34 905.85,-18.54 897.85,-15.74 897.85,-21.34"/>
+</g>
+</g>
+</svg>

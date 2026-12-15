@@ -1,0 +1,30 @@
+<svg role="img" width="933pt" height="73pt"
+ viewBox="0.00 0.00 933.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Payment, paid_at and receipt job in one transaction: settling flips the payment with the conditional update, sets paid_at, then enqueues send_receipt on the same transaction with dedupe key receipt payment id, so a crash anywhere rolls all of it back and a paid order without its receipt job cannot exist.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 914.8,-55.08 914.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M219.6,-37.08C219.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 219.6,0 219.6,0 225.6,0 231.6,-6 231.6,-12 231.6,-12 231.6,-25.08 231.6,-25.08 231.6,-31.08 225.6,-37.08 219.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">markSucceeded transaction begins</text>
+<text xml:space="preserve" text-anchor="middle" x="115.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">conditional payment update wins</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M533.45,-37.08C533.45,-37.08 275.6,-37.08 275.6,-37.08 269.6,-37.08 263.6,-31.08 263.6,-25.08 263.6,-25.08 263.6,-12 263.6,-12 263.6,-6 269.6,0 275.6,0 275.6,0 533.45,0 533.45,0 539.45,0 545.45,-6 545.45,-12 545.45,-12 545.45,-25.08 545.45,-25.08 545.45,-31.08 539.45,-37.08 533.45,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="404.52" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">orders.paid_at set where still null</text>
+<text xml:space="preserve" text-anchor="middle" x="404.52" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">row count 1 means this caller paid the order</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.18,-18.54C239.4,-18.54 246.72,-18.54 254.07,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="253.86,-21.34 261.86,-18.54 253.86,-15.74 253.86,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M884.8,-37.08C884.8,-37.08 589.45,-37.08 589.45,-37.08 583.45,-37.08 577.45,-31.08 577.45,-25.08 577.45,-25.08 577.45,-12 577.45,-12 577.45,-6 583.45,0 589.45,0 589.45,0 884.8,0 884.8,0 890.8,0 896.8,-6 896.8,-12 896.8,-12 896.8,-25.08 896.8,-25.08 896.8,-31.08 890.8,-37.08 884.8,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="737.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">enqueue send_receipt on the same transaction</text>
+<text xml:space="preserve" text-anchor="middle" x="737.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dedupe key receipt&#45;17: crash rolls everything back</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M545.73,-18.54C552.97,-18.54 560.27,-18.54 567.59,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="567.34,-21.34 575.34,-18.54 567.34,-15.74 567.34,-21.34"/>
+</g>
+</g>
+</svg>
