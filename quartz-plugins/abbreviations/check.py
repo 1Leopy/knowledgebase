@@ -44,7 +44,9 @@ NOT_ACRONYMS = {"ID", "C11", "C17", "C23", "C99", "ASP", "NET", "OK", "II", "NVI
                 # Cypher keywords and the PLACED relationship type are Cypher's own words, like SQL's (MATCH ... RETURN; MERGE; DETACH DELETE; SHOW INDEXES; PROFILE)
                 "CALL", "DETACH", "INDEXES", "MATCH", "MERGE", "ON", "PLACED", "PROFILE", "RETURN", "SHOW",
                 # ordinary words shouted by context, not abbreviations: DISH# single-table key prefixes, the dish JOLLOF, and the WRITTEN-NOT-RUN honesty label
-                "DISH", "JOLLOF", "RUN", "WRITTEN"}  # English/SQl words (IS NULL; VACUUM FULL; ALLOW FILTERING; NOT IN), not acronyms
+                "DISH", "JOLLOF", "RUN", "WRITTEN",
+                # expand-and-contract migration step words, ordinary English shouted as step names (EXPAND, DUAL WRITE, MIGRATE, CONTRACT in a LATER deploy)
+                "DUAL", "EXPAND", "LATER", "MIGRATE", "WRITE"}  # English/SQl words (IS NULL; VACUUM FULL; ALLOW FILTERING; NOT IN), not acronyms
 
 
 def lessons_from_courses() -> list[pathlib.Path]:

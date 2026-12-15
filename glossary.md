@@ -87,6 +87,8 @@ everywhere at once.
 | **GLSL** | OpenGL Shading Language, the language GPU shader programs are written in |
 | **GPT** | generative pre-trained transformer |
 | **GPU** | graphics processing unit |
+| **GROQ** | Sanity's query language for fetching content: filter documents and project exactly the fields, ordering and slicing the page needs |
+| **GSAP** | GreenSock Animation Platform, a JavaScript animation library for tweening any numeric property with timelines, sequencing and scroll-linked effects |
 | **GSI** | global secondary index, a DynamoDB index on attributes other than the base table partition key; eventually consistent on reads and billed for its own storage and writes |
 | **HBA** | host-based authentication, PostgreSQL's client-access rules in pg_hba.conf |
 | **HTAP** | hybrid transactional and analytical processing: one store for both row writes and analytic scans |
