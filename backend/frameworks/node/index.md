@@ -11,6 +11,7 @@
 This subject builds **one production backend** from the first lesson to the last, the Node.js way: a food-ordering API with a well-designed REST interface, GraphQL, an MCP server for AI assistants, payments and webhooks, background jobs, a live kitchen screen and a second, separate service for notifications reached over gRPC and events, then tested, observed and deployed. Every lesson ends with the project's folder structure so far, and explains the language features it used. Each stop below is one lesson. A link means a lesson already covers it, at least in part; the rest are still to write.
 
 ### Getting set up
+- [[backend/frameworks/node/01-getting-set-up/000-introduction|000 — Introduction to Node.js]]: what Node.js is, how it doubles as a web server, and the planned route of this subject.
 - [[backend/frameworks/node/01-getting-set-up/001-installing-and-setting-up-node|001 — Installing and Setting Up Node.js]]: the language toolchain, an editor and curl, the `mama-put-api` project with Node.js, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
 
 ### Part 1: the core backend

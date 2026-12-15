@@ -9,6 +9,7 @@
 This subject builds **one production backend** from the first lesson to the last, the Actix Web way: a food-ordering API with a well-designed REST interface, GraphQL, an MCP server for AI assistants, payments and webhooks, background jobs, a live kitchen screen and a second, separate service for notifications reached over gRPC and events, then tested, observed and deployed. Every lesson ends with the project's folder structure so far, and explains the language features it used. Each stop below is one lesson. A link means a lesson already covers it, at least in part; the rest are still to write.
 
 ### Getting set up
+- [[backend/frameworks/actix-web/01-getting-set-up/000-introduction|000 — Introduction to Actix Web]]: what Actix Web is, what you will be learning in this subject, and what to have ready before installing it.
 - [[backend/frameworks/actix-web/01-getting-set-up/001-installing-and-setting-up-actix-web|001 — Installing and Setting Up Actix Web]]: the language toolchain, an editor and curl, the `mama-put-api` project with Actix Web, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
 
 ### Part 1: the core backend

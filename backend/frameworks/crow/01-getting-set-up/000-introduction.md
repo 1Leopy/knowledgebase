@@ -1,0 +1,94 @@
+---
+id: 2360eb24-3af6-4b62-a3a2-aaee892562f6
+---
+
+# Introduction to Crow
+
+**Crow is a small C++ web framework that you add by including one header file.** Its routes look like Python's Flask, and it runs handlers on a thread pool. Orientation here, setup next, then the planned route below. This lesson installs nothing; its job is to say what this subject is about, what you will be learning, and what comes next.
+
+## Before you start
+<!-- bite: c1600832-bad8-4fbf-9a67-743a203406c8 -->
+
+You need the host language and a basic backend picture, and no new software for this lesson:
+
+- Enough [[languages/05-cpp/index|the C++ course]] to follow C++ code without the language becoming the puzzle.
+- A sense of what a backend does from [[backend/index|the backend course]]: storing data, applying rules, answering requests. Part 1 revisits those jobs in this subject's terms.
+
+After this lesson you will be able to say what Crow is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson — still a stub, its description taken from the index — will cover the C++ toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
+
+## Think of it like this
+<!-- bite: ed1105bc-c4d9-4e25-a83c-f3157d2db97d -->
+
+Think of a small market stall set up inside a building you already run. The stall fits in an existing corner, uses the building's visitors, and needs no new premises. It serves its customers well, but it is not itself a shopping centre.
+
+The analogy stops at the rent. Crow is code included in your program, not a separate premises, and a thread pool is workers inside that program. The picture only carries the index's niche: a small API inside an existing C++ program.
+
+## What Crow is
+<!-- bite: 9bcbf531-656b-436b-8a41-bda109509d9d -->
+
+The index gives Crow a specific niche: good for putting a small API inside an existing C++ program, not for building a large service. Including one header brings in the framework, its routes read like Flask's — familiar, compact route definitions — and handlers run on a thread pool, meaning a reusable set of workers that pick up requests as they arrive.
+
+Small, again, is a statement of fit. Dropping Crow into a program you already have is different work from organising a large service around it, and the index presents Drogon, not Crow, as the full C++ option. This subject's planned route still walks the larger backend shape, so read Crow's niche and the route together.
+
+## What you'll learn in this subject
+<!-- bite: b44bbc47-b213-419c-8ac6-78519f952a3c -->
+
+The subject index lays out a planned route, and most stops there are still marked as still to write, so read this as a map rather than a promise that each lesson is finished:
+
+Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
+
+Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests. That build is the plan the stubs describe — this introduction does not claim it already exists.
+
+## Check your understanding
+<!-- bite: ca68d490-4227-49c0-a900-30442761a3f5 -->
+
+Try each one before you open the answer.
+
+1. <!-- q: mcq id="a320fd6e" -->
+   What niche does the index give Crow?
+
+   - [x] Putting a small API inside an existing C++ program
+   - [ ] Building the largest possible service
+   - [ ] Replacing C++ itself
+
+   <details><summary>Answer</summary>
+
+   Putting a small API inside an existing C++ program. That is this introduction's own claim, in the words used above.
+
+   </details>
+
+2. <!-- q: gap id="4d1b7d85" answers="header" -->
+   Crow is added by including one ___ file.
+
+   <details><summary>Answer</summary>
+
+   header. The blank is filled from the description given in this lesson.
+
+   </details>
+
+3. <!-- q: open id="88fe5ac0" -->
+   In your own words, why say a small API inside an existing program rather than a large service?
+
+   <details><summary>Answer</summary>
+
+   Crow arrives as one header, with familiar routes and a thread pool, so it drops into a program already written in C++. The index does not present it as the right shape for organising a large service.
+
+   </details>
+
+## Before moving on
+<!-- bite: 8124e5db-9798-485d-a6a2-9b09edca8efe -->
+
+**Done when** you can describe Crow in your own words, name the planned route, and say what the subject plans to build.
+
+**Next:** [[backend/frameworks/crow/01-getting-set-up/001-installing-and-setting-up-crow|001 — Installing and Setting Up Crow]], the plan until that lesson is written — read its index description as the plan, not a walkthrough.
+
+## Related
+<!-- bite: b883a04e-beb4-4e6e-b8ea-19eb8a6cfed9 -->
+
+- [[backend/frameworks/index|All frameworks]]
+- [[backend/frameworks/crow/01-getting-set-up/001-installing-and-setting-up-crow|001 — Installing and Setting Up Crow]]
+
+## About this lesson
+<!-- bite: 2f8ec352-bce4-4311-9296-5ad3af1e4f80 -->
+
+**Level:** introductory orientation, assuming the host language and a basic backend picture. **Covers:** what Crow is and the planned route only — no installs, commands or code. **Sources:** the [[backend/frameworks/crow/index|subject index]] and its 001 stub. Where lessons are still to write, this lesson says so.

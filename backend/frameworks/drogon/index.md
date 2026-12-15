@@ -15,6 +15,7 @@ Assumes [[languages/05-cpp/index|the C++ course]].
 This subject builds **one production backend** from the first lesson to the last, the Drogon way: a food-ordering API with a well-designed REST interface, GraphQL, an MCP server for AI assistants, payments and webhooks, background jobs, a live kitchen screen and a second, separate service for notifications reached over gRPC and events, then tested, observed and deployed. Every lesson ends with the project's folder structure so far, and explains the language features it used. Each stop below is one lesson. A link means a lesson already covers it, at least in part; the rest are still to write.
 
 ### Getting set up
+- [[backend/frameworks/drogon/01-getting-set-up/000-introduction|000 — Introduction to Drogon]]: what Drogon is, why a fast C++ backend would choose it, and the planned route of this subject.
 - [[backend/frameworks/drogon/01-getting-set-up/001-installing-and-setting-up-drogon|001 — Installing and Setting Up Drogon]]: the language toolchain, an editor and curl, the `mama-put-api` project with Drogon, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
 
 ### Part 1: the core backend

@@ -1,0 +1,94 @@
+---
+id: 23a26a90-3bd3-4532-9bf3-3415f2bb6acb
+---
+
+# Introduction to Boost.Beast
+
+**Boost.Beast is a C++ library that reads and writes HTTP and WebSocket messages on top of asio. It is a toolkit, not a framework.** This subject builds a backend on that toolkit: orientation here, setup next, then the planned route below. This lesson installs nothing; its job is to say what this subject is about, what you will be learning, and what comes next.
+
+## Before you start
+<!-- bite: ec1fa83b-0fbb-4893-8481-3020b84ab3ad -->
+
+You need the host language and a basic backend picture, and no new software for this lesson:
+
+- Enough [[languages/05-cpp/index|the C++ course]] to follow C++ code without the language becoming the puzzle.
+- A sense of what a backend does from [[backend/index|the backend course]]: storing data, applying rules, answering requests. Part 1 revisits those jobs in this subject's terms.
+
+After this lesson you will be able to say what Boost.Beast is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson — still a stub, its description taken from the index — will cover the C++ toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
+
+## Think of it like this
+<!-- bite: 52ede5a1-f9d5-4c8d-adaf-e17950246523 -->
+
+Think of buying excellent measuring tools and a sturdy workbench instead of finished furniture. The tools read accurately and the bench holds work steady, but no shelves have been assembled for you. Want shelves? You design and build them on that bench.
+
+The analogy stops at the workshop door. Boost.Beast is software for messages, not physical tools, and the shelves are program parts such as routing. It only carries the index's distinction: a toolkit for the lower layer, framework parts left to you.
+
+## What Boost.Beast is
+<!-- bite: a7b993b9-5ab4-43c9-92f8-8ef532bfe363 -->
+
+The index is careful: Boost.Beast has no routing, middleware or JSON, so you build those yourself. What you get is a correct, well-tested parser — code that reads incoming messages and checks their shape — and asio's async model. Asio is the networking library it sits on; async means starting work and returning when it finishes, rather than waiting in place.
+
+That lower layer is why, the index says, other frameworks and proxies are built on it. Choosing Boost.Beast means accepting the framework-shaped work as yours, in exchange for working directly with reading and writing messages.
+
+## What you'll learn in this subject
+<!-- bite: fa60f238-7254-4b11-9e00-a9c329025885 -->
+
+The subject index lays out a planned route, and most stops there are still marked as still to write, so read this as a map rather than a promise that each lesson is finished:
+
+Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
+
+Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests. That build is the plan the stubs describe — this introduction does not claim it already exists.
+
+## Check your understanding
+<!-- bite: a1af87bd-b293-49fe-9e62-2b98e32ddfa4 -->
+
+Try each one before you open the answer.
+
+1. <!-- q: mcq id="c4c07ded" -->
+   Which statement follows the index?
+
+   - [x] It has no routing, middleware or JSON, so you build those yourself
+   - [ ] It is a complete framework with routing included
+   - [ ] It replaces the C++ language
+
+   <details><summary>Answer</summary>
+
+   It has no routing, middleware or JSON, so you build those yourself. That is this introduction's own claim, in the words used above.
+
+   </details>
+
+2. <!-- q: gap id="93489e6b" answers="asio" -->
+   Boost.Beast reads and writes HTTP messages on top of ___.
+
+   <details><summary>Answer</summary>
+
+   asio. The blank is filled from the description given in this lesson.
+
+   </details>
+
+3. <!-- q: open id="87bc4f65" -->
+   In your own words, why is toolkit rather than framework the key thing to grasp first?
+
+   <details><summary>Answer</summary>
+
+   A framework would supply routing, middleware and data-format handling, but Boost.Beast supplies only correct reading and writing of messages on asio. Everything framework-shaped must be built on top, so how much code is yours changes completely.
+
+   </details>
+
+## Before moving on
+<!-- bite: cc8d3846-72b8-4751-bc53-f5483253c3cf -->
+
+**Done when** you can describe Boost.Beast in your own words, name the planned route, and say what the subject plans to build.
+
+**Next:** [[backend/frameworks/boost-beast/01-getting-set-up/001-installing-and-setting-up-boost-beast|001 — Installing and Setting Up Boost.Beast]], the plan until that lesson is written — read its index description as the plan, not a walkthrough.
+
+## Related
+<!-- bite: ba8a37b4-0f98-4d65-8a8e-c7c807ea750f -->
+
+- [[backend/frameworks/index|All frameworks]]
+- [[backend/frameworks/boost-beast/01-getting-set-up/001-installing-and-setting-up-boost-beast|001 — Installing and Setting Up Boost.Beast]]
+
+## About this lesson
+<!-- bite: 9eab18c5-ae48-4847-a207-16d7833c06c0 -->
+
+**Level:** introductory orientation, assuming the host language and a basic backend picture. **Covers:** what Boost.Beast is and the planned route only — no installs, commands or code. **Sources:** the [[backend/frameworks/boost-beast/index|subject index]] and its 001 stub. Where lessons are still to write, this lesson says so.

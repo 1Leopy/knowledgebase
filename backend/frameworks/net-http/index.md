@@ -21,6 +21,7 @@ Every lesson ends with **your project so far** (the folder tree and what each fi
 ## Lessons
 
 ### Getting set up
+- [[backend/frameworks/net-http/01-getting-set-up/000-introduction|000 — Introduction to net/http]]: what net/http is, why Go often needs no framework, and the route of this subject.
 - [[backend/frameworks/net-http/01-getting-set-up/001-installing-and-setting-up-net-http|001 — Installing and Setting Up net/http]]: Go 1.24, VS Code with the Go extension and curl, the `mama-put` module, and Docker with the PostgreSQL image, each with a check that it works.
 
 ### Part 1: the core backend

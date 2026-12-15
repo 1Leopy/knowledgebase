@@ -1,0 +1,94 @@
+---
+id: 7d52215e-f4a6-46b7-bca3-5c62f2c4a8b6
+---
+
+# Introduction to ASP.NET Core
+
+**ASP.NET Core is Microsoft's framework for building websites and APIs in C#.** This subject teaches building a backend the ASP.NET Core way: orientation here, then setting up in lesson 001, then the planned route below. This lesson installs nothing; its job is to say what this subject is about, what you will be learning, and what comes next.
+
+## Before you start
+<!-- bite: 4f986585-9ad1-4c1a-89ee-0333652484dc -->
+
+You need the host language and a basic backend picture, and no new software for this lesson:
+
+- Enough [[languages/07-csharp/index|the C# course]] to follow C# code without the language becoming the puzzle.
+- A sense of what a backend does from [[backend/index|the backend course]]: storing data, applying rules, answering requests. Part 1 revisits those jobs in this subject's terms.
+
+After this lesson you will be able to say what ASP.NET Core is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson — still a stub, its description taken from the index — will cover the C# toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
+
+## Think of it like this
+<!-- bite: 944c32f3-d41d-416e-8d17-43b73733681a -->
+
+Think of a fitted kitchen in a new flat. Cooker, sink and worktops arrive plumbed in and working, so you can cook on day one. What arrives undecided is the layout: where things go, and how the work is organised. That arrangement is still yours.
+
+The analogy stops at the layout. Choosing a style inside the framework changes how code is organised, with real consequences. It only carries the index's claim: everyday server jobs are provided, app structure is not.
+
+## What ASP.NET Core is
+<!-- bite: e351b4ab-351a-4794-9b58-afc8cc2ce480 -->
+
+The index calls it one of the fastest mainstream frameworks, used by many companies. Its one idea: batteries-included but unopinionated about structure. Dependency injection (handing code the helpers it needs), configuration, logging, health checks, rate limiting and documentation support are in the box; layering, boundaries and where business logic lives are entirely yours.
+
+Inside the subject sit two styles, Minimal APIs and MVC — MVC means model-view-controller, splitting an app into data, display, and the code joining them. The index is clear: these are styles within ASP.NET Core, not competing frameworks, so they share one subject.
+
+## What you'll learn in this subject
+<!-- bite: c0b8bd1e-9d18-41fd-882b-feee07b870e4 -->
+
+The subject index lays out a planned route, and most stops there are still marked as still to write, so read this as a map rather than a promise that each lesson is finished:
+
+Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
+
+Across that route the index plans one growing build: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests. That build is the plan the stubs describe — this introduction does not claim it already exists.
+
+## Check your understanding
+<!-- bite: c4b566c2-ab5c-4417-8a19-d18e9781c154 -->
+
+Try each one before you open the answer.
+
+1. <!-- q: mcq id="a6228f30" -->
+   According to the index, which part is left entirely to you in ASP.NET Core?
+
+   - [x] Layering, boundaries and where business logic lives
+   - [ ] Whether C# exists
+   - [ ] The name of the framework
+
+   <details><summary>Answer</summary>
+
+   Layering, boundaries and where business logic lives. That is this introduction's own claim, in the words used above.
+
+   </details>
+
+2. <!-- q: gap id="6d310af6" answers="styles" -->
+   Minimal APIs and MVC are two ___ within ASP.NET Core, not competing frameworks.
+
+   <details><summary>Answer</summary>
+
+   styles. The blank is filled from the description given in this lesson.
+
+   </details>
+
+3. <!-- q: open id="e0c5d1fc" -->
+   In your own words, what does batteries-included but unopinionated about structure mean here?
+
+   <details><summary>Answer</summary>
+
+   Several everyday server jobs come provided, so you do not build them from nothing. But the framework does not decide how your app is layered or where business rules live, so structuring the app remains your work, planned later in this subject.
+
+   </details>
+
+## Before moving on
+<!-- bite: 63daca0b-d48f-4e9b-aeab-01d68c272ce7 -->
+
+**Done when** you can describe ASP.NET Core in your own words, name the planned route, and say what the subject plans to build.
+
+**Next:** [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]], the plan until that lesson is written — read its index description as the plan, not a walkthrough.
+
+## Related
+<!-- bite: bce9d661-22cb-4618-86b7-c1179fa43f55 -->
+
+- [[backend/frameworks/index|All frameworks]]
+- [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]]
+
+## About this lesson
+<!-- bite: 14a0f3cb-08fe-41a7-971f-f6f317e9ba69 -->
+
+**Level:** introductory orientation, assuming the host language and a basic backend picture. **Covers:** what ASP.NET Core is and the planned route only — no installs, commands or code. **Sources:** the [[backend/frameworks/aspnet-core/index|subject index]] and its 001 stub. Where lessons are still to write, this lesson says so.

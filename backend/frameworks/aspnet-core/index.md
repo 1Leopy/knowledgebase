@@ -15,6 +15,7 @@ Minimal APIs and MVC are two styles *within* ASP.NET Core, not competing framewo
 This subject builds **one production backend** from the first lesson to the last, the ASP.NET Core way: a food-ordering API with a well-designed REST interface, GraphQL, an MCP server for AI assistants, payments and webhooks, background jobs, a live kitchen screen and a second, separate service for notifications reached over gRPC and events, then tested, observed and deployed. Every lesson ends with the project's folder structure so far, and explains the language features it used. Each stop below is one lesson. A link means a lesson already covers it, at least in part; the rest are still to write.
 
 ### Getting set up
+- [[backend/frameworks/aspnet-core/01-getting-set-up/000-introduction|000 — Introduction to ASP.NET Core]]: what ASP.NET Core is, what you will be learning in this subject, and what to have ready before installing it.
 - [[backend/frameworks/aspnet-core/01-getting-set-up/001-installing-and-setting-up-aspnet-core|001 — Installing and Setting Up ASP.NET Core]]: the language toolchain, an editor and curl, the `mama-put-api` project with ASP.NET Core, and Docker with the PostgreSQL image, each with a check that it works. *Coming soon.*
 
 ### Part 1: the core backend
