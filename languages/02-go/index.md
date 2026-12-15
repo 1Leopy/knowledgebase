@@ -16,6 +16,7 @@ A small language that made a deliberate trade: less expressiveness, in exchange 
 
 **The language**
 
+0. [[languages/02-go/00-introduction|Introduction to Go]] — **[Beginner]** — what Go is, what it is for, and the route through this subject
 1. [[languages/02-go/01-why-go-and-the-toolchain|Why Go, and the Toolchain]] — **[Beginner]** — the four design goals everything follows from, the deliberate omissions, and the single tool that replaces your whole build stack
 2. [[languages/02-go/02-language-fundamentals|Language Fundamentals]] — **[Beginner]** — declarations, zero values, a stricter type system than you expect, multiple returns, `defer`, and the three control structures
 3. [[languages/02-go/03-composite-types|Composite Types]] — **[Beginner → Intermediate]** — arrays, maps, structs, and **slices**, whose aliasing behaviour is the most common source of real Go bugs

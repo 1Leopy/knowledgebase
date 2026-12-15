@@ -18,6 +18,7 @@ Notes 3, 4 and 5 are the hard part and everything after assumes them. Don't skip
 
 **Getting oriented**
 
+0. [[languages/03-rust/00-introduction|Introduction to Rust]] — **[Beginner]** — what Rust is, what it is for, and the route through this subject
 1. [[languages/03-rust/01-why-rust-and-the-toolchain|Why Rust, and the Toolchain]] — **[Beginner]** — the problem no mainstream language had solved, what it costs, `cargo`, and the compiler as a teaching tool
 2. [[languages/03-rust/02-language-fundamentals|Language Fundamentals]] — **[Beginner]** — bindings, immutability by default, shadowing, expressions-as-values, and the two string types
 

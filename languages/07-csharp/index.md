@@ -18,6 +18,7 @@ The language, and the .NET platform around it. **Not the frameworks** — ASP.NE
 
 **01–03 are the model. 04–07 are the features that define the language. 08–13 are the runtime and the practice.**
 
+0. [[languages/07-csharp/00-introduction|Introduction to C#]] — **[Beginner]** — what C# is, what it is for, and the route through this subject
 1. [[languages/07-csharp/01-why-csharp-and-the-toolchain|Why C#, and the Toolchain]] — **[Beginner]** — the .NET naming mess untangled, the CLI, and **the Unity version footnote**
 2. [[languages/07-csharp/02-the-type-system|The Type System]] — **[Beginner → Intermediate]** — value vs reference types, **nullable reference types**, and why reified generics beat erasure
 3. [[languages/07-csharp/03-classes-records-and-structs|Classes, Records and Structs]] — **[Beginner → Intermediate]** — three ways to define a type, and **which to reach for**

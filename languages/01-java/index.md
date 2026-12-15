@@ -17,6 +17,7 @@ Two threads run through this domain, and it's worth being honest about which is 
 
 ## Sections
 
+- [[languages/01-java/00-introduction|00 — Introduction to Java]] — what Java and the JVM are for, the six-section route, and how to tell project-grounded notes from reference notes.
 ### [[languages/01-java/01-language/index|01 — Language]]
 The language itself, beginner to fluent.
 1. [[languages/01-java/01-language/01-fundamentals|Fundamentals]] — syntax, types, variables, operators, strings, arrays, control flow, packages, access modifiers, `static`/`final`, pass-by-value, `null`, `BigDecimal`

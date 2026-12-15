@@ -18,6 +18,7 @@ A language from 1972 that is still underneath everything you use. Small enough t
 
 **The model**
 
+0. [[languages/04-c/00-introduction|Introduction to C]] — **[Beginner]** — what C is, what it is for, and the route through this subject
 1. [[languages/04-c/01-why-c-and-the-compilation-model|Why C, and the Compilation Model]] — **[Beginner]** — why it's still everywhere, the four-stage pipeline, and reading compiler vs linker errors
 2. [[languages/04-c/02-headers-and-the-translation-unit|Headers and the Translation Unit]] — **[Beginner → Intermediate]** — **the note that makes C make sense.** Why `.h`/`.c` exists at all, declaration vs definition, include guards, `static`, and opaque types
 3. [[languages/04-c/03-the-preprocessor|The Preprocessor]] — **[Beginner → Intermediate]** — text substitution that knows no C, the four macro traps, and conditional compilation

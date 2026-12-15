@@ -1,0 +1,101 @@
+---
+id: bc798b85-34ea-4ce4-9d98-7cc61185cdfb
+---
+
+# Introduction to C#
+
+**C# is Microsoft's programming language, used for business applications, websites and games made with the Unity engine.** It runs on a platform that works on Windows, Mac and Linux.
+
+This short lesson is only a map. It says what C# is for and what route this subject takes through it, so lesson 01 can get straight to why C# exists and to its toolchain.
+
+## Before you start
+<!-- bite: e2849d4c-730d-4102-95aa-8da3f0d1d12b -->
+
+You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them.
+
+After this lesson you will be able to:
+
+- say in your own words what C# is for;
+- name the route through this subject, from the type system to performance;
+- say what kinds of programs you will be writing along that route;
+- say what to have ready before lesson 01 sets up the tools.
+
+Read in order. Lessons 01 to 03 are the model, the next four are the features that define the language, and the rest are runtime and practice. Nothing here installs anything or asks you to write code.
+
+## Think of it like this
+<!-- bite: 4b642f42-5e23-49f0-80f5-eaf5c4f5d14d -->
+
+Think of a well-run office building that has been modernised steadily for years. The same building houses a busy reception desk, where files move constantly, and a quiet archive floor, where boxes sit undisturbed for a long time. C# lets you choose, type by type, whether a value is copied when handed over or shared by reference, so small values can travel the cheap way and larger shared things the other way.
+
+The analogy stops at the cost hidden inside it. Shared values are kept alive by a garbage collector, and in a place where every spare moment counts, such as a game loop, creating endless short-lived values can slow everything down. That tension between convenience and cost runs through the later lessons.
+
+## What C# is
+<!-- bite: 0e98ccaf-54e5-4337-b326-42be6cdc5df6 -->
+
+The subject index puts C#'s design idea in one line: it is what Java would look like if it had shipped its good ideas faster. Value types, generics that keep their type information while running, records, pattern matching, querying data in the language itself, and asynchronous code all arrived years earlier than in its closest neighbour. Lesson 01 calls it a statically typed, garbage-collected language, and the fair summary it gives is the one to carry: C# began as Microsoft's answer to Java and has since overtaken it on language design.
+
+That shape suits large company backends, business applications, websites and games, across Windows, Mac and Linux. It is deliberately not a language for systems work that must run without a runtime underneath, for scripting and data science, or for places where a garbage collector pause is unacceptable. The web frameworks built on C# and the game engine work itself live in their own subjects; this one teaches the language and the platform around it.
+
+## What you'll learn in this subject
+<!-- bite: 99a60a23-4173-4d20-b278-cce9302f5b42 -->
+
+The route builds the model, then the features that define the language, then the runtime and the practice:
+
+- **The model:** [[languages/07-csharp/01-why-csharp-and-the-toolchain|Why C#, and the Toolchain]]; [[languages/07-csharp/02-the-type-system|The Type System]]; [[languages/07-csharp/03-classes-records-and-structs|Classes, Records and Structs]].
+- **The features that define the language:** [[languages/07-csharp/04-collections-and-linq|Collections and LINQ]]; [[languages/07-csharp/05-generics-and-constraints|Generics and Constraints]]; [[languages/07-csharp/06-delegates-events-and-lambdas|Delegates, Events and Lambdas]]; [[languages/07-csharp/07-async-await-and-tasks|Async, Await and Tasks]].
+- **The runtime and the practice:** [[languages/07-csharp/08-memory-gc-and-spans|Memory, GC and Spans]]; [[languages/07-csharp/09-error-handling|Error Handling]]; [[languages/07-csharp/10-pattern-matching-and-modern-csharp|Pattern Matching and Modern C#]]; [[languages/07-csharp/11-the-standard-library-and-ecosystem|The Standard Library and Ecosystem]]; [[languages/07-csharp/12-testing-and-tooling|Testing and Tooling]]; [[languages/07-csharp/13-performance-and-the-runtime|Performance and the Runtime]].
+
+By the end, the programs in view are business applications and websites, plus games whose code is written in C# even where the engine itself belongs to another subject.
+
+## Check your understanding
+<!-- bite: e183d43d-6a26-4289-9857-75c613910f98 -->
+
+Try each one before you open the answer.
+
+1. <!-- q: mcq id="bb682bba" -->
+   In C#, you choose whether a type is copied when handed over or shared. Which pair of choices makes that decision?
+   - [x] A value type or a reference type
+   - [ ] A long name or a short name
+   - [ ] A private type or a public type
+
+   <details><summary>Answer</summary>
+
+   A value type or a reference type: the first is copied, the second is shared.
+
+   </details>
+
+2. <!-- q: open id="ad7e526a" -->
+   Why can the same language feel relaxed in a web service and tense in a game loop?
+
+   <details><summary>Answer</summary>
+
+   Model answer: a garbage collector must be respected wherever timing is bounded. A web service usually has room to absorb that work, while a game loop creates values constantly and pays for each pause inside a strict frame budget.
+
+   </details>
+
+3. <!-- q: gap id="63cc56d9" answers="concurrent" -->
+   Sequential awaited calls are not ___; overlapping them is the concurrency trick.
+
+   <details><summary>Answer</summary>
+
+   Concurrent.
+
+   </details>
+
+## Before moving on
+<!-- bite: 33d22a71-f7ef-4520-b444-c32ae9a7b4c0 -->
+
+**Done when** you can say, in your own words and without looking: what C# is for, the three big groups of the route, and where engine and framework work lives instead.
+
+**Next:** [[languages/07-csharp/01-why-csharp-and-the-toolchain|Why C#, and the Toolchain]]. It untangles the naming around the platform, explains where C# wins and loses, and sets up the single tool that builds, runs, tests and formats.
+
+## Related
+<!-- bite: 02b21f36-8c6f-4ca6-a43a-8dd37b8ecae6 -->
+
+- [[languages/index|Languages]] — every language course, and which language suits which work.
+- [[languages/07-csharp/01-why-csharp-and-the-toolchain|Why C#, and the Toolchain]] — the next lesson: where C# wins, the naming, and setup.
+
+## About this lesson
+<!-- bite: d8c3807d-03d3-4814-b217-b9ea93d9a74b -->
+
+**Level:** Beginner. **Covers:** Orientation only: what C# is, what it is for, and the route through this subject. Nothing is installed and no code is run here. **Sources:** the C# subject index and lesson 01.

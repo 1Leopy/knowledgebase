@@ -20,6 +20,7 @@ Written for the [[mobile/index|mobile track]], because Flutter is one of the fou
 
 **Shorter than the other language courses on purpose** — Dart holds few surprises for anyone who knows Java, C# or TypeScript, so this covers what's actually different.
 
+- [[languages/10-dart/00-introduction|00 — Introduction to Dart]] — what the language is for and the route through the subject, before lesson 01.
 1. [[languages/10-dart/01-why-dart-and-the-toolchain|why-dart-and-the-toolchain]] — **[Beginner]** — **the JIT/AOT trick that makes hot reload possible**, pub, and where Dart is weaker
 2. [[languages/10-dart/02-types-and-null-safety|types-and-null-safety]] — **[Beginner → Intermediate]** — **sound** null safety (no platform-type hole, unlike Kotlin), flow promotion and where it fails, and Dart 3's records, patterns and sealed classes
 3. [[languages/10-dart/03-classes-and-collections|classes-and-collections]] — **[Intermediate]** — mixins, `const` constructors (a real Flutter performance win), lazy `Iterable`s, and **control flow inside collection literals** — the syntax that makes widget trees read well

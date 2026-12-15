@@ -8,6 +8,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## Where to start
 
+- [[languages/11-matlab/00-introduction|00 — Introduction to MATLAB]]: what MATLAB is for and the planned route, before lesson 01.
 1. [[languages/11-matlab/01-the-matlab-environment|01 — The MATLAB Environment]]: the desktop, the command window and the workspace.
 2. [[languages/11-matlab/02-m-files|02 — M-Files]]: scripts and functions saved as .m files.
 3. [[languages/11-matlab/03-programming-in-matlab|03 — Programming in MATLAB]]: variables, matrices, loops, conditions and functions.

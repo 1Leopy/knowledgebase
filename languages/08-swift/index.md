@@ -20,6 +20,7 @@ The vault had [[game-development/engines/unity/index|C# for Unity]] and no Swift
 
 **01–03 are the model** and are worth reading in order. 04–09 are the language's features. 10–12 are the runtime and the tooling.
 
+- [[languages/08-swift/00-introduction|00 — Introduction to Swift]] — what the language is for and the route through the subject, before lesson 01.
 1. [[languages/08-swift/01-why-swift-and-the-toolchain|why-swift-and-the-toolchain]] — **[Beginner]** — what it's for, SPM, and an honest word about Xcode
 2. [[languages/08-swift/02-values-references-and-optionals|values-references-and-optionals]] — **[Beginner → Intermediate]** — **the two defining ideas.** Structs copy, classes share; there is no null, and absence is a type
 3. [[languages/08-swift/03-memory-and-arc|memory-and-arc]] — **[Intermediate]** — deterministic deallocation without a GC, and **the one bug it doesn't prevent**: retain cycles, and `[weak self]`

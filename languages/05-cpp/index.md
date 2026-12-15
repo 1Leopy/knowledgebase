@@ -24,6 +24,7 @@ If you take one idea from C++ into other languages, take that one. [[languages/0
 
 **Getting oriented**
 
+0. [[languages/05-cpp/00-introduction|Introduction to C++]] — **[Beginner → Intermediate]** — what C++ is, what it is for, and the route through this subject
 1. [[languages/05-cpp/01-why-cpp-and-what-it-added|Why C++, and What It Added]] — **[Beginner → Intermediate]** — the zero-overhead principle, what it added to C, what it kept, and the "several languages in one" problem
 2. [[languages/05-cpp/02-references-and-const|References and `const`]] — **[Beginner]** — references vs pointers, `const` correctness, `auto`, and the argument-passing rules
 

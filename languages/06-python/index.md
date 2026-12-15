@@ -22,6 +22,7 @@ The language and its core ecosystem. **Not the data stack** — that lives in [[
 
 **Self-study pilot:** [[languages/06-python/06-iterators-generators-and-comprehensions|Iterators, Generators and Laziness]] now has a state trace, runnable examples, and independent implementation checks. Follow its prerequisites and complete its local practice before moving on; you do not need to wait until note 18 to start practising. The remaining lessons have not yet received the same teaching-quality revision.
 
+0. [[languages/06-python/00-introduction|Introduction to Python]] — **[Beginner]** — what Python is, what it is for, and the route through this subject
 1. [[languages/06-python/01-why-python-and-the-toolchain|Why Python, and the Toolchain]] — **[Beginner]** — what it's for, versions, and **virtual environments, which is where beginners lose days**
 2. [[languages/06-python/02-the-data-model|The Data Model]] — **[Beginner → Intermediate]** — names bind to objects; `is` vs `==`, copying, truthiness, and **the mutable default argument**
 3. [[languages/06-python/03-built-in-types-and-collections|Built-in Types and Collections]] — **[Beginner]** — str/list/dict/set costs, comprehensions, and **the `collections` types that are usually the better answer**

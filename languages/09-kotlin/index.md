@@ -20,6 +20,7 @@
 
 **02 and 05 are the load-bearing ones.** Null safety is what Kotlin is known for; coroutines are what takes longest to learn properly.
 
+- [[languages/09-kotlin/00-introduction|00 — Introduction to Kotlin]] — what the language is for and the route through the subject, before lesson 01.
 1. [[languages/09-kotlin/01-why-kotlin-and-the-toolchain|why-kotlin-and-the-toolchain]] — **[Beginner]** — what transfers from Java (most of it), what changes, and Gradle
 2. [[languages/09-kotlin/02-null-safety|null-safety]] — **[Beginner → Intermediate]** — nullability in the type system, the safe-call/Elvis/smart-cast toolkit, and **platform types, which is the hole**
 3. [[languages/09-kotlin/03-types-and-data-classes|types-and-data-classes]] — **[Intermediate]** — `data class`, **sealed hierarchies and exhaustive `when` (the highest-value pattern here)**, `value class`, and variance
