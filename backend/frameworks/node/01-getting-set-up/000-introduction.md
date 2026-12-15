@@ -21,7 +21,7 @@ Carry in two facts: Node.js has a built-in http module, so a server needs nothin
 ## What Node.js is
 <!-- bite: be2cd630-bf15-43cf-857e-4093645935e4 -->
 
-Node.js is the program that runs JavaScript outside the browser. It comes with a built-in http module, so you can take a request and send a response with nothing else installed. A web server, at the lowest level this folder teaches, is already inside the program.
+It comes with a built-in http module, so you can take a request and send a response with nothing else installed. A web server, at the lowest level this folder teaches, is already inside the program.
 
 Why does it exist in that form? Because JavaScript outside the browser still needs a runtime to execute it, and for backend work that runtime is itself server-shaped: it can sit listening for requests from the moment it starts. No framework is required to begin, which is what makes this subject the foundation under the framework subjects beside it.
 

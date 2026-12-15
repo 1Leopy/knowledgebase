@@ -17,7 +17,7 @@ For the lessons that follow, you need school algebra, some basic probability, an
 ## What operations research is
 <!-- bite: a111e6ef-fb9f-43d2-a0c0-cb0b93663d28 -->
 
-Operations research is working out the best decision under limited resources. The recurring shape is a choice to describe, a goal to judge that choice by, and limits that the choice must respect. Naming those parts in words, with units, comes before any solver or formula; most later lessons are different ways of handling different shapes of choice, limit and uncertainty.
+The recurring shape is a choice to describe, a goal to judge that choice by, and limits that the choice must respect. Naming those parts in words, with units, comes before any solver or formula; most later lessons are different ways of handling different shapes of choice, limit and uncertainty.
 
 ## Think of it like this
 <!-- bite: cf5f7d51-11c6-4fb8-b4c0-f1ca22efb30d -->

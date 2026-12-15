@@ -4,7 +4,7 @@ id: c49eb1fa-4ba7-4486-848b-3973997f409f
 
 # Partnering
 
-The fence needs a timber supplier, an estate association's approval, and a gate maker — none of whom work for you. Adversaries, or partners?
+**Partnering is working with contractors, suppliers and other organisations as partners in the outcome, not as adversaries to be managed around.**
 
 ## Before you start
 <!-- bite: e273ed8c-8611-4e55-a8dd-3197a6dd5902 -->
@@ -21,7 +21,9 @@ After this lesson you will be able to:
 ## What partnering is
 <!-- bite: 3ebbe220-f73f-4535-8335-75e81e04dd6b -->
 
-Partnering is working with contractors, suppliers and other organisations as partners in the outcome, not as adversaries to be managed around. The contract still exists — roles, prices and dates are still written down — but the parties add a way of working together *before* trouble: shared objectives stated out loud, open communication as the default, early warning of problems, and an agreed ladder for disagreements that climbs from a phone call to principals, not from a premise to a lawyer.
+The fence needs a timber supplier, an estate association's approval, and a gate maker — none of whom work for you. Adversaries, or partners?
+
+The contract still exists — roles, prices and dates are still written down — but the parties add a way of working together *before* trouble: shared objectives stated out loud, open communication as the default, early warning of problems, and an agreed ladder for disagreements that climbs from a phone call to principals, not from a premise to a lawyer.
 
 The alternative has a name in this subject already: external dependencies (lesson 10) managed at arm's length, where every surprise arrives late and is argued over at full price.
 

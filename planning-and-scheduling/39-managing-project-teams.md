@@ -4,7 +4,7 @@ id: 9a68a6de-b345-4982-b8a9-883c84600083
 
 # Managing Project Teams
 
-A crew of strangers is handed the fence plan on Monday. How does it become a team that delivers by day 12 — and stays working when the rain comes?
+**Managing a project team is turning the people assigned to a project into a team that starts on time, warns each other about problems and keeps working to the finish.**
 
 ## Before you start
 <!-- bite: 0e235b5e-5bb1-45d4-9057-623de69c9735 -->
@@ -21,7 +21,9 @@ After this lesson you will be able to:
 ## What managing a project team is
 <!-- bite: d651fa85-86da-49d0-978e-cbb75d686f37 -->
 
-A project team is not just the people listed on a resource histogram (lesson 25). Hiring the headcount is allocation; *managing* the team is everything that turns headcount into people who start on time, warn each other about problems, and still care on day eleven. The stub brief for this lesson — building a team and keeping it working — names exactly those two halves: assembly, then maintenance.
+A crew of strangers is handed the fence plan on Monday. How does it become a team that delivers by day 12 — and stays working when the rain comes?
+
+A project team is not just the people listed on a resource histogram (lesson 25). Hiring the headcount is allocation; *managing* the team is everything that turns headcount into people who start on time, warn each other about problems, and still care on day eleven. It has two halves: building the team, then keeping it working.
 
 ## Think of it like this
 <!-- bite: d07df7fd-8f87-4a5b-9f6e-f6c6f4a21fca -->

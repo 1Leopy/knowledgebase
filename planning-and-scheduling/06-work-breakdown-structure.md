@@ -4,7 +4,7 @@ id: a15b7eb1-6bdb-4285-b8a3-7a394322526f
 
 # The Work Breakdown Structure
 
-"How long will the whole fence take?" — why does that question get a guess, while "how long to dig the holes?" gets an answer?
+**A work breakdown structure (WBS) is a project's work split, level by level, into smaller pieces until each lowest piece is an activity small enough to estimate well.**
 
 ## Before you start
 <!-- bite: 209ab0b6-450e-4fb7-bab8-0b5361b14039 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What a work breakdown structure is
 <!-- bite: 68f838bb-99c8-4640-9ce8-4e2c863f588f -->
+
+"How long will the whole fence take?" — why does that question get a guess, while "how long to dig the holes?" gets an answer?
 
 You can't schedule what you haven't listed. Ask someone "how long will the fence take?" and they guess. Ask them "how long to dig the holes? to buy the wood? to paint?" and the answers get much better, because small jobs are easier to picture than big ones.
 

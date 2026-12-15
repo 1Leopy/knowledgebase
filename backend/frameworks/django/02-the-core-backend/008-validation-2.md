@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What checking a request means
 <!-- bite: 9e1aaf09-1ec6-4c3c-b1fd-95844d18831b -->
 
-Checking a request means the door runs first, inside every view that reads input, before the service is called. The view passes raw bytes or raw query text to a door function and holds one of two things afterwards: a clean value it can trust for the rest of the request, or a `ValidationFailed` carrying every issue, which becomes a 400 and nothing reaches the service. Path parameters stay out of the door's work: `<int:dish_id>` already converted them, and a word where an id belongs matched no pattern at all.
+The view passes raw bytes or raw query text to a door function and holds one of two things afterwards: a clean value it can trust for the rest of the request, or a `ValidationFailed` carrying every issue, which becomes a 400 and nothing reaches the service. Path parameters stay out of the door's work: `<int:dish_id>` already converted them, and a word where an id belongs matched no pattern at all.
 
 ## Think of it like this
 <!-- bite: de87a3af-d79e-4a96-8c66-3d60beff9263 -->

@@ -4,7 +4,7 @@ id: 8c441b09-c79a-4c32-aba3-dc3f013e4f07
 
 # Introduction to Engineering Materials and the Environment
 
-**Engineering Materials and the Environment is about what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment.**
+**The subject has four parts: what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment.**
 
 ## Before you start
 <!-- bite: 4523341a-7f6e-4420-a9f4-00f603b78325 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What engineering materials and the environment is
 <!-- bite: c820b5da-94a7-4700-ba2b-7808341966b4 -->
 
-The subject has four parts: what engineering materials are made of, how they behave, how to choose the right one, and what making, using and throwing them away does to the environment. The planned lessons follow that order exactly.
+The planned lessons follow that order exactly.
 
 The opening lessons introduce the four families, then metals and alloys, ceramics and glasses, and composites. Three property lessons follow: mechanical behaviour such as strength, toughness and stiffness; chemical behaviour including oxidation and corrosion; and physical behaviour such as density, conductivity and magnetism. Selection lessons then cover why selection matters, cost, mechanical demands, surface durability and case studies.
 

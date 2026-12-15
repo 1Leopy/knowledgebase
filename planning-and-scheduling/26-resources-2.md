@@ -4,7 +4,7 @@ id: 899548c4-641b-42fc-b770-3d9276e8c434
 
 # Resources 2: Kinds of Resource and Why They Constrain the Schedule
 
-Workers, a hired digger, and bags of cement — which of these must never peak, and which can arrive in lumps?
+**A project's resources are labour, equipment and materials, and each kind limits the schedule in its own way.**
 
 ## Before you start
 <!-- bite: e838e24b-99bd-4082-b5ec-6245dd99022a -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What kinds of resources there are
 <!-- bite: bae2845c-2532-4663-b69a-d99b51d25fdc -->
+
+Workers, a hired digger, and bags of cement — which of these must never peak, and which can arrive in lumps?
 
 The fence's histogram counted workers. But workers aren't the only thing in short supply. Three kinds of resource:
 

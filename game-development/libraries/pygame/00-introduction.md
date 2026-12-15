@@ -14,7 +14,7 @@ Lesson 01 assumes Python basics such as variables, functions, conditionals and l
 ## What Pygame is
 <!-- bite: 90c329ab-6e47-4a92-9a43-56cc3025e288 -->
 
-Pygame is a library — other people's code your Python program can use — for making games. It has been around since 2000, and many people wrote their first game in it. This subject uses pygame-ce, the community edition kept more actively up to date; your code still talks to it as Pygame.
+It has been around since 2000, and many people wrote their first game in it. This subject uses pygame-ce, the community edition kept more actively up to date; your code still talks to it as Pygame.
 
 There is no editor and no scene tree. You write the game loop, physics and collisions yourself, which is the point of the library subjects: once you have written a jump or a camera, an engine's version is easier to read.
 

@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What reliability engineering is
 <!-- bite: 74487e78-22df-46a9-874a-25efb28f9a74 -->
 
-Reliability engineering is predicting and improving how long a system works before it fails, and how quickly it can be repaired when it does. The planned opening lesson takes up what reliability and maintainability mean and why they are measured, the foundation for everything after.
+The planned opening lesson takes up what reliability and maintainability mean and why they are measured, the foundation for everything after.
 
 Deterministic reliability follows — reliability from the physics of stress and strength. The Arrhenius model covers temperature speeding failure and accelerated life testing, and screening covers burn-in tests removing weak parts before they ship. Life distribution measurements estimate failure from test and field data. Two lessons divide systems by repair: never repaired, or maintained with availability and repair rates. Maintenance management and evaluation methods close the route.
 

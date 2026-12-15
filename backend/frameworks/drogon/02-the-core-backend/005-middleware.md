@@ -4,7 +4,7 @@ id: 4b5b216b-5ca1-4707-b927-77b9f6d5234f
 
 # Middleware
 
-**Drogon middleware is a chain of filters a matched request passes through in registration order, where each filter either passes the request on or answers it itself.**
+**Drogon calls its middleware filters: small objects a matched request visits in registration order before the endpoint, each holding two obvious powers — call `fchain()` to pass the request on to the next filter or the endpoint, or call the filter callback `fcb(response)` to answer the request itself and end its journey there.**
 
 ## Before you start
 <!-- bite: a8a2db6a-f887-48ee-a960-73fc25c87e64 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: 1f0c28a2-7c0f-4144-8055-d903e27ab043 -->
 
-**Drogon calls its middleware filters: small objects a matched request visits in registration order before the endpoint, each holding two obvious powers — call `fchain()` to pass the request on to the next filter or the endpoint, or call the filter callback `fcb(response)` to answer the request itself and end its journey there.** That pair of powers is the whole subject. A logger uses only the first. A guard uses both. The endpoint runs only if every filter in front of it chose to pass the request on — which is why registration order is behaviour, not decoration: whichever filter stands first gets the first decision, and a refusal from an outer filter means inner filters and the endpoint never run at all.
+That pair of powers is the whole subject. A logger uses only the first. A guard uses both. The endpoint runs only if every filter in front of it chose to pass the request on — which is why registration order is behaviour, not decoration: whichever filter stands first gets the first decision, and a refusal from an outer filter means inner filters and the endpoint never run at all.
 
 Two honest boundaries, stated up front. The staff key below is a placeholder that makes the guard's *mechanics* visible; real authentication arrives in Part 3, and nothing here is security. And the chain wraps *matched* requests: an address no template claimed earns the framework's 404 without visiting any filter, a claim the live-check list verifies against a real build first.
 

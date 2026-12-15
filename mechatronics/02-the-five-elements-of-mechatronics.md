@@ -4,7 +4,7 @@ id: 7096328f-ece6-467c-b213-50b8b8ba1f41
 
 # The Five Elements of Mechatronics
 
-**Every mechatronic system is built from five fundamental elements: physical-system modelling, sensors and actuators, signals and systems, computers and logic, and software and data acquisition.**
+**A mechatronic system always needs five things: a way to **model the physical parts**, **sensors and actuators** to feel and act on the world, the **signals-and-systems** theory to understand and control the behaviour, **computers and logic** to do the deciding, and **software and data acquisition** to run it all and move numbers between the real world and the computer.**
 
 In the last lesson "integration" was still a slogan. This lesson turns it into a parts list: ask "what is inside a mechatronic product, in engineering terms?", and these five headings are the answer every time.
 
@@ -21,8 +21,6 @@ After this lesson you will be able to:
 
 ## What the five elements are
 <!-- bite: 15855ece-de88-4798-9677-03b9d1d1b73c -->
-
-A mechatronic system always needs five things: a way to **model the physical parts**, **sensors and actuators** to feel and act on the world, the **signals-and-systems** theory to understand and control the behaviour, **computers and logic** to do the deciding, and **software and data acquisition** to run it all and move numbers between the real world and the computer.
 
 We will use one running example the whole way through: **a robotic arm on an assembly line**, because the 2024/25 exam asks you to place the five elements in exactly that design. Keep the arm in mind for each element.
 

@@ -4,7 +4,7 @@ id: 9cdad548-4ff2-44e2-a52f-eea175439a42
 
 # Project Closure
 
-The last coat of paint is dry on day 12. Is the project finished — or is there a whole stage of work still to do?
+**Closure is the formal finishing of a project: inspecting the work against the specification, handing it over and getting acceptance signed, settling the final account, releasing the team and resources, and recording what was learned while the learning is still warm.**
 
 ## Before you start
 <!-- bite: 5c4fcfe1-30ea-4c9a-9451-bd6eb129c184 -->
@@ -21,7 +21,9 @@ After this lesson you will be able to:
 ## What project closure is
 <!-- bite: 25c7838d-84fd-4978-a880-3f4cee0c7787 -->
 
-Closure is the formal finishing of a project: inspecting the work against the specification, handing it over and getting acceptance signed, settling the final account, releasing the team and resources, and recording what was learned while the learning is still warm. It is the Closing process group of lesson 04 made concrete — and it is work, with dates on the master schedule like any other activity, not an afterthought after the paint dries.
+The last coat of paint is dry on day 12. Is the project finished — or is there a whole stage of work still to do?
+
+It is the Closing process group of lesson 04 made concrete — and it is work, with dates on the master schedule like any other activity, not an afterthought after the paint dries.
 
 ## Seeing closure in five stages
 <!-- bite: cbdc082e-806a-4d5e-99f5-bd3c7389ef4b -->

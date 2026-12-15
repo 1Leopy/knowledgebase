@@ -4,7 +4,7 @@ id: 74cae5dc-8fe7-40f9-91ee-38c494118c20
 
 # Routing
 
-**Routing is how a Drogon app decides which controller method answers a request, by matching the request method and path against the templates the controller declared.**
+**Routing is the matching of a request's method and path against the templates a controller declared, so the framework can run exactly one handler — or none.**
 
 ## Before you start
 <!-- bite: 68f9d37c-095a-46fd-b5b5-f35d7c24b089 -->
@@ -33,7 +33,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: edc4f3b7-c4c8-4e46-891f-406019a69be5 -->
 
-**Routing is the matching of a request's method and path against the templates a controller declared, so the framework can run exactly one handler — or none.** In Drogon the declaration lives on a controller class: a macro list names each method, its path template and its HTTP method, and the path slots arrive in the handler as typed arguments (`int64_t dishId`), parsed and converted before your code runs — the same idea as Axum's extractors, done with template machinery instead of traits. `/menu` is the collection, `/menu/{dishId}` is one item of it, and the same path can mean "list it" or "add to it" depending on the method.
+In Drogon the declaration lives on a controller class: a macro list names each method, its path template and its HTTP method, and the path slots arrive in the handler as typed arguments (`int64_t dishId`), parsed and converted before your code runs — the same idea as Axum's extractors, done with template machinery instead of traits. `/menu` is the collection, `/menu/{dishId}` is one item of it, and the same path can mean "list it" or "add to it" depending on the method.
 
 In this lesson the menu gets all the jobs a resource needs, data is read from the three places a request carries it — path, query string and body — and every declaration is counted. The count is this subject's pin, derived here in the open and carried unchanged through the next two lessons.
 

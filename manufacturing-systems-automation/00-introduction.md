@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What manufacturing systems automation is
 <!-- bite: 09bee9b3-e602-4673-b119-ff2240f2e6f7 -->
 
-Manufacturing systems automation is using computers, machine controllers and robots to run production with as little manual work as possible. The planned opening lesson takes up the levels of automation in a factory, which is the framing idea for everything after it.
+The planned opening lesson takes up the levels of automation in a factory, which is the framing idea for everything after it.
 
 Machine control follows. Numerical control covers how machines follow coded instructions, and direct numerical control covers one computer feeding many machines. Materials handling then takes up conveyors and automated storage, group technology groups similar parts into families and cells, and flexible manufacturing systems join machines, handling and control that switch between parts. Process planning and control follows, including computer-aided process planning, and computer integrated manufacturing closes the route by joining design, planning and production into one computer system.
 

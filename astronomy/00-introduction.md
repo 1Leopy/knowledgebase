@@ -17,7 +17,7 @@ No background is needed: no physics, and no other subject first. Read the lesson
 ## What astronomy is
 <!-- bite: 0320162e-c3a3-40e7-b61f-ab638ec28c27 -->
 
-Astronomy is the science of everything beyond Earth. Its central fact: astronomers cannot visit stars or run experiments on them, so almost everything known comes from studying light that reaches us, which also means looking further away means seeing further back in time. The course covers the sky, light and instruments, stars, planets, gravity, cosmology, spaceflight, an honest treatment of astrology, and getting started in the subject yourself.
+Its central fact: astronomers cannot visit stars or run experiments on them, so almost everything known comes from studying light that reaches us, which also means looking further away means seeing further back in time. The course covers the sky, light and instruments, stars, planets, gravity, cosmology, spaceflight, an honest treatment of astrology, and getting started in the subject yourself.
 
 ## Think of it like this
 <!-- bite: e3159349-2f98-468e-8e83-9288d8cc2309 -->

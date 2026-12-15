@@ -4,7 +4,7 @@ id: a28c69d2-681e-4107-922e-34c3191747c1
 
 # Network Diagrams 2: Dummy Activities
 
-Two different jobs both run from event 2 to event 3, so both would be called "activity 2-3" — how do you draw them without inventing work that takes no time?
+**A dummy activity is a dashed arrow in an arrow diagram that takes no time, workers or money, added only to keep activity names unique or to show a dependency correctly.**
 
 ## Before you start
 <!-- bite: d8c094da-b8af-448b-90fa-7b44be0af74d -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What a dummy activity is
 <!-- bite: ec9a4dc2-f1fb-44e6-a370-1287f90d5ce6 -->
+
+Two different jobs both run from event 2 to event 3, so both would be called "activity 2-3" — how do you draw them without inventing work that takes no time?
 
 The fence drew cleanly as arrows. But arrow diagrams have a weakness: an activity is named by its two events, and an event means "everything coming in is finished". Sometimes those two rules force a picture that says something false, or that gives two activities the same name. A dummy fixes that.
 

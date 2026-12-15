@@ -4,7 +4,7 @@ id: ed9de37c-d0c7-44bc-9679-dedd93655d3c
 
 # Resource Smoothing and Levelling
 
-The fence peaks at 4 workers, then idles at 1 — what can float move into the valley, and when must the finish itself give way?
+**Resource smoothing uses float to even out the daily resource need without moving the finish date; resource levelling keeps the need under a fixed limit, even if the finish has to move.**
 
 ## Before you start
 <!-- bite: 1a844c8e-6be1-4605-b314-0fea3c0f6c34 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What smoothing and levelling are
 <!-- bite: be011425-a331-403c-aced-20fc8c24e957 -->
+
+The fence peaks at 4 workers, then idles at 1 — what can float move into the valley, and when must the finish itself give way?
 
 Remember the fence's histogram from lesson 25: 4 workers on days 3 to 5, then 1 worker on days 5 to 8. That's a peak and a valley. If you could move some of the peak into the valley, the builder would need fewer people at any one time.
 

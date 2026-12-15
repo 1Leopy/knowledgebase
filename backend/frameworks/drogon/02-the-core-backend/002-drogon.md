@@ -4,7 +4,7 @@ id: d0547435-6665-41a5-9e28-fe25709706ea
 
 # Drogon and the C++ Landscape
 
-**Drogon is the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package.**
+**Drogon is a complete web framework for C++: it brings the runtime C++ does not have — an async event loop underneath, nearly always with asio doing the waiting — and puts routing, data access, live connections and coroutines in that one runtime.**
 
 ## Before you start
 <!-- bite: 6dc9c1f4-0985-4b41-9e0e-0e23cbb84dd0 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What Drogon is
 <!-- bite: ad0ac679-6f9d-42d4-ae4b-aea0e7b1beff -->
 
-**Drogon is a complete web framework for C++: it brings the runtime C++ does not have — an async event loop underneath, nearly always with asio doing the waiting — and puts routing, data access, live connections and coroutines in that one runtime.** A handler in Drogon does not return a response. It receives the request and a callback, and it calls that callback when it has a response, possibly much later, from a different thread. That one inversion is the shape every later lesson in this subject is written in, so it gets met here, on the smallest route that exists.
+A handler in Drogon does not return a response. It receives the request and a callback, and it calls that callback when it has a response, possibly much later, from a different thread. That one inversion is the shape every later lesson in this subject is written in, so it gets met here, on the smallest route that exists.
 
 The landscape comes first, because "use Drogon" is only a good answer after you can say what the other answers were. The callback style and the coroutine style get compared on the same small job, and the lifetime trap that sits between them gets named while the code is still too small to hide it in.
 

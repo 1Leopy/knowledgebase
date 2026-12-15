@@ -4,7 +4,7 @@ id: 7ae59719-dacc-45ed-bbc9-2e276d6ebef8
 
 # Input Validation 2: Checking Every Request
 
-**Checking every request is running each input through its description before the service sees it, and refusing with one answer that lists every problem.**
+**Checking a request means running each piece of it through its description before the handler does anything else, and stopping if any piece fails.**
 
 ## Before you start
 <!-- bite: b4f45744-b9f3-4782-9b77-5a35056fe135 -->
@@ -20,7 +20,9 @@ After this lesson you will be able to:
 ## What checking a request means
 <!-- bite: 93c82d65-08ce-4d85-bd9f-112252515bdd -->
 
-**Checking a request means running each piece of it through its description before the handler does anything else, and stopping if any piece fails.** For a write, the piece that carries rules is the body record. One helper runs the record's attributes, gathers *every* problem into a list, and throws that list at the door; nothing downstream runs on a refused request. Text that cannot even bind — `"free"` for an integer price, `maybe` for the query flag — is refused earlier still, by the framework, before any record exists to check. Both refusals answer $400$; they are different moments, and the helper owns only one of them.
+For a write, the piece that carries rules is the body record.
+
+One helper runs the record's attributes, gathers *every* problem into a list, and throws that list at the door; nothing downstream runs on a refused request. Text that cannot even bind — `"free"` for an integer price, `maybe` for the query flag — is refused earlier still, by the framework, before any record exists to check. Both refusals answer $400$; they are different moments, and the helper owns only one of them.
 
 ## Think of it like this
 <!-- bite: 4182dc30-2c60-4721-a3be-b2c7e93b6432 -->

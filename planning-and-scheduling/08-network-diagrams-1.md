@@ -4,7 +4,7 @@ id: bba382db-f7b2-47c1-8f85-d5ae54a51f9c
 
 # Network Diagrams 1: Activities, Events and Two Ways to Draw
 
-Your fence list says eight jobs but not their order — how do you draw who must wait for whom, and which chain of waits decides the finish?
+**A network diagram is a picture of a project's activities joined in the order they must happen, showing who waits for whom.**
 
 ## Before you start
 <!-- bite: cf6d110c-fddb-4abc-b9ac-bd521ce23813 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What a network diagram is
 <!-- bite: b115aa97-4225-4cd2-b056-1d4d1afdf355 -->
+
+Your fence list says eight jobs but not their order — how do you draw who must wait for whom, and which chain of waits decides the finish?
 
 The WBS gave us the fence's eight activities, but a list says nothing about order. You can't erect the fence before the wood is bought, and you can't paint it before it's up. The network diagram adds the order. Each activity is connected to the ones it must wait for, so the whole project becomes a picture of who waits for whom.
 

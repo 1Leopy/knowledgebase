@@ -14,7 +14,7 @@ Lesson 01 assumes C basics such as variables, functions, conditionals, loops and
 ## What raylib is
 <!-- bite: 60375c7b-6574-477f-b7e5-14474cc9f09d -->
 
-raylib is a small C library for making games, written in plain C so you see exactly what a game does every frame. Many people use it to learn how engines work underneath. There is no editor and nothing hidden: you write the game loop, physics and collisions yourself, and you manage your own memory.
+Many people use it to learn how engines work underneath. There is no editor and nothing hidden: you write the game loop, physics and collisions yourself, and you manage your own memory.
 
 Unlike Pygame, raylib draws in both two and three dimensions, so both games here use its own drawing. It has no physics engine, so falling and bouncing things are written by hand where needed.
 

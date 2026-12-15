@@ -4,7 +4,7 @@ id: b54866ad-6a0b-4539-94a2-8f96ceb8c10e
 
 # PERT 2: The Chance of Finishing on Time
 
-"What's the chance the whole fence is done in 21 days?" — how does a deadline become a probability?
+**The chance of finishing on time comes from treating the project's finish as a normal distribution, with the critical path's expected time as its mean and its summed variances as its spread.**
 
 ## Before you start
 <!-- bite: 7856a972-0a83-4a60-86b8-df686b524e75 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What this lesson does
 <!-- bite: f1c2b8a4-cdb6-4968-9a70-dde7dfa09b93 -->
+
+"What's the chance the whole fence is done in 21 days?" — how does a deadline become a probability?
 
 Last lesson gave each activity a mean and a variance. Now the owner asks: "What's the chance the whole thing is done in 21 days?" To answer, we treat the project's finish time as uncertain too, find its mean and spread, and ask how far 21 days sits from the mean.
 

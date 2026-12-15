@@ -4,7 +4,7 @@ id: 337db6ae-3487-40eb-a6dd-11c263fe15c6
 
 # The Triple Constraint
 
-Your fence must be a certain fence, finished by a certain day, for a certain amount of money — what happens when the owner changes one of those three?
+**The triple constraint is the three things every project must balance — scope, time and cost — so that changing one forces a change in at least one of the others.**
 
 ## Before you start
 <!-- bite: 8835a9da-9efb-4073-be9b-136f51ebfa4f -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What the triple constraint is
 <!-- bite: b2f68525-7d0d-4c6f-8a4a-b755ac4d24a8 -->
+
+Your fence must be a certain fence, finished by a certain day, for a certain amount of money — what happens when the owner changes one of those three?
 
 Go back to the fence and gate. The owner wants three things: a certain fence (the **scope**), by a certain day (the **time**), for a certain amount of money (the **cost**). The planner can't fix all three freely, because they pull on each other.
 

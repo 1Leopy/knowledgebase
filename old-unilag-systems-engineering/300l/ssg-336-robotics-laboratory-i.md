@@ -5,7 +5,7 @@ kind: guide
 
 # SSG 336: Robotics Laboratory I
 
-**SSG 336 has no list of topics to study, so this page gives its details and how it runs.**
+**SSG 336 has no list of topics to study.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 1
@@ -13,7 +13,7 @@ kind: guide
 
 ## What the course is
 
-There are no topics to study. The lab introduces the equipment and lab safety, then runs set robotics experiments. The [[robotics/projects|Robotics projects]] are good practice alongside it.
+The lab introduces the equipment and lab safety, then runs set robotics experiments. The [[robotics/projects|Robotics projects]] are good practice alongside it.
 
 ## About this page
 

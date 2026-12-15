@@ -4,7 +4,7 @@ id: c14055b9-ffc0-4766-acde-70526e93a4f0
 
 # Leadership and Project Management
 
-The plan says dig holes from day 0. The crew arrives Monday morning. What does the project manager do *as a leader* between the plan and the digging?
+**Project leadership is the work of getting people to start, keep going and care about the finish: setting direction, motivating, communicating, deciding and representing the project.**
 
 ## Before you start
 <!-- bite: e4d88df4-902d-4c5d-93f9-feb1c0336be7 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What a project manager does as a leader
 <!-- bite: ded606a0-1803-44d5-8e7e-fe662baf9afb -->
+
+The plan says dig holes from day 0. The crew arrives Monday morning. What does the project manager do *as a leader* between the plan and the digging?
 
 Everything up to lesson 37 treated the project manager as a calculator: networks, passes, costs, baselines. But none of those dig a hole. Somebody must get people — who may not even work for the same organisation — to start, persist through rain and disputes, and care about the finish. That somebody is the project manager acting as a leader: setting direction, motivating the team, communicating honestly, making decisions under uncertainty, and representing the project to everyone it affects.
 

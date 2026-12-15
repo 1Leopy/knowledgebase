@@ -4,7 +4,7 @@ id: d6ad986f-9187-42f1-a66d-08a87c25dc08
 
 # CPM and PERT Compared
 
-Same network, same passes — so why do CPM and PERT ever disagree, and which one fits a project whose durations nobody truly knows?
+**CPM and PERT are two versions of one method: both draw the network and run the passes, but CPM trusts one fixed duration per activity while PERT uses three estimates and gives a probability.**
 
 ## Before you start
 <!-- bite: 32cb103c-e8c4-4da6-a1e4-b0a625f0bd1d -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What the two have in common
 <!-- bite: 3aaa42f6-a5ef-406e-9d51-1a94e11e58f5 -->
+
+Same network, same passes — so why do CPM and PERT ever disagree, and which one fits a project whose durations nobody truly knows?
 
 Look back at parts 4 and 5. Both methods start the same way: list the activities, draw the network, run a forward and backward pass, find the critical path. PERT even uses CPM's passes, just with $t_e$ as the durations. They are two versions of one idea. The difference is in how much they trust the durations.
 

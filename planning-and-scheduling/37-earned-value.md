@@ -4,7 +4,7 @@ id: 649e5286-1a21-4cac-88af-5af664bd061e
 
 # Earned Value
 
-"We've spent ₦54,000" — is the fence on track? Why can't spending alone answer that?
+**Earned value measures the work done in money — what that work was budgeted to cost — so you can tell separately whether a project is on time and whether it is on budget.**
 
 ## Before you start
 <!-- bite: 5daac9a2-c8fd-498f-aae1-7437f87f218b -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What earned value is
 <!-- bite: fa5cc423-88f7-4ce9-8859-389a38c103f8 -->
+
+"We've spent ₦54,000" — is the fence on track? Why can't spending alone answer that?
 
 On day 6 of the fence the owner asks, "How are we doing?" The builder says, "We've spent N54,000." Is that good? You can't tell. Spending exactly what was planned could mean the work is on track, or that you've done half the work for the full money. Spending alone mixes up two questions: are we on time, and are we on budget?
 

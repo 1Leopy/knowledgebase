@@ -4,7 +4,7 @@ id: c663eb58-0e2a-4eb3-a0f7-0c1b476fa3bf
 
 # Crashing 2: The Crashing Algorithm
 
-You need the fence two days sooner. Which activity do you pay to speed up first — and when do you stop paying?
+**The crashing algorithm shortens a project one day at a time, each time crashing the cheapest critical activity, and stops when a day saved costs more than the daily overhead it saves or nothing more can be crashed.**
 
 ## Before you start
 <!-- bite: cbcad4fd-c0be-47c9-8e2f-f123e706e0f5 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What the algorithm does
 <!-- bite: a467289d-5dad-47d0-af6a-72ca74d99133 -->
+
+You need the fence two days sooner. Which activity do you pay to speed up first — and when do you stop paying?
 
 Lesson 22 gave two rules: crash only critical activities, and only while the slope is below the daily overhead. The algorithm is those rules in order, applied one day at a time, because each day you cut can change which path is critical.
 

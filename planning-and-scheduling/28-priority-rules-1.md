@@ -4,7 +4,7 @@ id: c1e2b9ad-f5b8-4c1b-8604-d592e6c16e91
 
 # Priority Rules 1: ACTRES, ROT, TIMRES, GENRES, RAF and SAF
 
-Day 3, three workers, two activities both wanting to start — which rule decides who goes first?
+**A priority rule is a rule of thumb that decides which activity gets scarce resources first when several want to start at once.**
 
 ## Before you start
 <!-- bite: 579b087a-a400-46f1-8b3d-50cc957c4f0c -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What a priority rule is
 <!-- bite: aad2f4ee-f14e-4a68-ab99-88350026ac52 -->
+
+Day 3, three workers, two activities both wanting to start — which rule decides who goes first?
 
 On day 3 of the fence, with only 3 workers, B (2 workers) and C (2 workers) both want to start. Only one can. Which? Smoothing solved the fence because C had float. In a bigger, resource-constrained project, float runs out, and you need a rule that decides, every time there's a clash, who gets the workers.
 

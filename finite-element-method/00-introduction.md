@@ -4,7 +4,7 @@ id: a4bd2757-72fe-4b44-8c52-2146fa08faab
 
 # Introduction to Finite Element Method
 
-**The finite element method is solving for the stresses, movements or temperatures in a complex part by splitting it into many small simple pieces and solving them together.**
+**The finite element method is solving for stresses, movements or temperatures in a complex part by splitting it into many small simple pieces and solving them together.**
 
 ## Before you start
 <!-- bite: 585fbe7e-1051-4129-bc32-865c5cee5b5c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the finite element method is
 <!-- bite: 613fef0a-6c76-4109-a65f-5a0ab0522d91 -->
 
-The finite element method is solving for stresses, movements or temperatures in a complex part by splitting it into many small simple pieces and solving them together. It gives three kinds of answer — stresses, movements and temperatures — and the planned lessons visit each kind.
+It gives three kinds of answer — stresses, movements and temperatures — and the planned lessons visit each kind.
 
 The planned opening introduces elements, nodes, the stiffness matrix and the steps of every analysis. Elements are the small pieces and nodes are where they join. Truss and beam elements follow, each with its stiffness matrix. Later lessons assemble larger structures under steady loads, recast time-varying problems as systems of ordinary differential equations, study vibration, and take up temperature fields.
 

@@ -4,7 +4,7 @@ id: 7891419b-b9e2-4d45-9ed4-a7e22032721e
 
 # Rolling Wave Planning and Reserves
 
-You can plan next month's site clearing to the day, but the houses of year three are still fog — how do you plan both honestly, and what do you set aside for surprises?
+**Rolling wave planning is planning near work in full detail and far work only in outline, then detailing each next stretch as it comes closer; reserves are time and money set aside for surprises.**
 
 ## Before you start
 <!-- bite: b5120fc1-1cf0-4aa6-9448-935aea1826d5 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What rolling wave planning is
 <!-- bite: c598ad55-65b1-4114-8029-31bdd1aa07d8 -->
+
+You can plan next month's site clearing to the day, but the houses of year three are still fog — how do you plan both honestly, and what do you set aside for surprises?
 
 The WBS in the last lesson assumed you could see the whole fence at the start. Many projects aren't like that. Think of building a new estate over three years. You know exactly what happens in the next month: clear the site, survey it. You have no idea yet exactly how the houses in year three will be finished, because the buyers haven't chosen.
 

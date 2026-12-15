@@ -4,7 +4,7 @@ id: 0c3ed20d-d639-4c65-811d-abac0e4993bb
 
 # Introduction to Drogon
 
-**Drogon is a complete web framework for C++ backends, putting routing, data access, live connections and coroutines in one package.**
+**Drogon is the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package.**
 
 ## Before you start
 <!-- bite: 53eac615-06cb-4fb4-be0a-415529a04cff -->
@@ -21,7 +21,7 @@ Nothing needs installing to read this lesson. Installing is the next lesson, 001
 ## What Drogon is
 <!-- bite: c350cbf8-2d94-49a7-9522-923d7b199674 -->
 
-Drogon is the most complete web framework for C++: routing, an ORM, WebSockets and coroutines in one package. That completeness is the reason it exists. People write C++ backends for services that must be very fast, such as trading systems and game servers, and for a real application of that kind Drogon is the usual choice.
+That completeness is the reason it exists. People write C++ backends for services that must be very fast, such as trading systems and game servers, and for a real application of that kind Drogon is the usual choice.
 
 C++ has no runtime of its own for web work, so the framework brings one: usually an async event loop underneath, nearly always with asio doing the waiting. Coroutines stand out as what most changes C++ web work today.
 

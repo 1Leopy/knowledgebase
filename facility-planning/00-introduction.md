@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What facility planning is
 <!-- bite: 2e6987f5-6789-47f2-bfd4-9da2ca7aa444 -->
 
-Facility planning is deciding where a factory, warehouse or office should be, and how its machines, people and paths should be laid out inside. It works at two levels: the outer decision of where, and the inner decision of how things stand and move inside.
+It works at two levels: the outer decision of where, and the inner decision of how things stand and move inside.
 
 The planned opening lesson presents location, layout and material handling as three parts that fit together. Layout follows with its types and the principles of a good layout. Material handling systems design then takes up moving materials through a facility and choosing the equipment. Only after those come methods for producing a layout: analytical procedures solved by hand, using from-to charts and relationship charts, and computerised approaches.
 

@@ -4,7 +4,7 @@ id: 56b399d3-f39c-454f-8279-454afdd25517
 
 # Brooks' Algorithm 2: The 2019/20 Exam Question
 
-Unconstrained, this network takes 13.33 weeks. With the staff limits it takes 30.83 — where did seventeen weeks go?
+**This worked example runs Brooks' algorithm on the 2019/20 exam question in full, and shows how staff limits stretch a 13.33-week network to 30.83 weeks.**
 
 ## Before you start
 <!-- bite: df833e9e-3a08-4bb6-8757-8b83810b5530 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## Worked example 1: the 2019/20 question, run in full
 <!-- bite: 11750f1f-9da0-4d7e-8910-5a6135dfd075 -->
+
+Unconstrained, this network takes 13.33 weeks. With the staff limits it takes 30.83 — where did seventeen weeks go?
 
 **Formula.** Brooks' five steps (lesson 30) on two resources, priorities from lesson 29's scaled CAF, clock jumping finish to finish.
 

@@ -4,7 +4,7 @@ id: c57873bc-a0ce-4af7-957e-dfed5e6dcb20
 
 # Data with PostgreSQL 3: The Last Plate
 
-**Placing an order on Postgres is taking the portions and writing the order inside one transaction, with the portion count checked in the same UPDATE that spends it, so two customers racing for the last plate cannot both win.**
+**Placing an order on Postgres is two writes that must stand or fall together — portions spent from a dish row, an order row inserted — performed by one conditional statement and one transaction on one connection.**
 
 ## Before you start
 <!-- bite: 76d16d64-f4c7-41b7-8a84-a4af08cc5257 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What placing an order on Postgres is
 <!-- bite: a44d9f0b-081a-4e21-bd96-825cf1409c5e -->
 
-**Placing an order on Postgres is two writes that must stand or fall together — portions spent from a dish row, an order row inserted — performed by one conditional statement and one transaction on one connection.** The service keeps its rules (the dish exists, it is available, the quantity is sane); the database keeps the promise the service cannot: that the count it checked is the count it spends, even when another customer is checking at the same moment.
+The service keeps its rules (the dish exists, it is available, the quantity is sane); the database keeps the promise the service cannot: that the count it checked is the count it spends, even when another customer is checking at the same moment.
 
 ## Think of it like this
 <!-- bite: 0256980f-e44f-4738-bf51-f5ff9031ca25 -->

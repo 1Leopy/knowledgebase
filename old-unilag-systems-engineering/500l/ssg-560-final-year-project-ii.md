@@ -5,7 +5,7 @@ kind: guide
 
 # SSG 560: Final Year Project II
 
-**SSG 560 has no list of topics to study, so this page gives its details and how it runs.**
+**SSG 560 has no list of topics to study.**
 
 - **Level:** 500 Level, second semester
 - **Units:** 3
@@ -13,7 +13,7 @@ kind: guide
 
 ## What the course is
 
-There are no topics to study. This is the second half of the project started in [[old-unilag-systems-engineering/500l/ssg-530-final-year-project-i|SSG 530]].
+This is the second half of the project started in [[old-unilag-systems-engineering/500l/ssg-530-final-year-project-i|SSG 530]].
 
 ## About this page
 

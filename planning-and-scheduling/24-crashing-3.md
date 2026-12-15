@@ -4,7 +4,7 @@ id: ab9548ff-1793-4da3-b143-b57e9542ba21
 
 # Crashing 3: A Software Project, Step by Step
 
-Seven activities, three paths ending tied at 12 days — which day do you buy next, and when is the cheapest stopping point?
+**This worked example crashes the 2023/24 software project — seven activities, three paths tied at 12 days — one day at a time to its cheapest total cost.**
 
 ## Before you start
 <!-- bite: 17fdffe0-d74a-4f0c-b6dc-b35752f3bd54 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What this example is
 <!-- bite: a0de2331-8f38-4287-9da0-fba277dbff31 -->
+
+Seven activities, three paths ending tied at 12 days — which day do you buy next, and when is the cheapest stopping point?
 
 The 2023/24 paper (Question 1) is the biggest crashing question in the past papers, worth about 20 marks. Costs are in thousands of naira, and the fixed cost is taken as N100 thousand **per day** (see the note at the end).
 

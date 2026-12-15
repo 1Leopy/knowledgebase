@@ -4,7 +4,7 @@ id: ffb04373-27e7-4f4b-b5f5-3c14a6502a05
 
 # The Master Schedule
 
-A WBS, a network, a bar chart, a worker histogram — which one document do they all answer to, and what happens when it changes?
+**The master schedule is the one agreed timetable for the whole project, bringing the WBS, network, times and resource plans together into the plan everyone works from.**
 
 ## Before you start
 <!-- bite: c441ddc2-94fa-40d7-9ace-64df67260cb9 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What the master schedule is
 <!-- bite: 7bb70bd9-c461-42f9-bfb7-5d5bce938c98 -->
+
+A WBS, a network, a bar chart, a worker histogram — which one document do they all answer to, and what happens when it changes?
 
 Look at everything you've built for the fence: a WBS, a network, times from CPM or PERT, a crash plan, a smoothed worker profile and a bar chart. Each is a piece. The **master schedule** is where they come together into one agreed timetable for the whole project, the one everyone works from.
 

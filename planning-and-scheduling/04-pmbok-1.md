@@ -4,7 +4,7 @@ id: 915c832f-5996-42d7-8e0e-c7ef2e4f50cd
 
 # PMBOK 1: Editions, Process Groups and the Level of Activity
 
-From permission to handover, which management work happens when — and which takes most of the effort?
+**PMBOK is the Project Management Institute's guide to the management work every project needs, grouped into five process groups that run from getting permission to handing over.**
 
 ## Before you start
 <!-- bite: f2a5cff7-b153-446a-a9ed-7e4bdce8e02b -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What PMBOK is
 <!-- bite: ebae067b-1c91-4cae-8378-1dabff55fe53 -->
+
+From permission to handover, which management work happens when — and which takes most of the effort?
 
 Last lesson ended with a question: to balance scope, time and cost, a project needs an agreed way of working. PMBOK is the most widely used one. It doesn't tell you how to build a fence. It tells you which management steps any project needs, from getting approval to handing over, so nothing important is forgotten.
 

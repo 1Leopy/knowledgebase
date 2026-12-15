@@ -19,7 +19,7 @@ The next lesson, 001 — Installing and Setting Up Next.js, is planned around No
 ## What Next.js is
 <!-- bite: 80581bfd-86e0-4b39-a757-883f27a8d818 -->
 
-React draws the interface. Next.js decides which page each address shows, where each page is rendered — in the browser, on the server, or ahead of time — and how it all gets built.
+Next.js decides which page each address shows, where each page is rendered — in the browser, on the server, or ahead of time — and how it all gets built.
 
 That is why Next.js exists: a multi-page application needs more than components on their own. It needs pages, routing between them, a choice about where rendering happens, and a build and deploy setup. The current model is the App Router, with file-system routing and Server Components by default.
 

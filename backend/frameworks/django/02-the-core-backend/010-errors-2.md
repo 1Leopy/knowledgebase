@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 7a5b373d-502c-49f3-91ef-463ca877fe50 -->
 
-An error handler is the one place where exceptions become answers. Services raise kinds in business words; views stop catching anything; the handler — a middleware wrapping the views — translates each kind into its problem status and body, routes unmatched paths through the app's own 404 problem, and catches whatever nobody expected into a 500 that tells the client almost nothing and logs almost everything. Three doors, one handler stack: an `AppError` becomes its kind's problem, the resolver's no-match becomes `route-not-found`, and any other exception becomes `internal-error`.
+Services raise kinds in business words; views stop catching anything; the handler — a middleware wrapping the views — translates each kind into its problem status and body, routes unmatched paths through the app's own 404 problem, and catches whatever nobody expected into a 500 that tells the client almost nothing and logs almost everything. Three doors, one handler stack: an `AppError` becomes its kind's problem, the resolver's no-match becomes `route-not-found`, and any other exception becomes `internal-error`.
 
 ## Think of it like this
 <!-- bite: 5a3045b7-8e0b-4069-a22e-77b56c96d969 -->

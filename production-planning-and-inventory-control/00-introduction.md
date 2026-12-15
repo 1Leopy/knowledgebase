@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What production planning and inventory control is
 <!-- bite: f3649b46-ceca-4925-b952-779c292b4609 -->
 
-Production planning and inventory control is deciding what to make, when, and how much stock to hold, so customers are served without tying up money in shelves of unused parts. The planned opening lesson asks why stock exists at all, and how factory and distribution inventories depend on each other.
+The planned opening lesson asks why stock exists at all, and how factory and distribution inventories depend on each other.
 
 Objectives and planning levels follow, then demand types — independent and dependent — and forecasting by moving averages and exponential smoothing, with forecast error measured. Material requirements planning then explodes a bill of materials into a time-phased plan, followed by inventory costs, ranking items by annual value, purchasing, capacity planning, distribution requirements planning, and warehouse control.
 

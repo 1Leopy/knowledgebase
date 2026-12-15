@@ -4,7 +4,7 @@ id: 6e28272e-51fb-4ffd-8361-8e8cffc2a2c4
 
 # Introduction to Human Factors and Ergonomics
 
-**Human Factors and Ergonomics is designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well.**
+**Ergonomics is designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well.**
 
 ## Before you start
 <!-- bite: 4b97cc9b-203b-4b95-af37-b2558e1656fd -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What human factors and ergonomics is
 <!-- bite: 3339d6de-231a-4a30-bdd5-6b9061bfa01d -->
 
-Ergonomics is designing work, tools and products to fit the people who use them, so the work is safe, comfortable and done well. It has three design targets: work itself, the tools and equipment, and the products people use.
+It has three design targets: work itself, the tools and equipment, and the products people use.
 
 The planned route opens with meaning and origins, then the sciences behind ergonomics and its principles, applied to whole human-work systems. A middle block studies work closely: method analysis, time and motion, time standards, manual work, workstations, and equipment and control design. Four environment parts follow — noise and vibration, illumination, climate and ventilation, radiation and chemicals — with health and safety alongside. Cognitive work, shiftwork, problem-solving tools, global products and visual inspection close the route.
 

@@ -17,7 +17,7 @@ id: 1f0ce64f-fd44-44c8-af94-dd2dd3f7b8af
 ## What image processing is
 <!-- bite: dee04542-a7aa-4e5f-98c4-cdd4bad68cdf -->
 
-Image processing is using a computer to improve, measure and understand pictures. The planned lessons begin with vision and the properties of images, turn a scene into pixels, then move through geometric and algebraic processing, spatial filtering, black-and-white image analysis, segmentation, and describing lines and shapes, before representation, scene analysis, and the software and hardware used for the work.
+The planned lessons begin with vision and the properties of images, turn a scene into pixels, then move through geometric and algebraic processing, spatial filtering, black-and-white image analysis, segmentation, and describing lines and shapes, before representation, scene analysis, and the software and hardware used for the work.
 
 ## Think of it like this
 <!-- bite: d6b3a647-e2d4-48c7-b7e1-7693f138f6f5 -->

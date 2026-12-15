@@ -4,7 +4,7 @@ id: c86b2b10-ce7d-48df-9c30-5c78bc60219e
 
 # Brooks' Algorithm 1: Serial Priority Scheduling
 
-Scores alone do not start any work — at each moment, which ready activities actually get the workers, and in what order?
+**Brooks' algorithm is a serial scheduling procedure: each time resources free up, it starts the highest-priority ready activities that fit within what is available.**
 
 ## Before you start
 <!-- bite: a2b4177d-0ba0-4305-a609-ebad4e3e1f15 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What Brooks' algorithm is
 <!-- bite: ddc819f4-1078-4e4b-8ba1-4c13c39056e2 -->
+
+Scores alone do not start any work — at each moment, which ready activities actually get the workers, and in what order?
 
 Priority rules give each activity a score. That alone isn't a schedule. Brooks' algorithm is the procedure that turns scores into start times. It is called **serial** because it schedules one decision point at a time, moving forward through the project like a clock.
 

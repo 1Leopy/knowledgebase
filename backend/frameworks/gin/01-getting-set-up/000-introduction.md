@@ -21,7 +21,7 @@ Lesson 001 is still to write; when it arrives it will cover the toolchain, edito
 ## What Gin is
 <!-- bite: bd444d3b-6a13-4d59-bc09-20f159decf06 -->
 
-Gin is the most popular web framework for Go. It gives you routing, request binding and validation, and its own context type. Where a plain Go handler is written against the standard request and response types, a Gin handler is written against Gin's context instead — that single swap is the visible sign that the code now belongs to the framework.
+Where a plain Go handler is written against the standard request and response types, a Gin handler is written against Gin's context instead — that single swap is the visible sign that the code now belongs to the framework.
 
 Why does it exist? Because those three jobs — matching a request to a handler, turning the request into values you can work with, and checking those values — arrive in every backend, and Gin does them with helpers you call directly instead of wiring up yourself. The cost is just as clear: the helpers are convenient precisely because your code is written Gin's way.
 

@@ -391,7 +391,7 @@ COURSES = [
     ("Robot programming", ["robotics/16-ros-and-robot-software"]),
   ]),
   dict(level=300, sem=1, code="SSG 336", title="Robotics Laboratory I", units="1", status="Compulsory",
-       note="There are no topics to study. The lab introduces the equipment and lab safety, then runs set robotics experiments. "
+       note="The lab introduces the equipment and lab safety, then runs set robotics experiments. "
             "The [[robotics/projects|Robotics projects]] are good practice alongside it."),
   dict(level=300, sem=1, code="EEG 315", title="Electronics Circuits I Laboratory", units="1", status="Compulsory", outline=False),
   dict(level=300, sem=1, code="EEG 317", title="Instrumentation and Measurement", units="2", status="Compulsory", outline=False,
@@ -541,7 +541,7 @@ COURSES = [
     ("JavaScript", ["frontend/01-foundations/03-javascript-basics"]),
   ]),
   dict(level=300, sem=2, code="SSG 342", title="Control Laboratory I", units="1", status="Compulsory",
-       note="There are no topics to study. The lab introduces the equipment and lab safety, then runs set control-systems experiments. "
+       note="The lab introduces the equipment and lab safety, then runs set control-systems experiments. "
             "The [[control-theory/projects|Control Theory projects]] are good practice alongside it."),
   dict(level=300, sem=2, code="SSG 348", title="Industrial Engineering", units="2", status="Compulsory", topics=[
     ("Production systems", ["manufacturing-systems-automation/01-what-manufacturing-systems-automation-is"]),
@@ -874,7 +874,7 @@ COURSES = [
     ("Information theory", ["information-theory/01-what-information-is"]),
   ]),
   dict(level=500, sem=1, code="SSG 530", title="Final Year Project I", units="3", status="Compulsory",
-       note="There are no topics to study. Students, in groups of two to five, carry out a project that "
+       note="Students, in groups of two to five, carry out a project that "
             "shows principles from courses taken across the degree. The "
             "[[research/index|Research]] subject covers running a study and writing it up."),
   dict(level=500, sem=1, code="SSG 531", title="Control Theory II", units="2", status=f"Elective ({AEMC})", topics=[
@@ -1116,7 +1116,7 @@ COURSES = [
     ("Evaluation methods", ["reliability-engineering/09-reliability-evaluation-methods"]),
   ]),
   dict(level=500, sem=2, code="SSG 560", title="Final Year Project II", units="3", status="Compulsory",
-       note="There are no topics to study. This is the second half of the project started in "
+       note="This is the second half of the project started in "
             "[[old-unilag-systems-engineering/500l/ssg-530-final-year-project-i|SSG 530]]."),
 ]
 
@@ -1306,7 +1306,7 @@ for c in COURSES:
     fm = ["---"] + ([f"id: {m.group(1)}"] if m else []) + ["kind: guide", "---", ""]
     L = fm + [f"# {c['code']}: {c['title']}", ""]
     if c.get("outline", True) and not c.get("topics"):
-        L += [f"**{c['code']} has no list of topics to study, so this page gives its details and how it runs.**", ""]
+        L += [f"**{c['code']} has no list of topics to study.**", ""]
     elif c.get("outline", True):
         L += [f"**This page is the contents of {c['code']}: every topic in the course outline, the lessons that teach it, and every part of each lesson you read.**", ""]
     else:

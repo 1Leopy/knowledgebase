@@ -4,7 +4,7 @@ id: 5b3de2cb-bac0-4447-83ef-41a0b8d6420f
 
 # Critical Path Method 4: A Past-Paper Network From Start to Finish
 
-Ten activities, 10 to 15 marks for one question — in what order do you lay out the diagram, the passes and the checks so no mark escapes?
+**A full CPM exam answer is the network diagram, the forward and backward passes, the float table, the critical path and the project duration, laid out in that order.**
 
 ## Before you start
 <!-- bite: 63958285-50d5-4cd8-a64b-d2aa0f747d13 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What this lesson does
 <!-- bite: 471d141f-6139-4bec-b35b-40db0ed81d23 -->
+
+Ten activities, 10 to 15 marks for one question — in what order do you lay out the diagram, the passes and the checks so no mark escapes?
 
 You have the pieces: draw the network (lesson 08), forward pass (13), backward pass and float (14). In the exam they come as one question worth 10 to 15 marks, and the marks are spread over the diagram, the times table, the critical path and the duration. A good layout makes sure you collect every one.
 

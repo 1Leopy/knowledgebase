@@ -4,7 +4,7 @@ id: 31db10f2-18f3-44b0-910d-70b8875b3917
 
 # PERT 1: The Three-Point Estimate
 
-Ask the builder "how long to erect the fence?" and honestly you get three answers — best case, likely case, bad case. What do you do with all three?
+**PERT (Program Evaluation and Review Technique) gives each activity three time estimates — optimistic, most likely and pessimistic — and turns them into an expected time and a spread.**
 
 ## Before you start
 <!-- bite: 4a0fa0eb-ae7e-4846-a71c-bf607be3144e -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What PERT is
 <!-- bite: 39012799-84e8-441a-9a7a-74f2026eea1b -->
+
+Ask the builder "how long to erect the fence?" and honestly you get three answers — best case, likely case, bad case. What do you do with all three?
 
 CPM gave every fence activity one number. "Erect fence: 3 days." But ask the builder honestly and you get something like: "If everything goes well, 2 days. Most likely 3. If it rains or the wood is warped, could be 7." One number throws that away.
 

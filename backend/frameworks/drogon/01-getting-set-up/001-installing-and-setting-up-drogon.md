@@ -4,7 +4,7 @@ id: 8258c916-8c75-443e-9dee-9c8301a92e0a
 
 # Installing and Setting Up Drogon
 
-**Setting up Drogon means proving a compiler, CMake, an editor with curl, a Drogon package, a buildable project folder and Docker each work on your machine, in that order.**
+**Setting up means putting the tools on your machine and proving each one works before you depend on it.**
 
 ## Before you start
 <!-- bite: ad13da3a-9998-4507-b449-32b7fc7de33f -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What setting up Drogon is
 <!-- bite: 16bed9f7-8ef3-4234-b4f2-eb276e13e5a9 -->
 
-**Setting up means putting the tools on your machine and proving each one works before you depend on it.** You record the compiler that turns C++ text into a program and the CMake program that drives that build file by file, you find out what Drogon package your machine can actually install, you make one project folder standing ready, and you pull the PostgreSQL image the data lessons will use — and after each piece, a one-command check says "this works" instead of leaving you to discover a missing tool in the middle of lesson 004.
+You record the compiler that turns C++ text into a program and the CMake program that drives that build file by file, you find out what Drogon package your machine can actually install, you make one project folder standing ready, and you pull the PostgreSQL image the data lessons will use — and after each piece, a one-command check says "this works" instead of leaving you to discover a missing tool in the middle of lesson 004.
 
 Two rules run through the whole lesson. First, **no compiler version, no CMake version, no C++ standard number, no Drogon version and no install command is fixed here**: you check what your machine offers, record the exact lines it prints, and build on those. Second, **no editor is named**: whichever editor you already use for the C++ course is the right one here. Where a sibling subject pins a version (Spring Boot pins Java 21 LTS; Express pins Node 24 LTS), this subject records yours instead of inventing one.
 

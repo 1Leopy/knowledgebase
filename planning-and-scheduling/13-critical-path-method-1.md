@@ -4,7 +4,7 @@ id: 3df92a65-8133-4fb2-a610-a224ea1d2b69
 
 # Critical Path Method 1: The Forward Pass
 
-"How long will the fence take — and if the gate is a day late, does it matter?" Which pass answers the first question?
+**The critical path method (CPM) finds how long a project takes and which activities cannot slip, using one fixed duration per activity; its forward pass finds each activity's earliest start and finish.**
 
 ## Before you start
 <!-- bite: 9ac30efc-6cbe-4bff-98fc-bb93fd0d9400 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What the critical path method is
 <!-- bite: abf881f8-4bdd-4460-96e6-ada11ffb40e6 -->
+
+"How long will the fence take — and if the gate is a day late, does it matter?" Which pass answers the first question?
 
 Look at the fence network again. The owner asks two questions: "how long will it take?" and "if the gate arrives a day late, does that matter?" A network diagram shows the order, but not the answers. CPM gives both.
 

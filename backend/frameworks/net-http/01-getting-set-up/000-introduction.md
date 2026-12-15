@@ -4,7 +4,7 @@ id: 9ba325bf-b119-4ffe-aed0-fa703f322d13
 
 # Introduction to net/http
 
-**net/http is the package that comes with Go for writing web servers, and in Go it is often all you need.**
+**net/http is the package that comes with Go for writing web servers — you say when someone asks for an address, run this, and Go does the rest.**
 
 ## Before you start
 <!-- bite: 647cdab0-c72c-4678-a54a-dea9122f4d98 -->
@@ -21,7 +21,7 @@ Installing is 001's job only.
 ## What net/http is
 <!-- bite: 8d993a76-1153-4ecc-aa64-64bc232961fb -->
 
-**net/http is the package that comes with Go for writing web servers** — you say when someone asks for an address, run this, and Go does the rest. It is not a framework you download; it is part of Go's standard library, so installing Go installs it. That single fact shapes the whole subject.
+It is not a framework you download; it is part of Go's standard library, so installing Go installs it. That single fact shapes the whole subject.
 
 Why does Go get away with this when most languages need a framework on day one? Because Go was made for network servers, so its standard library carries a production-grade HTTP server and router built in, good enough that many companies run it in production with nothing on top. In Go, the standard library is often all you need.
 

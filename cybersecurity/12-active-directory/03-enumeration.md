@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What enumeration is
 <!-- bite: dc9b0467-8815-4357-9dfa-10ef4aea780f -->
 
-Enumeration is the information-gathering stage that comes right after your first foothold: with one low-privilege account you collect every user, group, computer, session, permission and trust in the domain, then read the chain of "this person controls that group, which controls that account, which is admin on that server." That chain is an attack path, and in AD the map almost always contains one that reaches Domain Admin. The skill is reading the map — and one tool, BloodHound, now reads it for you.
+With one low-privilege account you collect every user, group, computer, session, permission and trust in the domain, then read the chain of "this person controls that group, which controls that account, which is admin on that server." That chain is an attack path, and in AD the map almost always contains one that reaches Domain Admin. The skill is reading the map — and one tool, BloodHound, now reads it for you.
 
 ## Think of it like this
 <!-- bite: a5f54e5a-30e3-48b0-a4fc-43cccfe6b440 -->

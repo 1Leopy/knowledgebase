@@ -23,7 +23,7 @@ One caution travels with every C subject here: before shipping any C server, rea
 ## What Kore is
 <!-- bite: 11f0507c-12ae-4538-b792-9c934a5505a6 -->
 
-Kore is a full web framework for C, built around security. Routing, TLS, WebSockets and PostgreSQL support are built in — not bolted on afterwards. For a C backend, where a bare library often leaves you to assemble the server yourself, that completeness is the point: one framework, with the sensitive parts already inside it.
+None of that is bolted on afterwards. For a C backend, where a bare library often leaves you to assemble the server yourself, that completeness is the point: one framework, with the sensitive parts already inside it.
 
 The security claim is specific, and worth saying plainly. Kore's worker processes run with the least power possible. So the promise is not merely that the framework tries to keep attackers out; it is that a successful break-in is contained, because the captured worker reaches little. Damage staying small is a design goal, stated up front in the framework's own description.
 

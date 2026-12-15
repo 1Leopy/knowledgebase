@@ -23,7 +23,7 @@ Start with the first three core lessons, which cover the limits phones put on yo
 ## What Mobile is
 <!-- bite: 358d1301-8b13-4384-a967-2ddc124b21c4 -->
 
-Mobile is building apps for the two main platforms. You can build separately for each using its own language, or build one app for both using a shared framework. The subject covers both choices.
+You can build separately for each using its own language, or build one app for both using a shared framework. The subject covers both choices.
 
 What makes the subject different from websites is loss of control. The operating system can pause or close your app, refuse background work, and deny access to the camera, location, and contacts. Networks come and go, and Apple and Google review every app before publication. An app that ignores those facts may still lose user work or fail review.
 

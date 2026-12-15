@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What MATLAB is
 <!-- bite: 17448317-43c4-4f33-b73c-036b43d46d16 -->
 
-MATLAB is a programming environment built for numbers. You type maths on matrices, which are tables of numbers treated as single working objects, plot the results, and reach for toolboxes for control, signals and more. In short: calculation, picture and specialist extension belong together.
+You type maths on matrices, which are tables of numbers treated as single working objects, plot the results, and reach for toolboxes for control, signals and more. In short: calculation, picture and specialist extension belong together.
 
 The word environment matters. The planned first lesson is about the desktop, the command window and the workspace, the places where you type, see inputs and inspect what is currently held. Only after that does the route move to saved script and function files, then to programming with variables, matrices, loops, conditions and functions. In other words, the subject is planned to start by showing you where work happens before asking you to save and structure that work.
 

@@ -4,7 +4,7 @@ id: 8f30cf1c-7fca-49b9-89be-4d889f52f180
 
 # Project Scoring Models
 
-One contract pays more, another is surer and cheaper — how do you put them on one scale and choose?
+**A project scoring model ranks candidate projects by combining the factors that matter, such as profit, risk and cost, into one score.**
 
 ## Before you start
 <!-- bite: d6db16be-87f5-4cb9-8ceb-e39ad65318d4 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What a scoring model is
 <!-- bite: 00711a7f-9378-4a52-922e-dc4041c89f30 -->
+
+One contract pays more, another is surer and cheaper — how do you put them on one scale and choose?
 
 Everything so far assumed the project had already been chosen. But before anyone draws a network, an organisation with limited money must decide *which* projects to do at all. Should the fence company take the estate contract or the school contract? Both look good in different ways: one pays more, the other is more certain.
 

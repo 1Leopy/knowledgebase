@@ -4,7 +4,7 @@ id: e469111c-661a-4829-b194-e85db377904b
 
 # PMBOK 2: The Ten Knowledge Areas, Methods and Certifications
 
-Signing the steel contract, phoning the client every Friday, planning for rain — ten different kinds of managing, or one job with ten faces?
+**A knowledge area is one kind of management work in a project, such as cost, schedule or risk; PMBOK names ten of them.**
 
 ## Before you start
 <!-- bite: 4bb2533d-379a-4635-aefd-1975ac5b8ca8 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What a knowledge area is
 <!-- bite: 93ba90c2-c36a-4459-9a5e-a7fc8cbd2173 -->
+
+Signing the steel contract, phoning the client every Friday, planning for rain — ten different kinds of managing, or one job with ten faces?
 
 The five process groups from the last lesson say *when* management happens: at the start, during, at the end. The knowledge areas say *what* is being managed. Every knowledge area has work in several process groups. Cost, for example, is estimated in planning, spent in executing and checked in monitoring.
 

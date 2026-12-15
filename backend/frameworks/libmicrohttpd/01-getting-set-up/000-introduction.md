@@ -23,7 +23,7 @@ One caution travels with every C subject here: before shipping any C server, rea
 ## What libmicrohttpd is
 <!-- bite: ab225502-4f9d-4f01-8254-b0de29279d7b -->
 
-libmicrohttpd is a small GNU library that adds an HTTP server to a C program. You give it one callback, and it calls that for every request. There is no separate server program to run beside yours: the library sits inside your program and hands each request to your code.
+There is no separate server program to run beside yours: the library sits inside your program and hands each request to your code.
 
 Why does something so small exist? For the existing program: it is the usual choice when a program already running needs a web interface, because it fits inside the event loop you already have. No rebuild — add the hatch and answer the bell.
 

@@ -23,7 +23,7 @@ Read the lessons in order. Measuring cost comes first, because everything after 
 ## What data structures and algorithms are
 <!-- bite: 6cffa279-14dc-4e54-9b23-f99d5d8b0c1d -->
 
-A data structure organises information so a program can use it well. An algorithm is the step-by-step method that works on that organisation. Reading every name one by one works, but for a very long list it is slow. Halving an ordered list each time finds an item in far fewer steps. That difference, between a method that takes hours and one that takes a fraction of a second, is what this subject is about.
+Take a long list of names. Reading every name one by one works, but for a very long list it is slow. Halving an ordered list each time finds an item in far fewer steps. That difference, between a method that takes hours and one that takes a fraction of a second, is what this subject is about.
 
 You will rarely build these from scratch at work, because languages provide them. But you will choose between them every day, and the choice decides whether your code is fast or painfully slow. They are also what most coding interviews test.
 

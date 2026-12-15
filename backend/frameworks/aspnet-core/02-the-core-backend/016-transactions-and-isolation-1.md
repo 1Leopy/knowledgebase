@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What isolation is
 <!-- bite: c1010899-f518-4f9a-90eb-86f016304fa6 -->
 
-**Isolation is how much one transaction is allowed to see of the others running at the same time. Postgres lets you choose a level per transaction: Read Committed (the default), Repeatable Read, or Serializable. The higher the level, the more it behaves as if each transaction ran alone, and the more often Postgres has to refuse one and ask you to try again.** A transaction makes its own changes all-or-nothing — that was 014. Isolation is about everyone else's changes, arriving in the middle of yours.
+The three levels are Read Committed (the default), Repeatable Read and Serializable. The higher the level, the more it behaves as if each transaction ran alone, and the more often Postgres has to refuse one and ask you to try again. A transaction makes its own changes all-or-nothing — that was 014. Isolation is about everyone else's changes, arriving in the middle of yours.
 
 This is part 1 of 2. Here we fix two races Read Committed allows — a lost restock and a double-edited order — and give the kitchen a summary whose numbers agree. Part 2 meets a rule no single row can protect, and Serializable.
 

@@ -4,7 +4,7 @@ id: 675e1295-9a60-4e9e-89bd-54f9bf6558f3
 
 # Crashing 1: Cost Slope and the Time-Cost Curve
 
-The fence needs 12 days but the party is in 10 — which days do you buy back, and what does each day cost?
+**Crashing is shortening a project by spending extra money on selected activities, and an activity's cost slope is the extra cost of each day saved.**
 
 ## Before you start
 <!-- bite: 6fd4e849-979f-4a9e-9b4d-875609b8daa6 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What crashing is
 <!-- bite: 5c6cb0fb-7716-418e-8faa-cd61316e6c9d -->
+
+The fence needs 12 days but the party is in 10 — which days do you buy back, and what does each day cost?
 
 The fence takes 12 days. The owner now has a party in 10 days and wants it finished before then. Remember the triple constraint: if scope stays fixed and time is cut, cost must rise. Crashing is how you decide *where* to spend the money.
 

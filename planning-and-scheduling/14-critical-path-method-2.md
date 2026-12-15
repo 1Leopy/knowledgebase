@@ -4,7 +4,7 @@ id: e0d92b1b-f2d8-4776-a67d-979a8e6e5a89
 
 # Critical Path Method 2: The Backward Pass and Float
 
-C on the fence could finish day 4 — but could it finish day 7 without delaying anyone? How much room does each job really have?
+**The backward pass works right to left through the network to find each activity's latest start and finish, and float is the room an activity has to slip without delaying the project.**
 
 ## Before you start
 <!-- bite: 0d67fdab-43bf-40b6-b6c3-b0eaf7e16543 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What the backward pass does
 <!-- bite: 685a5f66-8a25-4b8c-9000-70dc99267e4a -->
+
+C on the fence could finish day 4 — but could it finish day 7 without delaying anyone? How much room does each job really have?
 
 The forward pass told us the fence takes 12 days. It didn't tell us which jobs can slip. C (Buy gate) could finish on day 4, but nothing needs the gate until F starts on day 8. Surely C has some room. The backward pass measures that room.
 

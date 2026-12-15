@@ -4,7 +4,7 @@ id: 3fcf4fdb-2ef3-4728-ab43-02cc4a6907c5
 
 # Resources 1: Allocation, Loading, Scheduling and Workload
 
-CPM says the fence takes 12 days — but how many workers does that plan need on day 4, and what if the builder only has three?
+**Resource allocation is assigning workers and equipment to activities, and resource loading is the total each day needs, so a network with times becomes a schedule the real crew can carry out.**
 
 ## Before you start
 <!-- bite: 81dca59d-a2bb-4c3b-82bb-81743eeb3bd7 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What changes when resources come in
 <!-- bite: b7a6b4be-b44c-46ba-9e5b-3b416823ba6c -->
+
+CPM says the fence takes 12 days — but how many workers does that plan need on day 4, and what if the builder only has three?
 
 Everything so far assumed the workers are always there. CPM said the fence takes 12 days, but it never asked how many people are on site each day. Suppose the builder has only three workers. Is the 12-day plan even possible?
 

@@ -4,7 +4,7 @@ id: 66f41d8d-4e9a-409b-a0da-a26fcac4ebf5
 
 # Types of Dependency
 
-This waits for that — but why does it wait, and can the wait ever be changed?
+**A dependency is the reason one activity must wait for another, and its type says whether that wait can ever be changed.**
 
 ## Before you start
 <!-- bite: 3e52d1e6-211d-425b-93da-ae3ab3fb2c97 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What a dependency is
 <!-- bite: 657ae315-6ab9-45fc-baf0-683ceadfb448 -->
+
+This waits for that — but why does it wait, and can the wait ever be changed?
 
 Every arrow in a network diagram says "this waits for that". But arrows don't say *why*. The why matters, because some waits can never be changed, some are just the team's preference, and some depend on people outside the project. When the plan is late and you need to save time, you look first at the waits you are free to change.
 

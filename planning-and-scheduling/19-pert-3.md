@@ -4,7 +4,7 @@ id: dbfb137a-30c9-463e-a5c6-b40e112a9256
 
 # PERT 3: All Paths and Deadlines for a Given Confidence
 
-The critical path says 84% — but a second path, one day shorter with a bigger spread, is also waiting to be late. What is the real chance?
+**The careful chance of meeting a deadline multiplies every path's own chance of finishing in time, instead of using the critical path alone.**
 
 ## Before you start
 <!-- bite: 6ba5a20c-7e28-4a16-896b-2298ff2e7024 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What goes wrong with "critical path only"
 <!-- bite: 65209a84-c37c-423b-be80-10233b0f6fc2 -->
+
+The critical path says 84% — but a second path, one day shorter with a bigger spread, is also waiting to be late. What is the real chance?
 
 Last lesson we used only the critical path. That assumes the other paths have so much float they can never be late. Usually true. But picture two paths, one expected at 23 days with a small spread, and one at 22 days with a big spread. The second is "non-critical", yet it can easily run past 25 days. The project is only done when **every** path is done.
 

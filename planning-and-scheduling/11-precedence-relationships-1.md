@@ -4,7 +4,7 @@ id: 4c6f0966-ae36-4899-9c5c-fb49f88813f3
 
 # Precedence Relationships 1: The Four Links, Leads and Lags
 
-The painter need not wait for all 40 metres — how can a plan tie two activities start-to-start, finish-to-finish, or with a gap?
+**A precedence relationship ties one end of an activity to one end of the next — finish-to-start, start-to-start, finish-to-finish or start-to-finish — with an optional lead or lag.**
 
 ## Before you start
 <!-- bite: c02cc6c8-1d7d-49c6-931d-938e7462d9d4 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What a precedence relationship is
 <!-- bite: 2414fb4f-0762-40ab-ae9b-81b13eefb1c5 -->
+
+The painter need not wait for all 40 metres — how can a plan tie two activities start-to-start, finish-to-finish, or with a gap?
 
 Every wait so far has been the same shape: the first activity finishes, then the next one starts. But real work isn't always like that. On a long fence, the painter doesn't have to wait until all 40 metres are up. They can start painting the first section two days after building starts, and keep a few metres behind the builders.
 

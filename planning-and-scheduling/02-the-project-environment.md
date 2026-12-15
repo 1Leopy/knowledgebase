@@ -4,7 +4,7 @@ id: fcc9e25f-adba-4e9e-833c-a95553b1349b
 
 # The Project Environment and Key Terms
 
-Rain can stop your fence digging, and your own crew can be too small — which of those can your organisation simply decide to change, and which can it only cope with?
+**The project environment is everything around a project that can help or hurt it: the internal environment inside the organisation, which it can change, and the external environment outside it, which it can only cope with.**
 
 ## Before you start
 <!-- bite: 5ac1999c-484d-4961-8e03-9341cfb7bae6 -->
@@ -20,6 +20,8 @@ After this lesson you will be able to:
 
 ## What the project environment is
 <!-- bite: f370c9d4-d331-401e-a70f-98eceb88bc9a -->
+
+Rain can stop your fence digging, and your own crew can be too small — which of those can your organisation simply decide to change, and which can it only cope with?
 
 Remember the fence and gate from lesson 1? It isn't built in empty space. The company building it has its own templates, its own workers and their skills, maybe some scheduling software. That's the **internal** environment. Outside the company there is the weather, the price of wood, estate rules and the cost of borrowing money. That's the **external** environment.
 

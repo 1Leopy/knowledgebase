@@ -4,7 +4,7 @@ id: 793161ea-3306-4c49-8e3c-9525e67b067f
 
 # MS Project
 
-You have run every pass by hand for 34 lessons. What changes when software runs them — and what must you still supply yourself?
+**MS Project is Microsoft's project scheduling software: you enter tasks, links, resources and a calendar, and it runs the passes, finds the critical path and tracks progress against a saved baseline.**
 
 ## Before you start
 <!-- bite: 8ca0f320-a42a-4a1d-9d88-3521c77146da -->
@@ -21,9 +21,11 @@ After this lesson you will be able to:
 ## What MS Project is
 <!-- bite: 7456246b-e436-4857-ad26-2460b0804ead -->
 
-MS Project is Microsoft's project scheduling software. Everything in it is built on the objects this subject has taught: tasks with durations, links between them, resources assigned to tasks, a calendar of working days, and a saved **baseline** to track against.
+You have run every pass by hand for 34 lessons. What changes when software runs them — and what must you still supply yourself?
 
-This lesson teaches the workflow in those shared concepts, which are the same across versions. Exact button names, menus and ribbon layouts differ between versions and editions, so they are deliberately not given here: map each concept to your own version's label when you sit at the machine, and follow your lecturer's lab instructions for the clicks. No prices or version claims are needed for anything below.
+Everything in it is built on the objects this subject has taught: tasks with durations, links between them, resources assigned to tasks, a calendar of working days, and a saved **baseline** to track against.
+
+Those concepts are the same in every version. Button names, menus and ribbon layouts differ between versions and editions, so map each concept to your own version's label when you sit at the machine, and follow your lecturer's lab instructions for the clicks.
 
 ## Think of it like this
 <!-- bite: ffe19542-2154-45f4-b8f7-af751303e108 -->

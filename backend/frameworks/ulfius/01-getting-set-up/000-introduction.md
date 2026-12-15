@@ -23,7 +23,7 @@ One caution travels with every C subject here: before shipping any C server, rea
 ## What Ulfius is
 <!-- bite: 219670d9-7061-4f3a-8e8e-9871d2b607c7 -->
 
-Ulfius is a C framework for building REST APIs, built on top of libmicrohttpd. Its reason to exist is a gap: the library underneath adds an HTTP server to a C program and calls one callback per request, and leaves the rest to you. Ulfius adds the parts that library leaves out — routes with path parameters, JSON, and a chain of callbacks that works like middleware.
+Its reason to exist is a gap: the library underneath adds an HTTP server to a C program and calls one callback per request, and leaves the rest to you. Ulfius adds the parts that library leaves out — routes with path parameters, JSON, and a chain of callbacks that works like middleware.
 
 That is why Ulfius is the closest thing C has to a normal REST framework: named route parameters, JSON data, and a chain each request passes through — the usual REST shape, brought to C.
 

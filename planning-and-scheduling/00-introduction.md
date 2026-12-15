@@ -4,7 +4,7 @@ id: d98f66a6-3f77-4d7d-a718-91dde6b4cff6
 
 # Introduction to Planning and Scheduling
 
-**Planning and scheduling is deciding, before work starts, what must be done, in what order, by whom, for how long, and at what cost, then keeping that plan honest as the work proceeds.**
+**Planning and scheduling is working out, before a project starts, what has to be done, in what order, how long it will take, what it will cost and who will do it, and then keeping the plan true while work goes on.**
 
 ## Before you start
 <!-- bite: ffa8153c-f79c-4457-b9ff-c2b1ccfcee3f -->
@@ -20,7 +20,7 @@ By the end of this introduction you should be able to:
 ## What planning and scheduling is
 <!-- bite: 464bb914-d2d3-4d09-a1c0-4bdec39c8e4c -->
 
-Planning and scheduling is working out, before a project starts, what has to be done, in what order, how long it will take, what it will cost and who will do it, and then keeping the plan true while work goes on. Every later technique serves one of those questions: breaking work down, drawing dependencies, finding the jobs that cannot slip, allowing for uncertainty, shortening a project at a cost, fitting work to real resources, or tracking progress in money and time.
+Every later technique serves one of those questions: breaking work down, drawing dependencies, finding the jobs that cannot slip, allowing for uncertainty, shortening a project at a cost, fitting work to real resources, or tracking progress in money and time.
 ## Think of it like this
 <!-- bite: b62b5641-3050-4e13-9b24-331329dee1d3 -->
 

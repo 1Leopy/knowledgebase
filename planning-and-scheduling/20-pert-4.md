@@ -4,7 +4,7 @@ id: 9fb5cd0d-41d2-4599-ac87-a15c0e0b1ab0
 
 # PERT 4: PERT on Costs and Estimates With a Parameter
 
-The wood might cost ₦80,000, most likely ₦100,000, or ₦150,000 in a shortage — what is the chance the whole fence stays under budget?
+**PERT on costs uses the same three-point formulas with costs in place of times, giving each activity a mean cost and a variance, and the project a chance of staying under budget.**
 
 ## Before you start
 <!-- bite: 531974f6-3a74-46e4-93a6-d32aa61000c8 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What PERT on costs is
 <!-- bite: bd519d8c-aa43-4ffd-8b8a-70480f840169 -->
+
+The wood might cost ₦80,000, most likely ₦100,000, or ₦150,000 in a shortage — what is the chance the whole fence stays under budget?
 
 The fence builder is no surer of the cost than of the time. The wood might be N80,000 if prices hold, most likely N100,000, and N150,000 if there's a shortage. That's three estimates again, so the same formulas apply, with costs in place of times.
 

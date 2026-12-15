@@ -18,7 +18,7 @@ You need some [[mathematics/03-geometry-trigonometry/index|trigonometry]], espec
 ## What digital signal processing is
 <!-- bite: 5db2c0d9-b00a-414c-a3ae-2acc6040c82b -->
 
-Digital signal processing is turning sound, radio waves and sensor readings into numbers, then using mathematics to clean, analyse or change them. A microphone signal measured thousands of times a second becomes a list of numbers; processing that list is what removes background noise, compresses sound for sending, and decodes what arrives. The same ideas run in music applications, noise-cancelling headphones, wireless links, medical scanners and the image-recognition layers of artificial intelligence models.
+A microphone signal measured thousands of times a second becomes a list of numbers; processing that list is what removes background noise, compresses sound for sending, and decodes what arrives. The same ideas run in music applications, noise-cancelling headphones, wireless links, medical scanners and the image-recognition layers of artificial intelligence models.
 
 Two ideas unlock the whole subject: any signal can be described as a mix of simple waves at different frequencies, and convolution is how a sliding comparison acts as a filter.
 

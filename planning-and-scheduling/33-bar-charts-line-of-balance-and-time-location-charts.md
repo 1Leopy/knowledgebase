@@ -4,7 +4,7 @@ id: b2515076-48bb-4c0f-b08b-9accf7dd5b28
 
 # Bar Charts, Line of Balance and Time-Location Charts
 
-"What's happening on Thursday?" — the network hides the calendar. Which chart answers the foreman, and which answers the estate manager?
+**Bar charts, line-of-balance charts and time-location charts are schedule pictures with time along one axis, so anyone can see what should be happening on a given day.**
 
 ## Before you start
 <!-- bite: a9861c82-42ad-4722-88ce-94aeb3c3d8a2 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What these charts are for
 <!-- bite: 280bc015-7c9f-4472-b2d0-3fa3c75fa437 -->
+
+"What's happening on Thursday?" — the network hides the calendar. Which chart answers the foreman, and which answers the estate manager?
 
 A network diagram is good for logic: who waits for whom. It is bad at answering "what's happening on Thursday?" You have to run the passes in your head. The site foreman wants a picture with time running across, so they can see at a glance what should be going on today.
 

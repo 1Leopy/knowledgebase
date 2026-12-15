@@ -4,7 +4,7 @@ id: 7e77fff1-fcbc-497e-8a96-19175d551264
 
 # Priority Rules 2: Scaling and the Composite Allocation Factor
 
-RAF is 0.25 and SAF is 4.33 — how do you blend two scores on wildly different scales into one ranking?
+**Scaling puts different priority scores on the same 0 to 100 range, so they can be weighted and added into one composite allocation factor (CAF).**
 
 ## Before you start
 <!-- bite: fb3d6383-bc13-42e7-a06b-399b7db984a8 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What scaling does
 <!-- bite: d9c93a59-8541-44da-b749-f0df86ba3f1c -->
+
+RAF is 0.25 and SAF is 4.33 — how do you blend two scores on wildly different scales into one ranking?
 
 Last lesson ended with a problem: RAF is a small decimal, SAF is a number of weeks. Scaling fixes it by turning each into "how big is this compared with the biggest one", on the same 0 to 100 range. Then a weight decides how much each matters.
 

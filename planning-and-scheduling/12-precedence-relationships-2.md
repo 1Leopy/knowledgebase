@@ -4,7 +4,7 @@ id: 02f64a5b-01d9-4606-bf8c-c231526da29d
 
 # Precedence Relationships 2: A Worked Example
 
-Same network, two answers — 15 days plain, 18 with relationships. Which links move it, and in which direction?
+**This worked example takes one past-paper network and finds its project time twice: once with plain finish-to-start links, and once with the precedence relationships the question gives.**
 
 ## Before you start
 <!-- bite: 0c0c4066-7c18-4349-89b0-cfa0d1d44fe5 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What this example does
 <!-- bite: 4ec2415f-39e5-4a3d-a508-049329ffa154 -->
+
+Same network, two answers — 15 days plain, 18 with relationships. Which links move it, and in which direction?
 
 The 2020/21 paper gives this network, with durations in days:
 

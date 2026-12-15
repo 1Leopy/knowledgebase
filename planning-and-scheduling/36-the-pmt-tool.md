@@ -4,7 +4,7 @@ id: 5b8a7b2f-dfa3-4456-b9e1-b1b198178453
 
 # The PMT Tool
 
-Your SSG 521 course teaches a project management tool called PMT. Whatever its exact screens, what planning work does it do for you — and in what order?
+**PMT is the project management tool taught in SSG 521: a planning workspace holding the task list, the links, the resource assignments, the computed schedule, a saved baseline and the actual progress.**
 
 ## Before you start
 <!-- bite: b4ed8f00-515e-4083-b183-7df69a9dce1b -->
@@ -18,10 +18,12 @@ After this lesson you will be able to:
 3. read a computed finish and critical path back from the tool;
 4. recognise overallocation and a baseline slip in its reports.
 
-## What the PMT tool lesson is about
+## What the PMT tool is
 <!-- bite: ecbef1b6-fb5c-4b99-aa3c-45d677ef44c0 -->
 
-The SSG 521 outline names **the project management tool** taught in class — called PMT in the course — without the outline itself specifying screens or a vendor version. This lesson therefore teaches the tool the way the course needs it: as a planning workspace holding the objects this subject has built by hand — a task list with durations, links between tasks, resource assignments, a computed schedule, a saved baseline, and actual progress entered against it.
+Your SSG 521 course teaches a project management tool called PMT. Whatever its exact screens, what planning work does it do for you — and in what order?
+
+Everything it holds is something this subject has already built by hand.
 
 Your lecturer's lab manual governs the exact clicks in your version. What transfers between versions, and what the exam tests, is the sequence below and the reading of its outputs: enter the work, link it, let the tool schedule it, freeze a baseline, then track reality against that baseline.
 

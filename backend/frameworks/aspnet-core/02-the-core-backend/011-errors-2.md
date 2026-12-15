@@ -4,7 +4,7 @@ id: 8b4270d9-d99a-4ae3-a2f0-bf43c8e76d98
 
 # Errors and Structured Responses 2: One Error Handler
 
-**One error handler is a single framework station that catches every failure from the endpoints and answers it in the one problem shape, through exactly one of its doors.**
+**An error handler is the one place failures become answers.**
 
 ## Before you start
 <!-- bite: 3ccad454-a2b1-4954-9b3a-d2bd7563dc01 -->
@@ -20,7 +20,9 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 7d48ff86-2e1f-4705-8e47-8f8d67b38271 -->
 
-**An error handler is the one place failures become answers.** Endpoints and services raise; the handler catches, each failure leaving through one door: our own app errors translated by kind, framework binding failures answered with a fixed $400$ sentence, and anything else logged in full and answered $500$ with nothing leaked. One handler means one switch table, one body shape, one place a reader audits every way the API can say no. In ASP.NET Core the handler is a framework station (`UseExceptionHandler`) driving a service registered in the composition root — Middleware's hand-written station, promoted into the container wiring from lesson 007.
+Endpoints and services raise; the handler catches, each failure leaving through one door: our own app errors translated by kind, framework binding failures answered with a fixed $400$ sentence, and anything else logged in full and answered $500$ with nothing leaked.
+
+One handler means one switch table, one body shape, one place a reader audits every way the API can say no. In ASP.NET Core the handler is a framework station (`UseExceptionHandler`) driving a service registered in the composition root — Middleware's hand-written station, promoted into the container wiring from lesson 007.
 
 ## Think of it like this
 <!-- bite: ffd73a5d-39a6-41a3-b76c-c38467e01c2e -->

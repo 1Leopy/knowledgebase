@@ -4,7 +4,7 @@ id: 94f3def5-7e4c-4ffa-8647-41d5e63adfdc
 
 # Critical Path Method 3: Arrow Diagrams and Event Times
 
-On a box diagram the times live on the boxes — on an arrow diagram, where do they live, and how do you read an activity's times off?
+**On an arrow diagram the passes are run on the events: each event gets an earliest and a latest time, and each activity's times are read off the events at its two ends.**
 
 ## Before you start
 <!-- bite: 21fcf67b-2836-40ee-89ba-11955cd63ac2 -->
@@ -19,6 +19,8 @@ After this lesson you will be able to:
 
 ## What changes on an arrow diagram
 <!-- bite: 2233becb-d4a1-4be9-afaf-742d8780a991 -->
+
+On a box diagram the times live on the boxes — on an arrow diagram, where do they live, and how do you read an activity's times off?
 
 Last lesson the times lived on the boxes. On an arrow diagram the activities are arrows, and the circles are events, instants with no duration. So the passes are run on the events instead. The ideas are exactly the same; only the bookkeeping moves.
 
