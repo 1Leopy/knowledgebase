@@ -1,0 +1,53 @@
+<svg role="img" width="324pt" height="417pt"
+ viewBox="0.00 0.00 324.00 417.00" xmlns="http://www.w3.org/2000/svg">
+<title>The JVM pipeline traced from the lesson runs: javac turns add into iload iload iadd ireturn, a custom class loader still receives bootstrap String by parent delegation and loading without initializing runs no static block, the interpreter counts HotLoop hot until the JIT compiles it at level 3 then level 4 for a plain total of 1000030000000, and G1 young pauses shrink the heap from 38M and 24M down to 1M while 20 kept objects survive an explicit GC.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 398.9)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-398.9 305.85,-398.9 305.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M223.35,-380.9C223.35,-380.9 64.5,-380.9 64.5,-380.9 58.5,-380.9 52.5,-374.9 52.5,-368.9 52.5,-368.9 52.5,-342.32 52.5,-342.32 52.5,-336.32 58.5,-330.32 64.5,-330.32 64.5,-330.32 223.35,-330.32 223.35,-330.32 229.35,-330.32 235.35,-336.32 235.35,-342.32 235.35,-342.32 235.35,-368.9 235.35,-368.9 235.35,-374.9 229.35,-380.9 223.35,-380.9"/>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-363.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JAVAC BYTECODE</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-350.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">add: iload iload iadd ireturn</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-336.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sumTo loop test at offset 6</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M275.85,-298.32C275.85,-298.32 12,-298.32 12,-298.32 6,-298.32 0,-292.32 0,-286.32 0,-286.32 0,-246.24 0,-246.24 0,-240.24 6,-234.24 12,-234.24 12,-234.24 275.85,-234.24 275.85,-234.24 281.85,-234.24 287.85,-240.24 287.85,-246.24 287.85,-246.24 287.85,-286.32 287.85,-286.32 287.85,-292.32 281.85,-298.32 275.85,-298.32"/>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-280.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CLASS LOADING</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-267.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">String loader bootstrap null, own classes app</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-253.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">custom loader gets bootstrap String</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-240.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">load, no initialize: no static block</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.93,-329.82C143.93,-323.01 143.93,-315.45 143.93,-307.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="146.73,-308.2 143.93,-300.2 141.13,-308.2 146.73,-308.2"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M261.98,-202.24C261.98,-202.24 25.88,-202.24 25.88,-202.24 19.88,-202.24 13.88,-196.24 13.88,-190.24 13.88,-190.24 13.88,-177.16 13.88,-177.16 13.88,-171.16 19.88,-165.16 25.88,-165.16 25.88,-165.16 261.98,-165.16 261.98,-165.16 267.98,-165.16 273.98,-171.16 273.98,-177.16 273.98,-177.16 273.98,-190.24 273.98,-190.24 273.98,-196.24 267.98,-202.24 261.98,-202.24"/>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-184.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">INTERPRETER COUNTS</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HotLoop runs interpreted, profiler counts</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.93,-233.89C143.93,-226.6 143.93,-218.9 143.93,-211.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="146.73,-212.13 143.93,-204.13 141.13,-212.13 146.73,-212.13"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M234.23,-133.16C234.23,-133.16 53.62,-133.16 53.62,-133.16 47.62,-133.16 41.63,-127.16 41.63,-121.16 41.63,-121.16 41.63,-94.58 41.63,-94.58 41.63,-88.58 47.63,-82.58 53.63,-82.58 53.63,-82.58 234.23,-82.58 234.23,-82.58 240.23,-82.58 246.23,-88.58 246.23,-94.58 246.23,-94.58 246.23,-121.16 246.23,-121.16 246.23,-127.16 240.23,-133.16 234.23,-133.16"/>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-115.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JIT LEVEL 3 THEN LEVEL 4</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">add and sumTo compiled twice</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain total 1000030000000</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.93,-164.83C143.93,-158.23 143.93,-150.51 143.93,-142.95"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="146.73,-143.06 143.93,-135.06 141.13,-143.06 146.73,-143.06"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M221.1,-50.58C221.1,-50.58 66.75,-50.58 66.75,-50.58 60.75,-50.58 54.75,-44.58 54.75,-38.58 54.75,-38.58 54.75,-12 54.75,-12 54.75,-6 60.75,0 66.75,0 66.75,0 221.1,0 221.1,0 227.1,0 233.1,-6 233.1,-12 233.1,-12 233.1,-38.58 233.1,-38.58 233.1,-44.58 227.1,-50.58 221.1,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">G1 YOUNG PAUSES</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">24M to 1M and 38M to 1M</text>
+<text xml:space="preserve" text-anchor="middle" x="143.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">kept 20 survive explicit GC</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.93,-82.26C143.93,-75.29 143.93,-67.59 143.93,-60.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="146.73,-60.54 143.93,-52.54 141.13,-60.55 146.73,-60.54"/>
+</g>
+</g>
+</svg>

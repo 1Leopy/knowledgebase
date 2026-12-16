@@ -1,0 +1,49 @@
+<svg role="img" width="621pt" height="223pt"
+ viewBox="0.00 0.00 621.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>Sealed hierarchy exhaustiveness from the lesson run: PaymentEvent permits Authorized Declined and Refunded, one switch case per subtype with the Declined record deconstructed and no default needed, so forgetting a case or adding an unlisted subtype fails at compile time instead of falling through at runtime.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 602.97,-205.49 602.97,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M356.48,-187.49C356.48,-187.49 126.38,-187.49 126.38,-187.49 120.38,-187.49 114.38,-181.49 114.38,-175.49 114.38,-175.49 114.38,-162.41 114.38,-162.41 114.38,-156.41 120.38,-150.41 126.38,-150.41 126.38,-150.41 356.48,-150.41 356.48,-150.41 362.48,-150.41 368.48,-156.41 368.48,-162.41 368.48,-162.41 368.48,-175.49 368.48,-175.49 368.48,-181.49 362.48,-187.49 356.48,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="241.43" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SEALED PaymentEvent</text>
+<text xml:space="preserve" text-anchor="middle" x="241.43" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">permits Authorized, Declined, Refunded</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M104.85,-117.41C104.85,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 104.85,-80.33 104.85,-80.33 110.85,-80.33 116.85,-86.33 116.85,-92.33 116.85,-92.33 116.85,-105.41 116.85,-105.41 116.85,-111.41 110.85,-117.41 104.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="58.42" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">case Authorized</text>
+<text xml:space="preserve" text-anchor="middle" x="58.42" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">authorized P1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M192.86,-149.88C169.29,-141.11 140.79,-130.51 116.11,-121.33"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-118.71 108.63,-118.55 115.15,-123.96 117.1,-118.71"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M329.1,-117.41C329.1,-117.41 153.75,-117.41 153.75,-117.41 147.75,-117.41 141.75,-111.41 141.75,-105.41 141.75,-105.41 141.75,-92.33 141.75,-92.33 141.75,-86.33 147.75,-80.33 153.75,-80.33 153.75,-80.33 329.1,-80.33 329.1,-80.33 335.1,-80.33 341.1,-86.33 341.1,-92.33 341.1,-92.33 341.1,-105.41 341.1,-105.41 341.1,-111.41 335.1,-117.41 329.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="241.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">case Declined id and reason</text>
+<text xml:space="preserve" text-anchor="middle" x="241.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">declined P2: insufficient funds</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M241.43,-150.06C241.43,-143.08 241.43,-134.92 241.43,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="244.23,-127.39 241.43,-119.39 238.63,-127.39 244.23,-127.39"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M486.35,-117.41C486.35,-117.41 378.5,-117.41 378.5,-117.41 372.5,-117.41 366.5,-111.41 366.5,-105.41 366.5,-105.41 366.5,-92.33 366.5,-92.33 366.5,-86.33 372.5,-80.33 378.5,-80.33 378.5,-80.33 486.35,-80.33 486.35,-80.33 492.35,-80.33 498.35,-86.33 498.35,-92.33 498.35,-92.33 498.35,-105.41 498.35,-105.41 498.35,-111.41 492.35,-117.41 486.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="432.43" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">case Refunded</text>
+<text xml:space="preserve" text-anchor="middle" x="432.43" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refunded P3 30.00</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M292.36,-149.8C317.07,-140.99 346.92,-130.35 372.7,-121.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="373.61,-123.81 380.21,-118.48 371.73,-118.53 373.61,-123.81"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M572.98,-37.08C572.98,-37.08 291.88,-37.08 291.88,-37.08 285.88,-37.08 279.88,-31.08 279.88,-25.08 279.88,-25.08 279.88,-12 279.88,-12 279.88,-6 285.88,0 291.88,0 291.88,0 572.98,0 572.98,0 578.98,0 584.98,-6 584.98,-12 584.98,-12 584.98,-25.08 584.98,-25.08 584.98,-31.08 578.98,-37.08 572.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="432.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NO DEFAULT NEEDED</text>
+<text xml:space="preserve" text-anchor="middle" x="432.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">missing case or extra subtype is a compile error</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M432.43,-79.7C432.43,-70.01 432.43,-57.89 432.43,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="435.23,-47.12 432.43,-39.12 429.63,-47.12 435.23,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="494.3" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;compiler checks all three</text>
+</g>
+</g>
+</svg>

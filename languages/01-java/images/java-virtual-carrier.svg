@@ -1,0 +1,53 @@
+<svg role="img" width="611pt" height="321pt"
+ viewBox="0.00 0.00 611.00 321.00" xmlns="http://www.w3.org/2000/svg">
+<title>Virtual threads on carrier threads traced from the lesson runs: a thousand virtual tasks sleeping 20 milliseconds finish in about 50 milliseconds on this machine because blocked virtual threads unmount and free the carrier for the next, a platform pool of 10 takes about 507 milliseconds for 100 fifty millisecond tasks in ten rounds, and at carrier parallelism 1 a synchronized held sleep serialises four tasks to about 816 milliseconds while a ReentrantLock held sleep overlaps near 203 milliseconds.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 302.57)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-302.57 593.48,-302.57 593.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M402.6,-284.57C402.6,-284.57 125.25,-284.57 125.25,-284.57 119.25,-284.57 113.25,-278.57 113.25,-272.57 113.25,-272.57 113.25,-259.49 113.25,-259.49 113.25,-253.49 119.25,-247.49 125.25,-247.49 125.25,-247.49 402.6,-247.49 402.6,-247.49 408.6,-247.49 414.6,-253.49 414.6,-259.49 414.6,-259.49 414.6,-272.57 414.6,-272.57 414.6,-278.57 408.6,-284.57 402.6,-284.57"/>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-267.18" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1000 VIRTUAL TASKS</text>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-253.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">each sleeps 20ms, sequential waiting 20000ms</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M390.6,-214.49C390.6,-214.49 137.25,-214.49 137.25,-214.49 131.25,-214.49 125.25,-208.49 125.25,-202.49 125.25,-202.49 125.25,-175.91 125.25,-175.91 125.25,-169.91 131.25,-163.91 137.25,-163.91 137.25,-163.91 390.6,-163.91 390.6,-163.91 396.6,-163.91 402.6,-169.91 402.6,-175.91 402.6,-175.91 402.6,-202.49 402.6,-202.49 402.6,-208.49 396.6,-214.49 390.6,-214.49"/>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-197.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BLOCKED VIRTUAL THREAD UNMOUNTS</text>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">carrier mounts the next virtual thread</text>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">run elapsed about 50ms this machine</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M263.93,-246.92C263.93,-240.09 263.93,-232.08 263.93,-224.27"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="266.73,-224.45 263.93,-216.45 261.13,-224.45 266.73,-224.45"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M381.98,-130.91C381.98,-130.91 145.88,-130.91 145.88,-130.91 139.88,-130.91 133.88,-124.91 133.88,-118.91 133.88,-118.91 133.88,-105.83 133.88,-105.83 133.88,-99.83 139.88,-93.83 145.88,-93.83 145.88,-93.83 381.98,-93.83 381.98,-93.83 387.98,-93.83 393.98,-99.83 393.98,-105.83 393.98,-105.83 393.98,-118.91 393.98,-118.91 393.98,-124.91 387.98,-130.91 381.98,-130.91"/>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HANDFUL OF CARRIER THREADS</text>
+<text xml:space="preserve" text-anchor="middle" x="263.93" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">platform threads, alone talking to the OS</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M263.93,-163.28C263.93,-156.15 263.93,-148.33 263.93,-141.05"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="266.73,-141.07 263.93,-133.07 261.13,-141.07 266.73,-141.07"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M215.85,-50.58C215.85,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 215.85,0 215.85,0 221.85,0 227.85,-6 227.85,-12 227.85,-12 227.85,-38.58 227.85,-38.58 227.85,-44.58 221.85,-50.58 215.85,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="113.93" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PLATFORM POOL OF 10</text>
+<text xml:space="preserve" text-anchor="middle" x="113.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">100 tasks times 50ms is 10 rounds</text>
+<text xml:space="preserve" text-anchor="middle" x="113.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">run elapsed about 507ms</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.11,-93.33C212.81,-82.38 187.72,-68.15 165.63,-55.62"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="167.3,-53.34 158.96,-51.83 164.53,-58.21 167.3,-53.34"/>
+<text xml:space="preserve" text-anchor="middle" x="230.86" y="-67.38" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;ten rounds</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M563.48,-50.58C563.48,-50.58 264.38,-50.58 264.38,-50.58 258.38,-50.58 252.38,-44.58 252.38,-38.58 252.38,-38.58 252.38,-12 252.38,-12 252.38,-6 258.38,0 264.38,0 264.38,0 563.48,0 563.48,0 569.48,0 575.48,-6 575.48,-12 575.48,-12 575.48,-38.58 575.48,-38.58 575.48,-44.58 569.48,-50.58 563.48,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="413.93" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">AT PARALLELISM 1</text>
+<text xml:space="preserve" text-anchor="middle" x="413.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">synchronized held sleep about 816ms serialised</text>
+<text xml:space="preserve" text-anchor="middle" x="413.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ReentrantLock held sleep about 203ms overlapped</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M295.74,-93.33C315.04,-82.38 340.13,-68.15 362.22,-55.62"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="363.32,-58.21 368.89,-51.83 360.55,-53.34 363.32,-58.21"/>
+<text xml:space="preserve" text-anchor="middle" x="375.3" y="-67.38" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;pinning shape</text>
+</g>
+</g>
+</svg>

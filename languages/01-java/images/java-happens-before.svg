@@ -1,0 +1,44 @@
+<svg role="img" width="770pt" height="180pt"
+ viewBox="0.00 0.00 770.00 180.00" xmlns="http://www.w3.org/2000/svg">
+<title>Happens-before edges as memory model rules pictured beside the measured race: lock release happens-before a later acquire of the same lock, a volatile write happens-before a later read of that field, thread start happens-before the thread actions and thread finish happens-before the code after join, while eight threads counting to 400000 leave the plain and volatile counters short in every trial and the locked and atomic counters exact.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 162.41)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-162.41 752.1,-162.41 752.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M227.85,-144.41C227.85,-144.41 12,-144.41 12,-144.41 6,-144.41 0,-138.41 0,-132.41 0,-132.41 0,-105.83 0,-105.83 0,-99.83 6,-93.83 12,-93.83 12,-93.83 227.85,-93.83 227.85,-93.83 233.85,-93.83 239.85,-99.83 239.85,-105.83 239.85,-105.83 239.85,-132.41 239.85,-132.41 239.85,-138.41 233.85,-144.41 227.85,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="119.93" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LOCK RULE</text>
+<text xml:space="preserve" text-anchor="middle" x="119.93" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">release happens&#45;before later acquire</text>
+<text xml:space="preserve" text-anchor="middle" x="119.93" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">of the same lock</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M464.98,-50.58C464.98,-50.58 270.88,-50.58 270.88,-50.58 264.88,-50.58 258.88,-44.58 258.88,-38.58 258.88,-38.58 258.88,-12 258.88,-12 258.88,-6 264.88,0 270.88,0 270.88,0 464.98,0 464.98,0 470.98,0 476.98,-6 476.98,-12 476.98,-12 476.98,-38.58 476.98,-38.58 476.98,-44.58 470.98,-50.58 464.98,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="367.93" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEASURED RACE</text>
+<text xml:space="preserve" text-anchor="middle" x="367.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain and volatile short of 400000</text>
+<text xml:space="preserve" text-anchor="middle" x="367.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">locked and atomic exact 400000</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M156.95,-93.36C172.3,-83.94 190.6,-73.76 208.18,-66.58 221.33,-61.21 235.4,-56.4 249.53,-52.14"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="249.98,-54.93 256.87,-49.99 248.41,-49.55 249.98,-54.93"/>
+<text xml:space="preserve" text-anchor="middle" x="285.05" y="-67.38" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;rules modelled, race measured</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M458.98,-144.41C458.98,-144.41 276.88,-144.41 276.88,-144.41 270.88,-144.41 264.88,-138.41 264.88,-132.41 264.88,-132.41 264.88,-105.83 264.88,-105.83 264.88,-99.83 270.88,-93.83 276.88,-93.83 276.88,-93.83 458.98,-93.83 458.98,-93.83 464.98,-93.83 470.98,-99.83 470.98,-105.83 470.98,-105.83 470.98,-132.41 470.98,-132.41 470.98,-138.41 464.98,-144.41 458.98,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="367.93" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VOLATILE RULE</text>
+<text xml:space="preserve" text-anchor="middle" x="367.93" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">write happens&#45;before later read</text>
+<text xml:space="preserve" text-anchor="middle" x="367.93" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">of the same field</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M367.93,-93.51C367.93,-83.32 367.93,-71.33 367.93,-60.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="370.73,-60.48 367.93,-52.48 365.13,-60.48 370.73,-60.48"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M722.1,-144.41C722.1,-144.41 507.75,-144.41 507.75,-144.41 501.75,-144.41 495.75,-138.41 495.75,-132.41 495.75,-132.41 495.75,-105.83 495.75,-105.83 495.75,-99.83 501.75,-93.83 507.75,-93.83 507.75,-93.83 722.1,-93.83 722.1,-93.83 728.1,-93.83 734.1,-99.83 734.1,-105.83 734.1,-105.83 734.1,-132.41 734.1,-132.41 734.1,-138.41 728.1,-144.41 722.1,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="614.92" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">START AND JOIN RULES</text>
+<text xml:space="preserve" text-anchor="middle" x="614.92" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">start happens&#45;before thread actions</text>
+<text xml:space="preserve" text-anchor="middle" x="614.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">finish happens&#45;before code after join</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M548.08,-93.27C515.82,-81.27 476.97,-66.83 443.62,-54.43"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="444.71,-51.85 436.24,-51.69 442.76,-57.1 444.71,-51.85"/>
+</g>
+</g>
+</svg>

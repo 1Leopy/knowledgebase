@@ -1,0 +1,40 @@
+<svg role="img" width="431pt" height="223pt"
+ viewBox="0.00 0.00 431.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>The stream laziness trace from the lesson run: building a stream of peeks filter and map prints nothing at all, then the terminal toList pulls one element at a time giving source 1, source 2, after filter 2, source 3, source 4, after filter 4 and the result 20 40, while anyMatch stops after seeing 3 of 6 elements when it finds a match.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 413.23,-205.49 413.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M287.85,-187.49C287.85,-187.49 87.75,-187.49 87.75,-187.49 81.75,-187.49 75.75,-181.49 75.75,-175.49 75.75,-175.49 75.75,-162.41 75.75,-162.41 75.75,-156.41 81.75,-150.41 87.75,-150.41 87.75,-150.41 287.85,-150.41 287.85,-150.41 293.85,-150.41 299.85,-156.41 299.85,-162.41 299.85,-162.41 299.85,-175.49 299.85,-175.49 299.85,-181.49 293.85,-187.49 287.85,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="187.8" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BUILD THE PIPELINE</text>
+<text xml:space="preserve" text-anchor="middle" x="187.8" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">peek, filter, map: nothing prints yet</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M363.6,-117.41C363.6,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 363.6,-80.33 363.6,-80.33 369.6,-80.33 375.6,-86.33 375.6,-92.33 375.6,-92.33 375.6,-105.41 375.6,-105.41 375.6,-111.41 369.6,-117.41 363.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="187.8" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TERMINAL toList PULLS</text>
+<text xml:space="preserve" text-anchor="middle" x="187.8" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">source 1, source 2, passed 2, source 3, source 4, passed 4</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.8,-150.06C187.8,-143.08 187.8,-134.92 187.8,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.6,-127.39 187.8,-119.39 185,-127.39 190.6,-127.39"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M151.23,-37.08C151.23,-37.08 16.38,-37.08 16.38,-37.08 10.38,-37.08 4.38,-31.08 4.38,-25.08 4.38,-25.08 4.38,-12 4.38,-12 4.38,-6 10.38,0 16.38,0 16.38,0 151.23,0 151.23,0 157.23,0 163.23,-6 163.23,-12 163.23,-12 163.23,-25.08 163.23,-25.08 163.23,-31.08 157.23,-37.08 151.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="83.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RESULT 20 40</text>
+<text xml:space="preserve" text-anchor="middle" x="83.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the mapped evens only</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M163.68,-79.7C149.24,-68.83 130.73,-54.89 115.16,-43.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.07,-41.1 109,-38.52 113.7,-45.57 117.07,-41.1"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M383.23,-37.08C383.23,-37.08 200.38,-37.08 200.38,-37.08 194.38,-37.08 188.38,-31.08 188.38,-25.08 188.38,-25.08 188.38,-12 188.38,-12 188.38,-6 194.38,0 200.38,0 200.38,0 383.23,0 383.23,0 389.23,0 395.23,-6 395.23,-12 395.23,-12 395.23,-25.08 395.23,-25.08 395.23,-31.08 389.23,-37.08 383.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="291.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">anyMatch SHORT&#45;CIRCUITS</text>
+<text xml:space="preserve" text-anchor="middle" x="291.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">found at 3, saw 3 of 6 elements</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.92,-79.7C226.36,-68.83 244.87,-54.89 260.44,-43.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="261.9,-45.57 266.6,-38.52 258.53,-41.1 261.9,-45.57"/>
+<text xml:space="preserve" text-anchor="middle" x="272.28" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;early stop</text>
+</g>
+</g>
+</svg>
