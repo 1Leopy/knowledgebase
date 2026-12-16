@@ -1,0 +1,48 @@
+<svg role="img" width="635pt" height="247pt"
+ viewBox="0.00 0.00 635.00 247.00" xmlns="http://www.w3.org/2000/svg">
+<title>ORM query shapes modelled, never observed from a running Hibernate: loading 100 transactions then touching each lazy merchant costs 101 queries where one JOIN FETCH costs 1 and batch fetching ten at a time costs 11, a managed entity is dirty checked and flushed at commit without any save call as the plain Java fake run showed for one row, and touching a lazy relationship after the session closed is refused, with the cross links to the EF Core counting in backend frameworks and the B tree internals in databases carried in the lesson text.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 229.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-229.24 617.1,-229.24 617.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M274.35,-204.49C274.35,-204.49 12,-204.49 12,-204.49 6,-204.49 0,-198.49 0,-192.49 0,-192.49 0,-179.41 0,-179.41 0,-173.41 6,-167.41 12,-167.41 12,-167.41 274.35,-167.41 274.35,-167.41 280.35,-167.41 286.35,-173.41 286.35,-179.41 286.35,-179.41 286.35,-192.49 286.35,-192.49 286.35,-198.49 280.35,-204.49 274.35,-204.49"/>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-187.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LAZY TOUCHES &#45; MODELLED</text>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-173.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 list query plus 100 merchant queries = 101</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M255.6,-117.41C255.6,-117.41 30.75,-117.41 30.75,-117.41 24.75,-117.41 18.75,-111.41 18.75,-105.41 18.75,-105.41 18.75,-92.33 18.75,-92.33 18.75,-86.33 24.75,-80.33 30.75,-80.33 30.75,-80.33 255.6,-80.33 255.6,-80.33 261.6,-80.33 267.6,-86.33 267.6,-92.33 267.6,-92.33 267.6,-105.41 267.6,-105.41 267.6,-111.41 261.6,-117.41 255.6,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JOIN FETCH &#45; MODELLED</text>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one query carries rows and merchants</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.18,-166.91C143.18,-155.4 143.18,-140.27 143.18,-127.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="145.98,-127.4 143.18,-119.4 140.38,-127.4 145.98,-127.4"/>
+<text xml:space="preserve" text-anchor="middle" x="235.43" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;the N plus 1 trap and its one query fix</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M243.23,-37.08C243.23,-37.08 43.12,-37.08 43.12,-37.08 37.12,-37.08 31.13,-31.08 31.13,-25.08 31.13,-25.08 31.13,-12 31.13,-12 31.13,-6 37.13,0 43.13,0 43.13,0 243.23,0 243.23,0 249.23,0 255.23,-6 255.23,-12 255.23,-12 255.23,-25.08 255.23,-25.08 255.23,-31.08 249.23,-37.08 243.23,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BATCH FETCH TEN &#45; MODELLED</text>
+<text xml:space="preserve" text-anchor="middle" x="143.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 plus 10 queries = 11</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.18,-79.7C143.18,-70.01 143.18,-57.89 143.18,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="145.98,-47.12 143.18,-39.12 140.38,-47.12 145.98,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="180.3" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;middle ground</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M587.1,-211.24C587.1,-211.24 323.25,-211.24 323.25,-211.24 317.25,-211.24 311.25,-205.24 311.25,-199.24 311.25,-199.24 311.25,-172.66 311.25,-172.66 311.25,-166.66 317.25,-160.66 323.25,-160.66 323.25,-160.66 587.1,-160.66 587.1,-160.66 593.1,-160.66 599.1,-166.66 599.1,-172.66 599.1,-172.66 599.1,-199.24 599.1,-199.24 599.1,-205.24 593.1,-211.24 587.1,-211.24"/>
+<text xml:space="preserve" text-anchor="middle" x="455.18" y="-193.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LIFECYCLE OVER FAKES, RUN IN JAVAC</text>
+<text xml:space="preserve" text-anchor="middle" x="455.18" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">transient to managed, edit flushed at commit</text>
+<text xml:space="preserve" text-anchor="middle" x="455.18" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">detached edits not flushed, removed dropped</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M560.85,-117.41C560.85,-117.41 349.5,-117.41 349.5,-117.41 343.5,-117.41 337.5,-111.41 337.5,-105.41 337.5,-105.41 337.5,-92.33 337.5,-92.33 337.5,-86.33 343.5,-80.33 349.5,-80.33 349.5,-80.33 560.85,-80.33 560.85,-80.33 566.85,-80.33 572.85,-86.33 572.85,-92.33 572.85,-92.33 572.85,-105.41 572.85,-105.41 572.85,-111.41 566.85,-117.41 560.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="455.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LAZY AFTER CLOSE &#45; REFUSED</text>
+<text xml:space="preserve" text-anchor="middle" x="455.18" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">could not initialize proxy, no Session</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M455.18,-160.34C455.18,-149.97 455.18,-137.86 455.18,-127.21"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="457.98,-127.45 455.18,-119.45 452.38,-127.45 457.98,-127.45"/>
+<text xml:space="preserve" text-anchor="middle" x="521.17" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;session state decides both</text>
+</g>
+</g>
+</svg>

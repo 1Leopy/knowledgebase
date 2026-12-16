@@ -1,0 +1,44 @@
+<svg role="img" width="355pt" height="344pt"
+ viewBox="0.00 0.00 355.00 344.00" xmlns="http://www.w3.org/2000/svg">
+<title>Batch insert sizing modelled as arithmetic beside the SQL shapes that were run: one insert per row sends 500000 round trips and at about 2 milliseconds each the arithmetic alone is 1000 seconds, chunking 500 rows per trip collapses that to 1000 round trips, the multi values insert shape ran against scratch Postgres inserting 5 rows totalling 150.00, and rebuilding a dropped unique index after loading a duplicate hash failed loudly naming the duplicated key, with every JDBC timing and driver rewrite gain labelled the original MySQL projects claim because no driver jar was available.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 326.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-326.32 337.05,-326.32 337.05,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M255.23,-308.32C255.23,-308.32 27.38,-308.32 27.38,-308.32 21.38,-308.32 15.38,-302.32 15.38,-296.32 15.38,-296.32 15.38,-269.74 15.38,-269.74 15.38,-263.74 21.38,-257.74 27.38,-257.74 27.38,-257.74 255.23,-257.74 255.23,-257.74 261.23,-257.74 267.23,-263.74 267.23,-269.74 267.23,-269.74 267.23,-296.32 267.23,-296.32 267.23,-302.32 261.23,-308.32 255.23,-308.32"/>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-290.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE INSERT PER ROW &#45; MODELLED</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-277.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">500000 round trips, about 2ms each</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-263.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1000 seconds of arithmetic</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M267.6,-214.49C267.6,-214.49 15,-214.49 15,-214.49 9,-214.49 3,-208.49 3,-202.49 3,-202.49 3,-189.41 3,-189.41 3,-183.41 9,-177.41 15,-177.41 15,-177.41 267.6,-177.41 267.6,-177.41 273.6,-177.41 279.6,-183.41 279.6,-189.41 279.6,-189.41 279.6,-202.49 279.6,-202.49 279.6,-208.49 273.6,-214.49 267.6,-214.49"/>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-197.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CHUNK 500 ROWS &#45; MODELLED</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1000 round trips for the same 500000 rows</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M141.3,-257.42C141.3,-247.05 141.3,-234.94 141.3,-224.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.1,-224.53 141.3,-216.53 138.5,-224.53 144.1,-224.53"/>
+<text xml:space="preserve" text-anchor="middle" x="230.18" y="-231.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;collapse N trips to N over batch size</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M261.23,-134.16C261.23,-134.16 21.38,-134.16 21.38,-134.16 15.38,-134.16 9.38,-128.16 9.38,-122.16 9.38,-122.16 9.38,-95.58 9.38,-95.58 9.38,-89.58 15.38,-83.58 21.38,-83.58 21.38,-83.58 261.23,-83.58 261.23,-83.58 267.23,-83.58 273.23,-89.58 273.23,-95.58 273.23,-95.58 273.23,-122.16 273.23,-122.16 273.23,-128.16 267.23,-134.16 261.23,-134.16"/>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-116.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MULTI&#45;VALUES SHAPE &#45; SQL VERIFIED</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-103.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 rows inserted, total 150.00</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">via psql, not JDBC</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M141.3,-176.91C141.3,-167.3 141.3,-155.17 141.3,-143.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.1,-144.18 141.3,-136.18 138.5,-144.18 144.1,-144.18"/>
+<text xml:space="preserve" text-anchor="middle" x="214.05" y="-150.96" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;shape runs, timings modelled</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M270.6,-50.58C270.6,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 270.6,0 270.6,0 276.6,0 282.6,-6 282.6,-12 282.6,-12 282.6,-38.58 282.6,-38.58 282.6,-44.58 276.6,-50.58 270.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DROP, LOAD, REBUILD &#45; SQL VERIFIED</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">duplicate hash loaded while index was gone</text>
+<text xml:space="preserve" text-anchor="middle" x="141.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rebuild refused, key named</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M141.3,-82.95C141.3,-75.83 141.3,-67.95 141.3,-60.39"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.1,-60.57 141.3,-52.57 138.5,-60.57 144.1,-60.57"/>
+</g>
+</g>
+</svg>

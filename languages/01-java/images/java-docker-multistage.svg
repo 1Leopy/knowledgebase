@@ -1,0 +1,54 @@
+<svg role="img" width="497pt" height="344pt"
+ viewBox="0.00 0.00 497.00 344.00" xmlns="http://www.w3.org/2000/svg">
+<title>The multi stage Docker build flow pictured as labelled shapes beside the jar that was built and run for real: a builder stage with the full JDK compiles the sources and packages one jar, the copied layer carries only that jar into a runtime stage with no source tree and no build tools, the entrypoint runs java -jar app.jar, the same jar printed hello from the jar world locally under plain javac and jar, and the image build itself is a fragment because the single bounded pull of the Temurin base timed out with nothing landed.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 326.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-326.32 478.73,-326.32 478.73,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M440.1,-214.49C440.1,-214.49 254.25,-214.49 254.25,-214.49 248.25,-214.49 242.25,-208.49 242.25,-202.49 242.25,-202.49 242.25,-175.91 242.25,-175.91 242.25,-169.91 248.25,-163.91 254.25,-163.91 254.25,-163.91 440.1,-163.91 440.1,-163.91 446.1,-163.91 452.1,-169.91 452.1,-175.91 452.1,-175.91 452.1,-202.49 452.1,-202.49 452.1,-208.49 446.1,-214.49 440.1,-214.49"/>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-197.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BUILDER STAGE &#45; FRAGMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">full JDK, sources copied in</text>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">javac and jar build app.jar</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M448.73,-130.91C448.73,-130.91 245.62,-130.91 245.62,-130.91 239.62,-130.91 233.62,-124.91 233.62,-118.91 233.62,-118.91 233.62,-92.33 233.62,-92.33 233.62,-86.33 239.62,-80.33 245.62,-80.33 245.62,-80.33 448.73,-80.33 448.73,-80.33 454.73,-80.33 460.73,-86.33 460.73,-92.33 460.73,-92.33 460.73,-118.91 460.73,-118.91 460.73,-124.91 454.73,-130.91 448.73,-130.91"/>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">COPY ONLY THE JAR</text>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">&#45;&#45;from builder carries app.jar alone</text>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no sources, no build cache</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M347.18,-163.28C347.18,-156.16 347.18,-148.28 347.18,-140.72"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="349.98,-140.9 347.18,-132.9 344.38,-140.9 349.98,-140.9"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M252.48,-37.08C252.48,-37.08 65.88,-37.08 65.88,-37.08 59.88,-37.08 53.88,-31.08 53.88,-25.08 53.88,-25.08 53.88,-12 53.88,-12 53.88,-6 59.88,0 65.88,0 65.88,0 252.48,0 252.48,0 258.48,0 264.48,-6 264.48,-12 264.48,-12 264.48,-25.08 264.48,-25.08 264.48,-31.08 258.48,-37.08 252.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="159.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RUNTIME STAGE &#45; FRAGMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="159.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">entrypoint java &#45;jar app.jar</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M293.7,-79.81C275.19,-71.27 254.3,-61.7 235.18,-53.08 226.79,-49.3 217.87,-45.33 209.2,-41.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="210.48,-38.99 202.03,-38.31 208.21,-44.11 210.48,-38.99"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M196.35,-130.91C196.35,-130.91 12,-130.91 12,-130.91 6,-130.91 0,-124.91 0,-118.91 0,-118.91 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 196.35,-80.33 196.35,-80.33 202.35,-80.33 208.35,-86.33 208.35,-92.33 208.35,-92.33 208.35,-118.91 208.35,-118.91 208.35,-124.91 202.35,-130.91 196.35,-130.91"/>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JAR RUN LOCALLY FOR REAL</text>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">plain javac plus jar, java &#45;jar</text>
+<text xml:space="preserve" text-anchor="middle" x="104.17" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">hello from the jar, world</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M120.08,-80.01C127.06,-69.22 135.26,-56.54 142.34,-45.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.68,-47.12 146.67,-38.88 139.98,-44.08 144.68,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="182.73" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;the measured half</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M448.73,-308.32C448.73,-308.32 245.62,-308.32 245.62,-308.32 239.62,-308.32 233.62,-302.32 233.62,-296.32 233.62,-296.32 233.62,-269.74 233.62,-269.74 233.62,-263.74 239.62,-257.74 245.62,-257.74 245.62,-257.74 448.73,-257.74 448.73,-257.74 454.73,-257.74 460.73,-263.74 460.73,-269.74 460.73,-269.74 460.73,-296.32 460.73,-296.32 460.73,-302.32 454.73,-308.32 448.73,-308.32"/>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-290.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ONE PULL ATTEMPT, TIMED OUT</text>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-277.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">eclipse&#45;temurin base never landed</text>
+<text xml:space="preserve" text-anchor="middle" x="347.18" y="-263.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no image built, none claimed</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M347.18,-257.42C347.18,-247.23 347.18,-235.24 347.18,-224.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="349.98,-224.39 347.18,-216.39 344.38,-224.39 349.98,-224.39"/>
+<text xml:space="preserve" text-anchor="middle" x="387.3" y="-231.29" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;the missing half</text>
+</g>
+</g>
+</svg>
