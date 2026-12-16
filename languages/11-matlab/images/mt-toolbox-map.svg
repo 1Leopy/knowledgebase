@@ -1,0 +1,48 @@
+<svg role="img" width="563pt" height="259pt"
+ viewBox="0.00 0.00 563.00 259.00" xmlns="http://www.w3.org/2000/svg">
+<title>Toolbox capability map as a labelled modelled schematic: core MATLAB supplies matrices and plots, the Signal Processing shape models convolution of 1 2 3 4 with 1 2 1 giving 1 4 8 12 11 4, the Control shape models a pole at minus 2 with value one half at zero, the Image shape models a threshold leaving two bright cells, and the Symbolic Math shape is adjacent and taught in lesson 07, with toolbox command spellings as labelled fragments and every number computed in Python not captured from MATLAB.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 241.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-241.08 545.45,-241.08 545.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M265.35,-130.08C265.35,-130.08 12,-130.08 12,-130.08 6,-130.08 0,-124.08 0,-118.08 0,-118.08 0,-105 0,-105 0,-99 6,-93 12,-93 12,-93 265.35,-93 265.35,-93 271.35,-93 277.35,-99 277.35,-105 277.35,-105 277.35,-118.08 277.35,-118.08 277.35,-124.08 271.35,-130.08 265.35,-130.08"/>
+<text xml:space="preserve" text-anchor="middle" x="138.68" y="-112.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">core MATLAB</text>
+<text xml:space="preserve" text-anchor="middle" x="138.68" y="-99.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">matrices, files and plots from lessons 01&#45;04</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M503.08,-223.08C503.08,-223.08 333.73,-223.08 333.73,-223.08 327.73,-223.08 321.73,-217.08 321.73,-211.08 321.73,-211.08 321.73,-198 321.73,-198 321.73,-192 327.73,-186 333.73,-186 333.73,-186 503.08,-186 503.08,-186 509.08,-186 515.08,-192 515.08,-198 515.08,-198 515.08,-211.08 515.08,-211.08 515.08,-217.08 509.08,-223.08 503.08,-223.08"/>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-205.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Signal Processing shape</text>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-192.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">conv modelled: 1 4 8 12 11 4</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M189.1,-130.65C222.77,-143.41 268.5,-160.23 309.35,-173.54 318.97,-176.67 329.12,-179.81 339.19,-182.81"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="338.09,-185.41 346.56,-184.99 339.68,-180.04 338.09,-185.41"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M495.2,-161.08C495.2,-161.08 341.6,-161.08 341.6,-161.08 335.6,-161.08 329.6,-155.08 329.6,-149.08 329.6,-149.08 329.6,-136 329.6,-136 329.6,-130 335.6,-124 341.6,-124 341.6,-124 495.2,-124 495.2,-124 501.2,-124 507.2,-130 507.2,-136 507.2,-136 507.2,-149.08 507.2,-149.08 507.2,-155.08 501.2,-161.08 495.2,-161.08"/>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-143.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Control shape</text>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-130.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pole at &#45;2, value at 0 is 1/2</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.72,-126.95C291.88,-128.53 306.05,-130.11 319.64,-131.63"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="319.19,-134.39 327.45,-132.5 319.81,-128.83 319.19,-134.39"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M515.45,-99.08C515.45,-99.08 321.35,-99.08 321.35,-99.08 315.35,-99.08 309.35,-93.08 309.35,-87.08 309.35,-87.08 309.35,-74 309.35,-74 309.35,-68 315.35,-62 321.35,-62 321.35,-62 515.45,-62 515.45,-62 521.45,-62 527.45,-68 527.45,-74 527.45,-74 527.45,-87.08 527.45,-87.08 527.45,-93.08 521.45,-99.08 515.45,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Image shape</text>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">threshold modelled: 2 bright cells</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.72,-96.13C285.09,-95.31 292.47,-94.49 299.76,-93.67"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="299.81,-96.48 307.45,-92.81 299.19,-90.92 299.81,-96.48"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M503.08,-37.08C503.08,-37.08 333.73,-37.08 333.73,-37.08 327.73,-37.08 321.73,-31.08 321.73,-25.08 321.73,-25.08 321.73,-12 321.73,-12 321.73,-6 327.73,0 333.73,0 333.73,0 503.08,0 503.08,0 509.08,0 515.08,-6 515.08,-12 515.08,-12 515.08,-25.08 515.08,-25.08 515.08,-31.08 509.08,-37.08 503.08,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Symbolic Math shape</text>
+<text xml:space="preserve" text-anchor="middle" x="418.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">adjacent, taught in lesson 07</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M189.1,-92.43C222.77,-79.67 268.5,-62.85 309.35,-49.54 318.97,-46.41 329.12,-43.27 339.19,-40.27"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="339.68,-43.04 346.56,-38.09 338.09,-37.67 339.68,-43.04"/>
+</g>
+</g>
+</svg>

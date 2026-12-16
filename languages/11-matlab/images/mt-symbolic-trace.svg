@@ -1,0 +1,39 @@
+<svg role="img" width="433pt" height="135pt"
+ viewBox="0.00 0.00 433.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Symbolic expand differentiate and solve trace as a labelled modelled diagram computed in Python not MATLAB output: the product x plus 1 times x plus 2 expands to x squared plus 3x plus 2, differentiating gives 2x plus 3, integrating term by term gives a cubic with coefficients one third and three halves, and solving gives roots minus 1 and minus 2 verified by substitution, with syms expand diff int and solve spellings as labelled fragments.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 415.3,-117.08 415.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M88.35,-68.08C88.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 88.35,-31 88.35,-31 94.35,-31 100.35,-37 100.35,-43 100.35,-43 100.35,-56.08 100.35,-56.08 100.35,-62.08 94.35,-68.08 88.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="50.18" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">factored form</text>
+<text xml:space="preserve" text-anchor="middle" x="50.18" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">(x+1)(x+2)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M243.2,-68.08C243.2,-68.08 144.35,-68.08 144.35,-68.08 138.35,-68.08 132.35,-62.08 132.35,-56.08 132.35,-56.08 132.35,-43 132.35,-43 132.35,-37 138.35,-31 144.35,-31 144.35,-31 243.2,-31 243.2,-31 249.2,-31 255.2,-37 255.2,-43 255.2,-43 255.2,-56.08 255.2,-56.08 255.2,-62.08 249.2,-68.08 243.2,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="193.78" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">expand modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="193.78" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">x^2+3x+2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M100.7,-49.54C107.77,-49.54 115.14,-49.54 122.51,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="122.31,-52.34 130.31,-49.54 122.3,-46.74 122.31,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M378.93,-99.08C378.93,-99.08 305.57,-99.08 305.57,-99.08 299.57,-99.08 293.57,-93.08 293.57,-87.08 293.57,-87.08 293.57,-74 293.57,-74 293.57,-68 299.57,-62 305.57,-62 305.57,-62 378.93,-62 378.93,-62 384.93,-62 390.93,-68 390.93,-74 390.93,-74 390.93,-87.08 390.93,-87.08 390.93,-93.08 384.93,-99.08 378.93,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="342.25" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">diff modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="342.25" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2x+3</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M255.62,-62.42C265.05,-64.41 274.77,-66.47 284.11,-68.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="283.43,-71.16 291.83,-70.08 284.59,-65.69 283.43,-71.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M385.3,-37.08C385.3,-37.08 299.2,-37.08 299.2,-37.08 293.2,-37.08 287.2,-31.08 287.2,-25.08 287.2,-25.08 287.2,-12 287.2,-12 287.2,-6 293.2,0 299.2,0 299.2,0 385.3,0 385.3,0 391.3,0 397.3,-6 397.3,-12 397.3,-12 397.3,-25.08 397.3,-25.08 397.3,-31.08 391.3,-37.08 385.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="342.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">solve modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="342.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">roots &#45;1 and &#45;2</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M255.62,-36.66C262.92,-35.12 270.38,-33.54 277.71,-31.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="278.18,-34.75 285.43,-30.35 277.02,-29.27 278.18,-34.75"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg role="img" width="651pt" height="166pt"
+ viewBox="0.00 0.00 651.00 166.00" xmlns="http://www.w3.org/2000/svg">
+<title>External data interchange flow as a labelled modelled schematic: MATLAB writes the table 1 2 3 and 4 5 6 as comma separated text 1 comma 2 comma 3 then a new line, another program reads that text back and the parsed table equals the original, exact decimals 0.5 and 1.25 round trip exactly while one third rounded to two places loses one three hundredth, with process Python engine and COM spellings as labelled fragments and the round trip computed in Python not run in MATLAB.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 148.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-148.08 632.8,-148.08 632.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M124.35,-68.08C124.35,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 124.35,-31 124.35,-31 130.35,-31 136.35,-37 136.35,-43 136.35,-43 136.35,-56.08 136.35,-56.08 136.35,-62.08 130.35,-68.08 124.35,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="68.17" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MATLAB table</text>
+<text xml:space="preserve" text-anchor="middle" x="68.17" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 2 3 / 4 5 6, 2 by 3</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M327.95,-99.08C327.95,-99.08 236.6,-99.08 236.6,-99.08 230.6,-99.08 224.6,-93.08 224.6,-87.08 224.6,-87.08 224.6,-74 224.6,-74 224.6,-68 230.6,-62 236.6,-62 236.6,-62 327.95,-62 327.95,-62 333.95,-62 339.95,-68 339.95,-74 339.95,-74 339.95,-87.08 339.95,-87.08 339.95,-93.08 333.95,-99.08 327.95,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="282.27" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">text file</text>
+<text xml:space="preserve" text-anchor="middle" x="282.27" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1,2,3 then 4,5,6</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M136.87,-59.43C161.81,-63.08 190.02,-67.2 214.85,-70.83"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="214.36,-73.59 222.69,-71.98 215.17,-68.05 214.36,-73.59"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M384.2,-37.08C384.2,-37.08 180.35,-37.08 180.35,-37.08 174.35,-37.08 168.35,-31.08 168.35,-25.08 168.35,-25.08 168.35,-12 168.35,-12 168.35,-6 174.35,0 180.35,0 180.35,0 384.2,0 384.2,0 390.2,0 396.2,-6 396.2,-12 396.2,-12 396.2,-25.08 396.2,-25.08 396.2,-31.08 390.2,-37.08 384.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="282.27" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fragments only</text>
+<text xml:space="preserve" text-anchor="middle" x="282.27" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">system, pyrun, actxserver spellings</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M136.87,-39.65C143.86,-38.62 151.1,-37.57 158.46,-36.49"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="158.82,-39.27 166.33,-35.34 158.01,-33.73 158.82,-39.27"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M602.8,-130.08C602.8,-130.08 440.2,-130.08 440.2,-130.08 434.2,-130.08 428.2,-124.08 428.2,-118.08 428.2,-118.08 428.2,-105 428.2,-105 428.2,-99 434.2,-93 440.2,-93 440.2,-93 602.8,-93 602.8,-93 608.8,-93 614.8,-99 614.8,-105 614.8,-105 614.8,-118.08 614.8,-118.08 614.8,-124.08 608.8,-130.08 602.8,-130.08"/>
+<text xml:space="preserve" text-anchor="middle" x="521.5" y="-112.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">other program reads text</text>
+<text xml:space="preserve" text-anchor="middle" x="521.5" y="-99.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">parsed table equals original</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M340.4,-88C363.82,-91.07 391.67,-94.7 418.38,-98.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="417.97,-100.97 426.27,-99.23 418.7,-95.41 417.97,-100.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M588.55,-68.08C588.55,-68.08 454.45,-68.08 454.45,-68.08 448.45,-68.08 442.45,-62.08 442.45,-56.08 442.45,-56.08 442.45,-43 442.45,-43 442.45,-37 448.45,-31 454.45,-31 454.45,-31 588.55,-31 588.55,-31 594.55,-31 600.55,-37 600.55,-43 600.55,-43 600.55,-56.08 600.55,-56.08 600.55,-62.08 594.55,-68.08 588.55,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="521.5" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rounding warning</text>
+<text xml:space="preserve" text-anchor="middle" x="521.5" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1/3 to 0.33 loses 1/300</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M340.4,-73.08C368.1,-69.46 401.99,-65.03 432.86,-60.99"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="432.84,-63.82 440.41,-60.01 432.11,-58.27 432.84,-63.82"/>
+</g>
+</g>
+</svg>

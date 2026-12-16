@@ -4,7 +4,7 @@
 
 **MATLAB is a programming environment built for numbers: you type maths on matrices, plot the results, and reach for toolboxes for control, signals and more.**
 
-Every lesson here is planned but not written yet, so each one shows as Coming soon.
+**Conversion status:** **the whole subject written to the teaching standard Dec 2026** (batches 1–2: lessons 01–07, ~27,800 words across lessons 00–07 by `wc -w`; What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no MATLAB, Octave, numpy or sympy exists on the recording machine, so programmes are labelled written-not-run and every numeric/symbolic claim is computed in pure-Python models with MATLAB semantics encoded explicitly — toolbox/external/symbolic spellings are labelled fragments, convolution and interchange traces computed, no MATLAB output claimed anywhere). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread.
 
 ## Where to start
 
@@ -19,4 +19,4 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## About this course
 
-- **Status:** planned on 2026-12-05 from the SSG 340 (Technical Computing Laboratory) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Every lesson is a stub for now.
+- **Status:** planned on 2026-12-05 from the SSG 340 (Technical Computing Laboratory) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Lessons 01–07 written Dec 2026 (batches 1–2).
