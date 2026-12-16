@@ -46,8 +46,6 @@ Resource loading is that roster counted hour by hour: every activity at its plan
 ## Four short notes
 <!-- bite: 101bd160-1ae3-47fb-8e7d-dfdfefa7e717 -->
 
-Asked every year, about 2 marks each.
-
 1. **Resource allocation**: This is assigning the required resources to each activity, in the right amount and at the right time. Two workers to dig the holes, from day 0 to day 3.
 2. **Resource loading**: This is the amount of a resource the project needs, activity by activity and period by period. It changes through the project, and plotting it gives a resource profile, usually drawn as a histogram.
 3. **Resource scheduling**: This is fixing the start and finish times of activities so that resource limits are respected, or so that the demand is as even as possible.
@@ -82,6 +80,17 @@ Now put every activity at its earliest start from lesson 14 and add up the worke
 
 The histogram shows what the network couldn't: the plan needs **4 workers** on days 3 to 5, then drops to **1** for three days. If the builder has only three people, this plan is impossible as drawn. If they hire a fourth for the whole job, that person stands idle most of the time. Either way, the uneven profile costs money. Lessons 28 and 29 are about fixing that.
 
+## Resource loading on one page
+<!-- bite: 462e5943-bf26-45cb-870f-a54229043677 -->
+
+1. **Allocate:** note how many of the resource (workers, say) each activity needs.
+2. **Place** every activity at its earliest start, from the CPM forward pass.
+3. **Load each day:** add the workers of every activity running that day. Split the timeline wherever an activity starts or ends.
+4. **Draw the histogram:** days across, workers up. The tallest bar is the peak.
+5. **Workload** of one person $=$ days worked $\times$ hours per day, in person-hours. Turn "2 hours less" or "half" into hours per day first.
+
+**Shortcuts and traps:** an activity on days $3$ to $5$ covers day 3–4 and day 4–5, not day 5–6. The total work, workers $\times$ duration summed over activities, is the area under the histogram: $27$ worker-days on the fence. It is a quick check, because moving activities never changes it.
+
 ## Worked example 2: the 2024/25 workload table
 <!-- bite: 83cbaf5f-fd9b-4e1b-b1ba-46c95735600c -->
 
@@ -106,7 +115,7 @@ First turn the words into hours per day: Oluwatobi and Ginika 8 − 2 = 6; Jesus
 | Josiah | 6 | 8 | 48 |
 | **Total** | | | **114** |
 
-The 2019/20 version uses other names and says "Stephen works for half the time Mohammed worked", which clashes with the line before it. Read your paper carefully and write down which reading you used.
+The 2019/20 version uses other names and says "Stephen works for half the time Mohammed worked", which clashes with the line before it. When wording is ambiguous like this, write down which reading you used.
 
 ## Worked example 3: finding a peak on a fresh overlap
 <!-- bite: 855f6656-55b2-4bb9-bfad-9845612ef982 -->

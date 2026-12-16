@@ -22,7 +22,7 @@ After this lesson you will be able to:
 
 Unconstrained, this network takes 13.33 weeks. With the staff limits it takes 30.83 — where did seventeen weeks go?
 
-**Formula.** Brooks' five steps (lesson 32) on two resources, priorities from lesson 31's scaled CAF, clock jumping finish to finish.
+**Formula.** Brooks' six steps (lesson 32) on two resources, priorities from lesson 31's scaled CAF, clock jumping finish to finish.
 
 **Knowns:** the eight tasks with durations, predecessors, staff needs and scaled CAF in the next section; availability $(8, 10)$.
 
@@ -151,7 +151,7 @@ The 2020/21 paper (Question 4) asks the same thing with w = 0.4 and limits of 10
 ## Worked example 2: a fresh two-resource run with a starved task
 <!-- bite: 2d0c8cd0-8b38-4d95-886e-88f06b36b463 -->
 
-**Formula.** Brooks' five steps on two resources, priorities given, clock jumping from finish to finish.
+**Formula.** Brooks' six steps on two resources, priorities given, clock jumping from finish to finish.
 
 **Knowns:** availability $(6, 4)$. M: $4$ days, needs $(3, 2)$, priority $80$. N: $3$ days, needs $(4, 2)$, priority $60$. O: $5$ days, needs $(2, 2)$, priority $40$. P: $2$ days, needs $(3, 1)$, after M, priority $90$.
 

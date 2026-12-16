@@ -45,12 +45,18 @@ Think of filling a row of glasses from one jug. Smoothing is pouring a little le
 ## Smoothing or levelling: which word means what
 <!-- bite: 48711a4d-dec9-40c2-9ca4-890ee7c0c6e0 -->
 
-The two words are close, and the sources don't use them quite the same way.
-
-Sources use the two words slightly differently:
-
 1. **Resource smoothing**: the end date must not move. Shift non-critical activities within their float to flatten peaks.
 2. **Resource levelling**: demand is limited by what is available. If demand exceeds supply, delay activities, starting with the one with the **most float**. The project may finish later. If two activities tie on float, reschedule the one with the shorter duration. (Some sources use "levelling" more loosely, for any attempt to make daily use as even as possible.)
+
+**On one page, the method:**
+
+1. **Load** the histogram at earliest start and find the peak.
+2. **Smoothing:** move non-critical activities later, no later than their latest start, into the quiet days. Critical activities never move.
+3. **Levelling:** wherever demand is above supply, delay the activity with the most float first; on a tie, the shorter one.
+4. **Past the latest start?** If an activity must go beyond its LS to fit, the finish moves by the same number of days.
+5. **Check:** recompute the daily totals, the new peak and the finish.
+
+**Traps:** the total work (the area under the histogram) never changes, only where it sits. Smoothing never moves the end date; levelling may.
 
 ## Worked example 1: smoothing the fence inside its float
 <!-- bite: 24ff5810-829e-4fd2-903b-54c92f1aa5b2 -->
@@ -91,7 +97,7 @@ The peak drops from **4 workers to 3**, a 25% cut, and the project still finishe
 
 **Want:** which activity moves, and the new peak $=$ ?
 
-## A slide example: the botanical garden
+## The botanical garden
 <!-- bite: e7f5b1cb-63ab-4c1a-8e78-d0eddafd4bf6 -->
 
 The same move works on a bigger project. One resource, backhoes (digging machines), peaked at 4 in periods 4 to 10. Only two activities had float: Irrigation, and Fence and Walls. The manager delayed Fence and Walls (the less risky one to delay) from period 4 to period 10. The peak fell from 4 backhoes to 3, a 25% saving, with no change in the finish date.

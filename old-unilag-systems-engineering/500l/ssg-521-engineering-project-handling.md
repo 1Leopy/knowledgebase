@@ -195,7 +195,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/31-priority-rules-2#Reading the ranking|Reading the ranking]]
    - [[planning-and-scheduling/31-priority-rules-2#Worked example 2: two tasks, scaled and blended from scratch|Worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/31-priority-rules-2#Limits: scaled scores rank a set, nothing more|Limits: scaled scores rank a set, nothing more]]
-   - [[planning-and-scheduling/32-brooks-algorithm-1#The five steps|Brooks' algorithm]] *(asked in past papers)*
+   - [[planning-and-scheduling/32-brooks-algorithm-1#Brooks' algorithm on one page|Brooks' algorithm]] *(asked in past papers)*
    - [[planning-and-scheduling/32-brooks-algorithm-1#The table columns|The table columns]]
    - [[planning-and-scheduling/32-brooks-algorithm-1#Worked example 1: four activities, one scarce resource|Worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/32-brooks-algorithm-1#The schedule as a picture|The schedule as a picture]]

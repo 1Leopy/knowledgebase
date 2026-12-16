@@ -13,7 +13,7 @@ You should have read [[planning-and-scheduling/31-priority-rules-2|31 — Priori
 
 After this lesson you will be able to:
 
-1. follow the five steps of Brooks' algorithm;
+1. follow the six steps of Brooks' algorithm;
 2. read the columns of an exam's Brooks table;
 3. schedule a small project by hand and compare it with the unconstrained time.
 
@@ -43,21 +43,22 @@ Brooks' algorithm is that dispatcher for activities and resources: a clock that 
 3. **TNOW**: This is the clock time of the current decision point in an exam table.
 4. **Resource delay**: This is TSCHED minus TEARL for an activity — how much later than logic alone allowed it actually starts because resources were busy.
 
-## The five steps
+## Brooks' algorithm on one page
 <!-- bite: 6da474c0-d43e-4f23-b6ca-afdf5a5f1fe7 -->
 
-1. **Rank the activities** by priority (for the exam, by scaled CAF).
-2. **Start the clock at time 0.** List the activities whose predecessors are all finished.
-3. **Go down that list in priority order.** Start an activity now if there is enough of **every** resource it needs left; otherwise hold it back.
-4. **Move the clock to the next moment an activity finishes.** That releases its resources. Go back to step 2.
-5. **Stop when every activity is scheduled.** The finish of the last one is the project time.
+1. **Rank the activities** by priority (scaled CAF from lesson 31, or the rule the question gives).
+2. **Start the clock**, TNOW $= 0$. List the activities whose predecessors are all finished, in priority order.
+3. **Go down that list.** Start an activity now if there is enough of **every** resource it needs; otherwise hold it and try the next one.
+4. **Record each start:** TSCHED $=$ TNOW, TFIN $=$ TSCHED $+$ duration, and take its resources off what is available.
+5. **Move the clock** to the next TFIN, release that activity's resources, and go back to step 2.
+6. **Stop** when every activity is scheduled. The last TFIN is the project time.
 
-Step 3 has a subtlety: if a high-priority activity doesn't fit, you don't stop. You carry on down the list, and a lower-priority activity that does fit can start.
+**Traps:** a high-priority activity that doesn't fit does not stop the list; a lower one that fits starts. Check every resource, not just one. TSCHED later than TEARL is delay caused by resources, not logic.
 
 ## The table columns
 <!-- bite: 5f8785c8-d6f7-4053-8a86-af5cf64f0991 -->
 
-Exam tables use these column names. In plain words:
+The table has these columns:
 
 1. **TNOW**: the clock time of this step.
 2. **TEARL**: an activity's earliest start from the logic alone (when its predecessors finish).
@@ -72,7 +73,7 @@ TSCHED can be later than TEARL. The gap is the delay caused by resources, not lo
 ## Worked example 1: four activities, one scarce resource
 <!-- bite: df62c57e-ca6d-4e30-a6e9-679a6aaff2ba -->
 
-**Formula.** The five steps below: rank by priority, start at TNOW $= 0$, go down the ready list starting whatever fits *every* resource check, jump the clock to the next finish, repeat.
+**Formula.** The six steps above: rank by priority, start at TNOW $= 0$, go down the ready list starting whatever fits *every* resource check, jump the clock to the next finish, repeat.
 
 **Knowns:** four activities and $4$ workers, in the next section, priorities $4$ down to $1$.
 
@@ -119,7 +120,7 @@ The next lesson runs the same procedure on the eight-task, two-resource exam que
 ## Worked example 2: two resources, and a skip at time zero
 <!-- bite: 71b55a54-0564-4f68-90ef-1b754c7ef13d -->
 
-**Formula.** The same five steps, now checking *both* resource types before every start, and skipping (not stopping at) any activity that fails either check.
+**Formula.** The same six steps, now checking *both* resource types before every start, and skipping (not stopping at) any activity that fails either check.
 
 **Knowns:** availability $(5, 5)$, priority order A, then B, then C, then D. A: $3$ days, needs $(3, 2)$. B: $2$ days, needs $(3, 3)$. C: $4$ days, needs $(2, 2)$. D: $2$ days, needs $(2, 1)$, after A.
 
@@ -267,7 +268,7 @@ You can run Brooks' algorithm on a small project and read the table columns. **N
 ## About this lesson
 <!-- bite: 0aeba522-3fd8-4569-b0c4-9c519bfcc483 -->
 
-**Level:** Intermediate. **Covers:** the five steps, the table columns, and a four-activity example worked step by step, plus a two-resource run with a skip at time zero.
+**Level:** Intermediate. **Covers:** Brooks' algorithm on one page, the table columns, and a four-activity example worked step by step, plus a two-resource run with a skip at time zero.
 
 **Where it sits:** lesson 32 of 43, in part 7 (resources). Part 6 of 7 on resources; part 1 of 2 on Brooks' algorithm.
 

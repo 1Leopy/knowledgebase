@@ -588,7 +588,7 @@ SUBTOPICS.update({
       S("Smoothing and levelling", PS + "29-smoothing-and-levelling#What smoothing and levelling are", "Smoothing evens out resource use within the float; levelling delays work when there isn't enough."),
       S("Priority rules: RAF and SAF", PS + "30-priority-rules-1#RAF: the resource allocation factor", "Priority rules decide which waiting activity gets scarce resources first.", True),
       S("Scaled factors and CAF", PS + "31-priority-rules-2#The scaling formulas", "Scaling puts RAF and SAF on the same range so they can be combined into CAF.", True),
-      S("Brooks' algorithm", PS + "32-brooks-algorithm-1#The five steps", "Brooks' algorithm schedules day by day, starting the highest-priority activities that resources allow.", True),
+      S("Brooks' algorithm", PS + "32-brooks-algorithm-1#Brooks' algorithm on one page", "Brooks' algorithm schedules day by day, starting the highest-priority activities that resources allow.", True),
     ], past=[
       ("2019/20 Q1: resource-constrained scheduling", PSB + "Question 1 (40 marks): resource-constrained scheduling"),
       ("2020/21 Q4: resource-constrained scheduling", PSB + "Question 4: resource-constrained scheduling"),
