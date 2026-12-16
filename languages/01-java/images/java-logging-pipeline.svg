@@ -1,0 +1,56 @@
+<svg role="img" width="712pt" height="274pt"
+ viewBox="0.00 0.00 712.00 274.00" xmlns="http://www.w3.org/2000/svg">
+<title>The logging pipeline and MDC flow traced from the lesson runs: application code logs against the SLF4J facade with trace debug info warn and error levels, Logback as the chosen implementation applies the configured INFO threshold and the pattern carrying the MDC correlation id req-42 on the info and error lines and nothing after the clear, java util logging ran the same levels through its own handler and formatter, and the metrics run kept batch rate flat at 1000 while lifetime rate fell toward it.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 256.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-256.24 694.35,-256.24 694.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M547.1,-238.24C547.1,-238.24 273.5,-238.24 273.5,-238.24 267.5,-238.24 261.5,-232.24 261.5,-226.24 261.5,-226.24 261.5,-199.66 261.5,-199.66 261.5,-193.66 267.5,-187.66 273.5,-187.66 273.5,-187.66 547.1,-187.66 547.1,-187.66 553.1,-187.66 559.1,-193.66 559.1,-199.66 559.1,-199.66 559.1,-226.24 559.1,-226.24 559.1,-232.24 553.1,-238.24 547.1,-238.24"/>
+<text xml:space="preserve" text-anchor="middle" x="410.3" y="-220.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">APPLICATION CODE</text>
+<text xml:space="preserve" text-anchor="middle" x="410.3" y="-207.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">log against the SLF4J facade only</text>
+<text xml:space="preserve" text-anchor="middle" x="410.3" y="-193.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">braced placeholders, Throwable passed whole</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M385.6,-144.41C385.6,-144.41 157,-144.41 157,-144.41 151,-144.41 145,-138.41 145,-132.41 145,-132.41 145,-105.83 145,-105.83 145,-99.83 151,-93.83 157,-93.83 157,-93.83 385.6,-93.83 385.6,-93.83 391.6,-93.83 397.6,-99.83 397.6,-105.83 397.6,-105.83 397.6,-132.41 397.6,-132.41 397.6,-138.41 391.6,-144.41 385.6,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="271.3" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BACKEND CHOSEN AT DEPLOY TIME</text>
+<text xml:space="preserve" text-anchor="middle" x="271.3" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Logback here, Log4j2 a swap away</text>
+<text xml:space="preserve" text-anchor="middle" x="271.3" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pattern carries MDC correlation id</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M372.68,-187.1C355.38,-175.67 334.7,-162.01 316.55,-150.02"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="318.43,-147.9 310.21,-145.82 315.34,-152.57 318.43,-147.9"/>
+<text xml:space="preserve" text-anchor="middle" x="412.12" y="-161.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;facade to implementation</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M664.35,-144.41C664.35,-144.41 434.25,-144.41 434.25,-144.41 428.25,-144.41 422.25,-138.41 422.25,-132.41 422.25,-132.41 422.25,-105.83 422.25,-105.83 422.25,-99.83 428.25,-93.83 434.25,-93.83 434.25,-93.83 664.35,-93.83 664.35,-93.83 670.35,-93.83 676.35,-99.83 676.35,-105.83 676.35,-105.83 676.35,-132.41 676.35,-132.41 676.35,-138.41 670.35,-144.41 664.35,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="549.3" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">java.util.logging RUN</text>
+<text xml:space="preserve" text-anchor="middle" x="549.3" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">INFO WARNING SEVERE printed</text>
+<text xml:space="preserve" text-anchor="middle" x="549.3" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">child at WARNING suppressed its INFO</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M456.29,-187.03C464.73,-182.13 473.37,-176.88 481.3,-171.66 491.16,-165.17 501.47,-157.72 511,-150.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="512.57,-152.87 517.24,-145.79 509.18,-148.41 512.57,-152.87"/>
+<text xml:space="preserve" text-anchor="middle" x="569.82" y="-161.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;second API, same levels idea</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M240.6,-50.58C240.6,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 240.6,0 240.6,0 246.6,0 252.6,-6 252.6,-12 252.6,-12 252.6,-38.58 252.6,-38.58 252.6,-44.58 246.6,-50.58 240.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="126.3" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MDC req&#45;42 PUT THEN REMOVED</text>
+<text xml:space="preserve" text-anchor="middle" x="126.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lines carry req&#45;42, then empty brackets</text>
+<text xml:space="preserve" text-anchor="middle" x="126.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DEBUG suppressed at INFO</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M232.06,-93.27C214.01,-81.84 192.44,-68.18 173.51,-56.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="175.11,-53.89 166.85,-51.97 172.11,-58.62 175.11,-53.89"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M542.6,-50.58C542.6,-50.58 290,-50.58 290,-50.58 284,-50.58 278,-44.58 278,-38.58 278,-38.58 278,-12 278,-12 278,-6 284,0 290,0 290,0 542.6,0 542.6,0 548.6,0 554.6,-6 554.6,-12 554.6,-12 554.6,-38.58 554.6,-38.58 554.6,-44.58 548.6,-50.58 542.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="416.3" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">METRIC RATES RUN</text>
+<text xml:space="preserve" text-anchor="middle" x="416.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">batchRate flat 1000.0 from batch 2</text>
+<text xml:space="preserve" text-anchor="middle" x="416.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">lifetimeRate falling 1818.18 toward 1219.51</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M310.54,-93.27C328.59,-81.84 350.16,-68.18 369.09,-56.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="370.49,-58.62 375.75,-51.97 367.49,-53.89 370.49,-58.62"/>
+<text xml:space="preserve" text-anchor="middle" x="427.48" y="-67.38" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;both numbers logged together</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg role="img" width="773pt" height="234pt"
+ viewBox="0.00 0.00 773.00 234.00" xmlns="http://www.w3.org/2000/svg">
+<title>Dependency injection wiring traced from the lesson runs: the container creates the repository singleton once for three gets so every get returns the same instance, creates the audit log prototype fresh on each of three gets so instances differ, wires both into the order service by constructor, and rejects an unknown bean name, while the same service code stored through a real store and through a fake store in the manual injection run.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 215.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-215.74 755.47,-215.74 755.47,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M502.35,-197.74C502.35,-197.74 271.5,-197.74 271.5,-197.74 265.5,-197.74 259.5,-191.74 259.5,-185.74 259.5,-185.74 259.5,-172.66 259.5,-172.66 259.5,-166.66 265.5,-160.66 271.5,-160.66 271.5,-160.66 502.35,-160.66 502.35,-160.66 508.35,-160.66 514.35,-166.66 514.35,-172.66 514.35,-172.66 514.35,-185.74 514.35,-185.74 514.35,-191.74 508.35,-197.74 502.35,-197.74"/>
+<text xml:space="preserve" text-anchor="middle" x="386.92" y="-180.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REGISTER</text>
+<text xml:space="preserve" text-anchor="middle" x="386.92" y="-166.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">repository singleton, auditLog prototype</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M227.85,-117.41C227.85,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 227.85,-80.33 227.85,-80.33 233.85,-80.33 239.85,-86.33 239.85,-92.33 239.85,-92.33 239.85,-105.41 239.85,-105.41 239.85,-111.41 233.85,-117.41 227.85,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="119.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REPOSITORY SINGLETON</text>
+<text xml:space="preserve" text-anchor="middle" x="119.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 gets, 1 created, same instance true</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M325,-160.03C284.81,-148.24 232.34,-132.85 190.54,-120.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.43,-117.93 182.97,-118.36 189.86,-123.3 191.43,-117.93"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M497.47,-117.41C497.47,-117.41 276.37,-117.41 276.37,-117.41 270.37,-117.41 264.37,-111.41 264.37,-105.41 264.37,-105.41 264.37,-92.33 264.37,-92.33 264.37,-86.33 270.37,-80.33 276.37,-80.33 276.37,-80.33 497.47,-80.33 497.47,-80.33 503.47,-80.33 509.47,-86.33 509.47,-92.33 509.47,-92.33 509.47,-105.41 509.47,-105.41 509.47,-111.41 503.47,-117.41 497.47,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="386.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">AUDIT LOG PROTOTYPE</text>
+<text xml:space="preserve" text-anchor="middle" x="386.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 gets, 3 created, same instance false</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M386.92,-160.03C386.92,-150.34 386.92,-138.22 386.92,-127.4"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="389.73,-127.45 386.93,-119.45 384.13,-127.45 389.73,-127.45"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M725.47,-117.41C725.47,-117.41 546.38,-117.41 546.38,-117.41 540.38,-117.41 534.38,-111.41 534.38,-105.41 534.38,-105.41 534.38,-92.33 534.38,-92.33 534.38,-86.33 540.38,-80.33 546.38,-80.33 546.38,-80.33 725.47,-80.33 725.47,-80.33 731.47,-80.33 737.47,-86.33 737.47,-92.33 737.47,-92.33 737.47,-105.41 737.47,-105.41 737.47,-111.41 731.47,-117.41 725.47,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="635.92" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNKNOWN BEAN REJECTED</text>
+<text xml:space="preserve" text-anchor="middle" x="635.92" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unknown bean: missing</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M444.68,-160.03C482.07,-148.27 530.88,-132.91 569.83,-120.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="570.25,-123.46 577.04,-118.39 568.57,-118.12 570.25,-123.46"/>
+<text xml:space="preserve" text-anchor="middle" x="578.46" y="-134.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;no factory registered</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M391.22,-37.08C391.22,-37.08 114.62,-37.08 114.62,-37.08 108.62,-37.08 102.62,-31.08 102.62,-25.08 102.62,-25.08 102.62,-12 102.62,-12 102.62,-6 108.62,0 114.62,0 114.62,0 391.22,0 391.22,0 397.22,0 403.22,-6 403.22,-12 403.22,-12 403.22,-25.08 403.22,-25.08 403.22,-31.08 397.22,-37.08 391.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="252.92" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ORDER SERVICE WIRED BY CONSTRUCTOR</text>
+<text xml:space="preserve" text-anchor="middle" x="252.92" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">repository+audit&#45;log</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M150.77,-79.7C169.66,-68.58 193.99,-54.25 214.17,-42.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="215.47,-44.85 220.94,-38.38 212.63,-40.02 215.47,-44.85"/>
+<text xml:space="preserve" text-anchor="middle" x="248.39" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;supplied from outside</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M355.85,-79.7C336.82,-68.58 312.31,-54.25 291.98,-42.37"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="293.46,-39.99 285.14,-38.37 290.64,-44.83 293.46,-39.99"/>
+</g>
+</g>
+</svg>

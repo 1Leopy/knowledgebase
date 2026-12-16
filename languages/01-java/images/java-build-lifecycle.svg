@@ -1,0 +1,46 @@
+<svg role="img" width="415pt" height="368pt"
+ viewBox="0.00 0.00 415.00 368.00" xmlns="http://www.w3.org/2000/svg">
+<title>Build lifecycles pictured as labelled fragments beside the manual steps that were run for real: Maven runs one fixed validate compile test package install deploy sequence for every project, Gradle runs a flexible task graph with incremental builds and a build cache, the wrapper pins the exact tool version, while plain javac compiled the lesson programme of 3 items totalling 1000 and jar packaged it to run identically, with no Maven or Gradle build claimed.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 350.07)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-350.07 397.05,-350.07 397.05,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M284.48,-332.07C284.48,-332.07 14.62,-332.07 14.62,-332.07 8.62,-332.07 2.62,-326.07 2.62,-320.07 2.62,-320.07 2.62,-293.49 2.62,-293.49 2.62,-287.49 8.62,-281.49 14.62,-281.49 14.62,-281.49 284.48,-281.49 284.48,-281.49 290.48,-281.49 296.48,-287.49 296.48,-293.49 296.48,-293.49 296.48,-320.07 296.48,-320.07 296.48,-326.07 290.48,-332.07 284.48,-332.07"/>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-314.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MAVEN FIXED LIFECYCLE &#45; FRAGMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-301.18" font-family="Helvetica,Arial,sans-serif" font-size="13.00">validate, compile, test, package, install, deploy</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-287.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">a pom.xml declares the dependencies</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M281.85,-238.24C281.85,-238.24 17.25,-238.24 17.25,-238.24 11.25,-238.24 5.25,-232.24 5.25,-226.24 5.25,-226.24 5.25,-199.66 5.25,-199.66 5.25,-193.66 11.25,-187.66 17.25,-187.66 17.25,-187.66 281.85,-187.66 281.85,-187.66 287.85,-187.66 293.85,-193.66 293.85,-199.66 293.85,-199.66 293.85,-226.24 293.85,-226.24 293.85,-232.24 287.85,-238.24 281.85,-238.24"/>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-220.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GRADLE TASK GRAPH &#45; FRAGMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-207.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">build.gradle.kts, loops and conditions allowed</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-193.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">incremental compile plus build cache</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M149.55,-281.17C149.55,-270.98 149.55,-258.99 149.55,-247.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="152.35,-248.14 149.55,-240.14 146.75,-248.14 152.35,-248.14"/>
+<text xml:space="preserve" text-anchor="middle" x="264.3" y="-255.04" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same four jobs: resolve, compile, test, package</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M287.1,-144.41C287.1,-144.41 12,-144.41 12,-144.41 6,-144.41 0,-138.41 0,-132.41 0,-132.41 0,-105.83 0,-105.83 0,-99.83 6,-93.83 12,-93.83 12,-93.83 287.1,-93.83 287.1,-93.83 293.1,-93.83 299.1,-99.83 299.1,-105.83 299.1,-105.83 299.1,-132.41 299.1,-132.41 299.1,-138.41 293.1,-144.41 287.1,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WRAPPER PINS THE VERSION &#45; FRAGMENT</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gradlew plus gradle wrapper files committed</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">zero global install, identical everywhere</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M149.55,-187.34C149.55,-177.15 149.55,-165.16 149.55,-154.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="152.35,-154.31 149.55,-146.31 146.75,-154.31 152.35,-154.31"/>
+<text xml:space="preserve" text-anchor="middle" x="187.43" y="-161.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;version pinned</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M270.98,-50.58C270.98,-50.58 28.12,-50.58 28.12,-50.58 22.12,-50.58 16.12,-44.58 16.12,-38.58 16.12,-38.58 16.12,-12 16.12,-12 16.12,-6 22.12,0 28.12,0 28.12,0 270.98,0 270.98,0 276.98,0 282.98,-6 282.98,-12 282.98,-12 282.98,-38.58 282.98,-38.58 282.98,-44.58 276.98,-50.58 270.98,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MANUAL STEPS RUN FOR REAL</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">javac compiled 3 items, total 1000</text>
+<text xml:space="preserve" text-anchor="middle" x="149.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">jar packaged it, java &#45;jar printed the same</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M149.55,-93.51C149.55,-83.32 149.55,-71.33 149.55,-60.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="152.35,-60.48 149.55,-52.48 146.75,-60.48 152.35,-60.48"/>
+<text xml:space="preserve" text-anchor="middle" x="216.68" y="-67.38" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;tools automate these steps</text>
+</g>
+</g>
+</svg>
