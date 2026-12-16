@@ -6,7 +6,7 @@
 
 A language from 1972 that is still underneath everything you use. Small enough to hold entirely in your head, close enough to the machine that reading it teaches you what the machine does, and unsafe enough that it has generated most of the security industry.
 
-**~82,500 words across 13 notes** (plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh C++](https://roadmap.sh/cpp) and the C standard. **The whole subject revised to the teaching standard Dec 2026** (batches 1–3: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run under gcc 16.2.1 `-std=c17 -Wall -Wextra` — Make/CMake/gdb builds actually executed, incremental rebuilds verified by command sets; sanitizers and valgrind unavailable on the recording machine, labelled fragments with the real linker failure quoted). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread.
+**~98,300 words across 17 notes** (`wc -w` over lesson files 00–16, recomputed Dec 2026; previously ~82,500 across the 13 numbered lessons plus the 00 introduction). Built August 2026, cross-referenced against [roadmap.sh C++](https://roadmap.sh/cpp) and the C standard. **The whole subject revised to the teaching standard Dec 2026** (batches 1–3: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when, every complete programme compiled and run under gcc 16.2.1 `-std=c17 -Wall -Wextra` — Make/CMake/gdb builds actually executed, incremental rebuilds verified by command sets; sanitizers and valgrind unavailable on the recording machine, labelled fragments with the real linker failure quoted). **Beast-tier phase completed Dec 2026:** the three-lesson `logwatch-c` capstone (14–16, built for real in scratch, extracted back from the lesson texts and re-run — verdict in lesson 16) and the [[languages/04-c/interview/index|C interview bank]] (32 questions) now exist.
 
 **Source: `[reference]`.** No C project in this vault yet. The first one belongs in [[project-ideas|Project Ideas]] — and C is the language where the gap between reading and building is widest, because the failure modes are silent. [[PRIMETECHIE|Reading is not a rank.]]
 
@@ -44,6 +44,14 @@ A language from 1972 that is still underneath everything you use. Small enough t
 
 12. [[languages/04-c/12-build-systems|Build Systems]] — **[Intermediate]** — `make` from first principles, CMake, and the honest state of C dependency management
 13. [[languages/04-c/13-debugging-and-tooling|Debugging and Tooling]] — **[Intermediate → Advanced]** — sanitizers, Valgrind, `gdb`, perf, fuzzing. **In a language with no safety net, the tooling is the safety net**
+
+**Capstone — `logwatch-c`, assembled independently beside `menu/`**
+
+14. [[languages/04-c/14-capstone-1-the-logwatch-c-pipeline|Capstone 1: The logwatch-c Pipeline]] — **[Intermediate → Advanced]** — counting allocator, the one accepted log-line shape, an owned-copy parser, and sequential stub-file fetch (concurrency deferred to the named pthreads gap)
+15. [[languages/04-c/15-capstone-2-the-hash-table|Capstone 2: The Hash Table]] — **[Intermediate → Advanced]** — hash table implemented from scratch: stated collision policy, doubling at load 3/4, growth and collisions measured on stated workloads
+16. [[languages/04-c/16-capstone-3-the-report-tests-and-benchmark|Capstone 3: The Report, Tests and Benchmark]] — **[Intermediate → Advanced]** — atomic temp-plus-rename report, assert test programme, Make and CMake both actually used, one measured optimisation pass with its workload attached
+
+**Interview bank:** [[languages/04-c/interview/index|C Interview Bank]] — 32 questions in three rounds (the language and pointers; memory layout and undefined behaviour; stdlib, build and debugging), every code block run under gcc on the recording machine, sanitizer/Valgrind absence stated rather than papered over.
 
 ## The two notes that matter most
 

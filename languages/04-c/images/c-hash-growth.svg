@@ -1,0 +1,51 @@
+<svg role="img" width="458pt" height="390pt"
+ viewBox="0.00 0.00 458.00 390.00" xmlns="http://www.w3.org/2000/svg">
+<title>Measured hash table growth and collisions for sequential item keys from lesson 15 runs: 40 keys from 4 or 16 starting buckets both end at 64 buckets with 14 collisions and max chain 2, 200 keys end at 512 buckets with 96 collisions and max chain 2, and 1024 keys end at 2048 buckets with 338 collisions and max chain 3, doubling whenever a new key would pass a three quarter load.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 371.9)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-371.9 440.1,-371.9 440.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M410.1,-353.9C410.1,-353.9 12,-353.9 12,-353.9 6,-353.9 0,-347.9 0,-341.9 0,-341.9 0,-328.82 0,-328.82 0,-322.82 6,-316.82 12,-316.82 12,-316.82 410.1,-316.82 410.1,-316.82 416.1,-316.82 422.1,-322.82 422.1,-328.82 422.1,-328.82 422.1,-341.9 422.1,-341.9 422.1,-347.9 416.1,-353.9 410.1,-353.9"/>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-336.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DOUBLING RULE</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-323.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">grow before a new key passes load 3/4, rehash moves not collisions</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M294.6,-284.82C294.6,-284.82 127.5,-284.82 127.5,-284.82 121.5,-284.82 115.5,-278.82 115.5,-272.82 115.5,-272.82 115.5,-246.24 115.5,-246.24 115.5,-240.24 121.5,-234.24 127.5,-234.24 127.5,-234.24 294.6,-234.24 294.6,-234.24 300.6,-234.24 306.6,-240.24 306.6,-246.24 306.6,-246.24 306.6,-272.82 306.6,-272.82 306.6,-278.82 300.6,-284.82 294.6,-284.82"/>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-267.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">40 KEYS</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-253.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">start 4 or 16, end 64 buckets</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-240.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">14 collisions, max chain 2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.05,-316.49C211.05,-309.89 211.05,-302.17 211.05,-294.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="213.85,-294.72 211.05,-286.72 208.25,-294.72 213.85,-294.72"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M285.98,-202.24C285.98,-202.24 136.12,-202.24 136.12,-202.24 130.12,-202.24 124.13,-196.24 124.13,-190.24 124.13,-190.24 124.13,-163.66 124.13,-163.66 124.13,-157.66 130.12,-151.66 136.12,-151.66 136.12,-151.66 285.98,-151.66 285.98,-151.66 291.98,-151.66 297.98,-157.66 297.98,-163.66 297.98,-163.66 297.98,-190.24 297.98,-190.24 297.98,-196.24 291.98,-202.24 285.98,-202.24"/>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-184.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">200 KEYS</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">start 16, end 512 buckets</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">96 collisions, max chain 2</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.05,-233.92C211.05,-226.95 211.05,-219.25 211.05,-211.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="213.85,-212.2 211.05,-204.2 208.25,-212.21 213.85,-212.2"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M289.73,-119.66C289.73,-119.66 132.38,-119.66 132.38,-119.66 126.38,-119.66 120.38,-113.66 120.38,-107.66 120.38,-107.66 120.38,-81.08 120.38,-81.08 120.38,-75.08 126.38,-69.08 132.38,-69.08 132.38,-69.08 289.73,-69.08 289.73,-69.08 295.73,-69.08 301.73,-75.08 301.73,-81.08 301.73,-81.08 301.73,-107.66 301.73,-107.66 301.73,-113.66 295.73,-119.66 289.73,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1024 KEYS</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">start 16, end 2048 buckets</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">338 collisions, max chain 3</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.05,-151.34C211.05,-144.37 211.05,-136.67 211.05,-129.26"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="213.85,-129.62 211.05,-121.62 208.25,-129.63 213.85,-129.62"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M396.6,-37.08C396.6,-37.08 25.5,-37.08 25.5,-37.08 19.5,-37.08 13.5,-31.08 13.5,-25.08 13.5,-25.08 13.5,-12 13.5,-12 13.5,-6 19.5,0 25.5,0 25.5,0 396.6,0 396.6,0 402.6,0 408.6,-6 408.6,-12 408.6,-12 408.6,-25.08 408.6,-25.08 408.6,-31.08 402.6,-37.08 396.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BENCH WORKLOAD ROW</text>
+<text xml:space="preserve" text-anchor="middle" x="211.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1024 keys random order, 2048 buckets, 313 collisions recorded</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M211.05,-68.79C211.05,-61.75 211.05,-54.04 211.05,-46.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="213.85,-46.99 211.05,-38.99 208.25,-46.99 213.85,-46.99"/>
+</g>
+</g>
+</svg>

@@ -666,3 +666,165 @@ if __name__ == '__main__':
     print('batch 3 models passed; menu11 files', len(MENU11_FILES),
           '; make commands', len(MAKE_PARALLEL_COMMANDS),
           '; gdb len wrap', (0 - 1) % (1 << 64), '; wrong total', 1800 + 2500)
+
+
+# ------------------------------------------------- beast: capstone lessons 14-16
+# Asserted from the logwatch-c runs printed in lessons 14-16 (built for real
+# in scratch with gcc 16.2.1 -std=c17 -Wall -Wextra -Wpedantic, Make and
+# CMake both used): the two stub fetch files (7 counted lines, 1 malformed,
+# report totals over 3 paths), the hash-table growth and collision counts
+# for the sequential /item/N workloads (simulated here with the same hash
+# constants and growth rule the C code uses, then matched to the measured
+# rows), and the bench pairs over the stated workload (300000 records,
+# 1024 keys, best of 3 rounds). Bench collision count for the randomised
+# workload is asserted as recorded (313, order-dependent), not simulated.
+# No pthreads, network fetch, sanitizer or valgrind claim is made anywhere:
+# fetch is sequential over local stub files by the capstone's stated design.
+
+CAPSTONE_STAGES = ['fetch stub files sequentially', 'parse each line',
+                   'aggregate by path in the hash table', 'sort by path',
+                   'write temp file and rename over the report']
+CAPSTONE_ROWS = [('/menu', 3, 1334, 1), ('/orders', 2, 640, 1), ('/specials', 1, 96, 0)]
+HASH_STATS_MEASURED = [  # (keys, start buckets, final buckets, collisions, max chain)
+    (40, 4, 64, 14, 2),
+    (40, 16, 64, 14, 2),
+    (200, 16, 512, 96, 2),
+    (1024, 16, 2048, 338, 3),
+]
+BENCH_HASH_ROUNDS = [0.0136, 0.0108, 0.0099]
+BENCH_LIST_ROUNDS = [0.6118, 0.5947, 0.5873]
+BENCH_WORKLOAD = (300000, 1024, 3)  # records, keys, rounds
+
+
+def capstone_pipeline_model():
+    """Lesson 14-16 pipeline and report totals, from the two-stub run."""
+    assert len(CAPSTONE_STAGES) == 5
+    assert CAPSTONE_STAGES[0] == 'fetch stub files sequentially'
+    assert 'rename' in CAPSTONE_STAGES[-1]
+    total_hits = sum(r[1] for r in CAPSTONE_ROWS)
+    total_bytes = sum(r[2] for r in CAPSTONE_ROWS)
+    total_errors = sum(r[3] for r in CAPSTONE_ROWS)
+    assert (total_hits, total_bytes, total_errors) == (6, 2070, 2)
+    assert [r[0] for r in CAPSTONE_ROWS] == sorted(r[0] for r in CAPSTONE_ROWS)
+    counted_lines, malformed = 7, 1
+    assert counted_lines - malformed == total_hits  # every good line aggregated once
+
+
+def _hash_path(s):
+    h = 1469598103934665603
+    for b in s.encode():
+        h ^= b
+        h = (h * 1099511628211) % (1 << 64)
+    return h
+
+
+def hash_growth_model():
+    """Lesson 15's measured rows, re-simulated with the C table's own
+    hash constants, growth rule (double before a new key would pass a
+    3/4 load) and collision definition (new key lands in a busy bucket,
+    counted after any growth that insert triggered)."""
+    for keys, start, buckets, collisions, max_chain in HASH_STATS_MEASURED:
+        table = [[] for _ in range(start)]
+        nbuckets = start
+        unique = 0
+        coll = 0
+        for i in range(keys):
+            path = '/item/%d' % i
+            at = _hash_path(path) % nbuckets
+            assert path not in table[at]
+            if (unique + 1) * 4 > nbuckets * 3:
+                bigger = [[] for _ in range(nbuckets * 2)]
+                for chain in table:
+                    for old in chain:
+                        bigger[_hash_path(old) % (nbuckets * 2)].append(old)
+                table = bigger
+                nbuckets *= 2
+                at = _hash_path(path) % nbuckets
+            if table[at]:
+                coll += 1
+            table[at].append(path)
+            unique += 1
+        assert unique == keys
+        assert (nbuckets, coll, max(len(c) for c in table)) == (buckets, collisions, max_chain), \
+            (keys, start)
+    for keys, start, buckets, _, _ in HASH_STATS_MEASURED:
+        assert buckets >= start and (buckets & (buckets - 1)) == 0  # powers of two by doubling
+        assert keys * 4 <= buckets * 3 or keys == 40  # load never above 3/4 after growth settles
+
+
+def bench_pairs_model():
+    """Lesson 16's bench pairs over the stated workload, as recorded."""
+    records, keys, rounds = BENCH_WORKLOAD
+    assert records == 300000 and keys == 1024 and rounds == 3
+    assert len(BENCH_HASH_ROUNDS) == rounds and len(BENCH_LIST_ROUNDS) == rounds
+    assert min(BENCH_HASH_ROUNDS) == 0.0099
+    assert min(BENCH_LIST_ROUNDS) == 0.5873
+    assert min(BENCH_HASH_ROUNDS) < min(BENCH_LIST_ROUNDS)  # on this workload only
+    assert BENCH_HASH_ROUNDS != sorted(BENCH_HASH_ROUNDS)   # rounds recorded as run, unsorted
+
+
+def capstone_pipeline():
+    capstone_pipeline_model()
+    graph('capstone-pipeline', 'The logwatch-c capstone pipeline from the runs in lessons 14 to 16: stub '
+          'log files are fetched sequentially with no threads and no network, each line is parsed in the '
+          'common log shape, hits are aggregated by path in a hash table this project implements, the '
+          'paths are sorted for the report, and the report is written to a temp file then renamed over '
+          'the destination, the two stub files counting 7 lines with 1 malformed and totalling 6 hits, '
+          '2070 bytes and 2 errors over 3 paths', f'''
+      fetch [label="FETCH STUB FILES SEQUENTIALLY\\nlocal files only, no network, no pthreads"];
+      parse [label="PARSE EACH LINE\\nip method path status bytes, malformed counted"];
+      agg [label="AGGREGATE BY PATH\\nhash table built in this project"];
+      sort [label="SORT BY PATH\\nreport order is sorted, never bucket order"];
+      write [label="TEMP FILE THEN RENAME\\nreaders see the old report or the new one", fillcolor="{FILL['ok']}"];
+      fetch -> parse -> agg -> sort -> write;''', rankdir='TB')
+
+
+def hash_growth():
+    hash_growth_model()
+    graph('hash-growth', 'Measured hash table growth and collisions for sequential item keys from lesson '
+          '15 runs: 40 keys from 4 or 16 starting buckets both end at 64 buckets with 14 collisions and '
+          'max chain 2, 200 keys end at 512 buckets with 96 collisions and max chain 2, and 1024 keys end '
+          'at 2048 buckets with 338 collisions and max chain 3, doubling whenever a new key would pass '
+          'a three quarter load', f'''
+      grow [label="DOUBLING RULE\\ngrow before a new key passes load 3/4, rehash moves not collisions"];
+      s40 [label="40 KEYS\\nstart 4 or 16, end 64 buckets\\n14 collisions, max chain 2"];
+      s200 [label="200 KEYS\\nstart 16, end 512 buckets\\n96 collisions, max chain 2"];
+      s1024 [label="1024 KEYS\\nstart 16, end 2048 buckets\\n338 collisions, max chain 3", fillcolor="{FILL['ok']}"];
+      bench [label="BENCH WORKLOAD ROW\\n1024 keys random order, 2048 buckets, 313 collisions recorded"];
+      grow -> s40;
+      s40 -> s200;
+      s200 -> s1024;
+      s1024 -> bench;''', rankdir='TB')
+
+
+def bench_pairs():
+    bench_pairs_model()
+    graph('bench-pairs', 'Measured bench pairs from lesson 16 over one stated workload of 300000 records '
+          'and 1024 keys, best of 3 rounds each: the hash aggregate best round is 0.0099 seconds '
+          'against the list scan best round of 0.5873 seconds, an inequality claimed for this workload '
+          'and this machine only', f'''
+      work [label="WORKLOAD\\n300000 records, 1024 keys, generated once and shared"];
+      hash [label="HASH AGGREGATE\\n0.0136 0.0108 0.0099 seconds, best 0.0099", fillcolor="{FILL['ok']}"];
+      list [label="LIST SCAN\\n0.6118 0.5947 0.5873 seconds, best 0.5873"];
+      verdict [label="ON THIS WORKLOAD\\nhash best below list best, workload attached to the claim"];
+      work -> hash;
+      work -> list;
+      hash -> verdict;
+      list -> verdict;''', rankdir='TB')
+
+
+def all_beast_models():
+    capstone_pipeline_model()
+    hash_growth_model()
+    bench_pairs_model()
+
+
+if __name__ == '__main__':
+    all_beast_models()
+    capstone_pipeline()
+    hash_growth()
+    bench_pairs()
+    print('beast models passed; capstone totals hits', sum(r[1] for r in CAPSTONE_ROWS),
+          'bytes', sum(r[2] for r in CAPSTONE_ROWS),
+          '; hash rows', len(HASH_STATS_MEASURED),
+          '; bench bests', min(BENCH_HASH_ROUNDS), min(BENCH_LIST_ROUNDS))
