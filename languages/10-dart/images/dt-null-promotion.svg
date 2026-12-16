@@ -1,0 +1,57 @@
+<svg role="img" width="1057pt" height="211pt"
+ viewBox="0.00 0.00 1057.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Null safety promotion traced as labelled modelled type states: a nullable String question declaration feeds a null-aware access and a null-coalescing default, a local copy narrowed to String after a null check, a field of another object that is not promoted until copied to a local, and a bang assertion that raises on null as a stated rule.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 1038.97,-193.24 1038.97,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M616.48,-175.24C616.48,-175.24 379.62,-175.24 379.62,-175.24 373.62,-175.24 367.62,-169.24 367.62,-163.24 367.62,-163.24 367.62,-150.16 367.62,-150.16 367.62,-144.16 373.62,-138.16 379.62,-138.16 379.62,-138.16 616.48,-138.16 616.48,-138.16 622.48,-138.16 628.48,-144.16 628.48,-150.16 628.48,-150.16 628.48,-163.24 628.48,-163.24 628.48,-169.24 622.48,-175.24 616.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="498.05" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">String question maybe</text>
+<text xml:space="preserve" text-anchor="middle" x="498.05" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">modelled state: promotion not yet earned</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M201.6,-106.16C201.6,-106.16 28.5,-106.16 28.5,-106.16 22.5,-106.16 16.5,-100.16 16.5,-94.16 16.5,-94.16 16.5,-81.08 16.5,-81.08 16.5,-75.08 22.5,-69.08 28.5,-69.08 28.5,-69.08 201.6,-69.08 201.6,-69.08 207.6,-69.08 213.6,-75.08 213.6,-81.08 213.6,-81.08 213.6,-94.16 213.6,-94.16 213.6,-100.16 207.6,-106.16 201.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="115.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">maybe question&#45;dot length</text>
+<text xml:space="preserve" text-anchor="middle" x="115.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">null&#45;aware access returns null</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M394.4,-137.55C341.42,-128.27 276.98,-116.98 223.35,-107.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="224.01,-104.86 215.65,-106.24 223.04,-110.38 224.01,-104.86"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M457.1,-106.16C457.1,-106.16 251,-106.16 251,-106.16 245,-106.16 239,-100.16 239,-94.16 239,-94.16 239,-81.08 239,-81.08 239,-75.08 245,-69.08 251,-69.08 251,-69.08 457.1,-69.08 457.1,-69.08 463.1,-69.08 469.1,-75.08 469.1,-81.08 469.1,-81.08 469.1,-94.16 469.1,-94.16 469.1,-100.16 463.1,-106.16 457.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="354.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">final local copy, checked</text>
+<text xml:space="preserve" text-anchor="middle" x="354.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">promoted to String inside the guard</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M459.08,-137.55C441.31,-129.27 420.12,-119.4 401.44,-110.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="402.86,-108.27 394.42,-107.43 400.49,-113.34 402.86,-108.27"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M779.85,-106.16C779.85,-106.16 506.25,-106.16 506.25,-106.16 500.25,-106.16 494.25,-100.16 494.25,-94.16 494.25,-94.16 494.25,-81.08 494.25,-81.08 494.25,-75.08 500.25,-69.08 506.25,-69.08 506.25,-69.08 779.85,-69.08 779.85,-69.08 785.85,-69.08 791.85,-75.08 791.85,-81.08 791.85,-81.08 791.85,-94.16 791.85,-94.16 791.85,-100.16 785.85,-106.16 779.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="643.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">other object field check</text>
+<text xml:space="preserve" text-anchor="middle" x="643.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no promotion: another reference may change it</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M537.29,-137.55C555.18,-129.27 576.52,-119.4 595.34,-110.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="596.32,-113.32 602.41,-107.42 593.97,-108.24 596.32,-113.32"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M1008.97,-106.16C1008.97,-106.16 829.12,-106.16 829.12,-106.16 823.12,-106.16 817.12,-100.16 817.12,-94.16 817.12,-94.16 817.12,-81.08 817.12,-81.08 817.12,-75.08 823.12,-69.08 829.12,-69.08 829.12,-69.08 1008.97,-69.08 1008.97,-69.08 1014.97,-69.08 1020.97,-75.08 1020.97,-81.08 1020.97,-81.08 1020.97,-94.16 1020.97,-94.16 1020.97,-100.16 1014.97,-106.16 1008.97,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="919.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bang assertion</text>
+<text xml:space="preserve" text-anchor="middle" x="919.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">asserts non&#45;null, raises on null</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M611.98,-137.55C672.66,-127.88 747.02,-116.03 807.37,-106.42"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="807.59,-109.21 815.05,-105.19 806.71,-103.68 807.59,-109.21"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M218.1,-37.08C218.1,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 218.1,0 218.1,0 224.1,0 230.1,-6 230.1,-12 230.1,-12 230.1,-25.08 230.1,-25.08 230.1,-31.08 224.1,-37.08 218.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="115.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">question question default</text>
+<text xml:space="preserve" text-anchor="middle" x="115.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">null&#45;coalescing supplies the default</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.05,-68.64C115.05,-61.88 115.05,-54.02 115.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.85,-47.08 115.05,-39.08 112.25,-47.08 117.85,-47.08"/>
+</g>
+</g>
+</svg>
