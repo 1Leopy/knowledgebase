@@ -1,0 +1,57 @@
+<svg role="img" width="352pt" height="418pt"
+ viewBox="0.00 0.00 352.00 418.00" xmlns="http://www.w3.org/2000/svg">
+<title>Logwatch pricing pairs drawn as labelled models not measurements: eleven modelled test checks over three methods hitting five modelled status arms with no coverage number claimed, report concatenation making ten modelled creations against a joined report with zero intermediate strings, reserving room for five lines needing zero reallocations against three growth steps, any boxing three boxes against zero for a concrete array, and sequential six modelled units against a concurrent three.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 400.48)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-400.48 334.35,-400.48 334.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M304.35,-382.48C304.35,-382.48 12,-382.48 12,-382.48 6,-382.48 0,-376.48 0,-370.48 0,-370.48 0,-357.4 0,-357.4 0,-351.4 6,-345.4 12,-345.4 12,-345.4 304.35,-345.4 304.35,-345.4 310.35,-345.4 316.35,-351.4 316.35,-357.4 316.35,-357.4 316.35,-370.48 316.35,-370.48 316.35,-376.48 310.35,-382.48 304.35,-382.48"/>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-365.09" font-family="Helvetica,Arial,sans-serif" font-size="13.00">test spec fragments</text>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-351.59" font-family="Helvetica,Arial,sans-serif" font-size="13.00">11 modelled checks, 5 arms, no coverage claimed</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M273.6,-313.4C273.6,-313.4 42.75,-313.4 42.75,-313.4 36.75,-313.4 30.75,-307.4 30.75,-301.4 30.75,-301.4 30.75,-288.32 30.75,-288.32 30.75,-282.32 36.75,-276.32 42.75,-276.32 42.75,-276.32 273.6,-276.32 273.6,-276.32 279.6,-276.32 285.6,-282.32 285.6,-288.32 285.6,-288.32 285.6,-301.4 285.6,-301.4 285.6,-307.4 279.6,-313.4 273.6,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">concatenation trace</text>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">10 modelled creations, lengths 11 to 55</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.18,-344.96C158.18,-338.2 158.18,-330.34 158.18,-322.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.98,-323.4 158.18,-315.4 155.38,-323.4 160.98,-323.4"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M286.73,-244.32C286.73,-244.32 29.62,-244.32 29.62,-244.32 23.62,-244.32 17.62,-238.32 17.62,-232.32 17.62,-232.32 17.62,-219.24 17.62,-219.24 17.62,-213.24 23.62,-207.24 29.62,-207.24 29.62,-207.24 286.73,-207.24 286.73,-207.24 292.73,-207.24 298.73,-213.24 298.73,-219.24 298.73,-219.24 298.73,-232.32 298.73,-232.32 298.73,-238.32 292.73,-244.32 286.73,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">joined trace</text>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 intermediate, 1 final, buffer growth omitted</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.18,-275.88C158.18,-269.12 158.18,-261.26 158.18,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.98,-254.32 158.18,-246.32 155.38,-254.32 160.98,-254.32"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M268.73,-175.24C268.73,-175.24 47.62,-175.24 47.62,-175.24 41.62,-175.24 35.62,-169.24 35.62,-163.24 35.62,-163.24 35.62,-150.16 35.62,-150.16 35.62,-144.16 41.62,-138.16 47.62,-138.16 47.62,-138.16 268.73,-138.16 268.73,-138.16 274.73,-138.16 280.73,-144.16 280.73,-150.16 280.73,-150.16 280.73,-163.24 280.73,-163.24 280.73,-169.24 274.73,-175.24 268.73,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reserveCapacity for 5</text>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 reallocations against 3 growth steps</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.18,-206.8C158.18,-200.04 158.18,-192.18 158.18,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.98,-185.24 158.18,-177.24 155.38,-185.24 160.98,-185.24"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M236.1,-106.16C236.1,-106.16 80.25,-106.16 80.25,-106.16 74.25,-106.16 68.25,-100.16 68.25,-94.16 68.25,-94.16 68.25,-81.08 68.25,-81.08 68.25,-75.08 74.25,-69.08 80.25,-69.08 80.25,-69.08 236.1,-69.08 236.1,-69.08 242.1,-69.08 248.1,-75.08 248.1,-81.08 248.1,-81.08 248.1,-94.16 248.1,-94.16 248.1,-100.16 242.1,-106.16 236.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">existential boxing pair</text>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 boxes against 0 concrete</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.18,-137.72C158.18,-130.96 158.18,-123.1 158.18,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.98,-116.16 158.18,-108.16 155.38,-116.16 160.98,-116.16"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M283.35,-37.08C283.35,-37.08 33,-37.08 33,-37.08 27,-37.08 21,-31.08 21,-25.08 21,-25.08 21,-12 21,-12 21,-6 27,0 33,0 33,0 283.35,0 283.35,0 289.35,0 295.35,-6 295.35,-12 295.35,-12 295.35,-25.08 295.35,-25.08 295.35,-31.08 289.35,-37.08 283.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fetch timing pair</text>
+<text xml:space="preserve" text-anchor="middle" x="158.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 sequential units against max 3, modelled</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M158.18,-68.64C158.18,-61.88 158.18,-54.02 158.18,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="160.98,-47.08 158.18,-39.08 155.38,-47.08 160.98,-47.08"/>
+</g>
+</g>
+</svg>

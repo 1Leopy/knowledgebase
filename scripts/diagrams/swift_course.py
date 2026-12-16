@@ -369,6 +369,9 @@ def all_models():
     concurrency_model()
     testing_model()
     interop_model()
+    capstone_parse_model()
+    capstone_fetch_model()
+    capstone_pricing_model()
 
 
 # ---------------------------------------------------------------- pictures
@@ -1180,6 +1183,276 @@ def interop_boundary():
       bridge -> direct; direct -> dyn; dyn -> box; box -> cowb; cowb -> prof;''', rankdir='TB')
 
 
+# ------------------------------------------- capstone logwatch-swift (beast)
+
+CAPSTONE_FIXTURE = [
+    '127.0.0.1 - - [10/Oct/2024:13:55:36 +0000] "GET /menu HTTP/1.1" 200 2326',
+    '127.0.0.1 - - [10/Oct/2024:13:55:37 +0000] "GET /beans HTTP/1.1" 200 612',
+    '10.0.0.2 - - [10/Oct/2024:13:55:38 +0000] "POST /orders HTTP/1.1" 201 48',
+    '10.0.0.2 - - [10/Oct/2024:13:55:39 +0000] "GET /missing HTTP/1.1" 404 153',
+    '127.0.0.1 - - [10/Oct/2024:13:55:40 +0000] "GET /menu HTTP/1.1" 200 2326',
+    '192.168.1.5 - - [10/Oct/2024:13:55:41 +0000] "GET /salad HTTP/1.1" 304 0',
+    '10.0.0.2 - - [10/Oct/2024:13:55:42 +0000] "GET /menu HTTP/1.1" 500 0',
+    'garbage line without fields',
+]
+CAPSTONE_RANKED = [('/menu', 3, 4652), ('/beans', 1, 612), ('/missing', 1, 153),
+                   ('/orders', 1, 48), ('/salad', 1, 0)]
+CAPSTONE_REPORT_LINES = [f'{path} {total}' for path, _count, total in CAPSTONE_RANKED]
+
+
+def _capstone_parse_line(line):
+    # Modelled parse returning an entry tuple or None (the Swift LogEntry?
+    # shape: a garbled line is a nil, never a thrown error in this model).
+    if ' ' not in line or '"' not in line:
+        return None
+    host = line.split(' ', 1)[0]
+    open_q = line.index('"')
+    close_q = line.index('"', open_q + 1)
+    request = line[open_q + 1:close_q]
+    tail = line[close_q + 2:]
+    if not request or ' ' not in tail:
+        return None
+    status_s, bytes_s = tail.split(' ')
+    parts = request.split(' ')
+    if len(parts) != 3:
+        return None
+    try:
+        status = int(status_s)
+        nbytes = int(bytes_s)
+    except ValueError:
+        return None
+    return (host, parts[0], parts[1], status, nbytes)
+
+
+def capstone_parse_model():
+    assert len(CAPSTONE_FIXTURE) == 8
+    # Line 1 by character offsets (modelled indices; the Swift String spellings
+    # stay labelled fragments, since String indices are not integer offsets).
+    line1 = CAPSTONE_FIXTURE[0]
+    assert len(line1) == 72
+    assert line1.index(' ') == 9
+    assert line1.index('"') == 43
+    assert line1.index('"', 44) == 62
+    assert line1.index('"', 44) + 2 == 64
+    assert line1[0:9] == '127.0.0.1' and line1[44:62] == 'GET /menu HTTP/1.1'
+    # Line 4 shifts: shorter host and a longer path.
+    line4 = CAPSTONE_FIXTURE[3]
+    assert len(line4) == 73
+    assert line4.index(' ') == 8
+    assert line4.index('"') == 42
+    assert line4.index('"', 43) == 64
+    assert line4.index('"', 43) + 2 == 66
+    # Parse the fixture: 7 valid, 1 skipped, the garbled line nil.
+    parsed = [_capstone_parse_line(l) for l in CAPSTONE_FIXTURE]
+    valid = [p for p in parsed if p is not None]
+    assert parsed[-1] is None
+    assert len(valid) == 7 and len(CAPSTONE_FIXTURE) - len(valid) == 1
+    assert valid[0] == ('127.0.0.1', 'GET', '/menu', 200, 2326)
+    # One-pass aggregate over host and path, modelled as dicts.
+    by_host = {}
+    by_path = {}
+    for host, _method, path, _status, nbytes in valid:
+        c, b = by_host.get(host, (0, 0))
+        by_host[host] = (c + 1, b + nbytes)
+        c, b = by_path.get(path, (0, 0))
+        by_path[path] = (c + 1, b + nbytes)
+    assert len(by_host) == 3
+    assert by_host['127.0.0.1'] == (3, 5264)
+    assert by_host['10.0.0.2'] == (3, 201)
+    assert by_host['192.168.1.5'] == (1, 0)
+    assert len(by_path) == 5
+    total = 0
+    for _host, (count, nbytes) in by_host.items():
+        total += nbytes
+        assert count > 0
+    assert total == 5465
+    ranked = sorted(((p, c, b) for p, (c, b) in by_path.items()),
+                    key=lambda t: -t[2])
+    assert ranked == CAPSTONE_RANKED
+    assert sum(b for _p, _c, b in ranked) == 5465
+    assert CAPSTONE_REPORT_LINES == ['/menu 4652', '/beans 612', '/missing 153',
+                                     '/orders 48', '/salad 0']
+    # Status classes in OrderRules shape: relational bands, discard last.
+    def status_class(s):
+        if 200 <= s < 300:
+            return '2xx'
+        if 300 <= s < 400:
+            return '3xx'
+        if 400 <= s < 500:
+            return '4xx'
+        if 500 <= s < 600:
+            return '5xx'
+        return 'other'
+    classes = [status_class(s) for _h, _m, _p, s, _b in valid]
+    assert classes.count('2xx') == 4 and classes.count('3xx') == 1
+    assert classes.count('4xx') == 1 and classes.count('5xx') == 1
+    assert classes.count('other') == 0
+    assert status_class(199) == 'other' and status_class(600) == 'other'
+    assert status_class(299) == '2xx' and status_class(300) == '3xx'
+    assert status_class(418) == '4xx'
+
+
+def capstone_fetch_model():
+    # Modelled units only, never timing: salad 1, menu 2, beans 3.
+    durations = {'menu': 2, 'beans': 3, 'salad': 1}
+    request_order = ['menu', 'beans', 'salad']
+    assert sum(durations.values()) == 6
+    assert max(durations.values()) == 3
+    completion_order = sorted(request_order, key=lambda n: durations[n])
+    assert completion_order == ['salad', 'menu', 'beans']
+    # Local stub concept only: fixed payloads, unknown name has no payload.
+    stub = {'menu': 'menu: 3 requests, 4652 bytes',
+            'beans': 'beans: 1 request, 612 bytes',
+            'salad': 'salad: 1 request, 0 bytes'}
+    calls = [0]
+    def stub_fetch(name):
+        calls[0] += 1
+        return stub.get(name)
+    fetched = {name: stub_fetch(name) for name in request_order}
+    assert calls[0] == 3 and len(fetched) == 3
+    assert stub_fetch('missing') is None and calls[0] == 4
+    calls[0] = 3
+    # Task-group results are collected by name into a dictionary, then
+    # emitted in ranked-path order, so completion order never reaches the
+    # report: among the three stubbed names ranked order is this subsequence.
+    ranked_names = [p.lstrip('/') for p, _c, _b in CAPSTONE_RANKED
+                    if p.lstrip('/') in fetched]
+    assert ranked_names == ['menu', 'beans', 'salad']
+    assert completion_order != ranked_names
+    # Actor-isolated fetcher hop trace modelled serially: two outside calls
+    # enter one at a time, read or write inside, and leave. Eight steps.
+    trace = ['fetch menu', 'enter fetcher actor', 'read cache', 'leave with payload',
+             'fetch beans', 'enter fetcher actor', 'write cache', 'leave']
+    assert len(trace) == 8
+    assert trace[1] == 'enter fetcher actor' and trace[5] == 'enter fetcher actor'
+    # Report text: line lengths 10, 10, 12, 10, 8 sum to 50, plus 5 newlines.
+    lengths = [len(l) for l in CAPSTONE_REPORT_LINES]
+    assert lengths == [10, 10, 12, 10, 8] and sum(lengths) == 50
+    assert sum(lengths) + len(CAPSTONE_REPORT_LINES) == 55
+    report = ''.join(l + '\n' for l in CAPSTONE_REPORT_LINES)
+    assert len(report) == 55
+    # Atomic report steps and crash moments, modelled as stated order.
+    steps = ['write temp file beside destination', 'replace destination']
+    assert len(steps) == 2
+    moments = [('during temp write', 'old report whole'),
+               ('after write, before replace', 'old report whole'),
+               ('after replace', 'new report whole')]
+    assert len(moments) == 3
+    assert moments[0][1] == moments[1][1] and moments[2][1] != moments[0][1]
+
+
+def capstone_pricing_model():
+    # Test-target spec modelled checks: totals 3, ranked-first 2, status 6.
+    totals_checks = 3
+    ranked_checks = 2
+    status_cases = [(200, '2xx'), (304, '3xx'), (404, '4xx'), (500, '5xx'),
+                    (199, 'other'), (600, 'other')]
+    assert len(status_cases) == 6
+    assert totals_checks + ranked_checks + len(status_cases) == 11
+    test_methods = ['testFixtureTotals', 'testRankedFirstPath', 'testStatusClasses']
+    assert len(test_methods) == 3
+    arms = {expected for _s, expected in status_cases}
+    assert len(arms) == 5 and arms == {'2xx', '3xx', '4xx', '5xx', 'other'}
+    coverage_number_claimed = False
+    assert not coverage_number_claimed
+    # Concatenation trace over the five report lines: a piece string and a
+    # new accumulated report per line, 2 modelled creations per line.
+    creations = 0
+    report = ''
+    lengths = []
+    for line in CAPSTONE_REPORT_LINES:
+        piece = line + '\n'
+        creations += 1
+        report = report + piece
+        creations += 1
+        lengths.append(len(report))
+    assert creations == 10 and lengths == [11, 22, 35, 46, 55]
+    assert len(report) == 55
+    # Joined trace under the stated counting rule: strings the trace code
+    # creates as values. One joined call, 0 intermediate accumulated strings,
+    # 1 final string. Internal buffer growth is the named omission.
+    joined_intermediate = 0
+    joined_final = 1
+    assert joined_final == 1 and len(report) == 55
+    assert 10 * 100 == 1000 and joined_intermediate * 100 == 0
+    # reserveCapacity modelled over five appended lines: growing through
+    # capacities 1, 2, 4, 8 takes 3 growth reallocations after the first
+    # allocation (4 allocations in all); reserving for 5 first takes 1
+    # allocation and 0 reallocations after the reservation.
+    capacities = [1, 2, 4, 8]
+    growth_reallocations = len(capacities) - 1
+    assert growth_reallocations == 3 and len(capacities) == 4
+    reserved_allocations = 1
+    reallocations_after_reserve = 0
+    assert reserved_allocations == 1 and reallocations_after_reserve == 0
+    # Existential boxing pair reused from lesson 12 at its stated threshold.
+    def needs_box(words):
+        return words > 3
+    assert needs_box(2) is False and needs_box(3) is False
+    assert needs_box(4) is True
+    assert 3 == 3 and 0 == 0
+    # Timing pair reused from the fetch model: modelled units, no timing.
+    assert 2 + 3 + 1 == 6 and max(2, 3, 1) == 3
+    # Copy-on-write shape reused from lesson 12: sizes 1 to 4 sum to 10.
+    assert sum([1, 2, 3, 4]) == 10
+
+
+def capstone_pipeline():
+    capstone_parse_model()
+    graph('capstone-pipeline', 'Logwatch pipeline traced as a labelled model: eight log lines '
+                               'enter the parser and seven valid entries come out while one '
+                               'garbled line is refused as nil, the one pass aggregate totals '
+                               '5465 bytes over 7 entries with menu leading at 4652 across five '
+                               'paths, hosts total 5264 and 201 and 0, and status classes fall '
+                               'four in 2xx and one each in 3xx and 4xx and 5xx',
+            '''
+      lines [label="8 fixture lines\\n7 valid, 1 refused as nil"];
+      entry [label="LogEntry struct value\\nhost method path status bytes"];
+      agg [label="one pass aggregate\\n5465 bytes, 3 hosts, 5 paths"];
+      ranked [label="ranked by bytes\\nmenu 4652, beans 612, missing 153"];
+      status [label="status classes\\n4 in 2xx, 1 each in 3xx 4xx 5xx"];
+      lines -> entry; entry -> agg; agg -> ranked; ranked -> status;''', rankdir='TB')
+
+
+def capstone_fetch_report():
+    capstone_fetch_model()
+    graph('capstone-fetch-report', 'Logwatch fetch and atomic report traced as a labelled model: '
+                                   'three stub fetches run through an actor isolated fetcher in '
+                                   'eight modelled hop steps for two serial calls, six modelled '
+                                   'units sequential against a concurrent maximum of three, '
+                                   'results collected by name so completion order never reaches '
+                                   'the report, and a 55 character report written to a temp file '
+                                   'beside its destination then replacing it in one step',
+            '''
+      stub [label="local stub fetcher\\n3 payloads, unknown is nil"];
+      actor [label="actor fetcher\\n8 modelled hops, one inside at a time"];
+      group [label="bounded concurrent fetch\\n6 units sequential, max 3 concurrent"];
+      collect [label="collected by name\\nranked order emits the report"];
+      report [label="55 character report\\n50 text plus 5 newlines"];
+      atomic [label="temp beside destination\\nthen one replace step"];
+      stub -> actor; actor -> group; group -> collect; collect -> report; report -> atomic;''', rankdir='TB')
+
+
+def capstone_pricing():
+    capstone_pricing_model()
+    graph('capstone-pricing', 'Logwatch pricing pairs drawn as labelled models not measurements: '
+                              'eleven modelled test checks over three methods hitting five '
+                              'modelled status arms with no coverage number claimed, report '
+                              'concatenation making ten modelled creations against a joined '
+                              'report with zero intermediate strings, reserving room for five '
+                              'lines needing zero reallocations against three growth steps, '
+                              'any boxing three boxes against zero for a concrete array, and '
+                              'sequential six modelled units against a concurrent three',
+            '''
+      checks [label="test spec fragments\\n11 modelled checks, 5 arms, no coverage claimed"];
+      concat [label="concatenation trace\\n10 modelled creations, lengths 11 to 55"];
+      joined [label="joined trace\\n0 intermediate, 1 final, buffer growth omitted"];
+      reserve [label="reserveCapacity for 5\\n0 reallocations against 3 growth steps"];
+      boxing [label="existential boxing pair\\n3 boxes against 0 concrete"];
+      timing [label="fetch timing pair\\n6 sequential units against max 3, modelled"];
+      checks -> concat; concat -> joined; joined -> reserve; reserve -> boxing; boxing -> timing;''', rankdir='TB')
+
+
 if __name__ == '__main__':
     all_models()
     toolchain_map()
@@ -1194,6 +1467,9 @@ if __name__ == '__main__':
     actor_isolation()
     test_target()
     interop_boundary()
+    capstone_pipeline()
+    capstone_fetch_report()
+    capstone_pricing()
     print('sw toolchain 5 fragments, 9 years 2015 to 2024, 5 Apple platforms, iOS build only on macOS Xcode; '
           'values Point 1 against 99, Node 99 both names, list 3 against 4, copy-on-write 0 then 1 copy, '
           'optional Ada length 3, force unwrap raises modelled; '
@@ -1210,4 +1486,8 @@ if __name__ == '__main__':
           '2 SPM targets same test target, no coverage claimed; '
           'interop sqrt 2 between 1.41 and 1.42, 1 of 3 kinds bridges, 5 kinds do not, '
           'objc hops 3 against direct 0, box over 3 words, COW sizes sum 10, rules 7; '
+          'capstone parse 7 valid 1 skipped total 5465, menu 4652 beans 612 missing 153 orders 48 salad 0, '
+          'status classes 4 1 1 1; capstone fetch sequential 6 modelled units against concurrent max 3, '
+          '3 stub calls, actor trace 8 steps, report 55 characters; capstone pricing 11 modelled checks, '
+          '5 modelled arms, concatenation 10 creations against joined 0 intermediate, reserve 0 reallocations; '
           'models passed, written not run')

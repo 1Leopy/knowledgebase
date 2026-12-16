@@ -1,0 +1,57 @@
+<svg role="img" width="278pt" height="418pt"
+ viewBox="0.00 0.00 278.00 418.00" xmlns="http://www.w3.org/2000/svg">
+<title>Logwatch fetch and atomic report traced as a labelled model: three stub fetches run through an actor isolated fetcher in eight modelled hop steps for two serial calls, six modelled units sequential against a concurrent maximum of three, results collected by name so completion order never reaches the report, and a 55 character report written to a temp file beside its destination then replacing it in one step.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 400.48)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-400.48 260.1,-400.48 260.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M197.47,-382.48C197.47,-382.48 44.62,-382.48 44.62,-382.48 38.62,-382.48 32.62,-376.48 32.62,-370.48 32.62,-370.48 32.62,-357.4 32.62,-357.4 32.62,-351.4 38.62,-345.4 44.62,-345.4 44.62,-345.4 197.47,-345.4 197.47,-345.4 203.47,-345.4 209.47,-351.4 209.47,-357.4 209.47,-357.4 209.47,-370.48 209.47,-370.48 209.47,-376.48 203.47,-382.48 197.47,-382.48"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-365.09" font-family="Helvetica,Arial,sans-serif" font-size="13.00">local stub fetcher</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-351.59" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 payloads, unknown is nil</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M230.1,-313.4C230.1,-313.4 12,-313.4 12,-313.4 6,-313.4 0,-307.4 0,-301.4 0,-301.4 0,-288.32 0,-288.32 0,-282.32 6,-276.32 12,-276.32 12,-276.32 230.1,-276.32 230.1,-276.32 236.1,-276.32 242.1,-282.32 242.1,-288.32 242.1,-288.32 242.1,-301.4 242.1,-301.4 242.1,-307.4 236.1,-313.4 230.1,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">actor fetcher</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 modelled hops, one inside at a time</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.05,-344.96C121.05,-338.2 121.05,-330.34 121.05,-322.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.85,-323.4 121.05,-315.4 118.25,-323.4 123.85,-323.4"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M227.85,-244.32C227.85,-244.32 14.25,-244.32 14.25,-244.32 8.25,-244.32 2.25,-238.32 2.25,-232.32 2.25,-232.32 2.25,-219.24 2.25,-219.24 2.25,-213.24 8.25,-207.24 14.25,-207.24 14.25,-207.24 227.85,-207.24 227.85,-207.24 233.85,-207.24 239.85,-213.24 239.85,-219.24 239.85,-219.24 239.85,-232.32 239.85,-232.32 239.85,-238.32 233.85,-244.32 227.85,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bounded concurrent fetch</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 units sequential, max 3 concurrent</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.05,-275.88C121.05,-269.12 121.05,-261.26 121.05,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.85,-254.32 121.05,-246.32 118.25,-254.32 123.85,-254.32"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M206.1,-175.24C206.1,-175.24 36,-175.24 36,-175.24 30,-175.24 24,-169.24 24,-163.24 24,-163.24 24,-150.16 24,-150.16 24,-144.16 30,-138.16 36,-138.16 36,-138.16 206.1,-138.16 206.1,-138.16 212.1,-138.16 218.1,-144.16 218.1,-150.16 218.1,-150.16 218.1,-163.24 218.1,-163.24 218.1,-169.24 212.1,-175.24 206.1,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">collected by name</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ranked order emits the report</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.05,-206.8C121.05,-200.04 121.05,-192.18 121.05,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.85,-185.24 121.05,-177.24 118.25,-185.24 123.85,-185.24"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M187.35,-106.16C187.35,-106.16 54.75,-106.16 54.75,-106.16 48.75,-106.16 42.75,-100.16 42.75,-94.16 42.75,-94.16 42.75,-81.08 42.75,-81.08 42.75,-75.08 48.75,-69.08 54.75,-69.08 54.75,-69.08 187.35,-69.08 187.35,-69.08 193.35,-69.08 199.35,-75.08 199.35,-81.08 199.35,-81.08 199.35,-94.16 199.35,-94.16 199.35,-100.16 193.35,-106.16 187.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">55 character report</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">50 text plus 5 newlines</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.05,-137.72C121.05,-130.96 121.05,-123.1 121.05,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.85,-116.16 121.05,-108.16 118.25,-116.16 123.85,-116.16"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M190.35,-37.08C190.35,-37.08 51.75,-37.08 51.75,-37.08 45.75,-37.08 39.75,-31.08 39.75,-25.08 39.75,-25.08 39.75,-12 39.75,-12 39.75,-6 45.75,0 51.75,0 51.75,0 190.35,0 190.35,0 196.35,0 202.35,-6 202.35,-12 202.35,-12 202.35,-25.08 202.35,-25.08 202.35,-31.08 196.35,-37.08 190.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">temp beside destination</text>
+<text xml:space="preserve" text-anchor="middle" x="121.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">then one replace step</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M121.05,-68.64C121.05,-61.88 121.05,-54.02 121.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="123.85,-47.08 121.05,-39.08 118.25,-47.08 123.85,-47.08"/>
+</g>
+</g>
+</svg>
