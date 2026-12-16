@@ -68,10 +68,10 @@ In **activity on node** (AON), each activity is a box, and arrows show only "thi
 
 To draw one: put a box for each activity, then draw an arrow into it from each of its predecessors. Activities with no predecessor hang off a Start box; activities nothing waits for lead to an End box. AON is also called the **precedence diagramming method** (PDM).
 
-## The exam box on an activity-on-node diagram
+## The full box on an activity-on-node diagram
 <!-- bite: 6d642d41-3dde-4558-968d-38e092476558 -->
 
-Exams draw each activity-on-node box with the same fields in the same places, so a box reads at a glance:
+A full activity-on-node box keeps the same six fields in the same places, so it reads at a glance:
 
 1. **Earliest start (ES)**, top-left: the soonest the activity can begin.
 2. **Duration**, top-middle: the days the activity takes.
@@ -88,6 +88,15 @@ On the fence, C Buy gate takes $1$ day. Its earliest start is $3$, so $EF = 3 + 
 | LS $6$ |  | LF $7$ |
 
 Top row earliest times, bottom row latest times, middle names the work and its room to slip.
+
+## The fence drawn in full boxes
+<!-- bite: 375c9513-1cd8-4189-bd1f-6f2b0e73ddc7 -->
+
+Put a full box on every activity and join them with the same arrows as before, and the whole fence reads in one picture:
+
+![The fence network with every activity as a full box of ES, duration and EF on top, name and float in the middle, and LS and LF below: A 0 3 3 float 0; B 3 2 5 float 0; C 3 1 4 float 3, LS 6 LF 7; D 5 3 8 float 0; E 4 1 5 float 3, LS 7 LF 8; F 8 1 9; G 9 2 11; H 11 1 12; the orange chain A, B, D, F, G, H has float 0 and ends on day 12](images/ps-aon-fence-boxes.svg)
+
+The orange boxes have float $0$: any delay to them delays the whole fence. C and E, in blue, each have $3$ days to spare. Each arrow carries one box's earliest finish into the next box's earliest start, so F starts on day $8$, after the later of D (day $8$) and E (day $5$). Lessons 13 to 15 show how every number is worked out; for now, read the boxes.
 
 ## Drawing it as activity on arrow
 <!-- bite: 5d67b754-6098-4cbe-890f-759cd29a1ed2 -->
@@ -108,7 +117,7 @@ Both pictures carry the same logic, and both give the same critical path. They d
 3. **Dummy activities.** AOA often needs them: a dashed arrow of zero duration that keeps the logic right. AON never needs them. Lesson 09 is all about these.
 4. **Relationships.** AOA shows only "finish, then start". AON can show all four precedence relationships of lessons 11 and 12.
 
-Exams use both. The 2023/24 and 2024/25 papers give AOA networks; the 2019/20 paper gives AON. So you need to draw and read either.
+Both methods are in common use, so you need to draw and read either.
 
 The fence happened to need no dummies. Many networks do, and they confuse people more than anything else in AOA, so the next lesson takes them slowly.
 
@@ -193,7 +202,7 @@ The longest path is $\mathbf{9}$ **days**, through R. T has two arrows in — on
 2. **Drawing an arrow for every pair that happen in sequence.** Only draw an arrow from an activity's *immediate* predecessors. F waits for D and E, not for A as well.
 3. **Event numbers going backwards.** In AOA, number so every arrow goes from a smaller to a larger number; it makes the passes in lesson 15 much easier.
 4. **Adding parallel branches together.** B ($2$ days) and C ($1$ day) both follow A, but they run side by side; the path through B is not $3 + 2 + 1$ days of waiting. Sum along one chain at a time (worked example 1).
-5. **Naming an AOA activity by its letter in a table.** Exam tables want the event pair — B is activity 2-3 — because the passes are computed event by event (worked example 2).
+5. **Naming an AOA activity by its letter in a table.** AOA tables use the event pair — B is activity 2-3 — because the passes are computed event by event (worked example 2).
 6. **Hanging every activity off Start.** Only activities with no predecessor leave Start; the rest enter from their predecessors' boxes. A Start with eight arrows says nothing about order.
 
 ## Limits: what a network diagram does not yet say

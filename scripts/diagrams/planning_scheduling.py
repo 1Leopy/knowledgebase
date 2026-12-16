@@ -589,7 +589,41 @@ def time_location():
     s.save('ps-time-location.svg', OUT)
 
 
+def fence_exam_boxes():
+    """Lesson 08: the whole fence network with every node drawn as the six-field box."""
+    r, T = cpm(FENCE)
+    assert (r['C']['ES'], r['C']['EF'], r['C']['LS'], r['C']['LF'], r['C']['TF']) == (3, 4, 6, 7, 3)
+    assert T == 12
+    crit = critical(r)
+    body = ['node [shape=plaintext, style="", fillcolor="white", margin=0];',
+            'S [label="Start", shape=box, style="rounded,filled", fillcolor="#e5e7eb"];',
+            'E_ [label="End", shape=box, style="rounded,filled", fillcolor="#e5e7eb"];']
+    succ = {a: [b for b, (_, p) in FENCE.items() if a in p] for a in FENCE}
+    for a, (d, pre) in FENCE.items():
+        x = r[a]
+        fill = '#fde68a' if a in crit else '#dbeafe'
+        border = ORANGE if a in crit else INK
+        cell = f'<TD BGCOLOR="{fill}" WIDTH="34">'
+        lab = (f'<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" COLOR="{border}">'
+               f'<TR>{cell}{x["ES"]}</TD>{cell}{d}</TD>{cell}{x["EF"]}</TD></TR>'
+               f'<TR><TD COLSPAN="2" BGCOLOR="white">{a} {FENCE_NAMES[a]}</TD><TD BGCOLOR="white">{x["TF"]}</TD></TR>'
+               f'<TR>{cell}{x["LS"]}</TD><TD BGCOLOR="white"></TD>{cell}{x["LF"]}</TD></TR></TABLE>>')
+        body.append(f'{a} [label={lab}];')
+        if not pre:
+            body.append(f'S -> {a};')
+        for p in pre:
+            col = f' [color="{ORANGE}", penwidth=2.2]' if a in crit and p in crit else ''
+            body.append(f'{p} -> {a}{col};')
+        if not succ[a]:
+            body.append(f'{a} -> E_;')
+    dot_graph(body, 'ps-aon-fence-boxes.svg',
+              'The fence network with every activity drawn as the full box: ES, duration and EF on top, '
+              'name and float in the middle, LS and LF below; the 12-day critical path is orange')
+    print('fence exam boxes drawn')
+
+
 if __name__ == '__main__':
+    fence_exam_boxes()
     check_lessons()
     level_of_activity()
     wbs_fence()
