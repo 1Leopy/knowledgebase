@@ -1,0 +1,52 @@
+<svg role="img" width="501pt" height="280pt"
+ viewBox="0.00 0.00 501.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>Modelled async trace for lesson 04: microtasks drain first and completely before timer and socket events, one thread per isolate means await yields without running two functions at once, sequential awaits modelled at 3 plus 2 units take 5 units while Future wait takes the maximum 3 units, and an HttpException through an await chain is caught once with cleanup running once.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 482.98,-262.32 482.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M354.73,-244.32C354.73,-244.32 105.88,-244.32 105.88,-244.32 99.88,-244.32 93.88,-238.32 93.88,-232.32 93.88,-232.32 93.88,-219.24 93.88,-219.24 93.88,-213.24 99.88,-207.24 105.88,-207.24 105.88,-207.24 354.73,-207.24 354.73,-207.24 360.73,-207.24 366.73,-213.24 366.73,-219.24 366.73,-219.24 366.73,-232.32 366.73,-232.32 366.73,-238.32 360.73,-244.32 354.73,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="230.3" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">microtask queue, modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="230.3" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">drained first and completely, 2 completions</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M307.1,-175.24C307.1,-175.24 153.5,-175.24 153.5,-175.24 147.5,-175.24 141.5,-169.24 141.5,-163.24 141.5,-163.24 141.5,-150.16 141.5,-150.16 141.5,-144.16 147.5,-138.16 153.5,-138.16 153.5,-138.16 307.1,-138.16 307.1,-138.16 313.1,-138.16 319.1,-144.16 319.1,-150.16 319.1,-150.16 319.1,-163.24 319.1,-163.24 319.1,-169.24 313.1,-175.24 307.1,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="230.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">event queue, modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="230.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">timers, socket replies, taps</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M230.3,-206.8C230.3,-200.04 230.3,-192.18 230.3,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="233.1,-185.24 230.3,-177.24 227.5,-185.24 233.1,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M204.6,-106.16C204.6,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 204.6,-69.08 204.6,-69.08 210.6,-69.08 216.6,-75.08 216.6,-81.08 216.6,-81.08 216.6,-94.16 216.6,-94.16 216.6,-100.16 210.6,-106.16 204.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="108.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sequential awaits, modelled units</text>
+<text xml:space="preserve" text-anchor="middle" x="108.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 plus 2 makes 5 units</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M197.29,-137.55C182.5,-129.42 164.92,-119.75 149.3,-111.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="151.03,-108.92 142.67,-107.52 148.33,-113.82 151.03,-108.92"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M452.98,-106.16C452.98,-106.16 253.62,-106.16 253.62,-106.16 247.62,-106.16 241.62,-100.16 241.62,-94.16 241.62,-94.16 241.62,-81.08 241.62,-81.08 241.62,-75.08 247.62,-69.08 253.62,-69.08 253.62,-69.08 452.98,-69.08 452.98,-69.08 458.98,-69.08 464.98,-75.08 464.98,-81.08 464.98,-81.08 464.98,-94.16 464.98,-94.16 464.98,-100.16 458.98,-106.16 452.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="353.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Future wait, modelled units</text>
+<text xml:space="preserve" text-anchor="middle" x="353.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the maximum, 3 units, not the sum</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M263.59,-137.55C278.49,-129.42 296.22,-119.75 311.96,-111.17"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="312.98,-113.8 318.66,-107.51 310.29,-108.88 312.98,-113.8"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M371.98,-37.08C371.98,-37.08 88.62,-37.08 88.62,-37.08 82.62,-37.08 76.62,-31.08 76.62,-25.08 76.62,-25.08 76.62,-12 76.62,-12 76.62,-6 82.62,0 88.62,0 88.62,0 371.98,0 371.98,0 377.98,0 383.98,-6 383.98,-12 383.98,-12 383.98,-25.08 383.98,-25.08 383.98,-31.08 377.98,-37.08 371.98,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="230.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">await error path, modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="230.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HttpException caught once, finally cleanup once</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M141.31,-68.47C156.1,-60.34 173.68,-50.67 189.3,-42.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="190.27,-44.74 195.93,-38.44 187.57,-39.84 190.27,-44.74"/>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M320.01,-68.47C305.11,-60.34 287.38,-50.67 271.64,-42.09"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="273.31,-39.8 264.94,-38.43 270.62,-44.72 273.31,-39.8"/>
+</g>
+</g>
+</svg>

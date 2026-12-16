@@ -6,7 +6,7 @@
 
 **Google's client-application language, and in practice: the language you learn to use [[mobile/frameworks/flutter/index|Flutter]].**
 
-**6 notes, built Aug 2026** alongside [[mobile/index|the mobile track]]. `[reference]`.
+**6 notes, ~26,600 words** (plus the 00 introduction), built Aug 2026 alongside [[mobile/index|the mobile track]]. **The whole subject revised to the teaching standard Dec 2026** (batches 1–2: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no dart/flutter exists on the recording machine, so programmes are labelled written-not-run and counted claims asserted in the diagram script — the C#/Kotlin/Swift modelled discipline, with async/isolate scheduling modelled as explicit state traces). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread. `[reference]`.
 
 > **The one idea:** Dart is a deliberately unsurprising language whose one clever decision is **shipping both a JIT and an AOT compiler from the same source** — JIT in development buys Flutter sub-second *stateful* hot reload, AOT in release buys native performance. That single trick is what justifies the language's existence.
 
