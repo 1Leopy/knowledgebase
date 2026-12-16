@@ -1,0 +1,48 @@
+<svg role="img" width="1007pt" height="135pt"
+ viewBox="0.00 0.00 1007.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Script and function call flow as labelled modelled shapes: a script runs in the caller Workspace and leaves its variables there, a function takes copied inputs into its own workspace and returns bracketed outputs such as the doubled row 2 4 6 or the pair sum 45 and count 3, so the caller table stays 1 2 3 / 4 5 6 untouched.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 988.65,-117.08 988.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M251.1,-68.08C251.1,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 251.1,-31 251.1,-31 257.1,-31 263.1,-37 263.1,-43 263.1,-43 263.1,-56.08 263.1,-56.08 263.1,-62.08 257.1,-68.08 251.1,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">build_table script</text>
+<text xml:space="preserve" text-anchor="middle" x="131.55" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">runs in your Workspace, leaves A behind</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M416.45,-68.08C416.45,-68.08 307.1,-68.08 307.1,-68.08 301.1,-68.08 295.1,-62.08 295.1,-56.08 295.1,-56.08 295.1,-43 295.1,-43 295.1,-37 301.1,-31 307.1,-31 307.1,-31 416.45,-31 416.45,-31 422.45,-31 428.45,-37 428.45,-43 428.45,-43 428.45,-56.08 428.45,-56.08 428.45,-62.08 422.45,-68.08 416.45,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="361.78" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">input row copied in</text>
+<text xml:space="preserve" text-anchor="middle" x="361.78" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 2 3</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M263.66,-49.54C270.96,-49.54 278.18,-49.54 285.17,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="285.05,-52.34 293.05,-49.54 285.05,-46.74 285.05,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M719.8,-68.08C719.8,-68.08 472.45,-68.08 472.45,-68.08 466.45,-68.08 460.45,-62.08 460.45,-56.08 460.45,-56.08 460.45,-43 460.45,-43 460.45,-37 466.45,-31 472.45,-31 472.45,-31 719.8,-31 719.8,-31 725.8,-31 731.8,-37 731.8,-43 731.8,-43 731.8,-56.08 731.8,-56.08 731.8,-62.08 725.8,-68.08 719.8,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="596.12" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">double_row function</text>
+<text xml:space="preserve" text-anchor="middle" x="596.12" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">own workspace, computes 2 times the row</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M429.05,-49.54C435.93,-49.54 443.1,-49.54 450.44,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="450.29,-52.34 458.29,-49.54 450.29,-46.74 450.29,-52.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M942.53,-99.08C942.53,-99.08 791.93,-99.08 791.93,-99.08 785.93,-99.08 779.93,-93.08 779.93,-87.08 779.93,-87.08 779.93,-74 779.93,-74 779.93,-68 785.93,-62 791.93,-62 791.93,-62 942.53,-62 942.53,-62 948.53,-62 954.53,-68 954.53,-74 954.53,-74 954.53,-87.08 954.53,-87.08 954.53,-93.08 948.53,-99.08 942.53,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="867.23" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">returned row</text>
+<text xml:space="preserve" text-anchor="middle" x="867.23" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 4 6, caller A unchanged</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M732.07,-65.09C744.92,-66.57 757.77,-68.05 770.15,-69.47"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="769.74,-72.24 778.01,-70.38 770.38,-66.68 769.74,-72.24"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M958.65,-37.08C958.65,-37.08 775.8,-37.08 775.8,-37.08 769.8,-37.08 763.8,-31.08 763.8,-25.08 763.8,-25.08 763.8,-12 763.8,-12 763.8,-6 769.8,0 775.8,0 775.8,0 958.65,0 958.65,0 964.65,0 970.65,-6 970.65,-12 970.65,-12 970.65,-25.08 970.65,-25.08 970.65,-31.08 964.65,-37.08 958.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="867.23" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stats2 returns a pair</text>
+<text xml:space="preserve" text-anchor="middle" x="867.23" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sum 45 and count 3 in brackets</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M732.07,-33.99C739.45,-33.14 746.82,-32.3 754.11,-31.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="754.15,-34.27 761.77,-30.57 753.51,-28.71 754.15,-34.27"/>
+</g>
+</g>
+</svg>
