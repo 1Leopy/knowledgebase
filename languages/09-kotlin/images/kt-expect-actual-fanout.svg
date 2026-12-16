@@ -1,0 +1,48 @@
+<svg role="img" width="495pt" height="211pt"
+ viewBox="0.00 0.00 495.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Expect and actual platform fan-out drawn as labelled fragments: common code declares one expect Platform shape with a single name member, the androidMain actual and the iosMain actual each supply that shape for their platform, and shared logic lives in commonMain beside the listed jvmMain platform set.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 477.1,-193.24 477.1,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M370.6,-175.24C370.6,-175.24 174.25,-175.24 174.25,-175.24 168.25,-175.24 162.25,-169.24 162.25,-163.24 162.25,-163.24 162.25,-150.16 162.25,-150.16 162.25,-144.16 168.25,-138.16 174.25,-138.16 174.25,-138.16 370.6,-138.16 370.6,-138.16 376.6,-138.16 382.6,-144.16 382.6,-150.16 382.6,-150.16 382.6,-163.24 382.6,-163.24 382.6,-169.24 376.6,-175.24 370.6,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="272.43" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">commonMain shared logic</text>
+<text xml:space="preserve" text-anchor="middle" x="272.43" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">models, repositories, view models</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M252.48,-106.16C252.48,-106.16 88.38,-106.16 88.38,-106.16 82.38,-106.16 76.38,-100.16 76.38,-94.16 76.38,-94.16 76.38,-81.08 76.38,-81.08 76.38,-75.08 82.38,-69.08 88.38,-69.08 88.38,-69.08 252.48,-69.08 252.48,-69.08 258.48,-69.08 264.48,-75.08 264.48,-81.08 264.48,-81.08 264.48,-94.16 264.48,-94.16 264.48,-100.16 258.48,-106.16 252.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="170.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">expect class Platform</text>
+<text xml:space="preserve" text-anchor="middle" x="170.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one declared name member</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M244.82,-137.55C232.8,-129.64 218.57,-120.28 205.79,-111.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="207.54,-109.68 199.31,-107.62 204.46,-114.35 207.54,-109.68"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M447.1,-106.16C447.1,-106.16 301.75,-106.16 301.75,-106.16 295.75,-106.16 289.75,-100.16 289.75,-94.16 289.75,-94.16 289.75,-81.08 289.75,-81.08 289.75,-75.08 295.75,-69.08 301.75,-69.08 301.75,-69.08 447.1,-69.08 447.1,-69.08 453.1,-69.08 459.1,-75.08 459.1,-81.08 459.1,-81.08 459.1,-94.16 459.1,-94.16 459.1,-100.16 453.1,-106.16 447.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="374.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">jvmMain</text>
+<text xml:space="preserve" text-anchor="middle" x="374.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">listed platform source set</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M300.03,-137.55C312.05,-129.64 326.28,-120.28 339.06,-111.88"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="340.39,-114.35 345.54,-107.62 337.31,-109.68 340.39,-114.35"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M152.85,-37.08C152.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 152.85,0 152.85,0 158.85,0 164.85,-6 164.85,-12 164.85,-12 164.85,-25.08 164.85,-25.08 164.85,-31.08 158.85,-37.08 152.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="82.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">androidMain actual</text>
+<text xml:space="preserve" text-anchor="middle" x="82.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Android fragment shape</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M146.84,-68.64C136.58,-60.82 124.42,-51.55 113.45,-43.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="115.34,-41.11 107.28,-38.48 111.94,-45.56 115.34,-41.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M317.48,-37.08C317.48,-37.08 201.38,-37.08 201.38,-37.08 195.38,-37.08 189.38,-31.08 189.38,-25.08 189.38,-25.08 189.38,-12 189.38,-12 189.38,-6 195.38,0 201.38,0 201.38,0 317.48,0 317.48,0 323.48,0 329.48,-6 329.48,-12 329.48,-12 329.48,-25.08 329.48,-25.08 329.48,-31.08 323.48,-37.08 317.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="259.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">iosMain actual</text>
+<text xml:space="preserve" text-anchor="middle" x="259.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">iOS fragment shape</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M194.28,-68.64C204.65,-60.82 216.95,-51.55 228.05,-43.19"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="229.6,-45.53 234.3,-38.48 226.23,-41.06 229.6,-45.53"/>
+</g>
+</g>
+</svg>

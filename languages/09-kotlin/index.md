@@ -6,7 +6,7 @@
 
 **Java's ecosystem with twenty years of language-design hindsight applied to the syntax.** Android's official language since 2017, Kotlin-first since 2019.
 
-**8 notes, built Aug 2026** alongside [[mobile/index|the mobile track]]. `[reference]`.
+**8 notes, ~35,700 words** (plus the 00 introduction), built Aug 2026 alongside [[mobile/index|the mobile track]]. **The whole subject revised to the teaching standard Dec 2026** (batches 1–2: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no kotlinc exists on the recording machine, so programmes are labelled written-not-run and counted claims asserted in the diagram script — the C# batches' modelled discipline, with coroutine scheduling modelled as explicit state traces and Android/multiplatform spellings as labelled fragments). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread. `[reference]`.
 
 > **The one idea:** Kotlin inverts Java's defaults — **final instead of open, non-null instead of nullable, properties instead of fields, expressions instead of statements, coroutines instead of threads.** Every inversion is a lesson from twenty years of Java, and the platform underneath is unchanged.
 
