@@ -4,7 +4,7 @@
 
 **R is a programming language made for statistics: you load data, summarise and plot it, and draw samples from any distribution in a few lines.**
 
-Every lesson here is planned but not written yet, so each one shows as Coming soon.
+**Conversion status:** **the whole subject written to the teaching standard Dec 2026** (one batch: lessons 01–04, ~20,500 words by `wc -w` over the lesson files; What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no R exists on the recording machine, so programmes are labelled written-not-run and every numeric claim is computed in pure-Python models with fixed seeds — sampling traces labelled modelled-not-R, since R's `set.seed` stream differs — the MATLAB modelled discipline). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread.
 
 ## Where to start
 
@@ -15,4 +15,4 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 
 ## About this course
 
-- **Status:** planned on 2026-12-05 from the GEG 222 (Introduction to Engineering Statistics (laboratory)) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Every lesson is a stub for now.
+- **Status:** planned on 2026-12-05 from the GEG 222 (Introduction to Engineering Statistics (laboratory)) outline in the [[old-unilag-systems-engineering/index|Old UNILAG Systems Engineering]] course guide. Lessons 01–04 written Dec 2026.
