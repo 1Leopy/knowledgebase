@@ -775,7 +775,7 @@ In `menu/` and a scratch folder:
 1. Run `ovfcheck_ub.c` with $40$ and $2$, and with an overflowing negative pair, recording `wrong` and `right` at both levels. Predict `right` before each run.
 2. Compile `shift_ub.c` at `-O0`, `-O1`, `-O2` and `-Os`, recording each output, and restate which level's answer (if any) you would defend in review — and why the correct answer is "none".
 ## Practice — independent task: continued
-<!-- bite: 6aae523f-9748-416b-ac79-4dac-a98c-7452aaf9d791 -->
+<!-- bite: 6a6aecb6-842a-4ee6-bbf0-f09a71567490 -->
 
 3. Rewrite `seq_bad_check.c` in the defined form, then deliberately reintroduce one unsequenced read (`printf` printing `a` beside `i++`) and capture gcc's warning.
 4. Attempt the sanitizer build of `div0_crash.c` on your machine. If the runtime libraries are missing, quote the linker error verbatim in your notes instead of any invented report; if they exist, run it and record the first `runtime error` line.

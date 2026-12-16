@@ -114,7 +114,7 @@ function [s, n] = stats2(v)       % one input, many outputs, in brackets
 **Done when** you can write the first line for "hand in a row, get back its doubled copy and its length" and say which bracket shape the call needs.
 
 ## Step 4: comments that explain, in two sizes
-<!-- bite: 5e8ea640-604c9cfa-b80b-4059-b9dd-7579aa43ad9e -->
+<!-- bite: 4c3f0021-0970-4ac5-b490-00e4c7a74895 -->
 
 A `%` comment rides at the end of a line or stands on its own line; `%{` to `%}` wraps a block. The standard connection worth keeping: comments placed directly under a function's first line, in capitals with the function name first like `%DOUBLE_ROW ...` above, are the lines `help double_row` would show — the file documents itself where the next reader looks first. That is a stated rule here, checked as a fragment on your machine, not a run from this one.
 

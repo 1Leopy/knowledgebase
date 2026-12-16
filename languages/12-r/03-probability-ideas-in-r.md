@@ -74,6 +74,7 @@ The picture for this stretch of working, beside the numbers it summarises:
 ![Running proportion of ones in Bernoulli draws with probability 0.3, modelled in Python with seed 99, not an R plot: the trace starts at 0.4 after 10 draws, is 0.34 after 100 draws and 0.323 after 1000 draws, and settles at 0.3028 after 20000 draws near the dashed line at 0.3](images/r-lln.svg)
 
 ## Step 2: Bayes — reading the conditional backwards, honestly
+<!-- bite: 611d21f2-62d4-47ba-8b19-aaba66bece25 -->
 
 ## Seeing the working
 <!-- bite: 2c1a9721-8eb0-4bb5-8041-3dabe1c8b1ca -->

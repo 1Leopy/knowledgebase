@@ -648,7 +648,7 @@ Each record prints through the member its tag names — the discipline working. 
 8. **Masks and shifts over bitfields** for anything portable.
 
 ## Common pitfalls and traps
-<!-- bite: a40457c5-cb4b-4fd8-780ba4600f79 -->
+<!-- bite: db09eeea-27ef-4482-9cbb-d59c16b15ccd -->
 
 1. **Expecting `sizeof` to equal the sum of members.** `Bad`'s members sum to $6$; the record is $12$, measured. Padding is not waste the compiler apologises for — it is the alignment contract, and arrays of the struct depend on the tail padding being there.
 2. **Casting a byte buffer to a packed struct pointer.** The members are unaligned, taking their addresses becomes undefined behaviour, and strict aliasing is violated on top. `memcpy` field by field instead.

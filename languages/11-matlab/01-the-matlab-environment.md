@@ -99,7 +99,7 @@ A bare expression does the opposite job: type `3*7` with nothing on the left, an
 **Done when** you can explain why the `A` line printed nothing yet `A` is in the Workspace, and what `ans` holds after the bare `3*7`.
 
 ## Step 5: ask for help from inside the room
-<!-- bite: 85778270-8c66-4fad-89dc-53010d3b5fc -->
+<!-- bite: e06f3572-f71f-434f-ba40-c178b818ce73 -->
 
 Three help spellings cover most needs, shown as fragments to check on your own machine:
 

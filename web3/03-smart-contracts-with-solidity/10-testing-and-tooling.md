@@ -263,7 +263,7 @@ The suite as layers — many cheap unit cases at the base, generated fuzz inputs
 ![Test harness shape for MamaTill modelled in Python for this lesson: many unit cases at the base, generated fuzz inputs including 0, 1 and the uint96 maximum above them, a few long invariant sequences checked after every call, and fork testing plus static analysis around the whole](images/sol-test-pyramid.svg)
 
 ## Worked example 2: solvency through a call sequence
-<!-- bite: f69018dd-8d72-4641-b23c-715bf9da630ce -->
+<!-- bite: 529a2c78-8f9a-4500-a50f-ddcac4903524 -->
 
 Modelled handler sequence, asserted step by step in the diagram script. Credits start empty; totals collected $300$ in, $140$ out across the sequence.
 

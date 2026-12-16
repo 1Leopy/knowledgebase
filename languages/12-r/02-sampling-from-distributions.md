@@ -74,6 +74,7 @@ The picture for this stretch of working, beside the numbers it summarises:
 ![Histogram of modelled Poisson counts, not an R hist plot: thirty seeded Python draws from a Poisson distribution with mean 2.5 fall as 2 at value 0, 7 at 1, 8 at 2, 7 at 3, 3 at 4, 2 at 5, none at 6 and 1 at 7, with dashed markers at the expected counts 30 times each exact probability](images/r-sampling.svg)
 
 ## Step 2: geometric — failures before the first success
+<!-- bite: 5fb25e50-1646-4b02-9cbf-6295facba6ea -->
 
 ## Seeing the working
 <!-- bite: e6edd081-7099-48fe-a9dc-dae247880388 -->

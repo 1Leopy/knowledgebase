@@ -232,7 +232,7 @@ The one-line defence costs nothing: lock the implementation in its own construct
 5. **Namespaced metadata**: the logic address lives at the ERC-1967 slot (hash of the label, minus $1$), never at slot $0$; UUPS puts upgrade authorisation in the implementation, transparent proxies keep it in the proxy.
 
 ## Common pitfalls and traps
-<!-- bite: 67d54089-73f2-4425-b187-2c243b76f093d -->
+<!-- bite: af260199-794f-4f85-8000-3fcbb4241751 -->
 
 1. **Reordering, retyping or removing a variable.** V2 reads V1's data as something else. Append only, and diff the layout in CI.
 2. **Setting state in a constructor.** The writes land in the implementation's storage, which the proxy never reads. Initialise through the proxy.
