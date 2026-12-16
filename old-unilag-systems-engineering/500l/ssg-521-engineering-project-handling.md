@@ -95,8 +95,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/19-pert-1#Reading the columns: a warning|Reading the columns: a warning]]
    - [[planning-and-scheduling/19-pert-1#Worked example 1: erecting the fence, formula first|Worked examples]] (5): start at the first and work through all 5
    - [[planning-and-scheduling/19-pert-1#Limits: three estimates are still estimates|Limits: three estimates are still estimates]]
-   - [[planning-and-scheduling/20-pert-2#The four steps|PERT: probability of finishing]] *(asked in past papers)*
-   - [[planning-and-scheduling/20-pert-2#The formulas in words|The formulas in words]]
+   - [[planning-and-scheduling/20-pert-2#PERT on one page|PERT: probability of finishing]] *(asked in past papers)*
+   - [[planning-and-scheduling/20-pert-2#Reading the Z table|Reading the Z table]]
    - [[planning-and-scheduling/20-pert-2#Worked example 1: the A to J project from three papers|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/20-pert-2#Steps 1 and 2: the critical path|Steps 1 and 2: the critical path]]
    - [[planning-and-scheduling/20-pert-2#Step 3: the project's spread|Step 3: the project's spread]]

@@ -13,7 +13,7 @@ You should have read [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 After this lesson you will be able to:
 
-1. follow the four steps of a PERT problem;
+1. follow the five steps of a PERT problem on one page;
 2. find a project's expected time and its variance from the critical path;
 3. turn a target date into a Z score and read off the probability;
 4. solve the PERT question that has appeared in three papers.
@@ -42,32 +42,21 @@ PERT treats the project finish the same way. The critical path's expected times 
 3. **Z score**: This is how many project standard deviations a target time $T$ sits from $T_e$: $Z = (T - T_e)/\sqrt{V_p}$.
 4. **$\Phi(Z)$**: This is the normal-table value for $Z$, the probability of finishing by $T$. For negative $Z$, read $1 - \Phi(|Z|)$.
 
-## The four steps
+## PERT on one page
 <!-- bite: f84ba77a-f765-4b63-ae4f-22d5e280fecc -->
 
-1. **Compute $t_e$ and the variance for every activity**, with lesson 19's formulas.
-2. **Run CPM using the $t_e$ values as durations.** This gives the expected project time $T_e$ and the critical path.
-3. **Add up the variances of the critical-path activities only.** Call it $V_p$. Its square root is the project's standard deviation.
-4. **Turn the target time T into a Z score and read the probability** from the normal table.
+1. **Every activity:** $t_e = \frac{o + 4m + p}{6}$ and $V = \left(\frac{p - o}{6}\right)^2$, from lesson 19. A fraction such as $\frac{49}{9}$ is fine to keep.
+2. **Critical path:** run CPM with the $t_e$ values. The longest path's total is the expected project time $T_e$.
+3. **Project spread:** add the variances of the critical-path activities only, $V_p = \sum V$, then $\sigma = \sqrt{V_p}$. Add variances, never standard deviations.
+4. **Z score:** for a target time $T$, $Z = \frac{T - T_e}{\sigma}$. Read the probability from the Z table.
+5. **Shortcuts:** $T = T_e$ gives exactly $0.5$, no table needed. "More than $T$" or "late" is $1 -$ the table value. "20% later" means $T = 1.2\,T_e$; "50% later" means $T = 1.5\,T_e$.
 
-Step 3 is where people go wrong: add the variances, never the standard deviations, and only along the critical path.
-
-## The formulas in words
+## Reading the Z table
 <!-- bite: c8b9a48a-9587-44c9-9028-3862479e0929 -->
 
-**The project's expected time is the sum of the expected times along the critical path, and its variance is the sum of their variances.** The Z score is how many standard deviations the target is above the expected time.
+The table gives the chance of finishing by $T$ for each Z. For a negative Z (a target before $T_e$), take $1 -$ the value for the positive Z, so the chance is under $0.5$.
 
-$$T_e = \sum t_e, \quad V_p = \sum V \quad \text{(critical path only)}, \qquad Z = \frac{T - T_e}{\sqrt{V_p}}, \qquad P(\text{finish by } T) = \Phi(Z)$$
-
-Here Φ(Z) is the value read from the normal table. Values worth having ready:
-
-1. Z = 0.5 gives 0.6915.
-2. Z = 1.0 gives 0.8413.
-3. Z = 1.28 gives 0.8997.
-4. Z = 1.64 gives 0.9495.
-5. Z = 1.96 gives 0.9750.
-
-For a negative Z, use 1 minus the value for the positive Z. Z = 0 gives exactly 0.5: a 50% chance of finishing by the expected time.
+A few values to recognise: $Z = 1.0$ gives $0.8413$, $Z = 1.64$ gives $0.9495$ and $Z = 1.96$ gives $0.9750$.
 
 ## Seeing the Z formula as a curve
 <!-- bite: d6216888-718e-4f78-92d6-2b563e9425fd -->
@@ -292,7 +281,7 @@ You can solve a full PERT probability question. **Next:** [[planning-and-schedul
 ## About this lesson
 <!-- bite: aae19187-4742-4ec9-a813-a79c5b064fb8 -->
 
-**Level:** Intermediate. **Covers:** the four steps, $T_e$ and $V_p$, Z scores, and the A to J question from three papers, plus a fresh four-activity project and a deadline-before-expected case.
+**Level:** Intermediate. **Covers:** PERT on one page (steps, formulas and shortcuts), $T_e$ and $V_p$, Z scores, and the A to J question from three papers, plus a fresh four-activity project and a deadline-before-expected case.
 
 **Where it sits:** lesson 20 of 43, in part 5 (PERT). Part 2 of 4 on PERT.
 

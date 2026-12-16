@@ -561,7 +561,7 @@ SUBTOPICS.update({
       S("CPM: the backward pass, float and the critical path", PS + "15-critical-path-method-2#The critical path", "The backward pass gives the latest times; activities with zero float form the critical path.", True),
       S("Laying out a CPM exam answer", PS + "18-critical-path-method-5#How to lay out an exam answer", "Draw the network, list the paths, do both passes in one table, then state and check the answer.", True),
       S("PERT: the three-point estimate", PS + "19-pert-1#The three estimates", "Optimistic, most likely and pessimistic times give the expected time $\\dfrac{a + 4m + b}{6}$.", True),
-      S("PERT: probability of finishing", PS + "20-pert-2#The four steps", "Add the critical path's variances, then use the normal table to find the chance of meeting a deadline.", True),
+      S("PERT: probability of finishing", PS + "20-pert-2#PERT on one page", "Add the critical path's variances, then use the normal table to find the chance of meeting a deadline.", True),
       S("PERT when several paths matter", PS + "21-pert-3#Every path on its own", "Near-critical paths can also run late, so each path's chance is worked out and multiplied.", True),
       S("CPM and PERT compared", PS + "23-cpm-and-pert-compared#The five differences", "CPM uses one fixed time per activity; PERT uses three estimates and probabilities.", True),
     ], past=[

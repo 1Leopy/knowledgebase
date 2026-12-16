@@ -132,6 +132,10 @@ Do not duplicate a course's existing exercise bank. Link the relevant exercise a
 
 **Exercises inside the lesson, not only at the end** (his call, 2026-12-16). A quiz at the end of a lesson is fine, but every lesson that teaches a calculation or a drawing (network diagrams, critical path, PERT, crashing, resource levelling, any formula) also gets **lesson exercises** in its body: right after a worked example, a fresh problem the learner does before moving on, with the answer hidden under a `<details>` Check. When a course gave class exercises or assignments, they go in here, in the lesson that teaches the method, worked in full under the Check. They must not live only in the question bank. The bank links to them instead.
 
+**Learn it in minutes** (his call, 2026-12-16: "Someone that wants to prepare for an exam in minutes can use my website to learn in minutes and pass… not to have excess information and explanation that is not necessary. Not repeating ideas"). The model is a short exam-prep chat: the method as a list, then examples the learner does, each marked. So: say each idea once, cut explanation that the learner doesn't need to do the question, and teach through examples and exercises more than prose. Real exams hand out tables (the Z table, interest tables…), so don't spend a bite listing table values.
+
+**Every calculation lesson has a one-page quick list** (his call, 2026-12-16). One bite, fitting one screen, that holds the whole method: numbered steps with the formulas, then the shortcuts and traps ("$T = T_e$ gives $0.5$", "'late' means $1 -$ the table value"). It is the lesson's statement of the method, placed where the method is first given, and it replaces any separate "the steps" or "the formulas" bite rather than repeating it. Pilot: planning-and-scheduling PERT 2, "PERT on one page".
+
 ### 6. Explain limits without interrupting the first pass
 
 Connect the mechanism to actual use after the core model is clear. Keep advanced applications and operational tuning in an explicitly optional section when they are not needed for the first implementation.
