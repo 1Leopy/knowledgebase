@@ -1,263 +1,247 @@
-<svg role="img" width="1043pt" height="201pt"
- viewBox="0.00 0.00 1043.00 201.00" xmlns="http://www.w3.org/2000/svg">
-<title>The fence network with every activity drawn as the full box: ES, duration and EF on top, name and float in the middle, LS and LF below; the 12-day critical path is orange</title>
+<svg role="img" width="992pt" height="201pt"
+ viewBox="0.00 0.00 992.00 201.00" xmlns="http://www.w3.org/2000/svg">
+<title>The fence network with every activity drawn as the full box: ES, duration and EF on top, the name across the middle, LS, float and LF below; the 12-day critical path is orange</title>
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 183.25)">
-<polygon fill="white" stroke="none" points="-18,18 -18,-183.25 1025,-183.25 1025,18 -18,18"/>
+<polygon fill="white" stroke="none" points="-18,18 -18,-183.25 974,-183.25 974,18 -18,18"/>
 <g id="node1" class="node">
 <path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M42,-100.12C42,-100.12 12,-100.12 12,-100.12 6,-100.12 0,-94.12 0,-88.12 0,-88.12 0,-76.12 0,-76.12 0,-70.12 6,-64.12 12,-64.12 12,-64.12 42,-64.12 42,-64.12 48,-64.12 54,-70.12 54,-76.12 54,-76.12 54,-88.12 54,-88.12 54,-94.12 48,-100.12 42,-100.12"/>
 <text xml:space="preserve" text-anchor="middle" x="27" y="-77.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Start</text>
 </g>
 <g id="node3" class="node">
-<polygon fill="#fde68a" stroke="none" points="87,-93.5 87,-116.25 123.12,-116.25 123.12,-93.5 87,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="87,-93.5 87,-116.25 123.12,-116.25 123.12,-93.5 87,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="101.69" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="123.12,-93.5 123.12,-116.25 159.25,-116.25 159.25,-93.5 123.12,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="123.12,-93.5 123.12,-116.25 159.25,-116.25 159.25,-93.5 123.12,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="137.81" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="#fde68a" stroke="none" points="159.25,-93.5 159.25,-116.25 193.25,-116.25 193.25,-93.5 159.25,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="159.25,-93.5 159.25,-116.25 193.25,-116.25 193.25,-93.5 159.25,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="172.88" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="white" stroke="none" points="87,-70.75 87,-93.5 159.25,-93.5 159.25,-70.75 87,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="87,-70.75 87,-93.5 159.25,-93.5 159.25,-70.75 87,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="92" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">A Dig holes</text>
-<polygon fill="white" stroke="none" points="159.25,-70.75 159.25,-93.5 193.25,-93.5 193.25,-70.75 159.25,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="159.25,-70.75 159.25,-93.5 193.25,-93.5 193.25,-70.75 159.25,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="172.88" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="87,-48 87,-70.75 123.12,-70.75 123.12,-48 87,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="87,-48 87,-70.75 123.12,-70.75 123.12,-48 87,-48"/>
-<text xml:space="preserve" text-anchor="start" x="101.69" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="white" stroke="none" points="123.12,-48 123.12,-70.75 159.25,-70.75 159.25,-48 123.12,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="123.12,-48 123.12,-70.75 159.25,-70.75 159.25,-48 123.12,-48"/>
-<polygon fill="#fde68a" stroke="none" points="159.25,-48 159.25,-70.75 193.25,-70.75 193.25,-48 159.25,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="159.25,-48 159.25,-70.75 193.25,-70.75 193.25,-48 159.25,-48"/>
-<text xml:space="preserve" text-anchor="start" x="172.88" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="none" stroke="#f59e0b" points="86,-47 86,-117.25 194.25,-117.25 194.25,-47 86,-47"/>
+<polygon fill="#fde68a" stroke="none" points="87,-93.5 87,-116.25 121,-116.25 121,-93.5 87,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="87,-93.5 87,-116.25 121,-116.25 121,-93.5 87,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="100.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="121,-93.5 121,-116.25 155,-116.25 155,-93.5 121,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="121,-93.5 121,-116.25 155,-116.25 155,-93.5 121,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="134.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="#fde68a" stroke="none" points="155,-93.5 155,-116.25 189,-116.25 189,-93.5 155,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="155,-93.5 155,-116.25 189,-116.25 189,-93.5 155,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="168.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="white" stroke="none" points="87,-70.75 87,-93.5 189,-93.5 189,-70.75 87,-70.75"/>
+<polygon fill="none" stroke="#f59e0b" points="87,-70.75 87,-93.5 189,-93.5 189,-70.75 87,-70.75"/>
+<text xml:space="preserve" text-anchor="start" x="106.88" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">A Dig holes</text>
+<polygon fill="#fde68a" stroke="none" points="87,-48 87,-70.75 121,-70.75 121,-48 87,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="87,-48 87,-70.75 121,-70.75 121,-48 87,-48"/>
+<text xml:space="preserve" text-anchor="start" x="100.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="white" stroke="none" points="121,-48 121,-70.75 155,-70.75 155,-48 121,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="121,-48 121,-70.75 155,-70.75 155,-48 121,-48"/>
+<text xml:space="preserve" text-anchor="start" x="134.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="155,-48 155,-70.75 189,-70.75 189,-48 155,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="155,-48 155,-70.75 189,-70.75 189,-48 155,-48"/>
+<text xml:space="preserve" text-anchor="start" x="168.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="none" stroke="#f59e0b" points="86,-47 86,-117.25 190,-117.25 190,-47 86,-47"/>
 </g>
 <g id="edge1" class="edge">
-<path fill="none" stroke="#1f2933" d="M54.34,-82.12C60.65,-82.12 67.68,-82.12 74.9,-82.12"/>
-<polygon fill="#1f2933" stroke="#1f2933" points="74.83,-85.63 84.83,-82.13 74.83,-78.63 74.83,-85.63"/>
+<path fill="none" stroke="#1f2933" d="M54.39,-82.12C60.67,-82.12 67.64,-82.12 74.79,-82.12"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="74.6,-85.63 84.6,-82.13 74.6,-78.63 74.6,-85.63"/>
 </g>
 <g id="node2" class="node">
-<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M995,-100.12C995,-100.12 965,-100.12 965,-100.12 959,-100.12 953,-94.12 953,-88.12 953,-88.12 953,-76.12 953,-76.12 953,-70.12 959,-64.12 965,-64.12 965,-64.12 995,-64.12 995,-64.12 1001,-64.12 1007,-70.12 1007,-76.12 1007,-76.12 1007,-88.12 1007,-88.12 1007,-94.12 1001,-100.12 995,-100.12"/>
-<text xml:space="preserve" text-anchor="middle" x="980" y="-77.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">End</text>
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M944,-100.12C944,-100.12 914,-100.12 914,-100.12 908,-100.12 902,-94.12 902,-88.12 902,-88.12 902,-76.12 902,-76.12 902,-70.12 908,-64.12 914,-64.12 914,-64.12 944,-64.12 944,-64.12 950,-64.12 956,-70.12 956,-76.12 956,-76.12 956,-88.12 956,-88.12 956,-94.12 950,-100.12 944,-100.12"/>
+<text xml:space="preserve" text-anchor="middle" x="929" y="-77.1" font-family="Helvetica,Arial,sans-serif" font-size="12.00">End</text>
 </g>
 <g id="node4" class="node">
-<polygon fill="#fde68a" stroke="none" points="227.25,-141.5 227.25,-164.25 264.12,-164.25 264.12,-141.5 227.25,-141.5"/>
-<polygon fill="none" stroke="#f59e0b" points="227.25,-141.5 227.25,-164.25 264.12,-164.25 264.12,-141.5 227.25,-141.5"/>
-<text xml:space="preserve" text-anchor="start" x="242.31" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="#fde68a" stroke="none" points="264.12,-141.5 264.12,-164.25 301,-164.25 301,-141.5 264.12,-141.5"/>
-<polygon fill="none" stroke="#f59e0b" points="264.12,-141.5 264.12,-164.25 301,-164.25 301,-141.5 264.12,-141.5"/>
-<text xml:space="preserve" text-anchor="start" x="279.19" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2</text>
-<polygon fill="#fde68a" stroke="none" points="301,-141.5 301,-164.25 335,-164.25 335,-141.5 301,-141.5"/>
-<polygon fill="none" stroke="#f59e0b" points="301,-141.5 301,-164.25 335,-164.25 335,-141.5 301,-141.5"/>
-<text xml:space="preserve" text-anchor="start" x="314.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
-<polygon fill="white" stroke="none" points="227.25,-118.75 227.25,-141.5 301,-141.5 301,-118.75 227.25,-118.75"/>
-<polygon fill="none" stroke="#f59e0b" points="227.25,-118.75 227.25,-141.5 301,-141.5 301,-118.75 227.25,-118.75"/>
-<text xml:space="preserve" text-anchor="start" x="232.25" y="-127.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">B Buy wood</text>
-<polygon fill="white" stroke="none" points="301,-118.75 301,-141.5 335,-141.5 335,-118.75 301,-118.75"/>
-<polygon fill="none" stroke="#f59e0b" points="301,-118.75 301,-141.5 335,-141.5 335,-118.75 301,-118.75"/>
-<text xml:space="preserve" text-anchor="start" x="314.62" y="-127.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="227.25,-96 227.25,-118.75 264.12,-118.75 264.12,-96 227.25,-96"/>
-<polygon fill="none" stroke="#f59e0b" points="227.25,-96 227.25,-118.75 264.12,-118.75 264.12,-96 227.25,-96"/>
-<text xml:space="preserve" text-anchor="start" x="242.31" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="white" stroke="none" points="264.12,-96 264.12,-118.75 301,-118.75 301,-96 264.12,-96"/>
-<polygon fill="none" stroke="#f59e0b" points="264.12,-96 264.12,-118.75 301,-118.75 301,-96 264.12,-96"/>
-<polygon fill="#fde68a" stroke="none" points="301,-96 301,-118.75 335,-118.75 335,-96 301,-96"/>
-<polygon fill="none" stroke="#f59e0b" points="301,-96 301,-118.75 335,-118.75 335,-96 301,-96"/>
-<text xml:space="preserve" text-anchor="start" x="314.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
-<polygon fill="none" stroke="#f59e0b" points="226.25,-95 226.25,-165.25 336,-165.25 336,-95 226.25,-95"/>
+<polygon fill="#fde68a" stroke="none" points="223,-141.5 223,-164.25 257,-164.25 257,-141.5 223,-141.5"/>
+<polygon fill="none" stroke="#f59e0b" points="223,-141.5 223,-164.25 257,-164.25 257,-141.5 223,-141.5"/>
+<text xml:space="preserve" text-anchor="start" x="236.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="#fde68a" stroke="none" points="257,-141.5 257,-164.25 291,-164.25 291,-141.5 257,-141.5"/>
+<polygon fill="none" stroke="#f59e0b" points="257,-141.5 257,-164.25 291,-164.25 291,-141.5 257,-141.5"/>
+<text xml:space="preserve" text-anchor="start" x="270.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2</text>
+<polygon fill="#fde68a" stroke="none" points="291,-141.5 291,-164.25 325,-164.25 325,-141.5 291,-141.5"/>
+<polygon fill="none" stroke="#f59e0b" points="291,-141.5 291,-164.25 325,-164.25 325,-141.5 291,-141.5"/>
+<text xml:space="preserve" text-anchor="start" x="304.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
+<polygon fill="white" stroke="none" points="223,-118.75 223,-141.5 325,-141.5 325,-118.75 223,-118.75"/>
+<polygon fill="none" stroke="#f59e0b" points="223,-118.75 223,-141.5 325,-141.5 325,-118.75 223,-118.75"/>
+<text xml:space="preserve" text-anchor="start" x="242.12" y="-127.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">B Buy wood</text>
+<polygon fill="#fde68a" stroke="none" points="223,-96 223,-118.75 257,-118.75 257,-96 223,-96"/>
+<polygon fill="none" stroke="#f59e0b" points="223,-96 223,-118.75 257,-118.75 257,-96 223,-96"/>
+<text xml:space="preserve" text-anchor="start" x="236.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="white" stroke="none" points="257,-96 257,-118.75 291,-118.75 291,-96 257,-96"/>
+<polygon fill="none" stroke="#f59e0b" points="257,-96 257,-118.75 291,-118.75 291,-96 257,-96"/>
+<text xml:space="preserve" text-anchor="start" x="270.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="291,-96 291,-118.75 325,-118.75 325,-96 291,-96"/>
+<polygon fill="none" stroke="#f59e0b" points="291,-96 291,-118.75 325,-118.75 325,-96 291,-96"/>
+<text xml:space="preserve" text-anchor="start" x="304.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
+<polygon fill="none" stroke="#f59e0b" points="222,-95 222,-165.25 326,-165.25 326,-95 222,-95"/>
 </g>
 <g id="edge2" class="edge">
-<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M194.07,-100.41C200.61,-102.67 207.35,-104.99 214.05,-107.31"/>
-<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="212.66,-110.53 223.26,-110.49 214.95,-103.91 212.66,-110.53"/>
+<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M189.66,-100.27C196.25,-102.63 203.06,-105.07 209.82,-107.49"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="208.54,-110.75 219.13,-110.83 210.9,-104.16 208.54,-110.75"/>
 </g>
 <g id="node5" class="node">
-<polygon fill="#dbeafe" stroke="none" points="229.5,-46.5 229.5,-69.25 264.12,-69.25 264.12,-46.5 229.5,-46.5"/>
-<polygon fill="none" stroke="#1f2933" points="229.5,-46.5 229.5,-69.25 264.12,-69.25 264.12,-46.5 229.5,-46.5"/>
-<text xml:space="preserve" text-anchor="start" x="243.44" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="#dbeafe" stroke="none" points="264.12,-46.5 264.12,-69.25 298.75,-69.25 298.75,-46.5 264.12,-46.5"/>
-<polygon fill="none" stroke="#1f2933" points="264.12,-46.5 264.12,-69.25 298.75,-69.25 298.75,-46.5 264.12,-46.5"/>
-<text xml:space="preserve" text-anchor="start" x="278.06" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
-<polygon fill="#dbeafe" stroke="none" points="298.75,-46.5 298.75,-69.25 332.75,-69.25 332.75,-46.5 298.75,-46.5"/>
-<polygon fill="none" stroke="#1f2933" points="298.75,-46.5 298.75,-69.25 332.75,-69.25 332.75,-46.5 298.75,-46.5"/>
-<text xml:space="preserve" text-anchor="start" x="312.38" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4</text>
-<polygon fill="white" stroke="none" points="229.5,-23.75 229.5,-46.5 298.75,-46.5 298.75,-23.75 229.5,-23.75"/>
-<polygon fill="none" stroke="#1f2933" points="229.5,-23.75 229.5,-46.5 298.75,-46.5 298.75,-23.75 229.5,-23.75"/>
-<text xml:space="preserve" text-anchor="start" x="234.5" y="-32.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">C Buy gate</text>
-<polygon fill="white" stroke="none" points="298.75,-23.75 298.75,-46.5 332.75,-46.5 332.75,-23.75 298.75,-23.75"/>
-<polygon fill="none" stroke="#1f2933" points="298.75,-23.75 298.75,-46.5 332.75,-46.5 332.75,-23.75 298.75,-23.75"/>
-<text xml:space="preserve" text-anchor="start" x="312.38" y="-32.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="#dbeafe" stroke="none" points="229.5,-1 229.5,-23.75 264.12,-23.75 264.12,-1 229.5,-1"/>
-<polygon fill="none" stroke="#1f2933" points="229.5,-1 229.5,-23.75 264.12,-23.75 264.12,-1 229.5,-1"/>
-<text xml:space="preserve" text-anchor="start" x="243.44" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">6</text>
-<polygon fill="white" stroke="none" points="264.12,-1 264.12,-23.75 298.75,-23.75 298.75,-1 264.12,-1"/>
-<polygon fill="none" stroke="#1f2933" points="264.12,-1 264.12,-23.75 298.75,-23.75 298.75,-1 264.12,-1"/>
-<polygon fill="#dbeafe" stroke="none" points="298.75,-1 298.75,-23.75 332.75,-23.75 332.75,-1 298.75,-1"/>
-<polygon fill="none" stroke="#1f2933" points="298.75,-1 298.75,-23.75 332.75,-23.75 332.75,-1 298.75,-1"/>
-<text xml:space="preserve" text-anchor="start" x="312.38" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">7</text>
-<polygon fill="none" stroke="#1f2933" points="228.5,0 228.5,-70.25 333.75,-70.25 333.75,0 228.5,0"/>
+<polygon fill="#dbeafe" stroke="none" points="223,-46.5 223,-69.25 257,-69.25 257,-46.5 223,-46.5"/>
+<polygon fill="none" stroke="#1f2933" points="223,-46.5 223,-69.25 257,-69.25 257,-46.5 223,-46.5"/>
+<text xml:space="preserve" text-anchor="start" x="236.62" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="#dbeafe" stroke="none" points="257,-46.5 257,-69.25 291,-69.25 291,-46.5 257,-46.5"/>
+<polygon fill="none" stroke="#1f2933" points="257,-46.5 257,-69.25 291,-69.25 291,-46.5 257,-46.5"/>
+<text xml:space="preserve" text-anchor="start" x="270.62" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
+<polygon fill="#dbeafe" stroke="none" points="291,-46.5 291,-69.25 325,-69.25 325,-46.5 291,-46.5"/>
+<polygon fill="none" stroke="#1f2933" points="291,-46.5 291,-69.25 325,-69.25 325,-46.5 291,-46.5"/>
+<text xml:space="preserve" text-anchor="start" x="304.62" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4</text>
+<polygon fill="white" stroke="none" points="223,-23.75 223,-46.5 325,-46.5 325,-23.75 223,-23.75"/>
+<polygon fill="none" stroke="#1f2933" points="223,-23.75 223,-46.5 325,-46.5 325,-23.75 223,-23.75"/>
+<text xml:space="preserve" text-anchor="start" x="244.38" y="-32.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">C Buy gate</text>
+<polygon fill="#dbeafe" stroke="none" points="223,-1 223,-23.75 257,-23.75 257,-1 223,-1"/>
+<polygon fill="none" stroke="#1f2933" points="223,-1 223,-23.75 257,-23.75 257,-1 223,-1"/>
+<text xml:space="preserve" text-anchor="start" x="236.62" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">6</text>
+<polygon fill="white" stroke="none" points="257,-1 257,-23.75 291,-23.75 291,-1 257,-1"/>
+<polygon fill="none" stroke="#1f2933" points="257,-1 257,-23.75 291,-23.75 291,-1 257,-1"/>
+<text xml:space="preserve" text-anchor="start" x="270.62" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="#dbeafe" stroke="none" points="291,-1 291,-23.75 325,-23.75 325,-1 291,-1"/>
+<polygon fill="none" stroke="#1f2933" points="291,-1 291,-23.75 325,-23.75 325,-1 291,-1"/>
+<text xml:space="preserve" text-anchor="start" x="304.62" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">7</text>
+<polygon fill="none" stroke="#1f2933" points="222,0 222,-70.25 326,-70.25 326,0 222,0"/>
 </g>
 <g id="edge3" class="edge">
-<path fill="none" stroke="#1f2933" d="M194.07,-64.22C201.88,-61.58 209.98,-58.84 217.95,-56.15"/>
-<polygon fill="#1f2933" stroke="#1f2933" points="218.92,-59.52 227.27,-53 216.67,-52.88 218.92,-59.52"/>
+<path fill="none" stroke="#1f2933" d="M189.66,-64.36C196.83,-61.84 204.27,-59.23 211.61,-56.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="212.56,-60.03 220.84,-53.42 210.25,-53.43 212.56,-60.03"/>
 </g>
 <g id="node6" class="node">
-<polygon fill="#fde68a" stroke="none" points="369,-141.5 369,-164.25 410,-164.25 410,-141.5 369,-141.5"/>
-<polygon fill="none" stroke="#f59e0b" points="369,-141.5 369,-164.25 410,-164.25 410,-141.5 369,-141.5"/>
-<text xml:space="preserve" text-anchor="start" x="386.12" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
-<polygon fill="#fde68a" stroke="none" points="410,-141.5 410,-164.25 451,-164.25 451,-141.5 410,-141.5"/>
-<polygon fill="none" stroke="#f59e0b" points="410,-141.5 410,-164.25 451,-164.25 451,-141.5 410,-141.5"/>
-<text xml:space="preserve" text-anchor="start" x="427.12" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="#fde68a" stroke="none" points="451,-141.5 451,-164.25 485,-164.25 485,-141.5 451,-141.5"/>
-<polygon fill="none" stroke="#f59e0b" points="451,-141.5 451,-164.25 485,-164.25 485,-141.5 451,-141.5"/>
-<text xml:space="preserve" text-anchor="start" x="464.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
-<polygon fill="white" stroke="none" points="369,-118.75 369,-141.5 451,-141.5 451,-118.75 369,-118.75"/>
-<polygon fill="none" stroke="#f59e0b" points="369,-118.75 369,-141.5 451,-141.5 451,-118.75 369,-118.75"/>
+<polygon fill="#fde68a" stroke="none" points="359,-141.5 359,-164.25 393,-164.25 393,-141.5 359,-141.5"/>
+<polygon fill="none" stroke="#f59e0b" points="359,-141.5 359,-164.25 393,-164.25 393,-141.5 359,-141.5"/>
+<text xml:space="preserve" text-anchor="start" x="372.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
+<polygon fill="#fde68a" stroke="none" points="393,-141.5 393,-164.25 427,-164.25 427,-141.5 393,-141.5"/>
+<polygon fill="none" stroke="#f59e0b" points="393,-141.5 393,-164.25 427,-164.25 427,-141.5 393,-141.5"/>
+<text xml:space="preserve" text-anchor="start" x="406.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="#fde68a" stroke="none" points="427,-141.5 427,-164.25 461,-164.25 461,-141.5 427,-141.5"/>
+<polygon fill="none" stroke="#f59e0b" points="427,-141.5 427,-164.25 461,-164.25 461,-141.5 427,-141.5"/>
+<text xml:space="preserve" text-anchor="start" x="440.62" y="-150.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
+<polygon fill="white" stroke="none" points="359,-118.75 359,-141.5 461,-141.5 461,-118.75 359,-118.75"/>
+<polygon fill="none" stroke="#f59e0b" points="359,-118.75 359,-141.5 461,-141.5 461,-118.75 359,-118.75"/>
 <text xml:space="preserve" text-anchor="start" x="374" y="-127.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">D Erect fence</text>
-<polygon fill="white" stroke="none" points="451,-118.75 451,-141.5 485,-141.5 485,-118.75 451,-118.75"/>
-<polygon fill="none" stroke="#f59e0b" points="451,-118.75 451,-141.5 485,-141.5 485,-118.75 451,-118.75"/>
-<text xml:space="preserve" text-anchor="start" x="464.62" y="-127.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="369,-96 369,-118.75 410,-118.75 410,-96 369,-96"/>
-<polygon fill="none" stroke="#f59e0b" points="369,-96 369,-118.75 410,-118.75 410,-96 369,-96"/>
-<text xml:space="preserve" text-anchor="start" x="386.12" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
-<polygon fill="white" stroke="none" points="410,-96 410,-118.75 451,-118.75 451,-96 410,-96"/>
-<polygon fill="none" stroke="#f59e0b" points="410,-96 410,-118.75 451,-118.75 451,-96 410,-96"/>
-<polygon fill="#fde68a" stroke="none" points="451,-96 451,-118.75 485,-118.75 485,-96 451,-96"/>
-<polygon fill="none" stroke="#f59e0b" points="451,-96 451,-118.75 485,-118.75 485,-96 451,-96"/>
-<text xml:space="preserve" text-anchor="start" x="464.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
-<polygon fill="none" stroke="#f59e0b" points="368,-95 368,-165.25 486,-165.25 486,-95 368,-95"/>
+<polygon fill="#fde68a" stroke="none" points="359,-96 359,-118.75 393,-118.75 393,-96 359,-96"/>
+<polygon fill="none" stroke="#f59e0b" points="359,-96 359,-118.75 393,-118.75 393,-96 359,-96"/>
+<text xml:space="preserve" text-anchor="start" x="372.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
+<polygon fill="white" stroke="none" points="393,-96 393,-118.75 427,-118.75 427,-96 393,-96"/>
+<polygon fill="none" stroke="#f59e0b" points="393,-96 393,-118.75 427,-118.75 427,-96 393,-96"/>
+<text xml:space="preserve" text-anchor="start" x="406.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="427,-96 427,-118.75 461,-118.75 461,-96 427,-96"/>
+<polygon fill="none" stroke="#f59e0b" points="427,-96 427,-118.75 461,-118.75 461,-96 427,-96"/>
+<text xml:space="preserve" text-anchor="start" x="440.62" y="-104.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
+<polygon fill="none" stroke="#f59e0b" points="358,-95 358,-165.25 462,-165.25 462,-95 358,-95"/>
 </g>
 <g id="edge4" class="edge">
-<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M335.7,-130.12C341.96,-130.12 348.42,-130.12 354.87,-130.12"/>
-<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="354.71,-133.63 364.71,-130.13 354.71,-126.63 354.71,-133.63"/>
+<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M325.66,-130.12C332,-130.12 338.54,-130.12 345.05,-130.12"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="344.94,-133.63 354.94,-130.13 344.94,-126.63 344.94,-133.63"/>
 </g>
 <g id="node7" class="node">
-<polygon fill="#dbeafe" stroke="none" points="374.25,-46.5 374.25,-69.25 410,-69.25 410,-46.5 374.25,-46.5"/>
-<polygon fill="none" stroke="#1f2933" points="374.25,-46.5 374.25,-69.25 410,-69.25 410,-46.5 374.25,-46.5"/>
-<text xml:space="preserve" text-anchor="start" x="388.75" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4</text>
-<polygon fill="#dbeafe" stroke="none" points="410,-46.5 410,-69.25 445.75,-69.25 445.75,-46.5 410,-46.5"/>
-<polygon fill="none" stroke="#1f2933" points="410,-46.5 410,-69.25 445.75,-69.25 445.75,-46.5 410,-46.5"/>
-<text xml:space="preserve" text-anchor="start" x="424.5" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
-<polygon fill="#dbeafe" stroke="none" points="445.75,-46.5 445.75,-69.25 479.75,-69.25 479.75,-46.5 445.75,-46.5"/>
-<polygon fill="none" stroke="#1f2933" points="445.75,-46.5 445.75,-69.25 479.75,-69.25 479.75,-46.5 445.75,-46.5"/>
-<text xml:space="preserve" text-anchor="start" x="459.38" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
-<polygon fill="white" stroke="none" points="374.25,-23.75 374.25,-46.5 445.75,-46.5 445.75,-23.75 374.25,-23.75"/>
-<polygon fill="none" stroke="#1f2933" points="374.25,-23.75 374.25,-46.5 445.75,-46.5 445.75,-23.75 374.25,-23.75"/>
+<polygon fill="#dbeafe" stroke="none" points="359,-46.5 359,-69.25 393,-69.25 393,-46.5 359,-46.5"/>
+<polygon fill="none" stroke="#1f2933" points="359,-46.5 359,-69.25 393,-69.25 393,-46.5 359,-46.5"/>
+<text xml:space="preserve" text-anchor="start" x="372.62" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4</text>
+<polygon fill="#dbeafe" stroke="none" points="393,-46.5 393,-69.25 427,-69.25 427,-46.5 393,-46.5"/>
+<polygon fill="none" stroke="#1f2933" points="393,-46.5 393,-69.25 427,-69.25 427,-46.5 393,-46.5"/>
+<text xml:space="preserve" text-anchor="start" x="406.62" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
+<polygon fill="#dbeafe" stroke="none" points="427,-46.5 427,-69.25 461,-69.25 461,-46.5 427,-46.5"/>
+<polygon fill="none" stroke="#1f2933" points="427,-46.5 427,-69.25 461,-69.25 461,-46.5 427,-46.5"/>
+<text xml:space="preserve" text-anchor="start" x="440.62" y="-55.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
+<polygon fill="white" stroke="none" points="359,-23.75 359,-46.5 461,-46.5 461,-23.75 359,-23.75"/>
+<polygon fill="none" stroke="#1f2933" points="359,-23.75 359,-46.5 461,-46.5 461,-23.75 359,-23.75"/>
 <text xml:space="preserve" text-anchor="start" x="379.25" y="-32.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">E Buy paint</text>
-<polygon fill="white" stroke="none" points="445.75,-23.75 445.75,-46.5 479.75,-46.5 479.75,-23.75 445.75,-23.75"/>
-<polygon fill="none" stroke="#1f2933" points="445.75,-23.75 445.75,-46.5 479.75,-46.5 479.75,-23.75 445.75,-23.75"/>
-<text xml:space="preserve" text-anchor="start" x="459.38" y="-32.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
-<polygon fill="#dbeafe" stroke="none" points="374.25,-1 374.25,-23.75 410,-23.75 410,-1 374.25,-1"/>
-<polygon fill="none" stroke="#1f2933" points="374.25,-1 374.25,-23.75 410,-23.75 410,-1 374.25,-1"/>
-<text xml:space="preserve" text-anchor="start" x="388.75" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">7</text>
-<polygon fill="white" stroke="none" points="410,-1 410,-23.75 445.75,-23.75 445.75,-1 410,-1"/>
-<polygon fill="none" stroke="#1f2933" points="410,-1 410,-23.75 445.75,-23.75 445.75,-1 410,-1"/>
-<polygon fill="#dbeafe" stroke="none" points="445.75,-1 445.75,-23.75 479.75,-23.75 479.75,-1 445.75,-1"/>
-<polygon fill="none" stroke="#1f2933" points="445.75,-1 445.75,-23.75 479.75,-23.75 479.75,-1 445.75,-1"/>
-<text xml:space="preserve" text-anchor="start" x="459.38" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
-<polygon fill="none" stroke="#1f2933" points="373.25,0 373.25,-70.25 480.75,-70.25 480.75,0 373.25,0"/>
+<polygon fill="#dbeafe" stroke="none" points="359,-1 359,-23.75 393,-23.75 393,-1 359,-1"/>
+<polygon fill="none" stroke="#1f2933" points="359,-1 359,-23.75 393,-23.75 393,-1 359,-1"/>
+<text xml:space="preserve" text-anchor="start" x="372.62" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">7</text>
+<polygon fill="white" stroke="none" points="393,-1 393,-23.75 427,-23.75 427,-1 393,-1"/>
+<polygon fill="none" stroke="#1f2933" points="393,-1 393,-23.75 427,-23.75 427,-1 393,-1"/>
+<text xml:space="preserve" text-anchor="start" x="406.62" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+<polygon fill="#dbeafe" stroke="none" points="427,-1 427,-23.75 461,-23.75 461,-1 427,-1"/>
+<polygon fill="none" stroke="#1f2933" points="427,-1 427,-23.75 461,-23.75 461,-1 427,-1"/>
+<text xml:space="preserve" text-anchor="start" x="440.62" y="-9.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
+<polygon fill="none" stroke="#1f2933" points="358,0 358,-70.25 462,-70.25 462,0 358,0"/>
 </g>
 <g id="edge5" class="edge">
-<path fill="none" stroke="#1f2933" d="M333.66,-35.12C342.83,-35.12 352.49,-35.12 361.96,-35.12"/>
-<polygon fill="#1f2933" stroke="#1f2933" points="361.86,-38.63 371.86,-35.13 361.86,-31.63 361.86,-38.63"/>
+<path fill="none" stroke="#1f2933" d="M325.66,-35.12C332.58,-35.12 339.75,-35.12 346.84,-35.12"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="346.76,-38.63 356.76,-35.13 346.76,-31.63 346.76,-38.63"/>
 </g>
 <g id="node8" class="node">
-<polygon fill="#fde68a" stroke="none" points="519,-93.5 519,-116.25 556.25,-116.25 556.25,-93.5 519,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="519,-93.5 519,-116.25 556.25,-116.25 556.25,-93.5 519,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="534.25" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
-<polygon fill="#fde68a" stroke="none" points="556.25,-93.5 556.25,-116.25 593.5,-116.25 593.5,-93.5 556.25,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="556.25,-93.5 556.25,-116.25 593.5,-116.25 593.5,-93.5 556.25,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="571.5" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
-<polygon fill="#fde68a" stroke="none" points="593.5,-93.5 593.5,-116.25 627.5,-116.25 627.5,-93.5 593.5,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="593.5,-93.5 593.5,-116.25 627.5,-116.25 627.5,-93.5 593.5,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="607.12" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
-<polygon fill="white" stroke="none" points="519,-70.75 519,-93.5 593.5,-93.5 593.5,-70.75 519,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="519,-70.75 519,-93.5 593.5,-93.5 593.5,-70.75 519,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="524" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">F Erect gate</text>
-<polygon fill="white" stroke="none" points="593.5,-70.75 593.5,-93.5 627.5,-93.5 627.5,-70.75 593.5,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="593.5,-70.75 593.5,-93.5 627.5,-93.5 627.5,-70.75 593.5,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="607.12" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="519,-48 519,-70.75 556.25,-70.75 556.25,-48 519,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="519,-48 519,-70.75 556.25,-70.75 556.25,-48 519,-48"/>
-<text xml:space="preserve" text-anchor="start" x="534.25" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
-<polygon fill="white" stroke="none" points="556.25,-48 556.25,-70.75 593.5,-70.75 593.5,-48 556.25,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="556.25,-48 556.25,-70.75 593.5,-70.75 593.5,-48 556.25,-48"/>
-<polygon fill="#fde68a" stroke="none" points="593.5,-48 593.5,-70.75 627.5,-70.75 627.5,-48 593.5,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="593.5,-48 593.5,-70.75 627.5,-70.75 627.5,-48 593.5,-48"/>
-<text xml:space="preserve" text-anchor="start" x="607.12" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
-<polygon fill="none" stroke="#f59e0b" points="518,-47 518,-117.25 628.5,-117.25 628.5,-47 518,-47"/>
+<polygon fill="#fde68a" stroke="none" points="495,-93.5 495,-116.25 529,-116.25 529,-93.5 495,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="495,-93.5 495,-116.25 529,-116.25 529,-93.5 495,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="508.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
+<polygon fill="#fde68a" stroke="none" points="529,-93.5 529,-116.25 563,-116.25 563,-93.5 529,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="529,-93.5 529,-116.25 563,-116.25 563,-93.5 529,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="542.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
+<polygon fill="#fde68a" stroke="none" points="563,-93.5 563,-116.25 597,-116.25 597,-93.5 563,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="563,-93.5 563,-116.25 597,-116.25 597,-93.5 563,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="576.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
+<polygon fill="white" stroke="none" points="495,-70.75 495,-93.5 597,-93.5 597,-70.75 495,-70.75"/>
+<polygon fill="none" stroke="#f59e0b" points="495,-70.75 495,-93.5 597,-93.5 597,-70.75 495,-70.75"/>
+<text xml:space="preserve" text-anchor="start" x="513.75" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">F Erect gate</text>
+<polygon fill="#fde68a" stroke="none" points="495,-48 495,-70.75 529,-70.75 529,-48 495,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="495,-48 495,-70.75 529,-70.75 529,-48 495,-48"/>
+<text xml:space="preserve" text-anchor="start" x="508.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">8</text>
+<polygon fill="white" stroke="none" points="529,-48 529,-70.75 563,-70.75 563,-48 529,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="529,-48 529,-70.75 563,-70.75 563,-48 529,-48"/>
+<text xml:space="preserve" text-anchor="start" x="542.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="563,-48 563,-70.75 597,-70.75 597,-48 563,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="563,-48 563,-70.75 597,-70.75 597,-48 563,-48"/>
+<text xml:space="preserve" text-anchor="start" x="576.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
+<polygon fill="none" stroke="#f59e0b" points="494,-47 494,-117.25 598,-117.25 598,-47 494,-47"/>
 </g>
 <g id="edge6" class="edge">
-<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M485.84,-110.88C492.34,-108.72 498.99,-106.5 505.59,-104.31"/>
-<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="506.6,-107.66 514.98,-101.18 504.39,-101.02 506.6,-107.66"/>
+<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M461.66,-111.98C468.25,-109.62 475.06,-107.18 481.82,-104.76"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="482.9,-108.09 491.13,-101.42 480.54,-101.5 482.9,-108.09"/>
 </g>
 <g id="edge7" class="edge">
-<path fill="none" stroke="#1f2933" d="M480.49,-52.23C489.19,-55.06 498.31,-58.03 507.28,-60.96"/>
-<polygon fill="#1f2933" stroke="#1f2933" points="506.08,-64.24 516.67,-64.02 508.24,-57.59 506.08,-64.24"/>
+<path fill="none" stroke="#1f2933" d="M461.66,-52.89C468.83,-55.41 476.27,-58.02 483.61,-60.59"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="482.25,-63.82 492.84,-63.83 484.56,-57.22 482.25,-63.82"/>
 </g>
 <g id="node9" class="node">
-<polygon fill="#fde68a" stroke="none" points="661.5,-93.5 661.5,-116.25 702.12,-116.25 702.12,-93.5 661.5,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="661.5,-93.5 661.5,-116.25 702.12,-116.25 702.12,-93.5 661.5,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="678.44" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
-<polygon fill="#fde68a" stroke="none" points="702.12,-93.5 702.12,-116.25 742.75,-116.25 742.75,-93.5 702.12,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="702.12,-93.5 702.12,-116.25 742.75,-116.25 742.75,-93.5 702.12,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="719.06" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2</text>
-<polygon fill="#fde68a" stroke="none" points="742.75,-93.5 742.75,-116.25 776.75,-116.25 776.75,-93.5 742.75,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="742.75,-93.5 742.75,-116.25 776.75,-116.25 776.75,-93.5 742.75,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="753" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
-<polygon fill="white" stroke="none" points="661.5,-70.75 661.5,-93.5 742.75,-93.5 742.75,-70.75 661.5,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="661.5,-70.75 661.5,-93.5 742.75,-93.5 742.75,-70.75 661.5,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="666.5" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">G Paint fence</text>
-<polygon fill="white" stroke="none" points="742.75,-70.75 742.75,-93.5 776.75,-93.5 776.75,-70.75 742.75,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="742.75,-70.75 742.75,-93.5 776.75,-93.5 776.75,-70.75 742.75,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="756.38" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="661.5,-48 661.5,-70.75 702.12,-70.75 702.12,-48 661.5,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="661.5,-48 661.5,-70.75 702.12,-70.75 702.12,-48 661.5,-48"/>
-<text xml:space="preserve" text-anchor="start" x="678.44" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
-<polygon fill="white" stroke="none" points="702.12,-48 702.12,-70.75 742.75,-70.75 742.75,-48 702.12,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="702.12,-48 702.12,-70.75 742.75,-70.75 742.75,-48 702.12,-48"/>
-<polygon fill="#fde68a" stroke="none" points="742.75,-48 742.75,-70.75 776.75,-70.75 776.75,-48 742.75,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="742.75,-48 742.75,-70.75 776.75,-70.75 776.75,-48 742.75,-48"/>
-<text xml:space="preserve" text-anchor="start" x="753" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
-<polygon fill="none" stroke="#f59e0b" points="660.5,-47 660.5,-117.25 777.75,-117.25 777.75,-47 660.5,-47"/>
+<polygon fill="#fde68a" stroke="none" points="631,-93.5 631,-116.25 665,-116.25 665,-93.5 631,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="631,-93.5 631,-116.25 665,-116.25 665,-93.5 631,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="644.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
+<polygon fill="#fde68a" stroke="none" points="665,-93.5 665,-116.25 699,-116.25 699,-93.5 665,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="665,-93.5 665,-116.25 699,-116.25 699,-93.5 665,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="678.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2</text>
+<polygon fill="#fde68a" stroke="none" points="699,-93.5 699,-116.25 733,-116.25 733,-93.5 699,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="699,-93.5 699,-116.25 733,-116.25 733,-93.5 699,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="709.25" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
+<polygon fill="white" stroke="none" points="631,-70.75 631,-93.5 733,-93.5 733,-70.75 631,-70.75"/>
+<polygon fill="none" stroke="#f59e0b" points="631,-70.75 631,-93.5 733,-93.5 733,-70.75 631,-70.75"/>
+<text xml:space="preserve" text-anchor="start" x="646.38" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">G Paint fence</text>
+<polygon fill="#fde68a" stroke="none" points="631,-48 631,-70.75 665,-70.75 665,-48 631,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="631,-48 631,-70.75 665,-70.75 665,-48 631,-48"/>
+<text xml:space="preserve" text-anchor="start" x="644.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">9</text>
+<polygon fill="white" stroke="none" points="665,-48 665,-70.75 699,-70.75 699,-48 665,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="665,-48 665,-70.75 699,-70.75 699,-48 665,-48"/>
+<text xml:space="preserve" text-anchor="start" x="678.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="699,-48 699,-70.75 733,-70.75 733,-48 699,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="699,-48 699,-70.75 733,-70.75 733,-48 699,-48"/>
+<text xml:space="preserve" text-anchor="start" x="709.25" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
+<polygon fill="none" stroke="#f59e0b" points="630,-47 630,-117.25 734,-117.25 734,-47 630,-47"/>
 </g>
 <g id="edge8" class="edge">
-<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M628.23,-82.12C634.58,-82.12 641.12,-82.12 647.65,-82.12"/>
-<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="647.62,-85.63 657.62,-82.13 647.62,-78.63 647.62,-85.63"/>
+<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M597.66,-82.12C604,-82.12 610.54,-82.12 617.05,-82.12"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="616.94,-85.63 626.94,-82.13 616.94,-78.63 616.94,-85.63"/>
 </g>
 <g id="node10" class="node">
-<polygon fill="#fde68a" stroke="none" points="810.75,-93.5 810.75,-116.25 848.38,-116.25 848.38,-93.5 810.75,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="810.75,-93.5 810.75,-116.25 848.38,-116.25 848.38,-93.5 810.75,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="822.81" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
-<polygon fill="#fde68a" stroke="none" points="848.38,-93.5 848.38,-116.25 886,-116.25 886,-93.5 848.38,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="848.38,-93.5 848.38,-116.25 886,-116.25 886,-93.5 848.38,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="863.81" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
-<polygon fill="#fde68a" stroke="none" points="886,-93.5 886,-116.25 920,-116.25 920,-93.5 886,-93.5"/>
-<polygon fill="none" stroke="#f59e0b" points="886,-93.5 886,-116.25 920,-116.25 920,-93.5 886,-93.5"/>
-<text xml:space="preserve" text-anchor="start" x="896.25" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12</text>
-<polygon fill="white" stroke="none" points="810.75,-70.75 810.75,-93.5 886,-93.5 886,-70.75 810.75,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="810.75,-70.75 810.75,-93.5 886,-93.5 886,-70.75 810.75,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="815.75" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">H Paint gate</text>
-<polygon fill="white" stroke="none" points="886,-70.75 886,-93.5 920,-93.5 920,-70.75 886,-70.75"/>
-<polygon fill="none" stroke="#f59e0b" points="886,-70.75 886,-93.5 920,-93.5 920,-70.75 886,-70.75"/>
-<text xml:space="preserve" text-anchor="start" x="899.62" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
-<polygon fill="#fde68a" stroke="none" points="810.75,-48 810.75,-70.75 848.38,-70.75 848.38,-48 810.75,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="810.75,-48 810.75,-70.75 848.38,-70.75 848.38,-48 810.75,-48"/>
-<text xml:space="preserve" text-anchor="start" x="822.81" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
-<polygon fill="white" stroke="none" points="848.38,-48 848.38,-70.75 886,-70.75 886,-48 848.38,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="848.38,-48 848.38,-70.75 886,-70.75 886,-48 848.38,-48"/>
-<polygon fill="#fde68a" stroke="none" points="886,-48 886,-70.75 920,-70.75 920,-48 886,-48"/>
-<polygon fill="none" stroke="#f59e0b" points="886,-48 886,-70.75 920,-70.75 920,-48 886,-48"/>
-<text xml:space="preserve" text-anchor="start" x="896.25" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12</text>
-<polygon fill="none" stroke="#f59e0b" points="809.75,-47 809.75,-117.25 921,-117.25 921,-47 809.75,-47"/>
+<polygon fill="#fde68a" stroke="none" points="767,-93.5 767,-116.25 801,-116.25 801,-93.5 767,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="767,-93.5 767,-116.25 801,-116.25 801,-93.5 767,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="777.25" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
+<polygon fill="#fde68a" stroke="none" points="801,-93.5 801,-116.25 835,-116.25 835,-93.5 801,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="801,-93.5 801,-116.25 835,-116.25 835,-93.5 801,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="814.62" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
+<polygon fill="#fde68a" stroke="none" points="835,-93.5 835,-116.25 869,-116.25 869,-93.5 835,-93.5"/>
+<polygon fill="none" stroke="#f59e0b" points="835,-93.5 835,-116.25 869,-116.25 869,-93.5 835,-93.5"/>
+<text xml:space="preserve" text-anchor="start" x="845.25" y="-102.25" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12</text>
+<polygon fill="white" stroke="none" points="767,-70.75 767,-93.5 869,-93.5 869,-70.75 767,-70.75"/>
+<polygon fill="none" stroke="#f59e0b" points="767,-70.75 767,-93.5 869,-93.5 869,-70.75 767,-70.75"/>
+<text xml:space="preserve" text-anchor="start" x="785.38" y="-79.5" font-family="Helvetica,Arial,sans-serif" font-size="12.00">H Paint gate</text>
+<polygon fill="#fde68a" stroke="none" points="767,-48 767,-70.75 801,-70.75 801,-48 767,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="767,-48 767,-70.75 801,-70.75 801,-48 767,-48"/>
+<text xml:space="preserve" text-anchor="start" x="777.25" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">11</text>
+<polygon fill="white" stroke="none" points="801,-48 801,-70.75 835,-70.75 835,-48 801,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="801,-48 801,-70.75 835,-70.75 835,-48 801,-48"/>
+<text xml:space="preserve" text-anchor="start" x="814.62" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0</text>
+<polygon fill="#fde68a" stroke="none" points="835,-48 835,-70.75 869,-70.75 869,-48 835,-48"/>
+<polygon fill="none" stroke="#f59e0b" points="835,-48 835,-70.75 869,-70.75 869,-48 835,-48"/>
+<text xml:space="preserve" text-anchor="start" x="845.25" y="-56.75" font-family="Helvetica,Arial,sans-serif" font-size="12.00">12</text>
+<polygon fill="none" stroke="#f59e0b" points="766,-47 766,-117.25 870,-117.25 870,-47 766,-47"/>
 </g>
 <g id="edge9" class="edge">
-<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M777.55,-82.12C783.9,-82.12 790.4,-82.12 796.85,-82.12"/>
-<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="796.63,-85.63 806.63,-82.13 796.63,-78.63 796.63,-85.63"/>
+<path fill="none" stroke="#f59e0b" stroke-width="2.2" d="M733.66,-82.12C740,-82.12 746.54,-82.12 753.05,-82.12"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.2" points="752.94,-85.63 762.94,-82.13 752.94,-78.63 752.94,-85.63"/>
 </g>
 <g id="edge10" class="edge">
-<path fill="none" stroke="#1f2933" d="M920.71,-82.12C927.67,-82.12 934.67,-82.12 941.29,-82.12"/>
-<polygon fill="#1f2933" stroke="#1f2933" points="941.17,-85.63 951.17,-82.13 941.17,-78.63 941.17,-85.63"/>
+<path fill="none" stroke="#1f2933" d="M869.99,-82.12C876.85,-82.12 883.78,-82.12 890.35,-82.12"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="890.17,-85.63 900.17,-82.13 890.17,-78.63 890.17,-85.63"/>
 </g>
 </g>
 </svg>

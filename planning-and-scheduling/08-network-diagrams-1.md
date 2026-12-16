@@ -71,30 +71,31 @@ To draw one: put a box for each activity, then draw an arrow into it from each o
 ## The full box on an activity-on-node diagram
 <!-- bite: 6d642d41-3dde-4558-968d-38e092476558 -->
 
-A full activity-on-node box keeps the same six fields in the same places, so it reads at a glance:
+A full activity-on-node box keeps the same seven fields in the same places, so it reads at a glance:
 
 1. **Earliest start (ES)**, top-left: the soonest the activity can begin.
 2. **Duration**, top-middle: the days the activity takes.
 3. **Earliest finish (EF)**, top-right: the soonest it can end, its ES plus its duration.
-4. **Middle**: the activity description or its WBS reference, with float beside it. Float is how long the activity can slip without delaying the project.
+4. **Description**, the whole middle row: the activity's name or its WBS reference.
 5. **Latest start (LS)**, bottom-left: the latest it can begin without delaying the project.
-6. **Latest finish (LF)**, bottom-right: the latest it can end without delaying the project.
+6. **Float**, bottom-middle: how long the activity can slip without delaying the project, its LS minus its ES.
+7. **Latest finish (LF)**, bottom-right: the latest it can end without delaying the project.
 
 On the fence, C Buy gate takes $1$ day. Its earliest start is $3$, so $EF = 3 + 1 = 4$. Its latest start is $6$ and its latest finish is $7$, giving float $6 - 3 = 3$ days, checked by $7 - 4 = 3$:
 
 | ES $3$ | $1$ day | EF $4$ |
 |---|---|---|
-|  | C Buy gate — float $3$ |  |
-| LS $6$ |  | LF $7$ |
+|  | C Buy gate |  |
+| LS $6$ | float $3$ | LF $7$ |
 
-Top row earliest times, bottom row latest times, middle names the work and its room to slip.
+Top row earliest times, middle row names the work, bottom row latest times with the room to slip between them.
 
 ## The fence drawn in full boxes
 <!-- bite: 375c9513-1cd8-4189-bd1f-6f2b0e73ddc7 -->
 
 Put a full box on every activity and join them with the same arrows as before, and the whole fence reads in one picture:
 
-![The fence network with every activity as a full box of ES, duration and EF on top, name and float in the middle, and LS and LF below: A 0 3 3 float 0; B 3 2 5 float 0; C 3 1 4 float 3, LS 6 LF 7; D 5 3 8 float 0; E 4 1 5 float 3, LS 7 LF 8; F 8 1 9; G 9 2 11; H 11 1 12; the orange chain A, B, D, F, G, H has float 0 and ends on day 12](images/ps-aon-fence-boxes.svg)
+![The fence network with every activity as a full box of ES, duration and EF on top, the name across the middle, and LS, float and LF below: A 0 3 3 float 0; B 3 2 5 float 0; C 3 1 4 float 3, LS 6 LF 7; D 5 3 8 float 0; E 4 1 5 float 3, LS 7 LF 8; F 8 1 9; G 9 2 11; H 11 1 12; the orange chain A, B, D, F, G, H has float 0 and ends on day 12](images/ps-aon-fence-boxes.svg)
 
 The orange boxes have float $0$: any delay to them delays the whole fence. C and E, in blue, each have $3$ days to spare. Each arrow carries one box's earliest finish into the next box's earliest start, so F starts on day $8$, after the later of D (day $8$) and E (day $5$). Lessons 13 to 15 show how every number is worked out; for now, read the boxes.
 

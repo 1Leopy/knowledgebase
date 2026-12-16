@@ -606,8 +606,8 @@ def fence_exam_boxes():
         cell = f'<TD BGCOLOR="{fill}" WIDTH="34">'
         lab = (f'<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" COLOR="{border}">'
                f'<TR>{cell}{x["ES"]}</TD>{cell}{d}</TD>{cell}{x["EF"]}</TD></TR>'
-               f'<TR><TD COLSPAN="2" BGCOLOR="white">{a} {FENCE_NAMES[a]}</TD><TD BGCOLOR="white">{x["TF"]}</TD></TR>'
-               f'<TR>{cell}{x["LS"]}</TD><TD BGCOLOR="white"></TD>{cell}{x["LF"]}</TD></TR></TABLE>>')
+               f'<TR><TD COLSPAN="3" BGCOLOR="white">{a} {FENCE_NAMES[a]}</TD></TR>'
+               f'<TR>{cell}{x["LS"]}</TD><TD BGCOLOR="white">{x["TF"]}</TD>{cell}{x["LF"]}</TD></TR></TABLE>>')
         body.append(f'{a} [label={lab}];')
         if not pre:
             body.append(f'S -> {a};')
@@ -618,7 +618,7 @@ def fence_exam_boxes():
             body.append(f'{a} -> E_;')
     dot_graph(body, 'ps-aon-fence-boxes.svg',
               'The fence network with every activity drawn as the full box: ES, duration and EF on top, '
-              'name and float in the middle, LS and LF below; the 12-day critical path is orange')
+              'the name across the middle, LS, float and LF below; the 12-day critical path is orange')
     print('fence exam boxes drawn')
 
 
