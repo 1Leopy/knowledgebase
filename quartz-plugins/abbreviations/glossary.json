@@ -778,6 +778,7 @@
   "MSE": "mean squared error",
   "MSL": "Metal Shading Language, Apple's shader language",
   "MST": "minimum spanning tree",
+  "MT": "MATLAB, as in Logwatch-MT, the MATLAB capstone programme",
   "MTBF": "mean time between failures: the average running time between failures of a repaired product",
   "MTTF": "mean time to failure: the average life of a product that is replaced, not repaired",
   "MTTR": "mean time to repair: the average time to fix a product once it has failed",

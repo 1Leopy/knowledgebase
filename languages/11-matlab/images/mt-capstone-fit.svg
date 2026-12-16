@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" role="img">
+<title>Labelled modelled symbolic fit plot computed in Python not a MATLAB figure: four modelled points at x 0 1 2 3 with y 3 5 6 9, the least squares fit line y equals nineteen tenths x plus twenty nine tenths passes through predicted values two point nine and four point eight and six point seven and eight point six, extending to ten point five at x equals 4, residuals sum to zero</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<line x1="70.0" y1="300.0" x2="500.0" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="304.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="70.0" y1="276.0" x2="500.0" y2="276.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="280.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="70.0" y1="252.0" x2="500.0" y2="252.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="256.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="70.0" y1="228.0" x2="500.0" y2="228.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="232.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="70.0" y1="204.0" x2="500.0" y2="204.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="208.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="70.0" y1="180.0" x2="500.0" y2="180.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="184.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">5</text>
+<line x1="70.0" y1="156.0" x2="500.0" y2="156.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="160.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">6</text>
+<line x1="70.0" y1="132.0" x2="500.0" y2="132.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="136.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">7</text>
+<line x1="70.0" y1="108.0" x2="500.0" y2="108.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="112.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">8</text>
+<line x1="70.0" y1="84.0" x2="500.0" y2="84.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="88.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">9</text>
+<line x1="70.0" y1="60.0" x2="500.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="44.0" y="64.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">10</text>
+<line x1="70.0" y1="60.0" x2="70.0" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70.0" y="320.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">0</text>
+<line x1="177.5" y1="60.0" x2="177.5" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="177.5" y="320.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">1</text>
+<line x1="285.0" y1="60.0" x2="285.0" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="285.0" y="320.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">2</text>
+<line x1="392.5" y1="60.0" x2="392.5" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="392.5" y="320.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">3</text>
+<line x1="500.0" y1="60.0" x2="500.0" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="500.0" y="320.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">4</text>
+<line x1="70.0" y1="60.0" x2="70.0" y2="300.0" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="70.0" y1="300.0" x2="500.0" y2="300.0" stroke="#1f2933" stroke-width="1.5"/>
+<path d="M 70.0 236.7 L 177.5 195.3 L 285.0 153.8 L 392.5 112.4 L 500.0 70.9" stroke="#2563eb" stroke-width="3" fill="none"/>
+<circle cx="70.0" cy="234.5" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="177.5" cy="190.9" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="285.0" cy="169.1" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="392.5" cy="103.6" r="5" fill="#dc2626" stroke="none"/>
+<circle cx="500.0" cy="70.9" r="5" fill="#2563eb" stroke="none"/>
+<text x="285.0" y="352.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">x  (0 to 4; points at 0 to 3)</text>
+<text x="24.0" y="180.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">y</text>
+<text x="300.0" y="42.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">fit: y = (19/10)x + 29/10  (modelled, not a MATLAB figure)</text>
+<text x="300.0" y="78.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">red: modelled points 3 5 6 9   blue: fitted line</text>
+</svg>

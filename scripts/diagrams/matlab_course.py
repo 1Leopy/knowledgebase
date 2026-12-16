@@ -723,3 +723,395 @@ if __name__ == '__main__':
           'symbolic p1 2 3 1 diff 3 2 int 0 2 3/2 1/3 roots -1 -2 eval2 12 '
           'p2 -4 3 1 roots 1 -4 p3 3 7 2 roots -1/2 -3 p4 1 2 1 root -1; '
           'models passed, pure python Fractions')
+
+
+# ------------------------------------------------- beast append (08-10, interviews)
+# Append-only block added 2026-12-16 for the beast phase: capstone lessons
+# 08-10 (logwatch-mt) and the interview bank. Batch-1 and batch-2 functions
+# above are unchanged, and this block re-asserts the carried shapes it reuses
+# so every number in the beast lessons traces to an assert here. Pure Python
+# only (no MATLAB, no Octave, no numpy, no sympy on this machine): log lines
+# are split by hand, aggregates are dict walks, interchange is exact
+# Fraction text, and the fit solves its normal equations in Fractions.
+# Every MATLAB/token spelling in the lessons is a labelled fragment; the
+# asserted values are computed in Python, never observed MATLAB output.
+
+def _parse_log_line(line):
+    """Modelled logwatch-mt parse: host method path status bytes, or None."""
+    parts = line.split()
+    if len(parts) != 5:
+        return None
+    try:
+        status = int(parts[3])
+        nbytes = int(parts[4])
+    except ValueError:
+        return None
+    return (parts[0], parts[1], parts[2], status, nbytes)
+
+
+LOG_LINES = [
+    'alpha GET /menu 200 120',
+    'alpha GET /beans 200 80',
+    'beta POST /orders 201 40',
+    'beta GET /missing 404 30',
+    'alpha GET /menu 200 120',
+    'gamma GET /salad 304 0',
+    'beta GET /menu 500 10',
+    'garbage line without fields',
+]
+
+RANKED_PATHS = [('/menu', 3, 250), ('/beans', 1, 80), ('/orders', 1, 40),
+                ('/missing', 1, 30), ('/salad', 1, 0)]
+RANKED_MATRIX = [[3, 250], [1, 80], [1, 40], [1, 30], [1, 0]]
+
+
+def beast_logwatch_model():
+    assert len(LOG_LINES) == 8
+    parsed = [_parse_log_line(line) for line in LOG_LINES]
+    assert parsed[7] is None                      # garbled line refused
+    valid = [p for p in parsed if p is not None]
+    assert len(valid) == 7 and len(LOG_LINES) - len(valid) == 1
+    assert valid[0] == ('alpha', 'GET', '/menu', 200, 120)
+    assert valid[6] == ('beta', 'GET', '/menu', 500, 10)
+    # One-pass aggregate: running byte totals, entry by entry.
+    running = []
+    total = 0
+    for _host, _method, _path, _status, nbytes in valid:
+        total = total + nbytes
+        running.append(total)
+    assert running == [120, 200, 240, 270, 390, 390, 400]
+    assert total == 400
+    # By path, by host, by status band (hundreds digit via // 100).
+    by_path = {}
+    by_host = {}
+    by_band = {}
+    for host, _method, path, status, nbytes in valid:
+        c, b = by_path.get(path, (0, 0))
+        by_path[path] = (c + 1, b + nbytes)
+        c, b = by_host.get(host, (0, 0))
+        by_host[host] = (c + 1, b + nbytes)
+        band = (status // 100) * 100
+        c, b = by_band.get(band, (0, 0))
+        by_band[band] = (c + 1, b + nbytes)
+    assert by_path == {'/menu': (3, 250), '/beans': (1, 80),
+                       '/orders': (1, 40), '/missing': (1, 30),
+                       '/salad': (1, 0)}
+    assert by_host == {'alpha': (3, 320), 'beta': (3, 80), 'gamma': (1, 0)}
+    assert by_band == {200: (4, 360), 300: (1, 0), 400: (1, 30), 500: (1, 10)}
+    ranked = sorted(by_path.items(), key=lambda kv: kv[1][1], reverse=True)
+    assert [(p, c, b) for p, (c, b) in ranked] == RANKED_PATHS
+    # Ranked table as a matrix: rows are paths, columns are [count, bytes].
+    assert m_size(RANKED_MATRIX) == (5, 2)
+    assert m_linear(RANKED_MATRIX) == [3, 1, 1, 1, 1, 250, 80, 40, 30, 0]
+    assert m_at(RANKED_MATRIX, 1, 2) == 250 and m_at(RANKED_MATRIX, 3, 1) == 1
+    assert m_end(RANKED_MATRIX) == 0                # last column-major entry
+    assert m_linear(RANKED_MATRIX)[-2] == 30        # end-1 in linear order
+    assert sum(row[0] for row in RANKED_MATRIX) == 7
+    assert sum(row[1] for row in RANKED_MATRIX) == 400
+    # Bytes per valid line, and logical selections over it.
+    per_line = [p[4] for p in valid]
+    assert per_line == [120, 80, 40, 30, 120, 0, 10] and len(per_line) == 7
+    assert m_logical(per_line, lambda t: t > 0) == [120, 80, 40, 30, 120, 10]
+    assert sum(1 for t in per_line if t > 0) == 6
+    assert m_logical(per_line, lambda t: t >= 100) == [120, 120]
+    assert sum(1 for t in per_line if t >= 100) == 2
+    # Exact shares of the 400 bytes, per ranked path.
+    shares = [Fraction(b, 400) for _p, _c, b in RANKED_PATHS]
+    assert shares == [Fraction(5, 8), Fraction(1, 5), Fraction(1, 10),
+                      Fraction(3, 40), Fraction(0)]
+    assert sum(shares) == Fraction(1)
+    # Capstone-08 worked-problem hypothetical: one fresh valid line, 60 bytes.
+    assert len(valid) + 1 == 8 and total + 60 == 460
+    assert 250 > 60  # menu stays first against the fresh path
+
+
+def beast_capstone_interchange_model():
+    # The ranked integer table round-trips as text, entry for entry.
+    text = _csv_write_rows(RANKED_MATRIX)
+    assert text == '3,250\n1,80\n1,40\n1,30\n1,0\n'
+    assert _csv_parse_ints(text) == RANKED_MATRIX
+    # Paths plus counts plus bytes round-trip as strings, commas splitting.
+    rows = [[p, str(c), str(b)] for p, c, b in RANKED_PATHS]
+    ptext = _csv_write_rows(rows)
+    assert ptext == ('/menu,3,250\n/beans,1,80\n/orders,1,40\n'
+                     '/missing,1,30\n/salad,1,0\n')
+    assert [line.split(',') for line in ptext.strip().splitlines()] == rows
+    # Shares written exactly (terminating decimals) parse back exactly.
+    share_texts = ['0.625', '0.2', '0.1', '0.075', '0']
+    assert [Fraction(t) for t in share_texts] == [
+        Fraction(5, 8), Fraction(1, 5), Fraction(1, 10),
+        Fraction(3, 40), Fraction(0)]
+    # Carried rounding losses, plus fresh exact and rounded cases.
+    assert Fraction(1, 3) - Fraction('0.33') == Fraction(1, 300)
+    assert Fraction(2, 3) - Fraction('0.67') == Fraction(-1, 300)
+    assert Fraction(1, 8) - Fraction('0.125') == 0
+    assert Fraction(1, 6) - Fraction('0.17') == Fraction(-1, 300)
+    assert Fraction(3, 7) - Fraction('0.43') == Fraction(-1, 700)
+    assert Fraction(5, 4) - Fraction('1.25') == 0
+
+
+def beast_capstone_fit_model():
+    # Spec-supplied fit points (exercise data, not a recount of the fixture).
+    xs = [0, 1, 2, 3]
+    ys = [3, 5, 6, 9]
+    n = len(xs)
+    sx = sum(xs)
+    sy = sum(ys)
+    sxx = sum(x * x for x in xs)
+    sxy = sum(x * y for x, y in zip(xs, ys))
+    assert (n, sx, sy, sxx, sxy) == (4, 6, 23, 14, 44)
+    det = n * sxx - sx * sx
+    assert det == 20
+    a = Fraction(n * sxy - sx * sy, det)
+    b = (Fraction(sy) - a * sx) / n
+    assert a == Fraction(19, 10) and b == Fraction(29, 10)
+    # Both normal equations hold with these coefficients, checked exactly.
+    assert a * sx + b * n == sy
+    assert a * sxx + b * sx == sxy
+    preds = [a * x + b for x in xs]
+    assert preds == [Fraction(29, 10), Fraction(24, 5),
+                     Fraction(67, 10), Fraction(43, 5)]
+    residuals = [Fraction(y) - p for y, p in zip(ys, preds)]
+    assert residuals == [Fraction(1, 10), Fraction(1, 5),
+                         Fraction(-7, 10), Fraction(2, 5)]
+    assert sum(residuals) == 0
+    assert a * 4 + b == Fraction(21, 2)             # prediction at x = 4
+    # The fitted line as a polynomial [constant, slope], evaluated exactly.
+    assert _poly_eval([b, a], 0) == Fraction(29, 10)
+    assert _poly_eval([b, a], 2) == Fraction(67, 10)
+
+
+def beast_interview_environment_model():
+    # Fresh tour: a = 6, b = a*4, M suppressed, bare 5*6 into ans (= 30).
+    echo = []
+    ws = {}
+
+    def type_line(value, suppress=False, name=None):
+        ws[name if name is not None else 'ans'] = value
+        echo.append(not suppress)
+        return value
+
+    a = type_line(6, name='a')
+    b = type_line(a * 4, name='b')
+    m = type_line([[2, 5, 1], [9, 3, 4]], suppress=True, name='M')
+    ans_val = type_line(5 * 6)
+    assert echo == [True, True, False, True]
+    assert (a, b, ans_val) == (6, 24, 30)
+    assert ws == {'a': 6, 'b': 24, 'M': [[2, 5, 1], [9, 3, 4]], 'ans': 30}
+    assert m_size(m) == (2, 3)
+    # ans is overwritten by the next bare expression: 2*9 = 18.
+    assert type_line(2 * 9) == 18 and ws['ans'] == 18
+    # clc leaves the workspace; clear b removes one name (4 vars -> 3).
+    ws_after_clc = dict(ws)
+    assert len(ws_after_clc) == 4
+    del ws_after_clc['b']
+    assert len(ws_after_clc) == 3 and 'b' not in ws_after_clc
+    # Script shares the caller desk; a function seals its own copy.
+    shared = {}
+    shared['scratch'] = 77                          # script line, modelled
+    assert shared['scratch'] == 77
+    caller_row = [4, 7, 1]
+    doubled = [2 * v for v in caller_row]           # double_row shape
+    assert doubled == [8, 14, 2] and caller_row == [4, 7, 1]
+    assert (sum(caller_row), len(caller_row)) == (12, 3)   # stats2 shape
+    assert len(['Command Window', 'Workspace', 'Current Folder',
+                'Editor', 'Figure window']) == 5
+    assert len(['help', 'doc', 'lookfor']) == 3
+
+
+def beast_interview_programming_model():
+    d = [[7, 2, 9], [4, 11, 3]]
+    assert m_size(d) == (2, 3)
+    assert m_linear(d) == [7, 4, 2, 11, 9, 3]       # down each column first
+    assert m_at(d, 1, 1) == 7 and m_at(d, 2, 3) == 3 and m_at(d, 1, 3) == 9
+    assert m_linear(d)[2] == 2                       # D(3), top of column 2
+    assert m_end(d) == 3 and m_linear(d)[-2] == 9    # D(end), D(end-1)
+    assert m_linear(d)[-3] == 11                     # D(end-2)
+    assert m_at(d, 2, 3) == 3 and m_at(d, 1, 3) == 9  # (2,end), (1,end)
+    # Colon generation, including the empty shape.
+    assert m_colon(3, 3, 15) == [3, 6, 9, 12, 15] and len(m_colon(3, 3, 15)) == 5
+    assert m_colon(10, -2, 2) == [10, 8, 6, 4, 2] and len(m_colon(10, -2, 2)) == 5
+    assert m_colon(1, 3, 10) == [1, 4, 7, 10] and len(m_colon(1, 3, 10)) == 4
+    assert m_colon(2, 4, 1) == [] and len(m_colon(2, 4, 1)) == 0
+    # Logical indexing over fresh readings.
+    w = [-2, 6, 0, 12, 6]
+    assert m_logical(w, lambda t: t > 0) == [6, 12, 6]
+    assert m_logical(w, lambda t: t >= 6) == [6, 12, 6]
+    assert m_logical(w, lambda t: t < 0) == [-2]
+    assert sum(1 for t in w if t > 0) == 3
+    # Matrix product, fresh numbers in the batch-1 2 by 2 shape.
+    a = [[1, 2, 3], [4, 5, 6]]
+    c = [[2, 1], [1, 0], [0, 3]]
+    assert m_matmul(a, c) == [[4, 10], [13, 22]]
+    assert m_elem(a, [[2]], lambda u, v: u * v) == [[2, 4, 6], [8, 10, 12]]
+    assert m_elem(a, [[1, 2, 3], [2, 1, 2]], lambda u, v: u * v) == [[1, 4, 9], [8, 5, 12]]
+    # Transpose against conjugate transpose, fresh complex row.
+    z = [[2 + 3j, 5 - 4j]]
+    assert m_transpose(z, conjugate=False) == [[2 + 3j], [5 - 4j]]
+    assert m_transpose(z, conjugate=True) == [[2 - 3j], [5 + 4j]]
+    # Control-flow traces, modelled: for-sum 22, six halvings of 48,
+    # band rule pass at 50 or above (62 pass, 35 resit).
+    total = 0
+    for t in w:
+        total = total + t
+    assert total == 22
+    nval = Fraction(48)
+    steps = 0
+    while nval > 1:
+        nval = nval / 2
+        steps = steps + 1
+    assert steps == 6 and nval == Fraction(3, 4)
+    assert (62 >= 50) is True and (35 >= 50) is False
+    # Growing in a loop, counted only: lengths after each append.
+    grown = []
+    lengths = []
+    for v in [10, 20, 30, 40]:
+        grown.append(v)
+        lengths.append(len(grown))
+    assert lengths == [1, 2, 3, 4] and grown == [10, 20, 30, 40]
+    assert len([0, 0, 0, 0]) == 4                    # preallocated shape, counted
+
+
+def beast_interview_visual_model():
+    # Plot data computed fresh: x 0..4 squared, held line 3x+1.
+    x = m_colon(0, 1, 4)
+    y = [t ** 2 for t in x]
+    line = [3 * t + 1 for t in x]
+    assert x == [0, 1, 2, 3, 4] and y == [0, 1, 4, 9, 16]
+    assert line == [1, 4, 7, 10, 13]
+    assert y[3] < line[3] and y[4] > line[4]         # crossing between 3 and 4
+    assert len([1, 2, 3, 4]) == 4                    # subplot 2 by 2 panels
+    # Toolbox shapes: batch-2 carried traces plus one fresh convolution.
+    assert _conv_full([1, 2, 3, 4], [1, 2, 1]) == [Fraction(v) for v in [1, 4, 8, 12, 11, 4]]
+    assert sum(_conv_full([1, 2, 3, 4], [1, 2, 1])) == Fraction(40)
+    assert _conv_full([2, 5], [3, 1]) == [Fraction(v) for v in [6, 17, 5]]
+    assert sum([2, 5]) * sum([3, 1]) == 28
+    assert _conv_full([2, 4, 6], [Fraction(1, 2), Fraction(1, 2)]) == [Fraction(v) for v in [1, 3, 5, 3]]
+    assert _conv_full([3, 5, 4, 9], [1, -1]) == [Fraction(v) for v in [3, 2, -1, 5, -9]]
+    assert Fraction(1, 0 + 4) == Fraction(1, 4)      # 1/(s+4) at s = 0, pole -4
+    assert [[v > 128 for v in [10, 250]]] == [[False, True]]
+    # Interchange: carried 1/300 loss, fresh exact and rounded cases.
+    assert Fraction(1, 3) - Fraction('0.33') == Fraction(1, 300)
+    assert Fraction(1, 8) - Fraction('0.125') == 0
+    assert Fraction(1, 6) - Fraction('0.17') == Fraction(-1, 300)
+    # Symbolic fresh variants of the batch-2 polynomials, exact Fractions.
+    pa = _poly_mul([2, 1], [4, 1])                   # (x+2)(x+4)
+    assert pa == [Fraction(v) for v in [8, 6, 1]]
+    assert _poly_diff(pa) == [Fraction(v) for v in [6, 2]]
+    inta = _poly_int(pa)
+    assert inta == [Fraction(0), Fraction(8), Fraction(3), Fraction(1, 3)]
+    assert _poly_diff(inta) == pa
+    assert _poly_eval(pa, -2) == 0 and _poly_eval(pa, -4) == 0
+    assert _poly_eval(pa, 3) == 35 and _poly_eval(pa, 0) == 8
+    pb = _poly_mul([-2, 1], [5, 1])                  # (x-2)(x+5)
+    assert pb == [Fraction(v) for v in [-10, 3, 1]]
+    assert _poly_diff(pb) == [Fraction(v) for v in [3, 2]]
+    assert _poly_eval(pb, 2) == 0 and _poly_eval(pb, -5) == 0
+    assert _poly_eval(pb, 1) == -6
+    pc = _poly_mul([1, 3], [2, 1])                   # (3x+1)(x+2)
+    assert pc == [Fraction(v) for v in [2, 7, 3]]
+    assert _poly_diff(pc) == [Fraction(v) for v in [7, 6]]
+    assert _poly_eval(pc, Fraction(-1, 3)) == 0 and _poly_eval(pc, -2) == 0
+    assert _poly_eval(pc, 1) == 12 and _poly_eval(pc, 0) == 2
+
+
+def capstone_pipeline_picture():
+    beast_logwatch_model()
+    graph('capstone-pipeline', 'Capstone pipeline as a labelled modelled schematic: eight log lines '
+                               'enter a modelled parse giving seven valid entries and one refused '
+                               'garbage line, a one pass aggregate totals 400 bytes over five ranked '
+                               'paths with menu first at 250 bytes and three entries, hosts alpha 320 '
+                               'beta 80 gamma 0, and the ranked table is a 5 by 2 matrix whose '
+                               'bytes column sums to 400, with MATLAB string spellings as labelled '
+                               'fragments and every number computed in Python not run in MATLAB',
+          '''
+      lines [label="8 log lines in\\nfixture, text only"];
+      parse [label="modelled parse\\n7 valid, 1 refused as garbage"];
+      agg [label="one pass aggregate\\ntotal 400 bytes, 5 paths"];
+      rank [label="ranked table 5 by 2\\nmenu 3 entries 250 bytes first", fillcolor="#d1fae5"];
+      next [label="next lessons\\nreport out, then fit and plot"];
+      lines -> parse -> agg -> rank -> next;''', rankdir='LR')
+
+
+def capstone_interchange_picture():
+    beast_capstone_interchange_model()
+    graph('capstone-interchange', 'Capstone interchange round trip as a labelled modelled schematic: '
+                                  'the ranked 5 by 2 integer table writes as five comma separated '
+                                  'lines 3 comma 250 then 1 comma 80 and so on, reading the text back '
+                                  'rebuilds the same table entry for entry, terminating shares such '
+                                  'as five eighths as 0.625 round trip exactly while one third written '
+                                  'as 0.33 loses one three hundredth at the writing step, with '
+                                  'writematrix and readmatrix spellings as labelled fragments and '
+                                  'the round trip computed in Python not run in MATLAB',
+          '''
+      table [label="ranked table 5 by 2\\ncounts and bytes, integers", fillcolor="#d1fae5"];
+      text [label="comma text\\n3,250 / 1,80 / 1,40 / 1,30 / 1,0"];
+      back [label="read back equal\\nentry for entry, size included", fillcolor="#d1fae5"];
+      warn [label="rounding warning\\n1/3 to 0.33 loses 1/300"];
+      table -> text -> back; text -> warn;''', rankdir='LR')
+
+
+def capstone_fit_picture():
+    beast_capstone_fit_model()
+    xs = [0, 1, 2, 3]
+    ys = [3, 5, 6, 9]
+    a = Fraction(19, 10)
+    b = Fraction(29, 10)
+    preds = [a * x + b for x in [0, 1, 2, 3, 4]]
+    svg = Svg(560, 380, 'Labelled modelled symbolic fit plot computed in Python not a MATLAB figure: '
+                        'four modelled points at x 0 1 2 3 with y 3 5 6 9, the least squares fit line '
+                        'y equals nineteen tenths x plus twenty nine tenths passes through predicted '
+                        'values two point nine and four point eight and six point seven and eight point '
+                        'six, extending to ten point five at x equals 4, residuals sum to zero')
+    x0, y0, x1, y1 = 70, 60, 500, 300
+    for gy in range(11):
+        yy = y1 - gy * (y1 - y0) / 10
+        svg.line(x0, yy, x1, yy, color='#e5e7eb', width=1)
+        svg.text(x0 - 26, yy + 4, str(gy), size=12, anchor='end')
+    for gx in range(5):
+        xx = x0 + gx * (x1 - x0) / 4
+        svg.line(xx, y0, xx, y1, color='#e5e7eb', width=1)
+        svg.text(xx, y1 + 20, str(gx), size=12)
+    svg.line(x0, y0, x0, y1)
+    svg.line(x0, y1, x1, y1)
+
+    def px(t):
+        return x0 + t * (x1 - x0) / 4
+
+    def py(w):
+        return y1 - float(w) * (y1 - y0) / 11
+
+    d = 'M ' + ' L '.join(f'{px(t):.1f} {py(w):.1f}' for t, w in zip([0, 1, 2, 3, 4], preds))
+    svg.path(d, '#2563eb', width=3)
+    for t, w in zip(xs, ys):
+        svg.circle(px(t), py(w), 5, '#dc2626')
+    svg.circle(px(4), py(preds[4]), 5, '#2563eb')
+    svg.text((x0 + x1) / 2, y1 + 52, 'x  (0 to 4; points at 0 to 3)', size=14)
+    svg.text(24, (y0 + y1) / 2, 'y', size=14)
+    svg.text(300, 42, 'fit: y = (19/10)x + 29/10  (modelled, not a MATLAB figure)', size=14, weight='bold')
+    svg.text(300, y0 + 18, 'red: modelled points 3 5 6 9   blue: fitted line', size=13)
+    svg.save('mt-capstone-fit.svg', OUT)
+
+
+if __name__ == '__main__':
+    beast_logwatch_model()
+    beast_capstone_interchange_model()
+    beast_capstone_fit_model()
+    beast_interview_environment_model()
+    beast_interview_programming_model()
+    beast_interview_visual_model()
+    capstone_pipeline_picture()
+    capstone_interchange_picture()
+    capstone_fit_picture()
+    print('beast logwatch 8 lines 7 valid 1 refused total 400 running 120 200 240 270 390 390 400 '
+          'ranked menu 3/250 beans 1/80 orders 1/40 missing 1/30 salad 1/0 hosts 320 80 0 '
+          'bands 200:4/360 300:1/0 400:1/30 500:1/10 matrix 5x2 linear 3 1 1 1 1 250 80 40 30 0 '
+          'shares 5/8 1/5 1/10 3/40 0; interchange text roundtrip equal share texts exact '
+          'losses 1/300 -1/300 0 -1/300 -1/700; fit n4 sx6 sy23 sxx14 sxy44 det20 a19/10 b29/10 '
+          'preds 29/10 24/5 67/10 43/5 resid sum 0 pred4 21/2; '
+          'interview env a6 b24 M2x3 ans30 then 18 ws4 clear-b 3 doubled 8 14 2 stats 12 3; '
+          'programming D linear 7 4 2 11 9 3 colon lens 5 5 4 0 logical 6 12 6 matmul 4 10 / 13 22 '
+          'z conj 2-3i 5+4i forsum22 halvings6 grown 1 2 3 4; '
+          'visual x0..4 y0 1 4 9 16 line1 4 7 10 13 convfresh 6 17 5 sums40 symbolic '
+          'pa 8 6 1 roots -2 -4 eval3 35 pb -10 3 1 roots 2 -5 pc 2 7 3 roots -1/3 -2; '
+          'models passed, pure python, labelled modelled not MATLAB')

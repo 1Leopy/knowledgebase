@@ -1,0 +1,48 @@
+<svg role="img" width="1005pt" height="73pt"
+ viewBox="0.00 0.00 1005.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>Capstone pipeline as a labelled modelled schematic: eight log lines enter a modelled parse giving seven valid entries and one refused garbage line, a one pass aggregate totals 400 bytes over five ranked paths with menu first at 250 bytes and three entries, hosts alpha 320 beta 80 gamma 0, and the ranked table is a 5 by 2 matrix whose bytes column sums to 400, with MATLAB string spellings as labelled fragments and every number computed in Python not run in MATLAB.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 986.75,-55.08 986.75,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M102.6,-37.08C102.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 102.6,0 102.6,0 108.6,0 114.6,-6 114.6,-12 114.6,-12 114.6,-25.08 114.6,-25.08 114.6,-31.08 108.6,-37.08 102.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="57.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 log lines in</text>
+<text xml:space="preserve" text-anchor="middle" x="57.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fixture, text only</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M327.2,-37.08C327.2,-37.08 158.6,-37.08 158.6,-37.08 152.6,-37.08 146.6,-31.08 146.6,-25.08 146.6,-25.08 146.6,-12 146.6,-12 146.6,-6 152.6,0 158.6,0 158.6,0 327.2,0 327.2,0 333.2,0 339.2,-6 339.2,-12 339.2,-12 339.2,-25.08 339.2,-25.08 339.2,-31.08 333.2,-37.08 327.2,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="242.9" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">modelled parse</text>
+<text xml:space="preserve" text-anchor="middle" x="242.9" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">7 valid, 1 refused as garbage</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M115.13,-18.54C122.1,-18.54 129.37,-18.54 136.77,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="136.67,-21.34 144.67,-18.54 136.67,-15.74 136.67,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M517.3,-37.08C517.3,-37.08 383.2,-37.08 383.2,-37.08 377.2,-37.08 371.2,-31.08 371.2,-25.08 371.2,-25.08 371.2,-12 371.2,-12 371.2,-6 377.2,0 383.2,0 383.2,0 517.3,0 517.3,0 523.3,0 529.3,-6 529.3,-12 529.3,-12 529.3,-25.08 529.3,-25.08 529.3,-31.08 523.3,-37.08 517.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="450.25" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one pass aggregate</text>
+<text xml:space="preserve" text-anchor="middle" x="450.25" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">total 400 bytes, 5 paths</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M339.66,-18.54C346.94,-18.54 354.26,-18.54 361.49,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="361.06,-21.34 369.06,-18.54 361.06,-15.74 361.06,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M746.4,-37.08C746.4,-37.08 573.3,-37.08 573.3,-37.08 567.3,-37.08 561.3,-31.08 561.3,-25.08 561.3,-25.08 561.3,-12 561.3,-12 561.3,-6 567.3,0 573.3,0 573.3,0 746.4,0 746.4,0 752.4,0 758.4,-6 758.4,-12 758.4,-12 758.4,-25.08 758.4,-25.08 758.4,-31.08 752.4,-37.08 746.4,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="659.85" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ranked table 5 by 2</text>
+<text xml:space="preserve" text-anchor="middle" x="659.85" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu 3 entries 250 bytes first</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M529.73,-18.54C536.84,-18.54 544.11,-18.54 551.41,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="551.14,-21.34 559.14,-18.54 551.14,-15.74 551.14,-21.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M956.75,-37.08C956.75,-37.08 802.4,-37.08 802.4,-37.08 796.4,-37.08 790.4,-31.08 790.4,-25.08 790.4,-25.08 790.4,-12 790.4,-12 790.4,-6 796.4,0 802.4,0 802.4,0 956.75,0 956.75,0 962.75,0 968.75,-6 968.75,-12 968.75,-12 968.75,-25.08 968.75,-25.08 968.75,-31.08 962.75,-37.08 956.75,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="879.58" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">next lessons</text>
+<text xml:space="preserve" text-anchor="middle" x="879.58" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">report out, then fit and plot</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M758.88,-18.54C766.19,-18.54 773.55,-18.54 780.85,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="780.54,-21.34 788.54,-18.54 780.54,-15.74 780.54,-21.34"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg role="img" width="664pt" height="135pt"
+ viewBox="0.00 0.00 664.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>Capstone interchange round trip as a labelled modelled schematic: the ranked 5 by 2 integer table writes as five comma separated lines 3 comma 250 then 1 comma 80 and so on, reading the text back rebuilds the same table entry for entry, terminating shares such as five eighths as 0.625 round trip exactly while one third written as 0.33 loses one three hundredth at the writing step, with writematrix and readmatrix spellings as labelled fragments and the round trip computed in Python not run in MATLAB.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 645.55,-117.08 645.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M165.6,-68.08C165.6,-68.08 12,-68.08 12,-68.08 6,-68.08 0,-62.08 0,-56.08 0,-56.08 0,-43 0,-43 0,-37 6,-31 12,-31 12,-31 165.6,-31 165.6,-31 171.6,-31 177.6,-37 177.6,-43 177.6,-43 177.6,-56.08 177.6,-56.08 177.6,-62.08 171.6,-68.08 165.6,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ranked table 5 by 2</text>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">counts and bytes, integers</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M395.45,-68.08C395.45,-68.08 221.6,-68.08 221.6,-68.08 215.6,-68.08 209.6,-62.08 209.6,-56.08 209.6,-56.08 209.6,-43 209.6,-43 209.6,-37 215.6,-31 221.6,-31 221.6,-31 395.45,-31 395.45,-31 401.45,-31 407.45,-37 407.45,-43 407.45,-43 407.45,-56.08 407.45,-56.08 407.45,-62.08 401.45,-68.08 395.45,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="308.52" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">comma text</text>
+<text xml:space="preserve" text-anchor="middle" x="308.52" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3,250 / 1,80 / 1,40 / 1,30 / 1,0</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.04,-49.54C185.25,-49.54 192.59,-49.54 199.92,-49.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="199.67,-52.34 207.67,-49.54 199.67,-46.74 199.67,-52.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M615.55,-99.08C615.55,-99.08 451.45,-99.08 451.45,-99.08 445.45,-99.08 439.45,-93.08 439.45,-87.08 439.45,-87.08 439.45,-74 439.45,-74 439.45,-68 445.45,-62 451.45,-62 451.45,-62 615.55,-62 615.55,-62 621.55,-62 627.55,-68 627.55,-74 627.55,-74 627.55,-87.08 627.55,-87.08 627.55,-93.08 621.55,-99.08 615.55,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="533.5" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">read back equal</text>
+<text xml:space="preserve" text-anchor="middle" x="533.5" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">entry for entry, size included</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M407.97,-63.23C415.19,-64.23 422.49,-65.24 429.73,-66.25"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="429.06,-68.99 437.37,-67.31 429.83,-63.44 429.06,-68.99"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M600.55,-37.08C600.55,-37.08 466.45,-37.08 466.45,-37.08 460.45,-37.08 454.45,-31.08 454.45,-25.08 454.45,-25.08 454.45,-12 454.45,-12 454.45,-6 460.45,0 466.45,0 466.45,0 600.55,0 600.55,0 606.55,0 612.55,-6 612.55,-12 612.55,-12 612.55,-25.08 612.55,-25.08 612.55,-31.08 606.55,-37.08 600.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="533.5" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">rounding warning</text>
+<text xml:space="preserve" text-anchor="middle" x="533.5" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1/3 to 0.33 loses 1/300</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M407.97,-35.85C420.25,-34.15 432.73,-32.41 444.82,-30.73"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="444.95,-33.54 452.49,-29.66 444.18,-27.99 444.95,-33.54"/>
+</g>
+</g>
+</svg>
