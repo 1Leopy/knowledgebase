@@ -1,0 +1,42 @@
+<svg role="img" width="697pt" height="250pt"
+ viewBox="0.00 0.00 697.00 250.00" xmlns="http://www.w3.org/2000/svg">
+<title>The capstone idempotency flow from the runs: the first pass applies four records and skips one duplicate delivery in three flushes at batch size two including the tail flush, the second pass applies nothing and skips five duplicates, the stored totals are GHS 2000.00 and USD 1750.00, and the SQL verified shape inserted four rows then inserted zero on the conflict-safe rerun while the concatenated attack matched four rows and the prepared lookup matched zero.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 232.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-232.49 679.23,-232.49 679.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M514.23,-214.49C514.23,-214.49 298.38,-214.49 298.38,-214.49 292.38,-214.49 286.38,-208.49 286.38,-202.49 286.38,-202.49 286.38,-175.91 286.38,-175.91 286.38,-169.91 292.38,-163.91 298.38,-163.91 298.38,-163.91 514.23,-163.91 514.23,-163.91 520.23,-163.91 526.23,-169.91 526.23,-175.91 526.23,-175.91 526.23,-202.49 526.23,-202.49 526.23,-208.49 520.23,-214.49 514.23,-214.49"/>
+<text xml:space="preserve" text-anchor="middle" x="406.3" y="-197.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PASS 1 OVER THE FILE</text>
+<text xml:space="preserve" text-anchor="middle" x="406.3" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">applied 4, duplicate skipped 1, bad 1</text>
+<text xml:space="preserve" text-anchor="middle" x="406.3" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 flushes at batch size 2</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M276.6,-113.91C276.6,-113.91 54,-113.91 54,-113.91 48,-113.91 42,-107.91 42,-101.91 42,-101.91 42,-88.83 42,-88.83 42,-82.83 48,-76.83 54,-76.83 54,-76.83 276.6,-76.83 276.6,-76.83 282.6,-76.83 288.6,-82.83 288.6,-88.83 288.6,-88.83 288.6,-101.91 288.6,-101.91 288.6,-107.91 282.6,-113.91 276.6,-113.91"/>
+<text xml:space="preserve" text-anchor="middle" x="165.3" y="-96.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PASS 2 &#45; THE RE&#45;RUN</text>
+<text xml:space="preserve" text-anchor="middle" x="165.3" y="-83.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">applied 0, duplicates skipped 5, bad 1</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M341.08,-163.35C303.81,-149.15 257.54,-131.52 221.82,-117.91"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="222.87,-115.31 214.4,-115.08 220.88,-120.54 222.87,-115.31"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M649.23,-120.66C649.23,-120.66 325.38,-120.66 325.38,-120.66 319.38,-120.66 313.38,-114.66 313.38,-108.66 313.38,-108.66 313.38,-82.08 313.38,-82.08 313.38,-76.08 319.38,-70.08 325.38,-70.08 325.38,-70.08 649.23,-70.08 649.23,-70.08 655.23,-70.08 661.23,-76.08 661.23,-82.08 661.23,-82.08 661.23,-108.66 661.23,-108.66 661.23,-114.66 655.23,-120.66 649.23,-120.66"/>
+<text xml:space="preserve" text-anchor="middle" x="487.3" y="-103.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">SQL SHAPE VERIFIED, NOT JDBC</text>
+<text xml:space="preserve" text-anchor="middle" x="487.3" y="-89.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">insert 4, rerun ON CONFLICT inserted 0, rows stayed 4</text>
+<text xml:space="preserve" text-anchor="middle" x="487.3" y="-76.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">attack 4 concatenated, 0 prepared</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M428.01,-163.59C437.63,-152.68 449.07,-139.71 459.33,-128.08"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="461.34,-130.03 464.53,-122.18 457.14,-126.33 461.34,-130.03"/>
+<text xml:space="preserve" text-anchor="middle" x="509.4" y="-137.46" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> &#160;same unique&#45;hash rule</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M318.6,-37.08C318.6,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 318.6,0 318.6,0 324.6,0 330.6,-6 330.6,-12 330.6,-12 330.6,-25.08 330.6,-25.08 330.6,-31.08 324.6,-37.08 318.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="165.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">STORED TOTALS FROM THE RUN</text>
+<text xml:space="preserve" text-anchor="middle" x="165.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GHS 2000.00 over 2 rows, USD 1750.00 over 2 rows</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M165.3,-76.26C165.3,-67.43 165.3,-56.64 165.3,-46.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="168.1,-47 165.3,-39 162.5,-47 168.1,-47"/>
+</g>
+</g>
+</svg>
