@@ -1,0 +1,61 @@
+<svg role="img" width="569pt" height="349pt"
+ viewBox="0.00 0.00 569.00 349.00" xmlns="http://www.w3.org/2000/svg">
+<title>The .NET map in one picture: the dotnet command builds your C# with the compiler into intermediate language, the common language runtime just in time compiles it and runs it with garbage collection and the type system, the base class library is the standard library your programme calls, and NuGet adds packages by name.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 331.4)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-331.4 551.48,-331.4 551.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M346.98,-313.4C346.98,-313.4 108.62,-313.4 108.62,-313.4 102.62,-313.4 96.62,-307.4 96.62,-301.4 96.62,-301.4 96.62,-288.32 96.62,-288.32 96.62,-282.32 102.62,-276.32 108.62,-276.32 108.62,-276.32 346.98,-276.32 346.98,-276.32 352.98,-276.32 358.98,-282.32 358.98,-288.32 358.98,-288.32 358.98,-301.4 358.98,-301.4 358.98,-307.4 352.98,-313.4 346.98,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">menu</text>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Program.cs and menu.csproj (lesson 01)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M373.98,-244.32C373.98,-244.32 81.62,-244.32 81.62,-244.32 75.62,-244.32 69.62,-238.32 69.62,-232.32 69.62,-232.32 69.62,-219.24 69.62,-219.24 69.62,-213.24 75.62,-207.24 81.62,-207.24 81.62,-207.24 373.98,-207.24 373.98,-207.24 379.98,-207.24 385.98,-213.24 385.98,-219.24 385.98,-219.24 385.98,-232.32 385.98,-232.32 385.98,-238.32 379.98,-244.32 373.98,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">dotnet</text>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one command: new, run, add, test, publish, format</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M227.8,-275.88C227.8,-269.12 227.8,-261.26 227.8,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="230.6,-254.32 227.8,-246.32 225,-254.32 230.6,-254.32"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M165.6,-175.24C165.6,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 165.6,-138.16 165.6,-138.16 171.6,-138.16 177.6,-144.16 177.6,-150.16 177.6,-150.16 177.6,-163.24 177.6,-163.24 177.6,-169.24 171.6,-175.24 165.6,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">IL (intermediate language)</text>
+<text xml:space="preserve" text-anchor="middle" x="88.8" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">what C# compiles to</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M190.18,-206.63C173.03,-198.35 152.57,-188.48 134.54,-179.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="136.23,-177.48 127.81,-176.53 133.8,-182.52 136.23,-177.48"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M521.48,-175.24C521.48,-175.24 214.12,-175.24 214.12,-175.24 208.12,-175.24 202.12,-169.24 202.12,-163.24 202.12,-163.24 202.12,-150.16 202.12,-150.16 202.12,-144.16 208.12,-138.16 214.12,-138.16 214.12,-138.16 521.48,-138.16 521.48,-138.16 527.48,-138.16 533.48,-144.16 533.48,-150.16 533.48,-150.16 533.48,-163.24 533.48,-163.24 533.48,-169.24 527.48,-175.24 521.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="367.8" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NuGet</text>
+<text xml:space="preserve" text-anchor="middle" x="367.8" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">packages added by name when a lesson needs one</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M265.69,-206.63C282.96,-198.35 303.57,-188.48 321.73,-179.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="322.51,-182.5 328.52,-176.52 320.09,-177.45 322.51,-182.5"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M307.23,-106.16C307.23,-106.16 148.38,-106.16 148.38,-106.16 142.38,-106.16 136.38,-100.16 136.38,-94.16 136.38,-94.16 136.38,-81.08 136.38,-81.08 136.38,-75.08 142.38,-69.08 148.38,-69.08 148.38,-69.08 307.23,-69.08 307.23,-69.08 313.23,-69.08 319.23,-75.08 319.23,-81.08 319.23,-81.08 319.23,-94.16 319.23,-94.16 319.23,-100.16 313.23,-106.16 307.23,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CLR: JIT, GC, type system</text>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">runs the IL at program start</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M126.42,-137.55C143.57,-129.27 164.03,-119.4 182.06,-110.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.8,-113.44 188.79,-107.45 180.37,-108.4 182.8,-113.44"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M366.48,-37.08C366.48,-37.08 89.12,-37.08 89.12,-37.08 83.12,-37.08 77.12,-31.08 77.12,-25.08 77.12,-25.08 77.12,-12 77.12,-12 77.12,-6 83.12,0 89.12,0 89.12,0 366.48,0 366.48,0 372.48,0 378.48,-6 378.48,-12 378.48,-12 378.48,-25.08 378.48,-25.08 378.48,-31.08 372.48,-37.08 366.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BCL</text>
+<text xml:space="preserve" text-anchor="middle" x="227.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the standard library every programme builds on</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M227.8,-68.64C227.8,-61.88 227.8,-54.02 227.8,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="230.6,-47.08 227.8,-39.08 225,-47.08 230.6,-47.08"/>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#1f2933" d="M329.91,-137.55C312.64,-129.27 292.03,-119.4 273.87,-110.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="275.51,-108.37 267.08,-107.44 273.09,-113.42 275.51,-108.37"/>
+</g>
+</g>
+</svg>
