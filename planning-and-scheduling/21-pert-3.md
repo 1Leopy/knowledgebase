@@ -126,6 +126,17 @@ T = 20 + 1.64 × 2.357 = 23.9, so promise **24 days**.
 
 Round up, not down: rounding down drops you below the confidence you promised.
 
+## All-paths PERT on one page
+<!-- bite: db540e5c-3247-4347-888b-8b4dcf4e1a19 -->
+
+1. **List every path** from start to finish.
+2. **For each path**, add its own $t_e$ values (its mean) and its own variances.
+3. **Z for each path** $= \frac{T - \text{mean}}{\sqrt{\text{variance}}}$. Read each probability from the table.
+4. **Chance that all finish by T** $=$ the path probabilities multiplied together.
+5. **A date for a given confidence:** $T = T_e + Z \times \sigma$, with $Z = 1.64$ for 95%. Round up.
+
+**Traps:** the product is always below the critical path's own chance, so the critical path alone is overconfident. Multiplying treats the paths as independent; shared activities make it an approximation.
+
 ## Worked example 3: promising a date at 95% confidence
 <!-- bite: 685b06e9-5216-4d5b-b154-01022f729892 -->
 

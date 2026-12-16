@@ -54,13 +54,16 @@ Cost PERT does that for a whole project: three cost estimates per activity, one 
 3. **Total cost distribution**: This is the curve of the project's total cost, with mean the sum of *all* activity means and variance the sum of *all* activity variances.
 4. **Parameter ($t$)**: This is a letter standing for an unknown number when an exam writes the three estimates as expressions, such as $a = t^2 - t$.
 
-## The one difference from time: add everything
+## PERT on costs on one page
 <!-- bite: b1f4b6e2-24a8-4909-b743-def57f88a1a4 -->
 
-For time, you added only the critical path, because activities with float don't delay the finish. For cost there is no critical path: **every activity costs money**, whether it is critical or not. So:
+1. **Every activity:** mean cost $= \frac{a + 4m + b}{6}$ and variance $= \left(\frac{b - a}{6}\right)^2$.
+2. **Add everything.** Cost has no critical path: every activity costs money, critical or not. So the total mean is the sum of **all** the mean costs, and the total variance the sum of **all** the variances. Then $\sigma = \sqrt{\text{total variance}}$.
+3. **Z** $= \frac{\text{cost} - \text{mean}}{\sigma}$. Read the table.
+4. **A range:** P(between) $=$ P(below the top) $-$ P(below the bottom).
+5. **Estimates written in t** (such as $a = t^2 - t$): the same formulas, then simplify the algebra.
 
-1. The total mean cost is the sum of **all** the activities' mean costs.
-2. The total variance is the sum of **all** their variances.
+**Traps:** stopping at the critical path, the habit from time. Adding standard deviations instead of variances.
 
 ## Worked example 1: the 2023/24 cost question, all five activities
 <!-- bite: e66e3a29-03a6-4a98-bd7c-83fb48c61524 -->

@@ -116,7 +116,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/23-cpm-and-pert-compared#Beyond both: GERT|Beyond both: GERT]]
    - [[planning-and-scheduling/23-cpm-and-pert-compared#Limits: shared ground both methods stand on|Limits: shared ground both methods stand on]]
    - [[planning-and-scheduling/22-pert-4#What PERT on costs is|PERT on costs]] *(asked in past papers)*
-   - [[planning-and-scheduling/22-pert-4#The one difference from time: add everything|The one difference from time: add everything]]
+   - [[planning-and-scheduling/22-pert-4#PERT on costs on one page|PERT on costs on one page]]
    - [[planning-and-scheduling/22-pert-4#Worked example 1: the 2023/24 cost question, all five activities|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/22-pert-4#The probability the cost lands in a range|The probability the cost lands in a range]]
    - [[planning-and-scheduling/22-pert-4#Worked example 2: a fresh cost range, between 70 and 80|Worked examples]] (3): start at the first and work through all 3
@@ -188,7 +188,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/30-priority-rules-1#SAF: the stochastic allocation factor|SAF: the stochastic allocation factor]]
    - [[planning-and-scheduling/30-priority-rules-1#Worked example 2: when the rules disagree|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/30-priority-rules-1#Limits: a score is a preference, not a proof|Limits: a score is a preference, not a proof]]
-   - [[planning-and-scheduling/31-priority-rules-2#The scaling formulas|Scaled factors and CAF]] *(asked in past papers)*
+   - [[planning-and-scheduling/31-priority-rules-2#Priority rules on one page|Scaled factors and CAF]] *(asked in past papers)*
    - [[planning-and-scheduling/31-priority-rules-2#Worked example 1: the 2019/20 eight-task ranking|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/31-priority-rules-2#Following task A through|Following task A through]]
    - [[planning-and-scheduling/31-priority-rules-2#All eight tasks|All eight tasks]]

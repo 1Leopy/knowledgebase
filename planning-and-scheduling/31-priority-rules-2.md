@@ -41,29 +41,23 @@ Scaling RAF and SAF is the currency conversion: each becomes "percent of the big
 3. **CAF (composite allocation factor)**: This is the weighted blend $w \times \text{Scaled RAF} + (1 - w) \times \text{Scaled SAF}$, with $w$ the planner's weight on resource share.
 4. **Scaled CAF**: This is $CAF_i / \max CAF \times 100$, the final ranking score out of $100$. Higher means scheduled earlier when ready.
 
-## The scaling formulas
+## Priority rules on one page
 <!-- bite: dcce19c5-0278-4567-9db4-87b05a1ebfe9 -->
 
-**Scaled RAF: divide each RAF by the largest RAF, times 100.** The activity with the biggest RAF scores 100.
+1. **Raw scores** for every activity, from lesson 30: $RAF = \frac{1}{t}\sum_j \frac{x_j}{y_j}$ and $SAF = t + \frac{s}{t}$, with $s = \frac{b - a}{6}$.
+2. **Scaled RAF** $= \frac{RAF}{\max RAF} \times 100$. The largest RAF scores $100$.
+3. **Scaled SAF** has two halves worth $50$ each: $\frac{t}{\max t} \times 50 + \frac{s/t}{\max (s/t)} \times 50$.
+4. **CAF** $= w \times \text{Scaled RAF} + (1 - w) \times \text{Scaled SAF}$, with the weight $w$ on RAF.
+5. **Scaled CAF** $= \frac{CAF}{\max CAF} \times 100$. The highest scaled CAF is the highest priority; that order goes into Brooks' algorithm.
 
-$$\text{Scaled RAF}_i = \frac{RAF_i}{\max RAF} \times 100$$
-
-**Scaled SAF: SAF has two parts, so each part is scaled to 50.** The duration is divided by the longest duration, and s/t by the largest s/t.
-
-$$\text{Scaled SAF}_i = \frac{t_i}{\max t} \times 50 + \frac{s_i / t_i}{\max (s/t)} \times 50$$
-
-**CAF: a weighted blend, with the weight w on RAF.** Then **scaled CAF** divides by the largest CAF, times 100.
-
-$$CAF_i = w \times \text{Scaled RAF}_i + (1 - w) \times \text{Scaled SAF}_i, \qquad \text{Scaled CAF}_i = \frac{CAF_i}{\max CAF} \times 100$$
-
-A higher scaled CAF means a higher priority.
+**Shortcuts and traps:** each "max" is over every activity in the question. The top activity on each scale scores exactly $100$ (or $50$ per SAF half), a quick check. SAF uses $s$, not the variance. Always state the $w$ you used.
 
 ## Seeing the ranking CAF produces
 <!-- bite: a8530c3a-c47c-4ce4-8a07-790f905c9bfc -->
 
 ![Scaled CAF ranking of the eight 2019/20 tasks: D and H tie at 100, then E 71.2, C 68.6, B 62.3, G 58.4, F 53.4 and A 48.1](images/ps-caf-rank.svg)
 
-That bar chart is the finished ranking of worked example 1 below — every value computed from the raw RAF and SAF scores by the three formulas above. Read it after working task A through by hand.
+That bar chart is the finished ranking of worked example 1 below — every value computed from the raw RAF and SAF scores by steps 2 to 5 above. Read it after working task A through by hand.
 
 ## Worked example 1: the 2019/20 eight-task ranking
 <!-- bite: a348392f-1929-48c4-85a4-785f1aff5c97 -->

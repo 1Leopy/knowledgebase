@@ -197,7 +197,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/30-priority-rules-1#SAF: the stochastic allocation factor|SAF: the stochastic allocation factor]]
    - [[planning-and-scheduling/30-priority-rules-1#Worked example 2: when the rules disagree|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/30-priority-rules-1#Limits: a score is a preference, not a proof|Limits: a score is a preference, not a proof]]
-   - [[planning-and-scheduling/31-priority-rules-2#The scaling formulas|Scaled factors and CAF]] *(asked in past papers)*
+   - [[planning-and-scheduling/31-priority-rules-2#Priority rules on one page|Scaled factors and CAF]] *(asked in past papers)*
    - [[planning-and-scheduling/31-priority-rules-2#Worked example 1: the 2019/20 eight-task ranking|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/31-priority-rules-2#Following task A through|Following task A through]]
    - [[planning-and-scheduling/31-priority-rules-2#All eight tasks|All eight tasks]]
