@@ -6,7 +6,7 @@
 
 The language, and the .NET platform around it. **Not the frameworks** — ASP.NET Core belongs in [[backend/frameworks/index|backend/frameworks/]] and Unity in [[game-development/engines/unity/index|game-development/engines/]], per [[languages/index|the rule]].
 
-**~9,600 words across 13 notes.** Built August 2026. `[reference]`.
+**~72,500 words across lessons 00–16** (`wc -w` over the 17 lesson files; lessons 00–13 alone were 60,304 words before this phase). Built August 2026. **The whole subject revised to the teaching standard Dec 2026** (batches 1–3: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no .NET SDK exists on the recording machine, so programmes are labelled written-not-run and counted claims asserted in the diagram script — the ASP.NET batches' modelled discipline, with performance positioning reported-not-measured exactly as the honest note below has always said). **The beast-tier phase completed Dec 2026**: capstone lessons 14–16 (`logwatch-cs`, assembled independently from the `menu/` spine mechanisms) and an [[languages/07-csharp/interview/index|interview bank]], under the same modelled discipline — capstone programmes written-not-run, every counted claim asserted in the diagram script before drawing, performance positioning still reported-not-measured. `[reference]`.
 
 > **The one idea:** C# is what Java would look like if it had shipped its good ideas faster — **value types, reified generics, records, pattern matching, LINQ and `async`/`await` all arrived years earlier.** The cost is a garbage collector you must respect wherever latency is bounded, which is why the same language reads very differently in a web API and in a game loop.
 
@@ -16,7 +16,7 @@ The language, and the .NET platform around it. **Not the frameworks** — ASP.NE
 
 ## Reading order
 
-**01–03 are the model. 04–07 are the features that define the language. 08–13 are the runtime and the practice.**
+**01–03 are the model. 04–07 are the features that define the language. 08–13 are the runtime and the practice. 14–16 are the capstone** — one programme, `logwatch-cs`, assembled independently from the `menu/` spine.
 
 0. [[languages/07-csharp/00-introduction|Introduction to C#]] — **[Beginner]** — what C# is, what it is for, and the route through this subject
 1. [[languages/07-csharp/01-why-csharp-and-the-toolchain|Why C#, and the Toolchain]] — **[Beginner]** — the .NET naming mess untangled, the CLI, and **the Unity version footnote**
@@ -32,6 +32,9 @@ The language, and the .NET platform around it. **Not the frameworks** — ASP.NE
 11. [[languages/07-csharp/11-the-standard-library-and-ecosystem|The Standard Library and Ecosystem]] — **[Intermediate]** — the BCL, **DI as a platform feature**, EF Core and the N+1
 12. [[languages/07-csharp/12-testing-and-tooling|Testing and Tooling]] — **[Intermediate]** — xUnit, Testcontainers, **Roslyn analyzers**, BenchmarkDotNet
 13. [[languages/07-csharp/13-performance-and-the-runtime|Performance and the Runtime]] — **[Advanced]** — tiered JIT, Native AOT, SIMD, and where C# actually sits
+14. [[languages/07-csharp/14-capstone-1-logwatch-cs-parse-and-aggregate|Capstone 1: Logwatch — Parsing and Aggregating]] — **[Advanced]** — the independent assembly begins: `Span` slicing over log lines, a `readonly record struct` entry, one-pass aggregation, LINQ ordering
+15. [[languages/07-csharp/15-capstone-2-logwatch-cs-fetch-and-reporting|Capstone 2: Logwatch — Fetching and Reporting]] — **[Advanced]** — bounded concurrent fetch behind an injected handler, results in request order, the atomic temp-then-move report
+16. [[languages/07-csharp/16-capstone-3-logwatch-cs-testing-and-pricing|Capstone 3: Logwatch — Testing and Pricing]] — **[Advanced]** — xUnit facts and theories with modelled verdicts, the allocation pass over the report, and where the real runs would come from
 
 ## The things worth carrying
 
@@ -55,6 +58,12 @@ The language, and the .NET platform around it. **Not the frameworks** — ASP.NE
 18. **Reuse `HttpClient`; use `DateTimeOffset`; never `Random` for secrets** → [[languages/07-csharp/11-the-standard-library-and-ecosystem|11]]
 19. **Injecting a Scoped service into a Singleton captures it forever** → [[languages/07-csharp/11-the-standard-library-and-ecosystem|11]]
 20. **Your first measurements are Tier 0 code.** Warm up, or use BenchmarkDotNet → [[languages/07-csharp/13-performance-and-the-runtime|13]]
+21. **The capstone gathers; it does not continue.** `logwatch-cs` borrows named mechanisms from `menu/` files and assembles them independently → [[languages/07-csharp/14-capstone-1-logwatch-cs-parse-and-aggregate|14]]
+22. **Modelled is not measured.** Counts asserted in a script, fragments labelled on the page, performance reported-not-measured → [[languages/07-csharp/16-capstone-3-logwatch-cs-testing-and-pricing|16]]
+
+## Interview prep
+
+[[languages/07-csharp/interview/index|C# interview bank]] — 32 questions across types and values, async/memory/errors, and LINQ/testing/performance, in the strong-answer/follow-up/detail format, under the same modelled honesty as the lessons (fragments labelled, host rules labelled reference, no SDK run claimed).
 
 ## Where this connects
 
