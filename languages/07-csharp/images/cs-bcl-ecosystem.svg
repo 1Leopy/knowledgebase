@@ -1,0 +1,62 @@
+<svg role="img" width="652pt" height="280pt"
+ viewBox="0.00 0.00 652.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>The base class library mapped over menu tasks: files and paths read the menu, text and encoding build the receipt line of 19 bytes, decimal numbers total the bill, DateTimeOffset fixes the pickup instant, one reused HttpClient carries requests, and dependency injection composes the services by lifetime, with ASP.NET Core and Entity Framework Core named at the boundary rather than taught here.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 634.35,-262.32 634.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M185.1,-244.32C185.1,-244.32 30.75,-244.32 30.75,-244.32 24.75,-244.32 18.75,-238.32 18.75,-232.32 18.75,-232.32 18.75,-219.24 18.75,-219.24 18.75,-213.24 24.75,-207.24 30.75,-207.24 30.75,-207.24 185.1,-207.24 185.1,-207.24 191.1,-207.24 197.1,-213.24 197.1,-219.24 197.1,-219.24 197.1,-232.32 197.1,-232.32 197.1,-238.32 191.1,-244.32 185.1,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">files and paths</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">read dish names from disk</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M192.98,-175.24C192.98,-175.24 22.88,-175.24 22.88,-175.24 16.88,-175.24 10.88,-169.24 10.88,-163.24 10.88,-163.24 10.88,-150.16 10.88,-150.16 10.88,-144.16 16.88,-138.16 22.88,-138.16 22.88,-138.16 192.98,-138.16 192.98,-138.16 198.98,-138.16 204.98,-144.16 204.98,-150.16 204.98,-150.16 204.98,-163.24 204.98,-163.24 204.98,-169.24 198.98,-175.24 192.98,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">text and encoding</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">receipt line is 19 UTF&#45;8 bytes</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.93,-206.8C107.93,-200.04 107.93,-192.18 107.93,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="110.73,-185.24 107.93,-177.24 105.13,-185.24 110.73,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M203.85,-106.16C203.85,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 203.85,-69.08 203.85,-69.08 209.85,-69.08 215.85,-75.08 215.85,-81.08 215.85,-81.08 215.85,-94.16 215.85,-94.16 215.85,-100.16 209.85,-106.16 203.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">decimal numbers</text>
+<text xml:space="preserve" text-anchor="middle" x="107.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2500 plus 1400 plus 900 is 4800</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.93,-137.72C107.93,-130.96 107.93,-123.1 107.93,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="110.73,-116.16 107.93,-108.16 105.13,-116.16 110.73,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M482.1,-244.32C482.1,-244.32 315.75,-244.32 315.75,-244.32 309.75,-244.32 303.75,-238.32 303.75,-232.32 303.75,-232.32 303.75,-219.24 303.75,-219.24 303.75,-213.24 309.75,-207.24 315.75,-207.24 315.75,-207.24 482.1,-207.24 482.1,-207.24 488.1,-207.24 494.1,-213.24 494.1,-219.24 494.1,-219.24 494.1,-232.32 494.1,-232.32 494.1,-238.32 488.1,-244.32 482.1,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DateTimeOffset</text>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12:30 at plus 1 is 11:30 UTC</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M488.48,-175.24C488.48,-175.24 309.38,-175.24 309.38,-175.24 303.38,-175.24 297.38,-169.24 297.38,-163.24 297.38,-163.24 297.38,-150.16 297.38,-150.16 297.38,-144.16 303.38,-138.16 309.38,-138.16 309.38,-138.16 488.48,-138.16 488.48,-138.16 494.48,-138.16 500.48,-144.16 500.48,-150.16 500.48,-150.16 500.48,-163.24 500.48,-163.24 500.48,-169.24 494.48,-175.24 488.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HttpClient reused</text>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one client, not one per request</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M398.93,-206.8C398.93,-200.04 398.93,-192.18 398.93,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="401.73,-185.24 398.93,-177.24 396.13,-185.24 401.73,-185.24"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M544.73,-106.16C544.73,-106.16 253.12,-106.16 253.12,-106.16 247.12,-106.16 241.12,-100.16 241.12,-94.16 241.12,-94.16 241.12,-81.08 241.12,-81.08 241.12,-75.08 247.12,-69.08 253.12,-69.08 253.12,-69.08 544.73,-69.08 544.73,-69.08 550.73,-69.08 556.73,-75.08 556.73,-81.08 556.73,-81.08 556.73,-94.16 556.73,-94.16 556.73,-100.16 550.73,-106.16 544.73,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">DI lifetimes</text>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">singleton 1, scoped per request, transient per call</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M398.93,-137.72C398.93,-130.96 398.93,-123.1 398.93,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="401.73,-116.16 398.93,-108.16 396.13,-116.16 401.73,-116.16"/>
+</g>
+<g id="node7" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M604.35,-37.08C604.35,-37.08 193.5,-37.08 193.5,-37.08 187.5,-37.08 181.5,-31.08 181.5,-25.08 181.5,-25.08 181.5,-12 181.5,-12 181.5,-6 187.5,0 193.5,0 193.5,0 604.35,0 604.35,0 610.35,0 616.35,-6 616.35,-12 616.35,-12 616.35,-25.08 616.35,-25.08 616.35,-31.08 610.35,-37.08 604.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">named boundary</text>
+<text xml:space="preserve" text-anchor="middle" x="398.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ASP.NET Core and Entity Framework Core live in backend frameworks</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M398.93,-68.64C398.93,-61.88 398.93,-54.02 398.93,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="401.73,-47.08 398.93,-39.08 396.13,-47.08 401.73,-47.08"/>
+</g>
+</g>
+</svg>
