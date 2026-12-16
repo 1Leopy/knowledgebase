@@ -56,17 +56,18 @@ Here is the fence again, now with what each activity must wait for (its **predec
 1. **Activity**: This is a piece of work that takes time, like "dig holes".
 2. **Event**: This is a single instant that marks the start or the end of an activity. It takes no time at all. "The holes are dug" is an event.
 3. **Predecessor**: This is an activity that must finish before another can start. A is the predecessor of B.
-4. **Path**: This is a chain of activities from the start of the project to its end, following the arrows.
-5. **Critical path**: This is the longest path. Its length is how long the whole project takes, as lesson 13 shows.
+4. **Successor**: This is an activity that follows once its predecessor finishes. B is a successor of A, and A has two successors, B and C.
+5. **Path**: This is a chain of activities from the start of the project to its end, following the arrows.
+6. **Critical path**: This is the longest path. Its length is how long the whole project takes, as lesson 13 shows.
 
 ## Drawing it as activity on node
 <!-- bite: dfd84229-35dc-4510-ba90-6b479d8c4228 -->
 
-In **activity on node** (AON), each activity is a box, and arrows show only "this must wait for that".
+In **activity on node** (AON), also known as the **precedence diagramming method** (PDM), each activity is a box, and arrows show only "this must wait for that".
 
 ![The fence and gate as an activity-on-node diagram: Start leads to A Dig holes 3, which leads to B Buy wood 2 and C Buy gate 1; B leads to D Erect fence 3; C leads to E Buy paint 1; D and E both lead to F Erect gate 1, then G Paint fence 2, H Paint gate 1 and End](images/ps-aon-fence.svg)
 
-To draw one: put a box for each activity, then draw an arrow into it from each of its predecessors. Activities with no predecessor hang off a Start box; activities nothing waits for lead to an End box. AON is also called the **precedence diagramming method** (PDM).
+To draw one: put a box for each activity, then draw an arrow into it from each of its predecessors. Activities with no predecessor hang off a Start box; activities nothing waits for lead to an End box.
 
 ## The full box on an activity-on-node diagram
 <!-- bite: 6d642d41-3dde-4558-968d-38e092476558 -->
@@ -78,7 +79,7 @@ A full activity-on-node box keeps the same seven fields in the same places, so i
 3. **Earliest finish (EF)**, top-right: the soonest it can end, its ES plus its duration.
 4. **Description**, the whole middle row: the activity's name or its WBS reference.
 5. **Latest start (LS)**, bottom-left: the latest it can begin without delaying the project.
-6. **Float**, bottom-middle: how long the activity can slip without delaying the project, its LS minus its ES.
+6. **Float**, also known as **slack**, bottom-middle: how long the activity can slip without delaying the project, its LS minus its ES.
 7. **Latest finish (LF)**, bottom-right: the latest it can end without delaying the project.
 
 On the fence, C Buy gate takes $1$ day. Its earliest start is $3$, so $EF = 3 + 1 = 4$. Its latest start is $6$ and its latest finish is $7$, giving float $6 - 3 = 3$ days, checked by $7 - 4 = 3$:
@@ -102,7 +103,7 @@ The orange boxes have float $0$: any delay to them delays the whole fence. C and
 ## Drawing it as activity on arrow
 <!-- bite: 5d67b754-6098-4cbe-890f-759cd29a1ed2 -->
 
-In **activity on arrow** (AOA), each activity is an arrow, and the circles are events. An activity's arrow leaves the event where it can start and enters the event where it ends. An activity is named by its pair of event numbers, so in this picture B is activity 2-3.
+In **activity on arrow** (AOA), also known as the **arrow diagramming method** (ADM), each activity is an arrow, and the circles are events. An activity's arrow leaves the event where it can start and enters the event where it ends. An activity is named by its pair of event numbers, so in this picture B is activity 2-3.
 
 ![The fence and gate as an activity-on-arrow diagram: event 1 to 2 is A 3; from event 2, B 2 goes to event 3 and C 1 goes to event 4; D 3 goes from 3 to 5 and E 1 from 4 to 5; then F 1 goes 5 to 6, G 2 goes 6 to 7 and H 1 goes 7 to 8](images/ps-aoa-fence.svg)
 

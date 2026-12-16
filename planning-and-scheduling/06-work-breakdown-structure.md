@@ -24,7 +24,9 @@ After this lesson you will be able to:
 
 You can't schedule what you haven't listed. Ask someone "how long will the fence take?" and they guess. Ask them "how long to dig the holes? to buy the wood? to paint?" and the answers get much better, because small jobs are easier to picture than big ones.
 
-That is the whole idea of a WBS. A major cause of project failure is wrong estimates of time and cost, and the WBS is the best tool to fix that. You keep splitting a big, complicated task into smaller tasks until you reach a level that can't sensibly be split any further. Those lowest-level pieces are the **activities** that go into the network diagrams of part 3.
+That is the problem a WBS solves. The hardest part of planning a project is knowing how long each job will take and what it will cost. Wrong estimates are a leading cause of failed projects, and missed cost targets bring stress and blame between the client, the manager and the team. The WBS is the most useful tool for getting those estimates right.
+
+It starts with the finished project at the top and splits it into major deliverables, then smaller deliverables, then work packages that a team can estimate, be given and be tracked against. You keep splitting a big, complicated task into smaller tasks until you reach a level that can't sensibly be split any further. Those lowest-level pieces are the **activities** that go into the network diagrams of part 3.
 
 ## Think of it like this
 <!-- bite: 0667629a-7176-43d7-b788-6bb5780032fb -->
@@ -89,9 +91,7 @@ Phase-based legs may repeat a short name across legs. The house example runs thr
 
 A box that says "Painting" can mean many things. Which colour? How many coats? Does it include the gate? The WBS dictionary answers that for every element.
 
-It describes each element's milestones, deliverables, activities and scope, and sometimes its dates, resources, cost and quality requirements. PMI's definition:
-
-A one-sentence version for an exam: the WBS dictionary is a document that provides detailed deliverable, activity and scheduling information about each component in the work breakdown structure.
+It describes each element's milestones, deliverables, activities and scope, and sometimes its dates, resources, cost and quality requirements. The Project Management Institute (PMI) defines it as a "document that provides detailed deliverable, activity, and scheduling information about each component in the work breakdown structure".
 
 For "G Paint fence" an entry might say: two coats of white exterior paint on all 40 metres; starts after the gate is up; two days; one painter; done when the owner signs off the finish.
 
@@ -102,6 +102,17 @@ For "G Paint fence" an entry might say: two coats of white exterior paint on all
 2. **Deliverable-oriented**: name the outcome handed over, not the day-to-day action of the moment. "Gate" names a thing that will exist; "fit the gate on Tuesday" names a diary entry. Parent boxes stay as outcomes, while the lowest boxes hold the activities that produce them.
 3. **Right depth**: most trees run to $3$–$5$ levels, deep enough to be clear and practical and no deeper. The fence stops at three rows of boxes — project, major parts, activities — because each bottom box already has one owner and can be timed and priced. Splitting past that point turns estimates into minute-by-minute clerical detail.
 4. **Work packages at the bottom**: the lowest elements are the work packages from Terms used in the WBS, each assigned to one owner, estimated and tracked as one unit.
+
+## How to build a WBS, step by step
+<!-- bite: da545884-2c15-4d71-8e49-31c7d1c44d71 -->
+
+Five steps take you from "build a fence" to a tree you can schedule:
+
+1. **Review the scope.** Gather the requirements, goals and key deliverables with the stakeholders. For the fence: 40 metres of painted fence with a gate.
+2. **Define the top-level branches.** Break the project into its major deliverables (or its phases). For the fence: Fence, Gate, Painting.
+3. **Decompose into work packages.** Split each branch until every piece is clear enough to estimate and give to one owner. Fence becomes A Dig holes, B Buy wood, D Erect fence.
+4. **Add WBS codes and dictionary details.** Number every element (1, 1.1, 1.1.1) and write down what each package includes. Painting is 1.3 and G Paint fence is 1.3.2: two coats, all 40 metres, one painter.
+5. **Move to scheduling and budgeting.** The bottom boxes become the activities of the network diagram, the Gantt chart and the cost estimate, starting in lesson 08.
 
 ## Why estimating at the bottom works
 <!-- bite: 38b8e350-e267-4149-b99a-fd467d370f11 -->
