@@ -1,0 +1,75 @@
+<svg role="img" width="476pt" height="150pt"
+ viewBox="0.00 0.00 476.00 150.00" xmlns="http://www.w3.org/2000/svg">
+<title>Assignment 2 arrow diagram with expected times: the critical path B, D, F, H through events 1, 3, 4, 6, 7 is orange, 18.5 weeks</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 132.4)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-132.4 458,-132.4 458,18 -18,18"/>
+<g id="node1" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="16.2" cy="-69.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="16.2" y="-64.17" font-family="Helvetica,Arial,sans-serif" font-size="12.00">1</text>
+</g>
+<g id="node2" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="118.1" cy="-98.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="118.1" y="-93.17" font-family="Helvetica,Arial,sans-serif" font-size="12.00">2</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M32.37,-73.6C47.94,-78.12 72.45,-85.24 91.11,-90.66"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="90.08,-94 100.66,-93.43 92.03,-87.28 90.08,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="67.15" y="-89.62" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> A 5.17 </text>
+</g>
+<g id="node3" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="118.1" cy="-41.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="118.1" y="-36.18" font-family="Helvetica,Arial,sans-serif" font-size="12.00">3</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#f59e0b" stroke-width="2.4" d="M30.39,-60.56C35.78,-57.4 42.19,-54.08 48.4,-51.95 61.04,-47.62 75.59,-45.02 88.04,-43.47"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.4" points="88.25,-46.97 97.83,-42.46 87.53,-40.01 88.25,-46.97"/>
+<text xml:space="preserve" text-anchor="middle" x="67.15" y="-52.75" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> B 8 </text>
+</g>
+<g id="node4" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="220" cy="-73.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="220" y="-68.17" font-family="Helvetica,Arial,sans-serif" font-size="12.00">4</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.27,-94.4C149.75,-90.53 174.07,-84.44 192.69,-79.78"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="193.37,-83.22 202.22,-77.4 191.67,-76.43 193.37,-83.22"/>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-90.91" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> C 4 </text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#f59e0b" stroke-width="2.4" d="M133.84,-45.92C148.97,-50.77 172.85,-58.42 191.49,-64.39"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.4" points="190.15,-67.63 200.74,-67.35 192.28,-60.97 190.15,-67.63"/>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-63.65" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> D 2 </text>
+</g>
+<g id="node5" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="220" cy="-16.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="220" y="-11.18" font-family="Helvetica,Arial,sans-serif" font-size="12.00">5</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M129.68,-29.04C135.21,-23.61 142.45,-17.81 150.3,-14.95 163.69,-10.07 179.53,-10.01 192.64,-11.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.86,-14.77 202.24,-12.65 192.81,-7.84 191.86,-14.77"/>
+<text xml:space="preserve" text-anchor="middle" x="169.05" y="-15.75" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> E 2.33 </text>
+</g>
+<g id="node6" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="321.15" cy="-44.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="321.15" y="-39.18" font-family="Helvetica,Arial,sans-serif" font-size="12.00">6</text>
+</g>
+<g id="edge6" class="edge">
+<path fill="none" stroke="#f59e0b" stroke-width="2.4" d="M236.06,-68.8C250.84,-64.47 273.74,-57.78 291.91,-52.46"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.4" points="292.85,-55.83 301.46,-49.67 290.88,-49.11 292.85,-55.83"/>
+<text xml:space="preserve" text-anchor="middle" x="270.57" y="-64.62" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> F 4.33 </text>
+</g>
+<g id="edge7" class="edge">
+<path fill="none" stroke="#1f2933" d="M236.76,-17.14C250.77,-18.33 271.67,-21.01 288.95,-26.95 291.57,-27.85 294.22,-28.96 296.82,-30.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="295.15,-33.26 305.62,-34.86 298.43,-27.08 295.15,-33.26"/>
+<text xml:space="preserve" text-anchor="middle" x="270.57" y="-27.75" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> G 2 </text>
+</g>
+<g id="node7" class="node">
+<ellipse fill="#ffffff" stroke="#1f2933" stroke-width="1.2" cx="423.8" cy="-44.2" rx="16.2" ry="16.2"/>
+<text xml:space="preserve" text-anchor="middle" x="423.8" y="-39.18" font-family="Helvetica,Arial,sans-serif" font-size="12.00">7</text>
+</g>
+<g id="edge8" class="edge">
+<path fill="none" stroke="#f59e0b" stroke-width="2.4" d="M337.88,-44.2C352.8,-44.2 375.58,-44.2 393.79,-44.2"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" stroke-width="2.4" points="393.55,-47.7 403.55,-44.2 393.55,-40.7 393.55,-47.7"/>
+<text xml:space="preserve" text-anchor="middle" x="372.47" y="-45" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151"> H 4.17 </text>
+</g>
+</g>
+</svg>

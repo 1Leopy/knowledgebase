@@ -622,8 +622,68 @@ def fence_exam_boxes():
     print('fence exam boxes drawn')
 
 
+def class_exercises():
+    """Class exercises and assignments worked inside the lessons (note 2): every answer asserted, then drawn."""
+    # Class Exercise 1 (lessons 08 and 09): logic only, no durations
+    ex1 = {'A': (1, []), 'B': (1, []), 'C': (1, ['A']), 'D': (1, ['B']), 'E': (1, ['D']), 'F': (1, ['C']),
+           'G': (1, ['E', 'F'])}
+    aon(ex1, 'ps-cx1-aon.svg', 'Class Exercise 1 as activity on node: Start leads to A and B; A to C to F; '
+        'B to D to E; E and F both lead to G, then End', labels={a: a for a in ex1})
+    aoa_graph({(1, 2): 'A', (1, 3): 'B', (2, 4): 'C', (3, 5): 'D', (5, 6): 'E', (4, 6): 'F', (6, 7): 'G'},
+              'ps-cx1-aoa.svg', 'Class Exercise 1 as activity on arrow: A 1-2, B 1-3, C 2-4, D 3-5, E 5-6, '
+              'F 4-6 and G 6-7; event 6 is where E and F meet before G')
+    # Class Exercise 3 (lesson 14)
+    ex3 = {'A': (2, []), 'B': (2, ['A']), 'C': (4, ['A']), 'D': (1, ['B']), 'E': (3, ['C', 'D']),
+           'F': (2, ['C', 'D']), 'G': (4, ['E']), 'H': (5, ['F', 'G'])}
+    r, T = cpm(ex3)
+    assert T == 18 and critical(r) == ['A', 'C', 'E', 'G', 'H']
+    assert {a: (r[a]['ES'], r[a]['EF']) for a in ex3} == {'A': (0, 2), 'B': (2, 4), 'C': (2, 6), 'D': (4, 5),
+            'E': (6, 9), 'F': (6, 8), 'G': (9, 13), 'H': (13, 18)}
+    assert sorted(paths(ex3)) == [('A-B-D-E-G-H', 17), ('A-B-D-F-H', 12), ('A-C-E-G-H', 18), ('A-C-F-H', 13)]
+    aon(ex3, 'ps-cx3.svg', 'Class Exercise 3 with earliest start and finish on each box; the critical path '
+        'A, C, E, G, H of 18 days is orange', crit=critical(r),
+        labels={a: f'{a} ({d})\\nES {r[a]["ES"]}  EF {r[a]["EF"]}' for a, (d, _) in ex3.items()})
+    # Class Exercise 4 (lesson 18)
+    ex4 = {'A': (2, []), 'B': (3, []), 'C': (4, ['A', 'B']), 'D': (5, ['C']), 'E': (2, ['D']), 'F': (3, ['D']),
+           'G': (4, ['E']), 'H': (2, ['F']), 'I': (2, ['G', 'H'])}
+    r, T = cpm(ex4)
+    assert T == 20 and critical(r) == ['B', 'C', 'D', 'E', 'G', 'I']
+    assert {a: r[a]['TF'] for a in ex4} == {'A': 1, 'B': 0, 'C': 0, 'D': 0, 'E': 0, 'F': 1, 'G': 0, 'H': 1, 'I': 0}
+    aon(ex4, 'ps-cx4.svg', 'Class Exercise 4 with all four times and float on each box; the critical path '
+        'B, C, D, E, G, I of 20 days is orange', crit=critical(r),
+        labels={a: f'{a} ({d})\\nES {r[a]["ES"]}  EF {r[a]["EF"]}\\nLS {r[a]["LS"]}  LF {r[a]["LF"]}\\nfloat {r[a]["TF"]}'
+                for a, (d, _) in ex4.items()})
+    # Class Exercise 5 = Assignment 1 Q1 (lesson 17)
+    arrows = {(0, 1): 4, (0, 2): 1, (0, 3): 2, (1, 2): 0, (1, 4): 3, (2, 4): 3, (2, 5): 2, (3, 6): 4, (4, 5): 1,
+              (4, 6): 12, (5, 6): 3}
+    early, late, acts, T = aoa(arrows)
+    assert T == 19
+    assert early == {0: 0, 1: 4, 2: 4, 3: 2, 4: 7, 5: 8, 6: 19} and late == {0: 0, 1: 4, 2: 4, 3: 15, 4: 7, 5: 16, 6: 19}
+    crit5 = [ij for ij, v in acts.items() if v['TF'] == 0]
+    assert crit5 == [(0, 1), (1, 2), (1, 4), (2, 4), (4, 6)]
+    aoa_graph({ij: f'{d}' for ij, d in arrows.items()}, 'ps-cx5.svg',
+              'Class Exercise 5 arrow network with each event labelled earliest and latest time; the 19-day '
+              'critical arrows 0-1, 1-4, 1-2 (dummy), 2-4 and 4-6 are orange', dummies=[(1, 2)], crit=crit5,
+              event_labels={e: f'{e}\\n{early[e]} | {late[e]}' for e in early})
+    # Assignment 2 (lesson 21): columns given as a, b, m
+    a2 = {'A': (4, 5, 7, []), 'B': (6, 8, 10, []), 'C': (4, 4, 4, ['A']), 'D': (1, 2, 3, ['B']),
+          'E': (2, 2, 4, ['B']), 'F': (3, 4, 7, ['C', 'D']), 'G': (2, 2, 2, ['E']), 'H': (3, 4, 6, ['F', 'G'])}
+    acts2 = {k: (te(a, m, b), pre) for k, (a, m, b, pre) in a2.items()}
+    r, T = cpm(acts2)
+    assert close(T, 18.5) and critical(r) == ['B', 'D', 'F', 'H']
+    assert sorted(round(l, 2) for _, l in paths(acts2)) == [16.5, 17.67, 18.5]
+    V = sum(var(a2[k][0], a2[k][2]) for k in 'BDFH')
+    assert close(V, 1.25) and close(round(phi((20 - 18.5) / math.sqrt(V)), 3), 0.910)
+    aoa_graph({(1, 2): 'A 5.17', (1, 3): 'B 8', (2, 4): 'C 4', (3, 4): 'D 2', (3, 5): 'E 2.33', (4, 6): 'F 4.33',
+               (5, 6): 'G 2', (6, 7): 'H 4.17'}, 'ps-ax2.svg',
+              'Assignment 2 arrow diagram with expected times: the critical path B, D, F, H through events '
+              '1, 3, 4, 6, 7 is orange, 18.5 weeks', crit=[(1, 3), (3, 4), (4, 6), (6, 7)])
+    print('class exercises check out and are drawn')
+
+
 if __name__ == '__main__':
     fence_exam_boxes()
+    class_exercises()
     check_lessons()
     level_of_activity()
     wbs_fence()

@@ -168,6 +168,21 @@ The project takes $\mathbf{14}$ **days**. C finished on day $3$ and waited three
 
 M starts on day $\mathbf{9}$ and finishes on day $9 + 2 = \mathbf{11}$. Summing the finishes ($4 + 9 + 7 = 20$) would be the classic error: predecessors run in parallel, so only the last one to finish holds M up.
 
+## Lesson exercise: an eight-activity project
+<!-- bite: 5170d1df-af60-43ac-8f7e-1a46d78542fd -->
+
+Draw the network, run the forward pass, and find the critical path and the project duration in days. A takes $2$ with no predecessor. B $2$ after A. C $4$ after A. D $1$ after B. E $3$ after C and D. F $2$ after C and D. G $4$ after E. H $5$ after F and G.
+
+<details><summary>Check</summary>
+
+Forward pass: A $0$–$2$; B $2$–$4$; C $2$–$6$; D $4$–$5$; E starts at $\max(6, 5) = 6$, ends $9$; F $6$–$8$; G $9$–$13$; H starts at $\max(8, 13) = 13$, ends $\mathbf{18}$.
+
+Paths: A-C-E-G-H $= 2 + 4 + 3 + 4 + 5 = \mathbf{18}$; A-B-D-E-G-H $= 17$; A-C-F-H $= 13$; A-B-D-F-H $= 12$. The critical path is **A-C-E-G-H, 18 days**.
+
+![Class Exercise 3 with earliest start and finish on each box; the critical path A, C, E, G, H of 18 days is orange](images/ps-cx3.svg)
+
+</details>
+
 ## Common pitfalls
 <!-- bite: 085e7754-0493-4632-86a6-bbc526625f3b -->
 
@@ -291,4 +306,4 @@ You can run a forward pass and read off the project time. **Next:** [[planning-a
 
 **Where it sits:** lesson 14 of 43, in part 4 (the critical path method). Part 1 of 5 on CPM.
 
-**Source:** the author's own SSG 513 study notes, section 4 (Class Exercise 2). The diagram comes from `scripts/diagrams/planning_scheduling.py`, which also checks the times. Brought to standard on 2026-12-13: an everyday picture, a terms list, a Seeing bite beside the earliest-times formula, the fence pass as worked example 1 with a full table, two further asserted examples (one pictured), pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.
+**Source:** the author's own SSG 513 study notes, section 4 (Class Exercise 2). The diagram comes from `scripts/diagrams/planning_scheduling.py`, which also checks the times. Brought to standard on 2026-12-13: an everyday picture, a terms list, a Seeing bite beside the earliest-times formula, the fence pass as worked example 1 with a full table, two further asserted examples (one pictured), pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged. The lesson exercise is Class Exercise 3, asserted by `class_exercises()`.

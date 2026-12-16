@@ -175,6 +175,33 @@ The project takes $\mathbf{16}$ **weeks** along **B-D-E-F**. Checks: the longest
 
 Every activity comes out with zero float — P and Q feed S's start at day $7$ exactly as R does — so **both** paths are critical and the project takes $9$ days. A delay to P, Q *or* R now delays the finish: a tie doubles the watch-list, it does not halve it.
 
+## Lesson exercise: a nine-activity project, full layout
+<!-- bite: c73f6a2b-c72b-4c0c-9d29-dbdb04a230b8 -->
+
+Give the full answer: paths, one table of times and float, the critical path and the duration in days. A takes $2$ and B $3$, with no predecessors. C $4$ after A and B. D $5$ after C. E $2$ and F $3$ after D. G $4$ after E. H $2$ after F. I $2$ after G and H.
+
+<details><summary>Check</summary>
+
+Paths: B-C-D-E-G-I $= \mathbf{20}$; A-C-D-E-G-I $= 19$; B-C-D-F-H-I $= 19$; A-C-D-F-H-I $= 18$.
+
+| Activity | t | ES | EF | LS | LF | Float |
+|---|---|---|---|---|---|---|
+| A | 2 | 0 | 2 | 1 | 3 | 1 |
+| B | 3 | 0 | 3 | 0 | 3 | 0 |
+| C | 4 | 3 | 7 | 3 | 7 | 0 |
+| D | 5 | 7 | 12 | 7 | 12 | 0 |
+| E | 2 | 12 | 14 | 12 | 14 | 0 |
+| F | 3 | 12 | 15 | 13 | 16 | 1 |
+| G | 4 | 14 | 18 | 14 | 18 | 0 |
+| H | 2 | 15 | 17 | 16 | 18 | 1 |
+| I | 2 | 18 | 20 | 18 | 20 | 0 |
+
+The critical path is **B-C-D-E-G-I, 20 days**. C starts at $\max(2, 3) = 3$, so B, not A, is critical.
+
+![Class Exercise 4 with all four times and float on each box; the critical path B, C, D, E, G, I of 20 days is orange](images/ps-cx4.svg)
+
+</details>
+
 ## Common pitfalls
 <!-- bite: a341078b-6e47-4771-8ef7-0240f682fbdb -->
 
@@ -280,4 +307,4 @@ You can solve and check a full network question. **Next:** [[planning-and-schedu
 
 **Where it sits:** lesson 18 of 43, in part 4 (the critical path method). Part 5 of 5 on CPM.
 
-**Source:** the author's own SSG 513 study notes, section 9.2. The diagram comes from `scripts/diagrams/planning_scheduling.py`, which also checks the table. Brought to standard on 2026-12-13: an everyday picture, a terms list, the software network labelled as worked example 1, two further asserted examples (one fully laid out with its own diagram), pitfalls extended from three to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.
+**Source:** the author's own SSG 513 study notes, section 9.2. The diagram comes from `scripts/diagrams/planning_scheduling.py`, which also checks the table. Brought to standard on 2026-12-13: an everyday picture, a terms list, the software network labelled as worked example 1, two further asserted examples (one fully laid out with its own diagram), pitfalls extended from three to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged. The lesson exercise is Class Exercise 4, asserted by `class_exercises()`.

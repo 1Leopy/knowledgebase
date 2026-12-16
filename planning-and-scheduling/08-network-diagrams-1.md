@@ -144,6 +144,19 @@ The longest path is $\mathbf{12}$ **days**. That longest path is the critical pa
 
 The longest path is $\mathbf{9}$ **days**, through R. T has two arrows in — one from Q and one from R — because T waits for both, and only for its immediate predecessors.
 
+## Lesson exercise: draw seven activities in boxes
+<!-- bite: d68a0a04-80c2-45b6-9979-2a4d3df4fd6e -->
+
+Draw this project as an activity-on-node diagram before you open the answer. A and B have no predecessor. C comes after A, D after B, E after D, F after C, and G after both E and F.
+
+<details><summary>Check</summary>
+
+A and B both hang off Start. Two chains run side by side, A-C-F and B-D-E, and they meet at G, which has two arrows in. G leads to End.
+
+![Class Exercise 1 as activity on node: Start leads to A and B; A to C to F; B to D to E; E and F both lead to G, then End](images/ps-cx1-aon.svg)
+
+</details>
+
 ## Check your understanding
 <!-- bite: 43abb303-0622-4e86-8313-6e860fa8d067 -->
 
@@ -238,4 +251,4 @@ You can define the terms, draw a project as boxes, read a full box and find the 
 
 **Where it sits:** lesson 8 of 43, in part 3 (network diagrams). Part 1 of 3 on network diagrams.
 
-**Source:** the author's own SSG 513 study notes, section 3, and Class Exercise 2. The diagrams come from `scripts/diagrams/planning_scheduling.py`. Brought to standard on 2026-12-13: an everyday picture, three path-length worked examples (the fence in boxes and in arrows, and a small two-rival project) with every sum asserted in the diagram script, pitfalls extended from three to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged. Split on 2026-12-16: activity on arrow and the comparison of the two methods moved to Network Diagrams 2.
+**Source:** the author's own SSG 513 study notes, section 3, and Class Exercise 2. The diagrams come from `scripts/diagrams/planning_scheduling.py`. Brought to standard on 2026-12-13: an everyday picture, three path-length worked examples (the fence in boxes and in arrows, and a small two-rival project) with every sum asserted in the diagram script, pitfalls extended from three to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged. Split on 2026-12-16: activity on arrow and the comparison of the two methods moved to Network Diagrams 2. The lesson exercise is Class Exercise 1 (AON half); its picture is checked by `class_exercises()` in the same script.

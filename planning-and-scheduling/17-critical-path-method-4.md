@@ -69,6 +69,23 @@ The project takes $\mathbf{8}$ **days** along $1$-$3$-$4$. Notice the dummy $2$-
 
 Every event is critical — both routes $1$-$2$-$4$ and $1$-$3$-$4$ take $10$ days — yet arrow $1$-$4$ joins critical events $1$ and $4$ with float $LF - EF = 10 - 0 - 3 = \mathbf{7}$ **days**, because $0 + 3$ falls seven days short of event $4$'s latest time. Always compute the arrow's own float before calling it critical.
 
+## Lesson exercise: an arrow network with a dummy
+<!-- bite: 9294c9ff-c816-44bb-89aa-102f265aa343 -->
+
+Draw the arrow diagram, find every event's earliest and latest time, and give the critical path and duration. Durations in days: 0-1 $= 4$, 0-2 $= 1$, 0-3 $= 2$, 1-2 $= 0$ (a dummy), 1-4 $= 3$, 2-4 $= 3$, 2-5 $= 2$, 3-6 $= 4$, 4-5 $= 1$, 4-6 $= 12$, 5-6 $= 3$.
+
+<details><summary>Check</summary>
+
+Forward (largest arrival): event 0 $= 0$, 1 $= 4$, 2 $= \max(1, 4 + 0) = 4$, 3 $= 2$, 4 $= \max(4 + 3, 4 + 3) = 7$, 5 $= \max(4 + 2, 7 + 1) = 8$, 6 $= \max(2 + 4, 7 + 12, 8 + 3) = \mathbf{19}$.
+
+Backward (smallest requirement): event 6 $= 19$, 5 $= 16$, 4 $= \min(16 - 1, 19 - 12) = 7$, 3 $= 15$, 2 $= \min(7 - 3, 16 - 2) = 4$, 1 $= \min(7 - 3, 4 - 0) = 4$, 0 $= 0$.
+
+Two paths tie at **19 days**: 0-1-4-6 $= 4 + 3 + 12$ and 0-1-2-4-6 $= 4 + 0 + 3 + 12$. The dummy 1-2 is critical, with float $0$.
+
+![Class Exercise 5 arrow network with each event labelled earliest and latest time; the 19-day critical arrows 0-1, 1-4, 1-2 (dummy), 2-4 and 4-6 are orange](images/ps-cx5.svg)
+
+</details>
+
 ## Common pitfalls
 <!-- bite: 76329b8a-63d5-4a51-998b-17c5328bca0e -->
 
@@ -142,4 +159,4 @@ You can time a small arrow network through a dummy and test whether an arrow bet
 
 **Where it sits:** lesson 17 of 43, in part 4 (the critical path method). Part 4 of 5 on CPM.
 
-**Source:** the author's own SSG 513 study notes, section 4. The diagrams come from `scripts/diagrams/planning_scheduling.py`, which also checks every event time. Split from Critical Path Method 3 on 2026-12-16; its sections keep their bite ids and its quiz questions keep their ids.
+**Source:** the author's own SSG 513 study notes, section 4. The diagrams come from `scripts/diagrams/planning_scheduling.py`, which also checks every event time. Split from Critical Path Method 3 on 2026-12-16; its sections keep their bite ids and its quiz questions keep their ids. The lesson exercise is Class Exercise 5 (also Assignment 1 Q1), asserted by `class_exercises()`.

@@ -17,6 +17,36 @@ After this lesson you will be able to:
 2. find the probability that all paths finish by a date;
 3. find the time that gives a stated level of confidence.
 
+## Lesson exercise: lesson 20's method on a computer installation
+<!-- bite: 8d0ade93-b342-4699-91e3-ca2b98abcb5d -->
+
+Warm up with lesson 20's method before the new idea. A computer system's installation, times in weeks, with the columns given as **a, b, m** (watch the order):
+
+| Activity | After | a | b | m |
+|---|---|---|---|---|
+| A Prepare facilities | none | 4 | 7 | 5 |
+| B Train programmers | none | 6 | 10 | 8 |
+| C Install hardware | A | 4 | 4 | 4 |
+| D Prepare test data | B | 1 | 3 | 2 |
+| E Prepare files | B | 2 | 4 | 2 |
+| F Test and debug | C, D | 3 | 7 | 4 |
+| G Train clerical staff | E | 2 | 2 | 2 |
+| H Implement system | F, G | 3 | 6 | 4 |
+
+Draw the arrow diagram, find the expected completion time, and the chance of finishing within $20$ weeks.
+
+<details><summary>Check</summary>
+
+$t_e$: A $5.17$, B $8$, C $4$, D $2$, E $2.33$, F $4.33$, G $2$, H $4.17$. Paths: B-D-F-H $= \mathbf{18.5}$; A-C-F-H $= 17.67$; B-E-G-H $= 16.5$. Expected completion: **18.5 weeks**.
+
+$V_p = V_B + V_D + V_F + V_H = 0.444 + 0.111 + 0.444 + 0.25 = 1.25$, so $\sigma = 1.118$. $Z = \frac{20 - 18.5}{1.118} = 1.34$, giving **0.910, about 91%**.
+
+![Assignment 2 arrow diagram with expected times: the critical path B, D, F, H through events 1, 3, 4, 6, 7 is orange, 18.5 weeks](images/ps-ax2.svg)
+
+Notice A-C-F-H at $17.67$ is less than a week behind. This lesson shows why a near-critical path like that lowers the true chance.
+
+</details>
+
 ## What goes wrong with "critical path only"
 <!-- bite: 65209a84-c37c-423b-be80-10233b0f6fc2 -->
 
@@ -260,4 +290,4 @@ You can find the all-paths probability and the deadline for a stated confidence.
 
 **Where it sits:** lesson 21 of 43, in part 5 (PERT). Part 3 of 4 on PERT.
 
-**Source:** the author's own SSG 513 study notes, sections 5 and 9.3. The e-library paths were recomputed in `scripts/diagrams/planning_scheduling.py`. The column labels on that paper read a, b, C; they are read here by size as optimistic, most likely and pessimistic. Brought to standard on 2026-12-13: an everyday picture, a terms list, the e-library question labelled as worked example 1, a pictured two-path example (its curve also sits beside the deadline formula), a fresh confidence-deadline example, pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.
+**Source:** the author's own SSG 513 study notes, sections 5 and 9.3. The e-library paths were recomputed in `scripts/diagrams/planning_scheduling.py`. The column labels on that paper read a, b, C; they are read here by size as optimistic, most likely and pessimistic. Brought to standard on 2026-12-13: an everyday picture, a terms list, the e-library question labelled as worked example 1, a pictured two-path example (its curve also sits beside the deadline formula), a fresh confidence-deadline example, pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged. The opening lesson exercise is Assignment 2, asserted by `class_exercises()`.

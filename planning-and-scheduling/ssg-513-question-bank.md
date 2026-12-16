@@ -256,12 +256,15 @@ Expected times P 3.67, Q 3.00, R 9.83, S 6.17, T 2.00, U 15.83, V 2.00, W 7.67; 
 
 ## Class exercises and assignments
 
+Each one is worked in full inside the lesson that teaches its method, as a lesson exercise.
+
+- **Class Exercise 1 (draw AOA and AON):** → [[planning-and-scheduling/08-network-diagrams-1|08]] (boxes) and [[planning-and-scheduling/09-network-diagrams-2|09]] (arrows).
 - **Class Exercise 2 (fence and gate):** → [[planning-and-scheduling/15-critical-path-method-2|15]]. <details><summary>Check</summary>12 days, A-B-D-F-G-H.</details>
-- **Class Exercise 3:** <details><summary>Check</summary>18 days, A-C-E-G-H.</details>
-- **Class Exercise 4:** <details><summary>Check</summary>20 days, B-C-D-E-G-I.</details>
-- **Assignment 1 Q1 (arrow diagram, events 0 to 6):** → [[planning-and-scheduling/10-network-diagrams-3|10]]. <details><summary>Check</summary>19 days; 0-1-4-6 and 0-1-2-4-6 are both critical, through the dummy 1-2.</details>
-- **Assignment 1 Q2:** the Laralek network (2019/20 Question 3b).
-- **Assignment 2 (computer installation, columns a, b, m):** → [[planning-and-scheduling/19-pert-1|19]] and [[planning-and-scheduling/20-pert-2|20]]. <details><summary>Check</summary>Expected times A 5.17, B 8.00, C 4.00, D 2.00, E 2.33, F 4.33, G 2.00, H 4.17. Critical path B-D-F-H, $T_e = 18.5$ weeks, $V_p = 1.25$, $P(20 \text{ weeks}) \approx 0.91$.</details>
+- **Class Exercise 3:** → [[planning-and-scheduling/14-critical-path-method-1|14]]. <details><summary>Check</summary>18 days, A-C-E-G-H.</details>
+- **Class Exercise 4:** → [[planning-and-scheduling/18-critical-path-method-5|18]]. <details><summary>Check</summary>20 days, B-C-D-E-G-I.</details>
+- **Assignment 1 Q1 (also Class Exercise 5; arrow diagram, events 0 to 6):** → [[planning-and-scheduling/17-critical-path-method-4|17]], and [[planning-and-scheduling/10-network-diagrams-3|10]] for the dummy. <details><summary>Check</summary>19 days; 0-1-4-6 and 0-1-2-4-6 are both critical, through the dummy 1-2.</details>
+- **Assignment 1 Q2:** the Laralek network (2019/20 Question 3b) → [[planning-and-scheduling/18-critical-path-method-5|18]].
+- **Assignment 2 (computer installation, columns a, b, m):** → [[planning-and-scheduling/21-pert-3|21]] (worked in full), using [[planning-and-scheduling/20-pert-2|20]]'s method. <details><summary>Check</summary>Expected times A 5.17, B 8.00, C 4.00, D 2.00, E 2.33, F 4.33, G 2.00, H 4.17. Critical path B-D-F-H, $T_e = 18.5$ weeks, $V_p = 1.25$, $P(20 \text{ weeks}) \approx 0.91$.</details>
 
 ---
 

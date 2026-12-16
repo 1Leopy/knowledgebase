@@ -73,6 +73,19 @@ The fence happened to need no dummies. Many networks do, and they confuse people
 
 Summing along the arrows gives the same two paths in event language: $1\!-\!2\!-\!3\!-\!5\!-\!6\!-\!7\!-\!8$ is $3 + 2 + 3 + 1 + 2 + 1 = \mathbf{12}$ days, and $1\!-\!2\!-\!4\!-\!5\!-\!6\!-\!7\!-\!8$ is $9$ days. Boxes or arrows, the waiting logic — and so the longest chain — is identical. Event 5 is the merge where F's start waits for both D and E.
 
+## Lesson exercise: the same seven activities in arrows
+<!-- bite: b50ff371-8261-4c1b-bb20-097df6aebea9 -->
+
+Draw the same project as an activity-on-arrow diagram and name each activity by its event pair. A and B have no predecessor. C comes after A, D after B, E after D, F after C, and G after both E and F.
+
+<details><summary>Check</summary>
+
+A and B both leave event 1. Number left to right so every arrow goes from a smaller to a larger number: A 1-2, B 1-3, C 2-4, D 3-5, F 4-6, E 5-6, G 6-7. Event 6 means "E and F are both finished", which is exactly when G can start. No dummy is needed, because no two activities share both a start and an end event.
+
+![Class Exercise 1 as activity on arrow: A 1-2, B 1-3, C 2-4, D 3-5, E 5-6, F 4-6 and G 6-7; event 6 is where E and F meet before G](images/ps-cx1-aoa.svg)
+
+</details>
+
 ## Common pitfalls
 <!-- bite: 4fce144a-0b11-4e64-986b-ca9f0f0b55f5 -->
 
@@ -155,4 +168,4 @@ You can draw a project as arrows, name each activity by its events, and say how 
 
 **Where it sits:** lesson 9 of 43, in part 3 (network diagrams). Part 2 of 3 on network diagrams.
 
-**Source:** the author's own SSG 513 study notes, section 3, and Class Exercise 2. The diagrams come from `scripts/diagrams/planning_scheduling.py`. Split from Network Diagrams 1 on 2026-12-16; its sections keep their bite ids and its quiz questions keep their ids, with one new path-length question added.
+**Source:** the author's own SSG 513 study notes, section 3, and Class Exercise 2. The diagrams come from `scripts/diagrams/planning_scheduling.py`. Split from Network Diagrams 1 on 2026-12-16; its sections keep their bite ids and its quiz questions keep their ids, with one new path-length question added. The lesson exercise is Class Exercise 1 (AOA half); its picture is checked by `class_exercises()` in the same script.
