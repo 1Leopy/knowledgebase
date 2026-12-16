@@ -6,7 +6,7 @@
 
 **Google's client-application language, and in practice: the language you learn to use [[mobile/frameworks/flutter/index|Flutter]].**
 
-**6 notes, ~26,600 words** (plus the 00 introduction), built Aug 2026 alongside [[mobile/index|the mobile track]]. **The whole subject revised to the teaching standard Dec 2026** (batches 1–2: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no dart/flutter exists on the recording machine, so programmes are labelled written-not-run and counted claims asserted in the diagram script — the C#/Kotlin/Swift modelled discipline, with async/isolate scheduling modelled as explicit state traces). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread. `[reference]`.
+**10 notes, ~39,600 words** (00–09 counted by `wc -w` over the lesson files), built Aug 2026 alongside [[mobile/index|the mobile track]]. **The whole subject revised to the teaching standard Dec 2026** (batches 1–2: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no dart/flutter exists on the recording machine, so programmes are labelled written-not-run and counted claims asserted in the diagram script — the C#/Kotlin/Swift modelled discipline, with async/isolate scheduling modelled as explicit state traces). The beast-tier phase followed the same discipline: capstones 07–09 assemble logwatch-dart independently over a stated fixture, and the interview bank rehearses the same counts as spoken answers. `[reference]`.
 
 > **The one idea:** Dart is a deliberately unsurprising language whose one clever decision is **shipping both a JIT and an AOT compiler from the same source** — JIT in development buys Flutter sub-second *stateful* hot reload, AOT in release buys native performance. That single trick is what justifies the language's existence.
 
@@ -27,6 +27,11 @@ Written for the [[mobile/index|mobile track]], because Flutter is one of the fou
 4. [[languages/10-dart/04-async-and-isolates|async-and-isolates]] — **[Intermediate → Advanced]** — a single-threaded event loop, so **no locks and no data races** — and isolates for when CPU work would freeze the UI
 5. [[languages/10-dart/05-testing-and-errors|testing-and-errors]] — **[Intermediate]** — **Dart's exception model gives you no compiler help**, so sealed result types earn their place. Plus the three tiers of Flutter testing
 6. [[languages/10-dart/06-tooling-and-codegen|tooling-and-codegen]] — **[Intermediate]** — `build_runner`, `freezed`, and **Dart's most-felt weakness: no macros, so everything needs a build step**
+7. [[languages/10-dart/07-capstone-1-logwatch-dart-parse-and-aggregate|07 — Capstone 1: Logwatch-Dart — Parsing and Aggregating]] — **[Advanced]** — **the independent assembly begins**: CLF records parsed or refused as null, $7$ valid of $8$, $2650$ bytes aggregated in one pass
+8. [[languages/10-dart/08-capstone-2-logwatch-dart-fetch-and-report|08 — Capstone 2: Logwatch-Dart — Fetching and Reporting]] — **[Advanced]** — stub-fed `Future.wait` units traced modelled, the isolate copy boundary at $2650$, and the atomic temp-and-rename report
+9. [[languages/10-dart/09-capstone-3-logwatch-dart-testing-and-pricing|09 — Capstone 3: Logwatch-Dart — Testing and Pricing]] — **[Advanced]** — the test-group spec with modelled verdicts, freshness over $3$ setups, and concatenation against `StringBuffer` priced as modelled-not-measured
+
+- [[languages/10-dart/interview/index|Interview Prep]] — the Dart interview bank: sound null safety as type states, async units and the isolate boundary, testing/tooling/codegen honesty, each question revising back to its lesson
 
 ## If you only take three things
 

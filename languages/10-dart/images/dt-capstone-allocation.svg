@@ -1,0 +1,39 @@
+<svg role="img" width="822pt" height="142pt"
+ viewBox="0.00 0.00 822.00 142.00" xmlns="http://www.w3.org/2000/svg">
+<title>Modelled allocation pairs for lesson 09 titled modelled not measured: building the five ranked report lines by string concatenation models 5 intermediate strings reaching 55 characters while a StringBuffer shape models 1 buffer with 5 writes and 1 toString reaching the same 55 characters, test freshness models 3 setups reaching one api call each, and buffer growth copies are named as omitted from every count.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 124.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-124.16 803.73,-124.16 803.73,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M296.1,-106.16C296.1,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 296.1,-69.08 296.1,-69.08 302.1,-69.08 308.1,-75.08 308.1,-81.08 308.1,-81.08 308.1,-94.16 308.1,-94.16 308.1,-100.16 302.1,-106.16 296.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="154.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">string concatenation, modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="154.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">5 intermediate strings, lengths 11, 22, 34, 46, 55</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M582.73,-37.08C582.73,-37.08 329.38,-37.08 329.38,-37.08 323.38,-37.08 317.38,-31.08 317.38,-25.08 317.38,-25.08 317.38,-12 317.38,-12 317.38,-6 323.38,0 329.38,0 329.38,0 582.73,0 582.73,0 588.73,0 594.73,-6 594.73,-12 594.73,-12 594.73,-25.08 594.73,-25.08 594.73,-31.08 588.73,-37.08 582.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="456.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">named omission</text>
+<text xml:space="preserve" text-anchor="middle" x="456.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">buffer growth copies not counted anywhere</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M235.78,-68.47C275.73,-59.59 323.94,-48.88 365.06,-39.75"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="365.58,-42.5 372.78,-38.04 364.36,-37.04 365.58,-42.5"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M566.98,-106.16C566.98,-106.16 345.12,-106.16 345.12,-106.16 339.12,-106.16 333.12,-100.16 333.12,-94.16 333.12,-94.16 333.12,-81.08 333.12,-81.08 333.12,-75.08 339.12,-69.08 345.12,-69.08 345.12,-69.08 566.98,-69.08 566.98,-69.08 572.98,-69.08 578.98,-75.08 578.98,-81.08 578.98,-81.08 578.98,-94.16 578.98,-94.16 578.98,-100.16 572.98,-106.16 566.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="456.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">StringBuffer shape, modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="456.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 buffer, 5 writes, 1 toString, length 55</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M456.05,-68.64C456.05,-61.88 456.05,-54.02 456.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="458.85,-47.08 456.05,-39.08 453.25,-47.08 458.85,-47.08"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M773.72,-106.16C773.72,-106.16 616.38,-106.16 616.38,-106.16 610.38,-106.16 604.38,-100.16 604.38,-94.16 604.38,-94.16 604.38,-81.08 604.38,-81.08 604.38,-75.08 610.38,-69.08 616.38,-69.08 616.38,-69.08 773.72,-69.08 773.72,-69.08 779.72,-69.08 785.72,-75.08 785.72,-81.08 785.72,-81.08 785.72,-94.16 785.72,-94.16 785.72,-100.16 779.72,-106.16 773.72,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="695.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">test freshness, modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="695.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 setups, api counts 1, 1, 1</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M630.37,-68.47C599.29,-59.74 561.88,-49.24 529.71,-40.21"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="530.69,-37.58 522.24,-38.12 529.18,-42.97 530.69,-37.58"/>
+</g>
+</g>
+</svg>

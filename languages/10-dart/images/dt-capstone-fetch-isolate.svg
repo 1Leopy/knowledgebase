@@ -1,0 +1,57 @@
+<svg role="img" width="669pt" height="280pt"
+ viewBox="0.00 0.00 669.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>Modelled async fetch and isolate flow for lesson 08: three stub fed names take modelled units 3 and 2 and 4, sequential awaits sum to 9 modelled units while Future wait takes the maximum 4 units, the atomic report renames one temp file over the destination, and the isolate boundary passes exactly 2 copied messages with 0 shared references and a modelled sum of 2650, with spawn costs labelled reference and no timing claimed.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 651.48,-262.32 651.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M354.98,-244.32C354.98,-244.32 73.12,-244.32 73.12,-244.32 67.12,-244.32 61.12,-238.32 61.12,-232.32 61.12,-232.32 61.12,-219.24 61.12,-219.24 61.12,-213.24 67.12,-207.24 73.12,-207.24 73.12,-207.24 354.98,-207.24 354.98,-207.24 360.98,-207.24 366.98,-213.24 366.98,-219.24 366.98,-219.24 366.98,-232.32 366.98,-232.32 366.98,-238.32 360.98,-244.32 354.98,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="214.05" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stub fed names, local only</text>
+<text xml:space="preserve" text-anchor="middle" x="214.05" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ada 3 units, Bola 2 units, Kemi 4 units, modelled</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M182.1,-175.24C182.1,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 182.1,-138.16 182.1,-138.16 188.1,-138.16 194.1,-144.16 194.1,-150.16 194.1,-150.16 194.1,-163.24 194.1,-163.24 194.1,-169.24 188.1,-175.24 182.1,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sequential awaits</text>
+<text xml:space="preserve" text-anchor="middle" x="97.05" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 plus 2 plus 4 makes 9 units</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M182.39,-206.63C168.34,-198.57 151.66,-189.01 136.79,-180.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="138.38,-178.17 130.05,-176.62 135.6,-183.03 138.38,-178.17"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M430.73,-175.24C430.73,-175.24 231.38,-175.24 231.38,-175.24 225.38,-175.24 219.38,-169.24 219.38,-163.24 219.38,-163.24 219.38,-150.16 219.38,-150.16 219.38,-144.16 225.38,-138.16 231.38,-138.16 231.38,-138.16 430.73,-138.16 430.73,-138.16 436.73,-138.16 442.73,-144.16 442.73,-150.16 442.73,-150.16 442.73,-163.24 442.73,-163.24 442.73,-169.24 436.73,-175.24 430.73,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="331.05" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Future wait</text>
+<text xml:space="preserve" text-anchor="middle" x="331.05" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the maximum, 4 units, not the sum</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M245.71,-206.63C259.76,-198.57 276.44,-189.01 291.31,-180.48"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="292.5,-183.03 298.05,-176.62 289.72,-178.17 292.5,-183.03"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M311.98,-106.16C311.98,-106.16 30.12,-106.16 30.12,-106.16 24.12,-106.16 18.12,-100.16 18.12,-94.16 18.12,-94.16 18.12,-81.08 18.12,-81.08 18.12,-75.08 24.12,-69.08 30.12,-69.08 30.12,-69.08 311.98,-69.08 311.98,-69.08 317.98,-69.08 323.98,-75.08 323.98,-81.08 323.98,-81.08 323.98,-94.16 323.98,-94.16 323.98,-100.16 317.98,-106.16 311.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="171.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">atomic report shape</text>
+<text xml:space="preserve" text-anchor="middle" x="171.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">temp in same folder, flush, 1 rename, 0 temp left</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M287.75,-137.55C267.83,-129.2 244.03,-119.22 223.14,-110.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="224.24,-107.88 215.78,-107.37 222.07,-113.05 224.24,-107.88"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M621.48,-106.16C621.48,-106.16 360.62,-106.16 360.62,-106.16 354.62,-106.16 348.62,-100.16 348.62,-94.16 348.62,-94.16 348.62,-81.08 348.62,-81.08 348.62,-75.08 354.62,-69.08 360.62,-69.08 360.62,-69.08 621.48,-69.08 621.48,-69.08 627.48,-69.08 633.48,-75.08 633.48,-81.08 633.48,-81.08 633.48,-94.16 633.48,-94.16 633.48,-100.16 627.48,-106.16 621.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="491.05" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">isolate copy boundary</text>
+<text xml:space="preserve" text-anchor="middle" x="491.05" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 messages, 0 shared references, sum 2650</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M374.35,-137.55C394.27,-129.2 418.07,-119.22 438.96,-110.46"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="440.03,-113.05 446.32,-107.37 437.86,-107.88 440.03,-113.05"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M578.35,-37.08C578.35,-37.08 403.75,-37.08 403.75,-37.08 397.75,-37.08 391.75,-31.08 391.75,-25.08 391.75,-25.08 391.75,-12 391.75,-12 391.75,-6 397.75,0 403.75,0 403.75,0 578.35,0 578.35,0 584.35,0 590.35,-6 590.35,-12 590.35,-12 590.35,-25.08 590.35,-25.08 590.35,-31.08 584.35,-37.08 578.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="491.05" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">spawn cost labelled reference</text>
+<text xml:space="preserve" text-anchor="middle" x="491.05" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no timing claimed</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M491.05,-68.64C491.05,-61.88 491.05,-54.02 491.05,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="493.85,-47.08 491.05,-39.08 488.25,-47.08 493.85,-47.08"/>
+</g>
+</g>
+</svg>

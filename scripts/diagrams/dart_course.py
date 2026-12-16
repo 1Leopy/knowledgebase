@@ -802,6 +802,283 @@ def tooling_codegen_model():
     assert not build_timing_claimed
 
 
+# ------------------------------------------------- beast phase: 07-09 + interviews
+#
+# Beast authoring note (2026-12-16): the bounded recheck again found no dart
+# and no flutter binary (`which dart flutter` found nothing; the four listed
+# paths do not exist; nothing was installed or downloaded), so the modelled
+# discipline of batches 1-2 continues exactly. Every number below is a
+# Python model asserted before drawing, labelled modelled-not-Dart in the
+# lessons: CLF parsing and aggregation over the stated fixture, fetch unit
+# traces and the isolate copy boundary as explicit state traces, the atomic
+# temp-and-rename shape as counted steps, test freshness as repeated setup
+# counts, and string-concat against StringBuffer as counted operations with
+# the buffer-growth omission named. Spawn costs, timings, coverage
+# percentages and all tool spellings stay labelled reference or fragments;
+# no timing and no percentage is claimed or asserted here.
+
+BEAST_FIXTURE = [
+    '127.0.0.1 - - [10/Oct/2024:13:55:36 +0000] "GET /menu HTTP/1.1" 200 1000',
+    '127.0.0.1 - - [10/Oct/2024:13:55:37 +0000] "GET /beans HTTP/1.1" 200 500',
+    '10.0.0.2 - - [10/Oct/2024:13:55:38 +0000] "POST /orders HTTP/1.1" 201 100',
+    '10.0.0.2 - - [10/Oct/2024:13:55:39 +0000] "GET /missing HTTP/1.1" 404 50',
+    '127.0.0.1 - - [10/Oct/2024:13:55:40 +0000] "GET /menu HTTP/1.1" 200 1000',
+    '192.168.1.5 - - [10/Oct/2024:13:55:41 +0000] "GET /salad HTTP/1.1" 304 0',
+    '10.0.0.2 - - [10/Oct/2024:13:55:42 +0000] "GET /menu HTTP/1.1" 500 0',
+    'garbage line without fields',
+]
+
+
+def beast_parse_model():
+    # Line 1 boundary positions, modelled ASCII indices (Dart String
+    # positions in the fragments are the learner's filling-in, not runs).
+    line1 = BEAST_FIXTURE[0]
+    assert len(line1) == 72
+    assert line1.find(' ') == 9
+    assert line1.find('"') == 43
+    assert line1.find('"', 44) == 62
+    assert line1.find('200 1000') == 64
+    line4 = BEAST_FIXTURE[3]
+    assert len(line4) == 72 and line4.find(' ') == 8
+    assert line4.find('"') == 42 and line4.find('404 50') == 66
+
+    def parse(line):
+        try:
+            host = line[:line.find(' ')]
+            first_q = line.find('"')
+            second_q = line.find('"', first_q + 1)
+            if first_q < 0 or second_q < 0:
+                return None
+            request = line[first_q + 1:second_q].split(' ')
+            tail = line[second_q + 1:].split()
+            if len(request) != 3 or len(tail) != 2:
+                return None
+            return (host, request[0], request[1], int(tail[0]), int(tail[1]))
+        except Exception:
+            return None
+
+    entries = [parse(l) for l in BEAST_FIXTURE]
+    valid = [e for e in entries if e is not None]
+    assert len(valid) == 7 and len(entries) - len(valid) == 1
+    assert valid[0] == ('127.0.0.1', 'GET', '/menu', 200, 1000)
+    assert valid[2] == ('10.0.0.2', 'POST', '/orders', 201, 100)
+    assert entries[7] is None
+    # One-pass aggregate by host and by path.
+    by_host, by_path = {}, {}
+    for host, method, path, status, nbytes in valid:
+        c, b = by_host.get(host, (0, 0))
+        by_host[host] = (c + 1, b + nbytes)
+        c, b = by_path.get(path, (0, 0))
+        by_path[path] = (c + 1, b + nbytes)
+    assert by_host == {'127.0.0.1': (3, 2500), '10.0.0.2': (3, 150), '192.168.1.5': (1, 0)}
+    assert len(by_host) == 3
+    assert by_path == {'/menu': (3, 2000), '/beans': (1, 500), '/orders': (1, 100),
+                        '/missing': (1, 50), '/salad': (1, 0)}
+    assert len(by_path) == 5
+    total_fold = 0
+    for e in valid:
+        total_fold = total_fold + e[4]
+    assert total_fold == 2650 and sum(v[1] for v in by_host.values()) == 2650
+    assert sum(v[1] for v in by_path.values()) == 2650
+    ranked = sorted(by_path.items(), key=lambda kv: kv[1][1], reverse=True)
+    assert [p for p, _ in ranked] == ['/menu', '/beans', '/orders', '/missing', '/salad']
+    assert [v[1] for _, v in ranked] == [2000, 500, 100, 50, 0]
+    # groupBy shapes (package:collection in Dart, modelled here).
+    def group_by(items, key):
+        out = {}
+        for it in items:
+            out.setdefault(key(it), []).append(it)
+        return out
+    by_class = group_by(valid, lambda e: '2xx' if 200 <= e[3] < 300 else
+                        '3xx' if 300 <= e[3] < 400 else '4xx' if 400 <= e[3] < 500 else '5xx')
+    assert {k: len(v) for k, v in by_class.items()} == {'2xx': 4, '3xx': 1, '4xx': 1, '5xx': 1}
+    by_method = group_by(valid, lambda e: e[1])
+    assert {k: len(v) for k, v in by_method.items()} == {'GET': 6, 'POST': 1}
+    by_host_g = group_by(valid, lambda e: e[0])
+    assert len(by_host_g) == 3 and len(by_host_g['127.0.0.1']) == 3
+    def status_class(s):
+        if 200 <= s < 300:
+            return '2xx'
+        if 300 <= s < 400:
+            return '3xx'
+        if 400 <= s < 500:
+            return '4xx'
+        if 500 <= s < 600:
+            return '5xx'
+        return 'other'
+    assert status_class(199) == 'other' and status_class(299) == '2xx'
+    assert status_class(300) == '3xx' and status_class(600) == 'other'
+    # Records flavour: destructured first entry.
+    host0, method0, path0, status0, bytes0 = valid[0]
+    assert (host0, method0, path0, status0, bytes0) == ('127.0.0.1', 'GET', '/menu', 200, 1000)
+    assert len(valid[0]) == 5
+
+
+def beast_fetch_isolate_model():
+    # Stub-fed fetch, local only: modelled units, never durations. Three
+    # named stubs take 3, 2 and 4 units; sequential sums, Future.wait maxes.
+    stub_units = {'Ada': 3, 'Bola': 2, 'Kemi': 4}
+    sequential = 0
+    for u in stub_units.values():
+        sequential = sequential + u
+    parallel = max(stub_units.values())
+    assert sequential == 9 and parallel == 4 and sequential - parallel == 5
+    assert len(stub_units) == 3
+    stub_results = ['User(Ada)', 'User(Bola)', 'User(Kemi)']
+    assert len(stub_results) == 3 and stub_results[0] == 'User(Ada)'
+    # Batch-2 carried pair, re-asserted for the interview bank.
+    assert 3 + 2 == 5 and max(3, 2) == 3
+    # Isolate copy boundary over the fixture byte counts: the worker copy
+    # is mutated, the sender's list is unchanged, 0 shared references,
+    # 2 messages (request, reply), sum 2650.
+    byte_counts = [1000, 500, 100, 50, 1000, 0, 0]
+    worker_copy = list(byte_counts)
+    worker_copy.append(999)
+    copy_sum = 0
+    for n in byte_counts:
+        copy_sum = copy_sum + n
+    assert copy_sum == 2650
+    assert byte_counts == [1000, 500, 100, 50, 1000, 0, 0] and len(byte_counts) == 7
+    assert worker_copy == [1000, 500, 100, 50, 1000, 0, 0, 999] and len(worker_copy) == 8
+    assert worker_copy is not byte_counts
+    shared = 0
+    messages = ['request: copied byte counts', 'reply: copied total 2650']
+    assert shared == 0 and len(messages) == 2
+    # Batch-2 isolate pair carried for interviews: sum 4800.
+    assert 2500 + 1400 == 3900 and 3900 + 900 == 4800
+
+
+def beast_report_test_pricing_model():
+    # Atomic report, modelled as counted steps: write the temp file in the
+    # same folder, flush it, rename it over the destination once. Readers
+    # see the old file or the new one: 2 states, 1 rename, 0 temp files left.
+    atomic_steps = ['write temp in same folder', 'flush temp', 'rename temp over destination']
+    assert len(atomic_steps) == 3
+    renames = 1
+    temp_left = 0
+    reader_states = ['old report visible', 'new report visible']
+    assert renames == 1 and temp_left == 0 and len(reader_states) == 2
+    # Test-group freshness, modelled: 3 tests, setUp runs 3 times, each
+    # fresh fake reaches api count 1 for 2 cached gets, so 3 api calls in
+    # all where an uncached shape would reach 6.
+    class FakeApiB:
+        def __init__(self):
+            self.calls = 0
+        def fetch(self, uid):
+            self.calls += 1
+            return f'User({uid})'
+    class RepoB:
+        def __init__(self, api):
+            self.api = api
+            self.cache = {}
+        def get(self, uid):
+            if uid not in self.cache:
+                self.cache[uid] = self.api.fetch(uid)
+            return self.cache[uid]
+    setups = [0]
+    fresh_counts = []
+    for _ in range(3):
+        setups[0] += 1
+        api = FakeApiB()
+        repo = RepoB(api)
+        repo.get('1')
+        repo.get('1')
+        fresh_counts.append(api.calls)
+    assert setups[0] == 3 and fresh_counts == [1, 1, 1] and sum(fresh_counts) == 3
+    assert 3 * 2 == 6  # the uncached contrast: 2 gets x 3 tests
+    # Pricing pass: the 5 ranked report lines built two ways, counted.
+    report_lines = ['/menu 2000', '/beans 500', '/orders 100', '/missing 50', '/salad 0']
+    assert len(report_lines) == 5
+    assert [len(x) for x in report_lines] == [10, 10, 11, 11, 8]
+    concat_ops = 0
+    concat_intermediates = []
+    text = ''
+    for line in report_lines:
+        text = text + line + '\n'
+        concat_ops += 1
+        concat_intermediates.append(len(text))
+    assert concat_ops == 5 and concat_intermediates == [11, 22, 34, 46, 55]
+    assert len(text) == 55
+    buffer_writes = 0
+    buf = []
+    for line in report_lines:
+        buf.append(line)
+        buf.append('\n')
+        buffer_writes += 1
+    buffer_text = ''.join(buf)
+    assert buffer_writes == 5 and len(buffer_text) == 55
+    assert buffer_text == text
+    buffers_created = 1
+    tostring_calls = 1
+    assert buffers_created == 1 and tostring_calls == 1
+    # The named omission: internal buffer growth / reallocation copies are
+    # NOT counted in either shape above, so this is an operation count,
+    # not a measured allocation size. Recorded as a label, never asserted
+    # as a byte claim.
+    buffer_growth_counted = False
+    assert not buffer_growth_counted
+
+
+def beast_interview_model():
+    # Fresh interview variants, asserted here so the bank cannot drift.
+    # Null-aware chain short-circuit counts: a missing middle stops the
+    # chain; accesses past the miss are evaluated 0 times.
+    evaluated = [0]
+    def chain(profile):
+        # profile?.address?.city, modelled with an evaluation counter.
+        if profile is None:
+            return None
+        evaluated[0] += 1
+        address = profile.get('address')
+        if address is None:
+            return None
+        evaluated[0] += 1
+        return address.get('city')
+    evaluated[0] = 0
+    assert chain(None) is None and evaluated[0] == 0
+    evaluated[0] = 0
+    assert chain({'address': None}) is None and evaluated[0] == 1
+    evaluated[0] = 0
+    assert chain({'address': {'city': 'Lagos'}}) == 'Lagos' and evaluated[0] == 2
+    assert (chain({'address': None}) or 'unknown') == 'unknown'
+    # late lazy once-semantics across 3 reads.
+    loads = [0]
+    cache = []
+    def lazy_once():
+        if not cache:
+            loads[0] += 1
+            cache.append('controller')
+        return cache[0]
+    assert lazy_once() == 'controller' and lazy_once() == 'controller'
+    assert lazy_once() == 'controller' and loads[0] == 1
+    # Fresh division variants: / always double, ~/ integer division.
+    assert 9 / 2 == 4.5 and 9 // 2 == 4
+    assert 10 / 4 == 2.5 and 10 // 4 == 2
+    # Fresh record variant.
+    def analyse2(xs):
+        total = 0
+        for x in xs:
+            total = total + x
+        return (total, len(xs))
+    assert analyse2([5, 5, 10]) == (20, 3)
+    assert analyse2([1, 2, 3]) == (6, 3)
+    # groupBy and fold over the lesson-03 users, fresh traces.
+    users = [{'name': 'Ada', 'age': 36, 'city': 'Lagos'},
+             {'name': 'Bayo', 'age': 17, 'city': 'Abuja'},
+             {'name': 'Kemi', 'age': 24, 'city': 'Lagos'}]
+    age_fold = 0
+    for u in users:
+        age_fold = age_fold + u['age']
+    assert age_fold == 77
+    by_city = {}
+    for u in users:
+        by_city.setdefault(u['city'], []).append(u['name'])
+    assert by_city == {'Lagos': ['Ada', 'Kemi'], 'Abuja': ['Bayo']}
+    assert len(by_city['Lagos']) == 2 and len(by_city['Abuja']) == 1
+    # Stream countTo fresh variant.
+    assert list(range(1, 5)) == [1, 2, 3, 4] and len(list(range(1, 5))) == 4
+
+
 def all_models():
     toolchain_model()
     null_safety_model()
@@ -809,6 +1086,10 @@ def all_models():
     async_model()
     testing_errors_model()
     tooling_codegen_model()
+    beast_parse_model()
+    beast_fetch_isolate_model()
+    beast_report_test_pricing_model()
+    beast_interview_model()
 
 
 # ---------------------------------------------------------------- pictures
@@ -933,6 +1214,56 @@ def codegen_pipeline():
       src -> runner -> gen; gen -> members; gen -> jsonm; gen -> exclude;''', rankdir='TB')
 
 
+def capstone_pipeline():
+    beast_parse_model()
+    graph('capstone-pipeline', 'Modelled logwatch-dart capstone pipeline for lesson 07: eight log lines enter '
+                               'the parser and seven valid record entries come out while one garbled line is '
+                               'refused, the one pass aggregate totals 2650 bytes over seven entries with menu '
+                               'leading at 2000 across three hits and five paths ranked in order, hosts total '
+                               '2500 and 150 and 0, and status classes fall four in the 200 band and one each '
+                               'in the 300 and 400 and 500 bands, all labelled modelled not Dart',
+           '''
+      lines [label="8 fixture lines\\n1 garbled line at the end"];
+      parse [label="record parse, modelled\\n7 valid entries, 1 refused"];
+      agg [label="one pass aggregate\\n2650 bytes, 3 hosts, 5 paths"];
+      rank [label="ranked by bytes, modelled\\nmenu 2000, beans 500, orders 100, missing 50, salad 0", fillcolor="#d1fae5"];
+      lines -> parse -> agg -> rank;''', rankdir='TB')
+
+
+def capstone_fetch_isolate():
+    beast_fetch_isolate_model()
+    graph('capstone-fetch-isolate', 'Modelled async fetch and isolate flow for lesson 08: three stub fed names '
+                                    'take modelled units 3 and 2 and 4, sequential awaits sum to 9 modelled '
+                                    'units while Future wait takes the maximum 4 units, the atomic report '
+                                    'renames one temp file over the destination, and the isolate boundary '
+                                    'passes exactly 2 copied messages with 0 shared references and a modelled '
+                                    'sum of 2650, with spawn costs labelled reference and no timing claimed',
+           '''
+      stubs [label="stub fed names, local only\\nAda 3 units, Bola 2 units, Kemi 4 units, modelled"];
+      seq [label="sequential awaits\\n3 plus 2 plus 4 makes 9 units"];
+      wait [label="Future wait\\nthe maximum, 4 units, not the sum", fillcolor="#d1fae5"];
+      atomic [label="atomic report shape\\ntemp in same folder, flush, 1 rename, 0 temp left"];
+      iso [label="isolate copy boundary\\n2 messages, 0 shared references, sum 2650"];
+      spawn [label="spawn cost labelled reference\\nno timing claimed"];
+      stubs -> seq; stubs -> wait; wait -> atomic; wait -> iso; iso -> spawn;''', rankdir='TB')
+
+
+def capstone_allocation():
+    beast_report_test_pricing_model()
+    graph('capstone-allocation', 'Modelled allocation pairs for lesson 09 titled modelled not measured: building '
+                                 'the five ranked report lines by string concatenation models 5 intermediate '
+                                 'strings reaching 55 characters while a StringBuffer shape models 1 buffer '
+                                 'with 5 writes and 1 toString reaching the same 55 characters, test freshness '
+                                 'models 3 setups reaching one api call each, and buffer growth copies are '
+                                 'named as omitted from every count',
+           '''
+      concat [label="string concatenation, modelled\\n5 intermediate strings, lengths 11, 22, 34, 46, 55"];
+      buffer [label="StringBuffer shape, modelled\\n1 buffer, 5 writes, 1 toString, length 55", fillcolor="#d1fae5"];
+      omit [label="named omission\\nbuffer growth copies not counted anywhere"];
+      tests [label="test freshness, modelled\\n3 setups, api counts 1, 1, 1"];
+      concat -> omit; buffer -> omit; tests -> omit;''', rankdir='TB')
+
+
 if __name__ == '__main__':
     all_models()
     toolchain_flutter()
@@ -942,6 +1273,9 @@ if __name__ == '__main__':
     isolate_boundary()
     testing_runner()
     codegen_pipeline()
+    capstone_pipeline()
+    capstone_fetch_isolate()
+    capstone_allocation()
     print('dt toolchain platforms 4 modes 2 dart fragments 7 flutter fragments 4 total 11 '
           'pubspec sections 2 greet Hello Ada and Hi Ada sum 3 weaknesses 4; '
           'null model Ada length 3 safe call null coalesce default promotion local yes field no '
@@ -954,4 +1288,8 @@ if __name__ == '__main__':
           'calls 1 setups 2 and 3 matchers 8 emissions 2 and 3 virtual timers 3 tiers 3 ci commands 3; '
           'codegen commands 2 generated kinds 2 freezed fields 3 members 5 ui cases 3 json methods 2 '
           'snake display_name ignored keys 1 status values 3 lints 4 package rows 9 caret satisfying 2; '
+          'beast fixture lines 8 valid 7 refused 1 line1 length 72 positions 9 43 62 64 total bytes 2650 '
+          'hosts 2500 150 0 paths 5 menu 2000 status classes 4 1 1 1 fetch sequential units 9 parallel 4 '
+          'isolate messages 2 shared 0 sum 2650 atomic steps 3 renames 1 temp left 0 setups 3 api counts '
+          '1 1 1 concat intermediates 5 lengths 11 22 34 46 55 final 55 buffer writes 5 buffers 1; '
           'models passed')
