@@ -1,0 +1,57 @@
+<svg role="img" width="1026pt" height="211pt"
+ viewBox="0.00 0.00 1026.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>The Kotlin and JVM map in one picture: Kotlin source and Java source compile side by side to JVM bytecode, Gradle builds and tests the project with the Kotlin plugin, the JVM runs both languages with garbage collection and the memory model underneath unchanged, and version catalogues keep the dependency versions in one file.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 1008.47,-193.24 1008.47,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M258.6,-175.24C258.6,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 258.6,-138.16 258.6,-138.16 264.6,-138.16 270.6,-144.16 270.6,-150.16 270.6,-150.16 270.6,-163.24 270.6,-163.24 270.6,-169.24 264.6,-175.24 258.6,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="135.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">hello.kt</text>
+<text xml:space="preserve" text-anchor="middle" x="135.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">greet, User and UiState snippets, by name</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M530.35,-106.16C530.35,-106.16 366.25,-106.16 366.25,-106.16 360.25,-106.16 354.25,-100.16 354.25,-94.16 354.25,-94.16 354.25,-81.08 354.25,-81.08 354.25,-75.08 360.25,-69.08 366.25,-69.08 366.25,-69.08 530.35,-69.08 530.35,-69.08 536.35,-69.08 542.35,-75.08 542.35,-81.08 542.35,-81.08 542.35,-94.16 542.35,-94.16 542.35,-100.16 536.35,-106.16 530.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="448.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JVM bytecode</text>
+<text xml:space="preserve" text-anchor="middle" x="448.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">both languages compile to it</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M220,-137.55C261.5,-128.65 311.59,-117.92 354.26,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="354.81,-111.52 362.05,-107.1 353.64,-106.04 354.81,-111.52"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M588.85,-175.24C588.85,-175.24 307.75,-175.24 307.75,-175.24 301.75,-175.24 295.75,-169.24 295.75,-163.24 295.75,-163.24 295.75,-150.16 295.75,-150.16 295.75,-144.16 301.75,-138.16 307.75,-138.16 307.75,-138.16 588.85,-138.16 588.85,-138.16 594.85,-138.16 600.85,-144.16 600.85,-150.16 600.85,-150.16 600.85,-163.24 600.85,-163.24 600.85,-169.24 594.85,-175.24 588.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="448.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Java sources</text>
+<text xml:space="preserve" text-anchor="middle" x="448.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">unchanged, called from Kotlin and the other way</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M448.3,-137.72C448.3,-130.96 448.3,-123.1 448.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="451.1,-116.16 448.3,-108.16 445.5,-116.16 451.1,-116.16"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M978.47,-175.24C978.47,-175.24 638.12,-175.24 638.12,-175.24 632.12,-175.24 626.12,-169.24 626.12,-163.24 626.12,-163.24 626.12,-150.16 626.12,-150.16 626.12,-144.16 632.12,-138.16 638.12,-138.16 638.12,-138.16 978.47,-138.16 978.47,-138.16 984.47,-138.16 990.47,-144.16 990.47,-150.16 990.47,-150.16 990.47,-163.24 990.47,-163.24 990.47,-169.24 984.47,-175.24 978.47,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="808.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Gradle with the Kotlin DSL</text>
+<text xml:space="preserve" text-anchor="middle" x="808.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">build.gradle.kts, checked and recorded, never pinned here</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M710.88,-137.55C661.77,-128.4 602.2,-117.3 552.22,-107.98"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="552.86,-105.26 544.49,-106.54 551.84,-110.76 552.86,-105.26"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M924.1,-106.16C924.1,-106.16 692.5,-106.16 692.5,-106.16 686.5,-106.16 680.5,-100.16 680.5,-94.16 680.5,-94.16 680.5,-81.08 680.5,-81.08 680.5,-75.08 686.5,-69.08 692.5,-69.08 692.5,-69.08 924.1,-69.08 924.1,-69.08 930.1,-69.08 936.1,-75.08 936.1,-81.08 936.1,-81.08 936.1,-94.16 936.1,-94.16 936.1,-100.16 930.1,-106.16 924.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="808.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">libs.versions.toml</text>
+<text xml:space="preserve" text-anchor="middle" x="808.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one catalogue for dependency versions</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M808.3,-137.72C808.3,-130.96 808.3,-123.1 808.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="811.1,-116.16 808.3,-108.16 805.5,-116.16 811.1,-116.16"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M609.47,-37.08C609.47,-37.08 287.12,-37.08 287.12,-37.08 281.12,-37.08 275.12,-31.08 275.12,-25.08 275.12,-25.08 275.12,-12 275.12,-12 275.12,-6 281.12,0 287.12,0 287.12,0 609.47,0 609.47,0 615.47,0 621.47,-6 621.47,-12 621.47,-12 621.47,-25.08 621.47,-25.08 621.47,-31.08 615.47,-37.08 609.47,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="448.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">JVM</text>
+<text xml:space="preserve" text-anchor="middle" x="448.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GC, memory model and libraries carried over from Java</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M448.3,-68.64C448.3,-61.88 448.3,-54.02 448.3,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="451.1,-47.08 448.3,-39.08 445.5,-47.08 451.1,-47.08"/>
+</g>
+</g>
+</svg>

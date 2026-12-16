@@ -1,0 +1,57 @@
+<svg role="img" width="1007pt" height="211pt"
+ viewBox="0.00 0.00 1007.00 211.00" xmlns="http://www.w3.org/2000/svg">
+<title>Null safety narrowing traced for a maybe string: a nullable declaration starts as String question, a safe call yields a nullable length, an Elvis supplies 0, a local val copied before a null check narrows to String, while a var property of another class is not narrowed by the compiler, and a double exclamation assertion raises on null as a stated rule.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 193.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-193.24 988.85,-193.24 988.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M565.35,-175.24C565.35,-175.24 381,-175.24 381,-175.24 375,-175.24 369,-169.24 369,-163.24 369,-163.24 369,-150.16 369,-150.16 369,-144.16 375,-138.16 381,-138.16 381,-138.16 565.35,-138.16 565.35,-138.16 571.35,-138.16 577.35,-144.16 577.35,-150.16 577.35,-150.16 577.35,-163.24 577.35,-163.24 577.35,-169.24 571.35,-175.24 565.35,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="473.18" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">var maybe : String?</text>
+<text xml:space="preserve" text-anchor="middle" x="473.18" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">narrowing state: String question</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M180.6,-106.16C180.6,-106.16 39.75,-106.16 39.75,-106.16 33.75,-106.16 27.75,-100.16 27.75,-94.16 27.75,-94.16 27.75,-81.08 27.75,-81.08 27.75,-75.08 33.75,-69.08 39.75,-69.08 39.75,-69.08 180.6,-69.08 180.6,-69.08 186.6,-69.08 192.6,-75.08 192.6,-81.08 192.6,-81.08 192.6,-94.16 192.6,-94.16 192.6,-100.16 186.6,-106.16 180.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">maybe?.length</text>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">safe call: null in, null out</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M374.94,-137.55C321.26,-127.63 255.18,-115.42 202.46,-105.67"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="202.98,-102.92 194.6,-104.22 201.96,-108.43 202.98,-102.92"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M440.85,-106.16C440.85,-106.16 229.5,-106.16 229.5,-106.16 223.5,-106.16 217.5,-100.16 217.5,-94.16 217.5,-94.16 217.5,-81.08 217.5,-81.08 217.5,-75.08 223.5,-69.08 229.5,-69.08 229.5,-69.08 440.85,-69.08 440.85,-69.08 446.85,-69.08 452.85,-75.08 452.85,-81.08 452.85,-81.08 452.85,-94.16 452.85,-94.16 452.85,-100.16 446.85,-106.16 440.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="335.18" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">val local = maybe</text>
+<text xml:space="preserve" text-anchor="middle" x="335.18" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">if local is not null: narrowed to String</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M435.83,-137.55C418.96,-129.34 398.86,-119.57 381.07,-110.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="382.33,-108.43 373.91,-107.45 379.88,-113.46 382.33,-108.43"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M734.72,-106.16C734.72,-106.16 489.62,-106.16 489.62,-106.16 483.62,-106.16 477.62,-100.16 477.62,-94.16 477.62,-94.16 477.62,-81.08 477.62,-81.08 477.62,-75.08 483.62,-69.08 489.62,-69.08 489.62,-69.08 734.72,-69.08 734.72,-69.08 740.72,-69.08 746.72,-75.08 746.72,-81.08 746.72,-81.08 746.72,-94.16 746.72,-94.16 746.72,-100.16 740.72,-106.16 734.72,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="612.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">other.field check</text>
+<text xml:space="preserve" text-anchor="middle" x="612.17" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">var property: no narrowing, copy to a local</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M510.79,-137.55C527.94,-129.27 548.4,-119.4 566.44,-110.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="567.18,-113.44 573.17,-107.45 564.74,-108.4 567.18,-113.44"/>
+</g>
+<g id="node6" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M958.85,-106.16C958.85,-106.16 783.5,-106.16 783.5,-106.16 777.5,-106.16 771.5,-100.16 771.5,-94.16 771.5,-94.16 771.5,-81.08 771.5,-81.08 771.5,-75.08 777.5,-69.08 783.5,-69.08 783.5,-69.08 958.85,-69.08 958.85,-69.08 964.85,-69.08 970.85,-75.08 970.85,-81.08 970.85,-81.08 970.85,-94.16 970.85,-94.16 970.85,-100.16 964.85,-106.16 958.85,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="871.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">maybe!!</text>
+<text xml:space="preserve" text-anchor="middle" x="871.17" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">asserts not&#45;null, raises on null</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M577.74,-138.08C634.48,-128.51 704.54,-116.71 761.97,-107.03"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="762.16,-109.83 769.58,-105.74 761.23,-104.31 762.16,-109.83"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M208.35,-37.08C208.35,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 208.35,0 208.35,0 214.35,0 220.35,-6 220.35,-12 220.35,-12 220.35,-25.08 220.35,-25.08 220.35,-31.08 214.35,-37.08 208.35,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">?: 0</text>
+<text xml:space="preserve" text-anchor="middle" x="110.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Elvis supplies the default length 0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M110.18,-68.64C110.18,-61.88 110.18,-54.02 110.18,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="112.98,-47.08 110.18,-39.08 107.38,-47.08 112.98,-47.08"/>
+</g>
+</g>
+</svg>
