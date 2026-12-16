@@ -6,7 +6,7 @@
 
 **Apple's language, and the only first-class way onto iOS.** Statically typed, memory-safe, value-oriented, with a modern type system and structured concurrency.
 
-**~12 notes, built Aug 2026** alongside [[mobile/index|the mobile track]]. `[reference]`.
+**~12 notes, ~53,100 words** (plus the 00 introduction), built Aug 2026 alongside [[mobile/index|the mobile track]]. **The whole subject revised to the teaching standard Dec 2026** (batches 1–3: What-first openings, numbered terms, asserted pictures, tagged quizzes, practice with a Done-when; no swiftc exists on the recording machine, so programmes are labelled written-not-run and counted claims asserted in the diagram script — the C#/Kotlin modelled discipline, with actor/async scheduling modelled as explicit traces and every figure labelled modelled or reference). What remains is the beast-tier phase (capstone + interview bank) per the build plan's languages thread. `[reference]`.
 
 > **The one idea:** Swift is *safe by making unsafety explicit.* You cannot accidentally use nil, accidentally alias a collection, accidentally update the UI off the main thread, or (in Swift 6) accidentally race. **The escape hatches all exist — `!`, `class`, `Unsafe`, `@unchecked` — and every one of them is deliberately noisy.** Read the language through that and its design stops feeling fussy.
 

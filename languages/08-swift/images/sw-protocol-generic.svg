@@ -1,0 +1,57 @@
+<svg role="img" width="232pt" height="418pt"
+ viewBox="0.00 0.00 232.00 418.00" xmlns="http://www.w3.org/2000/svg">
+<title>Protocol and generic shapes traced and counted: a Greeter extension supplies Hello Ada for every conformer with many protocols and one class parent, a some View return is one hidden concrete type while an any Fetchable is boxed, a generic first match finds 20 in a list, a Cache with key and value parameters holds 2 entries, and a where Numeric total sums 1 2 3 to 6.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 400.48)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-400.48 214.35,-400.48 214.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M184.35,-382.48C184.35,-382.48 12,-382.48 12,-382.48 6,-382.48 0,-376.48 0,-370.48 0,-370.48 0,-357.4 0,-357.4 0,-351.4 6,-345.4 12,-345.4 12,-345.4 184.35,-345.4 184.35,-345.4 190.35,-345.4 196.35,-351.4 196.35,-357.4 196.35,-357.4 196.35,-370.48 196.35,-370.48 196.35,-376.48 190.35,-382.48 184.35,-382.48"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-365.09" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Greeter extension</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-351.59" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Hello Ada free for conformers</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M173.85,-313.4C173.85,-313.4 22.5,-313.4 22.5,-313.4 16.5,-313.4 10.5,-307.4 10.5,-301.4 10.5,-301.4 10.5,-288.32 10.5,-288.32 10.5,-282.32 16.5,-276.32 22.5,-276.32 22.5,-276.32 173.85,-276.32 173.85,-276.32 179.85,-276.32 185.85,-282.32 185.85,-288.32 185.85,-288.32 185.85,-301.4 185.85,-301.4 185.85,-307.4 179.85,-313.4 173.85,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">some View</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one concrete type, hidden</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M98.17,-344.96C98.17,-338.2 98.17,-330.34 98.17,-322.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.98,-323.4 98.18,-315.4 95.38,-323.4 100.98,-323.4"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M177.97,-244.32C177.97,-244.32 18.38,-244.32 18.38,-244.32 12.38,-244.32 6.38,-238.32 6.38,-232.32 6.38,-232.32 6.38,-219.24 6.38,-219.24 6.38,-213.24 12.38,-207.24 18.38,-207.24 18.38,-207.24 177.97,-207.24 177.97,-207.24 183.97,-207.24 189.97,-213.24 189.97,-219.24 189.97,-219.24 189.97,-232.32 189.97,-232.32 189.97,-238.32 183.97,-244.32 177.97,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">any Fetchable</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">any conforming type, boxed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M98.17,-275.88C98.17,-269.12 98.17,-261.26 98.17,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.98,-254.32 98.18,-246.32 95.38,-254.32 100.98,-254.32"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M180.97,-175.24C180.97,-175.24 15.38,-175.24 15.38,-175.24 9.38,-175.24 3.38,-169.24 3.38,-163.24 3.38,-163.24 3.38,-150.16 3.38,-150.16 3.38,-144.16 9.38,-138.16 15.38,-138.16 15.38,-138.16 180.97,-138.16 180.97,-138.16 186.97,-138.16 192.97,-144.16 192.97,-150.16 192.97,-150.16 192.97,-163.24 192.97,-163.24 192.97,-169.24 186.97,-175.24 180.97,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">firstMatch over a list</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">20 found, Kemi missing is nil</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M98.17,-206.8C98.17,-200.04 98.17,-192.18 98.17,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.98,-185.24 98.18,-177.24 95.38,-185.24 100.98,-185.24"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M145.35,-106.16C145.35,-106.16 51,-106.16 51,-106.16 45,-106.16 39,-100.16 39,-94.16 39,-94.16 39,-81.08 39,-81.08 39,-75.08 45,-69.08 51,-69.08 51,-69.08 145.35,-69.08 145.35,-69.08 151.35,-69.08 157.35,-75.08 157.35,-81.08 157.35,-81.08 157.35,-94.16 157.35,-94.16 157.35,-100.16 151.35,-106.16 145.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Cache key value</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">2 entries held</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M98.17,-137.72C98.17,-130.96 98.17,-123.1 98.17,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.98,-116.16 98.18,-108.16 95.38,-116.16 100.98,-116.16"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M159.22,-37.08C159.22,-37.08 37.12,-37.08 37.12,-37.08 31.12,-37.08 25.12,-31.08 25.12,-25.08 25.12,-25.08 25.12,-12 25.12,-12 25.12,-6 31.12,0 37.12,0 37.12,0 159.22,0 159.22,0 165.22,0 171.22,-6 171.22,-12 171.22,-12 171.22,-25.08 171.22,-25.08 171.22,-31.08 165.22,-37.08 159.22,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Array where Numeric</text>
+<text xml:space="preserve" text-anchor="middle" x="98.17" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">total of 1 2 3 is 6</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M98.17,-68.64C98.17,-61.88 98.17,-54.02 98.17,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.98,-47.08 98.18,-39.08 95.38,-47.08 100.98,-47.08"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg role="img" width="283pt" height="349pt"
+ viewBox="0.00 0.00 283.00 349.00" xmlns="http://www.w3.org/2000/svg">
+<title>Automatic reference counting traced as a labelled model: one instance counted 1 then 2 then 1 then 0 where deinit runs, a strong Person and Apartment cycle stuck at 1 and 1 forever, a weak back reference adding 0 so the count reaches zero, and a stored closure capturing self strongly versus a weak self capture adding nothing.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 331.4)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-331.4 264.6,-331.4 264.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M212.85,-313.4C212.85,-313.4 33.75,-313.4 33.75,-313.4 27.75,-313.4 21.75,-307.4 21.75,-301.4 21.75,-301.4 21.75,-288.32 21.75,-288.32 21.75,-282.32 27.75,-276.32 33.75,-276.32 33.75,-276.32 212.85,-276.32 212.85,-276.32 218.85,-276.32 224.85,-282.32 224.85,-288.32 224.85,-288.32 224.85,-301.4 224.85,-301.4 224.85,-307.4 218.85,-313.4 212.85,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one Node</text>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">count 1, 2, 1, then 0 and deinit</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M234.6,-244.32C234.6,-244.32 12,-244.32 12,-244.32 6,-244.32 0,-238.32 0,-232.32 0,-232.32 0,-219.24 0,-219.24 0,-213.24 6,-207.24 12,-207.24 12,-207.24 234.6,-207.24 234.6,-207.24 240.6,-207.24 246.6,-213.24 246.6,-219.24 246.6,-219.24 246.6,-232.32 246.6,-232.32 246.6,-238.32 240.6,-244.32 234.6,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strong cycle</text>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Person 1 and Apartment 1, never zero</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M123.3,-275.88C123.3,-269.12 123.3,-261.26 123.3,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.1,-254.32 123.3,-246.32 120.5,-254.32 126.1,-254.32"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M183.6,-175.24C183.6,-175.24 63,-175.24 63,-175.24 57,-175.24 51,-169.24 51,-163.24 51,-163.24 51,-150.16 51,-150.16 51,-144.16 57,-138.16 63,-138.16 63,-138.16 183.6,-138.16 183.6,-138.16 189.6,-138.16 195.6,-144.16 195.6,-150.16 195.6,-150.16 195.6,-163.24 195.6,-163.24 195.6,-169.24 189.6,-175.24 183.6,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">weak back reference</text>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">adds 0, cycle breaks</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M123.3,-206.8C123.3,-200.04 123.3,-192.18 123.3,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.1,-185.24 123.3,-177.24 120.5,-185.24 126.1,-185.24"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M196.72,-106.16C196.72,-106.16 49.88,-106.16 49.88,-106.16 43.88,-106.16 37.88,-100.16 37.88,-94.16 37.88,-94.16 37.88,-81.08 37.88,-81.08 37.88,-75.08 43.88,-69.08 49.88,-69.08 49.88,-69.08 196.72,-69.08 196.72,-69.08 202.72,-69.08 208.72,-75.08 208.72,-81.08 208.72,-81.08 208.72,-94.16 208.72,-94.16 208.72,-100.16 202.72,-106.16 196.72,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">stored closure</text>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strong self keeps count 1</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M123.3,-137.72C123.3,-130.96 123.3,-123.1 123.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.1,-116.16 123.3,-108.16 120.5,-116.16 126.1,-116.16"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M199.72,-37.08C199.72,-37.08 46.88,-37.08 46.88,-37.08 40.88,-37.08 34.88,-31.08 34.88,-25.08 34.88,-25.08 34.88,-12 34.88,-12 34.88,-6 40.88,0 46.88,0 46.88,0 199.72,0 199.72,0 205.72,0 211.72,-6 211.72,-12 211.72,-12 211.72,-25.08 211.72,-25.08 211.72,-31.08 205.72,-37.08 199.72,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">weak self capture</text>
+<text xml:space="preserve" text-anchor="middle" x="123.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">adds 0, guard let self exits</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M123.3,-68.64C123.3,-61.88 123.3,-54.02 123.3,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="126.1,-47.08 123.3,-39.08 120.5,-47.08 126.1,-47.08"/>
+</g>
+</g>
+</svg>

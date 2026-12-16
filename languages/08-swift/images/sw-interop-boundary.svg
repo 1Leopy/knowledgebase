@@ -1,0 +1,57 @@
+<svg role="img" width="265pt" height="418pt"
+ viewBox="0.00 0.00 265.00 418.00" xmlns="http://www.w3.org/2000/svg">
+<title>Interop boundary cost shape drawn as a labelled model: an objc class bridges where a struct and a tuple do not among five non bridging kinds, three direct calls cross zero objc hops where three objc dynamic calls cross three modelled hops, an any value larger than 3 words boxes three elements where a concrete Circle array boxes none, copy on write copies at sizes 1 2 3 4 sum to a modelled 10, and profiling happens on a release build never a debug build.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 400.48)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-400.48 246.6,-400.48 246.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M216.6,-382.48C216.6,-382.48 12,-382.48 12,-382.48 6,-382.48 0,-376.48 0,-370.48 0,-370.48 0,-357.4 0,-357.4 0,-351.4 6,-345.4 12,-345.4 12,-345.4 216.6,-345.4 216.6,-345.4 222.6,-345.4 228.6,-351.4 228.6,-357.4 228.6,-357.4 228.6,-370.48 228.6,-370.48 228.6,-376.48 222.6,-382.48 216.6,-382.48"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-365.09" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bridging modelled</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-351.59" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 of 3 kinds bridges, 5 kinds do not</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M178.35,-313.4C178.35,-313.4 50.25,-313.4 50.25,-313.4 44.25,-313.4 38.25,-307.4 38.25,-301.4 38.25,-301.4 38.25,-288.32 38.25,-288.32 38.25,-282.32 44.25,-276.32 50.25,-276.32 50.25,-276.32 178.35,-276.32 178.35,-276.32 184.35,-276.32 190.35,-282.32 190.35,-288.32 190.35,-288.32 190.35,-301.4 190.35,-301.4 190.35,-307.4 184.35,-313.4 178.35,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">direct final calls</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 objc hops for 3 calls</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-344.96C114.3,-338.2 114.3,-330.34 114.3,-322.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-323.4 114.3,-315.4 111.5,-323.4 117.1,-323.4"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M191.1,-244.32C191.1,-244.32 37.5,-244.32 37.5,-244.32 31.5,-244.32 25.5,-238.32 25.5,-232.32 25.5,-232.32 25.5,-219.24 25.5,-219.24 25.5,-213.24 31.5,-207.24 37.5,-207.24 37.5,-207.24 191.1,-207.24 191.1,-207.24 197.1,-207.24 203.1,-213.24 203.1,-219.24 203.1,-219.24 203.1,-232.32 203.1,-232.32 203.1,-238.32 197.1,-244.32 191.1,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">objc dynamic calls</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 modelled message hops</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-275.88C114.3,-269.12 114.3,-261.26 114.3,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-254.32 114.3,-246.32 111.5,-254.32 117.1,-254.32"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M193.72,-175.24C193.72,-175.24 34.88,-175.24 34.88,-175.24 28.88,-175.24 22.88,-169.24 22.88,-163.24 22.88,-163.24 22.88,-150.16 22.88,-150.16 22.88,-144.16 28.88,-138.16 34.88,-138.16 34.88,-138.16 193.72,-138.16 193.72,-138.16 199.72,-138.16 205.72,-144.16 205.72,-150.16 205.72,-150.16 205.72,-163.24 205.72,-163.24 205.72,-169.24 199.72,-175.24 193.72,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">any over 3 words boxes</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">3 boxes against 0 for Circle</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-206.8C114.3,-200.04 114.3,-192.18 114.3,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-185.24 114.3,-177.24 111.5,-185.24 117.1,-185.24"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M204.6,-106.16C204.6,-106.16 24,-106.16 24,-106.16 18,-106.16 12,-100.16 12,-94.16 12,-94.16 12,-81.08 12,-81.08 12,-75.08 18,-69.08 24,-69.08 24,-69.08 204.6,-69.08 204.6,-69.08 210.6,-69.08 216.6,-75.08 216.6,-81.08 216.6,-81.08 216.6,-94.16 216.6,-94.16 216.6,-100.16 210.6,-106.16 204.6,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">copy on write shape</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sizes 1 2 3 4 copy 10 modelled</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-137.72C114.3,-130.96 114.3,-123.1 114.3,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-116.16 114.3,-108.16 111.5,-116.16 117.1,-116.16"/>
+</g>
+<g id="node6" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M206.47,-37.08C206.47,-37.08 22.12,-37.08 22.12,-37.08 16.12,-37.08 10.12,-31.08 10.12,-25.08 10.12,-25.08 10.12,-12 10.12,-12 10.12,-6 16.12,0 22.12,0 22.12,0 206.47,0 206.47,0 212.47,0 218.47,-6 218.47,-12 218.47,-12 218.47,-25.08 218.47,-25.08 218.47,-31.08 212.47,-37.08 206.47,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">profile on release</text>
+<text xml:space="preserve" text-anchor="middle" x="114.3" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">never benchmark a debug build</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M114.3,-68.64C114.3,-61.88 114.3,-54.02 114.3,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="117.1,-47.08 114.3,-39.08 111.5,-47.08 117.1,-47.08"/>
+</g>
+</g>
+</svg>

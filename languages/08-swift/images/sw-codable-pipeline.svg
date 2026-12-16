@@ -1,0 +1,48 @@
+<svg role="img" width="306pt" height="349pt"
+ viewBox="0.00 0.00 306.00 349.00" xmlns="http://www.w3.org/2000/svg">
+<title>Codable synthesis traced as a labelled model: a three field JSON object decodes into a User with no hand written mapping, snake case keys display_name and user_id become displayName and userId, a custom decoder turns the price string into Decimal and missing or null tags into an empty list, a strict Status loses archived where the unknown fallback keeps it, and a safe list of three elements keeps two after dropping one malformed element.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 331.4)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-331.4 287.85,-331.4 287.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M216.23,-313.4C216.23,-313.4 53.62,-313.4 53.62,-313.4 47.62,-313.4 41.63,-307.4 41.63,-301.4 41.63,-301.4 41.63,-288.32 41.63,-288.32 41.63,-282.32 47.63,-276.32 53.63,-276.32 53.63,-276.32 216.23,-276.32 216.23,-276.32 222.23,-276.32 228.23,-282.32 228.23,-288.32 228.23,-288.32 228.23,-301.4 228.23,-301.4 228.23,-307.4 222.23,-313.4 216.23,-313.4"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-296.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">synthesised decode</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-282.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">User id name email, 3 fields</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M205.35,-244.32C205.35,-244.32 64.5,-244.32 64.5,-244.32 58.5,-244.32 52.5,-238.32 52.5,-232.32 52.5,-232.32 52.5,-219.24 52.5,-219.24 52.5,-213.24 58.5,-207.24 64.5,-207.24 64.5,-207.24 205.35,-207.24 205.35,-207.24 211.35,-207.24 217.35,-213.24 217.35,-219.24 217.35,-219.24 217.35,-232.32 217.35,-232.32 217.35,-238.32 211.35,-244.32 205.35,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">snake case conversion</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">displayName and userId</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-275.88C134.93,-269.12 134.93,-261.26 134.93,-253.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-254.32 134.93,-246.32 132.13,-254.32 137.73,-254.32"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M257.85,-175.24C257.85,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 257.85,-138.16 257.85,-138.16 263.85,-138.16 269.85,-144.16 269.85,-150.16 269.85,-150.16 269.85,-163.24 269.85,-163.24 269.85,-169.24 263.85,-175.24 257.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">custom Product decode</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">price string to Decimal, tags default empty</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-206.8C134.93,-200.04 134.93,-192.18 134.93,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-185.24 134.93,-177.24 132.13,-185.24 137.73,-185.24"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M236.1,-106.16C236.1,-106.16 33.75,-106.16 33.75,-106.16 27.75,-106.16 21.75,-100.16 21.75,-94.16 21.75,-94.16 21.75,-81.08 21.75,-81.08 21.75,-75.08 27.75,-69.08 33.75,-69.08 33.75,-69.08 236.1,-69.08 236.1,-69.08 242.1,-69.08 248.1,-75.08 248.1,-81.08 248.1,-81.08 248.1,-94.16 248.1,-94.16 248.1,-100.16 242.1,-106.16 236.1,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Status archived</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">strict fails, unknown fallback keeps</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-137.72C134.93,-130.96 134.93,-123.1 134.93,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-116.16 134.93,-108.16 132.13,-116.16 137.73,-116.16"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M201.6,-37.08C201.6,-37.08 68.25,-37.08 68.25,-37.08 62.25,-37.08 56.25,-31.08 56.25,-25.08 56.25,-25.08 56.25,-12 56.25,-12 56.25,-6 62.25,0 68.25,0 68.25,0 201.6,0 201.6,0 207.6,0 213.6,-6 213.6,-12 213.6,-12 213.6,-25.08 213.6,-25.08 213.6,-31.08 207.6,-37.08 201.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Safe list of 3</text>
+<text xml:space="preserve" text-anchor="middle" x="134.93" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">keeps a and c, drops 1</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.93,-68.64C134.93,-61.88 134.93,-54.02 134.93,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="137.73,-47.08 134.93,-39.08 132.13,-47.08 137.73,-47.08"/>
+</g>
+</g>
+</svg>
