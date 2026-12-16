@@ -511,26 +511,26 @@ SIM = "systems-simulation/"
 SIB = "systems-simulation/ssg-517-question-bank#"
 
 _network = [
-  S("Activity on node and activity on arrow", PS + "08-network-diagrams-1#AOA and AON side by side", "AON draws each activity as a box; AOA draws it as an arrow between two events.", True),
-  S("Dummy activities", PS + "09-network-diagrams-2#What a dummy activity is", "A dummy is a zero-time arrow in an AOA diagram, used to keep activities apart or to show a dependency.", False),
+  S("Activity on node and activity on arrow", PS + "09-network-diagrams-2#AOA and AON side by side", "AON draws each activity as a box; AOA draws it as an arrow between two events.", True),
+  S("Dummy activities", PS + "10-network-diagrams-3#What a dummy activity is", "A dummy is a zero-time arrow in an AOA diagram, used to keep activities apart or to show a dependency.", False),
 ]
 _charts = [
-  S("The bar (Gantt) chart", PS + "33-bar-charts-line-of-balance-and-time-location-charts#The bar chart (Gantt chart)", "A bar chart draws each activity as a bar along a time line."),
-  S("What a bar chart is good and bad at", PS + "33-bar-charts-line-of-balance-and-time-location-charts#What a bar chart is good and bad at", "It is easy to read, but it hides which activities depend on which."),
-  S("Line of balance", PS + "33-bar-charts-line-of-balance-and-time-location-charts#Line of balance", "Line of balance plots repeated units, such as floors of a building, against time, one line per crew."),
-  S("Time-location charts", PS + "33-bar-charts-line-of-balance-and-time-location-charts#Time-location charts", "A time-location chart plots where along a road or pipeline the work is, against time."),
-  S("Which chart for which project", PS + "33-bar-charts-line-of-balance-and-time-location-charts#Which chart for which project?", "Bar charts suit most projects, line of balance repeated units, and time-location charts long linear jobs."),
+  S("The bar (Gantt) chart", PS + "35-bar-charts-line-of-balance-and-time-location-charts#The bar chart (Gantt chart)", "A bar chart draws each activity as a bar along a time line."),
+  S("What a bar chart is good and bad at", PS + "35-bar-charts-line-of-balance-and-time-location-charts#What a bar chart is good and bad at", "It is easy to read, but it hides which activities depend on which."),
+  S("Line of balance", PS + "35-bar-charts-line-of-balance-and-time-location-charts#Line of balance", "Line of balance plots repeated units, such as floors of a building, against time, one line per crew."),
+  S("Time-location charts", PS + "35-bar-charts-line-of-balance-and-time-location-charts#Time-location charts", "A time-location chart plots where along a road or pipeline the work is, against time."),
+  S("Which chart for which project", PS + "35-bar-charts-line-of-balance-and-time-location-charts#Which chart for which project?", "Bar charts suit most projects, line of balance repeated units, and time-location charts long linear jobs."),
 ]
 _ev = [
-  S("The three measures", PS + "37-earned-value#The three measures", "Planned value, earned value and actual cost say what should be done, what is done, and what it cost."),
-  S("The two variances", PS + "37-earned-value#The two variances", "Schedule variance is $SV = EV - PV$ and cost variance is $CV = EV - AC$; a negative one means behind or over budget."),
-  S("The two indices", PS + "37-earned-value#The two indices", "$SPI = \\dfrac{EV}{PV}$ and $CPI = \\dfrac{EV}{AC}$; below 1 means behind schedule or over budget."),
-  S("Reading all four together", PS + "37-earned-value#Reading all four together", "The variances and indices together tell you how a project is really doing."),
+  S("The three measures", PS + "39-earned-value#The three measures", "Planned value, earned value and actual cost say what should be done, what is done, and what it cost."),
+  S("The two variances", PS + "39-earned-value#The two variances", "Schedule variance is $SV = EV - PV$ and cost variance is $CV = EV - AC$; a negative one means behind or over budget."),
+  S("The two indices", PS + "39-earned-value#The two indices", "$SPI = \\dfrac{EV}{PV}$ and $CPI = \\dfrac{EV}{AC}$; below 1 means behind schedule or over budget."),
+  S("Reading all four together", PS + "39-earned-value#Reading all four together", "The variances and indices together tell you how a project is really doing."),
 ]
 _ms = [
-  S("The master schedule", PS + "34-the-master-schedule#What the master schedule is", "The master schedule is the main plan every other schedule and report is drawn from."),
-  S("The schedules that come out of it", PS + "34-the-master-schedule#The schedules that come out of it", "Resource, cost and procurement schedules are all produced from the master schedule."),
-  S("Scheduling software", PS + "34-the-master-schedule#Scheduling software", "Tools like MS Project draw the network, compute the critical path and print the reports."),
+  S("The master schedule", PS + "36-the-master-schedule#What the master schedule is", "The master schedule is the main plan every other schedule and report is drawn from."),
+  S("The schedules that come out of it", PS + "36-the-master-schedule#The schedules that come out of it", "Resource, cost and procurement schedules are all produced from the master schedule."),
+  S("Scheduling software", PS + "36-the-master-schedule#Scheduling software", "Tools like MS Project draw the network, compute the critical path and print the reports."),
 ]
 _p = lambda yr, what: (f"{yr} {what}", PSB + (f"{yr} paper" if yr != "2020/21" else "2020/21 marking scheme"))
 
@@ -555,15 +555,15 @@ SUBTOPICS.update({
       S("Why estimating at the bottom works", PS + "06-work-breakdown-structure#Why estimating at the bottom works", "Small pieces are easier to estimate, and their totals add up to the project."),
     ], past=[_p("2019/20", "Q3(a): explain the WBS"), _p("2024/25", "Q3(a): network terms and the WBS")]),
     "Scheduling and control models": dict(subs=_network + [
-      S("Types of dependency", PS + "10-types-of-dependency#The four side by side", "Mandatory, discretionary, external and internal dependencies say why one activity must wait for another.", True),
-      S("Precedence relationships", PS + "11-precedence-relationships-1#The four relationships", "Finish-to-start, start-to-start, finish-to-finish and start-to-finish, with leads and lags.", True),
-      S("CPM: the forward pass", PS + "13-critical-path-method-1#The two earliest times", "The forward pass works out each activity's earliest start and finish.", True),
-      S("CPM: the backward pass, float and the critical path", PS + "14-critical-path-method-2#The critical path", "The backward pass gives the latest times; activities with zero float form the critical path.", True),
-      S("Laying out a CPM exam answer", PS + "16-critical-path-method-4#How to lay out an exam answer", "Draw the network, list the paths, do both passes in one table, then state and check the answer.", True),
-      S("PERT: the three-point estimate", PS + "17-pert-1#The three estimates", "Optimistic, most likely and pessimistic times give the expected time $\\dfrac{a + 4m + b}{6}$.", True),
-      S("PERT: probability of finishing", PS + "18-pert-2#The four steps", "Add the critical path's variances, then use the normal table to find the chance of meeting a deadline.", True),
-      S("PERT when several paths matter", PS + "19-pert-3#Every path on its own", "Near-critical paths can also run late, so each path's chance is worked out and multiplied.", True),
-      S("CPM and PERT compared", PS + "21-cpm-and-pert-compared#The five differences", "CPM uses one fixed time per activity; PERT uses three estimates and probabilities.", True),
+      S("Types of dependency", PS + "11-types-of-dependency#The four side by side", "Mandatory, discretionary, external and internal dependencies say why one activity must wait for another.", True),
+      S("Precedence relationships", PS + "12-precedence-relationships-1#The four relationships", "Finish-to-start, start-to-start, finish-to-finish and start-to-finish, with leads and lags.", True),
+      S("CPM: the forward pass", PS + "14-critical-path-method-1#The two earliest times", "The forward pass works out each activity's earliest start and finish.", True),
+      S("CPM: the backward pass, float and the critical path", PS + "15-critical-path-method-2#The critical path", "The backward pass gives the latest times; activities with zero float form the critical path.", True),
+      S("Laying out a CPM exam answer", PS + "18-critical-path-method-5#How to lay out an exam answer", "Draw the network, list the paths, do both passes in one table, then state and check the answer.", True),
+      S("PERT: the three-point estimate", PS + "19-pert-1#The three estimates", "Optimistic, most likely and pessimistic times give the expected time $\\dfrac{a + 4m + b}{6}$.", True),
+      S("PERT: probability of finishing", PS + "20-pert-2#The four steps", "Add the critical path's variances, then use the normal table to find the chance of meeting a deadline.", True),
+      S("PERT when several paths matter", PS + "21-pert-3#Every path on its own", "Near-critical paths can also run late, so each path's chance is worked out and multiplied.", True),
+      S("CPM and PERT compared", PS + "23-cpm-and-pert-compared#The five differences", "CPM uses one fixed time per activity; PERT uses three estimates and probabilities.", True),
     ], past=[
       ("2020/21 Q1: CPM and crashing", PSB + "Question 1: CPM and crashing"),
       ("2020/21 Q2: PERT, power plant", PSB + "Question 2: PERT, power plant"),
@@ -573,22 +573,22 @@ SUBTOPICS.update({
       _p("2024/25", "Q1(b): CPM against PERT; Q3(b): e-library PERT; Q4: three-point estimate and a software CPM"),
     ]),
     "Activity on arrow (AOA)": dict(subs=_network + [
-      S("CPM on an arrow diagram", PS + "15-critical-path-method-3#The two rules in words", "On an arrow diagram the passes are done on events, and the activities' times are read off them.", True),
+      S("CPM on an arrow diagram", PS + "16-critical-path-method-3#The two rules in words", "On an arrow diagram the passes are done on events, and the activities' times are read off them.", True),
     ]),
     "Activity on node (AON)": dict(subs=_network + [
-      S("CPM on a node diagram", PS + "13-critical-path-method-1#The forward pass on the diagram", "On a node diagram each box carries its own earliest and latest times.", True),
+      S("CPM on a node diagram", PS + "14-critical-path-method-1#The forward pass on the diagram", "On a node diagram each box carries its own earliest and latest times.", True),
     ], past=[_p("2019/20", "Q3(b): the Laralek project as AON")]),
     "Bar charts": dict(subs=_charts),
     "Line of balance": dict(subs=_charts),
     "Time and location charts": dict(subs=_charts),
     "Allocation of resources": dict(subs=[
-      S("Resource allocation, loading and scheduling", PS + "25-resources-1#Four short notes", "Short notes on the resource terms the papers ask for again and again.", True),
-      S("Workload", PS + "25-resources-1#Workload: a worked example", "Workload is the hours each person or machine is busy, added up day by day.", True),
-      S("Time-constrained or resource-constrained", PS + "26-resources-2#Time-constrained or resource-constrained?", "Either the finish date is fixed and resources flex, or the resources are fixed and the finish date moves.", True),
-      S("Smoothing and levelling", PS + "27-smoothing-and-levelling#What smoothing and levelling are", "Smoothing evens out resource use within the float; levelling delays work when there isn't enough."),
-      S("Priority rules: RAF and SAF", PS + "28-priority-rules-1#RAF: the resource allocation factor", "Priority rules decide which waiting activity gets scarce resources first.", True),
-      S("Scaled factors and CAF", PS + "29-priority-rules-2#The scaling formulas", "Scaling puts RAF and SAF on the same range so they can be combined into CAF.", True),
-      S("Brooks' algorithm", PS + "30-brooks-algorithm-1#The five steps", "Brooks' algorithm schedules day by day, starting the highest-priority activities that resources allow.", True),
+      S("Resource allocation, loading and scheduling", PS + "27-resources-1#Four short notes", "Short notes on the resource terms the papers ask for again and again.", True),
+      S("Workload", PS + "27-resources-1#Workload: a worked example", "Workload is the hours each person or machine is busy, added up day by day.", True),
+      S("Time-constrained or resource-constrained", PS + "28-resources-2#Time-constrained or resource-constrained?", "Either the finish date is fixed and resources flex, or the resources are fixed and the finish date moves.", True),
+      S("Smoothing and levelling", PS + "29-smoothing-and-levelling#What smoothing and levelling are", "Smoothing evens out resource use within the float; levelling delays work when there isn't enough."),
+      S("Priority rules: RAF and SAF", PS + "30-priority-rules-1#RAF: the resource allocation factor", "Priority rules decide which waiting activity gets scarce resources first.", True),
+      S("Scaled factors and CAF", PS + "31-priority-rules-2#The scaling formulas", "Scaling puts RAF and SAF on the same range so they can be combined into CAF.", True),
+      S("Brooks' algorithm", PS + "32-brooks-algorithm-1#The five steps", "Brooks' algorithm schedules day by day, starting the highest-priority activities that resources allow.", True),
     ], past=[
       ("2019/20 Q1: resource-constrained scheduling", PSB + "Question 1 (40 marks): resource-constrained scheduling"),
       ("2020/21 Q4: resource-constrained scheduling", PSB + "Question 4: resource-constrained scheduling"),
@@ -597,10 +597,10 @@ SUBTOPICS.update({
       _p("2024/25", "Q5: resource short notes and workload"),
     ]),
     "Optimal schedules": dict(subs=[
-      S("What crashing is", PS + "22-crashing-1#What crashing is", "Crashing spends extra money to shorten activities so the project finishes sooner.", True),
-      S("The cost slope", PS + "22-crashing-1#The cost slope", "The cost slope is the extra cost per day saved: crash cost minus normal cost, over time saved.", True),
-      S("Why total cost is U-shaped", PS + "22-crashing-1#Why total cost is U-shaped", "Direct costs rise as you crash while indirect costs fall, so there is a cheapest duration.", True),
-      S("The crashing steps", PS + "23-crashing-2#The six steps", "Crash the cheapest critical activity one day at a time, checking the critical path after each day.", True),
+      S("What crashing is", PS + "24-crashing-1#What crashing is", "Crashing spends extra money to shorten activities so the project finishes sooner.", True),
+      S("The cost slope", PS + "24-crashing-1#The cost slope", "The cost slope is the extra cost per day saved: crash cost minus normal cost, over time saved.", True),
+      S("Why total cost is U-shaped", PS + "24-crashing-1#Why total cost is U-shaped", "Direct costs rise as you crash while indirect costs fall, so there is a cheapest duration.", True),
+      S("The crashing steps", PS + "25-crashing-2#The six steps", "Crash the cheapest critical activity one day at a time, checking the critical path after each day.", True),
     ], past=[("2020/21 Q1: CPM and crashing", PSB + "Question 1: CPM and crashing"), _p("2023/24", "Q1(b): crashing a software project")]),
     "Documentation and reporting": dict(subs=_ms),
     "Time and cost control": dict(subs=_ev),
@@ -858,15 +858,15 @@ SUBTOPICS.update({
       S("Inside and outside the organisation", PS + "02-the-project-environment#Outside the organisation", "Culture, structure and strategy inside; laws, markets and the economy outside."),
     ]),
     "Project selection": dict(subs=[
-      S("Scoring models", PS + "32-project-scoring-models#What a scoring model is", "A scoring model rates each candidate project on weighted criteria and picks the highest.", True),
-      S("A worked example", PS + "32-project-scoring-models#A worked example", "Projects scored and ranked with the formula from the paper.", True),
-    ], past=[("The 2024/25 answer (worked in the lesson)", PS + "32-project-scoring-models#The 2024/25 answer")]),
+      S("Scoring models", PS + "34-project-scoring-models#What a scoring model is", "A scoring model rates each candidate project on weighted criteria and picks the highest.", True),
+      S("A worked example", PS + "34-project-scoring-models#A worked example", "Projects scored and ranked with the formula from the paper.", True),
+    ], past=[("The 2024/25 answer (worked in the lesson)", PS + "34-project-scoring-models#The 2024/25 answer")]),
     "Project management organisation": dict(subs=[
       S("Project management and the project manager", PS + "02-the-project-environment#Project management and the project manager", "What project management covers and what the project manager is responsible for."),
     ]),
     "Project definition": dict(subs=_513("Project definition")),
     "Project time estimation": dict(subs=[s for s in _513("Scheduling and control models") if "PERT" in s[0]] + [
-      S("PERT on costs", PS + "20-pert-4#What PERT on costs is", "The same three-estimate method, used to find the chance the total cost lands in a range.", True),
+      S("PERT on costs", PS + "22-pert-4#What PERT on costs is", "The same three-estimate method, used to find the chance the total cost lands in a range.", True),
     ]),
     "Project cost estimation": dict(subs=[
       S("Expert judgement and analogy", EE + "19-cost-estimation-1#A2. Analogy (comparative) estimation", "Estimating from experience, or from the cost of a similar past project."),

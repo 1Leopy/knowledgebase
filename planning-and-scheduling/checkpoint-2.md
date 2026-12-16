@@ -6,7 +6,7 @@ minutes: 60
 
 # SSG 513 Checkpoint 2: Networks, CPM and PERT
 
-A 1-hour test on lessons 01 to 21: dependency types and precedence relationships, the full critical path method on box and arrow diagrams, PERT estimates, probabilities, all-paths chances, costs and parameters, and CPM against PERT. Take it when you have finished lesson 21, before crashing.
+A 1-hour test on lessons 01 to 23: dependency types and precedence relationships, the full critical path method on box and arrow diagrams, PERT estimates, probabilities, all-paths chances, costs and parameters, and CPM against PERT. Take it when you have finished lesson 23, before crashing.
 
 **Instructions:** answer **all 20 questions**. The paper is out of 60 marks. Time allowed: **1 hour**; you can pause it. Have paper, a pen and a calculator ready. The short questions are marked for you; for the longer ones, write your answer on paper, then mark yourself against the worked answer after you submit. All the questions use fresh examples, so you apply what you learned rather than remember the lessons' own examples.
 
@@ -18,7 +18,7 @@ An activity has a = 2, m = 6 and b = 14 days. What is its expected time? (3 mark
 
 $t_e = (2 + 4 \times 6 + 14)/6 = 40/6 \approx \mathbf{6.67}$ **days**.
 
-**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]].
+**Revise:** [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 </details>
 
@@ -30,7 +30,7 @@ An activity has a = 3, m = 5 and b = 12 days. What is its variance? (3 marks)
 
 $\sigma = (12 - 3)/6 = 1.5$, so $V = 1.5^2 = \mathbf{2.25}$. The most likely time plays no part in the variance.
 
-**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]].
+**Revise:** [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 </details>
 
@@ -42,7 +42,7 @@ A project's critical path has expected time 25 days and variance 9. Given Φ(1) 
 
 $\sigma = 3$, so $Z = (28 - 25)/3 = 1$ and $P = \Phi(1) = \mathbf{0.8413}$, about $84\%$.
 
-**Revise:** [[planning-and-scheduling/18-pert-2|18 — PERT 2]].
+**Revise:** [[planning-and-scheduling/20-pert-2|20 — PERT 2]].
 
 </details>
 
@@ -54,7 +54,7 @@ A critical path has activities with variances 1, 4 and 4. What is the project's 
 
 **3 days**. Add variances, then take one square root: $\sqrt{1 + 4 + 4} = \sqrt{9} = 3$. Adding standard deviations ($1 + 2 + 2 = 5$) would be wrong.
 
-**Revise:** [[planning-and-scheduling/18-pert-2|18 — PERT 2]].
+**Revise:** [[planning-and-scheduling/20-pert-2|20 — PERT 2]].
 
 </details>
 
@@ -66,7 +66,7 @@ A project has two independent paths. Path 1: mean 20 days, variance 4. Path 2: m
 
 Path 1: $Z = (23 - 20)/2 = 1.5$, $P = 0.9332$. Path 2: $Z = (23 - 22)/3 = 0.33$, $P = 0.6306$. Both must finish: $0.9332 \times 0.6306 \approx \mathbf{0.5884}$. The near-critical path nearly halves the confidence.
 
-**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]].
+**Revise:** [[planning-and-scheduling/21-pert-3|21 — PERT 3]].
 
 </details>
 
@@ -78,7 +78,7 @@ A project has expected time 35 days and standard deviation 2 days. Using Z = 1.6
 
 $T = 35 + 1.64 \times 2 = \mathbf{38.28}$ **days** — promise day $39$ in whole days, rounding up so the confidence is not dropped below.
 
-**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]].
+**Revise:** [[planning-and-scheduling/21-pert-3|21 — PERT 3]].
 
 </details>
 
@@ -90,7 +90,7 @@ An activity's cost estimates are optimistic N12,000, most likely N18,000 and pes
 
 $(12 + 4 \times 18 + 30)/6 = 114/6 = \mathbf{19}$ thousand naira — the same weighted average as for times, on money (thousands throughout).
 
-**Revise:** [[planning-and-scheduling/20-pert-4|20 — PERT 4]].
+**Revise:** [[planning-and-scheduling/22-pert-4|22 — PERT 4]].
 
 </details>
 
@@ -102,7 +102,7 @@ An activity's estimates are a = 3t, m = 4t, b = 9t. Its expected time is ___ and
 
 $t_e = (3t + 16t + 9t)/6 = 28t/6 = \mathbf{14t/3}$; $\sigma = (9t - 3t)/6 = \mathbf{t}$.
 
-**Revise:** [[planning-and-scheduling/20-pert-4|20 — PERT 4]].
+**Revise:** [[planning-and-scheduling/22-pert-4|22 — PERT 4]].
 
 </details>
 
@@ -119,7 +119,7 @@ A team is writing flight software for a satellite model that has never flown, an
 
 PERT: durations are genuinely uncertain with no timing history, and the question asked is a probability by a date — three estimates and a beta distribution, not one fixed time.
 
-**Revise:** [[planning-and-scheduling/21-cpm-and-pert-compared|21 — CPM and PERT Compared]].
+**Revise:** [[planning-and-scheduling/23-cpm-and-pert-compared|23 — CPM and PERT Compared]].
 
 </details>
 
@@ -131,7 +131,7 @@ A project: A 2 days (no predecessor), B 3 days (after A), C 5 days (after A), D 
 
 **7**: B finishes at $2 + 3 = 5$ and C at $2 + 5 = 7$, so D starts at $\max(5, 7) = 7$.
 
-**Revise:** [[planning-and-scheduling/13-critical-path-method-1|13 — Critical Path Method 1]].
+**Revise:** [[planning-and-scheduling/14-critical-path-method-1|14 — Critical Path Method 1]].
 
 </details>
 
@@ -143,7 +143,7 @@ For the project in question 10 (A 2; B 3 after A; C 5 after A; D 2 after B and C
 
 **2 days**. Backwards: D runs $7$–$9$, so C's LF is $7$ (LS $2$) and B's LF is also D's LS, $7$, giving LS $= 7 - 3 = 4$. Float $= 4 - 2 = 2$.
 
-**Revise:** [[planning-and-scheduling/14-critical-path-method-2|14 — Critical Path Method 2]].
+**Revise:** [[planning-and-scheduling/15-critical-path-method-2|15 — Critical Path Method 2]].
 
 </details>
 
@@ -155,7 +155,7 @@ An arrow network has activities 1-2 = 3, 1-3 = 6, 2-4 = 4 and 3-4 = 2 (days). Ho
 
 **8 days**. Event $2$ is at $3$ and event $3$ at $6$, so event $4$ is $\max(3 + 4,\ 6 + 2) = 8$.
 
-**Revise:** [[planning-and-scheduling/15-critical-path-method-3|15 — Critical Path Method 3]].
+**Revise:** [[planning-and-scheduling/16-critical-path-method-3|16 — Critical Path Method 3]].
 
 </details>
 
@@ -172,7 +172,7 @@ A network's paths are 22, 25, 19 and 25 days long. Which statement is true?
 
 The longest path sets the duration, and both $25$-day paths are critical. A tie doubles the watch-list; it does not remove the critical path.
 
-**Revise:** [[planning-and-scheduling/16-critical-path-method-4|16 — Critical Path Method 4]].
+**Revise:** [[planning-and-scheduling/18-critical-path-method-5|18 — Critical Path Method 5]].
 
 </details>
 
@@ -184,7 +184,7 @@ A takes 5 days and starts the project. B takes 4 days, linked by SS(A,B) = 3. C 
 
 **11 days**. B starts at $0 + 3 = 3$ and finishes at $7$. C starts at $7 + 2 = 9$ and finishes at $11$.
 
-**Revise:** [[planning-and-scheduling/12-precedence-relationships-2|12 — Precedence Relationships 2]].
+**Revise:** [[planning-and-scheduling/13-precedence-relationships-2|13 — Precedence Relationships 2]].
 
 </details>
 
@@ -196,7 +196,7 @@ Activity A runs from day 0 to day 5. Activity B takes 3 days and is linked by FF
 
 Day **7**: B cannot finish before A finishes ($5$) plus the gap ($2$). Its start is $7 - 3 = 4$.
 
-**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]].
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-1|12 — Precedence Relationships 1]].
 
 </details>
 
@@ -214,7 +214,7 @@ What to check:
 - D starting at $7$, after both B (finishes $5$) and C (finishes $7$), ending the project at day $9$;
 - B's float of $2$ days shown as the thin line from $5$ to $7$.
 
-**Revise:** [[planning-and-scheduling/14-critical-path-method-2|14 — Critical Path Method 2]] (the times this chart is drawn from).
+**Revise:** [[planning-and-scheduling/15-critical-path-method-2|15 — Critical Path Method 2]] (the times this chart is drawn from).
 
 </details>
 
@@ -231,7 +231,7 @@ A team decides to paint office corridors block by block in one direction, becaus
 
 Discretionary and internal: a chosen order inside the project, possible the other way round — soft logic, which must be documented because it limits later options.
 
-**Revise:** [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]].
+**Revise:** [[planning-and-scheduling/11-types-of-dependency|11 — Types of Dependency]].
 
 </details>
 

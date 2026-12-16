@@ -305,6 +305,6 @@ You can sort environment factors, separate the look-alike terms, and tell tools 
 
 **Level:** Beginner. **Covers:** internal and external environment factors, product and outcome, project, program and portfolio, project management, and tools against techniques, with an everyday picture, a terms list and three traced sorting examples (the fence's surroundings, a borehole project, and one fence inside a program inside a portfolio).
 
-**Where it sits:** lesson 2 of 35, in part 1 (projects and project management).
+**Where it sits:** lesson 2 of 43, in part 1 (projects and project management).
 
 **Source:** the author's own SSG 513 study notes, section 1. Brought to standard on 2026-12-13: an everyday picture, a terms list, three traced examples with the environment picture from `scripts/diagrams/planning_scheduling.py`, pitfalls extended from three to six, and a limits section. Existing quiz ids are unchanged; one question was added.

@@ -35,7 +35,7 @@ Give four differences between CPM and PERT. (4 marks)
 
 Any four, one mark each: CPM uses one fixed (deterministic) time per activity, PERT three times on a beta distribution (probabilistic); CPM suits repetitive known work such as construction, PERT new uncertain work such as research; CPM answers how to trade time against cost (crashing), PERT the chance of finishing by a date; CPM came from Du Pont in 1957 for plant shutdowns, PERT from the US Navy in 1958 for Polaris.
 
-**Revise:** [[planning-and-scheduling/21-cpm-and-pert-compared|21 — CPM and PERT Compared]].
+**Revise:** [[planning-and-scheduling/23-cpm-and-pert-compared|23 — CPM and PERT Compared]].
 
 </details>
 
@@ -54,7 +54,7 @@ An AOA network (hours) has activities: A 1-2 24; B 2-3 16; C 2-6 16; D 2-8 40; E
 
 **Critical path (2 marks).** A-E-N-Q-S-T-U: $1$-$2$-$9$-$10$-$12$-$13$-$14$-$15$, length $24 + 24 + 16 + 24 + 8 + 16 + 8 = 120$ hours.
 
-**Revise:** [[planning-and-scheduling/15-critical-path-method-3|15 — Critical Path Method 3]].
+**Revise:** [[planning-and-scheduling/16-critical-path-method-3|16 — Critical Path Method 3]].
 
 </details>
 
@@ -69,7 +69,7 @@ W: $(0.7 + 20)/5 = 4.14$. X: $(0.9 + 16)/4 = 4.225$. Y: $(0.6 + 28)/7 \approx 4.
 
 Comment (3 marks): Z wins on cheapness despite the lowest success chance — the formula barely rewards $P$, since it adds at most $1$ against a doubled payoff (1); X and W differ by only $0.085$, inside estimating error, so risk or strategic fit could reverse them (1); Y's biggest payoff is dragged down by its cost (1).
 
-**Revise:** [[planning-and-scheduling/32-project-scoring-models|32 — Project Scoring Models]].
+**Revise:** [[planning-and-scheduling/34-project-scoring-models|34 — Project Scoring Models]].
 
 </details>
 
@@ -110,7 +110,7 @@ Explain the four types of dependency, with one example of each. (6 marks)
 
 Mandatory (hard logic): required by contract or the nature of the work — the ceiling cannot be built before the walls. Discretionary (soft/preferred logic): the team's chosen order, documented because it limits later options — painting rooms in a set sequence. External: depends on outsiders — a delivery or a permit. Internal: between the project's own activities — testing after the team's coding. Types can overlap: wood delivery is external and mandatory at once.
 
-**Revise:** [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]].
+**Revise:** [[planning-and-scheduling/11-types-of-dependency|11 — Types of Dependency]].
 
 </details>
 
@@ -127,7 +127,7 @@ An activity's estimates are a = t² − t, m = t, b = t² + t. Find its expected
 
 **Probability (5 marks):** $Z = \dfrac{(t^2 + 2t) - (t^2+2t)/3}{t/3} = \dfrac{\frac{2}{3}(t^2 + 2t)}{t/3} = 2(t + 2)$, so $P = \Phi(2(t+2))$ — practically $1$ for any positive $t$ (at $t = 1$, $\Phi(6)$).
 
-**Revise:** [[planning-and-scheduling/20-pert-4|20 — PERT 4]].
+**Revise:** [[planning-and-scheduling/22-pert-4|22 — PERT 4]].
 
 </details>
 
@@ -142,7 +142,7 @@ Write short notes on: activity, event, critical path, and work breakdown structu
 
 Any four points across the four terms, two marks each: **activity** — work that takes time (2), shown as a box (AON) or arrow (AOA) (1), with predecessors (1). **Event** — an instant with no duration marking an activity's start or end (2); in AOA activities are named by event pairs (1), events are numbered left to right (1). **Critical path** — the longest path in time (1), zero float throughout (1), its length is the project time (1), a delay on it delays the project (1). **WBS** — the project split level by level into work packages and activities (1), what-not-order, estimates roll up from the bottom (1), defined at dictionary level (1), activities feed the network (1).
 
-**Revise:** [[planning-and-scheduling/08-network-diagrams-1|08 — Network Diagrams 1]], [[planning-and-scheduling/14-critical-path-method-2|14 — Critical Path Method 2]], [[planning-and-scheduling/06-work-breakdown-structure|06 — The Work Breakdown Structure]].
+**Revise:** [[planning-and-scheduling/08-network-diagrams-1|08 — Network Diagrams 1]], [[planning-and-scheduling/15-critical-path-method-2|15 — Critical Path Method 2]], [[planning-and-scheduling/06-work-breakdown-structure|06 — The Work Breakdown Structure]].
 
 </details>
 
@@ -161,7 +161,7 @@ An eleven-activity project has expected times (days) A 5, B 6, C 3, D 5, E 4, F 
 
 **Comment (2 marks):** the critical path alone promises $84\%$; the three near-critical paths are three more ways to be late, which is why the joint figure is lower.
 
-**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]].
+**Revise:** [[planning-and-scheduling/21-pert-3|21 — PERT 3]].
 
 </details>
 
@@ -181,7 +181,7 @@ Explain the three-point estimate and sketch the PERT duration curve for an activ
 - the curve starts at $a$, peaks over $m$, ends at $b$, skewed right with a long tail (3 marks);
 - $t_e = (2 + 4 \times 3 + 7)/6 = 3.5$, marked just right of the peak because $b$ pulls the average (4 marks).
 
-**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]].
+**Revise:** [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 </details>
 
@@ -193,7 +193,7 @@ A software project (weeks): A 3, B 5, C 7 (no predecessors); D 8 after A; E 5 af
 
 **21 weeks**, along C-F-H-J: $7 + 5 + 5 + 4 = 21$ (the other paths are A-D-I $= 17$ and B-E-G-J $= 18$).
 
-**Revise:** [[planning-and-scheduling/16-critical-path-method-4|16 — Critical Path Method 4]].
+**Revise:** [[planning-and-scheduling/18-critical-path-method-5|18 — Critical Path Method 5]].
 
 </details>
 
@@ -205,7 +205,7 @@ For the project in part (b), write the critical path with dashes, like X-Y-Z: __
 
 **C-F-H-J** — the $21$-week path above, zero float throughout.
 
-**Revise:** [[planning-and-scheduling/16-critical-path-method-4|16 — Critical Path Method 4]].
+**Revise:** [[planning-and-scheduling/18-critical-path-method-5|18 — Critical Path Method 5]].
 
 </details>
 
@@ -217,7 +217,7 @@ For the project in part (b), what is activity A's float, in weeks? (4 marks)
 
 **4 weeks**. A-D-I is $17$ weeks against the $21$-week critical path, and on that side path each activity's float equals the $21 - 17 = 4$ gap (check: A has ES $0$, LF $7$, LS $4$).
 
-**Revise:** [[planning-and-scheduling/16-critical-path-method-4|16 — Critical Path Method 4]].
+**Revise:** [[planning-and-scheduling/18-critical-path-method-5|18 — Critical Path Method 5]].
 
 </details>
 
@@ -230,7 +230,7 @@ How should a full CPM answer be laid out in the exam, and how do you check it be
 
 Layout (4 marks): draw the network neat with durations (Start/End nodes included); list paths if the network is small; give one table with ES, EF, LS, LF and float; state duration *and* critical path in words, with units. Checks (4 marks): the longest listed path equals the table's project time; $LS - ES = LF - EF$ in every row; floats along a simple side path equal how much shorter that path is than the critical one.
 
-**Revise:** [[planning-and-scheduling/16-critical-path-method-4|16 — Critical Path Method 4]].
+**Revise:** [[planning-and-scheduling/18-critical-path-method-5|18 — Critical Path Method 5]].
 
 </details>
 
@@ -245,7 +245,7 @@ Write short notes on: resource allocation, resource loading, resource scheduling
 
 Two marks per term: **allocation** — assigning required resources to each activity, right amount at the right time (1), e.g. two workers to B for its duration (1). **Loading** — the amount of a resource the project needs activity by activity and period by period (1), plotted as a histogram/profile (1). **Scheduling** — fixing start/finish times so resource limits are respected or demand is evened (2). **Workload** — total work done, time worked times hours per day (1), in person-hours (1).
 
-**Revise:** [[planning-and-scheduling/25-resources-1|25 — Resources 1]].
+**Revise:** [[planning-and-scheduling/27-resources-1|27 — Resources 1]].
 
 </details>
 
@@ -257,7 +257,7 @@ Josiah works 6 days at 8 hours a day. Oluwatobi and Ginika work 2 hours a day le
 
 **114 hours**. Convert first: the others work $8 - 2 = 6$ h/day, Jesuseun $8/2 = 4$ h/day. Then Josiah $6 \times 8 = 48$; Oluwatobi $4 \times 6 = 24$; Ginika $5 \times 6 = 30$; Jesuseun $3 \times 4 = 12$. Total $48 + 24 + 30 + 12 = 114$.
 
-**Revise:** [[planning-and-scheduling/25-resources-1|25 — Resources 1]].
+**Revise:** [[planning-and-scheduling/27-resources-1|27 — Resources 1]].
 
 </details>
 
@@ -274,6 +274,6 @@ Crash table (naira): A (Tn 4, Tc 2, Cn 4,000, Cc 14,000) starts; B after A (8, 5
 
 **Whether crashing pays (4 marks):** the critical activities are A, C, D; the cheapest critical slope is A's $5{,}000$, above the $3{,}500$ overhead saved per day — so crashing never pays here, and the cheapest plan is the normal $14$ days at $₦60{,}000$. B's $3{,}333$ slope is cheaper but B is not critical; crashing it buys only float. (Forced to $13$ days, crash A once: total $₦61{,}500$.)
 
-**Revise:** [[planning-and-scheduling/23-crashing-2|23 — Crashing 2]].
+**Revise:** [[planning-and-scheduling/25-crashing-2|25 — Crashing 2]].
 
 </details>

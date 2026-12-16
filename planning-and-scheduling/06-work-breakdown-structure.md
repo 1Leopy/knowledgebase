@@ -315,6 +315,6 @@ You can break a project into a WBS and explain the WBS dictionary. **Next:** [[p
 
 **Level:** Beginner. **Covers:** why the WBS comes first, the fence and gate broken down, work packages, decomposition, the WBS dictionary and why bottom-up estimating works, with a cost roll-up worked example and a classroom-block breakdown.
 
-**Where it sits:** lesson 6 of 35, in part 2 (breaking down the work).
+**Where it sits:** lesson 6 of 43, in part 2 (breaking down the work).
 
 **Source:** the author's own SSG 513 study notes, section 2. The fence's grouping into fence, gate and painting is added for this lesson; the eight activities are Class Exercise 2. The tree comes from `scripts/diagrams/planning_scheduling.py`. Brought to standard on 2026-12-13: an everyday picture, three worked examples (tree counts, the asserted cost roll-up picture in the same script, and a classroom block), pitfalls extended from four to six, a limits section, and a worked-problems set. Existing quiz ids are unchanged.

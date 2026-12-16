@@ -24,7 +24,7 @@ Chain A then B then C: A (Tn 3, Tc 2, Cn N1,000, Cc N1,200); B after A (4, 2, N2
 
 **Slopes (6 marks):** A $(1{,}200 - 1{,}000)/(3 - 2) = \mathbf{200}$; B $(3{,}000 - 2{,}000)/(4 - 2) = \mathbf{500}$; C $(1{,}600 - 1{,}500)/(2 - 1) = \mathbf{100}$ naira per day.
 
-**Revise:** [[planning-and-scheduling/22-crashing-1|22 — Crashing 1]].
+**Revise:** [[planning-and-scheduling/24-crashing-1|24 — Crashing 1]].
 
 </details>
 
@@ -36,7 +36,7 @@ For activity C in part (a), what is its cost slope, in naira per day? (8 marks)
 
 **100**: $(1{,}600 - 1{,}500)/(2 - 1) = 100$ naira per day — the cheapest day in the project, and C is on the only (critical) path.
 
-**Revise:** [[planning-and-scheduling/22-crashing-1|22 — Crashing 1]].
+**Revise:** [[planning-and-scheduling/24-crashing-1|24 — Crashing 1]].
 
 </details>
 
@@ -59,7 +59,7 @@ Run the crashing algorithm on the project in part (a) and give the optimum durat
 
 **Optimum (4 marks):** **7 days at N6,900**. Crashing B's two days costs $500$ to save $300$ each time, so the table turns up after day $7$ — shown in the sketch in part (d).
 
-**Revise:** [[planning-and-scheduling/23-crashing-2|23 — Crashing 2]].
+**Revise:** [[planning-and-scheduling/25-crashing-2|25 — Crashing 2]].
 
 </details>
 
@@ -77,7 +77,7 @@ Sketch total cost against duration for the project in part (a) from 9 days down 
 - the U-shape: falling while slopes ($100$, $200$) beat the $₦300$ daily overhead, rising once only B's $500$ remains;
 - the optimum marked at $7$ days, not at full crash.
 
-**Revise:** [[planning-and-scheduling/22-crashing-1|22 — Crashing 1]].
+**Revise:** [[planning-and-scheduling/24-crashing-1|24 — Crashing 1]].
 
 </details>
 
@@ -91,7 +91,7 @@ Activity A finishes on day 12. Activity B follows A by FS with a lag of 3 days. 
 
 Day **15**: $12 + 3$.
 
-**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]].
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-1|12 — Precedence Relationships 1]].
 
 </details>
 
@@ -103,7 +103,7 @@ Activity A starts on day 5. Activity B is linked by SS(A,B) = 2. On what day can
 
 Day **7**: $5 + 2$, counted from A's *start*.
 
-**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]].
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-1|12 — Precedence Relationships 1]].
 
 </details>
 
@@ -115,7 +115,7 @@ Activity A finishes on day 10. Activity B takes 4 days and is linked by FF(A,B) 
 
 Day **7**: B cannot finish before $10 + 1 = 11$, so it starts at $11 - 4 = 7$.
 
-**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]].
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-1|12 — Precedence Relationships 1]].
 
 </details>
 
@@ -127,7 +127,7 @@ Activity A starts on day 4. Activity B takes 2 days and is linked by SF(A,B) = 3
 
 Day **5**: B cannot finish before $4 + 3 = 7$ (A's *start* plus the gap), so it starts at $7 - 2 = 5$.
 
-**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]].
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-1|12 — Precedence Relationships 1]].
 
 </details>
 
@@ -139,7 +139,7 @@ Activity A finishes on day 11. Activity B follows A by FS with a lead of 4 days.
 
 Day **7**: $11 - 4$. A lead overlaps, so it comes off the finish day.
 
-**Revise:** [[planning-and-scheduling/11-precedence-relationships-1|11 — Precedence Relationships 1]].
+**Revise:** [[planning-and-scheduling/12-precedence-relationships-1|12 — Precedence Relationships 1]].
 
 </details>
 
@@ -153,7 +153,7 @@ Two independent paths have means 40 days (variance 25) and 44 days (variance 4).
 
 Path 1: $\sigma = 5$, $Z = (46 - 40)/5 = 1.2$, $P = 0.8849$. Path 2: $\sigma = 2$, $Z = (46 - 44)/2 = 1$, $P = 0.8413$. Both must finish (independent): $0.8849 \times 0.8413 \approx \mathbf{0.7445}$.
 
-**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]].
+**Revise:** [[planning-and-scheduling/21-pert-3|21 — PERT 3]].
 
 </details>
 
@@ -165,7 +165,7 @@ A project has expected time 60 days and standard deviation 5 days. Using Z = 1.6
 
 $T = 60 + 1.64 \times 5 = \mathbf{68.2}$ **days** — promise day $69$ in whole days.
 
-**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]].
+**Revise:** [[planning-and-scheduling/21-pert-3|21 — PERT 3]].
 
 </details>
 
@@ -180,7 +180,7 @@ Explain why multiplying path probabilities needs an independence assumption, and
 
 **Near-critical paths (5 marks):** the project finishes only when *every* path finishes. A path $2$ days shorter but with a much larger variance has a substantial chance of running past the deadline — sometimes as large as the expected-critical path's (its $Z$ at the deadline can be smaller). Ignoring it, as critical-path-only PERT does, overstates the finishing chance.
 
-**Revise:** [[planning-and-scheduling/19-pert-3|19 — PERT 3]].
+**Revise:** [[planning-and-scheduling/21-pert-3|21 — PERT 3]].
 
 </details>
 
@@ -194,7 +194,7 @@ Sule works 6 days at 8 hours a day. Ada works 3 hours a day less than Sule, for 
 
 **85 hours**. Convert first: Ada $8 - 3 = 5$ h/day; Bello $8/2 = 4$ h/day. Sule $6 \times 8 = 48$; Ada $5 \times 5 = 25$; Bello $3 \times 4 = 12$. Total $48 + 25 + 12 = 85$.
 
-**Revise:** [[planning-and-scheduling/25-resources-1|25 — Resources 1]].
+**Revise:** [[planning-and-scheduling/27-resources-1|27 — Resources 1]].
 
 </details>
 
@@ -206,7 +206,7 @@ At their earliest starts, X needs 3 workers and runs days 0 to 5, Y needs 2 work
 
 **5**. Days $3$ to $5$ carry X and Y together: $3 + 2 = 5$. Days $5$ to $7$ carry Y and Z: $4$. The peak sits at the X–Y overlap.
 
-**Revise:** [[planning-and-scheduling/25-resources-1|25 — Resources 1]].
+**Revise:** [[planning-and-scheduling/27-resources-1|27 — Resources 1]].
 
 </details>
 
@@ -218,7 +218,7 @@ One resource: 6 workers. A (3 days, 4 workers, priority 1st), B (2 days, 3 worke
 
 Day **6**. At $0$: A fits (free $2$); B needs $3$ held; C needs $2$ fits (free $0$). At $3$ (A done, free $4$): B starts ($3$–$5$, free $1$); D, now ready, needs $3$, held. At $4$ (C done, free $3$): D fits ($4$–$6$). Finish $6$, against an unconstrained $5$ (A-D).
 
-**Revise:** [[planning-and-scheduling/30-brooks-algorithm-1|30 — Brooks' Algorithm 1]].
+**Revise:** [[planning-and-scheduling/32-brooks-algorithm-1|32 — Brooks' Algorithm 1]].
 
 </details>
 
@@ -237,7 +237,7 @@ An estate developer is building 60 identical houses with the same three trades o
 
 Line of balance: repetitive identical units, one line per trade, slopes are rates and gaps are buffers — a trade falling behind shows immediately as its line flattening against the others.
 
-**Revise:** [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]].
+**Revise:** [[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts|35 — Bar Charts, Line of Balance and Time-Location Charts]].
 
 </details>
 
@@ -249,7 +249,7 @@ On a line-of-balance chart, the foundations trade starts in week 1 and completes
 
 Week $\mathbf{17}$: $1 + 20/1.25 = 1 + 16 = 17$.
 
-**Revise:** [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]].
+**Revise:** [[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts|35 — Bar Charts, Line of Balance and Time-Location Charts]].
 
 </details>
 
@@ -261,7 +261,7 @@ On a time-location chart, a clearing crew starts at week 0 and progresses at 0.6
 
 Week $\mathbf{4.8}$: $8 \times 0.6 = 4.8$ weeks from its start. The line's slope is weeks per kilometre, so position times slope gives the week.
 
-**Revise:** [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]].
+**Revise:** [[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts|35 — Bar Charts, Line of Balance and Time-Location Charts]].
 
 </details>
 
@@ -276,9 +276,9 @@ A painter's coats are uneven because he is inexperienced, not careless. What sho
 
 <details><summary>Solution</summary>
 
-Coach: build the capability. Blame misreads a skill gap as carelessness, and silent rework teaches nothing (lesson 38).
+Coach: build the capability. Blame misreads a skill gap as carelessness, and silent rework teaches nothing (lesson 40).
 
-**Revise:** [[planning-and-scheduling/38-leadership-and-project-management|38 — Leadership and Project Management]].
+**Revise:** [[planning-and-scheduling/40-leadership-and-project-management|40 — Leadership and Project Management]].
 
 </details>
 
@@ -293,8 +293,8 @@ At final inspection a snag is found on the gate. What is the correct closure ord
 
 <details><summary>Solution</summary>
 
-Inspect, list, clear, *then* accept (lesson 41). Signing first transfers the defect to the owner and spends the team's leverage to fix it.
+Inspect, list, clear, *then* accept (lesson 43). Signing first transfers the defect to the owner and spends the team's leverage to fix it.
 
-**Revise:** [[planning-and-scheduling/41-project-closure|41 — Project Closure]].
+**Revise:** [[planning-and-scheduling/43-project-closure|43 — Project Closure]].
 
 </details>

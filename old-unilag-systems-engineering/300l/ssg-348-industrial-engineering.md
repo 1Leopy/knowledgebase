@@ -121,6 +121,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/01-what-a-project-is#Worked example 1: the fence against the bakery|Worked examples]] (4): start at the first and work through all 4
    - [[planning-and-scheduling/01-what-a-project-is#The nine characteristics of a project|The nine characteristics of a project]]
    - [[planning-and-scheduling/01-what-a-project-is#The nine characteristics: the other four|The nine characteristics: the other four]]
+   - [[planning-and-scheduling/01-what-a-project-is#One word from a term paper to a Mars mission|One word from a term paper to a Mars mission]]
+   - [[planning-and-scheduling/01-what-a-project-is#Reading size against uncertainty|Reading size against uncertainty]]
+   - [[planning-and-scheduling/01-what-a-project-is#Where the named jobs sit|Where the named jobs sit]]
+   - [[planning-and-scheduling/01-what-a-project-is#What moving right or up does to planning|What moving right or up does to planning]]
 22. **[[operations-research/16-decision-support-systems|Decision support systems]]** *(Coming soon)*
 
 ## How the course runs

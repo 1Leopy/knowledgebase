@@ -22,7 +22,7 @@ Explain the significance of resource-constraining in project scheduling. (4 mark
 
 Real projects rarely have unlimited resources, and an activity can only start when the resources it needs are free (1). CPM ignores this and can produce a schedule needing more workers or machines on some days than exist, which cannot be carried out (1). Resource-constrained scheduling takes availability into account, so competing activities queue for scarce resources (1) and the project usually takes longer than the CPM duration — the CPM time is a lower bound, ignoring limits gives an over-optimistic finish (1).
 
-**Revise:** [[planning-and-scheduling/26-resources-2|26 — Resources 2]].
+**Revise:** [[planning-and-scheduling/28-resources-2|28 — Resources 2]].
 
 </details>
 
@@ -35,7 +35,7 @@ Define ACTRES, ROT, RAF and SAF, giving each formula. (8 marks)
 
 Two marks each, formula plus what it favours: **ACTRES** $= t \times$ resources required — favours long, resource-hungry activities. **ROT** $=$ resources required $/ t$ — favours activities needing much resource for a short time. **RAF** $= (1/t)\sum_j x_{ij}/y_j$ — resource *shares* of what is available, totalled, per unit time; a high RAF blocks others, so it goes early. **SAF** $= t + s/t$ — duration plus uncertainty (standard deviation over duration, the coefficient of variation); a high SAF is long or unpredictable, so it goes early before it can cause late trouble.
 
-**Revise:** [[planning-and-scheduling/28-priority-rules-1|28 — Priority Rules 1]].
+**Revise:** [[planning-and-scheduling/30-priority-rules-1|30 — Priority Rules 1]].
 
 </details>
 
@@ -56,7 +56,7 @@ Four tasks (w = 0.6 on RAF; availability Type 1 = 8, Type 2 = 10): P (a,m,b = 2,
 
 **Ranking (included above):** **Q, S, P, R**.
 
-**Revise:** [[planning-and-scheduling/29-priority-rules-2|29 — Priority Rules 2]].
+**Revise:** [[planning-and-scheduling/31-priority-rules-2|31 — Priority Rules 2]].
 
 </details>
 
@@ -77,7 +77,7 @@ Schedule the four tasks from part (c) with Brooks' algorithm (P, Q, S have no pr
 
 **Finish and comparison (in the steps above):** constrained finish **13** time units, against an unconstrained CPM time of $9$ (P-R path $4 + 5$). The limit costs $4$ units, mostly S and P queueing behind Q at the start.
 
-**Revise:** [[planning-and-scheduling/31-brooks-algorithm-2|31 — Brooks' Algorithm 2]].
+**Revise:** [[planning-and-scheduling/33-brooks-algorithm-2|33 — Brooks' Algorithm 2]].
 
 </details>
 
@@ -91,7 +91,7 @@ A project: A 3 days (no predecessor), B 4 days (after A), C 2 days (after A), D 
 
 **7**: B runs $3$–$7$ and C runs $3$–$5$, so D starts at $\max(7, 5) = 7$ (and the project finishes at $7 + 5 + 3 = 15$).
 
-**Revise:** [[planning-and-scheduling/13-critical-path-method-1|13 — Critical Path Method 1]].
+**Revise:** [[planning-and-scheduling/14-critical-path-method-1|14 — Critical Path Method 1]].
 
 </details>
 
@@ -103,7 +103,7 @@ For the project in part (a) (project time 15 days), what is C's total float, in 
 
 **2 days**. Backwards from $15$: D runs latest $7$–$12$, so C's LF is $7$ and LS $= 7 - 2 = 5$. Float $= LS - ES = 5 - 3 = 2$.
 
-**Revise:** [[planning-and-scheduling/14-critical-path-method-2|14 — Critical Path Method 2]].
+**Revise:** [[planning-and-scheduling/15-critical-path-method-2|15 — Critical Path Method 2]].
 
 </details>
 
@@ -121,7 +121,7 @@ What to check:
 - both routes to event $5$ taking $10$ days ($1$-$2$-$4$-$5$ and $1$-$3$-$4$-$5$), so both are critical and the dummy, with float $2$, is the only non-critical arrow;
 - backward times all equal to forward times at events $1$–$5$ except through the dummy's tail.
 
-**Revise:** [[planning-and-scheduling/15-critical-path-method-3|15 — Critical Path Method 3]].
+**Revise:** [[planning-and-scheduling/16-critical-path-method-3|16 — Critical Path Method 3]].
 
 </details>
 
@@ -139,7 +139,7 @@ Activity X needs only P finished; activity Y needs both P and Q finished. P and 
 
 The dummy carries "P is also finished" into Y's start event (where Q ends), while X leaves P's own end event and never sees Q. A dummy always has duration $0$.
 
-**Revise:** [[planning-and-scheduling/09-network-diagrams-2|09 — Network Diagrams 2]].
+**Revise:** [[planning-and-scheduling/10-network-diagrams-3|10 — Network Diagrams 3]].
 
 </details>
 
@@ -159,7 +159,7 @@ Sketch the PERT duration curve for an activity with a = 3, m = 5 and b = 7 days,
 - $t_e = (3 + 20 + 7)/6 = 5$, exactly at $m$ — with equal tails nothing pulls the average away from the peak;
 - contrast a skewed case, where $t_e$ sits right of $m$.
 
-**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]].
+**Revise:** [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 </details>
 
@@ -171,7 +171,7 @@ An activity has a = 5, m = 8 and b = 14 days. What is its expected time? (5 mark
 
 $(5 + 32 + 14)/6 = 51/6 = \mathbf{8.5}$ **days**.
 
-**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]].
+**Revise:** [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 </details>
 
@@ -183,7 +183,7 @@ For the activity in part (b) (a = 5, b = 14), what is its variance? (5 marks)
 
 $\sigma = (14 - 5)/6 = 1.5$, so $V = 1.5^2 = \mathbf{2.25}$.
 
-**Revise:** [[planning-and-scheduling/17-pert-1|17 — PERT 1]].
+**Revise:** [[planning-and-scheduling/19-pert-1|19 — PERT 1]].
 
 </details>
 
@@ -195,7 +195,7 @@ A project's critical path has expected time 30 days and variance 36. Given Φ(1.
 
 $\sigma = \sqrt{36} = 6$; $Z = (39 - 30)/6 = 1.5$; $P = \Phi(1.5) = \mathbf{0.9332}$.
 
-**Revise:** [[planning-and-scheduling/18-pert-2|18 — PERT 2]].
+**Revise:** [[planning-and-scheduling/20-pert-2|20 — PERT 2]].
 
 </details>
 
@@ -209,7 +209,7 @@ Activity B normally takes 6 days and costs N3,000. Crashed, it takes 3 days and 
 
 $(4{,}800 - 3{,}000)/(6 - 3) = 1{,}800/3 = \mathbf{₦600}$ per day.
 
-**Revise:** [[planning-and-scheduling/22-crashing-1|22 — Crashing 1]].
+**Revise:** [[planning-and-scheduling/24-crashing-1|24 — Crashing 1]].
 
 </details>
 
@@ -221,7 +221,7 @@ A project is: A (4 days, N2,000) starts; B (6 days, N3,000) and C (3 days, N1,00
 
 **N17,100**. Paths: A-B-D $= 14$ days (critical), A-C-D $= 11$. Direct $= 2{,}000 + 3{,}000 + 1{,}000 + 2{,}000 = 8{,}000$. Total $= 8{,}000 + 650 \times 14 = 8{,}000 + 9{,}100 = 17{,}100$.
 
-**Revise:** [[planning-and-scheduling/23-crashing-2|23 — Crashing 2]].
+**Revise:** [[planning-and-scheduling/25-crashing-2|25 — Crashing 2]].
 
 </details>
 
@@ -238,7 +238,7 @@ For the project in part (b), crash costs are: A to 2 days at N3,200, B to 3 days
 
 **Stop (4 marks):** at $9$ days only D ($700 > 650$) and C ($900$, non-critical) remain crashable on the critical path, so the next day loses money. **Optimum: 9 days at N16,850**, against $₦17{,}100$ normal.
 
-**Revise:** [[planning-and-scheduling/23-crashing-2|23 — Crashing 2]].
+**Revise:** [[planning-and-scheduling/25-crashing-2|25 — Crashing 2]].
 
 </details>
 
@@ -269,7 +269,7 @@ A project has PV = N300k, EV = N285k and AC = N310k. What is the schedule varian
 
 $SV = 285 - 300 = \mathbf{-15}$ — behind schedule.
 
-**Revise:** [[planning-and-scheduling/37-earned-value|37 — Earned Value]].
+**Revise:** [[planning-and-scheduling/39-earned-value|39 — Earned Value]].
 
 </details>
 
@@ -281,7 +281,7 @@ For the project in part (b) (PV = N300k, EV = N285k, AC = N310k), what is the CP
 
 $CPI = 285/310 \approx \mathbf{0.919}$ — about $92$ kobo of work per naira spent, so over budget as well.
 
-**Revise:** [[planning-and-scheduling/37-earned-value|37 — Earned Value]].
+**Revise:** [[planning-and-scheduling/39-earned-value|39 — Earned Value]].
 
 </details>
 
@@ -293,7 +293,7 @@ A project has P(success) = 0.75, payoff N15 million and cost N6 million. What is
 
 $(0.75 + 30)/6 = 30.75/6 = \mathbf{5.125}$.
 
-**Revise:** [[planning-and-scheduling/32-project-scoring-models|32 — Project Scoring Models]].
+**Revise:** [[planning-and-scheduling/34-project-scoring-models|34 — Project Scoring Models]].
 
 </details>
 
@@ -305,6 +305,6 @@ On a line-of-balance chart, the roofing trade starts in week 6 and completes 0.7
 
 Week $\mathbf{22}$: start offset $6 + 12/0.75 = 6 + 16 = 22$.
 
-**Revise:** [[planning-and-scheduling/33-bar-charts-line-of-balance-and-time-location-charts|33 — Bar Charts, Line of Balance and Time-Location Charts]].
+**Revise:** [[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts|35 — Bar Charts, Line of Balance and Time-Location Charts]].
 
 </details>

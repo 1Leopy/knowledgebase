@@ -6,7 +6,7 @@ minutes: 60
 
 # SSG 513 Checkpoint 1: Projects, Breakdown and Networks
 
-A 1-hour test on lessons 01 to 10: what a project is, its environment, the triple constraint, PMBOK, the WBS, rolling wave planning and reserves, and network diagrams with dummies and dependency types. Take it when you have finished lesson 10, before precedence relationships.
+A 1-hour test on lessons 01 to 11: what a project is, its environment, the triple constraint, PMBOK, the WBS, rolling wave planning and reserves, and network diagrams with dummies and dependency types. Take it when you have finished lesson 11, before precedence relationships.
 
 **Instructions:** answer **all 20 questions**. The paper is out of 60 marks. Time allowed: **1 hour**; you can pause it. Have paper, a pen and a calculator ready. The short questions are marked for you; for the longer ones, write your answer on paper, then mark yourself against the worked answer after you submit. All the questions use fresh examples, so you apply what you learned rather than remember the lessons' own examples.
 
@@ -260,7 +260,7 @@ An activity P takes 5 days, then a dummy of 0 days, then an activity S takes 3 d
 
 **8 days**: $5 + 0 + 3 = 8$. The dummy adds length $0$ but still carries time from one event to the next.
 
-**Revise:** [[planning-and-scheduling/09-network-diagrams-2|09 — Network Diagrams 2]].
+**Revise:** [[planning-and-scheduling/10-network-diagrams-3|10 — Network Diagrams 3]].
 
 </details>
 
@@ -278,7 +278,7 @@ Activities J and K both start at event 3 and both end at event 7. What is wrong,
 
 Two activities cannot share an event pair. A new event plus a zero-time dummy gives each activity its own name without changing the logic.
 
-**Revise:** [[planning-and-scheduling/09-network-diagrams-2|09 — Network Diagrams 2]].
+**Revise:** [[planning-and-scheduling/10-network-diagrams-3|10 — Network Diagrams 3]].
 
 </details>
 
@@ -295,7 +295,7 @@ A generator must be delivered by the supplier before the team can install it. Th
 
 External (the supplier controls the delivery) and mandatory (the reverse order is impossible). The two classifications answer different questions — control and necessity — so both apply.
 
-**Revise:** [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]].
+**Revise:** [[planning-and-scheduling/11-types-of-dependency|11 — Types of Dependency]].
 
 </details>
 
@@ -308,6 +308,6 @@ Why must discretionary dependencies be documented? (3 marks)
 
 Because they are the team's *choice*, not a necessity, and they limit later scheduling options. (1 mark) If they are not written down, later planners treat a soft wait as hard logic and miss the chance to reorder those activities when time must be saved. (1 mark for the consequence, 1 mark for the missed opportunity.) Example: painting the fence before the gate was the team's order, not physics — documented, it can be reversed to save a day; undocumented, nobody dares.
 
-**Revise:** [[planning-and-scheduling/10-types-of-dependency|10 — Types of Dependency]].
+**Revise:** [[planning-and-scheduling/11-types-of-dependency|11 — Types of Dependency]].
 
 </details>

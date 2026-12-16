@@ -79,10 +79,10 @@ Read the boxes as ten subjects on the head cook's bench, all present from early 
 Most of what follows is **Time** management: networks, critical path, PERT. But it spills into others:
 
 1. Lessons 06 and 07 (the work breakdown structure, reserves) are **Scope** and **Cost**.
-2. Lessons 22 to 24 (crashing) join **Time** and **Cost**.
-3. Lessons 17 to 21 (PERT) are **Time** with a little **Risk**.
-4. Lessons 25 to 31 (resources) are **Time** and **Human Resources**.
-5. Lesson 37 (earned value) is **Cost** and **Integration** through monitoring.
+2. Lessons 24 to 26 (crashing) join **Time** and **Cost**.
+3. Lessons 19 to 23 (PERT) are **Time** with a little **Risk**.
+4. Lessons 27 to 33 (resources) are **Time** and **Human Resources**.
+5. Lesson 39 (earned value) is **Cost** and **Integration** through monitoring.
 
 ## Worked example 1: sorting fence decisions
 <!-- bite: 9f772aad-c5db-4b75-acaf-d61ff97a144d -->
@@ -271,6 +271,6 @@ You can name and outline the ten knowledge areas and tell them from process grou
 
 **Level:** Beginner. **Covers:** the ten knowledge areas pictured as ten subjects, where this subject's topics sit among them, methodologies and certifications, with three traced sorting examples (fence, school and hospital decisions).
 
-**Where it sits:** lesson 5 of 35, in part 1 (projects and project management). Part 2 of 2 on PMBOK.
+**Where it sits:** lesson 5 of 43, in part 1 (projects and project management). Part 2 of 2 on PMBOK.
 
 **Source:** the author's own SSG 513 study notes, section 1. The one-line outlines are written from general project-management knowledge, since the slides list only the names. Brought to standard on 2026-12-13: an everyday picture, a terms list, the ten-areas picture from `scripts/diagrams/planning_scheduling.py`, three traced examples, pitfalls extended from three to six, and a limits section. Existing quiz ids are unchanged; one question was added.
