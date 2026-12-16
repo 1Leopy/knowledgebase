@@ -1,0 +1,39 @@
+<svg role="img" width="393pt" height="280pt"
+ viewBox="0.00 0.00 393.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>The capstone test harness shape modelled in Python for this lesson: named unit cases at the base including the revert cases, generated fuzz round trips sampling 0 and 1 and the uint96 maximum, long invariant sequences holding solvency and supply after every call over totals of 850 in and 450 out, and a pinned fork plus static scanning around the whole, with Foundry spellings in the lesson labelled as fragments because nothing was run.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 374.85,-262.32 374.85,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M336.23,-244.32C336.23,-244.32 20.62,-244.32 20.62,-244.32 14.62,-244.32 8.62,-238.32 8.62,-232.32 8.62,-232.32 8.62,-219.24 8.62,-219.24 8.62,-213.24 14.62,-207.24 20.62,-207.24 20.62,-207.24 336.23,-207.24 336.23,-207.24 342.23,-207.24 348.23,-213.24 348.23,-219.24 348.23,-219.24 348.23,-232.32 348.23,-232.32 348.23,-238.32 342.23,-244.32 336.23,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UNIT CASES</text>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">happy paths plus overdraw, paused and owner reverts</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M344.85,-175.24C344.85,-175.24 12,-175.24 12,-175.24 6,-175.24 0,-169.24 0,-163.24 0,-163.24 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 344.85,-138.16 344.85,-138.16 350.85,-138.16 356.85,-144.16 356.85,-150.16 356.85,-150.16 356.85,-163.24 356.85,-163.24 356.85,-169.24 350.85,-175.24 344.85,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FUZZ CASES</text>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">round trips over 0, 1, 250, 1000 and the uint96 maximum</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.43,-206.8C178.43,-200.04 178.43,-192.18 178.43,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="181.23,-185.24 178.43,-177.24 175.63,-185.24 181.23,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M340.73,-106.16C340.73,-106.16 16.12,-106.16 16.12,-106.16 10.12,-106.16 4.12,-100.16 4.12,-94.16 4.12,-94.16 4.12,-81.08 4.12,-81.08 4.12,-75.08 10.12,-69.08 16.12,-69.08 16.12,-69.08 340.73,-69.08 340.73,-69.08 346.73,-69.08 352.73,-75.08 352.73,-81.08 352.73,-81.08 352.73,-94.16 352.73,-94.16 352.73,-100.16 346.73,-106.16 340.73,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">INVARIANT SEQUENCES</text>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">solvency 850 in 450 out, supply held at 1000 each step</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.43,-137.72C178.43,-130.96 178.43,-123.1 178.43,-115.69"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="181.23,-116.16 178.43,-108.16 175.63,-116.16 181.23,-116.16"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M329.48,-37.08C329.48,-37.08 27.38,-37.08 27.38,-37.08 21.38,-37.08 15.38,-31.08 15.38,-25.08 15.38,-25.08 15.38,-12 15.38,-12 15.38,-6 21.38,0 27.38,0 27.38,0 329.48,0 329.48,0 335.48,0 341.48,-6 341.48,-12 341.48,-12 341.48,-25.08 341.48,-25.08 341.48,-31.08 335.48,-37.08 329.48,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PINNED FORK AND STATIC SCAN</text>
+<text xml:space="preserve" text-anchor="middle" x="178.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">real contracts at a fixed block, shapes scanned first</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M178.43,-68.64C178.43,-61.88 178.43,-54.02 178.43,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="181.23,-47.08 178.43,-39.08 175.63,-47.08 181.23,-47.08"/>
+</g>
+</g>
+</svg>

@@ -9,6 +9,7 @@ From the [[web3/index|web3 course]].
 
 ## Files
 1. [[web3/interview/01-the-web3-round|The Web3 Round]] — fundamentals, the EVM, Solidity and security, building dapps, and the judgement questions. 🔥 marks what comes up constantly
+2. [[web3/03-smart-contracts-with-solidity/interview/index|Solidity (§03)]] — the section-local bank: language and storage, tokens, proxies and gas
 
 ## The scope note — read this first
 

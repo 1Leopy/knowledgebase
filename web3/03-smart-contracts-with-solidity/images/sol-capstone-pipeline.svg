@@ -1,0 +1,48 @@
+<svg role="img" width="669pt" height="280pt"
+ viewBox="0.00 0.00 669.00 280.00" xmlns="http://www.w3.org/2000/svg">
+<title>The TillShare token and deposit pipeline modelled in Python for this lesson: the owner mints 500 to Ada and 300 to Ben and 200 to the treasury for a supply of 1000, a transfer of 120 and an allowance spent of 90 move shares between holders while the sum stays at 1000, a paused transfer reverts with nothing moved, and a deposit of 250 through a fee taking token credits only the measured 225.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 262.32)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-262.32 650.98,-262.32 650.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M465.35,-244.32C465.35,-244.32 200,-244.32 200,-244.32 194,-244.32 188,-238.32 188,-232.32 188,-232.32 188,-219.24 188,-219.24 188,-213.24 194,-207.24 200,-207.24 200,-207.24 465.35,-207.24 465.35,-207.24 471.35,-207.24 477.35,-213.24 477.35,-219.24 477.35,-219.24 477.35,-232.32 477.35,-232.32 477.35,-238.32 471.35,-244.32 465.35,-244.32"/>
+<text xml:space="preserve" text-anchor="middle" x="332.68" y="-226.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MINT BY OWNER ONLY</text>
+<text xml:space="preserve" text-anchor="middle" x="332.68" y="-213.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">500 Ada, 300 Ben, 200 treasury, supply 1000</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M466.48,-175.24C466.48,-175.24 198.88,-175.24 198.88,-175.24 192.88,-175.24 186.88,-169.24 186.88,-163.24 186.88,-163.24 186.88,-150.16 186.88,-150.16 186.88,-144.16 192.88,-138.16 198.88,-138.16 198.88,-138.16 466.48,-138.16 466.48,-138.16 472.48,-138.16 478.48,-144.16 478.48,-150.16 478.48,-150.16 478.48,-163.24 478.48,-163.24 478.48,-169.24 472.48,-175.24 466.48,-175.24"/>
+<text xml:space="preserve" text-anchor="middle" x="332.68" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">HOLDERS</text>
+<text xml:space="preserve" text-anchor="middle" x="332.68" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">transfers keep the sum at supply, 120 then 10</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M332.68,-206.8C332.68,-200.04 332.68,-192.18 332.68,-184.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="335.48,-185.24 332.68,-177.24 329.88,-185.24 335.48,-185.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M325.35,-106.16C325.35,-106.16 12,-106.16 12,-106.16 6,-106.16 0,-100.16 0,-94.16 0,-94.16 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 325.35,-69.08 325.35,-69.08 331.35,-69.08 337.35,-75.08 337.35,-81.08 337.35,-81.08 337.35,-94.16 337.35,-94.16 337.35,-100.16 331.35,-106.16 325.35,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="168.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ALLOWANCE</text>
+<text xml:space="preserve" text-anchor="middle" x="168.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Ben approves Cara 150, Cara spends 90, 60 remains</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M288.29,-137.55C267.78,-129.16 243.26,-119.13 221.78,-110.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="222.96,-107.8 214.49,-107.36 220.84,-112.98 222.96,-107.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M620.98,-106.16C620.98,-106.16 374.38,-106.16 374.38,-106.16 368.38,-106.16 362.38,-100.16 362.38,-94.16 362.38,-94.16 362.38,-81.08 362.38,-81.08 362.38,-75.08 368.38,-69.08 374.38,-69.08 374.38,-69.08 620.98,-69.08 620.98,-69.08 626.98,-69.08 632.98,-75.08 632.98,-81.08 632.98,-81.08 632.98,-94.16 632.98,-94.16 632.98,-100.16 626.98,-106.16 620.98,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="497.68" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PAUSED TRANSFER</text>
+<text xml:space="preserve" text-anchor="middle" x="497.68" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">reverts, no balance moves, then unpauses</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M377.33,-137.55C397.96,-129.16 422.63,-119.13 444.25,-110.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="445.23,-112.96 451.59,-107.36 443.12,-107.78 445.23,-112.96"/>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M256.73,-37.08C256.73,-37.08 80.62,-37.08 80.62,-37.08 74.62,-37.08 68.63,-31.08 68.63,-25.08 68.63,-25.08 68.63,-12 68.63,-12 68.63,-6 74.63,0 80.63,0 80.63,0 256.73,0 256.73,0 262.73,0 268.73,-6 268.73,-12 268.73,-12 268.73,-25.08 268.73,-25.08 268.73,-31.08 262.73,-37.08 256.73,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="168.68" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MEASURED DEPOSIT</text>
+<text xml:space="preserve" text-anchor="middle" x="168.68" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">sent 250, fee 25, credited 225</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M168.68,-68.64C168.68,-61.88 168.68,-54.02 168.68,-46.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="171.48,-47.08 168.68,-39.08 165.88,-47.08 171.48,-47.08"/>
+</g>
+</g>
+</svg>
