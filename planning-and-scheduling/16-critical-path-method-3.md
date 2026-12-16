@@ -43,18 +43,17 @@ Think of a train timetable printed for a whole line. Each station has two number
 4. **Head event**: This is the event where an activity's arrow ends. The activity's LF comes from its head event's latest time.
 5. **Event float**: This is the gap between an event's latest and earliest times. An event on the critical path has none.
 
-## The two rules in words
+## CPM on arrow diagrams, on one page
 <!-- bite: 4f99ca76-e009-437e-b764-e38f5b151aaf -->
 
-**Forward pass.** An event happens when the last arrow coming into it is done. So its earliest time is the **largest** of (earliest time of the arrow's tail event + the arrow's duration), over all arrows coming in. The first event is at 0.
+The times now sit on the **events** (circles), and the activities read them off.
 
-**Backward pass.** An event must happen early enough for every arrow leaving it. So its latest time is the **smallest** of (latest time of the arrow's head event − the arrow's duration), over all arrows going out. The last event's latest time is the project time.
+1. **Forward pass:** the first event is at $0$. Each event's earliest time is the **largest** of (tail event's earliest time $+ t$) over the arrows coming in.
+2. **Backward pass:** the last event's latest time is the project time. Each event's latest time is the **smallest** of (head event's latest time $- t$) over the arrows going out.
+3. **Each activity** from event i to event j: $ES$ = earliest time of i, $EF = ES + t$; $LF$ = latest time of j, $LS = LF - t$; float $= LS - ES$.
+4. **Critical path:** the arrows with float $0$.
 
-Then, for an activity running from event i to event j with duration t:
-
-1. ES = earliest time of i, and EF = ES + t.
-2. LF = latest time of j, and LS = LF − t.
-3. Float = LS − ES.
+**Shortcuts and traps:** a dummy is an arrow with $t = 0$, passed through like any other. Critical events have equal earliest and latest times, but an arrow between two critical events can still have float, so check the arrow itself.
 
 ## Worked example 1: Craneburg, both passes on the events
 <!-- bite: e86ea691-15f3-4cb2-8c9a-d31be2169761 -->

@@ -92,7 +92,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/15-critical-path-method-2#Total float and free float|Total float and free float]]
    - [[planning-and-scheduling/15-critical-path-method-2#Worked example 2: when two paths tie for critical|Worked examples]] (4): start at the first and work through all 4
    - [[planning-and-scheduling/15-critical-path-method-2#Limits: float is room, not permission|Limits: float is room, not permission]]
-   - [[planning-and-scheduling/18-critical-path-method-5#How to lay out an exam answer|Laying out a CPM exam answer]] *(asked in past papers)*
+   - [[planning-and-scheduling/18-critical-path-method-5#CPM on one page|Laying out a CPM exam answer]] *(asked in past papers)*
    - [[planning-and-scheduling/18-critical-path-method-5#Worked example 2: the same layout on a fresh network|Worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/18-critical-path-method-5#Limits: laying out is not the same as being right about the world|Limits: laying out is not the same as being right about the world]]
    - [[planning-and-scheduling/19-pert-1#The three estimates|PERT: the three-point estimate]] *(asked in past papers)*
@@ -133,7 +133,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/10-network-diagrams-3#Dummies in the calculation|Dummies in the calculation]]
    - [[planning-and-scheduling/10-network-diagrams-3#Worked example 1: uniqueness, with durations attached|Worked examples]] (6): start at the first and work through all 6
    - [[planning-and-scheduling/10-network-diagrams-3#Limits: dummies are an arrow-diagram artefact|Limits: dummies are an arrow-diagram artefact]]
-   - [[planning-and-scheduling/16-critical-path-method-3#The two rules in words|CPM on an arrow diagram]] *(asked in past papers)*
+   - [[planning-and-scheduling/16-critical-path-method-3#CPM on arrow diagrams, on one page|CPM on an arrow diagram]] *(asked in past papers)*
    - [[planning-and-scheduling/16-critical-path-method-3#Worked example 1: Craneburg, both passes on the events|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/16-critical-path-method-3#The forward pass on events|The forward pass on events]]
    - [[planning-and-scheduling/16-critical-path-method-3#The backward pass on events|The backward pass on events]]
@@ -163,7 +163,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/24-crashing-1#The rule that follows|The rule that follows]]
    - [[planning-and-scheduling/24-crashing-1#Worked example 1: the digging slope, formula first|Worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/24-crashing-1#Limits: a straight slope is a simplification|Limits: a straight slope is a simplification]]
-   - [[planning-and-scheduling/25-crashing-2#The six steps|The crashing steps]] *(asked in past papers)*
+   - [[planning-and-scheduling/25-crashing-2#Crashing on one page|The crashing steps]] *(asked in past papers)*
    - [[planning-and-scheduling/25-crashing-2#Worked example 1: the three-paper table where crashing never pays|Worked example 1: the three-paper table where crashing never pays]]
    - [[planning-and-scheduling/25-crashing-2#The worked table|The worked table]]
    - [[planning-and-scheduling/25-crashing-2#Normal duration and normal cost|Normal duration and normal cost]]

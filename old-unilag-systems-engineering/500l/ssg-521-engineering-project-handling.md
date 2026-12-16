@@ -154,7 +154,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/24-crashing-1#The rule that follows|The rule that follows]]
    - [[planning-and-scheduling/24-crashing-1#Worked example 1: the digging slope, formula first|Worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/24-crashing-1#Limits: a straight slope is a simplification|Limits: a straight slope is a simplification]]
-   - [[planning-and-scheduling/25-crashing-2#The six steps|The crashing steps]] *(asked in past papers)*
+   - [[planning-and-scheduling/25-crashing-2#Crashing on one page|The crashing steps]] *(asked in past papers)*
    - [[planning-and-scheduling/25-crashing-2#Worked example 1: the three-paper table where crashing never pays|Worked example 1: the three-paper table where crashing never pays]]
    - [[planning-and-scheduling/25-crashing-2#The worked table|The worked table]]
    - [[planning-and-scheduling/25-crashing-2#Normal duration and normal cost|Normal duration and normal cost]]

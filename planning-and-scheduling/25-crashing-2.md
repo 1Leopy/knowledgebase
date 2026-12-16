@@ -41,17 +41,17 @@ Crashing is that shopping, one day at a time: cheapest critical day first, reche
 3. **Optimum duration**: This is the duration with the lowest total cost in the crash table. It is usually neither the normal nor the fully crashed duration.
 4. **Crash limit**: This is an activity's crash time $T_c$. No day can be bought past it, however cheap its slope looks.
 
-## The six steps
+## Crashing on one page
 <!-- bite: d8ef56bb-e559-420c-ab97-5c995920c4b2 -->
 
-1. **Draw the network** and find the normal critical path and duration.
-2. **Compute the cost slope** of every activity that can still be crashed (one with Tn = Tc can't).
-3. **Among the critical activities, crash the one with the lowest slope** by one day.
-4. **Recompute all path lengths.** If two or more paths are now critical, the next day must come off all of them: crash one activity on each, or one activity they share.
-5. **Stop** when the cheapest available day costs more than the indirect cost saved, or when no critical activity can be crashed any more.
-6. **Total cost = direct cost + indirect cost per day × duration.** Compare it at each duration to find the minimum.
+1. **Normal plan:** find the critical path and duration with normal times. Total cost $=$ sum of normal costs $+$ indirect cost per day $\times$ duration.
+2. **Cost slope** of every activity: $\frac{C_c - C_n}{T_n - T_c}$. If $T_n = T_c$ it cannot be crashed.
+3. **Crash one day** off the **critical** activity with the lowest slope.
+4. **Recompute every path.** If two paths are now critical, the next day must come off both: one activity on each, or one they share. Pay the cheapest way.
+5. **Stop** when the cheapest day costs more than the indirect cost it saves, or when nothing critical can be crashed further.
+6. **Optimum:** total cost $=$ direct $+$ indirect $\times$ duration at each duration; the lowest total wins.
 
-Step 4 is the one people miss. Once two paths tie, shortening only one of them saves nothing, because the other still sets the finish.
+**Shortcuts and traps:** a day pays only when its slope is **less** than the indirect cost per day. Crashing a non-critical activity buys float, not time. No activity goes below its crash time.
 
 ## Worked example 1: the three-paper table where crashing never pays
 <!-- bite: 82dd55b4-6e5b-4171-8c4b-a07995b32dfd -->

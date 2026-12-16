@@ -115,16 +115,18 @@ Then check it three ways before moving on:
 
 The third check is worth knowing: on a simple side path, every activity's float equals how much shorter that path is than the critical one.
 
-## How to lay out an exam answer
+## CPM on one page
 <!-- bite: 4396e6aa-d642-4d78-ab95-88811e9a7b26 -->
 
-1. Draw the network, neat and labelled with durations.
-2. If it's small, list the paths and their lengths.
-3. Give one table with ES, EF, LS, LF and float.
-4. State the duration and critical path in words.
-5. If asked, mark the critical path on the diagram (a double line or a colour).
+1. **Draw the network**, neat and labelled with durations. If it is small, list every path and its length: the longest is the critical path, a quick check for later.
+2. **Forward pass, left to right:** $ES = 0$ for an activity with no predecessor, $ES = \max(EF \text{ of predecessors})$, $EF = ES + t$. The last EF is the project time.
+3. **Backward pass, right to left:** the last LF is the project time, $LF = \min(LS \text{ of successors})$, $LS = LF - t$.
+4. **Float (slack):** $LS - ES$, checked by $LF - EF$. Free float $= \min(ES \text{ of successors}) - EF$.
+5. **Answer:** one table of ES, EF, LS, LF and float; the critical path is every activity with float $0$. State the duration and the path in words, and mark the path on the diagram.
 
-That completes deterministic CPM. Its weakness is the one number per activity: real durations are uncertain. Part 5 brings in PERT, which uses three numbers and answers a question CPM can't: what is the chance we finish on time?
+**Shortcuts and traps:** forward takes the **max**, backward the **min**. Forward slips happen where arrows merge into a box, backward slips where arrows burst out of one. There can be more than one critical path.
+
+That completes deterministic CPM. Its weakness is the one number per activity: real durations are uncertain. PERT, next, uses three numbers and answers a question CPM can't: what is the chance we finish on time?
 
 ## Worked example 2: the same layout on a fresh network
 <!-- bite: 2175bb50-a1a6-4dd8-b5e9-bbbc372ec955 -->

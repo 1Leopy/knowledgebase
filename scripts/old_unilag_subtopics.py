@@ -559,7 +559,7 @@ SUBTOPICS.update({
       S("Precedence relationships", PS + "12-precedence-relationships-1#The four relationships", "Finish-to-start, start-to-start, finish-to-finish and start-to-finish, with leads and lags.", True),
       S("CPM: the forward pass", PS + "14-critical-path-method-1#The two earliest times", "The forward pass works out each activity's earliest start and finish.", True),
       S("CPM: the backward pass, float and the critical path", PS + "15-critical-path-method-2#The critical path", "The backward pass gives the latest times; activities with zero float form the critical path.", True),
-      S("Laying out a CPM exam answer", PS + "18-critical-path-method-5#How to lay out an exam answer", "Draw the network, list the paths, do both passes in one table, then state and check the answer.", True),
+      S("Laying out a CPM exam answer", PS + "18-critical-path-method-5#CPM on one page", "Draw the network, list the paths, do both passes in one table, then state and check the answer.", True),
       S("PERT: the three-point estimate", PS + "19-pert-1#The three estimates", "Optimistic, most likely and pessimistic times give the expected time $\\dfrac{a + 4m + b}{6}$.", True),
       S("PERT: probability of finishing", PS + "20-pert-2#PERT on one page", "Add the critical path's variances, then use the normal table to find the chance of meeting a deadline.", True),
       S("PERT when several paths matter", PS + "21-pert-3#Every path on its own", "Near-critical paths can also run late, so each path's chance is worked out and multiplied.", True),
@@ -573,7 +573,7 @@ SUBTOPICS.update({
       _p("2024/25", "Q1(b): CPM against PERT; Q3(b): e-library PERT; Q4: three-point estimate and a software CPM"),
     ]),
     "Activity on arrow (AOA)": dict(subs=_network + [
-      S("CPM on an arrow diagram", PS + "16-critical-path-method-3#The two rules in words", "On an arrow diagram the passes are done on events, and the activities' times are read off them.", True),
+      S("CPM on an arrow diagram", PS + "16-critical-path-method-3#CPM on arrow diagrams, on one page", "On an arrow diagram the passes are done on events, and the activities' times are read off them.", True),
     ]),
     "Activity on node (AON)": dict(subs=_network + [
       S("CPM on a node diagram", PS + "14-critical-path-method-1#The forward pass on the diagram", "On a node diagram each box carries its own earliest and latest times.", True),
@@ -600,7 +600,7 @@ SUBTOPICS.update({
       S("What crashing is", PS + "24-crashing-1#What crashing is", "Crashing spends extra money to shorten activities so the project finishes sooner.", True),
       S("The cost slope", PS + "24-crashing-1#The cost slope", "The cost slope is the extra cost per day saved: crash cost minus normal cost, over time saved.", True),
       S("Why total cost is U-shaped", PS + "24-crashing-1#Why total cost is U-shaped", "Direct costs rise as you crash while indirect costs fall, so there is a cheapest duration.", True),
-      S("The crashing steps", PS + "25-crashing-2#The six steps", "Crash the cheapest critical activity one day at a time, checking the critical path after each day.", True),
+      S("The crashing steps", PS + "25-crashing-2#Crashing on one page", "Crash the cheapest critical activity one day at a time, checking the critical path after each day.", True),
     ], past=[("2020/21 Q1: CPM and crashing", PSB + "Question 1: CPM and crashing"), _p("2023/24", "Q1(b): crashing a software project")]),
     "Documentation and reporting": dict(subs=_ms),
     "Time and cost control": dict(subs=_ev),
