@@ -559,12 +559,280 @@ def fit_picture():
     svg2.save('r-residuals.svg', OUT)
 
 
+# ------------------------------------------------------------- beast phase
+# Interview-bank and capstone models, appended for the beast phase.
+# Same discipline as above: every number asserted here before it is
+# printed in a lesson. Seeded traces are Python random.Random draws,
+# modelled-not-R (R's set.seed stream differs). The capstone fixture
+# is generated deterministically below; no R is claimed to have run.
+
+def interview01_model():
+    res, warned = r_recycle([7, 8, 9, 10, 11, 12], [100, 200, 300])
+    assert res == [107, 208, 309, 110, 211, 312] and not warned
+    res2, warned2 = r_recycle([7, 8, 9, 10], [100, 200, 300])
+    assert res2 == [107, 208, 309, 110] and warned2
+    res3, warned3 = r_recycle([40, 30, 20, 10], [5])
+    assert res3 == [45, 35, 25, 15] and not warned3
+    assert r_at([40, 30, 20, 10], 1) == 40 and r_at([40, 30, 20, 10], 2) == 30
+    assert [40, 30, 20, 10][1:] == [30, 20, 10]   # scores[-1] modelled
+    assert r_seq(3, 15, by=4) == [3, 7, 11, 15]
+    down = r_seq(15, 3, by=-1)
+    assert len(down) == 13 and down[0] == 15 and down[-1] == 3
+    rows = [('ada', 40, True), ('bola', 30, False),
+            ('chidi', 20, True), ('dara', 10, False)]
+    assert [r[1] for r in rows] == [40, 30, 20, 10]          # $ hits column
+    assert rows[1] == ('bola', 30, False) and rows[1][1] == 30
+    assert r_df_filter(rows, lambda r: r[1] >= 30) == rows[:2]
+    assert r_df_filter(rows, lambda r: r[2]) == [rows[0], rows[2]]
+    assert [r[1] >= 25 for r in rows] == [True, True, False, False]
+    assert [str(v) for v in [1, 'two']] == ['1', 'two']      # mixed-type coercion shape
+    assert all(isinstance(r[0], str) for r in rows)          # character column, no factor taught
+
+
+def interview02_model():
+    b = trace_bernoulli(41, 16, 0.5)
+    assert b == [1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1] and sum(b) == 7
+    g = trace_geometric(23, 10, 0.4)
+    assert g == [3, 3, 0, 1, 1, 0, 4, 0, 5, 1]
+    pp = trace_poisson(35, 20, 3)
+    assert [Counter(pp).get(k, 0) for k in range(9)] == [0, 2, 5, 5, 4, 2, 1, 0, 1]
+    gauss = trace_gaussian(33, 8, 20, 5)
+    assert gauss == [13.61, 16.98, 21.65, 16.32, 13.91, 11.42, 22.7, 18.26]
+    assert sum(1 for v in gauss if 15 <= v <= 25) == 5
+    gamma = trace_gamma(34, 6, 3, 2)
+    assert gamma == [6.32, 12.74, 4.16, 6.13, 3.88, 10.47] and all(v > 0 for v in gamma)
+    assert binom_pmf(5, 12, Fraction(1, 3)) == Fraction(11264, 59049)
+    assert abs(float(Fraction(11264, 59049)) - 0.190757) < 1e-6
+    assert abs(pois_pmf(3, 4) - 0.195367) < 1e-6
+    assert abs((phi(1.5) - phi(0)) - 0.433193) < 1e-6
+    joint = Fraction(1, 4) * Fraction(2, 3)
+    total = joint + Fraction(3, 4) * Fraction(1, 6)
+    assert joint == Fraction(1, 6) and total == Fraction(7, 24) and joint / total == Fraction(4, 7)
+    assert Fraction(200 * 80, 100) == 160 and Fraction(9800 * 4, 100) == 392
+    assert Fraction(160, 160 + 392) == Fraction(20, 69)
+    assert abs(float(Fraction(20, 69)) - 0.289855) < 1e-6
+    bern = conv_discrete([Fraction(3, 4), Fraction(1, 4)], [Fraction(3, 4), Fraction(1, 4)])
+    assert bern == [Fraction(9, 16), Fraction(3, 8), Fraction(1, 16)]
+    dice = conv_discrete([Fraction(1, 6)] * 6, [Fraction(1, 6)] * 6)
+    assert dice[6] == Fraction(5, 36)          # sum 8
+    conv2 = sum(pois_pmf(k, 1) * pois_pmf(2 - k, 4) for k in range(3))
+    assert abs(conv2 - pois_pmf(2, 5)) < 1e-12 and abs(conv2 - 0.084224) < 1e-6
+
+
+def interview03_model():
+    trace = lln_trace(55, 20000, 0.6)
+    assert trace[10] == (4, 0.4) and trace[100] == (63, 0.63)
+    assert trace[1000] == (587, 0.587) and trace[20000] == (12032, 0.6016)
+    xs = [1, 2, 3, 4, 5]
+    ys = [2 + 2 * x + e for x, e in zip(xs, [1, -1, -2, 1, -1])]
+    assert ys == [5, 5, 6, 11, 11]
+    intercept, slope, fitted, residuals, sse, sst, r2 = least_squares(xs, ys)
+    assert slope == Fraction(9, 5) and intercept == Fraction(11, 5)
+    assert fitted == [Fraction(4), Fraction(29, 5), Fraction(38, 5),
+                      Fraction(47, 5), Fraction(56, 5)]
+    assert residuals == [Fraction(1), Fraction(-4, 5), Fraction(-8, 5),
+                         Fraction(8, 5), Fraction(-1, 5)]
+    assert sum(residuals) == 0 and sse == Fraction(34, 5) and sst == Fraction(196, 5)
+    assert r2 == Fraction(81, 98) and abs(float(r2) - 0.826531) < 1e-6
+    assert intercept + slope * 7 == Fraction(74, 5)
+
+
+LOG_ROWS = [
+    ('ada', '/index.html', 200), ('bola', '/scores.csv', 200),
+    ('chidi', '/report.csv', 200), ('ada', '/old-page', 200),
+    ('bola', '/index.html', 404), ('chidi', '/scores.csv', 200),
+    ('ada', '/report.csv', 200), ('bola', '/old-page', 301),
+    ('chidi', '/index.html', 200), ('ada', '/scores.csv', 404),
+    ('bola', '/report.csv', 200), ('chidi', '/old-page', 200),
+    ('ada', '/index.html', 200), ('bola', '/scores.csv', 500),
+    ('chidi', '/report.csv', 404), ('ada', '/old-page', 200),
+    ('bola', '/index.html', 200), ('chidi', '/scores.csv', 200),
+    ('ada', '/report.csv', 301), ('bola', '/old-page', 200),
+    ('chidi', '/index.html', 200), ('ada', '/scores.csv', 200),
+    ('bola', '/report.csv', 200), ('chidi', '/old-page', 200),
+]
+LOG_SIZES = [512, 1024, 768, 2048]
+
+
+def logwatch_lines():
+    lines = []
+    for i, (host, path, status) in enumerate(LOG_ROWS, start=1):
+        size = LOG_SIZES[(i - 1) % 4]
+        lines.append(f'{host} - - [16/Dec/2026:09:{i - 1:02d}:00 +0100] '
+                     f'"GET {path} HTTP/1.1" {status} {size}')
+    return lines
+
+
+def logwatch_parse(line):
+    parts = line.split('"')
+    host = line.split()[0]
+    path = parts[1].split()[1]
+    status = int(parts[2].split()[0])
+    return host, path, status
+
+
+def logwatch_model():
+    lines = logwatch_lines()
+    assert len(lines) == 24
+    parsed = [logwatch_parse(line) for line in lines]
+    assert parsed == LOG_ROWS
+    by_host = Counter(h for h, _, _ in parsed)
+    assert dict(by_host) == {'ada': 8, 'bola': 8, 'chidi': 8}
+    by_path = Counter(p for _, p, _ in parsed)
+    assert dict(by_path) == {'/index.html': 6, '/scores.csv': 6,
+                             '/report.csv': 6, '/old-page': 6}
+    by_status = Counter(s for _, _, s in parsed)
+    assert dict(by_status) == {200: 18, 301: 2, 404: 3, 500: 1}
+    by_class = Counter(f'{s // 100}xx' for _, _, s in parsed)
+    assert dict(by_class) == {'2xx': 18, '3xx': 2, '4xx': 3, '5xx': 1}
+    successes = sum(1 for _, _, s in parsed if s // 100 == 2)
+    assert successes == 18 and Fraction(successes, 24) == Fraction(3, 4)
+    host_class = {}
+    for h, _, s in parsed:
+        host_class.setdefault(h, Counter())[f'{s // 100}xx'] += 1
+    assert dict(host_class['ada']) == {'2xx': 6, '3xx': 1, '4xx': 1}
+    assert dict(host_class['bola']) == {'2xx': 5, '3xx': 1, '4xx': 1, '5xx': 1}
+    assert dict(host_class['chidi']) == {'2xx': 7, '4xx': 1}
+    trace = lln_trace(4242, 20000, 0.75)
+    assert trace == {10: (8, 0.8), 50: (42, 0.84), 100: (78, 0.78),
+                     500: (366, 0.732), 1000: (741, 0.741),
+                     5000: (3746, 0.7492), 10000: (7543, 0.7543),
+                     20000: (15024, 0.7512)}
+    xs = list(range(1, 7))
+    ys = [8 + 3 * x + e for x, e in zip(xs, [1, -2, 1, 0, -1, 2])]
+    assert ys == [12, 12, 18, 20, 22, 28]
+    intercept, slope, fitted, residuals, sse, sst, r2 = least_squares(xs, ys)
+    assert slope == Fraction(16, 5) and intercept == Fraction(112, 15)
+    assert fitted[0] == Fraction(32, 3) and fitted[-1] == Fraction(80, 3)
+    assert sum(residuals) == 0 and sse == Fraction(152, 15) and sst == Fraction(568, 3)
+    assert r2 == Fraction(336, 355) and abs(float(r2) - 0.946479) < 1e-6
+    assert intercept + slope * 9 == Fraction(544, 15)
+    return lines
+
+
+def beast_models():
+    interview01_model()
+    interview02_model()
+    interview03_model()
+    logwatch_model()
+
+
+def logwatch_pipeline_picture():
+    logwatch_model()
+    svg = Svg(720, 300, 'Logwatch capstone pipeline modelled from computed values, not R output: '
+                        'a 24 line log fixture parses to host path and status vectors, aggregates '
+                        'to 18 two hundred responses out of 24, then a seeded simulation at '
+                        'probability three quarters and an exact least squares fit on six days')
+    svg.text(360, 32, 'logwatch-r pipeline  (modelled, not R output)', size=17, weight='bold')
+    stages = [('logwatch.log\n24 log lines', '#dbeafe'),
+              ('parse to vectors\nhost, path, status', '#ffffff'),
+              ('data frame\n24 rows', '#ffffff'),
+              ('aggregate\nby host, path, class', '#d1fae5'),
+              ('success 18/24 = 3/4\nthen simulate + fit', '#fef3c7')]
+    x = 16
+    for label, fill in stages:
+        svg.rect(x, 90, 128, 84, fill, stroke=INK, width=1.5)
+        for j, ln in enumerate(label.split('\n')):
+            svg.text(x + 64, 122 + j * 22, ln, size=13, weight='bold' if j == 0 else 'normal')
+        if x < 560:
+            svg.line(x + 128, 132, x + 140, 132, color=INK, width=2)
+            svg.text(x + 134, 126, '>', size=16)
+        x += 140
+    svg.text(360, 222, 'counts asserted in the Python model; R spellings in the lessons are fragments', size=13)
+    svg.text(360, 248, 'status counts: 200 = 18, 301 = 2, 404 = 3, 500 = 1', size=14, weight='bold')
+    svg.save('r-logwatch-pipeline.svg', OUT)
+
+
+def logwatch_lln_picture():
+    logwatch_model()
+    rng = random.Random(4242)
+    points, s = [], 0
+    for i in range(1, 20001):
+        s += 1 if rng.random() < 0.75 else 0
+        if i % 25 == 0 or i in (10, 100, 1000, 20000):
+            points.append((i, s / i))
+    svg = Svg(620, 400, 'Running proportion of successes in Bernoulli draws with probability '
+                        'three quarters, modelled in Python with seed 4242, not an R plot: '
+                        '0.8 after 10 draws, 0.741 after 1000 and 0.7512 after 20000 draws '
+                        'near the dashed line at 0.75, the fixture success rate 18 over 24')
+    svg.text(310, 32, 'success-rate simulation settles near 0.75  (modelled, not an R plot)', size=15, weight='bold')
+    x0, y0, x1, y1 = 80, 60, 560, 310
+    lo, hi = 0.55, 0.9
+
+    def px(n):
+        return x0 + math.sqrt(n / 20000) * (x1 - x0)
+
+    def py(p):
+        return y1 - (p - lo) * (y1 - y0) / (hi - lo)
+
+    for gy in (0.6, 0.75, 0.9):
+        yy = py(gy)
+        svg.line(x0, yy, x1, yy, color='#e5e7eb', width=1)
+        svg.text(x0 - 10, yy + 4, f'{gy:.2f}', size=12, anchor='end')
+    svg.line(x0, y0, x0, y1)
+    svg.line(x0, y1, x1, y1)
+    svg.line(x0, py(0.75), x1, py(0.75), color='#dc2626', width=2, dash='7 5')
+    d = 'M ' + ' L '.join(f'{px(n):.1f} {py(p):.1f}' for n, p in points)
+    svg.path(d, '#2563eb', width=2)
+    svg.text(px(10) + 8, py(0.8) - 12, 'n=10: 0.8', size=13, anchor='start')
+    svg.text(px(1000) + 8, py(0.741) - 14, 'n=1000: 0.741', size=13, anchor='start')
+    svg.text(x1 - 140, py(0.7512) - 12, 'n=20000: 0.7512', size=13, weight='bold')
+    svg.text(310, y1 + 44, 'simulated requests so far (Python seed 4242, probability 0.75)', size=14)
+    svg.save('r-logwatch-lln.svg', OUT)
+
+
+def logwatch_fit_picture():
+    logwatch_model()
+    xs = list(range(1, 7))
+    ys = [12, 12, 18, 20, 22, 28]
+    intercept, slope, fitted, residuals, sse, sst, r2 = least_squares(xs, ys)
+    svg = Svg(660, 420, 'Modelled logwatch daily counts with a least-squares line, not an R plot: '
+                        'six generated days with counts 12 12 18 20 22 28, fitted line slope 16 over 5 '
+                        'and intercept 112 over 15 rising from about 10.7 at day 1 to about 26.7 at '
+                        'day 6, dashed extension to day 9 extrapolation flagged')
+    svg.text(330, 32, 'daily counts and fitted line  (modelled data, not an R plot)', size=16, weight='bold')
+    x0, y0, x1, y1 = 70, 60, 600, 330
+    xlo, xhi, ylo, yhi = 0, 10, 0, 40
+
+    def px(t):
+        return x0 + (t - xlo) * (x1 - x0) / (xhi - xlo)
+
+    def py(w):
+        return y1 - (w - ylo) * (y1 - y0) / (yhi - ylo)
+
+    for gy in range(0, 41, 10):
+        yy = py(gy)
+        svg.line(x0, yy, x1, yy, color='#e5e7eb', width=1)
+        svg.text(x0 - 10, yy + 4, str(gy), size=12, anchor='end')
+    for gx in range(0, 11):
+        svg.line(px(gx), y0, px(gx), y1, color='#f3f4f6', width=1)
+        svg.text(px(gx), y1 + 20, str(gx), size=12)
+    svg.line(x0, y0, x0, y1)
+    svg.line(x0, y1, x1, y1)
+    svg.line(px(1), py(float(fitted[0])), px(6), py(float(fitted[-1])), color='#dc2626', width=2.5)
+    day9 = float(intercept + slope * 9)
+    svg.line(px(6), py(float(fitted[-1])), px(9), py(day9), color='#dc2626', width=2, dash='6 5')
+    svg.circle(px(9), py(day9), 5, '#ffffff', stroke='#dc2626')
+    for xv, yv in zip(xs, ys):
+        svg.circle(px(xv), py(yv), 5, '#2563eb')
+    svg.text(330, y1 + 52, 'day (generated teaching counts, days 1 to 6)', size=14)
+    svg.text(x0, y0 - 10, 'requests', size=14, anchor='start')
+    svg.text(400, 86, 'fitted line (closed form, modelled)', size=13, weight='bold')
+    svg.text(430, 106, 'dashed: extrapolation to day 9', size=13)
+    svg.text(330, y1 + 78, 'open circle at day 9 is a prediction with no data behind it', size=13)
+    svg.save('r-logwatch-fit.svg', OUT)
+
+
 if __name__ == '__main__':
     all_models()
+    beast_models()
     vectors_picture()
     sampling_picture()
     lln_picture()
     fit_picture()
+    logwatch_pipeline_picture()
+    logwatch_lln_picture()
+    logwatch_fit_picture()
     trace = lln_trace(99, 20000, 0.3)
     print('01 vectors recycle 11 22 13 24; nonmultiple flagged; df row2 18; sequences len 5 and 9; '
           '02 bern seed9 sum 9/20; geom seed12 first5 3 0 1 5 1; pois seed13 counts 2 7 8 7 3 2 0 1; '
@@ -575,3 +843,9 @@ if __name__ == '__main__':
           f'lln n10 {trace[10]} n1000 {trace[1000]} n20000 {trace[20000]}; '
           '04 slope 64/21 intercept 67/14 SSE 250/21 SST 402 R2 4096/4221 resid sum 0; '
           'models passed, pure python, modelled-not-run')
+    print('beast interviews: recycle 107 208 309 110 211 312 silent / 107 208 309 110 warned; '
+          'bern seed41 sum 7/16; geom seed23 3 3 0 1 1; pois seed35 counts 0 2 5 5 4 2 1 0 1; '
+          'binom 11264/59049 0.190757; cond 4/7; bayes 20/69; poisconv 0.084224; '
+          'lln seed55 p0.6 0.4/0.63/0.587/0.6016; LS slope 9/5 intercept 11/5 R2 81/98; '
+          'logwatch 24 rows 200=18 301=2 404=3 500=1 success 3/4; lln seed4242 0.8/0.741/0.7512; '
+          'fit slope 16/5 intercept 112/15 R2 336/355 day9 544/15; beast models passed, modelled-not-R')

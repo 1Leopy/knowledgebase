@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img">
+<title>Logwatch capstone pipeline modelled from computed values, not R output: a 24 line log fixture parses to host path and status vectors, aggregates to 18 two hundred responses out of 24, then a seeded simulation at probability three quarters and an exact least squares fit on six days</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="360.0" y="32.0" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">logwatch-r pipeline  (modelled, not R output)</text>
+<rect x="16.0" y="90.0" width="128.0" height="84.0" fill="#dbeafe" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="80.0" y="122.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">logwatch.log</text>
+<text x="80.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">24 log lines</text>
+<line x1="144.0" y1="132.0" x2="156.0" y2="132.0" stroke="#1f2933" stroke-width="2"/>
+<text x="150.0" y="126.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">&gt;</text>
+<rect x="156.0" y="90.0" width="128.0" height="84.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="220.0" y="122.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">parse to vectors</text>
+<text x="220.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">host, path, status</text>
+<line x1="284.0" y1="132.0" x2="296.0" y2="132.0" stroke="#1f2933" stroke-width="2"/>
+<text x="290.0" y="126.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">&gt;</text>
+<rect x="296.0" y="90.0" width="128.0" height="84.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="360.0" y="122.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">data frame</text>
+<text x="360.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">24 rows</text>
+<line x1="424.0" y1="132.0" x2="436.0" y2="132.0" stroke="#1f2933" stroke-width="2"/>
+<text x="430.0" y="126.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">&gt;</text>
+<rect x="436.0" y="90.0" width="128.0" height="84.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="500.0" y="122.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">aggregate</text>
+<text x="500.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">by host, path, class</text>
+<line x1="564.0" y1="132.0" x2="576.0" y2="132.0" stroke="#1f2933" stroke-width="2"/>
+<text x="570.0" y="126.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">&gt;</text>
+<rect x="576.0" y="90.0" width="128.0" height="84.0" fill="#fef3c7" stroke="#1f2933" stroke-width="1.5" fill-opacity="1"/>
+<text x="640.0" y="122.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">success 18/24 = 3/4</text>
+<text x="640.0" y="144.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">then simulate + fit</text>
+<text x="360.0" y="222.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">counts asserted in the Python model; R spellings in the lessons are fragments</text>
+<text x="360.0" y="248.0" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">status counts: 200 = 18, 301 = 2, 404 = 3, 500 = 1</text>
+</svg>
