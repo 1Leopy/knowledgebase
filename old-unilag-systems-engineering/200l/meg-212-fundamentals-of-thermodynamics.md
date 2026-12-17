@@ -5,14 +5,27 @@ kind: guide
 
 # MEG 212: Fundamentals of Thermodynamics
 
-**MEG 212 has no course outline in the departmental document. Its details are below.**
+**This page is the contents of MEG 212: the topics a course with this name usually covers, the lessons that teach them, and every part of each lesson you read.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 2
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[thermodynamics/01-systems-properties-and-state|Basic concepts and the zeroth, first, second and third laws]]** *(Coming soon)*
+2. **[[thermodynamics/06-pure-substances-and-phase-diagrams|Properties of pure substances: P-v-T behaviour and state diagrams]]** *(Coming soon)*
+3. **[[thermodynamics/10-real-gases|Corresponding states, compressibility and reduced properties]]** *(Coming soon)*
+4. **[[thermodynamics/08-ideal-gases-and-specific-heats|The ideal gas, specific heats and polytropic processes]]** *(Coming soon)*
+5. **[[thermodynamics/03-energy-heat-and-work|The first law for closed and open systems: heat and work]]** *(Coming soon)*
+6. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|The steady flow energy equation]]** *(Coming soon)*
+7. **[[thermodynamics/11-the-second-law|The second law, heat cycles and efficiencies]]** *(Coming soon)*
+8. **[[thermodynamics/13-the-carnot-cycle|Ideal gas cycles: Carnot, steam and gas turbines, refrigeration]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. A topic marked *not written yet* has no lesson in the vault yet.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

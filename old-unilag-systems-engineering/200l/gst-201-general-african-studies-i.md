@@ -5,14 +5,24 @@ kind: guide
 
 # GST 201: General African Studies I
 
-**GST 201 has no course outline in the departmental document. Its details are below.**
+**This page is the contents of GST 201: the topics a course with this name usually covers, the lessons that teach them, and every part of each lesson you read.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 2
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[nigerian-studies/01-nigeria-before-1800|Africa before colonial rule]]** *(Coming soon)*
+2. **[[nigerian-studies/02-nigeria-under-colonial-rule|Colonial rule]]** *(Coming soon)*
+3. **[[nigerian-studies/03-nigeria-becomes-one-country|Becoming one country: nationalism and independence]]** *(Coming soon)*
+4. **[[nigerian-studies/04-nation-building|Nation building]]** *(Coming soon)*
+5. **[[nigerian-studies/17-international-organisations|Africa and international organisations]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. A topic marked *not written yet* has no lesson in the vault yet.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

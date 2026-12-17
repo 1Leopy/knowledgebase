@@ -5,14 +5,170 @@ kind: guide
 
 # GST 105: Use of English
 
-**GST 105 has no course outline in the departmental document. Its details are below.**
+**This page is the contents of GST 105: the topics a course with this name usually covers, the lessons that teach them, and every part of each lesson you read.**
 
 - **Level:** 100 Level, first semester
 - **Units:** 2
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[english-writing/21-sounds-of-english|Sounds of English: vowels, consonants, phonetics and phonology]]** *(Coming soon)*
+2. **[[english-writing/02-parts-of-speech|Word classes]]**
+   - [[english-writing/02-parts-of-speech#What parts of speech are|What parts of speech are]]
+   - [[english-writing/02-parts-of-speech#Where we stopped|Where we stopped]]
+   - [[english-writing/02-parts-of-speech#The eight parts, labelled|The eight parts, labelled]]
+   - [[english-writing/02-parts-of-speech#The eight parts, one by one|The eight parts, one by one]]
+   - [[english-writing/02-parts-of-speech#Finding the verb first|Finding the verb first]]
+   - [[english-writing/02-parts-of-speech#One word, different jobs|One word, different jobs]]
+   - [[english-writing/02-parts-of-speech#Adjective or adverb?|Adjective or adverb?]]
+   - [[english-writing/02-parts-of-speech#Step 1: label two sentences|Step 1: label two sentences]]
+   - [[english-writing/02-parts-of-speech#Step 2: find every verb in your piece|Step 2: find every verb in your piece]]
+   - [[english-writing/02-parts-of-speech#Your writing so far|Your writing so far]]
+3. **[[english-writing/22-word-formation|Word formation]]** *(Coming soon)*
+4. **[[english-writing/03-the-sentence|The sentence and its types]]**
+   - [[english-writing/03-the-sentence#What a sentence is|What a sentence is]]
+   - [[english-writing/03-the-sentence#Where we stopped|Where we stopped]]
+   - [[english-writing/03-the-sentence#Subject and verb|Subject and verb]]
+   - [[english-writing/03-the-sentence#Fragments|Fragments]]
+   - [[english-writing/03-the-sentence#Run-on sentences|Run-on sentences]]
+   - [[english-writing/03-the-sentence#Long isn't the same as run-on|Long isn't the same as run-on]]
+   - [[english-writing/03-the-sentence#Ada's draft: one run-on|Ada's draft: one run-on]]
+   - [[english-writing/03-the-sentence#Step 1: practise on short examples|Step 1: practise on short examples]]
+   - [[english-writing/03-the-sentence#Step 2: check every sentence in your piece|Step 2: check every sentence in your piece]]
+   - [[english-writing/03-the-sentence#Your writing so far|Your writing so far]]
+5. **[[english-writing/06-tenses-1|Tense]]**
+   - [[english-writing/06-tenses-1#What tenses are|What tenses are]]
+   - [[english-writing/06-tenses-1#Where we stopped|Where we stopped]]
+   - [[english-writing/06-tenses-1#Simple: facts, habits and finished events|Simple: facts, habits and finished events]]
+   - [[english-writing/06-tenses-1#Continuous: in progress|Continuous: in progress]]
+   - [[english-writing/06-tenses-1#Perfect: done before a point|Perfect: done before a point]]
+   - [[english-writing/06-tenses-1#Irregular verbs|Irregular verbs]]
+   - [[english-writing/06-tenses-1#Verbs that don't take "-ing"|Verbs that don't take "-ing"]]
+   - [[english-writing/06-tenses-1#Step 1: practise|Step 1: practise]]
+   - [[english-writing/06-tenses-1#Step 2: check the verbs in your piece|Step 2: check the verbs in your piece]]
+   - [[english-writing/06-tenses-1#Your writing so far|Your writing so far]]
+6. **[[english-writing/04-concord-1|Concord]]**
+   - [[english-writing/04-concord-1#What concord is|What concord is]]
+   - [[english-writing/04-concord-1#Where we stopped|Where we stopped]]
+   - [[english-writing/04-concord-1#The basic rule|The basic rule]]
+   - [[english-writing/04-concord-1#Finding the real subject|Finding the real subject]]
+   - [[english-writing/04-concord-1#Crossing out the detail|Crossing out the detail]]
+   - [[english-writing/04-concord-1#More worked examples|More worked examples]]
+   - [[english-writing/04-concord-1#Ada's draft: four concord fixes|Ada's draft: four concord fixes]]
+   - [[english-writing/04-concord-1#Step 1: practise|Step 1: practise]]
+   - [[english-writing/04-concord-1#Step 2: check every verb in your piece|Step 2: check every verb in your piece]]
+   - [[english-writing/04-concord-1#Your writing so far|Your writing so far]]
+7. **[[english-writing/23-modality|Modality]]** *(Coming soon)*
+8. **[[english-writing/16-reading-for-meaning|Reading and comprehension skills]]**
+   - [[english-writing/16-reading-for-meaning#What reading for meaning is|What reading for meaning is]]
+   - [[english-writing/16-reading-for-meaning#Where we stopped|Where we stopped]]
+   - [[english-writing/16-reading-for-meaning#Five steps|Five steps]]
+   - [[english-writing/16-reading-for-meaning#The passage|The passage]]
+   - [[english-writing/16-reading-for-meaning#The passage, continued|The passage, continued]]
+   - [[english-writing/16-reading-for-meaning#The main idea, and each paragraph's point|The main idea, and each paragraph's point]]
+   - [[english-writing/16-reading-for-meaning#Fact and opinion|Fact and opinion]]
+   - [[english-writing/16-reading-for-meaning#What's implied, and the tone|What's implied, and the tone]]
+   - [[english-writing/16-reading-for-meaning#Answering comprehension questions|Answering comprehension questions]]
+   - [[english-writing/16-reading-for-meaning#Step 1: answer questions on the passage|Step 1: answer questions on the passage]]
+   - [[english-writing/16-reading-for-meaning#Step 2: read your own piece as a reader|Step 2: read your own piece as a reader]]
+   - [[english-writing/16-reading-for-meaning#Your writing so far|Your writing so far]]
+9. **[[engineers-in-society/06-logic-and-arguments|Logical and critical thinking: syllogisms, inductive and deductive argument]]** *(Coming soon)*
+10. **[[engineers-in-society/11-ethics-copyright-and-infringement|Ethics, copyright and infringement]]** *(Coming soon)*
+11. **[[english-writing/25-pre-writing|Pre-writing: brainstorming and outlining]]** *(Coming soon)*
+12. **[[english-writing/14-paragraphs|Paragraphing]]**
+   - [[english-writing/14-paragraphs#What a paragraph is|What a paragraph is]]
+   - [[english-writing/14-paragraphs#Where we stopped|Where we stopped]]
+   - [[english-writing/14-paragraphs#The shape of a paragraph|The shape of a paragraph]]
+   - [[english-writing/14-paragraphs#Topic sentences|Topic sentences]]
+   - [[english-writing/14-paragraphs#Where to break|Where to break]]
+   - [[english-writing/14-paragraphs#Linking paragraphs|Linking paragraphs]]
+   - [[english-writing/14-paragraphs#Ada's draft: three paragraphs|Ada's draft: three paragraphs]]
+   - [[english-writing/14-paragraphs#Step 1: practise|Step 1: practise]]
+   - [[english-writing/14-paragraphs#Step 2: paragraph your piece|Step 2: paragraph your piece]]
+   - [[english-writing/14-paragraphs#Your writing so far|Your writing so far]]
+13. **[[english-writing/08-full-stops-and-commas|Punctuation]]**
+   - [[english-writing/08-full-stops-and-commas#What full stops and commas do|What full stops and commas do]]
+   - [[english-writing/08-full-stops-and-commas#Where we stopped|Where we stopped]]
+   - [[english-writing/08-full-stops-and-commas#The full stop and the comma splice|The full stop and the comma splice]]
+   - [[english-writing/08-full-stops-and-commas#Job 1: lists|Job 1: lists]]
+   - [[english-writing/08-full-stops-and-commas#Job 2: after an introduction|Job 2: after an introduction]]
+   - [[english-writing/08-full-stops-and-commas#Job 3: around extra information|Job 3: around extra information]]
+   - [[english-writing/08-full-stops-and-commas#Job 4: joining two sentences with *and, but, so*|Job 4: joining two sentences with *and, but, so*]]
+   - [[english-writing/08-full-stops-and-commas#Where commas don't go|Where commas don't go]]
+   - [[english-writing/08-full-stops-and-commas#Ada's draft: three comma fixes|Ada's draft: three comma fixes]]
+   - [[english-writing/08-full-stops-and-commas#Step 1: practise|Step 1: practise]]
+   - [[english-writing/08-full-stops-and-commas#Step 2: fix your run-ons and commas|Step 2: fix your run-ons and commas]]
+   - [[english-writing/08-full-stops-and-commas#Your writing so far|Your writing so far]]
+14. **[[english-writing/15-cutting-and-editing|Editing and proofreading]]**
+   - [[english-writing/15-cutting-and-editing#What cutting is|What cutting is]]
+   - [[english-writing/15-cutting-and-editing#Where we stopped|Where we stopped]]
+   - [[english-writing/15-cutting-and-editing#Filler and throat-clearing|Filler and throat-clearing]]
+   - [[english-writing/15-cutting-and-editing#Repetition|Repetition]]
+   - [[english-writing/15-cutting-and-editing#Make requests and conclusions specific|Make requests and conclusions specific]]
+   - [[english-writing/15-cutting-and-editing#Ada's draft: the last three fixes|Ada's draft: the last three fixes]]
+   - [[english-writing/15-cutting-and-editing#The three fixes|The three fixes]]
+   - [[english-writing/15-cutting-and-editing#How much to cut|How much to cut]]
+   - [[english-writing/15-cutting-and-editing#Step 1: practise|Step 1: practise]]
+   - [[english-writing/15-cutting-and-editing#Step 2: cut your piece|Step 2: cut your piece]]
+   - [[english-writing/15-cutting-and-editing#Your writing so far|Your writing so far]]
+15. **[[english-writing/17-summaries|Writing a summary]]**
+   - [[english-writing/17-summaries#What a summary is|What a summary is]]
+   - [[english-writing/17-summaries#Where we stopped|Where we stopped]]
+   - [[english-writing/17-summaries#Keep or drop?|Keep or drop?]]
+   - [[english-writing/17-summaries#The method|The method]]
+   - [[english-writing/17-summaries#A worked summary|A worked summary]]
+   - [[english-writing/17-summaries#The summary, written|The summary, written]]
+   - [[english-writing/17-summaries#How much shorter?|How much shorter?]]
+   - [[english-writing/17-summaries#Different lengths|Different lengths]]
+   - [[english-writing/17-summaries#Common summary mistakes|Common summary mistakes]]
+   - [[english-writing/17-summaries#Step 1: summarise a new passage|Step 1: summarise a new passage]]
+   - [[english-writing/17-summaries#Step 2: summarise your own piece|Step 2: summarise your own piece]]
+   - [[english-writing/17-summaries#Your writing so far|Your writing so far]]
+16. **[[english-writing/18-emails-and-formal-letters|Writing letters]]**
+   - [[english-writing/18-emails-and-formal-letters#What a formal email is|What a formal email is]]
+   - [[english-writing/18-emails-and-formal-letters#Where we stopped|Where we stopped]]
+   - [[english-writing/18-emails-and-formal-letters#The parts of a formal email|The parts of a formal email]]
+   - [[english-writing/18-emails-and-formal-letters#Each part, explained|Each part, explained]]
+   - [[english-writing/18-emails-and-formal-letters#Tone: polite and direct|Tone: polite and direct]]
+   - [[english-writing/18-emails-and-formal-letters#Ada's email|Ada's email]]
+   - [[english-writing/18-emails-and-formal-letters#Formal letters|Formal letters]]
+   - [[english-writing/18-emails-and-formal-letters#Replies and follow-ups|Replies and follow-ups]]
+   - [[english-writing/18-emails-and-formal-letters#Step 1: practise|Step 1: practise]]
+   - [[english-writing/18-emails-and-formal-letters#Step 2: write and send a real one|Step 2: write and send a real one]]
+   - [[english-writing/18-emails-and-formal-letters#Your writing so far|Your writing so far]]
+17. **[[job-search/09-your-cv|Writing a curriculum vitae]]**
+   - [[job-search/09-your-cv#What a CV is|What a CV is]]
+   - [[job-search/09-your-cv#Where we stopped|Where we stopped]]
+   - [[job-search/09-your-cv#Where the advice comes from|Where the advice comes from]]
+   - [[job-search/09-your-cv#Keep and cut|Keep and cut]]
+   - [[job-search/09-your-cv#The basics: contact details|The basics: contact details]]
+   - [[job-search/09-your-cv#Outcomes, numbers, and only what's relevant|Outcomes, numbers, and only what's relevant]]
+   - [[job-search/09-your-cv#One page, no fluff|One page, no fluff]]
+   - [[job-search/09-your-cv#What to leave off|What to leave off]]
+   - [[job-search/09-your-cv#Proofread, and follow up|Proofread, and follow up]]
+   - [[job-search/09-your-cv#Don't spray and pray|Don't spray and pray]]
+   - [[job-search/09-your-cv#How much to tailor|How much to tailor]]
+   - [[job-search/09-your-cv#Link everything together|Link everything together]]
+   - [[job-search/09-your-cv#Tracking who opens it|Tracking who opens it]]
+   - [[job-search/09-your-cv#Your job search: write your main CV|Your job search: write your main CV]]
+   - [[job-search/09-your-cv#Your job search: done when|Your job search: done when]]
+18. **[[engineering-design-and-prototyping/36-technical-communication|Report writing]]**
+   - [[engineering-design-and-prototyping/36-technical-communication#What technical communication is|What technical communication is]]
+   - [[engineering-design-and-prototyping/36-technical-communication#Know your audience|Know your audience]]
+   - [[engineering-design-and-prototyping/36-technical-communication#The design report|The design report]]
+   - [[engineering-design-and-prototyping/36-technical-communication#The design report: from detailed design to appendices|The design report: from detailed design to appendices]]
+   - [[engineering-design-and-prototyping/36-technical-communication#Writing clearly|Writing clearly]]
+   - [[engineering-design-and-prototyping/36-technical-communication#Figures and tables|Figures and tables]]
+   - [[engineering-design-and-prototyping/36-technical-communication#Presentations and design reviews|Presentations and design reviews]]
+19. **[[english-writing/26-essays-and-note-making|Essays and note-making]]** *(Coming soon)*
+20. **[[english-writing/30-ict-in-language-learning|ICT in modern language learning]]** *(Coming soon)*
+21. **[[english-writing/29-public-speaking|The art of public speaking]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. A topic marked *not written yet* has no lesson in the vault yet.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

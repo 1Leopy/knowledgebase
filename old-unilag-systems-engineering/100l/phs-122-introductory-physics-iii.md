@@ -5,14 +5,29 @@ kind: guide
 
 # PHS 122: Introductory Physics III
 
-**PHS 122 has no course outline in the departmental document. Its details are below.**
+**This page is the contents of PHS 122: the topics a course with this name usually covers, the lessons that teach them, and every part of each lesson you read.**
 
 - **Level:** 100 Level, second semester
 - **Units:** 3
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[physics/13-simple-harmonic-motion|Simple harmonic motion and the energy in a vibrating system]]** *(Coming soon)*
+2. **[[physics/14-damping-resonance-and-transients|Damped motion, resonance and transients]]** *(Coming soon)*
+3. **[[physics/15-coupled-oscillators-and-normal-modes|Coupled oscillators and normal modes]]** *(Coming soon)*
+4. **[[physics/16-waves|Waves: transverse and longitudinal, superposition, interference, diffraction and polarisation]]** *(Coming soon)*
+5. **[[physics/18-the-wave-equation|The wave equation in one, two and three dimensions]]** *(Coming soon)*
+6. **[[physics/19-phase-and-group-velocity-beats-and-the-doppler-effect|Phase and group velocity, echoes, beats and the Doppler effect]]** *(Coming soon)*
+7. **[[physics/20-sound|Sound in gases, liquids and solids]]** *(Coming soon)*
+8. **[[physics/21-light-reflection-and-refraction|The nature of light, reflection and refraction]]** *(Coming soon)*
+9. **[[physics/22-thin-lenses-and-optical-instruments|Thin lenses and optical instruments]]** *(Coming soon)*
+10. **[[physics/23-wave-optics|Wave optics: dispersion, Huygens' principle, interference and diffraction]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. A topic marked *not written yet* has no lesson in the vault yet.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

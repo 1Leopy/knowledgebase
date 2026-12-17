@@ -1312,7 +1312,101 @@ def contents(c):
         L += body.get(i - 1, [])
     return L
 
+# ---- courses with no outline in the programme document (his call, 2026-12-17: "do the other empty
+# course lists") ----
+# A course whose twin in the newer CCMAS curriculum has an outline borrows that outline's topics
+# (the page never names the twin: his call, 2026-12-17); the rest get the usual topics for a course of that name. Lab courses
+# take their lecture course's topics. SIW 400 (industrial training) stays a note.
+BORROW = {
+    "FSC 112": ["CHM 101"], "FSC 115": ["PHY 101"], "PHS 121": ["PHY 102"], "PHS 122": ["LAG-PHY 104"],
+    "PHS 123": ["PHY 107", "PHY 108"], "GST 102": ["GST 212"], "GST 103": ["GST 112"], "GST 105": ["GST 111"],
+    "GST 307": ["ENT 211", "ENT 312"], "MEG 211": ["GET 102"], "MEG 212": ["GET 206"], "MEG 222": ["GET 205"],
+    "CEG 211": ["GET 208"], "EEG 211": ["GET 201"], "EEG 219": ["GET 201"], "EEG 213": ["LAG-EEG 213"],
+    "EEG 317": ["EEG 302"], "BUS 430": ["GET 501"], "CIL 524": ["GET 502"], "ECN 451": ["LAG-GET 351"],
+}
+WS = "engineering-drawing-and-workshop-practice/"
+CT = "circuit-theory/"
+CM = "continuum-mechanics/"
+EEG_222 = [
+    ("Inductors and capacitors", [CT + "08-inductors-and-capacitors"]),
+    ("Impedance and admittance", [CT + "13-impedance-and-admittance"]),
+    ("Single-phase AC power and power factor", [CT + "14-single-phase-ac-power"]),
+    ("Resonance", [CT + "15-resonance"]),
+    ("Three-phase power", ["power-systems-and-power-electronics/02-three-phase-power"]),
+    ("How electricity reaches you: generation, transmission and distribution", ["power-systems-and-power-electronics/01-how-electricity-reaches-you"]),
+]
+EEG_335 = [
+    ("Semiconductors and doping", ["how-computers-work/02-semiconductors/04-doping"]),
+    ("The pn junction and the diode", ["how-computers-work/02-semiconductors/05-pn-junctions"]),
+    ("Rectifiers", ["power-systems-and-power-electronics/10-rectifiers"]),
+    ("Transistors", ["how-computers-work/03-transistors/01-what-a-transistor-is"]),
+    ("The MOSFET", ["how-computers-work/03-transistors/02-mosfet-physics"]),
+    ("Power semiconductor devices", ["power-systems-and-power-electronics/08-power-semiconductor-devices"]),
+    ("Amplifiers and analogue signal processing", ["mechatronics/21-analogue-signal-processing"]),
+]
+OWN_TOPICS = {
+    "MEG 111": [
+        ("Workshop safety", [WS + "07-workshop-safety"]),
+        ("Measuring tools", [WS + "08-measuring-tools"]),
+        ("Fitting shop hand tools", [WS + "09-fitting-shop-hand-tools"]),
+        ("Wood shop tools", [WS + "10-wood-shop-tools"]),
+    ],
+    "MEG 121": [
+        ("Oxy-acetylene welding", [WS + "11-oxy-acetylene-welding"]),
+        ("Machine shop machines and power tools", [WS + "12-machine-shop-machines-and-power-tools"]),
+        ("Sheet metal work", [WS + "06-sheet-metal-and-surface-modelling"]),
+    ],
+    "CEG 221": [
+        ("Stress at a point and combined stresses", [CM + "05-stress"]),
+        ("Deflection of beams", [CM + "09-beams-and-structures"]),
+        ("Thermal stress and strain", [CM + "17-thermal-stress-and-strain"]),
+        ("Failure and yield criteria", [CM + "12-failure-and-yield"]),
+        ("Plasticity", [CM + "18-plasticity-and-rheology"]),
+    ],
+    "EEG 222": EEG_222, "EEG 220": EEG_222,
+    "EEG 335": EEG_335, "EEG 315": EEG_335,
+    "MEG 311": [
+        ("Metals and alloys", ["engineering-materials-and-the-environment/02-metals-and-alloys"]),
+        ("Mechanical properties of materials", ["engineering-materials-and-the-environment/05-mechanical-properties"]),
+        ("Phase diagrams and the iron-carbon diagram", ["engineering-materials-and-the-environment/19-phase-diagrams-and-the-iron-carbon-diagram"]),
+        ("Welding", [WS + "11-oxy-acetylene-welding"]),
+        ("Machine tools: lathes, drills and milling machines", [WS + "12-machine-shop-machines-and-power-tools"]),
+        ("Numerical control of machine tools", ["manufacturing-systems-automation/02-numerical-control"]),
+        ("Non-destructive testing", ["engineering-materials-and-the-environment/21-non-destructive-testing"]),
+    ],
+    "GST 201": [
+        ("Africa before colonial rule", ["nigerian-studies/01-nigeria-before-1800"]),
+        ("Colonial rule", ["nigerian-studies/02-nigeria-under-colonial-rule"]),
+        ("Becoming one country: nationalism and independence", ["nigerian-studies/03-nigeria-becomes-one-country"]),
+        ("Nation building", ["nigerian-studies/04-nation-building"]),
+        ("Africa and international organisations", ["nigerian-studies/17-international-organisations"]),
+    ],
+}
+
+
+def fill_no_outline_topics():
+    """Give each no-outline course its topics: borrowed from its CCMAS twin, or its own list."""
+    import importlib.util
+    here = pathlib.Path(__file__).resolve().parent
+    spec = importlib.util.spec_from_file_location("ccmas_guide", here / "ccmas-guide.py")
+    cg = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cg)
+    twins = {c["code"]: c for c in cg.COURSES}
+    for c in COURSES:
+        if c.get("outline", True) or c.get("topics"):
+            continue
+        if c["code"] in BORROW:
+            # A twin with no topics of its own (e.g. PHY 108, a note) is skipped.
+            codes = [t for t in BORROW[c["code"]] if twins.get(t, {}).get("topics")]
+            if not codes:
+                sys.exit(f"{c['code']} borrows {BORROW[c['code']]}, none with topics")
+            c["topics"] = [tp for t in codes for tp in twins[t]["topics"]]
+        elif c["code"] in OWN_TOPICS:
+            c["topics"] = OWN_TOPICS[c["code"]]
+
+
 def main():
+    fill_no_outline_topics()
     for c in COURSES:
         path = ROOT / SUBJ / (page(c) + ".md")
         path.parent.mkdir(parents=True, exist_ok=True)
