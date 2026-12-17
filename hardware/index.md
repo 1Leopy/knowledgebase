@@ -57,6 +57,8 @@ Read in order; each note builds on the one before.
 ## Related
 
 - [[how-computers-work/index|How Computers Work]]: from electricity to a working processor, in theory.
+- [[embedded/index|Embedded Systems]]: programming microcontrollers in depth, with Arduino, C, C++, Rust and the Raspberry Pi.
+- [[assembly/index|Assembly]] and [[machine-code/index|Machine Code]]: the instructions underneath.
 - [[computer-architecture/index|Computer Architecture]]: how processors are organised.
 - [[robotics/index|Robotics]]: adding motion, control and autonomy.
 - [[control-theory/index|Control Theory]]: feedback loops, including [[control-theory/48-digital-control-1|running one on a microcontroller]].
