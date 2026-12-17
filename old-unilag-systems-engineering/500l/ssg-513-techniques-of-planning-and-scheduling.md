@@ -66,6 +66,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 3. **[[planning-and-scheduling/08-network-diagrams-1|Scheduling and control models]]**
    - [[planning-and-scheduling/09-network-diagrams-2#AOA and AON side by side|Activity on node and activity on arrow]] *(asked in past papers)*
    - [[planning-and-scheduling/09-network-diagrams-2#Worked example 1: the same fence in arrows (AOA)|Worked examples]] (2): start at the first and work through all 2
+   - [[planning-and-scheduling/09-network-diagrams-2#Lesson exercise: the same seven activities in arrows|Lesson exercise: the same seven activities in arrows]]
    - [[planning-and-scheduling/09-network-diagrams-2#Limits: what a network diagram does not yet say|Limits: what a network diagram does not yet say]]
    - [[planning-and-scheduling/10-network-diagrams-3#What a dummy activity is|Dummy activities]]
    - [[planning-and-scheduling/10-network-diagrams-3#Reason 1: giving each activity its own pair|Reason 1: giving each activity its own pair]]
@@ -89,11 +90,13 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/14-critical-path-method-1#The fence: the merge at F|The fence: the merge at F]]
    - [[planning-and-scheduling/14-critical-path-method-1#Worked example 1 continued: the full forward table|Worked example 1 continued: the full forward table]]
    - [[planning-and-scheduling/15-critical-path-method-2#The critical path|CPM: the backward pass, float and the critical path]] *(asked in past papers)*
+   - [[planning-and-scheduling/15-critical-path-method-2#The tabular method|The tabular method]]
    - [[planning-and-scheduling/15-critical-path-method-2#Total float and free float|Total float and free float]]
    - [[planning-and-scheduling/15-critical-path-method-2#Worked example 2: when two paths tie for critical|Worked examples]] (4): start at the first and work through all 4
    - [[planning-and-scheduling/15-critical-path-method-2#Limits: float is room, not permission|Limits: float is room, not permission]]
    - [[planning-and-scheduling/18-critical-path-method-5#CPM on one page|Laying out a CPM exam answer]] *(asked in past papers)*
    - [[planning-and-scheduling/18-critical-path-method-5#Worked example 2: the same layout on a fresh network|Worked examples]] (3): start at the first and work through all 3
+   - [[planning-and-scheduling/18-critical-path-method-5#Lesson exercise: a nine-activity project, full layout|Lesson exercise: a nine-activity project, full layout]]
    - [[planning-and-scheduling/18-critical-path-method-5#Limits: laying out is not the same as being right about the world|Limits: laying out is not the same as being right about the world]]
    - [[planning-and-scheduling/19-pert-1#The three estimates|PERT: the three-point estimate]] *(asked in past papers)*
    - [[planning-and-scheduling/19-pert-1#The beta distribution|The beta distribution]]
@@ -114,6 +117,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/21-pert-3#Multiplying them|Multiplying them]]
    - [[planning-and-scheduling/21-pert-3#Worked example 2: the shorter path with the bigger spread|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/21-pert-3#The deadline for a given confidence|The deadline for a given confidence]]
+   - [[planning-and-scheduling/21-pert-3#All-paths PERT on one page|All-paths PERT on one page]]
    - [[planning-and-scheduling/21-pert-3#Worked example 3: promising a date at 95% confidence|Worked example 3: promising a date at 95% confidence]]
    - [[planning-and-scheduling/21-pert-3#Limits: multiplying is a model, not a law|Limits: multiplying is a model, not a law]]
    - [[planning-and-scheduling/23-cpm-and-pert-compared#The five differences|CPM and PERT compared]] *(asked in past papers)*
@@ -125,6 +129,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 4. **[[planning-and-scheduling/09-network-diagrams-2|Activity on arrow (AOA)]]**
    - [[planning-and-scheduling/09-network-diagrams-2#AOA and AON side by side|Activity on node and activity on arrow]] *(asked in past papers)*
    - [[planning-and-scheduling/09-network-diagrams-2#Worked example 1: the same fence in arrows (AOA)|Worked examples]] (2): start at the first and work through all 2
+   - [[planning-and-scheduling/09-network-diagrams-2#Lesson exercise: the same seven activities in arrows|Lesson exercise: the same seven activities in arrows]]
    - [[planning-and-scheduling/09-network-diagrams-2#Limits: what a network diagram does not yet say|Limits: what a network diagram does not yet say]]
    - [[planning-and-scheduling/10-network-diagrams-3#What a dummy activity is|Dummy activities]]
    - [[planning-and-scheduling/10-network-diagrams-3#Reason 1: giving each activity its own pair|Reason 1: giving each activity its own pair]]
@@ -144,6 +149,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 5. **[[planning-and-scheduling/08-network-diagrams-1|Activity on node (AON)]]**
    - [[planning-and-scheduling/09-network-diagrams-2#AOA and AON side by side|Activity on node and activity on arrow]] *(asked in past papers)*
    - [[planning-and-scheduling/09-network-diagrams-2#Worked example 1: the same fence in arrows (AOA)|Worked examples]] (2): start at the first and work through all 2
+   - [[planning-and-scheduling/09-network-diagrams-2#Lesson exercise: the same seven activities in arrows|Lesson exercise: the same seven activities in arrows]]
    - [[planning-and-scheduling/09-network-diagrams-2#Limits: what a network diagram does not yet say|Limits: what a network diagram does not yet say]]
    - [[planning-and-scheduling/10-network-diagrams-3#What a dummy activity is|Dummy activities]]
    - [[planning-and-scheduling/10-network-diagrams-3#Reason 1: giving each activity its own pair|Reason 1: giving each activity its own pair]]
@@ -154,6 +160,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/10-network-diagrams-3#Limits: dummies are an arrow-diagram artefact|Limits: dummies are an arrow-diagram artefact]]
    - [[planning-and-scheduling/14-critical-path-method-1#The forward pass on the diagram|CPM on a node diagram]] *(asked in past papers)*
    - [[planning-and-scheduling/14-critical-path-method-1#Worked example 2: a fresh five-activity project|Worked examples]] (3): start at the first and work through all 3
+   - [[planning-and-scheduling/14-critical-path-method-1#Lesson exercise: an eight-activity project|Lesson exercise: an eight-activity project]]
    - [[planning-and-scheduling/14-critical-path-method-1#Limits: earliest is not a promise|Limits: earliest is not a promise]]
 6. **[[planning-and-scheduling/24-crashing-1|Optimal schedules]]**
    - [[planning-and-scheduling/24-crashing-1#What crashing is|What crashing is]] *(asked in past papers)*
@@ -177,6 +184,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/27-resources-1#Worked example 1: loading the fence at earliest start|Worked example 1: loading the fence at earliest start]]
    - [[planning-and-scheduling/27-resources-1#The fence's resource loading|The fence's resource loading]]
    - [[planning-and-scheduling/27-resources-1#The loading histogram|The loading histogram]]
+   - [[planning-and-scheduling/27-resources-1#Resource loading on one page|Resource loading on one page]]
    - [[planning-and-scheduling/27-resources-1#Worked example 2: the 2024/25 workload table|Worked example 2: the 2024/25 workload table]]
    - [[planning-and-scheduling/27-resources-1#Workload: a worked example|Workload worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/27-resources-1#Limits: a histogram counts heads, not skills|Limits: a histogram counts heads, not skills]]
@@ -188,7 +196,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 1: smoothing the fence inside its float|Worked example 1: smoothing the fence inside its float]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Smoothing the fence|Smoothing the fence]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Before and after|Before and after]]
-   - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 2: the botanical garden backhoes|Worked examples]] (2): start at the first and work through all 2
+   - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 2: the botanical garden backhoes|Worked example 2: the botanical garden backhoes]]
+   - [[planning-and-scheduling/29-smoothing-and-levelling#The botanical garden|The botanical garden]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Levelling when there isn't enough|Levelling when there isn't enough]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 3: levelling when float runs out|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/29-smoothing-and-levelling#Sharing resources across projects|Sharing resources across projects]]

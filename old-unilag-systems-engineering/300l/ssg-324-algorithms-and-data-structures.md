@@ -167,16 +167,28 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[languages/05-cpp/10-iterators-and-algorithms#Are they as fast as a loop?|Are they as fast as a loop?]]
    - [[languages/05-cpp/10-iterators-and-algorithms#Practical rules|Practical rules]]
 16. **[[languages/06-python/15-files-and-io|File I/O]]**
+   - [[languages/06-python/15-files-and-io#What files and I/O are|What files and I/O are]]
+   - [[languages/06-python/15-files-and-io#Where we stopped|Where we stopped]]
    - [[languages/06-python/15-files-and-io#Always use `with`|Always use `with`]]
    - [[languages/06-python/15-files-and-io#Modes, and the one that destroys data|Modes, and the one that destroys data]]
+   - [[languages/06-python/15-files-and-io#Modes, and the one that destroys data: the other four|Modes, and the one that destroys data: the other four]]
    - [[languages/06-python/15-files-and-io#Encoding — always state it|Encoding — always state it]]
+   - [[languages/06-python/15-files-and-io#Encoding — always state it: imperfect input|Encoding — always state it: imperfect input]]
    - [[languages/06-python/15-files-and-io#Text vs binary|Text vs binary]]
    - [[languages/06-python/15-files-and-io#Reading large files|Reading large files]]
    - [[languages/06-python/15-files-and-io#pathlib, for everything else|pathlib, for everything else]]
+   - [[languages/06-python/15-files-and-io#pathlib, for everything else: globbing|pathlib, for everything else: globbing]]
    - [[languages/06-python/15-files-and-io#Writing safely — the atomic pattern|Writing safely — the atomic pattern]]
+   - [[languages/06-python/15-files-and-io#Writing safely — the atomic pattern: the failure it prevents|Writing safely — the atomic pattern: the failure it prevents]]
+   - [[languages/06-python/15-files-and-io#Writing safely — the atomic pattern: what databases add|Writing safely — the atomic pattern: what databases add]]
    - [[languages/06-python/15-files-and-io#Structured formats|Structured formats]]
+   - [[languages/06-python/15-files-and-io#Structured formats: writing csv|Structured formats: writing csv]]
+   - [[languages/06-python/15-files-and-io#Structured formats: the two csv rules|Structured formats: the two csv rules]]
    - [[languages/06-python/15-files-and-io#Temporary files and directories|Temporary files and directories]]
    - [[languages/06-python/15-files-and-io#Paths from users are dangerous|Paths from users are dangerous]]
+   - [[languages/06-python/15-files-and-io#Worked example 1: the modes, inspected on a real file|Worked examples]] (5): start at the first and work through all 5
+   - [[languages/06-python/15-files-and-io#The Python in this lesson|The Python in this lesson]]
+   - [[languages/06-python/15-files-and-io#The Python in this lesson: paths, temp files, atomic writes|The Python in this lesson: paths, temp files, atomic writes]]
 17. **[[os/09-record-formats-and-blocking|Record formats, blocking and deblocking]]** *(Coming soon)*
 18. **[[databases/index|Applications to databases]]**
    - [[databases/index#What a database is|What a database is]]

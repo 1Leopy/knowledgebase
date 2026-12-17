@@ -1166,9 +1166,9 @@ def page(c):
 MANUAL = {"SSG 511"}
 INTRO = ("Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, "
          "and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.")
-END_SUB = re.compile(r"^(Check your understanding|Practice|Before moving on|Related|About this lesson|Flashcards|Quiz|Next|Exercises|Questions)", re.I)
+END_SUB = re.compile(r"^(Check your understanding|Check yourself|Words used in this note|Practice|Before moving on|Related|About this lesson|Flashcards|Quiz|Next|Exercises|Questions)", re.I)
 SKIP_SUB = re.compile(r"^(Seeing |Common (pitfalls|mistakes)|Think of it like this|Before you start|In words|The kid version|Picture it)", re.I)
-END_ALL = re.compile(r"^(Check your understanding|Practice|Before moving on|Related|About this lesson|Flashcards|Quiz|Next|Exercises|Questions|Key ideas|Summary|Common (pitfalls|mistakes))", re.I)
+END_ALL = re.compile(r"^(Check your understanding|Check yourself|Words used in this note|Practice|Before moving on|Related|About this lesson|Flashcards|Quiz|Next|Exercises|Questions|Key ideas|Summary|Common (pitfalls|mistakes))", re.I)
 SKIP_ALL = re.compile(r"^(Seeing |Think of it like this|Before you start|In words|The kid version|Picture it|Terms|More terms)", re.I)
 TERMS = re.compile(r"^(Terms|More terms)", re.I)
 EXAMPLE = re.compile(r"\bexamples?\b|^worked\b", re.I)

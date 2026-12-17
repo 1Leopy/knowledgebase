@@ -31,8 +31,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/02-index-notation-and-tensors#Eigenvalues, principal values, invariants|Eigenvalues, principal values, invariants]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Tensor calculus|Tensor calculus]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Practical advice|Practical advice]]
-   - [[continuum-mechanics/02-index-notation-and-tensors#Words used in this note|Words used in this note]]
-   - [[continuum-mechanics/02-index-notation-and-tensors#Check yourself|Check yourself]]
 2. **[[mathematics/06-calculus/06-pde/01-boundary-value-problems|Partial differential equations and boundary conditions]]** *(Coming soon)*
 3. Simplifying problems by symmetry of constitution and loading (not written yet)
 4. **[[continuum-mechanics/05-stress|Mechanics: stress and strain analysis]]**

@@ -85,8 +85,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#What greedy best-first search is|Greedy best-first search]] *(asked in past papers)*
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Greedy search on the map|Greedy search on the map]]
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#The route greedy search returns|The route greedy search returns]]
-   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Greedy search on the example graph|Greedy search on the example graph]]
-   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Tracing greedy search on the example graph|Tracing greedy search on the example graph]]
+   - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Greedy search on the example graph|Worked examples]] (2): start at the first and work through all 2
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#Loops and dead ends|Loops and dead ends]]
    - [[artificial-intelligence/03-heuristic-search/03-greedy-best-first-search#How good is greedy best-first search?|How good is greedy best-first search?]]
    - [[artificial-intelligence/03-heuristic-search/04-a-star-search-1#What A* is|A* search]]
@@ -120,8 +119,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[artificial-intelligence/04-adversarial-search/01-games-as-search#How big game trees get|How big game trees get]]
    - [[artificial-intelligence/04-adversarial-search/02-minimax-1#The four steps|The four steps of minimax]] *(asked in past papers)*
    - [[artificial-intelligence/04-adversarial-search/02-minimax-1#A correction, and the minimax value|A correction, and the minimax value]]
-   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the example tree, bottom level|Backing up the example tree, bottom level]]
-   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the example tree, upper levels|Backing up the example tree, upper levels]]
+   - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Backing up the example tree, bottom level|Worked examples]] (2): start at the first and work through all 2
    - [[artificial-intelligence/04-adversarial-search/02-minimax-1#Reading the answer|Reading the answer]]
    - [[artificial-intelligence/04-adversarial-search/03-nim#The game tree|Nim]] *(asked in past papers)*
    - [[artificial-intelligence/04-adversarial-search/03-nim#Giving the terminal states their utilities|Giving the terminal states their utilities]]

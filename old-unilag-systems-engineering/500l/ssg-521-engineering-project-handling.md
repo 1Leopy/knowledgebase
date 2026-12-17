@@ -107,6 +107,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/21-pert-3#Multiplying them|Multiplying them]]
    - [[planning-and-scheduling/21-pert-3#Worked example 2: the shorter path with the bigger spread|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/21-pert-3#The deadline for a given confidence|The deadline for a given confidence]]
+   - [[planning-and-scheduling/21-pert-3#All-paths PERT on one page|All-paths PERT on one page]]
    - [[planning-and-scheduling/21-pert-3#Worked example 3: promising a date at 95% confidence|Worked example 3: promising a date at 95% confidence]]
    - [[planning-and-scheduling/21-pert-3#Limits: multiplying is a model, not a law|Limits: multiplying is a model, not a law]]
    - [[planning-and-scheduling/23-cpm-and-pert-compared#The five differences|CPM and PERT compared]] *(asked in past papers)*
@@ -168,6 +169,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/27-resources-1#Worked example 1: loading the fence at earliest start|Worked example 1: loading the fence at earliest start]]
    - [[planning-and-scheduling/27-resources-1#The fence's resource loading|The fence's resource loading]]
    - [[planning-and-scheduling/27-resources-1#The loading histogram|The loading histogram]]
+   - [[planning-and-scheduling/27-resources-1#Resource loading on one page|Resource loading on one page]]
    - [[planning-and-scheduling/27-resources-1#Worked example 2: the 2024/25 workload table|Worked example 2: the 2024/25 workload table]]
    - [[planning-and-scheduling/27-resources-1#Workload: a worked example|Workload worked examples]] (3): start at the first and work through all 3
    - [[planning-and-scheduling/27-resources-1#Limits: a histogram counts heads, not skills|Limits: a histogram counts heads, not skills]]
@@ -179,7 +181,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 1: smoothing the fence inside its float|Worked example 1: smoothing the fence inside its float]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Smoothing the fence|Smoothing the fence]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Before and after|Before and after]]
-   - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 2: the botanical garden backhoes|Worked examples]] (2): start at the first and work through all 2
+   - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 2: the botanical garden backhoes|Worked example 2: the botanical garden backhoes]]
+   - [[planning-and-scheduling/29-smoothing-and-levelling#The botanical garden|The botanical garden]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Levelling when there isn't enough|Levelling when there isn't enough]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 3: levelling when float runs out|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/29-smoothing-and-levelling#Sharing resources across projects|Sharing resources across projects]]

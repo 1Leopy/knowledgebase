@@ -30,8 +30,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/02-index-notation-and-tensors#Eigenvalues, principal values, invariants|Eigenvalues, principal values, invariants]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Tensor calculus|Tensor calculus]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Practical advice|Practical advice]]
-   - [[continuum-mechanics/02-index-notation-and-tensors#Words used in this note|Words used in this note]]
-   - [[continuum-mechanics/02-index-notation-and-tensors#Check yourself|Check yourself]]
 2. **[[continuum-mechanics/03-kinematics-of-deformation|Kinematics: describing motion and deformation]]**
    - [[continuum-mechanics/03-kinematics-of-deformation#The two configurations|The two configurations]]
    - [[continuum-mechanics/03-kinematics-of-deformation#Lagrangian vs Eulerian|Lagrangian vs Eulerian]]

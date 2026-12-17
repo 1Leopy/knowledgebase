@@ -66,16 +66,57 @@ Read the topics in order. Under each topic is every part you read, in the order 
 17. **[[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|Estimating variance and correlation]]**
    - Taught together with The De Moivre–Laplace limit theorem: [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|read the same lesson]]
 18. **[[mathematics/05-probability-statistics/05-inference-and-estimation/02-regression-analysis|Linear regression]]** *(Coming soon)*
-19. **[[languages/12-r/01-introduction-to-r|Lab: introduction to R]]** *(Coming soon)*
+19. **[[languages/12-r/01-introduction-to-r|Lab: introduction to R]]**
+   - [[languages/12-r/01-introduction-to-r#What introduction to R is|What introduction to R is]]
+   - [[languages/12-r/01-introduction-to-r#Where we stopped|Where we stopped]]
+   - [[languages/12-r/01-introduction-to-r#Step 1: installing R and RStudio — and writing down what landed|Step 1: installing R and RStudio — and writing down what landed]]
+   - [[languages/12-r/01-introduction-to-r#Step 1: installing: checking and recording the version|Step 1: installing: checking and recording the version]]
+   - [[languages/12-r/01-introduction-to-r#Step 2: the console — assignment is silent, a bare name speaks|Step 2: the console — assignment is silent, a bare name speaks]]
+   - [[languages/12-r/01-introduction-to-r#Step 3: vectors — one type, counted from 1|Step 3: vectors — one type, counted from 1]]
+   - [[languages/12-r/01-introduction-to-r#Step 4: recycling — the short vector repeats, and warns when it must|Step 4: recycling — the short vector repeats, and warns when it must]]
+   - [[languages/12-r/01-introduction-to-r#Step 5: data frames — columns by name, rows by position|Step 5: data frames — columns by name, rows by position]]
+   - [[languages/12-r/01-introduction-to-r#Step 6: scripts — the same lines, saved|Step 6: scripts — the same lines, saved]]
+   - [[languages/12-r/01-introduction-to-r#Worked example 1: recycling, paired step by step|Worked examples]] (4): start at the first and work through all 4
+   - [[languages/12-r/01-introduction-to-r#The R in this lesson|The R in this lesson]]
 20. **[[data-science/04-exploratory-data-analysis|Lab: exploratory data analysis, visualisation and summary statistics]]**
    - [[data-science/04-exploratory-data-analysis#What EDA is and why it's non-negotiable|What EDA is and why it's non-negotiable]]
    - [[data-science/04-exploratory-data-analysis#The EDA checklist|The EDA checklist]]
    - [[data-science/04-exploratory-data-analysis#Outliers — investigate, don't reflexively delete|Outliers — investigate, don't reflexively delete]]
    - [[data-science/04-exploratory-data-analysis#The mindset|The mindset]]
    - [[data-science/04-exploratory-data-analysis#Tooling|Tooling]]
-21. **[[languages/12-r/02-sampling-from-distributions|Lab: sampling from standard distributions (Bernoulli, geometric, Poisson, Gaussian, gamma)]]** *(Coming soon)*
-22. **[[languages/12-r/03-probability-ideas-in-r|Lab: conditioning, convolutions and the law of large numbers in R]]** *(Coming soon)*
-23. **[[languages/12-r/04-modelling-real-data|Lab: modelling real data and checking the fit with plots]]** *(Coming soon)*
+21. **[[languages/12-r/02-sampling-from-distributions|Lab: sampling from standard distributions (Bernoulli, geometric, Poisson, Gaussian, gamma)]]**
+   - [[languages/12-r/02-sampling-from-distributions#What sampling from distributions is|What sampling from distributions is]]
+   - [[languages/12-r/02-sampling-from-distributions#Where we stopped|Where we stopped]]
+   - [[languages/12-r/02-sampling-from-distributions#Step 1: Bernoulli and binomial — successes counted|Step 1: Bernoulli and binomial — successes counted]]
+   - [[languages/12-r/02-sampling-from-distributions#Step 2: geometric — failures before the first success|Step 2: geometric — failures before the first success]]
+   - [[languages/12-r/02-sampling-from-distributions#Step 3: Poisson — counts in a fixed window|Step 3: Poisson — counts in a fixed window]]
+   - [[languages/12-r/02-sampling-from-distributions#Step 4: Gaussian — measurements around a mean|Step 4: Gaussian — measurements around a mean]]
+   - [[languages/12-r/02-sampling-from-distributions#Step 5: gamma — positive, waiting-time shapes|Step 5: gamma — positive, waiting-time shapes]]
+   - [[languages/12-r/02-sampling-from-distributions#Worked example 1: Bernoulli table, then a binomial probability|Worked examples]] (6): start at the first and work through all 6
+   - [[languages/12-r/02-sampling-from-distributions#The R in this lesson|The R in this lesson]]
+22. **[[languages/12-r/03-probability-ideas-in-r|Lab: conditioning, convolutions and the law of large numbers in R]]**
+   - [[languages/12-r/03-probability-ideas-in-r#What probability ideas in R is|What probability ideas in R is]]
+   - [[languages/12-r/03-probability-ideas-in-r#Where we stopped|Where we stopped]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 1: conditioning — shrink the world, then rescale|Step 1: conditioning — shrink the world, then rescale]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 2: Bayes — reading the conditional backwards, honestly|Step 2: Bayes — reading the conditional backwards, honestly]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 3: convolution — every pair votes for a total|Step 3: convolution — every pair votes for a total]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 4: the law of large numbers by simulation — a seeded run, watched|Step 4: the law of large numbers by simulation — a seeded run, watched]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 4: the law of large numbers by simulation: the checkpoint table|Step 4: the law of large numbers by simulation: the checkpoint table]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 4: the law of large numbers by simulation: reading the table|Step 4: the law of large numbers by simulation: reading the table]]
+   - [[languages/12-r/03-probability-ideas-in-r#Step 5: reading a settle-down — what the trace does and does not prove|Step 5: reading a settle-down — what the trace does and does not prove]]
+   - [[languages/12-r/03-probability-ideas-in-r#Worked example 1: rain given cloud, by the definition|Worked examples]] (6): start at the first and work through all 6
+   - [[languages/12-r/03-probability-ideas-in-r#The R in this lesson|The R in this lesson]]
+23. **[[languages/12-r/04-modelling-real-data|Lab: modelling real data and checking the fit with plots]]**
+   - [[languages/12-r/04-modelling-real-data#What modelling real data is|What modelling real data is]]
+   - [[languages/12-r/04-modelling-real-data#Where we stopped|Where we stopped]]
+   - [[languages/12-r/04-modelling-real-data#Step 1: the data — generated with a stated rule, on purpose|Step 1: the data — generated with a stated rule, on purpose]]
+   - [[languages/12-r/04-modelling-real-data#Step 2: least squares — the two closed forms|Step 2: least squares — the two closed forms]]
+   - [[languages/12-r/04-modelling-real-data#Step 3: the fit, computed from the sums|Step 3: the fit, computed from the sums]]
+   - [[languages/12-r/04-modelling-real-data#Step 4: residuals — the fit's own report card|Step 4: residuals — the fit's own report card]]
+   - [[languages/12-r/04-modelling-real-data#Step 5: the `lm()` spellings — fragments over the same arithmetic|Step 5: the `lm()` spellings — fragments over the same arithmetic]]
+   - [[languages/12-r/04-modelling-real-data#Step 5: reading a fitted line out loud|Step 5: reading a fitted line out loud]]
+   - [[languages/12-r/04-modelling-real-data#Worked example 1: five points by hand, the whole method|Worked examples]] (5): start at the first and work through all 5
+   - [[languages/12-r/04-modelling-real-data#The R in this lesson|The R in this lesson]]
 24. **[[systems-simulation/21-generating-random-variates|Lab: generic methods for sampling from univariate distributions]]**
    - [[systems-simulation/21-generating-random-variates#What a random variate is|What a random variate is]]
    - [[systems-simulation/21-generating-random-variates#The inverse-transform idea|The inverse-transform idea]]
