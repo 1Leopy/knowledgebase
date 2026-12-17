@@ -5,15 +5,29 @@ kind: guide
 
 # LAG-SSG 467: Statistical Quality Control
 
-**LAG-SSG 467 is a 400 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 467: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 400 Level, first semester
 - **Units:** 3
 - **Status:** Elective
 - **Option:** Option 3: Industrial Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[statistical-quality-control/01-what-statistical-quality-control-is|Quality and quality improvement]]** *(Coming soon)*
+2. **[[statistical-quality-control/02-modelling-process-quality|Modelling process quality]]** *(Coming soon)*
+3. **[[statistical-quality-control/03-statistical-process-control|The methods and philosophy of statistical process control]]** *(Coming soon)*
+4. **[[statistical-quality-control/04-control-charts-1|Control charts]]** *(Coming soon)*
+5. **[[statistical-quality-control/06-process-capability|Process and measurement system capability]]** *(Coming soon)*
+6. Multivariate process monitoring and control (not written yet)
+7. **[[statistical-quality-control/08-process-improvement|Designed experiments and process optimisation]]** *(Coming soon)*
+8. **[[statistical-quality-control/09-six-sigma|DMAIC]]** *(Coming soon)*
+9. **[[statistical-quality-control/07-acceptance-sampling|Acceptance sampling]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

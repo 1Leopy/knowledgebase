@@ -5,15 +5,52 @@ kind: guide
 
 # LAG-SSG 455: Tissue Mechanics & Orthopaedic Biomechanics
 
-**LAG-SSG 455 is a 400 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 455: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 400 Level, first semester
 - **Units:** 3
 - **Status:** Elective
 - **Option:** Option 1: Multiphysical Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. The structure and function of cells; the hierarchy of tissues (not written yet)
+2. Musculoskeletal anatomy; muscle and joint loads (not written yet)
+3. Muscle mechanics and mechanical models of tissue (not written yet)
+4. **[[continuum-mechanics/10-finite-deformation|Large deformation kinematics and sources of non-linearity]]**
+   - [[continuum-mechanics/10-finite-deformation#When you need it|When you need it]]
+   - [[continuum-mechanics/10-finite-deformation#The three nonlinearities|The three nonlinearities]]
+   - [[continuum-mechanics/10-finite-deformation#Total vs updated Lagrangian|Total vs updated Lagrangian]]
+   - [[continuum-mechanics/10-finite-deformation#Hyperelasticity|Hyperelasticity]]
+   - [[continuum-mechanics/10-finite-deformation#Fitting hyperelastic parameters|Fitting hyperelastic parameters]]
+   - [[continuum-mechanics/10-finite-deformation#Objective rates|Objective rates]]
+   - [[continuum-mechanics/10-finite-deformation#Numerical solution|Numerical solution]]
+   - [[continuum-mechanics/10-finite-deformation#The honest summary|The honest summary]]
+5. **[[continuum-mechanics/06-conservation-laws|Conservation of mass, momentum and energy; the governing equations]]**
+   - [[continuum-mechanics/06-conservation-laws#The pattern|The pattern]]
+   - [[continuum-mechanics/06-conservation-laws#1. Conservation of mass|1. Conservation of mass]]
+   - [[continuum-mechanics/06-conservation-laws#2. Balance of linear momentum|2. Balance of linear momentum]]
+   - [[continuum-mechanics/06-conservation-laws#3. Balance of angular momentum|3. Balance of angular momentum]]
+   - [[continuum-mechanics/06-conservation-laws#4. Conservation of energy|4. Conservation of energy]]
+   - [[continuum-mechanics/06-conservation-laws#The second law|The second law]]
+   - [[continuum-mechanics/06-conservation-laws#Counting: why the system is underdetermined|Counting: why the system is underdetermined]]
+   - [[continuum-mechanics/06-conservation-laws#Boundary and initial conditions|Boundary and initial conditions]]
+6. **[[continuum-mechanics/07-constitutive-models|Constitutive models, material symmetry and anisotropy]]**
+   - [[continuum-mechanics/07-constitutive-models#The closure problem|The closure problem]]
+   - [[continuum-mechanics/07-constitutive-models#The rules a model must obey|The rules a model must obey]]
+   - [[continuum-mechanics/07-constitutive-models#The classification|The classification]]
+   - [[continuum-mechanics/07-constitutive-models#Elasticity|Elasticity]]
+   - [[continuum-mechanics/07-constitutive-models#Viscosity|Viscosity]]
+   - [[continuum-mechanics/07-constitutive-models#Plasticity|Plasticity]]
+   - [[continuum-mechanics/07-constitutive-models#Viscoelasticity|Viscoelasticity]]
+   - [[continuum-mechanics/07-constitutive-models#Getting the parameters|Getting the parameters]]
+   - [[continuum-mechanics/07-constitutive-models#The practical advice|The practical advice]]
+7. Biomaterials, tissue replacement and fracture fixation (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

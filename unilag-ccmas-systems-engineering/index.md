@@ -198,4 +198,4 @@ Students admitted under the older curriculum have a different course list: see [
 
 ## About this guide
 
-The course list, units, status and course contents come from the department's student handbook for the B.Eng. Systems Engineering programme (2024–2026): section 5.1, the courses by level, and section 5.2, the course contents. Lecturers and staff are left out on purpose. Levels with topics linked so far: 100, 200, 300.
+The course list, units, status and course contents come from the department's student handbook for the B.Eng. Systems Engineering programme (2024–2026): section 5.1, the courses by level, and section 5.2, the course contents. Lecturers and staff are left out on purpose. Levels with topics linked so far: 100, 200, 300, 400.

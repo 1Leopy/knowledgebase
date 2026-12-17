@@ -5,15 +5,29 @@ kind: guide
 
 # LAG-SSG 471: Energy Efficiency & Conservation
 
-**LAG-SSG 471 is a 400 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 471: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 400 Level, first semester
 - **Units:** 2
 - **Status:** Elective
 - **Option:** Option 5: Bioinspired and Energy Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. Energy efficiency and conservation engineering; efficient use of electricity (not written yet)
+2. Renewable and non-renewable energy in efficiency and conservation (not written yet)
+3. Efficiency, climate change and global warming; the benefits of energy management (not written yet)
+4. Optimising energy systems: performance metrics and sensitivity analysis (not written yet)
+5. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Multi-objective optimisation in energy systems]]** *(Coming soon)*
+6. The building envelope and savings opportunities (not written yet)
+7. Heating, ventilation and air-conditioning (HVAC); building automation (not written yet)
+8. Appliances, computers and power management settings (not written yet)
+9. Energy audits, light meters and awareness campaigns (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

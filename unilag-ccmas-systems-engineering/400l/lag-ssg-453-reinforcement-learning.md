@@ -5,15 +5,36 @@ kind: guide
 
 # LAG-SSG 453: Reinforcement Learning
 
-**LAG-SSG 453 is a 400 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 453: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 400 Level, first semester
 - **Units:** 3
 - **Status:** Elective
 - **Option:** Option 2: Artificial Intelligence and Machine Learning Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[machine-learning/11-other-architectures/03-reinforcement-learning|What reinforcement learning is: its approaches, Q-learning and epsilon-greedy exploration]]**
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#What reinforcement learning is|What reinforcement learning is]]
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#The paradigm: learning from reward|The paradigm: learning from reward]]
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#Worked example 1: discounted return|Worked example 1: discounted return]]
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#The main approaches|The main approaches]]
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#Worked example 2: one Q-learning update|Worked examples]] (2): start at the first and work through all 2
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#Where RL is used — and its catch|Where RL is used — and its catch]]
+   - [[machine-learning/11-other-architectures/03-reinforcement-learning#RLHF — why an AI/ML engineer cares|RLHF — why an AI/ML engineer cares]]
+2. Markov decision processes, policies, value functions and the Bellman equation (not written yet)
+3. Multi-armed bandits: UCB and Thompson sampling (not written yet)
+4. Monte Carlo methods: on-policy and off-policy (not written yet)
+5. Temporal-difference learning: SARSA and expected SARSA (not written yet)
+6. Function approximation and deep reinforcement learning (not written yet)
+7. Policy gradient methods (not written yet)
+8. Multi-agent reinforcement learning: Markov games and Nash equilibrium (not written yet)
+9. Advanced topics: transfer, inverse and adversarial reinforcement learning (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

@@ -5,15 +5,63 @@ kind: guide
 
 # LAG-SSG 457: Dynamics of Multi-body Systems
 
-**LAG-SSG 457 is a 400 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 457: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 400 Level, first semester
 - **Units:** 3
 - **Status:** Elective
 - **Option:** Option 1: Multiphysical Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|Kinematics and dynamics of points and rigid bodies]]** *(Coming soon)*
+2. **[[robotics/05-rigid-body-transforms|Formulating and parametrising rotations]]**
+   - [[robotics/05-rigid-body-transforms#Why this comes first|Why this comes first]]
+   - [[robotics/05-rigid-body-transforms#Frames|Frames]]
+   - [[robotics/05-rigid-body-transforms#Rotations|Rotations]]
+   - [[robotics/05-rigid-body-transforms#Homogeneous transforms|Homogeneous transforms]]
+   - [[robotics/05-rigid-body-transforms#Transform trees|Transform trees]]
+   - [[robotics/05-rigid-body-transforms#Conventions to pin down|Conventions to pin down]]
+   - [[robotics/05-rigid-body-transforms#Debugging transforms|Debugging transforms]]
+3. **[[mechatronics/35-robot-dynamics|Equations of motion: Newton-Euler and D'Alembert-Lagrange]]**
+   - [[mechatronics/35-robot-dynamics#What dynamics adds|What dynamics adds]]
+   - [[mechatronics/35-robot-dynamics#The running example: a one-link arm|The running example: a one-link arm]]
+   - [[mechatronics/35-robot-dynamics#The Newton–Euler method|The Newton–Euler method]]
+   - [[mechatronics/35-robot-dynamics#The Lagrangian method|The Lagrangian method]]
+   - [[mechatronics/35-robot-dynamics#The one-link arm|The one-link arm]]
+   - [[mechatronics/35-robot-dynamics#Worked example: the one-link arm's equation|Worked examples]] (2): start at the first and work through all 2
+   - [[mechatronics/35-robot-dynamics#Making it first order: the state variables|Making it first order: the state variables]]
+   - [[mechatronics/35-robot-dynamics#Linearising about the hanging position|Linearising about the hanging position]]
+   - [[mechatronics/35-robot-dynamics#The state-space form|The state-space form]]
+   - [[mechatronics/35-robot-dynamics#Worked example 2: state-space numbers for a heavier, longer rod|Worked example 2: state-space numbers for a heavier, longer rod]]
+   - [[mechatronics/35-robot-dynamics#How good is the linear model?|How good is the linear model?]]
+   - [[mechatronics/35-robot-dynamics#The two-link arm, drawn|The two-link arm, drawn]]
+   - [[mechatronics/35-robot-dynamics#The two-link arm by Lagrange|The two-link arm by Lagrange]]
+   - [[mechatronics/35-robot-dynamics#Worked example 4: evaluating the two-link equations at an instant|Worked example 4: evaluating the two-link equations at an instant]]
+   - [[mechatronics/35-robot-dynamics#Torques to hold a load: τ = JᵀF|Torques to hold a load: τ = JᵀF]]
+   - [[mechatronics/35-robot-dynamics#Worked example 3: τ = JᵀF with a zero shoulder (fresh force)|Worked example 3: τ = JᵀF with a zero shoulder (fresh force)]]
+   - [[mechatronics/35-robot-dynamics#The appendix code|The appendix code]]
+   - [[mechatronics/35-robot-dynamics#Why dynamics is hard in practice|Why dynamics is hard in practice]]
+4. **[[mathematics/06-calculus/04-calculus-3/08-calculus-of-variations|Variational principles: Gauss and Hamilton]]** *(Coming soon)*
+5. Kinematic constraints, quasi-coordinates, holonomic and non-holonomic constraints (not written yet)
+6. Coordinate sets: minimal, redundant and unconstrained (not written yet)
+7. **[[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|Time integration of ODEs and differential-algebraic equations]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#The problem|The problem]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Euler's method|Euler's method]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Runge–Kutta|Runge–Kutta]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Adaptive step size|Adaptive step size]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Stiffness|Stiffness]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Structure-preserving methods|Structure-preserving methods]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Boundary value problems|Boundary value problems]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Practical notes|Practical notes]]
+8. Flexible bodies: the floating frame of reference, beam models and ANCF (not written yet)
+9. Multi-field, smooth and non-smooth problems; software and parallelisation (not written yet)
+10. Applications: helicopters, landing gear and aerodynamic control surfaces (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].
