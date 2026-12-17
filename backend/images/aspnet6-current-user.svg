@@ -1,0 +1,64 @@
+<svg role="img" width="646pt" height="334pt"
+ viewBox="0.00 0.00 646.00 334.00" xmlns="http://www.w3.org/2000/svg">
+<title>The current user: UseAuthentication fills HttpContext.User or leaves it empty; UseAuthorization lets anonymous calls reach open routes but challenges them on gated routes with 401 login-required or invalid-token; BindAsync makes AuthUser.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 316.07)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-316.07 627.73,-316.07 627.73,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M407.23,-298.07C407.23,-298.07 195.12,-298.07 195.12,-298.07 189.12,-298.07 183.12,-292.07 183.12,-286.07 183.12,-286.07 183.12,-272.99 183.12,-272.99 183.12,-266.99 189.12,-260.99 195.12,-260.99 195.12,-260.99 407.23,-260.99 407.23,-260.99 413.23,-260.99 419.23,-266.99 419.23,-272.99 419.23,-272.99 419.23,-286.07 419.23,-286.07 419.23,-292.07 413.23,-298.07 407.23,-298.07"/>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-280.68" font-family="Helvetica,Arial,sans-serif" font-size="13.00">request</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-267.18" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Authorization: Bearer token, or none</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M429.35,-227.99C429.35,-227.99 173,-227.99 173,-227.99 167,-227.99 161,-221.99 161,-215.99 161,-215.99 161,-189.41 161,-189.41 161,-183.41 167,-177.41 173,-177.41 173,-177.41 429.35,-177.41 429.35,-177.41 435.35,-177.41 441.35,-183.41 441.35,-189.41 441.35,-189.41 441.35,-215.99 441.35,-215.99 441.35,-221.99 435.35,-227.99 429.35,-227.99"/>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-210.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UseAuthentication</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-197.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bearer handler checks AccessTokens.Rules</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-183.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fills HttpContext.User or leaves it empty</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M301.18,-260.42C301.18,-253.59 301.18,-245.58 301.18,-237.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="303.98,-237.95 301.18,-229.95 298.38,-237.95 303.98,-237.95"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M422.23,-144.41C422.23,-144.41 180.12,-144.41 180.12,-144.41 174.12,-144.41 168.12,-138.41 168.12,-132.41 168.12,-132.41 168.12,-119.33 168.12,-119.33 168.12,-113.33 174.12,-107.33 180.12,-107.33 180.12,-107.33 422.23,-107.33 422.23,-107.33 428.23,-107.33 434.23,-113.33 434.23,-119.33 434.23,-119.33 434.23,-132.41 434.23,-132.41 434.23,-138.41 428.23,-144.41 422.23,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">UseAuthorization</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">does this endpoint RequireAuthorization?</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M301.18,-176.78C301.18,-169.65 301.18,-161.83 301.18,-154.55"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="303.98,-154.57 301.18,-146.57 298.38,-154.57 303.98,-154.57"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M172.35,-50.58C172.35,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-25.5 0,-25.5 0,-19.5 6,-13.5 12,-13.5 12,-13.5 172.35,-13.5 172.35,-13.5 178.35,-13.5 184.35,-19.5 184.35,-25.5 184.35,-25.5 184.35,-38.58 184.35,-38.58 184.35,-44.58 178.35,-50.58 172.35,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="92.18" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">open route, e.g. GET /menu</text>
+<text xml:space="preserve" text-anchor="middle" x="92.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">answers anyone</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M259.88,-106.73C225.96,-91.82 177.81,-70.67 141.79,-54.84"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="143.22,-52.41 134.77,-51.75 140.96,-57.54 143.22,-52.41"/>
+<text xml:space="preserve" text-anchor="middle" x="244.04" y="-80.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">not gated</text>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M381.35,-64.08C381.35,-64.08 221,-64.08 221,-64.08 215,-64.08 209,-58.08 209,-52.08 209,-52.08 209,-12 209,-12 209,-6 215,0 221,0 221,0 381.35,0 381.35,0 387.35,0 393.35,-6 393.35,-12 393.35,-12 393.35,-52.08 393.35,-52.08 393.35,-58.08 387.35,-64.08 381.35,-64.08"/>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-46.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">401 problem</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">login&#45;required: no token</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">invalid&#45;token: a rule failed</text>
+<text xml:space="preserve" text-anchor="middle" x="301.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">WWW&#45;Authenticate: Bearer</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M301.18,-106.73C301.18,-97.34 301.18,-85.46 301.18,-74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="303.98,-74.05 301.18,-66.05 298.38,-74.05 303.98,-74.05"/>
+<text xml:space="preserve" text-anchor="middle" x="335.68" y="-80.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">gated, no user</text>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M597.72,-57.33C597.72,-57.33 430.62,-57.33 430.62,-57.33 424.62,-57.33 418.62,-51.33 418.62,-45.33 418.62,-45.33 418.62,-18.75 418.62,-18.75 418.62,-12.75 424.62,-6.75 430.62,-6.75 430.62,-6.75 597.72,-6.75 597.72,-6.75 603.72,-6.75 609.72,-12.75 609.72,-18.75 609.72,-18.75 609.72,-45.33 609.72,-45.33 609.72,-51.33 603.72,-57.33 597.72,-57.33"/>
+<text xml:space="preserve" text-anchor="middle" x="514.17" y="-39.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">BindAsync: sub and role</text>
+<text xml:space="preserve" text-anchor="middle" x="514.17" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">become AuthUser</text>
+<text xml:space="preserve" text-anchor="middle" x="514.17" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">handler knows who is calling</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M343.26,-106.73C373.1,-93.86 413.75,-76.34 447.92,-61.6"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="448.83,-64.26 455.07,-58.52 446.61,-59.12 448.83,-64.26"/>
+<text xml:space="preserve" text-anchor="middle" x="428.29" y="-80.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">gated, user</text>
+</g>
+</g>
+</svg>

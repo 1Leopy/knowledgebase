@@ -47,9 +47,9 @@ This subject builds **one production backend** from the first lesson to the last
 - [[backend/frameworks/aspnet-core/03-designing-the-api-properly/025-api-docs-2|025 — API Docs with OpenAPI 2: Building, Serving and Checking the Document]]: the document, Swagger UI for both versions, committed spec files, linting, and client types.
 
 ### Part 3: who can do what
-- [[backend/frameworks/aspnet-core/04-who-can-do-what/026-authentication-1|026 — Authentication 1: Passwords, Sessions and Tokens]]: argon2id password hashing, sessions versus tokens, and the tables. *Coming soon.*
-- [[backend/frameworks/aspnet-core/04-who-can-do-what/027-authentication-2|027 — Authentication 2: Access and Refresh Tokens]]: signed JWTs, refresh tokens with rotation and reuse detection, and the auth service. *Coming soon.*
-- [[backend/frameworks/aspnet-core/04-who-can-do-what/028-authentication-3|028 — Authentication 3: The Current User and the Routes]]: finding the current user on every request, the routes that need one, and attacking your own login. *Coming soon.*
+- [[backend/frameworks/aspnet-core/04-who-can-do-what/026-authentication-1|026 — Authentication 1: Passwords, Sessions and Tokens]]: argon2id password hashing, sessions versus tokens, and the tables.
+- [[backend/frameworks/aspnet-core/04-who-can-do-what/027-authentication-2|027 — Authentication 2: Access and Refresh Tokens]]: signed JWTs, refresh tokens with rotation and reuse detection, and the auth service.
+- [[backend/frameworks/aspnet-core/04-who-can-do-what/028-authentication-3|028 — Authentication 3: The Current User and the Routes]]: finding the current user on every request, the routes that need one, and attacking your own login.
 - [[backend/frameworks/aspnet-core/04-who-can-do-what/029-authorization-1|029 — Authorization 1: One Policy, Checked at the Door]]: roles and permissions, a typed policy with no gaps, and permission checks on routes. *Coming soon.*
 - [[backend/frameworks/aspnet-core/04-who-can-do-what/030-authorization-2|030 — Authorization 2: Whose Order Is It?]]: ownership checks in services that demand the actor, scoped lists, 401 versus 403 versus 404, and safe role changes. *Coming soon.*
 - [[backend/frameworks/aspnet-core/04-who-can-do-what/031-security-1|031 — Security 1: Headers, CORS and Rate Limits]]: security headers, what CORS is and isn't, general and login rate limits, and trusting the proxy. *Coming soon.*
