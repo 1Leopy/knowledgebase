@@ -1,0 +1,45 @@
+<svg role="img" width="703pt" height="149pt"
+ viewBox="0.00 0.00 703.00 149.00" xmlns="http://www.w3.org/2000/svg">
+<title>Bounded fetching in capstone 25 where three runner loops share one next index so at most the limit workers run at once and results keep input order, beside the atomic report write that writes and syncs a same-folder temp file then renames it over the destination.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130.83 685.3,-130.83 685.3,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M170.47,-43.83C170.47,-43.83 16.12,-43.83 16.12,-43.83 10.12,-43.83 4.12,-37.83 4.12,-31.83 4.12,-31.83 4.12,-18.75 4.12,-18.75 4.12,-12.75 10.12,-6.75 16.12,-6.75 16.12,-6.75 170.47,-6.75 170.47,-6.75 176.47,-6.75 182.47,-12.75 182.47,-18.75 182.47,-18.75 182.47,-31.83 182.47,-31.83 182.47,-37.83 176.47,-43.83 170.47,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="93.3" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">URL LIST</text>
+<text xml:space="preserve" text-anchor="middle" x="93.3" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">workers pull the next index</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M401.07,-50.58C401.07,-50.58 262.47,-50.58 262.47,-50.58 256.47,-50.58 250.47,-44.58 250.47,-38.58 250.47,-38.58 250.47,-12 250.47,-12 250.47,-6 256.47,0 262.47,0 262.47,0 401.07,0 401.07,0 407.07,0 413.07,-6 413.07,-12 413.07,-12 413.07,-38.58 413.07,-38.58 413.07,-44.58 407.07,-50.58 401.07,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">LIMIT RUNNERS</text>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">peak 2 active in the test</text>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">results placed by index</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M183.03,-25.29C201.86,-25.29 221.77,-25.29 240.65,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="240.61,-28.09 248.61,-25.29 240.61,-22.49 240.61,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M655.3,-43.83C655.3,-43.83 488.95,-43.83 488.95,-43.83 482.95,-43.83 476.95,-37.83 476.95,-31.83 476.95,-31.83 476.95,-18.75 476.95,-18.75 476.95,-12.75 482.95,-6.75 488.95,-6.75 488.95,-6.75 655.3,-6.75 655.3,-6.75 661.3,-6.75 667.3,-12.75 667.3,-18.75 667.3,-18.75 667.3,-31.83 667.3,-31.83 667.3,-37.83 661.3,-43.83 655.3,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="572.12" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RESULTS IN INPUT ORDER</text>
+<text xml:space="preserve" text-anchor="middle" x="572.12" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">whatever finished first waits</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M413.47,-25.29C430.72,-25.29 449.18,-25.29 467.16,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="467,-28.09 475,-25.29 467,-22.49 467,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M174.6,-112.83C174.6,-112.83 12,-112.83 12,-112.83 6,-112.83 0,-106.83 0,-100.83 0,-100.83 0,-87.75 0,-87.75 0,-81.75 6,-75.75 12,-75.75 12,-75.75 174.6,-75.75 174.6,-75.75 180.6,-75.75 186.6,-81.75 186.6,-87.75 186.6,-87.75 186.6,-100.83 186.6,-100.83 186.6,-106.83 180.6,-112.83 174.6,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="93.3" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TEMP FILE SAME FOLDER</text>
+<text xml:space="preserve" text-anchor="middle" x="93.3" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">write, sync, close</text>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M432.95,-112.83C432.95,-112.83 230.6,-112.83 230.6,-112.83 224.6,-112.83 218.6,-106.83 218.6,-100.83 218.6,-100.83 218.6,-87.75 218.6,-87.75 218.6,-81.75 224.6,-75.75 230.6,-75.75 230.6,-75.75 432.95,-75.75 432.95,-75.75 438.95,-75.75 444.95,-81.75 444.95,-87.75 444.95,-87.75 444.95,-100.83 444.95,-100.83 444.95,-106.83 438.95,-112.83 432.95,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RENAME OVER DESTINATION</text>
+<text xml:space="preserve" text-anchor="middle" x="331.77" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old report or new report, never half</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M187.08,-94.29C194.27,-94.29 201.59,-94.29 208.93,-94.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="208.71,-97.09 216.71,-94.29 208.71,-91.49 208.71,-97.09"/>
+</g>
+</g>
+</svg>

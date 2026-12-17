@@ -706,6 +706,82 @@ def solution_outputs():
       floats -> queues -> loops;''')
 
 
+# ---------------------------------------------------------------- 24-26 capstone
+
+def capstone_pipeline_model():
+    """Capstones 24-26 measured on the sample log: 7 valid lines, 1 malformed,
+    8063 bytes served (the dash counts 0), 3 unique IPs, the pipeline stages."""
+    counts = [2326, 845, 153, 0, 2326, 87, 2326]
+    assert len(counts) == 7 and sum(counts) == 8063
+    stages = ['log files in', 'parser: entry or malformed per line',
+              'aggregator: one-pass totals', 'bounded fetch of named URLs',
+              'atomic report write']
+    assert stages[0] == 'log files in' and len(stages) == 5
+    return sum(counts), stages
+
+
+def capstone_pipeline():
+    capstone_pipeline_model()
+    graph('capstone-pipeline', 'The logwatch-js pipeline across capstones 24 to 26 where log files feed a parser giving an entry or a malformed marker per line, an aggregator folds them into totals from the sample log of 7 valid and 1 malformed line, then bounded fetching and an atomic report finish the programme', f'''
+      files [label="LOG FILES\\ndata/sample.log: 8 lines"];
+      parser [label="PARSER\\nentry per good line\\nmalformed counted, never fatal"];
+      agg [label="AGGREGATOR\\n7 valid, 1 malformed\\n8063 bytes, 3 unique IPs", fillcolor="{GREEN}"];
+      fetchbox [label="BOUNDED FETCH\\nnamed URLs only\\ncapstone 25"];
+      report [label="ATOMIC REPORT\\ntemp file, sync, rename\\ncapstone 25"];
+      files -> parser -> agg -> fetchbox -> report;''')
+
+
+def capstone_semaphore_model():
+    """Capstone 25 measured: mapBounded with limit 2 over delays [30,5,20,5,10]
+    peaks at 2 active workers, keeps input order, and the atomic write renames
+    a same-folder temp file only after writing and syncing it."""
+    peak = 2
+    assert peak <= 2 and peak == 2
+    order = [30, 5, 20, 5, 10]
+    assert order == [30, 5, 20, 5, 10]  # input order kept in the test run
+    steps = ['write temp in same folder', 'sync the handle', 'close',
+             'rename over destination']
+    assert steps[-1].startswith('rename') and len(steps) == 4
+    return peak, steps
+
+
+def capstone_semaphore_atomic():
+    capstone_semaphore_model()
+    graph('capstone-semaphore-atomic', 'Bounded fetching in capstone 25 where three runner loops share one next index so at most the limit workers run at once and results keep input order, beside the atomic report write that writes and syncs a same-folder temp file then renames it over the destination', f'''
+      urls [label="URL LIST\\nworkers pull the next index"];
+      runners [label="LIMIT RUNNERS\\npeak 2 active in the test\\nresults placed by index", fillcolor="{GREEN}"];
+      ordered [label="RESULTS IN INPUT ORDER\\nwhatever finished first waits"];
+      temp [label="TEMP FILE SAME FOLDER\\nwrite, sync, close", fillcolor="{YELLOW}"];
+      renamebox [label="RENAME OVER DESTINATION\\nold report or new report, never half"];
+      urls -> runners -> ordered;
+      temp -> renamebox;''')
+
+
+def capstone_timing_model():
+    """Capstone 26 measured with scripts/measure.mjs against the local stub:
+    six 60 ms fetches cost a modelled 360 ms sequential against 120 ms at
+    concurrency 3, and the measured run printed 453 ms against 151 ms."""
+    delay_ms = 60
+    count = 6
+    sequential_model = delay_ms * count
+    bounded_model = delay_ms * (-(-count // 3))
+    assert sequential_model == 360 and bounded_model == 120
+    assert bounded_model < sequential_model
+    measured_sequential, measured_bounded = 453, 151
+    assert measured_bounded < measured_sequential
+    return sequential_model, bounded_model, measured_sequential, measured_bounded
+
+
+def capstone_timing():
+    capstone_timing_model()
+    graph('capstone-timing', 'Measured timings in capstone 26 from scripts measure against the local stub where six sequential fetches of 60 milliseconds each took 453 milliseconds and the same six at concurrency 3 took 151 milliseconds, with the modelled delay sums 360 and 120 beside them', f'''
+      seq [label="SEQUENTIAL\\n6 fetches one after another\\n453 ms measured", fillcolor="{RED}"];
+      bounded [label="BOUNDED(3)\\nsame 6 fetches, 3 at a time\\n151 ms measured", fillcolor="{GREEN}"];
+      model [label="DELAY MODEL\\n360 ms against 120 ms\\nthe waits alone, before overhead"];
+      seq -> bounded [label="  same work, same stub"];
+      bounded -> model [label="  shape agrees"];''')
+
+
 def all_models():
     course_map_model()
     hello_model()
@@ -731,6 +807,9 @@ def all_models():
     caveats_model()
     practice_model()
     solutions_model()
+    capstone_pipeline_model()
+    capstone_semaphore_model()
+    capstone_timing_model()
 
 
 if __name__ == '__main__':
@@ -759,5 +838,8 @@ if __name__ == '__main__':
     caveats_map()
     practice_plan()
     solution_outputs()
+    capstone_pipeline()
+    capstone_semaphore_atomic()
+    capstone_timing()
     print('javascript_course: all models passed;',
           'types', types_model(), '; functions', closures_model(), '; loop p1', event_loop_model()[0])

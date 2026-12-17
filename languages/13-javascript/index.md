@@ -6,7 +6,7 @@
 
 You have met it running every page you open and a great many servers behind those pages. This course teaches the language itself, with its caveats first-class: how values convert between kinds, how objects inherit through a chain of prototypes, how functions capture their birth environment and lose their `this` when extracted, and how a single event loop orders promises against timers. Each lesson carries runnable code whose printed outputs were measured before they were written here, and lesson 21 collects every trap into one checklist with a repro apiece.
 
-**~66,000 words across 24 lessons.** Built December 2026. A browser-surface stub lives in the frontend course ([[frontend/01-foundations/03-javascript-basics|JavaScript Basics]]); this subject teaches the language with Node and links there where the page matters.
+**~81,000 words across 27 lessons** (`wc -w` on the lesson files 00–26). Built December 2026. A browser-surface stub lives in the frontend course ([[frontend/01-foundations/03-javascript-basics|JavaScript Basics]]); this subject teaches the language with Node and links there where the page matters.
 
 **Honest note on versions.** Every runnable example in these lessons was run on the authoring machine with Node `v26.13.1`, recorded with `node --version` while writing (npm `11.20.0` was likewise recorded beside it). No lesson pins a version you must install: run `node --version` where you work, record what it prints, and run the same files against that record. Where a behaviour is version-shaped — the `process.nextTick` ordering at ES-module top level in lesson 16, require-of-ESM in lesson 15, the copying sort `toSorted` in lesson 08 — the lesson says it was observed on the recorded version and tells you to check yours. Outputs that are genuinely unordered (a top-level zero timer against `setImmediate`, lesson 20) are reported as both orders from repeated runs, never printed as one law.
 
@@ -54,6 +54,14 @@ You have met it running every page you open and a great many servers behind thos
 22. [[languages/13-javascript/22-practice-exercises|22 — Practice Exercises]] — **[All levels]** — twelve exercises that make you reproduce the gotchas, prediction first
 23. [[languages/13-javascript/23-practice-exercises-solutions|23 — Practice Exercises: Solutions]] — **[All levels]** — every exercise solved with its measured output on the recorded Node
 
+**Capstone: one programme, assembled**
+
+24. [[languages/13-javascript/24-capstone-1-spec-parser-and-aggregator|24 — Capstone 1: Spec, Parser and Aggregator]] — **[Intermediate]** — logwatch-js begun: spec first, one anchored parser pattern, one-pass aggregation, interim command checked against a prediction
+25. [[languages/13-javascript/25-capstone-2-bounded-concurrent-fetch-and-atomic-report|25 — Capstone 2: Bounded Concurrent Fetch and Atomic Report]] — **[Intermediate]** — hand-rolled bounded concurrency over `fetch` against a local stub only, atomic temp-sync-rename report, ten `node:test` tests, full command
+26. [[languages/13-javascript/26-capstone-3-tests-timing-and-shipping|26 — Capstone 3: Tests, Timing and Shipping]] — **[Intermediate]** — workload and probe, the list-scan-to-`Set` swap with tests unchanged, measured sequential-versus-bounded timings, README and a clean-copy ship
+
+**Interview bank:** [[languages/13-javascript/interview/index|JavaScript interview prep]] — two files, the language round and the async/runtime round, every question traced back to its creating lesson.
+
 ## By the end you'll be able to
 
 1. Trace any equality, arithmetic hostilities, closure capture or prototype lookup to the exact mechanism, with a runnable repro.
@@ -77,5 +85,6 @@ Per the vault's language rule — `languages/` teaches the language, `backend/fr
 
 - [[languages/index|Languages]] — all language subjects
 - [[languages/06-python/index|Python]] — the vault's other deep language course, with the same exercise shape
+- [[languages/13-javascript/interview/index|JavaScript interview prep]] — the question bank for this course
 - [[backend/frameworks/express/index|Express]] — this language running a real backend, lesson by lesson
 - [[frontend/01-foundations/03-javascript-basics|JavaScript Basics]] — the browser surface, planned in Frontend
