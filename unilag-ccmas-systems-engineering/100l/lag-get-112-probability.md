@@ -1,0 +1,78 @@
+---
+id: 9dc6d264-04e1-46f3-8182-c58341724c5f
+kind: guide
+---
+
+# LAG-GET 112: Probability
+
+**This page is the contents of LAG-GET 112: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
+
+- **Level:** 100 Level, second semester
+- **Units:** 3
+- **Status:** Compulsory
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[mathematics/02-discrete-math/06-combinatorics-and-counting|Permutations and combinations]]**
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#Why counting is a subject|Why counting is a subject]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#The two basic rules|The two basic rules]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#Permutations and combinations|Permutations and combinations]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#The pigeonhole principle|The pigeonhole principle]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#Inclusion–exclusion|Inclusion–exclusion]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#The birthday problem|The birthday problem]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#Counting and probability|Counting and probability]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#Where counting is applied|Where counting is applied]]
+   - [[mathematics/02-discrete-math/06-combinatorics-and-counting#Practical notes|Practical notes]]
+2. **[[mathematics/05-probability-statistics/03-probability/01-probability|Concepts and principles of probability]]**
+   - [[mathematics/05-probability-statistics/03-probability/01-probability#1. Why this exists|1. Why this exists]]
+   - [[mathematics/05-probability-statistics/03-probability/01-probability#2. Terminology|2. Terminology]]
+   - [[mathematics/05-probability-statistics/03-probability/01-probability#3. The rules|3. The rules]]
+   - [[mathematics/05-probability-statistics/03-probability/01-probability#4. Why "99% accurate" is not 99% confidence|4. Why "99% accurate" is not 99% confidence]]
+   - [[mathematics/05-probability-statistics/03-probability/01-probability#5. Where intuition fails again|5. Where intuition fails again]]
+   - [[mathematics/05-probability-statistics/03-probability/01-probability#Worked example — runnable|Worked example — runnable]]
+3. **[[machine-learning/04-probability-and-statistics/03-bayes-theorem|Bayes' theorem]]**
+   - [[machine-learning/04-probability-and-statistics/03-bayes-theorem#What conditional probability is|What conditional probability is]]
+   - [[machine-learning/04-probability-and-statistics/03-bayes-theorem#Conditional probability, notated|Conditional probability, notated]]
+   - [[machine-learning/04-probability-and-statistics/03-bayes-theorem#Bayes' theorem — flipping a conditional probability around|Bayes' theorem — flipping a conditional probability around]]
+   - [[machine-learning/04-probability-and-statistics/03-bayes-theorem#Worked example — spam detection|Worked example — spam detection]]
+   - [[machine-learning/04-probability-and-statistics/03-bayes-theorem#Why "naive"|Why "naive"]]
+   - [[machine-learning/04-probability-and-statistics/03-bayes-theorem#Gotchas|Gotchas]]
+4. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions|Discrete and continuous random variables, expectation and variance]]**
+   - [[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions#1. Why this exists|1. Why this exists]]
+   - [[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions#2. Terminology|2. Terminology]]
+   - [[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions#3. Expectation and variance|3. Expectation and variance]]
+   - [[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions#4. The distributions worth knowing|4. The distributions worth knowing]]
+5. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions|The binomial, geometric, Poisson and normal distributions]]**
+   - [[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions#5. Poisson as a limit of binomial|5. Poisson as a limit of binomial]]
+   - [[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions#Worked example — runnable|Worked example — runnable]]
+6. **[[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|Sampling distributions and the central limit theorem]]**
+   - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#1. Why this exists|1. Why this exists]]
+   - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#2. Terminology|2. Terminology]]
+   - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#3. The Central Limit Theorem|3. The Central Limit Theorem]]
+   - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#4. Confidence intervals|4. Confidence intervals]]
+   - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#5. Hypothesis testing|5. Hypothesis testing]]
+   - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#Worked example — runnable|Worked example — runnable]]
+7. **[[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics|Exploratory data analysis: frequency graphs, histograms, stem-and-leaf plots, bar charts and scatter plots]]**
+   - [[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics#1. Why this exists|1. Why this exists]]
+   - [[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics#2. Terminology|2. Terminology]]
+   - [[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics#3. The three averages|3. The three averages]]
+   - [[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics#4. Grouped data|4. Grouped data]]
+   - [[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics#5. What summaries hide|5. What summaries hide]]
+   - [[mathematics/05-probability-statistics/01-descriptive-statistics/01-descriptive-statistics#Worked example — runnable|Worked example — runnable]]
+8. **[[machine-learning/06-classical-ml/30-dimensionality-reduction-pca|Principal component analysis]]**
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#What PCA is|What PCA is]]
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#PCA — dimensionality reduction|PCA — dimensionality reduction]]
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#PCA by hand, in four steps|PCA by hand, in four steps]]
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Eigenvectors and eigenvalues|Eigenvectors and eigenvalues]]
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Worked example 1: centre and covariance|Worked examples]] (4): start at the first and work through all 4
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Why reduce dimensions|Why reduce dimensions]]
+   - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Where these fit|Where these fit]]
+9. Using Microsoft Excel (not written yet)
+
+## About this page
+
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
+
+Back to [[unilag-ccmas-systems-engineering/index|all courses]].

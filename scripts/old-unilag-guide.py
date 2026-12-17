@@ -1298,86 +1298,91 @@ def contents(c):
         L += body.get(i - 1, [])
     return L
 
-for c in COURSES:
-    path = ROOT / SUBJ / (page(c) + ".md")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    old = path.read_text() if path.exists() else ""
-    m = re.search(r"^id:\s*(\S+)\s*$", old, re.M)
-    fm = ["---"] + ([f"id: {m.group(1)}"] if m else []) + ["kind: guide", "---", ""]
-    L = fm + [f"# {c['code']}: {c['title']}", ""]
-    if c.get("outline", True) and not c.get("topics"):
-        L += [f"**{c['code']} has no list of topics to study.**", ""]
-    elif c.get("outline", True):
-        L += [f"**This page is the contents of {c['code']}: every topic in the course outline, the lessons that teach it, and every part of each lesson you read.**", ""]
-    else:
-        L += [f"**{c['code']} has no course outline in the departmental document. Its details are below.**", ""]
-    L += [f"- **Level:** {c['level']} Level, {SEM[c['sem']]}" + (" (a service course for non-engineering departments)" if c.get("service") else ""),
-          f"- **Units:** {c['units']}" + (f" ({c['units_note']})" if c.get("units_note") else ""),
-          f"- **Status:** {c['status']}"]
-    if c.get("prereq"):
-        L.append(f"- **Prerequisite:** {c['prereq']}")
-    if c.get("subject"):
-        p, t = c["subject"]
-        L.append(f"- **Where to study it:** the {link(p, t)} subject")
-    L.append("")
-    if c.get("topics"):
-        if c["code"] in MANUAL:
-            block = re.search(r"^## Topics\n.*?(?=^## )", old, re.M | re.S)
-            if not block:
-                sys.exit(f"{c['code']} is MANUAL but its page has no Topics list to keep")
-            for target in re.findall(r"\[\[([^|\]]+)\|", block.group(0)):
-                (anchor(target, "") if "#" in target else link(target, ""))   # still check every link
-            L += block.group(0).rstrip("\n").split("\n") + [""]
+def main():
+    for c in COURSES:
+        path = ROOT / SUBJ / (page(c) + ".md")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        old = path.read_text() if path.exists() else ""
+        m = re.search(r"^id:\s*(\S+)\s*$", old, re.M)
+        fm = ["---"] + ([f"id: {m.group(1)}"] if m else []) + ["kind: guide", "---", ""]
+        L = fm + [f"# {c['code']}: {c['title']}", ""]
+        if c.get("outline", True) and not c.get("topics"):
+            L += [f"**{c['code']} has no list of topics to study.**", ""]
+        elif c.get("outline", True):
+            L += [f"**This page is the contents of {c['code']}: every topic in the course outline, the lessons that teach it, and every part of each lesson you read.**", ""]
         else:
-            L += ["## Topics", "", INTRO, ""] + contents(c) + [""]
-    if c["code"] in PAPERS:
-        L += ["## Whole papers and mock exams", "", "For timed practice, sit a whole paper closed-book, then mark it with the worked answers.", ""]
-        L += [f"- {link(pp, label) if '#' not in pp else anchor(pp, label)}" for label, pp in PAPERS[c["code"]]]
+            L += [f"**{c['code']} has no course outline in the departmental document. Its details are below.**", ""]
+        L += [f"- **Level:** {c['level']} Level, {SEM[c['sem']]}" + (" (a service course for non-engineering departments)" if c.get("service") else ""),
+              f"- **Units:** {c['units']}" + (f" ({c['units_note']})" if c.get("units_note") else ""),
+              f"- **Status:** {c['status']}"]
+        if c.get("prereq"):
+            L.append(f"- **Prerequisite:** {c['prereq']}")
+        if c.get("subject"):
+            p, t = c["subject"]
+            L.append(f"- **Where to study it:** the {link(p, t)} subject")
         L.append("")
-    if c.get("note"):
-        for p in re.findall(r"\[\[([^|\]]+)", c["note"]):
-            if not exists(p) and not p.startswith(SUBJ):
-                missing.append(p)
-        L += ["## How the course runs" if c.get("topics") else "## What the course is", "", c["note"], ""]
-    L += ["## About this page", "",
-          "The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own."
-          + (" The topics are listed in the order you learn them, which is not always the order of the official outline." if c.get("topics") else "")
-          + " A topic marked *not written yet* has no lesson in the vault yet."
-          + (" A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written." if c.get("topics") else "")
-          + (" *(Asked in past papers)* is only shown where a question bank has a question on it." if c["code"] in SUBTOPICS else ""),
-          "", f"Back to [[{SUBJ}/index|all courses]].", ""]
-    path.write_text(re.sub(r"\n{3,}", "\n\n", "\n".join(L)))
+        if c.get("topics"):
+            if c["code"] in MANUAL:
+                block = re.search(r"^## Topics\n.*?(?=^## )", old, re.M | re.S)
+                if not block:
+                    sys.exit(f"{c['code']} is MANUAL but its page has no Topics list to keep")
+                for target in re.findall(r"\[\[([^|\]]+)\|", block.group(0)):
+                    (anchor(target, "") if "#" in target else link(target, ""))   # still check every link
+                L += block.group(0).rstrip("\n").split("\n") + [""]
+            else:
+                L += ["## Topics", "", INTRO, ""] + contents(c) + [""]
+        if c["code"] in PAPERS:
+            L += ["## Whole papers and mock exams", "", "For timed practice, sit a whole paper closed-book, then mark it with the worked answers.", ""]
+            L += [f"- {link(pp, label) if '#' not in pp else anchor(pp, label)}" for label, pp in PAPERS[c["code"]]]
+            L.append("")
+        if c.get("note"):
+            for p in re.findall(r"\[\[([^|\]]+)", c["note"]):
+                if not exists(p) and not p.startswith(SUBJ):
+                    missing.append(p)
+            L += ["## How the course runs" if c.get("topics") else "## What the course is", "", c["note"], ""]
+        L += ["## About this page", "",
+              "The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own."
+              + (" The topics are listed in the order you learn them, which is not always the order of the official outline." if c.get("topics") else "")
+              + " A topic marked *not written yet* has no lesson in the vault yet."
+              + (" A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written." if c.get("topics") else "")
+              + (" *(Asked in past papers)* is only shown where a question bank has a question on it." if c["code"] in SUBTOPICS else ""),
+              "", f"Back to [[{SUBJ}/index|all courses]].", ""]
+        path.write_text(re.sub(r"\n{3,}", "\n\n", "\n".join(L)))
 
-# the subject index: one `## <Level> · <Semester>` heading per group (EruditeMe uses the
-# last heading above a link as its section), every course a full-path wikilink list item
-levels = sorted({c["level"] for c in COURSES})
-I = ["---", "kind: guide", "---", "", "# Old UNILAG Systems Engineering", "",
-     "## What this course guide is", "",
-     "**This is a guide to the old B.Sc. Systems Engineering curriculum at the University of Lagos: every course, and every topic in its outline, linked to the lesson in this vault that teaches it.**",
-     "",
-     "Pick your course below. Its page lists the topics from the departmental course outline, one per line, and each topic opens the lesson that teaches it (the first part, when a topic is split across several lessons). Topics marked *not written yet* have no lesson here yet.",
-     "",
-     "This is the old curriculum. Students admitted under the newer COREN-aligned curriculum have a different course list.",
-     ""]
-for lv in levels:
-    for s_ in (1, 2):
-        group = [c for c in COURSES if c["level"] == lv and c["sem"] == s_ and not c.get("service")]
-        if group:
-            I += [f"## {lv}L · {SEM[s_].capitalize()}", ""]
-            I += [f"- [[{SUBJ}/{page(c)}|{c['code']} {c['title']}]]" for c in group] + [""]
-service = [c for c in COURSES if c.get("service")]
-if service:
-    I += ["## Service courses for other departments", "",
-          "The department teaches these on request to non-engineering students (Building, Quantity Surveying, and Science and Technology Education). They are not part of the Systems Engineering degree.", ""]
-    I += [f"- [[{SUBJ}/{page(c)}|{c['code']} {c['title']}]]" for c in service] + [""]
-done = ", ".join(f"{lv}" for lv in levels)
-I += ["## About this guide", "",
-      "The course list, units, status and outlines come from the department's programme document for the old curriculum (Section 8, the courses by level, and Section 9, the course content). Lecturers and staff are left out on purpose. "
-      + f"Levels in the guide so far: {done}.", ""]
-(ROOT / SUBJ / "index.md").write_text("\n".join(I))
+    # the subject index: one `## <Level> · <Semester>` heading per group (EruditeMe uses the
+    # last heading above a link as its section), every course a full-path wikilink list item
+    levels = sorted({c["level"] for c in COURSES})
+    I = ["---", "kind: guide", "---", "", "# Old UNILAG Systems Engineering", "",
+         "## What this course guide is", "",
+         "**This is a guide to the old B.Sc. Systems Engineering curriculum at the University of Lagos: every course, and every topic in its outline, linked to the lesson in this vault that teaches it.**",
+         "",
+         "Pick your course below. Its page lists the topics from the departmental course outline, one per line, and each topic opens the lesson that teaches it (the first part, when a topic is split across several lessons). Topics marked *not written yet* have no lesson here yet.",
+         "",
+         "This is the old curriculum. Students admitted under the newer COREN-aligned curriculum have a different course list.",
+         ""]
+    for lv in levels:
+        for s_ in (1, 2):
+            group = [c for c in COURSES if c["level"] == lv and c["sem"] == s_ and not c.get("service")]
+            if group:
+                I += [f"## {lv}L · {SEM[s_].capitalize()}", ""]
+                I += [f"- [[{SUBJ}/{page(c)}|{c['code']} {c['title']}]]" for c in group] + [""]
+    service = [c for c in COURSES if c.get("service")]
+    if service:
+        I += ["## Service courses for other departments", "",
+              "The department teaches these on request to non-engineering students (Building, Quantity Surveying, and Science and Technology Education). They are not part of the Systems Engineering degree.", ""]
+        I += [f"- [[{SUBJ}/{page(c)}|{c['code']} {c['title']}]]" for c in service] + [""]
+    done = ", ".join(f"{lv}" for lv in levels)
+    I += ["## About this guide", "",
+          "The course list, units, status and outlines come from the department's programme document for the old curriculum (Section 8, the courses by level, and Section 9, the course content). Lecturers and staff are left out on purpose. "
+          + f"Levels in the guide so far: {done}.", ""]
+    (ROOT / SUBJ / "index.md").write_text("\n".join(I))
 
-topics = sum(len(c.get("topics", [])) for c in COURSES)
-nw = sum(1 for c in COURSES for t in c.get("topics", []) if t[1] is None)
-print(f"{len(COURSES)} pages, {topics} topics, {topics-nw} linked, {nw} not written yet")
-if missing:
-    print("MISSING:", *sorted(set(missing)), sep="\n  "); sys.exit(1)
+    topics = sum(len(c.get("topics", [])) for c in COURSES)
+    nw = sum(1 for c in COURSES for t in c.get("topics", []) if t[1] is None)
+    print(f"{len(COURSES)} pages, {topics} topics, {topics-nw} linked, {nw} not written yet")
+    if missing:
+        print("MISSING:", *sorted(set(missing)), sep="\n  "); sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

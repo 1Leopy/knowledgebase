@@ -1,0 +1,52 @@
+---
+id: 53254f9c-1943-417a-b7ed-bae42ef243b3
+kind: guide
+---
+
+# PHY 102: General Physics II
+
+**This page is the contents of PHY 102: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
+
+- **Level:** 100 Level, second semester
+- **Units:** 3
+- **Status:** Compulsory
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. Heat, temperature and temperature scales (not written yet)
+2. The gas laws and the general gas equation (not written yet)
+3. Thermal conductivity (not written yet)
+4. The zeroth, first and second laws of thermodynamics; heat engines and entropy (not written yet)
+5. The kinetic theory of gases (not written yet)
+6. **[[continuum-mechanics/08-linear-elasticity|Elasticity: Hooke's law, Young's, shear and bulk moduli]]**
+   - [[continuum-mechanics/08-linear-elasticity#The assumptions|The assumptions]]
+   - [[continuum-mechanics/08-linear-elasticity#Hooke's law|Hooke's law]]
+   - [[continuum-mechanics/08-linear-elasticity#The engineering constants|The engineering constants]]
+   - [[continuum-mechanics/08-linear-elasticity#Navier's equations|Navier's equations]]
+   - [[continuum-mechanics/08-linear-elasticity#The two-dimensional simplifications|The two-dimensional simplifications]]
+   - [[continuum-mechanics/08-linear-elasticity#Saint-Venant's principle|Saint-Venant's principle]]
+   - [[continuum-mechanics/08-linear-elasticity#Stress concentration|Stress concentration]]
+   - [[continuum-mechanics/08-linear-elasticity#Strain energy|Strain energy]]
+   - [[continuum-mechanics/08-linear-elasticity#Uniqueness|Uniqueness]]
+7. Hydrostatics: pressure, buoyancy and Archimedes' principle (not written yet)
+8. Bernoulli's equation and incompressible flow (not written yet)
+9. Surface tension, adhesion, cohesion and capillarity (not written yet)
+10. **[[continuum-mechanics/11-viscous-fluids-and-navier-stokes|Viscosity]]**
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Newtonian fluids|Newtonian fluids]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The Navier–Stokes equations|The Navier–Stokes equations]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The convective term|The convective term]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The Reynolds number|The Reynolds number]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Boundary conditions|Boundary conditions]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Boundary layers|Boundary layers]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Exact solutions|Exact solutions]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Turbulence|Turbulence]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Compressible flow|Compressible flow]]
+   - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Computational fluid dynamics|Computational fluid dynamics]]
+
+## About this page
+
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
+
+Back to [[unilag-ccmas-systems-engineering/index|all courses]].

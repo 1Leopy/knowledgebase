@@ -1,0 +1,32 @@
+---
+id: 928e6c0a-bd12-47c9-a463-b5dff9d38ccf
+kind: guide
+---
+
+# CHM 102: General Chemistry II
+
+**This page is the contents of CHM 102: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
+
+- **Level:** 100 Level, second semester
+- **Units:** 2
+- **Status:** Compulsory
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. Organic chemistry: its history and importance; fullerenes and nanochemistry (not written yet)
+2. Electronic theory in organic chemistry (not written yet)
+3. Isolating, purifying and finding the structure of organic compounds (not written yet)
+4. Nomenclature and functional groups (not written yet)
+5. Reaction mechanisms and kinetics (not written yet)
+6. Stereochemistry (not written yet)
+7. Hydrocarbons, alcohols, ethers, amines, halides, nitriles, aldehydes, ketones and acids (not written yet)
+8. Selected metals and non-metals; groups IA, IIA and IVA (not written yet)
+9. Transition metal chemistry (not written yet)
+
+## About this page
+
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
+
+Back to [[unilag-ccmas-systems-engineering/index|all courses]].

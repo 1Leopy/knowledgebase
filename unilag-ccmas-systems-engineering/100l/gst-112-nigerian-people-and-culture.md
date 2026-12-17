@@ -1,0 +1,32 @@
+---
+id: 74038ebb-c763-4cba-8a70-7190c0f25361
+kind: guide
+---
+
+# GST 112: Nigerian People and Culture
+
+**This page is the contents of GST 112: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
+
+- **Level:** 100 Level, second semester
+- **Units:** 2
+- **Status:** Compulsory
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. Nigerian history, culture and art up to 1800 (not written yet)
+2. Nigeria under colonial rule (not written yet)
+3. The evolution of Nigeria as a political unit (not written yet)
+4. Nigeria and the challenges of nation building (not written yet)
+5. Trade and the economics of self-reliance (not written yet)
+6. Social justice and national development (not written yet)
+7. Individuals, norms and values (not written yet)
+8. Re-orientation, moral and national values (not written yet)
+9. Current socio-political and cultural developments in Nigeria (not written yet)
+
+## About this page
+
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
+
+Back to [[unilag-ccmas-systems-engineering/index|all courses]].

@@ -1,0 +1,96 @@
+---
+id: a289345c-bb8b-4f25-9fa1-ae14535c15bc
+kind: guide
+---
+
+# LAG-SSG 152: Introduction to Systems Engineering
+
+**This page is the contents of LAG-SSG 152: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
+
+- **Level:** 100 Level, first semester
+- **Units:** 1
+- **Status:** Compulsory
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[systems-engineering/01-what-systems-engineering-is|Systems engineering overview]]**
+   - [[systems-engineering/01-what-systems-engineering-is#The problem it exists to solve|The problem it exists to solve]]
+   - [[systems-engineering/01-what-systems-engineering-is#The three things it actually does|The three things it actually does]]
+   - [[systems-engineering/01-what-systems-engineering-is#Emergence — the concept underneath all of it|Emergence — the concept underneath all of it]]
+   - [[systems-engineering/01-what-systems-engineering-is#Where the cost is committed|Where the cost is committed]]
+   - [[systems-engineering/01-what-systems-engineering-is#Why it isn't just senior software engineering|Why it isn't just senior software engineering]]
+   - [[systems-engineering/01-what-systems-engineering-is#Where it shows up in this vault|Where it shows up in this vault]]
+2. **[[systems-engineering/06-the-lifecycle-and-the-v-model|The systems engineering process and the system development life cycle]]**
+   - [[systems-engineering/06-the-lifecycle-and-the-v-model#The V|The V]]
+   - [[systems-engineering/06-the-lifecycle-and-the-v-model#Verification and validation are different questions|Verification and validation are different questions]]
+   - [[systems-engineering/06-the-lifecycle-and-the-v-model#The lifecycle|The lifecycle]]
+   - [[systems-engineering/06-the-lifecycle-and-the-v-model#The V is not opposed to agile|The V is not opposed to agile]]
+   - [[systems-engineering/06-the-lifecycle-and-the-v-model#Gates and reviews|Gates and reviews]]
+   - [[systems-engineering/06-the-lifecycle-and-the-v-model#Technology Readiness Levels|Technology Readiness Levels]]
+3. **[[engineering-design-and-prototyping/04-problem-definition|Problem definition]]**
+   - [[engineering-design-and-prototyping/04-problem-definition#What problem definition is|What problem definition is]]
+   - [[engineering-design-and-prototyping/04-problem-definition#The four things problem definition involves|The four things problem definition involves]]
+   - [[engineering-design-and-prototyping/04-problem-definition#Example: a student backpack|Example: a student backpack]]
+   - [[engineering-design-and-prototyping/04-problem-definition#Methods for problem definition|Methods for problem definition]]
+   - [[engineering-design-and-prototyping/04-problem-definition#The four methods on the backpack|The four methods on the backpack]]
+4. **[[systems-engineering/05-requirements|Requirements analysis]]**
+   - [[systems-engineering/05-requirements#The hierarchy|The hierarchy]]
+   - [[systems-engineering/05-requirements#Functional and non-functional|Functional and non-functional]]
+   - [[systems-engineering/05-requirements#What makes a requirement good|What makes a requirement good]]
+   - [[systems-engineering/05-requirements#Why they fail|Why they fail]]
+   - [[systems-engineering/05-requirements#Eliciting them|Eliciting them]]
+   - [[systems-engineering/05-requirements#Traceability|Traceability]]
+   - [[systems-engineering/05-requirements#The software translation|The software translation]]
+5. **[[systems-engineering/07-architecture-and-interfaces|Functional analysis, architecting and concept definition]]**
+   - [[systems-engineering/07-architecture-and-interfaces#Functional versus physical|Functional versus physical]]
+   - [[systems-engineering/07-architecture-and-interfaces#Coupling and cohesion, in physical systems|Coupling and cohesion, in physical systems]]
+   - [[systems-engineering/07-architecture-and-interfaces#The Interface Control Document|The Interface Control Document]]
+   - [[systems-engineering/07-architecture-and-interfaces#N² diagrams|N² diagrams]]
+   - [[systems-engineering/07-architecture-and-interfaces#Design for change|Design for change]]
+   - [[systems-engineering/07-architecture-and-interfaces#Conway's Law cuts both ways|Conway's Law cuts both ways]]
+6. **[[systems-engineering/10-mbse-and-modelling|MBSE]]**
+   - [[systems-engineering/10-mbse-and-modelling#The problem with documents|The problem with documents]]
+   - [[systems-engineering/10-mbse-and-modelling#SysML in five diagrams|SysML in five diagrams]]
+   - [[systems-engineering/10-mbse-and-modelling#SysML v2|SysML v2]]
+   - [[systems-engineering/10-mbse-and-modelling#Digital twins and simulation|Digital twins and simulation]]
+   - [[systems-engineering/10-mbse-and-modelling#The software parallels|The software parallels]]
+   - [[systems-engineering/10-mbse-and-modelling#Is it worth it?|Is it worth it?]]
+7. **[[systems-engineering/08-trade-studies|Design decision support]]**
+   - [[systems-engineering/08-trade-studies#The method|The method]]
+   - [[systems-engineering/08-trade-studies#The matrix|The matrix]]
+   - [[systems-engineering/08-trade-studies#How the matrix lies|How the matrix lies]]
+   - [[systems-engineering/08-trade-studies#Sensitivity analysis, concretely|Sensitivity analysis, concretely]]
+   - [[systems-engineering/08-trade-studies#Where costs actually live|Where costs actually live]]
+   - [[systems-engineering/08-trade-studies#Recording it|Recording it]]
+   - [[systems-engineering/08-trade-studies#Status|Status]]
+   - [[systems-engineering/08-trade-studies#Context|Context]]
+   - [[systems-engineering/08-trade-studies#Decision|Decision]]
+   - [[systems-engineering/08-trade-studies#Alternatives considered|Alternatives considered]]
+   - [[systems-engineering/08-trade-studies#Consequences|Consequences]]
+   - [[systems-engineering/08-trade-studies#When not to run one|When not to run one]]
+8. **[[systems-engineering/11-risk-and-failure-analysis|Risk management]]**
+   - [[systems-engineering/11-risk-and-failure-analysis#Risk|Risk]]
+   - [[systems-engineering/11-risk-and-failure-analysis#FMEA — bottom-up|FMEA — bottom-up]]
+   - [[systems-engineering/11-risk-and-failure-analysis#Fault Tree Analysis — top-down|Fault Tree Analysis — top-down]]
+   - [[systems-engineering/11-risk-and-failure-analysis#Hazard analysis and safety|Hazard analysis and safety]]
+   - [[systems-engineering/11-risk-and-failure-analysis#The cognitive part|The cognitive part]]
+9. Software systems engineering (not written yet)
+10. **[[systems-engineering/09-verification-and-validation|System integration, verification and validation]]**
+   - [[systems-engineering/09-verification-and-validation#The four methods|The four methods]]
+   - [[systems-engineering/09-verification-and-validation#The levels|The levels]]
+   - [[systems-engineering/09-verification-and-validation#Test like reality, not like the lab|Test like reality, not like the lab]]
+   - [[systems-engineering/09-verification-and-validation#Coverage is not confidence|Coverage is not confidence]]
+   - [[systems-engineering/09-verification-and-validation#Independence|Independence]]
+   - [[systems-engineering/09-verification-and-validation#Operational validation|Operational validation]]
+11. **[[systems-engineering/06-the-lifecycle-and-the-v-model|Production, deployment, operations and disposal]]**
+   - Taught together with The systems engineering process and the system development life cycle above: [[systems-engineering/06-the-lifecycle-and-the-v-model|read the same lesson]]
+12. Specialty engineering (not written yet)
+13. Systems of systems, enterprise systems and agile systems engineering (not written yet)
+
+## About this page
+
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
+
+Back to [[unilag-ccmas-systems-engineering/index|all courses]].
