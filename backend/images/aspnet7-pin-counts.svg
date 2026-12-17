@@ -1,0 +1,53 @@
+<svg role="img" width="232pt" height="417pt"
+ viewBox="0.00 0.00 232.00 417.00" xmlns="http://www.w3.org/2000/svg">
+<title>The pin across authorization and security: 37 labelled, 38 with the admin route, 39 with the v2 photo route; documents v1 30 and v2 23 sharing 14.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 398.9)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-398.9 213.6,-398.9 213.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M153.98,-380.9C153.98,-380.9 41.62,-380.9 41.62,-380.9 35.62,-380.9 29.63,-374.9 29.63,-368.9 29.63,-368.9 29.63,-342.32 29.63,-342.32 29.63,-336.32 35.63,-330.32 41.63,-330.32 41.63,-330.32 153.98,-330.32 153.98,-330.32 159.98,-330.32 165.98,-336.32 165.98,-342.32 165.98,-342.32 165.98,-368.9 165.98,-368.9 165.98,-374.9 159.98,-380.9 153.98,-380.9"/>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-363.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">029: 37 held</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-350.01" font-family="Helvetica,Arial,sans-serif" font-size="13.00">22 gated + 15 open</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-336.51" font-family="Helvetica,Arial,sans-serif" font-size="13.00">files 55</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M183.6,-298.32C183.6,-298.32 12,-298.32 12,-298.32 6,-298.32 0,-292.32 0,-286.32 0,-286.32 0,-259.74 0,-259.74 0,-253.74 6,-247.74 12,-247.74 12,-247.74 183.6,-247.74 183.6,-247.74 189.6,-247.74 195.6,-253.74 195.6,-259.74 195.6,-259.74 195.6,-286.32 195.6,-286.32 195.6,-292.32 189.6,-298.32 183.6,-298.32"/>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-280.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">030: 38</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-267.43" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ PATCH /admin/users/.../role</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-253.93" font-family="Helvetica,Arial,sans-serif" font-size="13.00">files 57</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M97.8,-330C97.8,-323.03 97.8,-315.33 97.8,-307.92"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.6,-308.28 97.8,-300.28 95,-308.29 100.6,-308.28"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M161.48,-215.74C161.48,-215.74 34.12,-215.74 34.12,-215.74 28.12,-215.74 22.13,-209.74 22.13,-203.74 22.13,-203.74 22.13,-177.16 22.13,-177.16 22.13,-171.16 28.13,-165.16 34.13,-165.16 34.13,-165.16 161.48,-165.16 161.48,-165.16 167.48,-165.16 173.48,-171.16 173.48,-177.16 173.48,-177.16 173.48,-203.74 173.48,-203.74 173.48,-209.74 167.48,-215.74 161.48,-215.74"/>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-198.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">031: 38 held</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-184.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">headers, CORS, limits</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">files 60</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M97.8,-247.42C97.8,-240.45 97.8,-232.75 97.8,-225.34"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.6,-225.7 97.8,-217.7 95,-225.71 100.6,-225.7"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M183.23,-133.16C183.23,-133.16 12.38,-133.16 12.38,-133.16 6.38,-133.16 0.38,-127.16 0.38,-121.16 0.38,-121.16 0.38,-94.58 0.38,-94.58 0.38,-88.58 6.38,-82.58 12.38,-82.58 12.38,-82.58 183.23,-82.58 183.23,-82.58 189.23,-82.58 195.23,-88.58 195.23,-94.58 195.23,-94.58 195.23,-121.16 195.23,-121.16 195.23,-127.16 189.23,-133.16 183.23,-133.16"/>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-115.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">032: 39, 15 reads + 24 writes</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ POST /v2/menu/.../photo</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">files 63, migrations 9</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M97.8,-164.84C97.8,-157.87 97.8,-150.17 97.8,-142.76"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.6,-143.12 97.8,-135.12 95,-143.13 100.6,-143.12"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M179.85,-50.58C179.85,-50.58 15.75,-50.58 15.75,-50.58 9.75,-50.58 3.75,-44.58 3.75,-38.58 3.75,-38.58 3.75,-12 3.75,-12 3.75,-6 9.75,0 15.75,0 15.75,0 179.85,0 179.85,0 185.85,0 191.85,-6 191.85,-12 191.85,-12 191.85,-38.58 191.85,-38.58 191.85,-44.58 185.85,-50.58 179.85,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">documents</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">v1 30, 16 deprecated; v2 23</text>
+<text xml:space="preserve" text-anchor="middle" x="97.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">30 + 23 &#45; 14 = 39</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M97.8,-82.26C97.8,-75.29 97.8,-67.59 97.8,-60.18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="100.6,-60.54 97.8,-52.54 95,-60.55 100.6,-60.54"/>
+</g>
+</g>
+</svg>

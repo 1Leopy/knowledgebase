@@ -1,0 +1,42 @@
+<svg role="img" width="572pt" height="225pt"
+ viewBox="0.00 0.00 572.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>The pin held at 37 through Authorization 1: 22 gated routes and 15 open, the staff key gone, and the route audit checking all 37.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.83)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.83 554.45,-206.83 554.45,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M199.73,-188.83C199.73,-188.83 14.62,-188.83 14.62,-188.83 8.62,-188.83 2.63,-182.83 2.63,-176.83 2.63,-176.83 2.63,-150.25 2.63,-150.25 2.63,-144.25 8.63,-138.25 14.63,-138.25 14.63,-138.25 199.73,-138.25 199.73,-138.25 205.73,-138.25 211.73,-144.25 211.73,-150.25 211.73,-150.25 211.73,-176.83 211.73,-176.83 211.73,-182.83 205.73,-188.83 199.73,-188.83"/>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-171.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">gated: 22</text>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-157.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">15 menu writes = 5 x 3 mounts</text>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-144.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">6 orders routes + GET /auth/me</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M524.45,-106.08C524.45,-106.08 313.85,-106.08 313.85,-106.08 307.85,-106.08 301.85,-100.08 301.85,-94.08 301.85,-94.08 301.85,-81 301.85,-81 301.85,-75 307.85,-69 313.85,-69 313.85,-69 524.45,-69 524.45,-69 530.45,-69 536.45,-75 536.45,-81 536.45,-81 536.45,-94.08 536.45,-94.08 536.45,-100.08 530.45,-106.08 524.45,-106.08"/>
+<text xml:space="preserve" text-anchor="middle" x="419.15" y="-88.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">RouteAuditTests</text>
+<text xml:space="preserve" text-anchor="middle" x="419.15" y="-75.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">22 + 15 = 37, each gated XOR open</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M212.25,-138.02C251.01,-128.52 294.54,-117.85 331.56,-108.77"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="331.75,-111.61 338.86,-106.98 330.42,-106.17 331.75,-111.61"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M202.35,-112.83C202.35,-112.83 12,-112.83 12,-112.83 6,-112.83 0,-106.83 0,-100.83 0,-100.83 0,-74.25 0,-74.25 0,-68.25 6,-62.25 12,-62.25 12,-62.25 202.35,-62.25 202.35,-62.25 208.35,-62.25 214.35,-68.25 214.35,-74.25 214.35,-74.25 214.35,-100.83 214.35,-100.83 214.35,-106.83 208.35,-112.83 202.35,-112.83"/>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-95.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">open on purpose: 15</text>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-81.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">9 menu reads = 3 x 3 mounts</text>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-68.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">GET / and /health + 4 auth posts</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M214.85,-87.54C239.73,-87.54 266.45,-87.54 292.08,-87.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="291.95,-90.34 299.95,-87.54 291.95,-84.74 291.95,-90.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M158.1,-37.08C158.1,-37.08 56.25,-37.08 56.25,-37.08 50.25,-37.08 44.25,-31.08 44.25,-25.08 44.25,-25.08 44.25,-12 44.25,-12 44.25,-6 50.25,0 56.25,0 56.25,0 158.1,0 158.1,0 164.1,0 170.1,-6 170.1,-12 170.1,-12 170.1,-25.08 170.1,-25.08 170.1,-31.08 164.1,-37.08 158.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">X&#45;Staff&#45;Key guard</text>
+<text xml:space="preserve" text-anchor="middle" x="107.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deleted</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M170.53,-32.42C214.22,-42.15 273.42,-55.32 322.98,-66.36"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="322.22,-69.05 330.64,-68.06 323.44,-63.59 322.22,-69.05"/>
+<text xml:space="preserve" text-anchor="middle" x="258.1" y="-57.97" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">replaced by</text>
+</g>
+</g>
+</svg>

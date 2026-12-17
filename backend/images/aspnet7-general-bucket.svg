@@ -1,0 +1,39 @@
+<svg role="img" width="650pt" height="73pt"
+ viewBox="0.00 0.00 650.00 73.00" xmlns="http://www.w3.org/2000/svg">
+<title>The general bucket over fifteen minutes: 600 tokens spent at once, then 40 a minute for 15 minutes, 600 + 600 = 1200 at most.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 55.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-55.08 631.65,-55.08 631.65,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M98.85,-37.08C98.85,-37.08 12,-37.08 12,-37.08 6,-37.08 0,-31.08 0,-25.08 0,-25.08 0,-12 0,-12 0,-6 6,0 12,0 12,0 98.85,0 98.85,0 104.85,0 110.85,-6 110.85,-12 110.85,-12 110.85,-25.08 110.85,-25.08 110.85,-31.08 104.85,-37.08 98.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="55.42" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">minute 0</text>
+<text xml:space="preserve" text-anchor="middle" x="55.42" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bucket full: 600</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M267.95,-37.08C267.95,-37.08 154.85,-37.08 154.85,-37.08 148.85,-37.08 142.85,-31.08 142.85,-25.08 142.85,-25.08 142.85,-12 142.85,-12 142.85,-6 148.85,0 154.85,0 154.85,0 267.95,0 267.95,0 273.95,0 279.95,-6 279.95,-12 279.95,-12 279.95,-25.08 279.95,-25.08 279.95,-31.08 273.95,-37.08 267.95,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="211.4" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">burst: 600 requests</text>
+<text xml:space="preserve" text-anchor="middle" x="211.4" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">bucket empty</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M111.14,-18.54C118.26,-18.54 125.64,-18.54 133.04,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="132.87,-21.34 140.87,-18.54 132.87,-15.74 132.87,-21.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M436.3,-37.08C436.3,-37.08 323.95,-37.08 323.95,-37.08 317.95,-37.08 311.95,-31.08 311.95,-25.08 311.95,-25.08 311.95,-12 311.95,-12 311.95,-6 317.95,0 323.95,0 323.95,0 436.3,0 436.3,0 442.3,0 448.3,-6 448.3,-12 448.3,-12 448.3,-25.08 448.3,-25.08 448.3,-31.08 442.3,-37.08 436.3,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="380.12" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">minutes 1 to 15</text>
+<text xml:space="preserve" text-anchor="middle" x="380.12" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+40 a minute = 600</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M280.21,-18.54C287.44,-18.54 294.83,-18.54 302.15,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="301.86,-21.34 309.86,-18.54 301.86,-15.74 301.86,-21.34"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M601.65,-37.08C601.65,-37.08 492.3,-37.08 492.3,-37.08 486.3,-37.08 480.3,-31.08 480.3,-25.08 480.3,-25.08 480.3,-12 480.3,-12 480.3,-6 486.3,0 492.3,0 492.3,0 601.65,0 601.65,0 607.65,0 613.65,-6 613.65,-12 613.65,-12 613.65,-25.08 613.65,-25.08 613.65,-31.08 607.65,-37.08 601.65,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="546.98" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">most in 15 minutes</text>
+<text xml:space="preserve" text-anchor="middle" x="546.98" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">600 + 600 = 1200</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M448.65,-18.54C455.9,-18.54 463.32,-18.54 470.65,-18.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="470.37,-21.34 478.37,-18.54 470.37,-15.74 470.37,-21.34"/>
+</g>
+</g>
+</svg>

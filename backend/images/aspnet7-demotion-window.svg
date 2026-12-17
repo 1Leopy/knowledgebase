@@ -1,0 +1,49 @@
+<svg role="img" width="658pt" height="223pt"
+ viewBox="0.00 0.00 658.00 223.00" xmlns="http://www.w3.org/2000/svg">
+<title>How fast a demotion bites: refresh tokens die at once, but the current access token is accepted up to 900 plus 30 seconds, 930; with the default skew it would be 1,200; the pin moves from 37 to 38 with the admin route.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 205.49)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-205.49 640.35,-205.49 640.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M492.98,-187.49C492.98,-187.49 189.38,-187.49 189.38,-187.49 183.38,-187.49 177.38,-181.49 177.38,-175.49 177.38,-175.49 177.38,-162.41 177.38,-162.41 177.38,-156.41 183.38,-150.41 189.38,-150.41 189.38,-150.41 492.98,-150.41 492.98,-150.41 498.98,-150.41 504.98,-156.41 504.98,-162.41 504.98,-162.41 504.98,-175.49 504.98,-175.49 504.98,-181.49 498.98,-187.49 492.98,-187.49"/>
+<text xml:space="preserve" text-anchor="middle" x="341.18" y="-170.1" font-family="Helvetica,Arial,sans-serif" font-size="13.00">t = 0</text>
+<text xml:space="preserve" text-anchor="middle" x="341.18" y="-156.6" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Mama: PATCH /admin/users/2/role staff &#45;&gt; customer</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M190.35,-117.41C190.35,-117.41 12,-117.41 12,-117.41 6,-117.41 0,-111.41 0,-105.41 0,-105.41 0,-92.33 0,-92.33 0,-86.33 6,-80.33 12,-80.33 12,-80.33 190.35,-80.33 190.35,-80.33 196.35,-80.33 202.35,-86.33 202.35,-92.33 202.35,-92.33 202.35,-105.41 202.35,-105.41 202.35,-111.41 196.35,-117.41 190.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="101.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">refresh tokens revoked at once</text>
+<text xml:space="preserve" text-anchor="middle" x="101.18" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">no new access tokens</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M277.17,-149.8C245.44,-140.79 206.98,-129.88 174.11,-120.56"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="174.91,-117.88 166.45,-118.39 173.39,-123.26 174.91,-117.88"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M443.1,-117.41C443.1,-117.41 239.25,-117.41 239.25,-117.41 233.25,-117.41 227.25,-111.41 227.25,-105.41 227.25,-105.41 227.25,-92.33 227.25,-92.33 227.25,-86.33 233.25,-80.33 239.25,-80.33 239.25,-80.33 443.1,-80.33 443.1,-80.33 449.1,-80.33 455.1,-86.33 455.1,-92.33 455.1,-92.33 455.1,-105.41 455.1,-105.41 455.1,-111.41 449.1,-117.41 443.1,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="341.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">current access token still says staff</text>
+<text xml:space="preserve" text-anchor="middle" x="341.18" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">accepted until 900 + 30 = 930 s</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M341.18,-150.06C341.18,-143.08 341.18,-134.92 341.18,-127.23"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="343.98,-127.39 341.18,-119.39 338.38,-127.39 343.98,-127.39"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M610.35,-117.41C610.35,-117.41 492,-117.41 492,-117.41 486,-117.41 480,-111.41 480,-105.41 480,-105.41 480,-92.33 480,-92.33 480,-86.33 486,-80.33 492,-80.33 492,-80.33 610.35,-80.33 610.35,-80.33 616.35,-80.33 622.35,-86.33 622.35,-92.33 622.35,-92.33 622.35,-105.41 622.35,-105.41 622.35,-111.41 616.35,-117.41 610.35,-117.41"/>
+<text xml:space="preserve" text-anchor="middle" x="551.17" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">pin 37 &#45;&gt; 38</text>
+<text xml:space="preserve" text-anchor="middle" x="551.17" y="-86.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">15 reads + 23 writes</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M397.18,-149.8C424.7,-140.87 458.02,-130.07 486.62,-120.8"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="487.14,-123.57 493.89,-118.44 485.42,-118.24 487.14,-123.57"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M404.1,-37.08C404.1,-37.08 278.25,-37.08 278.25,-37.08 272.25,-37.08 266.25,-31.08 266.25,-25.08 266.25,-25.08 266.25,-12 266.25,-12 266.25,-6 272.25,0 278.25,0 278.25,0 404.1,0 404.1,0 410.1,0 416.1,-6 416.1,-12 416.1,-12 416.1,-25.08 416.1,-25.08 416.1,-31.08 410.1,-37.08 404.1,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="341.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">default 5&#45;minute skew</text>
+<text xml:space="preserve" text-anchor="middle" x="341.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">900 + 300 = 1,200 s</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M341.18,-79.7C341.18,-70.01 341.18,-57.89 341.18,-47.07"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="343.98,-47.12 341.18,-39.12 338.38,-47.12 343.98,-47.12"/>
+<text xml:space="preserve" text-anchor="middle" x="403.05" y="-53.88" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">if the skew were left alone</text>
+</g>
+</g>
+</svg>
