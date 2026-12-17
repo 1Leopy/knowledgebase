@@ -4,7 +4,7 @@ id: 97a54d0f-e435-467d-bdf0-ed674a82217c
 
 # Branching
 
-A branch in Git is a separate line of work inside the same project, so you can try a change without touching the main version. When the change is ready, you bring it back in. It is like writing a draft essay on a copy of your notes, so the clean copy stays safe until you are happy with the draft.
+**A branch in Git is a separate line of work inside the same project, so you can try a change without touching the main version.**
 
 ## Before you start
 <!-- bite: a25eb0ed-b802-4570-8991-031ca912accc -->
@@ -17,12 +17,35 @@ After this lesson you will be able to:
 - read a forked history in `git lg`;
 - get into and out of a detached HEAD on purpose.
 
+## What a branch is
+<!-- bite: 4a99cdb5-c439-469e-8644-f595d0bca351 -->
+
+Every commit so far went straight onto `main`, so a failed experiment would have changed the menu everyone gets. What if a line of work could live beside `main` until it is ready, and the files in your folder switch to match whichever line you are standing on? That separate line is a branch.
+
+When the change is ready, you bring it back in. The next two lessons are about how that bringing-back works.
+
+## Think of it like this
+<!-- bite: 4e8d4285-5b53-4f5b-9303-86e50b106ee4 -->
+
+Think of writing a draft essay on a copy of your notes, so the clean copy stays safe until you are happy with the draft. You can scribble, rearrange and even abandon the copy without touching the original.
+
+**Where the analogy stops working.** A paper copy is a full duplicate; a branch here is only a name pointing at a commit, so making one copies no files at all.
+
 ## Where we stopped
 <!-- bite: d38c353f-69fa-4594-bdd8-4eceb34bc62b -->
 
 Six commits on `main`; `menu.md` and `prices.csv` hold the everyday menu. Nothing has been tried on the side yet.
 
-## Branch Commands
+## Terms used in branching
+<!-- bite: 3fd59ca2-0bb0-433c-9bb2-c977cc3d6efb -->
+
+1. **Branch**: A ref pointing at a commit, usually under `.git/refs/heads/`. Commits made while you are on it move it forward.
+2. **Current branch**: The branch HEAD points at, the one you are standing on. Switching branches rewrites your folder to match its last commit.
+3. **Tracking branch**: A tracking branch is also known as an **upstream branch**. It is a local branch with a relationship to a remote branch, so it knows where to push and pull by default.
+4. **Detached HEAD**: The state where HEAD points directly at a commit hash, not at a branch. New commits belong to no branch until you make one there.
+5. **Diverged branches**: Two branches that each have commits the other does not, since a shared base commit. Their histories have forked.
+
+## Branch commands
 <!-- bite: e8597352-2978-4bc9-a01c-830ddd3da1c5 -->
 
 ```bash
@@ -53,7 +76,7 @@ git checkout -b feature v1.2.0        # Branch from tag
 git checkout -b feature a1b2c3d       # Branch from commit SHA
 ```
 
-## Tracking Branches
+## Tracking branches
 <!-- bite: 71af2e5d-4315-485f-88da-fa2b485b22f3 -->
 
 A tracking branch is a local branch that has a relationship with a remote branch. It knows where to push and pull by default.
@@ -151,6 +174,13 @@ In detached HEAD you're looking at a commit with no branch name attached. Commit
 
 **Done when:** you've seen `HEAD detached at` and got back to `main`.
 
+## Seeing the fork and a detached HEAD
+<!-- bite: e27b6313-c4ca-4a00-bc56-957f12c7cb6e -->
+
+The fork you built in Step 3, plus the detached state from Step 4:
+
+![A graph where add-drinks and weekend-hours each have one commit growing from the same base commit on main, and a separate detached HEAD box showing HEAD holding that base commit directly with no branch name.](images/git-branch-divergence.svg)
+
 ## Your repo so far
 <!-- bite: 11dfe3a5-58b2-496c-a11d-60ce04c0bdf5 -->
 
@@ -234,6 +264,7 @@ A branch is a name pointing at a commit, and `HEAD` says which branch you're on.
 
 ## Related
 <!-- bite: 0d3ad197-2135-45e0-b10b-a463ce2cedaa -->
+
 - [[git/05-merging|Merging]] — bringing a branch back
 - [[git/13-branching-strategies|Branching Strategies]] — the team patterns these commands serve
 - [[git/08-remotes-and-collaboration|Remotes and Collaboration]] — where tracking branches point

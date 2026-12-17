@@ -4,7 +4,7 @@ id: f77e854d-2fd4-4cf4-a623-18bd2d21e786
 
 # Hooks and Signing
 
-A hook is a small script that Git runs by itself at certain moments, such as just before a commit is saved. Signing is attaching a digital signature to a commit so others can check it really came from you. Hooks catch mistakes early, and signing works like a stamp that proves who made the change.
+**A hook is a small script that Git runs by itself at certain moments, such as just before a commit is saved.**
 
 ## Before you start
 <!-- bite: 435d1a8f-569b-413d-8f5e-6b0c059c5ae2 -->
@@ -18,12 +18,33 @@ After this lesson you will be able to:
 - sign commits and tags with your SSH key, and see them verified;
 - ship the menu's first full release.
 
+## What hooks and signing are
+<!-- bite: a2560f1f-8235-4c41-aed7-0e44ea3da0ab -->
+
+A check that runs after you push tells you about a mistake one step too late, and anyone can set `user.name` and `user.email` to your values and commit as you. What runs at the moment of committing itself, on your own laptop, and what proof survives after the commit is made? Hooks answer the first half and signatures the second: hooks catch mistakes early and stop the commit, and signing proves who really made it.
+
+## Think of it like this
+<!-- bite: b13be2f8-2616-4eb4-b81c-f8ebd0b290b1 -->
+
+Think of a checkpoint at the door of a workshop. Every parcel leaving is opened, checked against the order, and stamped with the checker's mark before it goes out; a parcel that fails does not leave.
+
+**Where the analogy stops working.** A checkpoint is staffed by a person who can be waved through by friends; a hook is a plain script anyone can edit or switch off, so it catches mistakes early but proves nothing. That proof is the signature's job.
+
 ## Where we stopped
 <!-- bite: 6262e500-d399-419c-8a46-7c7b9453a6f6 -->
 
 The menu is on GitHub with a required check, `v0.3.1` is out, and the Sunday menu is on its own branch. Every check so far runs after you push.
 
-## What Hooks Are
+## Terms used in hooks and signing
+<!-- bite: d4ca16ab-343a-4775-8f42-5d2cb1206147 -->
+
+1. **Hook**: A small executable script Git runs by itself at a named moment in the workflow, such as `pre-commit`. A non-zero exit from some hooks stops the action.
+2. **Client-side hook**: A hook that runs on your own machine, at commit, checkout or push time. Examples are `pre-commit`, `commit-msg` and `pre-push`.
+3. **Server-side hook**: A hook that runs on the remote repository when a push arrives, such as `pre-receive`. It can reject the push for everyone.
+4. **core.hooksPath**: The Git setting naming the folder Git looks for hooks in. Point it at a folder inside the repository and the hooks are versioned like everything else.
+5. **Signing**: Attaching a digital signature made with your private key, a GPG or SSH key, to a commit or tag. Anyone with your public key can then check it says Good.
+
+## What hooks are
 <!-- bite: 6c58990d-a7ec-4a4e-9912-92d9d40c9577 -->
 
 Hooks are scripts that Git runs automatically at specific points in the workflow. They live in `.git/hooks/` as executable files. They're not committed to the repository (`.git/` is excluded) — each developer must set up their own hooks.
@@ -34,10 +55,13 @@ To share hooks with a team, store them in a directory like `./hooks/` in the rep
 git config core.hooksPath ./hooks     # Point Git to the shared hooks directory
 ```
 
-## Client-Side Hooks
+## Client-side hooks
 <!-- bite: 84b64e20-2cf0-4dbb-aaeb-917536640feb -->
 
 **pre-commit** — runs before a commit is created. Non-zero exit aborts the commit.
+
+## Client-side hooks: .git/hooks/pre-commit (or ./hooks/pre-commit)
+<!-- bite: 8bab8c0d-59e3-41c7-be70-a104537c8d5b -->
 
 ```bash
 #!/bin/bash
@@ -61,6 +85,9 @@ fi
 echo "Pre-commit checks passed"
 ```
 
+## Client-side hooks: prepare-commit-msg — runs before the
+<!-- bite: e192d7d4-2195-42f8-bb2d-6c119a9057ff -->
+
 **prepare-commit-msg** — runs before the commit message editor opens. Can prepend branch name, ticket number, etc.
 
 ```bash
@@ -78,6 +105,9 @@ fi
 
 **commit-msg** — receives the commit message file. Validate message format.
 
+## Client-side hooks: enforce conventional commits format
+<!-- bite: 94686e0b-22ed-4289-9c65-ef0fc2f8a7d4 -->
+
 ```bash
 #!/bin/bash
 # Enforce conventional commits format
@@ -94,6 +124,9 @@ fi
 
 **post-commit** — runs after commit completes. Notification, logging, etc.
 
+## Client-side hooks: notify on commit
+<!-- bite: 74ee7c0f-094e-4fb7-ba9d-ecbb4fe35314 -->
+
 ```bash
 #!/bin/bash
 # Notify on commit
@@ -101,6 +134,9 @@ echo "Committed: $(git log -1 --format='%h %s')"
 ```
 
 **pre-push** — runs before `git push`. Good for blocking pushes to protected branches.
+
+## Client-side hooks: block direct push to main
+<!-- bite: 4ebe37d8-249f-4da7-9cc2-003291ae0387 -->
 
 ```bash
 #!/bin/bash
@@ -121,6 +157,9 @@ npm test || { echo "Tests must pass before pushing"; exit 1; }
 
 **pre-rebase** — runs before rebase starts.
 
+## Client-side hooks: prevent rebasing main or develop
+<!-- bite: 45cd3714-dad2-41f3-b074-50ad2bc446f9 -->
+
 ```bash
 #!/bin/bash
 # Prevent rebasing main or develop
@@ -131,7 +170,7 @@ if [ "$BRANCH" = "main" ] || [ "$BRANCH" = "develop" ]; then
 fi
 ```
 
-## Server-Side Hooks
+## Server-side hooks
 <!-- bite: 50a4dd08-08a8-44ce-a6e4-49453b522000 -->
 
 These run on the remote repository (GitHub/GitLab/self-hosted):
@@ -152,7 +191,7 @@ while read oldrev newrev refname; do
 done
 ```
 
-## Husky — Managed Hooks for Node.js Projects
+## Husky — managed hooks for Node.js projects
 <!-- bite: 361e3af7-0233-46ed-a758-4ca5e28dc4a5 -->
 
 ```bash
@@ -170,14 +209,13 @@ chmod +x .husky/*
 
 ---
 
-## Signing Commits and Tags
+## Signing commits and tags
 <!-- bite: a709331d-56f4-4f3a-9a0d-5d8d5875ac2b -->
-
-### Why Sign
 
 Signing commits with a GPG key proves that a commit was actually made by the person it claims. Without signing, anyone can set any `user.name` and `user.email` and commit as you. GitHub shows "Verified" badges on signed commits.
 
-### GPG Setup
+## GPG setup
+<!-- bite: e2d3f6dd-a087-4081-8333-cc9e30217c8c -->
 
 ```bash
 # Generate a GPG key
@@ -211,7 +249,8 @@ export GPG_TTY=$(tty)
 # Add to ~/.bashrc to make permanent
 ```
 
-### Signing
+## Signing
+<!-- bite: 77ccbdd7-b4ee-45d7-bc32-167194aa3022 -->
 
 ```bash
 # Sign a commit
@@ -227,7 +266,8 @@ git verify-tag v1.0.0
 git log --show-signature        # Show signature status in log
 ```
 
-### SSH Signing (Git 2.34+)
+## SSH signing (Git 2.34+)
+<!-- bite: 3f50b093-f433-45be-91c8-5d1838d094f8 -->
 
 ```bash
 # Use SSH key instead of GPG (simpler)
@@ -239,6 +279,13 @@ git config --global commit.gpgsign true
 git config --global gpg.ssh.allowedSignersFile ~/.ssh/allowed_signers
 echo "email@example.com $(cat ~/.ssh/id_ed25519.pub)" >> ~/.ssh/allowed_signers
 ```
+
+## Seeing hooks block, then signing prove
+<!-- bite: bcd67e3f-a084-4701-83ca-b9598216e94c -->
+
+The two guards from this lesson, at the commit moment:
+
+![Three boxes where a commit with a bad price is blocked by the pre-commit hook exiting non-zero, a commit message of stuff is refused by the commit-msg hook, and a typed message with good prices is committed and SSH-signed showing a Good signature.](images/git-hooks-signing.svg)
 
 ## Step 1: a pre-commit hook
 <!-- bite: 3e33f7f2-cf83-43f9-a37b-41f20c132c78 -->
@@ -409,6 +456,7 @@ Hooks run your checks at the moment you commit, so mistakes never reach a push; 
 
 ## Related
 <!-- bite: c75623e1-44b4-42f3-8916-19dd0ea84d78 -->
+
 - [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — the rules a pre-commit hook enforces
 - [[cybersecurity/05-cryptography/05-digital-signatures-and-pki|Digital Signatures and PKI]] — what a GPG signature actually proves
 - [[devops/01-linux/12-bash-scripting|Bash Scripting]] — hooks are just executable scripts

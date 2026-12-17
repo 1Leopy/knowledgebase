@@ -1,0 +1,48 @@
+<svg role="img" width="419pt" height="300pt"
+ viewBox="0.00 0.00 419.00 300.00" xmlns="http://www.w3.org/2000/svg">
+<title>Your push is rejected with fetch first when Ada has pushed a commit you do not have: fetch to see it, rebase your unpushed commit onto it, then push so both laptops agree.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 282)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-282 401.28,-282 401.28,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M268.66,-112C268.66,-112 82.75,-112 82.75,-112 76.75,-112 70.75,-106 70.75,-100 70.75,-100 70.75,-88 70.75,-88 70.75,-82 76.75,-76 82.75,-76 82.75,-76 268.66,-76 268.66,-76 274.66,-76 280.66,-82 280.66,-88 280.66,-88 280.66,-100 280.66,-100 280.66,-106 274.66,-112 268.66,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="175.7" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">shared remote</text>
+<text xml:space="preserve" text-anchor="middle" x="175.7" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">bare repo, Ada puff&#45;puff pushed first</text>
+</g>
+<g id="node5" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M237.91,-36C237.91,-36 113.5,-36 113.5,-36 107.5,-36 101.5,-30 101.5,-24 101.5,-24 101.5,-12 101.5,-12 101.5,-6 107.5,0 113.5,0 113.5,0 237.91,0 237.91,0 243.91,0 249.91,-6 249.91,-12 249.91,-12 249.91,-24 249.91,-24 249.91,-30 243.91,-36 237.91,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="175.7" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">both laptops at 0b7596e</text>
+<text xml:space="preserve" text-anchor="middle" x="175.7" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">same HEAD hash</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M175.7,-75.46C175.7,-66.62 175.7,-55.69 175.7,-45.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="178.51,-45.92 175.71,-37.92 172.91,-45.92 178.51,-45.92"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M133.41,-188C133.41,-188 12,-188 12,-188 6,-188 0,-182 0,-176 0,-176 0,-164 0,-164 0,-158 6,-152 12,-152 12,-152 133.41,-152 133.41,-152 139.41,-152 145.41,-158 145.41,-164 145.41,-164 145.41,-176 145.41,-176 145.41,-182 139.41,-188 133.41,-188"/>
+<text xml:space="preserve" text-anchor="middle" x="72.7" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Ada laptop</text>
+<text xml:space="preserve" text-anchor="middle" x="72.7" y="-158.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Add suya, Add puff&#45;puff</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M97.11,-151.46C111.1,-141.42 128.8,-128.7 143.87,-117.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="145.38,-120.24 150.24,-113.29 142.11,-115.69 145.38,-120.24"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M358.53,-264C358.53,-264 198.88,-264 198.88,-264 192.88,-264 186.88,-258 186.88,-252 186.88,-252 186.88,-240 186.88,-240 186.88,-234 192.88,-228 198.88,-228 198.88,-228 358.53,-228 358.53,-228 364.53,-228 370.53,-234 370.53,-240 370.53,-240 370.53,-252 370.53,-252 370.53,-258 364.53,-264 358.53,-264"/>
+<text xml:space="preserve" text-anchor="middle" x="278.7" y="-247.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">your laptop</text>
+<text xml:space="preserve" text-anchor="middle" x="278.7" y="-234.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Add weekday hours, unpushed</text>
+</g>
+<g id="node4" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M371.28,-188C371.28,-188 186.12,-188 186.12,-188 180.12,-188 174.12,-182 174.12,-176 174.12,-176 174.12,-164 174.12,-164 174.12,-158 180.12,-152 186.12,-152 186.12,-152 371.28,-152 371.28,-152 377.28,-152 383.28,-158 383.28,-164 383.28,-164 383.28,-176 383.28,-176 383.28,-182 377.28,-188 371.28,-188"/>
+<text xml:space="preserve" text-anchor="middle" x="278.7" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">push rejected: fetch first</text>
+<text xml:space="preserve" text-anchor="middle" x="278.7" y="-158.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">then fetch, rebase origin/main, push</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M278.7,-227.46C278.7,-218.62 278.7,-207.69 278.7,-197.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="281.51,-197.92 278.71,-189.92 275.91,-197.92 281.51,-197.92"/>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M254.3,-151.46C240.31,-141.42 222.61,-128.7 207.54,-117.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="209.3,-115.69 201.17,-113.29 206.03,-120.24 209.3,-115.69"/>
+</g>
+</g>
+</svg>

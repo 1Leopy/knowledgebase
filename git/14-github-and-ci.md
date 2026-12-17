@@ -4,7 +4,7 @@ id: 7f8bb123-c851-4949-a99a-4f940264160d
 
 # GitHub as a Platform, and Git in CI
 
-GitHub is a website that hosts Git projects and adds team features such as pull requests, reviews and rules about who can change what. CI (continuous integration) means having tests and checks run automatically every time someone pushes code. Together they stop broken code from slipping into the main version unnoticed.
+**GitHub is a website that hosts Git projects and adds team features such as pull requests, reviews and rules about who can change what.**
 
 ## Before you start
 <!-- bite: c02e5129-8369-4934-b70e-1eaeefab3183 -->
@@ -17,17 +17,41 @@ After this lesson you will be able to:
 - run `check-prices.sh` on every push and pull request;
 - protect `main` so a failing change can't reach it, and see that happen.
 
+## What GitHub and CI are
+<!-- bite: f87813a0-e088-42b1-9c15-222f5dccf865 -->
+
+A written rule on your laptop enforces itself not at all: anyone with write access can still push straight to `main`, force-push over history, or merge a change whose price check fails. Who could refuse the change itself, before it lands, even from the person who wrote the rule? A hosting site running checks on every push can, and that pair of machinery is GitHub plus CI.
+
+CI, which is also known in full as continuous integration, means having tests and checks run automatically every time someone pushes code. Together they stop broken code from slipping into the main version unnoticed.
+
+## Think of it like this
+<!-- bite: a2d8bad1-4ca1-4146-8714-4d78bc823f18 -->
+
+Think of a market gate with a checker. Deliveries for the main stall arrive through the gate, the checker runs through the delivery notes against the order, and the stall keeper refuses anything that fails, however senior the driver is.
+
+**Where the analogy stops working.** A gate checker can be persuaded or bypassed with a key; the ruleset refuses the push itself, and with administrators included it refuses even the person who wrote the rule.
+
 ## Where we stopped
 <!-- bite: eb3b08fe-e2ea-4ed0-8c27-888d8faaf1d4 -->
 
 `mama-put-menu` follows GitHub Flow, with a written rule to run the checker. Its only remote is the folder `remote/mama-put-menu.git`, and nothing enforces the rule.
 
-## Why Branch Protection Matters
+## Terms used in GitHub and CI
+<!-- bite: c4f317bb-3253-4a67-9e5c-27fe4a6f0502 -->
+
+1. **Pull request**: A pull request is also known as a **PR**. It is a proposed merge of one branch into another, reviewed on the hosting site before it lands.
+2. **Continuous integration**: Continuous integration is also known as **CI**. It is tests and checks run automatically on every push and pull request.
+3. **Status check**: A named check a change must pass before merging, such as the price checker run by CI. Its result gates the merge button.
+4. **Branch protection**: Rules on a branch that refuse some pushes, such as requiring a pull request, a passing check, or no force pushes. The newer form is a ruleset.
+5. **Ruleset**: The newer GitHub form of branch protection. One ruleset can target several branches and carries its own bypass list.
+6. **CODEOWNERS**: A file at `.github/CODEOWNERS` naming who must review changes to each path. Reviewers are requested automatically when a pull request touches their paths.
+
+## Why branch protection matters
 <!-- bite: 09b1e644-cf34-417c-bfab-87b1ebca1706 -->
 
 Without protection, anyone with write access can push directly to `main`, force-push over history, or delete the branch. Protection rules enforce your team's branching strategy at the GitHub level — they apply even to admins (optionally) and cannot be bypassed by individual developers.
 
-## Recommended Settings for `main`
+## Recommended settings for `main`
 <!-- bite: 26d116ee-9da1-4368-be90-6a22d7ba432d -->
 
 ```text
@@ -74,6 +98,9 @@ Danger zone:
 
 The `.github/CODEOWNERS` file defines who must review changes to specific files or directories. Reviewers are automatically requested when a PR touches those paths.
 
+## CODEOWNERS: .github/codeowners
+<!-- bite: 1fd3c78b-850d-46c5-9245-a5c83667f088 -->
+
 ```text
 # .github/CODEOWNERS
 
@@ -100,7 +127,7 @@ The `.github/CODEOWNERS` file defines who must review changes to specific files 
 /index.md                  @org/docs-team
 ```
 
-## Setting Merge Strategy
+## Setting merge strategy
 <!-- bite: bceb6682-3dcf-4362-94e6-ce57416ea3a4 -->
 
 Enforce a specific merge strategy to maintain clean history:
@@ -125,10 +152,13 @@ Auto-delete head branches:
   ☑ Automatically delete head branches   ← clean up after merge
 ```
 
-## Rulesets (Newer, More Powerful)
+## Rulesets (Newer, more powerful)
 <!-- bite: a2cbae3f-6b22-46b0-bee2-ec4489a79be5 -->
 
-GitHub Rulesets (GA 2023) replace branch protection rules for organisations. They can target multiple branches with a single rule and have bypass lists for specific roles.
+GitHub Rulesets (generally available since 2023) replace branch protection rules for organisations. They can target multiple branches with a single rule and have bypass lists for specific roles.
+
+## Rulesets (Newer, more powerful): the text
+<!-- bite: cc59b54f-c923-4559-8a86-27ec17b0e970 -->
 
 ```text
 Settings → Rules → Rulesets → New branch ruleset
@@ -153,11 +183,14 @@ Rules:
   ☑ Block force pushes
 ```
 
----
+## Rulesets (Newer, more powerful): --
+<!-- bite: 4b443253-8d90-417e-bfa4-f525797d6e47 -->
 
 ---
 
-## Pull Request Best Practices
+---
+
+## Pull request best practices
 <!-- bite: d6f5b9d2-4fbf-4f25-b69c-e52e96ea53d3 -->
 
 ```text
@@ -188,18 +221,23 @@ How was this tested? What edge cases were considered?
 Closes #42
 ```
 
+## Pull request best practices: --
+<!-- bite: d91ca036-4bf1-4e99-a79c-c62f6ea31216 -->
+
 ---
 
-## Git in CI/CD Pipelines
+## Git in CI/CD pipelines
 <!-- bite: 0b02af29-9c14-4d40-91f8-ef84509db5ed -->
-
-### How CI Systems Interact with Git
 
 CI systems (GitHub Actions, GitLab CI, Jenkins) clone your repository, run jobs, and interact with Git. Understanding how they check out code and what git information is available prevents common pipeline bugs.
 
-### Checkout Depth — Shallow vs Full
+## Checkout depth — shallow vs full
+<!-- bite: cfb96533-10f1-4531-952a-9c01149360f6 -->
 
 By default, `actions/checkout` does a shallow clone (depth=1) — only the latest commit. This is fast but breaks commands that need history:
+
+## Git in CI/CD pipelines: shallow clone (default) — fast
+<!-- bite: 8d9eb6d0-6c75-47c2-b695-2bd03714a378 -->
 
 ```yaml
 # Shallow clone (default) — fast, but git log only shows one commit
@@ -222,7 +260,8 @@ By default, `actions/checkout` does a shallow clone (depth=1) — only the lates
 # - Checking if a file changed since last release
 ```
 
-### Git Information Available in Pipelines
+## Git information available in pipelines
+<!-- bite: f254c85a-8e3a-4a10-aef7-0f8ca49eb902 -->
 
 ```yaml
 # Common git values available via github context
@@ -251,7 +290,8 @@ ${{ github.event.before }} # previous commit SHA (on push)
     echo "branch=$BRANCH" >> $GITHUB_OUTPUT
 ```
 
-### Tagging from CI
+## Tagging from CI
+<!-- bite: aeaee8bf-f416-4a8b-b8c1-3d36b4928c39 -->
 
 ```yaml
 # Create and push a tag from a CI pipeline
@@ -270,7 +310,8 @@ ${{ github.event.before }} # previous commit SHA (on push)
     message: Release v${{ steps.version.outputs.value }}
 ```
 
-### Committing Back to the Repository from CI
+## Committing back to the repository from CI
+<!-- bite: 2761b3c2-3c0a-489c-8660-d0f94493452e -->
 
 ```yaml
 # Bump version in package.json and commit back
@@ -287,7 +328,8 @@ ${{ github.event.before }} # previous commit SHA (on push)
 # GitHub also respects [ci skip], [no ci], [skip actions]
 ```
 
-### Detecting What Changed
+## Detecting what changed
+<!-- bite: 4ff914eb-4e41-4d03-86bd-a5f371f78528 -->
 
 ```yaml
 # Check if specific files changed — decide whether to run expensive steps
@@ -330,7 +372,8 @@ ${{ github.event.before }} # previous commit SHA (on push)
   run: docker build .
 ```
 
-### PR Validation — Enforcing Conventions in CI
+## PR validation — enforcing conventions in CI
+<!-- bite: aff14a26-3cf8-482d-86bf-1ade56857a26 -->
 
 ```yaml
 # Validate PR title follows Conventional Commits
@@ -356,7 +399,8 @@ ${{ github.event.before }} # previous commit SHA (on push)
     configFile: commitlint.config.js
 ```
 
-### Git LFS in CI
+## Git LFS in CI
+<!-- bite: b7353e5b-4eff-40ed-9516-63562186b69d -->
 
 Large file storage (LFS) stores large binary files outside the git history:
 
@@ -463,6 +507,13 @@ Now fix it: change `6OO` to `600`, commit `fix: use digits in plantain price`, p
 
 **Done when:** you've seen red, then green, and `main` has one squashed commit. Locally: `git switch main && git pull && git branch -D fix/plantain-price` (`-D`, because the squash means Git can't see it as merged).
 
+## Seeing the gate on main
+<!-- bite: ce2cdac1-1517-4ac9-ac67-33592cb54d4b -->
+
+The red and green runs from Step 4, as one gate:
+
+![A left-to-right chain where a ci/check-prices branch push opens a pull request, CI runs check-prices.sh with a bad 6OO price going red and good prices going green, a ruleset on main requires the check and blocks force pushes, and a passing change squash-merges with its branch deleted.](images/git-github-ci-gate.svg)
+
 ## Your repo so far
 <!-- bite: 5790dbe3-558e-41ab-9225-adaa5bba22a4 -->
 
@@ -565,6 +616,7 @@ GitHub adds rules on top of Git: pull requests, required checks and protected br
 
 ## Related
 <!-- bite: 27687957-74ac-4fcb-9563-b13e3362cdaf -->
+
 - [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — GitHub Actions dissected via this vault's own deploy pipeline
 - [[git/15-the-github-cli|The GitHub CLI]] — every rule on this page, driven from the terminal
 - [[devops/05-ci-cd/index|DevOps → CI/CD]] — GitHub Actions itself, in depth, across 10 notes

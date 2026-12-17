@@ -1,0 +1,30 @@
+<svg role="img" width="491pt" height="148pt"
+ viewBox="0.00 0.00 491.00 148.00" xmlns="http://www.w3.org/2000/svg">
+<title>One repository, two folders: feat sunday-menu stays unfinished in the main folder while a linked worktree on fix beans-price holds the urgent fix, sharing the same history.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130 472.53,-130 472.53,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M291.91,-112C291.91,-112 162.25,-112 162.25,-112 156.25,-112 150.25,-106 150.25,-100 150.25,-100 150.25,-88 150.25,-88 150.25,-82 156.25,-76 162.25,-76 162.25,-76 291.91,-76 291.91,-76 297.91,-76 303.91,-82 303.91,-88 303.91,-88 303.91,-100 303.91,-100 303.91,-106 297.91,-112 291.91,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="227.08" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">one .git history</text>
+<text xml:space="preserve" text-anchor="middle" x="227.08" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">shared by every worktree</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M200.16,-36C200.16,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 200.16,0 200.16,0 206.16,0 212.16,-6 212.16,-12 212.16,-12 212.16,-24 212.16,-24 212.16,-30 206.16,-36 200.16,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="106.08" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">mama&#45;put&#45;menu folder</text>
+<text xml:space="preserve" text-anchor="middle" x="106.08" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">feat/sunday&#45;menu, edit uncommitted</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M198.4,-75.46C181.68,-65.23 160.41,-52.23 142.51,-41.28"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="144.13,-38.99 135.84,-37.2 141.2,-43.76 144.13,-38.99"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M442.53,-36C442.53,-36 253.62,-36 253.62,-36 247.62,-36 241.62,-30 241.62,-24 241.62,-24 241.62,-12 241.62,-12 241.62,-6 247.62,0 253.62,0 253.62,0 442.53,0 442.53,0 448.53,0 454.53,-6 454.53,-12 454.53,-12 454.53,-24 454.53,-24 454.53,-30 448.53,-36 442.53,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="348.08" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">menu&#45;hotfix folder</text>
+<text xml:space="preserve" text-anchor="middle" x="348.08" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">fix/beans&#45;price, clean, commit the fix</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M255.76,-75.46C272.48,-65.23 293.75,-52.23 311.65,-41.28"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="312.96,-43.76 318.32,-37.2 310.03,-38.99 312.96,-43.76"/>
+</g>
+</g>
+</svg>

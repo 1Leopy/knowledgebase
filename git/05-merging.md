@@ -4,7 +4,7 @@ id: a6c85929-128a-48ae-be4f-62de6404a892
 
 # Merging
 
-Merging is joining the work from one branch into another, so both sets of changes end up together. Usually Git does this by itself. When two people changed the same lines, Git asks you to choose, and that is called a merge conflict.
+**Merging is joining the work from one branch into another, so both sets of changes end up together.**
 
 ## Before you start
 <!-- bite: 760a69d1-52c6-4254-8946-13994bc95c42 -->
@@ -17,12 +17,34 @@ After this lesson you will be able to:
 - resolve a conflict by reading all three versions;
 - abort a merge you don't want to finish.
 
+## What merging is
+<!-- bite: bbb53fe0-f4ce-4bd0-a756-96b888ba4a07 -->
+
+`add-drinks` and `weekend-hours` are finished, sitting beside `main` with one new commit each. Bringing that work into `main` sounds simple until `main` moves too: then Git has to combine two histories, and when both changed the same lines it stops and asks you to choose. Joining one branch into another is merging, and that asking is a merge conflict.
+
+## Think of it like this
+<!-- bite: aad36c9e-fde6-486d-9817-718231577ca1 -->
+
+Think of two cooks writing changes on the same recipe card in different kitchens. If one fixes the spelling and the other adds a price, both notes fit on the card. If both rewrite the same line with different prices, a person has to read both and decide the one line.
+
+**Where the analogy stops working.** Git combines changes by comparing each side with the version both branches started from, so far-apart edits to the same file combine without asking anyone.
+
 ## Where we stopped
 <!-- bite: 01f50d6e-ef78-495c-bfb1-a7e454fe7193 -->
 
 `main` has six commits. `add-drinks` and `weekend-hours` each have one more, and they forked from the same `main` commit.
 
-## What Merge Does
+## Terms used in merging
+<!-- bite: 8e8ba696-2d3f-4149-9aaa-5e9179c37b7c -->
+
+1. **Merge**: Joining the work from one branch into another. The result holds both sets of changes, either by moving a pointer or by a new merge commit.
+2. **Merge base**: The merge base is also known as the **common ancestor**. It is the newest commit both branches share, the version each side changed from.
+3. **Fast-forward merge**: A merge where the target branch has not moved since branching, so Git simply moves its pointer up to the other tip. No merge commit is needed.
+4. **Three-way merge**: A merge of diverged branches, done in three parts: find the merge base, compare each side with it, and apply both sets of changes.
+5. **Merge conflict**: The stop Git reaches when both sides changed the same lines since the merge base. It shows every version and waits for you to choose.
+6. **Squash merge**: Applying all of a branch's changes as one uncommitted change, then committing them yourself as a single commit. No merge commit is made.
+
+## What merge does
 <!-- bite: f45c4e7c-3a1a-4475-a784-97189654154e -->
 
 Merge takes two branch tips and creates a new commit that has both as parents. The new commit's tree represents the combined state of both branches. Git's merge algorithm finds the common ancestor (merge base) and applies changes from both sides.
@@ -37,7 +59,7 @@ D---E---F---G  main      D---E---F---G---H  main
                                      (two parents: C and G)
 ```
 
-## Fast-Forward Merge
+## Fast-forward merge
 <!-- bite: 633ac79b-7177-417b-9f5a-6b6603c841d1 -->
 
 If the target branch hasn't moved since the feature branch was created, Git can simply move the branch pointer forward — no merge commit needed. The history is linear.
@@ -57,7 +79,7 @@ git merge --no-ff feature             # Always create a merge commit
 git merge --no-ff -m "merge message" feature  # Custom merge commit message
 ```
 
-## Three-Way Merge
+## Three-way merge
 <!-- bite: 5153a9d6-2f40-4881-907a-ece75ae3500b -->
 
 When both branches have diverged (both have commits since their common ancestor), Git performs a three-way merge:
@@ -67,7 +89,14 @@ When both branches have diverged (both have commits since their common ancestor)
 
 If changes touch different parts of the code — automatic merge. If both branches changed the same lines — **merge conflict**.
 
-## Resolving Merge Conflicts
+## Seeing fast-forward and three-way merges
+<!-- bite: 400e1e2f-2aff-43b7-bb04-22fabbef4465 -->
+
+The same merge command, two different shapes of history:
+
+![Two small graphs side by side, on the left a fast-forward where main simply moves up to the feature tip with no merge commit, and on the right a three-way merge commit with two parents joining a moved main tip and a feature tip.](images/git-merge-graphs.svg)
+
+## Resolving merge conflicts
 <!-- bite: 66c194e7-28d6-4e0a-b5fe-c14e6b0b5c2b -->
 
 ```bash
@@ -106,7 +135,7 @@ git commit                      # Complete the merge
 git merge --abort               # Return to pre-merge state
 ```
 
-## Merge Strategies
+## Merge strategies
 <!-- bite: 6a2200fe-7580-439d-b51b-accbbc898b5a -->
 
 ```bash
@@ -205,6 +234,13 @@ git branch -d add-drinks weekend-hours price-rise
 ```
 
 **Done when:** `grep -c '<<<' prices.csv` prints `0`, `git lg` shows the merge, and `git branch` lists only `main`.
+
+## Seeing the three versions in a conflict
+<!-- bite: f1e186b3-f310-4827-82c5-2d1d8e9e9b1e -->
+
+The conflict from Step 3, with all three versions of the one line:
+
+![Three boxes for the jollof line, HEAD on main at 1600, the shared merge base at 1500, and price-rise at 1800, all pointing at a fourth box where you decide on 1700 and commit.](images/git-merge-conflict.svg)
 
 ## Step 4: more conflicts from the scenario script
 <!-- bite: 37645fa0-9032-4f62-8e1f-bbcb6a44edb6 -->
@@ -311,6 +347,7 @@ A merge finds the commit both branches started from, compares each side with it,
 
 ## Related
 <!-- bite: 0118d34e-651d-4c3b-8bd0-067f377cd617 -->
+
 - [[git/06-rebasing|Rebasing]] — the other way to integrate
 - [[git/07-merge-vs-rebase|Merge vs Rebase]] — choosing between them
 - [[git/04-branching|Branching]] — what you are merging

@@ -4,7 +4,7 @@ id: 1bc19400-b9b5-4fe9-9049-75eb61def0bb
 
 # Configuration and Setup
 
-Configuration is telling Git who you are and how you like it to behave, such as your name, your email and your default editor. You set it once and Git uses it for every project. It is like setting up a new phone: a few minutes of settings at the start save you trouble later.
+**Configuration is telling Git who you are and how you like it to behave, such as your name, your email and your default editor.**
 
 ## Before you start
 <!-- bite: bb49dd84-f62f-4f4e-8d92-d79bee68b378 -->
@@ -17,12 +17,36 @@ After this lesson you will be able to:
 - tell which file a setting comes from, and override it for one repository;
 - keep files out of a repository with `.gitignore`.
 
+## What configuration is
+<!-- bite: 87df033a-9254-46fb-a3d6-de3fb5e5095b -->
+
+A commit records who made it, so Git needs to know your name and email before it will save anything. Configuration is where those facts live: set once in a file, read on every command, and overridable for a single repository when that project needs different answers.
+
+You set it once and Git uses it for every project. This lesson sets the few answers the rest of the course relies on, and shows how to tell which file a setting came from.
+
+## Think of it like this
+<!-- bite: 71a64906-2c88-468f-b17f-48040d3ff4cc -->
+
+Think of setting up a new phone. You tell it your name, your accounts and how you like the screen and keyboard to behave, once, and it remembers for every app. A few minutes of settings at the start save you trouble later.
+
+**Where the analogy stops working.** A phone setting usually applies everywhere; Git settings stack in levels, so one repository can disagree with all the others, and the closest setting wins.
+
 ## Where we stopped
 <!-- bite: d5eaabae-6a0c-4186-a929-56b39a8b6146 -->
 
 `mama-put-menu` has one commit, "Add the menu". Git knows your name and email, and nothing else about how you like to work.
 
-## Config Levels
+## Terms used in configuration
+<!-- bite: 3d29009f-842a-4e7d-841a-f1e42a72fdad -->
+
+1. **Configuration**: The settings Git reads before it runs, stored in files such as `~/.gitconfig` and each repository's `.git/config`.
+2. **System, global and local configuration**: The three levels, closest wins. System is for every user on the machine, global is yours for every repository, and local is this repository only.
+3. **Alias**: A shortcut name you give a longer command, such as `lg` for the log line every later lesson uses. Git expands it before running anything.
+4. **.gitignore**: A file listing filename patterns Git should not track. It hides files such as editor backups and operating-system clutter.
+5. **Bare repository**: A repository holding only the contents of a `.git` folder, with no working files beside it. Servers and shared copies are usually bare.
+6. **Clone**: A copy made from another repository, with its history brought over and a remote pointing back at the original.
+
+## Config levels
 <!-- bite: f8b0c820-caf8-4f6d-ba5d-31f2c9ab2935 -->
 
 Git has three config levels, each overriding the previous:
@@ -33,7 +57,14 @@ git config --global   # ~/.gitconfig — applies to all your repos
 git config --local    # .git/config — applies to this repo only
 ```
 
-## Essential Configuration
+## Seeing the three config levels
+<!-- bite: 845a91f7-41c7-4bea-bddb-1b5560c32c09 -->
+
+Read the stack from the widest level down to this repository:
+
+![Three stacked boxes in order, system for every user on the machine, then global for every repository of yours, then local for this repository only, with the local box marked as the winner.](images/git-config-levels.svg)
+
+## Essential configuration
 <!-- bite: c38bde8e-865a-46b3-a74d-d45c484dc056 -->
 
 ```bash
@@ -70,7 +101,7 @@ git config --global core.autocrlf true     # Windows: convert LF to CRLF on chec
 # Aliases (see "Useful Aliases" below)
 ```
 
-## Useful Aliases
+## Useful aliases
 <!-- bite: 6dbf11bd-346c-4ea3-9889-8f4a322d7902 -->
 
 ```bash
@@ -95,7 +126,7 @@ git config user.email
 git config --global core.editor
 ```
 
-## The ~/.gitconfig File
+## The ~/.gitconfig file
 <!-- bite: c6bb5e66-48da-41c1-8ab5-ebd1edf83a4f -->
 
 ```ini
@@ -185,7 +216,7 @@ Thumbs.db
 
 ---
 
-## Repository Setup and Cloning
+## Repository setup and cloning
 <!-- bite: b7c21859-03e7-46bf-8670-2fb0b9822779 -->
 
 ```bash
@@ -348,6 +379,7 @@ Settings live at three levels, and the closest one wins: the repository's `.git/
 
 ## Related
 <!-- bite: 576888d4-3a3c-4ae1-89b3-cc809df75257 -->
+
 - [[git/03-the-three-trees|The Three Trees]] — the next step once a repo exists
 - [[git/17-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
 - [[devops/01-linux/10-environment-variables|Environment Variables]] — how the shell finds your editor and credentials

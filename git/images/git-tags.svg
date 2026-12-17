@@ -1,0 +1,38 @@
+<svg role="img" width="655pt" height="137pt"
+ viewBox="0.00 0.00 655.00 137.00" xmlns="http://www.w3.org/2000/svg">
+<title>An annotated tag is its own object naming one commit with who when and why, a lightweight tag is only a name for a commit, and describe reads v0.1.0 then one commit then the hash.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 119)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-119 636.98,-119 636.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M161.91,-68C161.91,-68 12,-68 12,-68 6,-68 0,-62 0,-56 0,-56 0,-44 0,-44 0,-38 6,-32 12,-32 12,-32 161.91,-32 161.91,-32 167.91,-32 173.91,-38 173.91,-44 173.91,-44 173.91,-56 173.91,-56 173.91,-62 167.91,-68 161.91,-68"/>
+<text xml:space="preserve" text-anchor="middle" x="86.96" y="-51.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">v0.1.0 annotated tag object</text>
+<text xml:space="preserve" text-anchor="middle" x="86.96" y="-38.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">points at 98c9d51 First menu</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M348.82,-68C348.82,-68 225.91,-68 225.91,-68 219.91,-68 213.91,-62 213.91,-56 213.91,-56 213.91,-44 213.91,-44 213.91,-38 219.91,-32 225.91,-32 225.91,-32 348.82,-32 348.82,-32 354.82,-32 360.82,-38 360.82,-44 360.82,-44 360.82,-56 360.82,-56 360.82,-62 354.82,-68 348.82,-68"/>
+<text xml:space="preserve" text-anchor="middle" x="287.37" y="-44.98" font-family="Helvetica,Arial,sans-serif" font-size="12.00">6c2397e Add ofada rice</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M174.4,-50C184.3,-50 194.36,-50 204.19,-50"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="204.03,-52.8 212.03,-50 204.02,-47.2 204.03,-52.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M591.61,-101C591.61,-101 428.2,-101 428.2,-101 422.2,-101 416.2,-95 416.2,-89 416.2,-89 416.2,-77 416.2,-77 416.2,-71 422.2,-65 428.2,-65 428.2,-65 591.61,-65 591.61,-65 597.61,-65 603.61,-71 603.61,-77 603.61,-77 603.61,-89 603.61,-89 603.61,-95 597.61,-101 591.61,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="509.9" y="-84.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">v0.2.0 annotated tag object</text>
+<text xml:space="preserve" text-anchor="middle" x="509.9" y="-71.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">minor release, pushed by name</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M361.19,-60.9C375.77,-63.08 391.33,-65.41 406.69,-67.71"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="405.88,-70.42 414.21,-68.83 406.71,-64.88 405.88,-70.42"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M606.98,-36C606.98,-36 412.82,-36 412.82,-36 406.82,-36 400.82,-30 400.82,-24 400.82,-24 400.82,-12 400.82,-12 400.82,-6 406.82,0 412.82,0 412.82,0 606.98,0 606.98,0 612.98,0 618.98,-6 618.98,-12 618.98,-12 618.98,-24 618.98,-24 618.98,-30 612.98,-36 606.98,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="509.9" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git describe there: v0.1.0&#45;1&#45;g6c2397e</text>
+<text xml:space="preserve" text-anchor="middle" x="509.9" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">tag, 1 commit since, hash</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M361.19,-39.43C370.79,-38.04 380.83,-36.58 390.95,-35.11"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="391.25,-37.9 398.76,-33.98 390.45,-32.36 391.25,-37.9"/>
+</g>
+</g>
+</svg>

@@ -4,7 +4,7 @@ id: 7e86d051-fe91-4547-aa1f-aafe434a0f86
 
 # Merge vs Rebase — When to Use Which
 
-This is one of the most debated topics in Git. Here's the complete, honest answer.
+**Merge and rebase are the two ways to bring work from one branch into another: merge records how the work really happened, and rebase rewrites it into a straight line.**
 
 ## Before you start
 <!-- bite: b6df00e2-967b-49f4-b8f7-c789a064062d -->
@@ -16,12 +16,35 @@ After this lesson you will be able to:
 - do the same piece of work with a merge and with a rebase, and compare the histories;
 - choose between them for a given situation, and say why.
 
+## What merge and rebase are
+<!-- bite: d1df767e-cd5a-4d13-8ef6-b22108c53761 -->
+
+Ask ten Git users merge-or-rebase and you get two camps who each think the other is spoiling the history. Both camps are protecting something real: merge keeps the true record of parallel work, forks and all, while rebase gives a history a new reader can follow in one line. Which one is right depends on whose commits they are and whether anyone else already has them.
+
+Neither is universally correct. The right answer depends on context, and this lesson works the same change both ways so the difference is visible.
+
+## Think of it like this
+<!-- bite: 02081e4a-d175-4e6f-a5b3-af0046faae04 -->
+
+Think of two ways to join two notebooks. You can staple both in as they are, fork, scribbles and all, so anyone can see who wrote what when. Or you can copy your pages cleanly onto the end of the other notebook, in order, so it reads as one notebook from the start.
+
+**Where the analogy stops working.** Stapling changes nothing; copying pages changes every reference after it. The copied commits get new hashes, so a rebased branch and everyone else's old copy stop agreeing until they take the new history.
+
 ## Where we stopped
 <!-- bite: 43a73fe8-474f-4b08-b56e-c814f80a10fa -->
 
 `main` in `mama-put-menu` has soups and payment details. You've used both merge (lesson 05) and rebase (lesson 06), but never on the same change.
 
-## The Core Tradeoff
+## Terms used in merge vs rebase
+<!-- bite: 74ee5a73-4d40-4fdb-b5a8-9e51be2a9f4e -->
+
+1. **Linear history**: A history with no forks or joins, one commit after another in a single line. Rebasing produces this shape.
+2. **Rewritten history**: History whose commits were replaced by new commits with new hashes. Anyone holding the old commits no longer agrees with it.
+3. **Shared branch**: A branch whose commits other people may already have, because it was pushed and pulled. Its history must not be rewritten.
+4. **Pull request**: A pull request is also known as a **PR**. It is a request, made on a hosting site, to merge one branch into another, with review and checks along the way.
+5. **Force-with-lease**: The `--force-with-lease` push. It overwrites a remote branch only if the remote is still where you last fetched it, so it refuses rather than wiping out work you have not seen.
+
+## The core tradeoff
 <!-- bite: 2d50d51a-fb24-4d6f-92d4-08e9d53ece1f -->
 
 **Merge** preserves the true history of what happened. The graph shows branches, parallel development, and where things came together. It's honest — this is what actually occurred. But in large teams with many branches, the graph becomes a tangled web.
@@ -30,7 +53,7 @@ After this lesson you will be able to:
 
 Neither is universally correct. The right answer depends on context.
 
-## Use Merge When
+## Use merge when
 <!-- bite: 161d4c2b-ac13-4c97-bbec-b276ca36e3b0 -->
 
 **Merging a completed feature branch into main/develop:**
@@ -48,6 +71,9 @@ Use `--no-ff` to always create a merge commit even if fast-forward is possible. 
 git pull origin main   # = fetch + merge
 ```
 
+## Use merge when: when multiple people are working
+<!-- bite: 500d2079-36c2-43a5-969c-6a86391f4310 -->
+
 When multiple people are working on the same branch (e.g. `develop`), merge preserves everyone's contribution as-is.
 
 **When working on a public/shared branch:**
@@ -61,7 +87,7 @@ git checkout main && git merge --no-ff hotfix/critical-fix
 git checkout develop && git merge --no-ff hotfix/critical-fix
 ```
 
-## Use Rebase When
+## Use rebase when
 <!-- bite: 6e6333f4-a138-4316-a276-cd7abba88aa2 -->
 
 **Updating your local feature branch with latest main:**
@@ -80,6 +106,9 @@ git rebase -i main
 # Squash WIP commits, fix typos in messages, reorder for logical flow
 ```
 
+## Use rebase when: before sharing your work, clean
+<!-- bite: b9bdd900-85bc-4074-8866-e805883ca185 -->
+
 Before sharing your work, clean it up. Squash the "fix typo" and "WIP: halfway done" commits. The reviewer should see a clean series of logical commits, not your development stream of consciousness.
 
 **Keeping a long-running feature branch up to date:**
@@ -94,6 +123,9 @@ Repeatedly merging main into a feature branch creates a noisy history with many 
 
 **Splitting a monolithic commit into logical parts:**
 
+## Use rebase when: the commands
+<!-- bite: ac397764-b24b-41d5-9df8-5ad181c8cc90 -->
+
 ```bash
 git rebase -i HEAD~1   # Mark the commit as 'edit'
 git reset HEAD~1       # Unstage all changes
@@ -104,7 +136,7 @@ git commit -m "part 2"
 git rebase --continue
 ```
 
-## Never Rebase When
+## Never rebase when
 <!-- bite: 182a89ba-ec51-4ab9-8a86-bfe63cb4bac7 -->
 
 - The branch has been pushed and others have pulled it — rewriting shared history causes chaos
@@ -112,7 +144,7 @@ git rebase --continue
 - You need to preserve the exact authorship and timing of commits (auditing, compliance)
 - You don't fully understand what the rebase will do — merge is always safer
 
-## The Practical Team Rules
+## The practical team rules
 <!-- bite: f65ca41c-1960-4ac1-ae68-42a4ecbf886e -->
 
 ```text
@@ -132,7 +164,7 @@ Rule 5: When in doubt, merge. It's always recoverable.
         A bad rebase can be recovered with reflog but it's painful.
 ```
 
-## The Decision Flowchart
+## The decision flowchart
 <!-- bite: efcdff9a-bb80-4fe1-bfc4-df24df29ecb1 -->
 
 ```text
@@ -196,6 +228,13 @@ git switch main && git merge --ff-only add-swallow
 Now run `git lg` in each and look at them side by side. Same files (from `~/git-practice`, `diff try-merge/menu.md try-rebase/menu.md` prints nothing), different stories.
 
 **Done when:** you can point at the merge commit in `try-merge`, and say why `try-rebase` has none. Then delete both copies: `rm -rf try-merge try-rebase`.
+
+## Seeing the same work merged and rebased
+<!-- bite: 4861717b-b112-491a-99fa-4dbd7e813dcf -->
+
+The two clones from Step 2, finished each way:
+
+![Two finished histories from one shared base, try-merge with a merge commit joining the swallow and delivery lines, and try-rebase with the Add swallow commit replayed onto main in one straight line, ending in the same files either way.](images/git-merge-vs-rebase.svg)
 
 ## Step 3: choose for three situations
 <!-- bite: 66154b4a-8f93-47df-a0a5-11ac18071b7c -->
@@ -298,6 +337,7 @@ Merge keeps what really happened, forks and all; rebase rewrites it into a strai
 
 ## Related
 <!-- bite: 60a73032-9d5d-49a3-a99d-e7d99bfcd887 -->
+
 - [[git/05-merging|Merging]] — the mechanics of one option
 - [[git/06-rebasing|Rebasing]] — the mechanics of the other
 - [[git/13-branching-strategies|Branching Strategies]] — the team context that settles most of these calls

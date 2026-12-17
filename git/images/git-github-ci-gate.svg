@@ -1,0 +1,39 @@
+<svg role="img" width="979pt" height="72pt"
+ viewBox="0.00 0.00 979.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>The gate on main: a pull request branch must pass the price check before the ruleset lets it merge, a red check blocks the merge button, and a direct push to main is refused.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 961.14,-54 961.14,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M149.16,-36C149.16,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 149.16,0 149.16,0 155.16,0 161.16,-6 161.16,-12 161.16,-12 161.16,-24 161.16,-24 161.16,-30 155.16,-36 149.16,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="80.58" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">branch ci/check&#45;prices</text>
+<text xml:space="preserve" text-anchor="middle" x="80.58" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">push a change, open a PR</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M454.57,-36C454.57,-36 213.16,-36 213.16,-36 207.16,-36 201.16,-30 201.16,-24 201.16,-24 201.16,-12 201.16,-12 201.16,-6 207.16,0 213.16,0 213.16,0 454.57,0 454.57,0 460.57,0 466.57,-6 466.57,-12 466.57,-12 466.57,-24 466.57,-24 466.57,-30 460.57,-36 454.57,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="333.87" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">CI runs check&#45;prices.sh</text>
+<text xml:space="preserve" text-anchor="middle" x="333.87" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">bad price 6OO goes red, good prices go green</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.78,-18C171.35,-18 181.32,-18 191.43,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="191.24,-20.8 199.24,-18 191.24,-15.2 191.24,-20.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M723.98,-36C723.98,-36 518.57,-36 518.57,-36 512.57,-36 506.57,-30 506.57,-24 506.57,-24 506.57,-12 506.57,-12 506.57,-6 512.57,0 518.57,0 518.57,0 723.98,0 723.98,0 729.98,0 735.98,-6 735.98,-12 735.98,-12 735.98,-24 735.98,-24 735.98,-30 729.98,-36 723.98,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="621.28" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">ruleset on main</text>
+<text xml:space="preserve" text-anchor="middle" x="621.28" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">requires the check, blocks force pushes</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M467.13,-18C476.96,-18 486.86,-18 496.64,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="496.46,-20.8 504.46,-18 496.46,-15.2 496.46,-20.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M931.14,-36C931.14,-36 787.98,-36 787.98,-36 781.98,-36 775.98,-30 775.98,-24 775.98,-24 775.98,-12 775.98,-12 775.98,-6 781.98,0 787.98,0 787.98,0 931.14,0 931.14,0 937.14,0 943.14,-6 943.14,-12 943.14,-12 943.14,-24 943.14,-24 943.14,-30 937.14,-36 931.14,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="859.56" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">squash merge to main</text>
+<text xml:space="preserve" text-anchor="middle" x="859.56" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">one commit, branch deleted</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M736.61,-18C746.52,-18 756.46,-18 766.17,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="765.87,-20.8 773.87,-18 765.87,-15.2 765.87,-20.8"/>
+</g>
+</g>
+</svg>

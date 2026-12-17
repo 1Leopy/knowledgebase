@@ -1,0 +1,48 @@
+<svg role="img" width="457pt" height="214pt"
+ viewBox="0.00 0.00 457.00 214.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two branches forked from one main commit, one commit each, and a detached HEAD naming an old commit directly with no branch label attached.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 196.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-196.16 438.98,-196.16 438.98,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M53.16,-113.16C53.16,-113.16 12,-113.16 12,-113.16 6,-113.16 0,-107.16 0,-101.16 0,-101.16 0,-89.16 0,-89.16 0,-83.16 6,-77.16 12,-77.16 12,-77.16 53.16,-77.16 53.16,-77.16 59.16,-77.16 65.16,-83.16 65.16,-89.16 65.16,-89.16 65.16,-101.16 65.16,-101.16 65.16,-107.16 59.16,-113.16 53.16,-113.16"/>
+<text xml:space="preserve" text-anchor="middle" x="32.58" y="-90.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">main &#160;c1</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M196.57,-113.16C196.57,-113.16 117.16,-113.16 117.16,-113.16 111.16,-113.16 105.16,-107.16 105.16,-101.16 105.16,-101.16 105.16,-89.16 105.16,-89.16 105.16,-83.16 111.16,-77.16 117.16,-77.16 117.16,-77.16 196.57,-77.16 196.57,-77.16 202.57,-77.16 208.57,-83.16 208.57,-89.16 208.57,-89.16 208.57,-101.16 208.57,-101.16 208.57,-107.16 202.57,-113.16 196.57,-113.16"/>
+<text xml:space="preserve" text-anchor="middle" x="156.86" y="-96.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">base 9098173</text>
+<text xml:space="preserve" text-anchor="middle" x="156.86" y="-83.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">where they split</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M65.71,-95.16C74.81,-95.16 85.03,-95.16 95.23,-95.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="95.05,-97.97 103.05,-95.17 95.05,-92.37 95.05,-97.97"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M384.23,-178.16C384.23,-178.16 285.32,-178.16 285.32,-178.16 279.32,-178.16 273.32,-172.16 273.32,-166.16 273.32,-166.16 273.32,-154.16 273.32,-154.16 273.32,-148.16 279.32,-142.16 285.32,-142.16 285.32,-142.16 384.23,-142.16 384.23,-142.16 390.23,-142.16 396.23,-148.16 396.23,-154.16 396.23,-154.16 396.23,-166.16 396.23,-166.16 396.23,-172.16 390.23,-178.16 384.23,-178.16"/>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-161.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">add&#45;drinks 68bf732</text>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-148.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Add drinks</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M208.27,-113.79C228.98,-121.44 253.09,-130.35 274.62,-138.31"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="273.46,-140.86 281.94,-141.01 275.41,-135.61 273.46,-140.86"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M408.98,-113.16C408.98,-113.16 260.57,-113.16 260.57,-113.16 254.57,-113.16 248.57,-107.16 248.57,-101.16 248.57,-101.16 248.57,-89.16 248.57,-89.16 248.57,-83.16 254.57,-77.16 260.57,-77.16 260.57,-77.16 408.98,-77.16 408.98,-77.16 414.98,-77.16 420.98,-83.16 420.98,-89.16 420.98,-89.16 420.98,-101.16 420.98,-101.16 420.98,-107.16 414.98,-113.16 408.98,-113.16"/>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-96.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">weekend&#45;hours 41b327c</text>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-83.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Add weekend opening hours</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M209.22,-95.16C218.54,-95.16 228.52,-95.16 238.63,-95.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="238.42,-97.97 246.42,-95.17 238.42,-92.37 238.42,-97.97"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M401.1,-48.33C401.1,-48.33 268.44,-48.33 268.44,-48.33 262.44,-48.33 256.44,-42.33 256.44,-36.33 256.44,-36.33 256.44,-12 256.44,-12 256.44,-6 262.44,0 268.44,0 268.44,0 401.1,0 401.1,0 407.1,0 413.1,-6 413.1,-12 413.1,-12 413.1,-36.33 413.1,-36.33 413.1,-42.33 407.1,-48.33 401.1,-48.33"/>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-31.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">detached HEAD</text>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-19.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">HEAD holds base directly</text>
+<text xml:space="preserve" text-anchor="middle" x="334.77" y="-6.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">no branch name</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M203.62,-76.7C221.97,-69.29 243.53,-60.59 263.77,-52.42"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="264.57,-55.11 270.95,-49.52 262.48,-49.92 264.57,-55.11"/>
+</g>
+</g>
+</svg>

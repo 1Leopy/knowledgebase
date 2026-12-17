@@ -4,7 +4,7 @@ id: de75a8c6-3d63-41e7-8a95-97497bcc3e5f
 
 # How Git Actually Works
 
-Git is a tool that keeps a full history of your project's files, so you can see every saved version and go back to any of them. Each save, called a commit, is a snapshot of all your files at that moment. This lesson looks under the hood at how Git stores those snapshots, which makes the rest of Git much less confusing.
+**Git is a tool that keeps a full history of your project's files, so you can see every saved version and go back to any of them.**
 
 ## Before you start
 <!-- bite: 088fcec5-36a1-47d3-a39b-eabf27909d76 -->
@@ -17,6 +17,20 @@ After this lesson you will be able to:
 - walk from a commit to its tree to the file inside it, using only hashes;
 - find those three objects in the `.git` folder.
 
+## What Git is
+<!-- bite: 3be83a81-ca64-4d70-8378-178446186eb8 -->
+
+When you save work in other tools, the old version is usually gone. What if every save kept the whole folder exactly as it was at that moment, who changed it and why? That saved folder-at-a-moment is a commit here, and Git stores each file inside it once, under a name made from its contents.
+
+This lesson looks under the hood at those stored pieces — commits, trees and blobs — and at the small files that point at them. Once that picture is clear, branching, merging and undoing stop looking like magic.
+
+## Think of it like this
+<!-- bite: a6f54eee-f4e0-4745-869e-c44de1d332bf -->
+
+Think of a dated photo album of one folder on a shelf. Every save takes a fresh photograph of the whole folder, labels it with who changed what and why, and shelves it in order. To see an earlier state you open the earlier photograph, and two files with identical contents share one photograph of their contents.
+
+**Where the analogy stops working.** Photographs store whole pictures; Git stores each distinct file content once and rebuilds every snapshot from shared pieces, so unchanged files cost nothing extra to keep.
+
 ## Where we stopped
 <!-- bite: 8ec7cb7d-48f5-4658-b749-7b8615858ecd -->
 
@@ -24,7 +38,18 @@ This is the first lesson, so there's no project yet. You make it now: **`mama-pu
 
 Every lesson after this one does something real to this repository. By lesson 17 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
 
-## Git is a Content-Addressable Filesystem
+## Terms used in Git objects and refs
+<!-- bite: a676b382-78ae-4f81-9dd9-0c17ede48ca0 -->
+
+1. **Object**: This is also known by its hash, the SHA-1 fingerprint Git makes from its contents. An object is one of the four things Git stores: a blob, a tree, a commit or a tag.
+2. **Blob**: The content of a single file, with no filename and nothing else. Two files with identical content share one blob.
+3. **Tree**: A directory listing: entries of mode, name and hash pointing at blobs for files and at other trees for subfolders.
+4. **Commit**: A snapshot object. It points at a root tree and at its parent commit or parents, and records the author, the committer and the message.
+5. **Ref**: A small file holding one commit's hash under a readable name, such as `refs/heads/main`. A branch is a ref.
+6. **HEAD**: The name for where you are now. Usually `.git/HEAD` holds `ref: refs/heads/<branch>`; in a detached HEAD it holds a commit hash directly.
+7. **Hash**: A short fingerprint made from the contents. Because the hash is made only from the contents, identical contents always get the same name.
+
+## Git is a content-addressable filesystem
 <!-- bite: 3f52c9c8-a308-46f7-ade8-b4658d3017c8 -->
 
 Most version control systems track changes (diffs). Git tracks **snapshots** — complete states of every file at every commit. Understanding this explains why Git is so fast and why operations like branching are nearly instantaneous.
@@ -40,7 +65,7 @@ git cat-file -t a1b2c3d    # Type: blob, tree, commit, or tag
 git cat-file -p a1b2c3d    # Pretty-print the content
 ```
 
-## The Four Object Types
+## The four object types
 <!-- bite: ab4f4d5d-bb4b-46ec-b7b5-c50d6cd1dc1b -->
 
 **Blob** — stores the content of a single file. No filename, no metadata. Just bytes.
@@ -53,6 +78,9 @@ git cat-file -p a1b2c3d    # Pretty-print the content
 - Author name, email, timestamp
 - Committer name, email, timestamp
 - The commit message
+
+## The four object types: tag — stores a pointer
+<!-- bite: 15d3f85b-4bce-4cdb-bcb1-f680ad1aacef -->
 
 **Tag** — stores a pointer to another object (usually a commit) with a name, message, and optional signature.
 
@@ -73,7 +101,14 @@ git cat-file -p HEAD^{tree}
 # 100755 blob b2e4a... deploy.sh
 ```
 
-## Refs — Human-Readable Names for SHAs
+## Seeing a commit, its tree and its blob
+<!-- bite: 2a00bfed-2ccb-46dc-a3ec-2202c263cb63 -->
+
+Follow the hashes from the commit to the file inside it:
+
+![A horizontal chain in which HEAD points at the branch ref refs/heads/main, the ref names the Add the menu commit, the commit points at its tree, and the tree lists menu.md pointing at the blob holding the menu bytes with no filename.](images/git-objects.svg)
+
+## Refs — human-readable names for SHAs
 <!-- bite: 0ba59424-561a-4070-942c-53b29f3490da -->
 
 Refs are files in `.git/refs/` that store a SHA. They're just pointers to objects.
@@ -90,7 +125,7 @@ cat .git/HEAD
 # a1b2c3d4e5f6...        ← detached HEAD
 ```
 
-## How a Commit Changes the Graph
+## How a commit changes the graph
 <!-- bite: 0523cc09-205d-4fb7-8b9e-018fe69e79d2 -->
 
 When you make a commit, Git:
@@ -108,6 +143,9 @@ After commit:
   HEAD → main (still tracking main)
 ```
 
+## How a commit changes the graph: branching is just creating a
+<!-- bite: 4cf7617e-c316-4cff-9dd7-acac01173a3b -->
+
 Branching is just creating a new ref file pointing at a commit. It costs nothing — just 41 bytes.
 
 ```bash
@@ -117,7 +155,7 @@ git checkout -b feature       # Creates .git/refs/heads/feature with same SHA
 cat .git/refs/heads/feature   # a1b2c3d4... (same SHA, new ref)
 ```
 
-## The .git Directory
+## The .git directory
 <!-- bite: 231b981f-6f67-4d01-9958-2df039c6fd6b -->
 
 ```text
@@ -150,7 +188,7 @@ cat .git/refs/heads/feature   # a1b2c3d4... (same SHA, new ref)
 git --version
 ```
 
-This should print something like `git version 2.47.1`. You need 2.28 or newer. If it says `command not found`, install Git: `sudo dnf install git` on Fedora, `sudo apt install git` on Ubuntu, `xcode-select --install` on macOS, or Git for Windows from git-scm.com.
+This should print a line beginning `git version`. You need 2.28 or newer. If it says `command not found`, install Git: `sudo dnf install git` on Fedora, `sudo apt install git` on Ubuntu, `xcode-select --install` on macOS, or Git for Windows from git-scm.com.
 
 Every commit records who made it, so Git won't commit until it knows your name and email:
 
@@ -296,6 +334,7 @@ A commit is a snapshot: it points to a tree, the tree lists the files and points
 
 ## Related
 <!-- bite: d028184a-1e4a-4844-afe8-1839643e13ff -->
+
 - [[git/03-the-three-trees|The Three Trees]] — the model layered on top of the object store
 - [[git/06-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
 - [[git/10-undoing-things|Undoing Things]] — the reflog is just a log of ref movements

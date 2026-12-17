@@ -4,7 +4,7 @@ id: 20d3afaf-1772-439c-9d48-c2c88ef320c8
 
 # Conventions and Hygiene
 
-Git conventions are agreed ways of writing commit messages, naming branches and keeping a project's history tidy. They make the history easy to read, for people and for tools. A clear commit message is like a clear label on a box in a store room: anyone can find what they need later.
+**Git conventions are agreed ways of writing commit messages, naming branches and keeping a project's history tidy.**
 
 ## Before you start
 <!-- bite: 312daca7-899b-4036-b905-ea7fd104d0ac -->
@@ -17,12 +17,34 @@ After this lesson you will be able to:
 - fix a bad message before it's pushed;
 - clear out merged and stale branches.
 
+## What conventions are
+<!-- bite: 13cce3f1-e5e5-417f-8b2a-8a7fe174e4af -->
+
+A history full of messages like "Add suya" and "stuff" reads fine today and tells nobody anything next year — least of all a tool trying to write your changelog or bump your version. Agreed ways of writing those messages, naming branches and tidying the history make it readable for people and for tools at a glance.
+
+## Think of it like this
+<!-- bite: 232047af-5902-419b-8857-946a02a143a0 -->
+
+A clear commit message is like a clear label on a box in a store room: anyone can find what they need later without opening every box to check.
+
+**Where the analogy stops working.** A box label is only read by people; a conventional message is also parsed by tools, so its exact opening words decide version bumps and changelog sections.
+
 ## Where we stopped
 <!-- bite: 97391abe-c244-4d58-b714-d6d32019d917 -->
 
 `mama-put-menu` is at `v0.2.0` plus a changelog commit. Its messages so far are plain ("Add suya", "Add ofada rice"), and they don't say what kind of change each is.
 
-## The Conventional Commits Standard
+## Terms used in conventions and hygiene
+<!-- bite: fb8e3415-2a8a-490f-ba80-777bc9bdd76d -->
+
+1. **Conventional Commit**: A commit message in the agreed shape: a type, an optional scope in brackets, a short description, then a body and a footer separated by blank lines.
+2. **Type and scope**: The word at the start, such as `feat` or `fix`, and the optional area in brackets after it, such as `(auth)` or `(prices)`.
+3. **Breaking change**: A change that breaks compatibility for users of what came before. It is marked with `!` after the type or with `BREAKING CHANGE:` in the footer.
+4. **Atomic commit**: A commit holding one logical change. If describing it needs the word and, it probably should be split.
+5. **Imperative mood**: The grammar of commit subjects: write them as commands, "add" and "fix", not "added" or "fixes".
+6. **Rotation**: Replacing a secret that may have leaked with a new one, and revoking the old. Deleting the leaked one from history is not enough on its own.
+
+## The conventional commits standard
 <!-- bite: 1ba3e167-e11a-42ee-9ae4-0b73f20ca4ca -->
 
 Conventional Commits is a specification for commit messages that makes them machine-readable (for changelog generation, semantic versioning, CI triggers) and human-readable.
@@ -37,6 +59,9 @@ Conventional Commits is a specification for commit messages that makes them mach
 
 **Types:**
 
+## The conventional commits standard: | type | when to
+<!-- bite: a6947075-3b74-411d-a7eb-5689f3d3934b -->
+
 | Type | When to use |
 |---|---|
 | `feat` | A new feature |
@@ -50,6 +75,9 @@ Conventional Commits is a specification for commit messages that makes them mach
 | `ci` | CI configuration changes |
 | `build` | Build system changes |
 | `revert` | Reverting a previous commit |
+
+## The conventional commits standard: the text
+<!-- bite: c77a8f59-7811-446b-9703-f40f465d0c75 -->
 
 ```text
 feat(auth): add JWT refresh token rotation
@@ -69,13 +97,23 @@ Closes #142
 
 **Breaking changes** are indicated by `BREAKING CHANGE:` in the footer, or by appending `!` after the type:
 
+## The conventional commits standard: the text
+<!-- bite: 0d2048c8-550a-467f-af8c-18f98ae3a6d5 -->
+
 ```text
 feat!: change API response format for /users
 
 BREAKING CHANGE: Users endpoint now returns { data: [...] } instead of [...]
 ```
 
-## The Seven Rules of a Great Commit Message
+## Seeing a conventional commit in three parts
+<!-- bite: b1872249-ead5-45f3-85eb-2760b7caaaae -->
+
+One message, taken apart:
+
+![Three stacked boxes for one commit message, the subject fix(prices) raise fried rice to 1600 with its type and scope, a body saying rice went up at Mile 12 market, and a footer carrying a breaking-change note and a Closes reference for tools.](images/git-conventional-commit.svg)
+
+## The seven rules of a great commit message
 <!-- bite: 600bb35b-7905-4d0c-ae69-eccd933e7d9d -->
 
 1. **Separate subject from body with a blank line**
@@ -86,7 +124,7 @@ BREAKING CHANGE: Users endpoint now returns { data: [...] } instead of [...]
 6. **Use the body to explain what and why, not how** — the diff shows how
 7. **Reference issues and PRs in the footer**
 
-## Examples — Good vs Bad
+## Examples — good vs bad
 <!-- bite: f17958e6-f729-4077-a9f9-f5ffb7e9da17 -->
 
 ```bash
@@ -111,7 +149,7 @@ git commit -m "test(auth): add integration tests for token refresh flow"
 
 ---
 
-## Commit Hygiene
+## Commit hygiene
 <!-- bite: b8bff462-e602-409a-8d8f-b6cfeb6c1409 -->
 
 **Commit early, commit often** — during development. Then clean up with interactive rebase before sharing. Small commits are easier to review, easier to bisect, and easier to revert.
@@ -124,7 +162,7 @@ git commit -m "test(auth): add integration tests for token refresh flow"
 
 **Never commit secrets** — not even temporarily. If you do, the secret is compromised regardless of whether you delete it later. Rotate the secret immediately, then use `git filter-branch` or BFG Repo Cleaner to scrub the history.
 
-## Branch Hygiene
+## Branch hygiene
 <!-- bite: 64d1877c-90bc-4707-975d-e780a1d2b16d -->
 
 ```bash
@@ -140,7 +178,7 @@ git remote prune origin
 # Long-lived branches → big PRs → hard reviews → painful merges
 ```
 
-## The .gitignore You Always Need
+## The .gitignore you always need
 <!-- bite: a9e38641-9391-4f61-9140-7f6d9b30c4e3 -->
 
 ```bash
@@ -177,7 +215,7 @@ Thumbs.db
 *.log
 ```
 
-## Force Push Safety
+## Force push safety
 <!-- bite: 0f8ccfa7-cb16-4b50-bd47-d041a723fe84 -->
 
 ```bash
@@ -194,7 +232,7 @@ git push --force-with-lease --force-if-includes  # Even safer (git 2.30+)
 # - To fix a botched merge before others pull
 ```
 
-## Repository Health
+## Repository health
 <!-- bite: df1f683d-bc1d-4d82-8526-4f14881c88bf -->
 
 ```bash
@@ -214,7 +252,7 @@ git count-objects -v
 du -sh .git
 ```
 
-## Security Practices
+## Security practices
 <!-- bite: 18b937a9-80cf-4181-9727-74a7eae3a42b -->
 
 ```bash
@@ -241,7 +279,7 @@ git push origin --force --tags
 # Use tools like gitleaks, detect-secrets, or truffleHog as pre-commit hooks
 ```
 
-## The git config Settings That Actually Matter
+## The git config settings that actually matter
 <!-- bite: d110f5e3-55b6-442f-bf4c-e7e5ca0898d1 -->
 
 ```bash
@@ -419,6 +457,7 @@ A good message says what kind of change it is, what it does in under 50 characte
 
 ## Related
 <!-- bite: d49720dc-4ced-4091-a376-7de309993881 -->
+
 - [[git/11-tags-and-versioning|Tags and Versioning]] — what conventional commits let you automate
 - [[git/17-hooks-and-signing|Hooks and Signing]] — enforcing these conventions mechanically
 - [[git/09-investigating-history|Investigating History]] — the payoff for hygiene, a year later

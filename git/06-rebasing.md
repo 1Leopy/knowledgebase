@@ -4,7 +4,7 @@ id: 90538810-ed41-4dd2-b3d5-549c6f4a9a66
 
 # Rebasing
 
-Rebasing is moving your commits so they sit on top of a newer version of another branch, as if you had started your work from there. It gives a cleaner, straight-line history than merging. It is like rewriting your notes neatly after the teacher updated the board, instead of squeezing the new bits into the margins.
+**Rebasing is moving your commits so they sit on top of a newer version of another branch, as if you had started your work from there.**
 
 ## Before you start
 <!-- bite: 0c14d52b-20d9-4c12-bfcc-2814b98372d7 -->
@@ -17,12 +17,37 @@ After this lesson you will be able to:
 - squash fifteen messy commits into four clean ones with `git rebase -i`;
 - fix an old commit with a `fixup!` commit and `--autosquash`.
 
+## What rebasing is
+<!-- bite: b77b6288-d29b-4fb8-964f-e70bb97d65c6 -->
+
+Merging joins two lines and leaves the fork and the join in the history forever. What if, instead, your commits were lifted off your branch and set down on top of a newer `main`, as if you had started from there all along? Moving commits that way is rebasing, and the result reads as one straight line.
+
+The catch is in what moving does to hashes, and it is safe only on commits nobody else has yet. The golden rule of this lesson is: never rebase commits that have been pushed to a shared branch.
+
+## Think of it like this
+<!-- bite: a3028da9-01b9-4f9a-8a9a-9c6a5ec36ca8 -->
+
+Think of rewriting your notes neatly after the teacher updated the board, instead of squeezing the new bits into the margins. You copy your own additions onto the fresh board in order, and the page reads front to back.
+
+**Where the analogy stops working.** Copied notes keep the same words; replayed commits get new hashes because a commit's hash covers its parent, so nobody else's copy matches yours until they take the new ones.
+
 ## Where we stopped
 <!-- bite: 41ae6824-c304-4abb-8fbf-71f12c89b6cf -->
 
 `main` has the full menu so far, with two merge commits in its history. No other branches.
 
-## What Rebase Does
+## Terms used in rebasing
+<!-- bite: 6001899e-22c1-477d-b3c4-e1be3380ce07 -->
+
+1. **Rebase**: Moving commits so they sit on top of a newer commit on another branch. Git replays each change as a new commit there.
+2. **Replay**: Applying a commit's change again on a different parent. The change can be the same while the commit is new.
+3. **Interactive rebase**: A rebase opened in your editor, usually with `git rebase -i`, where you can reorder, edit, squash, reword or drop commits before they are replayed.
+4. **Fixup**: Folding a commit into the one above it in an interactive rebase and throwing its message away. A `fixup!` commit names the commit it belongs to.
+5. **Squash**: Like a fixup, folding a commit into the one above it, but keeping both messages for you to edit into one.
+6. **Autosquash**: The `--autosquash` behaviour that moves each `fixup!` or `squash!` commit next to the commit its message names and marks it. With `rebase.autoSquash` set, every interactive rebase does this.
+7. **Orphaned commit**: A commit no branch or tag points at any more, such as the old version left behind by a rebase. It still exists until Git removes it.
+
+## What rebase does
 <!-- bite: 9bddd1a0-96d4-4510-b4c9-5bc295e5164b -->
 
 Rebase moves or replays commits from one branch onto another. Instead of a merge commit, it creates new commits with the same changes but different parent commits.
@@ -38,7 +63,14 @@ A', B', C' are new commits — same changes as A, B, C but with different SHAs b
 
 **The golden rule of rebasing: never rebase commits that have been pushed to a shared remote branch.** Rebasing rewrites history. If others have based work on your old commits, rewriting them creates a nightmare.
 
-## Basic Rebase
+## Seeing a rebase straighten the line
+<!-- bite: f3b28ef5-9a8b-48d4-afe7-e4f010d71168 -->
+
+Before and after, on the same base:
+
+![Two rows from one shared base, the top row the three feature commits A B C on their fork, the bottom row A prime B prime C prime replayed in a straight line on top of a new main commit, each with a different hash.](images/git-rebase-linear.svg)
+
+## Basic rebase
 <!-- bite: 02d1890a-ac65-4e97-9caf-346082c0fe48 -->
 
 ```bash
@@ -52,7 +84,7 @@ git rebase main                 # Replay feature commits on top of main
 # 4. Apply each saved diff as a new commit
 ```
 
-## Interactive Rebase
+## Interactive rebase
 <!-- bite: 4bc9bcbd-7516-4edb-82d2-5a7b6eda6fd7 -->
 
 Interactive rebase (`-i`) is one of Git's most powerful features. It lets you rewrite the history of a series of commits before sharing them: reorder, edit, squash, drop, or split commits.
@@ -64,6 +96,9 @@ git rebase -i a1b2c3d           # Interactively rebase since a specific commit
 ```
 
 The editor opens with a list of commits (oldest first) and commands:
+
+## Interactive rebase: commands
+<!-- bite: 8039186e-d8cc-4765-bd0c-420b4072b4b2 -->
 
 ```text
 pick a1b2c3d feat: add login endpoint
@@ -86,7 +121,13 @@ pick e5f6g7h docs: update auth docs
 # m, merge  = create a merge commit
 ```
 
+## Interactive rebase: common interactive rebase operations:
+<!-- bite: 8a14c81c-f7de-4a54-86d0-bbe45b46abeb -->
+
 **Common interactive rebase operations:**
+
+## Interactive rebase: squash the typo fix into
+<!-- bite: c39a6036-6b69-4b9c-a4f7-6ce40f39d24f -->
 
 ```bash
 # Squash the typo fix into the feature commit:
@@ -107,7 +148,7 @@ edit a1b2c3d feat: add login endpoint      # ← git stops here
 # Then: make changes, git add, git commit --amend, git rebase --continue
 ```
 
-## Fixup Commits
+## Fixup commits
 <!-- bite: 17b646a3-0a39-49b0-bbdc-02bc62b0e34a -->
 
 `fixup!` and `squash!` are special commit message prefixes that work with `git rebase --autosquash`:
@@ -128,7 +169,7 @@ git rebase -i --autosquash main
 # With autoSquash = true in config (recommended), --autosquash is always on
 ```
 
-## Rebase onto Another Branch
+## Rebase onto another branch
 <!-- bite: 1c39ae5c-f143-45c4-a7f2-e8c610c60f46 -->
 
 ```bash
@@ -141,7 +182,7 @@ git rebase --onto main feature-a feature-b
 # "Replay commits that are on feature-b but not on feature-a, onto main"
 ```
 
-## Handling Rebase Conflicts
+## Handling rebase conflicts
 <!-- bite: ae2afc11-f696-4bed-8e66-a2aa33e083a3 -->
 
 ```bash
@@ -238,7 +279,7 @@ git commit -a --fixup=":/Add asun"
 git rebase -i --autosquash main
 ```
 
-`:/Add asun` means "the newest commit whose message contains *Add asun*". The rebase todo list opens with the fixup already moved under "Add asun" and marked `fixup`. Save without changing anything.
+`:/Add asun` means "the newest commit whose message contains *Add asun*". The rebase todo list opens with the fixup already moved under "Add asun" and marked `fixup`. Save without changing anything. The rebase then stops with a conflict in `specials.md`: the fixup was written against the finished file, whose later specials are not in the rebuilt "Add asun" commit yet. Resolve it by keeping only the header and the Asun line — now at 2700 — and deleting the other specials and the markers from this stage (later commits add them back), then `git add specials.md` and `git rebase --continue`.
 
 **Done when:** still 4 commits, and `git show ":/Add asun"` shows 2700.
 
@@ -340,6 +381,7 @@ Rebase replays your commits on top of another commit, so each one gets a new has
 
 ## Related
 <!-- bite: bf3bde7d-270a-4d31-93a4-b6e35e0c9bf9 -->
+
 - [[git/07-merge-vs-rebase|Merge vs Rebase]] — the rules for when this is safe
 - [[git/01-how-git-works|How Git Actually Works]] — why rewriting produces new SHAs
 - [[git/10-undoing-things|Undoing Things]] — the reflog is how you survive a bad rebase

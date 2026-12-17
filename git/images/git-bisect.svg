@@ -1,0 +1,47 @@
+<svg role="img" width="1018pt" height="72pt"
+ viewBox="0.00 0.00 1018.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>Bisecting 30 commits: opening-day is good and HEAD is bad, each test halves the range left, about five tests, until the day 19 Update zobo price commit is named the first bad commit.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 999.55,-54 999.55,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M285.66,-36C285.66,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 285.66,0 285.66,0 291.66,0 297.66,-6 297.66,-12 297.66,-12 297.66,-24 297.66,-24 297.66,-30 291.66,-36 285.66,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="148.83" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">30 commits</text>
+<text xml:space="preserve" text-anchor="middle" x="148.83" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">day 1 good opening&#45;day, day 19 first bad, day 30 bad</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M423.07,-36C423.07,-36 349.66,-36 349.66,-36 343.66,-36 337.66,-30 337.66,-24 337.66,-24 337.66,-12 337.66,-12 337.66,-6 343.66,0 349.66,0 349.66,0 423.07,0 423.07,0 429.07,0 435.07,-6 435.07,-12 435.07,-12 435.07,-24 435.07,-24 435.07,-30 429.07,-36 423.07,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="386.37" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">test the middle</text>
+<text xml:space="preserve" text-anchor="middle" x="386.37" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">about 15 left</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M298,-18C308.39,-18 318.45,-18 327.81,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="327.78,-20.8 335.78,-18 327.78,-15.2 327.78,-20.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M593.48,-36C593.48,-36 487.07,-36 487.07,-36 481.07,-36 475.07,-30 475.07,-24 475.07,-24 475.07,-12 475.07,-12 475.07,-6 481.07,0 487.07,0 487.07,0 593.48,0 593.48,0 599.48,0 605.48,-6 605.48,-12 605.48,-12 605.48,-24 605.48,-24 605.48,-30 599.48,-36 593.48,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="540.28" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">test the middle again</text>
+<text xml:space="preserve" text-anchor="middle" x="540.28" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">about 7 left</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M435.43,-18C444.95,-18 455.14,-18 465.29,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="465.06,-20.8 473.06,-18 465.06,-15.2 465.06,-20.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M712.89,-36C712.89,-36 657.48,-36 657.48,-36 651.48,-36 645.48,-30 645.48,-24 645.48,-24 645.48,-12 645.48,-12 645.48,-6 651.48,0 657.48,0 657.48,0 712.89,0 712.89,0 718.89,0 724.89,-6 724.89,-12 724.89,-12 724.89,-24 724.89,-24 724.89,-30 718.89,-36 712.89,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="685.19" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">about 3 left</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M606.04,-18C616.01,-18 626.16,-18 635.69,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="635.48,-20.8 643.48,-18 635.48,-15.2 635.48,-20.8"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M969.55,-36C969.55,-36 776.89,-36 776.89,-36 770.89,-36 764.89,-30 764.89,-24 764.89,-24 764.89,-12 764.89,-12 764.89,-6 770.89,0 776.89,0 776.89,0 969.55,0 969.55,0 975.55,0 981.55,-6 981.55,-12 981.55,-12 981.55,-24 981.55,-24 981.55,-30 975.55,-36 969.55,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="873.22" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">first bad commit 6a14f27</text>
+<text xml:space="preserve" text-anchor="middle" x="873.22" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Update zobo price, zobo written 6OO</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M725.18,-18C734.25,-18 744.36,-18 754.92,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="754.79,-20.8 762.79,-18 754.79,-15.2 754.79,-20.8"/>
+</g>
+</g>
+</svg>

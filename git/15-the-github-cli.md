@@ -4,7 +4,7 @@ id: 51646469-0421-4d48-82c1-7be015f5ef66
 
 # The GitHub CLI (`gh`)
 
-The GitHub CLI, called gh, is a command you type in the terminal to do GitHub jobs without opening the website. You can open pull requests, read issues and check test runs from the same window where you write code. It saves the time you would spend switching to the browser and clicking around.
+**The GitHub CLI, called gh, is a command you type in the terminal to do GitHub jobs without opening the website.**
 
 ## Before you start
 <!-- bite: bde9e987-e94b-4641-8c2f-0ed523afecae -->
@@ -17,10 +17,31 @@ After this lesson you will be able to:
 - open an issue and make a release with `gh`;
 - ask GitHub's API a question with `gh api`.
 
+## What the GitHub CLI is
+<!-- bite: c59edcf9-2b28-47a5-9d8c-7194f7c37641 -->
+
+`git` predates GitHub and knows nothing about it. Pull requests, issues, reviews, Actions runs and releases are GitHub's ideas, not Git's, and until `gh` the only way to touch them was the web UI — alt-tab, find the tab, wait, click through, and lose your train of thought. The same jobs from the branch you are already on is what the GitHub CLI is for.
+
+## Think of it like this
+<!-- bite: 8e31a37f-e980-433b-9dfa-dbf26bea7070 -->
+
+Think of `gh` as the receptionist for GitHub while `git` does the hands-on work in the workshop. You hand the receptionist a pull request to open, and it comes back with checks to watch, without you walking across to the website office.
+
+**Where the analogy stops working.** A receptionist passes messages; `gh` also acts — creating branches for issues, merging pull requests and cutting releases — using credentials it holds for your account.
+
 ## Where we stopped
 <!-- bite: 11c7eb78-43d2-47c5-88ec-01e50e1acc73 -->
 
 `mama-put-menu` is on GitHub, `main` only takes pull requests with a green check, and you did the last one through the website.
+
+## Terms used in the GitHub CLI
+<!-- bite: a1a84b66-8b16-4835-a0b2-4d5ca4f8842b -->
+
+1. **GitHub CLI**: The GitHub CLI is also known as **`gh`**. It is a command you type in the terminal to do GitHub jobs: pull requests, issues, checks and releases.
+2. **Scope**: A permission your signed-in token carries, such as reading an organisation. `gh auth refresh` adds scopes later without logging in again.
+3. **Draft pull request**: A pull request opened as work in progress. It is not ready for review until you mark it ready.
+4. **Auto-merge**: A queued merge that waits for the required checks, then merges by itself. `gh pr merge --auto` sets it.
+5. **`gh api`**: The escape hatch command that calls GitHub's API directly, already authenticated. The `--jq` flag filters its JSON answer in the same command.
 
 ## Why it exists
 <!-- bite: 5421942a-90e1-4dc4-8315-2013bd6ce52f -->
@@ -92,11 +113,17 @@ gh pr checks 42                       # CI status per check
 
 **The single most useful command in the whole tool:**
 
+## Pull requests — the main event: the commands
+<!-- bite: 7d930012-7258-49bf-b6cd-8b7c21d9d79a -->
+
 ```bash
 gh pr checkout 42
 ```
 
 It fetches PR #42's branch — *including from a fork you have no remote for* — and checks it out locally. Reviewing a PR by reading a web diff is a much worse experience than reviewing it in your editor, with your tooling, able to actually run it. Doing that manually means adding the contributor's fork as a remote and fetching their branch; `gh` does it in one command.
+
+## Pull requests — the main event: the commands
+<!-- bite: adbd6baa-6c43-47d6-befe-d17f461489e5 -->
 
 ```bash
 gh pr review 42 --approve
@@ -180,6 +207,9 @@ gh api -X PATCH repos/{owner}/{repo} -f description="A better description"
 gh api graphql -f query='{ viewer { login name } }'
 ```
 
+## `gh api` — the escape hatch: a worked example — reading
+<!-- bite: 4bea6337-2ef6-4b38-beeb-d989aec180bd -->
+
 A worked example — reading a repository's whole file tree in one call, which is how you map a large repo without cloning it:
 
 ```bash
@@ -237,6 +267,13 @@ Worth keeping straight, because it's the thing that confuses people:
 | Check out someone's PR | `gh` | Needs the API to find the fork's branch |
 
 If a command changes commits, it's `git`. If it changes something you'd otherwise click in a browser, it's `gh`.
+
+## Seeing the git and gh loop
+<!-- bite: ea9770d1-7341-4476-8ca2-d3a7a1dde373 -->
+
+Which tool does which half of the loop:
+
+![A left-to-right chain of three boxes, git branching committing and pushing to change commits in the repo, then gh creating pull requests, watching checks and merging to change things you would otherwise click, then gh api with jq asking GitHub questions and piping the answers.](images/git-gh-loop.svg)
 
 ## Step 1: install and log in
 <!-- bite: 0daf86bb-da0a-46db-be9a-11cbfefe78eb -->
@@ -386,6 +423,7 @@ Try each one before you open the answer.
 
 ## Related
 <!-- bite: e41b0d4d-c8f0-4fcb-b8fd-08ce28098b89 -->
+
 - [[git/14-github-and-ci|GitHub as a Platform, and Git in CI]] — the rules `gh pr merge` has to satisfy
 - [[git/08-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
 - [[git/11-tags-and-versioning|Tags and Versioning]] — what `gh release create` is publishing

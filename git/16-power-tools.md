@@ -4,7 +4,7 @@ id: e4c37a1b-9732-450f-af6f-1b9fd4eab157
 
 # Power Tools
 
-Git's power tools are the less common features you reach for in special cases, such as submodules, worktrees and patches. A submodule puts one Git project inside another, and a worktree lets you have two branches open in separate folders at the same time. Most days you will not need them, but they save a lot of trouble when you do.
+**Git's power tools are the less common features you reach for in special cases, such as submodules, worktrees and patches.**
 
 ## Before you start
 <!-- bite: bc50dcc4-077f-473d-a508-bf86880c8cb5 -->
@@ -18,17 +18,41 @@ After this lesson you will be able to:
 - send a commit as a patch file and apply it;
 - add a repository inside another as a submodule.
 
+## What the power tools are
+<!-- bite: 8a60544a-5c96-4317-86ad-bf90d9958c36 -->
+
+Some moments a single folder and a single branch cannot hold at once: unfinished Sunday work in one hand and an urgent price fix in the other, one fix needed on an old release, or a commit that must travel as a file to somebody with no access. Reach-for-occasionally features exist for exactly those shapes of problem, and most days you will not need them.
+
+## Think of it like this
+<!-- bite: 447a2a66-47ed-4ace-adec-2807880c1573 -->
+
+Think of the powerful drawer in a toolbox. The everyday screwdriver stays on the bench, and the odd-shaped tools come out only for the awkward bolt — worth knowing where they are and what each one grips.
+
+**Where the analogy stops working.** These tools are not stronger versions of the daily ones; each solves a different shape of problem, and using one where a plain branch or clone fits usually makes life harder.
+
 ## Where we stopped
 <!-- bite: 70aeda5c-dfa2-4f63-9f45-747ce82fb195 -->
 
 `mama-put-menu` is at `v0.3.0` on GitHub, with issue #1 open: "Add a Sunday menu".
 
-## What Submodules Are
+## Terms used in power tools
+<!-- bite: 030f484a-37c2-49ca-8c38-67843e3c00bf -->
+
+1. **Worktree**: A linked working folder attached to a repository. It is also known as a **linked worktree**, and it shares the repository's one history with the main folder.
+2. **Cherry-pick**: Copying one commit's change onto your current branch as a new commit. Use it to carry a single fix somewhere without merging everything else.
+3. **Patch**: A file holding a set of changes, usually written by `git diff` or `git format-patch`. Another copy can apply it with `git apply` or `git am`.
+4. **Format-patch and git am**: `git format-patch` writes each commit as a patch file with its author and message. `git am` applies such patches as new commits, keeping the original author.
+5. **Submodule**: A Git repository embedded inside another at a pinned commit. This is also known through its `.gitmodules` file, which records where the submodule lives and which commit the parent holds.
+
+## What submodules are
 <!-- bite: 5346b5f8-b6e4-40e2-8390-0d16919a652c -->
 
 A submodule is a Git repository embedded inside another Git repository. The parent repo stores a reference to a specific commit in the submodule — not the submodule's files directly. Useful for including shared libraries, common components, or external dependencies you want to pin to a specific version.
 
 **Submodules are complex.** Only use them when you have a genuine need to include one repo inside another and pin it to a specific commit. Many teams use package managers instead.
+
+## What submodules are: adding a submodule
+<!-- bite: 0295716a-5515-40b5-959c-b5c5ea8883bb -->
 
 ```bash
 # Adding a submodule
@@ -49,7 +73,7 @@ git submodule update
 git submodule update --init --recursive
 ```
 
-## Working with Submodules
+## Working with submodules
 <!-- bite: c9d60547-5fc4-4391-a287-2569b71969f2 -->
 
 ```bash
@@ -77,14 +101,15 @@ rm -rf .git/modules/path/to/sub     # Remove submodule's git data
 
 ---
 
-## Git Worktrees
+## Git worktrees
 <!-- bite: 3498d30d-b996-427c-b1cb-f32ff75aae96 -->
-
-### What Worktrees Are
 
 A worktree is a linked working directory attached to a repository. Instead of cloning the repo again to work on two branches simultaneously, you create a new worktree — same git history, different branch, different directory.
 
 **Use case:** You're deep in a feature and need to make an urgent hotfix on main. Instead of stashing everything and switching branches, create a worktree for the hotfix.
+
+## Git worktrees: create a worktree for hotfix
+<!-- bite: 0820bc21-0cc1-4048-b295-2b3eb74f2700 -->
 
 ```bash
 # Create a worktree for hotfix on main
@@ -103,7 +128,8 @@ git worktree remove ../hotfix          # Remove linked worktree
 git worktree prune                     # Clean up stale worktree info
 ```
 
-### Worktrees vs Cloning Again
+## Worktrees vs cloning again
+<!-- bite: 89222857-68cc-4f2d-8653-b9573885e640 -->
 
 | | Worktree | Clone |
 |---|---|---|
@@ -117,10 +143,15 @@ git worktree prune                     # Clean up stale worktree info
 
 ---
 
-## Advanced Diff and Patch
-<!-- bite: 95e18ad3-1982-48d6-bf79-f553c6022b5c -->
+## Seeing two worktrees on one repository
+<!-- bite: fe981d78-cd3f-4e28-be67-5ec6c2d74a65 -->
 
-### Advanced Diff Options
+The urgent fix, without disturbing the unfinished work:
+
+![One shared repository history at the top with two folder boxes below it, mama-put-menu holding feat/sunday-menu with its Sunday edit still uncommitted, and menu-hotfix holding a clean fix/beans-price branch where the urgent fix is committed.](images/git-worktrees.svg)
+
+## Advanced diff and patch
+<!-- bite: 95e18ad3-1982-48d6-bf79-f553c6022b5c -->
 
 ```bash
 git diff --word-diff            # Word-level diff (good for documentation)
@@ -141,7 +172,8 @@ git diff --compact-summary      # More compact stat
 git diff -U10                   # Show 10 lines of context (default is 3)
 ```
 
-### Creating and Applying Patches
+## Creating and applying patches
+<!-- bite: 582da4aa-efae-4dd0-97af-913d8b9294a5 -->
 
 ```bash
 # Create a patch file
@@ -161,7 +193,8 @@ git am --abort                                # Abort failed am
 git am --continue                             # Continue after resolving conflict
 ```
 
-### Cherry-Pick
+## Cherry-pick
+<!-- bite: 057108b5-4a15-43ad-bd57-44b3ee9ce912 -->
 
 Cherry-pick applies the changes from a specific commit onto your current branch. Useful for pulling a specific bug fix from one branch to another without merging everything.
 
@@ -175,6 +208,13 @@ git cherry-pick --edit a1b2c3d                # Edit message before committing
 git cherry-pick --abort                       # Abort on conflict
 git cherry-pick --continue                    # Continue after resolving conflict
 ```
+
+## Seeing a cherry-pick and a patch
+<!-- bite: faf88a1d-3a46-40d2-bb14-e0262de2ecd2 -->
+
+Copying one fix, and sending one commit as a file:
+
+![Two pairs of boxes, a fix commit on main cherry-picked as a new copy onto release/0.3 branched from v0.3.0, and the file 0001-feat-add-a-Sunday-menu.patch written by format-patch then applied by Ada with git am keeping the same author with Ada as committer.](images/git-cherrypick-patch.svg)
 
 ## Step 1: an urgent fix while you're mid-change
 <!-- bite: ffb3feb4-262f-4590-be69-b0dca258c374 -->
@@ -366,6 +406,7 @@ A worktree is a second working folder on the same repository, `cherry-pick` copi
 
 ## Related
 <!-- bite: 98143d97-dec3-473a-b61a-2218b333d0db -->
+
 - [[git/06-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
 - [[git/09-investigating-history|Investigating History]] — the diff options here extend `git diff`
 - [[git/02-configuration-and-setup|Configuration and Setup]] — `clone --recurse-submodules`

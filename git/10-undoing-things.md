@@ -4,7 +4,7 @@ id: c0ced81a-24af-418b-afc6-913900de0832
 
 # Undoing Things
 
-This is where most confusion happens. There are multiple ways to undo in Git, and choosing the wrong one can make things worse.
+**Undoing in Git means moving HEAD back to an earlier commit, restoring files from a commit, or adding a new commit that cancels an old one.**
 
 ## Before you start
 <!-- bite: f6df0631-9887-46f9-bb02-7e1eac0db77b -->
@@ -17,12 +17,37 @@ After this lesson you will be able to recover, in under a minute each, from:
 - a dropped stash and a rebase that lost a commit;
 - a force-push over someone else's work.
 
+## What undoing is
+<!-- bite: 9688d6e0-cdf9-4495-b993-5f675f18dc1a -->
+
+There are several ways to undo in Git, and they look alike until they differ in what happens to your staged changes and your files: one keeps them, one unstages them, and one deletes them for good. Most confusion comes from reaching for a command before deciding which of those outcomes you actually want.
+
+This lesson separates resetting, reverting and restoring by that outcome, then drills the recoveries — the reflog, `ORIG_HEAD` and a dropped stash — on a throwaway copy.
+
+## Think of it like this
+<!-- bite: e87fdef1-6470-4e5b-ba04-1594248c4ac0 -->
+
+Think of rewinding a tape to replay a scene. Soft is rewinding the counter but keeping the tape threaded ready to re-record, mixed is rewinding and ejecting so the tape sits loose, and hard is rewinding and recording blank over it.
+
+**Where the analogy stops working.** A rewound tape is gone; Git keeps reflog entries and unreachable commits for weeks, so even the hard version is often recoverable. The real danger is overwriting work somebody else already has.
+
 ## Where we stopped
 <!-- bite: 87fdc6fd-545d-4950-bb73-2d71b64fa903 -->
 
 `mama-put-menu` has a price checker and a shared copy. This lesson leaves it alone: you break a throwaway copy instead, so your real repository is never where you try a recovery for the first time.
 
-## The Undo Decision Tree
+## Terms used in undoing things
+<!-- bite: 6d66aa7a-31f2-4aaf-8ce6-9ea0e6767338 -->
+
+1. **Soft reset**: `git reset --soft` moves HEAD and the branch back, leaving the staging area and your files alone. The change stays staged.
+2. **Mixed reset**: `git reset --mixed`, the default, moves HEAD back and resets the staging area to match it, leaving your files unchanged. The change shows as unstaged.
+3. **Hard reset**: `git reset --hard` moves HEAD back and resets both the staging area and your files to match. Uncommitted changes are lost.
+4. **Revert**: Adding a new commit that undoes an earlier commit's changes. Nothing is rewritten, so it is the safe undo for shared history.
+5. **Reflog**: The reflog is also known as the **reference log**. It records every time HEAD or a branch ref moved, and it lives only on your machine.
+6. **Stash**: A saved set of uncommitted changes, kept by Git under `refs/stash` until you apply or drop it.
+7. **ORIG_HEAD**: A saved pointer to where HEAD was before a merge or rebase. It names the state to return to.
+
+## The undo decision tree
 <!-- bite: 0fb459e0-5d78-477e-adf3-a6d06143b5c4 -->
 
 ```text
@@ -53,7 +78,7 @@ What do you want to undo?
     └── git commit --amend
 ```
 
-## git reset — The Three Modes
+## git reset — the three modes
 <!-- bite: 73841b44-a954-4962-ac66-01a08e48db61 -->
 
 ```bash
@@ -84,7 +109,14 @@ git reset HEAD file.txt       # Unstage file (index reset to HEAD, working dir u
 git reset a1b2c3d file.txt    # Reset file in index to a specific commit
 ```
 
-## git revert — Safe Undo for Shared History
+## Seeing the three reset modes
+<!-- bite: 37695511-28a0-4f60-965e-27c14978dc9b -->
+
+One commit back, three different endings for its change:
+
+![Three boxes for resetting the same last commit, soft keeping the change staged, mixed leaving it unstaged in the folder, and hard throwing it away, all with HEAD moved back, plus the reflog remembering the tip from before the reset.](images/git-reset-modes.svg)
+
+## git revert — safe undo for shared history
 <!-- bite: fff6ad80-4249-48be-a59d-5d834fed79db -->
 
 `git revert` creates a new commit that undoes the changes of a previous commit. The old commit remains in history — nothing is rewritten. This is the **only safe way to undo commits that have been pushed to a shared branch**.
@@ -98,7 +130,7 @@ git revert --no-edit HEAD      # Don't open editor for message
 git revert -m 1 merge-commit   # Revert a merge commit (1 = keep first parent's changes)
 ```
 
-## Restoring Files
+## Restoring files
 <!-- bite: ffd72d6b-0891-4c25-b3cd-c5d402f256d8 -->
 
 ```bash
@@ -118,7 +150,7 @@ git restore deleted-file.txt                # If deletion is unstaged
 git restore --staged deleted-file.txt       # If deletion is staged
 ```
 
-## Recovering Lost Commits
+## Recovering lost commits
 <!-- bite: 3a61359e-dc9b-4682-9b01-3601fca14cf7 -->
 
 If you did `git reset --hard` and lost commits, or if you deleted a branch — the commits aren't gone immediately. Git keeps them in the reflog for 30 days (90 days for unreachable commits with `gc.reflogExpireUnreachable`).
@@ -127,10 +159,8 @@ See **The Reflog — Your Safety Net** below.
 
 ---
 
-## The Reflog — Your Safety Net
+## The reflog — your safety net
 <!-- bite: 7dd4ebcc-4cdc-48e8-8026-fb868c271f5e -->
-
-### What the Reflog Is
 
 The reflog (reference log) records every time HEAD or a branch ref moves — commits, checkouts, resets, rebases, merges. It's local only (not pushed to remotes) and is the single most important tool for recovering from mistakes.
 
@@ -147,7 +177,8 @@ git reflog expire              # Normally runs automatically; cleans old entries
 # d4e5f6g HEAD@{3}: reset: moving to HEAD~1
 ```
 
-### Recovering with Reflog
+## Recovering with reflog
+<!-- bite: 2acdc1e3-ae37-410b-9ced-306bfadb6d78 -->
 
 ```bash
 # Scenario: you did git reset --hard and lost commits
@@ -169,7 +200,8 @@ git reflog
 git reset --hard ORIG_HEAD     # Git saves the pre-merge position in ORIG_HEAD
 ```
 
-### Finding a Lost Commit's SHA
+## Finding a lost commit's SHA
+<!-- bite: 6988f477-3dae-49ff-b976-5ae4cacd8d1f -->
 
 ```bash
 git fsck --lost-found          # Find all unreachable objects
@@ -180,10 +212,15 @@ git cat-file -p sha            # See commit details
 
 ---
 
+## Seeing a reflog recovery
+<!-- bite: 23625015-1851-4466-881e-778a6c892e04 -->
+
+The Step 3 recovery, as a before and after:
+
+![A lost tip named by the reflog entry HEAD at 1 from before the reset, a reset hard HEAD~2 that makes the log show two fewer commits, and a reset hard back to that entry bringing the lost commits back.](images/git-reflog-recovery.svg)
+
 ## Stashing
 <!-- bite: c1454cef-3db8-4949-8939-ef95ba9b7b92 -->
-
-### Basic Stashing
 
 ```bash
 git stash                      # Stash tracked modifications and staged changes
@@ -206,7 +243,8 @@ git stash clear                # Delete all stashes
 git stash branch feature stash@{1}   # Create branch, apply stash, drop stash
 ```
 
-### Partial Stashing
+## Partial stashing
+<!-- bite: 4372f072-fc87-4868-9afc-36a468a50f15 -->
 
 ```bash
 git stash -p                   # Interactively stash specific hunks (like git add -p)
@@ -214,7 +252,8 @@ git stash push -- file.txt     # Stash only a specific file
 git stash push path/to/dir/    # Stash only a directory
 ```
 
-### When to Stash vs When to Commit
+## When to stash vs when to commit
+<!-- bite: 513446dd-c294-4997-bc99-88cb9b92aa2e -->
 
 ```text
 Use stash when:
@@ -303,7 +342,7 @@ git branch -D add-drinks      # Deleted branch add-drinks (was 1a2b3c4).
 git branch add-drinks 1a2b3c4
 ```
 
-If that line has scrolled away, `git reflog` still lists `checkout: moving from add-drinks` with the hash, as long as you'd switched to the branch at some point.
+If that line has scrolled away, `git reflog` still lists the commits you made on the branch, such as `commit: Add chapman` with its hash at the start of the line — use that hash instead.
 
 **Done when:** `git log --oneline main..add-drinks` shows "Add zobo" and "Add chapman".
 
@@ -361,7 +400,7 @@ printf 'Open 10am to 8pm.\n' >> menu.md && git commit -am "Add hours"
 git push --force              # Ada's "Add suya" is gone from the remote
 ```
 
-**Recover:** Ada still has her commit. In `../ada`: `git fetch`, `git rebase origin/main`, `git push`. Then in `you`: `git pull`.
+**Recover:** Ada still has her commit. In `../ada`: `git fetch`, `git rebase origin/main` — expect a conflict in `menu.md`, because both commits appended a different line at the end of the file. Keep both lines (your `Open 10am to 8pm.` and her `- Suya`), delete the conflict markers, then `git add menu.md`, `git rebase --continue` and `git push`. Then in `you`: `git pull`.
 
 **Prevent:** make another commit in `ada` and push it, commit in `you`, and try `git push --force-with-lease`. It should refuse with `stale info`, because the remote moved since you last fetched.
 
@@ -389,7 +428,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   `--soft`. It moves HEAD back and leaves both the index and your files alone, so everything is still staged. `--mixed` unstages the changes, and `--hard` throws them away.
+   `--soft`. It moves HEAD back and leaves both the staging area and your files alone, so everything is still staged. `--mixed` unstages the changes, and `--hard` throws them away.
 
    </details>
 
@@ -412,7 +451,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   The index, then the working directory. `--mixed` is the default mode of `git reset`.
+   The staging area, then the working directory. `--mixed` is the default mode of `git reset`.
 
    </details>
 
@@ -462,6 +501,7 @@ Almost nothing in Git is lost straight away: a commit with no branch still exist
 
 ## Related
 <!-- bite: 310dff3d-de2c-47d5-ba99-bc5b575fb2c2 -->
+
 - [[git/git-troubleshooting|Troubleshooting]] — the symptom-first version of this note
 - [[git/03-the-three-trees|The Three Trees]] — `reset --soft/--mixed/--hard` maps exactly onto them
 - [[git/01-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs

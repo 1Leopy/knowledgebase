@@ -4,7 +4,7 @@ id: 8cb6c959-1721-410f-b903-fab71084a958
 
 # Remotes and Collaboration
 
-A remote is a copy of your Git project kept somewhere else, usually on a site like GitHub, so other people can share it. You push your work up to it and pull other people's work down from it. It works a bit like a shared Google Drive folder, except every change is tracked and nothing is overwritten by accident.
+**A remote is a copy of your Git project kept somewhere else, usually on a site like GitHub, so other people can share it.**
 
 ## Before you start
 <!-- bite: aad2fa7f-2a6d-4530-8123-0b113ea42856 -->
@@ -17,12 +17,35 @@ After this lesson you will be able to:
 - fetch, look at what came in, then merge it;
 - deal with a rejected push when someone else pushed first.
 
+## What a remote is
+<!-- bite: 142d8e28-188c-40b4-82ea-d7d7020111c2 -->
+
+One laptop holding the only copy is a single point of failure: if it dies, the menu dies with it, and nobody else can work on it at all. What is kept elsewhere that you push your commits up to and pull other people's commits down from? That second copy is a remote, and `origin/main` is your laptop's memory of where its `main` was at the last fetch.
+
+## Think of it like this
+<!-- bite: 74c86a85-7681-4653-81d9-b43f10c51fe7 -->
+
+It works a bit like a shared Google Drive folder, except every change is tracked and nothing is overwritten by accident. Pushing puts your newest version up for everyone, and fetching brings theirs down for you to look at first.
+
+**Where the analogy stops working.** A shared folder holds one latest file; a remote holds the whole history, and two copies that both moved on have diverged until somebody combines them.
+
 ## Where we stopped
 <!-- bite: da45d078-fe03-45fb-a139-12c98970b17c -->
 
 `mama-put-menu` lives only on your laptop. If your laptop died, the menu would die with it, and nobody else can work on it.
 
-## Fetching and Pulling
+## Terms used in remotes
+<!-- bite: 64cfaf07-e8cf-414e-b548-9d80d806d18b -->
+
+1. **Remote**: A copy of your repository kept somewhere else. You push your work up to it and pull other people's work down from it.
+2. **Origin**: The conventional name for your main remote, usually your own copy. `origin/main` is your local memory of that remote branch at the last fetch.
+3. **Upstream**: In the fork workflow, the remote pointing at the original project. You fetch from it to stay up to date, and push to your fork instead.
+4. **Fetch**: Downloading remote changes without integrating them. Your files and branch do not change until you merge or rebase what arrived.
+5. **Pull**: Fetching, then integrating what arrived by merging or rebasing. It is `git fetch` plus a second step.
+6. **Fork**: A copy of someone else's project under your own account. Contributors without write access work in a fork and offer the work back.
+7. **Bare repository**: A repository holding only the contents of a `.git` folder, with no working files beside it. That is what a shared remote is.
+
+## Fetching and pulling
 <!-- bite: cd446072-c148-439d-bea2-20516119bafa -->
 
 ```bash
@@ -67,7 +90,7 @@ git push --force-with-lease    # Safer — fails if remote has commits you haven
 git push origin local-branch:remote-branch
 ```
 
-## Working with Forks
+## Working with forks
 <!-- bite: 8dbf0da9-bad6-41bc-8c54-78cba4abec3a -->
 
 ```bash
@@ -103,7 +126,7 @@ git branch -vv
 
 **Done when:** `git branch -vv` shows `[origin/main]` beside `main`.
 
-## Step 2: Ada's laptop
+## Step 2: ada's laptop
 <!-- bite: 73597bd0-90b3-48ef-b159-c45222802775 -->
 
 ```bash
@@ -158,6 +181,13 @@ git push
 Finally, in `ada-laptop`, run `git pull`.
 
 **Done when:** `git log -1 --format=%H` prints the same hash in both laptops.
+
+## Seeing a rejected push, then agreement
+<!-- bite: f54f0447-2f76-4de1-9297-58d742d58e3c -->
+
+Step 4, from both laptops moving at once to both agreeing:
+
+![Ada pushing first to the shared bare remote, your laptop holding an unpushed weekday-hours commit, your push rejected with fetch first, and a final box where fetching, rebasing and pushing leave both laptops at the same HEAD hash.](images/git-remote-divergence.svg)
 
 ## Your repo so far
 <!-- bite: 225deee8-5805-4bf4-a85e-ee4aec51b0b6 -->
@@ -243,6 +273,7 @@ A remote is another copy of the repository, and `origin/main` is your laptop's m
 
 ## Related
 <!-- bite: bbe1d025-52ab-4cce-9941-99339a3f1f24 -->
+
 - [[git/13-branching-strategies|Branching Strategies]] — the forking workflow in full
 - [[git/14-github-and-ci|GitHub as a Platform]] — the rules a remote enforces on push
 - [[git/04-branching|Branching]] — tracking branches

@@ -1,0 +1,42 @@
+<svg role="img" width="419pt" height="224pt"
+ viewBox="0.00 0.00 419.00 224.00" xmlns="http://www.w3.org/2000/svg">
+<title>The same swallow work finished two ways on two clones: merging keeps a merge commit and the fork, rebasing replays the commit onto main so the history is one straight line, same files either way.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206 400.91,-206 400.91,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M219.91,-188C219.91,-188 157.75,-188 157.75,-188 151.75,-188 145.75,-182 145.75,-176 145.75,-176 145.75,-164 145.75,-164 145.75,-158 151.75,-152 157.75,-152 157.75,-152 219.91,-152 219.91,-152 225.91,-152 231.91,-158 231.91,-164 231.91,-164 231.91,-176 231.91,-176 231.91,-182 225.91,-188 219.91,-188"/>
+<text xml:space="preserve" text-anchor="middle" x="188.83" y="-164.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">shared base</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M159.66,-112C159.66,-112 12,-112 12,-112 6,-112 0,-106 0,-100 0,-100 0,-88 0,-88 0,-82 6,-76 12,-76 12,-76 159.66,-76 159.66,-76 165.66,-76 171.66,-82 171.66,-88 171.66,-88 171.66,-100 171.66,-100 171.66,-106 165.66,-112 159.66,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="85.83" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">try&#45;merge</text>
+<text xml:space="preserve" text-anchor="middle" x="85.83" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">merge commit joins the lines</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M164.42,-151.46C150.44,-141.42 132.73,-128.7 117.67,-117.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="119.42,-115.69 111.29,-113.29 116.16,-120.24 119.42,-115.69"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M370.91,-112C370.91,-112 212.75,-112 212.75,-112 206.75,-112 200.75,-106 200.75,-100 200.75,-100 200.75,-88 200.75,-88 200.75,-82 206.75,-76 212.75,-76 212.75,-76 370.91,-76 370.91,-76 376.91,-76 382.91,-82 382.91,-88 382.91,-88 382.91,-100 382.91,-100 382.91,-106 376.91,-112 370.91,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="291.83" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">try&#45;rebase</text>
+<text xml:space="preserve" text-anchor="middle" x="291.83" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Add swallow replayed on main</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M213.24,-151.46C227.22,-141.42 244.93,-128.7 259.99,-117.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="261.5,-120.24 266.37,-113.29 258.24,-115.69 261.5,-120.24"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M276.53,-36C276.53,-36 101.12,-36 101.12,-36 95.12,-36 89.12,-30 89.12,-24 89.12,-24 89.12,-12 89.12,-12 89.12,-6 95.12,0 101.12,0 101.12,0 276.53,0 276.53,0 282.53,0 288.53,-6 288.53,-12 288.53,-12 288.53,-24 288.53,-24 288.53,-30 282.53,-36 276.53,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="188.83" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">same menu.md and README.md</text>
+<text xml:space="preserve" text-anchor="middle" x="188.83" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">different stories</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M110.24,-75.46C124.22,-65.42 141.93,-52.7 156.99,-41.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="158.5,-44.24 163.37,-37.29 155.24,-39.69 158.5,-44.24"/>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M267.42,-75.46C253.44,-65.42 235.73,-52.7 220.67,-41.87"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="222.42,-39.69 214.29,-37.29 219.16,-44.24 222.42,-39.69"/>
+</g>
+</g>
+</svg>

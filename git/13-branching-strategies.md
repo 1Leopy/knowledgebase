@@ -4,7 +4,7 @@ id: 18eef2a6-632f-4267-87c2-a647b46ea57c
 
 # Branching Strategies
 
-A branching strategy is the set of rules a team agrees on for how branches are made, named and merged. Without one, everyone works differently and the main version breaks often. It is like a school timetable: everyone knows where to be and when, so classes do not clash.
+**A branching strategy is the set of rules a team agrees on for how branches are made, named and merged.**
 
 ## Before you start
 <!-- bite: be19c5d1-8382-4773-8ca3-01ba28197bb2 -->
@@ -17,17 +17,39 @@ After this lesson you will be able to:
 - name, push, merge and delete a branch the way that strategy says;
 - say what the same release would look like under GitFlow.
 
+## What a branching strategy is
+<!-- bite: a82a4b61-a324-4fb9-8903-3b1240ebe61f -->
+
+Without agreed rules, some people commit straight to `main`, others branch for every keystroke, pull requests sit unreviewed for days, and nobody can say whether `main` is safe to serve at any given moment. A branching strategy is a social contract: everyone on the team knows the rules for how branches are made, named and merged without asking.
+
+## Think of it like this
+<!-- bite: 66ce4a7a-73bf-499c-b98a-41f5f124603a -->
+
+It is like a school timetable: everyone knows where to be and when, so classes do not clash. A new teacher reads the timetable instead of negotiating where to be every morning.
+
+**Where the analogy stops working.** A timetable only says who is where; a strategy also decides what may enter `main`, how it gets reviewed, and how a release is cut from it.
+
 ## Where we stopped
 <!-- bite: 59a36a5c-02bb-415f-84a6-99f3fb3084b3 -->
 
 `mama-put-menu` has a tidy `main`, tags `v0.1.0` and `v0.2.0`, and a shared copy that both you and Ada push to. There's no written rule for how changes reach `main`.
 
-## Why Strategy Matters
+## Terms used in branching strategies
+<!-- bite: 3d94f7ed-4915-4182-8b21-01931aabeb63 -->
+
+1. **Branching strategy**: The team's agreed rules for how branches are made, named and merged. It settles how work reaches the main version.
+2. **Deployable**: Safe to put in front of users right now. A deployable `main` means the menu it holds is the one you would serve.
+3. **GitHub Flow**: The strategy of one always-deployable `main`, with short feature branches opened as pull requests, checked, merged and deleted.
+4. **GitFlow**: The strategy for scheduled releases, with `main` for tagged releases, a `develop` branch for integration, and feature, release and hotfix branches off them.
+5. **Feature flag**: A switch in code that hides unfinished work from users. It lets incomplete features merge small and often without being seen.
+6. **Hotfix branch**: A short branch for an urgent fix to a released version, made from `main`, then merged back so the fix reaches the release and the next one.
+
+## Why strategy matters
 <!-- bite: bd77a61b-e930-4a6b-97bf-cff6d06bee62 -->
 
 Without an agreed branching strategy, teams develop inconsistent habits: some people work directly on main, others create branches for every keystroke, PRs sit unreviewed for days, and no one is sure if main is deployable at any given moment. A branching strategy is a social contract — everyone on the team knows the rules without asking.
 
-## GitHub Flow — Simple, Continuous Deployment
+## GitHub flow — simple, continuous deployment
 <!-- bite: 1cceca71-ce06-4b2c-9eb9-121613273cbb -->
 
 The most practical strategy for most teams. One rule: `main` is always deployable.
@@ -42,6 +64,9 @@ main ─────────────────────────
 ```
 
 **The workflow:**
+
+## GitHub flow — simple, continuous deployment: 1. always start from latest
+<!-- bite: cf13d706-1001-42fc-a75a-6d426acc0f68 -->
 
 ```bash
 # 1. Always start from latest main
@@ -70,6 +95,9 @@ git branch -d feature/user-auth
 git push origin --delete feature/user-auth
 ```
 
+## GitHub flow — simple, continuous deployment: merge strategies on github:
+<!-- bite: f132c724-4514-48c8-932b-6eb8ec9e08ea -->
+
 **Merge strategies on GitHub:**
 
 - **Squash and merge** — All feature commits collapse into one commit on main. Clean history. Good for most teams.
@@ -80,12 +108,15 @@ git push origin --delete feature/user-auth
 
 ---
 
-## GitFlow — Structured Release Management
+## GitFlow — structured release management
 <!-- bite: 710cf6e0-b1ec-4cc6-850d-07b2a018a634 -->
 
 For products with scheduled release cycles — mobile apps, versioned APIs, enterprise software shipped to customers.
 
 **Branch structure:**
+
+## GitFlow — structured release management: the text
+<!-- bite: 80974417-15f1-48e0-81fb-dd550989e70b -->
 
 ```text
 main ─────────────────────────────────────────────────────→ (tagged releases only)
@@ -107,7 +138,13 @@ main ─────────────────────────
                                               merge main+develop
 ```
 
+## GitFlow — structured release management: commands for each branch type:
+<!-- bite: 9585561a-dc13-4fd5-aef6-5d4e1ecbbb3c -->
+
 **Commands for each branch type:**
+
+## GitFlow — structured release management: feature branch
+<!-- bite: a75358ad-3660-423b-aa84-970d7e32aa21 -->
 
 ```bash
 # Feature branch
@@ -142,7 +179,13 @@ git checkout develop && git merge --no-ff hotfix/2.0.1
 git branch -d hotfix/2.0.1
 ```
 
+## GitFlow — structured release management: git-flow cli (automates all of
+<!-- bite: 004c34ab-5aab-497c-b2ec-2ff0a4f42352 -->
+
 **git-flow CLI (automates all of the above):**
+
+## GitFlow — structured release management: install
+<!-- bite: d7283ccb-fecf-4299-91ac-6dc8015861b1 -->
 
 ```bash
 # Install
@@ -165,11 +208,14 @@ git flow hotfix start 2.0.1
 git flow hotfix finish 2.0.1
 ```
 
+## GitFlow — structured release management: best for: mobile apps (app
+<!-- bite: 72020615-5d2f-4080-a55e-662d1f7048da -->
+
 **Best for:** Mobile apps (App Store review cycles), versioned SDKs/libraries, enterprise software, teams maintaining multiple live versions.
 
 ---
 
-## Trunk-Based Development — Maximum Velocity
+## Trunk-based development — maximum velocity
 <!-- bite: eee3b5fa-02e9-4743-b5f9-a25c2c7b9968 -->
 
 Developers commit directly to `main` or via branches that live less than one day. No long-running branches. Feature flags control what users see.
@@ -183,6 +229,9 @@ main ─────────────────────────
 ```
 
 **Key disciplines:**
+
+## Trunk-based development — maximum velocity: never let a branch live
+<!-- bite: 382905b2-d995-468a-9694-c5b239c85938 -->
 
 ```bash
 # Never let a branch live more than a day
@@ -207,6 +256,9 @@ if (featureFlags.isEnabled('new-checkout-v2', userId)) {
 return legacyCheckout();
 ```
 
+## Trunk-based development — maximum velocity: what makes trunk-based work:
+<!-- bite: b03bcf74-55af-4ca6-950e-6b23746fbb06 -->
+
 **What makes trunk-based work:**
 - CI runs in < 10 minutes — slow CI blocks everyone
 - High test coverage — need confidence that `main` always works
@@ -216,9 +268,12 @@ return legacyCheckout();
 
 **Best for:** Google-scale teams, companies with strong CI/CD infrastructure, teams that ship dozens of times per day. Hard to adopt without existing test coverage and feature flag infrastructure.
 
+## Trunk-based development — maximum velocity: --
+<!-- bite: 48ac6a87-7c6d-4dc0-8fcd-807ea0b3912d -->
+
 ---
 
-## Forking Workflow (Open Source)
+## Forking workflow (Open source)
 <!-- bite: db1f3ad4-2cb6-430f-9ce7-6060fe0cd801 -->
 
 Used when contributors don't have write access to the main repository.
@@ -230,6 +285,9 @@ Upstream (org/project)  ← PR from fork
                   │
                   └─ feature branch → PR → upstream
 ```
+
+## Forking workflow (Open source): 1. fork the repo on
+<!-- bite: bab81ccd-ad87-4785-bf7a-01745f2aa0c7 -->
 
 ```bash
 # 1. Fork the repo on GitHub
@@ -260,9 +318,12 @@ git push -u origin feature/my-contribution
 # Open PR: your fork → upstream repo
 ```
 
+## Forking workflow (Open source): --
+<!-- bite: 64cb07c4-247d-4cec-b890-ad5edf6161b1 -->
+
 ---
 
-## Choosing a Strategy
+## Choosing a strategy
 <!-- bite: faf3680b-bffe-40e8-b2a8-0257049c2ef9 -->
 
 ```text
@@ -286,7 +347,14 @@ The honest summary: GitHub Flow is the right default and the other three are ans
 
 ---
 
-## Branch Naming — Complete Convention
+## Seeing GitHub flow and GitFlow side by side
+<!-- bite: dd9639f4-2fd5-4a47-b4a8-81b518cd73b3 -->
+
+The two shapes from this lesson, one choice each:
+
+![Two boxes side by side, GitHub Flow with one always deployable main and short feature branches merged by pull request, and GitFlow with main holding tagged releases only plus develop, feature, release and hotfix lanes, both pointing at picking the lightest fit for how often you ship.](images/git-branching-strategies.svg)
+
+## Branch naming — complete convention
 <!-- bite: eb3ee900-658b-426d-b305-5475e2910a75 -->
 
 ```text
@@ -488,6 +556,7 @@ A branching strategy is a team's agreement about how work reaches `main`. Pick t
 
 ## Related
 <!-- bite: c283da08-6a5d-46a7-9ca6-54a9777a4b23 -->
+
 - [[git/07-merge-vs-rebase|Merge vs Rebase]] — the per-commit decision inside each strategy
 - [[git/14-github-and-ci|GitHub as a Platform]] — branch protection is how a strategy gets enforced
 - [[devops/05-ci-cd/01-ci-cd-concepts|CI/CD Concepts]] — trunk-based development assumes a fast, trustworthy pipeline

@@ -1,0 +1,30 @@
+<svg role="img" width="503pt" height="148pt"
+ viewBox="0.00 0.00 503.00 148.00" xmlns="http://www.w3.org/2000/svg">
+<title>Hooks guard the commit moment: pre-commit runs the price check and blocks a bad price, commit-msg rejects a message with no type, and SSH signing then marks the commit Good signature.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130 484.53,-130 484.53,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M203.91,-112C203.91,-112 12,-112 12,-112 6,-112 0,-106 0,-100 0,-100 0,-88 0,-88 0,-82 6,-76 12,-76 12,-76 203.91,-76 203.91,-76 209.91,-76 215.91,-82 215.91,-88 215.91,-88 215.91,-100 215.91,-100 215.91,-106 209.91,-112 203.91,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="107.95" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">commit a bad price</text>
+<text xml:space="preserve" text-anchor="middle" x="107.95" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">pre&#45;commit exits non&#45;zero, no commit</text>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M354.91,-36C354.91,-36 109,-36 109,-36 103,-36 97,-30 97,-24 97,-24 97,-12 97,-12 97,-6 103,0 109,0 109,0 354.91,0 354.91,0 360.91,0 366.91,-6 366.91,-12 366.91,-12 366.91,-24 366.91,-24 366.91,-30 360.91,-36 354.91,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="231.95" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">typed message and good prices</text>
+<text xml:space="preserve" text-anchor="middle" x="231.95" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">commit made and SSH&#45;signed, Good signature</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M137.34,-75.46C154.48,-65.23 176.27,-52.23 194.62,-41.28"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="196.05,-43.69 201.48,-37.19 193.18,-38.88 196.05,-43.69"/>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M454.53,-112C454.53,-112 257.38,-112 257.38,-112 251.38,-112 245.38,-106 245.38,-100 245.38,-100 245.38,-88 245.38,-88 245.38,-82 251.38,-76 257.38,-76 257.38,-76 454.53,-76 454.53,-76 460.53,-76 466.53,-82 466.53,-88 466.53,-88 466.53,-100 466.53,-100 466.53,-106 460.53,-112 454.53,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="355.95" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">commit message stuff</text>
+<text xml:space="preserve" text-anchor="middle" x="355.95" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">commit&#45;msg exits non&#45;zero, no commit</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M326.57,-75.46C309.43,-65.23 287.64,-52.23 269.29,-41.28"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="270.73,-38.88 262.43,-37.19 267.86,-43.69 270.73,-38.88"/>
+</g>
+</g>
+</svg>

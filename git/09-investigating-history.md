@@ -4,7 +4,7 @@ id: 350327ef-e32d-4446-9980-820c4207b70f
 
 # Investigating History
 
-Investigating history is using Git's saved record to find out what changed, when, who changed it and why. Git can show you the full list of commits, the exact lines each one changed, and even help you find which commit brought in a bug. It is like checking your bank statement line by line to see where the money went.
+**Investigating history is using Git's saved record to find out what changed, when, who changed it and why.**
 
 ## Before you start
 <!-- bite: b91ba163-fd3d-46a9-a852-76f19c918f90 -->
@@ -17,10 +17,31 @@ After this lesson you will be able to:
 - find who changed a line, when and why;
 - find the commit that broke something with `git bisect`, by hand and automatically.
 
+## What investigating history is
+<!-- bite: bcfbf930-7ceb-4b6b-95c6-da44f322f846 -->
+
+With commits from you and Ada in one history, memory stops being enough: who added suya, which commit set the jollof price, and which change quietly broke a price are all questions the saved record can answer. What if a wrong price last month could be traced to the single commit that wrote it, without reading forty commits by hand? Asking the record those questions is investigating history.
+
+## Think of it like this
+<!-- bite: bef351ed-6344-428c-bba5-cc71bea53745 -->
+
+Think of checking your bank statement line by line to see where the money went. Each entry has a date, an amount and a name attached, and puzzling entries can be chased back to the transaction that caused them.
+
+**Where the analogy stops working.** A statement only lists; Git can also show the exact lines a commit changed, name who last touched each line now, and halve a hundred commits to find the first bad one.
+
 ## Where we stopped
 <!-- bite: 604053f2-1d76-43c3-9152-245ce499856f -->
 
 The menu has commits from you and Ada, two merge commits, and a shared copy in `remote/`. Nobody has checked the prices automatically yet.
+
+## Terms used in investigating history
+<!-- bite: 9088d889-1a1a-4910-be60-3fb5f307e192 -->
+
+1. **Commit range**: Two commits joined by dots, such as `main..feature`. It means the commits reachable from the second that are not reachable from the first.
+2. **Pickaxe**: The `git log -S` search, named for digging. It lists the commits whose changes added or removed one exact string.
+3. **Blame**: The report from `git blame` naming, for each line of a file, the commit that last changed it, with its author and date.
+4. **Bisect**: Searching history by halving. You mark commits good or bad, and Git checks out the midpoint each time until one commit is left.
+5. **First bad commit**: The oldest commit where the bug is present, the one `git bisect` ends by naming. Everything before it is good.
 
 ## git log
 <!-- bite: 44bcd223-4403-4d93-bcc1-ea43797c280d -->
@@ -48,6 +69,9 @@ git log --format="%H %an %s"   # Custom format
 git log --no-merges            # Exclude merge commits
 git log --merges               # Show only merge commits
 ```
+
+## git log: custom format specifiers:
+<!-- bite: c9d9c166-1065-4b74-bc5d-389ba34ef0f9 -->
 
 **Custom format specifiers:**
 
@@ -126,10 +150,13 @@ git shortlog -sn main..feature # Commits in feature not in main
 
 ---
 
-## Git Bisect — Finding Bugs with Binary Search
+## Git bisect — finding bugs with binary search
 <!-- bite: 5cf07e87-2c1e-4d29-9c05-5a80fffa4163 -->
 
 `git bisect` performs a binary search through commit history to find the commit that introduced a bug. Instead of manually checking commits, you tell Git "good" or "bad" and it narrows down to the culprit in O(log n) steps.
+
+## Git bisect — finding bugs with binary search: git checks out the midpoint
+<!-- bite: 95eec6f5-a393-42ce-a7b5-15b8a69346f0 -->
 
 ```bash
 git bisect start                       # Start bisect session
@@ -151,7 +178,8 @@ git bisect good HEAD~50                # 50 commits ago it was working
 # Git will need ~6 steps (log2(50)) to find the bad commit
 ```
 
-### Automated Bisect
+## Automated bisect
+<!-- bite: 3267c867-b4cc-4ed4-bdd6-05a57f8e5043 -->
 
 ```bash
 # If you have a test script that exits 0 (pass) or non-zero (fail):
@@ -163,6 +191,13 @@ git bisect run ./test.sh               # Automatically bisects using the script
 # The script receives each commit as the working directory
 # and should exit 0 if good, 1 if bad, 125 if the commit can't be tested
 ```
+
+## Seeing bisect halve the commits
+<!-- bite: 2a489f7f-7449-4d4b-9c26-ea7d29283dd9 -->
+
+The search from Step 4, range by range:
+
+![A chain of shrinking ranges starting from 30 commits with day 1 good as opening-day, day 19 the first bad commit and day 30 bad at HEAD, halving through about 15, then 7, then 3 commits until the Update zobo price commit is named first bad.](images/git-bisect.svg)
 
 ## Step 1: a script that checks the prices
 <!-- bite: 4aa476e9-07a6-4b66-8da4-fcf1f7f69aac -->
@@ -346,6 +381,7 @@ History answers questions: `log` with `-S` or a path finds when, `blame` finds w
 
 ## Related
 <!-- bite: a06523a0-fcc1-45ad-bc79-fd461814e793 -->
+
 - [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — good messages are what make `log` searchable at all
 - [[git/git-troubleshooting|Troubleshooting]] — when investigation turns into recovery
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — `grep` and pipes, which most of these commands feed into

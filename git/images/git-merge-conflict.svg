@@ -1,0 +1,39 @@
+<svg role="img" width="388pt" height="148pt"
+ viewBox="0.00 0.00 388.00 148.00" xmlns="http://www.w3.org/2000/svg">
+<title>A zdiff3 conflict shows all three versions of the jollof line: main at 1600, the shared base at 1500, and price-rise at 1800, and the resolution the lesson chooses is 1700.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130 370.16,-130 370.16,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M86.16,-112C86.16,-112 12,-112 12,-112 6,-112 0,-106 0,-100 0,-100 0,-88 0,-88 0,-82 6,-76 12,-76 12,-76 86.16,-76 86.16,-76 92.16,-76 98.16,-82 98.16,-88 98.16,-88 98.16,-100 98.16,-100 98.16,-106 92.16,-112 86.16,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="49.08" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">HEAD &#160;main</text>
+<text xml:space="preserve" text-anchor="middle" x="49.08" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">jollof rice,1600</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M276.91,-36C276.91,-36 75.25,-36 75.25,-36 69.25,-36 63.25,-30 63.25,-24 63.25,-24 63.25,-12 63.25,-12 63.25,-6 69.25,0 75.25,0 75.25,0 276.91,0 276.91,0 282.91,0 288.91,-6 288.91,-12 288.91,-12 288.91,-24 288.91,-24 288.91,-30 282.91,-36 276.91,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">you decide: 1700</text>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">replace all seven lines, git add, commit</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M79.18,-75.46C96.81,-65.19 119.25,-52.11 138.1,-41.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="139.39,-43.62 144.89,-37.17 136.57,-38.78 139.39,-43.62"/>
+</g>
+<g id="node2" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M213.16,-112C213.16,-112 139,-112 139,-112 133,-112 127,-106 127,-100 127,-100 127,-88 127,-88 127,-82 133,-76 139,-76 139,-76 213.16,-76 213.16,-76 219.16,-76 225.16,-82 225.16,-88 225.16,-88 225.16,-100 225.16,-100 225.16,-106 219.16,-112 213.16,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">merge base</text>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">jollof rice,1500</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M176.08,-75.46C176.08,-66.62 176.08,-55.69 176.08,-45.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="178.88,-45.92 176.08,-37.92 173.28,-45.92 178.88,-45.92"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M340.16,-112C340.16,-112 266,-112 266,-112 260,-112 254,-106 254,-100 254,-100 254,-88 254,-88 254,-82 260,-76 266,-76 266,-76 340.16,-76 340.16,-76 346.16,-76 352.16,-82 352.16,-88 352.16,-88 352.16,-100 352.16,-100 352.16,-106 346.16,-112 340.16,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="303.08" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">price&#45;rise</text>
+<text xml:space="preserve" text-anchor="middle" x="303.08" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">jollof rice,1800</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M272.98,-75.46C255.35,-65.19 232.91,-52.11 214.06,-41.13"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="215.59,-38.78 207.27,-37.17 212.77,-43.62 215.59,-38.78"/>
+</g>
+</g>
+</svg>

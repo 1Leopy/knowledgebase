@@ -1,0 +1,35 @@
+<svg role="img" width="478pt" height="148pt"
+ viewBox="0.00 0.00 478.00 148.00" xmlns="http://www.w3.org/2000/svg">
+<title>Cherry-pick copies one fix commit onto the old release branch as a new commit, and format-patch plus git am sends a commit as a file that keeps its author.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 130)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-130 460.03,-130 460.03,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M151.78,-112C151.78,-112 56.62,-112 56.62,-112 50.62,-112 44.62,-106 44.62,-100 44.62,-100 44.62,-88 44.62,-88 44.62,-82 50.62,-76 56.62,-76 56.62,-76 151.78,-76 151.78,-76 157.78,-76 163.78,-82 163.78,-88 163.78,-88 163.78,-100 163.78,-100 163.78,-106 157.78,-112 151.78,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="104.2" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">fix commit on main</text>
+<text xml:space="preserve" text-anchor="middle" x="104.2" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">beans is 900</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M196.41,-36C196.41,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 196.41,0 196.41,0 202.41,0 208.41,-6 208.41,-12 208.41,-12 208.41,-24 208.41,-24 208.41,-30 202.41,-36 196.41,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="104.2" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">release/0.3 from v0.3.0</text>
+<text xml:space="preserve" text-anchor="middle" x="104.2" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">cherry&#45;pick makes a new copy here</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M104.2,-75.46C104.2,-66.62 104.2,-55.69 104.2,-45.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="107.01,-45.92 104.21,-37.92 101.41,-45.92 107.01,-45.92"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M430.03,-112C430.03,-112 228.38,-112 228.38,-112 222.38,-112 216.38,-106 216.38,-100 216.38,-100 216.38,-88 216.38,-88 216.38,-82 222.38,-76 228.38,-76 228.38,-76 430.03,-76 430.03,-76 436.03,-76 442.03,-82 442.03,-88 442.03,-88 442.03,-100 442.03,-100 442.03,-106 436.03,-112 430.03,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="329.2" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">0001&#45;feat&#45;add&#45;a&#45;Sunday&#45;menu.patch</text>
+<text xml:space="preserve" text-anchor="middle" x="329.2" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">format&#45;patch writes the commit as a file</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M409.41,-36C409.41,-36 249,-36 249,-36 243,-36 237,-30 237,-24 237,-24 237,-12 237,-12 237,-6 243,0 249,0 249,0 409.41,0 409.41,0 415.41,0 421.41,-6 421.41,-12 421.41,-12 421.41,-24 421.41,-24 421.41,-30 415.41,-36 409.41,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="329.2" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Ada git am</text>
+<text xml:space="preserve" text-anchor="middle" x="329.2" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">same author, Ada as committer</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M329.2,-75.46C329.2,-66.62 329.2,-55.69 329.2,-45.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="332.01,-45.92 329.21,-37.92 326.41,-45.92 332.01,-45.92"/>
+</g>
+</g>
+</svg>

@@ -4,7 +4,7 @@ id: 9867fd3d-5a0a-4c6f-9979-86f4f988489b
 
 # Tags and Versioning
 
-A tag is a permanent name you stick on one commit, such as v1.2.0, to mark a release. Versioning is the system for choosing those numbers so people know how big a change is. When your phone says an app updated from 4.1 to 5.0, that version number came from a system like this.
+**A tag is a permanent name you stick on one commit, such as v1.2.0, to mark a release.**
 
 ## Before you start
 <!-- bite: b6f26052-f4db-4f1c-a8b2-c9d543cfc17e -->
@@ -17,17 +17,42 @@ After this lesson you will be able to:
 - read `git describe`;
 - push tags, and write a changelog between two of them.
 
+## What a tag is
+<!-- bite: 454df51d-d502-4f24-a446-43d4fabe18ec -->
+
+A history with no marks is hard to release from: which commit was the menu Mama Put actually served last month? A tag sticks a permanent name on one commit for exactly that moment. Versioning is the system for choosing those numbers, so a jump from 1.1.0 to 2.0.0 tells users a breaking change is inside before they upgrade.
+
+## Think of it like this
+<!-- bite: d6e265a3-b927-4443-aeb5-5948db3ba1ed -->
+
+When your phone says an app updated from 4.1 to 5.0, that version number came from a system like this: a name stuck on one release, with the size of the change readable from the number itself.
+
+**Where the analogy stops working.** An app-store version is just a label in a shop listing; a Git tag is stored in the repository, and an annotated tag also records who tagged it, when and why.
+
 ## Where we stopped
 <!-- bite: 644263be-caf2-48a5-8074-2beb9d35e588 -->
 
 `mama-put-menu` has the full menu, a price checker and a shared copy. Nothing in its history is marked as a release.
 
-## Lightweight vs Annotated Tags
+## Terms used in tags and versioning
+<!-- bite: e987fd7c-d7d4-4ee1-8d70-dd4aa8cbef97 -->
+
+1. **Lightweight tag**: Just a named pointer to a commit, like a branch that does not move. It carries no message, date or tagger.
+2. **Annotated tag**: A full Git object of its own, with tagger name, email, date and message, and optionally a signature. Use annotated tags for releases.
+3. **Semantic versioning**: Semantic versioning is also known as **SemVer**. It is a numbering contract in three numbers, major, minor and patch, promising what kind of change a release contains.
+4. **Major, minor and patch**: The three SemVer numbers. Major means a breaking change, minor means a backwards-compatible feature, and patch means a backwards-compatible fix.
+5. **Pre-release**: A version before the release itself, such as 2.0.0-alpha.1 or 2.0.0-rc.1. It always counts lower than the release with the same numbers.
+6. **Changelog**: A file listing what changed in each release, newest first. It is written from the commits between two tags.
+
+## Lightweight vs annotated tags
 <!-- bite: e963fdbd-d13b-4bc0-8274-efc7755d1776 -->
 
 **Lightweight tag** — just a named pointer to a commit. Like a branch that doesn't move. No metadata.
 
 **Annotated tag** — a full Git object with tagger name, email, date, message, and optionally a GPG signature. Use for releases.
+
+## Lightweight vs annotated tags: lightweight
+<!-- bite: 1ca4b055-8ea7-4d49-991d-882958c7738c -->
 
 ```bash
 # Lightweight
@@ -63,7 +88,14 @@ git checkout v1.0.0
 git checkout -b hotfix/1.0.1 v1.0.0   # Create branch from tag
 ```
 
-## Semantic Versioning with Tags
+## Seeing annotated and lightweight tags
+<!-- bite: 28d88313-69c8-42ab-81c6-5dcf923ae46b -->
+
+Two kinds of name for the same commit:
+
+![A timeline where the annotated tag v0.1.0 is its own object pointing at the first menu commit, one later commit is described by git describe as v0.1.0 then 1 commit then its hash, and the annotated v0.2.0 tag marks that newer commit as the minor release.](images/git-tags.svg)
+
+## Semantic versioning with tags
 <!-- bite: 846a446f-f91d-447c-9f82-4b9f63b270b2 -->
 
 ```bash
@@ -82,7 +114,7 @@ git tag -a v2.0.0-rc.1 -m "Release Candidate 1"
 
 ---
 
-## The SemVer Contract
+## The SemVer contract
 <!-- bite: 853e2bdd-69fc-4daf-bfb4-ef305e95810f -->
 
 SemVer (`MAJOR.MINOR.PATCH`) is a communication tool — it tells users of your software what kind of change to expect:
@@ -99,7 +131,7 @@ v2.0.0-alpha.1   → v2.0.0-alpha.2   → v2.0.0-beta.1   → v2.0.0-rc.1   → 
 
 The contract: if you depend on `^1.2.3` (npm) or `~>1.2` (bundler), you expect `1.2.4` and `1.3.0` to be safe updates. When the major version bumps, you read the changelog before upgrading.
 
-## Tagging Releases with Git
+## Tagging releases with Git
 <!-- bite: c5a4907a-6b92-4a0f-8cf9-aa176edae3ba -->
 
 ```bash
@@ -136,7 +168,7 @@ git checkout v1.2.3
 git checkout -b hotfix/v1.2.4 v1.2.3   # branch from a tag
 ```
 
-## Automating Versions from Conventional Commits
+## Automating versions from conventional commits
 <!-- bite: 599e548a-2331-4fa8-93f1-23ae203ac41e -->
 
 When all commits follow Conventional Commits format, tools can automatically determine the next version:
@@ -152,6 +184,9 @@ chore: update deps                 → no version change
 
 **Tools:**
 
+## Automating versions from conventional commits: standard-version (standalone)
+<!-- bite: 7d745af9-d3ae-4253-bb43-8e09c66d6e23 -->
+
 ```bash
 # standard-version (standalone)
 npx standard-version           # auto-bump version, generate CHANGELOG, create tag
@@ -165,6 +200,9 @@ npx standard-version --release-as minor   # force a specific bump type
 
 **`package.json` with standard-version:**
 
+## Automating versions from conventional commits: the file
+<!-- bite: 33c14f18-c97d-47c6-be61-03d836e98964 -->
+
 ```json
 {
   "scripts": {
@@ -176,7 +214,7 @@ npx standard-version --release-as minor   # force a specific bump type
 }
 ```
 
-## CHANGELOG Generation
+## CHANGELOG generation
 <!-- bite: a6c2a777-7557-46f3-ab3a-5842e5f2afbb -->
 
 ```bash
@@ -194,7 +232,7 @@ npx standard-version --release-as minor   # force a specific bump type
 # - **api:** response format for /users changed
 ```
 
-## Version Badges and Release Notes
+## Version badges and release notes
 <!-- bite: 2975ca33-d939-4683-afa9-a61c80ff7551 -->
 
 When you push an annotated tag, create a GitHub Release to add notes and attach binary assets:
@@ -320,7 +358,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   2.4.4. A backwards-compatible bug fix bumps PATCH.
+   2.4.4. A backwards-compatible bug fix bumps patch.
 
    </details>
 
@@ -329,7 +367,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   2.5.0. A backwards-compatible feature bumps MINOR and resets PATCH to 0.
+   2.5.0. A backwards-compatible feature bumps minor and resets patch to 0.
 
    </details>
 
@@ -338,7 +376,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   2.0.0. The `!` marks a breaking change, which bumps MAJOR and resets MINOR and PATCH. The fix alone would give 1.7.3, but the largest bump wins. `docs` changes no version.
+   2.0.0. The `!` marks a breaking change, which bumps major and resets minor and patch. The fix alone would give 1.7.3, but the largest bump wins. `docs` changes no version.
 
    </details>
 
@@ -379,6 +417,7 @@ A tag is a permanent name for one commit; an annotated tag also records who made
 
 ## Related
 <!-- bite: ad5a9d1d-44e3-47fb-ae90-63679bcf7bfd -->
+
 - [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — the commit types that drive an automated version bump
 - [[git/14-github-and-ci|Git in CI]] — tagging and releasing from a pipeline
 - [[git/15-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context

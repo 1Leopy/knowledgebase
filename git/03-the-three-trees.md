@@ -4,7 +4,7 @@ id: 615f55c0-1fb4-4ee7-96c5-9dccb734209f
 
 # The Three Trees — Working Directory, Index, HEAD
 
-This is the most important conceptual model for understanding Git commands.
+**The three trees are the three places Git keeps a file's versions at once: your folder, the staging area, and the last commit.**
 
 ## Before you start
 <!-- bite: ae001931-2f11-4734-9c94-5537204c2175 -->
@@ -17,17 +17,41 @@ After this lesson you will be able to:
 - commit only what's staged, and only part of a file;
 - unstage a change, and throw a change away.
 
+## What the three trees are
+<!-- bite: f7ac31c3-3ad2-483f-bb15-241fef76ef69 -->
+
+You have run `git add` and `git commit` since lesson 01 without looking between them, but a file can hold three different versions at once — the one in your folder, the one staged for the next commit, and the one in the last commit. Most Git commands are just choosing which two of those three to compare or move.
+
+Those three places are the working directory, the index and HEAD. Learning to say which version sits where makes `git diff`, `git status` and `git reset` predictable instead of mysterious, which is why this is the most important model for understanding Git commands.
+
+## Think of it like this
+<!-- bite: 17fb8ef6-f578-4de1-a2f4-2409c7046177 -->
+
+Think of a market stall at the end of the day. The crates in front of you are what you can still change by hand. The packed box by the door for tomorrow morning is staged and ready to hand over. The receipt book is the last sale already recorded.
+
+**Where the analogy stops working.** A real box moves once; here all three copies can exist and differ at the same time for the same file, and commands compare them without moving anything.
+
 ## Where we stopped
 <!-- bite: b5c50d4b-fdf8-4923-9794-f760977af4c5 -->
 
 `mama-put-menu` has two commits ("Add the menu", "Add README and .gitignore") and a clean working tree.
 
-## The Three Areas
+## Terms used in the three trees
+<!-- bite: f9720912-8bbe-41d6-abfe-65f051e22cd9 -->
+
+1. **Working directory**: This is also known as the **working tree**. It is the actual files in your folder that you see in your editor.
+2. **Index**: This is also known as the **staging area**. It holds a proposed snapshot of your next commit, in the binary file at `.git/index`.
+3. **HEAD**: A pointer to the last commit on your current branch. It represents the current snapshot of the repository.
+4. **Tracked and untracked**: A tracked file is one Git knows about. An untracked file is a new file Git does not know about yet.
+5. **Staged and unstaged**: A staged change is in the staging area, ready for the next commit. An unstaged change is in your folder but not yet staged.
+6. **Hunk**: One piece of a diff, shown at a time by `git add -p`. You can stage, skip or split a hunk on its own.
+
+## The three areas
 <!-- bite: e669044f-8f34-4588-b1d4-ec00553bac13 -->
 
 **Working Directory** — The actual files on your disk. What you see in your editor. Untracked changes live here.
 
-**Index (Staging Area)** — A proposed snapshot of your next commit. When you `git add`, you're moving changes from the working directory into the index. The index is a binary file at `.git/index`.
+**Index (Staging Area)** — A proposed snapshot of your next commit. When you `git add`, you're moving changes from the working directory into the staging area. The staging area is a binary file at `.git/index`.
 
 **HEAD** — A pointer to the last commit on your current branch. Represents the current snapshot of the repository.
 
@@ -39,7 +63,7 @@ git diff --staged      = Index vs HEAD
 git diff HEAD          = Working Directory vs HEAD
 ```
 
-## File States
+## File states
 <!-- bite: 708bba4d-497f-4b4f-a5a5-140764d4bc20 -->
 
 ```bash
@@ -64,10 +88,15 @@ git status -s          # Short status
 
 ---
 
-## Staging and Committing
-<!-- bite: d89b8c24-7b21-4fde-a72b-48bdb1e877c5 -->
+## Seeing the three trees with two files
+<!-- bite: f5b91c31-d2e1-4414-b911-0688ffe6ef9e -->
 
-### Staging
+Two files, each changed in a different tree only:
+
+![Three boxes left to right for working directory, staging area and HEAD, with menu.md changed only in the folder, prices.csv staged only in the staging area, and neither change in HEAD yet, so one diff shows menu.md and the staged diff shows prices.csv.](images/git-three-trees.svg)
+
+## Staging and committing
+<!-- bite: d89b8c24-7b21-4fde-a72b-48bdb1e877c5 -->
 
 ```bash
 git add file.txt               # Stage specific file
@@ -92,7 +121,8 @@ git restore --staged file.txt  # Unstage a file (keep working directory changes)
 git restore file.txt           # Discard working directory changes (dangerous — unrecoverable)
 ```
 
-### Committing
+## Committing
+<!-- bite: 2422b5c3-6146-42ed-b8c0-a5ac42db4b11 -->
 
 ```bash
 git commit                     # Open editor to write commit message
@@ -114,7 +144,8 @@ Implements JWT-based authentication with:
 Closes #42"
 ```
 
-### .gitignore
+## .gitignore
+<!-- bite: 2eb93a7f-c5a0-4d5b-b10f-5d692d179356 -->
 
 ```bash
 # Patterns
@@ -183,7 +214,7 @@ Open `menu.md` and make two changes: change `- Plantain` to `- Plantain (dodo)`,
 git add -p menu.md
 ```
 
-Git shows the changes one piece (a **hunk**) at a time and asks `Stage this hunk [y,n,q,a,d,s,e,?]?`. If both changes come as one hunk, press `s` to split it. Answer `y` for the dodo line and `n` for beans.
+Git shows the changes one piece (a **hunk**) at a time and asks whether to stage this hunk. If both changes come as one hunk, press `s` to split it. Answer `y` for the dodo line and `n` for beans.
 
 ```bash
 git commit -m "Call plantain dodo"
@@ -229,11 +260,11 @@ Six commits on `main`, the last two made from one editing session.
 Try each one before you open the answer.
 
 1. <!-- q: gap id="9477f3d3" answers="working directory|working tree;index|staging area" -->
-   `git add` moves changes from the ___ into the ___, and `git commit` turns the index into a new commit at HEAD.
+   `git add` moves changes from the ___ into the ___, and `git commit` turns the staging area into a new commit at HEAD.
 
    <details><summary>Answer</summary>
 
-   From the working directory into the index (the staging area). The index is your proposed next snapshot.
+   From the working directory into the staging area. The staging area is your proposed next snapshot.
 
    </details>
 
@@ -247,7 +278,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   `git diff --staged` compares the index with HEAD. Plain `git diff` shows working directory against index, which here is the newer, unstaged edit. `git diff HEAD` shows both together.
+   `git diff --staged` compares the staging area with HEAD. Plain `git diff` shows working directory against index, which here is the newer, unstaged edit. `git diff HEAD` shows both together.
 
    </details>
 
@@ -261,7 +292,7 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Modified and partially staged. The first column is the index, the second the working directory. `M ` would be fully staged, ` M` not staged at all.
+   Modified and partially staged. The first column is the staging area, the second the working directory. `M ` would be fully staged, ` M` not staged at all.
 
    </details>
 
@@ -311,7 +342,8 @@ A file can be in three places at once: your folder, the staging area and the las
 
 ## Related
 <!-- bite: 78255e00-f2ae-4064-a094-8078eed9c7fb -->
-- [[git/01-how-git-works|How Git Actually Works]] — what the index is a binary file *of*
+
+- [[git/01-how-git-works|How Git Actually Works]] — what the staging area is a binary file *of*
 - [[git/10-undoing-things|Undoing Things]] — `reset` is defined entirely in terms of these three trees
 - [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — what to put in the message you just learned to write
 - [[git/index|Git course map]]

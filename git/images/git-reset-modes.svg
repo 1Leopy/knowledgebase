@@ -1,0 +1,41 @@
+<svg role="img" width="645pt" height="160pt"
+ viewBox="0.00 0.00 645.00 160.00" xmlns="http://www.w3.org/2000/svg">
+<title>Resetting one commit three ways: soft keeps the change staged, mixed unstages it in your folder, and hard throws it away, while HEAD moves back in all three.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 142.33)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-142.33 627.03,-142.33 627.03,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M176.91,-118.16C176.91,-118.16 12,-118.16 12,-118.16 6,-118.16 0,-112.16 0,-106.16 0,-106.16 0,-94.16 0,-94.16 0,-88.16 6,-82.16 12,-82.16 12,-82.16 176.91,-82.16 176.91,-82.16 182.91,-82.16 188.91,-88.16 188.91,-94.16 188.91,-94.16 188.91,-106.16 188.91,-106.16 188.91,-112.16 182.91,-118.16 176.91,-118.16"/>
+<text xml:space="preserve" text-anchor="middle" x="94.45" y="-101.51" font-family="Helvetica,Arial,sans-serif" font-size="12.00">reset soft HEAD~1</text>
+<text xml:space="preserve" text-anchor="middle" x="94.45" y="-88.76" font-family="Helvetica,Arial,sans-serif" font-size="12.00">HEAD back, change still staged</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M404.66,-36C404.66,-36 190.25,-36 190.25,-36 184.25,-36 178.25,-30 178.25,-24 178.25,-24 178.25,-12 178.25,-12 178.25,-6 184.25,0 190.25,0 190.25,0 404.66,0 404.66,0 410.66,0 416.66,-6 416.66,-12 416.66,-12 416.66,-24 416.66,-24 416.66,-30 410.66,-36 404.66,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="297.45" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">reflog remembers ab66d01</text>
+<text xml:space="preserve" text-anchor="middle" x="297.45" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">HEAD at before 1 names the pre&#45;reset tip</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M139,-81.57C170.07,-69.3 211.67,-52.88 244.45,-39.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="245.19,-42.65 251.6,-37.11 243.13,-37.44 245.19,-42.65"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M364.53,-124.33C364.53,-124.33 230.38,-124.33 230.38,-124.33 224.38,-124.33 218.38,-118.33 218.38,-112.33 218.38,-112.33 218.38,-88 218.38,-88 218.38,-82 224.38,-76 230.38,-76 230.38,-76 364.53,-76 364.53,-76 370.53,-76 376.53,-82 376.53,-88 376.53,-88 376.53,-112.33 376.53,-112.33 376.53,-118.33 370.53,-124.33 364.53,-124.33"/>
+<text xml:space="preserve" text-anchor="middle" x="297.45" y="-107.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">reset mixed HEAD~1</text>
+<text xml:space="preserve" text-anchor="middle" x="297.45" y="-95.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">HEAD back, index reset</text>
+<text xml:space="preserve" text-anchor="middle" x="297.45" y="-82.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">change unstaged in folder</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M297.45,-75.55C297.45,-66.29 297.45,-55.62 297.45,-46.06"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="300.26,-46.11 297.46,-38.11 294.66,-46.11 300.26,-46.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M597.03,-124.33C597.03,-124.33 417.88,-124.33 417.88,-124.33 411.88,-124.33 405.88,-118.33 405.88,-112.33 405.88,-112.33 405.88,-88 405.88,-88 405.88,-82 411.88,-76 417.88,-76 417.88,-76 597.03,-76 597.03,-76 603.03,-76 609.03,-82 609.03,-88 609.03,-88 609.03,-112.33 609.03,-112.33 609.03,-118.33 603.03,-124.33 597.03,-124.33"/>
+<text xml:space="preserve" text-anchor="middle" x="507.45" y="-107.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">reset hard HEAD~1</text>
+<text xml:space="preserve" text-anchor="middle" x="507.45" y="-95.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">HEAD back, index and folder reset</text>
+<text xml:space="preserve" text-anchor="middle" x="507.45" y="-82.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">change gone</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M445.3,-75.44C415.71,-64.14 380.63,-50.75 352.07,-39.85"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="353.32,-37.33 344.85,-37.09 351.32,-42.56 353.32,-37.33"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg role="img" width="199pt" height="224pt"
+ viewBox="0.00 0.00 199.00 224.00" xmlns="http://www.w3.org/2000/svg">
+<title>Git configuration at three levels, closest wins: the system file for every user on the machine, your global file for every repository, and this repository file for this repository only.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206 181.41,-206 181.41,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M151.41,-188C151.41,-188 12,-188 12,-188 6,-188 0,-182 0,-176 0,-176 0,-164 0,-164 0,-158 6,-152 12,-152 12,-152 151.41,-152 151.41,-152 157.41,-152 163.41,-158 163.41,-164 163.41,-164 163.41,-176 163.41,-176 163.41,-182 157.41,-188 151.41,-188"/>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">system &#160;/etc/gitconfig</text>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-158.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">every user on this machine</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M130.78,-112C130.78,-112 32.62,-112 32.62,-112 26.62,-112 20.62,-106 20.62,-100 20.62,-100 20.62,-88 20.62,-88 20.62,-82 26.62,-76 32.62,-76 32.62,-76 130.78,-76 130.78,-76 136.78,-76 142.78,-82 142.78,-88 142.78,-88 142.78,-100 142.78,-100 142.78,-106 136.78,-112 130.78,-112"/>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-95.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">global &#160;~/.gitconfig</text>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-82.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">every repo of yours</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M81.7,-151.46C81.7,-142.62 81.7,-131.69 81.7,-121.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="84.51,-121.92 81.71,-113.92 78.91,-121.92 84.51,-121.92"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M142.41,-36C142.41,-36 21,-36 21,-36 15,-36 9,-30 9,-24 9,-24 9,-12 9,-12 9,-6 15,0 21,0 21,0 142.41,0 142.41,0 148.41,0 154.41,-6 154.41,-12 154.41,-12 154.41,-24 154.41,-24 154.41,-30 148.41,-36 142.41,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">local &#160;.git/config</text>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">this repo only wins here</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M81.7,-75.46C81.7,-66.62 81.7,-55.69 81.7,-45.82"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="84.51,-45.92 81.71,-37.92 78.91,-45.92 84.51,-45.92"/>
+</g>
+</g>
+</svg>
