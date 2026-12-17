@@ -24,6 +24,7 @@ The dependencies are real. The angle-sum proof needs parallel lines; the circle 
 ### 03 — Coordinate geometry *(SS2 Term 3)*
 
 6. [[03-coordinate-geometry/01-coordinate-geometry|Coordinate Geometry]] — **[Beginner]** — Descartes' bridge: geometry becomes algebra, and a theorem proved earlier by congruent triangles falls out of a gradient product
+7. [[03-coordinate-geometry/02-conic-sections|Conic Sections]] — the parabola, ellipse and hyperbola, with their tangents and normals. *Coming soon.*
 
 ### 04 — Trigonometry *(SS1 T3 → SS2 T3 → university)*
 

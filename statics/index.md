@@ -19,6 +19,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 8. [[statics/08-trusses-and-structures|08 — Trusses and Structures]]: the method of joints and the method of sections.
 9. [[statics/09-beams-and-cables|09 — Beams and Cables]]: shear force and bending moment in beams, and the forces in hanging cables.
 10. [[statics/10-friction|10 — Friction]]: dry friction, the angle of friction, and wedges and belts.
+11. [[statics/11-composite-members-and-thermal-stresses|11 — Composite Members and Thermal Stresses]]: stresses in members made of two materials, from loads and from temperature changes. *Coming soon.*
 
 ## About this course
 

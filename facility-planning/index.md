@@ -14,6 +14,8 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 3. [[facility-planning/03-material-handling-systems-design|03 — Material Handling Systems Design]]: moving materials through a facility, and choosing the equipment.
 4. [[facility-planning/04-analytical-layout-procedures|04 — Analytical Layout Procedures]]: from-to charts, relationship charts and solving a layout by hand.
 5. [[facility-planning/05-computerised-layout-approaches|05 — Computerised Layout Approaches]]: CRAFT, CORELAP and other computer methods.
+6. [[facility-planning/06-facility-location-1-site-selection|06 — Facility Location 1: Site Selection]]: factor rating and cost-profit-volume analysis for choosing a site. *Coming soon.*
+7. [[facility-planning/07-facility-location-2-continuous-location|07 — Facility Location 2: Continuous Location]]: rectilinear, minisum and minimax location problems. *Coming soon.*
 
 ## About this course
 

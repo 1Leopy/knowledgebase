@@ -93,6 +93,15 @@ If you're revising for the GEG 501 exam, the [[engineering-economics/geg-501-que
 37. [[engineering-economics/37-projects-1|37 — Projects 1: Projects, the Project Cycle and Planning]]: what a project is, its life from idea to review, and planning it.
 38. [[engineering-economics/38-projects-2|38 — Projects 2: Tools, Roles, Charters and Contracts]]: the charts, people and documents that keep a project on track.
 
+### Further decisions
+
+39. [[engineering-economics/39-replacement-and-retention-analysis|39 — Replacement and Retention Analysis]]: when to replace an asset, and its economic service life. *Coming soon.*
+40. [[engineering-economics/40-after-tax-economic-analysis|40 — After-Tax Economic Analysis]]: bringing tax into an economic comparison. *Coming soon.*
+41. [[engineering-economics/41-software-for-engineering-economics|41 — Software for Engineering Economics]]: doing these analyses in a spreadsheet and other software. *Coming soon.*
+42. [[engineering-economics/42-input-markets-and-general-equilibrium|42 — Input Markets and General Equilibrium]]: markets for labour and capital, and general equilibrium analysis. *Coming soon.*
+43. [[engineering-economics/43-externalities-public-goods-and-asymmetric-information|43 — Externalities, Public Goods and Asymmetric Information]]: when markets fail, and why. *Coming soon.*
+
+
 ## Test yourself
 
 - [[engineering-economics/geg-501-question-bank|GEG 501 question bank]]: the 2025/2026 and 2017/2018 papers and the practice booklet's questions, unsolved, each pointing to the lesson that teaches it — plus solved practice questions by part.

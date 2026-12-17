@@ -94,6 +94,7 @@ If you're revising for the SSG 513 exam, the [[planning-and-scheduling/ssg-513-q
 41. [[planning-and-scheduling/41-managing-project-teams|41 — Managing Project Teams]]: building a team and keeping it working.
 42. [[planning-and-scheduling/42-partnering|42 — Partnering]]: working with contractors and other organisations as partners.
 43. [[planning-and-scheduling/43-project-closure|43 — Project Closure]]: finishing a project: handover, review and lessons learned.
+44. [[planning-and-scheduling/44-critical-resource-diagramming|44 — Critical Resource Diagramming]]: drawing which resources each activity needs, and scheduling around them. *Coming soon.*
 
 ### Exam support (SSG 513)
 

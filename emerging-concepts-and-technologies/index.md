@@ -13,6 +13,8 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 2. [[emerging-concepts-and-technologies/02-lean-manufacturing|02 — Lean Manufacturing]]: the founding ideas of lean: waste, flow, pull and continuous improvement.
 3. [[emerging-concepts-and-technologies/03-space-technology|03 — Space Technology]]: orbits, launch vehicles and satellites.
 4. [[emerging-concepts-and-technologies/04-nanotechnology|04 — Nanotechnology]]: what changes at the nanometre scale and what is built there.
+5. [[emerging-concepts-and-technologies/05-intelligent-web-technologies|05 — Intelligent Web Technologies]]: the web that adapts and reasons: semantic web, recommendation and agents. *Coming soon.*
+6. [[emerging-concepts-and-technologies/06-convergent-technologies|06 — Convergent Technologies]]: technologies merging, and their engineering applications. *Coming soon.*
 
 ## About this course
 

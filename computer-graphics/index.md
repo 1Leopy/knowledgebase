@@ -89,6 +89,18 @@ Read Part 2 in order too. 25 gives the map: the two ways to draw a 3D scene. 26 
 38. [[computer-graphics/38-comsol-ink-jet-breakup|38 — COMSOL: Modelling Ink Jet Breakup]]: the model answer to exam question 3. It's about fluids, not graphics, so skip it unless you need it.
 39. [[computer-graphics/41-ssg-511-formula-sheet|41 — SSG 511 Formula Sheet]]: every Part 1 formula on one page.
 
+### Animation and graphics programming
+
+40. [[computer-graphics/42-what-animation-is|42 — What Animation Is]]: the definition and history of animation, and the 12 principles. *Coming soon.*
+41. [[computer-graphics/43-storyboarding-and-concept-development|43 — Storyboarding and Concept Development]]: planning an animation before making it. *Coming soon.*
+42. [[computer-graphics/44-keyframes-and-motion-capture|44 — Keyframes and Motion Capture]]: keyframe animation and motion capture. *Coming soon.*
+43. [[computer-graphics/45-physics-simulation|45 — Physics Simulation]]: simulating water, hair and other dynamics. *Coming soon.*
+44. [[computer-graphics/46-character-modelling-and-animation|46 — Character Modelling and Animation]]: building a character and making it move. *Coming soon.*
+45. [[computer-graphics/47-data-visualisation-and-animation|47 — Data Visualisation and Animation]]: animating data so it tells a story. *Coming soon.*
+46. [[computer-graphics/48-graphics-api-programming|48 — Graphics API Programming]]: drawing with a graphics API from Python or C++. *Coming soon.*
+47. [[computer-graphics/49-object-oriented-graphics-apis|49 — Object-Oriented Graphics APIs]]: organising graphics code with objects in C++ or Python. *Coming soon.*
+
+
 ## Practice
 
 - [[computer-graphics/35-practice-exercises|35 — Practice Exercises]]: twelve exercises, from colouring a shape by hand to writing a small program that draws a picture.

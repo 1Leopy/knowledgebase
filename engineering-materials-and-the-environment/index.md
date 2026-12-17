@@ -27,6 +27,10 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 16. [[engineering-materials-and-the-environment/16-new-and-developing-materials|16 — New and Developing Materials]]: current developments in each material family, and genetic engineering as a source of materials.
 17. [[engineering-materials-and-the-environment/17-environmental-impact-assessment-in-nigeria|17 — Environmental Impact Assessment in Nigeria]]: the EIA process in Nigeria and its effect on the environment.
 18. [[engineering-materials-and-the-environment/18-flue-gas-and-carbon-dioxide|18 — Flue Gas and Carbon Dioxide]]: capturing flue gas and the economic value of the carbon dioxide in it.
+19. [[engineering-materials-and-the-environment/19-phase-diagrams-and-the-iron-carbon-diagram|19 — Phase Diagrams and the Iron-Carbon Diagram]]: reading phase diagrams, and the iron-carbon diagram behind every steel. *Coming soon.*
+20. [[engineering-materials-and-the-environment/20-metallography-and-fractography|20 — Metallography and Fractography]]: preparing and reading a metal's microstructure, and reading a fracture surface. *Coming soon.*
+21. [[engineering-materials-and-the-environment/21-non-destructive-testing|21 — Non-Destructive Testing]]: dye penetrant, X-ray and eddy current testing. *Coming soon.*
+22. [[engineering-materials-and-the-environment/22-integrity-assessment|22 — Integrity Assessment]]: how design, processing and assembly affect a part's service life. *Coming soon.*
 
 ## About this course
 

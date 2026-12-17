@@ -17,6 +17,8 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 6. [[manufacturing-systems-automation/06-flexible-manufacturing-systems|06 — Flexible Manufacturing Systems]]: machines, handling and control that switch between parts.
 7. [[manufacturing-systems-automation/07-process-planning-and-control|07 — Process Planning and Control]]: planning how a part is made, and computer-aided process planning.
 8. [[manufacturing-systems-automation/08-computer-integrated-manufacturing|08 — Computer Integrated Manufacturing]]: joining design, planning and production into one computer system.
+9. [[manufacturing-systems-automation/09-hydraulic-accumulators|09 — Hydraulic Accumulators]]: storing hydraulic energy, and where accumulators are used. *Coming soon.*
+10. [[manufacturing-systems-automation/10-logical-sensors-and-actuators|10 — Logical Sensors and Actuators]]: on-off sensors and actuators in automated systems. *Coming soon.*
 
 ## About this course
 

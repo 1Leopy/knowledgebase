@@ -69,6 +69,20 @@ Start at lesson 01 and read in order: each lesson uses only what came before. Pa
 19. [[english-writing/19-editing-a-whole-piece|19 — Editing a Whole Piece]]: seven passes from big to small, and Ada's article finished.
 20. [[english-writing/20-your-finished-piece|20 — Your Finished Piece]]: polishing your own piece, reading your error log, and sharing it.
 
+### Language, thinking and speaking
+
+21. [[english-writing/21-sounds-of-english|21 — Sounds of English]]: vowels and consonants, phonetics and phonology. *Coming soon.*
+22. [[english-writing/22-word-formation|22 — Word Formation]]: how English builds words from roots, prefixes and suffixes. *Coming soon.*
+23. [[english-writing/23-modality|23 — Modality]]: can, may, must and the other modal verbs, and what they signal. *Coming soon.*
+24. [[english-writing/24-figures-of-speech|24 — Figures of Speech]]: metaphor, simile, irony and the other figures, and when to use them. *Coming soon.*
+25. [[english-writing/25-pre-writing|25 — Pre-Writing]]: brainstorming and outlining before you write. *Coming soon.*
+26. [[english-writing/26-essays-and-note-making|26 — Essays and Note-Making]]: structuring an essay, and making notes from what you read and hear. *Coming soon.*
+27. [[english-writing/27-types-and-goals-of-communication|27 — Types and Goals of Communication]]: the kinds of communication and what each one is for. *Coming soon.*
+28. [[english-writing/28-interpersonal-communication|28 — Interpersonal Communication]]: talking well one-to-one and in small groups. *Coming soon.*
+29. [[english-writing/29-public-speaking|29 — Public Speaking]]: preparing and giving a talk. *Coming soon.*
+30. [[english-writing/30-ict-in-language-learning|30 — ICT in Language Learning]]: digital tools for learning and improving a language. *Coming soon.*
+
+
 ## Related
 
 - [[research/12-scientific-writing-craft|Scientific Writing Craft]]: the same habits applied to research papers.

@@ -58,6 +58,19 @@ Read in order. Notes 01–03 need little maths. Notes 05–09 are the mathematic
 16. [[robotics/16-ros-and-robot-software|ROS and Robot Software]]: ROS, the standard framework that connects a robot's programs, and what not to write yourself.
 17. [[robotics/17-safety-and-real-time|Safety and Real-Time]]: meeting deadlines every time, stopping safely when something fails, and why an emergency stop must never depend on software.
 
+### Advanced robotics
+
+18. [[robotics/18-trajectories-1-polynomial-and-trigonometric|Trajectories 1: Polynomial and Trigonometric]]: smooth paths through points with polynomials and trigonometric functions. *Coming soon.*
+19. [[robotics/19-trajectories-2-blended-paths-and-double-s-profiles|Trajectories 2: Blended Paths and Double-S Profiles]]: blended trajectories, and double-S velocity profiles. *Coming soon.*
+20. [[robotics/20-trajectory-optimisation|Trajectory Optimisation]]: choosing the best path for time, energy or smoothness. *Coming soon.*
+21. [[robotics/21-robot-vision-and-visual-servoing|Robot Vision and Visual Servoing]]: seeing with cameras and steering by what the camera sees. *Coming soon.*
+22. [[robotics/22-mobile-manipulation|Mobile Manipulation]]: a robot arm on a moving base. *Coming soon.*
+23. [[robotics/23-unmanned-aerial-vehicles|Unmanned Aerial Vehicles]]: how drones fly and are controlled. *Coming soon.*
+24. [[robotics/24-swarm-robotics|Swarm Robotics]]: many simple robots working together. *Coming soon.*
+25. [[robotics/25-human-robot-interaction|Human-Robot Interaction]]: shared control, haptic feedback and motion capture. *Coming soon.*
+26. [[robotics/26-machine-learning-in-robotics|Machine Learning in Robotics]]: AI, machine learning and optimisation for manipulation and advanced robots. *Coming soon.*
+
+
 ## Practice
 
 These notes should only be trusted once something has actually been made to move. The cheapest ways to start, roughly from easiest:

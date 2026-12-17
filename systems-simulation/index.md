@@ -99,6 +99,7 @@ If you're revising for the SSG 418 or SSG 517 exam, the [[systems-simulation/ssg
 44. [[systems-simulation/44-proof-animation|44 — Proof Animation]]: animating a simulation in Proof Animation.
 45. [[systems-simulation/45-simulating-continuous-systems|45 — Simulating Continuous Systems]]: simulating systems that change smoothly, with differential equations.
 46. [[systems-simulation/46-continuous-system-simulation-languages|46 — Continuous System Simulation Languages]]: CSMP and other languages for continuous models.
+47. [[systems-simulation/47-simulation-with-anylogic|47 — Simulation with AnyLogic]]: building and running a model in AnyLogic. *Coming soon.*
 
 ### Exam support (SSG 418 and SSG 517)
 

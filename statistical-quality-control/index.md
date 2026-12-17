@@ -18,6 +18,7 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 7. [[statistical-quality-control/07-acceptance-sampling|07 — Acceptance Sampling]]: sampling plans for accepting or rejecting a batch, and the OC curve.
 8. [[statistical-quality-control/08-process-improvement|08 — Process Improvement]]: finding and removing the causes of variation.
 9. [[statistical-quality-control/09-six-sigma|09 — Six Sigma]]: the Six Sigma method and DMAIC.
+10. [[statistical-quality-control/10-multivariate-process-monitoring|10 — Multivariate Process Monitoring]]: watching several quality measures at once, and Hotelling's T-squared chart. *Coming soon.*
 
 ## About this course
 

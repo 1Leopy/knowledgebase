@@ -22,6 +22,11 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 11. [[image-processing/11-representation|11 — Representation]]: boundaries, regions and the descriptors used to store what was found.
 12. [[image-processing/12-scene-analysis|12 — Scene Analysis]]: putting the pieces together to understand a whole scene.
 13. [[image-processing/13-image-processing-software-and-hardware|13 — Image Processing Software and Hardware]]: cameras, frame grabbers and image processing libraries.
+14. [[image-processing/14-image-compression-1-lossless-and-lossy|14 — Image Compression 1: Lossless and Lossy]]: making images smaller, with and without losing detail. *Coming soon.*
+15. [[image-processing/15-image-compression-2-the-standards|15 — Image Compression 2: The Standards]]: JPEG, PNG and the other compression standards. *Coming soon.*
+16. [[image-processing/16-image-registration-and-fusion|16 — Image Registration and Fusion]]: lining up images of the same scene and combining them. *Coming soon.*
+17. [[image-processing/17-3d-imaging-and-processing|17 — 3D Imaging and Processing]]: capturing and processing images in three dimensions. *Coming soon.*
+18. [[image-processing/18-medical-imaging|18 — Medical Imaging]]: X-ray, CT, MRI and ultrasound images and how they are processed. *Coming soon.*
 
 ## About this course
 

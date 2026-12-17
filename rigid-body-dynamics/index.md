@@ -24,6 +24,13 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 13. [[rigid-body-dynamics/13-rolling|13 — Rolling]]: wheels, balls and cylinders rolling without slipping.
 14. [[rigid-body-dynamics/14-motion-under-no-forces|14 — Motion Under No Forces]]: a body spinning freely, and Euler's equations.
 15. [[rigid-body-dynamics/15-spinning-tops-and-gyrostats|15 — Spinning Tops and Gyrostats]]: precession and nutation of tops and gyroscopes.
+16. [[rigid-body-dynamics/16-the-principle-of-virtual-work|16 — The Principle of Virtual Work]]: finding equilibrium from imagined small movements. *Coming soon.*
+17. [[rigid-body-dynamics/17-the-elastic-string-and-the-simple-pendulum|17 — The Elastic String and the Simple Pendulum]]: motion on an elastic string, and the simple pendulum. *Coming soon.*
+18. [[rigid-body-dynamics/18-multibody-dynamics-1-kinematic-constraints|18 — Multibody Dynamics 1: Kinematic Constraints]]: holonomic and non-holonomic constraints, and quasi-coordinates. *Coming soon.*
+19. [[rigid-body-dynamics/19-multibody-dynamics-2-coordinate-sets|19 — Multibody Dynamics 2: Coordinate Sets]]: minimal, redundant and unconstrained coordinates. *Coming soon.*
+20. [[rigid-body-dynamics/20-multibody-dynamics-3-flexible-bodies|20 — Multibody Dynamics 3: Flexible Bodies]]: the floating frame of reference, beam models and ANCF. *Coming soon.*
+21. [[rigid-body-dynamics/21-multibody-dynamics-4-solving-big-problems|21 — Multibody Dynamics 4: Solving Big Problems]]: multi-field, smooth and non-smooth problems, software and parallel computing. *Coming soon.*
+22. [[rigid-body-dynamics/22-multibody-dynamics-5-applications|22 — Multibody Dynamics 5: Applications]]: helicopters, landing gear and aerodynamic control surfaces. *Coming soon.*
 
 ## About this course
 

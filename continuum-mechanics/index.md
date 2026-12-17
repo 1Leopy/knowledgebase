@@ -46,6 +46,11 @@ Notes 01–07 are the foundation and build strictly on each other. Notes 08–13
 12. [[continuum-mechanics/12-failure-and-yield|Failure and Yield]]: predicting when a material gives way, and why most real failures come from repeated loading.
 13. [[continuum-mechanics/13-computational-methods-and-fem|Computational Methods and FEM]]: how simulation software solves these problems, and how a believable result can still be wrong.
 14. [[continuum-mechanics/14-conservation-laws-for-a-control-volume|Conservation Laws for a Control Volume]]: coming soon — mass, momentum and energy balances for a fixed region that material flows through.
+15. [[continuum-mechanics/15-material-and-spatial-time-derivatives|Material and Spatial Time Derivatives]]: coming soon — the material derivative, and time derivatives and gradients in the two descriptions of motion.
+16. [[continuum-mechanics/16-simplifying-by-symmetry|Simplifying by Symmetry]]: coming soon — using symmetry of shape and loading to make a problem smaller.
+17. [[continuum-mechanics/17-thermal-stress-and-strain|Thermal Stress and Strain]]: coming soon — thermo-mechanics: stress and strain caused by temperature changes.
+18. [[continuum-mechanics/18-plasticity-and-rheology|Plasticity and Rheology]]: coming soon — permanent deformation and the flow of solids.
+19. [[continuum-mechanics/19-simple-anisotropic-materials|Simple Anisotropic Materials]]: coming soon — extending the models to materials whose properties change with direction.
 
 ## Practice
 

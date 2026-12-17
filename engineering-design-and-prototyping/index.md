@@ -92,6 +92,8 @@ If you're revising for the SSG 532 exam, the [[engineering-design-and-prototypin
 37. [[engineering-design-and-prototyping/37-study-desk-1|37 — Study Desk 1: Defining the Problem and Choosing a Concept]]: a student study desk stand, from the problem to the chosen idea.
 38. [[engineering-design-and-prototyping/38-study-desk-2|38 — Study Desk 2: Refining, Detailing, Building and Testing]]: the same stand, from the chosen idea to the tests.
 39. [[engineering-design-and-prototyping/39-design-thinking|39 — Design Thinking]]: the five-stage version of the design process many books and teams use.
+40. [[engineering-design-and-prototyping/40-assemblies-and-motion-constraints|40 — Assemblies and Motion Constraints]]: component-based design, and assemblies whose parts move against constraints. *Coming soon.*
+41. [[engineering-design-and-prototyping/41-constrained-motion-and-animation|41 — Constrained Motion and Animation]]: animating an assembly to check how it moves. *Coming soon.*
 
 ### Exam support (SSG 532)
 

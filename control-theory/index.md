@@ -133,6 +133,16 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 65. [[control-theory/65-nonlinear-design-2|65 — Nonlinear Design 2: Feedback Linearisation, Sliding Mode and Adaptive Control]]: cancelling, overpowering or learning a nonlinearity.
 66. [[control-theory/66-where-control-is-going|66 — Where Control Is Going]]: where control is heading, and what to take away from the subject.
 
+### Further topics
+
+67. [[control-theory/67-compensator-design|67 — Compensator Design]]: lead, lag, lead-lag and lag-lead compensators designed step by step. *Coming soon.*
+68. [[control-theory/68-h2-and-h-infinity-control|68 — H2 and H-Infinity Control]]: H2 and H-infinity optimisation and performance tests. *Coming soon.*
+69. [[control-theory/69-intelligent-controllers|69 — Intelligent Controllers]]: fuzzy, neural and other intelligent controllers. *Coming soon.*
+70. [[control-theory/70-digital-control-algorithms|70 — Digital Control Algorithms]]: turning a controller into code that runs every sample. *Coming soon.*
+71. [[control-theory/71-optimising-and-simulating-control-systems|71 — Optimising and Simulating Control Systems]]: tuning a controller by optimisation and checking it in simulation. *Coming soon.*
+72. [[control-theory/72-networked-control-systems|72 — Networked Control Systems]]: control over a network with delays and lost messages. *Coming soon.*
+
+
 ## Practice
 
 - [[control-theory/projects|Projects]]: hands-on tasks with a clear "done when".
