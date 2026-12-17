@@ -41,23 +41,29 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/31-reliability#Reliability over time|Reliability over time]]
 7. **[[systems-simulation/28-input-analysis-2|The negative exponential distribution]]**
    - [[systems-simulation/28-input-analysis-2#Continuous distributions|Continuous distributions]]
-   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked examples]] (7): start at the first and work through all 7
+   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked example 1: fifteen arrivals an hour, counted two ways]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 1 continued: the Poisson-exponential link|The Poisson–exponential link]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 2: matching data to a distribution|Worked examples]] (5): start at the first and work through all 5
    - [[systems-simulation/28-input-analysis-2#Limits: a shortlist is a starting point, not a proof|Limits: a shortlist is a starting point, not a proof]]
 8. **[[systems-simulation/28-input-analysis-2|The normal distribution]]**
    - [[systems-simulation/28-input-analysis-2#Continuous distributions|Continuous distributions]]
-   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked examples]] (7): start at the first and work through all 7
+   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked example 1: fifteen arrivals an hour, counted two ways]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 2: matching data to a distribution|Worked examples]] (5): start at the first and work through all 5
    - [[systems-simulation/28-input-analysis-2#Limits: a shortlist is a starting point, not a proof|Limits: a shortlist is a starting point, not a proof]]
 9. **[[systems-simulation/28-input-analysis-2|The lognormal distribution]]**
    - [[systems-simulation/28-input-analysis-2#Continuous distributions|Continuous distributions]]
-   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked examples]] (7): start at the first and work through all 7
+   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked example 1: fifteen arrivals an hour, counted two ways]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 2: matching data to a distribution|Worked examples]] (5): start at the first and work through all 5
    - [[systems-simulation/28-input-analysis-2#Limits: a shortlist is a starting point, not a proof|Limits: a shortlist is a starting point, not a proof]]
 10. **[[systems-simulation/28-input-analysis-2|The Weibull distribution]]**
    - [[systems-simulation/28-input-analysis-2#Continuous distributions|Continuous distributions]]
-   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked examples]] (7): start at the first and work through all 7
+   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked example 1: fifteen arrivals an hour, counted two ways]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 2: matching data to a distribution|Worked examples]] (5): start at the first and work through all 5
    - [[systems-simulation/28-input-analysis-2#Limits: a shortlist is a starting point, not a proof|Limits: a shortlist is a starting point, not a proof]]
 11. **[[systems-simulation/28-input-analysis-2|The gamma distribution]]**
    - [[systems-simulation/28-input-analysis-2#Continuous distributions|Continuous distributions]]
-   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked examples]] (7): start at the first and work through all 7
+   - [[systems-simulation/28-input-analysis-2#Worked example 1: fifteen arrivals an hour, counted two ways|Worked example 1: fifteen arrivals an hour, counted two ways]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 2: matching data to a distribution|Worked examples]] (5): start at the first and work through all 5
    - [[systems-simulation/28-input-analysis-2#Limits: a shortlist is a starting point, not a proof|Limits: a shortlist is a starting point, not a proof]]
 12. **[[reliability-engineering/05-life-distribution-measurements|Life distribution measurements]]** *(Coming soon)*
 13. **[[engineering-design-and-prototyping/31-reliability|Reliability models]]**

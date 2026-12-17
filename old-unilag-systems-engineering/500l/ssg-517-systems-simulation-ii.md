@@ -17,6 +17,8 @@ kind: guide
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
 1. **[[systems-simulation/09-discrete-event-simulation|Discrete event simulation]]**
+   - [[systems-simulation/09-discrete-event-simulation#What discrete-event simulation is|The four building blocks]]
+   - [[systems-simulation/09-discrete-event-simulation#The traffic light|The traffic light]]
    - [[systems-simulation/09-discrete-event-simulation#How the clock moves|How the clock moves]]
    - [[systems-simulation/09-discrete-event-simulation#Worked example 1: a one-teller bank, by hand|Worked examples]] (7): start at the first and work through all 7
    - [[systems-simulation/09-discrete-event-simulation#Limits: constant between events is an assumption|Limits: constant between events is an assumption]]
@@ -24,7 +26,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/10-queueing-systems-1#What a queueing system is|What a queueing system is]] *(asked in past papers)*
    - [[systems-simulation/10-queueing-systems-1#The three major events|The three major events]]
    - [[systems-simulation/10-queueing-systems-1#Configurations|Configurations]]
-   - [[systems-simulation/10-queueing-systems-1#The seven characteristics: timing and the line|The seven characteristics: timing and the line]]
+   - [[systems-simulation/10-queueing-systems-1#The seven characteristics: timing and the line|The seven characteristics]]
    - [[systems-simulation/10-queueing-systems-1#Worked example 1: from an arrival rate to a mean gap|Worked examples]] (6): start at the first and work through all 6
    - [[systems-simulation/10-queueing-systems-1#Limits: averages hide the bunching that makes queues|Limits: averages hide the bunching that makes queues]]
    - [[systems-simulation/11-queueing-systems-2#Queue discipline|Queue discipline]]
@@ -37,9 +39,14 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/23-gpss-1#The elements of a GPSS/H model: control and bookkeeping|The elements of a GPSS/H model: control and bookkeeping]]
    - [[systems-simulation/23-gpss-1#Facility and storage|Facility and storage]]
    - [[systems-simulation/23-gpss-1#The main blocks|The main blocks]]
-   - [[systems-simulation/23-gpss-1#Worked example 1: reading A,B operands on the drill|Worked examples]] (4): start at the first and work through all 4
-   - [[systems-simulation/23-gpss-1#Limits: blocks move transactions, GPSS keeps the clock|Limits: blocks move transactions, GPSS keeps the clock]]
+   - [[systems-simulation/23-gpss-1#Worked example 1: reading A,B operands on the drill|Worked examples]] (2): start at the first and work through all 2
 4. **[[systems-simulation/23-gpss-1|GPSS/H]]**
+   - [[systems-simulation/23-gpss-1#Worked example 2: one casting through the heart of the queue|Worked examples]] (2): start at the first and work through all 2
+   - [[systems-simulation/23-gpss-1#Limits: blocks move transactions, GPSS keeps the clock|Limits: blocks move transactions, GPSS keeps the clock]]
+   - [[systems-simulation/24-gpss-2#Worked example 1: the castings and the drill|The castings and drill model]]
+   - [[systems-simulation/24-gpss-2#Reading the report|Reading the report]]
+   - [[systems-simulation/24-gpss-2#Worked example 2: a simple telephone system|Worked examples]] (4): start at the first and work through all 4
+   - [[systems-simulation/24-gpss-2#Limits: one report is one random sample|Limits: one report is one random sample]]
 5. **[[systems-simulation/25-model-building-1|Simulating production systems]]**
    - [[systems-simulation/25-model-building-1#The eight steps|The eight steps of model building]] *(asked in past papers)*
    - [[systems-simulation/25-model-building-1#The eight steps: checking and using the model|The eight steps: checking and using the model]]
@@ -47,6 +54,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/25-model-building-1#Ways to write the model down|Ways to write the model down]]
    - [[systems-simulation/25-model-building-1#Worked example 1: the job shop through all eight steps|Worked examples]] (8): start at the first and work through all 8
    - [[systems-simulation/25-model-building-1#Limits: eight steps, still a loop in practice|Limits: eight steps, still a loop in practice]]
+   - [[systems-simulation/26-model-building-2#What the production control case is|The production control case]] *(asked in past papers)*
    - [[systems-simulation/26-model-building-2#Collecting data well|Collecting data well]] *(asked in past papers)*
    - [[systems-simulation/26-model-building-2#Worked example 1: the case table, and what each input averages|Worked examples]] (2): start at the first and work through all 2
    - [[systems-simulation/26-model-building-2#How the logic works|How the logic works]]
@@ -61,6 +69,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/27-input-analysis-1#Look at the data first|Look at the data first]]
    - [[systems-simulation/27-input-analysis-1#Worked example 1: reading a histogram shape first|Worked examples]] (7): start at the first and work through all 7
    - [[systems-simulation/27-input-analysis-1#Limits: pictures suggest, tests check, samples mislead|Limits: pictures suggest, tests check, samples mislead]]
+   - [[systems-simulation/28-input-analysis-2#Worked example 2: matching data to a distribution|Worked examples]] (5): start at the first and work through all 5
+   - [[systems-simulation/28-input-analysis-2#Limits: a shortlist is a starting point, not a proof|Limits: a shortlist is a starting point, not a proof]]
    - [[systems-simulation/29-input-analysis-3#What the four challenges are|The four challenges]] *(asked in past papers)*
    - [[systems-simulation/29-input-analysis-3#1. Little or no data|1. Little or no data]]
    - [[systems-simulation/29-input-analysis-3#2. Nonstandard or mixture distributions|2. Nonstandard or mixture distributions]]
@@ -91,17 +101,25 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-simulation/33-verification-and-validation-3#Limits: validity is a range with a price tag|Limits: validity is a range with a price tag]]
 8. **[[systems-simulation/34-output-analysis|Analysis of simulation output data]]**
    - [[systems-simulation/34-output-analysis#Replications|Replications]]
-   - [[systems-simulation/34-output-analysis#Worked example 1: five replications described|Worked examples]] (6): start at the first and work through all 6
+   - [[systems-simulation/34-output-analysis#Worked example 1: five replications described|Worked examples]] (2): start at the first and work through all 2
+   - [[systems-simulation/34-output-analysis#Worked example 2: a confidence interval from ten replications|Worked examples]] (4): start at the first and work through all 4
    - [[systems-simulation/34-output-analysis#Hypothesis testing and optimisation|Hypothesis testing and optimisation]]
    - [[systems-simulation/34-output-analysis#How long to run|How long to run]]
    - [[systems-simulation/34-output-analysis#The challenges|The challenges]]
    - [[systems-simulation/34-output-analysis#Worked example 4: buying a narrower interval, and warming up|Worked example 4: buying a narrower interval, and warming up]]
    - [[systems-simulation/34-output-analysis#Limits: statistics discipline runs, they do not create them|Limits: statistics discipline runs, they do not create them]]
 9. **[[systems-simulation/35-arena-1|Arena]]**
+   - [[systems-simulation/35-arena-1#The main modules|Flowchart and data modules]]
+   - [[systems-simulation/35-arena-1#Worked example 3: writing two functions from scratch|Worked examples]] (3): start at the first and work through all 3
+   - [[systems-simulation/35-arena-1#Limits: the screen is a language, not just a drawing|Limits: the screen is a language, not just a drawing]]
    - [[systems-simulation/36-arena-2#The five entity states|The event calendar and entity states]]
    - [[systems-simulation/36-arena-2#The run controller|The run controller]]
    - [[systems-simulation/36-arena-2#Worked example 3: the activity diagram|Worked examples]] (3): start at the first and work through all 3
    - [[systems-simulation/36-arena-2#Limits: the calendar is exact, the model is still a sketch|Limits: the calendar is exact, the model is still a sketch]]
+   - [[systems-simulation/37-arena-3#Worked example 1: building the bank in seven steps|Worked examples]] (4): start at the first and work through all 4
+   - [[systems-simulation/37-arena-3#Reading the output|Reading the output]]
+   - [[systems-simulation/37-arena-3#Worked example 3: checking against theory|Worked examples]] (3): start at the first and work through all 3
+   - [[systems-simulation/37-arena-3#Limits: three modules, a long list of settings|Limits: three modules, a long list of settings]]
    - [[systems-simulation/38-arena-4#Modelling balking|Branching and balking]]
    - [[systems-simulation/38-arena-4#Worked example 3: four arrivals meet the balking rule|Worked example 3: four arrivals meet the balking rule]]
    - [[systems-simulation/38-arena-4#Arena's other tools|Arena's other tools]]

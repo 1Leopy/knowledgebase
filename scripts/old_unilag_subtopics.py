@@ -333,9 +333,9 @@ SUBTOPICS.update({
       S("Row-vector and column-vector forms", CG + "14-2d-and-3d-transformations-1#Shear, reflection and the row-vector form", "The same transformation is written transposed when points are rows instead of columns, so decide the convention first.", True),
       S("Recognising a matrix by its pattern", CG + "14-2d-and-3d-transformations-1#3. Recognising a matrix by its pattern", "Where the numbers sit in a matrix tells you whether it rotates, scales, shears or translates.", True),
       S("Composing transformations", CG + "14-2d-and-3d-transformations-1#4. Composing transformations", "Several transformations are joined by multiplying their matrices, and the order matters.", True),
-      S("3D transformations", CG + "17-2d-and-3d-transformations-2#1. 3D transformations (4 × 4)", "In 3D every transformation is a 4 × 4 matrix.", True),
-      S("Rotation about an arbitrary axis", CG + "17-2d-and-3d-transformations-2#Worked: rotation about an arbitrary axis", "Move the axis to the origin, line it up with a main axis, rotate, then undo the first moves."),
-      S("Making features end up where you want", CG + "17-2d-and-3d-transformations-2#2. The \"make these features end up there\" method", "To move a shape so given points land in given places, build the matrix from where each feature must go.", True),
+      S("3D transformations", CG + "17-2d-and-3d-transformations-2#1. Translation and scaling in 3D (4 × 4)", "In 3D every transformation is a 4 × 4 matrix.", True),
+      S("Rotation about an arbitrary axis", CG + "17-2d-and-3d-transformations-2#4. Rotation about an axis that misses the origin", "Move the axis to the origin, line it up with a main axis, rotate, then undo the first moves."),
+      S("Making features end up where you want", CG + "17-2d-and-3d-transformations-2#5. The \"make these features end up there\" method", "To move a shape so given points land in given places, build the matrix from where each feature must go.", True),
     ], past=[
       ("2025/26 exam Q2(a): the first matrix", CGM + "(a) The first matrix"),
       ("2025/26 exam Q2(b): the second matrix", CGM + "(b) The second matrix"),
@@ -347,7 +347,7 @@ SUBTOPICS.update({
     "Homogeneous coordinates": dict(subs=[
       S("Why homogeneous coordinates", CG + "14-2d-and-3d-transformations-1#1. Why homogeneous coordinates", "Adding one extra coordinate lets translation be a matrix multiplication like the others.", True),
       S("Points and directions: w", CG + "11-vectors-in-graphics-1#Points and directions in the computer: w", "A point has w = 1 and moves when translated; a direction has w = 0 and does not.", True),
-      S("Homogeneous coordinates in 3D", CG + "17-2d-and-3d-transformations-2#Homogeneous coordinates in 3D", "A 3D point (x, y, z) becomes (x, y, z, 1), so 4 × 4 matrices can move it.", True),
+      S("Homogeneous coordinates in 3D", CG + "17-2d-and-3d-transformations-2#3. Homogeneous coordinates in 3D", "A 3D point (x, y, z) becomes (x, y, z, 1), so 4 × 4 matrices can move it.", True),
       S("Lerp and rays", CG + "12-vectors-in-graphics-2#Rays: the line formula, aimed", "A ray is a start point plus a direction times t, the same line formula used for blending."),
       S("Normals, lighting and back-face culling", CG + "13-vectors-in-graphics-3#Back-face culling", "The cross product gives a surface's normal, which says how lit it is and whether it faces the camera."),
     ], past=[
@@ -675,13 +675,13 @@ SUBTOPICS.update({
   },
   "SSG 517": {
     "Discrete event simulation": dict(subs=[
-      S("The four building blocks", SIM + "09-discrete-event-simulation#The four building blocks", "Events, state variables, the clock and the event list make up a discrete-event model."),
+      S("The four building blocks", SIM + "09-discrete-event-simulation#What discrete-event simulation is", "Events, state variables, the clock and the event list make up a discrete-event model."),
       S("How the clock moves", SIM + "09-discrete-event-simulation#How the clock moves", "The clock jumps straight from one event to the next, skipping the time in between."),
-      S("A one-teller bank by hand", SIM + "09-discrete-event-simulation#Example: a one-teller bank, by hand", "Arrivals and service times stepped through in a table, event by event."),
+      S("A one-teller bank by hand", SIM + "09-discrete-event-simulation#Worked example 1: a one-teller bank, by hand", "Arrivals and service times stepped through in a table, event by event."),
     ]),
     "Simulating production systems": dict(subs=[
       S("The eight steps of model building", SIM + "25-model-building-1#The eight steps", "From defining the problem through building, checking and using the model.", True),
-      S("The production control case", SIM + "26-model-building-2#The case", "A worked factory model: its data, logic and the questions it answers.", True),
+      S("The production control case", SIM + "26-model-building-2#What the production control case is", "A worked factory model: its data, logic and the questions it answers.", True),
       S("Collecting data well", SIM + "26-model-building-2#Collecting data well", "Data for the model comes from records, timing studies and the people who do the work.", True),
     ], past=[
       ("2025/26 Q1: a manufacturing system", SIB + "Question 1: a manufacturing system"),
@@ -691,7 +691,7 @@ SUBTOPICS.update({
     ]),
     "Simulating service systems": dict(subs=[
       S("What a queueing system is", SIM + "10-queueing-systems-1#What a queueing system is", "Customers arrive, wait in a line and are served, and the model tracks the waiting.", True),
-      S("The seven characteristics", SIM + "10-queueing-systems-1#The seven characteristics", "Calling population, capacity, arrivals, service time, inter-arrival time, queue behaviour and queue discipline describe any queue."),
+      S("The seven characteristics", SIM + "10-queueing-systems-1#The seven characteristics: timing and the line", "Calling population, capacity, arrivals, service time, inter-arrival time, queue behaviour and queue discipline describe any queue."),
       S("Queue discipline", SIM + "11-queueing-systems-2#Queue discipline", "The rule for who is served next: first come first served, last in first out, or priority."),
       S("Kendall's notation", SIM + "11-queueing-systems-2#Kendall's notation", "A short code such as M/M/1 says how arrivals and service behave and how many servers there are.", True),
     ], practice=[
@@ -705,14 +705,14 @@ SUBTOPICS.update({
       S("The main blocks", SIM + "23-gpss-1#The main blocks", "GENERATE, QUEUE, SEIZE, ADVANCE, RELEASE and TERMINATE build most models."),
     ]),
     "GPSS/H": dict(subs=[
-      S("The heart of a single-server queue", SIM + "23-gpss-1#The heart of a single-server queue", "The block sequence every single-server queue in GPSS/H is built on."),
-      S("The castings and drill model", SIM + "24-gpss-2#Model 1: the castings and the drill", "A first full GPSS/H model and how to read its report."),
-      S("A telephone system model", SIM + "24-gpss-2#Model 2: a simple telephone system", "A second model with calls that can be blocked."),
+      S("The heart of a single-server queue", SIM + "23-gpss-1#Worked example 2: one casting through the heart of the queue", "The block sequence every single-server queue in GPSS/H is built on."),
+      S("The castings and drill model", SIM + "24-gpss-2#Worked example 1: the castings and the drill", "A first full GPSS/H model and how to read its report."),
+      S("A telephone system model", SIM + "24-gpss-2#Worked example 2: a simple telephone system", "A second model with calls that can be blocked."),
     ]),
     "Arena": dict(subs=[
-      S("Flowchart and data modules", SIM + "35-arena-1#Flowchart modules and data modules", "Arena models are drawn from flowchart modules and filled in with data modules."),
+      S("Flowchart and data modules", SIM + "35-arena-1#The main modules", "Arena models are drawn from flowchart modules and filled in with data modules."),
       S("The event calendar and entity states", SIM + "36-arena-2#The five entity states", "Arena tracks each entity as active, ready, time-delayed, condition-delayed or dormant."),
-      S("The bank model", SIM + "37-arena-3#Building it, step by step", "A bank queue built in Arena, then checked against queueing theory.", True),
+      S("The bank model", SIM + "37-arena-3#Worked example 1: building the bank in seven steps", "A bank queue built in Arena, then checked against queueing theory.", True),
       S("Branching and balking", SIM + "38-arena-4#Modelling balking", "Customers who see a long queue and leave are modelled with a decide module."),
     ], past=[("2025/26 Q6: a bank queue in Arena", SIB + "Question 6: a bank queue in Arena")]),
     "Model validation": dict(subs=[
@@ -724,7 +724,7 @@ SUBTOPICS.update({
     ], past=[("2025/26 Q2: credibility of a logistics model", SIB + "Question 2: credibility of a logistics model")]),
     "Analysis of simulation input data": dict(subs=[
       S("The four steps of input analysis", SIM + "27-input-analysis-1#The four steps", "Collect the data, pick a distribution, estimate its parameters and test the fit.", True),
-      S("Choosing a distribution", SIM + "28-input-analysis-2#Matching data to a distribution", "The shape of the data and how it arises suggest which distribution to try.", True),
+      S("Choosing a distribution", SIM + "28-input-analysis-2#Worked example 2: matching data to a distribution", "The shape of the data and how it arises suggest which distribution to try.", True),
       S("The four challenges", SIM + "29-input-analysis-3#What the four challenges are", "Little data, odd distributions, data that changes over time, and correlated data.", True),
       S("Collecting and preparing data", SIM + "30-collecting-and-preparing-data#The preprocessing framework", "Where data comes from, what goes wrong with it, and how to clean it before use.", True),
     ], past=[
@@ -734,7 +734,7 @@ SUBTOPICS.update({
     ], practice=[("SSG 418 Q4: delivery times under uncertain weather", SIB + "Q4: delivery times under uncertain weather")]),
     "Analysis of simulation output data": dict(subs=[
       S("Replications", SIM + "34-output-analysis#Replications", "A model is run many times with different random numbers, because one run proves little."),
-      S("Confidence intervals", SIM + "34-output-analysis#Confidence intervals", "A range that very likely holds the true average, worked from the replications."),
+      S("Confidence intervals", SIM + "34-output-analysis#Worked example 2: a confidence interval from ten replications", "A range that very likely holds the true average, worked from the replications."),
       S("How long to run", SIM + "34-output-analysis#How long to run", "Warm-up is thrown away and the run made long enough for steady results."),
     ], practice=[("SSG 418 Q6: core concepts", SIB + "Q6: core concepts")]),
   },
@@ -916,8 +916,8 @@ _rel = [
 ]
 _dist = [
   S("Continuous distributions", SIM + "28-input-analysis-2#Continuous distributions", "Exponential for times between failures, normal for averages, and gamma, Weibull and lognormal for reliability data and repair times."),
-  S("The Poisson–exponential link", SIM + "28-input-analysis-2#The Poisson–exponential link", "If events arrive as a Poisson process, the times between them are exponential."),
-  S("Matching data to a distribution", SIM + "28-input-analysis-2#Matching data to a distribution", "The data's shape and how it arises point to the right distribution."),
+  S("The Poisson–exponential link", SIM + "28-input-analysis-2#Worked example 1 continued: the Poisson-exponential link", "If events arrive as a Poisson process, the times between them are exponential."),
+  S("Matching data to a distribution", SIM + "28-input-analysis-2#Worked example 2: matching data to a distribution", "The data's shape and how it arises point to the right distribution."),
 ]
 
 SUBTOPICS.update({

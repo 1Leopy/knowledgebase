@@ -98,19 +98,20 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/10-polygon-filling#Scan-line worked: a triangle|Scan-line worked: a triangle]]
    - [[computer-graphics/15-clipping-1#3. Cohen–Sutherland|Clipping: Cohen–Sutherland]] *(asked in past papers)*
    - [[computer-graphics/15-clipping-1#Cohen–Sutherland step 1: region codes|Cohen–Sutherland step 1: region codes]]
+   - [[computer-graphics/15-clipping-1#Worked example 1: coding points, including past a corner|Worked example: region codes]]
    - [[computer-graphics/15-clipping-1#Cohen–Sutherland step 2: the loop|Cohen–Sutherland step 2: the loop]]
    - [[computer-graphics/15-clipping-1#Cohen–Sutherland: intersection formulas|Cohen–Sutherland: intersection formulas]]
-   - [[computer-graphics/15-clipping-1#Cohen–Sutherland worked: window x from 2 to 8, y from 2 to 6|Cohen–Sutherland worked examples]] (3): start at the first and work through all 3
+   - [[computer-graphics/15-clipping-1#Worked example 2: accept and reject without cutting|Cohen–Sutherland worked examples]] (4): start at the first and work through all 4
    - [[computer-graphics/16-clipping-2#2. Liang–Barsky|Clipping: Liang–Barsky]] *(asked in past papers)*
    - [[computer-graphics/16-clipping-2#Liang–Barsky: what $p_k$ tells you|Liang–Barsky: what $p_k$ tells you]]
    - [[computer-graphics/16-clipping-2#Liang–Barsky: the steps|Liang–Barsky: the steps]]
-   - [[computer-graphics/16-clipping-2#Liang–Barsky worked: line (0,4) to (6,8)|Liang–Barsky worked examples]] (2): start at the first and work through all 2
+   - [[computer-graphics/16-clipping-2#Worked example 3: Liang–Barsky on the line from Clipping 1|Liang–Barsky worked examples]] (4): start at the first and work through all 4
    - [[computer-graphics/16-clipping-2#Why Liang–Barsky is faster, and how it relates to Cyrus–Beck|Why Liang–Barsky is faster, and how it relates to Cyrus–Beck]]
 3. **[[computer-graphics/14-2d-and-3d-transformations-1|Homogeneous coordinates]]**
    - [[computer-graphics/14-2d-and-3d-transformations-1#1. Why homogeneous coordinates|Why homogeneous coordinates]] *(asked in past papers)*
    - [[computer-graphics/11-vectors-in-graphics-1#Points and directions in the computer: w|Points and directions: w]] *(asked in past papers)*
    - [[computer-graphics/11-vectors-in-graphics-1#Worked: what moves and what doesn't|Worked: what moves and what doesn't]]
-   - [[computer-graphics/17-2d-and-3d-transformations-2#Homogeneous coordinates in 3D|Homogeneous coordinates in 3D]] *(asked in past papers)*
+   - [[computer-graphics/17-2d-and-3d-transformations-2#3. Homogeneous coordinates in 3D|Homogeneous coordinates in 3D]] *(asked in past papers)*
    - [[computer-graphics/12-vectors-in-graphics-2#Rays: the line formula, aimed|Lerp and rays]]
    - [[computer-graphics/13-vectors-in-graphics-3#Back-face culling|Normals, lighting and back-face culling]]
    - [[computer-graphics/13-vectors-in-graphics-3#Which side is the front|Which side is the front]]
@@ -120,11 +121,11 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/14-2d-and-3d-transformations-1#Shear, reflection and the row-vector form|Row-vector and column-vector forms]] *(asked in past papers)*
    - [[computer-graphics/14-2d-and-3d-transformations-1#3. Recognising a matrix by its pattern|Recognising a matrix by its pattern]] *(asked in past papers)*
    - [[computer-graphics/14-2d-and-3d-transformations-1#4. Composing transformations|Composing transformations]] *(asked in past papers)*
-   - [[computer-graphics/14-2d-and-3d-transformations-1#Worked: a composite 2D transform (row vectors)|Worked examples]] (2): start at the first and work through all 2
-   - [[computer-graphics/14-2d-and-3d-transformations-1#The 30° rotation: labels, and part (ii)|The 30° rotation: labels, and part (ii)]]
-   - [[computer-graphics/17-2d-and-3d-transformations-2#1. 3D transformations (4 × 4)|3D transformations]] *(asked in past papers)*
-   - [[computer-graphics/17-2d-and-3d-transformations-2#Worked: rotation about an arbitrary axis|Rotation about an arbitrary axis]]
-   - [[computer-graphics/17-2d-and-3d-transformations-2#2. The "make these features end up there" method|Making features end up where you want]] *(asked in past papers)*
+   - [[computer-graphics/14-2d-and-3d-transformations-1#Worked example 5: rotate, then scale, then translate (row vectors)|Worked examples]] (2): start at the first and work through all 2
+   - [[computer-graphics/14-2d-and-3d-transformations-1#Keep the question's labels|Keep the question's labels]]
+   - [[computer-graphics/17-2d-and-3d-transformations-2#1. Translation and scaling in 3D (4 × 4)|3D transformations]] *(asked in past papers)*
+   - [[computer-graphics/17-2d-and-3d-transformations-2#4. Rotation about an axis that misses the origin|Rotation about an arbitrary axis]]
+   - [[computer-graphics/17-2d-and-3d-transformations-2#5. The "make these features end up there" method|Making features end up where you want]] *(asked in past papers)*
    - [[computer-graphics/17-2d-and-3d-transformations-2#The method, step 3: compare old and new|The method, step 3: compare old and new]]
 5. **[[computer-graphics/25-how-rendering-works|Rendering]]**
    - [[computer-graphics/25-how-rendering-works#Rasterisation — loop over geometry|Rasterisation]]
@@ -142,7 +143,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 6. **[[computer-graphics/26-geometry-and-meshes|Object modelling]]**
    - [[computer-graphics/26-geometry-and-meshes#Meshes|Meshes]]
    - [[computer-graphics/26-geometry-and-meshes#A vertex is a bundle of attributes|A vertex is a bundle of attributes]]
-   - [[computer-graphics/26-geometry-and-meshes#Connectivity structures|Connectivity structures]]
+   - [[computer-graphics/26-geometry-and-meshes#Querying topology: half-edge structures|Half-edge structures]]
    - [[computer-graphics/26-geometry-and-meshes#Point clouds and volumes|Point clouds and volumes]]
    - [[computer-graphics/26-geometry-and-meshes#Level of detail and simplification|Level of detail]]
 7. **[[computer-graphics/26-geometry-and-meshes|Polyhedral representations]]**
