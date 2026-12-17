@@ -312,8 +312,22 @@ COURSES = [
   dict(level=200, sem=2, code="EEG 220", title="Fundamentals of Electrical Engineering II Laboratory", units="1", status="Compulsory", outline=False),
   dict(level=200, sem=2, code="EEG 222", title="Fundamentals of Electrical Engineering II", units="2", status="Compulsory", outline=False,
        subject=("hardware/index", "Hardware")),
+  # No outline in the programme document: the usual switching-and-logic topics (his call, 2026-12-17).
   dict(level=200, sem=2, code="EEG 224", title="Introduction to Switching and Logic Systems", units="2", status="Compulsory", outline=False,
-       subject=("how-computers-work/index", "How Computers Work")),
+       subject=("how-computers-work/index", "How Computers Work"), topics=[
+    ("Number systems and binary", ["mathematics/01-core/01-numbers/01-number-bases/02-binary"]),
+    ("Binary codes and data representation", ["computer-architecture/02-data-representation"]),
+    ("Logic gates", ["how-computers-work/04-logic/01-gates-from-transistors"]),
+    ("Boolean algebra", ["how-computers-work/04-logic/02-boolean-algebra"]),
+    ("Karnaugh maps", ["how-computers-work/04-logic/03-karnaugh-maps"]),
+    ("NAND and NOR as universal gates", ["how-computers-work/04-logic/04-universal-gates"]),
+    ("Multiplexers and decoders", ["how-computers-work/05-combinational/01-multiplexers-and-decoders"]),
+    ("Adders", ["how-computers-work/05-combinational/02-adders"]),
+    ("Multipliers and comparators", ["how-computers-work/05-combinational/03-multipliers-and-comparators"]),
+    ("The arithmetic logic unit", ["how-computers-work/05-combinational/04-the-alu"]),
+    ("Latches and flip-flops", ["how-computers-work/06-memory/01-latches-and-flip-flops"]),
+    ("Registers and counters", ["how-computers-work/06-memory/02-registers-and-counters"]),
+  ]),
   dict(level=200, sem=2, code="MEG 222", title="Fundamentals of Fluid Mechanics", units="2", status="Compulsory", outline=False,
        subject=("continuum-mechanics/index", "Continuum Mechanics")),
   # ---------------- 300 Level, first semester ----------------
@@ -1310,6 +1324,8 @@ def main():
             L += [f"**{c['code']} has no list of topics to study.**", ""]
         elif c.get("outline", True):
             L += [f"**This page is the contents of {c['code']}: every topic in the course outline, the lessons that teach it, and every part of each lesson you read.**", ""]
+        elif c.get("topics"):
+            L += [f"**This page is the contents of {c['code']}: the topics a course with this name usually covers, the lessons that teach them, and every part of each lesson you read.**", ""]
         else:
             L += [f"**{c['code']} has no course outline in the departmental document. Its details are below.**", ""]
         L += [f"- **Level:** {c['level']} Level, {SEM[c['sem']]}" + (" (a service course for non-engineering departments)" if c.get("service") else ""),
@@ -1342,7 +1358,8 @@ def main():
             L += ["## How the course runs" if c.get("topics") else "## What the course is", "", c["note"], ""]
         L += ["## About this page", "",
               "The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own."
-              + (" The topics are listed in the order you learn them, which is not always the order of the official outline." if c.get("topics") else "")
+              + (" The programme document gives this course no outline, so its topics are the usual ones for a course of this name." if c.get("topics") and not c.get("outline", True) else "")
+              + (" The topics are listed in the order you learn them, which is not always the order of the official outline." if c.get("topics") and c.get("outline", True) else "")
               + " A topic marked *not written yet* has no lesson in the vault yet."
               + (" A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written." if c.get("topics") else "")
               + (" *(Asked in past papers)* is only shown where a question bank has a question on it." if c["code"] in SUBTOPICS else ""),
