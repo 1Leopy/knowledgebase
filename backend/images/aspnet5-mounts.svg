@@ -1,0 +1,60 @@
+<svg role="img" width="508pt" height="225pt"
+ viewBox="0.00 0.00 508.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>Three mounts, one service: the v1 mapping method is called on /menu and on /v1/menu, the v2 method on /v2/menu, 8 operations each, so with 6 orders and 2 root operations the pin is 32.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.74 490.23,-206.74 490.23,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M140.85,-188.74C140.85,-188.74 12,-188.74 12,-188.74 6,-188.74 0,-182.74 0,-176.74 0,-176.74 0,-150.16 0,-150.16 0,-144.16 6,-138.16 12,-138.16 12,-138.16 140.85,-138.16 140.85,-138.16 146.85,-138.16 152.85,-144.16 152.85,-150.16 152.85,-150.16 152.85,-176.74 152.85,-176.74 152.85,-182.74 146.85,-188.74 140.85,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="76.43" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="76.43" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">old address, v1 shape</text>
+<text xml:space="preserve" text-anchor="middle" x="76.43" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 operations</text>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M311.48,-106.16C311.48,-106.16 141.38,-106.16 141.38,-106.16 135.38,-106.16 129.38,-100.16 129.38,-94.16 129.38,-94.16 129.38,-81.08 129.38,-81.08 129.38,-75.08 135.38,-69.08 141.38,-69.08 141.38,-69.08 311.48,-69.08 311.48,-69.08 317.48,-69.08 323.48,-75.08 323.48,-81.08 323.48,-81.08 323.48,-94.16 323.48,-94.16 323.48,-100.16 317.48,-106.16 311.48,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="226.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one MenuService</text>
+<text xml:space="preserve" text-anchor="middle" x="226.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one repository, one database</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M126.79,-137.66C144.49,-128.95 164.25,-119.22 181.48,-110.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="182.41,-113.41 188.35,-107.36 179.94,-108.38 182.41,-113.41"/>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M262.73,-188.74C262.73,-188.74 190.12,-188.74 190.12,-188.74 184.12,-188.74 178.12,-182.74 178.12,-176.74 178.12,-176.74 178.12,-150.16 178.12,-150.16 178.12,-144.16 184.12,-138.16 190.12,-138.16 190.12,-138.16 262.73,-138.16 262.73,-138.16 268.73,-138.16 274.73,-144.16 274.73,-150.16 274.73,-150.16 274.73,-176.74 274.73,-176.74 274.73,-182.74 268.73,-188.74 262.73,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="226.43" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/v1/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="226.43" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MapMenuV1</text>
+<text xml:space="preserve" text-anchor="middle" x="226.43" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 operations</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M226.43,-137.87C226.43,-130.83 226.43,-123.12 226.43,-115.93"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="229.23,-116.07 226.43,-108.07 223.63,-116.07 229.23,-116.07"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M384.73,-188.74C384.73,-188.74 312.12,-188.74 312.12,-188.74 306.12,-188.74 300.12,-182.74 300.12,-176.74 300.12,-176.74 300.12,-150.16 300.12,-150.16 300.12,-144.16 306.12,-138.16 312.12,-138.16 312.12,-138.16 384.73,-138.16 384.73,-138.16 390.73,-138.16 396.73,-144.16 396.73,-150.16 396.73,-150.16 396.73,-176.74 396.73,-176.74 396.73,-182.74 390.73,-188.74 384.73,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/v2/menu</text>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">MapMenuV2</text>
+<text xml:space="preserve" text-anchor="middle" x="348.43" y="-144.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 operations</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M307.46,-137.66C293.46,-129.19 277.87,-119.75 264.13,-111.44"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="265.88,-109.22 257.58,-107.48 262.98,-114.01 265.88,-109.22"/>
+</g>
+<g id="node6" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M377.6,-37.08C377.6,-37.08 259.25,-37.08 259.25,-37.08 253.25,-37.08 247.25,-31.08 247.25,-25.08 247.25,-25.08 247.25,-12 247.25,-12 247.25,-6 253.25,0 259.25,0 259.25,0 377.6,0 377.6,0 383.6,0 389.6,-6 389.6,-12 389.6,-12 389.6,-25.08 389.6,-25.08 389.6,-31.08 383.6,-37.08 377.6,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="318.43" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">8 x 3 + 6 + 2 = 32</text>
+<text xml:space="preserve" text-anchor="middle" x="318.43" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">14 reads + 18 writes</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M251.08,-68.64C261.91,-60.75 274.76,-51.38 286.33,-42.94"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="287.67,-45.43 292.48,-38.46 284.37,-40.91 287.67,-45.43"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M460.23,-106.16C460.23,-106.16 360.62,-106.16 360.62,-106.16 354.62,-106.16 348.62,-100.16 348.62,-94.16 348.62,-94.16 348.62,-81.08 348.62,-81.08 348.62,-75.08 354.62,-69.08 360.62,-69.08 360.62,-69.08 460.23,-69.08 460.23,-69.08 466.23,-69.08 472.23,-75.08 472.23,-81.08 472.23,-81.08 472.23,-94.16 472.23,-94.16 472.23,-100.16 466.23,-106.16 460.23,-106.16"/>
+<text xml:space="preserve" text-anchor="middle" x="410.43" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/orders 6 + root 2</text>
+<text xml:space="preserve" text-anchor="middle" x="410.43" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">not versioned</text>
+</g>
+<g id="edge5" class="edge">
+<path fill="none" stroke="#1f2933" d="M385.77,-68.64C374.94,-60.75 362.09,-51.38 350.52,-42.94"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="352.48,-40.91 344.37,-38.46 349.18,-45.43 352.48,-40.91"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg role="img" width="358pt" height="274pt"
+ viewBox="0.00 0.00 358.00 274.00" xmlns="http://www.w3.org/2000/svg">
+<title>Docs read from types: an IResult handler tells the generator nothing about its body, a TypedResults handler names its body, so 7 of the 8 menu operations gain a body schema; NewDish turns 3 attributes into 5 schema keywords.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 256.24)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-256.24 340.35,-256.24 340.35,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M236.85,-238.24C236.85,-238.24 85.5,-238.24 85.5,-238.24 79.5,-238.24 73.5,-232.24 73.5,-226.24 73.5,-226.24 73.5,-199.66 73.5,-199.66 73.5,-193.66 79.5,-187.66 85.5,-187.66 85.5,-187.66 236.85,-187.66 236.85,-187.66 242.85,-187.66 248.85,-193.66 248.85,-199.66 248.85,-199.66 248.85,-226.24 248.85,-226.24 248.85,-232.24 242.85,-238.24 236.85,-238.24"/>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-220.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Results.Ok returns IResult</text>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-207.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">body schema: unknown</text>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-193.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">0 of 8 menu operations</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M310.35,-144.41C310.35,-144.41 12,-144.41 12,-144.41 6,-144.41 0,-138.41 0,-132.41 0,-132.41 0,-105.83 0,-105.83 0,-99.83 6,-93.83 12,-93.83 12,-93.83 310.35,-93.83 310.35,-93.83 316.35,-93.83 322.35,-99.83 322.35,-105.83 322.35,-105.83 322.35,-132.41 322.35,-132.41 322.35,-138.41 316.35,-144.41 310.35,-144.41"/>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-127.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TypedResults.Ok returns Ok of Envelope of DishV2</text>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-113.52" font-family="Helvetica,Arial,sans-serif" font-size="13.00">body schema: named</text>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-100.02" font-family="Helvetica,Arial,sans-serif" font-size="13.00">7 of 8, DELETE 204 has no body</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M161.18,-187.34C161.18,-177.15 161.18,-165.16 161.18,-154.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="163.98,-154.31 161.18,-146.31 158.38,-154.31 163.98,-154.31"/>
+<text xml:space="preserve" text-anchor="middle" x="215.18" y="-161.21" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">change the return type</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M310.35,-50.58C310.35,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 310.35,0 310.35,0 316.35,0 322.35,-6 322.35,-12 322.35,-12 322.35,-38.58 322.35,-38.58 322.35,-44.58 316.35,-50.58 310.35,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">NewDish attributes: Required, StringLength, Range</text>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">schema: required, minLength, maxLength,</text>
+<text xml:space="preserve" text-anchor="middle" x="161.18" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">minimum, maximum = 5 keywords</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" stroke-dasharray="5,2" d="M161.18,-93.51C161.18,-83.32 161.18,-71.33 161.18,-60.32"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="163.98,-60.48 161.18,-52.48 158.38,-60.48 163.98,-60.48"/>
+<text xml:space="preserve" text-anchor="middle" x="184.43" y="-67.38" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">inputs too</text>
+</g>
+</g>
+</svg>

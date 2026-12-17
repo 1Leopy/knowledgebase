@@ -1,0 +1,50 @@
+<svg role="img" width="1012pt" height="87pt"
+ viewBox="0.00 0.00 1012.00 87.00" xmlns="http://www.w3.org/2000/svg">
+<title>Retiring v1: Deprecation at 1 January 2027, Sunset 181 days later on 1 July 2027, while the access log shows v1 traffic falling from 70 percent to 20 percent to 0.75 percent.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 68.58)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-68.58 994.25,-68.58 994.25,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M261.6,-50.58C261.6,-50.58 12,-50.58 12,-50.58 6,-50.58 0,-44.58 0,-38.58 0,-38.58 0,-12 0,-12 0,-6 6,0 12,0 12,0 261.6,0 261.6,0 267.6,0 273.6,-6 273.6,-12 273.6,-12 273.6,-38.58 273.6,-38.58 273.6,-44.58 267.6,-50.58 261.6,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Jan 2027</text>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Deprecation: @1798761600</text>
+<text xml:space="preserve" text-anchor="middle" x="136.8" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Sunset + Link headers on every v1 answer</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M427.7,-43.83C427.7,-43.83 317.6,-43.83 317.6,-43.83 311.6,-43.83 305.6,-37.83 305.6,-31.83 305.6,-31.83 305.6,-18.75 305.6,-18.75 305.6,-12.75 311.6,-6.75 317.6,-6.75 317.6,-6.75 427.7,-6.75 427.7,-6.75 433.7,-6.75 439.7,-12.75 439.7,-18.75 439.7,-18.75 439.7,-31.83 439.7,-31.83 439.7,-37.83 433.7,-43.83 427.7,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="372.65" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">week 1</text>
+<text xml:space="preserve" text-anchor="middle" x="372.65" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">840 of 1200 = 70%</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M274.17,-25.29C281.47,-25.29 288.67,-25.29 295.65,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="295.5,-28.09 303.5,-25.29 295.5,-22.49 295.5,-28.09"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M593.8,-43.83C593.8,-43.83 483.7,-43.83 483.7,-43.83 477.7,-43.83 471.7,-37.83 471.7,-31.83 471.7,-31.83 471.7,-18.75 471.7,-18.75 471.7,-12.75 477.7,-6.75 483.7,-6.75 483.7,-6.75 593.8,-6.75 593.8,-6.75 599.8,-6.75 605.8,-12.75 605.8,-18.75 605.8,-18.75 605.8,-31.83 605.8,-31.83 605.8,-37.83 599.8,-43.83 593.8,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="538.75" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">week 8</text>
+<text xml:space="preserve" text-anchor="middle" x="538.75" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">300 of 1500 = 20%</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M439.92,-25.29C447.18,-25.29 454.6,-25.29 461.96,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="461.72,-28.09 469.72,-25.29 461.72,-22.49 461.72,-28.09"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M768.9,-50.58C768.9,-50.58 649.8,-50.58 649.8,-50.58 643.8,-50.58 637.8,-44.58 637.8,-38.58 637.8,-38.58 637.8,-12 637.8,-12 637.8,-6 643.8,0 649.8,0 649.8,0 768.9,0 768.9,0 774.9,0 780.9,-6 780.9,-12 780.9,-12 780.9,-38.58 780.9,-38.58 780.9,-44.58 774.9,-50.58 768.9,-50.58"/>
+<text xml:space="preserve" text-anchor="middle" x="709.35" y="-33.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">week 20</text>
+<text xml:space="preserve" text-anchor="middle" x="709.35" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">12 of 1600 = 0.75%</text>
+<text xml:space="preserve" text-anchor="middle" x="709.35" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">email the last callers</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M606.39,-25.29C613.5,-25.29 620.8,-25.29 628.05,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="627.69,-28.09 635.69,-25.29 627.69,-22.49 627.69,-28.09"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M964.25,-43.83C964.25,-43.83 824.9,-43.83 824.9,-43.83 818.9,-43.83 812.9,-37.83 812.9,-31.83 812.9,-31.83 812.9,-18.75 812.9,-18.75 812.9,-12.75 818.9,-6.75 824.9,-6.75 824.9,-6.75 964.25,-6.75 964.25,-6.75 970.25,-6.75 976.25,-12.75 976.25,-18.75 976.25,-18.75 976.25,-31.83 976.25,-31.83 976.25,-37.83 970.25,-43.83 964.25,-43.83"/>
+<text xml:space="preserve" text-anchor="middle" x="894.58" y="-26.44" font-family="Helvetica,Arial,sans-serif" font-size="13.00">1 Jul 2027, 181 days on</text>
+<text xml:space="preserve" text-anchor="middle" x="894.58" y="-12.94" font-family="Helvetica,Arial,sans-serif" font-size="13.00">v1 answers 410 Gone</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M781.45,-25.29C788.6,-25.29 795.91,-25.29 803.22,-25.29"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="802.95,-28.09 810.95,-25.29 802.95,-22.49 802.95,-28.09"/>
+</g>
+</g>
+</svg>

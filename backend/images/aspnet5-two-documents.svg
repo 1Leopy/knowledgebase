@@ -1,0 +1,45 @@
+<svg role="img" width="399pt" height="225pt"
+ viewBox="0.00 0.00 399.00 225.00" xmlns="http://www.w3.org/2000/svg">
+<title>Two documents, one app: v1 lists 24 operations of which 16 are marked deprecated, v2 lists 16, the 8 orders and root operations appear in both, and 24 + 16 - 8 = 32 distinct.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 206.74)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-206.74 380.6,-206.74 380.6,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M209.1,-119.66C209.1,-119.66 12,-119.66 12,-119.66 6,-119.66 0,-113.66 0,-107.66 0,-107.66 0,-81.08 0,-81.08 0,-75.08 6,-69.08 12,-69.08 12,-69.08 209.1,-69.08 209.1,-69.08 215.1,-69.08 221.1,-75.08 221.1,-81.08 221.1,-81.08 221.1,-107.66 221.1,-107.66 221.1,-113.66 215.1,-119.66 209.1,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="110.55" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">openapi/v1.json</text>
+<text xml:space="preserve" text-anchor="middle" x="110.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/menu 8 + /v1/menu 8 deprecated</text>
+<text xml:space="preserve" text-anchor="middle" x="110.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ shared 8 = 24</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M285.85,-37.08C285.85,-37.08 129.25,-37.08 129.25,-37.08 123.25,-37.08 117.25,-31.08 117.25,-25.08 117.25,-25.08 117.25,-12 117.25,-12 117.25,-6 123.25,0 129.25,0 129.25,0 285.85,0 285.85,0 291.85,0 297.85,-6 297.85,-12 297.85,-12 297.85,-25.08 297.85,-25.08 297.85,-31.08 291.85,-37.08 285.85,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="207.55" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">24 + 16 &#45; 8 = 32</text>
+<text xml:space="preserve" text-anchor="middle" x="207.55" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">the pin, counted twice over</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M143.12,-68.58C153.84,-60.42 165.72,-51.38 176.34,-43.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="177.93,-45.6 182.6,-38.53 174.54,-41.15 177.93,-45.6"/>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M350.6,-119.66C350.6,-119.66 258.5,-119.66 258.5,-119.66 252.5,-119.66 246.5,-113.66 246.5,-107.66 246.5,-107.66 246.5,-81.08 246.5,-81.08 246.5,-75.08 252.5,-69.08 258.5,-69.08 258.5,-69.08 350.6,-69.08 350.6,-69.08 356.6,-69.08 362.6,-75.08 362.6,-81.08 362.6,-81.08 362.6,-107.66 362.6,-107.66 362.6,-113.66 356.6,-119.66 350.6,-119.66"/>
+<text xml:space="preserve" text-anchor="middle" x="304.55" y="-102.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">openapi/v2.json</text>
+<text xml:space="preserve" text-anchor="middle" x="304.55" y="-88.77" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/v2/menu 8</text>
+<text xml:space="preserve" text-anchor="middle" x="304.55" y="-75.27" font-family="Helvetica,Arial,sans-serif" font-size="13.00">+ shared 8 = 16</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M271.98,-68.58C261.26,-60.42 249.38,-51.38 238.76,-43.3"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="240.56,-41.15 232.5,-38.53 237.17,-45.6 240.56,-41.15"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M275.35,-188.74C275.35,-188.74 139.75,-188.74 139.75,-188.74 133.75,-188.74 127.75,-182.74 127.75,-176.74 127.75,-176.74 127.75,-163.66 127.75,-163.66 127.75,-157.66 133.75,-151.66 139.75,-151.66 139.75,-151.66 275.35,-151.66 275.35,-151.66 281.35,-151.66 287.35,-157.66 287.35,-163.66 287.35,-163.66 287.35,-176.74 287.35,-176.74 287.35,-182.74 281.35,-188.74 275.35,-188.74"/>
+<text xml:space="preserve" text-anchor="middle" x="207.55" y="-171.35" font-family="Helvetica,Arial,sans-serif" font-size="13.00">shared, no group name</text>
+<text xml:space="preserve" text-anchor="middle" x="207.55" y="-157.85" font-family="Helvetica,Arial,sans-serif" font-size="13.00">/orders 6 + root 2 = 8</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M184.07,-151.33C173.95,-143.63 161.83,-134.4 150.38,-125.68"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="152.24,-123.58 144.18,-120.97 148.85,-128.04 152.24,-123.58"/>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M231.03,-151.33C241.15,-143.63 253.27,-134.4 264.72,-125.68"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="266.25,-128.04 270.92,-120.97 262.86,-123.58 266.25,-128.04"/>
+</g>
+</g>
+</svg>
