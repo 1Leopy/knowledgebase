@@ -5,15 +5,43 @@ kind: guide
 
 # LAG-SSG 552: Differential Geometry
 
-**LAG-SSG 552 is a 500 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 552: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 500 Level, second semester
 - **Units:** 2
 - **Status:** Elective
 - **Option:** Option 1: Multiphysical Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[computer-graphics/19-curves-1|Curves in the plane and in space: definitions and parametrisations]]**
+   - [[computer-graphics/19-curves-1#What Bézier curves are|What Bézier curves are]]
+   - [[computer-graphics/19-curves-1#The five parts of curves|The five parts of curves]]
+   - [[computer-graphics/19-curves-1#From a line to a curve|From a line to a curve]]
+   - [[computer-graphics/19-curves-1#A nice way to see it: three line steps|A nice way to see it: three line steps]]
+   - [[computer-graphics/19-curves-1#The three steps, with numbers|The three steps, with numbers]]
+   - [[computer-graphics/19-curves-1#Which points are the end points?|Which points are the end points?]]
+   - [[computer-graphics/19-curves-1#Fixed points and temporary points|Fixed points and temporary points]]
+   - [[computer-graphics/19-curves-1#Freeze t, one value at a time|Freeze t, one value at a time]]
+   - [[computer-graphics/19-curves-1#Freezing t: the numbers|Freezing t: the numbers]]
+   - [[computer-graphics/19-curves-1#Is C always between Q and R?|Is C always between Q and R?]]
+   - [[computer-graphics/19-curves-1#Why do we even need the last step?|Why do we even need the last step?]]
+   - [[computer-graphics/19-curves-1#Why it bends: three walkers|Why it bends: three walkers]]
+   - [[computer-graphics/19-curves-1#Why it bends: the rounded corner|Why it bends: the rounded corner]]
+   - [[computer-graphics/19-curves-1#So what does C(t) signify?|So what does C(t) signify?]]
+   - [[computer-graphics/19-curves-1#Worked example 1: a plain case at $t = \frac{1}{4}$|Worked examples]] (5): start at the first and work through all 5
+2. Calculus of Euclidean space and of manifolds (not written yet)
+3. **[[mathematics/06-calculus/04-calculus-3/08-calculus-of-variations|Elements of the calculus of variations]]** *(Coming soon)*
+4. Shape and curvature; osculating circles and spheres, evolutes and involutes (not written yet)
+5. The fundamental theorem of plane and space curves (not written yet)
+6. Regular and ruled surfaces; the first and second fundamental forms (not written yet)
+7. Differentiable and Riemannian manifolds (not written yet)
+8. Cohomology, integral and spectral geometry, knots and links (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

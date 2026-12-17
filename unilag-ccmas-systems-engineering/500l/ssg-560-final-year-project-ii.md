@@ -10,10 +10,11 @@ kind: guide
 - **Level:** 500 Level, second semester
 - **Units:** 3
 - **Status:** Compulsory
+- **Prerequisite:** SSG 530 (the handbook's code; the first half is SSG 531)
 
 ## What the course is
 
-This is the second half of the project started in [[unilag-ccmas-systems-engineering/500l/ssg-531-final-year-project-i|SSG 531]].
+The design and execution phase of the capstone project begun in [[unilag-ccmas-systems-engineering/500l/ssg-531-final-year-project-i|SSG 531]]: analysis, simulation, optimisation and prototyping. For a multidisciplinary project, a deep dive into how the theory meets the design and prototyping decisions is essential. For the write-up, see [[research/25-project-and-final-year-reports|project and final-year reports]].
 
 ## About this page
 

@@ -5,15 +5,28 @@ kind: guide
 
 # LAG-SSG 564: Facilities Planning
 
-**LAG-SSG 564 is a 500 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 564: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 500 Level, second semester
 - **Units:** 3
 - **Status:** Elective
 - **Option:** Option 3: Industrial Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[facility-planning/01-what-facility-planning-is|Facility planning]]** *(Coming soon)*
+2. Facility location: site selection, factor rating and cost-profit-volume analysis (not written yet)
+3. Continuous facility location: rectilinear, minisum and minimax problems (not written yet)
+4. **[[facility-planning/02-facility-layout|Flow, space and activity relationships]]** *(Coming soon)*
+5. **[[facility-planning/03-material-handling-systems-design|Designing materials handling systems and selecting equipment]]** *(Coming soon)*
+6. **[[facility-planning/04-analytical-layout-procedures|Layout generation: pairwise exchange and graph-based methods]]** *(Coming soon)*
+7. **[[facility-planning/05-computerised-layout-approaches|Computerised layout: CRAFT, MCRAFT, BLOCPLAN, LOGIC and CORELAP]]** *(Coming soon)*
+8. **[[production-planning-and-inventory-control/11-warehouse-control|Storage and warehouse layout design]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

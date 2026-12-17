@@ -5,15 +5,39 @@ kind: guide
 
 # LAG-SSG 573: Image Processing
 
-**LAG-SSG 573 is a 500 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 573: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 500 Level, first semester
 - **Units:** 3
 - **Status:** Elective
 - **Option:** Option 4: Electronics and Control Systems
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[image-processing/01-what-image-processing-is|What image processing is and its applications]]** *(Coming soon)*
+2. **[[image-processing/04-digitising-images|Digital image basics: sampling and quantisation]]** *(Coming soon)*
+3. **[[image-processing/05-geometric-processing|Image transforms]]** *(Coming soon)*
+4. **[[image-processing/06-algebraic-processing|Image enhancement]]** *(Coming soon)*
+5. **[[image-processing/07-spatial-filtering|Linear and non-linear filtering, restoration and denoising]]** *(Coming soon)*
+6. **[[image-processing/09-segmentation|Segmentation]]** *(Coming soon)*
+7. **[[image-processing/10-describing-lines-and-shapes|Feature extraction]]** *(Coming soon)*
+8. Image compression: lossless, lossy and the standards (not written yet)
+9. **[[image-processing/12-scene-analysis|Image recognition and classification]]** *(Coming soon)*
+10. **[[machine-learning/09-computer-vision/01-cnns|Deep learning for images]]**
+   - [[machine-learning/09-computer-vision/01-cnns#What a CNN is|What a CNN is]]
+   - [[machine-learning/09-computer-vision/01-cnns#Why not just use a plain fully-connected layer on raw pixels?|Why not just use a plain fully-connected layer on raw pixels?]]
+   - [[machine-learning/09-computer-vision/01-cnns#The convolution operation|The convolution operation]]
+   - [[machine-learning/09-computer-vision/01-cnns#Layers get more abstract with depth|Layers get more abstract with depth]]
+   - [[machine-learning/09-computer-vision/01-cnns#Pooling — shrinking the representation|Pooling — shrinking the representation]]
+   - [[machine-learning/09-computer-vision/01-cnns#Vision Transformers — the newer alternative|Vision Transformers — the newer alternative]]
+   - [[machine-learning/09-computer-vision/01-cnns#Gotchas|Gotchas]]
+11. Registration, 3D processing, fusion and medical imaging (not written yet)
+12. **[[image-processing/13-image-processing-software-and-hardware|Tools: OpenCV and MATLAB]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].
