@@ -15,7 +15,7 @@ The rest of this page is about the first kind.
 
 - **CPE 401:** typical 8-bit and 16-bit microprocessors, memory interfacing and address decoding, I/O interfacing and bus timing → [[embedded/index|Embedded Systems]] lessons 04–09 and [[assembly/index|Assembly]] part 4 (stubs).
 
-## New subjects proposed (18)
+## New subjects (19, scaffolded 2026-12-17)
 
 | # | Subject | Courses it serves | Topics now untaught |
 |---|---|---|---|
@@ -36,11 +36,12 @@ The rest of this page is about the first kind.
 | 15 | **Engineering Law** | GET 502 | common law, contracts, torts, patents and designs, company and labour law (7) |
 | 16 | **Engineering Drawing and Workshop Practice** | GET 102, LAG-GET 101/102 | isometric, sectioning, sketching, sheet metal; measuring tools, hand tools, welding, machine shop (~9) |
 | 17 | **Nigerian Studies** | GST 112, GST 312 | Nigerian history and nation building; peace, conflict and security (~18) |
-| 18 | **Spreadsheets (Excel)** | LAG-GET, LAG-SSG 355, 356 | Excel, add-ins and Solver for OR and optimisation (tool subject, set-up lesson 01) |
+| 18 | **Excel (Spreadsheets)** | LAG-GET, LAG-SSG 355, 356 | Excel, add-ins and Solver for OR and optimisation (tool subject, set-up lesson 01) |
+| 19 | **Nonlinear Dynamics and Chaos** | LAG-SSG 553 | bifurcations, strange attractors, Poincaré and Lorenz maps, period doubling, fractals, multiscale perturbation (5) |
 
 ## Topics that go into subjects that already exist
 
-- **mathematics:** quadratics, binomial theorem, conic sections (MTH 101, LAG-GET); special functions, Bessel and Legendre, integral transforms (GET 210, 302); curvilinear coordinates, Gauss, Green and Stokes (GET 301, SSG 321); Hessian, Lagrange and KKT, quadratic and geometric programming (LAG-SSG 356); differential geometry (LAG-SSG 552, 6 topics); chaos and bifurcations (LAG-SSG 553, 5 topics: could become a **Nonlinear Dynamics** subject instead).
+- **mathematics:** quadratics, binomial theorem, conic sections (MTH 101, LAG-GET); special functions, Bessel and Legendre, integral transforms (GET 210, 302); curvilinear coordinates, Gauss, Green and Stokes (GET 301, SSG 321); Hessian, Lagrange and KKT, quadratic and geometric programming (LAG-SSG 356); differential geometry (LAG-SSG 552, 6 topics); chaos and bifurcations moved to the new Nonlinear Dynamics and Chaos subject.
 - **english-writing:** GST 111 (sounds, word formation, essays, public speaking) and GET 304 (communication).
 - **problem-solving** or a small **Logic and Philosophy** subject: GST 212 and GST 111 logic (syllogisms, fallacies, critical thinking).
 - **engineers-in-society:** GET 101 (the profession), GET 501 (community relations), LAG-SSG 554 (ethics in AI and robotics, 5 topics).
@@ -57,9 +58,10 @@ The rest of this page is about the first kind.
 - **mechatronics / manufacturing-systems-automation:** hydraulic accumulators, logical sensors (LAG-SSG 469). **engineering-design-and-prototyping:** SSG 203 assemblies and motion.
 - **os:** GET 211. **languages/R:** GET 305. **emerging-concepts-and-technologies:** GET 307.
 
-## Questions to settle
+## Decisions (2026-12-17)
 
-1. Do the general studies courses (GST 111, 112, 212, 312) and the 100-level sciences (physics, chemistry) belong in the vault, or only the engineering ones?
-2. Energy Engineering as one subject, or Energy Systems and Energy Management as two? Together they hold about 30 topics.
-3. Chaos and differential geometry: sections of mathematics, or subjects of their own?
-4. Which subjects come first? Suggested order by how many courses each serves: Energy Engineering, Physics, Thermodynamics, Fluid Mechanics, Circuit Theory, then the rest.
+1. General studies and the 100-level sciences belong in the vault.
+2. Energy Engineering is one subject in five parts (energy systems, renewables and the grid, modelling, efficiency, auditing).
+3. Chaos (LAG-SSG 553) became its own subject, **Nonlinear Dynamics and Chaos**: it is applied, simulation-heavy and links to control. Differential geometry (LAG-SSG 552) stays a planned section of mathematics, as calculus of curves and surfaces.
+4. All 19 new subjects are scaffolded as stubs (337 lessons). Still open: which to write first. Suggested order by how many courses each serves: Energy Engineering, Physics, Thermodynamics, Fluid Mechanics, Circuit Theory, then the rest.
+5. Still to do: the topics placed into existing subjects (list above) need stub lessons in those subjects, and both guide pages need re-running so their topics link to the new lessons.
