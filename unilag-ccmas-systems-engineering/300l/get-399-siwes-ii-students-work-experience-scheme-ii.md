@@ -5,11 +5,15 @@ kind: guide
 
 # GET 399: SIWES II: Students Work Experience Scheme II
 
-**GET 399 is a 300 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**GET 399 has no list of topics to study. Its details are below.**
 
 - **Level:** 300 Level, second semester
 - **Units:** 4 (12 weeks, credited in the 400 Level second semester)
 - **Status:** Compulsory
+
+## What the course is
+
+Twelve weeks of work experience in industry in the long vacation after 300 Level, ending with a written report ([[research/24-siwes-and-internship-reports|how to write it]]). The activities include welding and fabrication, automobile repairs, lathe and milling operations, machine tool maintenance, furniture making, and mechanical design with CAD tools such as SolidWorks.
 
 ## About this page
 

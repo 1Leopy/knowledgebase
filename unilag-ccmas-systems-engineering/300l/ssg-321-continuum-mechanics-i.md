@@ -5,14 +5,65 @@ kind: guide
 
 # SSG 321: Continuum Mechanics I
 
-**SSG 321 is a 300 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of SSG 321: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 2
 - **Status:** Elective
+- **Prerequisite:** GET 301, GET 302
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces|Linear independence, basis vectors and dimension]]**
+   - [[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces#1. Why this exists|1. Why this exists]]
+   - [[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces#2. The definition|2. The definition]]
+   - [[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces#3. Independence, basis, dimension|3. Independence, basis, dimension]]
+   - [[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces#4. The two spaces of a matrix|4. The two spaces of a matrix]]
+   - [[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces#5. The abstraction earning its keep|5. The abstraction earning its keep]]
+   - [[mathematics/04-linear-algebra/04-vector-spaces/01-vector-spaces#Worked example — runnable|Worked example — runnable]]
+2. **[[continuum-mechanics/02-index-notation-and-tensors|Index notation and tensors: the summation convention, products, tensors as linear transformations, invariants and decompositions]]**
+   - [[continuum-mechanics/02-index-notation-and-tensors#Why index notation|Why index notation]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Vectors, bases and linear independence|Vectors, bases and linear independence]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#The summation convention|The summation convention]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#The Kronecker delta|The Kronecker delta]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#The Levi-Civita (alternating) symbol|The Levi-Civita (alternating) symbol]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Three ways to multiply two vectors|Three ways to multiply two vectors]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Dyads and matrices|Dyads and matrices]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Changing basis: coordinate transformations|Changing basis: coordinate transformations]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Vectors are not matrices|Vectors are not matrices]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#What a tensor actually is|What a tensor actually is]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Operations|Operations]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Eigenvalues, principal values, invariants|Eigenvalues, principal values, invariants]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Tensor calculus|Tensor calculus]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Practical advice|Practical advice]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Words used in this note|Words used in this note]]
+   - [[continuum-mechanics/02-index-notation-and-tensors#Check yourself|Check yourself]]
+3. Cartesian and curvilinear orthogonal coordinates (not written yet)
+4. **[[mathematics/06-calculus/07-vector-calculus/02-vector-fields-divergence-and-curl|Differentiating vectors and tensors: gradient, divergence and curl]]** *(Coming soon)*
+5. The integral theorems of Stokes and Gauss (not written yet)
+6. **[[continuum-mechanics/06-conservation-laws|The laws of thermodynamics for continua]]**
+   - [[continuum-mechanics/06-conservation-laws#The pattern|The pattern]]
+   - [[continuum-mechanics/06-conservation-laws#1. Conservation of mass|1. Conservation of mass]]
+   - [[continuum-mechanics/06-conservation-laws#2. Balance of linear momentum|2. Balance of linear momentum]]
+   - [[continuum-mechanics/06-conservation-laws#3. Balance of angular momentum|3. Balance of angular momentum]]
+   - [[continuum-mechanics/06-conservation-laws#4. Conservation of energy|4. Conservation of energy]]
+   - [[continuum-mechanics/06-conservation-laws#The second law|The second law]]
+   - [[continuum-mechanics/06-conservation-laws#Counting: why the system is underdetermined|Counting: why the system is underdetermined]]
+   - [[continuum-mechanics/06-conservation-laws#Boundary and initial conditions|Boundary and initial conditions]]
+7. **[[languages/11-matlab/07-symbolic-maths|Symbolic algebra and computed illustrations]]**
+   - [[languages/11-matlab/07-symbolic-maths#What symbolic maths is|What symbolic maths is]]
+   - [[languages/11-matlab/07-symbolic-maths#Where we stopped|Where we stopped]]
+   - [[languages/11-matlab/07-symbolic-maths#Step 1: declare the letter, build the expression|Step 1: declare the letter, build the expression]]
+   - [[languages/11-matlab/07-symbolic-maths#Step 2: expand — four products, then collect like terms|Step 2: expand — four products, then collect like terms]]
+   - [[languages/11-matlab/07-symbolic-maths#Step 3: differentiate and integrate — term by term, and back again|Step 3: differentiate and integrate — term by term, and back again]]
+   - [[languages/11-matlab/07-symbolic-maths#Step 4: solve by the factors, then substitute — the honesty line|Step 4: solve by the factors, then substitute — the honesty line]]
+   - [[languages/11-matlab/07-symbolic-maths#Worked example 1: expand, differentiate, integrate, solve — one polynomial, every move|Worked examples]] (5): start at the first and work through all 5
+   - [[languages/11-matlab/07-symbolic-maths#The MATLAB in this lesson|The MATLAB in this lesson]]
 
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

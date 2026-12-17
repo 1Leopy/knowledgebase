@@ -5,14 +5,40 @@ kind: guide
 
 # LAG-SSG 357: Introduction to Industrial Engineering
 
-**LAG-SSG 357 is a 300 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 357: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 300 Level, first semester
 - **Units:** 2
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. What industrial engineering is and its domain areas (not written yet)
+2. **[[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|Production systems]]** *(Coming soon)*
+3. **[[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|Production planning and control]]** *(Coming soon)*
+4. **[[statistical-quality-control/01-what-statistical-quality-control-is|Total quality management]]** *(Coming soon)*
+5. Logistics and supply chain management (not written yet)
+6. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and ergonomics]]** *(Coming soon)*
+7. **[[planning-and-scheduling/01-what-a-project-is|Project management]]**
+   - [[planning-and-scheduling/01-what-a-project-is#What a project is|What a project is]]
+   - [[planning-and-scheduling/01-what-a-project-is#How the standards bodies say it|How the standards bodies say it]]
+   - [[planning-and-scheduling/01-what-a-project-is#Five bodies, one idea|Five bodies, one idea]]
+   - [[planning-and-scheduling/01-what-a-project-is#Project or operation?|Project or operation?]]
+   - [[planning-and-scheduling/01-what-a-project-is#Worked example 1: the fence against the bakery|Worked examples]] (4): start at the first and work through all 4
+   - [[planning-and-scheduling/01-what-a-project-is#The nine characteristics of a project|The nine characteristics of a project]]
+   - [[planning-and-scheduling/01-what-a-project-is#The nine characteristics: the other four|The nine characteristics: the other four]]
+   - [[planning-and-scheduling/01-what-a-project-is#One word from a term paper to a Mars mission|One word from a term paper to a Mars mission]]
+   - [[planning-and-scheduling/01-what-a-project-is#Reading size against uncertainty|Reading size against uncertainty]]
+   - [[planning-and-scheduling/01-what-a-project-is#Where the named jobs sit|Where the named jobs sit]]
+   - [[planning-and-scheduling/01-what-a-project-is#What moving right or up does to planning|What moving right or up does to planning]]
+8. **[[facility-planning/01-what-facility-planning-is|Facilities and layout design]]** *(Coming soon)*
+9. **[[reliability-engineering/08-maintenance-management|Maintenance management]]** *(Coming soon)*
+10. **[[operations-research/16-decision-support-systems|Information systems and operations management]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].
