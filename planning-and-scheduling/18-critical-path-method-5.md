@@ -122,7 +122,7 @@ The third check is worth knowing: on a simple side path, every activity's float 
 2. **Forward pass, left to right:** $ES = 0$ for an activity with no predecessor, $ES = \max(EF \text{ of predecessors})$, $EF = ES + t$. The last EF is the project time.
 3. **Backward pass, right to left:** the last LF is the project time, $LF = \min(LS \text{ of successors})$, $LS = LF - t$.
 4. **Float (slack):** $LS - ES$, checked by $LF - EF$. Free float $= \min(ES \text{ of successors}) - EF$.
-5. **Answer:** one table of ES, EF, LS, LF and float; the critical path is every activity with float $0$. State the duration and the path in words, and mark the path on the diagram.
+5. **Answer:** the tabular method (lesson 15), one table of ES, EF, LS, LF and float; the critical path is every activity with float $0$. State the duration and the path in words, and mark the path on the diagram.
 
 **Shortcuts and traps:** forward takes the **max**, backward the **min**. Forward slips happen where arrows merge into a box, backward slips where arrows burst out of one. There can be more than one critical path.
 

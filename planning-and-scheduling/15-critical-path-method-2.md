@@ -117,6 +117,29 @@ The activities with **zero float** make the **critical path**: A-B-D-F-G-H, 12 d
 
 Why it matters: a one-day delay on any critical activity delays the whole project by one day. So these are the activities a manager watches. The non-critical ones (C and E) have float the manager can use, for example to move work and smooth out the number of workers needed (lesson 29). A network can have more than one critical path.
 
+## The tabular method
+<!-- bite: 4a71c362-90c9-4050-9687-fb7fa1f930be -->
+
+You can do the whole of CPM in one table, without the diagram. Add a **successors** column, because the backward pass reads it:
+
+| Activity | t | Predecessors | Successors |
+|---|---|---|---|
+| A | 3 | none | B, C |
+| B | 2 | A | D |
+| C | 1 | A | E |
+| D | 3 | B | F |
+| E | 1 | C | F |
+| F | 1 | D, E | G |
+| G | 2 | F | H |
+| H | 1 | G | none |
+
+1. **Forward pass, top to bottom:** ES $=$ largest EF of the predecessors ($0$ if none), EF $=$ ES $+ t$.
+2. **Backward pass, bottom to top:** the last LF is the project time; LF $=$ smallest LS of the successors, LS $=$ LF $- t$. C's only successor is E, with LS $7$, so C's LF is $7$ and its LS is $6$.
+3. **Float** $=$ LS $-$ ES, checked by LF $-$ EF.
+4. **Critical path:** every row with float $0$.
+
+Filled in, it is the fence table under Float above: A-B-D-F-G-H, 12 days.
+
 ## Total float and free float
 <!-- bite: 0ba9d5cd-a47b-475c-9581-bcbb21fbafa1 -->
 
