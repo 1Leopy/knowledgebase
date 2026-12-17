@@ -23,13 +23,13 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[operations-research/07-integer-programming#6. Formulation strength|6. Formulation strength]]
    - [[operations-research/07-integer-programming#7. Why it's hard|7. Why it's hard]]
    - [[operations-research/07-integer-programming#Worked example — LP relaxation vs MILP in SciPy|Worked example — LP relaxation vs MILP in SciPy]]
-2. **[[facility-planning/02-facility-layout|Facility layout]]** *(Coming soon)*
-3. **[[facility-planning/03-material-handling-systems-design|Material handling systems design]]** *(Coming soon)*
-4. **[[facility-planning/04-analytical-layout-procedures|Analytical solution procedures for layout]]** *(Coming soon)*
-5. **[[facility-planning/05-computerised-layout-approaches|Computerised layout approaches]]** *(Coming soon)*
+2. **[[facility-planning/02-facility-layout|Facility layout]]**
+3. **[[facility-planning/03-material-handling-systems-design|Material handling systems design]]**
+4. **[[facility-planning/04-analytical-layout-procedures|Analytical solution procedures for layout]]**
+5. **[[facility-planning/05-computerised-layout-approaches|Computerised layout approaches]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

@@ -45,8 +45,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/05-eigenvalues#Large sparse problems|Large sparse problems]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/05-eigenvalues#The SVD|The SVD]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/05-eigenvalues#Practical notes|Practical notes]]
-7. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|Finite differences]]** *(Coming soon)*
-8. **[[mathematics/07-applied-and-computational/01-numerical-methods/07-difference-equations|Difference equations]]** *(Coming soon)*
+7. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|Finite differences]]**
+8. **[[mathematics/07-applied-and-computational/01-numerical-methods/07-difference-equations|Difference equations]]**
 9. **[[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation|Interpolation]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Two different jobs|Two different jobs]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Polynomial interpolation|Polynomial interpolation]]
@@ -68,6 +68,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

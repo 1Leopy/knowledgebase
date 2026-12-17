@@ -42,7 +42,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/05-stakeholder-analysis#Reading the grid|Reading the grid]]
    - [[engineering-design-and-prototyping/05-stakeholder-analysis#Finding out what they need|Finding out what they need]]
    - [[engineering-design-and-prototyping/05-stakeholder-analysis#When needs conflict|When needs conflict]]
-4. **[[engineers-in-society/05-community-relations|Community relations, communication and change management]]** *(Coming soon)*
+4. **[[engineers-in-society/05-community-relations|Community relations, communication and change management]]**
 5. **[[planning-and-scheduling/06-work-breakdown-structure|Work breakdown structure, deliverables and timelines]]**
    - [[planning-and-scheduling/06-work-breakdown-structure#What a work breakdown structure is|What a work breakdown structure is]]
    - [[planning-and-scheduling/06-work-breakdown-structure#The fence and gate, broken down|The fence and gate, broken down]]
@@ -107,7 +107,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/39-earned-value#The two indices|The two indices]]
    - [[planning-and-scheduling/39-earned-value#Reading all four together|Reading all four together]]
    - [[planning-and-scheduling/39-earned-value#Worked example 2: ahead of schedule, over budget|Worked examples]] (2): start at the first and work through all 2
-12. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and environmental impact in project design]]** *(Coming soon)*
+12. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and environmental impact in project design]]**
 13. **[[engineering-economics/37-projects-1|The project business case: financial, technical and social feasibility]]**
    - [[engineering-economics/37-projects-1#What a project is|What a project is]]
    - [[engineering-economics/37-projects-1#Worked example 1: project, operations, or programme — traced|Worked example 1: project, operations, or programme — traced]]
@@ -128,6 +128,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

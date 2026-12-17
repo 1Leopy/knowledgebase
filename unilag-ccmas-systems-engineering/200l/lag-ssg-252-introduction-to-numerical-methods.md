@@ -47,8 +47,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Choosing a fit|Choosing a fit]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Multidimensional|Multidimensional]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Practical notes|Practical notes]]
-5. **[[mathematics/07-applied-and-computational/01-numerical-methods/09-newtons-divided-difference-interpolation|Newton's divided difference interpolation]]** *(Coming soon)*
-6. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|Finite difference approximations and numerical differentiation]]** *(Coming soon)*
+5. **[[mathematics/07-applied-and-computational/01-numerical-methods/09-newtons-divided-difference-interpolation|Newton's divided difference interpolation]]**
+6. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|Finite difference approximations and numerical differentiation]]**
 7. **[[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules|Numerical integration: Newton-Cotes formulas and Gaussian quadrature]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Why|Why]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Newton–Cotes rules|Newton–Cotes rules]]

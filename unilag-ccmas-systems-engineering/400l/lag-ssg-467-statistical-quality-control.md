@@ -16,15 +16,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[statistical-quality-control/01-what-statistical-quality-control-is|Quality and quality improvement]]** *(Coming soon)*
-2. **[[statistical-quality-control/02-modelling-process-quality|Modelling process quality]]** *(Coming soon)*
-3. **[[statistical-quality-control/03-statistical-process-control|The methods and philosophy of statistical process control]]** *(Coming soon)*
-4. **[[statistical-quality-control/04-control-charts-1|Control charts]]** *(Coming soon)*
-5. **[[statistical-quality-control/06-process-capability|Process and measurement system capability]]** *(Coming soon)*
-6. **[[statistical-quality-control/10-multivariate-process-monitoring|Multivariate process monitoring and control]]** *(Coming soon)*
-7. **[[statistical-quality-control/08-process-improvement|Designed experiments and process optimisation]]** *(Coming soon)*
-8. **[[statistical-quality-control/09-six-sigma|DMAIC]]** *(Coming soon)*
-9. **[[statistical-quality-control/07-acceptance-sampling|Acceptance sampling]]** *(Coming soon)*
+1. **[[statistical-quality-control/01-what-statistical-quality-control-is|Quality and quality improvement]]**
+2. **[[statistical-quality-control/02-modelling-process-quality|Modelling process quality]]**
+3. **[[statistical-quality-control/03-statistical-process-control|The methods and philosophy of statistical process control]]**
+4. **[[statistical-quality-control/04-control-charts-1|Control charts]]**
+5. **[[statistical-quality-control/06-process-capability|Process and measurement system capability]]**
+6. **[[statistical-quality-control/10-multivariate-process-monitoring|Multivariate process monitoring and control]]**
+7. **[[statistical-quality-control/08-process-improvement|Designed experiments and process optimisation]]**
+8. **[[statistical-quality-control/09-six-sigma|DMAIC]]**
+9. **[[statistical-quality-control/07-acceptance-sampling|Acceptance sampling]]**
 
 ## About this page
 

@@ -33,7 +33,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/13-computational-methods-and-fem#Where results go wrong|Where results go wrong]]
    - [[continuum-mechanics/13-computational-methods-and-fem#Tools|Tools]]
    - [[continuum-mechanics/13-computational-methods-and-fem#The honest note|The honest note]]
-3. **[[finite-element-method/08-fea-of-heat-transfer|Finite element analysis of heat transfer]]** *(Coming soon)*
+3. **[[finite-element-method/08-fea-of-heat-transfer|Finite element analysis of heat transfer]]**
 4. **[[continuum-mechanics/11-viscous-fluids-and-navier-stokes|Finite element analysis of fluids]]**
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The Navier–Stokes equations|The Navier–Stokes equations]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The convective term|The convective term]]
@@ -57,6 +57,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

@@ -48,8 +48,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[digital-signal-processing/03-the-frequency-domain#Reading a DFT output|Reading a DFT output]]
    - [[digital-signal-processing/03-the-frequency-domain#Why complex numbers?|Why complex numbers?]]
    - [[digital-signal-processing/03-the-frequency-domain#Key insight|Key insight]]
-5. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|The Laplace transform]]** *(Coming soon)*
-6. **[[mathematics/05-probability-statistics/06-stochastic-processes/02-continuous-time-stochastic-processes|Random processes]]** *(Coming soon)*
+5. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|The Laplace transform]]**
+6. **[[mathematics/05-probability-statistics/06-stochastic-processes/02-continuous-time-stochastic-processes|Random processes]]**
 7. **[[signals-and-systems/20-sampling|Sampled signals and systems]]**
    - [[digital-signal-processing/02-sampling-and-aliasing#Sampling|Sampling]]
    - [[digital-signal-processing/02-sampling-and-aliasing#The Nyquist–Shannon sampling theorem|The Nyquist–Shannon sampling theorem]]

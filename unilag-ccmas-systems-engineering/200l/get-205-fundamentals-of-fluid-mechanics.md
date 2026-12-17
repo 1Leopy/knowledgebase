@@ -26,12 +26,12 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Turbulence|Turbulence]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Compressible flow|Compressible flow]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Computational fluid dynamics|Computational fluid dynamics]]
-2. **[[fluid-mechanics/02-hydrostatic-pressure|Hydrostatics]]** *(Coming soon)*
-3. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|Mass, momentum and energy conservation for a control volume]]** *(Coming soon)*
-4. **[[fluid-mechanics/08-flow-measurement-in-pipes|Flow measurement in pipes]]** *(Coming soon)*
-5. **[[fluid-mechanics/12-dimensional-analysis|Dimensional analysis and similitude]]** *(Coming soon)*
-6. **[[fluid-mechanics/11-ideal-and-two-dimensional-flow|Two-dimensional flows]]** *(Coming soon)*
-7. **[[fluid-mechanics/15-hydropower-systems|Hydropower systems]]** *(Coming soon)*
+2. **[[fluid-mechanics/02-hydrostatic-pressure|Hydrostatics]]**
+3. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|Mass, momentum and energy conservation for a control volume]]**
+4. **[[fluid-mechanics/08-flow-measurement-in-pipes|Flow measurement in pipes]]**
+5. **[[fluid-mechanics/12-dimensional-analysis|Dimensional analysis and similitude]]**
+6. **[[fluid-mechanics/11-ideal-and-two-dimensional-flow|Two-dimensional flows]]**
+7. **[[fluid-mechanics/15-hydropower-systems|Hydropower systems]]**
 
 ## About this page
 

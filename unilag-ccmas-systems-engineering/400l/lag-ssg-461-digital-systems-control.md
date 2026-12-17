@@ -48,12 +48,12 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/49-digital-control-2#Networked and distributed control|Networked and distributed control]]
    - [[control-theory/49-digital-control-2#Worked example 1: ZOH-exact plant, by hand|Worked examples]] (8): start at the first and work through all 8
    - [[control-theory/49-digital-control-2#Runnable check: the velocity-form PI as code|Runnable check: the velocity-form PI as code]]
-4. **[[control-theory/70-digital-control-algorithms|Digital control algorithms]]** *(Coming soon)*
+4. **[[control-theory/70-digital-control-algorithms|Digital control algorithms]]**
 5. **[[hardware/04-microcontrollers|Hardware for implementation: microcontrollers and PLCs]]**
    - [[hardware/04-microcontrollers#The Big Players|The Big Players]]
    - [[hardware/04-microcontrollers#How You Program a Microcontroller|How You Program a Microcontroller]]
    - [[hardware/04-microcontrollers#Clocks and Timing|Clocks and Timing]]
-6. **[[control-theory/71-optimising-and-simulating-control-systems|Optimisation and simulation]]** *(Coming soon)*
+6. **[[control-theory/71-optimising-and-simulating-control-systems|Optimisation and simulation]]**
 7. **[[control-theory/03-modelling-1|Modelling physical systems]]**
    - [[control-theory/03-modelling-1#What a model is|What a model is]]
    - [[control-theory/03-modelling-1#The same equation in different clothes|The same equation in different clothes]]
@@ -66,7 +66,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/03-modelling-1#What zeros mean|What zeros mean]]
    - [[control-theory/03-modelling-1#Right-half-plane zeros in real life|Right-half-plane zeros in real life]]
    - [[control-theory/03-modelling-1#Worked example 1: a tank, from balance to poles|Worked examples]] (4): start at the first and work through all 4
-8. **[[control-theory/72-networked-control-systems|Networked control systems]]** *(Coming soon)*
+8. **[[control-theory/72-networked-control-systems|Networked control systems]]**
 
 ## About this page
 

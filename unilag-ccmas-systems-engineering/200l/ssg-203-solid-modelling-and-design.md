@@ -24,8 +24,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/20-cad-and-simulation#How finite element analysis works|How finite element analysis works]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
-2. **[[engineering-design-and-prototyping/40-assemblies-and-motion-constraints|Component-based design and assemblies with motion constraints]]** *(Coming soon)*
-3. **[[engineering-design-and-prototyping/41-constrained-motion-and-animation|Constrained motion and animation]]** *(Coming soon)*
+2. **[[engineering-design-and-prototyping/40-assemblies-and-motion-constraints|Component-based design and assemblies with motion constraints]]**
+3. **[[engineering-design-and-prototyping/41-constrained-motion-and-animation|Constrained motion and animation]]**
 4. **[[hardware/10-kicad-basics|Electronics modelling: component libraries, schematics and board layout]]**
    - [[hardware/10-kicad-basics#Table of Contents|Table of Contents]]
    - [[hardware/10-kicad-basics#1. The Two Worlds of KiCad|1. The Two Worlds of KiCad]]
@@ -38,8 +38,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[hardware/10-kicad-basics#8. Powering from USB|8. Powering from USB]]
    - [[hardware/10-kicad-basics#9. Crystal Oscillators|9. Crystal Oscillators]]
    - [[hardware/10-kicad-basics#10. How It All Looks in a Schematic|10. How It All Looks in a Schematic]]
-5. **[[engineering-design-and-prototyping/21-cad-packages|Parametric modelling and adaptive design]]** *(Coming soon)*
-6. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Simulation for material optimisation]]** *(Coming soon)*
+5. **[[engineering-design-and-prototyping/21-cad-packages|Parametric modelling and adaptive design]]**
+6. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Simulation for material optimisation]]**
 7. **[[engineering-design-and-prototyping/23-engineering-drawings-and-dfma|Designing for manufacturing]]**
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#What detailed design is|What detailed design is]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#Why drawings still matter in the age of 3D CAD|Why drawings still matter in the age of 3D CAD]]

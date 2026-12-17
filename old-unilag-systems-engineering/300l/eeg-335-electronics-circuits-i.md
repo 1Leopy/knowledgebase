@@ -42,7 +42,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[how-computers-work/02-semiconductors/05-pn-junctions#10. Check your understanding|10. Check your understanding]]
    - [[how-computers-work/02-semiconductors/05-pn-junctions#11. Practice — independent task|11. Practice — independent task]]
    - [[how-computers-work/02-semiconductors/05-pn-junctions#12. Tradeoffs and limits of this model|12. Tradeoffs and limits of this model]]
-3. **[[power-systems-and-power-electronics/10-rectifiers|Rectifiers]]** *(Coming soon)*
+3. **[[power-systems-and-power-electronics/10-rectifiers|Rectifiers]]**
 4. **[[how-computers-work/03-transistors/01-what-a-transistor-is|Transistors]]**
    - [[how-computers-work/03-transistors/01-what-a-transistor-is#1. Why this exists (real-world motivation)|1. Why this exists (real-world motivation)]]
    - [[how-computers-work/03-transistors/01-what-a-transistor-is#2. Terminology|2. Terminology]]
@@ -69,7 +69,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[how-computers-work/03-transistors/02-mosfet-physics#10. Check your understanding|10. Check your understanding]]
    - [[how-computers-work/03-transistors/02-mosfet-physics#11. Practice — independent task|11. Practice — independent task]]
    - [[how-computers-work/03-transistors/02-mosfet-physics#12. Tradeoffs and limits of this model|12. Tradeoffs and limits of this model]]
-6. **[[power-systems-and-power-electronics/08-power-semiconductor-devices|Power semiconductor devices]]** *(Coming soon)*
+6. **[[power-systems-and-power-electronics/08-power-semiconductor-devices|Power semiconductor devices]]**
 7. **[[mechatronics/21-analogue-signal-processing|Amplifiers and analogue signal processing]]**
    - [[mechatronics/21-analogue-signal-processing#What analogue signal processing is|What analogue signal processing is]]
    - [[mechatronics/21-analogue-signal-processing#Conditioning: amplify, filter, average|Conditioning: amplify, filter, average]]
@@ -80,6 +80,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

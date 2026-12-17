@@ -23,7 +23,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-engineering/01-what-systems-engineering-is#Where the cost is committed|Where the cost is committed]]
    - [[systems-engineering/01-what-systems-engineering-is#Why it isn't just senior software engineering|Why it isn't just senior software engineering]]
    - [[systems-engineering/01-what-systems-engineering-is#Where it shows up in this vault|Where it shows up in this vault]]
-2. **[[systems-engineering/02-the-postulates-of-systems-analysis|The fundamental postulates of systems analysis]]** *(Coming soon)*
+2. **[[systems-engineering/02-the-postulates-of-systems-analysis|The fundamental postulates of systems analysis]]**
 3. **[[information-theory/01-what-information-is|Information, signals and feedback]]**
    - [[information-theory/01-what-information-is#The question|The question]]
    - [[information-theory/01-what-information-is#Self-information|Self-information]]
@@ -52,7 +52,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/12-signal-flow-graphs-1#Converting the overlapping-loop diagram|Converting the overlapping-loop diagram]]
    - [[control-theory/12-signal-flow-graphs-1#Its paths and loops|Its paths and loops]]
    - [[control-theory/12-signal-flow-graphs-1#Worked example 2: a block diagram becomes a graph|Worked examples]] (4): start at the first and work through all 4
-6. **[[mathematics/06-calculus/05-ode/07-applications-of-higher-order-equations|Solving the free and forced response of linear systems]]** *(Coming soon)*
+6. **[[mathematics/06-calculus/05-ode/07-applications-of-higher-order-equations|Solving the free and forced response of linear systems]]**
 
 ## About this page
 

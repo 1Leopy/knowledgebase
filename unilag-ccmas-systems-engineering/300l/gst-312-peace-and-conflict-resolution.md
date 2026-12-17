@@ -15,15 +15,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[nigerian-studies/10-peace-conflict-and-security|Peace, conflict and security in a multi-ethnic nation]]** *(Coming soon)*
-2. **[[nigerian-studies/11-causes-and-types-of-conflict|Causes and types of conflict, with case studies]]** *(Coming soon)*
-3. **[[nigerian-studies/13-peace-building-and-conflict-management|Peace building and approaches to conflict management]]** *(Coming soon)*
-4. **[[nigerian-studies/14-social-justice-and-the-legal-system|Social justice and the Nigerian legal system]]** *(Coming soon)*
-5. **[[nigerian-studies/15-insurgency-and-terrorism|Insurgency and terrorism]]** *(Coming soon)*
-6. **[[nigerian-studies/16-mediation-peacekeeping-and-adr|Peace mediation, peace keeping and alternative dispute resolution]]** *(Coming soon)*
-7. **[[nigerian-studies/17-international-organisations|International organisations in conflict resolution: the UN, the African Union and ECOWAS]]** *(Coming soon)*
-8. **[[nigerian-studies/18-the-media-and-traditional-institutions|The media and traditional institutions in peace building]]** *(Coming soon)*
-9. **[[nigerian-studies/19-after-conflict|Managing post-conflict situations: refugees, IDPs and NGOs]]** *(Coming soon)*
+1. **[[nigerian-studies/10-peace-conflict-and-security|Peace, conflict and security in a multi-ethnic nation]]**
+2. **[[nigerian-studies/11-causes-and-types-of-conflict|Causes and types of conflict, with case studies]]**
+3. **[[nigerian-studies/13-peace-building-and-conflict-management|Peace building and approaches to conflict management]]**
+4. **[[nigerian-studies/14-social-justice-and-the-legal-system|Social justice and the Nigerian legal system]]**
+5. **[[nigerian-studies/15-insurgency-and-terrorism|Insurgency and terrorism]]**
+6. **[[nigerian-studies/16-mediation-peacekeeping-and-adr|Peace mediation, peace keeping and alternative dispute resolution]]**
+7. **[[nigerian-studies/17-international-organisations|International organisations in conflict resolution: the UN, the African Union and ECOWAS]]**
+8. **[[nigerian-studies/18-the-media-and-traditional-institutions|The media and traditional institutions in peace building]]**
+9. **[[nigerian-studies/19-after-conflict|Managing post-conflict situations: refugees, IDPs and NGOs]]**
 
 ## About this page
 

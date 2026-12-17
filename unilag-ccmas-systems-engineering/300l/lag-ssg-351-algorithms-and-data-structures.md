@@ -52,7 +52,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[dsa/02-data-structures/01-arrays#The array ADT: what is missing|The array ADT: what is missing]]
    - [[dsa/02-data-structures/01-arrays#Implementation - complete runnable example|Implementation - complete runnable example]]
    - [[dsa/02-data-structures/01-arrays#Implementation: what it prints|Implementation: what it prints]]
-3. **[[dsa/02-data-structures/11-sparse-matrices|Sparse matrices]]** *(Coming soon)*
+3. **[[dsa/02-data-structures/11-sparse-matrices|Sparse matrices]]**
 4. **[[dsa/02-data-structures/05-stacks-and-queues|Stacks, queues and deques]]**
    - [[dsa/02-data-structures/05-stacks-and-queues#What stacks and queues are|What stacks and queues are]]
    - [[dsa/02-data-structures/05-stacks-and-queues#1. Real-World Motivation & Physical Metaphors|1. Real-World Motivation & Physical Metaphors]]
@@ -176,7 +176,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[languages/06-python/15-files-and-io#Worked example 1: the modes, inspected on a real file|Worked examples]] (5): start at the first and work through all 5
    - [[languages/06-python/15-files-and-io#The Python in this lesson|The Python in this lesson]]
    - [[languages/06-python/15-files-and-io#The Python in this lesson: paths, temp files, atomic writes|The Python in this lesson: paths, temp files, atomic writes]]
-14. **[[os/09-record-formats-and-blocking|Record formats, blocking and deblocking]]** *(Coming soon)*
+14. **[[os/09-record-formats-and-blocking|Record formats, blocking and deblocking]]**
 15. **[[databases/index|Applications to databases]]**
    - [[databases/index#What a database is|What a database is]]
    - [[databases/index#What you'll be able to do|What you'll be able to do]]

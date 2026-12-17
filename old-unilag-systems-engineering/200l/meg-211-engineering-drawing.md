@@ -30,8 +30,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA: design for manufacturing and assembly|DFMA: design for manufacturing and assembly]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 1 and 2|DFMA principles 1 and 2]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 3 and 4|DFMA principles 3 and 4]]
-3. **[[engineering-drawing-and-workshop-practice/02-isometric-projection|Isometric projection, sectioning, conic sections and development]]** *(Coming soon)*
-4. **[[engineering-drawing-and-workshop-practice/01-freehand-and-guided-sketching|Freehand and guided sketching]]** *(Coming soon)*
+3. **[[engineering-drawing-and-workshop-practice/02-isometric-projection|Isometric projection, sectioning, conic sections and development]]**
+4. **[[engineering-drawing-and-workshop-practice/01-freehand-and-guided-sketching|Freehand and guided sketching]]**
 5. **[[engineering-design-and-prototyping/20-cad-and-simulation|Solid modelling in design, prototyping and product-making]]**
    - [[engineering-design-and-prototyping/20-cad-and-simulation#What CAD and simulation are|What CAD and simulation are]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Parametric, feature-based modelling|Parametric, feature-based modelling]]
@@ -40,12 +40,12 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/20-cad-and-simulation#How finite element analysis works|How finite element analysis works]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
-6. **[[engineering-design-and-prototyping/21-cad-packages|Professional design tools: Fusion 360, SolidWorks, Solid Edge]]** *(Coming soon)*
-7. **[[engineering-drawing-and-workshop-practice/06-sheet-metal-and-surface-modelling|Sheet metal and surface modelling]]** *(Coming soon)*
-8. **[[engineering-materials-and-the-environment/08-materials-selection-1|Material selection and rendering]]** *(Coming soon)*
+6. **[[engineering-design-and-prototyping/21-cad-packages|Professional design tools: Fusion 360, SolidWorks, Solid Edge]]**
+7. **[[engineering-drawing-and-workshop-practice/06-sheet-metal-and-surface-modelling|Sheet metal and surface modelling]]**
+8. **[[engineering-materials-and-the-environment/08-materials-selection-1|Material selection and rendering]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

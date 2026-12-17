@@ -34,9 +34,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/13-motion-planning#From path to trajectory|From path to trajectory]]
    - [[robotics/13-motion-planning#Task and behaviour layers|Task and behaviour layers]]
    - [[robotics/13-motion-planning#Practical notes|Practical notes]]
-3. **[[robotics/23-unmanned-aerial-vehicles|Unmanned aerial vehicles]]** *(Coming soon)*
-4. **[[robotics/24-swarm-robotics|Swarm robotics]]** *(Coming soon)*
-5. **[[robotics/22-mobile-manipulation|Mobile manipulation]]** *(Coming soon)*
+3. **[[robotics/23-unmanned-aerial-vehicles|Unmanned aerial vehicles]]**
+4. **[[robotics/24-swarm-robotics|Swarm robotics]]**
+5. **[[robotics/22-mobile-manipulation|Mobile manipulation]]**
 6. **[[robotics/11-robot-control|Control for positioning, tracking and impedance]]**
    - [[robotics/11-robot-control#The cascade|The cascade]]
    - [[robotics/11-robot-control#Joint space vs Cartesian space|Joint space vs Cartesian space]]
@@ -55,8 +55,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/02-sensors-and-perception#Force and torque|Force and torque]]
    - [[robotics/02-sensors-and-perception#GPS and absolute positioning|GPS and absolute positioning]]
    - [[robotics/02-sensors-and-perception#The rules|The rules]]
-8. **[[robotics/21-robot-vision-and-visual-servoing|Vision and visual servoing]]** *(Coming soon)*
-9. **[[robotics/26-machine-learning-in-robotics|AI, machine learning and optimisation in advanced robotics]]** *(Coming soon)*
+8. **[[robotics/21-robot-vision-and-visual-servoing|Vision and visual servoing]]**
+9. **[[robotics/26-machine-learning-in-robotics|AI, machine learning and optimisation in advanced robotics]]**
 
 ## About this page
 

@@ -16,7 +16,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|Kinematics and dynamics of points and rigid bodies]]** *(Coming soon)*
+1. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|Kinematics and dynamics of points and rigid bodies]]**
 2. **[[robotics/05-rigid-body-transforms|Formulating and parametrising rotations]]**
    - [[robotics/05-rigid-body-transforms#Why this comes first|Why this comes first]]
    - [[robotics/05-rigid-body-transforms#Frames|Frames]]
@@ -44,9 +44,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/35-robot-dynamics#Worked example 3: τ = JᵀF with a zero shoulder (fresh force)|Worked example 3: τ = JᵀF with a zero shoulder (fresh force)]]
    - [[mechatronics/35-robot-dynamics#The appendix code|The appendix code]]
    - [[mechatronics/35-robot-dynamics#Why dynamics is hard in practice|Why dynamics is hard in practice]]
-4. **[[mathematics/06-calculus/04-calculus-3/08-calculus-of-variations|Variational principles: Gauss and Hamilton]]** *(Coming soon)*
-5. **[[rigid-body-dynamics/18-multibody-dynamics-1-kinematic-constraints|Kinematic constraints, quasi-coordinates, holonomic and non-holonomic constraints]]** *(Coming soon)*
-6. **[[rigid-body-dynamics/19-multibody-dynamics-2-coordinate-sets|Coordinate sets: minimal, redundant and unconstrained]]** *(Coming soon)*
+4. **[[mathematics/06-calculus/04-calculus-3/08-calculus-of-variations|Variational principles: Gauss and Hamilton]]**
+5. **[[rigid-body-dynamics/18-multibody-dynamics-1-kinematic-constraints|Kinematic constraints, quasi-coordinates, holonomic and non-holonomic constraints]]**
+6. **[[rigid-body-dynamics/19-multibody-dynamics-2-coordinate-sets|Coordinate sets: minimal, redundant and unconstrained]]**
 7. **[[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|Time integration of ODEs and differential-algebraic equations]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#The problem|The problem]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Euler's method|Euler's method]]
@@ -56,9 +56,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Structure-preserving methods|Structure-preserving methods]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Boundary value problems|Boundary value problems]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Practical notes|Practical notes]]
-8. **[[rigid-body-dynamics/20-multibody-dynamics-3-flexible-bodies|Flexible bodies: the floating frame of reference, beam models and ANCF]]** *(Coming soon)*
-9. **[[rigid-body-dynamics/21-multibody-dynamics-4-solving-big-problems|Multi-field, smooth and non-smooth problems; software and parallelisation]]** *(Coming soon)*
-10. **[[rigid-body-dynamics/22-multibody-dynamics-5-applications|Applications: helicopters, landing gear and aerodynamic control surfaces]]** *(Coming soon)*
+8. **[[rigid-body-dynamics/20-multibody-dynamics-3-flexible-bodies|Flexible bodies: the floating frame of reference, beam models and ANCF]]**
+9. **[[rigid-body-dynamics/21-multibody-dynamics-4-solving-big-problems|Multi-field, smooth and non-smooth problems; software and parallelisation]]**
+10. **[[rigid-body-dynamics/22-multibody-dynamics-5-applications|Applications: helicopters, landing gear and aerodynamic control surfaces]]**
 
 ## About this page
 

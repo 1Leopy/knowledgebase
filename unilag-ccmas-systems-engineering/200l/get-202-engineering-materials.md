@@ -15,11 +15,11 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[engineering-materials-and-the-environment/01-what-engineering-materials-are|Basic materials science: atomic structure, bonding and crystal structures]]** *(Coming soon)*
-2. **[[engineering-materials-and-the-environment/02-metals-and-alloys|Metals and alloys: classes, extraction, iron, steel and aluminium]]** *(Coming soon)*
-3. **[[engineering-materials-and-the-environment/19-phase-diagrams-and-the-iron-carbon-diagram|Phase diagrams and the iron-carbon diagram]]** *(Coming soon)*
-4. **[[engineering-materials-and-the-environment/08-materials-selection-1|Selecting and applying metals and alloys]]** *(Coming soon)*
-5. **[[engineering-materials-and-the-environment/03-ceramics-and-glasses|Ceramics and glass]]** *(Coming soon)*
+1. **[[engineering-materials-and-the-environment/01-what-engineering-materials-are|Basic materials science: atomic structure, bonding and crystal structures]]**
+2. **[[engineering-materials-and-the-environment/02-metals-and-alloys|Metals and alloys: classes, extraction, iron, steel and aluminium]]**
+3. **[[engineering-materials-and-the-environment/19-phase-diagrams-and-the-iron-carbon-diagram|Phase diagrams and the iron-carbon diagram]]**
+4. **[[engineering-materials-and-the-environment/08-materials-selection-1|Selecting and applying metals and alloys]]**
+5. **[[engineering-materials-and-the-environment/03-ceramics-and-glasses|Ceramics and glass]]**
 6. **[[engineering-design-and-prototyping/24-materials-polymers-and-frames|Polymers: chemistry, crystallisation, degradation, thermoplastics and thermosets]]**
    - [[engineering-design-and-prototyping/24-materials-polymers-and-frames#What material choice is|What material choice is]]
    - [[engineering-design-and-prototyping/24-materials-polymers-and-frames#Thermoplastics and thermosets: what they are|Thermoplastics and thermosets: what they are]]
@@ -27,12 +27,12 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/24-materials-polymers-and-frames#The bicycle frame problem|The bicycle frame problem]]
    - [[engineering-design-and-prototyping/24-materials-polymers-and-frames#The four candidate materials|The four candidate materials]]
    - [[engineering-design-and-prototyping/24-materials-polymers-and-frames#The recommendation|The recommendation]]
-7. **[[engineering-materials-and-the-environment/04-composites|Composites]]** *(Coming soon)*
-8. **[[engineering-materials-and-the-environment/16-new-and-developing-materials|Nanomaterials and how they are processed]]** *(Coming soon)*
-9. **[[engineering-materials-and-the-environment/22-integrity-assessment|Integrity assessment: how design, processing and assembly affect service life]]** *(Coming soon)*
-10. **[[engineering-materials-and-the-environment/20-metallography-and-fractography|Metallography and fractography]]** *(Coming soon)*
-11. **[[engineering-materials-and-the-environment/05-mechanical-properties|Mechanical testing: tensile, compressive, hardness, impact and fatigue]]** *(Coming soon)*
-12. **[[engineering-materials-and-the-environment/21-non-destructive-testing|Non-destructive testing: dye penetrant, X-ray and eddy current]]** *(Coming soon)*
+7. **[[engineering-materials-and-the-environment/04-composites|Composites]]**
+8. **[[engineering-materials-and-the-environment/16-new-and-developing-materials|Nanomaterials and how they are processed]]**
+9. **[[engineering-materials-and-the-environment/22-integrity-assessment|Integrity assessment: how design, processing and assembly affect service life]]**
+10. **[[engineering-materials-and-the-environment/20-metallography-and-fractography|Metallography and fractography]]**
+11. **[[engineering-materials-and-the-environment/05-mechanical-properties|Mechanical testing: tensile, compressive, hardness, impact and fatigue]]**
+12. **[[engineering-materials-and-the-environment/21-non-destructive-testing|Non-destructive testing: dye penetrant, X-ray and eddy current]]**
 
 ## About this page
 

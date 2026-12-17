@@ -45,11 +45,11 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/54-limit-cycles-1#The recipe for polar systems|The recipe for polar systems]]
    - [[control-theory/54-limit-cycles-1#Worked example 1: a stable cycle of radius 2|Worked examples]] (6): start at the first and work through all 6
    - [[control-theory/54-limit-cycles-1#Runnable check: radii converge to the cycle|Runnable check: radii converge to the cycle]]
-4. **[[nonlinear-dynamics-and-chaos/03-bifurcations-1|Bifurcations]]** *(Coming soon)*
-5. **[[nonlinear-dynamics-and-chaos/08-strange-attractors|Strange attractors, Poincaré maps and Lorenz maps]]** *(Coming soon)*
-6. **[[nonlinear-dynamics-and-chaos/14-multiscale-perturbation-theory|Multiscale perturbation theory]]** *(Coming soon)*
-7. **[[nonlinear-dynamics-and-chaos/10-iterated-maps|Iterative maps, period doubling and chaos]]** *(Coming soon)*
-8. **[[nonlinear-dynamics-and-chaos/12-scaling-and-universality|Scaling, universality and fractals]]** *(Coming soon)*
+4. **[[nonlinear-dynamics-and-chaos/03-bifurcations-1|Bifurcations]]**
+5. **[[nonlinear-dynamics-and-chaos/08-strange-attractors|Strange attractors, Poincaré maps and Lorenz maps]]**
+6. **[[nonlinear-dynamics-and-chaos/14-multiscale-perturbation-theory|Multiscale perturbation theory]]**
+7. **[[nonlinear-dynamics-and-chaos/10-iterated-maps|Iterative maps, period doubling and chaos]]**
+8. **[[nonlinear-dynamics-and-chaos/12-scaling-and-universality|Scaling, universality and fractals]]**
 
 ## About this page
 

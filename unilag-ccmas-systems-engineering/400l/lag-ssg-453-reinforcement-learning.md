@@ -24,14 +24,14 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/11-other-architectures/03-reinforcement-learning#Worked example 2: one Q-learning update|Worked examples]] (2): start at the first and work through all 2
    - [[machine-learning/11-other-architectures/03-reinforcement-learning#Where RL is used — and its catch|Where RL is used — and its catch]]
    - [[machine-learning/11-other-architectures/03-reinforcement-learning#RLHF — why an AI/ML engineer cares|RLHF — why an AI/ML engineer cares]]
-2. **[[reinforcement-learning/04-markov-decision-processes|Markov decision processes, policies, value functions and the Bellman equation]]** *(Coming soon)*
-3. **[[reinforcement-learning/02-multi-armed-bandits-1|Multi-armed bandits: UCB and Thompson sampling]]** *(Coming soon)*
-4. **[[reinforcement-learning/08-monte-carlo-methods-1|Monte Carlo methods: on-policy and off-policy]]** *(Coming soon)*
-5. **[[reinforcement-learning/10-temporal-difference-learning|Temporal-difference learning: SARSA and expected SARSA]]** *(Coming soon)*
-6. **[[reinforcement-learning/13-function-approximation|Function approximation and deep reinforcement learning]]** *(Coming soon)*
-7. **[[reinforcement-learning/15-policy-gradients-1|Policy gradient methods]]** *(Coming soon)*
-8. **[[reinforcement-learning/17-multi-agent-reinforcement-learning|Multi-agent reinforcement learning: Markov games and Nash equilibrium]]** *(Coming soon)*
-9. **[[reinforcement-learning/18-advanced-topics|Advanced topics: transfer, inverse and adversarial reinforcement learning]]** *(Coming soon)*
+2. **[[reinforcement-learning/04-markov-decision-processes|Markov decision processes, policies, value functions and the Bellman equation]]**
+3. **[[reinforcement-learning/02-multi-armed-bandits-1|Multi-armed bandits: UCB and Thompson sampling]]**
+4. **[[reinforcement-learning/08-monte-carlo-methods-1|Monte Carlo methods: on-policy and off-policy]]**
+5. **[[reinforcement-learning/10-temporal-difference-learning|Temporal-difference learning: SARSA and expected SARSA]]**
+6. **[[reinforcement-learning/13-function-approximation|Function approximation and deep reinforcement learning]]**
+7. **[[reinforcement-learning/15-policy-gradients-1|Policy gradient methods]]**
+8. **[[reinforcement-learning/17-multi-agent-reinforcement-learning|Multi-agent reinforcement learning: Markov games and Nash equilibrium]]**
+9. **[[reinforcement-learning/18-advanced-topics|Advanced topics: transfer, inverse and adversarial reinforcement learning]]**
 
 ## About this page
 

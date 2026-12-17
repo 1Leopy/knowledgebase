@@ -15,14 +15,14 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[entrepreneurship/01-what-entrepreneurship-is|Entrepreneurship and intrapreneurship: theories, rationale and relevance]]** *(Coming soon)*
-2. **[[entrepreneurship/02-what-entrepreneurs-are-like|Characteristics of entrepreneurs]]** *(Coming soon)*
-3. **[[entrepreneurship/03-entrepreneurial-thinking|Entrepreneurial thinking: critical, reflective and creative]]** *(Coming soon)*
-4. **[[entrepreneurship/04-innovation|Innovation: its dimensions, change and knowledge]]** *(Coming soon)*
-5. **[[entrepreneurship/07-business-plans|Enterprise formation: business plans, forms of ownership, registration, alliances and joint ventures]]** *(Coming soon)*
-6. **[[entrepreneurship/17-intellectual-property-and-contemporary-issues|Contemporary issues: knowledge, skills, technology and intellectual property]]** *(Coming soon)*
-7. **[[entrepreneurship/18-entrepreneurship-in-nigeria|Entrepreneurship in Nigeria]]** *(Coming soon)*
-8. **[[entrepreneurship/12-e-commerce|Basic principles of e-commerce]]** *(Coming soon)*
+1. **[[entrepreneurship/01-what-entrepreneurship-is|Entrepreneurship and intrapreneurship: theories, rationale and relevance]]**
+2. **[[entrepreneurship/02-what-entrepreneurs-are-like|Characteristics of entrepreneurs]]**
+3. **[[entrepreneurship/03-entrepreneurial-thinking|Entrepreneurial thinking: critical, reflective and creative]]**
+4. **[[entrepreneurship/04-innovation|Innovation: its dimensions, change and knowledge]]**
+5. **[[entrepreneurship/07-business-plans|Enterprise formation: business plans, forms of ownership, registration, alliances and joint ventures]]**
+6. **[[entrepreneurship/17-intellectual-property-and-contemporary-issues|Contemporary issues: knowledge, skills, technology and intellectual property]]**
+7. **[[entrepreneurship/18-entrepreneurship-in-nigeria|Entrepreneurship in Nigeria]]**
+8. **[[entrepreneurship/12-e-commerce|Basic principles of e-commerce]]**
 
 ## About this page
 

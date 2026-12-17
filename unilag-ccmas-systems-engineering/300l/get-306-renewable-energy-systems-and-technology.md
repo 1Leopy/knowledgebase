@@ -15,14 +15,14 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[energy-engineering/02-energy-in-nigeria-and-the-world|Energy systems in Nigeria and the world: resources and extraction]]** *(Coming soon)*
-2. **[[energy-engineering/03-energy-conversion-and-efficiency|Energy conversion systems and end-use technologies]]** *(Coming soon)*
-3. **[[energy-engineering/04-fossil-fuels|Fossil fuel cycles: oil, gas and synthetic fuels]]** *(Coming soon)*
-4. **[[energy-engineering/05-nuclear-energy|Nuclear energy: fission and fusion]]** *(Coming soon)*
-5. **[[energy-engineering/06-solar-energy|Renewable energy: solar, biomass, wind, hydro and geothermal]]** *(Coming soon)*
-6. **[[energy-engineering/10-energy-storage|Energy storage, transmission and conservation]]** *(Coming soon)*
-7. **[[energy-engineering/17-energy-mixes|Energy mixes in engineering, economic and social context]]** *(Coming soon)*
-8. **[[engineering-materials-and-the-environment/12-materials-and-the-environment|Sustainable energy and sustainable development]]** *(Coming soon)*
+1. **[[energy-engineering/02-energy-in-nigeria-and-the-world|Energy systems in Nigeria and the world: resources and extraction]]**
+2. **[[energy-engineering/03-energy-conversion-and-efficiency|Energy conversion systems and end-use technologies]]**
+3. **[[energy-engineering/04-fossil-fuels|Fossil fuel cycles: oil, gas and synthetic fuels]]**
+4. **[[energy-engineering/05-nuclear-energy|Nuclear energy: fission and fusion]]**
+5. **[[energy-engineering/06-solar-energy|Renewable energy: solar, biomass, wind, hydro and geothermal]]**
+6. **[[energy-engineering/10-energy-storage|Energy storage, transmission and conservation]]**
+7. **[[energy-engineering/17-energy-mixes|Energy mixes in engineering, economic and social context]]**
+8. **[[engineering-materials-and-the-environment/12-materials-and-the-environment|Sustainable energy and sustainable development]]**
 
 ## About this page
 

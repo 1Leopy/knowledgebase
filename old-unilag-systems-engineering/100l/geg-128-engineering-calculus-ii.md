@@ -37,10 +37,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/03-calculus-2/03-applications#5. Average value|5. Average value]]
    - [[mathematics/06-calculus/03-calculus-2/03-applications#6. Probability|6. Probability]]
    - [[mathematics/06-calculus/03-calculus-2/03-applications#7. Practice — problems|7. Practice — problems]]
-5. **[[mathematics/06-calculus/03-calculus-2/04-change-of-variables-and-special-methods|Change of variables and special methods of integration]]** *(Coming soon)*
-6. **[[mathematics/06-calculus/03-calculus-2/05-improper-integrals|Improper integrals]]** *(Coming soon)*
-7. **[[mathematics/06-calculus/03-calculus-2/06-reduction-formulae|Reduction formulae]]** *(Coming soon)*
-8. **[[mathematics/06-calculus/03-calculus-2/07-mean-value-theorems-for-integrals|Mean value theorems for integrals]]** *(Coming soon)*
+5. **[[mathematics/06-calculus/03-calculus-2/04-change-of-variables-and-special-methods|Change of variables and special methods of integration]]**
+6. **[[mathematics/06-calculus/03-calculus-2/05-improper-integrals|Improper integrals]]**
+7. **[[mathematics/06-calculus/03-calculus-2/06-reduction-formulae|Reduction formulae]]**
+8. **[[mathematics/06-calculus/03-calculus-2/07-mean-value-theorems-for-integrals|Mean value theorems for integrals]]**
 9. **[[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules|Numerical techniques for definite integrals]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Why|Why]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Newton–Cotes rules|Newton–Cotes rules]]
@@ -50,10 +50,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Monte Carlo|Monte Carlo]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Numerical differentiation, briefly|Numerical differentiation, briefly]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Practical notes|Practical notes]]
-10. **[[statics/07-moments-of-inertia|Radius of gyration and moment of inertia]]** *(Coming soon)*
+10. **[[statics/07-moments-of-inertia|Radius of gyration and moment of inertia]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

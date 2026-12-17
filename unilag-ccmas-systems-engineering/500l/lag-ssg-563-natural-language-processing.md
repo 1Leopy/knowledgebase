@@ -23,16 +23,16 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/10-sequence-models-and-nlp/01-nlp-and-embeddings#Embeddings — representing meaning|Embeddings — representing meaning]]
    - [[machine-learning/10-sequence-models-and-nlp/01-nlp-and-embeddings#Why embeddings matter downstream|Why embeddings matter downstream]]
    - [[machine-learning/10-sequence-models-and-nlp/01-nlp-and-embeddings#Modern NLP|Modern NLP]]
-2. **[[natural-language-processing/02-tokenisation|Text preprocessing: tokenisation, stop words, stemming and lemmatisation]]** *(Coming soon)*
-3. **[[natural-language-processing/04-part-of-speech-tagging|Part-of-speech tagging and named entity recognition]]** *(Coming soon)*
-4. **[[natural-language-processing/06-n-gram-language-models|Language models: n-grams, evaluation and smoothing]]** *(Coming soon)*
+2. **[[natural-language-processing/02-tokenisation|Text preprocessing: tokenisation, stop words, stemming and lemmatisation]]**
+3. **[[natural-language-processing/04-part-of-speech-tagging|Part-of-speech tagging and named entity recognition]]**
+4. **[[natural-language-processing/06-n-gram-language-models|Language models: n-grams, evaluation and smoothing]]**
 5. **[[compilers/index|Parsing: context-free grammars, dependency and constituency parsing]]**
    - [[compilers/index#What a compiler is|What a compiler is]]
    - [[compilers/index#What you'll be able to do|What you'll be able to do]]
    - [[compilers/index#Where to start|Where to start]]
    - [[compilers/index#If you're building your own language|If you're building your own language]]
-6. **[[natural-language-processing/09-word-senses-and-disambiguation|Semantics: word sense disambiguation and similarity]]** *(Coming soon)*
-7. **[[natural-language-processing/11-sentiment-and-emotion|Sentiment analysis, emotion detection and topic modelling]]** *(Coming soon)*
+6. **[[natural-language-processing/09-word-senses-and-disambiguation|Semantics: word sense disambiguation and similarity]]**
+7. **[[natural-language-processing/11-sentiment-and-emotion|Sentiment analysis, emotion detection and topic modelling]]**
 8. **[[machine-learning/06-classical-ml/17-naive-bayes-1|Naive Bayes classifiers]]**
    - [[machine-learning/06-classical-ml/17-naive-bayes-1#What naive Bayes is|What naive Bayes is]]
    - [[machine-learning/06-classical-ml/17-naive-bayes-1#Why naive Bayes is fast|Why naive Bayes is fast]]
@@ -68,7 +68,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/10-sequence-models-and-nlp/03-transformers-and-attention#The full transformer block|The full transformer block]]
    - [[machine-learning/10-sequence-models-and-nlp/03-transformers-and-attention#Why transformers won|Why transformers won]]
    - [[machine-learning/10-sequence-models-and-nlp/03-transformers-and-attention#The families|The families]]
-13. **[[natural-language-processing/13-machine-translation|Applications: translation, speech recognition, question answering, retrieval and generation]]** *(Coming soon)*
+13. **[[natural-language-processing/13-machine-translation|Applications: translation, speech recognition, question answering, retrieval and generation]]**
 
 ## About this page
 

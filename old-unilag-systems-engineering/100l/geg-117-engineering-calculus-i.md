@@ -48,14 +48,14 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/02-calculus-1/08-applications/01-related-rates#4. Optimisation|4. Optimisation]]
 6. **[[mathematics/06-calculus/02-calculus-1/08-applications/01-related-rates|Maximum and minimum problems]]**
    - [[mathematics/06-calculus/02-calculus-1/08-applications/01-related-rates#5. Practice — problems|5. Practice — problems]]
-7. **[[mathematics/06-calculus/02-calculus-1/09-mean-value-theorems/01-mean-value-theorems|The mean value theorems]]** *(Coming soon)*
-8. **[[mathematics/06-calculus/02-calculus-1/10-curve-sketching/01-curve-sketching|Curve sketching]]** *(Coming soon)*
-9. **[[mathematics/06-calculus/02-calculus-1/11-lhopitals-rule/01-lhopitals-rule|L'Hôpital's rule]]** *(Coming soon)*
-10. **[[mathematics/06-calculus/08-real-analysis/04-taylor-and-maclaurin-series|Maclaurin and Taylor series]]** *(Coming soon)*
-11. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Rectilinear motion]]** *(Coming soon)*
+7. **[[mathematics/06-calculus/02-calculus-1/09-mean-value-theorems/01-mean-value-theorems|The mean value theorems]]**
+8. **[[mathematics/06-calculus/02-calculus-1/10-curve-sketching/01-curve-sketching|Curve sketching]]**
+9. **[[mathematics/06-calculus/02-calculus-1/11-lhopitals-rule/01-lhopitals-rule|L'Hôpital's rule]]**
+10. **[[mathematics/06-calculus/08-real-analysis/04-taylor-and-maclaurin-series|Maclaurin and Taylor series]]**
+11. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Rectilinear motion]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

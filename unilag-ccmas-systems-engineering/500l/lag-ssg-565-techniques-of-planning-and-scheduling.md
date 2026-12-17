@@ -86,7 +86,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/29-smoothing-and-levelling#Levelling when there isn't enough|Levelling when there isn't enough]]
    - [[planning-and-scheduling/29-smoothing-and-levelling#Worked example 3: levelling when float runs out|Worked examples]] (2): start at the first and work through all 2
    - [[planning-and-scheduling/29-smoothing-and-levelling#Sharing resources across projects|Sharing resources across projects]]
-9. **[[planning-and-scheduling/44-critical-resource-diagramming|Critical resource diagramming]]** *(Coming soon)*
+9. **[[planning-and-scheduling/44-critical-resource-diagramming|Critical resource diagramming]]**
 10. **[[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts|Bar charts and line balancing]]**
    - [[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts#What these charts are for|What these charts are for]]
    - [[planning-and-scheduling/35-bar-charts-line-of-balance-and-time-location-charts#Worked example 1: the fence as a bar chart|Worked example 1: the fence as a bar chart]]

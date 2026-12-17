@@ -35,7 +35,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/09-beams-and-structures#Plates and shells|Plates and shells]]
    - [[continuum-mechanics/09-beams-and-structures#Structural analysis|Structural analysis]]
    - [[continuum-mechanics/09-beams-and-structures#When these theories fail|When these theories fail]]
-3. **[[continuum-mechanics/17-thermal-stress-and-strain|Thermal stress and strain]]** *(Coming soon)*
+3. **[[continuum-mechanics/17-thermal-stress-and-strain|Thermal stress and strain]]**
 4. **[[continuum-mechanics/12-failure-and-yield|Failure and yield criteria]]**
    - [[continuum-mechanics/12-failure-and-yield#The problem|The problem]]
    - [[continuum-mechanics/12-failure-and-yield#Ductile vs brittle|Ductile vs brittle]]
@@ -48,10 +48,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/12-failure-and-yield#Other failure modes|Other failure modes]]
    - [[continuum-mechanics/12-failure-and-yield#Safety factors|Safety factors]]
    - [[continuum-mechanics/12-failure-and-yield#The practical checklist|The practical checklist]]
-5. **[[continuum-mechanics/18-plasticity-and-rheology|Plasticity]]** *(Coming soon)*
+5. **[[continuum-mechanics/18-plasticity-and-rheology|Plasticity]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

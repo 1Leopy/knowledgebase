@@ -109,7 +109,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[dsa/02-data-structures/09-graphs/01-what-a-graph-is#The graph ADT: listing and counting|The graph ADT: listing and counting]]
    - [[dsa/02-data-structures/09-graphs/01-what-a-graph-is#The graph ADT: weighted graphs, and why the operations matter|The graph ADT: weighted graphs, and why the operations matter]]
    - [[dsa/02-data-structures/09-graphs/01-what-a-graph-is#Worked example — runnable|Worked examples]] (2): start at the first and work through all 2
-8. **[[dsa/02-data-structures/11-sparse-matrices|Sparse matrices]]** *(Coming soon)*
+8. **[[dsa/02-data-structures/11-sparse-matrices|Sparse matrices]]**
 9. **[[dsa/03-algorithms/05-sorting/02-elementary-sorts|Sorting]]**
    - [[dsa/03-algorithms/05-sorting/02-elementary-sorts#What elementary sorts are|What elementary sorts are]]
    - [[dsa/03-algorithms/05-sorting/02-elementary-sorts#1. Why this exists|1. Why this exists]]
@@ -189,7 +189,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[languages/06-python/15-files-and-io#Worked example 1: the modes, inspected on a real file|Worked examples]] (5): start at the first and work through all 5
    - [[languages/06-python/15-files-and-io#The Python in this lesson|The Python in this lesson]]
    - [[languages/06-python/15-files-and-io#The Python in this lesson: paths, temp files, atomic writes|The Python in this lesson: paths, temp files, atomic writes]]
-17. **[[os/09-record-formats-and-blocking|Record formats, blocking and deblocking]]** *(Coming soon)*
+17. **[[os/09-record-formats-and-blocking|Record formats, blocking and deblocking]]**
 18. **[[databases/index|Applications to databases]]**
    - [[databases/index#What a database is|What a database is]]
    - [[databases/index#What you'll be able to do|What you'll be able to do]]
@@ -210,6 +210,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

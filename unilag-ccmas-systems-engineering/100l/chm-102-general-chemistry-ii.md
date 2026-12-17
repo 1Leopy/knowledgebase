@@ -15,15 +15,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[chemistry/17-what-organic-chemistry-is|Organic chemistry: its history and importance; fullerenes and nanochemistry]]** *(Coming soon)*
-2. **[[chemistry/19-electronic-effects-in-organic-molecules|Electronic theory in organic chemistry]]** *(Coming soon)*
-3. **[[chemistry/20-isolating-and-identifying-organic-compounds|Isolating, purifying and finding the structure of organic compounds]]** *(Coming soon)*
-4. **[[chemistry/18-naming-organic-compounds|Nomenclature and functional groups]]** *(Coming soon)*
-5. **[[chemistry/22-reaction-mechanisms|Reaction mechanisms and kinetics]]** *(Coming soon)*
-6. **[[chemistry/21-stereochemistry|Stereochemistry]]** *(Coming soon)*
-7. **[[chemistry/23-hydrocarbons|Hydrocarbons, alcohols, ethers, amines, halides, nitriles, aldehydes, ketones and acids]]** *(Coming soon)*
-8. **[[chemistry/15-groups-ia-iia-and-iva|Selected metals and non-metals; groups IA, IIA and IVA]]** *(Coming soon)*
-9. **[[chemistry/16-transition-metals|Transition metal chemistry]]** *(Coming soon)*
+1. **[[chemistry/17-what-organic-chemistry-is|Organic chemistry: its history and importance; fullerenes and nanochemistry]]**
+2. **[[chemistry/19-electronic-effects-in-organic-molecules|Electronic theory in organic chemistry]]**
+3. **[[chemistry/20-isolating-and-identifying-organic-compounds|Isolating, purifying and finding the structure of organic compounds]]**
+4. **[[chemistry/18-naming-organic-compounds|Nomenclature and functional groups]]**
+5. **[[chemistry/22-reaction-mechanisms|Reaction mechanisms and kinetics]]**
+6. **[[chemistry/21-stereochemistry|Stereochemistry]]**
+7. **[[chemistry/23-hydrocarbons|Hydrocarbons, alcohols, ethers, amines, halides, nitriles, aldehydes, ketones and acids]]**
+8. **[[chemistry/15-groups-ia-iia-and-iva|Selected metals and non-metals; groups IA, IIA and IVA]]**
+9. **[[chemistry/16-transition-metals|Transition metal chemistry]]**
 
 ## About this page
 

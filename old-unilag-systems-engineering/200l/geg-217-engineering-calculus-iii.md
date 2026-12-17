@@ -30,22 +30,22 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/04-linear-algebra/05-linear-transformations/01-linear-transformations#4. Composition is multiplication|4. Composition is multiplication]]
    - [[mathematics/04-linear-algebra/05-linear-transformations/01-linear-transformations#5. Kernel, image, and the determinant|5. Kernel, image, and the determinant]]
    - [[mathematics/04-linear-algebra/05-linear-transformations/01-linear-transformations#Worked example — runnable|Worked example — runnable]]
-3. **[[mathematics/06-calculus/09-complex-analysis/01-complex-functions|Complex logarithmic functions]]** *(Coming soon)*
-4. **[[mathematics/06-calculus/09-complex-analysis/01-complex-functions|Complex exponential functions]]** *(Coming soon)*
-5. **[[mathematics/06-calculus/09-complex-analysis/01-complex-functions|Complex circular functions]]** *(Coming soon)*
-6. **[[mathematics/06-calculus/09-complex-analysis/02-the-cauchy-riemann-equations|Limits, continuity and differentiability of complex functions]]** *(Coming soon)*
-7. **[[mathematics/06-calculus/09-complex-analysis/02-the-cauchy-riemann-equations|The Cauchy–Riemann equations]]** *(Coming soon)*
-8. **[[mathematics/06-calculus/09-complex-analysis/04-mapping-by-elementary-functions|Mapping by elementary complex functions]]** *(Coming soon)*
-9. **[[mathematics/06-calculus/09-complex-analysis/05-conformal-mapping|Conformal mapping]]** *(Coming soon)*
-10. **[[mathematics/06-calculus/09-complex-analysis/06-complex-integration|Complex line integrals]]** *(Coming soon)*
-11. **[[mathematics/06-calculus/09-complex-analysis/06-complex-integration|Integrating functions of a complex variable]]** *(Coming soon)*
-12. **[[mathematics/06-calculus/09-complex-analysis/07-cauchys-theorem-and-integral-formula|Cauchy's integral theorem]]** *(Coming soon)*
-13. **[[mathematics/06-calculus/09-complex-analysis/07-cauchys-theorem-and-integral-formula|Cauchy's integral formula]]** *(Coming soon)*
-14. **[[mathematics/06-calculus/09-complex-analysis/08-taylor-and-laurent-series|Laurent series]]** *(Coming soon)*
-15. **[[mathematics/06-calculus/09-complex-analysis/09-residue-calculus|The residue theorem]]** *(Coming soon)*
+3. **[[mathematics/06-calculus/09-complex-analysis/01-complex-functions|Complex logarithmic functions]]**
+4. **[[mathematics/06-calculus/09-complex-analysis/01-complex-functions|Complex exponential functions]]**
+5. **[[mathematics/06-calculus/09-complex-analysis/01-complex-functions|Complex circular functions]]**
+6. **[[mathematics/06-calculus/09-complex-analysis/02-the-cauchy-riemann-equations|Limits, continuity and differentiability of complex functions]]**
+7. **[[mathematics/06-calculus/09-complex-analysis/02-the-cauchy-riemann-equations|The Cauchy–Riemann equations]]**
+8. **[[mathematics/06-calculus/09-complex-analysis/04-mapping-by-elementary-functions|Mapping by elementary complex functions]]**
+9. **[[mathematics/06-calculus/09-complex-analysis/05-conformal-mapping|Conformal mapping]]**
+10. **[[mathematics/06-calculus/09-complex-analysis/06-complex-integration|Complex line integrals]]**
+11. **[[mathematics/06-calculus/09-complex-analysis/06-complex-integration|Integrating functions of a complex variable]]**
+12. **[[mathematics/06-calculus/09-complex-analysis/07-cauchys-theorem-and-integral-formula|Cauchy's integral theorem]]**
+13. **[[mathematics/06-calculus/09-complex-analysis/07-cauchys-theorem-and-integral-formula|Cauchy's integral formula]]**
+14. **[[mathematics/06-calculus/09-complex-analysis/08-taylor-and-laurent-series|Laurent series]]**
+15. **[[mathematics/06-calculus/09-complex-analysis/09-residue-calculus|The residue theorem]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

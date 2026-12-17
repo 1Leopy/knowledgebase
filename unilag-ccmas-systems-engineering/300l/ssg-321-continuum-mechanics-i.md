@@ -38,9 +38,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/02-index-notation-and-tensors#Eigenvalues, principal values, invariants|Eigenvalues, principal values, invariants]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Tensor calculus|Tensor calculus]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Practical advice|Practical advice]]
-3. **[[mathematics/06-calculus/07-vector-calculus/05-orthogonal-curvilinear-coordinates|Cartesian and curvilinear orthogonal coordinates]]** *(Coming soon)*
-4. **[[mathematics/06-calculus/07-vector-calculus/02-vector-fields-divergence-and-curl|Differentiating vectors and tensors: gradient, divergence and curl]]** *(Coming soon)*
-5. **[[mathematics/06-calculus/07-vector-calculus/07-gauss-divergence-theorem|The integral theorems of Stokes and Gauss]]** *(Coming soon)*
+3. **[[mathematics/06-calculus/07-vector-calculus/05-orthogonal-curvilinear-coordinates|Cartesian and curvilinear orthogonal coordinates]]**
+4. **[[mathematics/06-calculus/07-vector-calculus/02-vector-fields-divergence-and-curl|Differentiating vectors and tensors: gradient, divergence and curl]]**
+5. **[[mathematics/06-calculus/07-vector-calculus/07-gauss-divergence-theorem|The integral theorems of Stokes and Gauss]]**
 6. **[[continuum-mechanics/06-conservation-laws|The laws of thermodynamics for continua]]**
    - [[continuum-mechanics/06-conservation-laws#The pattern|The pattern]]
    - [[continuum-mechanics/06-conservation-laws#1. Conservation of mass|1. Conservation of mass]]

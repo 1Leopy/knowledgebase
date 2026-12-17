@@ -16,9 +16,9 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[engineers-in-society/12-ethics-in-technology|Ethics and its application in technology; historical and current considerations]]** *(Coming soon)*
-2. **[[engineers-in-society/13-ethical-theories|Ethical theories: utilitarianism, deontology and virtue ethics]]** *(Coming soon)*
-3. **[[engineers-in-society/14-ethical-decisions-in-ai-and-robotics|Ethical decision-making frameworks for AI and robotics]]** *(Coming soon)*
+1. **[[engineers-in-society/12-ethics-in-technology|Ethics and its application in technology; historical and current considerations]]**
+2. **[[engineers-in-society/13-ethical-theories|Ethical theories: utilitarianism, deontology and virtue ethics]]**
+3. **[[engineers-in-society/14-ethical-decisions-in-ai-and-robotics|Ethical decision-making frameworks for AI and robotics]]**
 4. **[[ai-engineering/10-safety-and-production/index|Bias and fairness in AI]]**
    - [[ai-engineering/10-safety-and-production/index#1. Why this exists|1. Why this exists]]
    - [[ai-engineering/10-safety-and-production/index#2. Why injection can't be fully fixed|2. Why injection can't be fully fixed]]
@@ -33,8 +33,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[cybersecurity/01-fundamentals/01-what-is-cybersecurity#3. The map of the field|3. The map of the field]]
    - [[cybersecurity/01-fundamentals/01-what-is-cybersecurity#4. Nothing is fully secure — so rank by risk|4. Nothing is fully secure — so rank by risk]]
    - [[cybersecurity/01-fundamentals/01-what-is-cybersecurity#Worked example — rank Mama Put's risks|Worked examples]] (2): start at the first and work through all 2
-6. **[[engineers-in-society/15-responsibility-and-autonomous-systems|Responsibility, accountability and liability; moral agency of autonomous systems]]** *(Coming soon)*
-7. **[[engineers-in-society/16-ethical-design-and-development|Ethical design and development]]** *(Coming soon)*
+6. **[[engineers-in-society/15-responsibility-and-autonomous-systems|Responsibility, accountability and liability; moral agency of autonomous systems]]**
+7. **[[engineers-in-society/16-ethical-design-and-development|Ethical design and development]]**
 
 ## About this page
 

@@ -16,10 +16,10 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[energy-engineering/25-what-an-audit-is|What an audit is: auditing against accounting, the auditor and the report]]** *(Coming soon)*
-2. **[[energy-engineering/26-types-of-audit|Types of audit: financial, operational and compliance]]** *(Coming soon)*
-3. **[[energy-engineering/27-energy-audits|Energy audits: preliminary, targeted and detailed; the ten steps]]** *(Coming soon)*
-4. **[[engineering-materials-and-the-environment/18-flue-gas-and-carbon-dioxide|Energy audit instruments: flue gas, temperature and flow]]** *(Coming soon)*
+1. **[[energy-engineering/25-what-an-audit-is|What an audit is: auditing against accounting, the auditor and the report]]**
+2. **[[energy-engineering/26-types-of-audit|Types of audit: financial, operational and compliance]]**
+3. **[[energy-engineering/27-energy-audits|Energy audits: preliminary, targeted and detailed; the ten steps]]**
+4. **[[engineering-materials-and-the-environment/18-flue-gas-and-carbon-dioxide|Energy audit instruments: flue gas, temperature and flow]]**
 5. **[[engineering-economics/11-comparing-alternatives-1|Technical and economic feasibility of conservation measures]]**
    - [[engineering-economics/11-comparing-alternatives-1#What comparing alternatives is|What comparing alternatives is]]
    - [[engineering-economics/11-comparing-alternatives-1#Types of alternatives|Types of alternatives]]
@@ -28,8 +28,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/11-comparing-alternatives-1#The present worth (PW) method|The present worth (PW) method]]
    - [[engineering-economics/11-comparing-alternatives-1#The PW decision rules|The PW decision rules]]
    - [[engineering-economics/11-comparing-alternatives-1#Worked example 1: one project, accept or reject|Worked examples]] (8): start at the first and work through all 8
-6. **[[energy-engineering/29-benchmarking|Benchmarking and measuring energy performance]]** *(Coming soon)*
-7. **[[energy-engineering/30-monitoring-and-targeting|Energy monitoring and targeting; the CUSUM technique]]** *(Coming soon)*
+6. **[[energy-engineering/29-benchmarking|Benchmarking and measuring energy performance]]**
+7. **[[energy-engineering/30-monitoring-and-targeting|Energy monitoring and targeting; the CUSUM technique]]**
 
 ## About this page
 

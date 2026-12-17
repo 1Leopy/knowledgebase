@@ -15,12 +15,12 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[logistics-and-supply-chains/01-what-industrial-engineering-is|What industrial engineering is and its domain areas]]** *(Coming soon)*
-2. **[[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|Production systems]]** *(Coming soon)*
-3. **[[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|Production planning and control]]** *(Coming soon)*
-4. **[[statistical-quality-control/01-what-statistical-quality-control-is|Total quality management]]** *(Coming soon)*
-5. **[[logistics-and-supply-chains/02-logistics-in-the-economy-and-the-organisation|Logistics and supply chain management]]** *(Coming soon)*
-6. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and ergonomics]]** *(Coming soon)*
+1. **[[logistics-and-supply-chains/01-what-industrial-engineering-is|What industrial engineering is and its domain areas]]**
+2. **[[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|Production systems]]**
+3. **[[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|Production planning and control]]**
+4. **[[statistical-quality-control/01-what-statistical-quality-control-is|Total quality management]]**
+5. **[[logistics-and-supply-chains/02-logistics-in-the-economy-and-the-organisation|Logistics and supply chain management]]**
+6. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and ergonomics]]**
 7. **[[planning-and-scheduling/01-what-a-project-is|Project management]]**
    - [[planning-and-scheduling/01-what-a-project-is#What a project is|What a project is]]
    - [[planning-and-scheduling/01-what-a-project-is#How the standards bodies say it|How the standards bodies say it]]
@@ -33,9 +33,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/01-what-a-project-is#Reading size against uncertainty|Reading size against uncertainty]]
    - [[planning-and-scheduling/01-what-a-project-is#Where the named jobs sit|Where the named jobs sit]]
    - [[planning-and-scheduling/01-what-a-project-is#What moving right or up does to planning|What moving right or up does to planning]]
-8. **[[facility-planning/01-what-facility-planning-is|Facilities and layout design]]** *(Coming soon)*
-9. **[[reliability-engineering/08-maintenance-management|Maintenance management]]** *(Coming soon)*
-10. **[[operations-research/16-decision-support-systems|Information systems and operations management]]** *(Coming soon)*
+8. **[[facility-planning/01-what-facility-planning-is|Facilities and layout design]]**
+9. **[[reliability-engineering/08-maintenance-management|Maintenance management]]**
+10. **[[operations-research/16-decision-support-systems|Information systems and operations management]]**
 
 ## About this page
 

@@ -15,17 +15,17 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[mathematics/06-calculus/05-ode/10-power-series-methods|Series solutions of second-order equations with variable coefficients]]** *(Coming soon)*
-2. **[[mathematics/06-calculus/05-ode/13-bessels-equation|Bessel and Legendre equations]]** *(Coming soon)*
-3. **[[mathematics/06-calculus/06-pde/01-boundary-value-problems|Sturm-Liouville boundary value problems and eigenvalue problems]]** *(Coming soon)*
-4. **[[mathematics/06-calculus/06-pde/02-separation-of-variables|Separation of variables in two and three dimensions]]** *(Coming soon)*
-5. **[[mathematics/06-calculus/10-fourier-and-transforms/10-operational-methods-for-pdes|Operational methods for PDEs and linear integral equations]]** *(Coming soon)*
-6. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|Integral transforms: Fourier and Laplace]]** *(Coming soon)*
-7. **[[mathematics/06-calculus/10-fourier-and-transforms/06-inverse-transforms-and-the-bromwich-integral|Inverse transforms]]** *(Coming soon)*
-8. **[[mathematics/06-calculus/10-fourier-and-transforms/09-the-mellin-hankel-and-hilbert-transforms|Mellin, Hankel and Hilbert transforms]]** *(Coming soon)*
-9. **[[mathematics/06-calculus/10-fourier-and-transforms/05-the-convolution-theorem|Convolution integrals]]** *(Coming soon)*
-10. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|The calculus of finite differences and interpolation formulae]]** *(Coming soon)*
-11. **[[mathematics/07-applied-and-computational/01-numerical-methods/07-difference-equations|Finite difference equations]]** *(Coming soon)*
+1. **[[mathematics/06-calculus/05-ode/10-power-series-methods|Series solutions of second-order equations with variable coefficients]]**
+2. **[[mathematics/06-calculus/05-ode/13-bessels-equation|Bessel and Legendre equations]]**
+3. **[[mathematics/06-calculus/06-pde/01-boundary-value-problems|Sturm-Liouville boundary value problems and eigenvalue problems]]**
+4. **[[mathematics/06-calculus/06-pde/02-separation-of-variables|Separation of variables in two and three dimensions]]**
+5. **[[mathematics/06-calculus/10-fourier-and-transforms/10-operational-methods-for-pdes|Operational methods for PDEs and linear integral equations]]**
+6. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|Integral transforms: Fourier and Laplace]]**
+7. **[[mathematics/06-calculus/10-fourier-and-transforms/06-inverse-transforms-and-the-bromwich-integral|Inverse transforms]]**
+8. **[[mathematics/06-calculus/10-fourier-and-transforms/09-the-mellin-hankel-and-hilbert-transforms|Mellin, Hankel and Hilbert transforms]]**
+9. **[[mathematics/06-calculus/10-fourier-and-transforms/05-the-convolution-theorem|Convolution integrals]]**
+10. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|The calculus of finite differences and interpolation formulae]]**
+11. **[[mathematics/07-applied-and-computational/01-numerical-methods/07-difference-equations|Finite difference equations]]**
 12. **[[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|Runge-Kutta and other methods for ODEs]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#The problem|The problem]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Euler's method|Euler's method]]

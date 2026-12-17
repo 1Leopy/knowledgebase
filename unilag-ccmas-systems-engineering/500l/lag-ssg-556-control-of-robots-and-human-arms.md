@@ -45,7 +45,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/09-dynamics#Force and impedance control|Force and impedance control]]
    - [[robotics/09-dynamics#Identification|Identification]]
    - [[robotics/09-dynamics#Practical notes|Practical notes]]
-4. **[[robotics/10-kinematic-calibration|Kinematic calibration and inertial parameter estimation]]** *(Coming soon)*
+4. **[[robotics/10-kinematic-calibration|Kinematic calibration and inertial parameter estimation]]**
 5. **[[robotics/11-robot-control|Model-based position and force control; joint space against Cartesian space]]**
    - [[robotics/11-robot-control#The cascade|The cascade]]
    - [[robotics/11-robot-control#Joint space vs Cartesian space|Joint space vs Cartesian space]]
@@ -65,10 +65,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/13-motion-planning#From path to trajectory|From path to trajectory]]
    - [[robotics/13-motion-planning#Task and behaviour layers|Task and behaviour layers]]
    - [[robotics/13-motion-planning#Practical notes|Practical notes]]
-7. **[[robotics/12-human-operator-dynamics|Human operator dynamics and teleoperation]]** *(Coming soon)*
-8. **[[biomechanics/08-the-human-arm|The human arm: anatomy, joints, biomechanics and muscles]]** *(Coming soon)*
-9. **[[robotics/25-human-robot-interaction|Human-robot interaction: shared control, haptic feedback and motion capture]]** *(Coming soon)*
-10. **[[robotics/21-robot-vision-and-visual-servoing|Robot vision, machine learning and manipulation]]** *(Coming soon)*
+7. **[[robotics/12-human-operator-dynamics|Human operator dynamics and teleoperation]]**
+8. **[[biomechanics/08-the-human-arm|The human arm: anatomy, joints, biomechanics and muscles]]**
+9. **[[robotics/25-human-robot-interaction|Human-robot interaction: shared control, haptic feedback and motion capture]]**
+10. **[[robotics/21-robot-vision-and-visual-servoing|Robot vision, machine learning and manipulation]]**
 
 ## About this page
 

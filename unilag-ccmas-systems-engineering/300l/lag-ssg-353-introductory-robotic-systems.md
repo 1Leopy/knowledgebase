@@ -95,7 +95,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/16-ros-and-robot-software#Description formats|Description formats]]
    - [[robotics/16-ros-and-robot-software#Debugging|Debugging]]
    - [[robotics/16-ros-and-robot-software#Beyond ROS|Beyond ROS]]
-10. **[[robotics/04-robot-manufacturers-and-kits|Open-source projects with basic sensors and actuators]]** *(Coming soon)*
+10. **[[robotics/04-robot-manufacturers-and-kits|Open-source projects with basic sensors and actuators]]**
 
 ## About this page
 

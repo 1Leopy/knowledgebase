@@ -40,7 +40,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[how-computers-work/01-electricity/02-resistance-and-ohms-law#10. Check your understanding|10. Check your understanding]]
    - [[how-computers-work/01-electricity/02-resistance-and-ohms-law#11. Practice — independent task|11. Practice — independent task]]
    - [[how-computers-work/01-electricity/02-resistance-and-ohms-law#12. Tradeoffs and limits|12. Tradeoffs and limits]]
-3. **[[circuit-theory/06-magnetic-fields-and-magnetic-circuits|Magnetic fields and B-H curves]]** *(Coming soon)*
+3. **[[circuit-theory/06-magnetic-fields-and-magnetic-circuits|Magnetic fields and B-H curves]]**
 4. **[[how-computers-work/01-electricity/03-circuit-laws|Kirchhoff's laws]]**
    - [[how-computers-work/01-electricity/03-circuit-laws#1. Why this exists (real-world motivation)|1. Why this exists (real-world motivation)]]
    - [[how-computers-work/01-electricity/03-circuit-laws#2. Terminology|2. Terminology]]
@@ -53,9 +53,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[how-computers-work/01-electricity/03-circuit-laws#9. Check your understanding|9. Check your understanding]]
    - [[how-computers-work/01-electricity/03-circuit-laws#10. Practice — independent task|10. Practice — independent task]]
    - [[how-computers-work/01-electricity/03-circuit-laws#11. Tradeoffs and limits|11. Tradeoffs and limits]]
-5. **[[circuit-theory/03-superposition|Superposition, Thevenin, Norton and reciprocity theorems]]** *(Coming soon)*
-6. **[[circuit-theory/09-rc-and-rl-circuits|RL, RC and RLC circuits]]** *(Coming soon)*
-7. **[[electrical-measurement-and-instrumentation/09-dc-bridges|DC and AC bridges; measuring resistance, capacitance and inductance]]** *(Coming soon)*
+5. **[[circuit-theory/03-superposition|Superposition, Thevenin, Norton and reciprocity theorems]]**
+6. **[[circuit-theory/09-rc-and-rl-circuits|RL, RC and RLC circuits]]**
+7. **[[electrical-measurement-and-instrumentation/09-dc-bridges|DC and AC bridges; measuring resistance, capacitance and inductance]]**
 8. **[[mechatronics/05-sensors-and-transducers|Transducers]]**
    - [[mechatronics/05-sensors-and-transducers#What a sensor is|What a sensor is]]
    - [[mechatronics/05-sensors-and-transducers#A spring is a transducer|A spring is a transducer]]
@@ -64,7 +64,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/05-sensors-and-transducers#The mechatronic measurement loop|The mechatronic measurement loop]]
    - [[mechatronics/05-sensors-and-transducers#The instrumentation chain|The instrumentation chain]]
    - [[mechatronics/05-sensors-and-transducers#Families of sensors|Families of sensors]]
-9. **[[circuit-theory/11-ac-basics|Single-phase AC circuits in j-notation: impedance, admittance and susceptance]]** *(Coming soon)*
+9. **[[circuit-theory/11-ac-basics|Single-phase AC circuits in j-notation: impedance, admittance and susceptance]]**
 
 ## About this page
 

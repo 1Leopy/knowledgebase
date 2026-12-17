@@ -48,8 +48,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[devops/11-delivery-and-advanced/04-cloud-design-patterns#Scalability & data patterns|Scalability & data patterns]]
    - [[devops/11-delivery-and-advanced/04-cloud-design-patterns#Management & monitoring patterns|Management & monitoring patterns]]
    - [[devops/11-delivery-and-advanced/04-cloud-design-patterns#The through-line|The through-line]]
-7. **[[devops/08-cloud/04-cloud-databases|Cloud databases]]** *(Coming soon)*
-8. **[[devops/08-cloud/05-cloud-migration-management-and-cost|Cloud migration, management tools and cost management]]** *(Coming soon)*
+7. **[[devops/08-cloud/04-cloud-databases|Cloud databases]]**
+8. **[[devops/08-cloud/05-cloud-migration-management-and-cost|Cloud migration, management tools and cost management]]**
 9. **[[devops/05-ci-cd/index|Cloud DevOps]]**
    - [[devops/05-ci-cd/index#Reading order|Reading order]]
    - [[devops/05-ci-cd/index#Where this borders other domains|Where this borders other domains]]
@@ -64,7 +64,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[devops/08-cloud/02-serverless#The FaaS model|The FaaS model]]
    - [[devops/08-cloud/02-serverless#The cold-start tradeoff|The cold-start tradeoff]]
    - [[devops/08-cloud/02-serverless#When serverless fits — and when it doesn't|When serverless fits — and when it doesn't]]
-12. **[[devops/08-cloud/06-edge-computing-and-multi-cloud|Edge computing and multi-cloud strategies]]** *(Coming soon)*
+12. **[[devops/08-cloud/06-edge-computing-and-multi-cloud|Edge computing and multi-cloud strategies]]**
 
 ## About this page
 

@@ -15,18 +15,18 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[rigid-body-dynamics/05-particle-dynamics-and-moving-axes|Particle dynamics: the three-dimensional projectile and moving axes]]** *(Coming soon)*
-2. **[[rigid-body-dynamics/06-motion-in-an-electromagnetic-field|Motion in a general electromagnetic field]]** *(Coming soon)*
-3. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|Rigid body dynamics]]** *(Coming soon)*
-4. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|The key theorems]]** *(Coming soon)*
-5. **[[rigid-body-dynamics/08-moments-and-products-of-inertia|Moments and products of inertia]]** *(Coming soon)*
-6. **[[rigid-body-dynamics/09-the-inertia-tensor|The inertia tensor]]** *(Coming soon)*
-7. **[[rigid-body-dynamics/10-angular-velocity-and-angular-momentum|Angular velocity and angular momentum]]** *(Coming soon)*
-8. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|Systems of particles and rigid bodies]]** *(Coming soon)*
-9. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|The rate of change of angular momentum]]** *(Coming soon)*
-10. **[[rigid-body-dynamics/13-rolling|Rolling]]** *(Coming soon)*
-11. **[[rigid-body-dynamics/14-motion-under-no-forces|Motion under no forces]]** *(Coming soon)*
-12. **[[rigid-body-dynamics/15-spinning-tops-and-gyrostats|Spinning tops and gyrostats]]** *(Coming soon)*
+1. **[[rigid-body-dynamics/05-particle-dynamics-and-moving-axes|Particle dynamics: the three-dimensional projectile and moving axes]]**
+2. **[[rigid-body-dynamics/06-motion-in-an-electromagnetic-field|Motion in a general electromagnetic field]]**
+3. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|Rigid body dynamics]]**
+4. **[[rigid-body-dynamics/07-rigid-bodies-and-the-key-theorems|The key theorems]]**
+5. **[[rigid-body-dynamics/08-moments-and-products-of-inertia|Moments and products of inertia]]**
+6. **[[rigid-body-dynamics/09-the-inertia-tensor|The inertia tensor]]**
+7. **[[rigid-body-dynamics/10-angular-velocity-and-angular-momentum|Angular velocity and angular momentum]]**
+8. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|Systems of particles and rigid bodies]]**
+9. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|The rate of change of angular momentum]]**
+10. **[[rigid-body-dynamics/13-rolling|Rolling]]**
+11. **[[rigid-body-dynamics/14-motion-under-no-forces|Motion under no forces]]**
+12. **[[rigid-body-dynamics/15-spinning-tops-and-gyrostats|Spinning tops and gyrostats]]**
 13. **[[mechatronics/35-robot-dynamics|Lagrange's equations and their applications]]**
    - [[mechatronics/35-robot-dynamics#What dynamics adds|What dynamics adds]]
    - [[mechatronics/35-robot-dynamics#The running example: a one-link arm|The running example: a one-link arm]]
@@ -49,6 +49,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

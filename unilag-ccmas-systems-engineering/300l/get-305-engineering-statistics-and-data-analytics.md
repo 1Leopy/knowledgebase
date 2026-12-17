@@ -50,7 +50,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#4. Confidence intervals|4. Confidence intervals]]
    - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#5. Hypothesis testing|5. Hypothesis testing]]
    - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#Worked example — runnable|Worked example — runnable]]
-6. **[[mathematics/05-probability-statistics/05-inference-and-estimation/02-regression-analysis|Regression and correlation]]** *(Coming soon)*
+6. **[[mathematics/05-probability-statistics/05-inference-and-estimation/02-regression-analysis|Regression and correlation]]**
 7. **[[data-engineering/01-what-data-engineering-is|Big data analytics and cloud computing]]**
    - [[data-engineering/01-what-data-engineering-is#The one distinction: operational vs analytical|The one distinction: operational vs analytical]]
    - [[data-engineering/01-what-data-engineering-is#The shape of a data pipeline|The shape of a data pipeline]]
@@ -70,7 +70,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[languages/12-r/01-introduction-to-r#Step 6: scripts — the same lines, saved|Step 6: scripts — the same lines, saved]]
    - [[languages/12-r/01-introduction-to-r#Worked example 1: recycling, paired step by step|Worked examples]] (4): start at the first and work through all 4
    - [[languages/12-r/01-introduction-to-r#The R in this lesson|The R in this lesson]]
-9. **[[languages/12-r/01a-control-structures-functions-and-the-apply-family|R control structures, functions and the apply family]]** *(Coming soon)*
+9. **[[languages/12-r/01a-control-structures-functions-and-the-apply-family|R control structures, functions and the apply family]]**
 10. **[[languages/12-r/04-modelling-real-data|Statistical modelling and inference in R]]**
    - [[languages/12-r/04-modelling-real-data#What modelling real data is|What modelling real data is]]
    - [[languages/12-r/04-modelling-real-data#Where we stopped|Where we stopped]]

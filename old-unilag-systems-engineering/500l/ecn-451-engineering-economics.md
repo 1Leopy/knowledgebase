@@ -92,7 +92,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/14-comparing-alternatives-4#More profitability measures|More profitability measures]]
    - [[engineering-economics/14-comparing-alternatives-4#Worked example 5: ROI and payout time|Worked examples]] (2): start at the first and work through all 2
    - [[engineering-economics/14-comparing-alternatives-4#Quick guide: which method?|Quick guide: which method?]]
-11. **[[engineering-economics/39-replacement-and-retention-analysis|Replacement and retention analysis: economic service life]]** *(Coming soon)*
+11. **[[engineering-economics/39-replacement-and-retention-analysis|Replacement and retention analysis: economic service life]]**
 12. **[[engineering-economics/15-depreciation-1|Depreciation and depletion]]**
    - [[engineering-economics/15-depreciation-1#What depreciation is|What depreciation is]]
    - [[engineering-economics/15-depreciation-1#Why spread the cost?|Why spread the cost?]]
@@ -115,7 +115,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/09-inflation-1#Worked example 4: building the nominal rate from real plus inflation|Worked example 4: building the nominal rate from real plus inflation]]
    - [[engineering-economics/09-inflation-1#Going the other way: the combined rate|Going the other way: the combined rate]]
    - [[engineering-economics/09-inflation-1#Worked example 5: discounting with the combined rate|Worked examples]] (2): start at the first and work through all 2
-14. **[[engineering-economics/40-after-tax-economic-analysis|After-tax economic analysis]]** *(Coming soon)*
+14. **[[engineering-economics/40-after-tax-economic-analysis|After-tax economic analysis]]**
 15. **[[engineering-economics/22-risk-and-uncertainty-1|Decisions under risk and uncertainty]]**
    - [[engineering-economics/22-risk-and-uncertainty-1#What risk and uncertainty are|What risk and uncertainty are]]
    - [[engineering-economics/22-risk-and-uncertainty-1#Risk vs uncertainty|Risk vs uncertainty]]
@@ -134,10 +134,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/25-sensitivity-analysis#Scenario analysis|Scenario analysis]]
    - [[engineering-economics/25-sensitivity-analysis#Worked example 4: the worst case, all at once|Worked examples]] (2): start at the first and work through all 2
    - [[engineering-economics/25-sensitivity-analysis#Advantages and limits|Advantages and limits]]
-17. **[[engineering-economics/41-software-for-engineering-economics|Software for engineering economic analysis]]** *(Coming soon)*
+17. **[[engineering-economics/41-software-for-engineering-economics|Software for engineering economic analysis]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

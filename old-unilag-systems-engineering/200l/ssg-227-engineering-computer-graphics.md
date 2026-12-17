@@ -49,8 +49,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/20-cad-and-simulation#How finite element analysis works|How finite element analysis works]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
-6. **[[engineering-design-and-prototyping/21-cad-packages|AutoCAD]]** *(Coming soon)*
-7. **[[engineering-design-and-prototyping/21-cad-packages|Solid Edge]]** *(Coming soon)*
+6. **[[engineering-design-and-prototyping/21-cad-packages|AutoCAD]]**
+7. **[[engineering-design-and-prototyping/21-cad-packages|Solid Edge]]**
 8. **[[computer-graphics/26-geometry-and-meshes|Modelling techniques]]**
    - [[computer-graphics/26-geometry-and-meshes#What a mesh is|What a mesh is]]
    - [[computer-graphics/26-geometry-and-meshes#Meshes|Meshes]]
@@ -83,6 +83,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

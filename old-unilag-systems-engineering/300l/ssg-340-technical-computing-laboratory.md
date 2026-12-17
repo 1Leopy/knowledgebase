@@ -125,10 +125,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[frontend/01-foundations/00-your-first-web-page#5. JavaScript: making the buttons work|5. JavaScript: making the buttons work]]
    - [[frontend/01-foundations/00-your-first-web-page#6. Looking inside with the developer tools|6. Looking inside with the developer tools]]
    - [[frontend/01-foundations/00-your-first-web-page#Worked example: adding a "Clear order" button|Worked example: adding a "Clear order" button]]
-13. **[[frontend/01-foundations/03-javascript-basics|JavaScript]]** *(Coming soon)*
+13. **[[frontend/01-foundations/03-javascript-basics|JavaScript]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

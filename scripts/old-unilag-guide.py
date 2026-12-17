@@ -1272,7 +1272,7 @@ def contents(c):
         if ps is None:
             continue
         if all(is_stub(p) for p in ps):
-            note[i] = " *(Coming soon)*"; body[i] = []
+            body[i] = []                         # the app marks a stub link "(coming soon)" itself
         elif t in subs:
             body[i] = parts_from_subtopics(t, ps, subs[t], owner)
         elif len(ps) > 1:
@@ -1455,7 +1455,7 @@ def main():
               + (" The programme document gives this course no outline, so its topics are the usual ones for a course of this name." if c.get("topics") and not c.get("outline", True) else "")
               + (" The topics are listed in the order you learn them, which is not always the order of the official outline." if c.get("topics") and c.get("outline", True) else "")
               + " A topic marked *not written yet* has no lesson in the vault yet."
-              + (" A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written." if c.get("topics") else "")
+              + (" A topic marked *coming soon* gets its parts listed once its lesson is written." if c.get("topics") else "")
               + (" *(Asked in past papers)* is only shown where a question bank has a question on it." if c["code"] in SUBTOPICS else ""),
               "", f"Back to [[{SUBJ}/index|all courses]].", ""]
         path.write_text(re.sub(r"\n{3,}", "\n\n", "\n".join(L)))

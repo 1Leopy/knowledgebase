@@ -16,7 +16,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[mems/01-what-mems-are|What MEMS are; MEMS in radio-frequency, optical and biomedical devices]]** *(Coming soon)*
+1. **[[mems/01-what-mems-are|What MEMS are; MEMS in radio-frequency, optical and biomedical devices]]**
 2. **[[continuum-mechanics/09-beams-and-structures|MEMS building blocks: cantilever and clamped-clamped beams]]**
    - [[continuum-mechanics/09-beams-and-structures#The idea|The idea]]
    - [[continuum-mechanics/09-beams-and-structures#Euler–Bernoulli beam theory|Euler–Bernoulli beam theory]]
@@ -26,9 +26,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/09-beams-and-structures#Plates and shells|Plates and shells]]
    - [[continuum-mechanics/09-beams-and-structures#Structural analysis|Structural analysis]]
    - [[continuum-mechanics/09-beams-and-structures#When these theories fail|When these theories fail]]
-3. **[[mems/07-mechanical-actuation-and-sensing|Mechanical, thermal and electrostatic actuation]]** *(Coming soon)*
-4. **[[mems/04-thin-film-deposition|Thin-film fabrication: deposition, lithography, etching and release]]** *(Coming soon)*
-5. **[[mems/10-mems-in-circuits|MEMS in circuits: switches, capacitors and resonators]]** *(Coming soon)*
+3. **[[mems/07-mechanical-actuation-and-sensing|Mechanical, thermal and electrostatic actuation]]**
+4. **[[mems/04-thin-film-deposition|Thin-film fabrication: deposition, lithography, etching and release]]**
+5. **[[mems/10-mems-in-circuits|MEMS in circuits: switches, capacitors and resonators]]**
 
 ## About this page
 

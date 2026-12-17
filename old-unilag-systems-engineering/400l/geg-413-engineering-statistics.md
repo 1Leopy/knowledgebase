@@ -57,8 +57,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - Taught together with Distribution and density functions above: the same parts
 14. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/01-distributions|The F-distribution]]**
    - Taught together with Distribution and density functions above: the same parts
-15. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/02-the-multinomial-distribution|The multinomial distribution]]** *(Coming soon)*
-16. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/03-the-gamma-distribution|The gamma distribution]]** *(Coming soon)*
+15. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/02-the-multinomial-distribution|The multinomial distribution]]**
+16. **[[mathematics/05-probability-statistics/04-random-variables-and-distributions/03-the-gamma-distribution|The gamma distribution]]**
 17. **[[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|Sampling theory]]**
    - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#1. Why this exists|1. Why this exists]]
    - [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference#2. Terminology|2. Terminology]]
@@ -70,11 +70,11 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - Taught together with Sampling theory above: [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|read the same lesson]]
 19. **[[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|Statistical tests]]**
    - Taught together with Sampling theory above: [[mathematics/05-probability-statistics/05-inference-and-estimation/01-inference|read the same lesson]]
-20. **[[mathematics/05-probability-statistics/05-inference-and-estimation/02-regression-analysis|Regression analysis]]** *(Coming soon)*
-21. **[[mathematics/05-probability-statistics/05-inference-and-estimation/03-analysis-of-variance|Analysis of variance]]** *(Coming soon)*
+20. **[[mathematics/05-probability-statistics/05-inference-and-estimation/02-regression-analysis|Regression analysis]]**
+21. **[[mathematics/05-probability-statistics/05-inference-and-estimation/03-analysis-of-variance|Analysis of variance]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

@@ -15,7 +15,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[mathematics/01-core/02-algebra/06-inequalities/01-systems-of-inequalities|Systems of inequalities]]** *(Coming soon)*
+1. **[[mathematics/01-core/02-algebra/06-inequalities/01-systems-of-inequalities|Systems of inequalities]]**
 2. **[[mathematics/02-discrete-math/05-induction-and-recursion|Mathematical induction]]**
    - [[mathematics/02-discrete-math/05-induction-and-recursion#The idea|The idea]]
    - [[mathematics/02-discrete-math/05-induction-and-recursion#Weak induction|Weak induction]]
@@ -63,10 +63,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/03-calculus-2/03-applications#5. Average value|5. Average value]]
    - [[mathematics/06-calculus/03-calculus-2/03-applications#6. Probability|6. Probability]]
    - [[mathematics/06-calculus/03-calculus-2/03-applications#7. Practice — problems|7. Practice — problems]]
-10. **[[mathematics/06-calculus/03-calculus-2/04-change-of-variables-and-special-methods|Change of variables and special methods of integration]]** *(Coming soon)*
-11. **[[mathematics/06-calculus/03-calculus-2/05-improper-integrals|Improper integrals]]** *(Coming soon)*
-12. **[[mathematics/06-calculus/03-calculus-2/06-reduction-formulae|Reduction formulae]]** *(Coming soon)*
-13. **[[mathematics/06-calculus/03-calculus-2/07-mean-value-theorems-for-integrals|Mean value theorems for integrals]]** *(Coming soon)*
+10. **[[mathematics/06-calculus/03-calculus-2/04-change-of-variables-and-special-methods|Change of variables and special methods of integration]]**
+11. **[[mathematics/06-calculus/03-calculus-2/05-improper-integrals|Improper integrals]]**
+12. **[[mathematics/06-calculus/03-calculus-2/06-reduction-formulae|Reduction formulae]]**
+13. **[[mathematics/06-calculus/03-calculus-2/07-mean-value-theorems-for-integrals|Mean value theorems for integrals]]**
 14. **[[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules|Numerical techniques for definite integrals]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Why|Why]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Newton–Cotes rules|Newton–Cotes rules]]
@@ -82,10 +82,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[operations-research/03-the-geometry-of-linear-programs#3. Why the answer is always at a corner|3. Why the answer is always at a corner]]
    - [[operations-research/03-the-geometry-of-linear-programs#4. The four possible outcomes|4. The four possible outcomes]]
    - [[operations-research/03-the-geometry-of-linear-programs#5. The algebra of corners|5. The algebra of corners]]
-16. **[[statics/07-moments-of-inertia|Radius of gyration and moment of inertia]]** *(Coming soon)*
+16. **[[statics/07-moments-of-inertia|Radius of gyration and moment of inertia]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

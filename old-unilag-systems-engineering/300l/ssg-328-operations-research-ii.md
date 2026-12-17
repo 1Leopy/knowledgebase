@@ -41,13 +41,13 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation#Convexity|Convexity]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation#Global optimisation|Global optimisation]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation#Practical notes|Practical notes]]
-4. **[[operations-research/10-direct-search-and-the-complex-method|Non-linear programming: direct search]]** *(Coming soon)*
-5. **[[operations-research/10-direct-search-and-the-complex-method|The complex optimisation method]]** *(Coming soon)*
-6. **[[operations-research/11-separable-programming|Separable programming]]** *(Coming soon)*
-7. **[[operations-research/12-sumt|The sequential unconstrained minimisation technique (SUMT)]]** *(Coming soon)*
+4. **[[operations-research/10-direct-search-and-the-complex-method|Non-linear programming: direct search]]**
+5. **[[operations-research/10-direct-search-and-the-complex-method|The complex optimisation method]]**
+6. **[[operations-research/11-separable-programming|Separable programming]]**
+7. **[[operations-research/12-sumt|The sequential unconstrained minimisation technique (SUMT)]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

@@ -43,10 +43,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/08-measurement-uncertainty#When the formula is not a product of powers|When the formula is not a product of powers]]
    - [[mechatronics/08-measurement-uncertainty#The impedance by partial derivatives|The impedance by partial derivatives]]
    - [[mechatronics/08-measurement-uncertainty#Worked example 3: electrical power, where a square wins|Worked examples]] (3): start at the first and work through all 3
-4. **[[electrical-measurement-and-instrumentation/02-the-pmmc-meter|Meters: PMMC, DC voltmeters and ammeters, range extension and RMS voltmeters]]** *(Coming soon)*
-5. **[[electrical-measurement-and-instrumentation/06-electronic-voltmeters-and-digital-multimeters|Electronic voltmeters and digital multimeters]]** *(Coming soon)*
-6. **[[electrical-measurement-and-instrumentation/07-potentiometers|Potentiometers and the Q-meter]]** *(Coming soon)*
-7. **[[electrical-measurement-and-instrumentation/09-dc-bridges|DC and AC bridges: Wheatstone, Kelvin, Maxwell, Schering and Wien]]** *(Coming soon)*
+4. **[[electrical-measurement-and-instrumentation/02-the-pmmc-meter|Meters: PMMC, DC voltmeters and ammeters, range extension and RMS voltmeters]]**
+5. **[[electrical-measurement-and-instrumentation/06-electronic-voltmeters-and-digital-multimeters|Electronic voltmeters and digital multimeters]]**
+6. **[[electrical-measurement-and-instrumentation/07-potentiometers|Potentiometers and the Q-meter]]**
+7. **[[electrical-measurement-and-instrumentation/09-dc-bridges|DC and AC bridges: Wheatstone, Kelvin, Maxwell, Schering and Wien]]**
 8. **[[digital-signal-processing/06-spectral-analysis|Signal, wave, harmonic distortion and spectrum analysers]]**
    - [[digital-signal-processing/06-spectral-analysis#Leakage — the first problem|Leakage — the first problem]]
    - [[digital-signal-processing/06-spectral-analysis#Windowing — the fix|Windowing — the fix]]
@@ -54,7 +54,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[digital-signal-processing/06-spectral-analysis#The spectrogram — seeing frequency change over time|The spectrogram — seeing frequency change over time]]
    - [[digital-signal-processing/06-spectral-analysis#Practical spectral analysis|Practical spectral analysis]]
    - [[digital-signal-processing/06-spectral-analysis#Key insight|Key insight]]
-9. **[[electrical-measurement-and-instrumentation/11-the-oscilloscope|Oscilloscopes: CRT, dual beam, dual trace, digital storage, Lissajous patterns]]** *(Coming soon)*
+9. **[[electrical-measurement-and-instrumentation/11-the-oscilloscope|Oscilloscopes: CRT, dual beam, dual trace, digital storage, Lissajous patterns]]**
 10. **[[mechatronics/07-choosing-and-classifying-sensors|Transducers and their classification]]**
    - [[mechatronics/07-choosing-and-classifying-sensors#What classifying and choosing mean|What classifying and choosing mean]]
    - [[mechatronics/07-choosing-and-classifying-sensors#1. By signal character: analogue or digital|1. By signal character: analogue or digital]]
@@ -73,7 +73,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/04-strain-measures#The other measures|The other measures]]
    - [[continuum-mechanics/04-strain-measures#Reading a strain state|Reading a strain state]]
    - [[continuum-mechanics/04-strain-measures#Measuring it|Measuring it]]
-12. **[[electrical-measurement-and-instrumentation/15-capacitive-and-inductive-transducers-and-the-lvdt|Capacitive and inductive transducers; the LVDT]]** *(Coming soon)*
+12. **[[electrical-measurement-and-instrumentation/15-capacitive-and-inductive-transducers-and-the-lvdt|Capacitive and inductive transducers; the LVDT]]**
 13. **[[mechatronics/09-measuring-temperature|Temperature transducers: thermocouples, thermistors and RTDs]]**
    - [[mechatronics/09-measuring-temperature#What measuring temperature is|What measuring temperature is]]
    - [[mechatronics/09-measuring-temperature#Three families, three translations|Three families, three translations]]
@@ -95,10 +95,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/10-measuring-vibration-and-acceleration#Resonance: the trap that sizes lie about|Resonance: the trap that sizes lie about]]
    - [[mechatronics/10-measuring-vibration-and-acceleration#Worked example 4: is 1 kHz safely below a 20 kHz resonance?|Worked examples]] (2): start at the first and work through all 2
    - [[mechatronics/10-measuring-vibration-and-acceleration#Runnable check|Runnable check]]
-15. **[[electrical-measurement-and-instrumentation/16-light-transducers|Light transducers: photovoltaic cells and LDRs]]** *(Coming soon)*
+15. **[[electrical-measurement-and-instrumentation/16-light-transducers|Light transducers: photovoltaic cells and LDRs]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

@@ -88,10 +88,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/08-linear-elasticity#Navier's equations|Navier's equations]]
    - [[continuum-mechanics/08-linear-elasticity#The two-dimensional simplifications|The two-dimensional simplifications]]
    - [[continuum-mechanics/08-linear-elasticity#Saint-Venant's principle|Saint-Venant's principle]]
-15. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|Conservation laws for a control volume]]** *(Coming soon)*
+15. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|Conservation laws for a control volume]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

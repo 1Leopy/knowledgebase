@@ -27,7 +27,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/02-calculus-1/07-derivative-rules/01-rules#3. The chain rule — the important one|3. The chain rule — the important one]]
    - [[mathematics/06-calculus/02-calculus-1/07-derivative-rules/01-rules#4. Choosing the rule|4. Choosing the rule]]
    - [[mathematics/06-calculus/02-calculus-1/07-derivative-rules/01-rules#5. Practice — problems|5. Practice — problems]]
-3. **[[mathematics/06-calculus/05-ode/02-first-order-odes-1|Linear first-order differential equations]]** *(Coming soon)*
+3. **[[mathematics/06-calculus/05-ode/02-first-order-odes-1|Linear first-order differential equations]]**
 4. **[[mathematics/06-calculus/04-calculus-3/01-partial-derivatives|Partial derivatives and composite functions]]**
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#1. Several inputs, one output|1. Several inputs, one output]]
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#2. The definition|2. The definition]]
@@ -36,7 +36,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#5. Higher-order and mixed partials|5. Higher-order and mixed partials]]
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#6. The multivariable chain rule|6. The multivariable chain rule]]
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#7. Practice — problems|7. Practice — problems]]
-5. **[[mathematics/06-calculus/04-calculus-3/04-total-differentials|Total derivatives]]** *(Coming soon)*
+5. **[[mathematics/06-calculus/04-calculus-3/04-total-differentials|Total derivatives]]**
 6. **[[mathematics/04-linear-algebra/01-matrices-and-determinants/01-matrices-and-determinants|Matrices and determinants]]**
    - [[mathematics/04-linear-algebra/01-matrices-and-determinants/01-matrices-and-determinants#1. Why this exists|1. Why this exists]]
    - [[mathematics/04-linear-algebra/01-matrices-and-determinants/01-matrices-and-determinants#2. Terminology|2. Terminology]]
@@ -57,7 +57,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/04-linear-algebra/02-vectors/01-vectors-1#The angle with the x-axis|The angle with the x-axis]]
    - [[mathematics/04-linear-algebra/02-vectors/01-vectors-1#Adding vectors and scaling them|Adding vectors and scaling them]]
    - [[mathematics/04-linear-algebra/02-vectors/01-vectors-1#What vectors hold|What vectors hold]]
-8. **[[mathematics/06-calculus/07-vector-calculus/02-vector-fields-divergence-and-curl|Vector calculus and directional derivatives]]** *(Coming soon)*
+8. **[[mathematics/06-calculus/07-vector-calculus/02-vector-fields-divergence-and-curl|Vector calculus and directional derivatives]]**
 
 ## About this page
 

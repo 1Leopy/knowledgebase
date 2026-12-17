@@ -16,15 +16,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[image-processing/01-what-image-processing-is|What image processing is and its applications]]** *(Coming soon)*
-2. **[[image-processing/04-digitising-images|Digital image basics: sampling and quantisation]]** *(Coming soon)*
-3. **[[image-processing/05-geometric-processing|Image transforms]]** *(Coming soon)*
-4. **[[image-processing/06-algebraic-processing|Image enhancement]]** *(Coming soon)*
-5. **[[image-processing/07-spatial-filtering|Linear and non-linear filtering, restoration and denoising]]** *(Coming soon)*
-6. **[[image-processing/09-segmentation|Segmentation]]** *(Coming soon)*
-7. **[[image-processing/10-describing-lines-and-shapes|Feature extraction]]** *(Coming soon)*
-8. **[[image-processing/14-image-compression-1-lossless-and-lossy|Image compression: lossless, lossy and the standards]]** *(Coming soon)*
-9. **[[image-processing/12-scene-analysis|Image recognition and classification]]** *(Coming soon)*
+1. **[[image-processing/01-what-image-processing-is|What image processing is and its applications]]**
+2. **[[image-processing/04-digitising-images|Digital image basics: sampling and quantisation]]**
+3. **[[image-processing/05-geometric-processing|Image transforms]]**
+4. **[[image-processing/06-algebraic-processing|Image enhancement]]**
+5. **[[image-processing/07-spatial-filtering|Linear and non-linear filtering, restoration and denoising]]**
+6. **[[image-processing/09-segmentation|Segmentation]]**
+7. **[[image-processing/10-describing-lines-and-shapes|Feature extraction]]**
+8. **[[image-processing/14-image-compression-1-lossless-and-lossy|Image compression: lossless, lossy and the standards]]**
+9. **[[image-processing/12-scene-analysis|Image recognition and classification]]**
 10. **[[machine-learning/09-computer-vision/01-cnns|Deep learning for images]]**
    - [[machine-learning/09-computer-vision/01-cnns#What a CNN is|What a CNN is]]
    - [[machine-learning/09-computer-vision/01-cnns#Why not just use a plain fully-connected layer on raw pixels?|Why not just use a plain fully-connected layer on raw pixels?]]
@@ -33,8 +33,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/09-computer-vision/01-cnns#Pooling — shrinking the representation|Pooling — shrinking the representation]]
    - [[machine-learning/09-computer-vision/01-cnns#Vision Transformers — the newer alternative|Vision Transformers — the newer alternative]]
    - [[machine-learning/09-computer-vision/01-cnns#Gotchas|Gotchas]]
-11. **[[image-processing/16-image-registration-and-fusion|Registration, 3D processing, fusion and medical imaging]]** *(Coming soon)*
-12. **[[image-processing/13-image-processing-software-and-hardware|Tools: OpenCV and MATLAB]]** *(Coming soon)*
+11. **[[image-processing/16-image-registration-and-fusion|Registration, 3D processing, fusion and medical imaging]]**
+12. **[[image-processing/13-image-processing-software-and-hardware|Tools: OpenCV and MATLAB]]**
 
 ## About this page
 

@@ -47,8 +47,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/03-actuators-and-motion#Drivers|Drivers]]
    - [[robotics/03-actuators-and-motion#Power|Power]]
    - [[robotics/03-actuators-and-motion#From command to motion|From command to motion]]
-6. **[[robotics/04-robot-manufacturers-and-kits|Robot manufacturers]]** *(Coming soon)*
-7. **[[robotics/04-robot-manufacturers-and-kits|Robot assembly kits]]** *(Coming soon)*
+6. **[[robotics/04-robot-manufacturers-and-kits|Robot manufacturers]]**
+7. **[[robotics/04-robot-manufacturers-and-kits|Robot assembly kits]]**
 8. **[[robotics/05-rigid-body-transforms|Coordinates and transformations]]**
    - [[robotics/05-rigid-body-transforms#Why this comes first|Why this comes first]]
    - [[robotics/05-rigid-body-transforms#Frames|Frames]]
@@ -81,6 +81,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

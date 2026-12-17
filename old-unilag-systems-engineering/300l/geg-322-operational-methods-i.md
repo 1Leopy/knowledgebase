@@ -16,18 +16,18 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[mathematics/06-calculus/06-pde/01-boundary-value-problems|Boundary value problems]]** *(Coming soon)*
-2. **[[mathematics/06-calculus/06-pde/02-separation-of-variables|Methods of solving partial differential equations]]** *(Coming soon)*
-3. **[[mathematics/06-calculus/06-pde/02-separation-of-variables|Separation of variables]]** *(Coming soon)*
-4. **[[mathematics/06-calculus/06-pde/03-laplaces-equation|Laplace's equation in rectangular, cylindrical and spherical coordinates]]** *(Coming soon)*
-5. **[[mathematics/06-calculus/06-pde/04-maxwells-equations|Maxwell's equations of electromagnetism]]** *(Coming soon)*
-6. **[[mathematics/06-calculus/10-fourier-and-transforms/01-fourier-series-1|Periodic functions and Fourier series]]** *(Coming soon)*
-7. **[[mathematics/06-calculus/10-fourier-and-transforms/01-fourier-series-1|Dirichlet conditions]]** *(Coming soon)*
-8. **[[mathematics/06-calculus/10-fourier-and-transforms/02-fourier-series-2|Odd and even functions]]** *(Coming soon)*
-9. **[[mathematics/06-calculus/10-fourier-and-transforms/02-fourier-series-2|Half-range Fourier sine and cosine series]]** *(Coming soon)*
-10. **[[mathematics/06-calculus/10-fourier-and-transforms/03-fourier-series-3|Parseval's identity]]** *(Coming soon)*
-11. **[[mathematics/06-calculus/10-fourier-and-transforms/03-fourier-series-3|Differentiating and integrating Fourier series]]** *(Coming soon)*
-12. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|The Laplace transform and its applications]]** *(Coming soon)*
+1. **[[mathematics/06-calculus/06-pde/01-boundary-value-problems|Boundary value problems]]**
+2. **[[mathematics/06-calculus/06-pde/02-separation-of-variables|Methods of solving partial differential equations]]**
+3. **[[mathematics/06-calculus/06-pde/02-separation-of-variables|Separation of variables]]**
+4. **[[mathematics/06-calculus/06-pde/03-laplaces-equation|Laplace's equation in rectangular, cylindrical and spherical coordinates]]**
+5. **[[mathematics/06-calculus/06-pde/04-maxwells-equations|Maxwell's equations of electromagnetism]]**
+6. **[[mathematics/06-calculus/10-fourier-and-transforms/01-fourier-series-1|Periodic functions and Fourier series]]**
+7. **[[mathematics/06-calculus/10-fourier-and-transforms/01-fourier-series-1|Dirichlet conditions]]**
+8. **[[mathematics/06-calculus/10-fourier-and-transforms/02-fourier-series-2|Odd and even functions]]**
+9. **[[mathematics/06-calculus/10-fourier-and-transforms/02-fourier-series-2|Half-range Fourier sine and cosine series]]**
+10. **[[mathematics/06-calculus/10-fourier-and-transforms/03-fourier-series-3|Parseval's identity]]**
+11. **[[mathematics/06-calculus/10-fourier-and-transforms/03-fourier-series-3|Differentiating and integrating Fourier series]]**
+12. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|The Laplace transform and its applications]]**
 13. **[[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations|Classifying partial differential equations: elliptic, parabolic and hyperbolic]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Classification decides everything|Classification decides everything]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Finite differences|Finite differences]]
@@ -51,6 +51,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

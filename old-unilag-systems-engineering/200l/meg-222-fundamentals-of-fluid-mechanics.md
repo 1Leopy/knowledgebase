@@ -27,15 +27,15 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Turbulence|Turbulence]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Compressible flow|Compressible flow]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Computational fluid dynamics|Computational fluid dynamics]]
-2. **[[fluid-mechanics/02-hydrostatic-pressure|Hydrostatics]]** *(Coming soon)*
-3. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|Mass, momentum and energy conservation for a control volume]]** *(Coming soon)*
-4. **[[fluid-mechanics/08-flow-measurement-in-pipes|Flow measurement in pipes]]** *(Coming soon)*
-5. **[[fluid-mechanics/12-dimensional-analysis|Dimensional analysis and similitude]]** *(Coming soon)*
-6. **[[fluid-mechanics/11-ideal-and-two-dimensional-flow|Two-dimensional flows]]** *(Coming soon)*
-7. **[[fluid-mechanics/15-hydropower-systems|Hydropower systems]]** *(Coming soon)*
+2. **[[fluid-mechanics/02-hydrostatic-pressure|Hydrostatics]]**
+3. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|Mass, momentum and energy conservation for a control volume]]**
+4. **[[fluid-mechanics/08-flow-measurement-in-pipes|Flow measurement in pipes]]**
+5. **[[fluid-mechanics/12-dimensional-analysis|Dimensional analysis and similitude]]**
+6. **[[fluid-mechanics/11-ideal-and-two-dimensional-flow|Two-dimensional flows]]**
+7. **[[fluid-mechanics/15-hydropower-systems|Hydropower systems]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The programme document gives this course no outline, so its topics are the usual ones for a course of this name. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

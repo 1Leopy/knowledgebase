@@ -31,9 +31,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/01-introduction-to-computer-graphics#Five areas of improvement in GUI operations|Five areas of improvement in GUI operations]]
    - [[computer-graphics/01-introduction-to-computer-graphics#Scroll interface: speed dependent automatic zooming|Scroll interface: speed dependent automatic zooming]]
    - [[computer-graphics/01-introduction-to-computer-graphics#Applications|Applications]]
-2. **[[engineering-design-and-prototyping/21-cad-packages|Graphic design software through a GUI]]** *(Coming soon)*
-3. **[[computer-graphics/48-graphics-api-programming|API graphics programming in Python or C++]]** *(Coming soon)*
-4. **[[finite-element-method/01-what-the-finite-element-method-is|Finite element design applications]]** *(Coming soon)*
+2. **[[engineering-design-and-prototyping/21-cad-packages|Graphic design software through a GUI]]**
+3. **[[computer-graphics/48-graphics-api-programming|API graphics programming in Python or C++]]**
+4. **[[finite-element-method/01-what-the-finite-element-method-is|Finite element design applications]]**
 5. **[[continuum-mechanics/13-computational-methods-and-fem|CFD and multiphysical simulation for linear and non-linear constitutive models]]**
    - [[continuum-mechanics/13-computational-methods-and-fem#Why numerical methods|Why numerical methods]]
    - [[continuum-mechanics/13-computational-methods-and-fem#The finite element method|The finite element method]]
@@ -45,8 +45,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/13-computational-methods-and-fem#Where results go wrong|Where results go wrong]]
    - [[continuum-mechanics/13-computational-methods-and-fem#Tools|Tools]]
    - [[continuum-mechanics/13-computational-methods-and-fem#The honest note|The honest note]]
-6. **[[finite-element-method/09-nastran|Simulation and analysis tools: Fusion 360, NASTRAN, ANSYS and SolidWorks]]** *(Coming soon)*
-7. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Graphics for scenario analysis, automation and optimisation]]** *(Coming soon)*
+6. **[[finite-element-method/09-nastran|Simulation and analysis tools: Fusion 360, NASTRAN, ANSYS and SolidWorks]]**
+7. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Graphics for scenario analysis, automation and optimisation]]**
 
 ## About this page
 

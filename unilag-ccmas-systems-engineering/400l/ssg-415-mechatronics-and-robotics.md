@@ -128,8 +128,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/13-motion-planning#From path to trajectory|From path to trajectory]]
    - [[robotics/13-motion-planning#Task and behaviour layers|Task and behaviour layers]]
    - [[robotics/13-motion-planning#Practical notes|Practical notes]]
-14. **[[robotics/18-trajectories-1-polynomial-and-trigonometric|Polynomial, trigonometric and blended trajectories; double-S velocity profiles]]** *(Coming soon)*
-15. **[[robotics/20-trajectory-optimisation|Trajectory optimisation]]** *(Coming soon)*
+14. **[[robotics/18-trajectories-1-polynomial-and-trigonometric|Polynomial, trigonometric and blended trajectories; double-S velocity profiles]]**
+15. **[[robotics/20-trajectory-optimisation|Trajectory optimisation]]**
 16. **[[robotics/15-localisation-and-slam|Autonomous mobile robots: locomotion, kinematics and perception]]**
    - [[robotics/15-localisation-and-slam#Three related problems|Three related problems]]
    - [[robotics/15-localisation-and-slam#Localisation with a known map|Localisation with a known map]]

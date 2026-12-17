@@ -72,7 +72,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/09-dynamics#Force and impedance control|Force and impedance control]]
    - [[robotics/09-dynamics#Identification|Identification]]
    - [[robotics/09-dynamics#Practical notes|Practical notes]]
-8. **[[robotics/10-kinematic-calibration|Kinematic calibration]]** *(Coming soon)*
+8. **[[robotics/10-kinematic-calibration|Kinematic calibration]]**
 9. **[[robotics/11-robot-control|Teleoperation]]**
    - [[robotics/11-robot-control#The cascade|The control cascade]]
    - [[robotics/11-robot-control#Joint space vs Cartesian space|Joint space and Cartesian space]]
@@ -82,10 +82,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/11-robot-control#Mobile robot control|Mobile robot control]]
    - [[robotics/11-robot-control#Visual servoing|Visual servoing]]
    - [[robotics/11-robot-control#What actually goes wrong|What actually goes wrong]]
-10. **[[robotics/12-human-operator-dynamics|Human operator dynamics]]** *(Coming soon)*
+10. **[[robotics/12-human-operator-dynamics|Human operator dynamics]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

@@ -15,8 +15,8 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|Production systems]]** *(Coming soon)*
-2. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and ergonomics]]** *(Coming soon)*
+1. **[[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|Production systems]]**
+2. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and ergonomics]]**
 3. **[[engineering-design-and-prototyping/23-engineering-drawings-and-dfma|Design for manufacturing]]**
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#What detailed design is|What detailed design is]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#Why drawings still matter in the age of 3D CAD|Why drawings still matter in the age of 3D CAD]]
@@ -24,8 +24,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA: design for manufacturing and assembly|DFMA: design for manufacturing and assembly]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 1 and 2|DFMA principles 1 and 2]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 3 and 4|DFMA principles 3 and 4]]
-4. **[[emerging-concepts-and-technologies/02-lean-manufacturing|Lean manufacturing cells]]** *(Coming soon)*
-5. **[[reliability-engineering/08-maintenance-management|Maintenance management]]** *(Coming soon)*
+4. **[[emerging-concepts-and-technologies/02-lean-manufacturing|Lean manufacturing cells]]**
+5. **[[reliability-engineering/08-maintenance-management|Maintenance management]]**
 6. **[[engineering-economics/01-introduction-to-engineering-economics|Basic concepts of economic analysis]]**
    - [[engineering-economics/01-introduction-to-engineering-economics#What engineering economics is|What engineering economics is]]
    - [[engineering-economics/01-introduction-to-engineering-economics#It all starts with scarcity|It all starts with scarcity]]
@@ -125,7 +125,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[planning-and-scheduling/01-what-a-project-is#Reading size against uncertainty|Reading size against uncertainty]]
    - [[planning-and-scheduling/01-what-a-project-is#Where the named jobs sit|Where the named jobs sit]]
    - [[planning-and-scheduling/01-what-a-project-is#What moving right or up does to planning|What moving right or up does to planning]]
-22. **[[operations-research/16-decision-support-systems|Decision support systems]]** *(Coming soon)*
+22. **[[operations-research/16-decision-support-systems|Decision support systems]]**
 
 ## How the course runs
 
@@ -133,6 +133,6 @@ The course ends with an industrial visit.
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

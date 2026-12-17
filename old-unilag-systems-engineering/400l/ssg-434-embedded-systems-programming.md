@@ -15,8 +15,8 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[assembly/18-macro-assemblers|Macro-assemblers]]** *(Coming soon)*
-2. **[[assembly/19-conditional-assembly|Conditional assembly]]** *(Coming soon)*
+1. **[[assembly/18-macro-assemblers|Macro-assemblers]]**
+2. **[[assembly/19-conditional-assembly|Conditional assembly]]**
 3. **[[compilers/09-linking-and-loading|Linkers and loaders in creating load modules]]**
    - [[compilers/09-linking-and-loading#1. The gap this fills|1. The gap this fills]]
    - [[compilers/09-linking-and-loading#2. Why compilation and linking are separate|2. Why compilation and linking are separate]]
@@ -44,7 +44,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[os/07-filesystems-and-storage#Zero-copy|Zero-copy]]
 5. **[[os/07-filesystems-and-storage|File and storage management]]**
    - Taught together with File structures above: [[os/07-filesystems-and-storage|read the same lesson]]
-6. **[[os/08-job-control-languages|Job control languages]]** *(Coming soon)*
+6. **[[os/08-job-control-languages|Job control languages]]**
 7. **[[os/10-io-models|Access methods for I/O devices]]**
    - [[os/10-io-models#The five models|The five models]]
    - [[os/10-io-models#Blocking|Blocking]]
@@ -61,6 +61,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

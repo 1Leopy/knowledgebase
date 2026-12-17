@@ -15,9 +15,9 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[image-processing/02-the-psychophysics-of-vision|The psychophysics of vision]]** *(Coming soon)*
-2. **[[image-processing/03-properties-of-images|Properties of images]]** *(Coming soon)*
-3. **[[image-processing/04-digitising-images|Digitising images]]** *(Coming soon)*
+1. **[[image-processing/02-the-psychophysics-of-vision|The psychophysics of vision]]**
+2. **[[image-processing/03-properties-of-images|Properties of images]]**
+3. **[[image-processing/04-digitising-images|Digitising images]]**
 4. **[[digital-signal-processing/02-sampling-and-aliasing|Sampling images]]**
    - [[digital-signal-processing/02-sampling-and-aliasing#Sampling|Sampling]]
    - [[digital-signal-processing/02-sampling-and-aliasing#The Nyquist–Shannon sampling theorem|The Nyquist–Shannon theorem]]
@@ -38,13 +38,13 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/02-graphics-systems-and-display-hardware#Bitmap and vector graphics|Bitmap and vector graphics]]
    - [[computer-graphics/02-graphics-systems-and-display-hardware#Bitmap vs vector|Bitmap and vector graphics]]
    - [[computer-graphics/02-graphics-systems-and-display-hardware#Disadvantages of bitmaps|Disadvantages of bitmaps]]
-6. **[[image-processing/05-geometric-processing|Geometric processing]]** *(Coming soon)*
-7. **[[image-processing/06-algebraic-processing|Algebraic processing]]** *(Coming soon)*
-8. **[[image-processing/07-spatial-filtering|Spatial filtering]]** *(Coming soon)*
-9. **[[image-processing/08-binary-image-analysis|Binary image analysis]]** *(Coming soon)*
-10. **[[image-processing/09-segmentation|Segmentation]]** *(Coming soon)*
-11. **[[image-processing/10-describing-lines-and-shapes|Describing lines and shapes]]** *(Coming soon)*
-12. **[[image-processing/11-representation|Representation]]** *(Coming soon)*
+6. **[[image-processing/05-geometric-processing|Geometric processing]]**
+7. **[[image-processing/06-algebraic-processing|Algebraic processing]]**
+8. **[[image-processing/07-spatial-filtering|Spatial filtering]]**
+9. **[[image-processing/08-binary-image-analysis|Binary image analysis]]**
+10. **[[image-processing/09-segmentation|Segmentation]]**
+11. **[[image-processing/10-describing-lines-and-shapes|Describing lines and shapes]]**
+12. **[[image-processing/11-representation|Representation]]**
 13. **[[information-theory/03-source-coding-and-compression|Image coding]]**
    - [[information-theory/03-source-coding-and-compression#Shannon's source coding theorem|The source coding theorem]]
    - [[information-theory/03-source-coding-and-compression#Prefix codes|Prefix codes]]
@@ -62,8 +62,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[information-theory/05-channel-capacity-and-noise#Where capacity thinking applies|Where capacity thinking applies]]
    - [[information-theory/05-channel-capacity-and-noise#The separation theorem|The separation theorem]]
    - [[information-theory/05-channel-capacity-and-noise#Practical notes|Practical notes]]
-15. **[[image-processing/12-scene-analysis|Scene analysis]]** *(Coming soon)*
-16. **[[image-processing/13-image-processing-software-and-hardware|Software and hardware systems]]** *(Coming soon)*
+15. **[[image-processing/12-scene-analysis|Scene analysis]]**
+16. **[[image-processing/13-image-processing-software-and-hardware|Software and hardware systems]]**
 17. **[[machine-learning/09-computer-vision/01-cnns|Applications]]**
    - [[machine-learning/09-computer-vision/01-cnns#The convolution operation|The convolution operation]]
    - [[machine-learning/09-computer-vision/01-cnns#Layers get more abstract with depth|Layers get more abstract with depth]]
@@ -73,6 +73,6 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

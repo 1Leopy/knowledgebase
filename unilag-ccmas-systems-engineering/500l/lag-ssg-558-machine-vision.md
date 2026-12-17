@@ -16,12 +16,12 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[image-processing/01-what-image-processing-is|Machine vision technology and its industrial applications]]** *(Coming soon)*
-2. **[[image-processing/04-digitising-images|Image acquisition: sensors, cameras, calibration and distortion correction]]** *(Coming soon)*
-3. **[[image-processing/07-spatial-filtering|Filtering and pre-processing]]** *(Coming soon)*
-4. **[[image-processing/09-segmentation|Segmentation]]** *(Coming soon)*
-5. **[[image-processing/10-describing-lines-and-shapes|Feature extraction]]** *(Coming soon)*
-6. **[[image-processing/12-scene-analysis|Object detection, tracking and recognition]]** *(Coming soon)*
+1. **[[image-processing/01-what-image-processing-is|Machine vision technology and its industrial applications]]**
+2. **[[image-processing/04-digitising-images|Image acquisition: sensors, cameras, calibration and distortion correction]]**
+3. **[[image-processing/07-spatial-filtering|Filtering and pre-processing]]**
+4. **[[image-processing/09-segmentation|Segmentation]]**
+5. **[[image-processing/10-describing-lines-and-shapes|Feature extraction]]**
+6. **[[image-processing/12-scene-analysis|Object detection, tracking and recognition]]**
 7. **[[machine-learning/06-classical-ml/32-pattern-recognition-1|Statistical pattern recognition]]**
    - [[machine-learning/06-classical-ml/32-pattern-recognition-1#What pattern recognition is|What pattern recognition is]]
    - [[machine-learning/06-classical-ml/32-pattern-recognition-1#How a machine sees a pattern|How a machine sees a pattern]]
@@ -40,8 +40,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/09-computer-vision/01-cnns#Pooling — shrinking the representation|Pooling — shrinking the representation]]
    - [[machine-learning/09-computer-vision/01-cnns#Vision Transformers — the newer alternative|Vision Transformers — the newer alternative]]
    - [[machine-learning/09-computer-vision/01-cnns#Gotchas|Gotchas]]
-9. **[[image-processing/17-3d-imaging-and-processing|3D imaging]]** *(Coming soon)*
-10. **[[image-processing/13-image-processing-software-and-hardware|Integrating a machine vision system; programming and debugging]]** *(Coming soon)*
+9. **[[image-processing/17-3d-imaging-and-processing|3D imaging]]**
+10. **[[image-processing/13-image-processing-software-and-hardware|Integrating a machine vision system; programming and debugging]]**
 
 ## About this page
 

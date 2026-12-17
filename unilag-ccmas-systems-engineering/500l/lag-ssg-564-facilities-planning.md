@@ -16,14 +16,14 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[facility-planning/01-what-facility-planning-is|Facility planning]]** *(Coming soon)*
-2. **[[facility-planning/06-facility-location-1-site-selection|Facility location: site selection, factor rating and cost-profit-volume analysis]]** *(Coming soon)*
-3. **[[facility-planning/07-facility-location-2-continuous-location|Continuous facility location: rectilinear, minisum and minimax problems]]** *(Coming soon)*
-4. **[[facility-planning/02-facility-layout|Flow, space and activity relationships]]** *(Coming soon)*
-5. **[[facility-planning/03-material-handling-systems-design|Designing materials handling systems and selecting equipment]]** *(Coming soon)*
-6. **[[facility-planning/04-analytical-layout-procedures|Layout generation: pairwise exchange and graph-based methods]]** *(Coming soon)*
-7. **[[facility-planning/05-computerised-layout-approaches|Computerised layout: CRAFT, MCRAFT, BLOCPLAN, LOGIC and CORELAP]]** *(Coming soon)*
-8. **[[production-planning-and-inventory-control/11-warehouse-control|Storage and warehouse layout design]]** *(Coming soon)*
+1. **[[facility-planning/01-what-facility-planning-is|Facility planning]]**
+2. **[[facility-planning/06-facility-location-1-site-selection|Facility location: site selection, factor rating and cost-profit-volume analysis]]**
+3. **[[facility-planning/07-facility-location-2-continuous-location|Continuous facility location: rectilinear, minisum and minimax problems]]**
+4. **[[facility-planning/02-facility-layout|Flow, space and activity relationships]]**
+5. **[[facility-planning/03-material-handling-systems-design|Designing materials handling systems and selecting equipment]]**
+6. **[[facility-planning/04-analytical-layout-procedures|Layout generation: pairwise exchange and graph-based methods]]**
+7. **[[facility-planning/05-computerised-layout-approaches|Computerised layout: CRAFT, MCRAFT, BLOCPLAN, LOGIC and CORELAP]]**
+8. **[[production-planning-and-inventory-control/11-warehouse-control|Storage and warehouse layout design]]**
 
 ## About this page
 

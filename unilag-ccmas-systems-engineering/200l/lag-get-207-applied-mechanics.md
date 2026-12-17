@@ -15,20 +15,20 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[statics/01-forces-and-newtons-laws|Fundamentals of mechanics]]** *(Coming soon)*
-2. **[[statics/02-equilibrium-of-coplanar-forces|Forces in a plane and equivalent systems of forces]]** *(Coming soon)*
-3. **[[statics/04-equilibrium-of-rigid-bodies|Equilibrium of rigid bodies in two and three dimensions]]** *(Coming soon)*
-4. **[[statics/05-distributed-forces|Distributed forces]]** *(Coming soon)*
-5. **[[statics/06-centroids-and-centres-of-gravity|Centroids and centres of mass]]** *(Coming soon)*
-6. **[[statics/08-trusses-and-structures|Analysis of simple structures and machine parts]]** *(Coming soon)*
-7. **[[statics/10-friction|Friction]]** *(Coming soon)*
-8. **[[statics/07-moments-of-inertia|Moments of inertia]]** *(Coming soon)*
-9. **[[rigid-body-dynamics/16-the-principle-of-virtual-work|The principle of virtual work]]** *(Coming soon)*
-10. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Kinematics of particles: rectilinear and curvilinear motion]]** *(Coming soon)*
-11. **[[rigid-body-dynamics/02-kinetics-of-a-particle|Kinetics of particles: force, mass and acceleration]]** *(Coming soon)*
-12. **[[rigid-body-dynamics/03-energy-and-momentum-methods|Kinetics of particles: work, energy, impulse and momentum]]** *(Coming soon)*
-13. **[[rigid-body-dynamics/12-rotation-about-a-fixed-axis-and-plane-motion|Kinematics of rigid bodies]]** *(Coming soon)*
-14. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|Kinetics of rigid bodies: forces, accelerations, work, energy, impulse and momentum]]** *(Coming soon)*
+1. **[[statics/01-forces-and-newtons-laws|Fundamentals of mechanics]]**
+2. **[[statics/02-equilibrium-of-coplanar-forces|Forces in a plane and equivalent systems of forces]]**
+3. **[[statics/04-equilibrium-of-rigid-bodies|Equilibrium of rigid bodies in two and three dimensions]]**
+4. **[[statics/05-distributed-forces|Distributed forces]]**
+5. **[[statics/06-centroids-and-centres-of-gravity|Centroids and centres of mass]]**
+6. **[[statics/08-trusses-and-structures|Analysis of simple structures and machine parts]]**
+7. **[[statics/10-friction|Friction]]**
+8. **[[statics/07-moments-of-inertia|Moments of inertia]]**
+9. **[[rigid-body-dynamics/16-the-principle-of-virtual-work|The principle of virtual work]]**
+10. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Kinematics of particles: rectilinear and curvilinear motion]]**
+11. **[[rigid-body-dynamics/02-kinetics-of-a-particle|Kinetics of particles: force, mass and acceleration]]**
+12. **[[rigid-body-dynamics/03-energy-and-momentum-methods|Kinetics of particles: work, energy, impulse and momentum]]**
+13. **[[rigid-body-dynamics/12-rotation-about-a-fixed-axis-and-plane-motion|Kinematics of rigid bodies]]**
+14. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|Kinetics of rigid bodies: forces, accelerations, work, energy, impulse and momentum]]**
 
 ## About this page
 

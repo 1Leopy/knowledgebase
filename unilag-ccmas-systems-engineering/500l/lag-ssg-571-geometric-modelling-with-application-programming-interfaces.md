@@ -149,7 +149,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/31-textures-and-sampling#Procedural textures: advantages and costs|Procedural textures: advantages and costs]]
    - [[computer-graphics/31-textures-and-sampling#Sampling beyond textures|Sampling beyond textures]]
    - [[computer-graphics/31-textures-and-sampling#Practical notes|Practical notes]]
-9. **[[computer-graphics/49-object-oriented-graphics-apis|Object-oriented graphics APIs in C++ or Python]]** *(Coming soon)*
+9. **[[computer-graphics/49-object-oriented-graphics-apis|Object-oriented graphics APIs in C++ or Python]]**
 10. **[[engineering-design-and-prototyping/20-cad-and-simulation|3D solid modelling and numerical simulation in design]]**
    - [[engineering-design-and-prototyping/20-cad-and-simulation#What CAD and simulation are|What CAD and simulation are]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Parametric, feature-based modelling|Parametric, feature-based modelling]]

@@ -16,7 +16,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[computer-graphics/42-what-animation-is|Animation: definition, history and the 12 principles]]** *(Coming soon)*
+1. **[[computer-graphics/42-what-animation-is|Animation: definition, history and the 12 principles]]**
 2. **[[systems-simulation/42-animating-simulation-models|Applications of animation in engineering]]**
    - [[systems-simulation/42-animating-simulation-models#What animating a simulation model is|What animating a simulation model is]]
    - [[systems-simulation/42-animating-simulation-models#Why animate: two jobs, one set of events|Why animate: two jobs, one set of events]]
@@ -34,7 +34,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/40-maya#Files: .ma, .mb, and the export out|Files: .ma, .mb, and the export out]]
    - [[computer-graphics/40-maya#Worked example 3: text numbers against binary numbers|Worked examples]] (2): start at the first and work through all 2
    - [[computer-graphics/40-maya#First-session workflow, end to end|First-session workflow, end to end]]
-4. **[[computer-graphics/43-storyboarding-and-concept-development|Storyboarding and concept development]]** *(Coming soon)*
+4. **[[computer-graphics/43-storyboarding-and-concept-development|Storyboarding and concept development]]**
 5. **[[systems-simulation/43-animation-software|2D animation of system schematics and process flows]]**
    - [[systems-simulation/43-animation-software#What animation software is|What animation software is]]
    - [[systems-simulation/43-animation-software#The software map: logic, pictures, playback|The software map: logic, pictures, playback]]
@@ -61,10 +61,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/34-animation-and-simulation#Simulation for robotics and ML|Simulation for robotics and ML]]
    - [[computer-graphics/34-animation-and-simulation#Practical notes|Practical notes]]
    - [[computer-graphics/34-animation-and-simulation#More practical notes on animation|More practical notes on animation]]
-7. **[[computer-graphics/47-data-visualisation-and-animation|Data visualisation and animation]]** *(Coming soon)*
-8. **[[computer-graphics/44-keyframes-and-motion-capture|Motion capture and keyframe animation]]** *(Coming soon)*
-9. **[[computer-graphics/45-physics-simulation|Physics simulation: water, hair and other dynamics]]** *(Coming soon)*
-10. **[[computer-graphics/46-character-modelling-and-animation|Character modelling and animation]]** *(Coming soon)*
+7. **[[computer-graphics/47-data-visualisation-and-animation|Data visualisation and animation]]**
+8. **[[computer-graphics/44-keyframes-and-motion-capture|Motion capture and keyframe animation]]**
+9. **[[computer-graphics/45-physics-simulation|Physics simulation: water, hair and other dynamics]]**
+10. **[[computer-graphics/46-character-modelling-and-animation|Character modelling and animation]]**
 
 ## About this page
 

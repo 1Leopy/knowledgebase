@@ -71,7 +71,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/20-cad-and-simulation#How finite element analysis works|How finite element analysis works]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
-9. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Multi-objective design optimisation]]** *(Coming soon)*
+9. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Multi-objective design optimisation]]**
 10. **[[engineering-design-and-prototyping/27-prototyping-and-testing-protocols|Testing]]**
    - [[engineering-design-and-prototyping/27-prototyping-and-testing-protocols#Low-fidelity and high-fidelity prototypes|Low- and high-fidelity prototypes]]
    - [[engineering-design-and-prototyping/27-prototyping-and-testing-protocols#What a testing protocol is|What a testing protocol is]] *(asked in past papers)*
@@ -85,7 +85,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 12. **[[engineering-design-and-prototyping/28-rapid-prototyping|CNC machining]]**
    - [[engineering-design-and-prototyping/28-rapid-prototyping#CNC machining and laser cutting|CNC machining and laser cutting]]
    - [[engineering-design-and-prototyping/28-rapid-prototyping#Prototypes versus production|Prototypes versus production]]
-13. **[[engineering-design-and-prototyping/29-cam-programming|CAM programming]]** *(Coming soon)*
+13. **[[engineering-design-and-prototyping/29-cam-programming|CAM programming]]**
 14. **[[engineering-design-and-prototyping/33-verification-validation-and-testing|Verifying requirements by structural testing]]**
    - [[engineering-design-and-prototyping/33-verification-validation-and-testing#The four ways to verify|The four ways to verify]]
    - [[engineering-design-and-prototyping/33-verification-validation-and-testing#The V-model|The V-model]]
@@ -118,6 +118,6 @@ Students work in teams of two to three. In phase one each team designs, builds a
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

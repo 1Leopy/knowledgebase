@@ -16,11 +16,11 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[engineering-materials-and-the-environment/12-materials-and-the-environment|The environment and ecosystems; how industrialisation has affected them]]** *(Coming soon)*
-2. **[[energy-engineering/18-environmental-damage-and-global-warming|Environmental degradation, global warming and remedies]]** *(Coming soon)*
-3. **[[energy-engineering/03-energy-conversion-and-efficiency|Energy efficiency and the efficiency of energy conversion]]** *(Coming soon)*
-4. **[[energy-engineering/19-how-efficient-everyday-devices-are|Efficiency of common devices: engines, light bulbs, cars and heaters; Carnot efficiency]]** *(Coming soon)*
-5. **[[thermodynamics/18-refrigeration-and-heat-pumps|Heat pumps: heating and cooling cycles and the coefficient of performance]]** *(Coming soon)*
+1. **[[engineering-materials-and-the-environment/12-materials-and-the-environment|The environment and ecosystems; how industrialisation has affected them]]**
+2. **[[energy-engineering/18-environmental-damage-and-global-warming|Environmental degradation, global warming and remedies]]**
+3. **[[energy-engineering/03-energy-conversion-and-efficiency|Energy efficiency and the efficiency of energy conversion]]**
+4. **[[energy-engineering/19-how-efficient-everyday-devices-are|Efficiency of common devices: engines, light bulbs, cars and heaters; Carnot efficiency]]**
+5. **[[thermodynamics/18-refrigeration-and-heat-pumps|Heat pumps: heating and cooling cycles and the coefficient of performance]]**
 
 ## About this page
 

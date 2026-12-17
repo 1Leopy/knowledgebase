@@ -26,15 +26,15 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/13-computational-methods-and-fem#Where results go wrong|Where results go wrong]]
    - [[continuum-mechanics/13-computational-methods-and-fem#Tools|Tools]]
    - [[continuum-mechanics/13-computational-methods-and-fem#The honest note|The honest note]]
-2. **[[finite-element-method/02-truss-elements|Truss elements]]** *(Coming soon)*
-3. **[[finite-element-method/03-beam-elements|Beam elements]]** *(Coming soon)*
-4. **[[finite-element-method/04-rigid-elements-in-an-elastic-environment|Rigid elements in an elastic environment]]** *(Coming soon)*
-5. **[[finite-element-method/05-static-analysis-of-complex-structures|Static analysis of complex structures]]** *(Coming soon)*
-6. **[[finite-element-method/06-odes-in-a-finite-element-formulation|Systems of ordinary differential equations in a finite element formulation]]** *(Coming soon)*
-7. **[[finite-element-method/07-dynamic-analysis-of-complex-structures|Dynamic analysis of complex structures]]** *(Coming soon)*
+2. **[[finite-element-method/02-truss-elements|Truss elements]]**
+3. **[[finite-element-method/03-beam-elements|Beam elements]]**
+4. **[[finite-element-method/04-rigid-elements-in-an-elastic-environment|Rigid elements in an elastic environment]]**
+5. **[[finite-element-method/05-static-analysis-of-complex-structures|Static analysis of complex structures]]**
+6. **[[finite-element-method/06-odes-in-a-finite-element-formulation|Systems of ordinary differential equations in a finite element formulation]]**
+7. **[[finite-element-method/07-dynamic-analysis-of-complex-structures|Dynamic analysis of complex structures]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written. *(Asked in past papers)* is only shown where a question bank has a question on it.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

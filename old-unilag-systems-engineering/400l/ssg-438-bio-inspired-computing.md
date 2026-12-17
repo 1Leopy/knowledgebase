@@ -15,7 +15,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[bio-inspired-computing/03-biological-neural-networks|Biological neural networks]]** *(Coming soon)*
+1. **[[bio-inspired-computing/03-biological-neural-networks|Biological neural networks]]**
 2. **[[machine-learning/08-deep-learning/01-neural-network-fundamentals-1|Artificial neural networks]]**
    - [[machine-learning/08-deep-learning/01-neural-network-fundamentals-1#What a neural network is|What a neural network is]]
    - [[machine-learning/08-deep-learning/01-neural-network-fundamentals-1#The perceptron — one neuron|The perceptron — one neuron]]
@@ -61,13 +61,13 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms#Mutation|Mutation]]
    - [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms#How good are genetic algorithms?|How good are genetic algorithms?]]
    - [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms#Choosing a heuristic or local method|Choosing a heuristic or local method]]
-10. **[[bio-inspired-computing/02-embodiment|Embodiment]]** *(Coming soon)*
-11. **[[bio-inspired-computing/04-models-in-computational-neuroscience|Models in computational neuroscience]]** *(Coming soon)*
-12. **[[bio-inspired-computing/05-models-in-cognitive-neuroscience|Models in cognitive neuroscience]]** *(Coming soon)*
-13. **[[bio-inspired-computing/06-biological-computation-in-bioinformatics|Models of biological computation in bioinformatics]]** *(Coming soon)*
+10. **[[bio-inspired-computing/02-embodiment|Embodiment]]**
+11. **[[bio-inspired-computing/04-models-in-computational-neuroscience|Models in computational neuroscience]]**
+12. **[[bio-inspired-computing/05-models-in-cognitive-neuroscience|Models in cognitive neuroscience]]**
+13. **[[bio-inspired-computing/06-biological-computation-in-bioinformatics|Models of biological computation in bioinformatics]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

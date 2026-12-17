@@ -52,16 +52,16 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/02-discrete-math/05-induction-and-recursion#Recursion in practice|Recursion in practice]]
    - [[mathematics/02-discrete-math/05-induction-and-recursion#Well-founded recursion|Well-founded recursion]]
    - [[mathematics/02-discrete-math/05-induction-and-recursion#Where induction shows up|Where induction shows up]]
-7. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|Sequences]]** *(Coming soon)*
-8. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|Monotonic sequences and convergence]]** *(Coming soon)*
-9. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|The Cauchy criterion]]** *(Coming soon)*
-10. **[[mathematics/06-calculus/08-real-analysis/02-series-and-convergence-tests|Series]]** *(Coming soon)*
-11. **[[mathematics/06-calculus/08-real-analysis/02-series-and-convergence-tests|Tests for convergence]]** *(Coming soon)*
-12. **[[mathematics/06-calculus/08-real-analysis/03-power-series|Power series]]** *(Coming soon)*
-13. **[[mathematics/06-calculus/08-real-analysis/03-power-series|Operations on power series]]** *(Coming soon)*
+7. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|Sequences]]**
+8. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|Monotonic sequences and convergence]]**
+9. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|The Cauchy criterion]]**
+10. **[[mathematics/06-calculus/08-real-analysis/02-series-and-convergence-tests|Series]]**
+11. **[[mathematics/06-calculus/08-real-analysis/02-series-and-convergence-tests|Tests for convergence]]**
+12. **[[mathematics/06-calculus/08-real-analysis/03-power-series|Power series]]**
+13. **[[mathematics/06-calculus/08-real-analysis/03-power-series|Operations on power series]]**
 
 ## About this page
 
-The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic whose lesson is still *Coming soon* gets its parts listed once the lesson is written.
+The details come from the old UNILAG B.Sc. Systems Engineering curriculum. Where one line of the outline named several topics, each one is listed on its own. The topics are listed in the order you learn them, which is not always the order of the official outline. A topic marked *not written yet* has no lesson in the vault yet. A topic marked *coming soon* gets its parts listed once its lesson is written.
 
 Back to [[old-unilag-systems-engineering/index|all courses]].

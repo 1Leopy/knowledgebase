@@ -69,7 +69,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Worked example 1: centre and covariance|Worked examples]] (4): start at the first and work through all 4
    - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Why reduce dimensions|Why reduce dimensions]]
    - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Where these fit|Where these fit]]
-9. **[[excel/02-cells-formulas-and-references|Using Microsoft Excel]]** *(Coming soon)*
+9. **[[excel/02-cells-formulas-and-references|Using Microsoft Excel]]**
 
 ## About this page
 

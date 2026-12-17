@@ -47,7 +47,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/02-calculus-1/08-applications/01-related-rates#3. Classifying them|3. Classifying them]]
    - [[mathematics/06-calculus/02-calculus-1/08-applications/01-related-rates#4. Optimisation|4. Optimisation]]
    - [[mathematics/06-calculus/02-calculus-1/08-applications/01-related-rates#5. Practice — problems|5. Practice — problems]]
-6. **[[mathematics/06-calculus/02-calculus-1/10-curve-sketching/01-curve-sketching|Curve sketching]]** *(Coming soon)*
+6. **[[mathematics/06-calculus/02-calculus-1/10-curve-sketching/01-curve-sketching|Curve sketching]]**
 7. **[[mathematics/06-calculus/03-calculus-2/01-integration-by-parts|Integration and definite integrals]]**
    - [[mathematics/06-calculus/03-calculus-2/01-integration-by-parts#1. Two definitions that turn out to agree|1. Two definitions that turn out to agree]]
    - [[mathematics/06-calculus/03-calculus-2/01-integration-by-parts#2. The Fundamental Theorem|2. The Fundamental Theorem]]
@@ -55,7 +55,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/06-calculus/03-calculus-2/01-integration-by-parts#4. Why integration is harder than differentiation|4. Why integration is harder than differentiation]]
    - [[mathematics/06-calculus/03-calculus-2/01-integration-by-parts#5. Integration by parts|5. Integration by parts]]
    - [[mathematics/06-calculus/03-calculus-2/01-integration-by-parts#6. Practice — problems|6. Practice — problems]]
-8. **[[mathematics/06-calculus/03-calculus-2/06-reduction-formulae|Reduction formulae]]** *(Coming soon)*
+8. **[[mathematics/06-calculus/03-calculus-2/06-reduction-formulae|Reduction formulae]]**
 9. **[[mathematics/06-calculus/03-calculus-2/03-applications|Areas and volumes]]**
    - [[mathematics/06-calculus/03-calculus-2/03-applications#1. The pattern behind every application|1. The pattern behind every application]]
    - [[mathematics/06-calculus/03-calculus-2/03-applications#2. Area between curves|2. Area between curves]]
