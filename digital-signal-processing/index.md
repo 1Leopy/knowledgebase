@@ -50,6 +50,7 @@ Read notes 01–05 in order; they're the core. Notes 06–09 apply it.
 
 ## Related
 
+- [[signals-and-systems/index|Signals and Systems]]: the analog groundwork this subject builds on.
 - [[information-theory/index|Information Theory]]: the limits on how much a signal can carry.
 - [[hardware/06-radio-frequency|Radio Frequency]]: the physical side of radio.
 - [[control-theory/index|Control Theory]]: the same maths of systems and stability.

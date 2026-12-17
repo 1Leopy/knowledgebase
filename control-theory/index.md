@@ -159,6 +159,7 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 
 ## Related
 
+- [[signals-and-systems/index|Signals and Systems]]: the analog groundwork this subject builds on.
 - [[robotics/index|Robotics]]: the biggest user of this subject.
 - [[hardware/index|Hardware & Embedded]]: where controllers run.
 - [[networking/08-congestion-control|Congestion Control]]: a feedback loop running across the internet.

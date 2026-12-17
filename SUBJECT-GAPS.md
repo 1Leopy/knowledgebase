@@ -15,7 +15,7 @@ The rest of this page is about the first kind.
 
 - **CPE 401:** typical 8-bit and 16-bit microprocessors, memory interfacing and address decoding, I/O interfacing and bus timing → [[embedded/index|Embedded Systems]] lessons 04–09 and [[assembly/index|Assembly]] part 4 (stubs).
 
-## New subjects (19, scaffolded 2026-12-17)
+## New subjects (20, scaffolded 2026-12-17)
 
 | # | Subject | Courses it serves | Topics now untaught |
 |---|---|---|---|
@@ -38,6 +38,7 @@ The rest of this page is about the first kind.
 | 17 | **Nigerian Studies** | GST 112, GST 312 | Nigerian history and nation building; peace, conflict and security (~18) |
 | 18 | **Excel (Spreadsheets)** | LAG-GET, LAG-SSG 355, 356 | Excel, add-ins and Solver for OR and optimisation (tool subject, set-up lesson 01) |
 | 19 | **Nonlinear Dynamics and Chaos** | LAG-SSG 553 | bifurcations, strange attractors, Poincaré and Lorenz maps, period doubling, fractals, multiscale perturbation (5) |
+| 20 | **Signals and Systems** | LAG-EEG 213, EEG 213 | the analog side: system properties, convolution by hand, Fourier series, Laplace for circuits, poles and stability (added at his request; every topic linked somewhere, but DSP's one lesson could not carry it) |
 
 ## Topics that go into subjects that already exist
 
@@ -63,5 +64,5 @@ The rest of this page is about the first kind.
 1. General studies and the 100-level sciences belong in the vault.
 2. Energy Engineering is one subject in five parts (energy systems, renewables and the grid, modelling, efficiency, auditing).
 3. Chaos (LAG-SSG 553) became its own subject, **Nonlinear Dynamics and Chaos**: it is applied, simulation-heavy and links to control. Differential geometry (LAG-SSG 552) stays a planned section of mathematics, as calculus of curves and surfaces.
-4. All 19 new subjects are scaffolded as stubs (337 lessons). Still open: which to write first. Suggested order by how many courses each serves: Energy Engineering, Physics, Thermodynamics, Fluid Mechanics, Circuit Theory, then the rest.
+4. All 20 new subjects are scaffolded as stubs (362 lessons, Signals and Systems added later the same day). Still open: which to write first. Suggested order by how many courses each serves: Energy Engineering, Physics, Thermodynamics, Fluid Mechanics, Circuit Theory, then the rest.
 5. Still to do: the topics placed into existing subjects (list above) need stub lessons in those subjects, and both guide pages need re-running so their topics link to the new lessons.
