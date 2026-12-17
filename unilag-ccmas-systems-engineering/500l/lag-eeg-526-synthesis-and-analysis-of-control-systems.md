@@ -30,7 +30,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/21-pid-control-1#Worked example 4: what a filtered derivative does to signal and noise|Worked examples]] (2): start at the first and work through all 2
    - [[control-theory/21-pid-control-1#Derivative: kick and dead time|Derivative: kick and dead time]]
    - [[control-theory/21-pid-control-1#Worked example 5: derivative kick, counted|Worked examples]] (2): start at the first and work through all 2
-2. Lead, lag, lead-lag and lag-lead compensators (not written yet)
+2. **[[control-theory/67-compensator-design|Lead, lag, lead-lag and lag-lead compensators]]** *(Coming soon)*
 3. **[[control-theory/25-root-locus-design|Designing compensators with root locus]]**
    - [[control-theory/25-root-locus-design#What design by root locus is|What design by root locus is]]
    - [[control-theory/25-root-locus-design#What adding poles and zeros does|What adding poles and zeros does]]

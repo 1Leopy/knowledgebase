@@ -55,10 +55,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/03-geometry-trigonometry/03-coordinate-geometry/01-coordinate-geometry#5. The circle|5. The circle]]
    - [[mathematics/03-geometry-trigonometry/03-coordinate-geometry/01-coordinate-geometry#6. Proving a theorem by coordinates|6. Proving a theorem by coordinates]]
    - [[mathematics/03-geometry-trigonometry/03-coordinate-geometry/01-coordinate-geometry#Worked example — runnable|Worked example — runnable]]
-7. The parabola, ellipse and hyperbola, with tangents and normals (not written yet)
+7. **[[mathematics/03-geometry-trigonometry/03-coordinate-geometry/02-conic-sections|The parabola, ellipse and hyperbola, with tangents and normals]]** *(Coming soon)*
 8. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Kinematics of a particle in a plane]]** *(Coming soon)*
 9. **[[rigid-body-dynamics/02-kinetics-of-a-particle|Laws of motion under gravity, projectiles and resisted vertical motion]]** *(Coming soon)*
-10. The elastic string and the simple pendulum (not written yet)
+10. **[[rigid-body-dynamics/17-the-elastic-string-and-the-simple-pendulum|The elastic string and the simple pendulum]]** *(Coming soon)*
 11. **[[rigid-body-dynamics/04-impulsive-motion|Impulse and the impact of smooth spheres]]** *(Coming soon)*
 
 ## About this page

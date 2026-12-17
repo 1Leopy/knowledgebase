@@ -57,7 +57,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[operations-research/06-network-models#5. Assignment and the Hungarian method|5. Assignment and the Hungarian method]]
    - [[operations-research/06-network-models#6. Project scheduling: the critical path|6. Project scheduling: the critical path]]
    - [[operations-research/06-network-models#Worked example — assignment and max flow with SciPy|Worked example — assignment and max flow with SciPy]]
-7. Excel, Excel add-ins and MATLAB for operations research (not written yet)
+7. **[[excel/09-solver-1-linear-programming|Excel, Excel add-ins and MATLAB for operations research]]** *(Coming soon)*
 
 ## About this page
 

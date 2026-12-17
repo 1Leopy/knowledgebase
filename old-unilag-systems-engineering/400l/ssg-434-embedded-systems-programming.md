@@ -15,8 +15,8 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[computer-architecture/05-macro-assemblers-and-conditional-assembly|Macro-assemblers]]** *(Coming soon)*
-2. **[[computer-architecture/05-macro-assemblers-and-conditional-assembly|Conditional assembly]]** *(Coming soon)*
+1. **[[assembly/18-macro-assemblers|Macro-assemblers]]** *(Coming soon)*
+2. **[[assembly/19-conditional-assembly|Conditional assembly]]** *(Coming soon)*
 3. **[[compilers/09-linking-and-loading|Linkers and loaders in creating load modules]]**
    - [[compilers/09-linking-and-loading#1. The gap this fills|1. The gap this fills]]
    - [[compilers/09-linking-and-loading#2. Why compilation and linking are separate|2. Why compilation and linking are separate]]

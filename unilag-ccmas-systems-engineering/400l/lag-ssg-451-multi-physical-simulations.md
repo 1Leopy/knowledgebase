@@ -32,7 +32,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/02-index-notation-and-tensors#Tensor calculus|Tensor calculus]]
    - [[continuum-mechanics/02-index-notation-and-tensors#Practical advice|Practical advice]]
 2. **[[mathematics/06-calculus/06-pde/01-boundary-value-problems|Partial differential equations and boundary conditions]]** *(Coming soon)*
-3. Simplifying problems by symmetry of constitution and loading (not written yet)
+3. **[[continuum-mechanics/16-simplifying-by-symmetry|Simplifying problems by symmetry of constitution and loading]]** *(Coming soon)*
 4. **[[continuum-mechanics/05-stress|Mechanics: stress and strain analysis]]**
    - [[continuum-mechanics/05-stress#Traction|Traction]]
    - [[continuum-mechanics/05-stress#Cauchy's theorem|Cauchy's theorem]]
@@ -44,7 +44,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/05-stress#You cannot measure stress|You cannot measure stress]]
    - [[continuum-mechanics/05-stress#Equilibrium|Equilibrium]]
 5. **[[finite-element-method/08-fea-of-heat-transfer|Thermal: heat transfer]]** *(Coming soon)*
-6. Thermo-mechanics: thermal stress and strain (not written yet)
+6. **[[continuum-mechanics/17-thermal-stress-and-strain|Thermo-mechanics: thermal stress and strain]]** *(Coming soon)*
 7. **[[continuum-mechanics/11-viscous-fluids-and-navier-stokes|Fluid dynamics and pore-water movement]]**
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Newtonian fluids|Newtonian fluids]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The Navier–Stokes equations|The Navier–Stokes equations]]
@@ -57,7 +57,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Compressible flow|Compressible flow]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Computational fluid dynamics|Computational fluid dynamics]]
 8. **[[mathematics/06-calculus/06-pde/04-maxwells-equations|Electrodynamics and waves]]** *(Coming soon)*
-9. Plasticity, rheology and biomechanics (not written yet)
+9. **[[continuum-mechanics/18-plasticity-and-rheology|Plasticity, rheology and biomechanics]]** *(Coming soon)*
 10. **[[finite-element-method/09-nastran|Commercial software and virtual laboratories]]** *(Coming soon)*
 
 ## About this page

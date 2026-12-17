@@ -15,7 +15,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. **[[control-theory/03-modelling-1|System modelling]]**
+1. **[[signals-and-systems/05-what-systems-are|System modelling]]**
    - [[control-theory/03-modelling-1#What a model is|What a model is]]
    - [[control-theory/03-modelling-1#The same equation in different clothes|The same equation in different clothes]]
    - [[control-theory/03-modelling-1#Why Laplace|Why Laplace]]
@@ -27,21 +27,21 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/03-modelling-1#What zeros mean|What zeros mean]]
    - [[control-theory/03-modelling-1#Right-half-plane zeros in real life|Right-half-plane zeros in real life]]
    - [[control-theory/03-modelling-1#Worked example 1: a tank, from balance to poles|Worked examples]] (4): start at the first and work through all 4
-2. **[[digital-signal-processing/01-signals-and-systems|Analog signals]]**
+2. **[[signals-and-systems/01-what-signals-are|Analog signals]]**
    - [[digital-signal-processing/01-signals-and-systems#What a signal is, precisely|What a signal is, precisely]]
    - [[digital-signal-processing/01-signals-and-systems#The building-block signals|The building-block signals]]
    - [[digital-signal-processing/01-signals-and-systems#What a system does|What a system does]]
    - [[digital-signal-processing/01-signals-and-systems#LTI — the abstraction that makes DSP tractable|LTI — the abstraction that makes DSP tractable]]
    - [[digital-signal-processing/01-signals-and-systems#Why DSP is everywhere|Why DSP is everywhere]]
    - [[digital-signal-processing/01-signals-and-systems#Key insight|Key insight]]
-3. **[[digital-signal-processing/05-convolution-and-lti-systems|Convolution and correlation]]**
+3. **[[signals-and-systems/09-convolution-1-the-idea|Convolution and correlation]]**
    - [[digital-signal-processing/05-convolution-and-lti-systems#The impulse response|The impulse response]]
    - [[digital-signal-processing/05-convolution-and-lti-systems#Convolution, mechanically|Convolution, mechanically]]
    - [[digital-signal-processing/05-convolution-and-lti-systems#The convolution theorem — the payoff|The convolution theorem — the payoff]]
    - [[digital-signal-processing/05-convolution-and-lti-systems#The frequency response|The frequency response]]
    - [[digital-signal-processing/05-convolution-and-lti-systems#Convolution beyond audio|Convolution beyond audio]]
    - [[digital-signal-processing/05-convolution-and-lti-systems#Key insight|Key insight]]
-4. **[[digital-signal-processing/03-the-frequency-domain|The Fourier transform]]**
+4. **[[signals-and-systems/12-fourier-series|The Fourier transform]]**
    - [[digital-signal-processing/03-the-frequency-domain#The big idea|The big idea]]
    - [[digital-signal-processing/03-the-frequency-domain#Why the frequency view is so powerful|Why the frequency view is so powerful]]
    - [[digital-signal-processing/03-the-frequency-domain#The Fourier family|The Fourier family]]
@@ -50,7 +50,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[digital-signal-processing/03-the-frequency-domain#Key insight|Key insight]]
 5. **[[mathematics/06-calculus/10-fourier-and-transforms/04-the-laplace-transform|The Laplace transform]]** *(Coming soon)*
 6. **[[mathematics/05-probability-statistics/06-stochastic-processes/02-continuous-time-stochastic-processes|Random processes]]** *(Coming soon)*
-7. **[[digital-signal-processing/02-sampling-and-aliasing|Sampled signals and systems]]**
+7. **[[signals-and-systems/20-sampling|Sampled signals and systems]]**
    - [[digital-signal-processing/02-sampling-and-aliasing#Sampling|Sampling]]
    - [[digital-signal-processing/02-sampling-and-aliasing#The Nyquist–Shannon sampling theorem|The Nyquist–Shannon sampling theorem]]
    - [[digital-signal-processing/02-sampling-and-aliasing#Aliasing — what goes wrong|Aliasing — what goes wrong]]
@@ -58,7 +58,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[digital-signal-processing/02-sampling-and-aliasing#Why the standard rates are what they are|Why the standard rates are what they are]]
    - [[digital-signal-processing/02-sampling-and-aliasing#Quantisation — the other approximation|Quantisation — the other approximation]]
    - [[digital-signal-processing/02-sampling-and-aliasing#Key insight|Key insight]]
-8. **[[control-theory/48-digital-control-1|Discrete transforms and the z-transform]]**
+8. **[[signals-and-systems/22-the-z-transform|Discrete transforms and the z-transform]]**
    - [[control-theory/48-digital-control-1#What digital control is|What digital control is]]
    - [[control-theory/48-digital-control-1#Effect 1: the hold adds delay|Effect 1: the hold adds delay]]
    - [[control-theory/48-digital-control-1#Effect 2: aliasing|Effect 2: aliasing]]
@@ -70,7 +70,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/48-digital-control-1#The discrete stability test|The discrete stability test]]
    - [[control-theory/48-digital-control-1#Worked example 1: where do the poles land?|Worked examples]] (8): start at the first and work through all 8
    - [[control-theory/48-digital-control-1#Runnable check: pole maps and one alias|Runnable check: pole maps and one alias]]
-9. **[[digital-signal-processing/07-digital-filters|Analog and digital filters]]**
+9. **[[signals-and-systems/23-analog-filters|Analog and digital filters]]**
    - [[digital-signal-processing/07-digital-filters#What a filter is|What a filter is]]
    - [[digital-signal-processing/07-digital-filters#FIR — Finite Impulse Response|FIR — Finite Impulse Response]]
    - [[digital-signal-processing/07-digital-filters#IIR — Infinite Impulse Response|IIR — Infinite Impulse Response]]
@@ -88,7 +88,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/01-what-control-theory-is-1#What feedback buys you: disturbances and a wrong model|What feedback buys you: disturbances and a wrong model]]
    - [[control-theory/01-what-control-theory-is-1#What feedback buys you: unstable plants and faster ones|What feedback buys you: unstable plants and faster ones]]
    - [[control-theory/01-what-control-theory-is-1#Worked example 1: a boat, open loop against closed loop on a current|Worked examples]] (6): start at the first and work through all 6
-11. **[[control-theory/16-stability-1|Stability analysis]]**
+11. **[[signals-and-systems/19-stability-from-poles|Stability analysis]]**
    - [[control-theory/16-stability-1#What stability means|What stability means]]
    - [[control-theory/16-stability-1#The three cases|The three cases]]
    - [[control-theory/16-stability-1#Routh–Hurwitz: the free check first|Routh–Hurwitz: the free check first]]

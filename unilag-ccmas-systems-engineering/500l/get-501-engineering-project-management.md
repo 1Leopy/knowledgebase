@@ -42,7 +42,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/05-stakeholder-analysis#Reading the grid|Reading the grid]]
    - [[engineering-design-and-prototyping/05-stakeholder-analysis#Finding out what they need|Finding out what they need]]
    - [[engineering-design-and-prototyping/05-stakeholder-analysis#When needs conflict|When needs conflict]]
-4. Community relations, communication and change management (not written yet)
+4. **[[engineers-in-society/05-community-relations|Community relations, communication and change management]]** *(Coming soon)*
 5. **[[planning-and-scheduling/06-work-breakdown-structure|Work breakdown structure, deliverables and timelines]]**
    - [[planning-and-scheduling/06-work-breakdown-structure#What a work breakdown structure is|What a work breakdown structure is]]
    - [[planning-and-scheduling/06-work-breakdown-structure#The fence and gate, broken down|The fence and gate, broken down]]

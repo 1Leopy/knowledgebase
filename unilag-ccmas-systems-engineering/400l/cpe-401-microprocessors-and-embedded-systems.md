@@ -33,7 +33,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-architecture/06-the-datapath#Control signals|Control signals]]
    - [[computer-architecture/06-the-datapath#Clocking|Clocking]]
    - [[computer-architecture/06-the-datapath#What real CPUs do instead|What real CPUs do instead]]
-3. Typical 8-bit and 16-bit microprocessors (Intel and Motorola) (not written yet)
+3. **[[embedded/04-typical-8-bit-and-16-bit-microprocessors|Typical 8-bit and 16-bit microprocessors (Intel and Motorola)]]** *(Coming soon)*
 4. **[[computer-architecture/03-instruction-sets|The programming model: registers, memory and addressing modes]]**
    - [[computer-architecture/03-instruction-sets#What an instruction does|What an instruction does]]
    - [[computer-architecture/03-instruction-sets#Registers|Registers]]
@@ -65,8 +65,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[os/04-virtual-memory#Copy-on-write|Copy-on-write]]
    - [[os/04-virtual-memory#Swap|Swap]]
    - [[os/04-virtual-memory#Reading a process's memory|Reading a process's memory]]
-7. Memory interfacing and address decoding (not written yet)
-8. I/O interfacing: memory-mapped and isolated I/O, bus timing (not written yet)
+7. **[[embedded/05-memory-interfacing-and-address-decoding|Memory interfacing and address decoding]]** *(Coming soon)*
+8. **[[embedded/06-i-o-interfacing|I/O interfacing: memory-mapped and isolated I/O, bus timing]]** *(Coming soon)*
 9. **[[hardware/05-communication-protocols|Peripheral interfacing: PPI/PIA, USART/UART, DMA, timers and counters]]**
    - [[hardware/05-communication-protocols#UART — The Simplest|UART — The Simplest]]
    - [[hardware/05-communication-protocols#I2C — Many Devices, Two Wires|I2C — Many Devices, Two Wires]]
@@ -85,7 +85,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-architecture/04-assembly#AArch64, briefly|AArch64, briefly]]
    - [[computer-architecture/04-assembly#Inline assembly|Inline assembly]]
    - [[computer-architecture/04-assembly#Practical notes|Practical notes]]
-11. **[[hardware/04-microcontrollers|Microcontrollers and embedded systems]]**
+11. **[[embedded/01-what-embedded-systems-are|Microcontrollers and embedded systems]]**
    - [[hardware/04-microcontrollers#The Big Players|The Big Players]]
    - [[hardware/04-microcontrollers#How You Program a Microcontroller|How You Program a Microcontroller]]
    - [[hardware/04-microcontrollers#Clocks and Timing|Clocks and Timing]]

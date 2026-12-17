@@ -23,7 +23,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 5. **[[image-processing/07-spatial-filtering|Linear and non-linear filtering, restoration and denoising]]** *(Coming soon)*
 6. **[[image-processing/09-segmentation|Segmentation]]** *(Coming soon)*
 7. **[[image-processing/10-describing-lines-and-shapes|Feature extraction]]** *(Coming soon)*
-8. Image compression: lossless, lossy and the standards (not written yet)
+8. **[[image-processing/14-image-compression-1-lossless-and-lossy|Image compression: lossless, lossy and the standards]]** *(Coming soon)*
 9. **[[image-processing/12-scene-analysis|Image recognition and classification]]** *(Coming soon)*
 10. **[[machine-learning/09-computer-vision/01-cnns|Deep learning for images]]**
    - [[machine-learning/09-computer-vision/01-cnns#What a CNN is|What a CNN is]]
@@ -33,7 +33,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/09-computer-vision/01-cnns#Pooling — shrinking the representation|Pooling — shrinking the representation]]
    - [[machine-learning/09-computer-vision/01-cnns#Vision Transformers — the newer alternative|Vision Transformers — the newer alternative]]
    - [[machine-learning/09-computer-vision/01-cnns#Gotchas|Gotchas]]
-11. Registration, 3D processing, fusion and medical imaging (not written yet)
+11. **[[image-processing/16-image-registration-and-fusion|Registration, 3D processing, fusion and medical imaging]]** *(Coming soon)*
 12. **[[image-processing/13-image-processing-software-and-hardware|Tools: OpenCV and MATLAB]]** *(Coming soon)*
 
 ## About this page

@@ -15,16 +15,16 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Simple harmonic motion and the energy in a vibrating system (not written yet)
-2. Damped motion, resonance and transients (not written yet)
-3. Coupled oscillators and normal modes (not written yet)
-4. Waves: transverse and longitudinal, superposition, interference, diffraction and polarisation (not written yet)
-5. The wave equation in one, two and three dimensions (not written yet)
-6. Phase and group velocity, echoes, beats and the Doppler effect (not written yet)
-7. Sound in gases, liquids and solids (not written yet)
-8. The nature of light, reflection and refraction (not written yet)
-9. Thin lenses and optical instruments (not written yet)
-10. Wave optics: dispersion, Huygens' principle, interference and diffraction (not written yet)
+1. **[[physics/13-simple-harmonic-motion|Simple harmonic motion and the energy in a vibrating system]]** *(Coming soon)*
+2. **[[physics/14-damping-resonance-and-transients|Damped motion, resonance and transients]]** *(Coming soon)*
+3. **[[physics/15-coupled-oscillators-and-normal-modes|Coupled oscillators and normal modes]]** *(Coming soon)*
+4. **[[physics/16-waves|Waves: transverse and longitudinal, superposition, interference, diffraction and polarisation]]** *(Coming soon)*
+5. **[[physics/18-the-wave-equation|The wave equation in one, two and three dimensions]]** *(Coming soon)*
+6. **[[physics/19-phase-and-group-velocity-beats-and-the-doppler-effect|Phase and group velocity, echoes, beats and the Doppler effect]]** *(Coming soon)*
+7. **[[physics/20-sound|Sound in gases, liquids and solids]]** *(Coming soon)*
+8. **[[physics/21-light-reflection-and-refraction|The nature of light, reflection and refraction]]** *(Coming soon)*
+9. **[[physics/22-thin-lenses-and-optical-instruments|Thin lenses and optical instruments]]** *(Coming soon)*
+10. **[[physics/23-wave-optics|Wave optics: dispersion, Huygens' principle, interference and diffraction]]** *(Coming soon)*
 
 ## About this page
 

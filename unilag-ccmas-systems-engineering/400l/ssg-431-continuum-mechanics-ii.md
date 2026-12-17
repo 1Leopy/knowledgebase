@@ -33,7 +33,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/04-strain-measures#The other measures|The other measures]]
    - [[continuum-mechanics/04-strain-measures#Reading a strain state|Reading a strain state]]
    - [[continuum-mechanics/04-strain-measures#Measuring it|Measuring it]]
-3. Material and spatial time derivatives and gradients (not written yet)
+3. **[[continuum-mechanics/15-material-and-spatial-time-derivatives|Material and spatial time derivatives and gradients]]** *(Coming soon)*
 4. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|The Leibniz-Reynolds transport theorem]]** *(Coming soon)*
 5. **[[continuum-mechanics/05-stress|Stress: Cauchy's lemma and Cauchy's stress law]]**
    - [[continuum-mechanics/05-stress#Traction|Traction]]

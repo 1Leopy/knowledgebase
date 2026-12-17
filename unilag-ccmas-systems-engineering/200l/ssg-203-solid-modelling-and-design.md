@@ -24,8 +24,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/20-cad-and-simulation#How finite element analysis works|How finite element analysis works]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
-2. Component-based design and assemblies with motion constraints (not written yet)
-3. Constrained motion and animation (not written yet)
+2. **[[engineering-design-and-prototyping/40-assemblies-and-motion-constraints|Component-based design and assemblies with motion constraints]]** *(Coming soon)*
+3. **[[engineering-design-and-prototyping/41-constrained-motion-and-animation|Constrained motion and animation]]** *(Coming soon)*
 4. **[[hardware/10-kicad-basics|Electronics modelling: component libraries, schematics and board layout]]**
    - [[hardware/10-kicad-basics#Table of Contents|Table of Contents]]
    - [[hardware/10-kicad-basics#1. The Two Worlds of KiCad|1. The Two Worlds of KiCad]]

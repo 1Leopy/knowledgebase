@@ -16,7 +16,7 @@ kind: guide
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
 1. **[[engineers-in-society/01-the-philosophy-of-science|History, evolution and philosophy of science, engineering and technology]]** *(Coming soon)*
-2. The engineering profession, the engineering family and professional bodies (not written yet)
+2. **[[engineers-in-society/03-the-engineering-profession|The engineering profession, the engineering family and professional bodies]]** *(Coming soon)*
 3. **[[engineering-design-and-prototyping/35-professional-practice|Engineers' code of conduct and ethics]]**
    - [[engineering-design-and-prototyping/35-professional-practice#What professional practice is|What professional practice is]]
    - [[engineering-design-and-prototyping/35-professional-practice#The engineer's duties|The engineer's duties]]
@@ -32,7 +32,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/32-safety-and-risk#What the score means|What the score means]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#The hierarchy of controls|The hierarchy of controls]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#Fail-safe and the blender's result|Fail-safe and the blender's result]]
-6. Engineering competency skills: technical, soft and digital (not written yet)
+6. **[[engineers-in-society/04-engineering-competency-skills|Engineering competency skills: technical, soft and digital]]** *(Coming soon)*
 
 ## About this page
 

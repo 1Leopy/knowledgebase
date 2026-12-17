@@ -28,8 +28,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Turbulence|Turbulence]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Compressible flow|Compressible flow]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Computational fluid dynamics|Computational fluid dynamics]]
-3. Ideal fluids and isochoric flow (not written yet)
-4. Designing and analysing turbomachinery (not written yet)
+3. **[[fluid-mechanics/11-ideal-and-two-dimensional-flow|Ideal fluids and isochoric flow]]** *(Coming soon)*
+4. **[[fluid-mechanics/14-pumps-and-turbines|Designing and analysing turbomachinery]]** *(Coming soon)*
 5. **[[continuum-mechanics/13-computational-methods-and-fem|Numerical methods and professional design software]]**
    - [[continuum-mechanics/13-computational-methods-and-fem#Why numerical methods|Why numerical methods]]
    - [[continuum-mechanics/13-computational-methods-and-fem#The finite element method|The finite element method]]
@@ -41,7 +41,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/13-computational-methods-and-fem#Where results go wrong|Where results go wrong]]
    - [[continuum-mechanics/13-computational-methods-and-fem#Tools|Tools]]
    - [[continuum-mechanics/13-computational-methods-and-fem#The honest note|The honest note]]
-6. Visualisation, animation and virtual laboratories (not written yet)
+6. **[[fluid-mechanics/16-seeing-flow|Visualisation, animation and virtual laboratories]]** *(Coming soon)*
 
 ## About this page
 

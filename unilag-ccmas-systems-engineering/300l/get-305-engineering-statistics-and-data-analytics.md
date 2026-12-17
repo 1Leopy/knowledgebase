@@ -70,7 +70,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[languages/12-r/01-introduction-to-r#Step 6: scripts — the same lines, saved|Step 6: scripts — the same lines, saved]]
    - [[languages/12-r/01-introduction-to-r#Worked example 1: recycling, paired step by step|Worked examples]] (4): start at the first and work through all 4
    - [[languages/12-r/01-introduction-to-r#The R in this lesson|The R in this lesson]]
-9. R control structures, functions and the apply family (not written yet)
+9. **[[languages/12-r/01a-control-structures-functions-and-the-apply-family|R control structures, functions and the apply family]]** *(Coming soon)*
 10. **[[languages/12-r/04-modelling-real-data|Statistical modelling and inference in R]]**
    - [[languages/12-r/04-modelling-real-data#What modelling real data is|What modelling real data is]]
    - [[languages/12-r/04-modelling-real-data#Where we stopped|Where we stopped]]

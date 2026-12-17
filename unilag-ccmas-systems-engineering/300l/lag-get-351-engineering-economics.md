@@ -91,7 +91,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/14-comparing-alternatives-4#More profitability measures|More profitability measures]]
    - [[engineering-economics/14-comparing-alternatives-4#Worked example 5: ROI and payout time|Worked examples]] (2): start at the first and work through all 2
    - [[engineering-economics/14-comparing-alternatives-4#Quick guide: which method?|Quick guide: which method?]]
-11. Replacement and retention analysis: economic service life (not written yet)
+11. **[[engineering-economics/39-replacement-and-retention-analysis|Replacement and retention analysis: economic service life]]** *(Coming soon)*
 12. **[[engineering-economics/15-depreciation-1|Depreciation and depletion]]**
    - [[engineering-economics/15-depreciation-1#What depreciation is|What depreciation is]]
    - [[engineering-economics/15-depreciation-1#Why spread the cost?|Why spread the cost?]]
@@ -114,7 +114,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/09-inflation-1#Worked example 4: building the nominal rate from real plus inflation|Worked example 4: building the nominal rate from real plus inflation]]
    - [[engineering-economics/09-inflation-1#Going the other way: the combined rate|Going the other way: the combined rate]]
    - [[engineering-economics/09-inflation-1#Worked example 5: discounting with the combined rate|Worked examples]] (2): start at the first and work through all 2
-14. After-tax economic analysis (not written yet)
+14. **[[engineering-economics/40-after-tax-economic-analysis|After-tax economic analysis]]** *(Coming soon)*
 15. **[[engineering-economics/22-risk-and-uncertainty-1|Decisions under risk and uncertainty]]**
    - [[engineering-economics/22-risk-and-uncertainty-1#What risk and uncertainty are|What risk and uncertainty are]]
    - [[engineering-economics/22-risk-and-uncertainty-1#Risk vs uncertainty|Risk vs uncertainty]]
@@ -133,7 +133,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/25-sensitivity-analysis#Scenario analysis|Scenario analysis]]
    - [[engineering-economics/25-sensitivity-analysis#Worked example 4: the worst case, all at once|Worked examples]] (2): start at the first and work through all 2
    - [[engineering-economics/25-sensitivity-analysis#Advantages and limits|Advantages and limits]]
-17. Software for engineering economic analysis (not written yet)
+17. **[[engineering-economics/41-software-for-engineering-economics|Software for engineering economic analysis]]** *(Coming soon)*
 
 ## About this page
 

@@ -15,15 +15,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Organic chemistry: its history and importance; fullerenes and nanochemistry (not written yet)
-2. Electronic theory in organic chemistry (not written yet)
-3. Isolating, purifying and finding the structure of organic compounds (not written yet)
-4. Nomenclature and functional groups (not written yet)
-5. Reaction mechanisms and kinetics (not written yet)
-6. Stereochemistry (not written yet)
-7. Hydrocarbons, alcohols, ethers, amines, halides, nitriles, aldehydes, ketones and acids (not written yet)
-8. Selected metals and non-metals; groups IA, IIA and IVA (not written yet)
-9. Transition metal chemistry (not written yet)
+1. **[[chemistry/17-what-organic-chemistry-is|Organic chemistry: its history and importance; fullerenes and nanochemistry]]** *(Coming soon)*
+2. **[[chemistry/19-electronic-effects-in-organic-molecules|Electronic theory in organic chemistry]]** *(Coming soon)*
+3. **[[chemistry/20-isolating-and-identifying-organic-compounds|Isolating, purifying and finding the structure of organic compounds]]** *(Coming soon)*
+4. **[[chemistry/18-naming-organic-compounds|Nomenclature and functional groups]]** *(Coming soon)*
+5. **[[chemistry/22-reaction-mechanisms|Reaction mechanisms and kinetics]]** *(Coming soon)*
+6. **[[chemistry/21-stereochemistry|Stereochemistry]]** *(Coming soon)*
+7. **[[chemistry/23-hydrocarbons|Hydrocarbons, alcohols, ethers, amines, halides, nitriles, aldehydes, ketones and acids]]** *(Coming soon)*
+8. **[[chemistry/15-groups-ia-iia-and-iva|Selected metals and non-metals; groups IA, IIA and IVA]]** *(Coming soon)*
+9. **[[chemistry/16-transition-metals|Transition metal chemistry]]** *(Coming soon)*
 
 ## About this page
 

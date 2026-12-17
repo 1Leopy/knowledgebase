@@ -40,7 +40,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/09-computer-vision/01-cnns#Pooling — shrinking the representation|Pooling — shrinking the representation]]
    - [[machine-learning/09-computer-vision/01-cnns#Vision Transformers — the newer alternative|Vision Transformers — the newer alternative]]
    - [[machine-learning/09-computer-vision/01-cnns#Gotchas|Gotchas]]
-9. 3D imaging (not written yet)
+9. **[[image-processing/17-3d-imaging-and-processing|3D imaging]]** *(Coming soon)*
 10. **[[image-processing/13-image-processing-software-and-hardware|Integrating a machine vision system; programming and debugging]]** *(Coming soon)*
 
 ## About this page

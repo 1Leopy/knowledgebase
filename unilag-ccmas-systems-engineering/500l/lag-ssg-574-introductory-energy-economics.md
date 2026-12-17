@@ -60,8 +60,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-economics/33-supply-and-market-equilibrium#Worked example 3: predicting shifts on the lesson market|Worked examples]] (2): start at the first and work through all 2
    - [[engineering-economics/33-supply-and-market-equilibrium#Consumer and producer surplus|Consumer and producer surplus]]
    - [[engineering-economics/33-supply-and-market-equilibrium#Worked example 4: surplus traced to naira|Worked example 4: surplus traced to naira]]
-5. Input markets and general equilibrium analysis (not written yet)
-6. Externalities, public goods and asymmetric information (not written yet)
+5. **[[engineering-economics/42-input-markets-and-general-equilibrium|Input markets and general equilibrium analysis]]** *(Coming soon)*
+6. **[[engineering-economics/43-externalities-public-goods-and-asymmetric-information|Externalities, public goods and asymmetric information]]** *(Coming soon)*
 
 ## About this page
 

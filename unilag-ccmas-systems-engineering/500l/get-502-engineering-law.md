@@ -15,9 +15,9 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Common law: history, nature and divisions; legislation, codification and equity (not written yet)
-2. The law of contracts for engineers: forms, offer, acceptance and termination (not written yet)
-3. Terms of contract, damages, remedies, liquidated damages and penalties (not written yet)
+1. **[[engineering-law/01-what-law-is|Common law: history, nature and divisions; legislation, codification and equity]]** *(Coming soon)*
+2. **[[engineering-law/03-contracts-1-making-a-contract|The law of contracts for engineers: forms, offer, acceptance and termination]]** *(Coming soon)*
+3. **[[engineering-law/04-contracts-2-terms-and-ending-a-contract|Terms of contract, damages, remedies, liquidated damages and penalties]]** *(Coming soon)*
 4. **[[engineering-design-and-prototyping/32-safety-and-risk|Health and safety: duties of employers and employees; design for safety]]**
    - [[engineering-design-and-prototyping/32-safety-and-risk#What safety and risk are|What safety and risk are]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#Safety is not reliability|Safety is not reliability]]
@@ -26,9 +26,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/32-safety-and-risk#What the score means|What the score means]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#The hierarchy of controls|The hierarchy of controls]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#Fail-safe and the blender's result|Fail-safe and the blender's result]]
-5. Criminal law and the law of torts (not written yet)
-6. Patents and registered designs (not written yet)
-7. Company, labour and industrial law; business registration (not written yet)
+5. **[[engineering-law/06-the-law-of-torts|Criminal law and the law of torts]]** *(Coming soon)*
+6. **[[engineering-law/08-patents-and-registered-designs|Patents and registered designs]]** *(Coming soon)*
+7. **[[engineering-law/09-company-law-and-business-registration|Company, labour and industrial law; business registration]]** *(Coming soon)*
 
 ## About this page
 

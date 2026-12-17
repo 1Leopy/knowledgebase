@@ -16,15 +16,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Energy efficiency and conservation engineering; efficient use of electricity (not written yet)
-2. Renewable and non-renewable energy in efficiency and conservation (not written yet)
-3. Efficiency, climate change and global warming; the benefits of energy management (not written yet)
-4. Optimising energy systems: performance metrics and sensitivity analysis (not written yet)
+1. **[[energy-engineering/20-energy-efficiency-and-conservation|Energy efficiency and conservation engineering; efficient use of electricity]]** *(Coming soon)*
+2. **[[energy-engineering/20-energy-efficiency-and-conservation|Renewable and non-renewable energy in efficiency and conservation]]** *(Coming soon)*
+3. **[[energy-engineering/20-energy-efficiency-and-conservation|Efficiency, climate change and global warming; the benefits of energy management]]** *(Coming soon)*
+4. **[[energy-engineering/24-optimising-energy-systems|Optimising energy systems: performance metrics and sensitivity analysis]]** *(Coming soon)*
 5. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Multi-objective optimisation in energy systems]]** *(Coming soon)*
-6. The building envelope and savings opportunities (not written yet)
-7. Heating, ventilation and air-conditioning (HVAC); building automation (not written yet)
-8. Appliances, computers and power management settings (not written yet)
-9. Energy audits, light meters and awareness campaigns (not written yet)
+6. **[[energy-engineering/22-buildings-and-the-envelope|The building envelope and savings opportunities]]** *(Coming soon)*
+7. **[[energy-engineering/23-hvac-and-building-automation|Heating, ventilation and air-conditioning (HVAC); building automation]]** *(Coming soon)*
+8. **[[energy-engineering/21-using-electricity-efficiently|Appliances, computers and power management settings]]** *(Coming soon)*
+9. **[[energy-engineering/27-energy-audits|Energy audits, light meters and awareness campaigns]]** *(Coming soon)*
 
 ## About this page
 

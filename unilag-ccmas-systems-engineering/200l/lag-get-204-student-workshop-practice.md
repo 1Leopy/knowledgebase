@@ -23,10 +23,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/32-safety-and-risk#What the score means|What the score means]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#The hierarchy of controls|The hierarchy of controls]]
    - [[engineering-design-and-prototyping/32-safety-and-risk#Fail-safe and the blender's result|Fail-safe and the blender's result]]
-2. Measuring tools: rules, protractors, micrometers, vernier calipers and angle blocks (not written yet)
-3. Hand tools in the fitting shop and the wood shop (not written yet)
-4. Oxy-acetylene welding (not written yet)
-5. Machine shop machines and power tools: sketching and labelling them (not written yet)
+2. **[[engineering-drawing-and-workshop-practice/08-measuring-tools|Measuring tools: rules, protractors, micrometers, vernier calipers and angle blocks]]** *(Coming soon)*
+3. **[[engineering-drawing-and-workshop-practice/09-fitting-shop-hand-tools|Hand tools in the fitting shop and the wood shop]]** *(Coming soon)*
+4. **[[engineering-drawing-and-workshop-practice/11-oxy-acetylene-welding|Oxy-acetylene welding]]** *(Coming soon)*
+5. **[[engineering-drawing-and-workshop-practice/12-machine-shop-machines-and-power-tools|Machine shop machines and power tools: sketching and labelling them]]** *(Coming soon)*
 6. **[[engineering-design-and-prototyping/34-manufacturing-processes|Projects on the power saw, lathe, shaping machine and milling machine]]**
    - [[engineering-design-and-prototyping/34-manufacturing-processes#What a manufacturing process is|What a manufacturing process is]]
    - [[engineering-design-and-prototyping/34-manufacturing-processes#Tooling cost and cost per part|Tooling cost and cost per part]]

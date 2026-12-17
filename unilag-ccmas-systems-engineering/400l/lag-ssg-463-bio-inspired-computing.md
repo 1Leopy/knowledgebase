@@ -34,7 +34,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms#Mutation|Mutation]]
    - [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms#How good are genetic algorithms?|How good are genetic algorithms?]]
    - [[artificial-intelligence/03-heuristic-search/11-genetic-algorithms#Choosing a heuristic or local method|Choosing a heuristic or local method]]
-5. Swarm intelligence and particle swarm optimisation (not written yet)
+5. **[[bio-inspired-computing/07-particle-swarm-optimisation|Swarm intelligence and particle swarm optimisation]]** *(Coming soon)*
 6. **[[machine-learning/11-other-architectures/06-self-organising-systems-3|Ant colony optimisation]]**
    - [[machine-learning/11-other-architectures/06-self-organising-systems-3#What swarm intelligence is|What swarm intelligence is]]
    - [[machine-learning/11-other-architectures/06-self-organising-systems-3#Swarm intelligence|Swarm intelligence]]
@@ -42,7 +42,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/11-other-architectures/06-self-organising-systems-3#Case studies|Case studies]]
    - [[machine-learning/11-other-architectures/06-self-organising-systems-3#Advantages and challenges|Advantages and challenges]]
    - [[machine-learning/11-other-architectures/06-self-organising-systems-3#Where it is going|Where it is going]]
-7. Teaching-learning-based optimisation (TLBO) (not written yet)
+7. **[[bio-inspired-computing/08-teaching-learning-based-optimisation|Teaching-learning-based optimisation (TLBO)]]** *(Coming soon)*
 8. **[[bio-inspired-computing/03-biological-neural-networks|Biological neural networks]]** *(Coming soon)*
 9. **[[machine-learning/08-deep-learning/01-neural-network-fundamentals-1|Artificial neural networks]]**
    - [[machine-learning/08-deep-learning/01-neural-network-fundamentals-1#What a neural network is|What a neural network is]]
@@ -59,7 +59,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Worked example 1: centre and covariance|Worked examples]] (4): start at the first and work through all 4
    - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Why reduce dimensions|Why reduce dimensions]]
    - [[machine-learning/06-classical-ml/30-dimensionality-reduction-pca#Where these fit|Where these fit]]
-11. Programming bio-inspired algorithms in Python, Go or Java (not written yet)
+11. **[[bio-inspired-computing/09-programming-bio-inspired-algorithms|Programming bio-inspired algorithms in Python, Go or Java]]** *(Coming soon)*
 
 ## About this page
 

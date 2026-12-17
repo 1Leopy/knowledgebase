@@ -16,12 +16,12 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Electrical power systems: lines, cables and single-phase representation (not written yet)
-2. Load flow analysis with distributed generation (not written yet)
-3. Power electronic devices and PWM (not written yet)
-4. Power converters: rectifiers, AC-AC, DC-DC and inverters (not written yet)
-5. Grid integration: grid codes, grid-tied inverters and islanding protection (not written yet)
-6. Renewable energy, grid stability and energy storage (not written yet)
+1. **[[power-systems-and-power-electronics/03-lines-and-cables|Electrical power systems: lines, cables and single-phase representation]]** *(Coming soon)*
+2. **[[power-systems-and-power-electronics/05-load-flow-analysis|Load flow analysis with distributed generation]]** *(Coming soon)*
+3. **[[power-systems-and-power-electronics/08-power-semiconductor-devices|Power electronic devices and PWM]]** *(Coming soon)*
+4. **[[power-systems-and-power-electronics/10-rectifiers|Power converters: rectifiers, AC-AC, DC-DC and inverters]]** *(Coming soon)*
+5. **[[power-systems-and-power-electronics/14-grid-codes|Grid integration: grid codes, grid-tied inverters and islanding protection]]** *(Coming soon)*
+6. **[[power-systems-and-power-electronics/17-grid-stability-and-storage|Renewable energy, grid stability and energy storage]]** *(Coming soon)*
 7. **[[engineering-materials-and-the-environment/12-materials-and-the-environment|Life cycle assessment and cost-benefit analysis]]** *(Coming soon)*
 8. **[[engineering-design-and-prototyping/28-rapid-prototyping|Prototyping a renewable energy source]]**
    - [[engineering-design-and-prototyping/28-rapid-prototyping#What rapid prototyping is|What rapid prototyping is]]

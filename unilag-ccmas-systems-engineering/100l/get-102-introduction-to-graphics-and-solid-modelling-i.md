@@ -29,8 +29,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA: design for manufacturing and assembly|DFMA: design for manufacturing and assembly]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 1 and 2|DFMA principles 1 and 2]]
    - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 3 and 4|DFMA principles 3 and 4]]
-3. Isometric projection, sectioning, conic sections and development (not written yet)
-4. Freehand and guided sketching (not written yet)
+3. **[[engineering-drawing-and-workshop-practice/02-isometric-projection|Isometric projection, sectioning, conic sections and development]]** *(Coming soon)*
+4. **[[engineering-drawing-and-workshop-practice/01-freehand-and-guided-sketching|Freehand and guided sketching]]** *(Coming soon)*
 5. **[[engineering-design-and-prototyping/20-cad-and-simulation|Solid modelling in design, prototyping and product-making]]**
    - [[engineering-design-and-prototyping/20-cad-and-simulation#What CAD and simulation are|What CAD and simulation are]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Parametric, feature-based modelling|Parametric, feature-based modelling]]
@@ -40,7 +40,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
    - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
 6. **[[engineering-design-and-prototyping/21-cad-packages|Professional design tools: Fusion 360, SolidWorks, Solid Edge]]** *(Coming soon)*
-7. Sheet metal and surface modelling (not written yet)
+7. **[[engineering-drawing-and-workshop-practice/06-sheet-metal-and-surface-modelling|Sheet metal and surface modelling]]** *(Coming soon)*
 8. **[[engineering-materials-and-the-environment/08-materials-selection-1|Material selection and rendering]]** *(Coming soon)*
 
 ## About this page

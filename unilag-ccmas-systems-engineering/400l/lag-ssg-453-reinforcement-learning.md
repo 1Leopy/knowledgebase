@@ -24,14 +24,14 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[machine-learning/11-other-architectures/03-reinforcement-learning#Worked example 2: one Q-learning update|Worked examples]] (2): start at the first and work through all 2
    - [[machine-learning/11-other-architectures/03-reinforcement-learning#Where RL is used — and its catch|Where RL is used — and its catch]]
    - [[machine-learning/11-other-architectures/03-reinforcement-learning#RLHF — why an AI/ML engineer cares|RLHF — why an AI/ML engineer cares]]
-2. Markov decision processes, policies, value functions and the Bellman equation (not written yet)
-3. Multi-armed bandits: UCB and Thompson sampling (not written yet)
-4. Monte Carlo methods: on-policy and off-policy (not written yet)
-5. Temporal-difference learning: SARSA and expected SARSA (not written yet)
-6. Function approximation and deep reinforcement learning (not written yet)
-7. Policy gradient methods (not written yet)
-8. Multi-agent reinforcement learning: Markov games and Nash equilibrium (not written yet)
-9. Advanced topics: transfer, inverse and adversarial reinforcement learning (not written yet)
+2. **[[reinforcement-learning/04-markov-decision-processes|Markov decision processes, policies, value functions and the Bellman equation]]** *(Coming soon)*
+3. **[[reinforcement-learning/02-multi-armed-bandits-1|Multi-armed bandits: UCB and Thompson sampling]]** *(Coming soon)*
+4. **[[reinforcement-learning/08-monte-carlo-methods-1|Monte Carlo methods: on-policy and off-policy]]** *(Coming soon)*
+5. **[[reinforcement-learning/10-temporal-difference-learning|Temporal-difference learning: SARSA and expected SARSA]]** *(Coming soon)*
+6. **[[reinforcement-learning/13-function-approximation|Function approximation and deep reinforcement learning]]** *(Coming soon)*
+7. **[[reinforcement-learning/15-policy-gradients-1|Policy gradient methods]]** *(Coming soon)*
+8. **[[reinforcement-learning/17-multi-agent-reinforcement-learning|Multi-agent reinforcement learning: Markov games and Nash equilibrium]]** *(Coming soon)*
+9. **[[reinforcement-learning/18-advanced-topics|Advanced topics: transfer, inverse and adversarial reinforcement learning]]** *(Coming soon)*
 
 ## About this page
 

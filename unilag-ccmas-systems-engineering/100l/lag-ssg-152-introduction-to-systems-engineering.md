@@ -76,7 +76,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-engineering/11-risk-and-failure-analysis#Fault Tree Analysis — top-down|Fault Tree Analysis — top-down]]
    - [[systems-engineering/11-risk-and-failure-analysis#Hazard analysis and safety|Hazard analysis and safety]]
    - [[systems-engineering/11-risk-and-failure-analysis#The cognitive part|The cognitive part]]
-9. Software systems engineering (not written yet)
+9. **[[systems-engineering/13-software-systems-engineering|Software systems engineering]]** *(Coming soon)*
 10. **[[systems-engineering/09-verification-and-validation|System integration, verification and validation]]**
    - [[systems-engineering/09-verification-and-validation#The four methods|The four methods]]
    - [[systems-engineering/09-verification-and-validation#The levels|The levels]]
@@ -86,8 +86,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[systems-engineering/09-verification-and-validation#Operational validation|Operational validation]]
 11. **[[systems-engineering/06-the-lifecycle-and-the-v-model|Production, deployment, operations and disposal]]**
    - Taught together with The systems engineering process and the system development life cycle above: [[systems-engineering/06-the-lifecycle-and-the-v-model|read the same lesson]]
-12. Specialty engineering (not written yet)
-13. Systems of systems, enterprise systems and agile systems engineering (not written yet)
+12. **[[systems-engineering/14-specialty-engineering|Specialty engineering]]** *(Coming soon)*
+13. **[[systems-engineering/15-systems-of-systems-and-agile-systems-engineering|Systems of systems, enterprise systems and agile systems engineering]]** *(Coming soon)*
 
 ## About this page
 

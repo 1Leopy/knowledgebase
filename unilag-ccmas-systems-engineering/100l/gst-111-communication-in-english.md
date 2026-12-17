@@ -15,7 +15,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Sounds of English: vowels, consonants, phonetics and phonology (not written yet)
+1. **[[english-writing/21-sounds-of-english|Sounds of English: vowels, consonants, phonetics and phonology]]** *(Coming soon)*
 2. **[[english-writing/02-parts-of-speech|Word classes]]**
    - [[english-writing/02-parts-of-speech#What parts of speech are|What parts of speech are]]
    - [[english-writing/02-parts-of-speech#Where we stopped|Where we stopped]]
@@ -27,7 +27,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[english-writing/02-parts-of-speech#Step 1: label two sentences|Step 1: label two sentences]]
    - [[english-writing/02-parts-of-speech#Step 2: find every verb in your piece|Step 2: find every verb in your piece]]
    - [[english-writing/02-parts-of-speech#Your writing so far|Your writing so far]]
-3. Word formation (not written yet)
+3. **[[english-writing/22-word-formation|Word formation]]** *(Coming soon)*
 4. **[[english-writing/03-the-sentence|The sentence and its types]]**
    - [[english-writing/03-the-sentence#What a sentence is|What a sentence is]]
    - [[english-writing/03-the-sentence#Where we stopped|Where we stopped]]
@@ -61,7 +61,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[english-writing/04-concord-1#Step 1: practise|Step 1: practise]]
    - [[english-writing/04-concord-1#Step 2: check every verb in your piece|Step 2: check every verb in your piece]]
    - [[english-writing/04-concord-1#Your writing so far|Your writing so far]]
-7. Modality (not written yet)
+7. **[[english-writing/23-modality|Modality]]** *(Coming soon)*
 8. **[[english-writing/16-reading-for-meaning|Reading and comprehension skills]]**
    - [[english-writing/16-reading-for-meaning#What reading for meaning is|What reading for meaning is]]
    - [[english-writing/16-reading-for-meaning#Where we stopped|Where we stopped]]
@@ -75,9 +75,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[english-writing/16-reading-for-meaning#Step 1: answer questions on the passage|Step 1: answer questions on the passage]]
    - [[english-writing/16-reading-for-meaning#Step 2: read your own piece as a reader|Step 2: read your own piece as a reader]]
    - [[english-writing/16-reading-for-meaning#Your writing so far|Your writing so far]]
-9. Logical and critical thinking: syllogisms, inductive and deductive argument (not written yet)
-10. Ethics, copyright and infringement (not written yet)
-11. Pre-writing: brainstorming and outlining (not written yet)
+9. **[[engineers-in-society/06-logic-and-arguments|Logical and critical thinking: syllogisms, inductive and deductive argument]]** *(Coming soon)*
+10. **[[engineers-in-society/11-ethics-copyright-and-infringement|Ethics, copyright and infringement]]** *(Coming soon)*
+11. **[[english-writing/25-pre-writing|Pre-writing: brainstorming and outlining]]** *(Coming soon)*
 12. **[[english-writing/14-paragraphs|Paragraphing]]**
    - [[english-writing/14-paragraphs#What a paragraph is|What a paragraph is]]
    - [[english-writing/14-paragraphs#Where we stopped|Where we stopped]]
@@ -163,9 +163,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/36-technical-communication#Writing clearly|Writing clearly]]
    - [[engineering-design-and-prototyping/36-technical-communication#Figures and tables|Figures and tables]]
    - [[engineering-design-and-prototyping/36-technical-communication#Presentations and design reviews|Presentations and design reviews]]
-19. Essays and note-making (not written yet)
-20. ICT in modern language learning (not written yet)
-21. The art of public speaking (not written yet)
+19. **[[english-writing/26-essays-and-note-making|Essays and note-making]]** *(Coming soon)*
+20. **[[english-writing/30-ict-in-language-learning|ICT in modern language learning]]** *(Coming soon)*
+21. **[[english-writing/29-public-speaking|The art of public speaking]]** *(Coming soon)*
 
 ## About this page
 

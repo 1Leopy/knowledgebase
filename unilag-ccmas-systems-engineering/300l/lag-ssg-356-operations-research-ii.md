@@ -59,10 +59,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation#Convexity|Convexity]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation#Global optimisation|Global optimisation]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation#Practical notes|Practical notes]]
-8. Principal minors and the Hessian method (not written yet)
-9. The Lagrange and Karush-Kuhn-Tucker methods (not written yet)
-10. Quadratic and geometric programming (not written yet)
-11. Excel, Excel add-ins and MATLAB for optimisation (not written yet)
+8. **[[mathematics/06-calculus/04-calculus-3/09-principal-minors-and-the-hessian|Principal minors and the Hessian method]]** *(Coming soon)*
+9. **[[mathematics/06-calculus/04-calculus-3/10-lagrange-multipliers-and-the-kkt-conditions|The Lagrange and Karush-Kuhn-Tucker methods]]** *(Coming soon)*
+10. **[[mathematics/06-calculus/04-calculus-3/11-quadratic-and-geometric-programming|Quadratic and geometric programming]]** *(Coming soon)*
+11. **[[excel/09-solver-1-linear-programming|Excel, Excel add-ins and MATLAB for optimisation]]** *(Coming soon)*
 
 ## About this page
 

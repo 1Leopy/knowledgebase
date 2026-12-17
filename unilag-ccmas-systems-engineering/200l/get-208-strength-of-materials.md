@@ -26,7 +26,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/08-linear-elasticity#Stress concentration|Stress concentration]]
    - [[continuum-mechanics/08-linear-elasticity#Strain energy|Strain energy]]
    - [[continuum-mechanics/08-linear-elasticity#Uniqueness|Uniqueness]]
-3. Composite members and stresses from loading and temperature changes (not written yet)
+3. **[[statics/11-composite-members-and-thermal-stresses|Composite members and stresses from loading and temperature changes]]** *(Coming soon)*
 4. **[[statics/09-beams-and-cables|Shear force and bending moment in beams]]** *(Coming soon)*
 5. **[[continuum-mechanics/09-beams-and-structures|Bending stresses: beam theory]]**
    - [[continuum-mechanics/09-beams-and-structures#The idea|The idea]]

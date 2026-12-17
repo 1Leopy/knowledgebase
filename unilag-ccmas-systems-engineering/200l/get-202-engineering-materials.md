@@ -17,7 +17,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 1. **[[engineering-materials-and-the-environment/01-what-engineering-materials-are|Basic materials science: atomic structure, bonding and crystal structures]]** *(Coming soon)*
 2. **[[engineering-materials-and-the-environment/02-metals-and-alloys|Metals and alloys: classes, extraction, iron, steel and aluminium]]** *(Coming soon)*
-3. Phase diagrams and the iron-carbon diagram (not written yet)
+3. **[[engineering-materials-and-the-environment/19-phase-diagrams-and-the-iron-carbon-diagram|Phase diagrams and the iron-carbon diagram]]** *(Coming soon)*
 4. **[[engineering-materials-and-the-environment/08-materials-selection-1|Selecting and applying metals and alloys]]** *(Coming soon)*
 5. **[[engineering-materials-and-the-environment/03-ceramics-and-glasses|Ceramics and glass]]** *(Coming soon)*
 6. **[[engineering-design-and-prototyping/24-materials-polymers-and-frames|Polymers: chemistry, crystallisation, degradation, thermoplastics and thermosets]]**
@@ -29,10 +29,10 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[engineering-design-and-prototyping/24-materials-polymers-and-frames#The recommendation|The recommendation]]
 7. **[[engineering-materials-and-the-environment/04-composites|Composites]]** *(Coming soon)*
 8. **[[engineering-materials-and-the-environment/16-new-and-developing-materials|Nanomaterials and how they are processed]]** *(Coming soon)*
-9. Integrity assessment: how design, processing and assembly affect service life (not written yet)
-10. Metallography and fractography (not written yet)
+9. **[[engineering-materials-and-the-environment/22-integrity-assessment|Integrity assessment: how design, processing and assembly affect service life]]** *(Coming soon)*
+10. **[[engineering-materials-and-the-environment/20-metallography-and-fractography|Metallography and fractography]]** *(Coming soon)*
 11. **[[engineering-materials-and-the-environment/05-mechanical-properties|Mechanical testing: tensile, compressive, hardness, impact and fatigue]]** *(Coming soon)*
-12. Non-destructive testing: dye penetrant, X-ray and eddy current (not written yet)
+12. **[[engineering-materials-and-the-environment/21-non-destructive-testing|Non-destructive testing: dye penetrant, X-ray and eddy current]]** *(Coming soon)*
 
 ## About this page
 

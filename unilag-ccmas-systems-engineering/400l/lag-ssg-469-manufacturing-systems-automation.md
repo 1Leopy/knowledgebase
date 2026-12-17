@@ -26,14 +26,14 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/24-solenoids-and-relays#What solenoids and relays are|What solenoids and relays are]]
    - [[mechatronics/24-solenoids-and-relays#Worked example 1: solenoid pull from NI, area and gap|Worked examples]] (4): start at the first and work through all 4
    - [[mechatronics/24-solenoids-and-relays#Runnable check|Runnable check]]
-3. Hydraulic accumulators (not written yet)
+3. **[[manufacturing-systems-automation/09-hydraulic-accumulators|Hydraulic accumulators]]** *(Coming soon)*
 4. **[[mechatronics/28-supervisory-and-sequential-control|PLC hardware configurations and ladder logic]]**
    - [[mechatronics/28-supervisory-and-sequential-control#What sequential and supervisory control are|What sequential and supervisory control are]]
    - [[mechatronics/28-supervisory-and-sequential-control#Outputs per state|Outputs per state]]
    - [[mechatronics/28-supervisory-and-sequential-control#The supervisor and the PLC|The supervisor and the PLC]]
    - [[mechatronics/28-supervisory-and-sequential-control#Worked example 1: the state table for a batch tank|Worked examples]] (5): start at the first and work through all 5
    - [[mechatronics/28-supervisory-and-sequential-control#Runnable check|Runnable check]]
-5. Logical sensors and actuators (not written yet)
+5. **[[manufacturing-systems-automation/10-logical-sensors-and-actuators|Logical sensors and actuators]]** *(Coming soon)*
 6. **[[manufacturing-systems-automation/02-numerical-control|G and M codes for CNC machining]]** *(Coming soon)*
 
 ## About this page

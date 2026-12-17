@@ -66,9 +66,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[robotics/13-motion-planning#Task and behaviour layers|Task and behaviour layers]]
    - [[robotics/13-motion-planning#Practical notes|Practical notes]]
 7. **[[robotics/12-human-operator-dynamics|Human operator dynamics and teleoperation]]** *(Coming soon)*
-8. The human arm: anatomy, joints, biomechanics and muscles (not written yet)
-9. Human-robot interaction: shared control, haptic feedback and motion capture (not written yet)
-10. Robot vision, machine learning and manipulation (not written yet)
+8. **[[biomechanics/08-the-human-arm|The human arm: anatomy, joints, biomechanics and muscles]]** *(Coming soon)*
+9. **[[robotics/25-human-robot-interaction|Human-robot interaction: shared control, haptic feedback and motion capture]]** *(Coming soon)*
+10. **[[robotics/21-robot-vision-and-visual-servoing|Robot vision, machine learning and manipulation]]** *(Coming soon)*
 
 ## About this page
 

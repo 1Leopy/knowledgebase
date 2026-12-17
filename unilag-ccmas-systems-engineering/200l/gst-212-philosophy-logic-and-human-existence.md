@@ -23,8 +23,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/02-discrete-math/02-logic#Predicate logic|Predicate logic]]
    - [[mathematics/02-discrete-math/02-logic#Arguments and validity|Arguments and validity]]
    - [[mathematics/02-discrete-math/02-logic#Where logic shows up in computing|Where logic shows up in computing]]
-3. Syllogisms (not written yet)
-4. Informal fallacies, laws of thought and the nature of arguments (not written yet)
+3. **[[engineers-in-society/07-syllogisms|Syllogisms]]** *(Coming soon)*
+4. **[[engineers-in-society/08-informal-fallacies|Informal fallacies, laws of thought and the nature of arguments]]** *(Coming soon)*
 5. **[[mathematics/02-discrete-math/03-proof-techniques|Valid and invalid arguments: deduction, induction and inference]]**
    - [[mathematics/02-discrete-math/03-proof-techniques#What a proof is|What a proof is]]
    - [[mathematics/02-discrete-math/03-proof-techniques#Direct proof|Direct proof]]
@@ -37,8 +37,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/02-discrete-math/03-proof-techniques#Proving programs correct|Proving programs correct]]
    - [[mathematics/02-discrete-math/03-proof-techniques#Writing a proof|Writing a proof]]
    - [[mathematics/02-discrete-math/03-proof-techniques#Common errors|Common errors]]
-6. Creative and critical thinking (not written yet)
-7. Philosophy and human existence: politics, conduct, religion, values and character (not written yet)
+6. **[[engineers-in-society/09-creative-and-critical-thinking|Creative and critical thinking]]** *(Coming soon)*
+7. **[[engineers-in-society/10-philosophy-and-human-existence|Philosophy and human existence: politics, conduct, religion, values and character]]** *(Coming soon)*
 
 ## About this page
 

@@ -23,7 +23,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 6. **[[statics/08-trusses-and-structures|Analysis of simple structures and machine parts]]** *(Coming soon)*
 7. **[[statics/10-friction|Friction]]** *(Coming soon)*
 8. **[[statics/07-moments-of-inertia|Moments of inertia]]** *(Coming soon)*
-9. The principle of virtual work (not written yet)
+9. **[[rigid-body-dynamics/16-the-principle-of-virtual-work|The principle of virtual work]]** *(Coming soon)*
 10. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Kinematics of particles: rectilinear and curvilinear motion]]** *(Coming soon)*
 11. **[[rigid-body-dynamics/02-kinetics-of-a-particle|Kinetics of particles: force, mass and acceleration]]** *(Coming soon)*
 12. **[[rigid-body-dynamics/03-energy-and-momentum-methods|Kinetics of particles: work, energy, impulse and momentum]]** *(Coming soon)*

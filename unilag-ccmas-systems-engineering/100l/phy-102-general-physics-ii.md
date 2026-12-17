@@ -15,11 +15,11 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Heat, temperature and temperature scales (not written yet)
-2. The gas laws and the general gas equation (not written yet)
-3. Thermal conductivity (not written yet)
-4. The zeroth, first and second laws of thermodynamics; heat engines and entropy (not written yet)
-5. The kinetic theory of gases (not written yet)
+1. **[[physics/04-heat-and-temperature|Heat, temperature and temperature scales]]** *(Coming soon)*
+2. **[[physics/05-the-gas-laws|The gas laws and the general gas equation]]** *(Coming soon)*
+3. **[[physics/07-thermal-conductivity|Thermal conductivity]]** *(Coming soon)*
+4. **[[physics/08-the-laws-of-thermodynamics-a-first-look|The zeroth, first and second laws of thermodynamics; heat engines and entropy]]** *(Coming soon)*
+5. **[[physics/06-the-kinetic-theory-of-gases|The kinetic theory of gases]]** *(Coming soon)*
 6. **[[continuum-mechanics/08-linear-elasticity|Elasticity: Hooke's law, Young's, shear and bulk moduli]]**
    - [[continuum-mechanics/08-linear-elasticity#The assumptions|The assumptions]]
    - [[continuum-mechanics/08-linear-elasticity#Hooke's law|Hooke's law]]
@@ -30,9 +30,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/08-linear-elasticity#Stress concentration|Stress concentration]]
    - [[continuum-mechanics/08-linear-elasticity#Strain energy|Strain energy]]
    - [[continuum-mechanics/08-linear-elasticity#Uniqueness|Uniqueness]]
-7. Hydrostatics: pressure, buoyancy and Archimedes' principle (not written yet)
-8. Bernoulli's equation and incompressible flow (not written yet)
-9. Surface tension, adhesion, cohesion and capillarity (not written yet)
+7. **[[physics/09-pressure-and-hydrostatics|Hydrostatics: pressure, buoyancy and Archimedes' principle]]** *(Coming soon)*
+8. **[[physics/11-bernoulli-s-equation|Bernoulli's equation and incompressible flow]]** *(Coming soon)*
+9. **[[physics/12-surface-tension-and-capillarity|Surface tension, adhesion, cohesion and capillarity]]** *(Coming soon)*
 10. **[[continuum-mechanics/11-viscous-fluids-and-navier-stokes|Viscosity]]**
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#Newtonian fluids|Newtonian fluids]]
    - [[continuum-mechanics/11-viscous-fluids-and-navier-stokes#The Navier–Stokes equations|The Navier–Stokes equations]]

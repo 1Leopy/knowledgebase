@@ -31,8 +31,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/02-discrete-math/05-induction-and-recursion#Where induction shows up|Where induction shows up]]
 4. **[[mathematics/06-calculus/08-real-analysis/01-sequences-and-convergence|Real sequences]]** *(Coming soon)*
 5. **[[mathematics/06-calculus/08-real-analysis/02-series-and-convergence-tests|Series]]** *(Coming soon)*
-6. The theory of quadratic equations (not written yet)
-7. The binomial theorem (not written yet)
+6. **[[mathematics/01-core/02-algebra/04-quadratic-equations/01-the-theory-of-quadratic-equations|The theory of quadratic equations]]** *(Coming soon)*
+7. **[[mathematics/01-core/02-algebra/09-binomial-theorem/01-the-binomial-theorem|The binomial theorem]]** *(Coming soon)*
 8. **[[mathematics/01-core/01-numbers/06-complex-numbers/01-complex-numbers|Complex numbers, their algebra and the Argand diagram]]** *(Coming soon)*
 9. **[[mathematics/01-core/01-numbers/06-complex-numbers/02-de-moivres-theorem-and-roots-of-unity|De Moivre's theorem and nth roots of unity]]** *(Coming soon)*
 10. **[[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities|Circular measure, the unit circle and trigonometric functions of any angle]]**

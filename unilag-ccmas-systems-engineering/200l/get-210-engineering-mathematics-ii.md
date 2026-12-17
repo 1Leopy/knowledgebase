@@ -42,7 +42,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 11. **[[mathematics/06-calculus/09-complex-analysis/03-analytic-functions|Harmonic functions]]** *(Coming soon)*
 12. **[[mathematics/06-calculus/09-complex-analysis/05-conformal-mapping|Conformal mapping and its applications]]** *(Coming soon)*
 13. **[[mathematics/06-calculus/09-complex-analysis/07-cauchys-theorem-and-integral-formula|Complex integration and Cauchy's integral theorem and formula]]** *(Coming soon)*
-14. Special functions (not written yet)
+14. **[[mathematics/06-calculus/05-ode/12-special-functions|Special functions]]** *(Coming soon)*
 
 ## About this page
 

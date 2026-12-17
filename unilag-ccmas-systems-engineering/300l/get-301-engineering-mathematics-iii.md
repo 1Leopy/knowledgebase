@@ -51,7 +51,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/04-linear-algebra/05-linear-transformations/01-linear-transformations#4. Composition is multiplication|4. Composition is multiplication]]
    - [[mathematics/04-linear-algebra/05-linear-transformations/01-linear-transformations#5. Kernel, image, and the determinant|5. Kernel, image, and the determinant]]
    - [[mathematics/04-linear-algebra/05-linear-transformations/01-linear-transformations#Worked example — runnable|Worked example — runnable]]
-6. Polar, cylindrical and spherical coordinates (not written yet)
+6. **[[mathematics/06-calculus/07-vector-calculus/04-polar-cylindrical-and-spherical-coordinates|Polar, cylindrical and spherical coordinates]]** *(Coming soon)*
 7. **[[mathematics/06-calculus/04-calculus-3/01-partial-derivatives|Functions of several variables]]**
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#1. Several inputs, one output|1. Several inputs, one output]]
    - [[mathematics/06-calculus/04-calculus-3/01-partial-derivatives#2. The definition|2. The definition]]
@@ -70,7 +70,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 9. **[[mathematics/06-calculus/07-vector-calculus/01-vector-functions|Differentiating and integrating vectors]]** *(Coming soon)*
 10. **[[mathematics/06-calculus/07-vector-calculus/02-vector-fields-divergence-and-curl|Gradient, flux and curl]]** *(Coming soon)*
 11. **[[mathematics/06-calculus/07-vector-calculus/03-line-integrals|Line and surface integrals]]** *(Coming soon)*
-12. Gauss's, Green's and Stokes' theorems (not written yet)
+12. **[[mathematics/06-calculus/07-vector-calculus/06-greens-theorem|Gauss's, Green's and Stokes' theorems]]** *(Coming soon)*
 13. **[[mathematics/06-calculus/09-complex-analysis/03-analytic-functions|Single-valued, multivalued and analytic functions]]** *(Coming soon)*
 14. **[[mathematics/06-calculus/09-complex-analysis/02-the-cauchy-riemann-equations|The Cauchy-Riemann equations]]** *(Coming soon)*
 15. **[[mathematics/06-calculus/09-complex-analysis/08-taylor-and-laurent-series|Singularities and zeros]]** *(Coming soon)*

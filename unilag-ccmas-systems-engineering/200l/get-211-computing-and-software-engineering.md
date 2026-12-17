@@ -70,7 +70,15 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[programming-fundamentals/07-collections#Iterating|Iterating]]
    - [[programming-fundamentals/07-collections#Nesting|Nesting]]
    - [[programming-fundamentals/07-collections#What's underneath, and where this goes|What's underneath, and where this goes]]
-7. Software and operating systems (not written yet)
+7. **[[os/01-what-an-os-is|Software and operating systems]]**
+   - [[os/01-what-an-os-is#The three jobs|The three jobs]]
+   - [[os/01-what-an-os-is#The kernel/user split|The kernel/user split]]
+   - [[os/01-what-an-os-is#Why a bug in the kernel is different|Why a bug in the kernel is different]]
+   - [[os/01-what-an-os-is#Monolithic vs microkernel|Monolithic vs microkernel]]
+   - [[os/01-what-an-os-is#The abstractions the kernel exposes|The abstractions the kernel exposes]]
+   - [[os/01-what-an-os-is#`/proc` and `/sys`|`/proc` and `/sys`]]
+   - [[os/01-what-an-os-is#Where the boundary actually is|Where the boundary actually is]]
+   - [[os/01-what-an-os-is#The honest advice|The honest advice]]
 8. **[[programming-fundamentals/04-syntax-and-the-shape-of-a-statement|Operators and operator precedence]]**
    - [[programming-fundamentals/04-syntax-and-the-shape-of-a-statement#The same idea, three punctuations|The same idea, three punctuations]]
    - [[programming-fundamentals/04-syntax-and-the-shape-of-a-statement#Blocks: how a language knows where something ends|Blocks: how a language knows where something ends]]

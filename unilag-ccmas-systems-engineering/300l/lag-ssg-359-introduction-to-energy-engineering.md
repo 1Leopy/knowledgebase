@@ -15,12 +15,12 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Energy systems fundamentals: sources, conversion, efficiency, sustainability and conservation (not written yet)
-2. Modelling energy systems: specifications, constraints and mathematical models (not written yet)
-3. Simulation tools and exercises with real data (not written yet)
-4. Integrating renewable energy: the point of common coupling, voltage and frequency control (not written yet)
-5. Integration challenges: voltage dips, harmonics and distortion (not written yet)
-6. Emerging energy technologies and smart grids (not written yet)
+1. **[[energy-engineering/01-what-energy-is|Energy systems fundamentals: sources, conversion, efficiency, sustainability and conservation]]** *(Coming soon)*
+2. **[[energy-engineering/15-modelling-energy-systems|Modelling energy systems: specifications, constraints and mathematical models]]** *(Coming soon)*
+3. **[[energy-engineering/16-simulating-with-real-data|Simulation tools and exercises with real data]]** *(Coming soon)*
+4. **[[energy-engineering/12-integrating-renewables|Integrating renewable energy: the point of common coupling, voltage and frequency control]]** *(Coming soon)*
+5. **[[energy-engineering/13-integration-problems|Integration challenges: voltage dips, harmonics and distortion]]** *(Coming soon)*
+6. **[[energy-engineering/14-smart-grids-and-new-technologies|Emerging energy technologies and smart grids]]** *(Coming soon)*
 
 ## About this page
 

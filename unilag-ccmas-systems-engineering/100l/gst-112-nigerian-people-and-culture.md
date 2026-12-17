@@ -15,15 +15,15 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Nigerian history, culture and art up to 1800 (not written yet)
-2. Nigeria under colonial rule (not written yet)
-3. The evolution of Nigeria as a political unit (not written yet)
-4. Nigeria and the challenges of nation building (not written yet)
-5. Trade and the economics of self-reliance (not written yet)
-6. Social justice and national development (not written yet)
-7. Individuals, norms and values (not written yet)
-8. Re-orientation, moral and national values (not written yet)
-9. Current socio-political and cultural developments in Nigeria (not written yet)
+1. **[[nigerian-studies/01-nigeria-before-1800|Nigerian history, culture and art up to 1800]]** *(Coming soon)*
+2. **[[nigerian-studies/02-nigeria-under-colonial-rule|Nigeria under colonial rule]]** *(Coming soon)*
+3. **[[nigerian-studies/03-nigeria-becomes-one-country|The evolution of Nigeria as a political unit]]** *(Coming soon)*
+4. **[[nigerian-studies/04-nation-building|Nigeria and the challenges of nation building]]** *(Coming soon)*
+5. **[[nigerian-studies/05-trade-and-self-reliance|Trade and the economics of self-reliance]]** *(Coming soon)*
+6. **[[nigerian-studies/06-social-justice-and-national-development|Social justice and national development]]** *(Coming soon)*
+7. **[[nigerian-studies/07-individuals-norms-and-values|Individuals, norms and values]]** *(Coming soon)*
+8. **[[nigerian-studies/08-re-orientation-and-national-values|Re-orientation, moral and national values]]** *(Coming soon)*
+9. **[[nigerian-studies/09-nigeria-today|Current socio-political and cultural developments in Nigeria]]** *(Coming soon)*
 
 ## About this page
 

@@ -21,7 +21,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 3. **[[statistical-quality-control/03-statistical-process-control|The methods and philosophy of statistical process control]]** *(Coming soon)*
 4. **[[statistical-quality-control/04-control-charts-1|Control charts]]** *(Coming soon)*
 5. **[[statistical-quality-control/06-process-capability|Process and measurement system capability]]** *(Coming soon)*
-6. Multivariate process monitoring and control (not written yet)
+6. **[[statistical-quality-control/10-multivariate-process-monitoring|Multivariate process monitoring and control]]** *(Coming soon)*
 7. **[[statistical-quality-control/08-process-improvement|Designed experiments and process optimisation]]** *(Coming soon)*
 8. **[[statistical-quality-control/09-six-sigma|DMAIC]]** *(Coming soon)*
 9. **[[statistical-quality-control/07-acceptance-sampling|Acceptance sampling]]** *(Coming soon)*

@@ -63,7 +63,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/08-linear-elasticity#Stress concentration|Stress concentration]]
    - [[continuum-mechanics/08-linear-elasticity#Strain energy|Strain energy]]
    - [[continuum-mechanics/08-linear-elasticity#Uniqueness|Uniqueness]]
-6. Simple anisotropic extensions (not written yet)
+6. **[[continuum-mechanics/19-simple-anisotropic-materials|Simple anisotropic extensions]]** *(Coming soon)*
 7. **[[finite-element-method/01-what-the-finite-element-method-is|Finite element formulation: weighted residuals, stiffness and thermoelastic matrices]]** *(Coming soon)*
 8. **[[finite-element-method/02-truss-elements|Thermoelastic truss elements and thermal body loads]]** *(Coming soon)*
 9. **[[finite-element-method/08-fea-of-heat-transfer|Thermal conductivity and heat transfer by finite elements]]** *(Coming soon)*

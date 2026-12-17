@@ -16,16 +16,16 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. The role of logistics in the economy and the organisation; customer service (not written yet)
+1. **[[logistics-and-supply-chains/02-logistics-in-the-economy-and-the-organisation|The role of logistics in the economy and the organisation; customer service]]** *(Coming soon)*
 2. **[[production-planning-and-inventory-control/04-forecasting|Forecasting]]** *(Coming soon)*
-3. Logistics information systems and electronic information flow (not written yet)
+3. **[[logistics-and-supply-chains/06-logistics-information-systems|Logistics information systems and electronic information flow]]** *(Coming soon)*
 4. **[[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|Inventory management and materials flow]]** *(Coming soon)*
 5. **[[production-planning-and-inventory-control/10-distribution-requirements-planning|Distribution channels and transportation]]** *(Coming soon)*
 6. **[[production-planning-and-inventory-control/11-warehouse-control|Warehousing and packaging]]** *(Coming soon)*
 7. **[[production-planning-and-inventory-control/08-purchasing|Strategic purchasing]]** *(Coming soon)*
-8. Global logistics; organising and controlling logistics (not written yet)
-9. Supply chain management and supply chain finance (not written yet)
-10. Performance measurement and the SCOR reference model (not written yet)
+8. **[[logistics-and-supply-chains/08-global-logistics|Global logistics; organising and controlling logistics]]** *(Coming soon)*
+9. **[[logistics-and-supply-chains/09-supply-chain-management|Supply chain management and supply chain finance]]** *(Coming soon)*
+10. **[[logistics-and-supply-chains/11-measuring-performance-and-the-scor-model|Performance measurement and the SCOR reference model]]** *(Coming soon)*
 
 ## About this page
 

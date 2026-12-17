@@ -57,7 +57,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/47-lqg-and-mpc#Practical guidance|Practical guidance]]
    - [[control-theory/47-lqg-and-mpc#Worked example 1: three plans priced by hand|Worked examples]] (6): start at the first and work through all 6
    - [[control-theory/47-lqg-and-mpc#Runnable check: price candidate first moves|Runnable check: price candidate first moves]]
-5. H-infinity and H2 optimisation and performance tests (not written yet)
+5. **[[control-theory/68-h2-and-h-infinity-control|H-infinity and H2 optimisation and performance tests]]** *(Coming soon)*
 6. **[[control-theory/20-sensitivity-to-parameter-changes|Sensitivity and robust stability]]**
    - [[control-theory/20-sensitivity-to-parameter-changes#What sensitivity to parameter changes is|What sensitivity to parameter changes is]]
    - [[control-theory/20-sensitivity-to-parameter-changes#The two functions, derived|The two functions, derived]]
@@ -84,7 +84,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/29-nyquist-1#What a good $M_s$ guarantees|What a good $M_s$ guarantees]]
    - [[control-theory/29-nyquist-1#Worked example 1: counting encirclements on a fresh contour|Worked examples]] (6): start at the first and work through all 6
    - [[control-theory/29-nyquist-1#Runnable check: count the wraps by winding|Runnable check: count the wraps by winding]]
-9. Intelligent controllers (not written yet)
+9. **[[control-theory/69-intelligent-controllers|Intelligent controllers]]** *(Coming soon)*
 
 ## About this page
 

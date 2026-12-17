@@ -45,8 +45,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mechatronics/35-robot-dynamics#The appendix code|The appendix code]]
    - [[mechatronics/35-robot-dynamics#Why dynamics is hard in practice|Why dynamics is hard in practice]]
 4. **[[mathematics/06-calculus/04-calculus-3/08-calculus-of-variations|Variational principles: Gauss and Hamilton]]** *(Coming soon)*
-5. Kinematic constraints, quasi-coordinates, holonomic and non-holonomic constraints (not written yet)
-6. Coordinate sets: minimal, redundant and unconstrained (not written yet)
+5. **[[rigid-body-dynamics/18-multibody-dynamics-1-kinematic-constraints|Kinematic constraints, quasi-coordinates, holonomic and non-holonomic constraints]]** *(Coming soon)*
+6. **[[rigid-body-dynamics/19-multibody-dynamics-2-coordinate-sets|Coordinate sets: minimal, redundant and unconstrained]]** *(Coming soon)*
 7. **[[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|Time integration of ODEs and differential-algebraic equations]]**
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#The problem|The problem]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Euler's method|Euler's method]]
@@ -56,9 +56,9 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Structure-preserving methods|Structure-preserving methods]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Boundary value problems|Boundary value problems]]
    - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Practical notes|Practical notes]]
-8. Flexible bodies: the floating frame of reference, beam models and ANCF (not written yet)
-9. Multi-field, smooth and non-smooth problems; software and parallelisation (not written yet)
-10. Applications: helicopters, landing gear and aerodynamic control surfaces (not written yet)
+8. **[[rigid-body-dynamics/20-multibody-dynamics-3-flexible-bodies|Flexible bodies: the floating frame of reference, beam models and ANCF]]** *(Coming soon)*
+9. **[[rigid-body-dynamics/21-multibody-dynamics-4-solving-big-problems|Multi-field, smooth and non-smooth problems; software and parallelisation]]** *(Coming soon)*
+10. **[[rigid-body-dynamics/22-multibody-dynamics-5-applications|Applications: helicopters, landing gear and aerodynamic control surfaces]]** *(Coming soon)*
 
 ## About this page
 

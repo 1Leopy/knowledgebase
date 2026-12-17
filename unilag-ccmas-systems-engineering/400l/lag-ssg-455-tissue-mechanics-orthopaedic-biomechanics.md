@@ -16,9 +16,9 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. The structure and function of cells; the hierarchy of tissues (not written yet)
-2. Musculoskeletal anatomy; muscle and joint loads (not written yet)
-3. Muscle mechanics and mechanical models of tissue (not written yet)
+1. **[[biomechanics/01-cells|The structure and function of cells; the hierarchy of tissues]]** *(Coming soon)*
+2. **[[biomechanics/05-musculoskeletal-anatomy|Musculoskeletal anatomy; muscle and joint loads]]** *(Coming soon)*
+3. **[[biomechanics/07-muscle-mechanics|Muscle mechanics and mechanical models of tissue]]** *(Coming soon)*
 4. **[[continuum-mechanics/10-finite-deformation|Large deformation kinematics and sources of non-linearity]]**
    - [[continuum-mechanics/10-finite-deformation#When you need it|When you need it]]
    - [[continuum-mechanics/10-finite-deformation#The three nonlinearities|The three nonlinearities]]
@@ -47,7 +47,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[continuum-mechanics/07-constitutive-models#Viscoelasticity|Viscoelasticity]]
    - [[continuum-mechanics/07-constitutive-models#Getting the parameters|Getting the parameters]]
    - [[continuum-mechanics/07-constitutive-models#The practical advice|The practical advice]]
-7. Biomaterials, tissue replacement and fracture fixation (not written yet)
+7. **[[biomechanics/09-biomaterials|Biomaterials, tissue replacement and fracture fixation]]** *(Coming soon)*
 
 ## About this page
 

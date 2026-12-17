@@ -15,14 +15,14 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Entrepreneurship and intrapreneurship: theories, rationale and relevance (not written yet)
-2. Characteristics of entrepreneurs (not written yet)
-3. Entrepreneurial thinking: critical, reflective and creative (not written yet)
-4. Innovation: its dimensions, change and knowledge (not written yet)
-5. Enterprise formation: business plans, forms of ownership, registration, alliances and joint ventures (not written yet)
-6. Contemporary issues: knowledge, skills, technology and intellectual property (not written yet)
-7. Entrepreneurship in Nigeria (not written yet)
-8. Basic principles of e-commerce (not written yet)
+1. **[[entrepreneurship/01-what-entrepreneurship-is|Entrepreneurship and intrapreneurship: theories, rationale and relevance]]** *(Coming soon)*
+2. **[[entrepreneurship/02-what-entrepreneurs-are-like|Characteristics of entrepreneurs]]** *(Coming soon)*
+3. **[[entrepreneurship/03-entrepreneurial-thinking|Entrepreneurial thinking: critical, reflective and creative]]** *(Coming soon)*
+4. **[[entrepreneurship/04-innovation|Innovation: its dimensions, change and knowledge]]** *(Coming soon)*
+5. **[[entrepreneurship/07-business-plans|Enterprise formation: business plans, forms of ownership, registration, alliances and joint ventures]]** *(Coming soon)*
+6. **[[entrepreneurship/17-intellectual-property-and-contemporary-issues|Contemporary issues: knowledge, skills, technology and intellectual property]]** *(Coming soon)*
+7. **[[entrepreneurship/18-entrepreneurship-in-nigeria|Entrepreneurship in Nigeria]]** *(Coming soon)*
+8. **[[entrepreneurship/12-e-commerce|Basic principles of e-commerce]]** *(Coming soon)*
 
 ## About this page
 

@@ -152,8 +152,8 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[cybersecurity/01-fundamentals/01-what-is-cybersecurity#3. The map of the field|3. The map of the field]]
    - [[cybersecurity/01-fundamentals/01-what-is-cybersecurity#4. Nothing is fully secure — so rank by risk|4. Nothing is fully secure — so rank by risk]]
    - [[cybersecurity/01-fundamentals/01-what-is-cybersecurity#Worked example — rank Mama Put's risks|Worked examples]] (2): start at the first and work through all 2
-15. Intelligent web technologies (not written yet)
-16. Convergent technologies and their engineering applications (not written yet)
+15. **[[emerging-concepts-and-technologies/05-intelligent-web-technologies|Intelligent web technologies]]** *(Coming soon)*
+16. **[[emerging-concepts-and-technologies/06-convergent-technologies|Convergent technologies and their engineering applications]]** *(Coming soon)*
 
 ## About this page
 

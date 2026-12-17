@@ -15,19 +15,19 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Atoms, molecules, elements, compounds and chemical reactions (not written yet)
-2. Modern electronic theory of atoms (not written yet)
-3. Electronic configuration and the periodic table (not written yet)
-4. Hybridisation and the shapes of simple molecules (not written yet)
-5. Chemical bonding, valence forces and intermolecular forces (not written yet)
-6. The structure of solids (not written yet)
-7. Chemical equations and stoichiometry (not written yet)
-8. The kinetic theory of matter and the properties of gases (not written yet)
-9. Elementary thermochemistry (not written yet)
-10. Rates of reaction and equilibrium (not written yet)
-11. Acids, bases and salts (not written yet)
-12. Redox reactions and electrochemistry (not written yet)
-13. Radioactivity (not written yet)
+1. **[[chemistry/01-atoms-molecules-elements-and-compounds|Atoms, molecules, elements, compounds and chemical reactions]]** *(Coming soon)*
+2. **[[chemistry/02-atomic-structure|Modern electronic theory of atoms]]** *(Coming soon)*
+3. **[[chemistry/03-electron-configuration-and-the-periodic-table|Electronic configuration and the periodic table]]** *(Coming soon)*
+4. **[[chemistry/05-hybridisation-and-the-shapes-of-molecules|Hybridisation and the shapes of simple molecules]]** *(Coming soon)*
+5. **[[chemistry/04-chemical-bonding|Chemical bonding, valence forces and intermolecular forces]]** *(Coming soon)*
+6. **[[chemistry/06-intermolecular-forces-and-solids|The structure of solids]]** *(Coming soon)*
+7. **[[chemistry/07-chemical-equations-and-stoichiometry|Chemical equations and stoichiometry]]** *(Coming soon)*
+8. **[[chemistry/08-gases-and-the-kinetic-theory|The kinetic theory of matter and the properties of gases]]** *(Coming soon)*
+9. **[[chemistry/09-thermochemistry|Elementary thermochemistry]]** *(Coming soon)*
+10. **[[chemistry/10-rates-of-reaction|Rates of reaction and equilibrium]]** *(Coming soon)*
+11. **[[chemistry/12-acids-bases-and-salts|Acids, bases and salts]]** *(Coming soon)*
+12. **[[chemistry/13-redox-and-electrochemistry|Redox reactions and electrochemistry]]** *(Coming soon)*
+13. **[[chemistry/14-radioactivity|Radioactivity]]** *(Coming soon)*
 
 ## About this page
 

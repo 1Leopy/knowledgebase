@@ -10,7 +10,7 @@ kind: guide
 - **Level:** 200 Level, first semester
 - **Units:** 2
 - **Status:** Compulsory
-- **Where to study it:** the [[digital-signal-processing/index|Digital Signal Processing]] subject
+- **Where to study it:** the [[signals-and-systems/index|Signals and Systems]] subject
 
 ## About this page
 

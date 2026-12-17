@@ -15,7 +15,7 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Space, time, units and dimensions (not written yet)
+1. **[[physics/01-units-and-dimensions|Space, time, units and dimensions]]** *(Coming soon)*
 2. **[[mathematics/04-linear-algebra/02-vectors/01-vectors-1|Vectors and scalars]]**
    - [[mathematics/04-linear-algebra/02-vectors/01-vectors-1#What vectors are|What vectors are]]
    - [[mathematics/04-linear-algebra/02-vectors/01-vectors-1#The four parts of vectors|The four parts of vectors]]

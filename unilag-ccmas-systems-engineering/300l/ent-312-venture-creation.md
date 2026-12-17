@@ -15,14 +15,14 @@ kind: guide
 
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
-1. Opportunity identification: scanning, market gaps and research (not written yet)
-2. New business development and business planning (not written yet)
-3. Entrepreneurial finance (not written yet)
-4. Entrepreneurial marketing and e-commerce models (not written yet)
-5. Small and family business management, leadership and book-keeping (not written yet)
-6. Negotiation and business communication (not written yet)
-7. Opportunity discovery: idea generation and pitching (not written yet)
-8. Technological solutions and digital business strategies (not written yet)
+1. **[[entrepreneurship/05-finding-opportunities|Opportunity identification: scanning, market gaps and research]]** *(Coming soon)*
+2. **[[entrepreneurship/07-business-plans|New business development and business planning]]** *(Coming soon)*
+3. **[[entrepreneurship/10-entrepreneurial-finance|Entrepreneurial finance]]** *(Coming soon)*
+4. **[[entrepreneurship/11-entrepreneurial-marketing|Entrepreneurial marketing and e-commerce models]]** *(Coming soon)*
+5. **[[entrepreneurship/14-small-and-family-business-management|Small and family business management, leadership and book-keeping]]** *(Coming soon)*
+6. **[[entrepreneurship/16-negotiation-and-business-communication|Negotiation and business communication]]** *(Coming soon)*
+7. **[[entrepreneurship/06-generating-and-pitching-ideas|Opportunity discovery: idea generation and pitching]]** *(Coming soon)*
+8. **[[entrepreneurship/13-digital-business-strategies|Technological solutions and digital business strategies]]** *(Coming soon)*
 
 ## About this page
 

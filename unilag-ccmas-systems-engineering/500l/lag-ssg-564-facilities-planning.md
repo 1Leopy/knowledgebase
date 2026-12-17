@@ -17,8 +17,8 @@ kind: guide
 Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
 
 1. **[[facility-planning/01-what-facility-planning-is|Facility planning]]** *(Coming soon)*
-2. Facility location: site selection, factor rating and cost-profit-volume analysis (not written yet)
-3. Continuous facility location: rectilinear, minisum and minimax problems (not written yet)
+2. **[[facility-planning/06-facility-location-1-site-selection|Facility location: site selection, factor rating and cost-profit-volume analysis]]** *(Coming soon)*
+3. **[[facility-planning/07-facility-location-2-continuous-location|Continuous facility location: rectilinear, minisum and minimax problems]]** *(Coming soon)*
 4. **[[facility-planning/02-facility-layout|Flow, space and activity relationships]]** *(Coming soon)*
 5. **[[facility-planning/03-material-handling-systems-design|Designing materials handling systems and selecting equipment]]** *(Coming soon)*
 6. **[[facility-planning/04-analytical-layout-procedures|Layout generation: pairwise exchange and graph-based methods]]** *(Coming soon)*
