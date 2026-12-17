@@ -5,14 +5,99 @@ kind: guide
 
 # LAG-SSG 252: Introduction to Numerical Methods
 
-**LAG-SSG 252 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-SSG 252: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 2
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods|Why numerical methods; basic concepts]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#The premise|The premise]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#Where this already matters to you|Where this already matters to you]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#The two failure modes|The two failure modes]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#Conditioning and stability|Conditioning and stability]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#Orders of convergence|Orders of convergence]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#The practical mindset|The practical mindset]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/01-why-numerical-methods#Reading this track|Reading this track]]
+2. **[[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error|Errors, their propagation and round-off]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Machine epsilon|Machine epsilon]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Catastrophic cancellation|Catastrophic cancellation]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Summation|Summation]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Error propagation|Error propagation]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Forward and backward error|Forward and backward error]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Special values in practice|Special values in practice]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error#Practical notes|Practical notes]]
+3. **[[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding|Solving non-linear equations: bisection, Newton-Raphson and secant methods]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#The problem|The problem]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#Bisection|Bisection]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#Newton's method|Newton's method]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#Secant method|Secant method]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#Hybrid methods — what to actually use|Hybrid methods — what to actually use]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#Systems of equations|Systems of equations]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding#Practical notes|Practical notes]]
+4. **[[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation|Interpolation and polynomial approximation: Lagrange and least squares]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Two different jobs|Two different jobs]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Polynomial interpolation|Polynomial interpolation]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Splines|Splines]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Least squares|Least squares]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Choosing a fit|Choosing a fit]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Multidimensional|Multidimensional]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation#Practical notes|Practical notes]]
+5. **[[mathematics/07-applied-and-computational/01-numerical-methods/09-newtons-divided-difference-interpolation|Newton's divided difference interpolation]]** *(Coming soon)*
+6. **[[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|Finite difference approximations and numerical differentiation]]** *(Coming soon)*
+7. **[[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules|Numerical integration: Newton-Cotes formulas and Gaussian quadrature]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Why|Why]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Newton–Cotes rules|Newton–Cotes rules]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Gaussian quadrature|Gaussian quadrature]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Adaptive quadrature|Adaptive quadrature]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Special cases|Special cases]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Monte Carlo|Monte Carlo]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Numerical differentiation, briefly|Numerical differentiation, briefly]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/02-quadrature-rules#Practical notes|Practical notes]]
+8. **[[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|Numerical solution of ODEs: Euler, Runge-Kutta and predictor-corrector methods]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#The problem|The problem]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Euler's method|Euler's method]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Runge–Kutta|Runge–Kutta]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Adaptive step size|Adaptive step size]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Stiffness|Stiffness]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Structure-preserving methods|Structure-preserving methods]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Boundary value problems|Boundary value problems]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations#Practical notes|Practical notes]]
+9. **[[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations|Numerical solution of PDEs: finite difference methods]]**
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Classification decides everything|Classification decides everything]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Finite differences|Finite differences]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Finite volume|Finite volume]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Finite elements|Finite elements]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Choosing|Choosing]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Boundary conditions|Boundary conditions]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Verifying a PDE solution|Verifying a PDE solution]]
+   - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations#Practical notes|Practical notes]]
+10. **[[finite-element-method/index|Finite element methods]]**
+   - [[finite-element-method/index#What the finite element method is|What the finite element method is]]
+   - [[finite-element-method/index#Where to start|Where to start]]
+   - [[finite-element-method/index#About this course|About this course]]
+11. **[[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding|Stopping criteria, stability and convergence]]**
+   - Taught together with Solving non-linear equations: bisection, Newton-Raphson and secant methods: [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding|read the same lesson]]
+12. **[[languages/11-matlab/03-programming-in-matlab|Programming numerical methods in MATLAB]]**
+   - [[languages/11-matlab/03-programming-in-matlab#What programming in MATLAB is|What programming in MATLAB is]]
+   - [[languages/11-matlab/03-programming-in-matlab#Where we stopped|Where we stopped]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 1: the matrix is the number — sizes first|Step 1: the matrix is the number — sizes first]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 2: indexing with two numbers, one number, and end|Step 2: indexing with two numbers, one number, and end]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 3: operators — matrix rules, or element by element|Step 3: operators — matrix rules, or element by element]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 3: operators: powers and the two transposes|Step 3: operators: powers and the two transposes]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 4: the colon builds ranges — including empty ones|Step 4: the colon builds ranges — including empty ones]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 5: logical indexing selects by test, in place|Step 5: logical indexing selects by test, in place]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 6: control flow steers the whole-table work|Step 6: control flow steers the whole-table work]]
+   - [[languages/11-matlab/03-programming-in-matlab#Step 6: control flow: conditions pick one branch|Step 6: control flow: conditions pick one branch]]
+   - [[languages/11-matlab/03-programming-in-matlab#Worked example 1: indexing and end on the thread table|Worked examples]] (5): start at the first and work through all 5
+   - [[languages/11-matlab/03-programming-in-matlab#The MATLAB in this lesson|The MATLAB in this lesson]]
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

@@ -5,14 +5,43 @@ kind: guide
 
 # GST 212: Philosophy, Logic and Human Existence
 
-**GST 212 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of GST 212: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 2
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[engineers-in-society/01-the-philosophy-of-science|The scope, branches and problems of philosophy]]** *(Coming soon)*
+2. **[[mathematics/02-discrete-math/02-logic|Logic as the tool of philosophy; symbolic logic and rules of inference]]**
+   - [[mathematics/02-discrete-math/02-logic#Propositional logic|Propositional logic]]
+   - [[mathematics/02-discrete-math/02-logic#Implication is the strange one|Implication is the strange one]]
+   - [[mathematics/02-discrete-math/02-logic#Equivalences worth knowing|Equivalences worth knowing]]
+   - [[mathematics/02-discrete-math/02-logic#Predicate logic|Predicate logic]]
+   - [[mathematics/02-discrete-math/02-logic#Arguments and validity|Arguments and validity]]
+   - [[mathematics/02-discrete-math/02-logic#Where logic shows up in computing|Where logic shows up in computing]]
+3. Syllogisms (not written yet)
+4. Informal fallacies, laws of thought and the nature of arguments (not written yet)
+5. **[[mathematics/02-discrete-math/03-proof-techniques|Valid and invalid arguments: deduction, induction and inference]]**
+   - [[mathematics/02-discrete-math/03-proof-techniques#What a proof is|What a proof is]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Direct proof|Direct proof]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Proof by contraposition|Proof by contraposition]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Proof by contradiction|Proof by contradiction]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Proof by cases|Proof by cases]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Counterexample|Counterexample]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Proof by induction|Proof by induction]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Existence and uniqueness|Existence and uniqueness]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Proving programs correct|Proving programs correct]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Writing a proof|Writing a proof]]
+   - [[mathematics/02-discrete-math/03-proof-techniques#Common errors|Common errors]]
+6. Creative and critical thinking (not written yet)
+7. Philosophy and human existence: politics, conduct, religion, values and character (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

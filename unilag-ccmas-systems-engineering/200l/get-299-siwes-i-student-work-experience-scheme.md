@@ -5,11 +5,15 @@ kind: guide
 
 # GET 299: SIWES I: Student Work Experience Scheme
 
-**GET 299 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**GET 299 has no list of topics to study. Its details are below.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 3 (9 weeks, credited in the 400 Level second semester)
 - **Status:** Compulsory
+
+## What the course is
+
+Eight to ten weeks of practical work in the long vacation after 200 Level, in a workshop, an industrial production facility, a construction site or a suitable centre in the university. Students get hands-on work in workshop safety and ethics, maintaining tools and machines, welding, fabrication and foundry, making simple devices, and electrical wiring and installation.
 
 ## About this page
 

@@ -5,14 +5,53 @@ kind: guide
 
 # GET 208: Strength of Materials
 
-**GET 208 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of GET 208: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 3
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[statics/04-equilibrium-of-rigid-bodies|Equilibrium of structural systems]]** *(Coming soon)*
+2. **[[continuum-mechanics/08-linear-elasticity|Stress-strain relations and the generalised Hooke's law]]**
+   - [[continuum-mechanics/08-linear-elasticity#The assumptions|The assumptions]]
+   - [[continuum-mechanics/08-linear-elasticity#Hooke's law|Hooke's law]]
+   - [[continuum-mechanics/08-linear-elasticity#The engineering constants|The engineering constants]]
+   - [[continuum-mechanics/08-linear-elasticity#Navier's equations|Navier's equations]]
+   - [[continuum-mechanics/08-linear-elasticity#The two-dimensional simplifications|The two-dimensional simplifications]]
+   - [[continuum-mechanics/08-linear-elasticity#Saint-Venant's principle|Saint-Venant's principle]]
+   - [[continuum-mechanics/08-linear-elasticity#Stress concentration|Stress concentration]]
+   - [[continuum-mechanics/08-linear-elasticity#Strain energy|Strain energy]]
+   - [[continuum-mechanics/08-linear-elasticity#Uniqueness|Uniqueness]]
+3. Composite members and stresses from loading and temperature changes (not written yet)
+4. **[[statics/09-beams-and-cables|Shear force and bending moment in beams]]** *(Coming soon)*
+5. **[[continuum-mechanics/09-beams-and-structures|Bending stresses: beam theory]]**
+   - [[continuum-mechanics/09-beams-and-structures#The idea|The idea]]
+   - [[continuum-mechanics/09-beams-and-structures#Euler–Bernoulli beam theory|Euler–Bernoulli beam theory]]
+   - [[continuum-mechanics/09-beams-and-structures#Timoshenko beam theory|Timoshenko beam theory]]
+6. **[[continuum-mechanics/09-beams-and-structures|Torsion of circular members]]**
+   - [[continuum-mechanics/09-beams-and-structures#Torsion|Torsion]]
+7. **[[continuum-mechanics/05-stress|Stress and strain transformation and Mohr's circle]]**
+   - [[continuum-mechanics/05-stress#Traction|Traction]]
+   - [[continuum-mechanics/05-stress#Cauchy's theorem|Cauchy's theorem]]
+   - [[continuum-mechanics/05-stress#Reading the components|Reading the components]]
+   - [[continuum-mechanics/05-stress#Symmetry|Symmetry]]
+   - [[continuum-mechanics/05-stress#Principal stresses|Principal stresses]]
+   - [[continuum-mechanics/05-stress#The volumetric/deviatoric split|The volumetric/deviatoric split]]
+   - [[continuum-mechanics/05-stress#Three stress tensors|Three stress tensors]]
+   - [[continuum-mechanics/05-stress#You cannot measure stress|You cannot measure stress]]
+   - [[continuum-mechanics/05-stress#Equilibrium|Equilibrium]]
+8. **[[continuum-mechanics/09-beams-and-structures|Elastic buckling of columns]]**
+   - [[continuum-mechanics/09-beams-and-structures#Buckling|Buckling]]
+   - [[continuum-mechanics/09-beams-and-structures#Plates and shells|Plates and shells]]
+   - [[continuum-mechanics/09-beams-and-structures#Structural analysis|Structural analysis]]
+   - [[continuum-mechanics/09-beams-and-structures#When these theories fail|When these theories fail]]
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

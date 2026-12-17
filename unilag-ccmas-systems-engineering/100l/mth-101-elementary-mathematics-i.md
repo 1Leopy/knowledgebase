@@ -35,16 +35,15 @@ Read the topics in order. Under each topic is every part you read, in the order 
 7. The binomial theorem (not written yet)
 8. **[[mathematics/01-core/01-numbers/06-complex-numbers/01-complex-numbers|Complex numbers, their algebra and the Argand diagram]]** *(Coming soon)*
 9. **[[mathematics/01-core/01-numbers/06-complex-numbers/02-de-moivres-theorem-and-roots-of-unity|De Moivre's theorem and nth roots of unity]]** *(Coming soon)*
-10. **[[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities|Circular measure and trigonometric functions of any angle]]**
+10. **[[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities|Circular measure, the unit circle and trigonometric functions of any angle]]**
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#1. Why this exists|1. Why this exists]]
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#2. The unit circle definition|2. The unit circle definition]]
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#3. Signs by quadrant|3. Signs by quadrant]]
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#4. The graphs|4. The graphs]]
+11. **[[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities|Trigonometric identities: addition and factor formulae]]**
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#5. The identities, derived|5. The identities, derived]]
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#6. Solving trigonometric equations|6. Solving trigonometric equations]]
    - [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities#Worked example — runnable|Worked example — runnable]]
-11. **[[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities|Addition and factor formulae]]**
-   - Taught together with Circular measure and trigonometric functions of any angle: [[mathematics/03-geometry-trigonometry/04-trigonometry/02-graphs-and-identities|read the same lesson]]
 
 ## About this page
 

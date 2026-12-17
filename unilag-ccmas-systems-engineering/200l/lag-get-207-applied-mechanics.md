@@ -5,14 +5,33 @@ kind: guide
 
 # LAG-GET 207: Applied Mechanics
 
-**LAG-GET 207 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of LAG-GET 207: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 3
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[statics/01-forces-and-newtons-laws|Fundamentals of mechanics]]** *(Coming soon)*
+2. **[[statics/02-equilibrium-of-coplanar-forces|Forces in a plane and equivalent systems of forces]]** *(Coming soon)*
+3. **[[statics/04-equilibrium-of-rigid-bodies|Equilibrium of rigid bodies in two and three dimensions]]** *(Coming soon)*
+4. **[[statics/05-distributed-forces|Distributed forces]]** *(Coming soon)*
+5. **[[statics/06-centroids-and-centres-of-gravity|Centroids and centres of mass]]** *(Coming soon)*
+6. **[[statics/08-trusses-and-structures|Analysis of simple structures and machine parts]]** *(Coming soon)*
+7. **[[statics/10-friction|Friction]]** *(Coming soon)*
+8. **[[statics/07-moments-of-inertia|Moments of inertia]]** *(Coming soon)*
+9. The principle of virtual work (not written yet)
+10. **[[rigid-body-dynamics/01-kinematics-of-a-particle|Kinematics of particles: rectilinear and curvilinear motion]]** *(Coming soon)*
+11. **[[rigid-body-dynamics/02-kinetics-of-a-particle|Kinetics of particles: force, mass and acceleration]]** *(Coming soon)*
+12. **[[rigid-body-dynamics/03-energy-and-momentum-methods|Kinetics of particles: work, energy, impulse and momentum]]** *(Coming soon)*
+13. **[[rigid-body-dynamics/12-rotation-about-a-fixed-axis-and-plane-motion|Kinematics of rigid bodies]]** *(Coming soon)*
+14. **[[rigid-body-dynamics/11-systems-of-particles-and-rigid-bodies|Kinetics of rigid bodies: forces, accelerations, work, energy, impulse and momentum]]** *(Coming soon)*
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

@@ -5,14 +5,27 @@ kind: guide
 
 # GET 206: Fundamentals of Engineering Thermodynamics
 
-**GET 206 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of GET 206: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 200 Level, second semester
 - **Units:** 3
 - **Status:** Compulsory
 
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. Basic concepts and the zeroth, first, second and third laws (not written yet)
+2. Properties of pure substances: P-v-T behaviour and state diagrams (not written yet)
+3. Corresponding states, compressibility and reduced properties (not written yet)
+4. The ideal gas, specific heats and polytropic processes (not written yet)
+5. The first law for closed and open systems: heat and work (not written yet)
+6. **[[continuum-mechanics/14-conservation-laws-for-a-control-volume|The steady flow energy equation]]** *(Coming soon)*
+7. The second law, heat cycles and efficiencies (not written yet)
+8. Ideal gas cycles: Carnot, steam and gas turbines, refrigeration (not written yet)
+
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].

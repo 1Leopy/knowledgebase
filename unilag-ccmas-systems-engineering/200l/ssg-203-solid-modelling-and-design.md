@@ -5,14 +5,59 @@ kind: guide
 
 # SSG 203: Solid Modelling and Design
 
-**SSG 203 is a 200 Level course in the CCMAS Systems Engineering programme. Its details are below.**
+**This page is the contents of SSG 203: every topic in the course content, the lessons that teach it, and every part of each lesson you read.**
 
 - **Level:** 200 Level, first semester
 - **Units:** 2
 - **Status:** Compulsory
+- **Prerequisite:** GET 102
+
+## Topics
+
+Read the topics in order. Under each topic is every part you read, in the order the lessons teach it, and each one links straight to it. Where a line says *worked examples*, start at the first one and work through them all.
+
+1. **[[engineering-design-and-prototyping/20-cad-and-simulation|Solid, surface and shell modelling; faces, bodies and intersections]]**
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#What CAD and simulation are|What CAD and simulation are]]
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#Parametric, feature-based modelling|Parametric, feature-based modelling]]
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#Assemblies and outputs|Assemblies and outputs]]
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#Simulation: which tool for which question|Simulation: which tool for which question]]
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#How finite element analysis works|How finite element analysis works]]
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#From stress to a factor of safety|From stress to a factor of safety]]
+   - [[engineering-design-and-prototyping/20-cad-and-simulation#Trusting a simulation|Trusting a simulation]]
+2. Component-based design and assemblies with motion constraints (not written yet)
+3. Constrained motion and animation (not written yet)
+4. **[[hardware/10-kicad-basics|Electronics modelling: component libraries, schematics and board layout]]**
+   - [[hardware/10-kicad-basics#Table of Contents|Table of Contents]]
+   - [[hardware/10-kicad-basics#1. The Two Worlds of KiCad|1. The Two Worlds of KiCad]]
+   - [[hardware/10-kicad-basics#2. Symbol vs Footprint|2. Symbol vs Footprint]]
+   - [[hardware/10-kicad-basics#3. The KiCad Workflow|3. The KiCad Workflow]]
+   - [[hardware/10-kicad-basics#4. Key Terms Glossary|4. Key Terms Glossary]]
+   - [[hardware/10-kicad-basics#5. PCB Layers|5. PCB Layers]]
+   - [[hardware/10-kicad-basics#6. STM32 Power Pins Explained|6. STM32 Power Pins Explained]]
+   - [[hardware/10-kicad-basics#7. Decoupling Capacitors|7. Decoupling Capacitors]]
+   - [[hardware/10-kicad-basics#8. Powering from USB|8. Powering from USB]]
+   - [[hardware/10-kicad-basics#9. Crystal Oscillators|9. Crystal Oscillators]]
+   - [[hardware/10-kicad-basics#10. How It All Looks in a Schematic|10. How It All Looks in a Schematic]]
+5. **[[engineering-design-and-prototyping/21-cad-packages|Parametric modelling and adaptive design]]** *(Coming soon)*
+6. **[[engineering-design-and-prototyping/22-multi-objective-design-optimisation|Simulation for material optimisation]]** *(Coming soon)*
+7. **[[engineering-design-and-prototyping/23-engineering-drawings-and-dfma|Designing for manufacturing]]**
+   - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#What detailed design is|What detailed design is]]
+   - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#Why drawings still matter in the age of 3D CAD|Why drawings still matter in the age of 3D CAD]]
+   - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#What a drawing conveys that a 3D file may not|What a drawing conveys that a 3D file may not]]
+   - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA: design for manufacturing and assembly|DFMA: design for manufacturing and assembly]]
+   - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 1 and 2|DFMA principles 1 and 2]]
+   - [[engineering-design-and-prototyping/23-engineering-drawings-and-dfma#DFMA principles 3 and 4|DFMA principles 3 and 4]]
+8. **[[engineering-design-and-prototyping/28-rapid-prototyping|Additive and subtractive manufacturing: 3D printing, laser cutting and CNC]]**
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#What rapid prototyping is|What rapid prototyping is]]
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#Additive and subtractive manufacturing|Additive and subtractive manufacturing]]
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#Additive versus subtractive|Additive versus subtractive]]
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#Three 3D printing methods|Three 3D printing methods]]
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#CNC machining and laser cutting|CNC machining and laser cutting]]
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#Choosing a method|Choosing a method]]
+   - [[engineering-design-and-prototyping/28-rapid-prototyping#Prototypes versus production|Prototypes versus production]]
 
 ## About this page
 
-The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum.
+The details come from the University of Lagos Department of Systems Engineering student handbook for the B.Eng. Systems Engineering programme (2024–2026), which follows the CCMAS curriculum. Where one line of the course content named several topics, they are split or grouped so each line stands alone, and the topics are listed in the order you learn them. A topic marked *not written yet* has no lesson in the vault yet.
 
 Back to [[unilag-ccmas-systems-engineering/index|all courses]].
