@@ -388,6 +388,9 @@ The `OFFSET` query reads **100,020** rows through the primary-key index, about 8
 
 `joins.py` writes out the nested loop, the index nested loop, the hash join and the merge join, each counting its work, plus the independence estimate and the pagination arithmetic. `test_joins.py` checks they give the same rows and counts their steps. `test_postgres.py` loads 50,000 customers, a million orders and 30,000 addresses into a throwaway PostgreSQL, and checks every plan in sections 3, 5 and 7 by reading `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)`. It uses the same [`with-postgres.sh`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/07-join-algorithms-and-the-optimiser/labs/shared) as the previous lesson: a temporary cluster with autovacuum and parallel query off, so plans repeat exactly.
 
+## 9. The lab: the three join algorithms, written out
+<!-- bite: 24e675dc-46e6-4908-830a-d05ab41011bc -->
+
 ```python
 """The three join algorithms, written out, each counting its work; and the arithmetic of two classic estimation
 failures. Rows are (key, value) pairs; every join returns (outer value, inner value) pairs for matching keys."""
@@ -462,6 +465,9 @@ def rows_read_for_page(offset: int, limit: int, keyset: bool) -> int:
     return limit if keyset else offset + limit
 ```
 
+## 9. The lab: checking the algorithms agree
+<!-- bite: 6fac7448-f103-4b95-af59-0c21b463f7f9 -->
+
 ```python
 import unittest
 
@@ -502,6 +508,9 @@ class Joins(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+
+## 9. The lab: PostgreSQL's real choices, checked
+<!-- bite: e8d2ce6a-918b-4776-a77d-ef23928c6bd9 -->
 
 ```python
 """How PostgreSQL 18 chooses joins, and where its estimates go wrong. Run through ../shared/with-postgres.sh."""
@@ -608,6 +617,9 @@ class Postgres(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+
+## 9. The lab: where the code lives, and how to run it
+<!-- bite: dc09c3ca-e41d-4570-8095-b6121657464f -->
 
 **Lab:** the code is in [`databases/07-join-algorithms-and-the-optimiser/labs/python/`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/07-join-algorithms-and-the-optimiser/labs/python). From the vault root, `python3 labs/run.py join-algorithms-and-the-optimiser/python` runs everything and checks this page still shows the same code. It needs PostgreSQL 16 or later installed. Expect 12 passing tests in under ten seconds.
 

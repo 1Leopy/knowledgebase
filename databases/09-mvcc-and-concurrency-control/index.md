@@ -377,6 +377,9 @@ The database logs both statements of a detected deadlock, which usually makes th
 
 `test_mvcc.py` uses two or three sessions. Where a session must block, it runs in a thread, and the test waits until `pg_stat_activity` reports it waiting for a lock before taking the next step, so the order of events is exact. It uses `pageinspect` to count row versions on a page and index entries, and `pgstattuple` to count dead tuples. It shares the [`with-postgres.sh`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/09-mvcc-and-concurrency-control/labs/shared) throwaway cluster, which turns autovacuum off, so dead versions stay until the test vacuums.
 
+## 10. The lab: MVCC on a real PostgreSQL, looked at directly
+<!-- bite: c20f0df1-631f-493b-8132-1c005d48af70 -->
+
 ```python
 """MVCC on a real PostgreSQL 18, looked at directly: row versions on the page, snapshots, what blocks vacuum,
 HOT updates, deadlocks, and the DDL lock queue. Run through ../shared/with-postgres.sh.
@@ -552,6 +555,9 @@ class Mvcc(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+
+## 10. The lab: where the code lives, and how to run it
+<!-- bite: 51e19bff-89ba-4bb5-ab69-5347f6c7a956 -->
 
 **Lab:** the code is in [`databases/09-mvcc-and-concurrency-control/labs/python/`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/09-mvcc-and-concurrency-control/labs/python). From the vault root, `python3 labs/run.py mvcc-and-concurrency-control/python` runs it and checks this page still shows the same code. It needs PostgreSQL 16 or later installed. Expect 8 passing tests in a couple of seconds.
 

@@ -263,6 +263,9 @@ Expected output:
 page_lab: insert, read and delete checks passed
 ```
 
+## Lab: connecting the implementation to the picture
+<!-- bite: 5d9e3b88-8241-4d26-a32c-8f4c1c9efd42 -->
+
 ### Connect the implementation to the picture
 
 - `free_start` is derived from the number of slots, including deleted ones. This model never reuses or renumbers a slot.
@@ -270,6 +273,9 @@ page_lab: insert, read and delete checks passed
 - The capacity check happens **before mutation**. A failed insertion must leave existing records readable and boundaries unchanged.
 - `read` follows the slot entry. It does not assume that records are stored in slot order.
 - `delete` removes the reference, not the bytes. It creates a hole but does not move the free-space boundary. Deleting is not secure erasure.
+
+## Lab: the model's invariants
+<!-- bite: 89b0a200-b64d-4ff3-a57f-40720e2ac588 -->
 
 The model's invariants—facts that every operation must preserve—are:
 
@@ -279,11 +285,17 @@ Every live slot points to its own valid, non-overlapping record range.
 A surviving record keeps its slot ID even if its bytes move.
 ```
 
+## Lab: guided change — observe fragmentation
+<!-- bite: 5dc2fe20-f3cd-4647-bcfc-84fc2e0b7353 -->
+
 ### Guided change: observe fragmentation
 
 Add a third record, `b"Cara"`, after deleting Alice but before compaction. Predict its slot, byte offset, and remaining contiguous space before running your change.
 
 You should obtain slot 2 at offset 52 and 32 contiguous free bytes. Alice's five-byte hole is still unusable by this simple insertion routine. Sketch the page to explain where the other unused bytes are.
+
+## Lab: independent implementation: `compact()`
+<!-- bite: b1f28cb6-3ae1-4b70-8d92-a18fe516f19e -->
 
 ### Independent implementation: `compact()`
 
@@ -297,6 +309,9 @@ Close the worked implementation after studying it. First reconstruct `insert` an
 - Empty pages and pages whose records have all been deleted must work.
 
 Packing order is your choice. Aim for a clear implementation using temporary storage, not in-place byte juggling. This lab has no concurrency, transactions, automatic compaction, slot reuse, or durability; do not add them yet.
+
+## Lab: checking `compact()` with `test_page_lab.py`
+<!-- bite: 712cb05d-62c8-4f41-936a-98b24ef8e9fd -->
 
 **Exercise checks:** save this separate block as `test_page_lab.py` alongside your implementation, then run `python3 test_page_lab.py`. It requires your new method; the worked example alone is not expected to pass it.
 
@@ -383,6 +398,9 @@ print("test_page_lab: compaction checks passed")
 ```
 
 Expected output after a correct implementation: `test_page_lab: compaction checks passed`.
+
+## Lab: hints for `compact()`
+<!-- bite: 5a25bd78-f849-4795-9a74-e2f8905be8cb -->
 
 ### Hints — only after an attempt
 

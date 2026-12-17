@@ -165,6 +165,25 @@ The difference between `kill` and `kill -9`:
 
 Always try `kill` first. Use `-9` only when it doesn't respond.
 
+#### `pkill -f` / `pgrep -f` can match themselves
+
+`-f` matches the pattern against the **full command line**, not just the program name. That includes the shell that is running your `pkill`, because its own command line contains the pattern:
+
+```bash
+pkill -f "next start -p 3107"; echo done   # kills its own parent shell: exit 144, "done" never prints
+pgrep -af "next dev" || echo none          # lists the shell itself, so "none" never prints
+```
+
+Fixes:
+
+```bash
+pkill -f "[n]ext start -p 3107"   # [n] still matches "n", but the literal text "[n]ext" no longer matches the pattern
+pgrep -f "next start" | xargs ps -o pid,cmd -p   # look before you kill
+kill 12345                          # kill one exact PID
+```
+
+Hit for real in [[projects/st-jude-medicals/learning/03-shell-and-testing|st-jude-medicals]] (2026-12-15).
+
 ---
 
 ### Pausing & resuming

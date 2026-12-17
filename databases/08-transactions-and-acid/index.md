@@ -340,6 +340,9 @@ Without Serializable, write skew needs a lock on what the check reads: `SELECT â
 
 `test_isolation.py` opens two connections, `a` and `b`, with auto-commit on so every `BEGIN` and `COMMIT` is explicit, and steps them one statement at a time, so each interleaving is exact. Where `b` would wait for `a`'s lock, it's given a short `lock_timeout`, so "it would block" becomes an error the test can check. It uses the same [`with-postgres.sh`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/08-transactions-and-acid/labs/shared) throwaway cluster as week 5.
 
+## 10. The lab: the anomalies on a real PostgreSQL
+<!-- bite: d6df4984-1ef1-4ab1-bce3-9209cf322df5 -->
+
 ```python
 """The anomalies, made to happen on a real PostgreSQL 18, and what each isolation level and fix does about them.
 Two connections, a and b, are stepped one statement at a time, so every interleaving is exact. Where one session
@@ -528,6 +531,9 @@ class Isolation(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+
+## 10. The lab: where the code lives, and how to run it
+<!-- bite: 838b4e83-4ded-4a31-8d86-7e5712763600 -->
 
 **Lab:** the code is in [`databases/08-transactions-and-acid/labs/python/`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/08-transactions-and-acid/labs/python). From the vault root, `python3 labs/run.py transactions-and-acid/python` runs it and checks this page still shows the same code. It needs PostgreSQL 16 or later installed. Expect 11 passing tests in about a second.
 

@@ -374,6 +374,9 @@ FROM pg_stat_user_indexes WHERE idx_scan = 0;
 
 [`labs/shared/with-postgres.sh`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/04-b-trees-and-indexes/labs/shared) creates a throwaway PostgreSQL cluster in a temporary folder, reachable through a socket there and a random port on 127.0.0.1 only, runs the tests, and deletes it. It turns off autovacuum and parallel query, so plans are the same on every run, and durability, because nothing is kept.
 
+## 10. The lab: the model B+ tree in `btree.py`
+<!-- bite: bd33bde3-04ea-45b9-98ac-edb15becf2a4 -->
+
 ```python
 """A B+ tree you can watch, the arithmetic of its height, and the leftmost-prefix rule of composite indexes.
 A teaching model: one node is one "page", and every node visited counts as one page read."""
@@ -506,6 +509,9 @@ def usable_prefix(index: tuple[str, ...], equal: set[str], ranges: set[str]) -> 
     return used
 ```
 
+## 10. The lab: checking the model tree
+<!-- bite: b078296a-d1f1-461a-a186-b4a9d41317ee -->
+
 ```python
 import math
 import random
@@ -564,6 +570,9 @@ class Model(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+
+## 10. The lab: checking it on a real PostgreSQL
+<!-- bite: a379bcc8-53f2-4ddb-b2f3-212d487f54b6 -->
 
 ```python
 """The same ideas, checked on a real PostgreSQL 18 with a million rows. Run through ../shared/with-postgres.sh."""
@@ -700,6 +709,9 @@ class Postgres(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+
+## 10. The lab: where the code lives, and how to run it
+<!-- bite: cee7c215-e250-49b4-83a9-6cdbf7cc6e3d -->
 
 **Lab:** the code is in [`databases/04-b-trees-and-indexes/labs/python/`](https://github.com/kingsleydaprime/knowledgebase/tree/main/databases/04-b-trees-and-indexes/labs/python). From the vault root, `python3 labs/run.py b-trees-and-indexes/python` runs everything and checks this page still shows the same code. It needs PostgreSQL 16 or later installed (`initdb` and `pg_ctl`); `uv` fetches the psycopg driver on the first run. Expect 13 passing tests in about 25 seconds, most of it loading the million rows and the model's million inserts.
 
