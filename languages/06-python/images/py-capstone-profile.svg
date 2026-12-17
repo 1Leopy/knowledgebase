@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img">
+<title>Measured on this machine with Python 3.14.10: lesson 22 aggregator fix, list membership scan against set membership over 30000 entries with 3000 unique IPs. Identical totals asserted. Seconds are this run on this machine; bar lengths scale to the slower bar.</title>
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="380.0" y="34.0" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold" font-family="system-ui, sans-serif">Capstone fix measured: list scan against set, 30k entries</text>
+<text x="380.0" y="66.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Same workload, same totals: 30000 valid, 3000 unique IPs</text>
+<text x="170.0" y="130.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">list scan (before)</text>
+<rect x="180.0" y="110.0" width="380.0" height="28.0" fill="#fee2e2" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="576.0" y="130.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">0.419s</text>
+<text x="170.0" y="192.0" font-size="13" fill="#1f2933" text-anchor="end" font-weight="normal" font-family="system-ui, sans-serif">set scan (after)</text>
+<rect x="180.0" y="172.0" width="3.0" height="28.0" fill="#d1fae5" stroke="#1f2933" stroke-width="1" fill-opacity="1"/>
+<text x="199.0" y="192.0" font-size="13" fill="#1f2933" text-anchor="start" font-weight="normal" font-family="system-ui, sans-serif">3.5ms</text>
+<text x="380.0" y="268.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Bars scale to the slower bar. Re-measured on every regeneration of this picture.</text>
+<text x="380.0" y="296.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="normal" font-family="system-ui, sans-serif">Ordering and identical totals are the asserted claim; your digits will differ.</text>
+</svg>

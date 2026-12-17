@@ -1,0 +1,48 @@
+<svg role="img" width="1097pt" height="135pt"
+ viewBox="0.00 0.00 1097.00 135.00" xmlns="http://www.w3.org/2000/svg">
+<title>The logwatch pipeline the capstone builds: access-log files feed a regex parser yielding one typed entry or malformed marker per line, an aggregator folds the stream into totals, status classes, top paths and unique IPs, then in the next lesson bounded concurrent URL fetching and an atomic report writer complete the programme, with a pytest suite locking every stage.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 117.08)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-117.08 1079.4,-117.08 1079.4,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M171.6,-99.08C171.6,-99.08 12,-99.08 12,-99.08 6,-99.08 0,-93.08 0,-87.08 0,-87.08 0,-74 0,-74 0,-68 6,-62 12,-62 12,-62 171.6,-62 171.6,-62 177.6,-62 183.6,-68 183.6,-74 183.6,-74 183.6,-87.08 183.6,-87.08 183.6,-93.08 177.6,-99.08 171.6,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="91.8" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">ACCESS LOGS</text>
+<text xml:space="preserve" text-anchor="middle" x="91.8" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">CLF lines, streamed, UTF&#45;8</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M488.45,-99.08C488.45,-99.08 227.6,-99.08 227.6,-99.08 221.6,-99.08 215.6,-93.08 215.6,-87.08 215.6,-87.08 215.6,-74 215.6,-74 215.6,-68 221.6,-62 227.6,-62 227.6,-62 488.45,-62 488.45,-62 494.45,-62 500.45,-68 500.45,-74 500.45,-74 500.45,-87.08 500.45,-87.08 500.45,-93.08 494.45,-99.08 488.45,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="358.03" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">PARSER</text>
+<text xml:space="preserve" text-anchor="middle" x="358.03" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">fullmatch per line: entry or malformed marker</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M184.1,-80.54C191.23,-80.54 198.54,-80.54 205.93,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="205.81,-83.34 213.81,-80.54 205.81,-77.74 205.81,-83.34"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M802.3,-99.08C802.3,-99.08 544.45,-99.08 544.45,-99.08 538.45,-99.08 532.45,-93.08 532.45,-87.08 532.45,-87.08 532.45,-74 532.45,-74 532.45,-68 538.45,-62 544.45,-62 544.45,-62 802.3,-62 802.3,-62 808.3,-62 814.3,-68 814.3,-74 814.3,-74 814.3,-87.08 814.3,-87.08 814.3,-93.08 808.3,-99.08 802.3,-99.08"/>
+<text xml:space="preserve" text-anchor="middle" x="673.38" y="-81.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">AGGREGATOR</text>
+<text xml:space="preserve" text-anchor="middle" x="673.38" y="-68.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">one pass: totals, classes, top paths, uniques</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M501.03,-80.54C508.32,-80.54 515.65,-80.54 522.96,-80.54"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="522.68,-83.34 530.68,-80.54 522.68,-77.74 522.68,-83.34"/>
+</g>
+<g id="node5" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M1049.4,-68.08C1049.4,-68.08 858.3,-68.08 858.3,-68.08 852.3,-68.08 846.3,-62.08 846.3,-56.08 846.3,-56.08 846.3,-43 846.3,-43 846.3,-37 852.3,-31 858.3,-31 858.3,-31 1049.4,-31 1049.4,-31 1055.4,-31 1061.4,-37 1061.4,-43 1061.4,-43 1061.4,-56.08 1061.4,-56.08 1061.4,-62.08 1055.4,-68.08 1049.4,-68.08"/>
+<text xml:space="preserve" text-anchor="middle" x="953.85" y="-50.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">REPORT (lesson 21)</text>
+<text xml:space="preserve" text-anchor="middle" x="953.85" y="-37.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">deterministic render, atomic write</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M814.84,-64.9C822.15,-64.09 829.47,-63.27 836.7,-62.47"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="836.66,-65.29 844.3,-61.62 836.04,-59.73 836.66,-65.29"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M774.55,-37.08C774.55,-37.08 572.2,-37.08 572.2,-37.08 566.2,-37.08 560.2,-31.08 560.2,-25.08 560.2,-25.08 560.2,-12 560.2,-12 560.2,-6 566.2,0 572.2,0 572.2,0 774.55,0 774.55,0 780.55,0 786.55,-6 786.55,-12 786.55,-12 786.55,-25.08 786.55,-25.08 786.55,-31.08 780.55,-37.08 774.55,-37.08"/>
+<text xml:space="preserve" text-anchor="middle" x="673.38" y="-19.69" font-family="Helvetica,Arial,sans-serif" font-size="13.00">FETCH (lesson 21)</text>
+<text xml:space="preserve" text-anchor="middle" x="673.38" y="-6.19" font-family="Helvetica,Arial,sans-serif" font-size="13.00">TaskGroup + semaphore + timeout</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M786.84,-31.06C803.27,-32.89 820.22,-34.78 836.72,-36.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="836.07,-39.36 844.33,-37.46 836.69,-33.79 836.07,-39.36"/>
+</g>
+</g>
+</svg>

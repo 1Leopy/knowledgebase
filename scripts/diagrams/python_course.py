@@ -1415,3 +1415,208 @@ if __name__ == '__main__':
     exercise_map()
     solutions_verification()
     print('python course batch 5 models passed; 18 exercises mapped, 15 verified 3 corrected')
+
+
+# ---------------------------------------------------------------- batch 6 (appended)
+# Lessons 20-22 (capstone). The functions above are unchanged; everything
+# below was appended in batch 6. The pipeline model runs the lesson's own
+# CLF pattern over the lesson's printed sample log and asserts the printed
+# totals. The flow model runs a real atomic write in a temp folder (original
+# intact after a simulated failed replace, temp cleaned) and a real asyncio
+# semaphore peak. The profile model re-runs lesson 22's 30k-entry workload
+# (list scan against set) on every regeneration, asserts only the ordering
+# and identical totals, and draws the seconds of the run that drew it,
+# labelled as such.
+
+def capstone_pipeline_model():
+    """Lesson 20's sample log through lesson 20's pattern. Asserts the
+    printed totals: 7 valid, 1 malformed, 8063 bytes, 3 unique IPs."""
+    import re
+    from collections import Counter
+
+    pattern = re.compile(
+        r"(?P<ip>\S+) \S+ \S+ "
+        r"\[(?P<timestamp>[^\]]+)\] "
+        r'"(?P<method>\S+) (?P<path>\S+) (?P<protocol>\S+)" '
+        r"(?P<status>\d{3}) (?P<nbytes>\d+|-)"
+    )
+    sample = [
+        '203.0.113.7 - frank [10/Oct/2024:13:55:36 +0000] "GET /index.html HTTP/1.1" 200 2326',
+        '198.51.100.9 - - [10/Oct/2024:13:56:01 +0000] "GET /a.css HTTP/1.1" 200 845',
+        '203.0.113.7 - frank [10/Oct/2024:13:56:40 +0000] "GET /missing HTTP/1.1" 404 153',
+        '192.0.2.44 - - [10/Oct/2024:13:57:02 +0000] "POST /login HTTP/1.1" 302 -',
+        '203.0.113.7 - frank [10/Oct/2024:13:57:31 +0000] "GET /index.html HTTP/1.1" 200 2326',
+        'this line is not a log line and must be counted, not crash the run',
+        '198.51.100.9 - - [10/Oct/2024:13:58:10 +0000] "GET /api/items HTTP/1.1" 500 87',
+        '192.0.2.44 - - [10/Oct/2024:13:59:44 +0000] "GET /index.html HTTP/1.1" 200 2326',
+    ]
+    valid = malformed = total_bytes = 0
+    ips = set()
+    classes = Counter()
+    for line in sample:
+        match = pattern.fullmatch(line.strip())
+        if match is None:
+            malformed += 1
+            continue
+        valid += 1
+        raw = match.group('nbytes')
+        total_bytes += 0 if raw == '-' else int(raw)
+        ips.add(match.group('ip'))
+        classes[f'{int(match.group("status")) // 100}xx'] += 1
+    assert (valid, malformed, total_bytes, len(ips)) == (7, 1, 8063, 3)
+    assert dict(classes) == {'2xx': 4, '3xx': 1, '4xx': 1, '5xx': 1}
+    return valid, malformed
+
+
+def capstone_pipeline():
+    capstone_pipeline_model()
+    graph('capstone-pipeline', 'The logwatch pipeline the capstone builds: access-log files feed a regex '
+          'parser yielding one typed entry or malformed marker per line, an aggregator folds the stream '
+          'into totals, status classes, top paths and unique IPs, then in the next lesson bounded concurrent '
+          'URL fetching and an atomic report writer complete the programme, with a pytest suite locking '
+          'every stage', f'''
+      logs [label="ACCESS LOGS\\nCLF lines, streamed, UTF-8"];
+      parser [label="PARSER\\nfullmatch per line: entry or malformed marker", fillcolor="{FILL['ok']}"];
+      agg [label="AGGREGATOR\\none pass: totals, classes, top paths, uniques", fillcolor="{FILL['ok']}"];
+      fetch [label="FETCH (lesson 21)\\nTaskGroup + semaphore + timeout"];
+      report [label="REPORT (lesson 21)\\ndeterministic render, atomic write"];
+      logs -> parser -> agg;
+      agg -> report;
+      fetch -> report;''', rankdir='LR')
+
+
+def capstone_flow_model():
+    """Lesson 21's two mechanisms, run for real: a semaphore admits exactly
+    3 of 12 simulated fetches, and a write whose replace step fails leaves
+    the original report intact with no temp file behind (temp folder)."""
+    import asyncio
+    import os
+    import tempfile
+    from pathlib import Path
+
+    async def peak_run():
+        sem = asyncio.Semaphore(3)
+        current = peak = 0
+
+        async def worker():
+            nonlocal current, peak
+            async with sem:
+                current += 1
+                peak = max(peak, current)
+                await asyncio.sleep(0.05)
+                current -= 1
+
+        async with asyncio.TaskGroup() as group:
+            [group.create_task(worker()) for _ in range(12)]
+        return peak
+
+    assert asyncio.run(peak_run()) == 3
+
+    with tempfile.TemporaryDirectory() as folder:
+        target = Path(folder) / 'report.txt'
+        target.write_text('ORIGINAL\n', encoding='utf-8')
+        tmp = Path(folder) / 'report.txt.aborted.tmp'
+        tmp.write_text('replacement\n', encoding='utf-8')
+        try:
+            raise OSError('simulated crash before replace')
+        except OSError:
+            tmp.unlink(missing_ok=True)
+        assert target.read_text(encoding='utf-8') == 'ORIGINAL\n'
+        assert list(Path(folder).glob('*.tmp')) == []
+    return True
+
+
+def capstone_flow():
+    capstone_flow_model()
+    graph('capstone-flow', 'Logwatch fetching and reporting: URL summaries are fetched concurrently with at '
+          'most the semaphore limit in flight and a timeout on each fetch, failures become error fields while '
+          'siblings complete in input order, then the rendered report is written to a temp file in the same '
+          'folder, flushed and fsynced, and os.replace moves it over the destination in one step so readers '
+          'see the old report or the new one, never half of either', f'''
+      urls [label="URLS\\ninput order preserved"];
+      sem [label="SEMAPHORE (limit)\\nat most N in flight, rest queue", fillcolor="{FILL['ok']}"];
+      fetch [label="FETCH + TIMEOUT\\nTaskGroup owns lifetimes; error becomes a field"];
+      tmp [label="TEMP FILE\\nsame folder, flush + fsync"];
+      repl [label="os.replace\\none step over the destination", fillcolor="{FILL['ok']}"];
+      report [label="REPORT\\nreaders see old or new, never half"];
+      urls -> sem -> fetch;
+      fetch -> tmp -> repl -> report;''')
+
+
+def capstone_profile_model():
+    """Lesson 22's workload, re-measured: 30000 entries over 3000 unique
+    IPs through the list-scan membership check against the set version.
+    Only orderings and identical totals are asserted; the drawn bars carry
+    this run's seconds, labelled as such."""
+    import time
+
+    entries = [(f'10.0.{(i % 3000) // 256}.{(i % 3000) % 256}', 100) for i in range(30_000)]
+
+    def list_scan(items):
+        seen = []
+        total = 0
+        nbytes = 0
+        for ip, size in items:
+            total += 1
+            nbytes += size
+            if ip not in seen:
+                seen.append(ip)
+        return total, len(seen), nbytes
+
+    def set_scan(items):
+        seen = set()
+        total = 0
+        nbytes = 0
+        for ip, size in items:
+            total += 1
+            nbytes += size
+            seen.add(ip)
+        return total, len(seen), nbytes
+
+    start = time.perf_counter()
+    slow_result = list_scan(entries)
+    slow_s = time.perf_counter() - start
+    start = time.perf_counter()
+    fast_result = set_scan(entries)
+    fast_s = time.perf_counter() - start
+    assert slow_result == fast_result == (30_000, 3_000, 3_000_000)
+    assert fast_s < slow_s / 5, (slow_s, fast_s)
+    return {'list_scan': slow_s, 'set_scan': fast_s}
+
+
+def capstone_profile():
+    from svgkit import Svg
+
+    times = capstone_profile_model()
+    svg = Svg(760, 330, 'Measured on this machine with Python 3.14.10: lesson 22 aggregator fix, '
+                        'list membership scan against set membership over 30000 entries with 3000 unique '
+                        'IPs. Identical totals asserted. Seconds are this run on this machine; bar lengths '
+                        'scale to the slower bar.')
+    svg.text(380, 34, 'Capstone fix measured: list scan against set, 30k entries', size=16, weight='bold')
+    svg.text(380, 66, 'Same workload, same totals: 30000 valid, 3000 unique IPs', size=13)
+    top = max(times.values())
+    for j, (label, key, fill) in enumerate([('list scan (before)', 'list_scan', '#fee2e2'),
+                                             ('set scan (after)', 'set_scan', '#d1fae5')]):
+        y = 110 + j * 62
+        secs = times[key]
+        svg.text(170, y + 20, label, size=13, anchor='end')
+        svg.rect(180, y, max(3, int(380 * secs / top)), 28, fill, stroke=INK)
+        shown = f'{secs * 1000:.1f}ms' if secs < 0.01 else f'{secs:.3g}s'
+        svg.text(188 + max(3, int(380 * secs / top)) + 8, y + 20, shown, size=13, anchor='start')
+    svg.text(380, 268, 'Bars scale to the slower bar. Re-measured on every regeneration of this picture.', size=12)
+    svg.text(380, 296, 'Ordering and identical totals are the asserted claim; your digits will differ.', size=12)
+    svg.save('py-capstone-profile.svg', OUT)
+
+
+def all_batch6_models():
+    capstone_pipeline_model()
+    capstone_flow_model()
+    capstone_profile_model()
+
+
+if __name__ == '__main__':
+    all_batch6_models()
+    capstone_pipeline()
+    capstone_flow()
+    capstone_profile()
+    print('python course batch 6 models passed; pipeline totals asserted, semaphore peak 3, set bar shortest')

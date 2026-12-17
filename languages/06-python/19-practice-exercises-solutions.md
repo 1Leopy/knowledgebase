@@ -402,7 +402,7 @@ Eighteen answers checked against your own attempts, fifteen exactly as first pri
 
 **Done when** you can re-derive, from a blank file, any exercise whose solution surprised you — and can say which of the three corrected figures you would now quote differently, and why.
 
-**Next:** build something real — [[languages/projects|Languages — Projects]] is the subject's next step, and its Python entries (break the data model on purpose, prove the GIL to yourself, a decorator library) reuse exactly these traps — and for the wider route onward, [[languages/index|Languages]] and [[languages/06-python/index|Python]].
+**Next:** [[languages/06-python/20-capstone-1-the-spec-and-the-parser|20 — Capstone 1]] — one real programme assembled from everything this subject taught. Beyond it, [[languages/projects|Languages — Projects]] is the subject's next step, and its Python entries (break the data model on purpose, prove the GIL to yourself, a decorator library) reuse exactly these traps — and for the wider route onward, [[languages/index|Languages]] and [[languages/06-python/index|Python]].
 
 ## Related
 
