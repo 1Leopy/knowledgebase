@@ -20,12 +20,12 @@ A content-addressable object store plus the commands that operate on it: `init`,
 
 | You should know | Where |
 |---|---|
-| **Git's object model** — blobs, trees, commits, refs | [[git/01-how-git-works\|git/01]] — **read this first; it's the spec** |
+| **Git's object model** — blobs, trees, commits, refs | [[git/02-how-git-works\|git/02]] — **read this first; it's the spec** |
 | **The three trees** — working directory, index, HEAD | [[git/03-the-three-trees\|git/03]] |
 | **Hashing** — what SHA-1 gives you | [[cybersecurity/05-cryptography/index\|cryptography]] |
 | **Filesystem basics** — paths, permissions, recursion | [[os/07-filesystems-and-storage\|os/07]] |
 
-[[git/01-how-git-works|How Git Actually Works]] is effectively the specification for this project. Everything below is implementing what that note describes.
+[[git/02-how-git-works|How Git Actually Works]] is effectively the specification for this project. Everything below is implementing what that note describes.
 
 You **don't** need: network programming, compression theory (zlib is a library call), or cryptography beyond calling a hash function.
 
@@ -257,7 +257,7 @@ Compare with what you learned in [[git/index|the git course]] — the difference
 
 ## Related
 <!-- bite: 071701ad-99eb-4075-bb9b-e4d313d99a0f -->
-- [[git/01-how-git-works|How Git Actually Works]] — the specification for this project
+- [[git/02-how-git-works|How Git Actually Works]] — the specification for this project
 - [[git/03-the-three-trees|The Three Trees]] — what the index milestone implements
 - [[git/16-power-tools|Git: Power Tools]] — what you're choosing not to build
 - [[dsa/02-data-structures/09-graphs/index|Graphs]] — the merge-base problem

@@ -409,7 +409,7 @@ A worktree is a second working folder on the same repository, `cherry-pick` copi
 
 - [[git/06-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
 - [[git/09-investigating-history|Investigating History]] — the diff options here extend `git diff`
-- [[git/02-configuration-and-setup|Configuration and Setup]] — `clone --recurse-submodules`
+- [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — `clone --recurse-submodules`
 - [[git/index|Git course map]]
 
 ## About this lesson

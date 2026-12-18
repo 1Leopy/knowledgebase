@@ -35,8 +35,8 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 ### The basics
 
 0. [[git/00-introduction|Introduction]]: what Git is and what you will be learning in this subject.
-1. [[git/01-how-git-works|How Git Actually Works]]: what Git stores when you commit, and what's inside the hidden `.git` folder. It feels like theory, but it makes everything after it easier.
-2. [[git/02-configuration-and-setup|Configuration and Setup]]: installing and setting up Git, and starting or copying a project.
+1. [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]]: installing Git, telling it who you are, and making the empty project repository.
+2. [[git/02-how-git-works|How Git Actually Works]]: what Git stores when you commit, and what's inside the hidden `.git` folder. It feels like theory, but it makes everything after it easier.
 3. [[git/03-the-three-trees|The Three Trees]]: the three places your files live (your folder, the staging area, and the last commit), and how files move between them.
 4. [[git/04-branching|Branching]]: making a separate line of work, switching between branches, and getting unstuck.
 
@@ -77,7 +77,7 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 ## Key ideas to remember
 
-1. **A commit is a snapshot of every file, not a list of changes.** Git works out the changes when you ask for them. → [[git/01-how-git-works|01]]
+1. **A commit is a snapshot of every file, not a list of changes.** Git works out the changes when you ask for them. → [[git/02-how-git-works|02]]
 2. **A branch is just a label pointing at a commit.** Making one is instant and costs nothing, so make them freely. → [[git/04-branching|04]]
 3. **Most "lost" work isn't lost.** Git keeps a log of where you've been for about 30 days, so you can usually get commits back. → [[git/10-undoing-things|10]]
 4. **Never rewrite history others have downloaded.** Rebase your own unshared work freely; merge shared work. → [[git/07-merge-vs-rebase|07]]

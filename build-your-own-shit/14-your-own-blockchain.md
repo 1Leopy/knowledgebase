@@ -146,13 +146,13 @@ Replace the block's flat transaction list with a Merkle root, then implement a p
 
 **You will have learned:** why ordering rather than detection is the hard problem, why proof-of-work is expensive *by design*, what "the longest chain wins" actually means as executable code, why immutability is economic rather than physical, and why a UTXO set is a genuinely different data model from an account balance.
 
-**And it recontextualises [[git/01-how-git-works|Git]]** — you'll have built the same content-addressed hash chain, and the only thing Git is missing is the consensus rule.
+**And it recontextualises [[git/02-how-git-works|Git]]** — you'll have built the same content-addressed hash chain, and the only thing Git is missing is the consensus rule.
 
 ## Related
 <!-- bite: 670e9687-10e1-4c02-8994-da2106c5551d -->
 - [[web3/01-foundations/index|web3/01-foundations]] — the theory, in full
 - [[web3/05-beyond-ethereum/05-bitcoin-and-utxo|Bitcoin and UTXO]] — what you're building a toy of
-- [[git/01-how-git-works|how Git works]] — the same hash chain, without consensus
+- [[git/02-how-git-works|how Git works]] — the same hash chain, without consensus
 - [[build-your-own-shit/15-your-own-smart-contract-vm|your own smart contract VM]] — the natural next one
 
 *Source: [reference] — build guide, Aug 2026.*

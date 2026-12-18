@@ -2,27 +2,35 @@
 id: 1bc19400-b9b5-4fe9-9049-75eb61def0bb
 ---
 
-# Configuration and Setup
+# Installing and Setting Up Git
 
-**Configuration is telling Git who you are and how you like it to behave, such as your name, your email and your default editor.**
+**Setting up Git means installing it once and telling it who you are and how you like it to behave, such as your name, your email and your default editor.**
 
 ## Before you start
 <!-- bite: bb49dd84-f62f-4f4e-8d92-d79bee68b378 -->
 
-You need [[git/01-how-git-works|How Git Actually Works]] done: `~/git-practice/mama-put-menu` exists with one commit, and Git knows your name and email.
+Nothing from this course yet. You need a terminal you can type commands into: Terminal on macOS or Linux, or Git Bash on Windows (it comes with Git, in Step 1).
 
 After this lesson you will be able to:
 
+- install Git and check its version;
 - set the configuration the rest of this course relies on;
-- tell which file a setting comes from, and override it for one repository;
-- keep files out of a repository with `.gitignore`.
+- make the empty repository the course builds on;
+- tell which file a setting comes from, and override it for one repository.
 
-## What configuration is
+## What Git is
+<!-- bite: 4f2a8c61-7d3e-4b9a-a5c2-1e8f6d0b9c47 -->
+
+Git is a program that keeps a full history of a project's files. Each time you save with it, it records the whole folder as it was, who changed it and why, so you can look at any earlier version or go back to it.
+
+Why bother? Without it, you end up with `menu-final.md`, `menu-final-2.md` and no idea which one is right. With it, there is one folder and every old version is still there. It is also how teams share work: almost every software job expects you to know it.
+
+## What setting up is
 <!-- bite: 87df033a-9254-46fb-a3d6-de3fb5e5095b -->
 
-A commit records who made it, so Git needs to know your name and email before it will save anything. Configuration is where those facts live: set once in a file, read on every command, and overridable for a single repository when that project needs different answers.
+A save records who made it, so Git needs to know your name and email before it will save anything. Configuration is where those facts live: set once in a file, read on every command, and overridable for a single repository when that project needs different answers.
 
-You set it once and Git uses it for every project. This lesson sets the few answers the rest of the course relies on, and shows how to tell which file a setting came from.
+You install Git once and set it up once, and it uses those answers for every project. This lesson sets the few answers the rest of the course relies on, and shows how to tell which file a setting came from.
 
 ## Think of it like this
 <!-- bite: 71a64906-2c88-468f-b17f-48040d3ff4cc -->
@@ -34,17 +42,31 @@ Think of setting up a new phone. You tell it your name, your accounts and how yo
 ## Where we stopped
 <!-- bite: d5eaabae-6a0c-4186-a929-56b39a8b6146 -->
 
-`mama-put-menu` has one commit, "Add the menu". Git knows your name and email, and nothing else about how you like to work.
+This is the first lesson, so there's no project yet. You make it here: **`mama-put-menu`**, a folder that will hold the menu and price list of Mama Put, a small food stall. It's plain text on purpose, so you're learning Git and not a programming language at the same time.
 
-## Terms used in configuration
+Every lesson after this one does something real to this repository. By lesson 17 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
+
+## Terms used in setting up Git
 <!-- bite: 3d29009f-842a-4e7d-841a-f1e42a72fdad -->
 
-1. **Configuration**: The settings Git reads before it runs, stored in files such as `~/.gitconfig` and each repository's `.git/config`.
-2. **System, global and local configuration**: The three levels, closest wins. System is for every user on the machine, global is yours for every repository, and local is this repository only.
-3. **Alias**: A shortcut name you give a longer command, such as `lg` for the log line every later lesson uses. Git expands it before running anything.
-4. **.gitignore**: A file listing filename patterns Git should not track. It hides files such as editor backups and operating-system clutter.
-5. **Bare repository**: A repository holding only the contents of a `.git` folder, with no working files beside it. Servers and shared copies are usually bare.
-6. **Clone**: A copy made from another repository, with its history brought over and a remote pointing back at the original.
+1. **Repository**: A project folder that Git is keeping history for. The history lives in a hidden `.git` folder inside it.
+2. **Configuration**: The settings Git reads before it runs, stored in files such as `~/.gitconfig` and each repository's `.git/config`.
+3. **System, global and local configuration**: The three levels, closest wins. System is for every user on the machine, global is yours for every repository, and local is this repository only.
+4. **Alias**: A shortcut name you give a longer command, such as `lg` for the log line every later lesson uses. Git expands it before running anything.
+5. **.gitignore**: A file listing filename patterns Git should not track. It hides files such as editor backups and operating-system clutter.
+6. **Bare repository**: A repository holding only the contents of a `.git` folder, with no working files beside it. Servers and shared copies are usually bare.
+7. **Clone**: A copy made from another repository, with its history brought over and a remote pointing back at the original.
+
+## Installing Git
+<!-- bite: 9b3e7d15-2c48-4f6a-8e1d-a07c5b2f3e98 -->
+
+Git is one program, installed the usual way for your system. This course needs **Git 2.35 or newer**.
+
+- **Windows**: download Git for Windows from git-scm.com and run the installer. The default answers are fine, except the screen about the initial branch name: pick `main`. It also installs **Git Bash**, the terminal this course uses on Windows. If you use `winget`, `winget install --id Git.Git -e` does the same.
+- **macOS**: run `xcode-select --install`, which installs Apple's Git with the developer tools. If you use Homebrew, `brew install git` gives a newer one.
+- **Linux**: `sudo dnf install git` on Fedora, `sudo apt install git` on Ubuntu or Debian.
+
+Any text editor works for this course. VS Code shows Git changes on its own, with no extension needed.
 
 ## Config levels
 <!-- bite: f8b0c820-caf8-4f6d-ba5d-31f2c9ab2935 -->
@@ -244,7 +266,27 @@ git remote remove origin           # Remove remote
 git remote set-url origin new-url  # Change remote URL
 ```
 
-## Step 1: the settings this course relies on
+## Step 1: install Git and tell it who you are
+<!-- bite: 9ce4c382-fb84-43b8-a10d-f3fce442017a -->
+
+Install Git the way [Installing Git](#installing-git) shows for your system, then check it:
+
+```bash
+git --version
+```
+
+This should print a line beginning `git version`, such as `git version 2.47.1`. If it says `command not found`, the install didn't finish: close the terminal, open a new one and try again.
+
+Every commit records who made it, so Git won't commit until it knows your name and email:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+**Done when:** `git --version` shows 2.35 or newer, and `git config user.name` prints your name.
+
+## Step 2: the settings this course relies on
 <!-- bite: 2449e7e2-e674-4980-86c6-97bd21e424a0 -->
 
 ```bash
@@ -257,9 +299,23 @@ git config --global alias.st status
 
 `zdiff3` shows the original lines inside a conflict, which you'll want when you meet your first conflict in lesson 05; it needs Git 2.35 or newer, so use `diff3` on an older one. For the editor, put whichever you're happy in: `"nano"`, `"vim"`, or `"code --wait"` for VS Code.
 
-**Done when:** `git config --global --get merge.conflictstyle` prints `zdiff3`, and `git lg` prints your one commit.
+**Done when:** `git config --global --get merge.conflictstyle` prints `zdiff3`, and `git config --global --get alias.lg` prints the log line.
 
-## Step 2: see where a setting lives, then override it
+## Step 3: make the project's repository
+<!-- bite: 6d81c3a2-5e94-4b7f-9c0a-3f2b8e1d7a56 -->
+
+```bash
+mkdir -p ~/git-practice/mama-put-menu
+cd ~/git-practice/mama-put-menu
+git init
+git status
+```
+
+`git init` should print `Initialized empty Git repository in …/mama-put-menu/.git/`. `git status` should say `On branch main` and `No commits yet`: the branch is `main` because of the setting from Step 2.
+
+**Done when:** `git status` in `~/git-practice/mama-put-menu` says `No commits yet`.
+
+## Step 4: see where a setting lives, then override it
 <!-- bite: 2227627e-9a50-40a6-a2d8-193c71bcf9a0 -->
 
 ```bash
@@ -275,38 +331,16 @@ The setting without `--global` goes into this repository's `.git/config` and win
 
 **Done when:** you've seen the local value win, and then removed it.
 
-## Step 3: a README and a .gitignore
-<!-- bite: b23e3607-f67d-4c3f-92dc-96d67fee378d -->
-
-```bash
-printf '# Mama Put menu\n\nThe menu and prices for Mama Put, kept in Git.\n' > README.md
-printf '*.tmp\n.DS_Store\n' > .gitignore
-touch notes.tmp
-git status
-```
-
-`git status` should list `README.md` and `.gitignore` as untracked, and say nothing about `notes.tmp`: the `.gitignore` hides it.
-
-```bash
-git add README.md .gitignore
-git commit -m "Add README and .gitignore"
-```
-
-**Done when:** `git status` says `nothing to commit, working tree clean`, even though `notes.tmp` is still in the folder.
-
 ## Your repo so far
 <!-- bite: e833262f-0c78-438b-b44e-1177793e6e29 -->
 
 ```text
-mama-put-menu/
-├── .git/
-├── .gitignore     NEW: hides *.tmp and .DS_Store
-├── menu.md
-├── notes.tmp      ignored
-└── README.md      NEW
+~/git-practice/
+└── mama-put-menu/
+    └── .git/          NEW: an empty repository
 ```
 
-Two commits on `main`. Your `~/.gitconfig` has the default branch, editor, `zdiff3` and the `lg` and `st` aliases.
+No commits yet. Your `~/.gitconfig` has your name and email, the default branch, editor, `zdiff3` and the `lg` and `st` aliases.
 
 ---
 
@@ -370,17 +404,31 @@ Try each one before you open the answer.
 
    </details>
 
+6. <!-- q: mcq id="c4e19a73" -->
+   On a new laptop, `git --version` prints `git version 2.34.1`. Which setting from this lesson's Step 2 should you change?
+
+   - [ ] `init.defaultBranch main`, because 2.34 has no default branch setting
+   - [x] `merge.conflictstyle zdiff3`, to `diff3`
+   - [ ] `alias.lg`, because aliases need 2.35
+   - [ ] None of them; every setting works on 2.34
+
+   <details><summary>Answer</summary>
+
+   `merge.conflictstyle`. `zdiff3` arrived in Git 2.35, so on 2.34 use `diff3`, which shows the same base lines a little less tidily. Or install a newer Git.
+
+   </details>
+
 ## Before moving on
 <!-- bite: b7e66fb4-b34b-4d5b-84de-d10eeff83518 -->
 
-Settings live at three levels, and the closest one wins: the repository's `.git/config` beats your `~/.gitconfig`, which beats the system file. `--show-origin` tells you which file a value came from.
+Git is installed once and set up once. Settings live at three levels, and the closest one wins: the repository's `.git/config` beats your `~/.gitconfig`, which beats the system file. `--show-origin` tells you which file a value came from.
 
-**Next:** [[git/03-the-three-trees|The Three Trees]]. You've run `git add` and `git commit` twice without looking at what happens between them. Next: the three places a file lives, and how to commit only part of what you changed.
+**Next:** [[git/02-how-git-works|How Git Actually Works]]. `mama-put-menu` is an empty repository. Next you make its first commit and look inside `.git` to see exactly what Git stored.
 
 ## Related
 <!-- bite: 576888d4-3a3c-4ae1-89b3-cc809df75257 -->
 
-- [[git/03-the-three-trees|The Three Trees]] — the next step once a repo exists
+- [[git/02-how-git-works|How Git Actually Works]] — what Git stores once the repository exists
 - [[git/17-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
 - [[devops/01-linux/10-environment-variables|Environment Variables]] — how the shell finds your editor and credentials
 - [[git/index|Git course map]]
@@ -390,4 +438,4 @@ Settings live at three levels, and the closest one wins: the repository's `.git/
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** The three config levels, the `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. **Position:** Lesson 2 of 17, step 2 of the practice repository.
+**Level:** Beginner. **Covers:** Installing Git on Windows, macOS and Linux, the three config levels, the `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. **Position:** Lesson 1 of 17, step 1 of the practice repository (`mama-put-menu`).

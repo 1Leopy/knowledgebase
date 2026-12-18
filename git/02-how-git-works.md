@@ -9,20 +9,21 @@ id: de75a8c6-3d63-41e7-8a95-97497bcc3e5f
 ## Before you start
 <!-- bite: 088fcec5-36a1-47d3-a39b-eabf27909d76 -->
 
-Nothing from this course yet. You need a terminal you can type commands into: Terminal on macOS or Linux, or Git Bash on Windows.
+You need [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] done: Git 2.35 or newer knows your name and email, and `~/git-practice/mama-put-menu` is an empty repository.
 
 After this lesson you will be able to:
 
-- make a repository and your first commit;
+- make your first commit;
 - walk from a commit to its tree to the file inside it, using only hashes;
-- find those three objects in the `.git` folder.
+- find those three objects in the `.git` folder;
+- keep files out of a repository with `.gitignore`.
 
-## What Git is
+## What Git stores
 <!-- bite: 3be83a81-ca64-4d70-8378-178446186eb8 -->
 
 When you save work in other tools, the old version is usually gone. What if every save kept the whole folder exactly as it was at that moment, who changed it and why? That saved folder-at-a-moment is a commit here, and Git stores each file inside it once, under a name made from its contents.
 
-This lesson looks under the hood at those stored pieces — commits, trees and blobs — and at the small files that point at them. Once that picture is clear, branching, merging and undoing stop looking like magic.
+The stored pieces are commits, trees and blobs, plus the small files that point at them. Once that picture is clear, branching, merging and undoing stop looking like magic.
 
 ## Think of it like this
 <!-- bite: a6f54eee-f4e0-4745-869e-c44de1d332bf -->
@@ -34,9 +35,7 @@ Think of a dated photo album of one folder on a shelf. Every save takes a fresh 
 ## Where we stopped
 <!-- bite: 8ec7cb7d-48f5-4658-b749-7b8615858ecd -->
 
-This is the first lesson, so there's no project yet. You make it now: **`mama-put-menu`**, a folder holding the menu and price list of Mama Put, a small food stall. It's plain text on purpose, so you're learning Git and not a programming language at the same time.
-
-Every lesson after this one does something real to this repository. By lesson 17 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
+`mama-put-menu` is an empty repository: Git is set up, the `.git` folder exists, and nothing is saved yet. This lesson makes its first commits and looks at what they put in `.git`.
 
 ## Terms used in Git objects and refs
 <!-- bite: a676b382-78ae-4f81-9dd9-0c17ede48ca0 -->
@@ -181,33 +180,11 @@ cat .git/refs/heads/feature   # a1b2c3d4... (same SHA, new ref)
     └── tags/         # Tags
 ```
 
-## Step 1: check Git is installed and tell it who you are
-<!-- bite: 9ce4c382-fb84-43b8-a10d-f3fce442017a -->
-
-```bash
-git --version
-```
-
-This should print a line beginning `git version`. You need 2.28 or newer. If it says `command not found`, install Git: `sudo dnf install git` on Fedora, `sudo apt install git` on Ubuntu, `xcode-select --install` on macOS, or Git for Windows from git-scm.com.
-
-Every commit records who made it, so Git won't commit until it knows your name and email:
-
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
-```
-
-[[git/02-configuration-and-setup|Configuration and Setup]] explains these settings and the rest.
-
-**Done when:** `git config user.name` prints your name.
-
-## Step 2: make the repository and the first commit
+## Step 1: the first commit
 <!-- bite: 1c7111e8-c248-4ae2-8527-cc4a2847ce0d -->
 
 ```bash
-mkdir -p ~/git-practice/mama-put-menu
 cd ~/git-practice/mama-put-menu
-git init -b main
 printf '# Mama Put menu\n\n- Jollof rice\n- Fried rice\n- Plantain\n' > menu.md
 git add menu.md
 git commit -m "Add the menu"
@@ -217,7 +194,7 @@ You should see `[main (root-commit) 3f9a2c1] Add the menu` and `1 file changed, 
 
 **Done when:** `git log --oneline` shows one commit.
 
-## Step 3: walk from the commit to the file
+## Step 2: walk from the commit to the file
 <!-- bite: 3df32784-78b6-418c-966b-48671953ba70 -->
 
 Ask Git what each object is and what's inside it. The quotes stop zsh treating `^` and `{}` as special characters.
@@ -233,7 +210,7 @@ Now do it with hashes only. Copy the tree hash from the second command and run `
 
 **Done when:** you've printed the menu using only hashes you copied.
 
-## Step 4: find the objects on disk
+## Step 3: find the objects on disk
 <!-- bite: 4476dd9f-17bb-4ce6-bc32-ea6f5ad8a4c4 -->
 
 ```bash
@@ -244,7 +221,29 @@ cat .git/refs/heads/main
 
 The first command should list three files: the commit, the tree and the blob. Each sits in a folder named after the first two characters of its hash, and the file name is the rest. `.git/HEAD` should say `ref: refs/heads/main`, and `.git/refs/heads/main` should hold the commit's full hash.
 
-**Done when:** you can match each of the three files to the commit, tree and blob hashes from Step 3.
+**Done when:** you can match each of the three files to the commit, tree and blob hashes from Step 2.
+
+## Step 4: a second commit, with a README and a .gitignore
+<!-- bite: b23e3607-f67d-4c3f-92dc-96d67fee378d -->
+
+```bash
+printf '# Mama Put menu\n\nThe menu and prices for Mama Put, kept in Git.\n' > README.md
+printf '*.tmp\n.DS_Store\n' > .gitignore
+touch notes.tmp
+git status
+```
+
+`git status` should list `README.md` and `.gitignore` as untracked, and say nothing about `notes.tmp`: the `.gitignore` hides it.
+
+```bash
+git add README.md .gitignore
+git commit -m "Add README and .gitignore"
+git cat-file -p HEAD
+```
+
+This time the commit has a `parent` line holding the hash of "Add the menu". That line is the link that turns separate snapshots into a history.
+
+**Done when:** `git status` says `nothing to commit, working tree clean`, even though `notes.tmp` is still in the folder, and `git lg` shows two commits.
 
 ## Your repo so far
 <!-- bite: c2539a32-e54c-4aec-8d44-239db31ff800 -->
@@ -253,10 +252,13 @@ The first command should list three files: the commit, the tree and the blob. Ea
 ~/git-practice/
 └── mama-put-menu/
     ├── .git/
-    └── menu.md        NEW
+    ├── .gitignore     NEW: hides *.tmp and .DS_Store
+    ├── menu.md        NEW
+    ├── notes.tmp      ignored
+    └── README.md      NEW
 ```
 
-One commit on `main`: "Add the menu".
+Two commits on `main`: "Add the menu", then "Add README and .gitignore".
 
 ---
 
@@ -330,11 +332,12 @@ Try each one before you open the answer.
 
 A commit is a snapshot: it points to a tree, the tree lists the files and points to their blobs, and a branch is a file holding a commit's hash. You've now seen each of those with your own eyes in `mama-put-menu`.
 
-**Next:** [[git/02-configuration-and-setup|Configuration and Setup]]. So far Git knows only your name and email. Next you set up the rest: the default branch name, your editor, a clearer way to show conflicts, and the aliases every later lesson uses.
+**Next:** [[git/03-the-three-trees|The Three Trees]]. You've run `git add` and `git commit` twice without looking at what happens between them. Next: the three places a file lives, and how to commit only part of what you changed.
 
 ## Related
 <!-- bite: d028184a-1e4a-4844-afe8-1839643e13ff -->
 
+- [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — where the name and email inside every commit come from
 - [[git/03-the-three-trees|The Three Trees]] — the model layered on top of the object store
 - [[git/06-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
 - [[git/10-undoing-things|Undoing Things]] — the reflog is just a log of ref movements
@@ -345,4 +348,4 @@ A commit is a snapshot: it points to a tree, the tree lists the files and points
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, and what is actually inside `.git/`. Every later note is easier once this one lands. **Position:** Lesson 1 of 17, step 1 of the practice repository (`mama-put-menu`).
+**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, what is actually inside `.git/`, and keeping files out with `.gitignore`. Every later note is easier once this one lands. **Position:** Lesson 2 of 17, step 2 of the practice repository (`mama-put-menu`).

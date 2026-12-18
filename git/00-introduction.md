@@ -11,7 +11,7 @@ id: c1a3545c-8820-43ad-b78e-7e1a904e7f23
 
 Nothing from this subject is assumed. You need a small project of your own to practise on as the lessons go, and the lessons use a plain text menu project so you are learning Git and not a programming language at the same time. [[programming-fundamentals/index|Programming Fundamentals]] is a useful companion if the project you practise on is code you wrote yourself.
 
-As a hand-off only: the first lesson looks at how Git works, and the setup lesson after it is where working setup is taught.
+The first lesson installs Git and sets it up, so you need nothing installed yet.
 
 - say what Git is for, in your own words;
 - name the groups of the route in order;
@@ -37,9 +37,9 @@ Think of a dated photo album of one folder on a shelf. Every time you save work,
 ## What you'll learn in this subject
 <!-- bite: 027743c3-5002-4a2e-a8d5-be22fdbd00ba -->
 
-Read in order. The reading order is unchanged, including its known quirk: how Git works comes first, and setup follows it. The route falls into these groups:
+Read in order: installing and setting up Git comes first, because there is nothing to look inside until Git is installed and a repository exists. How Git works comes next, on the empty repository you made. The route falls into these groups:
 
-- **The Basics**: **How Git Actually Works**, **Configuration and Setup**, **The Three Trees** and **Branching**.
+- **The Basics**: **Installing and Setting Up Git**, **How Git Actually Works**, **The Three Trees** and **Branching**.
 - **Combining Work**: **Merging**, **Rebasing**, **Merge vs Rebase** and **Remotes and Collaboration**.
 - **Looking Back and Fixing Mistakes**: **Investigating History**, **Undoing Things** and **Tags and Versioning**.
 - **Working with a Team**: **Conventions and Hygiene**, **Branching Strategies**, **GitHub as a Platform, and Git in CI** and **The GitHub CLI**.
@@ -78,24 +78,24 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: lesson 01, How Git Actually Works, comes first and shows what Git stores when you save. Lesson 02, Configuration and Setup, follows it and teaches getting Git working.
+   Model answer: lesson 01, Installing and Setting Up Git, comes first: it installs Git, tells it who you are and makes the empty project repository. Lesson 02, How Git Actually Works, follows it and shows what Git stores when you save.
 
    </details>
 
 ## Before moving on
 <!-- bite: 9455580e-7781-47bc-8850-c12737f6457b -->
 
-**Done when** you can summarise Git in your own words: snapshots and history, the groups of the route in order, and why the first two lessons stay in their present order.
+**Done when** you can summarise Git in your own words: snapshots and history, the groups of the route in order, and why setting up Git comes before looking inside it.
 
-**Next:** [[git/01-how-git-works|How Git Actually Works]] is the first lesson: what Git stores when you save.
+**Next:** [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] is the first lesson: getting Git onto your computer and ready to use.
 
 ## Related
 <!-- bite: 98209db3-78fb-4316-ae69-39588e9a606f -->
 
 - [[git/index|Git & Version Control]] — the subject index, with the full reading order.
-- [[git/01-how-git-works|How Git Actually Works]] — the first lesson after this introduction.
+- [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — the first lesson after this introduction.
 
 ## About this lesson
 <!-- bite: b9ff09b3-5ab6-4140-aeef-975cb90b5823 -->
 
-**Level:** beginner. **Covers:** what Git is for, the route groups, and the unchanged order of the first two lessons. **Sources:** the [[git/index|subject index]] for the definition, route and practice project, and [[git/01-how-git-works|How Git Actually Works]] for the opening lesson it hands you to.
+**Level:** beginner. **Covers:** what Git is for, the route groups, and the order of the first two lessons. **Sources:** the [[git/index|subject index]] for the definition, route and practice project, and [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] for the opening lesson it hands you to.

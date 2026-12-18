@@ -504,7 +504,7 @@ Almost nothing in Git is lost straight away: a commit with no branch still exist
 
 - [[git/git-troubleshooting|Troubleshooting]] — the symptom-first version of this note
 - [[git/03-the-three-trees|The Three Trees]] — `reset --soft/--mixed/--hard` maps exactly onto them
-- [[git/01-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs
+- [[git/02-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs
 - [[git/index|Git course map]]
 
 ## About this lesson

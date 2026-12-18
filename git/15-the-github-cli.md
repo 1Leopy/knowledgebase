@@ -74,7 +74,7 @@ One thing worth doing immediately:
 gh auth setup-git      # make gh git's credential helper
 ```
 
-That's what stops HTTPS pushes asking for a password. `gh` holds the token and hands it to `git` on demand — no personal access token pasted into a config file where it can leak. See [[git/02-configuration-and-setup|Configuration and Setup]] for the `credential.helper` setting this replaces.
+That's what stops HTTPS pushes asking for a password. `gh` holds the token and hands it to `git` on demand — no personal access token pasted into a config file where it can leak. See [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] for the `credential.helper` setting this replaces.
 
 ## Repositories
 <!-- bite: dfe78149-17d1-4ac0-93f7-f7c807c6a896 -->
