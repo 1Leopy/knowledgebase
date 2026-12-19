@@ -2,7 +2,7 @@
 id: 350327ef-e32d-4446-9980-820c4207b70f
 ---
 
-# Investigating History
+# Investigating History 1: Log, Diff and Blame
 
 **Investigating history is using Git's saved record to find out what changed, when, who changed it and why.**
 
@@ -15,7 +15,7 @@ After this lesson you will be able to:
 
 - add a checking script to the project;
 - find who changed a line, when and why;
-- find the commit that broke something with `git bisect`, by hand and automatically.
+- search the history by path, by word and by author.
 
 ## What investigating history is
 <!-- bite: bcfbf930-7ceb-4b6b-95c6-da44f322f846 -->
@@ -27,7 +27,7 @@ With commits from you and Ada in one history, memory stops being enough: who add
 
 Think of checking your bank statement line by line to see where the money went. Each entry has a date, an amount and a name attached, and puzzling entries can be chased back to the transaction that caused them.
 
-**Where the analogy stops working.** A statement only lists; Git can also show the exact lines a commit changed, name who last touched each line now, and halve a hundred commits to find the first bad one.
+**Where the analogy stops working.** A statement only lists; Git can also show the exact lines a commit changed, and name who last touched each line now.
 
 ## Where we stopped
 <!-- bite: 604053f2-1d76-43c3-9152-245ce499856f -->
@@ -40,8 +40,6 @@ The menu has commits from you and Ada, two merge commits, and a shared copy in `
 1. **Commit range**: Two commits joined by dots, such as `main..feature`. It means the commits reachable from the second that are not reachable from the first.
 2. **Pickaxe**: The `git log -S` search, named for digging. It lists the commits whose changes added or removed one exact string.
 3. **Blame**: The report from `git blame` naming, for each line of a file, the commit that last changed it, with its author and date.
-4. **Bisect**: Searching history by halving. You mark commits good or bad, and Git checks out the midpoint each time until one commit is left.
-5. **First bad commit**: The oldest commit where the bug is present, the one `git bisect` ends by naming. Everything before it is good.
 
 ## git log
 <!-- bite: 44bcd223-4403-4d93-bcc1-ea43797c280d -->
@@ -70,10 +68,10 @@ git log --no-merges            # Exclude merge commits
 git log --merges               # Show only merge commits
 ```
 
-## git log: custom format specifiers:
+## git log: custom format specifiers
 <!-- bite: c9d9c166-1065-4b74-bc5d-389ba34ef0f9 -->
 
-**Custom format specifiers:**
+`git log --format` takes a pattern built from these custom format specifiers:
 
 ```text
 %H  — commit hash (full)
@@ -163,57 +161,12 @@ git shortlog -sn --no-merges   # Exclude merge commits
 git shortlog -sn main..feature # Commits in feature not in main
 ```
 
+## Seeing blame name the merge commit
+<!-- bite: af6858a3-5ace-4043-9d15-b67f409ec6b4 -->
 
----
+Step 2's jollof line, traced back to the commit that wrote it:
 
-## Git bisect — finding bugs with binary search
-<!-- bite: 5cf07e87-2c1e-4d29-9c05-5a80fffa4163 -->
-
-`git bisect` performs a binary search through commit history to find the commit that introduced a bug. Instead of manually checking commits, you tell Git "good" or "bad" and it narrows down to the culprit in O(log n) steps.
-
-## Git bisect — finding bugs with binary search: git checks out the midpoint
-<!-- bite: 95eec6f5-a393-42ce-a7b5-15b8a69346f0 -->
-
-```bash
-git bisect start                       # Start bisect session
-git bisect bad                         # Current commit has the bug
-git bisect good v1.0.0                 # v1.0.0 was working
-# Git checks out the midpoint commit
-
-# Test the code, then:
-git bisect good                        # This commit is fine
-git bisect bad                         # This commit has the bug
-# Repeat until Git identifies the first bad commit
-
-git bisect reset                       # End session, return to original HEAD
-
-# Full example:
-git bisect start
-git bisect bad HEAD                    # Current HEAD is broken
-git bisect good HEAD~50                # 50 commits ago it was working
-# Git will need ~6 steps (log2(50)) to find the bad commit
-```
-
-## Automated bisect
-<!-- bite: 3267c867-b4cc-4ed4-bdd6-05a57f8e5043 -->
-
-```bash
-# If you have a test script that exits 0 (pass) or non-zero (fail):
-git bisect start
-git bisect bad HEAD
-git bisect good v1.0.0
-git bisect run ./test.sh               # Automatically bisects using the script
-
-# The script receives each commit as the working directory
-# and should exit 0 if good, 1 if bad, 125 if the commit can't be tested
-```
-
-## Seeing bisect halve the commits
-<!-- bite: 2a489f7f-7449-4d4b-9c26-ea7d29283dd9 -->
-
-The search from Step 4, range by range:
-
-![A chain of shrinking ranges starting from 30 commits with day 1 good as opening-day, day 19 the first bad commit and day 30 bad at HEAD, halving through about 15, then 7, then 3 commits until the Update zobo price commit is named first bad.](images/git-bisect.svg)
+![Two commits that changed the jollof line, Raise jollof rice to 1800 on price-rise and Jollof rice 1600 on main, both feeding the merge commit where you typed 1700 while resolving the conflict, and git blame on prices.csv naming that merge commit for the jollof line, not either of the two price commits, and the next commit, Add suya, which git log -S suya finds.](images/git-blame-merge.svg)
 
 ## Step 1: a script that checks the prices
 <!-- bite: 4aa476e9-07a6-4b66-8da4-fcf1f7f69aac -->
@@ -241,7 +194,7 @@ git add check-prices.sh && git commit -m "Add a script that checks prices"
 git push
 ```
 
-**Done when:** it prints `all prices ok`, and the commit is pushed. Lessons 14 and 17 run this same script for you.
+**Done when:** it prints `all prices ok`, and the commit is pushed. Lessons 15 and 19 run this same script for you.
 
 ## Step 2: question your own history
 <!-- bite: 2d2c7cbf-b677-4aa2-8206-8f9d8182dc6e -->
@@ -257,48 +210,6 @@ Look at the jollof line in `git blame`. It should name the merge commit from les
 
 **Done when:** you can answer: who added suya and on what day, and which commit set jollof rice to 1700.
 
-## Step 3: get the bisect repo
-<!-- bite: 9ef6d7b8-1477-43e2-b8ec-b01dba04e8c9 -->
-
-```bash
-cd ~/git-practice
-curl -O https://raw.githubusercontent.com/kingsleydaprime/knowledgebase/main/git/data/make-bisect.sh
-bash make-bisect.sh
-cd bisect-practice
-./check-prices.sh
-git log --oneline | wc -l
-```
-
-The check should fail with `bad price for zobo: '6OO'`: the letter O twice, which looks like 600 but isn't a number. There are 30 commits. The first one is tagged `opening-day`, and it passed.
-
-**Done when:** you've seen the failure and know there are 30 commits to search.
-
-## Step 4: bisect by hand
-<!-- bite: 56a0bef1-5a18-49b0-befe-b0f1f2a026a4 -->
-
-```bash
-git bisect start
-git bisect bad                  # the current commit is broken
-git bisect good opening-day     # this one was fine
-```
-
-Git checks out a commit halfway between. Run `./check-prices.sh`, then type `git bisect good` or `git bisect bad` depending on the result. Repeat. With 30 commits it takes about 5 rounds, because each answer halves what's left.
-
-**Done when:** Git prints `<hash> is the first bad commit` and the message is "Update zobo price". Then `git bisect reset` to go back to `main`.
-
-## Step 5: let bisect run the test
-<!-- bite: eaaedb80-ec25-4d3d-b4a0-e04c1c480961 -->
-
-```bash
-git bisect start HEAD opening-day
-git bisect run ./check-prices.sh
-git bisect reset
-```
-
-`bisect run` uses the script's exit code: 0 means good, anything from 1 to 127 except 125 means bad. That's why `check-prices.sh` ends with `exit "$status"`.
-
-**Done when:** it names the same commit as Step 4 without you typing good or bad once.
-
 ## Your repo so far
 <!-- bite: a05d445d-5e27-4248-a8ea-4e13dfb49416 -->
 
@@ -310,7 +221,7 @@ mama-put-menu/
 └── README.md
 ```
 
-Pushed to `remote/`. Also in `~/git-practice`: `bisect-practice/`, which you can delete.
+Pushed to `remote/`.
 
 ---
 
@@ -319,16 +230,7 @@ Pushed to `remote/`. Also in `~/git-practice`: `bisect-practice/`, which you can
 
 Try each one before you open the answer.
 
-1. <!-- q: exact id="ac31e650" answer="7" -->
-   You start `git bisect` with the current commit bad and a commit 100 commits back good. About how many good/bad tests does Git need, at most, to find the first bad commit?
-
-   <details><summary>Answer</summary>
-
-   About 7, because 2⁷ = 128 is the first power of 2 at or above 100. Each test halves the range that's left, so it takes log₂(100) ≈ 6.6 steps, rounded up.
-
-   </details>
-
-2. <!-- q: mcq id="2df0d4b9" -->
+1. <!-- q: mcq id="2df0d4b9" -->
    What does `git log main..feature` list?
 
    - [x] Commits on `feature` that aren't on `main`
@@ -342,7 +244,7 @@ Try each one before you open the answer.
 
    </details>
 
-3. <!-- q: exact id="8794e3bc" answer="git log -S" accept="git log -S calculateDiscount" -->
+2. <!-- q: exact id="8794e3bc" answer="git log -S" accept="git log -S calculateDiscount" -->
    A function called `calculateDiscount` vanished from the code and you want the commit that removed it. Which `git log` option searches for commits that added or removed a given string? Give the command and the option.
 
    <details><summary>Answer</summary>
@@ -351,7 +253,7 @@ Try each one before you open the answer.
 
    </details>
 
-4. <!-- q: mcq id="4a75146a" -->
+3. <!-- q: mcq id="4a75146a" -->
    You want to see who last changed lines 40 to 55 of `server.js`. Which command?
 
    - [ ] `git log -5 server.js`
@@ -365,7 +267,7 @@ Try each one before you open the answer.
 
    </details>
 
-5. <!-- q: mcq id="6fd5e007" -->
+4. <!-- q: mcq id="6fd5e007" -->
    `HEAD` is a merge commit. Which reference names its second parent, the tip of the branch that was merged in?
 
    - [ ] `HEAD~2`
@@ -379,26 +281,18 @@ Try each one before you open the answer.
 
    </details>
 
-6. <!-- q: open id="161f6546" -->
-   You have a script `test.sh` that exits 0 when the bug is absent and 1 when it is present. How does `git bisect run` save you work?
-
-   <details><summary>Answer</summary>
-
-   After `git bisect start`, `git bisect bad` and `git bisect good <commit>`, run `git bisect run ./test.sh`. Git checks out each midpoint, runs the script, and reads its exit code as good (0) or bad (1–127, except 125, which means "can't test this one, skip it"). It repeats until it names the first bad commit, with no manual testing. Finish with `git bisect reset`.
-
-   </details>
-
 ## Before moving on
-<!-- bite: 4f31c3f6-4a03-4d45-9a05-6700cf0e9093 -->
+<!-- bite: 213a9541-b8d7-46a7-9bd9-8ddc2e03280c -->
 
-History answers questions: `log` with `-S` or a path finds when, `blame` finds who last touched a line, and `bisect` halves the search until one commit is left. A script that exits 0 or 1 lets bisect do it alone.
+History answers questions: `log` with a path, `-S` or `--author` finds when and who, `show` and `diff` show what, and `blame` names the commit that last touched each line.
 
-**Next:** [[git/11-undoing-things|Undoing Things]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
+**Next:** [[git/10-investigating-history-2|Investigating History 2]]. These commands answer questions you already know how to ask. But when the price check fails today and passed a month ago, with thirty commits in between, you don't know which commit to ask about. Next you let Git halve the search for you.
 
 ## Related
 <!-- bite: a06523a0-fcc1-45ad-bc79-fd461814e793 -->
 
 - [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — good messages are what make `log` searchable at all
+- [[git/10-investigating-history-2|Investigating History 2]] — finding the commit that broke something, with `git bisect`
 - [[git/git-troubleshooting|Troubleshooting]] — when investigation turns into recovery
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — `grep` and pipes, which most of these commands feed into
 - [[git/index|Git course map]]
@@ -408,4 +302,4 @@ History answers questions: `log` with `-S` or a path finds when, `blame` finds w
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, `diff`, `blame`, `shortlog`, and `bisect` for finding the commit that broke something by binary search. **Position:** Lesson 10 of 19, step 9 of the practice repository. Scenario script: `git/data/make-bisect.sh`.
+**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, naming a commit, `diff`, `blame` and `shortlog`. Part 1 of 2 on investigating history. **Position:** Lesson 10 of 19, step 9 of the practice repository.

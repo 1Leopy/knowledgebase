@@ -1,108 +1,48 @@
 ---
-id: 9867fd3d-5a0a-4c6f-9979-86f4f988489b
+id: 6a1948e4-6d9a-415a-b8aa-8b3a6e9d2ae7
 ---
 
-# Tags and Versioning
+# Tags and Versioning 2: Semantic Versions and Changelogs
 
-**A tag is a permanent name you stick on one commit, such as v1.2.0, to mark a release.**
+**Semantic versioning numbers each release with three numbers, major, minor and patch, so the number that goes up tells users what kind of change is inside.**
 
 ## Before you start
-<!-- bite: b6f26052-f4db-4f1c-a8b2-c9d543cfc17e -->
+<!-- bite: 212fa2e7-cc2b-4ea4-b816-a9d44d7e94a4 -->
 
-You need [[git/11-undoing-things|Undoing Things]] done, and `mama-put-menu` pushed to its remote from [[git/09-remotes-and-collaboration|Remotes and Collaboration]].
+You need [[git/12-tags-and-versioning-1|Tags and Versioning 1]] done: `v0.1.0` tagged on the first menu, and "Add ofada rice" committed after it.
 
 After this lesson you will be able to:
 
-- make an annotated tag and tell it apart from a lightweight one;
-- read `git describe`;
-- push tags, and write a changelog between two of them.
+- choose the next version number from the kind of change;
+- tag a release and push its tags;
+- write a changelog between two tags.
 
-## What a tag is
-<!-- bite: 454df51d-d502-4f24-a446-43d4fabe18ec -->
+## What semantic versioning is
+<!-- bite: d3d1ab34-d474-4d62-827a-c26901ab4895 -->
 
-A history with no marks is hard to release from: which commit was the menu Mama Put actually served last month? A tag sticks a permanent name on one commit for exactly that moment. Versioning is the system for choosing those numbers, so a jump from 1.1.0 to 2.0.0 tells users a breaking change is inside before they upgrade.
+Part 1 put the name `v0.1.0` on a commit. But why 0.1.0, and what should the next release be called?
+
+Versioning is the system for choosing those numbers, so a jump from 1.1.0 to 2.0.0 tells users a breaking change is inside before they upgrade. This lesson reads the three numbers, tags a release with them, and writes the changelog that says what is inside.
 
 ## Think of it like this
-<!-- bite: d6e265a3-b927-4443-aeb5-5948db3ba1ed -->
+<!-- bite: 08847b87-ef4e-4f66-b419-6c1d6f1a862b -->
 
-When your phone says an app updated from 4.1 to 5.0, that version number came from a system like this: a name stuck on one release, with the size of the change readable from the number itself.
+Think of the notice Mama Put pins up when the menu changes. "Price of plantain corrected" you can ignore. "New dish: ofada rice" you can ignore too, and order it if you like. But "No more jollof" means your usual order no longer works. SemVer puts that notice into the number: patch for a correction, minor for something added, major when something people relied on is gone.
 
-**Where the analogy stops working.** An app-store version is just a label in a shop listing; a Git tag is stored in the repository, and an annotated tag also records who tagged it, when and why.
+**Where the analogy stops working.** A notice can say anything; three numbers can only say what kind of change happened, not what changed. That is what the changelog is for.
 
 ## Where we stopped
-<!-- bite: 644263be-caf2-48a5-8074-2beb9d35e588 -->
+<!-- bite: 92dc3f55-854e-40e9-b378-77b62f60465f -->
 
-`mama-put-menu` has the full menu, a price checker and a shared copy. Nothing in its history is marked as a release.
+`mama-put-menu` has an annotated tag `v0.1.0` on the first menu, and one commit after it, "Add ofada rice". No tag has been pushed yet.
 
-## Terms used in tags and versioning
-<!-- bite: e987fd7c-d7d4-4ee1-8d70-dd4aa8cbef97 -->
+## Terms used in versioning
+<!-- bite: 1bbc2de1-88a7-4726-9236-036a55fca77f -->
 
-1. **Lightweight tag**: Just a named pointer to a commit, like a branch that does not move. It carries no message, date or tagger.
-2. **Annotated tag**: A full Git object of its own, with tagger name, email, date and message, and optionally a signature. Use annotated tags for releases.
-3. **Semantic versioning**: Semantic versioning is also known as **SemVer**. It is a numbering contract in three numbers, major, minor and patch, promising what kind of change a release contains.
-4. **Major, minor and patch**: The three SemVer numbers. Major means a breaking change, minor means a backwards-compatible feature, and patch means a backwards-compatible fix.
-5. **Pre-release**: A version before the release itself, such as 2.0.0-alpha.1 or 2.0.0-rc.1. It always counts lower than the release with the same numbers.
-6. **Changelog**: A file listing what changed in each release, newest first. It is written from the commits between two tags.
-
-## Lightweight vs annotated tags
-<!-- bite: e963fdbd-d13b-4bc0-8274-efc7755d1776 -->
-
-**Lightweight tag** — just a named pointer to a commit. Like a branch that doesn't move. No metadata.
-
-**Annotated tag** — a full Git object with tagger name, email, date, message, and optionally a GPG signature. Use for releases.
-
-## Making and listing tags
-<!-- bite: 1ca4b055-8ea7-4d49-991d-882958c7738c -->
-
-These commands make each kind of tag, then list and inspect the tags you have.
-
-```bash
-# Lightweight
-git tag v1.0.0                         # Tag current commit
-git tag v1.0.0 a1b2c3d                 # Tag a specific commit
-
-# Annotated (use for releases)
-git tag -a v1.0.0 -m "Release 1.0.0"  # Annotated tag
-git tag -a v1.0.0 a1b2c3d -m "Release 1.0.0"  # Specific commit
-
-# Signed (requires GPG setup — see lesson 19, Hooks and Signing)
-git tag -s v1.0.0 -m "Release 1.0.0"
-
-# Listing tags
-git tag                                # List all tags
-git tag -l "v1.*"                      # List matching pattern
-git tag -n                             # List with tag messages
-
-# Inspecting
-git show v1.0.0                        # Show tag and tagged commit
-```
-
-## Pushing, deleting and checking out tags
-<!-- bite: 706fc4cc-4574-4b07-adb2-8e1d2144de96 -->
-
-A tag stays on your computer until you push it. These commands push tags, delete them, and open the code as it was at a tag.
-
-```bash
-# Pushing tags
-git push origin v1.0.0                 # Push specific tag
-git push origin --tags                 # Push all tags
-git push origin --follow-tags          # Push only annotated tags
-
-# Deleting tags
-git tag -d v1.0.0                      # Delete local tag
-git push origin --delete v1.0.0        # Delete remote tag
-
-# Checking out a tag (detached HEAD)
-git checkout v1.0.0
-git checkout -b hotfix/1.0.1 v1.0.0   # Create branch from tag
-```
-
-## Seeing annotated and lightweight tags
-<!-- bite: 28d88313-69c8-42ab-81c6-5dcf923ae46b -->
-
-Two kinds of name for the same commit:
-
-![A timeline where the annotated tag v0.1.0 is its own object pointing at the first menu commit, one later commit is described by git describe as v0.1.0 then 1 commit then its hash, and the annotated v0.2.0 tag marks that newer commit as the minor release.](images/git-tags.svg)
+1. **Semantic versioning**: Semantic versioning is also known as **SemVer**. It is a numbering contract in three numbers, major, minor and patch, promising what kind of change a release contains.
+2. **Major, minor and patch**: The three SemVer numbers. Major means a breaking change, minor means a backwards-compatible feature, and patch means a backwards-compatible fix.
+3. **Pre-release**: A version before the release itself, such as 2.0.0-alpha.1 or 2.0.0-rc.1. It always counts lower than the release with the same numbers.
+4. **Changelog**: A file listing what changed in each release, newest first. It is written from the commits between two tags.
 
 ## Semantic versioning with tags
 <!-- bite: 846a446f-f91d-447c-9f82-4b9f63b270b2 -->
@@ -118,10 +58,6 @@ Two kinds of name for the same commit:
 git tag -a v2.0.0-alpha.1 -m "Alpha 1"
 git tag -a v2.0.0-rc.1 -m "Release Candidate 1"
 ```
-
----
-
----
 
 ## The SemVer contract
 <!-- bite: 853e2bdd-69fc-4daf-bfb4-ef305e95810f -->
@@ -200,10 +136,10 @@ docs: update readme                → no version change
 chore: update deps                 → no version change
 ```
 
-**Tools:**
-
-## Automating versions from conventional commits: standard-version (standalone)
+## Automating versions from conventional commits: the tools
 <!-- bite: 7d745af9-d3ae-4253-bb43-8e09c66d6e23 -->
+
+Two tools do this for you: standard-version, which you run yourself, and semantic-release, which runs in CI.
 
 ```bash
 # standard-version (standalone)
@@ -216,10 +152,10 @@ npx standard-version --release-as minor   # force a specific bump type
 # Runs on CI, analyses commits, creates tags and GitHub releases automatically
 ```
 
-**`package.json` with standard-version:**
-
-## Automating versions from conventional commits: the file
+## Automating versions from conventional commits: a package.json set-up
 <!-- bite: 33c14f18-c97d-47c6-be61-03d836e98964 -->
+
+With standard-version, `package.json` gets one script for each kind of release:
 
 ```json
 {
@@ -275,43 +211,14 @@ gh release create v1.2.3 \
 gh release create v1.2.3 --generate-notes
 ```
 
-## Step 1: tag the first release
-<!-- bite: 5022f971-b279-4ca6-84a5-887c1333ed32 -->
+## Seeing a release by the SemVer rules
+<!-- bite: 2c97bae1-b852-46c1-9ea4-30718eceef34 -->
 
-```bash
-cd ~/git-practice/mama-put-menu
-git switch main
-git tag -a v0.1.0 -m "First menu: rice, drinks, soups"
-git show v0.1.0 | head -8
-```
+The menu's two releases, and what the next number would be for each kind of change:
 
-The output should start with `tag v0.1.0`, `Tagger: ...` and your message, then the commit. Compare a lightweight tag:
+![A timeline where v0.1.0 marks the first menu, the commit Add ofada rice follows, and v0.2.0 is a minor release because a dish was added, then Add a changelog after it so git describe prints v0.2.0-1, with a side box showing that from 0.2.0 a fix gives 0.2.1, an added dish gives 0.3.0 and removing a dish gives 1.0.0.](images/git-semver-release.svg)
 
-```bash
-git tag try-light
-git cat-file -t try-light     # commit: just a name for a commit
-git cat-file -t v0.1.0        # tag: an object of its own, with who, when and why
-git tag -d try-light
-```
-
-**Done when:** `git tag` lists only `v0.1.0`.
-
-## Step 2: one change later, describe it
-<!-- bite: 464972c8-271d-4fbe-9af9-f1891e5eb580 -->
-
-Add `- Ofada rice` to `menu.md` and `ofada rice,2000` to `prices.csv`, then:
-
-```bash
-./check-prices.sh
-git commit -am "Add ofada rice"
-git describe
-```
-
-`git describe` should print something like `v0.1.0-1-g4d5e6f7`: one commit since `v0.1.0`, at commit `4d5e6f7`. Build tools use this as a version number between releases.
-
-**Done when:** you can read each part of your `describe` output.
-
-## Step 3: release 0.2.0 and push the tags
+## Step 1: release 0.2.0 and push the tags
 <!-- bite: 35489ef2-be91-4bd6-b621-3fa4c894b5d0 -->
 
 Adding a dish adds something without breaking what was there, so by [the SemVer contract](#the-semver-contract) it's a minor release. (What would be a major one? Removing a dish someone orders every day.)
@@ -327,7 +234,7 @@ Tags aren't pushed by a plain `git push`; you push them by name.
 
 **Done when:** `ls-remote` lists both tags.
 
-## Step 4: a changelog between two tags
+## Step 2: a changelog between two tags
 <!-- bite: 8e17d4da-0c77-4832-a7cb-6f95a45d96c7 -->
 
 ```bash
@@ -367,7 +274,7 @@ Tags `v0.1.0` and `v0.2.0`, both pushed.
 ---
 
 ## Check your understanding
-<!-- bite: 20f7b485-26f5-483e-8771-4b4354414ac5 -->
+<!-- bite: 1983a1ca-5141-4002-b827-a28bf08918b4 -->
 
 Try each one before you open the answer.
 
@@ -398,21 +305,7 @@ Try each one before you open the answer.
 
    </details>
 
-4. <!-- q: mcq id="f4806e6e" -->
-   Why use an annotated tag rather than a lightweight one for a release?
-
-   - [ ] Annotated tags move with the branch
-   - [x] Annotated tags are full objects with the tagger, date, message and optional signature
-   - [ ] Lightweight tags can't be pushed
-   - [ ] Annotated tags take less space
-
-   <details><summary>Answer</summary>
-
-   An annotated tag records who tagged it, when and why, and can be signed. A lightweight tag is only a name pointing at a commit. `git push --follow-tags` also pushes only annotated tags.
-
-   </details>
-
-5. <!-- q: mcq id="29d5447b" -->
+4. <!-- q: mcq id="29d5447b" -->
    Put these in order from lowest to highest version: `2.0.0`, `2.0.0-rc.1`, `2.0.0-alpha.1`, `2.0.0-beta.1`. Which is the lowest?
 
    - [x] `2.0.0-alpha.1`
@@ -429,22 +322,22 @@ Try each one before you open the answer.
 ## Before moving on
 <!-- bite: a1582db2-a77a-42d4-b3cb-d96b1b2ddb22 -->
 
-A tag is a permanent name for one commit; an annotated tag also records who made it, when and why, so use those for releases. Version numbers promise something: major breaks, minor adds, patch fixes.
+Version numbers promise something: major breaks, minor adds, patch fixes. A changelog, written from the commits between two tags, says what is inside each release.
 
 **Next:** [[git/13-conventions-and-hygiene|Conventions and Hygiene]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
 
 ## Related
-<!-- bite: ad5a9d1d-44e3-47fb-ae90-63679bcf7bfd -->
+<!-- bite: bed5e038-b7a5-4e9f-968d-905ee75d699b -->
 
+- [[git/12-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags and `git describe`
 - [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — the commit types that drive an automated version bump
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — tagging and releasing from a pipeline
 - [[git/17-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
-- [[git/19-hooks-and-signing|Hooks and Signing]] — signed tags
 - [[git/index|Git course map]]
 
 ## About this lesson
-<!-- bite: 0ff54d49-9196-4f68-a3c2-a73f1ed4451b -->
+<!-- bite: 79a08da3-d88a-4876-a3a3-b4b621255a84 -->
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Lightweight vs annotated tags, and the semantic versioning contract they encode — including automating versions and changelogs from conventional commits. **Position:** Lesson 12 of 19, step 11 of the practice repository.
+**Level:** Intermediate. **Covers:** The semantic versioning contract, tagging releases, automating versions and changelogs from conventional commits, and release notes. Part 2 of 2 on tags and versioning. **Position:** Lesson 12 of 19, part 2, step 11 of the practice repository continued.

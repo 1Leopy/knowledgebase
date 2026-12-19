@@ -376,7 +376,7 @@ A pipeline starts from a fresh clone, so how much history it fetches decides wha
 - [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — GitHub Actions dissected via this vault's own deploy pipeline
 - [[git/17-the-github-cli|The GitHub CLI]] — the rules `gh pr merge` has to satisfy
 - [[devops/05-ci-cd/index|DevOps → CI/CD]] — GitHub Actions itself, in depth, across 10 notes
-- [[git/12-tags-and-versioning|Tags and Versioning]] — releases cut from CI
+- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — releases cut from CI
 - [[git/index|Git course map]]
 
 ## About this lesson

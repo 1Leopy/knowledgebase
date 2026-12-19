@@ -467,7 +467,7 @@ jobs:
 - [[devops/05-ci-cd/08-ci-pipelines|CI Pipelines]] — the build this deploys
 - [[devops/10-orchestration/index|Orchestration]] — rolling and canary rollouts as Kubernetes primitives
 - [[devops/11-delivery-and-advanced/01-gitops|GitOps]] — the pull-based alternative to deploying from CI
-- [[git/12-tags-and-versioning|Tags and Versioning]] — the SemVer contract these releases follow
+- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — the SemVer contract these releases follow
 - [[devops/07-observability/index|Observability]] — what tells you a canary is failing
 - [[devops/05-ci-cd/index|CI/CD module map]]
 

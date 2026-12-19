@@ -247,7 +247,7 @@ A good log looks like:
 
 **Six checks for 100 lines.** Each halves the space and each tests one stated belief.
 
-Reading top-to-bottom is O(n) and re-reads code you already believe. Bisection is O(log n) and **doesn't care how well you understand the code** — which is why it works on someone else's codebase → [[git/10-investigating-history|git bisect]] is the same algorithm over commits.
+Reading top-to-bottom is O(n) and re-reads code you already believe. Bisection is O(log n) and **doesn't care how well you understand the code** — which is why it works on someone else's codebase → [[git/10-investigating-history-2|git bisect]] is the same algorithm over commits.
 
 ### 14. Plan first
 

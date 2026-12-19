@@ -50,9 +50,11 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 ### Looking back and fixing mistakes
 
-10. [[git/10-investigating-history|Investigating History]]: searching the history, seeing what changed, finding who wrote a line, and tracking down which commit broke something.
+10. [[git/10-investigating-history-1|Investigating History 1: Log, Diff and Blame]]: searching the history, seeing what changed, and finding who wrote a line.
+11. [[git/10-investigating-history-2|Investigating History 2: Finding the Bad Commit with Bisect]]: tracking down which commit broke something, by halving the search.
 11. [[git/11-undoing-things|Undoing Things]]: the different ways to undo, and which one you want. Starts with a decision chart, because this is where most Git panic happens.
-12. [[git/12-tags-and-versioning|Tags and Versioning]]: marking a commit as a release, like "version 1.2.0", and what the numbers mean.
+12. [[git/12-tags-and-versioning-1|Tags and Versioning 1: Annotated Tags and git describe]]: marking a commit as a release, like "version 1.2.0".
+13. [[git/12-tags-and-versioning-2|Tags and Versioning 2: Semantic Versions and Changelogs]]: what the three numbers mean, and writing a changelog between two releases.
 
 ### Working with a team
 

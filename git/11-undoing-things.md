@@ -9,7 +9,7 @@ id: c0ced81a-24af-418b-afc6-913900de0832
 ## Before you start
 <!-- bite: f6df0631-9887-46f9-bb02-7e1eac0db77b -->
 
-You need [[git/10-investigating-history|Investigating History]] done, and the remotes from [[git/09-remotes-and-collaboration|Remotes and Collaboration]]: this lesson's drill has a shared copy and two laptops, just like yours.
+You need [[git/10-investigating-history-2|Investigating History 2]] done, and the remotes from [[git/09-remotes-and-collaboration|Remotes and Collaboration]]: this lesson's drill has a shared copy and two laptops, just like yours.
 
 After this lesson you will be able to recover, in under a minute each, from:
 
@@ -174,7 +174,7 @@ git reflog expire              # Normally runs automatically; cleans old entries
 # a1b2c3d HEAD@{0}: commit: feat: add login
 # b2c3d4e HEAD@{1}: rebase: fast-forward
 # c3d4e5f HEAD@{2}: checkout: moving from main to feature
-# d4e5f6g HEAD@{3}: reset: moving to HEAD~1
+# d4e5f60 HEAD@{3}: reset: moving to HEAD~1
 ```
 
 ## Recovering with reflog
@@ -497,7 +497,7 @@ Try each one before you open the answer.
 
 Almost nothing in Git is lost straight away: a commit with no branch still exists, and the reflog, `ORIG_HEAD` and the hashes Git prints lead back to it. The one real loss is someone else's pushed work, which is why `--force-with-lease` exists.
 
-**Next:** [[git/12-tags-and-versioning|Tags and Versioning]]. You can now get back to any commit. Next you give the important ones permanent names: the menu's first release, `v0.1.0`.
+**Next:** [[git/12-tags-and-versioning-1|Tags and Versioning 1]]. You can now get back to any commit. Next you give the important ones permanent names: the menu's first release, `v0.1.0`.
 
 ## Related
 <!-- bite: 310dff3d-de2c-47d5-ba99-bc5b575fb2c2 -->

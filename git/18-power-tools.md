@@ -201,7 +201,7 @@ Cherry-pick applies the changes from a specific commit onto your current branch.
 ```bash
 git cherry-pick a1b2c3d                       # Apply commit a1b2c3d
 git cherry-pick a1b2c3d b2c3d4e               # Apply two commits
-git cherry-pick a1b2c3d..e5f6g7h              # Apply a range
+git cherry-pick a1b2c3d..e5f6071              # Apply a range
 git cherry-pick -n a1b2c3d                    # Apply without committing (stage only)
 git cherry-pick -x a1b2c3d                    # Append "(cherry picked from commit...)" to message
 git cherry-pick --edit a1b2c3d                # Edit message before committing
@@ -408,7 +408,7 @@ A worktree is a second working folder on the same repository, `cherry-pick` copi
 <!-- bite: 98143d97-dec3-473a-b61a-2218b333d0db -->
 
 - [[git/07-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
-- [[git/10-investigating-history|Investigating History]] — the diff options here extend `git diff`
+- [[git/10-investigating-history-1|Investigating History 1]] — the diff options here extend `git diff`
 - [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — `clone --recurse-submodules`
 - [[git/index|Git course map]]
 

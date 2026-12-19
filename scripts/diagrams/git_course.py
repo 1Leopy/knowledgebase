@@ -539,6 +539,90 @@ def draw_bisect(bad):
       r30 -> r15 -> r7 -> r3 -> bad;''', rankdir='LR')
 
 
+# ---------------------------------------------------------------- Tags and Versioning 2: a release by SemVer
+def semver_bump(version, kind):
+    major, minor, patch = (int(n) for n in version.split('.'))
+    if kind == 'major':
+        return f'{major + 1}.0.0'
+    if kind == 'minor':
+        return f'{major}.{minor + 1}.0'
+    return f'{major}.{minor}.{patch + 1}'
+
+
+def semver_release():
+    repo = fresh('semver')
+    commit(repo, {'menu.md': '# Menu\n'}, 'First menu')
+    git(repo, 'tag', '-a', 'v0.1.0', '-m', 'First menu: rice, drinks, soups')
+    ofada = commit(repo, {'menu.md': '# Menu\n\n- Ofada rice\n'}, 'Add ofada rice')
+    nxt = semver_bump('0.1.0', 'minor')          # a dish added, nothing removed
+    assert nxt == '0.2.0'
+    git(repo, 'tag', '-a', 'v' + nxt, '-m', 'Adds ofada rice')
+    between = out(repo, 'log', '--format=%s', 'v0.1.0..v0.2.0').splitlines()
+    assert between == ['Add ofada rice'], between
+    log = commit(repo, {'CHANGELOG.md': '# Changelog\n\n## 0.2.0\n- Added ofada rice.\n'},
+                 'Add a changelog')
+    desc = out(repo, 'describe')
+    assert desc == f'v0.2.0-1-g{log}', desc
+    after = {k: semver_bump('0.2.0', k) for k in ('patch', 'minor', 'major')}
+    assert after == {'patch': '0.2.1', 'minor': '0.3.0', 'major': '1.0.0'}, after
+    assert semver_bump('2.4.3', 'patch') == '2.4.4' and semver_bump('1.7.2', 'major') == '2.0.0'
+    return {'ofada': ofada, 'log': log, 'desc': desc, 'after': after}
+
+
+def draw_semver_release(v):
+    a = v['after']
+    graph('semver-release', 'v0.2.0 is a minor release because a dish was added; after the '
+                            'changelog commit git describe counts one commit past it, and the '
+                            'next number depends on the kind of change',
+          f'''
+      t1 [label="v0.1.0\\nfirst menu", fillcolor="{FILL['mid']}"];
+      c1 [label="{v['ofada']}  Add ofada rice\\na dish added, nothing removed"];
+      t2 [label="v0.2.0\\nminor: 0.1.0 to 0.2.0", fillcolor="{FILL['ok']}"];
+      c2 [label="{v['log']}  Add a changelog\\ngit describe: {v['desc']}"];
+      nx [label="next, from 0.2.0\\nfix a price: {a['patch']}\\nadd a dish: {a['minor']}\\nremove a dish: {a['major']}", fillcolor="{FILL['warn']}"];
+      t1 -> c1 -> t2 -> c2 -> nx;''', rankdir='LR')
+
+
+# ---------------------------------------------------------------- Investigating History 1: blame names the merge
+def blame_merge():
+    repo = fresh('blame')
+    commit(repo, {'prices.csv': 'item,price\njollof rice,1500\nplantain,500\n'}, 'Add prices')
+    git(repo, 'switch', '-c', 'price-rise')
+    rise = commit(repo, {'prices.csv': 'item,price\njollof rice,1800\nplantain,500\n'},
+                  'Raise jollof rice to 1800')
+    git(repo, 'switch', 'main')
+    six = commit(repo, {'prices.csv': 'item,price\njollof rice,1600\nplantain,500\n'},
+                 'Jollof rice 1600')
+    assert git(repo, 'merge', 'price-rise', check=False).returncode != 0
+    merge = commit(repo, {'prices.csv': 'item,price\njollof rice,1700\nplantain,500\n'},
+                   'Merge price-rise')
+    assert len(out(repo, 'show', '-s', '--format=%P', 'HEAD').split()) == 2
+    suya = commit(repo, {'prices.csv': 'item,price\njollof rice,1700\nplantain,500\nsuya,1000\n'},
+                  'Add suya')
+    line = out(repo, 'blame', '-s', '-L', '2,2', 'prices.csv')
+    blamed = line.split()[0].lstrip('^')
+    assert merge.startswith(blamed[:7]) or blamed.startswith(merge), (line, merge)
+    assert not blamed.startswith(rise) and not blamed.startswith(six)
+    assert 'jollof rice,1700' in line
+    found = out(repo, 'log', '-S', 'suya', '--format=%h %s').splitlines()
+    assert found == [f'{suya} Add suya'], found
+    return {'rise': rise, 'six': six, 'merge': merge, 'suya': suya}
+
+
+def draw_blame_merge(v):
+    graph('blame-merge', 'git blame names the merge commit for the jollof line, because you '
+                         'typed 1700 while resolving the conflict, and git log -S finds the '
+                         'commit that added suya',
+          f'''
+      rise [label="{v['rise']}  Raise jollof rice to 1800\\non price-rise", fillcolor="{FILL['warn']}"];
+      six [label="{v['six']}  Jollof rice 1600\\non main", fillcolor="{FILL['warn']}"];
+      merge [label="{v['merge']}  Merge price-rise\\nyou typed jollof rice,1700"];
+      blame [label="git blame prices.csv\\njollof line: {v['merge']}, the merge", fillcolor="{FILL['ok']}"];
+      suya [label="{v['suya']}  Add suya\\nthe next commit adds suya,1000"];
+      pick [label="git log -S suya\\nfinds {v['suya']}", fillcolor="{FILL['ok']}"];
+      rise -> merge; six -> merge; merge -> blame; merge -> suya; suya -> pick;''', rankdir='LR')
+
+
 # ---------------------------------------------------------------- 10 undoing
 def undoing():
     repo = fresh('undo')
@@ -994,12 +1078,14 @@ if __name__ == '__main__':
     state = power_worktrees(); power_worktrees_state = state; draw_worktrees(state)
     v = power_patch(); draw_cherrypick(v)
     v = hooks_signing(); draw_hooks(v)
-    print(f'git_course: 21 pictures in {OUT} from real scratch repos in {SCRATCH}; '
+    v = blame_merge(); draw_blame_merge(v)
+    v = semver_release(); draw_semver_release(v)
+    print(f'git_course: 23 pictures in {OUT} from real scratch repos in {SCRATCH}; '
           f'all scenario assertions passed (objects 3 on disk, config local wins, '
           f'three-tree diffs split, fork base shared, detached HEAD holds a hash, '
           f'ff 0 merges vs three-way 2 parents, zdiff3 three versions shown, '
           f'rebase 3 new hashes on a line, merge/rebase same trees, push rejected '
-          f'fetch first then equal HEADs, bisect first bad found in the 30, '
+          f'fetch first then equal HEADs, bisect first bad found in the 30, blame names the merge for 1700, semver bumps and describe after v0.2.0, '
           f'reset modes + reflog + stale lease refused, tag types commit vs tag, '
           f'conventional subject parsed, no-ff merge 2 parents, gate hook refuses '
           f'main and allows a checked branch, local + origin remotes both listed, gh local git half runs, worktree '

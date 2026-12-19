@@ -169,9 +169,11 @@ Lessons are written first and run later ([[COURSE-STANDARD#8. Hands-on by defaul
 | [[git/07-rebasing\|Rebasing]] | follow the Steps by hand in `~/git-practice` (uses `make-messy-branch.sh`); outputs differ only in hashes and dates | git 2.35+ |
 | [[git/08-merge-vs-rebase\|Merge vs Rebase — When to Use Which]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/09-remotes-and-collaboration\|Remotes and Collaboration]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/10-investigating-history\|Investigating History]] | follow the Steps by hand in `~/git-practice` (uses `make-bisect.sh`); outputs differ only in hashes and dates | git 2.35+ |
+| [[git/10-investigating-history-1\|Investigating History 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/10-investigating-history-2\|Investigating History 2]] | follow the Steps by hand in `~/git-practice` (uses `make-bisect.sh`); outputs differ only in hashes and dates | git 2.35+ |
 | [[git/11-undoing-things\|Undoing Things]] | follow the Steps by hand in `~/git-practice` (uses `make-drill.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/12-tags-and-versioning\|Tags and Versioning]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/12-tags-and-versioning-1\|Tags and Versioning 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/12-tags-and-versioning-2\|Tags and Versioning 2]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/13-conventions-and-hygiene\|Conventions and Hygiene]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/14-branching-strategies\|Branching Strategies]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/15-github-and-ci-1\|GitHub and CI 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | a GitHub account |

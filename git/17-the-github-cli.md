@@ -184,7 +184,7 @@ gh release list
 gh release download v1.2.3
 ```
 
-`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning|Tags and Versioning]].
+`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning-2|Tags and Versioning 2]].
 
 ## `gh api` — the escape hatch
 <!-- bite: 7cb62e4e-3728-4a8c-bb01-9584b681e8a9 -->
@@ -426,7 +426,7 @@ Try each one before you open the answer.
 
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — the rules `gh pr merge` has to satisfy
 - [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
-- [[git/12-tags-and-versioning|Tags and Versioning]] — what `gh release create` is publishing
+- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what `gh release create` is publishing
 - [[devops/05-ci-cd/12-troubleshooting-workflows|Troubleshooting Workflows]] — where `gh run view --log-failed` leads
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — the pipes and filters `--jq` output feeds into
 - [[git/index|Git course map]]

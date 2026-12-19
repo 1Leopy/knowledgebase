@@ -269,7 +269,7 @@ Try each one before you open the answer.
 
 A remote is another copy of the repository, and `origin/main` is your laptop's memory of where its `main` was at the last fetch. Fetch to see, merge or rebase to take, push to share; a rejected push just means "fetch first".
 
-**Next:** [[git/10-investigating-history|Investigating History]]. Two people now write to the menu. Next you ask the history questions that come with that: who added this, when, why, and which commit broke the prices.
+**Next:** [[git/10-investigating-history-1|Investigating History 1]]. Two people now write to the menu. Next you ask the history questions that come with that: who added this, when, why, and which commit broke the prices.
 
 ## Related
 <!-- bite: bbe1d025-52ab-4cce-9941-99339a3f1f24 -->

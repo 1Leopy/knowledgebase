@@ -100,12 +100,14 @@ The editor opens with a list of commits (oldest first) and commands:
 ## Interactive rebase: commands
 <!-- bite: 8039186e-d8cc-4765-bd0c-420b4072b4b2 -->
 
+The editor lists your commits oldest first, one `pick` line each, with the commands you can use underneath:
+
 ```text
 pick a1b2c3d feat: add login endpoint
 pick b2c3d4e fix: correct typo in login
 pick c3d4e5f feat: add logout endpoint
-pick d4e5f6g test: add auth tests
-pick e5f6g7h docs: update auth docs
+pick d4e5f60 test: add auth tests
+pick e5f6071 docs: update auth docs
 
 # Commands:
 # p, pick   = use commit as-is
@@ -121,13 +123,10 @@ pick e5f6g7h docs: update auth docs
 # m, merge  = create a merge commit
 ```
 
-## Interactive rebase: common interactive rebase operations:
-<!-- bite: 8a14c81c-f7de-4a54-86d0-bbe45b46abeb -->
-
-**Common interactive rebase operations:**
-
-## Interactive rebase: squash the typo fix into
+## Interactive rebase: common operations
 <!-- bite: c39a6036-6b69-4b9c-a4f7-6ce40f39d24f -->
+
+These are the common interactive rebase operations. Each one is a change to the word at the start of a line, or to the order of the lines:
 
 ```bash
 # Squash the typo fix into the feature commit:
@@ -138,10 +137,10 @@ pick c3d4e5f feat: add logout endpoint
 # Reorder commits:
 pick c3d4e5f feat: add logout endpoint     # ← moved up
 pick a1b2c3d feat: add login endpoint
-pick d4e5f6g test: add auth tests
+pick d4e5f60 test: add auth tests
 
 # Drop a commit:
-drop e5f6g7h docs: update auth docs        # ← this commit disappears
+drop e5f6071 docs: update auth docs        # ← this commit disappears
 
 # Edit a commit (stop and amend it):
 edit a1b2c3d feat: add login endpoint      # ← git stops here
