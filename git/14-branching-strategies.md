@@ -63,10 +63,10 @@ main ─────────────────────────
          └─ PR → CI → review → squash merge
 ```
 
-**The workflow:**
-
-## GitHub flow — simple, continuous deployment: 1. always start from latest
+## GitHub flow — simple, continuous deployment: the workflow
 <!-- bite: cf13d706-1001-42fc-a75a-6d426acc0f68 -->
+
+The workflow starts with work on a branch: begin from the latest `main`, commit in small steps, and keep up with `main`.
 
 ```bash
 # 1. Always start from latest main
@@ -82,7 +82,14 @@ git commit -m "test(auth): add unit tests for JWT service"
 # 3. Keep branch up to date with main (daily, or before opening PR)
 git fetch origin
 git rebase origin/main
+```
 
+## GitHub flow — simple, continuous deployment: shipping the branch
+<!-- bite: 171441e7-bdff-431f-893a-9e18797b99e0 -->
+
+Then the branch ships: push it, open a pull request, merge it, and delete it.
+
+```bash
 # 4. Push and open PR
 git push -u origin feature/user-auth
 # Open PR on GitHub
@@ -95,10 +102,10 @@ git branch -d feature/user-auth
 git push origin --delete feature/user-auth
 ```
 
-## GitHub flow — simple, continuous deployment: merge strategies on github:
+## GitHub flow — simple, continuous deployment: merge strategies
 <!-- bite: f132c724-4514-48c8-932b-6eb8ec9e08ea -->
 
-**Merge strategies on GitHub:**
+When a pull request is ready, GitHub offers three merge strategies:
 
 - **Squash and merge** — All feature commits collapse into one commit on main. Clean history. Good for most teams.
 - **Rebase and merge** — Feature commits are replayed onto main linearly. Preserves individual commits. Good when commits are already clean.
@@ -113,10 +120,10 @@ git push origin --delete feature/user-auth
 
 For products with scheduled release cycles — mobile apps, versioned APIs, enterprise software shipped to customers.
 
-**Branch structure:**
-
-## GitFlow — structured release management: the text
+## GitFlow — structured release management: the branch structure
 <!-- bite: 80974417-15f1-48e0-81fb-dd550989e70b -->
+
+This is the branch structure: `main` holds tagged releases only, `develop` collects finished work, and feature, release and hotfix branches come and go.
 
 ```text
 main ─────────────────────────────────────────────────────→ (tagged releases only)
@@ -138,13 +145,10 @@ main ─────────────────────────
                                               merge main+develop
 ```
 
-## GitFlow — structured release management: commands for each branch type:
-<!-- bite: 9585561a-dc13-4fd5-aef6-5d4e1ecbbb3c -->
-
-**Commands for each branch type:**
-
-## GitFlow — structured release management: feature branch
+## GitFlow — structured release management: feature branch commands
 <!-- bite: a75358ad-3660-423b-aa84-970d7e32aa21 -->
+
+Each branch type has its own commands. A feature branch starts from `develop` and merges back into it.
 
 ```bash
 # Feature branch
@@ -153,7 +157,14 @@ git checkout -b feature/payment-integration
 # work, commit...
 git checkout develop && git merge --no-ff feature/payment-integration
 git branch -d feature/payment-integration
+```
 
+## GitFlow — structured release management: release branch commands
+<!-- bite: 836aada9-bf68-4f43-995a-9367ffa66dce -->
+
+A release branch starts from `develop`, takes only bug fixes, then merges into both `main` and `develop`.
+
+```bash
 # Release branch (when develop is ready to release)
 git checkout develop
 git checkout -b release/2.0.0
@@ -166,7 +177,14 @@ git checkout main && git merge --no-ff release/2.0.0
 git tag -a v2.0.0 -m "Release 2.0.0"
 git checkout develop && git merge --no-ff release/2.0.0
 git branch -d release/2.0.0
+```
 
+## GitFlow — structured release management: hotfix commands
+<!-- bite: fd7bff06-f8dc-47de-ada5-dbb914a150c9 -->
+
+A hotfix branch starts from `main` for an urgent production bug, then merges into both `main` and `develop`.
+
+```bash
 # Hotfix (urgent production bug)
 git checkout main
 git checkout -b hotfix/2.0.1
@@ -179,13 +197,10 @@ git checkout develop && git merge --no-ff hotfix/2.0.1
 git branch -d hotfix/2.0.1
 ```
 
-## GitFlow — structured release management: git-flow cli (automates all of
-<!-- bite: 004c34ab-5aab-497c-b2ec-2ff0a4f42352 -->
-
-**git-flow CLI (automates all of the above):**
-
-## GitFlow — structured release management: install
+## GitFlow — structured release management: the git-flow CLI
 <!-- bite: d7283ccb-fecf-4299-91ac-6dc8015861b1 -->
+
+The git-flow CLI automates all of the above.
 
 ```bash
 # Install
@@ -208,7 +223,7 @@ git flow hotfix start 2.0.1
 git flow hotfix finish 2.0.1
 ```
 
-## GitFlow — structured release management: best for: mobile apps (app
+## GitFlow — structured release management: what it is best for
 <!-- bite: 72020615-5d2f-4080-a55e-662d1f7048da -->
 
 **Best for:** Mobile apps (App Store review cycles), versioned SDKs/libraries, enterprise software, teams maintaining multiple live versions.
@@ -228,10 +243,10 @@ main ─────────────────────────
         (< 1 day)    (< 1 day)
 ```
 
-**Key disciplines:**
-
-## Trunk-based development — maximum velocity: never let a branch live
+## Trunk-based development — maximum velocity: key disciplines
 <!-- bite: 382905b2-d995-468a-9694-c5b239c85938 -->
+
+These are the key disciplines, as commands and code.
 
 ```bash
 # Never let a branch live more than a day
@@ -256,10 +271,11 @@ if (featureFlags.isEnabled('new-checkout-v2', userId)) {
 return legacyCheckout();
 ```
 
-## Trunk-based development — maximum velocity: what makes trunk-based work:
+## Trunk-based development — maximum velocity: what makes it work
 <!-- bite: b03bcf74-55af-4ca6-950e-6b23746fbb06 -->
 
-**What makes trunk-based work:**
+Five things make trunk-based work:
+
 - CI runs in < 10 minutes — slow CI blocks everyone
 - High test coverage — need confidence that `main` always works
 - Feature flags — incomplete features are hidden, not branched
@@ -267,9 +283,6 @@ return legacyCheckout();
 - On-call culture — whoever breaks main fixes it immediately
 
 **Best for:** Google-scale teams, companies with strong CI/CD infrastructure, teams that ship dozens of times per day. Hard to adopt without existing test coverage and feature flag infrastructure.
-
-## Trunk-based development — maximum velocity: --
-<!-- bite: 48ac6a87-7c6d-4dc0-8fcd-807ea0b3912d -->
 
 ---
 
@@ -286,8 +299,10 @@ Upstream (org/project)  ← PR from fork
                   └─ feature branch → PR → upstream
 ```
 
-## Forking workflow (Open source): 1. fork the repo on
+## Forking workflow (Open source): setting up the fork
 <!-- bite: bab81ccd-ad87-4785-bf7a-01745f2aa0c7 -->
+
+First you set up the fork once: fork it, clone it, and point a second remote at the original.
 
 ```bash
 # 1. Fork the repo on GitHub
@@ -301,7 +316,14 @@ git remote add upstream https://github.com/org/project.git
 git remote -v
 # origin   https://github.com/you/project.git (your fork)
 # upstream https://github.com/org/project.git (original)
+```
 
+## Forking workflow (Open source): contributing a change
+<!-- bite: cb6bb358-d3ce-4e85-b6e6-bd299bd8317f -->
+
+Then every contribution follows the same steps: branch from upstream, commit, stay up to date, and open a pull request.
+
+```bash
 # 4. Always branch from latest upstream
 git fetch upstream
 git checkout -b feature/my-contribution upstream/main
@@ -317,9 +339,6 @@ git rebase upstream/main
 git push -u origin feature/my-contribution
 # Open PR: your fork → upstream repo
 ```
-
-## Forking workflow (Open source): --
-<!-- bite: 64cb07c4-247d-4cec-b890-ad5edf6161b1 -->
 
 ---
 
@@ -357,6 +376,8 @@ The two shapes from this lesson, one choice each:
 ## Branch naming — complete convention
 <!-- bite: eb3ee900-658b-426d-b305-5475e2910a75 -->
 
+Every branch name follows one format: a type, an optional ticket id, then a short description.
+
 ```text
 # Format
 <type>/<optional-ticket-id>-<short-description>
@@ -378,7 +399,14 @@ hotfix/payment-gateway-timeout
 # Release branches (GitFlow)
 release/v1.2.0
 release/2.0.0-rc1
+```
 
+## Branch naming — complete convention: maintenance, experiments and the rules
+<!-- bite: 8a415d6b-fba0-45f0-9b38-eacce14b07db -->
+
+The other types cover maintenance, docs and throwaway experiments, and the rules apply to every branch name.
+
+```text
 # Chores, maintenance
 chore/update-dependencies
 chore/remove-deprecated-api
