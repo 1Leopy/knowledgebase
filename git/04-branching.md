@@ -266,7 +266,7 @@ A branch is a name pointing at a commit, and `HEAD` says which branch you're on.
 <!-- bite: 0d3ad197-2135-45e0-b10b-a463ce2cedaa -->
 
 - [[git/06-merging|Merging]] — bringing a branch back
-- [[git/14-branching-strategies|Branching Strategies]] — the team patterns these commands serve
+- [[git/14-branching-strategies-1|Branching Strategies 1]] — the team patterns these commands serve
 - [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — where tracking branches point
 - [[git/index|Git course map]]
 

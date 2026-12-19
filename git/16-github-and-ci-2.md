@@ -367,14 +367,14 @@ X. <!-- q: mcq id="9c4d2a17" -->
 
 A pipeline starts from a fresh clone, so how much history it fetches decides what Git can tell it. The ruleset is what turns the check into a rule: the check is your own script; GitHub only decides that `main` won't take a change until it passes.
 
-**Next:** [[git/17-the-github-cli|The GitHub CLI (gh)]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
+**Next:** [[git/17-the-github-cli-1|The GitHub CLI 1]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
 
 ## Related
 <!-- bite: 134f7155-36c7-482b-be14-529d694b4641 -->
 
 - [[git/15-github-and-ci-1|GitHub and CI 1]] — branch protection, CODEOWNERS and rulesets, the rules this lesson turns on
 - [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — GitHub Actions dissected via this vault's own deploy pipeline
-- [[git/17-the-github-cli|The GitHub CLI]] — the rules `gh pr merge` has to satisfy
+- [[git/17-the-github-cli-1|The GitHub CLI 1]] — the rules `gh pr merge` has to satisfy
 - [[devops/05-ci-cd/index|DevOps → CI/CD]] — GitHub Actions itself, in depth, across 10 notes
 - [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — releases cut from CI
 - [[git/index|Git course map]]

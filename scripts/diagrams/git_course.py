@@ -539,6 +539,79 @@ def draw_bisect(bad):
       r30 -> r15 -> r7 -> r3 -> bad;''', rankdir='LR')
 
 
+# ---------------------------------------------------------------- GitHub CLI 2: a release tag made on the remote
+def gh_release():
+    hub = os.path.join(SCRATCH, 'release-hub.git')   # stands in for GitHub; no account is touched
+    subprocess.run(['git', 'init', '-q', '--bare', '-b', 'main', hub], cwd=SCRATCH,
+                   env=env_for(), capture_output=True, text=True, check=True)
+    repo = fresh('release-local')
+    commit(repo, {'prices.csv': 'item,price\nzobo,300\n'}, 'first menu')
+    git(repo, 'tag', '-a', 'v0.1.0', '-m', 'v0.1.0')
+    commit(repo, {'prices.csv': 'item,price\nzobo,300\nofada rice,2000\n'}, 'Add ofada rice')
+    git(repo, 'tag', '-a', 'v0.2.0', '-m', 'v0.2.0')
+    commit(repo, {'prices.csv': 'item,price\nzobo,300\nofada rice,2000\nzobo (large),500\n'},
+           'feat: add a large zobo')
+    git(repo, 'remote', 'add', 'origin', hub)
+    git(repo, 'push', '-q', '-u', 'origin', 'main', '--tags')
+    # what gh release create does when the tag is new: the tag is made on GitHub's copy
+    run(['git', 'tag', '-a', 'v0.3.0', 'main', '-m', 'v0.3.0'], cwd=hub)
+    assert 'v0.3.0' not in out(repo, 'tag').split()
+    git(repo, 'fetch', '-q', '--tags')
+    tags = out(repo, 'tag').split()
+    assert tags == ['v0.1.0', 'v0.2.0', 'v0.3.0'], tags
+    return tags
+
+
+def draw_gh_release(tags):
+    graph('gh-release', 'gh release create makes a new tag on GitHub only; git tag on your '
+                        'laptop does not list it until git fetch --tags brings it down',
+          f'''
+      r [label="gh release create v0.3.0\\ntag made on GitHub", fillcolor="{FILL['warn']}"];
+      l [label="git tag on your laptop\\nv0.3.0 not there yet", fillcolor="{FILL['mid']}"];
+      f [label="git fetch --tags"];
+      t [label="git tag\\n{', '.join(tags)}", fillcolor="{FILL['ok']}"];
+      r -> l -> f -> t;''', rankdir='LR')
+
+
+# ---------------------------------------------------------------- Branching Strategies 1: one GitHub Flow cycle
+def github_flow():
+    bare = os.path.join(SCRATCH, 'flow-remote.git')
+    subprocess.run(['git', 'init', '-q', '--bare', '-b', 'main', bare], cwd=SCRATCH,
+                   env=env_for(), capture_output=True, text=True, check=True)
+    repo = fresh('flow')
+    commit(repo, {'prices.csv': 'item,price\njollof rice,1700\n'}, 'base')
+    git(repo, 'remote', 'add', 'origin', bare)
+    git(repo, 'push', '-q', '-u', 'origin', 'main')
+    git(repo, 'switch', '-c', 'feat/price-suya')
+    feat = commit(repo, {'prices.csv': 'item,price\njollof rice,1700\nsuya,1000\n'},
+                  'feat: price suya at 1000')
+    git(repo, 'push', '-q', '-u', 'origin', 'feat/price-suya')
+    heads = out(repo, 'ls-remote', '--heads', 'origin')
+    assert 'refs/heads/feat/price-suya' in heads
+    git(repo, 'switch', 'main')
+    git(repo, 'merge', '-q', '--no-ff', 'feat/price-suya', '-m', 'Merge feat/price-suya')
+    merge = out(repo, 'rev-parse', '--short', 'HEAD')
+    assert len(out(repo, 'show', '-s', '--format=%P', 'HEAD').split()) == 2
+    git(repo, 'push', '-q')
+    git(repo, 'branch', '-d', 'feat/price-suya')
+    git(repo, 'push', '-q', 'origin', '--delete', 'feat/price-suya')
+    heads = [l.split()[1] for l in out(repo, 'ls-remote', '--heads', 'origin').splitlines()]
+    assert heads == ['refs/heads/main'], heads
+    return {'feat': feat, 'merge': merge}
+
+
+def draw_github_flow(v):
+    graph('github-flow', 'One GitHub Flow cycle: branch from main, commit, push, merge with '
+                         'no fast-forward, then delete the branch locally and on the remote',
+          f'''
+      b [label="git switch -c feat/price-suya\\nfrom main"];
+      c [label="{v['feat']}  feat: price suya at 1000\\npushed to origin"];
+      m [label="{v['merge']}  Merge feat/price-suya\\n--no-ff: two parents, pushed", fillcolor="{FILL['ok']}"];
+      d [label="branch deleted\\nlocally and on origin"];
+      r [label="git ls-remote --heads origin\\nonly main", fillcolor="{FILL['mid']}"];
+      b -> c -> m -> d -> r;''', rankdir='LR')
+
+
 # ---------------------------------------------------------------- Conventions and Hygiene 2: merged vs unmerged
 def branch_hygiene():
     repo = fresh('hygiene')
@@ -648,6 +721,19 @@ def draw_semver_release(v):
       c2 [label="{v['log']}  Add a changelog\\ngit describe: {v['desc']}"];
       nx [label="next, from 0.2.0\\nfix a price: {a['patch']}\\nadd a dish: {a['minor']}\\nremove a dish: {a['major']}", fillcolor="{FILL['warn']}"];
       t1 -> c1 -> t2 -> c2 -> nx;''', rankdir='LR')
+
+
+def draw_hooks_only(_):
+    # drawn from the hooks_signing() scene above: its asserts cover all three outcomes
+    graph('hooks-only', 'With core.hooksPath set to .githooks, the pre-commit hook refuses a '
+                        'bad price, the commit-msg hook refuses a message with no type, and a '
+                        'typed message with good prices is committed',
+          f'''
+      p [label="core.hooksPath = .githooks", fillcolor="{FILL['mid']}"];
+      a [label="price abc\\npre-commit runs check-prices.sh\\nrefused, no commit", fillcolor="{FILL['bad']}"];
+      b [label="message stuff\\ncommit-msg: no type\\nrefused, no commit", fillcolor="{FILL['bad']}"];
+      c [label="message chore: test hooks\\ngood prices\\ncommitted", fillcolor="{FILL['ok']}"];
+      p -> a; p -> b; p -> c;''', rankdir='LR')
 
 
 # ---------------------------------------------------------------- Investigating History 1: blame names the merge
@@ -1144,17 +1230,19 @@ if __name__ == '__main__':
     v = gh_loop(); draw_gh_loop(v)
     state = power_worktrees(); power_worktrees_state = state; draw_worktrees(state)
     v = power_patch(); draw_cherrypick(v)
-    v = hooks_signing(); draw_hooks(v)
+    v = hooks_signing(); draw_hooks(v); draw_hooks_only(v)
     v = blame_merge(); draw_blame_merge(v)
     v = semver_release(); draw_semver_release(v)
     v = init_clone(); draw_init_clone(v)
     v = branch_hygiene(); draw_branch_hygiene(v)
-    print(f'git_course: 25 pictures in {OUT} from real scratch repos in {SCRATCH}; '
+    v = github_flow(); draw_github_flow(v)
+    v = gh_release(); draw_gh_release(v)
+    print(f'git_course: 28 pictures in {OUT} from real scratch repos in {SCRATCH}; '
           f'all scenario assertions passed (objects 3 on disk, config local wins, '
           f'three-tree diffs split, fork base shared, detached HEAD holds a hash, '
           f'ff 0 merges vs three-way 2 parents, zdiff3 three versions shown, '
           f'rebase 3 new hashes on a line, merge/rebase same trees, push rejected '
-          f'fetch first then equal HEADs, bisect first bad found in the 30, blame names the merge for 1700, semver bumps and describe after v0.2.0, init empty / clone origin / bare no worktree, merged branch deletes and unmerged is refused, '
+          f'fetch first then equal HEADs, bisect first bad found in the 30, blame names the merge for 1700, semver bumps and describe after v0.2.0, init empty / clone origin / bare no worktree, merged branch deletes and unmerged is refused, GitHub Flow leaves only main, a remote-made tag arrives only with fetch --tags, '
           f'reset modes + reflog + stale lease refused, tag types commit vs tag, '
           f'conventional subject parsed, no-ff merge 2 parents, gate hook refuses '
           f'main and allows a checked branch, local + origin remotes both listed, gh local git half runs, worktree '

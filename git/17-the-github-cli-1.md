@@ -2,7 +2,7 @@
 id: 51646469-0421-4d48-82c1-7be015f5ef66
 ---
 
-# The GitHub CLI (`gh`)
+# The GitHub CLI 1: Set-up and Pull Requests
 
 **The GitHub CLI, called gh, is a command you type in the terminal to do GitHub jobs without opening the website.**
 
@@ -13,9 +13,9 @@ You need [[git/16-github-and-ci-2|GitHub and CI 2]] done: the menu on GitHub as 
 
 After this lesson you will be able to:
 
+- install `gh` and log in;
 - open, watch and merge a pull request from the terminal;
-- open an issue and make a release with `gh`;
-- ask GitHub's API a question with `gh api`.
+- check out someone else's pull request to run it locally.
 
 ## What the GitHub CLI is
 <!-- bite: c59edcf9-2b28-47a5-9d8c-7194f7c37641 -->
@@ -41,7 +41,6 @@ Think of `gh` as the receptionist for GitHub while `git` does the hands-on work 
 2. **Scope**: A permission your signed-in token carries, such as reading an organisation. `gh auth refresh` adds scopes later without logging in again.
 3. **Draft pull request**: A pull request opened as work in progress. It is not ready for review until you mark it ready.
 4. **Auto-merge**: A queued merge that waits for the required checks, then merges by itself. `gh pr merge --auto` sets it.
-5. **`gh api`**: The escape hatch command that calls GitHub's API directly, already authenticated. The `--jq` flag filters its JSON answer in the same command.
 
 ## Why it exists
 <!-- bite: 5421942a-90e1-4dc4-8315-2013bd6ce52f -->
@@ -111,10 +110,10 @@ gh pr diff 42                         # the diff, without leaving the shell
 gh pr checks 42                       # CI status per check
 ```
 
-**The single most useful command in the whole tool:**
-
-## Pull requests — the main event: the commands
+## Pull requests — the main event: gh pr checkout
 <!-- bite: 7d930012-7258-49bf-b6cd-8b7c21d9d79a -->
+
+This is the single most useful command in the whole tool:
 
 ```bash
 gh pr checkout 42
@@ -122,8 +121,10 @@ gh pr checkout 42
 
 It fetches PR #42's branch — *including from a fork you have no remote for* — and checks it out locally. Reviewing a PR by reading a web diff is a much worse experience than reviewing it in your editor, with your tooling, able to actually run it. Doing that manually means adding the contributor's fork as a remote and fetching their branch; `gh` does it in one command.
 
-## Pull requests — the main event: the commands
+## Pull requests — the main event: review and merge
 <!-- bite: adbd6baa-6c43-47d6-befe-d17f461489e5 -->
+
+Then you review the pull request, and merge it when it is ready:
 
 ```bash
 gh pr review 42 --approve
@@ -139,134 +140,6 @@ gh pr close 42
 ```
 
 `--auto` is worth knowing: it queues the merge behind the required status checks from [[git/16-github-and-ci-2|the ruleset]], so you don't sit watching CI.
-
-## Issues
-<!-- bite: de5cda44-4f01-4e8d-8e0e-43e5b4bb3b81 -->
-
-```bash
-gh issue create --title "Bug: login fails on Safari" --body "..." --label bug
-gh issue list --state open --label bug
-gh issue list --assignee "@me"
-gh issue view 17
-gh issue close 17 --comment "Fixed in #42"
-gh issue develop 17 --checkout      # create a branch for this issue and switch to it
-```
-
-`gh issue develop` links the branch to the issue on GitHub, so the issue page shows the work in progress — a small thing that removes a whole class of "which branch was that?" questions.
-
-## CI runs
-<!-- bite: 04281584-fcd3-431d-90b0-ab226293c16c -->
-
-Directly useful here: this vault publishes through a GitHub Actions workflow, so after every push there's a run to watch.
-
-```bash
-gh run list                     # recent workflow runs
-gh run list --workflow=deploy.yml
-gh run watch                    # live-follow the current run until it finishes
-gh run view                     # pick a run, see its jobs
-gh run view --log-failed        # ONLY the failed steps' logs — the fast path to a cause
-gh run rerun <run-id>
-gh run rerun <run-id> --failed  # rerun only the failed jobs
-gh run cancel <run-id>
-```
-
-`gh run view --log-failed` beats the web UI decisively. A failed run in the browser means expanding jobs and scrolling collapsed step output; this prints just the part that broke. See [[devops/05-ci-cd/12-troubleshooting-workflows|Troubleshooting Workflows]] for what to do with the output.
-
-## Releases
-<!-- bite: 58958e80-c976-46ca-acf2-7e9be9c94d2a -->
-
-```bash
-gh release create v1.2.3 --generate-notes          # notes auto-built from merged PRs
-gh release create v1.2.3 --title "..." --notes "..."
-gh release create v1.2.3 ./dist/app.tar.gz         # attach a build artifact
-gh release create v1.2.3 --prerelease --target develop
-gh release list
-gh release download v1.2.3
-```
-
-`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning-2|Tags and Versioning 2]].
-
-## `gh api` — the escape hatch
-<!-- bite: 7cb62e4e-3728-4a8c-bb01-9584b681e8a9 -->
-
-Everything above is a convenience wrapper. When there's no wrapper for what you need, `gh api` gives you the whole REST and GraphQL API, already authenticated:
-
-```bash
-gh api repos/{owner}/{repo}/branches          # {owner}/{repo} auto-fill from cwd
-gh api user
-gh api repos/cli/cli/releases --paginate      # follow pagination automatically
-
-# --jq filters the JSON without a separate jq process
-gh api repos/{owner}/{repo}/pulls --jq '.[] | "\(.number) \(.title)"'
-gh api repos/{owner}/{repo}/commits --jq '.[].commit.author.name' | sort | uniq -c
-
-# Write, not just read
-gh api -X PATCH repos/{owner}/{repo} -f description="A better description"
-
-# GraphQL when REST can't express it
-gh api graphql -f query='{ viewer { login name } }'
-```
-
-## `gh api` — the escape hatch: a worked example — reading
-<!-- bite: 4bea6337-2ef6-4b38-beeb-d989aec180bd -->
-
-A worked example — reading a repository's whole file tree in one call, which is how you map a large repo without cloning it:
-
-```bash
-gh api "repos/kamranahmedse/developer-roadmap/git/trees/master?recursive=1" \
-  --jq '.tree[].path | select(startswith("roadmaps/devops/content/"))'
-```
-
-Most `gh` subcommands also support `--json` + `--jq` directly, which is cleaner than dropping to `gh api`:
-
-```bash
-gh pr list --json number,title,author --jq '.[] | "\(.number)\t\(.author.login)\t\(.title)"'
-gh run list --json conclusion,name --jq '.[] | select(.conclusion=="failure") | .name'
-```
-
-## Odds and ends
-<!-- bite: fe0f98eb-eab2-4806-ad3a-b482023b88a1 -->
-
-```bash
-gh browse                    # open the current repo in a browser
-gh browse src/app.js:42      # ...at a specific file and line
-gh gist create notes.md --public
-gh search repos "quartz static site" --language=typescript
-gh status                    # your GitHub activity across repos
-```
-
-**Aliases** — worth setting up for anything you type more than twice a day:
-
-```bash
-gh alias set prc 'pr create --fill'
-gh alias set prs 'pr status'
-gh alias set watch 'run watch'
-gh alias list
-```
-
-**Config:**
-
-```bash
-gh config set editor nvim
-gh config set git_protocol ssh    # use SSH for clones gh performs
-gh config list
-```
-
-## Where `gh` stops and `git` starts
-<!-- bite: afb6903e-5581-496f-abf3-87f2279ce277 -->
-
-Worth keeping straight, because it's the thing that confuses people:
-
-| Task | Tool | Why |
-|---|---|---|
-| Commit, branch, merge, rebase, stash | `git` | Repository operations — GitHub isn't involved |
-| Push, pull, fetch | `git` | Transport, though `gh` supplies the credentials |
-| Open/review/merge a PR | `gh` | PRs are a GitHub concept, not a Git one |
-| Issues, releases, CI runs | `gh` | Same — all GitHub-side |
-| Fork and set up upstream | `gh` | It does three `git` steps correctly in one |
-| Check out someone's PR | `gh` | Needs the API to find the fork's branch |
-
-If a command changes commits, it's `git`. If it changes something you'd otherwise click in a browser, it's `gh`.
 
 ## Seeing the git and gh loop
 <!-- bite: ea9770d1-7341-4476-8ca2-d3a7a1dde373 -->
@@ -309,34 +182,6 @@ gh pr merge --squash --delete-branch
 
 **Done when:** `gh pr list --state merged` shows two pull requests.
 
-## Step 3: an issue and a release
-<!-- bite: 6ed2d9b9-4945-4f6b-b9a8-ca5e47692640 -->
-
-```bash
-gh issue create --title "Add a Sunday menu" --body "Customers keep asking what we serve on Sundays."
-gh issue list
-git pull
-gh release create v0.3.0 --generate-notes
-git fetch --tags
-gh release list
-```
-
-`--generate-notes` writes the release notes from the pull requests merged since `v0.2.0`. GitHub makes the `v0.3.0` tag; `git fetch --tags` brings it to your laptop.
-
-**Done when:** `gh release list` shows `v0.3.0` as Latest, and `git tag` lists it.
-
-## Step 4: ask the API
-<!-- bite: 6a1243c3-db20-4569-90a3-3a8fae9e226e -->
-
-```bash
-gh api repos/{owner}/{repo}/commits --jq '.[0].commit.message'
-gh api repos/{owner}/{repo} --jq '.stargazers_count, .default_branch'
-```
-
-`{owner}` and `{repo}` are filled in from the current folder's remote. `--jq` picks fields out of the JSON answer.
-
-**Done when:** the first command prints your latest commit's message, the squashed "feat: add a large zobo".
-
 ## Your repo so far
 <!-- bite: 9f6503b2-24bc-4df0-bd50-61590b4b145a -->
 
@@ -345,7 +190,7 @@ mama-put-menu/
 └── prices.csv      + zobo (large),500
 ```
 
-On GitHub: two merged pull requests, issue #1 "Add a Sunday menu", release `v0.3.0`.
+On GitHub: two merged pull requests, the one from the website and the one from the terminal.
 
 ---
 
@@ -363,35 +208,7 @@ Try each one before you open the answer.
 
    </details>
 
-2. <!-- q: mcq id="08ef0766" -->
-   A workflow run failed and you want only the logs of the steps that failed. Which command?
-
-   - [ ] `gh run list`
-   - [ ] `gh run watch`
-   - [x] `gh run view --log-failed`
-   - [ ] `gh pr checks`
-
-   <details><summary>Answer</summary>
-
-   `gh run view --log-failed`. It prints only the failed steps' output, which is the fastest way to the cause.
-
-   </details>
-
-3. <!-- q: mcq id="031086ca" -->
-   Which of these jobs belong to `git` rather than `gh`? Choose all that apply.
-
-   - [x] Rebasing your branch onto `main`
-   - [x] Stashing your changes
-   - [ ] Approving a pull request
-   - [ ] Creating a GitHub release
-
-   <details><summary>Answer</summary>
-
-   Rebase and stash. If a command changes commits, it's `git`. Pull requests and releases are GitHub ideas, so they belong to `gh`.
-
-   </details>
-
-4. <!-- q: mcq id="4958248e" -->
+2. <!-- q: mcq id="4958248e" -->
    What does `gh pr merge 42 --auto --squash` do?
 
    - [ ] Merges straight away, even if CI is failing
@@ -405,7 +222,7 @@ Try each one before you open the answer.
 
    </details>
 
-5. <!-- q: exact id="bcff95cf" answer="gh auth setup-git" -->
+3. <!-- q: exact id="bcff95cf" answer="gh auth setup-git" -->
    HTTPS pushes keep asking for a password. Which `gh` command makes `gh` Git's credential helper, so the token is handed to `git` for you?
 
    <details><summary>Answer</summary>
@@ -414,21 +231,33 @@ Try each one before you open the answer.
 
    </details>
 
+4. <!-- q: mcq id="c2e8a5f1" -->
+   Your branch has one commit, `feat: add a large zobo`, and you run `gh pr create --fill`. What does `--fill` do?
+
+   - [ ] Fills the branch with the latest commits from `main`
+   - [x] Uses the commit message as the pull request's title and body
+   - [ ] Merges the pull request as soon as it opens
+   - [ ] Opens the browser form for you to fill in
+
+   <details><summary>Answer</summary>
+
+   It uses the commit message as the title and body, so you don't type them again. `--web` is the one that opens the browser form.
+
+   </details>
+
 ## Before moving on
-<!-- bite: 6669b026-bd95-4f2e-8ad7-5c44f527d985 -->
+<!-- bite: 28945a55-a776-4a5e-8a3e-4b5bd1526867 -->
 
-`git` talks to repositories; `gh` talks to GitHub: pull requests, checks, issues, releases and the raw API. Together they make the whole loop a few commands.
+`gh` talks to GitHub the way `git` talks to a repository: a pull request can be opened, watched, checked out and merged without the browser.
 
-**Next:** [[git/18-power-tools|Power Tools]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
+**Next:** [[git/17-the-github-cli-2|The GitHub CLI 2]]. Pull requests are only part of GitHub. Next you open an issue, cut a release and ask the API directly, and see exactly where `gh` stops and `git` takes over.
 
 ## Related
 <!-- bite: e41b0d4d-c8f0-4fcb-b8fd-08ce28098b89 -->
 
+- [[git/17-the-github-cli-2|The GitHub CLI 2]] — issues, CI runs, releases and `gh api`
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — the rules `gh pr merge` has to satisfy
 - [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
-- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what `gh release create` is publishing
-- [[devops/05-ci-cd/12-troubleshooting-workflows|Troubleshooting Workflows]] — where `gh run view --log-failed` leads
-- [[devops/01-linux/03-file-operations|File Operations (Linux)]] — the pipes and filters `--jq` output feeds into
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -436,4 +265,4 @@ Try each one before you open the answer.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Pull requests, issues, releases, CI runs and the raw API, from the terminal — without the browser round-trip that breaks your flow. **Position:** Lesson 17 of 19, step 16 of the practice repository. Needs a GitHub account and `gh`.
+**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Setting it up, repositories and pull requests from the terminal. Part 1 of 2 on the GitHub CLI. **Position:** Lesson 17 of 19, step 16 of the practice repository. Needs a GitHub account and `gh`.

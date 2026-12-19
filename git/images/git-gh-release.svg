@@ -1,0 +1,38 @@
+<svg role="img" width="658pt" height="72pt"
+ viewBox="0.00 0.00 658.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>gh release create makes a new tag on GitHub only; git tag on your laptop does not list it until git fetch --tags brings it down.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 640.14,-54 640.14,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M135.66,-36C135.66,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 135.66,0 135.66,0 141.66,0 147.66,-6 147.66,-12 147.66,-12 147.66,-24 147.66,-24 147.66,-30 141.66,-36 135.66,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="73.83" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">gh release create v0.3.0</text>
+<text xml:space="preserve" text-anchor="middle" x="73.83" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">tag made on GitHub</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M306.82,-36C306.82,-36 199.66,-36 199.66,-36 193.66,-36 187.66,-30 187.66,-24 187.66,-24 187.66,-12 187.66,-12 187.66,-6 193.66,0 199.66,0 199.66,0 306.82,0 306.82,0 312.82,0 318.82,-6 318.82,-12 318.82,-12 318.82,-24 318.82,-24 318.82,-30 312.82,-36 306.82,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="253.24" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git tag on your laptop</text>
+<text xml:space="preserve" text-anchor="middle" x="253.24" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">v0.3.0 not there yet</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M148.27,-18C158.02,-18 168.03,-18 177.8,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="177.56,-20.8 185.56,-18 177.56,-15.2 177.56,-20.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M441.23,-36C441.23,-36 370.82,-36 370.82,-36 364.82,-36 358.82,-30 358.82,-24 358.82,-24 358.82,-12 358.82,-12 358.82,-6 364.82,0 370.82,0 370.82,0 441.23,0 441.23,0 447.23,0 453.23,-6 453.23,-12 453.23,-12 453.23,-24 453.23,-24 453.23,-30 447.23,-36 441.23,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="406.02" y="-12.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git fetch &#45;&#45;tags</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M319.06,-18C329.1,-18 339.4,-18 349.22,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="348.95,-20.8 356.95,-18 348.95,-15.2 348.95,-20.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M610.14,-36C610.14,-36 505.23,-36 505.23,-36 499.23,-36 493.23,-30 493.23,-24 493.23,-24 493.23,-12 493.23,-12 493.23,-6 499.23,0 505.23,0 505.23,0 610.14,0 610.14,0 616.14,0 622.14,-6 622.14,-12 622.14,-12 622.14,-24 622.14,-24 622.14,-30 616.14,-36 610.14,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="557.68" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git tag</text>
+<text xml:space="preserve" text-anchor="middle" x="557.68" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">v0.1.0, v0.2.0, v0.3.0</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M453.56,-18C463.02,-18 473.19,-18 483.32,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="483.08,-20.8 491.08,-18 483.08,-15.2 483.08,-20.8"/>
+</g>
+</g>
+</svg>

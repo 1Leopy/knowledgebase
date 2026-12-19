@@ -319,7 +319,7 @@ gofmt -w .        # rewrite them
 
 Go uses tabs, brace placement is fixed, and there is no config file. Every Go codebase looks the same. Whether you like the choices is beside the point — the language removed a category of argument, permanently, and the time saved is real. `go fmt ./...` from worked example 2 is the same formatter reached through the `go` command.
 
-Wire it into a pre-commit hook the same way as any other check → [[git/19-hooks-and-signing|Hooks and Signing]].
+Wire it into a pre-commit hook the same way as any other check → [[git/19-hooks-and-signing-1|Hooks and Signing 1]].
 
 **Done when** `gofmt -l .` in `menu/` prints nothing, and you can say which command you would run to fix it if it printed `main.go`.
 

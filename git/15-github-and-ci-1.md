@@ -9,7 +9,7 @@ id: 7f8bb123-c851-4949-a99a-4f940264160d
 ## Before you start
 <!-- bite: c02e5129-8369-4934-b70e-1eaeefab3183 -->
 
-You need [[git/14-branching-strategies|Branching Strategies]] done: `CONTRIBUTING.md` on `main`. You also need a free GitHub account, and a way to push to it: an SSH key added to GitHub under **Settings → SSH and GPG keys** (make one with `ssh-keygen -t ed25519` if `~/.ssh/id_ed25519.pub` doesn't exist).
+You need [[git/14-branching-strategies-2|Branching Strategies 2]] done: `CONTRIBUTING.md` on `main`. You also need a free GitHub account, and a way to push to it: an SSH key added to GitHub under **Settings → SSH and GPG keys** (make one with `ssh-keygen -t ed25519` if `~/.ssh/id_ed25519.pub` doesn't exist).
 
 After this lesson you will be able to:
 
@@ -379,8 +379,8 @@ GitHub adds rules on top of Git: branch protection, code owners, a merge strateg
 <!-- bite: 27687957-74ac-4fcb-9563-b13e3362cdaf -->
 
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — Git inside the pipeline, and the ruleset that makes the check count
-- [[git/14-branching-strategies|Branching Strategies]] — what the protection rules are protecting
-- [[git/17-the-github-cli|The GitHub CLI]] — every rule on this page, driven from the terminal
+- [[git/14-branching-strategies-1|Branching Strategies 1]] — what the protection rules are protecting
+- [[git/17-the-github-cli-1|The GitHub CLI 1]] — every rule on this page, driven from the terminal
 - [[git/index|Git course map]]
 
 ## About this lesson

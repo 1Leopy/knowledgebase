@@ -62,15 +62,19 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 13. [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1: Commit Messages]]: writing commit messages people and tools can read.
 14. [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2: Keeping a Repository Clean and Safe]]: tidy commits and branches, safe force pushes, and keeping secrets out.
-14. [[git/14-branching-strategies|Branching Strategies]]: the common ways teams organise their branches, and naming them.
+14. [[git/14-branching-strategies-1|Branching Strategies 1: GitHub Flow, Forks and Branch Names]]: the simple way most teams organise their branches, contributing through a fork, and naming branches.
+15. [[git/14-branching-strategies-2|Branching Strategies 2: GitFlow, Trunk-Based and Choosing]]: the strategies for scheduled releases and for shipping many times a day, and choosing between them.
 15. [[git/15-github-and-ci-1|GitHub and CI 1: Branch Rules, Reviews and a First Check]]: putting the project on GitHub, the rules you can put on the main branch, code owners, pull requests, and a check that runs on every change.
 16. [[git/16-github-and-ci-2|GitHub and CI 2: Git in the Pipeline, and Protecting Main]]: what Git looks like inside an automatic check, and making the main branch refuse a change that fails it.
-17. [[git/17-the-github-cli|The GitHub CLI (`gh`)]]: doing everything from notes 15–16 from the terminal instead of the website.
+17. [[git/17-the-github-cli-1|The GitHub CLI 1: Set-up and Pull Requests]]: doing the pull requests from notes 15–16 from the terminal instead of the website.
+18. [[git/17-the-github-cli-2|The GitHub CLI 2: Issues, Releases and the API]]: issues, CI runs, releases and anything else GitHub does, from the terminal.
 
 ### Occasional tools
 
-18. [[git/18-power-tools|Power Tools]]: a project inside a project, several branches checked out at once, and copying single commits between branches.
-19. [[git/19-hooks-and-signing|Hooks and Signing]]: running checks automatically before each commit, and proving a commit really came from you.
+18. [[git/18-power-tools-1|Power Tools 1: Worktrees and Cherry-Pick]]: several branches checked out at once, and copying single commits between branches.
+19. [[git/18-power-tools-2|Power Tools 2: Patches and Submodules]]: sending a commit as a file, and a project inside a project.
+19. [[git/19-hooks-and-signing-1|Hooks and Signing 1: Hooks]]: running checks automatically before each commit.
+20. [[git/19-hooks-and-signing-2|Hooks and Signing 2: Signing Commits and Tags]]: proving a commit really came from you, and the signed 1.0.0 release.
 
 ## For quick lookup
 

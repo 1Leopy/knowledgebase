@@ -275,6 +275,6 @@ You can choose and place a credential, diagnose a 401/403 by working four causes
 - [[devops/06-secret-management/01-secret-management|Secret Management]] — where credentials should live
 - [[devops/05-ci-cd/10-pipeline-security|Pipeline Security]] — secrets in a pipeline
 - [[git/09-remotes-and-collaboration|Git Remotes and Collaboration]] — SSH versus HTTPS, which Git dependencies depend on
-- [[git/17-the-github-cli|The GitHub CLI]] — `gh auth`, and the token it manages
+- [[git/17-the-github-cli-1|The GitHub CLI 1]] — `gh auth`, and the token it manages
 - [[devops/03-docker/04-multi-stage-builds|Multi-Stage Builds]] — keeping credentials out of image layers
 - [[tools/npm/index|the npm folder]]

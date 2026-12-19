@@ -274,7 +274,7 @@ A remote is another copy of the repository, and `origin/main` is your laptop's m
 ## Related
 <!-- bite: bbe1d025-52ab-4cce-9941-99339a3f1f24 -->
 
-- [[git/14-branching-strategies|Branching Strategies]] — the forking workflow in full
+- [[git/14-branching-strategies-1|Branching Strategies 1]] — the forking workflow in full
 - [[git/15-github-and-ci-1|GitHub and CI 1]] — the rules a remote enforces on push
 - [[git/04-branching|Branching]] — tracking branches
 - [[git/index|Git course map]]

@@ -281,14 +281,14 @@ Try each one before you open the answer.
 
 Keep each commit to one working change, delete branches once they're merged, keep junk out with `.gitignore`, and force-push only with `--force-with-lease`. When a secret is committed, rotate it first; cleaning the history comes after.
 
-**Next:** [[git/14-branching-strategies|Branching Strategies]]. You've been branching whenever it felt right. Next you choose a strategy for the menu, write it down, and follow it for one change.
+**Next:** [[git/14-branching-strategies-1|Branching Strategies 1]]. You've been branching whenever it felt right. Next you choose a strategy for the menu, write it down, and follow it for one change.
 
 ## Related
 <!-- bite: de3b77c2-4d30-4b42-a758-c454ad7880cc -->
 
 - [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — Conventional Commits and the seven rules
 - [[git/10-investigating-history-2|Investigating History 2]] — why every commit should leave the code working
-- [[git/19-hooks-and-signing|Hooks and Signing]] — a pre-commit scanner that stops secrets going in
+- [[git/19-hooks-and-signing-1|Hooks and Signing 1]] — a pre-commit scanner that stops secrets going in
 - [[git/index|Git course map]]
 
 ## About this lesson

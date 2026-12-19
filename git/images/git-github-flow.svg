@@ -1,0 +1,48 @@
+<svg role="img" width="1029pt" height="72pt"
+ viewBox="0.00 0.00 1029.00 72.00" xmlns="http://www.w3.org/2000/svg">
+<title>One GitHub Flow cycle: branch from main, commit, push, merge with no fast-forward, then delete the branch locally and on the remote.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 54)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-54 1010.8,-54 1010.8,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M151.41,-36C151.41,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 151.41,0 151.41,0 157.41,0 163.41,-6 163.41,-12 163.41,-12 163.41,-24 163.41,-24 163.41,-30 157.41,-36 151.41,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="81.71" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git switch &#45;c feat/price&#45;suya</text>
+<text xml:space="preserve" text-anchor="middle" x="81.71" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">from main</text>
+</g>
+<g id="node2" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M384.07,-36C384.07,-36 215.41,-36 215.41,-36 209.41,-36 203.41,-30 203.41,-24 203.41,-24 203.41,-12 203.41,-12 203.41,-6 209.41,0 215.41,0 215.41,0 384.07,0 384.07,0 390.07,0 396.07,-6 396.07,-12 396.07,-12 396.07,-24 396.07,-24 396.07,-30 390.07,-36 384.07,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="299.74" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">e3ad92f &#160;feat: price suya at 1000</text>
+<text xml:space="preserve" text-anchor="middle" x="299.74" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">pushed to origin</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M163.76,-18C173.57,-18 183.7,-18 193.79,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="193.52,-20.8 201.52,-18 193.52,-15.2 193.52,-20.8"/>
+</g>
+<g id="node3" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M612.23,-36C612.23,-36 448.07,-36 448.07,-36 442.07,-36 436.07,-30 436.07,-24 436.07,-24 436.07,-12 436.07,-12 436.07,-6 442.07,0 448.07,0 448.07,0 612.23,0 612.23,0 618.23,0 624.23,-6 624.23,-12 624.23,-12 624.23,-24 624.23,-24 624.23,-30 618.23,-36 612.23,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">e67bb05 &#160;Merge feat/price&#45;suya</text>
+<text xml:space="preserve" text-anchor="middle" x="530.15" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">&#45;&#45;no&#45;ff: two parents, pushed</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M396.61,-18C406.42,-18 416.41,-18 426.29,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="426.2,-20.8 434.2,-18 426.2,-15.2 426.2,-20.8"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M778.89,-36C778.89,-36 676.23,-36 676.23,-36 670.23,-36 664.23,-30 664.23,-24 664.23,-24 664.23,-12 664.23,-12 664.23,-6 670.23,0 676.23,0 676.23,0 778.89,0 778.89,0 784.89,0 790.89,-6 790.89,-12 790.89,-12 790.89,-24 790.89,-24 790.89,-30 784.89,-36 778.89,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="727.56" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">branch deleted</text>
+<text xml:space="preserve" text-anchor="middle" x="727.56" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">locally and on origin</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M624.85,-18C634.77,-18 644.74,-18 654.36,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="654.33,-20.8 662.33,-18 654.33,-15.2 654.33,-20.8"/>
+</g>
+<g id="node5" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M980.8,-36C980.8,-36 842.89,-36 842.89,-36 836.89,-36 830.89,-30 830.89,-24 830.89,-24 830.89,-12 830.89,-12 830.89,-6 836.89,0 842.89,0 842.89,0 980.8,0 980.8,0 986.8,0 992.8,-6 992.8,-12 992.8,-12 992.8,-24 992.8,-24 992.8,-30 986.8,-36 980.8,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="911.84" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git ls&#45;remote &#45;&#45;heads origin</text>
+<text xml:space="preserve" text-anchor="middle" x="911.84" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">only main</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M791.29,-18C800.91,-18 811,-18 821.07,-18"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="820.78,-20.8 828.78,-18 820.78,-15.2 820.78,-20.8"/>
+</g>
+</g>
+</svg>

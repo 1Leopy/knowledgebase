@@ -270,7 +270,7 @@ A good message says what kind of change it is, what it does in under 50 characte
 
 - [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]] — commit and branch hygiene, force pushes and secrets
 - [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what conventional commits let you automate
-- [[git/19-hooks-and-signing|Hooks and Signing]] — enforcing these conventions mechanically
+- [[git/19-hooks-and-signing-1|Hooks and Signing 1]] — enforcing these conventions mechanically
 - [[git/10-investigating-history-1|Investigating History 1]] — the payoff for hygiene, a year later
 - [[git/index|Git course map]]
 

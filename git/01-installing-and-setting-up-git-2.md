@@ -301,7 +301,7 @@ Every `git config --global` lands in `~/.gitconfig`, and `--show-origin` tells y
 
 - [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] — install, identity and the three config levels
 - [[git/02-your-first-commits|Your First Commits]] — the first things saved into this repository
-- [[git/19-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
+- [[git/19-hooks-and-signing-2|Hooks and Signing 2]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
 - [[git/index|Git course map]]
 
 ## About this lesson

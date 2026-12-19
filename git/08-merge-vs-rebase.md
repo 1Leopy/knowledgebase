@@ -340,7 +340,7 @@ Merge keeps what really happened, forks and all; rebase rewrites it into a strai
 
 - [[git/06-merging|Merging]] — the mechanics of one option
 - [[git/07-rebasing|Rebasing]] — the mechanics of the other
-- [[git/14-branching-strategies|Branching Strategies]] — the team context that settles most of these calls
+- [[git/14-branching-strategies-1|Branching Strategies 1]] — the team context that settles most of these calls
 - [[git/index|Git course map]]
 
 ## About this lesson

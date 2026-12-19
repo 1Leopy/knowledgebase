@@ -1,0 +1,41 @@
+<svg role="img" width="431pt" height="238pt"
+ viewBox="0.00 0.00 431.00 238.00" xmlns="http://www.w3.org/2000/svg">
+<title>With core.hooksPath set to .githooks, the pre-commit hook refuses a bad price, the commit-msg hook refuses a message with no type, and a typed message with good prices is committed.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 220.33)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-220.33 412.57,-220.33 412.57,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M151.41,-119.16C151.41,-119.16 12,-119.16 12,-119.16 6,-119.16 0,-113.16 0,-107.16 0,-107.16 0,-95.16 0,-95.16 0,-89.16 6,-83.16 12,-83.16 12,-83.16 151.41,-83.16 151.41,-83.16 157.41,-83.16 163.41,-89.16 163.41,-95.16 163.41,-95.16 163.41,-107.16 163.41,-107.16 163.41,-113.16 157.41,-119.16 151.41,-119.16"/>
+<text xml:space="preserve" text-anchor="middle" x="81.7" y="-96.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">core.hooksPath = .githooks</text>
+</g>
+<g id="node2" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M382.57,-202.33C382.57,-202.33 215.41,-202.33 215.41,-202.33 209.41,-202.33 203.41,-196.33 203.41,-190.33 203.41,-190.33 203.41,-166 203.41,-166 203.41,-160 209.41,-154 215.41,-154 215.41,-154 382.57,-154 382.57,-154 388.57,-154 394.57,-160 394.57,-166 394.57,-166 394.57,-190.33 394.57,-190.33 394.57,-196.33 388.57,-202.33 382.57,-202.33"/>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-185.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">price abc</text>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-173.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">pre&#45;commit runs check&#45;prices.sh</text>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-160.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">refused, no commit</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.82,-119.8C160.42,-128.96 191.79,-140.18 220.16,-150.33"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="218.96,-152.87 227.43,-152.93 220.84,-147.6 218.96,-152.87"/>
+</g>
+<g id="node3" class="node">
+<path fill="#fee2e2" stroke="#1f2933" stroke-width="1.3" d="M352.19,-125.33C352.19,-125.33 245.79,-125.33 245.79,-125.33 239.79,-125.33 233.79,-119.33 233.79,-113.33 233.79,-113.33 233.79,-89 233.79,-89 233.79,-83 239.79,-77 245.79,-77 245.79,-77 352.19,-77 352.19,-77 358.19,-77 364.19,-83 364.19,-89 364.19,-89 364.19,-113.33 364.19,-113.33 364.19,-119.33 358.19,-125.33 352.19,-125.33"/>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-108.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">message stuff</text>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-96.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">commit&#45;msg: no type</text>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-83.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">refused, no commit</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M163.79,-101.16C183.56,-101.16 204.6,-101.16 224.02,-101.16"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="223.9,-103.97 231.9,-101.17 223.9,-98.37 223.9,-103.97"/>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M367.94,-48.33C367.94,-48.33 230.04,-48.33 230.04,-48.33 224.04,-48.33 218.04,-42.33 218.04,-36.33 218.04,-36.33 218.04,-12 218.04,-12 218.04,-6 224.04,0 230.04,0 230.04,0 367.94,0 367.94,0 373.94,0 379.94,-6 379.94,-12 379.94,-12 379.94,-36.33 379.94,-36.33 379.94,-42.33 373.94,-48.33 367.94,-48.33"/>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-31.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">message chore: test hooks</text>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-19.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">good prices</text>
+<text xml:space="preserve" text-anchor="middle" x="298.99" y="-6.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">committed</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M134.82,-82.53C160.42,-73.37 191.79,-62.15 220.16,-52"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="220.84,-54.73 227.43,-49.4 218.96,-49.46 220.84,-54.73"/>
+</g>
+</g>
+</svg>

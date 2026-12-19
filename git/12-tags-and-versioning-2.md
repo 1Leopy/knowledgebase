@@ -332,7 +332,7 @@ Version numbers promise something: major breaks, minor adds, patch fixes. A chan
 - [[git/12-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags and `git describe`
 - [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the commit types that drive an automated version bump
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — tagging and releasing from a pipeline
-- [[git/17-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
+- [[git/17-the-github-cli-2|The GitHub CLI 2]] — `gh release create --generate-notes` in context
 - [[git/index|Git course map]]
 
 ## About this lesson

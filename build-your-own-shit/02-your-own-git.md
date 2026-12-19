@@ -259,6 +259,6 @@ Compare with what you learned in [[git/index|the git course]] — the difference
 <!-- bite: 071701ad-99eb-4075-bb9b-e4d313d99a0f -->
 - [[git/05-how-git-works|How Git Actually Works]] — the specification for this project
 - [[git/03-the-three-trees|The Three Trees]] — what the index milestone implements
-- [[git/18-power-tools|Git: Power Tools]] — what you're choosing not to build
+- [[git/18-power-tools-1|Git: Power Tools 1]] and [[git/18-power-tools-2|2]] — what you're choosing not to build
 - [[dsa/02-data-structures/09-graphs/index|Graphs]] — the merge-base problem
 - [[build-your-own-shit/index|build-your-own-shit]]

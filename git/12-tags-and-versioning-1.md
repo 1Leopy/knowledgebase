@@ -219,7 +219,7 @@ A tag is a permanent name for one commit; an annotated tag also records who made
 
 - [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what the version numbers promise, and changelogs between tags
 - [[git/05-how-git-works|How Git Works]] — the tag object next to commits, trees and blobs
-- [[git/19-hooks-and-signing|Hooks and Signing]] — signed tags
+- [[git/19-hooks-and-signing-2|Hooks and Signing 2]] — signed tags
 - [[git/index|Git course map]]
 
 ## About this lesson
