@@ -32,6 +32,17 @@ Think of building a short film from shots. A tween is one shot: this object move
 
 **Where the analogy stops working.** A film is fixed once edited. Page animation answers to the live page: it can be tied to scroll position, interrupted by a user, or played differently for someone who has asked for reduced motion, because the browser is performing it, not playing back a recording.
 
+## The key ideas, before you start
+<!-- bite: 8c3f4442-b28a-4887-bb13-27918f2bc865 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A tween moves one value over time.** It takes something from one value to another, and the ease decides how it speeds up and slows down (lesson 03).
+2. **A timeline puts tweens in order.** A whole sequence lives in one place, so changing one step moves everything after it (lesson 04).
+3. **Animation can follow the scroll.** ScrollTrigger starts, pauses or scrubs an animation as the reader scrolls the page (lesson 05).
+4. **In React, animations must be cleaned up.** When a component leaves the page, its animations have to stop with it, or they keep running and pile up (lesson 07).
+5. **Some people need less movement.** Many devices let a person ask for reduced motion, and a good site listens and calms its animations down (lesson 08).
+
 ## What you'll learn in this subject
 <!-- bite: 79b9559b-3457-4015-b889-e5c441e1ec0e -->
 

@@ -32,6 +32,17 @@ Think of a theatre stage. Objects sit on the stage, lights shine on them, and a 
 
 **Where the analogy stops working.** A real stage is lit by real lamps whether anyone watches or not. A Three.js scene exists only as the drawing happens, frame by frame, on a canvas — stop drawing, and there is no picture left at all.
 
+## The key ideas, before you start
+<!-- bite: c8995b8a-7c44-4fcb-a75a-e42da135bd09 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A scene, a camera and a renderer.** You place objects in a scene, and the renderer draws what the camera sees onto the page (lesson 02).
+2. **A mesh is a shape plus a material.** The shape says where the surface is; the material says how it looks (lesson 03).
+3. **Most materials need light.** Without a light in the scene, most objects show up black (lesson 04).
+4. **The animation loop redraws every frame.** Things move by changing a little, then the whole scene is drawn again many times a second (lesson 05).
+5. **The same scene can be written in React.** React Three Fiber lets you describe objects, lights and the camera as React components (lesson 09).
+
 ## What you'll learn in this subject
 <!-- bite: c3bb766f-a5ba-4faa-bdf7-356db84b90f3 -->
 

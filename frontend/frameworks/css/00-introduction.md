@@ -36,6 +36,16 @@ Think of a web page's content as the words and furniture in a room. Styling is t
 
 **Where the analogy stops working.** Paint a wall once and it stays painted. Styling rules, by contrast, keep reacting: the same page can be restyled for a narrow phone screen or a dark theme without changing its content, because the browser applies the rules to the content every time it draws the page.
 
+## The key ideas, before you start
+<!-- bite: f08117c6-02a6-4726-aa3b-bc8ca70751a2 -->
+
+Four ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A build step turns what you write into the CSS the browser gets.** Tailwind, Sass and scoped classes all pass through it, so setting it up comes first (lesson 01).
+2. **Plain CSS is global, so styles can clash.** Every rule can reach the whole page; CSS Modules fix that by renaming each file's classes so they belong to that file alone (lesson 02).
+3. **Tailwind styles with small ready-made classes.** You put classes for spacing, colour and size straight in the markup, and only the classes you use are shipped (lesson 03).
+4. **Sass adds what CSS once lacked.** Nesting, reusable chunks and functions are written in Sass and turned back into plain CSS (lesson 04).
+
 ## What you'll learn in this subject
 <!-- bite: fc2d086c-49df-4341-8b24-5631c5777565 -->
 

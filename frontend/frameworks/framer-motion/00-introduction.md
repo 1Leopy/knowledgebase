@@ -34,6 +34,17 @@ That is the declarative idea: animation expressed as props that stay in sync wit
 
 **Where the analogy stops working.** A dancer tires and can improvise. The library does exactly what the described poses and timing say, every render, and if the description is wrong it will faithfully animate the wrong thing.
 
+## The key ideas, before you start
+<!-- bite: 6552429c-cff9-4a2a-b5ef-c0d80d8f88d6 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **You describe states, not frames.** You say how something looks at the start and the end, and Motion animates the in-between (lesson 03).
+2. **Variants are named states children can follow.** Give the menu a "shown" state and each dish in it can animate in, one after another (lesson 05).
+3. **Leaving needs help.** React removes an element at once, so AnimatePresence keeps it on screen until its exit animation finishes (lesson 06).
+4. **Layout changes can animate too.** When an item moves or changes size, Motion slides it to its new place instead of letting it jump (lesson 07).
+5. **Some people need less movement.** Many devices let a person ask for reduced motion, and a good site listens and calms its animations down (lesson 09).
+
 ## What you'll learn in this subject
 <!-- bite: 3fbd29b4-b6db-4a68-9c1e-d0a84f4616f4 -->
 

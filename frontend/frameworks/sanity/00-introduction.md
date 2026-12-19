@@ -32,6 +32,17 @@ Think of a restaurant's stores, separate from its dining room. Editors stock and
 
 **Where the analogy stops working.** Stock on a shelf is finished goods. Sanity content is structured documents described by a schema you write, which also becomes the form editors fill in — so what goes on the shelf is shaped by your design, not just bought in.
 
+## The key ideas, before you start
+<!-- bite: 0e8fa815-7445-4470-a26a-bcadd0618bc3 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Content lives apart from the site.** Editors write in Sanity's studio, and the website fetches the content when it needs it (lesson 02).
+2. **A schema shapes the content.** You describe each kind of document, such as a dish with a name, price and picture, and the studio builds the editing form from it (lesson 02).
+3. **GROQ asks for exactly what you need.** One query picks the documents and the fields the page uses, and nothing more (lesson 03).
+4. **Rich text is stored as data, not HTML.** Portable Text keeps headings, links and images as structured pieces, so each site decides how to draw them (lesson 04).
+5. **Publishing can refresh the site.** When an editor publishes, the Next.js site is told to rebuild the affected pages, and drafts can be previewed before anyone else sees them (lessons 05 and 06).
+
 ## What you'll learn in this subject
 <!-- bite: dad26ccf-a16b-4023-9148-f10928db7b71 -->
 

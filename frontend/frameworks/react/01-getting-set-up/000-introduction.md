@@ -30,6 +30,17 @@ Think of a React component as a recipe card for one small piece of a page. The c
 
 **Where the analogy stops working.** A recipe card does not decide which pages a whole application has, where data is fetched from, or how the finished app is deployed. React on its own also does not: those surrounding decisions are yours to make, or to leave to a framework built on React.
 
+## The key ideas, before you start
+<!-- bite: 84a1fe65-04be-42d9-b988-388a812ac5a8 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The screen follows the data.** You describe what the page should look like for the current data, and React works out what to change on the screen (lesson 002).
+2. **Pages are built from components.** A component is a small reusable piece, such as a dish card, and props pass data into it (lessons 006 and 007).
+3. **State is data that changes.** When the cart changes, React draws the parts of the page that depend on it again (lessons 012 and 013).
+4. **Effects are for the outside world.** Talking to a server or starting a timer goes in an effect; ordinary calculations do not (lesson 014).
+5. **Where the page gets built is a choice.** A page can be drawn in the browser, on the server, or ahead of time, and each choice changes speed and freshness (lessons 042 to 044).
+
 ## What you'll learn in this subject
 <!-- bite: 9b17d3bd-ea37-47ef-a6a1-0ad69467a696 -->
 

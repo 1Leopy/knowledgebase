@@ -32,6 +32,17 @@ Think of React as the person who arranges the furniture in one room. Next.js is 
 
 **Where the analogy stops working.** A building does not redraw its rooms when the furniture moves. Next.js still relies on React components to describe what each page shows for the current data, and on the browser to display the result; it adds the structure around those components, not a replacement for them.
 
+## The key ideas, before you start
+<!-- bite: c82595db-9bd9-444a-9b01-c04e3646495f -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Next.js is React with the rest of the app added.** Everything you know about components and state still applies; Next.js adds pages, routing, server rendering and deployment (lesson 001).
+2. **Folders are addresses.** A page file inside a folder becomes the page at that address, so the folder tree is the site map (lessons 009 and 010).
+3. **Components run on the server unless you say otherwise.** Only the pieces marked for the client run in the browser, which keeps the download small (lessons 042 and 043).
+4. **Server code can live beside the pages.** Server actions and route handlers let a form or a webhook run code on the server inside the same project (lesson 045).
+5. **Caching decides how fresh a page is.** Next.js keeps results to stay fast, and you tell it when data has changed so it fetches again (lesson 046).
+
 ## What you'll learn in this subject
 <!-- bite: 2e96c2a6-d639-4d28-8d7a-237219879c88 -->
 
