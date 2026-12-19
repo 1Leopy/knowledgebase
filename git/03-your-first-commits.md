@@ -211,6 +211,4 @@ A commit is a snapshot of the whole project. `git add` chooses what goes in, `gi
 ## About this lesson
 <!-- bite: f0ad2afa-8161-4c5c-a4bd-1e7b1c88c328 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Beginner. **Covers:** `git add`, `git commit`, `git status`, `git log`, `git show` and a project `.gitignore`. **Position:** Lesson 3 of 28, step 2 of the practice repository (`mama-put-menu`).

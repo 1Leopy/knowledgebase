@@ -269,6 +269,4 @@ Git is installed once and set up once. Settings live at three levels, and the cl
 ## About this lesson
 <!-- bite: 1150fa7e-5487-4a3d-a6a9-dfd9fd006d20 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Beginner. **Covers:** Installing Git on Windows, macOS and Linux, the three config levels, the essential settings and aliases. Part 1 of 2 on installing and setting up Git. **Position:** Lesson 1 of 28; it sets up Git, and the practice repository (`mama-put-menu`) starts in lesson 02.

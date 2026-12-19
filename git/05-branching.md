@@ -273,6 +273,4 @@ A branch is a name pointing at a commit, and `HEAD` says which branch you're on.
 ## About this lesson
 <!-- bite: df9a04c9-5fa2-436d-baeb-bec77ca24f82 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Beginner. **Covers:** Creating, listing, switching and deleting branches; tracking branches and what `ahead`/`behind` mean; and how to get out of a detached HEAD. **Position:** Lesson 5 of 28, step 4 of the practice repository.

@@ -160,11 +160,6 @@ Lessons are written first and run later ([[COURSE-STANDARD#8. Hands-on by defaul
 | [[machine-learning/02-python-and-data-tools/07-visualisation-1/index\|Visualisation 1]] | `python3 labs/run.py visualisation-1` | uv (installs pandas, matplotlib); check the two saved PNGs by eye |
 | [[machine-learning/02-python-and-data-tools/08-visualisation-2/index\|Visualisation 2]] | `python3 labs/run.py visualisation-2` | uv (installs pandas, seaborn); check plots/eda.png by eye |
 | [[research/14-figures-tables-and-presenting-data-2\|Figures, Tables and Presenting Data 2: Readable Figures, Drawn from Data]] | `python3 labs/run.py weather-figures` | uv (installs matplotlib); look at the two saved figures by eye |
-| [[git/01-installing-and-setting-up-git-1\|Installing and Setting Up Git 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/02-installing-and-setting-up-git-2\|Installing and Setting Up Git 2]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/03-your-first-commits\|Your First Commits]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/04-the-three-trees\|The Three Trees — Working Directory, Index, HEAD]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/05-branching\|Branching]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/06-how-git-works\|How Git Actually Works]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/07-merging\|Merging]] | follow the Steps by hand in `~/git-practice` (uses `make-conflict.sh`); outputs differ only in hashes and dates | git 2.35+ |
 | [[git/08-rebasing\|Rebasing]] | follow the Steps by hand in `~/git-practice` (uses `make-messy-branch.sh`); outputs differ only in hashes and dates | git 2.35+ |

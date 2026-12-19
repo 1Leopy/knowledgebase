@@ -351,6 +351,4 @@ A file can be in three places at once: your folder, the staging area and the las
 ## About this lesson
 <!-- bite: 38136c11-11c3-40ac-82a8-33c92cd3644d -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Beginner. **Covers:** The most important mental model in Git, and the staging, committing and `.gitignore` mechanics that sit on top of it. **Position:** Lesson 4 of 28, step 3 of the practice repository.
