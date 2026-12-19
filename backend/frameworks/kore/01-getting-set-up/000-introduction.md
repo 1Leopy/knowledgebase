@@ -38,6 +38,17 @@ Kore's worker processes are drawn the same way: each runs with the least power p
 
 Where the analogy stops: a worker reaches exactly what the framework lets it reach. The picture explains the intention; how it is set up is lesson territory still to write.
 
+## The key ideas, before you start
+<!-- bite: a4cf0213-0ebd-4990-b0ec-9eaa6091aa4d -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Security comes first.** Kore runs its workers separated from each other with as few rights as possible, so one broken request does less harm (lesson 002).
+2. **Routes live in a config file.** The config lists each address and the C function that handles it (lesson 003).
+3. **Input is checked by validators.** Rules in the config check each parameter before your handler sees it (lessons 007 and 008).
+4. **PostgreSQL support is built in.** Kore talks to the database without blocking the worker while it waits (lessons 011 to 013).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: 9fb03344-3b68-46eb-afdb-2f867b0c31f3 -->
 

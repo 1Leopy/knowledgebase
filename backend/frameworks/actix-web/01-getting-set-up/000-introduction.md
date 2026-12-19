@@ -32,6 +32,17 @@ Think of a food stall with several serving counters, one per worker. Each counte
 
 The analogy stops at the till. An Actix Web worker is part of one program following your code, not a person making free choices in a separate business. It only shows this: separate workers, each with their own state.
 
+## The key ideas, before you start
+<!-- bite: f8ac2426-399e-459a-a207-c0551d3cfcfe -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Extractors pull typed data out of the request.** A handler asks for, say, an order body or a dish id, and Actix Web parses it or refuses the request (lesson 003).
+2. **Middleware wraps every request.** Logging, timing and checking who is calling are written once and run around all the handlers (lesson 004).
+3. **Shared state is handed to handlers.** The database pool and settings are set up once and shared with every worker (lesson 006).
+4. **Errors are values.** A handler returns either a reply or an error, and each error type knows which reply it becomes (lessons 009 and 010).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: ca555dcf-4ed2-49b2-b236-ff2928717c7f -->
 

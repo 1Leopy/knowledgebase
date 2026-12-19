@@ -30,6 +30,17 @@ Think of adding labelled signposts and rope barriers inside a building you alrea
 
 The analogy stops at the walls. Chi does not rebuild your server, store your data or write your handlers; it only directs requests and shares steps between routes. That smallness is the claim, and also the limit.
 
+## The key ideas, before you start
+<!-- bite: 6ca797c2-8538-4637-8ec8-7f73b699f8ac -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Chi is only a router.** Handlers are plain Go standard-library handlers, so anything written for the standard library works with Chi (lesson 002).
+2. **Route groups share middleware.** All the routes under one prefix, such as the kitchen's, can share the same checks (lessons 003 and 004).
+3. **Check what comes in before you trust it.** Every request body is checked at the door, so the rest of the code only ever sees a well-formed order (lessons 007 and 008).
+4. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 and 010).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: d05a2c15-9109-4eac-9ba1-75db843e93c6 -->
 

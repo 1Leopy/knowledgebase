@@ -36,6 +36,17 @@ net/http is fitted plumbing of exactly that kind. It arrives with Go itself, bec
 
 Where the analogy stops: fitted plumbing still needs decisions at each tap. net/http gives the server and router; what each route does, and which outside packages to add, are choices the lessons take one by one.
 
+## The key ideas, before you start
+<!-- bite: b9373378-3b46-478e-9204-a99a8077fe9c -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The standard library is enough.** A handler is any function that takes the request and a way to write the reply, and Go runs the server (lesson 002).
+2. **Every request runs at the same time as the others.** Go gives each request its own goroutine, so data shared between handlers needs care (lesson 002).
+3. **A route sends each request to one handler.** The address and method, such as asking for the menu, decide which function runs, and that function sends back the reply (lesson 003).
+4. **Middleware is a function that wraps a handler.** It takes a handler and returns a new one that does extra work before or after (lesson 004).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: ad861201-9ee8-4715-b5d1-d59c585190ed -->
 

@@ -32,6 +32,17 @@ Think of a fitted kitchen in a new flat. Cooker, sink and worktops arrive plumbe
 
 The analogy stops at the layout. Choosing a style inside the framework changes how code is organised, with real consequences. It only shows this: everyday server jobs are provided, app structure is not.
 
+## The key ideas, before you start
+<!-- bite: a5c4281f-76e0-4ad5-a16d-c5f674faf650 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Every request passes through a pipeline.** Middleware runs in the order you add it, each step handing the request to the next (lessons 002 and 005).
+2. **Two ways to write endpoints.** Minimal APIs map an address straight to a function; MVC controllers group endpoints into classes (lesson 004).
+3. **Dependency injection is built in.** Services are registered once at startup and handed to every endpoint that asks for them (lesson 007).
+4. **Check what comes in before you trust it.** Every request body is checked at the door, so the rest of the code only ever sees a well-formed order (lessons 008 and 009).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 016 and 017).
+
 ## What you'll learn in this subject
 <!-- bite: c0b8bd1e-9d18-41fd-882b-feee07b870e4 -->
 

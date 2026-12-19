@@ -40,6 +40,17 @@ Everything else at the table is yours to bring. Your own notebooks for keeping r
 
 The picture stops working where requests stop being simple. Signposts do not wait for a supplier, keep the books, or decide what to do when two customers want the last plate. Those are the database, validation, and business-rule jobs that this subject builds for you on top of Flask’s routing.
 
+## The key ideas, before you start
+<!-- bite: ad6d23c7-e2a1-477e-8f09-9e0537dbfa38 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Flask gives you routing and very little else.** Each address maps to a Python function, and you pick the other parts yourself (lessons 002 and 003).
+2. **Blueprints split the app into parts.** Menu, orders and accounts each get their own group of routes, joined into one app (lesson 005).
+3. **Check what comes in before you trust it.** Every request body is checked at the door, so the rest of the code only ever sees a well-formed order (lessons 007 and 008).
+4. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 and 010).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you will learn in this subject
 <!-- bite: 879aacf9-7e3f-4214-a42d-f12b332f06a6 -->
 

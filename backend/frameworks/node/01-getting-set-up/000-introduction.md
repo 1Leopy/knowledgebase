@@ -36,6 +36,17 @@ That is why this subject comes first, before any framework subject. Learn how th
 
 Where the analogy stops: a supply does not decide what you plug in. Below every framework is the built-in http module, and many plain Node.js servers never grow a framework. Same current; the wiring is your choice.
 
+## The key ideas, before you start
+<!-- bite: 7009579f-96c3-41db-83d1-5c74d8369385 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Node can be a web server on its own.** It hands you each request, and you read the address and method yourself to decide what runs (lessons 002 and 003).
+2. **You build middleware yourself.** A middleware is just a function that wraps a handler, doing its work before or after it (lesson 004).
+3. **Check what comes in before you trust it.** Every request body is checked at the door, so the rest of the code only ever sees a well-formed order (lessons 007 and 008).
+4. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 to 011).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 015 and 016).
+
 ## What you'll learn in this subject
 <!-- bite: c220f398-238b-49a1-b2ff-60ec58250e4d -->
 

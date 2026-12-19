@@ -32,6 +32,17 @@ Think of a small appliance you screw into an existing machine to give it one new
 
 The analogy stops at the fitting. civetweb is software inside your program, not hardware, and embedding it small does not settle how your own routes or rules are designed. It only shows this: one header, one source file, small on purpose.
 
+## The key ideas, before you start
+<!-- bite: 639580bb-4b13-4b07-9f63-0def68bae524 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The whole server is two files.** You add one header and one source file to your program, and it serves HTTP (lesson 002).
+2. **Handlers are callbacks.** You register a C function for an address, and civetweb calls it when a request arrives (lesson 003).
+3. **Requests run on several threads.** Two requests can be in your code at once, so anything they share needs a lock (lesson 002).
+4. **In C, every byte is yours to check.** Nothing stops a request from being longer than you expected, so every length is checked before it is copied (lessons 007 and 008).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: a85295d8-4c34-4378-95b4-f9ff694f5461 -->
 

@@ -34,6 +34,17 @@ Think of Go's standard web package as a plain kitchen that already works, and Gi
 
 Where the analogy stops: the tray really is Gin-shaped. Your handlers use Gin's context type, not the standard types, so helpers and tray come as a pair — you get a lot of helpers, but your code belongs to Gin.
 
+## The key ideas, before you start
+<!-- bite: 1d95a118-d4b9-408b-a806-d7a6a161562a -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Gin's context carries each request.** Every handler gets one context holding the request, the reply and anything earlier steps attached (lesson 002).
+2. **Binding reads and checks the body.** Gin fills a Go struct from the request and checks it against the rules written on its fields (lessons 007 and 008).
+3. **Middleware wraps every request.** Logging, timing and checking who is calling are written once and run around all the handlers (lesson 004).
+4. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 and 010).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: 9baf2263-a854-4e25-bc9d-815077a7f6f7 -->
 

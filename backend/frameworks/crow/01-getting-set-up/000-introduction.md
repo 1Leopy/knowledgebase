@@ -32,6 +32,17 @@ Think of a small market stall set up inside a building you already run. The stal
 
 The analogy stops at the rent. Crow is code included in your program, not a separate premises, and a thread pool is workers inside that program. The picture only shows the niche: a small API inside an existing C++ program.
 
+## The key ideas, before you start
+<!-- bite: e3e0f97b-ac3e-4871-a27d-9f6b07fc6353 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The whole framework is one header.** You include it and your C++ program becomes a web server (lesson 002).
+2. **Routes are checked when you compile.** Parameters in an address, such as a dish id, have types, and a mismatch is caught before the program runs (lesson 003).
+3. **Middleware is a type with before and after steps.** Each one runs before the handler and again after it (lesson 004).
+4. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 and 010).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: b44bbc47-b213-419c-8ac6-78519f952a3c -->
 

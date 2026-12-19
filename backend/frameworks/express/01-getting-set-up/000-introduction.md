@@ -38,6 +38,17 @@ That is the shape of an Express app. You decide who serves what, what the menu r
 
 The picture stops where software begins. In code, each step can pass a request on, change it, answer it, or hand a problem to the error handler, so the order you arrange becomes part of the behaviour. Waiting for a database has no physical equivalent either. The counter pictures routing and order, not the whole system.
 
+## The key ideas, before you start
+<!-- bite: aafd9da1-c29c-494b-aa0a-be7a91d8b057 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Express is a router plus a chain of middleware.** It matches each request to a handler and runs shared steps around it, and leaves every other design choice to you (lessons 002 to 004).
+2. **Check what comes in before you trust it.** Every request body is checked at the door, so the rest of the code only ever sees a well-formed order (lessons 007 and 008).
+3. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 and 010).
+4. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+5. **One thread serves everyone.** Node runs your code on a single thread with an event loop, so one slow calculation makes every other customer wait (lesson 077).
+
 ## What you will learn in this subject
 <!-- bite: aa1028ad-c185-41fc-9394-75946304dcb2 -->
 

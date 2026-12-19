@@ -38,6 +38,17 @@ The fitters never touch the walls. Ulfius is built on top of libmicrohttpd, so t
 
 Where the analogy stops: fittings do not serve anyone by themselves. Routes, JSON handling and the callback chain are still code you write and wire. The fitting makes the unit feel normal; it does not run the shop.
 
+## The key ideas, before you start
+<!-- bite: deadd8bc-eab5-41be-987b-61771f5b64ee -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Ulfius adds routing and JSON to libmicrohttpd.** The small HTTP server underneath stays the same; Ulfius gives each address its own callback (lessons 002 and 003).
+2. **Several callbacks can run for one address.** They run in priority order, so a login check can run before the real handler (lesson 004).
+3. **In C, every byte is yours to check.** Nothing stops a request from being longer than you expected, so every length is checked before it is copied (lessons 007 and 008).
+4. **Errors get one shape.** However something fails, the caller gets the same kind of error reply with the right status code (lessons 009 and 010).
+5. **A transaction keeps an order whole.** The order and its items are saved together or not at all, even when two customers order at the same moment (lessons 014 and 015).
+
 ## What you'll learn in this subject
 <!-- bite: 6e7fb810-9151-435f-b82c-2e4401e5332c -->
 
