@@ -45,11 +45,7 @@ Think of `gh` as the receptionist for GitHub while `git` does the hands-on work 
 ## Why it exists
 <!-- bite: 5421942a-90e1-4dc4-8315-2013bd6ce52f -->
 
-`git` predates GitHub and knows nothing about it. Pull requests, issues, reviews, Actions runs, releases — none of those are Git concepts. They're GitHub's, and until `gh` the only way to touch them was the web UI.
-
-That matters more than convenience. The browser round-trip — alt-tab, find the tab, wait for the SPA, click through — is where a train of thought dies. `gh pr create` from the branch you're already on skips all of it.
-
-The other half is scripting. `gh` is an authenticated GitHub API client that already knows who you are and which repo you're in, so `gh api` turns any GitHub data into something you can pipe into `jq`.
+Staying in the terminal is half of it. The other half is scripting. `gh` is an authenticated GitHub API client that already knows who you are and which repo you're in, so `gh api` turns any GitHub data into something you can pipe into `jq`.
 
 ## Setup
 <!-- bite: a1cc6b83-8f88-44dc-b79b-300f3f052a87 -->

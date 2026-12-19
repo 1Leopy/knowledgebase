@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a branching strategy is
 <!-- bite: a82a4b61-a324-4fb9-8903-3b1240ebe61f -->
 
-Without agreed rules, some people commit straight to `main`, others branch for every keystroke, pull requests sit unreviewed for days, and nobody can say whether `main` is safe to serve at any given moment. A branching strategy is a social contract: everyone on the team knows the rules for how branches are made, named and merged without asking.
+Without agreed rules, some people commit straight to `main`, others branch for every keystroke, pull requests sit unreviewed for days, and nobody can say whether `main` is safe to serve at any given moment. A branching strategy is the social contract that ends that: written once, known by everyone, never negotiated again.
 
 ## Think of it like this
 <!-- bite: 66ce4a7a-73bf-499c-b98a-41f5f124603a -->
@@ -40,11 +40,6 @@ It is like a school timetable: everyone knows where to be and when, so classes d
 1. **Branching strategy**: The team's agreed rules for how branches are made, named and merged. It settles how work reaches the main version.
 2. **Deployable**: Safe to put in front of users right now. A deployable `main` means the menu it holds is the one you would serve.
 3. **GitHub Flow**: The strategy of one always-deployable `main`, with short feature branches opened as pull requests, checked, merged and deleted.
-
-## Why strategy matters
-<!-- bite: bd77a61b-e930-4a6b-97bf-cff6d06bee62 -->
-
-Without an agreed branching strategy, teams develop inconsistent habits: some people work directly on main, others create branches for every keystroke, PRs sit unreviewed for days, and no one is sure if main is deployable at any given moment. A branching strategy is a social contract — everyone on the team knows the rules without asking.
 
 ## GitHub flow — simple, continuous deployment
 <!-- bite: 1cceca71-ce06-4b2c-9eb9-121613273cbb -->

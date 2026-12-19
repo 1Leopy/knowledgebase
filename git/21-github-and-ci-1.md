@@ -49,7 +49,7 @@ Think of a market gate with a checker. Deliveries for the main stall arrive thro
 ## Why branch protection matters
 <!-- bite: 09b1e644-cf34-417c-bfab-87b1ebca1706 -->
 
-Without protection, anyone with write access can push directly to `main`, force-push over history, or delete the branch. Protection rules enforce your team's branching strategy at the GitHub level — they apply even to admins (optionally) and cannot be bypassed by individual developers.
+Protection rules stop direct pushes to `main`, force-pushes over its history and deleting it. They enforce your team's branching strategy at the GitHub level, apply even to admins if you choose, and can't be bypassed by individual developers.
 
 ## Recommended settings for `main`
 <!-- bite: 26d116ee-9da1-4368-be90-6a22d7ba432d -->
