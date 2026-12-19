@@ -75,6 +75,10 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 24. [[control-theory/24-root-locus-2|24 — Root Locus 2: Test Points, Departure Angles and Positive Feedback]]: testing points, departure angles, finding the gain, and the positive-feedback locus.
 25. [[control-theory/25-root-locus-design|25 — Design by Root Locus: Lead and Lag Compensators]]: reshaping the locus with lead and lag compensators to meet a specification.
 
+**Optional detour (25a)**, after 25; the main sequence continues at 26:
+
+- [[control-theory/25a-robust-design-with-the-root-locus|25a — Optional: Robust Design with the Root Locus]]: gain margin from the locus, root contours for uncertain parameters, root sensitivity, and a nominal gain that keeps the spec over the whole plant range.
+
 ### Part 7: Frequency response and Nyquist
 
 26. [[control-theory/26-frequency-response-1|26 — Frequency Response 1: Bode Plots]]: how a system treats slow and fast wiggles, drawn as Bode plots.

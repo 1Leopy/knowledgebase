@@ -756,6 +756,7 @@ COURSES = [
     ("Performance criteria", ["control-theory/14-time-response-1"]),
     ("Stability", ["control-theory/16-stability-1"]),
     ("Root locus", ["control-theory/23-root-locus-1"]),
+    ("Robust design with the root locus", ["control-theory/25a-robust-design-with-the-root-locus"]),
     ("Bode plots", ["control-theory/26-frequency-response-1"]),
     ("Nyquist diagrams", ["control-theory/29-nyquist-1"]),
     ("Polar plots", ["control-theory/30-nyquist-2"]),

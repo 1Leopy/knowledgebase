@@ -130,7 +130,14 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/23-root-locus-1#Pole–zero cancellation: a warning|Pole–zero cancellation: a warning]]
    - [[control-theory/23-root-locus-1#Worked example 1: sketching a fresh locus by the six rules|Worked examples]] (8): start at the first and work through all 8
    - [[control-theory/23-root-locus-1#Runnable check: breakaway and angles in numbers|Runnable check: breakaway and angles in numbers]]
-14. **[[control-theory/26-frequency-response-1|Bode plots]]**
+14. **[[control-theory/25a-robust-design-with-the-root-locus|Robust design with the root locus]]**
+   - [[control-theory/25a-robust-design-with-the-root-locus#What robust design with the root locus is|What robust design with the root locus is]]
+   - [[control-theory/25a-robust-design-with-the-root-locus#Robust design on one page|Robust design on one page]]
+   - [[control-theory/25a-robust-design-with-the-root-locus#Worked example 1: a gain margin read off the locus|Worked examples]] (4): start at the first and work through all 4
+   - [[control-theory/25a-robust-design-with-the-root-locus#Your turn: a root contour|Your turn: a root contour]]
+   - [[control-theory/25a-robust-design-with-the-root-locus#Worked example 3: the root sensitivity of a pole|Worked examples]] (6): start at the first and work through all 6
+   - [[control-theory/25a-robust-design-with-the-root-locus#Your turn: a robust nominal gain|Your turn: a robust nominal gain]]
+15. **[[control-theory/26-frequency-response-1|Bode plots]]**
    - [[control-theory/26-frequency-response-1#What frequency response is|What frequency response is]]
    - [[control-theory/26-frequency-response-1#Why engineers love it|Why engineers love it]]
    - [[control-theory/26-frequency-response-1#Bode plots and decibels|Bode plots and decibels]]
@@ -143,7 +150,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/26-frequency-response-1#Why resonance is dangerous|Why resonance is dangerous]]
    - [[control-theory/26-frequency-response-1#Worked example 1: gain and phase at chosen frequencies|Worked examples]] (8): start at the first and work through all 8
    - [[control-theory/26-frequency-response-1#Runnable check: evaluate a Bode point anywhere|Runnable check: evaluate a Bode point anywhere]]
-15. **[[control-theory/29-nyquist-1|Nyquist diagrams]]**
+16. **[[control-theory/29-nyquist-1|Nyquist diagrams]]**
    - [[control-theory/29-nyquist-1#What the Nyquist plot is|What the Nyquist plot is]]
    - [[control-theory/29-nyquist-1#Why the point −1|Why the point −1]]
    - [[control-theory/29-nyquist-1#The criterion|The criterion]]
@@ -154,7 +161,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/29-nyquist-1#What a good $M_s$ guarantees|What a good $M_s$ guarantees]]
    - [[control-theory/29-nyquist-1#Worked example 1: counting encirclements on a fresh contour|Worked examples]] (6): start at the first and work through all 6
    - [[control-theory/29-nyquist-1#Runnable check: count the wraps by winding|Runnable check: count the wraps by winding]]
-16. **[[control-theory/30-nyquist-2|Polar plots]]**
+17. **[[control-theory/30-nyquist-2|Polar plots]]**
    - [[control-theory/30-nyquist-2#What sketching a polar plot is|What sketching a polar plot is]]
    - [[control-theory/30-nyquist-2#The basic shapes|The basic shapes]]
    - [[control-theory/30-nyquist-2#The sketching procedure|The sketching procedure]]
@@ -163,7 +170,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/30-nyquist-2#Poles at the origin: closing the contour|Poles at the origin: closing the contour]]
    - [[control-theory/30-nyquist-2#Worked: our type-1 loop sketched|Worked examples]] (7): start at the first and work through all 7
    - [[control-theory/30-nyquist-2#Runnable check: the sketch points themselves|Runnable check: the sketch points themselves]]
-17. **[[control-theory/32-inverse-nyquist-plots|Inverse Nyquist plots]]**
+18. **[[control-theory/32-inverse-nyquist-plots|Inverse Nyquist plots]]**
    - [[control-theory/32-inverse-nyquist-plots#What the inverse Nyquist plot is|What the inverse Nyquist plot is]]
    - [[control-theory/32-inverse-nyquist-plots#The mapping, in rules|The mapping, in rules]]
    - [[control-theory/32-inverse-nyquist-plots#Reading the margins off the inverse plot|Reading the margins off the inverse plot]]
@@ -171,7 +178,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/32-inverse-nyquist-plots#The sensitivity circle, inverted|The sensitivity circle, inverted]]
    - [[control-theory/32-inverse-nyquist-plots#Worked example 1: reading both margins from the inverse plot|Worked examples]] (8): start at the first and work through all 8
    - [[control-theory/32-inverse-nyquist-plots#Runnable check: winding numbers on the contour|Runnable check: winding numbers on the contour]]
-18. **[[control-theory/33-state-space-1|State-space description of control systems]]**
+19. **[[control-theory/33-state-space-1|State-space description of control systems]]**
    - [[control-theory/33-state-space-1#What state space is|What state space is]]
    - [[control-theory/33-state-space-1#What "state" really means|What "state" really means]]
    - [[control-theory/33-state-space-1#The suspension in state space|The suspension in state space]]
@@ -181,7 +188,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/33-state-space-1#Many inputs and outputs|Many inputs and outputs]]
    - [[control-theory/33-state-space-1#Worked example 1: a fresh mass, spring and damper in matrices|Worked examples]] (6): start at the first and work through all 6
    - [[control-theory/33-state-space-1#Runnable check: step the state equation|Runnable check: step the state equation]]
-19. **[[control-theory/37-analogue-computer-simulation|Analogue computer simulation of control systems]]**
+20. **[[control-theory/37-analogue-computer-simulation|Analogue computer simulation of control systems]]**
    - [[control-theory/37-analogue-computer-simulation#What analogue computer simulation is|What analogue computer simulation is]]
    - [[control-theory/37-analogue-computer-simulation#The three building blocks|The three building blocks]]
    - [[control-theory/37-analogue-computer-simulation#Worked example 1: patching a first-order equation|Worked examples]] (8): start at the first and work through all 8

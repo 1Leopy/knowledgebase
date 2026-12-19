@@ -350,6 +350,8 @@ Work each one on paper first, then check.
 
 You can design lead and lag compensators on the root locus. **Next:** [[control-theory/26-frequency-response-1|26 — Frequency Response 1: Bode Plots]], a second way of looking at the same loops.
 
+**Optional detour:** [[control-theory/25a-robust-design-with-the-root-locus|25a — Optional: Robust Design with the Root Locus]] checks that a design still works when the plant drifts.
+
 ## Related
 <!-- bite: 29a038c4-11ce-47a5-9a82-eb63b9db6eb1 -->
 
