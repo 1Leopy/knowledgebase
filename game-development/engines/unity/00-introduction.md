@@ -34,6 +34,17 @@ That is a GameObject and its components: the GameObject is the container in the 
 
 **Where the analogy stops working.** Crates do not run code on a schedule. Unity components do: the engine calls lifecycle hooks on your scripts, and putting work in the per-frame hook instead of the fixed-step one is a real design distinction with real consequences. The analogy also hides Unity's size — the Hub, editor versions, modules and licences around the crates are part of the bargain.
 
+## The key ideas, before you start
+<!-- bite: b3a06204-15b5-4a20-9da3-f998bc72f0ca -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A GameObject is an empty container.** On its own it does nothing; Ada, a goat and the camera are all GameObjects (lessons 02 and 03).
+2. **Components give a GameObject its behaviour.** A picture, a collider and a physics body are components, and every C# script you write is a component too (lesson 03).
+3. **Scripts run in two kinds of step.** One runs every frame for things you see, the other runs at a fixed pace for movement and physics, so jumps behave the same on every computer (lesson 03).
+4. **A prefab is built once and placed many times.** Ada and the goat are prefabs, so a change to the prefab changes every copy in the level (lessons 03 and 09).
+5. **The engine does the heavy lifting.** Physics, tile maps, cameras and builds are built in, so you set them up more than you write them (lessons 06, 12 and 16).
+
 ## What you'll learn in this subject
 <!-- bite: 927a145f-6690-4d70-9c90-50d8619ac473 -->
 

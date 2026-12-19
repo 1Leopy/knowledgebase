@@ -27,6 +27,17 @@ Think of Pygame as a workbench handed to a carpenter. The bench is ready to work
 
 The analogy stops there. A carpenter's tools mostly wait to be picked up, but a game must call its drawing and input tools again and again, every frame, in a loop you write and time yourself.
 
+## The key ideas, before you start
+<!-- bite: 81b20474-a0b5-4b0c-a5d4-a9c6f7238148 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A game is a loop.** Many times a second it reads the keys, moves everything a little and draws a fresh picture, and the time since the last frame keeps the speed the same on fast and slow computers (lessons 03 and 04).
+2. **Each frame redraws the whole window.** You draw everything onto a hidden picture, then show it all at once, so the player never sees half a frame (lesson 02).
+3. **The level is a grid.** Rooftops are cells in a grid, so drawing the level and checking what Ada is touching both become simple lookups (lessons 07 to 09).
+4. **Good feel comes from small numbers.** Gravity, jump height and a few frames of grace after leaving a ledge decide whether the game feels fair, so you tune them by playing (lessons 06 and 10).
+5. **Market Maze is 3D drawn from a flat map.** Pygame has no 3D, so you cast one ray per column of the screen across the map and draw a taller wall where the ray hits something close (lessons 20 to 22).
+
 ## What you'll learn in this subject
 <!-- bite: f32ce5d8-8a79-4bc7-82ae-1eaa102a422f -->
 

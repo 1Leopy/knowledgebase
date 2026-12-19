@@ -34,6 +34,17 @@ That separation is the heart of it. Actors are the placeable pieces, components 
 
 **Where the analogy stops working.** Unreal is a framework with strong opinions, its own C++ dialect and long compiles. In networked games the split matters beyond convenience: the controller is where authority lives.
 
+## The key ideas, before you start
+<!-- bite: e2ab943c-87c6-47c7-8de5-1907f5287f44 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Everything in a level is an Actor.** Ada, a goat and a crate are Actors, and each one is made of components that draw it, bump into things or move it (lesson 03).
+2. **Blueprints and C++ do the same job.** A Blueprint is code drawn as boxes joined by wires; C++ is the typed version; a game can mix both (lesson 04).
+3. **Actors act every frame.** Each Actor can run a little code on every tick of the game loop, and the engine handles physics and drawing around it (lesson 03).
+4. **Templates give you a head start.** The third-person template comes with a character, camera and controls already working, and you build the market around them (lesson 14).
+5. **Goats think with behaviour trees.** Instead of one long script, a goat's choices (wander, chase, give up) are drawn as a tree the engine checks again and again (lesson 19).
+
 ## What you'll learn in this subject
 <!-- bite: 660ed7eb-1c8f-4c96-b915-c63f78c87095 -->
 

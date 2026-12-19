@@ -25,6 +25,17 @@ Think of raylib as a bicycle with its chain guard taken off. You can watch the p
 
 The analogy stops there. raylib is not an unfinished machine: its drawing, sound and input tools are finished. What stays visible is what your game does every frame, not every bolt underneath.
 
+## The key ideas, before you start
+<!-- bite: 50b0a9d9-1703-4d96-b671-927ac3520c41 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A game is a loop.** Many times a second it reads the keys, moves everything a little and draws a fresh picture, and the time since the last frame keeps the speed the same on fast and slow computers (lessons 03 and 04).
+2. **What you load, you unload.** In C nothing tidies up for you, so every picture, sound and model you load is freed again when you are done with it (lesson 12).
+3. **The level is a grid.** Rooftops are cells in a grid, so drawing the level and checking what Ada is touching both become simple lookups (lessons 07 to 09).
+4. **Good feel comes from small numbers.** Gravity, jump height and a few frames of grace after leaving a ledge decide whether the game feels fair, so you tune them by playing (lessons 06 and 10).
+5. **The same small library does real 3D.** You set up a 3D camera, move things with transforms and even write your own crate physics, so nothing is hidden (lessons 20 to 27).
+
 ## What you'll learn in this subject
 <!-- bite: fd6e080d-10dc-4cd2-b608-05d8d4959fae -->
 

@@ -34,6 +34,17 @@ That is the Godot picture: a node does one job, a scene is a tree of nodes, and 
 
 **Where the analogy stops working.** Nesting figures do not move, collide or animate themselves; Godot's nodes are pieces of engine behaviour with scripts attached, and the signals pattern is a real communication design, not theatre etiquette. The idiom "call down, signal up" is worth keeping precisely because real nodes are code.
 
+## The key ideas, before you start
+<!-- bite: d8be970a-d22c-4dfd-a873-33fadd7da1b4 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Everything is a node.** A node does one small job, such as showing a picture, detecting a bump or holding a camera, and you build a game by stacking them (lessons 02 and 03).
+2. **A scene is a group of nodes you can reuse.** Ada is one scene and a goat is another, and the level places as many copies of each as it needs (lessons 03 and 09).
+3. **Scripts run in two kinds of step.** One runs every frame for things you see, the other runs at a fixed pace for movement and physics, so jumps behave the same on every computer (lesson 03).
+4. **Nodes talk through signals.** A node announces that something happened, such as Ada touching a goat, and any node listening reacts, without the two knowing each other's insides (lesson 09).
+5. **The engine does the heavy lifting.** Physics, tile maps, cameras and exporting are built in, so you set them up more than you write them (lessons 06, 12 and 16).
+
 ## What you'll learn in this subject
 <!-- bite: d07ec2af-2ed5-4d61-bfcd-23ac182edbfd -->
 

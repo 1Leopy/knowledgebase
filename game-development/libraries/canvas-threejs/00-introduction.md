@@ -27,6 +27,17 @@ Think of the browser as a stage almost every computer and phone already has in t
 
 The analogy stops at the stage doors. A set stays put once built; a browser game must redraw many times a second, at the same speed on a slow laptop and a fast monitor, on screens of many sizes.
 
+## The key ideas, before you start
+<!-- bite: ad7b15d3-59e6-40fb-831f-4aa3248d2b88 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A game is a loop.** Many times a second it reads the keys, moves everything a little and draws a fresh picture, and the time since the last frame keeps the speed the same on fast and slow computers (lessons 02 and 03).
+2. **Nothing stays on the canvas by itself.** Each frame you clear it and draw Ada, the goats and the rooftops again from scratch (lesson 01).
+3. **The level is a grid.** Rooftops are cells in a grid, so drawing the level and checking what Ada is touching both become simple lookups (lessons 06 to 08).
+4. **Good feel comes from small numbers.** Gravity, jump height and a few frames of grace after leaving a ledge decide whether the game feels fair, so you tune them by playing (lessons 05 and 09).
+5. **In 3D you describe a scene instead of drawing it.** You place objects, lights and a camera, and Three.js draws the market as the camera sees it (lessons 19 to 22).
+
 ## What you'll learn in this subject
 <!-- bite: 508ef91d-3f8e-4a7b-bd3b-53a921130bcc -->
 
