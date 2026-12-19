@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+QCB = "statistical-quality-control/ssg-432-question-bank#"
+PAPERS.update({
+  "SSG 432": [("2021/22 paper", QCB + "2021/22 paper"), ("2023/24 paper", QCB + "2023/24 paper"),
+              ("Practice set", QCB + "Practice set")],
+})
