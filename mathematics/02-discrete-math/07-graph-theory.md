@@ -133,7 +133,7 @@ A tree on 5 vertices has exactly 4 edges and no cycle. A DAG has arrows that nev
 
 - **Networks** — routers and links. **Routing protocols are literally running Dijkstra (OSPF) or Bellman–Ford (RIP, BGP's path vector)** on the internet graph → [[networking/04-routing|Routing]]
 - **Dependencies** — package managers, build systems, module imports. Cycle detection is why your build tool complains
-- **Version control** — [[git/05-how-git-works|git's commit DAG]]. `git log --graph` draws it, merge-base is a lowest-common-ancestor query
+- **Version control** — [[git/06-how-git-works|git's commit DAG]]. `git log --graph` draws it, merge-base is a lowest-common-ancestor query
 - **Compilers** — control flow graphs, call graphs, [[compilers/06-intermediate-representations|SSA]], interference graphs
 - **Databases** — query plans are DAGs; deadlock detection is cycle detection in the wait-for graph
 - **Distributed systems** — the happens-before relation is a DAG, consensus depends on the connectivity of the node graph → [[architecture/04-distributed-systems/03-time-and-ordering|Time and Ordering]]

@@ -9,7 +9,7 @@ id: 97a54d0f-e435-467d-bdf0-ed674a82217c
 ## Before you start
 <!-- bite: a25eb0ed-b802-4570-8991-031ca912accc -->
 
-You need [[git/03-the-three-trees|The Three Trees]] done: `mama-put-menu` has six commits on `main` and a clean working tree.
+You need [[git/04-the-three-trees|The Three Trees]] done: `mama-put-menu` has six commits on `main` and a clean working tree.
 
 After this lesson you will be able to:
 
@@ -190,7 +190,7 @@ main            6 commits
 └── weekend-hours   +1  Add weekend opening hours
 ```
 
-Three branches. Files on `main` are unchanged from lesson 03.
+Three branches. Files on `main` are unchanged from lesson 04.
 
 
 ---
@@ -260,14 +260,14 @@ Try each one before you open the answer.
 
 A branch is a name pointing at a commit, and `HEAD` says which branch you're on. Making a branch costs nothing; switching rewrites your folder to match that branch.
 
-**Next:** [[git/05-how-git-works|How Git Actually Works]]. You've made commits and branches for three lessons. Next you open `.git` and see what those commands actually wrote: why a branch costs nothing, and why an unchanged file is stored only once.
+**Next:** [[git/06-how-git-works|How Git Actually Works]]. You've made commits and branches for three lessons. Next you open `.git` and see what those commands actually wrote: why a branch costs nothing, and why an unchanged file is stored only once.
 
 ## Related
 <!-- bite: 0d3ad197-2135-45e0-b10b-a463ce2cedaa -->
 
-- [[git/06-merging|Merging]] — bringing a branch back
-- [[git/14-branching-strategies-1|Branching Strategies 1]] — the team patterns these commands serve
-- [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — where tracking branches point
+- [[git/07-merging|Merging]] — bringing a branch back
+- [[git/19-branching-strategies-1|Branching Strategies 1]] — the team patterns these commands serve
+- [[git/10-remotes-and-collaboration|Remotes and Collaboration]] — where tracking branches point
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -275,4 +275,4 @@ A branch is a name pointing at a commit, and `HEAD` says which branch you're on.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** Creating, listing, switching and deleting branches; tracking branches and what `ahead`/`behind` mean; and how to get out of a detached HEAD. **Position:** Lesson 4 of 19, step 4 of the practice repository.
+**Level:** Beginner. **Covers:** Creating, listing, switching and deleting branches; tracking branches and what `ahead`/`behind` mean; and how to get out of a detached HEAD. **Position:** Lesson 5 of 28, step 4 of the practice repository.

@@ -9,7 +9,7 @@ id: 51646469-0421-4d48-82c1-7be015f5ef66
 ## Before you start
 <!-- bite: bde9e987-e94b-4641-8c2f-0ed523afecae -->
 
-You need [[git/16-github-and-ci-2|GitHub and CI 2]] done: the menu on GitHub as `origin`, with the price check and the ruleset on `main`.
+You need [[git/22-github-and-ci-2|GitHub and CI 2]] done: the menu on GitHub as `origin`, with the price check and the ruleset on `main`.
 
 After this lesson you will be able to:
 
@@ -88,7 +88,7 @@ gh repo view --web                                     # ...or just open it
 gh repo list <user> --limit 100                        # someone's repos
 ```
 
-`gh repo fork --clone` is the one that saves real work: it forks, clones your fork, and adds the original as `upstream` — the three-step setup from [[git/09-remotes-and-collaboration|Remotes and Collaboration]] done correctly by default.
+`gh repo fork --clone` is the one that saves real work: it forks, clones your fork, and adds the original as `upstream` — the three-step setup from [[git/10-remotes-and-collaboration|Remotes and Collaboration]] done correctly by default.
 
 ## Pull requests — the main event
 <!-- bite: 168a1db3-f8ca-4b30-b7bf-a5331779d322 -->
@@ -139,7 +139,7 @@ gh pr ready 42                     # draft → ready for review
 gh pr close 42
 ```
 
-`--auto` is worth knowing: it queues the merge behind the required status checks from [[git/16-github-and-ci-2|the ruleset]], so you don't sit watching CI.
+`--auto` is worth knowing: it queues the merge behind the required status checks from [[git/22-github-and-ci-2|the ruleset]], so you don't sit watching CI.
 
 ## Seeing the git and gh loop
 <!-- bite: ea9770d1-7341-4476-8ca2-d3a7a1dde373 -->
@@ -250,14 +250,14 @@ Try each one before you open the answer.
 
 `gh` talks to GitHub the way `git` talks to a repository: a pull request can be opened, watched, checked out and merged without the browser.
 
-**Next:** [[git/17-the-github-cli-2|The GitHub CLI 2]]. Pull requests are only part of GitHub. Next you open an issue, cut a release and ask the API directly, and see exactly where `gh` stops and `git` takes over.
+**Next:** [[git/24-the-github-cli-2|The GitHub CLI 2]]. Pull requests are only part of GitHub. Next you open an issue, cut a release and ask the API directly, and see exactly where `gh` stops and `git` takes over.
 
 ## Related
 <!-- bite: e41b0d4d-c8f0-4fcb-b8fd-08ce28098b89 -->
 
-- [[git/17-the-github-cli-2|The GitHub CLI 2]] — issues, CI runs, releases and `gh api`
-- [[git/16-github-and-ci-2|GitHub and CI 2]] — the rules `gh pr merge` has to satisfy
-- [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
+- [[git/24-the-github-cli-2|The GitHub CLI 2]] — issues, CI runs, releases and `gh api`
+- [[git/22-github-and-ci-2|GitHub and CI 2]] — the rules `gh pr merge` has to satisfy
+- [[git/10-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -265,4 +265,4 @@ Try each one before you open the answer.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Setting it up, repositories and pull requests from the terminal. Part 1 of 2 on the GitHub CLI. **Position:** Lesson 17 of 19, step 16 of the practice repository. Needs a GitHub account and `gh`.
+**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Setting it up, repositories and pull requests from the terminal. Part 1 of 2 on the GitHub CLI. **Position:** Lesson 23 of 28, step 16 of the practice repository. Needs a GitHub account and `gh`.

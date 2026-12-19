@@ -9,7 +9,7 @@ id: b51c8587-9eec-4e7b-ac68-da8963a8966c
 ## Before you start
 <!-- bite: 6bcacabd-a6c9-4f7c-84e6-90b51592ab27 -->
 
-You need [[git/11-undoing-things-1|Undoing Things 1]] done: the `drill` folder from its Step 1, with `add-egusi` holding the commit you moved.
+You need [[git/13-undoing-things-1|Undoing Things 1]] done: the `drill` folder from its Step 1, with `add-egusi` holding the commit you moved.
 
 After this lesson you will be able to recover, in under a minute each, from:
 
@@ -327,14 +327,14 @@ Try each one before you open the answer.
 
 Almost nothing in Git is lost straight away: a commit with no branch still exists, and the reflog, `ORIG_HEAD` and the hashes Git prints lead back to it. The one real loss is someone else's pushed work, which is why `--force-with-lease` exists.
 
-**Next:** [[git/12-tags-and-versioning-1|Tags and Versioning 1]]. You can now get back to any commit. Next you give the important ones permanent names: the menu's first release, `v0.1.0`.
+**Next:** [[git/15-tags-and-versioning-1|Tags and Versioning 1]]. You can now get back to any commit. Next you give the important ones permanent names: the menu's first release, `v0.1.0`.
 
 ## Related
 <!-- bite: 9aa2f9ec-0cdf-4b08-a4dd-84b080cace0b -->
 
-- [[git/11-undoing-things-1|Undoing Things 1]] — reset, revert and restore
+- [[git/13-undoing-things-1|Undoing Things 1]] — reset, revert and restore
 - [[git/git-troubleshooting|Troubleshooting]] — the symptom-first version of this note
-- [[git/05-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs
+- [[git/06-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -342,4 +342,4 @@ Almost nothing in Git is lost straight away: a commit with no branch still exist
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The reflog as a safety net, finding lost commits, `ORIG_HEAD`, stashing, and five recoveries drilled on a throwaway copy. Part 2 of 2 on undoing things. **Position:** Lesson 11 of 19, part 2, the rest of the disaster drill in `drill/`.
+**Level:** Intermediate. **Covers:** The reflog as a safety net, finding lost commits, `ORIG_HEAD`, stashing, and five recoveries drilled on a throwaway copy. Part 2 of 2 on undoing things. **Position:** Lesson 14 of 28, the rest of the disaster drill in `drill/`.

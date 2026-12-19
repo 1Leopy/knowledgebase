@@ -9,7 +9,7 @@ id: 0c6a7e73-37df-48f7-8a56-62bbd44f3605
 ## Before you start
 <!-- bite: e40219a0-2e1e-4702-954a-eebec7ed44f9 -->
 
-You need [[git/10-investigating-history-1|Investigating History 1]] done: `check-prices.sh` committed and pushed in `mama-put-menu`.
+You need [[git/11-investigating-history-1|Investigating History 1]] done: `check-prices.sh` committed and pushed in `mama-put-menu`.
 
 After this lesson you will be able to:
 
@@ -192,12 +192,12 @@ Try each one before you open the answer.
 
 `bisect` halves the search until one commit is left: about 5 tests for 30 commits, 7 for 100. A script that exits 0 or 1 lets bisect do it alone.
 
-**Next:** [[git/11-undoing-things-1|Undoing Things 1]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
+**Next:** [[git/13-undoing-things-1|Undoing Things 1]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
 
 ## Related
 <!-- bite: 61f17370-f310-4e8a-93b1-5dd4db56bfcd -->
 
-- [[git/10-investigating-history-1|Investigating History 1]] — `log`, `diff` and `blame`, for when you know what to ask
+- [[git/11-investigating-history-1|Investigating History 1]] — `log`, `diff` and `blame`, for when you know what to ask
 - [[programming-fundamentals/10-errors-and-debugging|Errors and Debugging]] — halving the search, in code instead of history
 - [[git/git-troubleshooting|Troubleshooting]] — when investigation turns into recovery
 - [[git/index|Git course map]]
@@ -207,4 +207,4 @@ Try each one before you open the answer.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** `git bisect` by hand and with `git bisect run`, finding the commit that broke something by binary search. Part 2 of 2 on investigating history. **Position:** Lesson 10 of 19, part 2; it works in a throwaway `bisect-practice` repository, so `mama-put-menu` doesn't change.
+**Level:** Intermediate. **Covers:** `git bisect` by hand and with `git bisect run`, finding the commit that broke something by binary search. Part 2 of 2 on investigating history. **Position:** Lesson 12 of 28; it works in a throwaway `bisect-practice` repository, so `mama-put-menu` doesn't change.

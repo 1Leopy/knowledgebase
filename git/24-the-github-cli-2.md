@@ -9,7 +9,7 @@ id: d14bade0-7e34-4e0d-b2f8-9a32862d9a05
 ## Before you start
 <!-- bite: fb4475cb-64b8-4ae0-b38c-14c06c169fb5 -->
 
-You need [[git/17-the-github-cli-1|The GitHub CLI 1]] done: `gh` logged in, and the large-zobo pull request merged.
+You need [[git/23-the-github-cli-1|The GitHub CLI 1]] done: `gh` logged in, and the large-zobo pull request merged.
 
 After this lesson you will be able to:
 
@@ -88,7 +88,7 @@ gh release list
 gh release download v1.2.3
 ```
 
-`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning-2|Tags and Versioning 2]].
+`--generate-notes` is the payoff for the commit discipline in [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/16-tags-and-versioning-2|Tags and Versioning 2]].
 
 ## `gh api` — the escape hatch
 <!-- bite: 7cb62e4e-3728-4a8c-bb01-9584b681e8a9 -->
@@ -275,13 +275,13 @@ Try each one before you open the answer.
 
 `git` talks to repositories; `gh` talks to GitHub: pull requests, checks, issues, releases and the raw API. Together they make the whole loop a few commands.
 
-**Next:** [[git/18-power-tools-1|Power Tools 1]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
+**Next:** [[git/25-power-tools-1|Power Tools 1]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
 
 ## Related
 <!-- bite: d9ccb0bd-6fa4-457f-8829-de93de1f2c79 -->
 
-- [[git/17-the-github-cli-1|The GitHub CLI 1]] — set-up and pull requests
-- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what `gh release create` is publishing
+- [[git/23-the-github-cli-1|The GitHub CLI 1]] — set-up and pull requests
+- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — what `gh release create` is publishing
 - [[devops/05-ci-cd/12-troubleshooting-workflows|Troubleshooting Workflows]] — where `gh run view --log-failed` leads
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — the pipes and filters `--jq` output feeds into
 - [[git/index|Git course map]]
@@ -291,4 +291,4 @@ Try each one before you open the answer.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Issues, CI runs, releases and the raw API from the terminal, and where `gh` stops and `git` starts. Part 2 of 2 on the GitHub CLI. **Position:** Lesson 17 of 19, part 2, step 16 of the practice repository continued. Needs a GitHub account and `gh`.
+**Level:** Intermediate. **Covers:** Issues, CI runs, releases and the raw API from the terminal, and where `gh` stops and `git` starts. Part 2 of 2 on the GitHub CLI. **Position:** Lesson 24 of 28, step 16 of the practice repository continued. Needs a GitHub account and `gh`.

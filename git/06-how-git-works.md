@@ -9,7 +9,7 @@ id: de75a8c6-3d63-41e7-8a95-97497bcc3e5f
 ## Before you start
 <!-- bite: 088fcec5-36a1-47d3-a39b-eabf27909d76 -->
 
-You need [[git/04-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each.
+You need [[git/05-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each.
 
 After this lesson you will be able to:
 
@@ -235,7 +235,7 @@ main            6 commits
 └── weekend-hours   +1  Add weekend opening hours
 ```
 
-Unchanged from [[git/04-branching|Branching]]: this lesson only looked inside `.git`.
+Unchanged from [[git/05-branching|Branching]]: this lesson only looked inside `.git`.
 
 ---
 
@@ -309,15 +309,15 @@ Try each one before you open the answer.
 
 A commit is a snapshot: it points to a tree, the tree lists the files and points to their blobs, and a branch is a file holding a commit's hash. You've now seen each of those with your own eyes in `mama-put-menu`.
 
-**Next:** [[git/06-merging|Merging]]. You have two finished side branches. Next you bring both into `main`, and then cause a real conflict and fix it.
+**Next:** [[git/07-merging|Merging]]. You have two finished side branches. Next you bring both into `main`, and then cause a real conflict and fix it.
 
 ## Related
 <!-- bite: d028184a-1e4a-4844-afe8-1839643e13ff -->
 
-- [[git/02-your-first-commits|Your First Commits]] — the commits this lesson takes apart
-- [[git/03-the-three-trees|The Three Trees]] — the model layered on top of the object store
-- [[git/07-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
-- [[git/11-undoing-things-2|Undoing Things 2]] — the reflog is just a log of ref movements
+- [[git/03-your-first-commits|Your First Commits]] — the commits this lesson takes apart
+- [[git/04-the-three-trees|The Three Trees]] — the model layered on top of the object store
+- [[git/08-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
+- [[git/14-undoing-things-2|Undoing Things 2]] — the reflog is just a log of ref movements
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -325,4 +325,4 @@ A commit is a snapshot: it points to a tree, the tree lists the files and points
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, and what is actually inside `.git/`. Every later note is easier once this one lands. **Position:** Lesson 5 of 19; it only looks inside the practice repository (`mama-put-menu`) and changes nothing.
+**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, and what is actually inside `.git/`. Every later note is easier once this one lands. **Position:** Lesson 6 of 28; it only looks inside the practice repository (`mama-put-menu`) and changes nothing.

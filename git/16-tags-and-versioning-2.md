@@ -9,7 +9,7 @@ id: 6a1948e4-6d9a-415a-b8aa-8b3a6e9d2ae7
 ## Before you start
 <!-- bite: 212fa2e7-cc2b-4ea4-b816-a9d44d7e94a4 -->
 
-You need [[git/12-tags-and-versioning-1|Tags and Versioning 1]] done: `v0.1.0` tagged on the first menu, and "Add ofada rice" committed after it.
+You need [[git/15-tags-and-versioning-1|Tags and Versioning 1]] done: `v0.1.0` tagged on the first menu, and "Add ofada rice" committed after it.
 
 After this lesson you will be able to:
 
@@ -324,15 +324,15 @@ Try each one before you open the answer.
 
 Version numbers promise something: major breaks, minor adds, patch fixes. A changelog, written from the commits between two tags, says what is inside each release.
 
-**Next:** [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
+**Next:** [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
 
 ## Related
 <!-- bite: bed5e038-b7a5-4e9f-968d-905ee75d699b -->
 
-- [[git/12-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags and `git describe`
-- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the commit types that drive an automated version bump
-- [[git/16-github-and-ci-2|GitHub and CI 2]] — tagging and releasing from a pipeline
-- [[git/17-the-github-cli-2|The GitHub CLI 2]] — `gh release create --generate-notes` in context
+- [[git/15-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags and `git describe`
+- [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the commit types that drive an automated version bump
+- [[git/22-github-and-ci-2|GitHub and CI 2]] — tagging and releasing from a pipeline
+- [[git/24-the-github-cli-2|The GitHub CLI 2]] — `gh release create --generate-notes` in context
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -340,4 +340,4 @@ Version numbers promise something: major breaks, minor adds, patch fixes. A chan
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The semantic versioning contract, tagging releases, automating versions and changelogs from conventional commits, and release notes. Part 2 of 2 on tags and versioning. **Position:** Lesson 12 of 19, part 2, step 11 of the practice repository continued.
+**Level:** Intermediate. **Covers:** The semantic versioning contract, tagging releases, automating versions and changelogs from conventional commits, and release notes. Part 2 of 2 on tags and versioning. **Position:** Lesson 16 of 28, step 11 of the practice repository continued.

@@ -9,7 +9,7 @@ id: 7e86d051-fe91-4547-aa1f-aafe434a0f86
 ## Before you start
 <!-- bite: b6df00e2-967b-49f4-b8f7-c789a064062d -->
 
-You need [[git/07-rebasing|Rebasing]] done: you've rebased `add-soups` and squashed the messy branch. Cloning a folder comes from "Repository Setup and Cloning" in [[git/01-installing-and-setting-up-git-2|Installing and Setting Up Git 2]].
+You need [[git/08-rebasing|Rebasing]] done: you've rebased `add-soups` and squashed the messy branch. Cloning a folder comes from "Repository Setup and Cloning" in [[git/02-installing-and-setting-up-git-2|Installing and Setting Up Git 2]].
 
 After this lesson you will be able to:
 
@@ -33,7 +33,7 @@ Think of two ways to join two notebooks. You can staple both in as they are, for
 ## Where we stopped
 <!-- bite: 43a73fe8-474f-4b08-b56e-c814f80a10fa -->
 
-`main` in `mama-put-menu` has soups and payment details. You've used both merge (lesson 06) and rebase (lesson 07), but never on the same change.
+`main` in `mama-put-menu` has soups and payment details. You've used both merge (lesson 07) and rebase (lesson 08), but never on the same change.
 
 ## Terms used in merge vs rebase
 <!-- bite: 74ee5a73-4d40-4fdb-b5a8-9e51be2a9f4e -->
@@ -333,14 +333,14 @@ Try each one before you open the answer.
 
 Merge keeps what really happened, forks and all; rebase rewrites it into a straight line. The safe rule: rebase your own unshared work, merge anything someone else has.
 
-**Next:** [[git/09-remotes-and-collaboration|Remotes and Collaboration]]. Until now the menu lives only on your laptop. Next you give it a shared copy and a second laptop, so "someone else has it" becomes real.
+**Next:** [[git/10-remotes-and-collaboration|Remotes and Collaboration]]. Until now the menu lives only on your laptop. Next you give it a shared copy and a second laptop, so "someone else has it" becomes real.
 
 ## Related
 <!-- bite: 60a73032-9d5d-49a3-a99d-e7d99bfcd887 -->
 
-- [[git/06-merging|Merging]] — the mechanics of one option
-- [[git/07-rebasing|Rebasing]] — the mechanics of the other
-- [[git/14-branching-strategies-1|Branching Strategies 1]] — the team context that settles most of these calls
+- [[git/07-merging|Merging]] — the mechanics of one option
+- [[git/08-rebasing|Rebasing]] — the mechanics of the other
+- [[git/19-branching-strategies-1|Branching Strategies 1]] — the team context that settles most of these calls
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -348,4 +348,4 @@ Merge keeps what really happened, forks and all; rebase rewrites it into a strai
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The honest answer to the most-argued question in Git: the tradeoff, the cases for each, the rules a team can actually hold to, and a decision flowchart. **Position:** Lesson 8 of 19, step 7 of the practice repository (experiments in throwaway clones).
+**Level:** Intermediate. **Covers:** The honest answer to the most-argued question in Git: the tradeoff, the cases for each, the rules a team can actually hold to, and a decision flowchart. **Position:** Lesson 9 of 28, step 7 of the practice repository (experiments in throwaway clones).

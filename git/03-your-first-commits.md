@@ -9,7 +9,7 @@ id: 6c3afb5a-825d-4c52-b656-8b086f7b4aa6
 ## Before you start
 <!-- bite: 9023cfe8-cd2d-4d1d-a1a8-fa46ff3aa20c -->
 
-You need [[git/01-installing-and-setting-up-git-2|Installing and Setting Up Git 2]] done: Git 2.35 or newer knows your name and email, the `lg` alias works, and `~/git-practice/mama-put-menu` is an empty repository.
+You need [[git/02-installing-and-setting-up-git-2|Installing and Setting Up Git 2]] done: Git 2.35 or newer knows your name and email, the `lg` alias works, and `~/git-practice/mama-put-menu` is an empty repository.
 
 After this lesson you will be able to:
 
@@ -199,13 +199,13 @@ Try each one before you open the answer.
 
 A commit is a snapshot of the whole project. `git add` chooses what goes in, `git commit` saves it, `git log` reads the history back, and `.gitignore` keeps clutter out.
 
-**Next:** [[git/03-the-three-trees|The Three Trees]]. You've run `git add` and `git commit` twice without looking at what happens between them. Next: the three places a file lives, and how to commit only part of what you changed.
+**Next:** [[git/04-the-three-trees|The Three Trees]]. You've run `git add` and `git commit` twice without looking at what happens between them. Next: the three places a file lives, and how to commit only part of what you changed.
 
 ## Related
 <!-- bite: d536908e-61a3-4221-bf8b-79a3cda08b07 -->
 
 - [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] — where the name and email inside every commit come from
-- [[git/05-how-git-works|How Git Actually Works]] — what a commit looks like inside `.git`, after you've branched
+- [[git/06-how-git-works|How Git Actually Works]] — what a commit looks like inside `.git`, after you've branched
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -213,4 +213,4 @@ A commit is a snapshot of the whole project. `git add` chooses what goes in, `gi
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** `git add`, `git commit`, `git status`, `git log`, `git show` and a project `.gitignore`. **Position:** Lesson 2 of 19, step 2 of the practice repository (`mama-put-menu`).
+**Level:** Beginner. **Covers:** `git add`, `git commit`, `git status`, `git log`, `git show` and a project `.gitignore`. **Position:** Lesson 3 of 28, step 2 of the practice repository (`mama-put-menu`).

@@ -9,7 +9,7 @@ id: eb021e24-7fea-437e-9eca-ea09fb6ccd74
 ## Before you start
 <!-- bite: 9155ce5d-0a7a-4cd6-9b36-e7eb7336f60c -->
 
-You need [[git/14-branching-strategies-1|Branching Strategies 1]] done: `CONTRIBUTING.md` on `main`, suya priced, and only `main` on the remote.
+You need [[git/19-branching-strategies-1|Branching Strategies 1]] done: `CONTRIBUTING.md` on `main`, suya priced, and only `main` on the remote.
 
 After this lesson you will be able to:
 
@@ -317,14 +317,14 @@ Try each one before you open the answer.
 
 A branching strategy is a team's agreement about how work reaches `main`. Pick the lightest one that fits how often you ship, write it down, and the branch names follow from it.
 
-**Next:** [[git/15-github-and-ci-1|GitHub and CI 1]]. `CONTRIBUTING.md` says "run the checker", but nothing makes anyone do it. Next you put the menu on GitHub, learn the rules it can put on `main`, and have the check run on every change.
+**Next:** [[git/21-github-and-ci-1|GitHub and CI 1]]. `CONTRIBUTING.md` says "run the checker", but nothing makes anyone do it. Next you put the menu on GitHub, learn the rules it can put on `main`, and have the check run on every change.
 
 ## Related
 <!-- bite: c1fba4f2-f7b6-4c84-8f0d-22d23d6487df -->
 
-- [[git/14-branching-strategies-1|Branching Strategies 1]] — GitHub Flow, forks and branch names
+- [[git/19-branching-strategies-1|Branching Strategies 1]] — GitHub Flow, forks and branch names
 - [[devops/05-ci-cd/01-ci-cd-concepts|CI/CD Concepts]] — trunk-based development assumes a fast, trustworthy pipeline
-- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — the version numbers GitFlow's release branches carry
+- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — the version numbers GitFlow's release branches carry
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -332,4 +332,4 @@ A branching strategy is a team's agreement about how work reaches `main`. Pick t
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** GitFlow and trunk-based development, what each optimises for, and choosing between all four strategies. Part 2 of 2 on branching strategies. **Position:** Lesson 14 of 19, part 2; its step is on paper, so the practice repository doesn't change.
+**Level:** Intermediate. **Covers:** GitFlow and trunk-based development, what each optimises for, and choosing between all four strategies. Part 2 of 2 on branching strategies. **Position:** Lesson 20 of 28; its step is on paper, so the practice repository doesn't change.

@@ -9,7 +9,7 @@ id: 67e14139-7d33-41d3-8c4d-01a97168c3b0
 ## Before you start
 <!-- bite: 57cde254-02fa-4cbb-a2a4-3d35825588ac -->
 
-You need [[git/19-hooks-and-signing-1|Hooks and Signing 1]] done: the two hooks committed in `.githooks/` on `feat/sunday-menu`. You need an SSH key (`ls ~/.ssh/id_ed25519.pub`; if it's missing, `ssh-keygen -t ed25519`).
+You need [[git/27-hooks-and-signing-1|Hooks and Signing 1]] done: the two hooks committed in `.githooks/` on `feat/sunday-menu`. You need an SSH key (`ls ~/.ssh/id_ed25519.pub`; if it's missing, `ssh-keygen -t ed25519`).
 
 After this lesson you will be able to:
 
@@ -248,9 +248,9 @@ Signing proves a commit or tag came from your key, and GitHub shows it as Verifi
 ## Related
 <!-- bite: 68374b40-01d5-4846-a53c-3ed4fa9799e8 -->
 
-- [[git/19-hooks-and-signing-1|Hooks and Signing 1]] — hooks, the checks that run as you commit
+- [[git/27-hooks-and-signing-1|Hooks and Signing 1]] — hooks, the checks that run as you commit
 - [[cybersecurity/05-cryptography/05-digital-signatures-and-pki|Digital Signatures and PKI]] — what a GPG signature actually proves
-- [[git/12-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags, which `git tag -s` signs
+- [[git/15-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags, which `git tag -s` signs
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -258,4 +258,4 @@ Signing proves a commit or tag came from your key, and GitHub shows it as Verifi
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Advanced. **Covers:** Proving commits and tags are yours with GPG or SSH signatures, and the signed 1.0.0 release. Part 2 of 2 on hooks and signing. **Position:** Lesson 19 of 19, the last step of the practice repository. Needs GitHub, `gh` and an SSH key.
+**Level:** Advanced. **Covers:** Proving commits and tags are yours with GPG or SSH signatures, and the signed 1.0.0 release. Part 2 of 2 on hooks and signing. **Position:** Lesson 28 of 28, the last step of the practice repository. Needs GitHub, `gh` and an SSH key.

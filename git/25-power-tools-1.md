@@ -9,7 +9,7 @@ id: e4c37a1b-9732-450f-af6f-1b9fd4eab157
 ## Before you start
 <!-- bite: bc50dcc4-077f-473d-a508-bf86880c8cb5 -->
 
-You need [[git/17-the-github-cli-2|The GitHub CLI 2]] done: release `v0.3.0` exists, and issue #1 asks for a Sunday menu.
+You need [[git/24-the-github-cli-2|The GitHub CLI 2]] done: release `v0.3.0` exists, and issue #1 asks for a Sunday menu.
 
 After this lesson you will be able to:
 
@@ -236,14 +236,14 @@ Try each one before you open the answer.
 
 A worktree is a second working folder on the same repository, so unfinished work never has to move. `cherry-pick` copies one commit's change onto another branch as a new commit.
 
-**Next:** [[git/18-power-tools-2|Power Tools 2]]. Both of those work inside your own repository. Next you send a commit, as a file, to someone who can't reach it, and put a whole repository inside another.
+**Next:** [[git/26-power-tools-2|Power Tools 2]]. Both of those work inside your own repository. Next you send a commit, as a file, to someone who can't reach it, and put a whole repository inside another.
 
 ## Related
 <!-- bite: 98143d97-dec3-473a-b61a-2218b333d0db -->
 
-- [[git/18-power-tools-2|Power Tools 2]] — patches and submodules
-- [[git/07-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
-- [[git/11-undoing-things-2|Undoing Things 2]] — stashing, the other way to set unfinished work aside
+- [[git/26-power-tools-2|Power Tools 2]] — patches and submodules
+- [[git/08-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
+- [[git/14-undoing-things-2|Undoing Things 2]] — stashing, the other way to set unfinished work aside
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -251,4 +251,4 @@ A worktree is a second working folder on the same repository, so unfinished work
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Advanced. **Covers:** Worktrees and cherry-pick: an urgent fix without disturbing unfinished work, and carrying it to an old release. Part 1 of 2 on Git's power tools. **Position:** Lesson 18 of 19, step 17 of the practice repository. Needs GitHub and `gh`.
+**Level:** Advanced. **Covers:** Worktrees and cherry-pick: an urgent fix without disturbing unfinished work, and carrying it to an old release. Part 1 of 2 on Git's power tools. **Position:** Lesson 25 of 28, step 17 of the practice repository. Needs GitHub and `gh`.

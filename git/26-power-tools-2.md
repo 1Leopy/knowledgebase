@@ -9,7 +9,7 @@ id: 6f561cbb-a664-448b-8410-ca6713117cb0
 ## Before you start
 <!-- bite: 21a1fb70-c3bb-443a-a0de-ebcef66acfad -->
 
-You need [[git/18-power-tools-1|Power Tools 1]] done: `feat/sunday-menu` checked out with the Sunday section written but not committed, and `v0.3.1` on GitHub. `ada-laptop` from [[git/09-remotes-and-collaboration|Remotes and Collaboration]] is used in Step 1.
+You need [[git/25-power-tools-1|Power Tools 1]] done: `feat/sunday-menu` checked out with the Sunday section written but not committed, and `v0.3.1` on GitHub. `ada-laptop` from [[git/10-remotes-and-collaboration|Remotes and Collaboration]] is used in Step 1.
 
 After this lesson you will be able to:
 
@@ -267,14 +267,14 @@ Try each one before you open the answer.
 
 A worktree is a second working folder on the same repository, `cherry-pick` copies one commit's change onto another branch, a patch carries a commit as a file, and a submodule pins another repository at one commit. You won't need them daily, but when you do, nothing else does the job.
 
-**Next:** [[git/19-hooks-and-signing-1|Hooks and Signing 1]]. The price check runs on GitHub, after you've pushed. Next you run it on your own laptop before every commit, and sign the menu's first full release.
+**Next:** [[git/27-hooks-and-signing-1|Hooks and Signing 1]]. The price check runs on GitHub, after you've pushed. Next you run it on your own laptop before every commit, and sign the menu's first full release.
 
 ## Related
 <!-- bite: c500ac01-6f5d-4379-ab4c-7f3688c4a036 -->
 
-- [[git/18-power-tools-1|Power Tools 1]] — worktrees and cherry-pick
-- [[git/10-investigating-history-1|Investigating History 1]] — the diff options here extend `git diff`
-- [[git/01-installing-and-setting-up-git-2|Installing and Setting Up Git 2]] — `clone --recurse-submodules`
+- [[git/25-power-tools-1|Power Tools 1]] — worktrees and cherry-pick
+- [[git/11-investigating-history-1|Investigating History 1]] — the diff options here extend `git diff`
+- [[git/02-installing-and-setting-up-git-2|Installing and Setting Up Git 2]] — `clone --recurse-submodules`
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -282,4 +282,4 @@ A worktree is a second working folder on the same repository, `cherry-pick` copi
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Advanced. **Covers:** Advanced diff, patch files with `format-patch` and `git am`, and submodules. Part 2 of 2 on Git's power tools. **Position:** Lesson 18 of 19, part 2, step 17 of the practice repository continued.
+**Level:** Advanced. **Covers:** Advanced diff, patch files with `format-patch` and `git am`, and submodules. Part 2 of 2 on Git's power tools. **Position:** Lesson 26 of 28, step 17 of the practice repository continued.

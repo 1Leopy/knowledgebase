@@ -9,7 +9,7 @@ id: c496da79-c0bc-49e3-adc8-ef56a698f8a0
 ## Before you start
 <!-- bite: ee375cbf-1674-449c-b062-6d3ab9318af6 -->
 
-You need [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] done: four Conventional Commits pushed, and the commit template set.
+You need [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]] done: four Conventional Commits pushed, and the commit template set.
 
 After this lesson you will be able to:
 
@@ -281,14 +281,14 @@ Try each one before you open the answer.
 
 Keep each commit to one working change, delete branches once they're merged, keep junk out with `.gitignore`, and force-push only with `--force-with-lease`. When a secret is committed, rotate it first; cleaning the history comes after.
 
-**Next:** [[git/14-branching-strategies-1|Branching Strategies 1]]. You've been branching whenever it felt right. Next you choose a strategy for the menu, write it down, and follow it for one change.
+**Next:** [[git/19-branching-strategies-1|Branching Strategies 1]]. You've been branching whenever it felt right. Next you choose a strategy for the menu, write it down, and follow it for one change.
 
 ## Related
 <!-- bite: de3b77c2-4d30-4b42-a758-c454ad7880cc -->
 
-- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — Conventional Commits and the seven rules
-- [[git/10-investigating-history-2|Investigating History 2]] — why every commit should leave the code working
-- [[git/19-hooks-and-signing-1|Hooks and Signing 1]] — a pre-commit scanner that stops secrets going in
+- [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]] — Conventional Commits and the seven rules
+- [[git/12-investigating-history-2|Investigating History 2]] — why every commit should leave the code working
+- [[git/27-hooks-and-signing-1|Hooks and Signing 1]] — a pre-commit scanner that stops secrets going in
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -296,4 +296,4 @@ Keep each commit to one working change, delete branches once they're merged, kee
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The commit, branch and repository hygiene that keeps a history usable a year later: atomic commits, branch clean-up, `.gitignore`, safe force pushes, repository health, secrets and the config settings that matter. Part 2 of 2 on conventions and hygiene. **Position:** Lesson 13 of 19, part 2, step 12 of the practice repository continued.
+**Level:** Intermediate. **Covers:** The commit, branch and repository hygiene that keeps a history usable a year later: atomic commits, branch clean-up, `.gitignore`, safe force pushes, repository health, secrets and the config settings that matter. Part 2 of 2 on conventions and hygiene. **Position:** Lesson 18 of 28, step 12 of the practice repository continued.
