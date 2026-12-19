@@ -9,7 +9,7 @@ id: 7007129f-7fb9-412e-9f20-9659e3b60b2e
 ## Before you start
 <!-- bite: ef19fe33-713f-4e20-883c-9111747b64e0 -->
 
-You need [[git/15-github-and-ci-1|GitHub and CI 1]] done: the menu on GitHub as `origin`, and a green "check prices" run in the **Actions** tab.
+You need [[git/21-github-and-ci-1|GitHub and CI 1]] done: the menu on GitHub as `origin`, and a green "check prices" run in the **Actions** tab.
 
 After this lesson you will be able to:
 
@@ -302,7 +302,7 @@ mama-put-menu/
 └── README.md
 ```
 
-Remotes: `origin` = GitHub (with a ruleset on `main`), `local` = the folder from lesson 09.
+Remotes: `origin` = GitHub (with a ruleset on `main`), `local` = the folder from lesson 10.
 
 ---
 
@@ -367,16 +367,16 @@ X. <!-- q: mcq id="9c4d2a17" -->
 
 A pipeline starts from a fresh clone, so how much history it fetches decides what Git can tell it. The ruleset is what turns the check into a rule: the check is your own script; GitHub only decides that `main` won't take a change until it passes.
 
-**Next:** [[git/17-the-github-cli-1|The GitHub CLI 1]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
+**Next:** [[git/23-the-github-cli-1|The GitHub CLI 1]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
 
 ## Related
 <!-- bite: 134f7155-36c7-482b-be14-529d694b4641 -->
 
-- [[git/15-github-and-ci-1|GitHub and CI 1]] — branch protection, CODEOWNERS and rulesets, the rules this lesson turns on
+- [[git/21-github-and-ci-1|GitHub and CI 1]] — branch protection, CODEOWNERS and rulesets, the rules this lesson turns on
 - [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — GitHub Actions dissected via this vault's own deploy pipeline
-- [[git/17-the-github-cli-1|The GitHub CLI 1]] — the rules `gh pr merge` has to satisfy
+- [[git/23-the-github-cli-1|The GitHub CLI 1]] — the rules `gh pr merge` has to satisfy
 - [[devops/05-ci-cd/index|DevOps → CI/CD]] — GitHub Actions itself, in depth, across 10 notes
-- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — releases cut from CI
+- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — releases cut from CI
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -384,4 +384,4 @@ A pipeline starts from a fresh clone, so how much history it fetches decides wha
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** How a CI system interacts with your repository (checkout depth, Git values in a job, tagging and committing back, change detection, PR validation, LFS), then a ruleset that makes `main` refuse a failing change. Part 2 of 2 on GitHub and CI. **Position:** Lesson 16 of 19, step 15 of the practice repository. Needs a GitHub account.
+**Level:** Intermediate. **Covers:** How a CI system interacts with your repository (checkout depth, Git values in a job, tagging and committing back, change detection, PR validation, LFS), then a ruleset that makes `main` refuse a failing change. Part 2 of 2 on GitHub and CI. **Position:** Lesson 22 of 28, step 15 of the practice repository. Needs a GitHub account.

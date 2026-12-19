@@ -1,4 +1,4 @@
-"""Draw the pictures for the Git course (git/, lessons 01-17).
+"""Draw the pictures for the Git course (git/, lessons 01-28).
 
     python3 scripts/diagrams/git_course.py      # run from the vault root
 
@@ -976,7 +976,7 @@ def draw_github_remotes(_):
                             'but nothing stops a push straight to main yet',
           f'''
       clone [label="mama-put-menu\\nyour laptop"];
-      local [label="local\\nremote/mama-put-menu.git\\nthe folder from lesson 09", fillcolor="{FILL['mid']}"];
+      local [label="local\\nremote/mama-put-menu.git\\nthe folder from lesson 10", fillcolor="{FILL['mid']}"];
       origin [label="origin = GitHub\\nmain, v0.1.0, v0.2.0"];
       ci [label="Actions runs check-prices.yml\\non every push and pull request: green", fillcolor="{FILL['ok']}"];
       open [label="main not protected yet\\na push straight to main still lands", fillcolor="{FILL['warn']}"];

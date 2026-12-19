@@ -103,7 +103,7 @@ gh run watch                    # follow the current run live
 gh run view --log-failed        # only the failed steps, if it breaks
 ```
 
-(From [[git/17-the-github-cli-2|The GitHub CLI 2]].)
+(From [[git/24-the-github-cli-2|The GitHub CLI 2]].)
 
 ## Local preview
 
@@ -135,6 +135,6 @@ The `.gitignore` route is the only one that keeps content off *GitHub* as well a
 ## Related
 - [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — this workflow annotated line by line
 - [[devops/05-ci-cd/03-github-actions-fundamentals|GitHub Actions Fundamentals]] — the syntax it's written in
-- [[git/17-the-github-cli-2|The GitHub CLI 2]] — watching the deploy from the terminal
+- [[git/24-the-github-cli-2|The GitHub CLI 2]] — watching the deploy from the terminal
 - [[tools/quartz/02-configuration|Configuration]] — `ignorePatterns` and the plugin list
 - [[tools/quartz/index|Quartz notes]]

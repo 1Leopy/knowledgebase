@@ -960,6 +960,6 @@ dotenv -e .env.staging -- node scripts/cleanup.js
 <!-- bite: 625d6bf4-b13a-461d-b76f-6f3e366d5b33 -->
 - [[devops/01-linux/16-sed-and-awk|sed and awk]] — when the transformation is line-shaped
 - [[devops/01-linux/03-file-operations|file operations]] — `find`, `grep -r`, and the search flags
-- [[git/10-investigating-history-2|investigating history 2]] — the git equivalent of a verification pass
+- [[git/12-investigating-history-2|investigating history 2]] — the git equivalent of a verification pass
 - [[concepts/01-best-practices/08-data-migrations|data migrations]] — where the dry-run/apply conventions above come from
 - munakalati — shell — these techniques against a real codebase

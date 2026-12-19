@@ -9,7 +9,7 @@ id: 7f8bb123-c851-4949-a99a-4f940264160d
 ## Before you start
 <!-- bite: c02e5129-8369-4934-b70e-1eaeefab3183 -->
 
-You need [[git/14-branching-strategies-2|Branching Strategies 2]] done: `CONTRIBUTING.md` on `main`. You also need a free GitHub account, and a way to push to it: an SSH key added to GitHub under **Settings → SSH and GPG keys** (make one with `ssh-keygen -t ed25519` if `~/.ssh/id_ed25519.pub` doesn't exist).
+You need [[git/20-branching-strategies-2|Branching Strategies 2]] done: `CONTRIBUTING.md` on `main`. You also need a free GitHub account, and a way to push to it: an SSH key added to GitHub under **Settings → SSH and GPG keys** (make one with `ssh-keygen -t ed25519` if `~/.ssh/id_ed25519.pub` doesn't exist).
 
 After this lesson you will be able to:
 
@@ -250,7 +250,7 @@ git push origin --tags
 git remote -v
 ```
 
-The folder remote keeps working as `local`; GitHub is now `origin`, which is where `gh` (lesson 17) looks.
+The folder remote keeps working as `local`; GitHub is now `origin`, which is where `gh` (lesson 23) looks.
 
 **Done when:** your repository's page shows the files, and the tags list shows `v0.1.0` and `v0.2.0`.
 
@@ -296,7 +296,7 @@ git push && git branch -d ci/check-prices
 
 Steps 1 and 2 leave the menu with two remotes, and a check that runs on every push:
 
-![Your clone of mama-put-menu with two remotes, local pointing at the remote/mama-put-menu.git folder from lesson 09 and origin pointing at GitHub, where every push and pull request runs check-prices.yml and shows a green run in the Actions tab, while nothing yet stops a push straight to main.](images/git-github-remotes.svg)
+![Your clone of mama-put-menu with two remotes, local pointing at the remote/mama-put-menu.git folder from lesson 10 and origin pointing at GitHub, where every push and pull request runs check-prices.yml and shows a green run in the Actions tab, while nothing yet stops a push straight to main.](images/git-github-remotes.svg)
 
 ## Your repo so far
 <!-- bite: 28399a32-35a4-4606-a38c-3f4af9b30333 -->
@@ -313,7 +313,7 @@ mama-put-menu/
 └── README.md
 ```
 
-Remotes: `origin` = GitHub, `local` = the folder from lesson 09. Nothing protects `main` on GitHub yet.
+Remotes: `origin` = GitHub, `local` = the folder from lesson 10. Nothing protects `main` on GitHub yet.
 
 ---
 
@@ -373,14 +373,14 @@ Try each one before you open the answer.
 
 GitHub adds rules on top of Git: branch protection, code owners, a merge strategy and rulesets, plus pull requests to review a change before it lands. The menu is on GitHub now, and the price check runs on every push and pull request.
 
-**Next:** [[git/16-github-and-ci-2|GitHub and CI 2]]. The check runs, but it is only advice: a red change can still land on `main`. Next you see what Git looks like inside the pipeline, then make `main` refuse anything the check hasn't passed.
+**Next:** [[git/22-github-and-ci-2|GitHub and CI 2]]. The check runs, but it is only advice: a red change can still land on `main`. Next you see what Git looks like inside the pipeline, then make `main` refuse anything the check hasn't passed.
 
 ## Related
 <!-- bite: 27687957-74ac-4fcb-9563-b13e3362cdaf -->
 
-- [[git/16-github-and-ci-2|GitHub and CI 2]] — Git inside the pipeline, and the ruleset that makes the check count
-- [[git/14-branching-strategies-1|Branching Strategies 1]] — what the protection rules are protecting
-- [[git/17-the-github-cli-1|The GitHub CLI 1]] — every rule on this page, driven from the terminal
+- [[git/22-github-and-ci-2|GitHub and CI 2]] — Git inside the pipeline, and the ruleset that makes the check count
+- [[git/19-branching-strategies-1|Branching Strategies 1]] — what the protection rules are protecting
+- [[git/23-the-github-cli-1|The GitHub CLI 1]] — every rule on this page, driven from the terminal
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -388,4 +388,4 @@ GitHub adds rules on top of Git: branch protection, code owners, a merge strateg
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The layer above Git itself: branch protection, CODEOWNERS, merge strategy, rulesets and pull request practice. Part 1 of 2 on GitHub and CI. **Position:** Lesson 15 of 19, step 14 of the practice repository. Needs a GitHub account.
+**Level:** Intermediate. **Covers:** The layer above Git itself: branch protection, CODEOWNERS, merge strategy, rulesets and pull request practice. Part 1 of 2 on GitHub and CI. **Position:** Lesson 21 of 28, step 14 of the practice repository. Needs a GitHub account.

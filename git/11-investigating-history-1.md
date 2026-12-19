@@ -9,7 +9,7 @@ id: 350327ef-e32d-4446-9980-820c4207b70f
 ## Before you start
 <!-- bite: b91ba163-fd3d-46a9-a852-76f19c918f90 -->
 
-You need [[git/09-remotes-and-collaboration|Remotes and Collaboration]] done: `mama-put-menu` and `ada-laptop` in step, with commits from both of you.
+You need [[git/10-remotes-and-collaboration|Remotes and Collaboration]] done: `mama-put-menu` and `ada-laptop` in step, with commits from both of you.
 
 After this lesson you will be able to:
 
@@ -194,7 +194,7 @@ git add check-prices.sh && git commit -m "Add a script that checks prices"
 git push
 ```
 
-**Done when:** it prints `all prices ok`, and the commit is pushed. Lessons 15 and 19 run this same script for you.
+**Done when:** it prints `all prices ok`, and the commit is pushed. Lessons 21 and 27 run this same script for you.
 
 ## Step 2: question your own history
 <!-- bite: 2d2c7cbf-b677-4aa2-8206-8f9d8182dc6e -->
@@ -206,7 +206,7 @@ git blame prices.csv                # who last changed each line
 git shortlog -sn                    # commits per person
 ```
 
-Look at the jollof line in `git blame`. It should name the merge commit from lesson 06, not "Raise jollof rice to 1800": you typed 1700 while resolving that conflict, so the merge commit wrote that line.
+Look at the jollof line in `git blame`. It should name the merge commit from lesson 07, not "Raise jollof rice to 1800": you typed 1700 while resolving that conflict, so the merge commit wrote that line.
 
 **Done when:** you can answer: who added suya and on what day, and which commit set jollof rice to 1700.
 
@@ -286,13 +286,13 @@ Try each one before you open the answer.
 
 History answers questions: `log` with a path, `-S` or `--author` finds when and who, `show` and `diff` show what, and `blame` names the commit that last touched each line.
 
-**Next:** [[git/10-investigating-history-2|Investigating History 2]]. These commands answer questions you already know how to ask. But when the price check fails today and passed a month ago, with thirty commits in between, you don't know which commit to ask about. Next you let Git halve the search for you.
+**Next:** [[git/12-investigating-history-2|Investigating History 2]]. These commands answer questions you already know how to ask. But when the price check fails today and passed a month ago, with thirty commits in between, you don't know which commit to ask about. Next you let Git halve the search for you.
 
 ## Related
 <!-- bite: a06523a0-fcc1-45ad-bc79-fd461814e793 -->
 
-- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — good messages are what make `log` searchable at all
-- [[git/10-investigating-history-2|Investigating History 2]] — finding the commit that broke something, with `git bisect`
+- [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]] — good messages are what make `log` searchable at all
+- [[git/12-investigating-history-2|Investigating History 2]] — finding the commit that broke something, with `git bisect`
 - [[git/git-troubleshooting|Troubleshooting]] — when investigation turns into recovery
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — `grep` and pipes, which most of these commands feed into
 - [[git/index|Git course map]]
@@ -302,4 +302,4 @@ History answers questions: `log` with a path, `-S` or `--author` finds when and 
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, naming a commit, `diff`, `blame` and `shortlog`. Part 1 of 2 on investigating history. **Position:** Lesson 10 of 19, step 9 of the practice repository.
+**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, naming a commit, `diff`, `blame` and `shortlog`. Part 1 of 2 on investigating history. **Position:** Lesson 11 of 28, step 9 of the practice repository.

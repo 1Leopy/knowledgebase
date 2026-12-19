@@ -294,14 +294,14 @@ Try each one before you open the answer.
 
 Every `git config --global` lands in `~/.gitconfig`, and `--show-origin` tells you which file a value came from. A repository starts with `git init` or `git clone`, and remotes connect it to copies elsewhere.
 
-**Next:** [[git/02-your-first-commits|Your First Commits]]. `mama-put-menu` is an empty repository. Next you save the menu into it and read the history back.
+**Next:** [[git/03-your-first-commits|Your First Commits]]. `mama-put-menu` is an empty repository. Next you save the menu into it and read the history back.
 
 ## Related
 <!-- bite: 8b6ec3ba-6d43-49d0-8737-d80306d0b4b6 -->
 
 - [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] — install, identity and the three config levels
-- [[git/02-your-first-commits|Your First Commits]] — the first things saved into this repository
-- [[git/19-hooks-and-signing-2|Hooks and Signing 2]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
+- [[git/03-your-first-commits|Your First Commits]] — the first things saved into this repository
+- [[git/28-hooks-and-signing-2|Hooks and Signing 2]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -309,4 +309,4 @@ Every `git config --global` lands in `~/.gitconfig`, and `--show-origin` tells y
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** The `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. Part 2 of 2 on installing and setting up Git. **Position:** Lesson 1 of 19, part 2, step 1 of the practice repository (`mama-put-menu`).
+**Level:** Beginner. **Covers:** The `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. Part 2 of 2 on installing and setting up Git. **Position:** Lesson 2 of 28, step 1 of the practice repository (`mama-put-menu`).

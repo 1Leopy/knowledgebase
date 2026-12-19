@@ -278,7 +278,7 @@ git merge origin/main && git push
 ---
 
 ## Related
-- [[git/11-undoing-things-1|Undoing Things 1]] and [[git/11-undoing-things-2|Undoing Things 2]] — the same material organised by intent rather than symptom
-- [[git/05-how-git-works|How Git Actually Works]] — the model that makes these fixes obvious instead of magic
+- [[git/13-undoing-things-1|Undoing Things 1]] and [[git/14-undoing-things-2|Undoing Things 2]] — the same material organised by intent rather than symptom
+- [[git/06-how-git-works|How Git Actually Works]] — the model that makes these fixes obvious instead of magic
 - [[git/git-reference|Command reference]] — flags and syntax lookup
 - [[git/index|Git course map]]

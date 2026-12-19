@@ -9,7 +9,7 @@ id: 20d3afaf-1772-439c-9d48-c2c88ef320c8
 ## Before you start
 <!-- bite: 312daca7-899b-4036-b905-ea7fd104d0ac -->
 
-You need [[git/12-tags-and-versioning-2|Tags and Versioning 2]] done: `v0.2.0` tagged and pushed, and a `CHANGELOG.md`.
+You need [[git/16-tags-and-versioning-2|Tags and Versioning 2]] done: `v0.2.0` tagged and pushed, and a `CHANGELOG.md`.
 
 After this lesson you will be able to:
 
@@ -263,15 +263,15 @@ Try each one before you open the answer.
 
 A good message says what kind of change it is, what it does in under 50 characters, and why in the body. Fix messages before pushing, not after.
 
-**Next:** [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]]. Your messages are tidy now. But a tidy history also needs tidy commits and branches, and nothing in it that shouldn't be there. Next you clear out merged branches and learn what to do first when a secret gets committed.
+**Next:** [[git/18-conventions-and-hygiene-2|Conventions and Hygiene 2]]. Your messages are tidy now. But a tidy history also needs tidy commits and branches, and nothing in it that shouldn't be there. Next you clear out merged branches and learn what to do first when a secret gets committed.
 
 ## Related
 <!-- bite: d49720dc-4ced-4091-a376-7de309993881 -->
 
-- [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]] — commit and branch hygiene, force pushes and secrets
-- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what conventional commits let you automate
-- [[git/19-hooks-and-signing-1|Hooks and Signing 1]] — enforcing these conventions mechanically
-- [[git/10-investigating-history-1|Investigating History 1]] — the payoff for hygiene, a year later
+- [[git/18-conventions-and-hygiene-2|Conventions and Hygiene 2]] — commit and branch hygiene, force pushes and secrets
+- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — what conventional commits let you automate
+- [[git/27-hooks-and-signing-1|Hooks and Signing 1]] — enforcing these conventions mechanically
+- [[git/11-investigating-history-1|Investigating History 1]] — the payoff for hygiene, a year later
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -279,4 +279,4 @@ A good message says what kind of change it is, what it does in under 50 characte
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** Conventional Commits and what makes a commit message worth reading. Part 1 of 2 on conventions and hygiene. **Position:** Lesson 13 of 19, step 12 of the practice repository.
+**Level:** Beginner → Intermediate. **Covers:** Conventional Commits and what makes a commit message worth reading. Part 1 of 2 on conventions and hygiene. **Position:** Lesson 17 of 28, step 12 of the practice repository.

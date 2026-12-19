@@ -9,7 +9,7 @@ id: f77e854d-2fd4-4cf4-a623-18bd2d21e786
 ## Before you start
 <!-- bite: 435d1a8f-569b-413d-8f5e-6b0c059c5ae2 -->
 
-You need [[git/18-power-tools-2|Power Tools 2]] done: you're on `feat/sunday-menu` with the Sunday menu committed.
+You need [[git/26-power-tools-2|Power Tools 2]] done: you're on `feat/sunday-menu` with the Sunday menu committed.
 
 After this lesson you will be able to:
 
@@ -332,15 +332,15 @@ Try each one before you open the answer.
 
 Hooks run your checks at the moment you commit, so mistakes never reach a push; `core.hooksPath` keeps them in the repository.
 
-**Next:** [[git/19-hooks-and-signing-2|Hooks and Signing 2]]. A hook catches mistakes, but it proves nothing about who made a commit. Next you sign your commits and tags, and ship the menu's first full release.
+**Next:** [[git/28-hooks-and-signing-2|Hooks and Signing 2]]. A hook catches mistakes, but it proves nothing about who made a commit. Next you sign your commits and tags, and ship the menu's first full release.
 
 ## Related
 <!-- bite: c75623e1-44b4-42f3-8916-19dd0ea84d78 -->
 
-- [[git/19-hooks-and-signing-2|Hooks and Signing 2]] — signing commits and tags, and the 1.0.0 release
-- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the rules a pre-commit hook enforces
+- [[git/28-hooks-and-signing-2|Hooks and Signing 2]] — signing commits and tags, and the 1.0.0 release
+- [[git/17-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the rules a pre-commit hook enforces
 - [[devops/01-linux/12-bash-scripting|Bash Scripting]] — hooks are just executable scripts
-- [[git/16-github-and-ci-2|GitHub and CI 2]] — server-side enforcement when hooks are not enough
+- [[git/22-github-and-ci-2|GitHub and CI 2]] — server-side enforcement when hooks are not enough
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -348,4 +348,4 @@ Hooks run your checks at the moment you commit, so mistakes never reach a push; 
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Advanced. **Covers:** Automating checks at commit and push time: client-side and server-side hooks, and Husky. Part 1 of 2 on hooks and signing. **Position:** Lesson 19 of 19, part 1 of the last step of the practice repository.
+**Level:** Advanced. **Covers:** Automating checks at commit and push time: client-side and server-side hooks, and Husky. Part 1 of 2 on hooks and signing. **Position:** Lesson 27 of 28, the first half of the last step of the practice repository.

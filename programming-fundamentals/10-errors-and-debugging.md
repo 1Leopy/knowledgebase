@@ -75,7 +75,7 @@ You know the input and the wrong output. The bug is somewhere between. **Check t
 
 This is **binary search applied to your own code**, and it finds a bug in a thousand lines in about ten checks. It is by far the highest-leverage habit in this note, and almost nobody does it deliberately at first.
 
-Git makes a version of this automatic: [[git/10-investigating-history-2|`git bisect`]] binary-searches your commit history to find the one that introduced a bug.
+Git makes a version of this automatic: [[git/12-investigating-history-2|`git bisect`]] binary-searches your commit history to find the one that introduced a bug.
 
 ## The tools
 <!-- bite: 573899f8-1d4e-42cb-bd37-73f59d1beea0 -->
@@ -217,7 +217,7 @@ Try each one before you open the answer.
 <!-- bite: c66f6852-6568-4473-865d-8ec11397ebf3 -->
 - [[programming-fundamentals/11-planning-before-you-type|planning]] — the errors you avoid by thinking first
 - [[concepts/01-best-practices/03-testing-fundamentals/index|testing]] — automating the checks
-- [[git/10-investigating-history-1|investigating history]] — `git blame`, then [[git/10-investigating-history-2|`git bisect`]]
+- [[git/11-investigating-history-1|investigating history]] — `git blame`, then [[git/12-investigating-history-2|`git bisect`]]
 - [[backend/interview/01-production-debugging|production debugging]] — the same skill, higher stakes
 - [[using-ai/06-verifying-what-it-tells-you|verifying AI output]]
 

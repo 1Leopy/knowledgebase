@@ -9,7 +9,7 @@ id: a6c85929-128a-48ae-be4f-62de6404a892
 ## Before you start
 <!-- bite: 760a69d1-52c6-4254-8946-13994bc95c42 -->
 
-You need [[git/04-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each. Your `merge.conflictstyle` should be `zdiff3` (or `diff3`) from [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]].
+You need [[git/05-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each. Your `merge.conflictstyle` should be `zdiff3` (or `diff3`) from [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]].
 
 After this lesson you will be able to:
 
@@ -352,14 +352,14 @@ Try each one before you open the answer.
 
 A merge finds the commit both branches started from, compares each side with it, and keeps both sets of changes. When both changed the same lines, it stops and shows you all three versions, and you decide.
 
-**Next:** [[git/07-rebasing|Rebasing]]. Merging keeps the fork in the history. Next you move commits on top of `main` instead, and clean up a branch full of "wip" commits before anyone sees it.
+**Next:** [[git/08-rebasing|Rebasing]]. Merging keeps the fork in the history. Next you move commits on top of `main` instead, and clean up a branch full of "wip" commits before anyone sees it.
 
 ## Related
 <!-- bite: 0118d34e-651d-4c3b-8bd0-067f377cd617 -->
 
-- [[git/07-rebasing|Rebasing]] — the other way to integrate
-- [[git/08-merge-vs-rebase|Merge vs Rebase]] — choosing between them
-- [[git/04-branching|Branching]] — what you are merging
+- [[git/08-rebasing|Rebasing]] — the other way to integrate
+- [[git/09-merge-vs-rebase|Merge vs Rebase]] — choosing between them
+- [[git/05-branching|Branching]] — what you are merging
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -367,4 +367,4 @@ A merge finds the commit both branches started from, compares each side with it,
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Fast-forward vs three-way merges, reading and resolving conflict markers, and the merge strategies beyond the default. **Position:** Lesson 6 of 19, step 5 of the practice repository. Scenario script: `git/data/make-conflict.sh`.
+**Level:** Intermediate. **Covers:** Fast-forward vs three-way merges, reading and resolving conflict markers, and the merge strategies beyond the default. **Position:** Lesson 7 of 28, step 5 of the practice repository. Scenario script: `git/data/make-conflict.sh`.

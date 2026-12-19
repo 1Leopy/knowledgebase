@@ -9,7 +9,7 @@ id: 9867fd3d-5a0a-4c6f-9979-86f4f988489b
 ## Before you start
 <!-- bite: b6f26052-f4db-4f1c-a8b2-c9d543cfc17e -->
 
-You need [[git/11-undoing-things-2|Undoing Things 2]] done, and `mama-put-menu` pushed to its remote from [[git/09-remotes-and-collaboration|Remotes and Collaboration]].
+You need [[git/14-undoing-things-2|Undoing Things 2]] done, and `mama-put-menu` pushed to its remote from [[git/10-remotes-and-collaboration|Remotes and Collaboration]].
 
 After this lesson you will be able to:
 
@@ -61,7 +61,7 @@ git tag v1.0.0 a1b2c3d                 # Tag a specific commit
 git tag -a v1.0.0 -m "Release 1.0.0"  # Annotated tag
 git tag -a v1.0.0 a1b2c3d -m "Release 1.0.0"  # Specific commit
 
-# Signed (requires GPG setup — see lesson 19, Hooks and Signing)
+# Signed (requires GPG setup — see lesson 28, Hooks and Signing 2)
 git tag -s v1.0.0 -m "Release 1.0.0"
 
 # Listing tags
@@ -212,14 +212,14 @@ Try each one before you open the answer.
 
 A tag is a permanent name for one commit; an annotated tag also records who made it, when and why, so use those for releases. `git describe` names any commit by the nearest tag and the commits since it.
 
-**Next:** [[git/12-tags-and-versioning-2|Tags and Versioning 2]]. You called the first release 0.1.0, but nothing said why that number. Next you learn what each of the three numbers promises, release 0.2.0 by those rules, and write its changelog.
+**Next:** [[git/16-tags-and-versioning-2|Tags and Versioning 2]]. You called the first release 0.1.0, but nothing said why that number. Next you learn what each of the three numbers promises, release 0.2.0 by those rules, and write its changelog.
 
 ## Related
 <!-- bite: ad5a9d1d-44e3-47fb-ae90-63679bcf7bfd -->
 
-- [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what the version numbers promise, and changelogs between tags
-- [[git/05-how-git-works|How Git Works]] — the tag object next to commits, trees and blobs
-- [[git/19-hooks-and-signing-2|Hooks and Signing 2]] — signed tags
+- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — what the version numbers promise, and changelogs between tags
+- [[git/06-how-git-works|How Git Works]] — the tag object next to commits, trees and blobs
+- [[git/28-hooks-and-signing-2|Hooks and Signing 2]] — signed tags
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -227,4 +227,4 @@ A tag is a permanent name for one commit; an annotated tag also records who made
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Lightweight vs annotated tags: making, listing, pushing, deleting and checking them out, and `git describe`. Part 1 of 2 on tags and versioning. **Position:** Lesson 12 of 19, step 11 of the practice repository.
+**Level:** Intermediate. **Covers:** Lightweight vs annotated tags: making, listing, pushing, deleting and checking them out, and `git describe`. Part 1 of 2 on tags and versioning. **Position:** Lesson 15 of 28, step 11 of the practice repository.

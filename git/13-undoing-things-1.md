@@ -9,7 +9,7 @@ id: c0ced81a-24af-418b-afc6-913900de0832
 ## Before you start
 <!-- bite: f6df0631-9887-46f9-bb02-7e1eac0db77b -->
 
-You need [[git/10-investigating-history-2|Investigating History 2]] done, and the remotes from [[git/09-remotes-and-collaboration|Remotes and Collaboration]]: this lesson's drill has a shared copy and two laptops, just like yours.
+You need [[git/12-investigating-history-2|Investigating History 2]] done, and the remotes from [[git/10-remotes-and-collaboration|Remotes and Collaboration]]: this lesson's drill has a shared copy and two laptops, just like yours.
 
 After this lesson you will be able to:
 
@@ -249,13 +249,13 @@ Try each one before you open the answer.
 
 Reset moves the branch back and decides what happens to your changes: soft keeps them staged, mixed unstages them, hard throws them away. Revert undoes a pushed commit with a new commit, so nobody's history is rewritten.
 
-**Next:** [[git/11-undoing-things-2|Undoing Things 2]]. You moved `main` back one commit on purpose. But what if you move it back too far by mistake, delete a branch, or drop a stash? Next you get all of those back with the reflog, in the same drill.
+**Next:** [[git/14-undoing-things-2|Undoing Things 2]]. You moved `main` back one commit on purpose. But what if you move it back too far by mistake, delete a branch, or drop a stash? Next you get all of those back with the reflog, in the same drill.
 
 ## Related
 <!-- bite: 310dff3d-de2c-47d5-ba99-bc5b575fb2c2 -->
 
-- [[git/11-undoing-things-2|Undoing Things 2]] — the reflog, stashing and the rest of the drill
-- [[git/03-the-three-trees|The Three Trees]] — `reset --soft/--mixed/--hard` maps exactly onto them
+- [[git/14-undoing-things-2|Undoing Things 2]] — the reflog, stashing and the rest of the drill
+- [[git/04-the-three-trees|The Three Trees]] — `reset --soft/--mixed/--hard` maps exactly onto them
 - [[git/git-troubleshooting|Troubleshooting]] — the symptom-first version of this note
 - [[git/index|Git course map]]
 
@@ -264,4 +264,4 @@ Reset moves the branch back and decides what happens to your changes: soft keeps
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Where most Git confusion lives: a decision tree first, then `reset` vs `revert` vs `restore`. Part 1 of 2 on undoing things. **Position:** Lesson 11 of 19, step 10 of the practice repository (the disaster drill, in a throwaway `drill/`).
+**Level:** Intermediate. **Covers:** Where most Git confusion lives: a decision tree first, then `reset` vs `revert` vs `restore`. Part 1 of 2 on undoing things. **Position:** Lesson 13 of 28, step 10 of the practice repository (the disaster drill, in a throwaway `drill/`).

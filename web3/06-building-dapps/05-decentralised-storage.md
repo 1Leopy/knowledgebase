@@ -37,7 +37,7 @@ ipfs://QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco
        └─ the CID: a hash of the file itself
 ```
 
-**This fixes the tampering problem completely.** Change one byte and the CID changes, so the content at a given CID is cryptographically pinned — the same idea as [[git/05-how-git-works|Git objects]] and block hashes.
+**This fixes the tampering problem completely.** Change one byte and the CID changes, so the content at a given CID is cryptographically pinned — the same idea as [[git/06-how-git-works|Git objects]] and block hashes.
 
 **It does not fix availability.** IPFS is a distributed *lookup* system, not a storage guarantee:
 
@@ -113,7 +113,7 @@ function tokenURI(uint256 id) public view returns (string memory) {
 <!-- bite: ac203b0b-c634-450e-8b1d-3472dec3f8c2 -->
 - [[web3/01-foundations/07-tokens-coins-and-nfts|tokens, coins and NFTs]] — what a `tokenURI` is
 - [[web3/07-the-application-layer/02-nfts-in-practice|NFTs in practice]]
-- [[git/05-how-git-works|how Git works]] — the same content-addressing idea
+- [[git/06-how-git-works|how Git works]] — the same content-addressing idea
 - [[web3/06-building-dapps/01-the-dapp-architecture|the dapp architecture]]
 
 ## About this lesson

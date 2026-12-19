@@ -9,7 +9,7 @@ id: 18eef2a6-632f-4267-87c2-a647b46ea57c
 ## Before you start
 <!-- bite: be19c5d1-8382-4773-8ca3-01ba28197bb2 -->
 
-You need [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]] done: Conventional Commits messages and only `main` left as a branch.
+You need [[git/18-conventions-and-hygiene-2|Conventions and Hygiene 2]] done: Conventional Commits messages and only `main` left as a branch.
 
 After this lesson you will be able to:
 
@@ -261,7 +261,7 @@ git branch -d docs/contributing
 git switch -c feat/price-suya
 ```
 
-Ada added suya in lesson 09 but no price. Add `suya,1000` to `prices.csv`, check, commit `feat: price suya at 1000`, then push the branch so Ada could look at it:
+Ada added suya in lesson 10 but no price. Add `suya,1000` to `prices.csv`, check, commit `feat: price suya at 1000`, then push the branch so Ada could look at it:
 
 ```bash
 git push -u origin feat/price-suya
@@ -356,14 +356,14 @@ Try each one before you open the answer.
 
 A branching strategy is a team's agreement about how work reaches `main`. GitHub Flow keeps one deployable `main` with short branches, merged and deleted; a fork gives the same flow to people who can't push. The branch names follow from it.
 
-**Next:** [[git/14-branching-strategies-2|Branching Strategies 2]]. GitHub Flow suits the menu, but it isn't the only way. Next you see the strategies at the two other ends, GitFlow and trunk-based development, and how to choose between all four.
+**Next:** [[git/20-branching-strategies-2|Branching Strategies 2]]. GitHub Flow suits the menu, but it isn't the only way. Next you see the strategies at the two other ends, GitFlow and trunk-based development, and how to choose between all four.
 
 ## Related
 <!-- bite: c283da08-6a5d-46a7-9ca6-54a9777a4b23 -->
 
-- [[git/14-branching-strategies-2|Branching Strategies 2]] — GitFlow, trunk-based development, and choosing
-- [[git/08-merge-vs-rebase|Merge vs Rebase]] — the per-commit decision inside each strategy
-- [[git/15-github-and-ci-1|GitHub and CI 1]] — branch protection is how a strategy gets enforced
+- [[git/20-branching-strategies-2|Branching Strategies 2]] — GitFlow, trunk-based development, and choosing
+- [[git/09-merge-vs-rebase|Merge vs Rebase]] — the per-commit decision inside each strategy
+- [[git/21-github-and-ci-1|GitHub and CI 1]] — branch protection is how a strategy gets enforced
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -371,4 +371,4 @@ A branching strategy is a team's agreement about how work reaches `main`. GitHub
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** GitHub Flow, the forking workflow, and the branch naming convention that goes with them. Part 1 of 2 on branching strategies. **Position:** Lesson 14 of 19, step 13 of the practice repository.
+**Level:** Intermediate. **Covers:** GitHub Flow, the forking workflow, and the branch naming convention that goes with them. Part 1 of 2 on branching strategies. **Position:** Lesson 19 of 28, step 13 of the practice repository.
