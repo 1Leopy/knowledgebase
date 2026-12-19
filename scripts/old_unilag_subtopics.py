@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+MXB = "mechatronics/ssg-415-question-bank#"
+PAPERS.update({
+  "SSG 415": [("2024/25 paper", MXB + "2024/25 paper"), ("2020/21 and 2023/24 papers", MXB + "2020/21 and 2023/24 papers"),
+              ("Quizzes and the tutorial", MXB + "Quizzes and the tutorial")],
+})
