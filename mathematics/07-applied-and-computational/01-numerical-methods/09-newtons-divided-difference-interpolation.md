@@ -8,7 +8,6 @@ The Lagrange form rebuilds everything when you add a point. Newton's form adds o
 
 ## Before you start
 <!-- bite: ecdfd560-fc57-4e19-9c99-82f4f2024f57 -->
-<!-- bite: -->
 
 You should have worked through [[mathematics/07-applied-and-computational/01-numerical-methods/08a-lagrange-interpolation-by-hand|08a — Lagrange Interpolation by Hand]] and [[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|06 — Finite Difference Operators]] (for the forward-difference table).
 
@@ -22,7 +21,6 @@ After this lesson you will be able to:
 
 ## One term at a time
 <!-- bite: da00dbd3-bec2-4ac9-8a04-23ba75bebfdc -->
-<!-- bite: -->
 
 Write the interpolating polynomial in nested form:
 
@@ -32,7 +30,6 @@ The new term $a_n(x - x_0)\cdots(x - x_{n-1})$ is zero at every old node, so add
 
 ## Divided differences
 <!-- bite: b5ff4ee2-3eb9-4884-8710-fae91b69f2fe -->
-<!-- bite: -->
 
 The coefficients turn out to be **divided differences**, $a_k = f[x_0, x_1, \dots, x_k]$:
 
@@ -44,7 +41,6 @@ Each entry is "difference of the two entries to its left, divided by the spread 
 
 ## Worked example 1: a divided-difference table
 <!-- bite: 82f38464-a283-4fcf-b03a-f37da8b7014d -->
-<!-- bite: -->
 
 **Formula.** As above; the coefficients are the top diagonal of the table.
 
@@ -62,7 +58,6 @@ At $x = 3$: $2.0 + 3.0 - 0.7 + 0.1 = \mathbf{4.4}$. The partial sums are $P_1(3)
 
 ## Seeing worked example 1
 <!-- bite: 1dcc80c6-8f17-4963-8602-16d91f0b44d7 -->
-<!-- bite: -->
 
 ![The divided-difference table for x = 1, 2, 4, 5 with f = 2.0, 3.5, 4.4, 3.2, set out as a triangle: first differences 1.5, 0.45, −1.2, second −0.35, −0.55, third −0.05. The top diagonal 2, 1.5, −0.35, −0.05 is highlighted as the Newton coefficients.](../../images/geg412-09-ndd.svg)
 
@@ -70,7 +65,6 @@ At $x = 3$: $2.0 + 3.0 - 0.7 + 0.1 = \mathbf{4.4}$. The partial sums are $P_1(3)
 
 ## The next term estimates the error
 <!-- bite: e077ed4b-1632-4d47-b05d-85cc299da612 -->
-<!-- bite: -->
 
 The error of $P_n$ is $f(x) - P_n(x) = f[x_0, \dots, x_n, x]\,(x - x_0)\cdots(x - x_n)$: exactly the term you would add next, with $x$ itself as the extra node. Since $f[x_0, \dots, x_n, x] = f^{(n+1)}(\xi)/(n + 1)!$, this is the Lagrange error term in another form.
 
@@ -78,7 +72,6 @@ The error of $P_n$ is $f(x) - P_n(x) = f[x_0, \dots, x_n, x]\,(x - x_0)\cdots(x 
 
 ## Equal steps: Newton's forward and backward formulas
 <!-- bite: 1e59ad1f-de1b-464b-8429-97e72463ce00 -->
-<!-- bite: -->
 
 With $x_k = x_0 + kh$, divided differences become ordinary ones: $f[x_0, \dots, x_k] = \Delta^k f_0 / (k!\,h^k)$. Write $x = x_0 + sh$ and the polynomial becomes **Newton's forward-difference (Newton–Gregory) formula**:
 
@@ -92,7 +85,6 @@ The forward formula reads the **top** diagonal of the difference table, the back
 
 ## Worked examples 2 and 3: forward and backward
 <!-- bite: 3f75330b-7275-4446-b0ad-086f7c888c24 -->
-<!-- bite: -->
 
 **Formula.** As above.
 
@@ -107,13 +99,11 @@ Both errors (about $4 \times 10^{-5}$) are at the level of the 4-d.p. data: the 
 
 ## Seeing worked examples 2 and 3
 <!-- bite: 391b6495-baf5-42db-82ba-a30b8450a4ee -->
-<!-- bite: -->
 
 ![The difference table of e to the x at 0 to 0.4. The top diagonal 1.0000, 0.1052, 0.0110, 0.0013 is highlighted for the forward formula, giving e^0.05 ≈ 1.051306; the bottom diagonal 1.4918, 0.1419, 0.0134, 0.0011 is highlighted for the backward formula, giving e^0.35 ≈ 1.419106.](../../images/geg412-09-fwd-bwd.svg)
 
 ## Aitken's algorithm
 <!-- bite: 5bd5a7e7-cb4f-426e-8af2-13b267607ced -->
-<!-- bite: -->
 
 Aitken's method builds the same polynomial value by **repeated linear interpolation**, without ever writing the polynomial. With $P_i = f_i$:
 
@@ -123,7 +113,6 @@ Lay it out as a table with columns $x_i$, $x - x_i$, $P_i$, $P_{0i}$, $P_{01i}$,
 
 ## Worked example 4: an Aitken table
 <!-- bite: eaa673da-9a62-4b01-b99f-34a381b77dba -->
-<!-- bite: -->
 
 **Formula.** As above.
 
@@ -139,13 +128,11 @@ The true value is $1/2.5 = 0.4$. The last column still moved by 0.016, warning t
 
 ## Seeing worked example 4
 <!-- bite: 09245903-1eb8-4677-b6e1-48cd57682cb6 -->
-<!-- bite: -->
 
 ![The Aitken table for 1/(1 + x) at 1.5: columns i, x_i, x − x_i, P_i, then P_0i = 0.25, 0.499975, 0.625, then P_01i = 0.374988, 0.34375, then P_0123 = 0.390606, against the true 0.4.](../../images/geg412-09-neville.svg)
 
 ## Worked example 5: inverse interpolation
 <!-- bite: 8ce7e23b-84da-4da3-bcfc-55b80ac73efb -->
-<!-- bite: -->
 
 **Idea.** To find the $x$ where $f$ takes a given value, **swap the roles**: treat $f$ as the input and $x$ as the output, and interpolate $x$ as a function of $f$. It needs $f$ to be monotonic over the data. Two points give the familiar $x = x_0 + (x_1 - x_0)\,\dfrac{y - f_0}{f_1 - f_0}$.
 
@@ -160,13 +147,11 @@ The curve bends, so the straight line overestimates by about 0.2 min.
 
 ## Seeing worked example 5
 <!-- bite: 78ff9a80-d4af-4ee7-b2b8-b1181b1ff887 -->
-<!-- bite: -->
 
 ![The cooling data, 90, 72.5, 59.4 and 49.6 °C at 0, 5, 10 and 15 min, with a horizontal line at 65 °C. The straight line between t = 5 and 10 crosses it at 7.86 min; the cubic with t as a function of T crosses it at 7.67 min.](../../images/geg412-09-inverse.svg)
 
 ## Your turn: one more forward estimate
 <!-- bite: 7268cd51-8a35-4215-a0b3-b74a354d768d -->
-<!-- bite: -->
 
 Use Newton's forward formula on the $e^x$ table of worked example 2 to estimate $e^{0.15}$, using differences up to $\Delta^3$.
 
@@ -178,7 +163,6 @@ $s = 1.5$: $1 + 1.5(0.1052) + \tfrac{(1.5)(0.5)}{2}(0.0110) + \tfrac{(1.5)(0.5)(
 
 ## Common pitfalls
 <!-- bite: 04bb6bd0-18fd-411d-a8cd-ab3c141695d5 -->
-<!-- bite: -->
 
 1. **Dividing by the wrong spread.** A $k$th divided difference divides by $x_{i+k} - x_i$, the full spread, not by the gap between neighbours.
 2. **Using the forward formula near the end of the table**, where $s$ is large and the terms grow. Start from the nearer end.
@@ -188,7 +172,6 @@ $s = 1.5$: $1 + 1.5(0.1052) + \tfrac{(1.5)(0.5)}{2}(0.0110) + \tfrac{(1.5)(0.5)(
 
 ## Check your understanding
 <!-- bite: cba0848d-aaf7-4d45-9570-8d7cabea3705 -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -249,13 +232,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: 00c4cb5e-4b2e-4f07-82f7-c52bc7297967 -->
-<!-- bite: -->
 
 You can build Newton's polynomial from a divided-difference table, use the forward and backward formulas, run Aitken's table, and interpolate inversely. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/10-numerical-integration/index|10 — Numerical Integration]].
 
 ## Related
 <!-- bite: 45211d7f-a939-4a64-b566-de0162ecb20d -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation|Interpolation and Approximation]]: when not to fit a high-degree polynomial
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: the Omeprazole, Aitken and inverse-interpolation questions

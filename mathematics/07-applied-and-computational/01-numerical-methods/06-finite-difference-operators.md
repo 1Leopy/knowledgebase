@@ -8,7 +8,6 @@ On a row of equally spaced points, derivatives become differences. This lesson n
 
 ## Before you start
 <!-- bite: 5782c05a-fbb2-4069-973c-42de498b9bb0 -->
-<!-- bite: -->
 
 You should know Taylor series, $f(x + h) = f(x) + hf'(x) + \tfrac{h^2}{2}f''(x) + \dots$, and the binomial expansion. [[mathematics/07-applied-and-computational/01-numerical-methods/02-floating-point-and-error|02 — Floating Point and Error]] explains why tiny $h$ is not always better.
 
@@ -21,7 +20,6 @@ After this lesson you will be able to:
 
 ## Points and notation
 <!-- bite: 78224b3d-3132-487d-9fd3-e635cfdc6799 -->
-<!-- bite: -->
 
 Take equally spaced points $x_k = x_0 + kh$ with step $h$, and write $f_k = f(x_k)$. Half-steps, $x_{k + 1/2} = x_k + h/2$, are used by the central operators.
 
@@ -29,7 +27,6 @@ Each operator takes a function and returns a new one. They are **linear**: $\Del
 
 ## The six operators
 <!-- bite: ffc8a01f-1771-4310-9132-b0b66af7de87 -->
-<!-- bite: -->
 
 | operator | name | definition |
 |---|---|---|
@@ -44,13 +41,11 @@ The identity operator is written $1$: $1 \cdot f = f$. Powers mean repeats: $E^n
 
 ## Seeing the operators
 <!-- bite: 6c02e4d8-c083-40d0-829c-b91baa46d41d -->
-<!-- bite: -->
 
 ![A row of equally spaced points x − h, x, x + h, x + 2h, with the half points x − h/2 and x + h/2 between them. Arrows show E f(x) = f(x + h) shifting one step, the forward difference reaching ahead to x + h, the backward difference reaching back to x − h, and the central difference spanning the two half points.](../../images/geg412-06-operators.svg)
 
 ## How they relate
 <!-- bite: 6df525bb-ebf9-44cf-b471-eb7f85066ae4 -->
-<!-- bite: -->
 
 Everything can be written in terms of $E$:
 
@@ -64,7 +59,6 @@ The last line turns tabulated differences into derivatives.
 
 ## Worked example 1: proving operator relations
 <!-- bite: a83134af-5264-4ce6-9513-9d984c8b4a81 -->
-<!-- bite: -->
 
 **What we know:** the definitions. **What we want:** to show $E = (1 - \nabla)^{-1}$ and $\Delta - \nabla = \delta^2$.
 
@@ -75,7 +69,6 @@ The last line turns tabulated differences into derivatives.
 
 ## Difference tables
 <!-- bite: a819e624-67aa-422e-b9c9-b15318e71c4b -->
-<!-- bite: -->
 
 List $f_0, f_1, \dots$ in a column; each next column holds differences of neighbours in the one before. The top diagonal $f_0, \Delta f_0, \Delta^2 f_0, \dots$ feeds Newton's forward formula; the bottom diagonal feeds the backward one.
 
@@ -83,7 +76,6 @@ List $f_0, f_1, \dots$ in a column; each next column holds differences of neighb
 
 ## Worked example 2: a difference table
 <!-- bite: 6ebf9d5b-2aa9-44f0-bc28-a0af17d89aa6 -->
-<!-- bite: -->
 
 **What we know:** $f(x) = x^3 - 2x + 1$ at $x = 0, 1, \dots, 5$ ($h = 1$): $1, 0, 5, 22, 57, 116$. **What we want:** the table, and a check of the key fact.
 
@@ -98,13 +90,11 @@ The third differences are constant at $1 \times 3! \times 1^3 = 6$: degree 3, as
 
 ## Seeing worked example 2
 <!-- bite: 2bf96d86-0b62-48ea-8955-f0a6a6fdba12 -->
-<!-- bite: -->
 
 ![Forward-difference table of x cubed − 2x + 1 at x = 0 to 5. The top diagonal 1, −1, 6, 6 is highlighted; the third-difference column is 6, 6, 6 throughout and the fourth is 0, 0.](../../images/geg412-06-table.svg)
 
 ## Worked example 3: finding a wrong entry
 <!-- bite: fb63813b-aeef-4309-b133-3fe2fcbea163 -->
-<!-- bite: -->
 
 **Formula.** An error $\varepsilon$ in one entry spreads through the $k$th differences as $\varepsilon$ times the binomial coefficients of order $k$ with alternating signs: $\varepsilon, -2\varepsilon, \varepsilon$ in the second, $\varepsilon, -3\varepsilon, 3\varepsilon, -\varepsilon$ in the third.
 
@@ -114,13 +104,11 @@ The third differences are constant at $1 \times 3! \times 1^3 = 6$: degree 3, as
 
 ## Seeing worked example 3
 <!-- bite: 3f7f2cc8-cc6a-46c3-8abc-8ef1aaf33fdb -->
-<!-- bite: -->
 
 ![A table of squares with 17 written at x = 4. The second differences go 2, 2, 3, 0, 3, 2 and the third differences 0, 1, −3, 3, −1, the binomial pattern pointing back to the wrong entry 17, which should be 16.](../../images/geg412-06-error.svg)
 
 ## Derivatives from differences
 <!-- bite: a664f516-81b2-48ec-95a8-14ee85413798 -->
-<!-- bite: -->
 
 Cut the Taylor series $f(x \pm h) = f \pm hf' + \tfrac{h^2}{2}f'' \pm \tfrac{h^3}{6}f''' + \dots$ at different places:
 
@@ -135,7 +123,6 @@ In operator form these are $\Delta/h$, $\nabla/h$, $\mu\delta/h$ and $\delta^2/h
 
 ## Worked example 4: the formulas on the exponential
 <!-- bite: 2b89f52e-733e-4ada-bca6-87f342375939 -->
-<!-- bite: -->
 
 **What we know:** $f(x) = e^x$ at $x = 1$, $h = 0.1$: $e^{0.9} = 2.459603$, $e^{1} = 2.718282$, $e^{1.1} = 3.004166$. The true $f'(1) = f''(1) = 2.718282$. **What we want:** the four estimates and their errors.
 
@@ -150,13 +137,11 @@ With $h = 0.05$ the forward error becomes 0.069104 (half) and the central 0.0011
 
 ## Seeing worked example 4
 <!-- bite: 607d97c1-5a57-4558-b42d-9e820e7bd63f -->
-<!-- bite: -->
 
 ![The curve y = e to the x near x = 1 with three chords from h = 0.1: the forward chord with slope 2.8588, the backward chord 2.5868, and the central chord 2.7228, almost parallel to the tangent, slope 2.7183.](../../images/geg412-06-derivatives.svg)
 
 ## Your turn: derivatives from a table
 <!-- bite: df67c4a3-eeb2-4d0f-a4ac-94fb107abd3f -->
-<!-- bite: -->
 
 From the table of worked example 2 ($h = 1$), estimate $f'(2)$ and $f''(2)$ with the central formulas, and compare with $f'(x) = 3x^2 - 2$ and $f''(x) = 6x$.
 
@@ -168,7 +153,6 @@ $f'(2) \approx (22 - 0)/2 = 11$; exact $10$. The error, 1, is exactly $\tfrac{h^
 
 ## Common pitfalls
 <!-- bite: 96acfda5-eb8d-4796-8114-c283e7e906f0 -->
-<!-- bite: -->
 
 1. **Reading $\Delta$ and $\nabla$ the wrong way round.** $\Delta$ looks forward, $\nabla$ looks back. (Some lecture notes use $\nabla$ for the forward difference; say which you mean.)
 2. **Forgetting $h$:** $\Delta^n f = a\,n!\,h^n$, not $a\,n!$, when $h \ne 1$.
@@ -178,7 +162,6 @@ $f'(2) \approx (22 - 0)/2 = 11$; exact $10$. The error, 1, is exactly $\tfrac{h^
 
 ## Check your understanding
 <!-- bite: 8215af2b-2faa-4169-b9f0-16f104675e03 -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -244,13 +227,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: c759762b-9db6-40f0-8c32-62d90daa888d -->
-<!-- bite: -->
 
 You can use the difference operators, build and check tables, and derive derivative formulas with their errors. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/07-difference-equations|07 — Difference Equations]], or straight on to the interpolation formulas these tables feed: [[mathematics/07-applied-and-computational/01-numerical-methods/09-newtons-divided-difference-interpolation|09 — Newton's Divided-Difference Interpolation]].
 
 ## Related
 <!-- bite: 6c5a70cb-2d27-4635-a910-889fdd31bab0 -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/12a-finite-differences-for-pdes-by-hand|Finite Differences for PDEs by Hand]]: these formulas in action
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: deriving the difference formulas and $E = (1 - \nabla)^{-1}$

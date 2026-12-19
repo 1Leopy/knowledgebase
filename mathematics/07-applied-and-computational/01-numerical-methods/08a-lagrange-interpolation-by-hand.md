@@ -8,7 +8,6 @@ id: 6685064f-ca0d-412a-ad55-f2acfd1bae47
 
 ## Before you start
 <!-- bite: efbf2c02-d13b-4e73-8607-f6c99f15cc70 -->
-<!-- bite: -->
 
 You should have read [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation|08 — Interpolation and Approximation]].
 
@@ -21,7 +20,6 @@ After this lesson you will be able to:
 
 ## The exact-fit idea
 <!-- bite: e1c82924-144e-4d51-b277-fd20b00b18d6 -->
-<!-- bite: -->
 
 Given $n + 1$ points $(x_0, f_0), \dots, (x_n, f_n)$ with distinct $x_k$, there is exactly one polynomial $P_n$ of degree at most $n$ that passes through all of them: $P_n(x_k) = f_k$. That is the **exact-fit** criterion (a least-squares fit, by contrast, only passes near the points).
 
@@ -29,7 +27,6 @@ Given $n + 1$ points $(x_0, f_0), \dots, (x_n, f_n)$ with distinct $x_k$, there 
 
 ## The Lagrange formula
 <!-- bite: b14cdd59-3986-4649-9d46-7bb079f5963c -->
-<!-- bite: -->
 
 $P_n(x) = \sum_{k=0}^{n} L_k(x)\,f_k$, with weights $L_k(x) = \prod_{j \ne k} \dfrac{x - x_j}{x_k - x_j}$.
 
@@ -39,7 +36,6 @@ For two points this is ordinary linear interpolation: $P_1(x) = \dfrac{x_1 - x}{
 
 ## Worked example 1: linear and quadratic
 <!-- bite: d881bd5b-cc79-4a7a-a322-6be7ae80bd75 -->
-<!-- bite: -->
 
 **Formula.** $P_n(x) = \sum L_k(x) f_k$.
 
@@ -54,7 +50,6 @@ The true value is 0.8755: errors 0.0202 and 0.0060.
 
 ## Worked example 2: a cubic
 <!-- bite: 454dfa5d-edec-4de8-b52e-4d8c43330ad6 -->
-<!-- bite: -->
 
 **Formula.** As above, with four nodes.
 
@@ -71,13 +66,11 @@ Sum $= 1$ ✓. $P_3(2.4) = 0.416(0.6931) + 0.832(1.0986) - 0.312(1.3863) + 0.064
 
 ## Seeing worked examples 1 and 2
 <!-- bite: a55ed291-35c3-436b-bec8-d6aae15e7054 -->
-<!-- bite: -->
 
 ![The curve ln x with the linear interpolant through 2 and 3, the quadratic through 2, 3, 4, and the cubic through 2, 3, 4, 5. At x = 2.4 they give 0.8553, 0.8694 and 0.8728 against the true 0.8755.](../../images/geg412-08a-ln.svg)
 
 ## Worked example 3: unequally spaced data
 <!-- bite: 1520f3ef-2683-4dfa-a746-3be146b4cc14 -->
-<!-- bite: -->
 
 **Formula.** As above; Lagrange does not need equal spacing.
 
@@ -91,7 +84,6 @@ Sum $= 1$ ✓. $s(6) = 0.05(0) - 0.4(45) + 1.2(85) + 0.15(160) = -18 + 102 + 24 
 
 ## Seeing worked example 3
 <!-- bite: 92703f9d-00d1-40ad-8777-585a2cd358c6 -->
-<!-- bite: -->
 
 ![The car data, 0, 45, 85 and 160 m at t = 0, 3, 5 and 8 s, with the Lagrange cubic through all four points; at t = 6 s it gives 108 m.](../../images/geg412-08a-car.svg)
 
@@ -99,7 +91,6 @@ Sum $= 1$ ✓. $s(6) = 0.05(0) - 0.4(45) + 1.2(85) + 0.15(160) = -18 + 102 + 24 
 
 ## The error term
 <!-- bite: 1142f4f9-b40f-4435-8ca0-1c037f57e0ca -->
-<!-- bite: -->
 
 If $f$ has $n + 1$ derivatives, then for some $\xi$ between the smallest and largest of $x, x_0, \dots, x_n$,
 
@@ -109,7 +100,6 @@ You never know $\xi$, so **bound** it: replace $|f^{(n+1)}(\xi)|$ by its largest
 
 ## Worked example 4: bounding the error
 <!-- bite: 8085f643-e1ee-4a52-80c8-f1e70ee1bfd8 -->
-<!-- bite: -->
 
 **Formula.** $|f(x) - P_n(x)| \le \dfrac{\max|f^{(n+1)}|}{(n + 1)!}\,\big|\prod (x - x_k)\big|$.
 
@@ -122,13 +112,11 @@ You never know $\xi$, so **bound** it: replace $|f^{(n+1)}(\xi)|$ by its largest
 
 ## Seeing worked example 4
 <!-- bite: 11c2bcdd-1022-4312-9d44-be74560cd72c -->
-<!-- bite: -->
 
 ![The error of linear interpolation of ln x between 2 and 3. The bound, one eighth of |(x − 2)(x − 3)|, is a dashed arch peaking at 0.031 in the middle and 0.030 at x = 2.4; the actual error is a lower solid arch, 0.0202 at x = 2.4.](../../images/geg412-08a-error.svg)
 
 ## The weaknesses of Lagrange's form
 <!-- bite: 2324ef0e-f1f2-4b6b-8baf-bdf8c4a462b0 -->
-<!-- bite: -->
 
 1. **A new point means starting again.** Every weight changes when a node is added.
 2. **A new $x$ means starting again.** The weights depend on $x$, so each new interpolation point needs a fresh set.
@@ -139,7 +127,6 @@ Newton's divided-difference form, the subject of the next lesson, fixes the firs
 
 ## Your turn: square roots
 <!-- bite: 8392ef8d-769e-4ce4-b9fe-019d07434760 -->
-<!-- bite: -->
 
 Use the three points $(1, 1)$, $(4, 2)$ and $(9, 3)$ from $\sqrt{x}$ to estimate $\sqrt 5$. Check that your weights add to 1.
 
@@ -151,7 +138,6 @@ $L_0 = \dfrac{(5 - 4)(5 - 9)}{(1 - 4)(1 - 9)} = -\tfrac{4}{24} = -0.1667$, $L_1 
 
 ## Common pitfalls
 <!-- bite: 4fdcddce-b184-47ba-ba97-a64629dc9fa2 -->
-<!-- bite: -->
 
 1. **Including the $j = k$ factor** in $L_k$, which divides by zero.
 2. **Sign slips** in the denominators: $(x_k - x_j)$, node minus node.
@@ -161,7 +147,6 @@ $L_0 = \dfrac{(5 - 4)(5 - 9)}{(1 - 4)(1 - 9)} = -\tfrac{4}{24} = -0.1667$, $L_1 
 
 ## Check your understanding
 <!-- bite: febd5d19-e781-45c4-b054-0d6ff387aec1 -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -222,13 +207,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: cc891925-65da-446d-981e-66283b34cd4d -->
-<!-- bite: -->
 
 You can build Lagrange weights, evaluate the polynomial, and bound its error. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/09-newtons-divided-difference-interpolation|09 — Newton's Divided-Difference Interpolation]].
 
 ## Related
 <!-- bite: ed8c61a4-7532-4765-ad9a-80578f838a43 -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/08-interpolation-and-approximation|Interpolation and Approximation]]: Runge, Chebyshev nodes, splines and least squares
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: Lagrange questions from the past papers
@@ -236,6 +219,5 @@ You can build Lagrange weights, evaluate the polynomial, and bound its error. **
 
 ## About this lesson
 <!-- bite: 5ff24fea-da20-4a00-a94f-ce207b8eb544 -->
-<!-- bite: -->
 
 **Level:** Intermediate. **Covers:** the exact-fit criterion, Lagrange weights for 2 to 4 points, the error term and its bound, and the form's weaknesses. **Sources:** the GEG 412 (formerly GEG 402) lecture notes on interpolation and the course's past papers.

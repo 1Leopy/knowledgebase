@@ -8,7 +8,6 @@ id: d57e2caf-77ae-411b-99a3-259d1e108ba8
 
 ## Before you start
 <!-- bite: 2fa7ef92-5661-4522-bf71-1bb14502f3fc -->
-<!-- bite: -->
 
 You should have read [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding|03 — Root Finding]] and be able to differentiate polynomials, $\ln x$ and $e^x$.
 
@@ -23,7 +22,6 @@ All the worked examples use $f(x) = x^3 + x - 3$, whose root is $r = 1.213412$, 
 
 ## Two families of method
 <!-- bite: b1deb2af-1686-40da-89d2-746bcccc5ec9 -->
-<!-- bite: -->
 
 **Bracketing methods** rest on the **Intermediate Value Theorem**: if $f$ is continuous and $f(a)f(b) < 0$, there is at least one simple root in $[a, b]$. Bisection and regula falsi keep a sign change inside the bracket, so they **cannot fail**, but they are slow.
 
@@ -33,7 +31,6 @@ All the worked examples use $f(x) = x^3 + x - 3$, whose root is $r = 1.213412$, 
 
 ## Bisection
 <!-- bite: ea321f47-66f2-4471-86a0-dec4053bdc33 -->
-<!-- bite: -->
 
 **Formula.** $c = (a + b)/2$. Keep the half where the sign changes: if $f(a)f(c) < 0$ the root is in $[a, c]$, otherwise in $[c, b]$.
 
@@ -43,7 +40,6 @@ The method uses only the **sign** of $f$, never its size: that is why it is safe
 
 ## Worked example 1: bisection
 <!-- bite: fff0dedf-9dc8-48a5-9a48-2c7155224503 -->
-<!-- bite: -->
 
 **Formula.** $c = (a + b)/2$; keep the half with the sign change.
 
@@ -62,13 +58,11 @@ After four steps the root is in $[1.1875, 1.25]$, width $1/16$. For width $10^{-
 
 ## Seeing worked example 1
 <!-- bite: f5b1c6f3-50df-47c0-b08e-67005ede8570 -->
-<!-- bite: -->
 
 ![Bisection on x cubed plus x minus 3 from [1, 2]. Left: the curve with the midpoints 1.5, 1.25 and 1.125 marked on it and the root 1.2134. Right: the bracket halving from [1, 2] to [1, 1.5], [1, 1.25] and [1.125, 1.25], with the root always inside.](../../images/geg412-03a-bisection.svg)
 
 ## Regula falsi (false position)
 <!-- bite: a626e80b-bfc0-463b-b747-251aa250d190 -->
-<!-- bite: -->
 
 **Formula.** Join $(a, f(a))$ and $(b, f(b))$ with a straight line and take where it crosses the axis:
 
@@ -80,7 +74,6 @@ Then keep the sign change, exactly as in bisection. $c$ is a **weighted** midpoi
 
 ## Worked example 2: regula falsi
 <!-- bite: e61c8982-4a1d-4698-ac31-e643daae15f8 -->
-<!-- bite: -->
 
 **Formula.** $c = \big(a f(b) - b f(a)\big)/\big(f(b) - f(a)\big)$.
 
@@ -99,13 +92,11 @@ The right end stays at 2 the whole time. After four steps the error is still 0.0
 
 ## Seeing worked example 2
 <!-- bite: df1a9937-eb44-43ac-8ea6-6b8df0d332a1 -->
-<!-- bite: -->
 
 ![Regula falsi on x cubed plus x minus 3. Left: chords from the points at x = 1, 1.125 and 1.1780 to the fixed end (2, 7) cut the axis at 1.125, 1.1780 and 1.1994. Right: a zoom showing all three estimates to the left of the root 1.2134.](../../images/geg412-03a-falsi.svg)
 
 ## Worked example 3: Newton–Raphson
 <!-- bite: eb8516fe-91dd-4322-aca7-3f852f0da21a -->
-<!-- bite: -->
 
 **Formula.** $x_{n+1} = x_n - f(x_n)/f'(x_n)$: follow the tangent at $x_n$ down to the axis. It fails if $f'(x_n) = 0$.
 
@@ -123,7 +114,6 @@ The errors are 0.21, 0.037, 0.00087, then $5 \times 10^{-7}$: each error is roug
 
 ## Worked example 4: the secant method
 <!-- bite: f14de7ee-bfb4-4b0e-a47c-35c0bfffc17c -->
-<!-- bite: -->
 
 **Formula.** Newton without the derivative: replace $f'(x_n)$ by the slope through the last two points:
 
@@ -139,7 +129,6 @@ The secant formula is the same algebra as regula falsi; the difference is that r
 
 ## Seeing worked examples 3 and 4
 <!-- bite: 6c9758dc-8fb9-4127-b62b-b75fd866266c -->
-<!-- bite: -->
 
 ![Left: Newton from x0 = 1. The tangent at (1, −1) meets the axis at 1.25; the tangent there meets it at 1.2143, then 1.213412. Right: the secant method from 1 and 2. The line through (1, −1) and (2, 7) meets the axis at 1.125; the next lines give 1.1780 and 1.2156.](../../images/geg412-03a-open.svg)
 
@@ -147,7 +136,6 @@ The secant formula is the same algebra as regula falsi; the difference is that r
 
 ## When to stop
 <!-- bite: c596520b-1180-4e2c-97b7-bc0e9f49b548 -->
-<!-- bite: -->
 
 Pick a tolerance $\varepsilon$ and stop when one of these holds; say which you used.
 
@@ -161,7 +149,6 @@ Pick a tolerance $\varepsilon$ and stop when one of these holds; say which you u
 
 ## Hybrid methods: the relay
 <!-- bite: d1aaca29-a732-47d2-b039-1d80b95e78f7 -->
-<!-- bite: -->
 
 A **hybrid** joins a bracketing method (sure but slow) to an open method (fast but fussy about the start). The bracketing runner gets you safely into the neighbourhood of the root; the open runner finishes quickly. Library solvers such as Brent's method do exactly this, switching automatically.
 
@@ -176,7 +163,6 @@ Putting Newton first is the classic mistake: from a poor start, a near-zero $f'$
 
 ## Worked example 5: a four-method relay
 <!-- bite: 8fbf7ce8-93c2-4a0c-b87d-7445e5fd1973 -->
-<!-- bite: -->
 
 **What we know:** $f(x) = x\ln x - 1$ on $[1, 2]$: $f(1) = -1$, $f(2) = 0.386294$, so a root is bracketed. $f'(x) = \ln x + 1$. **What we want:** one step of each runner, and the error.
 
@@ -191,13 +177,11 @@ The true root is 1.7632228, so the final error is under $10^{-7}$; the last step
 
 ## Seeing worked example 5
 <!-- bite: 845b38bc-881c-4ec3-ac7b-aa51b0848be9 -->
-<!-- bite: -->
 
 ![The relay on x ln x minus 1 over [1, 2]: bisection gives 1.5 (error 0.26), regula falsi on [1.5, 2] gives 1.751770 (error 0.011), the secant gives 1.763831 (error 6.1 times 10 to the minus 4), and Newton finishes at 1.763223 (error 7 times 10 to the minus 8).](../../images/geg412-03a-relay.svg)
 
 ## Your turn: bisection from a tighter bracket
 <!-- bite: ed4bae9e-7e64-483a-9ba1-e03e680f6cf1 -->
-<!-- bite: -->
 
 Start bisection on $x^3 + x - 3$ from $[1, 1.5]$. Write down the first three midpoints. How many steps does a bracket of width $10^{-3}$ need from this start?
 
@@ -209,7 +193,6 @@ $f(1) = -1 < 0$ and $f(1.5) = 1.875 > 0$. Midpoints: $1.25$ ($f > 0$, keep $[1, 
 
 ## Common pitfalls
 <!-- bite: 3bb3610d-5e09-494f-a9cf-dbf42af2e7b9 -->
-<!-- bite: -->
 
 1. **Not checking the bracket.** If $f(a)$ and $f(b)$ have the same sign, bisection and regula falsi have nothing to work on. Say so, and look for a better interval (the 2025/26 paper printed one with no root in it).
 2. **Mixing up regula falsi and secant.** Same formula; regula falsi keeps the sign change, the secant keeps the two newest points.
@@ -219,7 +202,6 @@ $f(1) = -1 < 0$ and $f(1.5) = 1.875 > 0$. Midpoints: $1.25$ ($f > 0$, keep $[1, 
 
 ## Check your understanding
 <!-- bite: f509c04e-80a8-476b-85bb-61250c68f4b6 -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -280,13 +262,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: 6928c45d-e3c3-4706-87b9-b1fb71cf330c -->
-<!-- bite: -->
 
 You can run all four one-variable methods as tables and chain them into a relay. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/03b-fixed-point-aitken-and-systems|03b — Fixed-Point Iteration, Aitken and Systems]].
 
 ## Related
 <!-- bite: 471fc804-b10b-4d79-be16-a78a17f9fa57 -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding|Root Finding]]: the methods explained, Brent's method, and practical advice
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: the $xe^x - 2$ relay and the 2025/26 hybrid question
@@ -294,6 +274,5 @@ You can run all four one-variable methods as tables and chain them into a relay.
 
 ## About this lesson
 <!-- bite: 648acab1-c3bf-4900-8bc2-2b5ed9f5a931 -->
-<!-- bite: -->
 
 **Level:** Intermediate. **Covers:** bracketing, bisection with its step count, regula falsi, Newton–Raphson, the secant method, stopping rules, and the hybrid relay, all by hand. **Sources:** the GEG 412 (formerly GEG 402) lecture notes on roots of equations, and the course's past papers.

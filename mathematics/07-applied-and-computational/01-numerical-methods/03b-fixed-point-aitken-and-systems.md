@@ -8,7 +8,6 @@ Three more root-finding tools, each worked by hand: fixed-point iteration (rewri
 
 ## Before you start
 <!-- bite: 0721622f-39be-4cc9-b3b2-744aea76c4b9 -->
-<!-- bite: -->
 
 You should have worked through [[mathematics/07-applied-and-computational/01-numerical-methods/03a-root-finding-by-hand|03a — Root Finding by Hand]], and be able to take partial derivatives and solve a 2 × 2 linear system.
 
@@ -21,7 +20,6 @@ After this lesson you will be able to:
 
 ## Fixed-point iteration
 <!-- bite: 5af7c2f8-f78b-48e2-b61d-289afff21d26 -->
-<!-- bite: -->
 
 **Idea.** Rearrange $f(x) = 0$ into $x = g(x)$. A root $r$ of $f$ is then a **fixed point** of $g$: $g(r) = r$. Start from $x_0$ and repeat $x_{n+1} = g(x_n)$.
 
@@ -33,13 +31,11 @@ and the error then shrinks like $K^n$ (**linear** convergence). Test $|g'|$ **be
 
 ## Seeing the convergence test
 <!-- bite: 681f5930-c318-4fd8-a66f-d02982e1671d -->
-<!-- bite: -->
 
 ![Cobweb pictures. Left: x = cube root of (3 − x) from 1. The staircase between the curve and the line y = x spirals in to the root 1.2134 because the slope of g is small, about 0.23. Right: x = 3 − x cubed from 1.2. The staircase spirals outward because the slope of g is about 4.3.](../../images/geg412-03b-cobweb.svg)
 
 ## Worked example 1: choosing the rearrangement
 <!-- bite: e6c16a12-aafb-4e7e-87f8-7a6656b8da35 -->
-<!-- bite: -->
 
 **Formula.** The iteration $x = g(x)$ converges near the root if $|g'(x)| < 1$ there.
 
@@ -55,13 +51,11 @@ and the error then shrinks like $K^n$ (**linear** convergence). Test $|g'|$ **be
 
 ## Seeing worked example 1
 <!-- bite: 4672b45f-0e7a-4939-9132-e1b529a9ad7f -->
-<!-- bite: -->
 
 ![Bars of the size of g prime at x = 1.2 for the three rearrangements, against a dashed line at 1: 4.32 for 3 − x cubed, 1.21 for 3/(x squared + 1), and 0.23 for the cube root of (3 − x). Only the last is below 1.](../../images/geg412-03b-slopes.svg)
 
 ## Worked example 2: iterating
 <!-- bite: 52aaee0f-2d49-4257-b9cf-ec4c0a77d8a5 -->
-<!-- bite: -->
 
 **Formula.** $x_{n+1} = g_3(x_n) = (3 - x_n)^{1/3}$.
 
@@ -81,7 +75,6 @@ Each error is about 0.23 times the one before, exactly $|g_3'(r)|$, and the iter
 
 ## Aitken's Δ² acceleration
 <!-- bite: 020b1860-79f2-4016-8512-d55ac48df1b0 -->
-<!-- bite: -->
 
 **Idea.** If the errors shrink by a constant factor each step, three successive iterates are enough to solve for the limit. With $\Delta x_n = x_{n+1} - x_n$ and $\Delta^2 x_n = x_{n+2} - 2x_{n+1} + x_n$:
 
@@ -91,7 +84,6 @@ $\hat{x} = x_{n+2} - \dfrac{(x_{n+2} - x_{n+1})^2}{x_{n+2} - 2x_{n+1} + x_n}$
 
 ## Worked example 3: accelerating the cube-root iteration
 <!-- bite: 17e9f8e2-02fb-4a0d-963b-5ddf95583307 -->
-<!-- bite: -->
 
 **Formula.** $\hat{x} = x_2 - (x_2 - x_1)^2/(x_2 - 2x_1 + x_0)$.
 
@@ -105,7 +97,6 @@ The error drops from 0.0106 (for $x_2$) to **0.00033**: three cheap iterates and
 
 ## Worked example 4: accelerating a slow iteration
 <!-- bite: 63edf2f6-02ae-414a-97d9-7a8062f21481 -->
-<!-- bite: -->
 
 **Formula.** As above.
 
@@ -115,13 +106,11 @@ The error drops from 0.0106 (for $x_2$) to **0.00033**: three cheap iterates and
 
 ## Seeing worked example 4
 <!-- bite: 9c285760-25d3-409b-a643-0fd2487b568b -->
-<!-- bite: -->
 
 ![The iterates of x = e to the minus x from 0.5 zig-zag slowly about the root 0.567143: 0.5, 0.607, 0.545, 0.580, 0.560, 0.571. The two Aitken values, 0.567624 and 0.567299, sit almost on the root line.](../../images/geg412-03b-aitken.svg)
 
 ## Newton–Raphson for two equations
 <!-- bite: 859b3bf3-9b68-42a1-8504-7bad9ebfd80b -->
-<!-- bite: -->
 
 **Problem.** Solve $f(x, y) = 0$ and $g(x, y) = 0$ together. Linearise both about the current point $(x_n, y_n)$ and solve the linear system for the step:
 
@@ -133,7 +122,6 @@ It converges quadratically from a good start, and fails if $\det J = 0$ at an it
 
 ## Worked example 5: two curves
 <!-- bite: fa83b563-693a-4d63-80b6-b53c6a22ad15 -->
-<!-- bite: -->
 
 **Formula.** As above, with $f = x^2 + y - 11$, $g = x + y^2 - 7$, so $J = \begin{pmatrix} 2x & 1 \\ 1 & 2y \end{pmatrix}$.
 
@@ -146,13 +134,11 @@ Step 2: $f = 0.225625$, $g = 0.330625$, $\det J = 6.05 \times 4.15 - 1 = 24.1075
 
 ## Seeing worked example 5
 <!-- bite: 81f9ef18-d493-4b23-be3e-06b101894d01 -->
-<!-- bite: -->
 
 ![The curves x squared + y = 11 and x + y squared = 7 cross at (3, 2). Newton steps from (3.5, 1.5) to (3.025, 2.075) and then to (2.99987, 2.00139), next to the crossing.](../../images/geg412-03b-newton2d.svg)
 
 ## Your turn: a curve and a circle
 <!-- bite: 83fcc753-950a-4039-963a-af9f4634567f -->
-<!-- bite: -->
 
 Take one Newton step for $f = x^3 - y = 0$ and $g = x^2 + y^2 - 1 = 0$ (where $y = x^3$ meets the unit circle), starting from $(0.7, 0.7)$.
 
@@ -164,7 +150,6 @@ $f = 0.343 - 0.7 = -0.357$, $g = 0.49 + 0.49 - 1 = -0.02$. $J = \begin{pmatrix} 
 
 ## Common pitfalls
 <!-- bite: 5dc9f281-2016-4977-b95a-98b95ec800c9 -->
-<!-- bite: -->
 
 1. **Iterating without testing $|g'|$.** The obvious rearrangement ($x = 3 - x^3$ here) is often the divergent one.
 2. **Testing $|g'|$ at the wrong place.** Test near the root (use a bracket or a sketch), not at a far-off start.
@@ -174,7 +159,6 @@ $f = 0.343 - 0.7 = -0.357$, $g = 0.49 + 0.49 - 1 = -0.02$. $J = \begin{pmatrix} 
 
 ## Check your understanding
 <!-- bite: 16314eb6-e651-4622-af27-3f9e7f2a578f -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -235,13 +219,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: b7c86757-aa2a-425e-96c0-7da0eaede440 -->
-<!-- bite: -->
 
 You can build a convergent fixed-point iteration, accelerate it, and solve two non-linear equations together. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/04-linear-systems|04 — Linear Systems]].
 
 ## Related
 <!-- bite: 0424f02f-d288-418d-b631-625681f6ed3e -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/03-root-finding|Root Finding]]: Newton for systems, and how libraries solve them
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: Aitken and multi-variable Newton questions
@@ -249,6 +231,5 @@ You can build a convergent fixed-point iteration, accelerate it, and solve two n
 
 ## About this lesson
 <!-- bite: 4d5e5f10-4534-444d-9ff4-89730841a43b -->
-<!-- bite: -->
 
 **Level:** Intermediate. **Covers:** fixed-point iteration and its $|g'| < 1$ test, Aitken's $\Delta^2$ acceleration, and Newton–Raphson for two simultaneous non-linear equations. **Sources:** the GEG 412 (formerly GEG 402) lecture notes on roots and non-linear systems, and the course's past papers.

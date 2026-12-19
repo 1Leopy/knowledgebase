@@ -8,7 +8,6 @@ id: 43b5138b-d7c5-4c2b-a2cc-bf3a29d013fd
 
 ## Before you start
 <!-- bite: 36f80877-3e05-4548-97af-663d0cc13336 -->
-<!-- bite: -->
 
 You should have read [[mathematics/07-applied-and-computational/01-numerical-methods/04-linear-systems|04 — Linear Systems]] and be comfortable with row operations on a matrix.
 
@@ -21,7 +20,6 @@ After this lesson you will be able to:
 
 ## Gaussian elimination with partial pivoting
 <!-- bite: c7728541-d129-4cfa-8a4f-e8992b5fd3ec -->
-<!-- bite: -->
 
 Write the system as the **augmented matrix** $[A \mid b]$. For each column $k$ in turn:
 
@@ -34,7 +32,6 @@ The result is upper triangular. **Back-substitute** from the last row up.
 
 ## Worked example 1: a 3 × 3 system with pivoting
 <!-- bite: af0ddde6-1439-4795-8082-21e43a033280 -->
-<!-- bite: -->
 
 **Formula.** Pivot, eliminate, back-substitute, as above.
 
@@ -50,13 +47,11 @@ The result is upper triangular. **Back-substitute** from the last row up.
 
 ## Seeing worked example 1
 <!-- bite: ff4f75d2-9807-4d56-afdf-ec0982f1d724 -->
-<!-- bite: -->
 
 ![Three augmented matrices. Start: rows (1, 2, −1 | 2), (3, −1, 2 | 7), (2, 3, 1 | 11), with the pivot 3 marked. After the first pivot: (3, −1, 2 | 7), (0, 7/3, −5/3 | −1/3), (0, 11/3, −1/3 | 19/3), with 11/3 marked as the next pivot. After the second: rows 2 and 3 swapped and the last row (0, 0, −16/11 | −48/11). Back-substitution gives z = 3, y = 2, x = 1.](../../images/geg412-04a-elimination.svg)
 
 ## Iterative methods: Jacobi and Gauss–Seidel
 <!-- bite: 8ff4cd00-1f0a-4c79-b407-5214f6bea15a -->
-<!-- bite: -->
 
 For large sparse systems, elimination fills in zeros and costs about $n^3/3$ operations. Iterative methods instead solve each equation for its own diagonal unknown and repeat:
 
@@ -67,7 +62,6 @@ For large sparse systems, elimination fills in zeros and costs about $n^3/3$ ope
 
 ## Diagonal dominance
 <!-- bite: 42ae252a-04de-466f-ac90-95f2c436b9e6 -->
-<!-- bite: -->
 
 Both methods are **guaranteed** to converge if $A$ is **strictly diagonally dominant**: in every row, the diagonal entry is bigger in size than the sum of the sizes of the others,
 
@@ -77,7 +71,6 @@ It is sufficient, not necessary: some other systems converge too, but without it
 
 ## Worked example 2: Jacobi
 <!-- bite: fe175fd2-cda1-40e0-85c3-098ea54904fe -->
-<!-- bite: -->
 
 **Formula.** $x = (6 + y - 2z)/10$, $y = (22 + x + z)/11$, $z = (-10 - 2x + y)/10$, each using only last sweep's values.
 
@@ -95,7 +88,6 @@ Sweep 2, for example: $x = (6 + 2 - 2(-1))/10 = 1.0$ and $z = (-10 - 1.2 + 2)/10
 
 ## Worked example 3: Gauss–Seidel on the same system
 <!-- bite: 24f4088f-426e-4249-9b8d-291a5c192045 -->
-<!-- bite: -->
 
 **Formula.** The same three formulas, but each uses the newest values available.
 
@@ -113,13 +105,11 @@ After three sweeps Gauss–Seidel's error is about 70 times smaller than Jacobi'
 
 ## Seeing worked examples 2 and 3
 <!-- bite: 63b603f6-8cf7-4072-9df0-3ae86f2a535a -->
-<!-- bite: -->
 
 ![Largest error against sweep number on a log scale. Jacobi falls 0.4, 0.08, 0.020, 0.0047; Gauss–Seidel falls 0.4, 0.012, 0.00028, 0.000025, about two decimal places a sweep.](../../images/geg412-04a-iterations.svg)
 
 ## Worked example 4: reordering for dominance
 <!-- bite: b7447891-850e-4e9a-b513-14ef3716bd4f -->
-<!-- bite: -->
 
 **Formula.** Swap equations so each row's largest coefficient is on the diagonal; check $|a_{ii}| > \sum_{j \ne i}|a_{ij}|$; then iterate.
 
@@ -133,13 +123,11 @@ heading for the exact $(2, 1, 3)$.
 
 ## Seeing worked example 4
 <!-- bite: a1ef8269-5f8a-4d87-83bb-6169e2bc6e61 -->
-<!-- bite: -->
 
 ![Two coefficient tables. As given, the diagonal entries 1 and −1 are smaller than the rest of their rows (1 against 8, −1 against 9). After swapping the first two equations the diagonal is 7, 6, 5, each bigger than the rest of its row (3 in each case), and Gauss–Seidel converges to (2, 1, 3).](../../images/geg412-04a-dominance.svg)
 
 ## Your turn: one Jacobi sweep
 <!-- bite: 1dda0a0a-bad7-4b8b-bd52-59c251991215 -->
-<!-- bite: -->
 
 Do one more Jacobi sweep on worked example 2's system, starting from sweep 3's values $(0.980364,\ 2.007273,\ -1.003636)$.
 
@@ -151,7 +139,6 @@ $x = (6 + 2.007273 + 2.007273)/10 = 1.001455$; $y = (22 + 0.980364 - 1.003636)/1
 
 ## Common pitfalls
 <!-- bite: c6a54d81-9fc0-4ee8-aa23-6c750611d962 -->
-<!-- bite: -->
 
 1. **Pivoting on the first non-zero entry** instead of the largest one. "Partial pivoting" means the largest size in the column, below the diagonal.
 2. **Forgetting to swap the right-hand side** with its row in the augmented matrix.
@@ -161,7 +148,6 @@ $x = (6 + 2.007273 + 2.007273)/10 = 1.001455$; $y = (22 + 0.980364 - 1.003636)/1
 
 ## Check your understanding
 <!-- bite: 818cd601-06a2-48ba-8a8c-234012f202b5 -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -227,13 +213,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: 04b00ff3-0d78-4105-8709-5f0ff2e895fd -->
-<!-- bite: -->
 
 You can solve a 3 × 3 system by elimination with pivoting, and iterate a dominant system with Jacobi or Gauss–Seidel. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/05-eigenvalues|05 — Eigenvalues]].
 
 ## Related
 <!-- bite: de313d92-6de8-4826-b459-f8871c3a6329 -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/04-linear-systems|Linear Systems]]: LU, conditioning and sparse solvers
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: the truss Gauss–Seidel question and the pivoting question
@@ -241,6 +225,5 @@ You can solve a 3 × 3 system by elimination with pivoting, and iterate a domina
 
 ## About this lesson
 <!-- bite: 717d5e76-c9c6-47c7-9dbe-5f4307ecd0fa -->
-<!-- bite: -->
 
 **Level:** Intermediate. **Covers:** the augmented-matrix method with partial pivoting and back-substitution, the Jacobi and Gauss–Seidel iterations, diagonal dominance, and reordering. **Sources:** the GEG 412 (formerly GEG 402) past papers, which examine these every year, and standard numerical-analysis texts.

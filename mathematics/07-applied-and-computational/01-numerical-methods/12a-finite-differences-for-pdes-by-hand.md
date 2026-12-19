@@ -8,7 +8,6 @@ id: ad15deda-316b-404b-aba3-83b93b2319ef
 
 ## Before you start
 <!-- bite: cdd1a2f2-955d-453a-a847-5dc4fc53c8b8 -->
-<!-- bite: -->
 
 You should have worked through [[mathematics/07-applied-and-computational/01-numerical-methods/06-finite-difference-operators|06 — Finite Difference Operators]] (the forward and central formulas and their errors) and [[mathematics/07-applied-and-computational/01-numerical-methods/04a-elimination-and-iterative-solvers|04a]] (for solving the small systems Crank–Nicolson gives).
 
@@ -22,7 +21,6 @@ After this lesson you will be able to:
 
 ## Classifying second-order PDEs
 <!-- bite: 07a48821-bb14-4680-818e-071a0913ddc9 -->
-<!-- bite: -->
 
 For $a u_{xx} + b u_{xy} + c u_{yy} + (\text{lower-order terms}) = 0$:
 
@@ -36,13 +34,11 @@ For $a u_{xx} + b u_{xy} + c u_{yy} + (\text{lower-order terms}) = 0$:
 
 ## Seeing the three types
 <!-- bite: c5cfc380-b3aa-4785-808a-ece5d394fb35 -->
-<!-- bite: -->
 
 ![Three boxes: elliptic when b squared − 4ac is below zero, with Laplace's equation, for steady states; parabolic when it equals zero, with the heat equation, which marches in time and smooths out; hyperbolic when it is above zero, with the wave equation, which carries waves at finite speed.](../../images/geg412-12a-classify.svg)
 
 ## Boundary and initial conditions
 <!-- bite: b72a0b88-0e15-48bf-8dae-b182a5d9a90a -->
-<!-- bite: -->
 
 A time-marching problem such as $u_t = \alpha u_{xx}$ on $0 \le x \le L$ needs an **initial condition** $u(x, 0)$ and a condition at each end:
 
@@ -54,7 +50,6 @@ A time-marching problem such as $u_t = \alpha u_{xx}$ on $0 \le x \le L$ needs a
 
 ## The explicit scheme (FTCS)
 <!-- bite: a665f578-7e5f-46c9-8341-15d7d51d31fd -->
-<!-- bite: -->
 
 Lay a grid $x_i = ih$, $t_j = jk$ and write $u_{i,j} \approx u(x_i, t_j)$. Use a **forward** difference in time and a **central** difference in space (FTCS):
 
@@ -68,13 +63,11 @@ Three known values on level $j$ give one new value on level $j + 1$: no equation
 
 ## Seeing the computational molecules
 <!-- bite: 5e163eec-b021-43d6-b928-95205eb48d1d -->
-<!-- bite: -->
 
 ![Two computational molecules. Explicit FTCS: three known points at i − 1, i, i + 1 on level j feed one unknown point at i on level j + 1, with weights r, 1 − 2r, r. Crank–Nicolson: three unknown points on level j + 1 are linked to three known points on level j, with weights −r, 2 + 2r, −r on the new level and r, 2 − 2r, r on the old.](../../images/geg412-12a-stencils.svg)
 
 ## Worked example 2: marching the heat equation
 <!-- bite: 635cecaf-e951-47d6-afdd-c78d556d718a -->
-<!-- bite: -->
 
 **Formula.** $u_{i,j+1} = r u_{i-1,j} + (1 - 2r)u_{i,j} + r u_{i+1,j}$.
 
@@ -89,7 +82,6 @@ Exact: 0.5804 and 0.8209, then 0.4765 and 0.6738. The scheme is within 0.014 on 
 
 ## Worked example 3: breaking the stability limit
 <!-- bite: de0d9dba-1e99-47a5-860c-54be611ce650 -->
-<!-- bite: -->
 
 **Formula.** The same scheme; stable only for $r \le \tfrac12$.
 
@@ -106,13 +98,11 @@ With $r = 0.4$ the peak decays smoothly. With $r = 0.6$ it zig-zags with growing
 
 ## Seeing worked example 3
 <!-- bite: 166a3912-3e01-4ca0-baca-e8528f4732b2 -->
-<!-- bite: -->
 
 ![The centre value over six explicit steps. With r = 0.4 it falls smoothly from 1 to 0.65. With r = 0.6 it zig-zags 1, 0.76, 0.81, 0.63, 0.73, 0.50, 0.70, the swings growing.](../../images/geg412-12a-stability.svg)
 
 ## Advection–diffusion and the dimensionless numbers
 <!-- bite: b700f54c-44a0-40f1-9a9e-108e8c0693cf -->
-<!-- bite: -->
 
 For $u_t + v u_x = D u_{xx}$ (a pollutant carried by a stream at speed $v$ while it spreads with diffusivity $D$), three numbers judge a grid:
 
@@ -124,7 +114,6 @@ A reaction term $-\kappa u$ adds a **reaction number** $\kappa k$, which should 
 
 ## Worked example 4: judging three grids
 <!-- bite: 2edbd591-7eed-4793-b0bc-734f289b5233 -->
-<!-- bite: -->
 
 **Formula.** $C = vk/h$, $r = Dk/h^2$, $Pe = vh/D$.
 
@@ -142,13 +131,11 @@ A is stable but $Pe > 2$, so use upwind advection. B breaks $r \le \tfrac12$. C 
 
 ## Seeing worked example 4
 <!-- bite: 3848b58c-1b35-4992-ac50-27bdd99b606f -->
-<!-- bite: -->
 
 ![A table of the three grids with v = 0.5 and D = 0.01. Grid A (h = 0.05, k = 0.04): C = 0.4, r = 0.16, Pe = 2.5, so stable but central advection wiggles. Grid B (h = 0.02, k = 0.04): C = 1, r = 1, Pe = 1, unstable because r is above one half. Grid C (h = 0.02, k = 0.02): C = 0.5, r = 0.5, Pe = 1, all three pass.](../../images/geg412-12a-numbers.svg)
 
 ## Crank–Nicolson
 <!-- bite: 89d50ad3-4cd7-456d-8b84-3f1cb9d94570 -->
-<!-- bite: -->
 
 Average the space difference over the old and new time levels (central in time, $O(k^2) + O(h^2)$):
 
@@ -158,7 +145,6 @@ Every interior node gives one such equation, so each time level is a **tridiagon
 
 ## Worked example 5: one Crank–Nicolson step
 <!-- bite: 8f3070b4-cc5b-4f97-9930-92a5a68fc66a -->
-<!-- bite: -->
 
 **Formula.** As above.
 
@@ -173,13 +159,11 @@ From the first, $u_2' = 4u_1' - 1$; substituting, $14u_1' = 5.4142$, so $u_1' = 
 
 ## Seeing worked examples 2 and 5
 <!-- bite: 9ba54414-3d1f-424e-bb5d-b1d1b5cf5780 -->
-<!-- bite: -->
 
 ![Temperature profiles in the rod with u(x, 0) = sin πx. The explicit scheme with r = 0.32 gives centre values 0.8125 at t = 0.02 and 0.6602 at t = 0.04, close to the exact 0.8209 and 0.6738. Crank–Nicolson with r = 1 gives 0.5469 at t = 0.0625, against the exact 0.5396.](../../images/geg412-12a-heat.svg)
 
 ## Your turn: the largest stable step
 <!-- bite: 7ebfa04a-db94-4a7a-89dc-e31386dd878e -->
-<!-- bite: -->
 
 A steel rod has $\alpha = 1.0 \times 10^{-4}$ m²/s. With $h = 0.01$ m, what is the largest time step the explicit scheme allows? What happens to it if $h$ is halved?
 
@@ -191,7 +175,6 @@ $r = \alpha k/h^2 \le \tfrac12$ gives $k \le h^2/(2\alpha) = 10^{-4}/(2 \times 1
 
 ## Common pitfalls
 <!-- bite: a385aebc-b78f-461b-9f83-eff6607d662e -->
-<!-- bite: -->
 
 1. **Using $k/h$ instead of $k/h^2$** for the diffusion number.
 2. **Updating in place** in the explicit scheme, so new values leak into the same step. Keep the old level until the new one is complete.
@@ -201,7 +184,6 @@ $r = \alpha k/h^2 \le \tfrac12$ gives $k \le h^2/(2\alpha) = 10^{-4}/(2 \times 1
 
 ## Check your understanding
 <!-- bite: 84f98ee4-f355-4d94-b1b2-cd485b005ece -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -262,13 +244,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: 89bbd536-e5c3-4714-b06c-e6cb46b2aaf4 -->
-<!-- bite: -->
 
 You can classify a PDE, march the explicit scheme within its limit, judge a grid by $C$, $r$ and $Pe$, and take a Crank–Nicolson step. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/13-numerical-optimisation|13 — Numerical Optimisation]].
 
 ## Related
 <!-- bite: 5e7787b3-c13c-4797-b3ed-9ad85f42fbff -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations|Partial Differential Equations]]: finite volumes, finite elements and the CFL condition
 - [[finite-element-method/00-introduction|The finite element method]]: the other way to discretise a PDE
@@ -277,6 +257,5 @@ You can classify a PDE, march the explicit scheme within its limit, judge a grid
 
 ## About this lesson
 <!-- bite: 7ad85e67-8429-4d52-909c-f86924ca7510 -->
-<!-- bite: -->
 
 **Level:** Intermediate. **Covers:** classifying second-order PDEs, boundary conditions, the explicit FTCS scheme and its stability limit, Courant, diffusion and Peclet numbers, upwinding, and Crank–Nicolson. **Sources:** the GEG 412 (formerly GEG 402 and SSG 401) lecture notes on PDEs and the course's past papers.

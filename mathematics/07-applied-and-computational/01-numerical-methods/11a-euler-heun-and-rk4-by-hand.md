@@ -8,7 +8,6 @@ id: ea4a7b22-d31f-416b-a1b9-b12a4563faec
 
 ## Before you start
 <!-- bite: a601eca3-11ce-4734-b93d-fa6c84212450 -->
-<!-- bite: -->
 
 You should have read [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|11 — Ordinary Differential Equations]].
 
@@ -24,7 +23,6 @@ Most examples use $y' = t - y$, $y(0) = 1$, whose exact solution is $y = t - 1 +
 
 ## Euler's method
 <!-- bite: dec0eb92-2f30-4c0f-b499-ee4182ad5d1d -->
-<!-- bite: -->
 
 **Formula.** $y_{n+1} = y_n + h\,f(t_n, y_n)$, $t_{n+1} = t_n + h$: new value = old value + slope × step, with the slope taken at the **start** of the step.
 
@@ -32,7 +30,6 @@ Most examples use $y' = t - y$, $y(0) = 1$, whose exact solution is $y = t - 1 +
 
 ## Worked example 1: Euler steps
 <!-- bite: 282cdb47-8505-4c6e-a1ff-cd164c505459 -->
-<!-- bite: -->
 
 **Formula.** $y_{n+1} = y_n + h(t_n - y_n)$.
 
@@ -50,13 +47,11 @@ Euler gives $y(0.3) = 0.758$, error $-0.0236$. It falls below the true curve bec
 
 ## Seeing worked example 1
 <!-- bite: 0762a41f-db50-4051-9a28-b6196fc8b518 -->
-<!-- bite: -->
 
 ![Euler's method on y′ = t − y from (0, 1) with h = 0.1: straight steps to 0.9, 0.82 and 0.758, each along the slope at its left end, drifting below the exact curve, which is 0.7816 at t = 0.3.](../../images/geg412-11a-euler.svg)
 
 ## Worked example 2: the effect of the step size
 <!-- bite: 7a7541a2-6daf-4f4d-8913-68b5578f0cbe -->
-<!-- bite: -->
 
 **Formula.** $T_{n+1} = T_n + h\,(-0.1)(T_n - 20)$.
 
@@ -74,13 +69,11 @@ Each halving of $h$ roughly halves the error: first order. A step comparable wit
 
 ## Seeing worked example 2
 <!-- bite: f7d00498-edce-4227-8c57-3acce0d69a65 -->
-<!-- bite: -->
 
 ![Euler on the cooling pie from 180 °C. With h = 5 the polyline reaches 60.0 at t = 10, with h = 2.5 it reaches 70.6, with h = 1.25 it reaches 75.0, while the exact curve reaches 78.9. The errors 18.9, 8.2 and 3.9 roughly halve with each halving of h.](../../images/geg412-11a-steps.svg)
 
 ## Heun's method (improved Euler)
 <!-- bite: e67b3c33-e9cb-4a3a-b8f2-2a7391fe9065 -->
-<!-- bite: -->
 
 **Formula.** Predict with Euler, then correct with the **average** of the slopes at the two ends:
 
@@ -91,7 +84,6 @@ It is the trapezium rule for $\int f\,dt$, with the unknown end value predicted.
 
 ## Worked example 3: Heun steps
 <!-- bite: 7937d789-bca0-4a0a-b813-78a9eb334073 -->
-<!-- bite: -->
 
 **Formula.** As above, with $f = t - y$.
 
@@ -109,13 +101,11 @@ Error at $t = 0.3$: $+0.0008$, thirty times smaller than Euler's.
 
 ## Seeing worked example 3
 <!-- bite: 685f10ff-5dd2-437d-a361-c4916d9e7d5c -->
-<!-- bite: -->
 
 ![One Heun step on y′ = t − y from (0, 1) with h = 0.1. The slope at the start is −1 and the Euler predictor lands at 0.9; the slope there is −0.8; stepping from the start with the average slope −0.9 lands at 0.91, close to the exact 0.909675.](../../images/geg412-11a-heun.svg)
 
 ## Classical Runge–Kutta (RK4)
 <!-- bite: ba063a44-813d-4145-b9c5-12b24dc48a18 -->
-<!-- bite: -->
 
 **Formula.** Four slopes per step, then a weighted average:
 
@@ -129,7 +119,6 @@ The weights 1, 2, 2, 1 are Simpson's rule. Global error $O(h^4)$: **fourth order
 
 ## Worked example 4: RK4 on y′ = t − y
 <!-- bite: 9110cdee-a146-410d-b9e8-d180bfb66a87 -->
-<!-- bite: -->
 
 **Formula.** As above.
 
@@ -147,7 +136,6 @@ Step 2 ($k$'s $-0.809675$, $-0.719191$, $-0.723715$, $-0.637303$) gives $y_2 = \
 
 ## Worked example 5: RK4 on a charging capacitor
 <!-- bite: 2702d562-5d08-458a-8f5d-aedccc99e3c6 -->
-<!-- bite: -->
 
 **Formula.** As above, with $f = (12 - V)/2$.
 
@@ -159,13 +147,11 @@ $V(0.5) = 0 + \tfrac{0.5}{6}(6 + 10.5 + 10.6875 + 4.6640625) = \mathbf{2.654297}
 
 ## Seeing worked example 5
 <!-- bite: 2c47dfb0-a484-469e-8e1f-12f2f1aeccdb -->
-<!-- bite: -->
 
 ![RK4 on the charging capacitor from V = 0 with h = 0.5. Short slope segments show k1 = 6 at the start, k2 = 5.25 at the midpoint (0.25, 1.5), k3 = 5.344 at the midpoint (0.25, 1.3125), and k4 = 4.664 at the end. Their weighted average gives V(0.5) = 2.654297 against the exact 2.654391.](../../images/geg412-11a-rk4.svg)
 
 ## Comparing the three
 <!-- bite: 0f20261b-52e7-46cc-b32b-4337336fe579 -->
-<!-- bite: -->
 
 Error at $t = 0.3$ for $y' = t - y$:
 
@@ -179,13 +165,11 @@ Halving $h$ divides the error by about $2^p$ for an order-$p$ method. That ratio
 
 ## Seeing the comparison
 <!-- bite: f20d18a3-01fc-4d99-8b01-3e3ed801959a -->
-<!-- bite: -->
 
 ![Bars of the error at t = 0.3 on a log scale: Euler 0.0236 then 0.0115, Heun 0.00080 then 0.00019, RK4 4.0e-7 then 2.4e-8, for h = 0.1 then 0.05.](../../images/geg412-11a-orders.svg)
 
 ## Your turn: one Heun step
 <!-- bite: f604ba0b-1c43-4a45-99a7-f59797ac4541 -->
-<!-- bite: -->
 
 For $y' = -2y$, $y(0) = 1$, take one Heun step with $h = 0.1$ and compare with the exact $e^{-0.2}$.
 
@@ -197,7 +181,6 @@ $f(0, 1) = -2$; predictor $y^{*} = 0.8$; $f(0.1, 0.8) = -1.6$; $y_1 = 1 + 0.05(-
 
 ## Common pitfalls
 <!-- bite: 103a0dc8-81d0-4a1c-a6d3-3420fcf740c2 -->
-<!-- bite: -->
 
 1. **Using the new $t$ with the old $y$** in Euler. The slope is $f(t_n, y_n)$, both at the start.
 2. **Forgetting the half steps** in $k_2$ and $k_3$: $t_n + h/2$ and $y_n + \tfrac h2 k$.
@@ -207,7 +190,6 @@ $f(0, 1) = -2$; predictor $y^{*} = 0.8$; $f(0.1, 0.8) = -1.6$; $y_1 = 1 + 0.05(-
 
 ## Check your understanding
 <!-- bite: 4865a301-3cb4-4a39-8d9c-543f150f5ca0 -->
-<!-- bite: -->
 
 Try each one before you open the answer.
 
@@ -268,13 +250,11 @@ Try each one before you open the answer.
 
 ## Before moving on
 <!-- bite: cff32ca2-e6ee-4318-95cd-45adea7a1715 -->
-<!-- bite: -->
 
 You can march Euler, Heun and RK4 by hand and judge a method by how its error scales with $h$. **Next:** [[mathematics/07-applied-and-computational/01-numerical-methods/12-partial-differential-equations|12 — Partial Differential Equations]].
 
 ## Related
 <!-- bite: d6abae9d-2ecc-4dc7-b73f-10b4621fa940 -->
-<!-- bite: -->
 
 - [[mathematics/07-applied-and-computational/01-numerical-methods/11-ordinary-differential-equations|Ordinary Differential Equations]]: stiffness, adaptive stepping and systems
 - [[mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank|GEG 412 question bank]]: the coffee, skydiver, improved-Euler and RK4 questions
@@ -282,6 +262,5 @@ You can march Euler, Heun and RK4 by hand and judge a method by how its error sc
 
 ## About this lesson
 <!-- bite: 11a188d1-a972-4af8-abae-c9f0b1dce75a -->
-<!-- bite: -->
 
 **Level:** Intermediate. **Covers:** Euler's method with local, propagated and global error, step-size effects, Heun's predictor–corrector, classical RK4, and comparing orders of accuracy. **Sources:** the GEG 412 ODE lecture slides and notes, and the course's past papers.
