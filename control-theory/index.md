@@ -135,6 +135,10 @@ If you're studying for a university control course, parts 2 to 7 follow the usua
 63. [[control-theory/63-envelope-methods|63 — Envelope Methods]]: bounding a nonlinear system's response with envelopes.
 64. [[control-theory/64-nonlinear-design-1|64 — Nonlinear Design 1: Describing Functions and Gain Scheduling]]: predicting oscillations caused by hard nonlinearities, and gain scheduling.
 65. [[control-theory/65-nonlinear-design-2|65 — Nonlinear Design 2: Feedback Linearisation, Sliding Mode and Adaptive Control]]: cancelling, overpowering or learning a nonlinearity.
+
+**Optional detour (65a)**, after 65; the main sequence continues at 66:
+
+- [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators|65a — Optional: Adaptive Control: MRAC and Self-Tuning Regulators]]: why adaptation needs estimation, the MIT rule, recursive least squares and the self-tuning regulator.
 66. [[control-theory/66-where-control-is-going|66 — Where Control Is Going]]: where control is heading, and what to take away from the subject.
 
 ### Further topics

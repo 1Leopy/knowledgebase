@@ -193,6 +193,15 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[control-theory/37-analogue-computer-simulation#The three building blocks|The three building blocks]]
    - [[control-theory/37-analogue-computer-simulation#Worked example 1: patching a first-order equation|Worked examples]] (8): start at the first and work through all 8
    - [[control-theory/37-analogue-computer-simulation#Runnable check: simulating the patch in Python|Runnable check: simulating the patch in Python]]
+21. **[[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators|Adaptive control]]**
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#What adaptive control is|What adaptive control is]]
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#The MRAC loop|The MRAC loop]]
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#The MIT rule on one page|The MIT rule on one page]]
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#Worked example 1: the ideal gain for three plants|Worked examples]] (2): start at the first and work through all 2
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#Your turn: an MIT-rule step|Your turn: an MIT-rule step]]
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#Worked example 3: watching the gain converge|Worked examples]] (4): start at the first and work through all 4
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#Your turn: estimate and retune|Your turn: estimate and retune]]
+   - [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators#Choosing: scheduling, MRAC or self-tuning|Choosing: scheduling, MRAC or self-tuning]]
 
 ## About this page
 

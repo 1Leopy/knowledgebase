@@ -763,6 +763,7 @@ COURSES = [
     ("Inverse Nyquist plots", ["control-theory/32-inverse-nyquist-plots"]),
     ("State-space description of control systems", ["control-theory/33-state-space-1"]),
     ("Analogue computer simulation of control systems", ["control-theory/37-analogue-computer-simulation"]),
+    ("Adaptive control", ["control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators"]),
   ]),
   dict(level=400, sem=1, code="SSG 437", title="Emerging Concepts and Technologies", units="1", status="Compulsory", topics=[
     ("The history of technology", ["emerging-concepts-and-technologies/01-the-history-of-technology"]),

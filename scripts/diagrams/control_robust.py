@@ -1,9 +1,9 @@
-"""Draw the pictures for control-theory lesson 25a (robust design with the root locus),
-asserting every number the lesson prints first.
+"""Draw the pictures for control-theory lessons 25a (robust design with the root locus) and 65a
+(adaptive control: MRAC and self-tuning regulators), asserting every number the lessons print first.
 
     python3 scripts/diagrams/control_robust.py      # run from the vault root
 
-Output: control-theory/images/ct-25a-*.svg. Closed-loop poles come from control_theory.roots
+Output: control-theory/images/ct-25a-*.svg and ct-65a-*.svg. Closed-loop poles come from control_theory.roots
 (Durand-Kerner) or the quadratic formula; root sensitivity is S = (K/s)(ds/dK), with ds/dK found
 by differentiating the characteristic equation. Nothing is hand-placed except the labels.
 """
@@ -13,7 +13,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from control_theory import BLUE, GREY, ORANGE, PURPLE, TRUE, Plot, roots  # noqa: E402
+from svgkit import INK  # noqa: E402
+from control_theory import ACCENT, BLUE, GREY, ORANGE, PURPLE, TRUE, Blocks, Plot, roots  # noqa: E402
 
 PINK = '#db2777'
 GREEN = '#16a34a'
@@ -258,12 +259,143 @@ def fig_we5():
     pl.save('ct-25a-we5-range.svg')
 
 
+# ================= lesson 65a: adaptive control =================
+
+def fig65_mrac():
+    b = Blocks(760, 330, 'MRAC: the reference model and the plant get the same command; the error e = y - ym '
+               'drives the adjustment law, which retunes the controller gain theta')
+    y = 210
+    b.text(28, y + 5, 'uc')
+    b.wire([(42, y), (150, y)])
+    b.box(205, y, 110, 44, 'controller\ntheta')
+    b.wire([(260, y), (330, y)], label='u')
+    b.box(400, y, 140, 44, 'plant k G(s)\n(k unknown)')
+    b.wire([(470, y), (560, y)], label='y')
+    b.sum(573, y, signs={'w': '+', 'n': '−'})
+    b.wire([(586, y), (650, y)], label='e')
+    b.box(700, y, 92, 44, 'adjust\ntheta', fill='#fef3c7')
+    b.wire([(700, y + 22), (700, 300), (205, 300), (205, y + 22)], label='new theta', at=1, dy=-6)
+    b.dot(95, y)
+    b.wire([(95, y), (95, 80), (330, 80)])
+    b.box(400, 80, 140, 44, 'reference model\nk0 G(s)', fill='#dcfce7')
+    b.wire([(470, 80), (573, 80), (573, y - 13)], label='ym', at=0)
+    b.dot(520, 80)
+    b.wire([(520, 80), (520, 40), (700, 40), (700, y - 22)], label='ym (for the MIT rule)', at=1)
+    b.save('ct-65a-mrac.svg')
+
+
+def fig65_we1():
+    k0 = 2.0
+    assert close(k0 / 4, 0.5) and close(k0 / 0.5, 4)
+    ks = [0.25 + 0.02 * i for i in range(290)]
+    pl = Plot(600, 380, (0, 6), (0, 6), 'The ideal controller gain theta* = k0/k for k0 = 2: a plant twice as strong '
+              'needs half the gain (k = 4, theta* = 0.5); a plant a quarter as strong needs four times it '
+              '(k = 0.5, theta* = 4)')
+    pl.axes([0, 1, 2, 3, 4, 5, 6], [0, 1, 2, 3, 4, 5, 6], 'plant gain k', 'theta*')
+    pl.curve(ks, [k0 / k for k in ks], BLUE, 2.4)
+    for k in (4.0, 0.5, 2.0):
+        pl.dot(k, k0 / k, ORANGE, 6)
+        pl.label(k, k0 / k, f'k = {k:g}, theta* = {k0 / k:g}', ORANGE, 12, 'start', dx=10, dy=-6, weight='bold')
+    pl.save('ct-65a-we1-ideal.svg')
+
+
+def fig65_we2():
+    g, e, ym, dt = 0.5, 0.3, 1.2, 0.1
+    d = -g * e * ym * dt
+    assert close(d, -0.018)
+    assert close(-0.4 * (-0.5) * 2 * 0.05, 0.02)
+    assert close(-1 * 0.2 * 1 * 0.1, -0.02)
+    es = [-1 + 0.01 * i for i in range(201)]
+    pl = Plot(600, 380, (-1, 1), (-0.8, 0.8), 'The MIT rule dtheta/dt = -gamma e ym with gamma = 0.5, ym = 1.2: '
+              'a positive error (output too big) lowers theta. At e = 0.3 the rate is -0.18, so a 0.1 s step '
+              'changes theta by -0.018')
+    pl.axes([-1, -0.5, 0, 0.5, 1], [-0.6, -0.3, 0, 0.3, 0.6], 'error e = y - ym', 'dtheta/dt', cross=True)
+    pl.curve(es, [-g * x * ym for x in es], BLUE, 2.4)
+    pl.dot(e, -g * e * ym, ORANGE, 7)
+    pl.label(e, -g * e * ym, 'e = 0.3: rate -0.18', ORANGE, 12, 'start', dx=10, dy=4, weight='bold')
+    pl.label(-0.95, 0.65, 'output too small: raise theta', INK, 12, 'start')
+    pl.label(0.95, -0.7, 'output too big: lower theta', INK, 12, 'end')
+    pl.save('ct-65a-we2-mit.svg')
+
+
+def fig65_we3():
+    gamma, k, k0, th0 = 0.25, 4.0, 2.0, 1.0
+    a = gamma * k * k0
+    assert close(a, 2)
+    ths = k0 / k
+    th = lambda t: ths + (th0 - ths) * math.exp(-a * t)
+    assert close(th(1), 0.5677) and close(4 * th(1) - 2, 0.2707)
+    assert close(1 / a, 0.5)
+    # check the closed form against Euler steps of the MIT rule
+    t, x, h = 0.0, th0, 1e-4
+    while t < 1 - 1e-12:
+        e = k * x - k0
+        x += -gamma * e * k0 * h
+        t += h
+    assert close(x, th(1), 1e-3)
+    assert close(0.1 * 5 * 2, 1)
+    ts = [0.01 * i for i in range(301)]
+    pl = Plot(620, 380, (0, 3), (0, 2.2), 'MRAC with gamma = 0.25, plant gain 4, model gain 2: theta falls from 1 to '
+              'its ideal 0.5 with time constant 0.5 s, and the error e = 2 exp(-2t) dies away with it')
+    pl.axes([0, 0.5, 1, 1.5, 2, 2.5, 3], [0, 0.5, 1, 1.5, 2], 'time t (s)', 'value')
+    pl.curve(ts, [th(t) for t in ts], BLUE, 2.4)
+    pl.curve(ts, [k * th(t) - k0 for t in ts], ORANGE, 2.4)
+    pl.hline(ths, GREY)
+    pl.dot(1, th(1), BLUE, 6)
+    pl.label(1, th(1), 'theta(1) = 0.568', BLUE, 12, 'start', dx=10, dy=-8, weight='bold')
+    pl.dot(1, k * th(1) - k0, ORANGE, 6)
+    pl.label(1, k * th(1) - k0, 'e(1) = 0.271', ORANGE, 12, 'start', dx=10, dy=-6, weight='bold')
+    pl.legend([('controller gain theta', BLUE, None), ('error e = y - ym', ORANGE, None),
+               ('ideal theta* = 0.5', GREY, '5,4')], 380, 40)
+    pl.save('ct-65a-we3-converge.svg')
+
+
+def fig65_we4():
+    us, ys = [1, 2, 3], [2.1, 3.9, 6.2]
+    suy = sum(u * y for u, y in zip(us, ys))
+    suu = sum(u * u for u in us)
+    assert close(suy, 28.5) and suu == 14
+    b3 = suy / suu
+    assert close(b3, 2.0357, 1e-4)
+    P = 1 / suu
+    u, y = 4, 8.1
+    K = P * u / (1 + u * P * u)
+    assert close(K, 0.13333, 1e-4)
+    err = y - u * b3
+    assert close(err, -0.0429, 0.01)
+    b4 = b3 + K * err
+    assert close(b4, 2.03, 1e-4) and close(b4, (suy + u * y) / (suu + u * u), 1e-9)
+    P4 = P / (1 + u * P * u)
+    assert close(P4, 1 / 30, 1e-9)
+    assert close(2 / b4, 0.985, 1e-3)
+    # exercise and quiz
+    assert close((3.2 + 11.6) / 5, 2.96) and close(3 / 2.96, 1.0135, 1e-3)
+    assert close((10 + 36) / 20, 2.3)
+    pl = Plot(600, 380, (0, 4.6), (0, 9.5), 'Least squares on three samples gives b = 28.5/14 = 2.036; the fourth '
+              'sample (4, 8.1) updates it recursively to 2.030, the same as refitting all four')
+    pl.axes([0, 1, 2, 3, 4], [0, 2, 4, 6, 8], 'input u', 'output y')
+    xs = [0, 4.6]
+    pl.curve(xs, [b3 * x for x in xs], GREY, 2.0, dash='6,4')
+    pl.curve(xs, [b4 * x for x in xs], BLUE, 2.4)
+    for uu, yy in zip(us, ys):
+        pl.dot(uu, yy, INK, 5)
+    pl.dot(u, y, ORANGE, 7)
+    pl.label(u, y, 'new sample (4, 8.1)', ORANGE, 12, 'end', dx=-10, dy=-8, weight='bold')
+    pl.legend([('fit on 3 samples: b = 2.036', GREY, '6,4'), ('after the update: b = 2.030', BLUE, None)], 80, 40)
+    pl.save('ct-65a-we4-rls.svg')
+
+
 def main():
     fig_region()
     fig_we1()
     fig_we2()
     fig_we3_4()
     fig_we5()
+    fig65_mrac()
+    fig65_we1()
+    fig65_we2()
+    fig65_we3()
+    fig65_we4()
     print('control_robust: all numbers asserted, pictures drawn')
 
 

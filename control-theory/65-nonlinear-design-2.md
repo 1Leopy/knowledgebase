@@ -329,6 +329,8 @@ Work each one out on paper first, then type your answer.
 
 You can design feedback-linearising and sliding-mode controllers, and describe backstepping and adaptive control. **Next:** [[control-theory/66-where-control-is-going|66 — Where Control Is Going]], the last lesson.
 
+**Optional detour:** [[control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators|65a — Optional: Adaptive Control: MRAC and Self-Tuning Regulators]] works MRAC and self-tuning regulators through with numbers.
+
 ## Related
 <!-- bite: 5fd84a3f-34bb-488b-80e8-b60fc597386f -->
 
