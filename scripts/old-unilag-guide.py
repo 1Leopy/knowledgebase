@@ -755,7 +755,9 @@ COURSES = [
     ("Signal flow graphs", ["control-theory/12-signal-flow-graphs-1"]),
     ("Performance criteria", ["control-theory/14-time-response-1"]),
     ("Stability", ["control-theory/16-stability-1"]),
+    ("Steady-state error", ["control-theory/18-steady-state-error-1"]),
     ("Root locus", ["control-theory/23-root-locus-1"]),
+    ("Design with lead and lag compensators", ["control-theory/25-root-locus-design"]),
     ("Robust design with the root locus", ["control-theory/25a-robust-design-with-the-root-locus"]),
     ("Bode plots", ["control-theory/26-frequency-response-1"]),
     ("Nyquist diagrams", ["control-theory/29-nyquist-1"]),
@@ -763,6 +765,7 @@ COURSES = [
     ("Inverse Nyquist plots", ["control-theory/32-inverse-nyquist-plots"]),
     ("State-space description of control systems", ["control-theory/33-state-space-1"]),
     ("Analogue computer simulation of control systems", ["control-theory/37-analogue-computer-simulation"]),
+    ("Optimal control and LQR", ["control-theory/45-optimal-control-4", "control-theory/46-lqr"]),
     ("Adaptive control", ["control-theory/65a-adaptive-control-mrac-and-self-tuning-regulators"]),
   ]),
   dict(level=400, sem=1, code="SSG 437", title="Emerging Concepts and Technologies", units="1", status="Compulsory", topics=[

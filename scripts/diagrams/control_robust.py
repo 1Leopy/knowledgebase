@@ -385,6 +385,52 @@ def fig65_we4():
     pl.save('ct-65a-we4-rls.svg')
 
 
+def routh_stable(c):
+    """True when every root of the polynomial with coefficients c (highest first) is in the left half-plane."""
+    return all(r.real < 0 for r in roots(c))
+
+
+def bank_435():
+    """Asserts every figure in the Check blocks of control-theory/ssg-435-question-bank.md."""
+    # s^2(s+a) + K(s+1): break points solve 2s^2 + (3+a)s + 2a = 0, K = -s^2(s+a)/(s+1)
+    Kat = lambda s, a: -s * s * (s + a) / (s + 1)
+    assert (1 - 10) / 2 == -4.5 and (1 - 9) / 2 == -4 and (1 - 8) / 2 == -3.5
+    assert 2 * 2.5 ** 2 - 13 * 2.5 + 20 == 0 and 2 * 16 - 13 * 4 + 20 == 0
+    assert abs(Kat(-2.5, 10) - 31.25) < 1e-9 and abs(Kat(-4, 10) - 32) < 1e-9
+    assert 12 ** 2 - 4 * 2 * 18 == 0 and abs(Kat(-3, 9) - 27) < 1e-9
+    assert 11 ** 2 - 4 * 2 * 16 < 0
+    # autopilot: s^4 + 3s^3 + 12s^2 + (K-16)s + K
+    lo, hi = (59 - 3 * math.sqrt(17)) / 2, (59 + 3 * math.sqrt(17)) / 2
+    assert round(lo, 1) == 23.3 and round(hi, 1) == 35.7
+    for K, w in ((lo, 1.56), (hi, 2.56)):
+        assert round(math.sqrt(3 * K / (52 - K)), 2) == w
+    assert routh_stable([1, 3, 12, 30 - 16, 30]) and not routh_stable([1, 3, 12, 20 - 16, 20])
+    assert not routh_stable([1, 3, 12, 40 - 16, 40])
+    # s^4 + 12s^3 + 64s^2 + 128s + K
+    Kc = 128 * (768 - 128) / 12 / 12
+    assert round(Kc, 1) == 568.9 and round(math.sqrt(Kc / (640 / 12)), 2) == 3.27
+    sb = [r.real for r in roots([1, 9, 32, 32]) if abs(r.imag) < 1e-9][0]
+    assert round(sb, 3) == -1.577 and round(-(sb ** 4 + 12 * sb ** 3 + 64 * sb ** 2 + 128 * sb), 1) == 83.6
+    # lead design numbers
+    z = lambda os: -math.log(os) / math.sqrt(math.pi ** 2 + math.log(os) ** 2)
+    assert round(z(0.16), 3) == 0.504 and round(1.8 / 10, 2) == 0.18
+    assert 4 / (0.5 * 2) == 4 and 4 / (0.5 * 4) == 2 and round(4 * math.sqrt(0.75), 2) == 3.46
+    # mass, spring, damper
+    wn, zt = math.sqrt(40), 10 / (2 * math.sqrt(40))
+    assert round(wn, 2) == 6.32 and round(zt, 2) == 0.79
+    assert round(100 * math.exp(-zt * math.pi / math.sqrt(1 - zt ** 2)), 1) == 1.7
+    assert 1 / (1 + 160 / 40) == 0.2 and routh_stable([1, 10 + 60, 40 + 200, 180])
+    # Routh with two gains: boundary k2 = (k1^2 + 25)/(5 k1)
+    for k1 in (0.5, 1, 3):
+        b = (k1 ** 2 + 25) / (5 * k1)
+        assert routh_stable([1, k1, b * 1.05, 5, 1]) and not routh_stable([1, k1, b * 0.95, 5, 1])
+    # HIV loop
+    Kh = (2.6817 * 0.11 - 0.0126) / (2.6817 * 520 - 10.3844)
+    assert round(Kh * 1e4, 2) == 2.04
+    hiv = lambda K: [1, 2.6817, 0.11 - 520 * K, 0.0126 - 10.3844 * K]
+    assert routh_stable(hiv(0.95 * Kh)) and not routh_stable(hiv(1.05 * Kh)) and routh_stable(hiv(-1e-3))
+
+
 def main():
     fig_region()
     fig_we1()
@@ -396,6 +442,7 @@ def main():
     fig65_we2()
     fig65_we3()
     fig65_we4()
+    bank_435()
     print('control_robust: all numbers asserted, pictures drawn')
 
 

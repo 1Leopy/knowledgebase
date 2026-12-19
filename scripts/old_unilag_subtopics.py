@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+CTB = "control-theory/ssg-435-question-bank#"
+PAPERS.update({
+  "SSG 435": [("2024/25 paper", CTB + "2024/25 paper"), ("2023/24 paper", CTB + "2023/24 paper"),
+              ("2021/22 paper", CTB + "2021/22 paper"), ("Other questions from the earlier papers", CTB + "Other questions from the earlier papers")],
+})
