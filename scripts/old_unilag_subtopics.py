@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+NMB = "mathematics/07-applied-and-computational/01-numerical-methods/geg-412-question-bank#"
+PAPERS.update({
+  "GEG 412": [("2025/26 paper", NMB + "2025/26 paper"), ("2023/24 paper (GEG 402)", NMB + "2023/24 paper (GEG 402)"),
+              ("Earlier papers, by topic", NMB + "Earlier papers, by topic")],
+})
