@@ -91,6 +91,8 @@ git log --merges               # Show only merge commits
 ## git show and diff
 <!-- bite: dd23f69f-6900-43e5-a327-09875dd52b62 -->
 
+`git show` prints one commit: its message and the lines it changed. Given a commit and a file path, it prints the file as it was then.
+
 ```bash
 git show                       # Show latest commit
 git show HEAD                  # Same
@@ -98,7 +100,14 @@ git show a1b2c3d               # Show specific commit
 git show HEAD~2                # Show commit 2 before HEAD
 git show HEAD:file.txt         # Show file contents at HEAD
 git show main:src/app.js       # File contents on main branch
+```
 
+## Naming a commit
+<!-- bite: 021325e8-713d-4c01-bd4f-2152ef71be17 -->
+
+Every command in this lesson needs a commit to work on. You can give its ID, or name it by where it sits from `HEAD`, by its parent, or by a time.
+
+```bash
 # Commit references
 HEAD                           # Current commit
 HEAD~1 or HEAD~               # One commit back
@@ -109,7 +118,14 @@ a1b2c3d^                       # Parent of this commit
 @{yesterday}                   # Commit at yesterday's time
 @{2.weeks.ago}                 # Two weeks ago
 main@{1}                       # Previous position of main
+```
 
+## git diff
+<!-- bite: d6f70a1c-1ca9-4e6a-8b07-5ef6da666f3e -->
+
+`git diff` shows the lines that differ between two places: your folder, the staging area, a commit or a branch.
+
+```bash
 git diff                       # Working directory vs index
 git diff --staged              # Index vs HEAD (what will be committed)
 git diff HEAD                  # Working directory vs HEAD
