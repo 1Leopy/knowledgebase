@@ -383,7 +383,7 @@ Rebase replays your commits on top of another commit, so each one gets a new has
 
 - [[git/08-merge-vs-rebase|Merge vs Rebase]] — the rules for when this is safe
 - [[git/05-how-git-works|How Git Actually Works]] — why rewriting produces new SHAs
-- [[git/11-undoing-things|Undoing Things]] — the reflog is how you survive a bad rebase
+- [[git/11-undoing-things-2|Undoing Things 2]] — the reflog is how you survive a bad rebase
 - [[git/index|Git course map]]
 
 ## About this lesson

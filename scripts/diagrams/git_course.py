@@ -539,6 +539,73 @@ def draw_bisect(bad):
       r30 -> r15 -> r7 -> r3 -> bad;''', rankdir='LR')
 
 
+# ---------------------------------------------------------------- Conventions and Hygiene 2: merged vs unmerged
+def branch_hygiene():
+    repo = fresh('hygiene')
+    commit(repo, {'menu.md': '# Menu\n'}, 'first menu')
+    git(repo, 'switch', '-c', 'add-drinks')
+    commit(repo, {'menu.md': '# Menu\n- Zobo\n'}, 'Add drinks')
+    git(repo, 'switch', 'main')
+    git(repo, 'merge', '-q', '--no-ff', 'add-drinks', '-m', 'Merge add-drinks')
+    git(repo, 'switch', '-c', 'try-chapman')
+    commit(repo, {'menu.md': '# Menu\n- Zobo\n- Chapman\n'}, 'Try chapman')
+    git(repo, 'switch', 'main')
+    merged = [b.strip('* ').strip() for b in out(repo, 'branch', '--merged', 'main').splitlines()]
+    unmerged = [b.strip('* ').strip() for b in out(repo, 'branch', '--no-merged', 'main').splitlines()]
+    assert 'add-drinks' in merged and 'try-chapman' not in merged, merged
+    assert unmerged == ['try-chapman'], unmerged
+    refused = git(repo, 'branch', '-d', 'try-chapman', check=False)
+    assert refused.returncode != 0 and 'not fully merged' in (refused.stdout + refused.stderr)
+    assert git(repo, 'branch', '-d', 'add-drinks').returncode == 0
+    left = [b.strip('* ').strip() for b in out(repo, 'branch').splitlines()]
+    assert sorted(left) == ['main', 'try-chapman'], left
+    return True
+
+
+def draw_branch_hygiene(_):
+    graph('branch-hygiene', 'A merged branch shows in git branch --merged main and deletes '
+                            'cleanly, while a branch with unmerged work shows in --no-merged '
+                            'and git branch -d refuses to delete it',
+          f'''
+      main [label="main", fillcolor="{FILL['mid']}"];
+      a [label="add-drinks\\nin git branch --merged main\\ngit branch -d: deleted", fillcolor="{FILL['ok']}"];
+      b [label="try-chapman\\nin git branch --no-merged main\\ngit branch -d: not fully merged, kept", fillcolor="{FILL['warn']}"];
+      main -> a [label="already inside main"]; main -> b [label="has work main lacks"];''', rankdir='LR')
+
+
+# ---------------------------------------------------------------- Setting Up Git 2: init, clone, bare
+def init_clone():
+    repo = fresh('init-new')
+    st = out(repo, 'status')
+    assert 'On branch main' in st and 'No commits yet' in st, st
+    assert os.path.isdir(os.path.join(repo, '.git'))
+    bare = os.path.join(SCRATCH, 'shared-init.git')
+    subprocess.run(['git', 'init', '-q', '--bare', '-b', 'main', bare], cwd=SCRATCH,
+                   env=env_for(), capture_output=True, text=True, check=True)
+    assert run(['git', 'rev-parse', '--is-bare-repository'], cwd=bare).stdout.strip() == 'true'
+    assert not os.path.exists(os.path.join(bare, '.git')) and os.path.isfile(os.path.join(bare, 'HEAD'))
+    src = fresh('init-source')
+    for i in range(3):
+        commit(src, {'menu.md': f'# Menu\n{i}\n'}, f'menu change {i + 1}')
+    dest = os.path.join(SCRATCH, 'init-copy')
+    run(['git', 'clone', '-q', src, dest], cwd=SCRATCH)
+    assert out(dest, 'remote', 'get-url', 'origin') == src
+    n = int(out(dest, 'rev-list', '--count', 'HEAD'))
+    assert n == 3 and out(dest, 'rev-parse', 'HEAD') == out(src, 'rev-parse', 'HEAD')
+    return n
+
+
+def draw_init_clone(n):
+    graph('init-clone', 'git init makes an empty repository, git clone copies one with all its '
+                        'commits and a remote called origin, and git init --bare makes one '
+                        'with no working files',
+          f'''
+      a [label="git init\\nempty repository with a .git folder\\nOn branch main, No commits yet", fillcolor="{FILL['ok']}"];
+      b [label="git clone <url>\\nall {n} commits copied\\nremote origin points back at the original"];
+      c [label="git init --bare shared.git\\nonly what .git would hold\\nno working files: for servers and shared copies", fillcolor="{FILL['mid']}"];
+      a -> b -> c [style=invis];''', rankdir='LR')
+
+
 # ---------------------------------------------------------------- Tags and Versioning 2: a release by SemVer
 def semver_bump(version, kind):
     major, minor, patch = (int(n) for n in version.split('.'))
@@ -1080,12 +1147,14 @@ if __name__ == '__main__':
     v = hooks_signing(); draw_hooks(v)
     v = blame_merge(); draw_blame_merge(v)
     v = semver_release(); draw_semver_release(v)
-    print(f'git_course: 23 pictures in {OUT} from real scratch repos in {SCRATCH}; '
+    v = init_clone(); draw_init_clone(v)
+    v = branch_hygiene(); draw_branch_hygiene(v)
+    print(f'git_course: 25 pictures in {OUT} from real scratch repos in {SCRATCH}; '
           f'all scenario assertions passed (objects 3 on disk, config local wins, '
           f'three-tree diffs split, fork base shared, detached HEAD holds a hash, '
           f'ff 0 merges vs three-way 2 parents, zdiff3 three versions shown, '
           f'rebase 3 new hashes on a line, merge/rebase same trees, push rejected '
-          f'fetch first then equal HEADs, bisect first bad found in the 30, blame names the merge for 1700, semver bumps and describe after v0.2.0, '
+          f'fetch first then equal HEADs, bisect first bad found in the 30, blame names the merge for 1700, semver bumps and describe after v0.2.0, init empty / clone origin / bare no worktree, merged branch deletes and unmerged is refused, '
           f'reset modes + reflog + stale lease refused, tag types commit vs tag, '
           f'conventional subject parsed, no-ff merge 2 parents, gate hook refuses '
           f'main and allows a checked branch, local + origin remotes both listed, gh local git half runs, worktree '

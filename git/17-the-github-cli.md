@@ -74,7 +74,7 @@ One thing worth doing immediately:
 gh auth setup-git      # make gh git's credential helper
 ```
 
-That's what stops HTTPS pushes asking for a password. `gh` holds the token and hands it to `git` on demand — no personal access token pasted into a config file where it can leak. See [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] for the `credential.helper` setting this replaces.
+That's what stops HTTPS pushes asking for a password. `gh` holds the token and hands it to `git` on demand — no personal access token pasted into a config file where it can leak. See [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] for the `credential.helper` setting this replaces.
 
 ## Repositories
 <!-- bite: dfe78149-17d1-4ac0-93f7-f7c807c6a896 -->
@@ -184,7 +184,7 @@ gh release list
 gh release download v1.2.3
 ```
 
-`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning-2|Tags and Versioning 2]].
+`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning-2|Tags and Versioning 2]].
 
 ## `gh api` — the escape hatch
 <!-- bite: 7cb62e4e-3728-4a8c-bb01-9584b681e8a9 -->

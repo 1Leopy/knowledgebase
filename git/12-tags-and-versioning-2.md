@@ -324,13 +324,13 @@ Try each one before you open the answer.
 
 Version numbers promise something: major breaks, minor adds, patch fixes. A changelog, written from the commits between two tags, says what is inside each release.
 
-**Next:** [[git/13-conventions-and-hygiene|Conventions and Hygiene]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
+**Next:** [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
 
 ## Related
 <!-- bite: bed5e038-b7a5-4e9f-968d-905ee75d699b -->
 
 - [[git/12-tags-and-versioning-1|Tags and Versioning 1]] — annotated tags and `git describe`
-- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — the commit types that drive an automated version bump
+- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the commit types that drive an automated version bump
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — tagging and releasing from a pipeline
 - [[git/17-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
 - [[git/index|Git course map]]

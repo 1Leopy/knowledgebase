@@ -249,4 +249,4 @@ git diff > changes.patch         # ad-hoc patch from working directory
 - [[git/index|Git course]] — the explanations behind all of this
 - [[git/git-troubleshooting|git-troubleshooting]] — symptom-first recovery
 - [[devops/01-linux/linux-reference|Linux reference]] — the shell these run in
-- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — how to write the messages
+- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — how to write the messages

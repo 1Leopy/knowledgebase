@@ -192,7 +192,7 @@ Try each one before you open the answer.
 
 `bisect` halves the search until one commit is left: about 5 tests for 30 commits, 7 for 100. A script that exits 0 or 1 lets bisect do it alone.
 
-**Next:** [[git/11-undoing-things|Undoing Things]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
+**Next:** [[git/11-undoing-things-1|Undoing Things 1]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
 
 ## Related
 <!-- bite: 61f17370-f310-4e8a-93b1-5dd4db56bfcd -->

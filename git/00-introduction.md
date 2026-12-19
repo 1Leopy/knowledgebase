@@ -98,15 +98,15 @@ Try each one before you open the answer.
 
 **Done when** you can summarise Git in your own words: snapshots and history, the groups of the route in order, and why you use Git before looking inside it.
 
-**Next:** [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] is the first lesson: getting Git onto your computer and ready to use.
+**Next:** [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] is the first lesson: getting Git onto your computer and ready to use.
 
 ## Related
 <!-- bite: 98209db3-78fb-4316-ae69-39588e9a606f -->
 
 - [[git/index|Git & Version Control]] — the subject index, with the full reading order.
-- [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — the first lesson after this introduction.
+- [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] — the first lesson after this introduction.
 
 ## About this lesson
 <!-- bite: b9ff09b3-5ab6-4140-aeef-975cb90b5823 -->
 
-**Level:** beginner. **Covers:** what Git is for, the route groups, and the order of the first two lessons. **Sources:** the [[git/index|subject index]] for the definition, route and practice project, and [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] for the opening lesson it hands you to.
+**Level:** beginner. **Covers:** what Git is for, the route groups, and the order of the first two lessons. **Sources:** the [[git/index|subject index]] for the definition, route and practice project, and [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] for the opening lesson it hands you to.

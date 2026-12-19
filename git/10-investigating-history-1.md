@@ -291,7 +291,7 @@ History answers questions: `log` with a path, `-S` or `--author` finds when and 
 ## Related
 <!-- bite: a06523a0-fcc1-45ad-bc79-fd461814e793 -->
 
-- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — good messages are what make `log` searchable at all
+- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — good messages are what make `log` searchable at all
 - [[git/10-investigating-history-2|Investigating History 2]] — finding the commit that broke something, with `git bisect`
 - [[git/git-troubleshooting|Troubleshooting]] — when investigation turns into recovery
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — `grep` and pipes, which most of these commands feed into

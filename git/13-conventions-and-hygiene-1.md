@@ -2,7 +2,7 @@
 id: 20d3afaf-1772-439c-9d48-c2c88ef320c8
 ---
 
-# Conventions and Hygiene
+# Conventions and Hygiene 1: Commit Messages
 
 **Git conventions are agreed ways of writing commit messages, naming branches and keeping a project's history tidy.**
 
@@ -14,8 +14,7 @@ You need [[git/12-tags-and-versioning-2|Tags and Versioning 2]] done: `v0.2.0` t
 After this lesson you will be able to:
 
 - write Conventional Commits messages, with a body when the reason matters;
-- fix a bad message before it's pushed;
-- clear out merged and stale branches.
+- fix a bad message before it's pushed.
 
 ## What conventions are
 <!-- bite: 13cce3f1-e5e5-417f-8b2a-8a7fe174e4af -->
@@ -34,15 +33,13 @@ A clear commit message is like a clear label on a box in a store room: anyone ca
 
 `mama-put-menu` is at `v0.2.0` plus a changelog commit. Its messages so far are plain ("Add suya", "Add ofada rice"), and they don't say what kind of change each is.
 
-## Terms used in conventions and hygiene
+## Terms used in commit messages
 <!-- bite: fb8e3415-2a8a-490f-ba80-777bc9bdd76d -->
 
 1. **Conventional Commit**: A commit message in the agreed shape: a type, an optional scope in brackets, a short description, then a body and a footer separated by blank lines.
 2. **Type and scope**: The word at the start, such as `feat` or `fix`, and the optional area in brackets after it, such as `(auth)` or `(prices)`.
 3. **Breaking change**: A change that breaks compatibility for users of what came before. It is marked with `!` after the type or with `BREAKING CHANGE:` in the footer.
-4. **Atomic commit**: A commit holding one logical change. If describing it needs the word and, it probably should be split.
-5. **Imperative mood**: The grammar of commit subjects: write them as commands, "add" and "fix", not "added" or "fixes".
-6. **Rotation**: Replacing a secret that may have leaked with a new one, and revoking the old. Deleting the leaked one from history is not enough on its own.
+4. **Imperative mood**: The grammar of commit subjects: write them as commands, "add" and "fix", not "added" or "fixes".
 
 ## The conventional commits standard
 <!-- bite: 1ba3e167-e11a-42ee-9ae4-0b73f20ca4ca -->
@@ -147,160 +144,6 @@ git commit -m "perf(search): add GIN index on users.email column"
 git commit -m "test(auth): add integration tests for token refresh flow"
 ```
 
----
-
----
-
-## Commit hygiene
-<!-- bite: b8bff462-e602-409a-8d8f-b6cfeb6c1409 -->
-
-**Commit early, commit often** — during development. Then clean up with interactive rebase before sharing. Small commits are easier to review, easier to bisect, and easier to revert.
-
-**Each commit should be atomic** — it should represent one logical change. If you have to use "and" to describe what the commit does, consider splitting it.
-
-**Every commit should leave the code in a working state** — tests pass, app starts, no syntax errors. This makes `git bisect` reliable.
-
-**Never commit directly to main or develop** — always through a branch and PR.
-
-**Never commit secrets** — not even temporarily. If you do, the secret is compromised regardless of whether you delete it later. Rotate the secret immediately, then use `git filter-branch` or BFG Repo Cleaner to scrub the history.
-
-## Branch hygiene
-<!-- bite: 64d1877c-90bc-4707-975d-e780a1d2b16d -->
-
-```bash
-# Delete branches after merging
-git branch -d feature/done         # Local
-git push origin --delete feature/done  # Remote
-
-# Prune stale remote tracking branches
-git fetch --prune
-git remote prune origin
-
-# Keep feature branches short-lived — hours to days, not weeks
-# Long-lived branches → big PRs → hard reviews → painful merges
-```
-
-## The .gitignore you always need
-<!-- bite: a9e38641-9391-4f61-9140-7f6d9b30c4e3 -->
-
-A `.gitignore` file lists the files Git should never track. This one covers Node.js, Python, and the junk your editor and operating system leave behind.
-
-```bash
-# Node.js
-node_modules/
-dist/
-build/
-.env
-.env.*
-!.env.example
-*.log
-npm-debug.log*
-.npm
-coverage/
-.nyc_output/
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-dist/
-*.egg-info/
-.pytest_cache/
-
-# General
-.DS_Store
-Thumbs.db
-*.swp
-*.swo
-.idea/
-.vscode/
-*.log
-```
-
-## Force push safety
-<!-- bite: 0f8ccfa7-cb16-4b50-bd47-d041a723fe84 -->
-
-```bash
-# NEVER:
-git push --force origin main       # Can destroy teammates' work
-
-# ALWAYS use instead:
-git push --force-with-lease        # Fails if remote has commits you haven't fetched
-git push --force-with-lease --force-if-includes  # Even safer (git 2.30+)
-
-# When is force push acceptable:
-# - Your own feature branch (no one else has based work on it)
-# - After interactive rebase to clean history before PR
-# - To fix a botched merge before others pull
-```
-
-## Repository health
-<!-- bite: df1f683d-bc1d-4d82-8526-4f14881c88bf -->
-
-```bash
-# Verify repo integrity
-git fsck                           # Check object database
-
-# Optimise the repo
-git gc                             # Garbage collect — pack loose objects, prune reflog
-git gc --aggressive                # More thorough (slower)
-git prune                          # Remove unreachable objects
-git repack -ad                     # Repack all objects into one packfile
-
-# Count objects
-git count-objects -v
-
-# See repo size
-du -sh .git
-```
-
-## Security practices
-<!-- bite: 18b937a9-80cf-4181-9727-74a7eae3a42b -->
-
-```bash
-# Remove accidentally committed secrets
-# Step 1: Rotate the secret immediately (assume it's compromised)
-
-# Step 2: Remove from history using BFG (faster) or git filter-branch
-# BFG Repo Cleaner (recommended):
-java -jar bfg.jar --delete-files id_rsa.pub repo.git
-java -jar bfg.jar --replace-text passwords.txt repo.git
-
-# Or using git filter-branch (slower, built-in):
-git filter-branch --force --index-filter \
-  "git rm --cached --ignore-unmatch path/to/secret.env" \
-  --prune-empty --tag-name-filter cat -- --all
-
-# Step 3: Force push all branches and tags
-git push origin --force --all
-git push origin --force --tags
-
-# Step 4: Tell all contributors to re-clone
-
-# Prevent future secret commits
-# Use tools like gitleaks, detect-secrets, or truffleHog as pre-commit hooks
-```
-
-## The git config settings that actually matter
-<!-- bite: d110f5e3-55b6-442f-bf4c-e7e5ca0898d1 -->
-
-```bash
-# Safer defaults
-git config --global pull.ff only              # Refuse to merge on pull (must be explicit)
-git config --global push.default current      # Push to same-named remote branch
-git config --global rebase.autoStash true     # Auto-stash before rebase
-git config --global rebase.autoSquash true    # Auto-apply fixup! commits
-git config --global merge.conflictstyle diff3 # Show merge base in conflicts
-git config --global diff.algorithm histogram  # Better diff
-
-# Convenience
-git config --global fetch.prune true          # Always prune on fetch
-git config --global help.autocorrect 20       # Auto-correct mistyped commands (2s delay)
-git config --global core.excludesfile ~/.gitignore_global
-```
-
 ## Step 1: a commit template for this repo
 <!-- bite: f7d65377-f318-4806-99bf-48834c625e9d -->
 
@@ -347,20 +190,6 @@ git log --oneline -1
 `--amend` replaces the last commit with a new one. It's fine here because nothing is pushed yet; on a pushed commit it's a rewrite of shared history.
 
 **Done when:** "stuff" appears nowhere in `git log --oneline`. Then `git push`.
-
-## Step 4: branch hygiene
-<!-- bite: 01a28b9d-ac28-4192-a594-b40ac8bc79df -->
-
-```bash
-git branch --merged main          # branches already in main: safe to delete
-git branch --no-merged main       # branches with work main doesn't have
-git config --global fetch.prune true
-git fetch                         # now also forgets deleted remote branches
-```
-
-Delete anything in the `--merged` list except `main` with `git branch -d <name>`.
-
-**Done when:** `git branch` shows only branches with unmerged work, plus `main`.
 
 ## Your repo so far
 <!-- bite: 4736201b-7741-428c-a4e7-b6a298a8f2f0 -->
@@ -415,53 +244,31 @@ Try each one before you open the answer.
 
    </details>
 
-4. <!-- q: mcq id="0a64c117" -->
-   You pushed a commit containing a live API key, and five minutes later pushed another commit deleting it. What must you do first?
+4. <!-- q: mcq id="a9d4c2e6" -->
+   Which of these messages marks a breaking change?
 
-   - [ ] Nothing; the key is deleted now
-   - [ ] Run BFG to clean the history, then you're safe
-   - [x] Rotate the key at once, because it is compromised either way
-   - [ ] Make the repository private
-
-   <details><summary>Answer</summary>
-
-   Rotate it. The key is still in the history and may already have been copied. Cleaning the history with BFG and force-pushing comes after, and a pre-commit scanner such as gitleaks helps stop it happening again.
-
-   </details>
-
-5. <!-- q: open id="92621303" -->
-   Why should every commit leave the code working, with tests passing and the app starting?
+   - [ ] `fix: correct the plantain price`
+   - [x] `feat!: change the price list to one file per stall`
+   - [ ] `docs: explain the price list format`
+   - [ ] `feat(menu): add abacha`
 
    <details><summary>Answer</summary>
 
-   So `git bisect` works. Bisect checks out commits in the middle of the history and asks whether the bug is there. If some commits don't build or fail for unrelated reasons, you can't tell good from bad and the search breaks down. Working commits are also safe to revert or deploy on their own.
-
-   </details>
-
-6. <!-- q: mcq id="382516b4" -->
-   Why keep feature branches short-lived, hours to days rather than weeks?
-
-   - [ ] Git slows down with old branches
-   - [x] Long branches turn into big pull requests, hard reviews and painful merges
-   - [ ] GitHub deletes branches after a week
-   - [ ] Short branches don't need commit messages
-
-   <details><summary>Answer</summary>
-
-   The longer a branch lives, the more `main` moves away from it, so the pull request grows, reviewers struggle and conflicts pile up.
+   `feat!: change the price list to one file per stall`. The `!` after the type marks a breaking change; a `BREAKING CHANGE:` line in the footer does the same.
 
    </details>
 
 ## Before moving on
 <!-- bite: a080e1fe-2c67-4b6f-b2c7-7f0a1ccbd1eb -->
 
-A good message says what kind of change it is, what it does in under 50 characters, and why in the body. Fix messages before pushing, not after; and delete merged branches, so the list shows only work in progress.
+A good message says what kind of change it is, what it does in under 50 characters, and why in the body. Fix messages before pushing, not after.
 
-**Next:** [[git/14-branching-strategies|Branching Strategies]]. You've been branching whenever it felt right. Next you choose a strategy for the menu, write it down, and follow it for one change.
+**Next:** [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]]. Your messages are tidy now. But a tidy history also needs tidy commits and branches, and nothing in it that shouldn't be there. Next you clear out merged branches and learn what to do first when a secret gets committed.
 
 ## Related
 <!-- bite: d49720dc-4ced-4091-a376-7de309993881 -->
 
+- [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]] — commit and branch hygiene, force pushes and secrets
 - [[git/12-tags-and-versioning-2|Tags and Versioning 2]] — what conventional commits let you automate
 - [[git/19-hooks-and-signing|Hooks and Signing]] — enforcing these conventions mechanically
 - [[git/10-investigating-history-1|Investigating History 1]] — the payoff for hygiene, a year later
@@ -472,4 +279,4 @@ A good message says what kind of change it is, what it does in under 50 characte
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** Conventional Commits, what makes a commit message worth reading, and the commit/branch/repo hygiene that keeps a history usable a year later. **Position:** Lesson 13 of 19, step 12 of the practice repository.
+**Level:** Beginner → Intermediate. **Covers:** Conventional Commits and what makes a commit message worth reading. Part 1 of 2 on conventions and hygiene. **Position:** Lesson 13 of 19, step 12 of the practice repository.

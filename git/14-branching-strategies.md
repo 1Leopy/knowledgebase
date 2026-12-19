@@ -9,7 +9,7 @@ id: 18eef2a6-632f-4267-87c2-a647b46ea57c
 ## Before you start
 <!-- bite: be19c5d1-8382-4773-8ca3-01ba28197bb2 -->
 
-You need [[git/13-conventions-and-hygiene|Conventions and Hygiene]] done: Conventional Commits messages and only `main` left as a branch.
+You need [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2]] done: Conventional Commits messages and only `main` left as a branch.
 
 After this lesson you will be able to:
 

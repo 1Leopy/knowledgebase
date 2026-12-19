@@ -9,7 +9,7 @@ id: 9867fd3d-5a0a-4c6f-9979-86f4f988489b
 ## Before you start
 <!-- bite: b6f26052-f4db-4f1c-a8b2-c9d543cfc17e -->
 
-You need [[git/11-undoing-things|Undoing Things]] done, and `mama-put-menu` pushed to its remote from [[git/09-remotes-and-collaboration|Remotes and Collaboration]].
+You need [[git/11-undoing-things-2|Undoing Things 2]] done, and `mama-put-menu` pushed to its remote from [[git/09-remotes-and-collaboration|Remotes and Collaboration]].
 
 After this lesson you will be able to:
 

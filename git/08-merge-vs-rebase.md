@@ -9,7 +9,7 @@ id: 7e86d051-fe91-4547-aa1f-aafe434a0f86
 ## Before you start
 <!-- bite: b6df00e2-967b-49f4-b8f7-c789a064062d -->
 
-You need [[git/07-rebasing|Rebasing]] done: you've rebased `add-soups` and squashed the messy branch. Cloning a folder comes from "Repository Setup and Cloning" in [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]].
+You need [[git/07-rebasing|Rebasing]] done: you've rebased `add-soups` and squashed the messy branch. Cloning a folder comes from "Repository Setup and Cloning" in [[git/01-installing-and-setting-up-git-2|Installing and Setting Up Git 2]].
 
 After this lesson you will be able to:
 

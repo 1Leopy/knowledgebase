@@ -317,7 +317,7 @@ A commit is a snapshot: it points to a tree, the tree lists the files and points
 - [[git/02-your-first-commits|Your First Commits]] — the commits this lesson takes apart
 - [[git/03-the-three-trees|The Three Trees]] — the model layered on top of the object store
 - [[git/07-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
-- [[git/11-undoing-things|Undoing Things]] — the reflog is just a log of ref movements
+- [[git/11-undoing-things-2|Undoing Things 2]] — the reflog is just a log of ref movements
 - [[git/index|Git course map]]
 
 ## About this lesson

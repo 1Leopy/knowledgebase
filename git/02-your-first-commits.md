@@ -9,7 +9,7 @@ id: 6c3afb5a-825d-4c52-b656-8b086f7b4aa6
 ## Before you start
 <!-- bite: 9023cfe8-cd2d-4d1d-a1a8-fa46ff3aa20c -->
 
-You need [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] done: Git 2.35 or newer knows your name and email, the `lg` alias works, and `~/git-practice/mama-put-menu` is an empty repository.
+You need [[git/01-installing-and-setting-up-git-2|Installing and Setting Up Git 2]] done: Git 2.35 or newer knows your name and email, the `lg` alias works, and `~/git-practice/mama-put-menu` is an empty repository.
 
 After this lesson you will be able to:
 
@@ -204,7 +204,7 @@ A commit is a snapshot of the whole project. `git add` chooses what goes in, `gi
 ## Related
 <!-- bite: d536908e-61a3-4221-bf8b-79a3cda08b07 -->
 
-- [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — where the name and email inside every commit come from
+- [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] — where the name and email inside every commit come from
 - [[git/05-how-git-works|How Git Actually Works]] — what a commit looks like inside `.git`, after you've branched
 - [[git/index|Git course map]]
 

@@ -9,7 +9,7 @@ id: 615f55c0-1fb4-4ee7-96c5-9dccb734209f
 ## Before you start
 <!-- bite: ae001931-2f11-4734-9c94-5537204c2175 -->
 
-You need [[git/02-your-first-commits|Your First Commits]] done: `mama-put-menu` has two commits, and the `lg` alias from [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] works.
+You need [[git/02-your-first-commits|Your First Commits]] done: `mama-put-menu` has two commits, and the `lg` alias from [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]] works.
 
 After this lesson you will be able to:
 
@@ -344,8 +344,8 @@ A file can be in three places at once: your folder, the staging area and the las
 <!-- bite: 78255e00-f2ae-4064-a094-8078eed9c7fb -->
 
 - [[git/05-how-git-works|How Git Actually Works]] — what the staging area is a binary file *of*
-- [[git/11-undoing-things|Undoing Things]] — `reset` is defined entirely in terms of these three trees
-- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — what to put in the message you just learned to write
+- [[git/11-undoing-things-1|Undoing Things 1]] — `reset` is defined entirely in terms of these three trees
+- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — what to put in the message you just learned to write
 - [[git/index|Git course map]]
 
 ## About this lesson

@@ -1,0 +1,33 @@
+<svg role="img" width="431pt" height="161pt"
+ viewBox="0.00 0.00 431.00 161.00" xmlns="http://www.w3.org/2000/svg">
+<title>A merged branch shows in git branch --merged main and deletes cleanly, while a branch with unmerged work shows in --no-merged and git branch -d refuses to delete it.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 143.33)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-143.33 412.66,-143.33 412.66,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M42,-80.16C42,-80.16 12,-80.16 12,-80.16 6,-80.16 0,-74.16 0,-68.16 0,-68.16 0,-56.16 0,-56.16 0,-50.16 6,-44.16 12,-44.16 12,-44.16 42,-44.16 42,-44.16 48,-44.16 54,-50.16 54,-56.16 54,-56.16 54,-68.16 54,-68.16 54,-74.16 48,-80.16 42,-80.16"/>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-57.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">main</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M363.16,-125.33C363.16,-125.33 221.5,-125.33 221.5,-125.33 215.5,-125.33 209.5,-119.33 209.5,-113.33 209.5,-113.33 209.5,-89 209.5,-89 209.5,-83 215.5,-77 221.5,-77 221.5,-77 363.16,-77 363.16,-77 369.16,-77 375.16,-83 375.16,-89 375.16,-89 375.16,-113.33 375.16,-113.33 375.16,-119.33 369.16,-125.33 363.16,-125.33"/>
+<text xml:space="preserve" text-anchor="middle" x="292.33" y="-108.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">add&#45;drinks</text>
+<text xml:space="preserve" text-anchor="middle" x="292.33" y="-96.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">in git branch &#45;&#45;merged main</text>
+<text xml:space="preserve" text-anchor="middle" x="292.33" y="-83.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git branch &#45;d: deleted</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M54.21,-66.05C87.96,-71.05 148.38,-79.99 199.79,-87.61"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="199.12,-90.34 207.44,-88.74 199.94,-84.8 199.12,-90.34"/>
+<text xml:space="preserve" text-anchor="middle" x="122" y="-83.63" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">already inside main</text>
+</g>
+<g id="node3" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M382.66,-48.33C382.66,-48.33 202,-48.33 202,-48.33 196,-48.33 190,-42.33 190,-36.33 190,-36.33 190,-12 190,-12 190,-6 196,0 202,0 202,0 382.66,0 382.66,0 388.66,0 394.66,-6 394.66,-12 394.66,-12 394.66,-36.33 394.66,-36.33 394.66,-42.33 388.66,-48.33 382.66,-48.33"/>
+<text xml:space="preserve" text-anchor="middle" x="292.33" y="-31.89" font-family="Helvetica,Arial,sans-serif" font-size="12.00">try&#45;chapman</text>
+<text xml:space="preserve" text-anchor="middle" x="292.33" y="-19.14" font-family="Helvetica,Arial,sans-serif" font-size="12.00">in git branch &#45;&#45;no&#45;merged main</text>
+<text xml:space="preserve" text-anchor="middle" x="292.33" y="-6.39" font-family="Helvetica,Arial,sans-serif" font-size="12.00">git branch &#45;d: not fully merged, kept</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M54.24,-57.27C60.69,-56.11 67.59,-54.93 74,-53.91 108.53,-48.46 146.24,-43.09 180.41,-38.45"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="180.43,-41.27 187.98,-37.42 179.68,-35.72 180.43,-41.27"/>
+<text xml:space="preserve" text-anchor="middle" x="122" y="-54.71" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">has work main lacks</text>
+</g>
+</g>
+</svg>

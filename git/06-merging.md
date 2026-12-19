@@ -9,7 +9,7 @@ id: a6c85929-128a-48ae-be4f-62de6404a892
 ## Before you start
 <!-- bite: 760a69d1-52c6-4254-8946-13994bc95c42 -->
 
-You need [[git/04-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each. Your `merge.conflictstyle` should be `zdiff3` (or `diff3`) from [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]].
+You need [[git/04-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each. Your `merge.conflictstyle` should be `zdiff3` (or `diff3`) from [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1]].
 
 After this lesson you will be able to:
 

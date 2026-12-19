@@ -470,7 +470,7 @@ Hooks run your checks at the moment you commit, so mistakes never reach a push; 
 ## Related
 <!-- bite: c75623e1-44b4-42f3-8916-19dd0ea84d78 -->
 
-- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — the rules a pre-commit hook enforces
+- [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1]] — the rules a pre-commit hook enforces
 - [[cybersecurity/05-cryptography/05-digital-signatures-and-pki|Digital Signatures and PKI]] — what a GPG signature actually proves
 - [[devops/01-linux/12-bash-scripting|Bash Scripting]] — hooks are just executable scripts
 - [[git/16-github-and-ci-2|GitHub and CI 2]] — server-side enforcement when hooks are not enough

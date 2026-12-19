@@ -35,7 +35,8 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 ### The basics
 
 0. [[git/00-introduction|Introduction]]: what Git is and what you will be learning in this subject.
-1. [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]]: installing Git, telling it who you are, and making the empty project repository.
+1. [[git/01-installing-and-setting-up-git-1|Installing and Setting Up Git 1: Install, Identity and Config Levels]]: installing Git, telling it who you are, and where its settings live.
+2. [[git/01-installing-and-setting-up-git-2|Installing and Setting Up Git 2: The Config File and Your First Repository]]: the full settings file, and making the empty project repository.
 2. [[git/02-your-first-commits|Your First Commits]]: saving the menu with `git add` and `git commit`, reading the history, and keeping clutter out with `.gitignore`.
 3. [[git/03-the-three-trees|The Three Trees]]: the three places your files live (your folder, the staging area, and the last commit), and how files move between them.
 4. [[git/04-branching|Branching]]: making a separate line of work, switching between branches, and getting unstuck.
@@ -52,13 +53,15 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 10. [[git/10-investigating-history-1|Investigating History 1: Log, Diff and Blame]]: searching the history, seeing what changed, and finding who wrote a line.
 11. [[git/10-investigating-history-2|Investigating History 2: Finding the Bad Commit with Bisect]]: tracking down which commit broke something, by halving the search.
-11. [[git/11-undoing-things|Undoing Things]]: the different ways to undo, and which one you want. Starts with a decision chart, because this is where most Git panic happens.
+11. [[git/11-undoing-things-1|Undoing Things 1: Reset, Revert and Restore]]: the different ways to undo, and which one you want. Starts with a decision chart, because this is where most Git panic happens.
+12. [[git/11-undoing-things-2|Undoing Things 2: The Reflog, Stashing and Recovery]]: getting back commits, branches and stashes that look lost, in a drill where you break things on purpose.
 12. [[git/12-tags-and-versioning-1|Tags and Versioning 1: Annotated Tags and git describe]]: marking a commit as a release, like "version 1.2.0".
 13. [[git/12-tags-and-versioning-2|Tags and Versioning 2: Semantic Versions and Changelogs]]: what the three numbers mean, and writing a changelog between two releases.
 
 ### Working with a team
 
-13. [[git/13-conventions-and-hygiene|Conventions and Hygiene]]: writing commit messages people can read, and keeping a project tidy.
+13. [[git/13-conventions-and-hygiene-1|Conventions and Hygiene 1: Commit Messages]]: writing commit messages people and tools can read.
+14. [[git/13-conventions-and-hygiene-2|Conventions and Hygiene 2: Keeping a Repository Clean and Safe]]: tidy commits and branches, safe force pushes, and keeping secrets out.
 14. [[git/14-branching-strategies|Branching Strategies]]: the common ways teams organise their branches, and naming them.
 15. [[git/15-github-and-ci-1|GitHub and CI 1: Branch Rules, Reviews and a First Check]]: putting the project on GitHub, the rules you can put on the main branch, code owners, pull requests, and a check that runs on every change.
 16. [[git/16-github-and-ci-2|GitHub and CI 2: Git in the Pipeline, and Protecting Main]]: what Git looks like inside an automatic check, and making the main branch refuse a change that fails it.
@@ -83,7 +86,7 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 1. **A commit is a snapshot of every file, not a list of changes.** Git works out the changes when you ask for them. → [[git/02-your-first-commits|02]], [[git/05-how-git-works|05]]
 2. **A branch is just a label pointing at a commit.** Making one is instant and costs nothing, so make them freely. → [[git/04-branching|04]]
-3. **Most "lost" work isn't lost.** Git keeps a log of where you've been for about 30 days, so you can usually get commits back. → [[git/11-undoing-things|11]]
+3. **Most "lost" work isn't lost.** Git keeps a log of where you've been for about 30 days, so you can usually get commits back. → [[git/11-undoing-things-2|11]]
 4. **Never rewrite history others have downloaded.** Rebase your own unshared work freely; merge shared work. → [[git/08-merge-vs-rebase|08]]
 5. **Fix a merge clash by reading both sides,** not by picking one and hoping. → [[git/06-merging|06]]
 
