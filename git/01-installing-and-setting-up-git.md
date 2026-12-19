@@ -53,6 +53,12 @@ Every lesson after this one does something real to this repository. By lesson 18
 2. **Configuration**: The settings Git reads before it runs, stored in files such as `~/.gitconfig` and each repository's `.git/config`.
 3. **System, global and local configuration**: The three levels, closest wins. System is for every user on the machine, global is yours for every repository, and local is this repository only.
 4. **Alias**: A shortcut name you give a longer command, such as `lg` for the log line every later lesson uses. Git expands it before running anything.
+
+## Terms used in setting up Git: files and copies
+<!-- bite: 2ff43745-41d6-44a5-9be0-f55e50729c6e -->
+
+These last three terms are about the files Git reads and the copies of a repository you can make.
+
 5. **.gitignore**: A file listing filename patterns Git should not track. It hides files such as editor backups and operating-system clutter.
 6. **Bare repository**: A repository holding only the contents of a `.git` folder, with no working files beside it. Servers and shared copies are usually bare.
 7. **Clone**: A copy made from another repository, with its history brought over and a remote pointing back at the original.
@@ -89,6 +95,8 @@ Read the stack from the widest level down to this repository:
 ## Essential configuration
 <!-- bite: c38bde8e-865a-46b3-a74d-d45c484dc056 -->
 
+These are the settings you set once, on your first day: who you are, the first branch's name and your editor.
+
 ```bash
 # Identity — required for commits
 git config --global user.name "Kingsley Ihemelandu"
@@ -100,6 +108,14 @@ git config --global init.defaultBranch main
 # Default editor
 git config --global core.editor nvim
 
+```
+
+## Essential configuration: pull, tools and line endings
+<!-- bite: 7178ad87-55f7-480a-8a05-2cf25b3d2bf8 -->
+
+The rest of the essential settings decide what happens on a pull, which tools open for diffs and merges, and how line endings and passwords are handled.
+
+```bash
 # Default merge strategy
 git config --global pull.rebase false    # merge on pull (explicit)
 git config --global pull.rebase true     # rebase on pull
@@ -151,6 +167,8 @@ git config --global core.editor
 ## The ~/.gitconfig file
 <!-- bite: c6bb5e66-48da-41c1-8ab5-ebd1edf83a4f -->
 
+Every `git config --global` command writes a line into one file, `~/.gitconfig`, in your home folder. Here is a full one, in three parts, starting with who you are and the basics.
+
 ```ini
 [user]
 	name = Kingsley Ihemelandu
@@ -171,6 +189,14 @@ git config --global core.editor
 [push]
 	default = current           # Push to same-name branch on remote
 	autoSetupRemote = true      # Auto set upstream on first push
+```
+
+## The ~/.gitconfig file: signing, rebase, merge and diff
+<!-- bite: 91ee511b-9826-4490-8abc-7b8c965a443b -->
+
+The file carries on with the settings for signing, rebasing, merging and diffs.
+
+```ini
 
 [commit]
 	gpgsign = true              # Sign all commits
@@ -189,6 +215,14 @@ git config --global core.editor
 [diff]
 	algorithm = histogram       # Better diff algorithm than default myers
 	colorMoved = zebra          # Colour moved lines differently from added/removed
+```
+
+## The ~/.gitconfig file: aliases, colour and credentials
+<!-- bite: 2813527d-e88f-4035-b5cf-3e41dedd4e49 -->
+
+The file ends with the aliases, colour and how long Git remembers your password.
+
+```ini
 
 [alias]
 	st = status
@@ -241,6 +275,8 @@ Thumbs.db
 ## Repository setup and cloning
 <!-- bite: b7c21859-03e7-46bf-8670-2fb0b9822779 -->
 
+A repository starts one of two ways: you make a new one with `git init`, or you copy one that exists with `git clone`.
+
 ```bash
 # Initialise
 git init                           # Initialise in current directory
@@ -255,8 +291,14 @@ git clone --branch feature url     # Clone specific branch
 git clone --single-branch url      # Only clone current branch (not all branches)
 git clone --recurse-submodules url # Clone with all submodules
 git clone --mirror url             # Mirror clone — for backups (bare + all refs)
+```
 
-# Adding remotes
+## Adding remotes
+<!-- bite: 5150ed0a-e09b-47f0-bea5-91617814dbc2 -->
+
+Once a repository exists, these commands connect it to copies elsewhere, such as the one on GitHub.
+
+```bash
 git remote add origin url          # Add remote named origin
 git remote add upstream url        # Add upstream (for forks)
 git remote -v                      # List remotes with URLs

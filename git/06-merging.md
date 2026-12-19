@@ -99,6 +99,8 @@ The same merge command, two different shapes of history:
 ## Resolving merge conflicts
 <!-- bite: 66c194e7-28d6-4e0a-b5fe-c14e6b0b5c2b -->
 
+A conflict happens when both branches changed the same lines. Git stops the merge and writes both versions into the file, between markers.
+
 ```bash
 git merge feature               # Conflict!
 git status                      # Shows conflicting files
@@ -119,7 +121,14 @@ git status                      # Shows conflicting files
     incoming branch content
 >>>>>>> feature
 # Seeing the base is extremely helpful for understanding what changed
+```
 
+## Resolving merge conflicts: finishing the merge
+<!-- bite: 1f9a48fc-5f10-4da3-92d4-e7723fae26b9 -->
+
+Once you can read the markers, you pick what stays, mark the file resolved and finish, or call the whole merge off.
+
+```bash
 # Resolution options:
 git checkout --ours file.txt    # Take our version entirely
 git checkout --theirs file.txt  # Take their version entirely
