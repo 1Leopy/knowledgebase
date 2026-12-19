@@ -2,9 +2,6 @@
 id: 16a4237f-983f-409d-9c3b-408572484c77
 ---
 
----
----
-
 # Genetic Algorithms by Hand: Decoding, Fitness and One Generation
 
 Can you run a genetic algorithm with only a pencil? Yes, and exams ask you to: decoding, scoring, selecting, crossing and mutating.

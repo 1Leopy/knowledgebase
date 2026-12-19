@@ -2,9 +2,6 @@
 id: 4adf5091-aa22-4bdf-b331-7acc9b5ea30b
 ---
 
----
----
-
 # Backpropagation by Hand: One Training Step on a Small Network
 
 How does a network know which weight to blame for an error? Backpropagation passes the error backwards, layer by layer.
