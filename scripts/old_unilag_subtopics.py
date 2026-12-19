@@ -1099,3 +1099,9 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+PAPERS.update({
+  "SSG 418": [("SSG 418, 2023/24 paper", SIB + "SSG 418, 2023/24 paper"), ("SSG 418, 2021/22 paper", SIB + "SSG 418, 2021/22 paper"),
+              ("SSG 418 practice questions", SIB + "SSG 418 practice questions")],
+})
