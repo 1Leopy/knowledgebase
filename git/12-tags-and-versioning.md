@@ -65,7 +65,7 @@ git tag v1.0.0 a1b2c3d                 # Tag a specific commit
 git tag -a v1.0.0 -m "Release 1.0.0"  # Annotated tag
 git tag -a v1.0.0 a1b2c3d -m "Release 1.0.0"  # Specific commit
 
-# Signed (requires GPG setup — see lesson 18, Hooks and Signing)
+# Signed (requires GPG setup — see lesson 19, Hooks and Signing)
 git tag -s v1.0.0 -m "Release 1.0.0"
 
 # Listing tags
@@ -437,9 +437,9 @@ A tag is a permanent name for one commit; an annotated tag also records who made
 <!-- bite: ad5a9d1d-44e3-47fb-ae90-63679bcf7bfd -->
 
 - [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — the commit types that drive an automated version bump
-- [[git/15-github-and-ci|Git in CI]] — tagging and releasing from a pipeline
-- [[git/16-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
-- [[git/18-hooks-and-signing|Hooks and Signing]] — signed tags
+- [[git/16-github-and-ci-2|GitHub and CI 2]] — tagging and releasing from a pipeline
+- [[git/17-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
+- [[git/19-hooks-and-signing|Hooks and Signing]] — signed tags
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -447,4 +447,4 @@ A tag is a permanent name for one commit; an annotated tag also records who made
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Lightweight vs annotated tags, and the semantic versioning contract they encode — including automating versions and changelogs from conventional commits. **Position:** Lesson 12 of 18, step 11 of the practice repository.
+**Level:** Intermediate. **Covers:** Lightweight vs annotated tags, and the semantic versioning contract they encode — including automating versions and changelogs from conventional commits. **Position:** Lesson 12 of 19, step 11 of the practice repository.

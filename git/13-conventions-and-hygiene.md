@@ -463,7 +463,7 @@ A good message says what kind of change it is, what it does in under 50 characte
 <!-- bite: d49720dc-4ced-4091-a376-7de309993881 -->
 
 - [[git/12-tags-and-versioning|Tags and Versioning]] — what conventional commits let you automate
-- [[git/18-hooks-and-signing|Hooks and Signing]] — enforcing these conventions mechanically
+- [[git/19-hooks-and-signing|Hooks and Signing]] — enforcing these conventions mechanically
 - [[git/10-investigating-history|Investigating History]] — the payoff for hygiene, a year later
 - [[git/index|Git course map]]
 
@@ -472,4 +472,4 @@ A good message says what kind of change it is, what it does in under 50 characte
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** Conventional Commits, what makes a commit message worth reading, and the commit/branch/repo hygiene that keeps a history usable a year later. **Position:** Lesson 13 of 18, step 12 of the practice repository.
+**Level:** Beginner → Intermediate. **Covers:** Conventional Commits, what makes a commit message worth reading, and the commit/branch/repo hygiene that keeps a history usable a year later. **Position:** Lesson 13 of 19, step 12 of the practice repository.

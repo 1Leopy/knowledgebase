@@ -9,7 +9,7 @@ id: f77e854d-2fd4-4cf4-a623-18bd2d21e786
 ## Before you start
 <!-- bite: 435d1a8f-569b-413d-8f5e-6b0c059c5ae2 -->
 
-You need [[git/17-power-tools|Power Tools]] done: you're on `feat/sunday-menu` with the Sunday menu committed. You need an SSH key (`ls ~/.ssh/id_ed25519.pub`; if it's missing, `ssh-keygen -t ed25519`).
+You need [[git/18-power-tools|Power Tools]] done: you're on `feat/sunday-menu` with the Sunday menu committed. You need an SSH key (`ls ~/.ssh/id_ed25519.pub`; if it's missing, `ssh-keygen -t ed25519`).
 
 After this lesson you will be able to:
 
@@ -473,7 +473,7 @@ Hooks run your checks at the moment you commit, so mistakes never reach a push; 
 - [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — the rules a pre-commit hook enforces
 - [[cybersecurity/05-cryptography/05-digital-signatures-and-pki|Digital Signatures and PKI]] — what a GPG signature actually proves
 - [[devops/01-linux/12-bash-scripting|Bash Scripting]] — hooks are just executable scripts
-- [[git/15-github-and-ci|Git in CI]] — server-side enforcement when hooks are not enough
+- [[git/16-github-and-ci-2|GitHub and CI 2]] — server-side enforcement when hooks are not enough
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -481,4 +481,4 @@ Hooks run your checks at the moment you commit, so mistakes never reach a push; 
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Advanced. **Covers:** Automating checks at commit and push time (client-side, server-side, and via Husky), and proving commits are yours with GPG or SSH signatures. **Position:** Lesson 18 of 18, the last step of the practice repository. Needs GitHub, `gh` and an SSH key.
+**Level:** Advanced. **Covers:** Automating checks at commit and push time (client-side, server-side, and via Husky), and proving commits are yours with GPG or SSH signatures. **Position:** Lesson 19 of 19, the last step of the practice repository. Needs GitHub, `gh` and an SSH key.

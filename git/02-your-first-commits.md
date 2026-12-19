@@ -213,4 +213,4 @@ A commit is a snapshot of the whole project. `git add` chooses what goes in, `gi
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** `git add`, `git commit`, `git status`, `git log`, `git show` and a project `.gitignore`. **Position:** Lesson 2 of 18, step 2 of the practice repository (`mama-put-menu`).
+**Level:** Beginner. **Covers:** `git add`, `git commit`, `git status`, `git log`, `git show` and a project `.gitignore`. **Position:** Lesson 2 of 19, step 2 of the practice repository (`mama-put-menu`).

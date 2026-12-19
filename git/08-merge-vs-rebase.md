@@ -348,4 +348,4 @@ Merge keeps what really happened, forks and all; rebase rewrites it into a strai
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The honest answer to the most-argued question in Git: the tradeoff, the cases for each, the rules a team can actually hold to, and a decision flowchart. **Position:** Lesson 8 of 18, step 7 of the practice repository (experiments in throwaway clones).
+**Level:** Intermediate. **Covers:** The honest answer to the most-argued question in Git: the tradeoff, the cases for each, the rules a team can actually hold to, and a decision flowchart. **Position:** Lesson 8 of 19, step 7 of the practice repository (experiments in throwaway clones).

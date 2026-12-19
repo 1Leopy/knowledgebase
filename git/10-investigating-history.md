@@ -408,4 +408,4 @@ History answers questions: `log` with `-S` or a path finds when, `blame` finds w
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, `diff`, `blame`, `shortlog`, and `bisect` for finding the commit that broke something by binary search. **Position:** Lesson 10 of 18, step 9 of the practice repository. Scenario script: `git/data/make-bisect.sh`.
+**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, `diff`, `blame`, `shortlog`, and `bisect` for finding the commit that broke something by binary search. **Position:** Lesson 10 of 19, step 9 of the practice repository. Scenario script: `git/data/make-bisect.sh`.

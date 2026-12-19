@@ -2,7 +2,7 @@
 id: 7f8bb123-c851-4949-a99a-4f940264160d
 ---
 
-# GitHub as a Platform, and Git in CI
+# GitHub and CI 1: Branch Rules, Reviews and a First Check
 
 **GitHub is a website that hosts Git projects and adds team features such as pull requests, reviews and rules about who can change what.**
 
@@ -15,7 +15,7 @@ After this lesson you will be able to:
 
 - put a repository on GitHub next to an existing remote;
 - run `check-prices.sh` on every push and pull request;
-- protect `main` so a failing change can't reach it, and see that happen.
+- choose the rules GitHub can put on `main`: branch protection, code owners, a merge strategy and rulesets.
 
 ## What GitHub and CI are
 <!-- bite: f87813a0-e088-42b1-9c15-222f5dccf865 -->
@@ -236,218 +236,6 @@ How was this tested? What edge cases were considered?
 Closes #42
 ```
 
-## Git in CI/CD pipelines
-<!-- bite: 0b02af29-9c14-4d40-91f8-ef84509db5ed -->
-
-CI systems (GitHub Actions, GitLab CI, Jenkins) clone your repository, run jobs, and interact with Git. Understanding how they check out code and what git information is available prevents common pipeline bugs.
-
-## Checkout depth — shallow vs full
-<!-- bite: cfb96533-10f1-4531-952a-9c01149360f6 -->
-
-By default, `actions/checkout` does a shallow clone (depth=1) — only the latest commit. This is fast but breaks commands that need history:
-
-## Checkout depth — shallow vs full: the three options
-<!-- bite: 8d9eb6d0-6c75-47c2-b695-2bd03714a378 -->
-
-You choose the depth on the checkout step of the workflow file. There are three options:
-
-```yaml
-# Shallow clone (default) — fast, but git log only shows one commit
-- uses: actions/checkout@v4
-
-# Full clone — needed for changelog generation, git log, version tools
-- uses: actions/checkout@v4
-  with:
-    fetch-depth: 0   # 0 = full history
-
-# Specific depth — for git log last N commits
-- uses: actions/checkout@v4
-  with:
-    fetch-depth: 50
-
-# Why full history matters:
-# - semantic-release needs history to determine version bumps
-# - git log --oneline to generate changelogs
-# - git describe to get the last tag
-# - Checking if a file changed since last release
-```
-
-## Git information available in pipelines
-<!-- bite: f254c85a-8e3a-4a10-aef7-0f8ca49eb902 -->
-
-```yaml
-# Common git values available via github context
-${{ github.sha }}          # current commit SHA (full)
-${{ github.ref }}          # refs/heads/main or refs/tags/v1.0.0
-${{ github.ref_name }}     # main or v1.0.0
-${{ github.event.before }} # previous commit SHA (on push)
-
-# Deriving values from git in a step
-- name: Get git info
-  run: |
-    # Short SHA (first 7 chars) — common for image tagging
-    SHORT_SHA=$(git rev-parse --short HEAD)
-    echo "short_sha=$SHORT_SHA" >> $GITHUB_OUTPUT
-
-    # Last tag reachable from HEAD
-    LAST_TAG=$(git describe --tags --abbrev=0 2>/dev/null || echo "v0.0.0")
-    echo "last_tag=$LAST_TAG" >> $GITHUB_OUTPUT
-
-    # Commits since last tag (for build numbers)
-    COMMITS_SINCE=$(git rev-list $LAST_TAG..HEAD --count)
-    echo "commits_since_tag=$COMMITS_SINCE" >> $GITHUB_OUTPUT
-
-    # Branch name
-    BRANCH=$(git rev-parse --abbrev-ref HEAD)
-    echo "branch=$BRANCH" >> $GITHUB_OUTPUT
-```
-
-## Tagging from CI
-<!-- bite: aeaee8bf-f416-4a8b-b8c1-3d36b4928c39 -->
-
-```yaml
-# Create and push a tag from a CI pipeline
-- name: Create release tag
-  run: |
-    git config user.name "github-actions[bot]"
-    git config user.email "github-actions[bot]@users.noreply.github.com"
-    git tag -a "v${{ steps.version.outputs.value }}" \
-      -m "Release v${{ steps.version.outputs.value }}"
-    git push origin "v${{ steps.version.outputs.value }}"
-
-# Using a ready-made third-party action
-- uses: rickstaa/action-create-tag@v1
-  with:
-    tag: v${{ steps.version.outputs.value }}
-    message: Release v${{ steps.version.outputs.value }}
-```
-
-## Committing back to the repository from CI
-<!-- bite: 2761b3c2-3c0a-489c-8660-d0f94493452e -->
-
-```yaml
-# Bump version in package.json and commit back
-- name: Bump version
-  run: |
-    git config user.name "github-actions[bot]"
-    git config user.email "github-actions[bot]@users.noreply.github.com"
-    npm version patch --no-git-tag-version
-    git add package.json package-lock.json
-    git commit -m "chore(release): bump version [skip ci]"
-    git push
-
-# IMPORTANT: [skip ci] prevents an infinite loop where the commit triggers CI again
-# GitHub also respects [ci skip], [no ci], [skip actions]
-```
-
-## Detecting what changed
-<!-- bite: 4ff914eb-4e41-4d03-86bd-a5f371f78528 -->
-
-A pipeline can check which files a change touched, and skip the expensive steps when their files didn't change. The easiest way is a ready-made filter action.
-
-```yaml
-# Check if specific files changed — decide whether to run expensive steps
-- name: Detect changes
-  id: changes
-  uses: dorny/paths-filter@v3
-  with:
-    filters: |
-      backend:
-        - 'src/**'
-        - 'package*.json'
-        - 'Dockerfile'
-      docs:
-        - 'docs/**'
-        - '*.md'
-      infra:
-        - 'terraform/**'
-        - '.github/workflows/**'
-```
-
-## Detecting what changed: using the result
-<!-- bite: fca7403e-5f5b-41c4-852b-46781cbb1cfe -->
-
-Later steps then run only when their filter matched.
-
-```yaml
-- name: Run backend tests
-  if: steps.changes.outputs.backend == 'true'
-  run: npm test
-
-- name: Deploy docs
-  if: steps.changes.outputs.docs == 'true'
-  run: ./deploy-docs.sh
-```
-
-## Detecting what changed: with git diff
-<!-- bite: f51cdf2d-a7f4-463b-813d-8783914bedbe -->
-
-You can also detect a change yourself, with `git diff --name-only`.
-
-```yaml
-# Manual change detection with git diff
-- name: Check if Dockerfile changed
-  id: dockerfile
-  run: |
-    if git diff --name-only HEAD~1 HEAD | grep -q "Dockerfile"; then
-      echo "changed=true" >> $GITHUB_OUTPUT
-    else
-      echo "changed=false" >> $GITHUB_OUTPUT
-    fi
-
-- name: Rebuild image (only if Dockerfile changed)
-  if: steps.dockerfile.outputs.changed == 'true'
-  run: docker build .
-```
-
-## PR validation — enforcing conventions in CI
-<!-- bite: aff14a26-3cf8-482d-86bf-1ade56857a26 -->
-
-```yaml
-# Validate PR title follows Conventional Commits
-- name: Validate PR title
-  if: github.event_name == 'pull_request'
-  run: |
-    TITLE="${{ github.event.pull_request.title }}"
-    PATTERN="^(feat|fix|docs|style|refactor|test|chore|perf|ci|build|revert)(\(.+\))?: .{1,72}"
-    if ! echo "$TITLE" | grep -qE "$PATTERN"; then
-      echo "❌ PR title does not follow Conventional Commits format"
-      echo "Expected: type(scope): description"
-      echo "Examples:"
-      echo "  feat(auth): add JWT refresh tokens"
-      echo "  fix(payments): handle timeout on Paystack webhook"
-      exit 1
-    fi
-    echo "✅ PR title is valid"
-
-# Check commits on the PR branch
-- name: Lint commit messages
-  uses: wagoid/commitlint-github-action@v6
-  with:
-    configFile: commitlint.config.js
-```
-
-## Git LFS in CI
-<!-- bite: b7353e5b-4eff-40ed-9516-63562186b69d -->
-
-Large file storage (LFS) stores large binary files outside the git history:
-
-```bash
-# Install LFS locally
-git lfs install
-git lfs track "*.psd"
-git lfs track "*.zip"
-git add .gitattributes
-git commit -m "chore: configure LFS for design assets"
-```
-
-```yaml
-# In GitHub Actions — checkout skips LFS files unless you ask for them
-- uses: actions/checkout@v4
-  with:
-    lfs: true   # explicitly enable LFS (default is false for speed)
-```
-
 ## Step 1: put it on GitHub
 <!-- bite: c2d74415-efb2-4dbe-ac67-f5b904ee3d6a -->
 
@@ -462,7 +250,7 @@ git push origin --tags
 git remote -v
 ```
 
-The folder remote keeps working as `local`; GitHub is now `origin`, which is where `gh` (next lesson) looks.
+The folder remote keeps working as `local`; GitHub is now `origin`, which is where `gh` (lesson 17) looks.
 
 **Done when:** your repository's page shows the files, and the tags list shows `v0.1.0` and `v0.2.0`.
 
@@ -503,47 +291,15 @@ git push && git branch -d ci/check-prices
 
 **Done when:** the **Actions** tab shows a green "check prices" run.
 
-## Step 3: protect main
-<!-- bite: 7be0b617-6097-4612-a72f-d32581d823c4 -->
+## Seeing the two remotes and the check
+<!-- bite: 24477d62-b4d2-4f3d-ae66-1a75dfd5d7f0 -->
 
-On GitHub: **Settings → Rules → Rulesets → New branch ruleset**. Name it `main`, set Enforcement to **Active**, add the target **Include default branch**, and tick:
+Steps 1 and 2 leave the menu with two remotes, and a check that runs on every push:
 
-- **Require a pull request before merging** (required approvals: 0, since you can't approve your own);
-- **Require status checks to pass**, and add `check`;
-- **Block force pushes**.
-
-Leave the bypass list empty, so it applies to you too. Then test it:
-
-```bash
-git commit --allow-empty -m "chore: test the rule"
-git push                      # rejected: GH013: Repository rule violations
-git reset --hard origin/main
-```
-
-**Done when:** the direct push is rejected.
-
-## Step 4: watch it catch a bad price
-<!-- bite: 0e44ca79-5e7b-4a21-9522-baf372072c0c -->
-
-```bash
-git switch -c fix/plantain-price
-```
-
-Change plantain to `6OO` (letter O) on purpose, commit `fix: plantain is 600`, and `git push -u origin fix/plantain-price`. On GitHub, open a pull request. The check should go red, and the merge button should be blocked.
-
-Now fix it: change `6OO` to `600`, commit `fix: use digits in plantain price`, push. The check goes green. Merge with **Squash and merge**, and delete the branch.
-
-**Done when:** you've seen red, then green, and `main` has one squashed commit. Locally: `git switch main && git pull && git branch -D fix/plantain-price` (`-D`, because the squash means Git can't see it as merged).
-
-## Seeing the gate on main
-<!-- bite: ce2cdac1-1517-4ac9-ac67-33592cb54d4b -->
-
-The red and green runs from Step 4, as one gate:
-
-![A left-to-right chain where a ci/check-prices branch push opens a pull request, CI runs check-prices.sh with a bad 6OO price going red and good prices going green, a ruleset on main requires the check and blocks force pushes, and a passing change squash-merges with its branch deleted.](images/git-github-ci-gate.svg)
+![Your clone of mama-put-menu with two remotes, local pointing at the remote/mama-put-menu.git folder from lesson 09 and origin pointing at GitHub, where every push and pull request runs check-prices.yml and shows a green run in the Actions tab, while nothing yet stops a push straight to main.](images/git-github-remotes.svg)
 
 ## Your repo so far
-<!-- bite: 5790dbe3-558e-41ab-9225-adaa5bba22a4 -->
+<!-- bite: 28399a32-35a4-4606-a38c-3f4af9b30333 -->
 
 ```text
 mama-put-menu/
@@ -553,11 +309,11 @@ mama-put-menu/
 ├── check-prices.sh
 ├── CONTRIBUTING.md
 ├── menu.md
-├── prices.csv             plantain 600
+├── prices.csv
 └── README.md
 ```
 
-Remotes: `origin` = GitHub (with a ruleset on `main`), `local` = the folder from lesson 09.
+Remotes: `origin` = GitHub, `local` = the folder from lesson 09. Nothing protects `main` on GitHub yet.
 
 ---
 
@@ -566,30 +322,7 @@ Remotes: `origin` = GitHub (with a ruleset on `main`), `local` = the folder from
 
 Try each one before you open the answer.
 
-1. <!-- q: mcq id="61c8d8a8" -->
-   Your release job uses `actions/checkout@v4` with no options, and `git describe --tags` fails to find any tag. Why?
-
-   - [ ] Tags can't be read inside CI
-   - [x] The default checkout is a shallow clone of one commit, so the history and tags aren't there
-   - [ ] `git describe` only works on Windows runners
-   - [ ] The job needs admin rights
-
-   <details><summary>Answer</summary>
-
-   The default is `fetch-depth: 1`. Set `fetch-depth: 0` to get the full history, which version and changelog tools need.
-
-   </details>
-
-2. <!-- q: exact id="4540282f" answer="[skip ci]" accept="[ci skip]|[no ci]|[skip actions]" -->
-   A CI job bumps the version and pushes a commit back to the repository. What do you put in that commit's message so it doesn't start CI again and loop forever?
-
-   <details><summary>Answer</summary>
-
-   `[skip ci]`. GitHub also accepts `[ci skip]`, `[no ci]` and `[skip actions]`.
-
-   </details>
-
-3. <!-- q: mcq id="3488574c" -->
+1. <!-- q: mcq id="3488574c" -->
    The `.github/CODEOWNERS` file contains `/src/payments/  @org/payments-team`. What happens when a pull request changes `src/payments/refund.ts`?
 
    - [ ] The pull request is blocked forever
@@ -603,7 +336,7 @@ Try each one before you open the answer.
 
    </details>
 
-4. <!-- q: mcq id="3fcd521f" -->
+2. <!-- q: mcq id="3fcd521f" -->
    Which branch protection setting forces every change to `main` to arrive by squash or rebase, with no merge commits?
 
    - [ ] Require signed commits
@@ -617,7 +350,7 @@ Try each one before you open the answer.
 
    </details>
 
-5. <!-- q: open id="d3babc29" -->
+3. <!-- q: open id="d3babc29" -->
    Why turn on "Dismiss stale pull request approvals when new commits are pushed"?
 
    <details><summary>Answer</summary>
@@ -626,7 +359,7 @@ Try each one before you open the answer.
 
    </details>
 
-6. <!-- q: exact id="d9675b45" answer="400" -->
+4. <!-- q: exact id="d9675b45" answer="400" -->
    According to the lesson, a good pull request should ideally be smaller than how many lines of diff?
 
    <details><summary>Answer</summary>
@@ -636,20 +369,18 @@ Try each one before you open the answer.
    </details>
 
 ## Before moving on
-<!-- bite: e43009ed-23ab-4fd8-bc6d-e15f0129a44c -->
+<!-- bite: 58d99334-da82-47a2-a11a-c0577a25e5a3 -->
 
-GitHub adds rules on top of Git: pull requests, required checks and protected branches. The check is your own script; GitHub only decides that `main` won't take a change until it passes.
+GitHub adds rules on top of Git: branch protection, code owners, a merge strategy and rulesets, plus pull requests to review a change before it lands. The menu is on GitHub now, and the price check runs on every push and pull request.
 
-**Next:** [[git/16-the-github-cli|The GitHub CLI (gh)]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
+**Next:** [[git/16-github-and-ci-2|GitHub and CI 2]]. The check runs, but it is only advice: a red change can still land on `main`. Next you see what Git looks like inside the pipeline, then make `main` refuse anything the check hasn't passed.
 
 ## Related
 <!-- bite: 27687957-74ac-4fcb-9563-b13e3362cdaf -->
 
-- [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — GitHub Actions dissected via this vault's own deploy pipeline
-- [[git/16-the-github-cli|The GitHub CLI]] — every rule on this page, driven from the terminal
-- [[devops/05-ci-cd/index|DevOps → CI/CD]] — GitHub Actions itself, in depth, across 10 notes
+- [[git/16-github-and-ci-2|GitHub and CI 2]] — Git inside the pipeline, and the ruleset that makes the check count
 - [[git/14-branching-strategies|Branching Strategies]] — what the protection rules are protecting
-- [[git/12-tags-and-versioning|Tags and Versioning]] — releases cut from CI
+- [[git/17-the-github-cli|The GitHub CLI]] — every rule on this page, driven from the terminal
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -657,4 +388,4 @@ GitHub adds rules on top of Git: pull requests, required checks and protected br
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The layer above Git itself: branch protection, CODEOWNERS, rulesets, pull request practice — and how a CI system interacts with your repository once those rules exist. **Position:** Lesson 15 of 18, step 14 of the practice repository. Needs a GitHub account.
+**Level:** Intermediate. **Covers:** The layer above Git itself: branch protection, CODEOWNERS, merge strategy, rulesets and pull request practice. Part 1 of 2 on GitHub and CI. **Position:** Lesson 15 of 19, step 14 of the practice repository. Needs a GitHub account.

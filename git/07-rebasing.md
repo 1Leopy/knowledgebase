@@ -392,4 +392,4 @@ Rebase replays your commits on top of another commit, so each one gets a new has
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate → Advanced. **Covers:** What replaying commits actually does to their SHAs, interactive rebase as a history-editing tool, `fixup!` commits, and `--onto`. **Position:** Lesson 7 of 18, step 6 of the practice repository. Scenario script: `git/data/make-messy-branch.sh`.
+**Level:** Intermediate → Advanced. **Covers:** What replaying commits actually does to their SHAs, interactive rebase as a history-editing tool, `fixup!` commits, and `--onto`. **Position:** Lesson 7 of 19, step 6 of the practice repository. Scenario script: `git/data/make-messy-branch.sh`.

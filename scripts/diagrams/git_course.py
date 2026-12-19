@@ -17,7 +17,8 @@ modes' index/worktree states, reflog recovery, and a stale
 git describe (11), a Conventional Commits message parsed back apart (12), a
 --no-ff merge on the GitHub Flow shape (13), a bare remote whose pre-receive
 hook refuses a direct push to main while a checked branch passes (14, the
-local analogue of the GitHub ruleset gate; GitHub itself is not run and no
+local analogue of the GitHub ruleset gate; before it, the folder remote renamed
+to local beside a second bare remote standing in for GitHub as origin; GitHub itself is not run and no
 GitHub repository is created), the local git half of a gh loop (15, likewise
 modelled: the git/gh division is asserted as a table and the git steps are run
 for real; no GitHub account is touched), two worktrees on one repository,
@@ -697,6 +698,56 @@ def draw_strategies(_):
       gm -> pick; gf -> pick;''', rankdir='TB')
 
 
+# ---------------------------------------------------------------- GitHub and CI 1: two remotes (local analogue)
+def github_remotes():
+    folder = os.path.join(SCRATCH, 'folder-remote.git')
+    hub = os.path.join(SCRATCH, 'github-stand-in.git')
+    for bare in (folder, hub):
+        subprocess.run(['git', 'init', '-q', '--bare', '-b', 'main', bare], cwd=SCRATCH,
+                       env=env_for(), capture_output=True, text=True, check=True)
+    repo = fresh('two-remotes')
+    commit(repo, {'prices.csv': 'item,price\nplantain,500\n'}, 'seed')
+    git(repo, 'remote', 'add', 'origin', folder)
+    git(repo, 'push', '-q', '-u', 'origin', 'main')
+    git(repo, 'tag', 'v0.1.0')
+    commit(repo, {'prices.csv': 'item,price\nplantain,500\nsuya,1000\n'}, 'feat: price suya')
+    git(repo, 'tag', 'v0.2.0')
+    # Step 1 of the lesson: keep the folder as `local`, make GitHub `origin`
+    git(repo, 'remote', 'rename', 'origin', 'local')
+    git(repo, 'remote', 'add', 'origin', hub)
+    git(repo, 'push', '-q', '-u', 'origin', 'main')
+    git(repo, 'push', '-q', 'origin', '--tags')
+    remotes = out(repo, 'remote', '-v')
+    assert f'local\t{folder} (push)' in remotes and f'origin\t{hub} (push)' in remotes, remotes
+    assert out(repo, 'rev-parse', '--abbrev-ref', 'main@{upstream}') == 'origin/main'
+    hub_tags = run(['git', 'tag'], cwd=hub).stdout.split()
+    assert hub_tags == ['v0.1.0', 'v0.2.0'], hub_tags
+    # Step 2: the workflow file sits where GitHub looks for it
+    wf = os.path.join(repo, '.github', 'workflows', 'check-prices.yml')
+    os.makedirs(os.path.dirname(wf))
+    with open(wf, 'w') as f:
+        f.write('on:\n  push:\n    branches: [main]\n  pull_request:\n')
+    git(repo, 'add', '.github')
+    git(repo, 'commit', '-q', '-m', 'ci: check prices on every change')
+    assert '.github/workflows/check-prices.yml' in out(repo, 'ls-files')
+    return True
+
+
+def draw_github_remotes(_):
+    graph('github-remotes', 'Your clone keeps the folder remote as local and pushes to GitHub '
+                            'as origin, where every push and pull request runs the price check, '
+                            'but nothing stops a push straight to main yet',
+          f'''
+      clone [label="mama-put-menu\\nyour laptop"];
+      local [label="local\\nremote/mama-put-menu.git\\nthe folder from lesson 09", fillcolor="{FILL['mid']}"];
+      origin [label="origin = GitHub\\nmain, v0.1.0, v0.2.0"];
+      ci [label="Actions runs check-prices.yml\\non every push and pull request: green", fillcolor="{FILL['ok']}"];
+      open [label="main not protected yet\\na push straight to main still lands", fillcolor="{FILL['warn']}"];
+      clone -> local [label="renamed, kept"];
+      clone -> origin [label="push -u origin main"];
+      origin -> ci; origin -> open;''', rankdir='LR')
+
+
 # ---------------------------------------------------------------- 14 GitHub CI gate (local analogue)
 def github_gate():
     bare = os.path.join(SCRATCH, 'remote14.git')
@@ -937,12 +988,13 @@ if __name__ == '__main__':
     v = tags(); draw_tags(v)
     v = conventions(); draw_conventions(v)
     v = strategies(); draw_strategies(v)
+    v = github_remotes(); draw_github_remotes(v)
     v = github_gate(); draw_github_gate(v)
     v = gh_loop(); draw_gh_loop(v)
     state = power_worktrees(); power_worktrees_state = state; draw_worktrees(state)
     v = power_patch(); draw_cherrypick(v)
     v = hooks_signing(); draw_hooks(v)
-    print(f'git_course: 20 pictures in {OUT} from real scratch repos in {SCRATCH}; '
+    print(f'git_course: 21 pictures in {OUT} from real scratch repos in {SCRATCH}; '
           f'all scenario assertions passed (objects 3 on disk, config local wins, '
           f'three-tree diffs split, fork base shared, detached HEAD holds a hash, '
           f'ff 0 merges vs three-way 2 parents, zdiff3 three versions shown, '
@@ -950,7 +1002,7 @@ if __name__ == '__main__':
           f'fetch first then equal HEADs, bisect first bad found in the 30, '
           f'reset modes + reflog + stale lease refused, tag types commit vs tag, '
           f'conventional subject parsed, no-ff merge 2 parents, gate hook refuses '
-          f'main and allows a checked branch, gh local git half runs, worktree '
+          f'main and allows a checked branch, local + origin remotes both listed, gh local git half runs, worktree '
           f'clean beside a dirty one, cherry-pick on release, format-patch to '
           f'git am keeps author, hooks block bad price and stuff and SSH '
           f'signature verifies Good)')

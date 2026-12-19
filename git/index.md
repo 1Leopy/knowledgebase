@@ -28,7 +28,7 @@ Some situations are slow to set up by hand, so four scripts in [[git/data/README
 
 ## Where to start
 
-The notes build on each other, so read them in order. Notes 01–11 are Git on your own computer; 12–15 are Git with a team; 16–17 are tools you'll only need now and then.
+The notes build on each other, so read them in order. Notes 01–11 are Git on your own computer; 12–17 are Git with a team; 18–19 are tools you'll only need now and then.
 
 **One rule to know before anything else:** never rewrite history that someone else may already have downloaded. Almost every other mistake in Git can be undone, but that one breaks other people's copies and you can't fix it for them.
 
@@ -58,13 +58,14 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 13. [[git/13-conventions-and-hygiene|Conventions and Hygiene]]: writing commit messages people can read, and keeping a project tidy.
 14. [[git/14-branching-strategies|Branching Strategies]]: the common ways teams organise their branches, and naming them.
-15. [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]]: pull requests, protecting the main branch, code owners, and automatic checks that run on every change.
-16. [[git/16-the-github-cli|The GitHub CLI (`gh`)]]: doing everything from note 14 from the terminal instead of the website.
+15. [[git/15-github-and-ci-1|GitHub and CI 1: Branch Rules, Reviews and a First Check]]: putting the project on GitHub, the rules you can put on the main branch, code owners, pull requests, and a check that runs on every change.
+16. [[git/16-github-and-ci-2|GitHub and CI 2: Git in the Pipeline, and Protecting Main]]: what Git looks like inside an automatic check, and making the main branch refuse a change that fails it.
+17. [[git/17-the-github-cli|The GitHub CLI (`gh`)]]: doing everything from notes 15–16 from the terminal instead of the website.
 
 ### Occasional tools
 
-17. [[git/17-power-tools|Power Tools]]: a project inside a project, several branches checked out at once, and copying single commits between branches.
-18. [[git/18-hooks-and-signing|Hooks and Signing]]: running checks automatically before each commit, and proving a commit really came from you.
+18. [[git/18-power-tools|Power Tools]]: a project inside a project, several branches checked out at once, and copying single commits between branches.
+19. [[git/19-hooks-and-signing|Hooks and Signing]]: running checks automatically before each commit, and proving a commit really came from you.
 
 ## For quick lookup
 
@@ -94,6 +95,6 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 ## About this course
 
-- **Size:** 17 lessons, plus a command reference and a troubleshooting guide. Split in August 2026 out of one very long reference file; made hands-on in December 2026, with the `mama-put-menu` practice repository running through every lesson and four scenario scripts in `git/data/`.
+- **Size:** 19 lessons, plus a command reference and a troubleshooting guide. Split in August 2026 out of one very long reference file; made hands-on in December 2026, with the `mama-put-menu` practice repository running through every lesson and four scenario scripts in `git/data/`.
 - **Not run yet:** the lesson steps and the scenario scripts were written but haven't been run; each lesson says so under "About this lesson".
 - **Not covered yet:** how Git compresses and maintains its storage; tools for very large repositories (sparse checkout, partial clone, rewriting a repository's history with `git filter-repo`); GitLab and Bitbucket, which are only mentioned in passing.

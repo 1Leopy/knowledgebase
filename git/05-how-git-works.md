@@ -325,4 +325,4 @@ A commit is a snapshot: it points to a tree, the tree lists the files and points
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, and what is actually inside `.git/`. Every later note is easier once this one lands. **Position:** Lesson 5 of 18; it only looks inside the practice repository (`mama-put-menu`) and changes nothing.
+**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, and what is actually inside `.git/`. Every later note is easier once this one lands. **Position:** Lesson 5 of 19; it only looks inside the practice repository (`mama-put-menu`) and changes nothing.

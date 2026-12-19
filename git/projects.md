@@ -14,7 +14,7 @@ Difficulty: 🟢 starter (hours–days) · 🟡 intermediate (a week or two) · 
 
 - 🟡 **Bisect a real bug** — introduce a subtle bug 30 commits back in a project, then find it with `git bisect run` and a test script. **Done when:** bisect finds it automatically. **Now lesson 10, Steps 3–5**, with `git/data/make-bisect.sh`. For the full version, do it again on one of your own projects.
 
-- 🟡 **Write hooks that earn their keep** — a pre-commit hook that formats and lints, and a commit-msg hook enforcing Conventional Commits. **Done when:** they run on your real projects and you haven't disabled them after a week. **Now lesson 18, Steps 1–2**, on `mama-put-menu`; then copy them to your real projects.
+- 🟡 **Write hooks that earn their keep** — a pre-commit hook that formats and lints, and a commit-msg hook enforcing Conventional Commits. **Done when:** they run on your real projects and you haven't disabled them after a week. **Now lesson 19, Steps 1–2**, on `mama-put-menu`; then copy them to your real projects.
 
 - 🟡 **Run a proper PR workflow on yourself** — branch protection, required checks, a real review pass on your own PR a day later. **Done when:** you've rejected your own PR for a good reason. **Now lessons 13–15**; the self-review is yours to add. See also [[concepts/01-best-practices/index|code review]].
 

@@ -367,4 +367,4 @@ A merge finds the commit both branches started from, compares each side with it,
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Fast-forward vs three-way merges, reading and resolving conflict markers, and the merge strategies beyond the default. **Position:** Lesson 6 of 18, step 5 of the practice repository. Scenario script: `git/data/make-conflict.sh`.
+**Level:** Intermediate. **Covers:** Fast-forward vs three-way merges, reading and resolving conflict markers, and the merge strategies beyond the default. **Position:** Lesson 6 of 19, step 5 of the practice repository. Scenario script: `git/data/make-conflict.sh`.

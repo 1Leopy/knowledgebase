@@ -353,4 +353,4 @@ A file can be in three places at once: your folder, the staging area and the las
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** The most important mental model in Git, and the staging, committing and `.gitignore` mechanics that sit on top of it. **Position:** Lesson 3 of 18, step 3 of the practice repository.
+**Level:** Beginner. **Covers:** The most important mental model in Git, and the staging, committing and `.gitignore` mechanics that sit on top of it. **Position:** Lesson 3 of 19, step 3 of the practice repository.

@@ -1,0 +1,51 @@
+<svg role="img" width="699pt" height="181pt"
+ viewBox="0.00 0.00 699.00 181.00" xmlns="http://www.w3.org/2000/svg">
+<title>Your clone keeps the folder remote as local and pushes to GitHub as origin, where every push and pull request runs the price check, but nothing stops a push straight to main yet.</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 163.16)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-163.16 681.48,-163.16 681.48,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M95.16,-103C95.16,-103 12,-103 12,-103 6,-103 0,-97 0,-91 0,-91 0,-79 0,-79 0,-73 6,-67 12,-67 12,-67 95.16,-67 95.16,-67 101.16,-67 107.16,-73 107.16,-79 107.16,-79 107.16,-91 107.16,-91 107.16,-97 101.16,-103 95.16,-103"/>
+<text xml:space="preserve" text-anchor="middle" x="53.58" y="-86.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">mama&#45;put&#45;menu</text>
+<text xml:space="preserve" text-anchor="middle" x="53.58" y="-73.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">your laptop</text>
+</g>
+<g id="node2" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.3" d="M389.32,-145.16C389.32,-145.16 250.66,-145.16 250.66,-145.16 244.66,-145.16 238.66,-139.16 238.66,-133.16 238.66,-133.16 238.66,-108.84 238.66,-108.84 238.66,-102.84 244.66,-96.84 250.66,-96.84 250.66,-96.84 389.32,-96.84 389.32,-96.84 395.32,-96.84 401.32,-102.84 401.32,-108.84 401.32,-108.84 401.32,-133.16 401.32,-133.16 401.32,-139.16 395.32,-145.16 389.32,-145.16"/>
+<text xml:space="preserve" text-anchor="middle" x="319.99" y="-128.72" font-family="Helvetica,Arial,sans-serif" font-size="12.00">local</text>
+<text xml:space="preserve" text-anchor="middle" x="319.99" y="-115.97" font-family="Helvetica,Arial,sans-serif" font-size="12.00">remote/mama&#45;put&#45;menu.git</text>
+<text xml:space="preserve" text-anchor="middle" x="319.99" y="-103.22" font-family="Helvetica,Arial,sans-serif" font-size="12.00">the folder from lesson 09</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.77,-92.24C142.47,-96.97 188.63,-103.25 228.95,-108.74"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="228.46,-111.5 236.76,-109.8 229.21,-105.95 228.46,-111.5"/>
+<text xml:space="preserve" text-anchor="middle" x="172.91" y="-108.08" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">renamed, kept</text>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.3" d="M369.45,-68C369.45,-68 270.54,-68 270.54,-68 264.54,-68 258.54,-62 258.54,-56 258.54,-56 258.54,-44 258.54,-44 258.54,-38 264.54,-32 270.54,-32 270.54,-32 369.45,-32 369.45,-32 375.45,-32 381.45,-38 381.45,-44 381.45,-44 381.45,-56 381.45,-56 381.45,-62 375.45,-68 369.45,-68"/>
+<text xml:space="preserve" text-anchor="middle" x="319.99" y="-51.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">origin = GitHub</text>
+<text xml:space="preserve" text-anchor="middle" x="319.99" y="-38.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">main, v0.1.0, v0.2.0</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M107.67,-76.58C114.23,-75.6 120.85,-74.63 127.16,-73.75 167.45,-68.13 212.6,-62.51 248.97,-58.15"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="248.91,-60.98 256.52,-57.25 248.24,-55.41 248.91,-60.98"/>
+<text xml:space="preserve" text-anchor="middle" x="172.91" y="-74.55" font-family="Helvetica,Arial,sans-serif" font-size="11.00" fill="#374151">push &#45;u origin main</text>
+</g>
+<g id="node4" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.3" d="M651.48,-101C651.48,-101 454.32,-101 454.32,-101 448.32,-101 442.32,-95 442.32,-89 442.32,-89 442.32,-77 442.32,-77 442.32,-71 448.32,-65 454.32,-65 454.32,-65 651.48,-65 651.48,-65 657.48,-65 663.48,-71 663.48,-77 663.48,-77 663.48,-89 663.48,-89 663.48,-95 657.48,-101 651.48,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="552.9" y="-84.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">Actions runs check&#45;prices.yml</text>
+<text xml:space="preserve" text-anchor="middle" x="552.9" y="-71.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">on every push and pull request: green</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M381.96,-58.71C397.66,-60.96 415.11,-63.45 432.67,-65.96"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="432.05,-68.7 440.36,-67.06 432.84,-63.16 432.05,-68.7"/>
+</g>
+<g id="node5" class="node">
+<path fill="#fef3c7" stroke="#1f2933" stroke-width="1.3" d="M637.61,-36C637.61,-36 468.19,-36 468.19,-36 462.19,-36 456.19,-30 456.19,-24 456.19,-24 456.19,-12 456.19,-12 456.19,-6 462.19,0 468.19,0 468.19,0 637.61,0 637.61,0 643.61,0 649.61,-6 649.61,-12 649.61,-12 649.61,-24 649.61,-24 649.61,-30 643.61,-36 637.61,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="552.9" y="-19.35" font-family="Helvetica,Arial,sans-serif" font-size="12.00">main not protected yet</text>
+<text xml:space="preserve" text-anchor="middle" x="552.9" y="-6.6" font-family="Helvetica,Arial,sans-serif" font-size="12.00">a push straight to main still lands</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M381.96,-41.55C401.72,-38.81 424.24,-35.69 446.28,-32.64"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="446.65,-35.41 454.19,-31.54 445.88,-29.87 446.65,-35.41"/>
+</g>
+</g>
+</svg>

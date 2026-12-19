@@ -512,4 +512,4 @@ Almost nothing in Git is lost straight away: a commit with no branch still exist
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Where most Git confusion lives. A decision tree first, then `reset` vs `revert` vs `restore`, the reflog as a safety net, and stashing. **Position:** Lesson 11 of 18, step 10 of the practice repository (the disaster drill, in a throwaway `drill/`). Scenario script: `git/data/make-drill.sh`.
+**Level:** Intermediate. **Covers:** Where most Git confusion lives. A decision tree first, then `reset` vs `revert` vs `restore`, the reflog as a safety net, and stashing. **Position:** Lesson 11 of 19, step 10 of the practice repository (the disaster drill, in a throwaway `drill/`). Scenario script: `git/data/make-drill.sh`.

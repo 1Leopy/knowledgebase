@@ -9,7 +9,7 @@ id: 51646469-0421-4d48-82c1-7be015f5ef66
 ## Before you start
 <!-- bite: bde9e987-e94b-4641-8c2f-0ed523afecae -->
 
-You need [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]] done: the menu on GitHub as `origin`, with the price check and the ruleset on `main`.
+You need [[git/16-github-and-ci-2|GitHub and CI 2]] done: the menu on GitHub as `origin`, with the price check and the ruleset on `main`.
 
 After this lesson you will be able to:
 
@@ -138,7 +138,7 @@ gh pr ready 42                     # draft → ready for review
 gh pr close 42
 ```
 
-`--auto` is worth knowing: it queues the merge behind the required status checks from [[git/15-github-and-ci|branch protection]], so you don't sit watching CI.
+`--auto` is worth knowing: it queues the merge behind the required status checks from [[git/16-github-and-ci-2|the ruleset]], so you don't sit watching CI.
 
 ## Issues
 <!-- bite: de5cda44-4f01-4e8d-8e0e-43e5b4bb3b81 -->
@@ -419,12 +419,12 @@ Try each one before you open the answer.
 
 `git` talks to repositories; `gh` talks to GitHub: pull requests, checks, issues, releases and the raw API. Together they make the whole loop a few commands.
 
-**Next:** [[git/17-power-tools|Power Tools]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
+**Next:** [[git/18-power-tools|Power Tools]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
 
 ## Related
 <!-- bite: e41b0d4d-c8f0-4fcb-b8fd-08ce28098b89 -->
 
-- [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]] — the rules `gh pr merge` has to satisfy
+- [[git/16-github-and-ci-2|GitHub and CI 2]] — the rules `gh pr merge` has to satisfy
 - [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
 - [[git/12-tags-and-versioning|Tags and Versioning]] — what `gh release create` is publishing
 - [[devops/05-ci-cd/12-troubleshooting-workflows|Troubleshooting Workflows]] — where `gh run view --log-failed` leads
@@ -436,4 +436,4 @@ Try each one before you open the answer.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Pull requests, issues, releases, CI runs and the raw API, from the terminal — without the browser round-trip that breaks your flow. **Position:** Lesson 16 of 18, step 15 of the practice repository. Needs a GitHub account and `gh`.
+**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Pull requests, issues, releases, CI runs and the raw API, from the terminal — without the browser round-trip that breaks your flow. **Position:** Lesson 17 of 19, step 16 of the practice repository. Needs a GitHub account and `gh`.

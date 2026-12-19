@@ -61,7 +61,7 @@ The stdlib case is unusually strong in Go. `net/http` is a production HTTP serve
 
 ## Reading Go you didn't write
 
-The vault's own infrastructure is largely Go — Docker, Kubernetes, Terraform, Prometheus, and the [[git/16-the-github-cli|`gh` CLI]] are all written in it. That makes it unusually easy to learn from real code:
+The vault's own infrastructure is largely Go — Docker, Kubernetes, Terraform, Prometheus, and the [[git/17-the-github-cli|`gh` CLI]] are all written in it. That makes it unusually easy to learn from real code:
 
 ```bash
 go doc net/http.Server           # docs in the terminal

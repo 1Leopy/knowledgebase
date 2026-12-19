@@ -44,7 +44,7 @@ Think of setting up a new phone. You tell it your name, your accounts and how yo
 
 This is the first lesson, so there's no project yet. You make it here: **`mama-put-menu`**, a folder that will hold the menu and price list of Mama Put, a small food stall. It's plain text on purpose, so you're learning Git and not a programming language at the same time.
 
-Every lesson after this one does something real to this repository. By lesson 18 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
+Every lesson after this one does something real to this repository. By lesson 19 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
 
 ## Terms used in setting up Git
 <!-- bite: 3d29009f-842a-4e7d-841a-f1e42a72fdad -->
@@ -471,7 +471,7 @@ Git is installed once and set up once. Settings live at three levels, and the cl
 <!-- bite: 576888d4-3a3c-4ae1-89b3-cc809df75257 -->
 
 - [[git/02-your-first-commits|Your First Commits]] — the first things saved into this repository
-- [[git/18-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
+- [[git/19-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
 - [[devops/01-linux/10-environment-variables|Environment Variables]] — how the shell finds your editor and credentials
 - [[git/index|Git course map]]
 
@@ -480,4 +480,4 @@ Git is installed once and set up once. Settings live at three levels, and the cl
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** Installing Git on Windows, macOS and Linux, the three config levels, the `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. **Position:** Lesson 1 of 18, step 1 of the practice repository (`mama-put-menu`).
+**Level:** Beginner. **Covers:** Installing Git on Windows, macOS and Linux, the three config levels, the `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. **Position:** Lesson 1 of 19, step 1 of the practice repository (`mama-put-menu`).

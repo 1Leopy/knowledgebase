@@ -580,13 +580,13 @@ Try each one before you open the answer.
 
 A branching strategy is a team's agreement about how work reaches `main`. Pick the lightest one that fits how often you ship, write it down, and the branch names follow from it.
 
-**Next:** [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]]. `CONTRIBUTING.md` says "run the checker", but nothing makes anyone do it. Next you put the menu on GitHub, where a check runs on every change and `main` refuses anything that fails.
+**Next:** [[git/15-github-and-ci-1|GitHub and CI 1]]. `CONTRIBUTING.md` says "run the checker", but nothing makes anyone do it. Next you put the menu on GitHub, learn the rules it can put on `main`, and have the check run on every change.
 
 ## Related
 <!-- bite: c283da08-6a5d-46a7-9ca6-54a9777a4b23 -->
 
 - [[git/08-merge-vs-rebase|Merge vs Rebase]] — the per-commit decision inside each strategy
-- [[git/15-github-and-ci|GitHub as a Platform]] — branch protection is how a strategy gets enforced
+- [[git/15-github-and-ci-1|GitHub and CI 1]] — branch protection is how a strategy gets enforced
 - [[devops/05-ci-cd/01-ci-cd-concepts|CI/CD Concepts]] — trunk-based development assumes a fast, trustworthy pipeline
 - [[git/index|Git course map]]
 
@@ -595,4 +595,4 @@ A branching strategy is a team's agreement about how work reaches `main`. Pick t
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** GitHub Flow, GitFlow, trunk-based development and the forking workflow: what each optimises for, when it fits, and the branch naming convention that goes with them. **Position:** Lesson 14 of 18, step 13 of the practice repository.
+**Level:** Intermediate. **Covers:** GitHub Flow, GitFlow, trunk-based development and the forking workflow: what each optimises for, when it fits, and the branch naming convention that goes with them. **Position:** Lesson 14 of 19, step 13 of the practice repository.
