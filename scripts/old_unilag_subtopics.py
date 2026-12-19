@@ -1099,3 +1099,9 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+BIB = "bio-inspired-computing/ssg-438-question-bank#"
+PAPERS.update({
+  "SSG 438": [("2020/21 paper", BIB + "2020/21 paper"), ("Class exercises", BIB + "Class exercises")],
+})
