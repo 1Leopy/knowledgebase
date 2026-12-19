@@ -58,10 +58,14 @@ git config core.hooksPath ./hooks     # Point Git to the shared hooks directory
 ## Client-side hooks
 <!-- bite: 84b64e20-2cf0-4dbb-aaeb-917536640feb -->
 
+Client-side hooks run on your own machine, when you commit, push or rebase. The first one is pre-commit.
+
 **pre-commit** — runs before a commit is created. Non-zero exit aborts the commit.
 
-## Client-side hooks: .git/hooks/pre-commit (or ./hooks/pre-commit)
+## Client-side hooks: a pre-commit script
 <!-- bite: 8bab8c0d-59e3-41c7-be70-a104537c8d5b -->
+
+Here is a pre-commit script that lints, runs the tests and blocks stray `console.log` lines.
 
 ```bash
 #!/bin/bash
@@ -85,7 +89,7 @@ fi
 echo "Pre-commit checks passed"
 ```
 
-## Client-side hooks: prepare-commit-msg — runs before the
+## Client-side hooks: prepare-commit-msg
 <!-- bite: e192d7d4-2195-42f8-bb2d-6c119a9057ff -->
 
 **prepare-commit-msg** — runs before the commit message editor opens. Can prepend branch name, ticket number, etc.
@@ -103,10 +107,10 @@ if [ -n "$TICKET" ]; then
 fi
 ```
 
-**commit-msg** — receives the commit message file. Validate message format.
-
-## Client-side hooks: enforce conventional commits format
+## Client-side hooks: commit-msg
 <!-- bite: 94686e0b-22ed-4289-9c65-ef0fc2f8a7d4 -->
+
+**commit-msg** — receives the commit message file. Validate message format.
 
 ```bash
 #!/bin/bash
@@ -122,10 +126,10 @@ if ! echo "$COMMIT_MSG" | grep -qE "$PATTERN"; then
 fi
 ```
 
-**post-commit** — runs after commit completes. Notification, logging, etc.
-
-## Client-side hooks: notify on commit
+## Client-side hooks: post-commit
 <!-- bite: 74ee7c0f-094e-4fb7-ba9d-ecbb4fe35314 -->
+
+**post-commit** — runs after commit completes. Notification, logging, etc.
 
 ```bash
 #!/bin/bash
@@ -133,10 +137,10 @@ fi
 echo "Committed: $(git log -1 --format='%h %s')"
 ```
 
-**pre-push** — runs before `git push`. Good for blocking pushes to protected branches.
-
-## Client-side hooks: block direct push to main
+## Client-side hooks: pre-push
 <!-- bite: 4ebe37d8-249f-4da7-9cc2-003291ae0387 -->
+
+**pre-push** — runs before `git push`. Good for blocking pushes to protected branches.
 
 ```bash
 #!/bin/bash
@@ -155,10 +159,10 @@ fi
 npm test || { echo "Tests must pass before pushing"; exit 1; }
 ```
 
-**pre-rebase** — runs before rebase starts.
-
-## Client-side hooks: prevent rebasing main or develop
+## Client-side hooks: pre-rebase
 <!-- bite: 45cd3714-dad2-41f3-b074-50ad2bc446f9 -->
+
+**pre-rebase** — runs before rebase starts.
 
 ```bash
 #!/bin/bash
@@ -217,6 +221,8 @@ Signing commits with a GPG key proves that a commit was actually made by the per
 ## GPG setup
 <!-- bite: e2d3f6dd-a087-4081-8333-cc9e30217c8c -->
 
+GPG setup has two parts. First you make a key and give its public half to GitHub:
+
 ```bash
 # Generate a GPG key
 gpg --full-generate-key
@@ -226,21 +232,28 @@ gpg --full-generate-key
 gpg --list-secret-keys --keyid-format LONG
 
 # Output:
-# /home/username/.gnupg/secring.gpg
+# /home/username/.gnupg/pubring.kbx
 # ----------------------------------
-# sec   rsa4096/A1B2C3D4E5F6G7H8 2026-01-01 [SC]
+# sec   rsa4096/A1B2C3D4E5F60718 2026-01-01 [SC]
 #       FULL-KEY-FINGERPRINT-HERE
 # uid   Kingsley Ihemelandu <k@example.com>
 
 # Copy your key ID (the part after rsa4096/)
-# In this example: A1B2C3D4E5F6G7H8
+# In this example: A1B2C3D4E5F60718
 
 # Export public key for GitHub
-gpg --armor --export A1B2C3D4E5F6G7H8
+gpg --armor --export A1B2C3D4E5F60718
 # Copy this output and add to GitHub → Settings → SSH and GPG keys
+```
 
+## GPG setup: telling Git to use the key
+<!-- bite: c628b7ce-da2a-4ff8-afc2-25928996fc17 -->
+
+Then you tell Git which key to sign with, and turn signing on for every commit and tag:
+
+```bash
 # Configure Git to use the key
-git config --global user.signingkey A1B2C3D4E5F6G7H8
+git config --global user.signingkey A1B2C3D4E5F60718
 git config --global commit.gpgsign true   # Sign all commits
 git config --global tag.gpgsign true      # Sign all tags
 
