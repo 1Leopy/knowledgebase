@@ -10,7 +10,7 @@
 #   ├── you/         your laptop: main, plus a local branch add-drinks
 #   └── ada/         Ada's laptop
 #
-# Used in git/10-undoing-things.
+# Used in git/11-undoing-things.
 set -euo pipefail
 dir="${1:-drill}"
 if [ -e "$dir" ]; then echo "$dir already exists: delete it or pass another name"; exit 1; fi

@@ -44,7 +44,7 @@ Think of setting up a new phone. You tell it your name, your accounts and how yo
 
 This is the first lesson, so there's no project yet. You make it here: **`mama-put-menu`**, a folder that will hold the menu and price list of Mama Put, a small food stall. It's plain text on purpose, so you're learning Git and not a programming language at the same time.
 
-Every lesson after this one does something real to this repository. By lesson 17 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
+Every lesson after this one does something real to this repository. By lesson 18 it's a public GitHub repository with a protected `main` branch, automatic checks, hooks and a signed release.
 
 ## Terms used in setting up Git
 <!-- bite: 3d29009f-842a-4e7d-841a-f1e42a72fdad -->
@@ -297,7 +297,7 @@ git config --global alias.lg "log --oneline --graph --decorate --all"
 git config --global alias.st status
 ```
 
-`zdiff3` shows the original lines inside a conflict, which you'll want when you meet your first conflict in lesson 05; it needs Git 2.35 or newer, so use `diff3` on an older one. For the editor, put whichever you're happy in: `"nano"`, `"vim"`, or `"code --wait"` for VS Code.
+`zdiff3` shows the original lines inside a conflict, which you'll want when you meet your first conflict in lesson 06; it needs Git 2.35 or newer, so use `diff3` on an older one. For the editor, put whichever you're happy in: `"nano"`, `"vim"`, or `"code --wait"` for VS Code.
 
 **Done when:** `git config --global --get merge.conflictstyle` prints `zdiff3`, and `git config --global --get alias.lg` prints the log line.
 
@@ -423,13 +423,13 @@ Try each one before you open the answer.
 
 Git is installed once and set up once. Settings live at three levels, and the closest one wins: the repository's `.git/config` beats your `~/.gitconfig`, which beats the system file. `--show-origin` tells you which file a value came from.
 
-**Next:** [[git/02-how-git-works|How Git Actually Works]]. `mama-put-menu` is an empty repository. Next you make its first commit and look inside `.git` to see exactly what Git stored.
+**Next:** [[git/02-your-first-commits|Your First Commits]]. `mama-put-menu` is an empty repository. Next you save the menu into it and read the history back.
 
 ## Related
 <!-- bite: 576888d4-3a3c-4ae1-89b3-cc809df75257 -->
 
-- [[git/02-how-git-works|How Git Actually Works]] — what Git stores once the repository exists
-- [[git/17-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
+- [[git/02-your-first-commits|Your First Commits]] — the first things saved into this repository
+- [[git/18-hooks-and-signing|Hooks and Signing]] — what `commit.gpgsign` and `tag.gpgsign` above actually turn on
 - [[devops/01-linux/10-environment-variables|Environment Variables]] — how the shell finds your editor and credentials
 - [[git/index|Git course map]]
 
@@ -438,4 +438,4 @@ Git is installed once and set up once. Settings live at three levels, and the cl
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** Installing Git on Windows, macOS and Linux, the three config levels, the `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. **Position:** Lesson 1 of 17, step 1 of the practice repository (`mama-put-menu`).
+**Level:** Beginner. **Covers:** Installing Git on Windows, macOS and Linux, the three config levels, the `~/.gitconfig` worth copying, a global `.gitignore`, and the full set of `init` / `clone` / `remote` options. **Position:** Lesson 1 of 18, step 1 of the practice repository (`mama-put-menu`).

@@ -9,7 +9,7 @@ id: c0ced81a-24af-418b-afc6-913900de0832
 ## Before you start
 <!-- bite: f6df0631-9887-46f9-bb02-7e1eac0db77b -->
 
-You need [[git/09-investigating-history|Investigating History]] done, and the remotes from [[git/08-remotes-and-collaboration|Remotes and Collaboration]]: this lesson's drill has a shared copy and two laptops, just like yours.
+You need [[git/10-investigating-history|Investigating History]] done, and the remotes from [[git/09-remotes-and-collaboration|Remotes and Collaboration]]: this lesson's drill has a shared copy and two laptops, just like yours.
 
 After this lesson you will be able to recover, in under a minute each, from:
 
@@ -497,14 +497,14 @@ Try each one before you open the answer.
 
 Almost nothing in Git is lost straight away: a commit with no branch still exists, and the reflog, `ORIG_HEAD` and the hashes Git prints lead back to it. The one real loss is someone else's pushed work, which is why `--force-with-lease` exists.
 
-**Next:** [[git/11-tags-and-versioning|Tags and Versioning]]. You can now get back to any commit. Next you give the important ones permanent names: the menu's first release, `v0.1.0`.
+**Next:** [[git/12-tags-and-versioning|Tags and Versioning]]. You can now get back to any commit. Next you give the important ones permanent names: the menu's first release, `v0.1.0`.
 
 ## Related
 <!-- bite: 310dff3d-de2c-47d5-ba99-bc5b575fb2c2 -->
 
 - [[git/git-troubleshooting|Troubleshooting]] — the symptom-first version of this note
 - [[git/03-the-three-trees|The Three Trees]] — `reset --soft/--mixed/--hard` maps exactly onto them
-- [[git/02-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs
+- [[git/05-how-git-works|How Git Actually Works]] — why nothing is really gone until `gc` runs
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -512,4 +512,4 @@ Almost nothing in Git is lost straight away: a commit with no branch still exist
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Where most Git confusion lives. A decision tree first, then `reset` vs `revert` vs `restore`, the reflog as a safety net, and stashing. **Position:** Lesson 10 of 17, step 10 of the practice repository (the disaster drill, in a throwaway `drill/`). Scenario script: `git/data/make-drill.sh`.
+**Level:** Intermediate. **Covers:** Where most Git confusion lives. A decision tree first, then `reset` vs `revert` vs `restore`, the reflog as a safety net, and stashing. **Position:** Lesson 11 of 18, step 10 of the practice repository (the disaster drill, in a throwaway `drill/`). Scenario script: `git/data/make-drill.sh`.

@@ -20,11 +20,11 @@ By the end you will be able to:
 
 ## The practice project
 
-You don't just read this course; you do it in one repository of your own, **`mama-put-menu`**: the menu and price list of Mama Put, a small food stall, kept as plain text in `~/git-practice`. Lesson 01 makes its first commit, and every lesson after it does something real to it: branches for new dishes, a conflict over the jollof price, a shared copy and a second laptop (Ada's), a script that checks prices, tags, a GitHub repository with a required check, hooks and signed commits. Each lesson opens with **Where we stopped**, works through numbered **Steps** that end in **Done when**, and shows **Your repo so far**.
+You don't just read this course; you do it in one repository of your own, **`mama-put-menu`**: the menu and price list of Mama Put, a small food stall, kept as plain text in `~/git-practice`. Lesson 01 makes the empty repository, lesson 02 its first commit, and every lesson after it does something real to it: branches for new dishes, a conflict over the jollof price, a shared copy and a second laptop (Ada's), a script that checks prices, tags, a GitHub repository with a required check, hooks and signed commits. Each lesson opens with **Where we stopped**, works through numbered **Steps** that end in **Done when**, and shows **Your repo so far**.
 
 By the end you'll have a public GitHub repository with a protected `main` branch, a check that runs on every pull request, hooks that stop bad commits on your laptop, and a signed `v1.0.0` release.
 
-Some situations are slow to set up by hand, so four scripts in [[git/data/README|git/data]] build them for you to break and fix again: a merge conflict, a branch of fifteen "wip" commits, thirty commits hiding one bug, and a team to force-push over. Lesson 10's disaster drill uses the last one.
+Some situations are slow to set up by hand, so four scripts in [[git/data/README|git/data]] build them for you to break and fix again: a merge conflict, a branch of fifteen "wip" commits, thirty commits hiding one bug, and a team to force-push over. Lesson 11's disaster drill uses the last one.
 
 ## Where to start
 
@@ -36,34 +36,35 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 0. [[git/00-introduction|Introduction]]: what Git is and what you will be learning in this subject.
 1. [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]]: installing Git, telling it who you are, and making the empty project repository.
-2. [[git/02-how-git-works|How Git Actually Works]]: what Git stores when you commit, and what's inside the hidden `.git` folder. It feels like theory, but it makes everything after it easier.
+2. [[git/02-your-first-commits|Your First Commits]]: saving the menu with `git add` and `git commit`, reading the history, and keeping clutter out with `.gitignore`.
 3. [[git/03-the-three-trees|The Three Trees]]: the three places your files live (your folder, the staging area, and the last commit), and how files move between them.
 4. [[git/04-branching|Branching]]: making a separate line of work, switching between branches, and getting unstuck.
+5. [[git/05-how-git-works|How Git Actually Works]]: what your commits and branches look like inside the hidden `.git` folder, once you've made some. It makes merging, rebasing and undoing easier to follow.
 
 ### Combining work
 
-5. [[git/05-merging|Merging]]: joining two branches back together, and fixing the clashes when both changed the same lines.
-6. [[git/06-rebasing|Rebasing]]: another way to combine branches, by moving your commits on top of someone else's. Also tidying up your commits before sharing them.
-7. [[git/07-merge-vs-rebase|Merge vs Rebase]]: when to use which, with a simple decision chart.
-8. [[git/08-remotes-and-collaboration|Remotes and Collaboration]]: sending your work to GitHub and getting other people's work back.
+6. [[git/06-merging|Merging]]: joining two branches back together, and fixing the clashes when both changed the same lines.
+7. [[git/07-rebasing|Rebasing]]: another way to combine branches, by moving your commits on top of someone else's. Also tidying up your commits before sharing them.
+8. [[git/08-merge-vs-rebase|Merge vs Rebase]]: when to use which, with a simple decision chart.
+9. [[git/09-remotes-and-collaboration|Remotes and Collaboration]]: sending your work to GitHub and getting other people's work back.
 
 ### Looking back and fixing mistakes
 
-9. [[git/09-investigating-history|Investigating History]]: searching the history, seeing what changed, finding who wrote a line, and tracking down which commit broke something.
-10. [[git/10-undoing-things|Undoing Things]]: the different ways to undo, and which one you want. Starts with a decision chart, because this is where most Git panic happens.
-11. [[git/11-tags-and-versioning|Tags and Versioning]]: marking a commit as a release, like "version 1.2.0", and what the numbers mean.
+10. [[git/10-investigating-history|Investigating History]]: searching the history, seeing what changed, finding who wrote a line, and tracking down which commit broke something.
+11. [[git/11-undoing-things|Undoing Things]]: the different ways to undo, and which one you want. Starts with a decision chart, because this is where most Git panic happens.
+12. [[git/12-tags-and-versioning|Tags and Versioning]]: marking a commit as a release, like "version 1.2.0", and what the numbers mean.
 
 ### Working with a team
 
-12. [[git/12-conventions-and-hygiene|Conventions and Hygiene]]: writing commit messages people can read, and keeping a project tidy.
-13. [[git/13-branching-strategies|Branching Strategies]]: the common ways teams organise their branches, and naming them.
-14. [[git/14-github-and-ci|GitHub as a Platform, and Git in CI]]: pull requests, protecting the main branch, code owners, and automatic checks that run on every change.
-15. [[git/15-the-github-cli|The GitHub CLI (`gh`)]]: doing everything from note 14 from the terminal instead of the website.
+13. [[git/13-conventions-and-hygiene|Conventions and Hygiene]]: writing commit messages people can read, and keeping a project tidy.
+14. [[git/14-branching-strategies|Branching Strategies]]: the common ways teams organise their branches, and naming them.
+15. [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]]: pull requests, protecting the main branch, code owners, and automatic checks that run on every change.
+16. [[git/16-the-github-cli|The GitHub CLI (`gh`)]]: doing everything from note 14 from the terminal instead of the website.
 
 ### Occasional tools
 
-16. [[git/16-power-tools|Power Tools]]: a project inside a project, several branches checked out at once, and copying single commits between branches.
-17. [[git/17-hooks-and-signing|Hooks and Signing]]: running checks automatically before each commit, and proving a commit really came from you.
+17. [[git/17-power-tools|Power Tools]]: a project inside a project, several branches checked out at once, and copying single commits between branches.
+18. [[git/18-hooks-and-signing|Hooks and Signing]]: running checks automatically before each commit, and proving a commit really came from you.
 
 ## For quick lookup
 
@@ -77,11 +78,11 @@ The notes build on each other, so read them in order. Notes 01–11 are Git on y
 
 ## Key ideas to remember
 
-1. **A commit is a snapshot of every file, not a list of changes.** Git works out the changes when you ask for them. → [[git/02-how-git-works|02]]
+1. **A commit is a snapshot of every file, not a list of changes.** Git works out the changes when you ask for them. → [[git/02-your-first-commits|02]], [[git/05-how-git-works|05]]
 2. **A branch is just a label pointing at a commit.** Making one is instant and costs nothing, so make them freely. → [[git/04-branching|04]]
-3. **Most "lost" work isn't lost.** Git keeps a log of where you've been for about 30 days, so you can usually get commits back. → [[git/10-undoing-things|10]]
-4. **Never rewrite history others have downloaded.** Rebase your own unshared work freely; merge shared work. → [[git/07-merge-vs-rebase|07]]
-5. **Fix a merge clash by reading both sides,** not by picking one and hoping. → [[git/05-merging|05]]
+3. **Most "lost" work isn't lost.** Git keeps a log of where you've been for about 30 days, so you can usually get commits back. → [[git/11-undoing-things|11]]
+4. **Never rewrite history others have downloaded.** Rebase your own unshared work freely; merge shared work. → [[git/08-merge-vs-rebase|08]]
+5. **Fix a merge clash by reading both sides,** not by picking one and hoping. → [[git/06-merging|06]]
 
 ## Related
 

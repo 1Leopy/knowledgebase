@@ -10,7 +10,7 @@ Private packages, GitHub Packages, publishing, and the CI authentication that wo
 
 - You can explain npm's config precedence and what the local prefix is — [[01-registries-and-the-npmrc-file|registries and the `.npmrc` file]].
 - You know that `${VAR}` is expanded when npm reads `.npmrc`, and that an unset variable becomes a literal.
-- You know what a Git remote is and the difference between HTTPS and SSH authentication — [[git/08-remotes-and-collaboration|remotes and collaboration]].
+- You know what a Git remote is and the difference between HTTPS and SSH authentication — [[git/09-remotes-and-collaboration|remotes and collaboration]].
 
 **After this lesson you will be able to:**
 
@@ -274,7 +274,7 @@ You can choose and place a credential, diagnose a 401/403 by working four causes
 - [[01-registries-and-the-npmrc-file|Registries and the `.npmrc` File]] — the previous lesson: precedence, scopes, substitution
 - [[devops/06-secret-management/01-secret-management|Secret Management]] — where credentials should live
 - [[devops/05-ci-cd/10-pipeline-security|Pipeline Security]] — secrets in a pipeline
-- [[git/08-remotes-and-collaboration|Git Remotes and Collaboration]] — SSH versus HTTPS, which Git dependencies depend on
-- [[git/15-the-github-cli|The GitHub CLI]] — `gh auth`, and the token it manages
+- [[git/09-remotes-and-collaboration|Git Remotes and Collaboration]] — SSH versus HTTPS, which Git dependencies depend on
+- [[git/16-the-github-cli|The GitHub CLI]] — `gh auth`, and the token it manages
 - [[devops/03-docker/04-multi-stage-builds|Multi-Stage Builds]] — keeping credentials out of image layers
 - [[tools/npm/index|the npm folder]]

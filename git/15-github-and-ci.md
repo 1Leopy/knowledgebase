@@ -9,7 +9,7 @@ id: 7f8bb123-c851-4949-a99a-4f940264160d
 ## Before you start
 <!-- bite: c02e5129-8369-4934-b70e-1eaeefab3183 -->
 
-You need [[git/13-branching-strategies|Branching Strategies]] done: `CONTRIBUTING.md` on `main`. You also need a free GitHub account, and a way to push to it: an SSH key added to GitHub under **Settings → SSH and GPG keys** (make one with `ssh-keygen -t ed25519` if `~/.ssh/id_ed25519.pub` doesn't exist).
+You need [[git/14-branching-strategies|Branching Strategies]] done: `CONTRIBUTING.md` on `main`. You also need a free GitHub account, and a way to push to it: an SSH key added to GitHub under **Settings → SSH and GPG keys** (make one with `ssh-keygen -t ed25519` if `~/.ssh/id_ed25519.pub` doesn't exist).
 
 After this lesson you will be able to:
 
@@ -529,7 +529,7 @@ mama-put-menu/
 └── README.md
 ```
 
-Remotes: `origin` = GitHub (with a ruleset on `main`), `local` = the folder from lesson 08.
+Remotes: `origin` = GitHub (with a ruleset on `main`), `local` = the folder from lesson 09.
 
 ---
 
@@ -612,16 +612,16 @@ Try each one before you open the answer.
 
 GitHub adds rules on top of Git: pull requests, required checks and protected branches. The check is your own script; GitHub only decides that `main` won't take a change until it passes.
 
-**Next:** [[git/15-the-github-cli|The GitHub CLI (gh)]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
+**Next:** [[git/16-the-github-cli|The GitHub CLI (gh)]]. You opened that pull request by clicking around the website. Next you do the whole loop, from branch to merged pull request to release, without leaving the terminal.
 
 ## Related
 <!-- bite: 27687957-74ac-4fcb-9563-b13e3362cdaf -->
 
 - [[devops/05-ci-cd/02-ci-cd-tools|CI/CD Tools]] — GitHub Actions dissected via this vault's own deploy pipeline
-- [[git/15-the-github-cli|The GitHub CLI]] — every rule on this page, driven from the terminal
+- [[git/16-the-github-cli|The GitHub CLI]] — every rule on this page, driven from the terminal
 - [[devops/05-ci-cd/index|DevOps → CI/CD]] — GitHub Actions itself, in depth, across 10 notes
-- [[git/13-branching-strategies|Branching Strategies]] — what the protection rules are protecting
-- [[git/11-tags-and-versioning|Tags and Versioning]] — releases cut from CI
+- [[git/14-branching-strategies|Branching Strategies]] — what the protection rules are protecting
+- [[git/12-tags-and-versioning|Tags and Versioning]] — releases cut from CI
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -629,4 +629,4 @@ GitHub adds rules on top of Git: pull requests, required checks and protected br
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The layer above Git itself: branch protection, CODEOWNERS, rulesets, pull request practice — and how a CI system interacts with your repository once those rules exist. **Position:** Lesson 14 of 17, step 14 of the practice repository. Needs a GitHub account.
+**Level:** Intermediate. **Covers:** The layer above Git itself: branch protection, CODEOWNERS, rulesets, pull request practice — and how a CI system interacts with your repository once those rules exist. **Position:** Lesson 15 of 18, step 14 of the practice repository. Needs a GitHub account.

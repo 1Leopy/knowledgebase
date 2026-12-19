@@ -108,7 +108,7 @@ What's in this vault's `custom.scss` and why:
 Quartz puts the slug on the body element:
 
 ```html
-<body data-slug="git/02-how-git-works" data-basepath>
+<body data-slug="git/05-how-git-works" data-basepath>
 ```
 
 So page-specific styling needs no plugin:

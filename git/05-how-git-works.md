@@ -9,33 +9,32 @@ id: de75a8c6-3d63-41e7-8a95-97497bcc3e5f
 ## Before you start
 <!-- bite: 088fcec5-36a1-47d3-a39b-eabf27909d76 -->
 
-You need [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] done: Git 2.35 or newer knows your name and email, and `~/git-practice/mama-put-menu` is an empty repository.
+You need [[git/04-branching|Branching]] done: `main` plus `add-drinks` and `weekend-hours`, one commit each.
 
 After this lesson you will be able to:
 
-- make your first commit;
 - walk from a commit to its tree to the file inside it, using only hashes;
-- find those three objects in the `.git` folder;
-- keep files out of a repository with `.gitignore`.
+- find an object and a branch as files in the `.git` folder;
+- show that unchanged files are stored once, however many commits and branches use them.
 
 ## What Git stores
 <!-- bite: 3be83a81-ca64-4d70-8378-178446186eb8 -->
 
 When you save work in other tools, the old version is usually gone. What if every save kept the whole folder exactly as it was at that moment, who changed it and why? That saved folder-at-a-moment is a commit here, and Git stores each file inside it once, under a name made from its contents.
 
-The stored pieces are commits, trees and blobs, plus the small files that point at them. Once that picture is clear, branching, merging and undoing stop looking like magic.
+You have been making commits and branches for three lessons. This lesson opens `.git` to see what those commands actually wrote: commits, trees and blobs, plus the small files that point at them. Once that picture is clear, merging, rebasing and undoing stop looking like magic.
 
 ## Think of it like this
 <!-- bite: a6f54eee-f4e0-4745-869e-c44de1d332bf -->
 
-Think of a dated photo album of one folder on a shelf. Every save takes a fresh photograph of the whole folder, labels it with who changed what and why, and shelves it in order. To see an earlier state you open the earlier photograph, and two files with identical contents share one photograph of their contents.
+Think of a library where every book is shelved under a number worked out from its own text, so two identical books always get the same number and only one copy is kept. A catalogue card lists titles against shelf numbers, and a bookmark on the front desk says which card is "today's". Blobs are the books, a tree is the catalogue card, a commit is a dated card that also names the card before it, and a branch is the bookmark.
 
-**Where the analogy stops working.** Photographs store whole pictures; Git stores each distinct file content once and rebuilds every snapshot from shared pieces, so unchanged files cost nothing extra to keep.
+**Where the analogy stops working.** A library never rewrites its numbering; in Git, changing even one letter of a file gives it a new number, so an old version can never be overwritten, only added to.
 
 ## Where we stopped
 <!-- bite: 8ec7cb7d-48f5-4658-b749-7b8615858ecd -->
 
-`mama-put-menu` is an empty repository: Git is set up, the `.git` folder exists, and nothing is saved yet. This lesson makes its first commits and looks at what they put in `.git`.
+`mama-put-menu` has six commits on `main` and two side branches, `add-drinks` and `weekend-hours`, one commit each. You've added, committed, staged parts of files and branched. Nothing in this lesson changes the repository: it only looks inside.
 
 ## Terms used in Git objects and refs
 <!-- bite: a676b382-78ae-4f81-9dd9-0c17ede48ca0 -->
@@ -180,85 +179,63 @@ cat .git/refs/heads/feature   # a1b2c3d4... (same SHA, new ref)
     └── tags/         # Tags
 ```
 
-## Step 1: the first commit
-<!-- bite: 1c7111e8-c248-4ae2-8527-cc4a2847ce0d -->
-
-```bash
-cd ~/git-practice/mama-put-menu
-printf '# Mama Put menu\n\n- Jollof rice\n- Fried rice\n- Plantain\n' > menu.md
-git add menu.md
-git commit -m "Add the menu"
-```
-
-You should see `[main (root-commit) 3f9a2c1] Add the menu` and `1 file changed, 5 insertions(+)`. Your seven characters will be different, because the hash depends on your name, email and the time.
-
-**Done when:** `git log --oneline` shows one commit.
-
-## Step 2: walk from the commit to the file
+## Step 1: walk from the commit to the file
 <!-- bite: 3df32784-78b6-418c-966b-48671953ba70 -->
 
 Ask Git what each object is and what's inside it. The quotes stop zsh treating `^` and `{}` as special characters.
 
 ```bash
+cd ~/git-practice/mama-put-menu
+git switch main
 git cat-file -t HEAD              # commit
-git cat-file -p HEAD              # tree <hash>, author, committer, message
-git cat-file -p 'HEAD^{tree}'     # 100644 blob <hash>    menu.md
+git cat-file -p HEAD              # tree <hash>, parent <hash>, author, committer, message
+git cat-file -p 'HEAD^{tree}'     # one line per file: 100644 blob <hash>    menu.md ...
 git cat-file -p HEAD:menu.md      # the menu itself
 ```
 
-Now do it with hashes only. Copy the tree hash from the second command and run `git cat-file -p <tree hash>`. Copy the blob hash from that and run `git cat-file -p <blob hash>`. That's the commit → tree → blob chain from [The Four Object Types](#the-four-object-types).
+Now do it with hashes only. Copy the tree hash from the second command and run `git cat-file -p <tree hash>`. Copy the blob hash of `menu.md` from that and run `git cat-file -p <blob hash>`. That's the commit → tree → blob chain from [The Four Object Types](#the-four-object-types). The `parent` line is the link back to the commit before; follow it with `git cat-file -p <parent hash>` and you are walking the history by hand.
 
 **Done when:** you've printed the menu using only hashes you copied.
 
-## Step 3: find the objects on disk
+## Step 2: find a commit and a branch on disk
 <!-- bite: 4476dd9f-17bb-4ce6-bc32-ea6f5ad8a4c4 -->
 
 ```bash
-find .git/objects -type f
+git rev-parse HEAD                 # the full hash of main's last commit
+ls .git/objects/                   # folders named after the first two characters of hashes
 cat .git/HEAD
 cat .git/refs/heads/main
+cat .git/refs/heads/add-drinks
 ```
 
-The first command should list three files: the commit, the tree and the blob. Each sits in a folder named after the first two characters of its hash, and the file name is the rest. `.git/HEAD` should say `ref: refs/heads/main`, and `.git/refs/heads/main` should hold the commit's full hash.
+Take the first two characters of the `rev-parse` hash: `.git/objects/` has a folder with that name, and inside it a file named after the rest of the hash. That file is the commit. `.git/HEAD` should say `ref: refs/heads/main`, and `.git/refs/heads/main` should hold the same hash `rev-parse` printed. `add-drinks` is just another small file holding a different hash.
 
-**Done when:** you can match each of the three files to the commit, tree and blob hashes from Step 2.
+If a folder or a branch file is missing, Git has packed it into one bigger file to save space (`git gc` does this); `git cat-file` still finds it.
 
-## Step 4: a second commit, with a README and a .gitignore
-<!-- bite: b23e3607-f67d-4c3f-92dc-96d67fee378d -->
+**Done when:** you've found main's last commit as a file under `.git/objects/`, and seen that each branch is a file holding one hash.
+
+## Step 3: one copy, however many commits use it
+<!-- bite: 066b354b-66d5-47ad-8b14-9e06cfef6b2d -->
 
 ```bash
-printf '# Mama Put menu\n\nThe menu and prices for Mama Put, kept in Git.\n' > README.md
-printf '*.tmp\n.DS_Store\n' > .gitignore
-touch notes.tmp
-git status
+git rev-parse main:README.md add-drinks:README.md weekend-hours:README.md
+git rev-parse main:menu.md add-drinks:menu.md
 ```
 
-`git status` should list `README.md` and `.gitignore` as untracked, and say nothing about `notes.tmp`: the `.gitignore` hides it.
+The first command should print the same hash twice, then a different one: `add-drinks` didn't touch `README.md`, so both branches point at one blob, while `weekend-hours` added the opening hours and got a new blob. The second command prints two different hashes, because `add-drinks` added the Drinks section to the menu.
 
-```bash
-git add README.md .gitignore
-git commit -m "Add README and .gitignore"
-git cat-file -p HEAD
-```
-
-This time the commit has a `parent` line holding the hash of "Add the menu". That line is the link that turns separate snapshots into a history.
-
-**Done when:** `git status` says `nothing to commit, working tree clean`, even though `notes.tmp` is still in the folder, and `git lg` shows two commits.
+**Done when:** you can say why two of the three README hashes match.
 
 ## Your repo so far
 <!-- bite: c2539a32-e54c-4aec-8d44-239db31ff800 -->
 
 ```text
-~/git-practice/
-└── mama-put-menu/
-    ├── .git/
-    ├── .gitignore     NEW: hides *.tmp and .DS_Store
-    ├── menu.md        NEW
-    ├── notes.tmp      ignored
-    └── README.md      NEW
+main            6 commits
+├── add-drinks      +1  Add drinks
+└── weekend-hours   +1  Add weekend opening hours
 ```
 
-Two commits on `main`: "Add the menu", then "Add README and .gitignore".
+Unchanged from [[git/04-branching|Branching]]: this lesson only looked inside `.git`.
 
 ---
 
@@ -332,15 +309,15 @@ Try each one before you open the answer.
 
 A commit is a snapshot: it points to a tree, the tree lists the files and points to their blobs, and a branch is a file holding a commit's hash. You've now seen each of those with your own eyes in `mama-put-menu`.
 
-**Next:** [[git/03-the-three-trees|The Three Trees]]. You've run `git add` and `git commit` twice without looking at what happens between them. Next: the three places a file lives, and how to commit only part of what you changed.
+**Next:** [[git/06-merging|Merging]]. You have two finished side branches. Next you bring both into `main`, and then cause a real conflict and fix it.
 
 ## Related
 <!-- bite: d028184a-1e4a-4844-afe8-1839643e13ff -->
 
-- [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — where the name and email inside every commit come from
+- [[git/02-your-first-commits|Your First Commits]] — the commits this lesson takes apart
 - [[git/03-the-three-trees|The Three Trees]] — the model layered on top of the object store
-- [[git/06-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
-- [[git/10-undoing-things|Undoing Things]] — the reflog is just a log of ref movements
+- [[git/07-rebasing|Rebasing]] — why replayed commits get new SHAs makes sense only from here
+- [[git/11-undoing-things|Undoing Things]] — the reflog is just a log of ref movements
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -348,4 +325,4 @@ A commit is a snapshot: it points to a tree, the tree lists the files and points
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, what is actually inside `.git/`, and keeping files out with `.gitignore`. Every later note is easier once this one lands. **Position:** Lesson 2 of 17, step 2 of the practice repository (`mama-put-menu`).
+**Level:** Beginner → Intermediate. **Covers:** The object model underneath every command: blobs, trees, commits and tags, the refs that name them, and what is actually inside `.git/`. Every later note is easier once this one lands. **Position:** Lesson 5 of 18; it only looks inside the practice repository (`mama-put-menu`) and changes nothing.

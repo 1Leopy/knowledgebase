@@ -11,7 +11,7 @@ id: 2858c003-3244-426e-9212-77e19768f3ba
 
 General software uses SHA-256 to check a file wasn't corrupted. Blockchains use it for something more aggressive: **the hash of a thing is treated as the thing's name.**
 
-This is **content addressing** — the same idea as [[git/02-how-git-works|Git's object store]] and [[web3/06-building-dapps/05-decentralised-storage|IPFS]]. Consequences:
+This is **content addressing** — the same idea as [[git/05-how-git-works|Git's object store]] and [[web3/06-building-dapps/05-decentralised-storage|IPFS]]. Consequences:
 
 - **A block's ID is the hash of its contents.** Change one byte of a block and it is a different block with a different name — there is no "editing" a block, only replacing it
 - **Referencing by hash is a commitment.** Block *N+1* stores block *N*'s hash. It has thereby fixed the entire history behind it. That's what makes it a *chain*
@@ -90,7 +90,7 @@ Worth naming, because the absence is informative:
 <!-- bite: d298c220-6574-4650-a8f6-753d52b8470c -->
 - [[cybersecurity/05-cryptography/03-hashing-and-integrity|hashing and integrity]] · [[cybersecurity/05-cryptography/04-asymmetric-encryption|asymmetric encryption]] · [[cybersecurity/05-cryptography/05-digital-signatures-and-pki|signatures and PKI]]
 - [[web3/01-foundations/04-blocks-chains-and-state|blocks, chains and state]] — these primitives assembled
-- [[git/02-how-git-works|how Git works]] — the same content-addressed hash-chain idea, without consensus
+- [[git/05-how-git-works|how Git works]] — the same content-addressed hash-chain idea, without consensus
 - [[build-your-own-shit/14-your-own-blockchain|build your own blockchain]] — implement all four
 
 ## About this lesson

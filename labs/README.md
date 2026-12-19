@@ -161,22 +161,23 @@ Lessons are written first and run later ([[COURSE-STANDARD#8. Hands-on by defaul
 | [[machine-learning/02-python-and-data-tools/08-visualisation-2/index\|Visualisation 2]] | `python3 labs/run.py visualisation-2` | uv (installs pandas, seaborn); check plots/eda.png by eye |
 | [[research/14-figures-tables-and-presenting-data-2\|Figures, Tables and Presenting Data 2: Readable Figures, Drawn from Data]] | `python3 labs/run.py weather-figures` | uv (installs matplotlib); look at the two saved figures by eye |
 | [[git/01-installing-and-setting-up-git\|Installing and Setting Up Git]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/02-how-git-works\|How Git Actually Works]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/02-your-first-commits\|Your First Commits]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/03-the-three-trees\|The Three Trees — Working Directory, Index, HEAD]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/04-branching\|Branching]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/05-merging\|Merging]] | follow the Steps by hand in `~/git-practice` (uses `make-conflict.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/06-rebasing\|Rebasing]] | follow the Steps by hand in `~/git-practice` (uses `make-messy-branch.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/07-merge-vs-rebase\|Merge vs Rebase — When to Use Which]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/08-remotes-and-collaboration\|Remotes and Collaboration]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/09-investigating-history\|Investigating History]] | follow the Steps by hand in `~/git-practice` (uses `make-bisect.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/10-undoing-things\|Undoing Things]] | follow the Steps by hand in `~/git-practice` (uses `make-drill.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/11-tags-and-versioning\|Tags and Versioning]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/12-conventions-and-hygiene\|Conventions and Hygiene]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/13-branching-strategies\|Branching Strategies]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/14-github-and-ci\|GitHub as a Platform, and Git in CI]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | a GitHub account |
-| [[git/15-the-github-cli\|The GitHub CLI (`gh`)]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | GitHub account, `gh` |
-| [[git/16-power-tools\|Power Tools]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | GitHub account, `gh` |
-| [[git/17-hooks-and-signing\|Hooks and Signing]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | GitHub account, `gh`, an SSH key |
+| [[git/05-how-git-works\|How Git Actually Works]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/06-merging\|Merging]] | follow the Steps by hand in `~/git-practice` (uses `make-conflict.sh`); outputs differ only in hashes and dates | git 2.35+ |
+| [[git/07-rebasing\|Rebasing]] | follow the Steps by hand in `~/git-practice` (uses `make-messy-branch.sh`); outputs differ only in hashes and dates | git 2.35+ |
+| [[git/08-merge-vs-rebase\|Merge vs Rebase — When to Use Which]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/09-remotes-and-collaboration\|Remotes and Collaboration]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/10-investigating-history\|Investigating History]] | follow the Steps by hand in `~/git-practice` (uses `make-bisect.sh`); outputs differ only in hashes and dates | git 2.35+ |
+| [[git/11-undoing-things\|Undoing Things]] | follow the Steps by hand in `~/git-practice` (uses `make-drill.sh`); outputs differ only in hashes and dates | git 2.35+ |
+| [[git/12-tags-and-versioning\|Tags and Versioning]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/13-conventions-and-hygiene\|Conventions and Hygiene]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/14-branching-strategies\|Branching Strategies]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
+| [[git/15-github-and-ci\|GitHub as a Platform, and Git in CI]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | a GitHub account |
+| [[git/16-the-github-cli\|The GitHub CLI (`gh`)]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | GitHub account, `gh` |
+| [[git/17-power-tools\|Power Tools]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | GitHub account, `gh` |
+| [[git/18-hooks-and-signing\|Hooks and Signing]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | GitHub account, `gh`, an SSH key |
 | [[game-development/libraries/canvas-threejs/18-shipping-rooftop-runner\|Rooftop Runner in the browser]] (lessons 01, 02, 18 and every "Done when" you play) | in `workspace/rooftop-runner/`: `npm create vite@latest` set-up as lesson 01, copy `src/`, `levels/`, `public/`, then `npm run dev`, then `npm run build && npm run preview` | build verified 2026-12-12 (run queue); still to do: play it in a browser; the itch.io upload needs an account |
 | [[game-development/libraries/canvas-threejs/30-shipping-market-maze\|Market Maze in the browser]] (lessons 19, 26, 29, 30 and every "Done when" you play) | in `workspace/market-maze/`: `npm create vite@latest` set-up as lesson 19 with `three@0.170.0` and `@dimforge/rapier3d-compat@0.14.0`, copy `src/`, then `npm run dev`, then `npm run build && npm run preview`; check the whole `main.ts` in lesson 30 compiles | build verified 2026-12-12 (run queue); still to do: play it in a browser, ideally on a phone too; the itch.io upload needs an account |
 | [[game-development/engines/godot/01-installing-and-setting-up-godot\|Godot: Installing and Setting Up (01)]] | in the Godot editor, project `workspace/rooftop-runner-godot/`: download Godot 4.3+ standard build, make the project (Compatibility renderer, 640×352), install export templates, F5 the empty scene | Godot 4.3+ standard build; export templates download |

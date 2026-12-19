@@ -9,7 +9,7 @@ id: 9867fd3d-5a0a-4c6f-9979-86f4f988489b
 ## Before you start
 <!-- bite: b6f26052-f4db-4f1c-a8b2-c9d543cfc17e -->
 
-You need [[git/10-undoing-things|Undoing Things]] done, and `mama-put-menu` pushed to its remote from [[git/08-remotes-and-collaboration|Remotes and Collaboration]].
+You need [[git/11-undoing-things|Undoing Things]] done, and `mama-put-menu` pushed to its remote from [[git/09-remotes-and-collaboration|Remotes and Collaboration]].
 
 After this lesson you will be able to:
 
@@ -413,15 +413,15 @@ Try each one before you open the answer.
 
 A tag is a permanent name for one commit; an annotated tag also records who made it, when and why, so use those for releases. Version numbers promise something: major breaks, minor adds, patch fixes.
 
-**Next:** [[git/12-conventions-and-hygiene|Conventions and Hygiene]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
+**Next:** [[git/13-conventions-and-hygiene|Conventions and Hygiene]]. Your changelog was written by hand from commit messages like "Add ofada rice". Next you write messages that say what kind of change each is, so a tool could write the changelog for you.
 
 ## Related
 <!-- bite: ad5a9d1d-44e3-47fb-ae90-63679bcf7bfd -->
 
-- [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — the commit types that drive an automated version bump
-- [[git/14-github-and-ci|Git in CI]] — tagging and releasing from a pipeline
-- [[git/15-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
-- [[git/17-hooks-and-signing|Hooks and Signing]] — signed tags
+- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — the commit types that drive an automated version bump
+- [[git/15-github-and-ci|Git in CI]] — tagging and releasing from a pipeline
+- [[git/16-the-github-cli|The GitHub CLI]] — `gh release create --generate-notes` in context
+- [[git/18-hooks-and-signing|Hooks and Signing]] — signed tags
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -429,4 +429,4 @@ A tag is a permanent name for one commit; an annotated tag also records who made
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Lightweight vs annotated tags, and the semantic versioning contract they encode — including automating versions and changelogs from conventional commits. **Position:** Lesson 11 of 17, step 11 of the practice repository.
+**Level:** Intermediate. **Covers:** Lightweight vs annotated tags, and the semantic versioning contract they encode — including automating versions and changelogs from conventional commits. **Position:** Lesson 12 of 18, step 11 of the practice repository.

@@ -33,7 +33,7 @@ Continuous Integration and Continuous Delivery/Deployment: automatically buildin
 
 CI/CD sits between several things and it's easy to duplicate them here. Deliberately kept elsewhere:
 
-- **Branching strategies, branch protection, PR practice, semantic versioning** → [[git/index|the git course]]. A pipeline enforces these rules; it doesn't define them. Specifically [[git/13-branching-strategies|13-branching-strategies]] and [[git/14-github-and-ci|14-github-and-ci]]
+- **Branching strategies, branch protection, PR practice, semantic versioning** → [[git/index|the git course]]. A pipeline enforces these rules; it doesn't define them. Specifically [[git/14-branching-strategies|13-branching-strategies]] and [[git/15-github-and-ci|14-github-and-ci]]
 - **The deploy targets** → [[devops/03-docker/index|Docker]], [[devops/10-orchestration/index|Orchestration]], [[devops/04-vps/vps-deployment-reference|VPS]]
 - **What the deploy stage invokes** → [[devops/09-infrastructure-as-code/index|Infrastructure as Code]]
 - **The pull-based alternative** → [[devops/11-delivery-and-advanced/01-gitops|GitOps]], where the cluster reconciles itself from git instead of CI pushing to it

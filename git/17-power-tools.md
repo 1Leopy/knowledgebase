@@ -9,7 +9,7 @@ id: e4c37a1b-9732-450f-af6f-1b9fd4eab157
 ## Before you start
 <!-- bite: bc50dcc4-077f-473d-a508-bf86880c8cb5 -->
 
-You need [[git/15-the-github-cli|The GitHub CLI (gh)]] done: release `v0.3.0` exists, and issue #1 asks for a Sunday menu. `ada-laptop` from [[git/08-remotes-and-collaboration|Remotes and Collaboration]] is used in Step 3.
+You need [[git/16-the-github-cli|The GitHub CLI (gh)]] done: release `v0.3.0` exists, and issue #1 asks for a Sunday menu. `ada-laptop` from [[git/09-remotes-and-collaboration|Remotes and Collaboration]] is used in Step 3.
 
 After this lesson you will be able to:
 
@@ -402,13 +402,13 @@ Try each one before you open the answer.
 
 A worktree is a second working folder on the same repository, `cherry-pick` copies one commit's change onto another branch, a patch carries a commit as a file, and a submodule pins another repository at one commit. You won't need them daily, but when you do, nothing else does the job.
 
-**Next:** [[git/17-hooks-and-signing|Hooks and Signing]]. The price check runs on GitHub, after you've pushed. Next you run it on your own laptop before every commit, and sign the menu's first full release.
+**Next:** [[git/18-hooks-and-signing|Hooks and Signing]]. The price check runs on GitHub, after you've pushed. Next you run it on your own laptop before every commit, and sign the menu's first full release.
 
 ## Related
 <!-- bite: 98143d97-dec3-473a-b61a-2218b333d0db -->
 
-- [[git/06-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
-- [[git/09-investigating-history|Investigating History]] — the diff options here extend `git diff`
+- [[git/07-rebasing|Rebasing]] — cherry-pick is the same replay machinery, one commit at a time
+- [[git/10-investigating-history|Investigating History]] — the diff options here extend `git diff`
 - [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] — `clone --recurse-submodules`
 - [[git/index|Git course map]]
 
@@ -417,4 +417,4 @@ A worktree is a second working folder on the same repository, `cherry-pick` copi
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Advanced. **Covers:** Submodules, worktrees, patch files and cherry-pick: the tools you reach for occasionally and want documented when you do. **Position:** Lesson 16 of 17, step 16 of the practice repository. Needs GitHub and `gh` (Steps 1 and 2).
+**Level:** Advanced. **Covers:** Submodules, worktrees, patch files and cherry-pick: the tools you reach for occasionally and want documented when you do. **Position:** Lesson 17 of 18, step 16 of the practice repository. Needs GitHub and `gh` (Steps 1 and 2).

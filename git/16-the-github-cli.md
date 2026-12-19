@@ -9,7 +9,7 @@ id: 51646469-0421-4d48-82c1-7be015f5ef66
 ## Before you start
 <!-- bite: bde9e987-e94b-4641-8c2f-0ed523afecae -->
 
-You need [[git/14-github-and-ci|GitHub as a Platform, and Git in CI]] done: the menu on GitHub as `origin`, with the price check and the ruleset on `main`.
+You need [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]] done: the menu on GitHub as `origin`, with the price check and the ruleset on `main`.
 
 After this lesson you will be able to:
 
@@ -89,7 +89,7 @@ gh repo view --web                                     # ...or just open it
 gh repo list <user> --limit 100                        # someone's repos
 ```
 
-`gh repo fork --clone` is the one that saves real work: it forks, clones your fork, and adds the original as `upstream` — the three-step setup from [[git/08-remotes-and-collaboration|Remotes and Collaboration]] done correctly by default.
+`gh repo fork --clone` is the one that saves real work: it forks, clones your fork, and adds the original as `upstream` — the three-step setup from [[git/09-remotes-and-collaboration|Remotes and Collaboration]] done correctly by default.
 
 ## Pull requests — the main event
 <!-- bite: 168a1db3-f8ca-4b30-b7bf-a5331779d322 -->
@@ -138,7 +138,7 @@ gh pr ready 42                     # draft → ready for review
 gh pr close 42
 ```
 
-`--auto` is worth knowing: it queues the merge behind the required status checks from [[git/14-github-and-ci|branch protection]], so you don't sit watching CI.
+`--auto` is worth knowing: it queues the merge behind the required status checks from [[git/15-github-and-ci|branch protection]], so you don't sit watching CI.
 
 ## Issues
 <!-- bite: de5cda44-4f01-4e8d-8e0e-43e5b4bb3b81 -->
@@ -184,7 +184,7 @@ gh release list
 gh release download v1.2.3
 ```
 
-`--generate-notes` is the payoff for the commit discipline in [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/11-tags-and-versioning|Tags and Versioning]].
+`--generate-notes` is the payoff for the commit discipline in [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — GitHub writes the changelog from your PR titles, so conventional commits turn directly into release notes. More on the versioning side in [[git/12-tags-and-versioning|Tags and Versioning]].
 
 ## `gh api` — the escape hatch
 <!-- bite: 7cb62e4e-3728-4a8c-bb01-9584b681e8a9 -->
@@ -419,14 +419,14 @@ Try each one before you open the answer.
 
 `git` talks to repositories; `gh` talks to GitHub: pull requests, checks, issues, releases and the raw API. Together they make the whole loop a few commands.
 
-**Next:** [[git/16-power-tools|Power Tools]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
+**Next:** [[git/17-power-tools|Power Tools]]. Your loop is smooth for one change at a time. Next, the tools for awkward moments: fixing a price while you're halfway through something else, copying one fix to an old release, and sending a commit as a file.
 
 ## Related
 <!-- bite: e41b0d4d-c8f0-4fcb-b8fd-08ce28098b89 -->
 
-- [[git/14-github-and-ci|GitHub as a Platform, and Git in CI]] — the rules `gh pr merge` has to satisfy
-- [[git/08-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
-- [[git/11-tags-and-versioning|Tags and Versioning]] — what `gh release create` is publishing
+- [[git/15-github-and-ci|GitHub as a Platform, and Git in CI]] — the rules `gh pr merge` has to satisfy
+- [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — the manual fork workflow `gh repo fork` automates
+- [[git/12-tags-and-versioning|Tags and Versioning]] — what `gh release create` is publishing
 - [[devops/05-ci-cd/12-troubleshooting-workflows|Troubleshooting Workflows]] — where `gh run view --log-failed` leads
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — the pipes and filters `--jq` output feeds into
 - [[git/index|Git course map]]
@@ -436,4 +436,4 @@ Try each one before you open the answer.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Pull requests, issues, releases, CI runs and the raw API, from the terminal — without the browser round-trip that breaks your flow. **Position:** Lesson 15 of 17, step 15 of the practice repository. Needs a GitHub account and `gh`.
+**Level:** Intermediate. **Covers:** `git` talks to a repository; `gh` talks to GitHub. Pull requests, issues, releases, CI runs and the raw API, from the terminal — without the browser round-trip that breaks your flow. **Position:** Lesson 16 of 18, step 15 of the practice repository. Needs a GitHub account and `gh`.

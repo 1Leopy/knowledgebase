@@ -456,7 +456,7 @@ git push origin v1.0.0
 
 The proxy picks it up on first request. For v2+, remember the module path has to gain `/v2` — either in a subdirectory or on a branch.
 
-That's the whole distribution model: a git tag. See [[git/11-tags-and-versioning|Tags and Versioning]] for what those tags should mean.
+That's the whole distribution model: a git tag. See [[git/12-tags-and-versioning|Tags and Versioning]] for what those tags should mean.
 
 The tag block is a **fragment** — a reader's own repository commands to run at release time, not executed here; the menu thread's module is named `menu` without a repository path, so there is nothing to tag in this lesson, and no release is claimed.
 
@@ -703,7 +703,7 @@ The menu programme now has an identity a stranger can build against: a declared 
 <!-- bite: facd4b13-8bd6-48a1-aae5-a4e5cd2679ce -->
 
 - [[backend/04-structuring-a-backend/03-organising-by-layer-vs-by-feature-1/index|Organising by Layer vs by Feature]] — the argument, in general
-- [[git/11-tags-and-versioning|Tags and Versioning]] — SemVer, which Go enforces structurally
+- [[git/12-tags-and-versioning|Tags and Versioning]] — SemVer, which Go enforces structurally
 - [[devops/05-ci-cd/10-pipeline-security|Securing the Pipeline]] — the checksum database in context
 - [[languages/01-java/03-tooling/01-build-tools|Java: Build Tools]] — Maven/Gradle, for contrast
 - [[languages/02-go/index|Go course map]]

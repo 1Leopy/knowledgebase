@@ -9,7 +9,7 @@ id: 350327ef-e32d-4446-9980-820c4207b70f
 ## Before you start
 <!-- bite: b91ba163-fd3d-46a9-a852-76f19c918f90 -->
 
-You need [[git/08-remotes-and-collaboration|Remotes and Collaboration]] done: `mama-put-menu` and `ada-laptop` in step, with commits from both of you.
+You need [[git/09-remotes-and-collaboration|Remotes and Collaboration]] done: `mama-put-menu` and `ada-laptop` in step, with commits from both of you.
 
 After this lesson you will be able to:
 
@@ -237,7 +237,7 @@ git blame prices.csv                # who last changed each line
 git shortlog -sn                    # commits per person
 ```
 
-Look at the jollof line in `git blame`. It should name the merge commit from lesson 05, not "Raise jollof rice to 1800": you typed 1700 while resolving that conflict, so the merge commit wrote that line.
+Look at the jollof line in `git blame`. It should name the merge commit from lesson 06, not "Raise jollof rice to 1800": you typed 1700 while resolving that conflict, so the merge commit wrote that line.
 
 **Done when:** you can answer: who added suya and on what day, and which commit set jollof rice to 1700.
 
@@ -377,12 +377,12 @@ Try each one before you open the answer.
 
 History answers questions: `log` with `-S` or a path finds when, `blame` finds who last touched a line, and `bisect` halves the search until one commit is left. A script that exits 0 or 1 lets bisect do it alone.
 
-**Next:** [[git/10-undoing-things|Undoing Things]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
+**Next:** [[git/11-undoing-things|Undoing Things]]. You can now find a bad commit. Next you undo things, including the mistakes that look permanent, in a drill where you break a repository on purpose.
 
 ## Related
 <!-- bite: a06523a0-fcc1-45ad-bc79-fd461814e793 -->
 
-- [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — good messages are what make `log` searchable at all
+- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — good messages are what make `log` searchable at all
 - [[git/git-troubleshooting|Troubleshooting]] — when investigation turns into recovery
 - [[devops/01-linux/03-file-operations|File Operations (Linux)]] — `grep` and pipes, which most of these commands feed into
 - [[git/index|Git course map]]
@@ -392,4 +392,4 @@ History answers questions: `log` with `-S` or a path finds when, `blame` finds w
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, `diff`, `blame`, `shortlog`, and `bisect` for finding the commit that broke something by binary search. **Position:** Lesson 9 of 17, step 9 of the practice repository. Scenario script: `git/data/make-bisect.sh`.
+**Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, `diff`, `blame`, `shortlog`, and `bisect` for finding the commit that broke something by binary search. **Position:** Lesson 10 of 18, step 9 of the practice repository. Scenario script: `git/data/make-bisect.sh`.

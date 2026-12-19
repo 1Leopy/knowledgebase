@@ -9,7 +9,7 @@ id: 615f55c0-1fb4-4ee7-96c5-9dccb734209f
 ## Before you start
 <!-- bite: ae001931-2f11-4734-9c94-5537204c2175 -->
 
-You need [[git/02-how-git-works|How Git Actually Works]] done: `mama-put-menu` has two commits, and the `lg` alias from [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] works.
+You need [[git/02-your-first-commits|Your First Commits]] done: `mama-put-menu` has two commits, and the `lg` alias from [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] works.
 
 After this lesson you will be able to:
 
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the three trees are
 <!-- bite: f7ac31c3-3ad2-483f-bb15-241fef76ef69 -->
 
-You have run `git add` and `git commit` since lesson 01 without looking between them, but a file can hold three different versions at once — the one in your folder, the one staged for the next commit, and the one in the last commit. Most Git commands are just choosing which two of those three to compare or move.
+You have run `git add` and `git commit` since lesson 02 without looking between them, but a file can hold three different versions at once — the one in your folder, the one staged for the next commit, and the one in the last commit. Most Git commands are just choosing which two of those three to compare or move.
 
 Those three places are the working directory, the index and HEAD. Learning to say which version sits where makes `git diff`, `git status` and `git reset` predictable instead of mysterious, which is why this is the most important model for understanding Git commands.
 
@@ -343,9 +343,9 @@ A file can be in three places at once: your folder, the staging area and the las
 ## Related
 <!-- bite: 78255e00-f2ae-4064-a094-8078eed9c7fb -->
 
-- [[git/02-how-git-works|How Git Actually Works]] — what the staging area is a binary file *of*
-- [[git/10-undoing-things|Undoing Things]] — `reset` is defined entirely in terms of these three trees
-- [[git/12-conventions-and-hygiene|Conventions and Hygiene]] — what to put in the message you just learned to write
+- [[git/05-how-git-works|How Git Actually Works]] — what the staging area is a binary file *of*
+- [[git/11-undoing-things|Undoing Things]] — `reset` is defined entirely in terms of these three trees
+- [[git/13-conventions-and-hygiene|Conventions and Hygiene]] — what to put in the message you just learned to write
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -353,4 +353,4 @@ A file can be in three places at once: your folder, the staging area and the las
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** The most important mental model in Git, and the staging, committing and `.gitignore` mechanics that sit on top of it. **Position:** Lesson 3 of 17, step 3 of the practice repository.
+**Level:** Beginner. **Covers:** The most important mental model in Git, and the staging, committing and `.gitignore` mechanics that sit on top of it. **Position:** Lesson 3 of 18, step 3 of the practice repository.

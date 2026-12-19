@@ -34,12 +34,23 @@ Think of a dated photo album of one folder on a shelf. Every time you save work,
 
 **Where the analogy stops working:** photographs cannot merge. Two people can change the same page in two albums, and Git must help you combine both versions and read the clashes honestly. That combining, and knowing when it is safe, is most of what this subject teaches after the basics.
 
+## The key ideas, before you start
+<!-- bite: 3826ed6d-c63d-4a1e-b1c5-0807628916bb -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson.
+
+1. **A commit is a snapshot.** Each save records every file as it was, plus who saved it and why, not just the lines that changed.
+2. **A file lives in three places.** Your folder, the staging area (what goes into the next commit), and the last commit. Most commands move a file between them.
+3. **A branch is a label pointing at a commit.** Making one is instant, so you try ideas on a branch and leave `main` safe.
+4. **Combining work is merging or rebasing.** Two lines of work join back together, and when both changed the same line, you decide what stays.
+5. **Almost nothing is lost.** Git keeps old commits around for weeks, so most mistakes on your own computer can be undone. The exception: never rewrite history someone else has already downloaded.
+
 ## What you'll learn in this subject
 <!-- bite: 027743c3-5002-4a2e-a8d5-be22fdbd00ba -->
 
-Read in order: installing and setting up Git comes first, because there is nothing to look inside until Git is installed and a repository exists. How Git works comes next, on the empty repository you made. The route falls into these groups:
+Read in order: installing and setting up Git comes first, then you use it straight away on the project. How Git works inside comes after Branching, once you have commits and branches of your own to look at. The route falls into these groups:
 
-- **The Basics**: **Installing and Setting Up Git**, **How Git Actually Works**, **The Three Trees** and **Branching**.
+- **The Basics**: **Installing and Setting Up Git**, **Your First Commits**, **The Three Trees**, **Branching** and **How Git Actually Works**.
 - **Combining Work**: **Merging**, **Rebasing**, **Merge vs Rebase** and **Remotes and Collaboration**.
 - **Looking Back and Fixing Mistakes**: **Investigating History**, **Undoing Things** and **Tags and Versioning**.
 - **Working with a Team**: **Conventions and Hygiene**, **Branching Strategies**, **GitHub as a Platform, and Git in CI** and **The GitHub CLI**.
@@ -78,14 +89,14 @@ Try each one before you open the answer.
 
    <details><summary>Answer</summary>
 
-   Model answer: lesson 01, Installing and Setting Up Git, comes first: it installs Git, tells it who you are and makes the empty project repository. Lesson 02, How Git Actually Works, follows it and shows what Git stores when you save.
+   Model answer: lesson 01, Installing and Setting Up Git, installs Git, tells it who you are and makes the empty project repository. Lesson 02, Your First Commits, saves the menu into it with `git add` and `git commit` and reads the history back. The look inside `.git` waits until lesson 05, after you have commits and branches to look at.
 
    </details>
 
 ## Before moving on
 <!-- bite: 9455580e-7781-47bc-8850-c12737f6457b -->
 
-**Done when** you can summarise Git in your own words: snapshots and history, the groups of the route in order, and why setting up Git comes before looking inside it.
+**Done when** you can summarise Git in your own words: snapshots and history, the groups of the route in order, and why you use Git before looking inside it.
 
 **Next:** [[git/01-installing-and-setting-up-git|Installing and Setting Up Git]] is the first lesson: getting Git onto your computer and ready to use.
 

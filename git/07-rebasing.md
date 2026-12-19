@@ -9,7 +9,7 @@ id: 90538810-ed41-4dd2-b3d5-549c6f4a9a66
 ## Before you start
 <!-- bite: 0c14d52b-20d9-4c12-bfcc-2814b98372d7 -->
 
-You need [[git/05-merging|Merging]] done: `main` holds the drinks, the weekend hours and the 1700 jollof price, and the side branches are deleted.
+You need [[git/06-merging|Merging]] done: `main` holds the drinks, the weekend hours and the 1700 jollof price, and the side branches are deleted.
 
 After this lesson you will be able to:
 
@@ -377,14 +377,14 @@ Try each one before you open the answer.
 
 Rebase replays your commits on top of another commit, so each one gets a new hash. Interactive rebase lets you squash, reword, reorder and drop them first. All of it is safe on commits nobody else has.
 
-**Next:** [[git/07-merge-vs-rebase|Merge vs Rebase]]. You've now combined work both ways. Next you put the two side by side on the same change and learn which one to reach for.
+**Next:** [[git/08-merge-vs-rebase|Merge vs Rebase]]. You've now combined work both ways. Next you put the two side by side on the same change and learn which one to reach for.
 
 ## Related
 <!-- bite: bf3bde7d-270a-4d31-93a4-b6e35e0c9bf9 -->
 
-- [[git/07-merge-vs-rebase|Merge vs Rebase]] — the rules for when this is safe
-- [[git/02-how-git-works|How Git Actually Works]] — why rewriting produces new SHAs
-- [[git/10-undoing-things|Undoing Things]] — the reflog is how you survive a bad rebase
+- [[git/08-merge-vs-rebase|Merge vs Rebase]] — the rules for when this is safe
+- [[git/05-how-git-works|How Git Actually Works]] — why rewriting produces new SHAs
+- [[git/11-undoing-things|Undoing Things]] — the reflog is how you survive a bad rebase
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -392,4 +392,4 @@ Rebase replays your commits on top of another commit, so each one gets a new has
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate → Advanced. **Covers:** What replaying commits actually does to their SHAs, interactive rebase as a history-editing tool, `fixup!` commits, and `--onto`. **Position:** Lesson 6 of 17, step 6 of the practice repository. Scenario script: `git/data/make-messy-branch.sh`.
+**Level:** Intermediate → Advanced. **Covers:** What replaying commits actually does to their SHAs, interactive rebase as a history-editing tool, `fixup!` commits, and `--onto`. **Position:** Lesson 7 of 18, step 6 of the practice repository. Scenario script: `git/data/make-messy-branch.sh`.

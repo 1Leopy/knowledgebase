@@ -9,7 +9,7 @@ id: 8cb6c959-1721-410f-b903-fab71084a958
 ## Before you start
 <!-- bite: aad2fa7f-2a6d-4530-8123-0b113ea42856 -->
 
-You need [[git/07-merge-vs-rebase|Merge vs Rebase]] done, and `mama-put-menu` on `main` with a clean working tree. No GitHub account is needed yet: this lesson's shared copy is a folder on your own computer.
+You need [[git/08-merge-vs-rebase|Merge vs Rebase]] done, and `mama-put-menu` on `main` with a clean working tree. No GitHub account is needed yet: this lesson's shared copy is a folder on your own computer.
 
 After this lesson you will be able to:
 
@@ -269,13 +269,13 @@ Try each one before you open the answer.
 
 A remote is another copy of the repository, and `origin/main` is your laptop's memory of where its `main` was at the last fetch. Fetch to see, merge or rebase to take, push to share; a rejected push just means "fetch first".
 
-**Next:** [[git/09-investigating-history|Investigating History]]. Two people now write to the menu. Next you ask the history questions that come with that: who added this, when, why, and which commit broke the prices.
+**Next:** [[git/10-investigating-history|Investigating History]]. Two people now write to the menu. Next you ask the history questions that come with that: who added this, when, why, and which commit broke the prices.
 
 ## Related
 <!-- bite: bbe1d025-52ab-4cce-9941-99339a3f1f24 -->
 
-- [[git/13-branching-strategies|Branching Strategies]] — the forking workflow in full
-- [[git/14-github-and-ci|GitHub as a Platform]] — the rules a remote enforces on push
+- [[git/14-branching-strategies|Branching Strategies]] — the forking workflow in full
+- [[git/15-github-and-ci|GitHub as a Platform]] — the rules a remote enforces on push
 - [[git/04-branching|Branching]] — tracking branches
 - [[git/index|Git course map]]
 
@@ -284,4 +284,4 @@ A remote is another copy of the repository, and `origin/main` is your laptop's m
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** `fetch` vs `pull`, pushing safely (including why `--force-with-lease` exists), and the fork + upstream workflow. **Position:** Lesson 8 of 17, step 8 of the practice repository.
+**Level:** Beginner → Intermediate. **Covers:** `fetch` vs `pull`, pushing safely (including why `--force-with-lease` exists), and the fork + upstream workflow. **Position:** Lesson 9 of 18, step 8 of the practice repository.

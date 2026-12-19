@@ -428,7 +428,7 @@ Easy, and it makes your build depend on the distro. Version pinning is whatever 
 
 That pair is a fragment: nothing was downloaded or compiled under it here. The rule it teaches — one translation unit defines the implementation, every other just includes the declarations — is the same exactly-once discipline lesson 02 built for ordinary functions.
 
-**4. Git submodules** — `git submodule add`, then `add_subdirectory()`. Works; submodules are their own source of friction. → [[languages/03-rust/index|`git/16-power-tools`]] covers submodules. Labelled fragment here: no submodule was added or built in `menu/`.
+**4. Git submodules** — `git submodule add`, then `add_subdirectory()`. Works; submodules are their own source of friction. → [[languages/03-rust/index|`git/17-power-tools`]] covers submodules. Labelled fragment here: no submodule was added or built in `menu/`.
 
 ## Dependencies — the honest state: continued, continued
 <!-- bite: bd6bd760-5d59-4fc5-959a-2dda434cf3af -->

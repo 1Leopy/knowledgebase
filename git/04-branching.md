@@ -39,10 +39,10 @@ Six commits on `main`; `menu.md` and `prices.csv` hold the everyday menu. Nothin
 ## Terms used in branching
 <!-- bite: 3fd59ca2-0bb0-433c-9bb2-c977cc3d6efb -->
 
-1. **Branch**: A ref pointing at a commit, usually under `.git/refs/heads/`. Commits made while you are on it move it forward.
+1. **Branch**: A name pointing at a commit. Commits made while you are on it move it forward.
 2. **Current branch**: The branch HEAD points at, the one you are standing on. Switching branches rewrites your folder to match its last commit.
 3. **Tracking branch**: A tracking branch is also known as an **upstream branch**. It is a local branch with a relationship to a remote branch, so it knows where to push and pull by default.
-4. **Detached HEAD**: The state where HEAD points directly at a commit hash, not at a branch. New commits belong to no branch until you make one there.
+4. **Detached HEAD**: The state where HEAD points directly at a commit ID, not at a branch. New commits belong to no branch until you make one there.
 5. **Diverged branches**: Two branches that each have commits the other does not, since a shared base commit. Their histories have forked.
 
 ## Branch commands
@@ -73,7 +73,7 @@ git switch -                   # Switch to previous branch
 # Create branch from specific point
 git checkout -b feature main          # Branch from main
 git checkout -b feature v1.2.0        # Branch from tag
-git checkout -b feature a1b2c3d       # Branch from commit SHA
+git checkout -b feature a1b2c3d       # Branch from a commit ID
 ```
 
 ## Tracking branches
@@ -102,7 +102,7 @@ git branch -vv
 ## Detached HEAD
 <!-- bite: 6c8b4f41-9763-4494-920b-911524378a78 -->
 
-Detached HEAD means HEAD points directly to a commit SHA, not to a branch. Any commits you make won't belong to any branch and can be garbage-collected.
+Detached HEAD means HEAD points directly to a commit ID, not to a branch. Any commits you make won't belong to any branch and can be garbage-collected.
 
 ```bash
 git checkout a1b2c3d            # Detach HEAD at this commit
@@ -260,14 +260,14 @@ Try each one before you open the answer.
 
 A branch is a name pointing at a commit, and `HEAD` says which branch you're on. Making a branch costs nothing; switching rewrites your folder to match that branch.
 
-**Next:** [[git/05-merging|Merging]]. You have two finished side branches. Next you bring both into `main`, and then cause a real conflict and fix it.
+**Next:** [[git/05-how-git-works|How Git Actually Works]]. You've made commits and branches for three lessons. Next you open `.git` and see what those commands actually wrote: why a branch costs nothing, and why an unchanged file is stored only once.
 
 ## Related
 <!-- bite: 0d3ad197-2135-45e0-b10b-a463ce2cedaa -->
 
-- [[git/05-merging|Merging]] — bringing a branch back
-- [[git/13-branching-strategies|Branching Strategies]] — the team patterns these commands serve
-- [[git/08-remotes-and-collaboration|Remotes and Collaboration]] — where tracking branches point
+- [[git/06-merging|Merging]] — bringing a branch back
+- [[git/14-branching-strategies|Branching Strategies]] — the team patterns these commands serve
+- [[git/09-remotes-and-collaboration|Remotes and Collaboration]] — where tracking branches point
 - [[git/index|Git course map]]
 
 ## About this lesson
@@ -275,4 +275,4 @@ A branch is a name pointing at a commit, and `HEAD` says which branch you're on.
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner. **Covers:** Creating, listing, switching and deleting branches; tracking branches and what `ahead`/`behind` mean; and how to get out of a detached HEAD. **Position:** Lesson 4 of 17, step 4 of the practice repository.
+**Level:** Beginner. **Covers:** Creating, listing, switching and deleting branches; tracking branches and what `ahead`/`behind` mean; and how to get out of a detached HEAD. **Position:** Lesson 4 of 18, step 4 of the practice repository.
