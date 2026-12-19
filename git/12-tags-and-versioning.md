@@ -51,8 +51,10 @@ When your phone says an app updated from 4.1 to 5.0, that version number came fr
 
 **Annotated tag** — a full Git object with tagger name, email, date, message, and optionally a GPG signature. Use for releases.
 
-## Lightweight vs annotated tags: lightweight
+## Making and listing tags
 <!-- bite: 1ca4b055-8ea7-4d49-991d-882958c7738c -->
+
+These commands make each kind of tag, then list and inspect the tags you have.
 
 ```bash
 # Lightweight
@@ -63,7 +65,7 @@ git tag v1.0.0 a1b2c3d                 # Tag a specific commit
 git tag -a v1.0.0 -m "Release 1.0.0"  # Annotated tag
 git tag -a v1.0.0 a1b2c3d -m "Release 1.0.0"  # Specific commit
 
-# Signed (requires GPG setup — see 16-hooks-and-signing)
+# Signed (requires GPG setup — see lesson 18, Hooks and Signing)
 git tag -s v1.0.0 -m "Release 1.0.0"
 
 # Listing tags
@@ -73,7 +75,14 @@ git tag -n                             # List with tag messages
 
 # Inspecting
 git show v1.0.0                        # Show tag and tagged commit
+```
 
+## Pushing, deleting and checking out tags
+<!-- bite: 706fc4cc-4574-4b07-adb2-8e1d2144de96 -->
+
+A tag stays on your computer until you push it. These commands push tags, delete them, and open the code as it was at a tag.
+
+```bash
 # Pushing tags
 git push origin v1.0.0                 # Push specific tag
 git push origin --tags                 # Push all tags
@@ -134,6 +143,8 @@ The contract: if you depend on `^1.2.3` (npm) or `~>1.2` (bundler), you expect `
 ## Tagging releases with Git
 <!-- bite: c5a4907a-6b92-4a0f-8cf9-aa176edae3ba -->
 
+A release gets an annotated tag, with a message listing what changed in it.
+
 ```bash
 # Annotated tag for releases (recommended — stores tagger, date, message)
 git tag -a v1.2.3 -m "Release 1.2.3
@@ -147,7 +158,14 @@ git tag -s v1.2.3 -m "Release 1.2.3"
 
 # Tag a specific commit (not HEAD)
 git tag -a v1.2.3 a1b2c3d -m "Release 1.2.3"
+```
 
+## Tagging releases with Git: sharing and managing them
+<!-- bite: 68b3eb33-e09c-4b9d-ac43-e1eb1db2c1e7 -->
+
+Once the release is tagged, you push the tag so others see it, and list, delete or check it out the same way as any tag.
+
+```bash
 # Push tags
 git push origin v1.2.3      # push specific tag
 git push origin --tags      # push all tags
