@@ -346,6 +346,4 @@ Hooks run your checks at the moment you commit, so mistakes never reach a push; 
 ## About this lesson
 <!-- bite: f3de3637-3cc4-4a71-bd9f-d0d6c3de4790 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Advanced. **Covers:** Automating checks at commit and push time: client-side and server-side hooks, and Husky. Part 1 of 2 on hooks and signing. **Position:** Lesson 27 of 28, the first half of the last step of the practice repository.

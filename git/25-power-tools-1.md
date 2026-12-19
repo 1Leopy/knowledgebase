@@ -112,7 +112,7 @@ git switch -c feat/sunday-menu
 printf '\n## Sunday\n\n- Jollof rice and chicken\n' >> menu.md
 ```
 
-Now beans should be 900, today. Instead of stashing, open a second folder on a new branch:
+Now a customer points out that beans, on the menu since lesson 04, has no price: it should be 900, today. Instead of stashing, open a second folder on a new branch:
 
 ```bash
 git fetch
@@ -122,10 +122,10 @@ cd ../menu-hotfix
 
 **Done when:** `git worktree list` shows two folders, and `git status` in `menu-hotfix` is clean.
 
-## Step 1: fix it in the second folder
+## Step 2: fix it in the second folder
 <!-- bite: 07416480-9fbe-4ede-a206-b4602e49d775 -->
 
-In `~/git-practice/menu-hotfix`, change `beans,800` to `beans,900`, check, commit `fix: beans is 900`, then `git push -u origin HEAD && gh pr create --fill && gh pr checks --watch && gh pr merge --squash`.
+In `~/git-practice/menu-hotfix`, add `beans,900` to the end of `prices.csv`, check, commit `fix: beans is 900`, then `git push -u origin HEAD && gh pr create --fill && gh pr checks --watch && gh pr merge --squash`.
 
 ```bash
 cd ../mama-put-menu
@@ -136,7 +136,7 @@ git status                    # your Sunday edit is still here
 
 **Done when:** the fix is merged on GitHub and `git status` still shows `menu.md` modified.
 
-## Step 2: copy the fix to the old release
+## Step 3: copy the fix to the old release
 <!-- bite: 2e6c2560-a436-4886-a313-b0b583c40803 -->
 
 Someone still prints menus from `v0.3.0`. Give that release the fix too:
@@ -162,7 +162,7 @@ Find the hash with `git log --oneline -3 origin/main`. `cherry-pick` makes a new
 ```text
 mama-put-menu/                 on feat/sunday-menu
 ├── menu.md                    + Sunday section, not committed yet
-├── prices.csv                 beans 900 (from main)
+├── prices.csv                 no beans yet: the fix is on main, not this branch
 └── ...
 ```
 

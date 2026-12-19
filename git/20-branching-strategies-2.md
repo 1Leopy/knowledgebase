@@ -330,6 +330,4 @@ A branching strategy is a team's agreement about how work reaches `main`. Pick t
 ## About this lesson
 <!-- bite: 7376cf51-31b3-4d88-9a05-76b74a1557ef -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Intermediate. **Covers:** GitFlow and trunk-based development, what each optimises for, and choosing between all four strategies. Part 2 of 2 on branching strategies. **Position:** Lesson 20 of 28; its step is on paper, so the practice repository doesn't change.

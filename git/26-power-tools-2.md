@@ -190,7 +190,7 @@ git submodule status
 
 The `-c protocol.file.allow=always` is needed only because this submodule is a folder on your disk; Git blocks that by default for safety. A GitHub URL wouldn't need it.
 
-**Done when:** `git submodule status` shows `recipes` at a hash, and `.gitmodules` exists. Then clear it away: `git switch feat/sunday-menu`, `git branch -D try/submodule`, `rm -rf recipes .git/modules/recipes`.
+**Done when:** `git submodule status` shows `recipes` at a hash, and `.gitmodules` exists. Then clear it away: `git switch feat/sunday-menu`, `git branch -D try/submodule`, `rm -rf recipes .git/modules/recipes`. The switch warns `unable to rmdir 'recipes': Directory not empty`: Git leaves the submodule's files behind, which is what the `rm -rf` clears.
 
 ## Your repo so far
 <!-- bite: 258631ba-60de-4f4d-9fa1-6d86b73714d2 -->
@@ -198,7 +198,7 @@ The `-c protocol.file.allow=always` is needed only because this submodule is a f
 ```text
 mama-put-menu/                 on feat/sunday-menu
 ├── menu.md                    + Sunday section
-├── prices.csv                 beans 900 (from main)
+├── prices.csv                 no beans yet: the fix is on main, not this branch
 └── ...
 ```
 
@@ -279,7 +279,5 @@ A worktree is a second working folder on the same repository, `cherry-pick` copi
 
 ## About this lesson
 <!-- bite: 1127e8b3-160a-415c-a747-1955e54926f1 -->
-
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
 **Level:** Advanced. **Covers:** Advanced diff, patch files with `format-patch` and `git am`, and submodules. Part 2 of 2 on Git's power tools. **Position:** Lesson 26 of 28, step 17 of the practice repository continued.

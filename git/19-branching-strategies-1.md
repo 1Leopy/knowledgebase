@@ -364,6 +364,4 @@ A branching strategy is a team's agreement about how work reaches `main`. GitHub
 ## About this lesson
 <!-- bite: 4d889b7f-2cac-4e18-a2e0-7f7536403fc8 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Intermediate. **Covers:** GitHub Flow, the forking workflow, and the branch naming convention that goes with them. Part 1 of 2 on branching strategies. **Position:** Lesson 19 of 28, step 13 of the practice repository.
