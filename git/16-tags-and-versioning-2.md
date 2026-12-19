@@ -161,10 +161,10 @@ From that, write `CHANGELOG.md` by hand:
 - Added ofada rice (2000 naira).
 
 ## 0.1.0
-- First menu: rice, swallow, drinks and soups, with a price checker.
+- First menu: rice, drinks and soups, with a price checker.
 ```
 
-Commit it with `git commit -m "Add a changelog"` and push.
+It's a new file, so add it before you commit: `git add CHANGELOG.md`, then `git commit -m "Add a changelog"` and `git push`.
 
 **Done when:** `git log --oneline -1` shows the changelog commit, and `git describe` now says `v0.2.0-1-g...`.
 
@@ -254,7 +254,5 @@ Version numbers promise something: major breaks, minor adds, patch fixes. A chan
 
 ## About this lesson
 <!-- bite: 79a08da3-d88a-4876-a3a3-b4b621255a84 -->
-
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
 **Level:** Intermediate. **Covers:** The semantic versioning contract, tagging and pushing releases, and writing a changelog between two tags. Part 2 of 2 on tags and versioning. **Position:** Lesson 16 of 28, step 11 of the practice repository continued.

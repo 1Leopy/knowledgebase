@@ -349,6 +349,4 @@ A good message says what kind of change it is, what it does in under 50 characte
 ## About this lesson
 <!-- bite: 76fc933e-f994-4658-a222-8d454fa03ca0 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Beginner → Intermediate. **Covers:** Conventional Commits, what makes a commit message worth reading, and automating versions and changelogs from commit types. Part 1 of 2 on conventions and hygiene. **Position:** Lesson 17 of 28, step 12 of the practice repository.

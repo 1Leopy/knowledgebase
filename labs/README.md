@@ -160,10 +160,6 @@ Lessons are written first and run later ([[COURSE-STANDARD#8. Hands-on by defaul
 | [[machine-learning/02-python-and-data-tools/07-visualisation-1/index\|Visualisation 1]] | `python3 labs/run.py visualisation-1` | uv (installs pandas, matplotlib); check the two saved PNGs by eye |
 | [[machine-learning/02-python-and-data-tools/08-visualisation-2/index\|Visualisation 2]] | `python3 labs/run.py visualisation-2` | uv (installs pandas, seaborn); check plots/eda.png by eye |
 | [[research/14-figures-tables-and-presenting-data-2\|Figures, Tables and Presenting Data 2: Readable Figures, Drawn from Data]] | `python3 labs/run.py weather-figures` | uv (installs matplotlib); look at the two saved figures by eye |
-| [[git/15-tags-and-versioning-1\|Tags and Versioning 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/16-tags-and-versioning-2\|Tags and Versioning 2]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/17-conventions-and-hygiene-1\|Conventions and Hygiene 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/18-conventions-and-hygiene-2\|Conventions and Hygiene 2]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/19-branching-strategies-1\|Branching Strategies 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/20-branching-strategies-2\|Branching Strategies 2]] | the step is on paper; check the answer against the lesson | none |
 | [[git/21-github-and-ci-1\|GitHub and CI 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | a GitHub account |
