@@ -280,6 +280,8 @@ git rebase -i --autosquash main
 
 `:/Add asun` means "the newest commit whose message contains *Add asun*". The rebase todo list opens with the fixup already moved under "Add asun" and marked `fixup`. Save without changing anything. The rebase then stops with a conflict in `specials.md`: the fixup was written against the finished file, whose later specials are not in the rebuilt "Add asun" commit yet. Resolve it by keeping only the header and the Asun line — now at 2700 — and deleting the other specials and the markers from this stage (later commits add them back), then `git add specials.md` and `git rebase --continue`.
 
+It stops once more, at "Add pepper soup": that commit adds its line right under the Asun line, and the Asun line has just changed, so Git won't guess. Keep both lines, Asun at 2700 and the pepper soup line under it, then `git add specials.md` and `git rebase --continue` again. Ofada rice and small chops go through by themselves.
+
 **Done when:** still 4 commits, and `git show ":/Add asun"` shows 2700.
 
 ## Your repo so far
@@ -388,7 +390,5 @@ Rebase replays your commits on top of another commit, so each one gets a new has
 
 ## About this lesson
 <!-- bite: ceec7cf2-9e2c-4323-97fa-e8df571d2da2 -->
-
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
 **Level:** Intermediate → Advanced. **Covers:** What replaying commits actually does to their SHAs, interactive rebase as a history-editing tool, `fixup!` commits, and `--onto`. **Position:** Lesson 8 of 28, step 6 of the practice repository. Scenario script: `git/data/make-messy-branch.sh`.

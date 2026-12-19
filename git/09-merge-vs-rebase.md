@@ -346,6 +346,4 @@ Merge keeps what really happened, forks and all; rebase rewrites it into a strai
 ## About this lesson
 <!-- bite: 0f4f2ab2-b407-45e1-85f2-9ad18ea00b29 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Intermediate. **Covers:** The honest answer to the most-argued question in Git: the tradeoff, the cases for each, the rules a team can actually hold to, and a decision flowchart. **Position:** Lesson 9 of 28, step 7 of the practice repository (experiments in throwaway clones).

@@ -6,7 +6,7 @@
 #
 #   bash make-bisect.sh              # makes ./bisect-practice
 #
-# Used in git/10-investigating-history.
+# Used in git/12-investigating-history-2.
 set -euo pipefail
 dir="${1:-bisect-practice}"
 if [ -e "$dir" ]; then echo "$dir already exists: delete it or pass another name"; exit 1; fi

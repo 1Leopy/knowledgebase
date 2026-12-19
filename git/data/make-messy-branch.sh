@@ -6,7 +6,7 @@
 #
 #   bash make-messy-branch.sh            # makes ./messy-branch
 #
-# Used in git/07-rebasing.
+# Used in git/08-rebasing.
 set -euo pipefail
 dir="${1:-messy-branch}"
 if [ -e "$dir" ]; then echo "$dir already exists: delete it or pass another name"; exit 1; fi

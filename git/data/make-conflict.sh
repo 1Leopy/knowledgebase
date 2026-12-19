@@ -3,9 +3,9 @@
 # changed the jollof rice price. Merge price-rise into main to get the conflict.
 #
 #   bash make-conflict.sh            # makes ./conflict-practice
-#   bash make-conflict.sh try-again  # makes ./try-again
+#   bash make-conflict.sh again      # makes ./again
 #
-# Used in git/06-merging. Safe to run as often as you like: it only makes a new folder.
+# Used in git/07-merging. Safe to run as often as you like: it only makes a new folder.
 set -euo pipefail
 dir="${1:-conflict-practice}"
 if [ -e "$dir" ]; then echo "$dir already exists: delete it or pass another name"; exit 1; fi

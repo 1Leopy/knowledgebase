@@ -219,7 +219,7 @@ Git should stop with `CONFLICT (content): Merge conflict in prices.csv`.
 
 **Done when:** `git status` lists `prices.csv` under "Unmerged paths".
 
-## Step 3: reading the conflict
+## Step 4: reading the conflict
 <!-- bite: b0251965-ee88-4a19-bd2d-e587dc35e66b -->
 
 Open `prices.csv`. Because of `zdiff3`, you should see all three versions:
@@ -251,7 +251,7 @@ The conflict from Step 3, with all three versions of the one line:
 
 ![Three boxes for the jollof line, HEAD on main at 1600, the shared merge base at 1500, and price-rise at 1800, all pointing at a fourth box where you decide on 1700 and commit.](images/git-merge-conflict.svg)
 
-## Step 4: more conflicts from the scenario script
+## Step 5: more conflicts from the scenario script
 <!-- bite: 37645fa0-9032-4f62-8e1f-bbcb6a44edb6 -->
 
 Practise until it's boring. Download the script once:
@@ -364,7 +364,5 @@ A merge finds the commit both branches started from, compares each side with it,
 
 ## About this lesson
 <!-- bite: 3ee9792d-77fc-46e3-8b0b-9e83927d9340 -->
-
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
 **Level:** Intermediate. **Covers:** Fast-forward vs three-way merges, reading and resolving conflict markers, and the merge strategies beyond the default. **Position:** Lesson 7 of 28, step 5 of the practice repository. Scenario script: `git/data/make-conflict.sh`.
