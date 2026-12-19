@@ -38,6 +38,17 @@ Picture the whiteboard on the wall of the Mama Put kitchen, right beside the ord
 
 **Where the analogy stops working:** a whiteboard cannot be wiped by accident and rediscovered later, while Redis data lives in memory and needs deliberate choices about saving, copying and letting things expire. This subject teaches those choices, and keeps one rule throughout: here Redis is the fast lane beside PostgreSQL, never the record of what Mama Put sold.
 
+## The key ideas, before you start
+<!-- bite: 38130bf7-8aac-40f8-8ab7-7783671e190d -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Everything lives in memory.** That is why it is so fast, and why it usually sits beside a main database as a cache rather than replacing it (lessons 06 and 10).
+2. **Every value sits under a key, and values have shapes.** A key can hold plain text, a list, a set, a ranking, a small record or a stream of events (lesson 02).
+3. **You find things by key name, not by searching.** There are no queries across the data, so choosing good key names is most of the design (lesson 04).
+4. **Commands run one at a time.** Redis finishes each command before starting the next, so a counter never loses a count when many people update it at once (lesson 05).
+5. **Saving to disk is a choice you make.** It can take snapshots, keep a record of every write, or neither, and a cache can afford to lose its data while a queue cannot (lessons 06 and 08).
+
 ## What you'll learn in this subject
 <!-- bite: 7f809e43-a977-4e5c-b726-afd52de42758 -->
 

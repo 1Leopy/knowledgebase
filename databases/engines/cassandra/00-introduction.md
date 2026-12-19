@@ -38,6 +38,17 @@ Picture a chain of busy Mama Put branches, each with its own order counter and i
 
 **Where the analogy stops working:** paper slips do not reconcile themselves, and a branch cannot be allowed to invent its own filing system. Cassandra decides in advance which machine holds which rows, how copies are kept in step, and which questions a table was built to answer quickly — and refuses the rest, which is the habit this subject teaches you to design around.
 
+## The key ideas, before you start
+<!-- bite: 8c9bbaef-8687-48ff-a456-3b24fd19d553 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Every node is equal.** There is no leader: any machine accepts a write, and the data is spread around all of them (lesson 07).
+2. **The partition key decides where a row lives.** All rows with the same partition key are stored together on the same machines (lesson 02).
+3. **Tables are designed from the questions backwards.** You make one table per question, copying data between tables is normal, and a question that ignores the partition key is refused (lessons 02 and 03).
+4. **You choose how many copies must agree.** Each read or write says whether one copy, most copies or all copies must answer (lesson 05).
+5. **Writes are appended now and tidied later.** A write goes to a log and to memory at once, and later gets flushed to files that are merged in the background (lesson 06).
+
 ## What you'll learn in this subject
 <!-- bite: 3abeddb5-82b5-4683-92aa-2c27c4d95bc3 -->
 

@@ -38,6 +38,17 @@ Picture a food truck with one well-organised ring binder riding in the cab. The 
 
 **Where the analogy stops working:** a binder is read slowly by one person at a time, while SQLite still answers SQL questions, keeps records safe when writing, and must be honest about its single-writer limit. Copying a file is easy, but this subject also teaches backing it up and using it from a backend without fooling yourself.
 
+## The key ideas, before you start
+<!-- bite: c7add0c9-04b2-4640-a714-ec8843515657 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The whole database is one file.** There is no server: your program opens the file directly, and the database goes wherever the file goes (lesson 01).
+2. **Column types are a preference unless you ask for strict.** An ordinary table accepts a value of another type; a strict table refuses it (lesson 02).
+3. **It speaks ordinary SQL, sped up by indexes.** Queries and indexes work much as they do in bigger engines, so what you learn here carries over (lessons 03 and 04).
+4. **Many readers, one writer.** Any number of connections can read at once, but only one can write at a time, so writes are kept short (lesson 05).
+5. **A journal keeps the file safe.** Changes go to a journal or write-ahead log first, so a crash in the middle of a write leaves the file whole, and copies are made with a safe backup rather than a plain file copy (lessons 06 to 08).
+
 ## What you'll learn in this subject
 <!-- bite: dba56a83-91c6-4bd0-bccf-8a98467f211f -->
 

@@ -38,6 +38,17 @@ Picture a busy takeaway counter with a well-kept order book behind it. Every ord
 
 **Where the analogy stops working:** a paper order book cannot answer questions across thousands of past orders, cannot keep many writers from stepping on each other, and cannot make backup copies spread across machines. MySQL does those jobs in software, and this subject follows it from a first connection to running it properly.
 
+## The key ideas, before you start
+<!-- bite: f11b172b-cede-4764-84d7-396bcf65be91 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Data lives in tables, kept by a storage engine.** Tables hold rows with the same columns, and underneath, a part called the storage engine (InnoDB by default) keeps them on disk (lesson 02).
+2. **It speaks SQL with its own accent.** Most of what you know from SQL works, but some spellings and behaviours differ from PostgreSQL (lesson 03).
+3. **Rows are kept in primary-key order.** Looking a row up by its primary key is the fastest path, and every other index points back to that key (lesson 04).
+4. **A transaction is all or nothing.** An order and its payment are saved together or not at all, and locks stop two writers spoiling each other's work (lesson 05).
+5. **Copies follow a log of changes.** MySQL records every change in its binary log, so other machines replay it to stay in step, and a backup can roll forward to a chosen moment (lessons 07 and 08).
+
 ## What you'll learn in this subject
 <!-- bite: 218bc934-4514-4c85-a95f-926425db952c -->
 

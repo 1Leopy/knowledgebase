@@ -38,6 +38,17 @@ Picture the back office of a busy restaurant. There are bound ledgers for the me
 
 **Where the analogy stops working:** real ledgers are read by people, while PostgreSQL is driven by SQL, keeps several kinds of indexes, and has to stay correct when many writers arrive at once. The subject takes those differences one lesson at a time rather than pretending a paper book is a running server.
 
+## The key ideas, before you start
+<!-- bite: 3095bc80-feb1-43c6-bb56-92f2f90b3997 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Data lives in tables of rows.** Each table holds one kind of thing, such as dishes, customers or orders, and every row has the same columns (lesson 02).
+2. **You say what you want, and it works out how.** You ask in SQL for the answer, and PostgreSQL's planner chooses the route to it (lesson 03).
+3. **An index is a shortcut to rows.** Without one, PostgreSQL reads the whole table; with the right one, it goes straight to the rows it needs (lesson 04).
+4. **A transaction is all or nothing.** An order and its payment are saved together or not at all, even when many people write at once (lesson 05).
+5. **Every change goes into a log first.** That log is what brings it back after a crash, keeps copies on other machines up to date, and lets you restore to an earlier moment (lessons 06 to 08).
+
 ## What you'll learn in this subject
 <!-- bite: d8f16003-ae59-42a0-8759-f5dbaef78534 -->
 

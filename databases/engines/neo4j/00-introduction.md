@@ -38,6 +38,17 @@ Picture a wall map in the Mama Put office. Each customer, dish and order is a pi
 
 **Where the analogy stops working:** string on a wall tangles, cannot be searched, and cannot be counted safely when two people edit it at once. Neo4j stores the connections themselves as data, so following them is a query the engine answers directly — and this subject teaches modelling those connections honestly, in lessons written without running a server.
 
+## The key ideas, before you start
+<!-- bite: 8e607f0a-5e87-4784-aee5-9005ae840a19 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Things are nodes, connections are relationships.** A customer and a dish are nodes, "ordered" is the relationship between them, and both can carry properties (lesson 02).
+2. **Relationships are stored, not worked out.** Each node points straight at its neighbours, so following a connection needs no join (lesson 06).
+3. **You ask by describing a shape.** You describe the pattern you want, such as a customer who ordered a dish, and Neo4j finds every match (lesson 03).
+4. **A path can be any length.** One question can follow connections two, five or any number of steps deep, such as friends of friends of friends (lesson 03).
+5. **An index finds where to start.** An index finds the starting nodes quickly, and from there Neo4j walks the relationships (lesson 04).
+
 ## What you'll learn in this subject
 <!-- bite: b7af85e1-cd63-4bf7-b443-a0957c816e68 -->
 

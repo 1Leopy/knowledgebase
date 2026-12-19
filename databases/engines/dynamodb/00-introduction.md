@@ -38,6 +38,17 @@ Picture a wall of labelled pigeonholes behind the Mama Put counter. Staff decide
 
 **Where the analogy stops working:** pigeonholes do not charge by the handful, spread across a huge building, or refuse a badly labelled request. DynamoDB makes an unplanned question expensive, so this subject designs keys from the questions first.
 
+## The key ideas, before you start
+<!-- bite: dc28adff-0d6e-452e-96d5-0d4b2e9ac9bb -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **You talk to a service, not a server you run.** Amazon runs DynamoDB and you send it requests; on your laptop a local stand-in plays its part (lesson 01).
+2. **Every item is found by its keys.** The partition key, and the optional sort key, are the fast way in; there is no other quick route (lesson 02).
+3. **The table is designed from the questions.** You list every question Mama Put must answer first, then shape the keys so each one is a key lookup, because reading the whole table is slow and costly (lessons 02 and 03).
+4. **Other questions need extra indexes.** A secondary index is a second copy of the data, keyed a different way, for a question the main keys cannot answer (lesson 04).
+5. **You pay for every read and write.** Capacity, set in advance or charged as you go, decides both the bill and when requests get slowed down (lessons 06 and 09).
+
 ## What you'll learn in this subject
 <!-- bite: ae6e2c90-c6ed-48d9-8992-c38605d6529a -->
 

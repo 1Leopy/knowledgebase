@@ -37,6 +37,17 @@ Picture the index at the back of a fat cookbook. The recipes themselves sit in p
 
 **Where the analogy stops working:** a printed index never changes, while menus change daily and must be re-indexed, kept in step with the kitchen's real order book, and copied across machines. Here PostgreSQL stays that order book, and Elasticsearch is a rebuildable search copy beside it — a habit this subject teaches from the first index to keeping the copy in sync.
 
+## The key ideas, before you start
+<!-- bite: d672d06c-f747-494c-8717-6d5de390711e -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **It holds a search copy, not the main records.** Mama Put's orders stay in PostgreSQL; Elasticsearch keeps a copy built for searching, and can be rebuilt from it (lessons 02, 08 and 10).
+2. **An inverted index maps words to documents.** Like the index at the back of a book, it lists each word and where it appears, after text is split into words and lowercased so "Jollof Rice" matches "jollof" (lesson 04).
+3. **Results come ranked by relevance.** A text search does not just say yes or no; it puts the best match first (lesson 03).
+4. **New documents show up after a short pause.** A document becomes searchable at the next refresh, usually within a second, which is why it is called near real time (lessons 05 and 06).
+5. **An index is split into shards, each with copies.** Shards spread the data across machines, and copies keep it searchable when one machine fails (lesson 07).
+
 ## What you'll learn in this subject
 <!-- bite: f0170616-97e4-4481-8e83-c555b60723d8 -->
 

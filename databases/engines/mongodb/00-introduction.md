@@ -38,6 +38,17 @@ Picture a stack of order cards on the Mama Put counter. Each card is one order, 
 
 **Where the analogy stops working:** paper cards cannot be searched, counted and grouped quickly across thousands of orders, and loose cards can be lost or copied badly. MongoDB keeps the document shape in software, with queries and indexes over those documents, and this subject teaches when to keep related facts inside one document and when to point to another.
 
+## The key ideas, before you start
+<!-- bite: 189b5dd2-ff82-41c9-a133-204bcdde0f23 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A record is a document.** Each one is JSON-like, with fields that can hold lists and other documents, and documents of one kind sit together in a collection (lesson 02).
+2. **Embed what you read together, reference what you share.** An order can carry its items inside it, while the customer stays a separate document the order points to (lesson 02).
+3. **You find documents, then reshape them in stages.** A query picks the documents, and a pipeline of steps filters, groups and sorts them into a report (lesson 03).
+4. **One document is always written whole.** A change to a single document never half-happens; writing across several documents needs a transaction, which costs more (lesson 05).
+5. **Copies stay in step in a replica set.** Several servers hold the same data, one takes the writes, and another takes over if it fails (lesson 07).
+
 ## What you'll learn in this subject
 <!-- bite: d3f52789-e8f9-43d0-a65b-82dbae714550 -->
 
