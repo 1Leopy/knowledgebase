@@ -157,7 +157,7 @@ You can follow any sequence of events through the transition table and say which
 ## Do it in your tool
 <!-- bite: 98971aeb-6479-43b1-9fc6-2bced50df4da -->
 
-- [[game-development/libraries/canvas-threejs/15-screens-menus-and-the-hud/index|Canvas and Three.js: Screens, Menus and the HUD]]
+- [[game-development/libraries/canvas-threejs/16-screens-menus-and-the-hud/index|Canvas and Three.js: Screens, Menus and the HUD]]
 
 ## About this lesson
 <!-- bite: a5957b6d-4e29-4c01-8179-db188eaec6a5 -->

@@ -172,7 +172,7 @@ You can follow a character through a dead zone by hand, clamp the result, and co
 ## Do it in your tool
 <!-- bite: 4ba97fca-c3ca-4745-bd63-eb9265085917 -->
 
-- [[game-development/libraries/canvas-threejs/10-the-camera/index|Canvas and Three.js: The Camera]]
+- [[game-development/libraries/canvas-threejs/11-the-camera/index|Canvas and Three.js: The Camera]]
 
 ## About this lesson
 <!-- bite: 3189ff37-7c3e-4481-aa7e-a3838644e58f -->

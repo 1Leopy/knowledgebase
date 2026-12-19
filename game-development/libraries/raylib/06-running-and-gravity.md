@@ -305,5 +305,5 @@ You're done when `./test_player` prints `jump height: 101.7 px` and `all player 
 <!-- bite: 7f362676-1d89-424a-b091-1cb6a8b34b02 -->
 
 - **Not run yet:** the game hasn't been run by you, so the jump feel is what the test program should print, not what you felt. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 06 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/05-running-and-gravity/index|Canvas and Three.js 05]] with the same numbers. Read [[game-development/06-movement-and-gravity|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 06 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/06-running-and-gravity/index|Canvas and Three.js 05]] with the same numbers. Read [[game-development/06-movement-and-gravity|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

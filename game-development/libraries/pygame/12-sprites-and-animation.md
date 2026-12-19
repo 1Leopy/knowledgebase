@@ -242,5 +242,5 @@ You're done when Ada animates and faces both ways, the tests pass, and you can s
 ## About this lesson
 <!-- bite: 711ddaad-8327-4e98-8503-1438bba955ee -->
 
-- **Level:** beginner. Lesson 12 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/11-sprites-and-animation/index|Canvas and Three.js 11]] with the same sheet and numbers.
+- **Level:** beginner. Lesson 12 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/12-sprites-and-animation/index|Canvas and Three.js 11]] with the same sheet and numbers.
 - **Written:** 2026-12-12.

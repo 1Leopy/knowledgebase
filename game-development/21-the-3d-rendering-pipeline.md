@@ -210,8 +210,8 @@ You can count a mesh's triangles and vertices, name the pipeline's stages, proje
 ## Do it in your tool
 <!-- bite: cb68ea75-62ee-4ddf-ba9d-1dd2b95d5d12 -->
 
-- [[game-development/libraries/canvas-threejs/19-into-3d|Canvas and Three.js: Into 3D]]
-- [[game-development/libraries/canvas-threejs/22-meshes-materials-and-lights/index|Canvas and Three.js: Meshes, Materials and Lights]]
+- [[game-development/libraries/canvas-threejs/20-into-3d|Canvas and Three.js: Into 3D]]
+- [[game-development/libraries/canvas-threejs/23-meshes-materials-and-lights/index|Canvas and Three.js: Meshes, Materials and Lights]]
 
 ## About this lesson
 <!-- bite: c8e99270-a0f6-40c3-95ca-1c8fc913b21c -->

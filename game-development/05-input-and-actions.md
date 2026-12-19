@@ -147,7 +147,7 @@ You can say which of held, pressed and released each action needs, and why press
 ## Do it in your tool
 <!-- bite: 84576ada-d0df-4f09-925d-df8a3eeaa8b3 -->
 
-- [[game-development/libraries/canvas-threejs/04-input-and-actions/index|Canvas and Three.js: Input and Actions]]
+- [[game-development/libraries/canvas-threejs/05-input-and-actions/index|Canvas and Three.js: Input and Actions]]
 
 ## About this lesson
 <!-- bite: 5d7a69a2-b43e-4fb8-93ea-ea3affd0877b -->

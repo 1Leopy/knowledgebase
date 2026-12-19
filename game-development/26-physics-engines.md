@@ -179,7 +179,7 @@ You can pick the body type for each object, explain broad phase, narrow phase an
 ## Do it in your tool
 <!-- bite: 7e8240ff-53bb-4ed2-9a6c-7501bf6214cd -->
 
-- [[game-development/libraries/canvas-threejs/26-crates-and-a-physics-engine|Canvas and Three.js: Crates and a Physics Engine]]
+- [[game-development/libraries/canvas-threejs/27-crates-and-a-physics-engine|Canvas and Three.js: Crates and a Physics Engine]]
 
 ## About this lesson
 <!-- bite: 584f4ae9-6e0c-4510-84d1-722c7412ea47 -->

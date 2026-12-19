@@ -238,5 +238,5 @@ You're done when Ada accelerates, stops, jumps 101.7 px and lands, the tests pas
 ## About this lesson
 <!-- bite: 5c5c4212-45db-4878-9398-aefea6e5f5e6 -->
 
-- **Level:** beginner. Lesson 06 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/05-running-and-gravity/index|Canvas and Three.js 05]] with the same numbers.
+- **Level:** beginner. Lesson 06 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/06-running-and-gravity/index|Canvas and Three.js 05]] with the same numbers.
 - **Written:** 2026-12-12.

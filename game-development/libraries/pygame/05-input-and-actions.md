@@ -253,5 +253,5 @@ You're done when the box moves both ways on arrows and A/D, Space prints once pe
 ## About this lesson
 <!-- bite: a7c05ecb-8da9-4df2-8afd-e7f0b3c13683 -->
 
-- **Level:** beginner. Lesson 05 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/04-input-and-actions/index|Canvas and Three.js 04]] with the same rules.
+- **Level:** beginner. Lesson 05 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/05-input-and-actions/index|Canvas and Three.js 04]] with the same rules.
 - **Written:** 2026-12-12.

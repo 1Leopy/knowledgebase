@@ -250,5 +250,5 @@ You're done when best times survive restarts, a hand-made version 1 file upgrade
 ## About this lesson
 <!-- bite: 176b6237-cd9c-409b-9511-77b0011bfe51 -->
 
-- **Level:** beginner. Lesson 17 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/16-saving-progress/index|Canvas and Three.js 16]] with the same save shape and numbers.
+- **Level:** beginner. Lesson 17 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/17-saving-progress/index|Canvas and Three.js 16]] with the same save shape and numbers.
 - **Written:** 2026-12-12.

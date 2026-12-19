@@ -235,5 +235,5 @@ You're done when the top-down drawing matches `market.txt` and the parser tests 
 ## About this lesson
 <!-- bite: 3850e821-4c4f-4693-9689-e21c8fce220f -->
 
-- **Level:** beginner. Lesson 21 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/21-the-market-as-a-grid/index|Canvas and Three.js 21]] — same map, same 63 stalls, in cell units instead of metres.
+- **Level:** beginner. Lesson 21 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/22-the-market-as-a-grid/index|Canvas and Three.js 21]] — same map, same 63 stalls, in cell units instead of metres.
 - **Written:** 2026-12-12.

@@ -233,5 +233,5 @@ You're done when Rooftop Runner plays on its itch.io page in the browser and as 
 <!-- bite: cc0ed751-f17b-442d-9856-d0aa3ba3992f -->
 
 - **Not run yet:** the web and desktop builds here are written from the raylib and Emscripten documentation, not run by you — the desktop `release` target is the one command to try first (`make release`, then run `dist/rooftop-runner` from inside `dist/`), and the Emscripten toolchain install, the web build, playing it in a browser and uploading to itch.io are still yours to do. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 19 of [[game-development/libraries/raylib/index|raylib]], the Rooftop Runner finale, following [[game-development/libraries/canvas-threejs/18-shipping-rooftop-runner|Canvas and Three.js 18]]. Read [[game-development/19-shipping-a-game|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 19 of [[game-development/libraries/raylib/index|raylib]], the Rooftop Runner finale, following [[game-development/libraries/canvas-threejs/19-shipping-rooftop-runner|Canvas and Three.js 18]]. Read [[game-development/19-shipping-a-game|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

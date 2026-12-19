@@ -183,7 +183,7 @@ You can say why state machines stop scaling, tick a behaviour tree by hand, pick
 ## Do it in your tool
 <!-- bite: 28812763-7258-4b48-9238-38e96a6fb355 -->
 
-- [[game-development/libraries/canvas-threejs/28-the-shopping-list-and-the-clock/index|Canvas and Three.js: The Shopping List and the Clock]], where the goat's run-home rule lives.
+- [[game-development/libraries/canvas-threejs/29-the-shopping-list-and-the-clock/index|Canvas and Three.js: The Shopping List and the Clock]], where the goat's run-home rule lives.
 
 ## About this lesson
 <!-- bite: e3d01e06-4165-4774-9bdf-cd717b22d8c8 -->

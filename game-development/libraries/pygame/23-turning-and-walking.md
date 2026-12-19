@@ -191,5 +191,5 @@ You're done when she turns and walks by the arrows at any frame rate, the rotati
 ## About this lesson
 <!-- bite: c3f8ff3e-ae61-43b7-a27e-3fd1b3989236 -->
 
-- **Level:** beginner. Lesson 23 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/24-moving-relative-to-the-camera/index|Canvas and Three.js 24]] — there "forward" is away from a third-person camera; here it is her own facing vector.
+- **Level:** beginner. Lesson 23 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/25-moving-relative-to-the-camera/index|Canvas and Three.js 24]] — there "forward" is away from a third-person camera; here it is her own facing vector.
 - **Written:** 2026-12-12.

@@ -432,5 +432,5 @@ You're done when goats chase and give up, stomps bounce and hurts cost lives, an
 <!-- bite: 07a01de2-a0a7-4f57-a4d2-817f5ea09280 -->
 
 - **Not run yet:** the game hasn't been run by you, so the chase and the bounce are what the code should do, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** intermediate. Lesson 14 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/13-goats-2/index|Canvas and Three.js 13]] with the same thresholds and numbers. Read [[game-development/13-enemy-state-machines|Enemy State Machines]] and [[game-development/14-character-collisions|Character Collisions]] alongside it.
+- **Level:** intermediate. Lesson 14 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/14-goats-2/index|Canvas and Three.js 13]] with the same thresholds and numbers. Read [[game-development/13-enemy-state-machines|Enemy State Machines]] and [[game-development/14-character-collisions|Character Collisions]] alongside it.
 - **Written:** 2026-12-12.

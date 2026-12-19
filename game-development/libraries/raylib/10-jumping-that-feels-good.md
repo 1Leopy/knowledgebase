@@ -366,5 +366,5 @@ You're done when the three rules work in play, the tests pass, and you can say w
 <!-- bite: 75ac605b-fd00-4b51-9bd4-28fd434ce43b -->
 
 - **Not run yet:** the game hasn't been run by you, so the three rules are what the tests should show, not what you felt. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** intermediate. Lesson 10 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/09-jumping-that-feels-good/index|Canvas and Three.js 09]] with the same timers and numbers. Read [[game-development/10-game-feel|the core lesson]] alongside it.
+- **Level:** intermediate. Lesson 10 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/10-jumping-that-feels-good/index|Canvas and Three.js 09]] with the same timers and numbers. Read [[game-development/10-game-feel|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

@@ -194,7 +194,7 @@ You can explain why "per frame" movement changes speed with the frame rate, and 
 ## Do it in your tool
 <!-- bite: 43f06c83-3bbd-47ec-9948-c3be3fb97770 -->
 
-- [[game-development/libraries/canvas-threejs/02-the-game-loop-1|Canvas and Three.js: The Game Loop 1]]
+- [[game-development/libraries/canvas-threejs/03-the-game-loop-1|Canvas and Three.js: The Game Loop 1]]
 
 ## Related
 <!-- bite: de262012-6c88-4b01-bb69-2fdf3b52131a -->

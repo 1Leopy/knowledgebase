@@ -1,5 +1,0 @@
-{
-  "lesson": "game-development/libraries/canvas-threejs/22-meshes-materials-and-lights/index.md",
-  "run": [["node", "--test"]],
-  "embedded": ["light.ts"]
-}

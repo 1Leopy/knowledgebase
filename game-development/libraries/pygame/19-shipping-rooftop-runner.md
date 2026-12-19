@@ -474,5 +474,5 @@ You're done when Rooftop Runner plays on its itch.io page in the browser and as 
 <!-- bite: 538031cb-33e8-4714-b160-d6c54af459e1 -->
 
 - **Not run by you yet:** the pygbag and PyInstaller builds here were re-run in the 2026-12-12 run-queue session against the lesson code (web build and archive produced, desktop build starts headless), but playing the web build and uploading to itch.io are still yours to do — the lesson stays in labs/README.md, "Labs not run yet", until then.
-- **Level:** beginner. Lesson 19 of [[game-development/libraries/pygame/index|Pygame]], the Rooftop Runner finale, following [[game-development/libraries/canvas-threejs/18-shipping-rooftop-runner|Canvas and Three.js 18]].
+- **Level:** beginner. Lesson 19 of [[game-development/libraries/pygame/index|Pygame]], the Rooftop Runner finale, following [[game-development/libraries/canvas-threejs/19-shipping-rooftop-runner|Canvas and Three.js 18]].
 - **Written:** 2026-12-12.

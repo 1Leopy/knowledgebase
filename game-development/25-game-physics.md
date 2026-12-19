@@ -199,7 +199,7 @@ You can step motion with semi-implicit Euler and say why, spot a tunnelling risk
 ## Do it in your tool
 <!-- bite: 8668a90f-039c-4fa4-bfee-8720ec3dfebd -->
 
-- [[game-development/libraries/canvas-threejs/26-crates-and-a-physics-engine|Canvas and Three.js: Crates and a Physics Engine]]
+- [[game-development/libraries/canvas-threejs/27-crates-and-a-physics-engine|Canvas and Three.js: Crates and a Physics Engine]]
 
 ## About this lesson
 <!-- bite: 49a69f07-05ef-4c6b-86c4-d55bbbdb35bb -->

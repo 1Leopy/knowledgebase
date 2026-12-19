@@ -203,7 +203,7 @@ You can run frame times through an accumulator by hand and say how many steps ea
 ## Do it in your tool
 <!-- bite: fb055087-4f22-457f-a75e-d19130dffdf8 -->
 
-- [[game-development/libraries/canvas-threejs/03-the-game-loop-2/index|Canvas and Three.js: The Game Loop 2]]
+- [[game-development/libraries/canvas-threejs/04-the-game-loop-2/index|Canvas and Three.js: The Game Loop 2]]
 
 ## Related
 <!-- bite: 048fb1e1-4135-465e-8604-26c6694b1334 -->

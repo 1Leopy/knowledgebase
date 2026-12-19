@@ -194,7 +194,7 @@ You can step velocity and position by hand, explain why the game's jump is a lit
 ## Do it in your tool
 <!-- bite: be0ed318-ff3c-4baf-a3d7-08ddba3be9a0 -->
 
-- [[game-development/libraries/canvas-threejs/05-running-and-gravity/index|Canvas and Three.js: Running and Gravity]]
+- [[game-development/libraries/canvas-threejs/06-running-and-gravity/index|Canvas and Three.js: Running and Gravity]]
 
 ## Related
 <!-- bite: 20dc2d46-415f-4335-81a7-8c29eacd6aa2 -->

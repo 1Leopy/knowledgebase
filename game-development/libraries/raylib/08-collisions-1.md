@@ -283,5 +283,5 @@ You're done when the puff-puff disappears on touch, the test prints `all collide
 <!-- bite: b1f29b85-8aae-498f-b1b2-20c954f5cbc8 -->
 
 - **Not run yet:** the game hasn't been run by you, so the collected puff-puff is what the code should show, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 08 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/07-collisions-1/index|Canvas and Three.js 07]] with the same boxes and numbers. Read [[game-development/08-collision-detection|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 08 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/08-collisions-1/index|Canvas and Three.js 07]] with the same boxes and numbers. Read [[game-development/08-collision-detection|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

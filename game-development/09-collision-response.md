@@ -184,7 +184,7 @@ You can move a box into a tile by hand, push it back to the right edge, and say 
 ## Do it in your tool
 <!-- bite: f60928c1-7f2f-4874-bb78-2b1b7901df85 -->
 
-- [[game-development/libraries/canvas-threejs/08-collisions-2/index|Canvas and Three.js: Collisions 2]]
+- [[game-development/libraries/canvas-threejs/09-collisions-2/index|Canvas and Three.js: Collisions 2]]
 
 ## About this lesson
 <!-- bite: 8988667e-b02f-4ea4-8e11-b6729ee3c349 -->

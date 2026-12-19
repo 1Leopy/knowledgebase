@@ -165,7 +165,7 @@ You can say what to measure, read a frame-time chart by its worst frames, and wo
 ## Do it in your tool
 <!-- bite: 41f118bd-1c3d-4f8d-ad52-1d3c31f6f7b4 -->
 
-- [[game-development/libraries/canvas-threejs/17-performance/index|Canvas and Three.js: Performance]]
+- [[game-development/libraries/canvas-threejs/18-performance/index|Canvas and Three.js: Performance]]
 
 ## Related
 <!-- bite: 8f9e69d4-f982-427c-9949-1cfaf6a6e39c -->

@@ -218,7 +218,7 @@ You can place a point in 3D, find the distance and direction between two points,
 ## Do it in your tool
 <!-- bite: b460db58-ab06-47d3-8e57-996293e116fd -->
 
-- [[game-development/libraries/canvas-threejs/20-transforms-and-the-scene-graph/index|Canvas and Three.js: Transforms and the Scene Graph]]
+- [[game-development/libraries/canvas-threejs/21-transforms-and-the-scene-graph/index|Canvas and Three.js: Transforms and the Scene Graph]]
 
 ## About this lesson
 <!-- bite: 07a191b1-0c66-40f6-9696-e5b5d5095883 -->

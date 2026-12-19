@@ -368,5 +368,5 @@ You're done when the game has a beginning, a pause and two endings, the tests pa
 <!-- bite: 13063b10-0196-4648-9190-cb830387443e -->
 
 - **Not run yet:** the game hasn't been run by you, so the title, pause and endings are what the code should show, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 16 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/15-screens-menus-and-the-hud/index|Canvas and Three.js 15]] with the same table and events. Read [[game-development/16-game-states-and-menus|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 16 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/16-screens-menus-and-the-hud/index|Canvas and Three.js 15]] with the same table and events. Read [[game-development/16-game-states-and-menus|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

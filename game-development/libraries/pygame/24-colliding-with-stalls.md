@@ -178,5 +178,5 @@ You're done when she stops, slides and rounds corners at stalls, the hitch can't
 ## About this lesson
 <!-- bite: 712cf74a-434a-4a64-a4b8-0d59dd243581 -->
 
-- **Level:** beginner. Lesson 24 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/25-colliding-with-stalls/index|Canvas and Three.js 25]] — there a circle is pushed out of stall boxes; here the axis-split square does the same job with Rooftop Runner's own trick.
+- **Level:** beginner. Lesson 24 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/26-colliding-with-stalls/index|Canvas and Three.js 25]] — there a circle is pushed out of stall boxes; here the axis-split square does the same job with Rooftop Runner's own trick.
 - **Written:** 2026-12-12.

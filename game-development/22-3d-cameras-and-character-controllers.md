@@ -210,9 +210,9 @@ You can place and smooth a follow camera, turn keys into camera-relative movemen
 ## Do it in your tool
 <!-- bite: b57a85d2-151b-40ae-b5bc-b2c0c9b93d18 -->
 
-- [[game-development/libraries/canvas-threejs/23-a-third-person-camera/index|Canvas and Three.js: A Third-Person Camera]]
-- [[game-development/libraries/canvas-threejs/24-moving-relative-to-the-camera/index|Canvas and Three.js: Moving Relative to the Camera]]
-- [[game-development/libraries/canvas-threejs/25-colliding-with-stalls/index|Canvas and Three.js: Colliding with Stalls]]
+- [[game-development/libraries/canvas-threejs/24-a-third-person-camera/index|Canvas and Three.js: A Third-Person Camera]]
+- [[game-development/libraries/canvas-threejs/25-moving-relative-to-the-camera/index|Canvas and Three.js: Moving Relative to the Camera]]
+- [[game-development/libraries/canvas-threejs/26-colliding-with-stalls/index|Canvas and Three.js: Colliding with Stalls]]
 
 ## About this lesson
 <!-- bite: a76a07f3-8977-409c-90ad-8a4cb6395781 -->

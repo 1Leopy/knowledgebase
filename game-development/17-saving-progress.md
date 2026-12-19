@@ -150,7 +150,7 @@ You can say what the loader does with each kind of save, and write the v1 → v2
 ## Do it in your tool
 <!-- bite: 061e735b-e4ee-4e61-964d-6dd23ea3e696 -->
 
-- [[game-development/libraries/canvas-threejs/16-saving-progress/index|Canvas and Three.js: Saving Progress]]
+- [[game-development/libraries/canvas-threejs/17-saving-progress/index|Canvas and Three.js: Saving Progress]]
 
 ## Related
 <!-- bite: 3a9dbb7a-0118-415a-abb3-546f7e951579 -->

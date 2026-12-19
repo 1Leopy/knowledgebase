@@ -484,5 +484,5 @@ You're done when the tune loops, every event has a sound, the tests pass, and yo
 <!-- bite: abdb4539-f575-43ae-a7ff-251b57527194 -->
 
 - **Not run yet:** the game hasn't been run by you, so the tune and beeps are what the code should play, not what you heard. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 15 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/14-sound-and-volume/index|Canvas and Three.js 14]] with the same decibel maths and event sounds. Read [[game-development/15-game-audio|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 15 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/15-sound-and-volume/index|Canvas and Three.js 14]] with the same decibel maths and event sounds. Read [[game-development/15-game-audio|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

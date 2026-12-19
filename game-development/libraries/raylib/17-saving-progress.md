@@ -393,5 +393,5 @@ You're done when best times survive restarts, a hand-made version 1 file upgrade
 <!-- bite: 42f5296f-aaf7-47b9-87ed-6b7c8dba9ba0 -->
 
 - **Not run yet:** the game hasn't been run by you, so the saved best time is what the code should keep, not what you saw survive a restart. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 17 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/16-saving-progress/index|Canvas and Three.js 16]] with the same save shape and numbers. Read [[game-development/17-saving-progress|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 17 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/17-saving-progress/index|Canvas and Three.js 16]] with the same save shape and numbers. Read [[game-development/17-saving-progress|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

@@ -9,7 +9,7 @@ id: d862ffe3-d413-4de6-acb1-6951b07956ce
 ## Before you start
 <!-- bite: 53ddc33c-420b-4ec2-a5cc-731db6939d72 -->
 
-The subject assumes TypeScript or JavaScript basics such as variables, functions, objects, conditionals and loops (see [[programming-fundamentals/index|Programming Fundamentals]]). Before lesson 01 you will need Node and npm ready, since Node runs the TypeScript lessons; lesson 01 sets up the project itself. The theory lives in [[game-development/index|Game Development]], whose opening notes lesson 01 asks you to read.
+The subject assumes TypeScript or JavaScript basics such as variables, functions, objects, conditionals and loops (see [[programming-fundamentals/index|Programming Fundamentals]]). Lesson 01 installs Node and npm, which run the TypeScript labs, and sets up the project. The theory lives in [[game-development/index|Game Development]], whose opening notes lesson 02 asks you to read.
 
 ## What Canvas and Three.js are
 <!-- bite: b8011508-73c5-4f5d-88cc-abb3cac33aec -->
@@ -32,19 +32,19 @@ The analogy stops at the stage doors. A set stays put once built; a browser game
 
 Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
 
-1. **A game is a loop.** Many times a second it reads the keys, moves everything a little and draws a fresh picture, and the time since the last frame keeps the speed the same on fast and slow computers (lessons 02 and 03).
-2. **Nothing stays on the canvas by itself.** Each frame you clear it and draw Ada, the goats and the rooftops again from scratch (lesson 01).
-3. **The level is a grid.** Rooftops are cells in a grid, so drawing the level and checking what Ada is touching both become simple lookups (lessons 06 to 08).
-4. **Good feel comes from small numbers.** Gravity, jump height and a few frames of grace after leaving a ledge decide whether the game feels fair, so you tune them by playing (lessons 05 and 09).
-5. **In 3D you describe a scene instead of drawing it.** You place objects, lights and a camera, and Three.js draws the market as the camera sees it (lessons 19 to 22).
+1. **A game is a loop.** Many times a second it reads the keys, moves everything a little and draws a fresh picture, and the time since the last frame keeps the speed the same on fast and slow computers (lessons 03 and 04).
+2. **Nothing stays on the canvas by itself.** Each frame you clear it and draw Ada, the goats and the rooftops again from scratch (lesson 02).
+3. **The level is a grid.** Rooftops are cells in a grid, so drawing the level and checking what Ada is touching both become simple lookups (lessons 07 to 09).
+4. **Good feel comes from small numbers.** Gravity, jump height and a few frames of grace after leaving a ledge decide whether the game feels fair, so you tune them by playing (lessons 06 and 10).
+5. **In 3D you describe a scene instead of drawing it.** You place objects, lights and a camera, and Three.js draws the market as the camera sees it (lessons 20 to 23).
 
 ## What you'll learn in this subject
 <!-- bite: 508ef91d-3f8e-4a7b-bd3b-53a921130bcc -->
 
 Two complete games, from an empty folder to one anyone can play:
 
-- **Rooftop Runner** (lessons 01–18), a two-dimensional platformer. Ada runs and jumps across Lagos rooftops, collects puff-puff, stomps the goats and reaches the flag. You pass through the first frame, the game loop, input, gravity, the level as a grid, collisions, jump feel, the camera, sprites, the goats, sound, menus, saving and shipping.
-- **Market Maze** (lessons 19–30), a three-dimensional game with Three.js. Find everything on the shopping list before the market closes, while goats find their way to you. You pass through a scene and camera, transforms, the market grid, meshes and lights, a following camera, moving relative to it, colliding with stalls, a physics engine, goats on the grid, the frame budget and shipping.
+- **Rooftop Runner** (lessons 01–19), a two-dimensional platformer. Ada runs and jumps across Lagos rooftops, collects puff-puff, stomps the goats and reaches the flag. You pass through the first frame, the game loop, input, gravity, the level as a grid, collisions, jump feel, the camera, sprites, the goats, sound, menus, saving and shipping.
+- **Market Maze** (lessons 20–31), a three-dimensional game with Three.js. Find everything on the shopping list before the market closes, while goats find their way to you. You pass through a scene and camera, transforms, the market grid, meshes and lights, a following camera, moving relative to it, colliding with stalls, a physics engine, goats on the grid, the frame budget and shipping.
 
 By the end you will be able to build and ship a browser game and explain every part of it, because you wrote each part yourself.
 
@@ -90,13 +90,13 @@ Try each one before you open the answer.
 
 Done when you can summarise this subject in your own words: what each tool draws, the two games in order, what to have ready before lesson 01, and that lesson numbers — not file shapes — are the route.
 
-**Next:** [[game-development/libraries/canvas-threejs/01-your-first-frame|Your First Frame]] — drawing the first picture on a canvas, with Ada as a box.
+**Next:** [[game-development/libraries/canvas-threejs/01-installing-node-and-vite|Installing Node and Vite]] — Node, a Vite project and an editor, each with a check that it works.
 
 ## Related
 <!-- bite: f852c39d-ef50-476f-93da-4fe70ed1d04d -->
 
 - [[game-development/libraries/index|Game Libraries]] — the three library subjects and their shared games.
-- [[game-development/libraries/canvas-threejs/01-your-first-frame|Your First Frame]] — lesson 01, the first frame this introduction points to.
+- [[game-development/libraries/canvas-threejs/01-installing-node-and-vite|Installing Node and Vite]] — lesson 01, the set-up this introduction points to.
 - [[game-development/index|Game Development]] — the theory these lessons put into practice.
 
 ## About this lesson

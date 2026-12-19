@@ -1,5 +1,0 @@
-{
-  "lesson": "game-development/libraries/canvas-threejs/05-running-and-gravity/index.md",
-  "run": [["node", "--test"]],
-  "embedded": ["player.ts"]
-}

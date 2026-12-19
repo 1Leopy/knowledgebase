@@ -1,5 +1,0 @@
-{
-  "lesson": "game-development/libraries/canvas-threejs/10-the-camera/index.md",
-  "run": [["node", "--test"]],
-  "embedded": ["camera.ts"]
-}

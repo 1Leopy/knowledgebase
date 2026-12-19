@@ -171,7 +171,7 @@ You can run A* by hand with $f = g + h$, explain why Manhattan distance is a saf
 ## Do it in your tool
 <!-- bite: 1ad40b40-d6f0-4f02-80eb-8e437dcbd693 -->
 
-- [[game-development/libraries/canvas-threejs/27-goats-that-find-their-way/index|Canvas and Three.js: Goats That Find Their Way]]
+- [[game-development/libraries/canvas-threejs/28-goats-that-find-their-way/index|Canvas and Three.js: Goats That Find Their Way]]
 
 ## About this lesson
 <!-- bite: 977810ec-e020-4a30-8c19-1084410a94f4 -->

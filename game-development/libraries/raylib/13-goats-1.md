@@ -304,5 +304,5 @@ You're done when the goat patrols its roof between the gap and the wall, for eve
 <!-- bite: e63bb76a-2a81-4ac7-911e-b412a3c82036 -->
 
 - **Not run yet:** the game hasn't been run by you, so the patrol is what the test should show, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** intermediate. Lesson 13 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/12-goats-1/index|Canvas and Three.js 12]] with the same patrol route and numbers. Read [[game-development/13-enemy-state-machines|the core lesson]] alongside it.
+- **Level:** intermediate. Lesson 13 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/13-goats-1/index|Canvas and Three.js 12]] with the same patrol route and numbers. Read [[game-development/13-enemy-state-machines|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

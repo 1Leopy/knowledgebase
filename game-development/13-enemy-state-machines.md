@@ -172,7 +172,7 @@ You can run a two-state machine by hand for any distance, and say why the two th
 ## Do it in your tool
 <!-- bite: 41934a9f-3ea7-4dae-952c-49394c7420b7 -->
 
-- [[game-development/libraries/canvas-threejs/12-goats-1/index|Canvas and Three.js: Goats 1]] and [[game-development/libraries/canvas-threejs/13-goats-2/index|Goats 2]]
+- [[game-development/libraries/canvas-threejs/13-goats-1/index|Canvas and Three.js: Goats 1]] and [[game-development/libraries/canvas-threejs/14-goats-2/index|Goats 2]]
 
 ## Related
 <!-- bite: 2ba12b40-dd00-4151-b896-bd2056f90318 -->

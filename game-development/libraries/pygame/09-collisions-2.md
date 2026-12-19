@@ -351,5 +351,5 @@ You're done when Ada stands on the rooftops, walks into walls, lands on platform
 ## About this lesson
 <!-- bite: 52fe5220-9b36-4cdc-aa13-a84137a1090b -->
 
-- **Level:** intermediate. Lesson 09 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/08-collisions-2/index|Canvas and Three.js 08]] with the same push-backs and numbers.
+- **Level:** intermediate. Lesson 09 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/09-collisions-2/index|Canvas and Three.js 08]] with the same push-backs and numbers.
 - **Written:** 2026-12-12.

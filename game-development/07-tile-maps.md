@@ -183,7 +183,7 @@ You can turn pixels into tiles and back, and say what the map answers outside it
 ## Do it in your tool
 <!-- bite: dec8c5ba-a80c-403f-9c5b-1980226e541c -->
 
-- [[game-development/libraries/canvas-threejs/06-the-level-as-a-grid/index|Canvas and Three.js: The Level as a Grid]]
+- [[game-development/libraries/canvas-threejs/07-the-level-as-a-grid/index|Canvas and Three.js: The Level as a Grid]]
 
 ## About this lesson
 <!-- bite: 9075f294-0a06-436f-95aa-d8f21efe4635 -->

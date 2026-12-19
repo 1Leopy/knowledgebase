@@ -137,7 +137,7 @@ You can list the steps from project to itch.io page, name the three classic web-
 ## Do it in your tool
 <!-- bite: e4965209-9f91-478d-9378-a20c6f71fc01 -->
 
-- [[game-development/libraries/canvas-threejs/18-shipping-rooftop-runner|Canvas and Three.js: Shipping Rooftop Runner]]
+- [[game-development/libraries/canvas-threejs/19-shipping-rooftop-runner|Canvas and Three.js: Shipping Rooftop Runner]]
 
 ## About this lesson
 <!-- bite: 69b069d4-b385-4a43-910b-5ce0a4698804 -->

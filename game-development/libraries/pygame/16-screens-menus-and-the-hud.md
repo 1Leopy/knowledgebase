@@ -287,5 +287,5 @@ You're done when the game has a beginning, a pause and two endings, the tests pa
 ## About this lesson
 <!-- bite: f2989784-4008-48ba-8358-d30add871691 -->
 
-- **Level:** beginner. Lesson 16 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/15-screens-menus-and-the-hud/index|Canvas and Three.js 15]] with the same table and events.
+- **Level:** beginner. Lesson 16 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/16-screens-menus-and-the-hud/index|Canvas and Three.js 15]] with the same table and events.
 - **Written:** 2026-12-12.

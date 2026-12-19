@@ -1,5 +1,0 @@
-{
-  "lesson": "game-development/libraries/canvas-threejs/07-collisions-1/index.md",
-  "run": [["node", "--test"]],
-  "embedded": ["collide.ts"]
-}

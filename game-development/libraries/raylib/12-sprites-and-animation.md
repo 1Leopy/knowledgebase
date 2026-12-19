@@ -315,5 +315,5 @@ You're done when Ada animates and faces both ways, the tests pass, and you can s
 <!-- bite: 80cb880d-2717-4671-9417-3faf76850e95 -->
 
 - **Not run yet:** the game hasn't been run by you, so Ada's animation is what the code should show, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 12 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/11-sprites-and-animation/index|Canvas and Three.js 11]] with the same sheet and numbers. Read [[game-development/12-sprites-and-animation|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 12 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/12-sprites-and-animation/index|Canvas and Three.js 11]] with the same sheet and numbers. Read [[game-development/12-sprites-and-animation|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

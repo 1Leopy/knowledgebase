@@ -177,7 +177,7 @@ You can decide stomp or hurt by hand from two boxes, a velocity and the previous
 ## Do it in your tool
 <!-- bite: daf2ad33-8130-4089-933b-a32e0cc8b306 -->
 
-- [[game-development/libraries/canvas-threejs/13-goats-2/index|Canvas and Three.js: Goats 2]]
+- [[game-development/libraries/canvas-threejs/14-goats-2/index|Canvas and Three.js: Goats 2]]
 
 ## About this lesson
 <!-- bite: c946e642-de9f-4640-943d-c0862a60b936 -->

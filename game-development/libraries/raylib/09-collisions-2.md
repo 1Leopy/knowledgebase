@@ -523,5 +523,5 @@ You're done when Ada stands on the rooftops, walks into walls, lands on platform
 <!-- bite: 3fcdfa81-421a-4161-9cc3-b81c5c0b0777 -->
 
 - **Not run yet:** the game hasn't been run by you, so Ada standing on the rooftops is what the code should do, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** intermediate. Lesson 09 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/08-collisions-2/index|Canvas and Three.js 08]] with the same push-backs and numbers. Read [[game-development/09-collision-response|the core lesson]] alongside it.
+- **Level:** intermediate. Lesson 09 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/09-collisions-2/index|Canvas and Three.js 08]] with the same push-backs and numbers. Read [[game-development/09-collision-response|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

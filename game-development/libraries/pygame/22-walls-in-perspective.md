@@ -193,5 +193,5 @@ You're done when Ada's corridor fills the window as described and the view tests
 ## About this lesson
 <!-- bite: e761d35d-1406-47b7-bffc-b7a335bbf80b -->
 
-- **Level:** beginner. Lesson 22 of [[game-development/libraries/pygame/index|Pygame]], where the Canvas subject's [[game-development/libraries/canvas-threejs/19-into-3d|Into 3D with Three.js]] puts a turning box in a real 3D scene — here the same view is 320 flat casts.
+- **Level:** beginner. Lesson 22 of [[game-development/libraries/pygame/index|Pygame]], where the Canvas subject's [[game-development/libraries/canvas-threejs/20-into-3d|Into 3D with Three.js]] puts a turning box in a real 3D scene — here the same view is 320 flat casts.
 - **Written:** 2026-12-12.

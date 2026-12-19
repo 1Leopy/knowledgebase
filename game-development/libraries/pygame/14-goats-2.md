@@ -300,5 +300,5 @@ You're done when goats chase and give up, stomps bounce and hurts cost lives, an
 ## About this lesson
 <!-- bite: 1fc90248-1a82-4683-9dd1-6510c988cd09 -->
 
-- **Level:** intermediate. Lesson 14 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/13-goats-2/index|Canvas and Three.js 13]] with the same thresholds and numbers.
+- **Level:** intermediate. Lesson 14 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/14-goats-2/index|Canvas and Three.js 13]] with the same thresholds and numbers.
 - **Written:** 2026-12-12.

@@ -161,7 +161,7 @@ You can convert between decibels and gain both ways, and add up a sound's buses.
 ## Do it in your tool
 <!-- bite: 6be0a49b-1c0f-46e4-852a-a54f2b28e04f -->
 
-- [[game-development/libraries/canvas-threejs/14-sound-and-volume/index|Canvas and Three.js: Sound and Volume]]
+- [[game-development/libraries/canvas-threejs/15-sound-and-volume/index|Canvas and Three.js: Sound and Volume]]
 
 ## Related
 <!-- bite: 9221c609-3266-4874-a9cd-e6426c3ed466 -->

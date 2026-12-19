@@ -291,5 +291,5 @@ You're done when the tune loops, every event has a sound, the tests pass, and yo
 ## About this lesson
 <!-- bite: 1f445c03-4be1-457d-ab1d-44ff92591366 -->
 
-- **Level:** beginner. Lesson 15 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/14-sound-and-volume/index|Canvas and Three.js 14]] with the same decibel maths and event sounds.
+- **Level:** beginner. Lesson 15 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/15-sound-and-volume/index|Canvas and Three.js 14]] with the same decibel maths and event sounds.
 - **Written:** 2026-12-12.

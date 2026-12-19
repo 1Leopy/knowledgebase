@@ -1,0 +1,43 @@
+<svg role="img" width="442pt" height="304pt"
+ viewBox="0.00 0.00 442.00 304.00" xmlns="http://www.w3.org/2000/svg">
+<title>Setting up for Canvas and Three.js: Node and npm, a Vite project, a check that the page opens, a check that Node runs a TypeScript test, and an editor</title>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 286)">
+<polygon fill="white" stroke="none" points="-18,18 -18,-286 424,-286 424,18 -18,18"/>
+<g id="node1" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M394,-268C394,-268 12,-268 12,-268 6,-268 0,-262 0,-256 0,-256 0,-244 0,-244 0,-238 6,-232 12,-232 12,-232 394,-232 394,-232 400,-232 406,-238 406,-244 406,-244 406,-256 406,-256 406,-262 400,-268 394,-268"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-244.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">Node 22.18+ and npm (nodejs.org, Homebrew, your distro or nvm)</text>
+</g>
+<g id="node2" class="node">
+<path fill="#d1fae5" stroke="#1f2933" stroke-width="1.2" d="M341.12,-210C341.12,-210 64.88,-210 64.88,-210 58.88,-210 52.88,-204 52.88,-198 52.88,-198 52.88,-186 52.88,-186 52.88,-180 58.88,-174 64.88,-174 64.88,-174 341.12,-174 341.12,-174 347.12,-174 353.12,-180 353.12,-186 353.12,-186 353.12,-198 353.12,-198 353.12,-204 347.12,-210 341.12,-210"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-186.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">npm create vite: a vanilla&#45;ts project + npm install</text>
+</g>
+<g id="edge1" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-231.59C203,-228.56 203,-225.34 203,-222.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-222.11 203,-212.11 199.5,-222.11 206.5,-222.11"/>
+</g>
+<g id="node3" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M306.2,-152C306.2,-152 99.8,-152 99.8,-152 93.8,-152 87.8,-146 87.8,-140 87.8,-140 87.8,-128 87.8,-128 87.8,-122 93.8,-116 99.8,-116 99.8,-116 306.2,-116 306.2,-116 312.2,-116 318.2,-122 318.2,-128 318.2,-128 318.2,-140 318.2,-140 318.2,-146 312.2,-152 306.2,-152"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-128.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check: npm run dev opens the page</text>
+</g>
+<g id="edge2" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-173.59C203,-170.56 203,-167.34 203,-164.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-164.11 203,-154.11 199.5,-164.11 206.5,-164.11"/>
+</g>
+<g id="node4" class="node">
+<path fill="#dbeafe" stroke="#1f2933" stroke-width="1.2" d="M319,-94C319,-94 87,-94 87,-94 81,-94 75,-88 75,-82 75,-82 75,-70 75,-70 75,-64 81,-58 87,-58 87,-58 319,-58 319,-58 325,-58 331,-64 331,-70 331,-70 331,-82 331,-82 331,-88 325,-94 319,-94"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-70.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">check: node &#45;&#45;test runs a TypeScript test</text>
+</g>
+<g id="edge3" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-115.59C203,-112.56 203,-109.34 203,-106.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-106.11 203,-96.11 199.5,-106.11 206.5,-106.11"/>
+</g>
+<g id="node5" class="node">
+<path fill="#e5e7eb" stroke="#1f2933" stroke-width="1.2" d="M306.2,-36C306.2,-36 99.8,-36 99.8,-36 93.8,-36 87.8,-30 87.8,-24 87.8,-24 87.8,-12 87.8,-12 87.8,-6 93.8,0 99.8,0 99.8,0 306.2,0 306.2,0 312.2,0 318.2,-6 318.2,-12 318.2,-12 318.2,-24 318.2,-24 318.2,-30 312.2,-36 306.2,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="203" y="-12.4" font-family="Helvetica,Arial,sans-serif" font-size="13.00">VS Code, with TypeScript built in</text>
+</g>
+<g id="edge4" class="edge">
+<path fill="none" stroke="#1f2933" d="M203,-57.59C203,-54.56 203,-51.34 203,-48.1"/>
+<polygon fill="#1f2933" stroke="#1f2933" points="206.5,-48.11 203,-38.11 199.5,-48.11 206.5,-48.11"/>
+</g>
+</g>
+</svg>

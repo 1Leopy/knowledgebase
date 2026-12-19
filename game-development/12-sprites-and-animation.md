@@ -176,7 +176,7 @@ You can work out the source rectangle for any animation and time, and say how a 
 ## Do it in your tool
 <!-- bite: 5ce7b00a-1ec6-4983-8dec-0eb6c0b8f720 -->
 
-- [[game-development/libraries/canvas-threejs/11-sprites-and-animation/index|Canvas and Three.js: Sprites and Animation]]
+- [[game-development/libraries/canvas-threejs/12-sprites-and-animation/index|Canvas and Three.js: Sprites and Animation]]
 
 ## About this lesson
 <!-- bite: 4275d9ec-109e-4278-9d21-3af60fa0a8d7 -->

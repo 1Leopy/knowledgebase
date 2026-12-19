@@ -189,7 +189,7 @@ You can say which of the three rules fixes which complaint, and convert between 
 ## Do it in your tool
 <!-- bite: ba645baa-ad7d-4911-929b-08b7be339319 -->
 
-- [[game-development/libraries/canvas-threejs/09-jumping-that-feels-good/index|Canvas and Three.js: Jumping That Feels Good]]
+- [[game-development/libraries/canvas-threejs/10-jumping-that-feels-good/index|Canvas and Three.js: Jumping That Feels Good]]
 
 ## Related
 <!-- bite: 6c1313e5-e615-497c-8a17-5b7adbf00106 -->

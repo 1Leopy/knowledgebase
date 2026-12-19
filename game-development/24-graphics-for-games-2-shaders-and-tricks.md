@@ -166,7 +166,7 @@ You can say why fragment work is the expensive kind, read a lighting shader, and
 ## Do it in your tool
 <!-- bite: b3c1e0ca-5ab1-4f61-8622-34c012e1b2c8 -->
 
-- [[game-development/libraries/canvas-threejs/22-meshes-materials-and-lights/index|Canvas and Three.js: Meshes, Materials and Lights]]
+- [[game-development/libraries/canvas-threejs/23-meshes-materials-and-lights/index|Canvas and Three.js: Meshes, Materials and Lights]]
 
 ## About this lesson
 <!-- bite: bc2147fd-1748-49f7-8e9d-10fb05eb90b8 -->

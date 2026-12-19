@@ -190,7 +190,7 @@ You can split a frame between CPU and GPU, find which side is slow, and name the
 ## Do it in your tool
 <!-- bite: 2cbb83b3-1dc3-4826-b19a-1b8b8c866714 -->
 
-- [[game-development/libraries/canvas-threejs/29-the-3d-frame-budget|Canvas and Three.js: The 3D Frame Budget]]
+- [[game-development/libraries/canvas-threejs/30-the-3d-frame-budget|Canvas and Three.js: The 3D Frame Budget]]
 
 ## About this lesson
 <!-- bite: 1b697fcd-0cfb-4597-9b6c-ed48c90b2fcf -->

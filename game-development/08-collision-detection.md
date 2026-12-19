@@ -177,7 +177,7 @@ You can run the four comparisons by hand, work out dx and dy, and say why touchi
 ## Do it in your tool
 <!-- bite: 04f278c2-2974-444f-a988-d35a924412b3 -->
 
-- [[game-development/libraries/canvas-threejs/07-collisions-1/index|Canvas and Three.js: Collisions 1]]
+- [[game-development/libraries/canvas-threejs/08-collisions-1/index|Canvas and Three.js: Collisions 1]]
 
 ## Related
 <!-- bite: 493456d9-57c6-41f5-a9c1-c5c9ef26591e -->

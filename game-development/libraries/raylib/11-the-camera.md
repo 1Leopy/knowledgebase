@@ -291,5 +291,5 @@ You're done when the whole level scrolls into view as Ada runs, the view stops d
 <!-- bite: 741324c9-3f56-4b5c-a622-f4e1a3019920 -->
 
 - **Not run yet:** the game hasn't been run by you, so the scrolling view is what the code should show, not what you saw. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** beginner. Lesson 11 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/10-the-camera/index|Canvas and Three.js 10]] with the same dead zone and numbers. Read [[game-development/11-cameras|the core lesson]] alongside it.
+- **Level:** beginner. Lesson 11 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/11-the-camera/index|Canvas and Three.js 10]] with the same dead zone and numbers. Read [[game-development/11-cameras|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

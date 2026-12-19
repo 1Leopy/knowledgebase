@@ -344,5 +344,5 @@ You're done when the F3 overlay works, the culling draws correctly at both ends,
 <!-- bite: 05dba072-401f-4c8b-8f9d-23d30a7373de -->
 
 - **Not run yet:** the game hasn't been run by you, so the frame times are what the overlay should show, not what you measured. Listed in `labs/README.md`, "Labs not run yet".
-- **Level:** intermediate. Lesson 18 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/17-performance/index|Canvas and Three.js 17]] with the same budget, numbers and culling. Read [[game-development/18-performance-and-the-frame-budget|the core lesson]] alongside it.
+- **Level:** intermediate. Lesson 18 of [[game-development/libraries/raylib/index|raylib]], following [[game-development/libraries/canvas-threejs/18-performance/index|Canvas and Three.js 17]] with the same budget, numbers and culling. Read [[game-development/18-performance-and-the-frame-budget|the core lesson]] alongside it.
 - **Written:** 2026-12-12.

@@ -242,5 +242,5 @@ You're done when the F3 overlay works, the culling draws correctly at both ends,
 ## About this lesson
 <!-- bite: 84e46520-bdf1-4297-b1dc-5d186a63faa7 -->
 
-- **Level:** intermediate. Lesson 18 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/17-performance/index|Canvas and Three.js 17]] with the same budget, numbers and culling.
+- **Level:** intermediate. Lesson 18 of [[game-development/libraries/pygame/index|Pygame]], following [[game-development/libraries/canvas-threejs/18-performance/index|Canvas and Three.js 17]] with the same budget, numbers and culling.
 - **Written:** 2026-12-12.
