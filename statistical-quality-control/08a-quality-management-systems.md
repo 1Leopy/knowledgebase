@@ -2,9 +2,6 @@
 id: c35f898c-3079-4cb7-91e3-fb160dd5c3eb
 ---
 
----
----
-
 # Quality Management Systems
 
 Statistical tools fix problems one at a time; a quality management system makes improvement the way a whole organisation works. This lesson covers the ideas exams ask for most: the three quality-management processes, Deming's 14 points and seven deadly diseases, total quality management and why it often fails, ISO 9001, and the Baldrige criteria.

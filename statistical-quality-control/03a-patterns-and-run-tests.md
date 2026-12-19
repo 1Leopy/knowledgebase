@@ -2,9 +2,6 @@
 id: a9a99d7e-6be7-4331-b46a-0dce157faef8
 ---
 
----
----
-
 # Patterns and Run Tests
 
 All the points on a chart can be inside the limits and the process still not be random. A steady climb, eight points in a row on one side, or points that jump up and down in turn all point to special causes. This lesson names the patterns, gives the run rules that turn them into signals, and shows the two run tests the course examines: the median test and the up-and-down test.
