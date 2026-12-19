@@ -36,6 +36,17 @@ That is Qt's signals and slots: one part announces something happened, intereste
 
 **Where the analogy stops working.** A bell says nothing about rental terms. Qt's licence and its two interface models are choices the analogy does not show; later lessons handle them.
 
+## The key ideas, before you start
+<!-- bite: 42ecadad-0e07-4012-9a20-71a29d48df07 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Qt draws real controls.** Buttons, lists and text boxes are proper controls, arranged by layouts that resize with the window (lesson 03).
+2. **There are two ways to build a screen.** Classic widgets suit busy tools like the till; QML, a markup language, suits animated and touch screens (lessons 02 and 03).
+3. **Parts talk through signals and slots.** One part announces that something happened, such as a dish being added, and any part connected to it responds, without the two knowing each other (lesson 07).
+4. **C++ or Python, the same toolkit.** Qt's home language is C++, and Python reaches the same classes through first-class bindings, so you pick one at setup (lesson 01).
+5. **Check the licence before you sell.** The free licence comes with obligations about how you ship, and the paid one removes them, so it matters when you package the app (lesson 26).
+
 ## What you'll learn in this subject
 <!-- bite: c622a382-922d-4908-ac23-0337f868acf1 -->
 

@@ -36,6 +36,17 @@ That is the native bet: each platform's own interface tools make the app feel at
 
 **Where the analogy stops working.** Shelves and stock can be identical in all three towns. Likewise the ordering logic, offline queue and data rules are the same ideas everywhere; only interface and platform wiring are redone. It is not quite "write everything three times" — the core is shared, and only the interface is built per platform.
 
+## The key ideas, before you start
+<!-- bite: defcc97d-7cb5-4b97-a1d4-57619a6a77be -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **One app per platform, each with its own tools.** The Mac version is built with Apple's tools and the Windows version with Microsoft's, side by side in every lesson (lessons 01 and 02).
+2. **Share the core, rebuild the screens.** The ordering rules and offline queue are the same ideas everywhere; only the interface and the platform wiring are built again for each (lesson 06).
+3. **The platform's habits come for free.** Menus, shortcuts, screen readers and dark mode behave as each platform's users expect, because the platform supplies them (lessons 04, 05, 19 and 20).
+4. **Slow work stays off the screen's thread.** Saving orders or talking to the server happens elsewhere, so the till never freezes mid-order (lesson 08).
+5. **Every platform costs again.** Each one has its own tests, builds, bugs and release steps, and that cost does not shrink as you go (lessons 22 and 29).
+
 ## What you'll learn in this subject
 <!-- bite: acce76bf-ed83-4292-bcb6-d07a7e670190 -->
 

@@ -36,6 +36,17 @@ Your web page is counter and menu. The hall's seating is the operating system's 
 
 **Where the analogy stops working.** Halls differ, and so do webviews: a page may shift between them, so you test all three. The wiring between page and kitchen is a later-lesson topic, not something the hall provides.
 
+## The key ideas, before you start
+<!-- bite: 2a6dceef-8e2f-45a4-b38a-6e9c52ae37fd -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The page is shown in the computer's own webview.** That keeps the program small, but each operating system's webview is different, so you test on all three (lessons 02, 22 and 24).
+2. **The logic is Rust, called by name.** The page asks for a Rust command such as "save this order" and gets the answer back (lesson 08).
+3. **The page can only do what you allow.** Every command and permission is on a list you write, and anything not on the list is refused (lesson 21).
+4. **Slow work stays away from the window.** Saving orders or talking to the server runs on the Rust side, so the till never freezes mid-order (lesson 08).
+5. **Shipping is part of the job.** An installer, a signature so the operating system trusts the program, and automatic updates are what turn your project into an app a seller can use (lessons 26 to 28).
+
 ## What you'll learn in this subject
 <!-- bite: ff9a5e94-be2e-4804-a051-6a0829b90b76 -->
 

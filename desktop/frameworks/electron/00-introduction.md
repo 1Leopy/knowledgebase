@@ -36,6 +36,17 @@ Your web page is the menu and counter. The bundled browser engine is the kitchen
 
 **Where the analogy stops working.** A real kitchen is maintained, and so is a bundled browser: it uses memory, enlarges the download, and its security flaws become yours. Updates are yours to ship too.
 
+## The key ideas, before you start
+<!-- bite: 50f87e74-6f86-4b2a-97b6-c5d878f61037 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **An Electron app is split in two.** The main process owns windows, menus and files; each window has its own renderer that shows the web page (lessons 02 and 08).
+2. **The preload script is the only door between them.** It hands the page a short list of requests it may make, because the page must not be trusted with the whole computer (lessons 08 and 21).
+3. **It brings its own browser.** The page looks the same on every computer, but the download is large and the browser's security updates become yours to ship (lessons 24 and 28).
+4. **Slow work stays away from the window.** Saving orders or talking to the server happens off the part that draws the screen, so the till never freezes mid-order (lesson 08).
+5. **Shipping is part of the job.** An installer, a signature so the operating system trusts the program, and automatic updates are what turn your project into an app a seller can use (lessons 26 to 28).
+
 ## What you'll learn in this subject
 <!-- bite: 072e1e25-9ccc-4aad-9f36-b42229b08dc5 -->
 

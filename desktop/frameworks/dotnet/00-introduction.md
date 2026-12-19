@@ -36,6 +36,17 @@ That string is data binding: markup describes the screen, bindings tie it to sta
 
 **Where the analogy stops working.** String does not decide what to write on the pad. Binding keeps screen and state in step; ordering rules, the offline queue and the receipt layout still have to be designed in later lessons.
 
+## The key ideas, before you start
+<!-- bite: 64406db8-8cc9-4068-8880-82c868bc9fa5 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **The screen is described in markup.** You write XAML that says which controls exist and where they sit, instead of building them one by one in code (lessons 02 and 03).
+2. **Binding keeps the screen in step with the data.** Change the order total and the label showing it changes by itself (lesson 07).
+3. **A view-model holds what the screen shows.** It sits between the screen and the till's logic, so you can test it without opening a window (lessons 06 and 22).
+4. **Windows first, other platforms through Avalonia.** The tools and samples assume Windows, and Avalonia is the main route to the Mac and Linux (lessons 01 and 29).
+5. **It can ship as one self-contained program.** The app can be published with everything it needs inside, so the seller installs no separate runtime (lesson 26).
+
 ## What you'll learn in this subject
 <!-- bite: e9f786a1-0ada-40da-9367-1023b3c5131b -->
 
