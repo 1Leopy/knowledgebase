@@ -33,7 +33,7 @@ subject_group: true
 | **Ambient value** | Context | `provide`/`inject` | context API |
 | **Reactivity model** | **re-run the component** | **fine-grained proxies** | **compiled fine-grained** |
 
-**That last row is the real difference.** React re-runs your whole component function and diffs; Vue and Svelte track dependencies precisely and update only what changed. **It's why React needs `memo` and the others largely don't** → [[frontend/frameworks/react/02-the-browser/002-the-react-model|the React model]].
+**That last row is the real difference.** React re-runs your whole component function and diffs; Vue and Svelte track dependencies precisely and update only what changed. **It's why React needs `memo` and the others largely don't** → [[frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom|the React model]].
 
 ## The filing rule
 

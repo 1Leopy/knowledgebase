@@ -617,7 +617,7 @@ By area: backend 394 · dsa 67 · machine-learning 43 · game-development 41 · 
 | other | [[frontend/frameworks/gsap/06-other-plugins\|frontend/frameworks/gsap/06-other-plugins]] | TS/JS | — |
 | other | [[frontend/frameworks/gsap/07-react-integration\|frontend/frameworks/gsap/07-react-integration]] | TS/JS | — |
 | other | [[frontend/frameworks/gsap/09-performance-and-gotchas\|frontend/frameworks/gsap/09-performance-and-gotchas]] | TS/JS | — |
-| other | [[frontend/frameworks/react/02-the-browser/002-the-react-model\|frontend/frameworks/react/02-the-browser/002-the-react-model]] | TS/JS | — |
+| other | [[frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom\|frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom]] | TS/JS | — |
 | other | [[frontend/frameworks/react/06-making-it-work-for-everyone/039-errors-the-user-sees\|frontend/frameworks/react/06-making-it-work-for-everyone/039-errors-the-user-sees]] | TS/JS | — |
 | other | [[frontend/frameworks/sanity/02-the-sanity-model\|frontend/frameworks/sanity/02-the-sanity-model]] | TS/JS | — |
 | other | [[frontend/frameworks/sanity/03-groq\|frontend/frameworks/sanity/03-groq]] | TS/JS | — |

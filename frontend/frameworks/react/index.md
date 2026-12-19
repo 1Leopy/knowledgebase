@@ -15,8 +15,8 @@ This subject builds **one real web app** from the first lesson to the last, the 
 - [[frontend/frameworks/react/01-getting-set-up/001-installing-and-setting-up-react|001 — Installing and Setting Up React]]: Node 24 LTS, an editor and the browser's developer tools, the `mama-put-web` project with React and TypeScript, and the Mama Put API running beside it, each with a check that it works. *Coming soon.*
 
 ### Part 1: the browser
-- [[frontend/frameworks/react/02-the-browser/002-the-react-model|002 — The React Model]]: what React is, a page that shows Mama Put's name and today's specials, and what the browser actually received.
-- [[frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom|003 — From JSX to the DOM]]: JSX as function calls, how a render becomes changes to the DOM, and seeing both in the developer tools. *Coming soon.*
+- [[frontend/frameworks/react/02-the-browser/002-your-first-react-page|002 — Your First React Page]]: what React is, a page that shows Mama Put's name and today's specials, and what the browser actually received. *Coming soon.*
+- [[frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom|003 — From JSX to the DOM]]: UI as a function of state, what a render is and what it costs, and the rules behind hooks.
 - [[frontend/frameworks/react/02-the-browser/004-events-and-handlers|004 — Events and Handlers]]: clicks, typing and submitting, the event object, and stopping a form from reloading the page. *Coming soon.*
 - [[frontend/frameworks/react/02-the-browser/005-typescript-for-components|005 — TypeScript for Components]]: typing props, events and API responses, and one `Dish` type that matches the Mama Put API. *Coming soon.*
 

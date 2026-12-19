@@ -28,7 +28,7 @@ What actually happens when React state changes?
 
 **Detail worth adding:** Keys tell React which old element matches which new one. With index keys, when the list is reordered or an item is removed, React matches the wrong elements, so state inside the children ends up on the wrong row: the classic "the ticked checkbox moved to another item" bug. Use a stable ID from the data.
 
-**Revise:** [[frontend/frameworks/react/02-the-browser/002-the-react-model|The React Model]].
+**Revise:** [[frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom|From JSX to the DOM]].
 
 </details>
 
@@ -50,7 +50,7 @@ Why does my `useEffect` run twice, or loop forever?
 
 **Detail worth adding:** Only to keep in sync with something outside React: a subscription, a timer, a WebSocket, an imperative library. Deriving values from props should be calculated during render, and reacting to a click belongs in the click handler. Most effects in real codebases are unnecessary and are where these bugs live.
 
-**Revise:** [[frontend/frameworks/react/02-the-browser/002-the-react-model|The React Model]].
+**Revise:** [[frontend/frameworks/react/02-the-browser/003-from-jsx-to-the-dom|From JSX to the DOM]].
 
 </details>
 
