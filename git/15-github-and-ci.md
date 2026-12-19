@@ -54,6 +54,8 @@ Without protection, anyone with write access can push directly to `main`, force-
 ## Recommended settings for `main`
 <!-- bite: 26d116ee-9da1-4368-be90-6a22d7ba432d -->
 
+Branch protection rules live under the repository's settings. These are the core protections to switch on for `main`:
+
 ```text
 Settings → Branches → Add branch protection rule
 
@@ -75,7 +77,14 @@ Core protections:
       - CI / Build Docker Image
 
 ☑ Require conversation resolution before merging
+```
 
+## Recommended settings for `main`: quality, security and danger zone
+<!-- bite: 638c826c-3931-4a69-954c-0bda00519f64 -->
+
+The rest of the settings keep history clean, stop anyone getting around the rules, and block force pushes and deletions.
+
+```text
 Quality controls:
 ☑ Require linear history
     (enforces squash or rebase merge — no merge commits on main)
@@ -98,8 +107,10 @@ Danger zone:
 
 The `.github/CODEOWNERS` file defines who must review changes to specific files or directories. Reviewers are automatically requested when a PR touches those paths.
 
-## CODEOWNERS: .github/codeowners
+## CODEOWNERS: an example file
 <!-- bite: 1fd3c78b-850d-46c5-9245-a5c83667f088 -->
+
+Here is an example file. Each line is a path pattern, then the people or teams who must review changes to it.
 
 ```text
 # .github/CODEOWNERS
@@ -157,8 +168,10 @@ Auto-delete head branches:
 
 GitHub Rulesets (generally available since 2023) replace branch protection rules for organisations. They can target multiple branches with a single rule and have bypass lists for specific roles.
 
-## Rulesets (Newer, more powerful): the text
+## Rulesets (Newer, more powerful): an example ruleset
 <!-- bite: cc59b54f-c923-4559-8a86-27ec17b0e970 -->
+
+Here is an example ruleset that protects `main` and every `release/` branch with one rule.
 
 ```text
 Settings → Rules → Rulesets → New branch ruleset
@@ -183,15 +196,10 @@ Rules:
   ☑ Block force pushes
 ```
 
-## Rulesets (Newer, more powerful): --
-<!-- bite: 4b443253-8d90-417e-bfa4-f525797d6e47 -->
-
----
-
----
-
 ## Pull request best practices
 <!-- bite: d6f5b9d2-4fbf-4f25-b69c-e52e96ea53d3 -->
+
+A good pull request is easy to review and easy to trust later:
 
 ```text
 A good PR:
@@ -202,7 +210,14 @@ A good PR:
 - Has tests covering the changes
 - Has no unresolved console.logs, TODOs from this PR, or debug code
 - Is self-reviewed by the author before requesting review
+```
 
+## Pull request best practices: a description template
+<!-- bite: d8cb1dcc-710a-4e94-ac40-d17921b627f2 -->
+
+A description template gives every pull request the same sections, so reviewers know where to look.
+
+```text
 PR description template:
 ## What
 Brief description of what changed.
@@ -221,11 +236,6 @@ How was this tested? What edge cases were considered?
 Closes #42
 ```
 
-## Pull request best practices: --
-<!-- bite: d91ca036-4bf1-4e99-a79c-c62f6ea31216 -->
-
----
-
 ## Git in CI/CD pipelines
 <!-- bite: 0b02af29-9c14-4d40-91f8-ef84509db5ed -->
 
@@ -236,8 +246,10 @@ CI systems (GitHub Actions, GitLab CI, Jenkins) clone your repository, run jobs,
 
 By default, `actions/checkout` does a shallow clone (depth=1) — only the latest commit. This is fast but breaks commands that need history:
 
-## Git in CI/CD pipelines: shallow clone (default) — fast
+## Checkout depth — shallow vs full: the three options
 <!-- bite: 8d9eb6d0-6c75-47c2-b695-2bd03714a378 -->
+
+You choose the depth on the checkout step of the workflow file. There are three options:
 
 ```yaml
 # Shallow clone (default) — fast, but git log only shows one commit
@@ -303,7 +315,7 @@ ${{ github.event.before }} # previous commit SHA (on push)
       -m "Release v${{ steps.version.outputs.value }}"
     git push origin "v${{ steps.version.outputs.value }}"
 
-# Using the official action
+# Using a ready-made third-party action
 - uses: rickstaa/action-create-tag@v1
   with:
     tag: v${{ steps.version.outputs.value }}
@@ -331,6 +343,8 @@ ${{ github.event.before }} # previous commit SHA (on push)
 ## Detecting what changed
 <!-- bite: 4ff914eb-4e41-4d03-86bd-a5f371f78528 -->
 
+A pipeline can check which files a change touched, and skip the expensive steps when their files didn't change. The easiest way is a ready-made filter action.
+
 ```yaml
 # Check if specific files changed — decide whether to run expensive steps
 - name: Detect changes
@@ -348,7 +362,14 @@ ${{ github.event.before }} # previous commit SHA (on push)
       infra:
         - 'terraform/**'
         - '.github/workflows/**'
+```
 
+## Detecting what changed: using the result
+<!-- bite: fca7403e-5f5b-41c4-852b-46781cbb1cfe -->
+
+Later steps then run only when their filter matched.
+
+```yaml
 - name: Run backend tests
   if: steps.changes.outputs.backend == 'true'
   run: npm test
@@ -356,7 +377,14 @@ ${{ github.event.before }} # previous commit SHA (on push)
 - name: Deploy docs
   if: steps.changes.outputs.docs == 'true'
   run: ./deploy-docs.sh
+```
 
+## Detecting what changed: with git diff
+<!-- bite: f51cdf2d-a7f4-463b-813d-8783914bedbe -->
+
+You can also detect a change yourself, with `git diff --name-only`.
+
+```yaml
 # Manual change detection with git diff
 - name: Check if Dockerfile changed
   id: dockerfile
@@ -414,7 +442,7 @@ git commit -m "chore: configure LFS for design assets"
 ```
 
 ```yaml
-# In GitHub Actions — checkout includes LFS files by default
+# In GitHub Actions — checkout skips LFS files unless you ask for them
 - uses: actions/checkout@v4
   with:
     lfs: true   # explicitly enable LFS (default is false for speed)
