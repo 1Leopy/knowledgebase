@@ -34,6 +34,17 @@ Think of the checker as a librarian checking books in and out before the reading
 
 **Where the picture stops working.** A librarian checks real books. The TypeScript checker checks the labels you wrote, not reality itself: data arriving from a network, a file or a form carries whatever label it was given, and the checker cannot tell whether that label was earned. That gap, between the label and the real value, is where lesson 13 collects its caveats.
 
+## The key ideas, before you start
+<!-- bite: 318c590a-558d-40fa-8779-eb2a964ab5b8 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Types are checked, then erased.** The checker refuses mismatched values before the program runs, and the output is plain JavaScript (lessons 02 and 15).
+2. **Most types are worked out for you.** Inference fills in types from the values, so you write far fewer than you'd expect (lesson 03).
+3. **Shape matters, not names.** Any object with the right fields fits a type, whatever it is called (lesson 05).
+4. **A value can be one of several types.** A union says what it might be, and a check narrows it down to one (lessons 06 and 07).
+5. **Generics keep types flowing through.** A function written once can keep track of whatever type goes in and comes out (lesson 09).
+
 ## Where we stopped
 <!-- bite: bfe45c95-0f7a-4cef-8368-3c4efd25ccaf -->
 

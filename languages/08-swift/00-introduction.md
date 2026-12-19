@@ -35,6 +35,17 @@ Think of Swift as a well-run workshop for making Apple apps. Every tool has a la
 
 Where the analogy stops working is that a real workshop depends on people remembering habits every time. Swift checks many habits automatically, so the checking does not get tired. It still cannot make your app well designed; it can only stop familiar mistakes.
 
+## The key ideas, before you start
+<!-- bite: d8f8a28f-cfd7-436d-9948-f85faa064b44 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **A missing value is an optional.** You must unwrap it before use, so a forgotten check is caught before the app runs (lesson 02).
+2. **Structs are copied, classes are shared.** Most Swift types are structs, so changing one copy never surprises another part of the app (lessons 02 and 08).
+3. **ARC counts references.** An object is freed when nothing points to it, and two objects pointing at each other must be broken apart by hand (lesson 03).
+4. **Protocols describe abilities.** A type promises what it can do, and generic code works with any type that keeps the promise (lesson 04).
+5. **Actors protect shared data.** Only one task at a time can touch an actor's data, so concurrent code stays safe (lesson 10).
+
 ## What you'll learn in this subject
 <!-- bite: c2ebf6bd-a7aa-4ff6-841f-439c1d73c0d8 -->
 

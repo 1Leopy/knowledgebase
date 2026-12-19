@@ -36,6 +36,17 @@ Think of a well-run office building that has been modernised steadily for years.
 
 The analogy stops at the cost hidden inside it. Shared values are kept alive by a garbage collector, and in a place where every spare moment counts, such as a game loop, creating endless short-lived values can slow everything down. That tension between convenience and cost runs through the later lessons.
 
+## The key ideas, before you start
+<!-- bite: 70b6dd30-6dbc-4d93-97d8-a5e357530da7 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Value types and reference types.** A struct is copied when passed around; a class is shared, and that difference shapes everything else (lesson 02).
+2. **Classes, records and structs each have a job.** Records suit plain data such as an order line; classes suit things with behaviour (lesson 03).
+3. **LINQ asks questions of any collection.** Filtering, grouping and sorting read the same way for a list, a file or a database (lesson 04).
+4. **async and await wait without blocking.** A slow download frees its thread while it waits, so the program keeps working (lesson 07).
+5. **Memory is collected for you.** The garbage collector frees unused objects, and spans let you work on memory without copying when speed matters (lesson 08).
+
 ## What you'll learn in this subject
 <!-- bite: 99a60a23-4173-4d20-b278-cce9302f5b42 -->
 

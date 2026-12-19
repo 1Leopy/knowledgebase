@@ -36,6 +36,17 @@ Think of lifting the cover off a machine and working on the workings directly, w
 
 The analogy stops at the machine's obedience. A machine part does only what the instructions say, but a compiler is allowed to assume your program is correct, and to build on that assumption in ways that surprise you when it is not. That gap has its own lesson later in the route.
 
+## The key ideas, before you start
+<!-- bite: b8f2063f-1110-4d73-b892-e73b2aa1b0b4 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **C is compiled to machine code.** Each file is compiled on its own, then linked into one program (lessons 01 and 02).
+2. **A pointer is an address.** It says where a value lives in memory, and most of C's power and danger come from it (lesson 05).
+3. **You manage memory yourself.** You ask for memory and give it back; forget, and it leaks; give it back twice, and the program breaks (lesson 07).
+4. **Arrays and strings are just memory.** A string ends at a zero byte, and nothing checks that you stay inside the array (lesson 06).
+5. **Some mistakes have no defined result.** Undefined behaviour can seem to work today and fail tomorrow, so you learn which mistakes cause it (lesson 10).
+
 ## What you'll learn in this subject
 <!-- bite: 7fcc4ba3-8f7e-40bc-b828-d33e9ab72625 -->
 

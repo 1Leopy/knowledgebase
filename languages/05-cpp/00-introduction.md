@@ -36,6 +36,17 @@ Think of an old workshop that gained a whole new set of well-made tools, while e
 
 The analogy stops at safety. Tools on a wall do not quietly become dangerous when picked up a certain way, but old habits carried into C++ can waste the very protection the new tools offer. The subject returns to that gap often, and a later lesson names the subset to actually write.
 
+## The key ideas, before you start
+<!-- bite: ecb73858-6514-41e2-9464-91d735d5b0e9 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **C plus tools, at the same speed.** C++ adds classes, templates and a standard library, and you pay nothing for the parts you don't use (lesson 01).
+2. **Objects clean up after themselves.** An object releases its memory, files or locks when it goes out of scope; this is called RAII (lesson 03).
+3. **Moving hands over, copying duplicates.** A move passes an object's insides to another without copying them, which keeps big objects cheap (lesson 04).
+4. **Smart pointers say who owns memory.** One owner or shared owners, written in the type, so memory is freed at the right time (lesson 05).
+5. **Templates write code once for many types.** The standard containers and algorithms are built this way (lessons 08 to 10).
+
 ## What you'll learn in this subject
 <!-- bite: aca2b86a-fada-4b70-a8d4-6dc61b5a62bb -->
 

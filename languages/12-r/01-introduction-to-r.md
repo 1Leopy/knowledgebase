@@ -32,6 +32,17 @@ Think of a class register where each column is a separate list taped to the wall
 
 **Where the analogy stops working.** A wall list keeps its own type — marks are numbers, names are words. R does the same, but with a twist: ask it to mix numbers and words into one vector and it quietly turns everything into words. That coercion gets its own warning below.
 
+## The key ideas, before you start
+<!-- bite: 57fe7dff-cd3f-452e-92b0-ddf44dcfbbfa -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Everything is a vector.** A single number is a vector of length one, and vectors count from 1 (lesson 01).
+2. **A data frame holds a table.** Columns are reached by name and rows by position, like a spreadsheet (lesson 01).
+3. **Work on whole vectors at once.** Adding two vectors adds them item by item, and the apply family runs a function across a whole collection without a loop (lessons 01 and 01a).
+4. **Randomness can be simulated.** R draws samples from distributions, so you can test an idea many times over (lessons 02 and 03).
+5. **Models are fitted to real data.** You describe a relationship, R fits it, and you read how well it fits (lesson 04).
+
 ## Where we stopped
 <!-- bite: f3fcbdb1-34af-44b7-aac5-c97af72f111c -->
 

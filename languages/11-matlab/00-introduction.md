@@ -34,6 +34,17 @@ Think of a well-equipped workbench for someone who works with numbers all day. T
 
 Where the analogy stops working is that a bench mostly holds objects, while MATLAB also remembers your working and lets you save repeatable steps. The planned script lessons turn a one-off calculation into something you can run again. The toolbox lessons then add specialist drawers for areas such as control and signals, and the final planned lesson steps away from measuring with numbers at all and works with symbols.
 
+## The key ideas, before you start
+<!-- bite: 7458e1fa-4816-427e-bf14-7d0e9108c44c -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Everything is a matrix.** Even a single number is a $1 \times 1$ matrix, and most operations work on whole matrices (lesson 01).
+2. **Your work is saved in M-files.** Scripts and functions live in files you can run again (lesson 02).
+3. **Work on whole arrays instead of loops.** One line on a whole array is shorter and usually faster than a loop over its items (lesson 03).
+4. **Plot to see what the numbers say.** A chart shows a trend or a mistake faster than a table (lesson 04).
+5. **Toolboxes add specialist tools.** Signal processing, symbolic maths and others are add-ons you reach for when a problem needs them (lessons 05 and 07).
+
 ## What you'll learn in this subject
 <!-- bite: f7458d8a-677b-44aa-8864-076b62779497 -->
 

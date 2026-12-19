@@ -36,6 +36,17 @@ Think of moving into the same house with the same foundations, pipes and road ou
 
 Where the analogy stops working is that a nicer set of labels does not change the foundations. The house still has the costs of the platform underneath it, and a doorway inherited from older Java code can still surprise you. Kotlin improves the everyday writing experience a great deal. It does not make the shared platform disappear.
 
+## The key ideas, before you start
+<!-- bite: e4f6ba20-684b-4260-b7ec-13df9df2fd25 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Null is part of the type.** A value that may be missing is marked, and the compiler makes you handle it (lesson 02).
+2. **Data classes hold plain data.** One line gives you equality, copying and printing for something like an order (lesson 03).
+3. **Coroutines wait without blocking.** Slow work pauses and resumes without holding a thread, and flows stream values over time (lesson 05).
+4. **Kotlin works with Java.** It calls Java libraries directly and runs on the same JVM (lesson 06).
+5. **One codebase, several platforms.** Kotlin Multiplatform shares the logic between Android, iPhone and other targets (lesson 08).
+
 ## What you'll learn in this subject
 <!-- bite: a985ac56-9b56-467b-9dd0-51df65988dd8 -->
 

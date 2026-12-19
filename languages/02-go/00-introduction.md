@@ -36,6 +36,17 @@ Think of one small workbench where every tool is laid out in the same place, in 
 
 The analogy stops at doing many things at once. A workbench does not run several jobs at the same time, and it cannot explain Go's way of handling waiting and concurrent work. That is a later part of the route, not something a picture on a bench can carry.
 
+## The key ideas, before you start
+<!-- bite: bc892887-694f-4b0a-8cad-0fcd800b0266 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Go is small on purpose.** It has few keywords and one standard formatting, so most Go code reads alike (lesson 02).
+2. **A type meets an interface just by having its methods.** Nothing is declared; if it has the right methods, it fits (lesson 04).
+3. **Errors are values you check.** A function hands back an error beside its result, and the caller decides what to do (lesson 05).
+4. **Goroutines and channels.** A goroutine is a cheap function running alongside the others, and channels pass values safely between them (lessons 06 and 07).
+5. **Context carries deadlines and cancelling.** It travels through every call, so slow work stops when the caller has given up (lesson 08).
+
 ## What you'll learn in this subject
 <!-- bite: 509a0cff-1885-48ff-8302-82d9882eb7e1 -->
 

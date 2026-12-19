@@ -36,6 +36,17 @@ Think of sheet music carried between orchestras. The music is written once in a 
 
 Where the analogy stops working is that the JVM does more than read the page aloud: later sections show it loading code, preparing it for speed, and cleaning up unused memory. Libraries, file habits and performance also still differ between machines, which is why this subject does not stop at the language.
 
+## The key ideas, before you start
+<!-- bite: 8520a3b0-016c-49f4-9bd0-1fa200bb4bea -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own section, named in brackets.
+
+1. **Write once, run on the JVM.** Java is compiled to bytecode, and the JVM runs that same bytecode on any machine (section 02).
+2. **Everything lives in a class.** You describe a kind of thing as a class and make objects from it (section 01).
+3. **Types are checked before the program runs.** The compiler refuses a list of orders that gets a string pushed into it, and generics keep collections typed (section 01).
+4. **Memory is cleaned up for you.** The garbage collector frees objects nothing points to any more (section 02).
+5. **Many things can happen at once.** Java runs work on many threads, and virtual threads make thousands of them cheap (section 02).
+
 ## What you'll learn in this subject
 <!-- bite: a16b4e04-cd0c-4156-b082-2f369b113059 -->
 

@@ -36,6 +36,17 @@ Think of a conductor with a very good orchestra. The conductor reads a score wri
 
 The analogy stops at literalness. An orchestra understands intention; Python does not. Names bind to objects, types are checked only while the program runs, and a second job cannot simply share the same interpreter at full speed for heavy computation. Those three facts, all the same trade showing through, are the subject of most surprises in this course.
 
+## The key ideas, before you start
+<!-- bite: df5e07f3-b202-498d-a35d-d76f91e95223 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Names are labels on objects.** A variable points at an object that lives elsewhere, and assigning it again adds a label without copying (lesson 02).
+2. **Everything is an object.** Numbers, functions and even classes are objects you can pass around (lessons 04 and 05).
+3. **Values can come one at a time.** Iterators and generators produce the next item only when asked, so a huge file never has to fit in memory (lesson 06).
+4. **Type hints are notes, not rules.** Python ignores them when it runs; tools read them to catch mistakes first (lesson 08).
+5. **One thread runs Python at a time.** Because of the GIL, threads help when waiting on the network, and separate processes help with heavy calculation (lessons 12 and 17).
+
 ## What you'll learn in this subject
 <!-- bite: 0a73429f-7224-4c30-8983-265f409147de -->
 

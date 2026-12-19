@@ -36,6 +36,17 @@ Think of one script used in two ways. During rehearsals, the actors can change a
 
 Where the analogy stops working is that Dart is not two languages and the prepared version is not just the rehearsal version read faster. The same Dart code is handled in two different ways at different moments, one friendly to quick change while you build and one friendly to a finished app. The script picture helps you remember why both ways matter. It does not explain how either way works.
 
+## The key ideas, before you start
+<!-- bite: b0371a0d-a1b1-4163-b9cc-fcc4e1bb43fd -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Fast to try, fast to ship.** Dart runs your code instantly while you develop, and compiles it ahead of time for the finished app (lesson 01).
+2. **Null safety is sound.** A value that may be missing is marked in its type, and the compiler makes you handle it (lesson 02).
+3. **Everything is an object.** Numbers, functions and collections all come from classes (lesson 03).
+4. **Async work uses futures; parallel work uses isolates.** An isolate has its own memory and talks to others only by messages (lesson 04).
+5. **Code generation writes the boring parts.** Tools generate repetitive code, such as turning JSON into classes, from what you declare (lesson 06).
+
 ## What you'll learn in this subject
 <!-- bite: ad659b7c-4ed3-4fbd-84ab-31753a7f6443 -->
 

@@ -31,6 +31,17 @@ Think of one cook in a small kitchen. She cooks one dish at a time with her own 
 
 **Where the picture stops working.** A real cook can carry two plates at once and can taste the soup while it simmers. JavaScript code on its one thread runs one callback to completion before the next begins, and a long-running line of code blocks every ticket behind it. Lesson 20 measures exactly that block.
 
+## The key ideas, before you start
+<!-- bite: 706d133c-9ff6-47cf-a190-2b76f1d3d1bd -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Values change type silently.** JavaScript converts types behind your back, so a string and a number can compare equal; strict equality stops that (lessons 02 and 04).
+2. **Objects are shared by reference.** Passing an object hands over the same object, not a copy, so a change shows up everywhere (lesson 07).
+3. **Functions remember where they were made.** A closure keeps the variables around it alive, even after the outer function has finished (lesson 09).
+4. **Classes are built on prototypes.** An object looks up missing properties on its prototype, and classes are a neater way to write that (lessons 11 and 12).
+5. **One thread, and an event loop.** Slow work such as a download is handed off and finished later, through promises and async/await (lessons 16 and 17).
+
 ## Where we stopped
 <!-- bite: fe9d54ce-9f1f-49f7-8a50-8f4992d27c89 -->
 

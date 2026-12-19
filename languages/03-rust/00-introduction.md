@@ -36,6 +36,17 @@ Think of a strict proofreader who will not let a manuscript go to the printer un
 
 The analogy stops where a proofreader would stop. The checker does not understand what your program means, only the ownership relationships you have written. When it refuses a design, the fix is often to redesign the data sharing itself, which is why the early part of this subject feels like learning a new way to think, not just new spelling.
 
+## The key ideas, before you start
+<!-- bite: 7dab282a-1bc1-4ed4-ad39-c923820c48e8 -->
+
+Five ideas carry the whole subject. You don't need to remember them yet; each one gets its own lesson, named in brackets.
+
+1. **Every value has one owner.** When the owner goes out of scope, the value is freed, with no garbage collector (lesson 03).
+2. **Borrowing: many readers or one writer.** You can lend a value out, and the compiler checks the rule before the program runs (lesson 04).
+3. **No null and no exceptions.** A value that might be missing is an Option, and a result that might fail is a Result, so you have to deal with both (lessons 07 and 08).
+4. **Traits describe shared behaviour.** Different types can promise the same abilities, such as being printed or compared (lesson 09).
+5. **The same rules make threads safe.** Ownership and borrowing stop two threads changing the same data at once, at compile time (lesson 13).
+
 ## What you'll learn in this subject
 <!-- bite: 40977b91-4064-45a6-87ab-8d52d859c46a -->
 
