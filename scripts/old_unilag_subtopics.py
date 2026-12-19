@@ -1099,3 +1099,9 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+ECB = "emerging-concepts-and-technologies/ssg-437-question-bank#"
+PAPERS.update({
+  "SSG 437": [("2020/21 paper", ECB + "2020/21 paper"), ("2023/24 paper", ECB + "2023/24 paper")],
+})
