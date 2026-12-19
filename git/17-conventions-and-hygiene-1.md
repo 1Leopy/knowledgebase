@@ -14,6 +14,7 @@ You need [[git/16-tags-and-versioning-2|Tags and Versioning 2]] done: `v0.2.0` t
 After this lesson you will be able to:
 
 - write Conventional Commits messages, with a body when the reason matters;
+- see how tools turn those messages into the next version number and a changelog;
 - fix a bad message before it's pushed.
 
 ## What conventions are
@@ -116,7 +117,7 @@ One message, taken apart:
 <!-- bite: 600bb35b-7905-4d0c-ae69-eccd933e7d9d -->
 
 1. **Separate subject from body with a blank line**
-2. **Limit the subject line to 72 characters**
+2. **Limit the subject line to 50 characters** — 72 at most, because GitHub cuts longer subjects off
 3. **Do not end the subject line with a period**
 4. **Use the imperative mood** — "Add feature" not "Added feature" or "Adds feature"
 5. **Wrap the body at 72 characters**
@@ -142,6 +143,68 @@ git commit -m "refactor(db): extract query builders into repository pattern"
 git commit -m "docs(api): add OpenAPI annotations to user endpoints"
 git commit -m "perf(search): add GIN index on users.email column"
 git commit -m "test(auth): add integration tests for token refresh flow"
+```
+
+## Automating versions from conventional commits
+<!-- bite: 599e548a-2331-4fa8-93f1-23ae203ac41e -->
+
+Because every message starts with a type, a tool can read the commits since the last tag and work out the next version by the rules from [[git/16-tags-and-versioning-2|Tags and Versioning 2]]:
+
+```text
+feat: add payment webhook          → 1.0.0 → 1.1.0  (MINOR bump)
+fix: handle null in auth           → 1.1.0 → 1.1.1  (PATCH bump)
+feat!: change auth token format    → 1.1.1 → 2.0.0  (MAJOR bump)
+  BREAKING CHANGE: tokens are now JWT
+docs: update readme                → no version change
+chore: update deps                 → no version change
+```
+
+## Automating versions from conventional commits: the tools
+<!-- bite: 7d745af9-d3ae-4253-bb43-8e09c66d6e23 -->
+
+Two tools do this for you: commit-and-tag-version, which you run yourself, and semantic-release, which runs in CI. You'll still meet standard-version in older projects; it is no longer maintained, and commit-and-tag-version is its maintained fork, with the same commands.
+
+```bash
+# commit-and-tag-version (you run it)
+npx commit-and-tag-version              # bump the version, write CHANGELOG.md, commit and tag
+npx commit-and-tag-version --dry-run    # preview what would happen
+npx commit-and-tag-version --release-as minor   # force a specific bump type
+
+# semantic-release (runs in CI)
+# Configured in .releaserc or package.json
+# Reads the commits on every push to main, then tags and publishes a GitHub release
+```
+
+## Automating versions from conventional commits: a package.json set-up
+<!-- bite: 33c14f18-c97d-47c6-be61-03d836e98964 -->
+
+In a Node.js project, `package.json` gets one script for each kind of release:
+
+```json
+{
+  "scripts": {
+    "release": "commit-and-tag-version",
+    "release:minor": "commit-and-tag-version --release-as minor",
+    "release:major": "commit-and-tag-version --release-as major",
+    "release:patch": "commit-and-tag-version --release-as patch"
+  }
+}
+```
+
+## Generating the changelog
+<!-- bite: a6c2a777-7557-46f3-ab3a-5842e5f2afbb -->
+
+The same run writes `CHANGELOG.md`, grouped by version and by type: `feat` commits under Features, `fix` under Bug Fixes, and anything with `!` or `BREAKING CHANGE` under Breaking Changes.
+
+```markdown
+## [1.2.0] - 2026-01-15
+### Features
+- **auth:** add JWT refresh token rotation (#142)
+- **payments:** add Paystack webhook support (#138)
+### Bug Fixes
+- **auth:** handle null user in middleware (#145)
+### BREAKING CHANGES
+- **api:** response format for /users changed
 ```
 
 ## Step 1: a commit template for this repo
@@ -235,12 +298,12 @@ Try each one before you open the answer.
 
    </details>
 
-3. <!-- q: exact id="46a3ad03" answer="72" -->
-   What is the maximum length the lesson gives for a commit subject line, in characters?
+3. <!-- q: exact id="46a3ad03" answer="50" -->
+   How many characters should a commit subject line aim to stay under?
 
    <details><summary>Answer</summary>
 
-   72. The body is also wrapped at 72 characters.
+   50. Treat 72 as the hard limit, because GitHub cuts longer subjects off. The body is wrapped at 72 characters.
 
    </details>
 
@@ -258,10 +321,19 @@ Try each one before you open the answer.
 
    </details>
 
+5. <!-- q: exact id="347baf2d" answer="2.0.0" accept="v2.0.0" -->
+   A project is at 1.7.2. These commits go into the next release: `fix: handle empty cart`, `feat!: change the login response format`, `docs: update readme`. Following Conventional Commits, what is the new version?
+
+   <details><summary>Answer</summary>
+
+   2.0.0. The `!` marks a breaking change, which bumps major and resets minor and patch. The fix alone would give 1.7.3, but the largest bump wins. `docs` changes no version.
+
+   </details>
+
 ## Before moving on
 <!-- bite: a080e1fe-2c67-4b6f-b2c7-7f0a1ccbd1eb -->
 
-A good message says what kind of change it is, what it does in under 50 characters, and why in the body. Fix messages before pushing, not after.
+A good message says what kind of change it is, what it does in under 50 characters, and why in the body. Because the type is machine-readable, tools can pick the next version and write the changelog from it. Fix messages before pushing, not after.
 
 **Next:** [[git/18-conventions-and-hygiene-2|Conventions and Hygiene 2]]. Your messages are tidy now. But a tidy history also needs tidy commits and branches, and nothing in it that shouldn't be there. Next you clear out merged branches and learn what to do first when a secret gets committed.
 
@@ -269,7 +341,7 @@ A good message says what kind of change it is, what it does in under 50 characte
 <!-- bite: d49720dc-4ced-4091-a376-7de309993881 -->
 
 - [[git/18-conventions-and-hygiene-2|Conventions and Hygiene 2]] — commit and branch hygiene, force pushes and secrets
-- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — what conventional commits let you automate
+- [[git/16-tags-and-versioning-2|Tags and Versioning 2]] — the version rules the automation follows
 - [[git/27-hooks-and-signing-1|Hooks and Signing 1]] — enforcing these conventions mechanically
 - [[git/11-investigating-history-1|Investigating History 1]] — the payoff for hygiene, a year later
 - [[git/index|Git course map]]
@@ -279,4 +351,4 @@ A good message says what kind of change it is, what it does in under 50 characte
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Beginner → Intermediate. **Covers:** Conventional Commits and what makes a commit message worth reading. Part 1 of 2 on conventions and hygiene. **Position:** Lesson 17 of 28, step 12 of the practice repository.
+**Level:** Beginner → Intermediate. **Covers:** Conventional Commits, what makes a commit message worth reading, and automating versions and changelogs from commit types. Part 1 of 2 on conventions and hygiene. **Position:** Lesson 17 of 28, step 12 of the practice repository.

@@ -53,7 +53,7 @@ Think of a kitchen at the end of service. Wash each pot as you finish with it, t
 
 **Never commit directly to main or develop** — always through a branch and PR.
 
-**Never commit secrets** — not even temporarily. If you do, the secret is compromised regardless of whether you delete it later. Rotate the secret immediately, then use `git filter-branch` or BFG Repo Cleaner to scrub the history.
+**Never commit secrets** — not even temporarily. If you do, the secret is compromised regardless of whether you delete it later. Rotate the secret immediately, then use `git filter-repo` or BFG Repo-Cleaner to scrub the history.
 
 ## Branch hygiene
 <!-- bite: 64d1877c-90bc-4707-975d-e780a1d2b16d -->
@@ -150,19 +150,18 @@ du -sh .git
 ## Security practices
 <!-- bite: 18b937a9-80cf-4181-9727-74a7eae3a42b -->
 
+Rotate a committed secret first; cleaning the history comes after. For the cleaning, Git's own manual recommends `git filter-repo` over the old built-in `git filter-branch`, which is slow and easy to get wrong.
+
 ```bash
-# Remove accidentally committed secrets
 # Step 1: Rotate the secret immediately (assume it's compromised)
 
-# Step 2: Remove from history using BFG (faster) or git filter-branch
-# BFG Repo Cleaner (recommended):
+# Step 2: Remove it from history, in a fresh clone
+# git filter-repo (install: pip install git-filter-repo, or your package manager)
+git filter-repo --invert-paths --path path/to/secret.env   # delete the file everywhere
+git filter-repo --replace-text passwords.txt               # or replace the secret's text
+git remote add origin <url>        # filter-repo removes origin so you can't push by accident
+# BFG Repo-Cleaner does the same job, if you have Java:
 java -jar bfg.jar --delete-files id_rsa repo.git
-java -jar bfg.jar --replace-text passwords.txt repo.git
-
-# Or using git filter-branch (slower, built-in):
-git filter-branch --force --index-filter \
-  "git rm --cached --ignore-unmatch path/to/secret.env" \
-  --prune-empty --tag-name-filter cat -- --all
 
 # Step 3: Force push all branches and tags
 git push origin --force --all
@@ -183,7 +182,7 @@ git config --global pull.ff only              # Refuse to merge on pull (must be
 git config --global push.default current      # Push to same-named remote branch
 git config --global rebase.autoStash true     # Auto-stash before rebase
 git config --global rebase.autoSquash true    # Auto-apply fixup! commits
-git config --global merge.conflictstyle diff3 # Show merge base in conflicts
+git config --global merge.conflictstyle zdiff3 # Show merge base in conflicts (Git 2.35+)
 git config --global diff.algorithm histogram  # Better diff
 
 # Convenience

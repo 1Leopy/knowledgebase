@@ -152,17 +152,15 @@ git push
 
 ---
 
-**Using git filter-branch instead of BFG (no Java required, slower)**
+**Using git filter-repo instead of BFG (no Java, the tool Git's manual recommends)**
 
 ```bash
-# Remove .env from entire history
-git filter-branch --force --index-filter \
-  "git rm --cached --ignore-unmatch .env" \
-  --prune-empty --tag-name-filter cat -- --all
+# Install once: pip install git-filter-repo (or your package manager)
+# Run it in a fresh clone; it refuses to rewrite one that isn't
+git filter-repo --invert-paths --path .env    # also cleans up old objects for you
 
-# Clean up
-git reflog expire --expire=now --all
-git gc --prune=now --aggressive
+# filter-repo removes origin so you can't push by accident; add it back
+git remote add origin <url>
 
 # Force push
 git push origin --force --all

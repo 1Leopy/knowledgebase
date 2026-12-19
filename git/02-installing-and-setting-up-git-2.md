@@ -91,7 +91,7 @@ The file carries on with the settings for signing, rebasing, merging and diffs.
 	autoSquash = true           # Auto apply fixup! and squash! commits
 
 [merge]
-	conflictstyle = diff3       # Show base in conflict markers (very useful)
+	conflictstyle = zdiff3      # Show base in conflict markers (Git 2.35+)
 	tool = vimdiff
 
 [diff]

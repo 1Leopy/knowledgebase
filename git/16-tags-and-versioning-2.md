@@ -122,95 +122,6 @@ git checkout v1.2.3
 git checkout -b hotfix/v1.2.4 v1.2.3   # branch from a tag
 ```
 
-## Automating versions from conventional commits
-<!-- bite: 599e548a-2331-4fa8-93f1-23ae203ac41e -->
-
-When all commits follow Conventional Commits format, tools can automatically determine the next version:
-
-```text
-feat: add payment webhook          → 1.0.0 → 1.1.0  (MINOR bump)
-fix: handle null in auth           → 1.1.0 → 1.1.1  (PATCH bump)
-feat!: change auth token format    → 1.1.1 → 2.0.0  (MAJOR bump)
-  BREAKING CHANGE: tokens are now JWT
-docs: update readme                → no version change
-chore: update deps                 → no version change
-```
-
-## Automating versions from conventional commits: the tools
-<!-- bite: 7d745af9-d3ae-4253-bb43-8e09c66d6e23 -->
-
-Two tools do this for you: standard-version, which you run yourself, and semantic-release, which runs in CI.
-
-```bash
-# standard-version (standalone)
-npx standard-version           # auto-bump version, generate CHANGELOG, create tag
-npx standard-version --dry-run # preview what would happen
-npx standard-version --release-as minor   # force a specific bump type
-
-# semantic-release (automated, runs in CI)
-# Configured in .releaserc or package.json
-# Runs on CI, analyses commits, creates tags and GitHub releases automatically
-```
-
-## Automating versions from conventional commits: a package.json set-up
-<!-- bite: 33c14f18-c97d-47c6-be61-03d836e98964 -->
-
-With standard-version, `package.json` gets one script for each kind of release:
-
-```json
-{
-  "scripts": {
-    "release": "standard-version",
-    "release:minor": "standard-version --release-as minor",
-    "release:major": "standard-version --release-as major",
-    "release:patch": "standard-version --release-as patch"
-  }
-}
-```
-
-## CHANGELOG generation
-<!-- bite: a6c2a777-7557-46f3-ab3a-5842e5f2afbb -->
-
-```bash
-# standard-version automatically generates CHANGELOG.md on each release
-# Organised by version, with sections for features, fixes, and breaking changes
-
-# Example generated CHANGELOG.md:
-# ## [1.2.0] - 2026-01-15
-# ### Features
-# - **auth:** add JWT refresh token rotation (#142)
-# - **payments:** add Paystack webhook support (#138)
-# ### Bug Fixes
-# - **auth:** handle null user in middleware (#145)
-# ### BREAKING CHANGES
-# - **api:** response format for /users changed
-```
-
-## Version badges and release notes
-<!-- bite: 2975ca33-d939-4683-afa9-a61c80ff7551 -->
-
-When you push an annotated tag, create a GitHub Release to add notes and attach binary assets:
-
-```bash
-# Via GitHub CLI
-gh release create v1.2.3 \
-  --title "Release 1.2.3" \
-  --notes "## What's Changed
-  - Add user authentication
-  - Fix payment timeout
-  
-  **Full Changelog**: https://github.com/org/repo/compare/v1.2.2...v1.2.3"
-
-# Attach build artifacts
-gh release create v1.2.3 \
-  --notes "Release notes" \
-  ./dist/app-linux-x64 \
-  ./dist/app-macos-arm64
-
-# Auto-generate notes from PR titles and commit messages
-gh release create v1.2.3 --generate-notes
-```
-
 ## Seeing a release by the SemVer rules
 <!-- bite: 2c97bae1-b852-46c1-9ea4-30718eceef34 -->
 
@@ -296,16 +207,8 @@ Try each one before you open the answer.
 
    </details>
 
-3. <!-- q: exact id="347baf2d" answer="2.0.0" accept="v2.0.0" -->
-   A project is at 1.7.2. These commits go into the next release: `fix: handle empty cart`, `feat!: change the login response format`, `docs: update readme`. Following Conventional Commits, what is the new version?
 
-   <details><summary>Answer</summary>
-
-   2.0.0. The `!` marks a breaking change, which bumps major and resets minor and patch. The fix alone would give 1.7.3, but the largest bump wins. `docs` changes no version.
-
-   </details>
-
-4. <!-- q: mcq id="29d5447b" -->
+3. <!-- q: mcq id="29d5447b" -->
    Put these in order from lowest to highest version: `2.0.0`, `2.0.0-rc.1`, `2.0.0-alpha.1`, `2.0.0-beta.1`. Which is the lowest?
 
    - [x] `2.0.0-alpha.1`
@@ -316,6 +219,20 @@ Try each one before you open the answer.
    <details><summary>Answer</summary>
 
    `2.0.0-alpha.1`. The order is alpha, beta, rc, then the release. A pre-release is always lower than the release with the same numbers.
+
+   </details>
+
+4. <!-- q: mcq id="b6e20d93" -->
+   You tagged `v0.2.0` and ran `git push`. On GitHub the commit is there, but the tag isn't. Why?
+
+   - [ ] Annotated tags can't be pushed
+   - [x] A plain `git push` sends branches, not tags; push the tag by name, for example `git push origin v0.2.0`
+   - [ ] GitHub hides tags until you make a release
+   - [ ] The tag needs `git push --force`
+
+   <details><summary>Answer</summary>
+
+   A plain `git push` doesn't send tags. Push them by name, `git push origin v0.2.0`, and check with `git ls-remote --tags origin`.
 
    </details>
 
@@ -340,4 +257,4 @@ Version numbers promise something: major breaks, minor adds, patch fixes. A chan
 
 - **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
-**Level:** Intermediate. **Covers:** The semantic versioning contract, tagging releases, automating versions and changelogs from conventional commits, and release notes. Part 2 of 2 on tags and versioning. **Position:** Lesson 16 of 28, step 11 of the practice repository continued.
+**Level:** Intermediate. **Covers:** The semantic versioning contract, tagging and pushing releases, and writing a changelog between two tags. Part 2 of 2 on tags and versioning. **Position:** Lesson 16 of 28, step 11 of the practice repository continued.

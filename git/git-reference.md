@@ -199,7 +199,7 @@ Settings that repay themselves immediately:
 ```bash
 git config --global pull.ff only               # refuse surprise merge commits on pull
 git config --global push.autoSetupRemote true  # no more "set upstream" errors
-git config --global merge.conflictstyle diff3  # show the common ancestor in conflicts
+git config --global merge.conflictstyle zdiff3 # show the common ancestor in conflicts (Git 2.35+)
 git config --global rebase.autosquash true     # honour fixup! automatically
 git config --global rebase.autoStash true      # stash and restore around a rebase
 git config --global diff.algorithm histogram   # noticeably better diffs than the default
