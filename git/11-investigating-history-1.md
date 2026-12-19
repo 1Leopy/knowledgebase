@@ -300,6 +300,4 @@ History answers questions: `log` with a path, `-S` or `--author` finds when and 
 ## About this lesson
 <!-- bite: 92573c1e-3c77-4108-a825-1103c4647993 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Intermediate. **Covers:** Reading the past: `log` and its filters, `show`, naming a commit, `diff`, `blame` and `shortlog`. Part 1 of 2 on investigating history. **Position:** Lesson 11 of 28, step 9 of the practice repository.

@@ -37,6 +37,7 @@ prices=(1500 1500 2000 800 500 600 3000 1000 600 800)
 zobo=8
 
 write_prices() {
+  local i
   { echo "item,price"
     for i in "${!items[@]}"; do echo "${items[$i]},${prices[$i]}"; done
   } > prices.csv

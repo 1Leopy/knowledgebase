@@ -160,10 +160,6 @@ Lessons are written first and run later ([[COURSE-STANDARD#8. Hands-on by defaul
 | [[machine-learning/02-python-and-data-tools/07-visualisation-1/index\|Visualisation 1]] | `python3 labs/run.py visualisation-1` | uv (installs pandas, matplotlib); check the two saved PNGs by eye |
 | [[machine-learning/02-python-and-data-tools/08-visualisation-2/index\|Visualisation 2]] | `python3 labs/run.py visualisation-2` | uv (installs pandas, seaborn); check plots/eda.png by eye |
 | [[research/14-figures-tables-and-presenting-data-2\|Figures, Tables and Presenting Data 2: Readable Figures, Drawn from Data]] | `python3 labs/run.py weather-figures` | uv (installs matplotlib); look at the two saved figures by eye |
-| [[git/11-investigating-history-1\|Investigating History 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
-| [[git/12-investigating-history-2\|Investigating History 2]] | follow the Steps by hand in `~/git-practice` (uses `make-bisect.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/13-undoing-things-1\|Undoing Things 1]] | follow the Steps by hand in `~/git-practice` (uses `make-drill.sh`); outputs differ only in hashes and dates | git 2.35+ |
-| [[git/14-undoing-things-2\|Undoing Things 2]] | follow the Steps by hand in `~/git-practice/drill` (made in part 1); outputs differ only in hashes and dates | git 2.35+ |
 | [[git/15-tags-and-versioning-1\|Tags and Versioning 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/16-tags-and-versioning-2\|Tags and Versioning 2]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |
 | [[git/17-conventions-and-hygiene-1\|Conventions and Hygiene 1]] | follow the Steps by hand in `~/git-practice`; outputs differ only in hashes and dates | git 2.35+ |

@@ -340,6 +340,4 @@ Almost nothing in Git is lost straight away: a commit with no branch still exist
 ## About this lesson
 <!-- bite: 4407e49f-bfa9-491b-b5a3-6bd3f2a75876 -->
 
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
-
 **Level:** Intermediate. **Covers:** The reflog as a safety net, finding lost commits, `ORIG_HEAD`, stashing, and five recoveries drilled on a throwaway copy. Part 2 of 2 on undoing things. **Position:** Lesson 14 of 28, the rest of the disaster drill in `drill/`.

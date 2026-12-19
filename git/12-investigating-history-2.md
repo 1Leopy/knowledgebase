@@ -119,7 +119,7 @@ git bisect good opening-day     # this one was fine
 
 Git checks out a commit halfway between. Run `./check-prices.sh`, then type `git bisect good` or `git bisect bad` depending on the result. Repeat. With 30 commits it takes about 5 rounds, because each answer halves what's left.
 
-**Done when:** Git prints `<hash> is the first bad commit` and the message is "Update zobo price". Then `git bisect reset` to go back to `main`.
+**Done when:** Git prints `<hash> is the first 'bad' commit` (older Git leaves out the quotes) and the message is "Update zobo price". Then `git bisect reset` to go back to `main`.
 
 ## Step 3: let bisect run the test
 <!-- bite: eaaedb80-ec25-4d3d-b4a0-e04c1c480961 -->
@@ -204,7 +204,5 @@ Try each one before you open the answer.
 
 ## About this lesson
 <!-- bite: bd4a5127-25ed-45dd-a899-7214463406e7 -->
-
-- **Not run yet:** the steps haven't been run, so the outputs here are what Git should print, not what it printed. Listed in labs/README.md, "Labs not run yet".
 
 **Level:** Intermediate. **Covers:** `git bisect` by hand and with `git bisect run`, finding the commit that broke something by binary search. Part 2 of 2 on investigating history. **Position:** Lesson 12 of 28; it works in a throwaway `bisect-practice` repository, so `mama-put-menu` doesn't change.
