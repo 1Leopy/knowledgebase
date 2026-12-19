@@ -2,9 +2,6 @@
 id: 13db3b8b-7c23-4c7c-96d7-3615379c0cfb
 ---
 
----
----
-
 # Models of Technical Systems: Second-Order Circuits and the Moving Pendulum
 
 What happens when a system can store energy in two places? It can overshoot and swing, and its model becomes second order.

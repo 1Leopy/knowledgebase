@@ -2,9 +2,6 @@
 id: 8c524992-56dd-4f64-9795-e08f7a698b66
 ---
 
----
----
-
 # System Dynamics: Stocks, Flows and Causal Loops
 
 How do you model a whole university, where nobody tracks one student? System dynamics models the totals and the feedback loops that move them.
