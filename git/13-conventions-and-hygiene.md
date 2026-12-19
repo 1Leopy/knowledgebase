@@ -57,10 +57,10 @@ Conventional Commits is a specification for commit messages that makes them mach
 <footer>
 ```
 
-**Types:**
-
-## The conventional commits standard: | type | when to
+## The conventional commits standard: the types
 <!-- bite: a6947075-3b74-411d-a7eb-5689f3d3934b -->
+
+The type is the first word of the message. It says what kind of change the commit makes.
 
 | Type | When to use |
 |---|---|
@@ -76,8 +76,10 @@ Conventional Commits is a specification for commit messages that makes them mach
 | `build` | Build system changes |
 | `revert` | Reverting a previous commit |
 
-## The conventional commits standard: the text
+## The conventional commits standard: a full example
 <!-- bite: c77a8f59-7811-446b-9703-f40f465d0c75 -->
+
+Here is one full message with all three parts: the subject line, the body and the footer.
 
 ```text
 feat(auth): add JWT refresh token rotation
@@ -95,10 +97,10 @@ BREAKING CHANGE: /auth/login now returns refreshToken in addition to accessToken
 Closes #142
 ```
 
-**Breaking changes** are indicated by `BREAKING CHANGE:` in the footer, or by appending `!` after the type:
-
-## The conventional commits standard: the text
+## The conventional commits standard: breaking changes
 <!-- bite: 0d2048c8-550a-467f-af8c-18f98ae3a6d5 -->
+
+**Breaking changes** are indicated by `BREAKING CHANGE:` in the footer, or by appending `!` after the type:
 
 ```text
 feat!: change API response format for /users
@@ -180,6 +182,8 @@ git remote prune origin
 
 ## The .gitignore you always need
 <!-- bite: a9e38641-9391-4f61-9140-7f6d9b30c4e3 -->
+
+A `.gitignore` file lists the files Git should never track. This one covers Node.js, Python, and the junk your editor and operating system leave behind.
 
 ```bash
 # Node.js
