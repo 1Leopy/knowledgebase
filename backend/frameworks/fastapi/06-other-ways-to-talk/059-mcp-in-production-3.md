@@ -4,7 +4,7 @@ id: a2ea4812-0b12-4ae4-aa65-62403c994d07
 
 # MCP in Production 3: Prompt Injection, Limits and an Audit Trail
 
-Bayo's assistant can order only what he confirms. But it also reads reviews, notes and web pages written by strangers, and it can call tools in a loop. So how do we stop someone else's text steering it, and how do we see what it did?
+**Prompt injection is text written by someone other than the person (a review, a note, a web page) that ends up in the model's input and tries to give it instructions.**
 
 ## Before you start
 <!-- bite: 45d679b3-3077-4ad4-9db0-777379a4eb65 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What prompt injection is
 <!-- bite: 77a9d735-b237-404f-a658-8a09ab01aa88 -->
 
-**Prompt injection is text written by someone other than the person (a review, a note, a web page) that ends up in the model's input and tries to give it instructions. The model can't reliably tell those from the person's own words, so the server must make sure such text can't cause real harm.**
+Bayo's assistant can order only what he confirms. But it also reads reviews, notes and web pages written by strangers, and it can call tools in a loop. So how do we stop someone else's text steering it, and how do we see what it did? **The model can't reliably tell those from the person's own words, so the server must make sure such text can't cause real harm.**
 
 This is part 3 of 3. We shrink what injected text can do, add per-user limits and a daily cap, record where every order came from, and test it.
 

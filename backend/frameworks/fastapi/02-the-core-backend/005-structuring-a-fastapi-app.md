@@ -4,7 +4,7 @@ id: b9edabe9-1b1d-46e8-bd95-0c4210b54977
 
 # Structuring a FastAPI App
 
-Everything we've built lives in one `main.py`, and it's getting crowded. FastAPI will happily run it like that forever. So how should the code be split up, and who decides? In FastAPI, you do.
+**Structuring an app means deciding which code goes in which file, so that each file has one job and you can find, change and test things without reading everything.**
 
 ## Before you start
 <!-- bite: 952893bd-1b8c-4e59-b7ae-31c83bf54a67 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structuring an app is
 <!-- bite: c0a58c7f-3ae6-4b05-9eec-f9d166c89995 -->
 
-**Structuring an app means deciding which code goes in which file, so that each file has one job and you can find, change and test things without reading everything.** FastAPI doesn't decide this for you. It will run a 2,000-line `main.py` just as happily as a tidy project, so the structure is your job, and the earlier you do it, the cheaper it is.
+Everything we've built lives in one `main.py`, and it's getting crowded. FastAPI will happily run it like that forever. So how should the code be split up, and who decides? In FastAPI, you do. FastAPI doesn't decide this for you. It will run a 2,000-line `main.py` just as happily as a tidy project, so the structure is your job, and the earlier you do it, the cheaper it is.
 
 In this lesson Mama Put API gets feature folders (`menu/`, `orders/`), three layers in each (routes, service, repository), a `shared/` folder for the pieces both features use, and a `factory.py` that builds the app where `main.py` used to do everything.
 

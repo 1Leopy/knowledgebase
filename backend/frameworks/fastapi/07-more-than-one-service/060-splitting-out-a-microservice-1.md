@@ -4,7 +4,7 @@ id: 64df2efc-c566-47d1-a866-d43a82108255
 
 # Splitting Out a Microservice 1: Where to Cut
 
-So far Mama Put has been one program, plus its worker. But one SMS provider's bad hour just made our delivery partner's webhooks late, and changing a receipt's wording means deploying payments too. So when should a job become a program of its own, and where do we draw the line?
+**A microservice is a separate program, with its own code, its own data and its own deploys, that does one part of a bigger system's job and talks to the other parts only through the network.**
 
 ## Before you start
 <!-- bite: b40574f1-f1c8-4da0-bc25-f41d8f278e72 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a microservice is
 <!-- bite: d7498c42-c05b-4cfb-8b6a-18454a58752e -->
 
-**A microservice is a separate program, with its own code, its own data and its own deploys, that does one part of a bigger system's job and talks to the other parts only through the network. Splitting one out means taking a job your main app does today and giving it to a new service of its own.** This lesson makes Mama Put two services, and the hard part isn't writing the second one. It's how they talk without becoming one program again, tangled across a network.
+So far Mama Put has been one program, plus its worker. But one SMS provider's bad hour just made our delivery partner's webhooks late, and changing a receipt's wording means deploying payments too. So when should a job become a program of its own, and where do we draw the line? **Splitting one out means taking a job your main app does today and giving it to a new service of its own.** This lesson makes Mama Put two services, and the hard part isn't writing the second one. It's how they talk without becoming one program again, tangled across a network.
 
 This is part 1 of 4. Here we decide whether to split at all, what to split out first, who owns which data, and what the events between the services look like. Part 2 publishes those events reliably with an outbox. Part 3 builds the notifications service that reads them, and part 4 grows it into a platform for every message.
 

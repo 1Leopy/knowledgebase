@@ -4,7 +4,7 @@ id: b463bf79-7da9-43d8-a026-f467612edff3
 
 # Splitting Out a Microservice 3: Consumers and the Notifications Service
 
-Part 2 got every event into a stream, at least once. Now someone has to read them: two copies sharing the work, a copy that crashes halfway, the same event twice. So how does a service listen without losing a receipt or sending two?
+**A consumer group is a named group of readers sharing one stream.**
 
 ## Before you start
 <!-- bite: a1925947-57af-4e49-8a5c-5b7c92f5282b -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a consumer group is
 <!-- bite: 4726185a-3987-4142-9fef-002e87ef251d -->
 
-**A consumer group is a named group of readers sharing one stream. Each message goes to one member of the group, and the group remembers how far it has read, so a reader that was away picks up where it left off.** That's the "events must wait for him" from part 1's picture of the boy who calls names.
+Part 2 got every event into a stream, at least once. Now someone has to read them: two copies sharing the work, a copy that crashes halfway, the same event twice. So how does a service listen without losing a receipt or sending two? **Each message goes to one member of the group, and the group remembers how far it has read, so a reader that was away picks up where it left off.** That's the "events must wait for him" from part 1's picture of the boy who calls names.
 
 This is part 3 of 4. We read the stream with a consumer group, build the notifications service on top of it, see what leaves the API, and test it all.
 

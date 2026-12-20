@@ -4,7 +4,7 @@ id: 0aebe6d9-fee3-415b-a5d6-e3304899ce58
 
 # Middleware
 
-Our routes work, but some jobs don't belong to any one route: logging every request, "find this dish or 404", soon "is this person kitchen staff?". So where does work that runs around many routes go? In FastAPI it has two homes: middleware around the whole app, and dependencies around one route.
+**Middleware is code that wraps your whole app: every request enters it on the way in, and the response leaves through it on the way out, between the app and the routes.**
 
 ## Before you start
 <!-- bite: 284293b8-301d-4a5c-909c-ee15bd1da565 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: d368faa5-d94d-455f-bd85-a7fa8acb18cd -->
 
-**Middleware is code that wraps your whole app: every request enters it on the way in, and the response leaves through it on the way out, between the app and the routes.** You've already used it without being told: when FastAPI parsed a JSON body into `NewDish` in Routing, work ran around your handler and handed it a ready model. Logging every request and timing it are middleware too. In FastAPI, the work that runs *around* routes splits in two: middleware for the whole app, and dependencies for one route.
+Our routes work, but some jobs don't belong to any one route: logging every request, "find this dish or 404", soon "is this person kitchen staff?". So where does work that runs around many routes go? In FastAPI it has two homes: middleware around the whole app, and dependencies around one route. You've already used it without being told: when FastAPI parsed a JSON body into `NewDish` in Routing, work ran around your handler and handed it a ready model. Logging every request and timing it are middleware too. In FastAPI, the work that runs *around* routes splits in two: middleware for the whole app, and dependencies for one route.
 
 In this lesson we write the logger, see why middleware order is behaviour, turn `find_dish` into a `load_dish` dependency, guard the write routes with `kitchen_only`, and meet the app's 404 and 500 handlers.
 

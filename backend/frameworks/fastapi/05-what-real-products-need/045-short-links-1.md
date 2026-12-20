@@ -4,7 +4,7 @@ id: 7a3682a6-56d2-431c-af29-833b2d68e44e
 
 # Short Links 1: Codes, Redirects and Safe Destinations
 
-Mama is printing 5,000 flyers for the December promo. The link to the promo page is 71 characters long, too long for an SMS and too ugly for paper. Can Mama Put make its own short links?
+**A short link is a short address that your server answers by sending the browser somewhere else.**
 
 ## Before you start
 <!-- bite: c838e04d-ed48-49f2-a3f2-9207e4f17cc0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a short link is
 <!-- bite: 3c66e4cd-55c3-4145-8706-eeae6491dfad -->
 
-**A short link is a short address that your server answers by sending the browser somewhere else. `mamaput.ng/l/4c92` is stored next to a long address, and when someone opens it, the server answers "go there instead" with a redirect.** The short part, `4c92`, is the **code**. Nothing about the long address is in the code; the database remembers which goes with which.
+Mama is printing 5,000 flyers for the December promo. The link to the promo page is 71 characters long, too long for an SMS and too ugly for paper. Can Mama Put make its own short links? **`mamaput.ng/l/4c92` is stored next to a long address, and when someone opens it, the server answers "go there instead" with a redirect.** The short part, `4c92`, is the **code**. Nothing about the long address is in the code; the database remembers which goes with which.
 
 This is part 1 of 2. Here we make codes, check where links may point, and redirect. Part 2 makes redirects fast for a link everyone is clicking at once, and counts the clicks without slowing anything down.
 

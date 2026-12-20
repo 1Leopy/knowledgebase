@@ -4,7 +4,7 @@ id: a6e15688-4dbf-4d54-93c7-ea0a76527c98
 
 # Payments and Webhooks 1: Starting a Checkout
 
-Orders are tested and safe to retry, but nobody pays for them. So how does an API take money, when the paying happens on someone else's website, in someone else's time?
+**A webhook is an HTTP request that another system sends to *your* server when something happens on its side.**
 
 ## Before you start
 <!-- bite: 63685c67-29bd-436f-a50d-16adea1e2aab -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a webhook is
 <!-- bite: 663447c5-9384-4453-bf28-ddee7f4b6c54 -->
 
-**A webhook is an HTTP request that another system sends to *your* server when something happens on its side. Instead of you asking "has Ada paid yet?" every few seconds, the payment company calls you and says "Ada just paid".** Payments are where you meet webhooks first, because a payment finishes on someone else's website, in someone else's time, and the only reliable way to hear about it is for them to tell you.
+Orders are tested and safe to retry, but nobody pays for them. So how does an API take money, when the paying happens on someone else's website, in someone else's time? **Instead of you asking "has Ada paid yet?" every few seconds, the payment company calls you and says "Ada just paid".** Payments are where you meet webhooks first, because a payment finishes on someone else's website, in someone else's time, and the only reliable way to hear about it is for them to tell you.
 
 This is part 1 of 3. Here we plan the payment, build the tables and the Paystack client, and start a checkout. Part 2 receives Paystack's webhook and marks the order paid exactly once; part 3 sends our own webhooks to a delivery partner.
 

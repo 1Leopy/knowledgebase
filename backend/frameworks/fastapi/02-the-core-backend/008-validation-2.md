@@ -4,7 +4,7 @@ id: 88318fb1-e186-46a7-8437-f6d27f126e86
 
 # Input Validation 2: Checking Every Request
 
-In part 1 we tightened the models, but the refusal still wears FastAPI's stock shape. So how does every route's refusal get Mama Put's shape in one place, and what should the client hear when it's wrong?
+**Checking a request means running each piece of it (the body, the path parameters, the query string) through its model before the handler does anything else, and stopping with a 422 if any piece fails.**
 
 ## Before you start
 <!-- bite: 13a190ff-78d3-4b94-85d8-eca8a7ce74f2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What checking a request means
 <!-- bite: ad6898eb-5137-448b-9d8c-94b202e267dd -->
 
-Checking a request means running each piece of it (the body, the path parameters, the query string) through its model **before** the handler does anything else, and stopping with a 422 if any piece fails. In FastAPI that checking is not a step you call in each handler: it is what happens to a typed parameter before the handler is invoked at all.
+In part 1 we tightened the models, but the refusal still wears FastAPI's stock shape. So how does every route's refusal get Mama Put's shape in one place, and what should the client hear when it's wrong? In FastAPI that checking is not a step you call in each handler: it is what happens to a typed parameter before the handler is invoked at all.
 
 This is part 2 of 2 on validation. We write one small handler that dresses every refusal in Mama Put's shape, confirm every route's parameters already trigger it, and then draw the line between a request that fails the door and one that breaks a business rule.
 

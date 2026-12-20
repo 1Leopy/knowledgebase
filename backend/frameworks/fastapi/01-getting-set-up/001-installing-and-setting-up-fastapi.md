@@ -4,7 +4,7 @@ id: 7cf3d951-3b26-4c94-9507-a422ed4fabf5
 
 # Installing and Setting Up FastAPI
 
-Every lesson in this subject adds to one app, the Mama Put API, written in Python. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route?
+**FastAPI is a Python framework for building JSON APIs, where your type hints become the rules.**
 
 ## Before you start
 <!-- bite: 8c30e60c-c3c4-49cb-8d29-7689b11db4f5 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What FastAPI is
 <!-- bite: 1b15faa2-d7b9-4f51-b405-c4ef4c4f81d6 -->
 
-**FastAPI is a Python framework for building JSON APIs, where your type hints become the rules.** You write a function with typed parameters, and FastAPI uses those types to read the request, check it, and write the API documentation. Because one set of types does all three jobs, they can't drift apart.
+Every lesson in this subject adds to one app, the Mama Put API, written in Python. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route? You write a function with typed parameters, and FastAPI uses those types to read the request, check it, and write the API documentation. Because one set of types does all three jobs, they can't drift apart.
 
 Unlike net/http in Go, FastAPI doesn't come with Python. It's a **package** you add to your project, which is why this lesson only installs Python (through uv) and makes the empty project: in Your First FastAPI Server we add FastAPI and uvicorn, and write the first server.
 

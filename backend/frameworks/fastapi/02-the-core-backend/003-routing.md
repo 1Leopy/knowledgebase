@@ -4,7 +4,7 @@ id: 78bc1fb0-edec-4c4f-966b-ab2d25590267
 
 # Routing
 
-Our first app answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does FastAPI decide which function answers which request, and where does each piece of the request land? That's routing.
+**Routing is how your app decides which function should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/7`).**
 
 ## Before you start
 <!-- bite: 280e47ac-a38a-44f3-931a-88ccdf07132a -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: 89299d5e-2978-479a-80d7-d8bfc54d85b2 -->
 
-**Routing is how your app decides which function should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/7`).** You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/7` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
+Our first app answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does FastAPI decide which function answers which request, and where does each piece of the request land? That's routing. You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/7` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
 
 In this lesson the menu gets all five jobs a resource needs, reads data from the three places a request carries it (path, query string and body) into typed parameters, answers with the right status, and moves into a router of its own.
 

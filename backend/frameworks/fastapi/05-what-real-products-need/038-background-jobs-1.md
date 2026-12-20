@@ -4,7 +4,7 @@ id: 6f37372e-d67a-4ed9-95d0-bdb070e7531d
 
 # Background Jobs and Queues 1: Queues and a Worker
 
-The webhook sender from Payments and Webhooks 3 is a small hand-made job queue. Now Mama wants receipt emails, photo thumbnails, and hourly payment checks — all the same shape of work. So what belongs in a job, and how does a FastAPI app run them beside the web server?
+**A background job is a piece of work written down to happen later: the request that caused it answers first, and a separate worker process picks it up, runs it, and retries it if it fails.**
 
 ## Before you start
 <!-- bite: 0d758ca4-2018-4b5e-a3a7-9504a3336908 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a background job is
 <!-- bite: 3929dc4d-72b3-42c0-9230-9866469e713c -->
 
-**A background job is a piece of work written down to happen later: the request that caused it answers first, and a separate worker process picks it up, runs it, and retries it if it fails.** The queue is the notebook between them. Jobs are for work the customer doesn't need in the answer — emails, partner notifications, image processing, periodic checks — and for work that talks to services that can be slow or down.
+The webhook sender from Payments and Webhooks 3 is a small hand-made job queue. Now Mama wants receipt emails, photo thumbnails, and hourly payment checks — all the same shape of work. So what belongs in a job, and how does a FastAPI app run them beside the web server? The queue is the notebook between them. Jobs are for work the customer doesn't need in the answer — emails, partner notifications, image processing, periodic checks — and for work that talks to services that can be slow or down.
 
 This is part 1 of 3. Here we decide what qualifies as a job, build the queue on Postgres (this subject's choice, reasons below), and run the first worker. Part 2 adds delayed/scheduled jobs, the sweeper, and polite shutdown; part 3 makes schedules trustworthy.
 

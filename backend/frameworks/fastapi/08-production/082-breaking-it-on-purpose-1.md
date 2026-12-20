@@ -4,7 +4,7 @@ id: 3e3a6c22-38d0-41bc-a4d3-a1bbc0e216ef
 
 # Breaking It on Purpose 1: Accounts and Sessions
 
-Reviews check that code does what we meant. Scenarios check that it survives what customers actually do. So how do we write down the ways accounts and sessions get abused — and make the system prove itself against each one, forever?
+**Breaking it on purpose means writing down, in a customer's or attacker's words, the things that must not happen — "sign up with an email that's already registered", "guess a password fifty times", "open an expired reset link", "keep using a token after logout" — and turning each into an automated test run against the real system, forever.**
 
 ## Before you start
 <!-- bite: 28b82c0b-25ed-4450-af9d-bc516b5039ba -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What breaking it on purpose means
 <!-- bite: 26a39a97-3411-4a36-8b13-e4049998027e -->
 
-**Breaking it on purpose means writing down, in a customer's or attacker's words, the things that must not happen — "sign up with an email that's already registered", "guess a password fifty times", "open an expired reset link", "keep using a token after logout" — and turning each into an automated test run against the real system, forever.** Reviews miss seams. Scenarios test seams: places where two correct-looking components meet and the combination is wrong. They are also the only tests that read like the incident report will.
+Reviews check that code does what we meant. Scenarios check that it survives what customers actually do. So how do we write down the ways accounts and sessions get abused — and make the system prove itself against each one, forever? Reviews miss seams. Scenarios test seams: places where two correct-looking components meet and the combination is wrong. They are also the only tests that read like the incident report will.
 
 This is part 1 of 2. Here: accounts and sessions — duplicate signups, password guessing, reset links, signed-out access, logout, deletion. Part 2 covers input, money, networks and backups.
 

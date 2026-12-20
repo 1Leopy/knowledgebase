@@ -4,7 +4,7 @@ id: fe00153e-fcb5-47d6-ac9f-093818aa9ad7
 
 # Caching with Redis 1: Cache-Aside, at the Right Layer
 
-Hundreds of phones ask for the same menu every minute at lunch, and Mama changes it twice a day. So why ask Postgres every time, and where should a saved copy of the answer live?
+**A cache is a place where you keep a copy of an answer you've already worked out, so the next person who asks the same question gets the copy, quickly, instead of you working it out again.**
 
 ## Before you start
 <!-- bite: d9589f70-e646-44a0-98c5-2b1fd5585794 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a cache is
 <!-- bite: 10ff0014-f9c2-4520-9d2d-15f8521852d3 -->
 
-**A cache is a place where you keep a copy of an answer you've already worked out, so the next person who asks the same question gets the copy, quickly, instead of you working it out again.** Mama Put's menu is asked for hundreds of times a minute at lunch, and it changes a few times a day. Asking Postgres every single time is like Mama walking to the market to check prices for every customer, when she could just write them on a board.
+Hundreds of phones ask for the same menu every minute at lunch, and Mama changes it twice a day. So why ask Postgres every time, and where should a saved copy of the answer live? Mama Put's menu is asked for hundreds of times a minute at lunch, and it changes a few times a day. Asking Postgres every single time is like Mama walking to the market to check prices for every customer, when she could just write them on a board.
 
 This is part 1 of 2. Here we choose what to cache, start the cache Redis, write the helper and cache the menu. Part 2 keeps the cache honest when the menu changes, adds HTTP caching, and shares the rate limits.
 

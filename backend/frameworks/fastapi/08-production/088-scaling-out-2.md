@@ -4,7 +4,7 @@ id: 8e42498b-1f75-448a-ac6d-11bbc5da227b
 
 # Scaling Out 2: Everything That Assumed One Copy
 
-Three API copies work. But Prometheus scrapes one name and sees a different copy each time, Postgres has 100 connections total, photos live on one disk, and notifications' gRPC client pins one address. So what breaks next, and what turns out to be fine per-copy after all?
+**A copy is stateless when any answer it gives is the same whichever copy produced it — all durable state lives outside the process (Postgres, Redis, object storage), and in-process memory is either a cache (rebuildable) or a counter (per-copy by design).**
 
 ## Before you start
 <!-- bite: 59febc2d-cd69-46ef-b4c2-d3c2707d58c4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What "stateless" really means
 <!-- bite: 856b4c86-78a7-405e-b755-6929d07d5920 -->
 
-**A copy is stateless when any answer it gives is the same whichever copy produced it — all durable state lives outside the process (Postgres, Redis, object storage), and in-process memory is either a cache (rebuildable) or a counter (per-copy by design).** Scaling Out 1 got the request path stateless. This lesson audits the rest: the places where "one process" was silently load-bearing.
+Three API copies work. But Prometheus scrapes one name and sees a different copy each time, Postgres has 100 connections total, photos live on one disk, and notifications' gRPC client pins one address. So what breaks next, and what turns out to be fine per-copy after all? Scaling Out 1 got the request path stateless. This lesson audits the rest: the places where "one process" was silently load-bearing.
 
 This is part 2 of 2. Metrics, connection budget, photos, the per-copy audit, gRPC balancing, and measuring again.
 

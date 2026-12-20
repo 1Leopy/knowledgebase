@@ -4,7 +4,7 @@ id: 060832bd-d9b4-4117-936b-e21995999031
 
 # Load Testing 2: Stress, Spikes, Soaks and WebSockets
 
-The lunch rush passes at 40 visits a second. So where exactly is the cliff, what happens in a 30-second spike ten times normal, and what breaks after eight quiet hours? This lesson finds all three on purpose.
+**A stress test raises load in steps past capacity to find where waiting starts.**
 
 ## Before you start
 <!-- bite: 88dc63e1-f4e0-4e3b-b01d-b7f502b4cb9b -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What stress, spike and soak tests are
 <!-- bite: 7ad3ef57-9914-4eb1-9662-02bf9dbc29d0 -->
 
-**A stress test raises load in steps past capacity to find where waiting starts. A breakpoint test climbs slowly until a threshold breaks and stops there, naming the rate. A spike test asks whether a short burst is survived by shedding instead of queueing. A soak test runs ordinary load for hours to find leaks that only appear slowly.** Each answers a different question; confusing them wastes all four.
+The lunch rush passes at 40 visits a second. So where exactly is the cliff, what happens in a 30-second spike ten times normal, and what breaks after eight quiet hours? This lesson finds all three on purpose. **A breakpoint test climbs slowly until a threshold breaks and stops there, naming the rate. A spike test asks whether a short burst is survived by shedding instead of queueing. A soak test runs ordinary load for hours to find leaks that only appear slowly.** Each answers a different question; confusing them wastes all four.
 
 This is part 2 of 2. Part 1 built the rush. Here: the login cliff, the system breakpoint, spike shedding at the gateway, the overnight soak, and the chat under load.
 

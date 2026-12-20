@@ -4,7 +4,7 @@ id: 8923f04b-d7ad-460a-9077-a725971e99d0
 
 # Background Jobs and Queues 3: A Scheduler You Can Trust
 
-Part 2's planner tick enqueues scheduled jobs by slot name. But four things still go wrong with a daily summary run that simply way: the wrong 06:00, runs twice, missed days, and the wrong day. So how do you schedule work you can trust?
+**A trustworthy schedule runs each named slot once, at the named local time, however many workers there are and however long they were down — and can answer afterwards whether a given slot ran.**
 
 ## Before you start
 <!-- bite: 78e5c490-82b9-4274-bbf2-193c87e16fe2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a trustworthy schedule is
 <!-- bite: 3055d1ab-463b-49ba-ba9f-7b13e7dd1971 -->
 
-**A trustworthy schedule runs each named slot once, at the named local time, however many workers there are and however long they were down — and can answer afterwards whether a given slot ran.** Anything less is a timer hoping to be believed.
+Part 2's planner tick enqueues scheduled jobs by slot name. But four things still go wrong with a daily summary run that simply way: the wrong 06:00, runs twice, missed days, and the wrong day. So how do you schedule work you can trust? Anything less is a timer hoping to be believed.
 
 This is part 3 of 3. We fix the time zone, claim slots in Postgres, plan catch-ups per schedule, and keep schedules as code. Payments and Webhooks 5 adds the second daily task on this machinery.
 

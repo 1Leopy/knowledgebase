@@ -4,7 +4,7 @@ id: 284d9eb1-b408-4ace-8701-7fd02f814446
 
 # Background Jobs and Queues 2: Using Jobs Safely
 
-The queue and worker exist. So how do jobs get used safely — delayed, scheduled, swept up after crashes, watched, and tested — without any of them quietly double-sending or vanishing?
+**Using a job safely means every job is named, delayed or scheduled on purpose, recoverable after a crash, observable in its counts, and safe to run twice.**
 
 ## Before you start
 <!-- bite: 72ac956e-ccb2-40f3-a69b-e30f89dee458 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What using a job safely means
 <!-- bite: 80fd8781-f349-47f4-a187-dd5dd879aef4 -->
 
-**Using a job safely means every job is named, delayed or scheduled on purpose, recoverable after a crash, observable in its counts, and safe to run twice.** The queue from part 1 gives claiming and leasing; this part gives the four habits that make those mechanics trustworthy in production.
+The queue and worker exist. So how do jobs get used safely — delayed, scheduled, swept up after crashes, watched, and tested — without any of them quietly double-sending or vanishing? The queue from part 1 gives claiming and leasing; this part gives the four habits that make those mechanics trustworthy in production.
 
 This is part 2 of 3. We wire the remaining producers, add delayed and scheduled work, write the sweeper, and test processors like services. Part 3 makes the daily schedules trustworthy across outages and time zones.
 

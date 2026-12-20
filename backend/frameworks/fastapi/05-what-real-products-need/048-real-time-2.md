@@ -4,7 +4,7 @@ id: 6f34c68c-5f5d-4814-8e03-fd1250036415
 
 # Real-time Updates 2: Logins, Many Servers and Customers
 
-The kitchen stream works on one server. But the browser can't send our login header, and with two servers the payment can land on one while the screen listens on the other. So how do events reach every screen, safely?
+**Publish/subscribe is a way of sending messages where the sender publishes to a named channel and every subscriber to that channel gets a copy, without the sender knowing who's listening.**
 
 ## Before you start
 <!-- bite: 602ad89a-507b-4076-974c-5e905780794d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What pub/sub is
 <!-- bite: 9f78ff8a-c6b3-469d-bbe2-57681e648db4 -->
 
-**Publish/subscribe is a way of sending messages where the sender publishes to a named channel and every subscriber to that channel gets a copy, without the sender knowing who's listening.** Redis has it built in.
+The kitchen stream works on one server. But the browser can't send our login header, and with two servers the payment can land on one while the screen listens on the other. So how do events reach every screen, safely? Redis has it built in.
 
 This is part 2 of 2. We add one-use stream tickets, move the events onto Redis pub/sub, add a customer stream, and test it all.
 

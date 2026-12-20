@@ -4,7 +4,7 @@ id: ca6b15fd-43e2-4582-9041-b84b3d81606d
 
 # Optional 013e: Tortoise 2 — Orders, Relations and Raw SQL
 
-Orders on Tortoise: the foreign key as a fetched relation, the last-plate guarantee lost the ActiveRecord way and restored raw inside `in_transaction`, and the counted queries that decide whether the easy code is fast enough.
+**The Tortoise orders store is the same `OrdersRepository` protocol implemented on Tortoise models.**
 
 ## Before you start
 <!-- bite: ffbb5741-e641-4df0-b37f-8bc2cdd844e0 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What the Tortoise orders store is
 <!-- bite: 66910433-c90a-4d8d-bec9-146debb57bb4 -->
 
-The same `OrdersRepository` protocol implemented on Tortoise models: an `Order` model with a real foreign key to `Dish`, a transaction from `tortoise.transactions.in_transaction`, and one raw guarded statement where ActiveRecord's read-modify-write cannot keep lesson 013's price guarantee. Above it, nothing changes — again.
+Orders on Tortoise: the foreign key as a fetched relation, the last-plate guarantee lost the ActiveRecord way and restored raw inside `in_transaction`, and the counted queries that decide whether the easy code is fast enough. It has an `Order` model with a real foreign key to `Dish`, a transaction from `tortoise.transactions.in_transaction`, and one raw guarded statement where ActiveRecord's read-modify-write cannot keep lesson 013's price guarantee. Above it, nothing changes — again.
 
 ## Where we stopped
 <!-- bite: b75c5c21-a12d-4e96-92eb-e93a6ebf1c75 -->

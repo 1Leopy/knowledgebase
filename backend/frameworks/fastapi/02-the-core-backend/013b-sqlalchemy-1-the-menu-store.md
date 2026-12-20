@@ -4,7 +4,7 @@ id: b565fb1b-2938-4522-a44b-2f93d86d7804
 
 # Optional 013b: SQLAlchemy 1 — The Menu Store
 
-The choosing lesson is done. Now build the SQLAlchemy version of the menu store, behind the same `MenuRepository` protocol — Core tables by hand, one error conversion, and one changed line in the lifespan.
+**The SQLAlchemy menu store is a `SaMenuRepository` that keeps the identical `MenuRepository` protocol but builds its queries with SQLAlchemy Core instead of writing SQL strings.**
 
 ## Before you start
 <!-- bite: 81c1f484-d106-4baf-a9e5-348127f19260 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What the SQLAlchemy menu store is
 <!-- bite: 58d41b1e-162d-4035-b7ca-56ffc1faec0f -->
 
-It is the same storekeeper with a different toolbox: a `SaMenuRepository` that speaks SQLAlchemy Core (`select`, `insert`, `update`, `delete` expressions over hand-written `Table` objects) on its own async engine, satisfies the identical `MenuRepository` protocol, and maps rows to `Dish` at the boundary exactly as `PgMenuRepository.to_dish` does. Above it — `MenuService`, routes, handlers, tests — nothing can tell the difference, because nothing is allowed to see SQLAlchemy types.
+The choosing lesson is done. Now build the SQLAlchemy version of the menu store, behind the same `MenuRepository` protocol — Core tables by hand, one error conversion, and one changed line in the lifespan. It is the same storekeeper with a different toolbox: it speaks SQLAlchemy Core (`select`, `insert`, `update`, `delete` expressions over hand-written `Table` objects) on its own async engine, and maps rows to `Dish` at the boundary exactly as `PgMenuRepository.to_dish` does. Above it — `MenuService`, routes, handlers, tests — nothing can tell the difference, because nothing is allowed to see SQLAlchemy types.
 
 ## Where we stopped
 <!-- bite: 0b503fd1-91ae-4824-b234-ee38ce1063f1 -->

@@ -4,7 +4,7 @@ id: b7a63253-f5a1-4c03-8f1f-b2e3621cd2f2
 
 # Production Config and Docker 2: Least Power and the Dockerfile
 
-Security 2 promised: give each part the least power it needs. So far the app has connected as `postgres`, which can do anything. So how does the running app lose the power to drop tables — and how does its image stay small, safe and fast to rebuild?
+**A Docker image is a packaged filesystem plus a command: everything a program needs to run, frozen, so it runs identically anywhere.**
 
 ## Before you start
 <!-- bite: 22f618c4-af5d-4a56-a9de-7e2f4e17fc4b -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a Docker image is
 <!-- bite: 9d959f99-28ab-4b56-8120-42d6ae5017f3 -->
 
-**A Docker image is a packaged filesystem plus a command: everything a program needs to run, frozen, so it runs identically anywhere. A container is one running instance of an image.** Production Config 1 made the *program* start safely; this lesson makes the *package* it ships in small, safe, and rebuildable in seconds.
+Security 2 promised: give each part the least power it needs. So far the app has connected as `postgres`, which can do anything. So how does the running app lose the power to drop tables — and how does its image stay small, safe and fast to rebuild? **A container is one running instance of an image.** Production Config 1 made the *program* start safely; this lesson makes the *package* it ships in small, safe, and rebuildable in seconds.
 
 This is part 2 of 3. Here: least-power database users, migrations as a step, and the Dockerfile line by line. Part 3 assembles everything in Compose.
 

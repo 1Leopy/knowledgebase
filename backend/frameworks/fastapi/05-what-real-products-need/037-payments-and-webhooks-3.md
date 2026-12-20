@@ -4,7 +4,7 @@ id: 7fd160a9-99a5-4215-a6d0-74055bc3c19e
 
 # Payments and Webhooks 3: Sending Our Own Webhooks
 
-Now the other direction. When the kitchen marks order 42 ready, Okada Riders should hear about it at once. So how do we send a webhook they'd trust — signed, timestamped, and retried until they ack?
+**Sending a webhook means writing the event down first, then delivering it from a background loop that signs it, retries it with growing waits, and only marks it done when the receiver answers 2xx.**
 
 ## Before you start
 <!-- bite: ee29622b-7ea3-4626-b957-e5e78ec6472a -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What sending a webhook means
 <!-- bite: 4e4f6378-614b-4d7b-8566-bb99311c675d -->
 
-**Sending a webhook means writing the event down first, then delivering it from a background loop that signs it, retries it with growing waits, and only marks it done when the receiver answers 2xx.** The receiver is another company's server; it will sometimes be down, slow, or gone. At-least-once delivery with an event id they can dedupe on is the whole contract.
+Now the other direction. When the kitchen marks order 42 ready, Okada Riders should hear about it at once. So how do we send a webhook they'd trust — signed, timestamped, and retried until they ack? The receiver is another company's server; it will sometimes be down, slow, or gone. At-least-once delivery with an event id they can dedupe on is the whole contract.
 
 This is part 3 of 3. We enqueue on `order.ready`, build the sender loop, claim work so two copies can't double-send, and test it with a fake partner. Background Jobs 1 will move this delivery into the general job queue; here it gets its own loop so the mechanics are visible first.
 

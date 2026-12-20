@@ -4,7 +4,7 @@ id: 3cf4ad48-ecab-4660-8173-e00ff538b446
 
 # Calling Other Services Safely 3: Who's Calling?
 
-Notifications now calls the API carefully. But the API answers anyone who can reach port 50051, and `GetContact` hands out phone numbers. So how does the API know which service is calling, and what it's allowed to ask for?
+**Service identity is proof of which service is calling, as opposed to which user.**
 
 ## Before you start
 <!-- bite: e0f48de2-50ca-4b54-bd11-fb812d852f66 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What service identity is
 <!-- bite: bb6d73dd-b3f3-4b73-9eb0-64e541004b12 -->
 
-**Service identity is proof of which service is calling, as opposed to which user.** The API already knows how to check people (the Authentication and Authorization lessons). Now it checks programs the same way: who are you, and what are you allowed to do?
+Notifications now calls the API carefully. But the API answers anyone who can reach port 50051, and `GetContact` hands out phone numbers. So how does the API know which service is calling, and what it's allowed to ask for? The API already knows how to check people (the Authentication and Authorization lessons). Now it checks programs the same way: who are you, and what are you allowed to do?
 
 This is part 3 of 3. We see why the internal network isn't enough, have notifications sign short-lived tokens, have the API check them, encrypt the traffic, and then test everything in these three parts by breaking it on purpose.
 

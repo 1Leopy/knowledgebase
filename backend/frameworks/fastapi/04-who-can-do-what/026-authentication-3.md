@@ -4,7 +4,7 @@ id: 202cbea9-b456-424a-986a-bad0e5ed23d2
 
 # Authentication 3: The Current User and the Routes
 
-The auth service can sign people up and log them in. So how does every route find out who's calling — and how does Python make a handler *unable* to run anonymously?
+**The current user is the logged-in customer or staff member, resolved by one dependency chain before the handler runs: read the bearer token if there is one, verify it if present, and hand the resulting `AuthUser` to any handler that asks for it.**
 
 ## Before you start
 <!-- bite: a10e9240-18cf-48a9-a2d5-4fa440169719 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the current user is
 <!-- bite: 68758209-db10-4bbf-8991-d431fc3ef61f -->
 
-The current user is the logged-in customer or staff member, resolved by one dependency chain before the handler runs: read the bearer token if there is one, verify it if present, and hand the resulting `AuthUser` to any handler that asks for it. In FastAPI that chain *is* the middleware Express used, split into the two jobs `authenticate` and `requireUser` did there.
+The auth service can sign people up and log them in. So how does every route find out who's calling — and how does Python make a handler *unable* to run anonymously? In FastAPI that chain *is* the middleware Express used, split into the two jobs `authenticate` and `requireUser` did there.
 
 This is part 3 of 3. We write that chain, add the auth routes, make placing an order require a login, and then try every attack from parts 1 and 2 with `curl`.
 

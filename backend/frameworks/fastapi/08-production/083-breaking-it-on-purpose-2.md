@@ -4,7 +4,7 @@ id: 6d79bcc6-38df-43cd-8e1d-21440fbf833c
 
 # Breaking It on Purpose 2: Input, Money, Networks and Operations
 
-Part 1 attacked accounts. This part attacks everything else a customer, a phone or a network can do to Mama Put: empty forms, wrong files, novel-length names, double taps, refreshes mid-payment, connections that dribble, errors that leak, and backups that may not restore. Eleven defences held on the first run. Three didn't. Here is what each taught us.
+**The remaining scenario families are input at every door, money under double taps and refreshes, networks that are slow or that vanish, and operations: emails actually sent, errors recorded without leaking, private data nowhere, backups that restore.**
 
 ## Before you start
 <!-- bite: b4dcb865-107c-427a-a751-4035330a0a97 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What this part covers
 <!-- bite: 424462f7-68e1-4fc8-a777-81ba8e05a3c2 -->
 
-**The remaining scenario families: input at every door, money under double taps and refreshes, networks that are slow or that vanish, and operations (emails actually sent, errors recorded without leaking, private data nowhere, backups that restore).** Where part 1's gaps lived in auth logic, this part's live at the seams: a new service missing an old setting, a framework default quietly different from the last subject's, a feature nobody listed.
+Part 1 attacked accounts. This part attacks everything else a customer, a phone or a network can do to Mama Put: empty forms, wrong files, novel-length names, double taps, refreshes mid-payment, connections that dribble, errors that leak, and backups that may not restore. Eleven defences held on the first run. Three didn't. Here is what each taught us. Where part 1's gaps lived in auth logic, this part's live at the seams: a new service missing an old setting, a framework default quietly different from the last subject's, a feature nobody listed.
 
 ## Where we stopped
 <!-- bite: e163e3b2-afac-4ce8-bbf7-d2e629d85d77 -->

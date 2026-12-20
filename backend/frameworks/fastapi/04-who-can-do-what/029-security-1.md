@@ -4,7 +4,7 @@ id: c3b868d5-5847-44fb-89b6-266686f0644f
 
 # Security 1: Headers, CORS and Rate Limits
 
-Everything so far assumed our own app was the one calling. Out on the internet, people guess passwords, flood servers and call APIs from other websites. So what does a FastAPI API do to stand up to callers who are trying to break it?
+**Security, for a backend, means making sure the API still behaves correctly when the people calling it are trying to break it: guessing passwords, flooding it with requests, calling it from someone else's website, or sending "files" that are really attacks.**
 
 ## Before you start
 <!-- bite: d8ddd367-aeb1-41bf-809e-b996d820eaed -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What security means for a backend
 <!-- bite: 76d5de45-efcc-41e9-8c1d-812932e30fc5 -->
 
-**Security, for a backend, means making sure the API still behaves correctly when the people calling it are trying to break it: guessing passwords, flooding it with requests, calling it from someone else's website, or sending "files" that are really attacks.** Everything so far assumed our own app was the caller. This lesson assumes the internet is.
+Everything so far assumed our own app was the one calling. Out on the internet, people guess passwords, flood servers and call APIs from other websites. So what does a FastAPI API do to stand up to callers who are trying to break it? Everything so far assumed our own app was the caller. This lesson assumes the internet is.
 
 This is part 1 of 2. Here we add security headers, CORS and rate limits. Part 2 adds size limits and timeouts, safe photo uploads, and the boring habits that matter most.
 

@@ -4,7 +4,7 @@ id: f3473f16-7ffc-4282-a0b0-5fcc504f4fd7
 
 # GraphQL 1: A Schema on the Same Services
 
-The phone app's order screen needs six or seven REST calls on a slow network. So what if the client could ask for everything it needs, in exactly the shape it wants, in one request?
+**GraphQL is a way of building an API where the server publishes one typed description of all its data, and each client sends a query saying exactly which pieces it wants, in the shape it wants them.**
 
 ## Before you start
 <!-- bite: cbb1b916-d87a-4cf0-853a-8e5ee67ca20d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What GraphQL is
 <!-- bite: de1c8324-2d34-4546-a35c-ef3962f8280b -->
 
-**GraphQL is a way of building an API where the server publishes one typed description of all its data, and each client sends a query saying exactly which pieces it wants, in the shape it wants them. One request, one endpoint, and the answer has exactly the fields asked for, no more and no fewer.** REST says "here are the resources, take what each URL gives you". GraphQL says "here's everything I have; ask for what you need".
+The phone app's order screen needs six or seven REST calls on a slow network. So what if the client could ask for everything it needs, in exactly the shape it wants, in one request? **One request, one endpoint, and the answer has exactly the fields asked for, no more and no fewer.** REST says "here are the resources, take what each URL gives you". GraphQL says "here's everything I have; ask for what you need".
 
 This is part 1 of 2. Here we write the schema, serve it, and write the resolvers. Part 2 fixes the N+1 problem, handles errors, protects the API from expensive queries, and says when GraphQL beats REST.
 

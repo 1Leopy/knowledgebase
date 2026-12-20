@@ -4,7 +4,7 @@ id: 9129363e-bd17-41f1-9005-d8bbf0d1ec0c
 
 # Idempotency 2: Replays, Races and a Database Backstop
 
-The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved?
+**The idempotency middleware decides, for every scoped request with a key, between doing the work and answering from memory, using the key's state and the raw-body fingerprint.**
 
 ## Before you start
 <!-- bite: 0ec19265-6e47-4a97-8243-4f2c792ddb50 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the middleware decides
 <!-- bite: 013a5ec9-484b-413d-8d85-a971dbf9a909 -->
 
-The idempotency middleware sits above routing (Idempotency 1's stack order: request_id → auth peek → body-size limit → idempotency → … → dependencies). For every scoped request with a key, it decides between doing the work and answering from memory, using the key's state and the raw-body fingerprint.
+The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved? It sits above routing (Idempotency 1's stack order: request_id → auth peek → body-size limit → idempotency → … → dependencies).
 
 This is part 2 of 2. We write the middleware, add the database backstop, try every case with `curl`, and finish with the client's half of the deal.
 

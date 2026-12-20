@@ -4,7 +4,7 @@ id: d981582e-1d14-4881-949f-081b795ee76d
 
 # Short Links 2: Hot Links, Click Counts and Many Servers
 
-At 12:00 Mama's promo SMS reaches 20,000 phones. For the next few minutes, one short link gets 300 clicks a second, and every one of them waits for the same row in Postgres. How do we make the most popular link the cheapest one to serve?
+**A hot key is one cache key that gets a large share of all the traffic at once.**
 
 ## Before you start
 <!-- bite: 9c39a2d0-d2e0-4a9c-bcb3-3a2827206ed2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a hot key is
 <!-- bite: 373537cb-45fd-4e5f-951b-5e4e6eeae90c -->
 
-**A hot key is one cache key that gets a large share of all the traffic at once. A cache spreads load across many keys, but one key lives in one place, so a hot key makes one Redis (or one Postgres row) do all the work.** Today's promo link is Mama Put's hot key: most clicks at noon are for one code.
+At 12:00 Mama's promo SMS reaches 20,000 phones. For the next few minutes, one short link gets 300 clicks a second, and every one of them waits for the same row in Postgres. How do we make the most popular link the cheapest one to serve? **A cache spreads load across many keys, but one key lives in one place, so a hot key makes one Redis (or one Postgres row) do all the work.** Today's promo link is Mama Put's hot key: most clicks at noon are for one code.
 
 This is part 2 of 2. Part 1 made codes and redirects. Here we make the hot link cheap, from three servers, and count its clicks without a queue at one row.
 
