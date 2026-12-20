@@ -4,7 +4,7 @@ id: c3e7041e-03f9-4219-bcfe-bbc513ee965e
 
 # Read Replicas and Partitioning 1: A Second Database for Reads
 
-The three-copy breakpoint test came back: Postgres broke first. Most of what it was doing was reading: the menu, "My orders", the kitchen summary, staff reports. Writes were a small share. If a second Postgres could answer the reads, the first would only have to write. But the second one is always a moment behind. Which reads can live with that, and which customer must never notice?
+**A read replica is a second database server that receives every change the primary makes and replays it, so it holds the same data a moment later.**
 
 ## Before you start
 <!-- bite: 99bcff09-7221-40bf-9a7c-0149ffa19d66 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a read replica is
 <!-- bite: 7d2d098f-601e-4d91-a006-5a8c99af77f7 -->
 
-**A read replica is a second database server that receives every change the primary makes and replays it, so it holds the same data a moment later. It can answer reads but never accepts writes, which takes read work off the primary.**
+The three-copy breakpoint test came back: Postgres broke first. Most of what it was doing was reading: the menu, "My orders", the kitchen summary, staff reports. Writes were a small share. If a second Postgres could answer the reads, the first would only have to write. But the second one is always a moment behind. Which reads can live with that, and which customer must never notice? **It can answer reads but never accepts writes, which takes read work off the primary.**
 
 "A moment later" is the catch. Postgres's streaming replication is **asynchronous** by default: the primary says "committed" without waiting for the replica. Usually the replica is milliseconds behind; under a big batch, or a long query on the replica, it can be seconds. Every read sent there must be one that's fine being that old.
 

@@ -4,7 +4,7 @@ id: b5434062-be3a-4423-9bd8-ee8ea835b937
 
 # State and Dependency Injection
 
-Structuring an Axum Service put each feature in its own folder, but the services still build their own stores and read the real clock. So how does a part get what it needs handed to it — and how does a test hand it something else?
+**Dependency injection means every part of the app is handed the things it needs, instead of building or finding them itself, and one place at the top builds them all and connects them.**
 
 ## Before you start
 <!-- bite: cebf4dae-58d9-4dc4-8399-00c5b4bf5cca -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What state and dependency injection are
 <!-- bite: 2deded16-9705-4de8-b576-6b8324dd6ca3 -->
 
-**Dependency injection means every part of the app is handed the things it needs, instead of building or finding them itself, and one place at the top builds them all and connects them.** In Rust you do it with plain code: services that take their dependencies as arguments, traits that say what a dependency must be able to do, and a `main` that builds everything. In Axum, what `main` builds is the **app state**: one struct holding everything the handlers need.
+Structuring an Axum Service put each feature in its own folder, but the services still build their own stores and read the real clock. So how does a part get what it needs handed to it — and how does a test hand it something else? In Rust you do it with plain code: services that take their dependencies as arguments, traits that say what a dependency must be able to do, and a `main` that builds everything. In Axum, what `main` builds is the **app state**: one struct holding everything the handlers need.
 
 In this lesson the stores move behind traits handed in as `Arc<dyn …>`, the clock becomes a dependency a test can fake, and one `AppState` holds everything, with `main` as the one place that decides what is real.
 

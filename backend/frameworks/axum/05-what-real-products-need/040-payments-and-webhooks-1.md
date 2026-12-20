@@ -4,7 +4,7 @@ id: a3f6630f-b315-4e4d-b009-3f2cbb3fcee0
 
 # Payments and Webhooks 1: Starting a Checkout
 
-Ada orders jollof, taps "Pay", and types her card details on Paystack's page. Then what? When does Mama's kitchen get to cook — when Ada *says* she paid, or when someone Mama trusts says so? And how does our server know that message really came from them, and hasn't been cooked up by Ada herself?
+**A webhook is a signed message another system sends to a URL on our server, telling us something happened — here, that the money really arrived.**
 
 ## Before you start
 <!-- bite: 19428e14-e689-4a5d-8c3b-299f591c4629 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a webhook is
 <!-- bite: cdda4bc2-b2e7-424c-b671-57c2c1ec5b97 -->
 
-**A webhook is a signed message another system sends to a URL on our server, telling us something happened — here, that the money really arrived.** Your server never sees a card number, and it never believes the customer's word that they paid. It believes the payment company, and only after checking that the message really came from them. In Axum, the webhook route takes its body as plain `Bytes`, so the exact bytes the signature covers are there to check before anything reads them as JSON.
+Ada orders jollof, taps "Pay", and types her card details on Paystack's page. Then what? When does Mama's kitchen get to cook — when Ada *says* she paid, or when someone Mama trusts says so? And how does our server know that message really came from them, and hasn't been cooked up by Ada herself? Your server never sees a card number, and it never believes the customer's word that they paid. It believes the payment company, and only after checking that the message really came from them. In Axum, the webhook route takes its body as plain `Bytes`, so the exact bytes the signature covers are there to check before anything reads them as JSON.
 
 This is part 1 of 3 on payments and webhooks. Here: why paying spans requests, the tables, a Paystack client with a timeout under our own, and starting a checkout. [[backend/frameworks/axum/05-what-real-products-need/041-payments-and-webhooks-2|Payments and Webhooks 2]] receives Paystack's webhook and checks its signature; [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]] sends our own signed webhooks to Okada Riders.
 

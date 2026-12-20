@@ -4,7 +4,7 @@ id: cf2584ff-1436-470f-8fad-51ebbb38dad0
 
 # Authentication 1: Passwords, Sessions and Tokens
 
-There are no customers in Mama Put yet — only requests, and one staff key the whole kitchen shares. Anyone can order, and anyone can read any order by guessing its number. How does a customer prove she is Ada, once — and how does the server check that proof on every request after, without trusting her word for it?
+**Authentication means finding out who is making a request: a customer proves they're Ada, once, with a password, and from then on every request carries proof that it's still Ada.**
 
 ## Before you start
 <!-- bite: 581f263f-11cb-4736-9819-6535dc1041c4 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What authentication is
 <!-- bite: 9d607e8f-b5d4-473b-afe4-0d199de1c3f0 -->
 
-**Authentication means finding out who is making a request: a customer proves they're Ada, once, with a password, and from then on every request carries proof that it's still Ada.** In Rust and Axum, that proof will be checked by an **extractor**, `AuthUser` — a handler that takes one can't run for anyone who isn't logged in, because the request is refused before the handler starts. Forgetting the check isn't a bug you can write: the compiler won't build a handler that uses the user without asking for one.
+There are no customers in Mama Put yet — only requests, and one staff key the whole kitchen shares. Anyone can order, and anyone can read any order by guessing its number. How does a customer prove she is Ada, once — and how does the server check that proof on every request after, without trusting her word for it? In Rust and Axum, that proof will be checked by an **extractor**, `AuthUser` — a handler that takes one can't run for anyone who isn't logged in, because the request is refused before the handler starts. Forgetting the check isn't a bug you can write: the compiler won't build a handler that uses the user without asking for one.
 
 This is part 1 of 3. Here passwords learn to be stored safely, sessions and tokens are weighed, and the tables are written. [[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] signs short-lived JWTs and builds the rotating refresh-token service; [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]] makes the proof an extractor and puts it on the routes.
 

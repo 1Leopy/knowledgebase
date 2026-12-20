@@ -4,7 +4,7 @@ id: 6c180128-3120-41ce-bb43-f64b9319b63b
 
 # Middleware
 
-Routing and Extractors gave the menu six working routes, but nothing is recorded and anyone can change a dish. So what runs around every handler, before it and after it, and why does the order it stands in matter?
+**Middleware is code that runs around your handlers: it sees each request before the handler does, can stop it or pass it on, and sees the response on the way back out.**
 
 ## Before you start
 <!-- bite: 4f02d12e-d5cc-4b8a-a6f9-91f4cd8b25d4 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: f01316b0-b883-42a1-8e78-fa045ef9cdca -->
 
-**Middleware is code that runs around your handlers: it sees each request before the handler does, can stop it or pass it on, and sees the response on the way back out.** In Axum, middleware are **layers**, from the Tower crate. Each layer wraps everything inside it, like the skins of an onion, and the same layers work for HTTP servers, HTTP clients and gRPC alike.
+Routing and Extractors gave the menu six working routes, but nothing is recorded and anyone can change a dish. So what runs around every handler, before it and after it, and why does the order it stands in matter? In Axum, middleware are **layers**, from the Tower crate. Each layer wraps everything inside it, like the skins of an onion, and the same layers work for HTTP servers, HTTP clients and gRPC alike.
 
 In this lesson Mama Put gets three layers: a logger that writes every request, a panic catcher that turns a crash into a 500, and a staff-key check on the routes that change the menu — and the order those layers stand in decides what each one can see.
 

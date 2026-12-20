@@ -4,7 +4,7 @@ id: 5a6656d2-d36f-4ea1-bd80-a88cb1677390
 
 # MCP in Production 2: The Door and the Person's Permissions
 
-Part 1 can verify a token and turn it into Bayo, always a customer. But nothing runs that check on a request yet, and the tools still cannot see who they act for. What door goes in front of `/mcp`, and how does Bayo's answer to "who is this?" become "what did I let this assistant do?"
+**The door is Axum middleware on a router of its own in front of rmcp: it checks the token on every request, answers a missing or bad one the way MCP clients expect, and puts the `Caller` it made into the request for the tools.**
 
 ## Before you start
 <!-- bite: 6a4c1a4b-a6cb-4937-868f-d25bd288670a -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What the door in front of /mcp is
 <!-- bite: 10b05a63-c3df-4fb6-903b-d12bd47058f5 -->
 
-**The door is Axum middleware on a router of its own in front of rmcp: it checks the token on every request, answers a missing or bad one the way MCP clients expect, and puts the `Caller` it made into the request for the tools.** Bayo's role still says what Bayo can do; the token's scopes say what Bayo let this assistant do, and both must say yes.
+Part 1 can verify a token and turn it into Bayo, always a customer. But nothing runs that check on a request yet, and the tools still cannot see who they act for. What door goes in front of `/mcp`, and how does Bayo's answer to "who is this?" become "what did I let this assistant do?" Bayo's role still says what Bayo can do; the token's scopes say what Bayo let this assistant do, and both must say yes.
 
 This is part 2 of 5 on MCP in production. Here: the token-checking door and the 401 challenge, the public metadata beside it, a custom extractor that brings the person to the tools, and scopes in each tool.
 

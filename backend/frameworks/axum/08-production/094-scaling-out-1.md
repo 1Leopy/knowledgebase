@@ -4,7 +4,7 @@ id: f6b23c86-58f8-4979-b842-fc145a60e0b5
 
 # Scaling Out 1: Three Copies Behind the Gateway
 
-Load Testing 2 found Mama Put's ceiling: about 200 requests a second per API copy, and the server has cores sitting mostly idle. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one?
+**Scaling out means running more copies of the same service and sharing the requests between them, instead of buying a bigger machine for one copy (scaling up).**
 
 ## Before you start
 <!-- bite: 5a166826-6416-41b5-8690-61ba07c337c2 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What scaling out means
 <!-- bite: 86d02747-47eb-47a7-940b-e9346379ebd7 -->
 
-**Scaling out means running more copies of the same service and sharing the requests between them, instead of buying a bigger machine for one copy (scaling up). It only works if any copy can answer any request, so each copy must keep nothing that the others need.**
+Load Testing 2 found Mama Put's ceiling: about 200 requests a second per API copy, and the server has cores sitting mostly idle. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one? **It only works if any copy can answer any request, so each copy must keep nothing that the others need.**
 
 One Axum copy on Tokio uses the machine's cores for its worker threads, but a single copy's ceiling (Load Testing 2's 200 a second, set by its pools and its hashing) arrives well before a 4-core server is full. Three copies use three times the room, and leave headroom for Postgres and the rest. Three copies also mean one can crash, or be replaced in a deploy, while two keep serving.
 

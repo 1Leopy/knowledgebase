@@ -4,7 +4,7 @@ id: ed27dceb-7ace-4dd7-8794-516a31691f60
 
 # Authentication 3: The Current User and the Routes
 
-[[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] can sign Ada in and refresh her tokens, in tests. But no request can reach that service, and still anyone can place a v2 order. How does a handler come to *know* who is calling — in a way that cannot be forgotten on one route out of twelve?
+**An extractor that logs you in is a type a handler asks for by name in its arguments, which Axum fills in by checking the request's access token first — and if there is no valid token, the handler is never called at all.**
 
 ## Before you start
 <!-- bite: 10fb9d58-6b7d-4e19-835c-8516acc9e683 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What an extractor that logs you in is
 <!-- bite: 8ff6745e-5301-4a3d-8b31-04b9a08811fc -->
 
-**An extractor that logs you in is a type a handler asks for by name in its arguments, which Axum fills in by checking the request's access token first — and if there is no valid token, the handler is never called at all.** There is no "attach the user and hope every handler looks". Asking for the user and getting one are the same event.
+[[backend/frameworks/axum/04-who-can-do-what/030-authentication-2|Authentication 2]] can sign Ada in and refresh her tokens, in tests. But no request can reach that service, and still anyone can place a v2 order. How does a handler come to *know* who is calling — in a way that cannot be forgotten on one route out of twelve? There is no "attach the user and hope every handler looks". Asking for the user and getting one are the same event.
 
 This is part 3 of 3 on authentication. Here the check becomes the `AuthUser` extractor, the auth routes go live, and the version trait learns who may order.
 

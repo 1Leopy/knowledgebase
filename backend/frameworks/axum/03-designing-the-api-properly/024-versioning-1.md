@@ -4,7 +4,7 @@ id: 9b98edb7-9730-4a59-b1f4-cb24f6e177af
 
 # Versioning 1: Breaking Changes and Presenters
 
-Paystack works in kobo, and the phone team wants prices as `{amount, currency}` — but last month's app, on thousands of phones, reads `priceNaira`. Change the shape, and their app breaks. Don't change it, and the new app can't move forward. So how does an API change without breaking anyone?
+**Versioning an API means letting it change in ways that would break existing clients, without breaking them: old clients keep the old version, new clients get the new one, and the old one is retired on a date everyone was told about.**
 
 ## Before you start
 <!-- bite: 35614707-cff7-4e54-bdf6-acc18e7620f6 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What API versioning is
 <!-- bite: 20e566e1-1a6f-413d-a6d8-1a12b3544956 -->
 
-**Versioning an API means letting it change in ways that would break existing clients, without breaking them: old clients keep the old version, new clients get the new one, and the old one is retired on a date everyone was told about.** In Axum, the versions are just routers nested under `/v1` and `/v2`, sharing one service and one database.
+Paystack works in kobo, and the phone team wants prices as `{amount, currency}` — but last month's app, on thousands of phones, reads `priceNaira`. Change the shape, and their app breaks. Don't change it, and the new app can't move forward. So how does an API change without breaking anyone? In Axum, the versions are just routers nested under `/v1` and `/v2`, sharing one service and one database.
 
 This is part 1 of 2. Here we say what counts as breaking, choose how to name a version, and separate the app's own types from what each version sends — including storing money in kobo. Part 2 writes the handlers once, generic over a **version trait**, serves v1 and v2 side by side, and retires v1.
 

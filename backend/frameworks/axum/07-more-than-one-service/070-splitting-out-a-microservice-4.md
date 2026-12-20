@@ -4,7 +4,7 @@ id: 96a9a11e-0af4-4a6f-9051-ef7d413292bc
 
 # Splitting Out a Microservice 4: The Notifications Service
 
-The stream is full of events and the worker reads its share. But who tells Ada her food is paid for and ready — and how does that second program send each message exactly once?
+**The notifications service is a second program with its own database and its own settings: it reads `order.paid` and `order.ready` from the stream, asks the API over gRPC how to reach the customer, and sends the message once.**
 
 ## Before you start
 <!-- bite: 89fdc1e8-3a84-4a98-9e72-e4fbc21c6b5a -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What the notifications service is
 <!-- bite: fe89ac16-e958-4ec4-a847-cedc6d513fc8 -->
 
-**The notifications service is a second program with its own database and its own settings: it reads `order.paid` and `order.ready` from the stream, asks the API over gRPC how to reach the customer, and sends the message once.**
+The stream is full of events and the worker reads its share. But who tells Ada her food is paid for and ready — and how does that second program send each message exactly once?
 
 This is part 4, the last of the splitting-out lessons. [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Part 3]] built the stream and its readers. This part builds the second reader itself — the service Mama hired the boy for — and runs the whole system with one service stopped and started.
 

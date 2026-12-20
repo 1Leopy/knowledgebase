@@ -4,9 +4,7 @@ id: b7930326-92d6-4913-86d8-f10220dc0f3a
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 1: The Query Contract
 
-`GET /menu` still sends every dish, in one go. So how does a list answer "some of these, cheapest first, first page only" — agreed in the API's own words, and checked all at once, before any SQL exists?
-
-**Listing means answering "show me some of these" well: a page at a time (pagination), only the ones that match (filtering and searching), in the order asked for (sorting), with only the fields wanted (field selection).** Every list in every API needs it, because a list that sends everything works with three dishes and falls over with three thousand orders. In Rust, the interesting part is building SQL whose *shape* changes with each request, safely, and that's sqlx's `QueryBuilder` — but first the request itself has to be designed and checked. This is part 1 of 3: the query contract. [[backend/frameworks/axum/03-designing-the-api-properly/019-listing-2|Listing 2]] builds the menu's list in SQL; [[backend/frameworks/axum/03-designing-the-api-properly/021-listing-4|Listing 3]] pages the kitchen's orders with a cursor, where offset breaks.
+**Listing means answering "show me some of these" well: a page at a time (pagination), only the ones that match (filtering and searching), in the order asked for (sorting), with only the fields wanted (field selection).**
 
 ## Before you start
 <!-- bite: 732b0102-b787-41e4-8f92-47f7d145da95 -->
@@ -21,6 +19,11 @@ After this lesson you will be able to:
 
 1. Design a list's query parameters in the API's own words, and refuse unknown ones.
 2. Validate a whole query string at once, with a `ValidatedQuery` extractor and custom rules.
+
+## What listing is
+<!-- bite: c002fa18-4b3d-4c6e-aaf1-dc30c92e1e60 -->
+
+`GET /menu` still sends every dish, in one go. So how does a list answer "some of these, cheapest first, first page only" — agreed in the API's own words, and checked all at once, before any SQL exists? Every list in every API needs it, because a list that sends everything works with three dishes and falls over with three thousand orders. In Rust, the interesting part is building SQL whose *shape* changes with each request, safely, and that's sqlx's `QueryBuilder` — but first the request itself has to be designed and checked. This is part 1 of 4: the query contract. [[backend/frameworks/axum/03-designing-the-api-properly/019-listing-2|Listing 2]] turns it into filter SQL; [[backend/frameworks/axum/03-designing-the-api-properly/020-listing-3|Listing 3]] serves offset pages and picked fields; [[backend/frameworks/axum/03-designing-the-api-properly/021-listing-4|Listing 4]] pages the kitchen's orders with a cursor, where offset breaks.
 
 ## Where we stopped
 <!-- bite: 36101e10-4753-44d8-8810-7ad519b45364 -->

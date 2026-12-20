@@ -4,7 +4,7 @@ id: 2e934d7e-90d2-4841-8b9f-3db6afb66e46
 
 # Splitting Out a Microservice 2: Events and the Outbox
 
-Ada pays, and the API must tell notifications — but a crash between saving the payment and sending the message loses the news, and the other order invents it. How do "it happened" and "tell everyone" get committed together?
+**An event is a message saying something already happened, and the outbox makes sure the change and the event saying so are saved together, in one transaction, so neither can exist without the other.**
 
 ## Before you start
 <!-- bite: bddd15c9-2c28-4f16-a278-b98c0bee0515 -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What an event is
 <!-- bite: e4cad3ad-3a9b-4256-82b3-3b14bba7de72 -->
 
-**An event is a message saying something already happened, and the outbox makes sure the change and the event saying so are saved together, in one transaction, so neither can exist without the other.**
+Ada pays, and the API must tell notifications — but a crash between saving the payment and sending the message loses the news, and the other order invents it. How do "it happened" and "tell everyone" get committed together?
 
 This is part 2 of 4 on splitting out a microservice. [[backend/frameworks/axum/07-more-than-one-service/067-splitting-out-a-microservice-1|Part 1]] drew the line between the services. This part designs the events that cross it, writes them to an outbox in the same transaction as the change, and relays them to NATS exactly once into the stream. [[backend/frameworks/axum/07-more-than-one-service/069-splitting-out-a-microservice-3|Part 3]] sets up the stream and its readers.
 

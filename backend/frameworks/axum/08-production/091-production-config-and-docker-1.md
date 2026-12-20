@@ -4,7 +4,7 @@ id: 17894e58-47b1-456a-ba65-9cd465997312
 
 # Production Config and Docker 1: Config, Health and Shutdown
 
-A missing setting stops Mama Put five times on five restarts, a secret sits in the environment for `docker inspect` to read, and inside a container `127.0.0.1` is the container itself. How should a program read its settings, keep its secrets, and say whether it's healthy?
+**Production config is every setting a program needs, read once when it starts and checked together; secrets are the settings that must never be seen; and health checks are how a program tells the machines around it whether it's alive and whether it should get traffic.**
 
 ## Before you start
 <!-- bite: c0a9d3b2-9f64-493a-adcf-4e13319ad770 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What production config is
 <!-- bite: 608db547-8e08-4bb7-8d59-86fa5145b63d -->
 
-**Production config is every setting a program needs, read once when it starts and checked together; secrets are the settings that must never be seen; and health checks are how a program tells the machines around it whether it's alive and whether it should get traffic.**
+A missing setting stops Mama Put five times on five restarts, a secret sits in the environment for `docker inspect` to read, and inside a container `127.0.0.1` is the container itself. How should a program read its settings, keep its secrets, and say whether it's healthy?
 
 This is part 1 of 3 on production config and Docker. This part reads and checks every setting, keeps secrets in files, answers liveness and readiness, and stops politely. [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Part 2]] packs each program into a small image, and [[backend/frameworks/axum/08-production/093-production-config-and-docker-3|part 3]] starts the whole system with Compose.
 

@@ -4,7 +4,7 @@ id: afd3b3ae-eaa4-4aa0-9637-d00638df6f8e
 
 # Message Brokers 1: RabbitMQ, Retries and Dead Letters
 
-Notifications can't reach the API, its reader tries the same event again on a growing delay, and an event that can never work is dropped after twenty tries by `max_deliver`. So what does a tool built for messages give you instead — and what would Mama Put look like on it?
+**A message broker is a server whose whole job is moving messages between programs: it takes them from senders, keeps them safe, routes them to the right queues, hands them to receivers, and deals with the ones that fail.**
 
 ## Before you start
 <!-- bite: aa0b9d22-23f1-433a-8436-ab7830bd6ecc -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a message broker is
 <!-- bite: a39fddcb-1ca3-4fd5-8d2d-65fed0778a94 -->
 
-**A message broker is a server whose whole job is moving messages between programs: it takes them from senders, keeps them safe, routes them to the right queues, hands them to receivers, and deals with the ones that fail. RabbitMQ is a broker built around exchanges (which route) and queues (which hold), with retries and dead letters as settings rather than code.** JetStream can do much of this, as Splitting Out a Microservice 3 showed, but you write the retry pauses and the "give up" counting yourself.
+Notifications can't reach the API, its reader tries the same event again on a growing delay, and an event that can never work is dropped after twenty tries by `max_deliver`. So what does a tool built for messages give you instead — and what would Mama Put look like on it? **RabbitMQ is a broker built around exchanges (which route) and queues (which hold), with retries and dead letters as settings rather than code.** JetStream can do much of this, as Splitting Out a Microservice 3 showed, but you write the retry pauses and the "give up" counting yourself.
 
 This is part 1 of 2 on message brokers. This part moves Mama Put's events onto RabbitMQ, to see what a broker does for us. [[backend/frameworks/axum/07-more-than-one-service/072-message-brokers-2|Message Brokers 2]] tries Kafka, which keeps events in order per key, compares Azure Service Bus, and decides what Mama Put actually runs.
 

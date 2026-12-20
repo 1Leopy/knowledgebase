@@ -4,7 +4,7 @@ id: 2af5a4a4-9ef1-492b-8f5b-485f6301ac12
 
 # Installing and Setting Up Axum
 
-Every lesson in this subject adds to one app, the Mama Put API, written in Rust. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route?
+**Axum is a library for building web servers in Rust: you say "when someone asks for this address, run this function", and Axum turns each request into a call to your function and its return value into a response.**
 
 ## Before you start
 <!-- bite: 1ef15783-68cb-4829-887e-cce9ceb97d22 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Axum is
 <!-- bite: ed847463-3604-4f18-b177-d0385df133e3 -->
 
-**Axum is a library for building web servers in Rust: you say "when someone asks for this address, run this function", and Axum turns each request into a call to your function and its return value into a response.** It's small on purpose. It sits on top of three other Rust libraries that each do one job — Tokio, hyper and Tower — and it adds the part that's missing: routing requests to your functions, in a way the compiler can check.
+Every lesson in this subject adds to one app, the Mama Put API, written in Rust. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route? It's small on purpose. It sits on top of three other Rust libraries that each do one job — Tokio, hyper and Tower — and it adds the part that's missing: routing requests to your functions, in a way the compiler can check.
 
 Unlike net/http in Go, Axum doesn't come with Rust. It's a **crate** you add to your project, which is why this lesson only installs Rust and makes the empty project: in Your First Axum Server we add Axum, Tokio and tower-http, and write the first server.
 

@@ -4,7 +4,7 @@ id: 2a66e4c3-2316-4ff8-8f0d-8465b1c3bb23
 
 # Payments and Webhooks 4: Refunds and a Ledger That Balances
 
-Ada paid twice for one order. The cold suya needs ₦500 back. And Mama's accountant wants to know how much money Mama Put really kept last week, after Paystack's fees and every refund. Where in our database is that written down?
+**A ledger is a list of every movement of money, written once and never changed.**
 
 ## Before you start
 <!-- bite: 1a43ccc9-d1cc-4295-8aff-b01d00c6a97a -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a ledger is
 <!-- bite: fcd9aad2-2c07-4cdf-899f-76c7e0fb048f -->
 
-**A ledger is a list of every movement of money, written once and never changed. Each movement is two or more entries, one per account it touches, and the entries of a movement always add up to zero: money leaving an account is negative, money arriving is positive. An account's balance isn't stored anywhere; it's the sum of its entries.** That rule is called **double-entry**, and it's how accountants have kept books for 500 years, because a mistake that loses or invents money shows up as a sum that isn't zero.
+Ada paid twice for one order. The cold suya needs ₦500 back. And Mama's accountant wants to know how much money Mama Put really kept last week, after Paystack's fees and every refund. Where in our database is that written down? **Each movement is two or more entries, one per account it touches, and the entries of a movement always add up to zero: money leaving an account is negative, money arriving is positive. An account's balance isn't stored anywhere; it's the sum of its entries.** That rule is called **double-entry**, and it's how accountants have kept books for 500 years, because a mistake that loses or invents money shows up as a sum that isn't zero.
 
 This is part 4 of 5 on payments and webhooks. Parts 1 to 3 took money and told our partner; the background-jobs lessons sit between because refunds are sent by a job. This part records where the money goes and sends some of it back. [[backend/frameworks/axum/05-what-real-products-need/047-payments-and-webhooks-5|Payments and Webhooks 5]] checks our books against Paystack's every morning.
 

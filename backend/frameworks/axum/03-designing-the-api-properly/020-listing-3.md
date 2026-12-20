@@ -4,7 +4,7 @@ id: 12c8e85b-3421-49b2-908a-d11e644aa15f
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 3: Offset Pages and Picked Fields
 
-[[backend/frameworks/axum/03-designing-the-api-properly/019-listing-2|Listing 2]] built the menu's conditions as dynamic SQL — bound values, allowlisted names, a safe search — but fragments are not a list. Nothing counts the matches, pages them, or trims fields yet. How does the checked query become the menu's answer?
+**Offset pagination is "skip the first N, then give me this page", counting from the top of the matching list every time.**
 
 ## Before you start
 <!-- bite: c7a3a1e2-d220-43a8-af99-307a2cb0e157 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What offset pagination is
 <!-- bite: 61cfc4da-e46a-40b5-a733-f5d87a6f078c -->
 
-**Offset pagination is "skip the first N, then give me this page", counting from the top of the matching list every time. It is simple, random access works ("page 9 of 12"), and on a list that changes slowly — like a menu — nothing goes wrong.**
+[[backend/frameworks/axum/03-designing-the-api-properly/019-listing-2|Listing 2]] built the menu's conditions as dynamic SQL — bound values, allowlisted names, a safe search — but fragments are not a list. Nothing counts the matches, pages them, or trims fields yet. How does the checked query become the menu's answer? **It is simple, random access works ("page 9 of 12"), and on a list that changes slowly — like a menu — nothing goes wrong.**
 
 This is part 3 of 4 on listing. Here the fragments become a count, a page and trimmed fields, served as `GET /menu`. [[backend/frameworks/axum/03-designing-the-api-properly/021-listing-4|Listing 4]] pages the kitchen with a cursor, where offset's counting-from-the-top breaks.
 

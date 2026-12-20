@@ -4,7 +4,7 @@ id: 44ea9e19-e886-4efa-a03f-ebb092bfeee7
 
 # Authorization 1: One Policy, Checked at the Door
 
-Ada is logged in, so she can read Bayo's order by counting to 7 — and the whole kitchen still shares one staff key. Who may do what in Mama Put, where is that written down, and how does a handler end up unable to run for the wrong person, exactly as `AuthUser` stops it running logged-out?
+**Authorization means deciding what someone may do, once you know who they are: Ada may read her own order but not Bayo's, the cook may change the menu, only Mama may make someone staff.**
 
 ## Before you start
 <!-- bite: bb9d4026-ea9a-4b49-8b8c-801c8c0c4060 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What authorization is
 <!-- bite: 716b3008-487d-4a51-91d0-9f8fc39cb71f -->
 
-**Authorization means deciding what someone may do, once you know who they are: Ada may read her own order but not Bayo's, the cook may change the menu, only Mama may make someone staff.** The rules are a **policy**, and the best place for a policy is one place, written down, tested cell by cell. In Rust, each permission can also be a **type**. A handler that takes `Can<MenuWrite>` can't run for anyone without that permission, exactly as [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]]'s `AuthUser` can't run for anyone logged out.
+Ada is logged in, so she can read Bayo's order by counting to 7 — and the whole kitchen still shares one staff key. Who may do what in Mama Put, where is that written down, and how does a handler end up unable to run for the wrong person, exactly as `AuthUser` stops it running logged-out? The rules are a **policy**, and the best place for a policy is one place, written down, tested cell by cell. In Rust, each permission can also be a **type**. A handler that takes `Can<MenuWrite>` can't run for anyone without that permission, exactly as [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]]'s `AuthUser` can't run for anyone logged out.
 
 This is part 1 of 2. Here the policy is written down and tested, permissions become types, and each version gets its own kitchen guard. [[backend/frameworks/axum/04-who-can-do-what/033-authorization-2|Authorization 2]] checks ownership in the service, scopes the list, and changes roles safely.
 

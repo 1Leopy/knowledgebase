@@ -4,7 +4,7 @@ id: 077ceead-3852-409d-8429-318188e73279
 
 # Async Pitfalls in Production
 
-Every Mama Put program is async: thousands of requests share a few threads, each pausing at `.await` while it waits. That's what lets one small server answer many people — and where the strangest production bugs live. Which easy mistakes undo it?
+**Async pitfalls are the few shapes of code that quietly undo what async/await buys: work that blocks a worker thread instead of pausing, locks held across awaits, waits that run one-after-another when they could overlap, futures dropped half-way through work that must finish, and background tasks nobody watches.**
 
 ## Before you start
 <!-- bite: ca0f532d-ef54-4cd2-b8b7-09c771ed8ecc -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What async pitfalls are
 <!-- bite: c036224b-67c5-47e4-8d33-868a5b567f09 -->
 
-**Async pitfalls are the few shapes of code that quietly undo what async/await buys: work that blocks a worker thread instead of pausing, locks held across awaits, waits that run one-after-another when they could overlap, futures dropped half-way through work that must finish, and background tasks nobody watches.** Each one is correct-looking, passes tests at laptop traffic, and only shows up under real load — which is why this lesson collects the ones Mama Put has already met, in code you have written.
+Every Mama Put program is async: thousands of requests share a few threads, each pausing at `.await` while it waits. That's what lets one small server answer many people — and where the strangest production bugs live. Which easy mistakes undo it? Each one is correct-looking, passes tests at laptop traffic, and only shows up under real load — which is why this lesson collects the ones Mama Put has already met, in code you have written.
 
 ## Where we stopped
 <!-- bite: 3588ae88-da73-475f-b95d-35f78872d97a -->

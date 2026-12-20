@@ -4,7 +4,7 @@ id: 89abf20e-3168-41ca-8163-a34f7b00c5c8
 
 # Routing and Extractors
 
-In Your First Axum Server, `/menu` answered with a JSON string we typed by hand. So how does a customer ask for one dish, change it, or add a new one — and how does your handler get what it needs from the request?
+**Routing is deciding which function answers which request, by its method and path.**
 
 ## Before you start
 <!-- bite: 8eb1f4dc-771e-402d-97a7-e6dfd273788c -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What routing and extractors are
 <!-- bite: e896ab65-7d68-4143-99a0-5f60d559529d -->
 
-**Routing is deciding which function answers which request, by its method and path. Extractors are how that function gets what it needs from the request: you write the parameter's type (`Path<u64>`, `Json<NewDish>`), and Axum fills it in, or answers the request with an error before your function ever runs.** In Axum, the list of a handler's arguments *is* the list of what it reads from the request, checked by the compiler.
+In Your First Axum Server, `/menu` answered with a JSON string we typed by hand. So how does a customer ask for one dish, change it, or add a new one — and how does your handler get what it needs from the request? **Extractors are how that function gets what it needs from the request: you write the parameter's type (`Path<u64>`, `Json<NewDish>`), and Axum fills it in, or answers the request with an error before your function ever runs.** In Axum, the list of a handler's arguments *is* the list of what it reads from the request, checked by the compiler.
 
 In this lesson the menu gets its real routes — list, specials, one dish, add, change, remove — and every handler reads the path, the query or the body with an extractor, so a request it can't parse is refused before the handler runs.
 

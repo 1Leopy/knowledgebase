@@ -4,7 +4,7 @@ id: 67643dcb-c8df-4592-90b7-8741e12295df
 
 # Caching with Redis 1: Cache-Aside, at the Right Layer
 
-Every phone that opens Mama Put asks for the menu, and every time Postgres works it out again — the same rows, sorted the same way, hundreds of times a minute at lunchtime. How do we keep the answer ready, so the next phone gets a copy instead of making the database work again? And how do we keep that copy honest, when the menu changes?
+**Caching means keeping a copy of an answer, so the next person who asks the same question gets the copy instead of the server working it out again.**
 
 ## Before you start
 <!-- bite: f8a351a4-ae7b-4449-826e-77db743d5c46 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a cache is
 <!-- bite: ca718fa8-bc0b-4820-a2d8-acf373220dba -->
 
-**Caching means keeping a copy of an answer, so the next person who asks the same question gets the copy instead of the server working it out again.** It makes reads fast and saves the database, and it has one danger: a copy can be out of date. So a good cache has two parts, keeping copies and keeping them honest. In Mama Put, the menu is kept in Redis for ten seconds, every edit makes the old copies unreachable at once, and a broken cache only makes the app slower, never wrong.
+Every phone that opens Mama Put asks for the menu, and every time Postgres works it out again — the same rows, sorted the same way, hundreds of times a minute at lunchtime. How do we keep the answer ready, so the next phone gets a copy instead of making the database work again? And how do we keep that copy honest, when the menu changes? It makes reads fast and saves the database, and it has one danger: a copy can be out of date. So a good cache has two parts, keeping copies and keeping them honest. In Mama Put, the menu is kept in Redis for ten seconds, every edit makes the old copies unreachable at once, and a broken cache only makes the app slower, never wrong.
 
 This is part 1 of 2. Here we decide what may be cached and how stale is acceptable, and build the cache-aside helper. [[backend/frameworks/axum/05-what-real-products-need/049-caching-2|Caching with Redis 2]] keeps the copies honest with generations, saves the download with HTTP caching, and shares the rate limits.
 

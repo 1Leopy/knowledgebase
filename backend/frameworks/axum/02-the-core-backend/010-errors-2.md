@@ -4,7 +4,7 @@ id: 2182a858-cfc1-4876-9291-7f1194085124
 
 # Errors and Structured Responses 2: One Error Handler
 
-Part 1 gave every error one type and one written shape — but the body still can't name the request, an unknown route answers empty, and a panic says "Service panicked" in plain text. So how does the request ID reach the response, the error body and every log line, and how do the answers nobody wrote a handler for get the same shape?
+**One error handler means there is exactly one place where an error becomes a response body, and every path that can fail — handler, extractor, guard, fallback, panic catcher, timeout — goes through it.**
 
 ## Before you start
 <!-- bite: 60d17feb-2a40-441b-b7f7-380890b4eed8 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What one error handler means
 <!-- bite: ea7b8f04-e2f1-437d-a627-4a28f3b19c6a -->
 
-**One error handler means there is exactly one place where an error becomes a response body, and every path that can fail — handler, extractor, guard, fallback, panic catcher, timeout — goes through it.**
+Part 1 gave every error one type and one written shape — but the body still can't name the request, an unknown route answers empty, and a panic says "Service panicked" in plain text. So how does the request ID reach the response, the error body and every log line, and how do the answers nobody wrote a handler for get the same shape?
 
 This is part 2 of 2 on structured responses. Part 1 built the error type and the writer; here we give requests IDs and spans, catch the answers nobody wrote, envelope the successes, and put the whole stack in one readable list.
 

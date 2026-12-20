@@ -4,7 +4,7 @@ id: dc1ab61b-5f3f-4c5a-80cb-abc4f3f9e066
 
 # Data with PostgreSQL 3: The Last Plate
 
-Part 2 gave the menu a real Postgres store. Now the hard question: Mama has 1 plate left, Ada and Bayo order at the same moment — possibly on two copies of this app — and only one of them can have it. So how does Postgres decide, so that neither a stale look nor a failed insert ever sells the same plate twice?
+**A transaction is a group of SQL statements that either all happen or none do.**
 
 ## Before you start
 <!-- bite: dbb94353-9a40-4e28-89dd-11ba3e00bcfb -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a transaction is, here
 <!-- bite: e8d6c9a6-084d-4855-ab86-8fe13e3cfd60 -->
 
-**A transaction is a group of SQL statements that either all happen or none do. It starts with `BEGIN` and ends with `COMMIT` (keep everything) or `ROLLBACK` (undo everything).**
+Part 2 gave the menu a real Postgres store. Now the hard question: Mama has 1 plate left, Ada and Bayo order at the same moment — possibly on two copies of this app — and only one of them can have it. So how does Postgres decide, so that neither a stale look nor a failed insert ever sells the same plate twice? **It starts with `BEGIN` and ends with `COMMIT` (keep everything) or `ROLLBACK` (undo everything).**
 
 This is part 3 of 3 on data. The services learn to await and to speak `StoreError`, the orders store takes the last plate safely, status changes move into the `WHERE`, `main` swaps two lines for the Postgres stores, and the tests move onto databases of their own.
 

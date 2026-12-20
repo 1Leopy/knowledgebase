@@ -4,7 +4,7 @@ id: 166cad4c-05dd-471e-8b41-a65812453f44
 
 # Transactions and Isolation 4: Deadlocks and Testing a Race
 
-Serializable and its retry now keep Mama's 30-plate rule, even at the lunch rush. But restocking a batch locks two dishes at once — and two staff can lock them in opposite orders, each waiting for a lock the other holds. What happens then, and how do you test a race like this without waiting for lunch?
+**A deadlock is two transactions each holding a lock the other is waiting for, in a circle: neither can go on, so Postgres stops one of them (error `40P01`) and its whole transaction rolls back.**
 
 ## Before you start
 <!-- bite: 5f3cf866-4b46-4d45-8f81-aed3beb81335 -->
@@ -19,7 +19,7 @@ After this lesson you will be able to:
 ## What a deadlock is
 <!-- bite: 2eb750cb-9ab4-4574-a429-e6d4498d3b72 -->
 
-**A deadlock is two transactions each holding a lock the other is waiting for, in a circle: neither can go on, so Postgres stops one of them (error `40P01`) and its whole transaction rolls back. Given one ordering everywhere, the circle can never form.**
+Serializable and its retry now keep Mama's 30-plate rule, even at the lunch rush. But restocking a batch locks two dishes at once — and two staff can lock them in opposite orders, each waiting for a lock the other holds. What happens then, and how do you test a race like this without waiting for lunch? **Given one ordering everywhere, the circle can never form.**
 
 This is part 4 of 4 on transactions and isolation. Here batch restocks lock in a fixed order so they cannot circle, and a two-connection test proves the Serializable fix from [[backend/frameworks/axum/02-the-core-backend/016-transactions-and-isolation-3|Transactions and Isolation 3]] actually races.
 

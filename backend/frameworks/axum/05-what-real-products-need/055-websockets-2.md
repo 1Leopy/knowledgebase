@@ -4,7 +4,7 @@ id: 215c40df-27f4-435f-bebb-9ff950f466ea
 
 # WebSockets 2: Many Servers, Slow Phones and Missed Messages
 
-Ada's phone is connected to server 1. Tunde's is connected to server 2. Tunde types "I'm outside", server 2 stores it, and sends it to everyone in the room, on server 2. Ada hears nothing. How do two servers share one conversation?
+**Backpressure is what happens when one side sends faster than the other can receive.**
 
 ## Before you start
 <!-- bite: a480c5b2-88a0-4d62-b415-87fe08c985dd -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What backpressure is
 <!-- bite: 39815ef6-347d-4a7e-a772-14071c32b727 -->
 
-**Backpressure is what happens when one side sends faster than the other can receive. The unsent data has to wait somewhere, and for a WebSocket that's in the server's memory, in a queue for that one connection. Handling backpressure means watching that queue and doing something before it grows without end.** A phone in a tunnel, or one whose app is frozen, stops reading but stays connected. Everything we send it waits in our memory. (Axum's WebSocket gives no `bufferedAmount` to peek at — step 3 counts the bytes itself.)
+Ada's phone is connected to server 1. Tunde's is connected to server 2. Tunde types "I'm outside", server 2 stores it, and sends it to everyone in the room, on server 2. Ada hears nothing. How do two servers share one conversation? **The unsent data has to wait somewhere, and for a WebSocket that's in the server's memory, in a queue for that one connection. Handling backpressure means watching that queue and doing something before it grows without end.** A phone in a tunnel, or one whose app is frozen, stops reading but stays connected. Everything we send it waits in our memory. (Axum's WebSocket gives no `bufferedAmount` to peek at — step 3 counts the bytes itself.)
 
 This is part 2 of 2. Part 1 built the chat on one server. Here we spread it across servers, recover from gaps, protect the server from slow and noisy phones, and close politely.
 

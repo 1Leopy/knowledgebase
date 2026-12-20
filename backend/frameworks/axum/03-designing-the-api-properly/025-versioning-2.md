@@ -4,7 +4,7 @@ id: 3de2c1c7-c6a4-448c-8762-c994c3ea120a
 
 # Versioning 2: One Set of Handlers, Two Shapes
 
-[[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning 1]] separated what the app knows from what it sends, and stored money in kobo. Now both shapes have to come from one set of handlers: write the handler code once, and let the compiler check one copy for v1 and one for v2. How does Rust do that?
+**A version trait is a trait whose associated types and constants are one version's shapes: each implementation — `V1`, `V2` — fills in its own wire types, prefix and field names, and generic code written over the trait gets one checked copy per version.**
 
 ## Before you start
 <!-- bite: 9e96a9a1-67e1-4abe-bb8c-063e3f6479af -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a version trait is
 <!-- bite: 9e368826-5d53-4bbc-8590-5e88b84ccaaf -->
 
-**A version trait is a trait whose associated types and constants are one version's shapes: each implementation — `V1`, `V2` — fills in its own wire types, prefix and field names, and generic code written over the trait gets one checked copy per version.**
+[[backend/frameworks/axum/03-designing-the-api-properly/024-versioning-1|Versioning 1]] separated what the app knows from what it sends, and stored money in kobo. Now both shapes have to come from one set of handlers: write the handler code once, and let the compiler check one copy for v1 and one for v2. How does Rust do that?
 
 This is part 2 of 3 on versioning. Here the handlers become generic and both versions' wire types exist. [[backend/frameworks/axum/03-designing-the-api-properly/026-versioning-3|Versioning 3]] nests the two routers so both run side by side, and retires v1.
 

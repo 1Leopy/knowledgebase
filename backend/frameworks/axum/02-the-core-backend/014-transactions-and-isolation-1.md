@@ -4,7 +4,7 @@ id: 9d49bdb3-1b69-42f7-a486-bc3973bc04bb
 
 # Transactions and Isolation 1: Lost Updates and Row Locks
 
-The last plate now goes to exactly one customer. But that was one race, on one row, fixed with one `UPDATE`. What happens when two staff restock the same pot at the same moment, or two customers edit the same pending order?
+**Isolation is how much one transaction is allowed to see of the others running at the same time.**
 
 ## Before you start
 <!-- bite: 8d99d48d-d365-498a-8d9a-667cb8205d6b -->
@@ -19,7 +19,7 @@ After this lesson you will be able to:
 ## What isolation is
 <!-- bite: b665b1ba-7283-45f0-a61c-5937cd9ac4bf -->
 
-**Isolation is how much one transaction is allowed to see of the others running at the same time. Postgres lets you choose a level per transaction: Read Committed (the default), Repeatable Read, or Serializable. The higher the level, the more it behaves as if each transaction ran alone, and the more often Postgres has to refuse one and ask you to try again.** A transaction makes its own changes all-or-nothing ([[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]). Isolation is about everyone else's changes, arriving in the middle of yours.
+The last plate now goes to exactly one customer. But that was one race, on one row, fixed with one `UPDATE`. What happens when two staff restock the same pot at the same moment, or two customers edit the same pending order? **Postgres lets you choose a level per transaction: Read Committed (the default), Repeatable Read, or Serializable. The higher the level, the more it behaves as if each transaction ran alone, and the more often Postgres has to refuse one and ask you to try again.** A transaction makes its own changes all-or-nothing ([[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]). Isolation is about everyone else's changes, arriving in the middle of yours.
 
 This is part 1 of 4. Here we fix two races that Read Committed allows — a lost restock and a double-edited order. [[backend/frameworks/axum/02-the-core-backend/015-transactions-and-isolation-2|Transactions and Isolation 2]] gives the kitchen a summary whose numbers agree, and parts 3–4 meet a rule no single row can protect, and Serializable.
 

@@ -4,7 +4,7 @@ id: 9df2f625-3504-483d-a25f-21e22bb3d670
 
 # Authentication 2: Access and Refresh Tokens
 
-[[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]] stored the password safely and wrote the tables. Now Ada logs in — and the server must hand her a proof she can send with every request that is checkable in microseconds, but worthless to a thief within minutes. How is that proof signed, and how does its long-lived half catch the thief who copies it?
+**Signing a token means wrapping facts about Ada — her id, her role, when this stops being true — in a signature only our secret could have made, so any later request presenting it can be believed without a database trip.**
 
 ## Before you start
 <!-- bite: 5d700b84-22ba-4cb2-ac0d-7f791cee92f1 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What signing a token is
 <!-- bite: 68185e87-7547-4b37-badd-031ad2b78ace -->
 
-**Signing a token means wrapping facts about Ada — her id, her role, when this stops being true — in a signature only our secret could have made, so any later request presenting it can be believed without a database trip.** That is the access token. Its weakness is built in: it cannot be cancelled, only outlived. So it lives 15 minutes, and a second, stored, cancellable refresh token swaps it for a new pair — once.
+[[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]] stored the password safely and wrote the tables. Now Ada logs in — and the server must hand her a proof she can send with every request that is checkable in microseconds, but worthless to a thief within minutes. How is that proof signed, and how does its long-lived half catch the thief who copies it? That is the access token. Its weakness is built in: it cannot be cancelled, only outlived. So it lives 15 minutes, and a second, stored, cancellable refresh token swaps it for a new pair — once.
 
 This is part 2 of 3 on authentication. Here the tokens are signed and checked, and the store and service behind login and refresh are built. [[backend/frameworks/axum/04-who-can-do-what/031-authentication-3|Authentication 3]] turns the check into the `AuthUser` extractor and serves the five auth routes.
 

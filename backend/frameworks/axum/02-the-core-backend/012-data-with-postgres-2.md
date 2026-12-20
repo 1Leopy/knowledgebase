@@ -4,7 +4,7 @@ id: e7fdc99d-fb3f-4412-bc81-2d8b53cf3d38
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-Part 1 made the tables, but the app still runs on memory stores, and its store traits are synchronous. So how does Rust ask Postgres questions the compiler checks against the real schema — and how do those questions stay `dyn`, as [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]] set them up?
+**A connection pool is a set of open connections to the database that requests borrow and give back.**
 
 ## Before you start
 <!-- bite: 0fdb730c-7060-435e-a159-fb5d4baa7d15 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a connection pool is
 <!-- bite: f3c6b055-06fe-4982-ba99-f4c30a96b6fe -->
 
-**A connection pool is a set of open connections to the database that requests borrow and give back.** Opening a connection is slow, so a pool opens a few ahead of time and reuses them; every query borrows one, runs, and hands it back.
+Part 1 made the tables, but the app still runs on memory stores, and its store traits are synchronous. So how does Rust ask Postgres questions the compiler checks against the real schema — and how do those questions stay `dyn`, as [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]] set them up? Opening a connection is slow, so a pool opens a few ahead of time and reuses them; every query borrows one, runs, and hands it back.
 
 This is part 2 of 3 on data. Here we build the pool, make the menu store async and Postgres-backed with compiler-checked queries, and meet bind parameters. The guarded update for the last plate, the transaction that holds it, and the database tests are in [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]].
 

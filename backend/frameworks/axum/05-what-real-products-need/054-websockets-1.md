@@ -4,7 +4,7 @@ id: ae826215-9cc3-4d47-81b2-cf049cfbbc36
 
 # WebSockets 1: A Chat Between Ada and Her Rider
 
-Mama now has her own riders. Tunde is outside Ada's estate and can't find the gate. Ada wants to type "the gate is on the left", and see "I'm outside" come back a second later. The kitchen stream only talks one way. What does a conversation need?
+**A WebSocket is one connection that stays open, where either side can send a message at any moment.**
 
 ## Before you start
 <!-- bite: 4edeb6f6-c1d7-4d5e-a81a-4f872e8830e6 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a WebSocket is
 <!-- bite: b026b106-b420-4fe4-912a-4281ccec7f93 -->
 
-**A WebSocket is one connection that stays open, where either side can send a message at any moment. It starts as an ordinary HTTP request asking to "upgrade"; the server answers `101 Switching Protocols`, and from then on the connection carries small messages, called frames, in both directions, with no more requests and responses.** SSE is the server talking and the browser listening. A WebSocket is both talking.
+Mama now has her own riders. Tunde is outside Ada's estate and can't find the gate. Ada wants to type "the gate is on the left", and see "I'm outside" come back a second later. The kitchen stream only talks one way. What does a conversation need? **It starts as an ordinary HTTP request asking to "upgrade"; the server answers `101 Switching Protocols`, and from then on the connection carries small messages, called frames, in both directions, with no more requests and responses.** SSE is the server talking and the browser listening. A WebSocket is both talking.
 
 This is part 1 of 2. Here we build the chat on one server: who may connect, the messages, storing them in order, and noticing dead phones. Part 2 spreads it over many servers and handles slow phones and missed messages. No new crate is needed: the `ws` feature on Axum arrived with [[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]].
 

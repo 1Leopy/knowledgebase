@@ -4,7 +4,7 @@ id: cdb5f285-6ab4-4828-837f-3e1af3c0bd9a
 
 # CI and Deployment 3: Safe Changes, Rollbacks and Upkeep
 
-Part 2 deploys a new version and rolls back if it doesn't come up. But what if the new version renamed a column the old code still reads? Or the health check passes and checkout breaks anyway? So how do you change the database, go back, and keep it all fresh, safely?
+**Expand and contract is a way of changing the database in steps, so the old and new versions of the code both work at every moment.**
 
 ## Before you start
 <!-- bite: 4f03c731-f361-47e0-9643-3d8578d57da0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What expand and contract is
 <!-- bite: f7a2eb37-b16c-4697-973b-81aa3ad5b8b5 -->
 
-**Expand and contract is a way of changing the database in steps, so the old and new versions of the code both work at every moment.** First you add the new thing beside the old, then you move the code over, and only at the end do you take the old thing away.
+Part 2 deploys a new version and rolls back if it doesn't come up. But what if the new version renamed a column the old code still reads? Or the health check passes and checkout breaks anyway? So how do you change the database, go back, and keep it all fresh, safely? First you add the new thing beside the old, then you move the code over, and only at the end do you take the old thing away.
 
 This is part 3 of 3. We change the database safely, roll back by hand, keep dependencies fresh, and protect the pipeline. (The end-of-the-subject look back lives in [[backend/frameworks/axum/08-production/103-kubernetes-and-terraform-2|Kubernetes and Terraform 2]], where this subject actually ends.)
 

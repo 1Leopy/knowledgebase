@@ -4,7 +4,7 @@ id: ddb84fdb-c4b6-47f2-b39d-782ce20aa0ab
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 2: Dynamic SQL, Safely
 
-[[backend/frameworks/axum/03-designing-the-api-properly/018-listing-1|Listing 1]] agreed the menu's query in the API's own words and checked it all at once — a typed `DishFilter`, still knowing nothing about SQL. But the store still loads every dish and filters in Rust. How does a checked query become SQL whose shape changes with each request — safely?
+**Dynamic SQL is SQL whose shape — which conditions, in which order — is put together while the program runs, one request at a time.**
 
 ## Before you start
 <!-- bite: 0e633910-959a-4292-a9d9-5db5ccd05673 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What dynamic SQL is
 <!-- bite: bced2207-0cd0-4ea8-b2ac-dc539f085b78 -->
 
-**Dynamic SQL is SQL whose shape — which conditions, in which order — is put together while the program runs, one request at a time. sqlx's `QueryBuilder` builds it from fixed text pushed by our code and values bound separately, never from the client's text.**
+[[backend/frameworks/axum/03-designing-the-api-properly/018-listing-1|Listing 1]] agreed the menu's query in the API's own words and checked it all at once — a typed `DishFilter`, still knowing nothing about SQL. But the store still loads every dish and filters in Rust. How does a checked query become SQL whose shape changes with each request — safely? **sqlx's `QueryBuilder` builds it from fixed text pushed by our code and values bound separately, never from the client's text.**
 
 This is part 2 of 4 on listing. Here the checked words become filter SQL — shared conditions, every value bound — and search learns to be safe. [[backend/frameworks/axum/03-designing-the-api-properly/020-listing-3|Listing 3]] assembles the count, the offset page and trimmed fields; [[backend/frameworks/axum/03-designing-the-api-properly/021-listing-4|Listing 4]] pages the kitchen's orders with a cursor, where offset breaks.
 

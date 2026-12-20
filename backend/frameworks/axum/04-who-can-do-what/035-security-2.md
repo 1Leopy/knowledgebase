@@ -4,7 +4,7 @@ id: f025a9ba-4c18-413c-9abf-17ea444ed2ef
 
 # Security 2: Limits, Uploads and the Boring Things
 
-[[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security 1]] defended the edge. Now the kitchen wants a photo of each dish — which means accepting files from strangers, the most dangerous input there is, and serving them back from our own domain. How does a "photo" prove it is one, and how is it kept from ever running as our site?
+**A safe upload is a file accepted on our terms, not the sender's: its size capped for its route alone, its kind read from its own bytes, its name chosen by us, stored in our folder, and served back typed so no browser will execute it.**
 
 ## Before you start
 <!-- bite: 2df0727b-bba9-46c1-b709-f9f495364b77 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What a safe upload is
 <!-- bite: 14a1bcbe-1364-4a99-b27e-519fc0ee31a3 -->
 
-**A safe upload is a file accepted on our terms, not the sender's: its size capped for its route alone, its kind read from its own bytes, its name chosen by us, stored in our folder, and served back typed so no browser will execute it.** Every rule there closes a named attack; skip one and the attack it closed walks back in.
+[[backend/frameworks/axum/04-who-can-do-what/034-security-1|Security 1]] defended the edge. Now the kitchen wants a photo of each dish — which means accepting files from strangers, the most dangerous input there is, and serving them back from our own domain. How does a "photo" prove it is one, and how is it kept from ever running as our site? Every rule there closes a named attack; skip one and the attack it closed walks back in.
 
 This is part 2 of 2 on security. Here dish photos arrive under those five rules, and the lesson ends with the boring things that matter most days.
 

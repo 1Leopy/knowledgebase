@@ -4,7 +4,7 @@ id: 566ae2b3-7ffd-4e16-af07-99e5de32aee0
 
 # Background Jobs and Queues 2: Using Jobs Safely
 
-[[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] built the door into the queue and the work itself as plain functions. But a queued receipt just sits in Postgres until somebody runs it, and the API that queued it is busy answering Ada. How do jobs get written inside the very transaction they belong to, who is awake to run them at lunchtime without slowing the API down — and what honestly happens when a job keeps failing?
+**Using a job safely means the job is written in the same transaction as the change it is about, run by a program of its own, and safe however many times it runs and however it fails.**
 
 ## Before you start
 <!-- bite: 2c4d6492-77d9-4735-9caa-23e80f247972 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What using a job safely is
 <!-- bite: ea1fcd5b-4aeb-4e12-84e0-461badfb1565 -->
 
-**Using a job safely means the job is written in the same transaction as the change it is about, run by a program of its own, and safe however many times it runs and however it fails.** The adding and the changing commit together or not at all; the doing happens elsewhere, in a program that can be sized and counted separately; and a failure is either worth retrying for a minute or hopeless on the first try.
+[[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]] built the door into the queue and the work itself as plain functions. But a queued receipt just sits in Postgres until somebody runs it, and the API that queued it is busy answering Ada. How do jobs get written inside the very transaction they belong to, who is awake to run them at lunchtime without slowing the API down — and what honestly happens when a job keeps failing? The adding and the changing commit together or not at all; the doing happens elsewhere, in a program that can be sized and counted separately; and a failure is either worth retrying for a minute or hopeless on the first try.
 
 This is part 2 of 3 on background jobs. Here the jobs are added in their transactions, the worker program is built, and retries are tested for real. [[backend/frameworks/axum/05-what-real-products-need/045-background-jobs-3|Background Jobs 3]] runs jobs later and on a timetable, stops workers politely, and tests the whole thing.
 

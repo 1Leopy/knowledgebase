@@ -4,7 +4,7 @@ id: 75ec9cce-a924-4d0c-8f81-41ae8633d02d
 
 # MCP in Production 4: Prompt Injection and Limits
 
-Bayo's money is safe from the model's own misunderstandings: it cannot pay, and it places only what was quoted and confirmed. But a review the assistant reads could tell it to order twenty plates, and a looping assistant could call us a thousand times. How do we keep power out of text, and put limits no words can talk past?
+**Prompt injection is text written by someone other than the person that ends up in the model's input and tries to make it do something the person didn't ask for.**
 
 ## Before you start
 <!-- bite: 45126277-369e-40a9-875d-b9a2dffc8a06 -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What prompt injection is
 <!-- bite: 1f75fe3d-8c97-4041-9d17-c93cd3c21cec -->
 
-**Prompt injection is text written by someone other than the person that ends up in the model's input and tries to make it do something the person didn't ask for.** We cannot make the model immune to it. We make sure text never carries power: power comes from the token, and spending needs the person.
+Bayo's money is safe from the model's own misunderstandings: it cannot pay, and it places only what was quoted and confirmed. But a review the assistant reads could tell it to order twenty plates, and a looping assistant could call us a thousand times. How do we keep power out of text, and put limits no words can talk past? We cannot make the model immune to it. We make sure text never carries power: power comes from the token, and spending needs the person.
 
 This is part 4 of 5 on MCP in production. Here: prompt injection and where hostile text enters through us, calls counted per person, a fail-closed daily cap, and recording where every order came from.
 

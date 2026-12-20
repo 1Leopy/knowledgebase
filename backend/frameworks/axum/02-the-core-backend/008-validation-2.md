@@ -4,7 +4,7 @@ id: 14e20514-35eb-4bd9-90fd-66be9af2f774
 
 # Input Validation 2: Checking Every Request
 
-In part 1 we built the door — strict fields, value rules, and `ValidatedJson` — but no handler walks through it yet. So how does every handler check its body in its signature, how big a body should this API accept, and which checks belong at the door rather than in Mama's rules?
+**Checking every request means each handler gets its body, path and query only through extractors that have already refused anything wrong, and stops before its first line if any of it is wrong.**
 
 ## Before you start
 <!-- bite: dd674a0f-f8a0-4773-a367-ed9197d99b06 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What checking every request means
 <!-- bite: aacb4bc5-9fed-43de-9a80-29ccb95e9721 -->
 
-**Checking every request means each handler gets its body, path and query only through extractors that have already refused anything wrong, and stops before its first line if any of it is wrong.**
+In part 1 we built the door — strict fields, value rules, and `ValidatedJson` — but no handler walks through it yet. So how does every handler check its body in its signature, how big a body should this API accept, and which checks belong at the door rather than in Mama's rules?
 
 This is part 2 of 2 on validation. We put `ValidatedJson` into every handler, add the 16 KB body cap, look at the path and query extractors, and then draw the line between a request that's badly formed and one that's fine but breaks one of Mama's rules.
 

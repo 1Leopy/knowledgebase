@@ -4,7 +4,7 @@ id: 6f435f17-b0e3-4d19-91a2-d23c58af2807
 
 # Optional 013a: Do You Need an ORM?
 
-You now have stores that write their own SQL by hand, checked by the compiler. But why not let a library write it for you? Meet the ORM — and choosing one on purpose.
+**An ORM (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you.**
 
 ## Before you start
 <!-- bite: 1f0b1d00-fdc4-49fe-8e77-ef7e88ad33e1 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an ORM is
 <!-- bite: 5dbb4ffb-3e54-4682-9096-66eaeca4922c -->
 
-An **ORM** (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = $1` and mapping `price_naira` to `priceNaira` yourself, you ask for a dish model and the ORM builds the query, runs it and hands you the model.
+You now have stores that write their own SQL by hand, checked by the compiler. But why not let a library write it for you? Meet the ORM — and choosing one on purpose. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = $1` and mapping `price_naira` to `priceNaira` yourself, you ask for a dish model and the ORM builds the query, runs it and hands you the model.
 
 Think of it like washing plates. Right now Mama Put washes every plate by hand: that is sqlx, and you have seen every corner of every plate. A typed query builder hands you a better sponge but you still wash. An ORM is a dishwasher: you load it, press start, and clean plates come out — but you do not see inside while it runs, and anything awkward (a huge pan, a delicate glass) may need hand-washing anyway. Where the picture stops working: a dishwasher either cleans a plate or it doesn't, but an ORM sending the *wrong* queries still returns correct-looking results while quietly doing 501 trips to the database. You have to watch it work — with its query log on — at least while you learn.
 

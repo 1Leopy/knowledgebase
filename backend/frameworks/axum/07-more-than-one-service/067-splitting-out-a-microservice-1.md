@@ -4,7 +4,7 @@ id: dc8da687-8717-4b08-a339-22b3a272bcf1
 
 # Splitting Out a Microservice 1: Should You, and Where the Line Goes
 
-Ada's receipt was late because an SMS provider had a bad hour — in the same worker that sends Okada Riders their webhooks. When is a second program worth it, and where should the line go?
+**A microservice is a small program that does one job for the system, owns its own data, and talks to the other programs only through messages and APIs, never by reaching into their code or their database.**
 
 ## Before you start
 <!-- bite: afb648a4-af24-4304-ace2-f0fa332e0ac6 -->
@@ -30,7 +30,7 @@ After this part you will be able to:
 ## What a microservice is
 <!-- bite: 1e609c02-15f6-4bd9-a2d7-99a2d7970f31 -->
 
-**A microservice is a small program that does one job for the system, owns its own data, and talks to the other programs only through messages and APIs, never by reaching into their code or their database.**
+Ada's receipt was late because an SMS provider had a bad hour — in the same worker that sends Okada Riders their webhooks. When is a second program worth it, and where should the line go?
 
 This is part 1 of 4 on splitting out a microservice. This part decides whether to split at all, makes the boundary a Cargo workspace the compiler checks, and gives the new service a database of its own. [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Splitting Out a Microservice 2]] adds the events and the outbox, part 3 the stream and its readers, and [[backend/frameworks/axum/07-more-than-one-service/070-splitting-out-a-microservice-4|Splitting Out a Microservice 4]] builds the notifications service itself.
 

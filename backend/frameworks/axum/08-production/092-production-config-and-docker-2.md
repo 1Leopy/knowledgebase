@@ -4,7 +4,7 @@ id: 7b2aabb4-1bd6-43cf-a128-aaae809631a8
 
 # Production Config and Docker 2: Least Power and the Dockerfile
 
-To run Mama Put today you start Postgres, two Redis servers, NATS, Jaeger and Prometheus by hand, then three programs from two folders. How does each program get packed into a small image that runs the same on any machine?
+**A Docker image is a program packed with everything it needs to run, so it runs the same on any machine, and Docker Compose starts a whole system of them, with their networks, storage and secrets, from one file.**
 
 ## Before you start
 <!-- bite: 728559cf-a51a-4089-9119-78c2519ca909 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a Docker image is
 <!-- bite: 52a59d53-4369-4316-8db5-c67d48c5e757 -->
 
-**A Docker image is a program packed with everything it needs to run, so it runs the same on any machine, and Docker Compose starts a whole system of them, with their networks, storage and secrets, from one file.**
+To run Mama Put today you start Postgres, two Redis servers, NATS, Jaeger and Prometheus by hand, then three programs from two folders. How does each program get packed into a small image that runs the same on any machine?
 
 This is part 2 of 3 on production config and Docker. [[backend/frameworks/axum/08-production/091-production-config-and-docker-1|Part 1]] made each program read its settings safely and stop politely. This part builds each program into a small, safe image — with the dependencies cached in their own layer, and no database needed to build. [[backend/frameworks/axum/08-production/093-production-config-and-docker-3|Part 3]] starts the whole system with Compose.
 

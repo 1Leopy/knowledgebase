@@ -4,7 +4,7 @@ id: c663696f-1d31-4f52-bc18-221bf7a840b4
 
 # MCP in Production 3: Quotes and Asking the Person
 
-The assistant now arrives as Bayo, with his scopes, and can check his orders. Now he says "order me two plates of jollof", and a model could mean it, misunderstand it, or be steered into it. How do we quote first, ask Bayo himself, and still stop the AI paying?
+**A quote is a checked, priced summary saved for one person for five minutes: what `prepare_order` worked out, and the only thing `place_order` may place, exactly once.**
 
 ## Before you start
 <!-- bite: 977806a5-a249-459b-ad53-f4397ba80fc1 -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What a quote is
 <!-- bite: f043e65e-bf80-4d57-8a38-1eabe6e9fab0 -->
 
-**A quote is a checked, priced summary saved for one person for five minutes: what `prepare_order` worked out, and the only thing `place_order` may place, exactly once.** The model shows it, the person says yes or no, and the server places what was quoted at the price it quoted, or nothing.
+The assistant now arrives as Bayo, with his scopes, and can check his orders. Now he says "order me two plates of jollof", and a model could mean it, misunderstand it, or be steered into it. How do we quote first, ask Bayo himself, and still stop the AI paying? The model shows it, the person says yes or no, and the server places what was quoted at the price it quoted, or nothing.
 
 This is part 3 of 5 on MCP in production. Here: why one call must never spend money, the three layers, quotes in Postgres with `peek` and `take`, elicitation on a stateless server, and `place_order` putting it together.
 

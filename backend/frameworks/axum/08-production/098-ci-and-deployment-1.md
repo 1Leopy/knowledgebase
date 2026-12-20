@@ -4,7 +4,7 @@ id: 8e5b9014-f436-4015-952d-9c36a9c1f840
 
 # CI and Deployment 1: A Pipeline That Checks Every Change
 
-A forgotten `cargo sqlx prepare`, a test nobody ran, an image built from uncommitted changes: each one is a broken deploy waiting for the right person to remember the right command. How does the pipeline make the right order the only order?
+**Continuous integration (CI) means every change is checked automatically, by building it and running every test, before it can join the main code; continuous deployment means a change that passes is built into images and put on the server by the same pipeline, safely, with no one typing commands on the server.**
 
 ## Before you start
 <!-- bite: c9038d01-f078-488e-98ac-af0c23804402 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What continuous integration is
 <!-- bite: ab0609fe-f6dd-455f-9139-008efe61d7e5 -->
 
-**Continuous integration (CI) means every change is checked automatically, by building it and running every test, before it can join the main code; continuous deployment means a change that passes is built into images and put on the server by the same pipeline, safely, with no one typing commands on the server.**
+A forgotten `cargo sqlx prepare`, a test nobody ran, an image built from uncommitted changes: each one is a broken deploy waiting for the right person to remember the right command. How does the pipeline make the right order the only order?
 
 This is part 1 of 3 on CI and deployment. This part builds the pipeline: format, Clippy and query-cache checks, tests against real services, images tagged by commit, and a deploy key that can do one thing only. [[backend/frameworks/axum/08-production/099-dns-and-tls|DNS and TLS]] sits next, then [[backend/frameworks/axum/08-production/100-ci-and-deployment-2|part 2]] puts it on a real server and [[backend/frameworks/axum/08-production/101-ci-and-deployment-3|part 3]] makes database changes safe.
 

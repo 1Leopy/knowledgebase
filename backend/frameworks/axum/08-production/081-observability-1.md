@@ -4,7 +4,7 @@ id: 10b9b661-edb6-4886-a7d3-035f2eb9546d
 
 # Observability 1: Logs
 
-Ada paid at 12:40 and never got a receipt, and support asks you where to look: three programs, three log streams, no common thread. How do we see what a running system is doing?
+**Observability is being able to tell, from outside, what a running system is doing and why, from what it writes down as it works: logs, metrics and traces.**
 
 ## Before you start
 <!-- bite: 54cf60ba-b300-45ee-8971-9b8d4ae2d76d -->
@@ -28,7 +28,7 @@ After this part you will be able to:
 ## What observability is
 <!-- bite: 2cf214e4-2363-4f6f-a156-7774856902ee -->
 
-**Observability is being able to tell, from outside, what a running system is doing and why, from what it writes down as it works: logs, metrics and traces.**
+Ada paid at 12:40 and never got a receipt, and support asks you where to look: three programs, three log streams, no common thread. How do we see what a running system is doing?
 
 This is part 1 of 3 on observability. This part makes every program log the same searchable kind of line, safely. [[backend/frameworks/axum/08-production/082-observability-2|Part 2]] joins the lines of one action across programs with a trace id, and [[backend/frameworks/axum/08-production/083-observability-3|part 3]] adds the numbers kept all the time and the alerts.
 

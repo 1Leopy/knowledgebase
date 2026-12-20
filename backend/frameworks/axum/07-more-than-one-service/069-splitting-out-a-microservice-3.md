@@ -4,7 +4,7 @@ id: 509932a2-17df-4a92-9250-8d2bba8024c4
 
 # Splitting Out a Microservice 3: Streams and Readers
 
-The relay is publishing orders.paid into NATS. But who keeps the messages, who has read which ones — and what happens when a reader stops for a week?
+**A stream keeps every event in order until each of its readers has finished with it, and a durable reader is a named place in that stream the server remembers, so a service can stop, start again, and carry on where it left off.**
 
 ## Before you start
 <!-- bite: 4834a7b0-c75c-4307-ad0a-d68bf8b42370 -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What a stream is
 <!-- bite: 963b242d-c21d-47ed-8231-f272f87ad545 -->
 
-**A stream keeps every event in order until each of its readers has finished with it, and a durable reader is a named place in that stream the server remembers, so a service can stop, start again, and carry on where it left off.**
+The relay is publishing orders.paid into NATS. But who keeps the messages, who has read which ones — and what happens when a reader stops for a week?
 
 This is part 3 of 4 on splitting out a microservice. [[backend/frameworks/axum/07-more-than-one-service/068-splitting-out-a-microservice-2|Part 2]] made each event safe in Postgres and relayed it into NATS once. This part sets up the stream that keeps them, the durable readers that share them, and the worker's reader that feeds Okada Riders. [[backend/frameworks/axum/07-more-than-one-service/070-splitting-out-a-microservice-4|Part 4]] builds the second reader: the notifications service.
 

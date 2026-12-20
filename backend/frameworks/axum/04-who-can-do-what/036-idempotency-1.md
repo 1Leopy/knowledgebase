@@ -4,7 +4,7 @@ id: 77e8a7c0-2a9d-4580-9621-06b5c0af71b9
 
 # Idempotency 1: Keys and the Store
 
-Networks fail in the worst possible place: after the server has done the work, before the client hears the answer. The client can't tell "it failed" from "it worked and the answer got lost", so it retries — and a retried "place this order" places two. How does the server make one intention happen exactly once, however many times it's sent?
+**An idempotency key is a name the client gives one intention — "this order" — and sends unchanged on every retry of it, so the server can do the work once and answer every retry from its notebook.**
 
 ## Before you start
 <!-- bite: 4b935618-543a-402c-a080-efa1ae9e565b -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an idempotency key is
 <!-- bite: ea02970b-66c6-46ef-a1fd-9fe14b1bec76 -->
 
-**An idempotency key is a name the client gives one intention — "this order" — and sends unchanged on every retry of it, so the server can do the work once and answer every retry from its notebook.** A request is idempotent when sending it twice has the same effect as sending it once. Most HTTP methods already are; `POST` is not, and `POST /v2/orders` is the one with money attached. The key is made once, when the customer taps "order", not again on each attempt — a fresh key per attempt looks exactly like a new order.
+Networks fail in the worst possible place: after the server has done the work, before the client hears the answer. The client can't tell "it failed" from "it worked and the answer got lost", so it retries — and a retried "place this order" places two. How does the server make one intention happen exactly once, however many times it's sent? A request is idempotent when sending it twice has the same effect as sending it once. Most HTTP methods already are; `POST` is not, and `POST /v2/orders` is the one with money attached. The key is made once, when the customer taps "order", not again on each attempt — a fresh key per attempt looks exactly like a new order.
 
 This is part 1 of 2. Here the plan, the table and the one-statement claim. [[backend/frameworks/axum/04-who-can-do-what/037-idempotency-2|Idempotency 2]] builds the middleware that replays answers and the database backstop under it.
 

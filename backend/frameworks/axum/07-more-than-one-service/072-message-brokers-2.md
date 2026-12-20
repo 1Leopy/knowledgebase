@@ -4,7 +4,7 @@ id: d6282d47-33b3-421c-91f9-32799d078034
 
 # Message Brokers 2: Kafka, Order and Choosing
 
-Part 1's retries told Ada her food was ready before they sent her receipt. Two copies of a consumer can do the same thing without any retry at all. So how do you keep one order's events in order, what does that cost, and which broker should Mama Put actually run?
+**Keeping order means every consumer sees a thing's events in the order they happened: for order 42, `order.paid` before `order.ready` before `order.collected`.**
 
 ## Before you start
 <!-- bite: 560bfc01-e4c8-436e-864a-f01e0237aaac -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What keeping order means
 <!-- bite: b8241b91-c7fd-4a26-baee-50c6211a9755 -->
 
-**Keeping order means every consumer sees a thing's events in the order they happened: for order 42, `order.paid` before `order.ready` before `order.collected`. No broker can keep every event in order while many consumers work in parallel, so the useful promise is narrower: events with the same key, here the same order id, stay in order, and events of different orders don't wait for each other.** Kafka makes that promise with partitions.
+Part 1's retries told Ada her food was ready before they sent her receipt. Two copies of a consumer can do the same thing without any retry at all. So how do you keep one order's events in order, what does that cost, and which broker should Mama Put actually run? **No broker can keep every event in order while many consumers work in parallel, so the useful promise is narrower: events with the same key, here the same order id, stay in order, and events of different orders don't wait for each other.** Kafka makes that promise with partitions.
 
 This is part 2 of 2 on message brokers. Part 1 put Mama Put on RabbitMQ. This part sees order break, keeps it with Kafka, compares Azure Service Bus, and decides.
 

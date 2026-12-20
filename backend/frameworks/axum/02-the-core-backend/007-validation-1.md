@@ -4,7 +4,7 @@ id: ac1c7535-3e50-4ca4-9562-fd1cba10fbf9
 
 # Input Validation 1: Describing Good Input
 
-The services still check a few rules by hand, and a typo in a field name sails through as a silent no-op. So how does a handler refuse a body with fields nobody asked for and bad values — every problem at once — before its first line runs?
+**Input validation means checking everything a request brings in (the body, the path, the query) at the door, before any of it reaches your rules or your data, and refusing it with a clear message if it's the wrong shape.**
 
 ## Before you start
 <!-- bite: ebd7e660-d1e2-4b54-85a6-ebc921316d57 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What input validation is
 <!-- bite: feeab2cc-16fc-4f58-afd9-342fef1881fe -->
 
-**Input validation means checking everything a request brings in (the body, the path, the query) at the door, before any of it reaches your rules or your data, and refusing it with a clear message if it's the wrong shape.** Axum's extractors already check that the JSON has the right fields with the right types. This lesson makes them strict about fields nobody asked for, adds one crate, `validator`, to check the values, and puts both checks in one extractor of our own. That is part 1 of 2; [[backend/frameworks/axum/02-the-core-backend/008-validation-2|Input Validation 2: Checking Every Request]] puts the extractor in every handler, caps the body, and draws the line between validation and Mama's rules.
+The services still check a few rules by hand, and a typo in a field name sails through as a silent no-op. So how does a handler refuse a body with fields nobody asked for and bad values — every problem at once — before its first line runs? Axum's extractors already check that the JSON has the right fields with the right types. This lesson makes them strict about fields nobody asked for, adds one crate, `validator`, to check the values, and puts both checks in one extractor of our own. That is part 1 of 2; [[backend/frameworks/axum/02-the-core-backend/008-validation-2|Input Validation 2: Checking Every Request]] puts the extractor in every handler, caps the body, and draws the line between validation and Mama's rules.
 
 ## What to install
 <!-- bite: 298d01fb-824e-48cc-b107-e09b7ac0afdb -->

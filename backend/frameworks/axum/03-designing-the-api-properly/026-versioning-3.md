@@ -4,7 +4,7 @@ id: 6ca4a4f5-fa7b-45b0-a0e8-79a52e7f2f9c
 
 # Versioning 3: Running Two Versions and Retiring One
 
-[[backend/frameworks/axum/03-designing-the-api-properly/025-versioning-2|Versioning 2]] made the handlers generic over a version trait, so one set of handler code serves both shapes. But nothing in the URL says which version a request wants, the old unversioned paths still have to work, and one day v1 must stop. How do both versions run — and how does v1 leave?
+**Running two versions means serving v1 and v2 from the same code at the same time: one service, one store, one database — only the shapes at the door differ, so no client is forced to upgrade on your schedule.**
 
 ## Before you start
 <!-- bite: 87147537-dd7b-445c-887e-2d5ca15f71a9 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What running two versions means
 <!-- bite: beee477e-24b8-4671-a365-7de27aaba3a8 -->
 
-**Running two versions means serving v1 and v2 from the same code at the same time: one service, one store, one database — only the shapes at the door differ, so no client is forced to upgrade on your schedule.**
+[[backend/frameworks/axum/03-designing-the-api-properly/025-versioning-2|Versioning 2]] made the handlers generic over a version trait, so one set of handler code serves both shapes. But nothing in the URL says which version a request wants, the old unversioned paths still have to work, and one day v1 must stop. How do both versions run — and how does v1 leave?
 
 This is part 3 of 3. We nest the two routers so both run side by side, note the header way in a sentence, and retire v1 properly.
 
