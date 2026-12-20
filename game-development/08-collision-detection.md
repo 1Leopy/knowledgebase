@@ -4,7 +4,7 @@ id: 358c5a6c-f621-4c0f-847b-e80d4dd807d3
 
 # Collision Detection
 
-The map knows what's solid, and Ada is a box. How does a game tell, 60 times a second, whether two boxes touch?
+**Collision detection is answering "are these two things touching?".**
 
 ## Before you start
 <!-- bite: cf83ffaa-8700-41c2-8081-5f93bb6e6ac0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What collision detection is
 <!-- bite: 18666734-32c2-4568-986a-2a7c9e5f0de0 -->
 
-**Collision detection** is answering "are these two things touching?". It says nothing about what to do next; that's **collision response**, the next lesson. Games split the two because detection is a yes-or-no question asked thousands of times a frame, and response is a decision about the game.
+The map knows what's solid, and Ada is a box. How does a game tell, 60 times a second, whether two boxes touch? Collision detection says nothing about what to do next; that's **collision response**, the next lesson. Games split the two because detection is a yes-or-no question asked thousands of times a frame, and response is a decision about the game.
 
 Almost every 2D game checks collisions with **boxes**, not with the exact shape of the character. A box around Ada is slightly wrong at the corners, nobody notices at full speed, and the test is very cheap.
 

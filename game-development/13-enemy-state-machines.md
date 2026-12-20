@@ -4,7 +4,7 @@ id: b558b4cf-4e36-497f-ad24-6174fd4c4c9b
 
 # Enemy State Machines
 
-The rooftops are empty. How do you give a goat behaviour that looks like thinking, with nothing clever?
+**A state machine is a way of describing behaviour as a few named states, a rule for what to do in each, and transitions that say when to move from one state to another.**
 
 ## Before you start
 <!-- bite: d38017e1-1464-43ba-a412-2c352c1be507 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a state machine is
 <!-- bite: e01d07ef-c74c-4aff-9419-f98910c6161f -->
 
-A **state machine** is a way of describing behaviour as a few named **states**, a rule for what to do in each, and **transitions** that say when to move from one state to another. The thing is always in exactly one state.
+The rooftops are empty. How do you give a goat behaviour that looks like thinking, with nothing clever? The thing is always in exactly one state.
 
 The goat has two: **patrol** (walk up and down its rooftop) and **chase** (run at Ada). That's enough to look alive. Most game enemies, including famous ones, are a handful of states and transitions.
 

@@ -4,7 +4,7 @@ id: 723976ef-8018-40bd-ab4a-29665512108d
 
 # Tools and Production
 
-Market Maze has one market, five items and a goat, and one person made all of it. A big studio game has hundreds of people making art, sound and levels. How does all of that get into one game without everyone waiting on the programmers?
+**Production is everything around the code that turns a game idea into a shipped game: the pipeline that converts art into game files, the tools people use to make levels and tune numbers, version control for huge files, the stages a project goes through, and playtesting.**
 
 ## Before you start
 <!-- bite: 9391a3b5-6600-4480-b0e1-9038543865a4 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What production is
 <!-- bite: b9709f10-f658-4777-9d07-9a1ed8057ac3 -->
 
-**Production** is everything around the code that turns a game idea into a shipped game: the pipeline that converts art into game files, the tools people use to make levels and tune numbers, version control for huge files, the stages a project goes through, and playtesting. On a big team, much of the engineering goes into making *other people* faster.
+Market Maze has one market, five items and a goat, and one person made all of it. A big studio game has hundreds of people making art, sound and levels. How does all of that get into one game without everyone waiting on the programmers? On a big team, much of the engineering goes into making *other people* faster.
 
 ## Think of it like this
 <!-- bite: c3cb9b88-b02e-4060-b56e-1f6716816ce2 -->

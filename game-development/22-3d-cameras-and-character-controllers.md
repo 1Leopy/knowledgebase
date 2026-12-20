@@ -4,7 +4,7 @@ id: 6ed5d2e5-14a4-437c-ad00-c6ce4bf2e657
 
 # 3D Cameras and Character Controllers
 
-In Rooftop Runner the camera slid left and right, and → always meant right. In 3D the camera swings round behind Ada. So which way should W move her: north, or "away from the camera"?
+**A character controller is the code that turns the player's input into the character's movement: how fast, which way, and what stops it.**
 
 ## Before you start
 <!-- bite: 078e79b9-0064-4ce0-b556-495bfa8816ff -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a character controller is
 <!-- bite: 43829b91-a0a6-49c6-ac6b-250090bf8b9c -->
 
-A **character controller** is the code that turns the player's input into the character's movement: how fast, which way, and what stops it. In 3D it comes paired with a **camera rig**, the code that decides where the camera sits and what it looks at, because "forward" means "the way the camera looks".
+In Rooftop Runner the camera slid left and right, and → always meant right. In 3D the camera swings round behind Ada. So which way should W move her: north, or "away from the camera"? In 3D it comes paired with a **camera rig**, the code that decides where the camera sits and what it looks at, because "forward" means "the way the camera looks".
 
 Market Maze uses the most common pair in 3D games: a **third-person** camera that follows Ada from behind and above, and a controller where W always walks away from the camera.
 

@@ -4,7 +4,7 @@ id: 5d1de9b2-b042-4c52-b4bf-12587733eee8
 
 # Graphics for Games 1: The 3D Frame Budget
 
-A film can spend hours drawing one frame. Market Maze gets 16.67 milliseconds, and the CPU and the graphics card both have to finish inside it. How do games fit?
+**The frame budget is the time one frame may take: 1000 / 60 = 16.67 ms at 60 frames per second, 33.33 ms at 30.**
 
 ## Before you start
 <!-- bite: 0a9d4360-a626-4088-a7c9-a4ac6cc9aa3e -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What the frame budget is in 3D
 <!-- bite: 1f4d90e1-0546-4b0d-8f26-d75d0a7cbe71 -->
 
-The **frame budget** is the time one frame may take: 1000 / 60 = 16.67 ms at 60 frames per second, 33.33 ms at 30. In 3D, two processors share it. The **CPU** runs the game and prepares the drawing (which objects, which materials, in what order). The **GPU**, the graphics card, does the drawing. They work at the same time, one frame apart, so the frame is as slow as the **slower** of the two.
+A film can spend hours drawing one frame. Market Maze gets 16.67 milliseconds, and the CPU and the graphics card both have to finish inside it. How do games fit? In 3D, two processors share it. The **CPU** runs the game and prepares the drawing (which objects, which materials, in what order). The **GPU**, the graphics card, does the drawing. They work at the same time, one frame apart, so the frame is as slow as the **slower** of the two.
 
 Real-time graphics is the art of **not doing work**: not drawing what can't be seen, not drawing detail nobody can make out, and faking the expensive things.
 

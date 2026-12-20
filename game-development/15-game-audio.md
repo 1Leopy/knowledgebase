@@ -4,7 +4,7 @@ id: 791362ec-e407-4271-bebd-aba195915f44
 
 # Game Audio
 
-Ada stomps a goat in silence, and players notice. How does a game play sounds, and keep music from drowning them?
+**Game audio is two kinds of sound.**
 
 ## Before you start
 <!-- bite: 0c1331fe-3871-4691-95ab-060fbb349036 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What game audio is
 <!-- bite: 01877936-b3d4-4447-981f-c6973e0d14ba -->
 
-Game audio is two kinds of sound. **Sound effects** (sfx) are short and triggered by events: a jump, a stomp, a coin. **Music** plays in the background, usually looping. Players want to turn each up or down on its own, so a game never sends sounds straight to the speakers. It sends them through **buses**: an sfx bus, a music bus, and a master bus they both feed.
+Ada stomps a goat in silence, and players notice. How does a game play sounds, and keep music from drowning them? **Sound effects** (sfx) are short and triggered by events: a jump, a stomp, a coin. **Music** plays in the background, usually looping. Players want to turn each up or down on its own, so a game never sends sounds straight to the speakers. It sends them through **buses**: an sfx bus, a music bus, and a master bus they both feed.
 
 ## Think of it like this
 <!-- bite: eb8b58ea-5943-4db4-8b78-e22d70b07144 -->

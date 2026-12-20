@@ -5,6 +5,8 @@ kind: interview-bank
 
 # Game Development Interview Questions: The Round
 
+**A game development interview round tests whether you can reason about a game's maths, frame time and physics on a whiteboard, and talk in depth about a game you shipped.**
+
 Game interviews are unusually technical and unusually concrete. Expect maths on a whiteboard, reasoning about frame time, and a portfolio conversation that goes deeper than in most software jobs, because in games "show me the thing you shipped" is the main signal.
 
 ## Maths and the loop

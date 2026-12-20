@@ -4,7 +4,7 @@ id: c7237cb4-a8ac-4965-8046-0bf6a3830faa
 
 # Installing and Setting Up Unity
 
-Unity is a big engine with an account, a launcher, several editor versions and a separate code editor. Which of those do we need, and how do we set them up before building anything?
+**Unity is a game engine you program in C#.**
 
 ## Before you start
 <!-- bite: 69eaf949-e36f-4277-ace3-e7d670945af1 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Unity is
 <!-- bite: 32970195-e02b-4a60-b79f-b75c197d88d1 -->
 
-**Unity** is a game engine you program in C#. It's behind most indie and mobile games and a lot of VR, and it's the engine with the most jobs. You build a scene from **GameObjects** and give them behaviour with **components**, many of them C# scripts you write.
+Unity is a big engine with an account, a launcher, several editor versions and a separate code editor. Which of those do we need, and how do we set them up before building anything? Unity is behind most indie and mobile games and a lot of VR, and it's the engine with the most jobs. You build a scene from **GameObjects** and give them behaviour with **components**, many of them C# scripts you write.
 
 Unity comes in pieces. **Unity Hub** is a small launcher that installs editor versions and opens projects. The **editor** is the engine itself, one version per project. **Modules** add the ability to build for a platform, such as the web. The personal licence is free below a revenue limit; check Unity's current terms when you sign up.
 

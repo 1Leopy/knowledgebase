@@ -4,7 +4,7 @@ id: 04fd4fd1-117e-40a5-9baf-0a21cb13ba83
 
 # What Game Development Actually Is
 
-You've played games all your life. But what is it, really, that the people who make them do all day, and why is game code so different from a website or a bank's software?
+**Game development is software engineering under a hard real-time constraint, in service of a subjective goal. Hard real-time: the game must draw a new picture every 16.67 ms, every time.**
 
 ## Before you start
 <!-- bite: a74adcb8-4c6a-44ef-b7ae-9521b0b0dffd -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What game development is
 <!-- bite: a874f8f6-d813-4c4a-9442-2014789dc330 -->
 
-Game development is **software engineering under a hard real-time constraint, in service of a subjective goal.** Hard real-time: the game must draw a new picture every 16.67 ms, every time. Subjective goal: the aim isn't to be correct but to be fun. Both halves are unusual, and between them they explain nearly every way game code differs from the rest of this vault.
+You've played games all your life. But what is it, really, that the people who make them do all day, and why is game code so different from a website or a bank's software? Subjective goal: the aim isn't to be correct but to be fun. Both halves are unusual, and between them they explain nearly every way game code differs from the rest of this vault.
 
 ## The 16-millisecond budget
 <!-- bite: 95dcc249-76ab-40c8-9eb5-c14c82c815d0 -->

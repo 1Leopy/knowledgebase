@@ -4,7 +4,7 @@ id: 650cf51d-e573-456c-b50f-887c327161fc
 
 # Game AI 2: Behaviour Trees and Utility
 
-The goat can find its way to Ada. But should it? Maybe it was just hit and should run home. Maybe there's a yam on a stall it would rather eat. How does a game character decide what to do?
+**Game AI is the code that decides what the characters the player doesn't control will do.**
 
 ## Before you start
 <!-- bite: 372fdbd2-1a32-403c-a9e8-fd4cdb581dd0 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What game AI is
 <!-- bite: ffbb73f2-d0e7-4cf5-bb3c-46b2f94ce8a2 -->
 
-**Game AI** is the code that decides what the characters the player doesn't control will do. It's almost all hand-written rules, not machine learning, and its goal isn't to win: it's to be **interesting to play against**. A goat that always takes the perfect path and never misses would be a goat nobody wants to play against.
+The goat can find its way to Ada. But should it? Maybe it was just hit and should run home. Maybe there's a yam on a stall it would rather eat. How does a game character decide what to do? Game AI is almost all hand-written rules, not machine learning, and its goal isn't to win: it's to be **interesting to play against**. A goat that always takes the perfect path and never misses would be a goat nobody wants to play against.
 
 And the player has to be able to *tell* what it's thinking. A goat that lowers its head and paws the ground before charging reads as smart; one that silently appears behind you reads as unfair. That's why so many game enemies shout "There he is!" The shout isn't for realism. It's so you can see the intelligence.
 

@@ -4,7 +4,7 @@ id: c3ee2e5d-067f-4217-8e9f-3a72232a8879
 
 # Physics Engines
 
-A crate of oranges falls off a stall, hits the floor, bounces, tips over and stops against Ada's leg. You could write that by hand. Now do it for a hundred crates, all hitting each other. What does a physics engine do that makes it possible?
+**A physics engine is a library that moves bodies for you: you describe each body's shape, mass and material, and every fixed step the engine applies forces, finds which shapes touch, and pushes them apart.**
 
 ## Before you start
 <!-- bite: 7a901c9b-798a-40f3-9705-249b6a55a90b -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a physics engine is
 <!-- bite: 3f7dba6e-f3f4-41ff-8087-60551cbda448 -->
 
-A **physics engine** is a library that moves **bodies** for you: you describe each body's shape, mass and material, and every fixed step the engine applies forces, finds which shapes touch, and pushes them apart. Three well-known ones: **Rapier** (Rust, with a JavaScript version, used in the Three.js lessons), **Box2D** (2D) and **PhysX** (inside Unity and Unreal). Godot has its own engine and can also use Jolt.
+A crate of oranges falls off a stall, hits the floor, bounces, tips over and stops against Ada's leg. You could write that by hand. Now do it for a hundred crates, all hitting each other. What does a physics engine do that makes it possible? Three well-known ones: **Rapier** (Rust, with a JavaScript version, used in the Three.js lessons), **Box2D** (2D) and **PhysX** (inside Unity and Unreal). Godot has its own engine and can also use Jolt.
 
 You give up some control: the engine decides exactly where things end up. That's why lesson 25 said to keep the player's movement out of it.
 

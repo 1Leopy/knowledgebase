@@ -4,7 +4,7 @@ id: 500de36a-0f8d-4ada-9b75-fd7db27cf7dd
 
 # The Fixed Timestep
 
-Delta time keeps speeds right. So why not pass each frame's `dt` to the physics? Because a jump would land differently on every computer.
+**A fixed timestep means the world always moves forward in steps of exactly the same length, usually 1/60 s, however fast or slow the screen draws.**
 
 ## Before you start
 <!-- bite: 675944d2-4815-41f7-8b82-82b5c4bc14eb -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a fixed timestep is
 <!-- bite: 0fe9ab49-4392-4984-8496-67af2911a959 -->
 
-A **fixed timestep** means the world always moves forward in steps of exactly the same length, usually 1/60 s, however fast or slow the screen draws. Drawing and simulating come apart: the screen draws when it can; the world steps on its own steady clock.
+Delta time keeps speeds right. So why not pass each frame's `dt` to the physics? Because a jump would land differently on every computer. Drawing and simulating come apart: the screen draws when it can; the world steps on its own steady clock.
 
 ## Think of it like this
 <!-- bite: d8822ef2-a3e5-4798-ae0d-19a5030db421 -->

@@ -4,7 +4,7 @@ id: e4f8571e-863f-486b-8c4c-afd34fe86fa6
 
 # Cameras
 
-The level is 1280 px wide and the screen 640. Which half does the player see, and how does the view follow Ada?
+**A camera in a 2D game is just a position: the level coordinate of the screen's top-left corner.**
 
 ## Before you start
 <!-- bite: c22aff91-6237-468a-8d89-735af420c734 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a camera is in a 2D game
 <!-- bite: 41295ebf-cc14-49b0-a272-e1837d52bae9 -->
 
-A **camera** in a 2D game is just a position: the level coordinate of the screen's top-left corner. Nothing in the world moves when the camera moves. The game draws everything shifted by the camera's position, so the window looks at a different part of the level.
+The level is 1280 px wide and the screen 640. Which half does the player see, and how does the view follow Ada? Nothing in the world moves when the camera moves. The game draws everything shifted by the camera's position, so the window looks at a different part of the level.
 
 ```ts
 screenX = levelX - camera.x;

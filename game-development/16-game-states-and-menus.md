@@ -4,7 +4,7 @@ id: 81575c03-211f-467c-b40b-8d4b3fe2a9ba
 
 # Game States and Menus
 
-The game starts on load and never ends. How do you add a title, pause and endings without flags everywhere?
+**A game's modes (often called game states or screens) are the big situations it can be in: the title screen, playing, paused, won, game over.**
 
 ## Before you start
 <!-- bite: d7d90d69-7f22-4fd4-b5e5-23fb9539c22d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What game states are
 <!-- bite: 04ec30d1-8e0c-4810-9fbc-9cc8666cb2e7 -->
 
-A game's **modes** (often called game states or screens) are the big situations it can be in: the title screen, playing, paused, won, game over. The game is in exactly one at a time, and events move it between them: pressing Enter on the title starts play, reaching the flag wins.
+The game starts on load and never ends. How do you add a title, pause and endings without flags everywhere? The game is in exactly one at a time, and events move it between them: pressing Enter on the title starts play, reaching the flag wins.
 
 That's a state machine again, the same idea as the goat, one level up. Writing it as a table of "in this mode, this event goes to that mode" keeps every screen change in one place.
 

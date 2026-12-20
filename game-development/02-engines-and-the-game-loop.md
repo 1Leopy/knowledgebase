@@ -4,7 +4,7 @@ id: eb5c15ca-84be-4bdb-8de3-27085459657d
 
 # Engines and the Game Loop
 
-Every game has 16.67 ms to make each frame. But what does it actually do in that time, over and over? And who writes that part: you, or an engine?
+**A game engine is ready-made software that handles the hard common parts of a game, and the game loop is the cycle every game repeats many times a second: read the player's input, update the world, draw the picture.**
 
 ## Before you start
 <!-- bite: e35b42cc-ba59-4055-9c6d-1814d19c974d -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What engines and the game loop are
 <!-- bite: a7699dd6-df4b-43d1-aebb-ad32c03b4c4b -->
 
-A **game engine** is ready-made software, such as Unity or Godot, that handles the hard common parts of a game like drawing, sound and physics, so you can focus on the game itself. The **game loop** is the cycle every game repeats many times a second: read the player's input, update the world, draw the picture. Every game on your phone, from a puzzle game to FIFA, runs this loop.
+Every game has 16.67 ms to make each frame. But what does it actually do in that time, over and over? And who writes that part: you, or an engine? Unity and Godot are engines: they handle drawing, sound and physics, so you can focus on the game itself. Every game on your phone, from a puzzle game to FIFA, runs this loop.
 
 ![The game loop: read input, update the world, draw the picture, then round again about 60 times a second](images/gd-game-loop.svg)
 
