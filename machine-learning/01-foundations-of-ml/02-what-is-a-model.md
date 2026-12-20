@@ -4,7 +4,7 @@ id: f46eb353-9800-4c4b-9e31-6b3968a7e38b
 
 # What Is a Model
 
-At the end of the last lesson we said that what machine learning ends up with is called a model. But what is a model?
+**A machine learning model is a rule that turns an input into an answer, whose numbers were learned from examples.**
 
 ## Before you start
 <!-- bite: 0c18e2b1-e0dc-484e-829f-61a2b8c28c59 -->
@@ -21,11 +21,11 @@ After this lesson you will be able to:
 ## What a model is
 <!-- bite: 8d3b43ff-1741-41fb-9b5d-b2bffceb2d89 -->
 
-Every morning Mama Put has to decide how many plates of jollof to cook. Over the years she has learned something like "on a normal day I sell about 71 plates, and rain takes about 15 off". She never wrote that down as a rule. She learned it from watching many days go by.
+At the end of the last lesson we said that what machine learning ends up with is called a model. But what is a model? Every morning Mama Put has to decide how many plates of jollof to cook. Over the years she has learned something like "on a normal day I sell about 71 plates, and rain takes about 15 off". She never wrote that down as a rule. She learned it from watching many days go by.
 
 That sentence in her head is a model. It takes something she knows (did it rain?) and gives an answer (how many plates). And the numbers in it, 71 and 15, weren't given to her by anyone. They came from experience.
 
-A machine learning model is the same thing, made by a computer: **a rule that turns an input into an answer, whose numbers were learned from examples.** This lesson takes it apart one piece at a time: the numbers, how they're learned, how the rule is used, and how we know it's any good.
+A machine learning model is the same thing, made by a computer. This lesson takes it apart one piece at a time: the numbers, how they're learned, how the rule is used, and how we know it's any good.
 
 ## Think of it like this
 <!-- bite: d039f20a-9315-4349-b94e-cd3d5f48c5c5 -->

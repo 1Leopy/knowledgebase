@@ -4,12 +4,12 @@ id: 187436d2-61b1-449f-a8c2-581915509757
 
 # What is AI, actually
 
-We hear AI and machine learning a lot, and people often use them as if they mean the same thing. They don't. So what is AI?
+**AI, short for artificial intelligence, simply means making a machine do things intelligently, the way a human would do them.**
 
 ## What AI is
 <!-- bite: 0bcbd5c7-8096-4820-a6c1-ffc9f3525317 -->
 
-AI, short for artificial intelligence, simply means making a machine do things intelligently, the way a human would do them. Recognising a face, playing chess, translating a sentence, deciding whether an email is spam: when a person does these, we call it thinking. When a machine does them, we call it AI.
+We hear AI and machine learning a lot, and people often use them as if they mean the same thing. They don't. So what is AI? Recognising a face, playing chess, translating a sentence, deciding whether an email is spam: when a person does these, we call it thinking. When a machine does them, we call it AI.
 
 ![Two panels. On the left a person reads an email with the subject "You have won 5 million naira!" and answers Spam: when a person does it, we call it thinking. On the right a computer reads the same email and gives the same answer: when a machine does it, we call it AI. Same job, same answer. AI is about what the machine does, not how it does it.](../images/ai-same-job.svg)
 

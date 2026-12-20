@@ -4,7 +4,7 @@ id: 2493958d-7f73-40f1-a109-c84dedbb5651
 
 # scikit-learn 2: Swapping Models, Scaling and Pipelines
 
-Your first model works. But how good is it really, and is it the best model for the job? This lesson answers both.
+**Swapping, scaling and pipelines are what scikit-learn's shared recipe makes easy: trying another model is a one-line change, data is prepared by steps with `fit` and `transform`, and those steps join a model in one pipeline.**
 
 ## Before you start
 <!-- bite: 5a7730b4-b449-4a04-b904-228e9e7b34f8 -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 - swap one model for another by changing one line, and compare them against a simple baseline;
 - explain what `transform` does, work out a scaler by hand, and join a scaler and a model into a pipeline.
 
-## What this lesson is about
+## What swapping, scaling and pipelines are
 <!-- bite: 5e794c8f-6d32-4d3f-bbcc-0e1fc79200cc -->
 
-Lesson 10 showed the recipe: make a model, `fit`, `predict`. This lesson shows why that recipe is so powerful. Three ideas, one after the other:
+Your first model works. But how good is it really, and is it the best model for the job? This lesson answers both. Lesson 10 showed the recipe: make a model, `fit`, `predict`. This lesson shows why that recipe is so powerful. Three ideas, one after the other:
 
 1. **A fair test**: score a model on days it has never seen, with one easy number.
 2. **Swapping**: because every model has `fit` and `predict`, trying a different model is a one-line change.

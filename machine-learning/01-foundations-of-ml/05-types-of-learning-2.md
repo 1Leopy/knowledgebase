@@ -4,7 +4,7 @@ id: 665df803-e609-43f2-a58f-c6f5f421b2e7
 
 # Types of Learning 2: Unsupervised Learning
 
-Supervised learning needs someone to write the answers down. But what if nobody did? That's unsupervised learning.
+**Unsupervised learning is learning from input data alone: the algorithm is given no answers (outputs).**
 
 ## Before you start
 <!-- bite: 726e717d-2b94-4d11-8748-bd9bb0acce59 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What unsupervised learning is
 <!-- bite: 0eaef7fd-26a9-4d85-a21f-2f788a94c93e -->
 
-In supervised learning we gave the algorithm the answers (outputs). In unsupervised learning we do not.
+Supervised learning needs someone to write the answers down. But what if nobody did? That's unsupervised learning. In supervised learning we gave the algorithm the answers (outputs). In unsupervised learning we do not.
 
 This uses only input data (known) and no known output data is given to the algorithm.
 

@@ -4,7 +4,7 @@ id: f9f1fbd2-7868-4f26-b596-a8545b6ad2a5
 
 # scikit-learn 1: Your First Model
 
-So far you've made Mama Put's model by hand. Now the computer does it, and the library you'll hear named for that everywhere is scikit-learn. But what is it?
+**scikit-learn (you import it as `sklearn`) is a free Python library with almost every classic machine learning model in it: linear regression, decision trees, k-nearest neighbours, clustering and many more.**
 
 ## Before you start
 <!-- bite: 75ac4a15-8c8b-4d03-9ec8-10b60904622f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What scikit-learn is
 <!-- bite: e57171fe-18aa-4c4e-83c8-2e263eb81d64 -->
 
-scikit-learn (you import it as `sklearn`) is a free Python library with almost every classic machine learning model in it: linear regression, decision trees, k-nearest neighbours, clustering and many more. You don't write the maths of each model yourself. You pick a model, give it your data, and it learns.
+So far you've made Mama Put's model by hand. Now the computer does it, and the library you'll hear named for that everywhere is scikit-learn. But what is it? You don't write the maths of each model yourself. You pick a model, give it your data, and it learns.
 
 Its big gift is that **every model is used the same way**. Learn how to use one, and you can use them all. That's what this lesson and the next are about.
 

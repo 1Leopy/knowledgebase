@@ -4,7 +4,7 @@ id: 1a40de71-3a12-44be-9dad-207800bb85c9
 
 # Types of Learning 1: What ML Is, and Supervised Learning
 
-Machine learning comes in types: supervised, unsupervised and more. But what are they, and how do you tell them apart?
+**Machine learning is a computer learning how to do a task from examples, instead of being given the rules.**
 
 ## Before you start
 <!-- bite: 7051d644-480e-4c52-afab-bee332513b6a -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What machine learning is
 <!-- bite: 48abf378-a45e-48a1-ae1f-ad8afed4adc5 -->
 
-You already know machine learning means learning from examples. Here's a fuller definition.
+Machine learning comes in types: supervised, unsupervised and more. But what are they, and how do you tell them apart? Here's a fuller definition.
 
 Machine learning is about extracting knowledge from data. It is also known as predictive analytics or statistical learning. ML teaches systems to think and understand like humans by learning from the data.
 
