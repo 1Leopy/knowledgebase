@@ -4,7 +4,7 @@ id: 6712e78c-3884-409d-9e48-287536b33d55
 
 # MCP in Production 1: Logging In as the Person
 
-Bayo says "order me two plates of jollof", and his assistant needs to act as *him*: his account, his orders, nothing more. So how does an AI assistant log in to our MCP server on someone's behalf, and what may it do once it has?
+**Running an MCP server in production means letting an AI assistant act for a real person, with that person's permissions and nothing more, while assuming the AI can be confused or tricked.**
 
 ## Before you start
 <!-- bite: d2d848cc-63ea-43de-abe8-b0d353eb3532 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running MCP in production means
 <!-- bite: 89961068-81e1-4a6d-80b4-4e3c288f7a78 -->
 
-**Running an MCP server in production means letting an AI assistant act for a real person, with that person's permissions and nothing more, while assuming the AI can be confused or tricked. The server's job is to make the worst thing a confused AI can do small, visible and undoable.** Building an MCP Server 1's server only read the menu. This one places orders with people's money, so every promise from Parts 3 and 4 has to hold here too, plus a few new ones that only exist because the caller is a model.
+Bayo says "order me two plates of jollof", and his assistant needs to act as *him*: his account, his orders, nothing more. So how does an AI assistant log in to our MCP server on someone's behalf, and what may it do once it has? **The server's job is to make the worst thing a confused AI can do small, visible and undoable.** Building an MCP Server 1's server only read the menu. This one places orders with people's money, so every promise from Parts 3 and 4 has to hold here too, plus a few new ones that only exist because the caller is a model.
 
 This is part 1 of 3. Here the assistant logs in as the person, and scopes limit it. Part 2 makes sure an AI never spends money on a guess; part 3 handles prompt injection, limits and an audit trail.
 

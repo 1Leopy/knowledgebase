@@ -4,7 +4,7 @@ id: bd69f3be-3b1a-4852-a854-92a53ac59423
 
 # Calling Other Services Safely 2: Circuit Breakers and Fallbacks
 
-Retries fix blips. But when the API is properly down for minutes, every event still waits out its 300 ms deadline, fails twice more, and adds its load to the wreckage. What if the caller simply stopped calling for a while — and what should it do instead?
+**A circuit breaker is a switch in the caller that stops calling a service for a while after too many failures, fails at once instead, and then tries again carefully with one trial call.**
 
 ## Before you start
 <!-- bite: 8c575021-e3ff-44a0-bf9a-1612ee8a4738 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a circuit breaker is
 <!-- bite: 25e33405-d626-4761-9838-217ca436dcbb -->
 
-**A circuit breaker is a switch in the caller that stops calling a service for a while after too many failures, fails at once instead, and then tries again carefully with one trial call.** Closed, calls go through. Five unwell failures in a row and it opens: every call fails immediately with `ErrOpen`, without touching the network. After a cool-down it goes half-open and lets exactly one trial call through; if that works, closed again; if not, open for another spell. Mama's version: after the tomato seller fails twice, don't send the boy a third time at 12:30 — use tinned tomatoes, and try the seller again later.
+Retries fix blips. But when the API is properly down for minutes, every event still waits out its 300 ms deadline, fails twice more, and adds its load to the wreckage. What if the caller simply stopped calling for a while — and what should it do instead? Closed, calls go through. Five unwell failures in a row and it opens: every call fails immediately with `ErrOpen`, without touching the network. After a cool-down it goes half-open and lets exactly one trial call through; if that works, closed again; if not, open for another spell. Mama's version: after the tomato seller fails twice, don't send the boy a third time at 12:30 — use tinned tomatoes, and try the seller again later.
 
 This is part 2 of 3. Install the breaker:
 

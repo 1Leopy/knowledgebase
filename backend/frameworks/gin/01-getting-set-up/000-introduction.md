@@ -9,14 +9,14 @@ id: 86581ad1-6a62-4a81-8121-1b8cb21b9be6
 ## Before you start
 <!-- bite: 7e636c1d-7a8d-4e64-a6a1-076108dd5dc4 -->
 
-Gin sits on Go, so this subject is easiest once Go is familiar ground. See [[languages/02-go/index|the Go course]] and [[backend/frameworks/net-http/index|net/http]], what Gin sits on.
+Gin sits on Go, so this subject is easiest once Go is familiar ground. See [[languages/02-go/index|the Go course]] and [[backend/frameworks/net-http/index|net/http]], what Gin sits on. Nothing needs installing for this lesson.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
+By the end of this lesson you can:
 
 1. Say in your own words what Gin adds to a Go backend.
 2. Name Gin's trade-off: helpers, in exchange for code that belongs to Gin.
 3. Describe the planned route, and tell which of it is still to write.
-4. Name the next step, 001, and what it will cover when written.
+4. Name the next step, 001, which sets up the Go toolchain, an editor and curl, the Mama Put project, and the PostgreSQL image, each with a check that it works.
 
 ## What Gin is
 <!-- bite: bd444d3b-6a13-4d59-bc09-20f159decf06 -->

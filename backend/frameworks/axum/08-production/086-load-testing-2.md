@@ -4,7 +4,7 @@ id: 1aeb0749-7907-4d80-bd5d-0fb1d04c33b7
 
 # Load Testing 2: Stress, Spikes, Soaks and WebSockets
 
-The lunch rush passed at 40 visits a second. But the radio mention will bring hundreds of new customers in one minute, all signing up at once, and the rider chat has never had more than a dozen conversations open. Where is Mama Put's limit, what happens past it, and what breaks only after hours?
+**A stress test raises the load past normal, step by step, to see what gives first and how.**
 
 ## Before you start
 <!-- bite: 9fe6a9c7-b04c-46de-8fe0-e42082154728 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What stress, spike and soak tests are
 <!-- bite: b6455f04-9686-4b92-9fbf-056fd08b3165 -->
 
-**A stress test raises the load past normal, step by step, to see what gives first and how. A spike test jumps to a very high load all at once, to see whether the system survives and how quickly it recovers. A soak test runs an ordinary load for hours, to catch the problems that grow slowly.** Together they answer three questions the lunch rush can't: where is the edge, what happens at the edge, and what happens over time.
+The lunch rush passed at 40 visits a second. But the radio mention will bring hundreds of new customers in one minute, all signing up at once, and the rider chat has never had more than a dozen conversations open. Where is Mama Put's limit, what happens past it, and what breaks only after hours? **A spike test jumps to a very high load all at once, to see whether the system survives and how quickly it recovers. A soak test runs an ordinary load for hours, to catch the problems that grow slowly.** Together they answer three questions the lunch rush can't: where is the edge, what happens at the edge, and what happens over time.
 
 This is part 2 of 2 on load testing. It uses the same environment, fakes and visit script as part 1.
 

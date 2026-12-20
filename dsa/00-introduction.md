@@ -11,14 +11,12 @@ id: 67576b84-37e2-4d65-a6f3-b7f37b7bb907
 
 You should be able to read a short program. [[programming-fundamentals/index|Programming Fundamentals]] teaches that starting point, and this subject assumes it rather than repeating how to code.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what data structures and algorithms are;
 - name the route through this subject, from measuring cost to containers, trees, graphs and classic methods;
 - say what you will have done by the end: pick the right container for a job, estimate how code slows down, and solve practice problems with a repeatable process;
 - say what to have ready before lesson 01: nothing to install here, and only the short-program reading above.
-
-Read the lessons in order. Measuring cost comes first, because everything after it uses that language. Short question banks sit beside many lessons in this subject. They are practice for after a lesson, not lessons in their own right.
 
 ## What data structures and algorithms are
 <!-- bite: 6cffa279-14dc-4e54-9b23-f99d5d8b0c1d -->
@@ -50,6 +48,8 @@ The lessons, in order:
 - **Extra techniques, read as needed:** **Amortised Analysis**; **Number Theory Basics**; **Leader / Majority**; **Max Slice**; **Bit Manipulation**; **Math and Geometry**.
 
 By the end you will be able to estimate how code slows down as input grows, pick the right container for a job, explain how trees and graphs store connected things, search and sort efficiently, and recognise common problem shapes.
+
+Read the lessons in order. Measuring cost comes first, because everything after it uses that language. Short question banks sit beside many lessons in this subject. They are practice for after a lesson, not lessons in their own right.
 
 ## Check your understanding
 <!-- bite: c22641e2-0b5b-4305-b407-f2f12527673e -->

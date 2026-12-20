@@ -4,7 +4,7 @@ id: 5e2e5ffd-4132-4592-98f6-fac4bed43d39
 
 # Background Jobs and Queues 1: Queues and a Worker
 
-Payments 3 ended with a hand-made sender loop. Mama now wants a receipt email after every payment, the hourly check on stuck payments, photo thumbnails, and refunds later. So what belongs in a job, where does the queue live, and how does a second program run the work?
+**A background job is a piece of work written down to be done later by another program, instead of inside the request that noticed it needed doing.**
 
 ## Before you start
 <!-- bite: addc4ba3-c2fa-4847-b806-4d1b60e249d7 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a background job is
 <!-- bite: fde67968-8c5d-4873-9a62-0bd34a8db996 -->
 
-**A background job is a piece of work written down to be done later by another program, instead of inside the request that noticed it needed doing.** The request's whole job becomes "write the job down"; a worker process picks jobs up, runs them, and marks them done — surviving restarts, deploys, and the worker being down for an hour, because the queue is a table, not a memory.
+Payments 3 ended with a hand-made sender loop. Mama now wants a receipt email after every payment, the hourly check on stuck payments, photo thumbnails, and refunds later. So what belongs in a job, where does the queue live, and how does a second program run the work? The request's whole job becomes "write the job down"; a worker process picks jobs up, runs them, and marks them done — surviving restarts, deploys, and the worker being down for an hour, because the queue is a table, not a memory.
 
 This is part 1 of 3. We choose the queue, build the store and the one door into it, put the receipt job inside the payment transaction, and start the worker. Part 2 adds delayed and scheduled kinds, a sweeper for lost enqueues, polite shutdown in depth, queue watching and tests. Part 3 makes schedules trustworthy.
 

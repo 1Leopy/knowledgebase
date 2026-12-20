@@ -4,7 +4,7 @@ id: e81aaec3-118d-45e9-93c5-dc9ae601f1bd
 
 # Bayesian Networks 2: Working Out Probabilities
 
-Bayesian Networks 1 drew the network and its tables. But how do we actually calculate a probability with it?
+**Inference in a Bayesian network is calculating a probability from it: multiplying each node's probability given its parents, and summing out the variables you don't know.**
 
 ## Before you start
 <!-- bite: 814f7c9a-df8c-4e27-995a-153f722a9a94 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## The burglary alarm network
 <!-- bite: 80e10b79-3dae-437c-9f32-55deba0ec8a7 -->
 
-Now we use the network and Bayes theorem on an example. The network has two causes (Burglary and Earthquake) that can set off an Alarm. When the Alarm sounds, John and Mary may call.
+Bayesian Networks 1 drew the network and its tables. But how do we actually calculate a probability with it? Now we use the network and Bayes theorem on an example. The network has two causes (Burglary and Earthquake) that can set off an Alarm. When the Alarm sounds, John and Mary may call.
 
 The arcs are: Burglary → Alarm, Earthquake → Alarm, Alarm → John Calls and Alarm → Mary Calls.
 

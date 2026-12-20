@@ -4,7 +4,7 @@ id: 8bd2f46d-c74d-409d-8444-5d63019e888f
 
 # Querying
 
-Cassandra answers the questions its tables were modelled for and refuses the rest, so how do you read a refusal and tell a partition read from a scan?
+**Querying in Cassandra is asking CQL, the Cassandra Query Language, for rows inside partitions the modelling named: give the partition key as an equality, optionally range the clustering columns that follow it in the primary key, and read the rows in the clustering order the table declared.**
 
 ## Before you start
 <!-- bite: 3b06ee26-7e1c-448c-9de1-62533b40acd3 -->
@@ -25,7 +25,7 @@ You need:
 ## What querying in Cassandra is
 <!-- bite: d12ed60c-7d5b-44b8-a3fb-544e7825195e -->
 
-**Querying in Cassandra is asking CQL, the Cassandra Query Language, for rows inside partitions the modelling named: give the partition key as an equality, optionally range the clustering columns that follow it in the primary key, and read the rows in the clustering order the table declared.** There is no join, no subquery and no general-purpose optimiser choosing between access paths. The primary key is the access path, which is why lesson 02 designed tables backwards from questions. A statement that asks across partitions without saying so is refused with a filtering warning, and a statement that insists on scanning must say `ALLOW FILTERING` out loud.
+Cassandra answers the questions its tables were modelled for and refuses the rest, so how do you read a refusal and tell a partition read from a scan? There is no join, no subquery and no general-purpose optimiser choosing between access paths. The primary key is the access path, which is why lesson 02 designed tables backwards from questions. A statement that asks across partitions without saying so is refused with a filtering warning, and a statement that insists on scanning must say `ALLOW FILTERING` out loud.
 
 ## Think of it like this
 <!-- bite: 48bb928b-ecd2-4cc8-87e1-267ac0d9d2d9 -->

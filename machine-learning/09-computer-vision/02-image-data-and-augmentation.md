@@ -4,7 +4,7 @@ id: c533c578-58a4-4bff-b6bd-eaee64155392
 
 # Image Data & Augmentation
 
-Image data needs a few extra preparation steps before training.
+**Preparing image data is cleaning and splitting it like any other data, plus steps only images need: consistent sizing, pixel value scaling, and augmentation.**
 
 ## What preparing image data involves
 <!-- bite: 0e899540-a791-435a-b1a5-b2df7cdeca9f -->

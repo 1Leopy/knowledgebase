@@ -11,7 +11,7 @@ id: 84c102ee-3e09-4e05-8352-f88c781c9d43
 
 The preparation is a willingness to ask two plain questions: how do we claim to know something, and what does a builder for everyone owe everyone. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what this subject is about, in one plain sentence;
 - name its two planned lessons and their order;

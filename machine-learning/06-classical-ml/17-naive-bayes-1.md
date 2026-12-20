@@ -4,7 +4,7 @@ id: 7d2becbe-6623-43a7-a00e-0fcfaeda496f
 
 # Naive Bayes 1: The Three Naive Bayes Classifiers
 
-KNN used distance and decision trees used questions. But can a model decide with probability instead? That's naive Bayes.
+**Naive Bayes classifiers predict a class using probability, looking at each feature on its own and collecting simple statistics for each class.**
 
 ## Before you start
 <!-- bite: bd228c71-9f6e-4173-9efb-aad57e8b2d9c -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What naive Bayes is
 <!-- bite: e51bedca-eef1-44cb-86fa-d5cef5315d72 -->
 
-Naive Bayes classifiers predict a class using probability. KNN used distance and decision trees used questions; naive Bayes looks at each feature on its own and collects simple statistics for each class.
+KNN used distance and decision trees used questions. But can a model decide with probability instead? That's naive Bayes. KNN used distance and decision trees used questions; naive Bayes looks at each feature on its own and collects simple statistics for each class.
 
 Next: why naive Bayes is so fast, then its three kinds.
 

@@ -4,7 +4,7 @@ id: 567c52f1-3a2c-4970-a4ba-a9188effcf5a
 
 # Training From Scratch vs. Fine-Tuning
 
-Training from scratch means starting from random weights, with no pretrained model.
+**Training from scratch means starting from random weights, with no pretrained model.**
 
 ## What training from scratch means
 <!-- bite: 4042d9ab-af6a-408e-947a-c48461b79bec -->

@@ -4,7 +4,7 @@ id: 66beaef5-b6d7-480b-8229-6d2bd3078321
 
 # From a Backend
 
-A backend pool assumes a server with many connections, so what replaces the pool when the database is a file, and how do parameters, guarded takes and migrations behave honestly?
+**Using SQLite from a backend is opening file connections inside your own processes, with no server, no network hop and no pool-side queue: each connection is library state in its process, writers serialize on the one file with busy refusals or waits, and values travel as bound parameters.**
 
 ## Before you start
 <!-- bite: 71b37c09-025a-4f91-8f35-7fe6d6c0c36c -->
@@ -25,7 +25,7 @@ You need:
 ## What using SQLite from a backend is
 <!-- bite: edc9e6ab-de16-4ce9-b34f-e69c0160839c -->
 
-**Using SQLite from a backend is opening file connections inside your own processes, with no server, no network hop and no pool-side queue: each connection is library state in its process, writers serialize on the one file with busy refusals or waits, and values travel as bound parameters.** The connection string is a file path. Authentication is the operating-system account's file permission. Session state (foreign keys on, busy timeout, registered functions) is re-established by each connection's own setup code, every time, because none of it lives anywhere else. That is not a diminished version of the server story; it is a different story, and this lesson teaches it as-is.
+A backend pool assumes a server with many connections, so what replaces the pool when the database is a file, and how do parameters, guarded takes and migrations behave honestly? The connection string is a file path. Authentication is the operating-system account's file permission. Session state (foreign keys on, busy timeout, registered functions) is re-established by each connection's own setup code, every time, because none of it lives anywhere else. That is not a diminished version of the server story; it is a different story, and this lesson teaches it as-is.
 
 ## Think of it like this
 <!-- bite: d2424ea5-5b20-4483-a568-a973e2b2cf86 -->
@@ -295,7 +295,7 @@ This lesson closes the SQLite subject. You are ready to operate it when you can,
 
 **Previous:** [[databases/engines/sqlite/09-operating-it|09 — Operating It]].
 
-**Close:** this lesson ends the SQLite subject. The honest next step is comparison: the [[databases/engines/index|database engines index]] lines this subject up against the other engines, each building the same Mama Put data layer, and the [[databases/12-operating-a-database|12 — Operating a Database]] theory remains underneath all of them.
+**Next:** none in this subject; the SQLite subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for another database you never run a server for, continue in [[databases/engines/dynamodb/index|DynamoDB]], or see the same data layer in documents with [[databases/engines/mongodb/index|MongoDB]].
 
 ## Related
 <!-- bite: 426b0307-cd8e-4b19-b190-5e318e20eac5 -->

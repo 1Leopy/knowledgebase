@@ -11,7 +11,7 @@ id: 158db6c4-931b-4626-a113-42376387f871
 
 The useful preparation is modest: picture a workplace you know and notice where things happen, where people walk, and where materials wait. If you have spent time with [[operations-research/index|Operations Research]], that neighbour subject may help, because it also makes decisions with limited resources, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what facility planning decides, at the level of place and of layout inside;
 - name the three linked parts the planned opening presents — location, layout and material handling;

@@ -4,7 +4,7 @@ id: 7ecdcbeb-eb8c-4869-bca1-1a04a9dbeea8
 
 # Structuring an Express App
 
-Everything we've built lives in one `server.ts`, and it's getting crowded. Express will happily run it like that forever. So how should the code be split up, and who decides? In Express, you do.
+**Structuring an app means deciding which code goes in which file, so that each file has one job and you can find, change and test things without reading everything.**
 
 ## Before you start
 <!-- bite: ac0e09b3-add9-41cc-990b-f6f9e41d664c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structuring an app is
 <!-- bite: cfb577e0-fa7b-4a7a-ad9e-f6a4d5a427c9 -->
 
-**Structuring an app means deciding which code goes in which file, so that each file has one job and you can find, change and test things without reading everything.** Express doesn't decide this for you. It will run a 2,000-line `server.ts` just as happily as a tidy project, so the structure is your job, and the earlier you do it, the cheaper it is.
+Everything we've built lives in one `server.ts`, and it's getting crowded. Express will happily run it like that forever. So how should the code be split up, and who decides? In Express, you do. Express doesn't decide this for you. It will run a 2,000-line `server.ts` just as happily as a tidy project, so the structure is your job, and the earlier you do it, the cheaper it is.
 
 In this lesson Mama Put API gets feature folders (`menu/`, `orders/`), three layers in each (routes, service, repository), and two files where there was one: `app.ts` builds the app and `server.ts` starts it.
 

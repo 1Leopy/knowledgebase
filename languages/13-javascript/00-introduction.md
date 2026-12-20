@@ -11,7 +11,7 @@ id: afc7415e-827d-4d1b-93e4-477bdba86fbf
 
 You should be able to open a terminal, create a folder, and write and run one small program in any language. If no language is familiar yet, a first language course such as [[languages/06-python/00-introduction|Introduction to Python]] will make the opening lessons easier, but nothing in lesson 01 assumes it.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 1. Say what JavaScript is for, in the browser and in Node, without naming a framework.
 2. Name the three runtime behaviours this course teaches first-class: how values convert, how objects inherit, and how the event loop orders work.

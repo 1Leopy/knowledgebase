@@ -11,6 +11,8 @@ id: 46c1e0e8-dcde-4690-8a32-52b3072c7f27
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know TypeScript yet; each lesson explains the TypeScript it uses. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
+By the end of this lesson you can:
+
 1. Say what Express is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API, from a first server to a production system.

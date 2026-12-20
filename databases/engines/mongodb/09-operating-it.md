@@ -4,7 +4,7 @@ id: c38f798d-22d2-4322-9192-4cc0fd67c2f7
 
 # Operating It
 
-A server that answered correctly at teaching scale must also answer at rush hour, so which budgets, thresholds and counters tell you it is bending before it breaks?
+**Operating MongoDB is running the server within stated budgets — connections, cache, query time — and reading its counters often enough to change a setting or an index before users change their minds about you.**
 
 ## Before you start
 <!-- bite: c17b8266-d18d-4890-a2eb-dc1b81ca6f41 -->
@@ -26,7 +26,7 @@ You need:
 ## What operating MongoDB is
 <!-- bite: 61b1d400-de0c-402c-b31a-be22d2b3eeeb -->
 
-**Operating MongoDB is running the server within stated budgets — connections, cache, query time — and reading its counters often enough to change a setting or an index before users change their minds about you.** The instruments are the server's own reports: status and statistics commands for sizes and connections, a profiler for slow operations, and per-index access counters for keep-or-drop verdicts. None of them tune anything by being read; each reading ends in one of three acts — accept the budget, change the setting, or change the query or index the counter indicted.
+A server that answered correctly at teaching scale must also answer at rush hour, so which budgets, thresholds and counters tell you it is bending before it breaks? The instruments are the server's own reports: status and statistics commands for sizes and connections, a profiler for slow operations, and per-index access counters for keep-or-drop verdicts. None of them tune anything by being read; each reading ends in one of three acts — accept the budget, change the setting, or change the query or index the counter indicted.
 
 ## Think of it like this
 <!-- bite: 632df512-837d-4866-b88c-edf15c667875 -->

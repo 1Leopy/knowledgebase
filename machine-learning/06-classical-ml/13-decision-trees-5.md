@@ -4,7 +4,7 @@ id: dddbb6aa-890e-4916-a643-ea774e31e6a8
 
 # Decision Trees 5: Gini Impurity and the Weekend Root Node
 
-Entropy is one way to pick the best split. But is there another? Yes: Gini impurity.
+**Gini impurity is the probability of incorrectly classifying a random data point in a node, so it measures how impure, or mixed, the node is.**
 
 ## Before you start
 <!-- bite: 64c97012-00ce-4133-a36e-8588760721e9 -->
@@ -20,9 +20,9 @@ After this lesson you will be able to:
 ## Gini Impurity
 <!-- bite: 359ea63b-85d9-4f26-bd3d-dbff5dfb2c51 -->
 
-Gini impurity is the probability of incorrectly classifying a random data point in the dataset. It measures the impurity or disorder of a node.
+Entropy is one way to pick the best split. But is there another? Yes: Gini impurity.
 
-It is the second way of choosing the best attribute (the first was entropy and information gain). It is the one CART uses.
+Gini impurity is the second way of choosing the best attribute (the first was entropy and information gain). It is the one CART uses.
 
 CART is back from [[machine-learning/06-classical-ml/09-decision-trees-1|Decision Trees 1]]: it's one of the three tree-building methods, the one that picks its splits with Gini instead of entropy.
 

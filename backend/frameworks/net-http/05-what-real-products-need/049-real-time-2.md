@@ -4,7 +4,7 @@ id: 322ab69c-acbe-434e-9c85-142f219b4572
 
 # Real-time Updates 2: Logins, Many Servers and Customers
 
-The kitchen tablet is connected to server A, but Paystack's webhook lands on server B — and B's hub has no screens. How does the tablet hear about it, and how does a browser stream log in at all?
+**A stream ticket is a short-lived, one-use key a logged-in screen trades its access token for, then presents in the stream URL instead.**
 
 ## Before you start
 <!-- bite: 0f7040d3-5dc9-4899-909d-5cd1facbd7db -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a stream ticket is
 <!-- bite: 6b9753d7-4c33-47b8-ab2e-7d2b5bab8d76 -->
 
-**A stream ticket is a short-lived, one-use key a logged-in screen trades its access token for, then presents in the stream URL instead.** A browser's `EventSource` cannot send an `Authorization` header, and a real token in a URL ends up in logs and history while still good for 15 minutes. A ticket in a URL is worth almost nothing: it works once, for 30 seconds, and the identity it carries is the one the token already proved.
+The kitchen tablet is connected to server A, but Paystack's webhook lands on server B — and B's hub has no screens. How does the tablet hear about it, and how does a browser stream log in at all? A browser's `EventSource` cannot send an `Authorization` header, and a real token in a URL ends up in logs and history while still good for 15 minutes. A ticket in a URL is worth almost nothing: it works once, for 30 seconds, and the identity it carries is the one the token already proved.
 
 This is part 2 of 2 on real-time updates. Part 1 built the stream on one server; here it logs in safely and spreads across servers over Redis pub/sub. The live feed stays a convenience on top of the truth — Postgres snapshots remain what makes a missed message impossible.
 

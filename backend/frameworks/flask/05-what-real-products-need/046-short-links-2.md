@@ -4,7 +4,7 @@ id: d7934d8f-409d-4470-b4e4-c43e20927219
 
 # Short Links 2: Hot Links, Click Counts and Many Servers
 
-Part 1 made every click read the link — and count it with a database write. A lunchtime promo is 300 clicks a second on one code. So how do redirects stop touching Postgres, and how do clicks get counted without a write apiece?
+**A hot key is one cache key that gets almost all the traffic, so the cache level in front of the database becomes the bottleneck itself.**
 
 ## Before you start
 <!-- bite: 917ea520-08c5-4014-aa29-5dee09e7e7f4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a hot key is
 <!-- bite: f6e47579-f06a-4b1d-a7cc-e53047bfa597 -->
 
-**A hot key is one cache key that gets almost all the traffic, so the cache level in front of the database becomes the bottleneck itself.** Caching fixes the average case; the hot key is the one case averages hide. The fix is another level *closer* — in each process's own memory — accepting a few seconds of divergence between processes.
+Part 1 made every click read the link — and count it with a database write. A lunchtime promo is 300 clicks a second on one code. So how do redirects stop touching Postgres, and how do clicks get counted without a write apiece? Caching fixes the average case; the hot key is the one case averages hide. The fix is another level *closer* — in each process's own memory — accepting a few seconds of divergence between processes.
 
 This is part 2 of 2. Local LRU, negative caching, write-behind clicks, and the flush loop's placement argued in Flask's own precedents.
 

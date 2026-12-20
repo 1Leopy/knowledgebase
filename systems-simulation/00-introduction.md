@@ -11,11 +11,11 @@ id: 826aae60-3c5a-4a54-97ed-26370d4a6c13
 
 No background is needed beyond school mathematics and basic probability. If probability feels rusty, [[mathematics/05-probability-statistics/index|probability and statistics]] is the place to refresh it first. Lesson 01 itself needs no background.
 
+By the end of this lesson you can:
+
 1. say what a system, a model and a simulation are, in plain words;
 2. name the broad parts of the route in order;
 3. say when trying ideas on a model is better than trying them on the real thing.
-
-Study route: start with lesson 01 and read in order. The early parts give the vocabulary everything else uses.
 
 ## What systems simulation is
 <!-- bite: b533d3d1-f662-45f3-ba60-a6e82ce36829 -->
@@ -49,6 +49,8 @@ The route has nine parts, followed by exam support. Read it in order.
 Checkpoint papers come after the queue, first-language and data/checking parts, and there is a question bank and mock exams. Use them after the lessons they cover, not instead of them.
 
 By the end you should be able to plan a study, simulate queues, make and test random numbers, build discrete-event models, choose input distributions, and check a model honestly.
+
+Study route: start with lesson 01 and read in order. The early parts give the vocabulary everything else uses.
 
 ## Check your understanding
 <!-- bite: eda33215-d778-4e42-a128-28dbeeae02b3 -->

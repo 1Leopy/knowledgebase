@@ -4,7 +4,7 @@ id: 2b795344-e5ab-4de3-8003-d10da39c5995
 
 # Input Validation 1: Describing Good Input
 
-Mama Put API now has clean services behind small interfaces, but its handlers still believe every word a client sends. A typo in a field name quietly becomes a price of 0, and a body the size of a library is read to the end. So how do we describe good input, and refuse everything else at the door?
+**Input validation means checking everything a request brings in (the body, the path, the query) at the door, before any of it reaches your rules or your data, and refusing it with a clear message if it's the wrong shape.**
 
 ## Before you start
 <!-- bite: 9fe4cac2-672a-4123-bd40-0c35d2588655 -->
@@ -26,7 +26,7 @@ Using the checks in every handler, for path and query values too, is [[backend/f
 ## What input validation is
 <!-- bite: 013ab70a-306c-4d4e-8ac4-699768e2a0e7 -->
 
-**Input validation means checking everything a request brings in (the body, the path, the query) at the door, before any of it reaches your rules or your data, and refusing it with a clear message if it's the wrong shape.**
+Mama Put API now has clean services behind small interfaces, but its handlers still believe every word a client sends. A typo in a field name quietly becomes a price of 0, and a body the size of a library is read to the end. So how do we describe good input, and refuse everything else at the door?
 
 Go's standard library gives you a JSON decoder that can be made strict, and a way to cap the body's size. For checking the values themselves, almost every Go team adds one package, `go-playground/validator`. This is part 1 of 2: we build the strict decoder and the value checks. Part 2 puts them in every handler.
 

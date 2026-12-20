@@ -4,7 +4,7 @@ id: 68681e20-e8e7-4f8c-b9d7-e8d556417d55
 
 # Production Config and Docker 1: Config, Health and Shutdown
 
-Every service reads its environment in a dozen places today: `os.environ["DATABASE_URL"]` here, a defaulted secret there. And nobody has asked what the server does when it's told to stop. So how do we check every setting once at start-up, say whether we're alive and ready, and shut down without dropping work?
+**Getting ready for production means the boring machinery starts, stops and reports honestly: configuration checked once, completely, before anything serves; health that distinguishes "alive" from "should receive traffic"; shutdown that finishes work instead of dropping it.**
 
 ## Before you start
 <!-- bite: e918b4af-16df-4602-a021-117d058403e2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What getting ready for production means
 <!-- bite: 21b3cbda-5696-402c-9869-8b807cfa8d88 -->
 
-**Getting ready for production means the boring machinery starts, stops and reports honestly: configuration checked once, completely, before anything serves; health that distinguishes "alive" from "should receive traffic"; shutdown that finishes work instead of dropping it.** None of it is a feature customers see, until the day it is the only thing standing between a deploy and an outage.
+Every service reads its environment in a dozen places today: `os.environ["DATABASE_URL"]` here, a defaulted secret there. And nobody has asked what the server does when it's told to stop. So how do we check every setting once at start-up, say whether we're alive and ready, and shut down without dropping work? None of it is a feature customers see, until the day it is the only thing standing between a deploy and an outage.
 
 This is part 1 of 3. Here: config, health, shutdown. Part 2 does least-power database users and the Dockerfile. Part 3 assembles the whole system in Compose.
 

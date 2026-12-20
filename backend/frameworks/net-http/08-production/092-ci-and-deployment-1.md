@@ -4,7 +4,7 @@ id: c149bf6a-6b3d-4a33-99bc-796752c0b7d0
 
 # CI and Deployment 1: A Pipeline That Checks Every Change
 
-Getting a change live today means: run the tests (if you remember), build the images on your laptop, copy them to the server somehow, SSH in, run the migrations by hand (if you remember), restart everything, and hope. What would it take for the careful way to be the only way — written down once, checked by a machine every time, with a quick way back if it goes wrong?
+**Continuous integration (CI) means every change is checked automatically — formatted, vetted, tested, scanned — the moment it's pushed, so a broken change is caught before it reaches anyone.**
 
 ## Before you start
 <!-- bite: 23119188-652f-4cc3-918a-5cc6a1b3408f -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What CI is
 <!-- bite: 4a015963-569c-4d0c-8622-6b44712863e1 -->
 
-**Continuous integration (CI) means every change is checked automatically — formatted, vetted, tested, scanned — the moment it's pushed, so a broken change is caught before it reaches anyone. Continuous deployment means that once a change passes, it's packaged and put live automatically, the same careful way every time, with a quick way back if it goes wrong.** Together they turn "deploying" from a nervous evening into something that happens several times a day without anyone holding their breath.
+Getting a change live today means: run the tests (if you remember), build the images on your laptop, copy them to the server somehow, SSH in, run the migrations by hand (if you remember), restart everything, and hope. What would it take for the careful way to be the only way — written down once, checked by a machine every time, with a quick way back if it goes wrong? **Continuous deployment means that once a change passes, it's packaged and put live automatically, the same careful way every time, with a quick way back if it goes wrong.** Together they turn "deploying" from a nervous evening into something that happens several times a day without anyone holding their breath.
 
 This is part 1 of 3. [[backend/frameworks/net-http/08-production/093-dns-and-tls|DNS and TLS]] comes between parts 1 and 2. [[backend/frameworks/net-http/08-production/094-ci-and-deployment-2|CI and Deployment 2]] prepares the server and deploys from CI; [[backend/frameworks/net-http/08-production/095-ci-and-deployment-3|CI and Deployment 3]] covers safe schema changes, rollbacks and upkeep.
 

@@ -4,7 +4,7 @@ id: 059b8a37-bb6c-4887-b1d5-9d37675f828b
 
 # Transactions and Isolation 1: Lost Updates and Consistent Reads
 
-The last plate now goes to exactly one customer. But that was one race, on one row, fixed with one `UPDATE`. What happens when two staff restock the same pot, or the kitchen reads two numbers that should agree?
+**Isolation is how much one transaction is allowed to see of the others running at the same time.**
 
 ## Before you start
 <!-- bite: b2e59e07-b580-4111-8c58-158bd03c82f0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What isolation is
 <!-- bite: 32973f44-9213-440f-a438-9375975fdfd7 -->
 
-**Isolation is how much one transaction is allowed to see of the others running at the same time. Postgres lets you choose a level per transaction: Read Committed (the default), Repeatable Read, or Serializable. The higher the level, the more it behaves as if each transaction ran alone, and the more often Postgres has to refuse one and ask you to try again.** A transaction makes its own changes all-or-nothing. Isolation is about everyone else's changes, arriving in the middle of yours.
+The last plate now goes to exactly one customer. But that was one race, on one row, fixed with one `UPDATE`. What happens when two staff restock the same pot, or the kitchen reads two numbers that should agree? **Postgres lets you choose a level per transaction: Read Committed (the default), Repeatable Read, or Serializable. The higher the level, the more it behaves as if each transaction ran alone, and the more often Postgres has to refuse one and ask you to try again.** A transaction makes its own changes all-or-nothing. Isolation is about everyone else's changes, arriving in the middle of yours.
 
 This is part 1 of 2. Here we fix two races that Read Committed allows, a lost restock and a double-edited order, and give the kitchen a summary whose numbers agree. Part 2 meets a rule no single row can protect, and Serializable.
 

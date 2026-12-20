@@ -4,7 +4,7 @@ id: 8c176a9e-ab09-4ea8-93fb-b6b1c126cdfe
 
 # Background Jobs and Queues 1: Queues and a Worker
 
-The webhook sender works: a loop, a table, a lease. But Mama now wants a receipt email after every payment, a reminder to anyone who hasn't paid in 15 minutes, a thumbnail for every dish photo, and an hourly check on payments nobody heard back about. Five more little loops, each with its own bugs? How does work nobody is waiting for get done later — safely, however many times it runs, and together with the change it belongs to?
+**A background job is work the server writes down to do later, instead of doing it while the customer waits: sending a receipt, shrinking a photo, checking on a payment.**
 
 ## Before you start
 <!-- bite: 989698db-26bf-4c90-8e74-8ba6afb1ebab -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a background job is
 <!-- bite: fc17ba2a-2caf-4f37-93ed-7a52edd12a4f -->
 
-**A background job is work the server writes down to do later, instead of doing it while the customer waits: sending a receipt, shrinking a photo, checking on a payment. A queue is where those jobs wait, and a worker is a separate program that takes them one by one and does them, trying again when something fails.** In this subject the jobs wait in PostgreSQL, the database we already have, so a job can be added in the same transaction as the change it's about. A payment and its receipt job are saved together, or not at all.
+The webhook sender works: a loop, a table, a lease. But Mama now wants a receipt email after every payment, a reminder to anyone who hasn't paid in 15 minutes, a thumbnail for every dish photo, and an hourly check on payments nobody heard back about. Five more little loops, each with its own bugs? How does work nobody is waiting for get done later — safely, however many times it runs, and together with the change it belongs to? **A queue is where those jobs wait, and a worker is a separate program that takes them one by one and does them, trying again when something fails.** In this subject the jobs wait in PostgreSQL, the database we already have, so a job can be added in the same transaction as the change it's about. A payment and its receipt job are saved together, or not at all.
 
 This is part 1 of 3 on background jobs. Here: what belongs in a job, why the queue lives in Postgres, the one door into it, and the work itself as plain functions. [[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]] adds the jobs inside their transactions and builds the worker program; [[backend/frameworks/axum/05-what-real-products-need/045-background-jobs-3|Background Jobs 3]] runs them later and on a timetable, stops them politely, and tests them.
 

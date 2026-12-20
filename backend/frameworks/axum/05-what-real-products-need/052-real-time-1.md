@@ -4,7 +4,7 @@ id: be009213-6a51-4800-b9b7-918c354907a0
 
 # Real-time Updates 1: A Stream for the Kitchen
 
-The kitchen tablet on the wall would have to ask "any new orders?" every few seconds, all day — hundreds of requests an hour, nearly all answering "nothing new", and still a few seconds late. How does a server *tell* a screen the moment something changes, instead of waiting to be asked?
+**Real-time updates means the server tells the client the moment something changes, instead of the client asking again and again.**
 
 ## Before you start
 <!-- bite: e015e14a-69c5-4733-bdb8-90f481d82056 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What real-time updates are
 <!-- bite: d72b1ab4-e97e-409e-80b4-6cd83d0f7dfc -->
 
-**Real-time updates means the server tells the client the moment something changes, instead of the client asking again and again.** The kitchen screen at Mama Put shouldn't ask "any new orders?" every few seconds all day; it should be *told* when an order is paid. The usual tools are **server-sent events (SSE)**, one long HTTP response that the server keeps adding to, and **WebSockets**, a connection both sides can talk on. Axum has both built in.
+The kitchen tablet on the wall would have to ask "any new orders?" every few seconds, all day — hundreds of requests an hour, nearly all answering "nothing new", and still a few seconds late. How does a server *tell* a screen the moment something changes, instead of waiting to be asked? The kitchen screen at Mama Put shouldn't ask "any new orders?" every few seconds all day; it should be *told* when an order is paid. The usual tools are **server-sent events (SSE)**, one long HTTP response that the server keeps adding to, and **WebSockets**, a connection both sides can talk on. Axum has both built in.
 
 This is part 1 of 2. Here we choose SSE for the kitchen and build the stream on one server. [[backend/frameworks/axum/05-what-real-products-need/053-real-time-2|Real-time Updates 2]] logs a browser in with a one-use ticket, carries the news between servers with Postgres's `NOTIFY`, and adds a WebSocket for Ada's order.
 

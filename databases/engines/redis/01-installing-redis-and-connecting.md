@@ -4,7 +4,7 @@ id: d5d55d08-e698-4166-a7ba-aa648198cdb9
 
 # Installing Redis and Connecting
 
-Redis keeps its data in memory and answers in microseconds, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything?
+**Redis is an in-memory data-structure store: a server program that keeps every key in memory and answers commands over a network connection.**
 
 ## Before you start
 <!-- bite: 1616fa38-986a-43b3-bfd8-192bd9788677 -->
@@ -29,7 +29,7 @@ You do not need a programming language for this lesson.
 ## What Redis is
 <!-- bite: 5b2ccbf9-f8e0-4faf-bc16-cc1b840cf068 -->
 
-**Redis is an in-memory data-structure store: a server program that keeps every key in memory and answers commands over a network connection.** Your terminal, and later your backend app, send it commands in RESP (REmote Serialisation Protocol), the text-and-length wire format every client speaks. On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The project it will hold beside the main database is the Mama Put fast lane: the menu cache, login sessions, rate-limit counters, the dish leaderboard and the order-events stream. The orders themselves stay in PostgreSQL, the system of record this vault's [[databases/engines/postgresql/index|PostgreSQL subject]] owns; lesson 02 says plainly where Redis helps Mama Put and where it must not pretend to be that record.
+Redis keeps its data in memory and answers in microseconds, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything? Your terminal, and later your backend app, send it commands in RESP (REmote Serialisation Protocol), the text-and-length wire format every client speaks. On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The project it will hold beside the main database is the Mama Put fast lane: the menu cache, login sessions, rate-limit counters, the dish leaderboard and the order-events stream. The orders themselves stay in PostgreSQL, the system of record this vault's [[databases/engines/postgresql/index|PostgreSQL subject]] owns; lesson 02 says plainly where Redis helps Mama Put and where it must not pretend to be that record.
 
 This subject teaches the ideas of the [[databases/index|databases subject]] from Redis's side. The theory stays there; here you learn the commands, the type names, the traps and the exact words Redis uses back at you.
 

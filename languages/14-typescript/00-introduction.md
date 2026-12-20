@@ -11,7 +11,7 @@ id: 7afade87-7014-47e5-99fc-282b770cb25d
 
 You need working JavaScript first: values and `typeof` from [[languages/13-javascript/02-values-types-and-typeof|02 — Values, Types and typeof]], functions from [[languages/13-javascript/09-functions-scope-and-closures|09 — Functions, Scope and Closures]], and modules from [[languages/13-javascript/15-modules-esm-and-cjs|15 — Modules, ESM and CJS]]. [[languages/13-javascript/index|JavaScript]] teaches those. This subject assumes them and adds the checker on top.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what TypeScript adds to JavaScript and what it removes at run time
 - name where the checker earns its keep: functions, objects, unions and the boundaries where data enters

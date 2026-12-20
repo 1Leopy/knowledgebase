@@ -17,6 +17,8 @@ Before lesson 01, you will need:
 
 You do not need a programming language for lesson 01.
 
+By the end of this lesson you can:
+
 1. say what MySQL is for, in your own words;
 2. name the route through lessons 01 to 10;
 3. say what you will have built by the end of the subject;

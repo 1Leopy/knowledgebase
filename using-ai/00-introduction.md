@@ -13,6 +13,8 @@ This course is for someone who has never seriously used a chatbot and does not w
 
 Have one ordinary job in mind if you can: a letter, a document summary, an explanation. You do not need to attempt it here. Programmers who want to build with AI belong in a different subject; this one stays on the user side.
 
+By the end of this lesson you can:
+
 - say in your own words what this subject is for, and who it is for;
 - name the route from what a chatbot is to living with it;
 - say what you will be able to do by the end;

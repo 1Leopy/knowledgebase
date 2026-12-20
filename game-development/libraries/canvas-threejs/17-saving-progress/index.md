@@ -4,7 +4,7 @@ id: 695d0b19-34f7-496b-b63d-3514db48bb06
 
 # Saving Progress
 
-A personal best, and a refresh wipes it. How do we save so it survives updates and breakage?
+**`localStorage` is a small key–value store the browser keeps for each website, which lasts after the tab closes.**
 
 ## Before you start
 <!-- bite: 09bceec6-0668-4d98-9b9e-9b3655f6c887 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What localStorage is
 <!-- bite: d7060b72-8710-4adc-8b9a-e190ff562d30 -->
 
-`localStorage` is a small key–value store the browser keeps for each website, which lasts after the tab closes. It only stores strings, so the save goes in as JSON. `save.ts` never touches `localStorage` directly: it takes any object with `getItem` and `setItem`, so the tests can pass in a `Map` instead.
+A personal best, and a refresh wipes it. How do we save so it survives updates and breakage? `localStorage` only stores strings, so the save goes in as JSON. `save.ts` never touches `localStorage` directly: it takes any object with `getItem` and `setItem`, so the tests can pass in a `Map` instead.
 
 ## Where we stopped
 <!-- bite: a8a30089-1b0f-4f80-aeaa-b5305eaa5905 -->

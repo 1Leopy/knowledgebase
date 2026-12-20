@@ -4,7 +4,7 @@ id: 7d66cf65-2bae-40cf-aefa-e1c20ddd1341
 
 # Observability 1: Logs You Can Search
 
-Payments settle, orders move, webhooks fail — and right now all of it is `print` calls scattered through the code. So how do we write logs that can be searched, filtered, and followed across services, without leaking secrets?
+**Observability is being able to understand a system from the outside — from the signals it emits — without reading its code or logging in to it.**
 
 ## Before you start
 <!-- bite: feee9be8-15f4-4df5-aba8-6fc682049019 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What observability is
 <!-- bite: 42329470-ef63-4e5e-b107-be08f0b4cf5e -->
 
-**Observability is being able to understand a system from the outside — from the signals it emits — without reading its code or logging in to it. Its three signals are logs (what happened, one event at a time), metrics (how much, over time), and traces (where time went, one request at a time).** This lesson is logs; the next two are the other two.
+Payments settle, orders move, webhooks fail — and right now all of it is `print` calls scattered through the code. So how do we write logs that can be searched, filtered, and followed across services, without leaking secrets? **Observability's three signals are logs (what happened, one event at a time), metrics (how much, over time), and traces (where time went, one request at a time).** This lesson is logs; the next two are the other two.
 
 This is part 1 of 3. Here: structured logs, redaction, request logs, and one id across every service. Part 2 adds metrics. Part 3 adds traces and alerts.
 

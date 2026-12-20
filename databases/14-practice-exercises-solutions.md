@@ -195,6 +195,8 @@ LOG: database system is ready to accept connections
 
 **The mechanism is write-ahead logging: the log record reaches disk *before* the data page.** On restart, replay the log forward from the last checkpoint (redo), then undo anything uncommitted. **The same discipline as the atomic-write pattern in [[languages/06-python/15-files-and-io|files and I/O]]** — write elsewhere, flush, then make it visible — which is why that exercise and this one are the same idea at different scales.
 
+**Next:** the databases course closes here. Pick one engine to learn in depth from the [[databases/engines/index|engine subjects]]; [[databases/engines/postgresql/index|PostgreSQL]] is the default for a new backend.
+
 ## Related
 - [[databases/13-practice-exercises|the exercises]]
 - [[databases/index|the course]]

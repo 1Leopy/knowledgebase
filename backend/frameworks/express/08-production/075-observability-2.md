@@ -4,7 +4,7 @@ id: 058d7331-eed6-4f42-b67b-9b5fbf5ad9d9
 
 # Observability 2: Metrics
 
-Part 1's logs tell you what happened to Bayo's payment. But "how many payments failed in the last 5 minutes?" means counting thousands of lines. So how do we keep numbers about every request, cheaply, and graph them?
+**A metric is a number measured over time, like "requests per second" or "how long checkout takes".**
 
 ## Before you start
 <!-- bite: 731caa8f-eace-47b8-b87c-5db53144c30b -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a metric is
 <!-- bite: 4f898fd0-d9fb-4de2-ae77-ac3b816e4415 -->
 
-**A metric is a number measured over time, like "requests per second" or "how long checkout takes". Where a log line is one event, a metric sums up all of them at once.** "How many payments failed in the last 5 minutes?" is a metric question.
+Part 1's logs tell you what happened to Bayo's payment. But "how many payments failed in the last 5 minutes?" means counting thousands of lines. So how do we keep numbers about every request, cheaply, and graph them? **Where a log line is one event, a metric sums up all of them at once.** "How many payments failed in the last 5 minutes?" is a metric question.
 
 This is part 2 of 3. We define the metrics, fill them, serve them to Prometheus and ask it questions. Part 3 adds traces, to find *where* something is slow, and alerts.
 

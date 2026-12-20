@@ -4,7 +4,7 @@ id: d8109478-c139-4e80-a932-70c75a600056
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-In part 1 we built the tables, but the app still reads its lists. So how does a FastAPI app talk to Postgres, quickly and safely, without any other file noticing the change?
+**A repository on Postgres is the same storekeeper from Structuring a FastAPI App, with a real storeroom: it has exactly the methods the `MenuRepository` protocol promises (`list`, `find_by_id`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching a list.**
 
 ## Before you start
 <!-- bite: 47870bd4-e974-46a1-909a-4968f91630f9 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a repository on Postgres is
 <!-- bite: db4cc34e-f636-4d6a-8076-6fd601e7f66e -->
 
-A repository on Postgres is the same storekeeper from Structuring a FastAPI App, with a real storeroom: it has exactly the methods the `MenuRepository` protocol promises (`list`, `find_by_id`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching a list.
+In part 1 we built the tables, but the app still reads its lists. So how does a FastAPI app talk to Postgres, quickly and safely, without any other file noticing the change?
 
 This is part 2 of 3. We open the pool, write the menu repository, and see why the way values reach the SQL matters so much. Part 3 wires everything in (through FastAPI's lifespan, the pool's natural home) and fixes the last-plate race.
 

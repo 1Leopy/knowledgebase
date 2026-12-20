@@ -4,7 +4,7 @@ id: 0de9b60a-62c5-4d12-add1-e236f4069eda
 
 # Splitting Out a Microservice 1: Where to Cut
 
-Last Tuesday (pretend) the SMS provider was slow for an hour. The API's worker — receipts, delayed emails and partner webhooks to Okada Riders all in one program — filled with retries until the partner webhooks ran late. One provider's bad hour reached our delivery partner. What should be its own program, what should stay, and how do two programs keep from silently disagreeing about what happened?
+**A microservice is a small program that does one job for the system, owns its own data, and talks to the other programs only through messages and APIs, never by reaching into their code or their database.**
 
 ## Before you start
 <!-- bite: 8049de46-0807-4284-9504-e4d474f77d48 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What splitting out a microservice is
 <!-- bite: 9d9375b4-2624-4af3-9832-b1e92f79e55b -->
 
-**A microservice is a small program that does one job for the system, owns its own data, and talks to the other programs only through messages and APIs, never by reaching into their code or their database. Splitting one out means moving a job out of the main program into a service of its own, so its failures and its changes stay its own.** The hard part isn't writing the second program. It's making sure the two can never silently disagree about what happened.
+Last Tuesday (pretend) the SMS provider was slow for an hour. The API's worker — receipts, delayed emails and partner webhooks to Okada Riders all in one program — filled with retries until the partner webhooks ran late. One provider's bad hour reached our delivery partner. What should be its own program, what should stay, and how do two programs keep from silently disagreeing about what happened? **Splitting one out means moving a job out of the main program into a service of its own, so its failures and its changes stay its own.** The hard part isn't writing the second program. It's making sure the two can never silently disagree about what happened.
 
 This is part 1 of 4. Here we decide whether to split at all, lay out the programs, and prove the boundary. [[backend/frameworks/net-http/07-more-than-one-service/062-splitting-out-a-microservice-2|Splitting Out a Microservice 2]] designs the events and the outbox, [[backend/frameworks/net-http/07-more-than-one-service/063-splitting-out-a-microservice-3|Splitting Out a Microservice 3]] consumes them in JetStream, and [[backend/frameworks/net-http/07-more-than-one-service/064-splitting-out-a-microservice-4|Splitting Out a Microservice 4]] builds the notifications service itself.
 

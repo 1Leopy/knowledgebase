@@ -4,7 +4,7 @@ id: cab224d5-01d1-4f01-a01d-aa32e02e66ab
 
 # From a Backend
 
-The server-side budgets meet the client that spends them, so how does application code pool connections, guard its updates, refuse shaped attacks, and migrate documents safely?
+**Using MongoDB from a backend is holding a pooled connection to the server in each process, sending it typed parameters and guarded operations, and changing document shapes by expand-contract migrations recorded in a collection.**
 
 ## Before you start
 <!-- bite: 3aacea3d-11a6-4961-a759-d91007bdf7a1 -->
@@ -26,7 +26,7 @@ You need:
 ## What using MongoDB from a backend is
 <!-- bite: 733a9846-6c73-4dbd-b3ae-30e757719a75 -->
 
-**Using MongoDB from a backend is holding a pooled connection to the server in each process, sending it typed parameters and guarded operations, and changing document shapes by expand-contract migrations recorded in a collection.** The driver maintains the pool; your code decides its size, its timeouts and its retry behaviour, and those decisions multiply by process copies into the server budget lesson 09 counted. Documents reaching the server should already be the right types and the right shape: the server's validator from lesson 02 is the backstop, never the plan, and a value of the wrong type is refused in your code, where the refusal can say why.
+The server-side budgets meet the client that spends them, so how does application code pool connections, guard its updates, refuse shaped attacks, and migrate documents safely? The driver maintains the pool; your code decides its size, its timeouts and its retry behaviour, and those decisions multiply by process copies into the server budget lesson 09 counted. Documents reaching the server should already be the right types and the right shape: the server's validator from lesson 02 is the backstop, never the plan, and a value of the wrong type is refused in your code, where the refusal can say why.
 
 ## Think of it like this
 <!-- bite: 0c8c06ae-858b-4bb8-90ef-b02023c64e03 -->
@@ -300,7 +300,7 @@ You are ready to close the subject when you can, without looking:
 
 **Previous:** [[databases/engines/mongodb/09-operating-it|09 — Operating It]].
 
-This closes the MongoDB subject with no lesson after it. Read it beside the PostgreSQL subject to compare where each engine made the same Mama Put data layer easy, and where it made you pay.
+**Next:** none in this subject; the MongoDB subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for the same Mama Put data layer in rows, compare [[databases/engines/postgresql/index|PostgreSQL]], or spread across many machines with [[databases/engines/cassandra/index|Cassandra]].
 
 ## Related
 <!-- bite: 597bbb15-4ef3-4d82-aa9b-128b0b6483e8 -->

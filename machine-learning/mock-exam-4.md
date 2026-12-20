@@ -7,7 +7,9 @@ choose: 4
 
 # Machine Learning Mock Exam 4
 
-The fourth and last full practice paper in the format of the real SSG 535 exam, with new questions. It mixes the whole course the way a real paper does, including the topics from section 11 (self-organising maps, rational decision making, reinforcement learning and recommenders). Take it last, closed book, on paper, with a calculator, in one go.
+**Mock exam 4 is the fourth and last full practice paper in the format of the real SSG 535 exam, with new questions.**
+
+It mixes the whole course the way a real paper does, including the topics from section 11 (self-organising maps, rational decision making, reinforcement learning and recommenders). Take it last, closed book, on paper, with a calculator, in one go.
 
 **Instructions:** there are **6 questions**. Answer **any 4**. Each question carries 15 marks, so the paper is out of **60 marks**. Time allowed: **2 hours**; a mock exam can't be paused. Show your working: most of the marks are for the steps, not the final number. The worked answers and marking scheme open after you hand in; mark yourself against them honestly.
 

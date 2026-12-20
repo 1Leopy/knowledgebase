@@ -4,7 +4,7 @@ id: f1e31290-115d-4fab-bb13-0ae9754b0817
 
 # Modelling the Data
 
-MongoDB lets a dish carry its variants inside it and an order point at a dish instead, so which parts of Mama Put belong inside one document and which belong in a document of their own?
+**Modelling data in MongoDB is deciding, for each fact, whether it lives inside the document that is read with it or in a document of its own that other documents point at.**
 
 ## Before you start
 <!-- bite: 9d5e1f77-185d-4a46-8591-e5a977b3b910 -->
@@ -26,7 +26,7 @@ You need:
 ## What modelling data in MongoDB is
 <!-- bite: 45b08ef9-f7b0-4d94-a81a-acbcc73b9a3f -->
 
-**Modelling data in MongoDB is deciding, for each fact, whether it lives inside the document that is read with it or in a document of its own that other documents point at.** The server enforces far less than a relational schema does: there are no foreign keys to refuse a dangling reference, although a validator can refuse a document whose own fields break stated rules. The grouping choice, called the aggregate, is therefore your main correctness tool. Data inside one document changes as one unit; data copied across documents must be kept consistent by your code, or by a transaction in lesson 05.
+MongoDB lets a dish carry its variants inside it and an order point at a dish instead, so which parts of Mama Put belong inside one document and which belong in a document of their own? The server enforces far less than a relational schema does: there are no foreign keys to refuse a dangling reference, although a validator can refuse a document whose own fields break stated rules. The grouping choice, called the aggregate, is therefore your main correctness tool. Data inside one document changes as one unit; data copied across documents must be kept consistent by your code, or by a transaction in lesson 05.
 
 This is the Mama Put data layer taking its document shape: `customers`, `dishes`, `orders` and `payments`, the same four sets the PostgreSQL subject built as tables, with the same five customers, six dishes, eight orders and seven payments.
 

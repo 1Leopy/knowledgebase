@@ -4,7 +4,7 @@ id: e192c932-b5cf-4dd9-a9c0-ff399448af8a
 
 # Goats That Find Their Way
 
-The goat stands at its stall. Walking straight at Ada would leave it stuck against the first stall in the way. How does it find a way round?
+**`astar.ts` has one function, `findPath`.**
 
 ## Before you start
 <!-- bite: 7301ae75-04c6-4097-abbb-11f1dc1d5be8 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What astar.ts is
 <!-- bite: af141648-9688-4b1b-a5cd-4de7c1c2a197 -->
 
-`astar.ts` has one function, `findPath`. Given the market, a start cell and a goal cell, it returns the cells of a shortest path, stepping up, down, left or right along walkways, or `null` if no path exists.
+The goat stands at its stall. Walking straight at Ada would leave it stuck against the first stall in the way. How does it find a way round? Given the market, a start cell and a goal cell, it returns the cells of a shortest path, stepping up, down, left or right along walkways, or `null` if no path exists.
 
 **A*** searches outward from the start, but it always looks next at the cell with the smallest **f = g + h**. Here g is the number of steps taken to reach the cell, and h is a guess of the steps still to go: the **Manhattan distance**, columns apart plus rows apart. The guess is never more than the real distance, so the first time A* reaches the goal, its path is a shortest one.
 

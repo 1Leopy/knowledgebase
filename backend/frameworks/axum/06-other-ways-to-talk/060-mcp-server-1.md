@@ -4,7 +4,7 @@ id: 7369539c-f497-41e8-b962-4c2f2f2dec15
 
 # Building an MCP Server 1: Tools an AI Can Use
 
-gRPC gives our own programs typed calls, checked by the compiler on both sides. But Bayo's AI assistant knows none of our URLs, fields or envelopes. How does it find out what Mama Put can do, in words it understands, and then ask?
+**The Model Context Protocol (MCP) is a standard way for an AI assistant to find out what a service can do and then use it: it asks the service for its list of tools, reads what each one is for, and calls the ones that help answer the person's question.**
 
 ## Before you start
 <!-- bite: dab5e14e-2a5f-4057-b8ad-5b2c88a84e3c -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What MCP is
 <!-- bite: 276bfb0c-7c2e-47cd-91dd-2b5256065797 -->
 
-**The Model Context Protocol (MCP) is a standard way for an AI assistant to find out what a service can do and then use it: it asks the service for its list of tools, reads what each one is for, and calls the ones that help answer the person's question.** An MCP server is a program that offers those tools. Mama Put describes itself once, and every assistant that speaks MCP (Claude, code editors, and others) can look at its menu, without anyone writing special code for Mama Put. In Rust, the official library is **rmcp**.
+gRPC gives our own programs typed calls, checked by the compiler on both sides. But Bayo's AI assistant knows none of our URLs, fields or envelopes. How does it find out what Mama Put can do, in words it understands, and then ask? An MCP server is a program that offers those tools. Mama Put describes itself once, and every assistant that speaks MCP (Claude, code editors, and others) can look at its menu, without anyone writing special code for Mama Put. In Rust, the official library is **rmcp**.
 
 This is part 1 of 2 on building an MCP server. Here: why tools are not REST routes, the server and its instructions, two read-only tools, and errors written for a model. [[backend/frameworks/axum/06-other-ways-to-talk/061-mcp-server-2|Building an MCP Server 2]] adds a resource and a prompt, serves it over Streamable HTTP inside the Axum app, and tests it with a real client.
 

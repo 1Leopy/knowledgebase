@@ -4,7 +4,7 @@ id: 3e70fbcd-bd75-4935-9475-f95fe64133ec
 
 # SLOs and Chaos 1: How Reliable Is Reliable Enough
 
-"99.9% uptime" sounds impressive and means almost nothing. So how reliable does Mama Put actually need to be, how fast may it spend that reliability, and how do you know before customers do?
+**An SLI (service level indicator) is a measurement of what customers experience: the share of orders placed successfully and quickly, say.**
 
 ## Before you start
 <!-- bite: 4acb5981-ac36-4cde-9c7b-c9ab20385596 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What SLIs, SLOs and error budgets are
 <!-- bite: d5578650-0ef4-46ac-92ce-d36237fed9e2 -->
 
-**An SLI (service level indicator) is a measurement of what customers experience: the share of orders placed successfully and quickly, say. An SLO (service level objective) is the target for that measurement: 99.5% over 30 days. The gap between 100% and the SLO is the error budget: how much failure you can afford this month while still meeting the promise.** The budget is the point. While you have it, you may deploy risky things; when it's spent, you stop and fix reliability first. It turns "is it reliable enough?" from an argument into arithmetic.
+"99.9% uptime" sounds impressive and means almost nothing. So how reliable does Mama Put actually need to be, how fast may it spend that reliability, and how do you know before customers do? **An SLO (service level objective) is the target for that measurement: 99.5% over 30 days. The gap between 100% and the SLO is the error budget: how much failure you can afford this month while still meeting the promise.** The budget is the point. While you have it, you may deploy risky things; when it's spent, you stop and fix reliability first. It turns "is it reliable enough?" from an argument into arithmetic.
 
 This is part 1 of 2. Here: SLIs, targets, budgets, measurement and burn-rate alerts. Part 2 breaks things on purpose with Toxiproxy and checks the defences actually defend.
 

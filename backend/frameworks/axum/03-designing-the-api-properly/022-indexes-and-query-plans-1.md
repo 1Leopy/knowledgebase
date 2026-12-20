@@ -4,7 +4,7 @@ id: 5109e250-7c4f-443c-a738-b22988ed33f1
 
 # Indexes and Query Plans 1: Reading Mama Put's Plans
 
-[[backend/frameworks/axum/03-designing-the-api-properly/021-listing-4|Listing 2]] added an index and said it keeps the kitchen fast at 500,000 orders. But Mama Put has 40 orders, so nobody has seen it work. How do you know a query uses an index, and what does Postgres do when there isn't one?
+**A query plan is Postgres's step-by-step recipe for answering one query: which table to read, whether to use an index, how to sort, when to stop.**
 
 ## Before you start
 <!-- bite: c01ed254-0b55-40fd-b4d1-c498ce350298 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a query plan is
 <!-- bite: c6e82552-2305-40b6-b282-09ea51bf08b3 -->
 
-**A query plan is Postgres's step-by-step recipe for answering one query: which table to read, whether to use an index, how to sort, when to stop. Postgres works out several possible plans, guesses the cost of each from statistics about your data, and runs the cheapest. `EXPLAIN` shows the plan it chose; `EXPLAIN ANALYZE` runs it and shows what really happened.**
+[[backend/frameworks/axum/03-designing-the-api-properly/021-listing-4|Listing 2]] added an index and said it keeps the kitchen fast at 500,000 orders. But Mama Put has 40 orders, so nobody has seen it work. How do you know a query uses an index, and what does Postgres do when there isn't one? **Postgres works out several possible plans, guesses the cost of each from statistics about your data, and runs the cheapest. `EXPLAIN` shows the plan it chose; `EXPLAIN ANALYZE` runs it and shows what really happened.**
 
 This is part 1 of 2. Here we seed a big kitchen, read the plans for the kitchen's page, and find a question no index answers. Part 2 fixes it on a live table, removes an index nobody uses, and decides about search.
 

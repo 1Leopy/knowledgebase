@@ -4,7 +4,7 @@ id: cb0585a3-5db8-436f-989d-90b6e561b665
 
 # Input and Actions
 
-The browser reports keys whenever they happen, not when our steps run. How do we get held, pressed and released?
+**The `Input` class sits between the browser and the game: the browser tells it which keys went down and up, and the game asks it about actions.**
 
 ## Before you start
 <!-- bite: d3489929-a40f-4d9f-bdc6-e590d48bc92f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the Input class is
 <!-- bite: 830c5c9d-526c-4da1-bb69-6b30acff8ded -->
 
-`Input` sits between the browser and the game. The browser calls `keyDown` and `keyUp` with a key's `code` (such as `"Space"` or `"ArrowLeft"`); the game asks `isHeld`, `wasPressed` and `wasReleased` about actions. `event.code` names the physical key, so W, A and D work in the same place on any keyboard layout.
+The browser reports keys whenever they happen, not when our steps run. How do we get held, pressed and released? The browser calls `keyDown` and `keyUp` with a key's `code` (such as `"Space"` or `"ArrowLeft"`); the game asks `isHeld`, `wasPressed` and `wasReleased` about actions. `event.code` names the physical key, so W, A and D work in the same place on any keyboard layout.
 
 ## Where we stopped
 <!-- bite: a9f0f6a2-e4ea-4d50-ba75-f4c1965e6098 -->

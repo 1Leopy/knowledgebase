@@ -4,7 +4,7 @@ id: 702fbfbe-8e4b-4166-96c1-9e1e84ab6f48
 
 # Data with PostgreSQL 1: Tables and Migrations
 
-Mama Put API answers properly now, but everything lives in lists that vanish on every restart. So where should the menu and orders really live, and how do we build their tables the same way on every computer? In PostgreSQL, with migrations.
+**A database is a program that stores your app's data safely on disk, so it survives restarts, and lets many requests read and change it at once without stepping on each other.**
 
 ## Before you start
 <!-- bite: a8560ee6-2154-436b-a9f2-ab908b21cd79 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a database is
 <!-- bite: c7e17779-d642-4785-917e-68d76bb7d877 -->
 
-**A database is a program that stores your app's data safely on disk, so it survives restarts, and lets many requests read and change it at once without stepping on each other.** PostgreSQL (often just "Postgres") is one of the most trusted databases there is. Banks, governments and most of the startups you've heard of run on it.
+Mama Put API answers properly now, but everything lives in lists that vanish on every restart. So where should the menu and orders really live, and how do we build their tables the same way on every computer? In PostgreSQL, with migrations. PostgreSQL (often just "Postgres") is one of the most trusted databases there is. Banks, governments and most of the startups you've heard of run on it.
 
 This is part 1 of 3 on moving Mama Put API into Postgres. Here we start the database and build its tables. Part 2 connects the app and writes a real repository; part 3 solves the last-plate race with a transaction.
 

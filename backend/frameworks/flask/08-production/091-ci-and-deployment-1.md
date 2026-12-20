@@ -4,7 +4,7 @@ id: 01fea69d-4f42-4c93-9ded-ebfd100e35a7
 
 # CI and Deployment 1: A Pipeline That Checks Every Change
 
-Every change to Mama Put used to be checked by whoever remembered to run the tests. So how does each change get checked the same way, every time — and how do the images it produces get named so any of them can be deployed (or rolled back to) later?
+**CI (continuous integration) is running the full check suite automatically on every change, so a broken change is caught within minutes, by a machine, the same way every time.**
 
 ## Before you start
 <!-- bite: 423195c4-6a67-4602-aab2-d9c75c5d87f8 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What CI and CD are
 <!-- bite: 6a7c3b8f-c8e8-416f-88b9-629338ecd7b9 -->
 
-**CI (continuous integration) is running the full check suite automatically on every change, so a broken change is caught within minutes, by a machine, the same way every time. CD (continuous deployment/delivery) is the automated path that ships a passing change onward.** This lesson is the CI half plus image publishing; CI and Deployment 2 adds the deploy itself, and 3 makes it safe to run often.
+Every change to Mama Put used to be checked by whoever remembered to run the tests. So how does each change get checked the same way, every time — and how do the images it produces get named so any of them can be deployed (or rolled back to) later? **CD (continuous deployment/delivery) is the automated path that ships a passing change onward.** This lesson is the CI half plus image publishing; CI and Deployment 2 adds the deploy itself, and 3 makes it safe to run often.
 
 This is part 1 of 3. Here: the check pipeline, branch protection, and commit-tagged images. Next: the production server, Caddy, and deploying over SSH. Then: expand-and-contract, rollbacks, Dependabot, pipeline safety.
 

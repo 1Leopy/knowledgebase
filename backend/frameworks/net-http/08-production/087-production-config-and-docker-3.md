@@ -4,7 +4,7 @@ id: b75d3ea2-278c-488f-abc0-2f6c1da0cdb6
 
 # Production Config and Docker 3: The Whole System in Compose
 
-Production Config and Docker 1 gave each program checked settings, health endpoints and a polite shutdown, and [[backend/frameworks/net-http/08-production/086-production-config-and-docker-2|Production Config and Docker 2]] shrank what each program can do and ships in. But starting Mama Put is still a pile of `docker run`s and terminals, in an order that matters, behind no door at all. What would one command that starts everything, in order, with only one port open to the outside look like?
+**Docker Compose is one YAML file describing every container in a system — its image, settings, networks, volumes and start order — and one command, `docker compose up -d`, that starts them all, waits for the conditions between them, and keeps them running.**
 
 ## Before you start
 <!-- bite: 49d9c867-b171-4614-89fa-4fb30ce6114a -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What Docker Compose is
 <!-- bite: 53cefd92-1d17-41c3-9530-3e866dc400f0 -->
 
-**Docker Compose is one YAML file describing every container in a system — its image, settings, networks, volumes and start order — and one command, `docker compose up -d`, that starts them all, waits for the conditions between them, and keeps them running.** It is the difference between a list of errands and a recipe: written once, followed the same way every time, by anyone.
+Production Config and Docker 1 gave each program checked settings, health endpoints and a polite shutdown, and [[backend/frameworks/net-http/08-production/086-production-config-and-docker-2|Production Config and Docker 2]] shrank what each program can do and ships in. But starting Mama Put is still a pile of `docker run`s and terminals, in an order that matters, behind no door at all. What would one command that starts everything, in order, with only one port open to the outside look like? Docker Compose is the difference between a list of errands and a recipe: written once, followed the same way every time, by anyone.
 
 This is part 3 of 3. [[backend/frameworks/net-http/08-production/085-production-config-and-docker-1|Production Config and Docker 1]] checked the settings and the shutdown; [[backend/frameworks/net-http/08-production/086-production-config-and-docker-2|Production Config and Docker 2]] shrank each program's power and image. This part starts the whole system with one command. [[backend/frameworks/net-http/08-production/088-scaling-out-1|Scaling Out 1]] then runs three API copies behind the gateway it adds here.
 

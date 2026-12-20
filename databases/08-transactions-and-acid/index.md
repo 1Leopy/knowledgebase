@@ -4,7 +4,7 @@ id: dfd05b9f-299a-461f-8aa2-e5b573736893
 
 # Transactions and ACID
 
-You send money in a bank app — so what guarantees that the money leaving one account is the same money arriving in the other, even if the app crashes or two people act at once?
+**A transaction is a group of database changes that must all happen together or not at all, and ACID is the short name for the four promises it makes.**
 
 ## Before you start
 <!-- bite: 6f482701-ee1b-43f7-9260-4653b6c3bb85 -->
@@ -27,7 +27,7 @@ After this lesson you will be able to:
 ## What a transaction and ACID is
 <!-- bite: 18e120cc-92bb-45a8-8540-2730a1a0ff29 -->
 
-A transaction is a group of database changes that must all happen together or not at all. ACID is the short name for the four promises a transaction makes, about being complete, valid, kept separate from other work and saved safely. When you send money in a bank app, the money leaving your account and arriving in the other one is one transaction.
+You send money in a bank app — so what guarantees that the money leaving one account is the same money arriving in the other, even if the app crashes or two people act at once? The four promises are about being complete, valid, kept separate from other work and saved safely. The money leaving your account and arriving in the other one is one transaction.
 
 ![A transaction flow with one start and two endings: BEGIN starts the updates, COMMIT keeps every update, and ROLLBACK undoes every update.](../images/db2-08-transaction-flow.svg)
 

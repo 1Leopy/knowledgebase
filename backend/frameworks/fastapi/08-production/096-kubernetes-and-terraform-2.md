@@ -4,7 +4,7 @@ id: c02e2b25-1dfe-4bfe-a08d-c52249a1f90f
 
 # Kubernetes and Terraform 2: Mama Put on Kubernetes
 
-The cluster exists: three nodes, a load balancer, DNS. Now Mama Put itself has to run on it — spread across nodes, rolled out without dropping, stopped politely, scaled within its connection budget, and deployed by CI with a service account that can do almost nothing else. And then we're done: this is the last lesson of the FastAPI subject.
+**Kubernetes is a cluster operating system: you describe desired state (3 replicas of this image, spread across nodes, behind a Service), and controllers converge reality to it — scheduling pods, replacing dead ones, rolling versions, and removing terminated pods from DNS before they stop.**
 
 ## Before you start
 <!-- bite: 5a3c76cd-0edb-48c2-b45b-fd250826b9b9 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Kubernetes does
 <!-- bite: 18f6435a-285a-4675-b89d-a8bbf9231576 -->
 
-**Kubernetes is a cluster operating system: you describe desired state (3 replicas of this image, spread across nodes, behind a Service), and controllers converge reality to it — scheduling pods, replacing dead ones, rolling versions, and removing terminated pods from DNS before they stop.** Our Compose file described services on one machine; Kubernetes describes the same services as intentions the cluster keeps true across three.
+The cluster exists: three nodes, a load balancer, DNS. Now Mama Put itself has to run on it — spread across nodes, rolled out without dropping, stopped politely, scaled within its connection budget, and deployed by CI with a service account that can do almost nothing else. And then we're done: this is the last lesson of the FastAPI subject. Our Compose file described services on one machine; Kubernetes describes the same services as intentions the cluster keeps true across three.
 
 This is part 2 of 2, and the final lesson of the FastAPI subject. The same apps, images, probes and gateway logic move over almost unchanged — which is the point: the contracts built in earlier parts (readiness, DNS discovery, least-in-flight) were already the Kubernetes shape.
 

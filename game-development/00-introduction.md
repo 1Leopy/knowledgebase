@@ -11,6 +11,8 @@ id: 02f3452d-3eb5-4f1e-8dd3-aaae750c02c4
 
 Bring basic programming, covered by [[programming-fundamentals/index|Programming Fundamentals]], and some comfort with vectors, covered by [[mathematics/04-linear-algebra/index|Vectors]]. You do not need an engine before you start, because this core subject teaches every idea once, without any engine, and the tool subjects beneath it come later.
 
+By the end of this lesson you can:
+
 - say what game development is, in your own words;
 - name the frame budget problem in plain words;
 - name the parts of the core route in order;

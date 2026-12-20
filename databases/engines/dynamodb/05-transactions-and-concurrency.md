@@ -4,7 +4,7 @@ id: 64ce6f21-5fd0-4b43-8576-d5ed2951238e
 
 # Transactions and Concurrency
 
-Placing an order writes the order, its payment and the portions take together, so what makes those three writes land as one, and what refuses them as one?
+**A DynamoDB transaction is a set of writes the service applies together or not at all, each write optionally guarded by a condition expression evaluated against the item it touches.**
 
 ## Before you start
 <!-- bite: ed29c50c-4f44-4beb-86aa-4118e12d3c18 -->
@@ -26,7 +26,7 @@ You need:
 ## What transactions in DynamoDB are
 <!-- bite: d581a3d5-4aff-493f-8832-f4c4897e012a -->
 
-**A DynamoDB transaction is a set of writes the service applies together or not at all, each write optionally guarded by a condition expression evaluated against the item it touches.** `TransactWriteItems` accepts up to the documented $100$ items across tables in one request, including puts, updates and deletes, and either every condition passes and every write lands, or the request is cancelled and nothing lands. Reads have their own transactional form, `TransactGetItems`, grouping exact-key gets under transactional consistency, priced at double read units in the documented shape. What this is not: there are no isolation levels to choose, no rollback verb for a half-finished sequence outside the request, and no snapshot machinery of the MVCC kind. The transaction is the request; the boundary is exactly the boundary this lesson draws.
+Placing an order writes the order, its payment and the portions take together, so what makes those three writes land as one, and what refuses them as one? `TransactWriteItems` accepts up to the documented $100$ items across tables in one request, including puts, updates and deletes, and either every condition passes and every write lands, or the request is cancelled and nothing lands. Reads have their own transactional form, `TransactGetItems`, grouping exact-key gets under transactional consistency, priced at double read units in the documented shape. What this is not: there are no isolation levels to choose, no rollback verb for a half-finished sequence outside the request, and no snapshot machinery of the MVCC kind. The transaction is the request; the boundary is exactly the boundary this lesson draws.
 
 Concurrency outside an explicit transaction is handled the older DynamoDB way: one conditional write at a time, with the condition carrying the guard. `UpdateItem` with a condition that portions cover the take is atomic on its one item. Optimistic locking with a version attribute is the same idea stretched across a read-decide-write sequence: read the version, write only if the version still matches, and let the loser re-read and re-decide.
 

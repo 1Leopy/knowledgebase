@@ -4,7 +4,7 @@ id: e3e4447c-7148-48ce-adba-9c9d25ff9faf
 
 # CI and Deployment 1: A Pipeline That Checks Every Change
 
-Mama Put now starts with one command. But deploying it would still mean remembering to run the tests, building by hand, and hoping. So how does every change get checked, and built, before anyone has to trust it?
+**Continuous integration (CI) means every change is automatically checked (type-checked, tested, built) before it can join the main code.**
 
 ## Before you start
 <!-- bite: aad9fc69-492f-46d3-863c-6f869d031bd4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What CI and CD are
 <!-- bite: 10a61bd8-35ac-4e0a-bba2-2fd51b35eff6 -->
 
-**Continuous integration (CI) means every change is automatically checked (type-checked, tested, built) before it can join the main code. Continuous deployment (CD) means every change that passes is automatically put on the real servers, the same careful way every time, with a quick way back if it goes wrong.** Together they turn "deploying" from a nervous evening of typed commands into something that happens several times a day without anyone holding their breath.
+Mama Put now starts with one command. But deploying it would still mean remembering to run the tests, building by hand, and hoping. So how does every change get checked, and built, before anyone has to trust it? **Continuous deployment (CD) means every change that passes is automatically put on the real servers, the same careful way every time, with a quick way back if it goes wrong.** Together they turn "deploying" from a nervous evening of typed commands into something that happens several times a day without anyone holding their breath.
 
 This is part 1 of 3, on CI: the checks every change must pass, and the images built from what passes. Part 2 puts those images on a server. Part 3 covers database changes, rolling back, and keeping it all up to date.
 

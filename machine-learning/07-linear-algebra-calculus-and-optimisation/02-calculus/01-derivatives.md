@@ -4,7 +4,7 @@ id: bcb8a60e-4b6e-45d9-a6ad-9aa7c9675685
 
 # Derivatives
 
-A derivative is the slope of a function at a point.
+**A derivative is the slope of a function at a point.**
 
 ## What a derivative is
 <!-- bite: 1c07b078-a823-42c8-b15a-d0cbe49811d3 -->

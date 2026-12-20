@@ -11,7 +11,7 @@ id: 00eb36bb-382f-4050-918f-758ba721a335
 
 The preparation is modest: think of things that fail — a bulb, a pump, a battery — and notice that some are thrown away while others are repaired. If you have spent time with [[statistical-quality-control/index|Statistical Quality Control]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what reliability engineering predicts and improves, in one plain sentence;
 - distinguish lasting before failure from repair after it;

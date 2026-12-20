@@ -11,6 +11,8 @@ id: 1774959e-2511-4319-9777-862ca1ed886c
 
 You need basic arithmetic, basic algebra, and comfort reading a short program. That is all. No electronics and no physics beyond secondary school are assumed, and no equipment is needed, because exercises are done on paper or in a free logic simulator. [[programming-fundamentals/index|Programming Fundamentals]] is the companion for reading programs, and [[mathematics/index|Mathematics]] is where other maths topics are linked when lessons need them. One topic from another subject is worth reading early: how computers store negative numbers, in [[computer-architecture/02-data-representation|Data Representation]].
 
+By the end of this lesson you can:
+
 - say what this subject builds up, layer by layer;
 - name the stages and their order;
 - say what you need before the first lesson;

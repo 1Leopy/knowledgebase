@@ -4,7 +4,7 @@ id: 7ba3a389-c83f-4d40-a7ac-9b7096c46539
 
 # Installing and Setting Up net/http
 
-Every lesson in this subject adds to one app, the Mama Put API, written in Go. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route?
+**`net/http` is the package that comes with Go for answering web requests: you say "when someone asks for this address, run this function", and Go does the rest.**
 
 ## Before you start
 <!-- bite: 922d1612-ee64-4a75-8b3b-55c451e505ae -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What net/http is
 <!-- bite: 5d5c333a-d4ec-47ff-8a78-cb8c340d7877 -->
 
-**`net/http` is the package that comes with Go for answering web requests: you say "when someone asks for this address, run this function", and Go does the rest.** It is not a framework you download. It is part of Go's **standard library**, the packages that come with the language, so installing Go installs it.
+Every lesson in this subject adds to one app, the Mama Put API, written in Go. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route? `net/http` is not a framework you download. It is part of Go's **standard library**, the packages that come with the language, so installing Go installs it.
 
 Most languages need a framework on day one. Go doesn't, because it was made at Google for writing network servers, and `net/http` is good enough that many companies run it in production with nothing on top. So the only thing this subject really needs is Go itself.
 

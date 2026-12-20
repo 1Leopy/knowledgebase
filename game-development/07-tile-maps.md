@@ -4,7 +4,7 @@ id: b633fc74-3aef-4d90-b45e-faf362fafad8
 
 # Tile Maps
 
-Ada can jump, but she's falling through empty sky. How do you build a whole level without placing every block in code?
+**A tile map is a level made of equal squares called tiles, laid out on a grid, like floor tiles in a kitchen.**
 
 ## Before you start
 <!-- bite: bdbdac48-062a-4a44-a328-3dd5088b629e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a tile map is
 <!-- bite: 5dc873fb-1f6b-44a6-83f1-5594af85f0b4 -->
 
-A **tile map** is a level made of equal squares called **tiles**, laid out on a grid, like floor tiles in a kitchen. Each square is one kind of thing: rooftop, empty sky, a puff-puff, a goat's starting spot. Rooftop Runner's tiles are 32 × 32 pixels, and its first level is 40 tiles wide and 11 high.
+Ada can jump, but she's falling through empty sky. How do you build a whole level without placing every block in code? Each square is one kind of thing: rooftop, empty sky, a puff-puff, a goat's starting spot. Rooftop Runner's tiles are 32 × 32 pixels, and its first level is 40 tiles wide and 11 high.
 
 ## The level as text
 <!-- bite: 42f08296-ffb7-4d35-9dbf-d00cd9fcaf57 -->

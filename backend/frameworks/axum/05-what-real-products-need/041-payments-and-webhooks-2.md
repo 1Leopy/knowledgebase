@@ -4,7 +4,7 @@ id: 1a31a270-406d-4f08-a580-cec4dfdc90ba
 
 # Payments and Webhooks 2: Receiving Paystack's Webhook
 
-[[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] started the checkout and built `settle` so the news counts once — but the news itself hasn't arrived yet. How does Paystack's webhook prove it really came from Paystack, byte for byte, before we believe a word of it? And what stops the same good news, arriving three times at once, counting three times?
+**Checking a webhook means proving, on the exact bytes that arrived, that it came from the sender and was not changed on the way — before reading any of it.**
 
 ## Before you start
 <!-- bite: fd28ea3c-3b2e-4318-83e0-bcfdf07c3bb1 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What checking a webhook is
 <!-- bite: 2a75dcc4-8009-4708-8f8b-cb9b3c1224fc -->
 
-**Checking a webhook means proving, on the exact bytes that arrived, that it came from the sender and was not changed on the way — before reading any of it.** The signature covers bytes, not meanings: `{"event":"charge.success"}` and the same JSON with a space are different bytes with different signatures. So the handler keeps the body untouched, checks the stamp, and only then reads it.
+[[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] started the checkout and built `settle` so the news counts once — but the news itself hasn't arrived yet. How does Paystack's webhook prove it really came from Paystack, byte for byte, before we believe a word of it? And what stops the same good news, arriving three times at once, counting three times? The signature covers bytes, not meanings: `{"event":"charge.success"}` and the same JSON with a space are different bytes with different signatures. So the handler keeps the body untouched, checks the stamp, and only then reads it.
 
 This is part 2 of 3 on payments and webhooks. Here the route receives Paystack's news: signature first, duplicates skipped, the verify call as backup, and paid before cooked. [[backend/frameworks/axum/05-what-real-products-need/042-payments-and-webhooks-3|Payments and Webhooks 3]] turns around and sends our own signed webhooks to Okada Riders.
 

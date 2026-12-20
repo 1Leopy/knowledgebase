@@ -4,7 +4,7 @@ id: aa7ebb4c-be37-4203-b17d-e6408bb265e8
 
 # Production Config and Docker 3: The Whole System in Compose
 
-Each program is a sealed image — but Mama Put is twelve containers that must start in the right order, find each other by name, share volumes, keep secrets as files, and expose exactly one door. How does one file start all of it?
+**Docker Compose is one YAML file that describes a whole system of containers — their images, networks, volumes, secrets and start order — and one command that starts, stops and links them all.**
 
 ## Before you start
 <!-- bite: cc017e3a-3369-4b17-a858-72315a8e48bf -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Docker Compose is
 <!-- bite: d0a30934-f7bb-4f82-8f2e-09fca9d30e18 -->
 
-**Docker Compose is one YAML file that describes a whole system of containers — their images, networks, volumes, secrets and start order — and one command that starts, stops and links them all.** Each service is reached by its name, its data survives in volumes, and networks decide who may reach whom, so the file is both the startup script and the network diagram.
+Each program is a sealed image — but Mama Put is twelve containers that must start in the right order, find each other by name, share volumes, keep secrets as files, and expose exactly one door. How does one file start all of it? Each service is reached by its name, its data survives in volumes, and networks decide who may reach whom, so the file is both the startup script and the network diagram.
 
 This is part 3, the last of the production-config lessons. [[backend/frameworks/axum/08-production/092-production-config-and-docker-2|Part 2]] built the images. This part starts everything, sealed inside two networks with the gateway as the one door ahead of Caddy.
 

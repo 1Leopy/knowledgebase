@@ -4,7 +4,7 @@ id: e9a62418-04f7-4382-a1df-ad9d8e642044
 
 # Overfitting and Regularization 2: Regularization
 
-Overfitting and Regularization 1 showed a model memorising its training data. But how do we stop it? That's regularization.
+**Regularization is any change that makes memorising harder, so the model has to learn the general pattern instead.**
 
 ## Before you start
 <!-- bite: 28111268-35f1-45fd-ae35-3eaa4f02eb79 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What regularization is
 <!-- bite: 42982c44-e2f6-49ae-96ca-38f17824102b -->
 
-Overfitting and Regularization 1 showed the problem: a model that memorises its training data. Regularization is any change that makes memorising harder, so the model has to learn the general pattern instead. Some techniques change the loss, some change training, and some change the data.
+Overfitting and Regularization 1 showed a model memorising its training data. But how do we stop it? That's regularization. Overfitting and Regularization 1 showed the problem: a model that memorises its training data. Some techniques change the loss, some change training, and some change the data.
 
 Next: the first one, a penalty on large weights.
 

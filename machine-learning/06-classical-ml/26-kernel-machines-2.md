@@ -4,7 +4,7 @@ id: b97e4771-8c24-4376-9e0e-51f7a643b3b5
 
 # Kernel Machines 2: Support Vector Machines
 
-Kernel Machines 1 lifted the data so a straight line can split it. But which line? A support vector machine picks the one with the widest gap.
+**A support vector machine is a classifier that picks the separating line with the widest gap, the margin, between the classes.**
 
 ## Before you start
 <!-- bite: 31c41b90-7702-408a-b2ed-e4c09bb5cb3b -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a support vector machine is
 <!-- bite: 94a9f84c-5d46-4a6c-bb76-e02713930564 -->
 
-Kernel Machines 1 showed how a kernel lifts data so a straight line can separate it. A support vector machine is the classifier that picks that line: the one with the widest gap, the margin, between the classes.
+Kernel Machines 1 lifted the data so a straight line can split it. But which line? A support vector machine picks the one with the widest gap. Kernel Machines 1 showed how a kernel lifts data so a straight line can separate it.
 
 Next: kernels inside SVMs, then the margin in scikit-learn, then the SVM's rule in numbers.
 

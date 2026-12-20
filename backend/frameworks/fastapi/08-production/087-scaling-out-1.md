@@ -4,7 +4,7 @@ id: 145bfd9f-57d9-4d8d-96d4-bc6452fa3f64
 
 # Scaling Out 1: Three Copies Behind the Gateway
 
-One API copy handled lunch. Mama is opening two more branches, and Load Testing 2 found the breakpoint at 200 requests a second for *one* copy. So how do three copies share one name, stay healthy, and get replaced one at a time?
+**Scaling out means running several copies of the same program behind one name, so capacity grows by adding copies rather than by making one copy bigger — and losing one copy degrades service instead of ending it.**
 
 ## Before you start
 <!-- bite: 3e7651d0-da73-4012-bc8d-c733dc79f1de -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What scaling out means
 <!-- bite: 2219dec9-d163-4cba-a8ca-10371d74f865 -->
 
-**Scaling out means running several copies of the same program behind one name, so capacity grows by adding copies rather than by making one copy bigger — and losing one copy degrades service instead of ending it.** Stateless requests (our whole API, by design since the sessions-are-tokens lessons) can land on any copy. Long-lived ones (streams, sockets) stay where they opened and reconnect elsewhere when that copy goes.
+One API copy handled lunch. Mama is opening two more branches, and Load Testing 2 found the breakpoint at 200 requests a second for *one* copy. So how do three copies share one name, stay healthy, and get replaced one at a time? Stateless requests (our whole API, by design since the sessions-are-tokens lessons) can land on any copy. Long-lived ones (streams, sockets) stay where they opened and reconnect elsewhere when that copy goes.
 
 This is part 1 of 2. Here: three copies, gateway discovery/checking/choosing, and one-at-a-time replacement. Part 2 audits everything that assumed one copy: metrics, connection budgets, photos, gRPC, per-copy state.
 

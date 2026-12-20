@@ -4,7 +4,7 @@ id: 8e73623b-9b11-4df7-af1e-ef477e21023d
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-In part 1 we built the tables, but the app still reads its arrays. So how does an Express app talk to Postgres, quickly and safely, without any other file noticing the change?
+**A repository on Postgres is the same storekeeper from Structuring an Express App, with a real storeroom: it has exactly the functions `MenuRepository` promises (`list`, `findById`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching an array.**
 
 ## Before you start
 <!-- bite: d1d7a42f-72df-4ad6-8b90-c6e0fa114075 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a repository on Postgres is
 <!-- bite: c726296c-4191-4d79-901a-e387996731b4 -->
 
-A repository on Postgres is the same storekeeper from Structuring an Express App, with a real storeroom: it has exactly the functions `MenuRepository` promises (`list`, `findById`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching an array.
+In part 1 we built the tables, but the app still reads its arrays. So how does an Express app talk to Postgres, quickly and safely, without any other file noticing the change?
 
 This is part 2 of 3. We open the pool, write the menu repository, and see why the way values reach the SQL matters so much. Part 3 wires everything in and fixes the last-plate race.
 

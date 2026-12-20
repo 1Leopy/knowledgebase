@@ -4,7 +4,7 @@ id: c04147c6-78fb-4fcd-be37-965e2534e254
 
 # GraphQL 2: N+1, Errors and Limits
 
-GraphQL 1 built the schema from Rust types and served Ada's order screen in one request. But a harmless-looking list query could run 21 queries, the errors arrive inside a 200, and nothing yet stops a client asking for a hundred of everything. How do we batch the work, keep REST's error words, and refuse queries that ask for too much?
+**The N+1 problem is fetching a list of N things with one query, then N more queries, one per item, for something each item needs.**
 
 ## Before you start
 <!-- bite: 841d0f23-9a09-4d7e-8167-83ac3cbb6fc0 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the N+1 problem is
 <!-- bite: 0e79ee24-2188-44e9-9c06-4609c4a767e4 -->
 
-**The N+1 problem is fetching a list of N things with one query, then N more queries, one per item, for something each item needs.** Twenty orders and their dishes are 21 queries for one small screen. A **dataloader** is the fix: it gathers every "load this dish" made at nearly the same moment and turns them into one query.
+GraphQL 1 built the schema from Rust types and served Ada's order screen in one request. But a harmless-looking list query could run 21 queries, the errors arrive inside a 200, and nothing yet stops a client asking for a hundred of everything. How do we batch the work, keep REST's error words, and refuse queries that ask for too much? Twenty orders and their dishes are 21 queries for one small screen. A **dataloader** is the fix: it gathers every "load this dish" made at nearly the same moment and turns them into one query.
 
 This is part 2 of 2 on GraphQL. Here: the dataloader, errors at 200, depth and complexity limits, the schema as a checked file, and testing through the app and below it.
 

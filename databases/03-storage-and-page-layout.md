@@ -4,7 +4,7 @@ id: c982b815-8982-4f49-a99b-5c5ee44f1844
 
 # Storage and Page Layout
 
-Your table has a million rows — so where on disk do those rows actually sit, and why does that decide what a query costs?
+**Storage and page layout is how a database actually keeps its tables on disk.**
 
 ## Before you start
 <!-- bite: c937be04-923c-40e2-8745-e8ec3c3d5324 -->
@@ -23,7 +23,7 @@ By the end, you should be able to:
 ## What storage and page layout is
 <!-- bite: 36a22f53-ae62-46e8-ad71-31744ca5e5d7 -->
 
-Storage and page layout is how a database actually keeps its tables on disk. It does not save one row at a time. It packs rows into fixed-size blocks called pages and reads and writes whole pages. Knowing this explains why some queries are fast and others are slow.
+Your table has a million rows — so where on disk do those rows actually sit, and why does that decide what a query costs? A database does not save one row at a time. It packs rows into fixed-size blocks called pages and reads and writes whole pages. Knowing this explains why some queries are fast and others are slow.
 
 ![A 64-byte slotted page in two states: before compaction Bob sits at bytes 56 to 59 with a 5-byte hole after him and 40 free bytes, and after compaction Bob sits at bytes 61 to 64 with 45 free bytes in one piece.](images/db2-03-page-layout.svg)
 

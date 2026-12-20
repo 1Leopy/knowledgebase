@@ -4,7 +4,7 @@ id: 3be65af7-6c7f-4157-ae11-a8c7d8dd8067
 
 # Idempotency 2: Replays, Races and a Database Backstop
 
-[[backend/frameworks/axum/04-who-can-do-what/036-idempotency-1|Idempotency 1]] claimed the key in the store — but a claim alone answers nobody. How does middleware turn that claim into "run once, save, replay", "wait", or "that's a different request"? And what stops a second order when the server dies between placing it and saving the answer?
+**Answering a retry means deciding, from the claim one request left behind, which of four things this request gets: the old behaviour (it takes no part), a fresh run whose answer is saved, the saved answer replayed, or a refusal.**
 
 ## Before you start
 <!-- bite: 71524f4b-85cf-4860-a39e-004ae8d0eccd -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What answering a retry is
 <!-- bite: 77dae1a4-1c45-4ffd-a08c-6b84c7f50784 -->
 
-**Answering a retry means deciding, from the claim one request left behind, which of four things this request gets: the old behaviour (it takes no part), a fresh run whose answer is saved, the saved answer replayed, or a refusal.** A retry that arrives while the first request still runs is told to wait. A refusal frees the key, because nothing happened and running again is safe. And because the order and the saved answer are two different writes, a second, dumber guard in the database itself makes two orders impossible whatever the middleware does.
+[[backend/frameworks/axum/04-who-can-do-what/036-idempotency-1|Idempotency 1]] claimed the key in the store — but a claim alone answers nobody. How does middleware turn that claim into "run once, save, replay", "wait", or "that's a different request"? And what stops a second order when the server dies between placing it and saving the answer? A retry that arrives while the first request still runs is told to wait. A refusal frees the key, because nothing happened and running again is safe. And because the order and the saved answer are two different writes, a second, dumber guard in the database itself makes two orders impossible whatever the middleware does.
 
 This is part 2 of 2 on idempotency. Here the middleware goes on v2's orders, the phone app's half of the promise is spelled out, and the unique index closes the crash gap.
 

@@ -4,9 +4,7 @@ id: 9673ba61-b715-44f5-b5d2-f7af9f448d8e
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 4: Cursors for the Kitchen
 
-The menu pages by offset, and it works — the menu changes slowly. The kitchen's pending list changes *while the cook pages through it*. So how does page 2 not skip an order?
-
-**This lesson carries on from [[backend/frameworks/axum/03-designing-the-api-properly/018-listing-1|Listing 1]] and [[backend/frameworks/axum/03-designing-the-api-properly/019-listing-2|Listing 2]]**, which designed and checked the menu's query, built its list in SQL with `QueryBuilder`, and made the `Page<T, M>` envelope and `ValidatedQuery` this lesson reuses.
+**Cursor pagination means each page ends by handing back a bookmark — a cursor — meaning "the last item you saw", and the next request asks for items after it, instead of counting rows from the top.**
 
 ## Before you start
 <!-- bite: df95ba4b-d518-4b7f-b3ec-9379940afd12 -->
@@ -26,7 +24,7 @@ After this lesson you will be able to:
 ## What cursor pagination is
 <!-- bite: ec37dcde-f53d-43bc-bc12-a087ce16e376 -->
 
-**Cursor pagination means each page ends by handing back a bookmark — a cursor — meaning "the last item you saw", and the next request asks for items after it, instead of counting rows from the top.** "After order 22" does not move when orders 3 and 7 leave the pending list; "skip 20" does. This is part 4 of 4 on listing: offset where the list is calm, a cursor where it is not.
+The menu pages by offset, and it works — the menu changes slowly. The kitchen's pending list changes *while the cook pages through it*. So how does page 2 not skip an order? "After order 22" does not move when orders 3 and 7 leave the pending list; "skip 20" does. This is part 4 of 4 on listing: offset where the list is calm, a cursor where it is not.
 
 ## What to install
 <!-- bite: 5c48b045-4679-4051-99ae-c436f2a4e43d -->

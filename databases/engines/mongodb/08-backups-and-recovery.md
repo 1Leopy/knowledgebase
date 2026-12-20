@@ -4,7 +4,7 @@ id: d6c4cdf4-67e7-49b7-a8ef-b78454f6999c
 
 # Backups and Recovery
 
-Replication copies data to other members, so how do you keep a copy that survives deleting the data carefully, and prove a restore gave it all back?
+**Backups in MongoDB are independent copies, made by dumping documents or snapshotting files, that survive mistakes replication faithfully copies, and recovery is restoring one of those copies and proving by counts that it holds what the source held.**
 
 ## Before you start
 <!-- bite: 2f5c958e-2d4b-423a-9c3d-485c39151e65 -->
@@ -26,7 +26,7 @@ You need:
 ## What backups and recovery in MongoDB are
 <!-- bite: 3763208d-270e-4f83-98c5-cae354fea5f7 -->
 
-**Backups in MongoDB are independent copies, made by dumping documents or snapshotting files, that survive mistakes replication faithfully copies, and recovery is restoring one of those copies and proving by counts that it holds what the source held.** A replica set protects against losing a member; it happily replicates a dropped collection, a bad migration and a mistaken delete to every copy within seconds. A backup is the only copy that does not take orders from the present. `mongodump` writes documents out in a restorable form; `mongorestore` reads them back, into the same database or a differently named one for rehearsal.
+Replication copies data to other members, so how do you keep a copy that survives deleting the data carefully, and prove a restore gave it all back? A replica set protects against losing a member; it happily replicates a dropped collection, a bad migration and a mistaken delete to every copy within seconds. A backup is the only copy that does not take orders from the present. `mongodump` writes documents out in a restorable form; `mongorestore` reads them back, into the same database or a differently named one for rehearsal.
 
 ## Think of it like this
 <!-- bite: 8241b40f-6598-44c3-9583-0ba3b03ac72d -->

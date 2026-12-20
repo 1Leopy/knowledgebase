@@ -4,7 +4,7 @@ id: 0f87b7e4-044a-4d35-bf90-c2120233b16f
 
 # How It Stores Data
 
-Cassandra never overwrites a file to accept your write, so how do the commit log, memtable flushes and SSTable compaction divide durability, speed and space?
+**Storage in Cassandra is the LSM design of the home subject, per table and per node: a sequential commit log records every write for crash replay, an in-memory memtable buffers writes in sorted order, a flush writes that memtable as one immutable SSTable, a sorted string table, on disk, and background compaction merges SSTables into fewer files, dropping overwritten copies and, when safe, deleted keys with their tombstones.**
 
 ## Before you start
 <!-- bite: 3fe6c7f5-6bbc-4b35-9984-2064910d641d -->
@@ -25,7 +25,7 @@ You need:
 ## What storage in Cassandra is
 <!-- bite: a77b0047-0087-4544-93d3-3e48c1ea8bff -->
 
-**Storage in Cassandra is the LSM design of the home subject, per table and per node: a sequential commit log records every write for crash replay, an in-memory memtable buffers writes in sorted order, a flush writes that memtable as one immutable SSTable, a sorted string table, on disk, and background compaction merges SSTables into fewer files, dropping overwritten copies and, when safe, deleted keys with their tombstones.** Cassandra Query Language writes never update a file in place. Each SSTable carries a bloom filter so a read can skip files that certainly lack the key, and an index of where partitions live inside the file. Reads reconcile memtable and files newest first, exactly the layered picture the theory counterpart drew, now with Cassandra's names and operators attached.
+Cassandra never overwrites a file to accept your write, so how do the commit log, memtable flushes and SSTable compaction divide durability, speed and space? Cassandra Query Language writes never update a file in place. Each SSTable carries a bloom filter so a read can skip files that certainly lack the key, and an index of where partitions live inside the file. Reads reconcile memtable and files newest first, exactly the layered picture the theory counterpart drew, now with Cassandra's names and operators attached.
 
 ## Think of it like this
 <!-- bite: 758ada73-c71e-49e5-aa44-da84acc2b18d -->

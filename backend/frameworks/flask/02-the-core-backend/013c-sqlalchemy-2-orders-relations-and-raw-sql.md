@@ -4,7 +4,7 @@ id: 54c910ff-2d9b-404c-b1b5-0e7a80f70b2d
 
 # Optional 013c: SQLAlchemy 2: Orders, Relations and Raw SQL
 
-The menu moved behind its protocol without the service noticing. Now orders: a relation to load, a last plate to protect, and queries to count. This is where the ORM earns its keep — and where you reach for the escape hatch without apology.
+**Orders on SQLAlchemy are the second storekeeper behind `OrdersRepository`, built on SQLAlchemy models instead of hand-written SQL.**
 
 ## Before you start
 <!-- bite: 919398e5-b6b5-4568-84d9-7240489612ce -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What orders on SQLAlchemy are
 <!-- bite: 9ca13286-af89-483d-948c-2b0bb68654a9 -->
 
-Orders on SQLAlchemy are the second storekeeper behind `OrdersRepository`, with two new ingredients the menu didn't have: a **relationship** (each order points at a dish) and a **guarantee** (portions taken and order written happen together, exactly once). The relationship is where ORMs shine and where they quietly send 51 queries. The guarantee is where lesson 013's raw SQL turns out to be irreplaceable without thought.
+The menu moved behind its protocol without the service noticing. Now orders: a relation to load, a last plate to protect, and queries to count. This is where the ORM earns its keep — and where you reach for the escape hatch without apology. This store has two new ingredients the menu didn't have: a **relationship** (each order points at a dish) and a **guarantee** (portions taken and order written happen together, exactly once). The relationship is where ORMs shine and where they quietly send 51 queries. The guarantee is where lesson 013's raw SQL turns out to be irreplaceable without thought.
 
 This is part 2 of 2 on the SQLAlchemy detour. Part 1 was plain CRUD; everything here is about the two hard parts.
 

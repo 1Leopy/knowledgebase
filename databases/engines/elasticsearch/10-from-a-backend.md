@@ -4,7 +4,7 @@ id: 0ad12586-dc35-4511-a9ae-b16706f7bcad
 
 # From a Backend
 
-The search box works in the terminal, so what changes when application code must keep six dish documents forever in step with PostgreSQL — including at 3 a.m. when a write fails halfway?
+**Using Elasticsearch from a backend is keeping a rebuildable search copy converging on the PostgreSQL record through writes the application owns: the record commits first, the copy follows by retrievable, idempotent steps, and a scheduled rebuild recounts and repairs whatever the steps missed.**
 
 ## Before you start
 <!-- bite: e48927d4-ad1f-4da4-8159-67ca7da6e859 -->
@@ -26,7 +26,7 @@ You need:
 ## What using Elasticsearch from a backend is
 <!-- bite: d37df2f1-f8e2-47a8-a8d6-c3e2c5a43032 -->
 
-**Using Elasticsearch from a backend is keeping a rebuildable search copy converging on the PostgreSQL record through writes the application owns: the record commits first, the copy follows by retrievable, idempotent steps, and a scheduled rebuild recounts and repairs whatever the steps missed.** No pattern in this lesson creates a transaction across PostgreSQL and Elasticsearch — lesson 05 stated that absence plainly — so every pattern is a convergence mechanism with a priced failure window, not an atomicity promise. Dual write prices its window at one stale document per mid-sequence crash. The outbox-adjacent pattern moves the follow-up work into a relay reading committed outbox rows, trading a duplicate delivery for never losing the follow-up. CDC/Debezium reads the PostgreSQL write-ahead log (WAL) itself and publishes changes downstream, trading application simplicity for streaming infrastructure.
+The search box works in the terminal, so what changes when application code must keep six dish documents forever in step with PostgreSQL — including at 3 a.m. when a write fails halfway? No pattern in this lesson creates a transaction across PostgreSQL and Elasticsearch — lesson 05 stated that absence plainly — so every pattern is a convergence mechanism with a priced failure window, not an atomicity promise. Dual write prices its window at one stale document per mid-sequence crash. The outbox-adjacent pattern moves the follow-up work into a relay reading committed outbox rows, trading a duplicate delivery for never losing the follow-up. CDC/Debezium reads the PostgreSQL write-ahead log (WAL) itself and publishes changes downstream, trading application simplicity for streaming infrastructure.
 
 The pattern stack this subject teaches, in order of operational weight: dual write with retry for a first search box, outbox-relay when the follow-up must not be lost, CDC when many consumers need the change stream — and under all three, lesson 08's rebuild as the backstop that recounts $6$ against $6$ and repairs drift. PostgreSQL remains the system of record in every sentence of this lesson.
 

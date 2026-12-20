@@ -11,6 +11,13 @@ id: 18630534-f72c-4ce7-b34a-5ddc45bc7695
 
 The one lesson assumes you have used an AI coding assistant and can edit a plain text file such as a markdown note. It introduces the skill file format as it goes, so no earlier reading is required.
 
+By the end of this lesson you can:
+
+1. Say what a skill file is.
+2. Say how the agent chooses among skills.
+3. Name the quiet failure to watch for.
+4. Say what the one lesson that follows covers.
+
 ## What agent skills are
 <!-- bite: e76e1a69-cde6-4459-b87f-cb54a48dbdcc -->
 

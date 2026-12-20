@@ -4,7 +4,7 @@ id: d5e0f6c0-ce55-478d-b4ce-9e1ca2c82d4c
 
 # Neural Network Fundamentals 1: Neurons, Layers and Activations
 
-A neural network is many small units, called neurons, connected in layers.
+**A neural network is a model made of many small units, called neurons, connected in layers, where each unit does a simple sum and passes the result on.**
 
 ## Before you start
 <!-- bite: 1c883f64-5c42-454b-907a-0e8d7ae6ca87 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a neural network is
 <!-- bite: 47b42c83-d88b-4769-892e-38f90b2962b2 -->
 
-A neural network is a model made of many small units, called neurons, connected in layers, where each unit does a simple sum and passes the result on. Stacked together, these simple steps can learn very complex patterns. Neural networks are behind voice assistants, photo filters on your phone and chat apps like ChatGPT.
+Stacked together, these simple steps can learn very complex patterns. Neural networks are behind voice assistants, photo filters on your phone and chat apps like ChatGPT.
 
 Next: one neuron on its own, the perceptron.
 

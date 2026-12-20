@@ -4,7 +4,7 @@ id: ad77293c-5635-4be7-9029-6aed2c57963f
 
 # Data with PostgreSQL 1: Tables and Migrations
 
-Everything still lives in memory: stop the server and the menu is gone, run two copies and each has its own. So how does Mama Put get tables that every copy shares, that survive a restart, and that every laptop and production build the same way?
+**A database is where an app keeps its data so it survives restarts and is shared by every copy of the app, and PostgreSQL is the one most backends reach for first.**
 
 ## Before you start
 <!-- bite: e7978d08-85c4-44d3-890e-948e04807a65 -->
@@ -26,7 +26,7 @@ The pool, the checked queries and the last plate are in parts 2 and 3.
 ## What a database is, here
 <!-- bite: 087ec8ed-dcaf-45bc-9df8-b75107fb348f -->
 
-**A database is where an app keeps its data so it survives restarts and is shared by every copy of the app, and PostgreSQL is the one most backends reach for first.** In Rust, the usual way to talk to it is **sqlx**: you write plain SQL, and sqlx checks every query against your real database **while the program compiles**. A misspelt column, a wrong type or a missing table is a compile error, not a 500 at lunchtime.
+Everything still lives in memory: stop the server and the menu is gone, run two copies and each has its own. So how does Mama Put get tables that every copy shares, that survive a restart, and that every laptop and production build the same way? In Rust, the usual way to talk to it is **sqlx**: you write plain SQL, and sqlx checks every query against your real database **while the program compiles**. A misspelt column, a wrong type or a missing table is a compile error, not a 500 at lunchtime.
 
 This is part 1 of 3 on data. Here we only make the tables: Postgres in a container, migrations, and seed data. [[backend/frameworks/axum/02-the-core-backend/012-data-with-postgres-2|Data with PostgreSQL 2]] connects Rust to them, and part 3 takes the last plate safely.
 

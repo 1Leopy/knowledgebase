@@ -4,7 +4,7 @@ id: 2db551d6-4ef3-4579-927b-3495d56456b9
 
 # Security 1: Headers, CORS and Rate Limits
 
-[[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]] made each password guess slow, and [[backend/frameworks/axum/04-who-can-do-what/033-authorization-2|Authorization 2]] checked roles and ownership — yet nothing stops a million guesses, any website can try calling the API from a visitor's browser, no response carries the headers browsers use to protect people, and behind a proxy every client looks like the same address. Which of those holes do headers, CORS and a rate limit actually close — and which do they only appear to?
+**Web security, for an API, means assuming every request might come from someone trying to cause harm, and making each kind of harm either impossible or expensive.**
 
 ## Before you start
 <!-- bite: bf2427bb-655e-47f6-ae53-52b213f0bd7a -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What web security for an API is
 <!-- bite: b408ee32-3bd7-41f5-9bcc-1f0e79e42438 -->
 
-**Web security, for an API, means assuming every request might come from someone trying to cause harm, and making each kind of harm either impossible or expensive.** Bad input, SQL injection, stolen passwords and reading other people's data are already closed by earlier lessons. This part closes the rest of the common list at the edge: the headers browsers use to protect people, CORS, password guessing, and trusting the wrong IP address. In Axum, most of these are Tower layers from `tower-http`, plus two small pieces of our own.
+[[backend/frameworks/axum/04-who-can-do-what/029-authentication-1|Authentication 1]] made each password guess slow, and [[backend/frameworks/axum/04-who-can-do-what/033-authorization-2|Authorization 2]] checked roles and ownership — yet nothing stops a million guesses, any website can try calling the API from a visitor's browser, no response carries the headers browsers use to protect people, and behind a proxy every client looks like the same address. Which of those holes do headers, CORS and a rate limit actually close — and which do they only appear to? Bad input, SQL injection, stolen passwords and reading other people's data are already closed by earlier lessons. This part closes the rest of the common list at the edge: the headers browsers use to protect people, CORS, password guessing, and trusting the wrong IP address. In Axum, most of these are Tower layers from `tower-http`, plus two small pieces of our own.
 
 This is part 1 of 2. Here the edge defences go on. [[backend/frameworks/axum/04-who-can-do-what/035-security-2|Security 2]] accepts dish photos safely and ends with the boring things that matter.
 

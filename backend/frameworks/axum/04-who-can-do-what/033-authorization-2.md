@@ -4,7 +4,7 @@ id: afdb0141-ac2e-4832-a685-9fc3bc4a6893
 
 # Authorization 2: Whose Order Is It?
 
-[[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]] checked the caller's role at the door. But Ada is logged in, so she can still read Bayo's order by counting to 7 — the door never asked whose order it is. How does "is this Ada's?" get checked, where does it live, and what should Bayo be told when he asks?
+**An object-level check decides whether this caller may touch this thing — Ada's order being the thing — so it can only run after the thing is loaded, in the service that loads it.**
 
 ## Before you start
 <!-- bite: 5945eb71-6e34-4c0f-8ddf-66cddfaaca01 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an object-level check is
 <!-- bite: 5203e29c-c3f3-4b3c-b38a-e75be11d2fa4 -->
 
-**An object-level check decides whether this caller may touch this thing — Ada's order being the thing — so it can only run after the thing is loaded, in the service that loads it.** Route-level checks ([[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]'s `Can`) need only the caller; these need the caller *and* the object, so they ask the same one policy function a second question.
+[[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]] checked the caller's role at the door. But Ada is logged in, so she can still read Bayo's order by counting to 7 — the door never asked whose order it is. How does "is this Ada's?" get checked, where does it live, and what should Bayo be told when he asks? Route-level checks ([[backend/frameworks/axum/04-who-can-do-what/032-authorization-1|Authorization 1]]'s `Can`) need only the caller; these need the caller *and* the object, so they ask the same one policy function a second question.
 
 This is part 2 of 2 on authorization. Here ownership moves into the service, the order list scopes per customer in SQL, the 401/403/404 line is drawn, and roles change safely.
 

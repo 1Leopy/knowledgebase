@@ -4,7 +4,7 @@ id: 44c7baff-295c-43d9-86fe-1900b9257773
 
 # Optional 013d: Diesel 1 — The Menu Store
 
-SeaORM writes the SQL; Diesel makes you write it in Rust. Can Diesel carry the same `MenuStore` trait, async, behind the same boundary? This lesson builds it and swaps one line in `main`.
+**Diesel is a query builder with a schema: `schema.rs` declares each table with the `table!` macro, and queries built in Rust are checked against that declaration at compile time.**
 
 ## Before you start
 <!-- bite: f4ef3857-0c59-4e6d-a160-7b3e639be839 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the Diesel menu store is
 <!-- bite: 53a93866-105b-4965-92e0-5b7a8b651c7e -->
 
-Diesel is a query builder with a schema: `schema.rs` declares each table with the `table!` macro, and queries are built in Rust — `dishes.filter(id.eq(1))`, `update(...).set(...)` — checked against that declaration at compile time. You still decide every query; there are no models saving themselves and no generated client writing SQL behind your back. Diesel's heart is synchronous, so a Tokio service takes the **diesel-async** companion crate, which provides async connections (`AsyncPgConnection`) and async execution traits while reusing the same query DSL.
+SeaORM writes the SQL; Diesel makes you write it in Rust. Can Diesel carry the same `MenuStore` trait, async, behind the same boundary? This lesson builds it and swaps one line in `main`. Queries look like `dishes.filter(id.eq(1))` and `update(...).set(...)`. You still decide every query; there are no models saving themselves and no generated client writing SQL behind your back. Diesel's heart is synchronous, so a Tokio service takes the **diesel-async** companion crate, which provides async connections (`AsyncPgConnection`) and async execution traits while reusing the same query DSL.
 
 [[backend/frameworks/axum/02-the-core-backend/012-data-with-postgres-2|Data with PostgreSQL 2]]'s sqlx store checked queries against the *live database* while compiling. Diesel checks them against `schema.rs` — a file you maintain. That one difference drives most of this lesson: when the two disagree, the compiler believes the file.
 

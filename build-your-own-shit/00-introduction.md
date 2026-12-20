@@ -11,6 +11,8 @@ id: 0f1c3a94-ddcb-44a2-9d70-012fa7a9a435
 
 You should be able to write and run small programs in at least one language. [[programming-fundamentals/index|Programming Fundamentals]] covers that starting point if you need it. Each guide names anything else it needs first, and links to the subject that teaches it, so you do not need to have finished another whole subject before you start.
 
+By the end of this lesson you can:
+
 - say what this series is for, in your own words;
 - describe the build-along way each guide works;
 - name the groups the builds fall into;

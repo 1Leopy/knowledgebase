@@ -4,7 +4,7 @@ id: aab0cd19-355e-40a5-8281-196109b1e700
 
 # Input Validation 1: Describing Good Input
 
-Our app is wired up cleanly inside, but it still believes most of what a client sends. So how do we describe what good input looks like, so a program can check it? With a model.
+**Input validation means checking everything a client sends (the body, the path parameters and the query string) before your code uses it, and refusing the request if it's wrong.**
 
 ## Before you start
 <!-- bite: d68c484c-57b4-4d64-b844-7d44db79c0c6 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What input validation is
 <!-- bite: 32d01382-a2f7-463b-9ab8-effa181c155c -->
 
-**Input validation means checking everything a client sends (the body, the path parameters and the query string) before your code uses it, and refusing the request if it's wrong.** Every form you've filled online that said "please enter a valid email" was doing a small part of this. The backend has to do it too, and more strictly, because anyone can send a request straight to your API without going through any form at all.
+Our app is wired up cleanly inside, but it still believes most of what a client sends. So how do we describe what good input looks like, so a program can check it? With a model. Every form you've filled online that said "please enter a valid email" was doing a small part of this. The backend has to do it too, and more strictly, because anyone can send a request straight to your API without going through any form at all.
 
 This is part 1 of 2. Here we strengthen the **models**, the descriptions of good input, and try them on their own. In part 2 we give the refusal Mama Put's own shape, and draw the line between validation and business rules.
 

@@ -4,7 +4,7 @@ id: 2dcb9918-e4c3-4ea9-8edc-45d85f6fa134
 
 # Sagas 1: Booking a Rider, Step by Step
 
-Mama Put starts delivering. After Ada pays, a rider has to be booked with Okada Riders before the kitchen cooks, or the food goes cold waiting. But Okada Riders' system isn't our database. So how do you make "paid, then rider booked, then cooked" happen reliably, when no transaction can cover all of it?
+**A saga is a long piece of work split into steps, each a small transaction of its own, where every step that can be undone has a compensating step that undoes it.**
 
 ## Before you start
 <!-- bite: 55009259-f4bd-4e0f-8d09-908cd567637f -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a saga is
 <!-- bite: 38fd83f0-6328-42d3-bd03-41180376825f -->
 
-**A saga is a long piece of work split into steps, each a small transaction of its own, where every step that can be undone has a compensating step that undoes it. If a later step fails, the saga runs the compensations for the steps already done, in reverse, so the system ends up consistent without ever holding one transaction across everything.** It trades "all or nothing, instantly" for "all, or everything undone, eventually".
+Mama Put starts delivering. After Ada pays, a rider has to be booked with Okada Riders before the kitchen cooks, or the food goes cold waiting. But Okada Riders' system isn't our database. So how do you make "paid, then rider booked, then cooked" happen reliably, when no transaction can cover all of it? **If a later step fails, the saga runs the compensations for the steps already done, in reverse, so the system ends up consistent without ever holding one transaction across everything.** It trades "all or nothing, instantly" for "all, or everything undone, eventually".
 
 This is part 1 of 2 on sagas. This part builds the delivery saga and runs its happy path: paid, rider booked, cooked, picked up, delivered. [[backend/frameworks/axum/07-more-than-one-service/078-sagas-2|Sagas 2]] makes it fail, every way it can, and undoes it properly.
 

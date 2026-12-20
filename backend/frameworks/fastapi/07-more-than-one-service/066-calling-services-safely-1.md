@@ -4,7 +4,7 @@ id: b99930b9-4c46-4cff-a254-a0732371f601
 
 # Calling Other Services Safely 1: Deadlines and Retries
 
-Notifications now calls the API for every message it sends. So what happens to notifications, and to the API's own customers, the day the API takes 4 seconds to answer instead of 5 milliseconds?
+**Calling another service safely means expecting it to be slow, down, or overloaded at any moment, and making sure that when it is, your service fails quickly and gently instead of hanging, piling on more load, or falling over with it.**
 
 ## Before you start
 <!-- bite: 11fe7ea6-1903-4f9d-bcd3-4806b20a212f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What calling a service safely means
 <!-- bite: 7e6ba00a-ae9e-4621-9d1a-befa89c56aeb -->
 
-**Calling another service safely means expecting it to be slow, down, or overloaded at any moment, and making sure that when it is, your service fails quickly and gently instead of hanging, piling on more load, or falling over with it. It also means proving who you are when you call, and checking who's calling you.** One service calling another is the most common way a small problem becomes a whole-system outage. These three lessons are the set of habits that stop that.
+Notifications now calls the API for every message it sends. So what happens to notifications, and to the API's own customers, the day the API takes 4 seconds to answer instead of 5 milliseconds? **Calling another service safely also means proving who you are when you call, and checking who's calling you.** One service calling another is the most common way a small problem becomes a whole-system outage. These three lessons are the set of habits that stop that.
 
 This is part 1 of 3. Here we see why waiting is the enemy, put a deadline on every call, and retry carefully. Part 2 adds a circuit breaker and fallbacks. Part 3 makes services prove who they are.
 

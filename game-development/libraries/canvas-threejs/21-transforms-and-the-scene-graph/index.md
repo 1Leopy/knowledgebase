@@ -4,7 +4,7 @@ id: 82e237ef-686e-4c6f-8660-305db462188b
 
 # Transforms and the Scene Graph
 
-A sign sits on top of a stall. When the stall turns, how does the sign know where to go?
+**`space.ts` is Market Maze's own 3D maths, small enough to test without a browser.**
 
 ## Before you start
 <!-- bite: bd4aaeff-6643-4ce3-ad46-788b383ff777 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What space.ts is
 <!-- bite: ae93e872-85f1-452e-8e25-8139e33d296c -->
 
-`space.ts` is Market Maze's own 3D maths, small enough to test without a browser. It has a `Vec3` type, `length` and `normalize`, `rotateY` to turn a point about the upright y axis, and `toWorld`, which places a child inside its parent: scale first, then turn, then move.
+A sign sits on top of a stall. When the stall turns, how does the sign know where to go? `space.ts` has a `Vec3` type, `length` and `normalize`, `rotateY` to turn a point about the upright y axis, and `toWorld`, which places a child inside its parent: scale first, then turn, then move.
 
 Three.js does the same sums for every object, every frame. We write them once ourselves so that, when a sign ends up in the wrong place, you know why.
 

@@ -4,7 +4,7 @@ id: 1bba64a8-bd3d-4335-be5e-0979126ec0ba
 
 # Errors and Structured Responses 2: One Error Handler
 
-In part 1 the services learnt to raise errors in business words. So who turns a raised `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected?
+**An error handler in FastAPI is a function registered for an exception type — `@app.exception_handler(AppError)` and its kin — that the framework calls whenever that exception escapes a handler or dependency.**
 
 ## Before you start
 <!-- bite: 998eb6a5-6603-4cc0-9976-3c36bd44fdf1 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 25557c75-d9e2-4b89-9f48-b1e5832df67a -->
 
-An error handler in FastAPI is a function registered for an exception type — `@app.exception_handler(AppError)` and its kin — that the framework calls whenever that exception escapes a handler or dependency. It decides the status and shape of every failure of its kind, so no route has to.
+In part 1 the services learnt to raise errors in business words. So who turns a raised `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected? An error handler in FastAPI decides the status and shape of every failure of its kind, so no route has to.
 
 This is part 2 of 2 on errors. We add a request ID, write the handlers as three doors, put every success in its envelope, and then try every door with `curl`.
 

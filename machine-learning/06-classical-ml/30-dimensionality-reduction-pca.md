@@ -4,7 +4,7 @@ id: 1d2a8899-e981-4339-9942-02ab0fc14076
 
 # Dimensionality Reduction with PCA
 
-Clustering finds groups without labels. But what if the problem is too many columns? That's what PCA shrinks.
+**PCA (principal component analysis) is a way of shrinking data with many columns down to a few that still keep most of the information.**
 
 ## Before you start
 <!-- bite: 23900c06-725c-49c8-a2e9-5885e053ddf0 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What PCA is
 <!-- bite: edcfe4cc-5033-4ab1-b98b-701f23df48a0 -->
 
-PCA (principal component analysis) is a way of shrinking data with many columns down to a few that still keep most of the information. It is unsupervised, like clustering: no labels are needed.
+Clustering finds groups without labels. But what if the problem is too many columns? That's what PCA shrinks. It is unsupervised, like clustering: no labels are needed.
 
 Next: how PCA works, then why you would use it.
 

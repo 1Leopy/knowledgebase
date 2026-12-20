@@ -11,14 +11,12 @@ id: cf2a8240-babf-4093-ad6f-392228d361ae
 
 You need [[mathematics/02-discrete-math/index|Discrete Mathematics]] first, especially logic, proof, and sets, because this course is mostly proofs. Read strictly in order, because the early notes climb from simple machines to more powerful ones, the middle notes reach the most powerful machine and its limits, and the late notes turn to speed.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what the two founding questions of the subject are;
 - explain, in one sentence each, why impossible and too slow are different problems with different responses;
 - name the machine ladder the route climbs, and what extra memory each step adds;
 - explain why simply reading proofs is not enough, and what kind of practice the subject demands.
-
-Reading a proof is not producing one; its practice section is built around proving things from scratch.
 
 ## What Theory of Computation is
 <!-- bite: 66527aeb-8276-4bdc-a8a5-41f04874e211 -->
@@ -53,6 +51,8 @@ The lessons, to be read strictly in order:
 8. **Beyond P vs NP** — algorithms that use randomness, what quantum machines mean for encryption, and proofs that reveal nothing but their truth.
 
 After the eight lessons come practice exercises and worked solutions, including proofs built from scratch rather than merely read.
+
+Reading a proof is not producing one; its practice section is built around proving things from scratch.
 
 ## Check your understanding
 <!-- bite: c98ab2bc-6dea-4e46-b286-cd1ee7ad665a -->

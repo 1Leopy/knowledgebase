@@ -4,7 +4,7 @@ id: c781d63a-15b2-44d9-971e-fadc59403102
 
 # Backups and Recovery
 
-A replica copies mistakes as fast as it copies orders, so how do you go back to before the bad write: with a dump, with a base backup, or with point-in-time recovery?
+**A backup in PostgreSQL is a copy you can return to, taken in one of two shapes: a logical dump, which writes the database as SQL statements and data in table order, restorable table by table; or a base backup, which copies the data files themselves, restorable only whole but replayable forward through archived WAL to any moment the archive reaches.**
 
 ## Before you start
 <!-- bite: fc1198e3-37cb-4aaf-b1a4-43eea7089697 -->
@@ -23,7 +23,7 @@ You need:
 ## What backups and recovery in PostgreSQL are
 <!-- bite: c310c1f2-54d4-44ae-81e4-422e9eafa1a7 -->
 
-**A backup in PostgreSQL is a copy you can return to, taken in one of two shapes: a logical dump, which writes the database as SQL statements and data in table order, restorable table by table; or a base backup, which copies the data files themselves, restorable only whole but replayable forward through archived WAL to any moment the archive reaches.** Point-in-time recovery (PITR) is that replay: start from a base backup, feed the recovery process archived WAL segments through a `restore_command`, stop before a chosen transaction, time or LSN, and promote the result to a writable server. A replica is none of these, because it faithfully applies your mistakes at streaming speed.
+A replica copies mistakes as fast as it copies orders, so how do you go back to before the bad write: with a dump, with a base backup, or with point-in-time recovery? Point-in-time recovery (PITR) is that replay: start from a base backup, feed the recovery process archived WAL segments through a `restore_command`, stop before a chosen transaction, time or LSN, and promote the result to a writable server. A replica is none of these, because it faithfully applies your mistakes at streaming speed.
 
 ## Think of it like this
 <!-- bite: 54a48fde-2487-4a50-a564-b1aaa6490d0f -->

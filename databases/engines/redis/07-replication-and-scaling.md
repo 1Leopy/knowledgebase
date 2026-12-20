@@ -4,7 +4,7 @@ id: 7a9191e7-cdd0-461e-a68c-648ff6bf236b
 
 # Replication and Scaling
 
-One node is one ceiling and one point of failure, so how do replicas, Sentinel and Cluster raise it without raising the lies?
+**Replication in Redis is a primary streaming its write commands to replicas that replay them asynchronously; scaling out shards the key space into 16384 hash slots spread over primaries, each with its own replicas.**
 
 ## Before you start
 <!-- bite: 1bf105fd-2434-400c-8fed-b325f4eb3c77 -->
@@ -26,7 +26,7 @@ You need:
 ## What replication and scaling in Redis are
 <!-- bite: d0c5278e-d25b-43b7-82fd-dfa5cb5a2aa6 -->
 
-**Replication in Redis is a primary streaming its write commands to replicas that replay them asynchronously; scaling out shards the key space into 16384 hash slots spread over primaries, each with its own replicas.** A replica is a copy that trails the primary by however long replay takes — reads on it are fast and may be stale, writes belong to the primary. Sentinel is the watcher trio that notices a primary's death, agrees by majority, and promotes a replica, rewriting clients' aim at the new primary. Cluster is the sharded form: the server itself (not a proxy) routes each key to the node owning its slot, answering with a redirect when you guessed wrong, and multi-key commands and scripts only work inside one node's slots — the constraint hash tags exist to satisfy. [[databases/11-replication-and-scaling|11 — Replication and Scaling]] owns the general theory of lag and quorums; this lesson is those ideas wearing Redis names, with the honesty banner that none of it ran here.
+One node is one ceiling and one point of failure, so how do replicas, Sentinel and Cluster raise it without raising the lies? A replica is a copy that trails the primary by however long replay takes — reads on it are fast and may be stale, writes belong to the primary. Sentinel is the watcher trio that notices a primary's death, agrees by majority, and promotes a replica, rewriting clients' aim at the new primary. Cluster is the sharded form: the server itself (not a proxy) routes each key to the node owning its slot, answering with a redirect when you guessed wrong, and multi-key commands and scripts only work inside one node's slots — the constraint hash tags exist to satisfy. [[databases/11-replication-and-scaling|11 — Replication and Scaling]] owns the general theory of lag and quorums; this lesson is those ideas wearing Redis names, with the honesty banner that none of it ran here.
 
 ## Think of it like this
 <!-- bite: fd414dcd-eef1-4aca-a878-41c5ba6dc10b -->

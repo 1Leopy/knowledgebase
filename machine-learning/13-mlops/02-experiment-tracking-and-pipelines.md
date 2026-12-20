@@ -4,12 +4,12 @@ id: 758dc736-b7b9-4278-b152-be8d8adef4e4
 
 # Experiment Tracking & Pipelines
 
-Experiment tracking records every training run; a pipeline repeats the same steps every time.
+**Experiment tracking is keeping a record of every model you train, with its settings and results, and a pipeline is a set of steps that runs in order so it can be repeated the same way every time.**
 
 ## What experiment tracking and pipelines are
 <!-- bite: 228b7e72-40e0-4854-b8ea-06d4072caf4f -->
 
-Experiment tracking is keeping a record of every model you train, with the settings and results of each run. A pipeline is a set of steps that runs in order, such as fetching data, cleaning it and training the model, so it can be repeated the same way every time. Without these, nobody can say which run produced the good model or how to make it again.
+Without these, nobody can say which run produced the good model or how to make it again.
 
 Next: experiment tracking, then versioning data and models.
 

@@ -4,7 +4,7 @@ id: d90bddd0-b426-4f23-bc4a-480f72585e31
 
 # Querying
 
-SQLite questions run through a shell or a Python connection, so how do you total a Lagos day stored as UTC text, rank dishes with a tie, and keep a running takings line without a loop?
+**Querying in SQLite is asking the file questions in SQL and getting tables back, with the same workhorses beyond the basics as other engines: the common table expression, a named step you define and then query, and the window function, which computes across rows while keeping those rows.**
 
 ## Before you start
 <!-- bite: 526c3ba5-8532-4eea-8885-2ff8b05a0885 -->
@@ -25,7 +25,7 @@ You need:
 ## What querying in SQLite is
 <!-- bite: 10e8ee73-16c6-4261-939f-b7d5a055427d -->
 
-**Querying in SQLite is asking the file questions in SQL and getting tables back, with the same workhorses beyond the basics as other engines: the common table expression, a named step you define and then query, and the window function, which computes across rows while keeping those rows.** The differences are in the furniture. Times are the UTC text strings lesson 02 stored, so a Lagos report shifts them by one hour explicitly instead of trusting a timezone-aware type. Tags are rows in a table you join, not array elements you contain. Nutrition and preferences are JSON text you open with `json_extract`. And the shell, where present, only dresses the rows up: `.mode column` and `.headers on` change printing, never answers.
+SQLite questions run through a shell or a Python connection, so how do you total a Lagos day stored as UTC text, rank dishes with a tie, and keep a running takings line without a loop? The differences are in the furniture. Times are the UTC text strings lesson 02 stored, so a Lagos report shifts them by one hour explicitly instead of trusting a timezone-aware type. Tags are rows in a table you join, not array elements you contain. Nutrition and preferences are JSON text you open with `json_extract`. And the shell, where present, only dresses the rows up: `.mode column` and `.headers on` change printing, never answers.
 
 ## Think of it like this
 <!-- bite: 94139032-3258-4649-8557-4763097de5d4 -->

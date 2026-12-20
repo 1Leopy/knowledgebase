@@ -11,14 +11,12 @@ id: 396df4b5-8e8d-46a0-81f7-efb676973777
 
 You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what C is for;
 - name the route through this subject, from how programs are built to debugging;
 - say what kinds of programs you will be reading and writing along that route;
 - say what to have ready before lesson 01 explains the building model.
-
-Read in order. Two lessons matter most, and they make more sense once the earlier ones are in place. Nothing here installs anything or asks you to write code.
 
 ## What C is
 <!-- bite: e147f27c-0e76-448a-a21b-4f360c3a507b -->
@@ -59,6 +57,8 @@ The route follows how a program is built, then types and pointers, then memory m
 - **Tooling:** [[languages/04-c/12-build-systems|Build Systems]]; [[languages/04-c/13-debugging-and-tooling|Debugging and Tooling]].
 
 By the end, the programs in view are the ones underneath everything else: kernels, runtimes, databases, libraries other languages call into, and small systems built close to the hardware.
+
+Read in order. Two lessons matter most, and they make more sense once the earlier ones are in place. Nothing here installs anything or asks you to write code.
 
 ## Check your understanding
 <!-- bite: 4fb1633c-7de8-4ba1-b7c7-ade1ee1010e4 -->

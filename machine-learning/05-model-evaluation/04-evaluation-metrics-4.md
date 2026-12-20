@@ -4,7 +4,7 @@ id: 6cf2a190-7741-447b-b769-6ea1a9f99fdd
 
 # Evaluation Metrics 4: ROC Curves and AUC
 
-Every threshold gives a different confusion matrix. But how do you judge a classifier without picking one? That's the ROC curve and AUC.
+**The ROC curve plots a classifier's true positive rate against its false positive rate at every threshold, and AUC, the area under that curve, sums it up in one number.**
 
 ## Before you start
 <!-- bite: 0f79b437-1c6c-4bd6-a489-107d060389ae -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the ROC curve and AUC are
 <!-- bite: 3c00127a-20f6-4c39-bc62-ffc39532f878 -->
 
-Most classifiers first give a score, like 0.73. But how does a score become a yes or no? With a threshold: a cut-off, say 0.5, where anything above it counts as yes.
+Every threshold gives a different confusion matrix. But how do you judge a classifier without picking one? That's the ROC curve and AUC. Most classifiers first give a score, like 0.73. But how does a score become a yes or no? With a threshold: a cut-off, say 0.5, where anything above it counts as yes.
 
 A classifier turns a score into yes or no with a threshold, and every threshold gives a different confusion matrix. The ROC curve draws all of them at once, and AUC sums the curve up in one number. Neither depends on picking one threshold.
 

@@ -4,7 +4,7 @@ id: db6bb138-1ad2-4951-b7ce-056fe3e29183
 
 # CI and Deployment 2: A Server and a Deploy
 
-Part 1 left tested images in the registry for every merge. Now they need a home: a server, HTTPS in front, migrations run in the right order, and a way back if the new version doesn't come up. So how does a merge become a live, checked deploy?
+**A deployment is putting a new version of the code on the real servers and switching customers over to it.**
 
 ## Before you start
 <!-- bite: 7a164a0a-e62b-46b7-8aaf-b75fddf54479 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a deployment is
 <!-- bite: b2dd2933-186a-4396-925e-a345c715c2fa -->
 
-**A deployment is putting a new version of the code on the real servers and switching customers over to it. A good one is the same every time, checks that the new version works, and can go back to the old one by itself.**
+Part 1 left tested images in the registry for every merge. Now they need a home: a server, HTTPS in front, migrations run in the right order, and a way back if the new version doesn't come up. So how does a merge become a live, checked deploy? **A good one is the same every time, checks that the new version works, and can go back to the old one by itself.**
 
 This is part 2 of 3. We set up the server with a production Compose file and Caddy, then deploy from CI with a script that checks itself and rolls back. [[backend/frameworks/axum/08-production/101-ci-and-deployment-3|Part 3]] makes database changes safe and covers rolling back by hand.
 

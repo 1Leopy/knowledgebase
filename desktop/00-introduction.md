@@ -11,6 +11,8 @@ id: 4ef8c6a8-e163-4815-ae35-7d5f178e9215
 
 Bring some [[frontend/index|Frontend]] and [[backend/index|Backend]] experience, since a desktop app is both of those in one place. This subject assumes you already know what a screen and a piece of logic are. It does not assume you have shipped an installed app before, because the core lessons explain that side from the start.
 
+By the end of this lesson you can:
+
 - say what desktop development is, in your own words;
 - name the parts of the core route and how far each part is written;
 - say that separate framework subjects exist beneath this core;

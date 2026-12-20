@@ -4,7 +4,7 @@ id: 8251a8de-4d74-441a-8c7b-233762234dd2
 
 # Transactions and Isolation 2: A Summary Whose Numbers Agree
 
-The kitchen summary counts waiting orders, takings and portions left in three queries, and all three should describe the same moment. At Read Committed each statement sees a different one — so each number can be true, and the three together nonsense. How do they all see the same instant?
+**A snapshot is the database as it was at one moment.**
 
 ## Before you start
 <!-- bite: b63c1549-14e3-439c-be0c-cbd4b2ae4c80 -->
@@ -19,7 +19,7 @@ After this lesson you will be able to:
 ## What a snapshot is
 <!-- bite: 6dfb5a7a-54f9-424c-8963-29a5e8c64be7 -->
 
-**A snapshot is the database as it was at one moment. For a transaction at Repeatable Read, that moment is when its first statement ran: everything it reads after comes from that one frozen picture, whatever commits around it meanwhile.**
+The kitchen summary counts waiting orders, takings and portions left in three queries, and all three should describe the same moment. At Read Committed each statement sees a different one — so each number can be true, and the three together nonsense. How do they all see the same instant? **For a transaction at Repeatable Read, that moment is when its first statement ran: everything it reads after comes from that one frozen picture, whatever commits around it meanwhile.**
 
 This is part 2 of 4 on transactions and isolation. Here the kitchen summary gets its agreeing numbers. [[backend/frameworks/axum/02-the-core-backend/016-transactions-and-isolation-3|Transactions and Isolation 3]] then meets a rule no snapshot can protect.
 

@@ -4,7 +4,7 @@ id: ac81b66b-5ba2-49cc-bf6b-46558c74f5a1
 
 # GraphQL 1: A Schema on the Same Services
 
-The phone screen needs one order, its dish, and your last three orders — in one round trip, shaped exactly to the screen. So how does a second API style mount beside REST without becoming a second copy of every rule?
+**GraphQL is one endpoint where the client writes the shape of the answer it wants — a query naming fields — and the server resolves exactly those fields from its services.**
 
 ## Before you start
 <!-- bite: eab33083-d7f0-4cf9-a591-a498c04fdc6e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What GraphQL is
 <!-- bite: f49af8f8-ec57-49b8-85e2-09e5ee858888 -->
 
-**GraphQL is one endpoint where the client writes the shape of the answer it wants — a query naming fields — and the server resolves exactly those fields from its services.** REST answers in fixed resource shapes; GraphQL answers in the client's shape, in one round trip. The schema is the contract, and the services underneath do not change.
+The phone screen needs one order, its dish, and your last three orders — in one round trip, shaped exactly to the screen. So how does a second API style mount beside REST without becoming a second copy of every rule? REST answers in fixed resource shapes; GraphQL answers in the client's shape, in one round trip. The schema is the contract, and the services underneath do not change.
 
 This is part 1 of 2. Here we build the schema and mount it sync. Part 2 fixes the N+1 problem its flexibility creates, maps errors honestly, and caps expensive queries.
 

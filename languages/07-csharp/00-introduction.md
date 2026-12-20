@@ -11,14 +11,12 @@ id: bc798b85-34ea-4ce4-9d98-7cc61185cdfb
 
 You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what C# is for;
 - name the route through this subject, from the type system to performance;
 - say what kinds of programs you will be writing along that route;
 - say what to have ready before lesson 01 sets up the tools.
-
-Read in order. Lessons 01 to 03 are the model, the next four are the features that define the language, and the rest are runtime and practice. Nothing here installs anything or asks you to write code.
 
 ## What C# is
 <!-- bite: 0e98ccaf-54e5-4337-b326-42be6cdc5df6 -->
@@ -57,6 +55,8 @@ The route builds the model, then the features that define the language, then the
 - **The runtime and the practice:** [[languages/07-csharp/08-memory-gc-and-spans|Memory, GC and Spans]]; [[languages/07-csharp/09-error-handling|Error Handling]]; [[languages/07-csharp/10-pattern-matching-and-modern-csharp|Pattern Matching and Modern C#]]; [[languages/07-csharp/11-the-standard-library-and-ecosystem|The Standard Library and Ecosystem]]; [[languages/07-csharp/12-testing-and-tooling|Testing and Tooling]]; [[languages/07-csharp/13-performance-and-the-runtime|Performance and the Runtime]].
 
 By the end, the programs in view are business applications and websites, plus games whose code is written in C# even where the engine itself belongs to another subject.
+
+Read in order. Lessons 01 to 03 are the model, the next four are the features that define the language, and the rest are runtime and practice. Nothing here installs anything or asks you to write code.
 
 ## Check your understanding
 <!-- bite: e183d43d-6a26-4289-9857-75c613910f98 -->

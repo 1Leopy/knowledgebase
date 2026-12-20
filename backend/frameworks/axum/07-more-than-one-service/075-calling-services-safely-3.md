@@ -4,7 +4,7 @@ id: c9123392-80b3-435c-a0ec-6911aa5b8651
 
 # Calling Other Services Safely 3: Who's Calling?
 
-`GetContact` hands out customers' phone numbers, and right now it answers anyone who can reach port 50051. How does the API know the caller really is notifications — and what may it ask for?
+**Service-to-service authentication means every call between our services carries proof of which service sent it, and the receiving service checks that proof, and what that service may ask for, before anything else runs.**
 
 ## Before you start
 <!-- bite: 07256339-cba3-4be0-a318-e8b405bcc51a -->
@@ -22,7 +22,7 @@ After this part you will be able to:
 ## What service authentication is
 <!-- bite: c68c7cf2-9d69-4b09-8242-f1b91a3ba506 -->
 
-**Service-to-service authentication means every call between our services carries proof of which service sent it, and the receiving service checks that proof, and what that service may ask for, before anything else runs.**
+`GetContact` hands out customers' phone numbers, and right now it answers anyone who can reach port 50051. How does the API know the caller really is notifications — and what may it ask for?
 
 This is part 3, the last of the calling-safely lessons. [[backend/frameworks/axum/07-more-than-one-service/073-calling-services-safely-1|Part 1]] bounded every call with a deadline and careful retries, and [[backend/frameworks/axum/07-more-than-one-service/074-calling-services-safely-2|part 2]] added the breaker and fallbacks. This part proves who's calling, per method, with default deny.
 

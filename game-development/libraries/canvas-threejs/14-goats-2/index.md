@@ -4,7 +4,7 @@ id: 24c02b97-38e7-4cef-9bed-05cf5b4a8cbc
 
 # Goats 2: Chasing and Stomping
 
-The goat ignores Ada, even when she lands on its head. Next: a second state, and who wins when they touch.
+**The goat's state machine lives in `enemy.ts`, and a new module, `combat.ts`, decides who wins when Ada and a goat touch.**
 
 ## Before you start
 <!-- bite: e59d9a63-a70b-4189-832d-fc808a129ce0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What changes
 <!-- bite: ea5de00d-595b-4b9b-a414-c4d329dda287 -->
 
-`enemy.ts` gets the state machine: a `state` field, a `think` function with the two transitions (start chasing within 160 px on the same level, give up past 240 px), and chase behaviour (face Ada, run at 110 px/s, stop at drops). A new `combat.ts` has one function, `touch`, that says `"none"`, `"stomp"` or `"hurt"`.
+The goat ignores Ada, even when she lands on its head. Next: a second state, and who wins when they touch. `enemy.ts` gets the state machine: a `state` field, a `think` function with the two transitions (start chasing within 160 px on the same level, give up past 240 px), and chase behaviour (face Ada, run at 110 px/s, stop at drops). A new `combat.ts` has one function, `touch`, that says `"none"`, `"stomp"` or `"hurt"`.
 
 ## Where we stopped
 <!-- bite: 6a01e6ab-c631-4763-9c88-760951ada401 -->

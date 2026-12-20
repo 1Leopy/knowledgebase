@@ -11,7 +11,7 @@ id: 69228144-064f-4efb-82c1-ddbab3891054
 
 The useful preparation is modest: picture a part being made step by step, and notice where a person guides, carries, checks, or waits. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, because it also asks how parts work as a whole, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what manufacturing systems automation is, in one plain sentence;
 - name the three tools the subject uses — computers, machine controllers and robots;

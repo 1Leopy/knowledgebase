@@ -11,11 +11,11 @@ id: dfadaa96-eeb4-4dc9-87ed-a6ce5ab735db
 
 No special background is needed, though some experience building software or hardware helps everything click. There is no mathematics prerequisite to refresh first; the subject is mainly about clear language, requirements, interfaces and honest checking.
 
+By the end of this lesson you can:
+
 1. say what systems engineering is for, in one plain sentence;
 2. explain why a system can fail even when every part passes its own test;
 3. name the broad order of the route from framing a need to handling risk.
-
-Read the lessons in order. Some are still coming soon.
 
 ## What systems engineering is
 <!-- bite: 592179d5-22be-40b6-b953-938b634a3793 -->
@@ -50,6 +50,8 @@ The route should be read in order.
 - **Case study of an operational system** — coming soon: one real system followed through its whole life.
 
 By the end you should be able to explain whole-system failure, write testable requirements and trace them, describe a lifecycle, break a system into parts with owned interfaces, compare options fairly, distinguish building it right from building the right thing, and find likely failures early with simple structured methods.
+
+Read the lessons in order.
 
 ## Check your understanding
 <!-- bite: 8d98202a-9ca4-4f61-976e-e1263cd13459 -->

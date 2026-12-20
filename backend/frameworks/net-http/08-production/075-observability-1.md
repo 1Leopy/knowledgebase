@@ -4,7 +4,7 @@ id: 20198cb2-4690-4f76-a8f9-7950bec1472a
 
 # Observability 1: Logs You Can Search
 
-Ada paid at 12:40 and never got a receipt. Support asks you where it stopped. The API's logs? Which copy? The worker's relay says "published 100" every half second. Notifications? Did it get the event, call the API for her contact, open its breaker, fail at the mailer? Five programs, three log streams, no common thread. How do you answer in two minutes instead of guessing for two hours?
+**Observability is being able to tell what your running system is doing, and why, from the outside, without adding new code first.**
 
 ## Before you start
 <!-- bite: 248b184e-cd64-4087-83d4-442a5fe53e8c -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What observability is
 <!-- bite: 106b21b0-3240-43f3-b376-3dcf2ea327dc -->
 
-**Observability is being able to tell what your running system is doing, and why, from the outside, without adding new code first. It comes from three kinds of signal: logs (what happened, line by line), metrics (numbers over time: how many, how fast, how full) and traces (one request's whole journey through every program it touched).**
+Ada paid at 12:40 and never got a receipt. Support asks you where it stopped. The API's logs? Which copy? The worker's relay says "published 100" every half second. Notifications? Did it get the event, call the API for her contact, open its breaker, fail at the mailer? Five programs, three log streams, no common thread. How do you answer in two minutes instead of guessing for two hours? **Observability comes from three kinds of signal: logs (what happened, line by line), metrics (numbers over time: how many, how fast, how full) and traces (one request's whole journey through every program it touched).**
 
 This is part 1 of 3. This part is the logs, and the ID that ties them together. [[backend/frameworks/net-http/08-production/076-observability-2|Observability 2]] counts and times everything with metrics. [[backend/frameworks/net-http/08-production/077-observability-3|Observability 3]] traces one request end to end and turns it into alerts.
 

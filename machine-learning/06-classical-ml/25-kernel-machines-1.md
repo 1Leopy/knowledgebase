@@ -4,7 +4,7 @@ id: 1a468ea4-9343-4012-b991-5e1dee4b6711
 
 # Kernel Machines 1: Kernels and the Kernel Trick
 
-Some data can't be split with a straight line. But then what do we do? Kernel machines are one answer.
+**Kernel machines are algorithms, the best known being the support vector machine, that use a kernel function to work in a high-dimensional space without calculating it, so linear models can solve non-linear problems.**
 
 ## Before you start
 <!-- bite: b939c4db-d7c9-448a-a70a-25ebbe70b311 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What kernel machines are
 <!-- bite: 6cfaf886-fe47-4d6d-a3f2-92af4fcaf9f0 -->
 
-Kernel Machines are a class of algorithms for pattern analysis, whose best known member is the **Support-Vector Machine (SVM)**. It uses a mathematical function called a **kernel function**, to process data in an implicit, high-dimensional feature space without explicitly calculating the transformed coordinates. This approach, known as the **kernel trick**, enables linear models to solve complex, non-linear problems efficiently.
+Some data can't be split with a straight line. But then what do we do? Kernel machines are one answer. Kernel Machines are a class of algorithms for pattern analysis, whose best known member is the **Support-Vector Machine (SVM)**. It uses a mathematical function called a **kernel function**, to process data in an implicit, high-dimensional feature space without explicitly calculating the transformed coordinates. This approach, known as the **kernel trick**, enables linear models to solve complex, non-linear problems efficiently.
 
 Some problems cannot be solved well by simple linear models, because the data cannot be separated by a straight line. Kernel machines are one way to solve this.
 

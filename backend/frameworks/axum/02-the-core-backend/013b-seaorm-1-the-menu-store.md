@@ -4,7 +4,7 @@ id: 17c89297-04c1-4915-b3ad-2fcdb1d40d83
 
 # Optional 013b: SeaORM 1 — The Menu Store
 
-The menu runs on hand-written sqlx. Can SeaORM carry the same `MenuStore` trait without the service noticing? This lesson builds it and swaps one line in `main`.
+**The SeaORM menu store is the menu's `MenuStore` rebuilt on SeaORM: entity calls in place of hand-written `query_as!` queries, behind the same async trait.**
 
 ## Before you start
 <!-- bite: c31c6627-dc54-4c12-952a-13b770efbfff -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the SeaORM menu store is
 <!-- bite: d268a8f8-ddbc-47ea-9de9-747f16923801 -->
 
-[[backend/frameworks/axum/02-the-core-backend/012-data-with-postgres-2|Data with PostgreSQL 2]] gave the menu a `PgMenuStore`: a pool clone, five `query_as!` queries, a row-mapping bargain with the compiler. SeaORM replaces the inside of that store — the pool becomes a `DatabaseConnection` (a sqlx pool SeaORM owns), the queries become entity calls, and the mapping becomes `to_dish` — behind the same async `MenuStore` trait from [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]]. The service, handlers and their tests should not be able to tell. That is the claim this detour exists to prove, twice.
+The menu runs on hand-written sqlx. Can SeaORM carry the same `MenuStore` trait without the service noticing? This lesson builds it and swaps one line in `main`. [[backend/frameworks/axum/02-the-core-backend/012-data-with-postgres-2|Data with PostgreSQL 2]] gave the menu a `PgMenuStore`: a pool clone, five `query_as!` queries, a row-mapping bargain with the compiler. SeaORM replaces the inside of that store — the pool becomes a `DatabaseConnection` (a sqlx pool SeaORM owns), the queries become entity calls, and the mapping becomes `to_dish` — behind the same async `MenuStore` trait from [[backend/frameworks/axum/02-the-core-backend/006-state-and-dependency-injection|State and Dependency Injection]]. The service, handlers and their tests should not be able to tell. That is the claim this detour exists to prove, twice.
 
 SeaORM 2.0 is the version written against here: `Database::connect` underneath still creates a sqlx pool, entities come in the classic expanded format below (`Model`, `Column`, `Relation`, `ActiveModel`) or the newer `#[sea_orm::model]` compact form that generates the same traits, and queries run async on Tokio.
 

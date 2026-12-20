@@ -4,7 +4,7 @@ id: 18329dec-9df6-4cb9-8672-ffd08b487a38
 
 # DNS and TLS: A Name and a Padlock
 
-Mama Put runs on a server nobody can type. So how does `api.mamaput.example` find it, how does the padlock appear and renew itself, and how do the emails notifications sends get believed?
+**DNS is the internet's phone book: names (`api.mamaput.example`) mapped to addresses, in records that resolvers cache for a TTL.**
 
 ## Before you start
 <!-- bite: 32096283-34d3-4be5-a7ec-42eb467322c2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What DNS and TLS are
 <!-- bite: 6bd0a36b-9f83-4936-833a-239ade87cb9b -->
 
-**DNS is the internet's phone book: names (`api.mamaput.example`) mapped to addresses, in records that resolvers cache for a TTL. TLS is the encryption and identity layer for HTTPS: a certificate, signed by an authority browsers trust, proves "this server really is that name", and encrypts everything after.** ACME is the protocol by which a server proves control of a name and receives such a certificate automatically.
+Mama Put runs on a server nobody can type. So how does `api.mamaput.example` find it, how does the padlock appear and renew itself, and how do the emails notifications sends get believed? **TLS is the encryption and identity layer for HTTPS: a certificate, signed by an authority browsers trust, proves "this server really is that name", and encrypts everything after.** ACME is the protocol by which a server proves control of a name and receives such a certificate automatically.
 
 This is a standalone lesson between the CI lessons (it sits here on purpose: deployment needs the name and padlock before the server lesson uses them).
 

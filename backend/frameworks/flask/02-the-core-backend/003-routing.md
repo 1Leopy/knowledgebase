@@ -4,7 +4,7 @@ id: 762b858a-0bfc-489d-bf05-5bc8dc953d93
 
 # Routing
 
-Our first app answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does Flask decide which function answers which request, and where does each piece of the request land? That's routing.
+**Routing is how your app decides which function should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/2`).**
 
 ## Before you start
 <!-- bite: f07a0603-1ef8-43b5-934a-c91dc4ee3106 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: b8e169f7-dfed-4c6b-838f-59f119d12fdb -->
 
-**Routing is how your app decides which function should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/2`).** You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/2` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
+Our first app answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does Flask decide which function answers which request, and where does each piece of the request land? That's routing. You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/2` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
 
 In this lesson the menu gets all five jobs a resource needs, reads data from the three places a request carries it (path, query string and body), answers with the right status, and moves into a Blueprint of its own. One honest difference from the FastAPI subject to watch for: Flask reads each piece for you only when you ask — `request.args`, `request.get_json()` — and hands it over unconverted. The path gets a converter; the query string and the body stay yours.
 

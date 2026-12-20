@@ -11,14 +11,12 @@ id: 2614aea5-cec1-455e-a9ee-781df045ab6d
 
 You should already know how a backend and a database work. [[backend/index|Backend]] teaches the backend side, and [[databases/index|Databases]] teaches the storage side. [[networking/index|Networking]] helps later, when the subject reaches systems spread across many machines.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what software architecture is for;
 - name the route through this subject, from design fundamentals to case studies;
 - say what you will have done by the end: plan a system, explain its trade-offs, and answer design questions;
 - say what to have ready before lesson 01: nothing to install here, but paper and pencil for the sketches and rough estimates later lessons ask for.
-
-Read the sections in order. The first half is practical system design. The later theory section is harder and more theoretical, and it makes more sense once the practical half is in place.
 
 ## What software architecture is
 <!-- bite: 49e5a5e1-bb0e-484b-9571-299c6b40c395 -->
@@ -50,6 +48,8 @@ The lessons, in order:
 - **Case studies:** **Designing Real Systems**, putting it all together on real examples.
 
 By the end you will be able to plan a system step by step, choose between building blocks such as caches, queues and kinds of database, choose between one big app and many small services, explain why machines on a network struggle to agree, and answer system design interview questions.
+
+Read the sections in order. The first half is practical system design. The later theory section is harder and more theoretical, and it makes more sense once the practical half is in place.
 
 ## Check your understanding
 <!-- bite: a3b17291-967b-4f7d-970b-254f1c1922c2 -->

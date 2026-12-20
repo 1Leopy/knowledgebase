@@ -4,7 +4,7 @@ id: f56b96e6-5d2b-40c0-a6fa-43bd655fc7e6
 
 # Installing and Setting Up Express
 
-Every lesson in this subject adds to one app, the Mama Put API. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route?
+**Express is a small web framework for Node.js.**
 
 ## Before you start
 <!-- bite: 89bc5998-0e42-46dd-87fd-117c8e48b581 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Express is
 <!-- bite: c77cf17c-e223-4cc6-ad23-a4168b6cf0d4 -->
 
-**Express is a small web framework for Node.js. It gives you a router and a chain of middleware, and nothing else.** You say "when someone asks for this address, run this function", and Express does the rest. Everything else (how the code is organised, how input is checked, how the pieces are wired together) you choose and build yourself. That's freedom when you know what you're building, and a mess when you don't. This subject shows you how to build it well.
+Every lesson in this subject adds to one app, the Mama Put API. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route? **Express gives you a router and a chain of middleware, and nothing else.** You say "when someone asks for this address, run this function", and Express does the rest. Everything else (how the code is organised, how input is checked, how the pieces are wired together) you choose and build yourself. That's freedom when you know what you're building, and a mess when you don't. This subject shows you how to build it well.
 
 Express is the most used backend framework in JavaScript. Many companies run it, and many newer frameworks copy its shape, so what you learn here carries over.
 

@@ -4,7 +4,7 @@ id: c83dabe3-dd68-4fc1-b014-a4183932a5a6
 
 # Parametric and Non-Parametric Classifiers 4: MAE, RMSE and the Paper's Results
 
-MAE and RMSE measure how far off a classifier's probabilities are, and the course paper shows why a training-set score can't be trusted.
+**MAE and RMSE measure how far off a classifier's probabilities are, on average, and ROC area measures how well its scores separate the classes.**
 
 ## Before you start
 <!-- bite: 80a2ee30-9fa7-4146-b088-562645f32b2e -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What MAE, RMSE and ROC area are
 <!-- bite: 0ffe5cc8-be84-43a4-94d9-ad4859adaffc -->
 
-Kappa counts right and wrong answers. When a classifier gives probabilities, we can also measure how far off each one is: that is MAE and RMSE. ROC area sums up how well it separates the classes. With all four measures, we can read the course paper's results, and spot its problem.
+MAE and RMSE measure how far off a classifier's probabilities are, and the course paper shows why a training-set score can't be trusted. Kappa counts right and wrong answers. When a classifier gives probabilities, we can also measure how far off each one is: that is MAE and RMSE. ROC area sums up how well it separates the classes. With all four measures, we can read the course paper's results, and spot its problem.
 
 Next: MAE and RMSE, then ROC area, then the paper.
 

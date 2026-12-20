@@ -4,7 +4,7 @@ id: 908b8fc1-9734-46ac-acaf-b01544d85cde
 
 # Installing and Setting Up Flask
 
-Every lesson in this subject adds to one app, the Mama Put API, written in Python. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route?
+**Flask is a small Python web framework that gives you routing and very little else.**
 
 ## Before you start
 <!-- bite: 1367a08c-d9e5-4d5c-917c-2b104de31494 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Flask is
 <!-- bite: d16c3f33-48bd-4ee1-b6d7-cc83234c85a4 -->
 
-**Flask is a small Python web framework that gives you routing and very little else.** You write a function for an address like `/menu`, and Flask works out which function answers each request. Everything else — how input is checked, how the code is organised, how the pieces are wired together — you choose and build yourself, usually by adding packages.
+Every lesson in this subject adds to one app, the Mama Put API, written in Python. But before we cook, we need a kitchen. So what do we install, and how do we know it all works before we write a single route? You write a function for an address like `/menu`, and Flask works out which function answers each request. Everything else — how input is checked, how the code is organised, how the pieces are wired together — you choose and build yourself, usually by adding packages.
 
 Unlike net/http in Go, Flask doesn't come with Python. It's a **package** you add to your project, which is why this lesson only installs Python (through uv) and makes the empty project: in Your First Flask Server we add Flask and write the first server.
 

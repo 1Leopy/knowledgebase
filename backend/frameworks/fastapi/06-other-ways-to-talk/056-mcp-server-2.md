@@ -4,7 +4,7 @@ id: 62831431-7d61-49b2-9e77-fb25193fa13a
 
 # Building an MCP Server 2: Resources, Prompts and Streamable HTTP
 
-Our MCP server has two tools, but no assistant can reach it. So how is an MCP server served from the same FastAPI app, and how do we know assistants actually pick the right tools?
+**Streamable HTTP is MCP's transport for servers on the web: the client POSTs each JSON-RPC message to one URL, and the server answers in the response, optionally as a stream.**
 
 ## Before you start
 <!-- bite: 4f0c3ab1-f68c-4434-a01e-c92b30e1fa89 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Streamable HTTP is
 <!-- bite: 05bf32f2-8080-4c85-8d7a-4c6328b05284 -->
 
-**Streamable HTTP is MCP's transport for servers on the web: the client POSTs each JSON-RPC message to one URL, and the server answers in the response, optionally as a stream. A server that keeps no sessions can answer each POST on its own.**
+Our MCP server has two tools, but no assistant can reach it. So how is an MCP server served from the same FastAPI app, and how do we know assistants actually pick the right tools? **A server that keeps no sessions can answer each POST on its own.**
 
 This is part 2 of 2. We add a resource and a prompt, serve `/mcp`, try it, and test it.
 

@@ -4,7 +4,7 @@ id: da35efb2-4aca-4bc6-b26b-355b81a0d69d
 
 # Observability 2: Following One Action
 
-Ada's payment touches the API, the outbox, the worker's relay, notifications, and two gRPC calls back into the API — five steps, three programs, and no id joining them. How does one action get followed everywhere?
+**A trace is the whole journey of one action through every program it touches, and the trace id is the one id that travels with it, so every log line and every span along the way can be found together.**
 
 ## Before you start
 <!-- bite: 474c273c-c906-47b4-a073-5915ff0e7f92 -->
@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What a trace is
 <!-- bite: 9e394ab2-9e10-467d-8517-eaa9fd012aed -->
 
-**A trace is the whole journey of one action through every program it touches, and the trace id is the one id that travels with it, so every log line and every span along the way can be found together.**
+Ada's payment touches the API, the outbox, the worker's relay, notifications, and two gRPC calls back into the API — five steps, three programs, and no id joining them. How does one action get followed everywhere?
 
 This is part 2 of 3 on observability. [[backend/frameworks/axum/08-production/081-observability-1|Part 1]] made every program's lines searchable. This part joins one action's lines across programs — through HTTP, gRPC, the outbox and NATS — and shows it in Jaeger. [[backend/frameworks/axum/08-production/083-observability-3|Part 3]] adds metrics and alerts.
 

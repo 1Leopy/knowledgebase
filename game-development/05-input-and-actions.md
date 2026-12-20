@@ -4,7 +4,7 @@ id: 9b2fafa1-738e-4de1-95ca-0edc2ceeba51
 
 # Input and Actions
 
-The world moves in steady steps, but players press keys whenever they like. How does a game turn that into "jump, once"?
+**An action is something the player means, such as "left", "right" or "jump", as opposed to the physical key they used.**
 
 ## Before you start
 <!-- bite: 6a9b214d-994e-41a9-842d-4f0237cf103d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What actions are
 <!-- bite: 6cf19a2c-cb8a-48e2-a1f4-539d66bdb28a -->
 
-An **action** is something the player means, such as "left", "right" or "jump", as opposed to the physical key they used. The game asks "is jump held?", never "is the space bar down?". A small table maps keys to actions: Space, W and the up arrow all mean jump.
+The world moves in steady steps, but players press keys whenever they like. How does a game turn that into "jump, once"? The game asks "is jump held?", never "is the space bar down?". A small table maps keys to actions: Space, W and the up arrow all mean jump.
 
 That one layer pays off three ways: players can change their keys, a game controller can feed the same actions, and the game code stays readable.
 

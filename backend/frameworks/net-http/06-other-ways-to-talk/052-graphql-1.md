@@ -4,7 +4,7 @@ id: 586d91d6-0076-4bff-b8a9-4b32a26e3855
 
 # GraphQL 1: A Schema on the Same Services
 
-The phone team's order screen needs the order, its dish and the customer's last three orders. With REST that's six or seven round trips on a 3G connection in a market, each waiting for the last, each carrying fields the screen never shows. What if the screen could ask for all of it, in one go, in exactly its own shape?
+**GraphQL is a way of building an API where the server publishes one typed description of all its data, and each client sends a query saying exactly which pieces it wants, in the shape it wants them.**
 
 ## Before you start
 <!-- bite: a3aa71ae-d55e-4a61-aae6-416a5a1dce95 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What GraphQL is
 <!-- bite: f74b8dc1-6601-4051-a462-615532acd31c -->
 
-**GraphQL is a way of building an API where the server publishes one typed description of all its data, and each client sends a query saying exactly which pieces it wants, in the shape it wants them. One request, one endpoint, and the answer has exactly the fields asked for, no more and no fewer.** REST says "here are the resources, take what each URL gives you". GraphQL says "here's everything I have; ask for what you need".
+The phone team's order screen needs the order, its dish and the customer's last three orders. With REST that's six or seven round trips on a 3G connection in a market, each waiting for the last, each carrying fields the screen never shows. What if the screen could ask for all of it, in one go, in exactly its own shape? **One request, one endpoint, and the answer has exactly the fields asked for, no more and no fewer.** REST says "here are the resources, take what each URL gives you". GraphQL says "here's everything I have; ask for what you need".
 
 This is part 1 of 2. Here we write the schema, generate the server with gqlgen, and write thin resolvers over the same services. Part 2 fixes the N+1 problem the schema creates, turns errors into GraphQL errors, and teaches the server to refuse queries that ask for too much.
 

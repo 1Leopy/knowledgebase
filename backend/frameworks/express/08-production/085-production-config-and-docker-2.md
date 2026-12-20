@@ -4,7 +4,7 @@ id: 24a87b88-a30f-4c8b-8950-2f0bd4a26472
 
 # Production Config and Docker 2: Least Power and the Dockerfile
 
-Part 1 made the app check itself and stop politely. But it still connects to Postgres as a user that can drop every table, and it only runs where Node is installed. So how little power can the app have, and how do we pack it to run the same everywhere?
+**A Docker image is a packed, read-only file system with your app and everything it needs to run: the right Node, the dependencies, the code.**
 
 ## Before you start
 <!-- bite: 1367e9c8-f834-4f32-922a-c5ecc8a8832f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a Docker image is
 <!-- bite: ba25e566-1a00-4b5d-88dd-9653c68cfd63 -->
 
-**A Docker image is a packed, read-only file system with your app and everything it needs to run: the right Node, the dependencies, the code. A container is a running copy of an image.** Every machine that runs the image runs exactly the same thing.
+Part 1 made the app check itself and stop politely. But it still connects to Postgres as a user that can drop every table, and it only runs where Node is installed. So how little power can the app have, and how do we pack it to run the same everywhere? **A container is a running copy of an image.** Every machine that runs the image runs exactly the same thing.
 
 This is part 2 of 3. First we take power away from the app's database user, then we pack each service into an image. Part 3 starts all the images together with Docker Compose.
 

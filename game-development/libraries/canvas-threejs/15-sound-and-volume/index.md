@@ -4,7 +4,7 @@ id: 82d6e94d-20d4-4f43-9928-eed0a9695ff5
 
 # Sound and Volume
 
-Everything happens in silence. How do we make sounds with Web Audio, through buses, past the autoplay rule?
+**Web Audio is the browser's audio system.**
 
 ## Before you start
 <!-- bite: 94c1de28-6ef0-4ac0-b205-bb413b96f7b4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Web Audio is
 <!-- bite: cb78642c-79fa-4602-adee-d409140bb316 -->
 
-**Web Audio** is the browser's audio system. You make an `AudioContext`, then connect **nodes** into a graph that ends at `audio.destination`, the speakers. A `GainNode` is a volume knob; an `OscillatorNode` makes a tone of a given frequency. Three gain nodes connected together are our three buses.
+Everything happens in silence. How do we make sounds with Web Audio, through buses, past the autoplay rule? You make an `AudioContext`, then connect **nodes** into a graph that ends at `audio.destination`, the speakers. A `GainNode` is a volume knob; an `OscillatorNode` makes a tone of a given frequency. Three gain nodes connected together are our three buses.
 
 ## Where we stopped
 <!-- bite: f0cdf346-2955-4081-8e37-02ac2e26b0f8 -->

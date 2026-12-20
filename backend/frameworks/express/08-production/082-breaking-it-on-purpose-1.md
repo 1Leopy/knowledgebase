@@ -4,7 +4,7 @@ id: 7de615d6-faf0-4330-aafe-c5d8fe58b4d4
 
 # Breaking It on Purpose 1: Accounts and Sessions
 
-Ada signs up twice on a slow bus, once as `Ada@gmail.com` and once as `ada@gmail.com`. Bayo forgets his password, asks for three reset links, and clicks the first one tomorrow. Kemi logs out on the shop tablet, and the next person presses Back. Mama Put has been tested the way its builders use it. What happens when customers use it the way customers do?
+**Breaking it on purpose means doing, deliberately and in a test, the strange things real people do: tapping twice, guessing, coming back tomorrow, pressing Back after logging out.**
 
 ## Before you start
 <!-- bite: dc378158-3139-4f17-9d53-4ec6f2a11010 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What breaking it on purpose means
 <!-- bite: cc52077a-6f47-4d08-ac7e-e21d18362120 -->
 
-**Breaking it on purpose means doing, deliberately and in a test, the strange things real people do: tapping twice, guessing, coming back tomorrow, pressing Back after logging out. Each one either finds a defence that holds, which the test then keeps holding, or a gap, which gets fixed before a customer finds it.**
+Ada signs up twice on a slow bus, once as `Ada@gmail.com` and once as `ada@gmail.com`. Bayo forgets his password, asks for three reset links, and clicks the first one tomorrow. Kemi logs out on the shop tablet, and the next person presses Back. Mama Put has been tested the way its builders use it. What happens when customers use it the way customers do? **Each one either finds a defence that holds, which the test then keeps holding, or a gap, which gets fixed before a customer finds it.**
 
 At the start of this subject you listed 25 things to test, in your own words. Four of them need a real browser (a small phone, keyboard only, images off, other browsers); those are taught in the frontend subject. The other 21 are the server's job, and these two lessons make each one a test.
 

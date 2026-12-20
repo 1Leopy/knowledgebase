@@ -4,7 +4,7 @@ id: 98f82543-2b4c-46be-9022-4169f05c6d8e
 
 # Installing DynamoDB Local and Connecting
 
-DynamoDB lives in AWS and answers over an API, so how do you run its laptop stand-in, point a CLI at it, and prove you did not accidentally talk to the real service?
+**DynamoDB Local is a downloadable stand-in for the AWS DynamoDB service that runs on your own machine and answers the same API shapes over HTTP, on port $8000$ by default.**
 
 ## Before you start
 <!-- bite: 9f1d97f2-519d-42bd-9dae-d9b409ca5529 -->
@@ -29,7 +29,7 @@ You do not need an AWS account for any lesson in this subject. Never call the re
 ## What DynamoDB Local is
 <!-- bite: 53e55852-1274-445d-ac9f-8046a0e5c69e -->
 
-**DynamoDB Local is a downloadable stand-in for the AWS DynamoDB service that runs on your own machine and answers the same API shapes over HTTP, on port $8000$ by default.** DynamoDB itself is Amazon's managed key-value and document database: there is no server for you to install in production, no SQL connection to open, and no process to patch. Your application sends signed API requests to an AWS endpoint and the service answers. Local mimics those request and reply shapes on localhost, so code can be shaped and modelled before it ever touches AWS.
+DynamoDB lives in AWS and answers over an API, so how do you run its laptop stand-in, point a CLI at it, and prove you did not accidentally talk to the real service? DynamoDB itself is Amazon's managed key-value and document database: there is no server for you to install in production, no SQL connection to open, and no process to patch. Your application sends signed API requests to an AWS endpoint and the service answers. Local mimics those request and reply shapes on localhost, so code can be shaped and modelled before it ever touches AWS.
 
 The mimicry is partial, and this subject says so in every lesson. Local has no Global Tables, its streams behave differently or are absent, and its limits and capacity behaviour are not the service's. The production target taught here is always the AWS API shape; Local is the laptop rehearsal room, labelled written-not-run wherever no run happened. At authoring time the local Docker inventory held no `amazon/dynamodb-local` image and the Python `moto` library was not installed, so nothing was pulled, nothing was installed, and no CLI output in this subject is quoted as observed. The pin is therefore honest and bare: the image is `amazon/dynamodb-local` with no version number invented. Your first live run records the digest you actually pulled.
 

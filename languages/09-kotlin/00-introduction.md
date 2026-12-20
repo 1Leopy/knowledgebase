@@ -11,7 +11,7 @@ id: 9cc38acc-8e90-4eda-bc91-2c716d64be69
 
 You should already know the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if you need a refresher.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what Kotlin is for, mainly Android apps, with server work and shared code across platforms as secondary uses;
 - name the route through this subject, from what carries over from Java through missing values and data holders to background work, testing and shared-platform code;

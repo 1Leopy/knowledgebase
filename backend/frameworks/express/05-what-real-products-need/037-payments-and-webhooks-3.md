@@ -4,7 +4,7 @@ id: 3f0a49c9-92f8-4a6f-922a-7ebefae47634
 
 # Payments and Webhooks 3: Sending Our Own Webhooks
 
-Paystack tells us when Ada pays. Now we have news of our own: order 42 is ready for pickup. So how do we tell Okada Riders in a way they can trust, and what if their server is down?
+**Sending a webhook means being the Paystack for someone else: when something happens on our side, we POST a signed message to a URL they gave us, and keep trying until they say 2xx.**
 
 ## Before you start
 <!-- bite: 68a134e6-8eb5-479e-915d-ed89a0c43417 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What sending a webhook means
 <!-- bite: 0afc0b23-61c5-40c0-96b4-cd8ac0f02d34 -->
 
-Sending a webhook means being the Paystack for someone else: when something happens on our side, we POST a signed message to a URL they gave us, and keep trying until they say 2xx.
+Paystack tells us when Ada pays. Now we have news of our own: order 42 is ready for pickup. So how do we tell Okada Riders in a way they can trust, and what if their server is down?
 
 This is part 3 of 3. We build the sender, sign every message so it can't be forged or replayed, retry with backoff, and test the whole flow.
 

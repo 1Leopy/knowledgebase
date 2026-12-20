@@ -4,7 +4,7 @@ id: 3b5855ac-3aa7-4856-b109-a577b7742bad
 
 # Transactions and Concurrency
 
-Queues inside `MULTI` run together until one errors, so what does Redis actually promise when two tills act at once?
+**A Redis transaction is a queued block of commands the server runs back-to-back at `EXEC`, with no other client's commands interleaved — and with no rollback if one of them fails at run time.**
 
 ## Before you start
 <!-- bite: d3ec203d-77ce-4d7d-8108-249f59ca73c3 -->
@@ -26,7 +26,7 @@ You need:
 ## What transactions in Redis are
 <!-- bite: cb304990-535f-47f8-8445-17bdeb64d68f -->
 
-**A Redis transaction is a queued block of commands the server runs back-to-back at `EXEC`, with no other client's commands interleaved — and with no rollback if one of them fails at run time.** Atomicity here means isolation of the block, not all-or-nothing durability of its effects: a queued syntax error aborts the whole block before anything runs (`EXECABORT`), while a run-time error (say, incrementing text) is reported inside the `EXEC` array and its neighbours still apply. Two further tools cover the cases `MULTI` cannot: `WATCH` makes an `EXEC` refuse to run if a watched key changed since you read it (optimistic concurrency, retried by your code), and a Lua script makes a read-decide-write sequence one uninterruptible step on the server. Neither tool gives you snapshots, isolation levels or rollback; [[databases/08-transactions-and-acid/index|08 — Transactions and ACID]] is where those promises live, and this lesson is honest about living without them.
+Queues inside `MULTI` run together until one errors, so what does Redis actually promise when two tills act at once? Atomicity here means isolation of the block, not all-or-nothing durability of its effects: a queued syntax error aborts the whole block before anything runs (`EXECABORT`), while a run-time error (say, incrementing text) is reported inside the `EXEC` array and its neighbours still apply. Two further tools cover the cases `MULTI` cannot: `WATCH` makes an `EXEC` refuse to run if a watched key changed since you read it (optimistic concurrency, retried by your code), and a Lua script makes a read-decide-write sequence one uninterruptible step on the server. Neither tool gives you snapshots, isolation levels or rollback; [[databases/08-transactions-and-acid/index|08 — Transactions and ACID]] is where those promises live, and this lesson is honest about living without them.
 
 Underneath all three tools sits the execution model: one thread runs every command to completion before the next, so single commands — `INCR`, `HINCRBY`, `SADD` — never race at all. Concurrency trouble in Redis begins exactly where one command stops being enough.
 

@@ -4,7 +4,7 @@ id: 3f2dcf7d-1c2f-4a5b-a6af-ec115425a85b
 
 # How It Stores Data
 
-Search visibility arrives in one-second jumps and old versions linger on disk, so what does a shard actually write, when it writes it, and what survives a crash in between?
+**Storing data in Elasticsearch is appending each landed write to a shard's transaction log at once, then periodically cutting the buffered writes into a new immutable Lucene segment that search can read, with background merges folding segments together over time.**
 
 ## Before you start
 <!-- bite: 730b3f31-0569-48af-822a-e8207f248feb -->
@@ -26,7 +26,7 @@ You need:
 ## What storing data in Elasticsearch is
 <!-- bite: 4595802a-f071-478a-aa23-9ad0921b0b3c -->
 
-**Storing data in Elasticsearch is appending each landed write to a shard's transaction log at once, then periodically cutting the buffered writes into a new immutable Lucene segment that search can read, with background merges folding segments together over time.** A primary shard is itself one Lucene index: a directory of segments (each an immutable inverted index plus stored fields), its own transaction log, and the cluster-state bookkeeping that says which pieces exist. Refresh is the segment cut — visibility. The transaction log, drilled in the core durability lesson as a write-ahead log, is the bridge: writes replay from it after a crash until a segment holds them, so an unrefreshed-but-landed write is durable without yet being searchable, and a refreshed write is searchable from its segment with the log free to trim behind it.
+Search visibility arrives in one-second jumps and old versions linger on disk, so what does a shard actually write, when it writes it, and what survives a crash in between? A primary shard is itself one Lucene index: a directory of segments (each an immutable inverted index plus stored fields), its own transaction log, and the cluster-state bookkeeping that says which pieces exist. Refresh is the segment cut — visibility. The transaction log, drilled in the core durability lesson as a write-ahead log, is the bridge: writes replay from it after a crash until a segment holds them, so an unrefreshed-but-landed write is durable without yet being searchable, and a refreshed write is searchable from its segment with the log free to trim behind it.
 
 The LSM kinship is real and named: buffered memtable-style writes flushing into immutable sorted runs, compaction merging runs and discarding dead versions — core lesson 05's shape, here wearing Lucene's segment names. What is Elasticsearch's own: segments become searchable at refresh on a one-second rhythm, merges run in the background under indexing pressure (lesson 09), and each shard copy carries the whole apparatus per node disk.
 

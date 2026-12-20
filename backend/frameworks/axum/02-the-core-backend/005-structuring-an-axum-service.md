@@ -4,7 +4,7 @@ id: 3a6f8bd4-1f7b-4813-89d1-97b6e6be1c2c
 
 # Structuring an Axum Service
 
-Middleware left everything in one `main.rs` of well over two hundred lines, with Mama's rules and HTTP tangled together. So when the file outgrows one table, where does each piece live?
+**Structuring a service means deciding which code lives in which file, so each part has one job and you can find it, change it and test it without touching the rest.**
 
 ## Before you start
 <!-- bite: 09958f10-0d0e-4bc5-a0bb-886187ec480c -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What structuring a service is
 <!-- bite: 552d6494-4e23-4f73-a527-c410b4dfc3d7 -->
 
-**Structuring a service means deciding which code lives in which file, so each part has one job and you can find it, change it and test it without touching the rest.** In Rust, the tool for this is the **module**: a named box of code with a wall around it. Inside the wall, everything can see everything. From outside, you only see what the module chooses to make `pub`.
+Middleware left everything in one `main.rs` of well over two hundred lines, with Mama's rules and HTTP tangled together. So when the file outgrows one table, where does each piece live? In Rust, the tool for this is the **module**: a named box of code with a wall around it. Inside the wall, everything can see everything. From outside, you only see what the module chooses to make `pub`.
 
 In this lesson the app becomes a library crate beside a short `main`, each feature (menu, then orders) gets a folder with a model, a store, a service and handlers, and `pub use` decides what the outside may see.
 

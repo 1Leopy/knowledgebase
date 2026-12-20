@@ -4,7 +4,7 @@ id: 92e71db7-f27c-4db8-9a3c-02711be56830
 
 # Optional 013d: sqlc 1 — Dish Queries, Generated
 
-GORM kept the hardest statement as raw SQL anyway. Go has a cheaper answer: write the SQL, generate the Go.
+**sqlc is a SQL compiler for Go: it reads your schema and your annotated `.sql` queries and generates Go functions, structs and parameter types that run exactly those queries.**
 
 ## Before you start
 <!-- bite: db12b320-6078-413c-8bcd-e27cfcdb8cdd -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What sqlc is, in this lesson
 <!-- bite: 69edfd83-5451-4096-a707-d6d6b0451675 -->
 
-sqlc is a **SQL compiler for Go** (and other languages). Inputs: your schema (here, the migration files themselves) and your queries (`.sql` files with small annotations). Output: Go functions, structs and parameter types — a `Queries` type with a method per query, ready to call against pgx. Nothing is invented: every generated function runs a statement you wrote, word for word. That is the whole difference from GORM, and for the guarded update in 013e it is decisive.
+GORM kept the hardest statement as raw SQL anyway. Go has a cheaper answer: write the SQL, generate the Go. It works for other languages too. Its inputs: your schema (here, the migration files themselves) and your queries (`.sql` files with small annotations). Output: Go functions, structs and parameter types — a `Queries` type with a method per query, ready to call against pgx. Nothing is invented: every generated function runs a statement you wrote, word for word. That is the whole difference from GORM, and for the guarded update in 013e it is decisive.
 
 ## Where we stopped
 <!-- bite: 2fc0c410-727f-457a-9370-b5fb733986ef -->

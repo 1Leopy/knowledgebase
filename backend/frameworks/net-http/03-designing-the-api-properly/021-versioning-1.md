@@ -4,7 +4,7 @@ id: 825eb9f3-831c-41ed-9e7b-7931204c4aab
 
 # Versioning 1: Breaking Changes and Presenters
 
-Paystack works in kobo, the database stores whole naira, and last month's app reads `priceNaira`. So how do you change the shape of every price without breaking the clients already out there — and without the service ever knowing which version it answered?
+**Versioning an API means you can change its shape for new clients without breaking the old clients that still depend on the old shape: both versions run side by side, each client says which one it speaks, and the old one is retired on a date everyone was told about.**
 
 ## Before you start
 <!-- bite: daa85d9d-6617-48a1-9e28-5b9400cdddff -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What versioning is
 <!-- bite: 4f1680f8-5d4f-4018-bb12-6bd28f9f6aa8 -->
 
-**Versioning an API means you can change its shape for new clients without breaking the old clients that still depend on the old shape: both versions run side by side, each client says which one it speaks, and the old one is retired on a date everyone was told about.** In Go, the clean way is to keep **one** set of rules and data, and give each version its own small layer at the door: its own request and response structs, and its own routes.
+Paystack works in kobo, the database stores whole naira, and last month's app reads `priceNaira`. So how do you change the shape of every price without breaking the clients already out there — and without the service ever knowing which version it answered? In Go, the clean way is to keep **one** set of rules and data, and give each version its own small layer at the door: its own request and response structs, and its own routes.
 
 This is part 1 of 2. Here we decide when a change needs a version, choose how a client says which version it wants, and build the presenters that show one dish two ways. Part 2 runs both versions in one app, and retires v1 kindly.
 

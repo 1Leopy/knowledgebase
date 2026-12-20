@@ -4,7 +4,7 @@ id: fc169f7b-bc69-4c34-866e-d132d1992b89
 
 # Validation and Tuning 2: Tuning and Model Selection
 
-Every model has settings you choose before training. But how do you pick the best ones without touching the test set? That's tuning.
+**Tuning is choosing a model's hyperparameters, the settings fixed before training, by trying values and scoring them without touching the test set.**
 
 ## Before you start
 <!-- bite: 03dc4ffb-6665-4fca-986c-5989f163f241 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What tuning is
 <!-- bite: 4afcfec7-6e3f-403d-9b7d-818427069428 -->
 
-Tuning works on a model's hyperparameters. But what are those?
+Every model has settings you choose before training. But how do you pick the best ones without touching the test set? That's tuning. Tuning works on a model's hyperparameters. But what are those?
 
 A model's hyperparameters are settings you choose before training, such as a tree's depth or $\lambda$ in L2 regularization. Tuning tries different values and keeps the ones with the best cross-validated score. This lesson runs cross-validation in scikit-learn and reads its scores, then tunes.
 

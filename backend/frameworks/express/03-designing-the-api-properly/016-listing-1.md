@@ -4,7 +4,7 @@ id: 3fd09ac2-33dd-4ec9-bd4d-e04729907d1b
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 1: Filters, Sorting and Pages
 
-Mama Put's data lives in Postgres now, but `GET /menu` still sends every dish at once. So how does a client ask for only *part* of a list, the cheap rice dishes, sorted, 20 at a time, without ever writing SQL itself?
+**Pagination, filtering, searching, sorting and field selection are the five ways a client asks for *part* of a list instead of all of it.**
 
 ## Before you start
 <!-- bite: 31fd3ca9-d7ca-48fa-84c5-4b11b1e16d89 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What pagination, filtering, searching, sorting and field selection are
 <!-- bite: 2aa7abbf-c4b7-49b3-ae1a-744ff9011135 -->
 
-**These five are the ways a client asks for *part* of a list instead of all of it: pagination gives it a page at a time, filtering keeps only matching items, searching matches by text, sorting chooses the order, and field selection chooses which fields of each item come back.** You use them every day without thinking. Scrolling a shop's products 20 at a time, ticking "under ₦5,000", typing "rice" in a search box, choosing "newest first". Every one of those is a query parameter the backend has to understand.
+Mama Put's data lives in Postgres now, but `GET /menu` still sends every dish at once. So how does a client ask for only *part* of a list, the cheap rice dishes, sorted, 20 at a time, without ever writing SQL itself? **Pagination gives it a page at a time, filtering keeps only matching items, searching matches by text, sorting chooses the order, and field selection chooses which fields of each item come back.** You use them every day without thinking. Scrolling a shop's products 20 at a time, ticking "under ₦5,000", typing "rice" in a search box, choosing "newest first". Every one of those is a query parameter the backend has to understand.
 
 This is part 1 of 2. Here we build all five for the menu, with page numbers. Part 2 shows where page numbers break, and builds bookmarks (cursors) for the kitchen's orders.
 

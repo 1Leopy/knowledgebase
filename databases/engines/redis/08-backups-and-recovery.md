@@ -4,7 +4,7 @@ id: faa07d7c-1fd7-431b-9c54-2a2a7e122145
 
 # Backups and Recovery
 
-A snapshot file and a day-book file are the whole recovery story, so how do you back them up, restore them, and know what you lost?
+**Backups in Redis are copies of the paper trails taken off the server: `dump.rdb` snapshots for point-in-time recovery, and the `appendonlydir` AOF files for replay-to-last-flush recovery.**
 
 ## Before you start
 <!-- bite: 144d5c31-304f-4529-b5ac-da7f215465cd -->
@@ -26,7 +26,7 @@ You need:
 ## What backups and recovery in Redis are
 <!-- bite: f04a8b24-e6ad-441f-9891-e75a04357dd4 -->
 
-**Backups in Redis are copies of the paper trails taken off the server: `dump.rdb` snapshots for point-in-time recovery, and the `appendonlydir` AOF files for replay-to-last-flush recovery.** There is no backup command to run and no archive format to learn — `BGSAVE` writes the snapshot, the AOF appends itself, and copying files is the backup. Recovery is the mirror: place the files in a fresh server's data directory, start it, and count. Copying must happen at rest or between `BGSAVE`s (a copy catching a snapshot mid-write is lesson 06's pitfall), and the copy must leave the machine — a snapshot beside the process it protects against is a photograph in the burning shop.
+A snapshot file and a day-book file are the whole recovery story, so how do you back them up, restore them, and know what you lost? There is no backup command to run and no archive format to learn — `BGSAVE` writes the snapshot, the AOF appends itself, and copying files is the backup. Recovery is the mirror: place the files in a fresh server's data directory, start it, and count. Copying must happen at rest or between `BGSAVE`s (a copy catching a snapshot mid-write is lesson 06's pitfall), and the copy must leave the machine — a snapshot beside the process it protects against is a photograph in the burning shop.
 
 The recovery point objectives [[databases/10-durability-and-recovery|10 — Durability and Recovery]] names are answered here by mechanism, not by dial: snapshot recovery promises "everything up to the photograph", AOF recovery with `everysec` promises "all but about a second's writes", AOF with `always` promises "all but the in-flight write". Mama Put's Redis lanes are rebuildable from PostgreSQL (lesson 02), so these promises protect convenience and counters, never the order book alone — the honest framing that makes a one-second window acceptable here where it would not be for money.
 

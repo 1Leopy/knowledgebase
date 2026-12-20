@@ -13,6 +13,8 @@ Lesson 01 assumes you can build and test an ordinary web feature end to end, and
 
 Before lesson 01, have one plausible AI feature in mind from your project: a helper, a document search, a drafting aid. You do not need to design it here.
 
+By the end of this lesson you can:
+
 - say in your own words what AI engineering is for;
 - say how it differs from training models and analysing data;
 - name the route in its three parts;

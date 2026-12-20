@@ -11,14 +11,12 @@ id: 49b07415-8a51-4589-ab59-bef708fa5a81
 
 You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them. You also need C itself. Read the C course first, because C++ only makes sense as a reaction to C, and every lesson here assumes you know what it is fixing. That course is [[languages/04-c/index|C]].
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what C++ is for;
 - name the route through this subject, and say what the central idea is;
 - say what kinds of programs you will be writing along that route;
 - say what to have ready before lesson 01 explains what C++ added.
-
-Read in order. Nothing here installs anything or asks you to write code.
 
 ## What C++ is
 <!-- bite: b8d3fd3e-b5a7-4477-aacc-4ebee8e86129 -->
@@ -60,6 +58,8 @@ The route starts from C, builds the central idea of resource management in types
 - **Practice:** [[languages/05-cpp/14-modern-cpp-and-modules|Modern C++ and Modules]]; [[languages/05-cpp/15-build-tooling-and-ecosystem|Build Tooling and Ecosystem]].
 
 By the end, the programs in view are large, fast systems built from types that clean up after themselves, using the modern subset of the language rather than everything it permits.
+
+Read in order. Nothing here installs anything or asks you to write code.
 
 ## Check your understanding
 <!-- bite: 1103f38b-7e07-40e5-8e0f-68e7202d1e74 -->

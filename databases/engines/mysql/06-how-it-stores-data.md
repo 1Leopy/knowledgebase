@@ -4,7 +4,7 @@ id: c911c175-3bf7-47ac-8f5e-4f3239d6e072
 
 # How It Stores Data
 
-InnoDB keeps the whole table inside one B-tree of sixteen-kilobyte pages, so how does a write reach disk safely, what does the buffer pool actually cache, and where does deleted space go?
+**Storage in InnoDB is a B-tree of fixed-size pages, sixteen kilobytes by default, whose leaf pages hold the rows ordered by primary key, fronted by an in-memory buffer pool and guarded by a redo log written before the data pages it describes.**
 
 ## Before you start
 <!-- bite: 9ea7a78b-3ef3-49dd-92f8-3d5b3dc85a60 -->
@@ -25,7 +25,7 @@ You need:
 ## What storage in InnoDB is
 <!-- bite: 665dcf66-3130-4474-a923-9772993984f0 -->
 
-**Storage in InnoDB is a B-tree of fixed-size pages, sixteen kilobytes by default, whose leaf pages hold the rows ordered by primary key, fronted by an in-memory buffer pool and guarded by a redo log written before the data pages it describes.** Each table's clustered tree lives in its own tablespace file by default in the 8 line. Reads fetch pages into the buffer pool and serve repeats from memory; writes modify the pooled page, append a redo record describing the change, and only later flush the dirty page to disk — the redo, replayed after a crash, is what makes the early commit safe. The theory subject's page is here with InnoDB's name on it.
+InnoDB keeps the whole table inside one B-tree of sixteen-kilobyte pages, so how does a write reach disk safely, what does the buffer pool actually cache, and where does deleted space go? Each table's clustered tree lives in its own tablespace file by default in the 8 line. Reads fetch pages into the buffer pool and serve repeats from memory; writes modify the pooled page, append a redo record describing the change, and only later flush the dirty page to disk — the redo, replayed after a crash, is what makes the early commit safe. The theory subject's page is here with InnoDB's name on it.
 
 ## Think of it like this
 <!-- bite: bccb861b-5b09-40af-9512-e9ad9ab956ce -->

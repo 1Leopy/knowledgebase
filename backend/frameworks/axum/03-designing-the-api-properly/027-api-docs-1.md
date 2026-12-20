@@ -4,7 +4,7 @@ id: 53cfe39d-7090-4541-9091-d72408c63dd0
 
 # API Docs with OpenAPI 1: Schemas That Describe Themselves
 
-The phone team asks: "what exactly does v2 send and accept?" Right now the honest answer is "read the Rust" — and they can't read Rust. How do you write API docs that come from the code itself, so they can't drift from it?
+**API docs are the description of an API that other developers build against: every route, what it takes, what it sends back, and how it fails.**
 
 ## Before you start
 <!-- bite: 819344a8-e074-4361-a1f3-3dca297a8fd1 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What API docs and OpenAPI are
 <!-- bite: 3c8479f0-907a-416a-9191-25ee3f3d013d -->
 
-**API docs are the description of an API that other developers build against: every route, what it takes, what it sends back, and how it fails. The standard way to write them is OpenAPI, a JSON or YAML file that tools turn into web pages, client code and tests. In Rust, the usual tool is utoipa, which builds the OpenAPI file from your own Rust types, so the docs describe what the code really sends.**
+The phone team asks: "what exactly does v2 send and accept?" Right now the honest answer is "read the Rust" — and they can't read Rust. How do you write API docs that come from the code itself, so they can't drift from it? **The standard way to write them is OpenAPI, a JSON or YAML file that tools turn into web pages, client code and tests. In Rust, the usual tool is utoipa, which builds the OpenAPI file from your own Rust types, so the docs describe what the code really sends.**
 
 This is part 1 of 2. Here the schemas learn to describe themselves, generated from the real wire types. Part 2 describes the routes, gathers everything into one document, serves it, and tests that the document and the app agree.
 

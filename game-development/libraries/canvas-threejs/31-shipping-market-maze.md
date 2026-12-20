@@ -4,7 +4,7 @@ id: c90022aa-2f9b-4cd5-95fd-4e97a63ffac3
 
 # Shipping Market Maze
 
-Market Maze is fast and you can win or lose a round. What's left between it and a link you can send to a friend?
+**A 3D build is the same release build as Rooftop Runner's, with three differences: a bigger download, a physics engine in WebAssembly, and a graphics card that matters more than on a laptop.**
 
 ## Before you start
 <!-- bite: 8d2fd0f3-fa76-41c6-b0f0-15205bcb280e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What changes for a 3D build
 <!-- bite: f823fd53-ccb9-4c8b-9ac1-f60f93e7825d -->
 
-Three things. **The download is bigger:** Three.js and Rapier's engine come to one or two megabytes, where Rooftop Runner was a few kilobytes, so test the first load on a slow connection. **Rapier's engine is WebAssembly:** the `-compat` package carries it inside its JavaScript, so Vite needs no extra setup and nothing extra to upload. **The GPU matters:** a phone's graphics can be far slower than its processor, so play the build on a phone, not just a laptop.
+Market Maze is fast and you can win or lose a round. What's left between it and a link you can send to a friend? **The download is bigger:** Three.js and Rapier's engine come to one or two megabytes, where Rooftop Runner was a few kilobytes, so test the first load on a slow connection. **Rapier's engine is WebAssembly:** the `-compat` package carries it inside its JavaScript, so Vite needs no extra setup and nothing extra to upload. **The GPU matters:** a phone's graphics can be far slower than its processor, so play the build on a phone, not just a laptop.
 
 ## Where we stopped
 <!-- bite: 48e889de-dda5-442e-927d-f875c5cca783 -->

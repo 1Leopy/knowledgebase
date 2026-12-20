@@ -4,7 +4,7 @@ id: 2e1b22ce-19d8-427a-826f-9b5fcec950d7
 
 # Modelling the Data
 
-SQLite lets almost any declared type hold almost any value, so what stops Mama Put's prices from turning into text, and what do `STRICT` tables refuse?
+**Modelling data in SQLite is declaring tables whose column types mostly guide conversion rather than forbid it, unless you declare the table `STRICT`, in which case the engine refuses values that do not fit.**
 
 ## Before you start
 <!-- bite: 6cca4a78-b46c-48fa-9e97-fee651c1ad7d -->
@@ -25,7 +25,7 @@ You need:
 ## What modelling data in SQLite is
 <!-- bite: 6318e2ec-b142-4009-a9f9-7e6bf5a2bc7f -->
 
-**Modelling data in SQLite is declaring tables whose column types mostly guide conversion rather than forbid it, unless you declare the table `STRICT`, in which case the engine refuses values that do not fit.** SQLite has five storage classes (null, integer, real, text, blob) and type names only assign an affinity, a conversion preference: a `TEXT` column stores numbers you converted, `BOOLEAN` stores plain integers. `STRICT` tables opt into refusals, and `CHECK`, `UNIQUE` and switched-on foreign keys enforce rules either way.
+SQLite lets almost any declared type hold almost any value, so what stops Mama Put's prices from turning into text, and what do `STRICT` tables refuse? SQLite has five storage classes (null, integer, real, text, blob) and type names only assign an affinity, a conversion preference: a `TEXT` column stores numbers you converted, `BOOLEAN` stores plain integers. `STRICT` tables opt into refusals, and `CHECK`, `UNIQUE` and switched-on foreign keys enforce rules either way.
 
 This is the Mama Put data layer taking shape: `customers`, `dishes`, `dish_tags`, `orders` and `payments`, the same names and prices as every other engine subject's version of this project. Where SQLite has no equivalent of a PostgreSQL type, the lesson says so and teaches the replacement.
 

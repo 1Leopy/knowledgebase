@@ -4,7 +4,7 @@ id: bb1d1880-2757-4acd-ba37-f8996945b1b1
 
 # Indexes
 
-InnoDB finds one dish among 50,000 constructed orders through a clustered primary key, so which index shape helps which question, and how do you read the plan that proves it?
+**An index in InnoDB is a sorted B-tree the engine maintains beside the data, and the primary key's B-tree is special: its leaf pages hold the whole row, so the table itself is that tree.**
 
 ## Before you start
 <!-- bite: 445355de-be41-48ec-88c8-23c465db5158 -->
@@ -25,7 +25,7 @@ You need:
 ## What indexes in MySQL are
 <!-- bite: 109b3bee-fd81-451a-8f0f-bc4d49d195c7 -->
 
-**An index in InnoDB is a sorted B-tree the engine maintains beside the data, and the primary key's B-tree is special: its leaf pages hold the whole row, so the table itself is that tree.** A secondary B-tree's leaves hold the indexed values plus the primary key, so following a secondary index means landing on the primary key first and only then reading the row — unless the secondary index already carries every column the query needs, which is a covering index and skips the second landing. `EXPLAIN` reports the planner's chosen access path before you run anything, and in the 8 line its tree and JSON formats print the same plan as a structure instead of a table.
+InnoDB finds one dish among 50,000 constructed orders through a clustered primary key, so which index shape helps which question, and how do you read the plan that proves it? A secondary B-tree's leaves hold the indexed values plus the primary key, so following a secondary index means landing on the primary key first and only then reading the row — unless the secondary index already carries every column the query needs, which is a covering index and skips the second landing. `EXPLAIN` reports the planner's chosen access path before you run anything, and in the 8 line its tree and JSON formats print the same plan as a structure instead of a table.
 
 ## Think of it like this
 <!-- bite: 3bacf2b5-a192-4544-9195-25a252b2b78c -->

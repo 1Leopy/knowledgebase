@@ -11,6 +11,8 @@ id: f242bb81-717b-4649-ae9d-5a416c43f957
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Rust yet; each lesson explains the Rust it uses, and [[languages/03-rust/01-why-rust-and-the-toolchain|Why Rust, and the Toolchain]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
+By the end of this lesson you can:
+
 1. Say what Axum is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Rust, from a first server to a production system.

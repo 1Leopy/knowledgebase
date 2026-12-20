@@ -4,7 +4,7 @@ id: e56eacdd-a829-4026-bb47-3081caa5c680
 
 # Optional 013a: Do You Need an ORM?
 
-You now have repositories that write their own SQL by hand, behind protocols. But why not let a library write it for you? Meet the ORM — and choosing one on purpose, in sync Flask.
+**An ORM (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you.**
 
 ## Before you start
 <!-- bite: 88d29ae7-1601-4b8f-94f4-5d6d5b7b34ed -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an ORM is
 <!-- bite: 18334fb9-0dbf-414a-a020-b2054002fee1 -->
 
-An **ORM** (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = %s` and mapping the row yourself, you ask for a dish model and the ORM builds the query, runs it and hands you the model.
+You now have repositories that write their own SQL by hand, behind protocols. But why not let a library write it for you? Meet the ORM — and choosing one on purpose, in sync Flask. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = %s` and mapping the row yourself, you ask for a dish model and the ORM builds the query, runs it and hands you the model.
 
 Think of it like washing plates. Right now Mama Put washes every plate by hand: that is psycopg, and you have seen every corner of every plate. A query builder hands you a better sponge, but you still wash; it is SQLAlchemy Core. An ORM is a dishwasher: you load it, press start, and clean plates come out — but you do not see inside while it runs, and anything awkward (a huge pan, a delicate glass) may need hand-washing anyway. **Where the picture stops working:** a dishwasher either cleans a plate or it doesn't, but an ORM sending the *wrong* queries still returns correct-looking results while quietly doing 51 trips to the database. In sync Flask that failure is never an error — which is exactly why it needs counting, below.
 

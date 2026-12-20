@@ -4,7 +4,7 @@ id: 0a921528-05ea-4309-8eb0-9093ad0dbb1c
 
 # Movement and Gravity
 
-We have a steady clock and clean actions. How does "right is held" become Ada speeding up, and a jump that rises and falls?
+**In a game, movement is three numbers changing each other every step.**
 
 ## Before you start
 <!-- bite: 4042f51b-0ba9-41c9-bbd1-682869b55851 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What movement in a game is
 <!-- bite: 1a8cf799-6b21-46d2-9d1b-2362528b3a45 -->
 
-In a game, movement is three numbers changing each other every step. **Position** is where Ada is. **Velocity** is how fast her position changes. **Acceleration** is how fast her velocity changes. Gravity is just an acceleration that always points down.
+We have a steady clock and clean actions. How does "right is held" become Ada speeding up, and a jump that rises and falls? **Position** is where Ada is. **Velocity** is how fast her position changes. **Acceleration** is how fast her velocity changes. Gravity is just an acceleration that always points down.
 
 Each step does two additions, in this order:
 

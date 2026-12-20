@@ -4,7 +4,7 @@ id: 78fd32ba-3cd4-4f6a-98c7-c5ce6e18ec30
 
 # Input Validation 2: Checking Every Request
 
-In part 1 we wrote schemas for the menu, but no route uses them yet. So how does every route check its input in one line, and what should the client hear when it's wrong?
+**Checking a request means running each piece of it (the body, the path parameters, the query string) through its schema before the handler does anything else, and stopping with a 400 if any piece fails.**
 
 ## Before you start
 <!-- bite: 4af88fe2-4f5a-48f8-826b-30184888c925 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What checking a request means
 <!-- bite: 9d5895ab-4172-478b-be03-e0de55d22330 -->
 
-Checking a request means running each piece of it (the body, the path parameters, the query string) through its schema **before** the handler does anything else, and stopping with a 400 if any piece fails.
+In part 1 we wrote schemas for the menu, but no route uses them yet. So how does every route check its input in one line, and what should the client hear when it's wrong?
 
 This is part 2 of 2 on validation. We write one small helper, `validate`, use it in every menu route, and then draw the line between a request that's badly formed and one that's fine but breaks a business rule.
 

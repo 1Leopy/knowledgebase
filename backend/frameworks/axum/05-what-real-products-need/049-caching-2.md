@@ -4,7 +4,7 @@ id: dc785c71-0bd1-4b6e-b8dd-0904c3c997be
 
 # Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits
 
-[[backend/frameworks/axum/05-what-real-products-need/048-caching-1|Caching with Redis 1]] can fetch a copy in milliseconds — but when Mama changes the price of jollof, which of the hundred cached lists containing jollof must go? And why should a phone download the whole menu again when it already has the last one?
+**Keeping a cache honest means making old copies unreachable the moment the real data changes — without hunting them down.**
 
 ## Before you start
 <!-- bite: d842ff9a-7ad1-4f91-a6ff-9d9b82e4531f -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What keeping a cache honest is
 <!-- bite: 7f6ed46a-6e1b-486a-9bd6-5ef0026b97bc -->
 
-**Keeping a cache honest means making old copies unreachable the moment the real data changes — without hunting them down.** You cannot list every key a dish appears in, and asking Redis to search for them (`KEYS menu:*`) is slow and blocks Redis while it runs. So instead of finding the copies, every key carries a generation number, and one bump makes every old key unreachable at once. The TTL is still there underneath: if the bump itself fails, no copy can be wrong for longer than its TTL.
+[[backend/frameworks/axum/05-what-real-products-need/048-caching-1|Caching with Redis 1]] can fetch a copy in milliseconds — but when Mama changes the price of jollof, which of the hundred cached lists containing jollof must go? And why should a phone download the whole menu again when it already has the last one? You cannot list every key a dish appears in, and asking Redis to search for them (`KEYS menu:*`) is slow and blocks Redis while it runs. So instead of finding the copies, every key carries a generation number, and one bump makes every old key unreachable at once. The TTL is still there underneath: if the bump itself fails, no copy can be wrong for longer than its TTL.
 
 This is part 2 of 2. Here: generations, HTTP caching, shared limits, what a cache must never hold, and testing.
 

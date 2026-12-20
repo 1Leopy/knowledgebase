@@ -4,7 +4,7 @@ id: 446edc9b-5475-4cd6-8c4b-bf4f711ffa01
 
 # Sagas 2: When No Rider Comes
 
-It's 12:03 on a Friday and Okada Riders says it has no riders. Ada has paid ₦4,500, her two plates are counted against the kitchen's limit, and she's watching "Finding a rider…". What happens next, and how do you make sure every bit of it is undone, even if the server dies halfway through undoing it?
+**Compensating means undoing a step's effect with a new action, because the step really happened and can't be rolled back.**
 
 ## Before you start
 <!-- bite: 384cfb82-5158-4e89-b10a-d203c8122aa1 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What compensating means
 <!-- bite: 44b22d5d-2aac-4b32-8319-446b1b20e66c -->
 
-**Compensating means undoing a step's effect with a new action, because the step really happened and can't be rolled back. Cancelling a booking, putting portions back and refunding a payment are compensations: each leaves a record that the step happened and was undone.** A rollback pretends something never happened. A compensation admits it did, and puts things right.
+It's 12:03 on a Friday and Okada Riders says it has no riders. Ada has paid ₦4,500, her two plates are counted against the kitchen's limit, and she's watching "Finding a rider…". What happens next, and how do you make sure every bit of it is undone, even if the server dies halfway through undoing it? **Cancelling a booking, putting portions back and refunding a payment are compensations: each leaves a record that the step happened and was undone.** A rollback pretends something never happened. A compensation admits it did, and puts things right.
 
 This is part 2 of 2 on sagas. [[backend/frameworks/axum/07-more-than-one-service/077-sagas-1|Sagas 1]] built the saga and its happy path. This part gives `decide` its failure branches, writes the compensations, handles late news, and decides where undoing stops being possible.
 

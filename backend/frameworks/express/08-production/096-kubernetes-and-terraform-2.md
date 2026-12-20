@@ -4,7 +4,7 @@ id: 9bd76d5a-90e3-4d6a-9885-9e36e0049d29
 
 # Kubernetes and Terraform 2: Mama Put on Kubernetes
 
-Three nodes are up, in a cluster, with nothing on them. `deploy.sh` and `roll.sh` know how to replace copies one at a time on **one** machine. But who decides which node each copy runs on, notices when a node dies at lunchtime, and starts its copies somewhere else, before anyone has woken up?
+**Kubernetes runs your containers across a group of machines and keeps them matching what you've written down: "three copies of the API, each with this much memory, ready when `/health/ready` says so".**
 
 ## Before you start
 <!-- bite: 5989286a-29f2-462e-8d51-a86dc39e967d -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What Kubernetes does
 <!-- bite: e37adca4-e5ed-474f-aebd-31e4916eb479 -->
 
-**Kubernetes runs your containers across a group of machines and keeps them matching what you've written down: "three copies of the API, each with this much memory, ready when `/health/ready` says so". When a copy crashes, a node dies or you change the image, it works out what to start and stop to get back to what you asked for.**
+Three nodes are up, in a cluster, with nothing on them. `deploy.sh` and `roll.sh` know how to replace copies one at a time on **one** machine. But who decides which node each copy runs on, notices when a node dies at lunchtime, and starts its copies somewhere else, before anyone has woken up? **When a copy crashes, a node dies or you change the image, it works out what to start and stop to get back to what you asked for.**
 
 That's the difference from Compose. Compose starts what you list, on one machine, once. Kubernetes keeps checking, on every machine, forever. Its small `kubectl` command reads and writes those wishes; you rarely tell it **how**, only **what**.
 

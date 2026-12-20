@@ -4,7 +4,7 @@ id: 5fee3439-949c-430c-8a44-be844541105c
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 1: Designing the Query and Checking It
 
-Mama Put's data lives in Postgres now, but `GET /menu` still sends every dish at once, and the kitchen will soon have thousands of orders. So how does a client ask for only *part* of a list — and how do we check every parameter it sends before any of it gets near SQL?
+**Pagination, filtering, searching, sorting and field selection are how a client asks for part of a long list, in the order it wants, without downloading everything.**
 
 ## Before you start
 <!-- bite: d0e13c91-599e-4ba5-9710-21c6862615a4 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What pagination, filtering, searching, sorting and field selection are
 <!-- bite: d3b19d69-8afa-4f37-b173-69095ee60df1 -->
 
-**These five are how a client asks for part of a long list, in the order it wants, without downloading everything: pagination gives one page at a time, filtering keeps only matching items, searching matches typed text, sorting chooses the order, and field selection sends only the fields asked for.** They're all query parameters on the same list routes, and in Go the work is turning those strings into checked values, then into SQL that's safe no matter what the client typed.
+Mama Put's data lives in Postgres now, but `GET /menu` still sends every dish at once, and the kitchen will soon have thousands of orders. So how does a client ask for only *part* of a list — and how do we check every parameter it sends before any of it gets near SQL? **Pagination gives one page at a time, filtering keeps only matching items, searching matches typed text, sorting chooses the order, and field selection sends only the fields asked for.** They're all query parameters on the same list routes, and in Go the work is turning those strings into checked values, then into SQL that's safe no matter what the client typed.
 
 This is part 1 of 3 on lists. Here we design the parameters, build the reader that checks them, and make sorting safe. Part 2 turns the checked values into one SQL query for the menu and pages through it with page numbers. Part 3 shows why page numbers fail on the kitchen's busy order list, and gives it a cursor instead.
 

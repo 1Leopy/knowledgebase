@@ -4,7 +4,7 @@ id: d6aec3ff-9724-44a7-b504-b8d9bbb42914
 
 # Observability 3: Metrics and Alerts
 
-Ada's question gets answered in seconds now. But nobody asked "is the API slow today?", "is the outbox backing up?", "has anyone ordered in the last half hour?" — those need numbers kept all the time.
+**A metric is a number the system keeps about itself over time, like requests answered or orders placed, and an alert is a rule that asks a person to look when those numbers say customers are being hurt.**
 
 ## Before you start
 <!-- bite: c3348ffa-376c-4f21-aaec-3b312007b64a -->
@@ -22,7 +22,7 @@ After this part you will be able to:
 ## What a metric is
 <!-- bite: 8ab9d8d7-77aa-4d36-a1bc-2481b98c8876 -->
 
-**A metric is a number the system keeps about itself over time, like requests answered or orders placed, and an alert is a rule that asks a person to look when those numbers say customers are being hurt.**
+Ada's question gets answered in seconds now. But nobody asked "is the API slow today?", "is the outbox backing up?", "has anyone ordered in the last half hour?" — those need numbers kept all the time.
 
 This is part 3, the last of the observability lessons. [[backend/frameworks/axum/08-production/081-observability-1|Part 1]] made the lines searchable and [[backend/frameworks/axum/08-production/082-observability-2|part 2]] joined one action across programs. This part keeps the numbers all the time — traffic, errors, latency, saturation, and Mama Put's own business — and alerts on what customers feel.
 

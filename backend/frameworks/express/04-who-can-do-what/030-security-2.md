@@ -4,7 +4,7 @@ id: 79b97ccf-43d6-419e-97fb-f8322ba74e6c
 
 # Security 2: Limits, Uploads and the Boring Things
 
-Headers, CORS and rate limits are in place. But one huge request, or one that dribbles in a byte a minute, can still tie the server up, and Mama wants photos uploaded by strangers. So how big may a request be, and how do you accept a file you can't trust?
+**A limit is a promise about what the server will put up with: how big a body may be, how long a request may take to arrive, how large a file may be.**
 
 ## Before you start
 <!-- bite: aa97d3c4-6da5-4cc4-b45d-046d042187e6 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a limit is
 <!-- bite: a7fa0b23-1de0-4554-862f-3915291d6024 -->
 
-A limit is a promise about what the server will put up with: how big a body may be, how long a request may take to arrive, how large a file may be. Every limit you don't choose is one an attacker chooses for you.
+Headers, CORS and rate limits are in place. But one huge request, or one that dribbles in a byte a minute, can still tie the server up, and Mama wants photos uploaded by strangers. So how big may a request be, and how do you accept a file you can't trust? Every limit you don't choose is one an attacker chooses for you.
 
 This is part 2 of 2. We set the limits, accept dish photos safely, and finish with the boring things that matter most.
 

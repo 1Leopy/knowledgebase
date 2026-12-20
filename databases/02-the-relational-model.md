@@ -4,7 +4,7 @@ id: 69cd32ad-86f4-46d0-9eaa-f0af0d8fff96
 
 # The Relational Model
 
-You can already write `SELECT` and `JOIN` from [[databases/01-your-first-sql|01 — Your First SQL Queries]] — but what do those statements assume a table really is?
+**The relational model is the idea that a database should store data as tables of rows and columns, and that you should ask for what you want without saying how to find it.**
 
 ## Before you start
 <!-- bite: 3ae7b363-b9b9-4665-9694-1a3bd334a168 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What the relational model is
 <!-- bite: f6ef3e8c-09c6-42ab-8b09-915a5c1c533f -->
 
-The relational model is the idea that a database should store data as tables of rows and columns, and that you should ask for what you want without saying how to find it. It came from Edgar Codd in 1970 and almost every database you use today is built on it. Your bank, your school's records and most apps on your phone keep their data in tables like this.
+The relational model came from Edgar Codd in 1970 and almost every database you use today is built on it. Your bank, your school's records and most apps on your phone keep their data in tables like this.
 
 ![The customers table as a relation: six rows (tuples) named Ada, Bola, Chidi, Dara, Efe and Femi across three columns (attributes) id, name and city, with the three Lagos rows highlighted.](images/db-02-relation-table.svg)
 
@@ -332,7 +332,7 @@ A foreign key makes the database refuse orphans. The blockquote that follows is 
 ## What survived
 <!-- bite: 8c95edec-7eea-4c12-8940-4405bfae7881 -->
 
-**The relational model is 55 years old and still the default.** Worth asking why.
+You can already write `SELECT` and `JOIN` from [[databases/01-your-first-sql|01 — Your First SQL Queries]] — but what do those statements assume a table really is? Worth asking why.
 
 **The mathematical foundation is genuine.** Because queries are algebra, they can be rewritten with provable equivalence. **No other data model has an optimiser story this strong** — you cannot automatically rewrite a hand-written traversal.
 

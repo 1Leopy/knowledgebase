@@ -4,7 +4,7 @@ id: 49251682-028c-4932-bbc5-7df02249d14b
 
 # Goats 1: Patrol
 
-Level 1 has a `G` at tile (12, 7). How does that letter become a goat that walks its roof?
+**`enemy.ts` makes goats and moves them.**
 
 ## Before you start
 <!-- bite: 659b48b0-ec50-4a78-b4f7-c25127ae83f3 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What enemy.ts is (for now)
 <!-- bite: 286409c6-1cb1-4baf-8a54-fef72570a040 -->
 
-`enemy.ts` makes goats and moves them. A `Goat` is a `Body` with a direction and an `alive` flag. `blockedAhead` checks the tile one pixel in front of its feet (solid: a wall) and the tile below that (empty: a drop). `updateGoat` turns round when blocked, then moves the goat at 60 px/s with gravity, through the same `moveX` and `moveY` as Ada. In the next lesson it learns to chase.
+Level 1 has a `G` at tile (12, 7). How does that letter become a goat that walks its roof? A `Goat` is a `Body` with a direction and an `alive` flag. `blockedAhead` checks the tile one pixel in front of its feet (solid: a wall) and the tile below that (empty: a drop). `updateGoat` turns round when blocked, then moves the goat at 60 px/s with gravity, through the same `moveX` and `moveY` as Ada. In the next lesson it learns to chase.
 
 ## Where we stopped
 <!-- bite: 9b26101b-b32a-4228-91f5-3cd5bd33b5cc -->

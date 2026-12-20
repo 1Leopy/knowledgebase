@@ -4,7 +4,7 @@ id: 692006ca-0458-448c-8595-9dba9e9bb29f
 
 # Wiring Dependencies
 
-Our files each have one job now, but the orders service still imports the real menu itself. So how do you give it a fake menu in a test, or a database connection later? You hand it what it needs, instead of letting it grab.
+**Wiring dependencies means handing each part of your app the things it needs (its dependencies) from the outside, instead of letting it grab them itself.**
 
 ## Before you start
 <!-- bite: 0a88b4e7-aba8-4dd5-94af-000da3423eed -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What wiring dependencies is
 <!-- bite: 21ca3bc2-c16c-4c58-9a50-05d315a93149 -->
 
-**Wiring dependencies means handing each part of your app the things it needs (its dependencies) from the outside, instead of letting it grab them itself.** Express has no built-in system for this, unlike NestJS or Spring. So in Express you do it with plain functions, in one place at startup, and that one place is the only file that knows how the whole app fits together.
+Our files each have one job now, but the orders service still imports the real menu itself. So how do you give it a fake menu in a test, or a database connection later? You hand it what it needs, instead of letting it grab. Express has no built-in system for this, unlike NestJS or Spring. So in Express you do it with plain functions, in one place at startup, and that one place is the only file that knows how the whole app fits together.
 
 In this lesson every repository, service and router becomes a factory function that receives its dependencies, `server.ts` becomes the one place that builds them, and we write our first test with a fake.
 

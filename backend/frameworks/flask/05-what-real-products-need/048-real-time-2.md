@@ -4,7 +4,7 @@ id: 7fb31ea9-d972-4d61-848f-804ccaecc8a7
 
 # Real-time Updates 2: Logins, Many Servers and Customers
 
-Part 1's stream needs an `Authorization` header — which a browser's `EventSource` cannot send — and only hears its own server's news. So how does a screen log in to a stream, how do two servers share one feed, and how does Ada watch her own order?
+**Pub/sub is a middlebox that copies each published message to every subscriber, keeping nothing.**
 
 ## Before you start
 <!-- bite: 2c89957c-03f7-4cca-9b7d-c1129ac19165 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What pub/sub is
 <!-- bite: b495c74c-592d-44bc-b003-2ae681dac46b -->
 
-**Pub/sub is a middlebox that copies each published message to every subscriber, keeping nothing.** Publishers don't know who listens; subscribers don't know who published. That decoupling is exactly what many servers need — and its forgetfulness (nothing is stored) is why the snapshot from part 1 remains the truth underneath.
+Part 1's stream needs an `Authorization` header — which a browser's `EventSource` cannot send — and only hears its own server's news. So how does a screen log in to a stream, how do two servers share one feed, and how does Ada watch her own order? Publishers don't know who listens; subscribers don't know who published. That decoupling is exactly what many servers need — and its forgetfulness (nothing is stored) is why the snapshot from part 1 remains the truth underneath.
 
 This is part 2 of 2. Tickets, the Redis hub swap, limits, and the customer stream.
 

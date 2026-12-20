@@ -4,7 +4,7 @@ id: b3bc002e-2b4f-4c7f-b853-54fd98d3ae5b
 
 # Optional 013c: SQLAlchemy 2 — Orders, Relations and Raw SQL
 
-The menu store is SQLAlchemy's. Now orders: the relation SQLAlchemy is famous for, the one guarantee the ORM version quietly loses, and the raw `text()` that restores it — counted, not claimed.
+**The SQLAlchemy orders store is the same `OrdersRepository` protocol (`place_taking_portions`, `find_by_id`, `update_status`) implemented on SQLAlchemy's async session.**
 
 ## Before you start
 <!-- bite: d601ab87-508c-4f3e-ba6f-36f658ea1e7e -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What the SQLAlchemy orders store is
 <!-- bite: 070016bc-25e9-4838-b416-f6c36d4db954 -->
 
-The same `OrdersRepository` protocol (`place_taking_portions`, `find_by_id`, `update_status`) implemented on SQLAlchemy's async session: ORM classes for the relation, a transaction via `async with session.begin():`, and — for the one statement that must stay exact — a raw `text()` guarded `UPDATE` with named binds. The service above it does not change a line.
+The menu store is SQLAlchemy's. Now orders: the relation SQLAlchemy is famous for, the one guarantee the ORM version quietly loses, and the raw `text()` that restores it — counted, not claimed. It uses ORM classes for the relation, a transaction via `async with session.begin():`, and — for the one statement that must stay exact — a raw `text()` guarded `UPDATE` with named binds. The service above it does not change a line.
 
 ## Where we stopped
 <!-- bite: 123b0b15-661d-4ced-9815-5289078287b5 -->

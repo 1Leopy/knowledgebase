@@ -4,7 +4,7 @@ id: 5646f276-5f29-4066-9e4b-801235ab86cd
 
 # Operating It
 
-The table is designed, guarded, priced in units and backed up on paper, so what do you watch at 3 a.m., and which lever do you pull first when the bill or the throttles move?
+**Operating DynamoDB is watching service metrics for throttling and headroom, alarming before customers feel either, and pulling the lever the evidence names: capacity shape, key design, item size or index sparsity.**
 
 ## Before you start
 <!-- bite: 83d50a1f-e5b7-4164-8d05-6d86d7b9d2e8 -->
@@ -26,7 +26,7 @@ You need:
 ## What operating DynamoDB is
 <!-- bite: 4fb987ef-591e-4e09-b5c2-802d70ba1863 -->
 
-**Operating DynamoDB is watching service metrics for throttling and headroom, alarming before customers feel either, and pulling the lever the evidence names: capacity shape, key design, item size or index sparsity.** The service reports per-table and per-index read and write throttle events, consumed capacity against provisioned, latency and errors; alarms sit on those metrics; Contributor Insights, a named service feature, ranks the items and partitions doing the talking. There is no slow log to tune, no vacuum to schedule and no disk to fill in your accounts, because the managed bargain of lesson 06 moved those duties to the service. What remains yours is exactly the design surface this subject has been building: keys, sizes, indexes, consistency choices and the capacity shape that pays for them.
+The table is designed, guarded, priced in units and backed up on paper, so what do you watch at 3 a.m., and which lever do you pull first when the bill or the throttles move? The service reports per-table and per-index read and write throttle events, consumed capacity against provisioned, latency and errors; alarms sit on those metrics; Contributor Insights, a named service feature, ranks the items and partitions doing the talking. There is no slow log to tune, no vacuum to schedule and no disk to fill in your accounts, because the managed bargain of lesson 06 moved those duties to the service. What remains yours is exactly the design surface this subject has been building: keys, sizes, indexes, consistency choices and the capacity shape that pays for them.
 
 ## Think of it like this
 <!-- bite: 18f0a117-6e36-4bb8-81b2-66aa54bd84e2 -->

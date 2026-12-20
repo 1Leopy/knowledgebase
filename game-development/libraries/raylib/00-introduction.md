@@ -11,6 +11,12 @@ id: 31bfc85d-a380-4651-b0a5-ade17b9ba45d
 
 Lesson 01 assumes C basics such as variables, functions, conditionals, loops and structs (see [[languages/04-c/index|C]]), and that you can open a terminal and run a command (see [[devops/01-linux/index|Linux and the shell]]). Lesson 01 then sets up a C compiler, raylib itself and an editor on your system.
 
+By the end of this lesson you can:
+
+1. Say what raylib provides and what it leaves to you.
+2. Name the two games in order.
+3. Say why plain C is part of the point.
+
 ## What raylib is
 <!-- bite: 60375c7b-6574-477f-b7e5-14474cc9f09d -->
 

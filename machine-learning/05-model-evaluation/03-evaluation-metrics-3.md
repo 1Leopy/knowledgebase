@@ -4,7 +4,7 @@ id: 7ab0fb1f-9263-4c6a-9c17-ad87451b5609
 
 # Evaluation Metrics 3: Log Loss
 
-So far we only scored the final yes or no. But what about the probability the model gave? That's what log loss judges.
+**Log loss is a score for a classifier's probabilities: it judges how much probability the model gave the right answer, and punishes confident wrong answers hardest.**
 
 ## Before you start
 <!-- bite: 867d879d-a3ce-4992-b285-ef2541014082 -->
@@ -19,7 +19,7 @@ After this lesson you will be able to:
 ## What log loss is
 <!-- bite: e2af155f-5930-4b74-bfd3-cff9e9586ce6 -->
 
-The metrics so far only looked at the final yes or no. But most classifiers first give a probability, such as "0.9 chance of spam". Log loss scores those probabilities: it is small when the model gave a high probability to the true class, and large when it didn't.
+So far we only scored the final yes or no. But what about the probability the model gave? That's what log loss judges. The metrics so far only looked at the final yes or no. But most classifiers first give a probability, such as "0.9 chance of spam". Log loss scores those probabilities: it is small when the model gave a high probability to the true class, and large when it didn't.
 
 Next: the formula, then three worked examples.
 

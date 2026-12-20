@@ -4,7 +4,7 @@ id: 1127611c-c297-4469-b535-5eac9c8db5cd
 
 # Visualisation 1: matplotlib
 
-You've got Mama Put's averages by weekday, by month and by rain, but a table of numbers is slow to read. So how do you turn them into pictures?
+**Data visualisation is turning numbers into pictures, like bar charts, line charts and histograms, so you can see patterns at a glance.**
 
 ## Before you start
 <!-- bite: 03410bf1-5cf0-4a2d-80f0-968376a3f2d8 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What data visualisation is
 <!-- bite: cef4b3bb-c4cc-41e5-be68-aec3a0575611 -->
 
-Data visualisation is turning numbers into pictures, like bar charts, line charts and histograms, so you can see patterns at a glance. The spending chart in a bank app and the step graph in a fitness app are the same idea.
+You've got Mama Put's averages by weekday, by month and by rain, but a table of numbers is slow to read. So how do you turn them into pictures? The spending chart in a bank app and the step graph in a fitness app are the same idea.
 
 In Python, nearly every chart is drawn by **matplotlib**, either directly or by a library built on it. This lesson teaches matplotlib's way of thinking, Figures and Axes, and four kinds of chart. The next lesson adds seaborn, which draws the usual data charts in one line.
 

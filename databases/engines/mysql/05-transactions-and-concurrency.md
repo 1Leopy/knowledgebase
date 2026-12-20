@@ -4,7 +4,7 @@ id: d631779d-0ee8-4de4-8ddb-ecbb4cdc27b1
 
 # Transactions and Concurrency
 
-InnoDB lets two sessions read the same pot of portions at once, so which reads see a snapshot, which reads lock, and what stops two rush-hour orders taking the last plate twice?
+**A transaction in InnoDB is a set of statements the engine treats as one unit with a consistent snapshot for ordinary reads, record locks for writes, and a commit point where the unit becomes durable.**
 
 ## Before you start
 <!-- bite: 71017f23-de4a-4be5-a6de-66bb3d861847 -->
@@ -25,7 +25,7 @@ You need:
 ## What transactions and concurrency in MySQL are
 <!-- bite: d4be8a33-fc35-4ff7-b448-b728feb00ac2 -->
 
-**A transaction in InnoDB is a set of statements the engine treats as one unit with a consistent snapshot for ordinary reads, record locks for writes, and a commit point where the unit becomes durable.** Ordinary `SELECT` statements take consistent reads: they read a snapshot of committed data as of a point the isolation level chooses, and they do not lock the rows they read. Writes and explicit locking reads — `SELECT ... FOR UPDATE` foremost — take current reads: the latest committed version, held under lock until the transaction ends. That split, snapshot reads that never wait against current reads that always lock, is the whole InnoDB concurrency story in one line.
+InnoDB lets two sessions read the same pot of portions at once, so which reads see a snapshot, which reads lock, and what stops two rush-hour orders taking the last plate twice? Ordinary `SELECT` statements take consistent reads: they read a snapshot of committed data as of a point the isolation level chooses, and they do not lock the rows they read. Writes and explicit locking reads — `SELECT ... FOR UPDATE` foremost — take current reads: the latest committed version, held under lock until the transaction ends. That split, snapshot reads that never wait against current reads that always lock, is the whole InnoDB concurrency story in one line.
 
 ## Think of it like this
 <!-- bite: bad42ffa-5131-4cf5-95ca-f21d2acedab9 -->

@@ -4,7 +4,7 @@ id: ba7ac433-ccb2-4867-ad16-20131d567e7a
 
 # Observability 2: Metrics
 
-Logs tell you about one event. Metrics tell you about all of them at once: "how many payments failed in the last 5 minutes?" is a metric question. So how do we count things, without drowning in our own numbers?
+**A metric is a number that changes over time, with a name and a small set of labels: payments settled, requests by route, how long calls took.**
 
 ## Before you start
 <!-- bite: eb2f151e-b3c7-4a34-adfb-0deb02ce78e0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a metric is
 <!-- bite: ed004c5a-5438-4b77-a48d-9d7b723a8840 -->
 
-**A metric is a number that changes over time, with a name and a small set of labels: payments settled, requests by route, how long calls took. Metrics are stored as time series by a system like Prometheus, which can then draw graphs and fire alerts.** Unlike logs, metrics don't keep the event — they keep the count, so they stay cheap however much traffic you have.
+Logs tell you about one event. Metrics tell you about all of them at once: "how many payments failed in the last 5 minutes?" is a metric question. So how do we count things, without drowning in our own numbers? **Metrics are stored as time series by a system like Prometheus, which can then draw graphs and fire alerts.** Unlike logs, metrics don't keep the event — they keep the count, so they stay cheap however much traffic you have.
 
 This is part 2 of 3. Here: the metrics library, labels and cardinality, serving them, and RED. Part 3 adds traces and alerts.
 

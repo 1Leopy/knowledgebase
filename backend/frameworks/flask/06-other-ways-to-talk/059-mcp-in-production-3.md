@@ -4,7 +4,7 @@ id: 4624ca0c-0e9c-434f-b57d-680a13d09c5b
 
 # MCP in Production 3: Prompt Injection, Limits and an Audit Trail
 
-Part 2 made spending need a quote and a confirmation. Two gaps remain: text written by strangers reaches the model through our tools, and an assistant can call tools in a loop with no ceiling and no record. So how small can we make the blast radius, and how do we prove what happened?
+**Prompt injection is text written by someone other than the person (a review, a note, a web page) that ends up in the model's input and tries to give it instructions.**
 
 ## Before you start
 <!-- bite: 1656f5cd-9f04-4cea-be62-182e461a026e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What prompt injection is
 <!-- bite: d3706819-20e2-4492-a392-9e2996b97a08 -->
 
-**Prompt injection is text written by someone other than the person (a review, a note, a web page) that ends up in the model's input and tries to give it instructions. The model can't reliably tell those from the person's own words, so the server must make sure such text can't cause real harm.**
+Part 2 made spending need a quote and a confirmation. Two gaps remain: text written by strangers reaches the model through our tools, and an assistant can call tools in a loop with no ceiling and no record. So how small can we make the blast radius, and how do we prove what happened? **The model can't reliably tell those from the person's own words, so the server must make sure such text can't cause real harm.**
 
 This is part 3 of 3. We shrink what injected text can do, add per-user limits and a daily cap, record where every order came from, and test it.
 

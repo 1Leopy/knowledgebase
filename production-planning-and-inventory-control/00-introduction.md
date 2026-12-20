@@ -11,7 +11,7 @@ id: 200ff1a9-c411-47fb-819c-11e1b3cdb575
 
 The preparation is modest: picture a small workshop and ask what must be made, what must be bought in, and what full shelves cost. If you have spent time with [[operations-research/index|Operations Research]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what this subject decides, in one plain sentence;
 - name its central tension, serving customers versus tying up money in shelves;

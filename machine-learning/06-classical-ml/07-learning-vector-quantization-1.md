@@ -4,7 +4,7 @@ id: ea867fb4-d8c4-4a7b-b41c-b91f45bd87a9
 
 # Learning Vector Quantization 1: Prototypes and the Update Rule
 
-KNN keeps every training point. But what if a few points could stand for each class instead? That's LVQ.
+**LVQ (learning vector quantization) is a supervised classification method that keeps a few prototype points for each class and classifies a new point by the closest prototype.**
 
 ## Before you start
 <!-- bite: c7dbf8ad-31c6-40a3-a327-75990331b32d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What LVQ is
 <!-- bite: ea96d165-f7e4-48c9-9517-3d0f5d487aa2 -->
 
-Learning Vector Quantization, or LVQ, was introduced by Teuvo Kohonen. It is a supervised method for classification, and it sits between two things we already know. Like KNN, it classifies a new point by finding the closest stored point. But KNN stores the whole training set, which uses a lot of memory and makes predictions slow (see [[machine-learning/06-classical-ml/05-k-nearest-neighbours-4|instance-based learning]]). LVQ instead keeps only a small set of **prototypes** (also called codebook vectors). Each prototype is a point with a class label, and it stands for a whole group of training points. Like K-Means, the prototypes move around during training, but unlike K-Means, LVQ uses the class labels to decide how they move.
+KNN keeps every training point. But what if a few points could stand for each class instead? That's LVQ. Learning Vector Quantization, or LVQ, was introduced by Teuvo Kohonen. It is a supervised method for classification, and it sits between two things we already know. Like KNN, it classifies a new point by finding the closest stored point. But KNN stores the whole training set, which uses a lot of memory and makes predictions slow (see [[machine-learning/06-classical-ml/05-k-nearest-neighbours-4|instance-based learning]]). LVQ instead keeps only a small set of **prototypes** (also called codebook vectors). Each prototype is a point with a class label, and it stands for a whole group of training points. Like K-Means, the prototypes move around during training, but unlike K-Means, LVQ uses the class labels to decide how they move.
 
 K-Means? We haven't met it yet; it comes in [[machine-learning/06-classical-ml/27-clustering-1|Clustering 1]]. For now, all you need is this: K-Means also keeps a few centre points and moves them during training, but it has no labels at all.
 

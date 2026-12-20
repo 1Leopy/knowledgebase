@@ -4,7 +4,7 @@ id: 5deb804c-da15-47b5-a3c8-d931f790e293
 
 # Real-time Updates 1: A Stream for the Kitchen
 
-Mama's kitchen screen should show a new paid order the second it lands, without anyone tapping refresh. So how do we push changes to a browser over plain HTTP — and what does it cost in this subject's threaded server?
+**Real-time updates are the server telling the client something changed, instead of the client asking repeatedly.**
 
 ## Before you start
 <!-- bite: c7c8d5ad-b81e-4d74-96c9-fe04438c7d60 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What real-time updates are
 <!-- bite: b7fa49ec-bf0b-4dfd-b8cd-073bf1bfd50a -->
 
-**Real-time updates are the server telling the client something changed, instead of the client asking repeatedly.** The spectrum runs from "ask often" (polling) to "the server holds the line open and speaks when it has news" (streaming). The right point on it is decided by one question: does the client ever need to talk back on the same connection?
+Mama's kitchen screen should show a new paid order the second it lands, without anyone tapping refresh. So how do we push changes to a browser over plain HTTP — and what does it cost in this subject's threaded server? The spectrum runs from "ask often" (polling) to "the server holds the line open and speaks when it has news" (streaming). The right point on it is decided by one question: does the client ever need to talk back on the same connection?
 
 This is part 1 of 2. Here the kitchen screen only listens: SSE over LISTEN/NOTIFY on one server. Part 2 adds one-use tickets (browsers can't send auth headers on streams), Redis pub/sub across servers, and a customer stream.
 

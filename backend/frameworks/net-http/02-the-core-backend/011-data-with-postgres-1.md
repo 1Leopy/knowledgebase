@@ -4,7 +4,7 @@ id: 8590a402-0e39-429f-a2c1-d9d0a256cbb3
 
 # Data with PostgreSQL 1: Tables and Migrations
 
-Stop Mama Put API and start it again, and every dish and every order is gone, because everything lives in memory. So where should the data live so it survives restarts and every copy of the app sees the same menu, and how do we create its tables the same way on every computer?
+**A database keeps your app's data safe on disk, outside the program, so it survives restarts and crashes and can be shared by every copy of the app at once.**
 
 ## Before you start
 <!-- bite: f897a4eb-fc0d-4af9-bf0e-68068c1563f4 -->
@@ -27,7 +27,7 @@ The pool and real queries are [[backend/frameworks/net-http/02-the-core-backend/
 ## What a database is
 <!-- bite: 66c5dd4d-0cc6-435f-b8cc-048a5dadd48d -->
 
-**A database keeps your app's data safe on disk, outside the program, so it survives restarts and crashes and can be shared by every copy of the app at once.**
+Stop Mama Put API and start it again, and every dish and every order is gone, because everything lives in memory. So where should the data live so it survives restarts and every copy of the app sees the same menu, and how do we create its tables the same way on every computer?
 
 PostgreSQL ("Postgres") is the one we use. In Go you talk to it through a **driver**, here `pgx`, using a **pool** of open connections, plain SQL with placeholders, and transactions for anything that must happen all together or not at all. This is part 1 of 3: Postgres running, its password kept safe, and the tables written as migrations.
 

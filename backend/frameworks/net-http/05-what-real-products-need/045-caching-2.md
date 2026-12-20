@@ -4,7 +4,7 @@ id: efb45084-dc04-4bc9-b979-eec85ce177ab
 
 # Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits
 
-Mama changes the price of jollof. Somewhere in Redis are a hundred cached menu answers containing the old price. How do we make every one of them unreachable — in one step, without finding them?
+**Staying honest with a cache means a copy is never trusted past the moment the truth changed — either because the change made the copy unreachable (a new generation), or because its TTL ran out.**
 
 ## Before you start
 <!-- bite: 09a7d688-7c44-4d85-abd1-95ef5f0880b5 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What staying honest with a cache is
 <!-- bite: 6bf2e3b5-dbcb-4657-8f62-90b2a26e8277 -->
 
-**Staying honest with a cache means a copy is never trusted past the moment the truth changed — either because the change made the copy unreachable (a new generation), or because its TTL ran out.** Invalidation on purpose, expiry as the backstop: when a bump fails, at most one TTL of stale data can ever be wrong. And HTTP gets the same honesty: `ETag` and `Cache-Control` tell phones and proxies exactly how long an answer may be believed.
+Mama changes the price of jollof. Somewhere in Redis are a hundred cached menu answers containing the old price. How do we make every one of them unreachable — in one step, without finding them? Invalidation on purpose, expiry as the backstop: when a bump fails, at most one TTL of stale data can ever be wrong. And HTTP gets the same honesty: `ETag` and `Cache-Control` tell phones and proxies exactly how long an answer may be believed.
 
 This is part 2 of 2 on caching. Part 1 made copies; here copies learn to die on time, phones learn to revalidate, and the rate limits stop being per-server.
 

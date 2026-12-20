@@ -4,7 +4,7 @@ id: 1861ca4d-3b3a-4c70-9255-5a01523b2c33
 
 # Optional 013d: Peewee 1: The Menu Store
 
-SQLAlchemy brought a session, a unit of work and an identity map. Peewee brings none of that: model classes that save themselves, over thread-local connections — the oldest sync shape in Python web work, and still the one Flask microservices reach for. Same protocols, opposite machinery.
+**A menu store on Peewee is the same `MenuRepository` protocol built on a `Dish` model whose classmethods query and whose instances save themselves, over connections Peewee keeps per-thread.**
 
 ## Before you start
 <!-- bite: f315a88f-d4f0-47a3-b582-820cbc26fcb5 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a menu store on Peewee is
 <!-- bite: 3ac049b2-56c6-48ee-9096-ecf6fec136e6 -->
 
-A menu store on Peewee is the same storekeeper a third time, behind the same protocol, with the lightest machinery yet: a `Dish` model whose classmethods query and whose instances save, over connections Peewee keeps per-thread. No session to scope, no identity map, no unit of work — and, in exchange, no automatic tracking either: a Peewee model instance is a snapshot you carry, and `save()` writes its current fields back.
+SQLAlchemy brought a session, a unit of work and an identity map. Peewee brings none of that: model classes that save themselves, over thread-local connections — the oldest sync shape in Python web work, and still the one Flask microservices reach for. Same protocols, opposite machinery. It is the same storekeeper a third time, with the lightest machinery yet. No session to scope, no identity map, no unit of work — and, in exchange, no automatic tracking either: a Peewee model instance is a snapshot you carry, and `save()` writes its current fields back.
 
 This is part 1 of 2 on the Peewee detour. Here: the proxy, the dish model, the menu repository. Part 2 does orders, the restored guarantee inside `db.atomic()`, and counted queries.
 

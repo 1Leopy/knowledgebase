@@ -4,7 +4,7 @@ id: b3e3b8fb-99bf-4866-b1be-ae82ae7815bd
 
 # Indexes
 
-SQLite finds one dish among 50,000 orders by walking its table or by searching a B-tree, so which index shape helps which question, and how do you read the plan detail that proves it?
+**An index in SQLite is a separate B-tree the engine maintains beside the table, mapping column values to the rowids holding matching rows, at the price of extra writes and disk.**
 
 ## Before you start
 <!-- bite: eb3b1cc2-4fe3-4fb8-baf0-ba7c207a7cff -->
@@ -25,7 +25,7 @@ You need:
 ## What indexes in SQLite are
 <!-- bite: 7cc6fa60-917e-403a-a64f-98f48564127d -->
 
-**An index in SQLite is a separate B-tree the engine maintains beside the table, mapping column values to the rowids holding matching rows, at the price of extra writes and disk.** There is always a table B-tree keyed by the rowid (or by the primary key on a `WITHOUT ROWID` table); a secondary index is another B-tree whose entries carry the indexed values plus the rowid. A covering index carries every column the query needs, so the count can be answered from the index alone. A partial index indexes only rows matching a `WHERE` clause. An expression index indexes the value of an expression, such as a JSON extraction, instead of a bare column. `EXPLAIN QUERY PLAN` prints the plan shape the engine chose, one detail line per step, without running the query.
+SQLite finds one dish among 50,000 orders by walking its table or by searching a B-tree, so which index shape helps which question, and how do you read the plan detail that proves it? There is always a table B-tree keyed by the rowid (or by the primary key on a `WITHOUT ROWID` table); a secondary index is another B-tree whose entries carry the indexed values plus the rowid. A covering index carries every column the query needs, so the count can be answered from the index alone. A partial index indexes only rows matching a `WHERE` clause. An expression index indexes the value of an expression, such as a JSON extraction, instead of a bare column. `EXPLAIN QUERY PLAN` prints the plan shape the engine chose, one detail line per step, without running the query.
 
 ## Think of it like this
 <!-- bite: b72c0c18-f462-4527-bedf-8baf9d93cae7 -->

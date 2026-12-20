@@ -4,7 +4,7 @@ id: 27613192-f70c-4a8c-816c-fab70639aecd
 
 # Background Jobs and Queues 2: Using Jobs Safely
 
-The queue and the worker exist, but nothing uses them yet: receipts, webhooks and photos still happen in the request. What changes when they move to jobs — and what can go wrong in the move?
+**Using a job safely means the work can be queued twice, run twice, and run late — and none of those hurt.**
 
 ## Before you start
 <!-- bite: 4b1b97b7-fa15-491f-b345-0a9cc29b32b7 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What using a job safely is
 <!-- bite: e9ba6b57-f498-4f59-b0d5-88720e1224b4 -->
 
-**Using a job safely means the work can be queued twice, run twice, and run late — and none of those hurt.** At-least-once delivery guarantees the repeats; chosen `TaskID`s stop most duplicates; the work itself (a guarded update, a sent-marker check) absorbs the rest. And where the queueing itself can fail — Redis down at the wrong second — the truth stays in Postgres, so a sweeper can find the gap and queue the job again.
+The queue and the worker exist, but nothing uses them yet: receipts, webhooks and photos still happen in the request. What changes when they move to jobs — and what can go wrong in the move? At-least-once delivery guarantees the repeats; chosen `TaskID`s stop most duplicates; the work itself (a guarded update, a sent-marker check) absorbs the rest. And where the queueing itself can fail — Redis down at the wrong second — the truth stays in Postgres, so a sweeper can find the gap and queue the job again.
 
 This is part 2 of 3 on background jobs. Part 1 built the queue and the worker; here the real work moves onto it. Part 3 puts jobs on a timetable and closes the Postgres–Redis gap for good.
 

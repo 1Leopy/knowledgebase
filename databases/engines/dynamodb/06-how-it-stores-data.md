@@ -4,7 +4,7 @@ id: bfa676b0-e5c5-4c77-b2c3-d912eaa5f39a
 
 # How It Stores Data
 
-Reads and writes so far were counted in items, so what does the service actually charge for, how are items sized and rounded, and where do they physically land?
+**Storage in DynamoDB is items hashed by partition key across service-managed partitions, charged for in capacity units that round every item up to started blocks.**
 
 ## Before you start
 <!-- bite: 8ef635ab-e151-4392-ba20-b50db442a1ef -->
@@ -26,7 +26,7 @@ You need:
 ## What storage in DynamoDB is
 <!-- bite: 74a53747-9b79-442e-b582-66e303430a5b -->
 
-**Storage in DynamoDB is items hashed by partition key across service-managed partitions, charged for in capacity units that round every item up to started blocks.** The partition key's hash places the item; items sharing a partition key share a partition and its throughput ceiling, which is why lesson 02's hot partition matters physically and not just logically. Reads bill in read capacity units, RCU, rounded per $4$ KB block; writes bill in write capacity units, WCU, rounded per $1$ KB block. A single read call returns at most a $1$ MB page of evaluated items and hands back a continuation key for the rest. Adaptive capacity, named honestly as a service behaviour rather than a setting you dial, lets a hot partition borrow unused throughput from quieter neighbours over time, smoothing bursts that fixed provisioning would throttle.
+Reads and writes so far were counted in items, so what does the service actually charge for, how are items sized and rounded, and where do they physically land? The partition key's hash places the item; items sharing a partition key share a partition and its throughput ceiling, which is why lesson 02's hot partition matters physically and not just logically. Reads bill in read capacity units, RCU, rounded per $4$ KB block; writes bill in write capacity units, WCU, rounded per $1$ KB block. A single read call returns at most a $1$ MB page of evaluated items and hands back a continuation key for the rest. Adaptive capacity, named honestly as a service behaviour rather than a setting you dial, lets a hot partition borrow unused throughput from quieter neighbours over time, smoothing bursts that fixed provisioning would throttle.
 
 None of the physical layout is yours to inspect, tune or back up file by file. That is the managed bargain: no pages, no vacuum, no disk to watch, and in exchange, capacity arithmetic and key design are the whole storage craft this subject teaches.
 

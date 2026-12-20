@@ -4,7 +4,7 @@ id: 3638bc99-baee-4710-8dbd-dee0f38a854a
 
 # Feature Engineering & Scaling
 
-Feature engineering is reshaping raw columns so a model can learn from them more easily.
+**Feature engineering is reshaping raw columns so a model can learn from them more easily.**
 
 ## Before you start
 <!-- bite: 2ee66999-a973-4805-8c4e-1601ecba26f1 -->

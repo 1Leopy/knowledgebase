@@ -5,7 +5,9 @@ kind: reference
 
 # Machine Learning Question Bank
 
-Extra practice questions for the Machine Learning subject, grouped by section, each with a worked solution. Use it alongside the quizzes at the end of each lesson and the four mock exams. Each question points to the lesson that teaches the method, and the solution is hidden under **Solution**, so you attempt it first.
+**The question bank is extra practice questions for the Machine Learning subject, grouped by section, each with a worked solution.**
+
+Use it alongside the quizzes at the end of each lesson and the four mock exams. Each question points to the lesson that teaches the method, and the solution is hidden under **Solution**, so you attempt it first.
 
 **How to use this:** when you finish a section, try its questions closed-book, on paper, with a calculator. Open the solution only after you have an answer, then compare step by step. For timed practice in the SSG 535 format, sit the mock exams: [[machine-learning/mock-exam-1|Mock Exam 1]] is the real 2025/26 paper.
 

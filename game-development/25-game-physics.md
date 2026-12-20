@@ -4,7 +4,7 @@ id: c02c8019-9fdb-45fb-95db-0f8b996c8205
 
 # Game Physics
 
-Swap two lines in your update code, and a bouncing spring either settles down or explodes off the screen. Why does something so small matter so much?
+**Game physics is the code that moves objects the way things move in the world: falling, bouncing, sliding, stacking.**
 
 ## Before you start
 <!-- bite: 32a02b1f-b2ca-4bd3-b50b-4c869ecf1acf -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What game physics is
 <!-- bite: 7e491362-01b3-45a7-b78f-c07e1ea70951 -->
 
-**Game physics** is the code that moves objects the way things move in the world: falling, bouncing, sliding, stacking. It isn't a true simulation. It's a set of approximations chosen to look right, run fast and, above all, stay **stable**: a game can be a little wrong, but it can never explode.
+Swap two lines in your update code, and a bouncing spring either settles down or explodes off the screen. Why does something so small matter so much? Game physics isn't a true simulation. It's a set of approximations chosen to look right, run fast and, above all, stay **stable**: a game can be a little wrong, but it can never explode.
 
 Physics has two halves: working out **motion** (this lesson) and working out **contacts**, what touches what and how they push apart ([[game-development/26-physics-engines|Physics Engines]]).
 

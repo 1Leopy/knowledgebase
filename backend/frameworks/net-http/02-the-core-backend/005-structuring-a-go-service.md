@@ -4,7 +4,7 @@ id: 71ec1ca8-f44a-4ca6-84e1-3ce49c4e192c
 
 # Structuring a Go Service
 
-All of Mama Put API now sits in two files in package `main`, with routes, rules and start-up code mixed together. So where should each piece of code live, so you can find it, change it and test it without touching the rest?
+**Structuring a service means deciding which code lives in which package, so each part has one job and you can find, change and test it without touching the rest.**
 
 ## Before you start
 <!-- bite: d3e1b144-ebf7-4958-ba1e-2e76f887eb82 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What structuring a service is
 <!-- bite: 0fe73d30-d1fa-4264-b995-a2110eb09d0d -->
 
-**Structuring a service means deciding which code lives in which package, so each part has one job and you can find, change and test it without touching the rest.** In Go, the package is the unit of everything: of naming, of what's visible, and of what may depend on what.
+All of Mama Put API now sits in two files in package `main`, with routes, rules and start-up code mixed together. So where should each piece of code live, so you can find it, change it and test it without touching the rest? In Go, the package is the unit of everything: of naming, of what's visible, and of what may depend on what.
 
 Get the packages right and the rest of the app has somewhere obvious to go. In this lesson Mama Put API moves into `cmd/` and `internal/`, one package per feature, with handlers, services and stores each doing one job.
 

@@ -4,7 +4,7 @@ id: 2067d878-5908-4df1-a4fd-f0eef8eba075
 
 # GraphQL 1: A Schema on the Same Services
 
-The rider chat runs over WebSockets now. But Ada's phone app wants an order, its dish, and her last few orders, each with its dish, all shaped exactly for one screen. How does she ask for just those fields, in one request, instead of six trips to REST?
+**GraphQL is a way of asking an API for data where the client writes down exactly which fields it wants, across several related things, and gets back exactly that, in one request.**
 
 ## Before you start
 <!-- bite: 0fff609d-5b61-4394-856a-dcbfcd9b38d6 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What GraphQL is
 <!-- bite: 1c121889-5b22-40ee-95f7-2d114289cb6a -->
 
-**GraphQL is a way of asking an API for data where the client writes down exactly which fields it wants, across several related things, and gets back exactly that, in one request.** A REST API has fixed answers at fixed addresses; a GraphQL API has one address and a typed description of everything it can answer, called the **schema**. In Rust, `async-graphql` builds that schema from ordinary Rust types, so the schema can't disagree with the code that answers it.
+The rider chat runs over WebSockets now. But Ada's phone app wants an order, its dish, and her last few orders, each with its dish, all shaped exactly for one screen. How does she ask for just those fields, in one request, instead of six trips to REST? A REST API has fixed answers at fixed addresses; a GraphQL API has one address and a typed description of everything it can answer, called the **schema**. In Rust, `async-graphql` builds that schema from ordinary Rust types, so the schema can't disagree with the code that answers it.
 
 This is part 1 of 2 on GraphQL. Here: when it helps, the schema built from Rust types, resolvers on the same services as REST, and serving it at `POST /graphql`. [[backend/frameworks/axum/06-other-ways-to-talk/057-graphql-2|GraphQL 2]] fixes the N+1 problem with a dataloader, shapes errors, refuses expensive queries, publishes the schema as a checked file, and tests it all.
 

@@ -4,7 +4,7 @@ id: 859103b0-4b86-4bbd-a8a3-d45ff9a1e6ec
 
 # Versioning 2: Running Two Versions and Retiring One
 
-In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one FastAPI app, and how do you switch v1 off without stranding anyone?
+**Running two versions means mounting one router per version (`/v1`, `/v2`) built from the same services, each with its own presenter, input model and `response_model`, so old and new clients are both served correctly at the same time.**
 
 ## Before you start
 <!-- bite: 8b32c5f9-8e3f-4700-92d2-747de2d10f04 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running two versions is
 <!-- bite: 2f18a59e-53bf-4349-9552-1981c9a29d22 -->
 
-Running two versions means mounting one router per version (`/v1`, `/v2`) built from the same services, each with its own presenter, input model and `response_model`, so old and new clients are both served correctly at the same time. The un-prefixed paths (`/menu`, `/orders`) keep answering as v1, because that is where every existing client is already pointing.
+In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one FastAPI app, and how do you switch v1 off without stranding anyone? The un-prefixed paths (`/menu`, `/orders`) keep answering as v1, because that is where every existing client is already pointing.
 
 This is part 2 of 2. We wire the presenters into the router factories, mount both versions in the lifespan, then retire v1 on a schedule everyone can see.
 

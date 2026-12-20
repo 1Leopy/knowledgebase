@@ -4,7 +4,7 @@ id: 19f349a7-e42f-43a1-8f04-b861ef562e86
 
 # Clustering 2: Four More Kinds of Clustering
 
-K-means makes round groups around centres. But what if the data isn't shaped like that? There are other kinds of clustering.
+**The other kinds of clustering build groups differently from k-means: by how crowded the points are, by joining the nearest groups step by step, by fitting distributions, or by letting a point belong to several groups at once.**
 
 ## Before you start
 <!-- bite: 9e167186-0ce5-45a2-a58c-8b338bd534f4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the other kinds of clustering are
 <!-- bite: fba96daa-d998-4fda-ba5a-bf24cfe70625 -->
 
-K-means forms round groups around centroids, but data isn't always shaped like that. Four other kinds of clustering build groups differently: by how crowded the points are, by joining the nearest groups step by step, by fitting distributions, or by letting a point belong to several groups at once.
+K-means makes round groups around centres. But what if the data isn't shaped like that? There are other kinds of clustering. K-means forms round groups around centroids, but data isn't always shaped like that.
 
 Next: each kind with its algorithms, pros and cons, then where clustering is used.
 

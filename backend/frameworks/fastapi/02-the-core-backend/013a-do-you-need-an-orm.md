@@ -4,7 +4,7 @@ id: 20bd0ca4-aef0-4262-b727-bd5cc520c145
 
 # Optional 013a: Do You Need an ORM?
 
-You now have repositories that write their own SQL by hand, behind protocols. But why not let a library write it for you? Meet the ORM — and choosing one on purpose.
+**An ORM (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you.**
 
 ## Before you start
 <!-- bite: 3393992c-d52e-4b75-affe-767cc97f9cc3 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an ORM is
 <!-- bite: d376a139-b7e8-4eb3-84e4-d6974f4c08ad -->
 
-An **ORM** (object–relational mapper) is a library that turns rows into objects in your language and back, and writes the SQL for you. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = $1` and mapping the row yourself, you ask for a dish model and the ORM builds the query, runs it and hands you the model.
+You now have repositories that write their own SQL by hand, behind protocols. But why not let a library write it for you? Meet the ORM — and choosing one on purpose. Instead of `SELECT id, name, price_naira, ... FROM dishes WHERE id = $1` and mapping the row yourself, you ask for a dish model and the ORM builds the query, runs it and hands you the model.
 
 Think of it like washing plates. Right now Mama Put washes every plate by hand: that is asyncpg, and you have seen every corner of every plate. A query builder hands you a better sponge, but you still wash; it is SQLAlchemy Core. An ORM is a dishwasher: you load it, press start, and clean plates come out — but you do not see inside while it runs, and anything awkward (a huge pan, a delicate glass) may need hand-washing anyway. **Where the picture stops working:** a dishwasher either cleans a plate or it doesn't, but an ORM sending the *wrong* queries still returns correct-looking results while quietly doing 51 trips to the database. In async Python there is a sharper version of that failure, coming up under "The async twists".
 

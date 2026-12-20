@@ -4,7 +4,7 @@ id: ad8352f8-41e8-4c57-ba33-72df1d4d30fc
 
 # Your First net/http Server
 
-In Installing and Setting Up net/http we installed Go and made an empty module. So what does it take to make that module answer a request, and what does Go actually do when one arrives?
+**A first net/http server is a Go program that listens for HTTP requests and hands each one to the function you registered for its route.**
 
 ## Before you start
 <!-- bite: 90940845-c033-474c-9e6b-7d07fe13df8b -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a first net/http server is
 <!-- bite: 67ecc7be-1bf7-45a5-8a01-7b2a093ba70c -->
 
-**`net/http` is the package that comes with Go for answering web requests: you say "when someone asks for this address, run this function", and Go does the rest.** If you have ever opened an app that loaded a list of things from a server, a backend somewhere took that request and sent the list back.
+In Installing and Setting Up net/http we installed Go and made an empty module. So what does it take to make that module answer a request, and what does Go actually do when one arrives? **`net/http` is the package that comes with Go for answering web requests: you say "when someone asks for this address, run this function", and Go does the rest.** If you have ever opened an app that loaded a list of things from a server, a backend somewhere took that request and sent the list back.
 
 A first net/http server is the smallest version of that: one file that makes a router, gives it an address to answer, and starts listening. In this lesson we write it, run it, follow one request through it step by step, and then fix the one line every tutorial gets wrong.
 

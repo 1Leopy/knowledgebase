@@ -4,12 +4,12 @@ id: d5d13d48-d48b-491f-a3c7-f74edc03f3b2
 
 # MLOps Fundamentals
 
-MLOps is getting ML models into real use and keeping them working.
+**MLOps is the practice of getting machine learning models into real use and keeping them working well over time.**
 
 ## What MLOps is
 <!-- bite: b8bb1bab-c9a2-4e64-b984-d31c1b02da0c -->
 
-MLOps is the practice of getting machine learning models into real use and keeping them working well over time. It borrows most of its tools from DevOps, the practice of shipping and running ordinary software. Training a model once is the easy part. Keeping the fraud check in a bank app accurate month after month is what MLOps is for.
+MLOps borrows most of its tools from DevOps, the practice of shipping and running ordinary software. Training a model once is the easy part. Keeping the fraud check in a bank app accurate month after month is what MLOps is for.
 
 MLOps is the discipline of reliably building, deploying, and maintaining ML models in production. It's **DevOps applied to ML**, and it borrows most of DevOps wholesale — CI/CD, containers, infrastructure-as-code, monitoring. So rather than re-explain those, this section **cross-links the [[devops/index|DevOps domain]]** for the shared parts and focuses on what's genuinely ML-specific.
 

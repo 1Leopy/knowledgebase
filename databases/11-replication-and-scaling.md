@@ -4,7 +4,7 @@ id: 30e0dd6c-8488-46be-a26c-3b41b703e599
 
 # Replication and Scaling
 
-Lesson 10 made one machine survive a crash — so what changes when the machine, not the crash, is the problem?
+**Replication is keeping copies of a database on more than one machine, and scaling is growing a database to handle more users and more data.**
 
 ## Before you start
 <!-- bite: fec7b1a6-e1b9-4e9a-a0e0-84b0b1dd323e -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What replication is
 <!-- bite: 2a59be02-34d0-4423-9e22-1531dde67430 -->
 
-Replication is keeping copies of a database on more than one machine, and scaling is growing a database to handle more users and more data. The lesson's advice is to make one machine bigger first and only spread out when you must. Big apps keep copies so that if one server fails, another can take over.
+Lesson 10 made one machine survive a crash — so what changes when the machine, not the crash, is the problem? The lesson's advice is to make one machine bigger first and only spread out when you must. Big apps keep copies so that if one server fails, another can take over.
 
 ![A replication topology: one primary accepts all writes and streams its write-ahead log to three replicas, any of which can serve reads or take over after a failover.](images/db-11-topology.svg)
 

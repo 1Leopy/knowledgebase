@@ -4,7 +4,7 @@ id: 929dc59e-6d1a-4159-b981-6db2231ac4e4
 
 # Getting Started
 
-You've built two games idea by idea. Now you're on your own. What should your next game be, and how do you make sure you finish it?
+**Getting started in game development means picking a game far smaller than you want to make, building it in an existing engine or library, and finishing it: menus, sound and a build someone else can play.**
 
 ## Before you start
 <!-- bite: 8eb55d41-84ed-49d6-8481-2b3442fcb35e -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What getting started means here
 <!-- bite: 40616a76-a517-41fa-9ace-2cef2b22d80a -->
 
-**Getting started** in game development means picking a game far smaller than you want to make, building it in an existing engine or library, and **finishing** it: menus, sound and a build someone else can play. The skill you're really training is finishing. Most people who want to make games never do, and it's rarely for lack of talent.
+You've built two games idea by idea. Now you're on your own. What should your next game be, and how do you make sure you finish it? The skill you're really training is finishing. Most people who want to make games never do, and it's rarely for lack of talent.
 
 ## Think of it like this
 <!-- bite: 89036961-1028-4c36-8deb-10a62882ab09 -->

@@ -11,14 +11,12 @@ id: 9a6bf032-ee0f-43f2-be55-28a7ee8ce93e
 
 You need basic programming first, taught in [[programming-fundamentals/index|Programming Fundamentals]]. Some [[frontend/index|Frontend]] experience helps, because modern mobile screens are built in a similar declarative way to modern web screens, but it is not required.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what mobile development is;
 - name the limits a phone puts on an app that shape the whole route;
 - name the route through the core lessons in its main groups;
 - say what to decide, and what to read, before you commit to one platform or to both.
-
-Start with the first three core lessons, which cover the limits phones put on you. Everything after them works within those limits.
 
 ## What Mobile is
 <!-- bite: 358d1301-8b13-4384-a967-2ddc124b21c4 -->
@@ -57,6 +55,8 @@ The core lessons, in order:
 14. **Native vs Cross-Platform** — separate apps against one app for both, based on team and app.
 
 Separate framework subjects then cover the individual platforms and shared building.
+
+Start with the first three core lessons, which cover the limits phones put on you. Everything after them works within those limits.
 
 ## Check your understanding
 <!-- bite: 0b6ff3c9-f8f2-4faa-8581-a7db72ae5bf2 -->

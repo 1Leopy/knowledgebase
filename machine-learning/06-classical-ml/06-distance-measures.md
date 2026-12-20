@@ -4,7 +4,7 @@ id: 810bdab8-7464-4cdd-9b83-de095e22bdcf
 
 # Distance Measures
 
-KNN keeps asking which point is closest. But what does "close" mean, as a number? That's a distance measure.
+**A distance measure is a number for how close two points are.**
 
 ## Before you start
 <!-- bite: c14b1766-c8df-46bd-90c8-c35cbce35cdd -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a distance measure is
 <!-- bite: b7842a76-141b-47f4-a71a-0db4cdad354a -->
 
-KNN, clustering and LVQ all depend on one idea: how close are two points? In KNN 1 we used one answer, the straight-line (Euclidean) distance. There are others. A **distance measure** gives that closeness as a number. Smaller means more alike. Let p and q be two points, each with n features.
+KNN keeps asking which point is closest. But what does "close" mean, as a number? That's a distance measure. KNN, clustering and LVQ all depend on one idea: how close are two points? In KNN 1 we used one answer, the straight-line (Euclidean) distance. There are others. A **distance measure** gives that closeness as a number. Smaller means more alike. Let p and q be two points, each with n features.
 
 Next: the four distance measures, then five worked examples.
 

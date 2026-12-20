@@ -4,7 +4,7 @@ id: 130f7a1d-e2f1-4acc-932f-809ab7247991
 
 # Security 1: Headers, CORS and Rate Limits
 
-Everything so far assumed our own app was the one calling. Out on the internet, people guess passwords, flood servers and call APIs from other websites. So what does a Flask API do to stand up to callers who are trying to break it?
+**Security, for a backend, means making sure the API still behaves correctly when the people calling it are trying to break it: guessing passwords, flooding it with requests, calling it from someone else's website, or sending "files" that are really attacks.**
 
 ## Before you start
 <!-- bite: 8f186491-6e8e-46a8-9850-71e34338ff78 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What security means for a backend
 <!-- bite: 42e65db8-b7cf-40c0-b39b-679bad910847 -->
 
-**Security, for a backend, means making sure the API still behaves correctly when the people calling it are trying to break it: guessing passwords, flooding it with requests, calling it from someone else's website, or sending "files" that are really attacks.** Everything so far assumed our own app was the caller. This lesson assumes the internet is.
+Everything so far assumed our own app was the one calling. Out on the internet, people guess passwords, flood servers and call APIs from other websites. So what does a Flask API do to stand up to callers who are trying to break it? Everything so far assumed our own app was the caller. This lesson assumes the internet is.
 
 This is part 1 of 2. Here we add security headers, CORS and rate limits. Part 2 adds size limits and timeouts, safe photo uploads, and the boring habits that matter most.
 

@@ -4,7 +4,7 @@ id: db008cf6-6da1-4570-a0dc-0f2f0b9ed0ec
 
 # pandas 3: Joining, Sorting and Speed
 
-Mama Put's 2025 price rise lives in a second table. So how do you bring two tables together?
+**Joining is putting two tables side by side, matching their rows on a column they share.**
 
 ## Before you start
 <!-- bite: 992be154-5529-41ca-8576-c2f3175dc8f0 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What joining is
 <!-- bite: 4ed75329-e992-47b5-9d23-15e2c0182cd8 -->
 
-Joining is putting two tables side by side, matching their rows on a column they share. Mama Put's sales have a year on every row; a price list has a price for each year. Match the years, and every day gets its price.
+Mama Put's 2025 price rise lives in a second table. So how do you bring two tables together? Mama Put's sales have a year on every row; a price list has a price for each year. Match the years, and every day gets its price.
 
 pandas calls this a **merge**. It's the same idea as a join in a database, and it's how most real data comes together: sales with prices, customers with orders, students with results. This lesson does merging first, then stacking, sorting and the index, then speed.
 

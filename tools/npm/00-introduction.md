@@ -11,6 +11,12 @@ id: 7c5d26e3-97fd-4cd7-b540-27fec57e5959
 
 The two lessons assume you can use npm at the everyday level, you know what an environment variable is and how to set one for a single command (see [[devops/01-linux/10-environment-variables|Environment Variables]]), and you know the difference between a web address's host and its path, since registries are addressed that way.
 
+By the end of this lesson you can:
+
+1. Say what a package name resolves against.
+2. Say what the settings files decide, and where credentials live.
+3. Name the two lessons in order.
+
 ## What npm is
 <!-- bite: dc33d9ba-6c29-477b-b54c-d561119091fa -->
 

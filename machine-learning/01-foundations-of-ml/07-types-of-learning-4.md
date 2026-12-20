@@ -4,7 +4,7 @@ id: 42f034e9-4dd9-42f2-b674-14fdf70b2b2a
 
 # Types of Learning 4: Reinforcement Learning
 
-All four types so far learn from a table of examples. The last one doesn't: you'll hear it called reinforcement learning. But what is that?
+**Reinforcement learning is learning from reward: a learner acts in a world, gets a reward or a penalty, and slowly changes what it does so the rewards add up to as much as possible.**
 
 ## Before you start
 <!-- bite: bbc2a147-694a-4fd2-8dce-73e8d28f7953 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What reinforcement learning is
 <!-- bite: 48fb103e-9911-403a-a252-351fa341a03f -->
 
-Reinforcement learning is learning from reward. It's the third main type, and this lesson goes into it.
+All four types so far learn from a table of examples. The last one doesn't: you'll hear it called reinforcement learning. But what is that? Reinforcement learning is the third main type of learning.
 
 There is no table of examples with answers at all. Instead, a learner acts in a world: it tries something, the world answers with a reward (good) or a penalty (bad), and the learner slowly changes what it does so that the rewards add up to as much as possible. Game-playing programs (AlphaGo, which beat the world's best Go players), robots learning to walk, and the step that makes chatbots follow instructions all use it.
 

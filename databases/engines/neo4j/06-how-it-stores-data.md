@@ -4,7 +4,7 @@ id: 31f81a0c-84ae-4710-a0f8-37acd5347f2e
 
 # How It Stores Data
 
-Ada's three orders are found without scanning the graph — what records on disk does a traversal actually follow, and what memory stands in front of them?
+**Storing data in Neo4j is keeping fixed-size records for nodes, relationships, properties and labels in separate store files, with each node record chained directly to its relationship records — the layout the engine calls index-free adjacency.**
 
 ## Before you start
 <!-- bite: 56febfc6-ad4b-4c97-82bf-04629d8f8732 -->
@@ -28,7 +28,7 @@ You need:
 ## What storing data in Neo4j is
 <!-- bite: b87e1107-b414-4237-9b8e-28746ca0e5b6 -->
 
-**Storing data in Neo4j is keeping fixed-size records for nodes, relationships, properties and labels in separate store files, with each node record chained directly to its relationship records — the layout the engine calls index-free adjacency.** A node record names its first relationship; each relationship record names its two endpoint nodes and the next relationship in each endpoint's chain. Walking from Ada therefore reads Ada, her first `PLACED` record, that order, its `CONTAINS` record, the dish — never a search across the relationship store. A memory-resident **page cache** stands in front of the files, so the records a workload keeps touching answer from memory and only cold pages reach disk.
+Ada's three orders are found without scanning the graph — what records on disk does a traversal actually follow, and what memory stands in front of them? A node record names its first relationship; each relationship record names its two endpoint nodes and the next relationship in each endpoint's chain. Walking from Ada therefore reads Ada, her first `PLACED` record, that order, its `CONTAINS` record, the dish — never a search across the relationship store. A memory-resident **page cache** stands in front of the files, so the records a workload keeps touching answer from memory and only cold pages reach disk.
 
 This is the physical answer under lessons 03 and 04's speed claims, stated at the honesty level this subject keeps: the chaining and the store-file family are the documented Neo4j shapes (written-not-run listings, queued live), while every count below — out-degree $3$, records touched $6$, relationships scanned avoided $23$ — is computed from the seeded graph in the diagram script's model. Index-free adjacency is a layout, not a benchmark promise; high-degree nodes and property chains bend it, and the limits section says how.
 

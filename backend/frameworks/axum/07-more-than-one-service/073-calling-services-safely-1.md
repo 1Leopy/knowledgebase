@@ -4,7 +4,7 @@ id: 197a94f3-44b8-4e84-8a84-489d166b1999
 
 # Calling Other Services Safely 1: Deadlines and Retries
 
-Notifications asks the API for every receipt, with a 500 ms deadline — and when the API has a bad minute, every event waits, fails, comes back and waits again, piling load onto a service that's already struggling. How do we call without making it worse?
+**Calling another service safely means never waiting long, trying again only when it can help, and stopping calling a service that's unwell, so one slow service can't drag every service that calls it down with it.**
 
 ## Before you start
 <!-- bite: f81880a3-bfac-4596-96d0-bcf5913b776e -->
@@ -28,7 +28,7 @@ After this part you will be able to:
 ## What calling safely is
 <!-- bite: ad9ca28d-443f-4778-af78-78818c296d79 -->
 
-**Calling another service safely means never waiting long, trying again only when it can help, and stopping calling a service that's unwell, so one slow service can't drag every service that calls it down with it.**
+Notifications asks the API for every receipt, with a 500 ms deadline — and when the API has a bad minute, every event waits, fails, comes back and waits again, piling load onto a service that's already struggling. How do we call without making it worse?
 
 This is part 1 of 3. [[backend/frameworks/axum/07-more-than-one-service/074-calling-services-safely-2|Part 2]] builds the breaker and the fallbacks on top of this part's deadlines and retries. [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Part 3]] proves who's calling.
 

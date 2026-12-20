@@ -4,7 +4,7 @@ id: 7a130978-80a6-482b-810b-50b818ec9161
 
 # Self-Organising Systems 3: Swarms, Uses and Limits
 
-Swarms of simple agents solve problems together, and self-organising methods turn up all over AI.
+**Swarm intelligence is many simple agents, such as ants, birds or particles, solving a problem together by each following local rules.**
 
 ## Before you start
 <!-- bite: bab49367-4287-4b6b-a1cc-7754ef97c331 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What swarm intelligence is
 <!-- bite: 493e8497-d7fd-41e2-bcc5-53f9e6dafbad -->
 
-The self-organising map used one rule on a grid of nodes. Swarm intelligence uses the same idea with many moving agents: ants, birds, or particles in a space of possible answers. This part shows two swarm methods, where self-organisation is used, and what is good and hard about it.
+Swarms of simple agents solve problems together, and self-organising methods turn up all over AI. The self-organising map used one rule on a grid of nodes. Swarm intelligence uses the same idea with many moving agents: ants, birds, or particles in a space of possible answers. This part shows two swarm methods, where self-organisation is used, and what is good and hard about it.
 
 Next: the two famous swarm methods.
 

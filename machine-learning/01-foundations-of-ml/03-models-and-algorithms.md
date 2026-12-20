@@ -4,7 +4,7 @@ id: 33e6ae76-785e-4eaf-bb21-0ef95d1ae756
 
 # Models and Algorithms
 
-Next to "model", another word you'll hear everywhere is "algorithm". But what is an algorithm, and how is it different from a model?
+**An algorithm is the method that works out a model's numbers from examples; the model is the rule those numbers make.**
 
 ## Before you start
 <!-- bite: 51195b9e-a9c1-4225-ae69-012bea001bf9 -->
@@ -18,10 +18,10 @@ After this lesson you will be able to:
 3. Show that the same data gives different models with different algorithms.
 4. Read a sentence like "we trained a decision tree" and say which word means which.
 
-## What this lesson is about
+## What an algorithm is
 <!-- bite: fd1f4da2-71be-4d4d-ab39-df59dad21a8a -->
 
-In the last lesson we got a model, $71 - 15 \times \text{rained}$, but we skipped *how* we got it. Something worked out the 71 and the $-15$ from six days. That something is an **algorithm**.
+Next to "model", another word you'll hear everywhere is "algorithm". But what is an algorithm, and how is it different from a model? In the last lesson we got a model, $71 - 15 \times \text{rained}$, but we skipped *how* we got it. Something worked out the 71 and the $-15$ from six days. That something is an **algorithm**.
 
 Machine learning books and courses use "model" and "algorithm" all the time, and often for the same thing: "the KNN algorithm", "a KNN model". It can make you go like ehn? which one is it? This lesson separates them, using Mama Put's six days the whole way through.
 

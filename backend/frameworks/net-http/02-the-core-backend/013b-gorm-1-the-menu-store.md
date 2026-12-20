@@ -4,7 +4,7 @@ id: 5bfd9039-2ae6-413d-9668-0ed7ea2babcb
 
 # Optional 013b: GORM 1 — The Menu Store
 
-Optional 013a put GORM at the far end of Go's spectrum. What does it look like inside Mama Put? This lesson builds it.
+**GORM is Go's best-known ORM: you describe tables as models (structs with tags) and query them with chained calls on a `*gorm.DB`, and GORM writes the SQL.**
 
 ## Before you start
 <!-- bite: 46ef37ed-d36b-472f-b04a-410199aa8651 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What GORM is, in this lesson
 <!-- bite: 6bea1893-04b2-4c5b-b4fe-420df800fdcb -->
 
-GORM is Go's best-known ORM. You describe tables as **models** — structs with tags — and query them with chained calls on a `*gorm.DB`: `Where`, `Order`, `Find`, `First`, `Create`, `Updates`, `Delete`, `Preload`. GORM writes the SQL (and, with the logger on, shows it to you). Our tables already exist, created by lesson 011's runner, so GORM models here are *descriptions* of those tables — exactly like Prisma's schema was in the Express subject's detour. Migrations stay owned by your SQL files; step 3 is explicit about the one GORM feature that would happily steal that job, and why it must not.
+Optional 013a put GORM at the far end of Go's spectrum. What does it look like inside Mama Put? This lesson builds it. The chained calls are `Where`, `Order`, `Find`, `First`, `Create`, `Updates`, `Delete`, `Preload`. GORM writes the SQL (and, with the logger on, shows it to you). Our tables already exist, created by lesson 011's runner, so GORM models here are *descriptions* of those tables — exactly like Prisma's schema was in the Express subject's detour. Migrations stay owned by your SQL files; step 3 is explicit about the one GORM feature that would happily steal that job, and why it must not.
 
 ## Where we stopped
 <!-- bite: 8e222130-6b7c-4acf-8f03-5584ff9d279c -->

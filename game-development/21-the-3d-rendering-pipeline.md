@@ -4,7 +4,7 @@ id: 841695d9-648b-4bc7-a9e7-6c46230435b7
 
 # The 3D Rendering Pipeline
 
-Every stall has corners at known places in the world. The screen is flat and 1280 pixels wide. Which pixel does each corner land on, and what colour is it?
+**The rendering pipeline is the fixed list of steps a graphics card follows, every frame, to turn the triangles of a 3D world into the coloured pixels of one picture.**
 
 ## Before you start
 <!-- bite: 93db5b01-c73a-4d78-b607-4c51467ac24a -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What the rendering pipeline is
 <!-- bite: 1ef1a764-7eac-4aa7-80df-fdeca93742ce -->
 
-The **rendering pipeline** is the fixed list of steps a graphics card follows, every frame, to turn the triangles of a 3D world into the coloured pixels of one picture. Two of the steps are small programs you write, called **shaders**; the rest the card does by itself.
+Every stall has corners at known places in the world. The screen is flat and 1280 pixels wide. Which pixel does each corner land on, and what colour is it? Two of the steps are small programs you write, called **shaders**; the rest the card does by itself.
 
 In Market Maze, Three.js runs this pipeline for us. We still need to know it, because every slow frame, every flickering wall and every "why is it black?" is one of these steps.
 

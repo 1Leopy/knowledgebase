@@ -11,11 +11,11 @@ id: 1995f6e5-4809-4a5f-ab47-6cda0b4c5466
 
 The opening sections need almost no mathematics. The subject as a whole assumes some [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]] — differentiation and integration — basic trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]], and a little [[mathematics/04-linear-algebra/index|linear algebra]], mainly vectors and matrices. The Laplace transform is introduced where it is first needed, so you do not need it in advance.
 
+By the end of this lesson you can:
+
 1. say what mechatronics is and give an everyday example without being prompted;
 2. name the broad sections of the route in order;
 3. say which mathematics is needed early and which is needed mainly later.
-
-Study route: read in order within each section. The modelling sections build strictly on each other, and the final robotic-systems section comes last because it reuses earlier ideas.
 
 ## What mechatronics is
 <!-- bite: d05ab3ba-427c-4da4-86f5-cf36ed61ad48 -->
@@ -47,6 +47,8 @@ The route is organised in sections that should be read in order.
 Checkpoint papers come after the sensors, modelling and signals sections, and mock exams and a question bank come at the end. Use them when you reach them; they test the lessons, they don't replace them.
 
 By the end you should be able to explain what makes a system mechatronic, choose a sensor for a job, model a mechanical system and turn it into a transfer function, minimise simple control logic, allow for measurement uncertainty, and work through the kinematics and dynamics ideas used for robot arms.
+
+Study route: read in order within each section. The modelling sections build strictly on each other, and the final robotic-systems section comes last because it reuses earlier ideas.
 
 ## Check your understanding
 <!-- bite: d1eb1145-d3f3-4b29-99f9-8c3b92c293b0 -->

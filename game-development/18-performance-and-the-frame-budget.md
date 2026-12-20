@@ -4,7 +4,7 @@ id: 4e6dc44f-a0fb-485c-ac3a-808ecd208cf6
 
 # Performance and the Frame Budget
 
-It's smooth on your laptop. Is it on a cheap phone? "It feels fine" isn't a measurement.
+**The frame budget is the 16.67 ms that everything a frame does (reading input, every step of the world, drawing) must fit in at 60 frames a second.**
 
 ## Before you start
 <!-- bite: 06748ba0-6073-40e6-9413-3f0b533347a5 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the frame budget is
 <!-- bite: 84dc895c-df53-4398-ada3-e0fafe050596 -->
 
-At 60 frames a second, everything a frame does (reading input, every step of the world, drawing) must fit in 1000 ÷ 60 = **16.67 ms**. That's the **frame budget**. A frame that takes 20 ms misses the screen's refresh and the player sees a stutter.
+It's smooth on your laptop. Is it on a cheap phone? "It feels fine" isn't a measurement. That number is 1000 ÷ 60. A frame that takes 20 ms misses the screen's refresh and the player sees a stutter.
 
 The budget is about the **worst** frames. A game that averages 10 ms but takes 40 ms once a second stutters once a second, and that's what players remember.
 

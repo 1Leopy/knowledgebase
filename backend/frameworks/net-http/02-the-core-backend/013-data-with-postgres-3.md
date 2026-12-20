@@ -4,7 +4,7 @@ id: cc6d05cf-3bcf-4971-9f0e-90456d96e304
 
 # Data with PostgreSQL 3: The Last Plate
 
-Mama has one plate of jollof left, and Ada and Bayo press "order" at the same moment. Each request looks, sees one plate, and takes it. So how do we make sure exactly one of them gets the plate, even when two copies of the app are running?
+**A transaction is a group of SQL statements that the database treats as one: either all of them happen, or none of them do.**
 
 ## Before you start
 <!-- bite: e5a9c82e-4242-4a37-b0b2-926a473363af -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a transaction is
 <!-- bite: e3f40706-901a-4c62-aec2-1fc51b72cb2b -->
 
-**A transaction is a group of SQL statements that the database treats as one: either all of them happen, or none of them do.** It starts with `BEGIN` and ends with `COMMIT` (keep everything) or `ROLLBACK` (undo everything).
+Mama has one plate of jollof left, and Ada and Bayo press "order" at the same moment. Each request looks, sees one plate, and takes it. So how do we make sure exactly one of them gets the plate, even when two copies of the app are running? A transaction starts with `BEGIN` and ends with `COMMIT` (keep everything) or `ROLLBACK` (undo everything).
 
 This is part 3 of 3 on data. We use one guarded `UPDATE` and one transaction to give the last plate to exactly one customer, then switch the app over to Postgres.
 

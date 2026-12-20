@@ -4,7 +4,7 @@ id: 639c01e1-f7bc-4f1a-9c1a-976c9835bfe9
 
 # Scaling Out 2: Everything That Assumed One Copy
 
-Three API copies work. But Prometheus scrapes one name and sees a different copy each time, Postgres has 100 connections total, photos live on one disk, and notifications' gRPC client pins one address. So what breaks next, and what turns out to be fine per-process after all?
+**A copy is stateless when any answer it gives is the same whichever copy produced it — all durable state lives outside the process (Postgres, Redis, object storage), and in-process memory is either a cache (rebuildable) or a counter (per-process by design).**
 
 ## Before you start
 <!-- bite: 45c155a8-af53-4bb1-8409-dcd21613f7b0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What "stateless" really means
 <!-- bite: 7e1f5e2a-a5ee-475d-8b80-fd07847e454e -->
 
-**A copy is stateless when any answer it gives is the same whichever copy produced it — all durable state lives outside the process (Postgres, Redis, object storage), and in-process memory is either a cache (rebuildable) or a counter (per-process by design).** Scaling Out 1 got the request path stateless. This lesson audits the rest: the places where "one process" was silently load-bearing — and in Flask, "one process" was never quite true anyway, because one copy already ran four gunicorn workers.
+Three API copies work. But Prometheus scrapes one name and sees a different copy each time, Postgres has 100 connections total, photos live on one disk, and notifications' gRPC client pins one address. So what breaks next, and what turns out to be fine per-process after all? Scaling Out 1 got the request path stateless. This lesson audits the rest: the places where "one process" was silently load-bearing — and in Flask, "one process" was never quite true anyway, because one copy already ran four gunicorn workers.
 
 This is part 2 of 2. Metrics, connection budget, photos, the per-process audit, gRPC balancing, and measuring again.
 

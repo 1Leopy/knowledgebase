@@ -4,7 +4,7 @@ id: d0016870-0192-4106-aa1e-d3a8dd8a0382
 
 # Observability 3: Traces and Alerts
 
-Part 2's graphs show that receipts got slow at lunchtime. But slow *where*: the outbox, the stream, the gRPC call, the email provider? And who's watching the graphs at 12:40? That's traces, and alerts.
+**A trace is the whole journey of one request, through every service it touched.**
 
 ## Before you start
 <!-- bite: 6361e43b-2336-44ba-a5d3-ee3315d54253 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a trace is
 <!-- bite: 44fea057-3583-493b-9217-ff6fe4c69b19 -->
 
-**A trace is the whole journey of one request, through every service it touched. Each step in it is a span ("SQL query", "gRPC call to GetContact"), with a start, an end, and a parent.** Logs and metrics tell you *something* is slow. A trace tells you *where*.
+Part 2's graphs show that receipts got slow at lunchtime. But slow *where*: the outbox, the stream, the gRPC call, the email provider? And who's watching the graphs at 12:40? That's traces, and alerts. **Each step in it is a span ("SQL query", "gRPC call to GetContact"), with a start, an end, and a parent.** Logs and metrics tell you *something* is slow. A trace tells you *where*.
 
 This is part 3 of 3. We turn on tracing with OpenTelemetry, follow a payment across services and through the stream, add our own spans, and then choose the few alerts worth waking someone for.
 

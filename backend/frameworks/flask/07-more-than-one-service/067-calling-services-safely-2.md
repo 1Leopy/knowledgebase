@@ -4,7 +4,7 @@ id: a64df48d-c52d-4914-a151-72b23f8d7c0e
 
 # Calling Other Services Safely 2: Circuit Breakers and Fallbacks
 
-Part 1 made every call give up after 300 ms. But when the API is down for minutes, every call still waits its 300 ms and fails, and every one adds load. So how does a caller notice, stop calling for a while, and manage without?
+**A circuit breaker is a switch in the caller that stops calling a service for a while after too many failures, fails at once instead, and then tries again carefully.**
 
 ## Before you start
 <!-- bite: 3776456e-db54-4cd7-827e-34506e851341 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a circuit breaker is
 <!-- bite: 3047d90e-f91d-41cf-9fa1-a69afa86170d -->
 
-**A circuit breaker is a switch in the caller that stops calling a service for a while after too many failures, fails at once instead, and then tries again carefully.** It's named after the switch in your house that cuts the power when something goes wrong, before the wires burn.
+Part 1 made every call give up after 300 ms. But when the API is down for minutes, every call still waits its 300 ms and fails, and every one adds load. So how does a caller notice, stop calling for a while, and manage without? A circuit breaker is named after the switch in your house that cuts the power when something goes wrong, before the wires burn.
 
 This is part 2 of 3. We build the breaker, decide what to do when a call fails anyway, and use the same habits for Paystack. Part 3 makes services prove who they are.
 

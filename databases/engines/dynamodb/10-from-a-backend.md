@@ -4,7 +4,7 @@ id: e4feafe0-14f1-4a91-8c50-87baa5bc1abe
 
 # From a Backend
 
-The commands worked on paper against a modelled table, so what changes when application code, three copies deep, must place orders idempotently and react to every change?
+**Using DynamoDB from a backend is sending the same API operations through the AWS SDK for JavaScript v3, with a document client translating plain JavaScript objects to the service's attribute shapes, while every promise stays exactly where the service put it.**
 
 ## Before you start
 <!-- bite: fdf5b262-ffa0-4e0b-a9f4-d06e1334445a -->
@@ -26,7 +26,7 @@ You need:
 ## What using DynamoDB from a backend is
 <!-- bite: 8f3bc25b-3ad9-484e-8cc7-495a404e8f4c -->
 
-**Using DynamoDB from a backend is sending the same API operations through the AWS SDK for JavaScript v3, with a document client translating plain JavaScript objects to the service's attribute shapes, while every promise stays exactly where the service put it.** The SDK adds marshalling, signing, retries of transport failures and endpoint selection. It cannot add a query path lesson 02 did not design, a strong read a GSI does not offer, freshness a replica has not received, or atomicity beyond the transactional request lesson 05 clipped. The connection story is also flatter than a relational pool story: requests are HTTPS calls the SDK manages, there is no server-side session to pin, and the endpoint branch, Local at `http://localhost:8000` with dummy credentials or the AWS service with real ones, is the whole configuration hazard, lesson 01 restated in code.
+The commands worked on paper against a modelled table, so what changes when application code, three copies deep, must place orders idempotently and react to every change? The SDK adds marshalling, signing, retries of transport failures and endpoint selection. It cannot add a query path lesson 02 did not design, a strong read a GSI does not offer, freshness a replica has not received, or atomicity beyond the transactional request lesson 05 clipped. The connection story is also flatter than a relational pool story: requests are HTTPS calls the SDK manages, there is no server-side session to pin, and the endpoint branch, Local at `http://localhost:8000` with dummy credentials or the AWS service with real ones, is the whole configuration hazard, lesson 01 restated in code.
 
 ## Think of it like this
 <!-- bite: 6c81c051-4182-4bde-9f2e-e5af5d5813fe -->

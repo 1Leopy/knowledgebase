@@ -4,7 +4,7 @@ id: dfabbdbc-37fd-4e98-9529-8cb147f62fc6
 
 # Sprites and Animation
 
-The camera follows a blue box. How do we draw one 32 × 32 frame of Ada's sheet, facing the right way?
+**`anim.ts` knows the sheet's layout (`ANIMS`: row, frame count and speed for idle, run, jump and fall) and has three functions: `pickAnim` reads Ada's state, `tick` advances the current animation's time (restarting it when the animation changes), and `sourceRect` says which 32 × 32 square of the sheet to copy.**
 
 ## Before you start
 <!-- bite: efe9c19e-416a-4981-a7e3-fbb25bf7d4d6 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What anim.ts is
 <!-- bite: 234a2299-1efb-47e0-b1bb-95b3171e1e7d -->
 
-`anim.ts` knows the sheet's layout (`ANIMS`: row, frame count and speed for idle, run, jump and fall) and has three functions: `pickAnim` reads Ada's state, `tick` advances the current animation's time (restarting it when the animation changes), and `sourceRect` says which 32 × 32 square of the sheet to copy.
+The camera follows a blue box. How do we draw one 32 × 32 frame of Ada's sheet, facing the right way?
 
 ## Where we stopped
 <!-- bite: 77714bec-c612-4fae-b338-00783c5f99e2 -->

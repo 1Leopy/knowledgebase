@@ -4,7 +4,7 @@ id: 6b935046-9999-4feb-9aec-ebf806102c11
 
 # Your First Axum Server
 
-In Installing and Setting Up Axum we installed Rust and checked that an empty project runs. So what does it take to make that project answer a request, and what does Axum actually do when one arrives?
+**A first Axum server is a Rust program that listens for HTTP requests and hands each one to the function you routed it to.**
 
 ## Before you start
 <!-- bite: 6984b729-8f7f-4a01-ba5d-7db50bb44b00 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a first Axum server is
 <!-- bite: d0d32a70-b084-46ec-a7b3-5e6ac954f709 -->
 
-**Axum is a library for building web servers in Rust: you say "when someone asks for this address, run this function", and Axum turns each request into a call to your function and its return value into a response.** It's small on purpose. It sits on top of three other Rust libraries that each do one job, and it adds the part that's missing: routing requests to your functions, in a way the compiler can check.
+In Installing and Setting Up Axum we installed Rust and checked that an empty project runs. So what does it take to make that project answer a request, and what does Axum actually do when one arrives? **Axum is a library for building web servers in Rust: you say "when someone asks for this address, run this function", and Axum turns each request into a call to your function and its return value into a response.** It's small on purpose. It sits on top of three other Rust libraries that each do one job, and it adds the part that's missing: routing requests to your functions, in a way the compiler can check.
 
 A first Axum server is the smallest version of that: a router with two routes, a timeout layer, and a listener that answers until you stop it cleanly. In this lesson we write it, run it, follow one request through the four layers under it, and meet the one thing `axum::serve` leaves out.
 

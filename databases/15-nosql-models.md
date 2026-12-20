@@ -4,7 +4,7 @@ id: c3efae7b-6f2e-47af-a4b4-9d35c04c6b02
 
 # NoSQL Models
 
-Lesson [[databases/02-the-relational-model|02]] described data as tables — so what shape does data take when a table is the wrong shape?
+**NoSQL (Not Only SQL) is a family label for databases that store data in shapes other than relational tables.**
 
 ## Before you start
 <!-- bite: 419ec751-aac2-4bdb-b8b7-3f72719fc9b4 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What NoSQL is
 <!-- bite: 3928537e-2b38-4467-8ad5-d3358da1ff84 -->
 
-**NoSQL (Not Only SQL) is a family label for databases that store data in shapes other than relational tables.** It is not anti-SQL and it is not one thing: the four models below differ from each other as much as any of them differs from tables. What they share is starting from the shape of the data and its questions, rather than from tables joined back together.
+Lesson [[databases/02-the-relational-model|02]] described data as tables — so what shape does data take when a table is the wrong shape? NoSQL is not anti-SQL and it is not one thing: the four models below differ from each other as much as any of them differs from tables. What they share is starting from the shape of the data and its questions, rather than from tables joined back together.
 
 The relational model stays the default wherever questions are unplanned and joins are the point, as [[databases/02-the-relational-model|lesson 02]] showed. These models earn their keep where the access pattern is known in advance and one shape answers it directly.
 

@@ -4,7 +4,7 @@ id: ef13add3-49ae-41f8-b79c-e35e5b1b766d
 
 # Optional 013c: SeaORM 2 — Orders, Relations and Raw SQL
 
-The menu runs on SeaORM; orders still run on lesson 013's transaction. Can SeaORM carry the last plate? This lesson builds it twice.
+**The SeaORM orders store is the orders store rebuilt on SeaORM, in place of lesson 013's hand-written sqlx transaction.**
 
 ## Before you start
 <!-- bite: f59cb973-2c4e-4e7a-930e-7d9a63e61c60 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the SeaORM orders store is
 <!-- bite: 59335994-aeab-4dff-beb6-b1c5a080b348 -->
 
-The menu store is already SeaORM's (013b); orders still run on [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]'s hand-written sqlx transaction — the guarded `UPDATE`, the price read inside the transaction, the whole careful dance. This lesson swaps that second store in too, and does it honestly: first the idiomatic SeaORM way (a guarded `update_many` inside `db.transaction`), then the version that keeps lesson 013's price guarantee word for word (raw SQL `RETURNING`). Along the way: the orders entity and its relation to dishes, counted in the log, and who owns your migrations from now on.
+The menu runs on SeaORM; orders still run on lesson 013's transaction. Can SeaORM carry the last plate? This lesson builds it twice. The menu store is already SeaORM's (013b), and the sqlx version from [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]] carried the guarded `UPDATE`, the price read inside the transaction, the whole careful dance. It is built honestly: first the idiomatic SeaORM way (a guarded `update_many` inside `db.transaction`), then the version that keeps lesson 013's price guarantee word for word (raw SQL `RETURNING`). Along the way: the orders entity and its relation to dishes, counted in the log, and who owns your migrations from now on.
 
 ## Where we stopped
 <!-- bite: 46e884ad-830e-491c-8913-23b456e442d7 -->

@@ -7,7 +7,9 @@ choose: 4
 
 # Machine Learning Mock Exam 1: SSG 535, 2025/2026
 
-The real SSG 535 (Introduction to Machine Learning) first-semester exam for 2025/2026, solved. Take it when you have finished the classic models and model evaluation (sections 05 and 06), or as a final rehearsal before the exam.
+**Mock exam 1 is the real SSG 535 (Introduction to Machine Learning) first-semester exam for 2025/2026, solved.**
+
+Take it when you have finished the classic models and model evaluation (sections 05 and 06), or as a final rehearsal before the exam.
 
 **Instructions:** there are **6 questions**. Answer **any 4**. Each question carries 15 marks, so the paper is out of **60 marks**. Time allowed: **2 hours**; a mock exam can't be paused. Have paper, a pen and a calculator ready. Write your answers on paper, then mark yourself against the worked answers after you hand in; each worked answer shows where the marks go.
 

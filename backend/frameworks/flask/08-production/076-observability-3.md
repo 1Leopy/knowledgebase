@@ -4,7 +4,7 @@ id: 8ccb0ef6-32f9-4145-956e-7300d6282e60
 
 # Observability 3: Traces and Alerts
 
-Logs find events, metrics count them. But when a payment is slow, neither says *where* the time went. So how do we follow one request's time through every service, and get woken up only when customers would notice?
+**A trace is the story of one request as a tree of timed spans: the webhook handler, the transaction inside it, the publish, the handling in notifications, the calls it made.**
 
 ## Before you start
 <!-- bite: 043d30ad-7f81-4727-9dd7-34ba3c6d072c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a trace is
 <!-- bite: 0928378e-651a-4e8f-b43f-429940d452e7 -->
 
-**A trace is the story of one request as a tree of timed spans: the webhook handler, the transaction inside it, the publish, the handling in notifications, the calls it made. Each span says what happened, where, and how long. Together they show where a slow request spent its time.** Logs tell you *that* something happened; traces tell you *where the time went*.
+Logs find events, metrics count them. But when a payment is slow, neither says *where* the time went. So how do we follow one request's time through every service, and get woken up only when customers would notice? **Each span says what happened, where, and how long. Together they show where a slow request spent its time.** Logs tell you *that* something happened; traces tell you *where the time went*.
 
 This is part 3 of 3. We carry span context by hand, across services and the stream, add our own spans, and choose alerts that matter.
 

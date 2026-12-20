@@ -7,7 +7,9 @@ choose: 4
 
 # Machine Learning Mock Exam 3
 
-A third full practice paper in the format of the real SSG 535 exam, with new questions. It covers the topics Mocks 1 and 2 left out: Bayesian networks, pattern recognition, parametric and non-parametric classifiers, kernel machines, LVQ and PCA, inductive logic programming and logistic regression. Take it closed book, on paper, with a calculator, in one go.
+**Mock exam 3 is a third full practice paper in the format of the real SSG 535 exam, with new questions.**
+
+It covers the topics Mocks 1 and 2 left out: Bayesian networks, pattern recognition, parametric and non-parametric classifiers, kernel machines, LVQ and PCA, inductive logic programming and logistic regression. Take it closed book, on paper, with a calculator, in one go.
 
 **Instructions:** there are **6 questions**. Answer **any 4**. Each question carries 15 marks, so the paper is out of **60 marks**. Time allowed: **2 hours**; a mock exam can't be paused. Show your working: most of the marks are for the steps, not the final number. The worked answers and marking scheme open after you hand in; mark yourself against them honestly.
 

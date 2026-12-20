@@ -4,7 +4,7 @@ id: 82f5efb9-529e-4536-a85f-536bd7baef58
 
 # Background Jobs and Queues 1: Queues and a Worker
 
-Payments and Webhooks 3 ended with a little job queue we built by hand, and more slow work is coming: receipts, photos, hourly checks. So where does work go that the customer shouldn't have to wait for, and who does it?
+**A background job is a piece of work the server does *after* it has answered the request, or on a timer, instead of while the customer waits.**
 
 ## Before you start
 <!-- bite: e7ff5eff-c5eb-4873-8137-c8eb56bffd96 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a background job is
 <!-- bite: 56364f4d-800f-498d-b65f-c9c04d85b589 -->
 
-**A background job is a piece of work the server does *after* it has answered the request, or on a timer, instead of while the customer waits. A queue is the list those jobs wait in, and a worker is the program that takes jobs off the list and does them.** Ada taps "Pay", and her screen should say "Paid!" in a second. The receipt email, the delivery partner's webhook, the photo resizing: none of that needs to happen *before* she sees it. It just needs to happen, reliably, soon.
+Payments and Webhooks 3 ended with a little job queue we built by hand, and more slow work is coming: receipts, photos, hourly checks. So where does work go that the customer shouldn't have to wait for, and who does it? **A queue is the list those jobs wait in, and a worker is the program that takes jobs off the list and does them.** Ada taps "Pay", and her screen should say "Paid!" in a second. The receipt email, the delivery partner's webhook, the photo resizing: none of that needs to happen *before* she sees it. It just needs to happen, reliably, soon.
 
 This is part 1 of 2. Here we decide what goes in a job, start Redis and BullMQ, and build the worker. Part 2 uses the jobs, schedules them, closes the gap between Postgres and Redis, and tests them.
 

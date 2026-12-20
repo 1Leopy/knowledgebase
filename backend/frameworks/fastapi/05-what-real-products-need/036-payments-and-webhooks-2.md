@@ -4,7 +4,7 @@ id: 94883cb0-7097-42e3-9b88-03d9265e006a
 
 # Payments and Webhooks 2: Receiving Paystack's Webhook
 
-When the payment succeeds, Paystack sends a POST to the webhook URL you set in its dashboard (Settings → API Keys & Webhooks). So how do we know it's really Paystack, and mark the order paid exactly once when the same webhook arrives twice?
+**Receiving a webhook means exposing one route that another system calls when something happens on its side, verifying that the call really is from them, doing the work exactly once, and answering 200 fast enough that they stop retrying.**
 
 ## Before you start
 <!-- bite: 89620b10-c165-4e17-88b9-8508d1e3a0a9 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What receiving a webhook means
 <!-- bite: dafce1d2-8dc1-48ce-bb5c-6ceb02a41823 -->
 
-**Receiving a webhook means exposing one route that another system calls when something happens on its side, verifying that the call really is from them, doing the work exactly once, and answering 200 fast enough that they stop retrying.** Payments are the first place you meet this, because the money moved somewhere you cannot see.
+When the payment succeeds, Paystack sends a POST to the webhook URL you set in its dashboard (Settings → API Keys & Webhooks). So how do we know it's really Paystack, and mark the order paid exactly once when the same webhook arrives twice? Payments are the first place you meet this, because the money moved somewhere you cannot see.
 
 This is part 2 of 3. We receive Paystack's `charge.success`, check it, settle once, and add the verify-call backup. Part 3 sends our own webhooks out.
 

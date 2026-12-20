@@ -4,7 +4,7 @@ id: abec9d0b-5c26-419f-8367-77233fb1fe43
 
 # MCP in Production 1: Logging In
 
-The MCP server so far is public and read-only: any assistant can browse the menu, and none can order. But Bayo wants to say "order me jollof" and have it done, as him, with his money. How does an assistant log in as Bayo without ever touching his password?
+**An MCP login is OAuth with the assistant acting for the person: Bayo approves on the authorization server's own page, the assistant gets an access token for exactly this MCP server, and we check that token to the last claim before any tool runs.**
 
 ## Before you start
 <!-- bite: 32312644-330d-4877-b497-6170f913be6e -->
@@ -31,7 +31,7 @@ After this part you will be able to:
 ## What an MCP login is
 <!-- bite: 1c54f7e4-d917-43bc-98ed-9eea91c7150f -->
 
-**An MCP login is OAuth with the assistant acting for the person: Bayo approves on the authorization server's own page, the assistant gets an access token for exactly this MCP server, and we check that token to the last claim before any tool runs.** The assistant never sees Bayo's password, and acting as Bayo still means acting only as a customer, with only the scopes Bayo approved.
+The MCP server so far is public and read-only: any assistant can browse the menu, and none can order. But Bayo wants to say "order me jollof" and have it done, as him, with his money. How does an assistant log in as Bayo without ever touching his password? The assistant never sees Bayo's password, and acting as Bayo still means acting only as a customer, with only the scopes Bayo approved.
 
 This is part 1 of 5 on MCP in production. Here: the login flow, fetching the authorization server's keys safely, checking the token, and turning it into a customer `Identity`.
 

@@ -11,7 +11,7 @@ id: dee1db7d-3907-477e-b49c-9515be111ea5
 
 You should have the basic ideas every language shares, such as variables, choices, loops and functions, or be ready to meet them again slowly in section 01. [[programming-fundamentals/index|Programming Fundamentals]] covers them if needed. No earlier Java is assumed, because section 01 starts at the ground floor.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what Java and the JVM are for, mainly large, long-lived programs that many engineers must keep changing safely;
 - name the six-section route, language, how Java runs, tooling, persistence, web and API material, and applied systems;

@@ -4,7 +4,7 @@ id: 7044943b-7890-4417-a8dc-4ae2fa58366d
 
 # From a Backend
 
-An app connects, pools and migrates against PostgreSQL, so how do connection strings, pool budgets, bound parameters and expand-contract migrations keep the database yours instead of the other way round?
+**Using PostgreSQL from a backend is an application process keeping a pool of open connections to the server, sending parameterised SQL over those connections, and evolving the schema through numbered migrations the server applies in order.**
 
 ## Before you start
 <!-- bite: b35dd62c-11bd-407f-8443-85f7892f7543 -->
@@ -23,7 +23,7 @@ You need:
 ## What using PostgreSQL from a backend is
 <!-- bite: 7748dfdc-2e59-4c2a-837a-a33d32bc18f3 -->
 
-**Using PostgreSQL from a backend is an application process keeping a pool of open connections to the server, sending parameterised SQL over those connections, and evolving the schema through numbered migrations the server applies in order.** The pool is the budget lesson 09 computed, spent by code: each process holds a fixed number of backends, checks one out per unit of work, and must return it (committed or rolled back) promptly. Parameters are the server-side placeholders, written `$1`, `$2` in prepared statements, that keep values and SQL commands in separate channels. Migrations are SQL files with numbers, applied exactly once per database and recorded, so laptop, tests and production converge on one schema.
+An app connects, pools and migrates against PostgreSQL, so how do connection strings, pool budgets, bound parameters and expand-contract migrations keep the database yours instead of the other way round? The pool is the budget lesson 09 computed, spent by code: each process holds a fixed number of backends, checks one out per unit of work, and must return it (committed or rolled back) promptly. Parameters are the server-side placeholders, written `$1`, `$2` in prepared statements, that keep values and SQL commands in separate channels. Migrations are SQL files with numbers, applied exactly once per database and recorded, so laptop, tests and production converge on one schema.
 
 ## Think of it like this
 <!-- bite: 2a981553-16fa-4a4d-84bf-6d78bcfeea7e -->
@@ -324,7 +324,7 @@ You are ready to close the subject when you can, without looking:
 
 **Previous:** [[databases/engines/postgresql/09-operating-it|09 — Operating It]].
 
-**Close:** this lesson ends the PostgreSQL subject. The honest next step is comparison: the [[databases/engines/index|database engines index]] lines this subject up against the other engines still to come, each building the same Mama Put data layer, and the [[databases/index|databases subject]] remains the engine-independent theory underneath all of them. Revisit any lesson here when its counterpart engine arrives and you want the same project answered in a different dialect.
+**Next:** none in this subject; the PostgreSQL subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for the same Mama Put data layer in another relational engine, continue in [[databases/engines/mysql/index|MySQL]], or in documents with [[databases/engines/mongodb/index|MongoDB]].
 
 ## Related
 <!-- bite: 0361acee-294d-4b7f-a483-cce5c6628086 -->

@@ -4,7 +4,7 @@ id: 1de05e47-6daf-4e2b-8f07-d10a6e8ed550
 
 # Building an MCP Server 1: Tools an AI Can Use
 
-Bayo asks his assistant "what rice dishes does Mama Put have, and what's cheapest?" — and the assistant should answer from our menu, in the conversation, without Bayo opening our app. So how do we offer our services to a language model, as tools it chooses itself?
+**MCP (Model Context Protocol) is the open protocol by which an AI host app connects tools, resources and prompts from a server into a model's conversation.**
 
 ## Before you start
 <!-- bite: f43c1f09-443a-4d5a-87f9-fd7ba11f5e1a -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What MCP is
 <!-- bite: d2613204-ac35-4fba-9d46-f48c421658c0 -->
 
-**MCP (Model Context Protocol) is the open protocol by which an AI host app connects tools, resources and prompts from a server into a model's conversation.** The *host* (the assistant app) runs the model; its *client* speaks JSON-RPC to our *server*; the server offers named tools the model may call. We build the server. The model decides — from our names and descriptions alone — when to call what.
+Bayo asks his assistant "what rice dishes does Mama Put have, and what's cheapest?" — and the assistant should answer from our menu, in the conversation, without Bayo opening our app. So how do we offer our services to a language model, as tools it chooses itself? The *host* (the assistant app) runs the model; its *client* speaks JSON-RPC to our *server*; the server offers named tools the model may call. We build the server. The model decides — from our names and descriptions alone — when to call what.
 
 This is part 1 of 2. Here we design tools for that reader and make the first two. Part 2 adds a resource and a prompt, serves it all statelessly over Streamable HTTP, and tries it with real clients.
 

@@ -4,7 +4,7 @@ id: 738f6a49-fd63-4dda-8ede-461b95514469
 
 # Performance
 
-Smooth on your laptop; on a cheap phone? How do we measure frames and skip tiles nobody sees?
+**`perf.ts` holds two performance tools: `FrameStats`, which records recent frame times, and `visibleColumns`, which finds the tile columns on screen.**
 
 ## Before you start
 <!-- bite: 16d1a3e2-1237-4847-8aa3-56441c259184 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What perf.ts is
 <!-- bite: 9ac52811-798e-40e9-8520-296f0b088ed1 -->
 
-`perf.ts` has two tools. `FrameStats` keeps the last N frame times in a fixed `Float64Array` (a ring buffer) and reports the worst and how many went over 16.67 ms. `visibleColumns` turns the camera's x into the first and last tile columns on screen.
+Smooth on your laptop; on a cheap phone? How do we measure frames and skip tiles nobody sees? `FrameStats` keeps the last N frame times in a fixed `Float64Array` (a ring buffer) and reports the worst and how many went over 16.67 ms. `visibleColumns` turns the camera's x into the first and last tile columns on screen.
 
 ## Where we stopped
 <!-- bite: ad5319cc-9909-43a2-bce7-3ce761659027 -->

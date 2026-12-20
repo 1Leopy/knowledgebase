@@ -11,14 +11,12 @@ id: 32db55b4-2987-43cb-87f8-8a040364c1e6
 
 The subject itself starts at the beginning, with the families of numbers and the question each family was invented to answer. You should be comfortable doing ordinary arithmetic with whole numbers and fractions before the problems begin, because later lessons build on that fluency rather than teaching it from zero.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what mathematics is for in computing;
 - name the main sections of this subject in order;
 - explain why each section depends on the ones before it;
 - say what you are meant to do at the end of every lesson, rather than only reading it.
-
-The order matters more here than in most subjects because each idea is there to answer a question the earlier ideas could not.
 
 ## What Mathematics is
 <!-- bite: 518e9b3a-2746-452b-9f5f-953b6f1bb5d7 -->
@@ -53,6 +51,8 @@ The sections, in order:
 8. **Numerical Methods** — useful answers on a computer when no exact formula exists.
 
 Some items are still coming soon.
+
+The order matters more here than in most subjects because each idea is there to answer a question the earlier ideas could not.
 
 ## Check your understanding
 <!-- bite: 4ae92576-1955-4b3c-82ac-3dba936aa335 -->

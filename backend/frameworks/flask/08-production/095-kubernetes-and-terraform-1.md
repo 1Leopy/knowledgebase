@@ -4,7 +4,7 @@ id: 8f285dfd-afa6-49f0-bd36-e3e0c8f39957
 
 # Kubernetes and Terraform 1: Servers from Files
 
-One VPS runs everything, and its setup lives in a wiki page with screenshots. So how do the servers, network, firewall, load balancer and DNS become files — reviewable, plannable, rebuildable — before Kubernetes even enters?
+**Infrastructure as code is describing servers, networks, firewalls and DNS in files, which a tool (Terraform) turns into a plan — exactly what will change — and then applies.**
 
 ## Before you start
 <!-- bite: bda6bfef-32cc-4e9b-9be9-54e01aa6218e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What infrastructure as code is
 <!-- bite: 6060ec5c-adbd-4461-84a3-71e23813d1a5 -->
 
-**Infrastructure as code is describing servers, networks, firewalls and DNS in files, which a tool (Terraform) turns into a plan — exactly what will change — and then applies. The files are reviewed like code; the plan is read before every apply; the state file remembers what exists.** Clicking in a provider's website builds a snowflake nobody can rebuild. Files build the same thing every time.
+One VPS runs everything, and its setup lives in a wiki page with screenshots. So how do the servers, network, firewall, load balancer and DNS become files — reviewable, plannable, rebuildable — before Kubernetes even enters? **The files are reviewed like code; the plan is read before every apply; the state file remembers what exists.** Clicking in a provider's website builds a snowflake nobody can rebuild. Files build the same thing every time.
 
 This is part 1 of 2. Here: Terraform for network, servers, load balancer and DNS, with a three-node k3s cluster. Part 2 runs Mama Put on that cluster: Deployments, the headless Service the gateway already understands, cert-manager, rolling updates, PodDisruptionBudgets, autoscaling bounded by the connection budget, and CI deploys with kubectl.
 

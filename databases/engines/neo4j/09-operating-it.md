@@ -4,7 +4,7 @@ id: 4ef1ba23-1b18-454f-a144-4b761f050e1c
 
 # Operating It
 
-The graph is seeded, indexed, transactional and backed up — what do you watch at 2 a.m. when a query slows, the cache thrashes, or connections run out?
+**Operating Neo4j is reading three instruments — query plans, query logs and cache counters — and one budget, connections, so that slowness is diagnosed from evidence rather than from vibes.**
 
 ## Before you start
 <!-- bite: 9adb5433-b1e6-430e-a306-4e09cd42e00b -->
@@ -28,7 +28,7 @@ You need:
 ## What operating Neo4j is
 <!-- bite: fb67cd5b-ab3d-400e-9fda-0d718d8e3efe -->
 
-**Operating Neo4j is reading three instruments — query plans, query logs and cache counters — and one budget, connections, so that slowness is diagnosed from evidence rather than from vibes.** `PROFILE <query>` prefixes a forecast of the plan the query will run, with per-operator row and database-hit counts: a label scan leaning on every dish looks different, in that printout, from an index seek touching one. The **slow query log** records statements crossing a stated duration threshold, turning "the evening report hung" into named queries with durations. The **page cache** (lesson 06) reports hits against misses, and its pressure announces itself as a falling hit rate long before it becomes user-visible pain.
+The graph is seeded, indexed, transactional and backed up — what do you watch at 2 a.m. when a query slows, the cache thrashes, or connections run out? `PROFILE <query>` prefixes a forecast of the plan the query will run, with per-operator row and database-hit counts: a label scan leaning on every dish looks different, in that printout, from an index seek touching one. The **slow query log** records statements crossing a stated duration threshold, turning "the evening report hung" into named queries with durations. The **page cache** (lesson 06) reports hits against misses, and its pressure announces itself as a falling hit rate long before it becomes user-visible pain.
 
 This is the Mama Put graph under its operator's eyes, all instruments labelled written-not-run: operator shapes and hit counts modelled from the seeded graph ($6$ dishes scanned against $1$ sought, $750$ hits in $1000$ accesses), thresholds stated as $2$ seconds for the teaching model, and connection limits budgeted against a stated server ceiling of $1000$. The host lesson's discipline carries the specifics: name the instrument, read the number, change one thing, re-read.
 

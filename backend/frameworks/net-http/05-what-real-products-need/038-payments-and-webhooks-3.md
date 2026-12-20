@@ -4,7 +4,7 @@ id: 02be7727-45ae-461a-9073-00fd7ae66ff2
 
 # Payments and Webhooks 3: Sending Our Own Webhooks
 
-Order 42 is ready, and the riders from Okada Riders must hear about it straight away. Why not just call their URL from the status change — and what makes the message trustworthy when it finally lands?
+**An outgoing webhook is a signed message we send to a partner when something happens here — "order 42 is ready" to Okada Riders — delivered at least once until they answer that they got it.**
 
 ## Before you start
 <!-- bite: 84582db3-88df-4ef5-9960-9af7f08c754f -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an outgoing webhook is
 <!-- bite: b1fd9284-4c80-422c-ae8b-c6653c7e58d8 -->
 
-**An outgoing webhook is a signed message we send to a partner when something happens here — "order 42 is ready" to Okada Riders — delivered at least once until they answer that they got it.** It is written down first as a row in Postgres, then sent by a separate loop that signs it, waits for a 2xx, and retries with backoff until it lands or runs out of attempts. The partner checks our signature the same way we checked Paystack's.
+Order 42 is ready, and the riders from Okada Riders must hear about it straight away. Why not just call their URL from the status change — and what makes the message trustworthy when it finally lands? An outgoing webhook is written down first as a row in Postgres, then sent by a separate loop that signs it, waits for a 2xx, and retries with backoff until it lands or runs out of attempts. The partner checks our signature the same way we checked Paystack's.
 
 This is part 3 of the payments lessons. Parts 1 and 2 took money in; this part tells our partner about ready orders. Parts 4 and 5 come back to money: refunds with a ledger, and reconciling with Paystack every morning.
 

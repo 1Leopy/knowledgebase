@@ -4,7 +4,7 @@ id: 519d928b-9acf-4330-8749-692195baecc6
 
 # Game AI 1: Pathfinding
 
-The goat in Rooftop Runner walked straight at Ada. In the market a stall is in the way, then another. Walking straight at her walks into a wall. How does the goat find the way round?
+**Pathfinding is finding a short route from one place to another that goes round whatever is in the way.**
 
 ## Before you start
 <!-- bite: 40bfc118-3972-45b7-985f-8eba14bf2024 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What pathfinding is
 <!-- bite: 5c65a91e-abd9-42b6-8021-92d820e644e2 -->
 
-**Pathfinding** is finding a short route from one place to another that goes round whatever is in the way. In games it's the most-used piece of AI there is: every enemy that comes after you round a corner, every unit that marches across a map, is running it.
+The goat in Rooftop Runner walked straight at Ada. In the market a stall is in the way, then another. Walking straight at her walks into a wall. How does the goat find the way round? In games it's the most-used piece of AI there is: every enemy that comes after you round a corner, every unit that marches across a map, is running it.
 
 The usual method is **A\*** (said "A star"). It explores outwards from the start like breadth-first search, but it always looks next at the cell that seems most promising: closest to the start *plus* closest to the goal. So it heads towards the goal and wastes less time on cells behind it.
 

@@ -4,7 +4,7 @@ id: fe8da32d-85ad-4885-b1a1-583ba1ba1552
 
 # Your First FastAPI Server
 
-In Installing and Setting Up FastAPI we installed uv and made an empty project. So what does it take to make that project answer a request, and what does FastAPI actually do when one arrives?
+**A first FastAPI server is a Python program that listens for HTTP requests and hands each one to the function you wrote for its route.**
 
 ## Before you start
 <!-- bite: 32cdb53b-8a3b-4745-8bca-bbfe1d248eb5 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a first FastAPI server is
 <!-- bite: 487d69c9-d09a-4158-aa49-98830426c03b -->
 
-**FastAPI is a Python framework for building JSON APIs, where your type hints become the rules.** You write a function with typed parameters, and FastAPI uses those types to read the request, check it, and write the API documentation. Because one set of types does all three jobs, they can't drift apart.
+In Installing and Setting Up FastAPI we installed uv and made an empty project. So what does it take to make that project answer a request, and what does FastAPI actually do when one arrives? **FastAPI is a Python framework for building JSON APIs, where your type hints become the rules.** You write a function with typed parameters, and FastAPI uses those types to read the request, check it, and write the API documentation. Because one set of types does all three jobs, they can't drift apart.
 
 A first FastAPI server is the smallest version of that: an `app` object with two routes, started by a separate server program, uvicorn. In this lesson we write it, run it, follow one request through the layers under it, meet `Depends()` and Pydantic, and see the documentation FastAPI builds for free at `/docs`.
 

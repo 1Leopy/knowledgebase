@@ -4,7 +4,7 @@ id: 64b3b50d-bdb1-4f88-8f4f-b16b4ebd543b
 
 # Splitting Out a Microservice 2: The Outbox and the Relay
 
-Part 1 drew the boundary. Now events must cross it — and a crash at the wrong moment can lose one forever. So how do we publish `order.paid` with the same reliability as the payment itself?
+**An outbox is a table where a service writes the events it wants to publish, in the same database transaction as the change itself.**
 
 ## Before you start
 <!-- bite: 362384c5-f066-493d-94bf-52db11d3a41e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What an outbox is
 <!-- bite: 03161391-0dbb-4d42-8e8f-c361db5c3a5a -->
 
-**An outbox is a table where a service writes the events it wants to publish, in the same database transaction as the change itself. A separate loop, the relay, then publishes them.** Because the change and its event are saved together, they can never disagree.
+Part 1 drew the boundary. Now events must cross it — and a crash at the wrong moment can lose one forever. So how do we publish `order.paid` with the same reliability as the payment itself? **A separate loop, the relay, then publishes them.** Because the change and its event are saved together, they can never disagree.
 
 This is part 2 of 4 in this subject's arc (the consumer side is lesson 062's). We see the gap a crash falls through, close it with an outbox, write the relay, and look back at the gaps from earlier lessons it closes.
 

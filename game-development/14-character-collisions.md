@@ -4,7 +4,7 @@ id: 942ce9d4-7513-42e3-8c2d-f88549fbea92
 
 # Character Collisions
 
-Ada and a goat touch. Who loses? The overlap looks the same either way; the answer is where she was a moment ago.
+**Character collisions are characters touching each other, where instead of a push-back something happens: a goat stomped, a life lost, a puff-puff collected, the level won.**
 
 ## Before you start
 <!-- bite: e8690f73-6a6c-4b70-a7e2-ef84090ef08e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What character collisions are
 <!-- bite: a2892d9b-b217-4fee-840c-0967afaad013 -->
 
-Tiles push characters back. Characters touching **each other** usually don't push at all: something **happens** instead. A goat stomped, a life lost, a puff-puff collected, the level won. So these collisions are detection (the overlap test) followed by a **game rule**, not a push-back.
+Ada and a goat touch. Who loses? The overlap looks the same either way; the answer is where she was a moment ago. Tiles push characters back; characters touching **each other** usually don't push at all. So these collisions are detection (the overlap test) followed by a **game rule**, not a push-back.
 
 The hard part is the rule for the goat, because "Ada overlaps the goat" is true both when she lands on it and when she walks into it.
 

@@ -4,7 +4,7 @@ id: d977c84b-8a38-45e9-b25e-4689b501057e
 
 # Shipping Rooftop Runner
 
-The game only runs through Vite's dev server. How do we make files anyone can play from a link?
+**A Vite build is the release version of the game: `npm run build` type-checks and bundles the project, then writes everything a browser needs into `dist/`.**
 
 ## Before you start
 <!-- bite: a2a0c18f-3783-4bbe-be10-abbfbacb229d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a Vite build is
 <!-- bite: c93fafda-c6f5-44f5-b7d7-fc3db7c829eb -->
 
-`npm run build` makes the **release build**: Vite type-checks the project, bundles every module into one JavaScript file, shrinks it, and writes everything a browser needs into `dist/`: `index.html`, an `assets/` folder, and the files from `public/` (Ada's sprite sheet). `dist/` is the game; the rest of the project is how you make it.
+The game only runs through Vite's dev server. How do we make files anyone can play from a link? `npm run build` makes the **release build**: Vite type-checks the project, bundles every module into one JavaScript file, shrinks it, and writes everything a browser needs into `dist/`: `index.html`, an `assets/` folder, and the files from `public/` (Ada's sprite sheet). `dist/` is the game; the rest of the project is how you make it.
 
 ## Where we stopped
 <!-- bite: feedae8f-87fd-425f-9ad4-18dfd1866814 -->

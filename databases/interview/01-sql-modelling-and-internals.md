@@ -5,6 +5,8 @@ kind: interview-bank
 
 # Database Interview Questions: SQL, Modelling and Internals
 
+**Running a database, not just querying one, means knowing how indexes, isolation and schema changes work underneath the SQL.**
+
 These questions check whether you have only queried a database or have also run one. Interviewers ask how an index works, what isolation really protects you from, and how you'd change a huge table without an outage, and they listen for the mechanism underneath your answer.
 
 ## Indexes and slow queries

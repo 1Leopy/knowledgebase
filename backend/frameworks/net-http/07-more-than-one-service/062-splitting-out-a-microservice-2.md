@@ -4,7 +4,7 @@ id: 4a54555a-a9ba-48f8-bc46-648fcbd46fbb
 
 # Splitting Out a Microservice 2: The Outbox and the Relay
 
-Ada pays. Somewhere in the API, the payment is marked succeeded — and then, a moment later, the receipt is queued, the kitchen is told, Okada Riders is told. What if the program crashes in between? The order is paid, but nobody ever hears about it. How do "the order is paid" and "tell everyone it's paid" end up committed together, or not at all?
+**The outbox is a table in the service's own database where it writes the events it wants to publish, in the same transaction as the change itself.**
 
 ## Before you start
 <!-- bite: f4421805-6dc3-41bf-b476-b8cafbb8a7b1 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an outbox is
 <!-- bite: 1c691c3c-534d-421b-8bfc-1441b77ad2f6 -->
 
-**The outbox is a table in the service's own database where it writes the events it wants to publish, in the same transaction as the change itself. A separate loop — the relay — then publishes them and marks them sent.** Publishing straight to NATS after committing (or before) leaves a crash-shaped hole between the two; the outbox closes it, because Postgres can commit "the order is paid" and "there is an `order.paid` event to send" together, or not at all.
+Ada pays. Somewhere in the API, the payment is marked succeeded — and then, a moment later, the receipt is queued, the kitchen is told, Okada Riders is told. What if the program crashes in between? The order is paid, but nobody ever hears about it. How do "the order is paid" and "tell everyone it's paid" end up committed together, or not at all? **A separate loop — the relay — then publishes them and marks them sent.** Publishing straight to NATS after committing (or before) leaves a crash-shaped hole between the two; the outbox closes it, because Postgres can commit "the order is paid" and "there is an `order.paid` event to send" together, or not at all.
 
 This is part 2 of 4. Part 1 cut the service out. Here: the events themselves, the outbox, and the relay. [[backend/frameworks/net-http/07-more-than-one-service/063-splitting-out-a-microservice-3|Splitting Out a Microservice 3]] consumes them.
 

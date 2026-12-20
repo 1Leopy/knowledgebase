@@ -4,7 +4,7 @@ id: 5a278a05-7e22-4d80-a54a-3b4880d63a58
 
 # Self-Organising Systems 2: The Self-Organising Map
 
-A self-organising map learns, without labels, to place similar data on neighbouring nodes.
+**A self-organising map learns, without labels, to place similar data on neighbouring nodes.**
 
 ## Before you start
 <!-- bite: 79173241-da19-4147-9c13-2a272bd0865b -->
@@ -17,7 +17,7 @@ After this lesson you will be able to:
 - say which nodes move when the winner sits at the end of the chain;
 - explain why the learning rate shrinks during training.
 
-## What this part covers
+## What a self-organising map is
 <!-- bite: 50b03018-9044-4335-985a-0472fd83a794 -->
 
 Remember the flock from part 1? No boss, simple local rules, and order emerges. In this part we see that same recipe used on purpose, right inside machine learning: the self-organising map, worked step by step.

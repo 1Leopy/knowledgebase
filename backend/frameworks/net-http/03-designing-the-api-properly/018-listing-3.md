@@ -4,7 +4,7 @@ id: fb687dd8-b850-477d-86db-8b37e40b51c1
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 3: Cursors for the Kitchen
 
-The menu pages nicely with page numbers. But the kitchen's list of pending orders changes every minute. So what happens to "page 2" when the list moves under it, and what should the kitchen use instead?
+**Cursor pagination is paging by bookmark instead of by count.**
 
 ## Before you start
 <!-- bite: d56b03c9-a9d4-45df-988a-c4f871940b7f -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What cursor pagination is
 <!-- bite: 48e7bacc-0a3c-49ba-96c5-02c1a89270e1 -->
 
-**Cursor pagination is paging by bookmark instead of by count. Each page comes with a cursor, a short piece of text that means "the last item you saw", and the client sends it back to ask for the items after it.** It's also called keyset pagination, because the bookmark holds the values of the sort columns (the "key") of the last item.
+The menu pages nicely with page numbers. But the kitchen's list of pending orders changes every minute. So what happens to "page 2" when the list moves under it, and what should the kitchen use instead? **Each page comes with a cursor, a short piece of text that means "the last item you saw", and the client sends it back to ask for the items after it.** It's also called keyset pagination, because the bookmark holds the values of the sort columns (the "key") of the last item.
 
 This is part 3 of 3. We watch page numbers lose an order, give the kitchen a cursor instead, and add the indexes that keep both lists fast.
 

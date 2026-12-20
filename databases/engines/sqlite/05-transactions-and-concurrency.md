@@ -4,7 +4,7 @@ id: f4364711-bb5d-4597-8ceb-90df8d48c07c
 
 # Transactions and Concurrency
 
-SQLite allows many readers but only one writer at a time, so what does the second writer see, what does a reader see mid-write, and when does a commit itself get refused?
+**A transaction in SQLite is a group of statements that lands all at once or not at all, guarded by file locks that admit many readers but exactly one writer.**
 
 ## Before you start
 <!-- bite: 74540e8a-ac99-4c77-b852-2db36634e8c5 -->
@@ -25,7 +25,7 @@ You need:
 ## What transactions in SQLite are
 <!-- bite: 677070a8-a700-4f43-8748-4ee1705d7c81 -->
 
-**A transaction in SQLite is a group of statements that lands all at once or not at all, guarded by file locks that admit many readers but exactly one writer.** Readers take a SHARED lock while reading. A writer about to change the database takes a RESERVED lock, announcing intent while readers still read the last committed state, and needs EXCLUSIVE at commit time in rollback journal mode; in WAL mode it appends to the write-ahead log instead. When a lock cannot be taken, SQLite refuses at once with error code 5, `SQLITE_BUSY`, reported by Python as `OperationalError: database is locked`, unless the connection's busy timeout makes it wait and retry first (lesson 09 reads that setting). There is no queue of waiting writers and no row-level locking: the lock is on the whole database file.
+SQLite allows many readers but only one writer at a time, so what does the second writer see, what does a reader see mid-write, and when does a commit itself get refused? Readers take a SHARED lock while reading. A writer about to change the database takes a RESERVED lock, announcing intent while readers still read the last committed state, and needs EXCLUSIVE at commit time in rollback journal mode; in WAL mode it appends to the write-ahead log instead. When a lock cannot be taken, SQLite refuses at once with error code 5, `SQLITE_BUSY`, reported by Python as `OperationalError: database is locked`, unless the connection's busy timeout makes it wait and retry first (lesson 09 reads that setting). There is no queue of waiting writers and no row-level locking: the lock is on the whole database file.
 
 ## Think of it like this
 <!-- bite: 19deb6bf-558c-45a1-807e-8dc630de0cdd -->

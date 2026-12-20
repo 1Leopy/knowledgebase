@@ -4,7 +4,7 @@ id: a12c35d6-fd0e-42a8-96be-6bfe69d72ff9
 
 # Into 3D with Three.js
 
-In Rooftop Runner we painted every rectangle ourselves. Once the world has depth, something has to work out what the camera sees, so who draws it now?
+**Three.js is a library that draws 3D scenes in the browser.**
 
 ## Before you start
 <!-- bite: d0b2e71f-9baa-4f23-ab09-3f8a717d6388 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Three.js is
 <!-- bite: 72820fe4-00cd-4d49-a9f4-572206aa68b3 -->
 
-**Three.js** is a library that draws 3D scenes in the browser. You describe the world as objects (a box here, a light there, a camera looking at them) and Three.js sends it all to the graphics card through **WebGL**, the browser's way of talking to the GPU.
+In Rooftop Runner we painted every rectangle ourselves. Once the world has depth, something has to work out what the camera sees, so who draws it now? You describe the world as objects (a box here, a light there, a camera looking at them) and Three.js sends it all to the graphics card through **WebGL**, the browser's way of talking to the GPU.
 
 So the split of work changes. In Rooftop Runner your `draw()` painted every pixel itself. Now you only keep the objects in the right places, and one call, `renderer.render(scene, camera)`, draws the frame. The game loop, the input and the rules are still yours, exactly as before.
 

@@ -4,7 +4,7 @@ id: 7df88181-29ef-4c76-af37-f2f1503bcdff
 
 # How It Stores Data
 
-Everything lives in memory until a snapshot or a log file says otherwise, so what does Redis write down, and what happens when the memory fills?
+**Storing data in Redis is keeping the working set in RAM, with two optional paper trails to disk: RDB snapshots that copy the past at an instant, and an AOF that appends every write as it happens.**
 
 ## Before you start
 <!-- bite: 2e9d0b4f-4901-4e03-b738-932c229c3286 -->
@@ -26,7 +26,7 @@ You need:
 ## What storing data in Redis is
 <!-- bite: a76f3fd9-dd8a-4de0-bec9-dfe35254fbe7 -->
 
-**Storing data in Redis is keeping the working set in RAM, with two optional paper trails to disk: RDB snapshots that copy the past at an instant, and an AOF that appends every write as it happens.** The in-memory dataset is the real store while the process runs — commands read and write RAM, never pages — which is why reads answer in microseconds and why lesson 06 exists at all: a process that dies takes its RAM with it, so durability is entirely the paper trails' doing. RDB (the snapshot file, `dump.rdb` by default) is compact and fast to reload but point-in-time: writes after the snapshot are simply not in it. The AOF records the write commands themselves, so replay re-executes history up to the last flush, at the price of a larger file and a slower restart. When both are enabled, a restart prefers the AOF for completeness (lesson 08 works the restore paths).
+Everything lives in memory until a snapshot or a log file says otherwise, so what does Redis write down, and what happens when the memory fills? The in-memory dataset is the real store while the process runs — commands read and write RAM, never pages — which is why reads answer in microseconds and why lesson 06 exists at all: a process that dies takes its RAM with it, so durability is entirely the paper trails' doing. RDB (the snapshot file, `dump.rdb` by default) is compact and fast to reload but point-in-time: writes after the snapshot are simply not in it. The AOF records the write commands themselves, so replay re-executes history up to the last flush, at the price of a larger file and a slower restart. When both are enabled, a restart prefers the AOF for completeness (lesson 08 works the restore paths).
 
 A second storage fact shadows the first: RAM is finite and shared by all 16 logical databases. Setting `maxmemory` caps the server's dataset memory, and the eviction policy (`maxmemory-policy`) decides what is thrown away at the cap — an error (`noeviction`, the default), or evicted keys chosen by recency, frequency, randomness or remaining TTL. Eviction is a cache policy wearing a storage costume; [[backend/09-caching/01-redis-1/index|the backend caching lesson]] teaches the cache theory on this same server, and this lesson only measures the policy's effect at the cap.
 

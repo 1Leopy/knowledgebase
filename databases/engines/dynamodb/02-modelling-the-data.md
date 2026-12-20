@@ -4,7 +4,7 @@ id: 2ce96b5a-2da8-48e6-a5a3-0f57a42e64b6
 
 # Modelling the Data
 
-A menu, a customer history, an order and its payment all have to live in one table, so which keys place each fact where the questions will look for it?
+**Modelling data in DynamoDB is choosing partition keys and sort keys so that each question you must answer becomes one exact lookup or one neighbourhood read, then storing every needed fact where that read will find it.**
 
 ## Before you start
 <!-- bite: 903da43a-a40b-4ba9-8e6d-6e5c04ffffe5 -->
@@ -26,7 +26,7 @@ You need:
 ## What modelling data in DynamoDB is
 <!-- bite: 813cdca5-65a3-4be5-817c-abcdc76042c1 -->
 
-**Modelling data in DynamoDB is choosing partition keys and sort keys so that each question you must answer becomes one exact lookup or one neighbourhood read, then storing every needed fact where that read will find it.** A table holds items, and each item carries attributes under a primary key made of a partition key, sometimes called the hash key, and optionally a sort key, sometimes called the range key. Items sharing a partition key form one partition, stored sorted by sort key, so a read can ask for one item, or for the slice of a partition whose sort keys begin with a prefix. There are no joins and no foreign keys: related facts are brought together either by sharing a partition, by duplicating a fact under a second key, or by a secondary index, and the design decides which, question by question.
+A menu, a customer history, an order and its payment all have to live in one table, so which keys place each fact where the questions will look for it? A table holds items, and each item carries attributes under a primary key made of a partition key, sometimes called the hash key, and optionally a sort key, sometimes called the range key. Items sharing a partition key form one partition, stored sorted by sort key, so a read can ask for one item, or for the slice of a partition whose sort keys begin with a prefix. There are no joins and no foreign keys: related facts are brought together either by sharing a partition, by duplicating a fact under a second key, or by a secondary index, and the design decides which, question by question.
 
 That is access-pattern-first design, and it inverts the relational habit. In PostgreSQL you normalise the facts and let questions join them; here you list the questions first, kitchen board, customer history, dish takings, payment lookup, and let each question dictate a key. Single-table design is the disciplined form of that habit: one table whose items of many kinds share a naming scheme, so reads that the application needs are neighbourhood reads in one place.
 

@@ -4,7 +4,7 @@ id: 3e4ca9e1-1aa9-4322-adef-2ae3665b6f48
 
 # The Game Loop 2: a Fixed Timestep
 
-Every frame hands the world a different `dt`. How do we fit fixed 1/60 s steps into frames that come whenever?
+**`loop.ts` is the fixed-timestep accumulator from the core lesson as a module with one function, `advance`.**
 
 ## Before you start
 <!-- bite: 1b9706ba-60a9-422a-beeb-d9269900b700 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What loop.ts is
 <!-- bite: 781e23b2-8269-4253-bff8-501c47cb569a -->
 
-`loop.ts` is the fixed-timestep accumulator from the core lesson as a module with one function, `advance`. You give it the last frame's time and a `step` function; it calls `step(DT)` as many times as the saved-up time allows, clamped to a quarter of a second, and returns alpha. It knows nothing about the browser, which is what lets us test it with Node.
+Every frame hands the world a different `dt`. How do we fit fixed 1/60 s steps into frames that come whenever? You give it the last frame's time and a `step` function; it calls `step(DT)` as many times as the saved-up time allows, clamped to a quarter of a second, and returns alpha. It knows nothing about the browser, which is what lets us test it with Node.
 
 ## Where we stopped
 <!-- bite: 662caafd-0928-47ad-ac99-14b7d0759e41 -->

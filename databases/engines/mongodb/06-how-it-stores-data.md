@@ -4,7 +4,7 @@ id: 5877305c-6d2c-4573-bdba-fc79a5c08475
 
 # How It Stores Data
 
-A document the server acknowledged must survive a crash, so what does MongoDB write first, what does it flush later, and what does a checkpoint actually do?
+**Storage in MongoDB is a B-tree engine called WiredTiger holding documents in compressed blocks, backed by a journal that records writes before checkpoints flush pages to disk.**
 
 ## Before you start
 <!-- bite: 24fc5121-5a45-49eb-bb66-b3285e38c8ff -->
@@ -26,7 +26,7 @@ You need:
 ## What storage in MongoDB is
 <!-- bite: cf77aa7d-04b0-43f4-8217-eeef157af3a6 -->
 
-**Storage in MongoDB is a B-tree engine called WiredTiger holding documents in compressed blocks, backed by a journal that records writes before checkpoints flush pages to disk.** WiredTiger has been the default engine since the 3.2 line named in the reference material. Documents live in leaf blocks keyed for lookup, indexes hold their own B-trees, and a memory cache absorbs the difference between the speed of writes arriving and the speed of disks accepting them. The journal is the promise underneath the acknowledgement: until a checkpoint, the journal, not the data files, is what a crash recovery replays.
+A document the server acknowledged must survive a crash, so what does MongoDB write first, what does it flush later, and what does a checkpoint actually do? WiredTiger has been the default engine since the 3.2 line named in the reference material. Documents live in leaf blocks keyed for lookup, indexes hold their own B-trees, and a memory cache absorbs the difference between the speed of writes arriving and the speed of disks accepting them. The journal is the promise underneath the acknowledgement: until a checkpoint, the journal, not the data files, is what a crash recovery replays.
 
 ## Think of it like this
 <!-- bite: a5160cdf-718f-4be4-9f3c-259d68f1b35b -->

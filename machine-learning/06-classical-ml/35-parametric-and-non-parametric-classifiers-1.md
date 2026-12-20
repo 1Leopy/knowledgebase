@@ -4,7 +4,7 @@ id: 55841861-753f-4e7e-b730-81d682331b3b
 
 # Parametric and Non-Parametric Classifiers 1: The Course's Tree and Two Definitions
 
-A parametric classifier assumes a fixed shape for each class's data; a non-parametric one lets the data decide the shape.
+**A parametric classifier assumes a fixed shape for each class's data; a non-parametric one lets the data decide the shape.**
 
 ## Before you start
 <!-- bite: d451536e-2250-4b25-912a-b9153c028c7c -->

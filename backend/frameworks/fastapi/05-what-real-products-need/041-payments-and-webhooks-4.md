@@ -4,7 +4,7 @@ id: 422a2a27-01d2-4dfe-ab55-f7d4e4660159
 
 # Payments and Webhooks 4: Refunds and a Ledger That Balances
 
-Ada paid twice (two tabs, two checkouts). And Mama wants staff to be able to refund a customer who says the food never came. So how does money move backwards — recorded so the books always balance, and never sent twice?
+**A ledger is an append-only book of money movements, where every movement is a set of entries that sum to zero across named accounts, and balances are worked out from the entries rather than stored.**
 
 ## Before you start
 <!-- bite: 484a9de0-3beb-4b95-93df-84eedc59c27d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a ledger is
 <!-- bite: f27b039c-c640-414d-8f39-56055bd327bc -->
 
-**A ledger is an append-only book of money movements, where every movement is a set of entries that sum to zero across named accounts, and balances are worked out from the entries rather than stored.** Double-entry is the centuries-old trick behind every accounting system: money never appears or vanishes, it only moves between accounts, so the books can be checked arithmetically at any moment.
+Ada paid twice (two tabs, two checkouts). And Mama wants staff to be able to refund a customer who says the food never came. So how does money move backwards — recorded so the books always balance, and never sent twice? Double-entry is the centuries-old trick behind every accounting system: money never appears or vanishes, it only moves between accounts, so the books can be checked arithmetically at any moment.
 
 This is the first of two payments lessons beyond the original three. Here we post captures, build refunds that cannot double-send, and learn what a refund costs. Next: reconciliation against Paystack's own list, every morning.
 

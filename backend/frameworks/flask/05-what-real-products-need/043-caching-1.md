@@ -4,7 +4,7 @@ id: 671edc22-b0fa-4ce6-bb8a-f8a66ba04ad0
 
 # Caching with Redis 1: Cache-Aside, at the Right Layer
 
-The menu is read a thousand times for every time it changes, and every read is a Postgres query. So how do we stop asking the database for answers it keeps giving — without ever trusting a cached answer to *decide* anything?
+**A cache is a copy of an answer kept close at hand, so the next request gets the copy quickly instead of the database working it out again.**
 
 ## Before you start
 <!-- bite: f3d1825f-eb62-4a65-853d-ad32be34850f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a cache is
 <!-- bite: 9fc68635-38dd-41ba-984b-d43ef4fe64b0 -->
 
-**A cache is a deliberate lie: "this is the answer", when really it's "this *was* the answer a few seconds ago".** The lie is worth telling when the truth is expensive to recompute, changes rarely, and being a few seconds old harms nobody. It is a bad lie when the answer decides something — money, permission, stock for an order being placed *now*.
+The menu is read a thousand times for every time it changes, and every read is a Postgres query. So how do we stop asking the database for answers it keeps giving — without ever trusting a cached answer to *decide* anything? **A cache is a deliberate lie: "this is the answer", when really it's "this *was* the answer a few seconds ago".** The lie is worth telling when the truth is expensive to recompute, changes rarely, and being a few seconds old harms nobody. It is a bad lie when the answer decides something — money, permission, stock for an order being placed *now*.
 
 This is part 1 of 2. Here we choose what to cache, start Redis, and put cache-aside in the menu service at the right layer. Part 2 adds generations for honest invalidation, HTTP caching with `ETag`, and rate limits shared in Redis.
 

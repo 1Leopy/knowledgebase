@@ -4,7 +4,7 @@ id: f00cd07a-f478-46f5-8e83-95668d6ee570
 
 # Saving Progress
 
-A personal best, and closing the tab loses it. What happens when the game updates, or the save breaks?
+**Saving is writing what should outlive the game session (best times, puff-puff collected over all runs, the player's volume settings) somewhere that lasts, and reading it back next time.**
 
 ## Before you start
 <!-- bite: b699f40c-f143-4006-9ee9-ff693d62449f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What saving is
 <!-- bite: d577027f-deb7-4209-939b-dd7866bdd02f -->
 
-**Saving** is writing what should outlive the game session (best times, puff-puff collected over all runs, the player's volume settings) somewhere that lasts, and reading it back next time. Rooftop Runner saves a small JSON object: a browser keeps it in `localStorage`, Pygame or raylib in a file, Godot in `user://`, Unity in `persistentDataPath`.
+A personal best, and closing the tab loses it. What happens when the game updates, or the save breaks? Rooftop Runner saves a small JSON object: a browser keeps it in `localStorage`, Pygame or raylib in a file, Godot in `user://`, Unity in `persistentDataPath`.
 
 The data is the easy part. The real job is making the save **survive change**: the game will be updated, and players will still have saves from older versions.
 

@@ -11,7 +11,7 @@ id: 565dad79-c95c-4f93-90db-ce7835723dca
 
 The useful preparation is modest: be comfortable with the plain idea of an algorithm as a set of steps a computer follows, and be willing to ask what a living system is doing before asking how a computer might copy it. If you have spent time with [[artificial-intelligence/index|Artificial Intelligence]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what bio-inspired computing is, in one plain sentence;
 - name the broad living sources the planned route draws on, including evolution, swarms, brains and bodies;

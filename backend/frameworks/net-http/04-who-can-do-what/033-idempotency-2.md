@@ -4,7 +4,7 @@ id: a6701650-f566-4da7-9e5a-d234ff546b60
 
 # Idempotency 2: Replays, Races and a Database Backstop
 
-Part 1 replayed stored answers — but if the server crashes after committing the order and before saving the answer, a retry runs the handler again. So what stops that second run from placing a second order?
+**The database backstop is the idempotency key stored on the effect itself — in the same transaction, under a unique constraint — so a duplicate is impossible even when the stored-answer layer never got to save.**
 
 ## Before you start
 <!-- bite: 571561d4-719d-4f6b-aeb7-fbcc0443794c -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What the database backstop is
 <!-- bite: f54b1b27-191d-4b1d-bbf3-3e46462c41b5 -->
 
-**The database backstop is the idempotency key stored on the effect itself — in the same transaction, under a unique constraint — so a duplicate is impossible even when the stored-answer layer never got to save.** The answer table makes retries smooth; the constraint makes duplicates impossible. This is part 2 of 2.
+Part 1 replayed stored answers — but if the server crashes after committing the order and before saving the answer, a retry runs the handler again. So what stops that second run from placing a second order? The answer table makes retries smooth; the constraint makes duplicates impossible. This is part 2 of 2.
 
 ## Where we stopped
 <!-- bite: bb2e42b7-cdbe-482e-a0d4-813ee85167df -->

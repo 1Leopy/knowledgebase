@@ -4,7 +4,7 @@ id: 9c4ec56b-82da-4951-9b52-3b804e8bdaca
 
 # Designing an Architecture
 
-Designing an architecture means deciding the shape of the model before training it.
+**Designing an architecture means deciding the shape of the model before training it.**
 
 ## What designing an architecture means
 <!-- bite: 4b804e4b-6408-4ba6-8264-3543437a8fda -->

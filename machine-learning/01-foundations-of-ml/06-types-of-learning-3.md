@@ -4,7 +4,7 @@ id: f7ae935d-0c4a-427d-b172-c3a2345d0e87
 
 # Types of Learning 3: Semi-Supervised and Self-Supervised Learning
 
-Between "all the answers" and "no answers" there is a middle ground. Two words you'll hear for it are semi-supervised and self-supervised. But what are they?
+**Semi-supervised learning is for when a few examples have answers and many don't: it uses the few to work out answers for the many.**
 
 ## Before you start
 <!-- bite: c85e45f1-17b3-477b-ae24-3f80cb34e069 -->
@@ -20,11 +20,9 @@ After this lesson you will be able to:
 ## What semi-supervised learning is
 <!-- bite: 914a3fd1-7fc1-468b-98a9-8075a416ad36 -->
 
-Remember the question from [[machine-learning/01-foundations-of-ml/04-types-of-learning-1|Types of Learning 1]]: **what does your data come with?** Supervised learning has every answer. Unsupervised learning has none. Real life is usually somewhere in between.
+Between "all the answers" and "no answers" there is a middle ground. Two words you'll hear for it are semi-supervised and self-supervised. But what are they? Remember the question from [[machine-learning/01-foundations-of-ml/04-types-of-learning-1|Types of Learning 1]]: **what does your data come with?** Supervised learning has every answer. Unsupervised learning has none. Real life is usually somewhere in between.
 
-Neither type in this lesson is one of the three main types, but you'll hear both all the time. One of them is how chatbots like ChatGPT and Claude learned language. Let's start with the first: semi-supervised learning. But what is that?
-
-Semi-supervised learning is for when **a few** examples have answers and **many** don't. It uses the few to work out answers for the many.
+Neither type in this lesson is one of the three main types, but you'll hear both all the time. One of them is how chatbots like ChatGPT and Claude learned language. Let's start with the first: semi-supervised learning.
 
 ## Think of it like this: semi-supervised
 <!-- bite: 5154f64d-5d96-4f09-a855-a8b2cdcd8bc0 -->

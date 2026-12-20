@@ -4,7 +4,7 @@ id: ceaacfef-ba1e-486a-b357-9084f2db3c45
 
 # API Docs with OpenAPI 1: Schemas That Describe Themselves
 
-The phone team wants every route, field and error of v2 in one document their tools can read. So how do you hand them a document that stays true — instead of one that confidently lies a week after you write it?
+**OpenAPI is a standard way to describe an HTTP API in one file: every route, every parameter, every field of every request and response, and every error, written so both people and programs can read it.**
 
 ## Before you start
 <!-- bite: 80f36195-71c9-4af2-b38b-83f2f9b5b872 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What OpenAPI is
 <!-- bite: 6c95f990-a039-474c-966e-87eb068ca225 -->
 
-**OpenAPI is a standard way to describe an HTTP API in one file: every route, every parameter, every field of every request and response, and every error, written so both people and programs can read it.** From that one file, tools draw interactive docs, generate client code for the phone app, and check that your server really answers the way the file says. In Go, the usual way is to write the file first and **generate** Go types from it, so the code and the docs can't quietly disagree.
+The phone team wants every route, field and error of v2 in one document their tools can read. So how do you hand them a document that stays true — instead of one that confidently lies a week after you write it? From that one file, tools draw interactive docs, generate client code for the phone app, and check that your server really answers the way the file says. In Go, the usual way is to write the file first and **generate** Go types from it, so the code and the docs can't quietly disagree.
 
 This is part 1 of 2. Here we choose spec-first, write the v2 spec, and generate v2's wire types from it. Part 2 serves the document and interactive docs for both versions, and locks the spec to the code with a linter and a contract test.
 

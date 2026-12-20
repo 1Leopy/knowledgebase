@@ -4,7 +4,7 @@ id: adc99fd9-ba20-4271-8c90-eafbd9215c31
 
 # Evaluation Metrics 5: Regression Metrics
 
-All the metrics so far score classes. But what if the model predicts a number, like tomorrow's sales? Then we need regression metrics.
+**Regression metrics measure how far a model's predicted numbers are from the actual numbers.**
 
 ## Before you start
 <!-- bite: 6541a25f-9dc9-41ab-b639-4e04a767f787 -->
@@ -22,7 +22,7 @@ Those metrics were for classification. For regression we use different ones, bec
 ## What regression metrics are
 <!-- bite: 50c46bab-b853-4c46-90ce-efe23eeee35d -->
 
-Regression metrics measure how far a model's predicted numbers are from the actual numbers. In the regression task, we are supposed to predict the target variable which is in the form of continuous values.
+All the metrics so far score classes. But what if the model predicts a number, like tomorrow's sales? Then we need regression metrics. In the regression task, we are supposed to predict the target variable which is in the form of continuous values.
 
 So "regression" is back. We met it in [[machine-learning/01-foundations-of-ml/04-types-of-learning-1|Types of Learning 1]], but in case it has slipped: regression is when the answer is a number, like a price or tomorrow's sales, not a class like spam or not spam.
 

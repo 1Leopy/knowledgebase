@@ -4,7 +4,7 @@ id: 9ef2bb3e-4ddd-4c1c-97b8-7cca5dc60445
 
 # API Docs with OpenAPI 2: Building, Serving and Checking the Document
 
-In part 1 the schemas learnt to describe themselves. So how do we put them together into one OpenAPI document per version, show it as a page, and make sure it never drifts from the code?
+**An OpenAPI document is one JSON object: some information about the API, a list of paths (each with its operations, parameters, bodies and responses), and components that are written once and referred to everywhere.**
 
 ## Before you start
 <!-- bite: 362b44cd-e4ed-402f-8c9c-d4047ba2c428 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What an OpenAPI document holds
 <!-- bite: 0e2394b9-96ba-433d-ab00-b88fe4ef83f5 -->
 
-An OpenAPI document is one JSON object: some information about the API, a list of **paths** (each with its operations, parameters, bodies and responses), and **components** that are written once and referred to everywhere.
+In part 1 the schemas learnt to describe themselves. So how do we put them together into one OpenAPI document per version, show it as a page, and make sure it never drifts from the code?
 
 This is part 2 of 2. We build the document from the schemas plus a few lines written by hand, serve it with Swagger UI, and add the habits that keep it true.
 

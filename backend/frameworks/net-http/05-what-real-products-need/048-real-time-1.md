@@ -4,7 +4,7 @@ id: 7454965e-3e03-431c-bbf9-97137f5bce43
 
 # Real-time Updates 1: A Stream for the Kitchen
 
-Ada pays at 12:40. The kitchen tablet is showing open orders — and nothing happens until somebody taps refresh. How does the screen learn about it within a second, without asking every two seconds?
+**Real-time updates mean the server tells the screen the moment something changes, instead of the screen asking again and again "anything new?".**
 
 ## Before you start
 <!-- bite: ad6c0656-a831-48b6-a93f-c44fafb39cfd -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a server-sent event is
 <!-- bite: cfeb3a0e-c49e-45dd-8269-86b9ab29bdb0 -->
 
-**Real-time updates mean the server tells the screen the moment something changes, instead of the screen asking again and again "anything new?".** The kitchen's tablet opens one connection and keeps it open; when Ada's payment lands, a small message travels down that connection and her order appears on the wall within a second. The standard, simplest way to do it over plain HTTP is called **server-sent events** (SSE).
+Ada pays at 12:40. The kitchen tablet is showing open orders — and nothing happens until somebody taps refresh. How does the screen learn about it within a second, without asking every two seconds? The kitchen's tablet opens one connection and keeps it open; when Ada's payment lands, a small message travels down that connection and her order appears on the wall within a second. The standard, simplest way to do it over plain HTTP is called **server-sent events** (SSE).
 
 This is part 1 of 2 on real-time updates. Here we choose SSE, write the stream, and keep it from missing or double-telling anything. Part 2 logs browser screens in with one-use tickets and reaches every server's screens through Redis pub/sub. (Chat between Ada and her rider needs both directions — WebSockets 1 and 2 close this part.)
 

@@ -11,6 +11,8 @@ id: 6891023b-6fc3-4abf-ad94-45692237327b
 
 The next lesson, 01 — Installing and Setting Up Sanity, is planned around creating a project and a dataset, running the Studio locally, keeping an API token out of the browser, and fetching a first document from a script.
 
+By the end of this lesson you can:
+
 - say what Sanity is for, in your own words;
 - name the route through this subject, from setting up to visual editing;
 - say what you will build: a modelled content store an app can fetch from;

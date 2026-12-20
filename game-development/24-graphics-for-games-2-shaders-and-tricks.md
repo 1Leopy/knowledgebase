@@ -4,7 +4,7 @@ id: 88c66b73-d155-4ada-a44d-000437654ce2
 
 # Graphics for Games 2: Shaders and Tricks
 
-Real light bounces round a market many times before it reaches your eye. No game can work that out sixty times a second. So how do games look lit at all?
+**A shader is a small program that runs on the graphics card, millions of times a frame, once for every vertex or every pixel.**
 
 ## Before you start
 <!-- bite: 59553603-a2f1-49b7-a6ff-029c2e167a91 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a shader is
 <!-- bite: 7753ff9d-e3bd-46e4-bbd3-6ceeb3970a2c -->
 
-A **shader** is a small program that runs on the graphics card, millions of times a frame, once for every vertex or every pixel. You write it once for a single vertex or pixel; the card runs thousands of copies side by side. Games use shaders to decide where corners go and what colour every pixel is.
+Real light bounces round a market many times before it reaches your eye. No game can work that out sixty times a second. So how do games look lit at all? You write it once for a single vertex or pixel; the card runs thousands of copies side by side. Games use shaders to decide where corners go and what colour every pixel is.
 
 Almost every good-looking effect in a game is a shader doing something cheap that *looks* like something expensive. Games don't simulate light properly; they **approximate it convincingly**. A wrong answer is fine if nobody notices.
 

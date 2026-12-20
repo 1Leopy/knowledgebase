@@ -4,7 +4,7 @@ id: 5a0003aa-699e-4dce-828e-bbdcda68c22d
 
 # Indexes
 
-Redis core has no secondary indexes, so how does a question like "all rice dishes" or "Ada's orders" avoid scanning every key?
+**Indexes in Redis are structures you maintain yourself beside the primary keys: one set or sorted set per question, written at the same moment as the data it describes.**
 
 ## Before you start
 <!-- bite: ff9e6233-1dea-4393-9045-7aa55621df60 -->
@@ -26,7 +26,7 @@ You need:
 ## What indexes in Redis are
 <!-- bite: 3b6f487c-e5b3-4275-9523-16653500ffdc -->
 
-**Indexes in Redis are structures you maintain yourself beside the primary keys: one set or sorted set per question, written at the same moment as the data it describes.** Core Redis has no planner, no `CREATE INDEX` and no secondary index the server keeps in step for you — asking by a fact inside a value means scanning keys in application code. (A separate search module exists in the wider Redis ecosystem; it is not core Redis, is not in the pinned `redis:7` image, and this subject does not teach it: the honest core answer is the hand-maintained structure.) The design moves the index work from query time to write time: every dish write also adds the dish id to its tag sets, every order write also adds the order id to its customer's set, and reads become one set or range command instead of a scan.
+Redis core has no secondary indexes, so how does a question like "all rice dishes" or "Ada's orders" avoid scanning every key? Core Redis has no planner, no `CREATE INDEX` and no secondary index the server keeps in step for you — asking by a fact inside a value means scanning keys in application code. (A separate search module exists in the wider Redis ecosystem; it is not core Redis, is not in the pinned `redis:7` image, and this subject does not teach it: the honest core answer is the hand-maintained structure.) The design moves the index work from query time to write time: every dish write also adds the dish id to its tag sets, every order write also adds the order id to its customer's set, and reads become one set or range command instead of a scan.
 
 This lesson builds those structures for Mama Put's standing questions — dishes by tag, orders by customer, dishes by price band — and prices the extra writes they cost.
 

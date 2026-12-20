@@ -11,14 +11,12 @@ id: 043bf18a-056c-4c7d-8e23-af0f37cddca3
 
 You need solid programming first, and some knowledge of data structures, trees especially. [[dsa/index|Data Structures and Algorithms]] teaches the structures this subject builds on. [[theory-of-computation/index|Theory of Computation]] explains why compilers are built in these steps, but you do not need it before you start.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what a compiler does;
 - name the route through this subject, from understanding code to producing instructions to running programs;
 - say what you will have done by the end: explain each step, and build a small language of your own that runs on a simple imaginary machine;
 - say what to have ready before lesson 01: your programming and tree knowledge from the earlier work above.
-
-Read in order. The early lessons understand your code. The middle lessons produce processor instructions. The last lessons run code with the help of runtimes.
 
 ## What a compiler is
 <!-- bite: 293e1739-c6a5-437c-b4bf-3976981f7456 -->
@@ -48,6 +46,8 @@ The lessons fall into three groups:
 - **Runtimes: running your code:** **Bytecode and Virtual Machines**, instructions for a simple imaginary machine; **Garbage Collection**, freeing memory automatically; **JIT Compilation**, compiling code while the program runs.
 
 By the end you will be able to explain each step from text to running program, explain how type errors are caught before a program runs, explain how programs are linked and loaded, and build a small language of your own.
+
+Read in order. The early lessons understand your code. The middle lessons produce processor instructions. The last lessons run code with the help of runtimes.
 
 ## Check your understanding
 <!-- bite: d1405620-7f3c-4134-b519-68fe514ab8fe -->

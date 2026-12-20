@@ -11,7 +11,7 @@ id: d98f66a6-3f77-4d7d-a718-91dde6b4cff6
 
 No background beyond school mathematics is needed to begin. A little probability helps in Part 5, on PERT. Read the lessons in order: one example, building a fence and gate, runs through the whole subject, and each part builds on the one before. If any school mathematics is rusty, [[mathematics/index|Mathematics]] has it.
 
-By the end of this introduction you should be able to:
+By the end of this lesson you can:
 
 1. say what planning and scheduling adds to ordinary common sense about a job;
 2. name the eight parts of the subject in order;

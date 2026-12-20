@@ -4,7 +4,7 @@ id: 92fbee37-0bbb-4eb4-83e8-62f861b94ca5
 
 # Collision Response
 
-Ada is inside a rooftop. Where exactly do we put her back, and how does she know she's standing?
+**Collision response is deciding what happens when two things overlap.**
 
 ## Before you start
 <!-- bite: db93c690-91df-4f3d-8ae5-8c4fb5e8c192 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What collision response is
 <!-- bite: 6a7a87dc-680f-4f60-83cb-757273f53986 -->
 
-**Collision response** is deciding what happens when two things overlap. For a character and the level, the answer is almost always the same: put the character back at the edge of what it hit, and stop its velocity in that direction. If the edge was below it, it's now standing on the ground.
+Ada is inside a rooftop. Where exactly do we put her back, and how does she know she's standing? For a character and the level, the answer is almost always the same: put the character back at the edge of what it hit, and stop its velocity in that direction. If the edge was below it, it's now standing on the ground.
 
 The method most 2D platformers use is simple and reliable: **move on x and resolve, then move on y and resolve.** Never both at once.
 

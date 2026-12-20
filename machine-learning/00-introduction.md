@@ -11,7 +11,9 @@ id: a147a866-7b0a-4849-ad06-05d16c40d74d
 
 No specialised preparation is needed before lesson 01. The first lessons are ideas: what AI and a model mean, and how a model differs from its method. Computer setup for coding arrives later inside the first section, so nothing needs installing here.
 
-One growing case runs through the subject: Mama Put, a roadside food seller deciding each morning how many plates to cook. Her models grow towards a service her app can ask. Before lesson 01, picture any task learnable from examples, such as sorting messages or recognising a photo.
+Before lesson 01, picture any task learnable from examples, such as sorting messages or recognising a photo.
+
+By the end of this lesson you can:
 
 - say in your own words what machine learning is for in this subject;
 - say how it differs from data science and building on pre-trained models;
@@ -36,6 +38,8 @@ The analogy stops at understanding. An apprentice can explain a judgement and re
 
 ## What you'll learn in this subject
 <!-- bite: df8bf852-a53c-47bd-872d-84c259634afb -->
+
+One growing case runs through the subject: Mama Put, a roadside food seller deciding each morning how many plates to cook.
 
 Go in order. Maths sits just before its first need, and evaluation precedes the classic models. The first section is built around a project; later sections are being converted one by one, and photo, text and game projects are planned.
 

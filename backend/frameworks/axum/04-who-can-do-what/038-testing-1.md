@@ -4,7 +4,7 @@ id: 704e4f63-2487-4132-95b2-bb5c55407469
 
 # Testing 1: Unit and HTTP Tests
 
-There are 25 tests, grown one lesson at a time, and each whole-app test builds the same twelve-field `AppState` by hand. How does one shared `TestApp` let every test talk to the whole app exactly as a phone would — clock stopped, no network, no port — and check a refusal in one line?
+**Testing a backend means writing code that checks the backend keeps its promises: a rule holds, a route refuses who it should, a retried order happens once — run on every change, so a broken promise is caught by you in seconds, not by a customer at lunch.**
 
 ## Before you start
 <!-- bite: 9b377f7c-8cc3-4802-9262-ac2edc0d5397 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a whole-app test is
 <!-- bite: 571d4975-714a-4b39-bc4f-56ba7b8a71be -->
 
-**Testing a backend means writing code that checks the backend keeps its promises: a rule holds, a route refuses who it should, a retried order happens once — run on every change, so a broken promise is caught by you in seconds, not by a customer at lunch.** In Axum a `Router` is a Tower service, so a test can send it a request and read the response with no network and no port. With sqlx giving each test its own database, that test checks the *whole app* exactly as a phone would use it, and still runs in milliseconds.
+There are 25 tests, grown one lesson at a time, and each whole-app test builds the same twelve-field `AppState` by hand. How does one shared `TestApp` let every test talk to the whole app exactly as a phone would — clock stopped, no network, no port — and check a refusal in one line? In Axum a `Router` is a Tower service, so a test can send it a request and read the response with no network and no port. With sqlx giving each test its own database, that test checks the *whole app* exactly as a phone would use it, and still runs in milliseconds.
 
 This is part 1 of 2 on testing. Here the levels are chosen, and the one `TestApp` every whole-app test shares is built. [[backend/frameworks/axum/04-who-can-do-what/039-testing-2|Testing 2]] holds the auth, permission, race, security and version promises to that harness — and watches one of them fail on purpose.
 

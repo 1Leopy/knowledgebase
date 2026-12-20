@@ -4,7 +4,7 @@ id: 36e299f6-2807-46a6-923b-20f900f36c97
 
 # MCP in Production 2: No Spending on a Guess
 
-The assistant is logged in as Bayo. Now it wants to place an order. So how do we make sure Bayo really meant it, when the model can misread him and can't be trusted to ask?
+**Elicitation is an MCP feature where the server asks the person a question through the host's own interface, a dialog the person answers directly, so the model can't answer it for them.**
 
 ## Before you start
 <!-- bite: 357d463a-2965-4a56-b0d3-c978878fec0d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What elicitation is
 <!-- bite: e43d24a2-0282-48d7-a00d-42143ec46205 -->
 
-Elicitation is an MCP feature where the server asks the person a question through the host's own interface, a dialog the person answers directly, so the model can't answer it for them.
+The assistant is logged in as Bayo. Now it wants to place an order. So how do we make sure Bayo really meant it, when the model can misread him and can't be trusted to ask?
 
 This is part 2 of 3. We see how *not* to write `place_order`, then build it in layers: a quote, a confirmation, tighter limits, and payment that stays with Bayo.
 

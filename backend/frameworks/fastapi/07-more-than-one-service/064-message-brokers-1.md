@@ -4,7 +4,7 @@ id: 82b884cf-fd17-46a9-abe1-1f6115abaa4d
 
 # Message Brokers 1: RabbitMQ, Retries and Dead Letters
 
-When notifications can't reach the API, its consumer tries the same message again on the very next loop, and a message that can never work comes back forever. In Splitting Out a Microservice 3's practice you patched that by hand with `XPENDING`. So what does a tool built for messages give you instead, and what would Mama Put look like on it?
+**A message broker is a server whose whole job is moving messages between programs: it takes them from senders, keeps them safe, routes them to the right queues, hands them to receivers, and deals with the ones that fail.**
 
 ## Before you start
 <!-- bite: af4478f2-4862-4317-a3da-0ea624b8304c -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a message broker is
 <!-- bite: 84587e96-50e1-4572-a18c-55ecb0e69603 -->
 
-**A message broker is a server whose whole job is moving messages between programs: it takes them from senders, keeps them safe, routes them to the right queues, hands them to receivers, and deals with the ones that fail. RabbitMQ is a broker built around exchanges (which route) and queues (which hold), with retries and dead letters as settings rather than code.** Redis Streams can do much of this, as Splitting Out a Microservice 3 showed, but you write the routing, the retry pauses and the dead letters yourself.
+When notifications can't reach the API, its consumer tries the same message again on the very next loop, and a message that can never work comes back forever. In Splitting Out a Microservice 3's practice you patched that by hand with `XPENDING`. So what does a tool built for messages give you instead, and what would Mama Put look like on it? **RabbitMQ is a broker built around exchanges (which route) and queues (which hold), with retries and dead letters as settings rather than code.** Redis Streams can do much of this, as Splitting Out a Microservice 3 showed, but you write the routing, the retry pauses and the dead letters yourself.
 
 This is part 1 of 2 on message brokers. This part moves Mama Put's events onto RabbitMQ (behind the interface), to see what a broker does for us. Part 2 tries Kafka, which keeps events in order, compares Azure Service Bus, and decides.
 

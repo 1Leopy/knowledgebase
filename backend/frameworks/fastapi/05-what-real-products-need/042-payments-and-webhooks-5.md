@@ -4,7 +4,7 @@ id: 25ce398d-3d72-463c-839a-69d93491b01f
 
 # Payments and Webhooks 5: Reconciling with Paystack Every Morning
 
-Our ledger balances. But a ledger can balance perfectly and still be wrong, if a payment happened that it never heard about. How do we find out what we don't know?
+**Reconciliation is comparing your own record of money with someone else's record of the same money, line by line, and explaining every difference.**
 
 ## Before you start
 <!-- bite: ca267a25-fac6-4e6c-9f69-01677c89cbb0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What reconciliation is
 <!-- bite: f168e9c6-0727-4225-af9e-aa5e4aa55865 -->
 
-**Reconciliation is comparing your own record of money with someone else's record of the same money, line by line, and explaining every difference. Your books can only be checked against themselves; reconciliation checks them against the outside world.** Banks, shops and payment companies all do it daily, because a difference found the next morning is a small problem, and one found at the end of the year is a big one.
+Our ledger balances. But a ledger can balance perfectly and still be wrong, if a payment happened that it never heard about. How do we find out what we don't know? **Your books can only be checked against themselves; reconciliation checks them against the outside world.** Banks, shops and payment companies all do it daily, because a difference found the next morning is a small problem, and one found at the end of the year is a big one.
 
 This is part 5, the last of the payments lessons. Part 4 made our books balance. This part checks they're *true*.
 

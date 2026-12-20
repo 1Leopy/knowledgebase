@@ -11,6 +11,12 @@ id: d862ffe3-d413-4de6-acb1-6951b07956ce
 
 The subject assumes TypeScript or JavaScript basics such as variables, functions, objects, conditionals and loops (see [[programming-fundamentals/index|Programming Fundamentals]]). Lesson 01 installs Node and npm, which run the TypeScript labs, and sets up the project. The theory lives in [[game-development/index|Game Development]], whose opening notes lesson 02 asks you to read.
 
+By the end of this lesson you can:
+
+1. Say what each tool draws: the browser canvas, and Three.js in three dimensions.
+2. Name the two games in order.
+3. Say what to have ready before lesson 01.
+
 ## What Canvas and Three.js are
 <!-- bite: b8011508-73c5-4f5d-88cc-abb3cac33aec -->
 

@@ -4,7 +4,7 @@ id: 2794514e-b909-4607-9add-e7deec39714c
 
 # Routing
 
-Our first app answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does Express decide which function answers which request? That's routing.
+**Routing is how your app decides which function should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/7`).**
 
 ## Before you start
 <!-- bite: e4b5ff94-16d2-4f6d-aaf2-cfb90b1dde19 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: cb0567eb-8d83-4803-abef-41f3fcb74de2 -->
 
-**Routing is how your app decides which function should answer a request, by looking at its method (like GET or POST) and its path (like `/menu/7`).** You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/7` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
+Our first app answered two fixed addresses. But a real menu needs one dish by its ID, new dishes, changes and removals. So how does Express decide which function answers which request? That's routing. You meet routing every time you use a website: `/menu` shows the whole menu, `/menu/7` shows one dish, and the same address can mean "show it" or "delete it" depending on the method.
 
 In this lesson the menu gets all five jobs a resource needs, reads data from the three places a request carries it (path, query string and body), answers with the right status, and moves into a router of its own.
 

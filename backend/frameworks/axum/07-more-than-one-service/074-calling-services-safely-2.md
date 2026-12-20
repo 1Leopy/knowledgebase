@@ -4,7 +4,7 @@ id: 4a931ea5-cc8a-4de3-a64a-79aed612a46d
 
 # Calling Other Services Safely 2: Circuit Breakers and Fallbacks
 
-Retries cover blips of a few hundred milliseconds. But when the API is down for minutes, every event still waits out its deadline, fails, comes back, and waits again — piling load onto a service that's already struggling. How do we notice, and stop calling for a while?
+**A circuit breaker is a switch in front of calls to one service: after five unwell failures in a row it opens and calls fail at once without touching the network; after a cool-down it lets one trial call through, and closes if the trial works.**
 
 ## Before you start
 <!-- bite: 7c4b7e4a-b7b3-41ea-9e82-9ea716e63aa1 -->
@@ -20,7 +20,7 @@ After this part you will be able to:
 ## What a circuit breaker is
 <!-- bite: 3d47f5bc-862f-40c4-b362-5bf1f278df07 -->
 
-**A circuit breaker is a switch in front of calls to one service: after five unwell failures in a row it opens and calls fail at once without touching the network; after a cool-down it lets one trial call through, and closes if the trial works.** It turns a minute of slow failures into a minute of fast, honest ones — and stops our retries from making the other service worse.
+Retries cover blips of a few hundred milliseconds. But when the API is down for minutes, every event still waits out its deadline, fails, comes back, and waits again — piling load onto a service that's already struggling. How do we notice, and stop calling for a while? A circuit breaker turns a minute of slow failures into a minute of fast, honest ones — and stops our retries from making the other service worse.
 
 This is part 2 of 3 on calling other services safely. [[backend/frameworks/axum/07-more-than-one-service/073-calling-services-safely-1|Part 1]] gave every call one deadline and careful retries. This part adds the breaker outside those retries, the fallbacks, and the bulkheads. [[backend/frameworks/axum/07-more-than-one-service/075-calling-services-safely-3|Part 3]] proves who's calling.
 

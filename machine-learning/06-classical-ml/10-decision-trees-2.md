@@ -4,7 +4,7 @@ id: 209f18b5-e654-451c-aafb-14d0761be265
 
 # Decision Trees 2: Information Gain
 
-Decision Trees 1 measured how mixed a set is. But how does the tree choose which question to ask? That's information gain.
+**Information gain is how much a question lowers the entropy of a set: the entropy before the split minus the weighted entropy after it.**
 
 ## Before you start
 <!-- bite: 3f57ba9b-1088-44c5-9b4d-714011b78581 -->
@@ -19,7 +19,7 @@ After this lesson you will be able to:
 ## What information gain is
 <!-- bite: 400c7f5d-0a61-418d-b4c8-dbb45b3760c3 -->
 
-And now we see "entropy" again. In [[machine-learning/06-classical-ml/09-decision-trees-1|Decision Trees 1]] we explained what it was, but just to remind you: entropy is a number for how mixed a set is. It is 0 when every example has the same class, and 1 when two classes are split half and half.
+Decision Trees 1 measured how mixed a set is. But how does the tree choose which question to ask? That's information gain. And now we see "entropy" again. In [[machine-learning/06-classical-ml/09-decision-trees-1|Decision Trees 1]] we explained what it was, but just to remind you: entropy is a number for how mixed a set is. It is 0 when every example has the same class, and 1 when two classes are split half and half.
 
 Decision Trees 1 measured how mixed one set is. A split turns one set into several smaller ones, and if those are purer, the entropy has dropped. That drop is information gain, and it is how ID3 picks each question in the tree.
 

@@ -4,7 +4,7 @@ id: bbe4438d-2a0d-4d80-953c-29f420ef6d81
 
 # Background Jobs and Queues 3: A Scheduler You Can Trust
 
-Three workers, an hourly payment check, and a Redis that was down for ten seconds. How does the check run exactly once — and how does a receipt whose job was never queued still get sent?
+**A scheduler is the part that adds jobs on a timetable — "check stuck payments at five past every hour" — instead of a person or a request adding them.**
 
 ## Before you start
 <!-- bite: 1405707c-c3d3-41d4-8a62-0b37106eae13 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a scheduler is
 <!-- bite: eb4e003b-3fab-4772-ad87-732a7326d549 -->
 
-**A scheduler is the part that adds jobs on a timetable — "check stuck payments at five past every hour" — instead of a person or a request adding them.** asynq's scheduler fires cron patterns and creates the job each time; it does not promise the job runs once, so every scheduled job must be safe to run twice, and only one worker should run a scheduler at all.
+Three workers, an hourly payment check, and a Redis that was down for ten seconds. How does the check run exactly once — and how does a receipt whose job was never queued still get sent? asynq's scheduler fires cron patterns and creates the job each time; it does not promise the job runs once, so every scheduled job must be safe to run twice, and only one worker should run a scheduler at all.
 
 This is part 3 of 3 on background jobs. Part 1 built the queue, part 2 used it safely. Here jobs learn to happen later and on time — and the sweeper closes the last hole, the crash between Postgres and Redis.
 

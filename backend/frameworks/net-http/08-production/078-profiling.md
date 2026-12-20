@@ -4,7 +4,7 @@ id: 78969036-7912-4e12-95b3-d572c6cb1bab
 
 # Profiling: Where Lunchtime's Time Goes
 
-At 12:41 the "slow" alert from [[backend/frameworks/net-http/08-production/077-observability-3|Observability 3]] fires: the p95 is over a second. But it's slow for every route, even `GET /v2/menu`, which only reads the cache. The traces show the menu handler taking 2 ms of work and the request taking 2 seconds. Where did the other time go, and why is one route making every route slow?
+**Profiling means measuring a running program from inside, to see where its time and memory actually go.**
 
 ## Before you start
 <!-- bite: a95a555c-ea06-440d-aa54-c538f3754acf -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What profiling is
 <!-- bite: f7b10de9-f600-4046-a94e-77da434f5aa6 -->
 
-**Profiling means measuring a running program from inside, to see where its time and memory actually go. A CPU profile samples which goroutine is running about a hundred times a second, so the functions that use the most CPU show up most often. A heap profile lists what is holding memory, by the code that allocated it.** Metrics and traces say *that* something is slow, and in which request. A profile says *which line*.
+At 12:41 the "slow" alert from [[backend/frameworks/net-http/08-production/077-observability-3|Observability 3]] fires: the p95 is over a second. But it's slow for every route, even `GET /v2/menu`, which only reads the cache. The traces show the menu handler taking 2 ms of work and the request taking 2 seconds. Where did the other time go, and why is one route making every route slow? **A CPU profile samples which goroutine is running about a hundred times a second, so the functions that use the most CPU show up most often. A heap profile lists what is holding memory, by the code that allocated it.** Metrics and traces say *that* something is slow, and in which request. A profile says *which line*.
 
 Go has no event loop to block. Every request runs on its own goroutine, and goroutines share the cores between them. So in Go, a busy function doesn't freeze the others: it *outs* them — it takes a core for as long as it runs, and everyone else queues for the cores that are left. On a busy lunchtime, that is the same customer pain by a slower route.
 

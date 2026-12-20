@@ -4,7 +4,7 @@ id: 2879e3fb-2619-459b-bf14-c22b55249254
 
 # Backups and Recovery
 
-A deleted order or a dropped table is a minute's mistake, so which recovery shape brings Mama Put back, to when, and under what new name?
+**Backups in DynamoDB are service-side recovery points from which whole tables are restored under new names, never in-place undo.**
 
 ## Before you start
 <!-- bite: 557e1038-b99f-41e2-9c28-69aada193f50 -->
@@ -26,7 +26,7 @@ You need:
 ## What backups in DynamoDB are
 <!-- bite: cc9bcfe0-21ec-433b-b155-772453970652 -->
 
-**Backups in DynamoDB are service-side recovery points from which whole tables are restored under new names, never in-place undo.** Point-in-time recovery, PITR, continuously backs the table inside a documented $35$ day window, so a restore names a moment and a target table name and the service rebuilds a copy as of that moment. An on-demand backup is a manual snapshot taken when asked, retained per its own policy, restorable to a new table. Export to S3 writes a point-in-time copy of the table's items out of the service entirely, for analytics, archiving or a rebuild elsewhere. Three properties govern all of them: restores land under new names so the wounded table is never overwritten blind, recovery granularity is the table at a moment rather than the single mistaken item, and none of it exists in DynamoDB Local, whose container restart is an empty table list, lesson 01's in-memory truth.
+A deleted order or a dropped table is a minute's mistake, so which recovery shape brings Mama Put back, to when, and under what new name? Point-in-time recovery, PITR, continuously backs the table inside a documented $35$ day window, so a restore names a moment and a target table name and the service rebuilds a copy as of that moment. An on-demand backup is a manual snapshot taken when asked, retained per its own policy, restorable to a new table. Export to S3 writes a point-in-time copy of the table's items out of the service entirely, for analytics, archiving or a rebuild elsewhere. Three properties govern all of them: restores land under new names so the wounded table is never overwritten blind, recovery granularity is the table at a moment rather than the single mistaken item, and none of it exists in DynamoDB Local, whose container restart is an empty table list, lesson 01's in-memory truth.
 
 ## Think of it like this
 <!-- bite: 99e8e1cb-f2ab-4e92-88d5-5c962d67e448 -->

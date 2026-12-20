@@ -4,7 +4,7 @@ id: 3fe26259-8416-4450-9d6c-6265eb987da2
 
 # Modelling the Data
 
-The same Mama Put orders need customer history, a vendor menu and a kitchen board, so which partition keys make each question touch one partition?
+**Modelling data in Cassandra is choosing, for each query you intend to ask, a table whose partition key puts exactly that query's rows in one place, then duplicating the fact into however many tables the questions need.**
 
 ## Before you start
 <!-- bite: 4f3866ab-de9f-44f5-b25f-bff03b43c375 -->
@@ -25,7 +25,7 @@ You need:
 ## What modelling data in Cassandra is
 <!-- bite: 341920b8-8ace-432a-b04c-c5dc5c3ac089 -->
 
-**Modelling data in Cassandra is choosing, for each query you intend to ask, a table whose partition key puts exactly that query's rows in one place, then duplicating the fact into however many tables the questions need.** The wide-column idea from the home subject becomes concrete here: a table is a set of partitions, the partition key chooses one partition, and clustering columns sort the rows inside it. A question that crosses partitions is not optimised by the server; it is answered by a scan, or refused, which lesson 03 teaches you to read.
+The same Mama Put orders need customer history, a vendor menu and a kitchen board, so which partition keys make each question touch one partition? The wide-column idea from the home subject becomes concrete here: a table is a set of partitions, the partition key chooses one partition, and clustering columns sort the rows inside it. A question that crosses partitions is not optimised by the server; it is answered by a scan, or refused, which lesson 03 teaches you to read.
 
 This is the Mama Put data layer redesigned query-first. The PostgreSQL subject normalised first and joined later. Here the same business gets one table per question, and the joins of the relational design become extra copies written on purpose at insert time.
 

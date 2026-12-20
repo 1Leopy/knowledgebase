@@ -4,7 +4,7 @@ id: afc0df0b-fcca-4ef1-bda6-7e7d99cdae44
 
 # Background Jobs and Queues 3: A Scheduler You Can Trust
 
-[[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]]' workers run a job the moment it is queued — a receipt within a second. But a reminder must *wait* fifteen minutes, the safety net must ask Paystack about stuck payments at five past every hour whether or not anyone is awake, and three workers ticking the same timetable must not run it three times. How does a scheduler you can trust do all that?
+**A scheduler you can trust does not do the work itself: on its timetable it only adds a job, keyed by the moment it was meant for, so however many workers tick, the job is added once.**
 
 ## Before you start
 <!-- bite: 11184ef6-f238-493b-8f39-e2d6f99011f6 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What a scheduler you can trust is
 <!-- bite: 0478c9fd-ee42-43e4-b4fc-f7e14bc46f6e -->
 
-**A scheduler you can trust does not do the work itself: on its timetable it only adds a job, keyed by the moment it was meant for, so however many workers tick, the job is added once.** And every scheduled job is safe to run twice anyway, which is the real guarantee. If every worker is down at five past, that hour is simply missed — and the next hour's run checks the same stuck payments.
+[[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]]' workers run a job the moment it is queued — a receipt within a second. But a reminder must *wait* fifteen minutes, the safety net must ask Paystack about stuck payments at five past every hour whether or not anyone is awake, and three workers ticking the same timetable must not run it three times. How does a scheduler you can trust do all that? And every scheduled job is safe to run twice anyway, which is the real guarantee. If every worker is down at five past, that hour is simply missed — and the next hour's run checks the same stuck payments.
 
 This is part 3 of 3 on background jobs. Here delayed and scheduled jobs, polite stopping, watching the queues, and testing. The jobs themselves — receipts in [[backend/frameworks/axum/05-what-real-products-need/044-background-jobs-2|Background Jobs 2]], refunds in [[backend/frameworks/axum/05-what-real-products-need/046-payments-and-webhooks-4|Payments and Webhooks 4]] — are other lessons'.
 

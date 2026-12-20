@@ -13,6 +13,8 @@ You should know [[databases/01-your-first-sql|basic SQL]] and what a [[databases
 
 Before lesson 01, picture a business whose records live in several places: an app here, payments there, logs elsewhere. That scattered picture makes each later lesson placeable.
 
+By the end of this lesson you can:
+
 - say in your own words what data engineering is for;
 - say why running a business and analysing it pull towards different systems;
 - name the route from storage to data quality;

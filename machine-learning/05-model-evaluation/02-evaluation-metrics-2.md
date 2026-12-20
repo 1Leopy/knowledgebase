@@ -4,7 +4,7 @@ id: a28b8f04-728d-4643-8a56-93be044ce507
 
 # Evaluation Metrics 2: Trade-offs, More Classes and scikit-learn
 
-Evaluation Metrics 1 gave us precision and recall. But what happens when pushing one up drags the other down?
+**The precision–recall trade-off is that the two usually can't rise together: catching more positives means more false alarms.**
 
 ## Before you start
 <!-- bite: 7e786249-9ee3-408f-9340-eefa2161564e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the trade-off is
 <!-- bite: 9c4dd56e-ba8b-49e0-86e4-252fcdea0746 -->
 
-Evaluation Metrics 1 gave four numbers for one model. In practice you usually can't push precision and recall up together: catching more positives means more false alarms. Which side to favour depends on what each mistake costs. This lesson works that trade-off, runs the metrics in scikit-learn, and extends them to more than two classes.
+Evaluation Metrics 1 gave us precision and recall. But what happens when pushing one up drags the other down? Evaluation Metrics 1 gave four numbers for one model. Which side to favour depends on what each mistake costs. This lesson works that trade-off, runs the metrics in scikit-learn, and extends them to more than two classes.
 
 Next: why the trade-off matters more than accuracy.
 

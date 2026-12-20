@@ -4,7 +4,7 @@ id: 3cf154ca-4af2-40e2-a317-9b215b9a955a
 
 # API Docs with OpenAPI 2: Building, Serving and Checking the Document
 
-In part 1 the models learnt to describe themselves, and FastAPI generates the whole document from them. So how do we save that document where tools can use it, serve both versions' docs, and make sure it never drifts from the code?
+**Checking the document means exporting the OpenAPI document FastAPI generates, committing it, and testing that it still matches the code.**
 
 ## Before you start
 <!-- bite: 03472742-e456-4831-aad8-950b6a237da6 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What checking the document means
 <!-- bite: d0715b1a-5824-4c6a-995b-f5e0faef63a4 -->
 
-An OpenAPI document is one JSON object: information about the API, a list of **paths** (each with its **operations** — one method on one path — parameters, bodies and responses), and **components** written once and referred to by `$ref`. In FastAPI all of it is generated; nothing in this lesson assembles it by hand. What remains is the discipline around it: export it, commit it, test it.
+In part 1 the models learnt to describe themselves, and FastAPI generates the whole document from them. So how do we save that document where tools can use it, serve both versions' docs, and make sure it never drifts from the code? An OpenAPI document is one JSON object: information about the API, a list of **paths** (each with its **operations** — one method on one path — parameters, bodies and responses), and **components** written once and referred to by `$ref`. In FastAPI all of it is generated; nothing in this lesson assembles it by hand. What remains is the discipline around it: export it, commit it, test it.
 
 This is part 2 of 2. We export the document, look at the built-in docs pages for both versions, and add the contract test that makes drift a failing test instead of a surprised phone team.
 

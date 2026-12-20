@@ -4,7 +4,7 @@ id: 139d770c-5685-4fbf-8a34-cf3b24b62fd7
 
 # Payments and Webhooks 4: Refunds and a Ledger That Balances
 
-Ada paid twice for order 42, and part 1's log line said "refund needed". So how do we ask Paystack for the money back — exactly once, never more than was paid — and keep books that prove where every kobo went?
+**A ledger is an append-only list of movements, where every movement's entries add up to zero, and a balance is just the sum of one account's entries.**
 
 ## Before you start
 <!-- bite: ccbe64e6-eb52-4498-8ec1-0c34bde58ed7 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a ledger is
 <!-- bite: 1f34ce6f-08df-41bb-8ff7-e1394cd8f371 -->
 
-**A ledger is an append-only list of movements, where every movement's entries add up to zero, and a balance is just the sum of one account's entries.** No balance column to drift out of sync, no editing history — a correction is a new movement. Money questions ("what did that refund cost us?") become `SELECT sum(...)` instead of archaeology.
+Ada paid twice for order 42, and part 1's log line said "refund needed". So how do we ask Paystack for the money back — exactly once, never more than was paid — and keep books that prove where every kobo went? No balance column to drift out of sync, no editing history — a correction is a new movement. Money questions ("what did that refund cost us?") become `SELECT sum(...)` instead of archaeology.
 
 This is part 4 of 5. We add the ledger and refunds tables, post the capture with Paystack's fee, wire staff refunds and the refund job, and handle Paystack's `refund.processed` webhook. Part 5 reconciles all of it against Paystack every morning.
 

@@ -4,7 +4,7 @@ id: 08afbaa9-89d6-47e9-8a4f-1844807fdf3f
 
 # Operating a Database
 
-Lesson 11 grew the database across machines — so what does running the result look like, day after day, without an outage?
+**Operating a database is the everyday work of keeping a real database healthy once people depend on it.**
 
 ## Before you start
 <!-- bite: a85beb7d-59e9-412d-8d7a-485d61b313e5 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What operating a database is
 <!-- bite: 634bd989-d73f-4347-a424-0368a99d9c2d -->
 
-Operating a database is the everyday work of keeping a real database healthy once people depend on it. It covers changing tables safely, watching performance, keeping data secure and choosing the right database in the first place. It is the difference between building an app and keeping it running for its users every day.
+Lesson 11 grew the database across machines — so what does running the result look like, day after day, without an outage? The work covers changing tables safely, watching performance, keeping data secure and choosing the right database in the first place. It is the difference between building an app and keeping it running for its users every day.
 
 ![The expand-contract pattern for changing a live schema: add the new column, backfill it in batches while writing both, switch reads over, and only then drop the old column in a later deploy.](images/db-12-expand-contract.svg)
 

@@ -4,7 +4,7 @@ id: 0481f0d8-e356-49fb-961d-41ba81bce203
 
 # Background Jobs and Queues 1: Queues and a Worker
 
-A payment lands and Ada should get a receipt — but her request has already answered. How does work that nobody is waiting for still happen, reliably, after the answer was sent?
+**A background job is a piece of work the server writes down to do *later*, instead of doing it while the customer waits, and a queue is where those jobs wait until a worker picks them up.**
 
 ## Before you start
 <!-- bite: bbc2082b-451a-4a55-b793-f3b8a6c0e8a3 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a background job is
 <!-- bite: b23fca7f-ba57-4388-8461-ff3d163af97e -->
 
-**A background job is a piece of work the server writes down to do *later*, instead of doing it while the customer waits, and a queue is where those jobs wait until a worker picks them up.** Receipts, emails, image processing, calls to slow partners: the customer's request just leaves a note saying "please do this", answers at once, and a separate program does the work, retrying it if it fails.
+A payment lands and Ada should get a receipt — but her request has already answered. How does work that nobody is waiting for still happen, reliably, after the answer was sent? Receipts, emails, image processing, calls to slow partners: the customer's request just leaves a note saying "please do this", answers at once, and a separate program does the work, retrying it if it fails.
 
 This is part 1 of 3 on background jobs. Here we build the queue and the worker as a second program. Part 2 uses jobs safely — dedupe, the Postgres–Redis gap, polite shutdown. Part 3 puts them on a timetable with a scheduler Mama can trust.
 

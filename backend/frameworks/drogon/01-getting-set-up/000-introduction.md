@@ -9,9 +9,9 @@ id: 0c3ed20d-d639-4c65-811d-abac0e4993bb
 ## Before you start
 <!-- bite: 53eac615-06cb-4fb4-be0a-415529a04cff -->
 
-This subject assumes [[languages/05-cpp/index|the C++ course]].
+You need enough of [[languages/05-cpp/index|the C++ course]] to follow C++ code without the language becoming the puzzle. Nothing needs installing for this lesson.
 
-Nothing needs installing to read this lesson. Installing is the next lesson, 001, still to write.
+By the end of this lesson you can:
 
 1. Say in your own words what Drogon is and why it exists.
 2. Place it in C++ and name the work the framework does around the language.

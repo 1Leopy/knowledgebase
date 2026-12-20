@@ -11,14 +11,12 @@ id: 1b09fba0-10bf-43ff-a574-0dc5b3c73b8a
 
 Kore is a C subject: see [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
-
-One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
+By the end of this lesson you can:
 
 1. Say in your own words what Kore is and what "built around security" means here.
 2. Name the parts Kore has built in.
 3. Describe the planned route, and tell which of it is still to write.
-4. Name the next step, 001, and what it will cover when written.
+4. Name the next step, 001, which sets up the C toolchain, an editor and curl, the Mama Put project, and the PostgreSQL image, each with a check that it works.
 
 ## What Kore is
 <!-- bite: 11f0507c-12ae-4538-b792-9c934a5505a6 -->
@@ -28,6 +26,8 @@ None of that is bolted on afterwards. For a C backend, where a bare library ofte
 The security claim is specific, and worth saying plainly. Kore's worker processes run with the least power possible. So the promise is not merely that the framework tries to keep attackers out; it is that a successful break-in is contained, because the captured worker reaches little. Damage staying small is a design goal, stated up front in the framework's own description.
 
 When is Kore chosen? When the backend is in C and security is the headline concern — when you want a full framework rather than a bare server library, and you want that containment built in. Reader comfort with C comes first; the framework lessons build on it.
+
+One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
 
 ## Think of it like this
 <!-- bite: adbdf121-9440-4c64-a45d-0222d64a9727 -->

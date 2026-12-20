@@ -4,7 +4,7 @@ id: fd1d816b-55f2-4018-9fc6-0eb5a1904984
 
 # Wiring Dependencies
 
-Our files each have one job now, but the orders service still imports the real menu itself. So how do you give it a fake menu in a test, or a database connection later? You hand it what it needs, instead of letting it grab.
+**Wiring dependencies means handing each part of your app the things it needs (its dependencies) from the outside, instead of letting it grab them itself.**
 
 ## Before you start
 <!-- bite: 4ee00f85-5b4f-4b6b-8273-dddacf5e190f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What wiring dependencies is
 <!-- bite: 35bfcb87-c933-4389-ba15-3c3051d07bcd -->
 
-**Wiring dependencies means handing each part of your app the things it needs (its dependencies) from the outside, instead of letting it grab them itself.** FastAPI has a built-in mechanism for part of this — `Depends()`, which you met in Your First FastAPI Server — but `Depends()` solves per-request pieces. The long-lived pieces of this app (repositories, services) are built once at startup, and in this subject they are built by plain factory functions in one place, which is the only file that knows how the whole app fits together.
+Our files each have one job now, but the orders service still imports the real menu itself. So how do you give it a fake menu in a test, or a database connection later? You hand it what it needs, instead of letting it grab. FastAPI has a built-in mechanism for part of this — `Depends()`, which you met in Your First FastAPI Server — but `Depends()` solves per-request pieces. The long-lived pieces of this app (repositories, services) are built once at startup, and in this subject they are built by plain factory functions in one place, which is the only file that knows how the whole app fits together.
 
 In this lesson every repository, service and router becomes a factory function that receives its dependencies, `main.py` becomes the one place that builds them, `factory.py`'s `create_app` receives the finished services, and we write our first test with a fake.
 

@@ -13,6 +13,8 @@ Nothing beyond school maths is needed to start. A few lessons use simple sums an
 
 Before lesson 01, think of one familiar intelligent-seeming system: finding a route, playing a computer game, building a clash-free timetable. You do not need to analyse it here.
 
+By the end of this lesson you can:
+
 - say in your own words what this subject is about;
 - say how it differs from the learning side of AI;
 - name its sections in order;

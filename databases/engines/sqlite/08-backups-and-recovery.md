@@ -4,7 +4,7 @@ id: 810e98af-ccdc-41b0-8058-a0b7e0192be2
 
 # Backups and Recovery
 
-SQLite backups are consistent file snapshots made by an API or by `VACUUM INTO`, so what does a round trip prove, and what can no backup here recover?
+**A backup in SQLite is a consistent snapshot of the whole database file, produced either by the engine's backup API, which copies page by page from a live source, or by `VACUUM INTO`, which writes a fresh compact file beside the original.**
 
 ## Before you start
 <!-- bite: c3c6f1e3-c6e9-46fe-8bfc-be379b1645b9 -->
@@ -25,7 +25,7 @@ You need:
 ## What backups in SQLite are
 <!-- bite: 5eb5e79d-439f-46e6-9070-e00a1bb19e9f -->
 
-**A backup in SQLite is a consistent snapshot of the whole database file, produced either by the engine's backup API, which copies page by page from a live source, or by `VACUUM INTO`, which writes a fresh compact file beside the original.** Both include tables, indexes and the schema, because the unit copied is the file itself, not a logical dump of rows. Recovery is therefore unspectacular: put the backup file where the database belongs, open it, and verify. There is no archived log to replay and no point-in-time target to name inside the engine; the restore point is exactly the backup's moment, and gaps between backups are gaps in recoverable history. External wal-shipping tools narrow those gaps by other means (lesson 07's labelled model), but they are not the engine's recovery path.
+SQLite backups are consistent file snapshots made by an API or by `VACUUM INTO`, so what does a round trip prove, and what can no backup here recover? Both include tables, indexes and the schema, because the unit copied is the file itself, not a logical dump of rows. Recovery is therefore unspectacular: put the backup file where the database belongs, open it, and verify. There is no archived log to replay and no point-in-time target to name inside the engine; the restore point is exactly the backup's moment, and gaps between backups are gaps in recoverable history. External wal-shipping tools narrow those gaps by other means (lesson 07's labelled model), but they are not the engine's recovery path.
 
 ## Think of it like this
 <!-- bite: aa7ed84e-2e4d-40ab-a57a-633e66fc28ab -->

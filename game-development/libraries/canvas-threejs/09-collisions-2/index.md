@@ -4,7 +4,7 @@ id: c9093162-67bd-4740-a542-97da316e3d20
 
 # Collisions 2: Pushing Out of the Tiles
 
-We can tell when boxes overlap. Now roofs must hold Ada up and walls stop her: move, check, push back.
+**`moveX` and `moveY` are two functions that each move a body along one axis, then put it flush against any solid tile it entered and zero its velocity on that axis.**
 
 ## Before you start
 <!-- bite: ca74047c-10a5-4022-9060-9580f06de917 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What moveX and moveY are
 <!-- bite: a0e0b726-00fe-4dfb-a1cc-e4458c7aaa3e -->
 
-`moveX` and `moveY` are the core lesson's method as two functions. Each moves a `Body` (a `Box` with velocity and `onGround`) along one axis, finds the tile its leading edge entered, and if that tile is solid, puts the body flush against it and zeroes its velocity on that axis. `moveY` downwards also sets `onGround`. Goats will use the same two functions in lesson 13.
+We can tell when boxes overlap. Now roofs must hold Ada up and walls stop her: move, check, push back. They are the core lesson's method in code; a `Body` is a `Box` with velocity and `onGround`. `moveY` downwards also sets `onGround`. Goats will use the same two functions in lesson 13.
 
 ## Where we stopped
 <!-- bite: ba0f34ec-7ec9-4171-bd4f-6d52d93716a1 -->

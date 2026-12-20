@@ -4,7 +4,7 @@ id: 437cd6e3-d672-4d5d-930a-2dfb02b63cb1
 
 # Parametric and Non-Parametric Classifiers 2: A Gaussian Against a Parzen Window
 
-Fitting a bell curve and counting nearby points can give different answers on the same data.
+**A parametric classifier fits a Gaussian to each class, while a non-parametric one counts the training points near the new example.**
 
 ## Before you start
 <!-- bite: 52aab220-a3ed-4e7b-b8a7-4a6a80589555 -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 2. estimate a density with a Parzen window of any width, by hand;
 3. show with an example how a wrong shape assumption makes a parametric classifier fail.
 
-## What this lesson compares
+## What the two classifiers do
 <!-- bite: 56ffa4df-1e4f-4f50-ab6d-185d9c6dc6dd -->
 
-Parametric and Non-Parametric Classifiers 1 gave the definitions. Here they meet on one small dataset. A parametric classifier fits a Gaussian to each class; a non-parametric one counts the training points near the new example. On this data they give different answers.
+Fitting a bell curve and counting nearby points can give different answers on the same data. Parametric and Non-Parametric Classifiers 1 gave the definitions. Here they meet on one small dataset. On this data they give different answers.
 
 Next: the Gaussian, then the Parzen window, then why they disagree.
 

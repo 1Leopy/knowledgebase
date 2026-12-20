@@ -4,7 +4,7 @@ id: c480bcb8-cc11-46d4-b361-6f2250d0515a
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-In part 1 Postgres got its tables, but the app still can't reach them. Opening a connection to a database is slow, and every customer needs one. So how does a Go server keep a few connections ready, and how does it send queries that no customer's text can turn into an attack?
+**A connection pool is a small set of open connections to the database that requests borrow for one query and give back, so no request waits for a new connection to be opened.**
 
 ## Before you start
 <!-- bite: 89e1ee05-b18b-41cc-93ca-f56b520e13d4 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a connection pool is
 <!-- bite: 74dc0abe-8fab-4563-a6e7-91d96580d1d1 -->
 
-**A connection pool is a small set of open connections to the database that requests borrow for one query and give back, so no request waits for a new connection to be opened.**
+In part 1 Postgres got its tables, but the app still can't reach them. Opening a connection to a database is slow, and every customer needs one. So how does a Go server keep a few connections ready, and how does it send queries that no customer's text can turn into an attack?
 
 This is part 2 of 3 on data. We open the pool, put a context on every query, and write the real menu store in SQL. The last plate, with a transaction, is part 3.
 

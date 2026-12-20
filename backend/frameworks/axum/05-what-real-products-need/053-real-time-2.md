@@ -4,7 +4,7 @@ id: ee6e1419-4181-4e8b-b7a9-eaa856501459
 
 # Real-time Updates 2: Logins, Many Servers and Customers
 
-[[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' kitchen stream works on one server — but Paystack's webhook may land on another copy, and a browser's `EventSource` cannot send its token. How does the news cross servers, and how does a browser log in to a stream?
+**A stream ticket is a short-lived, one-use code that lets a browser open a stream without putting its access token in the URL.**
 
 ## Before you start
 <!-- bite: dde13dce-beac-4256-850c-5479cc61671f -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What a stream ticket is
 <!-- bite: bd88463b-6d03-4869-a9d7-b5c045132d29 -->
 
-**A stream ticket is a short-lived, one-use code that lets a browser open a stream without putting its access token in the URL.** A browser's `EventSource` and `WebSocket` cannot send headers, and a token in a URL ends up in proxy logs and browser history. So the page asks for a ticket with its normal token, opens the stream with the ticket, and the ticket is used up by the opening — 30 seconds, stored only as a hash.
+[[backend/frameworks/axum/05-what-real-products-need/052-real-time-1|Real-time Updates 1]]' kitchen stream works on one server — but Paystack's webhook may land on another copy, and a browser's `EventSource` cannot send its token. How does the news cross servers, and how does a browser log in to a stream? A browser's `EventSource` and `WebSocket` cannot send headers, and a token in a URL ends up in proxy logs and browser history. So the page asks for a ticket with its normal token, opens the stream with the ticket, and the ticket is used up by the opening — 30 seconds, stored only as a hash.
 
 This is part 2 of 2. Here: news across servers with `NOTIFY` in the transaction, tickets, a WebSocket for Ada's order, the browser's side, and testing.
 

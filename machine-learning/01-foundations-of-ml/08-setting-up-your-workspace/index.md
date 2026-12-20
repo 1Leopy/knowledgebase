@@ -4,7 +4,7 @@ id: 8309faa9-c4f8-4e09-b679-0ba82113e6b7
 
 # Setting Up Your Workspace
 
-You know the five types of learning now. But before a computer can learn anything, it needs a place to work. So what does that place look like?
+**A workspace is everything you need set up before the real work starts.**
 
 ## Before you start
 <!-- bite: 43353e4f-867c-4ad4-891b-9d017df5709e -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What a workspace is
 <!-- bite: eb68ffdf-beb3-4e9d-bb01-6cf0f805c2da -->
 
-A workspace is everything you need set up before the real work starts. For ML, that's four things:
+You know the five types of learning now. But before a computer can learn anything, it needs a place to work. So what does that place look like? For ML, that's four things:
 
 1. **Python**, the programming language every ML library is written for.
 2. **A project folder**, where all the Mama Put files will live.

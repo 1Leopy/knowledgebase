@@ -4,7 +4,7 @@ id: 79ae84f7-4a06-4108-9b7c-2d2b23e04f51
 
 # Observability 1: Logs You Can Search
 
-Mama Put is now three processes, two Redis servers and a stream. When Bayo phones to say he paid and got no receipt, where do you even look? First, logs a machine can search.
+**Observability is how well you can tell what your running system is doing, and why, from the outside, without changing its code or stopping it.**
 
 ## Before you start
 <!-- bite: 6ac7397c-648e-41bc-9070-da542ec37dc2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What observability is
 <!-- bite: 2d75c0cb-3fcb-4917-95b7-63faad947c84 -->
 
-**Observability is how well you can tell what your running system is doing, and why, from the outside, without changing its code or stopping it. You get it from three kinds of signal: logs (what happened, one event at a time), metrics (numbers over time), and traces (the path of one request through every service it touched).** Tests tell you the code was right before it shipped. Observability tells you what it's doing *now*, with real customers, at 12:40 on a Friday.
+Mama Put is now three processes, two Redis servers and a stream. When Bayo phones to say he paid and got no receipt, where do you even look? First, logs a machine can search. **You get it from three kinds of signal: logs (what happened, one event at a time), metrics (numbers over time), and traces (the path of one request through every service it touched).** Tests tell you the code was right before it shipped. Observability tells you what it's doing *now*, with real customers, at 12:40 on a Friday.
 
 This is part 1 of 3, on logs: structured lines from pino, one id that follows a request across services, and what to log. Part 2 adds metrics, and part 3 adds traces and alerts.
 

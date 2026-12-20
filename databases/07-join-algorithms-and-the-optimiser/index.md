@@ -4,7 +4,7 @@ id: 8e188194-516c-4f16-98b9-677bea5787f1
 
 # Join Algorithms and the Optimiser
 
-Lesson 06 stopped at the planner's desk — so which join methods can it choose from, and what does it count before choosing?
+**A join algorithm is the method a database uses to combine rows from two tables that belong together, such as matching each order to the customer who placed it.**
 
 ## Before you start
 <!-- bite: feecfe1d-9ea3-4885-8bff-933f241d5f6c -->
@@ -28,7 +28,7 @@ After this lesson you will be able to:
 ## What a join algorithm is
 <!-- bite: 87dbd5ac-1765-4fe7-b395-ce7d7e6c2880 -->
 
-A join is combining rows from two tables that belong together, such as matching each order to the customer who placed it. The optimiser is the part of the database that decides which method to use for the join, and in what order. A shopping app that shows your orders with your name and address on each one is running joins.
+Lesson 06 stopped at the planner's desk — so which join methods can it choose from, and what does it count before choosing? The optimiser is the part of the database that decides which method to use for the join, and in what order. A shopping app that shows your orders with your name and address on each one is running joins.
 
 The three standard algorithms, and the planner that picks between them from estimates, are this lesson's subject. The lab in section 9 runs every claim here against a real PostgreSQL; the worked examples below count steps by hand first, on fresh small numbers, so the lab's bigger numbers have something to land on.
 

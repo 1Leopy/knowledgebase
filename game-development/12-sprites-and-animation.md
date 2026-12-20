@@ -4,7 +4,7 @@ id: 53bcdc60-490c-40db-a536-c94360e095f5
 
 # Sprites and Animation
 
-The camera follows a blue box. How does one image become a character who runs, jumps and breathes?
+**A sprite sheet is many sprites, the small 2D pictures a game draws, packed into one image on a grid.**
 
 ## Before you start
 <!-- bite: a6fceb1f-8d3a-4e18-b524-4b76f05241fa -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a sprite sheet is
 <!-- bite: 540de7ee-0523-4c90-9aa8-4afdd9e9caa6 -->
 
-A **sprite** is a small 2D picture drawn in a game. A **sprite sheet** is many sprites packed into one image on a grid. Ada's sheet is 6 columns × 4 rows of 32 × 32 px frames: one row per animation.
+The camera follows a blue box. How does one image become a character who runs, jumps and breathes? Ada's sheet is 6 columns × 4 rows of 32 × 32 px frames: one row per animation.
 
 Loading one image instead of twenty is faster, and drawing from one image is cheaper for the graphics card. To draw a frame you copy one 32 × 32 square of the sheet, called the **source rectangle**, onto the screen.
 

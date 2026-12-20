@@ -11,6 +11,8 @@ id: 98115231-0c5a-4fc0-b9c7-dd305a9f78d2
 
 For the lessons that follow, you need school algebra, some basic probability, and enough experience to run a script. [[mathematics/index|Mathematics]] covers the algebra and probability, and [[languages/06-python/index|Python]] covers the programming.
 
+By the end of this lesson you can:
+
 1. say, in your own words, what kind of problem operations research deals with;
 3. name which later lessons are still stubs, so you do not plan around material that is not written yet.
 

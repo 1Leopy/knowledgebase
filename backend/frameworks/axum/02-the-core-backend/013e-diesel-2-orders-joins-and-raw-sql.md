@@ -4,7 +4,7 @@ id: 86699de5-3031-4a3c-b05f-927e6828d654
 
 # Optional 013e: Diesel 2 — Orders, Joins and Raw SQL
 
-The menu runs on Diesel; orders still run on lesson 013's transaction. Can Diesel carry the last plate? This lesson builds it twice.
+**The Diesel orders store is the orders store rebuilt on Diesel, in place of lesson 013's hand-written sqlx transaction.**
 
 ## Before you start
 <!-- bite: 5974d41e-83e7-4fef-9c13-705ca654f751 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the Diesel orders store is
 <!-- bite: 942d25ef-f269-4133-ab1d-0e88b09ce697 -->
 
-The menu store is already Diesel's (013d); orders still run on [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]'s sqlx transaction. This lesson swaps that second store in, honestly: first the idiomatic Diesel way (guarded `update(...).set(...)` inside a diesel-async transaction), then the version that keeps lesson 013's price guarantee word for word (`sql_query` with binds). Along the way: the orders table joins `schema.rs`, the kitchen's join is counted, and migration ownership gets its final word.
+The menu runs on Diesel; orders still run on lesson 013's transaction. Can Diesel carry the last plate? This lesson builds it twice. The menu store is already Diesel's (013d), and the sqlx version came from [[backend/frameworks/axum/02-the-core-backend/013-data-with-postgres-3|Data with PostgreSQL 3]]. It is built honestly: first the idiomatic Diesel way (guarded `update(...).set(...)` inside a diesel-async transaction), then the version that keeps lesson 013's price guarantee word for word (`sql_query` with binds). Along the way: the orders table joins `schema.rs`, the kitchen's join is counted, and migration ownership gets its final word.
 
 ## Where we stopped
 <!-- bite: 8843a410-2842-4605-a238-c18d3dc8748e -->

@@ -4,7 +4,7 @@ id: d773bef2-9bd4-4848-a4f2-2ed8dcdfbcb6
 
 # Space and Transforms
 
-A 2D game needs two numbers to place a thing. A 3D game needs three, plus which way it faces. How do we say where a stall's sign is, when the stall can be anywhere and turned any way?
+**A transform is the three things that place an object in a 3D world: its position (where it is), its rotation (which way it faces) and its scale (how big it is).**
 
 ## Before you start
 <!-- bite: c49c96a5-c5a0-4d0f-9708-270f4f1694e3 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a transform is
 <!-- bite: a146c0b8-a935-47ca-ac5d-eaae2fd19bda -->
 
-A **transform** is the three things that place an object in a 3D world: its **position** (where it is), its **rotation** (which way it faces) and its **scale** (how big it is). Every object in a 3D game carries one.
+A 2D game needs two numbers to place a thing. A 3D game needs three, plus which way it faces. How do we say where a stall's sign is, when the stall can be anywhere and turned any way? Every object in a 3D game carries one.
 
 Our second game, **Market Maze**, happens in a market seen from behind Ada's shoulder. The market is a grid of stalls 2 m square. Each stall has a sign above its front. If we move or turn the stall, the sign must come with it. Transforms are how that happens without us moving the sign by hand.
 

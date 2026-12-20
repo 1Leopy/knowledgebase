@@ -4,7 +4,7 @@ id: dd5166cd-e07b-4a35-84f2-3495069f2e00
 
 # B-Trees and Indexes
 
-You have a million orders and need order 424242 — how does a database find it without reading all of them?
+**An index is an extra structure a database keeps so it can find rows quickly without reading the whole table, and a B-tree is the shape most indexes use.**
 
 ## Before you start
 <!-- bite: d1ca5dc4-a5a3-429e-95f8-86a1de0c6091 -->
@@ -28,7 +28,7 @@ After this lesson you will be able to:
 ## What a B-tree index is
 <!-- bite: 328e6674-275d-499f-92bf-bf1e2fcb7e7c -->
 
-An index is an extra structure a database keeps so it can find rows quickly without reading the whole table, and a B-tree is the shape most indexes use. It works like the index at the back of a textbook, which tells you the page number so you do not read every page. Every time an app finds your account from your email in a split second, an index is doing the work.
+You have a million orders and need order 424242 — how does a database find it without reading all of them? An index works like the index at the back of a textbook, which tells you the page number so you do not read every page. Every time an app finds your account from your email in a split second, an index is doing the work.
 
 ## Think of it like this
 <!-- bite: cf3263c7-e5fd-4a5f-a7ec-0d71bfbb3612 -->
@@ -207,6 +207,26 @@ The middle leaf is highlighted: it is the leaf that split last, when 25 arrived,
 | **InnoDB (clustered)** | **the primary key** | index → **primary-key tree traversal** |
 
 > **So in InnoDB every secondary index lookup is two B-tree traversals**, and **a wide primary key inflates every secondary index**, because the primary key is copied into each one. **A 40-byte natural primary key across six secondary indexes wastes a great deal of space and reading.** That's another argument for narrow surrogate keys.
+
+## Seeing which scan a query used: `EXPLAIN`
+<!-- bite: ef6bcfb5-0f34-4e21-952f-50b8a9198983 -->
+
+**`EXPLAIN` is a command you put in front of a query to make the database print its plan: the steps it chose to answer that query.** `EXPLAIN ANALYZE` also runs the query and adds the real row counts and times, and `BUFFERS` adds how many pages each step read. A plan looks like this:
+
+```text
+Index Scan using orders_customer_id_idx on orders  (actual rows=40 loops=1)
+  Index Cond: (customer_id = 42)
+  Buffers: shared hit=43
+```
+
+In this lesson you only need the first word of each step, which names the scan:
+
+- **`Seq Scan`**: reads every page of the table, no index.
+- **`Index Scan`**: walks the index, then fetches each matching row from the table.
+- **`Index Only Scan`**: answers from the index alone, never touching the table.
+- **`Bitmap Heap Scan`**: collects the matching row positions from the index first, then reads those table pages in page order.
+
+Reading a whole plan, joins and cost estimates included, comes in [[databases/07-join-algorithms-and-the-optimiser/index|Join Algorithms and the Optimiser]].
 
 ## 5. Index-only scans
 <!-- bite: c55fa354-b0cc-4c02-ae9e-012ef8b61c4f -->

@@ -4,7 +4,7 @@ id: f2442248-302a-4e57-8478-e725a4914262
 
 # Authentication 1: Passwords, Sessions and Tokens
 
-Our API's only lock is one shared key, `jollof123`, that every cook knows and that never expires. So how does a backend find out *who* is calling, and keep passwords safe even if the database is stolen?
+**Authentication is how your backend finds out *who* is making a request: the customer proves who they are once, by logging in, and from then on every request carries proof that it comes from them.**
 
 ## Before you start
 <!-- bite: b7a06bb5-1db5-4171-84f3-0a79eb91e4ce -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What authentication is
 <!-- bite: 6d98b9f4-a0a4-45fc-8309-2ba8b013a96d -->
 
-**Authentication is how your backend finds out *who* is making a request: the customer proves who they are once, by logging in, and from then on every request carries proof that it comes from them.** Every app you've ever logged into does this. You type your email and password once, and after that the app just *knows* it's you, on every screen, for days, until you log out or it asks you to log in again.
+Our API's only lock is one shared key, `jollof123`, that every cook knows and that never expires. So how does a backend find out *who* is calling, and keep passwords safe even if the database is stolen? Every app you've ever logged into does this. You type your email and password once, and after that the app just *knows* it's you, on every screen, for days, until you log out or it asks you to log in again.
 
 This is part 1 of 3. Here we store passwords properly, choose between sessions and tokens, and create the tables. Part 2 signs and refreshes tokens; part 3 puts the logged-in user on every request — in FastAPI, as a dependency.
 

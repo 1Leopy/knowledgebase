@@ -13,6 +13,8 @@ The ideas behind every desktop framework are taught once in the core material: s
 
 This is intermediate work combining a web interface with Node, the JavaScript runtime running the logic side.
 
+By the end of this lesson you can:
+
 - say what Electron is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;

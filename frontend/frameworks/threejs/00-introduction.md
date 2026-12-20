@@ -11,6 +11,8 @@ id: ecf3ea26-9676-4be9-b51a-ca923727a358
 
 The next lesson, 01 — Installing and Setting Up Three.js, is planned around installing `three` in a Vite project, importing the add-ons, a dev server, and an empty scene that proves the renderer works.
 
+By the end of this lesson you can:
+
 - say what Three.js is for, in your own words;
 - name the route through this subject, from setting up to performance;
 - say what you will build: a drawn three-dimensional scene in the browser;
@@ -19,7 +21,7 @@ The next lesson, 01 — Installing and Setting Up Three.js, is planned around in
 ## What Three.js is
 <!-- bite: a392ef93-084a-46e8-8738-7f740a07e682 -->
 
-Three.js is a JavaScript library wrapping WebGL: scenes, cameras, lights, geometry and materials rendered onto a canvas. You build a scene out of objects, lights and a camera, and Three.js draws it on the page.
+Underneath, Three.js wraps WebGL, the browser's low-level graphics interface: scenes, cameras, lights, geometry and materials are rendered onto a canvas.
 
 It exists because drawing three-dimensional graphics with the browser's lower-level drawing tools directly would mean rebuilding the ideas of scenes, cameras, lighting and materials for every project. Three.js supplies those ideas as objects you assemble, and leaves the actual drawing to the browser's graphics hardware path.
 

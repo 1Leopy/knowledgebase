@@ -4,7 +4,7 @@ id: 019b764d-157a-419b-a27e-c6a2da7c89ea
 
 # Operating It
 
-PostgreSQL tells you what it is doing if you ask the right views, so how do you find the slow query, the blocked writer and the connection that will run out first?
+**Operating PostgreSQL is reading its built-in statistics views as instruments: who is connected and waiting on what, which tables carry dead tuples, which query shapes have spent the most total time, and which settings the planner is actually using.**
 
 ## Before you start
 <!-- bite: ddaef671-b71b-4318-b6db-53bf4ddb608a -->
@@ -23,7 +23,7 @@ You need:
 ## What operating PostgreSQL is
 <!-- bite: d5300a25-7238-4074-8256-ac0aab854df9 -->
 
-**Operating PostgreSQL is reading its built-in statistics views as instruments: who is connected and waiting on what, which tables carry dead tuples, which query shapes have spent the most total time, and which settings the planner is actually using.** The server keeps these counters itself; your job is to ask in the right units, rank by total time rather than by the scariest single call, and act on the holder of a lock rather than on the waiter shouting loudest.
+PostgreSQL tells you what it is doing if you ask the right views, so how do you find the slow query, the blocked writer and the connection that will run out first? The server keeps these counters itself; your job is to ask in the right units, rank by total time rather than by the scariest single call, and act on the holder of a lock rather than on the waiter shouting loudest.
 
 ## Think of it like this
 <!-- bite: e7be4b83-6ac3-4cf1-86c9-3c9d8f08e8b1 -->

@@ -4,7 +4,7 @@ id: 6aa271be-5a4a-46f1-958e-a94b2ca0023d
 
 # Errors and Structured Responses 1: One Shape, in Business Words
 
-Mama Put answers in five different shapes, and a customer who quotes an error at 12:40 leaves nothing to search in the logs. So how does every refusal — a missing dish, a bad body, a bad path — become one error type with one written shape, and the real cause kept only in the log?
+**A structured response means every answer your API gives has the same, predictable shape: successes look one way, errors look another, and every error says what went wrong in words a program can check and a person can read.**
 
 ## Before you start
 <!-- bite: 494a1e51-cb3f-4ee1-87d5-c6f4c1114755 -->
@@ -26,7 +26,7 @@ Request IDs, tracing and the envelope are in part 2.
 ## What a structured response is
 <!-- bite: 829385f2-0b40-43f4-b304-31f678b34f92 -->
 
-**A structured response means every answer your API gives has the same, predictable shape: successes look one way, errors look another, and every error says what went wrong in words a program can check and a person can read.** In Rust, errors are ordinary values that functions return, and Axum lets any value become a response. So the design is: every handler and extractor returns one error type, and a single piece of code decides how every error looks on the wire. This is part 1 of 2; the request ID, the tracing span, the fallbacks and the success envelope are in part 2.
+Mama Put answers in five different shapes, and a customer who quotes an error at 12:40 leaves nothing to search in the logs. So how does every refusal — a missing dish, a bad body, a bad path — become one error type with one written shape, and the real cause kept only in the log? In Rust, errors are ordinary values that functions return, and Axum lets any value become a response. So the design is: every handler and extractor returns one error type, and a single piece of code decides how every error looks on the wire. This is part 1 of 2; the request ID, the tracing span, the fallbacks and the success envelope are in part 2.
 
 ## What to install
 <!-- bite: dcd82048-b4d5-461b-8f95-c273f352e77c -->

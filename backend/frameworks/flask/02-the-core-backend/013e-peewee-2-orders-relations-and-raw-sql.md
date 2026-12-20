@@ -4,7 +4,7 @@ id: 1fa5755b-f80d-42e8-9908-241e394b4c2c
 
 # Optional 013e: Peewee 2: Orders, Relations and Raw SQL
 
-The menu moved behind its protocol without a session in sight. Now orders: a foreign key to traverse, a last plate to protect inside `atomic()`, and queries to count with `prefetch`. Same guarantees as 013c, third machinery.
+**Orders on Peewee are the second storekeeper behind `OrdersRepository`, built ActiveRecord style on Peewee models.**
 
 ## Before you start
 <!-- bite: e1be6a38-5afe-4ff7-a9a2-f66b314f8fe1 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What orders on Peewee are
 <!-- bite: c8155e38-9574-4972-85b2-2a75ebbd00e8 -->
 
-Orders on Peewee are the second storekeeper behind `OrdersRepository`, ActiveRecord style: an `Order` model with a `ForeignKeyField` to `Dish`, classmethod queries, and — for the one method that must be a single statement — a drop to `db.execute_sql` inside `db.atomic()`. No session transaction to open, no unit of work to flush: the block *is* the transaction.
+The menu moved behind its protocol without a session in sight. Now orders: a foreign key to traverse, a last plate to protect inside `atomic()`, and queries to count with `prefetch`. Same guarantees as 013c, third machinery. It has an `Order` model with a `ForeignKeyField` to `Dish`, classmethod queries, and — for the one method that must be a single statement — a drop to `db.execute_sql` inside `db.atomic()`. No session transaction to open, no unit of work to flush: the block *is* the transaction.
 
 This is part 2 of 2 on the Peewee detour, and the last of the ORM arc. Everything below the protocols has now been built three ways; the protocols never changed.
 

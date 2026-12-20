@@ -4,7 +4,7 @@ id: b45188af-4f1f-4b8a-9785-b2cc804658de
 
 # LSM Trees
 
-Lesson 04 found rows with a B-tree — so what does it cost when the workload is nearly all writes?
+**An LSM tree is a way of storing data that is built for writing a lot of data very fast.**
 
 ## Before you start
 <!-- bite: fe6e2f67-702f-4664-80b4-a20545a4d26a -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an LSM tree is
 <!-- bite: 0041122b-9b5a-41bf-b139-4c87fb8e2e83 -->
 
-An LSM tree is a way of storing data that is built for writing a lot of data very fast. New writes are collected in memory and saved to disk in sorted batches, instead of changing the file in place each time. Systems that take in huge numbers of writes, like message logs and chat apps, often use it.
+Lesson 04 found rows with a B-tree — so what does it cost when the workload is nearly all writes? New writes are collected in memory and saved to disk in sorted batches, instead of changing the file in place each time. Systems that take in huge numbers of writes, like message logs and chat apps, often use an LSM tree.
 
 ![An LSM tree in three layers: writes land in the in-memory memtable, fill it, and flush as sorted immutable SSTables, which background compaction later merges while dropping overwritten and deleted keys.](images/db-05-layers.svg)
 

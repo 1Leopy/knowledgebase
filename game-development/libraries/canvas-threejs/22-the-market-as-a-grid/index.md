@@ -4,7 +4,7 @@ id: 0b628b42-c588-4da4-8d3e-14a989fad60c
 
 # The Market as a Grid
 
-The market has 63 stalls, five items, Ada, a goat and an exit. Do we place each one by hand?
+**`market.ts` turns the text in `market.txt` into lists: the stall cells, the five items, where Ada and the goats start, and the exit.**
 
 ## Before you start
 <!-- bite: e0cbbed4-8847-429f-a83a-0b086f8f18d2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What market.ts is
 <!-- bite: 9e71d264-2748-4daf-b5a4-94cebdda42f7 -->
 
-`market.ts` turns the text in `market.txt` into lists: the stall cells, the five items, where Ada and the goats start, and the exit. Each cell is 2 m square. Two functions go between cells and metres: `cellToWorld` gives a cell's centre on the floor, and `worldToCell` gives the cell a point is in. `blocked` says whether a cell is a stall, and counts everything outside the map as blocked, so nothing walks off the edge.
+The market has 63 stalls, five items, Ada, a goat and an exit. Do we place each one by hand? Each cell is 2 m square. Two functions go between cells and metres: `cellToWorld` gives a cell's centre on the floor, and `worldToCell` gives the cell a point is in. `blocked` says whether a cell is a stall, and counts everything outside the map as blocked, so nothing walks off the edge.
 
 In 2D a cell was (col, row) on the screen. In 3D, col runs along x and row along z, and y is height, which the floor map doesn't need.
 

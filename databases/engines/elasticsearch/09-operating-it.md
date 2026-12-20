@@ -4,7 +4,7 @@ id: 63c8720a-fda5-4612-a590-988c0500de5f
 
 # Operating It
 
-The cluster is green at lunch and yellow at midnight, searches slow down, and a replica will not place, so which signals do you read first — and which dial do you refuse to touch?
+**Operating Elasticsearch is reading a small panel of named signals — health colour, shard assignment reasons, slow-log entries, indexing-pressure counters — and acting on the signal's own words instead of turning dials on suspicion.**
 
 ## Before you start
 <!-- bite: fd1fda06-48a3-45b5-b5e3-fcb1155d2d26 -->
@@ -26,7 +26,7 @@ You need:
 ## What operating Elasticsearch is
 <!-- bite: 2082b652-04f7-40f9-946e-b933a5ce143a -->
 
-**Operating Elasticsearch is reading a small panel of named signals — health colour, shard assignment reasons, slow-log entries, indexing-pressure counters — and acting on the signal's own words instead of turning dials on suspicion.** The panel's colours are counts: green when every primary and replica shard copy is assigned, yellow when a replica waits unassigned (the normal one-node laptop state when replicas are requested), red when a primary is unassigned or lost and its documents are unavailable. Allocation explain turns a waiting copy's refusal into a sentence naming the deciding signal — same-node awareness, disk watermark, no eligible node. The slow log records searches and index operations over a stated threshold instead of recording everything. Indexing pressure answers overload with backoff rejections the client retries idempotently (lessons 05 and 10), protecting translogs and merges from the burst. ILM (index lifecycle management) phases rollover, storage tier and deletion for indexes shaped like logs.
+The cluster is green at lunch and yellow at midnight, searches slow down, and a replica will not place, so which signals do you read first — and which dial do you refuse to touch? The panel's colours are counts: green when every primary and replica shard copy is assigned, yellow when a replica waits unassigned (the normal one-node laptop state when replicas are requested), red when a primary is unassigned or lost and its documents are unavailable. Allocation explain turns a waiting copy's refusal into a sentence naming the deciding signal — same-node awareness, disk watermark, no eligible node. The slow log records searches and index operations over a stated threshold instead of recording everything. Indexing pressure answers overload with backoff rejections the client retries idempotently (lessons 05 and 10), protecting translogs and merges from the burst. ILM (index lifecycle management) phases rollover, storage tier and deletion for indexes shaped like logs.
 
 Mama Put's dishes index touches each signal at teaching scale: green on the laptop at zero replicas, yellow as a deliberate lesson when replicas are requested, red only in drills where a primary is taken away, slow logs counting modelled searches over a stated line. The discipline is the same at any scale; the numbers here stay countable.
 

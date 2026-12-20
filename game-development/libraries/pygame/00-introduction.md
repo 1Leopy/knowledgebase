@@ -11,6 +11,12 @@ id: 2f9e963d-8214-4a71-b58d-58ac17b42129
 
 Lesson 01 assumes Python basics such as variables, functions, conditionals and loops (see [[languages/06-python/index|Python]]), and that you can open a terminal and run a command (see [[devops/01-linux/index|Linux and the shell]]). Lesson 01 then sets up Python, Pygame and an editor on your system.
 
+By the end of this lesson you can:
+
+1. Say what Pygame provides and what you still write yourself.
+2. Name the two games in order.
+3. Say why the second game is a raycaster.
+
 ## What Pygame is
 <!-- bite: 90c329ab-6e47-4a92-9a43-56cc3025e288 -->
 

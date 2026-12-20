@@ -4,7 +4,7 @@ id: 8cb2d74f-51b9-4f8d-8fa5-a9b4b5e1553d
 
 # Parametric and Non-Parametric Classifiers 3: Training, Testing and Kappa
 
-Comparing classifiers fairly means testing them on data they haven't seen and scoring them with the same measures.
+**Comparing classifiers fairly means testing them on data they haven't seen and scoring them with the same measures.**
 
 ## Before you start
 <!-- bite: 577507c5-e3a9-483d-910e-b36d0825b9e5 -->
@@ -16,7 +16,7 @@ After this lesson you will be able to:
 1. draw the process of supervised classification, including its four test options;
 2. compute Cohen's kappa from a confusion matrix, and say why it is more honest than accuracy.
 
-## What this lesson covers
+## What a fair comparison is
 <!-- bite: 7267e530-823c-4a0c-8da5-325a489c5901 -->
 
 [[machine-learning/06-classical-ml/36-parametric-and-non-parametric-classifiers-2|Parametric and Non-Parametric Classifiers 2]] compared a parametric and a non-parametric classifier on one point. Real comparisons use whole datasets, and the course paper (Kumar and Sahoo, 2012) does exactly that: it trains two parametric and two non-parametric classifiers on a real dataset, using the WEKA data-mining tool, and compares them.

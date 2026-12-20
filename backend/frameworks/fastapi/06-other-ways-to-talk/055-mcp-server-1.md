@@ -4,7 +4,7 @@ id: 812d1fa6-b93b-41db-9481-a94d5389de36
 
 # Building an MCP Server 1: Tools an AI Can Use
 
-Bayo asks his AI assistant what's cheap at Mama Put today, and it has no idea: it can't see our menu, and it doesn't know our URLs. So how does an assistant discover what an API can do, and call it?
+**MCP, the Model Context Protocol, is an open standard for letting AI assistants use outside systems.**
 
 ## Before you start
 <!-- bite: afa8c00d-297a-4030-84cd-e547020aa6ac -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What MCP is
 <!-- bite: 355f6039-9dac-489b-816c-334fc01cb0e5 -->
 
-**MCP, the Model Context Protocol, is an open standard for letting AI assistants use outside systems. A program that speaks it, an *MCP server*, tells the assistant "here are the things I can do (tools), here is the information I can show (resources), and here are some ready-made requests (prompts)", and then answers when the assistant calls them.** One MCP server works with any assistant that speaks MCP. Build it once, and Mama Put can be used from Claude, from code editors, from any agent that supports the standard.
+Bayo asks his AI assistant what's cheap at Mama Put today, and it has no idea: it can't see our menu, and it doesn't know our URLs. So how does an assistant discover what an API can do, and call it? **A program that speaks it, an *MCP server*, tells the assistant "here are the things I can do (tools), here is the information I can show (resources), and here are some ready-made requests (prompts)", and then answers when the assistant calls them.** One MCP server works with any assistant that speaks MCP. Build it once, and Mama Put can be used from Claude, from code editors, from any agent that supports the standard.
 
 This is part 1 of 2. Here we design and build the tools, and their errors. Part 2 adds a resource and a prompt, serves it all over Streamable HTTP, and tests it.
 

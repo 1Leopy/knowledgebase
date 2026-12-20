@@ -4,7 +4,7 @@ id: ad0499f7-f0c5-4fcc-aab9-abf03e0fa7f3
 
 # Building an MCP Server 2: Resources, Prompts and Streamable HTTP
 
-Part 1's tools exist but serve nobody. So how does the server actually run — statelessly, over HTTP, in a process Flask never hosts — and how do you try it with curl, the Inspector, and a real assistant?
+**Streamable HTTP is MCP over ordinary HTTP POSTs: each JSON-RPC message is a POST to one URL, answered either as plain JSON or as an SSE stream when the server has several things to send.**
 
 ## Before you start
 <!-- bite: 33c8084e-60d7-41c6-a582-64442ff979d8 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Streamable HTTP is
 <!-- bite: f106e890-10ed-46f1-8db2-7864ab7e264a -->
 
-**Streamable HTTP is MCP over ordinary HTTP POSTs: each JSON-RPC message is a POST to one URL, answered either as plain JSON or as an SSE stream when the server has several things to send.** No upgrade, no long-lived socket — which is also why it fits a stateless deployment: every POST stands alone.
+Part 1's tools exist but serve nobody. So how does the server actually run — statelessly, over HTTP, in a process Flask never hosts — and how do you try it with curl, the Inspector, and a real assistant? No upgrade, no long-lived socket — which is also why it fits a stateless deployment: every POST stands alone.
 
 This is part 2 of 2. Resource, prompt, the stateless endpoint in its own process, and trying it three ways.
 

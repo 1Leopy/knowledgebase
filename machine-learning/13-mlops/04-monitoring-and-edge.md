@@ -4,12 +4,12 @@ id: f193314d-6aba-408e-9d70-86ed03436fb0
 
 # Monitoring & Edge
 
-Monitoring watches a model after launch; edge AI runs a model on the device itself.
+**Monitoring a model means watching it after launch to catch it getting worse, and edge AI means running a model on the device itself instead of on a faraway server.**
 
 ## What monitoring and edge AI are
 <!-- bite: 10c85376-f056-453d-9a9a-10f7edb5e49e -->
 
-Monitoring a model means watching it after launch to catch it getting worse, even when nothing has crashed. Edge AI means running a model on the device itself, like a phone or a camera, instead of on a faraway server. Face unlock on your phone works without the internet because the model runs right there on the phone.
+Face unlock on your phone works without the internet because the model runs right there on the phone.
 
 Next: monitoring, then edge AI.
 

@@ -4,7 +4,7 @@ id: f34e3d25-06e7-494b-a0d0-efab9e4b3900
 
 # Versioning 2: Running Two Versions and Retiring One
 
-In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one Flask app, and how do you switch v1 off without stranding anyone?
+**Running two versions means mounting one blueprint per version (`/v1`, `/v2`) built from the same services, each with its own presenter and input model, so old and new clients are both served correctly at the same time.**
 
 ## Before you start
 <!-- bite: 89bb4d88-0444-4c0e-9708-c3ff39da31a2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running two versions means
 <!-- bite: 9d6378f5-b426-411c-81f9-4d3f13cb9481 -->
 
-Running two versions means mounting one blueprint per version (`/v1`, `/v2`) built from the same services, each with its own presenter and input model, so old and new clients are both served correctly at the same time.
+In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one Flask app, and how do you switch v1 off without stranding anyone?
 
 This is part 2 of 2. We build the blueprints, try the header way, then retire v1 with a date everyone can see.
 

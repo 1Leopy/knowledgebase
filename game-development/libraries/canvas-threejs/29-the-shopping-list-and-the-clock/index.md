@@ -4,7 +4,7 @@ id: cb2d5d97-79bf-4e98-a001-7359d773f28d
 
 # The Shopping List and the Clock
 
-Ada can walk, the goat can chase, but nothing is at stake. What turns this into a game you can win or lose?
+**`round.ts` holds the rules, apart from any drawing.**
 
 ## Before you start
 <!-- bite: 3cfa01c5-7fd9-43e0-abc1-90c4c8640376 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What round.ts is
 <!-- bite: 29fe26f8-7b45-4c98-93df-36ebc5c9618e -->
 
-`round.ts` holds the rules, apart from any drawing. A **round** starts with 120 seconds and five things to buy. The clock runs down while Ada shops. Each item counts once, and only if it's on the list. A goat bump costs 10 seconds, and if the clock reaches 0 the round is lost. The exit wins only when all five are in the bag, and after that the clock stops.
+Ada can walk, the goat can chase, but nothing is at stake. What turns this into a game you can win or lose? A **round** starts with 120 seconds and five things to buy. The clock runs down while Ada shops. Each item counts once, and only if it's on the list. A goat bump costs 10 seconds, and if the clock reaches 0 the round is lost. The exit wins only when all five are in the bag, and after that the clock stops.
 
 The same file has the goat's **behaviour tree**, `goatChoice`: if it bumped Ada less than 3 seconds ago, run home; else if she's within 10 m, chase; else wander. The first branch that applies wins.
 

@@ -4,7 +4,7 @@ id: 087d6e10-e770-41ec-ab23-69c09fb39790
 
 # MCP in Production 2: No Spending on a Guess
 
-Bayo's assistant is logged in as Bayo, with `orders:write`. It calls one tool — `order_food`, dish 1, quantity 2 — and money is committed in a single call. One misunderstanding by the model, one sentence in a dish description, one loop, and Bayo has paid for fifty plates he never asked for. How do we let an assistant place an order without ever letting it spend on a guess?
+**A quote is a saved, short-lived record of one checked order — dish, quantity, total — that `place_order` may act on exactly once, by ID alone.**
 
 ## Before you start
 <!-- bite: 2c6ccc6e-d7f4-4a6f-8fa7-b2b3e4bf678c -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a quote is
 <!-- bite: 08eedcf0-cda6-4779-82a2-785f750fd69a -->
 
-**A quote is a saved, short-lived record of one checked order — dish, quantity, total — that `place_order` may act on exactly once, by ID alone.** `prepare_order` checks everything and saves it for 5 minutes under a key that includes the person; `place_order` takes only the quote's ID, so the model cannot slip a different dish, quantity or price in at the last step. A quote is not an order and moves no money: it is the server saying "here is exactly what this would cost" in a form that can be shown, confirmed, used once, and forgotten.
+Bayo's assistant is logged in as Bayo, with `orders:write`. It calls one tool — `order_food`, dish 1, quantity 2 — and money is committed in a single call. One misunderstanding by the model, one sentence in a dish description, one loop, and Bayo has paid for fifty plates he never asked for. How do we let an assistant place an order without ever letting it spend on a guess? `prepare_order` checks everything and saves it for 5 minutes under a key that includes the person; `place_order` takes only the quote's ID, so the model cannot slip a different dish, quantity or price in at the last step. A quote is not an order and moves no money: it is the server saying "here is exactly what this would cost" in a form that can be shown, confirmed, used once, and forgotten.
 
 This is part 2 of 3. Part 1 logged the assistant in as the person. Here the assistant learns to order without spending on a guess. Part 3 deals with the text it reads, its limits, and the trail it leaves.
 

@@ -4,7 +4,7 @@ id: 3607260a-aa9f-4e12-b84f-1cf1fe9a29fa
 
 # Running and Gravity
 
-The box starts and stops dead and can't leave the ground. How do velocity and gravity become code?
+**`player.ts` holds Ada's numbers and one function, `updatePlayer`, that moves her one step.**
 
 ## Before you start
 <!-- bite: 47b14c4f-b502-4cd0-a61b-be32f22c1874 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What player.ts is
 <!-- bite: e1bd74d3-3abf-412f-aaac-d9feb42eeabc -->
 
-`player.ts` holds Ada's numbers and one function, `updatePlayer`, that moves her one step. It reads actions from `Input`, never keys. For now the floor is a single line at y = 288 (the top of the brown strip); in lesson 09 the tile map replaces it.
+The box starts and stops dead and can't leave the ground. How do velocity and gravity become code? `updatePlayer` reads actions from `Input`, never keys. For now the floor is a single line at y = 288 (the top of the brown strip); in lesson 09 the tile map replaces it.
 
 ## Where we stopped
 <!-- bite: 8fc8d932-23e3-40d6-9098-0e31933fe75a -->

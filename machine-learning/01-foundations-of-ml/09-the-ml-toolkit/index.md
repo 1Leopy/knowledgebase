@@ -4,7 +4,7 @@ id: 6d77e3c4-ad04-4fb5-918d-b783a6fd81b9
 
 # The ML Toolkit
 
-In ML you'll hear the same few names everywhere: NumPy, pandas, scikit-learn, PyTorch. Together they're called the ML toolkit. But what is each one for?
+**The ML toolkit is the set of software tools machine learning engineers use every day: Python, a few core libraries such as NumPy, pandas, scikit-learn and PyTorch, and a tidy working setup.**
 
 ## Before you start
 <!-- bite: 052ffd83-48d7-46b1-861a-f6c1e78863df -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the ML toolkit is
 <!-- bite: 2a5201d6-3e81-40eb-b973-18c959ba0b16 -->
 
-The ML toolkit is the set of software tools machine learning engineers use every day: Python, a few core libraries such as NumPy, pandas, scikit-learn and PyTorch, and a tidy working setup. You do not need to know them all deeply at the start. Knowing what each one is for saves a lot of confusion later.
+In ML you'll hear the same few names everywhere: NumPy, pandas, scikit-learn, PyTorch. Together they're called the ML toolkit. But what is each one for? You do not need to know them all deeply at the start. Knowing what each one is for saves a lot of confusion later.
 
 But notice that every one of them is a Python library. Why Python? That comes right after the everyday picture.
 

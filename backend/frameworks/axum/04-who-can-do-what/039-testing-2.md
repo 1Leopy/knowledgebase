@@ -4,7 +4,7 @@ id: 0341c198-2870-4c25-ba49-aed1dc27889c
 
 # Testing 2: Permissions, Contracts and a Real Database
 
-[[backend/frameworks/axum/04-who-can-do-what/038-testing-1|Testing 1]] built the harness. But a harness proves nothing alone. How do the promises from auth, authorization, security, idempotency and versioning each get tested through the real routes — and how do you know a test can fail at all?
+**Proving a promise through the routes means sending the request exactly as a phone would — through every layer, extractor and header — and checking exactly what the phone would see.**
 
 ## Before you start
 <!-- bite: 4fd48fc3-2d1a-463f-9e3b-51108d8b3c27 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What proving a promise through the routes is
 <!-- bite: 7d8c5ad8-3eb6-4162-bed9-13bf11bad38e -->
 
-**Proving a promise through the routes means sending the request exactly as a phone would — through every layer, extractor and header — and checking exactly what the phone would see.** The service tests already proved the rules inside. This lesson proves the *enforcement*: that the route remembered its permission, that the refusal has the promised shape, that ten racers make one order, and that a date in June 2027 turns v1 off — all with the clock as an input, never the wall clock.
+[[backend/frameworks/axum/04-who-can-do-what/038-testing-1|Testing 1]] built the harness. But a harness proves nothing alone. How do the promises from auth, authorization, security, idempotency and versioning each get tested through the real routes — and how do you know a test can fail at all? The service tests already proved the rules inside. This lesson proves the *enforcement*: that the route remembered its permission, that the refusal has the promised shape, that ten racers make one order, and that a date in June 2027 turns v1 off — all with the clock as an input, never the wall clock.
 
 This is part 2 of 2 on testing, and the last lesson of Part 3. [[backend/frameworks/axum/05-what-real-products-need/040-payments-and-webhooks-1|Payments and Webhooks 1]] starts Part 4, and every promise from here comes with its test in this harness.
 

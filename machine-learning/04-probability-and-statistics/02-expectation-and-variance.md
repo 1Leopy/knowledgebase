@@ -4,7 +4,7 @@ id: 605af7e6-d4a1-4d08-82f4-c59f0c17b867
 
 # Expectation and Variance
 
-Expectation is the centre of a distribution; variance is its spread.
+**Expectation is the centre of a distribution; variance is its spread.**
 
 ## What expectation and variance are
 <!-- bite: 58b3be41-9e16-498f-a6c7-0aa16ebf1dbf -->

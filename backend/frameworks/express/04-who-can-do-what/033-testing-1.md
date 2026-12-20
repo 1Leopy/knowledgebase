@@ -4,7 +4,7 @@ id: c54ec047-409f-4f79-8b03-a3f65ae9e495
 
 # Testing 1: Unit and HTTP Tests
 
-For fifteen lessons we've checked Mama Put API by hand with `curl`. Change one line tomorrow and you'd have to run a hundred of those checks again. So how do we hand that checking to the computer?
+**A test is a small program that runs a piece of your code with known inputs and checks the result, so the computer, not you, does the "did I break anything?" checking, every time you change something.**
 
 ## Before you start
 <!-- bite: 44cbc077-29e6-445f-a7b4-400500a21e36 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a test is
 <!-- bite: 4c0e4ed2-39de-40e6-b8d6-2f9cf6513dab -->
 
-**A test is a small program that runs a piece of your code with known inputs and checks the result, so the computer, not you, does the "did I break anything?" checking, every time you change something.** This lesson and the next turn our `curl` checks into tests that run in seconds, so you can change code without being afraid of it.
+For fifteen lessons we've checked Mama Put API by hand with `curl`. Change one line tomorrow and you'd have to run a hundred of those checks again. So how do we hand that checking to the computer? This lesson and the next turn our `curl` checks into tests that run in seconds, so you can change code without being afraid of it.
 
 This is part 1 of 2. Here we choose which tests to write, set up the runner, and write unit and HTTP tests. Part 2 adds a permissions table, contract tests and integration tests on a real database.
 

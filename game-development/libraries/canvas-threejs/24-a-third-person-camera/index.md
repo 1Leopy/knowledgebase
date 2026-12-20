@@ -4,7 +4,7 @@ id: 6bdd950e-1809-4ef9-b5b6-93e4c80034af
 
 # A Third-Person Camera
 
-The camera hangs still above the market. In a third-person game it rides behind Ada's shoulder, so how does it follow her without jerking?
+**`followcam.ts` decides, every step, where the camera should be and how far it should move towards there.**
 
 ## Before you start
 <!-- bite: 9f139890-1261-47ed-9e59-8ef5ef769a05 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What followcam.ts is
 <!-- bite: d6d73478-05ff-469b-a355-4c3c7de86b29 -->
 
-`followcam.ts` answers two questions every step. **Where should the camera be?** `cameraTarget` puts it 6 m from a point 1 m above Ada's feet, tilted 30° down, behind her as seen from the camera's own **yaw** (its turn about the upright y axis). **How far should it move this step?** `damp` closes a share of the gap between where it is and where it wants to be, so it glides instead of snapping.
+The camera hangs still above the market. In a third-person game it rides behind Ada's shoulder, so how does it follow her without jerking? **Where should the camera be?** `cameraTarget` puts it 6 m from a point 1 m above Ada's feet, tilted 30° down, behind her as seen from the camera's own **yaw** (its turn about the upright y axis). **How far should it move this step?** `damp` closes a share of the gap between where it is and where it wants to be, so it glides instead of snapping.
 
 The 2D camera in [[game-development/libraries/canvas-threejs/11-the-camera/index|The Camera]] used a dead zone. In 3D, damping does the same job: small movements are smoothed away, big ones are followed.
 

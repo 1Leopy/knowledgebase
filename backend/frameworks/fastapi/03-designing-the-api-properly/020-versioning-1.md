@@ -4,7 +4,7 @@ id: 7e9fa8f4-23d6-43a6-bafc-36c58f41e09b
 
 # Versioning 1: Breaking Changes and Presenters
 
-The phone team wants prices in kobo, as `{ amount, currency }`. But last month's app, still on thousands of phones, reads `price_naira`. So how do you change an API's shape without breaking the apps already using it?
+**API versioning is running more than one shape of your API at the same time, so clients can move over at their own pace instead of breaking on one day.**
 
 ## Before you start
 <!-- bite: 742e473b-43fe-4849-9d40-780227cde8d2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What API versioning is
 <!-- bite: d6435ae1-31d8-4db2-b8e7-84215a04c4dd -->
 
-**API versioning is running more than one shape of your API at the same time, so clients can move over at their own pace instead of breaking on one day.** The shapes differ where the contract differs — field names, types, meanings — and share everything underneath: the same services, the same database, the same rules.
+The phone team wants prices in kobo, as `{ amount, currency }`. But last month's app, still on thousands of phones, reads `price_naira`. So how do you change an API's shape without breaking the apps already using it? The shapes differ where the contract differs — field names, types, meanings — and share everything underneath: the same services, the same database, the same rules.
 
 This is part 1 of 2. Here we decide when a new version is needed, choose how clients ask for one, and write the presenters that show each version. Part 2 runs v1 and v2 side by side and retires v1 properly.
 

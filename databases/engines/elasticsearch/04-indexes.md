@@ -4,7 +4,7 @@ id: 6334dd2f-9d49-4fd6-bbb7-f259b4752c1f
 
 # Indexes
 
-Every search so far named dishes by words, so what structure actually holds the word-to-dish mapping, and what does a deep page of results really cost to reach?
+**The inverted index is a per-field dictionary from each token to the list of documents containing it, where each list entry is called a posting.**
 
 ## Before you start
 <!-- bite: 39938843-3154-4640-86b9-f3389aa8c717 -->
@@ -26,7 +26,7 @@ You need:
 ## What the inverted index is
 <!-- bite: 72078a15-1bb1-4968-9e14-607262bca4fc -->
 
-**The inverted index is a per-field dictionary from each token to the list of documents containing it, where each list entry is called a posting.** Indexing turns a document inside-out: instead of storing dishes with their words attached, the index stores words with their dishes attached, so a query reads the posting lists of its tokens and merges them — union for or, intersection for and — instead of reading every document. That inversion is the whole trick behind lesson 03's ranked piles, and it is also a write-time cost: every analysed field of every document pays tokenisation and posting maintenance on each write, the same secondary-structure bill the theory lesson prices for B-trees.
+Every search so far named dishes by words, so what structure actually holds the word-to-dish mapping, and what does a deep page of results really cost to reach? Indexing turns a document inside-out: instead of storing dishes with their words attached, the index stores words with their dishes attached, so a query reads the posting lists of its tokens and merges them — union for or, intersection for and — instead of reading every document. That inversion is the whole trick behind lesson 03's ranked piles, and it is also a write-time cost: every analysed field of every document pays tokenisation and posting maintenance on each write, the same secondary-structure bill the theory lesson prices for B-trees.
 
 Mama Put's dishes index therefore holds, beside the stored documents themselves, token dictionaries for `name` and `description`, and exact-value structures for the keyword fields. Searches read the dictionaries; document reads fetch the stored fields.
 

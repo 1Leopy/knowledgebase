@@ -4,7 +4,7 @@ id: 82ca1def-5795-4f18-8e70-d0c5b71b6107
 
 # WebSockets 1: A Chat Between Ada and Her Rider
 
-Ada's order is on its way, and Tunde is at a gate that isn't on the map. So how do Ada and her rider talk inside the app — both directions, on one connection — without giving up auth, ordering, or the threaded server this whole subject runs on?
+**A WebSocket is an HTTP connection that upgrades, mid-request, into a bidirectional frame stream: after the handshake, either side can send at any time.**
 
 ## Before you start
 <!-- bite: 27b8a353-0501-414b-a0b8-c6adcefa7be2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a WebSocket is
 <!-- bite: b9a36771-af7d-4530-a1f8-729d80e03ff8 -->
 
-**A WebSocket is an HTTP connection that upgrades, mid-request, into a bidirectional frame stream: after the handshake, either side can send at any time.** The browser pays for it with a custom reconnect (no `EventSource`-style free ride), and the server pays by holding a handler thread per socket. In exchange, chat becomes possible: Ada sends, Tunde answers, neither polls.
+Ada's order is on its way, and Tunde is at a gate that isn't on the map. So how do Ada and her rider talk inside the app — both directions, on one connection — without giving up auth, ordering, or the threaded server this whole subject runs on? The browser pays for it with a custom reconnect (no `EventSource`-style free ride), and the server pays by holding a handler thread per socket. In exchange, chat becomes possible: Ada sends, Tunde answers, neither polls.
 
 This is part 1 of 2. Here: riders, chats, tickets, checks before serving, the protocol, storing in order once, rooms on one server, and heartbeats. Part 2 puts a Redis channel per chat between servers, fills gaps, applies backpressure, limits senders, and closes politely.
 

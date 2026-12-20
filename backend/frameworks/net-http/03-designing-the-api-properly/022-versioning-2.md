@@ -4,7 +4,7 @@ id: eff2690d-dfc5-4727-8dff-79e8c8529e92
 
 # Versioning 2: Running Two Versions and Retiring One
 
-Part 1 built two presenters for one dish, but an app answering only one version still isn't versioning. So how do both versions run side by side in one app — and how do you switch the old one off kindly, at a moment nobody is hurt by it?
+**Running two versions means one service and one database answering in two shapes at once, each behind its own routes, while the old shape announces its retirement date in every response it gives.**
 
 ## Before you start
 <!-- bite: e8ce66d6-e190-4a87-8751-daa80a565617 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What running two versions is
 <!-- bite: 623c0c4d-ef53-4a0c-97f5-b0deda307e74 -->
 
-**Running two versions means one service and one database answering in two shapes at once, each behind its own routes, while the old shape announces its retirement date in every response it gives.** The rules never fork — only the door does. This is part 2 of 2: part 1 built the presenters, this part wires both versions into the app and retires v1.
+Part 1 built two presenters for one dish, but an app answering only one version still isn't versioning. So how do both versions run side by side in one app — and how do you switch the old one off kindly, at a moment nobody is hurt by it? The rules never fork — only the door does. This is part 2 of 2: part 1 built the presenters, this part wires both versions into the app and retires v1.
 
 ## Where we stopped
 <!-- bite: 50454fb5-531d-4ead-bd00-ed35e02c9c3a -->

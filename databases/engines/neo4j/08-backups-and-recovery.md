@@ -4,7 +4,7 @@ id: a38c48df-54c8-440d-aa6e-f3ed6fcccffe
 
 # Backups and Recovery
 
-The graph lives in one volume on one laptop — how do you materialise it as a file, bring it back under a second name, and prove the copy is whole before trusting it?
+**Backing up in Neo4j, in this subject's Community drill, is materialising one database into a single dump file with `neo4j-admin`, then loading it — under a second name when proving it — and verifying the restored graph by counts.**
 
 ## Before you start
 <!-- bite: 09ddfafe-ea64-44bb-8557-875cd30875be -->
@@ -28,7 +28,7 @@ You need:
 ## What backups and recovery in Neo4j are
 <!-- bite: 75a2d044-ddbd-4940-b879-103b520927d4 -->
 
-**Backing up in Neo4j, in this subject's Community drill, is materialising one database into a single dump file with `neo4j-admin`, then loading it — under a second name when proving it — and verifying the restored graph by counts.** The dump is a frozen copy of the store at dump time: every node, relationship, property and index structure the checks below enumerate. Loading recreates a database from that file; pointing the load at a *different* database name turns recovery into a rehearsal you can inspect side by side with the original, which is how backups earn trust before they are needed. 
+The graph lives in one volume on one laptop — how do you materialise it as a file, bring it back under a second name, and prove the copy is whole before trusting it? The dump is a frozen copy of the store at dump time: every node, relationship, property and index structure the checks below enumerate. Loading recreates a database from that file; pointing the load at a *different* database name turns recovery into a rehearsal you can inspect side by side with the original, which is how backups earn trust before they are needed. 
 
 Two honest boundaries frame the drill. First, **the dump is point-in-time**: writes after the dump instant are simply not in the file, and this lesson's timeline counts them. Second, **online backup — backing up a running cluster member without stopping it — is an Enterprise feature**, taught here as a named shape beside the Community procedure, never as something the lesson-01 container does. Command spellings (`neo4j-admin database dump <db> … --to-path=…`) are written-not-run for the 5.x line.
 

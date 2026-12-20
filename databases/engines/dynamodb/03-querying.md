@@ -4,7 +4,7 @@ id: 19de3c18-2903-44ad-874b-c75b4f5cd7e4
 
 # Querying
 
-One dish, one customer's history and every pending order are three different questions, so which read shape answers each one without reading the whole table?
+**Querying in DynamoDB is choosing, per question, between an exact-key fetch, a partition neighbourhood read and a whole-table scan, and paying for items evaluated rather than items returned.**
 
 ## Before you start
 <!-- bite: 15176d88-9eed-4bef-acda-64a9746e1e6a -->
@@ -26,7 +26,7 @@ You need:
 ## What querying in DynamoDB is
 <!-- bite: 6900bd36-eeac-4333-876b-71d4f4e3c761 -->
 
-**Querying in DynamoDB is choosing, per question, between an exact-key fetch, a partition neighbourhood read and a whole-table scan, and paying for items evaluated rather than items returned.** `GetItem` takes a full primary key and returns the one item or nothing. `Query` takes a partition key value, optionally conditions on the sort key, and reads the matching slice of one partition, returning items in sort-key order. A filter expression on either read removes items after they have been evaluated, so it changes what comes back but never what the read cost. `Scan` reads the whole table in pages and applies the same filter afterwards, which is why it is the last resort its name deserves.
+One dish, one customer's history and every pending order are three different questions, so which read shape answers each one without reading the whole table? `GetItem` takes a full primary key and returns the one item or nothing. `Query` takes a partition key value, optionally conditions on the sort key, and reads the matching slice of one partition, returning items in sort-key order. A filter expression on either read removes items after they have been evaluated, so it changes what comes back but never what the read cost. `Scan` reads the whole table in pages and applies the same filter afterwards, which is why it is the last resort its name deserves.
 
 Writes complete the small vocabulary: `PutItem` stores a whole item, `UpdateItem` changes named attributes, and `DeleteItem` removes by exact key. Each is addressed by key, never by a search, which is lesson 02's design rule enforced by the API itself.
 

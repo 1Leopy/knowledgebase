@@ -4,7 +4,7 @@ id: 11891b79-3201-4a7a-b192-a3f83a609e1f
 
 # The Camera
 
-The flag is off screen and Ada runs out of view. How do we follow her without moving anything in the game?
+**`camera.ts` holds the camera's position and two functions: `follow` moves it when Ada's centre leaves the dead zone (64 px either side of the middle) and clamps it to the level; `toScreen` converts a level position to a screen one.**
 
 ## Before you start
 <!-- bite: c35b6725-860e-405a-aa7b-ce1d9a3abad4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What camera.ts is
 <!-- bite: ba6ad519-e3ac-42af-a8f9-84340847dc49 -->
 
-`camera.ts` holds the camera's position and two functions: `follow` moves it when Ada's centre leaves the dead zone (64 px either side of the middle) and clamps it to the level; `toScreen` converts a level position to a screen one. The canvas does the shifting for us: `ctx.translate(-cam.x, 0)` moves everything drawn after it.
+The flag is off screen and Ada runs out of view. How do we follow her without moving anything in the game? The canvas does the shifting for us: `ctx.translate(-cam.x, 0)` moves everything drawn after it.
 
 ## Where we stopped
 <!-- bite: 686c4fad-cbd9-4af8-998e-6f0261f0aa0b -->

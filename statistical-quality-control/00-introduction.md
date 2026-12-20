@@ -11,11 +11,11 @@ id: 3ed60e48-f582-4e37-aeab-6c3503fb4c23
 
 The mathematics it leans on lives in another subject: [[mathematics/05-probability-statistics/index|probability and statistics]], especially describing data, distributions, and reasoning from samples. Lesson 02 revises the distributions it needs, so a light refresh is enough.
 
+By the end of this lesson you can:
+
 1. say what statistical quality control is and give an everyday factory example;
 2. describe the route through the subject in order;
 3. say which other-subject mathematics to refresh before lesson 01.
-
-Start at lesson 01 and read in order; the route moves from describing process quality to watching a process, judging capability, sampling batches, and improving it.
 
 ## What statistical quality control is
 <!-- bite: 6e633d17-1329-4bb1-96b7-c84d9586ef42 -->
@@ -47,6 +47,8 @@ Think of a machine filling bottles. Checking only the last bottle tells you almo
 Lesson 10 is not written yet; past papers are in the [[statistical-quality-control/ssg-432-question-bank|SSG 432 question bank]].
 
 By the end of the subject you will describe a process's output, watch it with charts, judge capability against a specification, use sampling plans for batches, and improve a process by removing causes of variation.
+
+Read in order; the route moves from describing process quality to watching a process, judging capability, sampling batches, and improving it.
 
 ## Check your understanding
 <!-- bite: 01d1d803-20dd-450d-93f1-abd147171a75 -->

@@ -4,7 +4,7 @@ id: ba98dc34-d8c0-4def-8a76-8e7de6b41a77
 
 # Decision Trees 4: Play Tennis, Growing the Branches
 
-Decision Trees 3 picked the root. But what about the branches that are still mixed? We grow them the same way.
+**Growing the branches means repeating the same split-choosing steps for each mixed branch, using only the days in that branch, until every leaf gives one answer.**
 
 ## Before you start
 <!-- bite: 7e7543b9-8514-4ccd-b0d3-071b42269603 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What growing the branches means
 <!-- bite: f969644c-fd8f-4ed8-9a7e-4328078a639d -->
 
-This lesson finishes the Play Tennis tree. Sunny and Rain do not have a final answer yet, so we repeat the same steps for each of them, using only the days in that branch.
+Decision Trees 3 picked the root. But what about the branches that are still mixed? We grow them the same way.
 
 Next: the Sunny branch, then the Rain branch.
 

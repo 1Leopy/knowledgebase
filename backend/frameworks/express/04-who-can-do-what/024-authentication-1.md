@@ -4,7 +4,7 @@ id: 73b7dfa1-7c7c-45ed-aeb2-c50d1c436dea
 
 # Authentication 1: Passwords, Sessions and Tokens
 
-Our API's only lock is one shared key, `jollof123`, that every cook knows and that never expires. So how does a backend find out *who* is calling, and keep passwords safe even if the database is stolen?
+**Authentication is how your backend finds out *who* is making a request: the customer proves who they are once, by logging in, and from then on every request carries proof that it comes from them.**
 
 ## Before you start
 <!-- bite: b53e0406-f01b-49ed-95b7-d6caed5b8e68 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What authentication is
 <!-- bite: 7bdbdac9-3d5b-47a4-8c3b-9a9e37b8de00 -->
 
-**Authentication is how your backend finds out *who* is making a request: the customer proves who they are once, by logging in, and from then on every request carries proof that it comes from them.** Every app you've ever logged into does this. You type your email and password once, and after that the app just *knows* it's you, on every screen, for days, until you log out or it asks you to log in again.
+Our API's only lock is one shared key, `jollof123`, that every cook knows and that never expires. So how does a backend find out *who* is calling, and keep passwords safe even if the database is stolen? Every app you've ever logged into does this. You type your email and password once, and after that the app just *knows* it's you, on every screen, for days, until you log out or it asks you to log in again.
 
 This is part 1 of 3. Here we store passwords properly, choose between sessions and tokens, and create the tables. Part 2 signs and refreshes tokens; part 3 puts the logged-in user on every request.
 

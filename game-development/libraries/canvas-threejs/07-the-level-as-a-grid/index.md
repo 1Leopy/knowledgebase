@@ -4,7 +4,7 @@ id: 22699642-d456-43dd-89d8-6f73d1c9bdc4
 
 # The Level as a Grid
 
-Ada runs over a flat line. The real level is 40 tiles of rooftops and gaps. How do we load and draw it?
+**`level.ts` turns the level's text into a `Level` (its rows, width and height) and answers questions about it: which tile a pixel is in (`toTile`), what's at a tile (`tileAt`), whether it's solid (`isSolid`), and where all tiles of one kind are (`find`).**
 
 ## Before you start
 <!-- bite: abf47f93-e62d-42c0-8bb0-b2c6317c2b47 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What level.ts is
 <!-- bite: e120d3ff-f346-4697-b5c1-3fff18e8c26e -->
 
-`level.ts` turns the level's text into a `Level` (its rows, width and height) and answers questions about it: which tile a pixel is in (`toTile`), what's at a tile (`tileAt`), whether it's solid (`isSolid`), and where all tiles of one kind are (`find`). Vite can import any file as a string by adding `?raw` to the import, so the level stays a plain text file you can edit.
+Ada runs over a flat line. The real level is 40 tiles of rooftops and gaps. How do we load and draw it? Vite can import any file as a string by adding `?raw` to the import, so the level stays a plain text file you can edit.
 
 ## Where we stopped
 <!-- bite: 85b49d8c-41aa-4f8f-b98b-f83c66c44f6e -->

@@ -4,7 +4,7 @@ id: 55aa22cd-1bdf-4641-8bc0-fd5fcb6d31b3
 
 # Middleware
 
-Our routes work, but some jobs don't belong to any one route: logging every request, "find this dish or 404", soon "is this person kitchen staff?". So where does work that runs around many routes go? In Flask it has three homes with different scopes: `before_request` and `after_request` hooks around the whole app, decorators around one view, and — when you need it — WSGI middleware wrapped around the app object itself.
+**Middleware is code that wraps your app: some of it runs before your views, some after, and the response passes back through on its way out.**
 
 ## Before you start
 <!-- bite: b2dc5faa-bc1b-4127-977c-5db099893dae -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: 1d589227-698c-41e0-9fa6-2d7c879e9ee2 -->
 
-**Middleware is code that wraps your app: some of it runs before your views, some after, and the response passes back through on its way out.** In Express there is one `next()` chain every request walks down. Flask deliberately has no such chain: instead there are hooks. A **before hook** runs before the view and may answer the request itself; an **after hook** always receives the finished response and may change it; a **decorator** wraps one view and runs code on both sides of it. Knowing which home a job belongs in is most of this lesson.
+Our routes work, but some jobs don't belong to any one route: logging every request, "find this dish or 404", soon "is this person kitchen staff?". So where does work that runs around many routes go? In Flask it has three homes with different scopes: `before_request` and `after_request` hooks around the whole app, decorators around one view, and — when you need it — WSGI middleware wrapped around the app object itself. In Express there is one `next()` chain every request walks down. Flask deliberately has no such chain: instead there are hooks. A **before hook** runs before the view and may answer the request itself; an **after hook** always receives the finished response and may change it; a **decorator** wraps one view and runs code on both sides of it. Knowing which home a job belongs in is most of this lesson.
 
 In this lesson we write the logger hooks, see why hook order is behaviour, turn `find_dish` into a `load_dish` decorator, guard the write routes with `kitchen_only`, and meet the app's 404 and 500 handlers.
 

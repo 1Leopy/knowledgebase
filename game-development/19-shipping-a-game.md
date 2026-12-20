@@ -4,7 +4,7 @@ id: 2735216c-1d76-403e-86e0-6ac12b730e39
 
 # Shipping a Game
 
-A game on your laptop is a project. A game a stranger plays from a link is a game. What's in between?
+**Shipping a game is turning your project into something other people can run without your tools, and putting it where they can find it.**
 
 ## Before you start
 <!-- bite: 3f56e33f-d104-49d3-a331-744bfeaf9262 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What shipping is
 <!-- bite: 6ad0c4eb-59e7-4e8f-931a-38fe397dbfa1 -->
 
-**Shipping** a game is turning your project into something other people can run without your tools, and putting it where they can find it. For a browser game that's a folder of plain HTML, JavaScript and images, zipped and uploaded. For a desktop game it's an executable for each operating system. Every engine and library has a "build" or "export" step that makes these.
+A game on your laptop is a project. A game a stranger plays from a link is a game. What's in between? For a browser game that's a folder of plain HTML, JavaScript and images, zipped and uploaded. For a desktop game it's an executable for each operating system. Every engine and library has a "build" or "export" step that makes these.
 
 **itch.io** is the usual first home for small and indie games: free to upload, it plays web games right in the page, and it's where game jams happen.
 

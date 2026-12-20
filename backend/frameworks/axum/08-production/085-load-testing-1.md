@@ -4,7 +4,7 @@ id: 11b522a9-9f5e-456c-9b17-76b189b659fb
 
 # Load Testing 1: k6 and the Lunch Rush
 
-Mama is opening two more branches, and next month a radio presenter will mention Mama Put at 12 noon. Will the API cope with ten times today's lunch? Nobody knows, and "it was fine yesterday" is how systems fall over on their biggest day. So how do you find out before the customers do?
+**Load testing means sending the system many requests at once, shaped like real traffic, and measuring how fast and how correctly it answers.**
 
 ## Before you start
 <!-- bite: d8654827-e249-4e50-9d62-5c96e635f5d1 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What load testing is
 <!-- bite: 284132c1-d10e-47e7-9e78-4e5ce29d0481 -->
 
-**Load testing means sending the system many requests at once, shaped like real traffic, and measuring how fast and how correctly it answers. It finds the failures that only happen when many people use the system together: a queue that builds, a pool that runs dry, a lock everyone waits for.** Ordinary tests send one request and check the answer. A load test asks what happens to the thousandth request when 999 others arrived in the same few seconds.
+Mama is opening two more branches, and next month a radio presenter will mention Mama Put at 12 noon. Will the API cope with ten times today's lunch? Nobody knows, and "it was fine yesterday" is how systems fall over on their biggest day. So how do you find out before the customers do? **Load testing finds the failures that only happen when many people use the system together: a queue that builds, a pool that runs dry, a lock everyone waits for.** Ordinary tests send one request and check the answer. A load test asks what happens to the thousandth request when 999 others arrived in the same few seconds.
 
 There are six common kinds. This lesson does the first two; [[backend/frameworks/axum/08-production/086-load-testing-2|Load Testing 2]] does the rest.
 

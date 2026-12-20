@@ -11,11 +11,11 @@ id: 3d624e2b-4e1c-4136-b981-a3c3a9aa9496
 
 You need programming, and some [[mathematics/04-linear-algebra/index|linear algebra]] — vectors and matrices — plus trigonometry from [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]]. Notes 01 to 03 need little mathematics; the position-and-movement notes are the mathematical core and build strictly on each other. [[control-theory/index|Control Theory]] covers the theory behind making things move smoothly, and this subject points to it where needed.
 
+By the end of this lesson you can:
+
 1. say what a robot does, in sense–plan–act terms;
 2. name the broad groups of the route in order;
 3. say why robotics is harder than ordinary software, in your own words.
-
-Study route: read in order. Do not jump straight to the mathematics without the basics; the later notes assume the vocabulary and pictures built earlier.
 
 ## What robotics is
 <!-- bite: b8c20762-5137-4b82-88f6-7c6fb431f049 -->
@@ -47,6 +47,8 @@ Read the lessons in order; some are still coming soon.
 After the notes comes practice built around making something move, starting cheaply and simulating before risking hardware. Treat those practice suggestions as the point where the notes earn their keep: robotics is only trusted once something has actually moved.
 
 By the end you should be able to explain the loop, choose sensors and motors sensibly, describe positions and orientations without mixing frames, work out hand positions both ways, control motors and plan paths, estimate position from combined readings, and use the standard robot software framework with safety in mind.
+
+Study route: read in order. Do not jump straight to the mathematics without the basics; the later notes assume the vocabulary and pictures built earlier.
 
 ## Check your understanding
 <!-- bite: 6c4132f3-69dc-4fdb-b2d7-74bc38bd6e71 -->

@@ -4,7 +4,7 @@ id: 863d41b5-2554-489f-897c-e40500905e16
 
 # SLOs and Chaos 2: Breaking Things on Purpose
 
-The budget says how much failure we can afford. So how do we find out whether our defences actually defend — before a real Friday does? By breaking things ourselves, on purpose, in staging, with a hypothesis written down first.
+**Chaos testing (chaos engineering) is deliberately injecting faults into a system copy — latency, hangs, cuts — under load, with a written hypothesis about what should happen, and comparing.**
 
 ## Before you start
 <!-- bite: c54191c3-6e03-4e86-80a4-268c37387895 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What chaos testing is
 <!-- bite: b969f936-60db-47c9-9c66-b4d9bec88025 -->
 
-**Chaos testing (chaos engineering) is deliberately injecting faults into a system copy — latency, hangs, cuts — under load, with a written hypothesis about what should happen, and comparing. The point is not to break things; it's to discover which defences are imaginary before reality tests them for you.** Every experiment ends either in "as predicted" or in a finding worth more than the afternoon it cost.
+The budget says how much failure we can afford. So how do we find out whether our defences actually defend — before a real Friday does? By breaking things ourselves, on purpose, in staging, with a hypothesis written down first. **The point is not to break things; it's to discover which defences are imaginary before reality tests them for you.** Every experiment ends either in "as predicted" or in a finding worth more than the afternoon it cost.
 
 This is part 2 of 2. Four experiments: Paystack hangs, the database slows, the cache vanishes two ways, notifications stops. Three found real problems.
 

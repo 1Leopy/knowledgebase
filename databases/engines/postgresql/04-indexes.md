@@ -4,7 +4,7 @@ id: f964c294-d07c-418c-91ae-223be4dec418
 
 # Indexes
 
-PostgreSQL finds one dish among 50,000 orders three different ways, so which index shape helps which question, and how do you read the plan that proves it?
+**An index in PostgreSQL is a separate sorted structure the server maintains beside the table, mapping column values to the heap pages holding matching rows, at the price of extra writes and disk.**
 
 ## Before you start
 <!-- bite: 18db8cf7-1cde-40f0-b098-eec3938c6b50 -->
@@ -25,7 +25,7 @@ You need:
 ## What indexes in PostgreSQL are
 <!-- bite: 416c79c6-bdc1-4001-a7ee-01bf4284f577 -->
 
-**An index in PostgreSQL is a separate sorted structure the server maintains beside the table, mapping column values to the heap pages holding matching rows, at the price of extra writes and disk.** A B-tree index suits equality and range questions on ordered values. A GIN index, a generalised inverted index, suits containment questions inside arrays and JSON documents, where one row must be findable by each of its elements. A BRIN index, a block range index, stores only a tiny summary per block range and suits data physically written in order, such as orders arriving by time. `EXPLAIN ANALYZE` runs the query and then reports what actually happened, node by node.
+PostgreSQL finds one dish among 50,000 orders three different ways, so which index shape helps which question, and how do you read the plan that proves it? A B-tree index suits equality and range questions on ordered values. A GIN index, a generalised inverted index, suits containment questions inside arrays and JSON documents, where one row must be findable by each of its elements. A BRIN index, a block range index, stores only a tiny summary per block range and suits data physically written in order, such as orders arriving by time. `EXPLAIN ANALYZE` runs the query and then reports what actually happened, node by node.
 
 ## Think of it like this
 <!-- bite: 2d722d5e-1134-425d-9da3-3c63072ae100 -->

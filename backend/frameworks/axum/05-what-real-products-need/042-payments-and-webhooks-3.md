@@ -4,7 +4,7 @@ id: 7ecfad12-ea6a-4cfd-a888-3923d2a5c88d
 
 # Payments and Webhooks 3: Sending Our Own Webhooks
 
-[[backend/frameworks/axum/05-what-real-products-need/041-payments-and-webhooks-2|Payments and Webhooks 2]] believed Paystack's signed news. Now turn it round. When the kitchen marks order 42 ready, Okada Riders needs telling at once — signed, so they trust it really is us; timed inside the signature, so nobody can replay it next week; and written down first, so a crash, or their server being down, loses nothing. What does sending a webhook properly look like?
+**Sending a webhook means writing the message down first, then delivering it signed, timed and retried until the partner has it — or giving up where a person can see.**
 
 ## Before you start
 <!-- bite: 6b1d1404-d10a-4fd9-beee-c45c532edfd0 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What sending a webhook is
 <!-- bite: 071e0e3c-4bd6-4436-b693-9b186689f3ba -->
 
-**Sending a webhook means writing the message down first, then delivering it signed, timed and retried until the partner has it — or giving up where a person can see.** The cook's tap on "ready" never waits for the partner's server: the delivery row is the promise, and the sender is just the messenger who keeps knocking, politely, until someone answers.
+[[backend/frameworks/axum/05-what-real-products-need/041-payments-and-webhooks-2|Payments and Webhooks 2]] believed Paystack's signed news. Now turn it round. When the kitchen marks order 42 ready, Okada Riders needs telling at once — signed, so they trust it really is us; timed inside the signature, so nobody can replay it next week; and written down first, so a crash, or their server being down, loses nothing. What does sending a webhook properly look like? The cook's tap on "ready" never waits for the partner's server: the delivery row is the promise, and the sender is just the messenger who keeps knocking, politely, until someone answers.
 
 This is part 3 of 3 on payments and webhooks. Here our own webhooks go out to Okada Riders with signatures, times, event IDs and a claiming sender. The hand-made queue they grow into is [[backend/frameworks/axum/05-what-real-products-need/043-background-jobs-1|Background Jobs 1]].
 

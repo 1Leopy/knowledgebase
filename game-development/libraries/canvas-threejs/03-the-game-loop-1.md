@@ -4,7 +4,7 @@ id: 9b5c15c6-7188-4f79-9445-6e07a0f8e773
 
 # The Game Loop 1: Frames and Delta Time
 
-We drew one frame and stopped. How does a page ask for the next one, and keep Ada's speed the same everywhere?
+**`requestAnimationFrame(callback)` asks the browser to call your function just before it next paints the screen, usually 60 times a second (or 120, or 144, matching the monitor).**
 
 ## Before you start
 <!-- bite: 83610c23-67b3-4ca5-bc7f-4a82b7f5e5fb -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What requestAnimationFrame is
 <!-- bite: 91131a61-eb93-4828-831d-e60336836372 -->
 
-`requestAnimationFrame(callback)` asks the browser to call your function just before it next paints the screen, usually 60 times a second (or 120, or 144, matching the monitor). It passes your function the current time in milliseconds. Call it again at the end of your function and you have a loop that runs exactly as often as the screen can show it, and pauses by itself when the tab is hidden.
+We drew one frame and stopped. How does a page ask for the next one, and keep Ada's speed the same everywhere? `requestAnimationFrame` passes your function the current time in milliseconds. Call it again at the end of your function and you have a loop that runs exactly as often as the screen can show it, and pauses by itself when the tab is hidden.
 
 ## Where we stopped
 <!-- bite: b0b838a1-9b90-4895-935b-1b0c58658710 -->

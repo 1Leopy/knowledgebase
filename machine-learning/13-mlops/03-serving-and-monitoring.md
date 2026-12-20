@@ -4,7 +4,7 @@ id: 078cce39-23cd-46de-9c1a-8ea1b31a6cfc
 
 # Serving & Operations
 
-Serving is getting a trained model out of a notebook and answering real requests with it.
+**Serving is getting a trained model out of a notebook and answering real requests with it.**
 
 ## What serving and operations are
 <!-- bite: 6b5162bb-fa36-4ed6-9b35-5e5d73386d82 -->

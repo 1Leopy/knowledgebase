@@ -11,6 +11,8 @@ id: 17e8f055-f860-44db-b189-35b7386bb4ef
 
 No earlier frontend work is assumed. Basic programming helps for the part that makes a page respond, so [[programming-fundamentals/index|Programming Fundamentals]] is a useful companion, but the first core lesson does not require it. If you have never built a web page, this subject starts there.
 
+By the end of this lesson you can:
+
 - say what a frontend is, in your own words;
 - name the three languages underneath every page;
 - name the parts of the core route in order;

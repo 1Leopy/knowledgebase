@@ -4,7 +4,7 @@ id: bbfa9adf-1c18-4ec6-83c0-43062aa4c2c6
 
 # Wiring Dependencies
 
-The orders service builds on a real menu, a real store and the real clock, so the shop-hours rule can only be tested at night. So how does each part get what it needs from outside, so a test can hand it a fake menu and a clock stuck at 06:30?
+**Wiring dependencies means every part of the app is handed the things it needs, instead of building or finding them itself, and one place at the top builds them all and connects them.**
 
 ## Before you start
 <!-- bite: e1360711-d6c9-4b8a-a93e-6890b2a5e07c -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What wiring dependencies is
 <!-- bite: 92ce5ef8-d433-4982-9262-7da387d4a56b -->
 
-**Wiring dependencies means every part of the app is handed the things it needs, instead of building or finding them itself, and one place at the top builds them all and connects them.** In Go you do it with plain code: constructors that take their dependencies as arguments, small interfaces declared by the code that uses them, and a `main` that wires everything up. No container, no annotations, no magic.
+The orders service builds on a real menu, a real store and the real clock, so the shop-hours rule can only be tested at night. So how does each part get what it needs from outside, so a test can hand it a fake menu and a clock stuck at 06:30? In Go you do it with plain code: constructors that take their dependencies as arguments, small interfaces declared by the code that uses them, and a `main` that wires everything up. No container, no annotations, no magic.
 
 In this lesson the services start asking for what they need, `run` becomes the one place that builds the real things, and the first tests use a fake menu and a fake clock.
 

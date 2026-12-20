@@ -4,7 +4,7 @@ id: 483fd573-6ded-44fb-8152-56eb464d8f16
 
 # Modelling the Data
 
-A customer, a dish and the fact that the first ordered the second — which parts become nodes, which become relationships, and what facts ride on the arrows instead?
+**Modelling data in Neo4j is choosing which things become nodes, which connections become typed relationships, and which facts belong on the relationship itself.**
 
 ## Before you start
 <!-- bite: 7375e973-b463-4976-a154-640314611af1 -->
@@ -28,7 +28,7 @@ You need:
 ## What modelling data in Neo4j is
 <!-- bite: 2b2150a4-3e8e-4482-a6e5-0629b140df53 -->
 
-**Modelling data in Neo4j is choosing which things become nodes, which connections become typed relationships, and which facts belong on the relationship itself.** There is no table to declare first: a node carries labels (its kinds) and properties (its facts), a relationship carries a type, a direction and — the graph model's whole point — its own properties. The home lesson's picture survives: entities are points, connections are arrows. Neo4j adds the working detail that an arrow headed from an order to a dish can remember how many portions and at what price, because that fact belongs to this ordering, not to the dish in general and not to the order in general.
+A customer, a dish and the fact that the first ordered the second — which parts become nodes, which become relationships, and what facts ride on the arrows instead? There is no table to declare first: a node carries labels (its kinds) and properties (its facts), a relationship carries a type, a direction and — the graph model's whole point — its own properties. The home lesson's picture survives: entities are points, connections are arrows. Neo4j adds the working detail that an arrow headed from an order to a dish can remember how many portions and at what price, because that fact belongs to this ordering, not to the dish in general and not to the order in general.
 
 This is the Mama Put data layer taking its graph shape: five `Customer` nodes, six `Dish` nodes, eight `Order` nodes and seven `Payment` nodes, joined by eight `PLACED` relationships from customer to order, eight `CONTAINS` relationships from order to dish, and seven `HAS_PAYMENT` relationships from order to payment — 26 nodes and 23 relationships in the canonical model. In this subject the graph is the system being taught, not a side cache: unlike the Redis subject's fast lane, these nodes are the project's data layer itself, built the same way every engine subject builds it.
 

@@ -4,7 +4,7 @@ id: f172b402-4626-4926-b760-2937c3b2bd4f
 
 # Game Feel
 
-Ada's jump is honest, and it feels unfair: players press a moment early or late, and an honest game ignores them.
+**Game feel is how controlling a game feels in your hands: responsive or sluggish, fair or cheap.**
 
 ## Before you start
 <!-- bite: f225c61d-9f84-4276-b172-8c9bfd691dbe -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What game feel is
 <!-- bite: c41659f8-485f-441b-b34f-7350711eb914 -->
 
-**Game feel** is how controlling a game feels in your hands: responsive or sluggish, fair or cheap. Players can't name it, but they feel it within seconds. Much of it comes from small, invisible rules that quietly forgive the player, because human timing is less exact than a game running at 60 steps a second.
+Ada's jump is honest, and it feels unfair: players press a moment early or late, and an honest game ignores them. Players can't name it, but they feel it within seconds. Much of it comes from small, invisible rules that quietly forgive the player, because human timing is less exact than a game running at 60 steps a second.
 
 Three of those rules make nearly every good platformer jump feel right.
 

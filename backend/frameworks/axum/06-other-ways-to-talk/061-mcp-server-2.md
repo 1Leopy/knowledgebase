@@ -4,7 +4,7 @@ id: 0a5d0637-3789-4aa2-9525-91caeac834f8
 
 # Building an MCP Server 2: Resources, Prompts and Streamable HTTP
 
-The tools search the menu and speak to the model in sentences it can use. But sometimes Bayo just wants today's menu attached as context, or a ready-made "plan my lunch" question picked from a list. What are a resource and a prompt, and how does this server travel over HTTP inside Axum?
+**A resource is something to read, not to call: a piece of information the host or the person can choose to read, named by a URI.**
 
 ## Before you start
 <!-- bite: 4b169672-c037-4050-a772-feb6cf28d764 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a resource is
 <!-- bite: 7e85e81c-87cb-4ee8-a27e-85fbe4ced48c -->
 
-**A resource is something to read, not to call: a piece of information the host or the person can choose to read, named by a URI.** A prompt is its partner: a ready-made request the person picks from a list, with blanks. Tools are for the model to call; resources and prompts are usually picked by the app or the person.
+The tools search the menu and speak to the model in sentences it can use. But sometimes Bayo just wants today's menu attached as context, or a ready-made "plan my lunch" question picked from a list. What are a resource and a prompt, and how does this server travel over HTTP inside Axum? A prompt is its partner: a ready-made request the person picks from a list, with blanks. Tools are for the model to call; resources and prompts are usually picked by the app or the person.
 
 This is part 2 of 2 on building an MCP server. Here: the menu resource, the `plan_lunch` prompt, Streamable HTTP without sessions, trying it, and the tests.
 

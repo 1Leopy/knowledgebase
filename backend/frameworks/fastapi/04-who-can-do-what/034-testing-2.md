@@ -4,7 +4,7 @@ id: 024828c1-659c-46c8-b4c6-9578a20e6f49
 
 # Testing 2: Permissions, Contracts and a Real Database
 
-Our unit and HTTP tests run in seconds with no database. So what about the bugs that only show across many roles at once, in the gap between docs and code, or in real SQL with real races?
+**Permissions tables, contract tests and integration tests are three kinds of test that catch the bugs part 1's unit and HTTP tests can't.**
 
 ## Before you start
 <!-- bite: 2a12b160-f9c9-4ebe-9be8-5a533680dea6 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What these tests add
 <!-- bite: 3223039c-be51-4437-a824-26cbfa5d014a -->
 
-These three kinds of test each catch what part 1's tests can't: a **permissions table** catches one wrong corner among many roles and routes; a **contract test** catches a response that drifted from the docs; an **integration test** catches SQL, constraint and race bugs that only exist in a real database.
+Our unit and HTTP tests run in seconds with no database. So what about the bugs that only show across many roles at once, in the gap between docs and code, or in real SQL with real races? A **permissions table** catches one wrong corner among many roles and routes; a **contract test** catches a response that drifted from the docs; an **integration test** catches SQL, constraint and race bugs that only exist in a real database.
 
 This is part 2 of 2. We write all three, then finish with what makes a test worth keeping.
 

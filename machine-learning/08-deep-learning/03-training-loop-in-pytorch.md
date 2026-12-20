@@ -4,7 +4,7 @@ id: 97b942fd-5ea6-4b09-9c04-d0f45e2c5c88
 
 # The Training Loop in PyTorch
 
-The training loop is gradient descent written as real PyTorch code.
+**The training loop is gradient descent written as real PyTorch code.**
 
 ## Before you start
 <!-- bite: f2d26d85-6031-47ca-b2b6-81563eb461aa -->

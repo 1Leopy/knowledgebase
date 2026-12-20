@@ -11,7 +11,7 @@ id: 6e28272e-51fb-4ffd-8361-8e8cffc2a2c4
 
 The useful preparation is modest: notice where a handle, screen, chair or timetable fits the person badly. If you have spent time with [[systems-engineering/index|Systems Engineering]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what ergonomics is, in one plain sentence;
 - name the broad areas the planned route covers;

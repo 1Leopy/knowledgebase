@@ -11,6 +11,8 @@ id: e0cb0c51-fc53-4fe6-bf29-cca1a7c082de
 
 No background is needed: no physics, and no other subject first. Read the lessons in order. Interest in the night sky is enough to start; you do not need equipment, and a later lesson advises beginning without buying a telescope first.
 
+By the end of this lesson you can:
+
 1. say, in your own words, why astronomy works by observing rather than by experimenting on its subject;
 2. describe the outward route of the subject, from the moving sky to stars, planets, gravity, the universe and spaceflight;
 

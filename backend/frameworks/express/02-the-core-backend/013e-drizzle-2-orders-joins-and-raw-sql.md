@@ -4,7 +4,7 @@ id: 5e9603d1-e782-4ac2-8911-87fe9c48302c
 
 # Optional 013e: Drizzle 2 — Orders, Joins and Raw SQL
 
-The menu is Drizzle's; orders still run on lesson 013's transaction. Can the builder carry the last plate? This lesson swaps orders in.
+**The Drizzle orders repository is the orders store rebuilt on Drizzle's query builder, in place of lesson 013's hand-written `pg` transaction.**
 
 ## Before you start
 <!-- bite: d759b48b-daa6-4ca7-ad72-8295a695e22b -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the Drizzle orders repository is
 <!-- bite: 578b3a10-de51-4324-bac2-37243a897036 -->
 
-The menu repository is already Drizzle's (013d); orders still run on lesson 013's hand-written `pg` transaction. This lesson swaps that second repository in — and Drizzle's builder can say lesson 013's guarded update almost word for word, price guarantee included, via `returning()`. Then the two things every ORM detour must answer: what a real join looks like (the kitchen list, one typed query), and where the raw-SQL door is (the `sql` template), for everything the builder cannot say.
+The menu is Drizzle's; orders still run on lesson 013's transaction. Can the builder carry the last plate? This lesson swaps orders in. The menu repository is already Drizzle's (013d), and Drizzle's builder can say lesson 013's guarded update almost word for word, price guarantee included, via `returning()`. Then the two things every ORM detour must answer: what a real join looks like (the kitchen list, one typed query), and where the raw-SQL door is (the `sql` template), for everything the builder cannot say.
 
 ## Where we stopped
 <!-- bite: 28d108a1-db26-4ef5-8172-6c514aaacc44 -->

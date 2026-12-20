@@ -4,7 +4,7 @@ id: e032a07b-041e-466d-92d5-7fd54a43675d
 
 # Production Config and Docker 2: Least Power and the Dockerfile
 
-The API connects to Postgres as the user that owns every table: one missed SQL injection, one bug, one stolen password, and whoever holds it can `DROP TABLE orders`. And the program still runs from `go run` with the whole toolchain in the room. What would each program actually need if all it could do was its own job?
+**Least power means every part of the system holds only the permissions its job needs: the app's database user can read and write rows but cannot change the schema, the migrator that owns the tables runs as its own short step, and the shipped image contains the program and nothing else — no shell, no package manager, no secrets.**
 
 ## Before you start
 <!-- bite: 33283909-a31c-44e6-b18a-dc8ac002de9e -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What least power is
 <!-- bite: df862c44-bba0-4647-afd5-62ae9c5744bc -->
 
-**Least power means every part of the system holds only the permissions its job needs: the app's database user can read and write rows but cannot change the schema, the migrator that owns the tables runs as its own short step, and the shipped image contains the program and nothing else — no shell, no package manager, no secrets.** If a piece is compromised, what it can reach is already decided, and it's small.
+The API connects to Postgres as the user that owns every table: one missed SQL injection, one bug, one stolen password, and whoever holds it can `DROP TABLE orders`. And the program still runs from `go run` with the whole toolchain in the room. What would each program actually need if all it could do was its own job? If a piece is compromised, what it can reach is already decided, and it's small.
 
 This is part 2 of 3. [[backend/frameworks/net-http/08-production/085-production-config-and-docker-1|Production Config and Docker 1]] checked the settings and the shutdown. This part shrinks what each program can do and what it ships in. [[backend/frameworks/net-http/08-production/087-production-config-and-docker-3|Production Config and Docker 3]] starts the whole system with one command.
 

@@ -4,7 +4,7 @@ id: 02743c98-536e-4fe4-9142-8fe77e51332c
 
 # Multiplayer and Networking
 
-Ada is in Lagos and her friend is in Abuja, playing Market Maze together. A message between them takes 50 ms each way. So whose screen shows where the goat really is?
+**Multiplayer networking is the code that lets players on different computers share one game.**
 
 ## Before you start
 <!-- bite: 2a6cb570-f2ac-4e23-bf1f-7bd6944a7d3e -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What multiplayer networking is
 <!-- bite: 03fbd1c6-825c-4eac-a933-b21da4cf2874 -->
 
-**Multiplayer networking** is the code that lets players on different computers share one game. The hard part isn't sending the data; it's that data takes time to travel. At 50 ms each way, everything you hear about other players is at least 50 ms old. **No two players ever share the same "now"**, and every technique in this lesson is a way of hiding that.
+Ada is in Lagos and her friend is in Abuja, playing Market Maze together. A message between them takes 50 ms each way. So whose screen shows where the goat really is? The hard part isn't sending the data; it's that data takes time to travel. At 50 ms each way, everything you hear about other players is at least 50 ms old. **No two players ever share the same "now"**, and every technique in this lesson is a way of hiding that.
 
 ## Think of it like this
 <!-- bite: 38c66d84-654c-45a1-8bd3-f85723a31967 -->

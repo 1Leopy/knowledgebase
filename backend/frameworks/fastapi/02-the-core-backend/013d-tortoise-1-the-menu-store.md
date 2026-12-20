@@ -4,7 +4,7 @@ id: 7a439dd0-c35a-44e1-b4b4-40e88112132b
 
 # Optional 013d: Tortoise 1 — The Menu Store
 
-Second pair of the detour, opposite philosophy: no session, no Core expressions — models that save themselves, querysets you await, on the same asyncpg underneath. Same protocol, same boundary discipline.
+**The Tortoise menu store is a `TortoiseMenuRepository` whose methods call model querysets (`Dish.all()`, `Dish.get_or_none(...)`, `Dish.create(...)`) instead of SQL strings or Core expressions.**
 
 ## Before you start
 <!-- bite: 98b48a60-a682-4cfd-8c8f-8933d64f614f -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What the Tortoise menu store is
 <!-- bite: 93cdfc4d-6bca-4cad-910d-1d316d4bb087 -->
 
-A `TortoiseMenuRepository` whose methods call model querysets (`Dish.all()`, `Dish.get_or_none(...)`, `Dish.create(...)`) instead of SQL strings or Core expressions, mapping model instances to `Dish` at the boundary. Tortoise is an **ActiveRecord** ORM: the model instance knows how to save itself (`await dish.save()`), there is no session and no unit of work, and every queryset is a lazy awaitable that executes when awaited. Underneath, it runs on asyncpg — the same driver as the main track, through its own connection handling.
+Second pair of the detour, opposite philosophy: no session, no Core expressions — models that save themselves, querysets you await, on the same asyncpg underneath. Same protocol, same boundary discipline. It maps model instances to `Dish` at the boundary. Tortoise is an **ActiveRecord** ORM: the model instance knows how to save itself (`await dish.save()`), there is no session and no unit of work, and every queryset is a lazy awaitable that executes when awaited. Underneath, it runs on asyncpg — the same driver as the main track, through its own connection handling.
 
 ## Where we stopped
 <!-- bite: b1f6f216-b683-46a2-8dc4-f97959d6b2ea -->

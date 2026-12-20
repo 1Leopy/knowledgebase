@@ -4,7 +4,7 @@ id: 0d30d784-ae7e-4e67-98b2-70eb3e1cd827
 
 # Frame Time and Delta Time
 
-The loop redraws the world many times a second. But how many? It differs on every computer, and that breaks any game that ignores it.
+**Delta time, written `dt`, is how much time passed since the last frame, in seconds.**
 
 ## Before you start
 <!-- bite: 51a51ff8-86e9-403d-a138-6166f71a8585 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What delta time is
 <!-- bite: 75cb41c3-f414-4cfc-9c65-b90f7444b13c -->
 
-**Delta time**, written `dt`, is how much time passed since the last frame, in seconds. "Delta" is the Greek letter Δ that scientists use for "change in", so delta time is "the change in time".
+The loop redraws the world many times a second. But how many? It differs on every computer, and that breaks any game that ignores it. "Delta" is the Greek letter Δ that scientists use for "change in", so delta time is "the change in time".
 
 At 60 frames a second each frame is about 1/60 s, so `dt` ≈ 0.0167. At 144 frames a second it's about 0.0069. When the computer is busy, one frame might take 0.1 s. A game that multiplies every speed by `dt` moves the same distance per **second**, however many frames that second holds.
 

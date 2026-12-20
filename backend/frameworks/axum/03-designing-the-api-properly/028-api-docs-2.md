@@ -4,7 +4,7 @@ id: 1bbbb89c-85ab-4c1c-80db-887944d12ff0
 
 # API Docs with OpenAPI 2: Building, Serving and Checking the Document
 
-[[backend/frameworks/axum/03-designing-the-api-properly/027-api-docs-1|API Docs 1]] gave every v2 body a schema derived from its real type. But a schema alone says nothing about where routes live, what they take, or how they fail. How do the routes join the document — and how do you know the document still tells the truth?
+**An OpenAPI document holds every operation of an API — its path and method, its parameters, its request and response bodies, its failures and its security — in one machine-readable file that serves people (a docs page) and programs (generated clients) from the same source.**
 
 ## Before you start
 <!-- bite: 0e4c6edf-db7a-44e8-8164-9107bfb30a99 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an OpenAPI document holds
 <!-- bite: f31ef366-078b-4250-b096-93419e0b82db -->
 
-**An OpenAPI document holds every operation of an API — its path and method, its parameters, its request and response bodies, its failures and its security — in one machine-readable file that serves people (a docs page) and programs (generated clients) from the same source.**
+[[backend/frameworks/axum/03-designing-the-api-properly/027-api-docs-1|API Docs 1]] gave every v2 body a schema derived from its real type. But a schema alone says nothing about where routes live, what they take, or how they fail. How do the routes join the document — and how do you know the document still tells the truth?
 
 This is part 2 of 2. We describe the nine v2 operations, gather paths and schemas into one document, serve it at `/v2/openapi.json` and `/v2/docs`, and test that every documented operation is a real route.
 

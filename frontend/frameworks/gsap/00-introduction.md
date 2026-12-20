@@ -11,6 +11,8 @@ id: 859e3baf-5eea-435c-b263-0ead490ee64b
 
 The next lesson, 01 — Installing and Setting Up GSAP, is planned around installing GSAP and its free plugins in a Vite and a Next.js project, registering plugins once, and a first tween that proves it works.
 
+By the end of this lesson you can:
+
 - say what GSAP is for, in your own words;
 - name the route through this subject, from setting up to performance;
 - say what you will build: timed, sequenced animation on a real page;
@@ -19,7 +21,7 @@ The next lesson, 01 — Installing and Setting Up GSAP, is planned around instal
 ## What GSAP is
 <!-- bite: abeb3521-a0d8-4086-9968-fe3e9ea7a721 -->
 
-GSAP is a JavaScript animation engine for tweening any numeric property, with real timeline control — sequencing, scroll-linking and drag physics — beyond what CSS transitions can do alone. Many award-winning websites use it for scroll effects and animated sequences.
+It tweens any numeric property, moving it smoothly from one value to another, and its timelines give sequencing, scroll-linking and drag physics beyond what CSS transitions can do alone. Many award-winning websites use it for scroll effects and animated sequences.
 
 It exists for the cases where a simple transition is not enough control: several movements sequenced precisely, tied to scrolling, or built from reusable plugins. Its style is imperative: you call for a movement, `to`, `from` or `set`, and GSAP carries it out on the target you named.
 

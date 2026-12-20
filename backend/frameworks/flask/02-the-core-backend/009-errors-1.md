@@ -4,7 +4,7 @@ id: 34cca3a3-2d70-4848-a995-2296cb39a9a4
 
 # Errors and Structured Responses 1: One Shape, in Business Words
 
-Every route now checks its input, but our app says "something went wrong" in five different ways. So how should every answer look, good or bad, and how does a service say what went wrong without knowing about HTTP?
+**A structured response means every answer your API gives, good or bad, has the same predictable shape, so a client can handle all of them with one piece of code.**
 
 ## Before you start
 <!-- bite: 039d56ac-e1d0-46a3-80fe-9a120044cea3 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structured responses are
 <!-- bite: e859a68d-8723-4263-b191-5da7e979d47d -->
 
-**A structured response means every answer your API gives, good or bad, has the same predictable shape, so a client can handle all of them with one piece of code.** Error handling is the part of that for bad answers: deciding what each problem is called, which status it gets, what the client is told, and what *only you* get to see in the logs.
+Every route now checks its input, but our app says "something went wrong" in five different ways. So how should every answer look, good or bad, and how does a service say what went wrong without knowing about HTTP? Error handling is the part of that for bad answers: deciding what each problem is called, which status it gets, what the client is told, and what *only you* get to see in the logs.
 
 This is part 1 of 2. Here we choose the two shapes and teach the services to throw errors in business words. In part 2 one handler turns those errors into the shapes — including the errors Flask itself raises before your view ever runs.
 

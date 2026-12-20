@@ -4,7 +4,7 @@ id: bcd59356-0dbe-4736-9e15-3f42e9ea9626
 
 # Authorization 2: Whose Order Is It?
 
-Part 1 checked roles at the door, but Ada can still read Bayo's order by counting — because a route check runs before the order is loaded. So where does the ownership check live, and what should each kind of "no" say?
+**An ownership check is deciding, where the thing itself is loaded, whether this actor may touch *this* object — not just whether their role may do this kind of thing.**
 
 ## Before you start
 <!-- bite: e38b5c52-b6a0-4253-a93d-b703e64816bb -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What an ownership check is
 <!-- bite: 13dcaa13-6e06-4609-b632-48fa7c371a7f -->
 
-**An ownership check is deciding, where the thing itself is loaded, whether this actor may touch *this* object — not just whether their role may do this kind of thing.** Roles are checked at the route; ownership must wait for the object, so it lives in the service, and every caller — REST, GraphQL, a job — goes through it. This is part 2 of 2.
+Part 1 checked roles at the door, but Ada can still read Bayo's order by counting — because a route check runs before the order is loaded. So where does the ownership check live, and what should each kind of "no" say? Roles are checked at the route; ownership must wait for the object, so it lives in the service, and every caller — REST, GraphQL, a job — goes through it. This is part 2 of 2.
 
 ## Where we stopped
 <!-- bite: 86d203cd-c00a-485c-b61e-6930353568ce -->
