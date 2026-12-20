@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+SPB = "mathematics/05-probability-statistics/06-stochastic-processes/ssg-411-question-bank#"
+PAPERS.update({
+  "SSG 411": [("2025/26 paper", SPB + "2025/26 paper"), ("2024/25 paper", SPB + "2024/25 paper"),
+              ("2023/24 paper", SPB + "2023/24 paper"), ("2021/22 paper", SPB + "2021/22 paper")],
+})
