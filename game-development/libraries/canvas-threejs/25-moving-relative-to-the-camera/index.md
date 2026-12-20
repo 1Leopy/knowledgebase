@@ -4,7 +4,7 @@ id: 16450d73-1683-4b0b-a03f-599fced6124a
 
 # Moving Relative to the Camera
 
-The camera can swing all the way round Ada. So when you press W, which way should she walk?
+**`controller.ts` makes W mean "away from the camera", whichever way the camera points.**
 
 ## Before you start
 <!-- bite: 64e311cb-ee0f-4c00-aebb-c24d17c1d515 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What controller.ts is
 <!-- bite: d7a3c748-70c8-4055-af47-8a51d4b385d8 -->
 
-`controller.ts` makes W mean "away from the camera", whichever way the camera points. It takes the camera's yaw, works out the camera's **forward** and **right** directions along the floor, and adds them up from the keys: W and S along forward, D and A along right. Then it normalises the sum, so W and D together are no faster than W alone. `walk` moves Ada along that direction for one step, and `facingYaw` gives the turn that points her model the same way.
+The camera can swing all the way round Ada. So when you press W, which way should she walk? `controller.ts` takes the camera's yaw, works out the camera's **forward** and **right** directions along the floor, and adds them up from the keys: W and S along forward, D and A along right. Then it normalises the sum, so W and D together are no faster than W alone. `walk` moves Ada along that direction for one step, and `facingYaw` gives the turn that points her model the same way.
 
 ## Where we stopped
 <!-- bite: c2ad6d9a-30a4-497b-80a0-68516d10c87d -->

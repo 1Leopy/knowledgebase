@@ -4,7 +4,7 @@ id: d943c0fd-52c2-48f1-9d7f-7974d9155780
 
 # Collisions 1: Boxes That Overlap
 
-Ada walks through the rooftops as if they were painted on. First the game must know when two boxes touch.
+**`collide.ts` starts with a `Box` type (top-left x, y, width, height) and two functions: `overlaps`, true only when the boxes overlap on both axes, and `overlapAmount`, how far they overlap on each.**
 
 ## Before you start
 <!-- bite: 71e241c8-c75f-4eee-9825-34d23b18da80 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What collide.ts is
 <!-- bite: 3042a9f1-2aaf-4c6d-b1ff-d88f4da6b038 -->
 
-`collide.ts` starts with a `Box` type (top-left x, y, width, height) and two functions: `overlaps`, true only when the boxes overlap on both axes, and `overlapAmount`, how far they overlap on each. In the next lesson it grows the functions that move Ada through the tiles.
+Ada walks through the rooftops as if they were painted on. First the game must know when two boxes touch. In the next lesson it grows the functions that move Ada through the tiles.
 
 ## Where we stopped
 <!-- bite: 6f452681-d87f-494f-ac2d-47cf42870766 -->

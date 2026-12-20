@@ -4,7 +4,7 @@ id: 225e7509-7ef4-4b01-ad76-8bab221166a5
 
 # Crates and a Physics Engine
 
-Stalls never move, so a few lines of our own maths stopped Ada. How do we get crates of oranges that fall, tumble, stack and get knocked over?
+**Rapier is a physics engine written in Rust, with a JavaScript version.**
 
 ## Before you start
 <!-- bite: e411a520-f996-4aaa-a56b-d9414d4deadc -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Rapier is
 <!-- bite: 852818d1-d017-436c-8bc7-d4ae7c7e67e3 -->
 
-**Rapier** is a physics engine written in Rust, with a JavaScript version. You tell it about **bodies** (things that can move) and **colliders** (their shapes), and each time you call `world.step()` it moves the bodies forward 1/60 s: gravity, contacts, friction, bounces and toppling. It knows nothing about Three.js. Rapier holds where things are; Three.js draws them there.
+Stalls never move, so a few lines of our own maths stopped Ada. How do we get crates of oranges that fall, tumble, stack and get knocked over? You tell it about **bodies** (things that can move) and **colliders** (their shapes), and each time you call `world.step()` it moves the bodies forward 1/60 s: gravity, contacts, friction, bounces and toppling. It knows nothing about Three.js. Rapier holds where things are; Three.js draws them there.
 
 Writing tumbling boxes ourselves would mean rotation, stacking and friction, weeks of work. This is the point where an engine earns its place.
 

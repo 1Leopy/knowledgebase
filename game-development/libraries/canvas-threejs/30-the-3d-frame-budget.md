@@ -4,7 +4,7 @@ id: 97849203-d399-45db-a5ec-61ea7186b3ea
 
 # The 3D Frame Budget
 
-Market Maze plays well on a laptop. Will it still run smoothly on a cheap phone, and how would we know?
+**The frame budget is the 16.67 ms each frame has, at 60 frames a second, for everything: the game's steps, the physics, and drawing.**
 
 ## Before you start
 <!-- bite: e8bebdaa-7ac0-475a-a6bf-8186ff40fd6c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the frame budget is
 <!-- bite: a8a89be4-0b03-4daa-afd9-94a22a388e65 -->
 
-At 60 frames a second, each frame has 1000 / 60 = 16.67 ms for everything: the game's steps, the physics, and drawing. That's the **frame budget**. Go over it and the game drops frames, and the player feels it as stutter.
+Market Maze plays well on a laptop. Will it still run smoothly on a cheap phone, and how would we know? That number is 1000 / 60. Go over it and the game drops frames, and the player feels it as stutter.
 
 In 3D, a big cost is the **draw call**: each time the CPU tells the GPU "draw this mesh", there's a fixed overhead, whatever the mesh's size. Our market makes one call per stall, 63 calls for 63 identical boxes.
 

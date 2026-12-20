@@ -4,7 +4,7 @@ id: 161bfe3d-a045-4a6e-8bea-ce1ce70105a6
 
 # Screens, Menus and the HUD
 
-The game starts on load and never ends. How do we add a title, pause and endings as one small module?
+**`modes.ts` is the core lesson's table as code: a `Mode` type, a `GameEvent` type, a `NEXT` table, and `next(mode, event)`, which returns the new mode or the same one if the event means nothing here.**
 
 ## Before you start
 <!-- bite: 32b7c4fc-df74-476e-8cbc-07a003f51506 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What modes.ts is
 <!-- bite: aa8fc73a-a8fb-4082-ba6a-3114dc2352d6 -->
 
-`modes.ts` is the core lesson's table as code: a `Mode` type, a `GameEvent` type, a `NEXT` table, and `next(mode, event)`, which returns the new mode or the same one if the event means nothing here. `simulates(mode)` says whether the world moves.
+The game starts on load and never ends. How do we add a title, pause and endings as one small module? `simulates(mode)` says whether the world moves.
 
 ## Where we stopped
 <!-- bite: f2a6a37d-454e-4557-ad65-26ae0cb72732 -->

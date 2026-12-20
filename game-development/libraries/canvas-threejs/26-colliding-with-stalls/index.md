@@ -4,7 +4,7 @@ id: b2e4691a-f261-4ce9-bcd1-8b48819b717b
 
 # Colliding with Stalls
 
-Ada walks straight through the stalls. Rooftop Runner stopped Ada with boxes against boxes. What changes when she's round and walks in any direction?
+**`collide3d.ts` stops Ada at stalls by treating her, seen from above, as a circle and each stall as a box, and pushing her out when they overlap.**
 
 ## Before you start
 <!-- bite: 58e027f1-a002-4d54-a98e-d9485fdb400d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What collide3d.ts is
 <!-- bite: 1dcb0c55-2b36-4d5a-b686-0719438866b1 -->
 
-From above, Ada is a **circle** of radius 0.4 m and each stall is a 2 m **box**. `pushOut` finds the point of the box nearest Ada's centre. If that point is closer than 0.4 m, she overlaps, so it pushes her straight away from that point until the gap is exactly 0.4 m. Against a stall's side that's a straight push back; at a corner it's a diagonal one, which is why she slides round corners instead of catching on them.
+Ada walks straight through the stalls. Rooftop Runner stopped Ada with boxes against boxes. What changes when she's round and walks in any direction? From above, Ada is a **circle** of radius 0.4 m and each stall is a 2 m **box**. `pushOut` finds the point of the box nearest Ada's centre. If that point is closer than 0.4 m, she overlaps, so it pushes her straight away from that point until the gap is exactly 0.4 m. Against a stall's side that's a straight push back; at a corner it's a diagonal one, which is why she slides round corners instead of catching on them.
 
 `collideWithMarket` checks only the 3 × 3 cells around Ada, since a stall further away can't be touching her.
 

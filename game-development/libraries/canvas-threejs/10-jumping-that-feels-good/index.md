@@ -4,7 +4,7 @@ id: e78c9af2-3ead-4b4d-a948-81bb98b27e0a
 
 # Jumping That Feels Good
 
-Ada only jumps with her feet on a roof: correct, and mean. Next, the three forgiving rules.
+**The final `player.ts` adds three forgiving rules to Ada's jump: coyote time, a jump buffer and a variable jump height.**
 
 ## Before you start
 <!-- bite: 4521d189-09d6-4102-b214-e208156f0e85 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What changes in player.ts
 <!-- bite: dd9b99c5-fede-4a59-9de4-fe53d4baa12c -->
 
-`Player` gains three fields: `coyote` (steps of grace left since she was on the ground), `buffer` (steps a jump press is remembered) and `facing` (1 right, −1 left). The jump rule becomes "a remembered press and recent ground, together", and a release while rising halves `vy`. This is the final `player.ts`; nothing else in it changes for the rest of the game.
+Ada only jumps with her feet on a roof: correct, and mean. Next, the three forgiving rules. `Player` gains three fields: `coyote` (steps of grace left since she was on the ground), `buffer` (steps a jump press is remembered) and `facing` (1 right, −1 left). The jump rule becomes "a remembered press and recent ground, together", and a release while rising halves `vy`. This is the final `player.ts`; nothing else in it changes for the rest of the game.
 
 ## Where we stopped
 <!-- bite: 06a0eabd-a4f7-4620-89ff-c8b150013f6a -->

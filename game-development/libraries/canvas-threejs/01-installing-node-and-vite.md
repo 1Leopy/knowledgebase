@@ -4,7 +4,7 @@ id: acfe731d-e293-4be1-b50c-652c3d4a1ff2
 
 # Installing Node and Vite
 
-Before we draw a single frame of Rooftop Runner, the computer needs Node, a fresh Vite project and an editor that understands TypeScript. How do we set that up so it works the same on Windows, macOS and Linux?
+**We're installing Node, which runs JavaScript and TypeScript outside the browser, Vite, which makes the project and serves the game while you work, and VS Code, the editor.**
 
 ## Before you start
 <!-- bite: 4aa69ff3-a55c-4281-8bdf-cab0775f824f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What we're installing
 <!-- bite: ac08e74f-20f1-4f8d-97fe-670eec2b25a2 -->
 
-Three things. **Node** runs JavaScript and TypeScript outside the browser; we use it for the tools and for the lab tests, and it brings **npm**, which installs packages. **Vite** makes the project and serves the game to the browser while you work, reloading the page each time you save. **VS Code** is the editor; it understands TypeScript without any extension.
+Before we draw a single frame of Rooftop Runner, the computer needs Node, a fresh Vite project and an editor that understands TypeScript. How do we set that up so it works the same on Windows, macOS and Linux? **Node** runs JavaScript and TypeScript outside the browser; we use it for the tools and for the lab tests, and it brings **npm**, which installs packages. **Vite** makes the project and serves the game to the browser while you work, reloading the page each time you save. **VS Code** is the editor; it understands TypeScript without any extension.
 
 The game itself runs in the browser, so there is nothing to install for drawing: the canvas, and later Three.js, come with the page.
 

@@ -4,7 +4,7 @@ id: 4f56d3b0-1b83-49a3-994a-05a112803e13
 
 # Your First Frame
 
-Every game is a picture redrawn many times a second. So where do we draw the first one? On a canvas.
+**A canvas is a rectangle of pixels on a web page that your code can paint on.**
 
 ## Before you start
 <!-- bite: 73581eec-d844-493c-b202-70988f4744a5 -->
@@ -19,7 +19,7 @@ After this lesson you will be able to:
 ## What a canvas is
 <!-- bite: 23929020-1a77-49c5-8511-9aca0cbbde2e -->
 
-A **canvas** is a rectangle of pixels on a web page that your code can paint on. You don't place buttons or text boxes on it the way you would in a normal page; you say "fill this rectangle blue" and the pixels change. That's exactly what a game wants: full control of every pixel, every frame.
+Every game is a picture redrawn many times a second. So where do we draw the first one? On a canvas. You don't place buttons or text boxes on it the way you would in a normal page; you say "fill this rectangle blue" and the pixels change. That's exactly what a game wants: full control of every pixel, every frame.
 
 Our game, **Rooftop Runner**, will be 640 pixels wide and 352 high. That's 20 tiles of 32 pixels across and 11 down, which is why the height isn't a rounder number. By the end of this lesson the canvas will show a sky and Ada, drawn for now as a small blue box.
 

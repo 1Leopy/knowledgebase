@@ -4,7 +4,7 @@ id: 1b4f1fe8-2805-4ea8-8ccd-c5ad4c046313
 
 # Installing a C Compiler and raylib
 
-Before we write a line of Rooftop Runner in C, the computer needs a compiler, the raylib library, and a way for the compiler to find raylib. How do we set that up on Windows, macOS and Linux?
+**We're installing a C compiler (`gcc` or `clang`) and raylib, a small C library that opens a window, draws 2D and 3D, plays sound and reads input, and setting things up so the compiler can find raylib.**
 
 ## Before you start
 <!-- bite: adf308f2-4840-4562-bcc0-fb50b6ab2af2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What we're installing
 <!-- bite: 48eac888-c4c1-4207-8dc3-4d1144117a81 -->
 
-C code has to be **compiled** into a program before it runs, so we need a **compiler** (`gcc` or `clang`). **raylib** is a small C library that opens a window, draws 2D and 3D, plays sound and reads input. When we compile the game, the compiler needs raylib's **header** (`raylib.h`, the list of its functions) and the **linker** needs raylib's compiled code. **pkg-config** is a small tool that tells the compiler where both are.
+Before we write a line of Rooftop Runner in C, the computer needs a compiler, the raylib library, and a way for the compiler to find raylib. How do we set that up on Windows, macOS and Linux? C code has to be **compiled** into a program before it runs, so we need a **compiler** (`gcc` or `clang`). **raylib** is a small C library that opens a window, draws 2D and 3D, plays sound and reads input. When we compile the game, the compiler needs raylib's **header** (`raylib.h`, the list of its functions) and the **linker** needs raylib's compiled code. **pkg-config** is a small tool that tells the compiler where both are.
 
 ## Seeing the set-up
 <!-- bite: 7a9cf50f-3200-4410-b0cc-7dfd0025d218 -->

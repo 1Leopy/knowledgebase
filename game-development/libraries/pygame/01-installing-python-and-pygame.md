@@ -4,7 +4,7 @@ id: d640d6a3-420e-48b6-aeb9-2e3aa8a3e889
 
 # Installing Python and Pygame
 
-Before we write a line of Rooftop Runner, the computer needs Python, Pygame and an editor that knows about both. How do we set that up so it works the same on Windows, macOS and Linux?
+**We're installing Python, which runs our code, Pygame, the library that opens a window, draws, plays sound and reads the keyboard, and a virtual environment to keep them together.**
 
 ## Before you start
 <!-- bite: ea69c17f-3e53-4395-ad25-bf323907d90d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What we're installing
 <!-- bite: c72a69ca-9290-47d4-8451-d1a8d4efb005 -->
 
-Three things. **Python** runs our code. **Pygame** is the library that opens a window, draws, plays sound and reads the keyboard; we use **pygame-ce**, the community edition, which is the same library kept more actively up to date (you still write `import pygame`). A **virtual environment** is a folder inside the project that holds its own packages, so this game's Pygame never clashes with any other project.
+Before we write a line of Rooftop Runner, the computer needs Python, Pygame and an editor that knows about both. How do we set that up so it works the same on Windows, macOS and Linux? **Python** runs our code. **Pygame** is the library that opens a window, draws, plays sound and reads the keyboard; we use **pygame-ce**, the community edition, which is the same library kept more actively up to date (you still write `import pygame`). A **virtual environment** is a folder inside the project that holds its own packages, so this game's Pygame never clashes with any other project.
 
 ## Seeing the set-up
 <!-- bite: 0ac0eac7-d3b7-4959-b504-5d71d948d26c -->

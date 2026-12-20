@@ -4,7 +4,7 @@ id: 5c8c48dd-337f-43c4-8b2c-6c7cd3d46e0c
 
 # Meshes, Materials and Lights
 
-Every face of the market is coloured by the way it points. How do we light it like a real place, with a sun and shadows under the stalls?
+**`light.ts` does one sum: how much of a surface's colour shows.**
 
 ## Before you start
 <!-- bite: 1cbf0cee-57c1-49cc-9660-d4fe56525ee4 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What light.ts is
 <!-- bite: 8b20c297-ce09-495e-b051-b09ba88338fb -->
 
-`light.ts` does one sum: how much of a surface's colour shows. **Lambert lighting** says a face is as bright as it is turned towards the light: 1 when it faces the sun head-on, 0 when it is side-on or turned away. That number is the dot product of the face's normal (the direction it faces) and the direction to the light.
+Every face of the market is coloured by the way it points. How do we light it like a real place, with a sun and shadows under the stalls? **Lambert lighting** says a face is as bright as it is turned towards the light: 1 when it faces the sun head-on, 0 when it is side-on or turned away. That number is the dot product of the face's normal (the direction it faces) and the direction to the light.
 
 A face turned away would be pure black, and real places are never that dark, because light bounces off everything. So we add a floor, **ambient** light, of 0.25: `shade = 0.25 + 0.75 × lambert`. Three.js's `MeshLambertMaterial` with an ambient light and a sun works out roughly the same sum for every pixel.
 
