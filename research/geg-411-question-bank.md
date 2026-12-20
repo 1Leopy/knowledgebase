@@ -11,7 +11,7 @@ Past questions for GEG 411 Technical Communications, with model answers. Each qu
 
 **Paper format:** 60 minutes to 2 hours. 2021/22: any three of four. 2023/24 and 2024/25: Question 1 and any other one. 2025/26: Section A (Question 1 and any two others) and Section B (objective questions).
 
-**What comes up every year:** a scenario that asks for a report outline or a professional message; audience analysis; referencing and plagiarism; and, since 2023/24, crisis and public communication (outages, recalls, a factory fire), which has no lesson in the vault yet.
+**What comes up every year:** a scenario that asks for a report outline or a professional message; audience analysis; referencing and plagiarism; and, since 2023/24, crisis and public communication (outages, recalls, a factory fire).
 
 ---
 
@@ -140,7 +140,7 @@ The options marked on the scanned paper, with the lesson for each. Question 15 i
 
 ### Question 2
 
-- **(a)** Identify and rank the key stakeholders by urgency and importance, with your rationale. **(b)** Give a strategy to address misinformation on social media: key messages, tone and channels. → (no lesson yet: crisis and public communication is waiting for a decision on which subject it belongs in)
+- **(a)** Identify and rank the key stakeholders by urgency and importance, with your rationale. **(b)** Give a strategy to address misinformation on social media: key messages, tone and channels. → [[english-writing/29a-crisis-and-public-communication|Crisis and Public Communication]]
 
   <details><summary>Check</summary>
 
@@ -186,7 +186,7 @@ The options marked on the scanned paper, with the lesson for each. Question 15 i
 
 ### Question 2
 
-- A critical software update caused a widespread outage affecting millions. **(i)** How should the engineering team communicate with the public and stakeholders? (10) **(ii)** What are the consequences of failing to communicate effectively? (5) **(iii)** Draft a press release. (15) → (no lesson yet: crisis and public communication is waiting for a decision on which subject it belongs in)
+- A critical software update caused a widespread outage affecting millions. **(i)** How should the engineering team communicate with the public and stakeholders? (10) **(ii)** What are the consequences of failing to communicate effectively? (5) **(iii)** Draft a press release. (15) → [[english-writing/29a-crisis-and-public-communication|Crisis and Public Communication]]
 
   <details><summary>Check</summary>
 
@@ -196,7 +196,7 @@ The options marked on the scanned paper, with the lesson for each. Question 15 i
 
 ### Question 3
 
-- A safety issue requires a product recall. **(i)** How should the company communicate the recall and ensure safety? (10) **(ii)** Give two ethical considerations. (5) **(iii)** Draft a press release that builds trust with anxious or angry customers. (15) → (no lesson yet: crisis and public communication is waiting for a decision on which subject it belongs in)
+- A safety issue requires a product recall. **(i)** How should the company communicate the recall and ensure safety? (10) **(ii)** Give two ethical considerations. (5) **(iii)** Draft a press release that builds trust with anxious or angry customers. (15) → [[english-writing/29a-crisis-and-public-communication|Crisis and Public Communication]]
 
   <details><summary>Check</summary>
 
@@ -206,7 +206,7 @@ The options marked on the scanned paper, with the lesson for each. Question 15 i
 
 ### Question 4
 
-- A nationwide grid failure leaves much of Lagos without power. The distribution company's post reads: "We are aware of the ongoing power outage affecting various parts of Lagos. Our team is working diligently to identify the cause and restore power as soon as possible. We apologize for any inconvenience caused." Customers complain of no restoration time, no updates and poor transparency. **(i)** Give the strengths and weaknesses of the post. (10) **(ii)** Give strategies to improve the communication. (10) **(iii)** Draft a revised post. (10) → (no lesson yet: crisis and public communication is waiting for a decision on which subject it belongs in)
+- A nationwide grid failure leaves much of Lagos without power. The distribution company's post reads: "We are aware of the ongoing power outage affecting various parts of Lagos. Our team is working diligently to identify the cause and restore power as soon as possible. We apologize for any inconvenience caused." Customers complain of no restoration time, no updates and poor transparency. **(i)** Give the strengths and weaknesses of the post. (10) **(ii)** Give strategies to improve the communication. (10) **(iii)** Draft a revised post. (10) → [[english-writing/29a-crisis-and-public-communication|Crisis and Public Communication]]
 
   <details><summary>Check</summary>
 

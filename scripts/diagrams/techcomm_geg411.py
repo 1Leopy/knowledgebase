@@ -73,6 +73,47 @@ office or on site. Client meetings and site visits still need full business dres
 is to keep a professional image while letting staff work in comfort. Please speak to your line manager if
 you are unsure what to wear."""
 
+PRESS_RELEASE = """FOR IMMEDIATE RELEASE
+
+Brightline payments restored after faulty update; full service expected by 6 p.m. today
+
+LAGOS, 12 March 2026. A software update that Brightline Systems released at 7:40 a.m. today stopped its mobile app
+and card payments for about two million customers. We withdrew the update at 10:30 a.m., and payments resumed at
+11:15 a.m. Some customers may still see delays, and we expect full service by 6 p.m. today.
+
+No customer data was lost or exposed. Payments that failed during the outage were not charged, and any double
+charge will be reversed automatically within 48 hours.
+
+What customers should do: retry failed payments after 6 p.m.; check the live status page; call our 24-hour
+helpline on 0800 000 0000 if a charge has not been reversed by Saturday.
+
+"We are sorry for the disruption this caused to your day. We have paused all further updates until we know
+exactly why our tests missed this fault," said Brightline's Chief Technology Officer.
+
+Next update: 2 p.m. today, on our website and social media accounts.
+
+About Brightline Systems: Brightline provides payment and mobile banking software to banks in West Africa.
+
+Media contact: Press Office, 0800 000 0001.
+
+###"""
+
+OUTAGE_POST = """Power outage update, 3:00 p.m. A collapse of the national grid at 1:40 p.m. has cut supply to Ikeja,
+Surulere, Yaba and Lekki. It is not a fault in your home. Our engineers are working with the grid operator, and we
+expect to restore power in stages between 6 p.m. and 10 p.m. tonight. We are sorry for the disruption. Please switch
+off sensitive appliances so they are safe when power returns. Next update: 5:00 p.m., here and by SMS. Need help?
+Call 0800 000 0000 or reply with your area. #PowerUpdate"""
+
+ORIGINAL_POST = ("We are aware of the ongoing power outage affecting various parts of Lagos. Our team is working "
+                 "diligently to identify the cause and restore power as soon as possible. We apologize for any "
+                 "inconvenience caused.")
+
+STAKEHOLDERS = [("Employees", 5, 5, "safety and jobs; they also talk to the media"),
+                ("Regulators", 5, 4, "legal duty: the mandatory safety report"),
+                ("International client", 4, 4, "contract and revenue at risk in two weeks"),
+                ("Investors", 3, 3, "want updates; follow the client and the regulator"),
+                ("Media and public", 3, 2, "misinformation to correct; reached through the rest")]
+
 
 def check_texts():
     body = EXTENSION_EMAIL.split('\n\n', 1)[1].rsplit('\n\nYours sincerely', 1)[0]
@@ -87,6 +128,23 @@ def check_texts():
     assert 84 / 24 == 3.5
     # english-writing/29 your turn: 3,000 against 1,800 hours is two-thirds longer
     assert abs(3000 / 1800 - 1 - 2 / 3) < 1e-12
+    # english-writing/29a: the press release keeps its parts in order and stays short; the revised post answers
+    # every complaint about the original and stays short enough for a social post
+    order = ['FOR IMMEDIATE RELEASE', 'LAGOS, 12 March 2026', 'What customers should do', 'said', 'Next update',
+             'About Brightline', 'Media contact', '###']
+    pos = [PRESS_RELEASE.index(k) for k in order]
+    assert pos == sorted(pos)
+    assert words(PRESS_RELEASE) <= 260, words(PRESS_RELEASE)
+    for must in ('grid', 'Ikeja', 'between 6 p.m. and 10 p.m.', 'Next update', 'Call', 'sorry'):
+        assert must in OUTAGE_POST, must
+    assert words(OUTAGE_POST) <= 100, words(OUTAGE_POST)
+    for missing in ('grid', 'p.m.', 'Next update', 'Call'):
+        assert missing not in ORIGINAL_POST
+    # stakeholder ranking: by urgency, then impact; employees first, media last
+    ranked = sorted(STAKEHOLDERS, key=lambda r: (-r[1], -r[2]))
+    assert [r[0] for r in ranked] == [r[0] for r in STAKEHOLDERS]
+    # timeline in the press release: withdrawn 3 h 50 min after release, payments back 45 min later
+    assert (10 * 60 + 30) - (7 * 60 + 40) == 170 and (11 * 60 + 15) - (10 * 60 + 30) == 45
 
 
 # ================================================================ drawing helpers
@@ -305,6 +363,53 @@ def draw_proposal():
     s.text(360, 482, 'The executive summary is written last but read first: purpose, solution, benefits, cost, ask.',
            size=12, color=GREY)
     s.save('geg411-proposal.svg', RES)
+
+
+def draw_stakeholders():
+    s = Svg(720, 340, 'Ranking the stakeholders after the factory fire of 2024/25 Case A: employees and regulators '
+                      'first (urgent, and safety or the law is at stake), then the international client, investors, '
+                      'and the media and public. Bars show urgency (dark) and impact (light), each out of 5')
+    s.text(30, 30, 'Rank', size=12, color=GREY, anchor='start', weight='bold')
+    s.text(90, 30, 'Stakeholder', size=12, color=GREY, anchor='start', weight='bold')
+    s.text(290, 30, 'Urgency and impact (out of 5)', size=12, color=GREY, anchor='start', weight='bold')
+    cols = [RED, ORANGE, BLUE, PURPLE, GREEN]
+    for i, (name, urg, imp, why) in enumerate(STAKEHOLDERS):
+        y = 50 + 56 * i
+        c = cols[i]
+        s.circle(45, y + 18, 14, c)
+        s.text(45, y + 23, str(i + 1), size=13, color='#ffffff', weight='bold')
+        s.text(90, y + 16, name, size=13, anchor='start', weight='bold')
+        s.text(90, y + 34, why, size=11, color=GREY, anchor='start')
+        s.rect(400, y + 4, 40 * urg, 12, c)
+        s.rect(400, y + 20, 40 * imp, 12, c, opacity=0.35)
+        s.text(400 + 40 * urg + 6, y + 15, f'urgency {urg}', size=10, color=GREY, anchor='start')
+        s.text(400 + 40 * imp + 6, y + 31, f'impact {imp}', size=10, color=GREY, anchor='start')
+    s.text(360, 332, 'Rank by urgency first, then impact; say why for each. Everyone hears the same facts.', size=12,
+           color=GREY)
+    s.save('geg411-stakeholders.svg', ENG)
+
+
+def draw_press_release():
+    s = Svg(720, 470, 'The parts of a crisis press release, top to bottom: FOR IMMEDIATE RELEASE; headline; dateline and '
+                      'lead paragraph (who, what, when, where, why); impact and what is being done; what customers '
+                      'should do; apology and a quote; next update; About the company; media contact; ### to end')
+    parts = [('FOR IMMEDIATE RELEASE', 'tells editors they may publish now', GREY),
+             ('Headline', 'the news and the fix in one line', INK),
+             ('Dateline + lead paragraph', 'city, date; who, what, when, where, why', BLUE),
+             ('Impact and action', 'who is affected; what is being done, with times', BLUE),
+             ('What customers should do', 'numbered steps, helpline, status page', GREEN),
+             ('Apology and quote', 'a senior person, sincere, no blame', ORANGE),
+             ('Next update', 'a time, and where it will appear', PURPLE),
+             ('About the company', 'two lines of background (boilerplate)', GREY),
+             ('Media contact', 'who journalists call', GREY),
+             ('###', 'the end of the release', GREY)]
+    s.rect(110, 14, 500, 438, '#ffffff', stroke=GREY, width=1.5)
+    for i, (t, sub, c) in enumerate(parts):
+        y = 26 + 42 * i
+        s.rect(126, y, 210, 32, c, opacity=0.13, stroke=c, width=1.3)
+        s.text(231, y + 21, t, size=12, weight='bold')
+        s.text(350, y + 21, sub, size=11, color=GREY, anchor='start')
+    s.save('geg411-press-release.svg', ENG)
 
 
 def main():

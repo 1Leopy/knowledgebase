@@ -81,6 +81,7 @@ Start at lesson 01 and read in order: each lesson uses only what came before. Pa
 27. [[english-writing/27-types-and-goals-of-communication|27 — Types and Goals of Communication]]: the six components of the communication process, the kinds and purposes of communication, and choosing a channel.
 28. [[english-writing/28-interpersonal-communication|28 — Interpersonal Communication]]: talking well one-to-one and in small groups. *Coming soon.*
 29. [[english-writing/29-public-speaking|29 — Public Speaking]]: preparing for the audience, structure, slides, delivery and body language, and handling questions.
+    - [[english-writing/29a-crisis-and-public-communication|29a — Crisis and Public Communication]]: principles, stakeholders, misinformation, press releases, recalls and rewriting a weak public post (GEG 411).
 30. [[english-writing/30-ict-in-language-learning|30 — ICT in Language Learning]]: digital tools for learning and improving a language. *Coming soon.*
 
 

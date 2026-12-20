@@ -219,7 +219,20 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[english-writing/29-public-speaking#Handling questions|Handling questions]]
    - [[english-writing/29-public-speaking#Worked example: ideas for a manager (2021/22)|Worked example: ideas for a manager (2021/22)]]
    - [[english-writing/29-public-speaking#Your turn: a slide headline|Your turn: a slide headline]]
-21. **[[computer-graphics/39-adobe-graphics-packages|Adobe Acrobat]]**
+21. **[[english-writing/29a-crisis-and-public-communication|Crisis and public communication]]**
+   - [[english-writing/29a-crisis-and-public-communication#What crisis communication is|What crisis communication is]]
+   - [[english-writing/29a-crisis-and-public-communication#The principles|The principles]]
+   - [[english-writing/29a-crisis-and-public-communication#Keeping control of the message|Keeping control of the message]]
+   - [[english-writing/29a-crisis-and-public-communication#When communication fails|When communication fails]]
+   - [[english-writing/29a-crisis-and-public-communication#Stakeholders|Stakeholders]]
+   - [[english-writing/29a-crisis-and-public-communication#Worked example 1: ranking stakeholders (2024/25 Case A)|Worked example 1: ranking stakeholders (2024/25 Case A)]]
+   - [[english-writing/29a-crisis-and-public-communication#Correcting misinformation|Correcting misinformation]]
+   - [[english-writing/29a-crisis-and-public-communication#The crisis press release|The crisis press release]]
+   - [[english-writing/29a-crisis-and-public-communication#Worked example 2: a press release for an outage (2023/24 Q2)|Worked example 2: a press release for an outage (2023/24 Q2)]]
+   - [[english-writing/29a-crisis-and-public-communication#Recalls and ethics (2023/24 Q3)|Recalls and ethics (2023/24 Q3)]]
+   - [[english-writing/29a-crisis-and-public-communication#Worked example 3: improving a weak post (2023/24 Q4)|Worked examples]] (2): start at the first and work through all 2
+   - [[english-writing/29a-crisis-and-public-communication#Your turn: a holding statement|Your turn: a holding statement]]
+22. **[[computer-graphics/39-adobe-graphics-packages|Adobe Acrobat]]**
    - [[computer-graphics/39-adobe-graphics-packages#What Adobe graphics packages are|What Adobe graphics packages are]]
    - [[computer-graphics/39-adobe-graphics-packages#Raster editors: Photoshop's job|Raster editors: Photoshop's job]]
    - [[computer-graphics/39-adobe-graphics-packages#Worked example 1: costing a raster image|Worked examples]] (2): start at the first and work through all 2
@@ -229,11 +242,11 @@ Read the topics in order. Under each topic is every part you read, in the order 
    - [[computer-graphics/39-adobe-graphics-packages#The format shelf|The format shelf]]
    - [[computer-graphics/39-adobe-graphics-packages#Worked example 3: three files, three bills|Worked examples]] (2): start at the first and work through all 2
    - [[computer-graphics/39-adobe-graphics-packages#Choosing for engineering jobs|Choosing for engineering jobs]]
-22. **[[computer-graphics/39-adobe-graphics-packages|Adobe Illustrator]]**
+23. **[[computer-graphics/39-adobe-graphics-packages|Adobe Illustrator]]**
    - Taught together with Adobe Acrobat above: the same parts
-23. **[[computer-graphics/39-adobe-graphics-packages|Macromedia]]**
+24. **[[computer-graphics/39-adobe-graphics-packages|Macromedia]]**
    - Taught together with Adobe Acrobat: [[computer-graphics/39-adobe-graphics-packages|read the same lesson]]
-24. **[[engineering-economics/36-capital-budgeting-2|Feasibility studies]]**
+25. **[[engineering-economics/36-capital-budgeting-2|Feasibility studies]]**
    - [[engineering-economics/36-capital-budgeting-2#What project analysis is|What project analysis is]]
    - [[engineering-economics/36-capital-budgeting-2#The five facets of project analysis|The five facets of project analysis]]
    - [[engineering-economics/36-capital-budgeting-2#What each facet looks at|What each facet looks at]]

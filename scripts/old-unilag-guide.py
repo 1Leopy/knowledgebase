@@ -603,6 +603,7 @@ COURSES = [
     ("Technical proposals", ["research/26-technical-proposals"]),
     ("Business emails, memos, agendas and minutes", ["english-writing/18a-memos-netiquette-agendas-and-minutes"]),
     ("Presentations and public speaking", ["english-writing/29-public-speaking"]),
+    ("Crisis and public communication", ["english-writing/29a-crisis-and-public-communication"]),
     ("Adobe Acrobat", ["computer-graphics/39-adobe-graphics-packages"]),
     ("Adobe Illustrator", ["computer-graphics/39-adobe-graphics-packages"]),
     ("Macromedia", ["computer-graphics/39-adobe-graphics-packages"]),
