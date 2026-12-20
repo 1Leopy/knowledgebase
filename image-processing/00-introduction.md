@@ -9,6 +9,7 @@ id: 1f0ce64f-fd44-44c8-af94-dd2dd3f7b8af
 ## Before you start
 <!-- bite: b133b03a-5a59-43d2-8c5b-b1ac40d6fbbd -->
 
+By the end of this lesson you can:
 
 1. say, in your own words, what image processing does with a picture;
 2. describe the planned route from how people see, through digitising and processing, to describing and understanding scenes;

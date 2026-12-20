@@ -11,14 +11,12 @@ id: de6a8880-e6bb-4802-a34c-2166cf0ad72d
 
 You should be able to write basic code. [[programming-fundamentals/index|Programming Fundamentals]] teaches that starting point. Knowing a little about [[networking/index|how the internet works]] helps, and so does [[databases/01-your-first-sql|your first database queries]], but neither is needed before this lesson.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what a backend is for;
 - name the route through the core sections of this subject, from foundations to building real systems;
 - say what you will have done by the end: explain a request from end to end and design a backend that stays easy to change;
 - say what to have ready before lesson 01: only basic code reading before the first lesson itself.
-
-Read the core sections in order. Section 04, on structuring a backend, is the heart of the course, and it makes more sense once the earlier sections on requests, protocols and the application programming interface are in place.
 
 ## What a backend is
 <!-- bite: b9f02aea-d7e7-45f3-ac56-a097078a8a32 -->
@@ -53,6 +51,8 @@ The core lessons, in order:
 - **Testing and Hardening** and **Build Real Systems:** testing a backend and checking how it copes with heavy use, then putting the whole subject together.
 
 By the end you will be able to explain how a request travels and what happens until the response goes back, design an application programming interface, use a database safely, handle logging in and permissions, and test how a backend copes with heavy use.
+
+Read the core sections in order. Section 04, on structuring a backend, is the heart of the course, and it makes more sense once the earlier sections on requests, protocols and the application programming interface are in place.
 
 ## Check your understanding
 <!-- bite: 886a87df-8a8d-40b8-9f1e-674f51d41998 -->

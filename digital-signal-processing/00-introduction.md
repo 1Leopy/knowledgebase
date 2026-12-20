@@ -11,6 +11,8 @@ id: 34621732-3b29-43bb-a097-1f06588cd8a0
 
 You need some [[mathematics/03-geometry-trigonometry/index|trigonometry]], especially sine waves, and basic programming in [[languages/06-python/index|Python]]; complex numbers help for later notes. The first five notes are the core and should be read in order, with the later notes applying the core.
 
+By the end of this lesson you can:
+
 1. say, in your own words, what a signal is and what processing it means once it has become numbers;
 2. name the two ideas that unlock the whole subject;
 3. describe the route from signals and sampling to practice.

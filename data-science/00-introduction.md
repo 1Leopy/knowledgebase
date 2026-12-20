@@ -13,6 +13,8 @@ This subject stands on foundations built elsewhere. Its probability and statisti
 
 Before lesson 01, have one question in mind that data could genuinely settle: whether a change worked, why customers left, what is likely next. You need neither data nor method here. A real question lets each later topic be tested against honest answering.
 
+By the end of this lesson you can:
+
 - say in your own words what data science is for;
 - say how a data scientist differs from an analyst and a machine-learning engineer;
 - name the route and what it borrows elsewhere;

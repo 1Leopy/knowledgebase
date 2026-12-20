@@ -11,14 +11,12 @@ id: a02a03cc-5f5b-44a2-87a0-7d39b9e8e161
 
 You need basic programming from [[programming-fundamentals/index|Programming Fundamentals]] and [[git/index|Git]], because every change starts in a repository. Knowing [[networking/index|Networking]] and [[os/index|Operating Systems]] makes everything here easier, because the theory behind putting a site on a server and what happens underneath system commands both sit below this subject.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what DevOps covers, beyond writing code;
 - name the three movements of the route: the basics, shipping changes safely, and working at larger scale;
 - explain why the physical layer comes first, before any command is typed;
 - say what the subject expects you to automate, protect, and observe, in one sentence each.
-
-Read the lessons in order: networking comes early, and many-machines material comes late because it builds on everything else.
 
 ## What DevOps is
 <!-- bite: cfb4debd-39cf-4a8f-9ed0-be9cb34e6dd0 -->
@@ -54,6 +52,8 @@ The lessons, in order:
 11. **Orchestration and Kubernetes** — running many containers across many machines, and restarting or moving them automatically.
 12. **Delivery and Advanced Topics** — releasing by updating a repository, storing build outputs, and service meshes.
 13. **SRE and Platform Engineering** — the ways of working rather than the tools: sharing on-call duty, cutting repetitive work, and building internal platforms for other developers.
+
+Read the lessons in order: networking comes early, and many-machines material comes late because it builds on everything else.
 
 ## Check your understanding
 <!-- bite: 5188b9a2-4222-429b-b33e-6adebe6c4f49 -->

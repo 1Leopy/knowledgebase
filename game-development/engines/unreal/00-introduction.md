@@ -11,6 +11,8 @@ id: e711027b-0067-4472-a04b-28474ffd6e66
 
 You need basic programming first: variables, functions, conditionals and loops → [[programming-fundamentals/index|Programming Fundamentals]]. Unreal's code is C++ and its visual scripting is Blueprints, and you should have read the core lesson [[game-development/02-engines-and-the-game-loop|Engines and the Game Loop]], because this subject teaches the same course ideas the Unreal way rather than re-teaching them here. Unreal also asks a lot of a computer — lesson 01 names a graphics card with up-to-date drivers, 16 gigabytes of memory or more, and tens of gigabytes of free disk space.
 
+By the end of this lesson you can:
+
 - say what Unreal Engine is for, in your own words;
 - name the route through this subject, from first level to two shipped games;
 - say what you will build: Rooftop Runner in 2D, then Market Maze in 3D;

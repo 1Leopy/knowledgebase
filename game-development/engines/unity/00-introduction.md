@@ -11,6 +11,8 @@ id: 20c37c6d-e35b-499a-9d37-788aebe12032
 
 You need basic programming first: variables, functions, conditionals and loops → [[programming-fundamentals/index|Programming Fundamentals]]. Unity's language is [[languages/07-csharp/index|C#]], and you should have read the core lesson [[game-development/02-engines-and-the-game-loop|Engines and the Game Loop]], because this subject teaches the same course ideas the Unity way rather than re-teaching them here.
 
+By the end of this lesson you can:
+
 - say what Unity is for, in your own words;
 - name the route through this subject, from first scene to two shipped games;
 - say what you will build: Rooftop Runner in 2D, then Market Maze in 3D;

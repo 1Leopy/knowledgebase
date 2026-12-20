@@ -11,6 +11,8 @@ id: efd18108-eec5-4ae4-ae68-58c1d2276579
 
 The first lessons need nothing else. The subject runs from beginner to advanced, with later lessons building on earlier ones in order. You do need a willingness to do a small study yourself, because this subject is learned by doing it, not only by reading about it. No particular field is required: the same skills work across fields.
 
+By the end of this lesson you can:
+
 1. say what this subject is for, in your own words;
 2. describe its four parts — doing the research, writing it, getting it out, and reports;
 3. explain what kind of finished piece of work the subject expects you to produce by the end.

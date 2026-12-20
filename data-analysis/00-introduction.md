@@ -13,6 +13,8 @@ You should be able to write basic SQL before the main skill lessons. [[databases
 
 Before lesson 01, have one business question in mind if you can: why a number changed, where people drop out, whether a change helped. You need neither its data nor answer here.
 
+By the end of this lesson you can:
+
 - say in your own words what data analysis is for;
 - say how an analyst differs from a data engineer and a data scientist;
 - name the route from framing to communicating;

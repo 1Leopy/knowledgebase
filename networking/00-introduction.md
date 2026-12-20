@@ -11,14 +11,12 @@ id: add5ac94-5161-48ce-b83b-a7070d478bfa
 
 No earlier subject in this vault is required. The subject assumes only that you have used the web as a user. Neighbouring subjects cover setting things up, and attacks and defences; this one explains why things work, and reading it first makes those two easier.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what networking is and what a packet is for;
 - describe, in order, what happens between typing a web address and seeing a page, at a level a beginner could follow;
 - name the four parts of the route and what each part is chiefly about;
 - say what to do alongside the reading, so the ideas become observations rather than slogans.
-
-Read the parts in order. The second part is the heart of the course, and later parts assume it.
 
 ## What Networking is
 <!-- bite: dba6dbdb-0943-4e2d-a8df-b5221bccde13 -->
@@ -49,6 +47,8 @@ The lessons, in order:
 4. **Part D: Speed and Fixing Problems** — the boxes that sit in the middle of connections and the problems they cause, what makes a connection fast or slow and why distance matters, and finding what is broken layer by layer with real tools.
 
 The reading is paired with watching traffic happen on your own machine and with building small servers, so several lessons are meant to be read beside an observation rather than alone.
+
+Read the parts in order. The second part is the heart of the course, and later parts assume it.
 
 ## Check your understanding
 <!-- bite: c64427c0-e4c1-4cf0-b8fd-c6328914a588 -->

@@ -11,13 +11,11 @@ id: 917253f5-cb34-4fff-b06e-670f37d19f01
 
 You need programming first, and ideally some [[backend/index|Backend]] and [[cybersecurity/05-cryptography/index|Cryptography]]. Programming is required, while the other two are strong helps rather than requirements, because a blockchain app still has a normal web side and still rests on cryptographic primitives. The first section of the route is written to disentangle the vocabulary before any chain-specific detail arrives.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what a blockchain is and what problem it removes a single keeper for;
 - state the honest test this subject applies to any blockchain idea before building on it;
 - name the core sections of the route in order, including which section to read early;
-
-Read foundations first, then the honest assessment lesson placed second.
 
 ## What Web3 is
 <!-- bite: 75e08358-5fee-4a0a-b216-74a7edde1243 -->
@@ -53,6 +51,8 @@ The core lessons, in order:
 9. **The Honest Assessment** — what survives the question of whether a database would do, how people actually lose money, regulation, and energy use.
 
 Separate framework subjects, organised by language, come after the core.
+
+Read foundations first, then the honest assessment lesson placed second.
 
 ## Check your understanding
 <!-- bite: a68220e7-11b6-45b5-a91a-7595deabc577 -->

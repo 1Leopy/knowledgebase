@@ -11,6 +11,8 @@ id: d3e5e451-308b-4946-af08-6481793da9d5
 
 Nothing from another subject is required before the first lesson, because it starts with electricity itself. You need only to read carefully and respect limits as the lessons state them. One habit comes before wiring anything: read a part's limits sheet and the maker's example circuit before you connect a real part, because mistakes here are physical and a part can burn out.
 
+By the end of this lesson you can:
+
 - say what hardware and embedded systems are, in your own words;
 - name the route in order;
 - say how this subject differs from software work;

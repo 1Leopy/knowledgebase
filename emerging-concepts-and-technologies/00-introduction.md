@@ -11,7 +11,7 @@ id: 4ccf9c98-d88c-4eb3-8850-40897fb2b2cc
 
 Know the status before you plan any study around this subject: the lessons were planned on 2026-12-05 from a university course outline, and none is written yet. A reader who needs the history, manufacturing, space, or small-scale engineering material today should treat this subject as a placeholder and look elsewhere in the vault for written coverage.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what this subject is intended to cover;
 - name the four planned lessons in order;

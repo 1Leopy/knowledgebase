@@ -11,14 +11,12 @@ id: f9798e07-754b-44f2-8b31-0335f31c57ac
 
 You need basic programming, and an understanding of how code slows down as its input grows. [[dsa/03-algorithms/01-complexity-analysis/01-growth-and-asymptotic-notation|Big-O notation]] teaches that measuring language. Reading [[how-computers-work/index|How Computers Work]] first helps a lot, but it is not required.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what computer architecture studies;
 - name the route through this subject, from stored bits to measuring speed;
 - say what you will have done by the end: explain why equally fast-looking code can differ greatly in speed, and lay out data so it is fast to read;
 - say what to have ready before lesson 01: nothing to install here, and the basic programming and growth ideas above.
-
-Read in order. The early notes are foundations. Then come the parts about how a processor goes fast, the parts about memory, and finally several cores and measuring speed.
 
 ## What computer architecture is
 <!-- bite: 1a792576-b25d-47a3-ad2e-42f3ddee5091 -->
@@ -47,6 +45,8 @@ The lessons, in order:
 - **More speed, several cores, and measuring:** **Out-of-Order and Superscalar**, running instructions out of order when it is safe; **Multicore and Memory Models**, several processors sharing memory; **Performance**, measuring first, then fixing the biggest thing.
 
 By the end you will be able to read simple assembly, explain why memory is usually the bottleneck, lay out data so it is fast to read, and measure where a program's time actually goes.
+
+Read in order. The early notes are foundations. Then come the parts about how a processor goes fast, the parts about memory, and finally several cores and measuring speed.
 
 ## Check your understanding
 <!-- bite: c460a0b6-1e99-4f65-8d6d-b9867556078c -->

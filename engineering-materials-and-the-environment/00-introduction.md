@@ -11,7 +11,7 @@ id: 8c441b09-c79a-4c32-aba3-dc3f013e4f07
 
 The useful preparation is modest: handle everyday objects and ask what they are made of, how they behave, and what happens when they are thrown away. If you have spent time with [[continuum-mechanics/index|Continuum Mechanics]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say, in one sentence, what this subject covers from structure to environmental impact;
 - name the four families of materials as the planned opening presents them;

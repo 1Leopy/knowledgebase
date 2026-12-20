@@ -11,11 +11,11 @@ id: 2a5a2b6e-79d6-466c-a143-aeaddd43c392
 
 For lesson 01 you need nothing beyond school algebra. For the subject as a whole you need [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]], including derivatives and complex numbers. From the state-space part onward you will also need [[mathematics/04-linear-algebra/index|linear algebra]], especially matrices and eigenvalues.
 
+By the end of this lesson you can:
+
 1. say in plain words what control theory is for and where you have met it already;
 2. name the broad parts of the route, from modelling to nonlinear systems;
 3. say honestly which mathematics to refresh before the later parts.
-
-Do not try to learn the whole subject from the route list below; it is a map, not the territory.
 
 ## What control theory is
 <!-- bite: ee55b55f-12fd-4377-990c-abccb80c16da -->

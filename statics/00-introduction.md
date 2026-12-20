@@ -11,16 +11,16 @@ id: 240e6e20-673c-4820-84a7-cfc78b3f1a4a
 
 Refresh the mathematics the lessons will lean on: basic algebra, and [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]] for angles and resolving forces into parts. [[mathematics/04-linear-algebra/index|Linear algebra]] vectors may also help later, but lesson 02 in the plan is about coplanar forces, so plane geometry and trigonometry come first.
 
+By the end of this lesson you can:
+
 1. say what statics is and give an everyday example of a thing that must stay still;
 2. describe the planned route in order, and say honestly that it is planned;
 3. say which mathematics to refresh before the first written lesson arrives.
 
-When lesson 01 is written, start there and read in order. The lessons below are planned, not yet written.
-
 ## What statics is
 <!-- bite: cd2d545b-977c-4b99-ade6-cf854fb75c9b -->
 
-Statics is the part of mechanics concerned with bodies at rest. Its central question is simple to state and often hard to answer: given the loads on a bridge, a beam, a truss, a ladder or a loaded structure, what forces must its supports and members provide so that everything balances and stays still? The planned lessons move from what a force is, through balancing forces in one plane, to rigid bodies, distributed loads, balance points, trusses, beams and cables, and friction.
+It is the part of mechanics concerned with bodies at rest, and its central question is simple to state and often hard to answer: given the loads on a bridge, a beam, a truss, a ladder or a loaded structure, what forces must its supports and members provide so that everything balances and stays still? The planned lessons move from what a force is, through balancing forces in one plane, to rigid bodies, distributed loads, balance points, trusses, beams and cables, and friction.
 
 The subject exists because "it is not moving" is a design requirement, not an accident. A shelf, crane, bridge or frame must carry its loads without sliding, tipping or collapsing, and guessing is not enough when people trust it with weight. Statics gives a disciplined way to draw every force acting on a body, require balance, and solve for the unknowns. Honesty matters here: every lesson in this subject is currently a stub, planned from a course outline.
 

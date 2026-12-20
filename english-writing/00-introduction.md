@@ -11,6 +11,8 @@ id: 54ce29b3-dbe7-42e5-9399-fc07f5ccabe0
 
 Nothing from this subject is assumed. You need a way to type and save plain text, and, for the first lesson, one piece of your own writing that you would like to be better. It can be an assignment, an email or a report you already wrote. No other subject in the vault is a prerequisite for starting.
 
+By the end of this lesson you can:
+
 - say what good writing is, in your own words;
 - name the four parts of the route;
 - say what you will keep working on through the subject;

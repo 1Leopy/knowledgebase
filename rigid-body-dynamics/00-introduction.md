@@ -11,11 +11,11 @@ id: 7c1a33e0-7cf4-42af-84b9-ba3f52d24833
 
 The mathematics the plan will lean on lives in other subjects: [[mathematics/06-calculus/02-calculus-1/01-preview/01-preview|calculus]] for position changing over time, [[mathematics/04-linear-algebra/index|linear algebra]] with vectors and matrices for turning bodies, and [[mathematics/03-geometry-trigonometry/index|geometry and trigonometry]] for directions and angles.
 
+By the end of this lesson you can:
+
 1. say what rigid body dynamics is and how it differs from statics, which is also in this vault;
 2. describe the planned route in order, and say honestly that it is planned;
 3. say which mathematics to refresh before the first written lesson arrives.
-
-When lesson 01 is written, start there and read in order; the plan moves from particles to rigid bodies, so early stops prepare later ones.
 
 ## What rigid body dynamics is
 <!-- bite: 020cde22-f2cb-49e3-884d-8fb20591a481 -->
@@ -53,6 +53,8 @@ Every lesson below is planned and coming soon.
 - **Spinning tops and gyrostats** — coming soon: precession and nutation of tops and gyroscopes.
 
 By the end of the planned subject, you would be expected to describe particle motion, write equations of motion, use energy and momentum methods, and then describe a rigid body's turning and spinning with inertia, angular momentum, rolling and free motion. That is the planned destination, not a description of lessons you can read today.
+
+Read in order; the route moves from particles to rigid bodies, so early stops prepare later ones.
 
 ## Check your understanding
 <!-- bite: 3d4e5d6e-a766-4c1e-b59c-efe9e52af603 -->

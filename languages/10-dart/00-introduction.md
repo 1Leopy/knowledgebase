@@ -11,7 +11,7 @@ id: 6829975f-baa9-407b-a6c2-98425eafacb0
 
 You should already know the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if you need a refresher.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what Dart is for, mainly writing client apps with Flutter for phones and the web;
 - name the route through this subject, from the two compilation modes and types through classes, background work, errors and project tools;

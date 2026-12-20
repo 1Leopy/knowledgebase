@@ -13,6 +13,8 @@ The ideas behind every desktop framework are taught once in the core material: s
 
 This is intermediate work, and the entry fee is plain: you need some Rust — not deep Rust, but the parts the later lessons use for the commands the interface calls. It is the current recommendation for new desktop work by a web developer: comfortable with a web interface, new to Rust behind it.
 
+By the end of this lesson you can:
+
 - say what Tauri is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;

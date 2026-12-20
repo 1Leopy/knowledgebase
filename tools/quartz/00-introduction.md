@@ -11,6 +11,12 @@ id: 814910d1-3c47-498d-b510-4f1e46a00551
 
 These are intermediate notes about one real site — this vault's publishing setup — so they assume you keep notes in markdown and can open a configuration file. Lesson 01 starts with what happens between a markdown file and a page on the internet, before any configuration is touched.
 
+By the end of this lesson you can:
+
+1. Say what Quartz turns notes into, and why every change needs a rebuild.
+2. Outline the build stages.
+3. Name the six notes in order.
+
 ## What Quartz is
 <!-- bite: 923933ba-c372-43a3-8f38-9ae63e494095 -->
 

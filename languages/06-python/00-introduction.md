@@ -11,14 +11,12 @@ id: bdce822d-b660-4c28-abf5-e9ab223f0ffd
 
 You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them. If Python is your first language, that course is where to begin.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what Python is for;
 - name the route through this subject, from the data model to the runtime and practice;
 - say what kinds of programs you will be writing along that route;
 - say what to have ready before lesson 01 sets up the working environment.
-
-Lessons 01 to 04 are the model and are worth reading in order. Nothing here installs anything or asks you to write code.
 
 ## What Python is
 <!-- bite: 4131e751-8409-4e27-bf82-2e32c06a496c -->
@@ -59,6 +57,8 @@ The route builds the model first, then the features every real codebase uses, th
 - **Then the reps:** [[languages/06-python/18-practice-exercises|Practice Exercises]]; [[languages/06-python/19-practice-exercises-solutions|Solutions]].
 
 By the end, the programs in view are scripts and automation, glue between systems, backends, and data and machine learning work steered from Python.
+
+Lessons 01 to 04 are the model and are worth reading in order. Nothing here installs anything or asks you to write code.
 
 ## Check your understanding
 <!-- bite: a7b343fa-99cc-45a7-a950-81520ee38c65 -->

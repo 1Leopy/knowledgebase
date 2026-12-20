@@ -11,6 +11,8 @@ id: c1acea0d-91e1-470a-9336-4f572674318e
 
 You should be able to write small programs first. [[programming-fundamentals/index|Programming Fundamentals]] is that starting point. You do not need a design pattern before you start, because this subject teaches best practices first and patterns after them.
 
+By the end of this lesson you can:
+
 - say what this subject is for, in your own words;
 - name the best-practices group and the design-patterns group;
 - say why best practices come before patterns;

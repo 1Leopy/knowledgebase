@@ -11,6 +11,8 @@ id: a95fe937-995a-4592-974a-21767b5958d4
 
 You need [[mathematics/01-core/01-numbers/03-indices-and-logarithms/01-indices-and-logarithms|logarithms]] and basic [[mathematics/05-probability-statistics/index|probability]]. Take the first two notes in order, then treat the next four as separate applications in any order, with the final note bringing them together. No other subject is needed to begin.
 
+By the end of this lesson you can:
+
 1. say, in your own words, what information is measured by, separate from what a message means;
 2. name the two foundation lessons and the four applications that follow them;
 

@@ -11,14 +11,12 @@ id: d70c8ddc-7263-4e72-bb93-c6bd4569cc3c
 
 You do not need anything except having used a website, an app and a password.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what cybersecurity is for;
 - name the route through this subject, from fundamentals to defending systems and running security;
 - say what you will have done by the end: protect accounts and devices, secure a website or service, and describe how a security team responds;
 - say what to have ready before lesson 01: nothing to install here, and only the everyday experience above.
-
-Read the fundamentals first. After them, the later sections can be read in any order, following your interest. There is also a separate protecting-yourself section for readers who mainly want to keep themselves and their family safe.
 
 ## What cybersecurity is
 <!-- bite: def51db1-ad63-4e58-9e22-383c63b818f9 -->
@@ -51,6 +49,8 @@ Fundamentals come first, then you follow your interest:
 - **Advanced specialisms:** **Binary Exploitation**; **Malware Analysis and Reverse Engineering**; **Active Directory**.
 
 By the end you will be able to protect your own accounts and devices, explain the main ways attackers get in and how each is stopped, secure a website or service against common attacks, and find weaknesses yourself in a legal practice lab.
+
+Read the fundamentals first. After them, the later sections can be read in any order, following your interest. There is also a separate protecting-yourself section for readers who mainly want to keep themselves and their family safe.
 
 ## Check your understanding
 <!-- bite: 2a4fbb7d-8ca0-41d9-846b-b05845e021a1 -->

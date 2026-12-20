@@ -11,6 +11,8 @@ id: d9df00c7-c832-400c-bba6-a64ee3f128a1
 
 The next lesson, 01 — Installing and Setting Up Motion, is planned around installing `motion` in a Vite and a Next.js project, the import paths after the rename, client components, and a first animation that proves it works.
 
+By the end of this lesson you can:
+
 - say what Framer Motion is for, in your own words;
 - name the route through this subject, from setting up to performance;
 - say what you will build: animated React components in a real project;
@@ -19,7 +21,7 @@ The next lesson, 01 — Installing and Setting Up Motion, is planned around inst
 ## What Framer Motion is
 <!-- bite: 30deab87-a8b3-42c3-a4c8-b8488063425e -->
 
-Framer Motion is a declarative animation library built for React: animation expressed as props such as `initial`, `animate` and `exit` that stay in sync with component state, rather than imperative calls. You describe how something should look when it appears, changes or leaves, and the library animates it for you.
+Animation is written as props such as `initial`, `animate` and `exit` that stay in sync with component state, rather than as step-by-step calls, and the library animates each change for you.
 
 It exists because animation tied by hand to component changes is easy to get out of sync: a component appears, changes state or leaves the page, and the movement that should match each moment has to be remembered and triggered separately. Describing the poses alongside the component keeps the animation and the state telling the same story.
 

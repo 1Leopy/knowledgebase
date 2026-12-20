@@ -11,6 +11,8 @@ id: 1558c855-4cdb-4f3d-92a5-3a3c91bb1243
 
 These are four short notes. They need no programming and should be read in order. They are optional reading alongside [[learning/swe-101/index|SWE 101]]. If you have written code before, the first lesson will speak directly to that experience; if you have not, the notes still stand as an introduction to the job around the code.
 
+By the end of this lesson you can:
+
 1. say, in your own words, how building software for years differs from simply getting a program to run;
 2. name the four notes in this subject and what each one is for;
 

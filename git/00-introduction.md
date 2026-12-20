@@ -13,6 +13,8 @@ Nothing from this subject is assumed. You need a small project of your own to pr
 
 The first lesson installs Git and sets it up, so you need nothing installed yet.
 
+By the end of this lesson you can:
+
 - say what Git is for, in your own words;
 - name the groups of the route in order;
 - say which lesson comes first and which lesson teaches setup;

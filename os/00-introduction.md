@@ -9,15 +9,12 @@ id: 1b7bb611-0067-4871-bcfe-b253a93bd110
 ## Before you start
 <!-- bite: b86e93a5-122c-4acd-9d89-e6e2e1bf4497 -->
 
-
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what an operating system is for;
 - name the route through this subject, from organisation to memory, files, and putting it together;
 - say what you will have done by the end: explain how programs share a machine, get private memory, and save data safely;
 - say what to have ready before lesson 01: nothing beyond the lesson itself.
-
-Read the numbered notes in order. The details throughout are Linux's, while other systems work on the same ideas and differ in detail. Two lessons below are still planned.
 
 ## What an operating system is
 <!-- bite: ce402de9-a14f-48b6-a7d2-a4076d77cdc3 -->
@@ -48,6 +45,8 @@ The lessons, in order:
 - **Putting it together:** **Isolation and Containers**, what a container really is; **Boot and Init**, from pressing the power button to the login screen.
 
 By the end you will be able to explain what happens when you start a program, how each program gets private memory, why saved data is not safe until the operating system says so, and what a container really is underneath.
+
+Read the numbered notes in order. The details throughout are Linux's, while other systems work on the same ideas and differ in detail.
 
 ## Check your understanding
 <!-- bite: f912477e-4a5f-47fe-9078-17f5672704a9 -->

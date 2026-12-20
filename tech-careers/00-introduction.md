@@ -11,7 +11,7 @@ id: fe19ee88-1652-4fc2-9755-a0d9630daf4b
 
 Nothing is required.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what a tech careers subject is for, and what it deliberately does not do;
 - describe the five parts every career lesson shares, so you know how to compare two jobs;

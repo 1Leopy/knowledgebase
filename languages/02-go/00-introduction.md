@@ -11,14 +11,12 @@ id: 63b03fad-a4e7-401d-aaea-c7a406ff9e1c
 
 You need the shared programming ideas first: variables, loops, functions and similar basics. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what Go is for;
 - name the route through this subject, from the language itself to concurrency, testing and performance;
 - say what kinds of programs you will be writing along that route;
 - say what to have ready before lesson 01 sets up the tools.
-
-Read in order. Nothing here needs code, and nothing installs anything.
 
 ## What Go is
 <!-- bite: 618da38c-43e0-4b92-bc60-99cca176cdc1 -->
@@ -59,6 +57,8 @@ The route moves from the language, to getting things wrong safely, to concurrenc
 - **Working with it:** [[languages/02-go/11-testing-and-benchmarking|Testing and Benchmarking]]; [[languages/02-go/12-modules-and-project-layout|Modules and Project Layout]]; [[languages/02-go/13-performance-and-runtime|Performance and the Runtime]].
 
 By the end, the programs in view are the kind Go is chosen for: servers that handle many connections, tools for infrastructure, and services whose code a whole team must keep readable.
+
+Read in order. Nothing here needs code, and nothing installs anything.
 
 ## Check your understanding
 <!-- bite: 69865ea8-5b90-4d95-bc5a-66efc2455d97 -->

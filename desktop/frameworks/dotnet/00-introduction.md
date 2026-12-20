@@ -13,6 +13,8 @@ The ideas behind every desktop framework are taught once in the core material: s
 
 This is intermediate work in C# with declarative markup — `XAML` plus a view-model pattern.
 
+By the end of this lesson you can:
+
 - say what .NET is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;

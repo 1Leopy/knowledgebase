@@ -11,14 +11,12 @@ id: 02aa3eb8-0b21-4fcd-aa17-3beeb8bafb08
 
 No earlier subject in this vault is required. This is the starting course for a reader who has never written code. Read its notes in order and slowly, because each one builds on the one before.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what a program is and why a machine does exactly what was written, even when that is wrong;
 - name the core route in order, from what a program is through planning and choosing what to build next;
 - say what the later bridging lessons and the practice material are for;
 - explain what to do when something goes wrong, instead of changing lines at random.
-
-Reading about programming is not practising it; the notes become a skill in the practice that follows them.
 
 ## What Programming Fundamentals is
 <!-- bite: 7dc6f56c-9470-4149-8fa2-bf5a6087d0b2 -->
@@ -57,6 +55,8 @@ The lessons, in order:
 12. **Choosing What to Build Next** — leaving endless tutorials, and where to go next.
 
 Once the core feels comfortable, three bridging lessons follow on objects and classes, programming paradigms, and how types work underneath, then practice exercises and worked solutions.
+
+Reading about programming is not practising it; the notes become a skill in the practice that follows them.
 
 ## Check your understanding
 <!-- bite: 5ef39ef3-2c40-4bc8-8d75-1b16b6e102db -->

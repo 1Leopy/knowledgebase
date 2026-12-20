@@ -4,14 +4,14 @@ id: 938df1b4-9e96-47b2-94cb-a41c1c161251
 
 # Introduction to Job Search
 
-You've sent application after application and heard nothing back. Is that because you're not good enough, or because of how you're searching?
+**A job search is the work of getting from "I want a job" to "I have an offer": choosing where to aim, showing the right person why you fit, and following up until something lands.**
 
 ## Before you start
 <!-- bite: e90a6f0f-a81e-47dd-a1ac-90b0696ed6b3 -->
 
 Nothing is required.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in plain words what a deliberate job search is, and how it differs from applying everywhere;
 - name the seven parts of the route through this subject;
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a job search is
 <!-- bite: f3e77f97-08b3-4eae-a85c-3a6121bc37eb -->
 
-**A job search is the work of getting from "I want a job" to "I have an offer": choosing where to aim, showing the right person why you fit, and following up until something lands.**
+You've sent application after application and heard nothing back. Is that because you're not good enough, or because of how you're searching?
 
 Most people treat it as one action, done many times: see an advert, apply, wait. This subject treats it as a process with parts, the way a business treats selling. Each part can be done well or badly, and each can be checked. When the search is going badly, you can find *which* part is failing and fix that, instead of just applying harder.
 

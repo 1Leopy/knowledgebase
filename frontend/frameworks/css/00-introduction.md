@@ -11,6 +11,8 @@ id: a4a4bb06-c520-4e19-948e-d7ddd057518a
 
 The next lesson, 01 — Setting Up Styling, is planned around PostCSS, Tailwind v4 and Sass added to a Vite and a Next.js project, editor support, and a page that proves each one works.
 
+By the end of this lesson you can:
+
 - say what this styling subject is for, in your own words;
 - name the route through this subject, from setting up to Sass;
 - say what you will build: a proved styling setup, then a working knowledge of each approach;

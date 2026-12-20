@@ -11,7 +11,7 @@ id: 0100d668-7b14-4614-bc38-975842784dfd
 
 With that understood, the useful preparation is modest. Be comfortable reading a table of numbers and a simple graph. No earlier programming experience is assumed, because the planned route teaches programming after the environment and saved files.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what MATLAB is for, numerical work with matrices, plots and engineering toolboxes rather than general app building;
 - name the planned route, from the environment and saved script files through programming and visualisation to toolboxes, outside connections and symbolic maths;

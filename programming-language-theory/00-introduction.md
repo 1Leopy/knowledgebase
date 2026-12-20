@@ -11,13 +11,11 @@ id: 013e3a05-89b0-4e3e-8a02-120df00b4cb5
 
 You need logic and proof techniques, and confidence in at least one programming language. [[mathematics/02-discrete-math/02-logic|Logic]] and [[mathematics/02-discrete-math/03-proof-techniques|Proof Techniques]] from discrete mathematics teach the first two. [[theory-of-computation/index|Theory of Computation]] helps, but you do not need it before you start.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what programming language theory studies;
 - name the route through this subject, from the smallest language to types and where the field is heading;
 - say what you will have done by the end: read the notation researchers use, and explain where everyday language features came from;
-
-Read in order. The first notes are foundations. The middle notes are about types, with the payoff near their end. The last note is where the field is going.
 
 ## What programming language theory is
 <!-- bite: f417dac5-7ce6-45df-8b42-505de931b667 -->
@@ -47,6 +45,8 @@ The lessons, in order:
 - **Where the field is going:** **Effects and Substructural Types**, tracking what code does in its type, and the theory behind ownership checking.
 
 By the end you will be able to read the notation researchers use, explain what it means for a type system to be safe, explain how a language works out types you did not write, and explain the link between types and logical proofs.
+
+Read in order. The first notes are foundations. The middle notes are about types, with the payoff near their end. The last note is where the field is going.
 
 ## Check your understanding
 <!-- bite: 6301f191-eb44-4c00-932c-620d6f70c6c9 -->

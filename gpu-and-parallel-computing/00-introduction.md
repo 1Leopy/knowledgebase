@@ -11,6 +11,8 @@ id: a1456fc9-54de-4164-90c2-6fa8467bf615
 
 You need solid programming, together with [[computer-architecture/index|Computer Architecture]], especially [[computer-architecture/09-the-memory-hierarchy|the memory hierarchy]]. The notes should be read in order: the first two are the ideas, the next three write and tune code, the sixth diagnoses speed, and the seventh uses many such processors together.
 
+By the end of this lesson you can:
+
 1. say, in your own words, why splitting work became the main way to get more speed;
 2. explain why fast parallel work is not automatic;
 3. name the seven lessons in order and the practice material after them.

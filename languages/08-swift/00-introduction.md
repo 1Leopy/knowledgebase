@@ -11,7 +11,7 @@ id: 59bd071e-0531-45b1-91ec-43bce405274d
 
 You should already be comfortable with the basic programming ideas that every language shares, such as variables, choices, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] covers those ideas if they still feel shaky.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what Swift is for, and say plainly where it is not the natural choice outside Apple platforms;
 - name the route through this subject, from the first three lessons that set up the language model to the later lessons on language features, running several things at once, testing and working with older code;

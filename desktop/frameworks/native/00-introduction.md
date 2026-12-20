@@ -13,6 +13,8 @@ The ideas behind every desktop framework are taught once in the core material: s
 
 This is intermediate moving to advanced work: cross-platform toolkits ask you to learn one system; this subject asks each platform's conventions where you use them.
 
+By the end of this lesson you can:
+
 - say what native development is for, in your own words;
 - name the route through this subject, from setting up to shipping;
 - say what you will build: Mama Put Till, the counter app for a roadside food seller;

@@ -13,6 +13,8 @@ Knowing [[backend/03-api-engineering/01-rest-resources-1/index|what an API is]] 
 
 Have one tedious, repeated task in mind if you can: something moving between forms, spreadsheets, inboxes and chat. You do not need to solve it here. A real candidate makes the route easier to judge.
 
+By the end of this lesson you can:
+
 - say in your own words what this subject is for;
 - name the route from core ideas to self-hosting;
 - say what you will have built by the end;

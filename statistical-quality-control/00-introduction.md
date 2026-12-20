@@ -11,11 +11,11 @@ id: 3ed60e48-f582-4e37-aeab-6c3503fb4c23
 
 The mathematics it will lean on lives in another subject: [[mathematics/05-probability-statistics/index|probability and statistics]], especially describing data, distributions, and reasoning from samples. Lesson 02 in the plan is about describing a process's output with distributions, so that refresh comes first.
 
+By the end of this lesson you can:
+
 1. say what statistical quality control is and give an everyday factory example;
 2. describe the planned route in order, and say honestly that it is planned;
 3. say which other-subject mathematics to refresh before the first written lesson arrives.
-
-When lesson 01 is written, start there and read in order; the plan moves from describing process quality to watching a process, judging capability, sampling batches, and improving it.
 
 ## What statistical quality control is
 <!-- bite: 6e633d17-1329-4bb1-96b7-c84d9586ef42 -->
@@ -47,6 +47,8 @@ Every lesson below is planned and coming soon.
 - **Six Sigma** — coming soon: the Six Sigma method and its improvement cycle.
 
 By the end of the planned subject, you would be expected to describe a process's output, watch it with charts, judge capability against a specification, use sampling plans for batches, and improve a process by removing causes of variation. That is the planned destination, not a description of lessons you can read today.
+
+Read in order; the route moves from describing process quality to watching a process, judging capability, sampling batches, and improving it.
 
 ## Check your understanding
 <!-- bite: 01d1d803-20dd-450d-93f1-abd147171a75 -->

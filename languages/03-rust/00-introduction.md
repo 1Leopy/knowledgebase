@@ -11,14 +11,12 @@ id: e612eafc-0375-4a78-a7d9-39195d28ebf1
 
 You need the shared programming ideas first: variables, loops and functions. [[programming-fundamentals/index|Programming Fundamentals]] teaches those, and this subject assumes them rather than repeating them.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say in your own words what Rust is for;
 - name the route through this subject, and say which early part is the hard part;
 - say what kinds of programs you will be writing along that route;
 - say what to have ready before lesson 01 sets up the tools.
-
-Read in order, and expect the early ownership lessons to take longer than the rest combined. Nothing here installs anything or asks you to write code.
 
 ## What Rust is
 <!-- bite: d2ef29cf-a063-41f3-8f89-6711cb1449e8 -->
@@ -59,6 +57,8 @@ The route starts with orientation, spends its hardest stretch on ownership, and 
 - **Concurrency and the deep end:** [[languages/03-rust/13-concurrency|Concurrency]]; [[languages/03-rust/14-async-and-tokio|Async and Tokio]]; [[languages/03-rust/15-unsafe-and-ffi|Unsafe and FFI]]; [[languages/03-rust/16-modules-cargo-and-testing|Modules, Cargo and Testing]]; [[languages/03-rust/17-macros|Macros]]; [[languages/03-rust/18-performance-and-zero-cost|Performance and Zero-Cost Abstractions]].
 
 By the end, the programs in view are fast systems programs where crashes from memory mistakes, and harmful interference between tasks working at the same time, must be designed out rather than patched later.
+
+Read in order, and expect the early ownership lessons to take longer than the rest combined. Nothing here installs anything or asks you to write code.
 
 ## Check your understanding
 <!-- bite: aa89ae1d-f36a-4fdc-812e-3368022bb7ff -->

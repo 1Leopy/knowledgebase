@@ -11,7 +11,7 @@ id: a4bd2757-72fe-4b44-8c52-2146fa08faab
 
 The preparation is modest: be comfortable with understanding a complicated shape part by part, and following steps in order. If you have spent time with [[continuum-mechanics/index|Continuum Mechanics]], that neighbour subject may help, but it is not required here.
 
-After this lesson you will be able to:
+By the end of this lesson you can:
 
 - say what the finite element method does, in one plain sentence;
 - name the small pieces and joining points the planned opening introduces;
