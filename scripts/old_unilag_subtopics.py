@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+PSB = "mathematics/05-probability-statistics/geg-413-question-bank#"
+PAPERS.update({
+  "GEG 413": [("2025/26 paper", PSB + "2025/26 paper"), ("2024/25 paper", PSB + "2024/25 paper"),
+              ("2019/20 paper", PSB + "2019/20 paper"), ("Undated paper", PSB + "Undated paper")],
+})
