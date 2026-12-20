@@ -4,7 +4,7 @@ id: c20ef00c-93e3-4b5f-a92f-0ea9619e44a4
 
 # Background Jobs and Queues 2: Using Jobs Safely
 
-The worker runs jobs off Redis. So how does the app hand it work, how do jobs run later or every hour, and what happens to work that never reached Redis at all?
+**Using a job safely means assuming every job may run twice, may never be added, or may be cut off halfway, and choosing what happens in each case on purpose, instead of finding out in production.**
 
 ## Before you start
 <!-- bite: 73370f25-e65a-4aac-b3e3-488f4ff4e8ff -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What using a job safely means
 <!-- bite: 9a1e62dd-3c86-4d8a-8c80-747488cebb3b -->
 
-Using a job safely means assuming every job may run twice, may never be added, or may be cut off halfway, and choosing what happens in each case on purpose, instead of finding out in production.
+The worker runs jobs off Redis. So how does the app hand it work, how do jobs run later or every hour, and what happens to work that never reached Redis at all?
 
 This is part 2 of 2. We queue receipts and photos, schedule work, add a sweeper, stop workers politely, watch the queues and test the processors.
 

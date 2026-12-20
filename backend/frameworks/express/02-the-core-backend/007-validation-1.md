@@ -4,7 +4,7 @@ id: e4e549c6-77f3-4c94-999e-5a3caa8b1f3e
 
 # Input Validation 1: Schemas with zod
 
-Our app is wired up cleanly inside, but it still believes every word a client sends. So how do we describe what good input looks like, so a program can check it? With a schema.
+**Input validation means checking everything a client sends (the body, the path parameters and the query string) before your code uses it, and refusing the request if it's wrong.**
 
 ## Before you start
 <!-- bite: b5931645-5d00-4534-9e02-b51574905126 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What input validation is
 <!-- bite: 0e7ac8c4-548a-4d3b-aa64-42b12526fcb2 -->
 
-**Input validation means checking everything a client sends (the body, the path parameters and the query string) before your code uses it, and refusing the request if it's wrong.** Every form you've filled online that said "please enter a valid email" was doing a small part of this. The backend has to do it too, and more strictly, because anyone can send a request straight to your API without going through any form at all.
+Our app is wired up cleanly inside, but it still believes every word a client sends. So how do we describe what good input looks like, so a program can check it? With a schema. Every form you've filled online that said "please enter a valid email" was doing a small part of this. The backend has to do it too, and more strictly, because anyone can send a request straight to your API without going through any form at all.
 
 This is part 1 of 2. Here we write the **schemas**, the descriptions of good input, and try them on their own. In part 2 we plug them into every route.
 

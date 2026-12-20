@@ -4,7 +4,7 @@ id: 2458e16d-ccf2-4809-8319-07fc0e1f89fc
 
 # Real-time Updates 1: A Stream for the Kitchen
 
-The kitchen tablet shows new orders only when a cook taps refresh, so a paid order can sit unseen for minutes. So how does a server *tell* a screen the moment something changes, instead of waiting to be asked?
+**Real-time updates mean the server tells the client the moment something changes, instead of the client asking again and again.**
 
 ## Before you start
 <!-- bite: dad67e03-adf5-4065-a399-fbaf7a4bbfb8 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What real-time updates are
 <!-- bite: 456063cc-0d0f-4cbb-afea-8a5044607a97 -->
 
-**Real-time updates mean the server tells the client the moment something changes, instead of the client asking again and again. The connection stays open, and the server writes to it whenever there's news.** Every response so far ended when it was sent. This lesson's response doesn't end: the kitchen screen opens one connection in the morning, and new orders arrive on it all day.
+The kitchen tablet shows new orders only when a cook taps refresh, so a paid order can sit unseen for minutes. So how does a server *tell* a screen the moment something changes, instead of waiting to be asked? **The connection stays open, and the server writes to it whenever there's news.** Every response so far ended when it was sent. This lesson's response doesn't end: the kitchen screen opens one connection in the morning, and new orders arrive on it all day.
 
 This is part 1 of 2. Here we choose server-sent events and build the kitchen stream on one server. Part 2 logs a browser in to the stream, makes it work across many servers, and adds a stream for customers.
 

@@ -4,7 +4,7 @@ id: 85303c8a-7ab1-4c00-8226-8a034be52ec6
 
 # Authentication 3: req.user and the Routes
 
-The auth service can sign people up and log them in. So how does every route find out who's calling, and how do we make TypeScript know `req.user` exists?
+**`req.user` is the logged-in customer or staff member, put on the request by one middleware after it checks the access token, so every handler after it can read who's calling with no extra work.**
 
 ## Before you start
 <!-- bite: 809fb9f9-731b-42d3-8717-663bdb5e1f53 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What req.user is
 <!-- bite: 1e505519-f520-481d-b4e4-26b51e6eb46b -->
 
-`req.user` is the logged-in customer or staff member, put on the request by one middleware after it checks the access token, so every handler after it can read who's calling with no extra work.
+The auth service can sign people up and log them in. So how does every route find out who's calling, and how do we make TypeScript know `req.user` exists?
 
 This is part 3 of 3. We write that middleware, type it, add the auth routes, and then try every attack from parts 1 and 2 with `curl`.
 

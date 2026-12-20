@@ -4,7 +4,7 @@ id: 4f73d8de-85b9-48c5-ac85-baa64d8c2501
 
 # Production Config and Docker 3: The Whole System in Compose
 
-Part 2 packed each service into an image. But Mama Put is seven programs, two databases' worth of storage and three kinds of check. So how do we start all of it, in the right order, with one command and one door open?
+**Docker Compose is a tool that starts several containers together from one file, `compose.yaml`, with their settings, networks and volumes.**
 
 ## Before you start
 <!-- bite: e46e1aac-3680-4830-af59-a4f75e3da65f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Docker Compose is
 <!-- bite: 6d5d9acc-a048-4a60-806b-bfa8ca53ec25 -->
 
-**Docker Compose is a tool that starts several containers together from one file, `compose.yaml`, with their settings, networks and volumes.** Instead of typing a `docker run` for each piece, you describe the whole system once and start it with `docker compose up`.
+Part 2 packed each service into an image. But Mama Put is seven programs, two databases' worth of storage and three kinds of check. So how do we start all of it, in the right order, with one command and one door open? Instead of typing a `docker run` for each piece, you describe the whole system once and start it with `docker compose up`.
 
 This is part 3 of 3. We write `compose.yaml` for all of Mama Put, see what each part of it does, and then run it and test it.
 

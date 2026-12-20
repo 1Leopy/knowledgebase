@@ -4,7 +4,7 @@ id: ed3e9331-e9fa-4a8d-b7cd-3430dfa0e4ef
 
 # Splitting Out a Microservice 2: The Outbox and the Relay
 
-Part 1 gave our events a shape. Now the API has to send them. But it saves a payment in Postgres and announces it in Redis, and no transaction covers both. So how do we make sure a change and its event never disagree?
+**An outbox is a table where a service writes the events it wants to publish, in the same database transaction as the change itself.**
 
 ## Before you start
 <!-- bite: 41394b56-506d-4f1e-b95a-66333bb03b6d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What an outbox is
 <!-- bite: cbbd65ad-4454-47c0-8029-dcd6573f7c56 -->
 
-**An outbox is a table where a service writes the events it wants to publish, in the same database transaction as the change itself. A separate loop, the relay, then publishes them.** Because the change and its event are saved together, they can never disagree.
+Part 1 gave our events a shape. Now the API has to send them. But it saves a payment in Postgres and announces it in Redis, and no transaction covers both. So how do we make sure a change and its event never disagree? **A separate loop, the relay, then publishes them.** Because the change and its event are saved together, they can never disagree.
 
 This is part 2 of 4. We see the gap a crash falls through, close it with an outbox, write the relay, and look back at the gaps from earlier lessons it closes. Part 3 builds the service that reads the events.
 

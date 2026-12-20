@@ -4,7 +4,7 @@ id: 1d9b00c8-805f-48c6-84ac-fb65d62a8a44
 
 # Errors and Structured Responses 2: One Error Handler
 
-In part 1 the services learnt to throw errors in business words. So who turns a thrown `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected?
+**An error handler is the one middleware at the very end of the chain, with four arguments `(err, req, res, next)`, that every thrown error reaches.**
 
 ## Before you start
 <!-- bite: 1a9bd9b7-ad89-41c3-affd-61cd2bbc03ee -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 0e20bf72-a8cc-4a3a-a0d0-b94e69170a34 -->
 
-An error handler is the one middleware at the very end of the chain, with four arguments `(err, req, res, next)`, that every thrown error reaches. It decides the status and shape of every failure, so no route has to.
+In part 1 the services learnt to throw errors in business words. So who turns a thrown `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected? It decides the status and shape of every failure, so no route has to.
 
 This is part 2 of 2 on errors. We add a request ID, write the handler as three doors, put every success in its envelope, and then try every door with `curl`.
 

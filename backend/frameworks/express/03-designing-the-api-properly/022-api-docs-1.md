@@ -4,7 +4,7 @@ id: 75dd18e8-b769-4092-9da5-ad6103ff870e
 
 # API Docs with OpenAPI 1: Schemas That Describe Themselves
 
-The phone team keeps asking on WhatsApp what v2 looks like. Every answer already exists, in our zod schemas. So how do we turn those schemas into documentation that can never fall out of date?
+**API documentation tells the people who use your API what it can do: every route, what to send, what comes back, and what each error means.**
 
 ## Before you start
 <!-- bite: 9ac25ed8-5aa7-45a1-ba4d-485d2ec6d6ac -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What API docs and OpenAPI are
 <!-- bite: c8df7ddb-8fef-4cb7-964f-34bc8f861f80 -->
 
-**API documentation tells the people who use your API what it can do: every route, what to send, what comes back, and what each error means. OpenAPI is the standard file format for that description, so tools can read it too: they can draw a docs website, let you try requests in the browser, and even write client code for you.** If you've ever used a "Try it out" button on a developer website, or seen a page with every endpoint listed in green and blue boxes, that was almost certainly drawn from an OpenAPI file.
+The phone team keeps asking on WhatsApp what v2 looks like. Every answer already exists, in our zod schemas. So how do we turn those schemas into documentation that can never fall out of date? **OpenAPI is the standard file format for that description, so tools can read it too: they can draw a docs website, let you try requests in the browser, and even write client code for you.** If you've ever used a "Try it out" button on a developer website, or seen a page with every endpoint listed in green and blue boxes, that was almost certainly drawn from an OpenAPI file.
 
 This is part 1 of 2. Here the schemas learn to describe themselves and zod turns them into JSON Schema. Part 2 builds the whole document, serves it, and keeps it honest.
 

@@ -4,7 +4,7 @@ id: 740bfe4c-7899-4c4e-b9b8-6ce3988d8c74
 
 # Profiling and the Event Loop: Where Lunchtime's Time Goes
 
-At 12:41 the "slow" alert from Observability 3 fires: the p95 is over a second. But it's slow for every route, even `GET /v2/menu`, which only reads the cache. The traces show the menu handler taking 2 ms, and the request taking 2 seconds. Where did the other 1,998 ms go, and why is one route making every route slow?
+**Profiling means measuring a running program from inside, to see where its time and memory actually go.**
 
 ## Before you start
 <!-- bite: 453f4c80-1189-42c2-93ce-0eea2e165b42 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What profiling is
 <!-- bite: cae437f2-77b5-497a-a770-9f4a24ca2041 -->
 
-**Profiling means measuring a running program from inside, to see where its time and memory actually go. A CPU profiler looks at which function is running about a thousand times a second, so the functions that use the most time show up the most. A heap snapshot lists every object in memory and what is holding on to it.** Metrics and traces say *that* something is slow, and in which request. A profile says *which line*.
+At 12:41 the "slow" alert from Observability 3 fires: the p95 is over a second. But it's slow for every route, even `GET /v2/menu`, which only reads the cache. The traces show the menu handler taking 2 ms, and the request taking 2 seconds. Where did the other 1,998 ms go, and why is one route making every route slow? **A CPU profiler looks at which function is running about a thousand times a second, so the functions that use the most time show up the most. A heap snapshot lists every object in memory and what is holding on to it.** Metrics and traces say *that* something is slow, and in which request. A profile says *which line*.
 
 Node runs your JavaScript on **one thread**, the event loop. While one request's code is running, no other request's code can run. So in Node, a slow function isn't only slow for its own request: everyone waits behind it.
 

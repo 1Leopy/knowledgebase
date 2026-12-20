@@ -4,7 +4,7 @@ id: a7fa6bf6-179d-4120-aae9-2378df4de707
 
 # SLOs and Chaos 1: How Reliable Is Reliable Enough
 
-Observability 3's alert woke Kemi at 3:12 a.m. because one order in five failed: there were five orders that hour. The same week, 1% of lunchtime orders quietly failed every day, and no alert fired at all. Both alerts were "correct". So what should the target be, and when is a problem worth waking someone for?
+**An SLI (service level indicator) is a measurement of what customers experience, such as the share of orders placed successfully and quickly.**
 
 ## Before you start
 <!-- bite: cfc5bba2-2a8a-48d9-8082-fdd127f44cb4 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What SLIs, SLOs and error budgets are
 <!-- bite: 0538c719-be80-4dea-963b-b11e0cddef3b -->
 
-**An SLI (service level indicator) is a measurement of what customers experience, such as the share of orders placed successfully and quickly. An SLO (service level objective) is the target for it over a period, such as 99.5% over 30 days. The error budget is the gap: the failures the target allows, which the team can spend on deploys and experiments, and must protect when it runs low.**
+Observability 3's alert woke Kemi at 3:12 a.m. because one order in five failed: there were five orders that hour. The same week, 1% of lunchtime orders quietly failed every day, and no alert fired at all. Both alerts were "correct". So what should the target be, and when is a problem worth waking someone for? **An SLO (service level objective) is the target for it over a period, such as 99.5% over 30 days. The error budget is the gap: the failures the target allows, which the team can spend on deploys and experiments, and must protect when it runs low.**
 
 Nothing is 100% reliable, and trying for 100% would stop every deploy. The question is how much failure customers will tolerate, measured the way they feel it.
 

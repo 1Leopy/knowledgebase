@@ -4,7 +4,7 @@ id: b8e93f39-d8e0-4199-a9bb-b9783f67ab38
 
 # Versioning 2: Running Two Versions and Retiring One
 
-In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one Express app, and how do you switch v1 off without stranding anyone?
+**Running two versions means mounting one router per version (`/v1`, `/v2`) built from the same services, each with its own presenter and input schema, so old and new clients are both served correctly at the same time.**
 
 ## Before you start
 <!-- bite: 823bd050-f34f-4510-8b3e-c3ffc3b60605 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running two versions means
 <!-- bite: 5b512175-71e8-401b-8b99-6e39e314bb90 -->
 
-Running two versions means mounting one router per version (`/v1`, `/v2`) built from the same services, each with its own presenter and input schema, so old and new clients are both served correctly at the same time.
+In part 1 we wrote a presenter for each version. So how do v1 and v2 run side by side in one Express app, and how do you switch v1 off without stranding anyone?
 
 This is part 2 of 2. We build the routers, try the header way, then retire v1 with a date everyone can see.
 

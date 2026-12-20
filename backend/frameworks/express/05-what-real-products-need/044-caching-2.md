@@ -4,7 +4,7 @@ id: a19a4bae-817a-4f67-bcaf-6fb499fa6e25
 
 # Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits
 
-The menu is cached, but a price change takes up to 10 seconds to show, and phones still ask every time. So how do we make an edit show at once, and how do phones avoid asking at all?
+**Invalidation is making sure a cached copy stops being used once the real data has changed.**
 
 ## Before you start
 <!-- bite: 536b032d-7033-4bd0-99eb-0a592f1f150c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What invalidation is
 <!-- bite: 75fc38a5-2815-4b24-b35f-dca8892224bf -->
 
-Invalidation is making sure a cached copy stops being used once the real data has changed. It's the hard half of caching: storing a copy is easy, knowing when it's wrong is not.
+The menu is cached, but a price change takes up to 10 seconds to show, and phones still ask every time. So how do we make an edit show at once, and how do phones avoid asking at all? It's the hard half of caching: storing a copy is easy, knowing when it's wrong is not.
 
 This is part 2 of 2. We invalidate with generations, add HTTP caching, share the rate limits, and test it all.
 

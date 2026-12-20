@@ -4,7 +4,7 @@ id: d7f987fe-56ca-45f2-8881-c1c13c7a236f
 
 # Background Jobs and Queues 3: A Scheduler You Can Trust
 
-Mama wants a short email at 6 every morning: how many orders yesterday, and how much money came in. One job, once a day. What could go wrong?
+**A trustworthy schedule is one where every run that was due happens once, at the right local time, even after crashes, deploys and outages.**
 
 ## Before you start
 <!-- bite: 43d97eaf-ba2b-4582-b67f-9022f4a2eb73 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a trustworthy schedule is
 <!-- bite: 93353669-33b0-49dd-be83-d37db116f0f2 -->
 
-**A trustworthy schedule is one where every run that was due happens once, at the right local time, even after crashes, deploys and outages. A timer only says "now". A trustworthy schedule also remembers which runs are done, so it can tell a run that's due from one that already happened.** BullMQ gives us the timer part. Postgres will give us the memory.
+Mama wants a short email at 6 every morning: how many orders yesterday, and how much money came in. One job, once a day. What could go wrong? **A timer only says "now". A trustworthy schedule also remembers which runs are done, so it can tell a run that's due from one that already happened.** BullMQ gives us the timer part. Postgres will give us the memory.
 
 This is part 3 of 3 on background jobs. Part 1 built the queues and the worker, and part 2 used them safely. This part makes the jobs that run on a clock as reliable as the ones a customer starts.
 

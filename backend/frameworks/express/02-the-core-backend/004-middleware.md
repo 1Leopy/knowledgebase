@@ -4,7 +4,7 @@ id: 6b7b78e4-edbc-4803-91dc-593df9449e26
 
 # Middleware
 
-Our routes work, but some jobs don't belong to any one route: reading the body, logging, "find this dish or 404". So where does work that runs around many routes go? In middleware.
+**Middleware is a function that runs in the middle, between a request arriving and your route answering it, and it can look at the request, change it, answer it, or pass it on.**
 
 ## Before you start
 <!-- bite: 2ae60e63-ffd5-4992-9a19-f46af20ffabe -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: 9edc93fe-b1cf-420f-b2f7-384fe32ab8d4 -->
 
-**Middleware is a function that runs in the middle, between a request arriving and your route answering it, and it can look at the request, change it, answer it, or pass it on.** You've already used one: `express.json()` reads the body before your routes run. Logging every request, checking a login, and catching errors are all middleware too. In Express, almost everything is.
+Our routes work, but some jobs don't belong to any one route: reading the body, logging, "find this dish or 404". So where does work that runs around many routes go? In middleware. You've already used one: `express.json()` reads the body before your routes run. Logging every request, checking a login, and catching errors are all middleware too. In Express, almost everything is.
 
 In this lesson we see the chain every request walks through, write a logger and a `loadDish` step, attach middleware at three levels, and meet the two special pieces that always go last.
 

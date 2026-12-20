@@ -4,7 +4,7 @@ id: 2fd7faaf-a2ed-4a93-a6c3-3c0e8aefe6f5
 
 # SLOs and Chaos 2: Breaking Things on Purpose
 
-Calling Other Services Safely 1–3 gave Mama Put deadlines, retries, a circuit breaker for Paystack and a cache that falls back to Postgres. Every one of those defences was written, reviewed and tested with a fake that fails on cue. None has ever been seen working against a real slow database or a real hanging connection, under a real lunch rush. Do they hold?
+**Chaos testing means making a dependency slow, flaky or dead on purpose, in a controlled way, while you measure what customers would see.**
 
 ## Before you start
 <!-- bite: 01d1b912-4f05-4486-b5c5-b173d27f68ef -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What chaos testing is
 <!-- bite: f5cb1828-2301-4860-bcf2-90125cf2b092 -->
 
-**Chaos testing means making a dependency slow, flaky or dead on purpose, in a controlled way, while you measure what customers would see. It finds out whether the defences you think you have actually work, before a real outage finds out for you.** It isn't random destruction. Each experiment starts with a written guess about what will happen, and the interesting result is the one where the guess was wrong.
+Calling Other Services Safely 1–3 gave Mama Put deadlines, retries, a circuit breaker for Paystack and a cache that falls back to Postgres. Every one of those defences was written, reviewed and tested with a fake that fails on cue. None has ever been seen working against a real slow database or a real hanging connection, under a real lunch rush. Do they hold? **It finds out whether the defences you think you have actually work, before a real outage finds out for you.** It isn't random destruction. Each experiment starts with a written guess about what will happen, and the interesting result is the one where the guess was wrong.
 
 This is part 2 of 2. Part 1 set the targets. This part uses them as the measure of whether the system coped.
 

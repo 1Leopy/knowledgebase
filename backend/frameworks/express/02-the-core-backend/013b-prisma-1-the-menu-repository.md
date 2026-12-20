@@ -4,7 +4,7 @@ id: 86d93fb0-b2e8-47cc-adbb-de9eb69f5298
 
 # Optional 013b: Prisma 1 — The Menu Repository
 
-Optional 013a put Prisma at the far end of the spectrum. What does that look like inside Mama Put? This lesson builds it.
+**Prisma is a schema-first ORM with three moving parts: a schema file describing your models, a generated client built from that schema, and Prisma Migrate for turning schema changes into SQL migrations.**
 
 ## Before you start
 <!-- bite: ea5574a4-f5fd-4368-aa08-f4e9cf20d0eb -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What Prisma is, in this lesson
 <!-- bite: 914ee77c-9d0d-4c2b-a2eb-8d5d5e50d47c -->
 
-Prisma is a schema-first ORM with three moving parts you will touch: a **schema file** describing your models, a **generated client** built from that schema (typed methods like `prisma.dish.findMany`), and **Prisma Migrate** for turning schema changes into SQL migrations. Our tables already exist, created by lesson 011's runner. So in this detour the schema file is a *description* of migrations 001/002, the client is generated from it, and Migrate stays in its box until the last section of 013c, where we decide who owns the table history from now on.
+Optional 013a put Prisma at the far end of the spectrum. What does that look like inside Mama Put? This lesson builds it. The generated client gives you typed methods like `prisma.dish.findMany`. Our tables already exist, created by lesson 011's runner. So in this detour the schema file is a *description* of migrations 001/002, the client is generated from it, and Migrate stays in its box until the last section of 013c, where we decide who owns the table history from now on.
 
 ## Where we stopped
 <!-- bite: 1893d5e2-ce7d-4ca0-86be-7731b1c216df -->

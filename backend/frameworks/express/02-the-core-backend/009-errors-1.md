@@ -4,7 +4,7 @@ id: dca2774a-0026-4255-ba21-e60e75e1360b
 
 # Errors and Structured Responses 1: One Shape, in Business Words
 
-Every route now checks its input, but our app says "something went wrong" in five different ways. So how should every answer look, good or bad, and how does a service say what went wrong without knowing about HTTP?
+**A structured response means every answer your API gives, good or bad, has the same predictable shape, so a client can handle all of them with one piece of code.**
 
 ## Before you start
 <!-- bite: 03f4758a-ab9c-4e11-b748-eea2f0098e29 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structured responses are
 <!-- bite: 4ce4095d-f412-4294-8db6-1774f68786d5 -->
 
-**A structured response means every answer your API gives, good or bad, has the same predictable shape, so a client can handle all of them with one piece of code.** Error handling is the part of that for bad answers: deciding what each problem is called, which status it gets, what the client is told, and what *only you* get to see in the logs.
+Every route now checks its input, but our app says "something went wrong" in five different ways. So how should every answer look, good or bad, and how does a service say what went wrong without knowing about HTTP? Error handling is the part of that for bad answers: deciding what each problem is called, which status it gets, what the client is told, and what *only you* get to see in the logs.
 
 This is part 1 of 2. Here we choose the two shapes and teach the services to throw errors in business words. In part 2 one error handler turns those errors into the shapes.
 

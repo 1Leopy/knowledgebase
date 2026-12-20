@@ -4,7 +4,7 @@ id: a36eabf6-8732-49d7-a4ef-f8078dc1ac2e
 
 # Scaling Out 1: Three Copies Behind the Gateway
 
-Load Testing 2 found Mama Put's ceiling: about 200 requests a second per API copy, and the server has four cores sitting mostly idle. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one?
+**Scaling out means running more copies of the same service and sharing the requests between them, instead of buying a bigger machine for one copy (scaling up).**
 
 ## Before you start
 <!-- bite: 056a6c9a-b4d2-407f-a8ab-2e2b7f97d0a4 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What scaling out means
 <!-- bite: ce2a6b8f-68d6-4088-ad2c-68e1dc9266ed -->
 
-**Scaling out means running more copies of the same service and sharing the requests between them, instead of buying a bigger machine for one copy (scaling up). It only works if any copy can answer any request, so each copy must keep nothing that the others need.**
+Load Testing 2 found Mama Put's ceiling: about 200 requests a second per API copy, and the server has four cores sitting mostly idle. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one? **It only works if any copy can answer any request, so each copy must keep nothing that the others need.**
 
 Node runs your JavaScript on one thread, so one copy uses about one core for its own work. Three copies on a four-core server use three, and leave one for Postgres and the rest. Three copies also mean one can crash, or be replaced in a deploy, while two keep serving.
 

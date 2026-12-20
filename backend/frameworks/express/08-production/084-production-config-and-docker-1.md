@@ -4,7 +4,7 @@ id: ecd2fb67-0326-4396-a889-310de65c0b97
 
 # Production Config and Docker 1: Config, Health and Shutdown
 
-Mama Put starts from four terminals and a pile of `docker run` commands, and a missing Paystack key goes unnoticed until the first customer pays. So how does an app check itself before it opens, tell the platform it's healthy, and close without dropping anyone?
+**Getting ready for production means making the system start the same way everywhere, refuse to start when it's set up wrong, tell the platform when it's healthy, and stop without dropping anyone's request.**
 
 ## Before you start
 <!-- bite: ac62c8d1-76d9-4679-bdc9-026a240d31cb -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What getting ready for production means
 <!-- bite: 35ecaf8b-e69e-4e4c-9584-00cc847e6850 -->
 
-**Getting ready for production means making the system start the same way everywhere, refuse to start when it's set up wrong, tell the platform when it's healthy, and stop without dropping anyone's request. Docker packs each service with exactly what it needs into an image, and Docker Compose starts the whole system, every service and database, with one command.** Up to now Mama Put has run in four terminals with hand-typed `docker run` commands. These three lessons make it something you could hand to a server.
+Mama Put starts from four terminals and a pile of `docker run` commands, and a missing Paystack key goes unnoticed until the first customer pays. So how does an app check itself before it opens, tell the platform it's healthy, and close without dropping anyone? **Docker packs each service with exactly what it needs into an image, and Docker Compose starts the whole system, every service and database, with one command.** Up to now Mama Put has run in four terminals with hand-typed `docker run` commands. These three lessons make it something you could hand to a server.
 
 This is part 1 of 3, on the app itself: settings checked once, health checks, and a polite shutdown. Part 2 limits the database user and writes the Dockerfile. Part 3 starts everything with Docker Compose.
 

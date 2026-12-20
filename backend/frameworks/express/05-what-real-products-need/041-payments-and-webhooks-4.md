@@ -4,7 +4,7 @@ id: bfa68e0f-52d2-4cec-adfe-e742bbf8d4c6
 
 # Payments and Webhooks 4: Refunds and a Ledger That Balances
 
-Ada paid twice for one order. The cold suya needs ₦500 back. And Mama's accountant wants to know how much money Mama Put really kept last week, after Paystack's fees and every refund. Where in our database is that written down?
+**A ledger is a list of every movement of money, written once and never changed.**
 
 ## Before you start
 <!-- bite: a17f5ae1-7544-4c0b-98df-584532a12d9c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a ledger is
 <!-- bite: ea8dbb31-66ef-4dbb-bf77-9b6100941e42 -->
 
-**A ledger is a list of every movement of money, written once and never changed. Each movement is two or more entries, one per account it touches, and the entries of a movement always add up to zero: money leaving an account is negative, money arriving is positive. An account's balance isn't stored anywhere; it's the sum of its entries.** That rule is called **double-entry**, and it's how accountants have kept books for 500 years, because a mistake that loses or invents money shows up as a sum that isn't zero.
+Ada paid twice for one order. The cold suya needs ₦500 back. And Mama's accountant wants to know how much money Mama Put really kept last week, after Paystack's fees and every refund. Where in our database is that written down? **Each movement is two or more entries, one per account it touches, and the entries of a movement always add up to zero: money leaving an account is negative, money arriving is positive. An account's balance isn't stored anywhere; it's the sum of its entries.** That rule is called **double-entry**, and it's how accountants have kept books for 500 years, because a mistake that loses or invents money shows up as a sum that isn't zero.
 
 This is part 4 of the payments lessons. Parts 1 to 3 took money and told our partner. This part records where the money goes and sends some of it back. Part 5 checks our books against Paystack's every morning.
 

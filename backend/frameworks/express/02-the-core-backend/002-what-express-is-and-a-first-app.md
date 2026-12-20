@@ -4,7 +4,7 @@ id: f16430dc-8803-4126-8b8a-a3b7ba1689ab
 
 # Your First Express App
 
-In Installing and Setting Up Express we installed Node and made an empty project. So what does it take to make that project answer a request, and what does Express actually do when one arrives?
+**Express is a small library for Node.js that makes it easy to answer web requests: you say "when someone asks for this address, run this function", and Express does the rest.**
 
 ## Before you start
 <!-- bite: 903a8fbf-2d8d-42a9-b9b1-d8cb6507b221 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a first Express app is
 <!-- bite: 06079176-6b8e-4d2f-a388-da5f9f300140 -->
 
-**Express is a small library for Node.js that makes it easy to answer web requests: you say "when someone asks for this address, run this function", and Express does the rest.** If you have ever opened a website or an app that loaded a list of things from a server, a backend somewhere took that request and sent the list back.
+In Installing and Setting Up Express we installed Node and made an empty project. So what does it take to make that project answer a request, and what does Express actually do when one arrives? If you have ever opened a website or an app that loaded a list of things from a server, a backend somewhere took that request and sent the list back.
 
 A first Express app is the smallest version of that: a file that creates an app, gives it two addresses to answer, and starts listening. In this lesson we write it, run it, and follow one request through it step by step.
 
