@@ -4,7 +4,7 @@ id: 4395230c-ef72-4318-ade8-5bd7d2a178b0
 
 # Data with PostgreSQL 1: Tables and Migrations
 
-Mama Put API answers properly now, but everything lives in lists that vanish on every restart. So where should the menu and orders really live, and how do we build their tables the same way on every computer? In PostgreSQL, with migrations — driven by a sync driver chosen for how Flask actually runs.
+**A database is a program that stores your app's data safely on disk, so it survives restarts, and lets many requests read and change it at once without stepping on each other.**
 
 ## Before you start
 <!-- bite: 072bad3e-7f67-4262-80d2-c517e6d49df5 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What a database is
 <!-- bite: c21d3bb1-560e-419b-bce2-72a58eccc831 -->
 
-**A database is a program that stores your app's data safely on disk, so it survives restarts, and lets many requests read and change it at once without stepping on each other.** PostgreSQL (often just "Postgres") is one of the most trusted databases there is. Banks, governments and most of the startups you've heard of run on it.
+Mama Put API answers properly now, but everything lives in lists that vanish on every restart. So where should the menu and orders really live, and how do we build their tables the same way on every computer? In PostgreSQL, with migrations — driven by a sync driver chosen for how Flask actually runs. PostgreSQL (often just "Postgres") is one of the most trusted databases there is. Banks, governments and most of the startups you've heard of run on it.
 
 This is part 1 of 3 on moving Mama Put API into Postgres. Here we start the database and build its tables. Part 2 connects the app and writes a real repository; part 3 solves the last-plate race with a transaction.
 

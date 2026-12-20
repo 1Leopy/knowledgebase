@@ -4,7 +4,7 @@ id: 33313a24-4d18-488a-8f30-bd4c1ee79fad
 
 # Payments and Webhooks 3: Sending Our Own Webhooks
 
-Paystack tells us when Ada pays. Now we have news of our own: order 42 is ready for pickup. So how do we tell Okada Riders in a way they can trust, and what if their server is down?
+**Sending a webhook means writing the event down first, then delivering it from a background loop that signs it, retries it with growing waits, and only marks it done when the receiver answers 2xx.**
 
 ## Before you start
 <!-- bite: 1c5c16c3-0ea1-49f0-b949-a84598c57334 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What sending a webhook means
 <!-- bite: e85a3cf7-b569-41d9-b5aa-2496a97341bc -->
 
-**Sending a webhook means writing the event down first, then delivering it from a background loop that signs it, retries it with growing waits, and only marks it done when the receiver answers 2xx.** The receiver is another company's server; it will sometimes be down, slow, or gone. At-least-once delivery with an event id they can dedupe on is the whole contract.
+Paystack tells us when Ada pays. Now we have news of our own: order 42 is ready for pickup. So how do we tell Okada Riders in a way they can trust, and what if their server is down? The receiver is another company's server; it will sometimes be down, slow, or gone. At-least-once delivery with an event id they can dedupe on is the whole contract.
 
 This is part 3 of 3. We enqueue on `order.ready`, build the sender, claim work so two copies can't double-send, and test it with a fake partner. Background Jobs 1 will move this delivery into the general job queue; here it gets its own loop so the mechanics are visible first.
 

@@ -4,7 +4,7 @@ id: c636dcd1-5ab9-4aac-8834-2009a1a1e5b9
 
 # CI and Deployment 2: A Server and a Deploy
 
-CI builds commit-tagged images. DNS points at a server. So how does production actually run — and how does a verified image get from the registry onto that server, rolled out one copy at a time, with a way back if it's wrong?
+**A deployment is replacing the running version with a new one in a way that keeps the service correct throughout: migrations first, then copies swapped one at a time behind readiness, then proof (smoke checks) that the new version actually serves — with the previous version one command away if it doesn't.**
 
 ## Before you start
 <!-- bite: 4d35ab1f-d430-403f-a96e-7e7afbc6dd63 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a deployment is
 <!-- bite: 0783a7d9-c01b-4064-9f2a-120c8eca0c5d -->
 
-**A deployment is replacing the running version with a new one in a way that keeps the service correct throughout: migrations first, then copies swapped one at a time behind readiness, then proof (smoke checks) that the new version actually serves — with the previous version one command away if it doesn't.** The deploy script is the contract; CI just invokes it.
+CI builds commit-tagged images. DNS points at a server. So how does production actually run — and how does a verified image get from the registry onto that server, rolled out one copy at a time, with a way back if it's wrong? The deploy script is the contract; CI just invokes it.
 
 This is part 2 of 3. Here: the production server, its Compose override, Caddy, SSH deploys, and the self-checking script. Part 3 makes the changes themselves safe (expand/contract), rollbacks routine, and dependencies fresh.
 

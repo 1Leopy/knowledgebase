@@ -4,7 +4,7 @@ id: 42f27162-30fd-47d3-a8b2-267d25331fd5
 
 # Sagas 1: Booking a Rider, Step by Step
 
-Mama Put starts delivering. After Ada pays, a rider has to be booked with Okada Riders before the kitchen cooks, or the food goes cold waiting. But Okada Riders' system isn't our database. So how do you make "paid, then rider booked, then cooked" happen reliably, when no transaction can cover all of it?
+**A saga is a long piece of work split into steps, each a small transaction of its own, where every step that can be undone has a compensating step that undoes it.**
 
 ## Before you start
 <!-- bite: 3657f044-31bc-4f7a-aa42-3b276b800ffd -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a saga is
 <!-- bite: 189836c4-40ad-4f21-afb8-c1e60dd63d65 -->
 
-**A saga is a long piece of work split into steps, each a small transaction of its own, where every step that can be undone has a compensating step that undoes it. If a later step fails, the saga runs the compensations for the steps already done, in reverse, so the system ends up consistent without ever holding one transaction across everything.** It trades "all or nothing, instantly" for "all, or everything undone, eventually".
+Mama Put starts delivering. After Ada pays, a rider has to be booked with Okada Riders before the kitchen cooks, or the food goes cold waiting. But Okada Riders' system isn't our database. So how do you make "paid, then rider booked, then cooked" happen reliably, when no transaction can cover all of it? **If a later step fails, the saga runs the compensations for the steps already done, in reverse, so the system ends up consistent without ever holding one transaction across everything.** It trades "all or nothing, instantly" for "all, or everything undone, eventually".
 
 This is part 1 of 2 on sagas. This part builds the delivery saga and runs its happy path: paid, rider booked, cooked, picked up, delivered. Part 2 makes it fail, every way it can, and undoes it properly.
 

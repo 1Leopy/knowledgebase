@@ -4,7 +4,7 @@ id: e2ef79ef-5230-4428-84ed-48ae874c4f3f
 
 # Read Replicas and Partitioning 2: One Table a Month
 
-The outbox keeps every event Mama Put has ever published — by design, since CQRS 2. A few hundred thousand rows is nothing today. In two years it won't be. So how does a table age gracefully, one month at a time, without ever stopping writes?
+**Partitioning means splitting one logical table into several physical tables (partitions) by a key — here, calendar months of `occurred_at` — so the database touches only the months a query needs, and old months can be detached, archived or dropped whole.**
 
 ## Before you start
 <!-- bite: 439a5caf-31d7-4c96-bdbf-8e9294c5374d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What partitioning is
 <!-- bite: 5fb80eb6-ee4b-4139-b621-c03ff7c3ab45 -->
 
-**Partitioning means splitting one logical table into several physical tables (partitions) by a key — here, calendar months of `occurred_at` — so the database touches only the months a query needs, and old months can be detached, archived or dropped whole.** Queries with the partition key prune the rest away; the table still answers as one table to every statement that names it.
+The outbox keeps every event Mama Put has ever published — by design, since CQRS 2. A few hundred thousand rows is nothing today. In two years it won't be. So how does a table age gracefully, one month at a time, without ever stopping writes? Queries with the partition key prune the rest away; the table still answers as one table to every statement that names it.
 
 This is part 2 of 2. Here: which tables earn it, the rules it imposes, converting the outbox without copying it, and the monthly lifecycle job.
 

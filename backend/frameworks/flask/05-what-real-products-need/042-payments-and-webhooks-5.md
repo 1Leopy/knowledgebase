@@ -4,7 +4,7 @@ id: 7b919b42-36c2-4e2b-98ac-b9dcfac92a2b
 
 # Payments and Webhooks 5: Reconciling with Paystack Every Morning
 
-The ledger balances with itself, webhooks settle exactly once, refunds never double. But does our book match Paystack's? So how do we compare a whole Lagos day of their payments against ours, fix what's safe, and report the rest?
+**Reconciliation is comparing what an outside system says happened with what our book says happened, for one day at a time, fixing the differences that are safe to fix and reporting the rest to a person.**
 
 ## Before you start
 <!-- bite: 4e3a2073-400d-4428-8cd3-f5e13b61bc9f -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What reconciliation is
 <!-- bite: 386fb4ad-c431-474b-8ae8-3802f4f28307 -->
 
-**Reconciliation is comparing what an outside system says happened with what our book says happened, for one day at a time, fixing the differences that are safe to fix and reporting the rest to a person.** Every system disagrees with every other system eventually — lost webhooks, late lists, wrong amounts. Reconciliation is the daily appointment where the disagreements get found while they're still cheap.
+The ledger balances with itself, webhooks settle exactly once, refunds never double. But does our book match Paystack's? So how do we compare a whole Lagos day of their payments against ours, fix what's safe, and report the rest? Every system disagrees with every other system eventually — lost webhooks, late lists, wrong amounts. Reconciliation is the daily appointment where the disagreements get found while they're still cheap.
 
 This is part 5 of 5, and the end of the payments arc's first pass. We list Paystack's day, bucket it by Lagos date, compare both directions, settle the one fixable kind, check our own books, and save a report.
 

@@ -4,7 +4,7 @@ id: 222dac72-44ae-4ce8-98de-091261f28bee
 
 # Authentication 2: Access and Refresh Tokens
 
-In part 1 we chose tokens and built the tables. So how does a server sign a token nobody can forge, and how does the phone stay logged in for days with a token that lasts only 15 minutes?
+**An access token is a short-lived, signed piece of text the phone sends with every request; a refresh token is a long-lived, single-use secret it sends only to get a new access token.**
 
 ## Before you start
 <!-- bite: e8f21012-ca5d-4ad6-8cde-0863ba8c9d24 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What access and refresh tokens are
 <!-- bite: c6ee3086-fa88-457d-94d2-2275246d1ae0 -->
 
-An access token is a short-lived, signed piece of text the phone sends with every request; a refresh token is a long-lived, single-use secret it sends only to get a new access token. Together they keep someone logged in for weeks while any one stolen access token is useful for only 15 minutes.
+In part 1 we chose tokens and built the tables. So how does a server sign a token nobody can forge, and how does the phone stay logged in for days with a token that lasts only 15 minutes? Together they keep someone logged in for weeks while any one stolen access token is useful for only 15 minutes.
 
 This is part 2 of 3. We sign and check access tokens, make refresh tokens, and write the auth service that hands out both.
 

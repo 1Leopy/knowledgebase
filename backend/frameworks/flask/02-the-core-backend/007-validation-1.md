@@ -4,7 +4,7 @@ id: 241c790e-8ae8-4a8a-8086-46ecdba79396
 
 # Input Validation 1: Describing Good Input
 
-Our app is wired up cleanly inside, but it still believes every word a client sends. So how do we describe what good input looks like, so a program can check it? With a schema. Flask itself gives you none — so the first job is choosing one, out loud.
+**Input validation means checking everything a client sends (the body, the path parameters and the query string) before your code uses it, and refusing the request if it's wrong.**
 
 ## Before you start
 <!-- bite: 5b819750-d460-462a-87b5-788e7f33f16f -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What input validation is
 <!-- bite: 32821857-5644-4ee3-bc22-60b5cb18c091 -->
 
-**Input validation means checking everything a client sends (the body, the path parameters and the query string) before your code uses it, and refusing the request if it's wrong.** Every form you've filled online that said "please enter a valid email" was doing a small part of this. The backend has to do it too, and more strictly, because anyone can send a request straight to your API without going through any form at all.
+Our app is wired up cleanly inside, but it still believes every word a client sends. So how do we describe what good input looks like, so a program can check it? With a schema. Flask itself gives you none — so the first job is choosing one, out loud. Every form you've filled online that said "please enter a valid email" was doing a small part of this. The backend has to do it too, and more strictly, because anyone can send a request straight to your API without going through any form at all.
 
 This is part 1 of 2. Here we choose the guard and write the **models** — the descriptions of good input — and try them on their own. In part 2 we plug them into every route. One Flask-honest point up front: unlike FastAPI, where your type hints become the validation rules automatically, Flask declares nothing. The guard below is **our choice**, written and owned by this codebase, and everything it catches is a rule we chose to state.
 

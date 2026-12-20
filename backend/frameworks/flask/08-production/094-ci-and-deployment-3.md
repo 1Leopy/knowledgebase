@@ -4,7 +4,7 @@ id: 21678f46-b1ad-4bf8-8769-1dfa3623a67f
 
 # CI and Deployment 3: Safe Changes, Rollbacks and Upkeep
 
-Deploys are automated and rollbacks are one command. So what makes a *change* safe to ship and safe to undo — and how do the dependencies underneath it all stay fresh without a human remembering?
+**Expand and contract is changing a schema in three moves: first add the new shape while keeping the old (expand), switch readers and writers over (move over), then remove the old shape (contract) — so at every moment, both the old code and the new code work against the database as it is.**
 
 ## Before you start
 <!-- bite: 9ab560f1-1622-4fdf-bb7c-05022256ea75 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What expand and contract is
 <!-- bite: 3438dc31-052c-4b05-9ddb-61269e16981c -->
 
-**Expand and contract is changing a schema in three moves: first add the new shape while keeping the old (expand), switch readers and writers over (move over), then remove the old shape (contract) — so at every moment, both the old code and the new code work against the database as it is.** It is Versioning 1's "add, don't change; then retire the old thing" applied to tables, events and configs. Paired with it: **roll forward** — code rolls back by tag, data never rolls back; fixes are new migrations, not down-migrations.
+Deploys are automated and rollbacks are one command. So what makes a *change* safe to ship and safe to undo — and how do the dependencies underneath it all stay fresh without a human remembering? It is Versioning 1's "add, don't change; then retire the old thing" applied to tables, events and configs. Paired with it: **roll forward** — code rolls back by tag, data never rolls back; fixes are new migrations, not down-migrations.
 
 This is part 3 of 3, the last CI lesson. Here: expand-and-contract (the Python shape), manual rollback, Dependabot, and pipeline safety.
 

@@ -4,7 +4,7 @@ id: 84ffd977-f147-41db-8f66-2f8063efa7e5
 
 # Your First Flask Server
 
-In Installing and Setting Up Flask we installed uv and made an empty project. So what does it take to make that project answer a request, and what does Flask actually do when one arrives?
+**Flask is the minimalist end of Python web frameworks: it gives you routing, request and response objects, templating (Jinja2) and a development server — and no ORM, no validation, no auth, no admin and no project structure.**
 
 ## Before you start
 <!-- bite: 6ede9c70-3f78-4e90-826e-cc64b2b1f7c5 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a first Flask server is
 <!-- bite: af32f14e-0d22-4021-870f-c0bed9088f08 -->
 
-**Flask is the minimalist end of Python web frameworks: it gives you routing, request and response objects, templating (Jinja2) and a development server — and no ORM, no validation, no auth, no admin and no project structure.** Those are your decisions, usually made by adding extension packages. That's the trade — total control, and several things to maintain that a bigger framework would have declared for you.
+In Installing and Setting Up Flask we installed uv and made an empty project. So what does it take to make that project answer a request, and what does Flask actually do when one arrives? Those are your decisions, usually made by adding extension packages. That's the trade — total control, and several things to maintain that a bigger framework would have declared for you.
 
 A first Flask server is the smallest version of that: a `create_app()` function that builds an `app` object with two routes, started by Flask's command line (in development) or gunicorn (in production). In this lesson we write it, run it, follow one request through the layers under it, meet Blueprints and the request context, and see exactly what Flask leaves out.
 

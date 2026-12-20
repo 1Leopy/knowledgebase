@@ -4,7 +4,7 @@ id: b53e1148-e4d5-4713-ad22-2729bb6d1cac
 
 # Indexes and Query Plans 2: Live Tables, Unused Indexes and Search
 
-Part 1 found the index the kitchen needs, and tried it inside a rolled-back transaction. Now it has to go on the real orders table, at lunchtime, with orders arriving every few seconds. So how do you add an index without making every new order wait?
+**Changing a live table means changing its structure (adding an index, a column, a constraint) while the app keeps reading and writing it.**
 
 ## Before you start
 <!-- bite: 73669c52-5911-4b28-86f0-36eec27ba546 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What changing a live table means
 <!-- bite: df62dc3a-e6fd-44f8-be8f-01d8393802b8 -->
 
-**Changing a live table means changing its structure (adding an index, a column, a constraint) while the app keeps reading and writing it. Most such changes take a lock on the table, and while a change holds a lock, every query that needs a conflicting lock waits in line behind it.** On your laptop that's a pause you don't notice. On a busy table it's every customer's order hanging until the change finishes.
+Part 1 found the index the kitchen needs, and tried it inside a rolled-back transaction. Now it has to go on the real orders table, at lunchtime, with orders arriving every few seconds. So how do you add an index without making every new order wait? **Most such changes take a lock on the table, and while a change holds a lock, every query that needs a conflicting lock waits in line behind it.** On your laptop that's a pause you don't notice. On a busy table it's every customer's order hanging until the change finishes.
 
 This is part 2 of 2. We add the kitchen's index without blocking orders, teach the migration runner how, count what every index costs on *this* schema, and decide about search.
 

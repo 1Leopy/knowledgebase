@@ -4,7 +4,7 @@ id: 22cebe3a-c867-4661-851c-a7be9eea9469
 
 # Data with PostgreSQL 2: The Pool and a Real Repository
 
-In part 1 we built the tables, but the app still reads its lists. So how does a Flask app talk to Postgres, quickly and safely, without any other file noticing the change?
+**A repository on Postgres is the same storekeeper from Structuring a Flask App, with a real storeroom: it has exactly the methods `MenuRepository` promises (`list`, `find_by_id`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching a list.**
 
 ## Before you start
 <!-- bite: a816f4bf-217b-4b1a-b95b-86fb5eac0f8b -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a repository on Postgres is
 <!-- bite: 2142a730-7b9f-4dc4-ac78-464da15d1d1f -->
 
-A repository on Postgres is the same storekeeper from Structuring a Flask App, with a real storeroom: it has exactly the methods `MenuRepository` promises (`list`, `find_by_id`, `create`, `update`, `remove`), but each one runs SQL through a shared pool of connections instead of touching a list.
+In part 1 we built the tables, but the app still reads its lists. So how does a Flask app talk to Postgres, quickly and safely, without any other file noticing the change?
 
 This is part 2 of 3. We open the pool, write the menu repository, and see why the way values reach the SQL matters so much. Part 3 wires everything in and fixes the last-plate race.
 

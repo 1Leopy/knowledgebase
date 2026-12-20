@@ -4,7 +4,7 @@ id: eea9e9c0-bf69-4929-9ae5-abf06f3b08f8
 
 # Input Validation 2: Checking Every Request
 
-In part 1 we wrote the menu models, but no route uses them yet. So how does every route check its input in one line, and what should the client hear when it's wrong?
+**Checking a request means running each piece of it (the body and the query string; path parameters are already handled below) through its model before the view does anything else, and stopping with a 400 if any piece fails.**
 
 ## Before you start
 <!-- bite: 540148c2-aa88-4863-9cb9-0d6d0921421e -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What checking a request means
 <!-- bite: 39d9496f-5001-4f1b-bf26-cc1289666707 -->
 
-Checking a request means running each piece of it (the body and the query string; path parameters are already handled below) through its model **before** the view does anything else, and stopping with a 400 if any piece fails.
+In part 1 we wrote the menu models, but no route uses them yet. So how does every route check its input in one line, and what should the client hear when it's wrong?
 
 This is part 2 of 2 on validation. We write one small helper per piece, use it in every route, and then draw the line between a request that's badly formed and one that's fine but breaks a business rule.
 

@@ -4,7 +4,7 @@ id: 74620f9a-91a0-4e4b-8d18-4e9125b0c6ac
 
 # API Docs with OpenAPI 2: Building, Serving and Checking the Document
 
-In part 1 the views learnt to describe themselves and flasgger learnt to collect them. So how do we save the document as a file, show it for both versions, and make sure it never drifts from the code — including the drift flasgger itself cannot see?
+**An OpenAPI document is one JSON object: some information about the API, a list of paths (each with its operations, parameters, bodies and responses), and components that are written once and referred to everywhere.**
 
 ## Before you start
 <!-- bite: 87a25624-88fb-48b1-9c70-1cad61f893a2 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What an OpenAPI document holds
 <!-- bite: 77d2d5c9-c856-41aa-afd8-3c7fb52f4ce3 -->
 
-An OpenAPI document is one JSON object: some information about the API, a list of **paths** (each with its operations, parameters, bodies and responses), and **components** that are written once and referred to everywhere. Flasgger's document is Swagger 2.0 flavoured (`paths`, `definitions`, `info`) — older than Express's hand-built 3.1, and read by every tool in this lesson. Part 1 chose that trade out loud.
+In part 1 the views learnt to describe themselves and flasgger learnt to collect them. So how do we save the document as a file, show it for both versions, and make sure it never drifts from the code — including the drift flasgger itself cannot see? Flasgger's document is Swagger 2.0 flavoured (`paths`, `definitions`, `info`) — older than Express's hand-built 3.1, and read by every tool in this lesson. Part 1 chose that trade out loud.
 
 This is part 2 of 2. We serve the document for every mount, save it as a file, and add the habits that keep it true.
 

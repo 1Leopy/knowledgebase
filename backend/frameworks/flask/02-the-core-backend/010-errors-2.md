@@ -4,7 +4,7 @@ id: 53ce5c7a-e5f0-4e87-951a-e8dcf7d5625c
 
 # Errors and Structured Responses 2: One Error Handler
 
-In part 1 the services learnt to raise errors in business words. So who turns a raised `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected — including the ones Flask itself raises before your view runs?
+**An error handler in Flask is a function registered for an exception type or status code — `@app.errorhandler(AppError)`, `@app.errorhandler(404)`, `@app.errorhandler(Exception)` — that Flask calls whenever a matching exception escapes a view, a hook or routing itself.**
 
 ## Before you start
 <!-- bite: 0fa7c36f-9f1c-40ec-8f79-77f718cc3d5d -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: ab18fb6e-e480-4a2b-a5c1-7a96bf452f1f -->
 
-An error handler in Flask is a function registered for an exception type or status code — `@app.errorhandler(AppError)`, `@app.errorhandler(404)`, `@app.errorhandler(Exception)` — that Flask calls whenever a matching exception escapes a view, a hook or routing itself. It decides the status and shape of every failure, so no view has to.
+In part 1 the services learnt to raise errors in business words. So who turns a raised `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected — including the ones Flask itself raises before your view runs? It decides the status and shape of every failure, so no view has to.
 
 This is part 2 of 2 on errors. We add a request ID, write the handlers as three doors, put every success in its envelope, and then try every door with `curl`.
 

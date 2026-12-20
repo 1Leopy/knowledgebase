@@ -4,7 +4,7 @@ id: 3729cef6-4a19-4091-a749-cd18e757dc97
 
 # Splitting Out a Microservice 4: A Notification Platform
 
-The notifications service sends two messages today, and their wording is written in its code. Mama's new helper wants to change words without a deploy, add WhatsApp, stop texting people at midnight, and know whether a text really arrived. So what turns a service that sends two messages into a platform for all of them?
+**A notification platform is one service that every part of a system hands its "tell the customer" work to.**
 
 ## Before you start
 <!-- bite: 2bc895f1-e973-4f95-979f-a74f78a299df -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a notification platform is
 <!-- bite: bde60acd-6f86-43d2-b747-7ba2f745a16c -->
 
-**A notification platform is one service that every part of a system hands its "tell the customer" work to. It owns the wording (templates), the routes (channels like email, SMS and WhatsApp), the manners (quiet hours and limits), and the record of what was sent and whether it arrived.** Nobody else in the system decides how a message is worded or sent; they only say what happened.
+The notifications service sends two messages today, and their wording is written in its code. Mama's new helper wants to change words without a deploy, add WhatsApp, stop texting people at midnight, and know whether a text really arrived. So what turns a service that sends two messages into a platform for all of them? **It owns the wording (templates), the routes (channels like email, SMS and WhatsApp), the manners (quiet hours and limits), and the record of what was sent and whether it arrived.** Nobody else in the system decides how a message is worded or sent; they only say what happened.
 
 This is part 4 of 4 on splitting out a microservice. Parts 1 to 3 cut notifications out of the API and fed it events. This part grows it from two hard-coded messages into the platform that stage 12 of the core's real systems describes.
 

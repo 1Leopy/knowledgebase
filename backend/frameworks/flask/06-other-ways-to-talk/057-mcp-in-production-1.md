@@ -4,7 +4,7 @@ id: 539eae24-0680-4a83-b90f-2426baa8284b
 
 # MCP in Production 1: Logging In as the Person
 
-Public read-only tools were easy. Now the assistant must act *as Bayo* — his orders, his scopes, his consent — over a protocol whose login is OAuth, in a process that has no `g.current_user`. So how does the login flow work, and how do token checks survive the move to a second process?
+**Running MCP in production means every personal tool call carries who it acts for, granted by that assistant's consent and checked on every request.**
 
 ## Before you start
 <!-- bite: d49c74cd-03b0-438f-b537-2273b92ed03d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What running MCP in production means
 <!-- bite: 943519d7-55c3-4266-bf3b-b9a061f98ae5 -->
 
-**Running MCP in production means the tools stop being a public reading room and start being Bayo's hands: every personal call carries *who* it acts for, granted by *this* assistant's consent, checked on every request.** The spec borrows OAuth 2.1's shape — resource indicators, audience-bound tokens — so any compliant client and authorization server interoperate with ours.
+Public read-only tools were easy. Now the assistant must act *as Bayo* — his orders, his scopes, his consent — over a protocol whose login is OAuth, in a process that has no `g.current_user`. So how does the login flow work, and how do token checks survive the move to a second process? **The tools stop being a public reading room and start being Bayo's hands.** The spec borrows OAuth 2.1's shape — resource indicators, audience-bound tokens — so any compliant client and authorization server interoperate with ours.
 
 This is part 1 of 3. Login, token checks, the always-customer actor, and scopes. Part 2 spends money (quotes, confirmation, payment kept with the person). Part 3 bounds the blast radius: prompt injection, per-person limits, the daily cap, and the audit trail.
 

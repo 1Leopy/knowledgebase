@@ -4,7 +4,7 @@ id: 3d22d3fa-7db7-4e53-85ce-c5af5c514af5
 
 # Profiling: Where Lunchtime's Time Goes
 
-At 12:40 every day, the menu in one worker gets slow for three seconds at a time, three times a minute. The database is idle. So where does the time go, and why does one slow function make *some* customers wait and others not at all?
+**Profiling is measuring where a program actually spends its time (CPU profile) or holds its memory (heap snapshot), instead of guessing.**
 
 ## Before you start
 <!-- bite: eb4ffbb4-8648-41d6-ab97-435b0e3baed3 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What profiling is
 <!-- bite: cf7ca9d6-2386-41cb-959e-6876c2b43435 -->
 
-**Profiling is measuring where a program actually spends its time (CPU profile) or holds its memory (heap snapshot), instead of guessing. A CPU profile records what the interpreter was doing; a flame graph draws those samples so the widest box is the biggest consumer. A heap snapshot lists what objects exist and what is still referring to them.** Metrics tell you the server is slow. Profiling tells you which function.
+At 12:40 every day, the menu in one worker gets slow for three seconds at a time, three times a minute. The database is idle. So where does the time go, and why does one slow function make *some* customers wait and others not at all? **A CPU profile records what the interpreter was doing; a flame graph draws those samples so the widest box is the biggest consumer. A heap snapshot lists what objects exist and what is still referring to them.** Metrics tell you the server is slow. Profiling tells you which function.
 
 This is a standalone lesson in the production part. It uses Observability 2's metrics as its starting signal.
 

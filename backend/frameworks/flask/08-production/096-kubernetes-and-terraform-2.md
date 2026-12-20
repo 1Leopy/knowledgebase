@@ -4,7 +4,7 @@ id: d61bbd7d-b688-4fc1-8cb9-1bee1c000513
 
 # Kubernetes and Terraform 2: Mama Put on Kubernetes
 
-The cluster exists: three nodes, a load balancer, DNS. Now Mama Put itself has to run on it — spread across nodes, rolled out without dropping, stopped politely, scaled within its connection budget, and deployed by CI with a service account that can do almost nothing else. And then we're done: this is the last lesson of the Flask subject.
+**Kubernetes is a cluster operating system: you describe desired state (3 replicas of this image, spread across nodes, behind a Service), and controllers converge reality to it — scheduling pods, replacing dead ones, rolling versions, and removing terminated pods from DNS before they stop.**
 
 ## Before you start
 <!-- bite: 396e8a31-ef9c-4d04-b556-16fce9ef4834 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Kubernetes does
 <!-- bite: 1efbadf6-5495-4ee1-9738-84d0c26c1e6f -->
 
-**Kubernetes is a cluster operating system: you describe desired state (3 replicas of this image, spread across nodes, behind a Service), and controllers converge reality to it — scheduling pods, replacing dead ones, rolling versions, and removing terminated pods from DNS before they stop.** Our Compose file described services on one machine; Kubernetes describes the same services as intentions the cluster keeps true across three.
+The cluster exists: three nodes, a load balancer, DNS. Now Mama Put itself has to run on it — spread across nodes, rolled out without dropping, stopped politely, scaled within its connection budget, and deployed by CI with a service account that can do almost nothing else. And then we're done: this is the last lesson of the Flask subject. Our Compose file described services on one machine; Kubernetes describes the same services as intentions the cluster keeps true across three.
 
 This is part 2 of 2, and the final lesson of the Flask subject. The same apps, images, probes, gateway thread loops and budgets move over almost unchanged — which is the point: the contracts built in earlier parts (readiness, DNS discovery, fewest-in-flight, `SKIP LOCKED` claims) were already the Kubernetes shape.
 

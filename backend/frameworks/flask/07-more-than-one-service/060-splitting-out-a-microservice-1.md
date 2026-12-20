@@ -4,7 +4,7 @@ id: 2fb0c0f3-9df2-4232-8292-588863e68fe1
 
 # Splitting Out a Microservice 1: Where to Cut
 
-Mama Put is one program, and it works. So why would anyone saw it in half — and if they must, where is the first cut that makes the second piece *safer*, not just more distributed?
+**A microservice is a separate program, with its own code, its own data and its own deploys, that does one part of a bigger system's job and talks to the other parts only through the network.**
 
 ## Before you start
 <!-- bite: d0e32f75-b2d4-4697-98f4-a61db0d5d623 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a microservice is
 <!-- bite: 4a0080f4-11a9-497b-9a97-cc20b435d932 -->
 
-**A microservice is a separate program, with its own code, its own data and its own deploys, that does one part of a bigger system's job and talks to the other parts only through the network. Splitting one out means taking a job your main app does today and giving it to a new service of its own.** This lesson makes Mama Put two services, and the hard part isn't writing the second one. It's how they talk without becoming one program again, tangled across a network.
+Mama Put is one program, and it works. So why would anyone saw it in half — and if they must, where is the first cut that makes the second piece *safer*, not just more distributed? **Splitting one out means taking a job your main app does today and giving it to a new service of its own.** This lesson makes Mama Put two services, and the hard part isn't writing the second one. It's how they talk without becoming one program again, tangled across a network.
 
 This is part 1 of 4 in this subject's arc (this batch writes parts 1–2: the cut, and the outbox that publishes across it). Here we decide whether to split at all, what to split out first, who owns which data, and what the events between the services look like. Part 2 publishes those events reliably with an outbox. The consumer side is [[backend/frameworks/flask/07-more-than-one-service/062-splitting-out-a-microservice-3|062 — Splitting Out 3]].
 

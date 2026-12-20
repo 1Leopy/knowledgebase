@@ -4,7 +4,7 @@ id: 0b946482-aa29-4bf9-8169-73e777d1c92f
 
 # Structuring a Flask App
 
-Everything we've built lives in one `main.py`, and it's getting crowded. Flask will happily run it like that forever. So how should the code be split up, and who decides? In Flask, you do — with Blueprints as the grouping tool and `create_app()` as the builder.
+**Structuring an app means deciding which code goes in which file, so that each file has one job and you can find, change and test things without reading everything.**
 
 ## Before you start
 <!-- bite: 09576e6d-46d2-45fa-be19-6ebff8dc7a90 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What structuring an app is
 <!-- bite: a196450f-59fe-43b1-b3b2-0a3699c08497 -->
 
-**Structuring an app means deciding which code goes in which file, so that each file has one job and you can find, change and test things without reading everything.** Flask doesn't decide this for you. It will run a 2,000-line `main.py` just as happily as a tidy project, so the structure is your job, and the earlier you do it, the cheaper it is.
+Everything we've built lives in one `main.py`, and it's getting crowded. Flask will happily run it like that forever. So how should the code be split up, and who decides? In Flask, you do — with Blueprints as the grouping tool and `create_app()` as the builder. Flask doesn't decide this for you. It will run a 2,000-line `main.py` just as happily as a tidy project, so the structure is your job, and the earlier you do it, the cheaper it is.
 
 In this lesson Mama Put API gets feature folders (`menu/`, `orders/`), three layers in each (routes, service, repository), a `shared/` folder for the pieces both features use, and its `create_app()` in `main.py` becomes the one place that registers everything — the Flask version of the FastAPI subject's `factory.py`.
 

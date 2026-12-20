@@ -4,7 +4,7 @@ id: dc2bd22b-6347-4383-bb9d-6ed0af2d2af4
 
 # Production Config and Docker 3: The Whole System in Compose
 
-We have, scattered across the course: a gateway, an API, a worker, notifications, two Redis servers, Postgres, Jaeger, Prometheus, fake Paystack for tests, and three database users with different powers. So how does all of it start, in order, with one command, and exactly one door open?
+**Docker Compose is a file describing a set of containers that work together, services, networks, volumes, start order and published ports, and one command (`docker compose up`) that runs the whole set.**
 
 ## Before you start
 <!-- bite: abf55a3e-353e-434f-9b88-1d2c7393e7af -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What Docker Compose is
 <!-- bite: 6e062261-ecac-47ab-bb6b-af38f3b22d17 -->
 
-**Docker Compose is a file describing a set of containers that work together, services, networks, volumes, start order and published ports, and one command (`docker compose up`) that runs the whole set.** Each service is built from its Dockerfile (Production Config and Docker 2), finds the others by name on the internal network, and starts only when what it needs is ready.
+We have, scattered across the course: a gateway, an API, a worker, notifications, two Redis servers, Postgres, Jaeger, Prometheus, fake Paystack for tests, and three database users with different powers. So how does all of it start, in order, with one command, and exactly one door open? Each service is built from its Dockerfile (Production Config and Docker 2), finds the others by name on the internal network, and starts only when what it needs is ready.
 
 This is part 3 of 3. Here: the whole system in `compose.yaml`, what lives where, photos and certificates, and running it.
 

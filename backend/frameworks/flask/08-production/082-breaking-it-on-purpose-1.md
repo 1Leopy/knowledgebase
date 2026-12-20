@@ -4,7 +4,7 @@ id: 81e7c881-c550-4704-9451-28454dd52002
 
 # Breaking It on Purpose 1: Accounts and Sessions
 
-Reviews check that code does what we meant. Scenarios check that it survives what customers actually do. So how do we write down the ways accounts and sessions get abused, and make the system prove itself against each one, forever?
+**Breaking it on purpose means writing down, in a customer's or attacker's words, the things that must not happen, "sign up with an email that's already registered", "guess a password fifty times", "open an expired reset link", "keep using a token after logout", and turning each into an automated test run against the real app, forever.**
 
 ## Before you start
 <!-- bite: ba464401-a74b-4f4b-9fee-639eb717914c -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What breaking it on purpose means
 <!-- bite: a8ee6aa6-b017-4b92-a812-3f10045a76e8 -->
 
-**Breaking it on purpose means writing down, in a customer's or attacker's words, the things that must not happen, "sign up with an email that's already registered", "guess a password fifty times", "open an expired reset link", "keep using a token after logout", and turning each into an automated test run against the real app, forever.** Reviews miss seams. Scenarios test seams: places where two correct-looking components meet and the combination is wrong. They are also the only tests that read like the incident report will.
+Reviews check that code does what we meant. Scenarios check that it survives what customers actually do. So how do we write down the ways accounts and sessions get abused, and make the system prove itself against each one, forever? Reviews miss seams. Scenarios test seams: places where two correct-looking components meet and the combination is wrong. They are also the only tests that read like the incident report will.
 
 This is part 1 of 2. Here: accounts and sessions, duplicate signups, password guessing, reset links, signed-out access, logout, deletion. Part 2 covers input, money, networks and backups.
 

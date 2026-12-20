@@ -4,7 +4,7 @@ id: 0fad6d7b-e010-4824-ae13-8f64e482c073
 
 # Testing 1: Unit and HTTP Tests
 
-For thirty lessons we've checked Mama Put API by hand with `curl`. Change one line tomorrow and you'd have to run a hundred of those checks again. So how do we hand that checking to the computer — in Flask's own shape?
+**A test is a small program that runs a piece of your code with known inputs and checks the result, so the computer, not you, does the "did I break anything?" checking, every time you change something.**
 
 ## Before you start
 <!-- bite: 99562ec0-cd55-4d10-ad9b-aa05bce47bcf -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a test is
 <!-- bite: 814523aa-60a9-455a-8e0f-4d2c8aed88bb -->
 
-**A test is a small program that runs a piece of your code with known inputs and checks the result, so the computer, not you, does the "did I break anything?" checking, every time you change something.** This lesson and the next turn our `curl` checks into tests that run in seconds, so you can change code without being afraid of it.
+For thirty lessons we've checked Mama Put API by hand with `curl`. Change one line tomorrow and you'd have to run a hundred of those checks again. So how do we hand that checking to the computer — in Flask's own shape? This lesson and the next turn our `curl` checks into tests that run in seconds, so you can change code without being afraid of it.
 
 This is part 1 of 2. Here we choose which tests to write, set up the (deliberately boring) runner, and write unit and HTTP tests. Part 2 adds a permissions table, contract tests and integration tests on a real database.
 

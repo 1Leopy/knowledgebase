@@ -4,7 +4,7 @@ id: 43927796-790b-4233-81e4-7fdabcb231d6
 
 # Authentication 3: The Current User and the Routes
 
-The auth service can sign people up and log them in. So how does every route find out who's calling — and how do you *prove* that no route forgot to ask?
+**The current user is the logged-in customer or staff member, loaded once per request by a hook that checks the access token and stashes it on `g`, so every view can read who's calling.**
 
 ## Before you start
 <!-- bite: 61abec2a-0fa6-4679-990c-af57c7a6c7f6 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the current user is
 <!-- bite: 9457d2b7-9c3d-4a68-92e4-4b7e9d5754bb -->
 
-The **current user** is the logged-in customer or staff member, loaded once per request by a hook that checks the access token, stashed on `g` (per-request scratch space — its legitimate job), so every view after it can read who's calling with no extra work.
+The auth service can sign people up and log them in. So how does every route find out who's calling — and how do you *prove* that no route forgot to ask? `g` is Flask's per-request scratch space, and holding the current user is its legitimate job.
 
 This is part 3 of 3. We write that hook and the login decorator, add the auth routes, and then try every attack from parts 1 and 2 with `curl`. Python has no `req.user` type to declare — instead of a compile-time guarantee there is a runtime convention plus a test that walks the route table and fails loudly when a decorator is forgotten. That trade is stated plainly below, because it is the honest shape of Flask authorization.
 

@@ -4,7 +4,7 @@ id: b0b75c69-e0a3-4987-b6ff-84d77b4a73ff
 
 # API Docs with OpenAPI 1: Schemas That Describe Themselves
 
-The phone team keeps asking on WhatsApp what v2 looks like. Every answer already exists, scattered across our routes, door models and presenters. So how do we turn that into documentation that can never fall out of date — in a framework that generates none of it for you?
+**API documentation tells the people who use your API what it can do: every route, what to send, what comes back, and what each error means.**
 
 ## Before you start
 <!-- bite: 0a8ad199-6378-4acd-82f1-6559924a0375 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What API docs and OpenAPI are
 <!-- bite: cf799299-267f-4dd7-9715-d074e3a5138e -->
 
-**API documentation tells the people who use your API what it can do: every route, what to send, what comes back, and what each error means. OpenAPI is the standard file format for that description, so tools can read it too: they can draw a docs website, let you try requests in the browser, and even write client code for you.** If you've ever used a "Try it out" button on a developer website, or seen a page with every endpoint listed in green and blue boxes, that was almost certainly drawn from an OpenAPI file.
+The phone team keeps asking on WhatsApp what v2 looks like. Every answer already exists, scattered across our routes, door models and presenters. So how do we turn that into documentation that can never fall out of date — in a framework that generates none of it for you? **OpenAPI is the standard file format for that description, so tools can read it too: they can draw a docs website, let you try requests in the browser, and even write client code for you.** If you've ever used a "Try it out" button on a developer website, or seen a page with every endpoint listed in green and blue boxes, that was almost certainly drawn from an OpenAPI file.
 
 This is part 1 of 2. Here we choose how Flask gets a document at all, and describe the views. Part 2 serves it, saves it, and pins it with a contract test — because in Flask the last lock is not free.
 

@@ -4,7 +4,7 @@ id: 48573cb9-b62e-4796-9e66-a789b531975e
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 2: Cursors for the Kitchen
 
-The menu pages nicely with page numbers. But the kitchen's list of pending orders changes every minute. So what happens to "page 2" when the list moves under it, and what should the kitchen use instead?
+**Cursor pagination pages a list by bookmark instead of by page number: each page comes with a cursor that says "the last item you saw", and the next request asks for the items after it.**
 
 ## Before you start
 <!-- bite: 0be79ff7-22b2-4395-b121-55a072011f60 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What cursor pagination is
 <!-- bite: 6486459c-d994-4ee6-8df9-a6969acac4b8 -->
 
-Cursor pagination pages a list by **bookmark** instead of by page number: each page comes with a cursor that says "the last item you saw", and the next request asks for the items after it.
+The menu pages nicely with page numbers. But the kitchen's list of pending orders changes every minute. So what happens to "page 2" when the list moves under it, and what should the kitchen use instead?
 
 This is part 2 of 2. We break offset pagination on purpose, build cursors for the kitchen's orders, and add the indexes that make them fast.
 

@@ -4,7 +4,7 @@ id: e5306117-d63c-48c1-9400-e0501a6ec835
 
 # Caching with Redis 2: Staying Honest, HTTP Caching and Shared Limits
 
-The menu copy can now be ten seconds stale, phones re-ask for bytes they hold, and rate limits reset on every restart. So how do edits become visible at once, how do browsers stop asking, and how do limits survive?
+**Invalidation is making a stale copy stop being read.**
 
 ## Before you start
 <!-- bite: 067f39a1-f93f-477c-8dd1-bc93ec991ec5 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What invalidation is
 <!-- bite: b686afd8-c59f-4534-bd24-38222d7f6d54 -->
 
-**Invalidation is making a stale copy stop being read.** The honest version has two halves: a *prompt* half (edits become visible immediately, by making old keys unreachable) and a *backstop* half (a TTL, so anything the prompt half missed still dies young). Either half alone is a bug waiting for a busy day.
+The menu copy can now be ten seconds stale, phones re-ask for bytes they hold, and rate limits reset on every restart. So how do edits become visible at once, how do browsers stop asking, and how do limits survive? The honest version has two halves: a *prompt* half (edits become visible immediately, by making old keys unreachable) and a *backstop* half (a TTL, so anything the prompt half missed still dies young). Either half alone is a bug waiting for a busy day.
 
 This is part 2 of 2. Generations, HTTP caching, shared limits, and testing the cache.
 

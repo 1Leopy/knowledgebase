@@ -4,7 +4,7 @@ id: 6173693b-a1e9-43ac-bfd7-dbad8bf25ada
 
 # Wiring Dependencies
 
-Our files each have one job now, but the orders service still imports the real menu itself. So how do you give it a fake menu in a test, or a database connection later? You hand it what it needs, instead of letting it grab. Flask gives you no dependency-injection system for this — no `Depends()`, no container — so this lesson names the three anchoring choices Flask code actually has, and picks one on purpose.
+**Wiring dependencies means handing each part of your app the things it needs (its dependencies) from the outside, instead of letting it grab them itself.**
 
 ## Before you start
 <!-- bite: 800789e0-58ab-45aa-9a3b-feb008647f32 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What wiring dependencies is
 <!-- bite: fa4ed21d-dadd-40af-9014-13a2a549d42d -->
 
-**Wiring dependencies means handing each part of your app the things it needs (its dependencies) from the outside, instead of letting it grab them itself.** FastAPI has a built-in mechanism for part of this — `Depends()`, which solves per-request pieces by having the framework resolve them. Flask has no resolver at all: nothing runs your providers, caches their results per request, or lets a test override them by name. The long-lived pieces of this app (repositories, services) are built once at startup either way, and in this subject they are built by plain factory functions in one place, which is the only file that knows how the whole app fits together.
+Our files each have one job now, but the orders service still imports the real menu itself. So how do you give it a fake menu in a test, or a database connection later? You hand it what it needs, instead of letting it grab. Flask gives you no dependency-injection system for this — no `Depends()`, no container — so this lesson names the three anchoring choices Flask code actually has, and picks one on purpose. FastAPI has a built-in mechanism for part of this — `Depends()`, which solves per-request pieces by having the framework resolve them. Flask has no resolver at all: nothing runs your providers, caches their results per request, or lets a test override them by name. The long-lived pieces of this app (repositories, services) are built once at startup either way, and in this subject they are built by plain factory functions in one place, which is the only file that knows how the whole app fits together.
 
 In this lesson every repository, service and blueprint becomes a factory function that receives its dependencies, `create_app()` in `main.py` becomes the builder that connects them, and we write our first test with a fake.
 

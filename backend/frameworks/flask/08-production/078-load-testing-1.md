@@ -4,7 +4,7 @@ id: 7571fcf7-edb8-4455-a1f8-8d15c280356c
 
 # Load Testing 1: k6 and the Lunch Rush
 
-Mama's lunch rush is real traffic, and it arrives whether our server is ready or not. So how many visits a second can Mama Put actually take, and how would we know before customers do?
+**Load testing is sending your system the traffic you expect (and a bit more), in a place where breaking it is safe, to learn where it bends and where it breaks, with pass/fail thresholds written down before the run.**
 
 ## Before you start
 <!-- bite: 24803346-3219-4005-9427-f27fc42e8985 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What load testing is
 <!-- bite: dec4792e-050b-4bc1-8392-41d40c4c53f3 -->
 
-**Load testing is sending your system the traffic you expect (and a bit more), in a place where breaking it is safe, to learn where it bends and where it breaks, with pass/fail thresholds written down before the run.** It is not "hammer it and see". The thresholds come first; the run just answers them.
+Mama's lunch rush is real traffic, and it arrives whether our server is ready or not. So how many visits a second can Mama Put actually take, and how would we know before customers do? It is not "hammer it and see". The thresholds come first; the run just answers them.
 
 This is part 1 of 2. Here we build the safe place, write the smoke test and the lunch rush. Part 2 finds the exact cliff, survives a spike, soaks overnight, and loads the chat.
 

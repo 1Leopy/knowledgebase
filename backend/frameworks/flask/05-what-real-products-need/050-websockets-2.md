@@ -4,7 +4,7 @@ id: 190d7f70-1ea2-4255-be29-d28f9bf057b9
 
 # WebSockets 2: Many Servers, Slow Phones and Missed Messages
 
-Part 1's chat works on one server. Put two web copies behind a load balancer and Tunde's message lands where Ada isn't; let a phone stop reading and frames pile up in memory; let a deploy restart and 3,000 sockets drop at once. So how do chats cross servers, gaps get filled, and slow or flooding phones get bounded?
+**Backpressure is what happens when the producer can generate frames faster than the consumer can read them: the difference accumulates somewhere, and you choose where — a bounded queue with explicit drops and closes, or unbounded memory until the server dies.**
 
 ## Before you start
 <!-- bite: 0bda00f8-f9be-4576-b071-1ef8847b93db -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What backpressure is
 <!-- bite: 1c2fc003-0279-4e71-9f21-6dc2973bcc80 -->
 
-**Backpressure is what happens when the producer can generate frames faster than the consumer can read them: the difference accumulates somewhere, and you choose where — a bounded queue with explicit drops and closes, or unbounded memory until the server dies.** Socket sends in a threaded model make the choice yours alone: the library returns `send()` happily while bytes wait in buffers nobody reports. This subject therefore counts its own pending bytes.
+Part 1's chat works on one server. Put two web copies behind a load balancer and Tunde's message lands where Ada isn't; let a phone stop reading and frames pile up in memory; let a deploy restart and 3,000 sockets drop at once. So how do chats cross servers, gaps get filled, and slow or flooding phones get bounded? Socket sends in a threaded model make the choice yours alone: the library returns `send()` happily while bytes wait in buffers nobody reports. This subject therefore counts its own pending bytes.
 
 This is part 2 of 2. The chat bus, gap-fill, bounded writers, send limits, polite closing, and testing with real sockets.
 

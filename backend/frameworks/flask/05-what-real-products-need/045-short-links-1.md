@@ -4,7 +4,7 @@ id: 0a4b7a09-f6ef-42d7-908a-8d5624bc50e6
 
 # Short Links 1: Codes, Redirects and Safe Destinations
 
-A flyer can carry a short address people actually type: `mamaput.ng/l/4c92`. So how do we mint codes that never collide, send browsers to the right place with the right status, and stop a short link becoming an open redirect anyone can abuse?
+**A short link is a short code we mint that maps, in our table, to a long address — and a redirect route that sends the browser there.**
 
 ## Before you start
 <!-- bite: 23907266-e0c4-41f3-b724-f3342f294d03 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a short link is
 <!-- bite: 47ad8227-727a-4594-a765-9885252c7d2d -->
 
-**A short link is a short code we mint that maps, in our table, to a long address — and a redirect route that sends the browser there.** The code is the product: printable on a flyer, speakable on the radio, unforgeable into someone else's destination because the mapping lives in our database, not in the code itself.
+A flyer can carry a short address people actually type: `mamaput.ng/l/4c92`. So how do we mint codes that never collide, send browsers to the right place with the right status, and stop a short link becoming an open redirect anyone can abuse? The code is the product: printable on a flyer, speakable on the radio, unforgeable into someone else's destination because the mapping lives in our database, not in the code itself.
 
 This is part 1 of 2. Here we mint codes, guard destinations, and answer redirects correctly. Part 2 puts a local cache in front of a hot link and counts clicks behind a flush loop.
 

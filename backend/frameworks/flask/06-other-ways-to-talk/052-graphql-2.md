@@ -4,7 +4,7 @@ id: 48b0b4b7-2afc-4e19-9313-116c6a2b681f
 
 # GraphQL 2: N+1, Errors and Limits
 
-Part 1's screen query looks harmless. So why does it run 21 database queries — and how do errors, depth and cost get bounded when the client writes the query?
+**The N+1 problem is a query shape where fetching N parent rows triggers one extra query per child — N+1 queries where 2 would do.**
 
 ## Before you start
 <!-- bite: b1634098-19a8-4cd5-8012-f17900093581 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the N+1 problem is
 <!-- bite: 679d79d4-09f8-4b08-a456-ac17682fc622 -->
 
-**The N+1 problem is a query shape where fetching N parent rows triggers one extra query per child — N+1 queries where 2 would do.** GraphQL invites it structurally: every nested field is a resolver, and resolvers that fetch per parent multiply queries by list length. It is the first bug every GraphQL API ships, and the fix is batching loads per request.
+Part 1's screen query looks harmless. So why does it run 21 database queries — and how do errors, depth and cost get bounded when the client writes the query? GraphQL invites it structurally: every nested field is a resolver, and resolvers that fetch per parent multiply queries by list length. It is the first bug every GraphQL API ships, and the fix is batching loads per request.
 
 This is part 2 of 2. The loader, errors, budgets, and an honest word on when GraphQL should not be the door at all.
 

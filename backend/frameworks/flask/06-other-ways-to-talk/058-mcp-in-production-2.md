@@ -4,7 +4,7 @@ id: f1971e07-ca9a-4faf-a55f-a59b3492d753
 
 # MCP in Production 2: No Spending on a Guess
 
-Bayo's assistant can read his orders. Now it wants to place one — and one misunderstood sentence, one injected review, one retry loop could spend his money. So how do we let an AI order without letting it guess-spend?
+**Elicitation is an MCP feature where the server asks the person a question through the host's own interface, a dialog the person answers directly, so the model can't answer it for them.**
 
 ## Before you start
 <!-- bite: b8432056-6c68-4d15-801b-9d8ccfe81e00 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What elicitation is
 <!-- bite: 073c374d-adb0-4c02-a4fe-4ac275e5f218 -->
 
-**Elicitation is an MCP feature where the server asks the person a question through the host's own interface, a dialog the person answers directly, so the model can't answer it for them.**
+Bayo's assistant can read his orders. Now it wants to place one — and one misunderstood sentence, one injected review, one retry loop could spend his money. So how do we let an AI order without letting it guess-spend?
 
 This is part 2 of 3. We see how *not* to write `place_order`, then build it in layers: a quote, a confirmation, tighter limits, and payment that stays with Bayo. Part 3 shrinks what injected text can do and caps the whole thing per person per day.
 
