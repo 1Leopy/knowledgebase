@@ -324,7 +324,7 @@ You are ready to close the subject when you can, without looking:
 
 **Previous:** [[databases/engines/postgresql/09-operating-it|09 — Operating It]].
 
-**Close:** this lesson ends the PostgreSQL subject. The honest next step is comparison: the [[databases/engines/index|database engines index]] lines this subject up against the other engines still to come, each building the same Mama Put data layer, and the [[databases/index|databases subject]] remains the engine-independent theory underneath all of them. Revisit any lesson here when its counterpart engine arrives and you want the same project answered in a different dialect.
+**Next:** none in this subject; the PostgreSQL subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for the same Mama Put data layer in another relational engine, continue in [[databases/engines/mysql/index|MySQL]], or in documents with [[databases/engines/mongodb/index|MongoDB]].
 
 ## Related
 <!-- bite: 0361acee-294d-4b7f-a483-cce5c6628086 -->

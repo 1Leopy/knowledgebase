@@ -208,6 +208,26 @@ The middle leaf is highlighted: it is the leaf that split last, when 25 arrived,
 
 > **So in InnoDB every secondary index lookup is two B-tree traversals**, and **a wide primary key inflates every secondary index**, because the primary key is copied into each one. **A 40-byte natural primary key across six secondary indexes wastes a great deal of space and reading.** That's another argument for narrow surrogate keys.
 
+## Seeing which scan a query used: `EXPLAIN`
+<!-- bite: ef6bcfb5-0f34-4e21-952f-50b8a9198983 -->
+
+**`EXPLAIN` is a command you put in front of a query to make the database print its plan: the steps it chose to answer that query.** `EXPLAIN ANALYZE` also runs the query and adds the real row counts and times, and `BUFFERS` adds how many pages each step read. A plan looks like this:
+
+```text
+Index Scan using orders_customer_id_idx on orders  (actual rows=40 loops=1)
+  Index Cond: (customer_id = 42)
+  Buffers: shared hit=43
+```
+
+In this lesson you only need the first word of each step, which names the scan:
+
+- **`Seq Scan`**: reads every page of the table, no index.
+- **`Index Scan`**: walks the index, then fetches each matching row from the table.
+- **`Index Only Scan`**: answers from the index alone, never touching the table.
+- **`Bitmap Heap Scan`**: collects the matching row positions from the index first, then reads those table pages in page order.
+
+Reading a whole plan, joins and cost estimates included, comes in [[databases/07-join-algorithms-and-the-optimiser/index|Join Algorithms and the Optimiser]].
+
 ## 5. Index-only scans
 <!-- bite: c55fa354-b0cc-4c02-ae9e-012ef8b61c4f -->
 

@@ -350,7 +350,7 @@ You are ready to close the subject when you can, without looking:
 
 **Previous:** [[databases/engines/mysql/09-operating-it|09 — Operating It]].
 
-**Close:** this lesson ends the MySQL subject. The honest next step is comparison: the [[databases/engines/index|database engines index]] lines this subject up against the other engines, each building the same Mama Put data layer, and the [[databases/index|databases subject]] remains the engine-independent theory underneath all of them. Revisit any lesson here when its counterpart engine arrives and you want the same project answered in a different dialect.
+**Next:** none in this subject; the MySQL subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for the same Mama Put data layer with no server at all, continue in [[databases/engines/sqlite/index|SQLite]], or compare it line by line with [[databases/engines/postgresql/index|PostgreSQL]].
 
 ## Related
 <!-- bite: 8bea9940-ac95-4aa1-b8b2-3f50084a8f5e -->

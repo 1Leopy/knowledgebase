@@ -300,7 +300,7 @@ You are ready to close the subject when you can, without looking:
 
 **Previous:** [[databases/engines/mongodb/09-operating-it|09 — Operating It]].
 
-This closes the MongoDB subject with no lesson after it. Read it beside the PostgreSQL subject to compare where each engine made the same Mama Put data layer easy, and where it made you pay.
+**Next:** none in this subject; the MongoDB subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for the same Mama Put data layer in rows, compare [[databases/engines/postgresql/index|PostgreSQL]], or spread across many machines with [[databases/engines/cassandra/index|Cassandra]].
 
 ## Related
 <!-- bite: 597bbb15-4ef3-4d82-aa9b-128b0b6483e8 -->

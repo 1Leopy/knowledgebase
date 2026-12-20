@@ -295,7 +295,7 @@ This lesson closes the SQLite subject. You are ready to operate it when you can,
 
 **Previous:** [[databases/engines/sqlite/09-operating-it|09 — Operating It]].
 
-**Close:** this lesson ends the SQLite subject. The honest next step is comparison: the [[databases/engines/index|database engines index]] lines this subject up against the other engines, each building the same Mama Put data layer, and the [[databases/12-operating-a-database|12 — Operating a Database]] theory remains underneath all of them.
+**Next:** none in this subject; the SQLite subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for another database you never run a server for, continue in [[databases/engines/dynamodb/index|DynamoDB]], or see the same data layer in documents with [[databases/engines/mongodb/index|MongoDB]].
 
 ## Related
 <!-- bite: 426b0307-cd8e-4b19-b190-5e318e20eac5 -->

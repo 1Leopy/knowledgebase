@@ -274,7 +274,7 @@ You are ready to close the subject when you can, without looking:
 
 **Previous:** [[databases/engines/cassandra/09-operating-it|09 — Operating It]].
 
-**Close:** this lesson ends the Cassandra subject. The honest next step is comparison: the [[databases/engines/index|database engines index]] lines this subject up against the other engines, each building the same Mama Put data layer, and the [[databases/index|databases subject]] remains the engine-independent theory underneath all of them. Revisit any lesson here when its counterpart engine arrives and you want the same project answered in a different dialect, or run the queued live exercises and replace modelled shapes with your node's own answers.
+**Next:** none in this subject; the Cassandra subject closes here. For the theory each lesson linked, return to the [[databases/index|databases subject]]; for another engine where you design the table around the query, continue in [[databases/engines/dynamodb/index|DynamoDB]], or keep hot data in memory with [[databases/engines/redis/index|Redis]].
 
 ## Related
 <!-- bite: ae971fd7-9182-4633-b50c-85652f8904ab -->
