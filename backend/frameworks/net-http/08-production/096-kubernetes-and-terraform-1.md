@@ -4,7 +4,7 @@ id: b0be7b9c-531c-4870-8761-1dcec8c15426
 
 # Kubernetes and Terraform 1: Servers from Files
 
-Mama Put runs on one server. Three API copies, two gateways and a replica all sit on the same machine, so the day its disk dies, they all die together. The fix is several servers. But who makes them, sets up their firewalls and networks, points DNS at them, and remembers exactly how, so it can be done again at 3 a.m. after a disaster? Clicking through a provider's website once is easy. Clicking through it the same way twice is not.
+**Infrastructure as code means writing down the servers, networks, firewalls and DNS records you want in files, and letting a tool make the real ones match.**
 
 ## Before you start
 <!-- bite: 86a302e1-5ef2-468b-8fd8-c20e201d8a34 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What infrastructure as code is
 <!-- bite: 601d55a0-d05d-4500-b432-d3ea93de9954 -->
 
-**Infrastructure as code means writing down the servers, networks, firewalls and DNS records you want in files, and letting a tool make the real ones match. The files live in git, are reviewed like code, and can build the same setup again from nothing.**
+Mama Put runs on one server. Three API copies, two gateways and a replica all sit on the same machine, so the day its disk dies, they all die together. The fix is several servers. But who makes them, sets up their firewalls and networks, points DNS at them, and remembers exactly how, so it can be done again at 3 a.m. after a disaster? Clicking through a provider's website once is easy. Clicking through it the same way twice is not. **The files live in git, are reviewed like code, and can build the same setup again from nothing.**
 
 Terraform (and OpenTofu, its open-source fork, which reads the same files) works in three moves: you **write** what you want, `terraform plan` **shows** what it would change to get there, and `terraform apply` **does** it. It remembers which real resource belongs to which block in a **state** file, so the next plan only shows the difference.
 

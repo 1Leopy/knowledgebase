@@ -4,7 +4,7 @@ id: daadc4e9-190e-4bff-a926-eb44f5060a64
 
 # Authentication 3: The Current User and the Routes
 
-The access token arrives in a header, and something must check it and leave the answer where any handler can find it. So how does an identity travel from a signed token to every handler after it — without a lookup, and without trusting the client?
+**Putting the identity in the context is how Go carries "who is calling" from the middleware that checked the token to every handler after it, under a key nobody outside this package can make.**
 
 ## Before you start
 <!-- bite: 638e5269-17ab-4b5b-8d7a-8d54be03e7e6 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What putting the identity in the context is
 <!-- bite: ec2046f9-b955-4095-87ad-5de82634fe91 -->
 
-**Putting the identity in the context is how Go carries "who is calling" from the middleware that checked the token to every handler after it, under a key nobody outside this package can make.** The context already travels with the request, so the identity rides along without changing every function signature. This is part 3 of 3: part 2 issued the tokens, this part checks them on every request and guards the routes.
+The access token arrives in a header, and something must check it and leave the answer where any handler can find it. So how does an identity travel from a signed token to every handler after it — without a lookup, and without trusting the client? The context already travels with the request, so the identity rides along without changing every function signature. This is part 3 of 3: part 2 issued the tokens, this part checks them on every request and guards the routes.
 
 ## Where we stopped
 <!-- bite: bd09bcd3-a84f-46bf-a8ea-5f92223278df -->

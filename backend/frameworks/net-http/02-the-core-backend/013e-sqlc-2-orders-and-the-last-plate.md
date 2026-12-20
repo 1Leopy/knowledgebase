@@ -4,7 +4,7 @@ id: b2ead9c3-7ff3-4c87-a1b7-869b3f37c388
 
 # Optional 013e: sqlc 2 — Orders and the Last Plate
 
-The menu runs on generated code; orders still run on lesson 013's transaction. This lesson moves orders into `.sql` files.
+**The sqlc orders store is the orders store moved into `.sql` files and generated code, in place of lesson 013's hand-written pgx transaction.**
 
 ## Before you start
 <!-- bite: 92085172-2d9e-4583-baab-aa0d62831235 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the sqlc orders store is
 <!-- bite: a898a8d2-945f-4fd3-941f-9f62984e0f94 -->
 
-The menu store already runs on generated code (013d); orders still run on lesson 013's hand-written pgx transaction. This lesson moves the orders queries into `.sql` files too — `TakePortions` as a generated `:one`, the transaction through `WithTx` — with lesson 013's statement intact and no escape hatch needed, because sqlc never invented a query. Then the honest seams: dynamically built listing queries sqlc cannot express, and the two-line CI check that keeps generated code matching committed SQL.
+The menu runs on generated code; orders still run on lesson 013's transaction. This lesson moves orders into `.sql` files. The menu store already runs on generated code (013d). The orders queries become `TakePortions` as a generated `:one`, the transaction through `WithTx` — with lesson 013's statement intact and no escape hatch needed, because sqlc never invented a query. Then the honest seams: dynamically built listing queries sqlc cannot express, and the two-line CI check that keeps generated code matching committed SQL.
 
 ## Where we stopped
 <!-- bite: 802a4ffc-c184-4d6c-bb1c-4a1e22488901 -->

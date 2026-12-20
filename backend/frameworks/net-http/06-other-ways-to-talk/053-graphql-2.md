@@ -4,7 +4,7 @@ id: dd95bfbd-0904-4cf9-87ec-b1bddeffc01e
 
 # GraphQL 2: N+1, Errors and Limits
 
-The schema works, and one request brings the whole order screen. But a list of 20 orders asks for 20 dishes one by one — 21 SQL queries for one screen — and a client can write queries far more expensive than any screen we built. How do we batch the loads, keep our errors honest, and refuse the expensive questions?
+**The N+1 problem is when fetching a list of N things runs one query for the list and then N more queries, one per item, for something each item needs.**
 
 ## Before you start
 <!-- bite: 5cf3a0ec-e55e-45f6-9008-6a95680734c1 -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What the N+1 problem is
 <!-- bite: 2cd681d6-7585-4466-83b8-b69683586d86 -->
 
-**The N+1 problem is when fetching a list of N things runs one query for the list and then N more queries, one per item, for something each item needs.** A screen asking for 20 orders and each order's dish costs 1 + 20 = 21 queries without help, and 51 for 50 orders. REST has the same shape hiding in it, but in GraphQL the client writes the list, so every GraphQL API meets this on its first day — and fixes it by collecting the per-item loads made in the same moment into one batched query.
+The schema works, and one request brings the whole order screen. But a list of 20 orders asks for 20 dishes one by one — 21 SQL queries for one screen — and a client can write queries far more expensive than any screen we built. How do we batch the loads, keep our errors honest, and refuse the expensive questions? A screen asking for 20 orders and each order's dish costs 1 + 20 = 21 queries without help, and 51 for 50 orders. REST has the same shape hiding in it, but in GraphQL the client writes the list, so every GraphQL API meets this on its first day — and fixes it by collecting the per-item loads made in the same moment into one batched query.
 
 This is part 2 of 2. Part 1 built the schema and the resolvers; here they learn to batch, to present errors honestly, and to refuse expensive questions.
 

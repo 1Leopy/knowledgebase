@@ -4,7 +4,7 @@ id: 8044c021-f979-44aa-93b1-f7f6fe957a93
 
 # Optional 013c: GORM 2 — Orders, Preload and Raw SQL
 
-The menu runs on GORM; orders still run on lesson 013's pgx transaction. Can GORM carry the last plate? This lesson builds both ways.
+**The GORM orders store is the orders store rebuilt on GORM, in place of lesson 013's hand-written pgx transaction.**
 
 ## Before you start
 <!-- bite: fc1ac428-ca5d-4d3c-91a2-0a3627b6b371 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What the GORM orders store is
 <!-- bite: 05b14acf-4522-4216-99bd-58b99c0bcd4c -->
 
-The menu store is already GORM's (013b); orders still run on lesson 013's pgx transaction — the guarded `UPDATE ... RETURNING`, the price read inside it, the whole careful dance. This lesson swaps that second store in, and does it honestly: first the builder way (`UpdateColumn` with `gorm.Expr`), which opens a stale-price window, then the version that keeps lesson 013's guarantee verbatim (`Raw` inside GORM's transaction). Along the way: `Preload` with the query count, and why business rules stay out of model hooks.
+The menu runs on GORM; orders still run on lesson 013's pgx transaction. Can GORM carry the last plate? This lesson builds both ways. The menu store is already GORM's (013b), and the pgx version carried the guarded `UPDATE ... RETURNING`, the price read inside it, the whole careful dance. It is built honestly: first the builder way (`UpdateColumn` with `gorm.Expr`), which opens a stale-price window, then the version that keeps lesson 013's guarantee verbatim (`Raw` inside GORM's transaction). Along the way: `Preload` with the query count, and why business rules stay out of model hooks.
 
 ## Where we stopped
 <!-- bite: 5e18532b-a1a9-4c1a-b0c2-26dbbd4e9ba7 -->

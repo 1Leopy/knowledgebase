@@ -4,7 +4,7 @@ id: f0d51d97-2992-45fc-b1c9-01c15159ae1a
 
 # Authentication 2: Access and Refresh Tokens
 
-Part 1 stored passwords so a stolen database gives nothing away, and chose tokens over sessions. But a token nobody signs carefully — or a login that tells attackers which emails exist — is its own hole. So how do you sign access tokens, rotate refresh tokens, and catch a thief who reuses one?
+**Signing a token is the server stamping a small message ("user 42, customer, expires at 3pm") with a secret it never shares, so any later copy can be checked for tampering without the server keeping a record.**
 
 ## Before you start
 <!-- bite: 6a220aaa-7e2e-4351-8bd6-d4d29a41ab7b -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What signing a token is
 <!-- bite: f621c1fa-2ce6-4450-8331-d44f8a345cbc -->
 
-**Signing a token is the server stamping a small message ("user 42, customer, expires at 3pm") with a secret it never shares, so any later copy can be checked for tampering without the server keeping a record.** Anyone can read the message; nobody without the secret can change it and keep the stamp matching. This is part 2 of 3: part 1 hashed the passwords, this part issues and rotates the tokens, and part 3 puts the checked identity in the context.
+Part 1 stored passwords so a stolen database gives nothing away, and chose tokens over sessions. But a token nobody signs carefully — or a login that tells attackers which emails exist — is its own hole. So how do you sign access tokens, rotate refresh tokens, and catch a thief who reuses one? Anyone can read the message; nobody without the secret can change it and keep the stamp matching. This is part 2 of 3: part 1 hashed the passwords, this part issues and rotates the tokens, and part 3 puts the checked identity in the context.
 
 ## Where we stopped
 <!-- bite: df26a01c-9f18-4a8a-9478-c553a4fef569 -->

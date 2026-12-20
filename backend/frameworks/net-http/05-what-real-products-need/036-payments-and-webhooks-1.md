@@ -4,7 +4,7 @@ id: b220e682-57da-46a3-ba07-c33231b415fa
 
 # Payments and Webhooks 1: Starting a Checkout
 
-Ada pays on Paystack's page and comes back to Mama Put saying the payment is done. Why shouldn't the server believe her — and who should it believe instead, and how?
+**Taking a payment means sending the customer to a payment company's page, and then waiting for that company to *tell your server*, in a signed message called a webhook, that the money really arrived.**
 
 ## Before you start
 <!-- bite: 04970484-ccbf-4e7a-a2d3-87fdb1242bb8 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What taking a payment is
 <!-- bite: 01b7994a-53e6-411c-a509-a7a424dadff2 -->
 
-**Taking a payment means sending the customer to a payment company's page, and then waiting for that company to *tell your server*, in a signed message called a webhook, that the money really arrived.** Your server never sees a card number, and it never believes the customer's word that they paid. It believes the payment company, and only after checking the message is genuinely from them.
+Ada pays on Paystack's page and comes back to Mama Put saying the payment is done. Why shouldn't the server believe her — and who should it believe instead, and how? Your server never sees a card number, and it never believes the customer's word that they paid. It believes the payment company, and only after checking the message is genuinely from them.
 
 This is part 1 of the payments lessons. Here we start a checkout and build the one place a payment becomes paid. Part 2 receives Paystack's webhook and checks payments ourselves; part 3 sends our own webhooks to Okada Riders. Part 4 refunds and keeps a ledger, and part 5 reconciles our books with Paystack's every morning.
 

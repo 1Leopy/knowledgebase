@@ -4,7 +4,7 @@ id: b346f780-58a8-4e32-b7b6-bce4f2d52b7f
 
 # API Gateway: One Front Door
 
-Ada's phone talks to the API. But her notification settings now live in the notifications service, and the SMS provider has to reach it with delivery receipts. Should the phone know about two servers, each with its own CORS, rate limits and login checks? Or should there be one front door?
+**An API gateway is one server that sits in front of all your services and is the only one the outside world talks to.**
 
 ## Before you start
 <!-- bite: b8485d7c-749e-41c6-93c4-2b8da3f76ba7 -->
@@ -27,7 +27,7 @@ After this lesson you will be able to:
 ## What an API gateway is
 <!-- bite: ffdfeaf1-7e10-4b41-b179-af456f5c15f8 -->
 
-**An API gateway is one server that sits in front of all your services and is the only one the outside world talks to. It sends each request to the right service, and does the jobs every request needs (ids, headers, CORS, limits, a first login check) in one place, so no service can forget them.** It's a reverse proxy with opinions. It doesn't decide anything about orders or messages; the services behind it still do all of that.
+Ada's phone talks to the API. But her notification settings now live in the notifications service, and the SMS provider has to reach it with delivery receipts. Should the phone know about two servers, each with its own CORS, rate limits and login checks? Or should there be one front door? **It sends each request to the right service, and does the jobs every request needs (ids, headers, CORS, limits, a first login check) in one place, so no service can forget them.** It's a reverse proxy with opinions. It doesn't decide anything about orders or messages; the services behind it still do all of that.
 
 ## Where we stopped
 <!-- bite: 2551c51b-8743-4e68-9b02-2caedece55c0 -->

@@ -4,7 +4,7 @@ id: 89db5812-7dba-41f3-9c13-2ed754b56aec
 
 # Payments and Webhooks 2: Receiving Paystack's Webhook
 
-Paystack knows Ada paid ₦3,000, and it wants to tell Mama Put. How does our server know that message really came from Paystack — and not from Ada, or anyone else?
+**A webhook is an HTTP POST another system sends to a URL on our server when something happens.**
 
 ## Before you start
 <!-- bite: 24ec24a6-8f5d-4df3-9315-73d568799690 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a webhook is
 <!-- bite: 1c63ec3d-83e1-497e-b0dc-1190e0b3c8c9 -->
 
-**A webhook is an HTTP POST another system sends to a URL on our server when something happens.** Paystack sends one called `charge.success` when a payment succeeds. It is a claim, not a proof: anyone can POST to our address claiming Ada paid. What makes it believable is the **signature** — an HMAC worked out from the exact body bytes with a secret only Paystack and we know. Check that, and the message is Paystack's.
+Paystack knows Ada paid ₦3,000, and it wants to tell Mama Put. How does our server know that message really came from Paystack — and not from Ada, or anyone else? Paystack sends one called `charge.success` when a payment succeeds. It is a claim, not a proof: anyone can POST to our address claiming Ada paid. What makes it believable is the **signature** — an HMAC worked out from the exact body bytes with a secret only Paystack and we know. Check that, and the message is Paystack's.
 
 This is part 2 of the payments lessons. Part 1 started checkouts; here the news comes back and lands in `Settle`. Part 3 turns the same machinery around and sends our own signed webhooks to Okada Riders.
 

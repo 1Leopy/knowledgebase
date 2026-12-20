@@ -4,7 +4,7 @@ id: f28e2837-28ec-49f9-be0d-b4667cae4ba1
 
 # Security 2: Limits, Uploads and the Boring Things
 
-Part 1 told browsers the rules and slowed down anyone knocking repeatedly. But a single request can still be too big, too slow, or lying about what it is. So what are the written limits — and how does a photo upload stay a photo?
+**A size limit is a written promise about what the server will put up with — how many bytes, how many seconds, how many pixels — set on purpose instead of accepting a default.**
 
 ## Before you start
 <!-- bite: 538aa074-30c0-4e7b-89e4-0c7abd5a82c3 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a size limit is
 <!-- bite: 63dbe56a-91da-4076-a377-9e09f2a6fc73 -->
 
-**A size limit is a written promise about what the server will put up with — how many bytes, how many seconds, how many pixels — set on purpose instead of accepting a default.** Defaults are written for somebody else's traffic. This is part 2 of 2: part 1 fenced the browsers and slowed the knockers, this part fences size, time and uploads, and does the boring things.
+Part 1 told browsers the rules and slowed down anyone knocking repeatedly. But a single request can still be too big, too slow, or lying about what it is. So what are the written limits — and how does a photo upload stay a photo? Defaults are written for somebody else's traffic. This is part 2 of 2: part 1 fenced the browsers and slowed the knockers, this part fences size, time and uploads, and does the boring things.
 
 ## Where we stopped
 <!-- bite: 032e6cc9-58d2-4d74-a7ef-783bab4f0f1b -->

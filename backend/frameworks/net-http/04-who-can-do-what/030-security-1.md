@@ -4,7 +4,7 @@ id: 2b218d5d-dbfb-44e1-81ae-f387517cf41e
 
 # Security 1: Headers, CORS and Rate Limits
 
-Authorization decided who may do what — but a script can still guess passwords ten thousand times a minute, and another website can call your API from Ada's browser. So what stops the attacks that don't need a password at all?
+**Security, for a backend, is making every way in as hard to abuse as you can: telling browsers the safe rules, limiting how fast anyone can knock, refusing anything too big or too slow, and trusting nothing a client sends, not even a file's name.**
 
 ## Before you start
 <!-- bite: 0ce520f2-d773-4653-ba01-63e2938613e0 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What backend security is
 <!-- bite: 473fc7a3-6ee4-4489-b0e5-514f59b75d7a -->
 
-**Security, for a backend, is making every way in as hard to abuse as you can: telling browsers the safe rules, limiting how fast anyone can knock, refusing anything too big or too slow, and trusting nothing a client sends, not even a file's name.** Authentication and authorization decide who may do what. This lesson is about everything around them: the attacks that don't need a password at all.
+Authorization decided who may do what — but a script can still guess passwords ten thousand times a minute, and another website can call your API from Ada's browser. So what stops the attacks that don't need a password at all? Authentication and authorization decide who may do what. This lesson is about everything around them: the attacks that don't need a password at all.
 
 This is part 1 of 2. Here we send security headers, write CORS by hand, rate-limit generally and at login, and find the real client address behind a proxy. Part 2 tightens sizes and timeouts, accepts dish photos safely, and does the boring things that matter.
 

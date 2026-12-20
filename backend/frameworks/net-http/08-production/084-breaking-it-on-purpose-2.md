@@ -4,7 +4,7 @@ id: de836f87-6c17-4545-b619-f29b5bf4d1b1
 
 # Breaking It on Purpose 2: Input, Money, Networks and Operations
 
-Ada presses Submit on an empty form. Bayo uploads a 6 MB "photo" that's really a PDF. Kemi taps Pay twice, then refreshes while it spins, then her bus goes into an underpass. And one morning someone asks: "That backup we take every night. Has anyone ever restored it?" What does Mama Put do with each of these?
+**The remaining scenarios are fourteen things customers send, their networks do, or the business relies on without looking, each turned into a test that runs against the whole system.**
 
 ## Before you start
 <!-- bite: aa37ac6b-fd1f-475c-9d7d-60eef419f7fa -->
@@ -27,7 +27,7 @@ After this lesson you will be able to:
 ## What this part covers
 <!-- bite: 545343a9-5747-47f1-8359-39326913d575 -->
 
-**The fourteen scenarios here are about what customers send (empty forms, wrong files, huge text, odd links), what their networks do (double taps, refreshes, slow and dropped connections), and what the business relies on without looking (emails, error records, private data, backups). Each becomes a test that runs against the whole system.**
+Ada presses Submit on an empty form. Bayo uploads a 6 MB "photo" that's really a PDF. Kemi taps Pay twice, then refreshes while it spins, then her bus goes into an underpass. And one morning someone asks: "That backup we take every night. Has anyone ever restored it?" What does Mama Put do with each of these? **They cover what customers send (empty forms, wrong files, huge text, odd links), what their networks do (double taps, refreshes, slow and dropped connections), and what the business relies on without looking (emails, error records, private data, backups).**
 
 Part 1 found three gaps in seven scenarios. Most of these fourteen land on defences built earlier in the subject, so the question for each one is: does it really hold, from the customer's side, through the gateway?
 

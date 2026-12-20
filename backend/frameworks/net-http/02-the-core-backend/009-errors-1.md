@@ -4,7 +4,7 @@ id: 09c568b8-97d5-4326-81e8-10f4b2b497b0
 
 # Errors and Structured Responses 1: One Shape, in Business Words
 
-Mama Put API now refuses bad input clearly, but it answers in four different shapes, and every package picks its own status codes for its own errors. So how do we make every error say what went wrong in the same way, in words a program can check and a person can read?
+**A structured response means every answer your API gives has the same, predictable shape: successes look one way, errors look another, and every error says what went wrong in words a program can check and a person can read.**
 
 ## Before you start
 <!-- bite: f5e70236-7914-4191-b109-4d6a0d46ad58 -->
@@ -25,7 +25,7 @@ Turning these errors into responses, in one place, is [[backend/frameworks/net-h
 ## What a structured response is
 <!-- bite: 818f3735-b55d-42b6-95b5-a6272bf671bf -->
 
-**A structured response means every answer your API gives has the same, predictable shape: successes look one way, errors look another, and every error says what went wrong in words a program can check and a person can read.**
+Mama Put API now refuses bad input clearly, but it answers in four different shapes, and every package picks its own status codes for its own errors. So how do we make every error say what went wrong in the same way, in words a program can check and a person can read?
 
 In Go, errors are ordinary values that functions return. That makes one design possible that's hard in other languages: handlers **return** their errors, and a single function decides how every error looks on the wire. This is part 1 of 2. Here we give the app one error type that speaks in business words. Part 2 writes the one function that turns it into a response.
 

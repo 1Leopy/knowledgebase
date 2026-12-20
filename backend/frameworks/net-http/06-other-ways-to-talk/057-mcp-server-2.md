@@ -4,7 +4,7 @@ id: a0d73593-bc7b-4e9d-a0d4-13f90fd17e14
 
 # Building an MCP Server 2: Resources, Prompts and Streamable HTTP
 
-Our MCP server has two tools, but no assistant can reach it: there is no endpoint, no resource for a person to attach, no prompt to pick, and no test through a real client. How is it served from the same Go server — statelessly, so any copy can answer — and how do we know assistants actually pick the right tools?
+**A resource is a piece of information the person or the app can attach, named by a URI — as opposed to a tool, which the model decides to call.**
 
 ## Before you start
 <!-- bite: da81f72b-0b3d-484c-ae94-33085a23bb5e -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a resource is
 <!-- bite: 4b2cf91d-d447-4402-b6b7-c47fe69ee444 -->
 
-**A resource is a piece of information the person or the app can attach, named by a URI — as opposed to a tool, which the model decides to call.** A tool answers a question the model is working on; a resource is context someone deliberately puts in front of it ("use today's menu"). Beside it sits the third primitive: **a prompt**, a ready-made request the person picks from a list, whose arguments arrive as strings and are pasted into text the model will read — so they are checked with the same care as any input at the door.
+Our MCP server has two tools, but no assistant can reach it: there is no endpoint, no resource for a person to attach, no prompt to pick, and no test through a real client. How is it served from the same Go server — statelessly, so any copy can answer — and how do we know assistants actually pick the right tools? A tool answers a question the model is working on; a resource is context someone deliberately puts in front of it ("use today's menu"). Beside it sits the third primitive: **a prompt**, a ready-made request the person picks from a list, whose arguments arrive as strings and are pasted into text the model will read — so they are checked with the same care as any input at the door.
 
 This is part 2 of 2. Part 1 built the tools; here we add the resource and the prompt, serve the whole server over HTTP, and test it the way a host would call it.
 

@@ -4,7 +4,7 @@ id: 33c7da30-2119-4254-86c2-7b242e9180b7
 
 # Errors and Structured Responses 2: One Error Handler
 
-In part 1 every error became an `*apperr.Error` with a kind, a code and a message, but nothing sends them yet. So how do we turn every error, from every handler, into one response shape in one place, and give each request a number you can find in your logs?
+**One error handler means a single function decides how every error looks on the wire: which status, which body, what gets logged and what stays secret.**
 
 ## Before you start
 <!-- bite: 92074297-cb18-42ff-aa53-6b493afc0eed -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What one error handler means
 <!-- bite: a7e84180-7685-4201-bab4-ec12339bbffb -->
 
-**One error handler means a single function decides how every error looks on the wire: which status, which body, what gets logged and what stays secret.** Handlers just return their errors to it.
+In part 1 every error became an `*apperr.Error` with a kind, a code and a message, but nothing sends them yet. So how do we turn every error, from every handler, into one response shape in one place, and give each request a number you can find in your logs? Handlers just return their errors to it.
 
 This is part 2 of 2. We give each request an ID first, because every error will carry it, then write `WriteError`, then change every handler to return its errors.
 

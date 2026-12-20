@@ -4,7 +4,7 @@ id: 6df04dd0-1321-4b6f-858f-f4fbe69a6a34
 
 # DNS and TLS: A Name and a Padlock
 
-The pipeline builds and checks every change, and the images are ready. But the phone app still says `http://localhost:8080`. Customers need a name they can type, which leads to your server and nobody else's, behind a padlock their phone trusts. And Ada's receipts keep landing in spam. What does it take for `api.mamaput.ng` to lead to Mama Put, safely, and for Mama Put's emails to be believed?
+**DNS is the internet's address book: it turns a name like `api.mamaput.ng` into the server's address, and every answer may be kept for as long as its TTL says.**
 
 ## Before you start
 <!-- bite: da4ade3e-62a5-4dff-a8f2-7ae45dba6468 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What DNS and TLS are
 <!-- bite: ccfc2eeb-4d98-4436-aa3f-fa4f72bea780 -->
 
-**DNS is the internet's address book: it turns a name like `api.mamaput.ng` into the server's address, and every answer may be kept for as long as its TTL says. TLS is what puts the padlock on a connection: it proves the server really owns the name, with a certificate signed by an authority the phone trusts, and then encrypts everything sent.**
+The pipeline builds and checks every change, and the images are ready. But the phone app still says `http://localhost:8080`. Customers need a name they can type, which leads to your server and nobody else's, behind a padlock their phone trusts. And Ada's receipts keep landing in spam. What does it take for `api.mamaput.ng` to lead to Mama Put, safely, and for Mama Put's emails to be believed? **TLS is what puts the padlock on a connection: it proves the server really owns the name, with a certificate signed by an authority the phone trusts, and then encrypts everything sent.**
 
 The two work together. A certificate authority will only sign a certificate for `api.mamaput.ng` once your server proves it controls that name, and it checks that through DNS and a request to the server.
 

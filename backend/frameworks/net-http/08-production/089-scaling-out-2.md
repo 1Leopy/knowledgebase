@@ -4,7 +4,7 @@ id: 2a400f69-debe-4486-b95f-5ffd456da9f6
 
 # Scaling Out 2: Everything That Assumed One Copy
 
-Three API copies are running, and the gateway shares requests between them. Then Prometheus shows the request rate jumping up and down like a heartbeat, although traffic is steady. Mama uploads a photo and it shows on one refresh and not the next. Somebody suggests "just run ten copies". What else in Mama Put quietly assumed there was only one?
+**A stateless service keeps nothing in one copy that another copy would need to answer correctly.**
 
 ## Before you start
 <!-- bite: 4f865724-72fb-4a40-b8d5-72138655a43d -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What "stateless" really means
 <!-- bite: 0801f1e6-b5cc-4d5c-ac94-53c51c592979 -->
 
-**A stateless service keeps nothing in one copy that another copy would need to answer correctly. It can still keep things in memory, like a cache, a breaker or a counter, as long as each copy having its own version is harmless.**
+Three API copies are running, and the gateway shares requests between them. Then Prometheus shows the request rate jumping up and down like a heartbeat, although traffic is steady. Mama uploads a photo and it shows on one refresh and not the next. Somebody suggests "just run ten copies". What else in Mama Put quietly assumed there was only one? **It can still keep things in memory, like a cache, a breaker or a counter, as long as each copy having its own version is harmless.**
 
 So "is it stateless?" isn't one question. For each thing a copy holds, ask: if three copies each have their own, does any customer get a wrong answer? If not, leave it. If so, move it somewhere they share.
 

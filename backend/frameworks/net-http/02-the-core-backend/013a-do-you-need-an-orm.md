@@ -4,7 +4,7 @@ id: 86327ec7-407a-4639-bb3d-3e6fb265fdb2
 
 # Optional 013a: Do You Need an ORM?
 
-Lesson 013's stores write SQL by hand with pgx. Why not let a library write it for you? Meet the ORM — and Go's middle path.
+**An ORM (object–relational mapper) is a library that turns rows into structs in your language and back, and writes the SQL for you.**
 
 ## Before you start
 <!-- bite: b04d4979-5366-4ea2-85ca-0a9da64396d9 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an ORM is
 <!-- bite: 10ef422a-d138-4296-9285-1689251297d0 -->
 
-An **ORM** (object–relational mapper) is a library that turns rows into structs in your language and back, and writes the SQL for you. Instead of `SELECT ... WHERE id = $1` and a `Scan` line per column, you ask for a `Dish` and the library builds the query, runs it and fills the struct.
+Lesson 013's stores write SQL by hand with pgx. Why not let a library write it for you? Meet the ORM — and Go's middle path. Instead of `SELECT ... WHERE id = $1` and a `Scan` line per column, you ask for a `Dish` and the library builds the query, runs it and fills the struct.
 
 Think of it like washing plates. Right now Mama Put washes every plate by hand: that is pgx, and you have seen every corner of every plate. A SQL-first builder hands you a better sponge but you still wash. An ORM is a dishwasher: load it, press start, clean plates come out — but you do not see inside while it runs, and anything awkward may need hand-washing anyway. sqlc is the odd one out in the shop: a printed washing manual, generated from *your own* washing instructions, so the plates are still washed exactly your way — the manual just saves you writing the same steps forever. Where the pictures stop working: a dishwasher that quietly sends 501 trips to the database still returns clean-looking plates. You have to watch it work — with its query log on — at least while you learn.
 

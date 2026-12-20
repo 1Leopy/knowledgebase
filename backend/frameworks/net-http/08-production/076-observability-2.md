@@ -4,7 +4,7 @@ id: bb1a9192-4d4d-4bbe-aaa9-611eaac4d02a
 
 # Observability 2: Metrics
 
-Logs answered "where did Ada's receipt stop?" for one request. They can't answer "is the API slow today, and which route?" without reading ten thousand lines. What if every service counted and timed its own work, and one page showed how fast requests arrive, how many fail, and how long the slow ones take?
+**A metric is a number measured over time: how many requests, how many failed, how long they took, how full the pool is.**
 
 ## Before you start
 <!-- bite: 99556066-988c-489c-a763-923b21e567a0 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a metric is
 <!-- bite: 877ce4cd-428f-4946-bc43-9d19751a4fbd -->
 
-**A metric is a number measured over time: how many requests, how many failed, how long they took, how full the pool is. A counter only goes up, a gauge goes up and down, and a histogram sorts durations into ranges so percentiles ("p95 = 120 ms": 95% took 120 ms or less) can be worked out afterwards. A label splits a metric into series.**
+Logs answered "where did Ada's receipt stop?" for one request. They can't answer "is the API slow today, and which route?" without reading ten thousand lines. What if every service counted and timed its own work, and one page showed how fast requests arrive, how many fail, and how long the slow ones take? **A counter only goes up, a gauge goes up and down, and a histogram sorts durations into ranges so percentiles ("p95 = 120 ms": 95% took 120 ms or less) can be worked out afterwards. A label splits a metric into series.**
 
 This is part 2 of 3. [[backend/frameworks/net-http/08-production/075-observability-1|Observability 1]] built the logs. This part counts. [[backend/frameworks/net-http/08-production/077-observability-3|Observability 3]] traces one request and writes the alerts.
 

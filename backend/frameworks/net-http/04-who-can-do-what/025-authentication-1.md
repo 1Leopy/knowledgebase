@@ -4,7 +4,7 @@ id: dfcbe950-5574-4e0c-a32e-aba3c1191404
 
 # Authentication 1: Passwords, Sessions and Tokens
 
-You type your email and password once, and after that the app just *knows* it's you on every screen — until it asks you to log in again. So how does the backend know who is calling, and how does it keep knowing on every request?
+**Authentication is how your backend finds out *who* is making a request: the customer proves who they are once, by logging in, and from then on every request carries proof that it comes from them.**
 
 ## Before you start
 <!-- bite: 309e74cb-fd13-4e21-8682-8e0a36b58786 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What authentication is
 <!-- bite: fcab569a-b4f4-4239-a8b8-d72064a3d8bc -->
 
-**Authentication is how your backend finds out *who* is making a request: the customer proves who they are once, by logging in, and from then on every request carries proof that it comes from them.** Every app you've ever logged into does this. You type your email and password once, and after that the app just *knows* it's you, on every screen, for days, until you log out or it asks you to log in again.
+You type your email and password once, and after that the app just *knows* it's you on every screen — until it asks you to log in again. So how does the backend know who is calling, and how does it keep knowing on every request? Every app you've ever logged into does this. You type your email and password once, and after that the app just *knows* it's you, on every screen, for days, until you log out or it asks you to log in again.
 
 This is part 1 of 3. Here passwords are stored properly, sessions are weighed against tokens, and the account tables are created. Part 2 signs and checks access tokens and builds the auth service with rotating refresh tokens. Part 3 puts the identity in the context and guards the routes.
 

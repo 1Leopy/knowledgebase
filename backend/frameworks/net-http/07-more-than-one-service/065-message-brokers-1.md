@@ -4,7 +4,7 @@ id: 5a884324-7c51-44ae-a332-1f62d374b8c3
 
 # Message Brokers 1: RabbitMQ, Retries and Dead Letters
 
-The relay in [[backend/frameworks/net-http/07-more-than-one-service/062-splitting-out-a-microservice-2|Splitting Out a Microservice 2]] publishes straight to JetStream, and [[backend/frameworks/net-http/07-more-than-one-service/063-splitting-out-a-microservice-3|Splitting Out a Microservice 3]]' consumer retries a failed message after 1 second, then 2, then 4 — hammering a down API every few seconds — and after 20 tries simply stops, leaving the message where it died with nowhere for a person to look. So what does a tool built for messages give you instead, and what would Mama Put look like on it?
+**A message broker is a server whose whole job is moving messages between programs: it takes them from senders, keeps them safe, routes them to the right queues, hands them to receivers, and deals with the ones that fail.**
 
 ## Before you start
 <!-- bite: a3db26ed-fa4d-4700-8c40-79e5bbf58a79 -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What a message broker is
 <!-- bite: 4e2125ea-2c82-4e31-8193-3b00d64bbcfd -->
 
-**A message broker is a server whose whole job is moving messages between programs: it takes them from senders, keeps them safe, routes them to the right queues, hands them to receivers, and deals with the ones that fail. RabbitMQ is a broker built around exchanges (which route) and queues (which hold), with retries and dead letters as settings rather than code.** JetStream can do much of this, as [[backend/frameworks/net-http/07-more-than-one-service/063-splitting-out-a-microservice-3|Splitting Out a Microservice 3]] showed — but the routing is subject filters you write, the retry pauses are `NakWithDelay` math you write, and dead letters are a message that stops being delivered, with no queue to go and look at.
+The relay in [[backend/frameworks/net-http/07-more-than-one-service/062-splitting-out-a-microservice-2|Splitting Out a Microservice 2]] publishes straight to JetStream, and [[backend/frameworks/net-http/07-more-than-one-service/063-splitting-out-a-microservice-3|Splitting Out a Microservice 3]]' consumer retries a failed message after 1 second, then 2, then 4 — hammering a down API every few seconds — and after 20 tries simply stops, leaving the message where it died with nowhere for a person to look. So what does a tool built for messages give you instead, and what would Mama Put look like on it? **RabbitMQ is a broker built around exchanges (which route) and queues (which hold), with retries and dead letters as settings rather than code.** JetStream can do much of this, as [[backend/frameworks/net-http/07-more-than-one-service/063-splitting-out-a-microservice-3|Splitting Out a Microservice 3]] showed — but the routing is subject filters you write, the retry pauses are `NakWithDelay` math you write, and dead letters are a message that stops being delivered, with no queue to go and look at.
 
 This is part 1 of 2 on message brokers. This part moves Mama Put's events onto RabbitMQ, to see what a broker does for us. [[backend/frameworks/net-http/07-more-than-one-service/066-message-brokers-2|Message Brokers 2]] tries Kafka, which keeps events in order, compares Azure Service Bus, and decides what Mama Put actually runs.
 

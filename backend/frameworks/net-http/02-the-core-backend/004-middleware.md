@@ -4,7 +4,7 @@ id: e5808543-ba85-4c12-a67a-ee1255553d33
 
 # Middleware
 
-Anyone can delete a dish from Mama Put API, nothing is logged, and a handler that crashes just cuts the customer off. So how do you add logging, a staff check and crash protection to many routes without copying the same code into every handler?
+**Middleware is code that runs around your handlers, for every request or for a group of them: logging, checking who's calling, catching crashes.**
 
 ## Before you start
 <!-- bite: 2f7d00d2-75bf-43ab-bfd4-eb5786e2a0f2 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What middleware is
 <!-- bite: d36e0f1c-26df-48a0-af14-5d9672c8ee2e -->
 
-**Middleware is code that runs around your handlers, for every request or for a group of them: logging, checking who's calling, catching crashes.** In Go it has one shape, a function that takes a handler and returns a new handler that does something extra before or after calling the first one.
+Anyone can delete a dish from Mama Put API, nothing is logged, and a handler that crashes just cuts the customer off. So how do you add logging, a staff check and crash protection to many routes without copying the same code into every handler? In Go it has one shape, a function that takes a handler and returns a new handler that does something extra before or after calling the first one.
 
 That's the whole idea, and it's built only from the `Handler` interface you met in Your First net/http Server. In this lesson we write three of them and learn why the order you wrap them in changes what the app does.
 

@@ -4,7 +4,7 @@ id: 531d586f-5dbc-402f-8430-fce8d60e704e
 
 # API Docs with OpenAPI 2: Building, Serving and Checking the Document
 
-Part 1 generated v2's types from the spec — but a spec nobody can read, and nothing checks the running app against, is only half a contract. So how do you serve the document with interactive docs, and hold the real responses to it?
+**A contract test sends real requests to the running app and checks every response — status, headers and body — against what the spec says that operation may return.**
 
 ## Before you start
 <!-- bite: a9beb562-2d92-4c7f-b181-6b6277615a01 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a contract test is
 <!-- bite: 646113aa-140a-4e5a-9bd6-05ef03402977 -->
 
-**A contract test sends real requests to the running app and checks every response — status, headers and body — against what the spec says that operation may return.** It is the lock that stops the document and the code drifting apart after generation day. This is part 2 of 2: part 1 wrote the spec and generated its types, this part serves the document and keeps it honest.
+Part 1 generated v2's types from the spec — but a spec nobody can read, and nothing checks the running app against, is only half a contract. So how do you serve the document with interactive docs, and hold the real responses to it? It is the lock that stops the document and the code drifting apart after generation day. This is part 2 of 2: part 1 wrote the spec and generated its types, this part serves the document and keeps it honest.
 
 ## Where we stopped
 <!-- bite: 619309a8-7d7b-494e-bf5f-d5e7f660a7e4 -->

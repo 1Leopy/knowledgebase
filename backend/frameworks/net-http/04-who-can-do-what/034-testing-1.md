@@ -4,7 +4,7 @@ id: 9fe8536c-8183-43af-af21-92bc5e1725d5
 
 # Testing 1: Unit and HTTP Tests
 
-So far almost every check was a hand-run `curl`. Tomorrow you change one line in the auth service — which of those hundred checks might it break? So how do you make a computer re-check every rule, every time, in seconds?
+**A test is a small program that runs a piece of your real program and checks it did the right thing, so that a computer, not you, re-checks every rule each time anything changes.**
 
 ## Before you start
 <!-- bite: cb37cee3-8f3e-42cf-bef7-2ee55c851371 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a test is
 <!-- bite: ccdc2a5b-d49f-41ff-b2db-2ac124e84b46 -->
 
-**A test is a small program that runs a piece of your real program and checks it did the right thing, so that a computer, not you, re-checks every rule each time anything changes.** Go has testing built in: a `testing` package, a `go test` command, and `net/http/httptest` for sending requests to your handlers without a network. No framework to choose, nothing to install.
+So far almost every check was a hand-run `curl`. Tomorrow you change one line in the auth service — which of those hundred checks might it break? So how do you make a computer re-check every rule, every time, in seconds? Go has testing built in: a `testing` package, a `go test` command, and `net/http/httptest` for sending requests to your handlers without a network. No framework to choose, nothing to install.
 
 This is part 1 of 2. Here we choose which tests to write, learn what `go test` gives us, test the place rule as one table, and build an `apptest` package that runs the whole app in memory. Part 2 tests permissions as a table, races a real database, and holds the fakes to the real stores' promises.
 

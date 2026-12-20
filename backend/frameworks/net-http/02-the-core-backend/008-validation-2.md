@@ -4,7 +4,7 @@ id: 914c73ee-014d-43b5-a957-09d43c06d7ee
 
 # Input Validation 2: Checking Every Request
 
-In part 1 we built a strict decoder and wrote the rules as tags, but no handler uses them yet. So how does every handler check its body, its path and its query in one line, and which checks belong at the door rather than in Mama's rules?
+**Checking every request means each handler runs everything the client sent (the body, the path values, the query string) through the door's checks before it does anything else, and stops with a 400 if any of it is wrong.**
 
 ## Before you start
 <!-- bite: d85dc703-723b-4b1f-9b8d-f561514a4358 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What checking every request means
 <!-- bite: 2a01883d-0b3e-4688-b074-5c39536cbe8d -->
 
-**Checking every request means each handler runs everything the client sent (the body, the path values, the query string) through the door's checks before it does anything else, and stops with a 400 if any of it is wrong.**
+In part 1 we built a strict decoder and wrote the rules as tags, but no handler uses them yet. So how does every handler check its body, its path and its query in one line, and which checks belong at the door rather than in Mama's rules?
 
 This is part 2 of 2 on validation. We put `Decode` into every handler, add two small helpers for path and query values, and then draw the line between a request that's badly formed and one that's fine but breaks one of Mama's rules.
 

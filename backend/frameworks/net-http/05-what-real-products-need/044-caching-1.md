@@ -4,7 +4,7 @@ id: 5da6b177-4ba4-467b-a1ba-77132e0cdd3d
 
 # Caching with Redis 1: Cache-Aside, at the Right Layer
 
-Every phone that opens the app asks for the same menu, and Postgres works out the same answer hundreds of times a minute. How do we answer from a copy — without ever believing a copy that has stopped being true?
+**A cache is a place to keep a copy of an answer you've already worked out, so the next person who asks gets the copy instead of making you work it out again.**
 
 ## Before you start
 <!-- bite: cfe0e332-216d-4764-a065-164a5b0c5199 -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a cache is
 <!-- bite: 1c17afc7-8c8b-4b09-af26-4fbad46c9e91 -->
 
-**A cache is a place to keep a copy of an answer you've already worked out, so the next person who asks gets the copy instead of making you work it out again.** The menu that every phone asks for at lunchtime is the same forty dishes each time; a cache turns hundreds of identical database queries into one. The hard part isn't keeping copies. It's knowing when a copy has become wrong.
+Every phone that opens the app asks for the same menu, and Postgres works out the same answer hundreds of times a minute. How do we answer from a copy — without ever believing a copy that has stopped being true? The menu that every phone asks for at lunchtime is the same forty dishes each time; a cache turns hundreds of identical database queries into one. The hard part isn't keeping copies. It's knowing when a copy has become wrong.
 
 This is part 1 of 2 on caching. Here we decide what may be cached, run a second Redis built for copies, and write the cache-aside helper. Part 2 clears whole families of keys with generations, adds HTTP caching for phones, and shares the rate limits across servers.
 

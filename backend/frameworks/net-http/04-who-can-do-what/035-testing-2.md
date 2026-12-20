@@ -4,7 +4,7 @@ id: b677d375-dce3-4940-8378-27a62d2fe977
 
 # Testing 2: Permissions, Contracts and a Real Database
 
-Part 1 tested rules and whole-app requests in memory. But a fake store can't prove a `WHERE` clause, a race against real Postgres, or that every guarded route is in the permissions table. So what do the last, slowest tests pin down?
+**An integration test runs your code together with a real outside system — here, a real Postgres — so the SQL, constraints, transactions and races are the production ones, not a fake's idea of them.**
 
 ## Before you start
 <!-- bite: 35f2a662-4301-4233-86ce-9285f08996ed -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an integration test is
 <!-- bite: 0d5c93d8-dc2a-42a4-965e-22a989cdbc41 -->
 
-**An integration test runs your code together with a real outside system — here, a real Postgres — so the SQL, constraints, transactions and races are the production ones, not a fake's idea of them.** They are slower and fewer, written for exactly the things only the real thing can show. This is part 2 of 2.
+Part 1 tested rules and whole-app requests in memory. But a fake store can't prove a `WHERE` clause, a race against real Postgres, or that every guarded route is in the permissions table. So what do the last, slowest tests pin down? They are slower and fewer, written for exactly the things only the real thing can show. This is part 2 of 2.
 
 ## Where we stopped
 <!-- bite: 1d06b2ba-3d43-4032-8e5b-8a3518ff45e4 -->

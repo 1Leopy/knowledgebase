@@ -4,7 +4,7 @@ id: 60a3c1a1-33ac-49fb-81b8-b3fa35cb9a88
 
 # Authorization 1: One Policy, Checked at the Door
 
-Mama Put now knows who everyone is — and still Ada can read Bayo's order, and any cook can delete the whole menu. So who decides what a logged-in person may do, and where does that decision live?
+**Authorization is deciding what a person is *allowed* to do, once you know who they are.**
 
 ## Before you start
 <!-- bite: 889e4561-bd22-45a0-aa68-4b9d28ff0943 -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What authorization is
 <!-- bite: 0f8084c3-c500-46e0-9217-38ca7bf12098 -->
 
-**Authorization is deciding what a person is *allowed* to do, once you know who they are.** Authentication answers "who are you?". Authorization answers "may you do *this*, to *that*?". A customer may see her own order but not her neighbour's; a cook may mark orders ready but not make himself the boss. Every "no" your API ever gives a logged-in person is authorization.
+Mama Put now knows who everyone is — and still Ada can read Bayo's order, and any cook can delete the whole menu. So who decides what a logged-in person may do, and where does that decision live? Authentication answers "who are you?". Authorization answers "may you do *this*, to *that*?". A customer may see her own order but not her neighbour's; a cook may mark orders ready but not make himself the boss. Every "no" your API ever gives a logged-in person is authorization.
 
 This is part 1 of 2. Here the whole policy is written down once, as a table in code with a test that proves no action was forgotten, and roles are checked at the door. Part 2 checks ownership in the service, chooses between 401, 403 and 404, and lets each role see only its fields.
 

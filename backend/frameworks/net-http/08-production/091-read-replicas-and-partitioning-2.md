@@ -4,7 +4,7 @@ id: cc7ce74f-9ea1-4d3a-a4d4-d2182133d26a
 
 # Read Replicas and Partitioning 2: One Table a Month
 
-Every month, CQRS 2's job moves outbox events older than 90 days into `event_archive`: it copies each row across, deletes it from the outbox, and the replica copies both. That's tens of thousands of inserts and deletes, plus all the dead rows the deletes leave behind for Postgres to clean up. All of it is just to say "these events are old now". What if a month of events were its own table, and moving it was a change of label?
+**Partitioning splits one table into several smaller tables, called partitions, by the value of one column, the partition key.**
 
 ## Before you start
 <!-- bite: 53bcc242-5185-4be4-934b-078cbc3a6b5a -->
@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What partitioning is
 <!-- bite: 55fd24d3-7c85-47b2-917d-207237d4e280 -->
 
-**Partitioning splits one table into several smaller tables, called partitions, by the value of one column, the partition key. Here that's one partition per month of `occurred_at`. Queries still use the one table name; Postgres sends each row to the right partition, and skips the partitions a query can't need.**
+Every month, CQRS 2's job moves outbox events older than 90 days into `event_archive`: it copies each row across, deletes it from the outbox, and the replica copies both. That's tens of thousands of inserts and deletes, plus all the dead rows the deletes leave behind for Postgres to clean up. All of it is just to say "these events are old now". What if a month of events were its own table, and moving it was a change of label? **Here that's one partition per month of `occurred_at`. Queries still use the one table name; Postgres sends each row to the right partition, and skips the partitions a query can't need.**
 
 The win isn't speed for ordinary queries; a good index on a few hundred thousand rows is already fast. The win is **moving and removing data by the month**: detaching a partition is a change to Postgres's catalogue, whatever its size, where deleting the same rows touches every one of them.
 

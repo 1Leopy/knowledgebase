@@ -7,7 +7,7 @@ id: 193b6197-eaea-412c-845a-1b26111517e1
 
 # Pagination, Filtering, Searching, Sorting and Field Selection 2: The Menu's List in SQL, Pages and Picked Fields
 
-The query reader now checks everything a client sends, and `Sort` hands back allow-listed columns. But checked values are not a query. So how do they become one SQL statement that returns one page — and the total that match — without any client text getting in?
+**Building a list query is turning checked filter, sort and page values into one SQL query that returns one page, plus the total number that match.**
 
 ## Before you start
 <!-- bite: 553d4fe7-196b-4aba-afca-354a63fde39c -->
@@ -27,7 +27,7 @@ After this lesson you will be able to:
 ## What building a list query is
 <!-- bite: 1a68f9dc-3e51-4107-a5d1-5ed6dad3f2fe -->
 
-**Building a list query is turning checked filter, sort and page values into one SQL query that returns one page, plus the total number that match.** The filters become conditions with placeholders, the sort becomes `ORDER BY` text from your own allow-list, and the limit and offset go last. This is part 2 of 3 on lists: part 1 designed and checked the parameters, this part runs them, and part 3 gives the kitchen's orders a cursor instead of page numbers.
+The query reader now checks everything a client sends, and `Sort` hands back allow-listed columns. But checked values are not a query. So how do they become one SQL statement that returns one page — and the total that match — without any client text getting in? The filters become conditions with placeholders, the sort becomes `ORDER BY` text from your own allow-list, and the limit and offset go last. This is part 2 of 3 on lists: part 1 designed and checked the parameters, this part runs them, and part 3 gives the kitchen's orders a cursor instead of page numbers.
 
 ## Where we stopped
 <!-- bite: 9bfdcbcd-366b-4301-92d0-658be4991408 -->

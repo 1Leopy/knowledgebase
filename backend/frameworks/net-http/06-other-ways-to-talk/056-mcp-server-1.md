@@ -4,7 +4,7 @@ id: 6cb72c4b-6036-4956-999e-832ef4b73cee
 
 # Building an MCP Server 1: Tools an AI Can Use
 
-Bayo asks his AI assistant: "What's cheap at Mama Put today? Something with rice." The assistant has no idea — it can't see our menu, it doesn't know our URLs, and if it guesses, it'll make things up. How does an assistant discover what an API can do, and call it safely?
+**MCP, the Model Context Protocol, is an open standard that lets an AI assistant use your system: it asks your server "what can you do?", gets back a list of tools with plain descriptions and typed inputs, and calls them when they help answer someone's question.**
 
 ## Before you start
 <!-- bite: edce756c-eb67-44fe-a97a-915f1999872d -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What MCP is
 <!-- bite: 959ef727-9d2d-4248-b25e-0d9666635b66 -->
 
-**MCP, the Model Context Protocol, is an open standard that lets an AI assistant use your system: it asks your server "what can you do?", gets back a list of tools with plain descriptions and typed inputs, and calls them when they help answer someone's question. An MCP server is the part of your backend that speaks it.** REST is for programmers who read your docs and write code. MCP is for a language model that reads your descriptions, every conversation, and decides for itself what to call.
+Bayo asks his AI assistant: "What's cheap at Mama Put today? Something with rice." The assistant has no idea — it can't see our menu, it doesn't know our URLs, and if it guesses, it'll make things up. How does an assistant discover what an API can do, and call it safely? **An MCP server is the part of your backend that speaks it.** REST is for programmers who read your docs and write code. MCP is for a language model that reads your descriptions, every conversation, and decides for itself what to call.
 
 This is part 1 of 2. Here we design the tools and write them typed, with errors a model can recover from. Part 2 adds a resource and a prompt, serves it all over Streamable HTTP where an assistant can reach it, and tests it in memory.
 

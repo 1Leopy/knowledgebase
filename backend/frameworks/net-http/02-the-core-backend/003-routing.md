@@ -4,7 +4,7 @@ id: 268fba07-dc55-4870-b304-f08b71bb6f29
 
 # Routing
 
-Mama Put API can show a menu, but nobody can ask for one dish, add a dish or remove one. So how does a server send `GET /menu/7` and `DELETE /menu/7` to different functions, and what happens when two requests change the menu at the same moment?
+**Routing is choosing which function answers a request, using its method and its path.**
 
 ## Before you start
 <!-- bite: eb864305-7961-4424-a43f-3d8536556f7d -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What routing is
 <!-- bite: 2d39dc4d-c13f-4229-aff2-9649b2d4c532 -->
 
-**Routing is choosing which function answers a request, using its method and its path.** `GET /menu` goes to the function that lists the menu, `DELETE /menu/7` goes to the one that removes dish 7. In Go, the built-in `http.ServeMux` does this, and since Go 1.22 it understands methods and IDs in the path by itself.
+Mama Put API can show a menu, but nobody can ask for one dish, add a dish or remove one. So how does a server send `GET /menu/7` and `DELETE /menu/7` to different functions, and what happens when two requests change the menu at the same moment? `GET /menu` goes to the function that lists the menu, `DELETE /menu/7` goes to the one that removes dish 7. In Go, the built-in `http.ServeMux` does this, and since Go 1.22 it understands methods and IDs in the path by itself.
 
 In this lesson the menu becomes a full resource with six routes, and because Go serves requests at the same time, it also gets a lock.
 

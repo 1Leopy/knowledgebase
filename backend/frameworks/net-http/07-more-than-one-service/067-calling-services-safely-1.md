@@ -4,7 +4,7 @@ id: 98dac4f2-8c88-4e2c-a6b7-497aca90186a
 
 # Calling Other Services Safely 1: Deadlines and Retries
 
-GetContact normally takes 5 ms. One Friday it takes 4 seconds, because the API's database is slow for a minute — and notifications, having no deadline, waits the whole 4 seconds, retries at once, and triples the load on the already-slow API until customers placing orders time out too. Nothing was broken. How did one slow minute become everyone's outage, and what stops the chain reaction?
+**Calling another service safely means never waiting longer than the answer is worth, and retrying only what's safe to repeat and only when it might help.**
 
 ## Before you start
 <!-- bite: bd4d06be-766b-4baa-b83e-b4b202cec228 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What calling a service safely means
 <!-- bite: 8027bb38-7e41-44a3-9038-ada752fdbfd6 -->
 
-**Calling another service safely means never waiting longer than the answer is worth, and retrying only what's safe to repeat and only when it might help.** Each call between services is a small bet that the other side is healthy. The habits in this lesson — a deadline on every call, deadlines that shrink as they travel, careful few retries — stop one lost bet from spreading through the whole system. [[backend/frameworks/net-http/07-more-than-one-service/068-calling-services-safely-2|Calling Other Services Safely 2]] adds the circuit breaker and fallbacks, and [[backend/frameworks/net-http/07-more-than-one-service/069-calling-services-safely-3|Calling Other Services Safely 3]] proves who is calling.
+GetContact normally takes 5 ms. One Friday it takes 4 seconds, because the API's database is slow for a minute — and notifications, having no deadline, waits the whole 4 seconds, retries at once, and triples the load on the already-slow API until customers placing orders time out too. Nothing was broken. How did one slow minute become everyone's outage, and what stops the chain reaction? Each call between services is a small bet that the other side is healthy. The habits in this lesson — a deadline on every call, deadlines that shrink as they travel, careful few retries — stop one lost bet from spreading through the whole system. [[backend/frameworks/net-http/07-more-than-one-service/068-calling-services-safely-2|Calling Other Services Safely 2]] adds the circuit breaker and fallbacks, and [[backend/frameworks/net-http/07-more-than-one-service/069-calling-services-safely-3|Calling Other Services Safely 3]] proves who is calling.
 
 This is part 1 of 3.
 

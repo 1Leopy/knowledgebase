@@ -4,7 +4,7 @@ id: a4c32466-6b9a-4ec8-9e80-775391ce4fe5
 
 # Indexes and Query Plans 1: Reading Mama Put's Plans
 
-Pagination, Filtering, Searching, Sorting and Field Selection 3 added an index and said it keeps the kitchen fast at 500,000 orders. But Mama Put has 40 orders, so nobody has seen it work. How do you know a query uses an index, and what does Postgres do when there isn't one?
+**A query plan is Postgres's step-by-step recipe for answering one query: which table to read, whether to use an index, how to sort, when to stop.**
 
 ## Before you start
 <!-- bite: 930eb185-64f2-4acf-8f65-a8d00fd35567 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a query plan is
 <!-- bite: 7cfb81be-85d8-4afb-8be5-4f338be0d5b9 -->
 
-**A query plan is Postgres's step-by-step recipe for answering one query: which table to read, whether to use an index, how to sort, when to stop. Postgres works out several possible plans, guesses the cost of each from statistics about your data, and runs the cheapest. `EXPLAIN` shows the plan it chose; `EXPLAIN ANALYZE` runs it and shows what really happened.**
+Pagination, Filtering, Searching, Sorting and Field Selection 3 added an index and said it keeps the kitchen fast at 500,000 orders. But Mama Put has 40 orders, so nobody has seen it work. How do you know a query uses an index, and what does Postgres do when there isn't one? **Postgres works out several possible plans, guesses the cost of each from statistics about your data, and runs the cheapest. `EXPLAIN` shows the plan it chose; `EXPLAIN ANALYZE` runs it and shows what really happened.**
 
 This is part 1 of 2. Here we seed a big kitchen, read the plans for the kitchen's pages, and find one that reads every order to show 20. Part 2 fixes it on a live table, removes an index nobody uses, and decides about search.
 

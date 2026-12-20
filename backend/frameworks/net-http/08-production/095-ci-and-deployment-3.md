@@ -4,7 +4,7 @@ id: 608cfd32-5ba1-40e2-9f2a-cad223248291
 
 # CI and Deployment 3: Safe Changes, Rollbacks and Upkeep
 
-A deploy now runs the migrations first, while the old version still serves, and rolls copies out one at a time — so for a while, old code runs against the new schema, and a rollback means old code runs against it again. What makes that safe instead of terrifying, and what do you do in the first minute when a deploy goes wrong anyway?
+**Expand and contract is changing a database schema in separate deploys: first add the new thing alongside the old (expand), switch the code to it (switch), and only later remove the old (contract) — so both the old and the new code work against the schema at every moment in between.**
 
 ## Before you start
 <!-- bite: 1898007e-0593-45ed-a021-d9dce693bbe9 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What expand and contract is
 <!-- bite: 7994ffea-477b-484c-9a95-45a966ba8d87 -->
 
-**Expand and contract is changing a database schema in separate deploys: first add the new thing alongside the old (expand), switch the code to it (switch), and only later remove the old (contract) — so both the old and the new code work against the schema at every moment in between.** It is [[backend/frameworks/net-http/03-designing-the-api-properly/021-versioning-1|Versioning 1]]' "add, don't change; remove only when nobody uses it", for the database. Rollback (**deploying the previous commit's images again**, which step 6 covers) depends on it: migrations are never undone, so old code must survive the new schema.
+A deploy now runs the migrations first, while the old version still serves, and rolls copies out one at a time — so for a while, old code runs against the new schema, and a rollback means old code runs against it again. What makes that safe instead of terrifying, and what do you do in the first minute when a deploy goes wrong anyway? It is [[backend/frameworks/net-http/03-designing-the-api-properly/021-versioning-1|Versioning 1]]' "add, don't change; remove only when nobody uses it", for the database. Rollback (**deploying the previous commit's images again**, which step 6 covers) depends on it: migrations are never undone, so old code must survive the new schema.
 
 ## Step 5: changing the database without breaking anything
 <!-- bite: b530f423-c259-4f3b-ab6a-9ed6d7975e85 -->

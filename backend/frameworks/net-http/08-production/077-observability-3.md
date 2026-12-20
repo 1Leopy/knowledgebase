@@ -4,7 +4,7 @@ id: 89789bd6-cfbc-4637-b38d-410ffa1be14a
 
 # Observability 3: Traces and Alerts
 
-Ada's receipt was late, not lost. Metrics show the API is slow; logs show payment settled at 12:40:03 and the receipt sent at 12:40:41. Where did those 38 seconds go, and which program was holding them? How do you watch one request's whole journey, and wake a person only when customers would feel it?
+**A trace is one request's whole journey, made of spans: pieces of work with a start, an end, a name and a parent.**
 
 ## Before you start
 <!-- bite: dbacae20-a3cf-437b-a664-49c76bf493fb -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a trace is
 <!-- bite: ae39f7e8-0d4b-49f5-9d51-b8bd3442dd9c -->
 
-**A trace is one request's whole journey, made of spans: pieces of work with a start, an end, a name and a parent. OpenTelemetry starts them for HTTP and gRPC automatically, carries the trace ID between programs, and sends them to Jaeger; the outbox hop is ours to carry by hand, saved with the event.**
+Ada's receipt was late, not lost. Metrics show the API is slow; logs show payment settled at 12:40:03 and the receipt sent at 12:40:41. Where did those 38 seconds go, and which program was holding them? How do you watch one request's whole journey, and wake a person only when customers would feel it? **OpenTelemetry starts them for HTTP and gRPC automatically, carries the trace ID between programs, and sends them to Jaeger; the outbox hop is ours to carry by hand, saved with the event.**
 
 This is part 3 of 3. [[backend/frameworks/net-http/08-production/075-observability-1|Observability 1]] wrote the logs, [[backend/frameworks/net-http/08-production/076-observability-2|Observability 2]] counted the numbers. This part follows one request.
 

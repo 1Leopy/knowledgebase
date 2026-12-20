@@ -4,7 +4,7 @@ id: 3621246b-b63f-4b0c-ad4a-469db71b58c5
 
 # CI and Deployment 2: A Server and a Deploy
 
-The pipeline checks and publishes every change, and the images sit in a registry tagged by commit. But nothing is running them: there is no server, no name, and no safe way for CI to put a new version live. What does it take to prepare one server properly, and to let a key do exactly one thing — deploy a named commit, and nothing else?
+**A zero-downtime deploy replaces a running version with a new one without any moment where nobody is answering: pull the new images, run the migrations while the old code still serves, start each new copy beside the old ones, wait until it is healthy, and only then stop the old one — copy by copy.**
 
 ## Before you start
 <!-- bite: 7e99b963-5767-437f-a8f7-4514a6aaf72a -->
@@ -25,7 +25,7 @@ After this lesson you will be able to:
 ## What a zero-downtime deploy is
 <!-- bite: e39b28e8-844e-4dbd-ab67-0b9c3112d3c3 -->
 
-**A zero-downtime deploy replaces a running version with a new one without any moment where nobody is answering: pull the new images, run the migrations while the old code still serves, start each new copy beside the old ones, wait until it is healthy, and only then stop the old one — copy by copy.** The old pots stay hot until the new stew is ready; that is the whole trick, and everything in this lesson is plumbing around it.
+The pipeline checks and publishes every change, and the images sit in a registry tagged by commit. But nothing is running them: there is no server, no name, and no safe way for CI to put a new version live. What does it take to prepare one server properly, and to let a key do exactly one thing — deploy a named commit, and nothing else? The old pots stay hot until the new stew is ready; that is the whole trick, and everything in this lesson is plumbing around it.
 
 This is part 2 of 3. [[backend/frameworks/net-http/08-production/095-ci-and-deployment-3|CI and Deployment 3]] makes the schema changes such a deploy survives, and rolling back.
 

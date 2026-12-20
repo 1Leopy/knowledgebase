@@ -4,7 +4,7 @@ id: ab1362b5-0b08-47a1-a692-2143729b4aaf
 
 # Production Config and Docker 1: Config, Health and Shutdown
 
-Today Mama Put runs from `go run` in four terminals, each with a dozen environment variables nobody checks, and deploys kill it mid-request. What would it take to check every setting before the first request, let machines ask "alive? ready?", and stop without dropping anyone?
+**Getting a backend ready for production means making it predictable: every setting checked the moment the program starts, a way for machines to ask "are you alive, and can you take work?", and a polite way to stop without dropping anyone's request.**
 
 ## Before you start
 <!-- bite: 89507b59-314c-40e9-99c9-0086fb091300 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What production config is
 <!-- bite: 265091b9-42a3-4bbb-b09a-8abc0b6d726e -->
 
-**Getting a backend ready for production means making it predictable: every setting checked the moment the program starts, a way for machines to ask "are you alive, and can you take work?", and a polite way to stop without dropping anyone's request.** Docker does the packaging that goes with it: [[backend/frameworks/net-http/08-production/086-production-config-and-docker-2|Production Config and Docker 2]] gives the app a database role that can't drop tables and builds each program into a tiny image, and [[backend/frameworks/net-http/08-production/087-production-config-and-docker-3|Production Config and Docker 3]] runs the whole system with Docker Compose.
+Today Mama Put runs from `go run` in four terminals, each with a dozen environment variables nobody checks, and deploys kill it mid-request. What would it take to check every setting before the first request, let machines ask "alive? ready?", and stop without dropping anyone? Docker does the packaging that goes with it: [[backend/frameworks/net-http/08-production/086-production-config-and-docker-2|Production Config and Docker 2]] gives the app a database role that can't drop tables and builds each program into a tiny image, and [[backend/frameworks/net-http/08-production/087-production-config-and-docker-3|Production Config and Docker 3]] runs the whole system with Docker Compose.
 
 ## What to install
 <!-- bite: fa058fdc-1ff2-49ed-98df-b114b9e267d1 -->

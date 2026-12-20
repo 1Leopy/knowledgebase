@@ -4,7 +4,7 @@ id: 580b8a14-cfc5-4ad7-834a-8e32f0ec4aeb
 
 # SLOs and Chaos 2: Breaking Things on Purpose
 
-Calling Other Services Safely 1–3 gave Mama Put deadlines, retries, a circuit breaker for the notifications service and a cache that falls back to Postgres. Every one of those defences was written, reviewed and tested with a fake that fails on cue. None has ever been seen working against a real slow database or a real hanging connection, under a real lunch rush. Do they hold?
+**Chaos testing means making a dependency slow, flaky or dead on purpose, in a controlled way, while you measure what customers would see.**
 
 ## Before you start
 <!-- bite: 3df107da-bd7c-4383-b46b-15d89bbc17e3 -->
@@ -27,7 +27,7 @@ After this lesson you will be able to:
 ## What chaos testing is
 <!-- bite: cce416e5-0925-44a4-bcea-cc312fe08dbf -->
 
-**Chaos testing means making a dependency slow, flaky or dead on purpose, in a controlled way, while you measure what customers would see. It finds out whether the defences you think you have actually work, before a real outage finds out for you.** It isn't random destruction. Each experiment starts with a written guess about what will happen, and the interesting result is the one where the guess was wrong.
+Calling Other Services Safely 1–3 gave Mama Put deadlines, retries, a circuit breaker for the notifications service and a cache that falls back to Postgres. Every one of those defences was written, reviewed and tested with a fake that fails on cue. None has ever been seen working against a real slow database or a real hanging connection, under a real lunch rush. Do they hold? **It finds out whether the defences you think you have actually work, before a real outage finds out for you.** It isn't random destruction. Each experiment starts with a written guess about what will happen, and the interesting result is the one where the guess was wrong.
 
 This is part 2 of 2. [[backend/frameworks/net-http/08-production/081-slos-and-chaos-1|SLOs and Chaos 1]] set the targets. This part uses them as the measure of whether the system coped.
 

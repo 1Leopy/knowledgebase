@@ -4,7 +4,7 @@ id: 6f0a9076-b808-4e57-b388-aedbf62a88b0
 
 # Calling Other Services Safely 3: Who's Calling?
 
-Anything that can reach port 50051 can call `GetContact` right now and read any customer's email and phone number. "It's on the internal network" is the only lock — one compromised container, one misconfigured firewall, one curious engineer, and every customer's contact details walk out. How does the API know *which service* is calling, and what it's allowed to do?
+**Service identity is proof of *which service* is calling, as opposed to which user.**
 
 ## Before you start
 <!-- bite: 5891af25-fd2c-447d-990e-fb259ef09fe9 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What service identity is
 <!-- bite: 4a0e01a2-8f2c-40b6-abbb-7108ba275f60 -->
 
-**Service identity is proof of *which service* is calling, as opposed to which user.** Two common approaches, and production systems often use both: **mutual TLS**, where each service presents a certificate and the connection itself proves both ends; and **signed service tokens**, where each service signs a short-lived JWT with its own private key saying who it is and what it may do, and the receiver checks it with that service's public key. We do tokens — they need nothing new to run, and they carry *permissions*, not just identity — then turn on TLS for encryption.
+Anything that can reach port 50051 can call `GetContact` right now and read any customer's email and phone number. "It's on the internal network" is the only lock — one compromised container, one misconfigured firewall, one curious engineer, and every customer's contact details walk out. How does the API know *which service* is calling, and what it's allowed to do? Two common approaches, and production systems often use both: **mutual TLS**, where each service presents a certificate and the connection itself proves both ends; and **signed service tokens**, where each service signs a short-lived JWT with its own private key saying who it is and what it may do, and the receiver checks it with that service's public key. We do tokens — they need nothing new to run, and they carry *permissions*, not just identity — then turn on TLS for encryption.
 
 This is part 3 of 3.
 

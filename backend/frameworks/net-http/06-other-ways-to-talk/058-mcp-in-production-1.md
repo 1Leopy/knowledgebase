@@ -4,7 +4,7 @@ id: 38f7a476-c1f7-4006-a548-c5500249d1a5
 
 # MCP in Production 1: Logging In as the Person
 
-Bayo asks his assistant: "Order me two plates of jollof from Mama Put." For the assistant to do that, it must act *as Bayo* — his account, his orders, nothing else — and Bayo must actually want it, and nobody else gets to steer it. How does an AI assistant log in to our MCP server as a person, and what may it do once it has?
+**Running an MCP server in production means letting an AI assistant act for a real person: logged in as them with OAuth, held to exactly the permissions they have, and never able to spend their money or be steered by someone else's words without the person themselves saying yes.**
 
 ## Before you start
 <!-- bite: 47ee6a75-98dd-49c0-85a3-550e4205d1d4 -->
@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What an MCP login is
 <!-- bite: 1e7a01d5-c7ad-41a3-b029-cb4ad380169d -->
 
-**Running an MCP server in production means letting an AI assistant act for a real person: logged in as them with OAuth, held to exactly the permissions they have, and never able to spend their money or be steered by someone else's words without the person themselves saying yes.** [[backend/frameworks/net-http/06-other-ways-to-talk/056-mcp-server-1|Building an MCP Server 1]]'s server read a public menu, so nothing could go badly wrong. This lesson is about the moment the assistant can do things that matter: it logs in *as Bayo*, through an authorization server we don't run, and every call is checked against Bayo's token before any tool runs.
+Bayo asks his assistant: "Order me two plates of jollof from Mama Put." For the assistant to do that, it must act *as Bayo* — his account, his orders, nothing else — and Bayo must actually want it, and nobody else gets to steer it. How does an AI assistant log in to our MCP server as a person, and what may it do once it has? [[backend/frameworks/net-http/06-other-ways-to-talk/056-mcp-server-1|Building an MCP Server 1]]'s server read a public menu, so nothing could go badly wrong. This lesson is about the moment the assistant can do things that matter: it logs in *as Bayo*, through an authorization server we don't run, and every call is checked against Bayo's token before any tool runs.
 
 This is part 1 of 3. Here we build the login: the OAuth shape, token checking, the customer-only identity, scopes, and `/mcp`'s own chain. Part 2 stops the assistant spending money on a guess; Part 3 deals with strangers' text, limits and the audit trail.
 

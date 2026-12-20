@@ -4,7 +4,7 @@ id: c92959bc-988e-4e89-8135-b1679aca6de9
 
 # Idempotency 1: Keys and the Store
 
-Ada taps "Place order" in a tunnel, the answer is lost, and her phone retries — so how do you stop one tap becoming two orders and two payments?
+**An operation is idempotent when doing it twice has the same effect as doing it once, and idempotency, for an API, is making sure a request that arrives twice by accident only *happens* once.**
 
 ## Before you start
 <!-- bite: c8579fa2-2bd6-46ce-9bbe-578e09cb48b3 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What idempotency is
 <!-- bite: 4266bda1-918d-45bf-a85c-3b3a05f33f52 -->
 
-**An operation is idempotent when doing it twice has the same effect as doing it once, and idempotency, for an API, is making sure a request that arrives twice by accident only *happens* once.** Networks drop answers. Phones retry. People double-tap. Without it, "place order" sent twice is two orders and two payments; with it, the second copy just gets the first answer back.
+Ada taps "Place order" in a tunnel, the answer is lost, and her phone retries — so how do you stop one tap becoming two orders and two payments? Networks drop answers. Phones retry. People double-tap. Without it, "place order" sent twice is two orders and two payments; with it, the second copy just gets the first answer back.
 
 This is part 1 of 2. Here we build the key, the store and the buffering middleware that replays stored answers. Part 2 adds the database backstop — the same key inside the order's own transaction — and what the client must do with its retries.
 

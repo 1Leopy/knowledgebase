@@ -4,7 +4,7 @@ id: b88a78d9-3a27-403d-8bc1-011d65574cca
 
 # Splitting Out a Microservice 3: Consumers and the Notifications Service
 
-The relay is publishing `order.paid` into JetStream, where it sits in a stream. Now something has to read it — and survive being stopped, crashing mid-handler, and meeting a message that can never work. What does a reader owe the stream, and what does the stream owe the reader?
+**A durable consumer is a named reader of a stream that the server remembers: which messages it has finished, which are out with a reader, and which to give out next.**
 
 ## Before you start
 <!-- bite: 9e1a3376-9ae4-4926-bf45-35e32f18ac52 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a durable consumer is
 <!-- bite: c9a52552-855e-4d24-b9cc-52f5e9a898cb -->
 
-**A durable consumer is a named reader of a stream that the server remembers: which messages it has finished, which are out with a reader, and which to give out next. Several copies of a service can read through the one consumer and share the work; a different consumer keeps its own progress and gets every message too.** Unlike a queue you drain and forget, the stream is a log — a consumer that was broken for a day starts again where it stopped, and the messages are still there.
+The relay is publishing `order.paid` into JetStream, where it sits in a stream. Now something has to read it — and survive being stopped, crashing mid-handler, and meeting a message that can never work. What does a reader owe the stream, and what does the stream owe the reader? **Several copies of a service can read through the one consumer and share the work; a different consumer keeps its own progress and gets every message too.** Unlike a queue you drain and forget, the stream is a log — a consumer that was broken for a day starts again where it stopped, and the messages are still there.
 
 This is part 3 of 4. Part 2 wrote the events; this part reads them. [[backend/frameworks/net-http/07-more-than-one-service/064-splitting-out-a-microservice-4|Splitting Out a Microservice 4]] builds the handlers that do something with them.
 
