@@ -1099,3 +1099,9 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+# ---------------- SSG 431 past papers (2026-12-20) ----------------
+CMB = "continuum-mechanics/ssg-431-question-bank#"
+PAPERS.update({
+  "SSG 431": [("2025/26 exam", CMB + "2025/26 exam"), ("Class Assignment 2", CMB + "Class Assignment 2")],
+})
