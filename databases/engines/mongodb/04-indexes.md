@@ -4,7 +4,7 @@ id: 170de2b9-92bd-4122-a0b3-1836997ab945
 
 # Indexes
 
-A filter over 50,000 orders either examines every document or follows an index, so how do single-field, compound and multikey indexes change what `explain()` reports?
+**Indexes in MongoDB are sorted structures, kept beside a collection, that map field values to the documents holding them so a query can examine matching entries instead of every document.**
 
 ## Before you start
 <!-- bite: 45ec43dd-32f9-4402-93b0-d3667db9e52f -->
@@ -26,7 +26,7 @@ You need:
 ## What indexes in MongoDB are
 <!-- bite: 99e8982c-3a42-4ad2-b6db-030a0c8bffba -->
 
-**Indexes in MongoDB are sorted structures, kept beside a collection, that map field values to the documents holding them so a query can examine matching entries instead of every document.** An index on one field orders entries by that field. A compound index orders by several fields in the order you declare them, and that order decides which filters it can serve. An index on an array field is multikey: it holds one entry per array element. Every index also costs writes, because each insert must add its entries, and storage, because entries are kept on disk. The `_id` index exists on every collection from the first document.
+A filter over 50,000 orders either examines every document or follows an index, so how do single-field, compound and multikey indexes change what `explain()` reports? An index on one field orders entries by that field. A compound index orders by several fields in the order you declare them, and that order decides which filters it can serve. An index on an array field is multikey: it holds one entry per array element. Every index also costs writes, because each insert must add its entries, and storage, because entries are kept on disk. The `_id` index exists on every collection from the first document.
 
 ## Think of it like this
 <!-- bite: 6fc3b9aa-9517-4e99-b3da-64b2ff60dcfc -->

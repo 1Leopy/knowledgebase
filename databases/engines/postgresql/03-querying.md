@@ -4,7 +4,7 @@ id: 642e6f4d-1d61-4a63-a100-ddb6c25cae59
 
 # Querying
 
-PostgreSQL answers evening questions with CTEs and window functions, so how do you total a day, rank dishes, and keep a running takings line without a loop?
+**Querying in PostgreSQL is asking the server questions in SQL and getting tables back, with two workhorses beyond the basics: the common table expression, a named step you define and then query, and the window function, which computes across rows while keeping those rows.**
 
 ## Before you start
 <!-- bite: ba6877f0-82d8-4c83-80af-b9787bf716e3 -->
@@ -25,7 +25,7 @@ You need:
 ## What querying in PostgreSQL is
 <!-- bite: a85bdce7-82b6-44ff-a6fb-6d3a161b3a57 -->
 
-**Querying in PostgreSQL is asking the server questions in SQL and getting tables back, with two workhorses beyond the basics: the common table expression, a named step you define and then query, and the window function, which computes across rows while keeping those rows.** The databases subject teaches why you say what you want and let the engine choose how; this lesson is the PostgreSQL dialect for saying it: `WITH` blocks for steps, `OVER` clauses for windows, and `AT TIME ZONE` for honest local times.
+PostgreSQL answers evening questions with CTEs and window functions, so how do you total a day, rank dishes, and keep a running takings line without a loop? The databases subject teaches why you say what you want and let the engine choose how; this lesson is the PostgreSQL dialect for saying it: `WITH` blocks for steps, `OVER` clauses for windows, and `AT TIME ZONE` for honest local times.
 
 ## Think of it like this
 <!-- bite: 8ffc5e15-7fb6-4cee-a40e-87eb55071bfb -->

@@ -4,7 +4,7 @@ id: d242cce7-2733-41fe-8fd6-4b15f8240b73
 
 # Practice Exercises
 
-You have read how indexes, plans, transactions and recovery work — so how do you prove each claim on a real database, with your own measurements?
+**These practice exercises are experiments that test the course's claims about indexes, plans, transactions and recovery on a real database, with your own measurements.**
 
 ## Before you start
 <!-- bite: 0ec9776b-a169-4d93-93dc-c3edaa272c2c -->
@@ -21,6 +21,8 @@ After these exercises you will be able to:
 
 ## What these practice exercises are
 <!-- bite: 2fe69c3e-81f1-4d1a-ba70-7c7786ca1f31 -->
+
+You have read how indexes, plans, transactions and recovery work — so how do you prove each claim on a real database, with your own measurements?
 
 **Setup:** `sqlite3` (in Python's standard library — nothing to install) does most of this. A few exercises need **PostgreSQL**, and are marked; Docker is the fastest route:
 ```bash

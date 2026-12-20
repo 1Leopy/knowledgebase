@@ -4,7 +4,7 @@ id: 9b5b365c-df27-4f61-9461-f0c365448173
 
 # Backups and Recovery
 
-The search index is only a copy, so why snapshot it at all — and when the copy is gone or wrong, which road back is faster: restore a snapshot, or rebuild from PostgreSQL?
+**Recovery in Elasticsearch has two roads: restore a snapshot of the index from a repository, or rebuild the index from the source of truth — and for a search copy beside PostgreSQL, the second road is always open.**
 
 ## Before you start
 <!-- bite: 0d252701-1712-494e-9407-2b29fa5d3887 -->
@@ -25,7 +25,7 @@ You need:
 ## What backups and recovery in Elasticsearch is
 <!-- bite: ed03f2fb-8a37-428b-910f-382a60678de7 -->
 
-**Recovery in Elasticsearch has two roads: restore a snapshot of the index from a repository, or rebuild the index from the source of truth — and for a search copy beside PostgreSQL, the second road is always open.** A snapshot repository is external storage the cluster writes snapshot files to: a filesystem repository backed by a shared directory, or an S3-style object repository mounted through its repository plugin, both named here as written shapes. A snapshot captures shard copies at a point in time; restoring lays them back down as a (renamed) index whose document count you then verify. Rebuilding skips the repository entirely: delete the suspect index, read the canonical rows from PostgreSQL, bulk-index them fresh under the lesson 02 mapping, and count to agreement.
+The search index is only a copy, so why snapshot it at all — and when the copy is gone or wrong, which road back is faster: restore a snapshot, or rebuild from PostgreSQL? A snapshot repository is external storage the cluster writes snapshot files to: a filesystem repository backed by a shared directory, or an S3-style object repository mounted through its repository plugin, both named here as written shapes. A snapshot captures shard copies at a point in time; restoring lays them back down as a (renamed) index whose document count you then verify. Rebuilding skips the repository entirely: delete the suspect index, read the canonical rows from PostgreSQL, bulk-index them fresh under the lesson 02 mapping, and count to agreement.
 
 The centrepiece of this subject is the second road, because it is the one that can never be lost with the copy: PostgreSQL holds the record (lesson 02), so the worst search disaster is a scripted reindex and a verification count. Snapshots earn their place for speed and for indexes too large or too derived to rebuild cheaply — priced honestly in worked example 4, neither oversold nor dismissed.
 

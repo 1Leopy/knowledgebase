@@ -4,7 +4,7 @@ id: 6fb5cea7-5bbf-4b42-bd3f-446dd229b399
 
 # Installing SQLite and Connecting
 
-SQLite is a library inside your program rather than a server on a port, so how do you prove which version answered, and know whether your data went to a file or vanished with memory?
+**Installing SQLite is mostly noticing there is nothing to install: SQLite is a library linked into your program, not a server process, so your program or Python carries the whole database engine with it.**
 
 ## Before you start
 <!-- bite: 92675826-4fbb-451e-953a-f1af4554abf0 -->
@@ -28,7 +28,7 @@ You do not need a programming language beyond the small Python snippets shown he
 ## What installing SQLite is
 <!-- bite: 96c96cd6-9875-40b1-8d67-27c6ae598a58 -->
 
-**Installing SQLite is mostly noticing there is nothing to install: SQLite is a library linked into your program, not a server process, so your program or Python carries the whole database engine with it.** There is no container to start, no port to publish and no password to set. The database itself is one ordinary file on disk, or a memory-only database that exists only while a connection is open. SQL here is structured query language, the same language every engine subject in this vault uses; what differs is where the engine lives.
+SQLite is a library inside your program rather than a server on a port, so how do you prove which version answered, and know whether your data went to a file or vanished with memory? There is no container to start, no port to publish and no password to set. The database itself is one ordinary file on disk, or a memory-only database that exists only while a connection is open. SQL here is structured query language, the same language every engine subject in this vault uses; what differs is where the engine lives.
 
 This subject's scratch runs used Python's standard-library `sqlite3` module, present on every machine that has Python, linked against library version 3.51.2. The lessons pin the current 3.4x line honestly (say "the `sqlite3` in Python, current 3.4x line") rather than a marketing version nobody ran. The separate `sqlite3` command-line shell, the program a terminal user would normally chat with, was not installed on the machine where these lessons were checked. Shell-only commands below are labelled as such; their Python equivalents were run and their answers are what's quoted.
 

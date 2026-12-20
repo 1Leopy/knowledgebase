@@ -4,7 +4,7 @@ id: 16130f01-961a-4946-a113-f4fbf19eb5c1
 
 # Backups and Recovery
 
-A replica faithfully copies mistakes too, so how do a logical dump, a physical copy and a binary-log replay each get Mama Put back to the minute before the bad delete?
+**Backups and recovery in MySQL come in three shapes: a logical dump of statements that recreate the data, a physical copy of the data files taken hot, and a replay of the binary log chain from a base point to a chosen stop.**
 
 ## Before you start
 <!-- bite: ead60a7a-a112-4a35-8e26-98cea4a62775 -->
@@ -25,7 +25,7 @@ You need:
 ## What backups and recovery in MySQL are
 <!-- bite: 80663ed4-9489-40d9-8a41-9ad6e455dd73 -->
 
-**Backups and recovery in MySQL come in three shapes: a logical dump of statements that recreate the data, a physical copy of the data files taken hot, and a replay of the binary log chain from a base point to a chosen stop.** The dump is portable and readable at the price of a slower restore on large data. The physical copy restores by putting files back, at the price of tooling outside the server image. The replay is not a backup by itself: it extends any base backup forward through time until the stop point, which is what turns recovery from a day-granular hope into a minute-granular promise. A replica is none of the three, because it applies mistakes as faithfully as good writes.
+A replica faithfully copies mistakes too, so how do a logical dump, a physical copy and a binary-log replay each get Mama Put back to the minute before the bad delete? The dump is portable and readable at the price of a slower restore on large data. The physical copy restores by putting files back, at the price of tooling outside the server image. The replay is not a backup by itself: it extends any base backup forward through time until the stop point, which is what turns recovery from a day-granular hope into a minute-granular promise. A replica is none of the three, because it applies mistakes as faithfully as good writes.
 
 ## Think of it like this
 <!-- bite: f87167de-87ee-4e27-b44a-7a625cbce67e -->

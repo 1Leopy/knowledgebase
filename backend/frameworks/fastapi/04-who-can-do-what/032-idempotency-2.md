@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the middleware decides
 <!-- bite: 013a5ec9-484b-413d-8d85-a971dbf9a909 -->
 
-The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved? It sits above routing (Idempotency 1's stack order: request_id → auth peek → body-size limit → idempotency → … → dependencies).
+The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved? The middleware sits above routing (Idempotency 1's stack order: request_id → auth peek → body-size limit → idempotency → … → dependencies).
 
 This is part 2 of 2. We write the middleware, add the database backstop, try every case with `curl`, and finish with the client's half of the deal.
 

@@ -4,7 +4,7 @@ id: ffec2157-690b-471a-8aff-a62af0bf25ff
 
 # Indexes
 
-Walking from Ada is instant, but finding Jollof rice by name means checking every dish — what does Neo4j keep so property lookups start directly, and what rule does a composite index impose?
+**An index in Neo4j is a lookup structure, kept per label and property, that maps a property value straight to the nodes carrying it — so a lookup by value starts at the answer instead of scanning the label.**
 
 ## Before you start
 <!-- bite: b36793cf-49ba-484c-becb-31870835f455 -->
@@ -28,7 +28,7 @@ You need:
 ## What indexes in Neo4j are
 <!-- bite: 0782a6ba-71a4-41c3-bf95-0f262374fbe0 -->
 
-**An index in Neo4j is a lookup structure, kept per label and property, that maps a property value straight to the nodes carrying it — so a lookup by value starts at the answer instead of scanning the label.** Traversal (lesson 03) is already fast once you hold a node; indexes serve the other half of querying, arriving at the first node. `CREATE INDEX dish_name FOR (d:Dish) ON (d.name)` declares that every dish name is findable directly, and the server then maintains that map on every write to dishes, the same bargain every engine subject strikes: faster reads, paid for at write time and in storage.
+Walking from Ada is instant, but finding Jollof rice by name means checking every dish — what does Neo4j keep so property lookups start directly, and what rule does a composite index impose? Traversal (lesson 03) is already fast once you hold a node; indexes serve the other half of querying, arriving at the first node. `CREATE INDEX dish_name FOR (d:Dish) ON (d.name)` declares that every dish name is findable directly, and the server then maintains that map on every write to dishes, the same bargain every engine subject strikes: faster reads, paid for at write time and in storage.
 
 Three further shapes complete the lesson. A **composite index** orders several properties together — `(city, name)` on customers — and serves lookups on a *prefix* of that order, the host subject's rule in Neo4j dress. A **unique constraint** is an index with a refusal attached: no two customers may share a phone, which lesson 05 needs before `MERGE` can be trusted under concurrency. A **full-text index** tokenises text properties so name searches match by word and return scores, the `queryNodes` shape lesson 04's last section writes.
 

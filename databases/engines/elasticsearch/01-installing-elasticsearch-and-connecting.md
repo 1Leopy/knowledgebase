@@ -4,7 +4,7 @@ id: a7aeae40-90ee-423d-954a-a48a9f1e092b
 
 # Installing Elasticsearch and Connecting
 
-Elasticsearch answers text questions by relevance instead of scanning rows, so how do you start one node on your laptop, prove it is the version you asked for, and index a first dish without fooling yourself?
+**Elasticsearch is a distributed search and analytics engine built on Lucene that stores JSON documents in inverted indexes, so text questions are answered by relevance ranking instead of table scans.**
 
 ## Before you start
 <!-- bite: 9e2309b2-683a-4ea1-96da-3c3ce4df2c01 -->
@@ -28,7 +28,7 @@ You do not need a programming language for this lesson.
 ## What Elasticsearch is
 <!-- bite: 165e8bc4-d5c7-4430-ab14-2328a7c5452c -->
 
-**Elasticsearch is a distributed search and analytics engine built on Lucene that stores JSON documents in inverted indexes, so text questions are answered by relevance ranking instead of table scans.** A node is one running copy of the server; a cluster is the nodes working as one system; an index is a collection of JSON documents built for searching; a document is one JSON object, such as one dish. On a laptop it usually runs as one node inside a container, which is a sealed box with its own files and settings.
+Elasticsearch answers text questions by relevance instead of scanning rows, so how do you start one node on your laptop, prove it is the version you asked for, and index a first dish without fooling yourself? A node is one running copy of the server; a cluster is the nodes working as one system; an index is a collection of JSON documents built for searching; a document is one JSON object, such as one dish. On a laptop it usually runs as one node inside a container, which is a sealed box with its own files and settings.
 
 In this subject the search copy grows beside PostgreSQL, which stays the system of record: a searchable dish index first, then customer search, with every Elasticsearch document a rebuildable copy of a PostgreSQL row. Safely ignore any lesson phrasing that sounds like Elasticsearch owns Mama Put's orders, payments or money; it never does here.
 

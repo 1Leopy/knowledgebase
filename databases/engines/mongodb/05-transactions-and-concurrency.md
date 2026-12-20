@@ -4,7 +4,7 @@ id: 64977d42-d651-40a7-b26a-483e3c60e02f
 
 # Transactions and Concurrency
 
-One document changes atomically on its own, so how do several documents change together or not at all, and what still slips through a snapshot?
+**Transactions in MongoDB are groups of operations, across one or more documents, that commit together or abort together when run inside a session on a replica set, while a single document always changes atomically by itself.**
 
 ## Before you start
 <!-- bite: 8e3bf59d-5ddb-4b7f-ab5d-4f3940426e52 -->
@@ -26,7 +26,7 @@ You need:
 ## What transactions and concurrency in MongoDB are
 <!-- bite: 0019aa6d-852d-4378-9dab-5196e800a493 -->
 
-**Transactions in MongoDB are groups of operations, across one or more documents, that commit together or abort together when run inside a session on a replica set, while a single document always changes atomically by itself.** The guarantee worth naming first is the oldest one: one document is never seen half-updated, because the server applies its change as one unit. The transaction machinery extends that promise across documents, at a price: it needs a replica set even for a single-node development server, and it reads from a snapshot, which closes some races and, as the last worked example shows, leaves others open for your code to guard.
+One document changes atomically on its own, so how do several documents change together or not at all, and what still slips through a snapshot? The guarantee worth naming first is the oldest one: one document is never seen half-updated, because the server applies its change as one unit. The transaction machinery extends that promise across documents, at a price: it needs a replica set even for a single-node development server, and it reads from a snapshot, which closes some races and, as the last worked example shows, leaves others open for your code to guard.
 
 ## Think of it like this
 <!-- bite: b75c5937-5e46-4b18-ba87-4975fda24aea -->

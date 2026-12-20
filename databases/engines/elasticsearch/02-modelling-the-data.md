@@ -4,7 +4,7 @@ id: 8c9e3044-0211-4846-adab-8244e0f0db86
 
 # Modelling the Data
 
-A menu page asks for words inside dish names, exact tags for filtering, and prices that sort numerically, so which Elasticsearch fields answer each question and which one is a trap?
+**Modelling data in Elasticsearch is declaring, per index, which fields exist, what type each field is, and how text fields are analysed, before any document arrives.**
 
 ## Before you start
 <!-- bite: dfec552f-e262-47e2-813c-8b5bd061a8b5 -->
@@ -26,7 +26,7 @@ You need:
 ## What modelling data in Elasticsearch is
 <!-- bite: 9ca01bb5-43f1-48e1-afbc-9dbe8fe6d594 -->
 
-**Modelling data in Elasticsearch is declaring, per index, which fields exist, what type each field is, and how text fields are analysed, before any document arrives.** An index is the collection, a document is one JSON object in it, and the mapping is the declared field list with types: `text` for analysed word search, `keyword` for exact whole values, `integer` for whole numbers that sort and range correctly, `boolean` for true-or-false flags. Unlike a relational schema, the mapping declares search behaviour, not integrity rules: it does not promise that a price is positive, and PostgreSQL remains the record that does.
+A menu page asks for words inside dish names, exact tags for filtering, and prices that sort numerically, so which Elasticsearch fields answer each question and which one is a trap? An index is the collection, a document is one JSON object in it, and the mapping is the declared field list with types: `text` for analysed word search, `keyword` for exact whole values, `integer` for whole numbers that sort and range correctly, `boolean` for true-or-false flags. Unlike a relational schema, the mapping declares search behaviour, not integrity rules: it does not promise that a price is positive, and PostgreSQL remains the record that does.
 
 This is the Mama Put data layer taking its search shape: one `dishes` index holding the six canonical dishes as documents, and a `customers` index used in this lesson only to show the second document shape. The short dish descriptions and one-word categories in the documents below are search-document content, flagged as such where they appear; names, prices, tags and counts are canonical.
 

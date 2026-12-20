@@ -4,7 +4,7 @@ id: 5d839733-f0b8-4b33-b2c0-ceff73781544
 
 # Installing PostgreSQL and Connecting
 
-PostgreSQL is a separate program running on your machine, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything?
+**PostgreSQL is a free relational database that runs as a server program: your terminal, and later your backend app, connect to it over a network connection and send it SQL.**
 
 ## Before you start
 <!-- bite: 0c90cf06-778b-46d1-9612-b9b8e77b0be3 -->
@@ -28,7 +28,7 @@ You do not need a programming language for this lesson.
 ## What PostgreSQL is
 <!-- bite: 5ce4a424-d83e-4167-8b5b-499088e7334a -->
 
-**PostgreSQL is a free relational database that runs as a server program: your terminal, and later your backend app, connect to it over a network connection and send it SQL.** On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The database it keeps is called `mama_put` in this subject, and the project it will hold is the Mama Put data layer: menu, customers, orders, payments and evening reports.
+PostgreSQL is a separate program running on your machine, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything? On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The database it keeps is called `mama_put` in this subject, and the project it will hold is the Mama Put data layer: menu, customers, orders, payments and evening reports.
 
 This subject teaches the ideas of the [[databases/index|databases subject]] from PostgreSQL's side. The theory stays there; here you learn the commands, the type names, the traps and the exact words PostgreSQL uses back at you.
 

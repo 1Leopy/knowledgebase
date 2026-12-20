@@ -4,7 +4,7 @@ id: f4d11ef2-57ec-4658-a4e2-8d183f1b9dd0
 
 # Replication and Scaling
 
-PostgreSQL ships its WAL to other machines in two different ways, so when do you stream bytes to a standby, and when do you publish rows to a subscriber?
+**Replication in PostgreSQL is keeping other servers' copies current by shipping change records from a primary: streaming replication ships WAL bytes to a standby that replays them into an identical, read-only copy, while logical replication ships parsed row changes for chosen tables to a subscriber that applies them to its own schema.**
 
 ## Before you start
 <!-- bite: 21c061c3-aacc-4bc6-a1ed-470bd38cfc3b -->
@@ -23,7 +23,7 @@ You need:
 ## What replication in PostgreSQL is
 <!-- bite: 01e28f97-25d4-4aef-a8df-e33ffb0c0273 -->
 
-**Replication in PostgreSQL is keeping other servers' copies current by shipping change records from a primary: streaming replication ships WAL bytes to a standby that replays them into an identical, read-only copy, while logical replication ships parsed row changes for chosen tables to a subscriber that applies them to its own schema.** Streaming needs `wal_level` at `replica` or higher; logical needs `wal_level` at `logical`, which costs more WAL bookkeeping. On scratch, `SHOW synchronous_standby_names` answered empty (asynchronous) and `SHOW synchronous_commit` answered `on`; those two settings decide whether a commit waits for a standby's acknowledgement.
+PostgreSQL ships its WAL to other machines in two different ways, so when do you stream bytes to a standby, and when do you publish rows to a subscriber? Streaming needs `wal_level` at `replica` or higher; logical needs `wal_level` at `logical`, which costs more WAL bookkeeping. On scratch, `SHOW synchronous_standby_names` answered empty (asynchronous) and `SHOW synchronous_commit` answered `on`; those two settings decide whether a commit waits for a standby's acknowledgement.
 
 ## Think of it like this
 <!-- bite: e2f4cf1f-b54a-4f00-af52-9ab5760038a6 -->

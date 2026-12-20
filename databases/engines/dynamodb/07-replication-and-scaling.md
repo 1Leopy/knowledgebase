@@ -4,7 +4,7 @@ id: e0b5fe12-e143-4119-9de1-5abaf0d71106
 
 # Replication and Scaling
 
-One table on one laptop taught the shapes, so how does the service spread Mama Put across partitions and regions, publish every change, and where does Local simply stop?
+**Scaling in DynamoDB is the service spreading hashed partitions across its fleet, smoothing hot partitions adaptively, publishing item changes to streams, and, as a separate service feature, replicating whole tables across regions as Global Tables.**
 
 ## Before you start
 <!-- bite: 1b3f1683-7792-4b87-b821-4e929f009c23 -->
@@ -26,7 +26,7 @@ You need:
 ## What replication and scaling in DynamoDB are
 <!-- bite: e8e9ed47-6b26-4542-8d1b-6306dde21cd1 -->
 
-**Scaling in DynamoDB is the service spreading hashed partitions across its fleet, smoothing hot partitions adaptively, publishing item changes to streams, and, as a separate service feature, replicating whole tables across regions as Global Tables.** There is no replica you promote, no shard map you administer and no cluster membership to re-form: partition placement is the service's, streams are an ordered change feed per shard with iterator-based consumption, and Global Tables maintain multi-region copies whose reads trail writes inside a lag window. Each behaviour has a Local boundary stated in this lesson: streams in Local behave differently or are absent depending on version and configuration, and Global Tables are absent from Local altogether. The production target is the service shape; the modelling here is Python over the canonical seed, asserted in `scripts/diagrams/db_engines_dynamodb.py`.
+One table on one laptop taught the shapes, so how does the service spread Mama Put across partitions and regions, publish every change, and where does Local simply stop? There is no replica you promote, no shard map you administer and no cluster membership to re-form: partition placement is the service's, streams are an ordered change feed per shard with iterator-based consumption, and Global Tables maintain multi-region copies whose reads trail writes inside a lag window. Each behaviour has a Local boundary stated in this lesson: streams in Local behave differently or are absent depending on version and configuration, and Global Tables are absent from Local altogether. The production target is the service shape; the modelling here is Python over the canonical seed, asserted in `scripts/diagrams/db_engines_dynamodb.py`.
 
 ## Think of it like this
 <!-- bite: b81b5bdd-dd2b-47aa-a2d8-3904ceabc494 -->

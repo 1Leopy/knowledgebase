@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What a read replica is
 <!-- bite: 9ed74d85-3e5f-4789-8700-d52118383234 -->
 
-The three-copy breakpoint test came back: Postgres broke first. Most of what it was doing was reading: the menu, "My orders", the kitchen summary, staff reports. Writes were a small share. If a second Postgres could answer the reads, the first would only have to write. But the second one is always a moment behind. Which reads can live with that, and which customer must never notice? **It can answer reads but never accepts writes, which takes read work off the primary.**
+The three-copy breakpoint test came back: Postgres broke first. Most of what it was doing was reading: the menu, "My orders", the kitchen summary, staff reports. Writes were a small share. If a second Postgres could answer the reads, the first would only have to write. But the second one is always a moment behind. Which reads can live with that, and which customer must never notice? **A read replica can answer reads but never accepts writes, which takes read work off the primary.**
 
 "A moment later" is the catch. Postgres's streaming replication is **asynchronous** by default: the primary says "committed" without waiting for the replica. Usually the replica is milliseconds behind; under a big batch, or a long query on the replica, it can be seconds. Every read sent there must be one that's fine being that old.
 

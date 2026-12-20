@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What scaling out means
 <!-- bite: 9ec00766-03cb-461b-9905-2769552b35d9 -->
 
-Load Testing 2 found where one copy saturates, with the server's cores shared by Postgres and the rest. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one? **It only works if any copy can answer any request, so each copy must keep nothing that the others need.**
+Load Testing 2 found where one copy saturates, with the server's cores shared by Postgres and the rest. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one? **Scaling out only works if any copy can answer any request, so each copy must keep nothing that the others need.**
 
 A Go copy's goroutines share every core, so three copies do not triple the CPU work the way three single-threaded processes would. What they buy is different: one copy can crash, hang on a slow dependency, or be replaced in a deploy while two keep serving, and slow requests pile up in one copy without blocking the others' answers.
 

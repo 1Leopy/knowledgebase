@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What a transaction is, here
 <!-- bite: e8d6c9a6-084d-4855-ab86-8fe13e3cfd60 -->
 
-Part 2 gave the menu a real Postgres store. Now the hard question: Mama has 1 plate left, Ada and Bayo order at the same moment — possibly on two copies of this app — and only one of them can have it. So how does Postgres decide, so that neither a stale look nor a failed insert ever sells the same plate twice? **It starts with `BEGIN` and ends with `COMMIT` (keep everything) or `ROLLBACK` (undo everything).**
+Part 2 gave the menu a real Postgres store. Now the hard question: Mama has 1 plate left, Ada and Bayo order at the same moment — possibly on two copies of this app — and only one of them can have it. So how does Postgres decide, so that neither a stale look nor a failed insert ever sells the same plate twice? **A transaction starts with `BEGIN` and ends with `COMMIT` (keep everything) or `ROLLBACK` (undo everything).**
 
 This is part 3 of 3 on data. The services learn to await and to speak `StoreError`, the orders store takes the last plate safely, status changes move into the `WHERE`, `main` swaps two lines for the Postgres stores, and the tests move onto databases of their own.
 

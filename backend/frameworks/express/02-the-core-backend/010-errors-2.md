@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 0e20bf72-a8cc-4a3a-a0d0-b94e69170a34 -->
 
-In part 1 the services learnt to throw errors in business words. So who turns a thrown `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected? It decides the status and shape of every failure, so no route has to.
+In part 1 the services learnt to throw errors in business words. So who turns a thrown `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected? An error handler decides the status and shape of every failure, so no route has to.
 
 This is part 2 of 2 on errors. We add a request ID, write the handler as three doors, put every success in its envelope, and then try every door with `curl`.
 

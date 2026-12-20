@@ -4,7 +4,7 @@ id: da60f13d-ce07-475d-8abe-a2dc1b35e40e
 
 # Querying
 
-Ada ordered Jollof, Suya and Moi moi — who else ordered a dish she ordered, and how far is Chioma from Ada along the graph? What does Cypher make of that walk?
+**Querying in Neo4j is drawing the shape you want in brackets and letting `MATCH` find every place that shape occurs in the graph.**
 
 ## Before you start
 <!-- bite: aab10f0c-0227-427c-bf91-07ef9e3930b1 -->
@@ -28,7 +28,7 @@ You need:
 ## What querying in Neo4j is
 <!-- bite: 4d7f1c33-1fcc-469d-a3fe-06b1af468f5e -->
 
-**Querying in Neo4j is drawing the shape you want in brackets and letting `MATCH` find every place that shape occurs in the graph.** A round-bracket node pattern names a label and property values, a square-bracket relationship pattern names a type, direction and its own property filters, and the connected drawing is one pattern: `(ada:Customer)-[:PLACED]->(o:Order)-[:CONTAINS]->(d:Dish)`. Each occurrence becomes a row of bound variables, which `WHERE` trims, `RETURN` projects, and aggregations such as `count` reduce. This is the graph's answer to the relational join: the connection is walked, not reassembled from foreign keys.
+Ada ordered Jollof, Suya and Moi moi — who else ordered a dish she ordered, and how far is Chioma from Ada along the graph? What does Cypher make of that walk? A round-bracket node pattern names a label and property values, a square-bracket relationship pattern names a type, direction and its own property filters, and the connected drawing is one pattern: `(ada:Customer)-[:PLACED]->(o:Order)-[:CONTAINS]->(d:Dish)`. Each occurrence becomes a row of bound variables, which `WHERE` trims, `RETURN` projects, and aggregations such as `count` reduce. This is the graph's answer to the relational join: the connection is walked, not reassembled from foreign keys.
 
 The home question of this lesson is the reference material's friends-of-friends, adapted to Mama Put: from Ada, through the dishes she ordered, to the other customers who ordered any of them. In SQL that walk is a chain of joins (customer to order to dish-link back to order to customer); in Cypher it is one pattern read left to right, with the walk itself — its length, its shortest route — available as a first-class result.
 

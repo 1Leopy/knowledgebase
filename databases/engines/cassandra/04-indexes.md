@@ -4,7 +4,7 @@ id: f4f50356-10bb-4e30-87d6-04b9bec9ddbb
 
 # Indexes
 
-Cassandra already indexes by its primary key, so what does a secondary index add, and when does it build a partition too big to read?
+**An index in Cassandra is first of all the primary key: the partition key hashes rows to nodes and the clustering columns sort each partition, so equality on the partition key and ranges on the clustering prefix are index reads by construction, with no separate structure to maintain.**
 
 ## Before you start
 <!-- bite: 9c65a978-7816-43a2-b7bc-0c44d78a7973 -->
@@ -25,7 +25,7 @@ You need:
 ## What indexes in Cassandra are
 <!-- bite: 1b624901-1a88-4fcf-ac62-1c7c5cde2f61 -->
 
-**An index in Cassandra is first of all the primary key: the partition key hashes rows to nodes and the clustering columns sort each partition, so equality on the partition key and ranges on the clustering prefix are index reads by construction, with no separate structure to maintain.** A secondary index, created with `CREATE INDEX`, is a hidden table keyed by the indexed column's value: each distinct value becomes a partition holding the primary keys of matching rows. It serves equality questions on that column, it is maintained on every write like every other copy this subject writes, and it inherits all the partition-size discipline of lesson 02, pointed at values instead of entities.
+Cassandra already indexes by its primary key, so what does a secondary index add, and when does it build a partition too big to read? A secondary index, created with `CREATE INDEX`, is a hidden table keyed by the indexed column's value: each distinct value becomes a partition holding the primary keys of matching rows. It serves equality questions on that column, it is maintained on every write like every other copy this subject writes, and it inherits all the partition-size discipline of lesson 02, pointed at values instead of entities.
 
 ## Think of it like this
 <!-- bite: 27926be8-3ae8-4eaa-adf3-cf22234d550f -->

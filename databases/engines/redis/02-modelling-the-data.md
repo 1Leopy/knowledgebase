@@ -4,7 +4,7 @@ id: ff4c7c24-8fff-49c4-95e7-3ffdbc5b00a2
 
 # Modelling the Data
 
-A menu page, a login session, a rate limiter and a leaderboard all ask Redis for data, so which structure answers each question in one command?
+**Modelling data in Redis is naming keys after the lookup path and choosing, for each key, the structure whose commands answer that path directly.**
 
 ## Before you start
 <!-- bite: 23d52f5e-9730-4fc6-9fbd-de56513c903c -->
@@ -26,7 +26,7 @@ You need:
 ## What modelling data in Redis is
 <!-- bite: 8eafa753-edf5-4f86-be2e-fe1942fbf5fc -->
 
-**Modelling data in Redis is naming keys after the lookup path and choosing, for each key, the structure whose commands answer that path directly.** There is no table, no row and no column type to declare: a key holds a string, a hash, a list, a set, a sorted set or a stream, and the first write fixes which one until the key is deleted. The home lesson's coat-check ticket survives — exact key in, value out — but Redis extends the ticket stub into a small workshop: the value itself can be counted, incremented, ranked and streamed. Mama Put uses Redis beside PostgreSQL for the fast lane (menu cache, sessions, counters, leaderboard, order events); PostgreSQL remains the system of record for orders, payments and money, and nothing in this lesson moves those facts here.
+A menu page, a login session, a rate limiter and a leaderboard all ask Redis for data, so which structure answers each question in one command? There is no table, no row and no column type to declare: a key holds a string, a hash, a list, a set, a sorted set or a stream, and the first write fixes which one until the key is deleted. The home lesson's coat-check ticket survives — exact key in, value out — but Redis extends the ticket stub into a small workshop: the value itself can be counted, incremented, ranked and streamed. Mama Put uses Redis beside PostgreSQL for the fast lane (menu cache, sessions, counters, leaderboard, order events); PostgreSQL remains the system of record for orders, payments and money, and nothing in this lesson moves those facts here.
 
 This is the Mama Put data layer taking its Redis shape: the same six dishes and prices as the other engine subjects, cached as hashes; sessions and rate counters as expiring strings; takings as sorted-set scores; order events as a stream.
 

@@ -4,7 +4,7 @@ id: 86357c48-9350-416c-b546-8f1d4bed289b
 
 # Operating It
 
-Operating SQLite is reading pragmas honestly, because some live in the file and some die with the connection, so which is which, and who owns a function your SQL calls?
+**Operating SQLite is tending one file and the connections that open it: reading pragmas in honest units, watching page and freelist counts, refreshing planner statistics after bulk changes, proving integrity, and remembering that connections carry their own switches and functions.**
 
 ## Before you start
 <!-- bite: b0429eb2-7fb1-4170-b7ca-653235fd7e3c -->
@@ -25,7 +25,7 @@ You need:
 ## What operating SQLite is
 <!-- bite: 95cb3032-b149-4bb7-b3e3-407002e98801 -->
 
-**Operating SQLite is tending one file and the connections that open it: reading pragmas in honest units, watching page and freelist counts, refreshing planner statistics after bulk changes, proving integrity, and remembering that connections carry their own switches and functions.** There is no server process to watch memory graphs for, no session list from a daemon, and no settings file the engine consults at boot beyond what is stored in the database file and header. The operating system's file permissions and the host program's connection code are part of the system being operated, which is why this lesson reads Python connection defaults alongside SQL pragmas and labels each reading with where it came from.
+Operating SQLite is reading pragmas honestly, because some live in the file and some die with the connection, so which is which, and who owns a function your SQL calls? There is no server process to watch memory graphs for, no session list from a daemon, and no settings file the engine consults at boot beyond what is stored in the database file and header. The operating system's file permissions and the host program's connection code are part of the system being operated, which is why this lesson reads Python connection defaults alongside SQL pragmas and labels each reading with where it came from.
 
 ## Think of it like this
 <!-- bite: 49411e1c-546c-4bd9-a0d6-a66ff24d5030 -->

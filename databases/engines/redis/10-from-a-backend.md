@@ -4,7 +4,7 @@ id: 941ecfb6-218e-486b-97a8-848d9263cba8
 
 # From a Backend
 
-The commands were easy in a terminal, so what changes when three app copies, a worker and a subscriber all share one Redis?
+**Using Redis from a backend is sending the same commands through a client library that pools connections, batches trips, and dedicates one connection to subscribing — while every correctness property stays exactly where the server put it.**
 
 ## Before you start
 <!-- bite: 60ddc629-973e-468a-87cf-8cc5b2b40f1c -->
@@ -26,7 +26,7 @@ You need:
 ## What using Redis from a backend is
 <!-- bite: 7f7432d6-1c54-4cd3-8a7f-1832366152bb -->
 
-**Using Redis from a backend is sending the same commands through a client library that pools connections, batches trips, and dedicates one connection to subscribing — while every correctness property stays exactly where the server put it.** A library cannot make a read fresh (replicas trail, lesson 07), cannot make `MULTI` roll back (lesson 05), and cannot invent a secondary index (lesson 04); it can only stop wasting round trips and connections. The vault's backend work uses the `redis` npm package (pinned at 6.3.1 in its labs) with `createClient` — the connection shapes below follow that stack and correct the older ioredis examples in the folded reference, which are named as superseded where they appear. Pools are per process: three app copies are three pools against one server ceiling, the multiplication lesson 09 budgets.
+The commands were easy in a terminal, so what changes when three app copies, a worker and a subscriber all share one Redis? A library cannot make a read fresh (replicas trail, lesson 07), cannot make `MULTI` roll back (lesson 05), and cannot invent a secondary index (lesson 04); it can only stop wasting round trips and connections. The vault's backend work uses the `redis` npm package (pinned at 6.3.1 in its labs) with `createClient` — the connection shapes below follow that stack and correct the older ioredis examples in the folded reference, which are named as superseded where they appear. Pools are per process: three app copies are three pools against one server ceiling, the multiplication lesson 09 budgets.
 
 The pattern this lesson exists for is the one the backend section opens with: the menu cache. A menu read checks Redis, loads from PostgreSQL on a miss, and fills the cache with an expiry; 200 reads with one cold load is the modelled shape worked example 3 prices, and [[backend/09-caching/01-redis-1/index|Redis 1]] and its sequels measure the stampedes, races and invalidations around it on the same server commands taught here.
 

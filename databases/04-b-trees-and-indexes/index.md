@@ -4,7 +4,7 @@ id: dd5166cd-e07b-4a35-84f2-3495069f2e00
 
 # B-Trees and Indexes
 
-You have a million orders and need order 424242 — how does a database find it without reading all of them?
+**An index is an extra structure a database keeps so it can find rows quickly without reading the whole table, and a B-tree is the shape most indexes use.**
 
 ## Before you start
 <!-- bite: d1ca5dc4-a5a3-429e-95f8-86a1de0c6091 -->
@@ -28,7 +28,7 @@ After this lesson you will be able to:
 ## What a B-tree index is
 <!-- bite: 328e6674-275d-499f-92bf-bf1e2fcb7e7c -->
 
-An index is an extra structure a database keeps so it can find rows quickly without reading the whole table, and a B-tree is the shape most indexes use. It works like the index at the back of a textbook, which tells you the page number so you do not read every page. Every time an app finds your account from your email in a split second, an index is doing the work.
+You have a million orders and need order 424242 — how does a database find it without reading all of them? An index works like the index at the back of a textbook, which tells you the page number so you do not read every page. Every time an app finds your account from your email in a split second, an index is doing the work.
 
 ## Think of it like this
 <!-- bite: cf3263c7-e5fd-4a5f-a7ec-0d71bfbb3612 -->

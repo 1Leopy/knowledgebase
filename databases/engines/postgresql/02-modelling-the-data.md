@@ -4,7 +4,7 @@ id: ba89d8a1-4393-4417-8167-bce9ae3557ea
 
 # Modelling the Data
 
-PostgreSQL lets you type a column as an array or as structured JSON, so which parts of Mama Put's menu belong in ordinary columns, which in an array, and which in `jsonb`?
+**Modelling data in PostgreSQL is declaring, for each table, which columns exist, what type each one holds, and which rules the server itself will refuse to break.**
 
 ## Before you start
 <!-- bite: 253e9cc3-f1c5-4aaf-ae79-6e6d963a304e -->
@@ -25,7 +25,7 @@ You need:
 ## What modelling data in PostgreSQL is
 <!-- bite: 8d7dc971-233d-4cde-91c8-27202831cd64 -->
 
-**Modelling data in PostgreSQL is declaring, for each table, which columns exist, what type each one holds, and which rules the server itself will refuse to break.** The declaration is the schema, and PostgreSQL enforces much of it on every write: a `CHECK` refuses a negative price, a foreign key refuses an order for a missing dish, and a `NOT NULL` refuses a nameless customer. Your application code still validates for friendly messages; the schema is the guard that holds when a bug, a script or a tired human bypasses the app.
+PostgreSQL lets you type a column as an array or as structured JSON, so which parts of Mama Put's menu belong in ordinary columns, which in an array, and which in `jsonb`? The declaration is the schema, and PostgreSQL enforces much of it on every write: a `CHECK` refuses a negative price, a foreign key refuses an order for a missing dish, and a `NOT NULL` refuses a nameless customer. Your application code still validates for friendly messages; the schema is the guard that holds when a bug, a script or a tired human bypasses the app.
 
 This is the Mama Put data layer taking its first real shape: `customers`, `dishes`, `orders` and `payments`, the same four tables every engine subject in this vault builds.
 

@@ -4,7 +4,7 @@ id: e038d50b-bd0d-4487-a682-fe09cc480976
 
 # Transactions and Concurrency
 
-Two tills place the same order at once, or one transaction creates an order and then thinks better of it — what does Neo4j undo, what does it refuse, and where does MERGE quietly duplicate?
+**A Neo4j transaction is a unit of Cypher statements that commits together or not at all: implicitly one statement at a time by default, or explicitly from `BEGIN` to `COMMIT` when the caller gathers several statements into one promise.**
 
 ## Before you start
 <!-- bite: a675f4cc-444b-49cd-a6fc-b1d96870dc5c -->
@@ -28,7 +28,7 @@ You need:
 ## What transactions in Neo4j are
 <!-- bite: a0aec44d-6ec6-4941-934f-253a94cedff5 -->
 
-**A Neo4j transaction is a unit of Cypher statements that commits together or not at all: implicitly one statement at a time by default, or explicitly from `BEGIN` to `COMMIT` when the caller gathers several statements into one promise.** A rollback discards everything the transaction wrote, uncommitted work is invisible to other transactions, and conflicting concurrent writes to the same node surface as a locking refusal the caller retries — the optimistic shape: proceed assuming no rival, be refused honestly if one interfered. This is the ACID promise the host subject defines, kept by a graph engine whose conflicts are per-node rather than per-version-chain.
+Two tills place the same order at once, or one transaction creates an order and then thinks better of it — what does Neo4j undo, what does it refuse, and where does MERGE quietly duplicate? A rollback discards everything the transaction wrote, uncommitted work is invisible to other transactions, and conflicting concurrent writes to the same node surface as a locking refusal the caller retries — the optimistic shape: proceed assuming no rival, be refused honestly if one interfered. This is the ACID promise the host subject defines, kept by a graph engine whose conflicts are per-node rather than per-version-chain.
 
 Two graph-native tools carry the lesson. **`MERGE`** is find-then-create fused into one clause: match the pattern if it exists, create it if not, with `ON CREATE` and `ON MATCH` hooks — an upsert whose race window (two transactions both finding nothing) lessons 04's unique constraint exists to close. And the **guarded write**: one statement whose `MATCH` and `WHERE` require the world to be a certain way (the dish still holds enough portions) before any `SET` or `CREATE` fires, making check-and-act a single pattern rather than a hopeful sequence.
 

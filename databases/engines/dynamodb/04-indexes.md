@@ -4,7 +4,7 @@ id: 72ed6992-06eb-4c2f-9138-467e2c81ce0b
 
 # Indexes
 
-Pending orders and Jollof's orders have no neighbourhood in the base table, so which index shape gives each question a designed path, and what does it charge per write?
+**An index in DynamoDB is a second keyed place where a projected copy of an item can be found by a different key.**
 
 ## Before you start
 <!-- bite: cd437c3d-c684-4ec6-aa31-15a8461750cb -->
@@ -26,7 +26,7 @@ You need:
 ## What indexes in DynamoDB are
 <!-- bite: 7de0dcee-dfbf-401e-b0bb-d4144a493227 -->
 
-**An index in DynamoDB is a second keyed place where a projected copy of an item can be found by a different key.** A global secondary index, GSI, is a separate table with its own partition key and sort key: every base item carrying the index key attributes gets an entry there, and the index answers queries the base table cannot, at eventually consistent reads only. A local secondary index, LSI, stays inside the base table sharing its partition key, offering an alternate sort-key ordering of the same partition, readable strongly. Both are maintained by the service on every write to a covered item, so both charge writes, lesson 06 prices the units, and neither is a free B-tree the engine improvises at query time.
+Pending orders and Jollof's orders have no neighbourhood in the base table, so which index shape gives each question a designed path, and what does it charge per write? A global secondary index, GSI, is a separate table with its own partition key and sort key: every base item carrying the index key attributes gets an entry there, and the index answers queries the base table cannot, at eventually consistent reads only. A local secondary index, LSI, stays inside the base table sharing its partition key, offering an alternate sort-key ordering of the same partition, readable strongly. Both are maintained by the service on every write to a covered item, so both charge writes, lesson 06 prices the units, and neither is a free B-tree the engine improvises at query time.
 
 That maintenance contract is the design. An index is a promise that a named question will be answered by a neighbourhood read, paid for on every relevant write whether or not the question is asked today.
 

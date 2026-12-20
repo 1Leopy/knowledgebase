@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an API gateway is
 <!-- bite: 05dbbe11-48d6-433c-aa6c-50148e5a404a -->
 
-Ada's phone talks to the API. But her notification settings now live in the notifications service, Funke's template page is there too, and the SMS provider has to reach it with delivery receipts. Should the phone know about two servers, each with its own CORS, rate limits and login checks? Or should there be one front door? **It sends each request to the right service, and does the jobs every request needs (ids, headers, CORS, limits, a first login check) in one place, so no service can forget them.** It's a reverse proxy with opinions. It doesn't decide anything about orders or messages; the services behind it still do all of that.
+Ada's phone talks to the API. But her notification settings now live in the notifications service, Funke's template page is there too, and the SMS provider has to reach it with delivery receipts. Should the phone know about two servers, each with its own CORS, rate limits and login checks? Or should there be one front door? **An API gateway sends each request to the right service, and does the jobs every request needs (ids, headers, CORS, limits, a first login check) in one place, so no service can forget them.** It's a reverse proxy with opinions. It doesn't decide anything about orders or messages; the services behind it still do all of that.
 
 ## Where we stopped
 <!-- bite: 4e8fd359-11f7-4e51-af15-856f3480df0b -->

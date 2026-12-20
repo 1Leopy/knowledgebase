@@ -4,7 +4,7 @@ id: dc370cbd-e8e3-4b5d-8f4a-e7348e13b333
 
 # From a Backend
 
-An app pools, prepares and migrates against Cassandra, so how do driver connections, bound statements and awkward schema changes keep the database yours?
+**Using Cassandra from a backend is an application process holding a driver pool of connections to every host it knows, sending prepared CQL statements whose values travel bound rather than interpolated, choosing a consistency level per statement, and evolving the schema through numbered, recorded, one-at-a-time migrations the application must choreograph itself.**
 
 ## Before you start
 <!-- bite: 6d67f592-3072-4da4-bbad-434a002bddcd -->
@@ -25,7 +25,7 @@ You need:
 ## What using Cassandra from a backend is
 <!-- bite: 84d380f8-f508-4f8f-a7c2-c4c248945b6d -->
 
-**Using Cassandra from a backend is an application process holding a driver pool of connections to every host it knows, sending prepared CQL statements whose values travel bound rather than interpolated, choosing a consistency level per statement, and evolving the schema through numbered, recorded, one-at-a-time migrations the application must choreograph itself.** There is no pooler in front to multiplex you out of arithmetic, as there was a relational option in the PostgreSQL subject; each process × each host × pool size is connections the cluster must hold. And there is no migration framework contract this subject can promise you from the reference material alone: schema change in CQL is a set of statements, mostly non-transactional across tables, so the expand-contract discipline and a version record are yours to build honestly.
+An app pools, prepares and migrates against Cassandra, so how do driver connections, bound statements and awkward schema changes keep the database yours? There is no pooler in front to multiplex you out of arithmetic, as there was a relational option in the PostgreSQL subject; each process × each host × pool size is connections the cluster must hold. And there is no migration framework contract this subject can promise you from the reference material alone: schema change in CQL is a set of statements, mostly non-transactional across tables, so the expand-contract discipline and a version record are yours to build honestly.
 
 ## Think of it like this
 <!-- bite: 8c4b3ad9-5b3f-4379-8f04-1381274bfbbd -->

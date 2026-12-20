@@ -4,7 +4,7 @@ id: c4163fba-3e65-4b32-9c7f-54677d930974
 
 # Replication and Scaling
 
-One server is one kitchen, so how do copies elect a leader when it falls, and how does sharding spread the notebook across many kitchens?
+**Replication in MongoDB is a replica set: one primary accepting writes and streaming its operation log to secondaries that can take over, electing a new primary by majority vote when the old one goes silent.**
 
 ## Before you start
 <!-- bite: 9166e9eb-95bb-4fe2-b5d2-795788c1118c -->
@@ -26,7 +26,7 @@ You need:
 ## What replication and scaling in MongoDB are
 <!-- bite: 9fa6fa2d-eb40-4eab-9730-ee9b73c544c7 -->
 
-**Replication in MongoDB is a replica set: one primary accepting writes and streaming its operation log to secondaries that can take over, electing a new primary by majority vote when the old one goes silent.** Scaling beyond one set is sharding: data split by a shard key across several replica sets called shards, with routers directing each query to the shards it needs and config servers recording where chunks live. Replication answers "survive a loss and read from copies"; sharding answers "one set is no longer enough room or write capacity". They compose, and confusing them is the beginner's expensive mistake.
+One server is one kitchen, so how do copies elect a leader when it falls, and how does sharding spread the notebook across many kitchens? Scaling beyond one set is sharding: data split by a shard key across several replica sets called shards, with routers directing each query to the shards it needs and config servers recording where chunks live. Replication answers "survive a loss and read from copies"; sharding answers "one set is no longer enough room or write capacity". They compose, and confusing them is the beginner's expensive mistake.
 
 ## Think of it like this
 <!-- bite: 944000c5-f442-4e13-9551-a36b5729300d -->

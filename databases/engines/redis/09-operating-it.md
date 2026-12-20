@@ -4,7 +4,7 @@ id: c83e2170-9623-40e5-9eb1-82eeeaf27d3c
 
 # Operating It
 
-The server answers in microseconds until it does not, so which readings tell you it is filling, slowing or about to fall over?
+**Operating Redis is watching four dials — memory against its cap, connections against `maxclients`, commands against the slow threshold, and counters against their own start times — and acting before the single thread becomes the queue.**
 
 ## Before you start
 <!-- bite: df923c64-94e2-4217-b27d-d48979a14fa6 -->
@@ -26,7 +26,7 @@ You need:
 ## What operating Redis is
 <!-- bite: 16a6fa5c-aa5c-4375-ab4b-d19c3476a39c -->
 
-**Operating Redis is watching four dials — memory against its cap, connections against `maxclients`, commands against the slow threshold, and counters against their own start times — and acting before the single thread becomes the queue.** The server is honest machinery while it runs: it reports its clients, its memory (dataset and resident), its evictions and hits since it started, its snapshot health, and a log of any command slower than `slowlog-log-slower-than` microseconds. Operating is believing those instruments on their own terms: a counter since start is not a rate, a fragmentation ratio is not a target, and a `maxclients` read live from `CONFIG GET` is worth more than a remembered default. [[databases/12-operating-a-database|12 — Operating a Database]] owns the general discipline (budgets, totals, thresholds justified); this lesson is the Redis instrument panel for it.
+The server answers in microseconds until it does not, so which readings tell you it is filling, slowing or about to fall over? The server is honest machinery while it runs: it reports its clients, its memory (dataset and resident), its evictions and hits since it started, its snapshot health, and a log of any command slower than `slowlog-log-slower-than` microseconds. Operating is believing those instruments on their own terms: a counter since start is not a rate, a fragmentation ratio is not a target, and a `maxclients` read live from `CONFIG GET` is worth more than a remembered default. [[databases/12-operating-a-database|12 — Operating a Database]] owns the general discipline (budgets, totals, thresholds justified); this lesson is the Redis instrument panel for it.
 
 ## Think of it like this
 <!-- bite: 8ffd6522-7a05-495d-9c3d-23544ae030b7 -->

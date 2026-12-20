@@ -21,7 +21,7 @@ After this part you will be able to:
 ## What a pretend authorization server is
 <!-- bite: b71ef7e2-ddb0-4f43-bf45-385ae5e9df5b -->
 
-Four parts of MCP in production are written, and none of it has run yet: the token check, the door, scopes, quotes, the question to the person, the limits and the record. How do we wire it into `main`, place a real order by hand, and test every promise those parts made? It gives a token to anyone who asks, which is exactly why it must never be deployed. The tests use the same idea with key files instead of a running server.
+Four parts of MCP in production are written, and none of it has run yet: the token check, the door, scopes, quotes, the question to the person, the limits and the record. How do we wire it into `main`, place a real order by hand, and test every promise those parts made? A pretend authorization server gives a token to anyone who asks, which is exactly why it must never be deployed. The tests use the same idea with key files instead of a running server.
 
 This is part 5 of 5 on MCP in production. Here: wiring `main`, trying the login and an order by hand, the tests' authorization server and hosts, what the fifteen tests check, and two test-suite failures that were not bugs in the code.
 

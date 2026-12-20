@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a read replica is
 <!-- bite: 7434770e-0762-4970-963d-700af6d55128 -->
 
-Scaling Out 2 ended with Postgres as the shared ceiling: every copy, every read, one primary. Some reads are heavy and don't care about being a moment old. So how do we give reads their own database — without ever showing Ada a stale version of her own order? **It takes no writes of its own, so it can serve reads — possibly a moment behind — without touching the primary's capacity.** Reads that must be current, and all writes, still go to the primary.
+Scaling Out 2 ended with Postgres as the shared ceiling: every copy, every read, one primary. Some reads are heavy and don't care about being a moment old. So how do we give reads their own database — without ever showing Ada a stale version of her own order? **A read replica takes no writes of its own, so it can serve reads — possibly a moment behind — without touching the primary's capacity.** Reads that must be current, and all writes, still go to the primary.
 
 This is part 1 of 2 on replicas and partitioning. Here: the replica, two pools, routing rules, read-your-own-writes, lag, and promotion. Part 2 partitions the outbox by month.
 

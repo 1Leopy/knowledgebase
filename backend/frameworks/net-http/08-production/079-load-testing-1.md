@@ -26,7 +26,7 @@ After this lesson you will be able to:
 ## What load testing is
 <!-- bite: 2fd586c6-7149-4511-afcc-3eb78e7fb018 -->
 
-Mama is opening two more branches, and next month a radio presenter will mention Mama Put at 12 noon. Will the API cope with ten times today's lunch? Nobody knows, and "it was fine yesterday" is how systems fall over on their biggest day. So how do you find out before the customers do? **It finds the failures that only happen when many people use the system together: a queue that builds, a pool that runs dry, a lock everyone waits for.** Ordinary tests send one request and check the answer. A load test asks what happens to the thousandth request when 999 others arrived in the same few seconds.
+Mama is opening two more branches, and next month a radio presenter will mention Mama Put at 12 noon. Will the API cope with ten times today's lunch? Nobody knows, and "it was fine yesterday" is how systems fall over on their biggest day. So how do you find out before the customers do? **Load testing finds the failures that only happen when many people use the system together: a queue that builds, a pool that runs dry, a lock everyone waits for.** Ordinary tests send one request and check the answer. A load test asks what happens to the thousandth request when 999 others arrived in the same few seconds.
 
 There are six common kinds. This lesson does the first two; [[backend/frameworks/net-http/08-production/080-load-testing-2|Load Testing 2]] does the rest.
 

@@ -4,7 +4,7 @@ id: c257ce4b-4cb3-4a35-b2b9-91021af84cc8
 
 # Installing Neo4j and Connecting
 
-Neo4j stores the connections between things as data itself, so how do you start it, prove which server answered, and talk to it in its browser and its shell without guessing?
+**Neo4j is a graph database whose stored units are nodes, labelled nodes and typed relationships between nodes, queried with a pattern language called Cypher.**
 
 ## Before you start
 <!-- bite: a029864c-0a3a-49b6-8e6e-af86ed5ade97 -->
@@ -29,7 +29,7 @@ You need:
 ## What Neo4j is
 <!-- bite: ed689b60-dd87-4adb-8f2a-c5a8fb44bf63 -->
 
-**Neo4j is a graph database whose stored units are nodes, labelled nodes and typed relationships between nodes, queried with a pattern language called Cypher.** A customer is a node, a dish is a node, and an order placed by that customer for that dish becomes two relationships joining three nodes, with properties such as the quantity carried on the relationship itself. On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The project it will hold is the Mama Put data layer as a graph: the same five customers, six dishes, eight orders and seven payments used by the other engine subjects, now joined by `PLACED` and `CONTAINS` relationships.
+Neo4j stores the connections between things as data itself, so how do you start it, prove which server answered, and talk to it in its browser and its shell without guessing? A customer is a node, a dish is a node, and an order placed by that customer for that dish becomes two relationships joining three nodes, with properties such as the quantity carried on the relationship itself. On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The project it will hold is the Mama Put data layer as a graph: the same five customers, six dishes, eight orders and seven payments used by the other engine subjects, now joined by `PLACED` and `CONTAINS` relationships.
 
 Two doors face the learner in this lesson. The **Browser** is a web page on port 7474 where a pattern returns as a picture of nodes and arrows. **cypher-shell** is a terminal client that speaks **Bolt**, the binary wire protocol drivers also use, on port 7687. This subject teaches the ideas of the [[databases/index|databases subject]] from Neo4j's side: the theory stays there, and here you learn the doors, the spellings, the traps and the exact shapes Neo4j's commands take.
 

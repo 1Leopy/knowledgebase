@@ -4,7 +4,7 @@ id: 480bb45d-1d59-40fe-83e5-c869d073910c
 
 # Installing MongoDB and Connecting
 
-MongoDB runs as a separate server you connect to, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything?
+**MongoDB is a document database that runs as a server program: your terminal, and later your backend app, connect to it over a network connection and send it documents and queries.**
 
 ## Before you start
 <!-- bite: 0dd5f4eb-e3b3-4abb-883c-0dd51adb564a -->
@@ -29,7 +29,7 @@ You do not need a programming language for this lesson.
 ## What MongoDB is
 <!-- bite: cce7c6e6-5774-4c16-9283-d9e746ae71fb -->
 
-**MongoDB is a document database that runs as a server program: your terminal, and later your backend app, connect to it over a network connection and send it documents and queries.** A document is one self-contained record with named fields, such as one dish with its variants inside it. Documents live in collections, and collections live in a database. On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The database it keeps is called `mama_put` in this subject, and the project it will hold is the Mama Put data layer: menu, customers, orders, payments and evening reports, built the same way the PostgreSQL subject built it, so the two subjects can be compared lesson by lesson.
+MongoDB runs as a separate server you connect to, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything? A document is one self-contained record with named fields, such as one dish with its variants inside it. Documents live in collections, and collections live in a database. On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The database it keeps is called `mama_put` in this subject, and the project it will hold is the Mama Put data layer: menu, customers, orders, payments and evening reports, built the same way the PostgreSQL subject built it, so the two subjects can be compared lesson by lesson.
 
 This subject teaches the ideas of the [[databases/index|databases subject]] from MongoDB's side. The theory stays there; here you learn the commands, the type names, the traps and the exact words MongoDB uses back at you.
 

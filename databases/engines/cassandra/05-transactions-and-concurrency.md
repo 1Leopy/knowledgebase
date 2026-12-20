@@ -4,7 +4,7 @@ id: 465efba9-aeae-4c27-a18d-062f56270fed
 
 # Transactions and Concurrency
 
-Every node is equal and every write races, so how many copies must agree before Mama trusts an answer, and how do you take the last portions safely?
+**A transaction in Cassandra is a tunable bargain struck per statement: the consistency level, written CL, names how many replicas of a partition must acknowledge a read or a write before it succeeds, chosen from `ONE` up to `ALL` against the replication factor, written RF, the keyspace set in lesson 02.**
 
 ## Before you start
 <!-- bite: 464ea525-7401-4894-a25d-d67939a92322 -->
@@ -25,7 +25,7 @@ You need:
 ## What transactions and concurrency in Cassandra are
 <!-- bite: bbabe799-0eed-49a9-bcbb-9bbec0abdeae -->
 
-**A transaction in Cassandra is a tunable bargain struck per statement: the consistency level, written CL, names how many replicas of a partition must acknowledge a read or a write before it succeeds, chosen from `ONE` up to `ALL` against the replication factor, written RF, the keyspace set in lesson 02.** Concurrency control is therefore not a snapshot or a lock manager in the relational sense. Writes land on every replica that answers in time, reads reconcile disagreeing copies by timestamp, and the rare single-row race that genuinely needs compare-and-set is handled by a lightweight transaction, written LWT, which runs a short Paxos round to apply a conditional write to one partition row. Relational-style multi-row transaction isolation is not offered: a logged batch can use the batch log to apply all-or-none eventually across partitions at a performance cost, but isolation is guaranteed only inside one partition, so readers may still see the copies of a dual write at different stages.
+Every node is equal and every write races, so how many copies must agree before Mama trusts an answer, and how do you take the last portions safely? Concurrency control is therefore not a snapshot or a lock manager in the relational sense. Writes land on every replica that answers in time, reads reconcile disagreeing copies by timestamp, and the rare single-row race that genuinely needs compare-and-set is handled by a lightweight transaction, written LWT, which runs a short Paxos round to apply a conditional write to one partition row. Relational-style multi-row transaction isolation is not offered: a logged batch can use the batch log to apply all-or-none eventually across partitions at a performance cost, but isolation is guaranteed only inside one partition, so readers may still see the copies of a dual write at different stages.
 
 ## Think of it like this
 <!-- bite: 2642e3ff-70a5-48c2-9dae-5e5d2ba9fbb4 -->

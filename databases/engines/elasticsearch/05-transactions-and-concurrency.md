@@ -4,7 +4,7 @@ id: a6981fa6-a141-46b1-b6d0-ca7a32b024cb
 
 # Transactions and Concurrency
 
-A dish is indexed and instantly searched for, two tills update one price, and a crash lands between two writes, so what does Elasticsearch actually promise here — and what does it plainly not offer?
+**Elasticsearch concurrency is per-document and optimistic: each document carries a sequence number (`seq_no`) and a primary term that advance on every landed write to it, and a writer may condition its write on the values it read, receiving a version conflict instead of silently overwriting a rival.**
 
 ## Before you start
 <!-- bite: f62228c3-964b-41bd-846c-a0955c13ca38 -->
@@ -26,7 +26,7 @@ You need:
 ## What concurrency in Elasticsearch is
 <!-- bite: 50ea2307-9870-4452-bcd2-588e8204a043 -->
 
-**Elasticsearch concurrency is per-document and optimistic: each document carries a sequence number (`seq_no`) and a primary term that advance on every landed write to it, and a writer may condition its write on the values it read, receiving a version conflict instead of silently overwriting a rival.** Visibility is near-real-time on top of that: writes land in the transaction log at once (lesson 06), but search sees them only when a refresh cuts a new searchable segment, by default every $1$ second; reads by document id are real-time and see landed writes immediately. There is no multi-document transaction: a bulk request is many independent single-document operations in one trip, each answering its own per-item result.
+A dish is indexed and instantly searched for, two tills update one price, and a crash lands between two writes, so what does Elasticsearch actually promise here — and what does it plainly not offer? Visibility is near-real-time on top of that: writes land in the transaction log at once (lesson 06), but search sees them only when a refresh cuts a new searchable segment, by default every $1$ second; reads by document id are real-time and see landed writes immediately. There is no multi-document transaction: a bulk request is many independent single-document operations in one trip, each answering its own per-item result.
 
 That is the honest contract. This lesson makes each clause visible with numbers, then prices the guards applications run in the space where a relational transaction would have stood.
 

@@ -4,7 +4,7 @@ id: 3698327c-d8a6-4cc2-bf88-b96257db99d0
 
 # Operating It
 
-A MySQL server fails in budgets and queues long before it fails in code, so how do you read its settings ledger, blame a blocker, and rank queries by the time they actually cost?
+**Operating MySQL is keeping four budgets — connections, memory, locks and time — inside limits you chose while the server is quiet, instead of discovering the limits it kept for you.**
 
 ## Before you start
 <!-- bite: 13cda006-f719-4f92-89b2-6e36af248557 -->
@@ -25,7 +25,7 @@ You need:
 ## What operating MySQL is
 <!-- bite: 4a6fc396-e150-4952-a7e7-d879359d7816 -->
 
-**Operating MySQL is keeping four budgets — connections, memory, locks and time — inside limits you chose while the server is quiet, instead of discovering the limits it kept for you.** The instruments are the variables ledger (`SHOW VARIABLES`, the `@@` spelling inside SQL), the session list (`SHOW PROCESSLIST` and its performance-schema counterpart), the engine status sections, and two ranked histories: the slow query log for individual slow runs and the performance schema's digest table for aggregate cost. Every later decision in this subject — pool sizes in lesson 10, retention in lesson 08, buffer sizing here — is spent from one of these four budgets.
+A MySQL server fails in budgets and queues long before it fails in code, so how do you read its settings ledger, blame a blocker, and rank queries by the time they actually cost? The instruments are the variables ledger (`SHOW VARIABLES`, the `@@` spelling inside SQL), the session list (`SHOW PROCESSLIST` and its performance-schema counterpart), the engine status sections, and two ranked histories: the slow query log for individual slow runs and the performance schema's digest table for aggregate cost. Every later decision in this subject — pool sizes in lesson 10, retention in lesson 08, buffer sizing here — is spent from one of these four budgets.
 
 ## Think of it like this
 <!-- bite: a9e35bbe-44bd-4bc2-83e0-476dca16d39a -->

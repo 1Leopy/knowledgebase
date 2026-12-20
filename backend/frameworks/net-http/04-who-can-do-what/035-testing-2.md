@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What an integration test is
 <!-- bite: 0d5c93d8-dc2a-42a4-965e-22a989cdbc41 -->
 
-Part 1 tested rules and whole-app requests in memory. But a fake store can't prove a `WHERE` clause, a race against real Postgres, or that every guarded route is in the permissions table. So what do the last, slowest tests pin down? They are slower and fewer, written for exactly the things only the real thing can show. This is part 2 of 2.
+Part 1 tested rules and whole-app requests in memory. But a fake store can't prove a `WHERE` clause, a race against real Postgres, or that every guarded route is in the permissions table. So what do the last, slowest tests pin down? Integration tests are slower and fewer, written for exactly the things only the real thing can show. This is part 2 of 2.
 
 ## Where we stopped
 <!-- bite: 1d06b2ba-3d43-4032-8e5b-8a3518ff45e4 -->

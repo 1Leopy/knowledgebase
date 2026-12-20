@@ -4,7 +4,7 @@ id: ac1ced38-a0ff-4bb8-9f3f-3890541eef08
 
 # Querying
 
-A customer types two words, a menu filter tick-boxes a tag, and the owner asks the average price, so which query shape answers each question without scanning every dish by hand?
+**Querying in Elasticsearch is sending a JSON query object in a search request and receiving ranked hits: each hit carries a document id, the fields `_source` allows through, and a relevance `_score` unless the sort asks for something else.**
 
 ## Before you start
 <!-- bite: 26ec8bc6-613e-4608-892c-48e8faa74bbb -->
@@ -26,7 +26,7 @@ You need:
 ## What querying in Elasticsearch is
 <!-- bite: 7c860857-8f4d-4da4-a9eb-cd21697c6fd5 -->
 
-**Querying in Elasticsearch is sending a JSON query object in a search request and receiving ranked hits: each hit carries a document id, the fields `_source` allows through, and a relevance `_score` unless the sort asks for something else.** Unlike SQL, where a predicate either keeps a row or drops it, a `match` query scores partial agreement: documents matching one query token still hit, ranked below documents matching both. That single difference — ranking partial matches instead of filtering exactly — is the engine's reason to exist, and every shape in this lesson is a variation on scoring, filtering, or both at once.
+A customer types two words, a menu filter tick-boxes a tag, and the owner asks the average price, so which query shape answers each question without scanning every dish by hand? Unlike SQL, where a predicate either keeps a row or drops it, a `match` query scores partial agreement: documents matching one query token still hit, ranked below documents matching both. That single difference — ranking partial matches instead of filtering exactly — is the engine's reason to exist, and every shape in this lesson is a variation on scoring, filtering, or both at once.
 
 The running question is Mama Put's search box: a customer types words, tick-boxes refine by tag, availability and price, and the result list is relevance-ordered unless the page explicitly sorts by price.
 

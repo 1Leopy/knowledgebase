@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What an error handler is
 <!-- bite: 25557c75-d9e2-4b89-9f48-b1e5832df67a -->
 
-In part 1 the services learnt to raise errors in business words. So who turns a raised `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected? It decides the status and shape of every failure of its kind, so no route has to.
+In part 1 the services learnt to raise errors in business words. So who turns a raised `dish-unavailable` into a 422 with the right shape, and what happens to the errors we never expected? An error handler in FastAPI decides the status and shape of every failure of its kind, so no route has to.
 
 This is part 2 of 2 on errors. We add a request ID, write the handlers as three doors, put every success in its envelope, and then try every door with `curl`.
 

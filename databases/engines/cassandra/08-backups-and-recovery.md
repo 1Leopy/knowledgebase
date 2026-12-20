@@ -4,7 +4,7 @@ id: ef3efe70-edf7-4ab7-8622-0e3852e76aa5
 
 # Backups and Recovery
 
-A replica copies mistakes as fast as it copies orders, so how do you go back: with a snapshot copied off the node, with incremental backups, or by replacing the dead node?
+**A backup in Cassandra is a copy you can return to, taken either as a snapshot, which hard-links the node's current SSTable files into a timestamped directory instantly, or as incremental backups, which copy each SSTable to backup storage once when it flushes; recovery is restoring those files onto a repaired or replacement node and letting streaming and repair converge the copies.**
 
 ## Before you start
 <!-- bite: 8e8d8fe0-e23c-42b4-90fa-040d46fa2f76 -->
@@ -25,7 +25,7 @@ You need:
 ## What backups and recovery in Cassandra are
 <!-- bite: c0464150-b87e-4b5e-9559-8449b2a5d526 -->
 
-**A backup in Cassandra is a copy you can return to, taken either as a snapshot, which hard-links the node's current SSTable files into a timestamped directory instantly, or as incremental backups, which copy each SSTable to backup storage once when it flushes; recovery is restoring those files onto a repaired or replacement node and letting streaming and repair converge the copies.** A snapshot still lives on the same node's disk until you copy it off, so half the lesson is the copy. Recovery point is set by how often snapshots or incremental copies reach storage you control; recovery time is set by copying bytes back and streaming ranges, counted in the worked examples.
+A replica copies mistakes as fast as it copies orders, so how do you go back: with a snapshot copied off the node, with incremental backups, or by replacing the dead node? A snapshot still lives on the same node's disk until you copy it off, so half the lesson is the copy. Recovery point is set by how often snapshots or incremental copies reach storage you control; recovery time is set by copying bytes back and streaming ranges, counted in the worked examples.
 
 ## Think of it like this
 <!-- bite: 5af697de-1744-47fe-a1c3-3d2a8370167b -->

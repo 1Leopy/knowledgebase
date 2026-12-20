@@ -4,7 +4,7 @@ id: 7d585e22-da27-4118-b564-4a1cf35f07bd
 
 # How It Stores Data
 
-A SQLite database is one file of 4096-byte pages plus sidecar files that come and go, so where do committed rows live before a checkpoint, and why does deleting rows not shrink anything?
+**Storage in SQLite is a single file divided into fixed-size pages, each page a B-tree node or the schema root, with crash safety bought by sidecar files: a rollback journal that copies original pages during a write in delete mode, or a write-ahead log (WAL) that receives new pages first in WAL mode.**
 
 ## Before you start
 <!-- bite: f482c9cc-f350-4e73-9a3d-a30dcede2df2 -->
@@ -25,7 +25,7 @@ You need:
 ## What storage in SQLite is
 <!-- bite: 1854a672-7c20-48b2-992e-313e2f6da95c -->
 
-**Storage in SQLite is a single file divided into fixed-size pages, each page a B-tree node or the schema root, with crash safety bought by sidecar files: a rollback journal that copies original pages during a write in delete mode, or a write-ahead log (WAL) that receives new pages first in WAL mode.** Page 1 of the file holds the header (100 bytes, starting with the 16-byte signature `SQLite format 3`) and the root of the `sqlite_schema` table, so the file describes itself. Deleted space does not leave the file; it joins a freelist of reusable pages inside it. Only `VACUUM` rewrites the file smaller, and only a checkpoint moves WAL frames into the main file.
+A SQLite database is one file of 4096-byte pages plus sidecar files that come and go, so where do committed rows live before a checkpoint, and why does deleting rows not shrink anything? Page 1 of the file holds the header (100 bytes, starting with the 16-byte signature `SQLite format 3`) and the root of the `sqlite_schema` table, so the file describes itself. Deleted space does not leave the file; it joins a freelist of reusable pages inside it. Only `VACUUM` rewrites the file smaller, and only a checkpoint moves WAL frames into the main file.
 
 ## Think of it like this
 <!-- bite: 47487fbd-09af-44d6-9b85-d3abb8e31885 -->

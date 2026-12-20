@@ -4,7 +4,7 @@ id: 9750bed2-c86f-4e68-af45-77410ab78dfc
 
 # What a Database Is
 
-You keep lists in files — so why do files fall apart when two people, a crash and a search arrive together?
+**A database is a program that stores information and lets you find it, change it and keep it safe, even when many people use it at once.**
 
 ## Before you start
 <!-- bite: add4c6a0-1598-4152-a1e8-aeedd5eacad3 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a database is
 <!-- bite: 41bae86c-49c7-4fec-a962-6cc80887ba59 -->
 
-A database is a program that stores information and lets you find it, change it and keep it safe, even when many people use it at once. Your bank balance, your WhatsApp messages and the menu of an online food shop all sit in one. So why not just save them in ordinary files? This lesson answers that, and it's the first lesson of the course: you don't need to know anything about databases or SQL yet.
+You keep lists in files — so why do files fall apart when two people, a crash and a search arrive together? Your bank balance, your WhatsApp messages and the menu of an online food shop all sit in a database. You don't need to know anything about databases or SQL yet.
 
 ![Files give you six recurring problems, and a database is the bundle of answers: locking and transactions for rival writers, a write-ahead log for power cuts, indexes for finding rows, pages and a buffer pool for data bigger than memory, atomicity for transfers, and declared constraints for the rules.](images/db-00-files-vs-database.svg)
 

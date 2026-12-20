@@ -4,7 +4,7 @@ id: 905fc23a-7ecf-43c4-8780-bbb2f8b8bd4d
 
 # Installing Cassandra and Connecting
 
-Cassandra is a cluster program pretending to be one database, so how do you start one laptop node, prove which server answered, and know what you did not run?
+**Cassandra is a wide-column database that runs as a cluster of equal nodes: every node can accept writes, partitions are placed on nodes by a hash token, and copies are kept on several nodes so one machine can die without the data dying with it.**
 
 ## Before you start
 <!-- bite: 16b77ff2-5a97-4794-a73e-1b900876bba1 -->
@@ -28,7 +28,7 @@ You do not need a programming language for this lesson.
 ## What Cassandra is
 <!-- bite: cb88d2d7-66c0-4a48-97a0-3354a67beec0 -->
 
-**Cassandra is a wide-column database that runs as a cluster of equal nodes: every node can accept writes, partitions are placed on nodes by a hash token, and copies are kept on several nodes so one machine can die without the data dying with it.** On your laptop it usually runs as one container holding one node, so starting, stopping and deleting it never touches the rest of your system. The namespace it keeps data in is called a keyspace, and the project keyspace in this subject is `mama_put`, holding the Mama Put menu, customers, orders and the reports the owner reads each evening, remodelled query-first in lesson 02.
+Cassandra is a cluster program pretending to be one database, so how do you start one laptop node, prove which server answered, and know what you did not run? On your laptop it usually runs as one container holding one node, so starting, stopping and deleting it never touches the rest of your system. The namespace it keeps data in is called a keyspace, and the project keyspace in this subject is `mama_put`, holding the Mama Put menu, customers, orders and the reports the owner reads each evening, remodelled query-first in lesson 02.
 
 This subject teaches the ideas of the [[databases/index|databases subject]] from Cassandra's side. The theory stays there; here you learn the commands, the type names, the traps and the exact words Cassandra uses back at you.
 

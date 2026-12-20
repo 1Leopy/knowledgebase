@@ -27,7 +27,7 @@ After this lesson you will be able to:
 ## What this part covers
 <!-- bite: 545343a9-5747-47f1-8359-39326913d575 -->
 
-Ada presses Submit on an empty form. Bayo uploads a 6 MB "photo" that's really a PDF. Kemi taps Pay twice, then refreshes while it spins, then her bus goes into an underpass. And one morning someone asks: "That backup we take every night. Has anyone ever restored it?" What does Mama Put do with each of these? **They cover what customers send (empty forms, wrong files, huge text, odd links), what their networks do (double taps, refreshes, slow and dropped connections), and what the business relies on without looking (emails, error records, private data, backups).**
+Ada presses Submit on an empty form. Bayo uploads a 6 MB "photo" that's really a PDF. Kemi taps Pay twice, then refreshes while it spins, then her bus goes into an underpass. And one morning someone asks: "That backup we take every night. Has anyone ever restored it?" What does Mama Put do with each of these? **The remaining scenarios cover what customers send (empty forms, wrong files, huge text, odd links), what their networks do (double taps, refreshes, slow and dropped connections), and what the business relies on without looking (emails, error records, private data, backups).**
 
 Part 1 found three gaps in seven scenarios. Most of these fourteen land on defences built earlier in the subject, so the question for each one is: does it really hold, from the customer's side, through the gateway?
 

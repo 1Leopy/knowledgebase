@@ -4,7 +4,7 @@ id: 03e3f2df-dbb0-411e-a44a-5ab3af0c6869
 
 # Querying
 
-MySQL answers the evening report with the same SQL shape as PostgreSQL but different traps underneath, so where do takings, per-customer totals and dish ranks change meaning in MySQL's dialect?
+**Querying in MySQL is asking the server questions in SQL and getting tables back, with the same two workhorses beyond the basics as the PostgreSQL subject: the common table expression, a named step inside one query, and the window function, which computes across rows while keeping those rows.**
 
 ## Before you start
 <!-- bite: 6defe4fb-20a1-4070-8f6b-a2cb6b8f1933 -->
@@ -25,7 +25,7 @@ You need:
 ## What querying in MySQL is
 <!-- bite: 959c5959-0d6a-4f2d-b762-31a3b1c83002 -->
 
-**Querying in MySQL is asking the server questions in SQL and getting tables back, with the same two workhorses beyond the basics as the PostgreSQL subject: the common table expression, a named step inside one query, and the window function, which computes across rows while keeping those rows.** The databases subject teaches why you say what you want and let the engine choose how; this lesson is the MySQL dialect for saying it: backtick-quoted identifiers, `LIMIT` paging in the same spelling as PostgreSQL, `IF` and `IFNULL` among the control-flow functions, `GROUP_CONCAT` for gathering a group into one string, and date arithmetic spelled with `INTERVAL`.
+MySQL answers the evening report with the same SQL shape as PostgreSQL but different traps underneath, so where do takings, per-customer totals and dish ranks change meaning in MySQL's dialect? The databases subject teaches why you say what you want and let the engine choose how; this lesson is the MySQL dialect for saying it: backtick-quoted identifiers, `LIMIT` paging in the same spelling as PostgreSQL, `IF` and `IFNULL` among the control-flow functions, `GROUP_CONCAT` for gathering a group into one string, and date arithmetic spelled with `INTERVAL`.
 
 ## Think of it like this
 <!-- bite: 0bd93c41-d2a1-40f7-805b-49a548b14cca -->

@@ -4,7 +4,7 @@ id: 38d876e3-2cba-49ed-a714-f248786d1c08
 
 # Operating It
 
-Cassandra tells you what it is doing if you ask the right instruments, so how do you find the hot partition, the scan eating the day and compaction falling behind?
+**Operating Cassandra is reading its built-in instruments as gauges: `nodetool status` and `ring` for membership and placement, `tpstats` for thread pool pressure, `compactionstats` for merges pending, `tablestats` for per-table SSTable counts and sizes, the slow query log for statements over a duration threshold, and table warnings for oversized partitions and tombstone counts.**
 
 ## Before you start
 <!-- bite: 2449a102-62e0-494c-bc22-9e0902745529 -->
@@ -25,7 +25,7 @@ You need:
 ## What operating Cassandra is
 <!-- bite: 381871fd-0687-4a61-8abc-ea60990d0240 -->
 
-**Operating Cassandra is reading its built-in instruments as gauges: `nodetool status` and `ring` for membership and placement, `tpstats` for thread pool pressure, `compactionstats` for merges pending, `tablestats` for per-table SSTable counts and sizes, the slow query log for statements over a duration threshold, and table warnings for oversized partitions and tombstone counts.** The server keeps these counters itself; your job is to ask in honest units, rank by total work, and act on the holder of the problem, whether that is a hot partition, a filtered scan or a compaction backlog. Java management extensions, written JMX, expose the same gauges to monitoring systems, named here and left to your stack's exporter choice on the live run.
+Cassandra tells you what it is doing if you ask the right instruments, so how do you find the hot partition, the scan eating the day and compaction falling behind? The server keeps these counters itself; your job is to ask in honest units, rank by total work, and act on the holder of the problem, whether that is a hot partition, a filtered scan or a compaction backlog. Java management extensions, written JMX, expose the same gauges to monitoring systems, named here and left to your stack's exporter choice on the live run.
 
 ## Think of it like this
 <!-- bite: 142f85d6-985e-40f4-9d5c-339c8cd49215 -->

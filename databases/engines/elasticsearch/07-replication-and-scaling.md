@@ -4,7 +4,7 @@ id: eec41c98-09db-4b8f-b249-b0c953e3521e
 
 # Replication and Scaling
 
-One shard holds the whole menu today, so what are replicas for, where are copies allowed to live, and how big must Mama Put grow before one shard stops being the right answer?
+**Replication in Elasticsearch is copying whole shards: an index's primary shards each hold the index split into Lucene pieces (lesson 06), and replicas are full copies of those primary shards placed on other nodes, serving reads and surviving node loss.**
 
 ## Before you start
 <!-- bite: 9b9e35d3-2502-44fe-ae10-90def8fcc96a -->
@@ -26,7 +26,7 @@ You need:
 ## What replication and scaling in Elasticsearch is
 <!-- bite: 5d577bad-22ca-4ee0-b291-7edfa43b0f7e -->
 
-**Replication in Elasticsearch is copying whole shards: an index's primary shards each hold the index split into Lucene pieces (lesson 06), and replicas are full copies of those primary shards placed on other nodes, serving reads and surviving node loss.** Scaling out means more primary shards (chosen at index creation, immutable afterwards) spread over more data nodes, with the cluster coordinating searches across the pieces. Replica counts, by contrast, can change at any time. Allocation is the cluster's placement machinery deciding which node may hold which copy — a primary and its replica never share a node by default, so one node loss leaves a live copy to promote.
+One shard holds the whole menu today, so what are replicas for, where are copies allowed to live, and how big must Mama Put grow before one shard stops being the right answer? Scaling out means more primary shards (chosen at index creation, immutable afterwards) spread over more data nodes, with the cluster coordinating searches across the pieces. Replica counts, by contrast, can change at any time. Allocation is the cluster's placement machinery deciding which node may hold which copy — a primary and its replica never share a node by default, so one node loss leaves a live copy to promote.
 
 Mama Put today needs the opposite of drama: $1$ primary shard and, in production shape, $1$ replica across two nodes; on the laptop, $0$ replicas so health stays green with nowhere unassigned. This lesson prices that smallness honestly and shows the arithmetic that ends it.
 

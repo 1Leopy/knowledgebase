@@ -4,7 +4,7 @@ id: 5cb4cf5c-ad55-4394-abab-8c5b7fb20ea2
 
 # Modelling the Data
 
-MySQL stores a dish's tags as JSON because it has no array type, so which parts of Mama Put's menu belong in ordinary columns, which in JSON, and what does InnoDB enforce that the application cannot forget?
+**Modelling data in MySQL is declaring, for each table, which columns exist, what type each one holds, which storage engine stores the rows, and which rules the server itself will refuse to break.**
 
 ## Before you start
 <!-- bite: 0c647576-3d4d-4c6c-bdaa-3b2dfb0a462e -->
@@ -25,7 +25,7 @@ You need:
 ## What modelling data in MySQL is
 <!-- bite: 6ebb46b1-eadd-49cb-9eeb-9ee36ddfb0fe -->
 
-**Modelling data in MySQL is declaring, for each table, which columns exist, what type each one holds, which storage engine stores the rows, and which rules the server itself will refuse to break.** The declaration is the schema, and InnoDB enforces much of it on every write: a `CHECK` refuses a negative price, a foreign key refuses an order for a missing dish, and a `NOT NULL` refuses a nameless customer. Your application code still validates for friendly messages; the schema is the guard that holds when a bug, a script or a tired human bypasses the app.
+MySQL stores a dish's tags as JSON because it has no array type, so which parts of Mama Put's menu belong in ordinary columns, which in JSON, and what does InnoDB enforce that the application cannot forget? The declaration is the schema, and InnoDB enforces much of it on every write: a `CHECK` refuses a negative price, a foreign key refuses an order for a missing dish, and a `NOT NULL` refuses a nameless customer. Your application code still validates for friendly messages; the schema is the guard that holds when a bug, a script or a tired human bypasses the app.
 
 This is the Mama Put data layer taking its first real shape: `customers`, `dishes`, `orders` and `payments`, the same four tables every engine subject in this vault builds. Where MySQL's types differ from the PostgreSQL subject's — identity columns there, `AUTO_INCREMENT` here; timezone-aware timestamps there, plain wall-clock `DATETIME` here; a native array there, a JSON array here — the lesson says so in place.
 

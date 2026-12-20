@@ -4,7 +4,7 @@ id: 7ae9bddc-a7e5-4835-9529-7d95b44fb7e7
 
 # From a Backend
 
-An app connects, pools and migrates against MySQL, so how do connection settings, pool budgets, bound parameters and expand-contract migrations keep the database yours instead of the other way round?
+**Using MySQL from a backend is an application process keeping a pool of open connections to the server, sending parameterised SQL over those connections, and evolving the schema through numbered migrations the server applies in order.**
 
 ## Before you start
 <!-- bite: 0496cfe4-0129-4a9d-86c9-a96647d9698e -->
@@ -25,7 +25,7 @@ You need:
 ## What using MySQL from a backend is
 <!-- bite: ce9da523-0eb1-423f-93e6-f70c095542cb -->
 
-**Using MySQL from a backend is an application process keeping a pool of open connections to the server, sending parameterised SQL over those connections, and evolving the schema through numbered migrations the server applies in order.** The pool is the budget lesson 09 computed, spent by code: each process holds a fixed number of sessions, checks one out per unit of work, and must return it — committed or rolled back — promptly. Parameters are placeholders such as `?` where values travel separately from the command text, so a value can never become syntax. Migrations are SQL files with numbers, applied exactly once per database and recorded, so laptop, tests and production converge on one schema — with the MySQL twist, from lesson 05, that DDL commits implicitly and a migration is a choreography, not a transaction.
+An app connects, pools and migrates against MySQL, so how do connection settings, pool budgets, bound parameters and expand-contract migrations keep the database yours instead of the other way round? The pool is the budget lesson 09 computed, spent by code: each process holds a fixed number of sessions, checks one out per unit of work, and must return it — committed or rolled back — promptly. Parameters are placeholders such as `?` where values travel separately from the command text, so a value can never become syntax. Migrations are SQL files with numbers, applied exactly once per database and recorded, so laptop, tests and production converge on one schema — with the MySQL twist, from lesson 05, that DDL commits implicitly and a migration is a choreography, not a transaction.
 
 ## Think of it like this
 <!-- bite: 212c3114-9edc-4799-962d-abfff58f5c2e -->

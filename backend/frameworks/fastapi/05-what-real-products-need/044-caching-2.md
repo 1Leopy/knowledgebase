@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What invalidation is
 <!-- bite: 9846a7d1-7a8b-46c1-8c6d-707580da9d30 -->
 
-The menu is cached, but a price change takes up to 10 seconds to show, and phones still ask every time. So how do we make an edit show at once, and how do phones avoid asking at all? **It's the hard half of caching: storing a copy is easy, knowing when it's wrong is not.**
+The menu is cached, but a price change takes up to 10 seconds to show, and phones still ask every time. So how do we make an edit show at once, and how do phones avoid asking at all? **Invalidation is the hard half of caching: storing a copy is easy, knowing when it's wrong is not.**
 
 This is part 2 of 2. We invalidate with generations, add HTTP caching, share the rate limits, and test it all.
 

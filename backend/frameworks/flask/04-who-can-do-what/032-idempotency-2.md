@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What the middleware decides
 <!-- bite: 725e6bc9-8a7c-483b-b786-93c6f299dfc4 -->
 
-The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved? In Flask the interesting part is *where* the answers can be decided at all. It sits in front of `POST /orders` — literally in front of the whole Flask app, at the WSGI layer.
+The store can claim a key and remember an answer. So what should a retry get when the first request finished, when it's still running, or when the body changed, and what if the server crashes before the answer is saved? In Flask the interesting part is *where* the answers can be decided at all. The middleware sits in front of `POST /orders` — literally in front of the whole Flask app, at the WSGI layer.
 
 This is part 2 of 2. We write the middleware, add the database backstop, try every case with `curl`, and finish with the client's half of the deal.
 

@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a menu store on SQLAlchemy is
 <!-- bite: 44f795f5-3c14-42eb-a9c5-f840140b853d -->
 
-You wrote the menu repository by hand in Data with PostgreSQL 2: explicit columns, `dict_row`, a hand-built patch `SET`, a caught foreign-key error. So what does the same store look like when SQLAlchemy writes the SQL — and which SQLAlchemy, Core or Flask-shaped, earns its place in a Flask app? It is the same storekeeper again with a different engine room; `db.session` is Flask-SQLAlchemy's app-context-scoped session. The service above it cannot tell the difference, which is the point Weeks 005–006 bought.
+You wrote the menu repository by hand in Data with PostgreSQL 2: explicit columns, `dict_row`, a hand-built patch `SET`, a caught foreign-key error. So what does the same store look like when SQLAlchemy writes the SQL — and which SQLAlchemy, Core or Flask-shaped, earns its place in a Flask app? A menu store on SQLAlchemy is the same storekeeper again with a different engine room; `db.session` is Flask-SQLAlchemy's app-context-scoped session. The service above it cannot tell the difference, which is the point Weeks 005–006 bought.
 
 This is part 1 of 2 on the SQLAlchemy detour. Here: the database object, the dish model checked against the migrations, and the menu repository. Part 2 does orders, the last plate, and counted queries.
 

@@ -4,7 +4,7 @@ id: 673b7a26-e345-4ae6-a38d-b43b670d9fdb
 
 # Your First SQL Queries
 
-You own a little shop with one notebook per customer and one per sale — so how do you ask it a question and get a table back?
+**SQL is the language you use to ask a database questions and to change what is stored in it.**
 
 ## Before you start
 <!-- bite: 7938da36-8a38-4d3d-a150-022f13fa965a -->
@@ -27,7 +27,7 @@ You don't need to know any programming.
 ## What SQL is
 <!-- bite: e93f976d-ee51-4bd1-bc8b-ed47562455e5 -->
 
-SQL is the language you use to ask a database questions and to change what is stored in it. You write short commands like "show me every student older than 18" and the database answers with a table. In this lesson you will set up a small database, make a table, fill it and write your first queries.
+You own a little shop with one notebook per customer and one per sale — so how do you ask it a question and get a table back? You write short commands like "show me every student older than 18" and the database answers with a table. In this lesson you will set up a small database, make a table, fill it and write your first queries.
 
 ![The shop database from this lesson: five customers named Ada Okafor, Tunde Bakare, Chioma Eze, Musa Bello and Ngozi Obi, with the two Lagos customers highlighted.](images/db2-01-shop-tables.svg)
 

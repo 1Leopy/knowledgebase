@@ -4,7 +4,7 @@ id: bb94016f-9077-4cc3-ab4e-a3504711e52f
 
 # Querying
 
-MongoDB answers questions with filters on documents and with pipelines that transform them stage by stage, so how do you total the evening, rank the dishes and count the tags without writing a loop?
+**Querying in MongoDB is asking the server for documents matching a filter, or sending documents through a pipeline of named stages that filter, group, reshape and sort them.**
 
 ## Before you start
 <!-- bite: 08eadfc3-c5ff-4587-827c-62acd13d2689 -->
@@ -26,7 +26,7 @@ You need:
 ## What querying in MongoDB is
 <!-- bite: 1f44ccd1-b7d5-4b8b-a9b1-18e5d4b97b4d -->
 
-**Querying in MongoDB is asking the server for documents matching a filter, or sending documents through a pipeline of named stages that filter, group, reshape and sort them.** A filter is a document-shaped question: field names with values, or with operator objects such as a greater-than test. A pipeline is a list of stages, each stage taking documents in and handing documents on, so a report is built left to right and every intermediate count can be stated and checked. Where SQL declares what you want and the server chooses a plan, MongoDB gives you more of the steps yourself, and takes more of the responsibility yourself with them.
+MongoDB answers questions with filters on documents and with pipelines that transform them stage by stage, so how do you total the evening, rank the dishes and count the tags without writing a loop? A filter is a document-shaped question: field names with values, or with operator objects such as a greater-than test. A pipeline is a list of stages, each stage taking documents in and handing documents on, so a report is built left to right and every intermediate count can be stated and checked. Where SQL declares what you want and the server chooses a plan, MongoDB gives you more of the steps yourself, and takes more of the responsibility yourself with them.
 
 ## Think of it like this
 <!-- bite: c08fa854-63e4-41b5-b438-002721ad5006 -->

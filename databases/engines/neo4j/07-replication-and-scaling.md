@@ -4,7 +4,7 @@ id: bc527564-d8bc-4f7c-94f0-888061095d0a
 
 # Replication and Scaling
 
-One server's graph fits a laptop — what changes when the graph must survive a machine dying, and why is that story told here under an Enterprise label?
+**Replication in Neo4j's causal cluster is a set of servers where core members agree on every write through Raft, and read replicas follow the agreed log read-only, with clients routed to the member that can honestly answer.**
 
 ## Before you start
 <!-- bite: da3345e2-e24e-4501-be04-0411a29cee43 -->
@@ -28,7 +28,7 @@ You need:
 ## What replication in Neo4j is
 <!-- bite: ff1d18e4-aeee-45d2-97a4-6b769d5877af -->
 
-**Replication in Neo4j's causal cluster is a set of servers where core members agree on every write through Raft, and read replicas follow the agreed log read-only, with clients routed to the member that can honestly answer.** A write commits only when a majority of cores has it, so the cluster survives minority failure without choosing two truths. A client that has written then reads is given a **bookmark** — a causal token naming how far it has seen — and routing sends its later reads to a member at least that far along, which is what *causal* buys over plain eventual: your own writes are read-your-writes visible, even when the read lands on a follower.
+One server's graph fits a laptop — what changes when the graph must survive a machine dying, and why is that story told here under an Enterprise label? A write commits only when a majority of cores has it, so the cluster survives minority failure without choosing two truths. A client that has written then reads is given a **bookmark** — a causal token naming how far it has seen — and routing sends its later reads to a member at least that far along, which is what *causal* buys over plain eventual: your own writes are read-your-writes visible, even when the read lands on a follower.
 
 The honesty label leads, because the subject's pins are Community-shaped otherwise: **causal clustering is an Enterprise feature.** Lessons 01 to 06 run one `neo4j:5` container; this lesson's three cores and two replicas are a modelled Enterprise topology, its majorities are arithmetic, and its lag is transaction-position subtraction. Discovery and routing spellings (`neo4j://` addresses, routing procedure names) are written shapes queued for a first live Enterprise cluster, which this laptop subject has not run.
 

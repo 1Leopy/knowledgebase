@@ -4,7 +4,7 @@ id: 6eeeb234-23a5-482d-8366-2ba9d9aca1e9
 
 # Querying
 
-One GET is a round trip, a hundred pipelined commands are also one, so how do you ask Redis questions that stay fast under a lunch rush?
+**Querying in Redis is sending exactly-named commands whose replies are the answer, with no server-side planning at all.**
 
 ## Before you start
 <!-- bite: f8bd2f73-e2e7-45ad-ae48-bb73fe8ec514 -->
@@ -26,7 +26,7 @@ You need:
 ## What querying in Redis is
 <!-- bite: aa04f84e-cd1e-4ea4-8fca-77e2e4cb9df3 -->
 
-**Querying in Redis is sending exactly-named commands whose replies are the answer, with no server-side planning at all.** There is no `WHERE` clause to optimise and no join to reorder: the key you name is the question, and the structure you chose in lesson 02 decides which verbs exist. What you optimise instead is the conversation itself — how many round trips a page of answers costs, whether a multi-step check runs atomically inside one script, and whether a key-space walk blocks every other client while it runs. The home lesson's query ideas (ask for what you need, no more) survive; their Redis form is trip arithmetic.
+One GET is a round trip, a hundred pipelined commands are also one, so how do you ask Redis questions that stay fast under a lunch rush? There is no `WHERE` clause to optimise and no join to reorder: the key you name is the question, and the structure you chose in lesson 02 decides which verbs exist. What you optimise instead is the conversation itself — how many round trips a page of answers costs, whether a multi-step check runs atomically inside one script, and whether a key-space walk blocks every other client while it runs. The home lesson's query ideas (ask for what you need, no more) survive; their Redis form is trip arithmetic.
 
 This lesson queries the fast lane built in lesson 02: dish hashes, counters, the leaderboard and the events stream, plus the two bulk shapes (pipelines and scans) every busy Redis eventually needs.
 

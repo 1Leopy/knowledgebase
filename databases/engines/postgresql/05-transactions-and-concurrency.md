@@ -4,7 +4,7 @@ id: 5913c7ab-dff7-4d51-a0f1-f40ee55db075
 
 # Transactions and Concurrency
 
-Two terminals read the same 12 portions of suya, so what does each isolation level let the second writer see, change, or be refused?
+**A transaction in PostgreSQL is a group of statements that succeeds or fails as one unit, begun with `BEGIN` and ended with `COMMIT` or `ROLLBACK`, and concurrency control is the set of rules deciding what one transaction may see of another's unfinished or finished work.**
 
 ## Before you start
 <!-- bite: 9a4e2fb9-d9ff-4e78-88cb-4bf373f72a20 -->
@@ -26,7 +26,7 @@ You need:
 ## What transactions and concurrency in PostgreSQL are
 <!-- bite: 10b17ea6-b71f-4cc6-92e8-8418f108fa74 -->
 
-**A transaction in PostgreSQL is a group of statements that succeeds or fails as one unit, begun with `BEGIN` and ended with `COMMIT` or `ROLLBACK`, and concurrency control is the set of rules deciding what one transaction may see of another's unfinished or finished work.** PostgreSQL never makes readers wait for writers: MVCC, multi-version concurrency control, keeps old row versions alive so a reader sees the row as of its snapshot while a writer creates a new version. The four isolation levels then choose how much of that freedom to give up: Read Uncommitted (here, still Read Committed behaviour), Read Committed, Repeatable Read and Serializable.
+Two terminals read the same 12 portions of suya, so what does each isolation level let the second writer see, change, or be refused? PostgreSQL never makes readers wait for writers: MVCC, multi-version concurrency control, keeps old row versions alive so a reader sees the row as of its snapshot while a writer creates a new version. The four isolation levels then choose how much of that freedom to give up: Read Uncommitted (here, still Read Committed behaviour), Read Committed, Repeatable Read and Serializable.
 
 ## Think of it like this
 <!-- bite: 8ded34af-18df-42c4-a9f9-9881202933d0 -->

@@ -4,7 +4,7 @@ id: 7fbbab0c-98ce-4099-a013-bb3adc4b4d3b
 
 # Durability and Recovery
 
-Lesson 09 kept every version safe while the machine ran — so what keeps a committed change safe when the machine itself dies?
+**Durability is a database's promise that once it says your change is saved, the change will survive even if the power goes off a second later.**
 
 ## Before you start
 <!-- bite: e8abfdb9-133b-43dc-b248-ca7214b3b18e -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What durability is
 <!-- bite: 88ff4135-511e-4ae3-bb45-ad9347d2ca1e -->
 
-Durability is a database's promise that once it says your change is saved, the change will survive even if the power goes off a second later. Recovery is how the database gets back to a correct state after such a crash. The main trick is to write each change to a log first, before updating the tables.
+Lesson 09 kept every version safe while the machine ran — so what keeps a committed change safe when the machine itself dies? Recovery is how the database gets back to a correct state after such a crash. The main trick is to write each change to a log first, before updating the tables.
 
 ![The write-ahead log flow: a change lands in a memory page, its log record is appended and fsynced, the commit is acknowledged, and dirty pages reach disk minutes later at a checkpoint.](images/db-10-wal-flow.svg)
 

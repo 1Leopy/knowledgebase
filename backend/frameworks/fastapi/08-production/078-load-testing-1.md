@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What load testing is
 <!-- bite: 638f8044-bc85-4284-889a-0a720e9292fc -->
 
-Mama's lunch rush is real traffic, and it arrives whether our server is ready or not. So how many visits a second can Mama Put actually take — and how would we know before customers do? It is not "hammer it and see". The thresholds come first; the run just answers them.
+Mama's lunch rush is real traffic, and it arrives whether our server is ready or not. So how many visits a second can Mama Put actually take — and how would we know before customers do? Load testing is not "hammer it and see". The thresholds come first; the run just answers them.
 
 This is part 1 of 2. Here we build the safe place, write the smoke test and the lunch rush. Part 2 finds the exact cliff, survives a spike, soaks overnight, and loads the chat.
 

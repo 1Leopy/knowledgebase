@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What scaling out means
 <!-- bite: 86d02747-47eb-47a7-940b-e9346379ebd7 -->
 
-Load Testing 2 found Mama Put's ceiling: about 200 requests a second per API copy, and the server has cores sitting mostly idle. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one? **It only works if any copy can answer any request, so each copy must keep nothing that the others need.**
+Load Testing 2 found Mama Put's ceiling: about 200 requests a second per API copy, and the server has cores sitting mostly idle. And if that one copy crashes at 12:30, every customer in Lagos sees an error at once. Why run one copy when you could run three, and what does it take for three to act as one? **Scaling out only works if any copy can answer any request, so each copy must keep nothing that the others need.**
 
 One Axum copy on Tokio uses the machine's cores for its worker threads, but a single copy's ceiling (Load Testing 2's 200 a second, set by its pools and its hashing) arrives well before a 4-core server is full. Three copies use three times the room, and leave headroom for Postgres and the rest. Three copies also mean one can crash, or be replaced in a deploy, while two keep serving.
 

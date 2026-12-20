@@ -4,7 +4,7 @@ id: f8f41c1e-6c06-4929-8fbb-b0e391bee79d
 
 # The Query Pipeline
 
-Lesson 05 stored the data two ways — so what happens to your SQL text in the moment before it touches any of those pages?
+**The query pipeline is the set of steps a database goes through between receiving your SQL and giving back the answer.**
 
 ## Before you start
 <!-- bite: ab12f1da-f5b1-41f5-8634-1cb8b7d9de35 -->
@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What the query pipeline is
 <!-- bite: 38338d9e-5f34-4d3e-9f41-72fc454f19dc -->
 
-The query pipeline is the set of steps a database goes through between receiving your SQL and giving back the answer. It reads the text, checks it, works out a plan for getting the data and then runs that plan. Knowing these steps helps you understand why the same question can be fast one way and slow another.
+Lesson 05 stored the data two ways — so what happens to your SQL text in the moment before it touches any of those pages? The database reads the text, checks it, works out a plan for getting the data and then runs that plan. Knowing these steps helps you understand why the same question can be fast one way and slow another.
 
 ![One query's journey in five stages: SQL text is parsed into a tree, names are bound against the catalog, the tree is rewritten, a plan is chosen, and execution pulls rows out operator by operator.](images/db-06-pipeline-stages.svg)
 

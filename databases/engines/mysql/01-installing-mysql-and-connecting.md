@@ -4,7 +4,7 @@ id: 99aecddb-ae1d-46a8-ad41-7a744edc8f80
 
 # Installing MySQL and Connecting
 
-MySQL is a separate program running on your machine, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything?
+**MySQL is a free relational database that runs as a server program: your terminal, and later your backend app, connect to it over a network connection and send it SQL.**
 
 ## Before you start
 <!-- bite: 0c647083-9d9c-4751-997b-762b0e619850 -->
@@ -28,7 +28,7 @@ You do not need a programming language for this lesson.
 ## What MySQL is
 <!-- bite: 43b5533c-4605-454a-a168-686c9ce5aa6d -->
 
-**MySQL is a free relational database that runs as a server program: your terminal, and later your backend app, connect to it over a network connection and send it SQL.** On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The database it keeps is called `mama_put` in this subject, and the project it will hold is the Mama Put data layer: menu, customers, orders, payments and evening reports.
+MySQL is a separate program running on your machine, so how do you start it, prove it is the version you asked for, and talk to it without breaking anything? On your laptop it usually runs inside a container, which is a sealed box with its own files and settings, so starting, stopping and deleting it never touches the rest of your system. The database it keeps is called `mama_put` in this subject, and the project it will hold is the Mama Put data layer: menu, customers, orders, payments and evening reports.
 
 This subject teaches the ideas of the [[databases/index|databases subject]] from MySQL's side. The theory stays there; here you learn the commands, the type names, the traps and the exact words MySQL uses back at you.
 

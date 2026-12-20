@@ -4,7 +4,7 @@ id: 2b9f05bb-bbb1-4e82-8aa2-4aec4ffd6564
 
 # Replication and Scaling
 
-MySQL ships every committed change to replica servers in a binary log, so how far behind is a replica really, where does a global transaction identifier help, and what does a group majority actually guarantee?
+**Replication in MySQL is the primary server writing its committed changes to a binary log, with replicas reading that log and replaying the changes asynchronously, plus an optional group mode where a majority of members certifies transactions before they commit.**
 
 ## Before you start
 <!-- bite: 19c8ca49-c7a1-4bff-ab0c-b1012e76832e -->
@@ -25,7 +25,7 @@ You need:
 ## What replication in MySQL is
 <!-- bite: 61a2dfe1-1679-4848-a735-9b058ea7a42a -->
 
-**Replication in MySQL is the primary server writing its committed changes to a binary log, with replicas reading that log and replaying the changes asynchronously, plus an optional group mode where a majority of members certifies transactions before they commit.** The binary log is row-based by default in the 8 line: committed row changes travel, not the statements that produced them, so replicas apply the same effects without re-deciding nondeterministic functions. Each transaction can carry a global transaction identifier — a server-and-sequence stamp unique across the topology — so a replica can be pointed at the set it is missing instead of at one file name and byte offset.
+MySQL ships every committed change to replica servers in a binary log, so how far behind is a replica really, where does a global transaction identifier help, and what does a group majority actually guarantee? The binary log is row-based by default in the 8 line: committed row changes travel, not the statements that produced them, so replicas apply the same effects without re-deciding nondeterministic functions. Each transaction can carry a global transaction identifier — a server-and-sequence stamp unique across the topology — so a replica can be pointed at the set it is missing instead of at one file name and byte offset.
 
 ## Think of it like this
 <!-- bite: ceb9fab6-50c2-4db8-9ac6-4a9a8c9ad4d0 -->

@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a circuit breaker is
 <!-- bite: 63d35c88-0a5b-44bb-ad11-fdd44dedb0fe -->
 
-Part 1 made every call give up after 300 ms. But when the API is down for minutes, every call still waits its 300 ms and fails, and every one adds load. So how does a caller notice, stop calling for a while, and manage without? It's named after the switch in your house that cuts the power when something goes wrong, before the wires burn.
+Part 1 made every call give up after 300 ms. But when the API is down for minutes, every call still waits its 300 ms and fails, and every one adds load. So how does a caller notice, stop calling for a while, and manage without? A circuit breaker is named after the switch in your house that cuts the power when something goes wrong, before the wires burn.
 
 This is part 2 of 3. We build the breaker, decide what to do when a call fails anyway, and use the same habits for Paystack. Part 3 makes services prove who they are.
 

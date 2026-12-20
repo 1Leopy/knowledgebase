@@ -4,7 +4,7 @@ id: 67c5f3d0-6f79-4751-8ab4-e10401bf2da2
 
 # From a Backend
 
-The shell commands were honest, so what changes when application code — pooled sessions, parameterised Cypher and retries — is the thing knocking on Bolt?
+**Using Neo4j from a backend is sending the same Cypher through the official driver's sessions — pooled Bolt connections, read and write work units, parameters travelling beside the text — while every correctness property stays exactly where lessons 03 to 05 put it.**
 
 ## Before you start
 <!-- bite: 8632bacf-fa9f-4c19-aa52-659d2a80d460 -->
@@ -28,7 +28,7 @@ You need:
 ## What using Neo4j from a backend is
 <!-- bite: 1c6599f0-517b-42aa-89e1-e47541cb64bd -->
 
-**Using Neo4j from a backend is sending the same Cypher through the official driver's sessions — pooled Bolt connections, read and write work units, parameters travelling beside the text — while every correctness property stays exactly where lessons 03 to 05 put it.** The driver adds courtesy, not guarantees: a pool so connections are reused, `executeRead` for read work units and `executeWrite` for transactional writes with caller-visible retries on conflict, and result records you map by alias. It cannot make a scan a seek (lesson 04's index does), cannot make an unguarded `MERGE` race-safe (the unique constraint does), and cannot invent the cancelled filter you forgot in `WHERE`.
+The shell commands were honest, so what changes when application code — pooled sessions, parameterised Cypher and retries — is the thing knocking on Bolt? The driver adds courtesy, not guarantees: a pool so connections are reused, `executeRead` for read work units and `executeWrite` for transactional writes with caller-visible retries on conflict, and result records you map by alias. It cannot make a scan a seek (lesson 04's index does), cannot make an unguarded `MERGE` race-safe (the unique constraint does), and cannot invent the cancelled filter you forgot in `WHERE`.
 
 **Reference correction, stated in-lesson as required:** the folded reference's Node section teaches `session.writeTransaction(tx => tx.run(...))`. That is the older driver shape. Current `neo4j-driver` teaches **`session.executeWrite(...)`** (and `executeRead(...)` for reads), where the work function receives a transaction and must return its promise of results — the shape this lesson writes, with the older spelling named once as superseded and queued live. (Python's driver spells the same pair snake-case, `execute_write`/`execute_read`; modelled, likewise queued.)
 

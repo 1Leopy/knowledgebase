@@ -4,7 +4,7 @@ id: ac071a80-b386-43c6-9cf7-eb6081a1b0f6
 
 # Replication and Scaling
 
-Copies live on many equal nodes, so how does the ring place them, how does a new node take its share, and what repairs the copies a dead node missed?
+**Replication in Cassandra is placing each partition's copies on the next distinct nodes clockwise from its token owner, under a strategy the keyspace names: `NetworkTopologyStrategy` asks for a copy count per datacentre, and every node is seeded from the gossip ring with no primary to copy from.**
 
 ## Before you start
 <!-- bite: 3c82c74f-1407-4149-afed-47a58429d98e -->
@@ -25,7 +25,7 @@ You need:
 ## What replication in Cassandra is
 <!-- bite: 0886b3c0-3abb-4736-8093-e997239ab001 -->
 
-**Replication in Cassandra is placing each partition's copies on the next distinct nodes clockwise from its token owner, under a strategy the keyspace names: `NetworkTopologyStrategy` asks for a copy count per datacentre, and every node is seeded from the gossip ring with no primary to copy from.** Gossip is the membership chatter nodes use to learn who is up. Adding a node means choosing its tokens, streaming the ranges those tokens take over from surviving replicas, and serving reads as an equal peer, which is scaling out. Copies diverge while nodes are down, converge by hinted handoff for brief absences and by repair for everything else, and disagreeing cells reconcile by timestamp at read time, as lesson 05 taught.
+Copies live on many equal nodes, so how does the ring place them, how does a new node take its share, and what repairs the copies a dead node missed? Gossip is the membership chatter nodes use to learn who is up. Adding a node means choosing its tokens, streaming the ranges those tokens take over from surviving replicas, and serving reads as an equal peer, which is scaling out. Copies diverge while nodes are down, converge by hinted handoff for brief absences and by repair for everything else, and disagreeing cells reconcile by timestamp at read time, as lesson 05 taught.
 
 ## Think of it like this
 <!-- bite: 01f756ba-1836-49d8-b687-d4e477d19220 -->

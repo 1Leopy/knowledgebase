@@ -24,7 +24,7 @@ After this lesson you will be able to:
 ## What the notifications service is
 <!-- bite: 0f6de0e6-6f19-4e20-9098-41898d991470 -->
 
-Order 42 is paid, the event is in the stream, and a durable consumer is reading. Now the words have to happen: fetch Ada's email from the API, send her receipt exactly once (crashes permitting), and record that you did. What does the service that does this contain, and what must it never contain? It owns its database and its templates; it does not own customers or orders. The API's worker stopped sending receipts the moment this service started — that is the split from part 1, finished.
+Order 42 is paid, the event is in the stream, and a durable consumer is reading. Now the words have to happen: fetch Ada's email from the API, send her receipt exactly once (crashes permitting), and record that you did. What does the service that does this contain, and what must it never contain? The notifications service owns its database and its templates; it does not own customers or orders. The API's worker stopped sending receipts the moment this service started — that is the split from part 1, finished.
 
 This is part 4 of 4, and the steps keep the old lesson's numbering (6, 7, 8), so cross-references in earlier code still line up.
 

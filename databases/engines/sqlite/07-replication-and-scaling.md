@@ -4,7 +4,7 @@ id: 9f54aca3-1723-459d-a8f7-8ba2eee67d95
 
 # Replication and Scaling
 
-SQLite has no built-in replication, so how do you copy a database safely, seed a read copy, and stay honest about tools like Litestream that were not run here?
+**Replication in SQLite is not a feature of the engine; it is something you build around the file, with the backup API or filesystem discipline, because the engine itself never sends a changed page anywhere.**
 
 ## Before you start
 <!-- bite: 4a5df7fd-ff34-4e3d-a423-4cf8b2d2a8f4 -->
@@ -25,7 +25,7 @@ You need:
 ## What replication in SQLite is
 <!-- bite: cf02c149-42f8-4c51-8040-094eacc9c3c2 -->
 
-**Replication in SQLite is not a feature of the engine; it is something you build around the file, with the backup API or filesystem discipline, because the engine itself never sends a changed page anywhere.** There is no primary to promote, no replica lag counter to read, and no log shipping built in. What exists: one writer process can hand a consistent snapshot to a copy through the backup API, files can be copied when they are quiet or checkpointed, readers can share the file in WAL mode, and external tools can watch the wal and ship its frames. Everything beyond the first two is named honestly below as modelled or not run.
+SQLite has no built-in replication, so how do you copy a database safely, seed a read copy, and stay honest about tools like Litestream that were not run here? There is no primary to promote, no replica lag counter to read, and no log shipping built in. What exists: one writer process can hand a consistent snapshot to a copy through the backup API, files can be copied when they are quiet or checkpointed, readers can share the file in WAL mode, and external tools can watch the wal and ship its frames. Everything beyond the first two is named honestly below as modelled or not run.
 
 ## Think of it like this
 <!-- bite: c32683f7-0237-4fa1-b4fa-4764b0a812ba -->

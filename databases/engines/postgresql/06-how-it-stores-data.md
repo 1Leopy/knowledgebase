@@ -4,7 +4,7 @@ id: 09f2b334-2065-4b65-93b6-47499183d2c8
 
 # How It Stores Data
 
-PostgreSQL writes every change to a log before it trusts memory, so how do heap pages, the WAL, checkpoints and VACUUM divide the work of keeping data safe and small?
+**Storage in PostgreSQL is three cooperating parts: the heap, where rows live in 8192-byte pages in write order; the write-ahead log (WAL), an append-only record of every change, written and flushed before the commit is acknowledged; and checkpointing plus VACUUM, the background work that writes dirty pages to disk and reclaims space from dead row versions.**
 
 ## Before you start
 <!-- bite: 431c2482-1615-4b51-a6d2-b39f9dd507e4 -->
@@ -25,7 +25,7 @@ You need:
 ## What storage in PostgreSQL is
 <!-- bite: 326c716b-063a-4f95-8a90-c19d82f2eccb -->
 
-**Storage in PostgreSQL is three cooperating parts: the heap, where rows live in 8192-byte pages in write order; the write-ahead log (WAL), an append-only record of every change, written and flushed before the commit is acknowledged; and checkpointing plus VACUUM, the background work that writes dirty pages to disk and reclaims space from dead row versions.** A log sequence number, or LSN, names a byte position in the WAL, so "how much log did that make" is a subtraction. Updates never overwrite a row in place for other readers: the old version stays until no snapshot can see it, and VACUUM is what eventually marks that space free.
+PostgreSQL writes every change to a log before it trusts memory, so how do heap pages, the WAL, checkpoints and VACUUM divide the work of keeping data safe and small? A log sequence number, or LSN, names a byte position in the WAL, so "how much log did that make" is a subtraction. Updates never overwrite a row in place for other readers: the old version stays until no snapshot can see it, and VACUUM is what eventually marks that space free.
 
 ## Think of it like this
 <!-- bite: a1305595-a7b0-4b65-ba30-b0d9ac2f9b9a -->

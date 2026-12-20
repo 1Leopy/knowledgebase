@@ -23,7 +23,7 @@ After this lesson you will be able to:
 ## What "stateless" really means
 <!-- bite: 550bde14-eb18-4875-9a3e-b819fc076be2 -->
 
-Three API copies are running, and the gateway shares requests between them. Then Prometheus shows the request rate jumping up and down like a heartbeat, although traffic is steady. Mama uploads a photo and it shows on one refresh and not the next. Somebody suggests "just run ten copies". What else in Mama Put quietly assumed there was only one? **It can still keep things in memory, like a cache, a breaker or a counter, as long as each copy having its own version is harmless.**
+Three API copies are running, and the gateway shares requests between them. Then Prometheus shows the request rate jumping up and down like a heartbeat, although traffic is steady. Mama uploads a photo and it shows on one refresh and not the next. Somebody suggests "just run ten copies". What else in Mama Put quietly assumed there was only one? **A stateless service can still keep things in memory, like a cache, a breaker or a counter, as long as each copy having its own version is harmless.**
 
 So "is it stateless?" isn't one question. For each thing a copy holds, ask: if three copies each have their own, does any customer get a wrong answer? If not, leave it. If so, move it somewhere they share.
 
