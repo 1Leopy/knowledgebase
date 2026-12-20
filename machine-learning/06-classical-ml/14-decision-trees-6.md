@@ -4,7 +4,7 @@ id: e8b19bd2-f703-4030-9a13-9aed746c9049
 
 # Decision Trees 6: The Weekend Decision, Growing the Branches
 
-Decision Trees 5 chose the root with Gini. But what about the branch that is still mixed? We repeat the steps until every leaf is pure.
+**Growing the branches means repeating the same steps on just the rows of each mixed branch until every leaf holds one decision.**
 
 ## Before you start
 <!-- bite: 9eb170a3-80e1-444f-9ebd-a337eaaf2bfa -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What growing the branches means
 <!-- bite: 40f704dc-6b96-416f-b6e9-4261e211a256 -->
 
-Decision Trees 5 chose the root, Parent. Parent = Yes is already a leaf, but Parent = No still mixes four different decisions. So we repeat the same steps on just those rows, and again on any branch that is still mixed, until every leaf holds one decision.
+Decision Trees 5 chose the root with Gini. But what about the branch that is still mixed? We repeat the steps until every leaf is pure. Decision Trees 5 chose the root, Parent. Parent = Yes is already a leaf, but Parent = No still mixes four different decisions.
 
 Next: the Parent = No branch, then the Windy branch, then the final tree.
 

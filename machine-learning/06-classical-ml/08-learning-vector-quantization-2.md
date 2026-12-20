@@ -4,7 +4,7 @@ id: 7da2b07e-c72b-45fd-a9e5-d563493b7454
 
 # Learning Vector Quantization 2: More Training Steps and Predicting
 
-Learning Vector Quantization 1 worked one step where the winner had the right class. But what happens when it has the wrong class, step after step?
+**LVQ training moves the winning prototype towards a point of its own class and away from a point of another class, with a learning rate α that shrinks step by step.**
 
 ## Before you start
 <!-- bite: 4838a426-d99b-4007-9d3c-6abd50ca58a8 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What more training steps look like
 <!-- bite: 5fb3fa3a-0bf6-4632-919a-7f364418780b -->
 
-Learning Vector Quantization 1 worked one step where the winner had the right class. Real training meets every case: winners of the wrong class, step after step with α shrinking, and more than two features. The rule never changes; only the numbers do. Then the trained prototypes are used to classify.
+Learning Vector Quantization 1 worked one step where the winner had the right class. But what happens when it has the wrong class, step after step? Real training meets every case: winners of the wrong class, step after step with α shrinking, and more than two features. The rule never changes; only the numbers do. Then the trained prototypes are used to classify.
 
 Quick reminder before we start: α is the learning rate from [[machine-learning/06-classical-ml/07-learning-vector-quantization-1|Learning Vector Quantization 1]], the small number that sets how far each move goes.
 

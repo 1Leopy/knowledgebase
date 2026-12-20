@@ -4,7 +4,7 @@ id: d9e1f26e-ab36-4302-a7eb-52d6ed7bf5e3
 
 # Decision Trees 1: The Tree and Entropy
 
-KNN decides by distance. But what if a model decided by asking questions, one after another? That's a decision tree.
+**A decision tree is a non-parametric supervised learning algorithm, used for both classification and regression, that learns a hierarchy of if/else questions leading to a decision.**
 
 ## Before you start
 <!-- bite: f448c51b-02eb-4bf7-a2f4-198f48d40e39 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a decision tree is
 <!-- bite: b4f01f74-84a9-4d80-9b09-b7d74478cb9b -->
 
-A decision tree is a non-parametric supervised learning algorithm, which is utilized for both classification and regression tasks. It has a hierarchical tree structure which consists of a root node, branches, internal nodes and leaf nodes. They learn a hierarchy of if/else questions leading to a decision.
+KNN decides by distance. But what if a model decided by asking questions, one after another? That's a decision tree. It has a hierarchical tree structure which consists of a root node, branches, internal nodes and leaf nodes.
 
 KNN makes decisions using distance. A decision tree uses a different idea: it asks questions about the features, one after the other.
 

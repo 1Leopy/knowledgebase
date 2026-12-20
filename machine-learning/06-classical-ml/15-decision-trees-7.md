@@ -4,7 +4,7 @@ id: 1231abaa-7146-4b2e-a3d1-25251d7cd225
 
 # Decision Trees 7: Entropy, Information Gain and Gini on the Same Data
 
-We now have two ways to pick a split, entropy and Gini. But do they agree? Let's use both on the same data.
+**Entropy and Gini are two ways of measuring how mixed a node is, so either can choose a tree's splits.**
 
 ## Before you start
 <!-- bite: 8d3ccad9-f0eb-4f2c-a3f3-39b2e19876f7 -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 - say which direction (highest or smallest) wins for each;
 - explain why the two methods usually agree.
 
-## What we are comparing
+## What entropy and Gini compare
 <!-- bite: df75be08-27b9-43b6-ad72-a5134047b2f4 -->
 
-This lesson uses both methods on the same small dataset, so we can compare them. This is how to compute Entropy, Information Gain and Gini Index.
+We now have two ways to pick a split, entropy and Gini. But do they agree? Let's use both on the same data. This is how to compute Entropy, Information Gain and Gini Index.
 
 Next: the data, then entropy and information gain, then the Gini Index.
 

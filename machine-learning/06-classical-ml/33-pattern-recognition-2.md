@@ -4,7 +4,7 @@ id: 380b91da-5a66-4022-a351-adc16ce4d7ca
 
 # Pattern Recognition 2: The Four Phases and Statistical Models
 
-A pattern-recognition system goes through four phases, and a statistical model such as the nearest-mean classifier learns from averages and probability.
+**A pattern-recognition system goes through four phases, and a statistical model such as the nearest-mean classifier learns from averages and probability.**
 
 ## Before you start
 <!-- bite: d34eae74-077d-4e93-ba10-305c0dac6e16 -->
@@ -18,7 +18,7 @@ After this lesson you will be able to:
 3. describe statistical models, with their advantages and disadvantages;
 4. classify a new example by hand with a minimum-distance (nearest-mean) classifier, with two or three classes, and find its boundary.
 
-## What this lesson covers
+## What the phases and model families are
 <!-- bite: bc594927-f673-46ab-a0cd-bc2e5120b7a1 -->
 
 Pattern Recognition 1 gave you the steps for *building* a pattern-recognition system. The process also has **phases** of the process, which follow the system from raw data all the way to being used for real. And in step 3, model choice, there are three broad families of model to choose from.

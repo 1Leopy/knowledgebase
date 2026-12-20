@@ -4,7 +4,7 @@ id: 7137f8ca-0af6-4700-aca8-5bb3255a981e
 
 # Transfer Learning
 
-Transfer learning starts from a model already trained on a big dataset, instead of from zero.
+**Transfer learning starts from a model already trained on a big dataset, instead of from zero.**
 
 ## What transfer learning is
 <!-- bite: 691bbdb7-c3da-4cbc-b600-7c5f2ab364ac -->

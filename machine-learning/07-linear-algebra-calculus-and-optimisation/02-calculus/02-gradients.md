@@ -4,7 +4,7 @@ id: 3c50cbce-1b3b-44f2-87c4-31c1aa5ac001
 
 # Gradients
 
-A gradient is the derivative for a function with many inputs.
+**A gradient is the derivative for a function with many inputs.**
 
 ## What a gradient is
 <!-- bite: 6156df7c-7a84-4e18-890a-88f83191aef5 -->

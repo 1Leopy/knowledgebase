@@ -4,7 +4,7 @@ id: 2758d4f4-9c70-41d7-be93-224f3e61d63f
 
 # Clustering 1: Grouping Data and K-Means
 
-Everything so far had labels to learn from. But what if there are none, and we just want groups? That's clustering.
+**Clustering is an unsupervised machine learning technique that groups similar data points together into clusters based on their characteristics, without using any labelled data.**
 
 ## Before you start
 <!-- bite: 67fee50c-8277-4232-98c6-13de63f37f6d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What clustering is
 <!-- bite: 94413a81-5277-4ad2-a3d5-f5e990c9af22 -->
 
-Clustering is an unsupervised machine learning technique that groups similar data points together into clusters (groups) based on their characteristics, without using any labeled data. The objective is to ensure that data points within the same cluster are more similar to each other than to those in different clusters, enabling the discovery of natural groupings and hidden patterns in complex datasets.
+Everything so far had labels to learn from. But what if there are none, and we just want groups? That's clustering. The objective is to ensure that data points within the same cluster are more similar to each other than to those in different clusters, enabling the discovery of natural groupings and hidden patterns in complex datasets.
 
 Earlier we saw that in unsupervised learning there are no known outputs, and one example was segmenting customers into groups. Clustering is the main technique for this.
 

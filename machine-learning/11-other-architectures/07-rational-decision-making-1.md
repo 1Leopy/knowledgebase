@@ -4,7 +4,7 @@ id: b4b37d28-11f6-4174-af09-6cc9dd563d7f
 
 # Rational Decision Making 1: Net Benefit and Marginal Analysis
 
-Rational decision making is choosing the best option on purpose, by weighing what each one costs against what it gives.
+**Rational decision making is choosing the best option on purpose, by weighing what each one costs against what it gives.**
 
 ## Before you start
 <!-- bite: 7d4048a0-369e-4ec4-be1c-f98d7b263c7a -->

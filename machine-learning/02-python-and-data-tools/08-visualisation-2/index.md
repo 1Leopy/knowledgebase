@@ -4,7 +4,7 @@ id: 992df499-b743-4bdb-88b5-72b3393051c9
 
 # Visualisation 2: seaborn and the EDA Loop
 
-Do hot days sell more jollof, or are hot days just dry days? seaborn and the EDA loop answer it.
+**seaborn is a Python library, built on matplotlib, that draws the usual data charts in one line each, and the EDA loop is the few charts you draw for every new table to look at it from several angles before you model it.**
 
 ## Before you start
 <!-- bite: 7569b1ab-4ba8-4f68-86b3-5de38771d7e2 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What seaborn and the EDA loop are
 <!-- bite: 3c92c33d-4b1d-415c-bafb-f934cad7606c -->
 
-**seaborn** is a Python library, built on matplotlib, that draws the usual data charts in one line each. You give it the DataFrame and the column names, and it does the grouping, colouring and legend for you.
+Do hot days sell more jollof, or are hot days just dry days? seaborn and the EDA loop answer it. You give it the DataFrame and the column names, and it does the grouping, colouring and legend for you.
 
 **EDA** stands for exploratory data analysis: looking at a dataset from several angles before you model it. In practice it's a loop of a few charts you draw for every new table. You saw it named in [[machine-learning/01-foundations-of-ml/04-types-of-learning-1|Types of Learning 1]] as step 5 of an ML project. This lesson draws those charts on Mama Put's data, and settles the heat question on the way.
 

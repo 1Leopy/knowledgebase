@@ -4,7 +4,7 @@ id: 21efb445-ce52-4705-b21c-84b065762857
 
 # Python for Data
 
-Every program in section 01 was Python, but we never stopped to look at the language itself. So what does Python look like when it's working with data?
+**Python for data is the way people use the Python language to load, clean, study and chart data.**
 
 ## Before you start
 <!-- bite: cd09aa90-4ba7-4d1b-a1e3-aa4cb33b630b -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What Python for data is
 <!-- bite: e811954d-2e67-4975-b7a0-0d959a09451f -->
 
-Python for data is the way people use the Python language to load, clean, study and chart data. Remember from [[machine-learning/01-foundations-of-ml/09-the-ml-toolkit/index|The ML Toolkit]] that Python is the glue: the heavy work happens in fast libraries underneath, and your Python just tells them what to do.
+Every program in section 01 was Python, but we never stopped to look at the language itself. So what does Python look like when it's working with data? Remember from [[machine-learning/01-foundations-of-ml/09-the-ml-toolkit/index|The ML Toolkit]] that Python is the glue: the heavy work happens in fast libraries underneath, and your Python just tells them what to do.
 
 So you don't need all of Python. You need a handful of habits that show up in almost every data script: lists and slices, comprehensions, dictionaries, unpacking and f-strings. This lesson teaches each one on Mama Put's first week.
 

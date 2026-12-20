@@ -4,7 +4,7 @@ id: a00cc136-fd79-4944-9c1f-a1c25b2fc4b3
 
 # Linear Models 2: Logistic Regression and Regularization
 
-Linear Models 1 predicted a number. But what if we want a class, like yes or no? That's logistic regression.
+**Logistic regression keeps a linear model's weighted sum but squeezes it into a probability, so it can predict a class; regularization is a penalty that stops the weights growing too big and fitting noise.**
 
 ## Before you start
 <!-- bite: 22b9cc8e-119f-4d4a-a248-a956880e3f91 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What logistic regression and regularization are
 <!-- bite: 8fc8221e-ac78-463e-8ca5-2f22f2b59880 -->
 
-Linear Models 1 predicted a number. Logistic regression keeps the same weighted sum but squeezes it into a probability, so it can predict a class. Regularization is a penalty that stops the weights growing too big and fitting noise.
+Linear Models 1 predicted a number. But what if we want a class, like yes or no? That's logistic regression. Linear Models 1 predicted a number.
 
 Next: logistic regression, then what linear models can't do, then regularization.
 

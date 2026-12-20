@@ -4,7 +4,7 @@ id: 3fcc187b-8223-48f5-8b9a-ab52fd835264
 
 # Optimization for AI/ML
 
-Optimization is how a model's numbers get adjusted during training.
+**Optimization is how a model's numbers get adjusted during training.**
 
 ## What optimization is
 <!-- bite: 8d55c7bc-fd7d-4439-bf3b-4f3c8943fa47 -->

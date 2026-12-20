@@ -4,7 +4,7 @@ id: 7632d626-7ddf-4321-8bda-2f655f8709ff
 
 # Validation and Tuning 1: Cross-Validation
 
-One train/test split can be lucky or unlucky. But how do we get a score we can trust? That's cross-validation.
+**Cross-validation is a way of evaluating a model that is more stable and thorough than one train/test split: it splits the data several ways and tests the model on each.**
 
 ## Before you start
 <!-- bite: 9b9de903-5d62-43b3-aaee-ec8e94946d07 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What cross-validation is
 <!-- bite: 7a6d892b-74e6-404d-a8b6-89f822dfba8b -->
 
-Cross-validation is a statistical method of evaluating generalization performance that is more stable and thorough than using a split into a training and a test set. It splits the data several ways and tests the model on each.
+One train/test split can be lucky or unlucky. But how do we get a score we can trust? That's cross-validation.
 
 Next: what goes wrong with a single train/test split.
 

@@ -4,7 +4,7 @@ id: 39ab129f-2e08-42f2-b02b-a8c189b6ac87
 
 # Neural Network Fundamentals 2: Forward Pass, Loss and Backpropagation
 
-A network learns by running data forward, measuring its mistake, and passing the blame backwards.
+**A network learns by running data forward, measuring its mistake, and passing the blame backwards.**
 
 ## Before you start
 <!-- bite: 4f2fd882-3b57-40ca-8d32-f00e91573fcc -->

@@ -4,7 +4,7 @@ id: 05ae479f-82ee-42d4-8c2c-8fe83c184f68
 
 # Missing Data & Cleaning
 
-Cleaning is fixing messy data before a model learns from it.
+**Cleaning is fixing messy data before a model learns from it.**
 
 ## Before you start
 <!-- bite: f37328b4-3daa-4bc3-912f-00b97ef18569 -->

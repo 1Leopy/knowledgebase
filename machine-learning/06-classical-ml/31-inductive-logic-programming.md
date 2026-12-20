@@ -4,7 +4,7 @@ id: 6e5f471a-10b4-4d81-b4c6-d6c36af749b1
 
 # Inductive Logic Programming (ILP)
 
-Every model so far learns from numbers in tables. But can a machine learn rules instead? That's inductive logic programming.
+**Inductive logic programming (ILP) is a part of machine learning that learns general rules from examples and background knowledge, written in logic, often Prolog.**
 
 ## Before you start
 <!-- bite: af45a0c4-aff7-4311-acf3-84cfbe4886b3 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What ILP is
 <!-- bite: 28db6999-6c53-4667-ab3a-2cc08821bdc0 -->
 
-Inductive Logic Programming is a subfield of machine learning that uses logic programming (often Prolog) to induce general rules (hypotheses) from examples and background knowledge, merging machine learning with logic programming. It uses First-Order logic to represent data, allowing for complex relational learning in domains like drug design, protein structure prediction, and Semantic Web.
+Every model so far learns from numbers in tables. But can a machine learn rules instead? That's inductive logic programming. It uses First-Order logic to represent data, allowing for complex relational learning in domains like drug design, protein structure prediction, and Semantic Web.
 
 So far, the models we met learn from numbers in tables. ILP learns rules instead.
 

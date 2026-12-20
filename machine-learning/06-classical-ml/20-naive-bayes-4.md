@@ -4,7 +4,7 @@ id: e0702884-1b91-47a9-a702-fe4533fe4a29
 
 # Naive Bayes 4: The Spam Filter in scikit-learn
 
-Naive Bayes 3 did the counting and multiplying by hand. But how do you do it in code? Two scikit-learn classes do it.
+**`CountVectorizer` and `MultinomialNB` are the two scikit-learn classes for naive Bayes on text: the first turns text into word counts, the second learns the probabilities and multiplies them.**
 
 ## Before you start
 <!-- bite: b3fdad99-d47e-4c0a-930a-16f82a67a1ee -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 - build the spam filter in scikit-learn and read every line of it;
 - say where multinomial naive Bayes shines and where it falls short.
 
-## What the code does
+## What CountVectorizer and MultinomialNB are
 <!-- bite: 916d7d27-f743-4c4e-a7aa-221975cba470 -->
 
-Naive Bayes 3 did the counting and multiplying by hand. scikit-learn does the same two jobs with two classes: `CountVectorizer` turns text into word counts, and `MultinomialNB` learns the probabilities and multiplies them. Its answers match the hand ones.
+Naive Bayes 3 did the counting and multiplying by hand. But how do you do it in code? Two scikit-learn classes do it. Naive Bayes 3 did the counting and multiplying by hand. Its answers match the hand ones.
 
 Next: the five-step procedure, then the code.
 

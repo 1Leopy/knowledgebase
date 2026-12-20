@@ -4,7 +4,7 @@ id: cf0971df-897a-4fdf-bf8c-d52358ab5e38
 
 # Clustering 3: Choosing k and Checking Cluster Quality
 
-Clustering has no right answers to check against. But then how do we choose k, or know the clusters are any good?
+**Checking clusters means choosing k and judging the groups without labels, using the elbow method and the silhouette score.**
 
 ## Before you start
 <!-- bite: f609ed30-b19a-4f04-827c-9313b8351dfc -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 - calculate the silhouette value of a point, from given distances or from raw points, and read the silhouette score;
 - name other ways to check that clusters are real and useful.
 
-## What we need to check
+## What checking clusters means
 <!-- bite: 10c3d033-4f30-4b24-afca-25b2f3bf4a10 -->
 
-K-Means needs us to choose k (the number of clusters) before we start, and clustering has no correct answers to compare with, because the data has no labels. So we use two common tools.
+Clustering has no right answers to check against. But then how do we choose k, or know the clusters are any good? K-Means needs us to choose k (the number of clusters) before we start, and clustering has no correct answers to compare with, because the data has no labels. So we use two common tools.
 
 Next: the elbow method for choosing k, then the silhouette score for judging the clusters.
 

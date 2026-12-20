@@ -4,7 +4,7 @@ id: 51d16908-8469-4b82-bbb5-37c416caac98
 
 # Self-Organising Systems 1: Order Without a Boss
 
-A self-organising system is one where order appears on its own, from parts reacting to their neighbours.
+**A self-organising system is one where order appears on its own, from parts reacting to their neighbours.**
 
 ## Before you start
 <!-- bite: c6fb1008-ab4d-412b-8969-6dac23863c8d -->

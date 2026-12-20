@@ -4,7 +4,7 @@ id: 424dc7e1-3f2f-4b52-bd05-31b45326bb11
 
 # Rational Decision Making 2: The Six-Step Model
 
-The rational decision making model is a six-step recipe for choosing well when you care about several things at once.
+**The rational decision making model is a six-step recipe for choosing well when you care about several things at once.**
 
 ## Before you start
 <!-- bite: eb322eac-6dbb-40ad-a29b-453a7c618ded -->

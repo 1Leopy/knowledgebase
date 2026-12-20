@@ -4,7 +4,7 @@ id: a0183ca2-3cb3-47a6-aa25-d066986e9efd
 
 # Chain Rule (and Backpropagation)
 
-The chain rule finds the derivative of functions chained one after another.
+**The chain rule finds the derivative of functions chained one after another.**
 
 ## What the chain rule is
 <!-- bite: 77323afe-56df-49e6-8178-1b882aa474cc -->

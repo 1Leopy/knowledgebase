@@ -4,7 +4,7 @@ id: d932c93f-8218-4b49-a215-37f5d92c5a8d
 
 # K-Nearest Neighbours 4: Strengths, Weaknesses and Choosing K
 
-We can now use KNN for classes and for numbers. But when is it a good choice, and how do you choose K?
+**KNN's strengths and costs both come from keeping every training example: it needs no training, but every prediction has to search them all.**
 
 ## Before you start
 <!-- bite: ab83b6df-4a5e-42d8-9b83-99c4ec2eb58d -->
@@ -16,10 +16,10 @@ After this lesson you will be able to:
 - give KNN's two main parameters and its strengths and weaknesses;
 - say how K and the number of features affect KNN.
 
-## What this part covers
+## What KNN's strengths and costs are
 <!-- bite: 551929c6-9fbd-4fcf-92ff-d4f95e72976c -->
 
-KNN is an instance-based learner ([[machine-learning/06-classical-ml/01-instance-based-learning|Instance-Based Learning]]): it keeps every training example and does all its work when a question arrives. That explains both its strengths and its costs.
+We can now use KNN for classes and for numbers. But when is it a good choice, and how do you choose K? KNN is an instance-based learner ([[machine-learning/06-classical-ml/01-instance-based-learning|Instance-Based Learning]]): it keeps every training example and does all its work when a question arrives. That explains both its strengths and its costs.
 
 Next: KNN's parameters, strengths and weaknesses, then how to choose K.
 

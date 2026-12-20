@@ -4,7 +4,7 @@ id: eeb6f2c1-d58c-4182-877a-0de059063c1d
 
 # Reinforcement Learning
 
-Reinforcement learning is training by trial and error, with rewards.
+**Reinforcement learning is a way of training a computer by trial and error, where it gets rewards for good actions and learns to collect as many rewards as it can.**
 
 ## Before you start
 <!-- bite: 0833eef1-42c7-4373-b43e-6512f615e463 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What reinforcement learning is
 <!-- bite: 257f0e8f-ed20-41d7-b02a-da870aefa163 -->
 
-Reinforcement learning is a way of training a computer by trial and error, where it gets rewards for good actions and learns to collect as many rewards as it can. There is no list of correct answers, only feedback after each try. It is how computers learned to beat people at games like chess and Go, and it is also used to make chatbots more helpful.
+There is no list of correct answers, only feedback after each try. It is how computers learned to beat people at games like chess and Go, and it is also used to make chatbots more helpful.
 
 Next: learning from reward in more detail, then the main approaches.
 

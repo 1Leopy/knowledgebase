@@ -4,7 +4,7 @@ id: 9f4827cf-51a1-42a5-aa6d-e5286a781b79
 
 # NumPy 1: Arrays and Vectorisation
 
-In the last lesson, Python worked through the week's 7 numbers one at a time. That won't do for two years of days. So what does NumPy do differently?
+**NumPy is a Python library for storing long lists and grids of numbers, and doing maths on all of them at once.**
 
 ## Before you start
 <!-- bite: 6d8bed63-1853-4956-a8d5-bff5c4cde4b4 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What NumPy is
 <!-- bite: bc4343b0-1130-4f9f-812a-728bbcd47ff8 -->
 
-NumPy is a Python library for storing long lists and grids of numbers, and doing maths on all of them at once. You met it briefly in [[machine-learning/01-foundations-of-ml/09-the-ml-toolkit/index|The ML Toolkit]], where one `*` multiplied 731 days by ₦1,500.
+In the last lesson, Python worked through the week's 7 numbers one at a time. That won't do for two years of days. So what does NumPy do differently? You met it briefly in [[machine-learning/01-foundations-of-ml/09-the-ml-toolkit/index|The ML Toolkit]], where one `*` multiplied 731 days by ₦1,500.
 
 Almost every data tool in Python sits on NumPy: pandas keeps its columns in NumPy arrays, scikit-learn turns your table into one before it learns, and a photo on your phone is a grid of numbers just like it. This lesson shows what an array is, and why it's so much faster than a list.
 

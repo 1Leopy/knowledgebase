@@ -4,7 +4,7 @@ id: 17719b04-b039-435d-8710-1f502ee7fe50
 
 # NumPy 2: Masks, Axes and Broadcasting
 
-Mama Put's 731 days are now one long array. But her questions are about rainy days, and about Mondays against Saturdays. How do you ask those of an array?
+**Masks, axes and broadcasting are the three NumPy ideas you'll use most after vectorising: picking items by a condition, working along rows or columns, and doing maths between arrays of different shapes.**
 
 ## Before you start
 <!-- bite: d5a516cc-c2fd-495b-9319-568333ebbe97 -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What masks, axes and broadcasting are
 <!-- bite: 749fc66e-05d7-4653-91a9-c54fe8341455 -->
 
-These are the three NumPy ideas you'll use most after vectorising.
+Mama Put's 731 days are now one long array. But her questions are about rainy days, and about Mondays against Saturdays. How do you ask those of an array?
 
 A **mask** is a True/False array used to pick elements: "only the rainy days". An **axis** is a direction in a table of numbers, so you can add up "down each column" or "across each row". **Broadcasting** is NumPy's rule for doing maths between arrays of different shapes, like a whole table minus one row.
 

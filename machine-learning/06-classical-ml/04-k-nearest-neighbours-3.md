@@ -4,7 +4,7 @@ id: 0bf37d32-1718-4457-aa0d-39e5b9101ce9
 
 # K-Nearest Neighbours 3: Predicting Numbers
 
-So far KNN has voted on a class. But what if the answer is a number, like a price? That's KNN regression.
+**K-neighbours regression predicts a number by averaging the outcomes of the K closest training examples.**
 
 ## Before you start
 <!-- bite: ef2bace4-b5b4-4e8a-a25e-aaa34e1b652d -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What KNN regression is
 <!-- bite: 7bed4915-59a4-494b-8d53-a11b96865ca3 -->
 
-K-neighbours regression predicts a number by averaging the outcomes of the K closest training examples. It is the same KNN from part 1, except the neighbours are averaged instead of voting.
+So far KNN has voted on a class. But what if the answer is a number, like a price? That's KNN regression. It is the same KNN from part 1, except the neighbours are averaged instead of voting.
 
 Next: KNN regression in more detail, four worked examples, and how to score it with R².
 

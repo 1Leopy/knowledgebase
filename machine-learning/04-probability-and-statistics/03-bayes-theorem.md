@@ -4,7 +4,7 @@ id: 89218a77-9e66-462b-8440-a21af3233e03
 
 # Conditional Probability & Bayes' Theorem
 
-Conditional probability is the probability of A, given that B happened.
+**Conditional probability is the probability of A, given that B happened.**
 
 ## What conditional probability is
 <!-- bite: 50ac3b06-aeb9-4e97-9364-db4411798d19 -->

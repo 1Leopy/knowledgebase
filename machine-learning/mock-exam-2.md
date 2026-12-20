@@ -7,7 +7,9 @@ choose: 4
 
 # Machine Learning Mock Exam 2
 
-A full practice paper in the format of the real SSG 535 exam, with new questions. Take it after Mock 1, when you've finished the classic models and model evaluation (sections 05 and 06), closed book, on paper, with a calculator, in one go.
+**Mock exam 2 is a full practice paper in the format of the real SSG 535 exam, with new questions.**
+
+Take it after Mock 1, when you've finished the classic models and model evaluation (sections 05 and 06), closed book, on paper, with a calculator, in one go.
 
 **Instructions:** there are **6 questions**. Answer **any 4**. Each question carries 15 marks, so the paper is out of **60 marks**. Time allowed: **2 hours**; a mock exam can't be paused. Show your working: most of the marks are for the steps, not the final number. The worked answers and marking scheme open after you hand in; mark yourself against them honestly.
 

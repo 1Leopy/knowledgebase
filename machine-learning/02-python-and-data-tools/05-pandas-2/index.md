@@ -4,7 +4,7 @@ id: fca5af43-0e29-4d4a-9789-25b78bdd893e
 
 # pandas 2: New Columns and groupby
 
-How do you make new columns, and answer one question for every group of days at once?
+**A new column is one you work out from the columns you have, and groupby answers one question for every group of rows at once.**
 
 ## Before you start
 <!-- bite: b5979111-bd20-4286-ae67-8bf81cc219ab -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What new columns and groupby are
 <!-- bite: 277a5706-6191-4ff7-aa4f-c43252d89303 -->
 
-A **new column** is one you work out from the columns you have: takings from plates, the month from the date. In pandas you write it once, for the whole column, with vectorised maths, just like NumPy.
+How do you make new columns, and answer one question for every group of days at once? New columns are things like takings from plates, the month from the date. In pandas you write it once, for the whole column, with vectorised maths, just like NumPy.
 
 **groupby** answers one question for every group at once: "what's the average for each weekday?", "how many rainy days in each month?". It's the most useful single tool in pandas, and most of what people call "analysis" is a groupby.
 

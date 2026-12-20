@@ -4,7 +4,7 @@ id: bde5f47a-d397-4fc6-9e0a-863659c175eb
 
 # Naive Bayes 3: Classifying Emails by Hand
 
-Naive Bayes 2 turned emails into word counts. But how do the counts classify a new email? We multiply probabilities, by hand.
+**Classifying by hand means turning word counts into probabilities and multiplying them, exactly as the model does, to decide a new email's class.**
 
 ## Before you start
 <!-- bite: b8769bf6-bf97-47f3-b6ed-7e9bbf739041 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What classifying by hand means
 <!-- bite: 45938e60-1d12-4c38-82f6-178cdfa68ff9 -->
 
-Naive Bayes 2 turned the six emails into word counts. Now the counts become two kinds of probability, and multiplying them classifies a new email. We do it for four emails, exactly the way the model does.
+Naive Bayes 2 turned emails into word counts. But how do the counts classify a new email? We multiply probabilities, by hand. Naive Bayes 2 turned the six emails into word counts. Now the counts become two kinds of probability, and multiplying them classifies a new email. We do it for four emails, exactly the way the model does.
 
 Next: the formula in words, then the steps.
 

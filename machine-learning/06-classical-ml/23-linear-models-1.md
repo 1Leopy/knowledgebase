@@ -4,7 +4,7 @@ id: cdcae978-c828-4db6-b1f9-830a9252bcd2
 
 # Linear Models 1: Linear Regression and Least Squares
 
-Our models so far used distance, questions and probability. But what is the simplest model of all? A weighted sum of the features: a linear model.
+**A linear model makes its prediction from a weighted sum of the features.**
 
 ## Before you start
 <!-- bite: 3c3bad11-c551-4a07-bc44-c502e4a1d0bd -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What a linear model is
 <!-- bite: d1a46677-fff4-4c01-8fe7-93c43a63ff6c -->
 
-A linear model makes its prediction from a weighted sum of the features. It is the simplest kind of model, and it is the starting point for the Kernel Machines section that follows, which begins by saying that simple linear models fail when the data cannot be separated by a straight line.
+Our models so far used distance, questions and probability. But what is the simplest model of all? A weighted sum of the features: a linear model. It is the simplest kind of model, and it is the starting point for the Kernel Machines section that follows, which begins by saying that simple linear models fail when the data cannot be separated by a straight line.
 
 And here "weight" is back, from [[machine-learning/01-foundations-of-ml/02-what-is-a-model|What Is a Model]]. Just to remind you: a weight is one of the numbers a model learns, like the 71 and −15 in the Mama Put model. So a weighted sum means: multiply each feature by its weight, then add them all up.
 

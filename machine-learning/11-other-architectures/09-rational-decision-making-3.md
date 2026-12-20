@@ -4,7 +4,7 @@ id: f32dd9c5-f044-4229-a5ef-b26ee31c0717
 
 # Rational Decision Making 3: Limits, Scales and Weights
 
-The model is only as good as its criteria, its scale and its weights.
+**Testing a rational decision means checking what the numbers miss, what happens when the scale runs the other way, and how much the weights decide.**
 
 ## Before you start
 <!-- bite: bce4f24f-8c7e-4bc0-9e97-3086385943bb -->
@@ -18,10 +18,10 @@ After this lesson you will be able to:
 - show how a change of weights can change the winner;
 - link the model to rational agents in AI.
 
-## What this part covers
+## What testing the answer means
 <!-- bite: b02ee588-2540-43e5-ac85-003b6633593f -->
 
-Rational Decision Making 2 followed one family through the six steps to a winner. This part tests that answer: what the numbers miss, what happens when the scale runs the other way, and how much the weights decide.
+The model is only as good as its criteria, its scale and its weights. Rational Decision Making 2 followed one family through the six steps to a winner.
 
 Next: what the numbers can't see.
 

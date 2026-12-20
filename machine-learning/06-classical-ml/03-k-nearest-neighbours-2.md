@@ -4,7 +4,7 @@ id: 7c818753-a24a-4b3a-9cde-dd2d7a769f04
 
 # K-Nearest Neighbours 2: Your First Model in scikit-learn
 
-In K-Nearest Neighbours 1 you did KNN by hand. But how do you do it in code? scikit-learn does every step in a few lines.
+**KNN in scikit-learn is the same steps you did by hand, measure the distances, take the K closest, vote, done for you by `KNeighborsClassifier`.**
 
 ## Before you start
 <!-- bite: cb88d883-7405-4c23-b86c-bfb249e17398 -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 - split data into a training and a test set, and say what `random_state` does;
 - build and score a first KNN model on the Iris dataset in scikit-learn.
 
-## What a first model is
+## What KNN in scikit-learn is
 <!-- bite: 5b9d93af-2fe5-42f6-8b3c-7d94011f8927 -->
 
-In K-Nearest Neighbours 1 you did KNN by hand: measure the distances, take the K closest, vote. scikit-learn does exactly the same steps for you. In this lesson you meet the pieces it needs (an estimator, the data as X and y, a training and a test set), then run a whole KNN model in one short file.
+In K-Nearest Neighbours 1 you did KNN by hand. But how do you do it in code? scikit-learn does every step in a few lines. In K-Nearest Neighbours 1 you did KNN by hand: measure the distances, take the K closest, vote. scikit-learn does exactly the same steps for you. In this lesson you meet the pieces it needs (an estimator, the data as X and y, a training and a test set), then run a whole KNN model in one short file.
 
 Next: building the model.
 

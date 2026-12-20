@@ -4,7 +4,7 @@ id: 21f66c6f-6a9e-4d5b-b349-1d7ad6de7254
 
 # Decision Trees 3: Play Tennis, Choosing the Root Node
 
-We now have information gain. But how do we use it to build a whole tree? That's ID3, worked by hand.
+**ID3 builds a decision tree by splitting, at every node, on the attribute with the highest information gain.**
 
 ## Before you start
 <!-- bite: 1aa03e6c-986c-41b8-8da3-18cc0c848f31 -->
@@ -17,10 +17,10 @@ After this lesson you will be able to:
 - calculate the information gain of every attribute from its count table;
 - choose the root node and say which branches are already finished.
 
-## What we are building
+## What ID3 is
 <!-- bite: ae3e09e7-3e11-4760-89e7-97ead816f826 -->
 
-This lesson starts building a whole decision tree by hand with ID3. At every node, we find the information gain of each attribute and split on the one with the highest information gain. Here we do it for the first node, the root.
+We now have information gain. But how do we use it to build a whole tree? That's ID3, worked by hand. Here we do it for the first node, the root.
 
 ID3 is back from [[machine-learning/06-classical-ml/09-decision-trees-1|Decision Trees 1]]. In case it's faded: ID3 is the tree-building method that picks each question by information gain, the highest gain wins.
 

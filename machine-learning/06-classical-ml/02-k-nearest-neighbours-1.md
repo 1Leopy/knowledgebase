@@ -4,7 +4,7 @@ id: 37f13a4d-8388-4ae1-80a5-c47be5b7e1ba
 
 # K-Nearest Neighbours 1: Predicting from the Closest Points
 
-An instance-based learner keeps every example. But how does it predict with them? The simplest answer is KNN.
+**KNN (k-nearest neighbours) predicts for a new point by finding the closest points in the training data and letting them decide.**
 
 ## Before you start
 <!-- bite: 1adc21c7-1c23-40ef-a22b-e6b90d54a635 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What KNN is
 <!-- bite: 4e199812-ac7a-4c40-860f-50191c40a438 -->
 
-The KNN algorithm is arguably the simplest machine learning algorithm. To make a prediction for a new data point, the algorithm finds the closest data point in the training dataset.
+An instance-based learner keeps every example. But how does it predict with them? The simplest answer is KNN. The KNN algorithm is arguably the simplest machine learning algorithm. To make a prediction for a new data point, the algorithm finds the closest data point in the training dataset.
 
 KNN is our first supervised algorithm. It can do both types of supervised learning we saw earlier, classification and regression.
 

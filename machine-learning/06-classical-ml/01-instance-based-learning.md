@@ -4,7 +4,7 @@ id: 20acd03a-309a-40a4-9779-148106ec37a0
 
 # Instance-Based Learning
 
-Most models we've met squeeze the data into a rule and throw the data away. But what if a learner kept the data itself? That's instance-based learning.
+**Instance-based learning keeps every training example and does nothing until a new question arrives, instead of squeezing the data into a rule.**
 
 ## Before you start
 <!-- bite: e93430fe-e4b3-4f6c-9289-d5a22b6ad9d1 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What instance-based learning is
 <!-- bite: fd54e617-eb28-489b-a99c-c120a3df05ee -->
 
-Most learners you have met so far study the training data once and squeeze it into a model, such as a line or a set of rules, and then throw the data away. An instance-based learner does the opposite. It keeps every training example and does nothing until a new question arrives. Then it looks for the stored examples most like the question and answers from them.
+Most models we've met squeeze the data into a rule and throw the data away. But what if a learner kept the data itself? That's instance-based learning. Most learners you have met so far study the training data once and squeeze it into a model, such as a line or a set of rules, and then throw the data away. An instance-based learner does the opposite. Then it looks for the stored examples most like the question and answers from them.
 
 Next: the idea in full, its three key characteristics, how it works step by step, and what it is good and bad at.
 

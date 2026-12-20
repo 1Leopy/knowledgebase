@@ -4,7 +4,7 @@ id: c6321b49-d9eb-437b-a48b-21e96bf9f150
 
 # Pattern Recognition 1: What It Is and the Steps
 
-Pattern recognition is the ability to classify patterns in data and in the environment: finding similarities, trends and regularities, and putting things into categories.
+**Pattern recognition is the ability to classify patterns in data and in the environment: finding similarities, trends and regularities, and putting things into categories.**
 
 ## Before you start
 <!-- bite: 5d4efb29-f24a-44f3-b5a6-217c7a41a202 -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What pattern recognition is
 <!-- bite: 67f7852e-f886-4a38-963c-c43956eae475 -->
 
-Put formally: pattern recognition is the ability to classify patterns in data and the environment, and it's a fundamental cognitive skill in humans.
+Pattern recognition is a fundamental cognitive skill in humans.
 
 You do it all day. You recognise a friend's face across a busy market, a song from its first two notes, your mother's handwriting on an envelope, the sound of your own phone's ringtone in a room full of phones. In each case your brain finds a **pattern**, a set of regularities, and matches it to something it already knows.
 

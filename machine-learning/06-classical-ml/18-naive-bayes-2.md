@@ -4,7 +4,7 @@ id: 8f586509-f318-49ab-ae86-bb24fddf91a2
 
 # Naive Bayes 2: Multinomial Naive Bayes and the Bag of Words
 
-Naive Bayes 1 named three kinds. But how does the one for text actually work? It counts words.
+**Multinomial naive Bayes is a word frequency counter joined to the Bayes probability rule.**
 
 ## Before you start
 <!-- bite: 5212160d-60b4-436c-b105-7836dc505fe0 -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What multinomial naive Bayes is
 <!-- bite: 1d3c8a02-fffc-4b9f-b358-c8b514280637 -->
 
-Multinomial naive Bayes is a **word frequency counter** joined to the **Bayes probability rule**. It counts how often each word appears in each category of text. Then, when a new message comes in, it uses those past word clues to predict which category the message belongs to.
+Naive Bayes 1 named three kinds. But how does the one for text actually work? It counts words. It counts how often each word appears in each category of text. Then, when a new message comes in, it uses those past word clues to predict which category the message belongs to.
 
 Remember the "naive" part from Naive Bayes 1? Here it means the model treats every word as completely independent of the others. "Free" and "cash" are just two separate clues, even though they love to appear together in spam. That is not true of real language, but the model still works well, and it makes the maths very simple.
 

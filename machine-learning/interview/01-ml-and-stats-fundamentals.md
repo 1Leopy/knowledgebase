@@ -5,6 +5,8 @@ kind: interview-bank
 
 # Machine Learning Interview Questions: ML and Statistics Fundamentals
 
+**Machine learning and statistics fundamentals are the ideas that let you reason about how a model behaves, not just call it.**
+
 These fundamentals come up even in AI-engineering interviews, because they test whether you can reason about how a model behaves rather than just call an API: why it overfits, why a high accuracy can mean nothing, how results leak, and why a model that tested well decays in production.
 
 ## Models and errors

@@ -4,7 +4,7 @@ id: 1493d13e-b8fe-45a0-a29d-85294493b9f7
 
 # Evaluation Metrics 1: The Confusion Matrix and Four Metrics
 
-We can build a model now. But how do we know if it is any good? That is what evaluation is about.
+**Evaluation is assessing how well a model performs on data it hasn't seen, using metrics like precision, recall and F1-score.**
 
 ## Before you start
 <!-- bite: be6fb5b3-d8dd-41b8-a615-8cb5f57cd8ba -->
@@ -20,7 +20,7 @@ After this lesson you will be able to:
 ## What evaluation is
 <!-- bite: a22c4640-e431-4dac-9e5c-77afcf0c8f4d -->
 
-Evaluation is the crucial process of assessing a model's performance, accuracy, and generalization capabilities on unseen data using metrics like precision, recall and F1-score. It involves techniques such as cross-validation and holdout methods to prevent overfitting and ensure reliability, ultimately enabling the selection of the best-performing model for deployment.
+We can build a model now. But how do we know if it is any good? That is what evaluation is about. It involves techniques such as cross-validation and holdout methods to prevent overfitting and ensure reliability, ultimately enabling the selection of the best-performing model for deployment.
 
 We have now seen many kinds of models. The next question is: how do we know if a model is any good? That is what evaluation is about. It connects back to generalization, because we want to know how the model does on data it has not seen.
 

@@ -4,7 +4,7 @@ id: 0288fc02-c972-4d6f-8d49-153cceb373d7
 
 # pandas 1: Series, DataFrames and Selecting
 
-pandas gives every column a name. So what is it, and how do you pick out the rows and columns you want?
+**pandas is a Python library for working with tables of data, the kind of rows and columns you see in a spreadsheet.**
 
 ## Before you start
 <!-- bite: 66b78263-39cb-4031-b606-32a1d5677b8a -->
@@ -22,7 +22,7 @@ After this lesson you will be able to:
 ## What pandas is
 <!-- bite: 471c46f5-011c-4af0-93e2-6be45b3de81b -->
 
-pandas is a Python library for working with tables of data, the kind of rows and columns you see in a spreadsheet. You use it to load a file, look at it, pick out the rows and columns you need, add new columns and add things up by group. If you've ever sorted or filtered a result sheet in Excel, pandas does the same jobs in code.
+pandas gives every column a name. So what is it, and how do you pick out the rows and columns you want? You use it to load a file, look at it, pick out the rows and columns you need, add new columns and add things up by group. If you've ever sorted or filtered a result sheet in Excel, pandas does the same jobs in code.
 
 Underneath, each column is a NumPy array, so everything from the last two lessons still works: vectorised maths, masks, `.sum()`. pandas adds names on top. This lesson is about the table itself and picking from it; the next two add columns, groups and joins.
 

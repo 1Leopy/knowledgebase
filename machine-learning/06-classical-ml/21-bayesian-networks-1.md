@@ -4,7 +4,7 @@ id: 653eb995-911d-4873-ba42-f71d171e19ad
 
 # Bayesian Networks 1: Nodes, Arcs and Bayes Theorem
 
-Naive Bayes looks at each feature on its own. But what if the variables affect each other? That's a Bayesian network.
+**A Bayesian network is a graphical model that represents the probabilistic relationships among variables.**
 
 ## Before you start
 <!-- bite: 0ec5014c-ebef-4e43-89b1-cc19eb364edc -->
@@ -21,7 +21,7 @@ After this lesson you will be able to:
 ## What a Bayesian network is
 <!-- bite: bb2060d5-27de-4cf9-bef7-39f6c388f4fe -->
 
-A Bayesian network is a graphical model that represents the probabilistic relationships among variables. It is used to handle uncertainty and make predictions or decisions based on probabilities.
+Naive Bayes looks at each feature on its own. But what if the variables affect each other? That's a Bayesian network. It is used to handle uncertainty and make predictions or decisions based on probabilities.
 
 Naive Bayes looks at each feature on its own. A Bayesian network goes further: it shows how the variables are connected to each other.
 

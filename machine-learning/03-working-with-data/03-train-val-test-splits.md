@@ -4,7 +4,7 @@ id: 86d5ab0d-6408-444b-a844-54619f967522
 
 # Train / Validation / Test Splits
 
-Splitting data means keeping some of it aside so you can test the model honestly.
+**Splitting data means keeping some of it aside so you can test the model honestly.**
 
 ## Before you start
 <!-- bite: 07330ca4-4373-4be5-aac3-9ddda2b557b7 -->

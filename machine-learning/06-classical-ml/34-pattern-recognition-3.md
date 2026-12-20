@@ -4,7 +4,7 @@ id: 3e489580-f783-4a9a-97dd-01bc720cb1e4
 
 # Pattern Recognition 3: Structural and Neural Models
 
-Besides statistical models, a pattern can be described by parts and rules (a structural model) or learned by a neural network.
+**Besides statistical models, a pattern can be described by parts and rules (a structural model) or learned by a neural network.**
 
 ## Before you start
 <!-- bite: b5c13c9f-ff7b-4961-8bf7-b659deb13426 -->

@@ -4,7 +4,7 @@ id: c83616f5-41da-451f-9928-75c8b6125af3
 
 # Convolutional Neural Networks (CNNs)
 
-A CNN is a neural network that scans an image in small patches with a shared filter.
+**A CNN is a neural network that scans an image in small patches with a shared filter.**
 
 ## What a CNN is
 <!-- bite: 1d93296e-a77e-47e8-b07e-e920795abf32 -->
