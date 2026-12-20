@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+ESB = "embedded/ssg-434-question-bank#"
+PAPERS.update({
+  "SSG 434": [("2023/24 exam", ESB + "2023/24 exam"), ("2023/24 test", ESB + "2023/24 test"),
+              ("2020/21 paper", ESB + "2020/21 paper")],
+})
