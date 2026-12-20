@@ -11,14 +11,12 @@ id: 6aed79fb-2326-4fda-b0f4-205e8360a6cf
 
 This subject lives in C: see [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
-
-One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
+By the end of this lesson you can:
 
 1. Say in your own words what libmicrohttpd is and how a request reaches your code.
 2. Explain when its smallness is the attraction.
 3. Distinguish it from the fuller framework built on top of it.
-4. Describe the planned route, and name the next step, 001.
+4. Describe the route, and name the next step, 001, which sets up the C toolchain, an editor and curl, the Mama Put project, and the PostgreSQL image, each with a check that it works.
 
 ## What libmicrohttpd is
 <!-- bite: ab225502-4f9d-4f01-8254-b0de29279d7b -->
@@ -28,6 +26,8 @@ There is no separate server program to run beside yours: the library sits inside
 Why does something so small exist? For the existing program: it is the usual choice when a program already running needs a web interface, because it fits inside the event loop you already have. No rebuild — add the hatch and answer the bell.
 
 When is it chosen? When the program is already there, in C and running its own loop, and needs a web face without a rebuild. Ulfius shows the other direction: fuller, built on this library, adding routes, JSON and a middleware-style chain. Small and added-on, versus full and on top — that contrast places libmicrohttpd.
+
+One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
 
 ## Think of it like this
 <!-- bite: daeae211-7bab-4866-9774-3f67855382ae -->

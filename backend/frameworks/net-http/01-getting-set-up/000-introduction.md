@@ -9,9 +9,9 @@ id: 9ba325bf-b119-4ffe-aed0-fa703f322d13
 ## Before you start
 <!-- bite: 647cdab0-c72c-4678-a54a-dea9122f4d98 -->
 
-Lesson 001 is already written, and its opening sets the prerequisites plainly. You can open a terminal and type a command. You know basic programming — variables, functions, conditionals and loops — from [[programming-fundamentals/index|Programming Fundamentals]]. You do not need Go yet; each lesson explains the Go it uses. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
+You can open a terminal and type a command. You know basic programming — variables, functions, conditionals and loops — from [[programming-fundamentals/index|Programming Fundamentals]]. You do not need Go yet; each lesson explains the Go it uses. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-Installing is 001's job only.
+By the end of this lesson you can:
 
 1. Say in your own words what net/http is, and why no download is involved.
 2. Explain why Go can often stop here.

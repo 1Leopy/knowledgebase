@@ -11,6 +11,8 @@ id: 24df1255-88aa-4894-9666-6c80cdf55a2b
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Java well yet; each lesson explains the Java it uses, and [[languages/01-java/01-language/01-fundamentals|Java Fundamentals]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
+By the end of this lesson you can:
+
 1. Say what Spring Boot is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Java, from a first route to a production system.

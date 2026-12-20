@@ -11,14 +11,12 @@ id: 1e3a819f-4022-4afa-9c8d-0bbf4a34c0eb
 
 This subject lives in C: see [[languages/04-c/index|the C course]]. Nothing needs installing to read it.
 
-Lesson 001 is still to write; when it arrives it will cover the toolchain, editor and curl, the Mama Put project, and the PostgreSQL image, each checked.
-
-One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
+By the end of this lesson you can:
 
 1. Say in your own words what Ulfius is and what it sits on.
 2. Name the parts it adds over its underlying library.
 3. Explain why it is called the closest thing C has to a normal REST framework.
-4. Describe the planned route, and name the next step, 001.
+4. Describe the route, and name the next step, 001, which sets up the C toolchain, an editor and curl, the Mama Put project, and the PostgreSQL image, each with a check that it works.
 
 ## What Ulfius is
 <!-- bite: 219670d9-7061-4f3a-8e8e-9871d2b607c7 -->
@@ -28,6 +26,8 @@ Its reason to exist is a gap: the library underneath adds an HTTP server to a C 
 That is why Ulfius is the closest thing C has to a normal REST framework: named route parameters, JSON data, and a chain each request passes through — the usual REST shape, brought to C.
 
 When is Ulfius chosen, then? When the backend is in C, the work is a REST API, and you want those normal framework parts present rather than assembling every one yourself around a bare server library. If the underlying library's smallness is exactly what you want, the neighbouring libmicrohttpd subject is that smaller starting point — Ulfius is the fuller one built over it.
+
+One caution travels with every C subject here: before shipping any C server, read the sockets subject's lesson on parsing HTTP safely.
 
 ## Think of it like this
 <!-- bite: 03d2a3e0-010c-4834-b30e-9f5ed818f3bf -->

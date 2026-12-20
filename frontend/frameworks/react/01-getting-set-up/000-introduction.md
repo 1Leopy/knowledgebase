@@ -9,17 +9,19 @@ id: cfca9d87-e28d-4501-bc91-15f5299e2d0d
 ## Before you start
 <!-- bite: 9f9fbf53-dd38-4e26-8ade-8957ca49c770 -->
 
-The next lesson, 001 — Installing and Setting Up React, is planned around Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with React and TypeScript, and the Mama Put API running beside it.
+You know basic JavaScript → [[languages/13-javascript/index|JavaScript]], and how a page reaches the browser → [[frontend/01-foundations/02-the-browser-and-the-dom|The Browser and the DOM]]. Nothing needs installing for this lesson.
 
-- say what React is for, in your own words;
-- name the route through this subject, from setting up to deployment;
-- say what you will build: Mama Put Web, the customer site for the Mama Put API;
-- know what to ready before lesson 001.
+By the end of this lesson you can:
+
+1. Say what React is for, in your own words.
+2. Name the route through this subject, from setting up to deployment.
+3. Say what you will build: Mama Put Web, the customer site for the Mama Put API.
+4. Say what to have ready before lesson 001, which sets up Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with React and TypeScript, and the Mama Put API running beside it.
 
 ## What React is
 <!-- bite: db6c972e-ccf0-44d2-81db-b09b77e488e3 -->
 
-React gives you components, state and hooks, and nothing else: no routing, no data fetching, no server. You describe what the page should look like for the current data, and React works out what to change on the screen when that data changes.
+React gives you components, state and hooks, and nothing else: no routing, no data fetching, no server.
 
 That narrowness is the point. React exists so that interface code can be built from components whose output follows from their inputs, instead of every change to the screen being written by hand. It sits on the browser and on core frontend material, and it is chosen when you want to pick the routing, data and server pieces yourself — or when you want only the interface library, with a framework such as [[frontend/frameworks/next/index|Next.js]] supplying the rest around it.
 

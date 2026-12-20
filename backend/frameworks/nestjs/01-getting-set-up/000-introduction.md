@@ -9,7 +9,9 @@ id: e37d3396-621c-4f4e-812e-3eed54a13eb9
 ## Before you start
 <!-- bite: 87be08f3-2e9a-4171-901c-032d03c27af2 -->
 
-In that sequence you choose npm or pnpm, and stay consistent with your team.
+You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]] and the [[backend/frameworks/express/index|Express]] subject, because NestJS runs on Express underneath.
+
+By the end of this lesson you can:
 
 1. Say what NestJS is for, in your own words.
 2. Name the planned route through sections 01 to 08, and say what each section covers.
@@ -18,8 +20,6 @@ In that sequence you choose npm or pnpm, and stay consistent with your team.
 
 ## What NestJS is
 <!-- bite: 243a8971-ac33-4be2-9585-0fe372257521 -->
-
-NestJS comes with modules, decorators, and a container that wires your classes together. The controller, service, and repository layers that Express leaves to you are built in as convention.
 
 NestJS exists for teams who would rather have the structure decided than invent it. Express gives you a router and leaves structure, validation, and wiring to you. NestJS builds the controller, service, and repository layers in as convention, with modules, decorators, and a container that wires your classes together. It is Angular’s architecture for the backend: modules, providers, and decorator-based dependency injection.
 

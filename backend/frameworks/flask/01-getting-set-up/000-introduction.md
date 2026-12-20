@@ -11,6 +11,8 @@ id: f14ce5c2-d51d-48c0-9c71-cfce7e4d49c4
 
 You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. You do not need to know Python well yet; each lesson explains the Python it uses, and [[languages/06-python/01-why-python-and-the-toolchain|Why Python, and the Toolchain]] goes deeper. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
+By the end of this lesson you can:
+
 1. Say what Flask is for, in your own words.
 2. Name the route through sections 01 to 08, and say what each section covers.
 3. Say what you will build: the Mama Put API in Python, from a first server to a production system.

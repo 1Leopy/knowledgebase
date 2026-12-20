@@ -9,12 +9,14 @@ id: ee51d78b-4b27-45d6-8412-005fca024cc2
 ## Before you start
 <!-- bite: 1842c2c9-ae82-4ded-942f-36cc100af1b3 -->
 
-The next lesson, 001 — Installing and Setting Up Next.js, is planned around Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with Next.js and TypeScript, and the Mama Put API running beside it.
+You know basic JavaScript → [[languages/13-javascript/index|JavaScript]], and how a page reaches the browser → [[frontend/01-foundations/02-the-browser-and-the-dom|The Browser and the DOM]]. Nothing needs installing for this lesson.
 
-- say what Next.js is for, in your own words;
-- name the route through this subject, from setting up to deployment;
-- say what you will build: Mama Put Web, the customer site for the Mama Put API;
-- know what to ready before lesson 001.
+By the end of this lesson you can:
+
+1. Say what Next.js is for, in your own words.
+2. Name the route through this subject, from setting up to deployment.
+3. Say what you will build: Mama Put Web, the customer site for the Mama Put API.
+4. Say what to have ready before lesson 001, which sets up Node 24 LTS, an editor, the browser's developer tools, the `mama-put-web` project with Next.js and TypeScript, and the Mama Put API running beside it.
 
 ## What Next.js is
 <!-- bite: 80581bfd-86e0-4b39-a757-883f27a8d818 -->

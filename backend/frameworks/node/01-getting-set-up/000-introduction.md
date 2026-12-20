@@ -9,9 +9,9 @@ id: fb2254b6-8525-4497-bd9e-6d7bdfcbaedc
 ## Before you start
 <!-- bite: a8e3c143-f01c-4758-91bb-3ecb0413dad8 -->
 
-Node.js is the ground floor here: the program everything else runs on.
+You can open a terminal and type a command into it. You know basic programming: variables, functions, `if` statements and loops → [[programming-fundamentals/index|Programming Fundamentals]]. It helps to have read [[backend/01-foundations/01-what-a-backend-is/index|What a Backend Is]].
 
-Carry in two facts: Node.js has a built-in http module, so a server needs nothing else installed; and the bigger JavaScript frameworks sit on top of it, so what you learn here stays true in them.
+By the end of this lesson you can:
 
 1. Say in your own words what Node.js is and why it can double as a web server.
 2. Place the built-in http module and the frameworks on it in one picture.

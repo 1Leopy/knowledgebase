@@ -14,7 +14,12 @@ You need the host language and a basic backend picture, and no new software for 
 - Enough [[languages/04-c/index|the C course]] to follow C code without the language becoming the puzzle.
 - A sense of what a backend does from [[backend/index|the backend course]]: storing data, applying rules, answering requests. Part 1 revisits those jobs in this subject's terms.
 
-After this lesson you will be able to say what building a server in C yourself is for, name the planned route below, say what the subject plans to build, and say what to ready before 001. That lesson, still coming soon, will cover the C toolchain, an editor and curl, the planned project, and Docker with the PostgreSQL image, each with a check that it works.
+By the end of this lesson you can:
+
+1. Say what building a server in C yourself is for, in your own words.
+2. Name the route through sections 01 to 08, and say what each section covers.
+3. Say what you will build: the Mama Put API, a food-ordering backend, from a first server to a production system.
+4. Say what to have ready before lesson 001, which sets up the C toolchain, an editor and curl, the Mama Put project, and Docker with the PostgreSQL image, each with a check that it works.
 
 ## What building it yourself is
 <!-- bite: 29d0d7ff-0e63-4d79-8fd5-337b88fd8e64 -->
@@ -50,7 +55,7 @@ Most of these lessons are still coming soon. The planned lessons, in order:
 
 Getting set up first, then Part 1, the core backend: its opening topic, routing, middleware, structuring the app, wiring dependencies, checking input, shaping errors, storing data, and transactions. Part 2, designing the API properly: listing records, indexes, versioning, and documentation. Part 3, who can do what: proving who a caller is, deciding what they may do, guarding the app, safe repeated calls, and testing. Part 4, what real products need: payments, background jobs, caching, short links, and live updates. Part 5, other ways to talk. Part 6, more than one service. Part 7, production: observing the running system, load testing, configuration, and deployment.
 
-Across those lessons you build one growing project: a food-ordering API, called Mama Put in the lesson list, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests.
+Across those lessons you build one growing project: a food-ordering API, called Mama Put, with a well-designed REST interface, payments and webhooks, background jobs, a live kitchen screen, and a second service for notifications, then testing, observing and deploying it. REST is a style for designing web addresses and requests.
 
 ## Check your understanding
 <!-- bite: 387d2c33-6be9-4b0e-a3f3-dc5d7dd799a7 -->
