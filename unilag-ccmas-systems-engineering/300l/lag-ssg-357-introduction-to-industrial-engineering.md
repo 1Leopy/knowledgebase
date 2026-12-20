@@ -17,7 +17,7 @@ Read the topics in order. Under each topic is every part you read, in the order 
 
 1. **[[logistics-and-supply-chains/01-what-industrial-engineering-is|What industrial engineering is and its domain areas]]**
 2. **[[manufacturing-systems-automation/01-what-manufacturing-systems-automation-is|Production systems]]**
-3. **[[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|Production planning and control]]**
+3. **[[production-planning-and-inventory-control/11-inventory-in-manufacturing-and-distribution|Production planning and control]]**
 4. **[[statistical-quality-control/01-what-statistical-quality-control-is|Total quality management]]**
 5. **[[logistics-and-supply-chains/02-logistics-in-the-economy-and-the-organisation|Logistics and supply chain management]]**
 6. **[[human-factors-and-ergonomics/01-what-ergonomics-is|Human factors and ergonomics]]**

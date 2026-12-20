@@ -91,13 +91,13 @@ Try each one before you open the answer.
 
 Done when you can summarise, in your own words, what this subject decides, name the eleven planned steps in order, and state honestly that those lessons are stubs for now rather than finished material.
 
-**Next:** [[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]] — because why stock exists, and how factory and distribution inventories depend on each other, is the planned starting point before objectives, even though that lesson is presently a stub showing the intent.
+**Next:** [[production-planning-and-inventory-control/11-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]] — because why stock exists, and how factory and distribution inventories depend on each other, is the planned starting point before objectives, even though that lesson is presently a stub showing the intent.
 
 ## Related
 <!-- bite: e80577ae-0ab2-4bf2-8776-952be95afa21 -->
 
 - [[production-planning-and-inventory-control/index|Production Planning and Inventory Control]] — the subject map with the planned route.
-- [[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]] — the first planned lesson after this introduction.
+- [[production-planning-and-inventory-control/11-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]] — the first planned lesson after this introduction.
 
 ## About this lesson
 <!-- bite: 7cf85690-1d10-4968-9b1e-339cafaf5999 -->

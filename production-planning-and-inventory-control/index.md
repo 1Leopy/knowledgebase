@@ -9,17 +9,17 @@ Every lesson here is planned but not written yet, so each one shows as Coming so
 ## Where to start
 
 0. [[production-planning-and-inventory-control/00-introduction|00 — Introduction to Production Planning and Inventory Control]]: what production planning and inventory control decides and the planned route through this subject, before lesson 01.
-1. [[production-planning-and-inventory-control/01-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]]: why stock exists and how factory and distribution inventories depend on each other.
-2. [[production-planning-and-inventory-control/02-objectives-and-planning-levels|02 — Objectives and Planning Levels]]: what inventory management aims for, and planning from long range to day to day.
-3. [[production-planning-and-inventory-control/03-demand-types|03 — Demand Types]]: independent and dependent demand, and why the difference matters.
-4. [[production-planning-and-inventory-control/04-forecasting|04 — Forecasting]]: moving averages, exponential smoothing and measuring forecast error.
-5. [[production-planning-and-inventory-control/05-material-requirements-planning|05 — Material Requirements Planning]]: exploding a bill of materials into a time-phased plan (MRP).
-6. [[production-planning-and-inventory-control/06-inventory-costs|06 — Inventory Costs]]: the costing types: ordering, holding, shortage and purchase costs.
-7. [[production-planning-and-inventory-control/07-abc-analysis|07 — ABC Analysis]]: ranking items by annual value so control effort goes where it matters.
-8. [[production-planning-and-inventory-control/08-purchasing|08 — Purchasing]]: buying: suppliers, lead times and quantity discounts.
+1. [[production-planning-and-inventory-control/11-inventory-in-manufacturing-and-distribution|01 — Inventory in Manufacturing and Distribution]]: why stock exists and how factory and distribution inventories depend on each other.
+2. [[production-planning-and-inventory-control/12-objectives-and-planning-levels|02 — Objectives and Planning Levels]]: what inventory management aims for, and planning from long range to day to day.
+3. [[production-planning-and-inventory-control/06-demand-types|03 — Demand Types]]: independent and dependent demand, and why the difference matters.
+4. [[production-planning-and-inventory-control/07-forecasting|04 — Forecasting]]: moving averages, exponential smoothing and measuring forecast error.
+5. [[production-planning-and-inventory-control/16-material-requirements-planning|05 — Material Requirements Planning]]: exploding a bill of materials into a time-phased plan (MRP).
+6. [[production-planning-and-inventory-control/13-inventory-costs|06 — Inventory Costs]]: the costing types: ordering, holding, shortage and purchase costs.
+7. [[production-planning-and-inventory-control/14-abc-analysis|07 — ABC Analysis]]: ranking items by annual value so control effort goes where it matters.
+8. [[production-planning-and-inventory-control/15-purchasing|08 — Purchasing]]: buying: suppliers, lead times and quantity discounts.
 9. [[production-planning-and-inventory-control/09-capacity-planning|09 — Capacity Planning]]: checking a plan against the hours the plant actually has.
-10. [[production-planning-and-inventory-control/10-distribution-requirements-planning|10 — Distribution Requirements Planning]]: MRP's logic applied to a distribution network (DRP).
-11. [[production-planning-and-inventory-control/11-warehouse-control|11 — Warehouse Control]]: receiving, storing, picking and counting stock.
+10. [[production-planning-and-inventory-control/18-distribution-requirements-planning|10 — Distribution Requirements Planning]]: MRP's logic applied to a distribution network (DRP).
+11. [[production-planning-and-inventory-control/19-warehouse-control|11 — Warehouse Control]]: receiving, storing, picking and counting stock.
 
 ## About this course
 
