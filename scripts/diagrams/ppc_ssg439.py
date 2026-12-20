@@ -115,6 +115,15 @@ def check_regression():
         and close(sums[4], 1947.59)
     assert close(a, -6.196, 0.001) and close(b, 0.19933, 0.00001) and close(r, 0.853, 0.0005)
     assert close(a + 127 * b, 19.12, 0.005)
+    # the producer (07a Your turn), from the sums in the class notes
+    n, sx, sy, sxy, sxx, syy = 10, 1311, 24.6, 3284.9, 177253, 61.36
+    num, dx, dy = n * sxy - sx * sy, n * sxx - sx ** 2, n * syy - sy ** 2
+    assert close(num, 598.4) and dx == 53809 and close(dy, 8.44)
+    b = num / dx
+    a = sy / n - b * sx / n
+    assert close(b, 0.0111, 0.00005) and close(a, 1.002, 0.001) and close(num / math.sqrt(dx * dy), 0.89, 0.005)
+    assert close(a + 175 * b, 2.95, 0.005)
+    assert close((12 * 3867 - 78 * 557) / (12 * 650 - 78 ** 2), 1.724, 0.0005)
 
 
 # ================================================================ sequencing (05)
@@ -218,6 +227,10 @@ def check_capacity():
     loads = [180, 230, 195, 250]
     assert [l > cap for l in loads] == [False, True, False, True]
     assert sum(loads) == 855 and close(4 * cap, 816) and close(sum(loads) - 4 * cap, 39)   # short overall
+    spare1, spare3 = cap - loads[0], cap - loads[2]
+    assert close(spare1, 24) and close(spare3, 9)
+    assert close(loads[1] - spare1 - cap, 2) and close(loads[3] - spare3 - cap, 37)
+    assert close(3 * 8 * 0.85, 20.4) and 2 * 20.4 > 37
     return cap, loads
 
 
@@ -263,6 +276,8 @@ def check_stock_levels():
     assert (rol, mx, mn) == (1050, 1750, 450)
     assert (mn + mx) / 2 == 1100 and mn + 1000 / 2 == 950
     assert 50 * 4 == 200
+    # 19: cycle counts a day
+    assert close((400 * 12 + 1200 * 4 + 3400 * 2) / 240, 68.33, 0.005)
     return rol, mx, mn
 
 
@@ -412,6 +427,8 @@ def check_or18a():
     # periodic review: review every 4 weeks, lead time 2 weeks, same demand
     S = (4 + 2) * mu + z * math.sqrt(6) * sd
     assert close(S, 415.07, 0.005) and close(6 * mu, 267.48) and math.ceil(S) == 416
+    assert close(z * math.sqrt(6) * sd, 147.59, 0.005)
+    assert close(1800 * (1 - 200 / 600), 1200) and (50 - 20) / ((50 - 20) + (20 - 10)) == 0.75
     return R, Q, S
 
 
@@ -805,9 +822,9 @@ def draw_abc(rows):
 def draw_discount(tmc):
     s = Svg(640, 340, 'Total cost of tyres against order quantity under three price breaks: each price has its own '
                       'curve, valid only in its range; the lowest feasible point is at the 1000 break, below the '
-                      '$20.95 curve at its EOQ of 892')
+                      '₦20.95 curve at its EOQ of 892')
     p = Plot(s, 90, 30, 480, 240, 200, 1600, 525000, 555000)
-    p.axes(range(200, 1601, 200), range(525000, 555001, 5000), 'order quantity Q', 'total cost ($)',
+    p.axes(range(200, 1601, 200), range(525000, 555001, 5000), 'order quantity Q', 'total cost (₦)',
            yfmt=lambda v: f'{v // 1000}k')
     for lo, hi, price, c in [(200, 499, 21.60, RED), (500, 999, 20.95, BLUE), (1000, 1600, 20.90, GREEN)]:
         p.curve([(q, tmc(q, price)) for q in range(lo, hi + 1, 10)], c, width=2.6)
@@ -815,12 +832,12 @@ def draw_discount(tmc):
     p.dot(892, tmc(891.93, 20.95), BLUE, r=6)
     p.dot(1000, tmc(1000, 20.90), GREEN, r=6)
     x, y = p.P(892, tmc(891.93, 20.95))
-    s.text(x - 6, y + 22, 'EOQ 892: $529,356', size=11.5, color=BLUE, anchor='end', weight='bold')
+    s.text(x - 6, y + 22, 'EOQ 892: ₦529,356', size=11.5, color=BLUE, anchor='end', weight='bold')
     x, y = p.P(1000, tmc(1000, 20.90))
-    s.text(x + 8, y - 12, 'Q = 1000: $528,135 (best)', size=11.5, color=GREEN, anchor='start', weight='bold')
-    s.text(480, 52, '$21.60 (1–499)', size=11.5, color=RED, anchor='start')
-    s.text(480, 68, '$20.95 (500–999)', size=11.5, color=BLUE, anchor='start')
-    s.text(480, 84, '$20.90 (1000+)', size=11.5, color=GREEN, anchor='start')
+    s.text(x + 8, y - 12, 'Q = 1000: ₦528,135 (best)', size=11.5, color=GREEN, anchor='start', weight='bold')
+    s.text(480, 52, '₦21.60 (1–499)', size=11.5, color=RED, anchor='start')
+    s.text(480, 68, '₦20.95 (500–999)', size=11.5, color=BLUE, anchor='start')
+    s.text(480, 84, '₦20.90 (1000+)', size=11.5, color=GREEN, anchor='start')
     s.save('ssg439-discount.svg', OUT)
 
 

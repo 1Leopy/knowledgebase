@@ -1099,3 +1099,10 @@ SUBTOPICS.update({
     "Reliability models": dict(subs=_rel[3:]),
   },
 })
+
+
+PPB = "production-planning-and-inventory-control/ssg-439-question-bank#"
+PAPERS.update({
+  "SSG 439": [("2025/26 paper", PPB + "2025/26 paper"), ("2024/25 paper", PPB + "2024/25 paper"),
+              ("2023/24 paper", PPB + "2023/24 paper"), ("Class test", PPB + "Class test")],
+})

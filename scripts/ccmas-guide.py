@@ -542,7 +542,7 @@ COURSES = [
   C(300, 1, "LAG-SSG 357", "Introduction to Industrial Engineering", "2", "C", topics=[
     ("What industrial engineering is and its domain areas", ['logistics-and-supply-chains/01-what-industrial-engineering-is']),
     ("Production systems", ["manufacturing-systems-automation/01-what-manufacturing-systems-automation-is"]),
-    ("Production planning and control", ["production-planning-and-inventory-control/11-inventory-in-manufacturing-and-distribution"]),
+    ("Production planning and control", ["production-planning-and-inventory-control/02-production-planning-and-control"]),
     ("Total quality management", ["statistical-quality-control/01-what-statistical-quality-control-is"]),
     ("Logistics and supply chain management", ['logistics-and-supply-chains/02-logistics-in-the-economy-and-the-organisation', 'logistics-and-supply-chains/09-supply-chain-management']),
     ("Human factors and ergonomics", ["human-factors-and-ergonomics/01-what-ergonomics-is"]),
